@@ -339,7 +339,8 @@ def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v
         # Read-only source identity. Never generate RPH or debit credits.
         try:
             year, sub = _query({"year", "subject", "unit", "lesson"})
-            if sub != "MATH" or year != 2:
+            if sub != "MATH" or not (year == 2 or (
+                    url_prefix == "/internal/rph/v1/matematik-sk-2027" and year in (4, 5, 6))):
                 raise ValueError("Worksheet scope not approved")
             token = request.args["lesson"]
             unit, rows, mapped = _resolve(runtime, year, sub, request.args["unit"], token)
