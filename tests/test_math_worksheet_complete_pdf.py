@@ -46,6 +46,22 @@ class MathWorksheetTests(unittest.TestCase):
             self.assertIsNone(m.resolve_math(7,self.unit,self.token))
             self.assertIsNone(m.resolve_math(2,self.unit,self.token))
 
+    def test_sk2027_prefixed_unit_matches_native_identity(self):
+        unit="m"+self.unit[1:]
+        token="SK27-MATH-Y4-L044"
+        rec=copy.deepcopy(self.catalog["records"][0])
+        rec.update(runtime_unit=unit,runtime_lesson=token)
+        catalog={**self.catalog,"year":4,"records":[rec]}
+        (self.path.parent/"math_t4_verified.json").write_text(json.dumps(catalog))
+        row={**self.row,"year":4,"token":token}
+        with patch.object(m,"_read",return_value=row) as read:
+            self.assertEqual(m.resolve_math(4,unit,token),rec)
+            read.assert_called_once_with("worksheet-identity",
+                {"year":4,"subject":"MATH","unit":self.unit,"lesson":token},
+                route="/internal/rph/v1/matematik-sk-2027")
+        with patch.object(m,"_read",return_value={**row,"unit":"u"+"0"*24}):
+            self.assertIsNone(m.resolve_math(4,unit,token))
+
     def test_exact_mapping_only(self):
         rec=self.catalog["records"][0]
         rec.update(runtime_unit=self.unit,runtime_lesson=self.token)
