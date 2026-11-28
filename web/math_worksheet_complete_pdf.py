@@ -15,7 +15,10 @@ def _code(value):
     return re.sub(r"\s+\(", "(", value.strip())
 
 def resolve_math(year, unit, token):
-    if type(year) is not int or year != 2:
+    if type(year) is not int or not 1 <= year <= 6:
+        return None
+    catalog_path = CATALOG if year == 2 else CATALOG.parent / f"math_t{year}_verified.json"
+    if not catalog_path.is_file():
         return None
     route, args = _selection(year, "MATH", unit, token)
     row = _read("worksheet-identity", args, route=route)
@@ -29,7 +32,7 @@ def resolve_math(year, unit, token):
             and isinstance(s.get("sp"), str) for s in standards):
         return None
     pairs = {(_code(s["sk"]), _code(s["sp"])) for s in standards}
-    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     if (catalog.get("scope"), catalog.get("subject"), catalog.get("year")) != ("KSSR SK", "MATH", year):
         return None
     matches = [r for r in catalog["records"]
@@ -50,5 +53,5 @@ def complete_math_pdf(year, unit, token, kind):
     slug = re.sub(r"[^A-Z0-9]+", "_", record["title"].upper()).strip("_")
     if not slug:
         return None
-    filename = "CIKGULAJU_LATIHAN_MATH_T2_" + slug + "_" + kind.upper() + ".pdf"
+    filename = f"CIKGULAJU_LATIHAN_MATH_T{year}_" + slug + "_" + kind.upper() + ".pdf"
     return _pdf(asset["drive_file_id"], asset["sha256"], asset["size_bytes"]), filename
