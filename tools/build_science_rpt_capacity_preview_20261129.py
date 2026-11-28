@@ -76,7 +76,7 @@ def main():
                 if e:notes.append("Belum ada ID penjana.")
                 else:notes.append("ID: "+cid)
                 if held:notes.append("DITAHAN: teks SP perlu pengesahan.")
-                elif n["kind"]=="CODE_PRESERVING_TITLE_REPAIR":notes.append("Cadangan pembetulan tajuk.")
+                elif n and n["kind"]=="CODE_PRESERVING_TITLE_REPAIR":notes.append("Cadangan pembetulan tajuk.")
                 if n and refs[cid].get("textbook_pages_reference"):notes.append("Rujukan BT calon: "+str(refs[cid]["textbook_pages_reference"]))
                 if cid=="SCI-Y3-PDP-037":notes.append("Projek: pemerhatian susulan perlu dijadualkan.")
                 row=t.add_row();mark(row._tr.get_or_add_trPr(),"w:cantSplit")
