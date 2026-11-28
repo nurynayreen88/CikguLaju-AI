@@ -24,7 +24,7 @@ def resolve_math(year, unit, token):
     row = _read("worksheet-identity", args, route=route)
     if (not isinstance(row, dict) or row.get("available") is not True
             or row.get("year") != year or row.get("subject") != "MATH"
-            or row.get("unit") != unit or row.get("token") != token):
+            or row.get("unit") != args["unit"] or row.get("token") != token):
         return None
     standards = row.get("standards")
     if not isinstance(standards, list) or not standards or not all(
