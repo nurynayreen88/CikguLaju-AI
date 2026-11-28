@@ -29,6 +29,23 @@ class MathWorksheetTests(unittest.TestCase):
         with patch.object(m,"_read",return_value=self.row):
             self.assertIsNone(m.resolve_math(2,self.unit,self.token))
 
+    def test_year_specific_catalog_isolated(self):
+        rec=copy.deepcopy(self.catalog["records"][0])
+        rec.update(runtime_unit=self.unit,runtime_lesson=self.token)
+        row={**self.row,"year":4}
+        catalog={**self.catalog,"year":4,"records":[rec]}
+        with patch.object(m,"_read",return_value=row) as read:
+            self.assertIsNone(m.resolve_math(4,self.unit,self.token))
+            read.assert_not_called()
+            (self.path.parent/"math_t4_verified.json").write_text(json.dumps(catalog))
+            self.assertEqual(m.resolve_math(4,self.unit,self.token),rec)
+            with patch.object(m,"_pdf",return_value=b"%PDF-1.7"):
+                _,name=m.complete_math_pdf(4,self.unit,self.token,"murid")
+                self.assertTrue(name.startswith("CIKGULAJU_LATIHAN_MATH_T4_"))
+            self.assertIsNone(m.resolve_math(3,self.unit,self.token))
+            self.assertIsNone(m.resolve_math(7,self.unit,self.token))
+            self.assertIsNone(m.resolve_math(2,self.unit,self.token))
+
     def test_exact_mapping_only(self):
         rec=self.catalog["records"][0]
         rec.update(runtime_unit=self.unit,runtime_lesson=self.token)
