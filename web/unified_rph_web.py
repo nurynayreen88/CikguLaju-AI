@@ -1434,7 +1434,7 @@ def create_blueprint():
             if len(found) != 1:
                 raise ValueError("English Lesson identity mismatch")
             return year, sub, unit, lesson, found[0]["lesson"]
-        if sub == "MATH" and year == 2:
+        if sub == "MATH" and year in range(1, 7):
             from web.native_telegram_sequence_rph_client import _selection as math_selection
             math_selection(year, sub, unit, lesson)
             return year, sub, unit, lesson, None
