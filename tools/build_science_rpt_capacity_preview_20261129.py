@@ -15,6 +15,9 @@ from web.rpt_native_word_cover import add_word_cover,cover_png
 ROOT=Path(__file__).resolve().parents[1]
 AUD=ROOT/"audits"
 DRAFT="DRAF SEMAKAN - BELUM DILULUSKAN"
+HEADERS=("TARIKH / KUMPULAN",*HEADERS[1:])
+def compact_range(a,b):
+    return date_label(a)[:5]+" - "+date_label(b)[:5]
 def load(p):return json.loads(p.read_text(encoding="utf-8"))
 def main():
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args()
@@ -40,14 +43,14 @@ def main():
         s.page_width=Cm(29.7);s.page_height=Cm(21);s.left_margin=s.right_margin=Cm(1.15)
         s.top_margin=s.bottom_margin=Cm(1.1);s.header_distance=s.footer_distance=Cm(.45)
         doc.styles["Normal"].font.name="Arial";doc.styles["Normal"].font.size=Pt(8.5)
-        s.header.paragraphs[0].text=""
+        s.header.paragraphs[0].text=f"RANCANGAN PENGAJARAN TAHUNAN 2027 - SAINS SK TAHUN {y}"
+        s.header.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER
+        for run in s.header.paragraphs[0].runs:run.bold=True;run.font.size=Pt(9)
         s.footer.paragraphs[0].text=f"SAINS SK TAHUN {y} | {DRAFT}"
         add_word_cover(doc,cover_png(raw,lock,key))
         # Mark the cover without altering the locked original cover artwork.
         s.first_page_header.paragraphs[0].text=DRAFT
         s.first_page_header.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER
-        title=doc.add_paragraph(f"RANCANGAN PENGAJARAN TAHUNAN 2027 - SAINS SK TAHUN {y}")
-        title.alignment=WD_ALIGN_PARAGRAPH.CENTER;title.runs[0].bold=True;title.runs[0].font.size=Pt(11)
         t=doc.add_table(rows=1,cols=5);t.style="Table Grid";t.autofit=False;t.alignment=WD_TABLE_ALIGNMENT.CENTER
         for i,(h,w) in enumerate(zip(HEADERS,WIDTHS)):
             t.columns[i].width=Cm(w);t.rows[0].cells[i].width=Cm(w)
@@ -58,7 +61,7 @@ def main():
             # Repeat the compact date on every row. This avoids a vertical merged
             # cell spanning a page break and leaving an empty first-column tail.
             w=window["w"];da=cal["A",w];db=cal["B",w]
-            date_lines=["Kumpulan A",f"{date_label(da[0])} - {date_label(da[1])}","Kumpulan B",f"{date_label(db[0])} - {date_label(db[1])}"]
+            date_lines=["Kumpulan A",compact_range(*da),"Kumpulan B",compact_range(*db)]
             for cid,minutes in window["lessons"]:
                 n=native.get(cid);e=scope.get(cid);assert bool(n)^bool(e)
                 codes=n["sp_codes"] if n else e["codes"]
@@ -67,10 +70,12 @@ def main():
                 standards=[dskp[c] for c in codes]
                 sk=list(dict.fromkeys(d.get("sk") or "SK 10.1 Set Binaan (rujukan belum disahkan)" for d in standards))
                 sp=[d["code"]+" "+d["sp"] for d in standards]
-                total+=minutes;num=len(expected)+1;marker=f"PdP {num:03d}"
+                total+=minutes
+                marker="PdP "+cid.rsplit("-",1)[-1] if n else "Skop tambahan "+"/".join(codes)
                 notes=[f"Cadangan: {minutes} minit"]
-                if e:notes.append("Skop tambahan; belum ada ID penjana.")
-                elif held:notes.append("DITAHAN: teks SP perlu pengesahan.")
+                if e:notes.append("Belum ada ID penjana.")
+                else:notes.append("ID: "+cid)
+                if held:notes.append("DITAHAN: teks SP perlu pengesahan.")
                 elif n["kind"]=="CODE_PRESERVING_TITLE_REPAIR":notes.append("Cadangan pembetulan tajuk.")
                 if n and refs[cid].get("textbook_pages_reference"):notes.append("Rujukan BT calon: "+str(refs[cid]["textbook_pages_reference"]))
                 if cid=="SCI-Y3-PDP-037":notes.append("Projek: pemerhatian susulan perlu dijadualkan.")
@@ -103,14 +108,18 @@ def main():
             target=out/(name+".pdf");target.write_bytes((tmp/(name+".pdf")).read_bytes())
         with fitz.open(target) as pdf:
             body="\n".join(pg.get_text() for pg in list(pdf)[1:])
-            assert re.findall(r"(?m)^PdP (\d{3})\s*$",body)==[m.split()[-1] for m,_,_ in expected]
+            assert re.findall(r"(?m)^PdP (\d{3})\s*$",body)==[m.split()[-1] for m,_,_ in expected if m.startswith("PdP ")]
+            for marker,_,_ in expected:
+                assert norm(marker) in norm(body)
             for pg in pdf:
                 assert abs(pg.rect.width-841.89)<2 and abs(pg.rect.height-595.28)<2
                 for block in pg.get_text("blocks"):
                     x0,y0,x1,y1=block[:4];assert x0>=-1 and y0>=-1 and x1<=pg.rect.width+1 and y1<=pg.rect.height+1
             for pg in list(pdf)[1:]:
                 tx=norm(pg.get_text()).casefold()
-                if re.search(r"\bPdP \d{3}\b",pg.get_text()):assert all(norm(h).casefold() in tx for h in HEADERS)
+                if re.search(r"\bPdP \d{3}\b",pg.get_text()):
+                    assert all(norm(h).casefold() in tx for h in HEADERS)
+                    assert f"rancangan pengajaran tahunan 2027 - sains sk tahun {y}" in tx
             assert DRAFT in norm(body)
             for pg in pdf:
                 pg.get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False).save(out/f"{name}_page_{pg.number+1:02d}.png")
