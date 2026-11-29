@@ -1,0 +1,1164 @@
+{
+  "status": "DRAFT_SCOPE_RECONCILIATION_ONLY",
+  "source_commit": "3787985ab714bfc3ef30aa9eb87d810f7e72173a",
+  "crosswalk_run": 46204838076,
+  "policy": "20 single-SP split proposals and three combined-SP plans. Original native records unchanged. Combined shadow session requires duration verification. Academic and print verification pending.",
+  "records": [
+    {
+      "year": 2,
+      "master_slot": "007",
+      "sp_codes": [
+        "1.2.1"
+      ],
+      "legacy_ids": [
+        "ST2-PDP-056"
+      ],
+      "title": "Penggunaan alat sains",
+      "objective": "Memilih dan menggunakan peralatan serta bahan sains dengan betul.",
+      "criterion": "Tiga padanan alat-fungsi dan dua demonstrasi tepat.",
+      "phases": {
+        "engagement": "Guru tunjuk tiga alat.",
+        "exploration": "Murid pilih alat bagi tugasan pemerhatian atau ukuran.",
+        "explanation": "Guru demonstrasi teknik pengendalian selamat.",
+        "elaboration": "Murid gunakan alat pilihan untuk tugasan baharu.",
+        "evaluation": "Semak tiga padanan dan dua demonstrasi."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk tiga alat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pilih alat bagi tugasan pemerhatian atau ukuran."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru demonstrasi teknik pengendalian selamat."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid gunakan alat pilihan untuk tugasan baharu."
+          }
+        ],
+        "penilaian": "Semak tiga padanan dan dua demonstrasi.",
+        "penutup": "Murid rumus alat digunakan mengikut fungsinya."
+      },
+      "closure": "Murid rumus alat digunakan mengikut fungsinya.",
+      "support": {
+        "bbm": "Pembaris, kanta, bekas plastik",
+        "pemulihan": "Kad gambar fungsi",
+        "pengayaan": "Pilih alat untuk tugasan baharu",
+        "pak21": "Stesen alat",
+        "emk": "Keselamatan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "009",
+      "sp_codes": [
+        "1.2.2"
+      ],
+      "legacy_ids": [
+        "ST2-PDP-056"
+      ],
+      "title": "Pengendalian spesimen",
+      "objective": "Mengendalikan spesimen tumbuhan dengan cermat.",
+      "criterion": "Tiga langkah pengendalian selamat.",
+      "phases": {
+        "engagement": "Guru tunjuk daun gugur selamat.",
+        "exploration": "Murid alihkan daun menggunakan penyepit tumpul.",
+        "explanation": "Guru tunjuk cara mengelakkan kerosakan spesimen.",
+        "elaboration": "Murid susun spesimen dalam dulang dan pulangkan.",
+        "evaluation": "Semak tiga langkah dan kebersihan tangan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk daun gugur selamat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid alihkan daun menggunakan penyepit tumpul."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru tunjuk cara mengelakkan kerosakan spesimen."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid susun spesimen dalam dulang dan pulangkan."
+          }
+        ],
+        "penilaian": "Semak tiga langkah dan kebersihan tangan.",
+        "penutup": "Murid nyatakan satu cara menjaga spesimen."
+      },
+      "closure": "Murid nyatakan satu cara menjaga spesimen.",
+      "support": {
+        "bbm": "Daun gugur, penyepit tumpul, dulang",
+        "pemulihan": "Demonstrasi berpandu",
+        "pengayaan": "Banding teknik dua spesimen",
+        "pak21": "Bimbingan pasangan",
+        "emk": "Menghargai alam"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "010",
+      "sp_codes": [
+        "1.2.3"
+      ],
+      "legacy_ids": [
+        "ST2-PDP-056"
+      ],
+      "title": "Lakaran spesimen dan alat",
+      "objective": "Melakar spesimen, alat dan bahan daripada pemerhatian.",
+      "criterion": "Tiga lakaran bentuk atau label tepat.",
+      "phases": {
+        "engagement": "Guru tunjuk lakaran yang tidak sepadan dengan objek.",
+        "exploration": "Murid perhatikan daun, kanta dan bekas air.",
+        "explanation": "Guru tunjuk bentuk asas dan garis label.",
+        "elaboration": "Murid lakar tiga objek secara individu.",
+        "evaluation": "Semak bentuk dan label."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk lakaran yang tidak sepadan dengan objek.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan daun, kanta dan bekas air."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru tunjuk bentuk asas dan garis label."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid lakar tiga objek secara individu."
+          }
+        ],
+        "penilaian": "Semak bentuk dan label.",
+        "penutup": "Murid rumus lakaran sains berdasarkan objek sebenar."
+      },
+      "closure": "Murid rumus lakaran sains berdasarkan objek sebenar.",
+      "support": {
+        "bbm": "Daun, kanta, bekas, pensel",
+        "pemulihan": "Rajah separa lengkap",
+        "pengayaan": "Lakar pandangan kedua",
+        "pak21": "Semak rakan",
+        "emk": "Ketelitian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "011",
+      "sp_codes": [
+        "1.2.4"
+      ],
+      "legacy_ids": [
+        "ST2-PDP-057"
+      ],
+      "title": "Membersihkan peralatan",
+      "objective": "Membersihkan peralatan sains yang boleh dibasuh.",
+      "criterion": "Tiga langkah cuci, bilas dan kering.",
+      "phases": {
+        "engagement": "Guru tunjuk bekas dengan sisa air berwarna makanan.",
+        "exploration": "Murid bersihkan bekas plastik dengan air.",
+        "explanation": "Guru terangkan urutan dan tujuan mengeringkan.",
+        "elaboration": "Murid periksa alat sendiri sebelum dipulangkan.",
+        "evaluation": "Semak tiga langkah."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk bekas dengan sisa air berwarna makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid bersihkan bekas plastik dengan air."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru terangkan urutan dan tujuan mengeringkan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid periksa alat sendiri sebelum dipulangkan."
+          }
+        ],
+        "penilaian": "Semak tiga langkah.",
+        "penutup": "Murid nyatakan sebab alat perlu bersih sebelum digunakan semula."
+      },
+      "closure": "Murid nyatakan sebab alat perlu bersih sebelum digunakan semula.",
+      "support": {
+        "bbm": "Bekas plastik, air, kain",
+        "pemulihan": "Kad langkah bergambar",
+        "pengayaan": "Bina senarai semak kebersihan",
+        "pak21": "Bimbingan rakan",
+        "emk": "Kebersihan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "013",
+      "sp_codes": [
+        "1.2.5"
+      ],
+      "legacy_ids": [
+        "ST2-PDP-057"
+      ],
+      "title": "Penyimpanan peralatan",
+      "objective": "Menyimpan peralatan dan bahan sains dengan selamat.",
+      "criterion": "Tiga alat disimpan pada tempat berlabel dan satu alasan.",
+      "phases": {
+        "engagement": "Guru tunjuk rak dengan alat tersalah tempat.",
+        "exploration": "Murid padankan alat bersih dengan label rak.",
+        "explanation": "Guru terangkan penyimpanan alat kering dan selamat.",
+        "elaboration": "Murid pulangkan tiga alat dan semak susunan.",
+        "evaluation": "Semak tiga lokasi dan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk rak dengan alat tersalah tempat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid padankan alat bersih dengan label rak."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru terangkan penyimpanan alat kering dan selamat."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid pulangkan tiga alat dan semak susunan."
+          }
+        ],
+        "penilaian": "Semak tiga lokasi dan alasan.",
+        "penutup": "Murid rumus alat perlu disimpan di tempat berlabel."
+      },
+      "closure": "Murid rumus alat perlu disimpan di tempat berlabel.",
+      "support": {
+        "bbm": "Rak simulasi, alat selamat",
+        "pemulihan": "Kad padanan rak",
+        "pengayaan": "Cadang susun atur rak",
+        "pak21": "Padanan rakan",
+        "emk": "Tanggungjawab"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "012",
+      "sp_codes": [
+        "1.2.1"
+      ],
+      "legacy_ids": [
+        "ST3-PDP-052"
+      ],
+      "title": "Pemilihan alat mengikut tugasan",
+      "objective": "Memilih alat dan mengendalikan bahan sains dengan teknik betul.",
+      "criterion": "Empat padanan dan dua demonstrasi tepat.",
+      "phases": {
+        "engagement": "Guru tunjuk kad tugasan ukuran dan pemerhatian.",
+        "exploration": "Murid pilih alat untuk empat tugasan.",
+        "explanation": "Guru semak teknik pembaris, kanta dan bekas penyukat.",
+        "elaboration": "Murid laksanakan dua tugasan menggunakan alat pilihan.",
+        "evaluation": "Semak empat padanan dan dua teknik."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk kad tugasan ukuran dan pemerhatian.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pilih alat untuk empat tugasan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru semak teknik pembaris, kanta dan bekas penyukat."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid laksanakan dua tugasan menggunakan alat pilihan."
+          }
+        ],
+        "penilaian": "Semak empat padanan dan dua teknik.",
+        "penutup": "Murid rumus alat sesuai membantu mendapatkan data tepat."
+      },
+      "closure": "Murid rumus alat sesuai membantu mendapatkan data tepat.",
+      "support": {
+        "bbm": "Pembaris, kanta, silinder plastik",
+        "pemulihan": "Kad gambar fungsi",
+        "pengayaan": "Pilih alat bagi situasi baharu",
+        "pak21": "Stesen pembelajaran",
+        "emk": "Ketelitian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "013",
+      "sp_codes": [
+        "1.2.2"
+      ],
+      "legacy_ids": [
+        "ST3-PDP-052"
+      ],
+      "title": "Menjaga spesimen",
+      "objective": "Mengendalikan spesimen tumbuhan tanpa merosakkannya.",
+      "criterion": "Tiga langkah dan satu alasan munasabah.",
+      "phases": {
+        "engagement": "Guru tunjuk daun dan biji benih selamat.",
+        "exploration": "Murid pindah spesimen tanpa menghimpit.",
+        "explanation": "Guru terangkan perbezaan cara memegang dua spesimen.",
+        "elaboration": "Murid susun spesimen untuk pemerhatian pasangan.",
+        "evaluation": "Semak tiga langkah dan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk daun dan biji benih selamat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pindah spesimen tanpa menghimpit."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru terangkan perbezaan cara memegang dua spesimen."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid susun spesimen untuk pemerhatian pasangan."
+          }
+        ],
+        "penilaian": "Semak tiga langkah dan alasan.",
+        "penutup": "Murid rumus spesimen perlu dikendalikan mengikut cirinya."
+      },
+      "closure": "Murid rumus spesimen perlu dikendalikan mengikut cirinya.",
+      "support": {
+        "bbm": "Daun, biji benih, dulang",
+        "pemulihan": "Kad prosedur",
+        "pengayaan": "Cadang cara mengendalikan spesimen rapuh",
+        "pak21": "Bimbingan rakan",
+        "emk": "Menghargai hidupan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "015",
+      "sp_codes": [
+        "1.2.3"
+      ],
+      "legacy_ids": [
+        "ST3-PDP-052"
+      ],
+      "title": "Lakaran saintifik berlabel",
+      "objective": "Melakar spesimen, alat dan bahan secara tepat.",
+      "criterion": "Tiga lakaran dengan bentuk dan label sepadan.",
+      "phases": {
+        "engagement": "Guru banding lakaran berlabel dan tanpa label.",
+        "exploration": "Murid perhatikan daun, bekas penyukat dan batu.",
+        "explanation": "Guru tunjuk pemilihan ciri utama dan garis label.",
+        "elaboration": "Murid hasilkan tiga lakaran.",
+        "evaluation": "Semak bentuk, label dan ciri."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru banding lakaran berlabel dan tanpa label.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan daun, bekas penyukat dan batu."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru tunjuk pemilihan ciri utama dan garis label."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid hasilkan tiga lakaran."
+          }
+        ],
+        "penilaian": "Semak bentuk, label dan ciri.",
+        "penutup": "Murid nyatakan sebab label membantu pembaca."
+      },
+      "closure": "Murid nyatakan sebab label membantu pembaca.",
+      "support": {
+        "bbm": "Daun, batu kecil, bekas penyukat",
+        "pemulihan": "Templat garis label",
+        "pengayaan": "Lakar pandangan kedua",
+        "pak21": "Semak rakan",
+        "emk": "Ketelitian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "017",
+      "sp_codes": [
+        "1.2.4"
+      ],
+      "legacy_ids": [
+        "ST3-PDP-053"
+      ],
+      "title": "Prosedur mencuci alat",
+      "objective": "Membersihkan alat mengikut urutan yang sesuai.",
+      "criterion": "Tiga langkah dan satu semakan kebersihan.",
+      "phases": {
+        "engagement": "Guru tunjuk bekas selepas aktiviti air dan pasir.",
+        "exploration": "Murid keluarkan sisa pepejal ke bekas ditetapkan.",
+        "explanation": "Guru tunjuk cuci, bilas dan kering tanpa bahan kimia.",
+        "elaboration": "Murid gunakan senarai semak pada dua alat.",
+        "evaluation": "Semak langkah dan keadaan alat."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk bekas selepas aktiviti air dan pasir.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid keluarkan sisa pepejal ke bekas ditetapkan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru tunjuk cuci, bilas dan kering tanpa bahan kimia."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid gunakan senarai semak pada dua alat."
+          }
+        ],
+        "penilaian": "Semak langkah dan keadaan alat.",
+        "penutup": "Murid rumus sisa pepejal tidak dibuang ke sinki."
+      },
+      "closure": "Murid rumus sisa pepejal tidak dibuang ke sinki.",
+      "support": {
+        "bbm": "Bekas plastik, pasir, kain",
+        "pemulihan": "Kad langkah",
+        "pengayaan": "Cadang prosedur alat lain",
+        "pak21": "Stesen kebersihan",
+        "emk": "Pengurusan sisa"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "019",
+      "sp_codes": [
+        "1.2.5"
+      ],
+      "legacy_ids": [
+        "ST3-PDP-053"
+      ],
+      "title": "Inventori dan penyimpanan",
+      "objective": "Menyimpan alat dan bahan mengikut label dan keselamatan.",
+      "criterion": "Empat item dipulangkan dan inventori disemak.",
+      "phases": {
+        "engagement": "Guru tunjuk inventori sebelum aktiviti.",
+        "exploration": "Murid padankan alat bersih dengan ruang simpan.",
+        "explanation": "Guru terangkan semakan jumlah dan keadaan alat.",
+        "elaboration": "Murid pulangkan empat item dan tanda inventori.",
+        "evaluation": "Semak lokasi dan rekod."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk inventori sebelum aktiviti.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid padankan alat bersih dengan ruang simpan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru terangkan semakan jumlah dan keadaan alat."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid pulangkan empat item dan tanda inventori."
+          }
+        ],
+        "penilaian": "Semak lokasi dan rekod.",
+        "penutup": "Murid rumus inventori membantu mengelakkan kehilangan."
+      },
+      "closure": "Murid rumus inventori membantu mengelakkan kehilangan.",
+      "support": {
+        "bbm": "Alat plastik, rak simulasi, inventori",
+        "pemulihan": "Kad label rak",
+        "pengayaan": "Susun inventori tambahan",
+        "pak21": "Kerja pasangan",
+        "emk": "Amanah"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "001",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-080"
+      ],
+      "title": "Pemerhatian perubahan ais",
+      "objective": "Membuat pemerhatian kualitatif terhadap perubahan ais.",
+      "criterion": "Empat catatan bentuk, keadaan atau perubahan.",
+      "phases": {
+        "engagement": "Guru tunjuk ais dalam bekas lutsinar.",
+        "exploration": "Murid perhatikan perubahan tanpa merasa.",
+        "explanation": "Guru bezakan pemerhatian daripada sebab.",
+        "elaboration": "Murid banding catatan pada masa berlainan.",
+        "evaluation": "Semak empat ciri yang benar-benar diperhatikan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk ais dalam bekas lutsinar.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan perubahan tanpa merasa."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bezakan pemerhatian daripada sebab."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid banding catatan pada masa berlainan."
+          }
+        ],
+        "penilaian": "Semak empat ciri yang benar-benar diperhatikan.",
+        "penutup": "Murid rumus pemerhatian menerangkan apa yang dikesan."
+      },
+      "closure": "Murid rumus pemerhatian menerangkan apa yang dikesan.",
+      "support": {
+        "bbm": "Ais, bekas, jam",
+        "pemulihan": "Kad ciri",
+        "pengayaan": "Banding perubahan dua saiz ais",
+        "pak21": "Pemerhatian pasangan",
+        "emk": "Kejujuran data"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "002",
+      "sp_codes": [
+        "1.1.2"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-080"
+      ],
+      "title": "Pengelasan objek",
+      "objective": "Mengelaskan objek mengikut persamaan dan perbezaan ciri.",
+      "criterion": "Enam objek dikelaskan menggunakan dua ciri.",
+      "phases": {
+        "engagement": "Guru tunjuk objek kelas.",
+        "exploration": "Murid perhatikan bahan dan permukaan.",
+        "explanation": "Guru bimbing penetapan ciri pengelasan.",
+        "elaboration": "Murid kelaskan semula menggunakan ciri lain.",
+        "evaluation": "Semak dua pengelasan dan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk objek kelas.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan bahan dan permukaan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing penetapan ciri pengelasan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid kelaskan semula menggunakan ciri lain."
+          }
+        ],
+        "penilaian": "Semak dua pengelasan dan alasan.",
+        "penutup": "Murid rumus objek boleh dikelaskan mengikut ciri berlainan."
+      },
+      "closure": "Murid rumus objek boleh dikelaskan mengikut ciri berlainan.",
+      "support": {
+        "bbm": "Objek kelas, kad kategori",
+        "pemulihan": "Carta dua kumpulan",
+        "pengayaan": "Carta bercabang",
+        "pak21": "Pengelasan kumpulan",
+        "emk": "Pemikiran logik"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "003",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-080"
+      ],
+      "title": "Ukuran dan unit piawai",
+      "objective": "Mengukur menggunakan alat, unit dan teknik betul.",
+      "criterion": "Tiga bacaan dengan unit serta teknik tepat.",
+      "phases": {
+        "engagement": "Guru tunjuk pembaris dan silinder plastik.",
+        "exploration": "Murid ukur dua objek dan isi padu air.",
+        "explanation": "Guru semak titik sifar dan meniskus bawah.",
+        "elaboration": "Murid ulang satu ukuran.",
+        "evaluation": "Semak tiga bacaan dan unit."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk pembaris dan silinder plastik.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid ukur dua objek dan isi padu air."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru semak titik sifar dan meniskus bawah."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid ulang satu ukuran."
+          }
+        ],
+        "penilaian": "Semak tiga bacaan dan unit.",
+        "penutup": "Murid rumus unit piawai membolehkan perbandingan."
+      },
+      "closure": "Murid rumus unit piawai membolehkan perbandingan.",
+      "support": {
+        "bbm": "Pembaris, silinder plastik, air",
+        "pemulihan": "Rajah bacaan",
+        "pengayaan": "Banding bacaan ulangan",
+        "pak21": "Stesen ukuran",
+        "emk": "Ketelitian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "004",
+      "sp_codes": [
+        "1.1.4"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-081"
+      ],
+      "title": "Inferens berdasarkan bukti",
+      "objective": "Membuat inferens munasabah berdasarkan pemerhatian.",
+      "criterion": "Dua inferens dan bukti berkaitan.",
+      "phases": {
+        "engagement": "Guru tunjuk dua bekas, satu bertitis air di luar.",
+        "exploration": "Murid catat perbezaan keadaan bekas.",
+        "explanation": "Guru bincang penjelasan yang mungkin.",
+        "elaboration": "Murid tafsir situasi baharu daripada kad bukti.",
+        "evaluation": "Semak dua inferens dan bukti."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk dua bekas, satu bertitis air di luar.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid catat perbezaan keadaan bekas."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bincang penjelasan yang mungkin."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid tafsir situasi baharu daripada kad bukti."
+          }
+        ],
+        "penilaian": "Semak dua inferens dan bukti.",
+        "penutup": "Murid rumus inferens ialah penerangan awal berasaskan bukti."
+      },
+      "closure": "Murid rumus inferens ialah penerangan awal berasaskan bukti.",
+      "support": {
+        "bbm": "Bekas air sejuk dan suhu bilik, kad bukti",
+        "pemulihan": "Padanan pemerhatian-inferens",
+        "pengayaan": "Cadang ujian inferens",
+        "pak21": "Think-Pair-Share",
+        "emk": "Penaakulan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "005",
+      "sp_codes": [
+        "1.1.5"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-081"
+      ],
+      "title": "Ramalan pola data",
+      "objective": "Meramal perubahan berdasarkan data.",
+      "criterion": "Dua ramalan dan alasan daripada pola.",
+      "phases": {
+        "engagement": "Guru tunjuk jadual jarak gerakan mainan.",
+        "exploration": "Murid kenal pasti pola dua set data contoh.",
+        "explanation": "Guru bimbing jangkaan munasabah.",
+        "elaboration": "Murid ramal nilai seterusnya bagi data baharu.",
+        "evaluation": "Semak dua ramalan dan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk jadual jarak gerakan mainan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid kenal pasti pola dua set data contoh."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing jangkaan munasabah."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid ramal nilai seterusnya bagi data baharu."
+          }
+        ],
+        "penilaian": "Semak dua ramalan dan alasan.",
+        "penutup": "Murid rumus ramalan boleh diuji dan tidak semestinya tepat."
+      },
+      "closure": "Murid rumus ramalan boleh diuji dan tidak semestinya tepat.",
+      "support": {
+        "bbm": "Kad data, jadual",
+        "pemulihan": "Carta pola",
+        "pengayaan": "Banding pola tidak seragam",
+        "pak21": "Perbincangan pasangan",
+        "emk": "Penaakulan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "006",
+      "sp_codes": [
+        "1.1.6"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-081"
+      ],
+      "title": "Komunikasi jadual dan carta",
+      "objective": "Merekod dan mempersembahkan maklumat secara sistematik.",
+      "criterion": "Jadual berlabel tiga nilai serta carta atau penerangan sepadan.",
+      "phases": {
+        "engagement": "Guru tunjuk rekod tidak tersusun.",
+        "exploration": "Murid susun data bilangan objek.",
+        "explanation": "Guru tunjuk tajuk, label dan persembahan.",
+        "elaboration": "Murid bina carta atau jadual dan bentang.",
+        "evaluation": "Semak tiga nilai dan kesepadanan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk rekod tidak tersusun.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid susun data bilangan objek."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru tunjuk tajuk, label dan persembahan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid bina carta atau jadual dan bentang."
+          }
+        ],
+        "penilaian": "Semak tiga nilai dan kesepadanan.",
+        "penutup": "Murid rumus persembahan sistematik memudahkan perbandingan."
+      },
+      "closure": "Murid rumus persembahan sistematik memudahkan perbandingan.",
+      "support": {
+        "bbm": "Kad objek, jadual, grid",
+        "pemulihan": "Templat jadual",
+        "pengayaan": "Tukar jadual kepada carta",
+        "pak21": "Gallery walk",
+        "emk": "Komunikasi"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "007",
+      "sp_codes": [
+        "1.1.7"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-082"
+      ],
+      "title": "Kronologi pertumbuhan",
+      "objective": "Menyusun peristiwa mengikut ruang dan masa.",
+      "criterion": "Empat rekod bertarikh tersusun dan dua perubahan tepat.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar tumbuhan bercampur.",
+        "exploration": "Murid semak tarikh dan kedudukan ciri.",
+        "explanation": "Guru bimbing susunan kronologi.",
+        "elaboration": "Murid susun set kedua dan lukis garis masa.",
+        "evaluation": "Semak empat kedudukan dan dua perubahan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar tumbuhan bercampur.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid semak tarikh dan kedudukan ciri."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing susunan kronologi."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid susun set kedua dan lukis garis masa."
+          }
+        ],
+        "penilaian": "Semak empat kedudukan dan dua perubahan.",
+        "penutup": "Murid rumus kronologi menunjukkan perubahan mengikut masa."
+      },
+      "closure": "Murid rumus kronologi menunjukkan perubahan mengikut masa.",
+      "support": {
+        "bbm": "Gambar bertarikh, garis masa",
+        "pemulihan": "Kad tarikh berwarna",
+        "pengayaan": "Banding dua garis masa",
+        "pak21": "Kad urutan",
+        "emk": "Ketepatan masa"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "008",
+      "sp_codes": [
+        "1.1.8"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-082"
+      ],
+      "title": "Tafsiran carta pertumbuhan",
+      "objective": "Mentafsir pola daripada jadual atau carta.",
+      "criterion": "Tiga tafsiran yang disokong nilai data.",
+      "phases": {
+        "engagement": "Guru tunjuk carta tinggi tumbuhan contoh.",
+        "exploration": "Murid baca paksi dan pilih nilai relevan.",
+        "explanation": "Guru bimbing tafsiran trend tanpa mereka sebab.",
+        "elaboration": "Murid tafsir carta kedua dan banding nilai.",
+        "evaluation": "Semak tiga tafsiran dengan nilai rujukan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk carta tinggi tumbuhan contoh.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid baca paksi dan pilih nilai relevan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing tafsiran trend tanpa mereka sebab."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid tafsir carta kedua dan banding nilai."
+          }
+        ],
+        "penilaian": "Semak tiga tafsiran dengan nilai rujukan.",
+        "penutup": "Murid rumus tafsiran mesti berpandukan data."
+      },
+      "closure": "Murid rumus tafsiran mesti berpandukan data.",
+      "support": {
+        "bbm": "Carta berlabel, pembaris",
+        "pemulihan": "Soalan berpandu",
+        "pengayaan": "Banding dua carta",
+        "pak21": "Think-Pair-Share",
+        "emk": "Numerasi"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "010",
+      "sp_codes": [
+        "1.1.10"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-084"
+      ],
+      "title": "Pemboleh ubah penyiasatan",
+      "objective": "Menentukan pemboleh ubah bergerak balas dan dimalarkan.",
+      "criterion": "Dua set pemboleh ubah tepat apabila manipulasi diberi.",
+      "phases": {
+        "engagement": "Guru tunjuk kad ujian pelarutan pada suhu berlainan.",
+        "exploration": "Murid kenal pasti suhu sebagai faktor diubah.",
+        "explanation": "Guru bimbing pemilihan masa pelarutan dan faktor tetap.",
+        "elaboration": "Murid isi jadual bagi situasi kedua.",
+        "evaluation": "Semak dua set pemboleh ubah."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk kad ujian pelarutan pada suhu berlainan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid kenal pasti suhu sebagai faktor diubah."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing pemilihan masa pelarutan dan faktor tetap."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid isi jadual bagi situasi kedua."
+          }
+        ],
+        "penilaian": "Semak dua set pemboleh ubah.",
+        "penutup": "Murid rumus ujian adil memerlukan faktor lain dikawal."
+      },
+      "closure": "Murid rumus ujian adil memerlukan faktor lain dikawal.",
+      "support": {
+        "bbm": "Kad situasi, jadual",
+        "pemulihan": "Pilihan bergambar",
+        "pengayaan": "Cadang satu ujian adil",
+        "pak21": "Perbincangan pasangan",
+        "emk": "Ketelitian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "011",
+      "sp_codes": [
+        "1.1.11"
+      ],
+      "legacy_ids": [
+        "ST4-PDP-084"
+      ],
+      "title": "Hipotesis boleh diuji",
+      "objective": "Membina hipotesis tentang hubungan pemboleh ubah.",
+      "criterion": "Dua hipotesis yang boleh diuji.",
+      "phases": {
+        "engagement": "Guru tunjuk situasi jarak lampu dan bayang.",
+        "exploration": "Murid kenal pasti pemboleh ubah dua situasi.",
+        "explanation": "Guru contohkan ayat hubungan dan bezakan daripada dapatan.",
+        "elaboration": "Murid tulis hipotesis baharu dan cadang ujian.",
+        "evaluation": "Semak dua hipotesis tanpa menganggap terbukti."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk situasi jarak lampu dan bayang.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid kenal pasti pemboleh ubah dua situasi."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru contohkan ayat hubungan dan bezakan daripada dapatan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid tulis hipotesis baharu dan cadang ujian."
+          }
+        ],
+        "penilaian": "Semak dua hipotesis tanpa menganggap terbukti.",
+        "penutup": "Murid rumus hipotesis ialah jangkaan hubungan yang perlu diuji."
+      },
+      "closure": "Murid rumus hipotesis ialah jangkaan hubungan yang perlu diuji.",
+      "support": {
+        "bbm": "Kad situasi, jadual",
+        "pemulihan": "Rangka ayat",
+        "pengayaan": "Rancang ujian hipotesis",
+        "pak21": "Think-Pair-Share",
+        "emk": "Penaakulan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "023",
+      "sp_codes": [
+        "2.3.1",
+        "2.3.2"
+      ],
+      "legacy_ids": [
+        "SCI-Y4-PDP-065",
+        "SCI-Y4-PDP-066"
+      ],
+      "title": "Rangsangan dan gerak balas",
+      "objective": "Menerangkan hubungan rangsangan, organ deria dan gerak balas.",
+      "criterion": "Tiga contoh lengkap dan satu rumusan tepat.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar loceng dan lampu isyarat.",
+        "exploration": "Murid padankan tiga situasi dengan rangsangan dan organ deria.",
+        "explanation": "Guru bimbing urutan rangsangan-organ deria-gerak balas.",
+        "elaboration": "Murid hasilkan contoh baharu daripada situasi selamat.",
+        "evaluation": "Semak tiga urutan dan rumusan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar loceng dan lampu isyarat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid padankan tiga situasi dengan rangsangan dan organ deria."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing urutan rangsangan-organ deria-gerak balas."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid hasilkan contoh baharu daripada situasi selamat."
+          }
+        ],
+        "penilaian": "Semak tiga urutan dan rumusan.",
+        "penutup": "Murid rumus manusia bergerak balas apabila organ deria menerima rangsangan."
+      },
+      "closure": "Murid rumus manusia bergerak balas apabila organ deria menerima rangsangan.",
+      "support": {
+        "bbm": "Kad situasi, rajah",
+        "pemulihan": "Padanan bergambar",
+        "pengayaan": "Terangkan situasi baharu",
+        "pak21": "Think-Pair-Share",
+        "emk": "Keselamatan diri"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "045",
+      "sp_codes": [
+        "5.1.2",
+        "5.1.3"
+      ],
+      "legacy_ids": [
+        "SCI-Y4-PDP-018",
+        "SCI-Y4-PDP-019"
+      ],
+      "title": "Kejelasan, saiz dan bentuk bayang",
+      "objective": "Membandingkan bayang tiga jenis bahan dan menyiasat saiz serta bentuk bayang.",
+      "criterion": "Tiga catatan bahan, dua perbandingan saiz dan dua bentuk.",
+      "phases": {
+        "engagement": "Guru tunjuk lampu suluh dan skrin.",
+        "exploration": "Murid banding plastik jernih, kertas surih dan kad legap pada jarak sama.",
+        "explanation": "Guru bimbing rumusan dan rancangan ujian satu faktor diubah.",
+        "elaboration": "Murid uji dua kedudukan dan dua orientasi objek legap.",
+        "evaluation": "Semak tujuh catatan serta rumusan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk lampu suluh dan skrin.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid banding plastik jernih, kertas surih dan kad legap pada jarak sama."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing rumusan dan rancangan ujian satu faktor diubah."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid uji dua kedudukan dan dua orientasi objek legap."
+          }
+        ],
+        "penilaian": "Semak tujuh catatan serta rumusan.",
+        "penutup": "Murid rumus jenis bahan mempengaruhi kejelasan; jarak dan orientasi mempengaruhi saiz atau bentuk."
+      },
+      "closure": "Murid rumus jenis bahan mempengaruhi kejelasan; jarak dan orientasi mempengaruhi saiz atau bentuk.",
+      "support": {
+        "bbm": "Lampu suluh, skrin, bahan, pembaris",
+        "pemulihan": "Jadual berpandu",
+        "pengayaan": "Rancang ujian faktor lain",
+        "pak21": "Stesen penyiasatan",
+        "emk": "Keselamatan cahaya"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "067",
+      "sp_codes": [
+        "7.2.2",
+        "7.2.3"
+      ],
+      "legacy_ids": [
+        "SCI-Y4-PDP-043",
+        "SCI-Y4-PDP-044"
+      ],
+      "title": "Penggunaan sumber tenaga berhemah",
+      "objective": "Menerangkan kategori sumber tenaga dan tindakan berhemah.",
+      "criterion": "Tiga contoh setiap kategori, satu perbezaan dan tiga tindakan beralasan.",
+      "phases": {
+        "engagement": "Guru tunjuk panel suria dan arang batu.",
+        "exploration": "Murid kelaskan kad sumber mengikut kebolehbaharuan.",
+        "explanation": "Guru bimbing perbandingan kategori dan kesan pembaziran.",
+        "elaboration": "Murid bina poster tiga tindakan dengan sebab.",
+        "evaluation": "Semak enam contoh, perbezaan dan tiga alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk panel suria dan arang batu.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid kelaskan kad sumber mengikut kebolehbaharuan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing perbandingan kategori dan kesan pembaziran."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid bina poster tiga tindakan dengan sebab."
+          }
+        ],
+        "penilaian": "Semak enam contoh, perbezaan dan tiga alasan.",
+        "penutup": "Murid rumus penggunaan berhemah mengurangkan pembaziran."
+      },
+      "closure": "Murid rumus penggunaan berhemah mengurangkan pembaziran.",
+      "support": {
+        "bbm": "Kad sumber, kertas poster",
+        "pemulihan": "Carta kategori",
+        "pengayaan": "Banding kesan dua sumber",
+        "pak21": "Gallery walk",
+        "emk": "Kelestarian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    }
+  ]
+}
