@@ -43,15 +43,42 @@ def resolve_math(year, unit, token):
                and r["qa"].get("answer_key_match") is True]
     return matches[0] if len(matches) == 1 else None
 
+def worksheet_parts(record):
+    """Return explicit reviewed parts, or the original single-pair interface."""
+    parts = record.get("parts")
+    if parts is None:
+        return [("", record)]
+    if not isinstance(parts, list) or not 1 <= len(parts) <= 4:
+        return []
+    keys = set()
+    result = []
+    for part in parts:
+        if not isinstance(part, dict):
+            return []
+        key = part.get("key")
+        if (not isinstance(key, str) or not re.fullmatch(r"[a-z]{1,16}", key)
+                or key in keys or not isinstance(part.get("title"), str)
+                or not part["title"].strip() or not isinstance(part.get("student"), dict)
+                or not isinstance(part.get("teacher_key"), dict)):
+            return []
+        keys.add(key)
+        result.append((key, part))
+    return result
+
 def complete_math_pdf(year, unit, token, kind):
-    if kind not in ("murid", "skema"):
+    if not isinstance(kind, str) or not re.fullmatch(r"(murid|skema)(-[a-z]{1,16})?", kind):
         return None
+    base, _, key = kind.partition("-")
     record = resolve_math(year, unit, token)
     if record is None:
         return None
-    asset = record["student" if kind == "murid" else "teacher_key"]
-    slug = re.sub(r"[^A-Z0-9]+", "_", record["title"].upper()).strip("_")
+    matches = [part for name, part in worksheet_parts(record) if name == key]
+    if len(matches) != 1:
+        return None
+    part = matches[0]
+    asset = part["student" if base == "murid" else "teacher_key"]
+    slug = re.sub(r"[^A-Z0-9]+", "_", part["title"].upper()).strip("_")
     if not slug:
         return None
-    filename = f"CIKGULAJU_LATIHAN_MATH_T{year}_" + slug + "_" + kind.upper() + ".pdf"
+    filename = f"CIKGULAJU_LATIHAN_MATH_T{year}_" + slug + "_" + base.upper() + ".pdf"
     return _pdf(asset["drive_file_id"], asset["sha256"], asset["size_bytes"]), filename

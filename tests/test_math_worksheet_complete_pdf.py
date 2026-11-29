@@ -65,8 +65,8 @@ class MathWorksheetTests(unittest.TestCase):
     def test_year4_perkaitan_unit_masa_actual_catalog(self):
         source=Path(m.__file__).resolve().parents[1]/"worksheets/staging/math_t4_verified.json"
         catalog=json.loads(source.read_text())
-        self.assertEqual(catalog["unique_worksheet_count"],5)
-        self.assertEqual(catalog["mapped_pdp_count"],6)
+        self.assertEqual(catalog["unique_worksheet_count"],9)
+        self.assertEqual(catalog["mapped_pdp_count"],8)
         (self.path.parent/source.name).write_text(json.dumps(catalog))
         expected={"SK27-MATH-Y4-L066":"Mengaitkan dekad, abad dan tahun",
                   "SK27-MATH-Y4-L067":"Mengaitkan alaf dengan abad dan tahun"}
@@ -137,6 +137,45 @@ class MathWorksheetTests(unittest.TestCase):
         with patch.object(m,"_read",return_value={**row,"token":"SK27-MATH-Y4-L063",
                  "topic":"Menentukan tempoh antara dua waktu pada hari sama"}):
             self.assertIsNone(m.resolve_math(4,unit,"SK27-MATH-Y4-L063"))
+
+    def test_year4_multiple_original_pairs_and_protected_routes(self):
+        source=Path(m.__file__).resolve().parents[1]/"worksheets/staging/math_t4_verified.json"
+        catalog=json.loads(source.read_text())
+        (self.path.parent/source.name).write_text(json.dumps(catalog))
+        app=Flask(__name__)
+        app.register_blueprint(create_blueprint())
+        client=app.test_client()
+        account={"telegram_user_id":1,"authenticated":True,"free_remaining":1}
+        unit="ma67e2b9dd273cf5d905b3bc8"
+        for token,title,sp,keys in (
+                ("SK27-MATH-Y4-L069","Tambah dan tolak nilai masa","4.5.1",["tambah","tolak"]),
+                ("SK27-MATH-Y4-L070","Darab dan bahagi nilai masa","4.5.2",["darab","bahagi"])):
+            record,=[r for r in catalog["records"] if r["runtime_lesson"]==token]
+            row={"available":True,"year":4,"subject":"MATH","unit":"u"+unit[1:],
+                 "token":token,"topic":title,"standards":[{"sk":"4.5","sp":sp}]}
+            args={"year":4,"subject":"MATH","unit":unit,"lesson":token}
+            with patch.object(m,"_read",return_value=row):
+                self.assertEqual(m.resolve_math(4,unit,token),record)
+                self.assertEqual([k for k,_ in m.worksheet_parts(record)],keys)
+                with patch("web.unified_rph_web._account",return_value=(account,None)):
+                    items=client.get("/api/web/rph/extra-materials",query_string=args).json["items"]
+                    self.assertEqual(len(items),4)
+                    for item,(key,part,base,asset_key) in zip(items,[
+                            (key,part,base,asset_key) for key,part in m.worksheet_parts(record)
+                            for base,asset_key in (("murid","student"),("skema","teacher_key"))]):
+                        self.assertIn(base+"-"+key+"?",item["url"])
+                        with patch.object(m,"_pdf",return_value=b"%PDF-1.7") as pdf:
+                            response=client.get(item["url"])
+                            self.assertEqual(response.status_code,200)
+                            self.assertEqual(response.data,b"%PDF-1.7")
+                            asset=part[asset_key]
+                            pdf.assert_called_once_with(asset["drive_file_id"],asset["sha256"],asset["size_bytes"])
+                self.assertIsNone(m.complete_math_pdf(4,unit,token,"murid"))
+                self.assertIsNone(m.complete_math_pdf(4,unit,token,"murid-unknown"))
+                self.assertIsNone(m.complete_math_pdf(4,unit,token,"skema-"+("darab" if keys[0]=="tambah" else "tambah")))
+            with patch.object(m,"_read",return_value={**row,"topic":"Wrong topic"}):
+                self.assertIsNone(m.complete_math_pdf(4,unit,token,"murid-"+keys[0]))
+            self.assertEqual(m.worksheet_parts({**record,"parts":[record["parts"][0]]*2}),[])
 
     def test_exact_mapping_only(self):
         rec=self.catalog["records"][0]

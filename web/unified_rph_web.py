@@ -1475,17 +1475,23 @@ def create_blueprint():
         try:
             if sub == "MATH":
                 from urllib.parse import urlencode
-                from web.math_worksheet_complete_pdf import resolve_math
+                from web.math_worksheet_complete_pdf import resolve_math, worksheet_parts
                 record = resolve_math(year, unit, token)
-                if record is None:
+                parts = worksheet_parts(record) if record is not None else []
+                if not parts:
                     return jsonify({"items": [], "status": "BELUM_TERSEDIA"})
                 params = urlencode({"year": year, "subject": sub, "unit": unit, "lesson": token})
-                return jsonify({"status": "SUMBER_DISAHKAN", "items": [
-                    {"type":"worksheet", "title":title,
-                     "url":"/api/web/rph/math-worksheet-pdf/"+kind+"?"+params,
-                     "action":"Download PDF"} for kind,title in (
-                         ("murid","Lembaran Latihan Murid" + (" — latihan bersama PdP " + "–".join(p.rsplit("-", 1)[-1] for p in record["shared_pdp"]) if record.get("shared_worksheet") else "")),
-                         ("skema","Skema Jawapan Guru"))]})
+                items = []
+                for key, part in parts:
+                    suffix = (" — " + part["title"]) if key else ""
+                    shared = (" — latihan bersama PdP " + "–".join(p.rsplit("-", 1)[-1] for p in record["shared_pdp"])) if record.get("shared_worksheet") else ""
+                    for kind, title in (("murid", "Lembaran Latihan Murid" + suffix + shared),
+                                        ("skema", "Skema Jawapan Guru" + suffix)):
+                        asset_kind = kind + ("-" + key if key else "")
+                        items.append({"type": "worksheet", "title": title,
+                                      "url": "/api/web/rph/math-worksheet-pdf/" + asset_kind + "?" + params,
+                                      "action": "Download PDF"})
+                return jsonify({"status": "SUMBER_DISAHKAN", "items": items})
             if sub == "BM":
                 from urllib.parse import urlencode
                 from web.bm_worksheet_complete_pdf import complete_bm_pdf
@@ -1698,7 +1704,7 @@ def create_blueprint():
             return error
         try:
             year, sub, unit, token, _ = _extra_selection()
-            if sub != "MATH" or kind not in ("murid", "skema"):
+            if sub != "MATH" or not re.fullmatch(r"(murid|skema)(-[a-z]{1,16})?", kind):
                 raise ValueError("Wrong worksheet source")
             from web.math_worksheet_complete_pdf import complete_math_pdf
             result = complete_math_pdf(year, unit, token, kind)

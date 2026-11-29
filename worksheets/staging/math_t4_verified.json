@@ -279,8 +279,126 @@
         "text": "Menentukan tempoh masa melibatkan unit jam dan minit dalam tempoh 24 jam."
       },
       "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required. PdP 063 excluded because same-day scope; question 4 crosses midnight within 24 hours."
+    },
+    {
+      "title": "Tambah dan tolak nilai masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.5",
+      "sp": "4.5.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 152–157 disemak.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L069",
+      "parts": [
+        {
+          "key": "tambah",
+          "title": "Tambah Masa",
+          "student": {
+            "drive_file_id": "1ntyJOAV6ULAurI4ND4q7xtDTmFHPa4Mn",
+            "sha256": "e5cee39842436cdb5d52c59ff22382e80098e6368703c3f01c2453b062500ab0",
+            "size_bytes": 37570,
+            "pages": 2
+          },
+          "teacher_key": {
+            "drive_file_id": "1Oubmnwt1JfsycRIEtrv11hcpR_x6EoB4",
+            "sha256": "f84174e6fb08f4cbb8ec169b38cc708c5628e2e0d90e4ab6991b4ebd17efab1d",
+            "size_bytes": 36405,
+            "pages": 1
+          }
+        },
+        {
+          "key": "tolak",
+          "title": "Tolak Masa",
+          "student": {
+            "drive_file_id": "10t44Mr536Du2Ygo4oslLO8VTSWvtDQJ_",
+            "sha256": "0dbb7ca33ce185421ae6bb5e95a7fc27e9435ec99c9631964c50e2ebb36665c0",
+            "size_bytes": 37563,
+            "pages": 2
+          },
+          "teacher_key": {
+            "drive_file_id": "14egFHBL9-2ii2TubcqpXDGeumbNq4YJj",
+            "sha256": "33f6546a5fe6c4593bbbbdb0846b8e04b366addf46d8021601179e300bd9fec5",
+            "size_bytes": 36403,
+            "pages": 1
+          }
+        }
+      ],
+      "qa": {
+        "visual_pages_reviewed": 6,
+        "questions_checked": 12,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+        "unit_token_verified_from_source": true
+      },
+      "release_gate": "Exact native unit, lesson, title and SK/SP required for all parts; direct live identity and download verification outstanding."
+    },
+    {
+      "title": "Darab dan bahagi nilai masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.5",
+      "sp": "4.5.2",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 158–163 disemak.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L070",
+      "parts": [
+        {
+          "key": "darab",
+          "title": "Darab Masa",
+          "student": {
+            "drive_file_id": "1lJFUzTFIXo1Px0BWM6ktDydeYkYiTZFB",
+            "sha256": "353cf174f8812a339853bc9e5f093349d7e3b6b69807ea5aab6f226e0021d986",
+            "size_bytes": 62476,
+            "pages": 2
+          },
+          "teacher_key": {
+            "drive_file_id": "1Jqq69PMSkuvOEE2l45srmlp7Qg4_j1g-",
+            "sha256": "264880f752628cea5fd7038da4b06b0cd80257f00cd4da9dd31ba92e7429f995",
+            "size_bytes": 36406,
+            "pages": 1
+          }
+        },
+        {
+          "key": "bahagi",
+          "title": "Bahagi Masa",
+          "student": {
+            "drive_file_id": "1NDd3pinfssdsNzTkvuJwMoVnQwF6gW06",
+            "sha256": "be8009c637a567aeeb2cd934996c0265e69f111873700a541817380694816ebc",
+            "size_bytes": 62473,
+            "pages": 2
+          },
+          "teacher_key": {
+            "drive_file_id": "1tp_aIbDzUaZ-p_VSHH9muIsYjtusxaGA",
+            "sha256": "9a9eda41d860731644a72ad96c07c4841172a25e51c398448d68ce382531ac61",
+            "size_bytes": 61341,
+            "pages": 1
+          }
+        }
+      ],
+      "qa": {
+        "visual_pages_reviewed": 6,
+        "questions_checked": 12,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+        "unit_token_verified_from_source": true
+      },
+      "release_gate": "Exact native unit, lesson, title and SK/SP required for all parts; direct live identity and download verification outstanding."
     }
   ],
-  "unique_worksheet_count": 5,
-  "mapped_pdp_count": 6
+  "unique_worksheet_count": 9,
+  "mapped_pdp_count": 8
 }
