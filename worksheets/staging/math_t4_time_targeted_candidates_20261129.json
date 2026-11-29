@@ -1,0 +1,107 @@
+{
+  "scope": "KSSR SK",
+  "subject": "MATH",
+  "year": 4,
+  "status": "QA_PENDING_NOT_RUNTIME_CATALOG",
+  "records": [
+    {
+      "title": "Menentukan tempoh antara dua waktu pada hari sama",
+      "worksheet_title": "Tempoh Masa Hari Sama",
+      "theme": "Masa dan waktu",
+      "sk": "4.2",
+      "sp": "4.2.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 143–144.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L063",
+      "student": {
+        "drive_file_id": "1aaXF4JYj5mSUBXH4-FDYv1UMXNFRtK2Y",
+        "sha256": "a6b3598ddfdfc2a6d72116fce04b7781814f7ecd4b4817058e8fa31404049592",
+        "size_bytes": 68244
+      },
+      "teacher_key": {
+        "drive_file_id": "140-m0DA9zIsE7A09bEx2kegd8BFPQGXR",
+        "sha256": "e5b63196ce781222a307197fe833470759a9a60baaf420effb9a11a32ade794a",
+        "size_bytes": 57110
+      },
+      "qa": {
+        "storage_integrity_verified": true,
+        "answer_key_match": false,
+        "runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+        "unit_token_verified_from_source": true
+      },
+      "release_gate": "Candidate only: verify actual student and key PDF content before answer_key_match=true."
+    },
+    {
+      "title": "Mendarab dan membahagi nilai masa berkaitan hari dan minggu",
+      "worksheet_title": "Darab dan Bahagi Masa Hari dan Minggu",
+      "theme": "Masa dan waktu",
+      "sk": "4.5",
+      "sp": "4.5.2",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 158–163.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L071",
+      "student": {
+        "drive_file_id": "1emAy9PBw_PkkVD_8s-VpVHR7rHb7WTBW",
+        "sha256": "005e7aee11f0fa68cd6c6b86e43790b63995c67b4e22cd1aadd173d401df5d96",
+        "size_bytes": 65297
+      },
+      "teacher_key": {
+        "drive_file_id": "1pdCMzsl66iKqAp-2Bi77iYP8EmmsHnwF",
+        "sha256": "75ce5a92f58d6b766aba2d36306d4e43b6ecee849e796d6b0b5dad3ba51f3b3d",
+        "size_bytes": 57132
+      },
+      "qa": {
+        "storage_integrity_verified": true,
+        "answer_key_match": false,
+        "runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+        "unit_token_verified_from_source": true
+      },
+      "release_gate": "Candidate only: verify actual student and key PDF content before answer_key_match=true."
+    },
+    {
+      "title": "Menyelesaikan masalah tempoh perjalanan harian",
+      "worksheet_title": "Tempoh Perjalanan Harian",
+      "theme": "Masa dan waktu",
+      "sk": "4.6",
+      "sp": "4.6.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 143–144, 164–166.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L073",
+      "student": {
+        "drive_file_id": "1N8VstShszIkoikobFacf3Y1JkKT0RW6P",
+        "sha256": "707cde02202f3fe7770419dfb6db3cf623e014f486482fa19a62c3750e30988d",
+        "size_bytes": 69491
+      },
+      "teacher_key": {
+        "drive_file_id": "1kRwvVgPAUtspm5p9eDPsXcDDyMFW6S0x",
+        "sha256": "ca00e70185de9ef92464c1487721ab66b1eafa08e69cc52001367e9635ff700f",
+        "size_bytes": 56965
+      },
+      "qa": {
+        "storage_integrity_verified": true,
+        "answer_key_match": false,
+        "runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+        "unit_token_verified_from_source": true
+      },
+      "release_gate": "Candidate only: verify actual student and key PDF content before answer_key_match=true."
+    }
+  ]
+}
