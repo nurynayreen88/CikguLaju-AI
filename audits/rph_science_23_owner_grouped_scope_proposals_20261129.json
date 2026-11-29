@@ -1016,45 +1016,50 @@
         "SCI-Y4-PDP-066"
       ],
       "title": "Rangsangan dan gerak balas",
-      "objective": "Menerangkan hubungan rangsangan, organ deria dan gerak balas.",
-      "criterion": "Tiga contoh lengkap dan satu rumusan tepat.",
+      "objective": "Menyatakan manusia bergerak balas apabila organ deria menerima rangsangan dan menjelaskan tiga contoh gerak balas dalam kehidupan harian.",
+      "criterion": "Murid menyatakan hubungan organ deria dengan gerak balas serta melengkapkan tiga urutan rangsangan, organ deria dan gerak balas yang tepat.",
       "phases": {
-        "engagement": "Guru tunjuk gambar loceng dan lampu isyarat.",
-        "exploration": "Murid padankan tiga situasi dengan rangsangan dan organ deria.",
-        "explanation": "Guru bimbing urutan rangsangan-organ deria-gerak balas.",
-        "elaboration": "Murid hasilkan contoh baharu daripada situasi selamat.",
-        "evaluation": "Semak tiga urutan dan rumusan."
+        "engagement": "Guru paparkan gambar loceng berbunyi, lampu isyarat dan bau makanan; murid jangka tindak balas manusia.",
+        "exploration": "Murid padankan tiga kad situasi harian dengan rangsangan, organ deria dan gerak balas berdasarkan gambar.",
+        "explanation": "Guru bimbing murid menyatakan manusia bergerak balas apabila organ deria menerima rangsangan; jelaskan setiap urutan menggunakan contoh harian.",
+        "elaboration": "Murid bina satu urutan baharu daripada kad situasi selamat dan menerangkan kepada pasangan.",
+        "evaluation": "Semak pernyataan hubungan organ deria dengan gerak balas dan tiga contoh urutan individu."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk gambar loceng dan lampu isyarat.",
+        "set_induksi": "Guru paparkan gambar loceng berbunyi, lampu isyarat dan bau makanan; murid jangka tindak balas manusia.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid padankan tiga situasi dengan rangsangan dan organ deria."
+            "text": "Murid padankan tiga kad situasi harian dengan rangsangan, organ deria dan gerak balas berdasarkan gambar."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Guru bimbing urutan rangsangan-organ deria-gerak balas."
+            "text": "Guru bimbing murid menyatakan manusia bergerak balas apabila organ deria menerima rangsangan; jelaskan setiap urutan menggunakan contoh harian."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Murid hasilkan contoh baharu daripada situasi selamat."
+            "text": "Murid bina satu urutan baharu daripada kad situasi selamat dan menerangkan kepada pasangan."
           }
         ],
-        "penilaian": "Semak tiga urutan dan rumusan.",
-        "penutup": "Murid rumus manusia bergerak balas apabila organ deria menerima rangsangan."
+        "penilaian": "Semak pernyataan hubungan organ deria dengan gerak balas dan tiga contoh urutan individu.",
+        "penutup": "Murid nyatakan manusia bergerak balas apabila organ deria menerima rangsangan dan beri satu contoh harian."
       },
-      "closure": "Murid rumus manusia bergerak balas apabila organ deria menerima rangsangan.",
+      "closure": "Murid nyatakan manusia bergerak balas apabila organ deria menerima rangsangan dan beri satu contoh harian.",
       "support": {
-        "bbm": "Kad situasi, rajah",
-        "pemulihan": "Padanan bergambar",
-        "pengayaan": "Terangkan situasi baharu",
+        "bbm": "Kad gambar situasi, kad organ deria, carta tiga lajur",
+        "pemulihan": "Padankan dua situasi dengan kad pilihan.",
+        "pengayaan": "Bina satu urutan tambahan dan jelaskan kaitannya.",
         "pak21": "Think-Pair-Share",
-        "emk": "Keselamatan diri"
+        "emk": "Keselamatan dan komunikasi"
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "evidence": {
+        "2.3.1": "Pernyataan hubungan organ deria menerima rangsangan dengan gerak balas.",
+        "2.3.2": "Tiga contoh urutan rangsangan, organ deria dan gerak balas."
+      },
+      "academic_review_note": "Compared with full source SP text from crosswalk run 46206457760, separate evidence for both SP; approval and print recheck pending."
     },
     {
       "year": 4,
@@ -1068,45 +1073,51 @@
         "SCI-Y4-PDP-019"
       ],
       "title": "Kejelasan, saiz dan bentuk bayang",
-      "objective": "Membandingkan bayang tiga jenis bahan dan menyiasat saiz serta bentuk bayang.",
-      "criterion": "Tiga catatan bahan, dua perbandingan saiz dan dua bentuk.",
+      "objective": "Membanding beza bayang bagi objek lutsinar, lut cahaya dan legap serta mengeksperimen faktor yang mempengaruhi saiz dan bentuk bayang.",
+      "criterion": "Murid merekod tiga bayang bahan, dua hasil ujian saiz dan dua hasil ujian bentuk serta merumus faktor berdasarkan bukti.",
       "phases": {
-        "engagement": "Guru tunjuk lampu suluh dan skrin.",
-        "exploration": "Murid banding plastik jernih, kertas surih dan kad legap pada jarak sama.",
-        "explanation": "Guru bimbing rumusan dan rancangan ujian satu faktor diubah.",
-        "elaboration": "Murid uji dua kedudukan dan dua orientasi objek legap.",
-        "evaluation": "Semak tujuh catatan serta rumusan."
+        "engagement": "Guru tunjuk lampu suluh, skrin dan tiga bahan; murid ramal kejelasan bayang.",
+        "exploration": "Murid banding plastik jernih, kertas surih dan kad legap dengan saiz bahan, kedudukan lampu dan skrin yang sama; rekod tiga bayang.",
+        "explanation": "Guru bimbing murid mengaitkan jenis bahan dengan kejelasan bayang dan merancang dua ujian adil. Ujian saiz: ubah jarak objek daripada lampu, kekalkan lampu dan skrin. Ujian bentuk: ubah orientasi objek yang sama, kekalkan jarak.",
+        "elaboration": "Murid jalankan dua ujian secara bergilir dengan objek legap tidak simetri; rekod bayang pada dua jarak dan dua orientasi. Guru pastikan cahaya tidak dihalakan ke mata.",
+        "evaluation": "Semak tiga rekod jenis bahan, dua hasil saiz, dua hasil bentuk dan rumusan faktor bagi kedua-dua ujian."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk lampu suluh dan skrin.",
+        "set_induksi": "Guru tunjuk lampu suluh, skrin dan tiga bahan; murid ramal kejelasan bayang.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid banding plastik jernih, kertas surih dan kad legap pada jarak sama."
+            "text": "Murid banding plastik jernih, kertas surih dan kad legap dengan saiz bahan, kedudukan lampu dan skrin yang sama; rekod tiga bayang."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Guru bimbing rumusan dan rancangan ujian satu faktor diubah."
+            "text": "Guru bimbing murid mengaitkan jenis bahan dengan kejelasan bayang dan merancang dua ujian adil. Ujian saiz: ubah jarak objek daripada lampu, kekalkan lampu dan skrin. Ujian bentuk: ubah orientasi objek yang sama, kekalkan jarak."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Murid uji dua kedudukan dan dua orientasi objek legap."
+            "text": "Murid jalankan dua ujian secara bergilir dengan objek legap tidak simetri; rekod bayang pada dua jarak dan dua orientasi. Guru pastikan cahaya tidak dihalakan ke mata."
           }
         ],
-        "penilaian": "Semak tujuh catatan serta rumusan.",
-        "penutup": "Murid rumus jenis bahan mempengaruhi kejelasan; jarak dan orientasi mempengaruhi saiz atau bentuk."
+        "penilaian": "Semak tiga rekod jenis bahan, dua hasil saiz, dua hasil bentuk dan rumusan faktor bagi kedua-dua ujian.",
+        "penutup": "Murid rumus jenis bahan mempengaruhi kejelasan bayang, jarak mempengaruhi saiz dan orientasi boleh mempengaruhi bentuk."
       },
-      "closure": "Murid rumus jenis bahan mempengaruhi kejelasan; jarak dan orientasi mempengaruhi saiz atau bentuk.",
+      "closure": "Murid rumus jenis bahan mempengaruhi kejelasan bayang, jarak mempengaruhi saiz dan orientasi boleh mempengaruhi bentuk.",
       "support": {
-        "bbm": "Lampu suluh, skrin, bahan, pembaris",
-        "pemulihan": "Jadual berpandu",
-        "pengayaan": "Rancang ujian faktor lain",
-        "pak21": "Stesen penyiasatan",
-        "emk": "Keselamatan cahaya"
+        "bbm": "Lampu suluh, skrin, pembaris, plastik jernih, kertas surih, kad legap, objek legap tidak simetri, jadual hasil",
+        "pemulihan": "Jadual berpandu dengan kedudukan lampu dan objek ditanda.",
+        "pengayaan": "Cadangkan satu ujian jarak objek daripada skrin dengan faktor lain dikekalkan.",
+        "pak21": "Penyiasatan kumpulan dan semakan data",
+        "emk": "Keselamatan dan ketelitian"
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "evidence": {
+        "5.1.2": "Tiga pemerhatian bayang bagi bahan lutsinar, lut cahaya dan legap pada keadaan sama.",
+        "5.1.3": "Dua eksperimen adil berasingan: jarak untuk saiz, orientasi untuk bentuk. Dua hasil setiap eksperimen."
+      },
+      "duration_review": "Tujuh rekod dan dua eksperimen; semak kecukupan 60 minit dengan persediaan kit awal atau bahagikan aktiviti jika perlu.",
+      "academic_review_note": "Compared with full source SP text from crosswalk run 46206457760, separate evidence for both SP; approval and print recheck pending."
     },
     {
       "year": 4,
@@ -1120,45 +1131,50 @@
         "SCI-Y4-PDP-044"
       ],
       "title": "Penggunaan sumber tenaga berhemah",
-      "objective": "Menerangkan kategori sumber tenaga dan tindakan berhemah.",
-      "criterion": "Tiga contoh setiap kategori, satu perbezaan dan tiga tindakan beralasan.",
+      "objective": "Menjana idea kepentingan penggunaan sumber tenaga secara berhemah dan mengkomunikasikan pemerhatian tentang sumber tenaga boleh dibaharui serta tidak boleh dibaharui.",
+      "criterion": "Murid menghasilkan poster dengan tiga contoh setiap kategori, satu perbezaan berdasarkan kad fakta dan tiga tindakan penggunaan berhemah berserta alasan kepentingannya.",
       "phases": {
-        "engagement": "Guru tunjuk panel suria dan arang batu.",
-        "exploration": "Murid kelaskan kad sumber mengikut kebolehbaharuan.",
-        "explanation": "Guru bimbing perbandingan kategori dan kesan pembaziran.",
-        "elaboration": "Murid bina poster tiga tindakan dengan sebab.",
-        "evaluation": "Semak enam contoh, perbezaan dan tiga alasan."
+        "engagement": "Guru tunjuk gambar panel suria dan arang batu serta situasi lampu menyala tanpa digunakan.",
+        "exploration": "Murid teliti kad fakta enam sumber tenaga dan kelaskan tiga sumber boleh dibaharui serta tiga tidak boleh dibaharui.",
+        "explanation": "Guru bimbing murid membandingkan kebolehbaharuan dan membincangkan kepentingan mengurangkan pembaziran, memelihara sumber terhad dan mengurangkan kesan kepada alam sekitar.",
+        "elaboration": "Murid hasilkan poster dua kategori sumber tenaga dengan satu perbezaan serta tiga tindakan berhemah yang dikaitkan dengan kepentingannya; bentang kepada pasangan.",
+        "evaluation": "Semak enam contoh sumber, satu perbezaan dan tiga tindakan berserta alasan pada poster; murid jelaskan satu idea secara lisan."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk panel suria dan arang batu.",
+        "set_induksi": "Guru tunjuk gambar panel suria dan arang batu serta situasi lampu menyala tanpa digunakan.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid kelaskan kad sumber mengikut kebolehbaharuan."
+            "text": "Murid teliti kad fakta enam sumber tenaga dan kelaskan tiga sumber boleh dibaharui serta tiga tidak boleh dibaharui."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Guru bimbing perbandingan kategori dan kesan pembaziran."
+            "text": "Guru bimbing murid membandingkan kebolehbaharuan dan membincangkan kepentingan mengurangkan pembaziran, memelihara sumber terhad dan mengurangkan kesan kepada alam sekitar."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Murid bina poster tiga tindakan dengan sebab."
+            "text": "Murid hasilkan poster dua kategori sumber tenaga dengan satu perbezaan serta tiga tindakan berhemah yang dikaitkan dengan kepentingannya; bentang kepada pasangan."
           }
         ],
-        "penilaian": "Semak enam contoh, perbezaan dan tiga alasan.",
-        "penutup": "Murid rumus penggunaan berhemah mengurangkan pembaziran."
+        "penilaian": "Semak enam contoh sumber, satu perbezaan dan tiga tindakan berserta alasan pada poster; murid jelaskan satu idea secara lisan.",
+        "penutup": "Murid menyebut perbezaan dua kategori sumber tenaga dan satu kepentingan menggunakan tenaga secara berhemah."
       },
-      "closure": "Murid rumus penggunaan berhemah mengurangkan pembaziran.",
+      "closure": "Murid menyebut perbezaan dua kategori sumber tenaga dan satu kepentingan menggunakan tenaga secara berhemah.",
       "support": {
-        "bbm": "Kad sumber, kertas poster",
-        "pemulihan": "Carta kategori",
-        "pengayaan": "Banding kesan dua sumber",
-        "pak21": "Gallery walk",
-        "emk": "Kelestarian"
+        "bbm": "Kad fakta sumber tenaga, gambar situasi penggunaan elektrik, kertas poster",
+        "pemulihan": "Carta dua kategori dan kad tindakan pilihan.",
+        "pengayaan": "Cadangkan satu amalan berhemah di sekolah dan cara menilai keberkesanannya.",
+        "pak21": "Poster berpasangan dan pembentangan",
+        "emk": "Kelestarian alam sekitar dan kreativiti"
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "evidence": {
+        "7.2.2": "Tiga tindakan berhemah dengan alasan kepentingan, bukan senarai tindakan sahaja.",
+        "7.2.3": "Poster kreatif dua kategori, enam contoh dan perbezaan yang disokong kad fakta."
+      },
+      "academic_review_note": "Compared with full source SP text from crosswalk run 46206457760, separate evidence for both SP; approval and print recheck pending."
     }
   ]
 }
