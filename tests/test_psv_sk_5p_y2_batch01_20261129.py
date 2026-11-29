@@ -44,10 +44,10 @@ def candidate(record):
 
 
 class PSV5PBatch01(unittest.TestCase):
-    def test_eight_individual_draft_word_layouts(self):
+    def test_all_42_individual_draft_word_layouts(self):
         bank = json.loads(BANK.read_text(encoding="utf-8"))
         self.assertEqual(bank["status"], "QA_HOLD")
-        self.assertEqual([r["pdp"] for r in bank["records"]], list(range(1, 9)))
+        self.assertEqual([r["pdp"] for r in bank["records"]], list(range(1, 43)))
         unique = set()
         for record in bank["records"]:
             with self.subTest(pdp=record["pdp"]):
