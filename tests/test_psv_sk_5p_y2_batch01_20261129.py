@@ -12,6 +12,7 @@ from web.rph_5p_v5_layout import PHASE_KEYS, Palette, render_word
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK = ROOT / "audits/psv_sk_5p_y2_batch01_20261129.json"
+BANKS = (BANK, ROOT / "audits/psv_sk_5p_y3_20261129.json")
 PALETTE = Palette("F0E0CD", "F8F0E8", "F8F0E8", "BBA38A")
 
 
@@ -44,20 +45,26 @@ def candidate(record):
 
 
 class PSV5PBatch01(unittest.TestCase):
-    def test_all_42_individual_draft_word_layouts(self):
-        bank = json.loads(BANK.read_text(encoding="utf-8"))
+    def test_all_84_individual_draft_word_layouts(self):
+        for year, bank_path in zip((2, 3), BANKS):
+            with self.subTest(year=year):
+                self.check_bank(year, bank_path)
+
+    def check_bank(self, year, bank_path):
+        bank = json.loads(bank_path.read_text(encoding="utf-8"))
         self.assertEqual(bank["status"], "QA_HOLD")
         self.assertEqual([r["pdp"] for r in bank["records"]], list(range(1, 43)))
         unique = set()
         for record in bank["records"]:
             with self.subTest(pdp=record["pdp"]):
+                self.assertEqual(record["year"], year)
                 source, companion, raw = candidate(record)
                 self.assertEqual(set(companion["phases"]), set(PHASE_KEYS))
                 for phase in companion["phases"].values():
                     self.assertNotIn(phase, unique)
                     unique.add(phase)
                 word = render_word(source, companion, source_bytes=raw,
-                                   palette=PALETTE, subject_heading="PENDIDIKAN SENI VISUAL SK\nTAHUN 2")
+                                   palette=PALETTE, subject_heading=f"PENDIDIKAN SENI VISUAL SK\nTAHUN {year}")
                 doc = Document(io.BytesIO(word))
                 self.assertEqual(len(doc.tables), 1)
                 table = doc.tables[0]
@@ -71,7 +78,7 @@ class PSV5PBatch01(unittest.TestCase):
                 self.assertEqual(table.cell(17, 1).text, source["closure"])
                 self.assertEqual(table.cell(20, 0).text, "Refleksi")
                 self.assertFalse(table.cell(20, 1).text.strip())
-                self.assertIsNone(load_candidate(2, record["pdp"]))
+                self.assertIsNone(load_candidate(year, record["pdp"]))
                 text = "\n".join(c.text for row in table.rows for c in row.cells)
                 self.assertIsNone(re.search(r"\b(?:PdP|Lesson)\s*\d+\b|\bKumpulan\s+[AB]\b", text, re.I))
 
