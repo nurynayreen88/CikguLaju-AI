@@ -65,8 +65,8 @@ class MathWorksheetTests(unittest.TestCase):
     def test_year4_perkaitan_unit_masa_actual_catalog(self):
         source=Path(m.__file__).resolve().parents[1]/"worksheets/staging/math_t4_verified.json"
         catalog=json.loads(source.read_text())
-        self.assertEqual(catalog["unique_worksheet_count"],4)
-        self.assertEqual(catalog["mapped_pdp_count"],5)
+        self.assertEqual(catalog["unique_worksheet_count"],5)
+        self.assertEqual(catalog["mapped_pdp_count"],6)
         (self.path.parent/source.name).write_text(json.dumps(catalog))
         expected={"SK27-MATH-Y4-L066":"Mengaitkan dekad, abad dan tahun",
                   "SK27-MATH-Y4-L067":"Mengaitkan alaf dengan abad dan tahun"}
@@ -116,6 +116,27 @@ class MathWorksheetTests(unittest.TestCase):
             for bad in ({"topic":"Other"},{"standards":[{"sk":sk,"sp":"0.0.0"}]}):
                 with patch.object(m,"_read",return_value={**row,**bad}):
                     self.assertIsNone(m.resolve_math(4,unit,token))
+
+    def test_year4_tempoh_masa_only_pdp_064(self):
+        source=Path(m.__file__).resolve().parents[1]/"worksheets/staging/math_t4_verified.json"
+        catalog=json.loads(source.read_text())
+        (self.path.parent/source.name).write_text(json.dumps(catalog))
+        token="SK27-MATH-Y4-L064"
+        record,=[r for r in catalog["records"] if r["runtime_lesson"]==token]
+        unit="ma67e2b9dd273cf5d905b3bc8"
+        row={"available":True,"year":4,"subject":"MATH","unit":"u"+unit[1:],
+             "token":token,"topic":"Menentukan tempoh program dalam 24 jam",
+             "standards":[{"sk":"4.2","sp":"4.2.1"}]}
+        with patch.object(m,"_read",return_value=row):
+            self.assertEqual(m.resolve_math(4,unit,token),record)
+            with patch.object(m,"_pdf",return_value=b"%PDF-1.7") as pdf:
+                for kind,key in (("murid","student"),("skema","teacher_key")):
+                    self.assertIsNotNone(m.complete_math_pdf(4,unit,token,kind))
+                    asset=record[key]
+                    pdf.assert_called_with(asset["drive_file_id"],asset["sha256"],asset["size_bytes"])
+        with patch.object(m,"_read",return_value={**row,"token":"SK27-MATH-Y4-L063",
+                 "topic":"Menentukan tempoh antara dua waktu pada hari sama"}):
+            self.assertIsNone(m.resolve_math(4,unit,"SK27-MATH-Y4-L063"))
 
     def test_exact_mapping_only(self):
         rec=self.catalog["records"][0]

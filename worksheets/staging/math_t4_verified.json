@@ -232,8 +232,55 @@
         "printed_pages_reviewed": "147–151"
       },
       "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required; direct live identity and download still pending."
+    },
+    {
+      "title": "Menentukan tempoh program dalam 24 jam",
+      "worksheet_title": "Tempoh Masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.2",
+      "sp": "4.2.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 143–144 (PDF halaman 149–150; disemak).",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L064",
+      "student": {
+        "drive_file_id": "1SHH4KdQfgCejs1c1Kmk4_HdZOtF2qDS_",
+        "sha256": "2735f60dfc144b6238ff7360333f22bfe8fed8510989a214b2e87d0a6c10937f",
+        "size_bytes": 37626,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1L2mlLtk84CP1ur5phcp4lkVZ9xWYvjrS",
+        "sha256": "d2412255fab0c8f04d27eefc421e144cbbe33bbf78c3997fe55d2e3437953b8b",
+        "size_bytes": 36378,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 6,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "web_download_verified": false,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+        "unit_token_verified_from_source": true,
+        "deploy_id": "dep-dc5mggetlv9c739j0tlg"
+      },
+      "textbook_evidence": {
+        "drive_id": "14YFkZnDxLQA_OpFMpI_eJQCTjUfQRDtZ",
+        "printed_pages_reviewed": "143–144"
+      },
+      "dskp": {
+        "drive_id": "1PlzaW8HkIU2hkz_-QyetUy8o7cprJpW5",
+        "text": "Menentukan tempoh masa melibatkan unit jam dan minit dalam tempoh 24 jam."
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required. PdP 063 excluded because same-day scope; question 4 crosses midnight within 24 hours."
     }
   ],
-  "unique_worksheet_count": 4,
-  "mapped_pdp_count": 5
+  "unique_worksheet_count": 5,
+  "mapped_pdp_count": 6
 }
