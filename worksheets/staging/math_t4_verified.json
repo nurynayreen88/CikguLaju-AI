@@ -397,8 +397,50 @@
         "unit_token_verified_from_source": true
       },
       "release_gate": "Exact native unit, lesson, title and SK/SP required for all parts; direct live identity and download verification outstanding."
+    },
+    {
+      "title": "Penyelesaian masalah masa dan waktu",
+      "worksheet_title": "Selesaikan Masalah Masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.6",
+      "sp": "4.6.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 164–167 (PDF halaman 170–173; disemak).",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L072",
+      "student": {
+        "drive_file_id": "1AO8N-ZnaqVycGzK5-WQqW9ztQUYUT4iJ",
+        "sha256": "0d28a9df1ebb01c031913b5f79051f497f775cdf30238031c726a28a5827295d",
+        "size_bytes": 37745,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1wQ4AaxRz8kW5OoZxkTXBOtqyZO5VT87-",
+        "sha256": "c4d4425c1d3c64d58854e5bbcd77d12dea614ffa2da0613a6b3b177104bbda68",
+        "size_bytes": 36391,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 5,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+        "unit_token_verified_from_source": true
+      },
+      "textbook_evidence": {
+        "drive_id": "14YFkZnDxLQA_OpFMpI_eJQCTjUfQRDtZ",
+        "printed_pages_reviewed": "164–167"
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required. PdP 073 excluded pending targeted travel-duration worksheet."
     }
   ],
-  "unique_worksheet_count": 9,
-  "mapped_pdp_count": 8
+  "unique_worksheet_count": 10,
+  "mapped_pdp_count": 9
 }
