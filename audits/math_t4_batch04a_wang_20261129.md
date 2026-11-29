@@ -26,3 +26,6 @@ Use historical date explicitly; do not market as today's rate or change the alre
 
 ## Release gate
 All eleven original pairs reviewed for content; no Wang pair READY yet. First four pairs already stored in private Supabase with byte length and SHA-256 checks. All eleven keys still say Rujukan draf. Mata Wang Asing student sheet also says Sumber dalam draf; key contains editor note. PDF runtime/container unavailable during this audit, so no edited PDF generated. Preserve original assets; generate new versions with new hashes only after visual QA. Do not add unapproved records to verified runtime catalogue. Confirm source native unit/lesson/standards and actual authenticated download before marking end-to-end verified. No changes to RPH/RPT or production.
+
+## Approved decision — dated currency table
+Owner approved retaining the 27 November 2026 09:00 BNM middle-rate snapshot as historical worksheet data. Do not replace it dynamically or introduce live-rate polling. Label the exact observation date/time and mention that rates may change. Keep the corresponding answer key tied to this fixed table. This does not authorize publishing incomplete or unmatched PdP material.
