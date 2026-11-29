@@ -415,43 +415,44 @@
         "4.1.6"
       ],
       "title": "Padanan anak dan induk",
-      "objective": "Membandingkan ciri anak haiwan dengan induknya.",
-      "criterion": "Empat padanan, satu persamaan dan satu perbezaan.",
+      "objective": "Menjelaskan dengan contoh anak haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+      "criterion": "Murid mengelaskan empat pasangan gambar anak-induk kepada dua kumpulan dengan betul dan menerangkan satu contoh setiap kumpulan.",
       "phases": {
-        "engagement": "Guru tunjuk gambar bercampur.",
-        "exploration": "Padankan empat pasangan foto.",
-        "explanation": "Terangkan persamaan atau perbezaan bentuk.",
-        "elaboration": "Padankan berudu dan katak melalui carta.",
-        "evaluation": "Semak empat pasangan dan dua ciri."
+        "engagement": "Guru tunjuk gambar anak kucing bersama induk dan berudu bersama katak dewasa.",
+        "exploration": "Murid padankan gambar anak kucing, anak ayam, berudu dan ulat beluncas dengan induk masing-masing menggunakan kad fakta.",
+        "explanation": "Guru bimbing murid membandingkan bentuk anak dengan induknya dan mengelaskan pasangan kepada menyerupai atau tidak menyerupai.",
+        "elaboration": "Murid hasilkan carta dua lajur bagi empat pasangan serta terangkan satu persamaan dan satu perbezaan yang dapat dilihat.",
+        "evaluation": "Semak empat pengelasan individu dan penerangan satu contoh setiap kumpulan."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk gambar bercampur.",
+        "set_induksi": "Guru tunjuk gambar anak kucing bersama induk dan berudu bersama katak dewasa.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Padankan empat pasangan foto."
+            "text": "Murid padankan gambar anak kucing, anak ayam, berudu dan ulat beluncas dengan induk masing-masing menggunakan kad fakta."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Terangkan persamaan atau perbezaan bentuk."
+            "text": "Guru bimbing murid membandingkan bentuk anak dengan induknya dan mengelaskan pasangan kepada menyerupai atau tidak menyerupai."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Padankan berudu dan katak melalui carta."
+            "text": "Murid hasilkan carta dua lajur bagi empat pasangan serta terangkan satu persamaan dan satu perbezaan yang dapat dilihat."
           }
         ],
-        "penilaian": "Semak empat pasangan dan dua ciri.",
-        "penutup": "Murid rumus rupa sesetengah haiwan berubah ketika membesar."
+        "penilaian": "Semak empat pengelasan individu dan penerangan satu contoh setiap kumpulan.",
+        "penutup": "Murid nyatakan anak sesetengah haiwan menyerupai induk manakala rupa anak haiwan lain berbeza."
       },
-      "closure": "Murid rumus rupa sesetengah haiwan berubah ketika membesar.",
+      "closure": "Murid nyatakan anak sesetengah haiwan menyerupai induk manakala rupa anak haiwan lain berbeza.",
       "support": {
-        "bbm": "Foto haiwan, carta kitar hidup",
-        "pemulihan": "Gambar berlabel",
-        "pengayaan": "Banding dua peringkat"
+        "bbm": "Kad gambar kucing, ayam, katak dan rama-rama pada peringkat hidup yang sesuai",
+        "pemulihan": "Gunakan dua pasangan gambar dengan petunjuk bentuk.",
+        "pengayaan": "Kelaskan satu pasangan baharu berdasarkan gambar berlabel."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
     },
     {
       "year": 2,
@@ -957,43 +958,44 @@
         "9.1.3"
       ],
       "title": "Jejak aliran air",
-      "objective": "Menerangkan arah aliran air semula jadi.",
-      "criterion": "Tiga arah aliran dan satu rumusan.",
+      "objective": "Mengitlak arah aliran air semula jadi melalui pemerhatian aliran sungai dan air terjun.",
+      "criterion": "Murid melukis tiga anak panah arah aliran berdasarkan media dan menyatakan rumusan air mengalir dari aras tinggi ke aras rendah.",
       "phases": {
-        "engagement": "Guru tunjuk peta cerun.",
-        "exploration": "Susun kad sungai, air terjun dan kawasan rendah.",
-        "explanation": "Lukis anak panah aras tinggi ke rendah.",
-        "elaboration": "Semak dengan dulang condong dan sedikit air.",
-        "evaluation": "Semak tiga anak panah."
+        "engagement": "Guru tunjuk gambar sungai dan air terjun tanpa anak panah.",
+        "exploration": "Murid perhatikan dua klip pendek atau siri foto aliran sungai dan air terjun; tandakan lokasi aras tinggi dan rendah.",
+        "explanation": "Guru bimbing murid meneliti bukti arah gerakan air dalam media dan merumuskan aliran dari aras tinggi ke aras rendah.",
+        "elaboration": "Murid lengkapkan peta aliran ketiga, kemudian semak rumusan dengan model dulang condong yang dikendalikan guru.",
+        "evaluation": "Semak tiga anak panah dan satu rumusan berdasarkan bukti media."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk peta cerun.",
+        "set_induksi": "Guru tunjuk gambar sungai dan air terjun tanpa anak panah.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Susun kad sungai, air terjun dan kawasan rendah."
+            "text": "Murid perhatikan dua klip pendek atau siri foto aliran sungai dan air terjun; tandakan lokasi aras tinggi dan rendah."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Lukis anak panah aras tinggi ke rendah."
+            "text": "Guru bimbing murid meneliti bukti arah gerakan air dalam media dan merumuskan aliran dari aras tinggi ke aras rendah."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Semak dengan dulang condong dan sedikit air."
+            "text": "Murid lengkapkan peta aliran ketiga, kemudian semak rumusan dengan model dulang condong yang dikendalikan guru."
           }
         ],
-        "penilaian": "Semak tiga anak panah.",
-        "penutup": "Murid rumus air mengalir ke aras lebih rendah."
+        "penilaian": "Semak tiga anak panah dan satu rumusan berdasarkan bukti media.",
+        "penutup": "Murid nyatakan arah aliran semula jadi daripada aras tinggi ke aras rendah."
       },
-      "closure": "Murid rumus air mengalir ke aras lebih rendah.",
+      "closure": "Murid nyatakan arah aliran semula jadi daripada aras tinggi ke aras rendah.",
       "support": {
-        "bbm": "Peta cerun, dulang, air",
-        "pemulihan": "Anak panah pilihan",
-        "pengayaan": "Lakar peta baharu"
+        "bbm": "Klip atau siri foto sungai dan air terjun, peta cerun, dulang dan sedikit air",
+        "pemulihan": "Dua gambar dengan pilihan anak panah.",
+        "pengayaan": "Tafsir gambar cerun dan aliran baharu."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
     },
     {
       "year": 2,
