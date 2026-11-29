@@ -73,6 +73,24 @@ class PSVBridgeTests(unittest.TestCase):
                     self.assertIsNone(internal_label.search(rows["TAJUK"]))
                     self.assertEqual(plan["pdp"], pdp)
 
+    def test_all_210_source_rows_print_without_numbered_cross_references(self):
+        import re
+        pattern = re.compile(r"\b(?:PdP|Lesson)\s*[:#.-]?\s*\d+\b", re.I)
+        for year in range(2, 7):
+            for pdp in range(1, 43):
+                with self.subTest(year=year, pdp=pdp):
+                    state = {"subject": "PSV", "year": year, "lesson_no": pdp}
+                    row = psv.adapt_rows(state, {}, preview=True)
+                    self.assertTrue(row["AKTIVITI UTAMA"].startswith("Aktiviti 1\n"))
+                    self.assertIn("\n\nAktiviti 2\n", row["AKTIVITI UTAMA"])
+                    for field in ("SET INDUKSI", "AKTIVITI UTAMA", "PENTAKSIRAN",
+                                  "PENUTUP", "BAHAN BANTU MENGAJAR", "PEMULIHAN / PENGAYAAN"):
+                        self.assertIsNone(pattern.search(row[field]), field)
+                    self.assertEqual(psv.adapt_rows(dict(state, rph_reflection_mode="manual"),
+                                                    {}, preview=True)["REFLEKSI"], "")
+                    self.assertEqual(psv.adapt_rows(dict(state, rph_teacher_reflection="Catatan guru sendiri"),
+                                                    {}, preview=True)["REFLEKSI"], "Catatan guru sendiri")
+
     def test_release_status_match_is_exact_and_never_accepts_draft(self):
         self.assertTrue(psv._has_ready_status("**Status:** READY\n"))
         self.assertTrue(psv._has_ready_status("# Header\n**Status:** READY\n## Next"))
