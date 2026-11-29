@@ -109,7 +109,7 @@
       "theme": "Masa dan waktu",
       "sk": "4.1",
       "sp": "4.1.1",
-      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 139–142; halaman 139–140 disemak secara langsung.",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 139–142 (PDF halaman 145–148; disemak).",
       "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
       "runtime_unit_title": "Masa dan waktu",
       "runtime_lesson": "SK27-MATH-Y4-L062",
@@ -131,7 +131,7 @@
         "answer_key_match": true,
         "storage_integrity_verified": true,
         "web_download_verified": false,
-        "textbook_pages_verified": false,
+        "textbook_pages_verified": true,
         "runtime_identity_verified": false
       },
       "source_evidence": {
@@ -142,7 +142,8 @@
       },
       "textbook_evidence": {
         "drive_id": "14YFkZnDxLQA_OpFMpI_eJQCTjUfQRDtZ",
-        "printed_pages_reviewed": "139–140"
+        "printed_pages_reviewed": "139–142",
+        "pdf_pages_reviewed": "145–148"
       },
       "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required; direct live identity and download still pending."
     },
