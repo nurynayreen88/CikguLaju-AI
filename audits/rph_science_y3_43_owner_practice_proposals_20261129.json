@@ -730,43 +730,44 @@
         "3.3.1"
       ],
       "title": "Model awal pencernaan",
-      "objective": "Memerihalkan proses pencernaan makanan.",
-      "criterion": "Nyatakan maksud pencernaan dan dua perubahan di mulut.",
+      "objective": "Memerihalkan proses pencernaan makanan dari mulut hingga usus kecil secara ringkas.",
+      "criterion": "Murid menerangkan peranan mulut, perut dan usus kecil serta maksud pencernaan dengan tepat.",
       "phases": {
-        "engagement": "Guru tunjuk ilustrasi makanan sebelum dan selepas dikunyah.",
-        "exploration": "Murid banding model kertas besar dan cebisan sebagai analogi.",
-        "explanation": "Guru bezakan pemecahan fizikal daripada tindakan air liur menggunakan rajah.",
-        "elaboration": "Murid jelaskan batasan model kertas.",
-        "evaluation": "Semak maksud dan dua peranan mulut."
+        "engagement": "Guru tunjuk ilustrasi makanan sebelum dan selepas dikunyah serta rajah sistem pencernaan.",
+        "exploration": "Murid susun kad proses mengunyah dan bercampur air liur, penguraian lanjut di perut, dan pencernaan lanjut serta penyerapan di usus kecil.",
+        "explanation": "Guru terangkan makanan dipecahkan menjadi bahan lebih ringkas; penyerapan nutrien bukan proses pemecahan makanan. Gunakan rajah untuk membezakan kedua-duanya.",
+        "elaboration": "Murid jelaskan proses bagi satu contoh makanan menggunakan tiga kad organ, tanpa mendakwa semua pencernaan selesai di mulut.",
+        "evaluation": "Semak maksud pencernaan dan penerangan tiga bahagian mengikut fungsi."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk ilustrasi makanan sebelum dan selepas dikunyah.",
+        "set_induksi": "Guru tunjuk ilustrasi makanan sebelum dan selepas dikunyah serta rajah sistem pencernaan.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid banding model kertas besar dan cebisan sebagai analogi."
+            "text": "Murid susun kad proses mengunyah dan bercampur air liur, penguraian lanjut di perut, dan pencernaan lanjut serta penyerapan di usus kecil."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Guru bezakan pemecahan fizikal daripada tindakan air liur menggunakan rajah."
+            "text": "Guru terangkan makanan dipecahkan menjadi bahan lebih ringkas; penyerapan nutrien bukan proses pemecahan makanan. Gunakan rajah untuk membezakan kedua-duanya."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Murid jelaskan batasan model kertas."
+            "text": "Murid jelaskan proses bagi satu contoh makanan menggunakan tiga kad organ, tanpa mendakwa semua pencernaan selesai di mulut."
           }
         ],
-        "penilaian": "Semak maksud dan dua peranan mulut.",
-        "penutup": "Murid rumus pencernaan memecahkan makanan kepada bentuk lebih ringkas."
+        "penilaian": "Semak maksud pencernaan dan penerangan tiga bahagian mengikut fungsi.",
+        "penutup": "Murid rumus makanan diuraikan berperingkat supaya nutrien boleh diserap."
       },
-      "closure": "Murid rumus pencernaan memecahkan makanan kepada bentuk lebih ringkas.",
+      "closure": "Murid rumus makanan diuraikan berperingkat supaya nutrien boleh diserap.",
       "support": {
-        "bbm": "Ilustrasi, kertas, rajah",
-        "pemulihan": "Kad fungsi mulut",
-        "pengayaan": "Terangkan batasan analogi"
+        "bbm": "Rajah sistem pencernaan, kad organ dan kad proses",
+        "pemulihan": "Padankan tiga kad fungsi dengan rajah berlabel.",
+        "pengayaan": "Bezakan pencernaan daripada penyerapan melalui rajah."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
     },
     {
       "year": 3,
@@ -1090,43 +1091,44 @@
         "5.1.3"
       ],
       "title": "Susulan projek pembiakan",
-      "objective": "Membandingkan dua kaedah pembiakan tumbuhan melalui projek.",
-      "criterion": "Dua rekod bertarikh dan satu rumusan berdasarkan bukti mencukupi.",
+      "objective": "Mengitlak satu jenis tumbuhan boleh membiak melalui lebih daripada satu cara berdasarkan projek sebenar.",
+      "criterion": "Murid membandingkan dua kaedah bagi spesies sama, merekod dua pemerhatian bertarikh dan membuat rumusan jika bukti mencukupi.",
       "phases": {
-        "engagement": "Guru rujuk rekod projek sebenar.",
-        "exploration": "Murid perhatikan bahan tanaman bagi dua kaedah yang sesuai pada spesies sama.",
-        "explanation": "Banding rekod tanpa menyimpulkan sebelum cukup bukti.",
-        "elaboration": "Rancang pemerhatian berikutnya dan catat keadaan sebenar.",
-        "evaluation": "Semak rekod, sumber dan rumusan bersyarat."
+        "engagement": "Guru rujuk diari projek pembiakan spesies yang sama.",
+        "exploration": "Murid perhatikan contoh tanaman daripada dua kaedah yang telah dimulakan, misalnya cili melalui biji benih dan keratan batang jika bahan sesuai; rekod keadaan sebenar.",
+        "explanation": "Guru bimbing perbandingan bukti pertumbuhan, bukan sekadar kelangsungan hidup bahan asal.",
+        "elaboration": "Murid rancang pemerhatian berikutnya; jika kedua-dua kaedah berjaya, kaitkan bukti dengan pembiakan spesies sama.",
+        "evaluation": "Semak dua catatan bertarikh, jenis kaedah dan rumusan; jika belum cukup bukti, rekod status belum dapat dirumuskan."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru rujuk rekod projek sebenar.",
+        "set_induksi": "Guru rujuk diari projek pembiakan spesies yang sama.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid perhatikan bahan tanaman bagi dua kaedah yang sesuai pada spesies sama."
+            "text": "Murid perhatikan contoh tanaman daripada dua kaedah yang telah dimulakan, misalnya cili melalui biji benih dan keratan batang jika bahan sesuai; rekod keadaan sebenar."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Banding rekod tanpa menyimpulkan sebelum cukup bukti."
+            "text": "Guru bimbing perbandingan bukti pertumbuhan, bukan sekadar kelangsungan hidup bahan asal."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Rancang pemerhatian berikutnya dan catat keadaan sebenar."
+            "text": "Murid rancang pemerhatian berikutnya; jika kedua-dua kaedah berjaya, kaitkan bukti dengan pembiakan spesies sama."
           }
         ],
-        "penilaian": "Semak rekod, sumber dan rumusan bersyarat.",
-        "penutup": "Murid nyatakan dapatan setakat ini; projek diteruskan jika belum membiak."
+        "penilaian": "Semak dua catatan bertarikh, jenis kaedah dan rumusan; jika belum cukup bukti, rekod status belum dapat dirumuskan.",
+        "penutup": "Murid nyatakan dapatan sebenar dan teruskan projek jika bukti belum mencukupi."
       },
-      "closure": "Murid nyatakan dapatan setakat ini; projek diteruskan jika belum membiak.",
+      "closure": "Murid nyatakan dapatan sebenar dan teruskan projek jika bukti belum mencukupi.",
       "support": {
-        "bbm": "Tanaman sesuai, diari",
-        "pemulihan": "Templat catatan",
-        "pengayaan": "Banding faktor penjagaan"
+        "bbm": "Tanaman spesies sama, label dua kaedah, diari",
+        "pemulihan": "Templat catatan bertarikh dan gambar.",
+        "pengayaan": "Banding faktor penjagaan tanpa mengubah lebih daripada satu faktor serentak."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
     },
     {
       "year": 3,
@@ -1450,43 +1452,44 @@
         "7.1.3"
       ],
       "title": "Air garam dan objek",
-      "objective": "Menjelaskan cara meningkatkan ketumpatan air.",
-      "criterion": "Satu kaedah dan bukti perubahan kedudukan objek.",
+      "objective": "Menyelesaikan masalah menjadikan air lebih tumpat supaya objek ujian yang sesuai boleh timbul.",
+      "criterion": "Murid mencadangkan satu kaedah, merekod dua hasil ujian dan menjelaskan hubungan garam terlarut dengan ketumpatan air.",
       "phases": {
-        "engagement": "Guru tunjuk bekas air biasa dan air garam.",
-        "exploration": "Murid uji objek sesuai yang sama dalam kedua-dua bekas.",
-        "explanation": "Banding hasil dan terangkan garam terlarut meningkatkan ketumpatan air.",
-        "elaboration": "Tambah garam secara berperingkat dengan bimbingan dan rekod hasil.",
-        "evaluation": "Semak bukti tanpa merasa larutan."
+        "engagement": "Guru kemukakan masalah objek yang tenggelam dalam air biasa.",
+        "exploration": "Murid uji objek sama dalam air biasa, kemudian dalam larutan garam yang disediakan guru; rekod kedudukan objek.",
+        "explanation": "Guru bimbing murid menjelaskan garam terlarut menambah ketumpatan air; keputusan timbul bergantung pada ketumpatan relatif objek.",
+        "elaboration": "Murid cadangkan jumlah garam yang berbeza secara berperingkat, uji dengan bimbingan dan rekod perubahan tanpa merasa larutan.",
+        "evaluation": "Semak cadangan, dua hasil dan alasan berdasarkan rekod; terima hasil yang belum timbul sebagai bukti ujian."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk bekas air biasa dan air garam.",
+        "set_induksi": "Guru kemukakan masalah objek yang tenggelam dalam air biasa.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid uji objek sesuai yang sama dalam kedua-dua bekas."
+            "text": "Murid uji objek sama dalam air biasa, kemudian dalam larutan garam yang disediakan guru; rekod kedudukan objek."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Banding hasil dan terangkan garam terlarut meningkatkan ketumpatan air."
+            "text": "Guru bimbing murid menjelaskan garam terlarut menambah ketumpatan air; keputusan timbul bergantung pada ketumpatan relatif objek."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Tambah garam secara berperingkat dengan bimbingan dan rekod hasil."
+            "text": "Murid cadangkan jumlah garam yang berbeza secara berperingkat, uji dengan bimbingan dan rekod perubahan tanpa merasa larutan."
           }
         ],
-        "penilaian": "Semak bukti tanpa merasa larutan.",
-        "penutup": "Murid rumus ketumpatan air boleh meningkat apabila garam dilarutkan."
+        "penilaian": "Semak cadangan, dua hasil dan alasan berdasarkan rekod; terima hasil yang belum timbul sebagai bukti ujian.",
+        "penutup": "Murid rumus air boleh menjadi lebih tumpat apabila garam dilarutkan, tetapi tidak semua objek akan timbul."
       },
-      "closure": "Murid rumus ketumpatan air boleh meningkat apabila garam dilarutkan.",
+      "closure": "Murid rumus air boleh menjadi lebih tumpat apabila garam dilarutkan, tetapi tidak semua objek akan timbul.",
       "support": {
-        "bbm": "Air, garam, bekas, objek",
-        "pemulihan": "Jadual hasil bergambar",
-        "pengayaan": "Banding kepekatan berbeza"
+        "bbm": "Air, garam, bekas, objek sesuai, jadual ujian",
+        "pemulihan": "Kad langkah bergambar dan jadual hasil.",
+        "pengayaan": "Cadang ujian perbandingan dua kepekatan dengan objek sama."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
     },
     {
       "year": 3,
