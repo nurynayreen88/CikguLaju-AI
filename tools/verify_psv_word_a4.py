@@ -85,8 +85,8 @@ def run(output_path: Path, *, batch_size: int = 25) -> dict:
                 else:
                     result['not_one_page'].append({'year': year, 'pdp': pdp, 'pages': len(pages), 'A4': a4})
                 text = '\n'.join(p.extract_text() or '' for p in pages)
-                if f'PdP {pdp:03d}' not in text or f'TAHUN {year}' not in text:
-                    result['errors'].append({'year': year, 'pdp': pdp, 'stage': 'Text fidelity', 'error': 'Title lost'})
+                if f'PdP {pdp:03d}' in text or f'TAHUN {year}' not in text:
+                    result['errors'].append({'year': year, 'pdp': pdp, 'stage': 'Text fidelity', 'error': 'Year missing or internal PdP printed'})
                 if 'DRAF SEMAK' in text:
                     result['errors'].append({'year': year, 'pdp': pdp, 'stage': 'Internal status leakage', 'error': 'DRAF label'})
             except Exception as exc:
