@@ -1,0 +1,127 @@
+{
+  "scope": "PSV SK KSSR Tahun 2, PdP 001–008",
+  "status": "QA_HOLD",
+  "review": "Adaptasi 5P khusus berdasarkan RPH biasa, cadangan PAK21/EMK perlu semakan; tidak mengubah sumber atau RPT.",
+  "records": [
+    {
+      "year": 2,
+      "pdp": 1,
+      "source_path": "rph_standalone/psv/year2/lesson_001.md",
+      "git_blob_sha": "86dd250d438f59d1cf53cfd29ecb0492e9ec73a2",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru menunjukkan karya Kami Suka Sayur dan sayur sebenar; murid meneka bentuk yang boleh dilukis.",
+        "exploration": "Murid memerhati timun, lobak dan labu air; mencuba garisan lurus, melengkung dan beralun pada kertas.",
+        "explanation": "Guru merujuk BT ms 6–7; murid menamakan rupa organik dan garisan selari berdasarkan contoh.",
+        "elaboration": "Murid melakar tiga rupa sayur dan menghasilkan dua sampel menggunakan pensel warna dan oil pastel; banding jarak garisan.",
+        "evaluation": "Murid melengkapkan kad bahasa seni dan mencatat beza dua media; guru menyemak dua sampel, rupa dan imbangan."
+      },
+      "support_proposal": "PAK21: Banding sampel secara berpasangan. EMK: Kreativiti dan inovasi; nilai menghargai hasil."
+    },
+    {
+      "year": 2,
+      "pdp": 2,
+      "source_path": "rph_standalone/psv/year2/lesson_002.md",
+      "git_blob_sha": "660a1016868eee365e40d85cdbbb15217744fb1c",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru memaparkan lakaran sayur; murid memilih susunan yang menunjukkan ruang hadapan dan belakang.",
+        "exploration": "Murid mencuba garisan selari dengan pensel warna dan oil pastel pada helaian kecil.",
+        "explanation": "Guru merujuk BT ms 8–9 dan membimbing murid menerangkan beza garisan beralun, lurus dan melengkung.",
+        "elaboration": "Murid menghasilkan dua lakaran timun dan lobak, memilih media serta menyusun rupa mengikut ruang.",
+        "evaluation": "Guru menyemak dua percubaan dan lakaran berlabel; murid menerangkan sebab memilih media dan susunan."
+      },
+      "support_proposal": "PAK21: Perbincangan berpasangan tentang pilihan media. EMK: Kreativiti dan inovasi."
+    },
+    {
+      "year": 2,
+      "pdp": 3,
+      "source_path": "rph_standalone/psv/year2/lesson_003.md",
+      "git_blob_sha": "a9d4e64ecef1dcc036bdd56b4a01bd2a18614c5d",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru menunjukkan karya Garis di Sana, Garis di Sini; murid mencari tiga rupa sayur.",
+        "exploration": "Murid mencuba tiga jenis garisan selari dalam bentuk kecil dan menguji ruang antara garisan.",
+        "explanation": "Guru menggunakan BT ms 8–9 untuk menunjukkan cara mengisi rupa sayur dan menonjolkan ruang hadapan-belakang.",
+        "elaboration": "Murid menghasilkan karya timun, lobak dan labu air menggunakan garisan selari secara terkawal.",
+        "evaluation": "Guru menyemak tiga rupa, tiga jenis garisan, imbangan dan keselamatan; murid menunjukkan dua ciri teknik dalam karya."
+      },
+      "support_proposal": "PAK21: Perkongsian teknik dengan rakan. EMK: Kreativiti dan inovasi; keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 4,
+      "source_path": "rph_standalone/psv/year2/lesson_004.md",
+      "git_blob_sha": "be4bfc570d62e3b708d619267166c222f2b642c2",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid melihat semula karya Garis di Sana, Garis di Sini dan mengenal pasti bahagian yang perlu dikemas.",
+        "exploration": "Murid membanding kedudukan labu air dan lobak serta mencuba kedudukan kad bingkai.",
+        "explanation": "Guru merujuk BT ms 9 dan membimbing penerangan rupa organik, ruang dan imbangan.",
+        "elaboration": "Murid memperkemas garisan, membingkai hasil dan bertukar ulasan dengan rakan.",
+        "evaluation": "Guru menilai kemasan; murid mengulas dua unsur seni, satu kekuatan dan satu cadangan pembaikan."
+      },
+      "support_proposal": "PAK21: Apresiasi rakan sebaya. EMK: Nilai menghargai karya dan menerima pandangan."
+    },
+    {
+      "year": 2,
+      "pdp": 5,
+      "source_path": "rph_standalone/psv/year2/lesson_005.md",
+      "git_blob_sha": "f0cc76f01a4c4deb1608d0ca29998c5ed9824c93",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru memperlihatkan bekas air bersih dan corak hiasan; murid meneka cara motif berulang terbentuk.",
+        "exploration": "Murid melipat kertas dua dan tiga kali serta mencuba guntingan motif dengan gunting tumpul.",
+        "explanation": "Guru merujuk BT ms 14–15; murid menerangkan pengulangan rupa, kontra dan harmoni daripada sampel.",
+        "elaboration": "Murid membanding dua corak untuk Bekas Air Comel dan memilih kombinasi warna serta hiasan luar bekas.",
+        "evaluation": "Guru menyemak dua sampel lipatan dan amalan keselamatan; murid memberikan satu sebab pilihan warna."
+      },
+      "support_proposal": "PAK21: Banding dua sampel secara berpasangan. EMK: Kreativiti dan kebersihan."
+    },
+    {
+      "year": 2,
+      "pdp": 6,
+      "source_path": "rph_standalone/psv/year2/lesson_006.md",
+      "git_blob_sha": "bd46b667c8cf795d236214eb66c86711f82c8d83",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru menunjukkan bekas air dan dua contoh susunan motif; murid memilih corak yang sesuai mengelilinginya.",
+        "exploration": "Murid mencuba motif potongan serta menguji ukuran dan susunan pada kertas warna.",
+        "explanation": "Guru merujuk BT ms 16–17; murid menerangkan urutan lipat, gunting dan tampal serta harmoni warna.",
+        "elaboration": "Murid merancang dua lakaran corak, mencuba tampalan dan memilih ukuran sesuai untuk luar bekas.",
+        "evaluation": "Guru menyemak dua lakaran dan satu motif potongan; murid menerangkan pilihan susunan."
+      },
+      "support_proposal": "PAK21: Perbincangan pilihan motif. EMK: Kreativiti dan inovasi; kebersihan."
+    },
+    {
+      "year": 2,
+      "pdp": 7,
+      "source_path": "rph_standalone/psv/year2/lesson_007.md",
+      "git_blob_sha": "9371132fff58e2f642607d43387702877d9c2143",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru menunjukkan contoh Bekas Air Comel dan murid mengenal pasti motif yang diulang.",
+        "exploration": "Murid mencuba lipatan dua kali, guntingan motif selamat dan kedudukan tampalan pada kertas.",
+        "explanation": "Guru merujuk BT ms 16–17 dan menerangkan cara mengekalkan pengulangan serta fungsi bekas.",
+        "elaboration": "Murid menghias luar bekas air bersih dengan motif berulang dan mengukuh tampalan menggunakan pita kalis air.",
+        "evaluation": "Guru menyemak dua motif berulang, kekukuhan tampalan, fungsi dan kemasan; murid menunjukkan hasil."
+      },
+      "support_proposal": "PAK21: Perkongsian cara kemasan. EMK: Kreativiti, kebersihan dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 8,
+      "source_path": "rph_standalone/psv/year2/lesson_008.md",
+      "git_blob_sha": "d02b0df873c563f3494f54a1debe536390cd2b5b",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid memeriksa Bekas Air Comel sendiri dan mengenal pasti tampalan longgar atau susunan kurang kemas.",
+        "exploration": "Murid membanding hiasan rakan dari segi rupa, harmoni dan kontra warna.",
+        "explanation": "Guru merujuk BT ms 17; murid menerangkan pengulangan motif dan tujuan perlindungan tampalan.",
+        "elaboration": "Murid memperkemas bahagian luar bekas, mengukuh hiasan dan menyediakan ulasan karya.",
+        "evaluation": "Guru menyemak kemasan; murid menyatakan dua istilah seni serta satu pembaikan yang dibuat atau dicadangkan."
+      },
+      "support_proposal": "PAK21: Ulasan rakan sebaya. EMK: Menghargai karya dan menjaga kebersihan."
+    }
+  ]
+}
