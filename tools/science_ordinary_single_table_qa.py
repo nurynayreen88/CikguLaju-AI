@@ -46,7 +46,7 @@ def render_word(s,*,raw,palette,profile):
     pr.append(mar)
     for row in t.rows:row._tr.get_or_add_trPr().append(_element("cantSplit"))
     def put(cell,value,*,bold=False,fill=None,size=9,center=False,activity=False):
-        cell.text="";cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+        cell.paragraphs[0].clear();cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
         if fill:cell._tc.get_or_add_tcPr().append(_element("shd",fill=fill,val="clear"))
         lines=activity_lines(value) if activity else [(x,bold) for x in value.split("\n")]
         for i,(line,strong) in enumerate(lines):
