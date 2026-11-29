@@ -80,6 +80,8 @@ def _candidate_content_hash(root):
     """Lock reviewed 210 RPH and five RPT CSVs to a specific immutable revision."""
     root = Path(root)
     digest = hashlib.sha256()
+    digest.update(STANDARD_DESCRIPTIONS.encode("utf-8") + bytes([0]))
+    digest.update((root / STANDARD_DESCRIPTIONS).read_bytes() + bytes([0]))
     for year in range(2, 7):
         source_paths = [
             Path("rpt_2027") / "psv" / f"RPT_PSV_Tahun_{year}_2027_DRAF.csv"
@@ -257,6 +259,31 @@ def load_candidate(year, pdp, *, preview=False, root=ROOT):
     }
 
 
+def _print_source_text(value):
+    """Replace internal numbered cross-references without modifying source records."""
+    return re.sub(r"\b(?:PdP|Lesson)\s*[:#.-]?\s*\d+(?:\s*[–-]\s*\d+)?\b",
+                  "sesi berkaitan", value, flags=re.I)
+
+
+def _reflection(state, plan, previous):
+    """Keep teacher text verbatim; use lesson-specific evidence for auto reflection."""
+    manual = state.get("rph_teacher_reflection")
+    if isinstance(manual, str) and manual.strip():
+        return manual
+    if str(state.get("rph_reflection_mode") or "").casefold() == "manual":
+        return ""
+    old = str(previous or "").strip()
+    if old and not re.search(r"murid (?:mencapai|menguasai) (?:objektif|kriteria kejayaan)", old, re.I):
+        return old
+    for value in (plan["evidence"], plan["objective"], plan["standard_descriptions"]["sp"]):
+        text = " ".join(_print_source_text(value).split()).rstrip(". ")
+        for candidate in [text] + re.split(r"\s+·\s+|\s*\|\s*|;\s+|(?<=\.)\s+(?=[A-Z])", text):
+            target = re.sub(r"^\d+(?:\.\d+)+\s*[—–:-]?\s*", "", candidate).rstrip(". ")
+            if 18 <= len(target) <= 145 and not re.search(r"mengikut SP|fokus pembelajaran|mencapai objektif", target, re.I):
+                return "Pencapaian murid dinilai berdasarkan: " + target + "."
+    return old
+
+
 def adapt_rows(state, rows, *, preview=False, root=ROOT):
     if not isinstance(state, dict) or not isinstance(rows, dict):
         return rows
@@ -283,12 +310,13 @@ def adapt_rows(state, rows, *, preview=False, root=ROOT):
         "STANDARD PEMBELAJARAN": plan["standard_descriptions"]["sp"].replace(" · ", "\n"),
         "OBJEKTIF PEMBELAJARAN": plan["objective"],
         "KRITERIA KEJAYAAN": plan["evidence"],
-        "SET INDUKSI": s["set induksi"],
-        "AKTIVITI UTAMA": "Aktiviti 1 — " + s["aktiviti 1"] + "\n\nAktiviti 2 — " + s["aktiviti 2"],
-        "PENTAKSIRAN": s["pbd"],
-        "PENUTUP": s["penutup"],
-        "BAHAN BANTU MENGAJAR": plan["materials"],
-        "PEMULIHAN / PENGAYAAN": plan["differentiation"],
+        "SET INDUKSI": _print_source_text(s["set induksi"]),
+        "AKTIVITI UTAMA": "Aktiviti 1\n" + _print_source_text(s["aktiviti 1"]) + "\n\nAktiviti 2\n" + _print_source_text(s["aktiviti 2"]),
+        "REFLEKSI": _reflection(state, plan, rows.get("REFLEKSI")),
+        "PENTAKSIRAN": _print_source_text(s["pbd"]),
+        "PENUTUP": _print_source_text(s["penutup"]),
+        "BAHAN BANTU MENGAJAR": _print_source_text(plan["materials"]),
+        "PEMULIHAN / PENGAYAAN": _print_source_text(plan["differentiation"]),
     })
     return result
 
