@@ -54,6 +54,20 @@ class PSVBridgeTests(unittest.TestCase):
             self.assertEqual(out["BAHAN BANTU MENGAJAR"], plan["materials"])
             self.assertIsNone(psv.load_candidate(5, pdp))
 
+    def test_all_210_print_titles_omit_internal_lesson_and_group_labels(self):
+        import re
+        internal_label = re.compile(r"\b(?:PdP|Lesson)\s*[:#.-]?\s*\d+\b|\bKumpulan\s+[AB]\b", re.I)
+        for year in range(2, 7):
+            for pdp in range(1, 43):
+                with self.subTest(year=year, pdp=pdp):
+                    state = {"subject": "PSV", "year": f"Tahun {year}", "lesson_no": pdp}
+                    plan = psv.load_candidate(year, pdp, preview=True)
+                    self.assertIsNotNone(plan)
+                    rows = psv.adapt_rows(state, {}, preview=True)
+                    self.assertEqual(rows["TAJUK"], plan["title"])
+                    self.assertIsNone(internal_label.search(rows["TAJUK"]))
+                    self.assertEqual(plan["pdp"], pdp)
+
     def test_release_status_match_is_exact_and_never_accepts_draft(self):
         self.assertTrue(psv._has_ready_status("**Status:** READY\n"))
         self.assertTrue(psv._has_ready_status("# Header\n**Status:** READY\n## Next"))
