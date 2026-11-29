@@ -155,16 +155,16 @@
       "native_title": "Haiwan — Mengelaskan haiwan berdasarkan cara pembiakan.",
       "source_draft_path": "audits/rph_5p_science_y2_26_split_sp_drafts_20261128.json",
       "source_draft_blob": "8ac44fe108dc8f8ed8ac99a9878074f455ab9ce4",
-      "review_note": "Preserve original topic-specific induction, activities, assessment and closure; improve only vague objective/criteria and support where necessary. Preserve original text in QA comparison.",
+      "review_note": "Pinned ordinary source artifact 15262705504: original criteria 4 of 5 items, original four activities retained. Reconcile 5P assessment (previous 6 of 8) with revised common criterion 4 of 5 and one reason. Original ordinary activities remain unchanged.",
       "objective": "Mengelaskan haiwan mengikut cara pembiakan dan memberikan alasan bagi satu pengelasan.",
       "criterion": "Murid mengelaskan sekurang-kurangnya empat daripada lima contoh haiwan dengan betul serta memberikan satu alasan.",
-      "closure": "Murid mengelaskan satu kad baharu dan memberi contoh haiwan bagi setiap cara pembiakan.",
+      "closure": "Murid menyebut semula dua cara haiwan membiak dan memberi satu contoh bagi setiap cara.\nGuru membuat semakan cepat menggunakan dua gambar haiwan baharu; murid menunjukkan kategori bertelur atau melahirkan anak dan guru membetulkan salah konsep jika ada.",
       "phases": {
-        "engagement": "Guru tunjuk gambar itik dan kambing; murid sebut perbezaan cara membiak.",
-        "exploration": "Murid asingkan lapan kad secara berpasangan berdasarkan maklumat pembiakan.",
-        "explanation": "Guru semak kriteria bertelur atau melahirkan anak, bukan tempat hidup.",
-        "elaboration": "Murid tukar set kad dengan rakan dan jelaskan satu padanan.",
-        "evaluation": "Murid lengkapkan carta lapan haiwan; sekurang-kurangnya enam tepat."
+        "engagement": "Guru tunjuk gambar ayam dengan anak ayam dan kucing dengan anak kucing; murid banding cara haiwan membiak.",
+        "exploration": "Murid perhatikan kad gambar haiwan dan mengelaskan kad kepada haiwan bertelur atau melahirkan anak dalam kumpulan kecil.",
+        "explanation": "Murid melabel kedua-dua kumpulan dan menerangkan asas pengelasan; guru membetulkan salah konsep berdasarkan fakta.",
+        "elaboration": "Murid mengelaskan satu contoh baharu dan mempertahankan keputusan menggunakan maklumat cara pembiakannya.",
+        "evaluation": "Murid mengelaskan lima contoh haiwan secara individu; guru semak sekurang-kurangnya empat padanan tepat dan satu alasan."
       },
       "ordinary_rph_proposal": {
         "set_induksi": "Guru tunjuk gambar itik dan kambing; murid sebut perbezaan cara membiak.",
