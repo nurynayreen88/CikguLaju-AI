@@ -16,7 +16,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Selaraskan dua pemerhatian dalam objektif/penilaian asal dengan kriteria; kekalkan aktiviti span dan kertas.",
       "objective": "Merekod dua perubahan yang boleh dilihat atau disentuh selepas bahan dibasahkan.",
-      "criterion": "Guru menyemak dua catatan perubahan dan deria yang sesuai.",
+      "criterion": "Murid merekod dua perubahan selepas bahan dibasahkan dan menyatakan deria yang sesuai.",
       "closure": "Murid membandingkan perubahan yang berlaku pada kedua-dua bahan.",
       "phases": {
         "engagement": "Guru menunjukkan kertas kering dan lembap. Murid menyebut perbezaan yang dapat dilihat.",
@@ -63,7 +63,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Selaraskan bilangan pengelasan dengan tugasan asal; kekalkan bahan pengelasan sebenar.",
       "objective": "Mengelaskan enam objek kepada dua kumpulan dan menyatakan ciri sepunya bagi setiap kumpulan.",
-      "criterion": "Guru menyemak enam kedudukan dan dua label kumpulan serta satu alasan.",
+      "criterion": "Murid mengelaskan enam objek kepada dua kumpulan, melabel kedua-dua kumpulan dan memberi satu alasan berdasarkan ciri sepunya.",
       "closure": "Murid menjelaskan bagaimana set objek yang sama boleh dikelaskan mengikut saiz.",
       "phases": {
         "engagement": "Guru menunjukkan pembaris plastik dan kad. Murid menyebut satu perbezaan bahan.",
@@ -110,7 +110,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Gantikan ukuran generik dan rujukan buku teks tidak disahkan dengan tiga bacaan cm dalam rancangan asal.",
       "objective": "Mengukur tiga jalur kad dan merekod setiap bacaan dalam sentimeter.",
-      "criterion": "Guru menyemak titik mula, tiga bacaan dan unit cm.",
+      "criterion": "Murid merekod tiga bacaan panjang dalam cm dengan pembaris bermula pada sifar.",
       "closure": "Murid menjelaskan perbezaan antara anggaran dan ukuran.",
       "phases": {
         "engagement": "Guru menunjukkan dua jalur. Murid menganggar jalur yang lebih panjang.",
@@ -155,9 +155,9 @@
       "native_title": "Haiwan — Mengelaskan haiwan berdasarkan cara pembiakan.",
       "source_draft_path": "audits/rph_5p_science_y2_26_split_sp_drafts_20261128.json",
       "source_draft_blob": "8ac44fe108dc8f8ed8ac99a9878074f455ab9ce4",
-      "review_note": "Kekalkan set induksi ayam/kucing dan penutup asal; perincikan aktiviti pengelasan dan sokongan.",
-      "objective": "Kelaskan enam daripada lapan haiwan dengan betul mengikut cara membiak.",
-      "criterion": "Murid lengkapkan carta lapan haiwan; sekurang-kurangnya enam tepat.",
+      "review_note": "Preserve original topic-specific induction, activities, assessment and closure; improve only vague objective/criteria and support where necessary. Preserve original text in QA comparison.",
+      "objective": "Mengelaskan haiwan mengikut cara pembiakan dan memberikan alasan bagi satu pengelasan.",
+      "criterion": "Murid mengelaskan sekurang-kurangnya empat daripada lima contoh haiwan dengan betul serta memberikan satu alasan.",
       "closure": "Murid mengelaskan satu kad baharu dan memberi contoh haiwan bagi setiap cara pembiakan.",
       "phases": {
         "engagement": "Guru tunjuk gambar itik dan kambing; murid sebut perbezaan cara membiak.",
@@ -195,7 +195,13 @@
       "source_opening_plan_preserved": false,
       "textbook_pages": "38",
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "preserve_original_fields": [
+        "SET INDUKSI",
+        "AKTIVITI UTAMA",
+        "PENTAKSIRAN",
+        "PENUTUP"
+      ]
     },
     {
       "year": 2,
@@ -365,7 +371,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Kembalikan pemerhatian dan bahan khusus rancangan pembukaan.",
       "objective": "Merekod tiga ciri dua objek dan menyatakan deria bagi setiap pemerhatian.",
-      "criterion": "Semak tiga catatan individu dan padanan deria pada kad. Minta murid menunjukkan cara mereka mendapat satu pemerhatian.",
+      "criterion": "Murid merekod tiga ciri daripada dua objek dan memadankan deria bagi setiap catatan.",
       "closure": "Murid menerangkan bagaimana dua deria memberikan maklumat yang berbeza tentang span.",
       "phases": {
         "engagement": "Guru menunjukkan dua objek. Murid menyatakan perkara yang boleh diperhatikan dengan mata.",
@@ -412,7 +418,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Selaraskan bilangan objek serta kriteria dengan pengelasan asal.",
       "objective": "Mengelaskan enam kad objek mengikut satu ciri yang boleh dilihat dan melabel kedua-dua kumpulan.",
-      "criterion": "Semak enam kad dan dua label. Minta murid menjelaskan ciri sepunya yang digunakan.",
+      "criterion": "Murid mengelaskan enam kad, melabel dua kumpulan dan menyatakan ciri sepunya yang digunakan.",
       "closure": "Murid menunjukkan bagaimana kad yang sama boleh dikelaskan semula menggunakan ciri lain.",
       "phases": {
         "engagement": "Guru menunjukkan kad dengan warna sama tetapi bentuk berlainan. Murid menyebut satu persamaan dan satu perbezaan.",
@@ -459,7 +465,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Gunakan bacaan dan teknik ukuran khusus rancangan asal, tanpa tempoh tetap.",
       "objective": "Mengukur panjang tiga jalur dengan pembaris dan merekod bacaan dalam sentimeter.",
-      "criterion": "Perhatikan cara memegang pembaris dan semak ketiga-tiga ukuran dengan nilai yang telah guru ukur.",
+      "criterion": "Murid merekod tiga ukuran dalam cm menggunakan pembaris dengan teknik yang betul.",
       "closure": "Murid menerangkan mengapa ukuran perlu bermula pada tanda sifar.",
       "phases": {
         "engagement": "Guru menunjukkan dua jalur. Murid menganggar jalur yang lebih panjang.",
@@ -506,7 +512,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Kembalikan konteks dan evidens inferens asal, bukan kriteria 4/5 generik.",
       "objective": "Menulis satu pemerhatian dan dua inferens munasabah tentang situasi yang sama.",
-      "criterion": "Semak kad individu. Pemerhatian mestilah dapat dilihat dan kedua-dua inferens mesti menerangkan pemerhatian yang sama.",
+      "criterion": "Murid menyatakan satu pemerhatian yang dapat dilihat dan dua inferens munasabah yang menerangkan pemerhatian tersebut.",
       "closure": "Murid mencadangkan maklumat tambahan yang boleh membantu mereka membezakan dua kemungkinan punca.",
       "phases": {
         "engagement": "Guru menunjukkan gambar lopak di bawah paip. Murid menyatakan perkara yang dapat dilihat dalam gambar.",
@@ -553,7 +559,7 @@
       "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
       "review_note": "Kekalkan ramalan berasaskan pemerhatian dalam rancangan asal.",
       "objective": "Meramal dua kedudukan seterusnya dalam pola dan menerangkan asas ramalan.",
-      "criterion": "Semak dua bentuk yang diramal dan alasan yang merujuk turutan berulang.",
+      "criterion": "Murid meramal dua bentuk seterusnya dan menerangkan alasan berdasarkan turutan berulang.",
       "closure": "Murid menyebut petunjuk yang digunakan untuk membuat ramalan dan membandingkannya dengan sambungan sebenar.",
       "phases": {
         "engagement": "Guru menunjukkan pola warna dengan dua ruang terakhir ditutup. Murid menyebut turutan yang telah diperhatikan.",
@@ -754,7 +760,7 @@
       "native_title": "Tumbuhan — Memberi contoh tumbuhan bagi setiap cara pembiakan.",
       "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
       "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
-      "review_note": "Nyatakan kaedah pembiakan dan contoh tumbuhan yang sesuai berdasarkan rujukan.",
+      "review_note": "Confirmed pinned source defect: BBM, PBD and closure refer to animals laying eggs/giving birth instead of plant reproduction. Replace those wrong-topic fields with source-matched plant activities.",
       "objective": "Memberi contoh tumbuhan bagi setiap cara pembiakan yang dipelajari.",
       "criterion": "Lima daripada enam padanan tepat.",
       "closure": "Murid padankan satu tumbuhan tambahan dengan cara pembiakan yang sesuai.",
@@ -794,7 +800,8 @@
       "source_opening_plan_preserved": false,
       "textbook_pages": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "confirmed_cross_topic_source_defect": true
     },
     {
       "year": 3,
