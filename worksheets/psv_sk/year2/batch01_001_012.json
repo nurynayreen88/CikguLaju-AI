@@ -1,0 +1,499 @@
+{
+  "scope": "PSV KSSR SK Tahun 2 PdP 001–012",
+  "status": "DRAFT_CONTENT_QA_HOLD",
+  "layout_contract": "Matematik Batch 03; one student set <=2 A4 pages, 15 minutes, separate teacher key; visual activities require an approved renderer extension; no release",
+  "records": [
+    {
+      "year": 2,
+      "pdp": 1,
+      "source_path": "rph_standalone/psv/year2/lesson_001.md",
+      "git_blob_sha": "86dd250d438f59d1cf53cfd29ecb0492e9ec73a2",
+      "theme": "Kami Suka Sayur",
+      "title": "Garisan dan rupa sayur",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.1; 2.1.1",
+      "textbook_pages": "6–7",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "padanan",
+          "minutes": 3,
+          "instruction": "Padankan tiga contoh garisan dengan namanya: lurus, melengkung dan beralun.",
+          "visual_spec": "Tiga sampel garisan hitam berasingan: lurus mendatar, lengkung berbentuk C, gelombang sinus; label A–C."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 5,
+          "instruction": "Lakar sebiji timun dan sebatang lobak. Isi setiap rupa dengan garisan selari yang berlainan.",
+          "visual_spec": "Dua ruang lakaran kosong 70 × 45 mm, tiada garisan tulisan."
+        },
+        {
+          "id": "3",
+          "kind": "penerokaan",
+          "minutes": 7,
+          "instruction": "Cuba pensel warna dan oil pastel pada dua petak. Bulatkan sampel yang garisan lebih jelas. Sebut satu perbezaan kepada guru.",
+          "visual_spec": "Dua petak 48 × 32 mm, label Pensel warna dan Oil pastel."
+        }
+      ],
+      "teacher_key": {
+        "1": "A lurus; B melengkung; C beralun.",
+        "2": "Dua rupa sayur dapat dikenal; satu set garisan lurus dan satu set melengkung/beralun yang selari.",
+        "3": "Dua sampel dibuat; pilihan berdasarkan pemerhatian sebenar (warna, ketebalan atau kejelasan). Terima jawapan munasabah."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 2,
+      "source_path": "rph_standalone/psv/year2/lesson_002.md",
+      "git_blob_sha": "660a1016868eee365e40d85cdbbb15217744fb1c",
+      "theme": "Kami Suka Sayur",
+      "title": "Susun rupa dan pilih media",
+      "sk": "2.1; 3.1",
+      "sp": "2.1.1; 3.1.1",
+      "textbook_pages": "6–9",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Bulatkan gambar yang menunjukkan lobak di hadapan timun.",
+          "visual_spec": "A: lobak menutupi sebahagian timun; B: timun menutupi sebahagian lobak. Rupa ringkas asli, tanpa teks jawapan."
+        },
+        {
+          "id": "2",
+          "kind": "penerokaan",
+          "minutes": 5,
+          "instruction": "Cuba garisan beralun dengan pensel warna. Cuba garisan melengkung dengan oil pastel.",
+          "visual_spec": "Dua petak 55 × 35 mm, label media dan jenis garisan."
+        },
+        {
+          "id": "3",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lakar dua susunan timun dan lobak. Pilih satu dan tandakan sayur di hadapan.",
+          "visual_spec": "Dua ruang 72 × 52 mm, label A dan B."
+        }
+      ],
+      "teacher_key": {
+        "1": "A.",
+        "2": "Kedua-dua sampel mengikut jenis garisan dan menggunakan media ditetapkan.",
+        "3": "Dua komposisi berbeza; satu pilihan; label depan sepadan dengan pertindihan."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 3,
+      "source_path": "rph_standalone/psv/year2/lesson_003.md",
+      "git_blob_sha": "a9d4e64ecef1dcc036bdd56b4a01bd2a18614c5d",
+      "theme": "Kami Suka Sayur",
+      "title": "Garis di Sana, Garis di Sini",
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "textbook_pages": "8–9",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "mewarna",
+          "minutes": 3,
+          "instruction": "Warnakan tiga contoh garisan dengan tiga warna pilihan.",
+          "visual_spec": "Tiga kelompok garisan selari berasingan: lurus, beralun, melengkung."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 9,
+          "instruction": "Lakar timun, lobak dan labu air dalam satu gambar. Isi setiap sayur dengan jenis garisan selari yang berlainan.",
+          "visual_spec": "Satu ruang karya 155 × 100 mm; tiada garis hiasan."
+        },
+        {
+          "id": "3",
+          "kind": "semakan_kendiri",
+          "minutes": 3,
+          "instruction": "Tandakan jenis garisan yang kamu gunakan. Tunjuk bahagian karya yang mempunyai imbangan.",
+          "visual_spec": "Tiga kotak semak dengan label lurus, melengkung, beralun."
+        }
+      ],
+      "teacher_key": {
+        "1": "Tiga contoh dibezakan melalui warna.",
+        "2": "Tiga rupa organik boleh dikenal; tiga variasi garisan; susunan tidak bertindih secara mengelirukan.",
+        "3": "Semakan mesti berdasarkan karya sebenar; guru menilai susunan dan penggunaan garisan."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 4,
+      "source_path": "rph_standalone/psv/year2/lesson_004.md",
+      "git_blob_sha": "be4bfc570d62e3b708d619267166c222f2b642c2",
+      "theme": "Kami Suka Sayur",
+      "title": "Kemasan dan apresiasi lukisan",
+      "sk": "3.1; 4.1",
+      "sp": "3.1.1; 4.1.1; 4.1.2",
+      "textbook_pages": "8–9",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Bulatkan lakaran yang menunjukkan ruang hadapan dan belakang lebih jelas.",
+          "visual_spec": "A: tiga sayur berjauhan sama saiz; B: sayur bertindih dengan saiz berbeza."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lihat karya sendiri. Lakar semula satu bahagian garisan yang mahu kamu kemaskan.",
+          "visual_spec": "Satu ruang lakaran 130 × 65 mm."
+        },
+        {
+          "id": "3",
+          "kind": "apresiasi",
+          "minutes": 5,
+          "instruction": "Pilih dua perkataan seni: rupa, ruang, imbangan. Ceritakan satu kekuatan karya rakan dan satu cadangan baik.",
+          "visual_spec": "Kotak semak tiga istilah; satu ruang catatan pendek atau jawapan lisan."
+        }
+      ],
+      "teacher_key": {
+        "1": "B; pertindihan membantu menunjukkan kedalaman.",
+        "2": "Satu pembaikan nyata pada garisan, tepi atau susunan rupa; banding dengan karya asal.",
+        "3": "Dua istilah tepat dengan karya; satu kekuatan dan cadangan sopan yang khusus."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 5,
+      "source_path": "rph_standalone/psv/year2/lesson_005.md",
+      "git_blob_sha": "f0cc76f01a4c4deb1608d0ca29998c5ed9824c93",
+      "theme": "Bersih Pasti Cantik",
+      "title": "Motif lipatan dan guntingan",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.2; 2.1.2",
+      "textbook_pages": "14–15",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Bulatkan corak yang mempunyai motif berulang.",
+          "visual_spec": "A: bulatan, daun, bintang tanpa pola; B: daun, bulatan, daun, bulatan."
+        },
+        {
+          "id": "2",
+          "kind": "sambung_corak",
+          "minutes": 5,
+          "instruction": "Sambung corak daun–bulatan. Warnakan daun hijau dan bulatan jingga.",
+          "visual_spec": "Jalur enam kedudukan: daun, bulatan, daun, tiga ruang kosong."
+        },
+        {
+          "id": "3",
+          "kind": "penerokaan",
+          "minutes": 7,
+          "instruction": "Lipat cebisan kertas dua kali dan cuba satu potongan motif dengan gunting hujung bulat. Cuba satu lipatan lain. Tampal dua sampel atau tunjuk kepada guru.",
+          "visual_spec": "Dua ruang tampalan 65 × 45 mm, label Sampel 1/2."
+        }
+      ],
+      "teacher_key": {
+        "1": "B.",
+        "2": "Bulatan, daun, bulatan; warna mengikut arahan.",
+        "3": "Dua sampel lipatan berbeza dan motif hasil potongan; amalan gunting selamat."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 6,
+      "source_path": "rph_standalone/psv/year2/lesson_006.md",
+      "git_blob_sha": "bd46b667c8cf795d236214eb66c86711f82c8d83",
+      "theme": "Bersih Pasti Cantik",
+      "title": "Rancang Bekas Air Comel",
+      "sk": "2.1; 3.1",
+      "sp": "2.1.2; 3.1.1",
+      "textbook_pages": "14–17",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "susun_urutan",
+          "minutes": 3,
+          "instruction": "Nomborkan langkah 1 hingga 3: tampal motif, lipat kertas, gunting motif.",
+          "visual_spec": "Tiga kad teks dengan ikon asli mudah, urutan bercampur seperti soalan."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 8,
+          "instruction": "Cipta dua jalur corak untuk luar bekas air. Ulang satu motif dan gunakan dua warna bagi setiap jalur.",
+          "visual_spec": "Dua jalur kosong 145 × 25 mm."
+        },
+        {
+          "id": "3",
+          "kind": "pilihan",
+          "minutes": 4,
+          "instruction": "Pilih jalur A atau B. Cuba letakkan pada bekas bersih. Tunjuk sebab pilihan kamu kepada guru.",
+          "visual_spec": "Dua pilihan A/B dan satu ruang catatan pendek."
+        }
+      ],
+      "teacher_key": {
+        "1": "3, 1, 2.",
+        "2": "Dua susunan motif yang berbeza, ulangan jelas dan dua warna.",
+        "3": "Pilihan bebas; alasan berdasarkan saiz, ulangan atau harmoni; tidak menghalang penutup."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 7,
+      "source_path": "rph_standalone/psv/year2/lesson_007.md",
+      "git_blob_sha": "9371132fff58e2f642607d43387702877d9c2143",
+      "theme": "Bersih Pasti Cantik",
+      "title": "Hias Bekas Air Comel",
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "textbook_pages": "16–17",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Bulatkan tempat sesuai untuk menampal hiasan: luar badan bekas atau bahagian mulut bekas.",
+          "visual_spec": "Rajah bekas bersih dengan dua penunjuk A luar badan, B bahagian mulut."
+        },
+        {
+          "id": "2",
+          "kind": "reka_corak",
+          "minutes": 8,
+          "instruction": "Lukis dua motif berlainan. Susun kedua-duanya berselang-seli dalam jalur. Gunakan dua warna.",
+          "visual_spec": "Dua ruang motif kecil dan jalur enam kedudukan kosong."
+        },
+        {
+          "id": "3",
+          "kind": "semakan_produk",
+          "minutes": 4,
+          "instruction": "Bandingkan jalur dengan bekas yang kamu hias. Tandakan sama ada motif berulang, tampalan kukuh dan penutup boleh dibuka.",
+          "visual_spec": "Tiga kotak semak, disemak pada produk sebenar."
+        }
+      ],
+      "teacher_key": {
+        "1": "A; mulut dan penutup tidak dihalang.",
+        "2": "Dua motif dan pola ABABAB dengan dua warna; reka bentuk asli.",
+        "3": "Guru sahkan setiap kriteria yang benar-benar diperhatikan; belum siap dicatat untuk bimbingan."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 8,
+      "source_path": "rph_standalone/psv/year2/lesson_008.md",
+      "git_blob_sha": "d02b0df873c563f3494f54a1debe536390cd2b5b",
+      "theme": "Bersih Pasti Cantik",
+      "title": "Kemasan hiasan dan ulasan",
+      "sk": "3.1; 4.1",
+      "sp": "3.1.1; 4.1.1; 4.1.2",
+      "textbook_pages": "16–17",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Bulatkan hiasan dengan ulangan yang teratur.",
+          "visual_spec": "A: pola daun-bunga-daun-bunga; B: daun-daun-bunga-daun."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lukis satu bahagian hiasan bekas sendiri sebelum dan selepas pembaikan.",
+          "visual_spec": "Dua ruang kecil bersebelahan, label Sebelum dan Selepas."
+        },
+        {
+          "id": "3",
+          "kind": "apresiasi",
+          "minutes": 5,
+          "instruction": "Pilih dua istilah: rupa, harmoni, kontra. Terangkan satu perubahan yang membuat hiasan kamu lebih kemas.",
+          "visual_spec": "Tiga kotak pilihan dan ruang respons lisan/catatan."
+        }
+      ],
+      "teacher_key": {
+        "1": "A.",
+        "2": "Dua lakaran menunjukkan satu pembaikan nyata, seperti jarak motif atau tampalan.",
+        "3": "Dua istilah berkaitan hasil sebenar dan penerangan pembaikan yang munasabah."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 9,
+      "source_path": "rph_standalone/psv/year2/lesson_009.md",
+      "git_blob_sha": "7cb73a59dea9b58d331a9ecb91b9be4f3b9c4afe",
+      "theme": "Saya Juara",
+      "title": "Bentuk dan imbangan piala",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.3; 2.1.3",
+      "textbook_pages": "22–23",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Bulatkan arca piala yang mempunyai tapak lebih lebar.",
+          "visual_spec": "Dua siluet piala dengan tinggi sama dan tapak berlainan lebar; A sempit, B lebar."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lakar dua tapak piala daripada dua cawan. Tandakan tapak yang kamu fikir lebih stabil.",
+          "visual_spec": "Dua ruang lakaran 70 × 55 mm."
+        },
+        {
+          "id": "3",
+          "kind": "ujian_ringkas",
+          "minutes": 5,
+          "instruction": "Uji dua model cawan yang disediakan guru di atas meja rata. Tandakan model yang boleh berdiri dengan stabil.",
+          "visual_spec": "Dua kotak pilihan A/B dan dua kotak pemerhatian stabil/tidak stabil."
+        }
+      ],
+      "teacher_key": {
+        "1": "B.",
+        "2": "Dua lakaran berbeza; pilihan disokong kedudukan tapak atau imbangan.",
+        "3": "Keputusan berdasarkan ujian sebenar; guru sahkan model tidak mudah tumbang. Tiada pemberat longgar."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 10,
+      "source_path": "rph_standalone/psv/year2/lesson_010.md",
+      "git_blob_sha": "25df9a78a8eac2948026b1120c2ec00f15735aeb",
+      "theme": "Saya Juara",
+      "title": "Reka bentuk Piala Saya Hebat",
+      "sk": "2.1; 3.1",
+      "sp": "2.1.3; 3.1.1",
+      "textbook_pages": "22–25",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "padanan",
+          "minutes": 3,
+          "instruction": "Padankan bahan dengan kegunaan: cawan, kad bulat, kertas kilat.",
+          "visual_spec": "Tiga pilihan fungsi bercampur: hiasan permukaan, badan piala, cakera hiasan."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lakar dua cara menyusun dua cawan untuk piala. Bulatkan susunan yang kamu pilih.",
+          "visual_spec": "Dua ruang 70 × 55 mm."
+        },
+        {
+          "id": "3",
+          "kind": "reka_corak",
+          "minutes": 5,
+          "instruction": "Lakar hiasan pada kad bulat. Warnakan dua bahagian supaya bentuk hiasan jelas.",
+          "visual_spec": "Satu bulatan kosong diameter 55 mm."
+        }
+      ],
+      "teacher_key": {
+        "1": "Cawan–badan piala; kad bulat–cakera hiasan; kertas kilat–hiasan permukaan.",
+        "2": "Dua susunan yang munasabah; satu pilihan dengan tapak stabil.",
+        "3": "Hiasan asli dengan dua kawasan warna; sesuai sebagai hiasan piala."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 11,
+      "source_path": "rph_standalone/psv/year2/lesson_011.md",
+      "git_blob_sha": "476cd257c9bb9c14912810709f09ba4e58a73e92",
+      "theme": "Saya Juara",
+      "title": "Bina arca stabail",
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "textbook_pages": "24–25",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "susun_urutan",
+          "minutes": 3,
+          "instruction": "Susun langkah: hias piala, balut cawan, cantum dasar cawan.",
+          "visual_spec": "Tiga kad pilihan bernombor kosong; susunan bercampur."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lakar piala yang kamu bina. Tunjuk dengan anak panah bahagian tapak dan badan. Warnakan hiasannya.",
+          "visual_spec": "Satu ruang lakaran 140 × 70 mm."
+        },
+        {
+          "id": "3",
+          "kind": "semakan_produk",
+          "minutes": 5,
+          "instruction": "Letakkan piala di atas meja rata. Semak tapak, sambungan dua cawan dan kemasan bersama guru.",
+          "visual_spec": "Tiga kotak semak."
+        }
+      ],
+      "teacher_key": {
+        "1": "3, 1, 2.",
+        "2": "Lakaran menunjukkan bentuk piala 3D, tapak dan badan dengan label tepat.",
+        "3": "Guru menilai arca sebenar: berdiri stabil, sambungan kukuh, kemasan rapi. Catat jika masih perlu pembaikan."
+      }
+    },
+    {
+      "year": 2,
+      "pdp": 12,
+      "source_path": "rph_standalone/psv/year2/lesson_012.md",
+      "git_blob_sha": "34d63a10eee9ef2deedd6af155952410d7de2d07",
+      "theme": "Saya Juara",
+      "title": "Apresiasi piala dan pembaikan",
+      "sk": "3.1; 4.1",
+      "sp": "3.1.1; 4.1.1; 4.1.2",
+      "textbook_pages": "24–25",
+      "duration_minutes": 15,
+      "ready": false,
+      "student_tasks": [
+        {
+          "id": "1",
+          "kind": "pilihan_visual",
+          "minutes": 3,
+          "instruction": "Pilih gambar piala yang menunjukkan sambungan kemas.",
+          "visual_spec": "A: dua cawan dengan jurang pada cantuman; B: dua cawan bercantum rapat."
+        },
+        {
+          "id": "2",
+          "kind": "lakaran",
+          "minutes": 7,
+          "instruction": "Lakar piala sendiri. Tambah tanda pada bahagian yang kamu sudah baiki atau mahu baiki.",
+          "visual_spec": "Satu ruang 130 × 65 mm."
+        },
+        {
+          "id": "3",
+          "kind": "apresiasi",
+          "minutes": 5,
+          "instruction": "Sebut dua istilah seni yang sesuai, contohnya bentuk dan imbangan. Beritahu rakan satu kekuatan pialanya.",
+          "visual_spec": "Ruang pilihan istilah dan catatan ringkas/lisan."
+        }
+      ],
+      "teacher_key": {
+        "1": "B.",
+        "2": "Bahagian pembaikan dikenal pasti, contohnya tapak, cantuman atau hiasan.",
+        "3": "Dua istilah berkaitan karya; satu ulasan sopan dan khusus."
+      }
+    }
+  ]
+}
