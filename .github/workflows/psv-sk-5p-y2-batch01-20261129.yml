@@ -1,4 +1,4 @@
-name: PSV SK 5P Year 2 batch 01 draft QA
+name: PSV SK 5P Years 2–3 draft QA
 on:
   pull_request:
     branches: [fix/sk-psv-project-bbm-anchors-20261129]
@@ -22,22 +22,22 @@ jobs:
             sudo apt-get install -y -qq libreoffice-writer
           fi
       - run: python -m unittest discover -s tests -p 'test_psv_sk_5p_y2_batch01_20261129.py' -v
-      - name: Render 42 A4 PDFs from V5 Word candidates
+      - name: Render 84 A4 PDFs from V5 Word candidates
         run: |
           python - <<'PY'
           import json, pathlib, sys, subprocess, re
           from pypdf import PdfReader
           sys.path.insert(0, 'tests')
-          from test_psv_sk_5p_y2_batch01_20261129 import BANK, candidate, PALETTE, render_word
+          from test_psv_sk_5p_y2_batch01_20261129 import BANKS, candidate, PALETTE, render_word
           out = pathlib.Path('/tmp/psv5p-qa')
           out.mkdir()
-          for record in json.loads(BANK.read_text())['records']:
+          for record in [record for bank in BANKS for record in json.loads(bank.read_text())['records']]:
               source, companion, raw = candidate(record)
-              path = out / ('psv-%03d.docx' % record['pdp'])
-              path.write_bytes(render_word(source, companion, source_bytes=raw, palette=PALETTE, subject_heading='PENDIDIKAN SENI VISUAL SK\nTAHUN 2'))
+              path = out / ('psv-%d-%03d.docx' % (record['year'], record['pdp']))
+              path.write_bytes(render_word(source, companion, source_bytes=raw, palette=PALETTE, subject_heading='PENDIDIKAN SENI VISUAL SK\nTAHUN %d' % record['year']))
           subprocess.run(['libreoffice','--headless','--convert-to','pdf','--outdir',str(out),*map(str,out.glob('*.docx'))],check=True,timeout=180)
           files = list(out.glob('*.pdf'))
-          assert len(files) == 42
+          assert len(files) == 84
           for path in files:
               pages = PdfReader(path).pages
               assert len(pages) == 1, (path.name, len(pages))
@@ -46,5 +46,5 @@ jobs:
               for label in ('Penglibatan','Penerokaan','Penerangan','Pengembangan','Penilaian','Refleksi'):
                   assert label in text, (path.name,label)
               assert not re.search(r'\b(?:PdP|Lesson)\s*\d+\b|\bKumpulan\s+[AB]\b',text,re.I)
-          print('42/42 V5 Word-converted A4 PDF candidates passed; no release')
+          print('84/84 V5 Word-converted A4 PDF candidates passed; no release')
           PY
