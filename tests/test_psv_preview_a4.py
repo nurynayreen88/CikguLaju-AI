@@ -69,7 +69,7 @@ class PSVPreviewQA(unittest.TestCase):
                     self.assertEqual(len(pages), 1)
                     text = pages[0].extract_text()
                     self.assertIn(f"TAHUN {year}", text)
-                    self.assertIn(f"PdP {pdp:03d}", text)
+                    self.assertNotIn(f"PdP {pdp:03d}", text)
                     self.assertNotIn("DRAF SEMAK", text)
 
 
@@ -93,7 +93,7 @@ class PSVPreviewQA(unittest.TestCase):
                         self.assertAlmostEqual(float(page.mediabox.height), 841.89, delta=1)
                         text = page.extract_text()
                         self.assertIn(f"TAHUN {year}", text)
-                        self.assertIn(f"PdP {pdp:03d}", text)
+                        self.assertNotIn(f"PdP {pdp:03d}", text)
                         self.assertNotIn("DRAF SEMAK", text)
                         docx_path.unlink()
                         pdf_path.unlink()
