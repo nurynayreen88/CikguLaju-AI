@@ -12,7 +12,7 @@ from web.rph_5p_v5_layout import PHASE_KEYS, Palette, render_word
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK = ROOT / "audits/psv_sk_5p_y2_batch01_20261129.json"
-BANKS = (BANK, ROOT / "audits/psv_sk_5p_y3_20261129.json", ROOT / "audits/psv_sk_5p_y4_001_020_20261129.json")
+BANKS = (BANK, ROOT / "audits/psv_sk_5p_y3_20261129.json", ROOT / "audits/psv_sk_5p_y4_001_020_20261129.json", ROOT / "audits/psv_sk_5p_y5_20261129.json")
 PALETTE = Palette("F0E0CD", "F8F0E8", "F8F0E8", "BBA38A")
 
 
@@ -45,8 +45,8 @@ def candidate(record):
 
 
 class PSV5PBatch01(unittest.TestCase):
-    def test_all_126_individual_draft_word_layouts(self):
-        for year, bank_path in zip((2, 3, 4), BANKS):
+    def test_all_168_individual_draft_word_layouts(self):
+        for year, bank_path in zip((2, 3, 4, 5), BANKS):
             with self.subTest(year=year):
                 self.check_bank(year, bank_path)
 
