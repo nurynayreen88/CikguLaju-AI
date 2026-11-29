@@ -595,43 +595,44 @@
         "6.1.2"
       ],
       "title": "Aktiviti terang dan gelap",
-      "objective": "Membandingkan kesesuaian aktiviti mengikut pencahayaan.",
-      "criterion": "Empat padanan dan dua alasan.",
+      "objective": "Membanding beza aktiviti yang dilakukan dalam keadaan terang dan kurang terang secara selamat.",
+      "criterion": "Murid merekod dua perbandingan daripada tugasan padanan bentuk dan menyatakan dua alasan berdasarkan pencahayaan.",
       "phases": {
-        "engagement": "Guru tunjuk gambar membaca dan melihat bintang.",
-        "exploration": "Padankan situasi dengan keadaan cahaya.",
-        "explanation": "Bincang bagaimana cahaya membantu penglihatan.",
-        "elaboration": "Cadang pencahayaan laluan gelap tanpa aktiviti berbahaya.",
-        "evaluation": "Semak empat padanan dan dua sebab."
+        "engagement": "Guru menunjukkan kad bentuk di bawah pencahayaan biasa dan dalam kotak gelap terkawal.",
+        "exploration": "Murid banding kebolehan mengenal pasti dua bentuk melalui tingkap kotak gelap dan ketika lampu suluh diarahkan ke dalam kotak; kekal di bilik terang.",
+        "explanation": "Guru bimbing murid membandingkan pemerhatian dan menjelaskan cahaya membantu mata melihat objek.",
+        "elaboration": "Murid padankan empat gambar aktiviti dengan keadaan cahaya yang sesuai dan jelaskan dua pilihan.",
+        "evaluation": "Semak dua rekod perbandingan dan dua alasan; jangan jalankan aktiviti berjalan dalam gelap."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk gambar membaca dan melihat bintang.",
+        "set_induksi": "Guru menunjukkan kad bentuk di bawah pencahayaan biasa dan dalam kotak gelap terkawal.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Padankan situasi dengan keadaan cahaya."
+            "text": "Murid banding kebolehan mengenal pasti dua bentuk melalui tingkap kotak gelap dan ketika lampu suluh diarahkan ke dalam kotak; kekal di bilik terang."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Bincang bagaimana cahaya membantu penglihatan."
+            "text": "Guru bimbing murid membandingkan pemerhatian dan menjelaskan cahaya membantu mata melihat objek."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Cadang pencahayaan laluan gelap tanpa aktiviti berbahaya."
+            "text": "Murid padankan empat gambar aktiviti dengan keadaan cahaya yang sesuai dan jelaskan dua pilihan."
           }
         ],
-        "penilaian": "Semak empat padanan dan dua sebab.",
-        "penutup": "Murid rumus kepentingan cahaya sesuai."
+        "penilaian": "Semak dua rekod perbandingan dan dua alasan; jangan jalankan aktiviti berjalan dalam gelap.",
+        "penutup": "Murid rumus perbezaan aktiviti apabila cahaya mencukupi atau tidak mencukupi."
       },
-      "closure": "Murid rumus kepentingan cahaya sesuai.",
+      "closure": "Murid rumus perbezaan aktiviti apabila cahaya mencukupi atau tidak mencukupi.",
       "support": {
-        "bbm": "Kad situasi, lampu suluh",
-        "pemulihan": "Dua pilihan bergambar",
-        "pengayaan": "Cadang pencahayaan situasi baharu"
+        "bbm": "Kotak pemerhatian bertingkap, kad bentuk, lampu suluh, jadual dua keadaan",
+        "pemulihan": "Gunakan dua bentuk kontras dan kad terang/gelap.",
+        "pengayaan": "Bandingkan keadaan cahaya bagi dua aktiviti lain menggunakan gambar."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
     },
     {
       "year": 2,
@@ -775,43 +776,44 @@
         "7.1.5"
       ],
       "title": "Jadual ujian bahan litar",
-      "objective": "Merekod nyalaan mentol bagi bahan ujian.",
-      "criterion": "Empat daripada lima hasil sebenar tepat.",
+      "objective": "Merekod nyalaan mentol apabila suis dalam litar sel kering digantikan dengan lima objek berlainan.",
+      "criterion": "Murid merekod sekurang-kurangnya empat daripada lima hasil nyalaan dengan tepat berdasarkan ujian sebenar.",
       "phases": {
-        "engagement": "Guru tunjuk jadual kosong.",
-        "exploration": "Uji lima bahan selamat pada kit sel kering.",
-        "explanation": "Banding nyalaan dan catatan.",
-        "elaboration": "Uji semula satu hasil diragui.",
-        "evaluation": "Semak rekod sebenar tanpa sumber sesalur."
+        "engagement": "Guru tunjuk litar lengkap bersuis dan jadual kosong.",
+        "exploration": "Dengan bimbingan, putuskan sambungan sel kering sebelum menggantikan suis dengan setiap objek ujian; sambungkan semula untuk mencatat nyalaan. Gunakan kit voltan rendah sahaja.",
+        "explanation": "Murid banding hasil menyala atau tidak menyala; guru kaitkan hasil dengan litar lengkap tanpa membuat kesimpulan melebihi bukti.",
+        "elaboration": "Murid ulang satu ujian diragui menggunakan sambungan sama dan semak catatan.",
+        "evaluation": "Semak lima baris rekod individu dan ketepatan sekurang-kurangnya empat hasil; putuskan sambungan selepas ujian."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk jadual kosong.",
+        "set_induksi": "Guru tunjuk litar lengkap bersuis dan jadual kosong.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Uji lima bahan selamat pada kit sel kering."
+            "text": "Dengan bimbingan, putuskan sambungan sel kering sebelum menggantikan suis dengan setiap objek ujian; sambungkan semula untuk mencatat nyalaan. Gunakan kit voltan rendah sahaja."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Banding nyalaan dan catatan."
+            "text": "Murid banding hasil menyala atau tidak menyala; guru kaitkan hasil dengan litar lengkap tanpa membuat kesimpulan melebihi bukti."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Uji semula satu hasil diragui."
+            "text": "Murid ulang satu ujian diragui menggunakan sambungan sama dan semak catatan."
           }
         ],
-        "penilaian": "Semak rekod sebenar tanpa sumber sesalur.",
-        "penutup": "Murid banding dua hasil dan putuskan sambungan."
+        "penilaian": "Semak lima baris rekod individu dan ketepatan sekurang-kurangnya empat hasil; putuskan sambungan selepas ujian.",
+        "penutup": "Murid nyatakan dua hasil sebenar yang berbeza dan pulangkan kit yang telah diputuskan."
       },
-      "closure": "Murid banding dua hasil dan putuskan sambungan.",
+      "closure": "Murid nyatakan dua hasil sebenar yang berbeza dan pulangkan kit yang telah diputuskan.",
       "support": {
-        "bbm": "Kit sel kering, objek ujian",
-        "pemulihan": "Ikon menyala/padam",
-        "pengayaan": "Uji bahan tambahan"
+        "bbm": "Kit sel kering, mentol, pemegang suis, wayar penyambung dan lima objek kering selamat",
+        "pemulihan": "Jadual ikon menyala/tidak menyala.",
+        "pengayaan": "Ramal satu bahan tambahan kemudian uji menggunakan kit yang sama."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
     },
     {
       "year": 2,
@@ -1090,43 +1092,44 @@
         "9.2.5"
       ],
       "title": "Uji kincir angin",
-      "objective": "Mengaplikasikan udara bergerak pada model.",
-      "criterion": "Model berputar dan satu pembaikan dicadangkan.",
+      "objective": "Mencipta model kincir yang menggunakan udara bergerak untuk menghasilkan putaran.",
+      "criterion": "Murid memasang satu kincir berfungsi, merekod hasil ujian dan menerangkan satu pembaikan berdasarkan hasil.",
       "phases": {
-        "engagement": "Guru tunjuk dua bentuk bilah.",
-        "exploration": "Pasang kincir bahan selamat tanpa hujung tajam.",
-        "explanation": "Uji dengan kipas terkawal pada jarak sama.",
-        "elaboration": "Ubah satu ciri bilah dan banding hasil.",
-        "evaluation": "Semak fungsi model dan alasan pembaikan."
+        "engagement": "Guru tunjuk dua bentuk bilah kincir dan tanya bentuk yang mungkin berputar.",
+        "exploration": "Murid bina kincir daripada kertas menggunakan templat dan penyambung tumpul yang disediakan guru; uji dengan kipas berjaring pada jarak selamat.",
+        "explanation": "Guru bimbing murid mengaitkan udara bergerak dengan putaran kincir berdasarkan ujian.",
+        "elaboration": "Murid ubah satu ciri bilah dengan bimbingan, ulang ujian pada jarak sama dan bandingkan hasil.",
+        "evaluation": "Semak model, dua catatan ujian dan alasan pembaikan; guru mengendalikan kipas."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk dua bentuk bilah.",
+        "set_induksi": "Guru tunjuk dua bentuk bilah kincir dan tanya bentuk yang mungkin berputar.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Pasang kincir bahan selamat tanpa hujung tajam."
+            "text": "Murid bina kincir daripada kertas menggunakan templat dan penyambung tumpul yang disediakan guru; uji dengan kipas berjaring pada jarak selamat."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Uji dengan kipas terkawal pada jarak sama."
+            "text": "Guru bimbing murid mengaitkan udara bergerak dengan putaran kincir berdasarkan ujian."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Ubah satu ciri bilah dan banding hasil."
+            "text": "Murid ubah satu ciri bilah dengan bimbingan, ulang ujian pada jarak sama dan bandingkan hasil."
           }
         ],
-        "penilaian": "Semak fungsi model dan alasan pembaikan.",
-        "penutup": "Murid rumus udara bergerak menggerakkan model."
+        "penilaian": "Semak model, dua catatan ujian dan alasan pembaikan; guru mengendalikan kipas.",
+        "penutup": "Murid jelaskan satu kegunaan udara bergerak berdasarkan fungsi model."
       },
-      "closure": "Murid rumus udara bergerak menggerakkan model.",
+      "closure": "Murid jelaskan satu kegunaan udara bergerak berdasarkan fungsi model.",
       "support": {
-        "bbm": "Kertas, pemegang selamat, kipas",
-        "pemulihan": "Model separa siap",
-        "pengayaan": "Banding bilah"
+        "bbm": "Templat kertas, penyambung tumpul, kipas berjaring, jadual hasil",
+        "pemulihan": "Model separa siap dan panduan gambar.",
+        "pengayaan": "Banding dua bentuk bilah menggunakan keadaan ujian yang sama."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
     },
     {
       "year": 2,
