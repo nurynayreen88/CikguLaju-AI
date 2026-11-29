@@ -33,7 +33,7 @@ def candidate(record):
         "sk": plan["standard_descriptions"]["sk"],
         "sp": plan["standard_descriptions"]["sp"].replace(" · ", "\n"),
         "objective": plan["objective"], "criteria": plan["evidence"],
-        "closure": plan["stages"]["penutup"],
+        "closure": re.sub(r"\bPdP\s*\d+\b", "sesi seterusnya", plan["stages"]["penutup"], flags=re.I),
         "aids_pak21_emk": materials + " / " + record["support_proposal"],
         "remedial_enrichment": plan["differentiation"] + " Keselamatan: " + plan["safety"],
         "reflection": "",
