@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scope": "KSSR SK",
+  "subject": "MATH",
+  "year": 4,
+  "status": "STAGING_PENDING_RUNTIME_VERIFICATION",
+  "records": [
+    {
+      "title": "Mengaitkan dekad, abad dan tahun",
+      "worksheet_title": "Perkaitan Unit Masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.4",
+      "sp": "4.4.1",
+      "book_reference": "Buku Teks hlm. 146 (rujukan sumber RPH; halaman buku belum diperiksa terus)",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L066",
+      "student": {
+        "drive_file_id": "1mBH-JQ4nCKH2JEL1KJOa8U3IML1Rz9Ti",
+        "sha256": "757226b8d7cf6e490fe888f6e0a6abb90772a3f09f5da8f124f771e10c55b0b1",
+        "size_bytes": 37565,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1up-cCD2o1t8CLdxWLwD_SRRKV0XIjorg",
+        "sha256": "9b484c816da7a2aefeeda485fe03b23161f2d1899a1caf24edcbe6cfaec69b1f",
+        "size_bytes": 36407,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 7,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "web_download_verified": false,
+        "textbook_pages_verified": false,
+        "runtime_identity_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+        "unit_token_algorithm": "web/telegram_verified_sequence_rph_bridge.py",
+        "deploy_id": "dep-dc5mggetlv9c739j0tlg"
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required at request time; no direct live authenticated download yet."
+    },
+    {
+      "title": "Mengaitkan alaf dengan abad dan tahun",
+      "worksheet_title": "Perkaitan Unit Masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.4",
+      "sp": "4.4.1",
+      "book_reference": "Buku Teks hlm. 146 (rujukan sumber RPH; halaman buku belum diperiksa terus)",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L067",
+      "student": {
+        "drive_file_id": "1mBH-JQ4nCKH2JEL1KJOa8U3IML1Rz9Ti",
+        "sha256": "757226b8d7cf6e490fe888f6e0a6abb90772a3f09f5da8f124f771e10c55b0b1",
+        "size_bytes": 37565,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1up-cCD2o1t8CLdxWLwD_SRRKV0XIjorg",
+        "sha256": "9b484c816da7a2aefeeda485fe03b23161f2d1899a1caf24edcbe6cfaec69b1f",
+        "size_bytes": 36407,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 7,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "web_download_verified": false,
+        "textbook_pages_verified": false,
+        "runtime_identity_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+        "unit_token_algorithm": "web/telegram_verified_sequence_rph_bridge.py",
+        "deploy_id": "dep-dc5mggetlv9c739j0tlg"
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required at request time; no direct live authenticated download yet."
+    }
+  ],
+  "unique_worksheet_count": 1,
+  "mapped_pdp_count": 2
+}
