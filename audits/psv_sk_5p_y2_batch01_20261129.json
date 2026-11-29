@@ -1,5 +1,5 @@
 {
-  "scope": "PSV SK KSSR Tahun 2, PdP 001–008",
+  "scope": "PSV SK KSSR Tahun 2, PdP 001–042",
   "status": "QA_HOLD",
   "review": "Adaptasi 5P khusus berdasarkan RPH biasa, cadangan PAK21/EMK perlu semakan; tidak mengubah sumber atau RPT.",
   "records": [
@@ -122,6 +122,516 @@
         "evaluation": "Guru menyemak kemasan; murid menyatakan dua istilah seni serta satu pembaikan yang dibuat atau dicadangkan."
       },
       "support_proposal": "PAK21: Ulasan rakan sebaya. EMK: Menghargai karya dan menjaga kebersihan."
+    },
+    {
+      "year": 2,
+      "pdp": 9,
+      "source_path": "rph_standalone/psv/year2/lesson_009.md",
+      "git_blob_sha": "7cb73a59dea9b58d331a9ecb91b9be4f3b9c4afe",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk dua model piala; murid ramal yang lebih stabil.",
+        "exploration": "Murid banding dua cawan dan uji tapak dengan pemberat selamat guru.",
+        "explanation": "Guru rujuk BT 22–23; murid jelaskan bentuk dan imbangan stabail.",
+        "elaboration": "Murid lakar dua tapak piala dan pilih pemberat.",
+        "evaluation": "Guru semak dua lakaran dan alasan pemilihan pemberat."
+      },
+      "support_proposal": "PAK21: Banding model berpasangan. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 10,
+      "source_path": "rph_standalone/psv/year2/lesson_010.md",
+      "git_blob_sha": "25df9a78a8eac2948026b1120c2ec00f15735aeb",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid pilih kedudukan dua cawan yang sesuai untuk piala.",
+        "exploration": "Murid cuba dua cantuman sementara dan uji kestabilan.",
+        "explanation": "Guru tunjuk BT 24–25: balut cawan, cantum dasar dan hias kad bulat.",
+        "elaboration": "Murid lakar hiasan kad dan pilih susunan cawan paling kukuh.",
+        "evaluation": "Guru nilai dua percubaan, lakaran dan sebab pilihan."
+      },
+      "support_proposal": "PAK21: Perbincangan reka bentuk. EMK: kreativiti."
+    },
+    {
+      "year": 2,
+      "pdp": 11,
+      "source_path": "rph_standalone/psv/year2/lesson_011.md",
+      "git_blob_sha": "476cd257c9bb9c14912810709f09ba4e58a73e92",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru pamer Piala Saya Hebat; murid nyatakan bahagian perlu kukuh.",
+        "exploration": "Murid padankan dua cawan, kad bulat dan kertas kilat.",
+        "explanation": "Guru tunjuk BT 24–25; potongan bibir cawan dibantu guru.",
+        "elaboration": "Murid balut cawan, cantum dasar, lekat kad bulat dan hias piala.",
+        "evaluation": "Guru uji tapak stabil, bentuk 3D, cantuman dan kemasan."
+      },
+      "support_proposal": "PAK21: Semakan rakan. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 12,
+      "source_path": "rph_standalone/psv/year2/lesson_012.md",
+      "git_blob_sha": "34d63a10eee9ef2deedd6af155952410d7de2d07",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid periksa piala sendiri untuk mencari sambungan longgar.",
+        "exploration": "Murid uji tapak piala dan banding bentuk dengan karya rakan.",
+        "explanation": "Guru rujuk BT 25; murid terangkan bentuk konkrit dan imbangan.",
+        "elaboration": "Murid kemas cantuman, uji kestabilan dan pamer karya.",
+        "evaluation": "Guru nilai arca stabil, dua istilah seni dan satu pembaikan."
+      },
+      "support_proposal": "PAK21: Apresiasi rakan. EMK: menghargai karya."
+    },
+    {
+      "year": 2,
+      "pdp": 13,
+      "source_path": "rph_standalone/psv/year2/lesson_013.md",
+      "git_blob_sha": "ea42e88162bcbdc4c127ebcef43770264e83d3ff",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru pamer gasing leper dan jantung; murid bezakan bentuk.",
+        "exploration": "Murid sentuh tali tebal dan banding jalinan dua bulatan kad.",
+        "explanation": "Guru rujuk BT 30–31 dan tunjuk paksi tengah serta simetri.",
+        "elaboration": "Murid lakar dua gasing dan uji lilitan tali pada kad.",
+        "evaluation": "Guru semak dua lakaran, jalinan dan satu istilah imbangan."
+      },
+      "support_proposal": "PAK21: Banding objek berpasangan. EMK: warisan dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 14,
+      "source_path": "rph_standalone/psv/year2/lesson_014.md",
+      "git_blob_sha": "c0ed1564973b861a5311a02648020975e36130d6",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk kad bulat dan paksi prasiap; murid ramal pusat seimbang.",
+        "exploration": "Murid uji dua kedudukan paksi kertas tumpul pada model prasiap.",
+        "explanation": "Guru rujuk BT 32–33 dan jelaskan pusat paksi serta lilitan jalinan.",
+        "elaboration": "Murid lakar pusat paksi dan susun tali tebal mengikut reka bentuk.",
+        "evaluation": "Guru semak lakaran, dua ujian dan sebab pilihan imbangan."
+      },
+      "support_proposal": "PAK21: Perbincangan dapatan. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 15,
+      "source_path": "rph_standalone/psv/year2/lesson_015.md",
+      "git_blob_sha": "4cde864a912b9f8141a2892f12861b82887327bb",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid perhatikan putaran model gasing guru dan kenal pasti pusat.",
+        "exploration": "Murid susun kad prapotong, paksi tumpul dan tali sebelum mencantum.",
+        "explanation": "Guru tunjuk BT 32–33; lubang paksi disediakan guru, tali dililit kemas.",
+        "elaboration": "Murid cantum paksi prasiap, lekat tali, hias dan uji putaran di meja.",
+        "evaluation": "Guru nilai pusat paksi, kemasan lilitan dan putaran stabil."
+      },
+      "support_proposal": "PAK21: Uji karya berpasangan. EMK: keselamatan dan warisan."
+    },
+    {
+      "year": 2,
+      "pdp": 16,
+      "source_path": "rph_standalone/psv/year2/lesson_016.md",
+      "git_blob_sha": "b636539b2b4703713fe1e95fb3bafa446efd6c4a",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid ramal gasing yang berputar lebih lama berdasarkan paksi.",
+        "exploration": "Murid uji dua putaran terkawal dan catat tempohnya.",
+        "explanation": "Guru rujuk BT 33; murid kaitkan imbangan dan jalinan dengan ujian.",
+        "elaboration": "Murid kemas lilitan dan pusat paksi, kemudian banding putaran.",
+        "evaluation": "Guru semak tempoh, dua istilah seni dan satu pembaikan."
+      },
+      "support_proposal": "PAK21: Banding data putaran. EMK: pemikiran kritis dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 17,
+      "source_path": "rph_standalone/psv/year2/lesson_017.md",
+      "git_blob_sha": "602b2d5611b17b2c6f40f4efefd19bda4f4fe8a5",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk peralatan sukan; murid cari rupa dan garisan.",
+        "exploration": "Murid buat dua gosokan pada permukaan berjalinan selamat.",
+        "explanation": "Guru rujuk BT 38–39 dan jelaskan jalinan serta garisan titik dan putus.",
+        "elaboration": "Murid banding dua media dan lakar susunan buah untuk karya berikut.",
+        "evaluation": "Guru semak kad bahasa seni, dua sampel dan catatan perbezaan."
+      },
+      "support_proposal": "PAK21: Banding tekstur. EMK: kreativiti."
+    },
+    {
+      "year": 2,
+      "pdp": 18,
+      "source_path": "rph_standalone/psv/year2/lesson_018.md",
+      "git_blob_sha": "2bf55dd8bcb5cf4e16b0ca35448687cc6c504570",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru pamer contoh buah berjalinan; murid pilih kesan gosokan.",
+        "exploration": "Murid uji gosokan pada daun dan permukaan selamat.",
+        "explanation": "Guru rujuk BT 40–41 dan tunjuk cara mengisi lakaran dengan jalinan.",
+        "elaboration": "Murid lakar pisang, epal dan buah pilihan lalu isi rupa dengan gosokan.",
+        "evaluation": "Guru nilai rupa buah, dua kesan teknik, imbangan dan keselamatan."
+      },
+      "support_proposal": "PAK21: Perkongsian hasil teknik. EMK: kreativiti."
+    },
+    {
+      "year": 2,
+      "pdp": 19,
+      "source_path": "rph_standalone/psv/year2/lesson_019.md",
+      "git_blob_sha": "d90047191d79fb8f74c3713f8da06c951419270c",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat Warna-warni Buah-buahan dan kenal pasti ruang belum lengkap.",
+        "exploration": "Murid banding dua jalinan pada hasil sendiri dan rakan.",
+        "explanation": "Guru rujuk BT 40–41; murid terangkan rupa, garisan dan imbangan.",
+        "elaboration": "Murid tambah gosokan, kemas ton dan susun karya di galeri.",
+        "evaluation": "Guru semak kemasan; murid ulas dua unsur, kekuatan dan satu cadangan."
+      },
+      "support_proposal": "PAK21: Galeri karya. EMK: menghargai pandangan."
+    },
+    {
+      "year": 2,
+      "pdp": 20,
+      "source_path": "rph_standalone/psv/year2/lesson_020.md",
+      "git_blob_sha": "e82fd4dce6cd660795186b6f5bcf40b139e0ac91",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk susun atur galeri selamat; murid cadang tugas.",
+        "exploration": "Murid pilih tiga karya Unit 1–5 dan tinjau lokasi tanpa halangan.",
+        "explanation": "Guru rujuk BT 4–5 dan terangkan kapsyen tajuk, media dan teknik.",
+        "elaboration": "Murid hasilkan dua kapsyen, lakar pelan dan agih peranan.",
+        "evaluation": "Guru semak tiga karya, dua kapsyen, pelan dan tugas keselamatan."
+      },
+      "support_proposal": "PAK21: Kerja kumpulan. EMK: tanggungjawab dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 21,
+      "source_path": "rph_standalone/psv/year2/lesson_021.md",
+      "git_blob_sha": "bfed0197a4bf58324a905ee578b768dc2477bac5",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid semak tugas pameran penggal pertama dan laluan pelawat.",
+        "exploration": "Murid uji kedudukan karya dan pita pada ruang pameran.",
+        "explanation": "Guru rujuk BT 4–5; murid bincang cara apresiasi sopan.",
+        "elaboration": "Murid pasang karya, bimbing pelawat mengenali dua teknik dan beri ulasan.",
+        "evaluation": "Guru nilai apresiasi, pemasangan selamat dan pengurusan karya."
+      },
+      "support_proposal": "PAK21: Lawatan galeri. EMK: kerjasama."
+    },
+    {
+      "year": 2,
+      "pdp": 22,
+      "source_path": "rph_standalone/psv/year2/lesson_022.md",
+      "git_blob_sha": "3fe020f1954f82df8be45cc24301055a8801f4d8",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk kain bercetak; murid teka bahan pembentuk motif.",
+        "exploration": "Murid uji capan span dan tali tebal pada kain sampel.",
+        "explanation": "Guru rujuk BT 48–49 dan jelaskan rupa organik, geometri dan kontra.",
+        "elaboration": "Murid banding dua capan dan pilih kombinasi warna jelas.",
+        "evaluation": "Guru semak dua sampel dan satu perbandingan kontra."
+      },
+      "support_proposal": "PAK21: Banding sampel. EMK: kreativiti dan kebersihan."
+    },
+    {
+      "year": 2,
+      "pdp": 23,
+      "source_path": "rph_standalone/psv/year2/lesson_023.md",
+      "git_blob_sha": "812f6297dda18eae9a1958fdfa7dd7013bcc397a",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid banding dua reka bentuk blok motif.",
+        "exploration": "Murid susun tali tebal pada kad prapotong dan uji capan.",
+        "explanation": "Guru rujuk BT 50–51 dan tunjuk pembinaan blok kad bertali.",
+        "elaboration": "Murid lakar dua motif, bina blok dan uji cetakan pada kain.",
+        "evaluation": "Guru semak dua lakaran, blok dan hasil ujian corak."
+      },
+      "support_proposal": "PAK21: Perbincangan reka bentuk. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 24,
+      "source_path": "rph_standalone/psv/year2/lesson_024.md",
+      "git_blob_sha": "a607740020700de9ca8550f4761a739a6d2f2382",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru pamer corak kain berulang; murid ramal kesan tekanan tidak sekata.",
+        "exploration": "Murid uji sapuan cat dan tekanan blok pada kain sampel.",
+        "explanation": "Guru tunjuk BT 50–51: sapu cat poster dan terap blok.",
+        "elaboration": "Murid cetak dua motif berulang pada kain putih dengan tekanan sekata.",
+        "evaluation": "Guru nilai dua motif, susunan, kontra dan kemasan."
+      },
+      "support_proposal": "PAK21: Semak susunan motif rakan. EMK: kreativiti dan kebersihan."
+    },
+    {
+      "year": 2,
+      "pdp": 25,
+      "source_path": "rph_standalone/psv/year2/lesson_025.md",
+      "git_blob_sha": "2234063e753344435588ff40981f36708bcc81cf",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat kain bercetak kering dan cari motif kurang jelas.",
+        "exploration": "Murid banding susunan serta kontra warna pada kain rakan.",
+        "explanation": "Guru rujuk BT 51; murid jelaskan rupa dan kepelbagaian.",
+        "elaboration": "Murid kemas kain bercetak, pamer dan ulas jalinan tali serta motif.",
+        "evaluation": "Guru semak kemasan, dua istilah dan satu cadangan."
+      },
+      "support_proposal": "PAK21: Galeri mini. EMK: apresiasi."
+    },
+    {
+      "year": 2,
+      "pdp": 26,
+      "source_path": "rph_standalone/psv/year2/lesson_026.md",
+      "git_blob_sha": "c9c3ffa4e840bcaae88a8e1591996c287a2f83b6",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru pamer topeng serkup dan topeng rata; murid bezakan bentuk.",
+        "exploration": "Murid banding kad, felt, templat mata dan paruh kon.",
+        "explanation": "Guru rujuk BT 56–57 dan terangkan silinder serta penegasan paruh.",
+        "elaboration": "Murid lakar dua topeng burung dan cuba susunan mata serta paruh.",
+        "evaluation": "Guru semak dua lakaran dan contoh jalinan felt."
+      },
+      "support_proposal": "PAK21: Banding lakaran. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 27,
+      "source_path": "rph_standalone/psv/year2/lesson_027.md",
+      "git_blob_sha": "95a816d6e3b878f016c496926838f83e6e3e2e78",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat model silinder dan kenal pasti lokasi mata serta paruh.",
+        "exploration": "Murid ukur lilitan kad dan cuba templat mata.",
+        "explanation": "Guru rujuk BT 58–59; lubang mata disediakan guru, paruh berbentuk kon.",
+        "elaboration": "Murid lakar silinder, tanda dua mata dan pilih jalinan felt.",
+        "evaluation": "Guru semak lakaran, ruang mata dan bentuk kon."
+      },
+      "support_proposal": "PAK21: Perbincangan lakaran. EMK: keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 28,
+      "source_path": "rph_standalone/psv/year2/lesson_028.md",
+      "git_blob_sha": "088ab616d2757514aa70ac879518a27a791d98f8",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk Topeng Serkup Si Burung Kenek-kenek dan bahagiannya.",
+        "exploration": "Murid padankan kad manila, templat mata dan kon sebelum cantuman.",
+        "explanation": "Guru rujuk BT 58–59; sediakan lubang mata dan tunjuk cantuman.",
+        "elaboration": "Murid cantum silinder, lekat paruh dan hias felt tanpa menutup penglihatan.",
+        "evaluation": "Guru semak silinder, mata, paruh, kekukuhan felt dan keselamatan."
+      },
+      "support_proposal": "PAK21: Semakan binaan bersama rakan. EMK: keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 29,
+      "source_path": "rph_standalone/psv/year2/lesson_029.md",
+      "git_blob_sha": "60a754ef2d2775a2b241143a0549a0ff2e85a1e0",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid periksa topeng sendiri dan cari hiasan longgar.",
+        "exploration": "Murid banding penegasan paruh, bentuk dan jalinan felt.",
+        "explanation": "Guru rujuk BT 59 dan semak penglihatan serta pernafasan.",
+        "elaboration": "Murid kemas felt, paruh dan lubang mata dengan bantuan guru.",
+        "evaluation": "Guru nilai kemasan; murid beri dua istilah dan satu pembaikan."
+      },
+      "support_proposal": "PAK21: Apresiasi rakan. EMK: keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 30,
+      "source_path": "rph_standalone/psv/year2/lesson_030.md",
+      "git_blob_sha": "f1cfe18f0689e70af407f25707fcce7ee81b3bd5",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk gambar tembikar; murid teka bentuk dan permukaan.",
+        "exploration": "Murid banding doh dan tanah liat, golekkannya dan cuba picitan.",
+        "explanation": "Guru rujuk BT 64–65; jelaskan bentuk konkrit, jalinan tampak dan sentuh.",
+        "elaboration": "Murid bina dua sampel picitan dan banding dinding serta ruang.",
+        "evaluation": "Guru semak kad bahasa seni, sampel dan catatan perbezaan media."
+      },
+      "support_proposal": "PAK21: Banding tekstur. EMK: warisan seni."
+    },
+    {
+      "year": 2,
+      "pdp": 31,
+      "source_path": "rph_standalone/psv/year2/lesson_031.md",
+      "git_blob_sha": "8779c315052f55e79ec40801dc5764a5eea73268",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat dua bekas dengan ketebalan dinding berbeza.",
+        "exploration": "Murid cuba picitan bebola doh dan banding dinding nipis serta tebal.",
+        "explanation": "Guru rujuk BT 66–67; jelaskan bentuk kubus, silinder dan bukaan.",
+        "elaboration": "Murid lakar bekas berlabel dan pilih ketebalan daripada dua percubaan.",
+        "evaluation": "Guru semak lakaran, dua sampel dan alasan pilihan."
+      },
+      "support_proposal": "PAK21: Perbincangan dapatan. EMK: kreativiti."
+    },
+    {
+      "year": 2,
+      "pdp": 32,
+      "source_path": "rph_standalone/psv/year2/lesson_032.md",
+      "git_blob_sha": "374aa2756287d428db92414df1ad6f31fc51d6f7",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk bekas picitan mini; murid kenal pasti tapak dan bibir.",
+        "exploration": "Murid cuba tekanan ibu jari dan picitan pada doh lembut.",
+        "explanation": "Guru rujuk BT 68–69; tunjuk sfera, tekan pusat, picit dan keringkan.",
+        "elaboration": "Murid bina tembikar mini, rata tapak dan kukuhkan bibir sebelum pengeringan.",
+        "evaluation": "Guru nilai bukaan seimbang, dinding kukuh, dua ciri teknik dan keselamatan."
+      },
+      "support_proposal": "PAK21: Semakan bentuk. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 33,
+      "source_path": "rph_standalone/psv/year2/lesson_033.md",
+      "git_blob_sha": "d23b039c806d9c9f3c80d69dec99cabe6ee35b1e",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid periksa tembikar yang cukup kering dan pilih bahagian perlu dikemas.",
+        "exploration": "Murid banding kestabilan tapak dan jalinan dua karya.",
+        "explanation": "Guru rujuk BT 68–69; terangkan kemasan dan pewarnaan selepas kering.",
+        "elaboration": "Murid kemas bibir dan tapak, warna jika kering lalu pamer hasil.",
+        "evaluation": "Guru nilai kestabilan, kemasan, dua unsur seni dan satu cadangan."
+      },
+      "support_proposal": "PAK21: Apresiasi galeri. EMK: menghargai warisan."
+    },
+    {
+      "year": 2,
+      "pdp": 34,
+      "source_path": "rph_standalone/psv/year2/lesson_034.md",
+      "git_blob_sha": "7e00c29f783898ed003d9218ab8857c289e6dc91",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk bunga dan rama-rama; murid cari beza saiz dan warna.",
+        "exploration": "Murid cuba dua sapuan cat pada kertas kering dan banding ton.",
+        "explanation": "Guru rujuk BT 74–75; jelaskan kepelbagaian warna serta kontra.",
+        "elaboration": "Murid lakar dua susun atur Taman Mini dan pilih sapuan.",
+        "evaluation": "Guru semak lakaran, sampel teknik dan pemerhatian kontra."
+      },
+      "support_proposal": "PAK21: Banding warna. EMK: kreativiti."
+    },
+    {
+      "year": 2,
+      "pdp": 35,
+      "source_path": "rph_standalone/psv/year2/lesson_035.md",
+      "git_blob_sha": "818ec3b972c2c460471f4d556c5b0b11791f4d92",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat lakaran Taman Mini dan pilih kedudukan bunga serta rama-rama.",
+        "exploration": "Murid uji dua sapuan media pada kertas kering.",
+        "explanation": "Guru rujuk BT 76–77; terangkan pilihan media dan alat sapuan.",
+        "elaboration": "Murid hasilkan lakaran berlabel dan pilih media daripada dua percubaan.",
+        "evaluation": "Guru nilai lakaran, dua sapuan dan sebab pemilihan media."
+      },
+      "support_proposal": "PAK21: Perbincangan pilihan media. EMK: kreativiti."
+    },
+    {
+      "year": 2,
+      "pdp": 36,
+      "source_path": "rph_standalone/psv/year2/lesson_036.md",
+      "git_blob_sha": "52bd740c989c6228cd89b6ebcbb5329c786e052b",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru pamer Taman Mini; murid kenal pasti bunga, rama-rama dan latar.",
+        "exploration": "Murid cuba sapuan cat pada kertas kering serta titik putik kapas.",
+        "explanation": "Guru rujuk BT 78–79; tunjuk langkah lakaran, sapuan dan titik.",
+        "elaboration": "Murid hasilkan catan Taman Mini dengan bunga, rama-rama, titik dan ton latar.",
+        "evaluation": "Guru semak imej jelas, dua ciri teknik, warna dan keselamatan."
+      },
+      "support_proposal": "PAK21: Perkongsian teknik. EMK: kreativiti dan kebersihan."
+    },
+    {
+      "year": 2,
+      "pdp": 37,
+      "source_path": "rph_standalone/psv/year2/lesson_037.md",
+      "git_blob_sha": "a6c7683bb4486b2ee8f275763286362adec812fa",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat catan Taman Mini kering dan kenal pasti kemasan.",
+        "exploration": "Murid banding kontra, ton dan kepelbagaian warna dengan rakan.",
+        "explanation": "Guru rujuk BT 78–79 dan tunjuk cara membingkai hasil kering.",
+        "elaboration": "Murid kemas bunga serta rama-rama dan bingkai catan apabila kering.",
+        "evaluation": "Guru nilai hasil berbingkai, dua istilah dan satu pembaikan."
+      },
+      "support_proposal": "PAK21: Apresiasi berpasangan. EMK: menghargai karya."
+    },
+    {
+      "year": 2,
+      "pdp": 38,
+      "source_path": "rph_standalone/psv/year2/lesson_038.md",
+      "git_blob_sha": "68dc54eaa61682309c39c82cadb76e589b4249c2",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk resis; murid ramal kesan cat di atas oil pastel.",
+        "exploration": "Murid cuba dua garisan oil pastel dan sapu cat cair pada sampel.",
+        "explanation": "Guru rujuk BT 84–85; jelaskan penolakan cat dan pergerakan garisan.",
+        "elaboration": "Murid banding sampel dan lakar ikan serta riak Suasana Hidupan Laut.",
+        "evaluation": "Guru semak kad bahasa seni, dua sampel dan beza media."
+      },
+      "support_proposal": "PAK21: Perbincangan dapatan. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 39,
+      "source_path": "rph_standalone/psv/year2/lesson_039.md",
+      "git_blob_sha": "8d5e46f79cda9db956c957b0dfc03b1d8d9d947d",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid lihat Suasana Hidupan Laut dan cari garisan pergerakan.",
+        "exploration": "Murid uji garisan putih serta warna cerah dengan oil pastel dan cat cair.",
+        "explanation": "Guru rujuk BT 88–89; tunjuk resis tanpa murid mengendalikan lilin.",
+        "elaboration": "Murid lakar ikan, riak dan tumbuhan laut lalu sapu cat poster cair.",
+        "evaluation": "Guru nilai imej, tiga variasi garisan, kemasan dan keselamatan."
+      },
+      "support_proposal": "PAK21: Perkongsian teknik. EMK: kreativiti dan keselamatan."
+    },
+    {
+      "year": 2,
+      "pdp": 40,
+      "source_path": "rph_standalone/psv/year2/lesson_040.md",
+      "git_blob_sha": "db42586ab4001ef307ccb63e264d9b94f8ceed3d",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid periksa resis pada karya sendiri dan pilih bahagian perlu dikemas.",
+        "exploration": "Murid banding pergerakan dan kontra pada dua karya laut.",
+        "explanation": "Guru rujuk BT 88–89; murid jelaskan bagaimana oil pastel menolak cat.",
+        "elaboration": "Murid kemas ikan dan riak, pamer hasil serta terangkan teknik resis.",
+        "evaluation": "Guru semak kemasan; murid beri dua istilah dan satu cadangan."
+      },
+      "support_proposal": "PAK21: Galeri karya. EMK: menghargai hasil rakan."
+    },
+    {
+      "year": 2,
+      "pdp": 41,
+      "source_path": "rph_standalone/psv/year2/lesson_041.md",
+      "git_blob_sha": "2fa22e358cde92a642329ce0cf1a7c688e831df4",
+      "ready": false,
+      "phases": {
+        "engagement": "Guru tunjuk galeri penggal kedua; murid bincang tanggungjawab.",
+        "exploration": "Murid pilih tiga karya Unit 6–10 dan semak lokasi selamat.",
+        "explanation": "Guru rujuk BT 46–47 dan jelaskan perancangan pameran Seni Visual.",
+        "elaboration": "Murid sediakan kapsyen, pelan galeri dan pembahagian tugas.",
+        "evaluation": "Guru semak tiga karya, kapsyen, pelan serta keselamatan."
+      },
+      "support_proposal": "PAK21: Kerja kumpulan. EMK: tanggungjawab."
+    },
+    {
+      "year": 2,
+      "pdp": 42,
+      "source_path": "rph_standalone/psv/year2/lesson_042.md",
+      "git_blob_sha": "9d16d20f4662a4faea647375a87ca5d770b10e18",
+      "ready": false,
+      "phases": {
+        "engagement": "Murid semak tugasan galeri akhir dan laluan pelawat.",
+        "exploration": "Murid cuba kedudukan karya Unit 6–10 serta semak label dan pemasangan.",
+        "explanation": "Guru rujuk BT 46–47; murid bincang apresiasi sopan dan pengurusan.",
+        "elaboration": "Murid pamer karya, jelaskan dua teknik, beri ulasan dan pulangkan karya.",
+        "evaluation": "Guru nilai ulasan, keselamatan galeri dan kebersihan."
+      },
+      "support_proposal": "PAK21: Lawatan galeri. EMK: kerjasama dan penghargaan."
     }
   ]
 }
