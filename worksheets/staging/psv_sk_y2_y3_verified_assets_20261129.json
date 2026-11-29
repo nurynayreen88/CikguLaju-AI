@@ -18,12 +18,16 @@
       "student": {
         "drive_file_id": "1F5lcxyPHoee23d-5WQo8hdCXq-NbRxzY",
         "filename": "PSV_SK_T2_001_MURID.pdf",
-        "size_bytes": 746149
+        "size_bytes": 746149,
+        "sha256": "cb2923e1576e9f538fd3a2df7f263c938eba960e9b98470a2c6dd94d51817c1b",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1QsyxrWN5UmUIBgtb0GXH0dxS_Bz1-pyp",
         "filename": "PSV_SK_T2_001_SKEMA.pdf",
-        "size_bytes": 733449
+        "size_bytes": 733449,
+        "sha256": "7b37cc21cac686d95676bbc06c436c0a262a2855e2eaa7c3a2286e4d52ccb7a3",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -46,12 +50,16 @@
       "student": {
         "drive_file_id": "1wWZPiWHt5j5MEchResINom1sJje40Q3n",
         "filename": "PSV_SK_T2_002_MURID.pdf",
-        "size_bytes": 1177380
+        "size_bytes": 1177380,
+        "sha256": "a337b93c3fff8abb967c35dd82c35fab3dfa5ac08d41640a89b05b29b925b623",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1wdf6cMs0tOsHBPmEGjMeQAD1SIFyjf2b",
         "filename": "PSV_SK_T2_002_SKEMA.pdf",
-        "size_bytes": 741477
+        "size_bytes": 741477,
+        "sha256": "7fbbe95b823d10c6c560a8994380098fd50cdfdb0daf04cdf858f510965028f9",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -74,12 +82,16 @@
       "student": {
         "drive_file_id": "1mSPMQeBrZPiFpSoukg7jbPOKxuSUeHAm",
         "filename": "PSV_SK_T2_003_MURID.pdf",
-        "size_bytes": 755388
+        "size_bytes": 755388,
+        "sha256": "765412771a03d704f0c882c6805ca77885960bbeabc4471d6c62ac16c91d80ca",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1PtNXiaAJ5LRm4C-fl6NFyFV6lw3shLMq",
         "filename": "PSV_SK_T2_003_SKEMA.pdf",
-        "size_bytes": 741262
+        "size_bytes": 741262,
+        "sha256": "bb7ade33441d157f2227a931b4370d8b2ffa6caeef05d0ce3aab424300534748",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -102,12 +114,16 @@
       "student": {
         "drive_file_id": "16n4bQhIN1bhGli4fe_xFNVB8gqLzxX9U",
         "filename": "PSV_SK_T2_004_MURID.pdf",
-        "size_bytes": 1283411
+        "size_bytes": 1283411,
+        "sha256": "97dc8dfba6ef387499b01c3fb555128db72c835be3e7e446304b95412c9e052f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1JfXJqO5xQ3qcXsq_JWl5hecvMb4GzEG8",
         "filename": "PSV_SK_T2_004_SKEMA.pdf",
-        "size_bytes": 741511
+        "size_bytes": 741511,
+        "sha256": "fe888f7f3d6eb251945423729bb7b2019b849a3544ace2145c624f1b19f39a3e",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -130,12 +146,16 @@
       "student": {
         "drive_file_id": "1ig8ZLVYo8npWX4fuG9NwaiyGknavd1pV",
         "filename": "PSV_SK_T2_005_MURID.pdf",
-        "size_bytes": 1434704
+        "size_bytes": 1434704,
+        "sha256": "00fed16beb6d3b1614c855449079b8bcc6f2a9a031f6e2c698444bde33ad0875",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1z8J7BPNHGCIvY1HxCcBXdP0ZolSvpKCU",
         "filename": "PSV_SK_T2_005_SKEMA.pdf",
-        "size_bytes": 1422949
+        "size_bytes": 1422949,
+        "sha256": "049bb56a71655ec8d80889e7969540b7f3a8d8bd03accae50c37afda20caaf12",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -158,12 +178,16 @@
       "student": {
         "drive_file_id": "1OriYKA-U7c7hJqoVFSjHv65XuZtMYDyd",
         "filename": "PSV_SK_T2_006_MURID.pdf",
-        "size_bytes": 737866
+        "size_bytes": 737866,
+        "sha256": "9a58a08c000aeeb9f1e5e7e9b649d13928e54e7bfd655c9b86309c81a5a737a1",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1h9OFcDZORZWeEQnTH_fRwetzu4WKrxOF",
         "filename": "PSV_SK_T2_006_SKEMA.pdf",
-        "size_bytes": 729350
+        "size_bytes": 729350,
+        "sha256": "b223478c2878b143880f15839b00009208bcbddb2c583c3ad693461faff92b62",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -186,12 +210,16 @@
       "student": {
         "drive_file_id": "1pojHCSpFKheiJaHX6NaHhvJ7Z2YRkpZP",
         "filename": "PSV_SK_T2_007_MURID.pdf",
-        "size_bytes": 737197
+        "size_bytes": 737197,
+        "sha256": "0ad06b9b8c2f60455fdde0d12f9cc43c424ada63501ec77fba7d5b4f1370d7b6",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1Nd-Mg5dQ1vy_7quVsT5HgDpPywa8nsQE",
         "filename": "PSV_SK_T2_007_SKEMA.pdf",
-        "size_bytes": 728675
+        "size_bytes": 728675,
+        "sha256": "57809a879b367b652c5da8f65c5aa7c1e09989b1c6fa48f83e13ffbc67083b20",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -214,12 +242,16 @@
       "student": {
         "drive_file_id": "1c9kxZQr3XgWkynPnZ_IkRyxcHjxdH0r9",
         "filename": "PSV_SK_T2_008_MURID.pdf",
-        "size_bytes": 759774
+        "size_bytes": 759774,
+        "sha256": "de9c5d2a23bc5499ea19b569ca23008e7b29e5bbdc07bf6df4d982021ddeb6ec",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1CE7u-7QkOM0o788AzpqIjwY4uFyqC7UF",
         "filename": "PSV_SK_T2_008_SKEMA.pdf",
-        "size_bytes": 741456
+        "size_bytes": 741456,
+        "sha256": "8aafebce5eee4bd84834ebcc97a5516c7279c85dcaf5dbf3721bed8ef71c5d7d",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -242,12 +274,16 @@
       "student": {
         "drive_file_id": "17Jp-zOHZmC0Zrw7X2iih_isiVb4mMJmK",
         "filename": "PSV_SK_T2_009_MURID.pdf",
-        "size_bytes": 1084945
+        "size_bytes": 1084945,
+        "sha256": "828ba72608e4bc44f54854fc3ac08aee4c2ba438c4e019bbcc62c458dee207b9",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "12_OCuObwgLlop8Kl_hL98tAMBc8rP7Ne",
         "filename": "PSV_SK_T2_009_SKEMA.pdf",
-        "size_bytes": 741658
+        "size_bytes": 741658,
+        "sha256": "9608b6a284f93921d88ffed725f58e6e7fc054ca36c56595c54cab026b56f60c",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -270,12 +306,16 @@
       "student": {
         "drive_file_id": "14dwx0mQNp86gbUbImyZGIYi6muzTaDpG",
         "filename": "PSV_SK_T2_010_MURID.pdf",
-        "size_bytes": 1468601
+        "size_bytes": 1468601,
+        "sha256": "b87c7577513f5034c74efcf54a2c20dd6383eaf5c070f220723ddd5041934413",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "1vzeyFexxShDseBPmGGEUlMrqk1xAsvjR",
         "filename": "PSV_SK_T2_010_SKEMA.pdf",
-        "size_bytes": 900837
+        "size_bytes": 900837,
+        "sha256": "07e467b39cca3152d58aa14e4a969b50f0088717da2ef43f01cef5c1b7cc234e",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -298,12 +338,16 @@
       "student": {
         "drive_file_id": "1FobLM4Fb_kJ5dAOf65DE-VEBxlh-faQJ",
         "filename": "PSV_SK_T2_011_MURID.pdf",
-        "size_bytes": 1468088
+        "size_bytes": 1468088,
+        "sha256": "4b611619719ed12e949ffb38d71980a51dbb3dfd1894362ec2d4c9a3ec1746b9",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "1duEe6bhrlAqTPjPiSFCzGNeuRzrFVCBu",
         "filename": "PSV_SK_T2_011_SKEMA.pdf",
-        "size_bytes": 900102
+        "size_bytes": 900102,
+        "sha256": "215b189c0ec13cf94ee3d6be71722a2d17992769b5546739f1d562b7131fc76b",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -326,12 +370,16 @@
       "student": {
         "drive_file_id": "1HFTLRikMyytj0t5DeZF_q2pFRJluus-U",
         "filename": "PSV_SK_T2_012_MURID.pdf",
-        "size_bytes": 1054102
+        "size_bytes": 1054102,
+        "sha256": "b46f220e45c5724286dccd8b3dcf3dfe512b732a60c8d79e5101603eefa7884d",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1k93YTKJELMdexFAtZyxpP4OTXcFQa67Y",
         "filename": "PSV_SK_T2_012_SKEMA.pdf",
-        "size_bytes": 741485
+        "size_bytes": 741485,
+        "sha256": "5e41c25f5b86d36e7364fbe676776d9c15f5097291d21a261c14ad305c218114",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -354,12 +402,16 @@
       "student": {
         "drive_file_id": "1sczV6ap-JxpTXVmsggZB7DqNlcrZkitZ",
         "filename": "PSV_SK_T2_013_MURID.pdf",
-        "size_bytes": 921405
+        "size_bytes": 921405,
+        "sha256": "1a8c367c9417adaa0d6218890d949841c37ea2736a8036c1a504504400dd89db",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1RrJxjyKwmIJzx3AgUFZSoo7DaHqsaWxC",
         "filename": "PSV_SK_T2_013_SKEMA.pdf",
-        "size_bytes": 741248
+        "size_bytes": 741248,
+        "sha256": "794d2cc79b06c18aee04ce696be042b9c8ecdad04e4c7807d91fad9efc952064",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -382,12 +434,16 @@
       "student": {
         "drive_file_id": "1mKDm57ix2TyN054WtysWkXjb8Rv24RJY",
         "filename": "PSV_SK_T2_014_MURID.pdf",
-        "size_bytes": 1434735
+        "size_bytes": 1434735,
+        "sha256": "4d6f88e2ccfedc42950ee030ed3435df3d6353e0a33d93f5759c2f525e644d92",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1m_l2w7QWGZE1O20QN0dUNuHKAd_SCVeH",
         "filename": "PSV_SK_T2_014_SKEMA.pdf",
-        "size_bytes": 1422859
+        "size_bytes": 1422859,
+        "sha256": "89f1ee844e2706341ec68e480230357085b1066f8b3ddd710cebe0d4c073eac1",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -410,12 +466,16 @@
       "student": {
         "drive_file_id": "1Idt2F71m_x_ElFSuT25Polue6Oogg88C",
         "filename": "PSV_SK_T2_015_MURID.pdf",
-        "size_bytes": 1434772
+        "size_bytes": 1434772,
+        "sha256": "7332123ea549a3a8b829130bb87579186a8edded50400c75022ee982f5b3a5ee",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1bEHNs9z8q2n604rnfQVwlQvSyiwgHBm7",
         "filename": "PSV_SK_T2_015_SKEMA.pdf",
-        "size_bytes": 1422932
+        "size_bytes": 1422932,
+        "sha256": "b911ec717f6e14f4555c9b4eb3bb795fb4d1ee6a661d9aa2f8a50beeca84f82b",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -438,12 +498,16 @@
       "student": {
         "drive_file_id": "1TuUrdrpdjq9hAYQ0TzDLU841GG2JKrla",
         "filename": "PSV_SK_T2_016_MURID.pdf",
-        "size_bytes": 753949
+        "size_bytes": 753949,
+        "sha256": "75a82eb8d3f785ce5b03c12841c2c172d007e6c8a69f7580270b649841581dac",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1ez8iqX2HoRrTTZiG3i3bAry1zyyeJZ6C",
         "filename": "PSV_SK_T2_016_SKEMA.pdf",
-        "size_bytes": 741476
+        "size_bytes": 741476,
+        "sha256": "7b218ae16d41e633a0dd3232f7d58ae46feef340bbd3b1e4f6aa59579d638f25",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -466,12 +530,16 @@
       "student": {
         "drive_file_id": "1nPLTE8XexqlFr0DFUQWzU8S_1h9UA3X4",
         "filename": "PSV_SK_T2_017_MURID.pdf",
-        "size_bytes": 757984
+        "size_bytes": 757984,
+        "sha256": "ea0d9ae76bd7795f8322047d4bc6e52ee3c1a3031cdf0521d8254c209de5d89a",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1uMnmSZt83jCB3ZW_g68zbQXkaq3Y4G28",
         "filename": "PSV_SK_T2_017_SKEMA.pdf",
-        "size_bytes": 741247
+        "size_bytes": 741247,
+        "sha256": "24e09576126a6365e7e4b946e37923b95f8e24e777281bcb507f15f4928bb291",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -494,12 +562,16 @@
       "student": {
         "drive_file_id": "1sdrUT1sLRJkQLUENczYcDYYeYpIfVF6R",
         "filename": "PSV_SK_T2_018_MURID.pdf",
-        "size_bytes": 898496
+        "size_bytes": 898496,
+        "sha256": "158ecd07a730ec5958f327b20c339e320fd4ed57e2a96e7fcfb5ce3b571272fc",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "13uSRo6j3i1gnwIGCRu4oArYUK-i3zvFa",
         "filename": "PSV_SK_T2_018_SKEMA.pdf",
-        "size_bytes": 741246
+        "size_bytes": 741246,
+        "sha256": "1360d81343c38e153c4d3586af145a5553f27c292a34419ee28fa2696ac16cb1",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -522,12 +594,16 @@
       "student": {
         "drive_file_id": "1orI1Y3OGunGmDkycmVYRQFmaeIqZZn6h",
         "filename": "PSV_SK_T2_019_MURID.pdf",
-        "size_bytes": 753424
+        "size_bytes": 753424,
+        "sha256": "2faae97fccce7c420474efd73ee7dbf07c60ab33fb41b93b8aead9fdf2bcd0f8",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1494Ocox1-Pt7O3PQGjeDqp7K0Fpc0mCu",
         "filename": "PSV_SK_T2_019_SKEMA.pdf",
-        "size_bytes": 741245
+        "size_bytes": 741245,
+        "sha256": "1f53336ff193d3fbbf7f0d24f0bc13a126704c5e6f6b68850f8fa13c976ca1f0",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -550,12 +626,16 @@
       "student": {
         "drive_file_id": "1cKQH5k5t4E738fAx56U2E0ENsAK_VWk4",
         "filename": "PSV_SK_T2_020_MURID.pdf",
-        "size_bytes": 737482
+        "size_bytes": 737482,
+        "sha256": "120b9b5f897b299dcb6978f5f199c2a7baa2922826d09f58b799ab6b13a0433d",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1_-sOaeFUZFHA_oC5_iTucqffb21OtzYx",
         "filename": "PSV_SK_T2_020_SKEMA.pdf",
-        "size_bytes": 728812
+        "size_bytes": 728812,
+        "sha256": "02a15797334d2a72a082e1362d79cc9f3be289826a0d5ef4a6a1ad3515f91f62",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -578,12 +658,16 @@
       "student": {
         "drive_file_id": "1E8f74GCL3cjAnkiUIZD6Zyc_tMJfj2XK",
         "filename": "PSV_SK_T2_021_MURID.pdf",
-        "size_bytes": 756831
+        "size_bytes": 756831,
+        "sha256": "55042c0dc6cdf605d0a8c43793d1e593fb10e0e7e4074ae5691d33ee35f5ab44",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "15BS-uhpMlxvl38iWkC2hvM8g8je3xQck",
         "filename": "PSV_SK_T2_021_SKEMA.pdf",
-        "size_bytes": 741446
+        "size_bytes": 741446,
+        "sha256": "d89ad26e0e72a96df0d663d5cffb12f725f297af6d13083bb653ff72f896d23f",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -606,12 +690,16 @@
       "student": {
         "drive_file_id": "1OXiigb3Qz8LAIBQuo5Q_lifD1Jw_8kSZ",
         "filename": "PSV_SK_T2_022_MURID.pdf",
-        "size_bytes": 754994
+        "size_bytes": 754994,
+        "sha256": "d31c0e4192a988929724b404f0e39db616522d3774fa3cd2ff7cb22a65f17847",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1FhJ4nx4SxPUkCHjx8_gMVFqZQ3osd9w4",
         "filename": "PSV_SK_T2_022_SKEMA.pdf",
-        "size_bytes": 741263
+        "size_bytes": 741263,
+        "sha256": "36c712d0aebede89e8cfadcf5b104cebea8fb78eebcfb5fbf0225c811a0b87c1",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -634,12 +722,16 @@
       "student": {
         "drive_file_id": "1pOeJz71XNTDW_xjjI2_lM6rXg2lIuj3Z",
         "filename": "PSV_SK_T2_023_MURID.pdf",
-        "size_bytes": 1434397
+        "size_bytes": 1434397,
+        "sha256": "90393d87a103fef8db31ea6b7ddc37ac2e88ccba44ccf33b3023685b66dfe647",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1sIc2jt-DuCOe7wirT3Eex23XR3AI8hRh",
         "filename": "PSV_SK_T2_023_SKEMA.pdf",
-        "size_bytes": 1422926
+        "size_bytes": 1422926,
+        "sha256": "58d54ab6661ac6c95fd31d2c619750d0390bb810f58662a8436be1fd90c68b0f",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -662,12 +754,16 @@
       "student": {
         "drive_file_id": "1eeBG1DxJ8j_BAEc9KoJqpFdhir-FWlMw",
         "filename": "PSV_SK_T2_024_MURID.pdf",
-        "size_bytes": 1513971
+        "size_bytes": 1513971,
+        "sha256": "e1018c00839ca468874aa8c09276b44c31cc47fdc31201525218fc44408a0d5f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1uQlVlgmpJXn_PfJi7DqysRlqZylTOam_",
         "filename": "PSV_SK_T2_024_SKEMA.pdf",
-        "size_bytes": 1422680
+        "size_bytes": 1422680,
+        "sha256": "2d60b20f0e6c167cc8e5fd1b6b72ab9ef92bc8e166c0b8c0d4c2af768b24f404",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -690,12 +786,16 @@
       "student": {
         "drive_file_id": "1HNyqZSiEexwjL1_qqLS93b3bYSTb2N7B",
         "filename": "PSV_SK_T2_025_MURID.pdf",
-        "size_bytes": 908888
+        "size_bytes": 908888,
+        "sha256": "d917eef15917894314a149fe167a7003d988f1f666d11140bb83f569b912c142",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "13LbzdIdProcKhi54U6GsAdb_CoXuJBqV",
         "filename": "PSV_SK_T2_025_SKEMA.pdf",
-        "size_bytes": 741528
+        "size_bytes": 741528,
+        "sha256": "cde8f32f5cdbcc4b0b2431ff84e05861316dd7cc519ecd853000f5cd83360683",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -718,12 +818,16 @@
       "student": {
         "drive_file_id": "1dBWmb8pnJazLFr9F9LD3clnQFYwV0a_X",
         "filename": "PSV_SK_T2_026_MURID.pdf",
-        "size_bytes": 838930
+        "size_bytes": 838930,
+        "sha256": "6d60fbad366fdd5ac2bd49ea810aa5773cfa62eb42948de9cb353fb20f5ccd7e",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1KtvWzLCfohJXYPN8KpwCpODRZMdDWJmF",
         "filename": "PSV_SK_T2_026_SKEMA.pdf",
-        "size_bytes": 741530
+        "size_bytes": 741530,
+        "sha256": "222440891ecd86a11fdc9b7f80d16ffb501001f6c7bf3164d8834adb70f08caf",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -746,12 +850,16 @@
       "student": {
         "drive_file_id": "19A-NilyCKqwA7i_KmwCmQCoJj2Po_qRM",
         "filename": "PSV_SK_T2_027_MURID.pdf",
-        "size_bytes": 1479268
+        "size_bytes": 1479268,
+        "sha256": "b409ed3c84cf734bcff1edec8e7220db5340f31c2421c3e64302ec1b96d2b574",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1tDo8TPsRCKVbCyA_5YbbuFUC50Jn3y5j",
         "filename": "PSV_SK_T2_027_SKEMA.pdf",
-        "size_bytes": 1423170
+        "size_bytes": 1423170,
+        "sha256": "3529faaca1c15c207ebf4b7f7ed8813f7997f455c0410988f9e1035b2d75145e",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -774,12 +882,16 @@
       "student": {
         "drive_file_id": "1lfDFkoOzOixPsiJOt9JxngucCMbAYDi-",
         "filename": "PSV_SK_T2_028_MURID.pdf",
-        "size_bytes": 1460320
+        "size_bytes": 1460320,
+        "sha256": "5f136383af03ca140bd51b1070b375903349842c82141d088e4ac131369bfb18",
+        "pages": 4
       },
       "teacher_key": {
         "drive_file_id": "1-0wAKZIooYVaeEW3uKu-3Am7KIOqTA0n",
         "filename": "PSV_SK_T2_028_SKEMA.pdf",
-        "size_bytes": 772843
+        "size_bytes": 772843,
+        "sha256": "46db8b6f7e6d3a493ab1ab1eff48bc480dfdcea5d8ca1eeb71d360fa888a6d92",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -802,12 +914,16 @@
       "student": {
         "drive_file_id": "10deHalMfFb0s5x1-pVq_6YLEa-SqREuO",
         "filename": "PSV_SK_T2_029_MURID.pdf",
-        "size_bytes": 795741
+        "size_bytes": 795741,
+        "sha256": "9768fb601fef19e00050c0f853c631d7792421c4fefd9d00d1f81196108da98a",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1bGzklWNlcifejc6uYgxA37U5D9y0W8xR",
         "filename": "PSV_SK_T2_029_SKEMA.pdf",
-        "size_bytes": 741770
+        "size_bytes": 741770,
+        "sha256": "555c0a73f9b301706c26a7c47e6135afe21c28baff8dc114685243dc1d88e680",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -830,12 +946,16 @@
       "student": {
         "drive_file_id": "1QHAVxMXGf8wp7uxot7CYC9RbgiVqHKsy",
         "filename": "PSV_SK_T2_030_MURID.pdf",
-        "size_bytes": 824019
+        "size_bytes": 824019,
+        "sha256": "ee4cff16fc1f1cf4f1d32e8c5665ebd5b45519bd7232d591fca55bf5edba1149",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1qVzeV7P38Eaf_impUUVt-Vycx5TkQAue",
         "filename": "PSV_SK_T2_030_SKEMA.pdf",
-        "size_bytes": 741553
+        "size_bytes": 741553,
+        "sha256": "5095c98bba692b73f73325b03246254074bcccdcce3ff23f7eb175311ec55657",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -858,12 +978,16 @@
       "student": {
         "drive_file_id": "1g1U1cISUCLjd4QhSHY7szrKzESWnRNDl",
         "filename": "PSV_SK_T2_031_MURID.pdf",
-        "size_bytes": 784614
+        "size_bytes": 784614,
+        "sha256": "ea273bf1b550da4071b1fc67e89b2d7815ea2f689486234126e0f09e68b66251",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "16FI4yClPxZTZfxKVlbmpuE91M3lqvcu-",
         "filename": "PSV_SK_T2_031_SKEMA.pdf",
-        "size_bytes": 741303
+        "size_bytes": 741303,
+        "sha256": "202b221da3682999f8b878589d3753a80c1f651c9471281ec945aa7966deaef4",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -886,12 +1010,16 @@
       "student": {
         "drive_file_id": "18qs-Ly-eM8PfKyUJnm1RiaIx8vA8Q-Hd",
         "filename": "PSV_SK_T2_032_MURID.pdf",
-        "size_bytes": 1507314
+        "size_bytes": 1507314,
+        "sha256": "537709fa822afb02e8fddc538d31dfce2c61b65ed56fe3a120901bc0468f89e0",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "12Sgy2ov8_I9NXhAPh-t23gEsttv-CE7x",
         "filename": "PSV_SK_T2_032_SKEMA.pdf",
-        "size_bytes": 1422936
+        "size_bytes": 1422936,
+        "sha256": "8ce003945d2fbc2d6d18d26d0621d4290b183825cf39837da537cee6ded65bfb",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -914,12 +1042,16 @@
       "student": {
         "drive_file_id": "1t4dtmXofTG_rjWYd7ryZMLrIJP9Woktt",
         "filename": "PSV_SK_T2_033_MURID.pdf",
-        "size_bytes": 824004
+        "size_bytes": 824004,
+        "sha256": "902f11fae49a48409511fb9992747484b953a63a7055bf74a9abf735c02a68b9",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1i8KWTyGoBIBaMYafdAgGbH0k-4dzOaoz",
         "filename": "PSV_SK_T2_033_SKEMA.pdf",
-        "size_bytes": 741758
+        "size_bytes": 741758,
+        "sha256": "88b680a3915b6ba2af1c8bee66a486835567021d51a475cf8a0ba4389b27b48e",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -942,12 +1074,16 @@
       "student": {
         "drive_file_id": "1GYJ2f0RxEE3tcVsitvYKmzLKNyTXXVLM",
         "filename": "PSV_SK_T2_034_MURID.pdf",
-        "size_bytes": 807246
+        "size_bytes": 807246,
+        "sha256": "b7ac2552de7dbe71e16c0f21b36730e0920f5101b3c31ee86269aedd065e3c06",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1hW8nkqCUCs1fQmBtDJDqDPr-30tPUMZc",
         "filename": "PSV_SK_T2_034_SKEMA.pdf",
-        "size_bytes": 741755
+        "size_bytes": 741755,
+        "sha256": "50e22d3dd47ffebee40c1c1c38d387df0a0903ff7f9f30fe0d5054e2465f63a6",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -970,12 +1106,16 @@
       "student": {
         "drive_file_id": "1plLgWyBJRcschSxs43R8ob1Ia5FEH9SH",
         "filename": "PSV_SK_T2_035_MURID.pdf",
-        "size_bytes": 819159
+        "size_bytes": 819159,
+        "sha256": "7a97abb19974669e17d4c5dfe64e2363e696b26172565aa9b1c1f9044ba1b968",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1S-g1g-i-WbPpnsq1JDH39I5z0BsB5d-s",
         "filename": "PSV_SK_T2_035_SKEMA.pdf",
-        "size_bytes": 741543
+        "size_bytes": 741543,
+        "sha256": "ab7249b9eb02b2ab2f1c98b2426107159724fdc3ca66288f7f8005129b5519df",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -998,12 +1138,16 @@
       "student": {
         "drive_file_id": "1stYsalOHfexY8AzV0KMYZmK02lQ0V9mx",
         "filename": "PSV_SK_T2_036_MURID.pdf",
-        "size_bytes": 1502065
+        "size_bytes": 1502065,
+        "sha256": "563f3d6df4f6c8ad86ee01e460eff060b09f92a5552b3d6dab1bda837159785b",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1URHMAgXz5DJbLnRiHHmN-JDQsqUDj0ag",
         "filename": "PSV_SK_T2_036_SKEMA.pdf",
-        "size_bytes": 1423112
+        "size_bytes": 1423112,
+        "sha256": "3808f51a6b4ee07276601c028080d49bd80886803d6258f987f319d9837d7a35",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1026,12 +1170,16 @@
       "student": {
         "drive_file_id": "1OoHs3zhBP-uxk4pjHnwUfpf9110F2PMT",
         "filename": "PSV_SK_T2_037_MURID.pdf",
-        "size_bytes": 819934
+        "size_bytes": 819934,
+        "sha256": "0fc0968d96c118dfbc9be7bd1b36c7eddb0df9f9d751f5054692bd680c04eaf4",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1bO_bSyL1eO-E_Xgl3PAy6SHwsqNgE06E",
         "filename": "PSV_SK_T2_037_SKEMA.pdf",
-        "size_bytes": 741986
+        "size_bytes": 741986,
+        "sha256": "a1ea689181ffdb860beb96c87dc2f1a068f7d866cf89a255a34fe6934808ad09",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1054,12 +1202,16 @@
       "student": {
         "drive_file_id": "1McN4sKqUDiDCE9UXPwudZrrEccW8p5Rb",
         "filename": "PSV_SK_T2_038_MURID.pdf",
-        "size_bytes": 856911
+        "size_bytes": 856911,
+        "sha256": "8eccd7ca3b20c4fd49d610403391613899d8ea80499d4c8589474823139a2254",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "18Sxn6HbDsYnhoqq9npG0QQ_xUjXkvieQ",
         "filename": "PSV_SK_T2_038_SKEMA.pdf",
-        "size_bytes": 741312
+        "size_bytes": 741312,
+        "sha256": "cf7021fae20d9f84ca2e6cec570a24edc53ae3c14978bd5532ca251f5687d609",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1082,12 +1234,16 @@
       "student": {
         "drive_file_id": "1-m_s0y-H7JklN_Mt_IXWv6DLQkwau7G2",
         "filename": "PSV_SK_T2_039_MURID.pdf",
-        "size_bytes": 1539772
+        "size_bytes": 1539772,
+        "sha256": "efc52b5cf9daeeb3c1479cff112c6e9d72ca71900eae42b3e71bde6662e86a93",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "11tmyIrjZ2Vf3fJvPlKCFTcnIBv-cFhoS",
         "filename": "PSV_SK_T2_039_SKEMA.pdf",
-        "size_bytes": 1423146
+        "size_bytes": 1423146,
+        "sha256": "9f8312914c1bb99c4968f5b7240bf6c5bb1b19d4d4016981e5df5ad22de1aef9",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1110,12 +1266,16 @@
       "student": {
         "drive_file_id": "1jv5A0xw28r0VDtxGPhzEbhwtYCyCHOUj",
         "filename": "PSV_SK_T2_040_MURID.pdf",
-        "size_bytes": 857838
+        "size_bytes": 857838,
+        "sha256": "41d720074eca04f7fc4b65bc80b0f6eeff3c7080045787d8b70797f67d39825d",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1bwhJxy_ZD294e5SIPuAt_CX_HWHnoYld",
         "filename": "PSV_SK_T2_040_SKEMA.pdf",
-        "size_bytes": 741573
+        "size_bytes": 741573,
+        "sha256": "917f8a21a06d67b2b65312838bf7e50eb474724a42c5d3951561d8704fb6228a",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1138,12 +1298,16 @@
       "student": {
         "drive_file_id": "13jqRNhe87SA2rccUAkx4E5gGdnOM-fd6",
         "filename": "PSV_SK_T2_041_MURID.pdf",
-        "size_bytes": 737485
+        "size_bytes": 737485,
+        "sha256": "75a2afa637e01f380d2776799eadebb1121c0120958ac0ee76a535f161535e9a",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1HzzFDSuXnY1EgdvZwpDYSM8dZXV1KD4H",
         "filename": "PSV_SK_T2_041_SKEMA.pdf",
-        "size_bytes": 728816
+        "size_bytes": 728816,
+        "sha256": "0d455925b761810e897bb02ad419c1d44587991e06f4712860606f74e0c103fd",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1166,12 +1330,16 @@
       "student": {
         "drive_file_id": "1NLlYjYFDIbcrECeg4ZnXYY4z6rZevc_z",
         "filename": "PSV_SK_T2_042_MURID.pdf",
-        "size_bytes": 756470
+        "size_bytes": 756470,
+        "sha256": "4f6341eb06ad8708ba8de79622bca5647aa5cfded2444b4f3548c8197d25446d",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1D8agL3S-lk7CuBwR-VrUjdPx76HMqS76",
         "filename": "PSV_SK_T2_042_SKEMA.pdf",
-        "size_bytes": 741333
+        "size_bytes": 741333,
+        "sha256": "b9bb818faced0331aeec1efba452cf9a1f6a5d46459e0ebde62d9547fae09df8",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1194,12 +1362,16 @@
       "student": {
         "drive_file_id": "1Y--ZrnV3W9-nzhSeeHv8r1FT74WzGWW0",
         "filename": "PSV_SK_T3_001_MURID.pdf",
-        "size_bytes": 772917
+        "size_bytes": 772917,
+        "sha256": "49b631d048b72abc2afdb95f93d27301ee910e88a00f20067b38c75114e5239f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "14hZDkJuz6pBhHErOhisKPN2naPsaO7lA",
         "filename": "PSV_SK_T3_001_SKEMA.pdf",
-        "size_bytes": 718065
+        "size_bytes": 718065,
+        "sha256": "822168f143104b7ac675297a2c7479cba7103904d411ab4096a4d6e1a2d021c9",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1222,12 +1394,16 @@
       "student": {
         "drive_file_id": "1tTMEyMCm-AFvIJ2GTjFE3psDZYMdx93a",
         "filename": "PSV_SK_T3_002_MURID.pdf",
-        "size_bytes": 823036
+        "size_bytes": 823036,
+        "sha256": "d86c78fd55655af27cc53ea49765942d2e9313d3ce67d7e85c3aba3629ce15b6",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1AI8qjHp1U2aFBQWvmNWMyuMKX2iM373l",
         "filename": "PSV_SK_T3_002_SKEMA.pdf",
-        "size_bytes": 717656
+        "size_bytes": 717656,
+        "sha256": "34d6cb4e2adc758cd752c5efb228196485b33b4a4a8f8c779571669cf9a43304",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1250,12 +1426,16 @@
       "student": {
         "drive_file_id": "1FvM9CHaDBrK4aVzgqVmDCF2jKYC-Llxo",
         "filename": "PSV_SK_T3_003_MURID.pdf",
-        "size_bytes": 768574
+        "size_bytes": 768574,
+        "sha256": "b86cf9a9dcd8c17c948e4648519b949f265b9d2abf031c660f6260669b017357",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1_6M7b6IgeDLGeHwO93jnxywAjyXhZM7L",
         "filename": "PSV_SK_T3_003_SKEMA.pdf",
-        "size_bytes": 717768
+        "size_bytes": 717768,
+        "sha256": "5cf1266fdaacf45de46d6ef25482425f4a80e191d798ea7c2d12eb6cc56eed4d",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1278,12 +1458,16 @@
       "student": {
         "drive_file_id": "1sO9KIvN8ApSjBH83plY0yCt0cx5DvHxO",
         "filename": "PSV_SK_T3_004_MURID.pdf",
-        "size_bytes": 823971
+        "size_bytes": 823971,
+        "sha256": "9283c4609226160fd538c586d9b189a0f0d080b8dab4978ac8ccea7eb081a9c2",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "15rmw8HmAa8M6NU70pgZmmMv0LMRefyXk",
         "filename": "PSV_SK_T3_004_SKEMA.pdf",
-        "size_bytes": 717815
+        "size_bytes": 717815,
+        "sha256": "7e2a75895511121cf24e3ef6250489f4bbedbcf206120051aa69ba2e376495f7",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1306,12 +1490,16 @@
       "student": {
         "drive_file_id": "1fHjHY1EU4d6sw6hKNwucef03Czp_PPnY",
         "filename": "PSV_SK_T3_005_MURID.pdf",
-        "size_bytes": 838354
+        "size_bytes": 838354,
+        "sha256": "c1629ade1e2c22a1505b59130ab8e51ea0d61961db7d75702a7ffa56f6d02834",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "14gqsSFhCtXERhGQc3pwPu5aZP9wL8x6T",
         "filename": "PSV_SK_T3_005_SKEMA.pdf",
-        "size_bytes": 717672
+        "size_bytes": 717672,
+        "sha256": "30b411a04267db7e515bcfc027d7e098fc60fb35d958787768083d27ce363f30",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1334,12 +1522,16 @@
       "student": {
         "drive_file_id": "1iy0gH98uRODsEqhzaFkOHlh2NmSY22si",
         "filename": "PSV_SK_T3_006_MURID.pdf",
-        "size_bytes": 836153
+        "size_bytes": 836153,
+        "sha256": "10f8ddcfc0c568a36b1b8d10495ab41e49a55191b46b44a8b806ba544c103cad",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1PLDHZt9taWV0eHnCgD61lE48hLksF_kC",
         "filename": "PSV_SK_T3_006_SKEMA.pdf",
-        "size_bytes": 717800
+        "size_bytes": 717800,
+        "sha256": "6ad6981ed4f4662e217d120f74ea7458cc31c374487ded579d6b72c94a82ebdd",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1362,12 +1554,16 @@
       "student": {
         "drive_file_id": "1d-WeXQGp_aax5ywnyTGq0XoiwYijFddW",
         "filename": "PSV_SK_T3_007_MURID.pdf",
-        "size_bytes": 839932
+        "size_bytes": 839932,
+        "sha256": "6b32efb7f9c8af9f8438d7c328c4871880c75f8c797fa952f6f145a32a33a0fc",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "1N_xjcGvShnhUuwBK40a7CXyawioGJqNA",
         "filename": "PSV_SK_T3_007_SKEMA.pdf",
-        "size_bytes": 718390
+        "size_bytes": 718390,
+        "sha256": "8469766ec63707407cbf3daa974cc40c98d07d40546ef58f040f6d919f235d5c",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1390,12 +1586,16 @@
       "student": {
         "drive_file_id": "14tP7J3jezDkQTT089XIlOc8-yN8Torg3",
         "filename": "PSV_SK_T3_008_MURID.pdf",
-        "size_bytes": 719160
+        "size_bytes": 719160,
+        "sha256": "b8266d34962424d71f37827cdfdd2e8b976fee090f20b164a7bbbb718e6fc9d7",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1cNZtGwSHCYj7zqN6a8dJsMD9M5mQTgCm",
         "filename": "PSV_SK_T3_008_SKEMA.pdf",
-        "size_bytes": 717822
+        "size_bytes": 717822,
+        "sha256": "98b3a5a21e940932a3079677cfb0ce03e6890b144a1b2faca9b7320bd91387dd",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1418,12 +1618,16 @@
       "student": {
         "drive_file_id": "1NQIvGyRCXV29KL-Rlq1XgT14LltWudwk",
         "filename": "PSV_SK_T3_009_MURID.pdf",
-        "size_bytes": 783587
+        "size_bytes": 783587,
+        "sha256": "12ff7fe8fe884b2915c6ad14477ea8af8ffc6699d8fd7d6686376bfa04217165",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1ikcbvE2QZaM1fxb4Ln6NVeiY_rF9Qp9U",
         "filename": "PSV_SK_T3_009_SKEMA.pdf",
-        "size_bytes": 717914
+        "size_bytes": 717914,
+        "sha256": "e0f999416e8a75a613fa352f60ca901ed99c2fc25dccfbd5d515c54195872051",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1446,12 +1650,16 @@
       "student": {
         "drive_file_id": "1ABgFh-3XpPazc9On3kIlbACteLhl5_pA",
         "filename": "PSV_SK_T3_010_MURID.pdf",
-        "size_bytes": 761338
+        "size_bytes": 761338,
+        "sha256": "818bf7468a29c7a251c3cc97a2ca7059cb8fd7bb40f83630db606f65f6c5eb9e",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1iVuGUG4N7V0b2ITbALMcW2FRd2wCJ0WS",
         "filename": "PSV_SK_T3_010_SKEMA.pdf",
-        "size_bytes": 717894
+        "size_bytes": 717894,
+        "sha256": "0c093035cd35bd32c502b286d71d1771faa5738de84466a381fa96f3cf068a5e",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1474,12 +1682,16 @@
       "student": {
         "drive_file_id": "1dSDd2twALKQnSEuz00truCRif2SSUcOC",
         "filename": "PSV_SK_T3_011_MURID.pdf",
-        "size_bytes": 760750
+        "size_bytes": 760750,
+        "sha256": "d983ac5563c0ccdcd6c4386e665c75179db39548b2fcbad4b76254ca5c96f0d8",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "12m0P6bVsmsVmbJJRLfTKbdha6sRFUQMK",
         "filename": "PSV_SK_T3_011_SKEMA.pdf",
-        "size_bytes": 718367
+        "size_bytes": 718367,
+        "sha256": "70299d5c893cd9b656bc681cbd365074de6e2b723be38873723f3ff03823fa4d",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1502,12 +1714,16 @@
       "student": {
         "drive_file_id": "1EbuGy30mj4BaBMZSQO9xZwIzr4-sU-K9",
         "filename": "PSV_SK_T3_012_MURID.pdf",
-        "size_bytes": 759821
+        "size_bytes": 759821,
+        "sha256": "eb15898ea65e660f7664a5177d260e6615cc97e2a22d1df111ed33e90b83eaab",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1gEUqq9cK7SsXBopaFZuET7HfryVLWD8M",
         "filename": "PSV_SK_T3_012_SKEMA.pdf",
-        "size_bytes": 717641
+        "size_bytes": 717641,
+        "sha256": "b7ff752335810fa04580859da78614caa56a6977a437af9a5f207852f3939335",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1530,12 +1746,16 @@
       "student": {
         "drive_file_id": "1yiQpbvgBuE6SQCUtNmtOVzUXpNg_G6EZ",
         "filename": "PSV_SK_T3_013_MURID.pdf",
-        "size_bytes": 832634
+        "size_bytes": 832634,
+        "sha256": "1d88fceff4381dfa1e79fbb8793af27db785ca389f866eb17c7ca942dc4a3398",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "130v6dST3y_VlVDeb1RhE9h7p6JjdbONH",
         "filename": "PSV_SK_T3_013_SKEMA.pdf",
-        "size_bytes": 709165
+        "size_bytes": 709165,
+        "sha256": "6c5813f5ba8ebbe149a136e25a0d06e4ed8890cd74f6bc0bd229bd1dbb496471",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1558,12 +1778,16 @@
       "student": {
         "drive_file_id": "17-62OPAWe66e-btppPTG31yu0uFIQ4VT",
         "filename": "PSV_SK_T3_014_MURID.pdf",
-        "size_bytes": 761561
+        "size_bytes": 761561,
+        "sha256": "e02d4d0f93a0b7d87ae8624e4bee4de519077053d4f8d579dbbd717e817a5b63",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1R0YBuGyVAOZPSnNwvt3yD3LPRH8WDbCZ",
         "filename": "PSV_SK_T3_014_SKEMA.pdf",
-        "size_bytes": 709616
+        "size_bytes": 709616,
+        "sha256": "5d25baac86e85dd882c09867e0d9588b5d1a9e097f8d4cc9f5d26c8f1c80dcea",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1586,12 +1810,16 @@
       "student": {
         "drive_file_id": "17TcMN9Z7sFKD8R9LOAKRbXCNwA3Baha9",
         "filename": "PSV_SK_T3_015_MURID.pdf",
-        "size_bytes": 834988
+        "size_bytes": 834988,
+        "sha256": "3e8e68d37679c066eb3e96a646f4fd67a661c9a27652363e9cd66c06ff200584",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1sbgWhvlbG30wqV4c4_TkeBTp_fzfrJqV",
         "filename": "PSV_SK_T3_015_SKEMA.pdf",
-        "size_bytes": 710163
+        "size_bytes": 710163,
+        "sha256": "84932bf6ab0e11053366151d32f15794c70a1fa57854938b33d56d5b5a28f5e3",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1614,12 +1842,16 @@
       "student": {
         "drive_file_id": "1bdRP_VtQPVeyXmKBaztJ2gYEJB6kZg0p",
         "filename": "PSV_SK_T3_016_MURID.pdf",
-        "size_bytes": 762957
+        "size_bytes": 762957,
+        "sha256": "9351268e7a0b4e1289d586fe9013b6a139052c23b239232d580fe68483799001",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1lr1rkOTDbzYg6LOlaSiMACrnQ11NaEYL",
         "filename": "PSV_SK_T3_016_SKEMA.pdf",
-        "size_bytes": 709571
+        "size_bytes": 709571,
+        "sha256": "af41896a0912b9d533e48c6e42d92217e4159e4d6a2840f95b1c733d49fd847d",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1642,12 +1874,16 @@
       "student": {
         "drive_file_id": "1k7enVqKa1oY4AtJOj5b7Gcqp8g9JOaBN",
         "filename": "PSV_SK_T3_017_MURID.pdf",
-        "size_bytes": 775343
+        "size_bytes": 775343,
+        "sha256": "77e1f26e8b925e5a713b0ff268e263074ad7042fafda5d2ebfaf32d09d5039eb",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1P3qtI4VnzsJ89OiIZ5WBMxVxzgSjenEg",
         "filename": "PSV_SK_T3_017_SKEMA.pdf",
-        "size_bytes": 709585
+        "size_bytes": 709585,
+        "sha256": "0031d29d153f35c1f6cb75c6c3174a3551213d9c76b59d473ce3cad22309731f",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1670,12 +1906,16 @@
       "student": {
         "drive_file_id": "1JOHglJlwDfp9BGivNnHT9zvwSUXakZAY",
         "filename": "PSV_SK_T3_018_MURID.pdf",
-        "size_bytes": 774220
+        "size_bytes": 774220,
+        "sha256": "f4bc647f32343b4ff9b27f64283b64226f68b87eb7f3fcecf6cd06e234c9c155",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1hD_UgkU0CPMozMXGgODYGN2xlv8AyWlZ",
         "filename": "PSV_SK_T3_018_SKEMA.pdf",
-        "size_bytes": 709584
+        "size_bytes": 709584,
+        "sha256": "640e94d11ac47d0fd6fcee645f0e5fc27c4f383c429cff938c0001dfe91b4763",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1698,12 +1938,16 @@
       "student": {
         "drive_file_id": "1oxnoayR_r7CF6rbY1vrahgHrHBEweMuD",
         "filename": "PSV_SK_T3_019_MURID.pdf",
-        "size_bytes": 774758
+        "size_bytes": 774758,
+        "sha256": "0345c85bea90a6a0fb45421cc2b864a9332e20ba1a54af698b31c535cd88f839",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "14YQ_HewgFNawNFMF72QeQf52KqPiyI8f",
         "filename": "PSV_SK_T3_019_SKEMA.pdf",
-        "size_bytes": 709116
+        "size_bytes": 709116,
+        "sha256": "410cdf73132cc66c640b1d18a18d761dba0d867c01919d0713178ea2967e0d54",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1726,12 +1970,16 @@
       "student": {
         "drive_file_id": "1c1J6FRG8WwZ2HkhHSA2zX1vwUTIEAOP8",
         "filename": "PSV_SK_T3_020_MURID.pdf",
-        "size_bytes": 712647
+        "size_bytes": 712647,
+        "sha256": "aa89805857556436bff2905d329aa2a4f16cf5a32c6bbda521f6b08dc6ad4988",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1sWf7gpFLcQkEnZqFNMp_ZTsqQUx69W-Y",
         "filename": "PSV_SK_T3_020_SKEMA.pdf",
-        "size_bytes": 709605
+        "size_bytes": 709605,
+        "sha256": "7f7d55aa4e408cc2cdb20851072fe9e269704b2b8196822fb9e82d004065d8b8",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1754,12 +2002,16 @@
       "student": {
         "drive_file_id": "1A2_YFlM2PVTy_Jmz61Dv_Yt319ocCH-d",
         "filename": "PSV_SK_T3_021_MURID.pdf",
-        "size_bytes": 712536
+        "size_bytes": 712536,
+        "sha256": "ffd6d37302b9963b1317d8edac365c2fcf9ac1db8fd278b383f1192483d6aa9b",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1bnJ_TilRxjuddFcJYA75BDM81EhmxdLl",
         "filename": "PSV_SK_T3_021_SKEMA.pdf",
-        "size_bytes": 709067
+        "size_bytes": 709067,
+        "sha256": "f22fa7082d9852117552000ee031d08dbbf01099edde747b13e22386476cc5f8",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1782,12 +2034,16 @@
       "student": {
         "drive_file_id": "1TkNFQnikujiydg-05lHWP4hFg4hzqche",
         "filename": "PSV_SK_T3_022_MURID.pdf",
-        "size_bytes": 803593
+        "size_bytes": 803593,
+        "sha256": "d9f6c97b8dc3f93cf65c6fe6d190d1e66e25d2e4e3b9349ca3ecf8a302e57b63",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1NoFWqWGimjJ8eTaAj-RX9Mwt-dMKCTH6",
         "filename": "PSV_SK_T3_022_SKEMA.pdf",
-        "size_bytes": 709422
+        "size_bytes": 709422,
+        "sha256": "e1dcc5d25b16830cbf2927f8447af5c2825d6b890bab1bb99aa71e8a5ae6de91",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1810,12 +2066,16 @@
       "student": {
         "drive_file_id": "1zLI8Rt8suz9VKxs3gfX4wXA4qEV36K1b",
         "filename": "PSV_SK_T3_023_MURID.pdf",
-        "size_bytes": 788161
+        "size_bytes": 788161,
+        "sha256": "d4cb6248099046826708ca85bf5bb8e76b91e6a62895ee922507d64a06942049",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "13cEwQIdYeTQ9Z9NiIFdwpZ9xxIAob2Ur",
         "filename": "PSV_SK_T3_023_SKEMA.pdf",
-        "size_bytes": 709346
+        "size_bytes": 709346,
+        "sha256": "ef27de49eeb39f91b975764b293852120ba0c688b062100a564244431121de7f",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1838,12 +2098,16 @@
       "student": {
         "drive_file_id": "1CdsCKVv3lCokHBDT9DW7VXN3ytK3eh96",
         "filename": "PSV_SK_T3_024_MURID.pdf",
-        "size_bytes": 787666
+        "size_bytes": 787666,
+        "sha256": "13cbe5e2aaf4294def36e83cd13f418a7b785afaddb7232216d685f828a1f93f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1qHxRDKxPmieCK5dt37vwhK3Lxs83xvij",
         "filename": "PSV_SK_T3_024_SKEMA.pdf",
-        "size_bytes": 710273
+        "size_bytes": 710273,
+        "sha256": "97538c1c17ebd05a1bfbad755d48fb3a8ac55feb5457b81ba10ed5ca58f430c6",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1866,12 +2130,16 @@
       "student": {
         "drive_file_id": "1GaYMcnsEuCgf_NLhRuCF6pU4by2KcEMC",
         "filename": "PSV_SK_T3_025_MURID.pdf",
-        "size_bytes": 770575
+        "size_bytes": 770575,
+        "sha256": "e0d8bc0320e30c419c50ee9fce1ffd02ce642fda3e2e148755d4a9c693673617",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1nthNO3MOnP_a7wnMrQEMkmGHxu7lNKIN",
         "filename": "PSV_SK_T3_025_SKEMA.pdf",
-        "size_bytes": 708819
+        "size_bytes": 708819,
+        "sha256": "7ef46fbe8692fe2ce347ca373b70650f0afc72312f6a061a5f1dfeaa7668211a",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1894,12 +2162,16 @@
       "student": {
         "drive_file_id": "1gPvyz0px3ruibzH81JaVocad3tIrUwNk",
         "filename": "PSV_SK_T3_026_MURID.pdf",
-        "size_bytes": 770992
+        "size_bytes": 770992,
+        "sha256": "3a3e0b96c1bf151da5b7785df0e7450127c1cacdd3de47c501796ec0588c339f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "18AGsn3VETJPBn22Q7CDTsulCR8b77hB9",
         "filename": "PSV_SK_T3_026_SKEMA.pdf",
-        "size_bytes": 708793
+        "size_bytes": 708793,
+        "sha256": "45355771f05d0386d5d1ffe333cae0c7e5cf1471d6b84b380cfff133cab4e2e4",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1922,12 +2194,16 @@
       "student": {
         "drive_file_id": "1YYiX7dNBXFfVYZCwL4KKdXsfDaLuPvyK",
         "filename": "PSV_SK_T3_027_MURID.pdf",
-        "size_bytes": 771166
+        "size_bytes": 771166,
+        "sha256": "fbb4c5421548923e4f3f6fa36657080b3a535b7f6e7b0c8be66aa7ae5e54cf82",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1pctn-z6Kmq5yIMSA7DH1y2JC2my1YvQO",
         "filename": "PSV_SK_T3_027_SKEMA.pdf",
-        "size_bytes": 708738
+        "size_bytes": 708738,
+        "sha256": "7e15da936273964185f856cb530d0993c569d38785aa5b72e3ae4466ee8092c3",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1950,12 +2226,16 @@
       "student": {
         "drive_file_id": "18YD_oxkG3rQ3YeZ4UUDtz1nIVeWL3jFk",
         "filename": "PSV_SK_T3_028_MURID.pdf",
-        "size_bytes": 773977
+        "size_bytes": 773977,
+        "sha256": "72767bb06b5aacb38d28ac5762699abd3c394377d915a699d1d8c1fa8411e524",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "19k6cBxCSqUacXzBR1wSvPRpNi5Ik2jid",
         "filename": "PSV_SK_T3_028_SKEMA.pdf",
-        "size_bytes": 709310
+        "size_bytes": 709310,
+        "sha256": "6de2bc0e1c4f16e70657d85d598e430e06e60d2f2f80571e01d72373a4715f72",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -1978,12 +2258,16 @@
       "student": {
         "drive_file_id": "1NH2v-JOz2gxo2ZGs_BRUndtsgCeYNfl4",
         "filename": "PSV_SK_T3_029_MURID.pdf",
-        "size_bytes": 771487
+        "size_bytes": 771487,
+        "sha256": "fc3a2da30967223eb7d6e044dd873bee03a40b247c785a3e4650cb16049cf42a",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1_HnJLWy2pLFvr7H5Xqu71NV7IOpZ0-kL",
         "filename": "PSV_SK_T3_029_SKEMA.pdf",
-        "size_bytes": 708741
+        "size_bytes": 708741,
+        "sha256": "dd2995f0529a83a6a62859dbd45a9a4776b5921fbfc54393186e26e5b97a9fa5",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2006,12 +2290,16 @@
       "student": {
         "drive_file_id": "1O6Wau5Dr4fwlzGcOAVVMoXvaWMf6_egl",
         "filename": "PSV_SK_T3_030_MURID.pdf",
-        "size_bytes": 787189
+        "size_bytes": 787189,
+        "sha256": "47fda85f3b2a8f82fbf92f3dee5e398b07faf3556ee4a098c5999cad08f8b81d",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1xj6EynxZBjcdsQY6T6OuGKosw_wf4Bfr",
         "filename": "PSV_SK_T3_030_SKEMA.pdf",
-        "size_bytes": 708792
+        "size_bytes": 708792,
+        "sha256": "348b04a959c17602b53389f575138a362a88a448878967b80b363aab3ac3a816",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2034,12 +2322,16 @@
       "student": {
         "drive_file_id": "1QAcoWk4mwOwBXBYxCGobgOm3Cq9wpFec",
         "filename": "PSV_SK_T3_031_MURID.pdf",
-        "size_bytes": 771529
+        "size_bytes": 771529,
+        "sha256": "43d43a180832b11e83bd7816af044cab31e4fc9a49da2db8c5cfc31635990825",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1974dro4N8URO2r6cPtGIsoqkQ-O5qqLM",
         "filename": "PSV_SK_T3_031_SKEMA.pdf",
-        "size_bytes": 708798
+        "size_bytes": 708798,
+        "sha256": "549069d0754465bafeeb31fafe741eda05debed67c417bf771267c53bbf76aa7",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2062,12 +2354,16 @@
       "student": {
         "drive_file_id": "1nqCPNr_rjSQlPW9vT1u4a3pV4qaMUDKL",
         "filename": "PSV_SK_T3_032_MURID.pdf",
-        "size_bytes": 775251
+        "size_bytes": 775251,
+        "sha256": "78d93e4ca2f89b0be989037be71fc4e1e88daf79b4551d2c560f8730a3ed359f",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "17-ToyGDun8xqO7NRWWe_088pyp1GpgZL",
         "filename": "PSV_SK_T3_032_SKEMA.pdf",
-        "size_bytes": 709399
+        "size_bytes": 709399,
+        "sha256": "d2a694c0a4ee0eeda03d35d390314f5a06ddccbb8ce4e73bdc6daef97bdf39a0",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2090,12 +2386,16 @@
       "student": {
         "drive_file_id": "1ZUlqaEXuWd3U6GEcOQ_1xBPxedmoY28X",
         "filename": "PSV_SK_T3_033_MURID.pdf",
-        "size_bytes": 772014
+        "size_bytes": 772014,
+        "sha256": "b7f3606ac39e1944b32fff1673b10d28db89cc81db233e5dbfcb876e68e680d9",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "14DiwRXCZAcQxswBfRwk4J-vaY8KUIFF9",
         "filename": "PSV_SK_T3_033_SKEMA.pdf",
-        "size_bytes": 708775
+        "size_bytes": 708775,
+        "sha256": "b8171c60529463b7d33c757f14bb7624cf743dc01c95a3746bd62dee0bb7291e",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2118,12 +2418,16 @@
       "student": {
         "drive_file_id": "12gQHK4OYlCKpAegPIgEFpZz1hRZJlfPz",
         "filename": "PSV_SK_T3_034_MURID.pdf",
-        "size_bytes": 745307
+        "size_bytes": 745307,
+        "sha256": "4ad2bb186c17b47923b350aa691b430b55e77333a097d5778e920a93f2758b1f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1xQr9wX3p6tSmNgJKx2Bk0wF29gJPTL49",
         "filename": "PSV_SK_T3_034_SKEMA.pdf",
-        "size_bytes": 708802
+        "size_bytes": 708802,
+        "sha256": "8cc24082f5740c0eb283b81014e4aba4ee89bd6599c1aaf37bfd3272f1f249e3",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2146,12 +2450,16 @@
       "student": {
         "drive_file_id": "1foO2k7BcmS6XKkcwLe8yNlBjgIVkaCW2",
         "filename": "PSV_SK_T3_035_MURID.pdf",
-        "size_bytes": 709200
+        "size_bytes": 709200,
+        "sha256": "7002bcf261ca7340ef024e013ce32abad12245d054b9ebdef8d3498ba26bdf8f",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1UKLfNLs-IctyWoBbOa_5l0sesv6CbD9F",
         "filename": "PSV_SK_T3_035_SKEMA.pdf",
-        "size_bytes": 708764
+        "size_bytes": 708764,
+        "sha256": "17efa51fa02763853265083806f5eb210595f624e524922efe7119c68377afc8",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2174,12 +2482,16 @@
       "student": {
         "drive_file_id": "1VN2sYS2Y88ZduCICPTE0YobNaRBg8ngk",
         "filename": "PSV_SK_T3_036_MURID.pdf",
-        "size_bytes": 751496
+        "size_bytes": 751496,
+        "sha256": "4a7a1877ec41b5797e44b705a225d43473c0b4cf55b182c938d668b0856d68e3",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "1d6nK5S2p4apWFpzNnQuIcsu3Widnq5ky",
         "filename": "PSV_SK_T3_036_SKEMA.pdf",
-        "size_bytes": 709423
+        "size_bytes": 709423,
+        "sha256": "33aef35cb74c6304763e64293b26b00185b9af6be9101853a686b02f94373f4c",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2202,12 +2514,16 @@
       "student": {
         "drive_file_id": "1qddv7jceHyO30WhnaU8G2Y5SYNqeMhN5",
         "filename": "PSV_SK_T3_037_MURID.pdf",
-        "size_bytes": 745632
+        "size_bytes": 745632,
+        "sha256": "17552ff448d98f11c05c0adf170b0cd0f987ba52eb05bd2d548f38920e9e5683",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1iVSM6Zu8yYbeSFiux7GOtZmIA3IXyrb5",
         "filename": "PSV_SK_T3_037_SKEMA.pdf",
-        "size_bytes": 708791
+        "size_bytes": 708791,
+        "sha256": "a600cf70311a4fa90a4db2d558fdbfbc186cd72f3c7c389505096bdf493b356f",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2230,12 +2546,16 @@
       "student": {
         "drive_file_id": "1-jC8Pg3vQExY9Vhyxa12MPEUIKhl2KIv",
         "filename": "PSV_SK_T3_038_MURID.pdf",
-        "size_bytes": 825730
+        "size_bytes": 825730,
+        "sha256": "70a9cee8ddee5665aad8e0f332a741bc664914ff0cd49f2717295591ed6b325c",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1y4TWA236ivIZXTaAa4aaqBodkwq7IGTK",
         "filename": "PSV_SK_T3_038_SKEMA.pdf",
-        "size_bytes": 709095
+        "size_bytes": 709095,
+        "sha256": "534804c26c0eacc886fbb659ab8438594336b44e483ac2ced05f38ae7ab38250",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2258,12 +2578,16 @@
       "student": {
         "drive_file_id": "1ksexnaNt2OAa7sgv11hcm2Gc7wHO_M_t",
         "filename": "PSV_SK_T3_039_MURID.pdf",
-        "size_bytes": 721548
+        "size_bytes": 721548,
+        "sha256": "dfe31da9876aec2bb4f944356146a2c01adbb1d3c03aba0d8bb45134bccf0963",
+        "pages": 2
       },
       "teacher_key": {
         "drive_file_id": "1P7zXg8dahtHBRtl1wrFIsPGcMIRQTcVK",
         "filename": "PSV_SK_T3_039_SKEMA.pdf",
-        "size_bytes": 754645
+        "size_bytes": 754645,
+        "sha256": "7e52b8cd73f9681abed03256d1b1fb35f2166d47d048eedfe7000444647519b9",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2286,12 +2610,16 @@
       "student": {
         "drive_file_id": "1VTrrW9Fb-ETxtwMqgR6R2uUZrTPS6hQk",
         "filename": "PSV_SK_T3_040_MURID.pdf",
-        "size_bytes": 756753
+        "size_bytes": 756753,
+        "sha256": "e26340e0c4a04c2102cb723b88826f54a4ecdc1e7066ef8354ff5ee6e4069b26",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1T0nUcZM7bQqfet7Ci8il2MhQlo6smJGj",
         "filename": "PSV_SK_T3_040_SKEMA.pdf",
-        "size_bytes": 709085
+        "size_bytes": 709085,
+        "sha256": "ee44d70aa827cad9fbfbabdb2aeb4cad5b7ec3008dc5048cc9e5d39280cbe7a1",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2314,12 +2642,16 @@
       "student": {
         "drive_file_id": "1f7NdXpfFiZCJ0S_oKKDx5j6oKvNHsdNk",
         "filename": "PSV_SK_T3_041_MURID.pdf",
-        "size_bytes": 712038
+        "size_bytes": 712038,
+        "sha256": "0e7a39d0eba35d3b03e22ace97e9432bbc5c8c41f9b30952b52be533bc0c5397",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "1u1U9WV2yRoyRvHsDA32eH1NGqAoDVCBj",
         "filename": "PSV_SK_T3_041_SKEMA.pdf",
-        "size_bytes": 708743
+        "size_bytes": 708743,
+        "sha256": "ea57f8530fc353c27d5dd071219971a6ae277f7a0413bf6573fee25be793e93a",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2342,12 +2674,16 @@
       "student": {
         "drive_file_id": "1G4pS_wGDlPfMQPKEesCdrXmbkkjtOqc0",
         "filename": "PSV_SK_T3_042_MURID.pdf",
-        "size_bytes": 710822
+        "size_bytes": 710822,
+        "sha256": "ffdb4378a938d4dbf32d0fc41aaae1355e8557280b730610375ebe0d872f6cda",
+        "pages": 1
       },
       "teacher_key": {
         "drive_file_id": "153FnCZ5fntMNuWQS4NfBkdTH6bqssiaG",
         "filename": "PSV_SK_T3_042_SKEMA.pdf",
-        "size_bytes": 708788
+        "size_bytes": 708788,
+        "sha256": "c9f3e4fd600557f2db45f8d34972d36a1a5f9d7b6e62ab5561755fff044f926f",
+        "pages": 1
       },
       "qa": {
         "archive_crc_and_a4_verified": true,
@@ -2357,5 +2693,7 @@
       },
       "status": "STAGING_HOLD"
     }
-  ]
+  ],
+  "qa_local_asset_hashes_verified": true,
+  "sha256_manifest_drive_id": "1HMOMOJlhO3g6_MP1WW0r6twjoAEYVTcb"
 }
