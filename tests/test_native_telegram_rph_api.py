@@ -343,5 +343,46 @@ class NativeRPHBridgeTests(unittest.TestCase):
                 self.assertEqual(len(self.runtime.calls), before + 1)
                 setattr(self.runtime, installed_flag, False)
 
+class PSVWorksheetIdentityTests(unittest.TestCase):
+    def test_all_84_exact_native_identities_without_rendering(self):
+        from web.psv_2027_provisional_runtime import ROOT, _lesson, source
+        rt = FakeRuntime()
+        rt.PSV_2027_PROVISIONAL_TELEGRAM_ACTIVE = True
+        app = Flask(__name__)
+        app.register_blueprint(create_native_rph_blueprint(rt))
+        client = app.test_client()
+        route = "/internal/rph/v1/psv/worksheet-identity"
+        auth = {"Authorization": "Bearer " + "a" * 40}
+        with patch.dict(os.environ, {"CIKGULAJU_WEB_NATIVE_RPH_ENABLED": "1",
+                                     "CIKGULAJU_AUTHORITATIVE_API_TOKEN": "a" * 40}):
+            self.assertEqual(client.get(route + "?year=2&lesson=1").status_code, 401)
+            for year in (2, 3):
+                rows = source._rpt(year, str(ROOT.resolve()))
+                self.assertEqual(len(rows), 42)
+                for lesson in range(1, 43):
+                    with self.subTest(year=year, lesson=lesson):
+                        resp = client.get(route, query_string={"year": year, "lesson": lesson},
+                                          headers=auth)
+                        self.assertEqual(resp.status_code, 200, resp.get_json())
+                        result = resp.get_json()
+                        row = rows[lesson - 1]
+                        self.assertEqual(result["lesson"], lesson)
+                        self.assertEqual(result["year"], year)
+                        self.assertEqual(result["subject"], "PSV")
+                        self.assertEqual(result["unit_title"], _lesson(year, lesson)["title"])
+                        for key, field in (("focus", "Fokus"), ("technique", "Teknik"),
+                                           ("sk", "SK"), ("sp", "SP"),
+                                           ("book_reference", "BT muka surat"),
+                                           ("source_path", "Fail RPH")):
+                            self.assertEqual(result[key], row[field])
+                        self.assertIn("no-store", resp.headers["Cache-Control"])
+            for query in ("year=4&lesson=1", "year=2&lesson=43", "year=2&lesson=0",
+                          "year=2&lesson=1&lesson=2", "year=2&lesson=1&subject=BM"):
+                self.assertIn(client.get(route + "?" + query, headers=auth).status_code, (400, 404))
+            rt.PSV_2027_PROVISIONAL_TELEGRAM_ACTIVE = False
+            self.assertEqual(client.get(route + "?year=2&lesson=1", headers=auth).status_code, 503)
+        self.assertEqual(rt.calls, [])
+
+
 if __name__=="__main__":
     unittest.main()
