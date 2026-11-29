@@ -101,7 +101,7 @@ def word(data, path: Path):
     base.paragraph_format.line_spacing = 1.08
     head = doc.add_paragraph()
     head.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    run = head.add_run(f'RPH PENDIDIKAN SENI VISUAL TAHUN {data["year"]}  |  PdP {data["pdp"]:03d}')
+    run = head.add_run(f'RPH PENDIDIKAN SENI VISUAL TAHUN {data["year"]}')
     run.bold, run.font.size = True, Pt(11.5)
     table = doc.add_table(rows=0, cols=2)
     table.autofit = False
@@ -140,7 +140,7 @@ def pdf(data, path: Path):
     pdfmetrics.registerFontFamily('PSV-Regular', normal='PSV-Regular', bold='PSV-Bold')
     style = ParagraphStyle('text', fontName='PSV-Regular', fontSize=9.0, leading=13.2, spaceAfter=4, alignment=TA_LEFT)
     title_style = ParagraphStyle('title', parent=style, fontName='PSV-Bold', fontSize=10.5, leading=15, spaceAfter=7)
-    story = [Paragraph(f'RPH PENDIDIKAN SENI VISUAL TAHUN {data["year"]}  |  PdP {data["pdp"]:03d}', title_style)]
+    story = [Paragraph(f'RPH PENDIDIKAN SENI VISUAL TAHUN {data["year"]}', title_style)]
     for label, value in fields(data):
         story.append(Paragraph(f'<b>{html.escape(label)}:</b> {html.escape(value)}', style))
     story.append(Spacer(1, 4))
