@@ -58,7 +58,7 @@ def main():
             t.columns[i].width=Cm(w);t.rows[0].cells[i].width=Cm(w)
             text_cell(t.rows[0].cells[i],[h],bold=True,center=True,shade=COLORS["sains"])
         mark(t.rows[0]._tr.get_or_add_trPr(),"w:tblHeader")
-        expected=[];total=0;session_count=0
+        expected=[];trace=[];held_notes=[];total=0;session_count=0
         for window in plan["windows"]:
             w=window["window"];da=cal["A",w];db=cal["B",w]
             date_lines=["Kumpulan A",compact_range(*da),"Kumpulan B",compact_range(*db)]
@@ -72,20 +72,19 @@ def main():
                     sk=[n["source_sk"]];sp=n["source_sp"].splitlines()
                     marker="PdP "+slot
                     notes=[]
-                    if pos==0:notes.append(f"Sesi {session_count:03d}: {session['proposed_minutes']} minit (cadangan)")
-                    else:notes.append("PBD dalam sesi "+f"{session_count:03d}"+"; masa tidak ditambah.")
+                    if pos==0:notes.append(f"{session['proposed_minutes']} minit (cadangan)")
+                    else:notes.append("PBD bersama PdP "+session["master_slots"][0]+"; dalam tempoh yang sama.")
                     if n["practice"]:notes.append("Pengukuhan / PBD")
                     if n["kind"]=="SOURCE_TEXT_PROPOSAL_HELD":
-                        notes.append("DITAHAN: semakan visual teks SP.")
-                        notes.append("Cadangan DPK: "+n["proposed_sp_display"])
-                    if n["candidate_native_id"]:notes.append("ID rujukan: "+n["candidate_native_id"])
-                    else:notes.append("ID penjana belum disahkan.")
+                        notes.append("Semak catatan SP 10.1.6 di bahagian akhir.")
+                        held_notes.append({"slot":slot,"original":n["source_sp"],"proposed":n["proposed_sp_display"]})
+                    trace.append({"year":y,"master_slot":slot,"session":session_count,"window":w,"sp_codes":n["sp_codes"],"candidate_native_id":n["candidate_native_id"],"legacy_overlap_ids":n["legacy_overlap_ids"],"content_refs":n["content_refs"],"kind":n["kind"],"approved":False})
                     if "5.1.3" in n["sp_codes"] and y==3:notes.append("Projek: susulan pemerhatian perlu dirancang.")
                     row=t.add_row();mark(row._tr.get_or_add_trPr(),"w:cantSplit")
                     for c,width in zip(row.cells,WIDTHS):c.width=Cm(width)
                     for i,lines in enumerate([date_lines,[marker,label],sk,sp,notes]):
                         text_cell(row.cells[i],lines,bold=i==0,center=i==0,shade="EAF1E3" if i==0 else None)
-                    expected.append((marker,label,sp))
+                    expected.append((marker,label,sk,sp,notes))
         summary=summaries[y]
         assert len(expected)==summary["content_slots"] and total==summary["hours"]*60 and session_count==summary["separate_sessions"]
         fixed_grid(t,COLORS["sains"])
@@ -98,21 +97,32 @@ def main():
             doc.add_paragraph(f"A: {date_label(da[0])} - {date_label(da[1])} | B: {date_label(db[0])} - {date_label(db[1])} | {note}")
         doc.add_paragraph("Cuti penggal penuh tidak dimasukkan dalam agihan sesi. Rujuk takwim induk sekolah. UASA hanya jika berkaitan dan disahkan sekolah.")
         doc.add_paragraph(f"Jumlah cadangan: {len(expected)} kandungan PdP / {session_count} sesi / {total//60} jam. Pengukuhan dalam sesi yang sama tidak menambah masa. Semua agihan masih draf.")
+        if held_notes:
+            assert y==2 and len(held_notes)==2 and held_notes[0]["original"]==held_notes[1]["original"] and held_notes[0]["proposed"]==held_notes[1]["proposed"]
+            doc.add_heading("Catatan semakan SP 10.1.6",level=2)
+            doc.add_paragraph("PdP 091 dan 092: teks asal DSKP dan cadangan berdasarkan DPK Edisi 2 berbeza. Pengesahan akademik dan visual sumber belum selesai.")
+            doc.add_paragraph("DSKP asal: "+held_notes[0]["original"])
+            doc.add_paragraph("Cadangan DPK: "+held_notes[0]["proposed"])
+        assert len(trace)==len(expected)
+        (out/f"QA_TRACE_SAINS_TAHUN_{y}.json").write_text(json.dumps(trace,ensure_ascii=False,indent=2),encoding="utf-8")
         name=f"CIKGULAJU_RPT_SAINS_SK_TAHUN_{y}_2027_INDUK_DRAF"
         word=out/(name+".docx");doc.save(word)
         check=Document(word);assert len(check.tables)==1 and len(check.tables[0].rows)==len(expected)+1
         assert check.tables[0].rows[0]._tr.get_or_add_trPr().find(qn("w:tblHeader")) is not None
-        for row,(marker,label,sp) in zip(check.tables[0].rows[1:],expected):
+        for row,(marker,label,sk,sp,notes) in zip(check.tables[0].rows[1:],expected):
             assert marker in row.cells[1].text and label in row.cells[1].text
+            assert all(v in row.cells[2].text for v in sk)
             assert all(v in row.cells[3].text for v in sp)
+            assert all(v in row.cells[4].text for v in notes)
+            assert not re.search(r"ID rujukan:|ID penjana|(?:SCI-Y|ST[234]-PDP-)",row.cells[4].text)
         with tempfile.TemporaryDirectory() as tmp:
             tmp=Path(tmp)
             subprocess.run(["libreoffice","-env:UserInstallation="+(tmp/"lo").as_uri(),"--headless","--convert-to","pdf","--outdir",str(tmp),str(word)],check=True,timeout=150)
             target=out/(name+".pdf");target.write_bytes((tmp/(name+".pdf")).read_bytes())
         with fitz.open(target) as pdf:
             body="\n".join(pg.get_text() for pg in list(pdf)[1:])
-            assert re.findall(r"(?m)^PdP (\d{3})\s*$",body)==[m.split()[-1] for m,_,_ in expected if m.startswith("PdP ")]
-            for marker,_,_ in expected:
+            assert re.findall(r"(?m)^PdP (\d{3})\s*$",body)==[m.split()[-1] for m,*_ in expected if m.startswith("PdP ")]
+            for marker,*_ in expected:
                 assert norm(marker) in norm(body)
             for pg in pdf:
                 assert abs(pg.rect.width-841.89)<2 and abs(pg.rect.height-595.28)<2
@@ -124,8 +134,10 @@ def main():
                     assert all(norm(h).casefold() in tx for h in HEADERS)
                     assert f"rancangan pengajaran tahunan 2027 - sains sk tahun {y}" in tx
             assert DRAFT in norm(body)
+            assert not re.search(r"ID rujukan:|ID penjana|(?:SCI-Y[234]-PDP-|ST[234]-PDP-)",body)
+            if held_notes:assert "Catatan semakan SP 10.1.6" in norm(body)
             for pg in pdf:
                 pg.get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False).save(out/f"{name}_page_{pg.number+1:02d}.png")
-            reports.append({"year":y,"rows":len(expected),"sessions":session_count,"minutes":total,"pages":len(pdf),"word_sha256":sha256(word.read_bytes()).hexdigest(),"pdf_sha256":sha256(target.read_bytes()).hexdigest(),"visual_review_pending":True,"release":False})
+            reports.append({"year":y,"rows":len(expected),"sessions":session_count,"minutes":total,"pages":len(pdf),"word_sha256":sha256(word.read_bytes()).hexdigest(),"pdf_sha256":sha256(target.read_bytes()).hexdigest(),"technical_notes_removed":True,"trace_rows":len(trace),"visual_review_pending":True,"release":False})
     (out/"report.json").write_text(json.dumps(reports,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(reports))
 if __name__=="__main__":main()
