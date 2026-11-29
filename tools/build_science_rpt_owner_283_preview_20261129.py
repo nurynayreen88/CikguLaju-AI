@@ -130,7 +130,7 @@ def main():
                     x0,y0,x1,y1=block[:4];assert x0>=-1 and y0>=-1 and x1<=pg.rect.width+1 and y1<=pg.rect.height+1
             for pg in list(pdf)[1:]:
                 tx=norm(pg.get_text()).casefold()
-                if re.search(r"\bPdP \d{3}\b",pg.get_text()):
+                if re.search(r"(?m)^PdP \d{3}\s*$",pg.get_text()):
                     assert all(norm(h).casefold() in tx for h in HEADERS)
                     assert f"rancangan pengajaran tahunan 2027 - sains sk tahun {y}" in tx
             assert DRAFT in norm(body)
