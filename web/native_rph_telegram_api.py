@@ -805,6 +805,40 @@ def create_native_rph_blueprint(runtime):
             current_app.logger.exception("Matematik SJKC RPH generation failed")
             return jsonify({"error": "Matematik SJKC RPH unavailable"}), 503
 
+    @bp.get("/internal/rph/v1/psv/worksheet-identity")
+    def psv_worksheet_identity():
+        """Read-only identity from the same provisional source as ordinary PSV RPH."""
+        allowed, status = _authorized()
+        if not allowed:
+            return jsonify({"error": "Unauthorized renderer"}), status
+        if not getattr(runtime, "PSV_2027_PROVISIONAL_TELEGRAM_ACTIVE", False):
+            return jsonify({"available": False}), 503
+        if set(request.args) != {"year", "lesson"} or any(
+                len(request.args.getlist(key)) != 1 for key in request.args):
+            return jsonify({"available": False}), 400
+        year_text, lesson_text = request.args["year"], request.args["lesson"]
+        if year_text not in ("2", "3") or not re.fullmatch(r"[0-9]{1,3}", lesson_text):
+            return jsonify({"available": False}), 404
+        year, lesson = int(year_text), int(lesson_text)
+        if not 1 <= lesson <= 42:
+            return jsonify({"available": False}), 404
+        from web.psv_2027_provisional_runtime import _lesson, ROOT, source
+        plan = _lesson(year, lesson)
+        rows = source._rpt(year, str(ROOT.resolve()))
+        if plan is None or rows is None:
+            return jsonify({"available": False}), 503
+        row = rows[lesson - 1]
+        keys = ("Tajuk karya cadangan", "Fokus", "Teknik", "SK", "SP", "BT muka surat", "Fail RPH")
+        if any(not isinstance(row.get(key), str) or not row[key].strip() for key in keys):
+            return jsonify({"available": False}), 503
+        if plan["sk"] != row["SK"] or plan["sp"] != row["SP"] or plan["title"] != row["Tajuk karya cadangan"]:
+            return jsonify({"available": False}), 503
+        return jsonify({"available": True, "year": year, "subject": "PSV",
+                        "lesson": lesson, "unit_title": row["Tajuk karya cadangan"],
+                        "focus": row["Fokus"], "technique": row["Teknik"],
+                        "sk": row["SK"], "sp": row["SP"],
+                        "book_reference": row["BT muka surat"], "source_path": row["Fail RPH"]})
+
     @bp.post("/internal/rph/v1/render")
     def render():
         allowed,status=_authorized()
