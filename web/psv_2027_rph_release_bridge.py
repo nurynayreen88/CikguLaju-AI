@@ -215,10 +215,17 @@ def load_candidate(year, pdp, *, preview=False, root=ROOT):
         title += " — " + extra
     if len(title) < 5:
         return None
+    materials = _clean(meta.get("bbm"))
+    # Four project anchors already have individual visual textbook evidence.
+    project_pages = {20: "4–5", 21: "4–5", 41: "46–49", 42: "46–49"}
+    page = project_pages.get(pdp) if year == 5 else None
+    if page and _codes(row.get("SK"), SK) == ["5.1"] and f"BT ms {page}" in meta.get("buku teks", ""):
+        if not re.search(r"\b(?:BT|Buku Teks)\s+ms\s*\d", materials, re.I):
+            materials = materials.rstrip(" .;") + f"; Buku Teks Tahun 5 ms {page}."
     return {
         "year": year, "pdp": pdp, "title": title, "sk": row["SK"],
         "sp": row["SP"], "objective": objective, "evidence": evidence,
-        "stages": stages, "materials": _clean(meta.get("bbm")),
+        "stages": stages, "materials": materials,
         "differentiation": _clean(meta.get("pembezaan")),
         "safety": _clean(meta.get("keselamatan")),
     }
