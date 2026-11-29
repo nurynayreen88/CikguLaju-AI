@@ -1,0 +1,1372 @@
+{
+  "status": "SELECTIVE_ORDINARY_REVIEW_DRAFT",
+  "source_commit": "495d0b24d5ded8026f5e85cf4b39d45cbe2debb7",
+  "owner_crosswalk_run": 46206457760,
+  "policy": "Use exact native identity and already drafted 5P scope. Restore original opening lesson details; targeted ordinary improvements only. No production content modified. Original source fields require readback and print verification.",
+  "records": [
+    {
+      "year": 2,
+      "master_slot": "001",
+      "lesson_id": "ST2-PDP-052",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "native_title": "Memerhati perubahan pada bahan",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Selaraskan dua pemerhatian dalam objektif/penilaian asal dengan kriteria; kekalkan aktiviti span dan kertas.",
+      "objective": "Merekod dua perubahan yang boleh dilihat atau disentuh selepas bahan dibasahkan.",
+      "criterion": "Guru menyemak dua catatan perubahan dan deria yang sesuai.",
+      "closure": "Murid membandingkan perubahan yang berlaku pada kedua-dua bahan.",
+      "phases": {
+        "engagement": "Guru menunjukkan kertas kering dan lembap. Murid menyebut perbezaan yang dapat dilihat.",
+        "exploration": "Murid perhatikan span dan kertas kering, kemudian titiskan air dengan penitis pada kedua-duanya dan rekod ciri selepas dibasahkan.",
+        "explanation": "Banding catatan sebelum/selepas; guru membezakan perubahan yang benar-benar diperhatikan daripada andaian.",
+        "elaboration": "Murid merekod dua perubahan individu. Guru meminta murid menunjuk pemerhatian yang menyokong setiap catatan.",
+        "evaluation": "Guru menyemak dua catatan perubahan dan deria yang sesuai."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan kertas kering dan lembap. Murid menyebut perbezaan yang dapat dilihat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru memodelkan catatan sebelum dan selepas. Murid menitiskan air pada span dan kertas serta memerhatikan perubahan."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid merekod dua perubahan individu. Guru meminta murid menunjuk pemerhatian yang menyokong setiap catatan."
+          }
+        ],
+        "penilaian": "Guru menyemak dua catatan perubahan dan deria yang sesuai.",
+        "penutup": "Murid membandingkan perubahan yang berlaku pada kedua-dua bahan."
+      },
+      "support": {
+        "bbm": "Span, kertas, penitis, air dan jadual sebelum dan selepas.",
+        "pemulihan_pengayaan": "Beri pilihan kata ciri. Murid yang sudah menguasai kemahiran menambah catatan apabila bahan kering.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "2–4",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "003",
+      "lesson_id": "ST2-PDP-053",
+      "sp_codes": [
+        "1.1.2"
+      ],
+      "native_title": "Mengelas objek mengikut bahan",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Selaraskan bilangan pengelasan dengan tugasan asal; kekalkan bahan pengelasan sebenar.",
+      "objective": "Mengelaskan enam objek kepada dua kumpulan dan menyatakan ciri sepunya bagi setiap kumpulan.",
+      "criterion": "Guru menyemak enam kedudukan dan dua label kumpulan serta satu alasan.",
+      "closure": "Murid menjelaskan bagaimana set objek yang sama boleh dikelaskan mengikut saiz.",
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris plastik dan kad. Murid menyebut satu perbezaan bahan.",
+        "exploration": "Murid teliti enam objek bersih, pilih ciri bahan dan asingkan pada dua alas.",
+        "explanation": "Murid nyatakan ciri sepunya setiap kumpulan; guru semak padanan label plastik/kertas.",
+        "elaboration": "Murid mengelaskan set kad baharu sendiri. Guru meminta mereka menjelaskan penempatan satu objek.",
+        "evaluation": "Guru menyemak enam kedudukan dan dua label kumpulan serta satu alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan pembaris plastik dan kad. Murid menyebut satu perbezaan bahan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru meminta murid memilih ciri pengelasan. Murid mengasingkan enam objek secara berpasangan dan melabel kumpulan."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid mengelaskan set kad baharu sendiri. Guru meminta mereka menjelaskan penempatan satu objek."
+          }
+        ],
+        "penilaian": "Guru menyemak enam kedudukan dan dua label kumpulan serta satu alasan.",
+        "penutup": "Murid menjelaskan bagaimana set objek yang sama boleh dikelaskan mengikut saiz."
+      },
+      "support": {
+        "bbm": "Objek plastik dan kertas yang bersih, alas kumpulan dan kad label.",
+        "pemulihan_pengayaan": "Sediakan satu contoh pada setiap alas. Murid yang sudah menguasai kemahiran mengelaskan mengikut dua ciri.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "5–7",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "004",
+      "lesson_id": "ST2-PDP-054",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "native_title": "Mengukur panjang dengan pembaris",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Gantikan ukuran generik dan rujukan buku teks tidak disahkan dengan tiga bacaan cm dalam rancangan asal.",
+      "objective": "Mengukur tiga jalur kad dan merekod setiap bacaan dalam sentimeter.",
+      "criterion": "Guru menyemak titik mula, tiga bacaan dan unit cm.",
+      "closure": "Murid menjelaskan perbezaan antara anggaran dan ukuran.",
+      "phases": {
+        "engagement": "Guru menunjukkan dua jalur. Murid menganggar jalur yang lebih panjang.",
+        "exploration": "Murid cuba mengukur satu jalur dengan pembaris bermula pada tanda sifar.",
+        "explanation": "Guru tunjuk kedudukan mata pada skala; murid terangkan cara membaca nombor bersama unit cm.",
+        "elaboration": "Murid mengukur tiga jalur sendiri dan merekod bacaan. Guru membimbing murid membetulkan kedudukan pembaris.",
+        "evaluation": "Guru menyemak titik mula, tiga bacaan dan unit cm."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan dua jalur. Murid menganggar jalur yang lebih panjang.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru menunjukkan kedudukan tanda sifar dan mata di atas skala. Murid mencuba satu ukuran secara berpasangan."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid mengukur tiga jalur sendiri dan merekod bacaan. Guru membimbing murid membetulkan kedudukan pembaris."
+          }
+        ],
+        "penilaian": "Guru menyemak titik mula, tiga bacaan dan unit cm.",
+        "penutup": "Murid menjelaskan perbezaan antara anggaran dan ukuran."
+      },
+      "support": {
+        "bbm": "Pembaris, tiga jalur kad dan jadual ukuran.",
+        "pemulihan_pengayaan": "Tandakan sifar pada pembaris. Murid yang sudah menguasai kemahiran membandingkan beza dua ukuran.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "8–9",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "026",
+      "lesson_id": "SCI-Y2-PDP-002",
+      "sp_codes": [
+        "4.1.2"
+      ],
+      "native_title": "Haiwan — Mengelaskan haiwan berdasarkan cara pembiakan.",
+      "source_draft_path": "audits/rph_5p_science_y2_26_split_sp_drafts_20261128.json",
+      "source_draft_blob": "8ac44fe108dc8f8ed8ac99a9878074f455ab9ce4",
+      "review_note": "Kekalkan set induksi ayam/kucing dan penutup asal; perincikan aktiviti pengelasan dan sokongan.",
+      "objective": "Kelaskan enam daripada lapan haiwan dengan betul mengikut cara membiak.",
+      "criterion": "Murid lengkapkan carta lapan haiwan; sekurang-kurangnya enam tepat.",
+      "closure": "Murid mengelaskan satu kad baharu dan memberi contoh haiwan bagi setiap cara pembiakan.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar itik dan kambing; murid sebut perbezaan cara membiak.",
+        "exploration": "Murid asingkan lapan kad secara berpasangan berdasarkan maklumat pembiakan.",
+        "explanation": "Guru semak kriteria bertelur atau melahirkan anak, bukan tempat hidup.",
+        "elaboration": "Murid tukar set kad dengan rakan dan jelaskan satu padanan.",
+        "evaluation": "Murid lengkapkan carta lapan haiwan; sekurang-kurangnya enam tepat."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar itik dan kambing; murid sebut perbezaan cara membiak.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid asingkan lapan kad secara berpasangan berdasarkan maklumat pembiakan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru semak kriteria bertelur atau melahirkan anak, bukan tempat hidup."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid tukar set kad dengan rakan dan jelaskan satu padanan."
+          }
+        ],
+        "penilaian": "Murid lengkapkan carta lapan haiwan; sekurang-kurangnya enam tepat.",
+        "penutup": "Murid mengelaskan satu kad baharu dan memberi contoh haiwan bagi setiap cara pembiakan."
+      },
+      "support": {
+        "bbm": "Lapan kad haiwan dan carta dua lajur",
+        "pemulihan": "Beri empat kad dengan petunjuk cara membiak.",
+        "pengayaan": "Kelaskan dua haiwan tambahan menggunakan kad fakta.",
+        "pak21": "Perbincangan dan semakan rakan mengikut tugasan di atas",
+        "emk": "Nilai murni, ketelitian dan keselamatan mengikut aktiviti"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": "38",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "044",
+      "lesson_id": "SCI-Y2-PDP-015",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "native_title": "Terang dan Gelap — Membanding beza aktiviti yang dijalankan dalam keadaan terang dan gelap.",
+      "source_draft_path": "audits/rph_5p_science_y2_26_split_sp_drafts_20261128.json",
+      "source_draft_blob": "8ac44fe108dc8f8ed8ac99a9878074f455ab9ce4",
+      "review_note": "Ganti BBM eksperimen cahaya generik dengan kad situasi terang/gelap; selaraskan penilaian.",
+      "objective": "Nyatakan dua perbezaan menjalankan aktiviti dalam keadaan terang dan gelap.",
+      "criterion": "Murid huraikan dua perbezaan berdasarkan pemerhatian.",
+      "closure": "Murid nyatakan satu aktiviti yang memerlukan pencahayaan baik dan satu aktiviti sesuai dalam gelap.",
+      "phases": {
+        "engagement": "Guru tunjuk objek dalam kotak gelap dan kotak diterangi.",
+        "exploration": "Murid cuba mengenal gambar di dalam kotak menggunakan lubang pandang selamat.",
+        "explanation": "Guru bincang mengapa cahaya diperlukan untuk melihat.",
+        "elaboration": "Murid banding dua aktiviti seperti membaca dan mencari objek berdasarkan gambar.",
+        "evaluation": "Murid huraikan dua perbezaan berdasarkan pemerhatian."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk objek dalam kotak gelap dan kotak diterangi.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid cuba mengenal gambar di dalam kotak menggunakan lubang pandang selamat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bincang mengapa cahaya diperlukan untuk melihat."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid banding dua aktiviti seperti membaca dan mencari objek berdasarkan gambar."
+          }
+        ],
+        "penilaian": "Murid huraikan dua perbezaan berdasarkan pemerhatian.",
+        "penutup": "Murid nyatakan satu aktiviti yang memerlukan pencahayaan baik dan satu aktiviti sesuai dalam gelap."
+      },
+      "support": {
+        "bbm": "Kotak pemerhatian, objek kecil, lampu suluh",
+        "pemulihan": "Beri carta terang/gelap dengan gambar.",
+        "pengayaan": "Cadangkan langkah selamat apabila bekalan elektrik terputus.",
+        "pak21": "Perbincangan dan semakan rakan mengikut tugasan di atas",
+        "emk": "Nilai murni, ketelitian dan keselamatan mengikut aktiviti"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "047",
+      "lesson_id": "SCI-Y2-PDP-017",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "native_title": "Terang dan Gelap — Membanding dan membezakan kejelasan bayang-bayang apabila cahaya dihalang oleh objek yang berlainan dengan menjalankan penyiasatan.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Nyatakan pemboleh ubah dan bukti kejelasan bayang berdasarkan bahan.",
+      "objective": "Membandingkan kejelasan bayang apabila cahaya dihalang oleh tiga bahan berlainan.",
+      "criterion": "Tiga pemerhatian dan satu kesimpulan berdasarkan data.",
+      "closure": "Murid nyatakan hubungan jenis bahan dengan kejelasan bayang berdasarkan rekod ujian.",
+      "phases": {
+        "engagement": "Ramal bayang daripada kadbod, kertas surih dan plastik lutsinar.",
+        "exploration": "Uji setiap bahan menggunakan lampu dan jarak sama.",
+        "explanation": "Banding hasil jelas, kurang jelas atau tiada bayang yang ketara.",
+        "elaboration": "Rekod jadual bahan dan kejelasan bayang; ulang bacaan jika perlu.",
+        "evaluation": "Tiga pemerhatian dan satu kesimpulan berdasarkan data."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Ramal bayang daripada kadbod, kertas surih dan plastik lutsinar.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Uji setiap bahan menggunakan lampu dan jarak sama."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Banding hasil jelas, kurang jelas atau tiada bayang yang ketara."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Rekod jadual bahan dan kejelasan bayang; ulang bacaan jika perlu."
+          }
+        ],
+        "penilaian": "Tiga pemerhatian dan satu kesimpulan berdasarkan data.",
+        "penutup": "Murid nyatakan hubungan jenis bahan dengan kejelasan bayang berdasarkan rekod ujian."
+      },
+      "support": {
+        "bbm": "Lampu suluh, kadbod, kertas surih, plastik jernih, skrin",
+        "pak21": "Penyiasatan berkumpulan dan jadual",
+        "emk": "Ketelitian perbandingan",
+        "pemulihan": "Padankan tiga gambar hasil bayang dengan bahan.",
+        "pengayaan": "Uji satu bahan tambahan dengan jarak yang sama."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "056",
+      "lesson_id": "SCI-Y2-PDP-023",
+      "sp_codes": [
+        "7.1.4"
+      ],
+      "native_title": "Elektrik — Meramal sebab mentol tidak menyala dalam litar yang dibina.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Fokus ramalan punca mentol tidak menyala, bukan sekadar membina litar.",
+      "objective": "Meramal punca mentol tidak menyala berdasarkan keadaan litar voltan rendah.",
+      "criterion": "Kenal pasti tiga kemungkinan sebab dan satu pembetulan selamat.",
+      "closure": "Murid nyatakan satu punca munasabah mentol tidak menyala dan cara menyemaknya dengan selamat.",
+      "phases": {
+        "engagement": "Pamer dua litar voltan rendah, satu dengan suis terbuka.",
+        "exploration": "Periksa sambungan, kedudukan sel kering dan mentol melalui kad rajah serta set selamat.",
+        "explanation": "Jelaskan sebab litar tidak lengkap atau komponen tidak berfungsi.",
+        "elaboration": "Baiki satu sambungan terputus pada set guru; elak litar pintas.",
+        "evaluation": "Kenal pasti tiga kemungkinan sebab dan satu pembetulan selamat."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Pamer dua litar voltan rendah, satu dengan suis terbuka.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Periksa sambungan, kedudukan sel kering dan mentol melalui kad rajah serta set selamat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan sebab litar tidak lengkap atau komponen tidak berfungsi."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Baiki satu sambungan terputus pada set guru; elak litar pintas."
+          }
+        ],
+        "penilaian": "Kenal pasti tiga kemungkinan sebab dan satu pembetulan selamat.",
+        "penutup": "Murid nyatakan satu punca munasabah mentol tidak menyala dan cara menyemaknya dengan selamat."
+      },
+      "support": {
+        "bbm": "Set litar voltan rendah, kad rajah kesalahan",
+        "pak21": "Penyelesaian masalah berpasangan",
+        "emk": "Keselamatan dan ketelitian",
+        "pemulihan": "Beri kad semak sambungan, suis dan mentol.",
+        "pengayaan": "Cadangkan cara menguji satu punca pada satu masa."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "001",
+      "lesson_id": "ST3-PDP-046",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "native_title": "Memerhati menggunakan deria",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Kembalikan pemerhatian dan bahan khusus rancangan pembukaan.",
+      "objective": "Merekod tiga ciri dua objek dan menyatakan deria bagi setiap pemerhatian.",
+      "criterion": "Semak tiga catatan individu dan padanan deria pada kad. Minta murid menunjukkan cara mereka mendapat satu pemerhatian.",
+      "closure": "Murid menerangkan bagaimana dua deria memberikan maklumat yang berbeza tentang span.",
+      "phases": {
+        "engagement": "Guru menunjukkan dua objek. Murid menyatakan perkara yang boleh diperhatikan dengan mata.",
+        "exploration": "Murid teliti kapas dan span menggunakan mata dan sentuhan lalu catat warna serta tekstur.",
+        "explanation": "Murid padankan catatan kepada deria; guru bezakan pemerhatian daripada tekaan.",
+        "elaboration": "Murid memerhati span secara individu dan menambah satu ciri. Guru meminta murid menyemak padanan ciri dengan deria.",
+        "evaluation": "Semak tiga catatan individu dan padanan deria pada kad. Minta murid menunjukkan cara mereka mendapat satu pemerhatian."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan dua objek. Murid menyatakan perkara yang boleh diperhatikan dengan mata.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru menunjukkan cara memerhati kapas dengan mata dan sentuhan. Murid merekod warna dan tekstur pada kad."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid memerhati span secara individu dan menambah satu ciri. Guru meminta murid menyemak padanan ciri dengan deria."
+          }
+        ],
+        "penilaian": "Semak tiga catatan individu dan padanan deria pada kad. Minta murid menunjukkan cara mereka mendapat satu pemerhatian.",
+        "penutup": "Murid menerangkan bagaimana dua deria memberikan maklumat yang berbeza tentang span."
+      },
+      "support": {
+        "bbm": "Kapas, span kering, bekas legap, kad rekod.",
+        "pemulihan_pengayaan": "Sediakan kad pilihan deria. Murid yang sudah menguasai kemahiran membandingkan dua objek berdasarkan satu ciri.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "2–3",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "003",
+      "lesson_id": "ST3-PDP-047",
+      "sp_codes": [
+        "1.1.2"
+      ],
+      "native_title": "Mengelas berdasarkan ciri sepunya",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Selaraskan bilangan objek serta kriteria dengan pengelasan asal.",
+      "objective": "Mengelaskan enam kad objek mengikut satu ciri yang boleh dilihat dan melabel kedua-dua kumpulan.",
+      "criterion": "Semak enam kad dan dua label. Minta murid menjelaskan ciri sepunya yang digunakan.",
+      "closure": "Murid menunjukkan bagaimana kad yang sama boleh dikelaskan semula menggunakan ciri lain.",
+      "phases": {
+        "engagement": "Guru menunjukkan kad dengan warna sama tetapi bentuk berlainan. Murid menyebut satu persamaan dan satu perbezaan.",
+        "exploration": "Murid pilih satu ciri pada kad pelbagai warna/bentuk, asingkan kad dan label dua kumpulan.",
+        "explanation": "Murid menerangkan persamaan dalam kumpulan; guru menyemak sama ada satu ciri digunakan secara konsisten.",
+        "elaboration": "Murid mengelaskan enam kad baharu secara individu dan melabel kedua-dua kumpulan. Guru menyemak kad yang tersalah kumpulan.",
+        "evaluation": "Semak enam kad dan dua label. Minta murid menjelaskan ciri sepunya yang digunakan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan kad dengan warna sama tetapi bentuk berlainan. Murid menyebut satu persamaan dan satu perbezaan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru meminta murid memilih satu ciri untuk pengelasan. Murid mengasingkan kad mengikut ciri pilihan dan menerangkan sebab."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid mengelaskan enam kad baharu secara individu dan melabel kedua-dua kumpulan. Guru menyemak kad yang tersalah kumpulan."
+          }
+        ],
+        "penilaian": "Semak enam kad dan dua label. Minta murid menjelaskan ciri sepunya yang digunakan.",
+        "penutup": "Murid menunjukkan bagaimana kad yang sama boleh dikelaskan semula menggunakan ciri lain."
+      },
+      "support": {
+        "bbm": "Kad bentuk pelbagai warna, alas kumpulan, sampul kad individu.",
+        "pemulihan_pengayaan": "Sediakan dua label ciri untuk dipilih. Murid yang sudah menguasai kemahiran mengelaskan semula kad mengikut bentuk.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "4–5",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "005",
+      "lesson_id": "ST3-PDP-048",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "native_title": "Mengukur panjang dalam sentimeter",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Gunakan bacaan dan teknik ukuran khusus rancangan asal, tanpa tempoh tetap.",
+      "objective": "Mengukur panjang tiga jalur dengan pembaris dan merekod bacaan dalam sentimeter.",
+      "criterion": "Perhatikan cara memegang pembaris dan semak ketiga-tiga ukuran dengan nilai yang telah guru ukur.",
+      "closure": "Murid menerangkan mengapa ukuran perlu bermula pada tanda sifar.",
+      "phases": {
+        "engagement": "Guru menunjukkan dua jalur. Murid menganggar jalur yang lebih panjang.",
+        "exploration": "Murid ukur satu jalur kad yang panjangnya dalam cm bulat dengan tanda sifar sejajar.",
+        "explanation": "Guru betulkan paralaks; murid tunjuk hujung jalur pada skala dan sebut unit bacaan.",
+        "elaboration": "Murid mengukur tiga jalur sendiri dan merekod nombor bersama unit. Guru memberi maklum balas tentang kedudukan sifar dan mata.",
+        "evaluation": "Perhatikan cara memegang pembaris dan semak ketiga-tiga ukuran dengan nilai yang telah guru ukur."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan dua jalur. Murid menganggar jalur yang lebih panjang.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru menunjukkan cara menjajarkan hujung jalur dengan tanda sifar dan melihat skala dari atas. Murid mencuba teknik itu secara berpasangan."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid mengukur tiga jalur sendiri dan merekod nombor bersama unit. Guru memberi maklum balas tentang kedudukan sifar dan mata."
+          }
+        ],
+        "penilaian": "Perhatikan cara memegang pembaris dan semak ketiga-tiga ukuran dengan nilai yang telah guru ukur.",
+        "penutup": "Murid menerangkan mengapa ukuran perlu bermula pada tanda sifar."
+      },
+      "support": {
+        "bbm": "Pembaris, jalur kad yang panjangnya dalam sentimeter bulat, jadual rekod.",
+        "pemulihan_pengayaan": "Gunakan pembaris bertanda sifar berwarna. Murid yang sudah menguasai kemahiran membandingkan beza panjang dua jalur.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "6–7",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "007",
+      "lesson_id": "ST3-PDP-049",
+      "sp_codes": [
+        "1.1.4"
+      ],
+      "native_title": "Membuat inferens daripada pemerhatian",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Kembalikan konteks dan evidens inferens asal, bukan kriteria 4/5 generik.",
+      "objective": "Menulis satu pemerhatian dan dua inferens munasabah tentang situasi yang sama.",
+      "criterion": "Semak kad individu. Pemerhatian mestilah dapat dilihat dan kedua-dua inferens mesti menerangkan pemerhatian yang sama.",
+      "closure": "Murid mencadangkan maklumat tambahan yang boleh membantu mereka membezakan dua kemungkinan punca.",
+      "phases": {
+        "engagement": "Guru menunjukkan gambar lopak di bawah paip. Murid menyatakan perkara yang dapat dilihat dalam gambar.",
+        "exploration": "Murid perhatikan gambar lopak, senaraikan ciri yang terlihat dan cadangkan kemungkinan punca.",
+        "explanation": "Guru membezakan pemerhatian dan inferens; murid rujuk petunjuk gambar bagi setiap kemungkinan.",
+        "elaboration": "Murid meneliti gambar kedua dan menulis satu pemerhatian serta dua kemungkinan punca. Guru meminta alasan bagi satu inferens.",
+        "evaluation": "Semak kad individu. Pemerhatian mestilah dapat dilihat dan kedua-dua inferens mesti menerangkan pemerhatian yang sama."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan gambar lopak di bawah paip. Murid menyatakan perkara yang dapat dilihat dalam gambar.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru menulis pemerhatian murid. Murid mencadangkan beberapa punca lopak dan menunjuk petunjuk yang menyokong setiap cadangan."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid meneliti gambar kedua dan menulis satu pemerhatian serta dua kemungkinan punca. Guru meminta alasan bagi satu inferens."
+          }
+        ],
+        "penilaian": "Semak kad individu. Pemerhatian mestilah dapat dilihat dan kedua-dua inferens mesti menerangkan pemerhatian yang sama.",
+        "penutup": "Murid mencadangkan maklumat tambahan yang boleh membantu mereka membezakan dua kemungkinan punca."
+      },
+      "support": {
+        "bbm": "Gambar lopak di bawah paip, kad pemerhatian dan inferens.",
+        "pemulihan_pengayaan": "Beri pemula ayat 'Saya lihat…' dan 'Mungkin…'. Murid yang sudah menguasai kemahiran mencadangkan satu cara menyemak inferens.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "9–10",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "008",
+      "lesson_id": "ST3-PDP-050",
+      "sp_codes": [
+        "1.1.5"
+      ],
+      "native_title": "Meramal berdasarkan pola",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "source_draft_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "review_note": "Kekalkan ramalan berasaskan pemerhatian dalam rancangan asal.",
+      "objective": "Meramal dua kedudukan seterusnya dalam pola dan menerangkan asas ramalan.",
+      "criterion": "Semak dua bentuk yang diramal dan alasan yang merujuk turutan berulang.",
+      "closure": "Murid menyebut petunjuk yang digunakan untuk membuat ramalan dan membandingkannya dengan sambungan sebenar.",
+      "phases": {
+        "engagement": "Guru menunjukkan pola warna dengan dua ruang terakhir ditutup. Murid menyebut turutan yang telah diperhatikan.",
+        "exploration": "Murid kenal pasti unit ulangan dalam jalur warna dengan dua kad ditutup dan ramal sambungan.",
+        "explanation": "Murid beri alasan berasaskan unit ulangan; guru buka kad untuk menyemak ramalan, bukan meneka rawak.",
+        "elaboration": "Murid membuat ramalan individu untuk pola bentuk yang baharu. Guru membuka sambungan pola selepas murid merekod jawapan.",
+        "evaluation": "Semak dua bentuk yang diramal dan alasan yang merujuk turutan berulang."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan pola warna dengan dua ruang terakhir ditutup. Murid menyebut turutan yang telah diperhatikan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Bimbingan",
+            "text": "Guru meminta murid mencari bahagian pola yang berulang. Murid menyatakan ramalan berserta alasan sebelum guru membuka kad penutup."
+          },
+          {
+            "title": "Aktiviti 2 — Tugasan individu",
+            "text": "Murid membuat ramalan individu untuk pola bentuk yang baharu. Guru membuka sambungan pola selepas murid merekod jawapan."
+          }
+        ],
+        "penilaian": "Semak dua bentuk yang diramal dan alasan yang merujuk turutan berulang.",
+        "penutup": "Murid menyebut petunjuk yang digunakan untuk membuat ramalan dan membandingkannya dengan sambungan sebenar."
+      },
+      "support": {
+        "bbm": "Kad pola warna dan bentuk, kad penutup, kad jawapan.",
+        "pemulihan_pengayaan": "Tandakan sempadan bahagian yang berulang. Murid yang sudah menguasai kemahiran mencipta pola untuk diuji oleh rakan.",
+        "pak21": "Pemerhatian dan semakan pasangan mengikut tugasan",
+        "emk": "Ketelitian dan keselamatan aktiviti"
+      },
+      "source_opening_plan_preserved": true,
+      "textbook_pages": "11–12",
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "046",
+      "lesson_id": "SCI-Y3-PDP-031",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "native_title": "Haiwan — Mengelas haiwan mengikut tabiat pemakanan.",
+      "source_draft_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "source_draft_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "review_note": "Perincikan kategori makanan sebenar untuk pengelasan.",
+      "objective": "Kelaskan sekurang-kurangnya tujuh daripada sembilan haiwan mengikut tabiat pemakanan.",
+      "criterion": "Tujuh daripada sembilan kad haiwan diletakkan dalam kumpulan yang tepat.",
+      "closure": "Murid menyebut satu contoh bagi setiap kumpulan berdasarkan tabiat pemakanan.",
+      "phases": {
+        "engagement": "Guru tunjuk kad arnab, harimau dan ayam bersama makanan lazimnya.",
+        "exploration": "Murid asing sembilan kad haiwan berpandukan maklumat makanan pada kad.",
+        "explanation": "Guru rumuskan tiga kumpulan berdasarkan makanan tumbuhan, haiwan atau kedua-duanya.",
+        "elaboration": "Murid bertukar set kad dan membetulkan pengelasan berdasarkan bukti, bukan saiz haiwan.",
+        "evaluation": "Murid lengkapkan pengelasan sembilan kad secara individu; guru semak ketepatan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk kad arnab, harimau dan ayam bersama makanan lazimnya.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid asing sembilan kad haiwan berpandukan maklumat makanan pada kad."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru rumuskan tiga kumpulan berdasarkan makanan tumbuhan, haiwan atau kedua-duanya."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid bertukar set kad dan membetulkan pengelasan berdasarkan bukti, bukan saiz haiwan."
+          }
+        ],
+        "penilaian": "Tujuh daripada sembilan kad haiwan diletakkan dalam kumpulan yang tepat.",
+        "penutup": "Murid menyebut satu contoh bagi setiap kumpulan berdasarkan tabiat pemakanan."
+      },
+      "support": {
+        "bbm": "Kad haiwan dan makanan, tiga ruang pengelasan",
+        "pemulihan": "Mulakan dengan tiga kad yang jelas makanannya.",
+        "pengayaan": "Kelaskan haiwan tambahan daripada kad fakta baharu.",
+        "pak21": "Card sorting",
+        "emk": "Menghargai kepelbagaian"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "049",
+      "lesson_id": "SCI-Y3-PDP-033",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "native_title": "Haiwan — Membuat inferens tentang kumpulan haiwan berdasarkan tabiat pemakanan.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Bezakan pemerhatian makanan daripada inferens kumpulan.",
+      "objective": "Membuat inferens kumpulan haiwan daripada bukti tabiat pemakanan.",
+      "criterion": "Dua inferens munasabah dengan alasan.",
+      "closure": "Murid nyatakan satu inferens dan maklumat makanan yang menyokongnya.",
+      "phases": {
+        "engagement": "Tunjuk gambar haiwan tidak dinamakan bersama bahan makanan.",
+        "exploration": "Pilih bukti daripada gambar dan rekod makanan.",
+        "explanation": "Terangkan inferens kumpulan berdasarkan bukti, bukan rupa semata-mata.",
+        "elaboration": "Banding tiga kes dan nyatakan bukti tambahan yang diperlukan.",
+        "evaluation": "Dua inferens munasabah dengan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Tunjuk gambar haiwan tidak dinamakan bersama bahan makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Pilih bukti daripada gambar dan rekod makanan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan inferens kumpulan berdasarkan bukti, bukan rupa semata-mata."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Banding tiga kes dan nyatakan bukti tambahan yang diperlukan."
+          }
+        ],
+        "penilaian": "Dua inferens munasabah dengan alasan.",
+        "penutup": "Murid nyatakan satu inferens dan maklumat makanan yang menyokongnya."
+      },
+      "support": {
+        "bbm": "Kad gambar haiwan dan bukti pemakanan",
+        "pak21": "Think-Pair-Share inferens berdasarkan bukti",
+        "emk": "Menghargai kepelbagaian haiwan",
+        "pemulihan": "Beri pilihan kumpulan dengan gambar makanan.",
+        "pengayaan": "Nyatakan bukti tambahan sebelum membuat inferens."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "051",
+      "lesson_id": "SCI-Y3-PDP-034",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "native_title": "Haiwan — Membanding dan membezakan kegigian haiwan herbivor, karnivor dan omnivor.",
+      "source_draft_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "source_draft_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "review_note": "Gunakan perbandingan struktur gigi contoh, bukan pengelasan generik.",
+      "objective": "Bandingkan kegigian tiga contoh haiwan mengikut tabiat pemakanan.",
+      "criterion": "Murid merekod ciri gigi bagi tiga contoh dan menyatakan dua hubungan bentuk gigi dengan fungsi.",
+      "closure": "Murid menerangkan satu hubungan bentuk gigi dengan jenis makanan berdasarkan rajah.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar gigi kuda dan harimau; murid perhatikan bentuknya.",
+        "exploration": "Murid banding rajah kegigian kuda, harimau dan manusia serta tandakan ciri yang dapat dilihat.",
+        "explanation": "Guru jelaskan hubungan gigi pemotong, pengoyak dan pengisar dengan makanan bagi contoh yang dikaji.",
+        "elaboration": "Murid bina jadual persamaan dan perbezaan tiga contoh tanpa membuat generalisasi mutlak semua spesies.",
+        "evaluation": "Guru nilai tiga catatan ciri dan dua huraian fungsi gigi."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar gigi kuda dan harimau; murid perhatikan bentuknya.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid banding rajah kegigian kuda, harimau dan manusia serta tandakan ciri yang dapat dilihat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru jelaskan hubungan gigi pemotong, pengoyak dan pengisar dengan makanan bagi contoh yang dikaji."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid bina jadual persamaan dan perbezaan tiga contoh tanpa membuat generalisasi mutlak semua spesies."
+          }
+        ],
+        "penilaian": "Murid merekod ciri gigi bagi tiga contoh dan menyatakan dua hubungan bentuk gigi dengan fungsi.",
+        "penutup": "Murid menerangkan satu hubungan bentuk gigi dengan jenis makanan berdasarkan rajah."
+      },
+      "support": {
+        "bbm": "Rajah kegigian berlabel, jadual perbandingan",
+        "pemulihan": "Gunakan dua rajah dengan bahagian gigi ditanda.",
+        "pengayaan": "Banding kegigian satu contoh tambahan melalui sumber bergambar.",
+        "pak21": "Perbandingan berpasangan",
+        "emk": "Ketelitian pemerhatian"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "055",
+      "lesson_id": "SCI-Y3-PDP-035",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "native_title": "Tumbuhan — Memberi contoh tumbuhan bagi setiap cara pembiakan.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Nyatakan kaedah pembiakan dan contoh tumbuhan yang sesuai berdasarkan rujukan.",
+      "objective": "Memberi contoh tumbuhan bagi setiap cara pembiakan yang dipelajari.",
+      "criterion": "Lima daripada enam padanan tepat.",
+      "closure": "Murid padankan satu tumbuhan tambahan dengan cara pembiakan yang sesuai.",
+      "phases": {
+        "engagement": "Pamer biji benih, daun dan gambar paku pakis.",
+        "exploration": "Padankan contoh kepada spora, biji benih, keratan batang, daun, anak pokok dan batang bawah tanah.",
+        "explanation": "Jelaskan enam cara dengan contoh yang disahkan pada bahan rujukan.",
+        "elaboration": "Bina stesen padanan gambar dan bahagian tumbuhan.",
+        "evaluation": "Lima daripada enam padanan tepat."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Pamer biji benih, daun dan gambar paku pakis.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Padankan contoh kepada spora, biji benih, keratan batang, daun, anak pokok dan batang bawah tanah."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan enam cara dengan contoh yang disahkan pada bahan rujukan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Bina stesen padanan gambar dan bahagian tumbuhan."
+          }
+        ],
+        "penilaian": "Lima daripada enam padanan tepat.",
+        "penutup": "Murid padankan satu tumbuhan tambahan dengan cara pembiakan yang sesuai."
+      },
+      "support": {
+        "bbm": "Kad tumbuhan, contoh biji benih dan daun, carta pembiakan",
+        "pak21": "Stesen padanan contoh",
+        "emk": "Kelestarian tumbuhan",
+        "pemulihan": "Beri pasangan contoh dan cara pembiakan separa lengkap.",
+        "pengayaan": "Padankan contoh baharu kepada kaedah pembiakan."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "063",
+      "lesson_id": "SCI-Y3-PDP-039",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "native_title": "Pengukuran — Mengukur luas permukaan sekata menggunakan petak yang berukuran 1 cm x 1 cm.",
+      "source_draft_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "source_draft_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "review_note": "Fokus grid 1 cm dan unit cm² dalam tugasan, bukan ukuran generik.",
+      "objective": "Ukur luas tiga permukaan sekata dengan petak 1 cm × 1 cm.",
+      "criterion": "Murid memperoleh tiga ukuran luas dalam cm² dengan kiraan petak tanpa pertindihan.",
+      "closure": "Murid rumus luas permukaan sekata boleh ditentukan dengan membilang petak 1 cm persegi.",
+      "phases": {
+        "engagement": "Guru tunjuk kad segi empat dan satu petak unit; murid ramal bilangan petak yang diperlukan.",
+        "exploration": "Murid tutup permukaan kad dengan petak unit tanpa celah atau pertindihan lalu mengira petak.",
+        "explanation": "Guru jelaskan setiap petak mewakili 1 cm² dan jumlah petak ialah luas permukaan.",
+        "elaboration": "Murid ukur dua lagi bentuk sekata menggunakan grid unit serta menyemak kiraan pasangan.",
+        "evaluation": "Guru semak tiga ukuran dan unit pada jadual individu."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk kad segi empat dan satu petak unit; murid ramal bilangan petak yang diperlukan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid tutup permukaan kad dengan petak unit tanpa celah atau pertindihan lalu mengira petak."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru jelaskan setiap petak mewakili 1 cm² dan jumlah petak ialah luas permukaan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid ukur dua lagi bentuk sekata menggunakan grid unit serta menyemak kiraan pasangan."
+          }
+        ],
+        "penilaian": "Murid memperoleh tiga ukuran luas dalam cm² dengan kiraan petak tanpa pertindihan.",
+        "penutup": "Murid rumus luas permukaan sekata boleh ditentukan dengan membilang petak 1 cm persegi."
+      },
+      "support": {
+        "bbm": "Petak unit 1 cm, grid, tiga kad permukaan sekata",
+        "pemulihan": "Gunakan kad kecil dengan sempadan petak tersedia.",
+        "pengayaan": "Bina dua bentuk sekata berbeza dengan luas sama.",
+        "pak21": "Aktiviti manipulatif pasangan",
+        "emk": "Ketelitian pengukuran"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "068",
+      "lesson_id": "SCI-Y3-PDP-026",
+      "sp_codes": [
+        "6.1.5"
+      ],
+      "native_title": "Pengukuran — Mengukur isi padu cecair menggunakan alat dan teknik yang betul.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Gunakan teknik paras mata dan bacaan meniskus bawah air.",
+      "objective": "Mengukur isi padu air dengan alat penyukat dan teknik bacaan betul.",
+      "criterion": "Tiga bacaan dengan unit mL dan teknik betul.",
+      "closure": "Murid tunjuk kedudukan mata dan nyatakan unit bacaan isi padu air.",
+      "phases": {
+        "engagement": "Banding bacaan silinder penyukat dari atas dan aras mata.",
+        "exploration": "Sukat air dalam silinder plastik di atas permukaan rata.",
+        "explanation": "Model bacaan bawah meniskus air pada aras mata.",
+        "elaboration": "Ukur tiga isi padu yang disediakan dan semak rakan.",
+        "evaluation": "Tiga bacaan dengan unit mL dan teknik betul."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Banding bacaan silinder penyukat dari atas dan aras mata.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Sukat air dalam silinder plastik di atas permukaan rata."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Model bacaan bawah meniskus air pada aras mata."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Ukur tiga isi padu yang disediakan dan semak rakan."
+          }
+        ],
+        "penilaian": "Tiga bacaan dengan unit mL dan teknik betul.",
+        "penutup": "Murid tunjuk kedudukan mata dan nyatakan unit bacaan isi padu air."
+      },
+      "support": {
+        "bbm": "Silinder penyukat plastik, air, jadual bacaan",
+        "pak21": "Demonstrasi bergilir dan semak bacaan rakan",
+        "emk": "Ketelitian ukuran",
+        "pemulihan": "Tanda aras mata dan beri contoh bacaan meniskus.",
+        "pengayaan": "Banding dua bacaan yang dibuat dari sudut berlainan."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "073",
+      "lesson_id": "SCI-Y3-PDP-042",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "native_title": "Ketumpatan — Membuat inferens tentang objek atau bahan yang timbul atau objek yang tenggelam dengan menjalankan aktiviti.",
+      "source_draft_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "source_draft_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "review_note": "Bezakan hasil pemerhatian dengan inferens yang perlu disokong bukti.",
+      "objective": "Buat satu inferens munasabah berdasarkan pemerhatian empat objek yang timbul atau tenggelam.",
+      "criterion": "Murid merekod empat pemerhatian sebenar dan satu inferens yang disokong hasil ujian.",
+      "closure": "Murid menyatakan satu pemerhatian timbul/tenggelam dan satu inferens yang munasabah.",
+      "phases": {
+        "engagement": "Guru tunjuk gabus besar dan batu kecil; murid ramal kedudukan setiap objek dalam air.",
+        "exploration": "Murid uji empat objek pepejal sesuai dalam bekas air dan catat kedudukan setiap objek.",
+        "explanation": "Guru bezakan pemerhatian daripada inferens dan bincangkan ketumpatan relatif sebagai penerangan bagi contoh yang diuji.",
+        "elaboration": "Murid pilih satu pasangan objek untuk membanding hasil dan menyatakan sebab munasabah tanpa menganggap semua objek besar tenggelam.",
+        "evaluation": "Guru semak empat pemerhatian dan satu inferens berasaskan bukti."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gabus besar dan batu kecil; murid ramal kedudukan setiap objek dalam air.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid uji empat objek pepejal sesuai dalam bekas air dan catat kedudukan setiap objek."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bezakan pemerhatian daripada inferens dan bincangkan ketumpatan relatif sebagai penerangan bagi contoh yang diuji."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid pilih satu pasangan objek untuk membanding hasil dan menyatakan sebab munasabah tanpa menganggap semua objek besar tenggelam."
+          }
+        ],
+        "penilaian": "Murid merekod empat pemerhatian sebenar dan satu inferens yang disokong hasil ujian.",
+        "penutup": "Murid menyatakan satu pemerhatian timbul/tenggelam dan satu inferens yang munasabah."
+      },
+      "support": {
+        "bbm": "Bekas air, gabus, batu, objek pepejal sesuai, jadual",
+        "pemulihan": "Beri bingkai ayat pemerhatian dan inferens secara berasingan.",
+        "pengayaan": "Cadangkan satu ujian tambahan untuk menilai inferens.",
+        "pak21": "Inkuiri berpasangan",
+        "emk": "Kejujuran dan ketelitian"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "015",
+      "lesson_id": "SCI-Y4-PDP-057",
+      "sp_codes": [
+        "2.1.3"
+      ],
+      "native_title": "Manusia — Membezakan kandungan oksigen dan karbon dioksida semasa menarik dan menghembus nafas.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Gunakan jadual komposisi udara rujukan, bukan anggapan udara hembusan tiada oksigen.",
+      "objective": "Membandingkan kandungan oksigen dan karbon dioksida dalam udara sedutan dan hembusan.",
+      "criterion": "Dua perbandingan kandungan gas tepat.",
+      "closure": "Murid rumus udara hembusan masih mengandungi oksigen tetapi lebih banyak karbon dioksida berbanding udara sedutan.",
+      "phases": {
+        "engagement": "Banding dua jadual komposisi udara sedutan dan hembusan.",
+        "exploration": "Cari perbezaan oksigen serta karbon dioksida pada data rujukan.",
+        "explanation": "Jelaskan udara hembusan masih mengandungi oksigen tetapi kurang daripada udara sedutan.",
+        "elaboration": "Lengkapkan carta perbandingan dua gas dan bentang.",
+        "evaluation": "Dua perbandingan kandungan gas tepat."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Banding dua jadual komposisi udara sedutan dan hembusan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Cari perbezaan oksigen serta karbon dioksida pada data rujukan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan udara hembusan masih mengandungi oksigen tetapi kurang daripada udara sedutan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Lengkapkan carta perbandingan dua gas dan bentang."
+          }
+        ],
+        "penilaian": "Dua perbandingan kandungan gas tepat.",
+        "penutup": "Murid rumus udara hembusan masih mengandungi oksigen tetapi lebih banyak karbon dioksida berbanding udara sedutan."
+      },
+      "support": {
+        "bbm": "Jadual komposisi udara, carta dua gas",
+        "pak21": "Analisis data berpasangan",
+        "emk": "Penjagaan kesihatan pernafasan",
+        "pemulihan": "Beri anak panah naik/turun pada jadual separa lengkap.",
+        "pengayaan": "Jelaskan mengapa udara hembusan masih mengandungi oksigen."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "021",
+      "lesson_id": "SCI-Y4-PDP-063",
+      "sp_codes": [
+        "2.2.3"
+      ],
+      "native_title": "Manusia — Membuat inferens kepentingan penyingkiran hasil perkumuhan dan hasil penyahtinjaan.",
+      "source_draft_path": "audits/rph_5p_science_y4_20c_split_sp_drafts_20261128.json",
+      "source_draft_blob": "eee7c40b4f07440b712135cd142597e76f5c7984",
+      "review_note": "Bezakan perkumuhan daripada penyahtinjaan dengan contoh tepat.",
+      "objective": "Buat inferens dua kepentingan menyingkirkan hasil perkumuhan dan tinja.",
+      "criterion": "Murid menghubungkait dua situasi dengan kepentingan penyingkiran sisa secara munasabah.",
+      "closure": "Murid menyebut satu sebab penyingkiran hasil perkumuhan dan satu sebab penyahtinjaan penting.",
+      "phases": {
+        "engagement": "Guru paparkan rajah badan yang menyingkirkan hasil buangan.",
+        "exploration": "Murid teliti kad situasi sisa metabolisme terkumpul dan kebiasaan membuang air besar terganggu.",
+        "explanation": "Guru bimbing inferens bahawa penyingkiran sisa membantu fungsi badan dan keselesaan, tanpa meminta murid berkongsi maklumat peribadi.",
+        "elaboration": "Murid susun kad sebab-kesan dan cadang amalan kebersihan umum.",
+        "evaluation": "Guru semak dua inferens berasaskan situasi yang diberi."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan rajah badan yang menyingkirkan hasil buangan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti kad situasi sisa metabolisme terkumpul dan kebiasaan membuang air besar terganggu."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing inferens bahawa penyingkiran sisa membantu fungsi badan dan keselesaan, tanpa meminta murid berkongsi maklumat peribadi."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid susun kad sebab-kesan dan cadang amalan kebersihan umum."
+          }
+        ],
+        "penilaian": "Murid menghubungkait dua situasi dengan kepentingan penyingkiran sisa secara munasabah.",
+        "penutup": "Murid menyebut satu sebab penyingkiran hasil perkumuhan dan satu sebab penyahtinjaan penting."
+      },
+      "support": {
+        "bbm": "Kad situasi fiksyen, rajah ringkas",
+        "pemulihan": "Beri dua pilihan sebab bagi setiap situasi.",
+        "pengayaan": "Bezakan kepentingan penyingkiran sisa metabolisme dengan penyahtinjaan.",
+        "pak21": "Think-Pair-Share",
+        "emk": "Kesihatan dan privasi"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "024",
+      "lesson_id": "SCI-Y4-PDP-067",
+      "sp_codes": [
+        "2.3.3"
+      ],
+      "native_title": "Manusia — Membuat inferens tentang kepentingan gerak balas manusia terhadap rangsangan.",
+      "source_draft_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "source_draft_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "review_note": "Gunakan situasi selamat dan inferens kepentingan gerak balas.",
+      "objective": "Buat inferens tentang dua kepentingan gerak balas terhadap rangsangan.",
+      "criterion": "Murid mengaitkan dua gerak balas dengan perlindungan atau penyesuaian kepada persekitaran serta memberi alasan.",
+      "closure": "Murid menerangkan satu kepentingan gerak balas dengan merujuk rangsangan dan situasi.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar seseorang mengelak halangan yang dilihat.",
+        "exploration": "Murid teliti kad situasi fiksyen seperti menoleh apabila dipanggil dan mengelak objek yang bergerak.",
+        "explanation": "Guru bimbing perbezaan antara pemerhatian gerak balas dengan inferens tentang kepentingannya.",
+        "elaboration": "Murid bina rantai rangsangan-gerak balas-kepentingan untuk dua situasi baharu.",
+        "evaluation": "Guru semak dua inferens yang selaras dengan situasi dan alasan yang diberikan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar seseorang mengelak halangan yang dilihat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti kad situasi fiksyen seperti menoleh apabila dipanggil dan mengelak objek yang bergerak."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing perbezaan antara pemerhatian gerak balas dengan inferens tentang kepentingannya."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid bina rantai rangsangan-gerak balas-kepentingan untuk dua situasi baharu."
+          }
+        ],
+        "penilaian": "Murid mengaitkan dua gerak balas dengan perlindungan atau penyesuaian kepada persekitaran serta memberi alasan.",
+        "penutup": "Murid menerangkan satu kepentingan gerak balas dengan merujuk rangsangan dan situasi."
+      },
+      "support": {
+        "bbm": "Kad situasi bergambar, carta tiga lajur",
+        "pemulihan": "Beri pilihan alasan untuk satu situasi.",
+        "pengayaan": "Banding kepentingan dua gerak balas dalam situasi sama.",
+        "pak21": "Think-Pair-Share",
+        "emk": "Keselamatan dan pemikiran kritis"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "028",
+      "lesson_id": "SCI-Y4-PDP-071",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "native_title": "Haiwan — Mengelaskan haiwan berdasarkan organ pernafasan.",
+      "source_draft_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "source_draft_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "review_note": "Gunakan kad fakta organ pernafasan, termasuk contoh yang sesuai dengan peringkat hidup.",
+      "objective": "Kelaskan sekurang-kurangnya enam daripada lapan haiwan berdasarkan organ pernafasan.",
+      "criterion": "Murid mengelaskan enam contoh yang jelas dengan betul berdasarkan kad fakta.",
+      "closure": "Murid padankan satu haiwan baharu dengan organ pernafasannya berdasarkan kad fakta.",
+      "phases": {
+        "engagement": "Guru paparkan gambar ikan dan kucing lalu murid banding organ pernafasannya.",
+        "exploration": "Murid asing lapan kad haiwan berpandukan maklumat pernafasan kepada kategori yang sesuai.",
+        "explanation": "Guru bimbing penggunaan bukti pada kad, bukan habitat semata-mata.",
+        "elaboration": "Murid tukar set kad dan semak pengelasan; asingkan contoh yang mempunyai lebih satu organ untuk perbincangan.",
+        "evaluation": "Guru nilai sekurang-kurangnya enam pengelasan yang tepat."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan gambar ikan dan kucing lalu murid banding organ pernafasannya.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid asing lapan kad haiwan berpandukan maklumat pernafasan kepada kategori yang sesuai."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing penggunaan bukti pada kad, bukan habitat semata-mata."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid tukar set kad dan semak pengelasan; asingkan contoh yang mempunyai lebih satu organ untuk perbincangan."
+          }
+        ],
+        "penilaian": "Murid mengelaskan enam contoh yang jelas dengan betul berdasarkan kad fakta.",
+        "penutup": "Murid padankan satu haiwan baharu dengan organ pernafasannya berdasarkan kad fakta."
+      },
+      "support": {
+        "bbm": "Kad fakta haiwan, carta kategori organ",
+        "pemulihan": "Mulakan dengan empat kad bergambar dan berlabel.",
+        "pengayaan": "Terangkan mengapa haiwan dalam habitat sama boleh mempunyai organ pernafasan berbeza.",
+        "pak21": "Card sorting",
+        "emk": "Ketelitian dan biodiversiti"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "032",
+      "lesson_id": "SCI-Y4-PDP-075",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "native_title": "Haiwan — Memberi contoh haiwan vertebrata dan invertebrata.",
+      "source_draft_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "source_draft_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "review_note": "Bezakan kewujudan tulang belakang daripada saiz atau rupa.",
+      "objective": "Berikan sekurang-kurangnya tiga contoh vertebrata dan tiga contoh invertebrata.",
+      "criterion": "Murid menyenaraikan enam contoh yang tepat dan menyatakan ciri pembeza utama.",
+      "closure": "Murid memberi contoh satu vertebrata dan satu invertebrata serta ciri pembeza.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar siput, ikan, burung dan udang.",
+        "exploration": "Murid pilih kad haiwan berdasarkan bukti kewujudan tulang belakang daripada rajah atau kad fakta.",
+        "explanation": "Guru semak contoh yang mudah mengelirukan seperti ular dan udang.",
+        "elaboration": "Murid hasilkan dua senarai contoh menggunakan kad baharu dan semak bersama rakan.",
+        "evaluation": "Guru nilai tiga contoh setiap kumpulan serta ciri pembeza utama."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar siput, ikan, burung dan udang.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pilih kad haiwan berdasarkan bukti kewujudan tulang belakang daripada rajah atau kad fakta."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru semak contoh yang mudah mengelirukan seperti ular dan udang."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid hasilkan dua senarai contoh menggunakan kad baharu dan semak bersama rakan."
+          }
+        ],
+        "penilaian": "Murid menyenaraikan enam contoh yang tepat dan menyatakan ciri pembeza utama.",
+        "penutup": "Murid memberi contoh satu vertebrata dan satu invertebrata serta ciri pembeza."
+      },
+      "support": {
+        "bbm": "Kad fakta haiwan, carta dua lajur",
+        "pemulihan": "Gunakan dua contoh setiap kumpulan dahulu.",
+        "pengayaan": "Cari satu contoh tambahan daripada sumber rujukan yang diberikan.",
+        "pak21": "Padanan kumpulan",
+        "emk": "Biodiversiti dan ketelitian"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "033",
+      "lesson_id": "SCI-Y4-PDP-076",
+      "sp_codes": [
+        "3.2.3"
+      ],
+      "native_title": "Haiwan — Mengelaskan haiwan vertebrata berdasarkan ciri khusus bagi mamalia, reptilia, amfibia, burung dan ikan.",
+      "source_draft_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "source_draft_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "review_note": "Fokus ciri lima kumpulan vertebrata dan bukti padanan.",
+      "objective": "Kelaskan haiwan vertebrata kepada lima kumpulan berdasarkan ciri khusus.",
+      "criterion": "Murid memadankan sekurang-kurangnya lapan daripada sepuluh contoh kepada mamalia, reptilia, amfibia, burung dan ikan serta menyatakan satu ciri bagi setiap kumpulan.",
+      "closure": "Murid nyatakan satu ciri khusus kumpulan vertebrata bagi satu haiwan pilihan.",
+      "phases": {
+        "engagement": "Guru paparkan lima gambar vertebrata daripada kumpulan berbeza.",
+        "exploration": "Murid teliti kad fakta ciri badan dan pembiakan bagi sepuluh contoh yang jelas.",
+        "explanation": "Guru bimbing pengelasan berdasarkan gabungan ciri khusus; elakkan menganggap habitat atau kebolehan terbang sebagai satu-satunya penentu.",
+        "elaboration": "Murid susun kad mengikut lima kumpulan dan pertahankan satu padanan yang kurang jelas menggunakan fakta.",
+        "evaluation": "Guru semak sekurang-kurangnya lapan padanan dan satu ciri sesuai setiap kumpulan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan lima gambar vertebrata daripada kumpulan berbeza.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti kad fakta ciri badan dan pembiakan bagi sepuluh contoh yang jelas."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing pengelasan berdasarkan gabungan ciri khusus; elakkan menganggap habitat atau kebolehan terbang sebagai satu-satunya penentu."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid susun kad mengikut lima kumpulan dan pertahankan satu padanan yang kurang jelas menggunakan fakta."
+          }
+        ],
+        "penilaian": "Murid memadankan sekurang-kurangnya lapan daripada sepuluh contoh kepada mamalia, reptilia, amfibia, burung dan ikan serta menyatakan satu ciri bagi setiap kumpulan.",
+        "penutup": "Murid nyatakan satu ciri khusus kumpulan vertebrata bagi satu haiwan pilihan."
+      },
+      "support": {
+        "bbm": "Kad fakta, carta lima kumpulan",
+        "pemulihan": "Beri satu contoh dan ciri berpandu bagi setiap kumpulan.",
+        "pengayaan": "Terangkan pengelasan kelawar atau paus menggunakan ciri mamalia.",
+        "pak21": "Card sorting",
+        "emk": "Pemikiran kritis dan biodiversiti"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "057",
+      "lesson_id": "SCI-Y4-PDP-033",
+      "sp_codes": [
+        "6.1.3"
+      ],
+      "native_title": "Bunyi — Memberi contoh fenomena dalam kehidupan harian yang menunjukkan bunyi boleh dipantulkan.",
+      "source_draft_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "source_draft_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "review_note": "Gunakan contoh gema dan pantulan bunyi, bukan demonstrasi getaran semata-mata.",
+      "objective": "Memberi contoh fenomena pantulan bunyi dalam kehidupan harian.",
+      "criterion": "Dua contoh fenomena pantulan dan satu penerangan.",
+      "closure": "Murid nyatakan dua contoh pantulan bunyi dan terangkan satu bukti bunyi dipantulkan.",
+      "phases": {
+        "engagement": "Mainkan rakaman gema pada aras bunyi rendah.",
+        "exploration": "Banding bunyi asal dan gema melalui rakaman atau simulasi.",
+        "explanation": "Jelaskan bunyi boleh dipantulkan oleh permukaan; kaitkan dengan sonar.",
+        "elaboration": "Padankan gema, sonar dan ultrabunyi dengan contoh penggunaan.",
+        "evaluation": "Dua contoh fenomena pantulan dan satu penerangan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Mainkan rakaman gema pada aras bunyi rendah.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Banding bunyi asal dan gema melalui rakaman atau simulasi."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan bunyi boleh dipantulkan oleh permukaan; kaitkan dengan sonar."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Padankan gema, sonar dan ultrabunyi dengan contoh penggunaan."
+          }
+        ],
+        "penilaian": "Dua contoh fenomena pantulan dan satu penerangan.",
+        "penutup": "Murid nyatakan dua contoh pantulan bunyi dan terangkan satu bukti bunyi dipantulkan."
+      },
+      "support": {
+        "bbm": "Rakaman gema pada aras rendah, gambar sonar",
+        "pak21": "Perbincangan fenomena dan padanan",
+        "emk": "Keselamatan pendengaran",
+        "pemulihan": "Beri gambar fenomena dengan kata kunci pantulan.",
+        "pengayaan": "Terangkan cara gema membantu mengenal kedudukan objek."
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "069",
+      "lesson_id": "SCI-Y4-PDP-046",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "native_title": "Bahan — Mengelaskan objek berdasarkan sumber asasnya.",
+      "source_draft_path": "audits/rph_5p_science_y4_20c_split_sp_drafts_20261128.json",
+      "source_draft_blob": "eee7c40b4f07440b712135cd142597e76f5c7984",
+      "review_note": "Ganti penapis dan ayak yang tidak relevan dengan kad sumber asas bahan.",
+      "objective": "Kelaskan sekurang-kurangnya enam daripada lapan objek mengikut sumber asas bahan yang dinyatakan.",
+      "criterion": "Enam pengelasan tepat berdasarkan maklumat bahan pada kad.",
+      "closure": "Murid lengkapkan satu rantai objek-bahan-sumber asas daripada contoh baharu.",
+      "phases": {
+        "engagement": "Guru tunjuk dua objek serupa yang diperbuat daripada bahan berlainan.",
+        "exploration": "Murid asing lapan kad objek dengan maklumat bahan yang jelas kepada kumpulan sumber asas.",
+        "explanation": "Guru jelaskan bahawa pengelasan bergantung pada bahan sebenar, bukan rupa objek sahaja.",
+        "elaboration": "Murid tukar kad dengan rakan dan semak satu contoh objek komposit.",
+        "evaluation": "Guru nilai enam padanan tepat daripada lapan dan satu alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk dua objek serupa yang diperbuat daripada bahan berlainan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid asing lapan kad objek dengan maklumat bahan yang jelas kepada kumpulan sumber asas."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru jelaskan bahawa pengelasan bergantung pada bahan sebenar, bukan rupa objek sahaja."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid tukar kad dengan rakan dan semak satu contoh objek komposit."
+          }
+        ],
+        "penilaian": "Enam pengelasan tepat berdasarkan maklumat bahan pada kad.",
+        "penutup": "Murid lengkapkan satu rantai objek-bahan-sumber asas daripada contoh baharu."
+      },
+      "support": {
+        "bbm": "Kad objek dan maklumat bahan, carta empat kumpulan",
+        "pemulihan": "Beri empat kad dengan petunjuk sumber.",
+        "pengayaan": "Asingkan komponen objek campuran mengikut sumber masing-masing.",
+        "pak21": "Card sorting",
+        "emk": "Ketelitian"
+      },
+      "source_opening_plan_preserved": false,
+      "textbook_pages": null,
+      "minutes": null,
+      "ready": false
+    }
+  ]
+}
