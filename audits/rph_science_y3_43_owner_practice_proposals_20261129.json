@@ -1227,43 +1227,44 @@
         "6.1.3"
       ],
       "title": "Anggaran luas daun",
-      "objective": "Menganggar luas permukaan tidak sekata.",
-      "criterion": "Dua anggaran dan penerangan kaedah petak.",
+      "objective": "Menyelesaikan masalah menganggar luas dua permukaan tidak sekata menggunakan petak 1 cm × 1 cm.",
+      "criterion": "Murid menganggarkan luas dua bentuk dalam cm² dan menerangkan kaedah mengira petak penuh serta petak separa.",
       "phases": {
-        "engagement": "Guru letak lakaran daun pada grid.",
-        "exploration": "Murid kira petak penuh dan anggar bahagian petak.",
-        "explanation": "Bincang anggaran bergantung pada kaedah konsisten.",
-        "elaboration": "Banding dua lakaran daun menggunakan grid sama.",
-        "evaluation": "Semak dua anggaran dan kaedah."
+        "engagement": "Guru kemukakan masalah memilih ruang kertas yang mencukupi untuk dua bentuk daun berlainan.",
+        "exploration": "Murid jejak dua bentuk pada grid 1 cm, kira petak penuh dan gabungkan petak separa secara konsisten.",
+        "explanation": "Guru banding dua kaedah anggaran dan tekankan nilai anggaran bukan ukuran tepat.",
+        "elaboration": "Murid gunakan kedua-dua anggaran untuk menentukan bentuk yang meliputi kawasan lebih luas dan menyatakan alasan.",
+        "evaluation": "Semak dua anggaran dalam cm², kaedah pengiraan dan keputusan yang disokong anggaran."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru letak lakaran daun pada grid.",
+        "set_induksi": "Guru kemukakan masalah memilih ruang kertas yang mencukupi untuk dua bentuk daun berlainan.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid kira petak penuh dan anggar bahagian petak."
+            "text": "Murid jejak dua bentuk pada grid 1 cm, kira petak penuh dan gabungkan petak separa secara konsisten."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Bincang anggaran bergantung pada kaedah konsisten."
+            "text": "Guru banding dua kaedah anggaran dan tekankan nilai anggaran bukan ukuran tepat."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Banding dua lakaran daun menggunakan grid sama."
+            "text": "Murid gunakan kedua-dua anggaran untuk menentukan bentuk yang meliputi kawasan lebih luas dan menyatakan alasan."
           }
         ],
-        "penilaian": "Semak dua anggaran dan kaedah.",
-        "penutup": "Murid rumus anggaran boleh berbeza sedikit daripada ukuran tepat."
+        "penilaian": "Semak dua anggaran dalam cm², kaedah pengiraan dan keputusan yang disokong anggaran.",
+        "penutup": "Murid rumus petak penuh dan petak separa membantu menyelesaikan masalah luas tidak sekata."
       },
-      "closure": "Murid rumus anggaran boleh berbeza sedikit daripada ukuran tepat.",
+      "closure": "Murid rumus petak penuh dan petak separa membantu menyelesaikan masalah luas tidak sekata.",
       "support": {
-        "bbm": "Grid, lakaran daun",
-        "pemulihan": "Grid separa tanda",
-        "pengayaan": "Banding dua kaedah anggaran"
+        "bbm": "Lakaran daun, grid 1 cm, pensel",
+        "pemulihan": "Grid dengan petak penuh yang ditandakan.",
+        "pengayaan": "Banding dua anggaran menggunakan kaedah konsisten."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
     },
     {
       "year": 3,
@@ -1317,43 +1318,44 @@
         "6.1.6"
       ],
       "title": "Sesaran air objek",
-      "objective": "Menentukan isi padu pepejal tidak sekata.",
-      "criterion": "Dua beza bacaan awal dan akhir dalam mL atau cm³.",
+      "objective": "Menyelesaikan masalah menentukan isi padu dua pepejal tidak sekata melalui sesaran air.",
+      "criterion": "Murid merekod bacaan awal dan akhir bagi dua objek, mengira dua isi padu dalam cm³ dan memilih objek yang lebih besar isi padunya.",
       "phases": {
-        "engagement": "Guru tunjuk batu kecil tidak berliang.",
-        "exploration": "Murid rekod bacaan awal dan akhir selepas objek tenggelam sepenuhnya.",
-        "explanation": "Terangkan beza bacaan ialah isi padu objek.",
-        "elaboration": "Ulang dengan objek kedua tanpa melimpahkan air.",
-        "evaluation": "Semak dua pengiraan dan unit."
+        "engagement": "Guru tanya cara menentukan isi padu dua batu yang tidak boleh diukur dengan rumus kuboid.",
+        "exploration": "Murid gunakan silinder penyukat plastik dan air; rekod bacaan awal dan akhir bagi setiap objek kecil yang tenggelam sepenuhnya.",
+        "explanation": "Guru bimbing murid mengira bacaan akhir tolak bacaan awal dan menjelaskan kesetaraan 1 mL dengan 1 cm³.",
+        "elaboration": "Murid selesaikan masalah menentukan batu yang lebih besar isi padunya berdasarkan dua pengiraan, bukan rupa semata-mata.",
+        "evaluation": "Semak empat bacaan, dua pengiraan dan pilihan yang disokong data. Elakkan tumpahan dan objek berliang."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk batu kecil tidak berliang.",
+        "set_induksi": "Guru tanya cara menentukan isi padu dua batu yang tidak boleh diukur dengan rumus kuboid.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid rekod bacaan awal dan akhir selepas objek tenggelam sepenuhnya."
+            "text": "Murid gunakan silinder penyukat plastik dan air; rekod bacaan awal dan akhir bagi setiap objek kecil yang tenggelam sepenuhnya."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Terangkan beza bacaan ialah isi padu objek."
+            "text": "Guru bimbing murid mengira bacaan akhir tolak bacaan awal dan menjelaskan kesetaraan 1 mL dengan 1 cm³."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Ulang dengan objek kedua tanpa melimpahkan air."
+            "text": "Murid selesaikan masalah menentukan batu yang lebih besar isi padunya berdasarkan dua pengiraan, bukan rupa semata-mata."
           }
         ],
-        "penilaian": "Semak dua pengiraan dan unit.",
-        "penutup": "Murid rumus isi padu air tersesar sama dengan isi padu objek terendam."
+        "penilaian": "Semak empat bacaan, dua pengiraan dan pilihan yang disokong data. Elakkan tumpahan dan objek berliang.",
+        "penutup": "Murid rumus sesaran air menentukan isi padu objek terendam sepenuhnya."
       },
-      "closure": "Murid rumus isi padu air tersesar sama dengan isi padu objek terendam.",
+      "closure": "Murid rumus sesaran air menentukan isi padu objek terendam sepenuhnya.",
       "support": {
-        "bbm": "Silinder plastik, batu kecil, air",
-        "pemulihan": "Jadual bacaan",
-        "pengayaan": "Banding dua objek"
+        "bbm": "Silinder penyukat plastik, air, dua batu kecil tidak berliang, jadual bacaan",
+        "pemulihan": "Contoh pengiraan berpandu menggunakan dua bacaan.",
+        "pengayaan": "Selesaikan masalah data sesaran bagi objek ketiga."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
     },
     {
       "year": 3,
@@ -1678,43 +1680,44 @@
         "9.1.2"
       ],
       "title": "Banding suhu planet",
-      "objective": "Membandingkan suhu planet berdasarkan data.",
-      "criterion": "Tiga perbandingan dan satu pengecualian Venus.",
+      "objective": "Mengitlak hubungan suhu planet dengan urutan kedudukannya dalam Sistem Suria berdasarkan data.",
+      "criterion": "Murid menyusun lapan planet mengikut jarak dari Matahari, menyatakan trend umum suhu dan mengenal pasti pengecualian Zuhrah berdasarkan carta.",
       "phases": {
-        "engagement": "Guru tunjuk carta suhu purata planet bersumber.",
-        "exploration": "Murid banding suhu dengan kedudukan dari Matahari.",
-        "explanation": "Guru jelaskan trend umum dan Venus lebih panas daripada Utarid kerana atmosfera tebal.",
-        "elaboration": "Tafsir dua pasangan planet tambahan.",
-        "evaluation": "Semak perbandingan dan pengecualian."
+        "engagement": "Guru tunjuk carta suhu planet dan susunan Sistem Suria daripada rujukan guru.",
+        "exploration": "Murid susun kad planet mengikut jarak dan banding data suhu menggunakan ukuran yang diterangkan pada carta.",
+        "explanation": "Guru bimbing murid merumus trend umum planet lebih jauh cenderung lebih sejuk, tetapi Zuhrah lebih panas daripada Utarid kerana kesan atmosfera.",
+        "elaboration": "Murid gunakan carta untuk menjawab dua perbandingan planet dan menulis rumusan yang tidak menganggap semua suhu menurun secara tetap.",
+        "evaluation": "Semak urutan, trend umum dan satu pengecualian yang disokong data."
       },
       "ordinary_rph_proposal": {
-        "set_induksi": "Guru tunjuk carta suhu purata planet bersumber.",
+        "set_induksi": "Guru tunjuk carta suhu planet dan susunan Sistem Suria daripada rujukan guru.",
         "aktiviti_utama": [
           {
             "title": "Aktiviti 1 — Penerokaan",
-            "text": "Murid banding suhu dengan kedudukan dari Matahari."
+            "text": "Murid susun kad planet mengikut jarak dan banding data suhu menggunakan ukuran yang diterangkan pada carta."
           },
           {
             "title": "Aktiviti 2 — Penerangan",
-            "text": "Guru jelaskan trend umum dan Venus lebih panas daripada Utarid kerana atmosfera tebal."
+            "text": "Guru bimbing murid merumus trend umum planet lebih jauh cenderung lebih sejuk, tetapi Zuhrah lebih panas daripada Utarid kerana kesan atmosfera."
           },
           {
             "title": "Aktiviti 3 — Aplikasi",
-            "text": "Tafsir dua pasangan planet tambahan."
+            "text": "Murid gunakan carta untuk menjawab dua perbandingan planet dan menulis rumusan yang tidak menganggap semua suhu menurun secara tetap."
           }
         ],
-        "penilaian": "Semak perbandingan dan pengecualian.",
-        "penutup": "Murid rumus jarak bukan satu-satunya faktor suhu planet."
+        "penilaian": "Semak urutan, trend umum dan satu pengecualian yang disokong data.",
+        "penutup": "Murid rumus suhu planet dipengaruhi jarak dan faktor lain seperti atmosfera."
       },
-      "closure": "Murid rumus jarak bukan satu-satunya faktor suhu planet.",
+      "closure": "Murid rumus suhu planet dipengaruhi jarak dan faktor lain seperti atmosfera.",
       "support": {
-        "bbm": "Carta suhu, kad planet",
-        "pemulihan": "Carta berwarna",
-        "pengayaan": "Terangkan peranan atmosfera"
+        "bbm": "Carta suhu planet bersumber, kad lapan planet",
+        "pemulihan": "Carta berwarna dengan urutan planet tersedia.",
+        "pengayaan": "Jelaskan mengapa trend umum mempunyai pengecualian Zuhrah."
       },
       "native_id": null,
       "minutes": null,
-      "ready": false
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
     },
     {
       "year": 3,
