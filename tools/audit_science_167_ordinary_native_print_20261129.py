@@ -17,7 +17,7 @@ def inspect_pdf(path,expected):
     with fitz.open(path) as d:
         assert len(d)==1,"not one page"
         p=d[0];assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
-        text=norm(p.get_text())
+        text=norm(re.sub(r"(?<=\w)-[ \t]*\n[ \t]*(?=\w)","-",p.get_text()))
         for label,value in expected.items():
             assert norm(value) in text,"Missing "+label
         for b in p.get_text("blocks"):
@@ -52,7 +52,7 @@ def main():
             st=_build_state(runtime,a.year,"SCIENCE",r["unit"],cid,teacher);source=_source_text(runtime,st)
             before=original(st,source)
             assert isinstance(before,dict)
-            proposal=r["ordinary_rph_proposal"];support=r["support"]
+            proposal=r["ordinary_rph_proposal"];support=r.get("support",{})
             patch={"TAJUK":r["proposed_title"],"OBJEKTIF PEMBELAJARAN":o["objective"],"KRITERIA KEJAYAAN":o["criterion"],
                 "SET INDUKSI":proposal["set_induksi"],"AKTIVITI UTAMA":"\n".join(x["title"]+"\n"+x["text"] for x in proposal["aktiviti_utama"]),
                 "PENUTUP":o["closure"],"PENTAKSIRAN":proposal["penilaian"]}
@@ -62,6 +62,10 @@ def main():
                 if support.get(key):patch[label]=support[key]
             if support.get("pemulihan") and support.get("pengayaan"):
                 patch["PEMULIHAN / PENGAYAAN"]="Pemulihan: "+support["pemulihan"]+"\nPengayaan: "+support["pengayaan"]
+            if r["kind"]=="RESTORE_PINNED_OPENING_PLAN":
+                assert r.get("source_materials") and r.get("source_follow_up")
+                patch["BAHAN BANTU MENGAJAR"]=r["source_materials"]
+                patch["PEMULIHAN / PENGAYAAN"]=r["source_follow_up"]
             expected={k:patch[k] for k in ("OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN","PENUTUP")}
             for i,v in enumerate(proposal["aktiviti_utama"]):expected["Aktiviti "+str(i+1)]=v["text"]
             calls=[0]
@@ -92,7 +96,7 @@ def main():
     for cid in rendered:
         try:inspect_pdf(converted/(cid+".pdf"),expect[cid]);passed.append(cid)
         except Exception as exc:issues.append({"id":cid,"stage":"converted PDF","error":str(exc)[:200]})
-    report={"year":a.year,"expected":len(rows),"native_word_pdf_passed":len(rendered),"all_three_passed":len(passed),"issues":issues,"source_commit":PIN,"production_wrapper_verified":False,"academic_approved":False,"release":False}
+    report={"year":a.year,"expected":len(rows),"native_word_pdf_passed":len(rendered),"all_three_passed":len(passed),"issues":issues,"source_commit":PIN,"production_wrapper_verified":False,"premium_layout_verified":False,"academic_approved":False,"release":False}
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8");print(json.dumps(report,ensure_ascii=False))
     return int(len(passed)!=len(rows))
 if __name__=="__main__":raise SystemExit(main())
