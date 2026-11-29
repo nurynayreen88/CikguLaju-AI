@@ -102,8 +102,138 @@
         "drive_id": "1PlzaW8HkIU2hkz_-QyetUy8o7cprJpW5",
         "text": "Menyatakan perkaitan antara alaf, abad, dekad dan tahun."
       }
+    },
+    {
+      "title": "Hubungan sistem 12 jam dan 24 jam",
+      "worksheet_title": "Sistem 12 Jam dan 24 Jam",
+      "theme": "Masa dan waktu",
+      "sk": "4.1",
+      "sp": "4.1.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 139–142 (PDF halaman 145–148; disemak).",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L062",
+      "student": {
+        "drive_file_id": "1ZqYM397TwczQqITLiYDjyTiMAdxTOlZe",
+        "sha256": "851da1e14710499c53e984ad4b5120f2878e7c6d6294f84f113cef644806093b",
+        "size_bytes": 37626,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1c0m3eZBagJ7LURBoRRCMsUvvEl5Bc1D3",
+        "sha256": "1373a2096016cf8570c1e3c0e7218e7afd81d6b6ab22db7650f1cc76fc29927a",
+        "size_bytes": 36426,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 7,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "web_download_verified": false,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+        "unit_token_verified_from_source": true,
+        "deploy_id": "dep-dc5mggetlv9c739j0tlg"
+      },
+      "textbook_evidence": {
+        "drive_id": "14YFkZnDxLQA_OpFMpI_eJQCTjUfQRDtZ",
+        "printed_pages_reviewed": "139–142",
+        "pdf_pages_reviewed": "145–148"
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required; direct live identity and download still pending."
+    },
+    {
+      "title": "Anggaran tempoh masa",
+      "worksheet_title": "Anggaran Masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.3",
+      "sp": "4.3.1",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 145; halaman 145 disemak secara langsung.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L065",
+      "student": {
+        "drive_file_id": "1pKPFn5o-R3WFB9Qk5wPI2zolsZrmJKZ-",
+        "sha256": "3e7c763236fb3b2bf10f20b86511d95c6778679ad7866d197e003d6aa3f3bb2a",
+        "size_bytes": 62866,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1eAQuqsUl_FhVGXD4RrNM0bWBdKOy2AFl",
+        "sha256": "af987f5599fe643224605505527c2aa4fd4cef7a1d059bf27b45694a73785e09",
+        "size_bytes": 61437,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 6,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "web_download_verified": false,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+        "unit_token_verified_from_source": true,
+        "deploy_id": "dep-dc5mggetlv9c739j0tlg"
+      },
+      "textbook_evidence": {
+        "drive_id": "14YFkZnDxLQA_OpFMpI_eJQCTjUfQRDtZ",
+        "printed_pages_reviewed": "145"
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required; direct live identity and download still pending."
+    },
+    {
+      "title": "Menukar unit masa jam, hari, minggu, bulan dan tahun",
+      "worksheet_title": "Tukar Unit Masa",
+      "theme": "Masa dan waktu",
+      "sk": "4.4",
+      "sp": "4.4.2",
+      "book_reference": "Buku Teks Matematik SK Tahun 4, hlm. 147–151; halaman 147–151 disemak secara langsung.",
+      "runtime_unit": "ma67e2b9dd273cf5d905b3bc8",
+      "runtime_unit_title": "Masa dan waktu",
+      "runtime_lesson": "SK27-MATH-Y4-L068",
+      "student": {
+        "drive_file_id": "1He2XtfjNiWJ0pNzJWOYS8Rky0vc3rRA-",
+        "sha256": "13c65ed88c1b9543ab002865ee864a881312c270bd9bb5db5cdf8c1e1dbaf8f4",
+        "size_bytes": 37458,
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "14kT0uCDyEY6tdbE8nQ7LDbMHDBUBXJhv",
+        "sha256": "c4f43e814e3c6cb9c33b0c1d34fc9a9f95f026941c4d5cf7b07a1a77fc672f97",
+        "size_bytes": 36438,
+        "pages": 1
+      },
+      "qa": {
+        "visual_pages_reviewed": 3,
+        "questions_checked": 8,
+        "answer_key_match": true,
+        "storage_integrity_verified": true,
+        "web_download_verified": false,
+        "textbook_pages_verified": true,
+        "runtime_identity_verified": false
+      },
+      "source_evidence": {
+        "commit": "51f91d4c871559afc40d8071d35cdb240e8e3c8c",
+        "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+        "unit_token_verified_from_source": true,
+        "deploy_id": "dep-dc5mggetlv9c739j0tlg"
+      },
+      "textbook_evidence": {
+        "drive_id": "14YFkZnDxLQA_OpFMpI_eJQCTjUfQRDtZ",
+        "printed_pages_reviewed": "147–151"
+      },
+      "release_gate": "Exact authenticated native unit, lesson, title and SK/SP required; direct live identity and download still pending."
     }
   ],
-  "unique_worksheet_count": 1,
-  "mapped_pdp_count": 2
+  "unique_worksheet_count": 4,
+  "mapped_pdp_count": 5
 }
