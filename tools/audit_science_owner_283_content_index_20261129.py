@@ -2,7 +2,7 @@
 import json,sys,subprocess
 from pathlib import Path
 from collections import Counter
-from hashlib import sha256
+from hashlib import sha256,sha1
 ROOT=Path(__file__).resolve().parents[1]
 A=ROOT/"audits"
 def read(p):return json.loads(p.read_text(encoding="utf-8"))
@@ -18,6 +18,11 @@ def main():
     ordinary={r["lesson_id"]:r for r in load(ordinary_path)["records"]}
     overlay={r["lesson_id"]:r for r in load(overlay_path)["records"]}
     assert set(ordinary)==set(overlay) and len(ordinary)==167
+    retained_path="rph_science_27_retained_ordinary_review_proposals_20261129.json"
+    retained={r["lesson_id"]:r for r in load(retained_path)["records"]}
+    assert len(retained)==27 and not set(retained).intersection(ordinary)
+    assert all(r["ready"] is False and r["source_draft_blob"]==native[cid]["draft_blob"] for cid,r in retained.items())
+    retained_used=set()
     extra={}
     for name,n,kind in [
         ("rph_science_y2_27_owner_practice_proposals_20261129.json",27,"PRACTICE_DRAFT"),
@@ -43,6 +48,8 @@ def main():
             r,path,kind=extra[k];used.add(k);row["kind"]=kind;row["content_refs"].append(ref(path))
             if kind=="PRACTICE_DRAFT":
                 assert m["practice"] and support[k]["sp_codes"]==r["sp_codes"]
+                raw=(A/path).read_bytes()
+                assert support[k]["source_blob"]==sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest(), ("Practice support source changed",k)
                 row["content_refs"].append(ref(support_path))
             elif kind=="GROUPED_SCOPE_DRAFT":
                 assert m["status"]=="GROUPED_OR_PARTIAL_SP_REVIEW" and set(r["legacy_ids"])==set(m["overlap_ids"])
@@ -68,14 +75,20 @@ def main():
                 row["content_refs"] += [ref(ordinary_path),ref(overlay_path)]
             else:
                 row["kind"]="EXACT_RETAIN_ORDINARY_REVIEW_5P"
+                rr=retained[ident]
+                assert key(rr)==k and rr["sp_codes"]==m["sp_codes"] and rr["source_draft_path"]==n["draft_file"]
+                retained_used.add(ident)
+                row["content_refs"].append(ref(retained_path))
                 row["ordinary_source_review_required"]=True
+                row["retained_review_proposal_linked"]=True
         result.append(row)
     assert used==set(extra) and len(result)==283
+    assert retained_used==set(retained)
     counts=Counter(r["kind"] for r in result)
     assert counts=={"EXACT_UPDATED_ORDINARY_AND_5P":143,"EXACT_RETAIN_ORDINARY_REVIEW_5P":27,"PRACTICE_DRAFT":70,"GROUPED_SCOPE_DRAFT":23,"MISSING_SP_DRAFT":6,"CORRECTION_LINK":12,"SOURCE_TEXT_PROPOSAL_HELD":2}
     assert len({r["candidate_native_id"] for r in result if r["candidate_native_id"]})==182
     assert Counter(r["year"] for r in result)=={2:92,3:103,4:88}
-    report={"status":"ALL_283_INDEXED_NOT_READY","source_commit":src["report"]["source_commit"],"counts":dict(counts),"years":{2:92,3:103,4:88},"visual_source_holds":2,"retained_ordinary_review":27,"academic_approved":False,"dates_confirmed":False,"release":False}
+    report={"status":"ALL_283_INDEXED_NOT_READY","source_commit":src["report"]["source_commit"],"counts":dict(counts),"years":{2:92,3:103,4:88},"visual_source_holds":2,"retained_ordinary_review":27,"retained_proposal_links_verified":len(retained_used),"practice_support_provenance_checked":len(support),"academic_approved":False,"dates_confirmed":False,"release":False}
     (out/"index.json").write_text(json.dumps({"report":report,"records":result},ensure_ascii=False,indent=2),encoding="utf-8")
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     print(json.dumps(report,ensure_ascii=False))
