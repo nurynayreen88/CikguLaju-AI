@@ -45,7 +45,7 @@ def candidate(record):
 
 
 class PSV5PBatch01(unittest.TestCase):
-    def test_all_104_individual_draft_word_layouts(self):
+    def test_all_126_individual_draft_word_layouts(self):
         for year, bank_path in zip((2, 3, 4), BANKS):
             with self.subTest(year=year):
                 self.check_bank(year, bank_path)
@@ -53,7 +53,7 @@ class PSV5PBatch01(unittest.TestCase):
     def check_bank(self, year, bank_path):
         bank = json.loads(bank_path.read_text(encoding="utf-8"))
         self.assertEqual(bank["status"], "QA_HOLD")
-        self.assertEqual([r["pdp"] for r in bank["records"]], list(range(1, 21 if year == 4 else 43)))
+        self.assertEqual([r["pdp"] for r in bank["records"]], list(range(1, 43)))
         unique = set()
         for record in bank["records"]:
             with self.subTest(pdp=record["pdp"]):
