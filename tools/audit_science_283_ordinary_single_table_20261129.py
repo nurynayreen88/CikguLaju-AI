@@ -1,7 +1,7 @@
 """Build and verify all 283 ordinary single-table RPH draft documents.
 Native fields are read only from pinned runtime, not live data. No routes or quota mutations.
 """
-import argparse,hashlib,json,os,re,socket,subprocess,sys,tempfile
+import argparse,hashlib,json,os,re,socket,subprocess,sys,tempfile,traceback
 from pathlib import Path
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -87,12 +87,12 @@ def main():
                 assert table.cell(i,0).text==label and table.cell(i,1).text==(s[k] if k!="reflection" else s[k] or "\n\n")
                 if k=="activities":
                     for para,(_,strong) in zip(table.cell(i,1).paragraphs,activity_lines(s[k])):
-                        assert all(run.bold==strong for run in para.runs)
-                if k=="reflection":assert all(run.font.size.pt==9 for para in table.cell(i,1).paragraphs for run in para.runs)
+                        assert all(run.bold==strong for run in para.runs if run.text), ("Activity heading formatting",cid,para.text)
+                if k=="reflection":assert all(run.font.size is not None and run.font.size.pt==9 for para in table.cell(i,1).paragraphs for run in para.runs), ("Reflection size",cid)
             expected=[TITLE,header(s),*LABELS,*[v for k in FIELDS for v in s[k].splitlines() if v]]
             pdf=dirs["native_pdf"]/(cid+".pdf");pdf.write_bytes(render_pdf(s,raw=raw,palette=palette,profile=profile))
             inspect_pdf(pdf,expected);manifest.append({"id":cid,"expected":expected})
-        except Exception as e:issues.append({"id":cid,"stage":"source or Word/native PDF","error":str(e)[:220]})
+        except Exception as e:issues.append({"id":cid,"stage":"source or Word/native PDF","error":repr(e)[:300],"traceback":traceback.format_exc(limit=3)})
     with tempfile.TemporaryDirectory() as tmp:
         paths=sorted(dirs["word"].glob("*.docx"))
         for i in range(0,len(paths),40):
