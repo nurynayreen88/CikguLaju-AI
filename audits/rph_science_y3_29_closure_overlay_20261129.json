@@ -1,0 +1,331 @@
+{
+  "status": "DRAFT_CLOSURE_OVERLAY_REVIEW_REQUIRED",
+  "source_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+  "source_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+  "source_commit": "1eb2a0c965173636d416173c33bb206a6d04551d",
+  "year": 3,
+  "total": 29,
+  "policy": "Use only where original closure is absent, generic or inconsistent after individual review. Preserve verified original closures. No production approval or source overwrite.",
+  "records": [
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-001",
+      "unit": "ufa457f146af708b575c49eb9",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "criterion": "Tiga pengelasan berdasarkan bukti warna.",
+      "proposed_closure": "Murid merumus pengelasan tiga sampel berdasarkan perubahan warna litmus. Guru menegaskan penggunaan penunjuk, bukan rasa atau sentuhan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-003",
+      "unit": "ufa457f146af708b575c49eb9",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "criterion": "Rekod perubahan warna penunjuk bagi tiga sampel berlabel dan nyatakan dua bahan penunjuk alternatif berdasarkan keputusan.",
+      "proposed_closure": "Murid membandingkan perubahan warna penunjuk alternatif bagi tiga sampel dan menyebut dua penunjuk yang disokong keputusan. Guru mengingatkan keselamatan ujian.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-004",
+      "unit": "ufa457f146af708b575c49eb9",
+      "sp_codes": [
+        "8.1.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga pemerhatian berasaskan data dengan label sampel dan perubahan yang tepat.",
+      "proposed_closure": "Murid memilih tiga catatan daripada hasil kerja dan menerangkan perubahan warna dengan label sampel. Guru menyemak keselarasan dengan data.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-005",
+      "unit": "u144593f4237ade453f115b81",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "criterion": "Tiga jenis gigi dan fungsi tepat.",
+      "proposed_closure": "Murid menyebut gigi kacip, taring dan geraham berserta fungsi masing-masing. Guru membetulkan padanan fungsi yang tersilap.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-006",
+      "unit": "u144593f4237ade453f115b81",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "criterion": "Sekurang-kurangnya empat daripada lima label tepat.",
+      "proposed_closure": "Murid menyemak lima label pada rajah struktur gigi menggunakan rajah rujukan. Guru membimbing pembetulan label yang belum tepat.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-007",
+      "unit": "u144593f4237ade453f115b81",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "criterion": "Dua perbezaan dan satu persamaan tepat.",
+      "proposed_closure": "Murid menyatakan dua perbezaan dan satu persamaan gigi susu dengan gigi kekal. Guru menegaskan kedua-duanya perlu dijaga.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-008",
+      "unit": "u144593f4237ade453f115b81",
+      "sp_codes": [
+        "3.1.4"
+      ],
+      "criterion": "Murid melabel enamel dan gusi pada rajah serta menerangkan dua amalan penjagaan dengan alasan.",
+      "proposed_closure": "Murid mengaitkan dua amalan penjagaan gigi dengan enamel dan gusi pada rajah. Guru mengukuhkan sebab setiap amalan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-009",
+      "unit": "u144593f4237ade453f115b81",
+      "sp_codes": [
+        "3.1.5"
+      ],
+      "criterion": "Hasil kerja mengandungi tiga pemerhatian tepat dan label yang bersesuaian dengan rajah rujukan.",
+      "proposed_closure": "Murid menerangkan tiga pemerhatian melalui hasil bergambar atau lisan. Guru membetulkan istilah struktur gigi berdasarkan rajah.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-010",
+      "unit": "u4e61060c43c0c24abab59450",
+      "sp_codes": [
+        "3.2.1"
+      ],
+      "criterion": "Enam daripada tujuh contoh sesuai.",
+      "proposed_closure": "Murid berkongsi contoh bagi tujuh kelas makanan. Guru menjelaskan bahawa satu makanan boleh mengandungi beberapa kelas.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-011",
+      "unit": "u4e61060c43c0c24abab59450",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "criterion": "Lima daripada tujuh fungsi tepat.",
+      "proposed_closure": "Murid memadankan fungsi makanan dengan kelasnya melalui kad ringkas. Guru mengukuhkan fungsi yang masih dikelirukan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-012",
+      "unit": "u4e61060c43c0c24abab59450",
+      "sp_codes": [
+        "3.2.3"
+      ],
+      "criterion": "Murid memilih sekurang-kurangnya empat jenis makanan yang mewakili kumpulan sesuai dan memberikan dua alasan berpandukan piramid.",
+      "proposed_closure": "Murid menunjukkan pilihan hidangan seimbang dan dua alasan berdasarkan piramid makanan. Guru menekankan kepelbagaian makanan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-013",
+      "unit": "u4e61060c43c0c24abab59450",
+      "sp_codes": [
+        "3.2.4"
+      ],
+      "criterion": "Murid memadankan dua situasi dengan kesan munasabah dan menjelaskan satu sebab bagi setiap padanan.",
+      "proposed_closure": "Murid memilih dua situasi pemakanan tidak seimbang dan menerangkan kesan serta sebabnya. Guru membimbing pilihan pemakanan yang sesuai.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-014",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "criterion": "Murid mengenal pasti roda beralur dan tali pada model serta menyatakan dua kegunaan takal.",
+      "proposed_closure": "Murid menunjuk roda beralur dan tali pada model takal serta menyatakan dua kegunaan. Guru merumuskan fungsi takal.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-015",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "sp_codes": [
+        "10.1.2"
+      ],
+      "criterion": "Murid menunjukkan satu demonstrasi yang betul dan menerangkan hubungan arah tarikan dengan arah gerakan beban.",
+      "proposed_closure": "Murid menunjukkan arah tarikan tali dan arah pergerakan beban pada takal tetap. Guru menegaskan takal tetap mengubah arah daya.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-016",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "criterion": "Murid memadankan tiga contoh yang benar-benar menggunakan takal dengan fungsi masing-masing.",
+      "proposed_closure": "Murid menyebut tiga contoh penggunaan takal dan fungsinya. Guru membetulkan contoh yang tidak menggunakan roda beralur dan tali.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-017",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "sp_codes": [
+        "10.1.4"
+      ],
+      "criterion": "Model menaikkan beban ringan sekurang-kurangnya sekali dengan tali kekal pada alur dan murid menerangkan satu pembaikan.",
+      "proposed_closure": "Murid menerangkan hasil ujian model mengangkat beban ringan dan satu pembaikan. Guru memastikan beban diturunkan sebelum model disimpan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-018",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "sp_codes": [
+        "10.1.5"
+      ],
+      "criterion": "Murid menyampaikan tiga pemerhatian dengan rajah atau penerangan lisan yang menyatakan arah tarikan dan gerakan beban.",
+      "proposed_closure": "Murid berkongsi tiga pemerhatian takal dengan anak panah arah tarikan dan beban. Guru menyemak rajah berdasarkan demonstrasi.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-019",
+      "unit": "u51bab31e7e96fab506c21361",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "criterion": "Namakan lima kategori dan susun sekurang-kurangnya enam planet tepat.",
+      "proposed_closure": "Murid menamakan kategori ahli Sistem Suria dan menyemak urutan planet pada carta. Guru membezakan Matahari daripada planet.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-022",
+      "unit": "u51bab31e7e96fab506c21361",
+      "sp_codes": [
+        "9.1.4"
+      ],
+      "criterion": "Susun empat planet mengikut jarak, padankan tempoh edaran dan rumuskan hubungan dengan betul.",
+      "proposed_closure": "Murid merumus hubungan jarak planet dengan tempoh edaran berdasarkan empat padanan data. Guru mengukuhkan bahawa planet lebih jauh lazimnya mengambil masa lebih panjang.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-023",
+      "unit": "u51bab31e7e96fab506c21361",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "criterion": "Lapan planet disusun tepat dan satu batasan model dinyatakan.",
+      "proposed_closure": "Murid menyemak urutan lapan planet pada hasil kerja dan menyatakan satu batasan model. Guru mengingatkan model tidak semestinya mengikut skala sebenar.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-024",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "sp_codes": [
+        "4.1.5"
+      ],
+      "criterion": "Hasil murid menunjukkan tiga haiwan, jenis makanan serta kumpulan yang tepat.",
+      "proposed_closure": "Murid berkongsi tiga contoh haiwan, makanannya dan kumpulan pemakanan. Guru menyemak pengelasan berdasarkan maklumat sumber.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-032",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "sp_codes": [
+        "4.1.2"
+      ],
+      "criterion": "Murid beri tiga contoh haiwan dan huraikan jenis makanan setiap satu.",
+      "proposed_closure": "Murid memberi satu contoh herbivor, karnivor dan omnivor berserta makanannya. Guru merumuskan perbezaan tabiat pemakanan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-025",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "criterion": "Murid hasilkan dua rekod bertarikh atau berlabel sumber dan satu rumusan yang disokong bukti.",
+      "proposed_closure": "Murid menunjukkan dua catatan pembiakan tumbuhan dan rumusan berdasarkan bukti. Guru menjadualkan pemerhatian susulan jika hasil belum tersedia.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-027",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "sp_codes": [
+        "6.1.6"
+      ],
+      "criterion": "Murid catat bacaan awal dan akhir serta hitung dua isi padu dengan unit yang betul.",
+      "proposed_closure": "Murid menerangkan cara menolak bacaan awal daripada bacaan akhir bagi dua objek. Guru menyemak unit isi padu dan cara membaca alat.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-028",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "sp_codes": [
+        "6.1.7"
+      ],
+      "criterion": "Hasil murid mempunyai tiga catatan ukuran berlabel dengan unit tepat dan satu penerangan kaedah.",
+      "proposed_closure": "Murid berkongsi tiga catatan ukuran dan menerangkan satu kaedah. Guru menyemak penggunaan unit luas dan isi padu.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-038",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "criterion": "Murid pilih unit yang betul bagi sekurang-kurangnya empat daripada lima situasi ukuran.",
+      "proposed_closure": "Murid memadankan lima situasi ukuran dengan unit sesuai. Guru menegaskan beza unit luas seperti cm² dan isi padu seperti cm³.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-029",
+      "unit": "ufbda539e1af2ccc4a66947b6",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "criterion": "Murid menerangkan penambahan garam terlarut sebagai satu kaedah dan menyokongnya dengan perubahan kedudukan objek dalam ujian.",
+      "proposed_closure": "Murid menerangkan kesan garam terlarut terhadap ketumpatan air berdasarkan kedudukan objek dalam ujian. Guru membezakan bukti daripada ramalan.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-030",
+      "unit": "ufbda539e1af2ccc4a66947b6",
+      "sp_codes": [
+        "7.1.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga pemerhatian, label keadaan objek dan satu penerangan berdasarkan ketumpatan relatif.",
+      "proposed_closure": "Murid menyampaikan tiga pemerhatian terapung atau tenggelam dengan label. Guru merumuskan kaitan ketumpatan relatif objek dengan air.",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-044",
+      "unit": "u6009a8215e69d23ec75e07ca",
+      "sp_codes": [
+        "3.3.1"
+      ],
+      "criterion": "Terangkan maksud pencernaan dan dua fungsi di mulut.",
+      "proposed_closure": "Murid menerangkan maksud pencernaan serta peranan gigi dan air liur di mulut. Guru mengukuhkan bahawa pencernaan memecahkan makanan kepada bentuk lebih mudah diserap.",
+      "ready": false
+    }
+  ],
+  "release": false
+}
