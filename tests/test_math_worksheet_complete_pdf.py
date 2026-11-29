@@ -65,8 +65,8 @@ class MathWorksheetTests(unittest.TestCase):
     def test_year4_perkaitan_unit_masa_actual_catalog(self):
         source=Path(m.__file__).resolve().parents[1]/"worksheets/staging/math_t4_verified.json"
         catalog=json.loads(source.read_text())
-        self.assertEqual(catalog["unique_worksheet_count"],10)
-        self.assertEqual(catalog["mapped_pdp_count"],9)
+        self.assertEqual(catalog["unique_worksheet_count"],16)
+        self.assertEqual(catalog["mapped_pdp_count"],15)
         (self.path.parent/source.name).write_text(json.dumps(catalog))
         expected={"SK27-MATH-Y4-L066":"Mengaitkan dekad, abad dan tahun",
                   "SK27-MATH-Y4-L067":"Mengaitkan alaf dengan abad dan tahun"}
@@ -197,6 +197,42 @@ class MathWorksheetTests(unittest.TestCase):
         with patch.object(m,"_read",return_value={**row,"token":"SK27-MATH-Y4-L073",
                  "topic":"Menyelesaikan masalah tempoh perjalanan harian"}):
             self.assertIsNone(m.resolve_math(4,unit,"SK27-MATH-Y4-L073"))
+
+
+    def test_year4_wang_scoped_candidates_and_fail_closed(self):
+        source=Path(m.__file__).resolve().parents[1]/"worksheets/staging/math_t4_verified.json"
+        catalog=json.loads(source.read_text())
+        (self.path.parent/source.name).write_text(json.dumps(catalog))
+        unit="mafc0449d1aafefeb13daad57"
+        expected={
+            "041":("Penambahan hingga tiga nilai wang","3.1","3.1.1"),
+            "043":("Darab nilai wang dengan nombor hingga dua digit","3.1","3.1.3"),
+            "045":("Bahagi nilai wang dengan nombor hingga dua digit","3.1","3.1.4"),
+            "047":("Operasi bergabung tambah dan tolak wang","3.2","3.2.1"),
+            "049":("Operasi bergabung darab dan bahagi wang","3.2","3.2.2"),
+            "060":("Masalah wang hingga RM100 000","3.7","3.7.1"),
+        }
+        self.assertEqual({r["runtime_lesson"][-3:] for r in catalog["records"]
+                          if r["theme"]=="Wang"},set(expected))
+        for n,(title,sk,sp) in expected.items():
+            token="SK27-MATH-Y4-L"+n
+            record,=[r for r in catalog["records"] if r["runtime_lesson"]==token]
+            row={"available":True,"year":4,"subject":"MATH","unit":"u"+unit[1:],
+                 "token":token,"topic":title,"standards":[{"sk":sk,"sp":sp}]}
+            with patch.object(m,"_read",return_value=row):
+                self.assertEqual(m.resolve_math(4,unit,token),record)
+                with patch.object(m,"_pdf",return_value=b"%PDF-1.7") as pdf:
+                    for kind,key in (("murid","student"),("skema","teacher_key")):
+                        self.assertIsNotNone(m.complete_math_pdf(4,unit,token,kind))
+                        asset=record[key]
+                        pdf.assert_called_with(asset["drive_file_id"],asset["sha256"],asset["size_bytes"])
+            for bad in ({"topic":"Wrong title"},{"unit":"u"+"0"*24},
+                        {"standards":[{"sk":sk,"sp":"0.0.0"}]},
+                        {"token":"SK27-MATH-Y4-L999"}):
+                with patch.object(m,"_read",return_value={**row,**bad}):
+                    self.assertIsNone(m.resolve_math(4,unit,token))
+        for n in ("042","044","046","048","050","051","052","053","054","055","056","057","058","059","061"):
+            self.assertNotIn("SK27-MATH-Y4-L"+n,{r["runtime_lesson"] for r in catalog["records"]})
 
     def test_exact_mapping_only(self):
         rec=self.catalog["records"][0]
