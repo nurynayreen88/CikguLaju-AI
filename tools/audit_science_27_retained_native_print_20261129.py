@@ -75,7 +75,10 @@ def main():
                 expected["AKTIVITI UTAMA"]=before["AKTIVITI UTAMA"]
             else:
                 for i,v in enumerate(proposal["aktiviti_utama"]):expected["Aktiviti "+str(i+1)]=v["text"]
-            for label in preserved:expected[label]=before[label]
+            for label in preserved:
+                # Native renderer intentionally strips fixed minutes from activity headings.
+                # Preserve every other character and all activity body sentences.
+                expected[label]=re.sub(r"(?m)^(Aktiviti\s+\d+[^\n]*?)\s*\(\d+\s+minit\)\s*$",r"\1",before[label]) if label=="AKTIVITI UTAMA" else before[label]
             calls=[0]
             def qa_rows(state,text,*args,**kwargs):
                 assert state.get("pdp_sequence_code")==cid and text==source
