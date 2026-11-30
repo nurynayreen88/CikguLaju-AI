@@ -55,7 +55,8 @@ def main():
         require("SK" in fields and "SP" in fields,"Missing original standards: "+n)
         codes=re.findall(r"\b\d+\.\d+\.\d+(?=\s+—)",fields["SP"])
         require(codes==item["sp_codes"],"Standard code mismatch: "+n)
-        phases=item["phases"]
+        require(sum(item["phase_minutes"])+item["closure_minutes"]==item["duration_minutes"],"Duration mismatch: "+n)
+        phases={k:f"({m} minit) "+item["phases"][k] for k,m in zip(PHASE_KEYS,item["phase_minutes"],strict=True)}
         require(set(phases)==set(PHASE_KEYS),"Phase keys mismatch")
         # These are specifically authored candidate additions, not asserted source fields.
         pak,remedial,enrichment=SUPPORT[n]
@@ -64,8 +65,8 @@ def main():
             "topic":"Wang / "+row[3] if row[1].startswith("3.") else "Masa dan waktu / "+row[3],
             "sk":fields["SK"],"sp":fields["SP"],
             "objective":"Murid dapat "+row[3]+" berdasarkan tugasan PBD.",
-            "criteria":row[8],
-            "closure":"Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+            "criteria":item["success_criteria"],
+            "closure":f"({item['closure_minutes']} minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
             "aids_pak21_emk":row[4]+" / "+pak,
             "remedial_enrichment":"Pemulihan: "+remedial+" Pengayaan: "+enrichment,
             "reflection":"",
