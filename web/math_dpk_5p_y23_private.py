@@ -79,6 +79,21 @@ def measurable_objectives():
             result[lesson]=row["revised"]
     require(set(result)==set(inventory()),"Objective identity")
     return result
+@lru_cache(maxsize=1)
+def pedagogy_overlay():
+    raw=(ROOT/"audits/math_dpk_y2_y3_5p_pedagogy_followup_20261130.json").read_bytes()
+    require(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="d2e48f7a618946db956c98e4447ca8132864289a","Pedagogy overlay lock mismatch")
+    data=json.loads(raw)
+    rows=data["records"]
+    expected={f"SK27-DPK3-MATH-Y2-L{n:03d}":"evaluation" for n in (92,96,97,102,103,105)}
+    expected.update({"SK27-DPK3-MATH-Y2-L108":"engagement","SK27-DPK3-MATH-Y3-L108":"exploration"})
+    require(data["status"]=="QA_HOLD" and data["ready"] is False and len(rows)==8 and {r["lesson_id"]:r["phase"] for r in rows}==expected,"Wrong pedagogy inventory")
+    for row in rows:
+        draft,_=inventory()[row["lesson_id"]]
+        require(row["ready"] is False and draft["phases"][row["phase"]]==row["original"] and row["revised"].strip() and row["revised"]!=row["original"],"Pedagogy baseline mismatch")
+        require(row["phase"]!="evaluation" or row["lesson_id"] not in pbd_overlay(),"Overlapping PBD amendment")
+    return {r["lesson_id"]:r for r in rows}
+
 def candidate(lesson):
     require(isinstance(lesson,str) and lesson in inventory(),"Unknown DPK lesson")
     r,s=inventory()[lesson]
@@ -100,6 +115,12 @@ def candidate(lesson):
     overlay=pbd_overlay().get(lesson)
     if overlay:
         c["phases"]["evaluation"]=f"({r['phase_minutes'][4]} minit) "+overlay["revised_task"]
+    edit=pedagogy_overlay().get(lesson)
+    if edit:
+        phase=edit["phase"]
+        prefix=f"({r['phase_minutes'][PHASE_KEYS.index(phase)]} minit) "
+        require(c["phases"][phase]==prefix+edit["original"],"Pedagogy phase baseline mismatch")
+        c["phases"][phase]=prefix+edit["revised"]
     item={"lesson_id":lesson,"year":y,"unit_title":s["unit_title"],"title":r["title"],"sp_codes":[x["code"] for x in r["sp"]],"sk_sp_pairs":[(x["code"].rsplit(".",1)[0],x["code"]) for x in r["sp"]],"duration_minutes":r["duration_minutes"],"teacher_evidence":overlay["revised_evidence"] if overlay else r["teacher_evidence"],"ready":False}
     return source,c,item
 def render_private(lesson,fmt,teacher):
