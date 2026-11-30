@@ -1,0 +1,47 @@
+{
+  "status": "QA_HOLD",
+  "qa_run": 46365214860,
+  "qa_commit": "c47e84cce917872701df7926e14c3164eab59811",
+  "records": {
+    "044": [
+      "3.1 Operasi asas wang  ",
+      "3.1.3 — Menyelesaikan ayat matematik darab melibatkan nilai wang dengan nombor hingga dua digit, hasil darabnya hingga RM100 000",
+      "bd0b308935447a74f13d67932a771f9883fbaf3697641afc80aad95dac2d97c8"
+    ],
+    "046": [
+      "3.1 Operasi asas wang  ",
+      "3.1.4 — Menyelesaikan ayat matematik bahagi melibatkan nilai wang dalam lingkungan RM100 000 dengan nombor hingga dua digit",
+      "670c6f9ae15018954f24b50e122b751179ad997d2b87b96f296d4fd12cd3039b"
+    ],
+    "048": [
+      "3.2 Operasi bergabung wang  ",
+      "3.2.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan RM100 000",
+      "7c8f244a533f4f79858dfd20451930633a3c06acdc6a291d5ae94dd411cc97f1"
+    ],
+    "050": [
+      "3.2 Operasi bergabung wang  ",
+      "3.2.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan RM100 000",
+      "cae27670ac6e72cf41d37f49e952f879d96ff0d0252e8979483e13e1b11b3979"
+    ],
+    "055": [
+      "3.5 Mata wang asing  ",
+      "3.5.1 — Mengenal mata wang negara utama dunia",
+      "7f1cd7ac80f1008cadf98a73e46267502a909373722ec491fada029801aafb2f"
+    ],
+    "063": [
+      "4.2 Tempoh masa  ",
+      "4.2.1 — Menentukan tempoh masa melibatkan unit jam dan minit dalam tempoh 24 jam",
+      "2d3171a3b534c0d368081d27ea3ce4d996fdb6b523d1aa767cc7cba407bb6470"
+    ],
+    "071": [
+      "4.5 Operasi asas masa  ",
+      "4.5.2 — Menyelesaikan ayat darab dan bahagi melibatkan jam dan hari, hari dan minggu, bulan dan tahun, tahun dan dekad, serta tahun dan abad dengan nombor hingga dua digit.",
+      "92f3bcec893fbe558cc4918ed5d43cf4e1b9adc33e23c5135be19da0ccd17d40"
+    ],
+    "073": [
+      "4.6 Penyelesaian masalah  ",
+      "4.6.1 — Menyelesaikan masalah berkaitan masa dan waktu dalam situasi harian",
+      "156f3135e3a424480758424bff313e8b6efad896e7d559dd0998c17dc1a30bff"
+    ]
+  }
+}
