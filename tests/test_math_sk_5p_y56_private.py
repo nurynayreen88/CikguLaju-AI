@@ -1,0 +1,55 @@
+"""Regression for isolated Y5/Y6 adapter; no real account or debit."""
+import json
+from io import BytesIO
+from pathlib import Path
+import unittest
+from unittest.mock import patch
+import fitz
+from docx import Document
+from web import math_sk_5p_y56_private as bank
+from web.math_sk_5p_release import is_released
+from web.math_sk_5p_candidate_selection import select_candidate
+from web.kp2027_pilot_teacher_fields import TeacherFieldError
+
+class PrivateBankTest(unittest.TestCase):
+    def test_all_candidate_identities_and_print_hashes(self):
+        report=json.loads(Path("qa_print_artifact/report.json").read_text(encoding="utf-8"))
+        expected={r["lesson_id"]:r for r in report}
+        self.assertEqual(set(expected),bank.IDS)
+        counts={}
+        for lesson in sorted(bank.IDS):
+            source,companion,item=bank.candidate(lesson)
+            self.assertEqual(companion["source_sha256"],expected[lesson]["source_sha256"],lesson)
+            self.assertEqual(item["sp_codes"],expected[lesson]["sp_codes"],lesson)
+            self.assertFalse(item["ready"])
+            self.assertFalse(is_released(item["year"],lesson))
+            counts[item["year"],item["duration_minutes"]]=counts.get((item["year"],item["duration_minutes"]),0)+1
+        self.assertEqual(counts,{(5,30):42,(5,60):75,(6,30):42,(6,60):75})
+
+    def test_private_personalization(self):
+        for year in (5,6):
+            for minutes in (30,60):
+                lesson=next(x for x in sorted(bank.IDS) if x.startswith(f"SK27-MATH-Y{year}") and bank.candidate(x)[2]["duration_minutes"]==minutes)
+                teacher={"teacher_class":f"{year} Amanah","teacher_date":"2027-02-01","teacher_start":"08:00","teacher_end":"08:30" if minutes==30 else "09:00","teacher_students":"30","reflection_mode":"manual","reflection":"Semak hasil individu."}
+                word=Document(BytesIO(bank.render_private(lesson,"word",teacher)))
+                self.assertEqual(len(word.tables),1)
+                self.assertIn(f"{year} Amanah",word.tables[0].cell(1,0).text)
+                self.assertEqual(word.tables[0].cell(20,1).text,"Semak hasil individu.")
+                with fitz.open(stream=bank.render_private(lesson,"pdf",teacher),filetype="pdf") as doc:
+                    self.assertEqual(len(doc),1)
+                    text=doc[0].get_text()
+                    for label in (f"{year} Amanah","Semak hasil individu.","DRAF QA DALAMAN","Penilaian"):
+                        self.assertIn(label,text)
+
+    def test_reject_invalid_and_no_public_selection(self):
+        with self.assertRaises(ValueError): bank.candidate("SK27-MATH-Y4-L001")
+        with self.assertRaises(ValueError): bank.candidate("SK27-MATH-Y5-L118")
+        for year in (5,6):
+            lesson=f"SK27-MATH-Y{year}-L001"
+            with self.assertRaises(TeacherFieldError): bank.render_private(lesson,"word",{"teacher_students":"999"})
+            with self.assertRaises(ValueError): select_candidate(year,"MATH","m"+"a"*24,lesson)
+        with patch.object(bank,"ROOT",Path("/nonexistent")):
+            with self.assertRaises(OSError): bank.checked("missing","0"*40)
+
+if __name__=="__main__":
+    unittest.main()
