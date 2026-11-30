@@ -1,0 +1,61 @@
+name: Math SK Y5 Y6 private print QA
+on:
+  pull_request:
+    paths:
+      - 'audits/math_sk_y5_y6_5p_*_20261130.json'
+      - 'tools/build_math_sk_y5_y6_5p_qa.py'
+      - '.github/workflows/math-sk-y5-y6-5p-qa.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55
+          path: qa_source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation fonts-dejavu-core
+          pip install python-docx pymupdf flask requests reportlab
+      - run: PYTHONPATH=. python tools/build_math_sk_y5_y6_5p_qa.py --source qa_source --output qa_math_y56
+      - run: |
+          libreoffice -env:UserInstallation=file:///tmp/lo-math-y56 --headless --convert-to pdf --outdir qa_math_y56 qa_math_y56/*.docx
+          python - <<'PY'
+          import fitz, json, unicodedata
+          from pathlib import Path
+          root=Path("qa_math_y56")
+          report=json.loads((root/"report.json").read_text())
+          issues=[]
+          for row in report:
+              for suffix in ("","_native"):
+                  path=root/(row["lesson_id"]+suffix+".pdf")
+                  try:
+                      with fitz.open(path) as pdf:
+                          assert len(pdf)==1, f"{len(pdf)} pages"
+                          page=pdf[0]
+                          assert abs(page.rect.width-595.28)<2 and abs(page.rect.height-841.89)<2, "Not A4"
+                          text=unicodedata.normalize("NFKC",page.get_text())
+                          for label in ("Penglibatan","Penerokaan","Penerangan","Pengembangan","Penilaian","Refleksi","DRAF QA DALAMAN"):
+                              assert label in text, "Missing "+label
+                  except Exception as exc:
+                      issues.append({"file":path.name,"issue":str(exc)})
+          assert len(report)==234
+          (root/"print_report.json").write_text(json.dumps({"expected_pdfs":468,"issues":issues,"ready":False},indent=2))
+          print("Print issues:",len(issues))
+          for item in issues: print(item)
+          assert not issues
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: math-y56-5p-private-qa
+          path: qa_math_y56/
+          if-no-files-found: warn
+          retention-days: 7
