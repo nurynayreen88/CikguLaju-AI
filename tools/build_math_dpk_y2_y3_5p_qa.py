@@ -57,9 +57,13 @@ def main():
             c={k:source[k] for k in ("subject","year","lesson_id","curriculum")}
             phases={k:f"({t} minit) "+r["phases"][k] for k,t in zip(PHASE_KEYS,r["phase_minutes"],strict=True)}
             c.update(source_sha256=hashlib.sha256(raw).hexdigest(),phases=phases)
-            from web.math_dpk_5p_y23_private import candidate, pbd_overlay
+            from web.math_dpk_5p_y23_private import candidate, pbd_overlay, measurable_objectives
             revised_source,revised_companion,item=candidate(lesson)
-            require(revised_source==source and revised_companion["source_sha256"]==c["source_sha256"],"PBD overlay changed source")
+            require({k:v for k,v in revised_source.items() if k!="objective"}=={k:v for k,v in source.items() if k!="objective"},"Revision changed non-objective source")
+            require(revised_source["objective"]==measurable_objectives()[lesson],"Objective revision mismatch")
+            source=revised_source
+            raw=json.dumps(source,ensure_ascii=False,sort_keys=True).encode()
+            require(revised_companion["source_sha256"]==hashlib.sha256(raw).hexdigest(),"Revised source hash mismatch")
             require(all(revised_companion["phases"][k]==phases[k] for k in PHASE_KEYS if k!="evaluation"),"PBD overlay changed other phases")
             overlay=pbd_overlay().get(lesson)
             require(item["teacher_evidence"]==(overlay["revised_evidence"] if overlay else r["teacher_evidence"]),"Teacher evidence mismatch")
