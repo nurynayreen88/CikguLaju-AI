@@ -6,10 +6,13 @@ PYTHONPATH=. python tools/audit_math_sk_y5_y6_5p_native_identity.py --print-repo
 No release is inferred from a successful response. No production writes.
 """
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
 from web import native_telegram_sequence_rph_client as native
+from web.math_sk_5p_y56_private import revised_candidate
+from web.math_sk_5p_y56_release import fingerprint
 
 ROOT=Path(__file__).resolve().parents[1]
 UNITS={
@@ -63,11 +66,20 @@ def main():
     p.add_argument("--output",type=Path,required=True)
     a=p.parse_args()
     if a.output.exists(): raise FileExistsError("Refusing to overwrite audit output")
+    # Fail before making network requests if the existing authorized environment is absent.
+    native._backend()
     cand=candidates()
     pr=json.loads(a.print_report.read_text(encoding="utf-8"))
     print_rows={r["lesson_id"]:r for r in pr}
     if len(pr)!=234 or set(print_rows)!=set(cand):
         raise ValueError("Print report inventory mismatch")
+    locks={}
+    for lesson,row in print_rows.items():
+        source,companion,item=revised_candidate(lesson)
+        phase_hash=hashlib.sha256(json.dumps(companion["phases"],ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+        if row["render"]!="PASS" or row["source_sha256"]!=companion["source_sha256"] or row.get("phase_sha256")!=phase_hash:
+            raise ValueError("Print revision mismatch: "+lesson)
+        locks[lesson]=fingerprint(source,companion,item)
     output=[]
     for y in (5,6):
         expected_ids={k for k,r in cand.items() if r["year"]==y}
@@ -81,7 +93,7 @@ def main():
                     found[key]=token
             if set(found)!=expected_ids: raise ValueError("Native catalogue inventory mismatch")
         except Exception as exc:
-            output.extend({"lesson_id":k,"status":"FAIL","reason":str(exc),"ready":False} for k in sorted(expected_ids))
+            output.extend({"lesson_id":k,"status":"FAIL","reason":type(exc).__name__,"ready":False} for k in sorted(expected_ids))
             continue
         for lesson in sorted(expected_ids):
             try:
@@ -92,10 +104,10 @@ def main():
                 verify(cand[lesson],print_rows[lesson],identity,unit)
                 if native.verified_native_sequence_available(y,"MATH",unit,lesson) is not True:
                     raise ValueError("Ordinary RPH unavailable")
-                output.append({"lesson_id":lesson,"status":"PASS","ready":False})
+                output.append({"lesson_id":lesson,"status":"PASS","fingerprint":locks[lesson],"ready":False})
             except Exception as exc:
                 output.append({"lesson_id":lesson,"status":"FAIL","reason":str(exc),"ready":False})
-    report={"status":"QA_HOLD","records":output,"pass":sum(r["status"]=="PASS" for r in output),"ready":False}
+    report={"status":"QA_HOLD","print_report_sha256":hashlib.sha256(a.print_report.read_bytes()).hexdigest(),"records":output,"pass":sum(r["status"]=="PASS" for r in output),"ready":False}
     a.output.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     print(f"Native identity checks: {report['pass']}/234; no release")
     if report["pass"]!=234: raise SystemExit(1)
