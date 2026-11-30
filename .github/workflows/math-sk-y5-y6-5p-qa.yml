@@ -4,6 +4,8 @@ on:
     paths:
       - 'audits/math_sk_y5_y6_5p_*_20261130.json'
       - 'tools/build_math_sk_y5_y6_5p_qa.py'
+      - 'web/math_sk_5p_y56_private.py'
+      - 'tests/test_math_sk_5p_y56_private.py'
       - '.github/workflows/math-sk-y5-y6-5p-qa.yml'
 permissions:
   contents: read
