@@ -4,52 +4,30 @@ on:
     branches: [staging/kp2027-rpt-empat-subjek-20261130]
     paths:
       - '.github/workflows/kp2027-four-subject-rpt-review.yml'
-      - 'tools/kp2027_four_subject_rpt_review.py'
-      - 'audits/kp2027_rpt_t1_*.json'
+      - 'tools/check_kp2027_four_subject_qa.py'
+      - 'web/kp2027_four_cover.py'
+      - 'web/kp2027_year1_rpt_four_subject_*.py'
+      - 'web/kp2027_year1_rpt_personalize.py'
+      - 'rpt_2027/kp2027/year1_four_subject_combined_ab_QA_HOLD.zip'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   review:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install review dependencies
-        run: |
-          python -m pip install python-docx pymupdf
-          sudo apt-get update
-          sudo apt-get install -y libreoffice-writer fonts-hosny-amiri fonts-liberation
-      - name: Generate Word review files
-        run: python tools/kp2027_four_subject_rpt_review.py --output review
-      - name: Convert to PDF
-        run: libreoffice -env:UserInstallation=file:///tmp/kp2027-review-lo --headless --convert-to pdf --outdir review review/*.docx
-      - name: Check files and record hashes
-        run: |
-          python - <<'PY'
-          import json, hashlib, pathlib, fitz
-          root = pathlib.Path('review')
-          manifest = json.loads((root/'MANIFEST_SEMAKAN.json').read_text())
-          assert len(list(root.glob('*.docx'))) == 8
-          assert len(list(root.glob('*.pdf'))) == 8
-          for entry in manifest['files']:
-              word = root / entry['name']
-              assert hashlib.sha256(word.read_bytes()).hexdigest() == entry['sha256']
-              pdf = word.with_suffix('.pdf')
-              with fitz.open(pdf) as doc:
-                  assert len(doc) >= 3
-                  assert 'HOLD' in doc[-1].get_text()
-                  entry['pdf_pages'] = len(doc)
-              entry['pdf_name'] = pdf.name
-              entry['pdf_sha256'] = hashlib.sha256(pdf.read_bytes()).hexdigest()
-          (root/'MANIFEST_SEMAKAN.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2))
-          PY
+      - name: Install QA dependencies
+        run: python -m pip install python-docx pymupdf pillow
+      - name: Check actual combined archive and both personalization formats
+        run: python -m tools.check_kp2027_four_subject_qa rpt_2027/kp2027/year1_four_subject_combined_ab_QA_HOLD.zip
       - uses: actions/upload-artifact@v4
         with:
-          name: kp2027-four-subject-HOLD
-          path: review/
+          name: kp2027-four-subject-combined-AB-HOLD
+          path: rpt_2027/kp2027/year1_four_subject_combined_ab_QA_HOLD.zip
           if-no-files-found: error
           retention-days: 14
