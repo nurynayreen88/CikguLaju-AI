@@ -46,6 +46,13 @@ def main():
             require(minutes==s["minutes"]==sum(r["phase_minutes"])+r["closure_minutes"],"Timing drift")
             require(all(r[k].strip() for k in ("materials","pak21","emk","objective","criteria","remedial","enrichment","closure")),"Missing field")
             source={"subject":"Matematik","year":y,"lesson_id":lesson,"curriculum":"KSSR SK (DPK Edisi 3)","topic":r["title"],"sk":"\n".join(x["code"]+" "+x["text"] for x in r["sk"]),"sp":"\n".join(x["code"]+" — "+x["text"] for x in r["sp"]),"objective":r["objective"],"criteria":r["criteria"],"closure":f"({r['closure_minutes']} minit) "+r["closure"],"aids_pak21_emk":r["materials"]+" / "+r["pak21"]+" / "+r["emk"],"remedial_enrichment":"Pemulihan: "+r["remedial"]+" Pengayaan: "+r["enrichment"],"reflection":"","reference":"Rujukan: "+r["reference"]+". DRAF QA DALAMAN — BELUM TERBIT."}
+            if lesson=="SK27-DPK3-MATH-Y2-L017":
+                special,_=read(2,"special_review")
+                require(special["lesson_id"]==lesson and special["ready"] is False,"Special lesson identity")
+                require(special["source_catalogue_pages"]==f"Jilid {s['volume']}, hlm. {s['pages']}","Special catalogue drift")
+                source["reference"]="Rujukan: "+special["reviewed_session_reference"]+". DRAF QA DALAMAN — BELUM TERBIT."
+                source["criteria"]=special["criteria"]
+                source["objective"]="Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 1000 dengan mengumpul semula serta menyemak satu hasil melalui operasi tambah."
             raw=json.dumps(source,ensure_ascii=False,sort_keys=True).encode()
             c={k:source[k] for k in ("subject","year","lesson_id","curriculum")}
             phases={k:f"({t} minit) "+r["phases"][k] for k,t in zip(PHASE_KEYS,r["phase_minutes"],strict=True)}
