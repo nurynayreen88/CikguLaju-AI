@@ -102,8 +102,20 @@ def pedagogy_overlay():
     require(len({k[0] for k in result})==21,"Wrong revised inventory")
     return result
 
+@lru_cache(maxsize=1)
+def measurable_objectives():
+    data=json.loads(checked(AUDIT+"measurable_objectives"+END,"d926509c4efb45c12a20e779c27d1963e5f9c40f"))
+    rows=data["records"]
+    require(data["status"]=="QA_HOLD" and len(rows)==234 and {r["lesson_id"] for r in rows}==IDS,"Wrong objectives inventory")
+    require(all(r["ready"] is False and r["revised"].startswith("Pada akhir PdP, murid dapat ") and r["revised"]!=r["original"] for r in rows),"Invalid revised objective")
+    return {r["lesson_id"]:r for r in rows}
+
 def revised_candidate(lesson):
     source,c,item=candidate(lesson)
+    objective=measurable_objectives()[lesson]
+    require(source["objective"]==objective["original"],"Objective baseline mismatch")
+    source["objective"]=objective["revised"]
+    c["source_sha256"]=sha(json.dumps(source,ensure_ascii=False,sort_keys=True).encode())
     for (key,phase),r in pedagogy_overlay().items():
         if key==lesson:
             old=c["phases"][phase]
