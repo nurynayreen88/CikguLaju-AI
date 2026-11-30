@@ -4,6 +4,7 @@ on:
     paths:
       - 'audits/rph_5p_math_sk_t4_batch01_20261130.json'
       - 'tools/build_math_sk_t4_5p_batch01_qa.py'
+      - 'web/math_sk_5p_candidate_selection.py'
       - '.github/workflows/math-sk-t4-5p-batch01-qa.yml'
   workflow_dispatch:
 permissions:
@@ -24,7 +25,7 @@ jobs:
       - run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation fonts-dejavu-core
-          pip install python-docx pymupdf
+          pip install python-docx pymupdf flask requests reportlab
       - run: PYTHONPATH=. python tools/build_math_sk_t4_5p_batch01_qa.py --source qa_source --output qa_math5p
       - run: |
           libreoffice -env:UserInstallation=file:///tmp/lo-math5p --headless --convert-to pdf --outdir qa_math5p qa_math5p/*.docx
@@ -33,7 +34,8 @@ jobs:
           from pathlib import Path
           root=Path('qa_math5p')
           files=list(root.glob('*.pdf'))
-          assert len(files)==16, len(files)
+          assert len(files)==32, len(files)
+          assert sum(p.stem.endswith('_native') for p in files)==16
           for path in files:
               with fitz.open(path) as doc:
                   assert len(doc)==1, path
@@ -43,7 +45,7 @@ jobs:
                   for label in ('Penglibatan','Penerokaan','Penerangan','Pengembangan','Penilaian','Refleksi','DRAF QA DALAMAN'):
                       assert label in text, (path,label)
                   page.get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(str(path.with_suffix('.png')))
-          print('16/16 one-page Word-converted PDFs verified; visual and native delivery review pending')
+          print('16 Word-converted and 16 native one-page PDFs verified; live delivery review pending')
           PY
       - uses: actions/upload-artifact@v4
         if: always()
