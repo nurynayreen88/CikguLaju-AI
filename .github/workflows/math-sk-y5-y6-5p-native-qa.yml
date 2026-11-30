@@ -1,0 +1,38 @@
+name: Math SK Y5 Y6 pinned native catalogue QA
+on:
+  pull_request:
+    paths:
+      - 'audits/math_sk_y5_y6_5p_*_20261130.json'
+      - 'tools/audit_math_sk_y5_y6_5p_pinned_native.py'
+      - '.github/workflows/math-sk-y5-y6-5p-native-qa.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native-catalogue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ca403698362ceddc850b0ac8f0aab758920bd48
+          path: qa_native
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-docx pymupdf flask requests reportlab
+      - uses: actions/download-artifact@v4
+        with:
+          name: math-y56-5p-private-qa
+          path: qa_print_artifact
+          run-id: 46390286978
+          github-token: ${{ github.token }}
+      - run: python tools/audit_math_sk_y5_y6_5p_pinned_native.py --native qa_native --print-report qa_print_artifact/report.json --output native_catalogue_report.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: math-y56-native-catalogue-audit
+          path: native_catalogue_report.json
+          if-no-files-found: warn
+          retention-days: 7
