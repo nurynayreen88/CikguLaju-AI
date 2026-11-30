@@ -52,6 +52,10 @@ app.register_blueprint(create_kp2027_math_pilot())
 from web.science_5p_candidate_web import create_blueprint as create_science_5p
 app.register_blueprint(create_science_5p(published=True))
 
+# Exact, source-locked Mathematics SK Year 4 5P batch only.
+from web.math_sk_5p_candidate_web import create_blueprint as create_math_sk_5p
+app.register_blueprint(create_math_sk_5p(published=True))
+
 # KP2027 Alam dan Manusia, verified source, private login/quota route; OFF by default.
 from web.kp2027_alam_private_web import create_blueprint as create_kp2027_alam_private
 app.register_blueprint(create_kp2027_alam_private())
