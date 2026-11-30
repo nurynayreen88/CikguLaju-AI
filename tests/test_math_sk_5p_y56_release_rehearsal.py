@@ -11,7 +11,7 @@ from io import BytesIO
 from docx import Document
 import fitz
 
-SECRET="test-only-y56-release-rehearsal"
+SECRET="test-only-y56-release-rehearsal-fixture-not-production"
 UNIT="m"+"a"*24
 LESSON="SK27-MATH-Y5-L001"
 
