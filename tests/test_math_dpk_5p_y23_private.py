@@ -20,6 +20,19 @@ class TestDPK(unittest.TestCase):
             self.assertEqual(hashlib.sha256(json.dumps(c["phases"],ensure_ascii=False,sort_keys=True).encode()).hexdigest(),report[lesson]["phase_sha256"])
             self.assertFalse(item["ready"])
             self.assertFalse(old.is_released(item["year"],lesson))
+    def test_clarified_pbd(self):
+        overlay=bank.pbd_overlay()
+        self.assertEqual(len(overlay),15)
+        for lesson,(draft,source) in bank.inventory().items():
+            _,c,item=bank.candidate(lesson)
+            revision=overlay.get(lesson)
+            expected_task=revision["revised_task"] if revision else draft["phases"]["evaluation"]
+            expected_evidence=revision["revised_evidence"] if revision else draft["teacher_evidence"]
+            self.assertEqual(c["phases"]["evaluation"],f"({draft['phase_minutes'][4]} minit) "+expected_task)
+            self.assertEqual(item["teacher_evidence"],expected_evidence)
+            for i,k in enumerate(bank.PHASE_KEYS[:-1]):
+                self.assertEqual(c["phases"][k],f"({draft['phase_minutes'][i]} minit) "+draft["phases"][k])
+            self.assertFalse(item["ready"])
     def test_native_gate(self):
         unit="d"+"a"*24
         for lesson in bank.inventory():
