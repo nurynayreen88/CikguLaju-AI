@@ -4,6 +4,7 @@ on:
     paths:
       - 'audits/math_dpk_y[23]*_5p_*_20261130.json'
       - 'tools/build_math_dpk_y2_y3_5p_qa.py'
+      - 'tools/audit_math_dpk_y2_y3_5p_pinned_native.py'
       - '.github/workflows/math-dpk-y2-y3-5p-qa.yml'
 permissions:
   contents: read
@@ -25,6 +26,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation fonts-dejavu-core
           pip install python-docx pymupdf flask requests reportlab
       - run: PYTHONPATH=. python tools/build_math_dpk_y2_y3_5p_qa.py --source qa_source --output qa_math_y23
+      - run: PYTHONPATH=. python tools/audit_math_dpk_y2_y3_5p_pinned_native.py --native qa_source --output qa_math_y23/native_catalogue_report.json
       - run: |
           libreoffice -env:UserInstallation=file:///tmp/lo-math-y23 --headless --convert-to pdf --outdir qa_math_y23 qa_math_y23/*.docx
           python - <<'PY'
