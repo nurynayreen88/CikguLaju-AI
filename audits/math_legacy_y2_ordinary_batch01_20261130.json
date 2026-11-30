@@ -1,0 +1,211 @@
+{
+  "status": "QA_HOLD",
+  "scope": "12 Year 2 legacy SK lessons rejected by actual native local quality gate. Proposed teaching activities based on confirmed titles and codes, textbook page-by-page academic verification still pending. Do not publish.",
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-006",
+      "title": "Nilai Tempat dan Nilai Digit",
+      "sk": "1.4",
+      "sp": "1.4.1",
+      "objective": "Pada akhir PdP, murid dapat kenal pasti nilai tempat dan nilai digit bagi nombor tiga digit.",
+      "criteria": "Nyatakan nilai tempat dan nilai digit bagi sekurang-kurangnya 3 daripada 4 digit yang ditanda.",
+      "induction": "Guru papar 463 dengan blok asas sepuluh; murid padankan ratus, puluh dan sa.",
+      "activities": [
+        "Guru modelkan digit 6 dalam 463 sebagai puluh bernilai 60. Murid bina 725 dan label setiap lajur.",
+        "Pasangan banding digit 5 dalam 352 dan 527; murid jelaskan perbezaan nilai digit.",
+        "Murid nyatakan tempat dan nilai digit ditanda: 7 dalam 374, 2 dalam 208, 9 dalam 691, 4 dalam 845. Kunci: puluh/70, ratus/200, puluh/90, puluh/40."
+      ],
+      "closure": "Murid jelaskan perbezaan antara nilai tempat dan nilai digit.",
+      "materials": "Blok asas 10, carta nilai tempat, kad angka",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-007",
+      "title": "Nilai Tempat dan Nilai Digit",
+      "sk": "1.4",
+      "sp": "1.4.1",
+      "objective": "Pada akhir PdP, murid dapat kenal pasti nilai digit apabila kedudukan digit berubah.",
+      "criteria": "Nyatakan nilai tempat dan nilai digit dengan tepat bagi 3 daripada 4 contoh termasuk digit sifar.",
+      "induction": "Guru susun kad 4, 0, 8 menjadi 408 dan 840; murid bincang perubahan.",
+      "activities": [
+        "Murid bina 306 dan 630 dengan blok; guru tunjuk sifar sebagai pemegang tempat.",
+        "Pasangan tukar kedudukan digit 2 dalam 205, 520 dan 502 lalu rekod nilai digit.",
+        "Murid nyatakan tempat/nilai digit: 5 dalam 503, 0 dalam 503, 3 dalam 731, 6 dalam 176. Kunci: ratus/500, puluh/0, puluh/30, sa/6."
+      ],
+      "closure": "Murid sebut satu contoh nilai digit sifar.",
+      "materials": "Kad digit, blok asas 10, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-022",
+      "title": "Tolak",
+      "sk": "2.2",
+      "sp": "2.2.1",
+      "objective": "Pada akhir PdP, murid dapat tolak dua nombor tanpa mengumpul semula.",
+      "criteria": "Selesaikan sekurang-kurangnya 3 daripada 4 operasi tolak tanpa pengumpulan semula dengan betul.",
+      "induction": "Guru tunjuk 68 penanda, keluarkan 25; murid ramal baki.",
+      "activities": [
+        "Guru modelkan 675 − 243 pada carta nilai tempat; murid rekod 432.",
+        "Pasangan selesaikan 586 − 254 dan 798 − 365 sambil semak susunan lajur.",
+        "Murid jawab 468−125, 759−236, 987−654, 647−313. Kunci: 343, 523, 333, 334."
+      ],
+      "closure": "Murid semak satu jawapan dengan tambah.",
+      "materials": "Blok asas 10, carta nilai tempat, kad soalan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-023",
+      "title": "Tolak",
+      "sk": "2.2",
+      "sp": "2.2.1",
+      "objective": "Pada akhir PdP, murid dapat tolak dua nombor melibatkan pengumpulan semula sa.",
+      "criteria": "Selesaikan sekurang-kurangnya 3 daripada 4 operasi tolak dengan pengumpulan semula sa tepat.",
+      "induction": "Guru tunjuk 42 blok dan cabaran keluarkan 17; murid cadang pertukaran.",
+      "activities": [
+        "Guru modelkan 352−126 dengan menukar 1 puluh kepada 10 sa; murid rekod 226.",
+        "Pasangan selesaikan 463−217 dan 574−238 serta terangkan pertukaran.",
+        "Murid jawab 241−116, 563−247, 785−369, 692−418. Kunci: 125, 316, 416, 274."
+      ],
+      "closure": "Murid jelaskan sebab satu puluh ditukar kepada sepuluh sa.",
+      "materials": "Blok asas 10, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-024",
+      "title": "Tolak Lagi",
+      "sk": "2.2",
+      "sp": "2.2.1",
+      "objective": "Pada akhir PdP, murid dapat tolak dua nombor melibatkan pengumpulan semula puluh.",
+      "criteria": "Selesaikan sekurang-kurangnya 3 daripada 4 operasi tolak dengan pengumpulan semula puluh tepat.",
+      "induction": "Guru tunjuk 312 dan minta keluarkan 80; murid cadang pertukaran ratus.",
+      "activities": [
+        "Guru modelkan 524−182 dengan menukar 1 ratus kepada 10 puluh; murid rekod 342.",
+        "Pasangan selesaikan 713−251 dan 836−472 dengan carta nilai tempat.",
+        "Murid jawab 415−163, 624−281, 735−462, 816−573. Kunci: 252, 343, 273, 243."
+      ],
+      "closure": "Murid semak satu baki melalui tambah.",
+      "materials": "Blok asas 10, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-025",
+      "title": "Tolak Lagi",
+      "sk": "2.2",
+      "sp": "2.2.1",
+      "objective": "Pada akhir PdP, murid dapat tolak dua nombor dengan pengumpulan semula berturutan.",
+      "criteria": "Selesaikan sekurang-kurangnya 3 daripada 4 operasi tolak melibatkan pertukaran berturutan dengan tepat.",
+      "induction": "Guru papar 400 dan 176; murid bincang cara menolak apabila sa dan puluh sifar.",
+      "activities": [
+        "Guru modelkan 503−278 dengan pertukaran ratus dan puluh; murid rekod 225.",
+        "Pasangan selesaikan 602−347 dan 810−465 serta semak melalui tambah.",
+        "Murid jawab 500−236, 704−389, 900−457, 631−284. Kunci: 264, 315, 443, 347."
+      ],
+      "closure": "Murid nyatakan urutan pertukaran apabila terdapat sifar.",
+      "materials": "Blok asas 10, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-031",
+      "title": "Darab",
+      "sk": "2.3",
+      "sp": "2.3.1",
+      "objective": "Pada akhir PdP, murid dapat bina ayat darab daripada kumpulan sama banyak.",
+      "criteria": "Tulis sekurang-kurangnya 3 daripada 4 ayat darab dan hasilnya dengan tepat.",
+      "induction": "Guru papar 3 pinggan dengan 2 penutup setiap pinggan; murid kira jumlah.",
+      "activities": [
+        "Guru bina 4 kumpulan 3 objek; murid tulis 3+3+3+3=12 dan 4×3=12.",
+        "Pasangan bina 2 kumpulan 5 dan 3 kumpulan 4 dengan pembilang.",
+        "Murid tulis ayat darab bagi 2 kumpulan 4, 5 kumpulan 2, 3 kumpulan 3 dan 4 kumpulan 5. Kunci: 2×4=8, 5×2=10, 3×3=9, 4×5=20."
+      ],
+      "closure": "Murid terangkan makna bilangan kumpulan dan isi setiap kumpulan.",
+      "materials": "Pembilang, dulang, kad gambar",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-032",
+      "title": "Darab",
+      "sk": "2.3",
+      "sp": "2.3.1",
+      "objective": "Pada akhir PdP, murid dapat wakilkan fakta darab menggunakan susunan tatasusunan.",
+      "criteria": "Bina atau baca sekurang-kurangnya 3 daripada 4 tatasusunan dengan hasil darab tepat.",
+      "induction": "Guru papar 2 baris 6 titik; murid kira mengikut baris.",
+      "activities": [
+        "Guru modelkan 3 baris 5 titik; murid bina 3×5=15.",
+        "Pasangan bina 4 baris 4 titik dan 5 baris 3 titik; banding susunan.",
+        "Murid lukis tatasusunan 2×3, 3×4, 4×2 dan 5×5. Kunci: 6, 12, 8, 25 titik."
+      ],
+      "closure": "Murid jelaskan bagaimana bilangan baris menentukan ayat darab.",
+      "materials": "Kertas petak, pembilang, kad tatasusunan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-033",
+      "title": "Bina Sifir Darab",
+      "sk": "2.3",
+      "sp": "2.3.1",
+      "objective": "Pada akhir PdP, murid dapat bina fakta darab dua melalui kumpulan sama banyak.",
+      "criteria": "Lengkapkan sekurang-kurangnya 3 daripada 4 fakta sifir dua tepat.",
+      "induction": "Guru tunjuk pasangan kasut; murid bilang dua-dua.",
+      "activities": [
+        "Guru bina 1×2 hingga 5×2 menggunakan pasangan objek; murid sambung pola.",
+        "Pasangan bina 6×2 hingga 10×2 dan semak menggunakan tambah berulang.",
+        "Murid jawab 3×2, 6×2, 8×2, 9×2. Kunci: 6, 12, 16, 18."
+      ],
+      "closure": "Murid sebut pola bertambah dua.",
+      "materials": "Kad sifir, pembilang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-034",
+      "title": "Bina Sifir Darab",
+      "sk": "2.3",
+      "sp": "2.3.1",
+      "objective": "Pada akhir PdP, murid dapat bina fakta darab tiga melalui pola tambah berulang.",
+      "criteria": "Lengkapkan sekurang-kurangnya 3 daripada 4 fakta sifir tiga tepat.",
+      "induction": "Guru tunjuk kumpulan tiga krayon; murid kira jumlah bagi dua kumpulan.",
+      "activities": [
+        "Guru bina 1×3 hingga 5×3 dengan pembilang; murid rekod pola.",
+        "Pasangan sambung 6×3 hingga 10×3 dan jelaskan beza dua hasil bersebelahan.",
+        "Murid jawab 4×3, 6×3, 7×3, 9×3. Kunci: 12, 18, 21, 27."
+      ],
+      "closure": "Murid nyatakan pola tambah tiga.",
+      "materials": "Kad sifir, pembilang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-035",
+      "title": "Bina Sifir Darab",
+      "sk": "2.3",
+      "sp": "2.3.1",
+      "objective": "Pada akhir PdP, murid dapat bina fakta darab empat melalui tatasusunan.",
+      "criteria": "Lengkapkan sekurang-kurangnya 3 daripada 4 fakta sifir empat tepat.",
+      "induction": "Guru tunjuk roda pada tiga kereta mainan; murid kira empat-empat.",
+      "activities": [
+        "Guru bina 1×4 hingga 5×4 menggunakan baris empat titik; murid sambung pola.",
+        "Pasangan bina 6×4 hingga 10×4 dengan kertas petak.",
+        "Murid jawab 3×4, 6×4, 8×4, 10×4. Kunci: 12, 24, 32, 40."
+      ],
+      "closure": "Murid terangkan satu fakta melalui tambah berulang.",
+      "materials": "Kertas petak, kad sifir",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-036",
+      "title": "Bina Sifir Darab",
+      "sk": "2.3",
+      "sp": "2.3.1",
+      "objective": "Pada akhir PdP, murid dapat bina fakta darab lima melalui pola bilangan.",
+      "criteria": "Lengkapkan sekurang-kurangnya 3 daripada 4 fakta sifir lima tepat.",
+      "induction": "Guru tunjuk lima jari pada satu tangan; murid bilang lima-lima.",
+      "activities": [
+        "Guru bina 1×5 hingga 5×5 menggunakan gambar tangan; murid rekod pola.",
+        "Pasangan bina 6×5 hingga 10×5 dengan garis nombor.",
+        "Murid jawab 2×5, 6×5, 7×5, 9×5. Kunci: 10, 30, 35, 45."
+      ],
+      "closure": "Murid terangkan pola digit akhir sifir lima.",
+      "materials": "Garis nombor, kad gambar tangan",
+      "ready": false
+    }
+  ]
+}
