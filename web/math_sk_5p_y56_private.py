@@ -7,8 +7,7 @@ AUDIT="audits/math_sk_y5_y6_5p_"
 PACK="audits/math_y56_pinned_source/"
 END="_20261130.json"
 NAMES=("first10",*(f"batch{i:02}" for i in range(2,9)),"objectives","source_register")
-HASHES=dict(zip(NAMES,(
-"d97061c378d588791da9021c675e6c777d1c80c8","ec54b82f6150d772623324bab27ba92186b24b70","dbdd4b91118286ac356e183b18474952c2480453","bc55bf5df1d6f500bf45d7cf93d0a87de9b97613","5ee48b2b1adcf4a402023075f9c744ad27450ebb","b02e919a4c2a932d883bef6041d159b8c0eb99c3","cc2f6fbf5b87d7196afa9c9e49c50c0d3c0e2f","7ec8f3680c35604d2b8ef279a591fa930a93f7a6","ad9d0b526372d6440bf55490cd7fcedc45c5e776","fd141d9b7a16de33fd91cedad00f96f21edcfc31"),strict=True))
+HASHES=dict(zip(NAMES,("d97061c378d588791da9021c675e6c777d1c80c8","ec54b82f6150d772623324bab27ba92186b24b70","dbdd4b91118286ac356e183b18474952c2480453","bc55bf5df1d6f500bf45d7cf93d0a87de9b97613","5ee48b2b1adcf4a402023075f9c744ad27450ebb","b02e919a4c2a932d883bef6041d159b8c0eb99c3","cc2f6fbf5b87d7196afa9c9c9e49c50c0d3c0e2f","7ec8f3680c35604d2b8ef279a591fa930a93f7a6","ad9d0b526372d6440bf55490cd7fcedc45c5e776","fd141d9b7a16de33fd91cedad00f96f21edcfc31"),strict=True))
 PACK_HASHES={"manifest.json":"3b635782267a41c32ff0cac12d278c052b594dd4","Tahun_5.json.zlib.b64.txt":"7bc0065a9ee1ad445512c525ab4924f40662e9b4","Tahun_6.json.zlib.b64.txt":"daf67c4a071220051f7a050084ef1780f5ac41e2"}
 FIELD=re.compile(r"^\*\*(.+?):\*\* (.+)$",re.M)
 CODE=re.compile(r"\b\d+\.\d+\.\d+(?=\s+—)")
