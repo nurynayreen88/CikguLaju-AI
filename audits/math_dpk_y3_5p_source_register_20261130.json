@@ -1,0 +1,3216 @@
+{
+  "status": "QA_HOLD",
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "source_blobs": [
+    {
+      "path": "staging/matematik/tahun2/unit_01.json",
+      "sha": "25d04487800aacaa691fef2da2874865616e0a45"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_02.tsv",
+      "sha": "020b97a18592a6815e409b1a7cb7b2e2f6234149"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_03.tsv",
+      "sha": "ec7f9020185aeabe01f79c8660abd561b3b7f708"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_04.tsv",
+      "sha": "c97494cb867755df53db4f069baee1efba8b0c3d"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_05.tsv",
+      "sha": "1459184082afb5afa91bb2fd1df990a89596c851"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_06.tsv",
+      "sha": "31b607e195e93137abb79cdb59733c6c599e5189"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_07.tsv",
+      "sha": "70dbe2e0c6727e83dbc3bc898820f3596d4e9831"
+    },
+    {
+      "path": "staging/matematik/tahun2/unit_08.tsv",
+      "sha": "3bc9f56d71ba6dd257845f70df09d2b320906042"
+    },
+    {
+      "path": "staging/matematik/tahun3/slot_30_minit.tsv",
+      "sha": "d00815e34cf2bc39b54f30980eb16ea3ab6a7288"
+    },
+    {
+      "path": "staging/matematik/tahun3/slot_60_minit.tsv",
+      "sha": "2ed1cf2c4d307b1b2ffa725acf1ed8f47b85c2f1"
+    },
+    {
+      "path": "staging/matematik/standard_dpk_edisi3.json",
+      "sha": "d2ad02446ea63d959c8c0e3f0a43ac5d81b22dfc"
+    },
+    {
+      "path": "staging/matematik/rpt_2027_agihan.json",
+      "sha": "15faaeafcdc6554c411f72ace5b1d995c4df05ad"
+    }
+  ],
+  "scope": "DPK Edisi 3 only; ordinary RPH source register, not yet 5P or approved. Year 2 lesson 017 special renderer must be inspected separately.",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L001",
+      "year": 3,
+      "lesson": 1,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Membilang seribu-seribu hingga 10 000",
+      "volume": 1,
+      "pages": "2–5",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(i)",
+          "text": "Menamakan nombor hingga 10 000: Membilang seribu-seribu hingga 10 000 serta menulis dalam angka dan perkataan."
+        }
+      ],
+      "source_model": "Susun blok ribu ke empat, kemudian tambah blok satu demi satu. Padankan 4 000, 8 000 dan 10 000 dengan sebutannya.",
+      "source_pbd_task": "Sambung 3 000, 4 000, __, 6 000; tulis tujuh ribu dalam angka dan 9 000 dalam perkataan.",
+      "source_evidence": "5 000, 7 000 dan sembilan ribu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L002",
+      "year": 3,
+      "lesson": 2,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Membina nilai nombor menggunakan blok",
+      "volume": 1,
+      "pages": "5–8",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(ii)",
+          "text": "Menamakan nombor hingga 10 000: Menyatakan nilai tempat dan nilai digit bagi sebarang nombor."
+        }
+      ],
+      "source_model": "Bina 3 506 pada carta dengan blok ribu, ratus dan sa. Tunjukkan fungsi ruang puluh kosong sebelum membanding dengan 3 560.",
+      "source_pbd_task": "Nyatakan nilai digit 5 dalam 1 507 dan 1 057. Wakilkan 4 203 mengikut tempat.",
+      "source_evidence": "500 dan 50; 4 ribu, 2 ratus, 0 puluh dan 3 sa.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L003",
+      "year": 3,
+      "lesson": 3,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Menulis nombor dalam angka dan perkataan",
+      "volume": 1,
+      "pages": "2–5, 11–13",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(i)",
+          "text": "Menamakan nombor hingga 10 000: Membilang seribu-seribu hingga 10 000 serta menulis dalam angka dan perkataan."
+        }
+      ],
+      "source_model": "Mulakan dengan membilang 6 000, 7 000 dan 8 000. Kemudian angkat kad 4 208 dan tulis namanya tanpa menyebut tempat yang kosong.",
+      "source_pbd_task": "Tulis 8 063 dalam perkataan, tulis tiga ribu enam ratus lima dalam angka dan sambung 8 000, 9 000, __.",
+      "source_evidence": "Lapan ribu enam puluh tiga; 3 605; 10 000.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L004",
+      "year": 3,
+      "lesson": 4,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Membilang mengikut pola pada garis nombor",
+      "volume": 1,
+      "pages": "11–13, 20–21",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.4",
+          "text": "Pola nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.4.1",
+          "text": "Menyebut dan menulis pola nombor yang diberi secara tertib menaik dan menurun satu-satu hingga sepuluh-sepuluh, seratus-seratus dan seribu-seribu."
+        }
+      ],
+      "source_model": "Gunakan langkah 100 daripada 5 880 dan langkah 1 000 menurun daripada 9 500. Murid menyebut nombor bagi setiap langkah.",
+      "source_pbd_task": "Sambung 2 790, 2 890, 2 990 dan 8 640, 7 640, 6 640. Cipta satu pola menaik dengan sela dua.",
+      "source_evidence": "3 090, 5 640 dan satu pola sah dengan beza dua.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L005",
+      "year": 3,
+      "lesson": 5,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Melengkapkan tertib menaik dan menurun",
+      "volume": 1,
+      "pages": "9–13",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai hingga tiga nombor."
+        }
+      ],
+      "source_model": "Jajarkan 2 510, 2 710 dan 2 610 pada garis nombor. Baca 2 510, 2 610 dan 2 710 dari kiri sebelum memusingkan anak panah.",
+      "source_pbd_task": "Susun 4 605, 4 650, 4 560 secara menaik. Lengkapkan 7 200, 7 100, __, 6 900 secara menurun.",
+      "source_evidence": "4 560, 4 605, 4 650; tempat kosong ialah 7 000.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L006",
+      "year": 3,
+      "lesson": 6,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Menentukan nilai tempat dan nilai digit",
+      "volume": 1,
+      "pages": "5–8",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(ii)",
+          "text": "Menamakan nombor hingga 10 000: Menyatakan nilai tempat dan nilai digit bagi sebarang nombor."
+        }
+      ],
+      "source_model": "Tunjukkan kad 4 071 dan 4 701. Tukar kedudukan digit 7 pada carta ribu, ratus, puluh dan sa.",
+      "source_pbd_task": "Nyatakan tempat dan nilai digit 8 dalam 8 206 dan 2 806. Tunjuk kesan menukar tempat sifar pada satu nombor.",
+      "source_evidence": "Ribu/8 000 dan ratus/800. Terima penerangan tepat tentang peranan sifar.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L007",
+      "year": 3,
+      "lesson": 7,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Mencerakinkan nombor empat digit",
+      "volume": 1,
+      "pages": "5–8",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(ii)",
+          "text": "Menamakan nombor hingga 10 000: Menyatakan nilai tempat dan nilai digit bagi sebarang nombor."
+        }
+      ],
+      "source_model": "Bina 6 205 pada carta, kemudian cerakinkan sebagai 6 000 + 200 + 5. Tunjuk bagaimana carta membezakan 6 250 daripada 6 205.",
+      "source_pbd_task": "Cerakinkan 7 063 dan 3 810. Bina semula nombor daripada 4 000 + 500 + 2.",
+      "source_evidence": "7 000 + 60 + 3; 3 000 + 800 + 10; 4 502.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L008",
+      "year": 3,
+      "lesson": 8,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Menganggar kuantiti daripada set rujukan",
+      "volume": 1,
+      "pages": "15–16",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.2",
+          "text": "Menganggar"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.2.1",
+          "text": "Memberi anggaran kuantiti yang munasabah."
+        }
+      ],
+      "source_model": "Gunakan 10 pek dengan 100 kad setiap pek sebagai rujukan 1 000. Tunjukkan bekas yang mempunyai sembilan pek dan bekas yang mempunyai sebelas pek tanpa membuka pek.",
+      "source_pbd_task": "Susun tiga model berisi 700, 1 300 dan 1 700 kad berbanding 1 000. Minta sebut kurang atau lebih dan nyatakan sebab.",
+      "source_evidence": "Kurang, lebih dan lebih; pek sama saiz menjadi bukti.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L009",
+      "year": 3,
+      "lesson": 9,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Membundarkan nombor kepada ribu terdekat",
+      "volume": 1,
+      "pages": "17–19",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "1.3",
+          "text": "Membundarkan nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.3.1",
+          "text": "Membundarkan nombor bulat hingga ribu terdekat."
+        }
+      ],
+      "source_model": "Letak 7 230 antara 7 000 dengan 8 000. Tanda titik tengah 7 500 dan tentukan hujung yang lebih hampir.",
+      "source_pbd_task": "Bundarkan 2 480, 5 720 dan 8 501 kepada ribu terdekat. Lakarkan tanda bagi satu item.",
+      "source_evidence": "2 000, 6 000 dan 9 000.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L010",
+      "year": 3,
+      "lesson": 10,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Menyebut dan menulis pola nombor",
+      "volume": 1,
+      "pages": "20–21",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "1.4",
+          "text": "Pola nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.4.1",
+          "text": "Menyebut dan menulis pola nombor yang diberi secara tertib menaik dan menurun satu-satu hingga sepuluh-sepuluh, seratus-seratus dan seribu-seribu."
+        }
+      ],
+      "source_model": "Baca 6 580, 6 480 dan 6 380. Gunakan anak panah untuk menunjukkan pola menurun seratus-seratus.",
+      "source_pbd_task": "Sambung satu nombor bagi 6 580, 6 480, 6 380; 1 250, 2 250, 3 250; dan 2 010, 2 020, 2 030. Sebut arah pola.",
+      "source_evidence": "6 280 menurun; 4 250 menaik; 2 040 menaik.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L011",
+      "year": 3,
+      "lesson": 11,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Melengkapkan pola mudah hingga enam nombor",
+      "volume": 1,
+      "pages": "20–21",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "1.4",
+          "text": "Pola nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.4.2",
+          "text": "Melengkapkan pelbagai pola nombor yang mudah."
+        }
+      ],
+      "source_model": "Paparkan 3 115, 3 120, __, 3 130. Minta murid semak kedua-dua kedudukan di sisi tempat kosong.",
+      "source_pbd_task": "Isi tempat kosong dalam 8 700, 8 600, __, 8 400 dan 4 400, __, 6 400, 7 400.",
+      "source_evidence": "8 500 dan 5 400; masing-masing sela −100 dan +1 000.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L012",
+      "year": 3,
+      "lesson": 12,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Menilai susunan nombor dalam situasi harian",
+      "volume": 1,
+      "pages": "9–13",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai hingga tiga nombor."
+        }
+      ],
+      "source_model": "Pamer jumlah kutipan sekolah 2 735, 2 753 dan 2 573. Bandingkan ratus dahulu, kemudian puluh apabila perlu.",
+      "source_pbd_task": "Susun 6 708, 6 087 dan 6 780 secara menurun. Isi tempat kosong dalam 3 340, 3 440, __, 3 640.",
+      "source_evidence": "6 780, 6 708, 6 087; 3 540.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L013",
+      "year": 3,
+      "lesson": 13,
+      "unit": 1,
+      "unit_title": "Nombor hingga 10 000",
+      "title": "Membandingkan tiga kuantiti dalam situasi harian",
+      "volume": 1,
+      "pages": "9–13",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai hingga tiga nombor."
+        }
+      ],
+      "source_model": "Beri tiga kad jumlah buku 3 652, 3 625 dan 3 562. Gerakkan kad pada garis nombor dan bandingkan tempat ratus dahulu.",
+      "source_pbd_task": "Susun 7 052, 7 250 dan 7 205 dari terbesar. Minta satu sebab nombor teratas mendahului nombor yang kedua.",
+      "source_evidence": "7 250, 7 205, 7 052; 7 250 mempunyai lima puluh berbanding sifar puluh dalam 7 205.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L014",
+      "year": 3,
+      "lesson": 14,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menambah dua nombor dalam konteks kutipan",
+      "volume": 1,
+      "pages": "28–34",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Kutipan 2 475 dan 1 206 perlu dijumlahkan. Selaraskan tempat dan bincangkan satu pertukaran yang diperlukan.",
+      "source_pbd_task": "Kira jumlah 3 050 serta 1 486 dan jumlah 2 468 serta 3 299. Tunjuk satu anggaran sebelum mengira.",
+      "source_evidence": "4 536 dan 5 767; anggaran digunakan untuk menyemak kewajaran.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L015",
+      "year": 3,
+      "lesson": 15,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Mencari jumlah daripada tiga maklumat",
+      "volume": 1,
+      "pages": "36–38",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Pamer tiga jumlah murid daripada kumpulan 215, 308 dan 179. Jumlahkan dua dahulu sebelum memasukkan nilai ketiga.",
+      "source_pbd_task": "Tulis dan selesaikan 1 340 + 2 625 + 404 dan 990 + 1 450 + 3 520 bagi dua cerita berasingan.",
+      "source_evidence": "4 369 dan 5 960; semua tiga nilai digunakan dalam konteks.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L016",
+      "year": 3,
+      "lesson": 16,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menolak untuk mencari baki",
+      "volume": 1,
+      "pages": "39–46",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Baki daripada 4 260 apabila 845 dikeluarkan digunakan untuk menunjukkan pertukaran daripada tempat puluh dan ratus.",
+      "source_pbd_task": "Kira baki daripada 5 205 selepas 1 768 dikeluarkan, dan daripada 7 020 selepas 3 560 dikeluarkan.",
+      "source_evidence": "3 437 dan 3 460.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L017",
+      "year": 3,
+      "lesson": 17,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menolak dua kuantiti mengikut urutan",
+      "volume": 1,
+      "pages": "48–50",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Gunakan 6 800 bahan dengan dua pengeluaran 925 dan 540. Catat baki perantaraan dan baki akhir.",
+      "source_pbd_task": "Kira 8 300 − 1 450 − 925 dan 5 800 − 725 − 1 350. Catat dua baki bagi satu cerita.",
+      "source_evidence": "5 925 dan 3 725; baki perantaraan 6 850 atau 5 075 mengikut item.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L018",
+      "year": 3,
+      "lesson": 18,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Mendarab kuantiti dengan nombor satu digit",
+      "volume": 1,
+      "pages": "60–65",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Modelkan tiga kumpulan 1 215 dan bandingkan jumlah menggunakan tambah berulang dan darab.",
+      "source_pbd_task": "Hitung 1 306 × 4 dan 2 105 × 3. Semak sama ada kedua-dua hasil di bawah 10 000.",
+      "source_evidence": "5 224 dan 6 315; kedua-duanya di bawah 10 000.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L019",
+      "year": 3,
+      "lesson": 19,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menggunakan darab dengan 10, 100 dan 1000",
+      "volume": 1,
+      "pages": "60–65",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Pamer carta tempat bagi 24 × 100. Bezakan perpindahan tempat dengan menambah sifar tanpa makna.",
+      "source_pbd_task": "Pilih operasi yang sepadan untuk 35 pek sepuluh, 63 ikatan seratus dan 7 kotak seribu. Kira jumlah setiapnya.",
+      "source_evidence": "350, 6 300 dan 7 000.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L020",
+      "year": 3,
+      "lesson": 20,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Membahagikan jumlah sama banyak",
+      "volume": 1,
+      "pages": "66–71",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Modelkan 3 600 dibahagi kepada enam rak, kemudian semak dengan 600 × 6.",
+      "source_pbd_task": "Kira 4 725 ÷ 5, 5 600 ÷ 100 dan 8 000 ÷ 1 000 dalam konteks kumpulan yang diberi.",
+      "source_evidence": "945, 56 dan 8.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L021",
+      "year": 3,
+      "lesson": 21,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menyusun langkah tambah dan tolak",
+      "volume": 1,
+      "pages": "51–56",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Bentang kad stok awal 2 400, terima 850 dan keluarkan 670. Murid tentukan simbol bagi setiap perubahan.",
+      "source_pbd_task": "Kira 3 210 + 650 − 1 150 serta 2 900 − 375 + 820. Terangkan urutan satu item.",
+      "source_evidence": "2 710 dan 3 345.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L022",
+      "year": 3,
+      "lesson": 22,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Melengkapkan ayat tambah daripada masalah harian",
+      "volume": 1,
+      "pages": "28–38",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Kelas mengumpul 2 325 buku dan menerima lagi 845 buku. Asingkan nilai diberi daripada jumlah yang perlu dicari.",
+      "source_pbd_task": "Kira jumlah dua kutipan 3 048 dan 1 275, kemudian jumlah tiga kutipan 1 205, 645 dan 2 430. Tulis ayat matematik.",
+      "source_evidence": "4 323 buku dan 4 280 buku; operasi tambah dipilih daripada konteks.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L023",
+      "year": 3,
+      "lesson": 23,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Mewakilkan situasi harian dengan ayat darab",
+      "volume": 1,
+      "pages": "60–65, 73–75",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Lakonkan empat rak sama isi, setiap rak 132 fail. Tunjukkan 4 sebagai bilangan rak, bukan nilai fail.",
+      "source_pbd_task": "Beri lima bekas dengan 243 kad setiap bekas dan tiga pejabat yang masing-masing menerima 325 buku. Tulis ayat dan hasil.",
+      "source_evidence": "1 215 kad dan 975 buku.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L024",
+      "year": 3,
+      "lesson": 24,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Membina cerita daripada ayat bahagi",
+      "volume": 1,
+      "pages": "73–76",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Padankan 2 450 ÷ 7 dengan jumlah barang dan bilangan bekas dalam cerita. Bezakan hasil bahagi dengan bilangan bekas.",
+      "source_pbd_task": "Cipta satu cerita sepadan untuk 1 440 ÷ 6 serta selesaikan satu cerita tentang 5 kumpulan 325 kad.",
+      "source_evidence": "240 bagi setiap kumpulan; 1 625 kad.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L025",
+      "year": 3,
+      "lesson": 25,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menerangkan ayat operasi bergabung melalui cerita",
+      "volume": 1,
+      "pages": "51–56",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Paparkan 4 050 − 820 + 450. Murid tentukan peristiwa masuk dan keluar sebelum menulis satu ayat cerita.",
+      "source_pbd_task": "Tulis cerita sepadan bagi 3 205 + 570 − 425 dan selesaikannya. Bandingkan dengan 3 205 − 570 + 425.",
+      "source_evidence": "3 350 dan 3 060; perubahan operasi mengubah keputusan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L026",
+      "year": 3,
+      "lesson": 26,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Menyelesaikan masalah tambah dan tolak bergabung",
+      "volume": 1,
+      "pages": "51–56",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Kedai mempunyai 2 450 fail, menerima 620 dan menjual 485. Gunakan tiga kad urutan untuk membezakan tambah daripada tolak.",
+      "source_pbd_task": "Lengkapkan cerita stok 3 125 menerima 740 dan menjual 555. Ulang untuk stok 4 300, jual 525 kemudian terima 340.",
+      "source_evidence": "3 310 dan 4 115 fail; operasi mengekalkan urutan peristiwa.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L027",
+      "year": 3,
+      "lesson": 27,
+      "unit": 2,
+      "unit_title": "Operasi asas",
+      "title": "Memilih darab atau bahagi daripada konteks",
+      "volume": 1,
+      "pages": "73–76",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Banding situasi enam bekas dengan 210 setiap bekas dan situasi 1 260 barang yang dibahagi kepada enam bekas.",
+      "source_pbd_task": "Tentukan operasi dan hasil bagi 8 bakul 125 biji setiap bakul serta 3 960 bahan dibahagi kepada 9.",
+      "source_evidence": "1 000 biji dan 440 bahan setiap kumpulan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L028",
+      "year": 3,
+      "lesson": 28,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Membina pecahan setara dengan lipatan",
+      "volume": 1,
+      "pages": "82–84",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.1",
+          "text": "Menyatakan pecahan setara bagi pecahan wajar yang penyebutnya hingga 10."
+        }
+      ],
+      "source_model": "Bahagikan dua jalur sama panjang kepada 3 dan 6 bahagian. Lorek 1/3 pada jalur pertama dan banding panjang lorekan untuk 2/6.",
+      "source_pbd_task": "Bina dan label 1/4 = __/8 dan 2/3 = __/9. Minta tunjuk kesetaraan bagi satu pasangan.",
+      "source_evidence": "2/8 dan 6/9; panjang bahagian berlorek sama.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L029",
+      "year": 3,
+      "lesson": 29,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menunjukkan pecahan setara",
+      "volume": 1,
+      "pages": "83–84",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.1",
+          "text": "Menyatakan pecahan setara bagi pecahan wajar yang penyebutnya hingga 10."
+        }
+      ],
+      "source_model": "Jajarkan jalur yang sama panjang untuk 1/2, 2/4 dan 3/6. Murid semak panjang lorekan, bukan bilangan petak sahaja.",
+      "source_pbd_task": "Lengkapkan 2/3 = __/6 dan 3/5 = __/10. Lorek satu pasangan pada jalur.",
+      "source_evidence": "4/6 dan 6/10; satu model menunjukkan panjang lorekan yang sama.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L030",
+      "year": 3,
+      "lesson": 30,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menyatakan pecahan dalam bentuk termudah",
+      "volume": 1,
+      "pages": "85–86",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.2",
+          "text": "Menukar pecahan wajar kepada bentuk termudah, penyebutnya hingga 10."
+        }
+      ],
+      "source_model": "Gunakan dua jalur setara untuk menukar 4/8 menjadi 1/2. Hubungkan kaitan dengan membahagi pengangka dan penyebut oleh empat.",
+      "source_pbd_task": "Ringkaskan 6/8, 4/10 dan 3/9. Tunjuk faktor sepunya bagi satu item.",
+      "source_evidence": "3/4, 2/5 dan 1/3.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L031",
+      "year": 3,
+      "lesson": 31,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menulis pecahan perseratus sebagai perpuluhan",
+      "volume": 1,
+      "pages": "96–98",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan pecahan perseratus dalam perpuluhan."
+        }
+      ],
+      "source_model": "Lorek 37 daripada 100 petak. Sambungkan 37/100 dengan 0.37 dan bezakan 7/100 daripada 7/10.",
+      "source_pbd_task": "Tulis 48/100, 5/100 dan 90/100 sebagai perpuluhan serta tunjuk satu pada petak seratus.",
+      "source_evidence": "0.48, 0.05 dan 0.90; 0.9 juga setara bagi item akhir.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L032",
+      "year": 3,
+      "lesson": 32,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menambah dua pecahan wajar",
+      "volume": 1,
+      "pages": "90–92",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.3",
+          "text": "Menambah dan menolak dua pecahan wajar."
+        }
+      ],
+      "source_model": "Guna jalur 1/4 dan 3/8. Wakilkan 1/4 sebagai 2/8 sebelum menjumlahkan.",
+      "source_pbd_task": "Kira 2/7 + 3/7, 1/2 + 1/6 dan 1/5 + 3/10. Tunjuk penyebut sepadan pada satu item.",
+      "source_evidence": "5/7, 2/3 dan 1/2; jawapan setara diterima.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L033",
+      "year": 3,
+      "lesson": 33,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menolak dua pecahan wajar",
+      "volume": 1,
+      "pages": "93–95",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.3",
+          "text": "Menambah dan menolak dua pecahan wajar."
+        }
+      ],
+      "source_model": "Pamerkan 5/6 dan tolak 1/3 dengan menggantikan 1/3 oleh 2/6. Uji dengan tambah semula.",
+      "source_pbd_task": "Kira 4/7 − 1/7, 3/4 − 1/8 dan 4/5 − 3/10. Tunjukkan penukaran satu penyebut.",
+      "source_evidence": "3/7, 5/8 dan 1/2.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L034",
+      "year": 3,
+      "lesson": 34,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Mengenal pecahan tak wajar dan nombor bercampur",
+      "volume": 1,
+      "pages": "87–89",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.4",
+          "text": "Mengenal pasti pecahan tak wajar dan nombor bercampur melibatkan penyebutnya hingga 10."
+        }
+      ],
+      "source_model": "Susun sembilan perempat pada dua petak penuh dan satu petak tambahan. Kaitkan 9/4 dengan 2 dan 1/4.",
+      "source_pbd_task": "Bina 7/3 dan 11/5 daripada jalur yang bersaiz sama. Tulis nombor bercampur bagi setiap model.",
+      "source_evidence": "2 dan 1/3; 2 dan 1/5.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L035",
+      "year": 3,
+      "lesson": 35,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menulis perpuluhan daripada petak seratus",
+      "volume": 1,
+      "pages": "96–98",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan pecahan perseratus dalam perpuluhan."
+        }
+      ],
+      "source_model": "Tunjukkan petak 0.06 dan 0.60 bersebelahan. Minta murid kira bahagian berlorek sebelum membaca digit.",
+      "source_pbd_task": "Baca dan tulis 15/100, 4/100 dan 72/100. Pada satu item, nyatakan digit pada tempat perseratus.",
+      "source_evidence": "0.15, 0.04 dan 0.72. Digit terakhir ialah tempat perseratus.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L036",
+      "year": 3,
+      "lesson": 36,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menyatakan lorekan perseratus dalam bentuk perpuluhan",
+      "volume": 1,
+      "pages": "96–98",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan pecahan perseratus dalam perpuluhan."
+        }
+      ],
+      "source_model": "Pamerkan 0.08 dan 0.80 pada dua petak seratus. Murid nyatakan dua perwakilan bagi setiap gambar.",
+      "source_pbd_task": "Lorek dan label 0.42 dan 0.07. Tulis pecahan perseratus bagi kedua-duanya.",
+      "source_evidence": "42 dan 7 daripada 100 petak; 42/100 dan 7/100.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L037",
+      "year": 3,
+      "lesson": 37,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Membandingkan dua perpuluhan hingga dua tempat",
+      "volume": 1,
+      "pages": "99",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.1",
+          "text": "Membanding nilai dua perpuluhan melibatkan hingga dua tempat perpuluhan."
+        }
+      ],
+      "source_model": "Bandingkan 0.56 dan 0.6 pada dua jalur seratus. Tuliskan 0.6 sebagai 0.60 untuk perbandingan tempat.",
+      "source_pbd_task": "Bandingkan 0.48 dengan 0.5, 0.70 dengan 0.7 dan 0.63 dengan 0.59. Tunjukkan satu bukti bergambar.",
+      "source_evidence": "0.48 < 0.5; 0.70 = 0.7; 0.63 > 0.59.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L038",
+      "year": 3,
+      "lesson": 38,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menambah dua perpuluhan hingga dua tempat",
+      "volume": 1,
+      "pages": "100–101",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.2",
+          "text": "Menambah dan menolak dua perpuluhan melibatkan hingga dua tempat perpuluhan, hasil tambahnya sehingga sifar perpuluhan sembilan sembilan."
+        }
+      ],
+      "source_model": "Gabungkan 0.24 dan 0.37 pada petak seratus. Tunjukkan pertukaran sepuluh perseratus menjadi satu persepuluh.",
+      "source_pbd_task": "Kira 0.16 + 0.25, 0.45 + 0.39 dan 0.53 + 0.40. Minta satu semakan menggunakan petak.",
+      "source_evidence": "0.41, 0.84 dan 0.93.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L039",
+      "year": 3,
+      "lesson": 39,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menolak dua perpuluhan hingga dua tempat",
+      "volume": 1,
+      "pages": "102–103",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.2",
+          "text": "Menambah dan menolak dua perpuluhan melibatkan hingga dua tempat perpuluhan, hasil tambahnya sehingga sifar perpuluhan sembilan sembilan."
+        }
+      ],
+      "source_model": "Modelkan 0.73 − 0.28 dengan menyusun nilai tempat atau mewakilkan pada petak seratus.",
+      "source_pbd_task": "Kira 0.64 − 0.19 dan 0.90 − 0.37. Tunjukkan satu semakan tambah songsang.",
+      "source_evidence": "0.45 dan 0.53; contoh semakan 0.53 + 0.37 = 0.90.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L040",
+      "year": 3,
+      "lesson": 40,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menyebut dan menulis peratus",
+      "volume": 1,
+      "pages": "104–106",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.2",
+          "text": "Menyebut dan menulis satu peratus hingga seratus peratus."
+        }
+      ],
+      "source_model": "Labelkan 27 daripada 100 petak sebagai 27%. Sebut dua puluh tujuh peratus dan tunjuk fungsi simbol %.",
+      "source_pbd_task": "Sebut 14%, tulis sembilan puluh enam peratus dan nyatakan cara menulis seratus peratus.",
+      "source_evidence": "Empat belas peratus; 96%; 100%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L041",
+      "year": 3,
+      "lesson": 41,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menggunakan simbol peratus dengan tepat",
+      "volume": 1,
+      "pages": "104–106",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.2",
+          "text": "Menyebut dan menulis satu peratus hingga seratus peratus."
+        }
+      ],
+      "source_model": "Paparkan 8%, 80 dan 80%. Asingkan kad yang bermaksud lapan puluh daripada seratus.",
+      "source_pbd_task": "Tulis lima peratus, empat puluh peratus dan satu peratus dengan simbol; sebut satu label lengkap.",
+      "source_evidence": "5%, 40% dan 1%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L042",
+      "year": 3,
+      "lesson": 42,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Mewakilkan peratus dua hala dengan petak seratus",
+      "volume": 1,
+      "pages": "104–107",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.1",
+          "text": "Mewakilkan peratus dalam petak seratus dan sebaliknya."
+        }
+      ],
+      "source_model": "Pada satu grid, lorek 42 petak. Pada grid lain, minta murid bina model bagi 16% tanpa petak yang sudah ditanda.",
+      "source_pbd_task": "Bina model 27% dan 75%. Baca satu grid dengan 53 petak berlorek.",
+      "source_evidence": "27 serta 75 petak dilorek; grid ketiga mewakili 53%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L043",
+      "year": 3,
+      "lesson": 43,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menulis peratus daripada sebutan dan angka",
+      "volume": 1,
+      "pages": "104–106",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.2",
+          "text": "Menyebut dan menulis satu peratus hingga seratus peratus."
+        }
+      ],
+      "source_model": "Baca label 32% dan 61%. Minta murid mengulang susunan angka diikuti simbol.",
+      "source_pbd_task": "Guru menyebut empat puluh satu peratus, tujuh puluh tiga peratus dan sembilan peratus. Murid tulis ketiga-tiganya.",
+      "source_evidence": "41%, 73% dan 9%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L044",
+      "year": 3,
+      "lesson": 44,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Membina tiga label bagi satu model perseratus",
+      "volume": 1,
+      "pages": "96–98, 104–107",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "source_model": "Modelkan satu gambar dengan 32 petak berlorek dan tiga label berlainan. Gunakan label sebagai semakan antara pasangan.",
+      "source_pbd_task": "Labelkan 46/100 dalam dua bentuk lain; labelkan 0.09 dalam pecahan perseratus dan peratus.",
+      "source_evidence": "0.46 serta 46%; 9/100 serta 9%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L045",
+      "year": 3,
+      "lesson": 45,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menukar antara peratus, pecahan dan perpuluhan",
+      "volume": 1,
+      "pages": "96–98, 104–107",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "source_model": "Gunakan petak 100 bagi 68%. Nyatakan apa yang tidak berubah apabila label ditulis sebagai 68/100 atau 0.68.",
+      "source_pbd_task": "Tukar 51% dan 8% kepada pecahan perseratus dan perpuluhan. Buktikan satu kes menggunakan lorekan.",
+      "source_evidence": "51/100 dan 0.51; 8/100 dan 0.08.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L046",
+      "year": 3,
+      "lesson": 46,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Memadankan pecahan perseratus, perpuluhan dan peratus",
+      "volume": 1,
+      "pages": "96–98, 104–107",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "source_model": "Lorek 23 daripada 100 petak. Letakkan 23/100, 0.23 dan 23% di bawah model sama.",
+      "source_pbd_task": "Tukar 0.62 kepada pecahan perseratus dan peratus. Tulis perpuluhan yang mewakili 7%.",
+      "source_evidence": "62/100 dan 62%; 0.07.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L047",
+      "year": 3,
+      "lesson": 47,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menjelaskan nilai yang sama dalam situasi harian",
+      "volume": 1,
+      "pages": "96–98, 104–110",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "source_model": "Paparkan dua catatan penggunaan kertas, 0.44 dan 44%. Minta murid tentukan sama atau berbeza melalui petak seratus.",
+      "source_pbd_task": "Wakilkan 0.57 sebagai pecahan dan peratus. Banding dengan label 57% daripada petak yang sama.",
+      "source_evidence": "57/100 dan 57%; kedua-dua label menunjukkan nilai sama.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L048",
+      "year": 3,
+      "lesson": 48,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Mewakilkan peratus pada petak seratus",
+      "volume": 1,
+      "pages": "104–107",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.1",
+          "text": "Mewakilkan peratus dalam petak seratus dan sebaliknya."
+        }
+      ],
+      "source_model": "Tunjukkan petak 10 × 10 dengan 4 baris penuh berlorek. Hubungkan 40 petak berlorek dengan 40%.",
+      "source_pbd_task": "Lorek 35% pada grid pertama dan tulis peratus bagi grid kedua yang mempunyai 68 petak berlorek.",
+      "source_evidence": "35 daripada 100 petak dilorek; 68%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L049",
+      "year": 3,
+      "lesson": 49,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Membanding dua ukuran perpuluhan bergambar",
+      "volume": 1,
+      "pages": "99, 110–113",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.1",
+          "text": "Membanding nilai dua perpuluhan melibatkan hingga dua tempat perpuluhan."
+        }
+      ],
+      "source_model": "Paparkan dua jalur sama panjang untuk 0.68 dan 0.86. Minta murid kesan tempat pertama yang berbeza.",
+      "source_pbd_task": "Banding pasangan 0.34/0.31, 0.72/0.27 dan 0.60/0.6. Beri satu alasan berpandukan garis nombor.",
+      "source_evidence": "0.34 > 0.31; 0.72 > 0.27; kedua-dua 0.6 sama nilai.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L050",
+      "year": 3,
+      "lesson": 50,
+      "unit": 3,
+      "unit_title": "Pecahan, perpuluhan dan peratus",
+      "title": "Menyemak beberapa label bagi satu kuantiti",
+      "volume": 1,
+      "pages": "96–98, 104–107",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "source_model": "Paparkan model 56/100 dengan dua kad, 0.56 dan 65%. Minta murid cari label yang sepadan sebelum membetulkan kad lain.",
+      "source_pbd_task": "Padankan 43/100 dengan 0.43 dan satu kad peratus. Tukar 92% kepada pecahan perseratus dan perpuluhan.",
+      "source_evidence": "43%; 92/100 dan 0.92.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L051",
+      "year": 3,
+      "lesson": 51,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menambah harga dua barangan dalam situasi harian",
+      "volume": 2,
+      "pages": "2–3",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Gunakan dua invois contoh RM850 dan RM1 275. Jelaskan maksud hasil tambah dalam cerita.",
+      "source_pbd_task": "Kira jumlah RM1 245 serta RM2 580 dan RM3 720 serta RM856. Minta catat unit.",
+      "source_evidence": "RM3 825 dan RM4 576.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L052",
+      "year": 3,
+      "lesson": 52,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menjumlahkan tiga nilai wang daripada situasi harian",
+      "volume": 2,
+      "pages": "2–5",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Susun tiga tag RM245, RM126 dan RM417. Selaraskan nilai tempat apabila mencatat jumlah.",
+      "source_pbd_task": "Beri belian RM285, RM174 dan RM512, serta tiga kutipan RM640, RM785 dan RM150. Minta ayat tambah dan unit.",
+      "source_evidence": "RM971 dan RM1 575. Setiap ayat tambah mengandungi tiga nilai wang.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L053",
+      "year": 3,
+      "lesson": 53,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menentukan baki wang selepas satu belian",
+      "volume": 2,
+      "pages": "4–6",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Uji baki RM2 800 apabila dibayar RM735. Tunjukkan cara menyemak melalui tambah semula.",
+      "source_pbd_task": "Kira baki RM4 025 selepas bayar RM1 268 dan baki RM3 500 selepas bayar RM845.",
+      "source_evidence": "RM2 757 dan RM2 655.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L054",
+      "year": 3,
+      "lesson": 54,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menolak dua bayaran daripada satu jumlah",
+      "volume": 2,
+      "pages": "4–6",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Bentangkan RM5 050 diikuti bayaran RM1 250 dan RM845. Catat baki perantaraan sebelum menolak lagi.",
+      "source_pbd_task": "Kira baki RM6 200 selepas belanja RM1 275 dan RM990, serta baki RM2 600 selepas belanja RM740 dan RM385.",
+      "source_evidence": "RM3 935 dan RM1 475.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L055",
+      "year": 3,
+      "lesson": 55,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menentukan baki selepas menerima dan membelanjakan wang",
+      "volume": 2,
+      "pages": "7–8",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Gunakan tabung RM820, tambahan RM175 dan belanja RM230. Rekod jumlah perantaraan sebelum mencari baki.",
+      "source_pbd_task": "Kira RM640 + RM280 − RM315 dan RM1 250 − RM430 + RM175. Minta jelaskan susunan peristiwa bagi satu item.",
+      "source_evidence": "RM605 dan RM995.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L056",
+      "year": 3,
+      "lesson": 56,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menyemak baki wang daripada rekod transaksi",
+      "volume": 2,
+      "pages": "7–8, 21–23",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Modelkan rekod RM900, belanja RM280 lalu sumbangan RM175. Bezakan simbol masuk dan keluar.",
+      "source_pbd_task": "Beri dua ringkasan: RM750 terima RM185 belanja RM270; RM1 100 belanja RM245 terima RM90. Catat baki dengan simbol betul.",
+      "source_evidence": "RM665 dan RM945.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L057",
+      "year": 3,
+      "lesson": 57,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Mendarab harga seunit dalam situasi wang",
+      "volume": 2,
+      "pages": "9–10",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Modelkan tujuh bakul RM135 setiap satu. Tunjukkan cara berulang yang sepadan dengan ayat darab.",
+      "source_pbd_task": "Kira lapan set pada RM215 setiap set dan sepuluh kotak pada RM147 setiap kotak.",
+      "source_evidence": "RM1 720 dan RM1 470.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L058",
+      "year": 3,
+      "lesson": 58,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Membahagi jumlah wang bagi bahagian sama",
+      "volume": 2,
+      "pages": "11–13",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Empat beg sama harga berjumlah RM876. Lakar empat bahagian dan label nilai bagi setiap bahagian.",
+      "source_pbd_task": "Kira harga satu daripada enam kotak bernilai RM1 458, serta jumlah setiap orang bagi RM840 dibahagi kepada 7.",
+      "source_evidence": "RM243 setiap kotak dan RM120 seorang.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L059",
+      "year": 3,
+      "lesson": 59,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Mengenal mata wang Malaysia dan negara jiran",
+      "volume": 2,
+      "pages": "14–15",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.3",
+          "text": "Mata wang asing"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.3.1",
+          "text": "Mengenal mata wang negara ASEAN."
+        }
+      ],
+      "source_model": "Gunakan gambar berlabel ringgit, dolar Brunei dan dolar Singapura. Padankan peta mudah dengan label negara.",
+      "source_pbd_task": "Asingkan kad ringgit, dolar Brunei, dolar Singapura dan baht kepada empat negara yang betul.",
+      "source_evidence": "Malaysia, Brunei, Singapura dan Thailand, mengikut urutan mata wang dalam soalan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L060",
+      "year": 3,
+      "lesson": 60,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Memadankan mata wang dengan negara ASEAN",
+      "volume": 2,
+      "pages": "14–15",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.3",
+          "text": "Mata wang asing"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.3.1",
+          "text": "Mengenal mata wang negara ASEAN."
+        }
+      ],
+      "source_model": "Tunjukkan kad Malaysia–ringgit dan dua gambar wang tanpa kadar tukaran. Murid baca nama negara dan mata wang pada kad.",
+      "source_pbd_task": "Padankan baht, rupiah dan peso dengan Thailand, Indonesia dan Filipina. Sebut satu padanan lengkap.",
+      "source_evidence": "Thailand–baht, Indonesia–rupiah dan Filipina–peso.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L061",
+      "year": 3,
+      "lesson": 61,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Kelaskan perbelanjaan berdasarkan situasi",
+      "volume": 2,
+      "pages": "17–19",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.4",
+          "text": "Simpanan dan perbelanjaan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.4.1",
+          "text": "Menjelaskan keperluan dan kehendak sebagai asas kepada simpanan dan perbelanjaan."
+        }
+      ],
+      "source_model": "Bincangkan dua pelajar yang memerlukan tambang dan mahu membeli lencana. Bezakan kepentingan item dalam situasi itu.",
+      "source_pbd_task": "Kelaskan tambang ke sekolah, pensel ganti untuk menulis dan hiasan beg. Terangkan satu perbelanjaan yang boleh ditangguh.",
+      "source_evidence": "Tambang dan pensel keperluan dalam konteks; hiasan beg boleh ditangguh.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L062",
+      "year": 3,
+      "lesson": 62,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Membezakan keperluan dan kehendak dalam perbelanjaan",
+      "volume": 2,
+      "pages": "17–19",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.4",
+          "text": "Simpanan dan perbelanjaan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.4.1",
+          "text": "Menjelaskan keperluan dan kehendak sebagai asas kepada simpanan dan perbelanjaan."
+        }
+      ],
+      "source_model": "Gunakan situasi murid ada wang terhad untuk membeli air minum dan pelekat hiasan. Bincang mengapa konteks mempengaruhi pilihan.",
+      "source_pbd_task": "Kelaskan makanan tengah hari, buku latihan yang diperlukan dan aksesori hiasan. Terangkan item yang boleh ditangguhkan jika mahu menyimpan.",
+      "source_evidence": "Makanan dan buku latihan keperluan dalam situasi diberi; aksesori boleh ditangguhkan. Terima alasan munasabah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L063",
+      "year": 3,
+      "lesson": 63,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Mendahulukan keperluan sebelum membuat belian",
+      "volume": 2,
+      "pages": "17–19",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.4",
+          "text": "Simpanan dan perbelanjaan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.4.1",
+          "text": "Menjelaskan keperluan dan kehendak sebagai asas kepada simpanan dan perbelanjaan."
+        }
+      ],
+      "source_model": "Bentang empat kad untuk bekal, tambang, alat tulis dan hadiah mainan. Bina susunan yang mengutamakan perjalanan dan sekolah.",
+      "source_pbd_task": "Murid pilih dua keperluan daripada senarai sendiri dan satu kehendak. Terangkan pilihan yang membantu menyimpan tanpa meninggalkan keperluan.",
+      "source_evidence": "Terima pilihan yang ditunjukkan berdasar situasi, dengan alasan dan perbezaan yang jelas bagi ketiga-tiga item.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L064",
+      "year": 3,
+      "lesson": 64,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Membina ayat darab atau bahagi untuk cerita wang",
+      "volume": 2,
+      "pages": "9–12, 20–23",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Padankan 5 × RM120 dengan lima yuran dan RM600 ÷ 5 dengan kos setiap seorang. Terangkan unit jawapan.",
+      "source_pbd_task": "Cipta cerita bagi 4 × RM125 dan RM945 ÷ 7, kemudian selesaikan kedua-duanya.",
+      "source_evidence": "RM500 dan RM135 seorang atau seunit, dengan konteks sah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L065",
+      "year": 3,
+      "lesson": 65,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menentukan jumlah atau harga seunit daripada situasi wang",
+      "volume": 2,
+      "pages": "9–12",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "source_model": "Tunjukkan empat barang RM18 setiap satu. Bezakan soalan jumlah harga daripada soalan nilai seunit.",
+      "source_pbd_task": "Beri 5 kotak pada RM24 setiap kotak dan jumlah RM96 untuk 8 set sama harga. Pilih operasi dan kira.",
+      "source_evidence": "RM120 dan RM12 setiap set.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L066",
+      "year": 3,
+      "lesson": 66,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Mengesan kesilapan tanda dalam catatan wang",
+      "volume": 2,
+      "pages": "7–8, 21–23",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Bandingkan ayat RM2 450 + RM375 − RM642 dengan rekod yang tertukar tanda. Jalankan semakan berdasarkan jenis urus niaga.",
+      "source_pbd_task": "Baiki catatan terima RM560 dan belanja RM380 daripada RM1 200. Kira juga RM3 050 − RM845 + RM790.",
+      "source_evidence": "RM1 380 dan RM2 995.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L067",
+      "year": 3,
+      "lesson": 67,
+      "unit": 4,
+      "unit_title": "Wang",
+      "title": "Menyelesaikan perbelanjaan dan simpanan dalam satu cerita",
+      "volume": 2,
+      "pages": "7–8, 21–23",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "source_model": "Pamerkan simpanan RM530, pengeluaran RM145 dan tambahan RM210 dalam susunan hari. Tukar cerita kepada ayat matematik.",
+      "source_pbd_task": "Dengan urutan diberi, kira RM1 230 + RM275 − RM460 dan RM980 − RM380 + RM125.",
+      "source_evidence": "RM1 045 dan RM725.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L068",
+      "year": 3,
+      "lesson": 68,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Membaca tarikh dan waktu daripada kalendar dan jadual",
+      "volume": 2,
+      "pages": "26–29",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.1",
+          "text": "Membaca dan merekod waktu bagi sesuatu aktiviti."
+        }
+      ],
+      "source_model": "Paparkan kalendar Oktober 2027 dan jadual perhimpunan Isnin, 7:30 hingga 8:00 pagi. Padankan perhimpunan dengan 18 Oktober.",
+      "source_pbd_task": "Gunakan jadual yang menyenaraikan latihan setiap Selasa, 3:15 hingga 3:45 petang. Rekod waktu latihan pada minggu yang bermula 18 Oktober. Nyatakan bilangan hari dalam satu minggu dan bilangan bulan dalam satu tahun.",
+      "source_evidence": "Selasa, 19 Oktober 2027, 3:15 hingga 3:45 petang. Satu minggu ada 7 hari dan satu tahun ada 12 bulan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L069",
+      "year": 3,
+      "lesson": 69,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Membaca dan merekod waktu sesuatu aktiviti",
+      "volume": 2,
+      "pages": "26–27",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.1",
+          "text": "Membaca dan merekod waktu bagi sesuatu aktiviti."
+        }
+      ],
+      "source_model": "Tunjukkan jam analog 8:15 pagi dan 2:40 petang. Baca jarum minit dahulu dan isi jadual peristiwa.",
+      "source_pbd_task": "Rekod waktu apabila jam model menunjukkan 7:10 pagi, 10:35 pagi dan 3:25 petang. Sertakan penanda pagi atau petang.",
+      "source_evidence": "7:10 pagi, 10:35 pagi dan 3:25 petang.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L070",
+      "year": 3,
+      "lesson": 70,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Menukar jam kepada minit dan minit kepada saat",
+      "volume": 2,
+      "pages": "30–32",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.2",
+          "text": "Menukar unit masa melibatkan jam dengan minit, dan minit dengan saat."
+        }
+      ],
+      "source_model": "Tunjukkan satu pusingan jam sebagai 60 minit dan 60 detik saat bagi satu minit. Padankan unit mengikut pasangan.",
+      "source_pbd_task": "Tukar 2 jam kepada minit, 3 minit kepada saat dan 180 minit kepada jam.",
+      "source_evidence": "120 minit, 180 saat dan 3 jam.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L071",
+      "year": 3,
+      "lesson": 71,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Menukar unit masa kepada unit bersebelahan",
+      "volume": 2,
+      "pages": "30–32",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.2",
+          "text": "Menukar unit masa melibatkan jam dengan minit, dan minit dengan saat."
+        }
+      ],
+      "source_model": "Gunakan garis 60 langkah untuk menukar 2 jam kepada minit dan 120 saat kepada minit. Tegaskan arah operasi mengikut unit.",
+      "source_pbd_task": "Tukar 4 jam kepada minit, 7 minit kepada saat dan 360 saat kepada minit. Terangkan pilihan operasi bagi satu item.",
+      "source_evidence": "240 minit, 420 saat dan 6 minit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L072",
+      "year": 3,
+      "lesson": 72,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Memilih operasi yang betul ketika menukar unit masa",
+      "volume": 2,
+      "pages": "30–32",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.2",
+          "text": "Menukar unit masa melibatkan jam dengan minit, dan minit dengan saat."
+        }
+      ],
+      "source_model": "Bandingkan 4 minit kepada saat dengan 240 saat kepada minit. Label unit asal dan unit sasaran di kedua-dua sisi.",
+      "source_pbd_task": "Tukar 5 minit kepada saat, 120 saat kepada minit dan 240 minit kepada jam. Terangkan satu operasi.",
+      "source_evidence": "300 saat, 2 minit dan 4 jam.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L073",
+      "year": 3,
+      "lesson": 73,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Menambah hingga tiga nilai masa",
+      "volume": 2,
+      "pages": "34–35",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.1",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "source_model": "Modelkan 25 minit + 20 minit + 17 minit. Tunjukkan 62 minit juga boleh direkod sebagai 1 jam 2 minit.",
+      "source_pbd_task": "Hitung 18 + 23 + 25 minit dan 15 + 26 + 12 saat. Semak satu ayat dengan garis masa.",
+      "source_evidence": "66 minit atau 1 jam 6 minit; 53 saat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L074",
+      "year": 3,
+      "lesson": 74,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Menolak masa mengikut unit",
+      "volume": 2,
+      "pages": "36–37",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.1",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "source_model": "Gunakan jalur 70 minit dan keluarkan 25 serta 18 minit. Tandakan bacaan selepas setiap pengurangan.",
+      "source_pbd_task": "Daripada 90 minit tolak 35 dan 20 minit. Daripada 80 saat tolak 28 dan 16 saat.",
+      "source_evidence": "35 minit dan 36 saat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L075",
+      "year": 3,
+      "lesson": 75,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Menentukan tempoh selepas perubahan jadual",
+      "volume": 2,
+      "pages": "38–39",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "source_model": "Mulakan dengan tempoh 50 minit. Tambah 18 minit persediaan dan tolak 13 minit selepas susunan tugas berubah.",
+      "source_pbd_task": "Kira 65 minit + 22 minit − 35 minit dan 75 saat − 20 saat + 12 saat dalam dua situasi.",
+      "source_evidence": "52 minit dan 67 saat, dengan urutan operasi mengikut cerita.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L076",
+      "year": 3,
+      "lesson": 76,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Mendarab tempoh dengan nombor satu digit",
+      "volume": 2,
+      "pages": "40–41",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.3",
+          "text": "Darab dan bahagi masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.3.1",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa melibatkan jam, minit dan saat; dengan nombor satu digit."
+        }
+      ],
+      "source_model": "Banding empat giliran 12 minit dengan satu giliran 48 minit. Tunjukkan ayat darab dan unit yang dikekalkan.",
+      "source_pbd_task": "Hitung 6 giliran 14 minit dan 7 ulangan 8 saat. Nyatakan hasil dalam unit asal.",
+      "source_evidence": "84 minit dan 56 saat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L077",
+      "year": 3,
+      "lesson": 77,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Membahagi tempoh masa dengan nombor satu digit",
+      "volume": 2,
+      "pages": "42–43",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "5.3",
+          "text": "Darab dan bahagi masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.3.1",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa melibatkan jam, minit dan saat; dengan nombor satu digit."
+        }
+      ],
+      "source_model": "Agihkan 48 minit kepada empat giliran sama panjang. Semak jawapan dengan mendarab semula.",
+      "source_pbd_task": "Kira 36 minit ÷ 3, 54 saat ÷ 6 dan 12 jam ÷ 4. Jawab bersama unit.",
+      "source_evidence": "12 minit, 9 saat dan 3 jam.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L078",
+      "year": 3,
+      "lesson": 78,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Memadankan operasi masa dengan situasi",
+      "volume": 2,
+      "pages": "40–44",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.3",
+          "text": "Darab dan bahagi masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.3.1",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa melibatkan jam, minit dan saat; dengan nombor satu digit."
+        }
+      ],
+      "source_model": "Bezakan empat sesi 15 minit daripada 60 minit dibahagikan kepada empat sesi. Catat kedua-dua ayat secara bersebelahan.",
+      "source_pbd_task": "Cipta satu situasi 9 minit × 5 dan jawab. Bahagi 72 saat kepada lapan giliran sama panjang.",
+      "source_evidence": "45 minit dan 9 saat bagi setiap giliran.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L079",
+      "year": 3,
+      "lesson": 79,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Mengira perubahan tempoh masa daripada situasi",
+      "volume": 2,
+      "pages": "38–39, 45–47",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "source_model": "Aktiviti mengambil 35 minit. Tambah 15 minit bagi satu tugas dan tolak 8 minit selepas jadual dipinda.",
+      "source_pbd_task": "Kira 45 minit + 20 minit − 12 minit dan 55 saat − 18 saat + 9 saat. Murid tandakan tindakan yang menambah masa.",
+      "source_evidence": "53 minit dan 46 saat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L080",
+      "year": 3,
+      "lesson": 80,
+      "unit": 5,
+      "unit_title": "Masa dan waktu",
+      "title": "Menyemak tempoh akhir dalam situasi harian",
+      "volume": 2,
+      "pages": "38–39, 45–47",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "source_model": "Gunakan kerja 75 minit, tambahan 28 minit dan jimat 19 minit. Lakarkan setiap perubahan pada garis masa.",
+      "source_pbd_task": "Untuk projek 80 minit, tolak 24 minit dan tambah 17 minit. Untuk dua tugas 55 serta 27 minit, tolak 12 minit.",
+      "source_evidence": "73 minit dan 70 minit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L081",
+      "year": 3,
+      "lesson": 81,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menukar meter kepada sentimeter dan sebaliknya",
+      "volume": 2,
+      "pages": "50–51",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.1",
+          "text": "Menukar unit ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Padankan pita 1 m dengan 100 cm. Bentang tiga segmen dan tunjuk 3 m bersamaan 300 cm.",
+      "source_pbd_task": "Tukar 7 m kepada cm, 450 cm kepada m dan cm, dan 2 m 25 cm kepada cm.",
+      "source_evidence": "700 cm; 4 m 50 cm; 225 cm.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L082",
+      "year": 3,
+      "lesson": 82,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menambah hingga tiga ukuran panjang",
+      "volume": 2,
+      "pages": "52–53",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Jajarkan jalur 120, 185 dan 95 cm. Tambah secara berturutan dan semak pada pita ukur.",
+      "source_pbd_task": "Jumlahkan 215 + 130 + 145 cm dan 2 m 30 cm + 1 m 50 cm. Rekod unit formula.",
+      "source_evidence": "490 cm; 3 m 80 cm.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L083",
+      "year": 3,
+      "lesson": 83,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menolak ukuran panjang",
+      "volume": 2,
+      "pages": "54–55",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Paparkan pita 5 m 10 cm dan satu potongan 1 m 85 cm. Tukar semua kepada cm sebelum menolak.",
+      "source_pbd_task": "Kira 450 cm − 125 cm − 96 cm dan 6 m 40 cm − 2 m 15 cm.",
+      "source_evidence": "229 cm dan 4 m 25 cm.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L084",
+      "year": 3,
+      "lesson": 84,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Mendarab ukuran panjang dengan nombor satu digit",
+      "volume": 2,
+      "pages": "56–57",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Lukis empat pita 125 cm seutas. Sambung pita untuk memeriksa hasil darab.",
+      "source_pbd_task": "Kira 3 × 175 cm dan 6 × 2 m. Tulis satu jawapan setara jika boleh.",
+      "source_evidence": "525 cm atau 5 m 25 cm; 12 m.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L085",
+      "year": 3,
+      "lesson": 85,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Membahagi panjang kepada bahagian sama",
+      "volume": 2,
+      "pages": "58–59",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Lukis jalur 480 cm dengan empat bahagian sama. Tunjukkan bagaimana darab semula mengesahkan hasilnya.",
+      "source_pbd_task": "Kira 560 cm ÷ 7 dan 18 m ÷ 6 bagi dua cerita bahan hiasan.",
+      "source_evidence": "80 cm dan 3 m bagi setiap bahagian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L086",
+      "year": 3,
+      "lesson": 86,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menukar kilogram kepada gram dan sebaliknya",
+      "volume": 2,
+      "pages": "60–61",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.1",
+          "text": "Menukar unit ukuran jisim melibatkan kilogram dan gram."
+        }
+      ],
+      "source_model": "Tunjukkan 1 kg pada penimbang dan label 1 000 g. Banding dengan bungkusan 1 kg 200 g.",
+      "source_pbd_task": "Tukar 3 kg kepada g, 2 480 g kepada kg dan g, dan 4 kg 25 g kepada g.",
+      "source_evidence": "3 000 g; 2 kg 480 g; 4 025 g.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L087",
+      "year": 3,
+      "lesson": 87,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menambah hingga tiga ukuran jisim",
+      "volume": 2,
+      "pages": "62–63",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran jisim melibatkan kilogram dan gram."
+        }
+      ],
+      "source_model": "Susun bungkusan 750 g, 470 g dan 680 g. Jumlahkan dalam gram dahulu sebelum mencatat unit setara.",
+      "source_pbd_task": "Jumlahkan 350 + 625 + 925 g dan 2 kg 250 g + 1 kg 750 g.",
+      "source_evidence": "1 900 g dan 4 kg.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L088",
+      "year": 3,
+      "lesson": 88,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menolak dua jisim daripada satu bacaan",
+      "volume": 2,
+      "pages": "64–65",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran jisim melibatkan kilogram dan gram."
+        }
+      ],
+      "source_model": "Mulakan dengan 3 000 g. Alih bungkusan 450 g dan 825 g, kemudian catat baki.",
+      "source_pbd_task": "Kira 4 500 g − 1 240 g − 860 g dan 6 kg 250 g − 2 kg 875 g.",
+      "source_evidence": "2 400 g dan 3 kg 375 g.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L089",
+      "year": 3,
+      "lesson": 89,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Mendarab jisim dengan nombor satu digit",
+      "volume": 2,
+      "pages": "66–67",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran jisim dengan nombor satu digit dalam kilogram dan gram."
+        }
+      ],
+      "source_model": "Gambarkan empat bungkusan sama berat, 325 g setiap satu. Banding hasil tambah berulang dengan darab.",
+      "source_pbd_task": "Kira jisim lima bungkusan 280 g dan tiga bungkusan 2 kg. Tulis unit yang sama dengan input.",
+      "source_evidence": "1 400 g dan 6 kg.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L090",
+      "year": 3,
+      "lesson": 90,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Membahagi jisim sama banyak",
+      "volume": 2,
+      "pages": "68–69",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran jisim dengan nombor satu digit dalam kilogram dan gram."
+        }
+      ],
+      "source_model": "Beri model bekalan 2 400 g kepada enam bahagian. Semak gabungan bahagian dengan operasi songsang.",
+      "source_pbd_task": "Kira 3 150 g ÷ 7 dan 16 kg ÷ 8. Terangkan beza jumlah bahan dengan jisim setiap bahagian.",
+      "source_evidence": "450 g dan 2 kg setiap bahagian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L091",
+      "year": 3,
+      "lesson": 91,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menukar liter dengan mililiter",
+      "volume": 2,
+      "pages": "70–71",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.1",
+          "text": "Menukar unit isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "source_model": "Tunjukkan satu bekas 1 L bersamaan 1 000 mL. Label satu bekas tambahan 250 mL.",
+      "source_pbd_task": "Tukar 6 L kepada mL, 2 780 mL kepada L dan mL, dan 3 L 45 mL kepada mL.",
+      "source_evidence": "6 000 mL; 2 L 780 mL; 3 045 mL.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L092",
+      "year": 3,
+      "lesson": 92,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menjumlahkan hingga tiga isi padu cecair",
+      "volume": 2,
+      "pages": "72–73",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "source_model": "Gambarkan 450, 250 dan 350 mL dituang ke dalam satu bekas. Kekalkan unit yang sama hingga selesai.",
+      "source_pbd_task": "Jumlahkan 325 + 450 + 680 mL dan 1 L 250 mL + 750 mL.",
+      "source_evidence": "1 455 mL dan 2 L.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L093",
+      "year": 3,
+      "lesson": 93,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menolak isi padu selepas dua tuangan",
+      "volume": 2,
+      "pages": "74–75",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "source_model": "Gunakan model bekas 2 L. Tolak tuangan 475 mL dan 230 mL dengan mencatat kedua-dua peringkat.",
+      "source_pbd_task": "Kira baki 2 500 mL selepas 720 dan 450 mL digunakan. Ulang untuk 1 L 500 mL selepas penggunaan 625 mL.",
+      "source_evidence": "1 330 mL dan 875 mL.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L094",
+      "year": 3,
+      "lesson": 94,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Mendarab isi padu dengan nombor satu digit",
+      "volume": 2,
+      "pages": "76–77",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan isi padu cecair dengan nombor satu digit dalam liter dan mililiter."
+        }
+      ],
+      "source_model": "Pamerkan empat botol 250 mL. Tunjuk bahawa mL dikekalkan apabila mendarab bilangan botol.",
+      "source_pbd_task": "Kira isi padu 3 bekas 350 mL dan 4 bekas 2 L. Tulis unit untuk kedua-dua hasil.",
+      "source_evidence": "1 050 mL dan 8 L; 1 L 50 mL juga setara bagi item pertama.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L095",
+      "year": 3,
+      "lesson": 95,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Membahagi isi padu kepada bahagian sama",
+      "volume": 2,
+      "pages": "78–79",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan isi padu cecair dengan nombor satu digit dalam liter dan mililiter."
+        }
+      ],
+      "source_model": "Pamerkan jumlah 720 mL dalam jag. Bahagikan secara lukisan kepada empat cawan sama isi.",
+      "source_pbd_task": "Kira 900 mL ÷ 5 dan 14 L ÷ 7. Minta satu semakan songsang.",
+      "source_evidence": "180 mL dan 2 L; contohnya 180 mL × 5 = 900 mL.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L096",
+      "year": 3,
+      "lesson": 96,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Memilih darab atau bahagi bagi ukuran jisim",
+      "volume": 2,
+      "pages": "66–69, 80–82",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran jisim dengan nombor satu digit dalam kilogram dan gram."
+        }
+      ],
+      "source_model": "Bandingkan enam bungkusan 400 g dengan 2 400 g yang dibahagi kepada enam. Hubungkan kedua-dua cerita.",
+      "source_pbd_task": "Kira jisim tujuh paket 250 g dan jisim setiap satu daripada lima paket dengan jumlah 2 250 g.",
+      "source_evidence": "1 750 g dan 450 g setiap paket.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L097",
+      "year": 3,
+      "lesson": 97,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Mewakilkan perubahan panjang dalam cerita",
+      "volume": 2,
+      "pages": "52–55, 81–82",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Modelkan pita 390 cm yang dipotong 85 cm dan 40 cm. Bezakan panjang awal daripada bahagian dipotong.",
+      "source_pbd_task": "Tanya baki tali 550 cm selepas 120 cm dan 45 cm dipotong, serta jumlah jalur 120 cm dan 185 cm.",
+      "source_evidence": "385 cm dan 305 cm.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L098",
+      "year": 3,
+      "lesson": 98,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Menyelesaikan situasi darab dan bahagi panjang",
+      "volume": 2,
+      "pages": "56–59, 81–82",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan meter dan sentimeter."
+        }
+      ],
+      "source_model": "Gunakan reben 420 cm dibahagi sama panjang dan alternatif tiga reben 140 cm. Minta murid jelaskan kuantiti yang dicari.",
+      "source_pbd_task": "Kira panjang setiap bahagian jika 810 cm dibahagi kepada sembilan, dan panjang lima jalur 165 cm.",
+      "source_evidence": "90 cm setiap bahagian dan 825 cm.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L099",
+      "year": 3,
+      "lesson": 99,
+      "unit": 6,
+      "unit_title": "Ukuran dan sukatan",
+      "title": "Mengira jumlah atau baki isi padu daripada sukatan",
+      "volume": 2,
+      "pages": "72–75, 81–82",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "source_model": "Tunjukkan bekas 1 400 mL dan dua tuangan keluar 300 mL dan 175 mL. Catat kedua-dua bacaan selepas tuangan.",
+      "source_pbd_task": "Tanya baki 1 250 mL selepas digunakan 275 mL dan 150 mL; jumlahkan pula 420 mL, 380 mL dan 125 mL.",
+      "source_evidence": "825 mL dan 925 mL.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L100",
+      "year": 3,
+      "lesson": 100,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Mengenal tiga jenis prisma",
+      "volume": 2,
+      "pages": "85–88",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.1",
+          "text": "Mengenal prisma segi empat sama, prisma segi empat tepat dan prisma segi tiga."
+        }
+      ],
+      "source_model": "Pamerkan prisma segi empat sama, prisma segi empat tepat dan prisma segi tiga. Pusing model untuk melihat pasangan tapak.",
+      "source_pbd_task": "Namakan tiga model berkedudukan berbeza dan tunjuk salah satu daripada dua tapak bagi setiap model.",
+      "source_evidence": "Nama bergantung pada bentuk tapak yang ditanda, dengan dua muka tapak sepadan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L101",
+      "year": 3,
+      "lesson": 101,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Membanding bilangan bucu dan tepi prisma",
+      "volume": 2,
+      "pages": "85–88",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.2",
+          "text": "Menyatakan ciri prisma segi empat sama, prisma segi empat tepat dan prisma segi tiga berdasarkan permukaan, tapak (base), bucu (vertex) dan tepi (edge)."
+        }
+      ],
+      "source_model": "Guna prisma segi tiga dan prisma segi empat tepat. Tanda setiap bucu dengan pelekat dan jejak tepi sekali sahaja.",
+      "source_pbd_task": "Nyatakan bilangan bucu dan tepi bagi kedua-dua prisma. Tunjukkan cara mengelak pengiraan dua kali.",
+      "source_evidence": "Prisma segi tiga 6 bucu dan 9 tepi; prisma segi empat tepat 8 bucu dan 12 tepi.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L102",
+      "year": 3,
+      "lesson": 102,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Membezakan prisma dan bukan prisma",
+      "volume": 2,
+      "pages": "85–88",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.3",
+          "text": "Membandingkan prisma dan bukan prisma berdasarkan permukaan, tapak, bucu dan tepi."
+        }
+      ],
+      "source_model": "Bandingkan model prisma segi tiga dengan piramid tapak segi tiga. Semak bilangan tapak serupa dan sama ada bentuk tirus.",
+      "source_pbd_task": "Kelaskan kuboid, piramid segi empat sama dan prisma segi tiga. Beri satu alasan bagi kategori bukan prisma.",
+      "source_evidence": "Kuboid dan prisma segi tiga ialah prisma; piramid menirus ke satu puncak.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L103",
+      "year": 3,
+      "lesson": 103,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Membezakan empat poligon sekata",
+      "volume": 2,
+      "pages": "89–90",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk poligon sekata"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.1",
+          "text": "Mengenal pasti bentuk poligon sekata bagi pentagon, heksagon, heptagon dan oktagon."
+        }
+      ],
+      "source_model": "Pamerkan pentagon, heksagon, heptagon dan oktagon sekata yang diputar. Kira sisi dari titik mula yang ditanda.",
+      "source_pbd_task": "Padankan empat kad bentuk sekata yang mempunyai 5, 6, 7 dan 8 sisi dengan namanya. Tunjuk ciri satu kad.",
+      "source_evidence": "Pentagon, heksagon, heptagon dan oktagon; bentuk sekata mempunyai sisi sama panjang dan sudut sama besar.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L104",
+      "year": 3,
+      "lesson": 104,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Membina pola menggunakan poligon sekata",
+      "volume": 2,
+      "pages": "89–91",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk poligon sekata"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.2",
+          "text": "Menghasilkan corak berasaskan bentuk poligon sekata."
+        }
+      ],
+      "source_model": "Gunakan heksagon dan pentagon sekata sebagai dua kad berlainan. Bentuk pola AAB dan minta murid mengenal satu kumpulan ulangan.",
+      "source_pbd_task": "Cipta dua ulangan pola heksagon–pentagon–pentagon. Kemudian sambung pola tiga jenis kad yang dibekalkan.",
+      "source_evidence": "Dua kumpulan ulangan yang tepat; sambungan mengekalkan susunan pola yang diberikan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L105",
+      "year": 3,
+      "lesson": 105,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Menguji garisan sebagai paksi simetri",
+      "volume": 2,
+      "pages": "92–93",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "7.3",
+          "text": "Paksi simetri"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.3.1",
+          "text": "Mengenal pasti dan melukis paksi simetri."
+        }
+      ],
+      "source_model": "Lipat segi empat sama mengikut dua garis tengah serta dua pepenjuru. Banding dengan semakan pada segi empat tepat.",
+      "source_pbd_task": "Lukis semua paksi bagi segi empat sama dan segi empat tepat bukan segi empat sama. Semak dengan lipatan.",
+      "source_evidence": "Empat paksi dan dua paksi, dengan bahagian bertindih apabila dilipat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L106",
+      "year": 3,
+      "lesson": 106,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Mengelaskan objek harian melalui model bentuk",
+      "volume": 2,
+      "pages": "85–88, 94–95",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.3",
+          "text": "Membandingkan prisma dan bukan prisma berdasarkan permukaan, tapak, bucu dan tepi."
+        }
+      ],
+      "source_model": "Banding model kotak berbentuk prisma dengan piramid hiasan menggunakan kad tapak serta jadual ciri.",
+      "source_pbd_task": "Kelaskan model kotak kasut, khemah berbentuk prisma segi tiga dan piramid kecil. Nyatakan tapak yang menyokong keputusan.",
+      "source_evidence": "Dua model pertama prisma; piramid bukan prisma kerana tiada pasangan tapak serupa yang selari.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L107",
+      "year": 3,
+      "lesson": 107,
+      "unit": 7,
+      "unit_title": "Bentuk",
+      "title": "Mengenal dan melukis paksi simetri",
+      "volume": 2,
+      "pages": "92–95",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "7.3",
+          "text": "Paksi simetri"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.3.1",
+          "text": "Mengenal pasti dan melukis paksi simetri."
+        }
+      ],
+      "source_model": "Lipat model segi empat tepat bukan segi empat sama pada garisan tengah. Uji pepenjuru dan tunjuk sisi yang tidak bertindih.",
+      "source_pbd_task": "Lukis paksi simetri pada segi empat tepat dan segi tiga sama kaki bukan sama sisi. Uji melalui lipatan.",
+      "source_evidence": "Segi empat tepat mempunyai dua paksi melalui titik tengah sisi; segi tiga sama kaki mempunyai satu paksi melalui puncak dan tengah tapak.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L108",
+      "year": 3,
+      "lesson": 108,
+      "unit": 8,
+      "unit_title": "Kedudukan",
+      "title": "Menjelaskan kedudukan berbanding titik rujukan",
+      "volume": 2,
+      "pages": "97–100",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.1",
+          "text": "Mengenal pasti kedudukan objek berdasarkan titik rujukan dengan menggunakan ayat yang sesuai."
+        }
+      ],
+      "source_model": "Letak buku sebagai titik rujukan dan penanda pada dua petak ke kanan serta satu ke atas. Ulang dengan posisi kiri dan bawah.",
+      "source_pbd_task": "Beri grid dengan titik rujukan baharu. Minta tulis kedudukan dua objek menggunakan bilangan langkah dan arah.",
+      "source_evidence": "Terima keterangan tepat bagi kedua-dua arah dan bilangan langkah pada grid.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L109",
+      "year": 3,
+      "lesson": 109,
+      "unit": 8,
+      "unit_title": "Kedudukan",
+      "title": "Menamakan objek daripada kedudukan pada paksi",
+      "volume": 2,
+      "pages": "97–102",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.2",
+          "text": "Mengenal pasti objek berdasarkan kedudukan pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "source_model": "Gunakan grid dengan buku di (2,3), pensel di (4,1) dan beg di (1,4). Bergerak mengufuk dahulu dan kemudian mencancang.",
+      "source_pbd_task": "Pada grid contoh, nyatakan objek di (4,1), (1,4) dan (2,3). Terangkan arah bagi satu pasangan.",
+      "source_evidence": "Pensel, beg dan buku. Nombor pertama mengufuk.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L110",
+      "year": 3,
+      "lesson": 110,
+      "unit": 8,
+      "unit_title": "Kedudukan",
+      "title": "Menentukan lokasi dengan membaca dua paksi",
+      "volume": 2,
+      "pages": "101–102",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.3",
+          "text": "Menentukan kedudukan objek pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "source_model": "Guna grid sukuan pertama. Letakkan penanda (2,5) dan banding dengan (5,2) tanpa menukar titik asal.",
+      "source_pbd_task": "Plot (1,4), (4,1) dan (3,3). Sebut arah dan bilangan langkah untuk satu titik.",
+      "source_evidence": "Tiga titik diplot dengan bacaan mengufuk dahulu; titik pertama dan kedua tidak bertindih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L111",
+      "year": 3,
+      "lesson": 111,
+      "unit": 8,
+      "unit_title": "Kedudukan",
+      "title": "Membetulkan kedudukan yang paksi tertukar",
+      "volume": 2,
+      "pages": "101–104",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.3",
+          "text": "Menentukan kedudukan objek pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "source_model": "Letak satu kad pada (2,4) tetapi tulis (4,2). Murid tentukan bahagian catatan yang perlu dibetulkan.",
+      "source_pbd_task": "Beri dua kedudukan pada grid, (1,5) dan (4,3), dengan label salah tertukar. Tulis label betul dan plot (2,3) pada grid kosong.",
+      "source_evidence": "(1,5), (4,3) dan satu titik tepat pada (2,3).",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L112",
+      "year": 3,
+      "lesson": 112,
+      "unit": 8,
+      "unit_title": "Kedudukan",
+      "title": "Menentukan kedudukan objek pada grid",
+      "volume": 2,
+      "pages": "101–104",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.3",
+          "text": "Menentukan kedudukan objek pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "source_model": "Letak tiga kad pada grid dengan permulaan (0,0). Tunjukkan cara membaca mendatar dahulu daripada kedudukan bintang di (1,2).",
+      "source_pbd_task": "Pada grid, letakkan kunci di (3,4) dan botol di (4,2). Minta murid tulis pasangan kedudukan bagi kedua-duanya dengan memerhatikan arah.",
+      "source_evidence": "(3,4) dan (4,2). Setiap jawapan bermula dari titik rujukan sama dan mendahulukan paksi mengufuk.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L113",
+      "year": 3,
+      "lesson": 113,
+      "unit": 9,
+      "unit_title": "Data",
+      "title": "Mengumpul dan mengelas data satu respons seorang",
+      "volume": 2,
+      "pages": "107–108",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "9.1",
+          "text": "Mengumpul, mengelas dan menyusun data"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.1.1",
+          "text": "Mengumpul, mengelas dan menyusun data berdasarkan situasi harian."
+        }
+      ],
+      "source_model": "Gunakan kad pilihan haiwan tanpa nama. Serlahkan kesan mengira satu kad dua kali terhadap jumlah.",
+      "source_pbd_task": "Kelaskan data kucing, ikan, kucing, arnab, ikan, kucing dan arnab ke dalam jadual gundal. Semak jumlah.",
+      "source_evidence": "Kucing 3, ikan 2 dan arnab 2; jumlah 7 data.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L114",
+      "year": 3,
+      "lesson": 114,
+      "unit": 9,
+      "unit_title": "Data",
+      "title": "Membaca maklumat daripada carta pai",
+      "volume": 2,
+      "pages": "109",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta pai."
+        }
+      ],
+      "source_model": "Paparkan carta pai pilihan aktiviti: membaca 1/2, melukis 1/4 dan bermain 1/4. Padankan warna petunjuk dengan kategori.",
+      "source_pbd_task": "Tanya kategori paling ramai dan dua kategori sama ramai pada carta dengan membaca petunjuk. Minta jelaskan satu jawapan.",
+      "source_evidence": "Membaca paling ramai; melukis dan bermain sama ramai.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L115",
+      "year": 3,
+      "lesson": 115,
+      "unit": 9,
+      "unit_title": "Data",
+      "title": "Menyemak data yang sama pada tiga perwakilan",
+      "volume": 2,
+      "pages": "110–112",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.2",
+          "text": "Membuat perkaitan antara piktograf, carta palang dan carta pai bagi mewakili suatu maklumat."
+        }
+      ],
+      "source_model": "Beri data 12 respons: teh 6, susu 3, air 3. Bina piktograf satu simbol satu respons, palang mengikut bilangan dan pai sektor separuh/suku.",
+      "source_pbd_task": "Padankan sebuah piktograf dengan carta palang dan pai yang menggunakan data sama. Kenal pasti satu carta yang menukar teh daripada 6 kepada 5.",
+      "source_evidence": "Padanan menggunakan 6, 3, 3. Carta 5, 3, 3 tidak sepadan dengan jumlah asal.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L116",
+      "year": 3,
+      "lesson": 116,
+      "unit": 9,
+      "unit_title": "Data",
+      "title": "Membaca dan membandingkan bahagian carta pai",
+      "volume": 2,
+      "pages": "109, 113, 115",
+      "minutes": 60,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta pai."
+        }
+      ],
+      "source_model": "Paparkan carta pai warna: merah separuh, biru satu perempat dan hijau satu perempat, dengan petunjuk jelas.",
+      "source_pbd_task": "Namakan kategori paling ramai dan dua kategori sama ramai, kemudian bandingkan merah dan hijau tanpa menukar petunjuk.",
+      "source_evidence": "Merah paling ramai; biru dan hijau sama ramai; merah dua kali bahagian hijau.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L117",
+      "year": 3,
+      "lesson": 117,
+      "unit": 9,
+      "unit_title": "Data",
+      "title": "Memadankan piktograf, carta palang dan carta pai",
+      "volume": 2,
+      "pages": "110–112, 114",
+      "minutes": 30,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.2",
+          "text": "Membuat perkaitan antara piktograf, carta palang dan carta pai bagi mewakili suatu maklumat."
+        }
+      ],
+      "source_model": "Gunakan lapan respons: bola 4, larian 2 dan badminton 2. Padankan satu simbol, satu unit tinggi palang dan satu sektor kepada satu respons.",
+      "source_pbd_task": "Beri piktograf dengan larian 4, bola 3 dan badminton 1. Murid padankan carta palang yang betul dan lorek carta pai lapan sektor.",
+      "source_evidence": "Larian 4, bola 3 dan badminton 1 pada ketiga-tiga perwakilan. Murid memadankan setiap simbol dengan satu sektor.",
+      "ready": false
+    }
+  ]
+}
