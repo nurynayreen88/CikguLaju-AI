@@ -7,7 +7,6 @@ from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_
 from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
 from web_v1_sessions import verify_session_ticket
 from web.math_sk_5p_candidate_selection import select_candidate
-from web.math_sk_5p_candidate_render import render_selected, locked_source
 from web.math_sk_5p_release import is_released, FLAG
 import os
 
@@ -65,6 +64,7 @@ def create_blueprint(*,published=False):
             if published and not is_released(int(y),request.args["lesson"]):
                 return error(404,"MATH_SK_5P_UNAVAILABLE")
             row=select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
+            from web.math_sk_5p_candidate_render import locked_source
             locked_source(row)
         except Exception:
             return error(503,"RPH_SOURCE_UNAVAILABLE")
@@ -100,6 +100,7 @@ def create_blueprint(*,published=False):
             if published and not is_released(year,payload["lesson"]):
                 return error(404,"MATH_SK_5P_UNAVAILABLE")
             row=select_candidate(year,"MATH",payload["unit"],payload["lesson"])
+            from web.math_sk_5p_candidate_render import render_selected
             output=render_selected(row,fmt,{k:payload[k] for k in EXTRA_FIELDS if k in payload},published=published)
             if not isinstance(output,bytes) or not 1000 <= len(output) <= 15*1024*1024 or not output.startswith(b"%PDF-" if fmt=="pdf" else b"PK\x03\x04"):
                 raise ValueError("Empty document")
