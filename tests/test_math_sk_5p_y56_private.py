@@ -30,6 +30,28 @@ class PrivateBankTest(unittest.TestCase):
             counts[item["year"],item["duration_minutes"]]=counts.get((item["year"],item["duration_minutes"]),0)+1
         self.assertEqual(counts,{(5,30):42,(5,60):75,(6,30):42,(6,60):75})
 
+    def test_pedagogy_overlay(self):
+        edits=bank.pedagogy_overlay()
+        self.assertEqual(len(edits),36)
+        changed=set()
+        for lesson in sorted(bank.IDS):
+            source,base,item=bank.candidate(lesson)
+            source2,revised,item2=bank.revised_candidate(lesson)
+            self.assertEqual(source,source2)
+            self.assertEqual(item,item2)
+            self.assertEqual(base["source_sha256"],revised["source_sha256"])
+            self.assertEqual(base["phases"]["evaluation"],revised["phases"]["evaluation"])
+            for phase,original in base["phases"].items():
+                edit=edits.get((lesson,phase))
+                if edit:
+                    self.assertTrue(original.endswith(edit["original"]))
+                    self.assertTrue(revised["phases"][phase].endswith(edit["revised"]))
+                    self.assertNotEqual(original,revised["phases"][phase])
+                    changed.add(lesson)
+                else:
+                    self.assertEqual(original,revised["phases"][phase])
+        self.assertEqual(len(changed),21)
+
     def test_reviewed_teacher_evidence(self):
         reviews=bank.evidence_overlay()
         self.assertEqual(len(reviews),6)
