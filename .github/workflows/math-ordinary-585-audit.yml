@@ -1,0 +1,39 @@
+name: Mathematics ordinary RPH 585 exact native print audit
+on:
+  pull_request:
+    paths:
+      - 'tools/audit_math_ordinary_585_20261130.py'
+      - '.github/workflows/math-ordinary-585-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [2, 3, 4, 5, 6]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ca403698362ceddc850b0ac8f0aab758920bd48
+          path: qa_native
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation fonts-dejavu-core
+          pip install python-docx pymupdf reportlab flask requests
+      - run: |
+          cd qa_native
+          PYTHONPATH=. python ../tools/audit_math_ordinary_585_20261130.py --year ${{ matrix.year }} --output ../qa_ordinary
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: math-ordinary-y${{ matrix.year }}-audit
+          path: qa_ordinary/
+          if-no-files-found: warn
+          retention-days: 7
