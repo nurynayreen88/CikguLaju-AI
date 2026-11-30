@@ -124,3 +124,9 @@
 - Bucket Supabase `cikgulaju-materials` disahkan PRIVATE; belum ada objek RPT Word English, jadi jangan buka butang Word English atau dakwa sudah tersedia untuk pengguna berbayar.
 - Amaran: repositori `CikguLaju-AI` diketahui PUBLIC. Sekatan endpoint Word berbayar bukan perlindungan jika fail Word masih boleh diakses secara langsung daripada GitHub. Lima Word BM KSSR terdahulu berada dalam repositori awam dan memerlukan penghijrahan storan PRIVATE serta remedi sejarah Git.
 - Fail Word English tidak diterbitkan sehingga sumber, kawalan akses private, dan ujian muat turun berbayar disahkan. Perlindungan regression dalam tests/test_rpt_english_private_word_qa_20261123.py.
+
+### 2026-11-30 — RPT KP2027 Tahun 1 empat subjek
+
+**HOLD.** Pemetaan sumber Bahasa Inggeris SK, Bahasa Arab, Pendidikan Moral dan Pendidikan Islam direkodkan dengan SHA-256 DK, halaman PDF dan agihan Kumpulan A/B. Semakan setempat meliputi kesemua 125 kod SP yang berkenaan dan struktur lima lajur pada templat gabungan BM SK #1269. Fail Word dan PDF semakan disimpan dalam Drive.
+
+Sebelum penerbitan: semak padanan bahan buku teks dan buku aktiviti, indikator PBD setiap PdP, agihan waktu dan cuti negeri, serta bezakan entri Pendidikan Islam yang telah wujud. Integrasi perlu menggunakan storan Word terlindung dan ujian muat turun Web dengan profil berbayar serta profil biasa. Status Web dan Telegram: BELUM DISAHKAN.
