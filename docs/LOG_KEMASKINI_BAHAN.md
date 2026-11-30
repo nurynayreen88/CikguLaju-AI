@@ -130,3 +130,16 @@
 **HOLD.** Pemetaan sumber Bahasa Inggeris SK, Bahasa Arab, Pendidikan Moral dan Pendidikan Islam direkodkan dengan SHA-256 DK, halaman PDF dan agihan Kumpulan A/B. Semakan setempat meliputi kesemua 125 kod SP yang berkenaan dan struktur lima lajur pada templat gabungan BM SK #1269. Fail Word dan PDF semakan disimpan dalam Drive.
 
 Sebelum penerbitan: semak padanan bahan buku teks dan buku aktiviti, indikator PBD setiap PdP, agihan waktu dan cuti negeri, serta bezakan entri Pendidikan Islam yang telah wujud. Integrasi perlu menggunakan storan Word terlindung dan ujian muat turun Web dengan profil berbayar serta profil biasa. Status Web dan Telegram: BELUM DISAHKAN.
+
+#### Agihan waktu dipersetujui pemilik — 30 November 2026
+
+Gunakan satu waktu 30 minit. Agihan ini sudah sepadan dengan draf RPT bagi minggu PdP penuh.
+
+| Subjek Tahun 1 SK | Waktu seminggu | Agihan RPT | Rujukan |
+| --- | ---: | --- | --- |
+| Bahasa Inggeris SK | 8 | 4 Lesson × 60 minit, boleh dipecah kepada 2 × 30 minit setiap Lesson | Jadual Perincian Masa Mingguan Tahap 1 yang dikongsi, diterima sebagai asas perancangan oleh pemilik |
+| Bahasa Arab | 3 | 3 PdP × 30 minit | Dokumen Kurikulum, hlm. bercetak 16 |
+| Pendidikan Moral | 6 | 3 PdP × 60 minit | Dokumen Kurikulum, hlm. bercetak 15 |
+| Pendidikan Islam | 6 | 3 PdP × 60 minit | Dokumen Kurikulum, hlm. bercetak 15 |
+
+Kelulusan ini meliputi kadar minggu penuh. Jumlah tahunan perlu dikira mengikut slot tersedia dalam takwim Kumpulan A dan B selepas cuti dan pentaksiran. Status penerbitan kekal HOLD.
