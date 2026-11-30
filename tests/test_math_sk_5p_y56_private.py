@@ -30,6 +30,18 @@ class PrivateBankTest(unittest.TestCase):
             counts[item["year"],item["duration_minutes"]]=counts.get((item["year"],item["duration_minutes"]),0)+1
         self.assertEqual(counts,{(5,30):42,(5,60):75,(6,30):42,(6,60):75})
 
+    def test_reviewed_teacher_evidence(self):
+        reviews=bank.evidence_overlay()
+        self.assertEqual(len(reviews),6)
+        for lesson,review in reviews.items():
+            source,companion,item=bank.candidate(lesson)
+            self.assertEqual(item["teacher_evidence"],review["reviewed_evidence"])
+            self.assertFalse(item["ready"])
+        self.assertIn("persepuluh",bank.candidate("SK27-MATH-Y5-L032")[2]["teacher_evidence"])
+        self.assertIn("pulangan",bank.candidate("SK27-MATH-Y5-L049")[2]["teacher_evidence"])
+        self.assertIn("melebihi 1",bank.candidate("SK27-MATH-Y6-L032")[2]["teacher_evidence"])
+        self.assertIn("Premium:",bank.candidate("SK27-MATH-Y6-L053")[2]["teacher_evidence"])
+
     def test_private_personalization(self):
         for year in (5,6):
             for minutes in (30,60):
