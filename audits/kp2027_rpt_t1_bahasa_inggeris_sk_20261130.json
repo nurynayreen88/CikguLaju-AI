@@ -7,122 +7,170 @@
     "1.1.1": {
       "pdf_page": 37,
       "statement": "Recognise a limited range of high-frequency target language phonemes.",
-      "activity": "Listen to a model and point to the picture with the target sound."
+      "activity": "Listen to a model and point to the picture with the target sound.",
+      "content_topic_code": "1.1",
+      "content_topic": "Recognise target language sounds"
     },
     "2.1.1": {
       "pdf_page": 43,
       "statement": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
-      "activity": "Use picture prompts to share short phrases about yourself."
+      "activity": "Use picture prompts to share short phrases about yourself.",
+      "content_topic_code": "2.1",
+      "content_topic": "Describe experiences in monologue"
     },
     "3.1.1": {
       "pdf_page": 47,
       "statement": "Recognise the shapes of the letters in the alphabet.",
-      "activity": "Match letter shapes and identify the letter among look-alikes."
+      "activity": "Match letter shapes and identify the letter among look-alikes.",
+      "content_topic_code": "3.1",
+      "content_topic": "Recognise words by using knowledge of the sounds of letters"
     },
     "4.1.1": {
       "pdf_page": 53,
       "statement": "Prewriting skill: Demonstrate fine motor control with appropriate posture and pencil hold grip while drawing lines and patterns.",
-      "activity": "Trace and draw a line pattern with suitable posture and pencil grip."
+      "activity": "Trace and draw a line pattern with suitable posture and pencil grip.",
+      "content_topic_code": "4.1",
+      "content_topic": "Form letters and words in neat legible print"
     },
     "3.1.2": {
       "pdf_page": 47,
       "statement": "Recognise and sound out with support initial, medial and final sounds in a word.",
-      "activity": "Sound out and locate the target sound in a short word."
+      "activity": "Sound out and locate the target sound in a short word.",
+      "content_topic_code": "3.1",
+      "content_topic": "Recognise words by using knowledge of the sounds of letters"
     },
     "4.1.2": {
       "pdf_page": 53,
       "statement": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
-      "activity": "Form, copy and space letters or familiar words on a ruled strip."
+      "activity": "Form, copy and space letters or familiar words on a ruled strip.",
+      "content_topic_code": "4.1",
+      "content_topic": "Form letters and words in neat legible print"
     },
     "1.2.1": {
       "pdf_page": 37,
       "statement": "Recognise words, names and numbers that they already know in short, simple recordings, delivered very slowly and clearly.",
-      "activity": "Identify familiar names, words or numbers in a short recording or live model."
+      "activity": "Identify familiar names, words or numbers in a short recording or live model.",
+      "content_topic_code": "1.2",
+      "content_topic": "Understand meaning in a variety of contexts"
     },
     "3.1.3": {
       "pdf_page": 47,
       "statement": "Blend phonemes (CVC, CCVC).",
-      "activity": "Blend a row of phoneme cards to read a CVC or CCVC word."
+      "activity": "Blend a row of phoneme cards to read a CVC or CCVC word.",
+      "content_topic_code": "3.1",
+      "content_topic": "Recognise words by using knowledge of the sounds of letters"
     },
     "2.2.1": {
       "pdf_page": 43,
       "statement": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
-      "activity": "Practise basic greetings, thanks and apologising in a paired exchange."
+      "activity": "Practise basic greetings, thanks and apologising in a paired exchange.",
+      "content_topic_code": "2.2",
+      "content_topic": "Engage in conversation and informal discussion"
     },
     "3.1.4": {
       "pdf_page": 47,
       "statement": "Segment phonemes (CVC, CCVC).",
-      "activity": "Move one counter for each phoneme in a CVC or CCVC word."
+      "activity": "Move one counter for each phoneme in a CVC or CCVC word.",
+      "content_topic_code": "3.1",
+      "content_topic": "Recognise words by using knowledge of the sounds of letters"
     },
     "4.2.1": {
       "pdf_page": 53,
       "statement": "Use capital letters in personal and place names.",
-      "activity": "Edit capitals in personal names or names of places."
+      "activity": "Edit capitals in personal names or names of places.",
+      "content_topic_code": "4.2",
+      "content_topic": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
     },
     "1.2.2": {
       "pdf_page": 37,
       "statement": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
-      "activity": "Follow a slow one-step classroom instruction and show the action."
+      "activity": "Follow a slow one-step classroom instruction and show the action.",
+      "content_topic_code": "1.2",
+      "content_topic": "Understand meaning in a variety of contexts"
     },
     "3.2.1": {
       "pdf_page": 47,
       "statement": "Find information about places, times and prices on posters, flyers and notices.",
-      "activity": "Find a place, time or price on an illustrated notice, flyer or poster."
+      "activity": "Find a place, time or price on an illustrated notice, flyer or poster.",
+      "content_topic_code": "3.2",
+      "content_topic": "Reading for orientation and for information, and reading correspondence"
     },
     "2.2.2": {
       "pdf_page": 43,
       "statement": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
-      "activity": "Ask a partner a simple question about a routine and report their answer."
+      "activity": "Ask a partner a simple question about a routine and report their answer.",
+      "content_topic_code": "2.2",
+      "content_topic": "Engage in conversation and informal discussion"
     },
     "4.2.2": {
       "pdf_page": 53,
       "statement": "Spell familiar high-frequency words.",
-      "activity": "Build and check familiar spellings using a look-cover-write check."
+      "activity": "Build and check familiar spellings using a look-cover-write check.",
+      "content_topic_code": "4.2",
+      "content_topic": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
     },
     "3.2.2": {
       "pdf_page": 47,
       "statement": "Understand the simplest informational material with illustrations.",
-      "activity": "Use an illustration to answer a question about an information card."
+      "activity": "Use an illustration to answer a question about an information card.",
+      "content_topic_code": "3.2",
+      "content_topic": "Reading for orientation and for information, and reading correspondence"
     },
     "1.2.3": {
       "pdf_page": 37,
       "statement": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
-      "activity": "Choose a picture or short response after hearing a supported question."
+      "activity": "Choose a picture or short response after hearing a supported question.",
+      "content_topic_code": "1.2",
+      "content_topic": "Understand meaning in a variety of contexts"
     },
     "3.2.3": {
       "pdf_page": 47,
       "statement": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
-      "activity": "Read a simple invitation and identify its event."
+      "activity": "Read a simple invitation and identify its event.",
+      "content_topic_code": "3.2",
+      "content_topic": "Reading for orientation and for information, and reading correspondence"
     },
     "4.2.3": {
       "pdf_page": 53,
       "statement": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
-      "activity": "Write a one-clause message using a supported sentence frame."
+      "activity": "Write a one-clause message using a supported sentence frame.",
+      "content_topic_code": "4.2",
+      "content_topic": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
     },
     "2.4.1": {
       "pdf_page": 43,
       "statement": "Indicate with simple words or gestures that they do not understand.",
-      "activity": "Use a gesture or a simple phrase to show that you need help understanding."
+      "activity": "Use a gesture or a simple phrase to show that you need help understanding.",
+      "content_topic_code": "2.4",
+      "content_topic": "Use appropriate speaking strategies"
     },
     "3.3.1": {
       "pdf_page": 48,
       "statement": "Deduce the meaning of a word from an accompanying picture or icon.",
-      "activity": "Use a nearby icon or picture to infer the meaning of a word."
+      "activity": "Use a nearby icon or picture to infer the meaning of a word.",
+      "content_topic_code": "3.3",
+      "content_topic": "Use appropriate reading strategies"
     },
     "1.3.1": {
       "pdf_page": 38,
       "statement": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
-      "activity": "Use a picture or gesture to infer one unfamiliar word."
+      "activity": "Use a picture or gesture to infer one unfamiliar word.",
+      "content_topic_code": "1.3",
+      "content_topic": "Use appropriate listening strategies"
     },
     "4.3.3": {
       "pdf_page": 54,
       "statement": "Convey basic personal information in short phrases and sentences.",
-      "activity": "Write basic personal information on a short profile card."
+      "activity": "Write basic personal information on a short profile card.",
+      "content_topic_code": "4.3",
+      "content_topic": "Produce creative texts, essays and correspondence"
     },
     "3.3.2": {
       "pdf_page": 48,
       "statement": "Use a simple picture dictionary to find, list and categorise words.",
-      "activity": "Find a word in a picture dictionary and group it by category."
+      "activity": "Find a word in a picture dictionary and group it by category.",
+      "content_topic_code": "3.3",
+      "content_topic": "Use appropriate reading strategies"
     }
   },
   "calendar": {
@@ -887,5 +935,20 @@
         ]
       }
     ]
-  }
+  },
+  "content_topics": {
+    "1.1": "Recognise target language sounds",
+    "2.1": "Describe experiences in monologue",
+    "3.1": "Recognise words by using knowledge of the sounds of letters",
+    "4.1": "Form letters and words in neat legible print",
+    "1.2": "Understand meaning in a variety of contexts",
+    "2.2": "Engage in conversation and informal discussion",
+    "4.2": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation",
+    "3.2": "Reading for orientation and for information, and reading correspondence",
+    "2.4": "Use appropriate speaking strategies",
+    "3.3": "Use appropriate reading strategies",
+    "1.3": "Use appropriate listening strategies",
+    "4.3": "Produce creative texts, essays and correspondence"
+  },
+  "calendar_adjustment_note": "Preserve lesson order and all learning standards; reschedule sessions affected by state holidays to available teaching days, subject to school timetable. State-specific audit remains authoritative; no automatic changes to the planned dates."
 }
