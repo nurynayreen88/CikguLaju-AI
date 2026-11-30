@@ -1,0 +1,2347 @@
+{
+  "schema": "math-sk-y5-y6-5p-objective-overlay-v1",
+  "status": "QA_HOLD",
+  "notes": "Draft objectives aligned to lesson titles and measurable criteria; native SK/SP alignment and academic review remain mandatory. Original batches unchanged.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L001",
+      "year": 5,
+      "lesson": 1,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat baca dan tulis nombor hingga satu juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Menulis satu nombor dalam perkataan, satu dalam angka dan membaca kedua-duanya tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L002",
+      "year": 5,
+      "lesson": 2,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan nilai tempat dan nilai digit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Cerakinan, nilai tempat dan nilai digit 7 serta tertib tiga nombor tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L003",
+      "year": 5,
+      "lesson": 3,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti nombor perdana hingga 100 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Memilih kedua-dua nombor perdana, menyenaraikan faktor 29 dan memberikan faktor bagi 57 dan 91.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L004",
+      "year": 5,
+      "lesson": 4,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menganggar bilangan menggunakan set rujukan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Anggaran 160 dan beza lapan dengan kiraan sebenar, disertai alasan munasabah.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L005",
+      "year": 5,
+      "lesson": 5,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membundarkan nombor hingga ratus ribu melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga pembundaran tepat serta kedudukan pada garis nombor dijelaskan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L001",
+      "year": 6,
+      "lesson": 1,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat baca dan tulis nombor hingga sepuluh juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Bacaan dan tulisan perkataan 6 208 015 serta angka 9 014 006 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L002",
+      "year": 6,
+      "lesson": 2,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat nyatakan nombor besar daripada data dalam angka dan perkataan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua penukaran dan bacaan tepat dengan sifar pada nilai tempat yang betul.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L003",
+      "year": 6,
+      "lesson": 3,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat wakilkan nombor besar dan sambung pola menaik melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Cerakinan, dua nombor seterusnya serta sela 100 000 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L004",
+      "year": 6,
+      "lesson": 4,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat wakilkan nombor dan lengkapkan pola menurun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Cerakinan, nombor hilang dan penerangan perubahan puluh ribu tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L005",
+      "year": 6,
+      "lesson": 5,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membaca dan menulis pecahan juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua bacaan dan dua tulisan pecahan juta tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L006",
+      "year": 5,
+      "lesson": 6,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat cari nombor asal yang mungkin selepas pembundaran melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Memilih 550 000 dan 649 999 serta menyatakan julat inklusif tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L007",
+      "year": 5,
+      "lesson": 7,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat kenal peraturan pola menaik dan menurun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua peraturan pola dan dua nombor seterusnya tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L008",
+      "year": 5,
+      "lesson": 8,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat lengkapkan pola menaik dan menurun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua nombor hilang dan dua sela tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L009",
+      "year": 5,
+      "lesson": 9,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menambah hingga lima nombor melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah 376 000 dan anggaran ribu yang munasabah dengan langkah pengiraan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L010",
+      "year": 5,
+      "lesson": 10,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tolak dua nombor daripada satu nombor melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki 673 500 dan semakan tambah tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L011",
+      "year": 5,
+      "lesson": 11,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mendarab dengan dua digit, 100 dan 1 000 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil darab dan dua hasil separa tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L012",
+      "year": 5,
+      "lesson": 12,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi dengan dua digit, 100 dan 1 000 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil bahagi dan semakan darab tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L013",
+      "year": 5,
+      "lesson": 13,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan operasi pertama tanpa kurungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil dan operasi pertama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L014",
+      "year": 5,
+      "lesson": 14,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membandingkan operasi dengan dan tanpa kurungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil serta tiga operasi pertama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L015",
+      "year": 5,
+      "lesson": 15,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat cari faktor yang tidak diketahui dalam ayat darab melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua nilai anu dan dua semakan penggantian tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L016",
+      "year": 5,
+      "lesson": 16,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menggunakan bahagi untuk menyemak anu dalam darab melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Nilai p dan q serta satu persamaan songsang tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L017",
+      "year": 5,
+      "lesson": 17,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mencari pembahagi yang tidak diketahui melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua pembahagi dan satu semakan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L018",
+      "year": 5,
+      "lesson": 18,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat cari nombor yang dibahagi dalam ayat bahagi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua nombor asal dan dua semakan bahagi tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L019",
+      "year": 5,
+      "lesson": 19,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mentafsir bilangan bulat daripada jadual melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Nilai tertinggi dan beza 4 509 lawatan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L021",
+      "year": 5,
+      "lesson": 21,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah baki stok yang diagihkan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ayat matematik berturutan dan 200 buku setiap kelas tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L006",
+      "year": 6,
+      "lesson": 6,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membaca pecahan juta dalam nombor bercampur melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua bacaan nombor bercampur juta dan satu tulisan angka tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L009",
+      "year": 6,
+      "lesson": 9,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar perpuluhan juta kepada nombor bulat dan sebaliknya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga penukaran tepat dengan faktor sejuta.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L010",
+      "year": 6,
+      "lesson": 10,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar pecahan juta kepada nombor bulat dan sebaliknya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga penukaran tepat termasuk pecahan dalam bentuk termudah.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L011",
+      "year": 6,
+      "lesson": 11,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira operasi asas melibatkan juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil dalam nombor bulat tepat selepas menyamakan bentuk nombor.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L013",
+      "year": 6,
+      "lesson": 13,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membandingkan turutan operasi dengan kurungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan operasi pertama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L014",
+      "year": 6,
+      "lesson": 14,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mencari anu dalam operasi bergabung melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Nilai n = 0.325 juta serta penggantian tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L015",
+      "year": 6,
+      "lesson": 15,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat kelaskan nombor perdana dan nombor gubahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kelima-lima nombor dikelaskan tepat serta faktor tambahan bagi tiga nombor gubahan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L016",
+      "year": 6,
+      "lesson": 16,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengelaskan nombor mengikut pasangan faktor melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketujuh-tujuh pengelasan tepat dan contoh balas nombor 9 diterangkan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L017",
+      "year": 6,
+      "lesson": 17,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat selesaikan masalah susunan sama banyak menggunakan faktor melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Memilih 42 pek, memberikan dua susunan sah dan menjelaskan faktor 37.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L019",
+      "year": 6,
+      "lesson": 19,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira baki bekalan dalam unit juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki 1.425 juta dan 285 000 pen setiap pusat tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L021",
+      "year": 6,
+      "lesson": 21,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi pecahan wajar dengan nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil bahagi, satu lakaran dan satu semakan darab tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L023",
+      "year": 6,
+      "lesson": 23,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi dua pecahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan pecahan songsang tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L024",
+      "year": 6,
+      "lesson": 24,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat darab perpuluhan dengan model petak melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Rajah petak 0.28, hasil 0.18 dan alasan faktor 0.5 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L026",
+      "year": 6,
+      "lesson": 26,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat semak kewajaran hasil darab perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan perbandingan anggaran munasabah.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L027",
+      "year": 6,
+      "lesson": 27,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat bahagi perpuluhan dan semak melalui darab melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil bahagi dan satu ayat setara tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L020",
+      "year": 5,
+      "lesson": 20,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membandingkan bilangan dalam lingkungan satu juta dalam situasi harian melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Susunan menurun tepat dan alasan nilai tempat betul.",
+      "source_sp_code": "1.9.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L022",
+      "year": 5,
+      "lesson": 22,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah tambah dan bahagi dengan kurungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ayat dengan kurungan dan bilangan buku setiap stor tepat.",
+      "source_sp_code": "1.9.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L026",
+      "year": 5,
+      "lesson": 26,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab pecahan wajar dengan nombor bulat atau pecahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil darab betul dan satu rajah sepadan.",
+      "source_sp_code": "2.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L028",
+      "year": 5,
+      "lesson": 28,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membundarkan perpuluhan kepada tempat yang ditentukan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga pembundaran tepat.",
+      "source_sp_code": "2.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L030",
+      "year": 5,
+      "lesson": 30,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira gabungan tambah dan tolak perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan langkah pertama tepat.",
+      "source_sp_code": "2.2.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L032",
+      "year": 5,
+      "lesson": 32,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab nombor perpuluhan dengan nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil darab dan nilai tempat bagi hasil kedua tepat.",
+      "source_sp_code": "2.2.3",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L034",
+      "year": 5,
+      "lesson": 34,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membahagi nombor perpuluhan dengan nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil bahagi tepat dan semakan darab betul.",
+      "source_sp_code": "2.2.4",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L036",
+      "year": 5,
+      "lesson": 36,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar nombor bercampur kepada peratus dan sebaliknya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua penukaran tepat dan satu perwakilan sepadan.",
+      "source_sp_code": "2.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L038",
+      "year": 5,
+      "lesson": 38,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mencari kuantiti daripada peratus dan sebaliknya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil tepat dengan rujukan 100% betul.",
+      "source_sp_code": "2.3.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L040",
+      "year": 5,
+      "lesson": 40,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah sasaran menggunakan peratus melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kutipan A dan perbezaan dengan B tepat.",
+      "source_sp_code": "2.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L043",
+      "year": 5,
+      "lesson": 43,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira baki melalui tolak berturutan melibatkan wang melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua baki berturutan tepat.",
+      "source_sp_code": "3.1.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L045",
+      "year": 5,
+      "lesson": 45,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab nilai wang dengan nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua harga pesanan tepat dalam format wang.",
+      "source_sp_code": "3.1.3",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L048",
+      "year": 5,
+      "lesson": 48,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira gabungan tambah atau tolak dengan bahagi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil dan dua operasi pertama tepat.",
+      "source_sp_code": "3.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L051",
+      "year": 5,
+      "lesson": 51,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membezakan faedah mudah dengan faedah kompaun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua baki tepat dan perbezaan asas faedah diterangkan.",
+      "source_sp_code": "3.3.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L054",
+      "year": 5,
+      "lesson": 54,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membandingkan pembelian tunai dan pembelian kredit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah kredit, beza harga dan satu ciri pembayaran tepat.",
+      "source_sp_code": "3.4.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L007",
+      "year": 6,
+      "lesson": 7,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membaca dan menulis kuantiti dalam perpuluhan juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga bacaan atau tulisan tepat.",
+      "source_sp_code": "1.1.4",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L008",
+      "year": 6,
+      "lesson": 8,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menulis dan membezakan dua kuantiti hampir sama dalam perpuluhan juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua tulisan dan bacaan tepat.",
+      "source_sp_code": "1.1.4",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L012",
+      "year": 6,
+      "lesson": 12,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira gabungan tambah dan tolak dalam unit juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua jawapan dan langkah perantaraan tepat.",
+      "source_sp_code": "1.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L018",
+      "year": 6,
+      "lesson": 18,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah jumlah daripada pecahan juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah dan beza dalam nombor bulat tepat.",
+      "source_sp_code": "1.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L020",
+      "year": 6,
+      "lesson": 20,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mencari anu dalam masalah sasaran perpuluhan juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Nilai anu dan persamaan semakan tepat.",
+      "source_sp_code": "1.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L022",
+      "year": 6,
+      "lesson": 22,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membahagi nombor bercampur dengan nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil bahagi tepat dengan langkah atau rajah sah.",
+      "source_sp_code": "2.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L025",
+      "year": 6,
+      "lesson": 25,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab dua nombor perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil darab tepat dan satu anggaran munasabah.",
+      "source_sp_code": "2.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L028",
+      "year": 6,
+      "lesson": 28,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membahagi perpuluhan dengan perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan ayat bahagi setara tepat.",
+      "source_sp_code": "2.2.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L030",
+      "year": 6,
+      "lesson": 30,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyemak hasil bahagi perpuluhan dengan darab songsang melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Pembetulan, hasil bahagi kedua dan satu semakan darab tepat.",
+      "source_sp_code": "2.2.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L033",
+      "year": 6,
+      "lesson": 33,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar perpuluhan dan peratus melebihi 100% melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua penukaran dan pembetulan dakwaan tepat.",
+      "source_sp_code": "2.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L036",
+      "year": 6,
+      "lesson": 36,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menambah dan menolak nilai peratus melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua hasil dan satu langkah perantaraan tepat.",
+      "source_sp_code": "2.3.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L039",
+      "year": 6,
+      "lesson": 39,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan peratus daripada kuantiti perpuluhan dan sebaliknya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua jawapan termasuk unit yang berkenaan tepat.",
+      "source_sp_code": "2.3.3",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L041",
+      "year": 6,
+      "lesson": 41,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira gabungan tambah dan darab pecahan menggunakan kurungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan keutamaan operasi tepat.",
+      "source_sp_code": "2.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L043",
+      "year": 6,
+      "lesson": 43,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira operasi gabungan dengan nilai perpuluhan atau pecahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan operasi pertama tepat.",
+      "source_sp_code": "2.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L045",
+      "year": 6,
+      "lesson": 45,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah baki daripada peratus dan pecahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Bilangan baki dan bilangan buku rujukan tepat.",
+      "source_sp_code": "2.5.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L056",
+      "year": 5,
+      "lesson": 56,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah baki belanjawan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki dan persamaan semakan tepat.",
+      "source_sp_code": "3.5.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L058",
+      "year": 5,
+      "lesson": 58,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengira jumlah hari menggunakan kalendar tahun lompat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua tempoh dan sebab perbezaan tepat.",
+      "source_sp_code": "4.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L060",
+      "year": 5,
+      "lesson": 60,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar pecahan dekad dan abad melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga penukaran dan langkah tepat.",
+      "source_sp_code": "4.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L063",
+      "year": 5,
+      "lesson": 63,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menambah dan menolak pecahan dekad serta abad melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil dan nilai perantaraan tepat.",
+      "source_sp_code": "4.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L065",
+      "year": 5,
+      "lesson": 65,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menambah dan menolak perpuluhan dekad serta abad melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil dan unit tepat.",
+      "source_sp_code": "4.3.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L067",
+      "year": 5,
+      "lesson": 67,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah tempoh perjalanan dengan hentian melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua tempoh tepat.",
+      "source_sp_code": "4.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L069",
+      "year": 5,
+      "lesson": 69,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar unit panjang dalam bentuk perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga ukuran dan unit tepat.",
+      "source_sp_code": "5.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L071",
+      "year": 5,
+      "lesson": 71,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar ukuran panjang pecahan antara kilometer dan meter melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua penukaran tepat.",
+      "source_sp_code": "5.1.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L073",
+      "year": 5,
+      "lesson": 73,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menambah ukuran panjang selepas menyamakan unit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua jumlah dalam meter tepat.",
+      "source_sp_code": "5.1.3",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L076",
+      "year": 5,
+      "lesson": 76,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab panjang dengan 100 dan 1 000 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua panjang dalam meter tepat.",
+      "source_sp_code": "5.1.5",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L079",
+      "year": 5,
+      "lesson": 79,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar jisim dalam bentuk perpuluhan antara kilogram dan gram melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga penukaran tepat.",
+      "source_sp_code": "5.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L082",
+      "year": 5,
+      "lesson": 82,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menolak jisim selepas menyamakan unit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua baki dan penukaran gram tepat.",
+      "source_sp_code": "5.2.3",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L083",
+      "year": 5,
+      "lesson": 83,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab jisim perpuluhan dengan nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua jisim dan ayat darab tepat.",
+      "source_sp_code": "5.2.4",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L084",
+      "year": 5,
+      "lesson": 84,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mendarab jisim pecahan dengan 100 dan 1 000 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dalam kilogram tepat.",
+      "source_sp_code": "5.2.4",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L087",
+      "year": 5,
+      "lesson": 87,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menukar isi padu cecair antara liter dan mililiter melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua penukaran dan satu semakan songsang tepat.",
+      "source_sp_code": "5.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L047",
+      "year": 6,
+      "lesson": 47,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah lebihan sasaran dengan kuantiti perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua kuantiti dalam kg tepat.",
+      "source_sp_code": "2.5.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L049",
+      "year": 6,
+      "lesson": 49,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membezakan diskaun, rebat dan baucar dalam urus niaga melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga istilah dan alasan tepat.",
+      "source_sp_code": "3.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L055",
+      "year": 6,
+      "lesson": 55,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengenal insurans dan takaful dalam kad situasi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua nama skim dan risiko tepat mengikut kad.",
+      "source_sp_code": "3.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L058",
+      "year": 6,
+      "lesson": 58,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menerangkan tujuan perlindungan insurans dan takaful melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tujuan pengurangan beban dan batas skop diterangkan.",
+      "source_sp_code": "3.2.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L060",
+      "year": 6,
+      "lesson": 60,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah untung dengan kos tambahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah kos dan untung tepat.",
+      "source_sp_code": "3.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L062",
+      "year": 6,
+      "lesson": 62,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah pilihan tawaran dengan baucer atau diskaun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua harga akhir, pilihan dan beza tepat.",
+      "source_sp_code": "3.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L064",
+      "year": 6,
+      "lesson": 64,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengenal zon masa melalui peta dan label UTC melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedudukan semua bandar dan pasangan zon tepat.",
+      "source_sp_code": "4.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L066",
+      "year": 6,
+      "lesson": 66,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menerangkan hubungan zon masa dengan UTC melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Dua zon dan pasangan bandar sepadan tepat.",
+      "source_sp_code": "4.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L068",
+      "year": 6,
+      "lesson": 68,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan beza waktu menggunakan ofset UTC melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua beza dan arah mendahului tepat.",
+      "source_sp_code": "4.1.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L070",
+      "year": 6,
+      "lesson": 70,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan waktu tempatan menggunakan beza zon melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua waktu tempatan tepat.",
+      "source_sp_code": "4.1.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L072",
+      "year": 6,
+      "lesson": 72,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah zon masa yang melintasi tengah malam melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hari dan waktu tepat.",
+      "source_sp_code": "4.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L074",
+      "year": 6,
+      "lesson": 74,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah waktu ketibaan di zon masa lain melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Hari, waktu akhir dan perantaraan tepat.",
+      "source_sp_code": "4.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L076",
+      "year": 6,
+      "lesson": 76,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menghubungkan panjang tali dengan jisim bahagiannya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Bilangan potongan dan jumlah jisim tepat.",
+      "source_sp_code": "5.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L078",
+      "year": 6,
+      "lesson": 78,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan keperluan dan baki air mengikut panjang batas melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Keperluan dan baki air tepat.",
+      "source_sp_code": "5.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L083",
+      "year": 6,
+      "lesson": 83,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membentuk sudut mengikut skala protraktor melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "45° dan 115° dalam toleransi ±2°; 180° segaris dan bertentangan.",
+      "source_sp_code": "6.1.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L090",
+      "year": 5,
+      "lesson": 90,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menolak isi padu cecair dalam unit yang sama melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua baki berturutan tepat dalam liter.",
+      "source_sp_code": "5.3.3",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L093",
+      "year": 5,
+      "lesson": 93,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membahagi isi padu dengan 100 dan 1 000 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dalam mL tepat.",
+      "source_sp_code": "5.3.5",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L095",
+      "year": 5,
+      "lesson": 95,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah isi padu melalui dua operasi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki 9.25 L atau 9 250 mL dan semakan jumlah awal tepat.",
+      "source_sp_code": "5.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L096",
+      "year": 5,
+      "lesson": 96,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengenal ciri poligon sekata melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lima tanda tepat serta bilangan sisi, penjuru dan paksi simetri masing-masing lima.",
+      "source_sp_code": "6.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L100",
+      "year": 5,
+      "lesson": 100,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan luas gabungan segi empat sama dan segi tiga melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran tanpa pertindihan dan luas 48 cm² tepat.",
+      "source_sp_code": "6.3.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L101",
+      "year": 5,
+      "lesson": 101,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan luas bentuk L daripada dua segi empat tepat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran berlabel dan luas gabungan 26 m² tepat.",
+      "source_sp_code": "6.3.2",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L106",
+      "year": 5,
+      "lesson": 106,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan jarak mengufuk dan mencancang antara dua titik melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jarak dan arah bagi kedua-dua segmen C–D dan D–E tepat.",
+      "source_sp_code": "7.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L108",
+      "year": 5,
+      "lesson": 108,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menulis nisbah selepas menyeragamkan unit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Penukaran unit dan ketiga-tiga nisbah tepat.",
+      "source_sp_code": "7.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L110",
+      "year": 5,
+      "lesson": 110,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan nilai berkadaran menggunakan kaedah unitari melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Harga seunit RM3.80 dan 13 pek RM49.40 tepat.",
+      "source_sp_code": "7.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L112",
+      "year": 5,
+      "lesson": 112,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membanding dua laluan pada grid koordinat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran dua laluan, jumlah 7 dan 9 unit serta beza dua unit tepat.",
+      "source_sp_code": "7.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L114",
+      "year": 5,
+      "lesson": 114,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mentafsir kuantiti dan beza daripada carta pai melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kategori paling diminati, bilangan 120 dan 40 serta beza 80 tepat mengikut carta sumber.",
+      "source_sp_code": "8.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L117",
+      "year": 5,
+      "lesson": 117,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah pinjaman daripada carta palang melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah 36, purata 9 dan empat buku tambahan tepat.",
+      "source_sp_code": "8.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L084",
+      "year": 6,
+      "lesson": 84,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mengenal pusat, jejari dan diameter bulatan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Rajah dan ketiga-tiga label O, OA dan AB tepat.",
+      "source_sp_code": "6.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L086",
+      "year": 6,
+      "lesson": 86,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membezakan diameter daripada segmen lain pada bulatan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "AB, OA dan OB dikenal pasti tepat dengan alasan CD tidak melalui pusat.",
+      "source_sp_code": "6.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L092",
+      "year": 6,
+      "lesson": 92,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan sama ada penutup bulat muat di dalam kotak melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Diameter 18 cm, kedua-dua perbandingan dan keputusan tidak muat tepat.",
+      "source_sp_code": "6.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L094",
+      "year": 6,
+      "lesson": 94,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan jarak mengufuk dan mencancang mengikut skala melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran dan jarak 12 km mengufuk serta 6 km mencancang tepat.",
+      "source_sp_code": "7.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L096",
+      "year": 6,
+      "lesson": 96,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membandingkan jarak sebenar apabila skala berubah melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Bilangan sela dan keempat-empat jarak sebenar tepat.",
+      "source_sp_code": "7.1.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L098",
+      "year": 6,
+      "lesson": 98,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat mempermudah nisbah dua kuantiti nombor bulat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua nisbah termudah dan pembahagi tepat.",
+      "source_sp_code": "7.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L101",
+      "year": 6,
+      "lesson": 101,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan kuantiti berkadaran menggunakan faktor skala melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "9 cawan dan 20 kek tepat.",
+      "source_sp_code": "7.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L103",
+      "year": 6,
+      "lesson": 103,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menentukan kuantiti berkadaran dengan kaedah unitari melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "RM35 dan lapan bekas dengan kadar RM3.50 tepat.",
+      "source_sp_code": "7.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L107",
+      "year": 6,
+      "lesson": 107,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua laluan pada grid dengan had jarak melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah 10 km dan 14 km, pilihan serta alasan had tepat.",
+      "source_sp_code": "7.4.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L110",
+      "year": 6,
+      "lesson": 110,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat membezakan peristiwa mungkin berlaku dengan peristiwa tidak mungkin melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga pengelasan dan alasan berdasarkan kandungan beg tepat.",
+      "source_sp_code": "8.2.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L115",
+      "year": 6,
+      "lesson": 115,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menggunakan data pilihan untuk membandingkan kebolehjadian melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah 16 dan alasan bola sepak lebih mungkin daripada hoki tepat.",
+      "source_sp_code": "8.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L117",
+      "year": 6,
+      "lesson": 117,
+      "duration_minutes": 30,
+      "objective": "Pada akhir PdP, murid dapat menilai perubahan kebolehjadian apabila token ditambah melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Perbandingan sebelum dan selepas serta jumlah baharu 12 tepat.",
+      "source_sp_code": "8.3.1",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L023",
+      "year": 5,
+      "lesson": 23,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat selesaikan masalah darab dengan satu anu melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Persamaan, nilai n dan semakan darab tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L024",
+      "year": 5,
+      "lesson": 24,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat selesaikan masalah bahagi dengan satu anu melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Persamaan, jumlah 1 620 dan semakan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L025",
+      "year": 5,
+      "lesson": 25,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat darab pecahan dengan nombor bulat atau bercampur melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil tepat dan model atau pecahan tak wajar ditunjukkan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L027",
+      "year": 5,
+      "lesson": 27,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membundarkan perpuluhan menggunakan garis nombor melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga pembundaran dan kedudukan titik tengah tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L029",
+      "year": 5,
+      "lesson": 29,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat gabungkan tambah dan tolak perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan langkah pertama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L031",
+      "year": 5,
+      "lesson": 31,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat darab perpuluhan dengan nombor bulat dan kuasa sepuluh melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil dan anggaran pertama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L033",
+      "year": 5,
+      "lesson": 33,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi perpuluhan dan menyemak dengan darab melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Empat hasil dan semakan darab tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L035",
+      "year": 5,
+      "lesson": 35,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar antara nombor bercampur dengan peratus melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga penukaran tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L037",
+      "year": 5,
+      "lesson": 37,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira kuantiti atau peratus daripada nilai asas melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "105 dan 120% serta operasi tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L039",
+      "year": 5,
+      "lesson": 39,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan baki dengan pecahan, perpuluhan dan peratus melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki 8 kg atau 40% dan kedua-dua penggunaan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L041",
+      "year": 5,
+      "lesson": 41,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat jumlahkan tiga nilai wang hingga satu juta melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah dan pengumpulan sen tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L042",
+      "year": 5,
+      "lesson": 42,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat hitung baki selepas dua perbelanjaan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki RM442 994.05 dan jumlah semakan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L044",
+      "year": 5,
+      "lesson": 44,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat darab harga seunit dengan bilangan unit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga kos tepat hingga sen.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L046",
+      "year": 5,
+      "lesson": 46,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat bahagi wang kepada bilangan kumpulan sama banyak melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga amaun tepat dan satu semakan darab sah.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L047",
+      "year": 5,
+      "lesson": 47,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membandingkan tambah dan darab dengan kurungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan bilangan caj RM12.80 diterangkan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L029",
+      "year": 6,
+      "lesson": 29,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menulis ayat bahagi setara melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua ayat setara dan hasil tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L031",
+      "year": 6,
+      "lesson": 31,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar perpuluhan kepada peratus melebihi 100 melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga peratus dan rajah 1.45 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L032",
+      "year": 6,
+      "lesson": 32,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menukar peratus melebihi 100% kepada perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ketiga-tiga penukaran dan alasan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L034",
+      "year": 6,
+      "lesson": 34,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tambah dua nilai peratus dengan asas sama melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua jumlah dan perbandingan dengan 100% tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L035",
+      "year": 6,
+      "lesson": 35,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tolak nilai peratus dengan asas sama melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan semakan tambah tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L037",
+      "year": 6,
+      "lesson": 37,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tentukan nilai peratus daripada kuantiti perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua kuantiti dan perbandingan dengan asas tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L038",
+      "year": 6,
+      "lesson": 38,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tentukan peratus daripada dua kuantiti perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "125% dan 70% dengan operasi tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L040",
+      "year": 6,
+      "lesson": 40,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira gabungan tambah dan tolak melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan penukaran pecahan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L042",
+      "year": 6,
+      "lesson": 42,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira gabungan darab dan bahagi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua hasil dan operasi pertama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L044",
+      "year": 6,
+      "lesson": 44,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat selesaikan masalah peratus dan pecahan dengan asas berlainan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "70, 180, 36 dan baki akhir 144 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L046",
+      "year": 6,
+      "lesson": 46,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat selesaikan masalah penjualan dengan perpuluhan dan pecahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "28 L, 52 L, 13 L dan baki 39 L tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L048",
+      "year": 6,
+      "lesson": 48,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat kenal harga kos, harga jual, untung dan rugi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua label harga dan untung RM7 serta rugi RM3 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L050",
+      "year": 6,
+      "lesson": 50,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membezakan dokumen, aset dan liabiliti melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga dokumen dan dua pengelasan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L051",
+      "year": 6,
+      "lesson": 51,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira untung, diskaun, rebat dan cukai melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Empat amaun tepat: untung, harga akhir, rebat dan cukai.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L052",
+      "year": 6,
+      "lesson": 52,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira faedah simpanan dan dividen melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Faedah RM16 dan dividen RM60 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L049",
+      "year": 5,
+      "lesson": 49,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menerangkan simpanan dan pelaburan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga pengelasan dan dua tujuan diterangkan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L050",
+      "year": 5,
+      "lesson": 50,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menerangkan asas faedah mudah dan kompaun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Faedah setiap tahun, jumlah kedua-dua kaedah dan asas RM520 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L052",
+      "year": 5,
+      "lesson": 52,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat terangkan kredit dan hutang daripada situasi pembelian melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Istilah kredit, hutang dan baki RM650 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L053",
+      "year": 5,
+      "lesson": 53,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat banding harga barang secara tunai dan ansuran melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah RM576, beza RM36 dan pilihan berdasarkan jumlah tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L055",
+      "year": 5,
+      "lesson": 55,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira baki peruntukan pembelian sekolah melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua kos dan baki RM1 327 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L057",
+      "year": 5,
+      "lesson": 57,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira tempoh dalam hari atau hari dan jam melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "417 hari dan satu hari tiga jam dengan langkah tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L059",
+      "year": 5,
+      "lesson": 59,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menukar pecahan jam, hari dan tahun melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga penukaran dan faktor tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L061",
+      "year": 5,
+      "lesson": 61,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menukar unit masa dalam perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Enam hasil dan faktor tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L062",
+      "year": 5,
+      "lesson": 62,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menambah dan menolak tempoh pecahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil dan nilai perantaraan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L064",
+      "year": 5,
+      "lesson": 64,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menambah dan menolak tempoh perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga hasil dan unit tepat, termasuk 27 − 9 bulan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L066",
+      "year": 5,
+      "lesson": 66,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan waktu mula daripada jadual aktiviti melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Waktu mula 13:20 dan jumlah sesi 100 minit tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L068",
+      "year": 5,
+      "lesson": 68,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menukar unit panjang dalam bentuk perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga penukaran dan arah operasi tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L070",
+      "year": 5,
+      "lesson": 70,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar ukuran panjang pecahan kepada unit setara melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "35 mm, 175 cm dan 3/4 km tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L072",
+      "year": 5,
+      "lesson": 72,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menambah tiga ukuran panjang dalam unit sepunya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "105 cm dan 1.725 km dengan unit sepunya tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L074",
+      "year": 5,
+      "lesson": 74,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tolak ukuran panjang pecahan dan perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "2.6 m dan 570 m serta penukaran tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L053",
+      "year": 6,
+      "lesson": 53,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat kenal istilah asas insurans melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga padanan dan satu fungsi polisi tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L054",
+      "year": 6,
+      "lesson": 54,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengenal sumbangan dalam takaful melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Nama takaful dan peranan sumbangan dana bersama tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L056",
+      "year": 6,
+      "lesson": 56,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menerangkan skop perlindungan mengikut risiko melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Rawatan boleh dipertimbangkan tertakluk terma; kehilangan telefon dikecualikan.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L057",
+      "year": 6,
+      "lesson": 57,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menerangkan had perlindungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Maksud had maksimum tertakluk terma dan fungsi skop diterangkan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L059",
+      "year": 6,
+      "lesson": 59,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira untung termasuk kos tambahan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kos RM198, jualan RM240 dan untung RM42 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L061",
+      "year": 6,
+      "lesson": 61,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira jumlah dan baki bagi satu caj bercukai melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Cukai RM5.70, jumlah RM360.70 dan baki RM59.30 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L063",
+      "year": 6,
+      "lesson": 63,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengenal beza waktu daripada UTC melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedudukan dan beza enam jam mendahului serta empat jam ketinggalan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L065",
+      "year": 6,
+      "lesson": 65,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mentafsir tanda pada label zon masa melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga padanan X, Y dan Z tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L067",
+      "year": 6,
+      "lesson": 67,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan beza waktu dua zon di hadapan UTC melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Beza 3 jam 30 minit dan waktu B 12:30 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L069",
+      "year": 6,
+      "lesson": 69,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan beza dua zon di sisi berbeza UTC melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Beza tujuh jam, arah dan waktu 15:15 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L071",
+      "year": 6,
+      "lesson": 71,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan waktu hadir bagi panggilan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Waktu panggilan 13:40 dan hadir Khamis 13:25 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L073",
+      "year": 6,
+      "lesson": 73,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menukar waktu siaran yang merentas hari melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Isnin 06:20 hingga 07:10 dan beza tujuh jam tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L075",
+      "year": 6,
+      "lesson": 75,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menghubungkan panjang hos dengan isi padu air melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "150 mL setiap meter dan 1.05 L bagi tujuh meter tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L077",
+      "year": 6,
+      "lesson": 77,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menghubungkan jisim bahan dengan isi padu air melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "540 g atau 0.54 kg serta faktor tiga tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L079",
+      "year": 6,
+      "lesson": 79,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melukis poligon sekata pada grid dan mengukur sudut pedalaman melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga sisi empat sela dan ketiga-tiga sudut 60° dalam toleransi ±2°.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L075",
+      "year": 5,
+      "lesson": 75,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mendarab panjang dengan bilangan dua digit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "30 m dan 423 mm serta langkah penukaran tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L077",
+      "year": 5,
+      "lesson": 77,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi panjang dan menukar unit melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "25 cm dan 528 m dengan satu semakan darab tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L078",
+      "year": 5,
+      "lesson": 78,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar ukuran jisim antara gram dan kilogram melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "3 125 g, 945 g dan 2 1/2 kg tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L080",
+      "year": 5,
+      "lesson": 80,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menambah jisim pecahan dan perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "4.725 kg dan 4 725 g dengan penukaran tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L081",
+      "year": 5,
+      "lesson": 81,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menolak jisim dalam bentuk pecahan dan perpuluhan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Baki 1.375 kg atau 1 375 g dan jumlah semakan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L085",
+      "year": 5,
+      "lesson": 85,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi jisim dan menyemak dalam gram melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "630 g dan 235 g tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L086",
+      "year": 5,
+      "lesson": 86,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tukar isi padu cecair kepada liter dan mililiter melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "1 875 mL, 5/8 L dan 4.508 L tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L088",
+      "year": 5,
+      "lesson": 88,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menambah tiga isi padu cecair melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "3.525 L atau 3 525 mL tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L089",
+      "year": 5,
+      "lesson": 89,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menolak dua isi padu daripada jumlah asal melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "2.75 L dan persamaan semakan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L091",
+      "year": 5,
+      "lesson": 91,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mendarab isi padu dalam liter dan mililiter melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "9 900 mL, 75 L dan 125 L tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L092",
+      "year": 5,
+      "lesson": 92,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membahagi isi padu antara bekas sama saiz melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "375 mL dan 900 mL dengan satu semakan darab tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L094",
+      "year": 5,
+      "lesson": 94,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menilai kecukupan baki jisim selepas penggunaan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "5.7 kg, 2.55 kg, 2.85 kg dan kekurangan 0.3 kg tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L097",
+      "year": 5,
+      "lesson": 97,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengukur sudut pedalaman poligon sekata melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "60°, 90° dan 108° dalam toleransi ±2° dengan kedudukan protraktor betul.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L098",
+      "year": 5,
+      "lesson": 98,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membandingkan sudut poligon sehingga lapan sisi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "120°, sekitar 129° dan 135° dalam toleransi ±2°; oktagon terbesar.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L099",
+      "year": 5,
+      "lesson": 99,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira perimeter luar bentuk gabungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran lima sisi luar dan perimeter 30 cm tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L102",
+      "year": 5,
+      "lesson": 102,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira isi padu gabungan kubus dan kuboid melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "27 + 30 = 57 cm³ tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L103",
+      "year": 5,
+      "lesson": 103,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira panjang pagar bagi ruang gabungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran dan 40 + 16 − 8 = 48 m tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L104",
+      "year": 5,
+      "lesson": 104,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah isi padu ruang gabungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "480 + 64 = 544 cm³ dengan rajah atau ayat tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L105",
+      "year": 5,
+      "lesson": 105,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan jarak pada kedua-dua paksi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Tiga unit ke kiri, enam ke atas dan lakaran A–C–B tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L107",
+      "year": 5,
+      "lesson": 107,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menulis tiga jenis nisbah mengikut urutan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "7:11, 7:18 dan 18:11 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L109",
+      "year": 5,
+      "lesson": 109,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melengkapkan jadual nilai melalui kadaran melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "RM27, RM63 dan 10 fail tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L111",
+      "year": 5,
+      "lesson": 111,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah nisbah dan kadaran melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "12 biru, jumlah 30 dan faktor enam tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "year": 5,
+      "lesson": 113,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mentafsir sektor tanpa label pada carta pai melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "15%, 20 murid dan perbezaan lapan dengan Sahibba tepat mengikut carta sumber.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L115",
+      "year": 5,
+      "lesson": 115,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan mod, median, min dan julat melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Mod 6 dan 12, median 10.5, min 10 dan julat 9 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L116",
+      "year": 5,
+      "lesson": 116,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membandingkan min dan julat dua kumpulan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kedua-dua min 7, julat 6 dan 2 serta pilihan B tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L080",
+      "year": 6,
+      "lesson": 80,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melukis dan mengukur sudut poligon sekata hingga lapan sisi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Oktagon lapan sisi, dua sisi sama dan tiga sudut 135° ±2°.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L081",
+      "year": 6,
+      "lesson": 81,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membentuk sudut tirus, tegak dan cakah melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "35°, 90° dan 125° ±2° dengan label jenis tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L082",
+      "year": 6,
+      "lesson": 82,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membentuk sudut apabila sinar awal menghala ke kiri atau kanan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "70° dan 140° ±2° dengan arah sinar dan bukaan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L085",
+      "year": 6,
+      "lesson": 85,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menerangkan hubungan jejari dengan diameter bulatan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "OA, OB dan OC masing-masing 9 cm; AB melalui O.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L087",
+      "year": 6,
+      "lesson": 87,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melukis bulatan berdasarkan panjang jejari yang diberi melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "OA 3.2 cm dan AB 6.4 cm ±1 mm; A,O,B segaris.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L088",
+      "year": 6,
+      "lesson": 88,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melukis dan membandingkan dua bulatan berpusat sama melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Diameter 4 cm dan 7 cm, beza 3 cm serta label tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L089",
+      "year": 6,
+      "lesson": 89,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengira perimeter luar bentuk gabungan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran dan pagar 34 m tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L090",
+      "year": 6,
+      "lesson": 90,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah sudut di sekeliling titik pada pelan ruang melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Jumlah terisi 240° dan baki 120° tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L091",
+      "year": 6,
+      "lesson": 91,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan jarak antara piring bulat dengan sisi dulang melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lakaran pusat, beza 4 cm dan sela 2 cm tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L093",
+      "year": 6,
+      "lesson": 93,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan jarak mencancang menggunakan skala pada grid melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "0 m mengufuk, 1 250 m atau 1.25 km ke atas tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L095",
+      "year": 6,
+      "lesson": 95,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan jarak mengufuk menggunakan skala nisbah melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "240 m mengufuk dan 0 m mencancang tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L097",
+      "year": 6,
+      "lesson": 97,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat permudah nisbah menggunakan faktor sepunya melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "2:3 dan 3:2 dengan faktor 14 dan 18 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L099",
+      "year": 6,
+      "lesson": 99,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat tentukan sama ada nisbah yang berbeza adalah setara melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "24:36 dan 18:27 setara 2:3; 21:32 berbeza.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L100",
+      "year": 6,
+      "lesson": 100,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat gunakan kadar seunit untuk kuantiti berkadaran melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "RM24, RM96, lapan buku dan kadar RM8 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L102",
+      "year": 6,
+      "lesson": 102,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat gunakan faktor skala untuk mencari kuantiti berkadaran melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "49 m², 12 L dan kadar 7 m²/L tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L104",
+      "year": 6,
+      "lesson": 104,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah perjalanan dua segmen pada grid berskala melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "120 m, 150 m, jumlah 270 m dan lakaran tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L105",
+      "year": 6,
+      "lesson": 105,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah nisbah bahagian daripada jumlah melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Sembilan bahagian, tujuh seunit, 28 dan 35 serta beza tujuh tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L106",
+      "year": 6,
+      "lesson": 106,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat selesaikan masalah kadaran dan semak kecukupan bekalan melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Perlu 105, stok kurang sembilan dan kadar tujuh tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L108",
+      "year": 6,
+      "lesson": 108,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melengkapkan dan mentafsir carta pai dengan sektor 90° dan 180° melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "180°,90°,90°, label serta beza lapan murid tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L109",
+      "year": 6,
+      "lesson": 109,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat melengkapkan dan mentafsir carta pai dengan sektor 45°, 90° dan 180° melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "180°,90°,45°,45°, semua label dan beza 15 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L111",
+      "year": 6,
+      "lesson": 111,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menentukan peristiwa yang mungkin berlaku berdasarkan kandungan kotak melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Ganjil dan genap mungkin; huruf tidak mungkin dengan alasan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L112",
+      "year": 6,
+      "lesson": 112,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengelaskan kebolehjadian cabutan berdasarkan bilangan token melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "A kecil, B sama dan C besar kemungkinan dengan alasan bilangan tepat.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L113",
+      "year": 6,
+      "lesson": 113,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat mengelaskan kebolehjadian peristiwa bagi satu lontaran dadu melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Lima kategori tepat dengan bilangan hasil 0,1,3,4,6.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L114",
+      "year": 6,
+      "lesson": 114,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah data dan kebolehjadian menggunakan carta palang melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Palang 12,6,2 tepat; atlas kecil kemungkinan dan beza 10.",
+      "source_sp_code": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L116",
+      "year": 6,
+      "lesson": 116,
+      "duration_minutes": 60,
+      "objective": "Pada akhir PdP, murid dapat membandingkan kebolehjadian apabila jumlah token berbeza melalui tugasan individu yang dinilai berdasarkan kriteria kejayaan berikut.",
+      "success_criteria": "Kotak A dipilih dengan perbandingan 4/8 dan 4/12 tepat.",
+      "source_sp_code": null,
+      "ready": false
+    }
+  ]
+}
