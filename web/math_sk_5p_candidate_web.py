@@ -7,16 +7,18 @@ from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_
 from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
 from web_v1_sessions import verify_session_ticket
 from web.math_sk_5p_candidate_selection import select_candidate
-from web.math_sk_5p_candidate_render import render_selected
+from web.math_sk_5p_candidate_render import render_selected, locked_source
+from web.math_sk_5p_release import is_released, FLAG
+import os
 
 URL="/qa/math-sk/5p/download"
 AVAILABILITY_URL="/qa/math-sk/5p/available"
 
-def create_blueprint():
-    bp=Blueprint("math_sk_5p_candidate",__name__)
-    status="DRAFT-NOT-FOR-TEACHING"
+def create_blueprint(*,published=False):
+    bp=Blueprint("math_sk_5p_release" if published else "math_sk_5p_candidate",__name__)
+    status="INTERNAL-REVIEWED" if published else "DRAFT-NOT-FOR-TEACHING"
     def route_enabled():
-        return current_app.testing and not __import__("os").getenv("RENDER_SERVICE_ID")
+        return os.getenv(FLAG,"1")=="1" if published else current_app.testing and not os.getenv("RENDER_SERVICE_ID")
     def error(status,code):
         return jsonify(error=code,code=code),status
     @bp.after_request
@@ -41,7 +43,7 @@ def create_blueprint():
             return None,None,None,error(403,"ACCOUNT_NOT_VERIFIED")
         return config,uid,account,None
 
-    @bp.get(AVAILABILITY_URL)
+    @bp.get("/api/kssr/sk/math/5p/available" if published else AVAILABILITY_URL)
     def availability():
         if not route_enabled():
             return error(404,"MATH_SK_5P_UNAVAILABLE")
@@ -60,11 +62,14 @@ def create_blueprint():
             if remaining==0:
                 return error(403,"FREE_TRIAL_EXHAUSTED")
         try:
-            select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
+            if published and not is_released(int(y),request.args["lesson"]):
+                return error(404,"MATH_SK_5P_UNAVAILABLE")
+            row=select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
+            locked_source(row)
         except Exception:
             return error(503,"RPH_SOURCE_UNAVAILABLE")
         return jsonify(available=True,formats=["word","pdf"],status=status)
-    @bp.post(URL)
+    @bp.post("/api/kssr/sk/math/5p/download" if published else URL)
     def download():
         if not route_enabled():
             return error(404,"MATH_SK_5P_UNAVAILABLE")
@@ -92,9 +97,11 @@ def create_blueprint():
             if balance==0:
                 return error(403,"FREE_TRIAL_EXHAUSTED")
         try:
+            if published and not is_released(year,payload["lesson"]):
+                return error(404,"MATH_SK_5P_UNAVAILABLE")
             row=select_candidate(year,"MATH",payload["unit"],payload["lesson"])
-            output=render_selected(row,fmt,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
-            if not isinstance(output,bytes) or not output:
+            output=render_selected(row,fmt,{k:payload[k] for k in EXTRA_FIELDS if k in payload},published=published)
+            if not isinstance(output,bytes) or not 1000 <= len(output) <= 15*1024*1024 or not output.startswith(b"%PDF-" if fmt=="pdf" else b"PK\x03\x04"):
                 raise ValueError("Empty document")
         except TeacherFieldError:
             return error(400,"INVALID_TEACHER_FIELDS")
@@ -109,7 +116,7 @@ def create_blueprint():
             return error(403,"FREE_TRIAL_EXHAUSTED")
         ext,mime=("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document") if fmt=="word" else ("pdf","application/pdf")
         resp=send_file(BytesIO(output),mimetype=mime,as_attachment=True,
-                       download_name=f"CIKGULAJU_{row['lesson_id']}_5P_DRAF_QA.{ext}",conditional=False)
+                       download_name=f"CIKGULAJU_{row['lesson_id']}_5P{'' if published else '_DRAF_QA'}.{ext}",conditional=False)
         resp.headers["X-RPH-QA-Status"]=status
         if result["remaining"] is not None:
             resp.headers["X-RPH-Trial-Remaining"]=str(result["remaining"])
