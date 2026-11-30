@@ -9,6 +9,8 @@ from pathlib import Path
 from io import BytesIO
 from hashlib import sha256
 from docx import Document
+from docx.shared import Pt
+from docx.enum.text import WD_ALIGN_PARAGRAPH
 from web.kp2027_year1_rpt_four_subject_qa import read_qa_bundle
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,7 +35,16 @@ def main(out):
         raw = (ROOT / "audits" / f"kp2027_rpt_t1_{subject}_20261130.json").read_bytes()
         data = json.loads(raw)
         doc = Document(BytesIO(payload))
-        rows = doc.tables[0].rows
+        table = doc.tables[0]
+        rows = table.rows
+        # Match header cell widths to the fixed table grid; avoid breaking Lesson.
+        for cell, column in zip(rows[0].cells, table.columns):
+            cell.width = column.width
+        header = rows[0].cells[0].paragraphs[0]
+        run = header.runs[0]
+        run.text = run.text.replace(" A/B", "\nA/B")
+        run.font.size = Pt(9)
+        header.alignment = WD_ALIGN_PARAGRAPH.CENTER
         expected = {g:[(code,b["from"],b["until"]) for b in blocks for code in b["standards"]]
                     for g,blocks in data["calendar"].items()}
         seen = {"A":[], "B":[]}
