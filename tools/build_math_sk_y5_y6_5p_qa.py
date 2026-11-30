@@ -72,9 +72,15 @@ def main():
         c={k:source[k] for k in ("subject","year","lesson_id","curriculum")}
         c.update(source_sha256=digest,phases=phases)
         entry={"lesson_id":lesson,"sk":sk,"sp":sp,"sp_codes":codes,"markdown_sha256":hashlib.sha256(md.encode()).hexdigest(),"source_sha256":digest,"ready":False,"native_identity_pending":True,"academic_review_pending":True}
-        from web.math_sk_5p_y56_private import revised_candidate
+        from web.math_sk_5p_y56_private import revised_candidate, alignment_overlay
         revised_source,revised_companion,_=revised_candidate(lesson)
-        require({k:v for k,v in revised_source.items() if k!="objective"}=={k:v for k,v in source.items() if k!="objective"},"Revision altered non-objective source")
+        edit=alignment_overlay().get(lesson)
+        expected_source=dict(source,objective=revised_source["objective"])
+        if edit and edit["field"]=="success_criteria":
+            require(source["criteria"]==edit["original"],"Criteria baseline drift")
+            expected_source["criteria"]=edit["proposed"]
+        require(revised_source==expected_source,"Revision altered unauthorized source field")
+        entry["alignment_revision"]=bool(edit)
         require(revised_source["objective"]!=source["objective"],"Objective revision missing")
         entry["baseline_source_sha256"]=digest
         source=revised_source
@@ -84,7 +90,12 @@ def main():
         entry["source_sha256"]=digest
         c["source_sha256"]=digest
         entry["objective_revision"]=True
-        require(revised_companion["phases"]["evaluation"]==phases["evaluation"],"Revision altered PBD")
+        expected_evaluation=phases["evaluation"]
+        if edit and edit["field"]=="evaluation":
+            prefix=expected_evaluation.split(" minit) ",1)[0]+" minit) "
+            require(expected_evaluation==prefix+edit["original"],"PBD baseline drift")
+            expected_evaluation=prefix+edit["proposed"]
+        require(revised_companion["phases"]["evaluation"]==expected_evaluation,"Unauthorized PBD revision")
         entry["phase_revision"]=revised_companion["phases"]!=phases
         phases=revised_companion["phases"]
         c["phases"]=phases
@@ -106,7 +117,10 @@ def main():
         (a.output/f"{lesson}_source.json").write_bytes(locked)
         report.append(entry)
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
-    require(sum(r["phase_revision"] for r in report)==21,"Wrong revision count")
+    from web.math_sk_5p_y56_private import pedagogy_overlay, alignment_overlay
+    phase_ids={k[0] for k in pedagogy_overlay()} | {k for k,v in alignment_overlay().items() if v["field"]!="success_criteria"}
+    require({r["lesson_id"] for r in report if r["phase_revision"]}==phase_ids,"Wrong phase revision inventory")
+    require(sum(r["alignment_revision"] for r in report)==6,"Wrong alignment revision count")
     require(sum(r["objective_revision"] for r in report)==234,"Wrong objective revision count")
     fails=[r for r in report if r["render"]!="PASS"]
     print(f"Standards extracted: {len(report)}; render failures: {len(fails)}; QA_HOLD")
