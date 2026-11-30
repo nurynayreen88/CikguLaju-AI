@@ -31,6 +31,7 @@ jobs:
           libreoffice -env:UserInstallation=file:///tmp/lo-math5p --headless --convert-to pdf --outdir qa_math5p qa_math5p/*.docx
           python - <<'PY'
           import fitz
+          import unicodedata
           from pathlib import Path
           root=Path('qa_math5p')
           files=list(root.glob('*.pdf'))
@@ -41,7 +42,7 @@ jobs:
                   assert len(doc)==1, path
                   page=doc[0]
                   assert abs(page.rect.width-595.28)<2 and abs(page.rect.height-841.89)<2, path
-                  text=page.get_text()
+                  text=unicodedata.normalize('NFKC',page.get_text())
                   for label in ('Penglibatan','Penerokaan','Penerangan','Pengembangan','Penilaian','Refleksi','DRAF QA DALAMAN'):
                       assert label in text, (path,label)
                   page.get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(str(path.with_suffix('.png')))
