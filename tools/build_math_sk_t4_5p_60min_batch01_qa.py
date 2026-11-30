@@ -63,7 +63,7 @@ def main():
             "subject":"Matematik","year":4,"lesson_id":item["lesson_id"],"curriculum":"KSSR SK",
             "topic":("Nombor dan operasi" if codes[0].startswith("1.") else "Pecahan, perpuluhan dan peratus")+" / "+row[2],
             "sk":fields["SK"],"sp":fields["SP"],
-            "objective":re.split(r" dan (?:memberikan|menjawab) sekurang-kurangnya",fields["Objektif"],maxsplit=1)[0].rstrip(". "),
+            "objective":item["objective"] if args.batch == "02" else re.split(r" dan (?:memberikan|menjawab) sekurang-kurangnya",fields["Objektif"],maxsplit=1)[0].rstrip(". "),
             "criteria":item["success_criteria"],
             "closure":f"({item['closure_minutes']} minit) {item.get('closure', 'Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.')}",
             "aids_pak21_emk":item["proposed_materials"]+" / "+pak,

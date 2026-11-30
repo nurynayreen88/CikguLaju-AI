@@ -43,7 +43,7 @@
       "ready": false,
       "source_pbd_task": "Cari a jika 38 + a = 91 dan b jika b + 27 = 69. Masukkan semula setiap nilai untuk menyemak.",
       "source_pbd_evidence": "a = 53 dan b = 42. Dua persamaan semakan tepat.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat menentukan kedua-dua nilai anu dan menyemak kedua-dua ayat dengan penggantian.",
       "proposed_materials": "Kad anu, model bar dan jadual operasi songsang.",
       "support": {
         "remedial": "Sediakan model bar berlabel.",
@@ -89,7 +89,7 @@
       "ready": false,
       "source_pbd_task": "Gudang menerima 18 kotak yang mengandungi 120 buku setiap satu. Semua buku dihantar sama rata ke 12 pusat. Cari jumlah buku dan bilangan yang diterima setiap pusat.",
       "source_pbd_evidence": "18 × 120 = 2 160; 2 160 ÷ 12 = 180 buku setiap pusat.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat jumlah buku dan agihan setiap pusat dengan dua operasi yang tepat.",
       "proposed_materials": "Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan.",
       "support": {
         "remedial": "Mulakan dengan enam kotak dan dua pusat.",
@@ -135,7 +135,7 @@
       "ready": false,
       "source_pbd_task": "Sebuah kelas mempunyai n kad. Selepas menambah 26 kad, bilangannya 73. Kelas lain mempunyai 88 kad, memberi beberapa kad dan berbaki 59. Bina ayat beranu dan cari dua nilai.",
       "source_pbd_evidence": "n + 26 = 73, n = 47. 88 − m = 59, m = 29. Dua ayat dan penyelesaian sepadan.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat membina dua ayat beranu daripada situasi diberi dan mendapatkan kedua-dua nilai anu.",
       "proposed_materials": "Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan.",
       "support": {
         "remedial": "Gunakan model bar dua bahagian.",
@@ -153,7 +153,7 @@
       "original_markdown_title": "Penolakan melibatkan nombor bulat, pecahan wajar dan nombor bercampur",
       "sk": "2.1 Pecahan",
       "sp": "2.1.3 — Penolakan pecahan: (i) menolak dua nombor melibatkan nombor bulat, pecahan wajar dan nombor bercampur; (ii) menolak dua nombor daripada satu nombor melibatkan jenis nombor yang sama.",
-      "objective": "Pada akhir PdP, murid dapat menolak dua nombor melibatkan nombor bulat, pecahan wajar atau nombor bercampur [SP 2.1.3(i)]",
+      "objective": "Murid dapat menolak dua nombor serta menolak dua nombor daripada satu nombor melibatkan pecahan.",
       "textbook_pages": "75–79",
       "phase_minutes": [
         5,
@@ -181,7 +181,7 @@
       "ready": false,
       "source_pbd_task": "Kira 3 − 5/8 serta 4 1/3 − 1 2/3 − 1/3. Tunjukkan penukaran satu nombor bercampur.",
       "source_pbd_evidence": "2 3/8 dan 2 1/3. Langkah menyamakan penyebut atau mengumpul semula betul.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat kedua-dua hasil penolakan dengan tepat dan menunjukkan satu pertukaran nombor bercampur.",
       "proposed_materials": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
       "support": {
         "remedial": "Gunakan jalur dengan penyebut yang sama.",
@@ -227,7 +227,7 @@
       "ready": false,
       "source_pbd_task": "Kira 1 3/4 + 2/3 − 1/6 dan 4 1/2 − 1 3/4 + 1/8. Tunjukkan urutan serta penyebut sepunya.",
       "source_pbd_evidence": "2 1/4 dan 2 7/8. Satu penyebut sepunya yang sesuai ditunjukkan bagi setiap item.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat kedua-dua hasil dengan tepat serta menunjukkan penyebut sepunya bagi setiap ayat.",
       "proposed_materials": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
       "support": {
         "remedial": "Gunakan penyebut 2 dan 4.",
@@ -273,7 +273,7 @@
       "ready": false,
       "source_pbd_task": "Cari 2/5 daripada 45, 3/8 daripada 56 dan 5/6 daripada 48. Gunakan model bar bagi satu item.",
       "source_pbd_evidence": "18, 21 dan 40. Satu model membahagi kuantiti kepada bahagian sama.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mengira ketiga-tiga nilai pecahan dengan tepat dan menunjukkan satu model bar.",
       "proposed_materials": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
       "support": {
         "remedial": "Bahagi 12 objek kepada dua atau tiga kumpulan.",
@@ -319,7 +319,7 @@
       "ready": false,
       "source_pbd_task": "Cari 1 1/4 daripada 32 dan 2 2/3 daripada 27. Huraikan satu kuantiti sebagai keseluruhan dan bahagian.",
       "source_pbd_evidence": "40 dan 72. Contohnya 32 + 8 atau 54 + 18.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mengira kedua-dua kuantiti dengan tepat dan menghuraikan satu kuantiti kepada bahagian penuh dan pecahan.",
       "proposed_materials": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
       "support": {
         "remedial": "Bina 1 1/2 daripada 8 dengan pembilang.",
@@ -365,7 +365,7 @@
       "ready": false,
       "source_pbd_task": "Tukar 19/6 dan 22/7 kepada nombor bercampur. Tukar 2 3/5 dan 4 1/3 kepada pecahan tak wajar.",
       "source_pbd_evidence": "3 1/6, 3 1/7, 13/5 dan 13/3. Sasaran 3/4; bina model bagi satu item.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat membuat sekurang-kurangnya tiga daripada empat penukaran dengan tepat dan membina satu model.",
       "proposed_materials": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
       "support": {
         "remedial": "Guna penyebut 2 atau 3 dengan jalur.",
@@ -411,7 +411,7 @@
       "ready": false,
       "source_pbd_task": "Kira 2 1/3 + 1/6 + 2 serta 1 3/4 + 2 1/2 + 3/8. Tunjukkan penyebut sepunya.",
       "source_pbd_evidence": "4 1/2 dan 4 5/8. Penambahan bahagian pecahan dan keseluruhan boleh disemak.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat kedua-dua jumlah dengan tepat dan menunjukkan penyebut sepunya bagi setiap soalan.",
       "proposed_materials": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
       "support": {
         "remedial": "Mulakan dengan dua pecahan berpenyebut sepunya.",
@@ -457,7 +457,7 @@
       "ready": false,
       "source_pbd_task": "Kira 12.307 + 4.65 + 0.838 dan 2.456 + 7.889. Tunjukkan penjajaran titik perpuluhan.",
       "source_pbd_evidence": "17.795 dan 10.345. Kedudukan digit dijajarkan pada kedua-dua item.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat kedua-dua hasil tambah dengan tepat serta menjajarkan titik perpuluhan.",
       "proposed_materials": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan.",
       "support": {
         "remedial": "Sediakan carta nilai tempat yang berlabel.",
@@ -503,7 +503,7 @@
       "ready": false,
       "source_pbd_task": "Kira 24.5 − 7.638 dan 18.007 − 2.68 − 0.327. Tulis hasil langkah pertama bagi item kedua.",
       "source_pbd_evidence": "16.862; 15.327 kemudian 15.000 atau 15.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat kedua-dua hasil tolak dengan tepat dan menunjukkan hasil langkah pertama bagi item kedua.",
       "proposed_materials": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan.",
       "support": {
         "remedial": "Mulakan dengan dua tempat perpuluhan.",
@@ -549,7 +549,7 @@
       "ready": false,
       "source_pbd_task": "Kira 2.314 × 4, 0.763 × 10, 0.412 × 100 dan 0.218 × 1 000. Tunjuk carta nilai tempat bagi satu item.",
       "source_pbd_evidence": "9.256, 7.63, 41.2 dan 218. Sasaran 3/4 berserta satu penerangan nilai tempat.",
-      "success_criteria": "Murid memenuhi tugasan pentaksiran mengikut skema dan menunjukkan langkah atau alasan yang diminta.",
+      "success_criteria": "Murid dapat mendapat sekurang-kurangnya tiga daripada empat hasil darab dengan tepat dan menunjukkan satu perubahan pada carta nilai tempat.",
       "proposed_materials": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan.",
       "support": {
         "remedial": "Gunakan carta berjajar untuk darab 10.",
