@@ -1,0 +1,194 @@
+{
+  "status": "QA_HOLD",
+  "scope": "11 Year 2 non-DPK division lessons rejected by the actual native local quality gate. Titles and SK/SP checked against pinned catalogue; individual textbook session scope remains to be verified. Teacher-generated examples and answer keys. No production release.",
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-039",
+      "title": "Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat membahagi objek kepada kumpulan sama banyak.",
+      "criteria": "Agihkan objek kepada kumpulan sama banyak dan jawab 3 daripada 4 soalan tepat.",
+      "induction": "Guru tunjuk 12 penutup dan 3 pinggan; murid agihkan secara bergilir.",
+      "activities": [
+        "Guru modelkan 12÷3=4 dengan pengagihan. Murid rekod ayat matematik dan bilangan setiap pinggan.",
+        "Pasangan agihkan 15 objek kepada 3 kumpulan dan 16 kepada 4 kumpulan.",
+        "Murid jawab 8÷2, 12÷4, 15÷5, 20÷4 menggunakan objek. Kunci: 4, 3, 3, 5."
+      ],
+      "closure": "Murid jelaskan mengapa setiap kumpulan mesti sama banyak.",
+      "materials": "Penutup botol, pinggan, kad nombor",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-040",
+      "title": "Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat membahagi melalui pengumpulan saiz tetap.",
+      "criteria": "Bina kumpulan bersaiz tetap dan jawab 3 daripada 4 soalan tepat.",
+      "induction": "Guru tunjuk 18 pembilang; murid cadang cara membina kumpulan tiga.",
+      "activities": [
+        "Guru modelkan 18÷3=6 dengan membina enam kumpulan. Murid bezakan saiz kumpulan dengan jumlah kumpulan.",
+        "Pasangan kumpulkan 20 objek secara lima-lima dan 24 secara empat-empat.",
+        "Murid bina kumpulan dan jawab 10÷2, 16÷4, 25÷5, 21÷3. Kunci: 5, 4, 5, 7."
+      ],
+      "closure": "Murid terangkan maksud jawapan bagi satu soalan pengumpulan.",
+      "materials": "Pembilang, bekas kecil, kad soalan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-041",
+      "title": "Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat menghubungkait bahagi dengan tolak berulang.",
+      "criteria": "Tunjukkan langkah tolak berulang dan jawab 3 daripada 4 operasi bahagi tepat.",
+      "induction": "Guru tunjuk 16 titik; murid padam empat titik setiap kali.",
+      "activities": [
+        "Guru modelkan 16−4−4−4−4=0 dan 16÷4=4. Murid kira bilangan langkah.",
+        "Pasangan gunakan garis nombor untuk 18÷3 dan 30÷5.",
+        "Murid jawab 12÷3, 20÷5, 24÷4, 28÷4. Kunci: 4, 4, 6, 7. Tunjuk satu tolak berulang."
+      ],
+      "closure": "Murid jelaskan hubungan bilangan tolakan dengan hasil bahagi.",
+      "materials": "Garis nombor, papan putih mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-042",
+      "title": "Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat menghubungkait fakta darab dan bahagi.",
+      "criteria": "Tulis 3 daripada 4 fakta bahagi dan semak menggunakan fakta darab tepat.",
+      "induction": "Guru papar 4×5=20; murid cari dua fakta bahagi berkaitan.",
+      "activities": [
+        "Guru gunakan tatasusunan 3×6=18 untuk membina 18÷3=6 dan 18÷6=3.",
+        "Pasangan bina keluarga fakta bagi 4×6=24 dan 5×7=35.",
+        "Murid jawab 18÷2, 24÷3, 32÷4, 40÷5. Kunci: 9, 8, 8, 8. Semak satu dengan darab."
+      ],
+      "closure": "Murid nyatakan operasi songsang bagi bahagi.",
+      "materials": "Kad fakta, kertas petak",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-043",
+      "title": "Bina Sifir Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat membina fakta bahagi dua melalui pasangan.",
+      "criteria": "Lengkapkan 3 daripada 4 fakta bahagi dua tepat.",
+      "induction": "Guru tunjuk pasangan sarung tangan; murid kira bilangan pasangan.",
+      "activities": [
+        "Guru bina jadual 2÷2 hingga 10÷2 melalui pasangan pembilang.",
+        "Pasangan lengkapkan 12÷2 hingga 20÷2 dan semak dengan sifir dua.",
+        "Murid jawab 6÷2, 14÷2, 16÷2, 20÷2. Kunci: 3, 7, 8, 10."
+      ],
+      "closure": "Murid terangkan cara menggunakan sifir dua untuk mencari hasil bahagi.",
+      "materials": "Kad sifir dua, pembilang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-044",
+      "title": "Bina Sifir Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat membina fakta bahagi tiga melalui kumpulan tiga.",
+      "criteria": "Lengkapkan 3 daripada 4 fakta bahagi tiga tepat.",
+      "induction": "Guru tunjuk kumpulan tiga pensel; murid kira jumlah kumpulan daripada 9 pensel.",
+      "activities": [
+        "Guru bina jadual 3÷3 hingga 15÷3 menggunakan kumpulan tiga.",
+        "Pasangan sambung 18÷3 hingga 30÷3 dan semak dengan darab.",
+        "Murid jawab 12÷3, 21÷3, 24÷3, 27÷3. Kunci: 4, 7, 8, 9."
+      ],
+      "closure": "Murid nyatakan pola hasil apabila nombor yang dibahagi bertambah tiga.",
+      "materials": "Kad sifir tiga, pensel",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-045",
+      "title": "Bina Sifir Bahagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat membina fakta bahagi empat dan lima melalui fakta darab.",
+      "criteria": "Lengkapkan 3 daripada 4 fakta bahagi empat atau lima tepat.",
+      "induction": "Guru papar 20 objek dan dua cara mengumpulkannya, empat atau lima sekelompok.",
+      "activities": [
+        "Guru bina fakta 16÷4=4 dan 25÷5=5 berdasarkan sifir berkaitan.",
+        "Pasangan lengkapkan kad 24÷4, 35÷5, 36÷4 dan 45÷5 serta semak dengan darab.",
+        "Murid jawab 12÷4, 28÷4, 30÷5, 40÷5. Kunci: 3, 7, 6, 8."
+      ],
+      "closure": "Murid bezakan pembahagi empat dengan lima.",
+      "materials": "Kad sifir, pembilang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-048",
+      "title": "Bahagi Lagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan operasi bahagi dalam konteks pengagihan.",
+      "criteria": "Jawab 3 daripada 4 soalan pengagihan dengan ayat matematik dan hasil tepat.",
+      "induction": "Guru tunjuk 24 buku dan 4 bakul; murid ramal bilangan buku setiap bakul.",
+      "activities": [
+        "Guru modelkan pengagihan 30 pensel kepada 5 murid; murid tulis 30÷5=6.",
+        "Pasangan bina model bagi 18 kad kepada 3 murid dan 32 guli kepada 4 bekas.",
+        "Murid agihkan 14 pelekat kepada 2 murid, 27 kad kepada 3 murid, 36 pensel kepada 4 bekas, 45 buku kepada 5 rak. Kunci: 7, 9, 9, 9."
+      ],
+      "closure": "Murid semak satu jawapan dengan pendaraban.",
+      "materials": "Kad situasi, objek manipulatif",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-049",
+      "title": "Bahagi Lagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat menentukan bilangan kumpulan melalui operasi bahagi.",
+      "criteria": "Jawab 3 daripada 4 soalan pengumpulan dengan ayat matematik dan hasil tepat.",
+      "induction": "Guru tunjuk 24 krayon; murid bina pek empat batang.",
+      "activities": [
+        "Guru modelkan 30 manik, 5 manik setiap rantai; murid tulis 30÷5=6.",
+        "Pasangan bina pek 3 daripada 21 kad dan pek 4 daripada 28 pensel.",
+        "Murid cari bilangan pek: 18 objek pek 2, 24 pek 3, 32 pek 4, 50 pek 5. Kunci: 9, 8, 8, 10."
+      ],
+      "closure": "Murid bezakan bilangan pek dan bilangan objek setiap pek.",
+      "materials": "Kad situasi, bekas kecil, pembilang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-050",
+      "title": "Bahagi Lagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat mencari nombor yang hilang dalam ayat bahagi.",
+      "criteria": "Lengkapkan 3 daripada 4 ayat bahagi dengan nombor yang hilang tepat.",
+      "induction": "Guru tunjuk 20÷4=□; murid gunakan fakta darab.",
+      "activities": [
+        "Guru modelkan □÷3=6 dengan 6×3=18; murid semak 18÷3.",
+        "Pasangan lengkapkan 24÷□=6 dan □÷5=7 dengan model.",
+        "Murid lengkapkan □÷2=8, 27÷3=□, 32÷□=8, □÷5=9. Kunci: 16, 9, 4, 45."
+      ],
+      "closure": "Murid terangkan cara menyemak nombor hilang melalui darab.",
+      "materials": "Kad ayat matematik, papan putih mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-051",
+      "title": "Bahagi Lagi",
+      "sk": "2.4",
+      "sp": "2.4.1",
+      "objective": "Pada akhir PdP, murid dapat memilih strategi bahagi dan menyemak hasil melalui darab.",
+      "criteria": "Jawab 3 daripada 4 operasi bahagi tepat dan tunjuk satu semakan darab.",
+      "induction": "Guru beri 24÷4; murid cadang dua cara menyelesaikan.",
+      "activities": [
+        "Guru banding pengumpulan dengan fakta darab bagi 36÷4; murid jelaskan persamaan hasil.",
+        "Pasangan selesaikan 20÷2 dan 35÷5 menggunakan strategi pilihan dan semak.",
+        "Murid jawab 16÷2, 30÷3, 40÷4, 35÷5. Kunci: 8, 10, 10, 7. Semak satu dengan darab."
+      ],
+      "closure": "Murid kongsi strategi yang paling mudah baginya.",
+      "materials": "Kad fakta darab, pembilang, papan putih mini",
+      "ready": false
+    }
+  ]
+}
