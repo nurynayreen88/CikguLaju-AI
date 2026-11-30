@@ -7,17 +7,29 @@ from web.rph_delivery_quota import has_active_paid_access
 from web_v1_telegram_auth_routes import COOKIE
 from web_v1_sessions import verify_session_ticket
 from web.math_dpk_5p_y23_private_selection import select_private
-from web.math_dpk_5p_y23_private import render_private
+from web.math_dpk_5p_y23_private import render_private, render_published
+from web.math_dpk_5p_y23_release import is_released, FLAG
+from web.kp2027_math_canary_web import debit_shared_trial
+from web.rph_delivery_quota import authorize_rendered_document
+from web_v1_telegram_auth_routes import _config, _lookup
 import os
 
 URL="/qa/math-dpk/y23/5p/download"
 AVAILABILITY_URL="/qa/math-dpk/y23/5p/available"
 
-def create_blueprint(*, account_config, account_lookup, authorize):
-    bp=Blueprint("math_dpk_y23_private",__name__)
-    status="DRAFT-NOT-FOR-TEACHING"
+def create_blueprint(*, account_config=None, account_lookup=None, authorize=None, published=False):
+    if published:
+        account_config=_config
+        account_lookup=_lookup
+        def authorize(account,uid,output):
+            config=account_config()
+            return authorize_rendered_document(account,uid,output,config['supabase_url'],config['supabase_key'],debit=debit_shared_trial)
+    elif not all(callable(x) for x in (account_config,account_lookup,authorize)):
+        raise ValueError('Missing private dependencies')
+    bp=Blueprint("math_dpk_y23_release" if published else "math_dpk_y23_private",__name__)
+    status="INTERNAL-REVIEWED" if published else "DRAFT-NOT-FOR-TEACHING"
     def route_enabled():
-        return current_app.testing and not os.getenv("RENDER_SERVICE_ID")
+        return os.getenv(FLAG,"0")=="1" if published else current_app.testing and not os.getenv("RENDER_SERVICE_ID")
     def error(status,code):
         return jsonify(error=code,code=code),status
     @bp.after_request
@@ -42,7 +54,7 @@ def create_blueprint(*, account_config, account_lookup, authorize):
             return None,None,None,error(403,"ACCOUNT_NOT_VERIFIED")
         return config,uid,account,None
 
-    @bp.get(AVAILABILITY_URL)
+    @bp.get("/api/kssr/sk/math-dpk/5p/available" if published else AVAILABILITY_URL)
     def availability():
         if not route_enabled():
             return error(404,"MATH_DPK_5P_UNAVAILABLE")
@@ -61,11 +73,13 @@ def create_blueprint(*, account_config, account_lookup, authorize):
             if remaining==0:
                 return error(403,"FREE_TRIAL_EXHAUSTED")
         try:
+            if published and not is_released(int(y),request.args["lesson"]):
+                return error(404,"MATH_DPK_5P_UNAVAILABLE")
             select_private(int(y),"MATH_DPK3",request.args["unit"],request.args["lesson"])
         except Exception:
             return error(503,"RPH_SOURCE_UNAVAILABLE")
         return jsonify(available=True,formats=["word","pdf"],status=status)
-    @bp.post(URL)
+    @bp.post("/api/kssr/sk/math-dpk/5p/download" if published else URL)
     def download():
         if not route_enabled():
             return error(404,"MATH_DPK_5P_UNAVAILABLE")
@@ -93,8 +107,11 @@ def create_blueprint(*, account_config, account_lookup, authorize):
             if balance==0:
                 return error(403,"FREE_TRIAL_EXHAUSTED")
         try:
+            if published and not is_released(year,payload["lesson"]):
+                return error(404,"MATH_DPK_5P_UNAVAILABLE")
             row=select_private(year,"MATH_DPK3",payload["unit"],payload["lesson"])
-            output=render_private(row["lesson_id"],fmt,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
+            renderer=render_published if published else render_private
+            output=renderer(row["lesson_id"],fmt,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
             if not isinstance(output,bytes) or not 1000 <= len(output) <= 15*1024*1024 or not output.startswith(b"%PDF-" if fmt=="pdf" else b"PK\x03\x04"):
                 raise ValueError("Empty document")
         except TeacherFieldError:
@@ -109,7 +126,7 @@ def create_blueprint(*, account_config, account_lookup, authorize):
             return error(403,"FREE_TRIAL_EXHAUSTED")
         ext,mime=("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document") if fmt=="word" else ("pdf","application/pdf")
         resp=send_file(BytesIO(output),mimetype=mime,as_attachment=True,
-                       download_name=f"CIKGULAJU_{row['lesson_id']}_5P_DRAF_QA.{ext}",conditional=False)
+                       download_name=f"CIKGULAJU_{row['lesson_id']}_5P{'' if published else '_DRAF_QA'}.{ext}",conditional=False)
         resp.headers["X-RPH-QA-Status"]=status
         if result["remaining"] is not None:
             resp.headers["X-RPH-Trial-Remaining"]=str(result["remaining"])
