@@ -72,8 +72,12 @@ def main():
                     if geometry is False: row["issues"].append("NATIVE_PDF_PAGE_GEOMETRY")
                     for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
                         if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
-                    for code in {str(g["sp_code"]).strip() for g in group if g.get("sp_code")}:
-                        if not re.search(r"(?<![\d.])"+re.escape(code)+r"(?![\d.])",folded): row["issues"].append(fmt+"_MISSING_SP_"+code)
+                    # Each semicolon-separated source SP must be checked independently.
+                    codes={c.strip().casefold() for g in group for c in str(g.get("sp_code") or "").split(";") if c.strip()}
+                    for code in sorted(codes):
+                        pattern=re.escape(code).replace(r"\(",r"\s*\(")
+                        if not re.search(r"(?<![\d.])"+pattern+r"(?![\d.])",folded):
+                            row["issues"].append(fmt+"_MISSING_SP_"+code)
                 except Exception as e:
                     row["issues"].append(fmt+":"+type(e).__name__+":"+str(e)[:180])
             row["stem"]=stem
