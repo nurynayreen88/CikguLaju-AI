@@ -950,5 +950,50 @@
     "1.3": "Use appropriate listening strategies",
     "4.3": "Produce creative texts, essays and correspondence"
   },
-  "calendar_adjustment_note": "Preserve lesson order and all learning standards; reschedule sessions affected by state holidays to available teaching days, subject to school timetable. State-specific audit remains authoritative; no automatic changes to the planned dates."
+  "calendar_adjustment_note": "Preserve lesson order and all learning standards; reschedule sessions affected by state holidays to available teaching days, subject to school timetable. State-specific audit remains authoritative; no automatic changes to the planned dates.",
+  "source_notes_en": {
+    "1.1.1": "Use Appendix A for the limited high-frequency phonemes.",
+    "2.1.1": "Examples: name, age, family members; allow preparation.",
+    "2.2.1": "Use basic formulaic expressions including greetings, thanks, apologies and leave-taking.",
+    "3.1": "Teach 3.1.1–3.1.4 in sequence; refer to Appendix B.",
+    "3.2.2": "Use very simple illustrated informational material.",
+    "4.1.1": "Prewriting activities are for preliterate pupils.",
+    "4.1.2": "Early writing activities are for all pupils; cover letter formation, straight-line writing with spacing, and accurate copying.",
+    "4.3.3": "A dictionary may assist when needed."
+  },
+  "no_learning_standard_codes": [
+    "2.3.1",
+    "4.3.1",
+    "4.3.2"
+  ],
+  "phonics_first_exposure_pdp": {
+    "A": [
+      3,
+      23,
+      39,
+      55
+    ],
+    "B": [
+      3,
+      23,
+      39,
+      55
+    ]
+  },
+  "source_statement_review": {
+    "status": "HOLD",
+    "count": 24,
+    "pages": [
+      37,
+      38,
+      43,
+      47,
+      48,
+      53,
+      54
+    ],
+    "method": "Compared active numbered statements with extracted official PDF text; inspected relevant page images for ambiguous text. Notes recorded separately as concise paraphrases.",
+    "corrections": [],
+    "remaining": "Review activities, content-topic fidelity, calendar and regenerate combined documents. Not academic release approval."
+  }
 }
