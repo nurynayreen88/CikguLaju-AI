@@ -1,0 +1,1060 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Manual text-based PBD answer review; not textbook visual verification or release approval",
+  "source_blob": "479429e03b97e78441487ead9c9c04246f3baa71",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L001",
+      "task": "Sambung 3 000, 4 000, __, 6 000; tulis tujuh ribu dalam angka dan 9 000 dalam perkataan.",
+      "evidence": "5 000, 7 000 dan sembilan ribu.",
+      "independent_review": "5000;7000;sembilan ribu.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L002",
+      "task": "Nyatakan nilai digit 5 dalam 1 507 dan 1 057. Wakilkan 4 203 mengikut tempat.",
+      "evidence": "500 dan 50; 4 ribu, 2 ratus, 0 puluh dan 3 sa.",
+      "independent_review": "500;50;4000+200+0+3.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L003",
+      "task": "Tulis 8 063 dalam perkataan, tulis tiga ribu enam ratus lima dalam angka dan sambung 8 000, 9 000, __.",
+      "evidence": "Lapan ribu enam puluh tiga; 3 605; 10 000.",
+      "independent_review": "Lapan ribu enam puluh tiga;3605;10000.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L004",
+      "task": "Sambung 2 790, 2 890, 2 990 dan 8 640, 7 640, 6 640. Cipta satu pola menaik dengan sela dua.",
+      "evidence": "3 090, 5 640 dan satu pola sah dengan beza dua.",
+      "independent_review": "3090;5640; contoh 100,102,104.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L005",
+      "task": "Susun 4 605, 4 650, 4 560 secara menaik. Lengkapkan 7 200, 7 100, __, 6 900 secara menurun.",
+      "evidence": "4 560, 4 605, 4 650; tempat kosong ialah 7 000.",
+      "independent_review": "4560,4605,4650;7000.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L006",
+      "task": "Nyatakan tempat dan nilai digit 8 dalam 8 206 dan 2 806. Tunjuk kesan menukar tempat sifar pada satu nombor.",
+      "evidence": "Ribu/8 000 dan ratus/800. Terima penerangan tepat tentang peranan sifar.",
+      "independent_review": "Ribu 8000; ratus 800.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L007",
+      "task": "Cerakinkan 7 063 dan 3 810. Bina semula nombor daripada 4 000 + 500 + 2.",
+      "evidence": "7 000 + 60 + 3; 3 000 + 800 + 10; 4 502.",
+      "independent_review": "7000+60+3;3000+800+10;4502.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L008",
+      "task": "Susun tiga model berisi 700, 1 300 dan 1 700 kad berbanding 1 000. Minta sebut kurang atau lebih dan nyatakan sebab.",
+      "evidence": "Kurang, lebih dan lebih; pek sama saiz menjadi bukti.",
+      "independent_review": "700<1000;1300>1000;1700>1000.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L009",
+      "task": "Bundarkan 2 480, 5 720 dan 8 501 kepada ribu terdekat. Lakarkan tanda bagi satu item.",
+      "evidence": "2 000, 6 000 dan 9 000.",
+      "independent_review": "2000;6000;9000.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L010",
+      "task": "Sambung satu nombor bagi 6 580, 6 480, 6 380; 1 250, 2 250, 3 250; dan 2 010, 2 020, 2 030. Sebut arah pola.",
+      "evidence": "6 280 menurun; 4 250 menaik; 2 040 menaik.",
+      "independent_review": "6280 menurun;4250 menaik;2040 menaik.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L011",
+      "task": "Isi tempat kosong dalam 8 700, 8 600, __, 8 400 dan 4 400, __, 6 400, 7 400.",
+      "evidence": "8 500 dan 5 400; masing-masing sela −100 dan +1 000.",
+      "independent_review": "8500;5400.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L012",
+      "task": "Susun 6 708, 6 087 dan 6 780 secara menurun. Isi tempat kosong dalam 3 340, 3 440, __, 3 640.",
+      "evidence": "6 780, 6 708, 6 087; 3 540.",
+      "independent_review": "6780,6708,6087;3540.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L013",
+      "task": "Susun 7 052, 7 250 dan 7 205 dari terbesar. Minta satu sebab nombor teratas mendahului nombor yang kedua.",
+      "evidence": "7 250, 7 205, 7 052; 7 250 mempunyai lima puluh berbanding sifar puluh dalam 7 205.",
+      "independent_review": "7250,7205,7052; puluh 5>0.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L014",
+      "task": "Kira jumlah 3 050 serta 1 486 dan jumlah 2 468 serta 3 299. Tunjuk satu anggaran sebelum mengira.",
+      "evidence": "4 536 dan 5 767; anggaran digunakan untuk menyemak kewajaran.",
+      "independent_review": "4536;5767.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L015",
+      "task": "Tulis dan selesaikan 1 340 + 2 625 + 404 dan 990 + 1 450 + 3 520 bagi dua cerita berasingan.",
+      "evidence": "4 369 dan 5 960; semua tiga nilai digunakan dalam konteks.",
+      "independent_review": "4369;5960.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L016",
+      "task": "Kira baki daripada 5 205 selepas 1 768 dikeluarkan, dan daripada 7 020 selepas 3 560 dikeluarkan.",
+      "evidence": "3 437 dan 3 460.",
+      "independent_review": "3437;3460.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L017",
+      "task": "Kira 8 300 − 1 450 − 925 dan 5 800 − 725 − 1 350. Catat dua baki bagi satu cerita.",
+      "evidence": "5 925 dan 3 725; baki perantaraan 6 850 atau 5 075 mengikut item.",
+      "independent_review": "6850→5925;5075→3725.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L018",
+      "task": "Hitung 1 306 × 4 dan 2 105 × 3. Semak sama ada kedua-dua hasil di bawah 10 000.",
+      "evidence": "5 224 dan 6 315; kedua-duanya di bawah 10 000.",
+      "independent_review": "5224;6315.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L019",
+      "task": "Pilih operasi yang sepadan untuk 35 pek sepuluh, 63 ikatan seratus dan 7 kotak seribu. Kira jumlah setiapnya.",
+      "evidence": "350, 6 300 dan 7 000.",
+      "independent_review": "350;6300;7000.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L020",
+      "task": "Kira 4 725 ÷ 5, 5 600 ÷ 100 dan 8 000 ÷ 1 000 dalam konteks kumpulan yang diberi.",
+      "evidence": "945, 56 dan 8.",
+      "independent_review": "945;56;8.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L021",
+      "task": "Kira 3 210 + 650 − 1 150 serta 2 900 − 375 + 820. Terangkan urutan satu item.",
+      "evidence": "2 710 dan 3 345.",
+      "independent_review": "2710;3345.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L022",
+      "task": "Kira jumlah dua kutipan 3 048 dan 1 275, kemudian jumlah tiga kutipan 1 205, 645 dan 2 430. Tulis ayat matematik.",
+      "evidence": "4 323 buku dan 4 280 buku; operasi tambah dipilih daripada konteks.",
+      "independent_review": "4323;4280.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L023",
+      "task": "Beri lima bekas dengan 243 kad setiap bekas dan tiga pejabat yang masing-masing menerima 325 buku. Tulis ayat dan hasil.",
+      "evidence": "1 215 kad dan 975 buku.",
+      "independent_review": "1215;975.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L024",
+      "task": "Cipta satu cerita sepadan untuk 1 440 ÷ 6 serta selesaikan satu cerita tentang 5 kumpulan 325 kad.",
+      "evidence": "240 bagi setiap kumpulan; 1 625 kad.",
+      "independent_review": "240;1625.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L025",
+      "task": "Tulis cerita sepadan bagi 3 205 + 570 − 425 dan selesaikannya. Bandingkan dengan 3 205 − 570 + 425.",
+      "evidence": "3 350 dan 3 060; perubahan operasi mengubah keputusan.",
+      "independent_review": "3350;3060.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L026",
+      "task": "Lengkapkan cerita stok 3 125 menerima 740 dan menjual 555. Ulang untuk stok 4 300, jual 525 kemudian terima 340.",
+      "evidence": "3 310 dan 4 115 fail; operasi mengekalkan urutan peristiwa.",
+      "independent_review": "3310;4115.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L027",
+      "task": "Tentukan operasi dan hasil bagi 8 bakul 125 biji setiap bakul serta 3 960 bahan dibahagi kepada 9.",
+      "evidence": "1 000 biji dan 440 bahan setiap kumpulan.",
+      "independent_review": "1000;440.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L028",
+      "task": "Bina dan label 1/4 = __/8 dan 2/3 = __/9. Minta tunjuk kesetaraan bagi satu pasangan.",
+      "evidence": "2/8 dan 6/9; panjang bahagian berlorek sama.",
+      "independent_review": "2/8;6/9.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L029",
+      "task": "Lengkapkan 2/3 = __/6 dan 3/5 = __/10. Lorek satu pasangan pada jalur.",
+      "evidence": "4/6 dan 6/10; satu model menunjukkan panjang lorekan yang sama.",
+      "independent_review": "4/6;6/10.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L030",
+      "task": "Ringkaskan 6/8, 4/10 dan 3/9. Tunjuk faktor sepunya bagi satu item.",
+      "evidence": "3/4, 2/5 dan 1/3.",
+      "independent_review": "3/4;2/5;1/3.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L031",
+      "task": "Tulis 48/100, 5/100 dan 90/100 sebagai perpuluhan serta tunjuk satu pada petak seratus.",
+      "evidence": "0.48, 0.05 dan 0.90; 0.9 juga setara bagi item akhir.",
+      "independent_review": "0.48;0.05;0.90.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L032",
+      "task": "Kira 2/7 + 3/7, 1/2 + 1/6 dan 1/5 + 3/10. Tunjuk penyebut sepadan pada satu item.",
+      "evidence": "5/7, 2/3 dan 1/2; jawapan setara diterima.",
+      "independent_review": "5/7;4/6=2/3;5/10=1/2.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L033",
+      "task": "Kira 4/7 − 1/7, 3/4 − 1/8 dan 4/5 − 3/10. Tunjukkan penukaran satu penyebut.",
+      "evidence": "3/7, 5/8 dan 1/2.",
+      "independent_review": "3/7;5/8;5/10=1/2.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L034",
+      "task": "Bina 7/3 dan 11/5 daripada jalur yang bersaiz sama. Tulis nombor bercampur bagi setiap model.",
+      "evidence": "2 dan 1/3; 2 dan 1/5.",
+      "independent_review": "2 1/3;2 1/5.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L035",
+      "task": "Baca dan tulis 15/100, 4/100 dan 72/100. Pada satu item, nyatakan digit pada tempat perseratus.",
+      "evidence": "0.15, 0.04 dan 0.72. Digit terakhir ialah tempat perseratus.",
+      "independent_review": "0.15;0.04;0.72; digit perseratus masing-masing 5,4,2.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Nyatakan digit perseratus untuk setiap item (5,4,2).",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L036",
+      "task": "Lorek dan label 0.42 dan 0.07. Tulis pecahan perseratus bagi kedua-duanya.",
+      "evidence": "42 dan 7 daripada 100 petak; 42/100 dan 7/100.",
+      "independent_review": "42/100;7/100.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L037",
+      "task": "Bandingkan 0.48 dengan 0.5, 0.70 dengan 0.7 dan 0.63 dengan 0.59. Tunjukkan satu bukti bergambar.",
+      "evidence": "0.48 < 0.5; 0.70 = 0.7; 0.63 > 0.59.",
+      "independent_review": "0.48<0.50;0.70=0.7;0.63>0.59.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L038",
+      "task": "Kira 0.16 + 0.25, 0.45 + 0.39 dan 0.53 + 0.40. Minta satu semakan menggunakan petak.",
+      "evidence": "0.41, 0.84 dan 0.93.",
+      "independent_review": "0.41;0.84;0.93.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L039",
+      "task": "Kira 0.64 − 0.19 dan 0.90 − 0.37. Tunjukkan satu semakan tambah songsang.",
+      "evidence": "0.45 dan 0.53; contoh semakan 0.53 + 0.37 = 0.90.",
+      "independent_review": "0.45;0.53.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L040",
+      "task": "Sebut 14%, tulis sembilan puluh enam peratus dan nyatakan cara menulis seratus peratus.",
+      "evidence": "Empat belas peratus; 96%; 100%.",
+      "independent_review": "Empat belas peratus;96%;100%.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L041",
+      "task": "Tulis lima peratus, empat puluh peratus dan satu peratus dengan simbol; sebut satu label lengkap.",
+      "evidence": "5%, 40% dan 1%.",
+      "independent_review": "5%;40%;1%.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L042",
+      "task": "Bina model 27% dan 75%. Baca satu grid dengan 53 petak berlorek.",
+      "evidence": "27 serta 75 petak dilorek; grid ketiga mewakili 53%.",
+      "independent_review": "27 dan 75 petak;53%.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L043",
+      "task": "Guru menyebut empat puluh satu peratus, tujuh puluh tiga peratus dan sembilan peratus. Murid tulis ketiga-tiganya.",
+      "evidence": "41%, 73% dan 9%.",
+      "independent_review": "41%;73%;9%.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L044",
+      "task": "Labelkan 46/100 dalam dua bentuk lain; labelkan 0.09 dalam pecahan perseratus dan peratus.",
+      "evidence": "0.46 serta 46%; 9/100 serta 9%.",
+      "independent_review": "0.46,46%;9/100,9%.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L045",
+      "task": "Tukar 51% dan 8% kepada pecahan perseratus dan perpuluhan. Buktikan satu kes menggunakan lorekan.",
+      "evidence": "51/100 dan 0.51; 8/100 dan 0.08.",
+      "independent_review": "51/100,0.51;8/100,0.08.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L046",
+      "task": "Tukar 0.62 kepada pecahan perseratus dan peratus. Tulis perpuluhan yang mewakili 7%.",
+      "evidence": "62/100 dan 62%; 0.07.",
+      "independent_review": "62/100,62%;0.07.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L047",
+      "task": "Wakilkan 0.57 sebagai pecahan dan peratus. Banding dengan label 57% daripada petak yang sama.",
+      "evidence": "57/100 dan 57%; kedua-dua label menunjukkan nilai sama.",
+      "independent_review": "57/100=57%=0.57.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L048",
+      "task": "Lorek 35% pada grid pertama dan tulis peratus bagi grid kedua yang mempunyai 68 petak berlorek.",
+      "evidence": "35 daripada 100 petak dilorek; 68%.",
+      "independent_review": "35 petak;68%.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L049",
+      "task": "Banding pasangan 0.34/0.31, 0.72/0.27 dan 0.60/0.6. Beri satu alasan berpandukan garis nombor.",
+      "evidence": "0.34 > 0.31; 0.72 > 0.27; kedua-dua 0.6 sama nilai.",
+      "independent_review": "0.34>0.31;0.72>0.27;0.60=0.6.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L050",
+      "task": "Padankan 43/100 dengan 0.43 dan satu kad peratus. Tukar 92% kepada pecahan perseratus dan perpuluhan.",
+      "evidence": "43%; 92/100 dan 0.92.",
+      "independent_review": "43%;92/100,0.92.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L051",
+      "task": "Kira jumlah RM1 245 serta RM2 580 dan RM3 720 serta RM856. Minta catat unit.",
+      "evidence": "RM3 825 dan RM4 576.",
+      "independent_review": "3825;4576.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L052",
+      "task": "Beri belian RM285, RM174 dan RM512, serta tiga kutipan RM640, RM785 dan RM150. Minta ayat tambah dan unit.",
+      "evidence": "RM971 dan RM1 575. Setiap ayat tambah mengandungi tiga nilai wang.",
+      "independent_review": "971;1575.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L053",
+      "task": "Kira baki RM4 025 selepas bayar RM1 268 dan baki RM3 500 selepas bayar RM845.",
+      "evidence": "RM2 757 dan RM2 655.",
+      "independent_review": "2757;2655.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L054",
+      "task": "Kira baki RM6 200 selepas belanja RM1 275 dan RM990, serta baki RM2 600 selepas belanja RM740 dan RM385.",
+      "evidence": "RM3 935 dan RM1 475.",
+      "independent_review": "3935;1475.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L055",
+      "task": "Kira RM640 + RM280 − RM315 dan RM1 250 − RM430 + RM175. Minta jelaskan susunan peristiwa bagi satu item.",
+      "evidence": "RM605 dan RM995.",
+      "independent_review": "605;995.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L056",
+      "task": "Beri dua ringkasan: RM750 terima RM185 belanja RM270; RM1 100 belanja RM245 terima RM90. Catat baki dengan simbol betul.",
+      "evidence": "RM665 dan RM945.",
+      "independent_review": "665;945.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L057",
+      "task": "Kira lapan set pada RM215 setiap set dan sepuluh kotak pada RM147 setiap kotak.",
+      "evidence": "RM1 720 dan RM1 470.",
+      "independent_review": "1720;1470.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L058",
+      "task": "Kira harga satu daripada enam kotak bernilai RM1 458, serta jumlah setiap orang bagi RM840 dibahagi kepada 7.",
+      "evidence": "RM243 setiap kotak dan RM120 seorang.",
+      "independent_review": "243;120.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L059",
+      "task": "Asingkan kad ringgit, dolar Brunei, dolar Singapura dan baht kepada empat negara yang betul.",
+      "evidence": "Malaysia, Brunei, Singapura dan Thailand, mengikut urutan mata wang dalam soalan.",
+      "independent_review": "Malaysia,Brunei,Singapura,Thailand.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L060",
+      "task": "Padankan baht, rupiah dan peso dengan Thailand, Indonesia dan Filipina. Sebut satu padanan lengkap.",
+      "evidence": "Thailand–baht, Indonesia–rupiah dan Filipina–peso.",
+      "independent_review": "Thailand–baht;Indonesia–rupiah;Filipina–peso.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L061",
+      "task": "Kelaskan tambang ke sekolah, pensel ganti untuk menulis dan hiasan beg. Terangkan satu perbelanjaan yang boleh ditangguh.",
+      "evidence": "Tambang dan pensel keperluan dalam konteks; hiasan beg boleh ditangguh.",
+      "independent_review": "Tambang dan pensel diperlukan; hiasan boleh ditangguh dalam konteks.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L062",
+      "task": "Kelaskan makanan tengah hari, buku latihan yang diperlukan dan aksesori hiasan. Terangkan item yang boleh ditangguhkan jika mahu menyimpan.",
+      "evidence": "Makanan dan buku latihan keperluan dalam situasi diberi; aksesori boleh ditangguhkan. Terima alasan munasabah.",
+      "independent_review": "Makanan dan buku latihan diperlukan; aksesori boleh ditangguh.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L063",
+      "task": "Murid pilih dua keperluan daripada senarai sendiri dan satu kehendak. Terangkan pilihan yang membantu menyimpan tanpa meninggalkan keperluan.",
+      "evidence": "Terima pilihan yang ditunjukkan berdasar situasi, dengan alasan dan perbezaan yang jelas bagi ketiga-tiga item.",
+      "independent_review": "Dua keperluan dan satu kehendak dengan alasan situasi.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L064",
+      "task": "Cipta cerita bagi 4 × RM125 dan RM945 ÷ 7, kemudian selesaikan kedua-duanya.",
+      "evidence": "RM500 dan RM135 seorang atau seunit, dengan konteks sah.",
+      "independent_review": "500;135.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L065",
+      "task": "Beri 5 kotak pada RM24 setiap kotak dan jumlah RM96 untuk 8 set sama harga. Pilih operasi dan kira.",
+      "evidence": "RM120 dan RM12 setiap set.",
+      "independent_review": "120;12.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L066",
+      "task": "Baiki catatan terima RM560 dan belanja RM380 daripada RM1 200. Kira juga RM3 050 − RM845 + RM790.",
+      "evidence": "RM1 380 dan RM2 995.",
+      "independent_review": "1380;2995.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L067",
+      "task": "Dengan urutan diberi, kira RM1 230 + RM275 − RM460 dan RM980 − RM380 + RM125.",
+      "evidence": "RM1 045 dan RM725.",
+      "independent_review": "1045;725.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L068",
+      "task": "Gunakan jadual yang menyenaraikan latihan setiap Selasa, 3:15 hingga 3:45 petang. Rekod waktu latihan pada minggu yang bermula 18 Oktober. Nyatakan bilangan hari dalam satu minggu dan bilangan bulan dalam satu tahun.",
+      "evidence": "Selasa, 19 Oktober 2027, 3:15 hingga 3:45 petang. Satu minggu ada 7 hari dan satu tahun ada 12 bulan.",
+      "independent_review": "19 Oktober 2027 ialah Selasa; 3:15–3:45 petang;7 hari;12 bulan.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L069",
+      "task": "Rekod waktu apabila jam model menunjukkan 7:10 pagi, 10:35 pagi dan 3:25 petang. Sertakan penanda pagi atau petang.",
+      "evidence": "7:10 pagi, 10:35 pagi dan 3:25 petang.",
+      "independent_review": "7:10 pagi;10:35 pagi;3:25 petang.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L070",
+      "task": "Tukar 2 jam kepada minit, 3 minit kepada saat dan 180 minit kepada jam.",
+      "evidence": "120 minit, 180 saat dan 3 jam.",
+      "independent_review": "120 min;180 s;3 jam.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L071",
+      "task": "Tukar 4 jam kepada minit, 7 minit kepada saat dan 360 saat kepada minit. Terangkan pilihan operasi bagi satu item.",
+      "evidence": "240 minit, 420 saat dan 6 minit.",
+      "independent_review": "240 min;420 s;6 min.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L072",
+      "task": "Tukar 5 minit kepada saat, 120 saat kepada minit dan 240 minit kepada jam. Terangkan satu operasi.",
+      "evidence": "300 saat, 2 minit dan 4 jam.",
+      "independent_review": "300 s;2 min;4 jam.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L073",
+      "task": "Hitung 18 + 23 + 25 minit dan 15 + 26 + 12 saat. Semak satu ayat dengan garis masa.",
+      "evidence": "66 minit atau 1 jam 6 minit; 53 saat.",
+      "independent_review": "66 min;53 s.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L074",
+      "task": "Daripada 90 minit tolak 35 dan 20 minit. Daripada 80 saat tolak 28 dan 16 saat.",
+      "evidence": "35 minit dan 36 saat.",
+      "independent_review": "35 min;36 s.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L075",
+      "task": "Kira 65 minit + 22 minit − 35 minit dan 75 saat − 20 saat + 12 saat dalam dua situasi.",
+      "evidence": "52 minit dan 67 saat, dengan urutan operasi mengikut cerita.",
+      "independent_review": "52 min;67 s.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L076",
+      "task": "Hitung 6 giliran 14 minit dan 7 ulangan 8 saat. Nyatakan hasil dalam unit asal.",
+      "evidence": "84 minit dan 56 saat.",
+      "independent_review": "84 min;56 s.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L077",
+      "task": "Kira 36 minit ÷ 3, 54 saat ÷ 6 dan 12 jam ÷ 4. Jawab bersama unit.",
+      "evidence": "12 minit, 9 saat dan 3 jam.",
+      "independent_review": "12 min;9 s;3 jam.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L078",
+      "task": "Cipta satu situasi 9 minit × 5 dan jawab. Bahagi 72 saat kepada lapan giliran sama panjang.",
+      "evidence": "45 minit dan 9 saat bagi setiap giliran.",
+      "independent_review": "45 min;9 s.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L079",
+      "task": "Kira 45 minit + 20 minit − 12 minit dan 55 saat − 18 saat + 9 saat. Murid tandakan tindakan yang menambah masa.",
+      "evidence": "53 minit dan 46 saat.",
+      "independent_review": "53 min;46 s.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L080",
+      "task": "Untuk projek 80 minit, tolak 24 minit dan tambah 17 minit. Untuk dua tugas 55 serta 27 minit, tolak 12 minit.",
+      "evidence": "73 minit dan 70 minit.",
+      "independent_review": "73 min;70 min.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L081",
+      "task": "Tukar 7 m kepada cm, 450 cm kepada m dan cm, dan 2 m 25 cm kepada cm.",
+      "evidence": "700 cm; 4 m 50 cm; 225 cm.",
+      "independent_review": "700 cm;4 m 50 cm;225 cm.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L082",
+      "task": "Jumlahkan 215 + 130 + 145 cm dan 2 m 30 cm + 1 m 50 cm. Rekod unit formula.",
+      "evidence": "490 cm; 3 m 80 cm.",
+      "independent_review": "490 cm;3 m 80 cm.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L083",
+      "task": "Kira 450 cm − 125 cm − 96 cm dan 6 m 40 cm − 2 m 15 cm.",
+      "evidence": "229 cm dan 4 m 25 cm.",
+      "independent_review": "229 cm;4 m 25 cm.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L084",
+      "task": "Kira 3 × 175 cm dan 6 × 2 m. Tulis satu jawapan setara jika boleh.",
+      "evidence": "525 cm atau 5 m 25 cm; 12 m.",
+      "independent_review": "525 cm;12 m.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L085",
+      "task": "Kira 560 cm ÷ 7 dan 18 m ÷ 6 bagi dua cerita bahan hiasan.",
+      "evidence": "80 cm dan 3 m bagi setiap bahagian.",
+      "independent_review": "80 cm;3 m.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L086",
+      "task": "Tukar 3 kg kepada g, 2 480 g kepada kg dan g, dan 4 kg 25 g kepada g.",
+      "evidence": "3 000 g; 2 kg 480 g; 4 025 g.",
+      "independent_review": "3000 g;2 kg 480 g;4025 g.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L087",
+      "task": "Jumlahkan 350 + 625 + 925 g dan 2 kg 250 g + 1 kg 750 g.",
+      "evidence": "1 900 g dan 4 kg.",
+      "independent_review": "1900 g;4 kg.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L088",
+      "task": "Kira 4 500 g − 1 240 g − 860 g dan 6 kg 250 g − 2 kg 875 g.",
+      "evidence": "2 400 g dan 3 kg 375 g.",
+      "independent_review": "2400 g;3375 g.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L089",
+      "task": "Kira jisim lima bungkusan 280 g dan tiga bungkusan 2 kg. Tulis unit yang sama dengan input.",
+      "evidence": "1 400 g dan 6 kg.",
+      "independent_review": "1400 g;6 kg.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L090",
+      "task": "Kira 3 150 g ÷ 7 dan 16 kg ÷ 8. Terangkan beza jumlah bahan dengan jisim setiap bahagian.",
+      "evidence": "450 g dan 2 kg setiap bahagian.",
+      "independent_review": "450 g;2 kg.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L091",
+      "task": "Tukar 6 L kepada mL, 2 780 mL kepada L dan mL, dan 3 L 45 mL kepada mL.",
+      "evidence": "6 000 mL; 2 L 780 mL; 3 045 mL.",
+      "independent_review": "6000 mL;2 L 780 mL;3045 mL.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L092",
+      "task": "Jumlahkan 325 + 450 + 680 mL dan 1 L 250 mL + 750 mL.",
+      "evidence": "1 455 mL dan 2 L.",
+      "independent_review": "1455 mL;2 L.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L093",
+      "task": "Kira baki 2 500 mL selepas 720 dan 450 mL digunakan. Ulang untuk 1 L 500 mL selepas penggunaan 625 mL.",
+      "evidence": "1 330 mL dan 875 mL.",
+      "independent_review": "1330 mL;875 mL.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L094",
+      "task": "Kira isi padu 3 bekas 350 mL dan 4 bekas 2 L. Tulis unit untuk kedua-dua hasil.",
+      "evidence": "1 050 mL dan 8 L; 1 L 50 mL juga setara bagi item pertama.",
+      "independent_review": "1050 mL;8 L.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L095",
+      "task": "Kira 900 mL ÷ 5 dan 14 L ÷ 7. Minta satu semakan songsang.",
+      "evidence": "180 mL dan 2 L; contohnya 180 mL × 5 = 900 mL.",
+      "independent_review": "180 mL;2 L.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L096",
+      "task": "Kira jisim tujuh paket 250 g dan jisim setiap satu daripada lima paket dengan jumlah 2 250 g.",
+      "evidence": "1 750 g dan 450 g setiap paket.",
+      "independent_review": "1750 g;450 g.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L097",
+      "task": "Tanya baki tali 550 cm selepas 120 cm dan 45 cm dipotong, serta jumlah jalur 120 cm dan 185 cm.",
+      "evidence": "385 cm dan 305 cm.",
+      "independent_review": "385 cm;305 cm.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L098",
+      "task": "Kira panjang setiap bahagian jika 810 cm dibahagi kepada sembilan, dan panjang lima jalur 165 cm.",
+      "evidence": "90 cm setiap bahagian dan 825 cm.",
+      "independent_review": "90 cm;825 cm.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L099",
+      "task": "Tanya baki 1 250 mL selepas digunakan 275 mL dan 150 mL; jumlahkan pula 420 mL, 380 mL dan 125 mL.",
+      "evidence": "825 mL dan 925 mL.",
+      "independent_review": "825 mL;925 mL.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L100",
+      "task": "Namakan tiga model berkedudukan berbeza dan tunjuk salah satu daripada dua tapak bagi setiap model.",
+      "evidence": "Nama bergantung pada bentuk tapak yang ditanda, dengan dua muka tapak sepadan.",
+      "independent_review": "Prisma segi empat sama, segi empat tepat, segi tiga; tapak ditandakan menentukan nama.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Model perlu dilabel mengikut tapak yang ditetapkan; bezakan prisma segi empat sama dan segi empat tepat bukan sama.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L101",
+      "task": "Nyatakan bilangan bucu dan tepi bagi kedua-dua prisma. Tunjukkan cara mengelak pengiraan dua kali.",
+      "evidence": "Prisma segi tiga 6 bucu dan 9 tepi; prisma segi empat tepat 8 bucu dan 12 tepi.",
+      "independent_review": "Prisma segi tiga:6 bucu,9 tepi; segi empat tepat:8,12.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L102",
+      "task": "Kelaskan kuboid, piramid segi empat sama dan prisma segi tiga. Beri satu alasan bagi kategori bukan prisma.",
+      "evidence": "Kuboid dan prisma segi tiga ialah prisma; piramid menirus ke satu puncak.",
+      "independent_review": "Kuboid dan prisma segi tiga; piramid bukan prisma.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L103",
+      "task": "Padankan empat kad bentuk sekata yang mempunyai 5, 6, 7 dan 8 sisi dengan namanya. Tunjuk ciri satu kad.",
+      "evidence": "Pentagon, heksagon, heptagon dan oktagon; bentuk sekata mempunyai sisi sama panjang dan sudut sama besar.",
+      "independent_review": "5 pentagon;6 heksagon;7 heptagon;8 oktagon.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L104",
+      "task": "Cipta dua ulangan pola heksagon–pentagon–pentagon. Kemudian sambung pola tiga jenis kad yang dibekalkan.",
+      "evidence": "Dua kumpulan ulangan yang tepat; sambungan mengekalkan susunan pola yang diberikan.",
+      "independent_review": "HPP HPP; pola kedua bergantung pada kad yang dibekalkan.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Pola tiga jenis kad kedua perlu disediakan secara eksplisit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L105",
+      "task": "Lukis semua paksi bagi segi empat sama dan segi empat tepat bukan segi empat sama. Semak dengan lipatan.",
+      "evidence": "Empat paksi dan dua paksi, dengan bahagian bertindih apabila dilipat.",
+      "independent_review": "4 dan 2 paksi.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L106",
+      "task": "Kelaskan model kotak kasut, khemah berbentuk prisma segi tiga dan piramid kecil. Nyatakan tapak yang menyokong keputusan.",
+      "evidence": "Dua model pertama prisma; piramid bukan prisma kerana tiada pasangan tapak serupa yang selari.",
+      "independent_review": "Kotak kasut dan model khemah prisma segi tiga; piramid bukan.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L107",
+      "task": "Lukis paksi simetri pada segi empat tepat dan segi tiga sama kaki bukan sama sisi. Uji melalui lipatan.",
+      "evidence": "Segi empat tepat mempunyai dua paksi melalui titik tengah sisi; segi tiga sama kaki mempunyai satu paksi melalui puncak dan tengah tapak.",
+      "independent_review": "2 paksi;1 paksi.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L108",
+      "task": "Beri grid dengan titik rujukan baharu. Minta tulis kedudukan dua objek menggunakan bilangan langkah dan arah.",
+      "evidence": "Terima keterangan tepat bagi kedua-dua arah dan bilangan langkah pada grid.",
+      "independent_review": "Dua arah dan bilangan langkah mengikut grid yang dibekalkan.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Grid baharu dan koordinat relatif perlu ditetapkan oleh guru.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L109",
+      "task": "Pada grid contoh, nyatakan objek di (4,1), (1,4) dan (2,3). Terangkan arah bagi satu pasangan.",
+      "evidence": "Pensel, beg dan buku. Nombor pertama mengufuk.",
+      "independent_review": "(4,1) pensel;(1,4) beg;(2,3) buku; x dahulu.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Grid asal perlu dinyatakan semula kerana latihan penerokaan menggunakan objek lain.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L110",
+      "task": "Plot (1,4), (4,1) dan (3,3). Sebut arah dan bilangan langkah untuk satu titik.",
+      "evidence": "Tiga titik diplot dengan bacaan mengufuk dahulu; titik pertama dan kedua tidak bertindih.",
+      "independent_review": "(1,4),(4,1),(3,3), mengufuk dahulu.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L111",
+      "task": "Beri dua kedudukan pada grid, (1,5) dan (4,3), dengan label salah tertukar. Tulis label betul dan plot (2,3) pada grid kosong.",
+      "evidence": "(1,5), (4,3) dan satu titik tepat pada (2,3).",
+      "independent_review": "(1,5),(4,3),(2,3).",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L112",
+      "task": "Pada grid, letakkan kunci di (3,4) dan botol di (4,2). Minta murid tulis pasangan kedudukan bagi kedua-duanya dengan memerhatikan arah.",
+      "evidence": "(3,4) dan (4,2). Setiap jawapan bermula dari titik rujukan sama dan mendahulukan paksi mengufuk.",
+      "independent_review": "(3,4),(4,2).",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L113",
+      "task": "Kelaskan data kucing, ikan, kucing, arnab, ikan, kucing dan arnab ke dalam jadual gundal. Semak jumlah.",
+      "evidence": "Kucing 3, ikan 2 dan arnab 2; jumlah 7 data.",
+      "independent_review": "3+2+2=7.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L114",
+      "task": "Tanya kategori paling ramai dan dua kategori sama ramai pada carta dengan membaca petunjuk. Minta jelaskan satu jawapan.",
+      "evidence": "Membaca paling ramai; melukis dan bermain sama ramai.",
+      "independent_review": "Carta asal membaca 1/2, melukis 1/4, bermain 1/4.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Carta pai asal perlu dinyatakan semula.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L115",
+      "task": "Padankan sebuah piktograf dengan carta palang dan pai yang menggunakan data sama. Kenal pasti satu carta yang menukar teh daripada 6 kepada 5.",
+      "evidence": "Padanan menggunakan 6, 3, 3. Carta 5, 3, 3 tidak sepadan dengan jumlah asal.",
+      "independent_review": "6+3+3=12;5+3+3=11.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Gunakan data asal teh 6, susu 3, air 3; jelaskan carta salah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L116",
+      "task": "Namakan kategori paling ramai dan dua kategori sama ramai, kemudian bandingkan merah dan hijau tanpa menukar petunjuk.",
+      "evidence": "Merah paling ramai; biru dan hijau sama ramai; merah dua kali bahagian hijau.",
+      "independent_review": "Merah 1/2; biru dan hijau 1/4; 1/2=2×1/4.",
+      "status": "CLARIFICATION_REQUIRED",
+      "finding": "Carta warna asal perlu dinyatakan semula.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L117",
+      "task": "Beri piktograf dengan larian 4, bola 3 dan badminton 1. Murid padankan carta palang yang betul dan lorek carta pai lapan sektor.",
+      "evidence": "Larian 4, bola 3 dan badminton 1 pada ketiga-tiga perwakilan. Murid memadankan setiap simbol dengan satu sektor.",
+      "independent_review": "4+3+1=8; empat, tiga dan satu sektor.",
+      "status": "ANSWER_CHECKED",
+      "finding": "Jawapan atau kriteria pemerhatian sepadan dengan tugasan sumber.",
+      "ready": false
+    }
+  ]
+}
