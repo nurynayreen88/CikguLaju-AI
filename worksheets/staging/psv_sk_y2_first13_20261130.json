@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "scope": "KSSR SK",
+  "subject": "PSV",
+  "status": "SCOPED_STORAGE_VERIFIED_NATIVE_CHECK_REQUIRED",
+  "source_commit": "a5f4e2daa52d2fe4dbe94aa896f9137fa28c99fb",
+  "records": [
+    {
+      "year": 2,
+      "pdp": 1,
+      "source_path": "rph_standalone/psv/year2/lesson_001.md",
+      "unit_title": "Kami Suka Sayur",
+      "focus": "Pemerhatian dan penerokaan bahasa seni",
+      "technique": "Lukisan garisan selari",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.1; 2.1.1",
+      "book_reference": "6–7 (unit 6-9)",
+      "student": {
+        "drive_file_id": "1F5lcxyPHoee23d-5WQo8hdCXq-NbRxzY",
+        "filename": "PSV_SK_T2_001_MURID.pdf",
+        "size_bytes": 746149,
+        "sha256": "cb2923e1576e9f538fd3a2df7f263c938eba960e9b98470a2c6dd94d51817c1b",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1QsyxrWN5UmUIBgtb0GXH0dxS_Bz1-pyp",
+        "filename": "PSV_SK_T2_001_SKEMA.pdf",
+        "size_bytes": 733449,
+        "sha256": "7b37cc21cac686d95676bbc06c436c0a262a2855e2eaa7c3a2286e4d52ccb7a3",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 2,
+      "source_path": "rph_standalone/psv/year2/lesson_002.md",
+      "unit_title": "Kami Suka Sayur",
+      "focus": "Latihan media, teknik dan lakaran",
+      "technique": "Lukisan garisan selari",
+      "sk": "2.1; 3.1",
+      "sp": "2.1.1; 3.1.1",
+      "book_reference": "6–7 (unit 6-9)",
+      "student": {
+        "drive_file_id": "1wWZPiWHt5j5MEchResINom1sJje40Q3n",
+        "filename": "PSV_SK_T2_002_MURID.pdf",
+        "size_bytes": 1177380,
+        "sha256": "a337b93c3fff8abb967c35dd82c35fab3dfa5ac08d41640a89b05b29b925b623",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1wdf6cMs0tOsHBPmEGjMeQAD1SIFyjf2b",
+        "filename": "PSV_SK_T2_002_SKEMA.pdf",
+        "size_bytes": 741477,
+        "sha256": "7fbbe95b823d10c6c560a8994380098fd50cdfdb0daf04cdf858f510965028f9",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 3,
+      "source_path": "rph_standalone/psv/year2/lesson_003.md",
+      "unit_title": "Kami Suka Sayur",
+      "focus": "Penghasilan karya berfokus",
+      "technique": "Lukisan garisan selari",
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "book_reference": "8–9 (unit 6-9)",
+      "student": {
+        "drive_file_id": "1mSPMQeBrZPiFpSoukg7jbPOKxuSUeHAm",
+        "filename": "PSV_SK_T2_003_MURID.pdf",
+        "size_bytes": 755388,
+        "sha256": "765412771a03d704f0c882c6805ca77885960bbeabc4471d6c62ac16c91d80ca",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1PtNXiaAJ5LRm4C-fl6NFyFV6lw3shLMq",
+        "filename": "PSV_SK_T2_003_SKEMA.pdf",
+        "size_bytes": 741262,
+        "sha256": "bb7ade33441d157f2227a931b4370d8b2ffa6caeef05d0ce3aab424300534748",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 4,
+      "source_path": "rph_standalone/psv/year2/lesson_004.md",
+      "unit_title": "Kami Suka Sayur",
+      "focus": "Kemasan karya serta apresiasi",
+      "technique": "Lukisan garisan selari",
+      "sk": "3.1; 4.1",
+      "sp": "3.1.1; 4.1.1; 4.1.2",
+      "book_reference": "8–9 (unit 6-9)",
+      "student": {
+        "drive_file_id": "16n4bQhIN1bhGli4fe_xFNVB8gqLzxX9U",
+        "filename": "PSV_SK_T2_004_MURID.pdf",
+        "size_bytes": 1283411,
+        "sha256": "97dc8dfba6ef387499b01c3fb555128db72c835be3e7e446304b95412c9e052f",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1JfXJqO5xQ3qcXsq_JWl5hecvMb4GzEG8",
+        "filename": "PSV_SK_T2_004_SKEMA.pdf",
+        "size_bytes": 741511,
+        "sha256": "fe888f7f3d6eb251945423729bb7b2019b849a3544ace2145c624f1b19f39a3e",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 5,
+      "source_path": "rph_standalone/psv/year2/lesson_005.md",
+      "unit_title": "Bersih Pasti Cantik",
+      "focus": "Pemerhatian dan penerokaan bahasa seni",
+      "technique": "Lipatan dan guntingan",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.2; 2.1.2",
+      "book_reference": "14–15 (unit 14-17)",
+      "student": {
+        "drive_file_id": "1ig8ZLVYo8npWX4fuG9NwaiyGknavd1pV",
+        "filename": "PSV_SK_T2_005_MURID.pdf",
+        "size_bytes": 1434704,
+        "sha256": "00fed16beb6d3b1614c855449079b8bcc6f2a9a031f6e2c698444bde33ad0875",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1z8J7BPNHGCIvY1HxCcBXdP0ZolSvpKCU",
+        "filename": "PSV_SK_T2_005_SKEMA.pdf",
+        "size_bytes": 1422949,
+        "sha256": "049bb56a71655ec8d80889e7969540b7f3a8d8bd03accae50c37afda20caaf12",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 6,
+      "source_path": "rph_standalone/psv/year2/lesson_006.md",
+      "unit_title": "Bersih Pasti Cantik",
+      "focus": "Latihan media, teknik dan lakaran",
+      "technique": "Lipatan dan guntingan",
+      "sk": "2.1; 3.1",
+      "sp": "2.1.2; 3.1.1",
+      "book_reference": "14–15 (unit 14-17)",
+      "student": {
+        "drive_file_id": "1OriYKA-U7c7hJqoVFSjHv65XuZtMYDyd",
+        "filename": "PSV_SK_T2_006_MURID.pdf",
+        "size_bytes": 737866,
+        "sha256": "9a58a08c000aeeb9f1e5e7e9b649d13928e54e7bfd655c9b86309c81a5a737a1",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1h9OFcDZORZWeEQnTH_fRwetzu4WKrxOF",
+        "filename": "PSV_SK_T2_006_SKEMA.pdf",
+        "size_bytes": 729350,
+        "sha256": "b223478c2878b143880f15839b00009208bcbddb2c583c3ad693461faff92b62",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 7,
+      "source_path": "rph_standalone/psv/year2/lesson_007.md",
+      "unit_title": "Bersih Pasti Cantik",
+      "focus": "Penghasilan karya berfokus",
+      "technique": "Lipatan dan guntingan",
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "book_reference": "16–17 (unit 14-17)",
+      "student": {
+        "drive_file_id": "1pojHCSpFKheiJaHX6NaHhvJ7Z2YRkpZP",
+        "filename": "PSV_SK_T2_007_MURID.pdf",
+        "size_bytes": 737197,
+        "sha256": "0ad06b9b8c2f60455fdde0d12f9cc43c424ada63501ec77fba7d5b4f1370d7b6",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1Nd-Mg5dQ1vy_7quVsT5HgDpPywa8nsQE",
+        "filename": "PSV_SK_T2_007_SKEMA.pdf",
+        "size_bytes": 728675,
+        "sha256": "57809a879b367b652c5da8f65c5aa7c1e09989b1c6fa48f83e13ffbc67083b20",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 8,
+      "source_path": "rph_standalone/psv/year2/lesson_008.md",
+      "unit_title": "Bersih Pasti Cantik",
+      "focus": "Kemasan karya serta apresiasi",
+      "technique": "Lipatan dan guntingan",
+      "sk": "3.1; 4.1",
+      "sp": "3.1.1; 4.1.1; 4.1.2",
+      "book_reference": "16–17 (unit 14-17)",
+      "student": {
+        "drive_file_id": "1c9kxZQr3XgWkynPnZ_IkRyxcHjxdH0r9",
+        "filename": "PSV_SK_T2_008_MURID.pdf",
+        "size_bytes": 759774,
+        "sha256": "de9c5d2a23bc5499ea19b569ca23008e7b29e5bbdc07bf6df4d982021ddeb6ec",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1CE7u-7QkOM0o788AzpqIjwY4uFyqC7UF",
+        "filename": "PSV_SK_T2_008_SKEMA.pdf",
+        "size_bytes": 741456,
+        "sha256": "8aafebce5eee4bd84834ebcc97a5516c7279c85dcaf5dbf3721bed8ef71c5d7d",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 9,
+      "source_path": "rph_standalone/psv/year2/lesson_009.md",
+      "unit_title": "Saya Juara",
+      "focus": "Pemerhatian dan penerokaan bahasa seni",
+      "technique": "Arca stabail",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.3; 2.1.3",
+      "book_reference": "22–23 (unit 22-25)",
+      "student": {
+        "drive_file_id": "17Jp-zOHZmC0Zrw7X2iih_isiVb4mMJmK",
+        "filename": "PSV_SK_T2_009_MURID.pdf",
+        "size_bytes": 1084945,
+        "sha256": "828ba72608e4bc44f54854fc3ac08aee4c2ba438c4e019bbcc62c458dee207b9",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "12_OCuObwgLlop8Kl_hL98tAMBc8rP7Ne",
+        "filename": "PSV_SK_T2_009_SKEMA.pdf",
+        "size_bytes": 741658,
+        "sha256": "9608b6a284f93921d88ffed725f58e6e7fc054ca36c56595c54cab026b56f60c",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 10,
+      "source_path": "rph_standalone/psv/year2/lesson_010.md",
+      "unit_title": "Saya Juara",
+      "focus": "Latihan media, teknik dan lakaran",
+      "technique": "Arca stabail",
+      "sk": "2.1; 3.1",
+      "sp": "2.1.3; 3.1.1",
+      "book_reference": "22–23 (unit 22-25)",
+      "student": {
+        "drive_file_id": "14dwx0mQNp86gbUbImyZGIYi6muzTaDpG",
+        "filename": "PSV_SK_T2_010_MURID.pdf",
+        "size_bytes": 1468601,
+        "sha256": "b87c7577513f5034c74efcf54a2c20dd6383eaf5c070f220723ddd5041934413",
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1vzeyFexxShDseBPmGGEUlMrqk1xAsvjR",
+        "filename": "PSV_SK_T2_010_SKEMA.pdf",
+        "size_bytes": 900837,
+        "sha256": "07e467b39cca3152d58aa14e4a969b50f0088717da2ef43f01cef5c1b7cc234e",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 11,
+      "source_path": "rph_standalone/psv/year2/lesson_011.md",
+      "unit_title": "Saya Juara",
+      "focus": "Penghasilan karya berfokus",
+      "technique": "Arca stabail",
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "book_reference": "24–25 (unit 22-25)",
+      "student": {
+        "drive_file_id": "1FobLM4Fb_kJ5dAOf65DE-VEBxlh-faQJ",
+        "filename": "PSV_SK_T2_011_MURID.pdf",
+        "size_bytes": 1468088,
+        "sha256": "4b611619719ed12e949ffb38d71980a51dbb3dfd1894362ec2d4c9a3ec1746b9",
+        "pages": 2
+      },
+      "teacher_key": {
+        "drive_file_id": "1duEe6bhrlAqTPjPiSFCzGNeuRzrFVCBu",
+        "filename": "PSV_SK_T2_011_SKEMA.pdf",
+        "size_bytes": 900102,
+        "sha256": "215b189c0ec13cf94ee3d6be71722a2d17992769b5546739f1d562b7131fc76b",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 12,
+      "source_path": "rph_standalone/psv/year2/lesson_012.md",
+      "unit_title": "Saya Juara",
+      "focus": "Kemasan karya serta apresiasi",
+      "technique": "Arca stabail",
+      "sk": "3.1; 4.1",
+      "sp": "3.1.1; 4.1.1; 4.1.2",
+      "book_reference": "24–25 (unit 22-25)",
+      "student": {
+        "drive_file_id": "1HFTLRikMyytj0t5DeZF_q2pFRJluus-U",
+        "filename": "PSV_SK_T2_012_MURID.pdf",
+        "size_bytes": 1054102,
+        "sha256": "b46f220e45c5724286dccd8b3dcf3dfe512b732a60c8d79e5101603eefa7884d",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1k93YTKJELMdexFAtZyxpP4OTXcFQa67Y",
+        "filename": "PSV_SK_T2_012_SKEMA.pdf",
+        "size_bytes": 741485,
+        "sha256": "5e41c25f5b86d36e7364fbe676776d9c15f5097291d21a261c14ad305c218114",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    },
+    {
+      "year": 2,
+      "pdp": 13,
+      "source_path": "rph_standalone/psv/year2/lesson_013.md",
+      "unit_title": "Pusing Gasing Pusing",
+      "focus": "Pemerhatian dan penerokaan bahasa seni",
+      "technique": "Alat permainan gasing",
+      "sk": "1.1; 2.1",
+      "sp": "1.1.4; 2.1.3",
+      "book_reference": "30–31 (unit 30-33)",
+      "student": {
+        "drive_file_id": "1sczV6ap-JxpTXVmsggZB7DqNlcrZkitZ",
+        "filename": "PSV_SK_T2_013_MURID.pdf",
+        "size_bytes": 921405,
+        "sha256": "1a8c367c9417adaa0d6218890d949841c37ea2736a8036c1a504504400dd89db",
+        "pages": 1
+      },
+      "teacher_key": {
+        "drive_file_id": "1RrJxjyKwmIJzx3AgUFZSoo7DaHqsaWxC",
+        "filename": "PSV_SK_T2_013_SKEMA.pdf",
+        "size_bytes": 741248,
+        "sha256": "794d2cc79b06c18aee04ce696be042b9c8ecdad04e4c7807d91fad9efc952064",
+        "pages": 1
+      },
+      "qa": {
+        "archive_crc_and_a4_verified": true,
+        "drive_listing_verified": true,
+        "native_runtime_identity_verified": false,
+        "web_download_verified": false
+      },
+      "status": "STAGING_HOLD"
+    }
+  ],
+  "qa_local_asset_hashes_verified": true,
+  "sha256_manifest_drive_id": "1HMOMOJlhO3g6_MP1WW0r6twjoAEYVTcb",
+  "production_storage_verified_count": 26
+}
