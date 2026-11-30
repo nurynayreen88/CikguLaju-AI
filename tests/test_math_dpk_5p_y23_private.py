@@ -35,11 +35,30 @@ class TestDPK(unittest.TestCase):
             revision=overlay.get(lesson)
             expected_task=revision["revised_task"] if revision else draft["phases"]["evaluation"]
             expected_evidence=revision["revised_evidence"] if revision else draft["teacher_evidence"]
-            self.assertEqual(c["phases"]["evaluation"],f"({draft['phase_minutes'][4]} minit) "+expected_task)
+            edit=bank.pedagogy_overlay().get(lesson)
             self.assertEqual(item["teacher_evidence"],expected_evidence)
-            for i,k in enumerate(bank.PHASE_KEYS[:-1]):
-                self.assertEqual(c["phases"][k],f"({draft['phase_minutes'][i]} minit) "+draft["phases"][k])
+            for i,k in enumerate(bank.PHASE_KEYS):
+                text=expected_task if k=="evaluation" else draft["phases"][k]
+                if edit and edit["phase"]==k:
+                    self.assertEqual(text,edit["original"])
+                    text=edit["revised"]
+                self.assertEqual(c["phases"][k],f"({draft['phase_minutes'][i]} minit) "+text)
             self.assertFalse(item["ready"])
+    def test_eight_pedagogy_revisions(self):
+        import unicodedata
+        norm=lambda s:" ".join(unicodedata.normalize("NFKC",s).split())
+        edits=bank.pedagogy_overlay()
+        self.assertEqual(len(edits),8)
+        for lesson,edit in edits.items():
+            _,_,item=bank.candidate(lesson)
+            self.assertFalse(item["ready"])
+            teacher={"teacher_class":"Amanah","reflection_mode":"manual","reflection":"Semakan individu."}
+            word=Document(BytesIO(bank.render_private(lesson,"word",teacher)))
+            text=" ".join(c.text for t in word.tables for row in t.rows for c in row.cells)
+            self.assertIn(edit["revised"],text)
+            with fitz.open(stream=bank.render_private(lesson,"pdf",teacher),filetype="pdf") as doc:
+                self.assertEqual(len(doc),1)
+                self.assertIn(norm(edit["revised"]),norm(doc[0].get_text()))
     def test_native_gate(self):
         unit="d"+"a"*24
         for lesson in bank.inventory():
