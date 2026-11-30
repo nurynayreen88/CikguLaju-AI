@@ -43,8 +43,13 @@ def locked_source(item):
     c.update(source_sha256=digest,phases=phases)
     return source,c
 
-def render_selected(item,fmt,teacher):
+def render_selected(item,fmt,teacher,*,published=False):
     source,c=locked_source(item)
+    if published:
+        from web.math_sk_5p_release import is_released
+        if not is_released(item['year'],item['lesson_id']):
+            raise ValueError('Math SK 5P lesson not approved')
+        source['reference']=source['reference'].removesuffix(' DRAF QA DALAMAN — BELUM TERBIT.')
     parsed=parse_teacher_fields(teacher)
     profile=dict(zip(("class","date","time","students"),(parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"))))
     source["reflection"]=parsed["_reflection"] if parsed["_reflection_mode"]=="manual" else "Bil. murid menguasai:     Belum menguasai:\nTindakan: Pemulihan seperti di atas dan pentaksiran semula."
