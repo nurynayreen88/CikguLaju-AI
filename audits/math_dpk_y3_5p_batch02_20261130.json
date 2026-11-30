@@ -1,0 +1,1202 @@
+{
+  "status": "QA_HOLD",
+  "source_blob": "479429e03b97e78441487ead9c9c04246f3baa71",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L015",
+      "year": 3,
+      "lesson": 15,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 36–38",
+      "title": "Mencari jumlah daripada tiga maklumat",
+      "objective": "Pada akhir PdP, murid dapat mencari jumlah daripada tiga maklumat mengikut kriteria kejayaan.",
+      "criteria": "Dua jumlah tepat menggunakan semua tiga nilai.",
+      "phases": {
+        "engagement": "Papar tiga kad kumpulan 215,308,179.",
+        "exploration": "Pasangan susun ketiga-tiga nilai dalam carta empat lajur.",
+        "explanation": "Guru tunjuk jumlah dua nilai diikuti nilai ketiga dan pertukaran tempat.",
+        "elaboration": "Kira 1 250+1 325+416 serta 780+2 210+1 040.",
+        "evaluation": "Tulis dan selesaikan 1 340 + 2 625 + 404 dan 990 + 1 450 + 3 520 bagi dua cerita berasingan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "4 369 dan 5 960; semua tiga nilai digunakan dalam konteks.",
+      "materials": "Kad cerita, carta nilai tempat",
+      "remedial": "Jumlahkan tiga nombor dua digit.",
+      "enrichment": "Cipta tiga kutipan berjumlah 5 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L016",
+      "year": 3,
+      "lesson": 16,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 39–46",
+      "title": "Menolak untuk mencari baki",
+      "objective": "Pada akhir PdP, murid dapat menolak untuk mencari baki mengikut kriteria kejayaan.",
+      "criteria": "Dua baki tepat.",
+      "phases": {
+        "engagement": "Papar stok 4 260 dan kad keluar 845.",
+        "exploration": "Pasangan modelkan pertukaran apabila sa atau puluh tidak mencukupi.",
+        "explanation": "Guru tunjuk tolakan berturutan mengikut lajur; murid semak dengan tambah.",
+        "elaboration": "Kira 4 310−1 825 serta 6 040−2 570.",
+        "evaluation": "Kira baki daripada 5 205 selepas 1 768 dikeluarkan, dan daripada 7 020 selepas 3 560 dikeluarkan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "3 437 dan 3 460.",
+      "materials": "Blok asas sepuluh, carta tempat",
+      "remedial": "Latih tolakan dengan satu pertukaran.",
+      "enrichment": "Cipta tolakan melalui sifar dan semak tambah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L017",
+      "year": 3,
+      "lesson": 17,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 48–50",
+      "title": "Menolak dua kuantiti mengikut urutan",
+      "objective": "Pada akhir PdP, murid dapat menolak dua kuantiti mengikut urutan mengikut kriteria kejayaan.",
+      "criteria": "Dua baki akhir dan satu baki perantaraan tepat.",
+      "phases": {
+        "engagement": "Papar stok 6 800 dan dua kad pengeluaran.",
+        "exploration": "Pasangan bina model bar dan label baki perantaraan.",
+        "explanation": "Guru catat 6 800−925−540 mengikut urutan; murid terangkan baki pertama.",
+        "elaboration": "Kira 7 200−1 350−620 dan 4 900−800−1 250.",
+        "evaluation": "Kira 8 300 − 1 450 − 925 dan 5 800 − 725 − 1 350. Catat dua baki bagi satu cerita."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "5 925 dan 3 725; baki perantaraan 6 850 atau 5 075 mengikut item.",
+      "materials": "Kad stok, model bar",
+      "remedial": "Gunakan stok tiga digit.",
+      "enrichment": "Cipta cerita dengan baki akhir 2 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L018",
+      "year": 3,
+      "lesson": 18,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 60–65",
+      "title": "Mendarab kuantiti dengan nombor satu digit",
+      "objective": "Pada akhir PdP, murid dapat mendarab kuantiti dengan nombor satu digit mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab dan semakan had tepat.",
+      "phases": {
+        "engagement": "Papar tiga kad kumpulan 1 215.",
+        "exploration": "Pasangan susun model tiga kumpulan dan tambah berulang.",
+        "explanation": "Guru tunjuk darab satu digit melalui hasil separa; murid anggar jumlah.",
+        "elaboration": "Kira 1 204×5 serta 2 015×4; banding anggaran.",
+        "evaluation": "Hitung 1 306 × 4 dan 2 105 × 3. Semak sama ada kedua-dua hasil di bawah 10 000."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "5 224 dan 6 315; kedua-duanya di bawah 10 000.",
+      "materials": "Carta nilai tempat, kad kumpulan",
+      "remedial": "Darab nombor dua digit dengan satu digit.",
+      "enrichment": "Cari dua faktor satu digit yang memberi hasil di bawah 10 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L019",
+      "year": 3,
+      "lesson": 19,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 60–65",
+      "title": "Menggunakan darab dengan 10, 100 dan 1000",
+      "objective": "Pada akhir PdP, murid dapat menggunakan darab dengan 10, 100 dan 1000 mengikut kriteria kejayaan.",
+      "criteria": "Tiga operasi dan hasil tepat.",
+      "phases": {
+        "engagement": "Papar 24 pada carta ribu-ratus-puluh-sa.",
+        "exploration": "Pasangan modelkan 24 kumpulan 100 dan gerakkan digit dua tempat.",
+        "explanation": "Guru kaitkan darab 10,100,1000 dengan nilai tempat; murid baca hasil.",
+        "elaboration": "Kira 18×10,42×100,6×1000 dalam konteks pek.",
+        "evaluation": "Pilih operasi yang sepadan untuk 35 pek sepuluh, 63 ikatan seratus dan 7 kotak seribu. Kira jumlah setiapnya."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "350, 6 300 dan 7 000.",
+      "materials": "Carta nilai tempat, kad unit",
+      "remedial": "Gunakan 3×10 dan 3×100.",
+      "enrichment": "Terangkan beza hasil 8×100 dengan 8×1000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L020",
+      "year": 3,
+      "lesson": 20,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 66–71",
+      "title": "Membahagikan jumlah sama banyak",
+      "objective": "Pada akhir PdP, murid dapat membahagikan jumlah sama banyak mengikut kriteria kejayaan.",
+      "criteria": "Tiga hasil bahagi tepat.",
+      "phases": {
+        "engagement": "Papar 3 600 bahan untuk enam rak.",
+        "exploration": "Pasangan modelkan agihan sama rata menggunakan kad ratus.",
+        "explanation": "Guru tunjuk 3 600÷6 serta semakan 600×6.",
+        "elaboration": "Kira 3 240÷6,4 500÷100 dan 6 000÷1000.",
+        "evaluation": "Kira 4 725 ÷ 5, 5 600 ÷ 100 dan 8 000 ÷ 1 000 dalam konteks kumpulan yang diberi."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "945, 56 dan 8.",
+      "materials": "Kad nilai, model rak",
+      "remedial": "Agih 120 bahan kepada tiga kumpulan.",
+      "enrichment": "Cipta tiga ayat bahagi dengan hasil yang sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L021",
+      "year": 3,
+      "lesson": 21,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 51–56",
+      "title": "Menyusun langkah tambah dan tolak",
+      "objective": "Pada akhir PdP, murid dapat menyusun langkah tambah dan tolak mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil dan penerangan urutan tepat.",
+      "phases": {
+        "engagement": "Papar stok 2 400, terima 850 dan keluar 670.",
+        "exploration": "Pasangan susun kad perubahan mengikut masa.",
+        "explanation": "Guru modelkan tambah dan tolak dari kiri ke kanan; murid catat baki.",
+        "elaboration": "Kira 2 750+430−620 dan 4 000−350+720.",
+        "evaluation": "Kira 3 210 + 650 − 1 150 serta 2 900 − 375 + 820. Terangkan urutan satu item."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "2 710 dan 3 345.",
+      "materials": "Kad simbol, model bar",
+      "remedial": "Gunakan tiga nombor dua digit.",
+      "enrichment": "Bina dua cerita dengan operasi berlainan tetapi hasil sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L022",
+      "year": 3,
+      "lesson": 22,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nombor dan hasil tambahnya dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 28–38",
+      "title": "Melengkapkan ayat tambah daripada masalah harian",
+      "objective": "Pada akhir PdP, murid dapat melengkapkan ayat tambah daripada masalah harian mengikut kriteria kejayaan.",
+      "criteria": "Dua ayat matematik dan jumlah tepat.",
+      "phases": {
+        "engagement": "Papar kad dua kutipan 2 325 dan 845.",
+        "exploration": "Pasangan garis maklumat diberi dan tentukan soalan.",
+        "explanation": "Guru bina ayat tambah; murid label jumlah buku.",
+        "elaboration": "Kira 1 460+2 125 dan 1 230+510+2 040.",
+        "evaluation": "Kira jumlah dua kutipan 3 048 dan 1 275, kemudian jumlah tiga kutipan 1 205, 645 dan 2 430. Tulis ayat matematik."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "4 323 buku dan 4 280 buku; operasi tambah dipilih daripada konteks.",
+      "materials": "Kad cerita dan carta tempat",
+      "remedial": "Gunakan kutipan tiga digit.",
+      "enrichment": "Cipta cerita tiga kutipan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L023",
+      "year": 3,
+      "lesson": 23,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 60–65, 73–75",
+      "title": "Mewakilkan situasi harian dengan ayat darab",
+      "objective": "Pada akhir PdP, murid dapat mewakilkan situasi harian dengan ayat darab mengikut kriteria kejayaan.",
+      "criteria": "Dua ayat darab dan hasil berunit tepat.",
+      "phases": {
+        "engagement": "Papar empat rak dengan 132 fail setiap rak.",
+        "exploration": "Pasangan label bilangan rak dan isi setiap rak.",
+        "explanation": "Guru tunjuk 4×132 melalui cerakinan; murid semak dengan tambah.",
+        "elaboration": "Kira enam bekas dengan 125 kad dan empat pejabat menerima 215 buku.",
+        "evaluation": "Beri lima bekas dengan 243 kad setiap bekas dan tiga pejabat yang masing-masing menerima 325 buku. Tulis ayat dan hasil."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "1 215 kad dan 975 buku.",
+      "materials": "Kad rak, carta darab",
+      "remedial": "Guna tiga kumpulan 12.",
+      "enrichment": "Cipta cerita darab dengan hasil 1 200.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L024",
+      "year": 3,
+      "lesson": 24,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 73–76",
+      "title": "Membina cerita daripada ayat bahagi",
+      "objective": "Pada akhir PdP, murid dapat membina cerita daripada ayat bahagi mengikut kriteria kejayaan.",
+      "criteria": "Satu cerita bahagi sah dan dua hasil tepat.",
+      "phases": {
+        "engagement": "Papar ayat 2 450÷7 tanpa cerita.",
+        "exploration": "Pasangan cipta situasi jumlah barang dan tujuh bekas.",
+        "explanation": "Guru bezakan hasil bahagi dengan bilangan bekas; murid semak darab.",
+        "elaboration": "Cipta cerita 1 680÷8 dan kira enam kumpulan 215 kad.",
+        "evaluation": "Cipta satu cerita sepadan untuk 1 440 ÷ 6 serta selesaikan satu cerita tentang 5 kumpulan 325 kad."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "240 bagi setiap kumpulan; 1 625 kad.",
+      "materials": "Kad operasi, model bar",
+      "remedial": "Cipta cerita 24÷4 dengan pembilang.",
+      "enrichment": "Cipta dua cerita berbeza bagi ayat bahagi sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L025",
+      "year": 3,
+      "lesson": 25,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 51–56",
+      "title": "Menerangkan ayat operasi bergabung melalui cerita",
+      "objective": "Pada akhir PdP, murid dapat menerangkan ayat operasi bergabung melalui cerita mengikut kriteria kejayaan.",
+      "criteria": "Cerita sepadan dan dua hasil tepat.",
+      "phases": {
+        "engagement": "Papar 4 050−820+450 sebagai kad perubahan.",
+        "exploration": "Pasangan padankan operasi dengan peristiwa masuk dan keluar.",
+        "explanation": "Guru modelkan cerita dan tunjuk kesan menukar operasi.",
+        "elaboration": "Cipta cerita 2 850+460−315 dan banding 2 850−460+315.",
+        "evaluation": "Tulis cerita sepadan bagi 3 205 + 570 − 425 dan selesaikannya. Bandingkan dengan 3 205 − 570 + 425."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "3 350 dan 3 060; perubahan operasi mengubah keputusan.",
+      "materials": "Kad cerita, jadual stok",
+      "remedial": "Gunakan 100+20−10.",
+      "enrichment": "Cipta cerita dua operasi dengan hasil 3 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L026",
+      "year": 3,
+      "lesson": 26,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "2.1",
+          "text": "Tambah dan tolak dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 51–56",
+      "title": "Menyelesaikan masalah tambah dan tolak bergabung",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah tambah dan tolak bergabung mengikut kriteria kejayaan.",
+      "criteria": "Dua baki akhir tepat mengikut urutan.",
+      "phases": {
+        "engagement": "Papar stok 2 450 fail, terima 620 dan jual 485.",
+        "exploration": "Pasangan susun tiga kad urutan peristiwa.",
+        "explanation": "Guru modelkan jumlah selepas terima dan baki selepas jual.",
+        "elaboration": "Kira stok 2 800 terima 540 dan jual 320; ulang stok 3 600 jual 420 terima 150.",
+        "evaluation": "Lengkapkan cerita stok 3 125 menerima 740 dan menjual 555. Ulang untuk stok 4 300, jual 525 kemudian terima 340."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "3 310 dan 4 115 fail; operasi mengekalkan urutan peristiwa.",
+      "materials": "Kad stok, carta tempat",
+      "remedial": "Gunakan model bar tiga digit.",
+      "enrichment": "Cipta cerita dengan urutan operasi terbalik.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L027",
+      "year": 3,
+      "lesson": 27,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "2.2",
+          "text": "Darab dan bahagi dalam lingkungan 10 000"
+        }
+      ],
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi bagi sebarang nombor hingga empat digit dengan nombor satu digit, 10, 100 dan 1000, dan hasil darabnya hingga 10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 73–76",
+      "title": "Memilih darab atau bahagi daripada konteks",
+      "objective": "Pada akhir PdP, murid dapat memilih darab atau bahagi daripada konteks mengikut kriteria kejayaan.",
+      "criteria": "Dua operasi dan hasil berunit tepat.",
+      "phases": {
+        "engagement": "Papar enam bekas isi 210 dan 1 260 barang untuk enam bekas.",
+        "exploration": "Pasangan bezakan mencari jumlah dengan mencari isi setiap kumpulan.",
+        "explanation": "Guru padankan kedua-dua situasi dengan darab dan bahagi; murid semak songsang.",
+        "elaboration": "Kira tujuh bakul 120 biji dan 2 880 bahan diagih lapan kumpulan.",
+        "evaluation": "Tentukan operasi dan hasil bagi 8 bakul 125 biji setiap bakul serta 3 960 bahan dibahagi kepada 9."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "1 000 biji dan 440 bahan setiap kumpulan.",
+      "materials": "Kad situasi, model kumpulan",
+      "remedial": "Gunakan 4×5 dan 20÷4.",
+      "enrichment": "Cipta dua cerita songsang bagi satu fakta.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L028",
+      "year": 3,
+      "lesson": 28,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.1",
+          "text": "Menyatakan pecahan setara bagi pecahan wajar yang penyebutnya hingga 10."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 82–84",
+      "title": "Membina pecahan setara dengan lipatan",
+      "objective": "Pada akhir PdP, murid dapat membina pecahan setara dengan lipatan mengikut kriteria kejayaan.",
+      "criteria": "Dua pecahan setara dan satu bukti model tepat.",
+      "phases": {
+        "engagement": "Papar dua jalur sama panjang berpetak tiga dan enam.",
+        "exploration": "Pasangan lorek 1/3 serta 2/6 dan tindihkan model.",
+        "explanation": "Guru terangkan kesetaraan berdasarkan panjang lorekan serta faktor skala.",
+        "elaboration": "Lengkapkan 1/2=__/6 dan 2/5=__/10; tunjuk satu model.",
+        "evaluation": "Bina dan label 1/4 = __/8 dan 2/3 = __/9. Minta tunjuk kesetaraan bagi satu pasangan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "2/8 dan 6/9; panjang bahagian berlorek sama.",
+      "materials": "Jalur pecahan, pensel warna",
+      "remedial": "Padankan 1/2 dengan 2/4.",
+      "enrichment": "Cipta tiga pecahan setara bagi 1/3.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L029",
+      "year": 3,
+      "lesson": 29,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.1",
+          "text": "Menyatakan pecahan setara bagi pecahan wajar yang penyebutnya hingga 10."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 83–84",
+      "title": "Menunjukkan pecahan setara",
+      "objective": "Pada akhir PdP, murid dapat menunjukkan pecahan setara mengikut kriteria kejayaan.",
+      "criteria": "Dua pecahan setara dan satu model tepat.",
+      "phases": {
+        "engagement": "Papar jalur 1/2,2/4 dan 3/6.",
+        "exploration": "Pasangan tindihkan lorekan dan banding panjang.",
+        "explanation": "Guru tunjuk pengangka serta penyebut didarab faktor sama.",
+        "elaboration": "Lengkapkan 1/3=__/9 dan 2/5=__/10; lorek satu pasangan.",
+        "evaluation": "Lengkapkan 2/3 = __/6 dan 3/5 = __/10. Lorek satu pasangan pada jalur."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "4/6 dan 6/10; satu model menunjukkan panjang lorekan yang sama.",
+      "materials": "Jalur pecahan sama panjang",
+      "remedial": "Gunakan jalur perdua dan perempat.",
+      "enrichment": "Cari dua pecahan setara bagi 3/4.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L030",
+      "year": 3,
+      "lesson": 30,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.2",
+          "text": "Menukar pecahan wajar kepada bentuk termudah, penyebutnya hingga 10."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 85–86",
+      "title": "Menyatakan pecahan dalam bentuk termudah",
+      "objective": "Pada akhir PdP, murid dapat menyatakan pecahan dalam bentuk termudah mengikut kriteria kejayaan.",
+      "criteria": "Tiga pecahan termudah dan satu faktor tepat.",
+      "phases": {
+        "engagement": "Papar jalur 4/8 dan 1/2.",
+        "exploration": "Pasangan kelompokkan lapan petak kepada empat kumpulan dua.",
+        "explanation": "Guru tunjuk membahagi pengangka dan penyebut dengan faktor sepunya.",
+        "elaboration": "Ringkaskan 8/12,6/10 dan 5/15; tunjuk faktor.",
+        "evaluation": "Ringkaskan 6/8, 4/10 dan 3/9. Tunjuk faktor sepunya bagi satu item."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "3/4, 2/5 dan 1/3.",
+      "materials": "Jalur pecahan, kad faktor",
+      "remedial": "Ringkaskan 2/4 menggunakan gambar.",
+      "enrichment": "Ringkaskan 12/18 melalui dua cara.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L031",
+      "year": 3,
+      "lesson": 31,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan pecahan perseratus dalam perpuluhan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98",
+      "title": "Menulis pecahan perseratus sebagai perpuluhan",
+      "objective": "Pada akhir PdP, murid dapat menulis pecahan perseratus sebagai perpuluhan mengikut kriteria kejayaan.",
+      "criteria": "Tiga perpuluhan dan satu model tepat.",
+      "phases": {
+        "engagement": "Papar petak seratus dengan 37 petak berlorek.",
+        "exploration": "Pasangan kira puluh petak dan petak tunggal.",
+        "explanation": "Guru padankan 37/100 dengan 0.37; bezakan 7/100 daripada 7/10.",
+        "elaboration": "Tukar 23/100,8/100 dan 60/100 kepada perpuluhan.",
+        "evaluation": "Tulis 48/100, 5/100 dan 90/100 sebagai perpuluhan serta tunjuk satu pada petak seratus."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "0.48, 0.05 dan 0.90; 0.9 juga setara bagi item akhir.",
+      "materials": "Petak seratus, kad perpuluhan",
+      "remedial": "Tukar 1/100 dan 10/100.",
+      "enrichment": "Nyatakan dua bentuk perpuluhan bagi 50/100.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L032",
+      "year": 3,
+      "lesson": 32,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.3",
+          "text": "Menambah dan menolak dua pecahan wajar."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 90–92",
+      "title": "Menambah dua pecahan wajar",
+      "objective": "Pada akhir PdP, murid dapat menambah dua pecahan wajar mengikut kriteria kejayaan.",
+      "criteria": "Tiga hasil tambah dan satu penukaran penyebut tepat.",
+      "phases": {
+        "engagement": "Papar jalur 1/4 dan 3/8.",
+        "exploration": "Pasangan bahagikan jalur perempat kepada perlapan yang sama.",
+        "explanation": "Guru tunjuk 1/4=2/8 lalu tambah 3/8; murid jelaskan penyebut.",
+        "elaboration": "Kira 1/6+2/6,1/3+1/6 dan 1/4+3/8 menggunakan jalur.",
+        "evaluation": "Kira 2/7 + 3/7, 1/2 + 1/6 dan 1/5 + 3/10. Tunjuk penyebut sepadan pada satu item."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "5/7, 2/3 dan 1/2; jawapan setara diterima.",
+      "materials": "Jalur pecahan, kad operasi",
+      "remedial": "Tambah pecahan dengan penyebut sama.",
+      "enrichment": "Cipta dua pecahan dengan jumlah 3/4.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L033",
+      "year": 3,
+      "lesson": 33,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.3",
+          "text": "Menambah dan menolak dua pecahan wajar."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 93–95",
+      "title": "Menolak dua pecahan wajar",
+      "objective": "Pada akhir PdP, murid dapat menolak dua pecahan wajar mengikut kriteria kejayaan.",
+      "criteria": "Tiga hasil tolak dan satu penukaran penyebut tepat.",
+      "phases": {
+        "engagement": "Papar jalur 5/6 dan 1/3.",
+        "exploration": "Pasangan wakilkan 1/3 sebagai 2/6 dan keluarkan lorekan.",
+        "explanation": "Guru modelkan tolak dengan penyebut sama; murid semak tambah.",
+        "elaboration": "Kira 6/9−2/9,5/6−1/3 dan 3/5−1/10; tunjuk langkah.",
+        "evaluation": "Kira 4/7 − 1/7, 3/4 − 1/8 dan 4/5 − 3/10. Tunjukkan penukaran satu penyebut."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "3/7, 5/8 dan 1/2.",
+      "materials": "Jalur pecahan, kad operasi",
+      "remedial": "Tolak 3/4−1/4.",
+      "enrichment": "Cipta dua pecahan berlainan penyebut dengan beza 1/2.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L034",
+      "year": 3,
+      "lesson": 34,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.4",
+          "text": "Mengenal pasti pecahan tak wajar dan nombor bercampur melibatkan penyebutnya hingga 10."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 87–89",
+      "title": "Mengenal pecahan tak wajar dan nombor bercampur",
+      "objective": "Pada akhir PdP, murid dapat mengenal pecahan tak wajar dan nombor bercampur mengikut kriteria kejayaan.",
+      "criteria": "Dua model dan nombor bercampur tepat.",
+      "phases": {
+        "engagement": "Papar sembilan kepingan perempat.",
+        "exploration": "Pasangan susun dua keseluruhan dan satu kepingan tambahan.",
+        "explanation": "Guru kaitkan 9/4 dengan 2 1/4; murid terangkan bahagian bulat.",
+        "elaboration": "Bina 5/3 dan 9/5 lalu tukar kepada nombor bercampur.",
+        "evaluation": "Bina 7/3 dan 11/5 daripada jalur yang bersaiz sama. Tulis nombor bercampur bagi setiap model."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "2 dan 1/3; 2 dan 1/5.",
+      "materials": "Jalur pecahan dan kad simbol",
+      "remedial": "Bina 3/2 menggunakan dua jalur.",
+      "enrichment": "Tukar nombor bercampur 3 2/5 kepada pecahan tak wajar.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L035",
+      "year": 3,
+      "lesson": 35,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan pecahan perseratus dalam perpuluhan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98",
+      "title": "Menulis perpuluhan daripada petak seratus",
+      "objective": "Pada akhir PdP, murid dapat menulis perpuluhan daripada petak seratus mengikut kriteria kejayaan.",
+      "criteria": "Tiga perpuluhan dan satu digit perseratus tepat.",
+      "phases": {
+        "engagement": "Papar petak 0.06 dan 0.60 bersebelahan.",
+        "exploration": "Pasangan kira petak berlorek dan padankan kad nilai.",
+        "explanation": "Guru jelaskan tempat persepuluh dan perseratus menggunakan 0.06.",
+        "elaboration": "Tukar 28/100,3/100 dan 81/100; label digit perseratus.",
+        "evaluation": "Baca dan tulis 15/100, 4/100 dan 72/100. Pada satu item, nyatakan digit pada tempat perseratus."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "0.15, 0.04 dan 0.72. Digit terakhir ialah tempat perseratus.",
+      "materials": "Petak seratus, carta nilai tempat",
+      "remedial": "Padankan 1/100 dengan 0.01.",
+      "enrichment": "Banding 0.09 dan 0.90 menggunakan rajah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L036",
+      "year": 3,
+      "lesson": 36,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.1",
+          "text": "Pecahan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan pecahan perseratus dalam perpuluhan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98",
+      "title": "Menyatakan lorekan perseratus dalam bentuk perpuluhan",
+      "objective": "Pada akhir PdP, murid dapat menyatakan lorekan perseratus dalam bentuk perpuluhan mengikut kriteria kejayaan.",
+      "criteria": "Dua lorekan dan dua pecahan perseratus tepat.",
+      "phases": {
+        "engagement": "Papar petak 0.08 dan 0.80.",
+        "exploration": "Pasangan lorek dua grid baharu dengan 25 dan 9 petak.",
+        "explanation": "Guru padankan bilangan lorekan dengan pecahan perseratus dan perpuluhan.",
+        "elaboration": "Lorek 0.36 dan 0.05; tulis pecahan perseratus.",
+        "evaluation": "Lorek dan label 0.42 dan 0.07. Tulis pecahan perseratus bagi kedua-duanya."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "42 dan 7 daripada 100 petak; 42/100 dan 7/100.",
+      "materials": "Petak seratus dan pensel warna",
+      "remedial": "Lorek satu serta sepuluh petak.",
+      "enrichment": "Tunjuk 0.50 dengan dua bentuk simbol setara.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L037",
+      "year": 3,
+      "lesson": 37,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.1",
+          "text": "Membanding nilai dua perpuluhan melibatkan hingga dua tempat perpuluhan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 99",
+      "title": "Membandingkan dua perpuluhan hingga dua tempat",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua perpuluhan hingga dua tempat mengikut kriteria kejayaan.",
+      "criteria": "Tiga perbandingan dan satu bukti tepat.",
+      "phases": {
+        "engagement": "Papar 0.56 dan 0.6 pada jalur seratus.",
+        "exploration": "Pasangan tulis 0.6 sebagai 0.60 dan tindih jalur.",
+        "explanation": "Guru banding digit persepuluh dahulu dan perseratus jika sama.",
+        "elaboration": "Banding 0.32/0.4,0.80/0.8 dan 0.74/0.69; beri satu bukti.",
+        "evaluation": "Bandingkan 0.48 dengan 0.5, 0.70 dengan 0.7 dan 0.63 dengan 0.59. Tunjukkan satu bukti bergambar."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "0.48 < 0.5; 0.70 = 0.7; 0.63 > 0.59.",
+      "materials": "Jalur seratus, carta nilai tempat",
+      "remedial": "Banding 0.2 dengan 0.5.",
+      "enrichment": "Susun empat perpuluhan yang mempunyai digit hampir sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L038",
+      "year": 3,
+      "lesson": 38,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.2",
+          "text": "Menambah dan menolak dua perpuluhan melibatkan hingga dua tempat perpuluhan, hasil tambahnya sehingga sifar perpuluhan sembilan sembilan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 100–101",
+      "title": "Menambah dua perpuluhan hingga dua tempat",
+      "objective": "Pada akhir PdP, murid dapat menambah dua perpuluhan hingga dua tempat mengikut kriteria kejayaan.",
+      "criteria": "Tiga hasil tambah dan satu model sepadan.",
+      "phases": {
+        "engagement": "Papar petak seratus bagi 0.24 dan 0.37.",
+        "exploration": "Pasangan gabungkan 24 dan 37 petak dan kumpul sepuluh perseratus.",
+        "explanation": "Guru tunjuk titik perpuluhan sejajar serta pertukaran tempat.",
+        "elaboration": "Kira 0.18+0.29,0.34+0.47 dan 0.52+0.30.",
+        "evaluation": "Kira 0.16 + 0.25, 0.45 + 0.39 dan 0.53 + 0.40. Minta satu semakan menggunakan petak."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "0.41, 0.84 dan 0.93.",
+      "materials": "Petak seratus, carta tempat",
+      "remedial": "Tambah 0.12+0.23 tanpa pertukaran.",
+      "enrichment": "Cipta dua perpuluhan berjumlah 0.95.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L039",
+      "year": 3,
+      "lesson": 39,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.2",
+          "text": "Menambah dan menolak dua perpuluhan melibatkan hingga dua tempat perpuluhan, hasil tambahnya sehingga sifar perpuluhan sembilan sembilan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 102–103",
+      "title": "Menolak dua perpuluhan hingga dua tempat",
+      "objective": "Pada akhir PdP, murid dapat menolak dua perpuluhan hingga dua tempat mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil tolak dan satu semakan songsang tepat.",
+      "phases": {
+        "engagement": "Papar 0.73 pada petak seratus.",
+        "exploration": "Pasangan keluarkan 28 petak dengan pertukaran satu persepuluh.",
+        "explanation": "Guru tunjuk tolakan menegak; murid semak melalui tambah.",
+        "elaboration": "Kira 0.82−0.36 dan 0.70−0.24; semak satu.",
+        "evaluation": "Kira 0.64 − 0.19 dan 0.90 − 0.37. Tunjukkan satu semakan tambah songsang."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "0.45 dan 0.53; contoh semakan 0.53 + 0.37 = 0.90.",
+      "materials": "Petak seratus, carta tempat",
+      "remedial": "Tolak 0.45−0.12.",
+      "enrichment": "Cipta tolakan perpuluhan dengan beza 0.35.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L040",
+      "year": 3,
+      "lesson": 40,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.2",
+          "text": "Menyebut dan menulis satu peratus hingga seratus peratus."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 104–106",
+      "title": "Menyebut dan menulis peratus",
+      "objective": "Pada akhir PdP, murid dapat menyebut dan menulis peratus mengikut kriteria kejayaan.",
+      "criteria": "Tiga sebutan atau tulisan peratus tepat.",
+      "phases": {
+        "engagement": "Papar 27 petak berlorek daripada 100.",
+        "exploration": "Pasangan kira dan padankan kad 27% dengan model.",
+        "explanation": "Guru terangkan simbol peratus bermaksud daripada seratus; murid baca nama.",
+        "elaboration": "Sebut 32%, tulis enam puluh lima peratus dan wakilkan 10%.",
+        "evaluation": "Sebut 14%, tulis sembilan puluh enam peratus dan nyatakan cara menulis seratus peratus."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil sendiri dan jelaskan cara menyemaknya; guru tentukan tindakan susulan berdasarkan evidens.",
+      "teacher_evidence": "Empat belas peratus; 96%; 100%.",
+      "materials": "Petak seratus, kad peratus",
+      "remedial": "Padankan 10% dan 50% dengan grid.",
+      "enrichment": "Cipta kad peratus dan tukar dengan rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    }
+  ]
+}
