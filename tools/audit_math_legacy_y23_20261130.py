@@ -31,11 +31,16 @@ def main():
     if a.year==2:
         # Local QA process only. Exact source identity and generic original
         # objective required; this does not install anything in production.
-        proposal_path=Path(__file__).resolve().parents[1]/"audits/math_legacy_y2_ordinary_batch01_20261130.json"
-        proposal=json.loads(proposal_path.read_text(encoding="utf-8"))
-        assert proposal["source_commit"]==PIN and proposal["status"]=="QA_HOLD"
-        revisions={r["lesson_id"]:r for r in proposal["records"]}
-        assert len(revisions)==12 and all(r["ready"] is False for r in revisions.values())
+        revisions={}
+        for batch,count in ((1,12),(2,11)):
+            proposal_path=Path(__file__).resolve().parents[1]/f"audits/math_legacy_y2_ordinary_batch{batch:02d}_20261130.json"
+            proposal=json.loads(proposal_path.read_text(encoding="utf-8"))
+            assert proposal["source_commit"]==PIN and proposal["status"]=="QA_HOLD"
+            assert len(proposal["records"])==count
+            for record in proposal["records"]:
+                assert record["ready"] is False and record["lesson_id"] not in revisions
+                revisions[record["lesson_id"]]=record
+        assert len(revisions)==23
         original_rows=runtime._rph_rows
         def proposed_rows(state,*args,**kwargs):
             rows=original_rows(state,*args,**kwargs)
