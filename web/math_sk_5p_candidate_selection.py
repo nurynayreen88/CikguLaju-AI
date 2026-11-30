@@ -7,6 +7,8 @@ from pathlib import Path
 from web import native_telegram_sequence_rph_client as native
 from web.math_sk_5p_batch_expansion import NEW_IDS, record_for, UNIT_NAMES
 
+from web import math_sk_5p_hour_batch as hour_batch
+
 BANK=Path(__file__).resolve().parents[1]/"audits/rph_5p_math_sk_t4_batch01_20261130.json"
 
 def norm(text):
@@ -19,7 +21,9 @@ def select_candidate(year,subject,unit,lesson):
         raise ValueError("Wrong native Mathematics unit")
     if not isinstance(lesson,str) or not re.fullmatch(r"SK27-MATH-Y4-L[0-9]{3}",lesson):
         raise ValueError("Wrong native Mathematics lesson")
-    if lesson in NEW_IDS:
+    if lesson in hour_batch.HOUR_IDS:
+        record=hour_batch.record_for(lesson)
+    elif lesson in NEW_IDS:
         record=record_for(lesson)
     else:
         bank=json.loads(BANK.read_text(encoding="utf-8"))

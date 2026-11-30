@@ -1,0 +1,271 @@
+{
+  "qa_run": 46375954192,
+  "records": {
+    "SK27-MATH-Y4-L001": {
+      "source": {
+        "aids_pak21_emk": "Kad digit dan carta nilai tempat / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid memperoleh sekurang-kurangnya 3/4 respons nilai nombor dengan tepat.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L001",
+        "objective": "Pada akhir PdP, murid dapat menyatakan nombor hingga 100 000 dan menentukan nilai nombor hingga 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 1–8. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan carta nilai tempat bagi nombor empat digit. Pengayaan: Bina dua nombor lima digit daripada digit sama dan jelaskan perbandingan.",
+        "sk": "1.1 Nilai nombor  ",
+        "sp": "1.1.1 — Menyatakan nombor hingga 100 000; 1.1.2 — Menentukan nilai nombor hingga 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Nilai nombor hingga 100 000",
+        "year": 4
+      },
+      "sha256": "1e4e6fbc3d3579691abdf73cc8ae0e65cacaf65f1ad13bc7e7cb292eb9b48d93",
+      "sp_codes": [
+        "1.1.1",
+        "1.1.2"
+      ]
+    },
+    "SK27-MATH-Y4-L002": {
+      "source": {
+        "aids_pak21_emk": "Pembilang dan kad nombor / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid mengelaskan sekurang-kurangnya 3/4 nombor dengan tepat dan memberi alasan digit sa.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L002",
+        "objective": "Pada akhir PdP, murid dapat mencirikan nombor genap dan nombor ganjil dan mengelaskan nombor genap dan nombor ganjil",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 9–10. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan pembilang dalam pasangan bagi nombor satu digit. Pengayaan: Cipta nombor lima digit genap dan ganjil menggunakan set digit sama.",
+        "sk": "1.2 Nombor genap dan Nombor ganjil  ",
+        "sp": "1.2.1 — Mencirikan nombor genap dan nombor ganjil; 1.2.2 — Mengelaskan nombor genap dan nombor ganjil",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Nombor genap dan nombor ganjil",
+        "year": 4
+      },
+      "sha256": "95ef7ee097c578349d45143da982043366104b5c2285cbef207e489651b7ba99",
+      "sp_codes": [
+        "1.2.1",
+        "1.2.2"
+      ]
+    },
+    "SK27-MATH-Y4-L003": {
+      "source": {
+        "aids_pak21_emk": "Rajah balang sama besar dan kad kuantiti / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid memberi dua anggaran munasabah dan menjelaskan hubungan dengan kuantiti rujukan.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L003",
+        "objective": "Pada akhir PdP, murid dapat memberi anggaran kuantiti berdasarkan set rujukan yang diberi dan menentukan kewajaran jawapan",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 13–14. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan gambar suku, separuh dan penuh dengan nilai kecil. Pengayaan: Bina situasi anggaran lain dengan rujukan dan kepadatan seragam.",
+        "sk": "1.3 Penganggaran  ",
+        "sp": "1.3.1 — Memberi anggaran kuantiti berdasarkan set rujukan yang diberi dan menentukan kewajaran jawapan",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Penganggaran kuantiti",
+        "year": 4
+      },
+      "sha256": "5b3e6603455d5cd214b62b2f88614a25f8dbf11e55bf0bbee5efffd875bc5d55",
+      "sp_codes": [
+        "1.3.1"
+      ]
+    },
+    "SK27-MATH-Y4-L004": {
+      "source": {
+        "aids_pak21_emk": "Garis nombor dan carta nilai tempat / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid mendapat sekurang-kurangnya 3/4 hasil pembundaran dan menunjukkan titik tengah yang betul.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L004",
+        "objective": "Pada akhir PdP, murid dapat membundarkan nombor bulat hingga puluh ribu terdekat",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 15–17. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Mulakan dengan pembundaran puluh menggunakan garis nombor. Pengayaan: Cari dua nombor yang dibundarkan kepada 60 000 pada puluh ribu terdekat.",
+        "sk": "1.4 Pembundaran  ",
+        "sp": "1.4.1 — Membundarkan nombor bulat hingga puluh ribu terdekat",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Pembundaran hingga puluh ribu terdekat",
+        "year": 4
+      },
+      "sha256": "d4bd1fbbe23bb4622643baf18aa8bf119b26af503d9eadab260690c4f6bda5de",
+      "sp_codes": [
+        "1.4.1"
+      ]
+    },
+    "SK27-MATH-Y4-L006": {
+      "source": {
+        "aids_pak21_emk": "Carta nilai tempat dan kad rekod / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid menyelesaikan kedua-dua penambahan dengan tepat dan menunjukkan satu pertukaran nilai tempat.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L006",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tambah hingga empat nombor, hasil tambahnya dalam lingkungan 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 18–21. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan dua nombor kecil sebelum tiga nombor. Pengayaan: Bina penambahan empat nombor dengan jumlah kurang daripada 100 000.",
+        "sk": "1.6 Operasi asas dalam lingkungan 100 000  ",
+        "sp": "1.6.1 — Menyelesaikan ayat matematik tambah hingga empat nombor, hasil tambahnya dalam lingkungan 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Tambah hingga empat nombor",
+        "year": 4
+      },
+      "sha256": "7b408a26fd31e1b3d5c9a208cbcc7abcdb9b6007376e8d41101771f3ae060e61",
+      "sp_codes": [
+        "1.6.1"
+      ]
+    },
+    "SK27-MATH-Y4-L007": {
+      "source": {
+        "aids_pak21_emk": "Carta nilai tempat dan kad stok / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid memperoleh kedua-dua beza tepat dan menunjukkan satu semakan tambah songsang.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L007",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tolak melibatkan dua nombor dalam lingkungan 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 23–25. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Bimbing pertukaran satu nilai tempat dengan nombor kecil. Pengayaan: Cipta penolakan merentas sifar dan semak melalui tambah.",
+        "sk": "1.6 Operasi asas dalam lingkungan 100 000  ",
+        "sp": "1.6.2 — Menyelesaikan ayat matematik tolak melibatkan dua nombor dalam lingkungan 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Tolak dua nombor",
+        "year": 4
+      },
+      "sha256": "616e609acca74962ed2dff9b20655d5cc98cc5bae962c2f5f079a33bc2503f33",
+      "sp_codes": [
+        "1.6.2"
+      ]
+    },
+    "SK27-MATH-Y4-L008": {
+      "source": {
+        "aids_pak21_emk": "Kad stok dan model bar / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid mendapat kedua-dua hasil tepat dan mencatat kedua-dua baki perantaraan.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L008",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tolak melibatkan dua nombor dari satu nombor dalam lingkungan 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 26. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan dua pengeluaran kecil secara berperingkat. Pengayaan: Bandingkan hasil menolak dua kuantiti berturutan dengan menolak jumlah kedua-duanya.",
+        "sk": "1.6 Operasi asas dalam lingkungan 100 000  ",
+        "sp": "1.6.3 — Menyelesaikan ayat matematik tolak melibatkan dua nombor dari satu nombor dalam lingkungan 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Tolak dua nombor daripada satu nombor",
+        "year": 4
+      },
+      "sha256": "d17a1aff06e795e814c15eafe9085b5d772bce8ed0ac509821f220e8dc4a8dc1",
+      "sp_codes": [
+        "1.6.3"
+      ]
+    },
+    "SK27-MATH-Y4-L009": {
+      "source": {
+        "aids_pak21_emk": "Carta nilai tempat dan kad faktor / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid memperoleh tiga hasil darab tepat dan menjelaskan satu perubahan nilai tempat.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L009",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik darab bagi sebarang nombor hingga lima digit dengan nombor hingga dua digit, 100, 1000, hasil darabnya hingga 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 30–36. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan pecahan faktor puluh dan sa berpandu. Pengayaan: Bina tiga ayat darab dengan hasil kurang daripada 100 000.",
+        "sk": "1.6 Operasi asas dalam lingkungan 100 000  ",
+        "sp": "1.6.4 — Menyelesaikan ayat matematik darab bagi sebarang nombor hingga lima digit dengan nombor hingga dua digit, 100, 1000, hasil darabnya hingga 100 000.",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Darab nombor hingga lima digit",
+        "year": 4
+      },
+      "sha256": "d4e1cba90a8fbac9dc212389ad845956c6d5ac428d5692031e3f6dfc1cd62dfa",
+      "sp_codes": [
+        "1.6.4"
+      ]
+    },
+    "SK27-MATH-Y4-L010": {
+      "source": {
+        "aids_pak21_emk": "Carta nilai tempat dan kad operasi / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid mendapat ketiga-tiga hasil bahagi tepat serta satu semakan songsang.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L010",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik bahagi bagi sebarang nombor dalam lingkungan 100 000 dengan nombor hingga dua digit, 100 dan 1000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 37–43. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Mulakan dengan pembahagian tepat oleh pembahagi satu digit. Pengayaan: Bina satu pembahagian dua digit dan semak hasil melalui darab.",
+        "sk": "1.6 Operasi asas dalam lingkungan 100 000  ",
+        "sp": "1.6.5 — Menyelesaikan ayat matematik bahagi bagi sebarang nombor dalam lingkungan 100 000 dengan nombor hingga dua digit, 100 dan 1000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Bahagi dalam lingkungan 100 000",
+        "year": 4
+      },
+      "sha256": "6448a0ed5a0424a4d35f70066cffc995d8bb71a2ba2474023b91d0e7ce5906af",
+      "sp_codes": [
+        "1.6.5"
+      ]
+    },
+    "SK27-MATH-Y4-L012": {
+      "source": {
+        "aids_pak21_emk": "Kad stok dan carta perubahan / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid menyelesaikan kedua-dua ayat dengan tepat dan merekod hasil pertama.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L012",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 28–29. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan kad warna berbeza bagi tambah dan tolak. Pengayaan: Cipta ayat bergabung yang menghasilkan baki 40 000.",
+        "sk": "1.7 Operasi bergabung  ",
+        "sp": "1.7.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Operasi bergabung tambah dan tolak",
+        "year": 4
+      },
+      "sha256": "06c7c6bf08479b84a4f951988741e45e7fb789a80e895e3eefc009b37ecd675e",
+      "sp_codes": [
+        "1.7.1"
+      ]
+    },
+    "SK27-MATH-Y4-L013": {
+      "source": {
+        "aids_pak21_emk": "Kad operasi dan garis nombor / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid menunjukkan hasil perantaraan dan akhir tepat serta menerangkan kesilapan urutan.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L013",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 28–29. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan nombor kecil dan anak panah arah perubahan. Pengayaan: Bina dua cara pengiraan, satu salah, untuk dikenal pasti rakan.",
+        "sk": "1.7 Operasi bergabung  ",
+        "sp": "1.7.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Operasi bergabung tambah dan tolak",
+        "year": 4
+      },
+      "sha256": "d823dd98b68a73569d85bbbcdaaa42238dea0a41963eefae37619500ffad54fa",
+      "sp_codes": [
+        "1.7.1"
+      ]
+    },
+    "SK27-MATH-Y4-L014": {
+      "source": {
+        "aids_pak21_emk": "Kad operasi dan jadual langkah / Perbincangan dan semakan berpasangan / Ketelitian dan kerjasama",
+        "closure": "(5 minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+        "criteria": "Murid memperoleh kedua-dua hasil tepat serta merekod hasil operasi pertama.",
+        "curriculum": "KSSR SK",
+        "lesson_id": "SK27-MATH-Y4-L014",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan 100 000",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 44–47. DRAF QA DALAMAN — BELUM TERBIT.",
+        "reflection": "",
+        "remedial_enrichment": "Pemulihan: Gunakan dua operasi dengan nombor kecil dahulu. Pengayaan: Cipta operasi bergabung darab dan bahagi dengan hasil bulat.",
+        "sk": "1.7 Operasi bergabung  ",
+        "sp": "1.7.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan 100 000",
+        "subject": "Matematik",
+        "topic": "Nombor dan operasi / Operasi bergabung darab dan bahagi",
+        "year": 4
+      },
+      "sha256": "767397ce6acbcd8c14c0204bb46d26bb12d4a993884d447ec30802e96a9e7c70",
+      "sp_codes": [
+        "1.7.2"
+      ]
+    }
+  }
+}

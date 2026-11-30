@@ -10,6 +10,7 @@ import fitz
 from web import math_sk_5p_candidate_web as candidate
 from web import math_sk_5p_candidate_selection as selection
 from web.math_sk_5p_batch_expansion import NEW_IDS, record_for, UNIT_NAMES
+from web.math_sk_5p_hour_batch import HOUR_IDS, record_for as hour_record_for
 from web_v1_sessions import issue_session_ticket
 
 SECRET="test-only-math-sk-5p-candidate-not-production"
@@ -23,7 +24,8 @@ class CandidateTest(unittest.TestCase):
         self.app.register_blueprint(candidate.create_blueprint(published=True))
         self.client=self.app.test_client()
         self.records=json.loads(selection.BANK.read_text())["records"]+[record_for(x) for x in sorted(NEW_IDS)]
-        self.assertEqual(len({r["lesson_id"] for r in self.records}),42)
+        self.records.extend(hour_record_for(lesson) for lesson in sorted(HOUR_IDS))
+        self.assertEqual(len({r["lesson_id"] for r in self.records}),54)
         self.account={"telegram_user_id":42,"authenticated":True,"free_remaining":10,"rakan_pembangun":True}
         stack=ExitStack()
         self.addCleanup(stack.close)
@@ -45,11 +47,11 @@ class CandidateTest(unittest.TestCase):
         return self.client.post(candidate.URL,json=self.payload(r,fmt,**updates),headers={"Origin":candidate.ORIGIN})
     def login(self):
         self.client.set_cookie(candidate.COOKIE,issue_session_ticket(42,SECRET))
-    def test_all_42_personalized_downloads(self):
+    def test_all_54_personalized_downloads(self):
         self.login()
         for r in self.records:
             for fmt in ("word","pdf"):
-                response=self.post(r,fmt,teacher_class="4 Amanah",teacher_students="30",teacher_start="08:00",teacher_end="08:30",reflection_mode="manual",reflection="Semakan hasil kerja individu.")
+                response=self.post(r,fmt,teacher_class="4 Amanah",teacher_students="30",teacher_start="08:00",teacher_end="09:00" if r["duration_minutes"] == 60 else "08:30",reflection_mode="manual",reflection="Semakan hasil kerja individu.")
                 self.assertEqual(response.status_code,200,(r["lesson_id"],fmt,response.get_json(silent=True)))
                 if fmt=="word":
                     doc=Document(BytesIO(response.data))
@@ -81,7 +83,7 @@ class CandidateTest(unittest.TestCase):
         self.assertEqual(self.post(r).status_code,404)
 
 
-    def test_published_42_only_and_no_charge_on_denial(self):
+    def test_published_54_only_and_no_charge_on_denial(self):
         from web.math_sk_5p_release import FLAG, is_released
         self.login()
         url="/api/kssr/sk/math/5p/download"
@@ -107,7 +109,7 @@ class CandidateTest(unittest.TestCase):
                         with fitz.open(stream=response.data,filetype="pdf") as doc:
                             self.assertEqual(len(doc),1)
                             self.assertNotIn("DRAF QA",doc[0].get_text())
-            self.assertEqual(post(self.records[0],lesson="SK27-MATH-Y4-L001").status_code,404)
+            self.assertEqual(post(self.records[0],lesson="SK27-MATH-Y4-L016").status_code,404)
             self.assertEqual(post(self.records[0],year=5).status_code,404)
             self.debit.assert_not_called()
             self.account.update(rakan_pembangun=False)
