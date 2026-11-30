@@ -5,6 +5,9 @@ on:
       - 'audits/math_sk_y5_y6_5p_*_20261130.json'
       - 'tools/audit_math_sk_y5_y6_5p_pinned_native.py'
       - '.github/workflows/math-sk-y5-y6-5p-native-qa.yml'
+      - 'web/math_sk_5p_y56_private.py'
+      - 'tests/test_math_sk_5p_y56_private.py'
+      - 'audits/math_y56_pinned_source/**'
 permissions:
   contents: read
   actions: read
@@ -29,6 +32,8 @@ jobs:
           run-id: 46390286978
           github-token: ${{ github.token }}
       - run: python tools/audit_math_sk_y5_y6_5p_pinned_native.py --native qa_native --print-report qa_print_artifact/report.json --output native_catalogue_report.json
+      - run: CI_REQUIRE_MATH_Y56_PRINT_LOCK=1 PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_y56_private.py -v
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_candidate_web.py -v
       - uses: actions/upload-artifact@v4
         if: always()
         with:
