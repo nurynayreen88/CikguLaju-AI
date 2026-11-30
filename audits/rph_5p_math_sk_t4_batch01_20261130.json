@@ -1,0 +1,323 @@
+{
+  "schema": "cikgulaju.math_sk.5p.source_adaptation_candidate.v1",
+  "status": "QA_HOLD",
+  "source": {
+    "commit": "4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55",
+    "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+    "blob_sha": "619869a8b9799695995f2bf229b5714607226124"
+  },
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y4-L044",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mendarab nilai wang dengan nombor dua digit",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "textbook_pages": "112–113",
+      "original_source_row": "044|3.1.3|112–113|mendarab nilai wang dengan nombor dua digit|Wang mainan, resit simulasi dan jadual ringgit–sen.|Paparkan harga satu set RM138 dan pesanan 24 set. Bahagi faktor kepada 20 dan 4 untuk menyemak.|Pecahkan bilangan set kepada puluh dan sa, kira dua hasil darab kemudian jumlahkannya.|Kira kos 36 set pada RM225 dan 18 set pada RM148. Sertakan unit wang.|RM8 100 dan RM2 664.",
+      "materials_from_source": "Wang mainan, resit simulasi dan jadual ringgit–sen.",
+      "source_evidence_pbd": "RM8 100 dan RM2 664.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru tunjuk resit RM138 seunit dan pesanan 24 set; murid anggar jumlah melebihi RM2 000.",
+        "exploration": "Murid pecahkan 24 kepada 20 dan 4 pada jadual ringgit–sen, kira RM2 760 dan RM552.",
+        "explanation": "Guru dan murid gabungkan dua hasil darab kepada RM3 312 serta terangkan penjajaran nilai tempat.",
+        "elaboration": "Pasangan kira 36 set pada RM225 dengan pecahan 30 + 6 dan bandingkan bentuk lazim.",
+        "evaluation": "Murid jawab secara individu kos 18 set pada RM148; semak RM2 664 dan unit RM. Guru semak juga hasil pasangan RM8 100."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid mengira kedua-dua kos pesanan dengan tepat (2/2), termasuk unit RM."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L046",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "membahagi jumlah wang dengan nombor dua digit",
+      "sp_codes": [
+        "3.1.4"
+      ],
+      "textbook_pages": "114–115",
+      "original_source_row": "046|3.1.4|114–115|membahagi jumlah wang dengan nombor dua digit|Wang mainan, resit simulasi dan jadual ringgit–sen.|Lakar RM7 560 dibahagi kepada 18 sumbangan sama besar. Semak hasil darab semula.|Agihkan jumlah wang secara sama rata dalam rajah dan semak dengan mendarab harga seunit.|Cari nilai seunit bagi RM9 240 untuk 22 barang dan RM5 400 untuk 15 barang.|RM420 dan RM360.",
+      "materials_from_source": "Wang mainan, resit simulasi dan jadual ringgit–sen.",
+      "source_evidence_pbd": "RM420 dan RM360.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru papar jumlah sumbangan RM7 560 untuk 18 penerima; murid nyatakan makna agihan sama rata.",
+        "exploration": "Murid lakar 18 bahagian dan guna bentuk lazim untuk memperoleh RM420 setiap bahagian.",
+        "explanation": "Guru bimbing murid semak RM420 × 18 = RM7 560 serta jelaskan nilai seunit.",
+        "elaboration": "Murid kira nilai seunit bagi RM9 240 untuk 22 barang; pasangan semak hasil darab songsang.",
+        "evaluation": "Secara individu, murid kira RM5 400 untuk 15 barang. Guru semak RM360 dan hasil latihan RM420."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua nilai seunit dengan tepat (2/2), termasuk unit RM."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L048",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menjumlah dan menolak daripada baki wang",
+      "sp_codes": [
+        "3.2.1"
+      ],
+      "textbook_pages": "110–111",
+      "original_source_row": "048|3.2.1|110–111|menjumlah dan menolak daripada baki wang|Kad wang dan kad operasi bergabung pada jadual ringgit–sen.|Paparkan rekod RM18 500, terima RM2 750 dan bayar RM3 425. Gariskan waktu bagi setiap urus niaga.|Label penerimaan dan bayaran pada garis masa, lalu nyatakan kesannya terhadap baki.|Selesaikan RM24 800 + RM3 250 − RM7 580 dan RM10 500 − RM2 500 + RM985.|RM20 470 dan RM8 985.",
+      "materials_from_source": "Kad wang dan kad operasi bergabung pada jadual ringgit–sen.",
+      "source_evidence_pbd": "RM20 470 dan RM8 985.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru papar baki RM18 500, penerimaan RM2 750 dan bayaran RM3 425; murid kenal pasti tanda operasi.",
+        "exploration": "Murid susun kad urus niaga mengikut urutan dan catat baki selepas penerimaan RM21 250.",
+        "explanation": "Guru bimbing penolakan bayaran dan murid terangkan baki RM17 825 melalui jadual ringgit–sen.",
+        "elaboration": "Murid selesaikan RM24 800 + RM3 250 − RM7 580 dengan merekod baki perantaraan RM28 050.",
+        "evaluation": "Murid jawab RM10 500 − RM2 500 + RM985 secara individu; guru semak RM8 985 dan hasil latihan RM20 470."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua baki dengan tepat (2/2) mengikut urutan operasi."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L050",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengira gabungan darab dan bahagi wang",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "textbook_pages": "116–117",
+      "original_source_row": "050|3.2.2|116–117|mengira gabungan darab dan bahagi wang|Kad wang dan kad operasi bergabung pada jadual ringgit–sen.|Modelkan RM8 400 ÷ 12 × 5 melalui nilai per set lalu nilai bagi lima set.|Cari nilai satu set sebelum menentukan nilai bagi semua set yang diperlukan.|Kira RM9 600 ÷ 16 × 7 dan RM145 × 24 ÷ 6. Tulis hasil perantaraan bagi satu item.|RM4 200 dan RM580.",
+      "materials_from_source": "Kad wang dan kad operasi bergabung pada jadual ringgit–sen.",
+      "source_evidence_pbd": "RM4 200 dan RM580.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru papar RM8 400 bagi 12 set; murid jangka sama ada harga lima set lebih kecil daripada jumlah asal.",
+        "exploration": "Murid bahagikan RM8 400 kepada 12 bahagian untuk mendapatkan nilai satu set RM700.",
+        "explanation": "Guru bimbing pendaraban RM700 × 5; murid jelaskan nilai RM3 500 dan urutan kiri ke kanan.",
+        "elaboration": "Murid guna kaedah nilai seunit bagi RM9 600 ÷ 16 × 7, rekod RM600 sebagai hasil perantaraan.",
+        "evaluation": "Murid selesaikan RM145 × 24 ÷ 6 secara individu; guru semak RM580 serta RM4 200 bagi latihan sebelumnya."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menyelesaikan kedua-dua operasi bergabung dengan tepat (2/2) dan merekod satu hasil perantaraan."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L055",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "memadankan mata wang negara utama dunia",
+      "sp_codes": [
+        "3.5.1"
+      ],
+      "textbook_pages": "124",
+      "original_source_row": "055|3.5.1|124|memadankan mata wang negara utama dunia|Kad bendera/negara, kad nama dan gambar mata wang yen, dolar AS, paun sterling serta dolar Singapura.|Padankan gambar label yen, paun sterling dan dolar Amerika Syarikat kepada negara, tanpa menggunakan kadar tukaran.|Susun kad negara dengan mata wang yang betul dan bacakan nama penuh mata wang.|Padankan Jepun, United Kingdom dan Amerika Syarikat dengan mata wang pada tiga kad. Sebut satu nama lengkap.|Yen, paun sterling dan dolar Amerika Syarikat.",
+      "materials_from_source": "Kad bendera/negara, kad nama dan gambar mata wang yen, dolar AS, paun sterling serta dolar Singapura.",
+      "source_evidence_pbd": "Yen, paun sterling dan dolar Amerika Syarikat.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru tunjuk kad bendera Jepun, United Kingdom dan Amerika Syarikat; murid sebut negara yang dikenali.",
+        "exploration": "Murid padankan kad negara dengan gambar dan nama mata wang tanpa menggunakan nilai tukaran.",
+        "explanation": "Guru sahkan yen, paun sterling dan dolar Amerika Syarikat; murid menyebut nama penuh dan membezakan negara.",
+        "elaboration": "Pasangan susun semula kad yang bercampur, termasuk dolar Singapura, lalu jelaskan satu padanan.",
+        "evaluation": "Murid padankan Jepun, United Kingdom dan Amerika Syarikat secara individu serta sebut satu nama penuh; guru semak ketiga-tiga padanan."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid memadankan tiga negara dengan mata wang yang tepat (3/3) dan menyebut satu nama penuh."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L063",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menentukan tempoh antara dua waktu pada hari sama",
+      "sp_codes": [
+        "4.2.1"
+      ],
+      "textbook_pages": "143–144",
+      "original_source_row": "063|4.2.1|143–144|menentukan tempoh antara dua waktu pada hari sama|Jadual 24 jam dan garis masa pengiraan tempoh.|Modelkan 08:45 hingga 10:20 dalam dua lompatan. Gunakan jam penuh sebagai persinggahan.|Lompat dari waktu mula ke jam penuh, kemudian ke waktu tamat dan jumlahkan tempoh.|Kira tempoh 09:35 hingga 11:10 dan 13:20 hingga 16:05. Tunjukkan satu lompatan.|1 jam 35 minit dan 2 jam 45 minit.",
+      "materials_from_source": "Jadual 24 jam dan garis masa pengiraan tempoh.",
+      "source_evidence_pbd": "1 jam 35 minit dan 2 jam 45 minit.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru papar waktu mula 08:45 dan tamat 10:20; murid anggar tempoh lebih daripada sejam.",
+        "exploration": "Murid bina garis masa dengan lompatan 15 minit ke 09:00, satu jam ke 10:00 dan 20 minit ke 10:20.",
+        "explanation": "Guru dan murid jumlahkan lompatan kepada 1 jam 35 minit dan jelaskan mengapa waktu tamat bukan tempoh.",
+        "elaboration": "Murid cuba 09:35 hingga 11:10 pada garis masa sendiri dan tunjuk satu lompatan kepada rakan.",
+        "evaluation": "Murid kira 13:20 hingga 16:05 secara individu; guru semak 2 jam 45 minit dan hasil latihan 1 jam 35 minit."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua tempoh dengan tepat (2/2) dan menunjukkan satu lompatan garis masa."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L071",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mendarab dan membahagi nilai masa berkaitan hari dan minggu",
+      "sp_codes": [
+        "4.5.2"
+      ],
+      "textbook_pages": "158–163",
+      "original_source_row": "071|4.5.2|158–163|mendarab dan membahagi nilai masa berkaitan hari dan minggu|Kad tambah/tolak/darab/bahagi masa dan carta penukaran.|Guna jadual 2 minggu 3 hari bagi setiap kem. Tukar kepada hari sebelum mendarab tiga kali.|Tukar minggu dan hari kepada hari sebelum mendarab atau membahagi, kemudian tukar semula apabila sesuai.|Hitung 4 × 2 minggu 2 hari dan 84 hari ÷ 6. Paparkan keputusan dalam unit yang jelas.|64 hari atau 9 minggu 1 hari; 14 hari atau 2 minggu.",
+      "materials_from_source": "Kad tambah/tolak/darab/bahagi masa dan carta penukaran.",
+      "source_evidence_pbd": "64 hari atau 9 minggu 1 hari; 14 hari atau 2 minggu.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru tunjuk kad tempoh satu kem 2 minggu 3 hari; murid nyatakan bilangan hari dalam seminggu.",
+        "exploration": "Murid tukar 2 minggu 3 hari kepada 17 hari, bina tiga kumpulan dan peroleh 51 hari.",
+        "explanation": "Guru bimbing pertukaran 51 hari kepada 7 minggu 2 hari; murid terangkan baki selepas bahagi tujuh.",
+        "elaboration": "Murid hitung 4 × 2 minggu 2 hari dengan menukar setiap tempoh kepada 16 hari dahulu.",
+        "evaluation": "Murid jawab 84 hari ÷ 6; guru semak 14 hari atau 2 minggu serta hasil latihan 64 hari atau 9 minggu 1 hari."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menyelesaikan satu darab dan satu bahagi masa dengan tepat (2/2), dengan unit yang betul."
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L073",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah tempoh perjalanan harian",
+      "sp_codes": [
+        "4.6.1"
+      ],
+      "textbook_pages": "143–144,164–166",
+      "original_source_row": "073|4.6.1|143–144,164–166|menyelesaikan masalah tempoh perjalanan harian|Kad jadual aktiviti, jam model dan garis masa.|Paparkan berlepas 07:35 dan tiba 10:10. Jejak lompatan 25 minit, 2 jam dan 10 minit secara visual.|Pecahkan tempoh perjalanan kepada lompatan jam dan minit, kemudian bandingkan dua tempoh.|Perjalanan pertama 08:20–11:05 dan perjalanan kedua 13:50–16:15. Kira dua tempoh dan bandingkan.|2 jam 45 minit dan 2 jam 25 minit; perjalanan pertama 20 minit lebih lama.",
+      "materials_from_source": "Kad jadual aktiviti, jam model dan garis masa.",
+      "source_evidence_pbd": "2 jam 45 minit dan 2 jam 25 minit; perjalanan pertama 20 minit lebih lama.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "phases": {
+        "engagement": "Guru paparkan jadual perjalanan 07:35–10:10; murid anggar tempoh antara dua hingga tiga jam.",
+        "exploration": "Murid jejak 25 minit ke 08:00, dua jam ke 10:00 dan 10 minit ke waktu tiba.",
+        "explanation": "Guru bimbing penjumlahan kepada 2 jam 35 minit; murid jelaskan perbezaan waktu tiba dan tempoh.",
+        "elaboration": "Murid kira tempoh 08:20–11:05 dan 13:50–16:15 menggunakan dua garis masa berasingan.",
+        "evaluation": "Murid bandingkan tempoh 2 jam 45 minit dan 2 jam 25 minit secara individu; guru semak perjalanan pertama 20 minit lebih lama."
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION",
+      "pending": [
+        "exact current native catalogue and source field lock",
+        "full SK/SP wording and support fields from source",
+        "V5 Word/native PDF and converted Word page QA",
+        "academic review"
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua tempoh perjalanan dengan tepat dan menyatakan beza serta perjalanan yang lebih lama (3/3)."
+    }
+  ]
+}
