@@ -179,7 +179,11 @@ def for_download(account, subject, fmt, original):
     if identity is None:
         return original, False
     try:
-        final = personalize_pdf(original, identity) if fmt == "pdf" else personalize_docx(original, identity)
+        if fmt == "pdf" and subject in ("bahasa_inggeris_sk", "bahasa_arab", "pendidikan_islam", "pendidikan_moral"):
+            from web.kp2027_four_cover import personalize_pdf as revised_cover
+            final = revised_cover(original, identity)
+        else:
+            final = personalize_pdf(original, identity) if fmt == "pdf" else personalize_docx(original, identity)
     except (ValueError, RuntimeError, TypeError, OSError) as ex:
         raise ProfileUnavailable("RPT dengan identiti sekolah tidak dapat disediakan") from None
     return final, final != original
