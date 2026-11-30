@@ -1,0 +1,443 @@
+{
+  "schema": "cikgulaju.math_sk.5p.hour_candidate.v1",
+  "status": "QA_HOLD",
+  "source": {
+    "commit": "4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55",
+    "path": "staging/matematik/tahun4/slot_60_minit.tsv",
+    "blob_sha": "c62e61abae572cbf3ad0a203cd539e94fedd4ef5"
+  },
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y4-L001",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Nilai nombor hingga 100 000",
+      "textbook_pages": "1–8",
+      "original_source_row": "001|1–8|Nilai nombor hingga 100 000|Tulis 70 508 dalam perkataan, nyatakan nilai digit 5, cerakinkan nombor itu dan bandingkannya dengan 70 580.|Tujuh puluh ribu lima ratus lapan; 500; 70 000 + 500 + 8; 70 508 lebih kecil. Sasaran 3/4.",
+      "source_pbd_task": "Tulis 70 508 dalam perkataan, nyatakan nilai digit 5, cerakinkan nombor itu dan bandingkannya dengan 70 580.",
+      "source_pbd_evidence": "Tujuh puluh ribu lima ratus lapan; 500; 70 000 + 500 + 8; 70 508 lebih kecil. Sasaran 3/4.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Paparkan kad 70 508 dan 70 580; murid ramal nombor lebih besar.",
+        "exploration": "Murid bina kedua-dua nombor menggunakan kad digit dan carta nilai tempat, kemudian baca nombor dengan pasangan.",
+        "explanation": "Guru bimbing nilai digit 5 dalam kedua-dua nombor serta cerakinan 70 508; murid jelaskan perbandingan dari nilai tempat tertinggi.",
+        "elaboration": "Pasangan bina 50 708 dan 75 008, baca, cerakinkan dan susun mengikut tertib; semak carta rakan.",
+        "evaluation": "Individu tulis 70 508 dalam perkataan, nyatakan nilai digit 5, cerakinkan dan banding dengan 70 580; guru semak 3/4 respons."
+      },
+      "success_criteria": "Murid memperoleh sekurang-kurangnya 3/4 respons nilai nombor dengan tepat.",
+      "proposed_materials": "Kad digit dan carta nilai tempat",
+      "support": {
+        "remedial": "Gunakan carta nilai tempat bagi nombor empat digit.",
+        "enrichment": "Bina dua nombor lima digit daripada digit sama dan jelaskan perbandingan.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L002",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Nombor genap dan nombor ganjil",
+      "textbook_pages": "9–10",
+      "original_source_row": "002|9–10|Nombor genap dan nombor ganjil|Kelaskan 28 406, 37 219, 42 310 dan 99 995. Jelaskan peraturan menggunakan digit sa.|Genap, ganjil, genap, ganjil. Alasan menggunakan digit sa; sekurang-kurangnya 3/4 padanan tepat.",
+      "source_pbd_task": "Kelaskan 28 406, 37 219, 42 310 dan 99 995. Jelaskan peraturan menggunakan digit sa.",
+      "source_pbd_evidence": "Genap, ganjil, genap, ganjil. Alasan menggunakan digit sa; sekurang-kurangnya 3/4 padanan tepat.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Paparkan nombor 28 406 dan 37 219; murid ramal genap atau ganjil.",
+        "exploration": "Murid kelompokkan pembilang dalam pasangan dan kaitkan baki satu atau tiada baki dengan digit sa.",
+        "explanation": "Guru jelaskan digit akhir 0,2,4,6,8 bagi genap; murid terangkan sebab tanpa membahagi keseluruhan nombor.",
+        "elaboration": "Pasangan kelaskan kad 12 765, 40 002, 65 540 dan 90 111 serta bina dua nombor bagi setiap kategori.",
+        "evaluation": "Individu kelaskan 28 406, 37 219, 42 310 dan 99 995; guru semak minimum 3/4 serta alasan digit sa."
+      },
+      "success_criteria": "Murid mengelaskan sekurang-kurangnya 3/4 nombor dengan tepat dan memberi alasan digit sa.",
+      "proposed_materials": "Pembilang dan kad nombor",
+      "support": {
+        "remedial": "Gunakan pembilang dalam pasangan bagi nombor satu digit.",
+        "enrichment": "Cipta nombor lima digit genap dan ganjil menggunakan set digit sama.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L003",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Penganggaran kuantiti",
+      "textbook_pages": "13–14",
+      "original_source_row": "003|13–14|Penganggaran kuantiti|Gunakan rajah tiga balang sama besar dengan kepadatan seragam. A mengandungi 10 000 manik dan diisi separuh. B berisi suku dan C penuh. Anggarkan B dan C serta beri alasan.|Kira-kira 5 000 dan 20 000. Alasan merujuk separuh atau dua kali kuantiti A.",
+      "source_pbd_task": "Gunakan rajah tiga balang sama besar dengan kepadatan seragam. A mengandungi 10 000 manik dan diisi separuh. B berisi suku dan C penuh. Anggarkan B dan C serta beri alasan.",
+      "source_pbd_evidence": "Kira-kira 5 000 dan 20 000. Alasan merujuk separuh atau dua kali kuantiti A.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Pamer tiga balang sama besar dengan kepadatan seragam; murid anggar balang paling banyak.",
+        "exploration": "Murid gunakan gambar petak balang untuk membandingkan suku, separuh dan penuh dengan nilai rujukan 10 000.",
+        "explanation": "Guru bimbing anggaran separuh daripada rujukan dan dua kali rujukan; murid menerangkan mengapa anggaran bukan kiraan tepat.",
+        "elaboration": "Pasangan anggar kuantiti balang dengan rujukan separuh 8 000 bagi balang suku dan penuh, kemudian jelaskan strategi.",
+        "evaluation": "Individu anggar balang B suku dan C penuh apabila A separuh berisi 10 000; guru semak 5 000 dan 20 000 berserta alasan."
+      },
+      "success_criteria": "Murid memberi dua anggaran munasabah dan menjelaskan hubungan dengan kuantiti rujukan.",
+      "proposed_materials": "Rajah balang sama besar dan kad kuantiti",
+      "support": {
+        "remedial": "Gunakan gambar suku, separuh dan penuh dengan nilai kecil.",
+        "enrichment": "Bina situasi anggaran lain dengan rujukan dan kepadatan seragam.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L004",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Pembundaran hingga puluh ribu terdekat",
+      "textbook_pages": "15–17",
+      "original_source_row": "004|15–17|Pembundaran hingga puluh ribu terdekat|Bundarkan 63 482 kepada puluh, ratus, ribu dan puluh ribu terdekat. Lukis satu garis nombor bagi pilihan puluh ribu.|63 480, 63 500, 63 000, 60 000. Sasaran 3/4 berserta satu titik tengah yang betul.",
+      "source_pbd_task": "Bundarkan 63 482 kepada puluh, ratus, ribu dan puluh ribu terdekat. Lukis satu garis nombor bagi pilihan puluh ribu.",
+      "source_pbd_evidence": "63 480, 63 500, 63 000, 60 000. Sasaran 3/4 berserta satu titik tengah yang betul.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru paparkan 63 482 pada garis nombor 60 000 hingga 70 000; murid pilih hujung terdekat.",
+        "exploration": "Murid letakkan penanda pada garis nombor puluh, ratus, ribu dan puluh ribu, serta tanda titik tengah.",
+        "explanation": "Guru jelaskan digit penentu dan peraturan pembundaran; murid bandingkan hasil bagi setiap nilai tempat.",
+        "elaboration": "Pasangan bundarkan 47 658 kepada empat nilai tempat dan semak menggunakan garis nombor.",
+        "evaluation": "Individu bundarkan 63 482 kepada puluh, ratus, ribu dan puluh ribu; guru semak 63 480, 63 500, 63 000 dan 60 000 serta titik tengah."
+      },
+      "success_criteria": "Murid mendapat sekurang-kurangnya 3/4 hasil pembundaran dan menunjukkan titik tengah yang betul.",
+      "proposed_materials": "Garis nombor dan carta nilai tempat",
+      "support": {
+        "remedial": "Mulakan dengan pembundaran puluh menggunakan garis nombor.",
+        "enrichment": "Cari dua nombor yang dibundarkan kepada 60 000 pada puluh ribu terdekat.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L006",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Tambah hingga empat nombor",
+      "textbook_pages": "18–21",
+      "original_source_row": "006|18–21|Tambah hingga empat nombor|Kira 12 674 + 5 826 + 8 120 dan 4 875 + 19 254 + 12 079 + 6 480. Tunjuk pengumpulan semula pada satu item.|26 620 dan 42 688. Semua kuantiti dan satu pertukaran nilai tempat ditunjukkan.",
+      "source_pbd_task": "Kira 12 674 + 5 826 + 8 120 dan 4 875 + 19 254 + 12 079 + 6 480. Tunjuk pengumpulan semula pada satu item.",
+      "source_pbd_evidence": "26 620 dan 42 688. Semua kuantiti dan satu pertukaran nilai tempat ditunjukkan.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru tunjuk tiga rekod bilangan barang; murid anggar jumlah sebelum mengira.",
+        "exploration": "Murid susun 12 674, 5 826 dan 8 120 mengikut nilai tempat menggunakan carta dan kad digit.",
+        "explanation": "Guru bimbing pengumpulan semula daripada sa hingga puluh ribu; murid jelaskan satu pertukaran.",
+        "elaboration": "Pasangan selesaikan penambahan tiga dan empat nombor lain, kemudian semak hasil menggunakan anggaran.",
+        "evaluation": "Individu kira 12 674 + 5 826 + 8 120 dan 4 875 + 19 254 + 12 079 + 6 480; guru semak 26 620 dan 42 688 serta pengumpulan semula."
+      },
+      "success_criteria": "Murid menyelesaikan kedua-dua penambahan dengan tepat dan menunjukkan satu pertukaran nilai tempat.",
+      "proposed_materials": "Carta nilai tempat dan kad rekod",
+      "support": {
+        "remedial": "Gunakan dua nombor kecil sebelum tiga nombor.",
+        "enrichment": "Bina penambahan empat nombor dengan jumlah kurang daripada 100 000.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L007",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Tolak dua nombor",
+      "textbook_pages": "23–25",
+      "original_source_row": "007|23–25|Tolak dua nombor|Kira 53 207 − 18 946 serta 80 000 − 43 729. Sahkan satu beza dengan tambah semula penolak.|34 261 dan 36 271. Satu semakan songsang konsisten dengan nombor asal.",
+      "source_pbd_task": "Kira 53 207 − 18 946 serta 80 000 − 43 729. Sahkan satu beza dengan tambah semula penolak.",
+      "source_pbd_evidence": "34 261 dan 36 271. Satu semakan songsang konsisten dengan nombor asal.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru paparkan stok 53 207 dan jumlah keluar 18 946; murid anggar baki.",
+        "exploration": "Murid susun penolakan mengikut nilai tempat dan gunakan model pertukaran bagi digit yang tidak mencukupi.",
+        "explanation": "Guru tunjuk pengumpulan semula merentas sifar dan semakan dengan tambah songsang.",
+        "elaboration": "Pasangan selesaikan 62 000 − 27 845 dan semak hasil dengan menambah penolak.",
+        "evaluation": "Individu kira 53 207 − 18 946 dan 80 000 − 43 729; guru semak 34 261 dan 36 271 serta satu semakan songsang."
+      },
+      "success_criteria": "Murid memperoleh kedua-dua beza tepat dan menunjukkan satu semakan tambah songsang.",
+      "proposed_materials": "Carta nilai tempat dan kad stok",
+      "support": {
+        "remedial": "Bimbing pertukaran satu nilai tempat dengan nombor kecil.",
+        "enrichment": "Cipta penolakan merentas sifar dan semak melalui tambah.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L008",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Tolak dua nombor daripada satu nombor",
+      "textbook_pages": "26",
+      "original_source_row": "008|26|Tolak dua nombor daripada satu nombor|Kira 71 650 − 8 365 − 17 285 serta 62 000 − 12 450 − 5 550. Tunjukkan baki perantaraan.|63 285 dan 46 000; 49 550 dan 44 000. Kedua-dua urutan lengkap.",
+      "source_pbd_task": "Kira 71 650 − 8 365 − 17 285 serta 62 000 − 12 450 − 5 550. Tunjukkan baki perantaraan.",
+      "source_pbd_evidence": "63 285 dan 46 000; 49 550 dan 44 000. Kedua-dua urutan lengkap.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru paparkan rekod stok awal dan dua pengeluaran; murid nyatakan operasi bagi kedua-dua perubahan.",
+        "exploration": "Murid bina model bar dan rekod baki selepas pengeluaran pertama sebelum pengeluaran kedua.",
+        "explanation": "Guru bimbing urutan kiri ke kanan bagi 71 650 − 8 365 − 17 285; murid jelaskan baki perantaraan.",
+        "elaboration": "Pasangan cipta rekod dua pengeluaran dan tukar soalan dengan pasangan lain untuk menyemak.",
+        "evaluation": "Individu selesaikan 71 650 − 8 365 − 17 285 dan 62 000 − 12 450 − 5 550; guru semak baki 63 285 kemudian 46 000; 49 550 kemudian 44 000."
+      },
+      "success_criteria": "Murid mendapat kedua-dua hasil tepat dan mencatat kedua-dua baki perantaraan.",
+      "proposed_materials": "Kad stok dan model bar",
+      "support": {
+        "remedial": "Gunakan dua pengeluaran kecil secara berperingkat.",
+        "enrichment": "Bandingkan hasil menolak dua kuantiti berturutan dengan menolak jumlah kedua-duanya.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L009",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Darab nombor hingga lima digit",
+      "textbook_pages": "30–36",
+      "original_source_row": "009|30–36|Darab nombor hingga lima digit|Kira 726 × 24, 361 × 100 dan 59 × 1 000. Nyatakan nilai digit yang berubah bagi satu item.|17 424, 36 100 dan 59 000. Satu penerangan nilai tempat betul.",
+      "source_pbd_task": "Kira 726 × 24, 361 × 100 dan 59 × 1 000. Nyatakan nilai digit yang berubah bagi satu item.",
+      "source_pbd_evidence": "17 424, 36 100 dan 59 000. Satu penerangan nilai tempat betul.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru tunjuk 726 × 24 melalui situasi 24 kumpulan; murid anggar hasil.",
+        "exploration": "Murid pecahkan 24 kepada 20 dan 4, bina dua hasil darab separa pada carta.",
+        "explanation": "Guru bimbing bentuk lazim serta perubahan nilai tempat apabila didarab 100 atau 1 000.",
+        "elaboration": "Pasangan kira 314 × 23, 125 × 100 dan 42 × 1 000 menggunakan kaedah sesuai.",
+        "evaluation": "Individu kira 726 × 24, 361 × 100 dan 59 × 1 000; guru semak 17 424, 36 100 dan 59 000 serta satu penerangan nilai tempat."
+      },
+      "success_criteria": "Murid memperoleh tiga hasil darab tepat dan menjelaskan satu perubahan nilai tempat.",
+      "proposed_materials": "Carta nilai tempat dan kad faktor",
+      "support": {
+        "remedial": "Gunakan pecahan faktor puluh dan sa berpandu.",
+        "enrichment": "Bina tiga ayat darab dengan hasil kurang daripada 100 000.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L010",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Bahagi dalam lingkungan 100 000",
+      "textbook_pages": "37–43",
+      "original_source_row": "010|37–43|Bahagi dalam lingkungan 100 000|Kira 15 744 ÷ 24, 72 000 ÷ 100 dan 68 000 ÷ 1 000. Sahkan keputusan pertama melalui darab.|656, 720 dan 68. Semakan 656 × 24 = 15 744.",
+      "source_pbd_task": "Kira 15 744 ÷ 24, 72 000 ÷ 100 dan 68 000 ÷ 1 000. Sahkan keputusan pertama melalui darab.",
+      "source_pbd_evidence": "656, 720 dan 68. Semakan 656 × 24 = 15 744.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru paparkan 15 744 barang dalam 24 kumpulan; murid anggar saiz satu kumpulan.",
+        "exploration": "Murid susun bahagi bentuk lazim dan semak kedudukan digit hasil bahagi.",
+        "explanation": "Guru bimbing 15 744 ÷ 24 dan semakan darab songsang; murid bandingkan bahagi 100 dan 1 000 melalui carta nilai tempat.",
+        "elaboration": "Pasangan kira 9 360 ÷ 12 dan 36 000 ÷ 100, kemudian semak melalui darab.",
+        "evaluation": "Individu kira 15 744 ÷ 24, 72 000 ÷ 100 dan 68 000 ÷ 1 000; guru semak 656, 720 dan 68 serta 656 × 24."
+      },
+      "success_criteria": "Murid mendapat ketiga-tiga hasil bahagi tepat serta satu semakan songsang.",
+      "proposed_materials": "Carta nilai tempat dan kad operasi",
+      "support": {
+        "remedial": "Mulakan dengan pembahagian tepat oleh pembahagi satu digit.",
+        "enrichment": "Bina satu pembahagian dua digit dan semak hasil melalui darab.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L012",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Operasi bergabung tambah dan tolak",
+      "textbook_pages": "28–29",
+      "original_source_row": "012|28–29|Operasi bergabung tambah dan tolak|Kira 24 670 + 7 830 − 9 125 dan 56 190 − 8 475 + 6 285. Tulis hasil langkah pertama.|32 500 kemudian 23 375; 47 715 kemudian 54 000.",
+      "source_pbd_task": "Kira 24 670 + 7 830 − 9 125 dan 56 190 − 8 475 + 6 285. Tulis hasil langkah pertama.",
+      "source_pbd_evidence": "32 500 kemudian 23 375; 47 715 kemudian 54 000.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru tunjuk kad stok masuk dan keluar; murid susun urutan perubahan.",
+        "exploration": "Murid bina carta baki awal dan dua perubahan bagi 24 670 + 7 830 − 9 125.",
+        "explanation": "Guru bimbing operasi tambah dan tolak dari kiri ke kanan; murid terangkan hasil perantaraan.",
+        "elaboration": "Pasangan selesaikan dua situasi stok dengan operasi tambah–tolak dan tolak–tambah serta semak urutan.",
+        "evaluation": "Individu kira 24 670 + 7 830 − 9 125 dan 56 190 − 8 475 + 6 285; guru semak 32 500 kemudian 23 375; 47 715 kemudian 54 000."
+      },
+      "success_criteria": "Murid menyelesaikan kedua-dua ayat dengan tepat dan merekod hasil pertama.",
+      "proposed_materials": "Kad stok dan carta perubahan",
+      "support": {
+        "remedial": "Gunakan kad warna berbeza bagi tambah dan tolak.",
+        "enrichment": "Cipta ayat bergabung yang menghasilkan baki 40 000.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L013",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Operasi bergabung tambah dan tolak",
+      "textbook_pages": "28–29",
+      "original_source_row": "013|28–29|Operasi bergabung tambah dan tolak|Bandingkan dua kaedah untuk 48 350 − 12 790 + 4 210. Kenal pasti kesilapan jika murid menjumlahkan 12 790 dengan 4 210 dahulu dan menolak jumlah itu.|39 770. Nilai 4 210 ialah penambahan selepas penolakan. Penyelesaian menunjukkan 35 560 sebelum tambah.",
+      "source_pbd_task": "Bandingkan dua kaedah untuk 48 350 − 12 790 + 4 210. Kenal pasti kesilapan jika murid menjumlahkan 12 790 dengan 4 210 dahulu dan menolak jumlah itu.",
+      "source_pbd_evidence": "39 770. Nilai 4 210 ialah penambahan selepas penolakan. Penyelesaian menunjukkan 35 560 sebelum tambah.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Paparkan dua cadangan pengiraan 48 350 − 12 790 + 4 210; murid pilih urutan yang sesuai.",
+        "exploration": "Murid cuba kedua-dua kaedah pada garis nombor dan bandingkan hasil.",
+        "explanation": "Guru bimbing baki 35 560 diikuti penambahan 4 210; murid kenal pasti kesilapan menolak kedua-dua nilai.",
+        "elaboration": "Pasangan bincangkan ayat lain dengan susunan tolak–tambah dan jelaskan mengapa tanda operasi tidak boleh ditukar.",
+        "evaluation": "Individu kira 48 350 − 12 790 + 4 210 dan tulis penjelasan kesilapan; guru semak 35 560 dan 39 770."
+      },
+      "success_criteria": "Murid menunjukkan hasil perantaraan dan akhir tepat serta menerangkan kesilapan urutan.",
+      "proposed_materials": "Kad operasi dan garis nombor",
+      "support": {
+        "remedial": "Gunakan nombor kecil dan anak panah arah perubahan.",
+        "enrichment": "Bina dua cara pengiraan, satu salah, untuk dikenal pasti rakan.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L014",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "duration_minutes": 60,
+      "title": "Operasi bergabung darab dan bahagi",
+      "textbook_pages": "44–47",
+      "original_source_row": "014|44–47|Operasi bergabung darab dan bahagi|Kira 6 480 ÷ 18 × 9 dan 24 × 765 ÷ 15. Tunjukkan hasil perantaraan.|360 kemudian 3 240; 18 360 kemudian 1 224.",
+      "source_pbd_task": "Kira 6 480 ÷ 18 × 9 dan 24 × 765 ÷ 15. Tunjukkan hasil perantaraan.",
+      "source_pbd_evidence": "360 kemudian 3 240; 18 360 kemudian 1 224.",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru paparkan 6 480 ÷ 18 × 9; murid tentukan operasi pertama.",
+        "exploration": "Murid tandakan operasi kiri dan bina jadual hasil perantaraan bagi dua operasi.",
+        "explanation": "Guru jelaskan darab dan bahagi mempunyai keutamaan sama dan dilaksanakan dari kiri ke kanan.",
+        "elaboration": "Pasangan kira 4 800 ÷ 12 × 6 serta 120 × 15 ÷ 5, kemudian semak langkah pertama.",
+        "evaluation": "Individu kira 6 480 ÷ 18 × 9 dan 24 × 765 ÷ 15; guru semak 360 kemudian 3 240, dan 18 360 kemudian 1 224."
+      },
+      "success_criteria": "Murid memperoleh kedua-dua hasil tepat serta merekod hasil operasi pertama.",
+      "proposed_materials": "Kad operasi dan jadual langkah",
+      "support": {
+        "remedial": "Gunakan dua operasi dengan nombor kecil dahulu.",
+        "enrichment": "Cipta operasi bergabung darab dan bahagi dengan hasil bulat.",
+        "pak21": "Perbincangan dan semakan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_EXACT_STANDARD_PENDING"
+    }
+  ]
+}
