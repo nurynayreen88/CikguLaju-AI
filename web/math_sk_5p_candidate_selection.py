@@ -5,6 +5,7 @@ import re
 import json
 from pathlib import Path
 from web import native_telegram_sequence_rph_client as native
+from web.math_sk_5p_batch_expansion import NEW_IDS, record_for, UNIT_NAMES
 
 BANK=Path(__file__).resolve().parents[1]/"audits/rph_5p_math_sk_t4_batch01_20261130.json"
 
@@ -18,18 +19,21 @@ def select_candidate(year,subject,unit,lesson):
         raise ValueError("Wrong native Mathematics unit")
     if not isinstance(lesson,str) or not re.fullmatch(r"SK27-MATH-Y4-L[0-9]{3}",lesson):
         raise ValueError("Wrong native Mathematics lesson")
-    bank=json.loads(BANK.read_text(encoding="utf-8"))
-    matches=[r for r in bank["records"] if r["lesson_id"]==lesson]
-    if len(matches)!=1 or bank["status"]!="QA_HOLD":
-        raise ValueError("No unique candidate")
-    record=matches[0]
+    if lesson in NEW_IDS:
+        record=record_for(lesson)
+    else:
+        bank=json.loads(BANK.read_text(encoding="utf-8"))
+        matches=[r for r in bank["records"] if r["lesson_id"]==lesson]
+        if len(matches)!=1 or bank["status"]!="QA_HOLD":
+            raise ValueError("No unique candidate")
+        record=matches[0]
     if record["ready"] is not False or record["year"]!=year or record["curriculum"]!="KSSR SK":
         raise ValueError("Invalid candidate status")
     route,args=native._selection(year,subject,unit,lesson)
     if route!=native.MATH_SK_2027_ROUTE:
         raise ValueError("Wrong curriculum route")
     row=native._read("worksheet-identity",args,route=route)
-    expected_unit="Wang" if record["sp_codes"][0].startswith("3.") else "Masa dan waktu"
+    expected_unit=UNIT_NAMES[record["sp_codes"][0][0]]
     if not isinstance(row,dict) or row.get("available") is not True or (
         row.get("year"),row.get("subject"),row.get("unit"),row.get("token")
     )!=(year,subject,args["unit"],lesson):

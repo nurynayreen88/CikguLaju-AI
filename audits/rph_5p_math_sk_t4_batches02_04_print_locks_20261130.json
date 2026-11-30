@@ -1,0 +1,180 @@
+{
+  "status": "QA_HOLD",
+  "qa_runs": [
+    46368696279,
+    46369142708,
+    46369870763
+  ],
+  "records": {
+    "100": [
+      "6.5 Penyelesaian masalah  ",
+      "6.5.1 — Menyelesaikan masalah melibatkan ruang",
+      "9d71106bfbd5e6951c47faca58e309001c974f9963bd26cab35acfab6ef68037"
+    ],
+    "103": [
+      "7.1 Koordinat pada sukuan pertama  ",
+      "7.1.2 — Menentukan koordinat bagi sesuatu titik pada sukuan pertama dan juga sebaliknya",
+      "220229d2e3a28319765d25098c4c62b22d57ca3f707524d6b3ea919158e4cdf2"
+    ],
+    "106": [
+      "7.3 Kadaran  ",
+      "7.3.1 — Menentukan suatu nilai yang tidak diketahui menggunakan kaedah unitari",
+      "46bca8121e2feac3663a66ba0ee91466a1459688f8dd4b06a578c031001710ba"
+    ],
+    "108": [
+      "7.4 Penyelesaian masalah  ",
+      "7.4.1 — Menyelesaikan masalah melibatkan koordinat, nisbah dan kadaran dalam situasi harian",
+      "61bce219f1eaad1e3152834c69120a2342d3289ac8c184503ad54201d8443b27"
+    ],
+    "112": [
+      "8.1 Piktograf dan carta palang  ",
+      "8.1.1 — Membina piktograf dan carta palang bagi data tak terkumpul",
+      "e8fd6668e27b0106002fc54bd1663d1e9945729e35b6ea812ce656a024f4299c"
+    ],
+    "113": [
+      "8.1 Piktograf dan carta palang  ",
+      "8.1.1 — Membina piktograf dan carta palang bagi data tak terkumpul",
+      "e4a6406b23cd63018fe188995f6a42ae5ab266bc08091a8c9085be33997f36e2"
+    ],
+    "115": [
+      "8.1 Piktograf dan carta palang  ",
+      "8.1.2 — Mentafsir piktograf dan carta palang yang dibina",
+      "1cf2f9d26a1458770b32d965c6db058f9882ed10c4e71d74141919916661ca1f"
+    ],
+    "117": [
+      "8.2 Penyelesaian masalah  ",
+      "8.2.1 — Menyelesaikan masalah melibatkan pengurusan data dalam situasi harian",
+      "d8fc34709cc51ac5262bc24c0d7385cdc9ee8c18a637a438389607de80e6cf6b"
+    ],
+    "005": [
+      "1.5 Pola nombor  ",
+      "1.5.1 — Mengenal pasti pola bagi siri nombor yang diberi secara tertib menaik dan tertib menurun satu-satu hingga sepuluh-sepuluh, seratus- seratus, seribu-seribu dan sepuluh ribu-sepuluh ribu.; 1.5.2 — Melengkapkan pelbagai pola nombor yang diberi secara tertib menaik dan tertib menurun satu-satu hingga sepuluh-sepuluh, seratus- seratus, seribu-seribu dan sepuluh ribu-sepuluh ribu.",
+      "27bfb76c35d46dd1a70d61b440b2a572faeb124a80bb7b40d85df896be4f665e"
+    ],
+    "011": [
+      "1.6 Operasi asas dalam lingkungan 100 000  ",
+      "1.6.5 — Menyelesaikan ayat matematik bahagi bagi sebarang nombor dalam lingkungan 100 000 dengan nombor hingga dua digit, 100 dan 1000",
+      "7c639935b999fb628c4d4adcc6ec4c52dab40317b47cb003c496f3d457fb4da0"
+    ],
+    "015": [
+      "1.7 Operasi bergabung  ",
+      "1.7.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan 100 000",
+      "f00789d11441a753c83781c5f6efd60d05c3d517f08b96d3c4244890c48d3744"
+    ],
+    "017": [
+      "1.8 Penggunaan anu  ",
+      "1.8.2 — Menentukan nilai anu bagi ayat matematik tolak melibatkan dua nombor hingga dua digit dengan satu anu",
+      "b03fd93af5a0b03eea9c3058d8490019874e1e95646c6b3d3182eef9cab8734f"
+    ],
+    "019": [
+      "1.9 Penyelesaian masalah  ",
+      "1.9.1 — Menyelesaikan masalah harian melibatkan nombor bulat, operasi bergabung tambah dan tolak serta operasi bergabung darab dan bahagi dalam lingkungan 100 000.",
+      "9680a01f154fbdb66323dddc443b892660fb6e9779660b77f082707974146869"
+    ],
+    "021": [
+      "1.9 Penyelesaian masalah  ",
+      "1.9.2 — Menyelesaikan masalah tambah dan tolak dalam situasi harian melibatkan satu anu",
+      "98a63d6051534f5778cf29f45893c69216b800cd0aa35e21223f76e5c04c8678"
+    ],
+    "023": [
+      "2.1 Pecahan  ",
+      "2.1.3 — Penolakan pecahan: (i) menolak dua nombor melibatkan nombor bulat, pecahan wajar dan nombor bercampur; (ii) menolak dua nombor daripada satu nombor melibatkan jenis nombor yang sama.",
+      "3aca5834f5da9aae075263575dfdcf416cfe0a9e1da6c134eaa8ba215facaa68"
+    ],
+    "028": [
+      "2.1 Pecahan  ",
+      "2.1.1 — Menukarkan pecahan tak wajar kepada nombor bercampur dan sebaliknya",
+      "ff2262fbb62828e59654b0abe3e93eac13cd737e10c93370424d531ef05f1311"
+    ],
+    "030": [
+      "2.1 Pecahan  ",
+      "2.1.2 — Menambah hingga tiga nombor melibatkan pecahan wajar, nombor bulat dan nombor bercampur",
+      "fb75009903c5a5e5a5327641efa39d8420f338cb2641e245af5dd750c92d1ae6"
+    ],
+    "034": [
+      "2.2 Perpuluhan  ",
+      "2.2.3 — Mendarab perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil darabnya hingga tiga tempat perpuluhan",
+      "fe6286674212c7025034351566b71b8ec24dcd2434572ad00b37a3ae8b3fb8e9"
+    ],
+    "037": [
+      "2.3 Peratus  ",
+      "2.3.1 — Menukarkan pecahan kepada peratus dan sebaliknya",
+      "cc6c194ea621a2ab139b976cb7e7825801f743271d0271ad3e3075562703cd29"
+    ],
+    "040": [
+      "2.4 Penyelesaian masalah  ",
+      "2.4.1 — Menyelesaikan masalah pecahan, perpuluhan dan peratus",
+      "20b2e76f21d335033da94519261c7bc99bf5ae301cf53259ef6d3bfade50bd26"
+    ],
+    "058": [
+      "3.6 Instrumen pembayaran  ",
+      "3.6.1 — Mengenal pelbagai instrumen pembayaran",
+      "48e7021f58932e86a0bfbe76926e4cd9416903f14496829853864022bb7aa0f7"
+    ],
+    "061": [
+      "3.7 Penyelesaian masalah  ",
+      "3.7.1 — Menyelesaikan masalah wang dalam lingkungan RM100 000 melibatkan operasi asas dan operasi bergabung dalam situasi harian",
+      "bcdf64bb9d779ba5df36c35b7253d2c2712887e2f2739269f59f3ee04f9e1758"
+    ],
+    "064": [
+      "4.2 Tempoh masa  ",
+      "4.2.1 — Menentukan tempoh masa melibatkan unit jam dan minit dalam tempoh 24 jam",
+      "1a121c74e103fa8ff9150e87f24573bd8a1a3b110a03f5875dd4c056803e0e9e"
+    ],
+    "066": [
+      "4.4 Perkaitan dalam masa  ",
+      "4.4.1 — Menyatakan perkaitan antara alaf, abad, dekad dan tahun",
+      "b2432af009be6ed4982e642a3a88f5818fd69288a50a17ef080cb7ade2568e50"
+    ],
+    "067": [
+      "4.4 Perkaitan dalam masa  ",
+      "4.4.1 — Menyatakan perkaitan antara alaf, abad, dekad dan tahun",
+      "90f5b26be929a0b3551526991131b6bdb908fccdb744cc8af41785ca30440b40"
+    ],
+    "074": [
+      "5.1 Panjang  ",
+      "5.1.1 — Mengenal unit panjang milimeter dan kilometer; 5.1.2 — Menyatakan perkaitan melibatkan unit ukuran panjang milimeter dan sentimeter serta meter dan kilometer",
+      "6f9ffb725ffe0ee813f14d06137aeb4ba4cee416664c239c1cf65de52af32bbd"
+    ],
+    "077": [
+      "5.1 Panjang  ",
+      "5.1.4 — Mengukur objek dalam unit milimeter",
+      "706ca1296a701ec9702c81e3d54a981b7124dddad1cbfb63cb6c8b010bc45a13"
+    ],
+    "082": [
+      "5.1 Panjang  ",
+      "5.1.8 — Menyelesaikan ayat matematik darab melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.; 5.1.9 — Menyelesaikan ayat matematik bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.",
+      "b947b921f7d9976909e84b0198f62aed84f6e3cb9eb62cb7d195f7d02a186b03"
+    ],
+    "084": [
+      "5.2 Jisim  ",
+      "5.2.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak jisim melibatkan unit gram dan kilogram",
+      "bda8bd2e648266e9fcb8510488697a3ded23ab62f76b2a852d3d10a55044b89d"
+    ],
+    "086": [
+      "5.2 Jisim  ",
+      "5.2.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi jisim melibatkan unit gram dan kilogram",
+      "0861b9f4f009ce8db704f82a251d04cf8f7fd6184f715e0a01d33a674b9666e5"
+    ],
+    "088": [
+      "5.3 Isi padu cecair  ",
+      "5.3.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak isi padu cecair melibatkan unit mililiter dan liter",
+      "c2b61991412fb5620b6f605af93ae85bf14b2f518a1bda05ea6f596616ae8e89"
+    ],
+    "092": [
+      "5.4 Penyelesaian masalah  ",
+      "5.4.1 — Menyelesaikan masalah berkaitan ukuran dan sukatan dalam situasi harian",
+      "30d4a1eb372f3ec0a148fa19019c92832bdeeded0a6a790c99954b3a26b720f0"
+    ],
+    "057": [
+      "3.5 Mata wang asing  ",
+      "3.5.2 — Menyatakan nilai wang RM1 dengan nilai mata wang semasa negara lain",
+      "e715a9cb0a10993f2211c09079cd147b84d062fce8a6ff97ae4e44a9d770e5c8"
+    ],
+    "094": [
+      "6.2 Garis selari dan garis serenjang  ",
+      "6.2.1 — Mengenal dan menamakan garis selari dan garis serenjang",
+      "210f9ea027dab42ec6355a60a0a6a004dba855569a7a2ede89fe32ab620ea68a"
+    ]
+  }
+}

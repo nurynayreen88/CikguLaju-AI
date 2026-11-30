@@ -1,0 +1,481 @@
+{
+  "schema": "cikgulaju.math_sk.5p.source_adaptation_candidate.v1",
+  "status": "QA_HOLD",
+  "source": {
+    "commit": "4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55",
+    "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+    "blob_sha": "619869a8b9799695995f2bf229b5714607226124"
+  },
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y4-L058",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengenal instrumen pembayaran dalam situasi",
+      "sp_codes": [
+        "3.6.1"
+      ],
+      "textbook_pages": "126–127",
+      "original_source_row": "058|3.6.1|126–127|mengenal instrumen pembayaran dalam situasi|Kad pengurusan wang, harga rekaan dan jadual belanja.|Paparkan kad gambar wang tunai, kad debit, kad kredit dan e-dompet. Bincangkan petunjuk visual dan label pada setiap kad.|Kelaskan kad sebagai tunai, penggunaan kad atau e-pembayaran, kemudian namakan instrumennya.|Padankan empat kad gambar dengan nama instrumen dan beri satu situasi yang sesuai.|Sekurang-kurangnya tiga daripada empat padanan tepat, termasuk e-dompet. Situasi sesuai dengan instrumen yang dipilih.",
+      "materials_from_source": "Kad pengurusan wang, harga rekaan dan jadual belanja.",
+      "source_evidence_pbd": "Sekurang-kurangnya tiga daripada empat padanan tepat, termasuk e-dompet. Situasi sesuai dengan instrumen yang dipilih.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk gambar wang tunai, kad debit, kad kredit dan e-dompet tanpa label; murid kenal pasti yang pernah dilihat.",
+        "exploration": "Murid kelaskan kad kepada tunai, kad dan e-pembayaran serta tandakan ciri visual.",
+        "explanation": "Guru jelaskan perbezaan debit dan kredit serta penggunaan e-dompet; murid namakan setiap instrumen.",
+        "elaboration": "Pasangan padankan empat gambar dengan nama instrumen dan bincang situasi pembayaran yang sesuai.",
+        "evaluation": "Murid padankan empat gambar secara individu dan beri satu situasi; guru semak sekurang-kurangnya tiga padanan termasuk e-dompet."
+      },
+      "success_criteria": "Murid memadankan sekurang-kurangnya 3/4 instrumen termasuk e-dompet dan memberi satu situasi sesuai.",
+      "support": {
+        "remedial": "Padankan dua gambar dengan label berpandu.",
+        "enrichment": "Bandingkan dua cara pembayaran untuk pembelian rekaan tanpa menggunakan akaun sebenar.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Pendidikan kewangan; tanggungjawab"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L061",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "memilih operasi bagi masalah wang harian",
+      "sp_codes": [
+        "3.7.1"
+      ],
+      "textbook_pages": "110–117,128–132",
+      "original_source_row": "061|3.7.1|110–117,128–132|memilih operasi bagi masalah wang harian|Kad cerita wang, resit rekaan dan carta operasi.|Bina model invois empat set RM750 dan satu pengurangan RM350. Pisahkan bacaan harga seunit daripada baki.|Bezakan harga seunit daripada jumlah bayaran dan tandakan urus niaga yang mengurangkan baki.|Hitung jumlah lapan barangan RM325 dan baki RM6 500 selepas membayar RM2 480 serta RM975.|RM2 600 dan RM3 045.",
+      "materials_from_source": "Kad cerita wang, resit rekaan dan carta operasi.",
+      "source_evidence_pbd": "RM2 600 dan RM3 045.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk resit rekaan empat set RM750 dan potongan RM350; murid kenal pasti harga seunit.",
+        "exploration": "Murid susun kad harga dan kuantiti, kira empat set dan tolak pengurangan.",
+        "explanation": "Guru bimbing jumlah RM3 000 dan baki RM2 650 selepas potongan; murid jelaskan operasi.",
+        "elaboration": "Pasangan kira harga lapan barangan RM325 setiap satu melalui model resit.",
+        "evaluation": "Individu kira baki RM6 500 selepas membayar RM2 480 dan RM975; guru semak RM3 045 serta hasil latihan RM2 600."
+      },
+      "success_criteria": "Murid memilih operasi yang sesuai dan memperoleh kedua-dua jawapan tepat dalam RM.",
+      "support": {
+        "remedial": "Gunakan satu resit dengan dua nilai kecil.",
+        "enrichment": "Bina satu masalah wang dengan operasi darab diikuti tolak dan semak jawapan rakan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Pendidikan kewangan; tanggungjawab"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L064",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menentukan tempoh program dalam 24 jam",
+      "sp_codes": [
+        "4.2.1"
+      ],
+      "textbook_pages": "143–144",
+      "original_source_row": "064|4.2.1|143–144|menentukan tempoh program dalam 24 jam|Jadual 24 jam dan garis masa pengiraan tempoh.|Guna jadual bermula 14:50 dan tamat 18:20. Garis masa mengelakkan penolakan angka minit secara terus.|Tandakan waktu mula dan tamat pada garis masa 24 jam serta kira lompatan selepas jam penuh.|Kira tempoh 06:55–08:15 dan 16:40–19:25 pada hari yang sama.|1 jam 20 minit dan 2 jam 45 minit.",
+      "materials_from_source": "Jadual 24 jam dan garis masa pengiraan tempoh.",
+      "source_evidence_pbd": "1 jam 20 minit dan 2 jam 45 minit.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk jadual program 14:50–18:20; murid anggar tempoh dalam jam.",
+        "exploration": "Murid tanda waktu pada garis masa dan pecahkan lompatan kepada 10 minit, 3 jam dan 20 minit.",
+        "explanation": "Guru membimbing jumlah 3 jam 30 minit; murid menerangkan sebab menggunakan lompatan jam penuh.",
+        "elaboration": "Pasangan tentukan tempoh 06:55–08:15 pada garis masa.",
+        "evaluation": "Individu kira 16:40–19:25; guru semak 2 jam 45 minit dan hasil latihan 1 jam 20 minit."
+      },
+      "success_criteria": "Murid memperoleh 2/2 tempoh tepat dalam jam dan minit.",
+      "support": {
+        "remedial": "Gunakan jam model dengan lompatan ke jam berikutnya.",
+        "enrichment": "Bina jadual dua program hari sama dan bandingkan tempoh.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L066",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengaitkan dekad, abad dan tahun",
+      "sp_codes": [
+        "4.4.1"
+      ],
+      "textbook_pages": "146",
+      "original_source_row": "066|4.4.1|146|mengaitkan dekad, abad dan tahun|Kad dekad, abad, alaf serta garis masa sejarah rekaan.|Bina garis dengan satu dekad pada setiap petak. Tunjukkan sepuluh dekad menghasilkan satu abad.|Isi petak garis masa dan gabungkan sepuluh dekad untuk membina satu abad.|Isi 6 dekad = __ tahun, 3 abad = __ tahun dan 2 abad = __ dekad.|60 tahun, 300 tahun dan 20 dekad.",
+      "materials_from_source": "Kad dekad, abad, alaf serta garis masa sejarah rekaan.",
+      "source_evidence_pbd": "60 tahun, 300 tahun dan 20 dekad.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk garis masa sejarah rekaan; murid anggar berapa tahun dalam satu dekad.",
+        "exploration": "Murid isi sepuluh petak dekad dengan 10 tahun setiap petak.",
+        "explanation": "Guru jelaskan 1 dekad = 10 tahun dan 1 abad = 100 tahun = 10 dekad; murid sebut hubungan.",
+        "elaboration": "Pasangan tukar 6 dekad kepada tahun dan 3 abad kepada tahun.",
+        "evaluation": "Individu tukar 2 abad kepada dekad; guru semak 20 dekad serta hasil latihan 60 dan 300 tahun."
+      },
+      "success_criteria": "Murid membuat 3/3 penukaran dekad, abad dan tahun dengan tepat.",
+      "support": {
+        "remedial": "Padankan kad 1 dekad dan 10 tahun dahulu.",
+        "enrichment": "Cipta tiga penukaran songsang melibatkan abad dan dekad.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L067",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengaitkan alaf dengan abad dan tahun",
+      "sp_codes": [
+        "4.4.1"
+      ],
+      "textbook_pages": "146",
+      "original_source_row": "067|4.4.1|146|mengaitkan alaf dengan abad dan tahun|Kad dekad, abad, alaf serta garis masa sejarah rekaan.|Padankan kad 1 alaf, 10 abad dan 1 000 tahun. Gunakan blok untuk menunjukkan hubungan gandaan.|Padankan kad alaf, abad dan tahun serta gunakan blok untuk menerangkan hubungan antara unit.|Isi 3 alaf = __ abad, 4 alaf = __ tahun dan 2 abad = __ dekad.|30 abad, 4 000 tahun dan 20 dekad.",
+      "materials_from_source": "Kad dekad, abad, alaf serta garis masa sejarah rekaan.",
+      "source_evidence_pbd": "30 abad, 4 000 tahun dan 20 dekad.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru paparkan kad 1 alaf, 10 abad dan 1 000 tahun; murid ramal kad yang setara.",
+        "exploration": "Murid susun sepuluh kad abad pada satu jalur alaf.",
+        "explanation": "Guru jelaskan 1 alaf = 10 abad = 1 000 tahun; murid bandingkan hubungan abad dan dekad.",
+        "elaboration": "Pasangan tukar 3 alaf kepada abad dan 4 alaf kepada tahun.",
+        "evaluation": "Individu tukar 2 abad kepada dekad; guru semak 20 dekad dan hasil latihan 30 abad serta 4 000 tahun."
+      },
+      "success_criteria": "Murid menyelesaikan 3/3 penukaran unit masa dengan tepat.",
+      "support": {
+        "remedial": "Gunakan carta 1 alaf dengan 10 petak abad.",
+        "enrichment": "Bina penukaran songsang daripada tahun kepada alaf bagi gandaan 1 000.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L074",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengaitkan unit milimeter, sentimeter, meter dan kilometer",
+      "sp_codes": [
+        "5.1.1",
+        "5.1.2"
+      ],
+      "textbook_pages": "171–175",
+      "original_source_row": "074|5.1.1, 5.1.2|171–175|mengaitkan unit milimeter, sentimeter, meter dan kilometer|Pembaris mm/cm, pita meter, peta skala km dan kad ukuran.|Pamer senggatan pembaris serta gambaran jalan sejauh 1 km. Label 10 mm = 1 cm dan 1 000 m = 1 km.|Pilih simbol mm atau km mengikut situasi. Tunjukkan perkaitan mm dengan cm dan m dengan km.|Pilih unit bagi tebal kad dan jarak antara bandar. Tukar 5 cm kepada mm dan 2 km kepada m.|Simbol mm untuk tebal kad dan km untuk jarak bandar. 5 cm = 50 mm dan 2 km = 2 000 m. Kedua-dua perkaitan unit ditunjukkan.",
+      "materials_from_source": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran.",
+      "source_evidence_pbd": "Simbol mm untuk tebal kad dan km untuk jarak bandar. 5 cm = 50 mm dan 2 km = 2 000 m. Kedua-dua perkaitan unit ditunjukkan.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk tepi kad, pembaris dan peta jarak bandar; murid pilih unit yang sesuai.",
+        "exploration": "Murid bandingkan senggatan mm dan cm pada pembaris serta 1 000 m pada gambar laluan 1 km.",
+        "explanation": "Guru jelaskan 10 mm = 1 cm dan 1 000 m = 1 km; murid terangkan hubungan unit.",
+        "elaboration": "Pasangan pilih mm untuk ketebalan kad dan km untuk jarak bandar serta tukar 5 cm kepada mm.",
+        "evaluation": "Individu tukar 2 km kepada m dan rekod kedua-dua perkaitan; guru semak 2 000 m dan 50 mm."
+      },
+      "success_criteria": "Murid memilih dua unit sesuai dan menyelesaikan kedua-dua penukaran dengan tepat (4/4).",
+      "support": {
+        "remedial": "Gunakan pembaris dengan senggatan mm berwarna.",
+        "enrichment": "Cadangkan tiga objek atau jarak sebenar dan pilih unit ukuran yang munasabah.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L077",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengukur objek hingga satu milimeter",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "textbook_pages": "173",
+      "original_source_row": "077|5.1.4|173|mengukur objek hingga satu milimeter|Pembaris mm/cm, pita meter, peta skala km dan kad ukuran.|Letak objek pada senggatan sifar pembaris. Bezakan bacaan 36 mm daripada 36 cm.|Jajarkan jalur dengan tanda sifar dan baca senggatan akhir dari arah tegak.|Sediakan dua jalur dipotong tepat 47 mm dan 63 mm. Murid ukur kedua-duanya dan label unit.|47 mm dan 63 mm; ukur dari tanda sifar.",
+      "materials_from_source": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran.",
+      "source_evidence_pbd": "47 mm dan 63 mm; ukur dari tanda sifar.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru letak jalur contoh pada pembaris bermula sifar; murid bezakan 36 mm daripada 36 cm.",
+        "exploration": "Murid periksa tanda sifar dan baca senggatan akhir secara tegak menggunakan jalur contoh.",
+        "explanation": "Guru tunjuk cara menjajarkan tepi jalur dan membaca milimeter; murid jelaskan kesilapan bermula pada tepi pembaris.",
+        "elaboration": "Pasangan ukur satu jalur yang dipotong guru tepat 47 mm dan bandingkan bacaan.",
+        "evaluation": "Individu ukur jalur kedua yang dipotong tepat 63 mm; guru semak bacaan 47 mm dan 63 mm serta kedudukan sifar."
+      },
+      "success_criteria": "Murid mengukur dua jalur dengan tepat hingga 1 mm menggunakan tanda sifar dan unit mm.",
+      "support": {
+        "remedial": "Bimbing murid mengukur jalur pada senggatan cm penuh sebelum mm.",
+        "enrichment": "Lukis jalur 58 mm dan minta rakan menyemak panjangnya.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L082",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mendarab dan membahagi ukuran panjang",
+      "sp_codes": [
+        "5.1.8",
+        "5.1.9"
+      ],
+      "textbook_pages": "181–183",
+      "original_source_row": "082|5.1.8, 5.1.9|181–183|mendarab dan membahagi ukuran panjang|Pembaris mm/cm, pita meter, peta skala km dan kad ukuran.|Bentangkan tiga pita 45 mm setiap satu. Tunjuk darab dan ujian songsang melalui pembahagian.|Lakar kumpulan ukuran panjang dan gunakan operasi songsang untuk menyemak satu pengiraan.|Selesaikan 85 cm × 4 dan 560 mm ÷ 7 dalam dua situasi ringkas. Kekalkan unit.|340 cm dan 80 mm.",
+      "materials_from_source": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran.",
+      "source_evidence_pbd": "340 cm dan 80 mm.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru pamer tiga pita 45 mm; murid jangka jumlah panjang.",
+        "exploration": "Murid susun tiga pita dan bina ayat 45 × 3, kemudian bahagikan jumlah kepada tiga.",
+        "explanation": "Guru jelaskan 135 mm dan semakan 135 ÷ 3 = 45; murid mengekalkan unit.",
+        "elaboration": "Pasangan kira panjang empat pita 85 cm setiap satu.",
+        "evaluation": "Individu kira 560 mm ÷ 7; guru semak 80 mm serta hasil latihan 340 cm."
+      },
+      "success_criteria": "Murid memperoleh kedua-dua hasil operasi panjang tepat serta mengekalkan unit.",
+      "support": {
+        "remedial": "Lakar kumpulan panjang sama dengan nombor kecil.",
+        "enrichment": "Bina masalah darab panjang dan semak menggunakan bahagi.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L084",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengira operasi bergabung tambah dan tolak jisim",
+      "sp_codes": [
+        "5.2.1"
+      ],
+      "textbook_pages": "184–185",
+      "original_source_row": "084|5.2.1|184–185|mengira operasi bergabung tambah dan tolak jisim|Penimbang, kad kg/g dan carta penukaran unit.|Tunjukkan satu set jisim 3 kg dan tambahan 750 g. Selepas 1 025 g dikeluarkan, rekod langkah dalam unit g.|Tukar kg kepada g apabila perlu, catat setiap perubahan jisim dan label baki.|Kira baki 2 500 g + 1 250 g − 950 g dan 6 kg − 2 kg + 1 kg.|2 800 g dan 5 kg.",
+      "materials_from_source": "Penimbang, kad kg/g dan carta penukaran unit.",
+      "source_evidence_pbd": "2 800 g dan 5 kg.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk 3 kg ditambah 750 g, kemudian 1 025 g dikeluarkan; murid kenal pasti perubahan jisim.",
+        "exploration": "Murid tukar 3 kg kepada 3 000 g dan susun kad perubahan jisim.",
+        "explanation": "Guru bimbing 3 000 + 750 − 1 025 = 2 725 g; murid jelaskan unit seragam.",
+        "elaboration": "Pasangan kira 2 500 g + 1 250 g − 950 g.",
+        "evaluation": "Individu kira 6 kg − 2 kg + 1 kg; guru semak 5 kg dan hasil latihan 2 800 g."
+      },
+      "success_criteria": "Murid menyelesaikan 2/2 operasi bergabung jisim dengan tepat dan unit betul.",
+      "support": {
+        "remedial": "Gunakan kad jisim dalam satu unit sahaja.",
+        "enrichment": "Cipta masalah jisim dengan satu penukaran kg kepada g.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L086",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengira gabungan darab dan bahagi jisim",
+      "sp_codes": [
+        "5.2.2"
+      ],
+      "textbook_pages": "186–187",
+      "original_source_row": "086|5.2.2|186–187|mengira gabungan darab dan bahagi jisim|Penimbang, kad kg/g dan carta penukaran unit.|Gunakan 3 600 g ÷ 6 × 4. Lukis enam paket, kemudian pilih empat.|Lukis kumpulan jisim sama banyak dan tandakan langkah bahagi yang dibuat sebelum darab.|Kira 4 800 g ÷ 8 × 5 dan 250 g × 6 ÷ 3. Nyatakan unit dan langkah pertama.|3 000 g dan 500 g.",
+      "materials_from_source": "Penimbang, kad kg/g dan carta penukaran unit.",
+      "source_evidence_pbd": "3 000 g dan 500 g.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk 3 600 g dibahagi enam paket; murid anggar jisim empat paket.",
+        "exploration": "Murid lukis enam paket sama banyak, kira 600 g setiap paket dan pilih empat.",
+        "explanation": "Guru jelaskan 3 600 ÷ 6 × 4 = 2 400 g; murid menyatakan urutan operasi.",
+        "elaboration": "Pasangan kira 4 800 g ÷ 8 × 5 dan rekod hasil langkah pertama 600 g.",
+        "evaluation": "Individu kira 250 g × 6 ÷ 3; guru semak 500 g serta hasil latihan 3 000 g."
+      },
+      "success_criteria": "Murid menyelesaikan kedua-dua operasi dengan tepat serta merekod hasil pertama dan unit.",
+      "support": {
+        "remedial": "Gunakan rajah kumpulan sama banyak dengan nombor kecil.",
+        "enrichment": "Cipta satu masalah gabungan darab dan bahagi jisim.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L088",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengira gabungan tambah dan tolak isi padu",
+      "sp_codes": [
+        "5.3.1"
+      ],
+      "textbook_pages": "188–189",
+      "original_source_row": "088|5.3.1|188–189|mengira gabungan tambah dan tolak isi padu|Bekas bersenggat, botol L/mL dan kad isi padu cecair.|Mulakan dengan 2 000 mL, tambah 480 mL dan guna 725 mL. Catat isi padu selepas setiap perubahan.|Label isi padu awal, tambahan dan penggunaan. Semak bahawa unit seragam sebelum mengira.|Kira 3 250 mL + 750 mL − 1 200 mL dan 5 L − 2 L + 1 L.|2 800 mL dan 4 L.",
+      "materials_from_source": "Bekas bersenggat, botol L/mL dan kad isi padu cecair.",
+      "source_evidence_pbd": "2 800 mL dan 4 L.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk bekas dengan 2 000 mL; murid jangka perubahan jika ditambah 480 mL dan digunakan 725 mL.",
+        "exploration": "Murid label isi padu awal, tambahan dan penggunaan dalam carta.",
+        "explanation": "Guru bimbing 2 000 + 480 − 725 = 1 755 mL; murid nyatakan kepentingan unit sama.",
+        "elaboration": "Pasangan kira 3 250 mL + 750 mL − 1 200 mL.",
+        "evaluation": "Individu kira 5 L − 2 L + 1 L; guru semak 4 L serta hasil latihan 2 800 mL."
+      },
+      "success_criteria": "Murid menyelesaikan kedua-dua ayat dengan tepat dan mengekalkan unit isi padu.",
+      "support": {
+        "remedial": "Gunakan bekas bersenggat dan kad tambah/tolak bagi nilai mudah.",
+        "enrichment": "Bina masalah isi padu dengan tiga perubahan dan unit seragam.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L092",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah ukuran dan sukatan",
+      "sp_codes": [
+        "5.4.1"
+      ],
+      "textbook_pages": "192–194",
+      "original_source_row": "092|5.4.1|192–194|menyelesaikan masalah ukuran dan sukatan|Kad situasi ukuran, pembaris, penimbang dan silinder penyukat.|Pamerkan tali panjang 6 m yang dibahagi tiga. Asingkan nilai keseluruhan daripada ukuran seutas.|Tandakan jumlah dan bahagian pada rajah, lalu tukarkan unit isi padu sebelum menolak.|Kira panjang seutas daripada 840 cm yang dibahagi tujuh, dan baki minuman 2 L selepas 600 mL digunakan.|120 cm dan 1 400 mL atau 1 L 400 mL.",
+      "materials_from_source": "Kad situasi ukuran, pembaris, penimbang dan silinder penyukat.",
+      "source_evidence_pbd": "120 cm dan 1 400 mL atau 1 L 400 mL.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk tali 6 m dibahagi tiga sama panjang; murid anggar ukuran seutas.",
+        "exploration": "Murid lakar tiga bahagian dan bina ayat 6 ÷ 3 = 2 m.",
+        "explanation": "Guru bandingkan situasi bahagi panjang dengan situasi tolak isi padu; murid sebut penukaran 1 L = 1 000 mL.",
+        "elaboration": "Pasangan cari panjang seutas daripada 840 cm dibahagi tujuh.",
+        "evaluation": "Individu kira baki 2 L selepas 600 mL digunakan; guru semak 1 400 mL dan hasil latihan 120 cm."
+      },
+      "success_criteria": "Murid menyelesaikan dua masalah dengan tepat, termasuk penukaran unit isi padu.",
+      "support": {
+        "remedial": "Gunakan rajah bahagian sama dan kad 1 L = 1 000 mL.",
+        "enrichment": "Cipta satu masalah ukuran panjang dan satu masalah isi padu untuk diselesaikan rakan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    }
+  ]
+}
