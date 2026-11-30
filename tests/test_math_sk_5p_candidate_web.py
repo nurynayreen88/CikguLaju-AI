@@ -19,6 +19,7 @@ class CandidateTest(unittest.TestCase):
         self.app=Flask(__name__)
         self.app.testing=True
         self.app.register_blueprint(candidate.create_blueprint())
+        self.app.register_blueprint(candidate.create_blueprint(published=True))
         self.client=self.app.test_client()
         self.records=json.loads(selection.BANK.read_text())["records"]
         self.account={"telegram_user_id":42,"authenticated":True,"free_remaining":10,"rakan_pembangun":True}
@@ -76,6 +77,43 @@ class CandidateTest(unittest.TestCase):
         self.debit.assert_called_once()
         self.app.testing=False
         self.assertEqual(self.post(r).status_code,404)
+
+
+    def test_published_eight_only_and_no_charge_on_denial(self):
+        from web.math_sk_5p_release import FLAG, is_released
+        self.login()
+        url="/api/kssr/sk/math/5p/download"
+        available="/api/kssr/sk/math/5p/available"
+        def post(r,fmt="word",**updates):
+            return self.client.post(url,json=self.payload(r,fmt,**updates),headers={"Origin":candidate.ORIGIN})
+        with patch.dict("os.environ",{FLAG:"1"}):
+            for r in self.records:
+                self.assertTrue(is_released(4,r["lesson_id"]))
+                params={k:v for k,v in self.payload(r).items() if k in ("year","subject","unit","lesson")}
+                resp=self.client.get(available,query_string=params)
+                self.assertEqual(resp.status_code,200)
+                self.assertEqual(resp.get_json()["status"],"INTERNAL-REVIEWED")
+                for fmt in ("word","pdf"):
+                    response=post(r,fmt,teacher_class="4 Amanah",teacher_students="30",reflection_mode="manual",reflection="Semakan hasil kerja individu.")
+                    self.assertEqual(response.status_code,200,(r["lesson_id"],fmt,response.get_json(silent=True)))
+                    self.assertEqual(response.headers["X-RPH-QA-Status"],"INTERNAL-REVIEWED")
+                    self.assertNotIn("DRAF_QA",response.headers["Content-Disposition"])
+                    if fmt=="word":
+                        doc=Document(BytesIO(response.data))
+                        self.assertNotIn("DRAF QA", " ".join(p.text for p in doc.paragraphs))
+                    else:
+                        with fitz.open(stream=response.data,filetype="pdf") as doc:
+                            self.assertEqual(len(doc),1)
+                            self.assertNotIn("DRAF QA",doc[0].get_text())
+            self.assertEqual(post(self.records[0],lesson="SK27-MATH-Y4-L001").status_code,404)
+            self.assertEqual(post(self.records[0],year=5).status_code,404)
+            self.debit.assert_not_called()
+            self.account.update(rakan_pembangun=False)
+            self.assertEqual(post(self.records[0]).status_code,200)
+            self.debit.assert_called_once()
+        with patch.dict("os.environ",{FLAG:"0"}):
+            self.assertEqual(post(self.records[0]).status_code,404)
+            self.debit.assert_called_once()
 
 if __name__=="__main__":
     unittest.main()
