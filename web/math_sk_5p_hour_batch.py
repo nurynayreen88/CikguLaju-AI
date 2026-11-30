@@ -11,17 +11,17 @@ LOCK_PATH = "audits/rph_5p_math_sk_t4_60min_batch01_print_locks_20261130.json"
 REMAINING_BANKS = (
     ("audits/math_sk_y4_hour_remaining_01.json", "a79973b0251555864c4560e7963686246148d758",
      ("016", "018", "020", "022", "024", "025", "026", "027", "029")),
-    ("audits/math_sk_y4_hour_remaining_02.json", "c77e7ceb593f806edeca53d3f8d4b9f9a68e7619",
+    ("audits/math_sk_y4_hour_remaining_02.json", "1dff241464395c0a5e569168b317935fdbb9521d",
      ("031", "032", "033", "035", "036", "038", "039", "041", "042")),
     ("audits/math_sk_y4_hour_remaining_03.json", "2a33c328f7e6e5e952f1b9bf86066e1b08ee11ae",
      ("043", "045", "047", "049", "051", "052", "053", "054", "056")),
-    ("audits/math_sk_y4_hour_remaining_04.json", "69e839f3e12b46ab5583ddf4219e48835fe66768",
+    ("audits/math_sk_y4_hour_remaining_04.json", "8e406b66ad65a6fab8b6f4e1510ceca2cfe273d4",
      ("059", "060", "062", "065", "068", "069", "070", "072", "075")),
-    ("audits/math_sk_y4_hour_remaining_05.json", "22c17bb2f1b920af4b271ac0fcb1157c0bea9823",
+    ("audits/math_sk_y4_hour_remaining_05.json", "22ccef3e017c9f09530cd9624bdf7428a92a4373",
      ("076", "078", "079", "080", "081", "083", "085", "087", "089")),
-    ("audits/math_sk_y4_hour_remaining_06.json", "8bd3129e24445c4a2b0db66bad0b9af8cdf99f61",
+    ("audits/math_sk_y4_hour_remaining_06.json", "f1f5823ce03c65301fbf45186221c97897fbff56",
      ("090", "091", "093", "095", "096", "097", "098", "099", "101")),
-    ("audits/math_sk_y4_hour_remaining_07.json", "e0381a4d8680d26a1bf8ab1c3658866e23f71d00",
+    ("audits/math_sk_y4_hour_remaining_07.json", "2e95c3a36d5a9acc133c4cbc511875f582c1ffe7",
      ("102", "104", "105", "107", "109", "110", "111", "114", "116")),
 )
 REMAINING_BY_ID = {

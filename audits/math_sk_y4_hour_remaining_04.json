@@ -74,8 +74,8 @@
       "phases": {
         "engagement": "Guru membaca masalah dua transaksi RM50 dan RM20; murid memilih operasi yang sesuai.",
         "exploration": "Kumpulan label kos barang, kuantiti, penghantaran dan bajet pada kad pesanan koperasi. Susun langkah pengiraan.",
-        "explanation": "Guru tunjuk strategi kenal pasti maklumat, ayat matematik, operasi dan semakan menggunakan contoh tambah/tolak wang.",
-        "elaboration": "Murid menyelesaikan dua cerita: RM3,450 jualan Isnin + RM1,275 Selasa; peruntukan RM8,000 ditolak belanja RM3,685. Mereka melabel operasi, menyemak kewajaran jumlah dan baki.",
+        "explanation": "Guru modelkan kos 8 fail pada RM12.50 dan caj penghantaran RM15.00. Murid darab untuk kos barang, tambah caj dan semak baki daripada RM150.00.",
+        "elaboration": "Pasangan kira kos 12 buku pada RM15.50 dan 6 kotak pada RM8.75, termasuk penghantaran RM20.00. Banding dengan bajet RM300.00 dan jelaskan langkah.",
         "evaluation": "Koperasi membeli 16 bakul pada RM75.50 setiap satu dan 12 rak pada RM156.25 setiap satu. Penghantaran RM225.00. Kira jumlah perbelanjaan serta baki bajet RM4 000. Semakan guru: RM1 208.00 + RM1 875.00 + RM225.00 = RM3 308.00. Baki RM692.00."
       },
       "source_row": "060|128–132|Masalah wang hingga RM100 000|Koperasi membeli 16 bakul pada RM75.50 setiap satu dan 12 rak pada RM156.25 setiap satu. Penghantaran RM225.00. Kira jumlah perbelanjaan serta baki bajet RM4 000.|RM1 208.00 + RM1 875.00 + RM225.00 = RM3 308.00. Baki RM692.00.",
@@ -234,7 +234,7 @@
       "phases": {
         "engagement": "Guru meletakkan kad 30 minit dan 1 jam; murid membanding unit sebelum operasi.",
         "exploration": "Guna kad 24 jam dan 7 hari untuk membina pertukaran bagi operasi tambah dan pinjaman bagi operasi tolak.",
-        "explanation": "Guru membimbing 2 hari 18 jam + 1 hari 9 jam = 4 hari 3 jam (27 jam = 1 hari 3 jam). Murid menunjukkan pengumpulan semula jam kepada hari.",
+        "explanation": "Guru tunjuk 1 hari 19 jam + 2 hari 8 jam = 4 hari 3 jam kerana 27 jam membentuk 1 hari 3 jam. Murid jelaskan bila perlu menukar unit.",
         "elaboration": "Dalam kumpulan, murid menyelesaikan 3 minggu 5 hari − 1 minggu 6 hari = 1 minggu 6 hari; 2 tahun 8 bulan + 1 tahun 7 bulan = 4 tahun 3 bulan; 3 abad 2 dekad − 1 abad 7 dekad. Murid mengira dengan pengumpulan semula dekad kepada abad.",
         "evaluation": "Kira 2 hari 18 jam + 1 hari 9 jam, kemudian 5 minggu 3 hari − 2 minggu 5 hari. Tunjukkan pertukaran unit pada kedua-duanya. Semakan guru: 4 hari 3 jam dan 2 minggu 5 hari. Guna 24 jam sehari serta 7 hari seminggu."
       },
