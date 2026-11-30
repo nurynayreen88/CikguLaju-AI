@@ -6,11 +6,22 @@ from web.rph_5p_v5_layout import MATH_V5, PHASE_KEYS, render_word
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from tools.audit_science_5p_native_pdf_20261128 import render_pdf
 from tools.build_math_sk_t4_5p_batch01_qa import SUPPORT
+from web.math_sk_5p_batch_expansion import NEW_IDS, source_for
+from web import math_sk_5p_hour_batch as hour_batch
+
 ROOT=Path(__file__).resolve().parents[1]
 BANK=ROOT/"audits/rph_5p_math_sk_t4_batch01_20261130.json"
 LOCKS=ROOT/"audits/rph_5p_math_sk_t4_batch01_print_locks_20261130.json"
 
 def locked_source(item):
+    lesson = item.get('lesson_id')
+    if lesson in NEW_IDS or lesson in hour_batch.HOUR_IDS:
+        get_source = hour_batch.source_for if lesson in hour_batch.HOUR_IDS else source_for
+        source,digest=get_source(item)
+        phases={k:f"({m} minit) "+item['phases'][k] for k,m in zip(PHASE_KEYS,item['phase_minutes'],strict=True)}
+        c={k:source[k] for k in ('subject','year','lesson_id','curriculum')}
+        c.update(source_sha256=digest,phases=phases)
+        return source,c
     bank= BANK.read_bytes()
     if hashlib.sha1(b"blob "+str(len(bank)).encode()+b"\0"+bank).hexdigest()!="fdb79706533334c0e2974cb69f23f1ad09373b2b":
         raise ValueError("Candidate bank changed after print QA")
