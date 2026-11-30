@@ -1,0 +1,95 @@
+"""Revise only curriculum cells in immutable combined QA template.
+Run from repository root: python -m tools.revise_kp2027_combined_qa OUTPUT
+No release promotion. PDF conversion and checks are separate CI steps.
+"""
+import json
+import re
+import sys
+from pathlib import Path
+from io import BytesIO
+from hashlib import sha256
+from docx import Document
+from web.kp2027_year1_rpt_four_subject_qa import read_qa_bundle
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCE = ROOT / "rpt_2027/kp2027/year1_four_subject_combined_ab_QA_HOLD.zip"
+DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+JAWI = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+
+def replace(cell, value):
+    p = cell.paragraphs[0]
+    assert len(cell.paragraphs) == 1 and p.runs, cell.text
+    p.runs[0].text = value
+    for run in p.runs[1:]:
+        run.text = ""
+
+def main(out):
+    out.mkdir(parents=True, exist_ok=False)
+    original = read_qa_bundle(SOURCE.read_bytes())
+    manifest = {"status":"HOLD", "files":[], "subjects":{}}
+    for (subject, fmt), (payload, name, digest) in original.items():
+        if fmt != "docx":
+            continue
+        raw = (ROOT / "audits" / f"kp2027_rpt_t1_{subject}_20261130.json").read_bytes()
+        data = json.loads(raw)
+        doc = Document(BytesIO(payload))
+        rows = doc.tables[0].rows
+        expected = {g:[(code,b["from"],b["until"]) for b in blocks for code in b["standards"]]
+                    for g,blocks in data["calendar"].items()}
+        seen = {"A":[], "B":[]}
+        focus_seen = {"A":{}, "B":{}}
+        edited = 0
+        for row in rows[1:]:
+            cells = row.cells
+            code = cells[3].text.translate(DIGITS).split()[0]
+            st = data["standards"][code]
+            slots = re.findall(r"([AB]):\s*(\d+)", cells[0].text.translate(DIGITS))
+            assert slots, cells[0].text
+            for g,n in slots:
+                n=int(n)
+                assert n == len(seen[g])+1
+                actual, start,end = expected[g][n-1]
+                assert actual == code
+                dates = f"{g}: {start[8:]}/{start[5:7]} – {end[8:]}/{end[5:7]}"
+                assert dates in cells[1].text, (dates,cells[1].text)
+                seen[g].append(code)
+            display_code = code.translate(JAWI) if subject == "pendidikan_islam" else code
+            new_sp = display_code + " " + st["statement"]
+            if cells[3].text != new_sp:
+                replace(cells[3],new_sp)
+                edited += 1
+            if subject == "pendidikan_islam":
+                focus = []
+                for g,n in slots:
+                    item = data["pdp_focus_allocation"][g][int(n)-1]
+                    assert item["sp"] == code
+                    focus.append((item["focus"],item["phase"]))
+                    focus_seen[g].setdefault(code,set()).update(item["focus_indices"])
+                assert all(x==focus[0] for x in focus)
+                replace(cells[4], " ".join(focus[0][0])+" • "+focus[0][1]+".")
+            elif subject == "bahasa_arab":
+                # Keep the revised activity aligned with the corrected standard.
+                # Preserve the existing progression suffix, if present.
+                suffix = cells[4].text.partition(" • ")[2]
+                replace(cells[4],st["activity"]+(" • "+suffix if suffix else ""))
+        for g in ("A","B"):
+            assert seen[g]==[x[0] for x in expected[g]]
+            if subject=="pendidikan_islam":
+                assert all(len(focus_seen[g][c])==len(s["source_focus_ms"]) for c,s in data["standards"].items())
+        target=out/name
+        doc.save(target)
+        verified=Document(target)
+        assert len(verified.tables[0].rows)==len(rows)
+        assert [p.text for p in verified.paragraphs]==[p.text for p in doc.paragraphs]
+        manifest["files"].append({"name":name,"bytes":target.stat().st_size,
+            "sha256":sha256(target.read_bytes()).hexdigest(),"source_sha256":sha256(raw).hexdigest()})
+        manifest["subjects"][subject]={"counts":{g:len(v) for g,v in seen.items()},
+            "sp_count":len(data["standards"]),"changed_sp_rows":edited,
+            "source_sp_sequence_identical":{"A":True,"B":True},
+            "focus_coverage":{g:sum(len(v) for v in c.values()) for g,c in focus_seen.items()} if subject=="pendidikan_islam" else None}
+        print(subject, manifest["subjects"][subject])
+    assert len(manifest["files"]) == 4
+    (out/"MANIFEST_QA.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8")
+
+if __name__=="__main__":
+    main(Path(sys.argv[1]))
