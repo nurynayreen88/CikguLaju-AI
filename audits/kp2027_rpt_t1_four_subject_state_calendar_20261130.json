@@ -1,0 +1,577 @@
+{
+  "calendar_sha256": "36bd51232d3e4932444facf60a9b0ad598bd542d9cf08cc90f44ec02cb57353c",
+  "assumption": "Perbandingan slot menganggap paling banyak satu sesi sehari bagi mata pelajaran yang sama. Jadual sekolah boleh menjadualkan lebih daripada satu sesi sehari. Tiada perubahan automatik pada RPT.",
+  "subjects": {
+    "Bahasa Inggeris SK": {
+      "minutes_per_session": 60,
+      "sessions_full_block": 4,
+      "groups": {
+        "A": {
+          "planned_sessions": 151,
+          "planned_minutes": 9060,
+          "state_totals": {
+            "Kedah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Kelantan": {
+              "instructional_days": 178,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Terengganu": {
+              "instructional_days": 177,
+              "sessions_if_max_one_per_day": 149
+            }
+          },
+          "short_windows": [
+            {
+              "from": "2027-01-04",
+              "until": "2027-01-07",
+              "planned_sessions": 4,
+              "states": [
+                {
+                  "state": "Kedah",
+                  "available_days": [
+                    "2027-01-04",
+                    "2027-01-05",
+                    "2027-01-07"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Terengganu",
+                  "available_days": [
+                    "2027-01-04",
+                    "2027-01-05",
+                    "2027-01-07"
+                  ],
+                  "sessions_to_reschedule": 1
+                }
+              ]
+            },
+            {
+              "from": "2027-06-06",
+              "until": "2027-06-10",
+              "planned_sessions": 4,
+              "states": [
+                {
+                  "state": "Kedah",
+                  "available_days": [
+                    "2027-06-08",
+                    "2027-06-09",
+                    "2027-06-10"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Kelantan",
+                  "available_days": [
+                    "2027-06-08",
+                    "2027-06-09",
+                    "2027-06-10"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Terengganu",
+                  "available_days": [
+                    "2027-06-08",
+                    "2027-06-09",
+                    "2027-06-10"
+                  ],
+                  "sessions_to_reschedule": 1
+                }
+              ]
+            },
+            {
+              "from": "2027-09-26",
+              "until": "2027-09-30",
+              "planned_sessions": 4,
+              "states": [
+                {
+                  "state": "Kelantan",
+                  "available_days": [
+                    "2027-09-26",
+                    "2027-09-27",
+                    "2027-09-28"
+                  ],
+                  "sessions_to_reschedule": 1
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "planned_sessions": 150,
+          "planned_minutes": 9000,
+          "state_totals": {
+            "Johor": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Kuala Lumpur": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 148
+            },
+            "Labuan": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 148
+            },
+            "Melaka": {
+              "instructional_days": 181,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Negeri Sembilan": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Pahang": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Perak": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Perlis": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Pulau Pinang": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Putrajaya": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 148
+            },
+            "Sabah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Sarawak": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 149
+            },
+            "Selangor": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 149
+            }
+          },
+          "short_windows": [
+            {
+              "from": "2027-02-01",
+              "until": "2027-02-05",
+              "planned_sessions": 4,
+              "states": [
+                {
+                  "state": "Kuala Lumpur",
+                  "available_days": [
+                    "2027-02-02",
+                    "2027-02-03",
+                    "2027-02-04"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Labuan",
+                  "available_days": [
+                    "2027-02-02",
+                    "2027-02-03",
+                    "2027-02-04"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Putrajaya",
+                  "available_days": [
+                    "2027-02-02",
+                    "2027-02-03",
+                    "2027-02-04"
+                  ],
+                  "sessions_to_reschedule": 1
+                }
+              ]
+            },
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "planned_sessions": 4,
+              "states": [
+                {
+                  "state": "Johor",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Kuala Lumpur",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Labuan",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Melaka",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Negeri Sembilan",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Pahang",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Perak",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Perlis",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Pulau Pinang",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Putrajaya",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Sabah",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Sarawak",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                },
+                {
+                  "state": "Selangor",
+                  "available_days": [
+                    "2027-06-09",
+                    "2027-06-10",
+                    "2027-06-11"
+                  ],
+                  "sessions_to_reschedule": 1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Bahasa Arab": {
+      "minutes_per_session": 30,
+      "sessions_full_block": 3,
+      "groups": {
+        "A": {
+          "planned_sessions": 113,
+          "planned_minutes": 3390,
+          "state_totals": {
+            "Kedah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Kelantan": {
+              "instructional_days": 178,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Terengganu": {
+              "instructional_days": 177,
+              "sessions_if_max_one_per_day": 113
+            }
+          },
+          "short_windows": []
+        },
+        "B": {
+          "planned_sessions": 113,
+          "planned_minutes": 3390,
+          "state_totals": {
+            "Johor": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Kuala Lumpur": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Labuan": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Melaka": {
+              "instructional_days": 181,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Negeri Sembilan": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Pahang": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Perak": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Perlis": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Pulau Pinang": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Putrajaya": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Sabah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Sarawak": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Selangor": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            }
+          },
+          "short_windows": []
+        }
+      }
+    },
+    "Pendidikan Moral": {
+      "minutes_per_session": 60,
+      "sessions_full_block": 3,
+      "groups": {
+        "A": {
+          "planned_sessions": 113,
+          "planned_minutes": 6780,
+          "state_totals": {
+            "Kedah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Kelantan": {
+              "instructional_days": 178,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Terengganu": {
+              "instructional_days": 177,
+              "sessions_if_max_one_per_day": 113
+            }
+          },
+          "short_windows": []
+        },
+        "B": {
+          "planned_sessions": 113,
+          "planned_minutes": 6780,
+          "state_totals": {
+            "Johor": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Kuala Lumpur": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Labuan": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Melaka": {
+              "instructional_days": 181,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Negeri Sembilan": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Pahang": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Perak": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Perlis": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Pulau Pinang": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Putrajaya": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Sabah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Sarawak": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Selangor": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            }
+          },
+          "short_windows": []
+        }
+      }
+    },
+    "Pendidikan Islam": {
+      "minutes_per_session": 60,
+      "sessions_full_block": 3,
+      "groups": {
+        "A": {
+          "planned_sessions": 113,
+          "planned_minutes": 6780,
+          "state_totals": {
+            "Kedah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Kelantan": {
+              "instructional_days": 178,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Terengganu": {
+              "instructional_days": 177,
+              "sessions_if_max_one_per_day": 113
+            }
+          },
+          "short_windows": []
+        },
+        "B": {
+          "planned_sessions": 113,
+          "planned_minutes": 6780,
+          "state_totals": {
+            "Johor": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Kuala Lumpur": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Labuan": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Melaka": {
+              "instructional_days": 181,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Negeri Sembilan": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Pahang": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Perak": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Perlis": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Pulau Pinang": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Putrajaya": {
+              "instructional_days": 179,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Sabah": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Sarawak": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            },
+            "Selangor": {
+              "instructional_days": 180,
+              "sessions_if_max_one_per_day": 113
+            }
+          },
+          "short_windows": []
+        }
+      }
+    }
+  }
+}
