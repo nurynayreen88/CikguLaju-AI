@@ -1,0 +1,367 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L043": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L043",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Darab nilai wang dengan nombor hingga dua digit",
+        "sk": "3.1 Operasi asas wang  ",
+        "sp": "3.1.3 — Menyelesaikan ayat matematik darab melibatkan nilai wang dengan nombor hingga dua digit, hasil darabnya hingga RM100 000",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik darab melibatkan nilai wang dengan nombor hingga dua digit, hasil darabnya hingga RM100 000.",
+        "criteria": "Kedua-dua hasil darab tepat dan satu hasil separa ditunjukkan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, resit simulasi dan jadual ringgit–sen. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 112–113."
+      },
+      "sha256": "a25468dea57eb1ff62662cf8bc77b08c4d912830cba746e97bd0c824a8713dd9",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "title": "Darab nilai wang dengan nombor hingga dua digit",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan lapan barang berharga RM12.50 setiap satu; murid menganggar jumlah dan memilih operasi darab.",
+        "exploration": "Pecahkan pesanan 17 barang kepada 10 dan 7 barang. Murid bina lajur hasil separa tanpa mengubah harga seunit.",
+        "explanation": "Guru membimbing murid menulis RM12.50 × 8 = RM100.00 dan menyemak menggunakan penambahan berulang; murid menerangkan kedudukan titik perpuluhan.",
+        "elaboration": "Berpasangan, murid mengira RM15.80 × 6 dan RM12.50 × 8 menggunakan penambahan berulang atau cerakinan; mereka menganggarkan jawapan dan memeriksa dua tempat perpuluhan sen.",
+        "evaluation": "Kira 18 × RM85.75 dan 24 × RM106.35. Tunjuk hasil separa untuk satu item. Semakan guru: RM1 543.50 dan RM2 552.40. Hasil separa dikumpul dengan nilai ringgit dan sen sejajar."
+      },
+      "source_row": "043|112–113|Darab nilai wang dengan nombor hingga dua digit|Kira 18 × RM85.75 dan 24 × RM106.35. Tunjuk hasil separa untuk satu item.|RM1 543.50 dan RM2 552.40. Hasil separa dikumpul dengan nilai ringgit dan sen sejajar.",
+      "original_markdown_sha256": "4cd41214a70632a6b4a3fcc1dad160439d5e95fd9e50396185b1e29453bef03f"
+    },
+    "SK27-MATH-Y4-L045": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L045",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Bahagi nilai wang dengan nombor hingga dua digit",
+        "sk": "3.1 Operasi asas wang  ",
+        "sp": "3.1.4 — Menyelesaikan ayat matematik bahagi melibatkan nilai wang dalam lingkungan RM100 000 dengan nombor hingga dua digit",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik bahagi melibatkan nilai wang dalam lingkungan RM100 000 dengan nombor hingga dua digit.",
+        "criteria": "Kedua-dua hasil bahagi tepat dan satu hasil disahkan dengan darab.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, resit simulasi dan jadual ringgit–sen. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 114–115."
+      },
+      "sha256": "38c869bba32569162c962b1d87aae86540b9836546399afd888db8f4e32ad3ed",
+      "sp_codes": [
+        "3.1.4"
+      ],
+      "title": "Bahagi nilai wang dengan nombor hingga dua digit",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memaparkan wang RM96 dibahagi sama rata kepada lapan murid; murid menganggar wang seorang dan memilih operasi bahagi.",
+        "exploration": "Agih resit RM850.50 kepada tujuh kumpulan sama rata. Murid anggar bahagian sebelum membahagi.",
+        "explanation": "Guru menunjukkan RM96.00 ÷ 8 = RM12.00 menggunakan wang mainan; murid menghubungkan pengagihan sama rata dengan ayat bahagi.",
+        "elaboration": "Murid berkumpulan mengagih RM144 sama rata kepada 6 murid dan RM250 kepada 10 murid; setiap kumpulan menunjukkan bahagi wang serta semakan menggunakan darab.",
+        "evaluation": "Kira RM2 916.00 ÷ 18 dan RM1 287.00 ÷ 12. Sahkan satu hasil dengan operasi darab. Semakan guru: RM162.00 dan RM107.25. Satu semakan darab tepat."
+      },
+      "source_row": "045|114–115|Bahagi nilai wang dengan nombor hingga dua digit|Kira RM2 916.00 ÷ 18 dan RM1 287.00 ÷ 12. Sahkan satu hasil dengan operasi darab.|RM162.00 dan RM107.25. Satu semakan darab tepat.",
+      "original_markdown_sha256": "6e47fe1122ba9f572b54e19ac587c279a18b34b86a4a6db772df1238b37e34d2"
+    },
+    "SK27-MATH-Y4-L047": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L047",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Operasi bergabung tambah dan tolak wang",
+        "sk": "3.2 Operasi bergabung wang  ",
+        "sp": "3.2.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan RM100 000",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung tambah dan tolak dalam lingkungan RM100 000.",
+        "criteria": "Ayat bergabung, baki pertengahan dan baki akhir tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad wang dan kad operasi bergabung pada jadual ringgit–sen. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 110–111."
+      },
+      "sha256": "19a3f38ed2c120610d5d0cd422f38b46922da5baee5c3b0c4f2509b0b6caf3d7",
+      "sp_codes": [
+        "3.2.1"
+      ],
+      "title": "Operasi bergabung tambah dan tolak wang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan RM100, RM25 dan RM10; murid menjangka baki selepas dua transaksi.",
+        "exploration": "Tandakan kad masuk dan keluar bagi sebuah akaun kelas. Murid susun urutan transaksi dan ramal arah perubahan baki.",
+        "explanation": "Guru memodelkan RM200.00 + RM75.00 − RM40.00 = RM235.00 menggunakan garis nombor; murid menerangkan turutan pengiraan.",
+        "elaboration": "Murid melengkapkan dua resit: RM120.50 + RM45.25 − RM30.75 dan RM500.00 − RM125.50 + RM18.25. Pasangan menyemak ketepatan titik perpuluhan dan baki akhir.",
+        "evaluation": "Mulakan dengan RM5 280.40. Bayar RM1 245.80 dan terima RM890.35. Catat ayat bergabung dan baki selepas dua perubahan. Semakan guru: RM5 280.40 − RM1 245.80 + RM890.35 = RM4 924.95. Baki pertengahan RM4 034.60."
+      },
+      "source_row": "047|110–111|Operasi bergabung tambah dan tolak wang|Mulakan dengan RM5 280.40. Bayar RM1 245.80 dan terima RM890.35. Catat ayat bergabung dan baki selepas dua perubahan.|RM5 280.40 − RM1 245.80 + RM890.35 = RM4 924.95. Baki pertengahan RM4 034.60.",
+      "original_markdown_sha256": "965ca902a119ae19cb91241f34d6714f8a103675fda8a3583e710e6cbfa3edb9"
+    },
+    "SK27-MATH-Y4-L049": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L049",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Operasi bergabung darab dan bahagi wang",
+        "sk": "3.2 Operasi bergabung wang  ",
+        "sp": "3.2.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan RM100 000",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung darab dan bahagi dalam lingkungan RM100 000.",
+        "criteria": "Kedua-dua hasil dan hasil operasi pertama bagi setiap item tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad wang dan kad operasi bergabung pada jadual ringgit–sen. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 116–117."
+      },
+      "sha256": "775b9f4b4eacfc143103a79547c23df7f1c18fe21f6a5496ecec6ba9adf88f8c",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "title": "Operasi bergabung darab dan bahagi wang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan enam barang berharga RM18 untuk tiga kelas; murid mencadangkan dua langkah darab dan bahagi bagi kos setiap kelas.",
+        "exploration": "Bina dua rajah: jumlahkan kos semua set dahulu atau bahagi nilai tabung dahulu. Murid pilih operasi pertama bagi setiap rajah.",
+        "explanation": "Guru memodelkan RM18.00 × 6 ÷ 3 = RM36.00 bagi setiap kelas; murid membezakan kos keseluruhan dengan kos setiap kelas.",
+        "elaboration": "Murid mengira RM12 × 6 ÷ 3 dan RM180 ÷ 9 × 4, melakar bilangan kumpulan dalam dua langkah, serta menjelaskan mengapa operasi dibuat mengikut turutan.",
+        "evaluation": "Cari nilai 24 × RM38.75 ÷ 15, kemudian nilai RM2 304.00 ÷ 12 × 5. Nyatakan hasil perantaraan masing-masing. Semakan guru: RM930.00 kemudian RM62.00; RM192.00 kemudian RM960.00."
+      },
+      "source_row": "049|116–117|Operasi bergabung darab dan bahagi wang|Cari nilai 24 × RM38.75 ÷ 15, kemudian nilai RM2 304.00 ÷ 12 × 5. Nyatakan hasil perantaraan masing-masing.|RM930.00 kemudian RM62.00; RM192.00 kemudian RM960.00.",
+      "original_markdown_sha256": "a980f61b6cd7cf41bea93d359f53c67f8696faa5823064a550b3829063fc6dfb"
+    },
+    "SK27-MATH-Y4-L051": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L051",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Merancang bajet untuk matlamat kewangan",
+        "sk": "3.3 Pengurusan kewangan  ",
+        "sp": "3.3.1 — Merancang bajet harian, mingguan dan bulanan bagi mencapai matlamat kewangan jangka pendek",
+        "objective": "Pada akhir PdP, murid dapat merancang bajet harian, mingguan dan bulanan bagi mencapai matlamat kewangan jangka pendek.",
+        "criteria": "Simpanan setiap minggu dan tempoh minimum hingga sasaran tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, jadual kadar dan kad transaksi rekaan. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 118–119, 121."
+      },
+      "sha256": "eda4d9a55632f778bc840a2f4b9c955450578047ef8fa2e8d3db387afde4880e",
+      "sp_codes": [
+        "3.3.1"
+      ],
+      "title": "Merancang bajet untuk matlamat kewangan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan resit rekaan RM25 dan RM50; murid menamakan nilai wang dan unit sen.",
+        "exploration": "Murid susun kad peruntukan makanan, perjalanan dan simpanan. Tandakan simpanan terkumpul pada garis masa.",
+        "explanation": "Guru membimbing bajet mingguan RM50: makanan RM25, pengangkutan RM10, simpanan RM15; murid memeriksa RM25 + RM10 + RM15 = RM50.",
+        "elaboration": "Murid merancang bajet harian RM10 dan bajet mingguan RM60 mengikut kad situasi, kemudian menerangkan tempoh mencapai sasaran simpanan RM30.",
+        "evaluation": "Sediakan bajet mingguan RM65 untuk makanan RM30, pengangkutan RM12 dan simpanan. Cari tempoh untuk mencapai sekurang-kurangnya RM80 dengan simpanan yang sama. Semakan guru: Simpanan RM23 seminggu. Empat minggu, kerana tiga minggu RM69 manakala empat minggu RM92."
+      },
+      "source_row": "051|118–119, 121|Merancang bajet untuk matlamat kewangan|Sediakan bajet mingguan RM65 untuk makanan RM30, pengangkutan RM12 dan simpanan. Cari tempoh untuk mencapai sekurang-kurangnya RM80 dengan simpanan yang sama.|Simpanan RM23 seminggu. Empat minggu, kerana tiga minggu RM69 manakala empat minggu RM92.",
+      "original_markdown_sha256": "c0fc772d1f2b47ddf67d24c2e9a5b52da88d75763c95d87aedf532bcccc1ed5a"
+    },
+    "SK27-MATH-Y4-L052": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L052",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Merekodkan simpanan dan perbelanjaan",
+        "sk": "3.3 Pengurusan kewangan  ",
+        "sp": "3.3.2 — Merekodkan simpanan dan perbelanjaan bagi mencapai matlamat kewangan",
+        "objective": "Pada akhir PdP, murid dapat merekodkan simpanan dan perbelanjaan bagi mencapai matlamat kewangan.",
+        "criteria": "Tiga baki tepat dan terimaan serta perbelanjaan dikelaskan dengan betul.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, jadual kadar dan kad transaksi rekaan. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 119–120."
+      },
+      "sha256": "c0ac75e2f7fa49529d504e2a2a681243a5c03a5d6fdf78ed9b98f703139aab93",
+      "sp_codes": [
+        "3.3.2"
+      ],
+      "title": "Merekodkan simpanan dan perbelanjaan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan resit rekaan RM25 dan RM50; murid menamakan nilai wang dan unit sen.",
+        "exploration": "Isih resit simulasi kepada wang masuk dan keluar. Murid isi tajuk tarikh, catatan, terimaan, perbelanjaan dan baki.",
+        "explanation": "Guru menunjukkan rekod baki awal RM30; terima RM10 menjadi RM40; beli buku RM12 menjadi RM28. Murid mengisi lajur tarikh, perkara, masuk, keluar dan baki.",
+        "elaboration": "Murid merekodkan baki awal RM50; terima RM20, belanja RM15, belanja RM8, terima RM5, belanja RM12; murid memperoleh baki RM40 dan menyemak dengan rakan.",
+        "evaluation": "Bina rekod bertarikh dengan baki awal RM20. Simpan RM12 pada Isnin, belanja RM8.50 pada Selasa dan simpan RM5 pada Rabu. Kira baki setiap hari. Semakan guru: Isnin RM32.00, Selasa RM23.50, Rabu RM28.50. Terimaan dan belanja dikelaskan betul."
+      },
+      "source_row": "052|119–120|Merekodkan simpanan dan perbelanjaan|Bina rekod bertarikh dengan baki awal RM20. Simpan RM12 pada Isnin, belanja RM8.50 pada Selasa dan simpan RM5 pada Rabu. Kira baki setiap hari.|Isnin RM32.00, Selasa RM23.50, Rabu RM28.50. Terimaan dan belanja dikelaskan betul.",
+      "original_markdown_sha256": "dc5580ac05388276bd268d450d6c5a7f72aad1e0f593a68fecfcd5ac6d0569f2"
+    },
+    "SK27-MATH-Y4-L053": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L053",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Kepentingan rekod simpanan dan perbelanjaan",
+        "sk": "3.3 Pengurusan kewangan  ",
+        "sp": "3.3.3 — Menjelaskan keperluan menyimpan rekod simpanan dan perbelanjaan",
+        "objective": "Pada akhir PdP, murid dapat menjelaskan keperluan menyimpan rekod simpanan dan perbelanjaan.",
+        "criteria": "Dua sebab catatan lengkap berguna dan satu tindakan khusus dinyatakan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, jadual kadar dan kad transaksi rekaan. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 120–121."
+      },
+      "sha256": "d14cda8bc84c689545c59af815fbaddf075fc266b9bab1b525ab7d54eecda10e",
+      "sp_codes": [
+        "3.3.3"
+      ],
+      "title": "Kepentingan rekod simpanan dan perbelanjaan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan resit rekaan RM25 dan RM50; murid menamakan nilai wang dan unit sen.",
+        "exploration": "Bandingkan dua rekod dengan baki sama. Murid cuba mengesan satu perbelanjaan semalam daripada setiap rekod.",
+        "explanation": "Guru membimbing murid membaca rekod lima transaksi: baki awal RM40, terima RM10, belanja RM12, RM8 dan RM5; murid mengira baki akhir RM25 dan mengenal pasti transaksi yang mengurangkan simpanan.",
+        "elaboration": "Dalam pasangan, murid membandingkan rekod A (makanan RM18, alat tulis RM7, simpan RM5) dan B (makanan RM12, alat tulis RM7, simpan RM11), kemudian menerangkan bagaimana perubahan perbelanjaan mempengaruhi baki simpanan.",
+        "evaluation": "Dua catatan sama-sama menunjukkan baki RM27, tetapi satu tiada tarikh dan tiada butiran belanja. Beri dua sebab catatan lengkap membantu dan cadangkan satu tindakan. Semakan guru: Dua sebab munasabah seperti menjejak belanja dan mengesan kesilapan. Satu tindakan boleh diaudit seperti merekod tarikh serta amaun transaksi."
+      },
+      "source_row": "053|120–121|Kepentingan rekod simpanan dan perbelanjaan|Dua catatan sama-sama menunjukkan baki RM27, tetapi satu tiada tarikh dan tiada butiran belanja. Beri dua sebab catatan lengkap membantu dan cadangkan satu tindakan.|Dua sebab munasabah seperti menjejak belanja dan mengesan kesilapan. Satu tindakan boleh diaudit seperti merekod tarikh serta amaun transaksi.",
+      "original_markdown_sha256": "a10bb3cc82fef883346b5ea88a5372baa3dd7bfdd285cdc5f59f88fe9136d9f6"
+    },
+    "SK27-MATH-Y4-L054": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L054",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Keputusan kewangan bertanggungjawab",
+        "sk": "3.4 Tanggungjawab dalam membuat keputusan berkaitan kewangan  ",
+        "sp": "3.4.1 — Menjelaskan kesan sesuatu keputusan kewangan yang dibuat; 3.4.2 — Membuat keputusan kewangan berdasarkan keutamaan keperluan dan kehendak; 3.4.3 — Membuat keputusan kewangan dengan menganalisis maklumat kewangan yang diperolehi daripada pelbagai sumber",
+        "objective": "Pada akhir PdP, murid dapat menjelaskan kesan sesuatu keputusan kewangan yang dibuat dan membuat keputusan kewangan berdasarkan keutamaan keperluan dan kehendak.",
+        "criteria": "Kedua-dua kos keseluruhan, pilihan pembekal dan baki tepat serta alasan menangguhkan kehendak.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad simpanan/perbelanjaan dan carta belanjawan. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 122–123."
+      },
+      "sha256": "56a303d4aa3522051bc5340f439d0d3e94975f22b464b80462d98b8378403119",
+      "sp_codes": [
+        "3.4.1",
+        "3.4.2",
+        "3.4.3"
+      ],
+      "title": "Keputusan kewangan bertanggungjawab",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru mempamerkan jadual wang saku RM20; murid membezakan perbelanjaan dengan simpanan.",
+        "exploration": "Asingkan kad keperluan dan kehendak. Murid padankan harga barang dengan kos tambahan sebelum membuat pilihan.",
+        "explanation": "Guru membezakan keperluan/kehendak dan menunjukkan cara membaca dua tawaran yang berbeza harga, kuantiti dan kos penghantaran.",
+        "elaboration": "Guru mengedar kad bajet dan dua iklan. Murid berpasangan mengira kos sebenar termasuk penghantaran, memilih tawaran, menulis baki wang dan menerangkan kesan pilihan terhadap baki bajet dan keutamaan keperluan.",
+        "evaluation": "Bajet RM45. Buku kerja diperlukan dan berharga RM28 termasuk penghantaran daripada pembekal A atau RM25 + RM6 penghantaran daripada B. Pen hiasan RM18 ialah kehendak. Bandingkan tawaran dan nyatakan pilihan serta baki. Semakan guru: A RM28, B RM31. Pilih A untuk keperluan, baki RM17. Pen hiasan ditangguh kerana melebihi baki."
+      },
+      "source_row": "054|122–123|Keputusan kewangan bertanggungjawab|Bajet RM45. Buku kerja diperlukan dan berharga RM28 termasuk penghantaran daripada pembekal A atau RM25 + RM6 penghantaran daripada B. Pen hiasan RM18 ialah kehendak. Bandingkan tawaran dan nyatakan pilihan serta baki.|A RM28, B RM31. Pilih A untuk keperluan, baki RM17. Pen hiasan ditangguh kerana melebihi baki.",
+      "original_markdown_sha256": "1b92500d460d6831ea25ca825dd30380ab22052d35695e00bcd9a2aa51083142"
+    },
+    "SK27-MATH-Y4-L056": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L056",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Menyatakan nilai RM1 dalam mata wang asing",
+        "sk": "3.5 Mata wang asing  ",
+        "sp": "3.5.2 — Menyatakan nilai wang RM1 dengan nilai mata wang semasa negara lain",
+        "objective": "Pada akhir PdP, murid dapat menyatakan nilai wang RM1 dengan nilai mata wang semasa negara lain.",
+        "criteria": "Sekurang-kurangnya tiga padanan kadar dengan unit dan tarikh tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Jadual guru nilai setara RM1 bagi empat mata wang, disediakan daripada kadar pertengahan BNM 12:00 pada satu tarikh dagangan. / Banding bacaan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 125. Data kadar: data.bnm.gov.my/data-catalogue/exchangerates_daily_1200"
+      },
+      "sha256": "8dc9871bef36059e0fd93164a310ac643bea0246c2fdf6fbdaabfb581fdcb7bc",
+      "sp_codes": [
+        "3.5.2"
+      ],
+      "title": "Menyatakan nilai RM1 dalam mata wang asing",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memaparkan RM1 dan kad yen Jepun, dolar Singapura serta dolar AS; murid menjangka sebab nilai setaranya berubah mengikut tarikh.",
+        "exploration": "Murid padankan JPY, SGD, USD dan GBP dengan nama mata wang. Bulatkan nilai dan unit kadar pada jadual guru.",
+        "explanation": "Guru tunjuk cara menyediakan jadual guru: bahagi bilangan unit mata wang yang disebut dalam kadar dengan amaun RM bagi unit tersebut. Murid baca tarikh dan nilai setara RM1.",
+        "elaboration": "Pasangan bandingkan dua bacaan pada jadual guru. Semak bahawa setiap bacaan ialah nilai mata wang asing bagi RM1 dan direkod bersama tarikh dagangan.",
+        "evaluation": "Individu nyatakan nilai RM1 dalam JPY, SGD, USD dan GBP mengikut jadual guru. Catat unit dan tarikh. Guru semak sekurang-kurangnya tiga padanan lengkap."
+      },
+      "source_row": "056|125|Menyatakan nilai RM1 dalam mata wang asing|Pada jadual BNM bertarikh, baca nombor dalam kurungan siku bagi JPY, SGD, USD dan GBP pada lajur Middle Rate. Catat nilai setara RM1, unit mata wang dan tarikh dagangan.|Sekurang-kurangnya tiga daripada empat nilai, unit dan tarikh sepadan dengan kadar pertengahan setara RM1. Sumber jadual https://www.bnm.gov.my/latest-rates.",
+      "original_markdown_sha256": "18f120332ff96fdee787b7256a7b5076fffb36d8671b46cc077ae8684edeaade"
+    }
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L031": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L031",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Tambah perpuluhan hingga tiga tempat perpuluhan",
+        "sk": "2.2 Perpuluhan  ",
+        "sp": "2.2.1 — Menambah hingga tiga perpuluhan hingga tiga tempat perpuluhan",
+        "objective": "Pada akhir PdP, murid dapat menambah hingga tiga perpuluhan hingga tiga tempat perpuluhan",
+        "criteria": "Murid dapat mendapat kedua-dua hasil tambah dengan tepat serta menjajarkan titik perpuluhan.",
+        "closure": "(5 minit) Murid baiki contoh susunan titik perpuluhan yang tersasar.",
+        "aids_pak21_emk": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan. / Semak dan betulkan kerja rakan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Sediakan carta nilai tempat yang berlabel. Pengayaan: Cari satu nilai yang perlu ditambah untuk mendapat 10.000.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 86–87."
+      },
+      "sha256": "380d00cc96067211905fa9ef8fda1ac9b581054f73a5b3b3c5de5f95e3a95b24",
+      "sp_codes": [
+        "2.2.1"
+      ],
+      "title": "Tambah perpuluhan hingga tiga tempat perpuluhan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1.250 dan 0.375 pada carta perpuluhan; murid meneka bagaimana menyusun nilai tempat.",
+        "exploration": "Murid letakkan kad 1.250 dan 0.375 pada carta nilai tempat. Selaraskan digit sa hingga perseribu tanpa mengalih titik.",
+        "explanation": "Guru tunjuk pengumpulan semula yang menghasilkan 1.625. Murid jelaskan fungsi sifar pada 1.250.",
+        "elaboration": "Pasangan kira 3.75 + 0.608 + 2.042 dan semak jawapan 6.400 dengan menambah dua nilai dahulu.",
+        "evaluation": "Kira 12.307 + 4.65 + 0.838 dan 2.456 + 7.889. Tunjukkan penjajaran titik perpuluhan. Semakan guru: 17.795 dan 10.345. Kedudukan digit dijajarkan pada kedua-dua item."
+      },
+      "source_row": "031|86–87|Tambah perpuluhan hingga tiga tempat perpuluhan|Kira 12.307 + 4.65 + 0.838 dan 2.456 + 7.889. Tunjukkan penjajaran titik perpuluhan.|17.795 dan 10.345. Kedudukan digit dijajarkan pada kedua-dua item.",
+      "original_markdown_sha256": "c89cfe63920bb0ce08ca6028ae7a163d86e8f77a3bdcb73f8f4b7ea4207d5607"
+    },
+    "SK27-MATH-Y4-L032": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L032",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Tolak perpuluhan hingga tiga tempat perpuluhan",
+        "sk": "2.2 Perpuluhan  ",
+        "sp": "2.2.2 — Menolak hingga dua perpuluhan daripada satu perpuluhan hingga tiga tempat perpuluhan",
+        "objective": "Pada akhir PdP, murid dapat menolak hingga dua perpuluhan daripada satu perpuluhan hingga tiga tempat perpuluhan",
+        "criteria": "Murid dapat mendapat kedua-dua hasil tolak dengan tepat dan menunjukkan hasil langkah pertama bagi item kedua.",
+        "closure": "(5 minit) Murid terangkan perubahan pada digit apabila mengumpul semula.",
+        "aids_pak21_emk": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan. / Penyemakan hasil perantaraan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Mulakan dengan dua tempat perpuluhan. Pengayaan: Selesaikan penolakan merentas sifar dan semak dengan tambah.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 88–89."
+      },
+      "sha256": "e358f1f46c17bb50f75a08ad388483d6c590f84f7540a360f9b2182949ea157b",
+      "sp_codes": [
+        "2.2.2"
+      ],
+      "title": "Tolak perpuluhan hingga tiga tempat perpuluhan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1.250 dan 0.375 pada carta perpuluhan; murid meneka bagaimana menyusun nilai tempat.",
+        "exploration": "Murid sejajarkan 3.500 dan 1.275 pada carta. Gunakan pertukaran nilai tempat untuk mengisi lajur yang tidak mencukupi.",
+        "explanation": "Guru terangkan pengumpulan semula hingga perseribu. Murid sahkan 2.225 dengan tambah songsang.",
+        "elaboration": "Pasangan kira 9.250 − 3.475 − 1.25. Catat 5.775 sebelum mendapat 4.525.",
+        "evaluation": "Kira 24.5 − 7.638 dan 18.007 − 2.68 − 0.327. Tulis hasil langkah pertama bagi item kedua. Semakan guru: 16.862; 15.327 kemudian 15.000 atau 15."
+      },
+      "source_row": "032|88–89|Tolak perpuluhan hingga tiga tempat perpuluhan|Kira 24.5 − 7.638 dan 18.007 − 2.68 − 0.327. Tulis hasil langkah pertama bagi item kedua.|16.862; 15.327 kemudian 15.000 atau 15.",
+      "original_markdown_sha256": "9032ea3f4e1abeadaf9ddab37142fafcef8a4134ac398ae6d8b0d1fb29861acd"
+    },
+    "SK27-MATH-Y4-L033": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L033",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Darab perpuluhan",
+        "sk": "2.2 Perpuluhan  ",
+        "sp": "2.2.3 — Mendarab perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil darabnya hingga tiga tempat perpuluhan",
+        "objective": "Pada akhir PdP, murid dapat mendarab perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil darabnya hingga tiga tempat perpuluhan",
+        "criteria": "Murid dapat mendapat sekurang-kurangnya tiga daripada empat hasil darab dengan tepat dan menunjukkan satu perubahan pada carta nilai tempat.",
+        "closure": "(5 minit) Murid jelaskan perbezaan antara darab berulang dan perubahan nilai tempat.",
+        "aids_pak21_emk": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan. / Penerangan nilai tempat kepada rakan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Gunakan carta berjajar untuk darab 10. Pengayaan: Cipta dua ayat darab berlainan dengan hasil 12.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 90–91."
+      },
+      "sha256": "04aab2c8a4b1faa1e9383b075ef5ad75f76c47ca00b68eb003943c7019ca49cc",
+      "sp_codes": [
+        "2.2.3"
+      ],
+      "title": "Darab perpuluhan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1.250 dan 0.375 pada carta perpuluhan; murid meneka bagaimana menyusun nilai tempat.",
+        "exploration": "Murid bina 0.375 pada carta nilai tempat dan tunjuk empat kumpulan sama banyak sebelum mengumpulkan hasil.",
+        "explanation": "Guru bimbing 0.375 × 4 = 1.500 dan gunakan carta bagi 1.235 × 10 = 12.350. Murid sebut nilai digit sebelum dan selepas darab.",
+        "elaboration": "Pasangan hitung 0.304 × 6, 1.204 × 10 dan 0.709 × 100. Terangkan satu hasil menggunakan carta nilai tempat.",
+        "evaluation": "Kira 2.314 × 4, 0.763 × 10, 0.412 × 100 dan 0.218 × 1 000. Tunjuk carta nilai tempat bagi satu item. Semakan guru: 9.256, 7.63, 41.2 dan 218. Sasaran 3/4 berserta satu penerangan nilai tempat."
+      },
+      "source_row": "033|90–91|Darab perpuluhan|Kira 2.314 × 4, 0.763 × 10, 0.412 × 100 dan 0.218 × 1 000. Tunjuk carta nilai tempat bagi satu item.|9.256, 7.63, 41.2 dan 218. Sasaran 3/4 berserta satu penerangan nilai tempat.",
+      "original_markdown_sha256": "ae1bb040d35ae5fe67d06cdfc9cbd28498b58418b8a2f58c22191f23cbc329e6"
+    },
+    "SK27-MATH-Y4-L035": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L035",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Bahagi perpuluhan",
+        "sk": "2.2 Perpuluhan  ",
+        "sp": "2.2.4 — Membahagi perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil bahaginya hingga tiga tempat perpuluhan",
+        "objective": "Pada akhir PdP, murid dapat membahagi perpuluhan dengan nombor satu digit, 10, 100 dan 1000, hasil bahaginya hingga tiga tempat perpuluhan.",
+        "criteria": "Tiga daripada empat hasil bahagi tepat dan satu semakan darab betul.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan. / Banding strategi berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Jalur pecahan atau grid berpandu bagi satu nilai. Pengayaan: Bina contoh baharu dan semak menggunakan perwakilan lain.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 92–93."
+      },
+      "sha256": "aec3c7a5401e90874877805c734638387fc124b1e7afd6b724c3e27a21363d40",
+      "sp_codes": [
+        "2.2.4"
+      ],
+      "title": "Bahagi perpuluhan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1.250 dan 0.375 pada carta perpuluhan; murid meneka bagaimana menyusun nilai tempat.",
+        "exploration": "Agihkan 3.6 L sama rata kepada empat bekas pada grid perpuluhan. Murid ramal isi setiap bekas sebelum mengira.",
+        "explanation": "Guru memodelkan 1.2 ÷ 4 = 0.3 dan 6.25 ÷ 10 = 0.625 dengan jadual nilai tempat. Murid mengesahkan 0.3 × 4 = 1.2.",
+        "elaboration": "Murid menyelesaikan 2.448 ÷ 3 = 0.816, 12.5 ÷ 100 = 0.125 dan 7 ÷ 1000 = 0.007; murid menyemak melalui pendaraban.",
+        "evaluation": "Kira 6.468 ÷ 6, 12.6 ÷ 10, 24.7 ÷ 100 dan 418 ÷ 1 000. Sahkan satu hasil melalui darab. Semakan guru: 1.078, 1.26, 0.247 dan 0.418. Sasaran 3/4 serta satu semakan betul."
+      },
+      "source_row": "035|92–93|Bahagi perpuluhan|Kira 6.468 ÷ 6, 12.6 ÷ 10, 24.7 ÷ 100 dan 418 ÷ 1 000. Sahkan satu hasil melalui darab.|1.078, 1.26, 0.247 dan 0.418. Sasaran 3/4 serta satu semakan betul.",
+      "original_markdown_sha256": "dc8f4d8bd45f346fb405d4718d4c4ea1798d673c9639cad43c06fbac2274bc81"
+    },
+    "SK27-MATH-Y4-L036": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L036",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Menukar pecahan kepada peratus dan sebaliknya",
+        "sk": "2.3 Peratus  ",
+        "sp": "2.3.1 — Menukarkan pecahan kepada peratus dan sebaliknya",
+        "objective": "Pada akhir PdP, murid dapat menukarkan pecahan kepada peratus dan sebaliknya.",
+        "criteria": "Sekurang-kurangnya tiga daripada empat penukaran tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Grid 100 petak, kad pecahan dan kad peratus. / Banding strategi berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Jalur pecahan atau grid berpandu bagi satu nilai. Pengayaan: Bina contoh baharu dan semak menggunakan perwakilan lain.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 94–95."
+      },
+      "sha256": "0388ecb25a26f4e3a2c9e0d2f4641be055c3eccd717db555a5fc7064e3ba390a",
+      "sp_codes": [
+        "2.3.1"
+      ],
+      "title": "Menukar pecahan kepada peratus dan sebaliknya",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru melorek 25 daripada 100 petak; murid menyatakan pecahan dan peratus yang sepadan.",
+        "exploration": "Lorek 3/5 pada grid seratus. Murid padankan kad 3/5 dengan 60% dan bandingkan cara menulis bahagian yang sama.",
+        "explanation": "Guru membimbing murid menyatakan 25/100 = 25% dan 1/4 = 25% melalui petak seratus. Murid mewarnakan 50/100 dan menulis 50% = 1/2.",
+        "elaboration": "Murid melorek grid 100 petak untuk menunjukkan 1/2 = 50% dan 1/4 = 25%, kemudian menulis pasangan pecahan-peratus yang setara secara individu.",
+        "evaluation": "Tukar 7/10 dan 9/20 kepada peratus. Tulis 15% dan 64% sebagai pecahan bentuk termudah. Semakan guru: 70%, 45%, 3/20 dan 16/25. Sasaran 3/4."
+      },
+      "source_row": "036|94–95|Menukar pecahan kepada peratus dan sebaliknya|Tukar 7/10 dan 9/20 kepada peratus. Tulis 15% dan 64% sebagai pecahan bentuk termudah.|70%, 45%, 3/20 dan 16/25. Sasaran 3/4.",
+      "original_markdown_sha256": "904633adf5b0475eec8329fcfeb2f8cf097ee14e2305b9728f3bd50e701684e4"
+    },
+    "SK27-MATH-Y4-L038": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L038",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Mengira peratusan daripada kuantiti objek",
+        "sk": "2.3 Peratus  ",
+        "sp": "2.3.2 — Mengira peratusan daripada suatu kuantiti objek",
+        "objective": "Pada akhir PdP, murid dapat mengira peratusan daripada suatu kuantiti objek.",
+        "criteria": "Kedua-dua peratus tepat dan satu pembilang serta penyebut dijelaskan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Grid 100 petak, kad pecahan dan kad peratus. / Banding strategi berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Jalur pecahan atau grid berpandu bagi satu nilai. Pengayaan: Bina contoh baharu dan semak menggunakan perwakilan lain.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 96."
+      },
+      "sha256": "e67d7cecb7fd3edccd35d333dd1b28f8a310b5ee65bcf26cfd18912c46c4ebef",
+      "sp_codes": [
+        "2.3.2"
+      ],
+      "title": "Mengira peratusan daripada kuantiti objek",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru melorek 25 daripada 100 petak; murid menyatakan pecahan dan peratus yang sepadan.",
+        "exploration": "Asingkan 12 kad biru daripada 20 kad. Murid bina pecahan dipilih/jumlah sebelum menukarnya kepada peratus.",
+        "explanation": "Guru memodelkan 25% daripada 20 = 1/4 × 20 = 5 menggunakan 20 pembilang. Murid membentuk empat kumpulan sama banyak dan menerangkan nilai setiap kumpulan.",
+        "elaboration": "Dalam kumpulan, murid mengira 50% daripada 18 = 9, 10% daripada 40 = 4 dan 75% daripada 24 = 18 menggunakan petak/pembilang sebelum menulis ayat matematik.",
+        "evaluation": "Cari peratus bagi 18 daripada 30 buku dan 21 daripada 60 pen. Jelaskan pembilang serta penyebut bagi satu item. Semakan guru: 60% dan 35%. Pembilang ialah bilangan dipilih, penyebut ialah jumlah."
+      },
+      "source_row": "038|96|Mengira peratusan daripada kuantiti objek|Cari peratus bagi 18 daripada 30 buku dan 21 daripada 60 pen. Jelaskan pembilang serta penyebut bagi satu item.|60% dan 35%. Pembilang ialah bilangan dipilih, penyebut ialah jumlah.",
+      "original_markdown_sha256": "90c3e102054f16c187e82d952dac15320af93d957f7c9a2690cf3ab6a95aaa3d"
+    },
+    "SK27-MATH-Y4-L039": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L039",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Masalah pecahan, perpuluhan dan peratus",
+        "sk": "2.4 Penyelesaian masalah  ",
+        "sp": "2.4.1 — Menyelesaikan masalah pecahan, perpuluhan dan peratus",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah pecahan, perpuluhan dan peratus.",
+        "criteria": "Bilangan kedua-dua kategori dan baki tepat, dengan langkah bagi kedua-dua kategori.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad masalah pecahan/perpuluhan/peratus dan grid 100 petak. / Banding strategi berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Jalur pecahan atau grid berpandu bagi satu nilai. Pengayaan: Bina contoh baharu dan semak menggunakan perwakilan lain.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 97–102."
+      },
+      "sha256": "bd226a4edbda29579bcd047acb38441a412bbd6d98ffa6f7a45d599e905af65e",
+      "sp_codes": [
+        "2.4.1"
+      ],
+      "title": "Masalah pecahan, perpuluhan dan peratus",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan kad 1/4, 0.25 dan 25%; murid mencari kaitan ketiga-tiga nilai itu.",
+        "exploration": "Bahagikan jalur 40 petak antara dua kategori yang tidak bertindih. Murid tandakan bahagian untuk setiap kategori dan baki.",
+        "explanation": "Guru membimbing murid mengenal pasti maklumat diberi, kehendak soalan, operasi dan semakan jawapan melalui model bar.",
+        "elaboration": "Murid meneliti tiga situasi: diskaun 25% daripada RM80; minuman 1 L ditolak 0.25 L; pita 3/4 m dipotong 1/4 m. Pasangan memilih bentuk pecahan, perpuluhan atau peratus yang paling sesuai dan menyelesaikannya.",
+        "evaluation": "Pusat sumber menerima 80 buku. 35% ialah buku sains dan 1/4 ialah sejarah tanpa kategori bertindih. Cari bilangan untuk kedua-dua kategori dan baki. Semakan guru: 28 buku sains, 20 sejarah dan baki 32. Tunjukkan cara mendapat kedua-dua bilangan."
+      },
+      "source_row": "039|97–102|Masalah pecahan, perpuluhan dan peratus|Pusat sumber menerima 80 buku. 35% ialah buku sains dan 1/4 ialah sejarah tanpa kategori bertindih. Cari bilangan untuk kedua-dua kategori dan baki.|28 buku sains, 20 sejarah dan baki 32. Tunjukkan cara mendapat kedua-dua bilangan.",
+      "original_markdown_sha256": "05aed93d9b3511c5351b54e58a3f2710df8aaf6ce94a62ba1e653ab7c67217ff"
+    },
+    "SK27-MATH-Y4-L041": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L041",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Penambahan hingga tiga nilai wang",
+        "sk": "3.1 Operasi asas wang  ",
+        "sp": "3.1.1 — Menyelesaikan ayat matematik tambah hingga tiga nilai wang dan hasil tambahnya hingga RM100 000",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tambah hingga tiga nilai wang dan hasil tambahnya hingga RM100 000.",
+        "criteria": "Jumlah tepat serta anggaran kepada ratus terdekat dibandingkan dengan hasil sebenar.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, resit simulasi dan jadual ringgit–sen. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 105–107."
+      },
+      "sha256": "06926a538081f71178ebf1556ff364bd5269bc4dd156d641ed6e5bf604d6c326",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "title": "Penambahan hingga tiga nilai wang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru mempamerkan dua tanda harga RM12.50 dan RM7.20; murid memilih operasi pengiraan berkaitan wang.",
+        "exploration": "Susun tiga resit mengikut lajur ringgit dan sen. Murid anggar jumlah sebelum menambah.",
+        "explanation": "Guru membimbing penambahan RM12,450.75 + RM3,208.50 + RM125.25 = RM15,784.50 dengan penjajaran ringgit dan sen. Murid menerangkan pengumpulan semula pada nilai tempat sen serta mengekalkan dua tempat perpuluhan pada jawapan.",
+        "elaboration": "Murid mengira jumlah RM2,350.40 + RM875.60 + RM120.00 = RM3,346.00 dan RM8,100.25 + RM2,009.75 = RM10,110.00; kemudian membandingkan jumlah dengan bajet diberi.",
+        "evaluation": "Jumlahkan RM12 476.80, RM3 628.75 dan RM942.60. Anggar sendiri dahulu kepada ratus terdekat dan bandingkan dengan hasil sebenar. Semakan guru: RM17 048.15. Contoh anggaran RM17 000 daripada RM12 500 + RM3 600 + RM900."
+      },
+      "source_row": "041|105–107|Penambahan hingga tiga nilai wang|Jumlahkan RM12 476.80, RM3 628.75 dan RM942.60. Anggar sendiri dahulu kepada ratus terdekat dan bandingkan dengan hasil sebenar.|RM17 048.15. Contoh anggaran RM17 000 daripada RM12 500 + RM3 600 + RM900.",
+      "original_markdown_sha256": "168c962eefdb05190796a4b951af05e9fc5918e549505873c84859d22521d216"
+    },
+    "SK27-MATH-Y4-L042": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L042",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Penolakan hingga dua nilai wang daripada satu nilai wang",
+        "sk": "3.1 Operasi asas wang  ",
+        "sp": "3.1.2 — Menyelesaikan ayat matematik tolak hingga dua nilai wang dari satu nilai wang",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tolak hingga dua nilai wang dari satu nilai wang.",
+        "criteria": "Kedua-dua baki tepat dan jumlah bayaran campur baki menyamai amaun asal.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Wang mainan, resit simulasi dan jadual ringgit–sen. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 108–109."
+      },
+      "sha256": "d3bff4dee65bf3e731cdf4bef612e5086ea135fb20c7fffd0b0c6921af433b92",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "title": "Penolakan hingga dua nilai wang daripada satu nilai wang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru mempamerkan dua tanda harga RM12.50 dan RM7.20; murid memilih operasi pengiraan berkaitan wang.",
+        "exploration": "Susun kad baki awal dan dua bil. Murid bina jadual baki selepas setiap transaksi.",
+        "explanation": "Guru menunjukkan RM5,000.00 − RM1,275.80 = RM3,724.20 menggunakan jadual nilai tempat ringgit dan sen. Murid menyemak dengan penambahan songsang.",
+        "elaboration": "Murid menyelesaikan RM8,000.00 − RM1,250.50 − RM749.50 = RM6,000.00 serta RM2,500.25 − RM875.75 = RM1,624.50; murid menulis baki dan membuat satu semakan menggunakan operasi tambah songsang untuk mengesahkan baki.",
+        "evaluation": "Daripada RM41 200.80, bayar RM16 780.45 dan RM8 309.25. Rekod baki pertengahan dan akhir. Semakan guru: RM24 420.35 dan RM16 111.10. Semak bahawa jumlah bayaran dan baki sama dengan amaun asal."
+      },
+      "source_row": "042|108–109|Penolakan hingga dua nilai wang daripada satu nilai wang|Daripada RM41 200.80, bayar RM16 780.45 dan RM8 309.25. Rekod baki pertengahan dan akhir.|RM24 420.35 dan RM16 111.10. Semak bahawa jumlah bayaran dan baki sama dengan amaun asal.",
+      "original_markdown_sha256": "1dd75c623a4dd28655dc03baadc8fbca4ef0a87fa5186929ff72418a13d6f7ca"
+    }
+  }
+}

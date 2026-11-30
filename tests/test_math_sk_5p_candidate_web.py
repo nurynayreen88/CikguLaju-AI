@@ -25,7 +25,7 @@ class CandidateTest(unittest.TestCase):
         self.client=self.app.test_client()
         self.records=json.loads(selection.BANK.read_text())["records"]+[record_for(x) for x in sorted(NEW_IDS)]
         self.records.extend(hour_record_for(lesson) for lesson in sorted(HOUR_IDS))
-        self.assertEqual(len({r["lesson_id"] for r in self.records}),54)
+        self.assertEqual(len({r["lesson_id"] for r in self.records}),117)
         self.account={"telegram_user_id":42,"authenticated":True,"free_remaining":10,"rakan_pembangun":True}
         stack=ExitStack()
         self.addCleanup(stack.close)
@@ -47,7 +47,7 @@ class CandidateTest(unittest.TestCase):
         return self.client.post(candidate.URL,json=self.payload(r,fmt,**updates),headers={"Origin":candidate.ORIGIN})
     def login(self):
         self.client.set_cookie(candidate.COOKIE,issue_session_ticket(42,SECRET))
-    def test_all_54_personalized_downloads(self):
+    def test_all_117_personalized_downloads(self):
         self.login()
         for r in self.records:
             for fmt in ("word","pdf"):
@@ -83,7 +83,7 @@ class CandidateTest(unittest.TestCase):
         self.assertEqual(self.post(r).status_code,404)
 
 
-    def test_published_54_only_and_no_charge_on_denial(self):
+    def test_published_117_only_and_no_charge_on_denial(self):
         from web.math_sk_5p_release import FLAG, is_released
         self.login()
         url="/api/kssr/sk/math/5p/download"
@@ -109,7 +109,7 @@ class CandidateTest(unittest.TestCase):
                         with fitz.open(stream=response.data,filetype="pdf") as doc:
                             self.assertEqual(len(doc),1)
                             self.assertNotIn("DRAF QA",doc[0].get_text())
-            self.assertEqual(post(self.records[0],lesson="SK27-MATH-Y4-L016").status_code,404)
+            self.assertEqual(post(self.records[0],lesson="SK27-MATH-Y4-L118").status_code,404)
             self.assertEqual(post(self.records[0],year=5).status_code,404)
             self.debit.assert_not_called()
             self.account.update(rakan_pembangun=False)

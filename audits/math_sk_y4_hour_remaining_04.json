@@ -1,0 +1,365 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L059": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L059",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Menjelaskan penggunaan instrumen pembayaran",
+        "sk": "3.6 Instrumen pembayaran  ",
+        "sp": "3.6.2 — Menjelaskan penggunaan pelbagai instrumen pembayaran dalam transaksi barangan dan perkhidmatan",
+        "objective": "Pada akhir PdP, murid dapat menjelaskan penggunaan pelbagai instrumen pembayaran dalam transaksi barangan dan perkhidmatan.",
+        "criteria": "Ketiga-tiga cara bayaran diterangkan dan tunai dipilih apabila hanya tunai diterima.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad pengurusan wang, harga rekaan dan jadual belanja. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 126–127."
+      },
+      "sha256": "45a44c275e531f909b1c09e20a28c388cf438dcae0a675be4411b51575c27238",
+      "sp_codes": [
+        "3.6.2"
+      ],
+      "title": "Menjelaskan penggunaan instrumen pembayaran",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru mengemukakan belanjawan RM100; murid membezakan keperluan dan kehendak.",
+        "exploration": "Padankan wang tunai, kad debit dan e-dompet dengan situasi kedai. Murid nyatakan sumber wang yang berkurang bagi setiap transaksi.",
+        "explanation": "Penerokaan: Guru memodelkan langkah simulasi: tunai—serah wang dan terima baki; kad—gunakan terminal dengan kebenaran; e-pembayaran—semak penerima dan jumlah sebelum meluluskan bayaran. Guru mengingatkan murid supaya tidak berkongsi PIN atau kata laluan.",
+        "elaboration": "Aplikasi: Secara berpasangan murid memainkan peranan penjual–pembeli bagi empat situasi tanpa transaksi sebenar, memilih kaedah bayaran dan menjelaskan sebab pilihan berdasarkan keselamatan dan kemudahan dalam situasi berkenaan.",
+        "evaluation": "Terangkan bagaimana tunai, kad debit dan e-dompet digunakan untuk pembelian. Pilih satu kaedah yang boleh digunakan apabila penjual hanya menerima bayaran tunai. Semakan guru: Tunai menyerahkan wang, kad debit membuat potongan daripada akaun, e-dompet daripada baki atau sumber dipautkan. Pilihan akhir tunai."
+      },
+      "source_row": "059|126–127|Menjelaskan penggunaan instrumen pembayaran|Terangkan bagaimana tunai, kad debit dan e-dompet digunakan untuk pembelian. Pilih satu kaedah yang boleh digunakan apabila penjual hanya menerima bayaran tunai.|Tunai menyerahkan wang, kad debit membuat potongan daripada akaun, e-dompet daripada baki atau sumber dipautkan. Pilihan akhir tunai.",
+      "original_markdown_sha256": "557c63e258752d8fef2cf53d67f498bb12b7939b7a9ac55aef066470ede50ad3"
+    },
+    "SK27-MATH-Y4-L060": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L060",
+        "curriculum": "KSSR SK",
+        "topic": "Wang / Masalah wang hingga RM100 000",
+        "sk": "3.7 Penyelesaian masalah  ",
+        "sp": "3.7.1 — Menyelesaikan masalah wang dalam lingkungan RM100 000 melibatkan operasi asas dan operasi bergabung dalam situasi harian",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah wang dalam lingkungan RM100 000 melibatkan operasi asas dan operasi bergabung dalam situasi harian.",
+        "criteria": "Jumlah perbelanjaan dan baki bajet tepat serta termasuk penghantaran.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad cerita wang, resit rekaan dan carta operasi. / Perbincangan berpasangan / Pendidikan kewangan",
+        "remedial_enrichment": "Pemulihan: Gunakan kad wang dan catatan transaksi yang lebih ringkas. Pengayaan: Bina situasi wang baharu dan jelaskan pilihan atau semakan hasil.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 128–132."
+      },
+      "sha256": "c2479ee5dfe2af55ae3f4abf8b3bb90c7ddbf8dd067efcebb94186673f7f3040",
+      "sp_codes": [
+        "3.7.1"
+      ],
+      "title": "Masalah wang hingga RM100 000",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru membaca masalah dua transaksi RM50 dan RM20; murid memilih operasi yang sesuai.",
+        "exploration": "Kumpulan label kos barang, kuantiti, penghantaran dan bajet pada kad pesanan koperasi. Susun langkah pengiraan.",
+        "explanation": "Guru tunjuk strategi kenal pasti maklumat, ayat matematik, operasi dan semakan menggunakan contoh tambah/tolak wang.",
+        "elaboration": "Murid menyelesaikan dua cerita: RM3,450 jualan Isnin + RM1,275 Selasa; peruntukan RM8,000 ditolak belanja RM3,685. Mereka melabel operasi, menyemak kewajaran jumlah dan baki.",
+        "evaluation": "Koperasi membeli 16 bakul pada RM75.50 setiap satu dan 12 rak pada RM156.25 setiap satu. Penghantaran RM225.00. Kira jumlah perbelanjaan serta baki bajet RM4 000. Semakan guru: RM1 208.00 + RM1 875.00 + RM225.00 = RM3 308.00. Baki RM692.00."
+      },
+      "source_row": "060|128–132|Masalah wang hingga RM100 000|Koperasi membeli 16 bakul pada RM75.50 setiap satu dan 12 rak pada RM156.25 setiap satu. Penghantaran RM225.00. Kira jumlah perbelanjaan serta baki bajet RM4 000.|RM1 208.00 + RM1 875.00 + RM225.00 = RM3 308.00. Baki RM692.00.",
+      "original_markdown_sha256": "0391d167039c8a90d0e9594b5c600cbad8f9eb49e7dbbf96afef52cd9e2fb287"
+    },
+    "SK27-MATH-Y4-L062": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L062",
+        "curriculum": "KSSR SK",
+        "topic": "Masa dan waktu / Hubungan sistem 12 jam dan 24 jam",
+        "sk": "4.1 Sistem 12 jam dan 24 jam  ",
+        "sp": "4.1.1 — Mengetahui perkaitan antara sistem 12 jam dengan sistem 24 jam",
+        "objective": "Pada akhir PdP, murid dapat mengetahui perkaitan antara sistem 12 jam dengan sistem 24 jam.",
+        "criteria": "Sekurang-kurangnya tiga padanan tepat termasuk waktu tengah malam.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Muka jam analog, jam digital dan garis masa. / Semak garis masa rakan / Ketepatan masa",
+        "remedial_enrichment": "Pemulihan: Gunakan carta penukaran dan kad masa bertanda. Pengayaan: Bina soalan masa dengan unit atau waktu permulaan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 139–142."
+      },
+      "sha256": "21d1a6ee75949a8c5fc60b08c147ee8db0c8aa7f4f85155177bc5aac5f9e4dba",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "title": "Hubungan sistem 12 jam dan 24 jam",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan jam pukul 9:15; murid menerangkan bacaan jam dan minit.",
+        "exploration": "Pada garis masa sehari, murid letakkan kad 11:55 malam, 12:00 tengah malam dan 12:05 pagi mengikut urutan.",
+        "explanation": "Guru menggunakan garis masa 00:00 hingga 23:59 untuk membandingkan 7:15 pagi = 07:15, 2:45 petang = 14:45 dan 12:00 tengah malam = 00:00; murid mengenal pasti penggunaan a.m./p.m. serta waktu selepas tengah hari.",
+        "elaboration": "Murid memadankan lima kad: 06:20, 13:05, 16:40, 21:15 dan 00:30 kepada waktu 12 jam, lalu menjelaskan kaedah tambah atau tolak 12 jam apabila sesuai.",
+        "evaluation": "Tukar 7:45 pagi, 12:25 tengah hari, 8:10 malam dan 12:05 tengah malam kepada sistem 24 jam. Semakan guru: 07:45, 12:25, 20:10 dan 00:05. Sasaran 3/4 termasuk padanan tengah malam."
+      },
+      "source_row": "062|139–142|Hubungan sistem 12 jam dan 24 jam|Tukar 7:45 pagi, 12:25 tengah hari, 8:10 malam dan 12:05 tengah malam kepada sistem 24 jam.|07:45, 12:25, 20:10 dan 00:05. Sasaran 3/4 termasuk padanan tengah malam.",
+      "original_markdown_sha256": "69453028c609c6174a3b63fd10aa42710f71c99c46893a7e6536ab99f7c97f42"
+    },
+    "SK27-MATH-Y4-L065": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L065",
+        "curriculum": "KSSR SK",
+        "topic": "Masa dan waktu / Anggaran tempoh masa",
+        "sk": "4.3 Anggaran masa  ",
+        "sp": "4.3.1 — Memberi anggaran masa melibatkan jam dan minit berdasarkan set rujukan yang diberi dalam situasi harian",
+        "objective": "Pada akhir PdP, murid dapat memberi anggaran masa melibatkan jam dan minit berdasarkan set rujukan yang diberi dalam situasi harian.",
+        "criteria": "Tiga anggaran tempoh tepat dan satu alasan berdasarkan jarak rujukan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kalendar, kad unit masa dan muka jam model. / Semak garis masa rakan / Ketepatan masa",
+        "remedial_enrichment": "Pemulihan: Gunakan carta penukaran dan kad masa bertanda. Pengayaan: Bina soalan masa dengan unit atau waktu permulaan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 145."
+      },
+      "sha256": "57c658e79754a08ec5acf227587c350f41a77971b6a5d41d240befb0fa68d20e",
+      "sp_codes": [
+        "4.3.1"
+      ],
+      "title": "Anggaran tempoh masa",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memaparkan kalendar dan jam analog; murid menamakan unit masa yang relevan.",
+        "exploration": "Bahagikan jalur rujukan 80 km kepada dua bahagian. Murid bandingkan tempoh bagi separuh jarak jika laju kekal.",
+        "explanation": "Guru memaparkan masa mula/tamat satu aktiviti rujukan (9:00–9:15 = 15 minit). Murid mengukur tempoh sebenar dan menjelaskan bagaimana rujukan membantu membuat anggaran bagi satu aktiviti baharu.",
+        "elaboration": "Murid menganggar tempoh empat aktiviti, kemudian membaca kad masa mula/tamat untuk mengira tempoh sebenar; banding beza anggaran dengan masa sebenar dan beri satu alasan bagi perbezaan yang dikesan.",
+        "evaluation": "Rujukan perjalanan 80 km mengambil 1 jam pada laju tetap. Anggarkan masa bagi 40 km, 120 km dan 200 km. Jelaskan satu menggunakan nisbah jarak kepada rujukan. Semakan guru: 30 minit, 1 jam 30 minit dan 2 jam 30 minit. Satu perkaitan jarak dan tempoh ditunjukkan."
+      },
+      "source_row": "065|145|Anggaran tempoh masa|Rujukan perjalanan 80 km mengambil 1 jam pada laju tetap. Anggarkan masa bagi 40 km, 120 km dan 200 km. Jelaskan satu menggunakan nisbah jarak kepada rujukan.|30 minit, 1 jam 30 minit dan 2 jam 30 minit. Satu perkaitan jarak dan tempoh ditunjukkan.",
+      "original_markdown_sha256": "67b06806df0f4ec147a48c39452d28572d532ff66eb95052a644758df771242a"
+    },
+    "SK27-MATH-Y4-L068": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L068",
+        "curriculum": "KSSR SK",
+        "topic": "Masa dan waktu / Menukar unit masa jam, hari, minggu, bulan dan tahun",
+        "sk": "4.4 Perkaitan dalam masa  ",
+        "sp": "4.4.2 — Menukar unit masa melibatkan jam dan hari, hari dan minggu, bulan dan tahun, serta tahun, dekad dan abad.",
+        "objective": "Pada akhir PdP, murid dapat menukar unit masa antara hari, minggu, bulan, tahun, dekad dan abad dengan sekurang-kurangnya 3 daripada 4 jawapan tepat.",
+        "criteria": "Sekurang-kurangnya tiga daripada empat penukaran tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad dekad, abad, alaf serta garis masa sejarah rekaan. / Semak garis masa rakan / Ketepatan masa",
+        "remedial_enrichment": "Pemulihan: Gunakan carta penukaran dan kad masa bertanda. Pengayaan: Bina soalan masa dengan unit atau waktu permulaan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 147–151."
+      },
+      "sha256": "fefd29c5f3a1e8fe16b2b3f4324fd56efa486b539608537846688cfbe00aa98c",
+      "sp_codes": [
+        "4.4.2"
+      ],
+      "title": "Menukar unit masa jam, hari, minggu, bulan dan tahun",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memperlihatkan kad 10 tahun dan 100 tahun; murid menyebut dekad dan abad.",
+        "exploration": "Padankan kad 24 jam, 7 hari, 12 bulan dan 10 tahun dengan unit sepadan. Murid tukarkan satu gabungan kepada unit kecil.",
+        "explanation": "Guru membimbing 2 hari = 48 jam, 3 minggu = 21 hari dan 2 tahun = 24 bulan; murid menulis faktor penukaran sebelum mengira.",
+        "elaboration": "Murid menyelesaikan 72 jam = 3 hari, 28 hari = 4 minggu, 36 bulan = 3 tahun, 5 dekad = 50 tahun dan 200 tahun = 2 abad; murid menyemak secara pasangan.",
+        "evaluation": "Tukar 3 hari 5 jam kepada jam, 24 hari kepada minggu dan hari, 50 bulan kepada tahun dan bulan serta 3 dekad 5 tahun kepada tahun. Semakan guru: 77 jam, 3 minggu 3 hari, 4 tahun 2 bulan dan 35 tahun. Sasaran 3/4."
+      },
+      "source_row": "068|147–151|Menukar unit masa jam, hari, minggu, bulan dan tahun|Tukar 3 hari 5 jam kepada jam, 24 hari kepada minggu dan hari, 50 bulan kepada tahun dan bulan serta 3 dekad 5 tahun kepada tahun.|77 jam, 3 minggu 3 hari, 4 tahun 2 bulan dan 35 tahun. Sasaran 3/4.",
+      "original_markdown_sha256": "a236019c6fcdc8cf0372bb41901f8643abcb7330d71e84cbfb3030b120640b90"
+    },
+    "SK27-MATH-Y4-L069": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L069",
+        "curriculum": "KSSR SK",
+        "topic": "Masa dan waktu / Tambah dan tolak nilai masa",
+        "sk": "4.5 Operasi asas masa  ",
+        "sp": "4.5.1 — Menyelesaikan ayat tambah dan tolak hingga tiga nilai masa melibatkan jam dan hari, hari dan minggu, bulan dan tahun, serta tahun, dekad dan abad.",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat tambah/tolak hingga tiga nilai masa dengan pengumpulan semula unit yang betul dalam sekurang-kurangnya 3 daripada 4 jawapan.",
+        "criteria": "Kedua-dua hasil tepat dan setiap pengiraan menunjukkan pertukaran unit.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad tambah/tolak/darab/bahagi masa dan carta penukaran. / Semak garis masa rakan / Ketepatan masa",
+        "remedial_enrichment": "Pemulihan: Gunakan carta penukaran dan kad masa bertanda. Pengayaan: Bina soalan masa dengan unit atau waktu permulaan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 152–157."
+      },
+      "sha256": "8b0a56c4c78854d077373ef8db6a7ae916136c19bc6985718a0d020213bc079a",
+      "sp_codes": [
+        "4.5.1"
+      ],
+      "title": "Tambah dan tolak nilai masa",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru meletakkan kad 30 minit dan 1 jam; murid membanding unit sebelum operasi.",
+        "exploration": "Guna kad 24 jam dan 7 hari untuk membina pertukaran bagi operasi tambah dan pinjaman bagi operasi tolak.",
+        "explanation": "Guru membimbing 2 hari 18 jam + 1 hari 9 jam = 4 hari 3 jam (27 jam = 1 hari 3 jam). Murid menunjukkan pengumpulan semula jam kepada hari.",
+        "elaboration": "Dalam kumpulan, murid menyelesaikan 3 minggu 5 hari − 1 minggu 6 hari = 1 minggu 6 hari; 2 tahun 8 bulan + 1 tahun 7 bulan = 4 tahun 3 bulan; 3 abad 2 dekad − 1 abad 7 dekad. Murid mengira dengan pengumpulan semula dekad kepada abad.",
+        "evaluation": "Kira 2 hari 18 jam + 1 hari 9 jam, kemudian 5 minggu 3 hari − 2 minggu 5 hari. Tunjukkan pertukaran unit pada kedua-duanya. Semakan guru: 4 hari 3 jam dan 2 minggu 5 hari. Guna 24 jam sehari serta 7 hari seminggu."
+      },
+      "source_row": "069|152–157|Tambah dan tolak nilai masa|Kira 2 hari 18 jam + 1 hari 9 jam, kemudian 5 minggu 3 hari − 2 minggu 5 hari. Tunjukkan pertukaran unit pada kedua-duanya.|4 hari 3 jam dan 2 minggu 5 hari. Guna 24 jam sehari serta 7 hari seminggu.",
+      "original_markdown_sha256": "2a6814d7bcda2f96593a430b1634230dcb4714980bd6caefbb37dc99e8338cff"
+    },
+    "SK27-MATH-Y4-L070": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L070",
+        "curriculum": "KSSR SK",
+        "topic": "Masa dan waktu / Darab dan bahagi nilai masa",
+        "sk": "4.5 Operasi asas masa  ",
+        "sp": "4.5.2 — Menyelesaikan ayat darab dan bahagi melibatkan jam dan hari, hari dan minggu, bulan dan tahun, tahun dan dekad, serta tahun dan abad dengan nombor hingga dua digit.",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan 3 daripada 4 ayat darab/bahagi melibatkan gabungan unit masa dan nombor hingga dua digit dengan tepat.",
+        "criteria": "Ketiga-tiga hasil darab atau bahagi tepat dengan unit sepadan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad tambah/tolak/darab/bahagi masa dan carta penukaran. / Semak garis masa rakan / Ketepatan masa",
+        "remedial_enrichment": "Pemulihan: Gunakan carta penukaran dan kad masa bertanda. Pengayaan: Bina soalan masa dengan unit atau waktu permulaan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 158–163."
+      },
+      "sha256": "ed9eed78820810cde22949d8c3c9bd2153ca941006eb04f5d7065943ad88e886",
+      "sp_codes": [
+        "4.5.2"
+      ],
+      "title": "Darab dan bahagi nilai masa",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru meletakkan kad 30 minit dan 1 jam; murid membanding unit sebelum operasi.",
+        "exploration": "Wakilkan empat kumpulan 1 hari 6 jam dengan kad. Murid susun semula 24 jam kepada satu hari.",
+        "explanation": "Guru membimbing 4 × (1 hari 6 jam) = 4 hari 24 jam = 5 hari; murid mengenal pasti faktor darab dan cara menukar 24 jam kepada sehari.",
+        "elaboration": "Murid mengira 2 × (1 minggu 3 hari) dan 36 jam ÷ 3, menukar minggu kepada hari apabila perlu sebelum mengembalikan jawapan kepada unit yang sesuai.",
+        "evaluation": "Kira 6 × 2 hari 5 jam, 4 × 3 tahun 8 bulan dan 15 minggu 3 hari ÷ 9. Beri hasil yang menggunakan unit sepadan. Semakan guru: 13 hari 6 jam, 14 tahun 8 bulan dan 12 hari atau 1 minggu 5 hari."
+      },
+      "source_row": "070|158–163|Darab dan bahagi nilai masa|Kira 6 × 2 hari 5 jam, 4 × 3 tahun 8 bulan dan 15 minggu 3 hari ÷ 9. Beri hasil yang menggunakan unit sepadan.|13 hari 6 jam, 14 tahun 8 bulan dan 12 hari atau 1 minggu 5 hari.",
+      "original_markdown_sha256": "c94cdc103d035c9282a3431cf8e89125520a1b800f3f0ae921e0df29444f7759"
+    },
+    "SK27-MATH-Y4-L072": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L072",
+        "curriculum": "KSSR SK",
+        "topic": "Masa dan waktu / Penyelesaian masalah masa dan waktu",
+        "sk": "4.6 Penyelesaian masalah  ",
+        "sp": "4.6.1 — Menyelesaikan masalah berkaitan masa dan waktu dalam situasi harian",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah berkaitan masa dan waktu dalam situasi harian.",
+        "criteria": "Waktu tiba dan tempoh bergerak tepat serta satu garis masa lengkap.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad jadual aktiviti, jam model dan garis masa. / Semak garis masa rakan / Ketepatan masa",
+        "remedial_enrichment": "Pemulihan: Gunakan carta penukaran dan kad masa bertanda. Pengayaan: Bina soalan masa dengan unit atau waktu permulaan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 164–167."
+      },
+      "sha256": "e69fbf6bcda3fddb8a95b58713f9a364a73876a1f8c9173a95df6e1f82ab07ab",
+      "sp_codes": [
+        "4.6.1"
+      ],
+      "title": "Penyelesaian masalah masa dan waktu",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan jadual aktiviti 8:30 hingga 9:15; murid meramalkan masa tamat atau tempoh.",
+        "exploration": "Susun kad bertolak, bergerak, berhenti dan tiba pada garis masa. Murid warnakan bahagian rehat secara berasingan.",
+        "explanation": "Guru membimbing langkah faham–rancang–kira–semak: 10:20 − 1 jam 45 minit = 08:35. Murid melukis garis masa untuk membuktikan jawapan.",
+        "elaboration": "Murid menyelesaikan jadual perjalanan: mula 08:15, tambah 1 jam 40 minit; kemudian berhenti 25 minit. Mereka membina garis masa dan menjelaskan masa tamat.",
+        "evaluation": "Sebuah bas bertolak 07:45, bergerak 1 jam 35 minit, berhenti 20 minit dan bergerak 55 minit lagi. Cari waktu tiba serta tempoh perjalanan tanpa rehat. Semakan guru: 10:35 dan 2 jam 30 minit. Garis masa menunjukkan tempoh keseluruhan 2 jam 50 minit."
+      },
+      "source_row": "072|164–167|Penyelesaian masalah masa dan waktu|Sebuah bas bertolak 07:45, bergerak 1 jam 35 minit, berhenti 20 minit dan bergerak 55 minit lagi. Cari waktu tiba serta tempoh perjalanan tanpa rehat.|10:35 dan 2 jam 30 minit. Garis masa menunjukkan tempoh keseluruhan 2 jam 50 minit.",
+      "original_markdown_sha256": "296ea5b7888bc637db3a788fc11a503987de99d72bb14bfc1fe1e54dd6ba30c8"
+    },
+    "SK27-MATH-Y4-L075": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L075",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Penukaran unit panjang",
+        "sk": "5.1 Panjang  ",
+        "sp": "5.1.3 — Menukar unit ukuran panjang melibatkan milimeter dan sentimeter serta meter dan kilometer",
+        "objective": "Pada akhir PdP, murid dapat menukar unit ukuran panjang melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+        "criteria": "Sekurang-kurangnya tiga daripada empat penukaran panjang tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 174–175."
+      },
+      "sha256": "202899e70cc645490a663d9336ef1a71331bae553725a8327062a36c68e3c173",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "title": "Penukaran unit panjang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris dengan senggatan mm dan cm; murid menamakan unit untuk objek kecil.",
+        "exploration": "Murid bina dua rantai penukaran pada kad: mm–cm dan m–km. Tanda arah darab atau bahagi bagi setiap pautan.",
+        "explanation": "Guru menggunakan jalur pembaris untuk menunjukkan 10 mm = 1 cm dan peta skala untuk 1 000 m = 1 km. Murid membina jadual pasangan unit dan menjelaskan bila membahagi atau mendarab dengan 10 dan 1 000 ketika menukar unit.",
+        "elaboration": "Murid menyelesaikan 70 mm = 7 cm; 9 cm = 90 mm; 3 km = 3 000 m; 4 000 m = 4 km; 125 mm = 12.5 cm. Mereka menyemak setiap jawapan dengan operasi songsang.",
+        "evaluation": "Tukar 13 cm 4 mm kepada mm, 176 mm kepada cm dan mm, 4 km 35 m kepada m dan 7 250 m kepada km dan m. Semakan guru: 134 mm, 17 cm 6 mm, 4 035 m dan 7 km 250 m. Sasaran 3/4."
+      },
+      "source_row": "075|174–175|Penukaran unit panjang|Tukar 13 cm 4 mm kepada mm, 176 mm kepada cm dan mm, 4 km 35 m kepada m dan 7 250 m kepada km dan m.|134 mm, 17 cm 6 mm, 4 035 m dan 7 km 250 m. Sasaran 3/4.",
+      "original_markdown_sha256": "55885c4cf0c104dfe5fa14a1837c302335e54444de432232290398746d9e82d2"
+    }
+  }
+}

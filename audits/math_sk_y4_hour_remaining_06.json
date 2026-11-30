@@ -1,0 +1,365 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L090": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L090",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Operasi bergabung darab dan bahagi isi padu cecair",
+        "sk": "5.3 Isi padu cecair  ",
+        "sp": "5.3.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi isi padu cecair melibatkan unit mililiter dan liter",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung darab dan bahagi isi padu cecair melibatkan unit mililiter dan liter.",
+        "criteria": "Kedua-dua hasil dan hasil perantaraan tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Bekas bersenggat, botol L/mL dan kad isi padu cecair. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 190–191."
+      },
+      "sha256": "c8635ba34d107bfc84f3b761d972667a44da8ec162dde950f15453ac47db8f3e",
+      "sp_codes": [
+        "5.3.2"
+      ],
+      "title": "Operasi bergabung darab dan bahagi isi padu cecair",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memaparkan tiga botol 400 mL untuk empat bekas; murid menganggar isi padu yang diperoleh setiap bekas.",
+        "exploration": "Susun kad kiri ke kanan bagi dua ayat darab dan bahagi. Catat nilai perantaraan dalam mL sebelum menukar unit.",
+        "explanation": "Guru menunjukkan tiga botol 400 mL berjumlah 1 200 mL yang dibahagi sama rata kepada empat bekas, 300 mL setiap satu.",
+        "elaboration": "Murid menyelesaikan: 3 × 400 mL ÷ 4 = 300 mL; 2 × 1 L ÷ 5 = 400 mL; 6 × 150 mL ÷ 3 = 300 mL; dan satu masalah pembahagian minuman ciptaan kumpulan.",
+        "evaluation": "Kira 4 L 800 mL ÷ 6 × 5 dan 7 × 2 L 100 mL ÷ 3. Nyatakan dalam L dan mL. Semakan guru: 4 L dan 4 L 900 mL. Hasil perantaraan 800 mL dan 14 700 mL."
+      },
+      "source_row": "090|190–191|Operasi bergabung darab dan bahagi isi padu cecair|Kira 4 L 800 mL ÷ 6 × 5 dan 7 × 2 L 100 mL ÷ 3. Nyatakan dalam L dan mL.|4 L dan 4 L 900 mL. Hasil perantaraan 800 mL dan 14 700 mL.",
+      "original_markdown_sha256": "92836c173128d4baf1cf3871a148cb61248da4c507bb10701afda00f632e8a05"
+    },
+    "SK27-MATH-Y4-L091": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L091",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Penyelesaian masalah ukuran dan sukatan",
+        "sk": "5.4 Penyelesaian masalah  ",
+        "sp": "5.4.1 — Menyelesaikan masalah berkaitan ukuran dan sukatan dalam situasi harian",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah berkaitan ukuran dan sukatan dalam situasi harian.",
+        "criteria": "Isi sebotol tepat dengan jumlah, baki dan pembahagian ditunjukkan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad situasi ukuran, pembaris, penimbang dan silinder penyukat. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 192–195."
+      },
+      "sha256": "20bec7bba3879fedc120d9f469a237f4e34990f4b9b8c091433ed255eea60564",
+      "sp_codes": [
+        "5.4.1"
+      ],
+      "title": "Penyelesaian masalah ukuran dan sukatan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menyediakan bekas air, penimbang dan pita ukuran; murid memilih unit yang sesuai bagi soalan.",
+        "exploration": "Lakar dua bekas yang disatukan, satu bahagian digunakan, dan lima botol penerima. Nyatakan operasi di setiap anak panah.",
+        "explanation": "Guru membimbing empat langkah: fahami maklumat, pilih operasi, kira dan semak. Contoh: 3 L jus diagih sama rata ke 6 botol, setiap botol 500 mL.",
+        "elaboration": "Murid menyelesaikan tiga tugasan berunit: 3 m pita dipotong 6, 2 kg 400 g beras dibahagikan 4, dan 1 L air ditambah 250 mL. Mereka menyemak kesesuaian jawapan dan unit.",
+        "evaluation": "Dua bekas mengandungi 1 L 650 mL dan 2 L 430 mL. Gunakan 780 mL, kemudian bahagi baki sama rata kepada lima botol. Beri isi padu sebotol. Semakan guru: 660 mL. Jumlah 4 080 mL, baki 3 300 mL, kemudian bahagi lima."
+      },
+      "source_row": "091|192–195|Penyelesaian masalah ukuran dan sukatan|Dua bekas mengandungi 1 L 650 mL dan 2 L 430 mL. Gunakan 780 mL, kemudian bahagi baki sama rata kepada lima botol. Beri isi padu sebotol.|660 mL. Jumlah 4 080 mL, baki 3 300 mL, kemudian bahagi lima.",
+      "original_markdown_sha256": "2e3697b221155ad7e70a977f3a8185341b18c1179a26160a5ce5b704b2201eb7"
+    },
+    "SK27-MATH-Y4-L093": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L093",
+        "curriculum": "KSSR SK",
+        "topic": "Ruang / Mengenal sudut tegak, tirus dan cakah",
+        "sk": "6.1 Sudut  ",
+        "sp": "6.1.1 — Mengenal dan menamakan sudut tegak, sudut tirus dan sudut cakah pada bentuk segi empat tepat, segi empat sama dan segi tiga",
+        "objective": "Pada akhir PdP, murid dapat mengenal dan menamakan sudut tegak, sudut tirus dan sudut cakah pada bentuk segi empat tepat, segi empat sama dan segi tiga.",
+        "criteria": "Sekurang-kurangnya tiga daripada empat sudut dikelaskan betul dan satu dibandingkan dengan bucu kertas.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad sudut, protraktor dan kertas grid. / Terangkan model kepada rakan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan model grid, kubus unit atau bentuk berpandu yang sesuai. Pengayaan: Tukar satu ciri bentuk dan terangkan kesannya kepada jawapan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 199–200."
+      },
+      "sha256": "2456a2ebb7de976fc711f022782a8cf4942ee903e12ca2465f85dd0e011b02cc",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "title": "Mengenal sudut tegak, tirus dan cakah",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru melukis sudut 90°; murid menamakan sudut tegak serta alat pengukurnya.",
+        "exploration": "Gunakan bucu kertas sebagai penanda 90°. Murid banding beberapa bukaan jalur kad sebelum menamakan jenis sudut.",
+        "explanation": "Guru menunjukkan sudut tegak 90°, sudut tirus kurang daripada 90° dan sudut cakah melebihi 90° tetapi kurang daripada 180° menggunakan model dua jalur kad. Murid membina satu contoh bagi setiap jenis sudut dan memberi alasan pengelasan.",
+        "elaboration": "Secara berpasangan, murid menandakan dan melabel enam sudut pada lukisan segi tiga dan segi empat, kemudian menjelaskan dua pilihan mereka.",
+        "evaluation": "Guru sediakan kad sudut 35°, 90°, 125° dan 65° tanpa label ukuran. Kelaskan setiap kad dengan membandingkan sudut bucu kertas. Semakan guru: Tirus, tegak, cakah dan tirus. Sasaran 3/4 dan tunjuk satu perbandingan dengan bucu kertas."
+      },
+      "source_row": "093|199–200|Mengenal sudut tegak, tirus dan cakah|Guru sediakan kad sudut 35°, 90°, 125° dan 65° tanpa label ukuran. Kelaskan setiap kad dengan membandingkan sudut bucu kertas.|Tirus, tegak, cakah dan tirus. Sasaran 3/4 dan tunjuk satu perbandingan dengan bucu kertas.",
+      "original_markdown_sha256": "56c808e597fb93f23292b748855a19ea5a9080ff2f63e702961d176d17de04f6"
+    },
+    "SK27-MATH-Y4-L095": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L095",
+        "curriculum": "KSSR SK",
+        "topic": "Ruang / Melukis garis selari dan serenjang",
+        "sk": "6.2 Garis selari dan garis serenjang  ",
+        "sp": "6.2.2 — Melukis garis selari dan garis serenjang",
+        "objective": "Pada akhir PdP, murid dapat melukis garis selari dan garis serenjang.",
+        "criteria": "Garis selari mengekalkan jarak dan garis yang bertemu membentuk sudut tegak bertanda.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Grid segi empat dan pembaris untuk garis selari/serenjang. / Terangkan model kepada rakan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan model grid, kubus unit atau bentuk berpandu yang sesuai. Pengayaan: Tukar satu ciri bentuk dan terangkan kesannya kepada jawapan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 202–203."
+      },
+      "sha256": "8eb4dc1c90728e9d996f25581da42f41df8260161b138df44580406e183325f9",
+      "sp_codes": [
+        "6.2.2"
+      ],
+      "title": "Melukis garis selari dan serenjang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru melukis dua garisan selari pada grid; murid menerangkan keadaan apabila garisan dipanjangkan.",
+        "exploration": "Pada grid, murid jejak garisan rel dan lintasan. Gunakan bucu kertas untuk menyemak satu persilangan.",
+        "explanation": "Guru mendemonstrasi cara melukis garis selari menggunakan pembaris dan sesiku serta garis serenjang pada sudut 90°. Murid meniru satu contoh bagi setiap jenis.",
+        "elaboration": "Murid menghasilkan pelan ringkas taman: dua pasangan laluan selari dan dua pasangan berserenjang, lalu menandakan sudut tegak.",
+        "evaluation": "Pada grid, lukis garis selari dengan satu garis mengufuk diberi dan garis serenjang yang bertemu dengannya. Tanda sudut tegak. Semakan guru: Garis selari mengekalkan jarak. Garis bersilang membentuk sudut tegak yang ditanda dengan betul."
+      },
+      "source_row": "095|202–203|Melukis garis selari dan serenjang|Pada grid, lukis garis selari dengan satu garis mengufuk diberi dan garis serenjang yang bertemu dengannya. Tanda sudut tegak.|Garis selari mengekalkan jarak. Garis bersilang membentuk sudut tegak yang ditanda dengan betul.",
+      "original_markdown_sha256": "6f793831b86f3be36804ca6658f555a92edcc8d9250523e03e39575250d5e5e6"
+    },
+    "SK27-MATH-Y4-L096": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L096",
+        "curriculum": "KSSR SK",
+        "topic": "Ruang / Perimeter poligon hingga lapan sisi",
+        "sk": "6.3 Perimeter dan luas  ",
+        "sp": "6.3.1 — Menentukan perimeter bagi bentuk poligon sehingga lapan sisi",
+        "objective": "Pada akhir PdP, murid dapat menentukan perimeter bagi bentuk poligon sehingga lapan sisi.",
+        "criteria": "Ketiga-tiga perimeter tepat dengan semua sisi diambil kira.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Model poligon sekata, pembaris dan kertas grid luas/perimeter. / Terangkan model kepada rakan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan model grid, kubus unit atau bentuk berpandu yang sesuai. Pengayaan: Tukar satu ciri bentuk dan terangkan kesannya kepada jawapan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 204–205."
+      },
+      "sha256": "849bd82b7e723f0492ca5e1120703a7f1c0a24df277304889de3c112ed472cd6",
+      "sp_codes": [
+        "6.3.1"
+      ],
+      "title": "Perimeter poligon hingga lapan sisi",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan poligon bersisi sama; murid meneka cara mencari perimeter atau luas.",
+        "exploration": "Jejak keliling poligon dengan tali. Murid tanda setiap sisi supaya tiada sisi tertinggal atau dikira dua kali.",
+        "explanation": "Guru membimbing murid menambah semua panjang sisi. Contoh segi empat dengan sisi 6 cm, 4 cm, 6 cm, 4 cm mempunyai perimeter 20 cm. Murid menandakan setiap sisi poligon sebelum menjumlahkan dan menulis unit panjang.",
+        "elaboration": "Murid mengira perimeter segi tiga 3+4+5=12 cm; segi lima lima sisi 2 cm=10 cm; segi enam enam sisi 3 cm=18 cm; dan segi lapan lapan sisi 4 cm=32 cm.",
+        "evaluation": "Cari perimeter segi tiga sisi 8, 9 dan 11 cm, heksagon sekata sisi 5 cm serta oktagon sekata sisi 7 cm. Tulis operasi lengkap. Semakan guru: 28 cm, 30 cm dan 56 cm. Panjang semua sisi diambil kira."
+      },
+      "source_row": "096|204–205|Perimeter poligon hingga lapan sisi|Cari perimeter segi tiga sisi 8, 9 dan 11 cm, heksagon sekata sisi 5 cm serta oktagon sekata sisi 7 cm. Tulis operasi lengkap.|28 cm, 30 cm dan 56 cm. Panjang semua sisi diambil kira.",
+      "original_markdown_sha256": "225690bbf95bd5c1115f5ddb4fa0cbf3a666ff40c2704e764fc4ca3e07694a6e"
+    },
+    "SK27-MATH-Y4-L097": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L097",
+        "curriculum": "KSSR SK",
+        "topic": "Ruang / Luas segi empat dan segi tiga",
+        "sk": "6.3 Perimeter dan luas  ",
+        "sp": "6.3.2 — Menentukan luas segi empat sama, segi empat tepat, segi tiga bersudut tegak, segi tiga sama sisi dan segi tiga sama kaki menggunakan petak segi empat sama 1 unit persegi dan rumus.",
+        "objective": "Pada akhir PdP, murid dapat menentukan luas segi empat sama, segi empat tepat, segi tiga bersudut tegak, segi tiga sama sisi dan segi tiga sama kaki menggunakan petak segi empat sama 1 unit persegi dan rumus.",
+        "criteria": "Ketiga-tiga luas tepat dan rumus segi tiga menggunakan separuh hasil darab tapak dan tinggi.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Model poligon sekata, pembaris dan kertas grid luas/perimeter. / Terangkan model kepada rakan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan model grid, kubus unit atau bentuk berpandu yang sesuai. Pengayaan: Tukar satu ciri bentuk dan terangkan kesannya kepada jawapan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 206–208."
+      },
+      "sha256": "f7a8cdb626e6903d25d592a854ea7f63893ffe54ffd2a6e04821f10bdddeb7d5",
+      "sp_codes": [
+        "6.3.2"
+      ],
+      "title": "Luas segi empat dan segi tiga",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan poligon bersisi sama; murid meneka cara mencari perimeter atau luas.",
+        "exploration": "Susun dua segi tiga seiras untuk membentuk satu segi empat. Murid hubungkan tapak dan tinggi serenjang dengan luas.",
+        "explanation": "Guru membimbing luas segi empat tepat 6×4=24 unit² dan luas segi tiga bersudut tegak dengan tapak 6 dan tinggi 4 ialah ½×6×4=12 unit² melalui petak grid.",
+        "elaboration": "Murid mengira luas segi empat sama bersisi 5 unit ialah 5 × 5 = 25 unit²; segi empat tepat 7×3=21 unit²; segi tiga sama kaki tapak 8 tinggi 5=20 unit²; segi tiga bersudut tegak tapak 6 tinggi 4 mempunyai luas 12 unit²; untuk segi tiga sama sisi, ukur tinggi tegaknya yang sebenar sebelum guna rumus luas. Murid menunjukkan pengiraan dan unit yang tepat.",
+        "evaluation": "Kira luas segi empat sama sisi 7 cm, segi empat tepat 9 cm × 5 cm serta segi tiga tapak 12 cm dan tinggi serenjang 7 cm. Semakan guru: 49 cm², 45 cm² dan 42 cm². Rumus segi tiga menggunakan separuh hasil darab tapak dan tinggi."
+      },
+      "source_row": "097|206–208|Luas segi empat dan segi tiga|Kira luas segi empat sama sisi 7 cm, segi empat tepat 9 cm × 5 cm serta segi tiga tapak 12 cm dan tinggi serenjang 7 cm.|49 cm², 45 cm² dan 42 cm². Rumus segi tiga menggunakan separuh hasil darab tapak dan tinggi.",
+      "original_markdown_sha256": "d7dd674c7728b3fa3d8d4d016f51c415f3f2b7c931d5c4ae513953ea3c093dda"
+    },
+    "SK27-MATH-Y4-L098": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L098",
+        "curriculum": "KSSR SK",
+        "topic": "Ruang / Isi padu kubus dan kuboid",
+        "sk": "6.4 Isi padu pepejal  ",
+        "sp": "6.4.1 — Menentukan isi padu kubus dan kuboid menggunakan kubus 1 unit padu dan rumus",
+        "objective": "Pada akhir PdP, murid dapat menentukan isi padu kubus dan kuboid menggunakan kubus 1 unit padu dan rumus.",
+        "criteria": "Ketiga-tiga isi padu tepat dengan unit padu.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kubus unit, model kuboid dan kertas grid tiga dimensi. / Terangkan model kepada rakan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan model grid, kubus unit atau bentuk berpandu yang sesuai. Pengayaan: Tukar satu ciri bentuk dan terangkan kesannya kepada jawapan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 209–210."
+      },
+      "sha256": "afda27740a84d94faf240277ab2c615ad716f77196bc1a14cb9a894b4871da7c",
+      "sp_codes": [
+        "6.4.1"
+      ],
+      "title": "Isi padu kubus dan kuboid",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menyusun model kubus unit 2×2×2; murid menganggarkan bilangan kubus.",
+        "exploration": "Bina kuboid kecil daripada kubus unit mengikut lapisan. Murid kira kubus selapis dan bilangan lapisan.",
+        "explanation": "Guru membimbing murid menyusun kubus unit menjadi kuboid 3 × 2 × 2. Murid mengira 12 kubus unit, kemudian menghubungkannya dengan rumus panjang × lebar × tinggi serta menulis unit padu pada jawapan.",
+        "elaboration": "Secara berpasangan, murid membina atau melakar model 2 × 2 × 2 dan 4 × 3 × 2, kemudian mengira isi padu 8 unit³ dan 24 unit³. Murid membandingkan bilangan kubus unit dengan nilai yang diperoleh melalui rumus isipadu.",
+        "evaluation": "Kira isi padu kubus sisi 5 cm, kuboid 8 cm × 3 cm × 4 cm dan kuboid dengan luas tapak 18 cm² serta tinggi 7 cm. Semakan guru: 125 cm³, 96 cm³ dan 126 cm³. Unit padu pada ketiga-tiga respons."
+      },
+      "source_row": "098|209–210|Isi padu kubus dan kuboid|Kira isi padu kubus sisi 5 cm, kuboid 8 cm × 3 cm × 4 cm dan kuboid dengan luas tapak 18 cm² serta tinggi 7 cm.|125 cm³, 96 cm³ dan 126 cm³. Unit padu pada ketiga-tiga respons.",
+      "original_markdown_sha256": "bb549f815219fb29f49c4a982e1eac55a692004fb802a54cc3e6f0fcac7e7029"
+    },
+    "SK27-MATH-Y4-L099": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L099",
+        "curriculum": "KSSR SK",
+        "topic": "Ruang / Menyelesaikan masalah luas lantai dan panjang kemasan tepi",
+        "sk": "6.5 Penyelesaian masalah  ",
+        "sp": "6.5.1 — Menyelesaikan masalah melibatkan ruang",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah melibatkan ruang.",
+        "criteria": "Luas dan panjang kemasan tepat dengan bukaan ditolak daripada perimeter.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad pelan ruang, pembaris dan kubus unit. / Terangkan model kepada rakan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan model grid, kubus unit atau bentuk berpandu yang sesuai. Pengayaan: Tukar satu ciri bentuk dan terangkan kesannya kepada jawapan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 211–213."
+      },
+      "sha256": "de0f7931c7b67e84fd88f475823102881df3c98eb26a657e005f00fb0a34e486",
+      "sp_codes": [
+        "6.5.1"
+      ],
+      "title": "Menyelesaikan masalah luas lantai dan panjang kemasan tepi",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pelan bilik segi empat tepat; murid memilih perimeter, luas atau isi padu mengikut soalan.",
+        "exploration": "Warnakan lantai pada pelan dan jejak garis kemasan di tepi. Murid tanda bukaan yang tidak dipasang kemasan.",
+        "explanation": "Guru membimbing penyelesaian masalah: taman segi empat tepat 8 m × 5 m memerlukan pagar sepanjang 2(8+5)=26 m. Murid melakar bentuk, menandakan sisi dan menyemak unit meter.",
+        "elaboration": "Murid mengira perimeter segi empat tepat 8 cm × 3 cm serta luasnya; selepas itu mereka membezakan perimeter daripada luas segi tiga bersudut tegak melalui grid.",
+        "evaluation": "Lantai ruang simpanan 8 m × 6 m. Cari luas lantai dan panjang kemasan tepi jika ada bukaan 2 m yang tidak dipasang kemasan. Semakan guru: 48 m² dan 26 m. Pilih luas untuk lantai dan perimeter 28 m tolak bukaan."
+      },
+      "source_row": "099|211–213|Menyelesaikan masalah luas lantai dan panjang kemasan tepi|Lantai ruang simpanan 8 m × 6 m. Cari luas lantai dan panjang kemasan tepi jika ada bukaan 2 m yang tidak dipasang kemasan.|48 m² dan 26 m. Pilih luas untuk lantai dan perimeter 28 m tolak bukaan.",
+      "original_markdown_sha256": "169573e7d770162048754af7d01a93189f70d6f627139b03f40cd5c0bb8635df"
+    },
+    "SK27-MATH-Y4-L101": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L101",
+        "curriculum": "KSSR SK",
+        "topic": "Koordinat, nisbah dan kadaran / Paksi-x, paksi-y dan asalan",
+        "sk": "7.1 Koordinat pada sukuan pertama  ",
+        "sp": "7.1.1 — Mengenal paksi-x, paksi-y dan asalan (O)",
+        "objective": "Pada akhir PdP, murid dapat mengenal paksi-x, paksi-y dan asalan (O) pada grid koordinat.",
+        "criteria": "Asalan, kedua-dua paksi dan kedudukan tiga langkah mengufuk dikenal pasti.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Grid koordinat sukuan pertama, paksi-x/y dan kad titik. / Semakan rakan / Kerjasama",
+        "remedial_enrichment": "Pemulihan: Gunakan grid berlabel atau jadual mudah mengikut tugasan. Pengayaan: Cipta masalah dengan kedudukan atau kuantiti yang berlainan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 215–216."
+      },
+      "sha256": "8fd0ac2f1abc40194ca966c5a384b3058e56ca264c7a4e8ce60a4f88c670c338",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "title": "Paksi-x, paksi-y dan asalan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru melukis paksi-x dan paksi-y pada grid; murid menandakan titik asalan (0,0).",
+        "exploration": "Murid guna jari untuk menjejak tiga langkah mengufuk dan dua langkah mencancang bermula di persilangan paksi.",
+        "explanation": "Guru melukis dua garis bersilang bersudut tegak. Murid melabel paksi-x (mendatar), paksi-y (menegak) dan asalan O pada persilangan; guru menerangkan arah paksi mendatar dan menegak yang bermula di asalan (0,0).",
+        "elaboration": "Murid berpasangan melukis grid 0 hingga 5 pada kedua-dua paksi, menandakan O=(0,0), kemudian menyemak label paksi pada hasil pasangan.",
+        "evaluation": "Pada grid kosong, tanda asalan, paksi-x dan paksi-y. Tunjukkan kedudukan yang dicapai dengan tiga langkah mengufuk dari asalan dan namakan paksinya. Semakan guru: Asalan pada persilangan, x mengufuk, y mencancang. Titik (3, 0) berada pada paksi-x."
+      },
+      "source_row": "101|215–216|Paksi-x, paksi-y dan asalan|Pada grid kosong, tanda asalan, paksi-x dan paksi-y. Tunjukkan kedudukan yang dicapai dengan tiga langkah mengufuk dari asalan dan namakan paksinya.|Asalan pada persilangan, x mengufuk, y mencancang. Titik (3, 0) berada pada paksi-x.",
+      "original_markdown_sha256": "382e166ec83c7e41b7bae327e0cec716c697d18af8df1710aa45114f055dcef9"
+    }
+  }
+}

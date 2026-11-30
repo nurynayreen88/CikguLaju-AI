@@ -1,0 +1,365 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L102": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L102",
+        "curriculum": "KSSR SK",
+        "topic": "Koordinat, nisbah dan kadaran / Menentukan dan menanda koordinat sukuan pertama",
+        "sk": "7.1 Koordinat pada sukuan pertama  ",
+        "sp": "7.1.2 — Menentukan koordinat bagi sesuatu titik pada sukuan pertama dan juga sebaliknya",
+        "objective": "Pada akhir PdP, murid dapat menentukan koordinat bagi sesuatu titik pada sukuan pertama dan juga sebaliknya.",
+        "criteria": "Dua koordinat dibaca tepat dan titik ketiga ditanda pada persilangan yang betul.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Grid koordinat sukuan pertama, paksi-x/y dan kad titik. / Semakan rakan / Kerjasama",
+        "remedial_enrichment": "Pemulihan: Gunakan grid berlabel atau jadual mudah mengikut tugasan. Pengayaan: Cipta masalah dengan kedudukan atau kuantiti yang berlainan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 215–217."
+      },
+      "sha256": "870f5014e6c9084a4e2f8f51e8ca614a0cd02a44d42bf3e389fd7d037d5008b1",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "title": "Menentukan dan menanda koordinat sukuan pertama",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru melukis paksi-x dan paksi-y pada grid; murid menandakan titik asalan (0,0).",
+        "exploration": "Murid gerakkan penanda mengufuk dahulu, kemudian menegak. Pasangan semak satu titik yang terletak pada paksi-y.",
+        "explanation": "Guru menerangkan tertib (x,y): bergerak sepanjang paksi-x dahulu, kemudian paksi-y. Murid membaca titik A(2,3) dan B(4,1) serta menanda C(1,4) pada grid; guru membezakan (2,3) daripada (3,2).",
+        "elaboration": "Murid menanda titik A(2,4) dan B(4,1) pada grid sukuan pertama, kemudian bertukar kad dan menulis koordinat dalam turutan x dahulu, y kemudian.",
+        "evaluation": "Guru sediakan grid dengan P pada (4, 6) dan Q pada (0, 3) tanpa label koordinat. Baca kedua-duanya dan tandakan R pada (5, 2). Semakan guru: P (4, 6), Q (0, 3) dan R berada pada silang x = 5 dengan y = 2."
+      },
+      "source_row": "102|215–217|Menentukan dan menanda koordinat sukuan pertama|Guru sediakan grid dengan P pada (4, 6) dan Q pada (0, 3) tanpa label koordinat. Baca kedua-duanya dan tandakan R pada (5, 2).|P (4, 6), Q (0, 3) dan R berada pada silang x = 5 dengan y = 2.",
+      "original_markdown_sha256": "a1c8d9daa2d895bc62581143b0d5b69310ec3a727f18931522d9fa71b9811eaa"
+    },
+    "SK27-MATH-Y4-L104": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L104",
+        "curriculum": "KSSR SK",
+        "topic": "Koordinat, nisbah dan kadaran / Mewakilkan nisbah dua kuantiti",
+        "sk": "7.2 Nisbah  ",
+        "sp": "7.2.1 — Mewakilkan hubungan antara dua kuantiti dalam nisbah 1:1 hingga 1:10, 1:100 dan 1:1000.",
+        "objective": "Pada akhir PdP, murid dapat mewakilkan nisbah 1:1 hingga 1:10, 1:100 dan 1:1000 dengan sekurang-kurangnya 3 daripada 4 jawapan tepat.",
+        "criteria": "Kedua-dua nisbah tepat dan kesan perubahan urutan diterangkan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Token nisbah dua warna, kad a:b dan lembaran perbandingan. / Semakan rakan / Kerjasama",
+        "remedial_enrichment": "Pemulihan: Gunakan grid berlabel atau jadual mudah mengikut tugasan. Pengayaan: Cipta masalah dengan kedudukan atau kuantiti yang berlainan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 218–221."
+      },
+      "sha256": "fd722e1853b5082a22da5a48c1e77a7812de31e38ccdc07e0b2958e1e19648d9",
+      "sp_codes": [
+        "7.2.1"
+      ],
+      "title": "Mewakilkan nisbah dua kuantiti",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru mengasingkan dua token merah dan enam token biru; murid menyebut nisbah merah:biru.",
+        "exploration": "Asingkan pensel mengikut warna. Murid susun dua kad kategori dalam urutan berbeza dan bandingkan nisbah.",
+        "explanation": "Guru menyusun 2 kad merah dan 6 kad biru, membimbing murid menulis nisbah merah kepada biru sebagai 2:6 dan 1:3 selepas dipermudah; guru menerangkan urutan merah kepada biru tidak boleh diterbalikkan tanpa mengubah nisbah.",
+        "elaboration": "Murid membina model 1:1, 1:5 dan 1:10 dengan objek; bagi 1:100 dan 1:1000 murid menggunakan kad nilai tempat/rajah berskala, bukan mengira objek satu demi satu.",
+        "evaluation": "Daripada koleksi 6 pensel merah dan 9 biru, tulis nisbah merah kepada biru serta biru kepada merah. Terangkan maksud perbezaan urutan. Semakan guru: 6 : 9 dan 9 : 6. Bentuk setara diterima. Urutan pertama merujuk merah dahulu."
+      },
+      "source_row": "104|218–221|Mewakilkan nisbah dua kuantiti|Daripada koleksi 6 pensel merah dan 9 biru, tulis nisbah merah kepada biru serta biru kepada merah. Terangkan maksud perbezaan urutan.|6 : 9 dan 9 : 6. Bentuk setara diterima. Urutan pertama merujuk merah dahulu.",
+      "original_markdown_sha256": "dc4ae319b8621a599d0ed4d3984f41f4d78d096fbd0cb691b03f9edb2b634333"
+    },
+    "SK27-MATH-Y4-L105": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L105",
+        "curriculum": "KSSR SK",
+        "topic": "Koordinat, nisbah dan kadaran / Kadaran menggunakan kaedah unitari",
+        "sk": "7.3 Kadaran  ",
+        "sp": "7.3.1 — Menentukan suatu nilai yang tidak diketahui menggunakan kaedah unitari",
+        "objective": "Pada akhir PdP, murid dapat menentukan suatu nilai yang tidak diketahui menggunakan kaedah unitari.",
+        "criteria": "Harga seunit, kos 12 fail dan bilangan fail bagi RM28 tepat dengan kaedah unitari.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Kad harga/kuantiti dan jadual kaedah unitari. / Semakan rakan / Kerjasama",
+        "remedial_enrichment": "Pemulihan: Gunakan grid berlabel atau jadual mudah mengikut tugasan. Pengayaan: Cipta masalah dengan kedudukan atau kuantiti yang berlainan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 222–225."
+      },
+      "sha256": "9807a31908863819c6ede6ddef7172e2f2582a040eee3be922eeed0b3eb77d58",
+      "sp_codes": [
+        "7.3.1"
+      ],
+      "title": "Kadaran menggunakan kaedah unitari",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan tiga buku berharga RM12; murid meramalkan harga sebuah buku.",
+        "exploration": "Murid susun jadual bilangan fail dan kos. Gariskan lajur bagi satu fail sebagai rujukan untuk mengisi lajur lain.",
+        "explanation": "Guru membimbing murid mengira harga 1 buku: RM12 ÷ 3 = RM4; kemudian harga 5 buku: RM4 × 5 = RM20. Murid menerangkan dua langkah: cari nilai satu unit, kemudian gandakan.",
+        "elaboration": "Murid menyelesaikan 3 pemadam RM6 dan 5 buku RM25 menggunakan kos seunit; kemudian meramal harga 7 pemadam dan 2 buku untuk menyemak kaedah unitari.",
+        "evaluation": "Lima fail berharga RM17.50 pada harga seunit yang sama. Cari harga seunit, kos 12 fail dan bilangan fail yang boleh dibeli dengan RM28. Semakan guru: RM3.50, RM42.00 dan 8 fail. Langkah unitari ditunjukkan."
+      },
+      "source_row": "105|222–225|Kadaran menggunakan kaedah unitari|Lima fail berharga RM17.50 pada harga seunit yang sama. Cari harga seunit, kos 12 fail dan bilangan fail yang boleh dibeli dengan RM28.|RM3.50, RM42.00 dan 8 fail. Langkah unitari ditunjukkan.",
+      "original_markdown_sha256": "d3ac31cc7eeab30f5114fdc2ea63a2bd1c96d34b8356a68824f47dbe3280b618"
+    },
+    "SK27-MATH-Y4-L107": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L107",
+        "curriculum": "KSSR SK",
+        "topic": "Koordinat, nisbah dan kadaran / Penyelesaian masalah koordinat, nisbah dan kadaran",
+        "sk": "7.4 Penyelesaian masalah  ",
+        "sp": "7.4.1 — Menyelesaikan masalah melibatkan koordinat, nisbah dan kadaran dalam situasi harian",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah melibatkan koordinat, nisbah dan kadaran dalam situasi harian.",
+        "criteria": "Koordinat kedai, kos baharu dan nisbah kuantiti tepat.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Peta grid, kad nisbah/kadaran dan kad masalah harian. / Semakan rakan / Kerjasama",
+        "remedial_enrichment": "Pemulihan: Gunakan grid berlabel atau jadual mudah mengikut tugasan. Pengayaan: Cipta masalah dengan kedudukan atau kuantiti yang berlainan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 226–230."
+      },
+      "sha256": "4337d92add35c6edc2955ba34aa426d29c3bf599889aa1d784855de3e70c9f42",
+      "sp_codes": [
+        "7.4.1"
+      ],
+      "title": "Penyelesaian masalah koordinat, nisbah dan kadaran",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memperlihatkan grid lokasi (2,3) dan token dua warna; murid mengenal maklumat diperlukan.",
+        "exploration": "Letakkan dua kad kedai pada grid. Murid jejak arah dari asalan dan bina jadual harga bagi satu pen.",
+        "explanation": "Guru membimbing masalah peta: kedai di (2,4), tandakan lokasi pada grid; masalah kadaran: 2 pek biskut RM8, maka 5 pek RM20. Murid menyatakan alasan memilih kaedah bagi setiap soalan.",
+        "elaboration": "Murid menggunakan grid untuk menanda P(2,3), kad nisbah 2 merah:4 biru dan jadual 4 tiket RM20. Mereka memilih sama ada koordinat, nisbah atau kaedah unitari untuk setiap situasi.",
+        "evaluation": "Pada pelan, guru letak kedai A di (3, 5) dan B di (5, 3). Kenal pasti A daripada pelan. Di A, 6 pen berharga RM15. Nyatakan koordinat A, kos 10 pen dan nisbah kuantiti asal kepada kuantiti baharu. Semakan guru: (3, 5), RM25 dan 6 : 10 atau 3 : 5. Kos menggunakan RM2.50 sebatang."
+      },
+      "source_row": "107|226–230|Penyelesaian masalah koordinat, nisbah dan kadaran|Pada pelan, guru letak kedai A di (3, 5) dan B di (5, 3). Kenal pasti A daripada pelan. Di A, 6 pen berharga RM15. Nyatakan koordinat A, kos 10 pen dan nisbah kuantiti asal kepada kuantiti baharu.|(3, 5), RM25 dan 6 : 10 atau 3 : 5. Kos menggunakan RM2.50 sebatang.",
+      "original_markdown_sha256": "992e7e1418f0233078210487cf9e8a2ec1c94b7c32fd1c9b29eb572ccfb30e8f"
+    },
+    "SK27-MATH-Y4-L109": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L109",
+        "curriculum": "KSSR SK",
+        "topic": "Pengurusan data / Mengumpul dan menyusun data tak terkumpul",
+        "sk": "8.1 Piktograf dan carta palang  ",
+        "sp": "8.1.1 — Membina piktograf dan carta palang bagi data tak terkumpul",
+        "objective": "Pada akhir PdP, murid dapat membina piktograf dan carta palang bagi data tak terkumpul.",
+        "criteria": "Gundalan, jumlah, kategori dan frekuensi tepat serta tajuk dan kunci atau skala lengkap.",
+        "closure": "(5 minit) Murid semak jumlah dan pilih satu label, kunci atau bacaan yang perlu dibetulkan.",
+        "aids_pak21_emk": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang. / Semakan kumpulan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan jadual kecil dengan kunci atau skala yang disediakan. Pengayaan: Cipta set data dan minta rakan membaca atau menyemak perwakilan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 233–235."
+      },
+      "sha256": "7346d18371f26aac1c92e447fb214f5e0b2e3e04768e1f9d1fee4f31ecf5d1bc",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "title": "Mengumpul dan menyusun data tak terkumpul",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memperlihatkan jadual pilihan buah 5, 3 dan 2; murid mencadangkan cara melukis carta.",
+        "exploration": "Murid ambil giliran memilih daripada tiga kategori. Pengumpul data menanda satu gundalan bagi setiap jawapan.",
+        "explanation": "Guru mengumpulkan data pilihan buah 20 murid (epal 6, pisang 5, oren 4, mangga 3, jambu 2). Murid menyusun jadual kekerapan, kemudian membina piktograf dengan petunjuk 1 simbol = 1 murid, tajuk dan label kategori yang betul.",
+        "elaboration": "Kumpulan menerima 15 kad pengangkutan (bas 6, kereta 4, motosikal 3, basikal 2), kemudian membina carta palang berskala 1 daripada jadual kekerapan. Murid melabel tajuk dan kedua-dua paksi serta menyemak jumlah 15 dan tinggi setiap palang.",
+        "evaluation": "Gunakan rekod pilihan empat murid untuk setiap kumpulan. Catat pilihan dalam jadual gundalan, semak jumlah respons dan bina satu representasi data pilihan. Semakan guru: Jumlah gundalan sama dengan bilangan respons, kategori dan frekuensi tepat, dan tajuk serta skala atau kunci dinyatakan."
+      },
+      "source_row": "109|233–235|Mengumpul dan menyusun data tak terkumpul|Gunakan rekod pilihan empat murid untuk setiap kumpulan. Catat pilihan dalam jadual gundalan, semak jumlah respons dan bina satu representasi data pilihan.|Jumlah gundalan sama dengan bilangan respons, kategori dan frekuensi tepat, dan tajuk serta skala atau kunci dinyatakan.",
+      "original_markdown_sha256": "466853ff8f21d645225050425e1e2b9364b8e00210683a3b8a0a080dddea8b14"
+    },
+    "SK27-MATH-Y4-L110": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L110",
+        "curriculum": "KSSR SK",
+        "topic": "Pengurusan data / Membina piktograf satu simbol satu unit",
+        "sk": "8.1 Piktograf dan carta palang  ",
+        "sp": "8.1.1 — Membina piktograf dan carta palang bagi data tak terkumpul",
+        "objective": "Pada akhir PdP, murid dapat membina piktograf dan carta palang bagi data tak terkumpul.",
+        "criteria": "Piktograf mempunyai tajuk, kunci, label dan bilangan simbol yang betul serta jumlah 15.",
+        "closure": "(5 minit) Murid semak jumlah dan pilih satu label, kunci atau bacaan yang perlu dibetulkan.",
+        "aids_pak21_emk": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang. / Semakan kumpulan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan jadual kecil dengan kunci atau skala yang disediakan. Pengayaan: Cipta set data dan minta rakan membaca atau menyemak perwakilan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 233–235."
+      },
+      "sha256": "e7a5fd0bd8233a8e83d3f6460772e6c50ec80019f37abfe2542f3c022810c788",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "title": "Membina piktograf satu simbol satu unit",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memperlihatkan jadual pilihan buah 5, 3 dan 2; murid mencadangkan cara melukis carta.",
+        "exploration": "Padankan setiap buku mainan dengan satu ikon. Murid bincang cara memastikan bilangan simbol sepadan dengan rekod.",
+        "explanation": "Guru menggunakan jadual buku dibaca (A=4, B=3, C=5, D=2). Murid melukis piktograf, menetapkan petunjuk 1 ikon = 1 buku, menyusun ikon sebaris dan menulis tajuk dan label kategori pada piktograf.",
+        "elaboration": "Murid membina piktograf pilihan permainan (bola 6, badminton 4, congkak 3, catur 2), kemudian bertukar hasil untuk menyemak ikon, label dan jumlah 15. Murid melaporkan satu perbandingan yang boleh disimpulkan daripada graf.",
+        "evaluation": "Bina piktograf satu simbol bagi satu buku untuk data Isnin 4, Selasa 3, Rabu 6 dan Khamis 2. Nyatakan jumlah buku. Semakan guru: Tajuk, kunci dan label lengkap; 4, 3, 6, 2 simbol. Jumlah 15 buku."
+      },
+      "source_row": "110|233–235|Membina piktograf satu simbol satu unit|Bina piktograf satu simbol bagi satu buku untuk data Isnin 4, Selasa 3, Rabu 6 dan Khamis 2. Nyatakan jumlah buku.|Tajuk, kunci dan label lengkap; 4, 3, 6, 2 simbol. Jumlah 15 buku.",
+      "original_markdown_sha256": "c4ce9015dd97ff484a077d0a8fd9364dd808340404eadafe27a9671d534ecd06"
+    },
+    "SK27-MATH-Y4-L111": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L111",
+        "curriculum": "KSSR SK",
+        "topic": "Pengurusan data / Membina piktograf dengan skala dua unit",
+        "sk": "8.1 Piktograf dan carta palang  ",
+        "sp": "8.1.1 — Membina piktograf dan carta palang bagi data tak terkumpul",
+        "objective": "Pada akhir PdP, murid dapat membina piktograf dan carta palang bagi data tak terkumpul.",
+        "criteria": "Kunci dua unit dan keempat-empat bilangan simbol tepat serta kategori tertinggi dikenal pasti.",
+        "closure": "(5 minit) Murid semak jumlah dan pilih satu label, kunci atau bacaan yang perlu dibetulkan.",
+        "aids_pak21_emk": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang. / Semakan kumpulan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan jadual kecil dengan kunci atau skala yang disediakan. Pengayaan: Cipta set data dan minta rakan membaca atau menyemak perwakilan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 233–235."
+      },
+      "sha256": "36e08449e81e4424c5ec2631f88d84d300021bf5ca4f40db93e6f7fddee94f5b",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "title": "Membina piktograf dengan skala dua unit",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memperlihatkan jadual pilihan buah 5, 3 dan 2; murid mencadangkan cara melukis carta.",
+        "exploration": "Murid pasangkan buku dua demi dua sebelum meletakkan satu simbol bagi setiap pasangan.",
+        "explanation": "Guru memodelkan data botol dikitar semula (kelas A=8, B=6, C=10, D=4); murid menentukan 1 simbol = 2 botol lalu melukis 4,3,5,2 simbol.",
+        "elaboration": "Murid membina piktograf data anak pokok (Mawar 12, Melur 8, Orkid 6, Bunga Raya 10) menggunakan petunjuk 1 simbol = 2 pokok; rakan menyemak padanan simbol. Murid mengesahkan jumlah simbol bersamaan jumlah data asal.",
+        "evaluation": "Bina piktograf satu simbol bagi dua buku untuk data Isnin 8, Selasa 10, Rabu 14 dan Khamis 6. Tunjukkan kategori paling tinggi. Semakan guru: 4, 5, 7, 3 simbol dengan kunci yang betul. Rabu paling tinggi."
+      },
+      "source_row": "111|233–235|Membina piktograf dengan skala dua unit|Bina piktograf satu simbol bagi dua buku untuk data Isnin 8, Selasa 10, Rabu 14 dan Khamis 6. Tunjukkan kategori paling tinggi.|4, 5, 7, 3 simbol dengan kunci yang betul. Rabu paling tinggi.",
+      "original_markdown_sha256": "e4f37f6b79b3a2e60b2623a1538f5ccfc41e6951b096e0e94a906458a3c897bb"
+    },
+    "SK27-MATH-Y4-L114": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L114",
+        "curriculum": "KSSR SK",
+        "topic": "Pengurusan data / Mentafsir piktograf dan carta palang",
+        "sk": "8.1 Piktograf dan carta palang  ",
+        "sp": "8.1.2 — Mentafsir piktograf dan carta palang yang dibina",
+        "objective": "Pada akhir PdP, murid dapat mentafsir piktograf dan carta palang yang dibina.",
+        "criteria": "Sekurang-kurangnya tiga daripada empat bacaan tepat dengan satu alasan merujuk skala atau kunci.",
+        "closure": "(5 minit) Murid semak jumlah dan pilih satu label, kunci atau bacaan yang perlu dibetulkan.",
+        "aids_pak21_emk": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang. / Semakan kumpulan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan jadual kecil dengan kunci atau skala yang disediakan. Pengayaan: Cipta set data dan minta rakan membaca atau menyemak perwakilan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 236–238."
+      },
+      "sha256": "e0ca752497e43d0d986f76d8ac7eaa6d7525219046cd2d7cf7a1b36a7750b7ff",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "title": "Mentafsir piktograf dan carta palang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memperlihatkan jadual pilihan buah 5, 3 dan 2; murid mencadangkan cara melukis carta.",
+        "exploration": "Bandingkan satu ikon dan satu selang palang. Murid terangkan bagaimana kedua-duanya boleh menunjukkan bilangan objek yang sama.",
+        "explanation": "Murid membaca piktograf dengan petunjuk 1 ikon = 2 buku (A=4 ikon, B=3, C=5), lalu menyatakan A=8, B=6, C=10 buku serta jumlah 24. Guru menyoal beza C dengan B: 5 − 3 = 2 ikon, bersamaan 2 × 2 = 4 buku; murid menjelaskan penukaran ikon kepada bilangan buku.",
+        "elaboration": "Murid mentafsir carta palang jualan (Isnin 8, Selasa 12, Rabu 6, Khamis 10): tertinggi Selasa, terendah Rabu, beza 6, jumlah 36. Murid menulis alasan dengan merujuk ketinggian setiap palang dan skala paksi menegak.",
+        "evaluation": "Guru paparkan data lawatan 6, 10, 8 dan 4 dalam piktograf berkunci dua unit serta carta palang berskala dua. Nyatakan bacaan kedua, kategori tertinggi, jumlah dan beza bacaan pertama dengan keempat. Semakan guru: 10, kategori kedua, 28 dan beza 2. Sasaran 3/4; sekurang-kurangnya satu alasan merujuk kunci atau skala."
+      },
+      "source_row": "114|236–238|Mentafsir piktograf dan carta palang|Guru paparkan data lawatan 6, 10, 8 dan 4 dalam piktograf berkunci dua unit serta carta palang berskala dua. Nyatakan bacaan kedua, kategori tertinggi, jumlah dan beza bacaan pertama dengan keempat.|10, kategori kedua, 28 dan beza 2. Sasaran 3/4; sekurang-kurangnya satu alasan merujuk kunci atau skala.",
+      "original_markdown_sha256": "17391bc0206cabef03af5e8c01cc6529870d8727e696c0bf5b8ad51b16d89109"
+    },
+    "SK27-MATH-Y4-L116": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L116",
+        "curriculum": "KSSR SK",
+        "topic": "Pengurusan data / Menyelesaikan masalah harian pengurusan data",
+        "sk": "8.2 Penyelesaian masalah  ",
+        "sp": "8.2.1 — Menyelesaikan masalah melibatkan pengurusan data dalam situasi harian",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah melibatkan pengurusan data dalam situasi harian.",
+        "criteria": "Jumlah kutipan, tambahan bagi setiap kelas dan jumlah tambahan tepat.",
+        "closure": "(5 minit) Murid semak jumlah dan pilih satu label, kunci atau bacaan yang perlu dibetulkan.",
+        "aids_pak21_emk": "Carta palang/piktograf berlabel dan soalan analisis data. / Semakan kumpulan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Gunakan jadual kecil dengan kunci atau skala yang disediakan. Pengayaan: Cipta set data dan minta rakan membaca atau menyemak perwakilan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 239–241."
+      },
+      "sha256": "3a631e40ae53f71afa3bf12a4ca08835844958179c72ef0230b88d1cf1619225",
+      "sp_codes": [
+        "8.2.1"
+      ],
+      "title": "Menyelesaikan masalah harian pengurusan data",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan carta palang 4, 6 dan 2; murid mengenal kategori paling tinggi.",
+        "exploration": "Bandingkan palang kutipan empat kelas dengan garis sasaran. Murid label kekurangan setiap kelas pada carta.",
+        "explanation": "Guru membimbing empat langkah: faham, rancang, kira, semak. Data A=12, B=18, C=14, D=16 botol; jumlah = 60, beza tertinggi-terendah = 6.",
+        "elaboration": "Murid membaca data botol A=12, B=18, C=14, D=16; mereka menghasilkan jadual, mengira jumlah 60 botol dan beza 6 botol, kemudian memeriksa dengan carta palang.",
+        "evaluation": "Carta kutipan guru menunjukkan A 18, B 24, C 16 dan D 22. Sasaran ialah 25 setiap kelas. Hitung jumlah kutipan dan tambahan diperlukan untuk semua kelas mencapai sasaran. Semakan guru: Jumlah 80. Tambahan 7, 1, 9 dan 3, berjumlah 20. Kiraan menyemak 80 + 20 = 100."
+      },
+      "source_row": "116|239–241|Menyelesaikan masalah harian pengurusan data|Carta kutipan guru menunjukkan A 18, B 24, C 16 dan D 22. Sasaran ialah 25 setiap kelas. Hitung jumlah kutipan dan tambahan diperlukan untuk semua kelas mencapai sasaran.|Jumlah 80. Tambahan 7, 1, 9 dan 3, berjumlah 20. Kiraan menyemak 80 + 20 = 100.",
+      "original_markdown_sha256": "63be557b26119483c5c0f68be7af5123e5a3e8ffd5e75117f0e5d2584e99b49f"
+    }
+  }
+}
