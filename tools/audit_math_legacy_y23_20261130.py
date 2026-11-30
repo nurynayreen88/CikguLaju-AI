@@ -55,6 +55,18 @@ def main():
         for i,(unit,lesson,group) in enumerate(choices,1):
             row={"lesson_id":lesson,"unit":unit,"title":group[0].get("pdp_title"),"issues":[],"ready":False}
             selection={**query,"unit":unit,"lesson":lesson}
+            # Inspect source rows separately from the actual delivery check.
+            # This is an offline diagnostic on the temporary source database.
+            row["source_standards"]=[{"sk":g.get("sk_code"),"sp":g.get("sp_code")} for g in group]
+            try:
+                from web.telegram_verified_sequence_rph_bridge import _build_state,_source_text
+                state=_build_state(runtime,a.year,"MATH",unit,lesson,{"class":"","date":"","time":"08:00 - 09:00","students":""})
+                native=_source_text(runtime,state)
+                fields=runtime._rph_rows(state,native)
+                wanted=("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN","SET INDUKSI","AKTIVITI UTAMA","PENUTUP","PENTAKSIRAN")
+                row["source_fields"]={k:str(fields.get(k,"")) for k in wanted}
+            except Exception as exc:
+                row["source_error"]=type(exc).__name__+":"+str(exc)[:150]
             teacher={"class":f"{a.year} Amanah","date":"2027-02-01","time":"08:00 - 09:00","students":"30","reflection":"Semak hasil murid."}
             stem=f"Y{a.year}_{i:03d}"
             for fmt in ("word","pdf"):
@@ -96,6 +108,9 @@ def main():
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
     for row in rows:
-        if row["issues"]: print(row["lesson_id"],row["issues"],flush=True)
+        if row["issues"]:
+            print(row["lesson_id"],row["issues"],flush=True)
+            fields=row.get("source_fields",{})
+            print("SOURCE_REVIEW",row["lesson_id"],json.dumps({k:fields.get(k,"") for k in ("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN")},ensure_ascii=False),flush=True)
     assert rows and all(not r["issues"] for r in rows),"Review defects; no production mutation"
 if __name__=="__main__": main()
