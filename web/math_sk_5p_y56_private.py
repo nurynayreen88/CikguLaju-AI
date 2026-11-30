@@ -89,12 +89,35 @@ def candidate(lesson):
         evidence=review["reviewed_evidence"]
     return source,c,{"teacher_evidence":evidence,"lesson_id":lesson,"year":y,"curriculum":"KSSR SK","title":r["title"],"sp_codes":codes,"duration_minutes":minutes,"ready":False}
 
+@lru_cache(maxsize=1)
+def pedagogy_overlay():
+    data=json.loads(checked(AUDIT+"pedagogy_overlay"+END,"1952b25db1f0393bd8e7233627aba47d2f7ab776"))
+    require(data["status"]=="QA_HOLD" and len(data["records"])==36,"Wrong pedagogy overlay")
+    result={}
+    for r in data["records"]:
+        require(r["lesson_id"] in IDS and r["phase"] in KEYS[:4] and r["ready"] is False,"Unexpected phase revision")
+        key=(r["lesson_id"],r["phase"])
+        require(key not in result and r["revised"].strip() and r["revised"]!=r["original"],"Invalid phase revision")
+        result[key]=r
+    require(len({k[0] for k in result})==21,"Wrong revised inventory")
+    return result
+
+def revised_candidate(lesson):
+    source,c,item=candidate(lesson)
+    for (key,phase),r in pedagogy_overlay().items():
+        if key==lesson:
+            old=c["phases"][phase]
+            prefix=old.split(" minit) ",1)[0]+" minit) "
+            require(old==prefix+r["original"],"Phase baseline mismatch")
+            c["phases"][phase]=prefix+r["revised"]
+    return source,c,item
+
 def render_private(lesson,fmt,teacher):
     """Internal test only; never strips the QA watermark."""
     from web.rph_5p_v5_layout import MATH_V5, render_word
     from web.kp2027_pilot_teacher_fields import parse_teacher_fields
     from tools.audit_science_5p_native_pdf_20261128 import render_pdf
-    source,c,item=candidate(lesson)
+    source,c,item=revised_candidate(lesson)
     parsed=parse_teacher_fields(teacher)
     profile=dict(zip(("class","date","time","students"),(parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"))))
     source["reflection"]=parsed["_reflection"] if parsed["_reflection_mode"]=="manual" else "Bil. murid menguasai:     Belum menguasai:\nTindakan: Pemulihan seperti di atas dan pentaksiran semula."
