@@ -1,0 +1,3576 @@
+{
+  "status": "QA_INTEGRATION_INPUT_NOT_RELEASED",
+  "source_commit": "dc102acc6a70b8dea72d02f930682b50d6fddc64",
+  "source_blobs": {
+    "audits/rph_5p_science_y2_y3_y4_consolidated_197_20261128.json": "d55da33c1d884b2d28b76a92fb462466bbbecf9c",
+    "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+    "audits/rph_science_y2_pdp048_sp1016_reference_resolution_20261129.json": "7f58ec77082c62cf82967bde948ac41bcc4af02f"
+  },
+  "total": 197,
+  "ordinary_actions": {
+    "REVIEW_PROPOSED_REPAIR": 167,
+    "PRESERVE_EXISTING_VERIFY": 29,
+    "REVIEW_REFERENCE_DISCREPANCY": 1
+  },
+  "release": false,
+  "records": [
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-001",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menyatakan cara haiwan membiak.",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menyatakan cara haiwan membiak.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "36–37",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-002",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Mengelaskan haiwan berdasarkan cara pembiakan.",
+      "sp_codes": [
+        "4.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_26_split_sp_drafts_20261128.json",
+      "companion_blob": "8ac44fe108dc8f8ed8ac99a9878074f455ab9ce4",
+      "proposed_title": "Haiwan — Mengelaskan haiwan berdasarkan cara pembiakan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "38",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-003",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menjelaskan dengan contoh haiwan bertelur banyak dan bertelur sedikit.",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan dengan contoh haiwan bertelur banyak dan bertelur sedikit.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "39–40",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-004",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menjelaskan dengan contoh haiwan melahirkan anak yang banyak dan anak yang sedikit.",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan dengan contoh haiwan melahirkan anak yang banyak dan anak yang sedikit.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "41–42",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-005",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Merekod perubahan tumbesaran haiwan dengan memerhati kitar hidup haiwan.",
+      "sp_codes": [
+        "4.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Merekod perubahan tumbesaran haiwan dengan memerhati kitar hidup haiwan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "45–46",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-006",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menjelas dengan contoh anak haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+      "sp_codes": [
+        "4.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelas dengan contoh anak haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "43–44",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-007",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menjelaskan pemerhatian tentang pembiakan dan tumbesaran melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "4.1.7"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan pemerhatian tentang pembiakan dan tumbesaran melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "46",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-008",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menyatakan kepentingan tumbuhan kepada manusia dan haiwan.",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyatakan kepentingan tumbuhan kepada manusia dan haiwan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-009",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menyatakan keperluan asas untuk biji benih bercambah.",
+      "sp_codes": [
+        "5.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyatakan keperluan asas untuk biji benih bercambah.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-010",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Merekod perubahan tumbesaran tumbuhan bermula daripada percambahan biji benih dengan memerhati biji benih sebenar.",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Merekod perubahan tumbesaran tumbuhan bermula daripada percambahan biji benih dengan memerhati biji benih sebenar.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-011",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menyusun mengikut urutan peringkat tumbesaran tumbuhan.",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyusun mengikut urutan peringkat tumbesaran tumbuhan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-012",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Membuat kesimpulan keperluan asas untuk tumbesaran tumbuhan dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "5.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Membuat kesimpulan keperluan asas untuk tumbesaran tumbuhan dengan menjalankan penyiasatan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-013",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menjelaskan pemerhatian tentang proses hidup tumbuhan melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "5.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menjelaskan pemerhatian tentang proses hidup tumbuhan melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-014",
+      "unit": "u800d92350d2b199dd2254807",
+      "source_title": "Terang dan Gelap — Menyatakan sumber cahaya.",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Terang dan Gelap — Menyatakan sumber cahaya.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-015",
+      "unit": "u800d92350d2b199dd2254807",
+      "source_title": "Terang dan Gelap — Membanding beza aktiviti yang dijalankan dalam keadaan terang dan gelap.",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_26_split_sp_drafts_20261128.json",
+      "companion_blob": "8ac44fe108dc8f8ed8ac99a9878074f455ab9ce4",
+      "proposed_title": "Terang dan Gelap — Membanding beza aktiviti yang dijalankan dalam keadaan terang dan gelap.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-016",
+      "unit": "u800d92350d2b199dd2254807",
+      "source_title": "Terang dan Gelap — Menerangkan bagaimana bayang-bayang dihasilkan melalui aktiviti.",
+      "sp_codes": [
+        "6.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Terang dan Gelap — Menerangkan bagaimana bayang-bayang dihasilkan melalui aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-017",
+      "unit": "u800d92350d2b199dd2254807",
+      "source_title": "Terang dan Gelap — Membanding dan membezakan kejelasan bayang-bayang apabila cahaya dihalang oleh objek yang berlainan dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Terang dan Gelap — Membanding dan membezakan kejelasan bayang-bayang apabila cahaya dihalang oleh objek yang berlainan dengan menjalankan penyiasatan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-018",
+      "unit": "u800d92350d2b199dd2254807",
+      "source_title": "Terang dan Gelap — Mencipta permainan bayang-bayang.",
+      "sp_codes": [
+        "6.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Terang dan Gelap — Mencipta permainan bayang-bayang.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-019",
+      "unit": "u800d92350d2b199dd2254807",
+      "source_title": "Terang dan Gelap — Menjelaskan pemerhatian tentang terang dan gelap melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "6.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Terang dan Gelap — Menjelaskan pemerhatian tentang terang dan gelap melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-020",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Mengenal pasti komponen dalam litar elektrik iaitu sel kering, mentol dan suis.",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Elektrik — Mengenal pasti komponen dalam litar elektrik iaitu sel kering, mentol dan suis.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-021",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Menerangkan fungsi komponen dalam litar elektrik lengkap.",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Elektrik — Menerangkan fungsi komponen dalam litar elektrik lengkap.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-022",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Membina litar elektrik lengkap dengan menggunakan sel kering, mentol, suis dan wayar penyambung.",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Elektrik — Membina litar elektrik lengkap dengan menggunakan sel kering, mentol, suis dan wayar penyambung.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-023",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Meramal sebab mentol tidak menyala dalam litar yang dibina.",
+      "sp_codes": [
+        "7.1.4"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Elektrik — Meramal sebab mentol tidak menyala dalam litar yang dibina.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-024",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Merekod nyalaan mentol dengan menggantikan suis dengan objek atau bahan dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "7.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Elektrik — Merekod nyalaan mentol dengan menggantikan suis dengan objek atau bahan dengan menjalankan penyiasatan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-025",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Mengitlak objek yang boleh menyalakan mentol dalam litar adalah konduktor dan yang tidak menyalakan mentol adalah penebat.",
+      "sp_codes": [
+        "7.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Elektrik — Mengitlak objek yang boleh menyalakan mentol dalam litar adalah konduktor dan yang tidak menyalakan mentol adalah penebat.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-026",
+      "unit": "u684ea80dbe0c87a8b04b8796",
+      "source_title": "Elektrik — Menjelaskan pemerhatian tentang litar elektrik melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "7.1.7"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Elektrik — Menjelaskan pemerhatian tentang litar elektrik melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-027",
+      "unit": "u6b6246f1fa0f7968d628797c",
+      "source_title": "Campuran — Memerihalkan kaedah untuk mengasingkan campuran pelbagai bahan atau objek.",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Campuran — Memerihalkan kaedah untuk mengasingkan campuran pelbagai bahan atau objek.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-028",
+      "unit": "u6b6246f1fa0f7968d628797c",
+      "source_title": "Campuran — Menaakul cara yang digunakan untuk mengasingkan campuran pelbagai bahan atau objek.",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Campuran — Menaakul cara yang digunakan untuk mengasingkan campuran pelbagai bahan atau objek.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-029",
+      "unit": "u6b6246f1fa0f7968d628797c",
+      "source_title": "Campuran — Mengenal pasti bahan yang boleh larut dan tidak boleh larut di dalam air dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Campuran — Mengenal pasti bahan yang boleh larut dan tidak boleh larut di dalam air dengan menjalankan penyiasatan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-030",
+      "unit": "u6b6246f1fa0f7968d628797c",
+      "source_title": "Campuran — Merumuskan cara bahan boleh dilarutkan dengan lebih cepat dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "8.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Campuran — Merumuskan cara bahan boleh dilarutkan dengan lebih cepat dengan menjalankan penyiasatan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-031",
+      "unit": "u6b6246f1fa0f7968d628797c",
+      "source_title": "Campuran — Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "8.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Campuran — Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-032",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Menyatakan sumber air semulajadi seperti hujan, sungai, tasik, laut dan mata air.",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menyatakan sumber air semulajadi seperti hujan, sungai, tasik, laut dan mata air.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-033",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Menyatakan arah aliran air dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "9.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menyatakan arah aliran air dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-034",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Mengitlak arah aliran air secara semulajadi seperti aliran air sungai, air terjun melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Mengitlak arah aliran air secara semulajadi seperti aliran air sungai, air terjun melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-035",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Membuat urutan kitar air semulajadi.",
+      "sp_codes": [
+        "9.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Membuat urutan kitar air semulajadi.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-036",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Menjelaskan pemerhatian tentang kitaran air melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menjelaskan pemerhatian tentang kitaran air melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-037",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Menyatakan udara berada di sekeliling kita.",
+      "sp_codes": [
+        "9.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menyatakan udara berada di sekeliling kita.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-038",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Menyatakan udara terdiri daripada beberapa jenis gas seperti oksigen dan karbon dioksida.",
+      "sp_codes": [
+        "9.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menyatakan udara terdiri daripada beberapa jenis gas seperti oksigen dan karbon dioksida.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-039",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Memerihalkan udara yang bergerak adalah angin.",
+      "sp_codes": [
+        "9.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Memerihalkan udara yang bergerak adalah angin.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-040",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Menjana idea kesan udara yang bergerak dalam kehidupan manusia.",
+      "sp_codes": [
+        "9.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menjana idea kesan udara yang bergerak dalam kehidupan manusia.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-041",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Mencipta alat atau model dengan mengaplikasikan pengetahuan yang menunjukkan kegunaan udara yang bergerak.",
+      "sp_codes": [
+        "9.2.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Mencipta alat atau model dengan mengaplikasikan pengetahuan yang menunjukkan kegunaan udara yang bergerak.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-042",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Menjelaskan pemerhatian tentang udara melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "9.2.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menjelaskan pemerhatian tentang udara melalui lakaran, TMK, penulisan atau lisan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-043",
+      "unit": "ua1c0fa011a93a40f94a4fa4d",
+      "source_title": "Teknologi — Memilih binaan yang hendak dibina daripada set binaan.",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Teknologi — Memilih binaan yang hendak dibina daripada set binaan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-044",
+      "unit": "ua1c0fa011a93a40f94a4fa4d",
+      "source_title": "Teknologi — Mengenal pasti komponen binaan berpandukan manual bergambar.",
+      "sp_codes": [
+        "10.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Teknologi — Mengenal pasti komponen binaan berpandukan manual bergambar.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-045",
+      "unit": "ua1c0fa011a93a40f94a4fa4d",
+      "source_title": "Teknologi — Memasang komponen binaan berpandukan manual bergambar.",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Teknologi — Memasang komponen binaan berpandukan manual bergambar.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-046",
+      "unit": "ua1c0fa011a93a40f94a4fa4d",
+      "source_title": "Teknologi — Mencipta satu binaan baru yang tidak terdapat dalam manual bergambar.",
+      "sp_codes": [
+        "10.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Teknologi — Mencipta satu binaan baru yang tidak terdapat dalam manual bergambar.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-047",
+      "unit": "ua1c0fa011a93a40f94a4fa4d",
+      "source_title": "Teknologi — Membuka hasil binaan mengikut urutan dan menyimpan komponen yang telah dibuka ke dalam bekas penyimpanan.",
+      "sp_codes": [
+        "10.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Teknologi — Membuka hasil binaan mengikut urutan dan menyimpan komponen yang telah dibuka ke dalam bekas penyimpanan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-048",
+      "unit": "ua1c0fa011a93a40f94a4fa4d",
+      "source_title": "Teknologi — Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+      "sp_codes": [
+        "10.1.6"
+      ],
+      "ordinary_action": "REVIEW_REFERENCE_DISCREPANCY",
+      "companion_path": "audits/rph_science_y2_pdp048_sp1016_reference_resolution_20261129.json",
+      "companion_blob": "7f58ec77082c62cf82967bde948ac41bcc4af02f",
+      "proposed_title": "Komunikasi tentang set binaan",
+      "closure_pending": false,
+      "reference_discrepancy": true,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-049",
+      "unit": "u48f9e1daaf4286750057f638",
+      "source_title": "Manusia — Menyatakan cara manusia membiak.",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menyatakan cara manusia membiak.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-050",
+      "unit": "u48f9e1daaf4286750057f638",
+      "source_title": "Manusia — Menerangkan perubahan yang berlaku pada diri sejak dilahirkan dari aspek saiz, tinggi dan berat.",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menerangkan perubahan yang berlaku pada diri sejak dilahirkan dari aspek saiz, tinggi dan berat.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-051",
+      "unit": "u48f9e1daaf4286750057f638",
+      "source_title": "Manusia — Menyatakan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan.",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Perbezaan tumbesaran antara individu",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-052",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Memerhati perubahan pada bahan",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Memerhati perubahan pada bahan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "2–4",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-053",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Mengelas objek mengikut bahan",
+      "sp_codes": [
+        "1.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Mengelas objek mengikut bahan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "5–7",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-054",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Mengukur panjang dengan pembaris",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Mengukur panjang dengan pembaris",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "8–9",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-055",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Merekod dan menyampaikan dapatan",
+      "sp_codes": [
+        "1.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Merekod dan menyampaikan dapatan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "10–11",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-056",
+      "unit": "ub5eefb53e81b2846bdc87ab5",
+      "source_title": "Mengendalikan dan melakar biji benih",
+      "sp_codes": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mengendalikan dan melakar biji benih",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "12–14",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-057",
+      "unit": "ub5eefb53e81b2846bdc87ab5",
+      "source_title": "Menjaga peralatan selepas penyiasatan",
+      "sp_codes": [
+        "1.2.4",
+        "1.2.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjaga peralatan selepas penyiasatan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "12–14",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "ST2-PDP-058",
+      "unit": "uaa0105dafb10f421d4751be7",
+      "source_title": "Mengamalkan peraturan bilik sains",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mengamalkan peraturan bilik sains",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "18–20",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-001",
+      "unit": "ufa457f146af708b575c49eb9",
+      "source_title": "Menguji bahan yang berasid, beralkali dan neutral dari segi perubahan warna kertas litmus dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menguji bahan yang berasid, beralkali dan neutral dari segi perubahan warna kertas litmus dengan menjalankan penyiasatan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-002",
+      "unit": "ufa457f146af708b575c49eb9",
+      "source_title": "Menerangkan bahan yang berasid, beralkali dan neutral dari aspek rasa dan sentuhan dengan menguji beberapa contoh bahan.",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menerangkan bahan yang berasid, beralkali dan neutral dari aspek rasa dan sentuhan dengan menguji beberapa contoh bahan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-003",
+      "unit": "ufa457f146af708b575c49eb9",
+      "source_title": "Meneroka bahan lain yang boleh menguji bahan berasid, beralkali dan neutral.",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Meneroka bahan lain yang boleh menguji bahan berasid, beralkali dan neutral.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-004",
+      "unit": "ufa457f146af708b575c49eb9",
+      "source_title": "Menjelaskan pemerhatian tentang asid dan alkali melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "8.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjelaskan pemerhatian tentang asid dan alkali melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-005",
+      "unit": "u144593f4237ade453f115b81",
+      "source_title": "Menyatakan jenis gigi dan fungsinya.",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menyatakan jenis gigi dan fungsinya.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "30–31",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-006",
+      "unit": "u144593f4237ade453f115b81",
+      "source_title": "Melabelkan struktur gigi.",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Melabelkan struktur gigi.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "32–33",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-007",
+      "unit": "u144593f4237ade453f115b81",
+      "source_title": "Membanding dan membezakan set gigi susu dan set gigi kekal.",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Membanding dan membezakan set gigi susu dan set gigi kekal.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "34–36",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-008",
+      "unit": "u144593f4237ade453f115b81",
+      "source_title": "Menghubung kait penjagaan kesihatan gigi dengan struktur gigi.",
+      "sp_codes": [
+        "3.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menghubung kait penjagaan kesihatan gigi dengan struktur gigi.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "37–38",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-009",
+      "unit": "u144593f4237ade453f115b81",
+      "source_title": "Menjelaskan pemerhatian tentang gigi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "3.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjelaskan pemerhatian tentang gigi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "38",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-010",
+      "unit": "u4e61060c43c0c24abab59450",
+      "source_title": "Memberi contoh makanan bagi setiap kelas makanan.",
+      "sp_codes": [
+        "3.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Memberi contoh makanan bagi setiap kelas makanan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-011",
+      "unit": "u4e61060c43c0c24abab59450",
+      "source_title": "Menyatakan kepentingan makanan mengikut kelasnya kepada tubuh manusia.",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menyatakan kepentingan makanan mengikut kelasnya kepada tubuh manusia.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-012",
+      "unit": "u4e61060c43c0c24abab59450",
+      "source_title": "Menjelas dengan contoh makanan seimbang berdasarkan piramid makanan.",
+      "sp_codes": [
+        "3.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjelas dengan contoh makanan seimbang berdasarkan piramid makanan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-013",
+      "unit": "u4e61060c43c0c24abab59450",
+      "source_title": "Menaakul kesan pengambilan makanan yang tidak seimbang.",
+      "sp_codes": [
+        "3.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menaakul kesan pengambilan makanan yang tidak seimbang.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-014",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "source_title": "Menyatakan maksud dan kegunaan takal.",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menyatakan maksud dan kegunaan takal.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-015",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "source_title": "Memerihalkan cara takal tetap berfungsi dengan menggunakan model.",
+      "sp_codes": [
+        "10.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Memerihalkan cara takal tetap berfungsi dengan menggunakan model.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-016",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "source_title": "Memberi contoh aplikasi takal dalam kehidupan.",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Memberi contoh aplikasi takal dalam kehidupan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-017",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "source_title": "Mereka cipta model takal yang berfungsi.",
+      "sp_codes": [
+        "10.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mereka cipta model takal yang berfungsi.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-018",
+      "unit": "u49de9932b492cd8fdedb9f52",
+      "source_title": "Menjelaskan pemerhatian tentang takal melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "10.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjelaskan pemerhatian tentang takal melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-019",
+      "unit": "u51bab31e7e96fab506c21361",
+      "source_title": "Menyenaraikan ahli dalam Sistem Suria melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menyenaraikan ahli dalam Sistem Suria melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-020",
+      "unit": "u51bab31e7e96fab506c21361",
+      "source_title": "Menerangkan planet beredar mengelilingi Matahari mengikut orbit.",
+      "sp_codes": [
+        "9.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Suhu planet dalam Sistem Suria",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-021",
+      "unit": "u51bab31e7e96fab506c21361",
+      "source_title": "Menghubung kait kedudukan planet dari Matahari dengan masa planet beredar mengelilingi Matahari.",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Planet beredar mengelilingi Matahari mengikut orbit",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-022",
+      "unit": "u51bab31e7e96fab506c21361",
+      "source_title": "Menghubung kait kedudukan planet dari Matahari dengan masa planet beredar mengelilingi Matahari.",
+      "sp_codes": [
+        "9.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menghubung kait kedudukan planet dari Matahari dengan masa planet beredar mengelilingi Matahari.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-023",
+      "unit": "u51bab31e7e96fab506c21361",
+      "source_title": "Menjelaskan pemerhatian tentang sistem suria melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjelaskan pemerhatian tentang sistem suria melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-024",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menjelaskan pemerhatian tentang tabiat pemakanan haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "4.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan pemerhatian tentang tabiat pemakanan haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-031",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Mengelas haiwan mengikut tabiat pemakanan.",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "companion_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "proposed_title": "Haiwan — Mengelas haiwan mengikut tabiat pemakanan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-032",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Menjelaskan dengan contoh tabiat pemakanan haiwan herbivor, karnivor dan omnivor.",
+      "sp_codes": [
+        "4.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan dengan contoh tabiat pemakanan haiwan herbivor, karnivor dan omnivor.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-033",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Membuat inferens tentang kumpulan haiwan berdasarkan tabiat pemakanan.",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Haiwan — Membuat inferens tentang kumpulan haiwan berdasarkan tabiat pemakanan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-034",
+      "unit": "u70f0dd69d7bdaca2c755ac69",
+      "source_title": "Haiwan — Membanding dan membezakan kegigian haiwan herbivor, karnivor dan omnivor.",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "companion_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "proposed_title": "Haiwan — Membanding dan membezakan kegigian haiwan herbivor, karnivor dan omnivor.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-025",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menjelaskan pemerhatian tentang pembiakan tumbuhan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menjelaskan pemerhatian tentang pembiakan tumbuhan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-035",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Memberi contoh tumbuhan bagi setiap cara pembiakan.",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Tumbuhan — Memberi contoh tumbuhan bagi setiap cara pembiakan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-036",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menyatakan satu tumbuhan boleh membiak melalui pelbagai cara dengan menjalankan projek.",
+      "sp_codes": [
+        "5.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Kepentingan pembiakan tumbuhan kepada hidupan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-037",
+      "unit": "u0d888f0a71bfec0f95d7c5b3",
+      "source_title": "Tumbuhan — Menaakul kepentingan pembiakan tumbuhan kepada hidupan.",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Projek pembiakan tumbuhan melalui pelbagai cara",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-026",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Mengukur isi padu cecair menggunakan alat dan teknik yang betul.",
+      "sp_codes": [
+        "6.1.5"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Pengukuran — Mengukur isi padu cecair menggunakan alat dan teknik yang betul.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-027",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Menyelesaikan masalah untuk menentukan isi padu pepejal tidak sekata melalui kaedah sesaran air.",
+      "sp_codes": [
+        "6.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Pengukuran — Menyelesaikan masalah untuk menentukan isi padu pepejal tidak sekata melalui kaedah sesaran air.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-028",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Menjelaskan pemerhatian tentang pengukuran luas dan isi padu melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "6.1.7"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Pengukuran — Menjelaskan pemerhatian tentang pengukuran luas dan isi padu melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-038",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Menyatakan unit yang digunakan untuk mengukur luas dan isi padu.",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Pengukuran — Menyatakan unit yang digunakan untuk mengukur luas dan isi padu.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-039",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Mengukur luas permukaan sekata menggunakan petak yang berukuran 1 cm x 1 cm.",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "companion_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "proposed_title": "Pengukuran — Mengukur luas permukaan sekata menggunakan petak yang berukuran 1 cm x 1 cm.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-040",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Mengukur isi padu kotak lohong dengan menggunakan kubus yang berukuran 1 cm x 1 cm x 1 cm.",
+      "sp_codes": [
+        "6.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Anggaran luas permukaan tidak sekata",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-041",
+      "unit": "ud8301ba62bdbfba8f7e3b8f4",
+      "source_title": "Pengukuran — Mengukur isi padu cecair menggunakan alat dan teknik yang betul.",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Isi padu kotak lohong menggunakan kubus unit",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-029",
+      "unit": "ufbda539e1af2ccc4a66947b6",
+      "source_title": "Ketumpatan — Menyelesaikan masalah bagi mengenal pasti kaedah untuk menjadikan air lebih tumpat.",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Ketumpatan — Menyelesaikan masalah bagi mengenal pasti kaedah untuk menjadikan air lebih tumpat.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-030",
+      "unit": "ufbda539e1af2ccc4a66947b6",
+      "source_title": "Ketumpatan — Menjelaskan pemerhatian tentang objek atau bahan yang lebih tumpat dan kurang tumpat daripada air melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "7.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Ketumpatan — Menjelaskan pemerhatian tentang objek atau bahan yang lebih tumpat dan kurang tumpat daripada air melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-042",
+      "unit": "ufbda539e1af2ccc4a66947b6",
+      "source_title": "Ketumpatan — Membuat inferens tentang objek atau bahan yang timbul atau objek yang tenggelam dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y3_13_split_sp_drafts_20261128.json",
+      "companion_blob": "d6a3841aebf27c5bd6366820dc082426a3e9a211",
+      "proposed_title": "Ketumpatan — Membuat inferens tentang objek atau bahan yang timbul atau objek yang tenggelam dengan menjalankan aktiviti.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-043",
+      "unit": "ufbda539e1af2ccc4a66947b6",
+      "source_title": "Ketumpatan — Menyelesaikan masalah bagi mengenal pasti kaedah untuk menjadikan air lebih tumpat.",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Hubungan timbul dan tenggelam dengan ketumpatan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-044",
+      "unit": "u6009a8215e69d23ec75e07ca",
+      "source_title": "Manusia — Menerangkan proses pencernaan.",
+      "sp_codes": [
+        "3.3.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menerangkan proses pencernaan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "SCI-Y3-PDP-045",
+      "unit": "u6009a8215e69d23ec75e07ca",
+      "source_title": "Manusia — Merumus tentang makanan tercerna yang tidak diperlukan oleh badan.",
+      "sp_codes": [
+        "3.3.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Urutan aliran makanan semasa pencernaan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-046",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Memerhati menggunakan deria",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Memerhati menggunakan deria",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "2–3",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-047",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Mengelas berdasarkan ciri sepunya",
+      "sp_codes": [
+        "1.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Mengelas berdasarkan ciri sepunya",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "4–5",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-048",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Mengukur panjang dalam sentimeter",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Mengukur panjang dalam sentimeter",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "6–7",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-049",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Membuat inferens daripada pemerhatian",
+      "sp_codes": [
+        "1.1.4"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Membuat inferens daripada pemerhatian",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "9–10",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-050",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Meramal berdasarkan pola",
+      "sp_codes": [
+        "1.1.5"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Meramal berdasarkan pola",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "11–12",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-051",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Berkomunikasi menggunakan carta palang",
+      "sp_codes": [
+        "1.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Berkomunikasi menggunakan carta palang",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "13–14",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-052",
+      "unit": "ub5eefb53e81b2846bdc87ab5",
+      "source_title": "Mengendali dan melakar spesimen",
+      "sp_codes": [
+        "1.2.1",
+        "1.2.2",
+        "1.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mengendali dan melakar spesimen",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "16–19",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-053",
+      "unit": "ub5eefb53e81b2846bdc87ab5",
+      "source_title": "Membersihkan dan menyimpan alatan sains",
+      "sp_codes": [
+        "1.2.4",
+        "1.2.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Membersihkan dan menyimpan alatan sains",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "20",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "ST3-PDP-054",
+      "unit": "uaa0105dafb10f421d4751be7",
+      "source_title": "Mematuhi peraturan bilik sains",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mematuhi peraturan bilik sains",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "24–27",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-001",
+      "unit": "u3ad6e37021e9f56ab1f76f55",
+      "source_title": "Mesin — Mengenal pasti beban, fulkrum dan daya pada tuas dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Mengenal pasti beban, fulkrum dan daya pada tuas dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-002",
+      "unit": "u3ad6e37021e9f56ab1f76f55",
+      "source_title": "Mesin — Mengitlak hubung kait jarak beban dari fulkrum dengan daya yang diperlukan.",
+      "sp_codes": [
+        "10.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Mengitlak hubung kait jarak beban dari fulkrum dengan daya yang diperlukan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-003",
+      "unit": "u3ad6e37021e9f56ab1f76f55",
+      "source_title": "Mesin — Menjelaskan pemerhatian tentang tuas melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Menjelaskan pemerhatian tentang tuas melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-004",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "source_title": "Mesin — Menjelas dengan contoh jenis dan kegunaan mesin ringkas dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "10.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Menjelas dengan contoh jenis dan kegunaan mesin ringkas dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-005",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "source_title": "Mesin — Menyelesaikan masalah dengan menggunakan dua atau lebih mesin ringkas.",
+      "sp_codes": [
+        "10.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Menyelesaikan masalah dengan menggunakan dua atau lebih mesin ringkas.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-006",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "source_title": "Mesin — Merumuskan maksud mesin kompleks.",
+      "sp_codes": [
+        "10.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Merumuskan maksud mesin kompleks.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-007",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "source_title": "Mesin — Menjelaskan pemerhatian tentang mesin ringkas dan mesin kompleks melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "10.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mesin — Menjelaskan pemerhatian tentang mesin ringkas dan mesin kompleks melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-008",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "source_title": "Tumbuhan — Menyatakan tumbuhan bergerak balas terhadap rangsangan melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyatakan tumbuhan bergerak balas terhadap rangsangan melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-009",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "source_title": "Tumbuhan — Menghubungkait bahagian tumbuhan yang bergerak balas dengan jenis rangsangan.",
+      "sp_codes": [
+        "4.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menghubungkait bahagian tumbuhan yang bergerak balas dengan jenis rangsangan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-010",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "source_title": "Tumbuhan — Membuat kesimpulan bahagian tumbuhan yang bergerak balas terhadap rangsangan dengan menjalankan penyiasatan.",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Membuat kesimpulan bahagian tumbuhan yang bergerak balas terhadap rangsangan dengan menjalankan penyiasatan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-011",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "source_title": "Tumbuhan — Menjelaskan pemerhatian tentang tumbuhan gerak balas terhadap rangsangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menjelaskan pemerhatian tentang tumbuhan gerak balas terhadap rangsangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-012",
+      "unit": "ue987f0aec323582df74cbe52",
+      "source_title": "Tumbuhan — Menyatakan maksud fotosintesis.",
+      "sp_codes": [
+        "4.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyatakan maksud fotosintesis.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-013",
+      "unit": "ue987f0aec323582df74cbe52",
+      "source_title": "Tumbuhan — Menyenaraikan keperluan tumbuhan semasa proses fotosintesis.",
+      "sp_codes": [
+        "4.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyenaraikan keperluan tumbuhan semasa proses fotosintesis.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-014",
+      "unit": "ue987f0aec323582df74cbe52",
+      "source_title": "Tumbuhan — Menyatakan hasil fotosintesis melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "4.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menyatakan hasil fotosintesis melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-015",
+      "unit": "ue987f0aec323582df74cbe52",
+      "source_title": "Tumbuhan — Menaakul kepentingan fotosintesis terhadap hidupan.",
+      "sp_codes": [
+        "4.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menaakul kepentingan fotosintesis terhadap hidupan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-016",
+      "unit": "ue987f0aec323582df74cbe52",
+      "source_title": "Tumbuhan — Menjelaskan pemerhatian tentang fotosintesis melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "4.2.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tumbuhan — Menjelaskan pemerhatian tentang fotosintesis melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-017",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "source_title": "Sifat Cahaya — Menyatakan cahaya bergerak lurus dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menyatakan cahaya bergerak lurus dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-018",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "source_title": "Sifat Cahaya — Membanding dan membezakan bayang-bayang yang terhasil apabila cahaya dihalang oleh objek lutsinar, lutcahaya dan legap dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "5.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Sifat Cahaya — Membanding dan membezakan bayang-bayang yang terhasil apabila cahaya dihalang oleh objek lutsinar, lutcahaya dan legap dengan menjalankan aktiviti.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-019",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "source_title": "Sifat Cahaya — Mengeksperimen untuk menentukan faktor yang mempengaruhi saiz dan bentuk bayang-bayang.",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Mengeksperimen untuk menentukan faktor yang mempengaruhi saiz dan bentuk bayang-bayang.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-020",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "source_title": "Sifat Cahaya — Menjelaskan pemerhatian tentang cahaya bergerak lurus melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menjelaskan pemerhatian tentang cahaya bergerak lurus melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-021",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "source_title": "Sifat Cahaya — Menyatakan cahaya boleh dipantulkan dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "5.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menyatakan cahaya boleh dipantulkan dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-022",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "source_title": "Sifat Cahaya — Memerihalkan kegunaan pantulan cahaya dalam kehidupan harian.",
+      "sp_codes": [
+        "5.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Memerihalkan kegunaan pantulan cahaya dalam kehidupan harian.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-023",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "source_title": "Sifat Cahaya — Melukis gambar rajah sinar yang menunjukkan pantulan cahaya pada cermin.",
+      "sp_codes": [
+        "5.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Melukis gambar rajah sinar yang menunjukkan pantulan cahaya pada cermin.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-024",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "source_title": "Sifat Cahaya — Menjelaskan pemerhatian tentang pantulan cahaya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "5.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menjelaskan pemerhatian tentang pantulan cahaya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-025",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "source_title": "Sifat Cahaya — Menyatakan cahaya boleh dibiaskan melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "5.3.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menyatakan cahaya boleh dibiaskan melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-026",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "source_title": "Sifat Cahaya — Menjelas melalui contoh cahaya boleh dibiaskan dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "5.3.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menjelas melalui contoh cahaya boleh dibiaskan dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-078",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "source_title": "Sifat Cahaya — Memerihalkan pembentukan pelangi dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "5.3.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Memerihalkan pembentukan pelangi dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-079",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "source_title": "Sifat Cahaya — Menjelaskan pemerhatian tentang pembiasan cahaya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "5.3.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Sifat Cahaya — Menjelaskan pemerhatian tentang pembiasan cahaya melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-027",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Menyatakan Bumi berputar pada paksinya dan pada masa yang sama beredar mengikut orbitnya mengelilingi Matahari.",
+      "sp_codes": [
+        "9.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menyatakan Bumi berputar pada paksinya dan pada masa yang sama beredar mengikut orbitnya mengelilingi Matahari.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-028",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Memerihalkan putaran dan peredaran Bumi dari aspek arah dan tempoh.",
+      "sp_codes": [
+        "9.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Memerihalkan putaran dan peredaran Bumi dari aspek arah dan tempoh.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-029",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Memerihalkan kesan putaran Bumi pada paksinya dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "9.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Memerihalkan kesan putaran Bumi pada paksinya dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-030",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "source_title": "Bumi — Menjelaskan pemerhatian tentang putaran dan peredaran Bumi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "9.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menjelaskan pemerhatian tentang putaran dan peredaran Bumi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-031",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "source_title": "Bunyi — Menyatakan bunyi dihasilkan oleh getaran dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bunyi — Menyatakan bunyi dihasilkan oleh getaran dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-032",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "source_title": "Bunyi — Memerihalkan bunyi bergerak ke semua arah.",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bunyi — Memerihalkan bunyi bergerak ke semua arah.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-033",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "source_title": "Bunyi — Memberi contoh fenomena dalam kehidupan harian yang menunjukkan bunyi boleh dipantulkan.",
+      "sp_codes": [
+        "6.1.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Bunyi — Memberi contoh fenomena dalam kehidupan harian yang menunjukkan bunyi boleh dipantulkan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-034",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "source_title": "Bunyi — Memerihalkan bunyi yang berfaedah dan bunyi yang memudaratkan dalam kehidupan harian.",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bunyi — Memerihalkan bunyi yang berfaedah dan bunyi yang memudaratkan dalam kehidupan harian.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-035",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "source_title": "Bunyi — Menjana idea untuk menyelesaikan masalah bagi mengurangkan pencemaran bunyi.",
+      "sp_codes": [
+        "6.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bunyi — Menjana idea untuk menyelesaikan masalah bagi mengurangkan pencemaran bunyi.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-036",
+      "unit": "u6a1031d240be65fc05053830",
+      "source_title": "Tenaga — Menyatakan maksud tenaga.",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menyatakan maksud tenaga.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-037",
+      "unit": "u6a1031d240be65fc05053830",
+      "source_title": "Tenaga — Memerihalkan pelbagai sumber tenaga melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Memerihalkan pelbagai sumber tenaga melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-038",
+      "unit": "u6a1031d240be65fc05053830",
+      "source_title": "Tenaga — Menjelaskan dengan contoh pelbagai bentuk tenaga.",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menjelaskan dengan contoh pelbagai bentuk tenaga.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-039",
+      "unit": "u6a1031d240be65fc05053830",
+      "source_title": "Tenaga — Menjelaskan melalui contoh perubahan bentuk tenaga dalam kehidupan seharian.",
+      "sp_codes": [
+        "7.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menjelaskan melalui contoh perubahan bentuk tenaga dalam kehidupan seharian.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-040",
+      "unit": "u6a1031d240be65fc05053830",
+      "source_title": "Tenaga — Mengitlak tenaga tidak boleh dicipta dan tidak boleh dimusnahkan tetapi boleh berubah bentuk.",
+      "sp_codes": [
+        "7.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Mengitlak tenaga tidak boleh dicipta dan tidak boleh dimusnahkan tetapi boleh berubah bentuk.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-041",
+      "unit": "u6a1031d240be65fc05053830",
+      "source_title": "Tenaga — Menjelaskan pemerhatian tentang sumber tenaga dan bentuk tenaga melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "7.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menjelaskan pemerhatian tentang sumber tenaga dan bentuk tenaga melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-042",
+      "unit": "u9b4f1a90be3123725197ed8a",
+      "source_title": "Tenaga — Menjelaskan dengan contoh sumber tenaga boleh dibaharui dan tenaga tidak boleh dibaharui melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "7.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menjelaskan dengan contoh sumber tenaga boleh dibaharui dan tenaga tidak boleh dibaharui melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-043",
+      "unit": "u9b4f1a90be3123725197ed8a",
+      "source_title": "Tenaga — Menjana idea kepentingan penggunaan sumber tenaga secara berhemah.",
+      "sp_codes": [
+        "7.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menjana idea kepentingan penggunaan sumber tenaga secara berhemah.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-044",
+      "unit": "u9b4f1a90be3123725197ed8a",
+      "source_title": "Tenaga — Menjelaskan pemerhatian tentang sumber tenaga boleh dibaharui dan sumber tenaga tidak boleh dibaharui melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "7.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Tenaga — Menjelaskan pemerhatian tentang sumber tenaga boleh dibaharui dan sumber tenaga tidak boleh dibaharui melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-045",
+      "unit": "u98c3ff16bdad337f9d163bd5",
+      "source_title": "Bahan — Menjelaskan melalui contoh sumber asas bagi bahan yang digunakan untuk membuat objek.",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bahan — Menjelaskan melalui contoh sumber asas bagi bahan yang digunakan untuk membuat objek.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-046",
+      "unit": "u98c3ff16bdad337f9d163bd5",
+      "source_title": "Bahan — Mengelaskan objek berdasarkan sumber asasnya.",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y4_20c_split_sp_drafts_20261128.json",
+      "companion_blob": "eee7c40b4f07440b712135cd142597e76f5c7984",
+      "proposed_title": "Bahan — Mengelaskan objek berdasarkan sumber asasnya.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-047",
+      "unit": "u98c3ff16bdad337f9d163bd5",
+      "source_title": "Bahan — Menjelaskan pemerhatian tentang sumber asas bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bahan — Menjelaskan pemerhatian tentang sumber asas bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-048",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "source_title": "Bahan — Memerihalkan sifat bahan dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "8.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bahan — Memerihalkan sifat bahan dengan menjalankan aktiviti.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-049",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "source_title": "Bahan — Mereka cipta objek dengan mengaplikasikan pengetahuan tentang sifat bahan.",
+      "sp_codes": [
+        "8.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bahan — Mereka cipta objek dengan mengaplikasikan pengetahuan tentang sifat bahan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-050",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "source_title": "Bahan — Menaakul pemilihan jenis bahan yang digunakan dalam mereka cipta objek.",
+      "sp_codes": [
+        "8.2.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bahan — Menaakul pemilihan jenis bahan yang digunakan dalam mereka cipta objek.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-051",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "source_title": "Bahan — Menjelaskan pemerhatian tentang sifat bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "8.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bahan — Menjelaskan pemerhatian tentang sifat bahan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-052",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Memerihalkan daya tarikan graviti bumi berdasarkan pemerhatian dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Memerihalkan daya tarikan graviti bumi berdasarkan pemerhatian dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-053",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Mengitlak bahawa semua objek di Bumi boleh berada pada kedudukannya dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "9.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Mengitlak bahawa semua objek di Bumi boleh berada pada kedudukannya dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-054",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "source_title": "Bumi — Menjelaskan pemerhatian tentang tarikan graviti bumi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Bumi — Menjelaskan pemerhatian tentang tarikan graviti bumi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-055",
+      "unit": "u4f152d78897006d55f31a040",
+      "source_title": "Manusia — Mengenal pasti organ yang terlibat dalam proses pernafasan.",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Mengenal pasti organ yang terlibat dalam proses pernafasan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-056",
+      "unit": "u4f152d78897006d55f31a040",
+      "source_title": "Manusia — Memerihalkan proses pernafasan dari aspek laluan udara dan pertukaran gas yang berlaku di peparu melalui pemerhatian menerusi pelbagai media.",
+      "sp_codes": [
+        "2.1.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Memerihalkan proses pernafasan dari aspek laluan udara dan pertukaran gas yang berlaku di peparu melalui pemerhatian menerusi pelbagai media.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-057",
+      "unit": "u4f152d78897006d55f31a040",
+      "source_title": "Manusia — Membezakan kandungan oksigen dan karbon dioksida semasa menarik dan menghembus nafas.",
+      "sp_codes": [
+        "2.1.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_41_exact_scope_drafts_20261128.json",
+      "companion_blob": "1e4b6db48529f75162e96043500ec23fd13ce5ea",
+      "proposed_title": "Manusia — Membezakan kandungan oksigen dan karbon dioksida semasa menarik dan menghembus nafas.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-058",
+      "unit": "u4f152d78897006d55f31a040",
+      "source_title": "Manusia — Memerihalkan pergerakan dada semasa menarik dan menghembus nafas dengan menjalankan aktiviti.",
+      "sp_codes": [
+        "2.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Memerihalkan pergerakan dada semasa menarik dan menghembus nafas dengan menjalankan aktiviti.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-059",
+      "unit": "u4f152d78897006d55f31a040",
+      "source_title": "Manusia — Mengitlak bahawa kadar pernafasan bergantung kepada jenis aktiviti yang dilakukan.",
+      "sp_codes": [
+        "2.1.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Mengitlak bahawa kadar pernafasan bergantung kepada jenis aktiviti yang dilakukan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-060",
+      "unit": "u4f152d78897006d55f31a040",
+      "source_title": "Manusia — Menjelaskan pemerhatian tentang proses pernafasan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "2.1.6"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menjelaskan pemerhatian tentang proses pernafasan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-061",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "source_title": "Manusia — Menyatakan maksud perkumuhan dan penyahtinjaan.",
+      "sp_codes": [
+        "2.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menyatakan maksud perkumuhan dan penyahtinjaan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-062",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "source_title": "Manusia — Mengenal pasti organ dan hasil bagi perkumuhan.",
+      "sp_codes": [
+        "2.2.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Mengenal pasti organ dan hasil bagi perkumuhan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-063",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "source_title": "Manusia — Membuat inferens kepentingan penyingkiran hasil perkumuhan dan hasil penyahtinjaan.",
+      "sp_codes": [
+        "2.2.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y4_20c_split_sp_drafts_20261128.json",
+      "companion_blob": "eee7c40b4f07440b712135cd142597e76f5c7984",
+      "proposed_title": "Manusia — Membuat inferens kepentingan penyingkiran hasil perkumuhan dan hasil penyahtinjaan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-064",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "source_title": "Manusia — Menjelaskan pemerhatian tentang perkumuhan dan penyahtinjaan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "2.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menjelaskan pemerhatian tentang perkumuhan dan penyahtinjaan manusia melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-065",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "source_title": "Manusia — Menyatakan manusia bergerak balas apabila organ deria menerima rangsangan.",
+      "sp_codes": [
+        "2.3.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menyatakan manusia bergerak balas apabila organ deria menerima rangsangan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-066",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "source_title": "Manusia — Menjelas dengan contoh gerak balas manusia terhadap rangsangan dalam kehidupan harian.",
+      "sp_codes": [
+        "2.3.2"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menjelas dengan contoh gerak balas manusia terhadap rangsangan dalam kehidupan harian.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-067",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "source_title": "Manusia — Membuat inferens tentang kepentingan gerak balas manusia terhadap rangsangan.",
+      "sp_codes": [
+        "2.3.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "companion_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "proposed_title": "Manusia — Membuat inferens tentang kepentingan gerak balas manusia terhadap rangsangan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-068",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "source_title": "Manusia — Memerihalkan tabiat yang mengganggu proses gerak balas manusia terhadap rangsangan.",
+      "sp_codes": [
+        "2.3.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Memerihalkan tabiat yang mengganggu proses gerak balas manusia terhadap rangsangan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-069",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "source_title": "Manusia — Menjelaskan pemerhatian tentang manusia bergerak balas terhadap rangsangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "2.3.5"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Manusia — Menjelaskan pemerhatian tentang manusia bergerak balas terhadap rangsangan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-070",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "source_title": "Haiwan — Mengenal pasti organ pernafasan haiwan.",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Mengenal pasti organ pernafasan haiwan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-071",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "source_title": "Haiwan — Mengelaskan haiwan berdasarkan organ pernafasan.",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "companion_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "proposed_title": "Haiwan — Mengelaskan haiwan berdasarkan organ pernafasan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-072",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "source_title": "Haiwan — Mengitlak terdapat haiwan yang mempunyai lebih daripada satu organ pernafasan.",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Mengitlak terdapat haiwan yang mempunyai lebih daripada satu organ pernafasan.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-073",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "source_title": "Haiwan — Menjelaskan pemerhatian tentang organ pernafasan haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "3.1.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan pemerhatian tentang organ pernafasan haiwan melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-074",
+      "unit": "uebff043f8e995a13a17ec0c9",
+      "source_title": "Haiwan — Menyatakan maksud haiwan vertebrata dan invertebrata.",
+      "sp_codes": [
+        "3.2.1"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menyatakan maksud haiwan vertebrata dan invertebrata.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-075",
+      "unit": "uebff043f8e995a13a17ec0c9",
+      "source_title": "Haiwan — Memberi contoh haiwan vertebrata dan invertebrata.",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "companion_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "proposed_title": "Haiwan — Memberi contoh haiwan vertebrata dan invertebrata.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-076",
+      "unit": "uebff043f8e995a13a17ec0c9",
+      "source_title": "Haiwan — Mengelaskan haiwan vertebrata berdasarkan ciri khusus bagi mamalia, reptilia, amfibia, burung dan ikan.",
+      "sp_codes": [
+        "3.2.3"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y4_11d_split_sp_drafts_20261128.json",
+      "companion_blob": "ea2c6e1bf10a8973b113291a12e460a19dbbdcfb",
+      "proposed_title": "Haiwan — Mengelaskan haiwan vertebrata berdasarkan ciri khusus bagi mamalia, reptilia, amfibia, burung dan ikan.",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-077",
+      "unit": "uebff043f8e995a13a17ec0c9",
+      "source_title": "Haiwan — Menjelaskan pemerhatian tentang haiwan vertebrata melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "sp_codes": [
+        "3.2.4"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Haiwan — Menjelaskan pemerhatian tentang haiwan vertebrata melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+      "closure_pending": true,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "ST4-PDP-080",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Memerhati, mengelas dan menimbang bahan",
+      "sp_codes": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.3"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Memerhati, mengelas dan menimbang bahan",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "2–4",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "ST4-PDP-081",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Membina inferens dan ramalan daripada pemerhatian",
+      "sp_codes": [
+        "1.1.4",
+        "1.1.5",
+        "1.1.6"
+      ],
+      "ordinary_action": "PRESERVE_EXISTING_VERIFY",
+      "companion_path": "audits/rph_5p_science_y2_y3_y4_opening_22_drafts_20261128.json",
+      "companion_blob": "b19678359f7e4b67f8bddd327e6a9c98be8d3de4",
+      "proposed_title": "Membina inferens dan ramalan daripada pemerhatian",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "3–5",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "ST4-PDP-082",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Menyusun perubahan dan mentafsir data",
+      "sp_codes": [
+        "1.1.7",
+        "1.1.8"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menyusun perubahan dan mentafsir data",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "6–9",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "ST4-PDP-083",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Menetapkan definisi secara operasi",
+      "sp_codes": [
+        "1.1.9"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menetapkan definisi secara operasi",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "10–11",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "ST4-PDP-084",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Mengawal pemboleh ubah dan membina hipotesis",
+      "sp_codes": [
+        "1.1.10",
+        "1.1.11"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Mengawal pemboleh ubah dan membina hipotesis",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "12–15",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "ST4-PDP-085",
+      "unit": "u8f44fc48bea58f1f32e125fc",
+      "source_title": "Menjalankan eksperimen pelarutan gula",
+      "sp_codes": [
+        "1.1.12"
+      ],
+      "ordinary_action": "REVIEW_PROPOSED_REPAIR",
+      "companion_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+      "companion_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "proposed_title": "Menjalankan eksperimen pelarutan gula",
+      "closure_pending": false,
+      "reference_discrepancy": false,
+      "minutes": null,
+      "textbook_pages_reference": "16–19",
+      "ready": false
+    }
+  ]
+}

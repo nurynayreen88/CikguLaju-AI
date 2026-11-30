@@ -1,0 +1,61 @@
+{
+  "status": "DRAFT_REFERENCE_DISCREPANCY_RESOLUTION",
+  "year": 2,
+  "lesson_id": "SCI-Y2-PDP-048",
+  "unit": "ua1c0fa011a93a40f94a4fa4d",
+  "curriculum": "KSSR SK",
+  "sk": "10.1 Set binaan",
+  "sp_code": "10.1.6",
+  "source_discrepancy": {
+    "dskp_printed_page": 61,
+    "dskp_url": "https://asiemodel.net/wp-content/uploads/2022/08/08-DSKP-KSSR-SEMAKAN-2017-SAINS-TAHUN-2-v2.pdf",
+    "dskp_text_keyword": "campuran",
+    "dpk_2_printed_page": 9,
+    "dpk_2_url": "https://www.tcer.my/wp-content/uploads/2021/01/Dokumen-Penjajaran-Kurikulum-2.0-KSSR-Semakan-2017-Sains-Tahun-2.pdf",
+    "dpk_2_text": "Menjelaskan pemerhatian tentang set binaan melalui lakaran, TMK, penulisan atau lisan.",
+    "visual_verification": false,
+    "note": "Text extraction supports scope correction; DSKP screenshot returned 403 and DPK screenshot was blank. No official erratum confirmed. DPK 2.0 is evidence, not DPK Edisi 3."
+  },
+  "proposed_title": "Komunikasi tentang set binaan",
+  "objective": "Menjelaskan pemerhatian tentang satu model binaan melalui lakaran berlabel atau penerangan lisan.",
+  "criterion": "Murid mengenal pasti sekurang-kurangnya tiga komponen model dan menerangkan satu fungsi binaan berdasarkan pemerhatian.",
+  "ordinary_rph_proposal": {
+    "set_induksi": "Guru menunjukkan model jambatan daripada set binaan dan meminta murid mengenal pasti bahagian yang dapat dilihat.",
+    "aktiviti_utama": [
+      {
+        "title": "Aktiviti 1 — Pemerhatian model",
+        "text": "Murid memerhati model sedia ada dan memilih tiga komponen yang dapat dikenal pasti."
+      },
+      {
+        "title": "Aktiviti 2 — Lakaran berlabel",
+        "text": "Murid melakar model dan melabel tiga komponen; guru membimbing penerangan fungsi model."
+      },
+      {
+        "title": "Aktiviti 3 — Perkongsian",
+        "text": "Murid menerangkan lakaran kepada pasangan dan menyemak label berdasarkan model sebenar."
+      }
+    ],
+    "penilaian": "Guru menyemak tiga komponen dan satu penerangan fungsi berdasarkan model.",
+    "penutup": "Murid menyatakan satu pemerhatian yang disokong oleh model."
+  },
+  "phases": {
+    "engagement": "Guru menunjukkan dua model binaan dan meminta murid menyatakan satu perbezaan yang dapat dilihat.",
+    "exploration": "Murid memilih satu model, memerhati sambungan dan mengenal pasti tiga komponen menggunakan kad gambar.",
+    "explanation": "Murid menerangkan bagaimana komponen membentuk model; guru membimbing penggunaan istilah dan fungsi yang tepat.",
+    "elaboration": "Murid menghasilkan lakaran berlabel model pilihan dan menerangkan fungsinya kepada pasangan.",
+    "evaluation": "Guru menyemak tiga label komponen dan satu penerangan fungsi berdasarkan pemerhatian."
+  },
+  "support": {
+    "bbm": "Model set binaan sedia ada, kad komponen, kertas dan pensel",
+    "pak21": "Perkongsian pasangan",
+    "emk": "Kreativiti, ketelitian dan keselamatan",
+    "pemulihan": "Gunakan lakaran separa lengkap dan tiga label pilihan.",
+    "pengayaan": "Bandingkan fungsi dua model menggunakan bukti pemerhatian."
+  },
+  "reflection": "",
+  "minutes": null,
+  "textbook_pages": null,
+  "academic_approved": false,
+  "ready": false,
+  "release": false
+}
