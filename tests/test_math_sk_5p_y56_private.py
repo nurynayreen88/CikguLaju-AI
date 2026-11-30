@@ -37,9 +37,11 @@ class PrivateBankTest(unittest.TestCase):
         for lesson in sorted(bank.IDS):
             source,base,item=bank.candidate(lesson)
             source2,revised,item2=bank.revised_candidate(lesson)
-            self.assertEqual(source,source2)
+            self.assertEqual({k:v for k,v in source.items() if k!="objective"},{k:v for k,v in source2.items() if k!="objective"})
+            self.assertEqual(source2["objective"],bank.measurable_objectives()[lesson]["revised"])
+            self.assertNotEqual(source["objective"],source2["objective"])
             self.assertEqual(item,item2)
-            self.assertEqual(base["source_sha256"],revised["source_sha256"])
+            self.assertNotEqual(base["source_sha256"],revised["source_sha256"])
             self.assertEqual(base["phases"]["evaluation"],revised["phases"]["evaluation"])
             for phase,original in base["phases"].items():
                 edit=edits.get((lesson,phase))
