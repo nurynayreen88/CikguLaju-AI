@@ -1,5 +1,6 @@
 """Regression for isolated Y5/Y6 adapter; no real account or debit."""
 import json
+import hashlib
 import os
 from io import BytesIO
 from pathlib import Path
@@ -23,7 +24,10 @@ class PrivateBankTest(unittest.TestCase):
         for lesson in sorted(bank.IDS):
             source,companion,item=bank.candidate(lesson)
             if expected:
-                self.assertEqual(companion["source_sha256"],expected[lesson]["source_sha256"],lesson)
+                _,rendered,_=bank.revised_candidate(lesson)
+                self.assertEqual(rendered["source_sha256"],expected[lesson]["source_sha256"],lesson)
+                phase_hash=hashlib.sha256(json.dumps(rendered["phases"],ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+                self.assertEqual(phase_hash,expected[lesson]["phase_sha256"],lesson)
                 self.assertEqual(item["sp_codes"],expected[lesson]["sp_codes"],lesson)
             self.assertFalse(item["ready"])
             self.assertFalse(is_released(item["year"],lesson))
@@ -37,12 +41,16 @@ class PrivateBankTest(unittest.TestCase):
         for lesson in sorted(bank.IDS):
             source,base,item=bank.candidate(lesson)
             source2,revised,item2=bank.revised_candidate(lesson)
-            self.assertEqual({k:v for k,v in source.items() if k!="objective"},{k:v for k,v in source2.items() if k!="objective"})
+            alignment=bank.alignment_overlay().get(lesson)
+            expected=dict(source,objective=bank.measurable_objectives()[lesson]["revised"])
+            if alignment and alignment["field"]=="success_criteria":
+                self.assertEqual(source["criteria"],alignment["original"])
+                expected["criteria"]=alignment["proposed"]
+            self.assertEqual(source2,expected)
             self.assertEqual(source2["objective"],bank.measurable_objectives()[lesson]["revised"])
             self.assertNotEqual(source["objective"],source2["objective"])
             self.assertEqual(item,item2)
             self.assertNotEqual(base["source_sha256"],revised["source_sha256"])
-            self.assertEqual(base["phases"]["evaluation"],revised["phases"]["evaluation"])
             for phase,original in base["phases"].items():
                 edit=edits.get((lesson,phase))
                 if edit:
@@ -50,9 +58,30 @@ class PrivateBankTest(unittest.TestCase):
                     self.assertTrue(revised["phases"][phase].endswith(edit["revised"]))
                     self.assertNotEqual(original,revised["phases"][phase])
                     changed.add(lesson)
+                elif alignment and alignment["field"]==phase:
+                    self.assertTrue(original.endswith(alignment["original"]))
+                    self.assertTrue(revised["phases"][phase].endswith(alignment["proposed"]))
+                    self.assertEqual(original.split(" minit) ",1)[0],revised["phases"][phase].split(" minit) ",1)[0])
                 else:
                     self.assertEqual(original,revised["phases"][phase])
         self.assertEqual(len(changed),21)
+
+    def test_alignment_overlay_six_word_pdf(self):
+        edits=bank.alignment_overlay()
+        self.assertEqual(len(edits),6)
+        for lesson,edit in edits.items():
+            source,companion,item=bank.revised_candidate(lesson)
+            self.assertFalse(item["ready"])
+            teacher={"teacher_class":"Amanah","reflection_mode":"manual","reflection":"Semak hasil murid."}
+            word=Document(BytesIO(bank.render_private(lesson,"word",teacher)))
+            texts=" ".join(c.text for t in word.tables for row in t.rows for c in row.cells)
+            self.assertIn(edit["proposed"],texts)
+            with fitz.open(stream=bank.render_private(lesson,"pdf",teacher),filetype="pdf") as doc:
+                self.assertEqual(len(doc),1)
+                import unicodedata
+                norm=lambda x:" ".join(unicodedata.normalize("NFKC",x).split())
+                self.assertIn(norm(edit["proposed"]),norm(doc[0].get_text()))
+            self.assertFalse(is_released(item["year"],lesson))
 
     def test_reviewed_teacher_evidence(self):
         reviews=bank.evidence_overlay()
