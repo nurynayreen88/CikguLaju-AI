@@ -1,0 +1,891 @@
+{
+  "status": "HOLD",
+  "subject": "Bahasa Inggeris SK",
+  "pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+  "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf",
+  "standards": {
+    "1.1.1": {
+      "pdf_page": 37,
+      "statement": "Recognise a limited range of high-frequency target language phonemes.",
+      "activity": "Listen to a model and point to the picture with the target sound."
+    },
+    "2.1.1": {
+      "pdf_page": 43,
+      "statement": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+      "activity": "Use picture prompts to share short phrases about yourself."
+    },
+    "3.1.1": {
+      "pdf_page": 47,
+      "statement": "Recognise the shapes of the letters in the alphabet.",
+      "activity": "Match letter shapes and identify the letter among look-alikes."
+    },
+    "4.1.1": {
+      "pdf_page": 53,
+      "statement": "Prewriting skill: Demonstrate fine motor control with appropriate posture and pencil hold grip while drawing lines and patterns.",
+      "activity": "Trace and draw a line pattern with suitable posture and pencil grip."
+    },
+    "3.1.2": {
+      "pdf_page": 47,
+      "statement": "Recognise and sound out with support initial, medial and final sounds in a word.",
+      "activity": "Sound out and locate the target sound in a short word."
+    },
+    "4.1.2": {
+      "pdf_page": 53,
+      "statement": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
+      "activity": "Form, copy and space letters or familiar words on a ruled strip."
+    },
+    "1.2.1": {
+      "pdf_page": 37,
+      "statement": "Recognise words, names and numbers that they already know in short, simple recordings, delivered very slowly and clearly.",
+      "activity": "Identify familiar names, words or numbers in a short recording or live model."
+    },
+    "3.1.3": {
+      "pdf_page": 47,
+      "statement": "Blend phonemes (CVC, CCVC).",
+      "activity": "Blend a row of phoneme cards to read a CVC or CCVC word."
+    },
+    "2.2.1": {
+      "pdf_page": 43,
+      "statement": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+      "activity": "Practise basic greetings, thanks and apologising in a paired exchange."
+    },
+    "3.1.4": {
+      "pdf_page": 47,
+      "statement": "Segment phonemes (CVC, CCVC).",
+      "activity": "Move one counter for each phoneme in a CVC or CCVC word."
+    },
+    "4.2.1": {
+      "pdf_page": 53,
+      "statement": "Use capital letters in personal and place names.",
+      "activity": "Edit capitals in personal names or names of places."
+    },
+    "1.2.2": {
+      "pdf_page": 37,
+      "statement": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+      "activity": "Follow a slow one-step classroom instruction and show the action."
+    },
+    "3.2.1": {
+      "pdf_page": 47,
+      "statement": "Find information about places, times and prices on posters, flyers and notices.",
+      "activity": "Find a place, time or price on an illustrated notice, flyer or poster."
+    },
+    "2.2.2": {
+      "pdf_page": 43,
+      "statement": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
+      "activity": "Ask a partner a simple question about a routine and report their answer."
+    },
+    "4.2.2": {
+      "pdf_page": 53,
+      "statement": "Spell familiar high-frequency words.",
+      "activity": "Build and check familiar spellings using a look-cover-write check."
+    },
+    "3.2.2": {
+      "pdf_page": 47,
+      "statement": "Understand the simplest informational material with illustrations.",
+      "activity": "Use an illustration to answer a question about an information card."
+    },
+    "1.2.3": {
+      "pdf_page": 37,
+      "statement": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+      "activity": "Choose a picture or short response after hearing a supported question."
+    },
+    "3.2.3": {
+      "pdf_page": 47,
+      "statement": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
+      "activity": "Read a simple invitation and identify its event."
+    },
+    "4.2.3": {
+      "pdf_page": 53,
+      "statement": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+      "activity": "Write a one-clause message using a supported sentence frame."
+    },
+    "2.4.1": {
+      "pdf_page": 43,
+      "statement": "Indicate with simple words or gestures that they do not understand.",
+      "activity": "Use a gesture or a simple phrase to show that you need help understanding."
+    },
+    "3.3.1": {
+      "pdf_page": 48,
+      "statement": "Deduce the meaning of a word from an accompanying picture or icon.",
+      "activity": "Use a nearby icon or picture to infer the meaning of a word."
+    },
+    "1.3.1": {
+      "pdf_page": 38,
+      "statement": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+      "activity": "Use a picture or gesture to infer one unfamiliar word."
+    },
+    "4.3.3": {
+      "pdf_page": 54,
+      "statement": "Convey basic personal information in short phrases and sentences.",
+      "activity": "Write basic personal information on a short profile card."
+    },
+    "3.3.2": {
+      "pdf_page": 48,
+      "statement": "Use a simple picture dictionary to find, list and categorise words.",
+      "activity": "Find a word in a picture dictionary and group it by category."
+    }
+  },
+  "calendar": {
+    "A": [
+      {
+        "from": "2027-01-04",
+        "until": "2027-01-07",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-10",
+        "until": "2027-01-14",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-17",
+        "until": "2027-01-21",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-24",
+        "until": "2027-01-28",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-31",
+        "until": "2027-02-04",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-14",
+        "until": "2027-02-18",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-21",
+        "until": "2027-02-25",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-28",
+        "until": "2027-03-04",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-15",
+        "until": "2027-03-18",
+        "standards": [
+          "1.2.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-21",
+        "until": "2027-03-25",
+        "standards": [
+          "1.2.1",
+          "2.1.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-28",
+        "until": "2027-04-01",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-04",
+        "until": "2027-04-08",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-11",
+        "until": "2027-04-15",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-18",
+        "until": "2027-04-22",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-04-25",
+        "until": "2027-04-29",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-05-02",
+        "until": "2027-05-06",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-05-09",
+        "until": "2027-05-13",
+        "standards": [
+          "1.2.2",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-06-06",
+        "until": "2027-06-10",
+        "standards": [
+          "1.2.2",
+          "2.2.1",
+          "3.2.1",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-06-13",
+        "until": "2027-06-17",
+        "standards": [
+          "1.2.2",
+          "2.2.1",
+          "3.2.1",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-06-20",
+        "until": "2027-06-24",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-06-27",
+        "until": "2027-07-01",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-04",
+        "until": "2027-07-08",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-11",
+        "until": "2027-07-15",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-18",
+        "until": "2027-07-22",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-25",
+        "until": "2027-07-29",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-08-01",
+        "until": "2027-08-05",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-08-08",
+        "until": "2027-08-12",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-08-15",
+        "until": "2027-08-19",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-08-22",
+        "until": "2027-08-26",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-05",
+        "until": "2027-09-09",
+        "standards": [
+          "1.2.3",
+          "2.4.1",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-12",
+        "until": "2027-09-16",
+        "standards": [
+          "1.2.3",
+          "2.4.1",
+          "3.3.1",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-19",
+        "until": "2027-09-23",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.1",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-26",
+        "until": "2027-09-30",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.1",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-03",
+        "until": "2027-10-07",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.1",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-10",
+        "until": "2027-10-14",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-17",
+        "until": "2027-10-21",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-24",
+        "until": "2027-10-26",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2"
+        ]
+      },
+      {
+        "from": "2027-10-31",
+        "until": "2027-11-04",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2",
+          "4.3.3"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "from": "2027-01-04",
+        "until": "2027-01-08",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-11",
+        "until": "2027-01-15",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-18",
+        "until": "2027-01-22",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-25",
+        "until": "2027-01-29",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-01",
+        "until": "2027-02-05",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.1",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-15",
+        "until": "2027-02-19",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-22",
+        "until": "2027-02-26",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-01",
+        "until": "2027-03-05",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-15",
+        "until": "2027-03-19",
+        "standards": [
+          "1.2.1",
+          "2.1.1",
+          "3.1.2",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-22",
+        "until": "2027-03-26",
+        "standards": [
+          "1.2.1",
+          "2.1.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-29",
+        "until": "2027-04-02",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-05",
+        "until": "2027-04-09",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-12",
+        "until": "2027-04-16",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.3",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-19",
+        "until": "2027-04-23",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-04-26",
+        "until": "2027-04-30",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-05-03",
+        "until": "2027-05-07",
+        "standards": [
+          "1.2.1",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-05-10",
+        "until": "2027-05-14",
+        "standards": [
+          "1.2.2",
+          "2.2.1",
+          "3.1.4",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-06-07",
+        "until": "2027-06-11",
+        "standards": [
+          "1.2.2",
+          "2.2.1",
+          "3.2.1",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-06-14",
+        "until": "2027-06-18",
+        "standards": [
+          "1.2.2",
+          "2.2.1",
+          "3.2.1",
+          "4.2.1"
+        ]
+      },
+      {
+        "from": "2027-06-21",
+        "until": "2027-06-25",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-06-28",
+        "until": "2027-07-02",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-05",
+        "until": "2027-07-09",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-12",
+        "until": "2027-07-16",
+        "standards": [
+          "1.2.2",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-19",
+        "until": "2027-07-23",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-07-26",
+        "until": "2027-07-30",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-08-02",
+        "until": "2027-08-06",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.2",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-08-09",
+        "until": "2027-08-13",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-08-16",
+        "until": "2027-08-20",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-08-23",
+        "until": "2027-08-27",
+        "standards": [
+          "1.2.3",
+          "2.2.2",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-06",
+        "until": "2027-09-10",
+        "standards": [
+          "1.2.3",
+          "2.4.1",
+          "3.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-13",
+        "until": "2027-09-17",
+        "standards": [
+          "1.2.3",
+          "2.4.1",
+          "3.3.1",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-20",
+        "until": "2027-09-24",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.1",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-09-27",
+        "until": "2027-10-01",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.1",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-04",
+        "until": "2027-10-08",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.1",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-11",
+        "until": "2027-10-15",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-18",
+        "until": "2027-10-22",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-25",
+        "until": "2027-10-26",
+        "standards": [
+          "1.3.1",
+          "2.4.1"
+        ]
+      },
+      {
+        "from": "2027-11-01",
+        "until": "2027-11-05",
+        "standards": [
+          "1.3.1",
+          "2.4.1",
+          "3.3.2",
+          "4.3.3"
+        ]
+      }
+    ]
+  }
+}
