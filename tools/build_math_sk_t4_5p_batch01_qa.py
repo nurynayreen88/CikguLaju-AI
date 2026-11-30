@@ -4,6 +4,9 @@ from pathlib import Path
 from docx import Document
 from io import BytesIO
 from web.rph_5p_v5_layout import render_word, MATH_V5, PHASE_KEYS
+from tools.audit_science_5p_native_pdf_20261128 import render_pdf
+from unittest.mock import patch
+from web import math_sk_5p_candidate_selection as selection
 
 ROOT=Path(__file__).resolve().parents[1]
 BANK=ROOT/"audits/rph_5p_math_sk_t4_batch01_20261130.json"
@@ -50,6 +53,15 @@ def main():
         require(item["ready"] is False and item["duration_minutes"]==30,"Release or duration drift")
         require(rows[n]==item["original_source_row"],"Original row changed: "+n)
         row=rows[n].split("|")
+        unit="m"+"a"*24
+        identity={"available":True,"year":4,"subject":"MATH","unit":"u"+unit[1:],"token":item["lesson_id"],"topic":item["title"],"unit_title":"Wang" if row[1].startswith("3.") else "Masa dan waktu","standards":[{"sk":sp.rsplit(".",1)[0],"sp":sp} for sp in item["sp_codes"]]}
+        with patch.object(selection.native,"_read",return_value=identity),patch.object(selection.native,"verified_native_sequence_available",return_value=True):
+            require(selection.select_candidate(4,"MATH",unit,item["lesson_id"])==item,"Selection regression")
+        for bad in ({"topic":"Wrong topic"},{"unit":"u"+"b"*24},{"standards":[{"sk":"0.0","sp":"0.0.0"}]}):
+            with patch.object(selection.native,"_read",return_value={**identity,**bad}),patch.object(selection.native,"verified_native_sequence_available",return_value=True):
+                try: selection.select_candidate(4,"MATH",unit,item["lesson_id"])
+                except ValueError: pass
+                else: raise ValueError("Native identity gate did not reject drift")
         source_md=originals[int(n)-1]
         fields=dict(FIELD.findall(source_md))
         require("SK" in fields and "SP" in fields,"Missing original standards: "+n)
@@ -83,6 +95,8 @@ def main():
             for i,k in enumerate(PHASE_KEYS):
                 require(parsed.tables[0].cell(8+i*2,1).text==phases[k],"Phase content drift")
             (out/(n+"_"+mode+".docx")).write_bytes(doc)
+            native_profile={k:profile.get(k,"") for k in ("class","date","time","students")}
+            (out/(n+"_"+mode+"_native.pdf")).write_bytes(render_pdf(source,companion,locked,native_profile,MATH_V5,"MATEMATIK SK\nTAHUN 4"))
         report.append({"id":item["lesson_id"],"original_markdown_sha256":hashlib.sha256(source_md.encode()).hexdigest(),"source_record_sha256":companion["source_sha256"],"ready":False,"status":"QA_HOLD","proposed_support_fields":True,"native_identity_pending":True})
     (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
 if __name__=="__main__":
