@@ -57,6 +57,14 @@ def main():
             c={k:source[k] for k in ("subject","year","lesson_id","curriculum")}
             phases={k:f"({t} minit) "+r["phases"][k] for k,t in zip(PHASE_KEYS,r["phase_minutes"],strict=True)}
             c.update(source_sha256=hashlib.sha256(raw).hexdigest(),phases=phases)
+            from web.math_dpk_5p_y23_private import candidate, pbd_overlay
+            revised_source,revised_companion,item=candidate(lesson)
+            require(revised_source==source and revised_companion["source_sha256"]==c["source_sha256"],"PBD overlay changed source")
+            require(all(revised_companion["phases"][k]==phases[k] for k in PHASE_KEYS if k!="evaluation"),"PBD overlay changed other phases")
+            overlay=pbd_overlay().get(lesson)
+            require(item["teacher_evidence"]==(overlay["revised_evidence"] if overlay else r["teacher_evidence"]),"Teacher evidence mismatch")
+            c=revised_companion
+            phases=c["phases"]
             entry={"lesson_id":lesson,"year":y,"duration_minutes":minutes,"sp_codes":[x["code"] for x in r["sp"]],"source_sha256":c["source_sha256"],"phase_sha256":hashlib.sha256(json.dumps(phases,ensure_ascii=False,sort_keys=True).encode()).hexdigest(),"ready":False,"render":"FAIL"}
             try:
                 heading=f"MATEMATIK SK (DPK EDISI 3)\nTAHUN {y}"
