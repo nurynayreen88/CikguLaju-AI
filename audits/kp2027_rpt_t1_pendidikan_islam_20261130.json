@@ -6,11 +6,16 @@
   "standards": {
     "1.1.1": {
       "pdf_page": 31,
-      "statement": "مڽبوت حروف هجائيه توڠڬل (ا هيڠݢ ي)",
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
       "activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
       "content_topic_code": "1.1",
       "content_topic": "Asas Bacaan al-Quran",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal huruf hijaiyah tunggal.",
+        "Sebut dengan makhraj yang betul."
+      ],
+      "prior_statement": "مڽبوت حروف هجائيه توڠڬل (ا هيڠݢ ي)"
     },
     "2.1.1": {
       "pdf_page": 39,
@@ -18,7 +23,14 @@
       "activity": "Lakonkan cara memberi dan menjawab salam dalam situasi sebenar.",
       "content_topic_code": "2.1",
       "content_topic": "Bacaan dan Kefahaman Hadis Pilihan",
-      "learning_field": "Bidang Hadis"
+      "learning_field": "Bidang Hadis",
+      "source_focus_ms": [
+        "Nyatakan tuntutan hadis memberi salam.",
+        "Terangkan hukum memberi dan menjawab salam.",
+        "Jelaskan cara memberi dan menjawab salam mengikut sunnah.",
+        "Huraikan kesan amalan memberi salam.",
+        "Sarankan tindakan berdasarkan situasi."
+      ]
     },
     "7.1.1": {
       "pdf_page": 67,
@@ -26,7 +38,12 @@
       "activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
       "content_topic_code": "7.1",
       "content_topic": "Asas Membaca dan Menulis Jawi",
-      "learning_field": "Bidang Jawi"
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal huruf Jawi tunggal.",
+        "Sebut huruf Jawi tunggal.",
+        "Tulis huruf Jawi tunggal dengan betul."
+      ]
     },
     "3.1.1": {
       "pdf_page": 43,
@@ -34,23 +51,41 @@
       "activity": "Susun kad enam Rukun Iman dan nyatakannya.",
       "content_topic_code": "3.1",
       "content_topic": "Keimanan Asas Kehidupan Mukmin",
-      "learning_field": "Bidang Akidah"
+      "learning_field": "Bidang Akidah",
+      "source_focus_ms": [
+        "Nyatakan pengertian rukun iman.",
+        "Terangkan rukun iman.",
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun iman.",
+        "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+      ]
     },
     "1.1.2": {
       "pdf_page": 31,
-      "statement": "ممباچ حروف هجائيه يڠ برباريس ساتو دان برتندا تنوين",
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
       "activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
       "content_topic_code": "1.1",
       "content_topic": "Asas Bacaan al-Quran",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal huruf berbaris satu dan bertanwin.",
+        "Baca dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ حروف هجائيه يڠ برباريس ساتو دان برتندا تنوين"
     },
     "3.1.2": {
       "pdf_page": 43,
-      "statement": "مياقيني رکن اسلام",
+      "statement": "مياقيني رکن إسلام",
       "activity": "Susun kad lima Rukun Islam dan sebut mengikut turutan.",
       "content_topic_code": "3.1",
       "content_topic": "Keimanan Asas Kehidupan Mukmin",
-      "learning_field": "Bidang Akidah"
+      "learning_field": "Bidang Akidah",
+      "source_focus_ms": [
+        "Nyatakan pengertian rukun Islam.",
+        "Terangkan rukun Islam.",
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun Islam.",
+        "Sarankan tindakan membuktikan keimanan kepada rukun Islam berdasarkan situasi."
+      ],
+      "prior_statement": "مياقيني رکن اسلام"
     },
     "1.1.3": {
       "pdf_page": 31,
@@ -58,7 +93,11 @@
       "activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
       "content_topic_code": "1.1",
       "content_topic": "Asas Bacaan al-Quran",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad.",
+        "Baca dengan betul dan bertajwid."
+      ]
     },
     "3.1.3": {
       "pdf_page": 44,
@@ -66,7 +105,13 @@
       "activity": "Perhatikan ciptaan Allah dan kaitkan dengan amalan bersyukur.",
       "content_topic_code": "3.1",
       "content_topic": "Keimanan Asas Kehidupan Mukmin",
-      "learning_field": "Bidang Akidah"
+      "learning_field": "Bidang Akidah",
+      "source_focus_ms": [
+        "Nyatakan pengertian beriman kepada Allah.",
+        "Nyatakan hukum serta dalil naqli dan aqli.",
+        "Huraikan kesan beriman dan akibat tidak beriman kepada Allah.",
+        "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+      ]
     },
     "7.1.2": {
       "pdf_page": 68,
@@ -74,7 +119,11 @@
       "activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
       "content_topic_code": "7.1",
       "content_topic": "Asas Membaca dan Menulis Jawi",
-      "learning_field": "Bidang Jawi"
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal dan tulis huruf Jawi tidak bersambung.",
+        "Kenal dan tulis huruf Jawi bersambung."
+      ]
     },
     "4.1.1": {
       "pdf_page": 49,
@@ -82,15 +131,28 @@
       "activity": "Pilih cara bersuci yang sesuai berdasarkan situasi.",
       "content_topic_code": "4.1",
       "content_topic": "Konsep Bersuci",
-      "learning_field": "Bidang Fiqah"
+      "learning_field": "Bidang Fiqah",
+      "source_focus_ms": [
+        "Nyatakan pengertian dan hukum bersuci.",
+        "Terangkan sebab hadas kecil dan besar.",
+        "Nyatakan pengertian, syarat dan contoh air mutlak.",
+        "Jelaskan cara bersuci dan laksanakan mengikut situasi.",
+        "Huraikan hikmah bersuci dan akibat tidak bersuci."
+      ]
     },
     "1.1.4": {
       "pdf_page": 32,
-      "statement": "ممباچ کلمه يڠ مڠاندوڠي تندا سکون",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا سكون",
       "activity": "Kenal tanda sukun dan baca perkataan secara talaqqi.",
       "content_topic_code": "1.1",
       "content_topic": "Asas Bacaan al-Quran",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal kalimah bertanda sukun.",
+        "Baca kalimah bertanda sukun dengan betul dan bertajwid.",
+        "Baca kalimah yang mengandungi qalqalah dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ کلمه يڠ مڠاندوڠي تندا سکون"
     },
     "4.1.2": {
       "pdf_page": 49,
@@ -98,15 +160,29 @@
       "activity": "Susun urutan dan tunjuk cara berwuduk secara berpandu.",
       "content_topic_code": "4.1",
       "content_topic": "Konsep Bersuci",
-      "learning_field": "Bidang Fiqah"
+      "learning_field": "Bidang Fiqah",
+      "source_focus_ms": [
+        "Nyatakan pengertian dan hukum wuduk.",
+        "Terangkan rukun, syarat sah dan sunat wuduk.",
+        "Jelaskan cara berwuduk dengan tertib.",
+        "Jelaskan perkara yang membatalkan wuduk.",
+        "Huraikan hikmah berwuduk dan akibat tidak berwuduk."
+      ]
     },
     "1.1.5": {
       "pdf_page": 32,
-      "statement": "ممباچ کلمه يڠ مڠاندوڠي تندا شدة",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
       "activity": "Baca perkataan bertanda syaddah selepas model guru.",
       "content_topic_code": "1.1",
       "content_topic": "Asas Bacaan al-Quran",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal kalimah bertanda syaddah.",
+        "Baca kalimah bertanda syaddah dengan betul dan bertajwid.",
+        "Baca syaddah pada nun dan mim dengan betul dan bertajwid.",
+        "Baca lafaz al-Jalalah dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ کلمه يڠ مڠاندوڠي تندا شدة"
     },
     "4.2.1": {
       "pdf_page": 52,
@@ -114,7 +190,14 @@
       "activity": "Latih urutan perbuatan dan bacaan solat melalui amali berpandu.",
       "content_topic_code": "4.2",
       "content_topic": "Kesempurnaan Solat",
-      "learning_field": "Bidang Fiqah"
+      "learning_field": "Bidang Fiqah",
+      "source_focus_ms": [
+        "Nyatakan pengertian dan hukum solat.",
+        "Terangkan perlakuan solat secara tertib.",
+        "Jelaskan amali solat secara tertib.",
+        "Huraikan kesan solat secara tertib.",
+        "Huraikan akibat meninggalkan solat."
+      ]
     },
     "7.1.3": {
       "pdf_page": 68,
@@ -122,7 +205,12 @@
       "activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
       "content_topic_code": "7.1",
       "content_topic": "Asas Membaca dan Menulis Jawi",
-      "learning_field": "Bidang Jawi"
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal padanan Rumi-Jawi.",
+        "Sebut padanan Rumi-Jawi.",
+        "Tulis padanan Rumi-Jawi dengan betul."
+      ]
     },
     "5.1.1": {
       "pdf_page": 57,
@@ -130,15 +218,25 @@
       "activity": "Pilih amalan menyayangi diri dan tunjuk melalui lakonan.",
       "content_topic_code": "5.1",
       "content_topic": "Pembentukan Karakter Peribadi Mukmin",
-      "learning_field": "Bidang Akhlak dan Tasawuf"
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian menyayangi diri.",
+        "Jelaskan cara menyayangi diri.",
+        "Huraikan kelebihan dan akibat mengabaikannya.",
+        "Sarankan amalan adab menyayangi diri mengikut situasi."
+      ]
     },
     "1.1.6": {
       "pdf_page": 32,
-      "statement": "ممباچ کلمه يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
       "activity": "Baca kad campuran tanda dan baris secara individu.",
       "content_topic_code": "1.1",
       "content_topic": "Asas Bacaan al-Quran",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ کلمه يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا"
     },
     "5.1.2": {
       "pdf_page": 57,
@@ -146,7 +244,13 @@
       "activity": "Amalkan zikir berpandu dan pilih situasi untuk mengamalkannya.",
       "content_topic_code": "5.1",
       "content_topic": "Pembentukan Karakter Peribadi Mukmin",
-      "learning_field": "Bidang Akhlak dan Tasawuf"
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian mentaati Allah melalui zikrullah.",
+        "Jelaskan cara berzikir dalam kehidupan.",
+        "Huraikan kelebihan zikrullah dan akibat mengabaikannya.",
+        "Sarankan amalan zikrullah berdasarkan situasi."
+      ]
     },
     "1.2.1": {
       "pdf_page": 35,
@@ -154,7 +258,11 @@
       "activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
       "content_topic_code": "1.2",
       "content_topic": "Bacaan dan Hafazan",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Baca al-Fatihah dengan betul dan bertajwid.",
+        "Hafaz al-Fatihah dengan betul dan bertajwid."
+      ]
     },
     "5.1.3": {
       "pdf_page": 58,
@@ -162,7 +270,13 @@
       "activity": "Lakonkan adab sebelum, semasa dan selepas makan.",
       "content_topic_code": "5.1",
       "content_topic": "Pembentukan Karakter Peribadi Mukmin",
-      "learning_field": "Bidang Akhlak dan Tasawuf"
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian makan dan minum secara sopan.",
+        "Jelaskan caranya.",
+        "Huraikan kelebihan adab makan dan minum serta akibat mengabaikannya.",
+        "Sarankan amalan berdasarkan situasi."
+      ]
     },
     "7.1.4": {
       "pdf_page": 69,
@@ -170,7 +284,12 @@
       "activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
       "content_topic_code": "7.1",
       "content_topic": "Asas Membaca dan Menulis Jawi",
-      "learning_field": "Bidang Jawi"
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal huruf vokal dan konsonan.",
+        "Baca suku kata terbuka.",
+        "Tulis suku kata terbuka dengan betul."
+      ]
     },
     "5.1.4": {
       "pdf_page": 58,
@@ -178,7 +297,13 @@
       "activity": "Pilih satu tanggungjawab keluarga dan demonstrasikan.",
       "content_topic_code": "5.1",
       "content_topic": "Pembentukan Karakter Peribadi Mukmin",
-      "learning_field": "Bidang Akhlak dan Tasawuf"
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian tanggungjawab terhadap keluarga.",
+        "Jelaskan caranya.",
+        "Huraikan kelebihan bertanggungjawab dan akibat mengabaikannya.",
+        "Sarankan amalan adab terhadap keluarga berdasarkan situasi."
+      ]
     },
     "1.2.2": {
       "pdf_page": 35,
@@ -186,15 +311,25 @@
       "activity": "Baca dan hafaz al-Ikhlas secara berperingkat dengan semakan lisan.",
       "content_topic_code": "1.2",
       "content_topic": "Bacaan dan Hafazan",
-      "learning_field": "Bidang al-Quran"
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Baca al-Ikhlas dengan betul dan bertajwid.",
+        "Hafaz al-Ikhlas dengan betul dan bertajwid."
+      ]
     },
     "6.1.1": {
       "pdf_page": 63,
-      "statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق-کانق بݢيندا",
+      "statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق٢ بݢيندا",
       "activity": "Susun kad peristiwa dan nyatakan satu teladan daripada kisah.",
       "content_topic_code": "6.1",
       "content_topic": "Perjalanan Hidup Nabi Muhammad SAW",
-      "learning_field": "Bidang Sirah"
+      "learning_field": "Bidang Sirah",
+      "source_focus_ms": [
+        "Nyatakan keistimewaan salasilah Rasulullah sebelah bapa dan ibu.",
+        "Terangkan keistimewaan dan irhas dalam kelahiran dan kehidupan kanak-kanak baginda.",
+        "Jelaskan tindakan yang boleh dicontohi daripada ibrah peristiwa tersebut berdasarkan situasi."
+      ],
+      "prior_statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق-کانق بݢيندا"
     }
   },
   "calendar": {
@@ -905,5 +1040,28 @@
     "Bidang Sirah",
     "Bidang Jawi"
   ],
-  "content_topic_source": "DK Pendidikan Islam Tahun 1 KP2027, halaman bercetak 15, Organisasi Kandungan."
+  "content_topic_source": "DK Pendidikan Islam Tahun 1 KP2027, halaman bercetak 15, Organisasi Kandungan.",
+  "source_focus_review": {
+    "status": "HOLD",
+    "pages": [
+      31,
+      32,
+      35,
+      39,
+      43,
+      44,
+      49,
+      52,
+      57,
+      58,
+      63,
+      67,
+      68,
+      69
+    ],
+    "sp_count": 24,
+    "focus_count": 80,
+    "method": "Compared official PDF page images and text. Malay focus entries are summaries of roman-numbered curriculum subpoints, not verbatim Jawi transcriptions.",
+    "next": "Allocate focus coverage to individual PdP; regenerate documents and visually inspect Jawi."
+  }
 }
