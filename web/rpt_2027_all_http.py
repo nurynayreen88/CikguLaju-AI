@@ -20,6 +20,10 @@ from primary_language_subjects import PRIMARY_LANGUAGE_SUBJECTS
 from web import native_telegram_ppki_client as ppki
 from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
+from web import kp2027_year1_rpt_revised_combined as kp_new
+
+# Public English catalog uses its existing code; the QA archive uses its own key.
+KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
 from web import rpt_2027_kssr_bm_word as bm_word
 from web import rpt_kssr_bm_private_storage as private_bm_word
 from web import rpt_native_word_batch as native_word
@@ -396,6 +400,17 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 ("bahasa_melayu","Bahasa Melayu SK"),
                 ("alam_dan_manusia","Alam dan Manusia"),
             )]
+        for public_code, source_key in KP2027_REVISED_CODES.items():
+            if not kp_new.ready(source_key):
+                continue
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": public_code, "label": kp_new.LABELS[source_key], "year": 1,
+                "pdf_ready": True, "docx_ready": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "download_enabled": True, "kp2027_combined": True,
+                "kp2027_groups": ["A", "B"], "status": "RPT SEMAKAN PELAKSANAAN",
+                "note": "Satu RPT mengandungi Kumpulan A dan B.", "is_draft": True,
+            })
         ppki_years = []
         manipulative_years = []
         for ppki_year in ppki.YEARS:
@@ -439,15 +454,18 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject not in kp_ab.SUBJECTS or fmt not in kp_ab.FORMATS:
+        source_key = KP2027_REVISED_CODES.get(subject)
+        if fmt not in kp_ab.FORMATS or (subject not in kp_ab.SUBJECTS and source_key is None):
             return jsonify({"error":"Pilihan RPT KP2027 tidak sah."}),404
+        if source_key is not None and not kp_new.ready(source_key):
+            return jsonify({"error":"RPT KP2027 masih dalam semakan."}),404
         paid_cover=_has_paid_access(account)
         # Word contains editable material; trial credits and free PDF access
         # must never authorize Word, even when its URL is typed directly.
         if fmt=="docx" and not paid_cover:
             return jsonify({"error":"RPT Word hanya untuk Rakan Pembangun dan pengguna berbayar aktif."}),403
         try:
-            content,filename,digest=kp_ab.document(subject,fmt)
+            content,filename,digest=(kp_new.document(source_key,fmt) if source_key is not None else kp_ab.document(subject,fmt))
         except kp_ab.BundleUnavailable:
             return jsonify({"error":"RPT KP2027 gabungan belum disahkan pada pelayan."}),503
         mimetype=("application/pdf" if fmt=="pdf" else
@@ -457,7 +475,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
             from web.kp2027_year1_rpt_personalize import for_download as personalize_rpt
             from web.teacher_profile_store import ProfileUnavailable, ProfileValidation
             try:
-                content,personalized=personalize_rpt(account,subject,fmt,content)
+                content,personalized=personalize_rpt(account,source_key or subject,fmt,content)
             except (ProfileUnavailable,ProfileValidation):
                 return jsonify({"error":"RPT dengan identiti sekolah belum dapat disediakan. Sila semak Profil Saya dan cuba lagi."}),503
         response=send_file(BytesIO(content),mimetype=mimetype,as_attachment=True,
