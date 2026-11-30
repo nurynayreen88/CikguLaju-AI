@@ -1,0 +1,401 @@
+{
+  "schema": "cikgulaju.math_sk.5p.source_adaptation_candidate.v1",
+  "status": "QA_HOLD",
+  "source": {
+    "commit": "4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55",
+    "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+    "blob_sha": "619869a8b9799695995f2bf229b5714607226124"
+  },
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y4-L100",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "memilih perimeter atau luas bagi situasi ruang",
+      "sp_codes": [
+        "6.5.1"
+      ],
+      "textbook_pages": "204–208,211–213",
+      "original_source_row": "100|6.5.1|204–208,211–213|memilih perimeter atau luas bagi situasi ruang|Kad pelan ruang, pembaris dan kubus unit.|Pamer tikar segi empat tepat 6 m × 4 m. Bezakan panjang pita mengelilingi tikar daripada permukaan yang ditutup.|Surih tepi tikar untuk perimeter, kemudian kira petak yang menutupi permukaan untuk luas.|Untuk segi empat tepat 8 m × 5 m, kira pita keliling dan luas permukaan. Catat dua unit berbeza.|26 m dan 40 m².",
+      "materials_from_source": "Kad pelan ruang, pembaris dan kubus unit.",
+      "source_evidence_pbd": "26 m dan 40 m².",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk pelan tikar 6 m × 4 m; murid bezakan pita tepi dengan permukaan tikar.",
+        "exploration": "Murid surih keliling tikar dan kira petak unit yang menutup permukaannya.",
+        "explanation": "Guru bimbing perimeter 20 m dan luas 24 m²; murid jelaskan perbezaan unit.",
+        "elaboration": "Pasangan pilih operasi untuk pita keliling segi empat tepat 8 m × 5 m dan catat pengiraan.",
+        "evaluation": "Individu kira luas segi empat tepat yang sama; guru semak 40 m² serta hasil perimeter 26 m."
+      },
+      "success_criteria": "Murid memilih ukuran sesuai dan menentukan kedua-dua perimeter serta luas dengan unit tepat.",
+      "support": {
+        "remedial": "Gunakan grid berpetak dan warna tepi berlainan.",
+        "enrichment": "Bina dua segi empat tepat berlainan yang mempunyai perimeter sama.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L103",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menentukan koordinat pada sukuan pertama",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "textbook_pages": "215–217",
+      "original_source_row": "103|7.1.2|215–217|menentukan koordinat pada sukuan pertama|Grid koordinat sukuan pertama, paksi-x/y dan kad titik.|Letak titik A di (2,5). Banding dengan titik B di (5,2) dan semak paksi mengufuk dahulu.|Baca nilai mengufuk dahulu dan gerak mencancang untuk meletakkan dua titik yang ditetapkan.|Plot (3,4) dan (6,1). Baca kedudukan satu titik yang diletakkan guru di (2,6).|Dua titik tepat dan pasangan (2,6).",
+      "materials_from_source": "Grid koordinat sukuan pertama, paksi-x/y dan kad titik.",
+      "source_evidence_pbd": "Dua titik tepat dan pasangan (2,6).",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru paparkan titik A (2,5) dan B (5,2); murid kenal pasti perbezaan kedudukan.",
+        "exploration": "Murid gerakkan penanda mengufuk dahulu dari asalan, kemudian mencancang untuk mencapai titik.",
+        "explanation": "Guru jelaskan urutan paksi-x dan paksi-y dalam pasangan koordinat; murid baca kedua-dua titik.",
+        "elaboration": "Pasangan plot (3,4) dan (6,1) pada grid sukuan pertama dan semak kedudukan.",
+        "evaluation": "Individu baca satu titik guru pada (2,6); guru semak bacaan dan kedua-dua plot."
+      },
+      "success_criteria": "Murid memplot dua titik dan membaca satu koordinat dengan tepat (3/3).",
+      "support": {
+        "remedial": "Gunakan grid berwarna dan anak panah mengufuk dahulu.",
+        "enrichment": "Cipta tiga koordinat untuk rakan plot dan semak.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L106",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mencari nilai menggunakan kaedah unitari",
+      "sp_codes": [
+        "7.3.1"
+      ],
+      "textbook_pages": "222–225",
+      "original_source_row": "106|7.3.1|222–225|mencari nilai menggunakan kaedah unitari|Kad harga/kuantiti dan jadual kaedah unitari.|Lima buku berharga RM40. Bahagi untuk harga sebuah sebelum mendapatkan harga bagi tujuh buku.|Kira nilai bagi satu bekas atau satu kotak sebelum menentukan nilai beberapa unit.|Jika enam bekas berisi 48 guli sama banyak, berapa jumlah guli dalam sembilan bekas? Jika empat kotak berharga RM36, kira harga tujuh kotak.|72 guli dan RM63.",
+      "materials_from_source": "Kad harga/kuantiti dan jadual kaedah unitari.",
+      "source_evidence_pbd": "72 guli dan RM63.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru paparkan lima buku berharga RM40; murid jangka harga sebuah buku.",
+        "exploration": "Murid bina jadual kuantiti dan harga, bahagi RM40 dengan lima untuk harga seunit.",
+        "explanation": "Guru bimbing nilai RM8 seunit dan RM56 bagi tujuh buku; murid terangkan kaedah unitari.",
+        "elaboration": "Pasangan kira bilangan guli dalam sembilan bekas jika enam bekas mengandungi 48 guli sama banyak.",
+        "evaluation": "Individu kira harga tujuh kotak jika empat kotak berharga RM36; guru semak RM63 dan hasil latihan 72 guli."
+      },
+      "success_criteria": "Murid menentukan nilai seunit dan menyelesaikan kedua-dua masalah dengan tepat.",
+      "support": {
+        "remedial": "Gunakan jadual kuantiti 1 unit sebelum nilai beberapa unit.",
+        "enrichment": "Bina masalah harga atau kuantiti yang memerlukan dua langkah unitari.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L108",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah kadaran harian",
+      "sp_codes": [
+        "7.4.1"
+      ],
+      "textbook_pages": "226–228",
+      "original_source_row": "108|7.4.1|226–228|menyelesaikan masalah kadaran harian|Peta grid, kad nisbah/kadaran dan kad masalah harian.|Empat pasu memerlukan 12 anak pokok. Tentukan bilangan setiap pasu dahulu dan terangkan syarat bilangan sama.|Lengkapkan jadual bilangan setiap unit dan gunakan nilai itu untuk situasi baharu.|Tiga pek mempunyai 24 kad sama banyak. Kira isi tujuh pek. Kemudian cari harga lima buku jika dua berharga RM18.|56 kad dan RM45.",
+      "materials_from_source": "Peta grid, kad nisbah/kadaran dan kad masalah harian.",
+      "source_evidence_pbd": "56 kad dan RM45.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk empat pasu dengan 12 anak pokok sama banyak; murid nyatakan bilangan setiap pasu.",
+        "exploration": "Murid susun tiga penanda pada setiap pasu dan lengkapkan jadual bilangan bagi satu unit.",
+        "explanation": "Guru bimbing hubungan bilangan pasu dengan bilangan anak pokok apabila bilangan seunit kekal sama.",
+        "elaboration": "Pasangan kira bilangan kad dalam tujuh pek jika tiga pek mempunyai 24 kad sama banyak.",
+        "evaluation": "Individu kira harga lima buku jika dua buku berharga RM18; guru semak RM45 dan hasil latihan 56 kad."
+      },
+      "success_criteria": "Murid menyelesaikan 2/2 masalah kadaran dengan menunjukkan nilai seunit dan jawapan berunit.",
+      "support": {
+        "remedial": "Gunakan kad kumpulan sama banyak dan jadual satu unit.",
+        "enrichment": "Cipta masalah kadaran dengan nilai seunit tetap untuk diselesaikan rakan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L112",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "membina piktograf dengan satu nilai simbol",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "textbook_pages": "233–235",
+      "original_source_row": "112|8.1.1|233–235|membina piktograf dengan satu nilai simbol|Kad kategori, jadual kekerapan dan grid piktograf/carta palang.|Pilih simbol bernilai dua buku dan tunjuk cara mewakilkan data 4, 8 dan 6 buku dengan tajuk.|Kira bilangan simbol untuk setiap kategori menggunakan petunjuk satu simbol bagi dua item.|Bina piktograf bagi merah 6, biru 10 dan hijau 4, dengan satu simbol mewakili dua item.|3, 5 dan 2 simbol mengikut turutan; tajuk dan petunjuk jelas.",
+      "materials_from_source": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang.",
+      "source_evidence_pbd": "3, 5 dan 2 simbol mengikut turutan; tajuk dan petunjuk jelas.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk simbol mewakili dua buku; murid ramal bilangan simbol bagi empat buku.",
+        "exploration": "Murid susun simbol untuk data 4, 8 dan 6 menggunakan petunjuk satu simbol bagi dua buku.",
+        "explanation": "Guru jelaskan tajuk, kategori dan petunjuk; murid semak bilangan simbol 2, 4 dan 3.",
+        "elaboration": "Pasangan lakar jadual merah 6, biru 10 dan hijau 4 serta tentukan bilangan simbol.",
+        "evaluation": "Individu bina piktograf lengkap untuk data tersebut; guru semak 3, 5 dan 2 simbol, tajuk serta petunjuk."
+      },
+      "success_criteria": "Murid membina piktograf dengan ketiga-tiga bilangan simbol tepat, tajuk dan petunjuk jelas.",
+      "support": {
+        "remedial": "Gunakan kad simbol yang boleh digerakkan sebelum melukis.",
+        "enrichment": "Bina piktograf baharu dengan satu simbol mewakili empat item dan data gandaan empat.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L113",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "membina carta palang daripada data tak terkumpul",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "textbook_pages": "233–235",
+      "original_source_row": "113|8.1.1|233–235|membina carta palang daripada data tak terkumpul|Kad kategori, jadual kekerapan dan grid piktograf/carta palang.|Modelkan paksi kategori dan paksi bilangan dengan sela dua. Plot satu contoh palang untuk bilangan 8.|Label kedua-dua paksi dan bina palang berpandukan sela skala yang seragam.|Bina carta palang bagi tiga kumpulan yang masing-masing mengutip 6, 12 dan 8 item. Label paksi dan tajuk.|Ketinggian palang 6, 12 dan 8 pada skala yang sama. Tajuk dan kedua-dua paksi dilabel.",
+      "materials_from_source": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang.",
+      "source_evidence_pbd": "Ketinggian palang 6, 12 dan 8 pada skala yang sama. Tajuk dan kedua-dua paksi dilabel.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru paparkan tiga kategori kutipan item; murid cadangkan cara membandingkan bilangan.",
+        "exploration": "Murid label paksi kategori dan paksi bilangan dengan sela dua pada grid.",
+        "explanation": "Guru modelkan palang untuk 8 item dan jelaskan kepentingan skala seragam.",
+        "elaboration": "Pasangan tandakan kedudukan 6, 12 dan 8 pada paksi bilangan.",
+        "evaluation": "Individu bina carta palang bagi tiga kumpulan tersebut; guru semak ketinggian, skala, tajuk dan label paksi."
+      },
+      "success_criteria": "Murid melukis tiga palang pada ketinggian tepat dengan tajuk, paksi berlabel dan skala seragam.",
+      "support": {
+        "remedial": "Gunakan grid dengan paksi dan sela dua telah ditandakan.",
+        "enrichment": "Bina carta palang daripada tiga nilai genap lain dengan skala seragam.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L115",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mentafsir perbezaan dalam carta palang",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "textbook_pages": "236–238",
+      "original_source_row": "115|8.1.2|236–238|mentafsir perbezaan dalam carta palang|Kad kategori, jadual kekerapan dan grid piktograf/carta palang.|Pamer carta dengan palang untuk tiga kelas: 12, 18 dan 24. Semak skala sebelum membaca.|Baca dua nilai daripada carta selepas memeriksa skala dan nyatakan operasi bagi jumlah atau beza.|Kenal pasti kumpulan tertinggi, beza antara 24 dan 12, dan jumlah daripada 12 dengan 18.|Kumpulan dengan 24; beza 12; jumlah 30.",
+      "materials_from_source": "Kad kategori, jadual kekerapan dan grid piktograf/carta palang.",
+      "source_evidence_pbd": "Kumpulan dengan 24; beza 12; jumlah 30.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru paparkan carta palang tiga kelas dengan bilangan 12, 18 dan 24; murid kenal pasti palang tertinggi.",
+        "exploration": "Murid periksa skala dan baca nilai ketiga-tiga palang pada paksi bilangan.",
+        "explanation": "Guru jelaskan perbezaan menggunakan tolak dan jumlah menggunakan tambah; murid pilih operasi mengikut soalan.",
+        "elaboration": "Pasangan tentukan beza 24 dan 12 dengan merujuk carta.",
+        "evaluation": "Individu namakan kumpulan tertinggi dan jumlah 12 dengan 18; guru semak kumpulan 24, beza 12 dan jumlah 30."
+      },
+      "success_criteria": "Murid menjawab ketiga-tiga soalan tafsiran carta dengan tepat.",
+      "support": {
+        "remedial": "Gunakan carta berskala satu dan garis panduan bacaan.",
+        "enrichment": "Bina dua soalan jumlah dan beza daripada carta yang sama.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L117",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah harian daripada piktograf",
+      "sp_codes": [
+        "8.2.1"
+      ],
+      "textbook_pages": "239–242",
+      "original_source_row": "117|8.2.1|239–242|menyelesaikan masalah harian daripada piktograf|Carta palang/piktograf berlabel dan soalan analisis data.|Tunjukkan jualan tiga hari dengan simbol bernilai 5. Bilang tiga, lima dan empat simbol sebelum mentafsir.|Tukarkan bilangan simbol kepada jumlah item harian sebelum mengira jumlah dan beza.|Tentukan jumlah jualan bagi 3, 5 dan 4 simbol serta beza hari tertinggi dengan terendah.|60 item secara keseluruhan; perbezaan 10 item.",
+      "materials_from_source": "Carta palang/piktograf berlabel dan soalan analisis data.",
+      "source_evidence_pbd": "60 item secara keseluruhan; perbezaan 10 item.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk piktograf jualan tiga hari, satu simbol mewakili lima item; murid sebut maksud petunjuk.",
+        "exploration": "Murid kira tiga, lima dan empat simbol lalu tukar kepada 15, 25 dan 20 item.",
+        "explanation": "Guru bimbing pemilihan operasi tambah untuk jumlah dan tolak untuk beza; murid nyatakan nilai tertinggi dan terendah.",
+        "elaboration": "Pasangan kira jumlah jualan ketiga-tiga hari dan semak pengiraan.",
+        "evaluation": "Individu cari beza hari tertinggi dengan terendah; guru semak 10 item serta hasil jumlah 60 item."
+      },
+      "success_criteria": "Murid menafsir petunjuk piktograf dan memperoleh kedua-dua jawapan tepat dengan unit item.",
+      "support": {
+        "remedial": "Gunakan simbol boleh alih dengan nilai lima ditulis di bawah setiap simbol.",
+        "enrichment": "Bina satu piktograf jualan baharu dan dua soalan jumlah serta beza.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L057",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "membaca nilai RM1 dalam jadual kadar mata wang",
+      "sp_codes": [
+        "3.5.2"
+      ],
+      "textbook_pages": "125",
+      "original_source_row": "057|3.5.2|125|membaca nilai RM1 dalam jadual kadar mata wang|Jadual BNM kadar setara RM1 bertarikh, kad negara, penanda warna dan lembaran empat mata wang.|Paparkan jadual BNM bertarikh. Tunjukkan nilai dalam kurungan siku pada lajur Middle Rate di bawah tajuk [=1 Malaysian ringgit].|Tunjuk bacaan dalam kurungan siku dan sebut nama mata wang. Bandingkan dengan lajur yang menyatakan nilai mata wang asing dalam ringgit.|Salin dua nilai setara RM1 daripada jadual, dengan unit dan tarikh dagangan.|Dua nilai dan unit sepadan dengan angka dalam kurungan siku pada kadar pertengahan, bersama tarikh dagangan yang betul.",
+      "materials_from_source": "Jadual BNM kadar setara RM1 bertarikh, kad negara, penanda warna dan lembaran empat mata wang.",
+      "source_evidence_pbd": "Dua nilai dan unit sepadan dengan angka dalam kurungan siku pada kadar pertengahan, bersama tarikh dagangan yang betul.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk jadual kadar BNM bertarikh dan tajuk nilai setara RM1; murid kenal pasti tarikh dagangan.",
+        "exploration": "Murid cari lajur Middle Rate dan angka dalam kurungan siku di bawah petunjuk [=1 Malaysian ringgit].",
+        "explanation": "Guru jelaskan beza nilai mata wang asing bagi RM1 dengan nilai mata wang asing dalam ringgit; murid menunjuk lajur yang betul.",
+        "elaboration": "Pasangan salin satu nilai setara RM1 berserta nama mata wang dan tarikh daripada jadual sebenar yang dibekalkan guru.",
+        "evaluation": "Individu salin satu lagi nilai setara RM1 serta unit dan tarikh; guru semak kedua-dua bacaan terus dengan jadual."
+      },
+      "success_criteria": "Murid membaca dua nilai setara RM1 dengan tepat berserta unit dan tarikh dagangan yang betul.",
+      "support": {
+        "remedial": "Gunakan salinan jadual dengan lajur dan kurungan siku ditandakan.",
+        "enrichment": "Bandingkan dua jadual BNM bertarikh berlainan tanpa menganggap kadar tetap.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Pendidikan kewangan; ketelitian"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L094",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengenal dan menamakan garis selari serta serenjang",
+      "sp_codes": [
+        "6.2.1"
+      ],
+      "textbook_pages": "201–203",
+      "original_source_row": "094|6.2.1|201–203|mengenal dan menamakan garis selari serta serenjang|Grid segi empat dan pembaris untuk garis selari/serenjang.|Gunakan grid dengan dua garisan mendatar dan satu garisan tegak memotongnya. Semak sudut menggunakan penjuru kertas.|Semak jarak dua garisan selari dan uji sudut persilangan dengan penjuru kertas.|Namakan pasangan selari dan serenjang pada grid contoh. Lukis satu lagi garisan selari dengan salah satu yang diberi.|Dua garisan mendatar selari dan garisan tegak serenjang dengan kedua-duanya. Garisan tambahan mengekalkan jarak daripada garisan selari yang dipilih.",
+      "materials_from_source": "Grid segi empat dan pembaris untuk garis selari/serenjang.",
+      "source_evidence_pbd": "Dua garisan mendatar selari dan garisan tegak serenjang dengan kedua-duanya. Garisan tambahan mengekalkan jarak daripada garisan selari yang dipilih.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk dua garis mendatar dan satu garis tegak pada grid; murid jangka pasangan garis yang bertemu.",
+        "exploration": "Murid semak jarak dua garis mendatar dan uji sudut persilangan dengan penjuru kertas.",
+        "explanation": "Guru jelaskan ciri garis selari dan serenjang; murid nyatakan pasangan yang memenuhi ciri tersebut.",
+        "elaboration": "Pasangan label dua garis mendatar dan satu garis tegak lalu namakan pasangan selari serta serenjang.",
+        "evaluation": "Individu lukis satu garis selari tambahan pada grid; guru semak label pasangan, jarak seragam dan arah."
+      },
+      "success_criteria": "Murid menamakan pasangan selari dan serenjang dengan tepat serta melukis satu garis selari tambahan.",
+      "support": {
+        "remedial": "Gunakan grid dan penjuru kertas berpandu.",
+        "enrichment": "Lukis contoh garis condong selari dan satu garis serenjang dengannya.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    }
+  ]
+}
