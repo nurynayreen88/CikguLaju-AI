@@ -11,7 +11,7 @@ from web import math_sk_5p_candidate_web as candidate
 from web import math_sk_5p_candidate_selection as selection
 from web_v1_sessions import issue_session_ticket
 
-SECRET="test-only-math-sk-5p-candidate"
+SECRET="test-only-math-sk-5p-candidate-not-production"
 UNIT="m"+"a"*24
 
 class CandidateTest(unittest.TestCase):
