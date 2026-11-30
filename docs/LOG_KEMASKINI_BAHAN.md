@@ -143,3 +143,7 @@ Gunakan satu waktu 30 minit. Agihan ini sudah sepadan dengan draf RPT bagi mingg
 | Pendidikan Islam | 6 | 3 PdP × 60 minit | Dokumen Kurikulum, hlm. bercetak 15 |
 
 Kelulusan ini meliputi kadar minggu penuh. Jumlah tahunan perlu dikira mengikut slot tersedia dalam takwim Kumpulan A dan B selepas cuti dan pentaksiran. Status penerbitan kekal HOLD.
+
+#### Semakan agihan tahunan mengikut negeri
+
+Semakan berdasarkan `web/school_days_2027.py` daripada produksi `7a8c8c1f57da`, dengan andaian maksimum satu sesi subjek yang sama sehari. Bahasa Arab, Pendidikan Moral dan Pendidikan Islam masing-masing memuatkan 113 PdP untuk A dan B bagi semua negeri dalam model ini. Bahasa Inggeris SK memerlukan penjadualan dua Lesson tambahan di luar model tersebut dalam Kumpulan A dan satu hingga dua dalam Kumpulan B. Jadual sebenar sekolah menentukan cara mengagihkan semula slot. Semakan mengekalkan tarikh akhir 5 November dan ruang pentaksiran 16–21 Mei. Butiran negeri dan julat tarikh dalam `audits/kp2027_rpt_t1_four_subject_state_calendar_20261130.json`. Status penerbitan kekal HOLD sehingga padanan akademik dan aliran muat turun lulus.
