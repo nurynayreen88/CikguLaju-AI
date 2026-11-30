@@ -1,0 +1,365 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L016": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L016",
+        "curriculum": "KSSR SK",
+        "topic": "Nombor dan operasi / Penggunaan anu dalam ayat tambah",
+        "sk": "1.8 Penggunaan anu  ",
+        "sp": "1.8.1 — Menentukan nilai anu bagi ayat matematik tambah melibatkan dua nombor hingga dua digit dengan satu anu",
+        "objective": "Pada akhir PdP, murid dapat menentukan nilai anu bagi ayat matematik tambah melibatkan dua nombor hingga dua digit dengan satu anu",
+        "criteria": "Murid dapat menentukan kedua-dua nilai anu dan menyemak kedua-dua ayat dengan penggantian.",
+        "closure": "(5 minit) Murid nyatakan sebab penggantian nilai anu mesti menjadikan kedua-dua belah ayat sama.",
+        "aids_pak21_emk": "Kad anu, model bar dan jadual operasi songsang. / Semakan model bar berpasangan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Sediakan model bar berlabel. Pengayaan: Bina dua persamaan dengan anu di kedudukan berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 22."
+      },
+      "sha256": "5c6b5401267c6d613941fde6e6027763876f24e9335b738ea616ad508702bd7c",
+      "sp_codes": [
+        "1.8.1"
+      ],
+      "title": "Penggunaan anu dalam ayat tambah",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menulis 8 + □ = 15; murid menamakan bahagian yang tidak diketahui dan memilih kaedah songsang.",
+        "exploration": "Murid letakkan kad anu pada model bar bagi a + 18 = 45. Pasangan cadangkan nilai a dan uji dengan kad nombor.",
+        "explanation": "Guru kaitkan bahagian yang belum diketahui dengan 45 − 18 = 27. Murid sahkan 27 + 18 = 45.",
+        "elaboration": "Pasangan selesaikan 36 + b = 80 dan c + 29 = 63. Tukar model bar dengan pasangan lain untuk semakan.",
+        "evaluation": "Cari a jika 38 + a = 91 dan b jika b + 27 = 69. Masukkan semula setiap nilai untuk menyemak. Semakan guru: a = 53 dan b = 42. Dua persamaan semakan tepat."
+      },
+      "source_row": "016|22|Penggunaan anu dalam ayat tambah|Cari a jika 38 + a = 91 dan b jika b + 27 = 69. Masukkan semula setiap nilai untuk menyemak.|a = 53 dan b = 42. Dua persamaan semakan tepat.",
+      "original_markdown_sha256": "9ef7d3841d8d1a0679f1de2847b2307430c5e2925952418bc2990abe01e0e0f6"
+    },
+    "SK27-MATH-Y4-L018": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L018",
+        "curriculum": "KSSR SK",
+        "topic": "Nombor dan operasi / Penyelesaian masalah operasi bergabung",
+        "sk": "1.9 Penyelesaian masalah  ",
+        "sp": "1.9.1 — Menyelesaikan masalah harian melibatkan nombor bulat, operasi bergabung tambah dan tolak serta operasi bergabung darab dan bahagi dalam lingkungan 100 000.",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah harian melibatkan operasi bergabung tambah/tolak dan darab/bahagi, dengan sekurang-kurangnya 3 daripada 4 jawapan/langkah yang tepat",
+        "criteria": "Murid dapat mendapat jumlah buku dan agihan setiap pusat dengan dua operasi yang tepat.",
+        "closure": "(5 minit) Murid nyatakan satu soalan yang boleh dijawab selepas darab dan satu selepas bahagi.",
+        "aids_pak21_emk": "Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan. / Pembentangan carta operasi / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Mulakan dengan enam kotak dan dua pusat. Pengayaan: Cipta agihan yang mempunyai baki dan jelaskan keputusan.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 50–57."
+      },
+      "sha256": "448b77c619fe69ff3933e8eb99a117feddb7733ee1db4b216dcdf416ec8667cf",
+      "sp_codes": [
+        "1.9.1"
+      ],
+      "title": "Penyelesaian masalah operasi bergabung",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menceritakan dua kotak masing-masing 10 buku; murid mencadangkan satu soalan yang memerlukan dua langkah.",
+        "exploration": "Kumpulan lukis 18 kotak pada kad gambar dan letakkan label 120 buku pada setiap kotak. Mereka cadangkan operasi untuk jumlah dan agihan.",
+        "explanation": "Guru bandingkan darab untuk jumlah dengan bahagi untuk agihan. Murid terangkan unit buku dan buku setiap pusat.",
+        "elaboration": "Kumpulan selesaikan agihan 15 kotak berisi 144 buku setiap satu ke sembilan pusat. Sahkan 240 × 9 = 2 160.",
+        "evaluation": "Gudang menerima 18 kotak yang mengandungi 120 buku setiap satu. Semua buku dihantar sama rata ke 12 pusat. Cari jumlah buku dan bilangan yang diterima setiap pusat. Semakan guru: 18 × 120 = 2 160; 2 160 ÷ 12 = 180 buku setiap pusat."
+      },
+      "source_row": "018|50–57|Penyelesaian masalah operasi bergabung|Gudang menerima 18 kotak yang mengandungi 120 buku setiap satu. Semua buku dihantar sama rata ke 12 pusat. Cari jumlah buku dan bilangan yang diterima setiap pusat.|18 × 120 = 2 160; 2 160 ÷ 12 = 180 buku setiap pusat.",
+      "original_markdown_sha256": "a187ec6c0f319f9ef0dd468571934737b17cba342e8b447a10c1a154635a482a"
+    },
+    "SK27-MATH-Y4-L020": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L020",
+        "curriculum": "KSSR SK",
+        "topic": "Nombor dan operasi / Penyelesaian masalah melibatkan anu",
+        "sk": "1.9 Penyelesaian masalah  ",
+        "sp": "1.9.2 — Menyelesaikan masalah tambah dan tolak dalam situasi harian melibatkan satu anu",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah tambah dan tolak dalam situasi harian melibatkan satu anu",
+        "criteria": "Murid dapat membina dua ayat beranu daripada situasi diberi dan mendapatkan kedua-dua nilai anu.",
+        "closure": "(5 minit) Murid terangkan cara mencari anu mengikut kedudukannya dalam ayat.",
+        "aids_pak21_emk": "Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan. / Pertukaran masalah berpasangan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Gunakan model bar dua bahagian. Pengayaan: Cipta cerita yang mempunyai penyelesaian 35 dengan dua operasi berbeza.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 58–59."
+      },
+      "sha256": "fea28a87afedfd3eb8c92d7ce04915984494efc860f19ab0df9b424579ea8e06",
+      "sp_codes": [
+        "1.9.2"
+      ],
+      "title": "Penyelesaian masalah melibatkan anu",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menceritakan dua kotak masing-masing 10 buku; murid mencadangkan satu soalan yang memerlukan dua langkah.",
+        "exploration": "Murid lukis satu model bagi kuantiti awal yang tidak diketahui dan satu lagi bagi kuantiti yang dikeluarkan. Tandakan bahagian anu.",
+        "explanation": "Guru bandingkan a + 25 = 68 dengan 72 − b = 41. Murid sahkan a = 43 dan b = 31 melalui penggantian.",
+        "elaboration": "Pasangan bina dua cerita bagi x + 18 = 62 dan 75 − y = 46. Tukar cerita dan semak sama ada ayat sepadan.",
+        "evaluation": "Sebuah kelas mempunyai n kad. Selepas menambah 26 kad, bilangannya 73. Kelas lain mempunyai 88 kad, memberi beberapa kad dan berbaki 59. Bina ayat beranu dan cari dua nilai. Semakan guru: n + 26 = 73, n = 47. 88 − m = 59, m = 29. Dua ayat dan penyelesaian sepadan."
+      },
+      "source_row": "020|58–59|Penyelesaian masalah melibatkan anu|Sebuah kelas mempunyai n kad. Selepas menambah 26 kad, bilangannya 73. Kelas lain mempunyai 88 kad, memberi beberapa kad dan berbaki 59. Bina ayat beranu dan cari dua nilai.|n + 26 = 73, n = 47. 88 − m = 59, m = 29. Dua ayat dan penyelesaian sepadan.",
+      "original_markdown_sha256": "d91243417040e558117b8c1ab1d6dd6f9e3d9f474bd4d849f8b672f847802002"
+    },
+    "SK27-MATH-Y4-L022": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L022",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Menolak dua nombor dan menolak dua nombor daripada satu nombor",
+        "sk": "2.1 Pecahan  ",
+        "sp": "2.1.3 — Penolakan pecahan: (i) menolak dua nombor melibatkan nombor bulat, pecahan wajar dan nombor bercampur; (ii) menolak dua nombor daripada satu nombor melibatkan jenis nombor yang sama.",
+        "objective": "Murid dapat menolak dua nombor serta menolak dua nombor daripada satu nombor melibatkan pecahan.",
+        "criteria": "Murid dapat mendapat kedua-dua hasil penolakan dengan tepat dan menunjukkan satu pertukaran nombor bercampur.",
+        "closure": "(5 minit) Murid pilih sama ada perlu menyamakan penyebut, menukar satu unit atau membuat kedua-duanya.",
+        "aids_pak21_emk": "Jalur pecahan, grid pecahan dan kad nombor bercampur. / Banding model jalur / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Gunakan jalur dengan penyebut yang sama. Pengayaan: Bina dua turutan tolakan yang menghasilkan baki 1 1/2.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 75–79."
+      },
+      "sha256": "c064f9caca5d64393fe4198304b44db2e1886f6682af7b025b6cd79cf74a0761",
+      "sp_codes": [
+        "2.1.3"
+      ],
+      "title": "Menolak dua nombor dan menolak dua nombor daripada satu nombor",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1/2 dan 1/4 pada jalur pecahan; murid membanding kedua-dua kuantiti.",
+        "exploration": "Murid susun jalur pecahan untuk mewakili 2 − 3/4 dan tunjuk satu unit penuh yang dipecahkan menjadi empat bahagian.",
+        "explanation": "Guru tunjuk 2 − 3/4 = 1 1/4. Murid bandingkan penyamaan penyebut untuk 2 1/2 − 3/4 = 1 3/4.",
+        "elaboration": "Pasangan selesaikan 3 1/2 − 1 3/4 − 1/4. Mereka tanda baki selepas setiap tolakan pada jalur.",
+        "evaluation": "Kira 3 − 5/8 serta 4 1/3 − 1 2/3 − 1/3. Tunjukkan penukaran satu nombor bercampur. Semakan guru: 2 3/8 dan 2 1/3. Langkah menyamakan penyebut atau mengumpul semula betul."
+      },
+      "source_row": "022|75–79|Menolak dua nombor dan menolak dua nombor daripada satu nombor|Kira 3 − 5/8 serta 4 1/3 − 1 2/3 − 1/3. Tunjukkan penukaran satu nombor bercampur.|2 3/8 dan 2 1/3. Langkah menyamakan penyebut atau mengumpul semula betul.",
+      "original_markdown_sha256": "3e029cf95b0608d7d88cbc79278c4c294efa68dbb2b33a5c2b97a4ad018eaa7b"
+    },
+    "SK27-MATH-Y4-L024": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L024",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Operasi bergabung tambah dan tolak pecahan",
+        "sk": "2.1 Pecahan  ",
+        "sp": "2.1.4 — Operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan operasi bergabung tambah dan tolak melibatkan nombor bulat, pecahan wajar dan nombor bercampur serta menjawab sekurang-kurangnya 3 daripada 4 soalan dengan langkah yang betul",
+        "criteria": "Murid dapat mendapat kedua-dua hasil dengan tepat serta menunjukkan penyebut sepunya bagi setiap ayat.",
+        "closure": "(5 minit) Murid tunjuk satu contoh pertukaran kepada penyebut sepunya.",
+        "aids_pak21_emk": "Jalur pecahan, grid pecahan dan kad nombor bercampur. / Analisis langkah rakan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Gunakan penyebut 2 dan 4. Pengayaan: Cari dan baiki kesilapan dalam dua penyelesaian yang diberi.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 80–82."
+      },
+      "sha256": "be605b498956fb8808527b776dc9e20fd24e1e72ca48268d0011cfd0ba60209a",
+      "sp_codes": [
+        "2.1.4"
+      ],
+      "title": "Operasi bergabung tambah dan tolak pecahan",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1/2 dan 1/4 pada jalur pecahan; murid membanding kedua-dua kuantiti.",
+        "exploration": "Kumpulan bina 1/2, 1/4 dan 1/8 dengan jalur berwarna. Tanda bahagian yang ditambah dan bahagian yang dikeluarkan.",
+        "explanation": "Guru tunjuk cara menulis semua kuantiti dalam perlapan dan memperoleh 5/8. Murid jelaskan peranan penyebut sepunya.",
+        "elaboration": "Pasangan kira 2 1/2 − 3/4 + 1/8. Semak 1 3/4 sebagai hasil pertama dan 1 7/8 sebagai hasil akhir.",
+        "evaluation": "Kira 1 3/4 + 2/3 − 1/6 dan 4 1/2 − 1 3/4 + 1/8. Tunjukkan urutan serta penyebut sepunya. Semakan guru: 2 1/4 dan 2 7/8. Satu penyebut sepunya yang sesuai ditunjukkan bagi setiap item."
+      },
+      "source_row": "024|80–82|Operasi bergabung tambah dan tolak pecahan|Kira 1 3/4 + 2/3 − 1/6 dan 4 1/2 − 1 3/4 + 1/8. Tunjukkan urutan serta penyebut sepunya.|2 1/4 dan 2 7/8. Satu penyebut sepunya yang sesuai ditunjukkan bagi setiap item.",
+      "original_markdown_sha256": "d3c2116323ce6c6dc72bd3507dc1ccf07f1bd1378d08b21b78df347a72fd6397"
+    },
+    "SK27-MATH-Y4-L025": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L025",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Menentukan nilai pecahan daripada kuantiti",
+        "sk": "2.1 Pecahan  ",
+        "sp": "2.1.5 — Menentukan nilai bagi pecahan wajar dan nombor bercampur daripada sesuatu kuantiti",
+        "objective": "Pada akhir PdP, murid dapat menentukan nilai bagi pecahan wajar dan nombor bercampur daripada sesuatu kuantiti",
+        "criteria": "Murid dapat mengira ketiga-tiga nilai pecahan dengan tepat dan menunjukkan satu model bar.",
+        "closure": "(5 minit) Murid huraikan mengapa pembahagian dibuat menggunakan penyebut.",
+        "aids_pak21_emk": "Jalur pecahan, grid pecahan dan kad nombor bercampur. / Semakan model bar berpasangan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Bahagi 12 objek kepada dua atau tiga kumpulan. Pengayaan: Cari kuantiti asal jika 3/5 daripadanya ialah 18.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 83–85."
+      },
+      "sha256": "0f73719edcbfcc094e775e010f11f518416e37f6245b94fd0be388d0572e9350",
+      "sp_codes": [
+        "2.1.5"
+      ],
+      "title": "Menentukan nilai pecahan daripada kuantiti",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menyusun 12 kad kepada tiga kumpulan sama banyak; murid memilih dua kumpulan untuk menunjukkan 2/3 daripada 12.",
+        "exploration": "Murid bahagi 12 pembilang kepada tiga kumpulan sama banyak dan ambil dua kumpulan. Mereka rekod bilangan setiap kumpulan.",
+        "explanation": "Guru kaitkan model kumpulan dengan 2/3 × 12 = 8. Murid terangkan peranan pengangka dan penyebut.",
+        "elaboration": "Pasangan lukis model 3/5 daripada 35 dan 4/7 daripada 42. Tukar model dan semak 21 serta 24.",
+        "evaluation": "Cari 2/5 daripada 45, 3/8 daripada 56 dan 5/6 daripada 48. Gunakan model bar bagi satu item. Semakan guru: 18, 21 dan 40. Satu model membahagi kuantiti kepada bahagian sama."
+      },
+      "source_row": "025|83–85|Menentukan nilai pecahan daripada kuantiti|Cari 2/5 daripada 45, 3/8 daripada 56 dan 5/6 daripada 48. Gunakan model bar bagi satu item.|18, 21 dan 40. Satu model membahagi kuantiti kepada bahagian sama.",
+      "original_markdown_sha256": "6251029746742e671e19bd38ce919dae57746dbfedd641a4aceb05857af504d7"
+    },
+    "SK27-MATH-Y4-L026": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L026",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Menentukan nilai pecahan daripada kuantiti",
+        "sk": "2.1 Pecahan  ",
+        "sp": "2.1.5 — Menentukan nilai bagi pecahan wajar dan nombor bercampur daripada sesuatu kuantiti",
+        "objective": "Pada akhir PdP, murid dapat menentukan nilai bagi pecahan wajar dan nombor bercampur daripada sesuatu kuantiti",
+        "criteria": "Murid dapat mengira kedua-dua kuantiti dengan tepat dan menghuraikan satu kuantiti kepada bahagian penuh dan pecahan.",
+        "closure": "(5 minit) Murid terangkan mengapa hasil boleh melebihi kuantiti asal.",
+        "aids_pak21_emk": "Jalur pecahan, grid pecahan dan kad nombor bercampur. / Penerangan model kuantiti / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Bina 1 1/2 daripada 8 dengan pembilang. Pengayaan: Bina satu soalan pecahan bercampur yang memberi hasil 45.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 83–85."
+      },
+      "sha256": "adfb74d9b2eeef20b2f2143ac2bfdf6da3ea1c5431120d1f35aa22f55adb1818",
+      "sp_codes": [
+        "2.1.5"
+      ],
+      "title": "Menentukan nilai pecahan daripada kuantiti",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru membahagikan 15 token kepada lima kumpulan sama banyak; murid menganggar nilai 3/5 daripada 15.",
+        "exploration": "Murid bina dua set 12 pembilang. Gunakan satu set penuh dan tambah separuh set untuk mewakili 1 1/2 daripada 12.",
+        "explanation": "Guru tulis 1 1/2 × 12 = 12 + 6 = 18. Murid bandingkan 2 1/2 daripada 12 dengan model pertama.",
+        "elaboration": "Pasangan selesaikan 1 3/4 daripada 20 dan 2 1/5 daripada 25. Label keseluruhan dan bahagian pada model.",
+        "evaluation": "Cari 1 1/4 daripada 32 dan 2 2/3 daripada 27. Huraikan satu kuantiti sebagai keseluruhan dan bahagian. Semakan guru: 40 dan 72. Contohnya 32 + 8 atau 54 + 18."
+      },
+      "source_row": "026|83–85|Menentukan nilai pecahan daripada kuantiti|Cari 1 1/4 daripada 32 dan 2 2/3 daripada 27. Huraikan satu kuantiti sebagai keseluruhan dan bahagian.|40 dan 72. Contohnya 32 + 8 atau 54 + 18.",
+      "original_markdown_sha256": "53c0fe28bdfe9072487714789a8a916b6a35a472312de3ac6f9b970cb7e4fc7c"
+    },
+    "SK27-MATH-Y4-L027": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L027",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Pecahan tak wajar dan nombor bercampur",
+        "sk": "2.1 Pecahan  ",
+        "sp": "2.1.1 — Menukarkan pecahan tak wajar kepada nombor bercampur dan sebaliknya",
+        "objective": "Pada akhir PdP, murid dapat menukarkan pecahan tak wajar kepada nombor bercampur dan sebaliknya",
+        "criteria": "Murid dapat membuat sekurang-kurangnya tiga daripada empat penukaran dengan tepat dan membina satu model.",
+        "closure": "(5 minit) Murid tunjuk kedudukan baki apabila menulis nombor bercampur.",
+        "aids_pak21_emk": "Jalur pecahan, grid pecahan dan kad nombor bercampur. / Model dan semakan berpasangan / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Guna penyebut 2 atau 3 dengan jalur. Pengayaan: Cipta pecahan tak wajar yang mempunyai bahagian bercampur 4.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 67–70."
+      },
+      "sha256": "795c599b5b124b9b99ef007cd15ecb8cb0106cac5b92dd452cc746ceacc9b8d4",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "title": "Pecahan tak wajar dan nombor bercampur",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan tujuh bahagian 1/3; murid membina dua unit penuh dan baki 1/3, kemudian menamakan 7/3 sebagai 2 1/3.",
+        "exploration": "Murid susun tujuh keping satu pertiga. Kelompokkan keping menjadi unit penuh dan catat baki.",
+        "explanation": "Guru kaitkan 7 ÷ 3 dengan 7/3 = 2 1/3. Murid tunjuk arah songsang dengan 2 2/5 = 12/5.",
+        "elaboration": "Pasangan tukar 17/4 dan 3 1/6. Seorang melukis model dan seorang menyemak dengan kiraan.",
+        "evaluation": "Tukar 19/6 dan 22/7 kepada nombor bercampur. Tukar 2 3/5 dan 4 1/3 kepada pecahan tak wajar. Semakan guru: 3 1/6, 3 1/7, 13/5 dan 13/3. Sasaran 3/4; bina model bagi satu item."
+      },
+      "source_row": "027|67–70|Pecahan tak wajar dan nombor bercampur|Tukar 19/6 dan 22/7 kepada nombor bercampur. Tukar 2 3/5 dan 4 1/3 kepada pecahan tak wajar.|3 1/6, 3 1/7, 13/5 dan 13/3. Sasaran 3/4; bina model bagi satu item.",
+      "original_markdown_sha256": "49c2a2733b6875566a402b936953f67d6547cee013bfb22b070290d84bf86f8b"
+    },
+    "SK27-MATH-Y4-L029": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L029",
+        "curriculum": "KSSR SK",
+        "topic": "Pecahan, perpuluhan dan peratus / Penambahan pecahan dan nombor bercampur",
+        "sk": "2.1 Pecahan  ",
+        "sp": "2.1.2 — Menambah hingga tiga nombor melibatkan pecahan wajar, nombor bulat dan nombor bercampur",
+        "objective": "Pada akhir PdP, murid dapat menambah hingga tiga nombor melibatkan pecahan wajar, nombor bulat dan nombor bercampur",
+        "criteria": "Murid dapat mendapat kedua-dua jumlah dengan tepat dan menunjukkan penyebut sepunya bagi setiap soalan.",
+        "closure": "(5 minit) Murid jelaskan bila hasil pecahan perlu ditukar kepada satu unit penuh.",
+        "aids_pak21_emk": "Jalur pecahan, grid pecahan dan kad nombor bercampur. / Banding dua strategi / Nilai murni — ketelitian dan tanggungjawab ketika menyemak jawapan.",
+        "remedial_enrichment": "Pemulihan: Mulakan dengan dua pecahan berpenyebut sepunya. Pengayaan: Selesaikan soalan yang sama melalui dua kaedah.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 71–74."
+      },
+      "sha256": "0ce6cb03ef7d50a8b51f03b40eedf749915ce501aa32aed439af6d11f4b70872",
+      "sp_codes": [
+        "2.1.2"
+      ],
+      "title": "Penambahan pecahan dan nombor bercampur",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru memaparkan 1/2 dan 1/4 pada jalur pecahan; murid menganggar hasil tambah dan memilih penyebut sepunya.",
+        "exploration": "Murid susun jalur bagi 1/2 dan 1/4, lalu tukar kedua-duanya kepada perempat sebelum mencantumkannya.",
+        "explanation": "Guru bandingkan tambah bahagian pecahan dan kaedah pecahan tak wajar bagi 1 1/2 + 2/3 = 2 1/6.",
+        "elaboration": "Pasangan selesaikan 1 1/3 + 2 1/6 + 1/2. Semak sama ada bahagian pecahan membentuk satu unit penuh.",
+        "evaluation": "Kira 2 1/3 + 1/6 + 2 serta 1 3/4 + 2 1/2 + 3/8. Tunjukkan penyebut sepunya. Semakan guru: 4 1/2 dan 4 5/8. Penambahan bahagian pecahan dan keseluruhan boleh disemak."
+      },
+      "source_row": "029|71–74|Penambahan pecahan dan nombor bercampur|Kira 2 1/3 + 1/6 + 2 serta 1 3/4 + 2 1/2 + 3/8. Tunjukkan penyebut sepunya.|4 1/2 dan 4 5/8. Penambahan bahagian pecahan dan keseluruhan boleh disemak.",
+      "original_markdown_sha256": "bf6f33adee24ecc858c98bda1b6265476d1ba5ea334824c70139584ee53fc971"
+    }
+  }
+}

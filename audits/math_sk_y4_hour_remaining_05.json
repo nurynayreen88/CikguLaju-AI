@@ -1,0 +1,366 @@
+{
+  "schema": "math-sk-y4-hour-v1",
+  "records": {
+    "SK27-MATH-Y4-L076": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L076",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Mengukur objek dalam milimeter",
+        "sk": "5.1 Panjang  ",
+        "sp": "5.1.4 — Mengukur objek dalam unit milimeter",
+        "objective": "Pada akhir PdP, murid dapat mengukur objek dalam unit milimeter.",
+        "criteria": "Sekurang-kurangnya tiga daripada empat bacaan dalam toleransi 1 mm.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 173."
+      },
+      "sha256": "1774bc8067a4f8679cb7704b5724366b8be485899d3afbde3ebacf97e024eae2",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "title": "Mengukur objek dalam milimeter",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris dengan senggatan mm dan cm; murid menamakan unit untuk objek kecil.",
+        "exploration": "Dengan pembaris, murid bandingkan bacaan objek yang bermula di sifar dan bacaan objek yang bermula di senggatan lain.",
+        "explanation": "Guru menunjukkan kedudukan tanda sifar pada pembaris, cara meletakkan objek selari dan membaca tanda mm. Murid mengukur satu pemadam secara berpandu.",
+        "elaboration": "Murid mengukur pemadam, klip kertas dan kad kecil bermula pada tanda 0 pembaris. Mereka merekod mm, membanding bacaan pasangan dan membetulkan ralat paralaks.",
+        "evaluation": "Ukur panjang klip, lebar pemadam, lebar kad dan panjang pensel dalam mm. Gunakan pembaris dengan tanda sifar. Semakan guru: Sekurang-kurangnya 3/4 bacaan dalam toleransi 1 mm daripada ukuran rujukan guru. Mata tegak di atas senggatan."
+      },
+      "source_row": "076|173|Mengukur objek dalam milimeter|Ukur panjang klip, lebar pemadam, lebar kad dan panjang pensel dalam mm. Gunakan pembaris dengan tanda sifar.|Sekurang-kurangnya 3/4 bacaan dalam toleransi 1 mm daripada ukuran rujukan guru. Mata tegak di atas senggatan.",
+      "original_markdown_sha256": "d189f01012a83705e039aa201e11bc24d6f8b01cef873f7e520bbf94c4270f69"
+    },
+    "SK27-MATH-Y4-L078": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L078",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Menganggar jarak dalam kilometer",
+        "sk": "5.1 Panjang  ",
+        "sp": "5.1.5 — Menganggar jarak dalam unit kilometer",
+        "objective": "Pada akhir PdP, murid dapat menganggar jarak dalam unit kilometer.",
+        "criteria": "Tiga jarak munasabah serta satu alasan berdasarkan laluan rujukan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 176."
+      },
+      "sha256": "90a0c8a61e1e4ce947f9456d522bb20b6be8845dc5caa8d4dbced8017486e897",
+      "sp_codes": [
+        "5.1.5"
+      ],
+      "title": "Menganggar jarak dalam kilometer",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris dengan senggatan mm dan cm; murid menamakan unit untuk objek kecil.",
+        "exploration": "Bandingkan panjang laluan pada peta dengan jalur rujukan. Murid susun laluan daripada paling pendek kepada paling panjang.",
+        "explanation": "Guru memperkenalkan penanda aras 1 km menggunakan peta kawasan setempat yang mempunyai skala; murid membandingkan jarak 1 km dengan 5 km.",
+        "elaboration": "Murid meneliti empat laluan pada peta berskala, menganggar jarak dalam km, kemudian membandingkan dengan jarak yang diukur menggunakan skala peta; murid menyatakan sama ada anggaran awal munasabah dengan berpandukan skala.",
+        "evaluation": "Pada peta latihan, guru sediakan laluan rujukan 20 km sepanjang 4 cm. Anggarkan jarak bagi laluan sepanjang kira-kira 3 cm, 6 cm dan 9 cm pada skala yang sama. Semakan guru: Kira-kira 15 km, 30 km dan 45 km. Alasan banding panjang dengan laluan 20 km."
+      },
+      "source_row": "078|176|Menganggar jarak dalam kilometer|Pada peta latihan, guru sediakan laluan rujukan 20 km sepanjang 4 cm. Anggarkan jarak bagi laluan sepanjang kira-kira 3 cm, 6 cm dan 9 cm pada skala yang sama.|Kira-kira 15 km, 30 km dan 45 km. Alasan banding panjang dengan laluan 20 km.",
+      "original_markdown_sha256": "e4d3de967084e0d7279849ca3d7b2b3c3984de2f3c49f52ee37f2d15ff754984"
+    },
+    "SK27-MATH-Y4-L079": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L079",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Tambah hingga tiga ukuran panjang",
+        "sk": "5.1 Panjang  ",
+        "sp": "5.1.6 — Menyelesaikan ayat matematik tambah hingga tiga ukuran panjang melibatkan milimeter dan sentimeter serta meter dan kilometer",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tambah hingga tiga ukuran panjang melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+        "criteria": "Kedua-dua jumlah tepat dalam unit gabungan dengan penukaran ditunjukkan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 177–178."
+      },
+      "sha256": "a60bff5409c70cffefb43c79029406f1eafcafe4ecd46de3685a31fa6465355c",
+      "sp_codes": [
+        "5.1.6"
+      ],
+      "title": "Tambah hingga tiga ukuran panjang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris dengan senggatan mm dan cm; murid menamakan unit untuk objek kecil.",
+        "exploration": "Asingkan km, m, cm dan mm pada kad. Murid susun setiap set ukuran ke dalam lajur unit yang sama.",
+        "explanation": "Guru membimbing 35 mm + 45 mm + 20 mm = 100 mm = 10 cm; murid menyusun ukuran dalam unit sama dan menunjukkan pengumpulan semula.",
+        "elaboration": "Murid menyelesaikan 2 km 350 m + 1 km 750 m + 900 m = 5 km; 4 cm 8 mm + 3 cm 7 mm = 8 cm 5 mm; 1 km 200 m + 850 m = 2 km 50 m; serta satu soalan rakan.",
+        "evaluation": "Jumlahkan 2 km 450 m, 850 m dan 1 km 125 m. Jumlahkan juga 15 cm 4 mm dengan 8 cm 9 mm. Nyatakan kedua-dua hasil dalam unit gabungan. Semakan guru: 4 km 425 m dan 24 cm 3 mm. Satu penukaran unit ditunjukkan bagi setiap item."
+      },
+      "source_row": "079|177–178|Tambah hingga tiga ukuran panjang|Jumlahkan 2 km 450 m, 850 m dan 1 km 125 m. Jumlahkan juga 15 cm 4 mm dengan 8 cm 9 mm. Nyatakan kedua-dua hasil dalam unit gabungan.|4 km 425 m dan 24 cm 3 mm. Satu penukaran unit ditunjukkan bagi setiap item.",
+      "original_markdown_sha256": "700d2f719187c38e276c6cef66db14d9d69d4c65490275245013b67c69e13f36"
+    },
+    "SK27-MATH-Y4-L080": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L080",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Tolak hingga dua ukuran panjang daripada satu ukuran",
+        "sk": "5.1 Panjang  ",
+        "sp": "5.1.7 — Menyelesaikan ayat matematik tolak ukuran panjang hingga dua nilai dari satu nilai melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik tolak ukuran panjang hingga dua nilai dari satu nilai melibatkan milimeter dan sentimeter serta meter dan kilometer.",
+        "criteria": "Baki pertengahan dan akhir tepat dalam km dan m.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 179–180."
+      },
+      "sha256": "4d5ec5657c97013dd97826a6802974febc8b2e6c9e311ec6c4f70fa52d42fa99",
+      "sp_codes": [
+        "5.1.7"
+      ],
+      "title": "Tolak hingga dua ukuran panjang daripada satu ukuran",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris dengan senggatan mm dan cm; murid menamakan unit untuk objek kecil.",
+        "exploration": "Pada jalur jarak, tandakan kedudukan awal dan dua bahagian yang ditolak. Label baki selepas setiap perubahan.",
+        "explanation": "Guru membimbing 2 m − 65 cm − 45 cm = 200 cm − 110 cm = 90 cm. Murid menunjukkan langkah menukar unit sebelum menolak.",
+        "elaboration": "Murid menyelesaikan 3 km − 750 m − 500 m = 1 km 750 m; 5 cm − 18 mm − 12 mm = 20 mm; 4 m − 125 cm − 75 cm = 2 m; serta satu soalan baharu secara berpasangan.",
+        "evaluation": "Daripada 8 km 350 m, tolak 2 km 875 m dan 760 m. Catat baki pertengahan serta akhir dalam km dan m. Semakan guru: 5 km 475 m dan 4 km 715 m. Kedua-dua penukaran kepada unit yang sama betul."
+      },
+      "source_row": "080|179–180|Tolak hingga dua ukuran panjang daripada satu ukuran|Daripada 8 km 350 m, tolak 2 km 875 m dan 760 m. Catat baki pertengahan serta akhir dalam km dan m.|5 km 475 m dan 4 km 715 m. Kedua-dua penukaran kepada unit yang sama betul.",
+      "original_markdown_sha256": "5eec7be3e6578027dfda69e04db6479d26cfc9f421fa3f0fe0639ede7b04b6ed"
+    },
+    "SK27-MATH-Y4-L081": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L081",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Darab dan bahagi ukuran panjang",
+        "sk": "5.1 Panjang  ",
+        "sp": "5.1.8 — Menyelesaikan ayat matematik darab melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.; 5.1.9 — Menyelesaikan ayat matematik bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik darab melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer. dan menyelesaikan ayat matematik bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan milimeter, sentimeter, meter dan kilometer.",
+        "criteria": "Kedua-dua hasil tepat dalam unit gabungan dan satu hasil disemak dalam unit tunggal.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Pembaris mm/cm, pita meter, peta skala km dan kad ukuran. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 181–183."
+      },
+      "sha256": "8be1183583be2737ea84d8a3941fe919b2547ae3bd546b9976423de5a4275972",
+      "sp_codes": [
+        "5.1.8",
+        "5.1.9"
+      ],
+      "title": "Darab dan bahagi ukuran panjang",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan pembaris dengan senggatan mm dan cm; murid menamakan unit untuk objek kecil.",
+        "exploration": "Lukis tujuh jalur dengan panjang sama. Bandingkan kaedah unit tunggal dengan pecahan panjang kepada dua unit.",
+        "explanation": "Guru membimbing 4 × 35 mm = 140 mm = 14 cm dan 240 cm ÷ 3 = 80 cm. Murid mengenal operasi daripada situasi kumpulan sama banyak.",
+        "elaboration": "Murid menukar 1 m 50 cm kepada 150 cm dan mengira 2 × 150 cm; kemudian membahagikan 600 mm kepada tiga bahagian sama. Pasangan menulis jawapan semula dalam unit yang sesuai.",
+        "evaluation": "Kira 7 × 12 cm 8 mm dan 5 km 250 m ÷ 5. Nyatakan hasil dalam unit gabungan. Semakan guru: 89 cm 6 mm dan 1 km 50 m. Pembahagian atau darab boleh disemak dalam unit tunggal."
+      },
+      "source_row": "081|181–183|Darab dan bahagi ukuran panjang|Kira 7 × 12 cm 8 mm dan 5 km 250 m ÷ 5. Nyatakan hasil dalam unit gabungan.|89 cm 6 mm dan 1 km 50 m. Pembahagian atau darab boleh disemak dalam unit tunggal.",
+      "original_markdown_sha256": "445f9eb58cdfa6ac1d580785e6181d76c221d50207f026706064d0e066b1320e"
+    },
+    "SK27-MATH-Y4-L083": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L083",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Operasi bergabung tambah dan tolak jisim",
+        "sk": "5.2 Jisim  ",
+        "sp": "5.2.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak jisim melibatkan unit gram dan kilogram",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung tambah dan tolak jisim melibatkan unit gram dan kilogram.",
+        "criteria": "Kedua-dua hasil tepat dengan penukaran unit atau pertukaran bentuk lazim.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Penimbang, kad kg/g dan carta penukaran unit. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 184–185."
+      },
+      "sha256": "731919f6049722c10c975ffee1667d0df9c52d8b1a8ea47435a9479461971003",
+      "sp_codes": [
+        "5.2.1"
+      ],
+      "title": "Operasi bergabung tambah dan tolak jisim",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan dua objek berlabel 500 g dan 1 kg; murid membanding jisim.",
+        "exploration": "Isih kad penimbang mengikut tambah atau tolak. Murid tukarkan semua ukuran dalam satu urutan transaksi kepada gram.",
+        "explanation": "Guru membimbing murid menukar 1 kg kepada 1 000 g. Murid menyelesaikan 1 kg + 250 g − 400 g = 850 g menggunakan jadual unit.",
+        "elaboration": "Berpasangan, murid menyelesaikan 1 kg + 350 g − 200 g dan 2 kg − 650 g + 150 g; mereka menyatukan unit kepada gram sebelum mengira.",
+        "evaluation": "Kira 5 kg 640 g + 2 kg 870 g − 1 kg 955 g. Kira juga 10 kg 120 g − 2 kg 450 g + 780 g. Semakan guru: 6 kg 555 g dan 8 kg 450 g. Penukaran kepada gram atau bentuk lazim dengan pertukaran betul."
+      },
+      "source_row": "083|184–185|Operasi bergabung tambah dan tolak jisim|Kira 5 kg 640 g + 2 kg 870 g − 1 kg 955 g. Kira juga 10 kg 120 g − 2 kg 450 g + 780 g.|6 kg 555 g dan 8 kg 450 g. Penukaran kepada gram atau bentuk lazim dengan pertukaran betul.",
+      "original_markdown_sha256": "b8a2d1382dbc2797b275707bb9cdafe3126737b35b99bcb4cf7433c06509ff7f"
+    },
+    "SK27-MATH-Y4-L085": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L085",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Operasi bergabung darab dan bahagi jisim",
+        "sk": "5.2 Jisim  ",
+        "sp": "5.2.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi jisim melibatkan unit gram dan kilogram",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung darab dan bahagi jisim melibatkan unit gram dan kilogram.",
+        "criteria": "Kedua-dua hasil tepat dalam kg dan g dan urutan operasi ditunjukkan.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Penimbang, kad kg/g dan carta penukaran unit. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 186–187."
+      },
+      "sha256": "1701ce83ecec221252bb1f9ff084b45da142cc24aba11c90a1b54d19584f3ef5",
+      "sp_codes": [
+        "5.2.2"
+      ],
+      "title": "Operasi bergabung darab dan bahagi jisim",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan dua objek berlabel 500 g dan 1 kg; murid membanding jisim.",
+        "exploration": "Guna rajah bahagian untuk membezakan lima kumpulan jisim daripada enam bahagian sama rata. Pilih operasi pertama.",
+        "explanation": "Guru memodelkan 3 × 500 g ÷ 5 = 300 g dengan tiga pek dan lima bekas. Murid mengenal pasti urutan operasi dan unit jawapan.",
+        "elaboration": "Murid menyelesaikan 3 × 200 g ÷ 2 dan 2 × 500 g ÷ 4. Mereka menyemak jumlah jisim dengan model pek makanan dan membuktikan bahagi sama rata.",
+        "evaluation": "Kira 5 × 3 kg 300 g ÷ 6 dan 8 kg 400 g ÷ 7 × 3. Nyatakan hasil dalam kg dan g. Semakan guru: 2 kg 750 g dan 3 kg 600 g. Kedua-dua urutan operasi ditunjukkan."
+      },
+      "source_row": "085|186–187|Operasi bergabung darab dan bahagi jisim|Kira 5 × 3 kg 300 g ÷ 6 dan 8 kg 400 g ÷ 7 × 3. Nyatakan hasil dalam kg dan g.|2 kg 750 g dan 3 kg 600 g. Kedua-dua urutan operasi ditunjukkan.",
+      "original_markdown_sha256": "1d36295c93d40e9e8f3715e510b39f7dc83285e58287724650a16e47781a4e51"
+    },
+    "SK27-MATH-Y4-L087": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L087",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Operasi bergabung tambah dan tolak isi padu cecair",
+        "sk": "5.3 Isi padu cecair  ",
+        "sp": "5.3.1 — Menyelesaikan ayat matematik operasi bergabung tambah dan tolak isi padu cecair melibatkan unit mililiter dan liter",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung tambah dan tolak isi padu cecair melibatkan unit mililiter dan liter.",
+        "criteria": "Kedua-dua hasil tepat dengan tanda operasi dan penukaran betul.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Bekas bersenggat, botol L/mL dan kad isi padu cecair. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 188–189."
+      },
+      "sha256": "1a8c0551a4a1002c8ebac0a86f3b63a4d33a5e6c60a8926a314826947663651e",
+      "sp_codes": [
+        "5.3.1"
+      ],
+      "title": "Operasi bergabung tambah dan tolak isi padu cecair",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan 1 L air yang ditambah 250 mL dan digunakan 400 mL; murid menganggar baki dalam mL sebelum mengira.",
+        "exploration": "Guna kad bacaan jag untuk menjejak jumlah awal, isi yang ditambah dan isi yang dituang. Murid samakan unit dahulu.",
+        "explanation": "Guru menunjukkan 1 L + 250 mL − 400 mL = 850 mL dengan rajah paras air. Murid menukar L kepada mL sebelum mengira.",
+        "elaboration": "Murid melakar bekas 1 L, menambah 350 mL dan mengeluarkan 200 mL. Kemudian mereka mengira 2 L − 500 mL + 250 mL dengan carta L/mL.",
+        "evaluation": "Kira 3 L 275 mL + 1 L 850 mL − 950 mL serta 6 L 200 mL − 2 L 480 mL + 725 mL. Semakan guru: 4 L 175 mL dan 4 L 445 mL. Tanda operasi dan penukaran unit betul."
+      },
+      "source_row": "087|188–189|Operasi bergabung tambah dan tolak isi padu cecair|Kira 3 L 275 mL + 1 L 850 mL − 950 mL serta 6 L 200 mL − 2 L 480 mL + 725 mL.|4 L 175 mL dan 4 L 445 mL. Tanda operasi dan penukaran unit betul.",
+      "original_markdown_sha256": "e8845ae51c791043ff642e5ddc50eeeba8e75de1dc8c341aa3e05981948815bd"
+    },
+    "SK27-MATH-Y4-L089": {
+      "source": {
+        "subject": "Matematik",
+        "year": 4,
+        "lesson_id": "SK27-MATH-Y4-L089",
+        "curriculum": "KSSR SK",
+        "topic": "Ukuran dan sukatan / Operasi bergabung darab dan bahagi isi padu cecair",
+        "sk": "5.3 Isi padu cecair  ",
+        "sp": "5.3.2 — Menyelesaikan ayat matematik operasi bergabung darab dan bahagi isi padu cecair melibatkan unit mililiter dan liter",
+        "objective": "Pada akhir PdP, murid dapat menyelesaikan ayat matematik operasi bergabung darab dan bahagi isi padu cecair melibatkan unit mililiter dan liter.",
+        "criteria": "Isi setiap jag tepat dan jumlah disahkan melalui darab.",
+        "closure": "(5 minit) Murid nyatakan satu langkah yang menyokong jawapan dan guru membetulkan satu kesilapan lazim.",
+        "aids_pak21_emk": "Bekas bersenggat, botol L/mL dan kad isi padu cecair. / Banding ukuran berpasangan / Ketelitian",
+        "remedial_enrichment": "Pemulihan: Bimbing satu ukuran atau penukaran dengan alat dan carta unit. Pengayaan: Bina ukuran baharu dan sahkan dengan kaedah kedua.",
+        "reflection": "",
+        "reference": "Rujukan: DSKP Matematik Tahun 4; Buku Teks hlm. 190–191."
+      },
+      "sha256": "7b9417210299b09acbccee29f69c2351904939dae1cfaf9f23e37c2337d5852d",
+      "sp_codes": [
+        "5.3.2"
+      ],
+      "title": "Operasi bergabung darab dan bahagi isi padu cecair",
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "phases": {
+        "engagement": "Guru menunjukkan empat botol 250 mL diagih sama rata kepada dua jag; murid memilih darab dan bahagi untuk menentukan isi setiap jag.",
+        "exploration": "Lakar empat botol dan lapan jag. Murid tunjuk perbezaan antara jumlah cecair dan isi setiap jag.",
+        "explanation": "Guru membimbing 4 × 250 mL ÷ 2 = 500 mL bagi setiap jag; murid menerangkan maksud darab dan bahagi dalam situasi.",
+        "elaboration": "Murid agihkan tiga botol 600 mL kepada empat bekas secara simulasi. Pasangan semak bahawa empat bahagian 450 mL bersamaan jumlah asal.",
+        "evaluation": "Empat botol 1 L 250 mL dituangkan sama rata ke 8 jag. Cari isi padu setiap jag dan semak jumlahnya. Semakan guru: 625 mL setiap jag. 8 × 625 mL = 5 000 mL."
+      },
+      "source_row": "089|190–191|Operasi bergabung darab dan bahagi isi padu cecair|Empat botol 1 L 250 mL dituangkan sama rata ke 8 jag. Cari isi padu setiap jag dan semak jumlahnya.|625 mL setiap jag. 8 × 625 mL = 5 000 mL.",
+      "original_markdown_sha256": "28661fe7176e1ee22b1b26a0a97f015ef47b680af5da43c8829850dd8fee42e8"
+    }
+  }
+}

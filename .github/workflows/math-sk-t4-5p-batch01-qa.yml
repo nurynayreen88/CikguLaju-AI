@@ -8,6 +8,8 @@ on:
       - 'web/math_sk_5p_candidate_render.py'
       - 'web/math_sk_5p_candidate_web.py'
       - 'web/math_sk_5p_release.py'
+      - 'web/math_sk_5p_hour_batch.py'
+      - 'audits/math_sk_y4_hour_remaining_*.json'
       - 'web/math_sk_5p_batch_expansion.py'
       - 'audits/rph_5p_math_sk_t4_batch0[234]_20261130.json'
       - 'audits/rph_5p_math_sk_t4_batches02_04_print_locks_20261130.json'
@@ -57,6 +59,34 @@ jobs:
                       assert label in text, (path,label)
                   page.get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(str(path.with_suffix('.png')))
           print('16 Word-converted and 16 native one-page PDFs verified; live delivery review pending')
+          PY
+      - run: |
+          mkdir -p qa_math_hour
+          python - <<'PY'
+          from pathlib import Path
+          from web.math_sk_5p_candidate_render import render_selected
+          from web.math_sk_5p_hour_batch import REMAINING_BY_ID, record_for
+          out = Path("qa_math_hour")
+          for lesson in REMAINING_BY_ID:
+              teacher = {"teacher_class":"4 Amanah","teacher_students":"30","teacher_start":"08:00","teacher_end":"09:00"}
+              (out / f"{lesson}.docx").write_bytes(render_selected(record_for(lesson), "word", teacher, published=True))
+          PY
+          libreoffice -env:UserInstallation=file:///tmp/lo-math-hour --headless --convert-to pdf --outdir qa_math_hour qa_math_hour/*.docx
+          python - <<'PY'
+          from pathlib import Path
+          import fitz
+          import unicodedata
+          files = list(Path("qa_math_hour").glob("*.pdf"))
+          assert len(files) == 63
+          for path in files:
+              with fitz.open(path) as pdf:
+                  assert len(pdf) == 1, path
+                  page = pdf[0]
+                  assert abs(page.rect.width - 595.28) < 2 and abs(page.rect.height - 841.89) < 2, path
+                  text = unicodedata.normalize("NFKC", page.get_text())
+                  for expected in ("4 Amanah", "Penglibatan", "Penerokaan", "Penerangan", "Pengembangan", "Penilaian", "Refleksi"):
+                      assert expected in text, (path, expected)
+          print("63 personalized Word files verified as one-page A4 PDFs")
           PY
       - run: PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_candidate_web.py -v
       - uses: actions/upload-artifact@v4
