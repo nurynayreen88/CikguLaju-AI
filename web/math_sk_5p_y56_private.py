@@ -53,6 +53,15 @@ def inventory():
     require(len(records)==len(o)==len(expected)==234 and set(rows)==set(overlay)==IDS,"Candidate inventory mismatch")
     return rows,overlay,expected
 
+@lru_cache(maxsize=1)
+def evidence_overlay():
+    data=json.loads(checked("audits/math_sk_y5_y6_5p_pbd_evidence_overlay_20261130.json","35227c028ca49639f247e4e7e3bd9081120d365d"))
+    rows=data["records"]
+    expected={"SK27-MATH-Y5-L032","SK27-MATH-Y5-L049","SK27-MATH-Y5-L113","SK27-MATH-Y5-L114","SK27-MATH-Y6-L032","SK27-MATH-Y6-L053"}
+    require(data["status"]=="QA_HOLD" and len(rows)==6 and {r["lesson_id"] for r in rows}==expected,"Evidence overlay inventory mismatch")
+    require(all(r["ready"] is False and r["status"] in ("CLARIFIED","TEXTBOOK_TRANSCRIPTION_VERIFIED") for r in rows),"Invalid evidence review status")
+    return {r["lesson_id"]:r for r in rows}
+
 def candidate(lesson):
     require(isinstance(lesson,str) and lesson in IDS,"Unknown candidate")
     rows,overlay,expected=inventory()
@@ -73,7 +82,12 @@ def candidate(lesson):
     source={"subject":"Matematik","year":y,"lesson_id":lesson,"curriculum":"KSSR SK","topic":r["title"],"sk":sk,"sp":sp,"objective":o["objective"],"criteria":o["success_criteria"],"closure":f"({r['closure_minutes']} minit) "+r["closure"],"aids_pak21_emk":r["materials"]+" / "+r["pak21"]+" / "+r["emk"],"remedial_enrichment":"Pemulihan: "+r["remedial"]+" Pengayaan: "+r["enrichment"],"reflection":"","reference":f"Rujukan: DSKP Matematik Tahun {y}; Buku Teks hlm. {r['pages']}. DRAF QA DALAMAN — BELUM TERBIT."}
     c={k:source[k] for k in ("subject","year","lesson_id","curriculum")}
     c.update(source_sha256=sha(json.dumps(source,ensure_ascii=False,sort_keys=True).encode()),phases=phases)
-    return source,c,{"lesson_id":lesson,"year":y,"curriculum":"KSSR SK","title":r["title"],"sp_codes":codes,"duration_minutes":minutes,"ready":False}
+    evidence=r["teacher_answer"]
+    review=evidence_overlay().get(lesson)
+    if review:
+        require(review["original_task"]==r["pbd_task"] and review["original_evidence"]==evidence,"Evidence overlay source mismatch")
+        evidence=review["reviewed_evidence"]
+    return source,c,{"teacher_evidence":evidence,"lesson_id":lesson,"year":y,"curriculum":"KSSR SK","title":r["title"],"sp_codes":codes,"duration_minutes":minutes,"ready":False}
 
 def render_private(lesson,fmt,teacher):
     """Internal test only; never strips the QA watermark."""
