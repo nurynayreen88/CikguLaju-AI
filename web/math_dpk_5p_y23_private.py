@@ -62,6 +62,23 @@ def pbd_overlay():
         require(row["ready"] is False and row["original_task"]==r["phases"]["evaluation"] and row["original_evidence"]==r["teacher_evidence"],"Original PBD drift")
         require(bool(row["revised_task"].strip()) and bool(row["revised_evidence"].strip()),"Incomplete PBD clarification")
     return {r["lesson_id"]:r for r in rows}
+@lru_cache(maxsize=1)
+def measurable_objectives():
+    locks={2:"2a06a2ffccc8f58d04b96867b6b5030c905ac953",3:"d7c0bfd997df79ecd61026a6d330fc7002bd3cbb"}
+    result={}
+    for y in (2,3):
+        raw=(ROOT/"audits"/f"math_dpk_y{y}_5p_measurable_objectives_20261130.json").read_bytes()
+        require(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==locks[y],"Objective lock mismatch")
+        rows=json.loads(raw)["records"]
+        require(len(rows)==117,"Objective inventory")
+        for row in rows:
+            lesson=row["lesson_id"]
+            draft,_=inventory()[lesson]
+            require(lesson not in result and draft["year"]==y and row["ready"] is False and row["original"]==draft["objective"],"Original objective drift")
+            require(row["revised"].startswith("Pada akhir PdP, murid dapat ") and "kriteria kejayaan" not in row["revised"],"Incomplete objective")
+            result[lesson]=row["revised"]
+    require(set(result)==set(inventory()),"Objective identity")
+    return result
 def candidate(lesson):
     require(isinstance(lesson,str) and lesson in inventory(),"Unknown DPK lesson")
     r,s=inventory()[lesson]
@@ -74,6 +91,7 @@ def candidate(lesson):
         source["reference"]="Rujukan: "+special["reviewed_session_reference"]+". DRAF QA DALAMAN — BELUM TERBIT."
         source["criteria"]=special["criteria"]
         source["objective"]="Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 1000 dengan mengumpul semula serta menyemak satu hasil melalui operasi tambah."
+    source["objective"]=measurable_objectives()[lesson]
     raw=json.dumps(source,ensure_ascii=False,sort_keys=True).encode()
     c={k:source[k] for k in ("subject","year","lesson_id","curriculum")}
     phases={k:f"({t} minit) "+r["phases"][k] for k,t in zip(PHASE_KEYS,r["phase_minutes"],strict=True)}
