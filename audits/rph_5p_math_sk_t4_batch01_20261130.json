@@ -23,10 +23,10 @@
       "source_evidence_pbd": "RM8 100 dan RM2 664.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru tunjuk resit RM138 seunit dan pesanan 24 set; murid anggar jumlah melebihi RM2 000.",
@@ -42,7 +42,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid mengira kedua-dua kos pesanan dengan tepat (2/2), termasuk unit RM."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L046",
@@ -60,10 +62,10 @@
       "source_evidence_pbd": "RM420 dan RM360.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru papar jumlah sumbangan RM7 560 untuk 18 penerima; murid nyatakan makna agihan sama rata.",
@@ -79,7 +81,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua nilai seunit dengan tepat (2/2), termasuk unit RM."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L048",
@@ -97,10 +101,10 @@
       "source_evidence_pbd": "RM20 470 dan RM8 985.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru papar baki RM18 500, penerimaan RM2 750 dan bayaran RM3 425; murid kenal pasti tanda operasi.",
@@ -116,7 +120,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua baki dengan tepat (2/2) mengikut urutan operasi."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L050",
@@ -134,10 +140,10 @@
       "source_evidence_pbd": "RM4 200 dan RM580.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru papar RM8 400 bagi 12 set; murid jangka sama ada harga lima set lebih kecil daripada jumlah asal.",
@@ -153,7 +159,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menyelesaikan kedua-dua operasi bergabung dengan tepat (2/2) dan merekod satu hasil perantaraan."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L055",
@@ -171,10 +179,10 @@
       "source_evidence_pbd": "Yen, paun sterling dan dolar Amerika Syarikat.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru tunjuk kad bendera Jepun, United Kingdom dan Amerika Syarikat; murid sebut negara yang dikenali.",
@@ -190,7 +198,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid memadankan tiga negara dengan mata wang yang tepat (3/3) dan menyebut satu nama penuh."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L063",
@@ -208,10 +218,10 @@
       "source_evidence_pbd": "1 jam 35 minit dan 2 jam 45 minit.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru papar waktu mula 08:45 dan tamat 10:20; murid anggar tempoh lebih daripada sejam.",
@@ -227,7 +237,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua tempoh dengan tepat (2/2) dan menunjukkan satu lompatan garis masa."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L071",
@@ -245,10 +257,10 @@
       "source_evidence_pbd": "64 hari atau 9 minggu 1 hari; 14 hari atau 2 minggu.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru tunjuk kad tempoh satu kem 2 minggu 3 hari; murid nyatakan bilangan hari dalam seminggu.",
@@ -264,7 +276,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menyelesaikan satu darab dan satu bahagi masa dengan tepat (2/2), dengan unit yang betul."
     },
     {
       "lesson_id": "SK27-MATH-Y4-L073",
@@ -282,10 +296,10 @@
       "source_evidence_pbd": "2 jam 45 minit dan 2 jam 25 minit; perjalanan pertama 20 minit lebih lama.",
       "phase_minutes": [
         3,
-        7,
+        6,
         5,
-        8,
-        7
+        7,
+        6
       ],
       "phases": {
         "engagement": "Guru paparkan jadual perjalanan 07:35–10:10; murid anggar tempoh antara dua hingga tiga jam.",
@@ -301,7 +315,9 @@
         "full SK/SP wording and support fields from source",
         "V5 Word/native PDF and converted Word page QA",
         "academic review"
-      ]
+      ],
+      "closure_minutes": 3,
+      "success_criteria": "Murid menentukan kedua-dua tempoh perjalanan dengan tepat dan menyatakan beza serta perjalanan yang lebih lama (3/3)."
     }
   ]
 }
