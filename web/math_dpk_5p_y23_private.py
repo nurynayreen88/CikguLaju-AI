@@ -103,10 +103,19 @@ def candidate(lesson):
     item={"lesson_id":lesson,"year":y,"unit_title":s["unit_title"],"title":r["title"],"sp_codes":[x["code"] for x in r["sp"]],"sk_sp_pairs":[(x["code"].rsplit(".",1)[0],x["code"]) for x in r["sp"]],"duration_minutes":r["duration_minutes"],"teacher_evidence":overlay["revised_evidence"] if overlay else r["teacher_evidence"],"ready":False}
     return source,c,item
 def render_private(lesson,fmt,teacher):
+    return _render(lesson,fmt,teacher,published=False)
+def render_published(lesson,fmt,teacher):
+    from web.math_dpk_5p_y23_release import is_released
+    _,_,item=candidate(lesson)
+    require(is_released(item['year'],lesson),"DPK release not approved")
+    return _render(lesson,fmt,teacher,published=True)
+def _render(lesson,fmt,teacher,*,published):
     from web.rph_5p_v5_layout import render_word,MATH_V5
     from tools.audit_science_5p_native_pdf_20261128 import render_pdf
     from web.kp2027_pilot_teacher_fields import parse_teacher_fields
     source,c,item=candidate(lesson)
+    if published:
+        source["reference"]=source["reference"].removesuffix(" DRAF QA DALAMAN — BELUM TERBIT.")
     parsed=parse_teacher_fields(teacher)
     profile=dict(zip(("class","date","time","students"),(parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"))))
     source["reflection"]=parsed["_reflection"] if parsed["_reflection_mode"]=="manual" else "Bil. murid menguasai:     Belum menguasai:\nTindakan: Pemulihan seperti di atas dan pentaksiran semula."
