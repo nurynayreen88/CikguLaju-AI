@@ -9,6 +9,7 @@ from docx import Document
 import fitz
 from web import math_sk_5p_candidate_web as candidate
 from web import math_sk_5p_candidate_selection as selection
+from web.math_sk_5p_batch_expansion import NEW_IDS, record_for, UNIT_NAMES
 from web_v1_sessions import issue_session_ticket
 
 SECRET="test-only-math-sk-5p-candidate-not-production"
@@ -21,7 +22,8 @@ class CandidateTest(unittest.TestCase):
         self.app.register_blueprint(candidate.create_blueprint())
         self.app.register_blueprint(candidate.create_blueprint(published=True))
         self.client=self.app.test_client()
-        self.records=json.loads(selection.BANK.read_text())["records"]
+        self.records=json.loads(selection.BANK.read_text())["records"]+[record_for(x) for x in sorted(NEW_IDS)]
+        self.assertEqual(len({r["lesson_id"] for r in self.records}),42)
         self.account={"telegram_user_id":42,"authenticated":True,"free_remaining":10,"rakan_pembangun":True}
         stack=ExitStack()
         self.addCleanup(stack.close)
@@ -35,7 +37,7 @@ class CandidateTest(unittest.TestCase):
     def identity(self,endpoint,args,**kwargs):
         r=next(x for x in self.records if x["lesson_id"]==args["lesson"])
         return {"available":True,"year":4,"subject":"MATH","unit":args["unit"],"token":r["lesson_id"],
-                "unit_title":"Wang" if r["sp_codes"][0].startswith("3.") else "Masa dan waktu",
+                "unit_title":UNIT_NAMES[r["sp_codes"][0][0]],
                 "topic":r["title"],"standards":[{"sk":s.rsplit(".",1)[0],"sp":s} for s in r["sp_codes"]]}
     def payload(self,r,fmt="word",**updates):
         return {"year":4,"subject":"MATH","unit":UNIT,"lesson":r["lesson_id"],"format":fmt,"rph_variant":"5p",**updates}
@@ -43,7 +45,7 @@ class CandidateTest(unittest.TestCase):
         return self.client.post(candidate.URL,json=self.payload(r,fmt,**updates),headers={"Origin":candidate.ORIGIN})
     def login(self):
         self.client.set_cookie(candidate.COOKIE,issue_session_ticket(42,SECRET))
-    def test_all_eight_personalized_downloads(self):
+    def test_all_42_personalized_downloads(self):
         self.login()
         for r in self.records:
             for fmt in ("word","pdf"):
@@ -79,7 +81,7 @@ class CandidateTest(unittest.TestCase):
         self.assertEqual(self.post(r).status_code,404)
 
 
-    def test_published_eight_only_and_no_charge_on_denial(self):
+    def test_published_42_only_and_no_charge_on_denial(self):
         from web.math_sk_5p_release import FLAG, is_released
         self.login()
         url="/api/kssr/sk/math/5p/download"
