@@ -1,0 +1,480 @@
+{
+  "schema": "cikgulaju.math_sk.5p.source_adaptation_candidate.v1",
+  "status": "QA_HOLD",
+  "source": {
+    "commit": "4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55",
+    "path": "staging/matematik/tahun4/slot_30_minit.tsv",
+    "blob_sha": "619869a8b9799695995f2bf229b5714607226124"
+  },
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y4-L005",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "melengkapkan pola nombor dalam dua arah",
+      "sp_codes": [
+        "1.5.1",
+        "1.5.2"
+      ],
+      "textbook_pages": "11–12",
+      "original_source_row": "005|1.5.1, 1.5.2|11–12|melengkapkan pola nombor dalam dua arah|Jalur pola nombor, kad beza dan garis nombor.|Tunjukkan pola 36 500, 35 500, 34 500. Catat perubahan antara nombor dan periksa arah sebelum menyambung.|Tanda beza antara dua nombor berturutan dan gunakan anak panah untuk menjelaskan arah pola.|Cari sela dan isi ruang bagi 20 450, 20 550, __, 20 750 serta 94 000, 84 000, __, 64 000.|Sela +100 dan 20 650; sela −10 000 dan 74 000.",
+      "materials_from_source": "Jalur pola nombor, kad beza dan garis nombor.",
+      "source_evidence_pbd": "Sela +100 dan 20 650; sela −10 000 dan 74 000.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Paparkan pola 36 500, 35 500, 34 500; murid ramal nombor berikutnya.",
+        "exploration": "Murid tanda jarak 1 000 pada garis nombor dan susun kad mengikut arah menurun.",
+        "explanation": "Guru minta murid jelaskan beza −1 000 dan bandingkan dengan pola menaik.",
+        "elaboration": "Pasangan lengkapkan 20 450, 20 550, □, 20 750 serta nyatakan sela +100.",
+        "evaluation": "Individu lengkapkan 94 000, 84 000, □, 64 000; guru semak 74 000 dan hasil pasangan 20 650."
+      },
+      "success_criteria": "Murid melengkapkan dua pola dengan tepat dan menyatakan sela setiap pola.",
+      "support": {
+        "remedial": "Murid menggunakan garis nombor bertanda sela.",
+        "enrichment": "Bina pola menaik dan menurun dengan sela sendiri.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L011",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "membahagi nombor hingga 100 000",
+      "sp_codes": [
+        "1.6.5"
+      ],
+      "textbook_pages": "37–43",
+      "original_source_row": "011|1.6.5|37–43|membahagi nombor hingga 100 000|Kad operasi asas, carta nilai tempat dan papan pengiraan bersusun.|Bentang 7 840 ÷ 14 dengan kaedah bentuk lazim. Minta murid semak 14 × 560 selepas memperoleh hasil.|Susun digit mengikut nilai tempat dalam bentuk lazim dan darab semula hasil bahagi untuk membuat semakan.|Kira 9 360 ÷ 12 dan 54 000 ÷ 1 000. Tunjuk satu semakan songsang.|780 dan 54.",
+      "materials_from_source": "Kad operasi asas, carta nilai tempat dan papan pengiraan bersusun.",
+      "source_evidence_pbd": "780 dan 54.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk 7 840 objek dalam 14 kumpulan sama banyak melalui kad situasi; murid anggar hasil bahagi.",
+        "exploration": "Murid susun 7 840 ÷ 14 dalam bentuk lazim dan tandakan nilai tempat.",
+        "explanation": "Guru membimbing semakan 560 × 14 = 7 840; murid jelaskan baki sifar.",
+        "elaboration": "Pasangan kira 9 360 ÷ 12 dan semak 780 × 12.",
+        "evaluation": "Individu kira 54 000 ÷ 1 000 dan jelaskan nilai tempat; guru semak 54 serta hasil latihan 780."
+      },
+      "success_criteria": "Murid memperoleh 2/2 hasil bahagi tepat serta menunjukkan satu semakan songsang.",
+      "support": {
+        "remedial": "Gunakan carta nilai tempat bagi bahagi yang lebih kecil.",
+        "enrichment": "Bina satu pembahagian tepat dengan pembahagi dua digit dan sahkan hasilnya.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L015",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mengira gabungan darab dan bahagi",
+      "sp_codes": [
+        "1.7.2"
+      ],
+      "textbook_pages": "44–47",
+      "original_source_row": "015|1.7.2|44–47|mengira gabungan darab dan bahagi|Kad operasi bergabung, kad tanda kurung dan papan langkah kerja.|Paparkan 4 860 ÷ 9 × 3. Gariskan operasi dari kiri apabila darab dan bahagi mempunyai keutamaan sama.|Tandakan operasi paling kiri dan tulis hasil pertama sebelum meneruskan pengiraan.|Selesaikan 7 200 ÷ 8 × 5 dan 360 × 4 ÷ 6. Catat hasil operasi pertama bagi setiap satu.|900 kemudian 4 500; 1 440 kemudian 240.",
+      "materials_from_source": "Kad operasi bergabung, kad tanda kurung dan papan langkah kerja.",
+      "source_evidence_pbd": "900 kemudian 4 500; 1 440 kemudian 240.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Paparkan 4 860 ÷ 9 × 3; murid pilih operasi pertama.",
+        "exploration": "Murid tandakan operasi kiri, kira 540, kemudian 540 × 3.",
+        "explanation": "Guru jelaskan keutamaan darab dan bahagi setara; murid sahkan 1 620.",
+        "elaboration": "Pasangan kira 7 200 ÷ 8 × 5 dan catat 900 sebagai hasil pertama.",
+        "evaluation": "Individu kira 360 × 4 ÷ 6; guru semak 1 440 dan 240 serta hasil latihan 4 500."
+      },
+      "success_criteria": "Murid menyelesaikan kedua-dua ayat dengan tepat serta merekod hasil operasi pertama.",
+      "support": {
+        "remedial": "Gunakan kad anak panah untuk menandakan urutan operasi.",
+        "enrichment": "Bina dua ayat operasi bergabung dengan urutan berbeza dan bandingkan hasilnya.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L017",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menentukan anu dalam ayat tolak dua digit",
+      "sp_codes": [
+        "1.8.2"
+      ],
+      "textbook_pages": "27",
+      "original_source_row": "017|1.8.2|27|menentukan anu dalam ayat tolak dua digit|Kad anu, model bar dan jadual operasi songsang.|Bentang 74 − □ = 46 dengan kad bahagian dan keseluruhan. Tentukan nilai yang hilang dan gantikan semula.|Letakkan kotak pada bahagian yang tidak diketahui dan gantikan dengan nilai yang ditemui.|Cari anu bagi 63 − □ = 27 dan □ − 32 = 44. Semak satu ayat.|36 dan 76; ayat asal benar selepas penggantian.",
+      "materials_from_source": "Kad anu, model bar dan jadual operasi songsang.",
+      "source_evidence_pbd": "36 dan 76; ayat asal benar selepas penggantian.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru paparkan 74 − □ = 46; murid kenal pasti nombor yang hilang.",
+        "exploration": "Murid lukis model bar 74 dengan bahagian 46 dan bahagian anu.",
+        "explanation": "Guru bimbing 74 − 46 = 28; murid gantikan anu untuk menyemak.",
+        "elaboration": "Pasangan selesaikan 63 − □ = 27 menggunakan model bar.",
+        "evaluation": "Individu selesaikan □ − 32 = 44; guru semak 76 dan hasil latihan 36 serta satu penggantian."
+      },
+      "success_criteria": "Murid menentukan kedua-dua anu dengan tepat dan menyemak satu ayat asal.",
+      "support": {
+        "remedial": "Gunakan kad bahagian dan keseluruhan dengan nombor kecil.",
+        "enrichment": "Bina dua ayat tolak dengan kedudukan anu berlainan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L019",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah stok menggunakan tambah dan tolak",
+      "sp_codes": [
+        "1.9.1"
+      ],
+      "textbook_pages": "48–54",
+      "original_source_row": "019|1.9.1|48–54|menyelesaikan masalah stok menggunakan tambah dan tolak|Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan.|Lakar stok 26 800, masuk 4 450 dan keluar 6 200. Tukar susunan cerita kepada satu ayat matematik.|Label kuantiti awal, stok masuk dan stok keluar pada lakaran sebelum membina ayat matematik.|Hitung baki daripada 36 800 selepas masuk 5 250 dan keluar 7 930. Selesaikan juga 54 000 − 8 200 + 3 500.|34 120 dan 49 300.",
+      "materials_from_source": "Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan.",
+      "source_evidence_pbd": "34 120 dan 49 300.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk rekod stok 26 800, masuk 4 450 dan keluar 6 200; murid nyatakan arah perubahan.",
+        "exploration": "Murid bina carta stok awal, masuk dan keluar serta ayat 26 800 + 4 450 − 6 200.",
+        "explanation": "Guru bimbing baki 25 050; murid terangkan pemilihan tanda operasi.",
+        "elaboration": "Pasangan hitung baki daripada 36 800 selepas masuk 5 250 dan keluar 7 930.",
+        "evaluation": "Individu kira 54 000 − 8 200 + 3 500; guru semak 49 300 dan hasil latihan 34 120."
+      },
+      "success_criteria": "Murid membina ayat matematik yang sesuai dan menentukan kedua-dua baki dengan tepat.",
+      "support": {
+        "remedial": "Gunakan kad stok masuk dan keluar dengan nilai lebih kecil.",
+        "enrichment": "Bina rekod stok tiga urus niaga dan tentukan baki.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L021",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah harian dengan satu anu",
+      "sp_codes": [
+        "1.9.2"
+      ],
+      "textbook_pages": "58–59",
+      "original_source_row": "021|1.9.2|58–59|menyelesaikan masalah harian dengan satu anu|Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan.|Gunakan 45 kad dan baki 19 dalam satu situasi. Tandakan bilangan yang diambil dengan kotak dan semak jawapan.|Bulatkan kuantiti diketahui, tanda anu dengan kotak dan bandingkan ayat dengan cerita asal.|Kelas mempunyai 65 buku dan baki 37 selepas dipinjam. Kelas lain memerlukan tambahan untuk menukar jumlah 28 kepada 73. Cari anu bagi kedua-duanya.|28 buku dipinjam dan 45 buku tambahan.",
+      "materials_from_source": "Kad cerita dua langkah, carta diberi–ditanya dan kertas semakan.",
+      "source_evidence_pbd": "28 buku dipinjam dan 45 buku tambahan.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru cerita 45 kad dan baki 19; murid tentukan kuantiti tidak diketahui.",
+        "exploration": "Murid bina model bar dan ayat 45 − □ = 19.",
+        "explanation": "Guru bimbing penentuan 26 kad dan penggantian semula dalam ayat asal.",
+        "elaboration": "Pasangan cari bilangan buku dipinjam daripada 65 buku apabila baki 37.",
+        "evaluation": "Individu cari bilangan tambahan daripada 28 kepada 73; guru semak 45 dan hasil latihan 28 buku."
+      },
+      "success_criteria": "Murid membina ayat anu serta menyelesaikan kedua-dua masalah dengan tepat.",
+      "support": {
+        "remedial": "Gunakan carta diketahui–ditanya dengan satu situasi mudah.",
+        "enrichment": "Cipta masalah tambah atau tolak dengan satu anu dan tukar dengan rakan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L023",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menolak pecahan daripada nombor bulat atau nombor bercampur",
+      "sp_codes": [
+        "2.1.3"
+      ],
+      "textbook_pages": "75–79",
+      "original_source_row": "023|2.1.3|75–79|menolak pecahan daripada nombor bulat atau nombor bercampur|Jalur pecahan, grid pecahan dan kad nombor bercampur.|Modelkan 3 − 3/4 menggunakan jalur yang menukar satu keseluruhan kepada perempat.|Tukar satu keseluruhan kepada pecahan sepenyebut dan gerakkan jalur pada setiap penolakan.|Kira 4 − 5/8 dan 3 1/2 − 1 3/4 − 1/4. Tunjuk satu langkah penukaran pada model.|3 3/8 dan 1 1/2. Satu penukaran disokong dengan betul.",
+      "materials_from_source": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
+      "source_evidence_pbd": "3 3/8 dan 1 1/2. Satu penukaran disokong dengan betul.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk tiga jalur keseluruhan dan kad 3/4; murid anggar baki.",
+        "exploration": "Murid tukar satu jalur kepada empat suku dan keluarkan tiga suku.",
+        "explanation": "Guru bimbing 3 − 3/4 = 2 1/4 serta jelaskan penukaran keseluruhan.",
+        "elaboration": "Pasangan kira 4 − 5/8 menggunakan jalur pecahan.",
+        "evaluation": "Individu kira 3 1/2 − 1 3/4 − 1/4; guru semak 1 1/2 dan hasil latihan 3 3/8."
+      },
+      "success_criteria": "Murid menjawab kedua-dua penolakan dengan tepat dan menunjukkan satu langkah penukaran.",
+      "support": {
+        "remedial": "Gunakan jalur pecahan sepenyebut secara berpandu.",
+        "enrichment": "Bina penolakan nombor bercampur yang memerlukan penukaran keseluruhan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L028",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menukar pecahan tak wajar dan nombor bercampur",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "textbook_pages": "67–70",
+      "original_source_row": "028|2.1.1|67–70|menukar pecahan tak wajar dan nombor bercampur|Jalur pecahan, grid pecahan dan kad nombor bercampur.|Susun 13 suku pada jalur. Asingkan keseluruhan lengkap daripada bahagian lebihan.|Susun kumpulan suku, kira jalur lengkap dan nyatakan baki sebagai pecahan.|Tukar 17/5 kepada nombor bercampur dan 2 3/7 kepada pecahan tak wajar.|3 2/5 dan 17/7.",
+      "materials_from_source": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
+      "source_evidence_pbd": "3 2/5 dan 17/7.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk 13 keping suku; murid ramal bilangan keseluruhan lengkap.",
+        "exploration": "Murid kelompokkan empat suku bagi setiap jalur dan kira tiga jalur serta satu suku.",
+        "explanation": "Guru jelaskan 13/4 = 3 1/4 dan kaedah darab tambah bagi penukaran songsang.",
+        "elaboration": "Pasangan tukar 17/5 kepada nombor bercampur menggunakan model.",
+        "evaluation": "Individu tukar 2 3/7 kepada pecahan tak wajar; guru semak 17/7 dan hasil latihan 3 2/5."
+      },
+      "success_criteria": "Murid melakukan kedua-dua arah penukaran dengan tepat.",
+      "support": {
+        "remedial": "Gunakan kumpulan pecahan dengan penyebut kecil.",
+        "enrichment": "Bina pasangan pecahan tak wajar dan nombor bercampur untuk dipadankan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L030",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menambah hingga tiga nombor melibatkan pecahan",
+      "sp_codes": [
+        "2.1.2"
+      ],
+      "textbook_pages": "71–74",
+      "original_source_row": "030|2.1.2|71–74|menambah hingga tiga nombor melibatkan pecahan|Jalur pecahan, grid pecahan dan kad nombor bercampur.|Gunakan 2 + 1/4 + 1 1/2. Jumlahkan bahagian bulat dan tukar 1/2 kepada 2/4.|Asingkan bahagian bulat dan bahagian pecahan, kemudian samakan penyebut sebelum menjumlah.|Kira 1 + 3/8 + 2 1/4 dan 2 1/3 + 1 + 1/6. Catat penyebut yang digunakan.|3 5/8 dan 3 1/2.",
+      "materials_from_source": "Jalur pecahan, grid pecahan dan kad nombor bercampur.",
+      "source_evidence_pbd": "3 5/8 dan 3 1/2.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk 2 + 1/4 + 1 1/2; murid anggar jumlah antara tiga dan empat.",
+        "exploration": "Murid asingkan bahagian bulat dan pecahan pada jalur, kemudian tukar 1/2 kepada 2/4.",
+        "explanation": "Guru bimbing jumlah 3 3/4; murid terangkan sebab penyebut mesti sama.",
+        "elaboration": "Pasangan kira 1 + 3/8 + 2 1/4 serta catat penyebut 8.",
+        "evaluation": "Individu kira 2 1/3 + 1 + 1/6; guru semak 3 1/2 dan hasil latihan 3 5/8."
+      },
+      "success_criteria": "Murid menjumlahkan kedua-dua ayat dengan tepat serta menunjukkan penyebut sepunya.",
+      "support": {
+        "remedial": "Gunakan pecahan sepenyebut dan jalur warna.",
+        "enrichment": "Bina penambahan tiga nombor dengan dua penyebut berlainan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L034",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "mendarab perpuluhan dengan nombor satu digit dan kuasa sepuluh",
+      "sp_codes": [
+        "2.2.3"
+      ],
+      "textbook_pages": "90–91",
+      "original_source_row": "034|2.2.3|90–91|mendarab perpuluhan dengan nombor satu digit dan kuasa sepuluh|Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan.|Gunakan carta tempat untuk 0.125 × 8 dan 0.364 × 100. Banding perubahan tempat dengan kaedah bentuk lazim.|Alihkan digit pada carta tempat dan bandingkan kedudukan digit bagi darab dengan 10, 100 atau 1 000.|Kira 0.125 × 6, 0.247 × 10 dan 1.024 × 1000. Rekod tempat perpuluhan dengan tepat.|0.750 atau 0.75; 2.47; 1 024.",
+      "materials_from_source": "Carta nilai tempat perpuluhan, kad operasi dan grid perpuluhan.",
+      "source_evidence_pbd": "0.750 atau 0.75; 2.47; 1 024.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk 0.125 × 8 dan 0.364 × 100; murid jangka perubahan nilai.",
+        "exploration": "Murid guna carta nilai tempat untuk membandingkan darab satu digit dengan darab 100.",
+        "explanation": "Guru jelaskan hasil 1 dan 36.4 serta kedudukan digit selepas pendaraban.",
+        "elaboration": "Pasangan kira 0.125 × 6 dan 0.247 × 10 dengan kaedah sesuai.",
+        "evaluation": "Individu kira 1.024 × 1 000; guru semak 1 024 dan hasil latihan 0.75 serta 2.47."
+      },
+      "success_criteria": "Murid memperoleh 3/3 hasil darab tepat dengan kedudukan perpuluhan betul.",
+      "support": {
+        "remedial": "Gunakan carta nilai tempat bagi darab 10 dahulu.",
+        "enrichment": "Bandingkan hasil darab nombor sama dengan 10, 100 dan 1 000.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L037",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menukar pecahan kepada peratus dan sebaliknya",
+      "sp_codes": [
+        "2.3.1"
+      ],
+      "textbook_pages": "94–95",
+      "original_source_row": "037|2.3.1|94–95|menukar pecahan kepada peratus dan sebaliknya|Grid 100 petak, kad pecahan dan kad peratus.|Lorek 3/5 pada jalur dan tukar kepada 60/100 sebelum melabel 60%.|Pindahkan lorekan daripada jalur kepada grid seratus dan ringkaskan pecahan yang diperoleh.|Tukar 7/20 kepada peratus dan 45% kepada pecahan termudah. Lakarkan satu model.|35% dan 9/20.",
+      "materials_from_source": "Grid 100 petak, kad pecahan dan kad peratus.",
+      "source_evidence_pbd": "35% dan 9/20.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru tunjuk jalur 3/5 berlorek; murid anggar peratus melebihi separuh.",
+        "exploration": "Murid pindahkan lorekan kepada grid 100 petak dan kira 60 petak.",
+        "explanation": "Guru jelaskan 3/5 = 60/100 = 60% dan ringkasan pecahan songsang.",
+        "elaboration": "Pasangan tukar 7/20 kepada peratus dengan penyebut 100.",
+        "evaluation": "Individu tukar 45% kepada pecahan termudah; guru semak 9/20 dan hasil latihan 35%."
+      },
+      "success_criteria": "Murid membuat kedua-dua penukaran dengan tepat serta menunjukkan satu model.",
+      "support": {
+        "remedial": "Gunakan grid 100 dengan pecahan berpenyebut 10.",
+        "enrichment": "Bina tiga kad pecahan dan peratus setara untuk permainan padanan.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y4-L040",
+      "year": 4,
+      "curriculum": "KSSR SK",
+      "subject": "Matematik",
+      "duration_minutes": 30,
+      "title": "menyelesaikan masalah peratus dan perpuluhan",
+      "sp_codes": [
+        "2.4.1"
+      ],
+      "textbook_pages": "96–102",
+      "original_source_row": "040|2.4.1|96–102|menyelesaikan masalah peratus dan perpuluhan|Kad masalah pecahan/perpuluhan/peratus dan grid 100 petak.|Gunakan kajian 25% daripada 80 murid. Tukar kepada 1/4 lalu cari kuantiti sebenar.|Bina model bar bagi peratus buku dan lakar bekas berlabel liter bagi jumlah isi padu.|Cari 30% daripada 90 buku dan bilangan liter dalam 0.75 L + 1.25 L. Catat unit.|27 buku dan 2 L.",
+      "materials_from_source": "Kad masalah pecahan/perpuluhan/peratus dan grid 100 petak.",
+      "source_evidence_pbd": "27 buku dan 2 L.",
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        7,
+        6
+      ],
+      "closure_minutes": 3,
+      "phases": {
+        "engagement": "Guru papar kajian 25% daripada 80 murid; murid kenal pasti keseluruhan.",
+        "exploration": "Murid bina model bar empat bahagian sama banyak untuk mencari 1/4 daripada 80.",
+        "explanation": "Guru bimbing hasil 20 murid dan bandingkan dengan penambahan isi padu perpuluhan.",
+        "elaboration": "Pasangan kira 30% daripada 90 buku dan catat unit buku.",
+        "evaluation": "Individu kira 0.75 L + 1.25 L melalui lakaran bekas; guru semak 2 L dan hasil latihan 27 buku."
+      },
+      "success_criteria": "Murid menyelesaikan kedua-dua masalah dengan tepat serta mencatat unit yang betul.",
+      "support": {
+        "remedial": "Gunakan grid peratus dan bekas berlabel bagi latihan berpandu.",
+        "enrichment": "Cipta masalah peratus atau jumlah isi padu dan jelaskan strategi.",
+        "pak21": "Semakan dan penerangan berpasangan",
+        "emk": "Ketelitian dan kerjasama"
+      },
+      "ready": false,
+      "status": "QA_HOLD_SOURCE_ADAPTATION"
+    }
+  ]
+}
