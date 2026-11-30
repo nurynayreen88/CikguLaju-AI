@@ -20,6 +20,13 @@ class TestDPK(unittest.TestCase):
             self.assertEqual(hashlib.sha256(json.dumps(c["phases"],ensure_ascii=False,sort_keys=True).encode()).hexdigest(),report[lesson]["phase_sha256"])
             self.assertFalse(item["ready"])
             self.assertFalse(old.is_released(item["year"],lesson))
+    def test_measurable_objectives(self):
+        self.assertEqual(set(bank.measurable_objectives()),set(bank.inventory()))
+        for lesson,(draft,_) in bank.inventory().items():
+            source,_,item=bank.candidate(lesson)
+            self.assertEqual(source["objective"],bank.measurable_objectives()[lesson])
+            self.assertNotEqual(source["objective"],draft["objective"])
+            self.assertFalse(item["ready"])
     def test_clarified_pbd(self):
         overlay=bank.pbd_overlay()
         self.assertEqual(len(overlay),15)
