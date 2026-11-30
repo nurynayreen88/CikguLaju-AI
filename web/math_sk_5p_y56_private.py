@@ -126,10 +126,21 @@ def revised_candidate(lesson):
 
 def render_private(lesson,fmt,teacher):
     """Internal test only; never strips the QA watermark."""
+    return _render(lesson,fmt,teacher,published=False)
+
+def render_published(lesson,fmt,teacher):
+    """Release gate checked before watermark removal; default denied."""
+    return _render(lesson,fmt,teacher,published=True)
+
+def _render(lesson,fmt,teacher,*,published):
     from web.rph_5p_v5_layout import MATH_V5, render_word
     from web.kp2027_pilot_teacher_fields import parse_teacher_fields
     from tools.audit_science_5p_native_pdf_20261128 import render_pdf
     source,c,item=revised_candidate(lesson)
+    if published:
+        from web.math_sk_5p_y56_release import is_released
+        if not is_released(item["year"],lesson): raise ValueError("Lesson not released")
+        source["reference"]=source["reference"].removesuffix(" DRAF QA DALAMAN — BELUM TERBIT.")
     parsed=parse_teacher_fields(teacher)
     profile=dict(zip(("class","date","time","students"),(parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"))))
     source["reflection"]=parsed["_reflection"] if parsed["_reflection_mode"]=="manual" else "Bil. murid menguasai:     Belum menguasai:\nTindakan: Pemulihan seperti di atas dan pentaksiran semula."
