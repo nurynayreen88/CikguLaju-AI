@@ -110,6 +110,18 @@ def measurable_objectives():
     require(all(r["ready"] is False and r["revised"].startswith("Pada akhir PdP, murid dapat ") and r["revised"]!=r["original"] for r in rows),"Invalid revised objective")
     return {r["lesson_id"]:r for r in rows}
 
+@lru_cache(maxsize=1)
+def alignment_overlay():
+    data=json.loads(checked(AUDIT+"alignment_followup"+END,"0abda3eb970d5a6bfeff38ddb7ff64b6bec1237a"))
+    expected={"SK27-MATH-Y5-L077":"evaluation","SK27-MATH-Y5-L092":"evaluation",
+              "SK27-MATH-Y5-L109":"engagement","SK27-MATH-Y5-L115":"success_criteria",
+              "SK27-MATH-Y6-L090":"success_criteria","SK27-MATH-Y6-L100":"evaluation"}
+    rows=data["records"]
+    require(data["status"]=="QA_HOLD" and data["ready"] is False and len(rows)==6
+            and {r["lesson_id"]:r["field"] for r in rows}==expected,"Wrong alignment inventory")
+    require(all(r["ready"] is False and r["proposed"].strip() and r["proposed"]!=r["original"] for r in rows),"Invalid alignment change")
+    return {r["lesson_id"]:r for r in rows}
+
 def revised_candidate(lesson):
     source,c,item=candidate(lesson)
     objective=measurable_objectives()[lesson]
@@ -122,6 +134,18 @@ def revised_candidate(lesson):
             prefix=old.split(" minit) ",1)[0]+" minit) "
             require(old==prefix+r["original"],"Phase baseline mismatch")
             c["phases"][phase]=prefix+r["revised"]
+    edit=alignment_overlay().get(lesson)
+    if edit:
+        field=edit["field"]
+        if field=="success_criteria":
+            require(source["criteria"]==edit["original"],"Alignment criteria baseline mismatch")
+            source["criteria"]=edit["proposed"]
+        else:
+            old=c["phases"][field]
+            prefix=old.split(" minit) ",1)[0]+" minit) "
+            require(old==prefix+edit["original"],"Alignment phase baseline mismatch")
+            c["phases"][field]=prefix+edit["proposed"]
+    c["source_sha256"]=sha(json.dumps(source,ensure_ascii=False,sort_keys=True).encode())
     return source,c,item
 
 def render_private(lesson,fmt,teacher):
