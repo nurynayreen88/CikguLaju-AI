@@ -1,0 +1,97 @@
+"""Read-only audit of ordinary mainstream SK Maths Y2/Y3, never DPK."""
+import argparse, hashlib, json, os, subprocess, re
+from pathlib import Path
+from io import BytesIO
+import fitz
+from docx import Document
+from flask import Flask
+from tools.bm_native_v26_navigation_audit import database
+from web.telegram_verified_sequence_rph_bridge import create_native_sequence_rph_blueprint
+
+PIN="1ca403698362ceddc850b0ac8f0aab758920bd48"
+ROUTE="/internal/rph/v1/sequence"
+AUTH="ci-only-math-legacy-audit-"+"a"*48
+
+def inspect(data,fmt):
+    if fmt=="word":
+        doc=Document(BytesIO(data))
+        return " ".join([*(p.text for p in doc.paragraphs),*(c.text for t in doc.tables for r in t.rows for c in r.cells)]),None
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--year",type=int,choices=(2,3),required=True)
+    p.add_argument("--output",type=Path,required=True)
+    a=p.parse_args()
+    assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==PIN
+    a.output.mkdir(parents=True,exist_ok=True)
+    from tools import run_telegram_with_curriculum_api as live
+    runtime=live.telegram_runtime
+    temp,path=database()
+    rows=[]
+    try:
+        runtime.DB_PATH=str(path)
+        runtime.CIKGULAJU_DB_V2600_ACTIVE=True
+        os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
+        os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
+        app=Flask("private_math_legacy_audit")
+        app.register_blueprint(create_native_sequence_rph_blueprint(runtime))
+        client=app.test_client()
+        headers={"Authorization":"Bearer "+AUTH}
+        query={"year":a.year,"subject":"MATH"}
+        def get(endpoint,params):
+            res=client.get(ROUTE+"/"+endpoint,query_string=params,headers=headers)
+            assert res.status_code==200,(endpoint,res.status_code,res.get_json(silent=True))
+            return res.get_json()
+        from web.telegram_verified_sequence_rph_bridge import _source,_unit_catalog,_available_groups
+        source,units=_source(runtime,a.year,"MATH")
+        catalog=_unit_catalog(units)
+        choices=[]
+        for unit in catalog:
+            for lesson,group in _available_groups(source,unit,a.year,"MATH").items():
+                choices.append((unit["value"],lesson,group))
+        assert choices and len({(u,l) for u,l,_ in choices})==len(choices)
+        for i,(unit,lesson,group) in enumerate(choices,1):
+            row={"lesson_id":lesson,"unit":unit,"title":group[0].get("pdp_title"),"issues":[],"ready":False}
+            selection={**query,"unit":unit,"lesson":lesson}
+            teacher={"class":f"{a.year} Amanah","date":"2027-02-01","time":"08:00 - 09:00","students":"30","reflection":"Semak hasil murid."}
+            stem=f"Y{a.year}_{i:03d}"
+            for fmt in ("word","pdf"):
+                try:
+                    res=client.post(ROUTE+"/render",headers=headers,json={"selection":selection,"teacher":teacher,"format":fmt})
+                    if res.status_code!=200:
+                        row["issues"].append(f"{fmt}:HTTP_{res.status_code}:{res.get_json(silent=True)}")
+                        continue
+                    data=res.data
+                    ext=".docx" if fmt=="word" else "_native.pdf"
+                    (a.output/(stem+ext)).write_bytes(data)
+                    text,geometry=inspect(data,fmt)
+                    folded=" ".join(text.casefold().split())
+                    row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
+                    if geometry is False: row["issues"].append("NATIVE_PDF_PAGE_GEOMETRY")
+                    for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
+                        if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
+                    for code in {str(g["sp_code"]).strip() for g in group if g.get("sp_code")}:
+                        if not re.search(r"(?<![\d.])"+re.escape(code)+r"(?![\d.])",folded): row["issues"].append(fmt+"_MISSING_SP_"+code)
+                except Exception as e:
+                    row["issues"].append(fmt+":"+type(e).__name__+":"+str(e)[:180])
+            row["stem"]=stem
+            rows.append(row)
+    finally:
+        temp.cleanup()
+    files=list(a.output.glob("*.docx"))
+    if files:
+        subprocess.run(["libreoffice","-env:UserInstallation=file:///tmp/lo-math-legacy-"+str(a.year),"--headless","--convert-to","pdf","--outdir",str(a.output),*[str(x) for x in files]],check=True,timeout=600)
+    for row in rows:
+        try:
+            _,geometry=inspect((a.output/(row["stem"]+".pdf")).read_bytes(),"pdf")
+            if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
+        except Exception as e: row["issues"].append("WORD_PRINT_ERROR:"+type(e).__name__)
+    report={"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+    print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
+    for row in rows:
+        if row["issues"]: print(row["lesson_id"],row["issues"],flush=True)
+    assert rows and all(not r["issues"] for r in rows),"Review defects; no production mutation"
+if __name__=="__main__": main()
