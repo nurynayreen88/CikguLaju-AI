@@ -19,7 +19,8 @@ def require(ok,message):
 def sha(raw): return hashlib.sha256(raw).hexdigest()
 def checked(path,digest):
     raw=(ROOT/path).read_bytes()
-    require(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==digest,"Candidate source changed")
+    actual=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+    require(actual==digest,f"Candidate source changed: {path}: expected {digest}, got {actual}")
     return raw
 def read(name): return json.loads(checked(AUDIT+name+END,HASHES[name]))
 def pack(name): return checked(PACK+name,PACK_HASHES[name])
