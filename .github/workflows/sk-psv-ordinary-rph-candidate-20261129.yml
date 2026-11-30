@@ -1,0 +1,42 @@
+name: SK PSV ordinary RPH source and print policy QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/psv_2027_rph_release_bridge.py'
+      - 'tests/test_psv*.py'
+      - 'tools/verify_psv_word_a4.py'
+      - 'rph_standalone/psv/**'
+      - 'rpt_2027/psv/**'
+      - '.github/workflows/sk-psv-ordinary-rph-candidate-20261129.yml'
+permissions:
+  contents: read
+jobs:
+  psv-source-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests -p 'test_psv_runtime_bridge_candidate.py' -v
+  psv-preview-a4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install offline QA packages
+        run: |
+          python -m pip install --disable-pip-version-check python-docx==1.1.2 reportlab==4.2.5 pypdf==5.1.0
+          if ! command -v libreoffice >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq libreoffice-writer
+          fi
+      - name: Test curriculum and all 210 preview PDFs
+        run: python -m unittest -v tests.test_psv_rpt_rph_source_order tests.test_psv_preview_a4 tests.test_psv_84_individual_textbook_semantics_20261105
+      - name: Convert all 210 preview Word documents and check A4
+        run: python tools/verify_psv_word_a4.py --batch-size 25

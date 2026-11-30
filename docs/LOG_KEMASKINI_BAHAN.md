@@ -124,3 +124,13 @@
 - Bucket Supabase `cikgulaju-materials` disahkan PRIVATE; belum ada objek RPT Word English, jadi jangan buka butang Word English atau dakwa sudah tersedia untuk pengguna berbayar.
 - Amaran: repositori `CikguLaju-AI` diketahui PUBLIC. Sekatan endpoint Word berbayar bukan perlindungan jika fail Word masih boleh diakses secara langsung daripada GitHub. Lima Word BM KSSR terdahulu berada dalam repositori awam dan memerlukan penghijrahan storan PRIVATE serta remedi sejarah Git.
 - Fail Word English tidak diterbitkan sehingga sumber, kawalan akses private, dan ujian muat turun berbayar disahkan. Perlindungan regression dalam tests/test_rpt_english_private_word_qa_20261123.py.
+
+
+## 29 November 2026 — RPH biasa KSSR SK, PSV T5 (PR #1610)
+
+- Skop pemilik terkini: RPH biasa SK Tahun 2–6 bagi subjek utama; tangguh bahasa tambahan/etnik, peluasan 5P dan aliran lain. Jangan ganti bahan asal yang sudah baik.
+- Ketetapan cetakan #1572 (28 November): jangan cetak nombor Lesson/PdP atau Kumpulan A/B pada RPH; kekalkan identiti dalam katalog, nama fail, RPT dan pemadanan RPH Pantas. Kekalkan templat biasa yang diluluskan, tajuk aktiviti tebal pada baris sendiri, label Refleksi sahaja, isi SK/SP lengkap dan medan guru kosong tanpa garisan. Jangan mengubah kedudukan kepala atau reka bentuk sedia ada tanpa membandingkan output sebenar.
+- Empat rujukan BBM projek PSV T5 dipindahkan daripada kod main kepada calon cabang produksi terkini: PdP 020/021 ms 4–5 dan 041/042 ms 46–49. Lejar sumber sama pada kedua-dua cabang; 126/210 rekod PASSED (T2, T4, T5), 84 T3/T6 masih memerlukan semakan individu. Tidak ubah status READY atau kandungan RPT.
+- HOLD: ujian #1400 pada main terdahulu lulus tetapi ujian calon PR #1610 belum dilaporkan. Perlu ujian integriti 210 sumber dan empat BBM, semakan Word/PDF sebenar, semak cabang produksi sebelum merge, dan sahkan Render + muat turun selepas deploy. Tiada bahan baharu LIVE disahkan melalui PR ini.
+
+- Susulan 29 November: run 46229501647 lulus semakan sumber 210/210, 56 ujian kandungan/pratonton, serta 210/210 Word ditukar ke PDF A4 satu halaman tanpa ralat. Ini bukti pratonton QA, bukan penjana premium pengguna sebenar. Bank deskripsi PSV sedia ada pada main (blob 3a6b03045ea6a412edc94337c3280419e15d0834; 25 SK dan 103 SP mengikut tahun) dipindah tanpa mengubah teks; adapter calon memaparkan huraian SK/SP dan SP setiap baris. Ujian pemetaan semua 210 dan 84 rekod belum READY dikemas kini. Ujian head baharu, audit visual/native sebenar dan semakan individu 84 rekod masih diperlukan; kekal HOLD, tiada deploy.
