@@ -39,7 +39,7 @@ class TestDPK(unittest.TestCase):
                     data=bank.render_private(lesson,fmt,{"teacher_class":"Amanah","teacher_students":"30","reflection_mode":"manual","reflection":"Semakan individu."})
                     if fmt=="word":
                         doc=Document(BytesIO(data))
-                        text=" ".join(c.text for t in doc.tables for row in t.rows for c in row.cells)
+                        text=" ".join([*(c.text for t in doc.tables for row in t.rows for c in row.cells),*(p.text for p in doc.paragraphs)])
                     else:
                         with fitz.open(stream=data,filetype="pdf") as doc:
                             self.assertEqual(len(doc),1)
