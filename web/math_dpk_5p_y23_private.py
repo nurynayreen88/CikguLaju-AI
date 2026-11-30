@@ -50,6 +50,18 @@ def inventory():
             result[lesson]=(r,s)
     require(len(result)==234,"Wrong bank size")
     return result
+@lru_cache(maxsize=1)
+def pbd_overlay():
+    raw=(ROOT/"audits/math_dpk_y2_y3_5p_pbd_clarification_20261130.json").read_bytes()
+    require(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()=="5c6f6a7a994984a14e8ac5512f2d77e046a827c2","PBD overlay lock mismatch")
+    data=json.loads(raw)
+    rows=data["records"]
+    require(data["status"]=="QA_HOLD" and len(rows)==15 and len({r["lesson_id"] for r in rows})==15,"PBD overlay inventory")
+    for row in rows:
+        r,_=inventory()[row["lesson_id"]]
+        require(row["ready"] is False and row["original_task"]==r["phases"]["evaluation"] and row["original_evidence"]==r["teacher_evidence"],"Original PBD drift")
+        require(bool(row["revised_task"].strip()) and bool(row["revised_evidence"].strip()),"Incomplete PBD clarification")
+    return {r["lesson_id"]:r for r in rows}
 def candidate(lesson):
     require(isinstance(lesson,str) and lesson in inventory(),"Unknown DPK lesson")
     r,s=inventory()[lesson]
@@ -67,7 +79,10 @@ def candidate(lesson):
     phases={k:f"({t} minit) "+r["phases"][k] for k,t in zip(PHASE_KEYS,r["phase_minutes"],strict=True)}
     c.update(source_sha256=hashlib.sha256(raw).hexdigest(),phases=phases)
 
-    item={"lesson_id":lesson,"year":y,"unit_title":s["unit_title"],"title":r["title"],"sp_codes":[x["code"] for x in r["sp"]],"sk_sp_pairs":[(x["code"].rsplit(".",1)[0],x["code"]) for x in r["sp"]],"duration_minutes":r["duration_minutes"],"teacher_evidence":r["teacher_evidence"],"ready":False}
+    overlay=pbd_overlay().get(lesson)
+    if overlay:
+        c["phases"]["evaluation"]=f"({r['phase_minutes'][4]} minit) "+overlay["revised_task"]
+    item={"lesson_id":lesson,"year":y,"unit_title":s["unit_title"],"title":r["title"],"sp_codes":[x["code"] for x in r["sp"]],"sk_sp_pairs":[(x["code"].rsplit(".",1)[0],x["code"]) for x in r["sp"]],"duration_minutes":r["duration_minutes"],"teacher_evidence":overlay["revised_evidence"] if overlay else r["teacher_evidence"],"ready":False}
     return source,c,item
 def render_private(lesson,fmt,teacher):
     from web.rph_5p_v5_layout import render_word,MATH_V5
