@@ -28,6 +28,30 @@ def main():
     a.output.mkdir(parents=True,exist_ok=True)
     from tools import run_telegram_with_curriculum_api as live
     runtime=live.telegram_runtime
+    if a.year==2:
+        # Local QA process only. Exact source identity and generic original
+        # objective required; this does not install anything in production.
+        proposal_path=Path(__file__).resolve().parents[1]/"audits/math_legacy_y2_ordinary_batch01_20261130.json"
+        proposal=json.loads(proposal_path.read_text(encoding="utf-8"))
+        assert proposal["source_commit"]==PIN and proposal["status"]=="QA_HOLD"
+        revisions={r["lesson_id"]:r for r in proposal["records"]}
+        assert len(revisions)==12 and all(r["ready"] is False for r in revisions.values())
+        original_rows=runtime._rph_rows
+        def proposed_rows(state,*args,**kwargs):
+            rows=original_rows(state,*args,**kwargs)
+            edit=revisions.get(state.get("pdp_sequence_code"))
+            if not edit or state.get("subject")!="Matematik" or state.get("year")!="Tahun 2":
+                return rows
+            if (state.get("pdp_title")!=edit["title"] or state.get("sk_code")!=edit["sk"]
+                    or state.get("sp_code")!=edit["sp"] or
+                    "menunjukkan pengetahuan atau kemahiran berdasarkan" not in str(rows.get("OBJEKTIF PEMBELAJARAN",""))):
+                return rows
+            phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
+            return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
+                    "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
+                    "BAHAN BANTU MENGAJAR":edit["materials"]+"; "+str(rows.get("BAHAN BANTU MENGAJAR","")),
+                    "PENTAKSIRAN":edit["activities"][2]}
+        runtime._rph_rows=proposed_rows
     temp,path=database()
     rows=[]
     try:
