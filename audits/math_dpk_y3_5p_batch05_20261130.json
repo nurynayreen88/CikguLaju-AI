@@ -1,0 +1,1202 @@
+{
+  "status": "QA_HOLD",
+  "source_blob": "479429e03b97e78441487ead9c9c04246f3baa71",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L092",
+      "year": 3,
+      "lesson": 92,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 72–73",
+      "title": "Menjumlahkan hingga tiga isi padu cecair",
+      "objective": "Pada akhir PdP, murid dapat menjumlahkan hingga tiga isi padu cecair mengikut kriteria kejayaan.",
+      "criteria": "Dua jumlah isi padu dengan unit tepat.",
+      "phases": {
+        "engagement": "Papar tiga kad isi padu 450,250 dan 350 mL.",
+        "exploration": "Pasangan susun tiga sukatan pada model jag.",
+        "explanation": "Guru tunjuk penambahan dalam unit sama dan tukar mL kepada L jika perlu.",
+        "elaboration": "Kira 275+350+425 mL serta 1 L 400 mL+600 mL.",
+        "evaluation": "Jumlahkan 325 + 450 + 680 mL dan 1 L 250 mL + 750 mL."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "1 455 mL dan 2 L.",
+      "materials": "Jag penyukat, kad sukatan",
+      "remedial": "Jumlahkan dua bacaan mL dahulu.",
+      "enrichment": "Cipta tiga sukatan berjumlah 2 L.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L093",
+      "year": 3,
+      "lesson": 93,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 74–75",
+      "title": "Menolak isi padu selepas dua tuangan",
+      "objective": "Pada akhir PdP, murid dapat menolak isi padu selepas dua tuangan mengikut kriteria kejayaan.",
+      "criteria": "Dua baki isi padu tepat.",
+      "phases": {
+        "engagement": "Papar bekas model 2 L dan dua kad tuangan keluar.",
+        "exploration": "Pasangan catat baki selepas 475 mL dan 230 mL dituang.",
+        "explanation": "Guru modelkan pertukaran kepada mL serta tolakan berturutan.",
+        "elaboration": "Kira baki 3 000 mL selepas 850 dan 375 mL; baki 1 L 750 mL selepas 540 mL.",
+        "evaluation": "Kira baki 2 500 mL selepas 720 dan 450 mL digunakan. Ulang untuk 1 L 500 mL selepas penggunaan 625 mL."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "1 330 mL dan 875 mL.",
+      "materials": "Jag penyukat, model bar",
+      "remedial": "Tolak satu sukatan dalam mL.",
+      "enrichment": "Cipta dua tuangan yang meninggalkan baki 1 L.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L094",
+      "year": 3,
+      "lesson": 94,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan isi padu cecair dengan nombor satu digit dalam liter dan mililiter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 76–77",
+      "title": "Mendarab isi padu dengan nombor satu digit",
+      "objective": "Pada akhir PdP, murid dapat mendarab isi padu dengan nombor satu digit mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab dan unit tepat.",
+      "phases": {
+        "engagement": "Papar empat botol 250 mL setiap satu.",
+        "exploration": "Pasangan wakilkan empat kumpulan sama isi.",
+        "explanation": "Guru kaitkan tambah berulang dengan darab serta kekalkan unit.",
+        "elaboration": "Kira lima bekas 225 mL dan tiga bekas 2 L; tukar satu hasil jika sesuai.",
+        "evaluation": "Kira isi padu 3 bekas 350 mL dan 4 bekas 2 L. Tulis unit untuk kedua-dua hasil."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "1 050 mL dan 8 L; 1 L 50 mL juga setara bagi item pertama.",
+      "materials": "Kad botol, model kumpulan",
+      "remedial": "Darab dua bekas 100 mL.",
+      "enrichment": "Cipta dua susunan bekas dengan jumlah sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L095",
+      "year": 3,
+      "lesson": 95,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan isi padu cecair dengan nombor satu digit dalam liter dan mililiter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 78–79",
+      "title": "Membahagi isi padu kepada bahagian sama",
+      "objective": "Pada akhir PdP, murid dapat membahagi isi padu kepada bahagian sama mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil bahagi dan satu semakan songsang tepat.",
+      "phases": {
+        "engagement": "Papar jag 720 mL untuk empat cawan.",
+        "exploration": "Pasangan lakar empat bahagian sama besar.",
+        "explanation": "Guru tunjuk bahagi dan semak hasil dengan darab.",
+        "elaboration": "Kira 840 mL÷7 dan 18 L÷6; semak satu hasil.",
+        "evaluation": "Kira 900 mL ÷ 5 dan 14 L ÷ 7. Minta satu semakan songsang."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "180 mL dan 2 L; contohnya 180 mL × 5 = 900 mL.",
+      "materials": "Model bar, kad sukatan",
+      "remedial": "Bahagi 200 mL kepada dua cawan.",
+      "enrichment": "Cipta dua agihan yang memberi 150 mL setiap bahagian.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L096",
+      "year": 3,
+      "lesson": 96,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran jisim dengan nombor satu digit dalam kilogram dan gram."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 66–69, 80–82",
+      "title": "Memilih darab atau bahagi bagi ukuran jisim",
+      "objective": "Pada akhir PdP, murid dapat memilih darab atau bahagi bagi ukuran jisim mengikut kriteria kejayaan.",
+      "criteria": "Dua operasi dan hasil jisim tepat.",
+      "phases": {
+        "engagement": "Papar enam bungkusan 400 g dan jumlah 2 400 g.",
+        "exploration": "Pasangan padankan dua cerita mencari jumlah dan jisim seunit.",
+        "explanation": "Guru tunjuk darab dan bahagi sebagai operasi songsang.",
+        "elaboration": "Kira lima paket 320 g dan 2 800 g dibahagi tujuh paket.",
+        "evaluation": "Kira jisim tujuh paket 250 g dan jisim setiap satu daripada lima paket dengan jumlah 2 250 g."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "1 750 g dan 450 g setiap paket.",
+      "materials": "Kad paket, model bar",
+      "remedial": "Gunakan 3×100 g dan 300 g÷3.",
+      "enrichment": "Cipta pasangan cerita songsang dengan jisim sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L097",
+      "year": 3,
+      "lesson": 97,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 52–55, 81–82",
+      "title": "Mewakilkan perubahan panjang dalam cerita",
+      "objective": "Pada akhir PdP, murid dapat mewakilkan perubahan panjang dalam cerita mengikut kriteria kejayaan.",
+      "criteria": "Dua operasi dan hasil panjang tepat.",
+      "phases": {
+        "engagement": "Papar pita 390 cm dan dua kad potongan.",
+        "exploration": "Pasangan lakar panjang awal serta dua bahagian dipotong.",
+        "explanation": "Guru tunjuk ayat tolak dan bezakan dengan situasi menyambung jalur.",
+        "elaboration": "Kira baki 460 cm selepas 95 dan 35 cm dipotong serta jumlah 135 dan 245 cm.",
+        "evaluation": "Tanya baki tali 550 cm selepas 120 cm dan 45 cm dipotong, serta jumlah jalur 120 cm dan 185 cm."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "385 cm dan 305 cm.",
+      "materials": "Jalur, model bar, kad ukuran",
+      "remedial": "Tolak satu panjang dahulu.",
+      "enrichment": "Cipta dua cerita panjang dengan hasil sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L098",
+      "year": 3,
+      "lesson": 98,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 56–59, 81–82",
+      "title": "Menyelesaikan situasi darab dan bahagi panjang",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan situasi darab dan bahagi panjang mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab atau bahagi panjang tepat.",
+      "phases": {
+        "engagement": "Papar reben 420 cm dan tiga jalur 140 cm.",
+        "exploration": "Pasangan bezakan satu panjang keseluruhan daripada beberapa panjang sama.",
+        "explanation": "Guru tunjuk bahagi untuk potongan dan darab untuk jumlah.",
+        "elaboration": "Kira 720 cm÷8 dan empat jalur 175 cm.",
+        "evaluation": "Kira panjang setiap bahagian jika 810 cm dibahagi kepada sembilan, dan panjang lima jalur 165 cm."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "90 cm setiap bahagian dan 825 cm.",
+      "materials": "Pita ukur, model bar",
+      "remedial": "Guna 60 cm÷3 dan 3×20 cm.",
+      "enrichment": "Cipta dua cerita menggunakan fakta songsang.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L099",
+      "year": 3,
+      "lesson": 99,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 72–75, 81–82",
+      "title": "Mengira jumlah atau baki isi padu daripada sukatan",
+      "objective": "Pada akhir PdP, murid dapat mengira jumlah atau baki isi padu daripada sukatan mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil isi padu tepat.",
+      "phases": {
+        "engagement": "Papar bekas 1 400 mL dan dua kad penggunaan.",
+        "exploration": "Pasangan catat dua pengurangan pada model bar.",
+        "explanation": "Guru modelkan baki selepas dua tuangan dan jumlah daripada tiga bekas.",
+        "elaboration": "Kira baki 1 600 mL selepas 325 dan 240 mL serta jumlah 310,490,175 mL.",
+        "evaluation": "Tanya baki 1 250 mL selepas digunakan 275 mL dan 150 mL; jumlahkan pula 420 mL, 380 mL dan 125 mL."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "825 mL dan 925 mL.",
+      "materials": "Kad sukatan, jag penyukat",
+      "remedial": "Jumlah atau tolak dua bacaan dahulu.",
+      "enrichment": "Cipta cerita tiga bekas dengan baki 500 mL.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L100",
+      "year": 3,
+      "lesson": 100,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.1",
+          "text": "Mengenal prisma segi empat sama, prisma segi empat tepat dan prisma segi tiga."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 85–88",
+      "title": "Mengenal tiga jenis prisma",
+      "objective": "Pada akhir PdP, murid dapat mengenal tiga jenis prisma mengikut kriteria kejayaan.",
+      "criteria": "Tiga nama prisma dan satu tapak bagi setiap model tepat.",
+      "phases": {
+        "engagement": "Papar tiga model prisma dalam kedudukan berlainan.",
+        "exploration": "Pasangan pusing model dan tandakan pasangan muka tapak sepadan.",
+        "explanation": "Guru jelaskan prisma mempunyai dua tapak kongruen dan selari; namakan mengikut bentuk tapak.",
+        "elaboration": "Kenal pasti model prisma segi tiga dan dua prisma segi empat berdasarkan tapak yang ditanda.",
+        "evaluation": "Namakan tiga model berkedudukan berbeza dan tunjuk salah satu daripada dua tapak bagi setiap model."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Nama bergantung pada bentuk tapak yang ditanda, dengan dua muka tapak sepadan.",
+      "materials": "Model prisma, pelekat muka tapak",
+      "remedial": "Padankan dua tapak dengan bentuk rata.",
+      "enrichment": "Bina model prisma daripada bentangan mudah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L101",
+      "year": 3,
+      "lesson": 101,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.2",
+          "text": "Menyatakan ciri prisma segi empat sama, prisma segi empat tepat dan prisma segi tiga berdasarkan permukaan, tapak (base), bucu (vertex) dan tepi (edge)."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 85–88",
+      "title": "Membanding bilangan bucu dan tepi prisma",
+      "objective": "Pada akhir PdP, murid dapat membanding bilangan bucu dan tepi prisma mengikut kriteria kejayaan.",
+      "criteria": "Empat bilangan bucu dan tepi tepat serta kaedah semakan jelas.",
+      "phases": {
+        "engagement": "Papar prisma segi tiga dan prisma segi empat tepat.",
+        "exploration": "Pasangan tanda bucu dengan pelekat dan jejak setiap tepi sekali.",
+        "explanation": "Guru rekod bilangan mengikut dua tapak dan tepi penghubung tanpa kira dua kali.",
+        "elaboration": "Kira bucu dan tepi prisma segi empat sama dan model prisma segi lima sebagai cabaran berpandu.",
+        "evaluation": "Nyatakan bilangan bucu dan tepi bagi kedua-dua prisma. Tunjukkan cara mengelak pengiraan dua kali."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Prisma segi tiga 6 bucu dan 9 tepi; prisma segi empat tepat 8 bucu dan 12 tepi.",
+      "materials": "Model prisma, pelekat, jadual ciri",
+      "remedial": "Kira bucu pada satu tapak dahulu.",
+      "enrichment": "Jelaskan pola hubungan bilangan sisi tapak dengan tepi prisma.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L102",
+      "year": 3,
+      "lesson": 102,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.3",
+          "text": "Membandingkan prisma dan bukan prisma berdasarkan permukaan, tapak, bucu dan tepi."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 85–88",
+      "title": "Membezakan prisma dan bukan prisma",
+      "objective": "Pada akhir PdP, murid dapat membezakan prisma dan bukan prisma mengikut kriteria kejayaan.",
+      "criteria": "Tiga pengelasan dan satu alasan tepat.",
+      "phases": {
+        "engagement": "Papar prisma segi tiga dan piramid tapak segi tiga.",
+        "exploration": "Pasangan banding dua tapak serupa dengan bentuk menirus.",
+        "explanation": "Guru jelaskan ciri prisma serta sebab piramid bukan prisma.",
+        "elaboration": "Kelaskan prisma segi empat sama, piramid tapak segi tiga dan prisma segi empat tepat.",
+        "evaluation": "Kelaskan kuboid, piramid segi empat sama dan prisma segi tiga. Beri satu alasan bagi kategori bukan prisma."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Kuboid dan prisma segi tiga ialah prisma; piramid menirus ke satu puncak.",
+      "materials": "Model pepejal, kad kategori",
+      "remedial": "Banding satu prisma dengan satu piramid.",
+      "enrichment": "Cari contoh objek bukan prisma dan beri sebab.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L103",
+      "year": 3,
+      "lesson": 103,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk poligon sekata"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.1",
+          "text": "Mengenal pasti bentuk poligon sekata bagi pentagon, heksagon, heptagon dan oktagon."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 89–90",
+      "title": "Membezakan empat poligon sekata",
+      "objective": "Pada akhir PdP, murid dapat membezakan empat poligon sekata mengikut kriteria kejayaan.",
+      "criteria": "Empat nama dan satu ciri poligon sekata tepat.",
+      "phases": {
+        "engagement": "Papar kad poligon sekata yang diputar.",
+        "exploration": "Pasangan kira sisi bermula daripada satu bucu bertanda.",
+        "explanation": "Guru padankan nama dengan bilangan sisi serta ciri sisi dan sudut sama.",
+        "elaboration": "Susun kad lima hingga lapan sisi mengikut bilangan; uji satu bentuk tidak sekata.",
+        "evaluation": "Padankan empat kad bentuk sekata yang mempunyai 5, 6, 7 dan 8 sisi dengan namanya. Tunjuk ciri satu kad."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Pentagon, heksagon, heptagon dan oktagon; bentuk sekata mempunyai sisi sama panjang dan sudut sama besar.",
+      "materials": "Kad poligon, pembaris",
+      "remedial": "Kira sisi dua kad dahulu.",
+      "enrichment": "Lakar satu poligon sekata menggunakan templat.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L104",
+      "year": 3,
+      "lesson": 104,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk poligon sekata"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.2",
+          "text": "Menghasilkan corak berasaskan bentuk poligon sekata."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 89–91",
+      "title": "Membina pola menggunakan poligon sekata",
+      "objective": "Pada akhir PdP, murid dapat membina pola menggunakan poligon sekata mengikut kriteria kejayaan.",
+      "criteria": "Dua ulangan dan satu sambungan pola tepat.",
+      "phases": {
+        "engagement": "Papar kad pentagon dan heksagon dalam pola AAB.",
+        "exploration": "Pasangan susun dua kumpulan ulangan dan kenal pasti unit ulangan.",
+        "explanation": "Guru tunjuk beza AAB dengan ABB; murid terangkan pola tidak berubah apabila kad diputar.",
+        "elaboration": "Bina pola pentagon–pentagon–heksagon dan sambung pola tiga jenis kad yang berbeza.",
+        "evaluation": "Cipta dua ulangan pola heksagon–pentagon–pentagon. Kemudian sambung pola tiga jenis kad yang dibekalkan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Dua kumpulan ulangan yang tepat; sambungan mengekalkan susunan pola yang diberikan.",
+      "materials": "Kad poligon sekata",
+      "remedial": "Ulang pola AB dahulu.",
+      "enrichment": "Cipta pola empat kad dan minta rakan sambung.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L105",
+      "year": 3,
+      "lesson": 105,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.3",
+          "text": "Paksi simetri"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.3.1",
+          "text": "Mengenal pasti dan melukis paksi simetri."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 92–93",
+      "title": "Menguji garisan sebagai paksi simetri",
+      "objective": "Pada akhir PdP, murid dapat menguji garisan sebagai paksi simetri mengikut kriteria kejayaan.",
+      "criteria": "Empat dan dua paksi dilukis serta disahkan melalui lipatan.",
+      "phases": {
+        "engagement": "Papar segi empat sama dan segi empat tepat bukan segi empat sama.",
+        "exploration": "Pasangan uji lipatan garis tengah dan pepenjuru pada model latihan.",
+        "explanation": "Guru jelaskan kedua-dua bahagian mesti bertindih; murid semak garis yang bukan paksi.",
+        "elaboration": "Uji lipatan pada segi tiga sama sisi dan segi empat tepat contoh; catat paksi yang sah.",
+        "evaluation": "Lukis semua paksi bagi segi empat sama dan segi empat tepat bukan segi empat sama. Semak dengan lipatan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Empat paksi dan dua paksi, dengan bahagian bertindih apabila dilipat.",
+      "materials": "Kertas bentuk, pembaris",
+      "remedial": "Gunakan satu lipatan tengah siap ditanda.",
+      "enrichment": "Banding paksi simetri dua poligon sekata lain.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L106",
+      "year": 3,
+      "lesson": 106,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Prisma dan bukan prisma"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.3",
+          "text": "Membandingkan prisma dan bukan prisma berdasarkan permukaan, tapak, bucu dan tepi."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 85–88, 94–95",
+      "title": "Mengelaskan objek harian melalui model bentuk",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan objek harian melalui model bentuk mengikut kriteria kejayaan.",
+      "criteria": "Tiga pengelasan dan alasan tapak tepat.",
+      "phases": {
+        "engagement": "Papar kotak prisma dan piramid hiasan.",
+        "exploration": "Pasangan isi jadual bentuk tapak dan kewujudan pasangan tapak selari.",
+        "explanation": "Guru terangkan pengelasan tidak berubah apabila model dipusing.",
+        "elaboration": "Kelaskan model bekas berbentuk prisma segi tiga, kuboid dan piramid segi tiga.",
+        "evaluation": "Kelaskan model kotak kasut, khemah berbentuk prisma segi tiga dan piramid kecil. Nyatakan tapak yang menyokong keputusan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Dua model pertama prisma; piramid bukan prisma kerana tiada pasangan tapak serupa yang selari.",
+      "materials": "Model objek harian, jadual ciri",
+      "remedial": "Gunakan dua model yang jelas berbeza.",
+      "enrichment": "Lakar objek harian yang mempunyai dua tapak kongruen.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L107",
+      "year": 3,
+      "lesson": 107,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "7.3",
+          "text": "Paksi simetri"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.3.1",
+          "text": "Mengenal pasti dan melukis paksi simetri."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 92–95",
+      "title": "Mengenal dan melukis paksi simetri",
+      "objective": "Pada akhir PdP, murid dapat mengenal dan melukis paksi simetri mengikut kriteria kejayaan.",
+      "criteria": "Dua paksi segi empat tepat dan satu paksi segi tiga sama kaki tepat.",
+      "phases": {
+        "engagement": "Papar segi empat tepat bukan segi empat sama.",
+        "exploration": "Pasangan uji satu garis tengah dan satu pepenjuru melalui lipatan.",
+        "explanation": "Guru tunjuk bahagian bertindih sebagai bukti paksi; pepenjuru bukan paksi model ini.",
+        "elaboration": "Uji paksi pada segi empat sama dan segi tiga sama kaki rekaan lain; semak lipatan.",
+        "evaluation": "Lukis paksi simetri pada segi empat tepat dan segi tiga sama kaki bukan sama sisi. Uji melalui lipatan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Segi empat tepat mempunyai dua paksi melalui titik tengah sisi; segi tiga sama kaki mempunyai satu paksi melalui puncak dan tengah tapak.",
+      "materials": "Kertas bentuk, pembaris",
+      "remedial": "Lipat model dengan satu garis panduan.",
+      "enrichment": "Cipta satu bentuk tanpa paksi simetri.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L108",
+      "year": 3,
+      "lesson": 108,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.1",
+          "text": "Mengenal pasti kedudukan objek berdasarkan titik rujukan dengan menggunakan ayat yang sesuai."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 97–100",
+      "title": "Menjelaskan kedudukan berbanding titik rujukan",
+      "objective": "Pada akhir PdP, murid dapat menjelaskan kedudukan berbanding titik rujukan mengikut kriteria kejayaan.",
+      "criteria": "Dua keterangan arah dan bilangan langkah tepat.",
+      "phases": {
+        "engagement": "Papar grid dengan buku sebagai titik rujukan.",
+        "exploration": "Pasangan gerakkan penanda dua petak ke kanan dan satu ke atas.",
+        "explanation": "Guru terangkan kedudukan relatif melalui arah dan bilangan langkah dari rujukan.",
+        "elaboration": "Guna titik rujukan lain; letak objek tiga petak kiri dua atas dan satu kanan dua bawah.",
+        "evaluation": "Beri grid dengan titik rujukan baharu. Minta tulis kedudukan dua objek menggunakan bilangan langkah dan arah."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Terima keterangan tepat bagi kedua-dua arah dan bilangan langkah pada grid.",
+      "materials": "Grid, kad objek, penanda",
+      "remedial": "Guna satu arah dahulu.",
+      "enrichment": "Cipta dua petunjuk laluan relatif untuk rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L109",
+      "year": 3,
+      "lesson": 109,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.2",
+          "text": "Mengenal pasti objek berdasarkan kedudukan pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 97–102",
+      "title": "Menamakan objek daripada kedudukan pada paksi",
+      "objective": "Pada akhir PdP, murid dapat menamakan objek daripada kedudukan pada paksi mengikut kriteria kejayaan.",
+      "criteria": "Tiga nama objek dan penerangan paksi mengufuk tepat.",
+      "phases": {
+        "engagement": "Papar grid latihan dengan pen di (2,1), buku di (3,4) dan pemadam di (1,2).",
+        "exploration": "Pasangan bergerak dari asal mengufuk dahulu kemudian mencancang.",
+        "explanation": "Guru tunjuk cara membaca pasangan kedudukan dan kaitkan dengan objek.",
+        "elaboration": "Namakan objek bagi tiga pasangan pada grid latihan; sebut arah satu pasangan.",
+        "evaluation": "Pada grid contoh, nyatakan objek di (4,1), (1,4) dan (2,3). Terangkan arah bagi satu pasangan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Pensel, beg dan buku. Nombor pertama mengufuk.",
+      "materials": "Grid sukuan pertama, kad objek",
+      "remedial": "Baca titik pada satu paksi dahulu.",
+      "enrichment": "Cipta grid tiga objek dan soalan lokasi.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L110",
+      "year": 3,
+      "lesson": 110,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.3",
+          "text": "Menentukan kedudukan objek pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 101–102",
+      "title": "Menentukan lokasi dengan membaca dua paksi",
+      "objective": "Pada akhir PdP, murid dapat menentukan lokasi dengan membaca dua paksi mengikut kriteria kejayaan.",
+      "criteria": "Tiga titik dan satu penerangan arah tepat.",
+      "phases": {
+        "engagement": "Papar penanda (2,5) pada grid sukuan pertama.",
+        "exploration": "Pasangan banding dengan (5,2) dari titik asal sama.",
+        "explanation": "Guru modelkan bacaan x kemudian y dan perbezaan titik apabila paksi ditukar.",
+        "elaboration": "Plot (2,4), (4,2) dan (5,5); jelaskan satu laluan.",
+        "evaluation": "Plot (1,4), (4,1) dan (3,3). Sebut arah dan bilangan langkah untuk satu titik."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Tiga titik diplot dengan bacaan mengufuk dahulu; titik pertama dan kedua tidak bertindih.",
+      "materials": "Grid berlabel, pembaris, penanda",
+      "remedial": "Plot satu titik dengan garis panduan.",
+      "enrichment": "Cipta tiga pasangan yang mempunyai satu koordinat sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L111",
+      "year": 3,
+      "lesson": 111,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.3",
+          "text": "Menentukan kedudukan objek pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 101–104",
+      "title": "Membetulkan kedudukan yang paksi tertukar",
+      "objective": "Pada akhir PdP, murid dapat membetulkan kedudukan yang paksi tertukar mengikut kriteria kejayaan.",
+      "criteria": "Dua label dibetulkan dan satu titik diplot tepat.",
+      "phases": {
+        "engagement": "Papar kad pada (2,4) dengan label salah (4,2).",
+        "exploration": "Pasangan jejak paksi mengufuk dan mencancang untuk mengesan kesilapan.",
+        "explanation": "Guru tunjuk semakan setiap koordinat dari titik asal.",
+        "elaboration": "Betulkan label latihan bagi (3,5) dan (5,1); plot (1,3) pada grid kosong.",
+        "evaluation": "Beri dua kedudukan pada grid, (1,5) dan (4,3), dengan label salah tertukar. Tulis label betul dan plot (2,3) pada grid kosong."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "(1,5), (4,3) dan satu titik tepat pada (2,3).",
+      "materials": "Grid, kad label salah",
+      "remedial": "Baca satu koordinat pada grid bergaris panduan.",
+      "enrichment": "Cipta dua label tertukar untuk dibaiki rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L112",
+      "year": 3,
+      "lesson": 112,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Koordinat pada sukuan pertama"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.3",
+          "text": "Menentukan kedudukan objek pada paksi mengufuk dan paksi mencancang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 101–104",
+      "title": "Menentukan kedudukan objek pada grid",
+      "objective": "Pada akhir PdP, murid dapat menentukan kedudukan objek pada grid mengikut kriteria kejayaan.",
+      "criteria": "Dua pasangan koordinat tepat.",
+      "phases": {
+        "engagement": "Papar grid bermula (0,0) dengan bintang (1,2).",
+        "exploration": "Pasangan jejak laluan mendatar dan mencancang.",
+        "explanation": "Guru modelkan catatan pasangan nombor dengan urutan paksi konsisten.",
+        "elaboration": "Letakkan buku di (2,3) dan pen di (5,1); tulis kedudukan.",
+        "evaluation": "Pada grid, letakkan kunci di (3,4) dan botol di (4,2). Minta murid tulis pasangan kedudukan bagi kedua-duanya dengan memerhatikan arah."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "(3,4) dan (4,2). Setiap jawapan bermula dari titik rujukan sama dan mendahulukan paksi mengufuk.",
+      "materials": "Grid, kad objek",
+      "remedial": "Baca satu titik dengan anak panah panduan.",
+      "enrichment": "Letakkan tiga objek dan tukar soalan dengan rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L113",
+      "year": 3,
+      "lesson": 113,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "9.1",
+          "text": "Mengumpul, mengelas dan menyusun data"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.1.1",
+          "text": "Mengumpul, mengelas dan menyusun data berdasarkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 107–108",
+      "title": "Mengumpul dan mengelas data satu respons seorang",
+      "objective": "Pada akhir PdP, murid dapat mengumpul dan mengelas data satu respons seorang mengikut kriteria kejayaan.",
+      "criteria": "Tiga kekerapan dan jumlah tujuh tepat.",
+      "phases": {
+        "engagement": "Papar kad pilihan haiwan tanpa nama.",
+        "exploration": "Pasangan asingkan satu kad bagi setiap respons.",
+        "explanation": "Guru tunjuk kesan pengiraan dua kali dan cara semak jumlah.",
+        "elaboration": "Kelaskan data burung, kura-kura, burung, ikan, ikan, burung pada jadual.",
+        "evaluation": "Kelaskan data kucing, ikan, kucing, arnab, ikan, kucing dan arnab ke dalam jadual gundal. Semak jumlah."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Kucing 3, ikan 2 dan arnab 2; jumlah 7 data.",
+      "materials": "Kad respons, jadual gundal",
+      "remedial": "Gunakan empat kad dua kategori.",
+      "enrichment": "Bina jadual data lapan respons dan semak jumlah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L114",
+      "year": 3,
+      "lesson": 114,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta pai."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 109",
+      "title": "Membaca maklumat daripada carta pai",
+      "objective": "Pada akhir PdP, murid dapat membaca maklumat daripada carta pai mengikut kriteria kejayaan.",
+      "criteria": "Satu kategori paling ramai dan dua kategori sama ramai tepat.",
+      "phases": {
+        "engagement": "Papar carta pai contoh sukan: bola separuh, renang suku, larian suku.",
+        "exploration": "Pasangan padankan warna sektor dengan petunjuk kategori.",
+        "explanation": "Guru tunjuk sektor terbesar dan dua sektor sama besar.",
+        "elaboration": "Baca carta pai latihan pilihan buah dengan satu sektor separuh dan dua sektor suku.",
+        "evaluation": "Tanya kategori paling ramai dan dua kategori sama ramai pada carta dengan membaca petunjuk. Minta jelaskan satu jawapan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Membaca paling ramai; melukis dan bermain sama ramai.",
+      "materials": "Carta pai rekaan, kad petunjuk",
+      "remedial": "Padankan dua warna dengan kategori.",
+      "enrichment": "Cipta carta tiga kategori dengan dua sektor sama besar.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L115",
+      "year": 3,
+      "lesson": 115,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.2",
+          "text": "Membuat perkaitan antara piktograf, carta palang dan carta pai bagi mewakili suatu maklumat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 110–112",
+      "title": "Menyemak data yang sama pada tiga perwakilan",
+      "objective": "Pada akhir PdP, murid dapat menyemak data yang sama pada tiga perwakilan mengikut kriteria kejayaan.",
+      "criteria": "Padanan tiga perwakilan dan carta tidak sepadan dikenal pasti tepat.",
+      "phases": {
+        "engagement": "Papar 12 respons latihan: merah 6, hijau 3 dan biru 3.",
+        "exploration": "Pasangan bina piktograf satu simbol satu respons dan carta palang.",
+        "explanation": "Guru padankan sektor separuh dan dua suku dengan data yang sama; semak jumlah.",
+        "elaboration": "Banding tiga perwakilan latihan bagi data 8,4,4; kesan carta yang mempunyai 7,4,4.",
+        "evaluation": "Padankan sebuah piktograf dengan carta palang dan pai yang menggunakan data sama. Kenal pasti satu carta yang menukar teh daripada 6 kepada 5."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Padanan menggunakan 6, 3, 3. Carta 5, 3, 3 tidak sepadan dengan jumlah asal.",
+      "materials": "Kad simbol, carta palang dan pai rekaan",
+      "remedial": "Padankan dua perwakilan sahaja.",
+      "enrichment": "Bina tiga perwakilan bagi 16 respons rekaan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L116",
+      "year": 3,
+      "lesson": 116,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta pai."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 109, 113, 115",
+      "title": "Membaca dan membandingkan bahagian carta pai",
+      "objective": "Pada akhir PdP, murid dapat membaca dan membandingkan bahagian carta pai mengikut kriteria kejayaan.",
+      "criteria": "Kategori tertinggi, dua kategori sama dan perbandingan dua kali tepat.",
+      "phases": {
+        "engagement": "Papar carta pai contoh buah: epal separuh, oren suku, mangga suku.",
+        "exploration": "Pasangan banding luas sektor dengan petunjuk yang sepadan.",
+        "explanation": "Guru jelaskan sektor separuh dua kali sektor suku tanpa mengubah petunjuk.",
+        "elaboration": "Baca carta pai aktiviti dengan sektor separuh dan dua suku; sebut kategori sama ramai dan nisbah bahagian.",
+        "evaluation": "Namakan kategori paling ramai dan dua kategori sama ramai, kemudian bandingkan merah dan hijau tanpa menukar petunjuk."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Merah paling ramai; biru dan hijau sama ramai; merah dua kali bahagian hijau.",
+      "materials": "Carta pai rekaan, kad petunjuk",
+      "remedial": "Banding separuh dengan suku menggunakan lipatan.",
+      "enrichment": "Cipta carta dengan dua kategori sama besar.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L117",
+      "year": 3,
+      "lesson": 117,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "9.2",
+          "text": "Carta pai"
+        }
+      ],
+      "sp": [
+        {
+          "code": "9.2.2",
+          "text": "Membuat perkaitan antara piktograf, carta palang dan carta pai bagi mewakili suatu maklumat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 110–112, 114",
+      "title": "Memadankan piktograf, carta palang dan carta pai",
+      "objective": "Pada akhir PdP, murid dapat memadankan piktograf, carta palang dan carta pai mengikut kriteria kejayaan.",
+      "criteria": "Tiga kekerapan dipadankan tepat dalam semua perwakilan.",
+      "phases": {
+        "engagement": "Papar data latihan lapan respons: membaca 4, melukis 2, menyanyi 2.",
+        "exploration": "Pasangan padankan simbol piktograf, tinggi palang dan sektor sama besar.",
+        "explanation": "Guru tunjuk semakan jumlah lapan dalam setiap perwakilan.",
+        "elaboration": "Padankan piktograf data 5,2,1 dengan carta palang dan lorek lapan sektor pai.",
+        "evaluation": "Beri piktograf dengan larian 4, bola 3 dan badminton 1. Murid padankan carta palang yang betul dan lorek carta pai lapan sektor."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Larian 4, bola 3 dan badminton 1 pada ketiga-tiga perwakilan. Murid memadankan setiap simbol dengan satu sektor.",
+      "materials": "Piktograf, carta palang, templat pai lapan sektor",
+      "remedial": "Guna empat respons dua kategori.",
+      "enrichment": "Cipta set lapan respons dan tiga perwakilan sepadan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    }
+  ]
+}
