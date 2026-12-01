@@ -109,7 +109,7 @@ def main(out):
                     focus_seen[g].setdefault(code,set()).update(item["focus_indices"])
                 assert all(x==focus[0] for x in focus)
                 replace(cells[4], " ".join(focus[0][0])+" • "+focus[0][1]+".")
-            elif subject == "bahasa_arab":
+            elif subject == "bahasa_arab" or code in data.get("activity_alignment_review", {}).get("affected", {}):
                 # Keep the revised activity aligned with the corrected standard.
                 # Preserve the existing progression suffix, if present.
                 suffix = cells[4].text.partition(" • ")[2]
@@ -132,6 +132,8 @@ def main(out):
             "focus_coverage":{g:sum(len(v) for v in c.values()) for g,c in focus_seen.items()} if subject=="pendidikan_islam" else None}
         if replacement_plan_sha:
             manifest["subjects"][subject]["replacement_plan_sha256"] = replacement_plan_sha
+        if data.get("activity_alignment_review"):
+            manifest["subjects"][subject]["activity_alignment_review"] = data["activity_alignment_review"]["affected"]
         print(subject, manifest["subjects"][subject])
     assert len(manifest["files"]) == 4
     (out/"MANIFEST_QA.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8")
