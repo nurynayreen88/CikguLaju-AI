@@ -40,6 +40,11 @@ def test_admin_and_paid_guards():
         paid.return_value = True
         assert client.get(URL + "?subject=../private").status_code == 400
         assert client.get(URL + "?subject=rbt&subject=sains").status_code == 400
+        assert client.get(URL + "?utm_source=other").status_code == 400
+        assert client.get(URL + "?utm_source=chatgpt.com&utm_source=chatgpt.com").status_code == 400
+        assert client.get(URL + "?subject=rbt&utm_source=chatgpt.com").status_code == 200
+        assert client.get(URL + "?utm_source=chatgpt.com").status_code == 200
+        assert len(archive.call_args.args[0]) == 72
         response = client.get(URL + "?subject=rbt")
         assert response.status_code == 200
         assert "no-store" in response.headers["Cache-Control"]
