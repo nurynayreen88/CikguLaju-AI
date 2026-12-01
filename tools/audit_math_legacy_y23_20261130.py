@@ -59,7 +59,7 @@ def main():
                 assert record["lesson_id"] not in revisions
                 revisions[record["lesson_id"]]=record
         assert len(revisions)==(55 if a.year==2 else 33)
-        def codes(value):
+        def parse_standard_codes(value):
             return {c.strip() for c in str(value or "").split(";") if c.strip()}
         original_rows=runtime._rph_rows
         def proposed_rows(state,*args,**kwargs):
@@ -71,8 +71,8 @@ def main():
                 return rows
             pairs=state.get("_rph_verified_display_standard_pairs") or []
             for key in ("sk","sp"):
-                actual=set().union(*(codes(pair.get(key+"_code")) for pair in pairs))
-                if actual!=codes(edit[key]):
+                actual=set().union(*(parse_standard_codes(pair.get(key+"_code")) for pair in pairs))
+                if actual!=parse_standard_codes(edit[key]):
                     return rows
             original_objective=str(rows.get("OBJEKTIF PEMBELAJARAN",""))
             if edit["lesson_id"] in exact_original:
@@ -145,6 +145,7 @@ def main():
                 row["source_fields"]={k:str(fields.get(k,"")) for k in wanted}
             except Exception as exc:
                 row["source_error"]=type(exc).__name__+":"+str(exc)[:150]
+                print("SOURCE_DIAGNOSTIC",lesson,row["source_error"],flush=True)
             teacher={"class":f"{a.year} Amanah","date":"2027-02-01","time":"08:00 - 09:00","students":"30","reflection":"Semak hasil murid."}
             stem=f"Y{a.year}_{i:03d}"
             for fmt in ("word","pdf"):
@@ -167,8 +168,8 @@ def main():
                     for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
                         if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
                     # Each semicolon-separated source SP must be checked independently.
-                    codes={c.strip().casefold() for g in group for c in str(g.get("sp_code") or "").split(";") if c.strip()}
-                    for code in sorted(codes):
+                    expected_sp_codes={c.strip().casefold() for g in group for c in str(g.get("sp_code") or "").split(";") if c.strip()}
+                    for code in sorted(expected_sp_codes):
                         pattern=re.escape(code).replace(r"\(",r"\s*\(")
                         if not re.search(r"(?<![\d.])"+pattern+r"(?![\d.])",folded):
                             row["issues"].append(fmt+"_MISSING_SP_"+code)
