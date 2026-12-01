@@ -39,7 +39,10 @@ def premium_header_ok(data,fmt):
         page=pdf[0]
         subject=page.search_for("Mata Pelajaran")
         year=page.search_for("Tahun/Tingkatan")
-        fields=[page.search_for(label) for label in ("Kelas","Tarikh","Hari","Masa","Bilangan Murid")]
+        # Match complete label spans, not substrings of the document title
+        # (Hari is contained in HARIAN) or body text.
+        header_spans=[s for b in page.get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"] if s["bbox"][1]<160]
+        fields=[[fitz.Rect(s["bbox"]) for s in header_spans if s["text"].strip()==label] for label in ("Kelas","Tarikh","Hari","Masa","Bilangan Murid")]
         if not subject or not year or not all(fields):
             return False
         boundary=max(subject[0].x1,year[0].x1)
