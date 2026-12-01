@@ -5,6 +5,7 @@ import os
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from io import BytesIO
 URL="https://cikgulaju-word-master-converter.onrender.com/convert"
+HEALTH_URL="https://cikgulaju-word-master-converter.onrender.com/healthz"
 class NoRedirects(HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
 def configured():
@@ -23,9 +24,16 @@ def convert(raw,expected_pages,*,timeout=22):
         if len(d)!=expected_pages:raise ValueError("Pagination mismatch")
     return pdf
 
+def warmup(*,timeout=90):
+    """Wake the fixed converter service without credentials or teacher data."""
+    req=Request(HEALTH_URL,method="GET",headers={"Cache-Control":"no-store"})
+    with build_opener(NoRedirects()).open(req,timeout=timeout) as r:
+        if r.status!=200:raise RuntimeError("Converter health response")
+
 def smoke():
     """Synthetic probe only; no customer data or credentials in logs."""
     from docx import Document
+    warmup()
     d=Document()
     d.add_heading("CikguLaju Word master conversion check",0)
     d.add_paragraph("The quick brown fox jumps over the lazy dog. 0123456789.")
