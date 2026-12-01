@@ -148,7 +148,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Tolak",
         "emk": "Nilai murni: cermat menyusun digit.",
         "pak21": "Semakan rakan: tolak dan tambah semula.",
-        "pemulihan": "Ulang 675−243.",
+        "pemulihan": "Ulang 675 tolak 243.",
         "pengayaan": "Bina dua penolakan tiga digit tanpa pertukaran."
     },
     "MT2-PDP-023": {
@@ -176,7 +176,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Tolak Berturut-turut",
         "emk": "Nilai murni: sistematik merekod langkah.",
         "pak21": "Semakan pasangan: semak setiap baki.",
-        "pemulihan": "Ulang 289−60−105.",
+        "pemulihan": "Ulang 289 tolak 60, kemudian tolak 105.",
         "pengayaan": "Cipta penolakan berturut-turut dengan baki akhir 200."
     },
     "MT2-PDP-027": {
@@ -1655,7 +1655,7 @@ Y2_DETAILED_ACTIVITIES = {
     ],
     "MT2-PDP-109": [
         "Baca tinggi palang mengikut skala",
-        "Guru tunjuk cara membaca tinggi palang bagi roti 6, biskut 3, nasi lemak 8 dan mi 5.",
+        "Guru tunjuk cara membaca tinggi palang bagi roti (6), biskut (3), nasi lemak (8) dan mi (5).",
         "Banding kekerapan mengikut kategori",
         "Pasangan bina jadual gundal bagi data permainan: wau 4, congkak 7, gasing 5; tafsir kategori.",
         "Tafsir lima soalan carta palang",
@@ -1663,7 +1663,7 @@ Y2_DETAILED_ACTIVITIES = {
     ],
     "MT2-PDP-110": [
         "Baca nilai dan kesamaan palang",
-        "Guru modelkan bacaan nilai dan kategori sama banyak: Ali 5, Siti 7, Mei 5, Ravi 3.",
+        "Guru modelkan bacaan nilai dan kategori sama banyak: Ali (5), Siti (7), Mei (5) dan Ravi (3).",
         "Buktikan perbandingan kategori",
         "Pasangan baca jadual gundal saiz kasut dengan data 28=3, 29=5, 30=7, 31=4.",
         "Jawab lima soalan data carta",

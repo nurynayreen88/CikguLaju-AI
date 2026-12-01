@@ -39,7 +39,7 @@
     "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7"
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "99f76e51c4baf1e8cdb9783424874716f9e5ed2a",
+    "web/math_legacy_y23_candidate_runtime.py": "39eb2df8795ac3c392a6f4077b587734d96c1e7b",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -60,7 +60,7 @@
     "audits/math_legacy_y3_content_followup_batch06_20261201.json": "38344ff735f4e6fa315081f55a42ccade9949b18",
     "audits/math_legacy_y3_content_followup_batch07_20261201.json": "a1c9394cc4c8db1b39c8f78f0473fdda1e6dab1c",
     "audits/math_legacy_y3_content_followup_batch08_20261201.json": "8e3b4e1e2c3c5f149f8a4e8d9cd62fc1a46a20f1",
-    "web/math_legacy_y23_premium_header.py": "a376064f00941002cb008c1e43ef3e46fb7eed86",
+    "web/math_legacy_y23_premium_header.py": "5bafc934869634f88ad7d6a8a17eee55c647e47f",
     "audits/math_legacy_y23_dskp_descriptions_20261201.json": "12a04e8dc95c8643d331eb0da3e554952ec33b9f"
   },
   "release_conditions": {
@@ -71,10 +71,10 @@
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
-  "note": "QA_HOLD. Added detailed activities, differentiated support and targeted auto reflections for Y2 PdP 057–111. Existing PdP 020–021 are preserved. Pending exact candidate print checks.",
+  "note": "QA_HOLD. Completed Y2 PdP 057–111 detail, support and reflection. Retained PdP 020–021. Fixed reflection justification operators and numerical labels in 109–110 after exact-matrix review.",
   "production_snapshot": {
-    "web_commit": "5a63a2a60f511304bb1785151df9bda32e8fb31a",
-    "web_deploy": "dep-dc779im7bikc73bku9cg",
+    "web_commit": "3902019bf1489727988e21572079534df0af9705",
+    "web_deploy": "dep-dc79d2mtlv9c73dp5q5g",
     "web_status": "live",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
     "native_deploy": "dep-dc72amm8bjmc73akrq4g",
@@ -321,6 +321,7 @@
     "existing_y2_content_retained": [
       "MT2-PDP-020",
       "MT2-PDP-021"
-    ]
+    ],
+    "prior_run_46620230132": "Both Y2 jobs: 101/111. Eight auto-reflection PDF failures (022, 026, 032, 050, 052, 058, 079, 094) and two PDF activity text failures (109, 110). Both Y3 jobs: 111/111."
   }
 }

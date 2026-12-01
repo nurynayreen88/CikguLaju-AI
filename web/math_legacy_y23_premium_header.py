@@ -51,8 +51,8 @@ def emphasize_pdf_header(data):
         ops[font][0][0]=NameObject('/F2')
         ops[font][0][1]=FloatObject(size)
     # Reflow ONLY the existing reflection text block inside its existing row.
-    # Preserve the words, existing line boundaries and all table geometry.
-    from pypdf.generic import TextStringObject
+    # Preserve the words and table geometry.
+    from pypdf.generic import ArrayObject, TextStringObject
     from reportlab.pdfbase.pdfmetrics import stringWidth
     label=find_label("Refleksi")
     label_font=max(i for i in range(label) if ops[i][1]==b'Tf')
@@ -62,7 +62,7 @@ def emphasize_pdf_header(data):
     body_start=next(i for i in range(label_end+1,len(ops)) if ops[i][1]==b'BT')
     body_end=next(i for i in range(body_start+1,len(ops)) if ops[i][1]==b'ET')
     body_ops=ops[body_start:body_end]
-    assert all(op in (b'BT',b'Tm',b'Tf',b'TL',b'Tj',b'T*') for _,op in body_ops)
+    assert all(op in (b'BT',b'Tm',b'Tf',b'TL',b'Tw',b'Tj',b'T*') for _,op in body_ops)
     text_lines=[str(args[0]) for args,op in body_ops if op==b'Tj']
     assert text_lines
     transform=max(i for i in range(label_end+1,body_start) if ops[i][1]==b'cm')
@@ -99,13 +99,14 @@ def emphasize_pdf_header(data):
     font[1]=FloatObject(9)
     lead=next(args for args,op in body_ops if op==b'TL')
     lead[0]=FloatObject(leading)
-    first=next(i for i in range(body_start,body_end) if ops[i][1]==b'Tj')
-    assert all(op in (b'Tj',b'T*') for _,op in ops[first:body_end])
-    new_ops=[]
+    text_start=next(i+1 for i in range(body_start,body_end) if ops[i][1]==b'TL')
+    assert all(op in (b'Tw',b'Tj',b'T*') for _,op in ops[text_start:body_end])
+    # The source justifies some wrapped lines with Tw. Clear its spacing
+    # before writing the newly wrapped lines at the measured natural width.
+    new_ops=[(ArrayObject([FloatObject(0)]),b'Tw')]
     for line in lines:
-        from pypdf.generic import ArrayObject
         new_ops.extend([(ArrayObject([TextStringObject(line)]),b'Tj'),([],b'T*')])
-    ops[first:body_end]=new_ops
+    ops[text_start:body_end]=new_ops
     stream.operations=ops
     page.replace_contents(stream)
     out=BytesIO(); writer.write(out)
