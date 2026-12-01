@@ -21,7 +21,9 @@
       "closure": "Murid jelaskan penyebut sebagai jumlah objek.",
       "materials": "Pembilang, kad pecahan",
       "ready": false,
-      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
+      "scope_reference": "Jilid 1, hlm. 81–82",
+      "textbook_review_status": "TEXTBOOK_SCOPE_CHECKED_QA_HOLD"
     },
     {
       "lesson_id": "MT3-PDP-038",
@@ -40,7 +42,9 @@
       "closure": "Murid terangkan mengapa nilai tidak berubah.",
       "materials": "Jalur pecahan, kad padanan",
       "ready": false,
-      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
+      "scope_reference": "Jilid 1, hlm. 83–84",
+      "textbook_review_status": "TEXTBOOK_SCOPE_CHECKED_QA_HOLD"
     },
     {
       "lesson_id": "MT3-PDP-039",
@@ -59,7 +63,9 @@
       "closure": "Murid semak tiada faktor sepunya melebihi satu.",
       "materials": "Jalur pecahan, kad faktor",
       "ready": false,
-      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
+      "scope_reference": "Jilid 1, hlm. 85–86",
+      "textbook_review_status": "TEXTBOOK_SCOPE_CHECKED_QA_HOLD"
     },
     {
       "lesson_id": "MT3-PDP-042",
@@ -67,19 +73,21 @@
       "sk": "3.1",
       "sp": "3.1.5",
       "dskp_print_page": 42,
-      "objective": "Pada akhir PdP, murid dapat menambah pecahan wajar berpenyebut sama atau berkaitan dengan hasil pecahan wajar.",
-      "criteria": "Jawab 4 daripada 5 hasil tambah pecahan wajar dengan tepat.",
+      "objective": "Pada akhir PdP, murid dapat menambah dua pecahan wajar berpenyebut sama atau berkaitan dan menentukan anu bagi penyebut sama.",
+      "criteria": "Jawab sekurang-kurangnya 5 daripada 6 tugasan termasuk satu anu dengan tepat, dalam bentuk termudah.",
       "induction": "Guru tunjuk dua jalur, 1/4 dan 2/4; murid gabung.",
       "activities": [
-        "Guru modelkan 1/4+3/8=5/8 dengan jalur pecahan setara; murid perhatikan penyebut yang disamakan.",
-        "Pasangan jawab 1/2+1/10 dan 1/5+3/10; semak menggunakan model persepuluh.",
-        "Murid jawab 1/8+3/8, 1/2+1/6, 1/3+2/9, 1/5+3/10 dan 1/4+1/8. Kunci: 1/2, 2/3, 5/9, 1/2, 3/8."
+        "Guru modelkan 1/4+3/8=5/8 dan 2/9+□=7/9; murid jelaskan penyebut sama dan operasi songsang.",
+        "Pasangan jawab 1/2+1/10 dan 1/5+3/10; semak model persepuluh dan bincang bentuk termudah.",
+        "Murid jawab 1/8+3/8, 1/2+1/6, 1/3+2/9, 1/5+3/10, 1/4+1/8 dan 2/7+□=5/7. Kunci: 1/2, 2/3, 5/9, 1/2, 3/8, 3/7."
       ],
-      "closure": "Murid jelaskan cara menyamakan penyebut bagi satu pasangan.",
+      "closure": "Murid terangkan cara menyamakan penyebut dan mencari anu bagi penyebut sama.",
       "materials": "Jalur pecahan, kad soalan",
       "ready": false,
       "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
-      "academic_followup": "DSKP scope and assessment evidence checked; exact textbook session still pending"
+      "academic_followup": "Textbook p92 teacher note explicitly includes same-denominator missing addend; retains all five DSKP 3.1.5 categories. Arithmetic checked.",
+      "scope_reference": "Jilid 1, hlm. 92",
+      "textbook_review_status": "TEXTBOOK_SCOPE_CHECKED_QA_HOLD"
     },
     {
       "lesson_id": "MT3-PDP-059",
@@ -445,5 +453,22 @@
       "MT3-PDP-108"
     ],
     "status": "QA_HOLD"
+  },
+  "fraction_textbook_review": {
+    "status": "QA_HOLD",
+    "source_drive_id": "1MW6101G6C_jC3izzpBHDjmzNKSfUeceH",
+    "pages": "81–86,92",
+    "dskp_reference": "https://anyflip.com/pqyxv/xhxj/basic/51-90",
+    "dskp_print_page": 42,
+    "reviewed_ids": [
+      "MT3-PDP-037",
+      "MT3-PDP-038",
+      "MT3-PDP-039",
+      "MT3-PDP-042"
+    ],
+    "corrected_ids": [
+      "MT3-PDP-042"
+    ],
+    "note": "Reviewed actual textbook extracted text, not visual or print approval."
   }
 }
