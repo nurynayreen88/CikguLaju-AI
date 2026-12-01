@@ -178,6 +178,33 @@ class StoredMetricsTests(unittest.TestCase):
         self.assertEqual(result["users_30d"], 2)
         self.assertTrue(all(result["coverage"].values()))
 
+    def test_internal_login_exclusion_applies_to_all_active_windows_only(self):
+        rows = [
+            {"telegram_user_id": 99, "logged_in_at": "2026-11-10T20:00:00Z"},
+            {"telegram_user_id": 1, "logged_in_at": "2026-11-10T20:00:00Z"},
+            {"telegram_user_id": 2, "logged_in_at": "2026-11-05T20:00:00Z"},
+            {"telegram_user_id": 3, "logged_in_at": "2026-10-20T20:00:00Z"},
+        ]
+        def fake(_conf, table, query, *, count=False, opener=None):
+            self.assertEqual(table, "web_login_events")
+            self.assertEqual(query["telegram_user_id"], "not.in.(99)")
+            return len(rows) if count else rows
+        with patch.dict(mod.os.environ, {"CIKGULAJU_ANALYTICS_EXCLUDED_IDS": "99"}), patch.object(
+                mod, "_oldest_login", return_value=mod._parse_utc(OLD)), patch.object(
+                mod, "_fetch", side_effect=fake):
+            result = mod._login_metrics(conf(), NOW)
+            self.assertEqual(mod.allowed_admin_ids({"CIKGULAJU_WEB_ADMIN_IDS": "99"}), {99})
+        self.assertEqual(result["users_today"], 1)
+        self.assertEqual(result["users_7d"], 2)
+        self.assertEqual(result["users_30d"], 3)
+
+    def test_analytics_exclusion_config_is_independent_of_admin_access(self):
+        self.assertEqual(mod.analytics_excluded_ids({}), set())
+        self.assertEqual(mod.analytics_excluded_ids(
+            {"CIKGULAJU_ANALYTICS_EXCLUDED_IDS": "99, 101"}), {99, 101})
+        with self.assertRaises(RuntimeError):
+            mod.analytics_excluded_ids({"CIKGULAJU_ANALYTICS_EXCLUDED_IDS": "99,bad"})
+
     def test_partial_history_is_labelled(self):
         with patch.object(mod, "_oldest_login", return_value=NOW), patch.object(
                 mod, "_fetch", return_value=0):
