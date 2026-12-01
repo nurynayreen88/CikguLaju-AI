@@ -32,9 +32,31 @@ def reviewed_manifest(root, env):
     if m.get("combined_evidence",{}).get("status")!="PASS" or m.get("header_evidence",{}).get("status")!="PASS":
         raise ValueError("Math legacy QA evidence incomplete")
     blobs=m.get("candidate_git_blobs",{})
-    if len(blobs)!=21 or not {"web/math_legacy_y23_candidate_runtime.py",
+    expected_paths={
+        "audits/math_legacy_y23_number_mapping_followup_20261201.json",
+        "audits/math_legacy_y23_pdf_subclause_content_followup_20261201.json",
+        "audits/math_legacy_y2_content_followup_batch05_20261201.json",
+        "audits/math_legacy_y2_content_followup_batch06_20261201.json",
+        "audits/math_legacy_y2_content_followup_batch07_20261201.json",
+        "audits/math_legacy_y2_content_followup_batch08_20261201.json",
+        "audits/math_legacy_y2_jisim_source_mapping_20261201.json",
+        "audits/math_legacy_y2_ordinary_batch01_20261130.json",
+        "audits/math_legacy_y2_ordinary_batch02_20261130.json",
+        "audits/math_legacy_y2_ordinary_batch03_20261130.json",
+        "audits/math_legacy_y2_ordinary_batch04_20261201.json",
+        "audits/math_legacy_y3_content_followup_batch03_20261201.json",
+        "audits/math_legacy_y3_content_followup_batch04_20261201.json",
+        "audits/math_legacy_y3_content_followup_batch05_20261201.json",
+        "audits/math_legacy_y3_content_followup_batch06_20261201.json",
+        "audits/math_legacy_y3_content_followup_batch07_20261201.json",
+        "audits/math_legacy_y3_content_followup_batch08_20261201.json",
+        "audits/math_legacy_y3_ordinary_batch01_20261201.json",
+        "audits/math_legacy_y3_ordinary_batch02_20261201.json",
+        "tools/audit_math_legacy_y23_20261130.py",
+        "web/math_legacy_y23_candidate_runtime.py",
         "web/math_legacy_y23_premium_header.py",
-        "tools/audit_math_legacy_y23_20261130.py"}.issubset(blobs):
+    }
+    if set(blobs)!=expected_paths:
         raise ValueError("Math legacy candidate files incomplete")
     for name,expected in blobs.items():
         if not (name.startswith("audits/math_legacy_") or name in {
