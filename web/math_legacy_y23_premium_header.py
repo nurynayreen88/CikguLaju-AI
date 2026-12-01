@@ -56,8 +56,92 @@ def emphasize_word_header(data):
     for child in reflection[0]._tr.xpath("./w:trPr/w:trHeight"):
         child.getparent().remove(child)
     assert original==tuple(c.text for t in doc.tables for row in t.rows for c in row.cells)
+    apply_final_layout(doc)
     out=BytesIO(); doc.save(out)
     return out.getvalue()
+
+
+def _replace(p, text):
+    if not p.runs:
+        p.add_run(text)
+    else:
+        p.runs[0].text=text
+        for r in p.runs[1:]:
+            r.text=''
+
+def standard_lines(text):
+    import re
+    result=[]; previous=None
+    for item in re.split(r';\s*(?=\d+\.\d+\.\d+\b)',text):
+        item=item.strip()
+        m=re.fullmatch(r'(\d+\.\d+\.\d+)\(([ivxl]+)\)\s+(.+?):\s*\(\2\)\s*(.+)',item,re.I|re.S)
+        if m:
+            code,sub,head,body=m.groups(); key=(code,head)
+            if previous!=key: result.append(code+' '+head+':')
+            result.append('('+sub+') '+body);previous=key
+        else: result.append(item);previous=None
+    return '\n'.join(result)
+
+def numbered_groups(text):
+    import re
+    groups=re.split(r'(?m)^(Aktiviti\s+\d+\s*[–—:-][^\n]+)\n',text)
+    if groups[0].strip() or len(groups)!=7:
+        raise ValueError('Unexpected activity structure; preserve source for review')
+    result=[]
+    for i in range(1,len(groups),2):
+        heading,body=groups[i:i+2]
+        steps=[s.strip() for s in re.split(r'(?<=[.!?])\s+(?=[A-Z])|(?<=;)\s+(?=(?:[Gg]uru|[Mm]urid|[Ss]eorang|[Pp]asangan)\b)',body) if s.strip()]
+        if ' '.join(' '.join(steps).split())!=' '.join(body.split()) or not steps:
+            raise ValueError('Activity content mismatch')
+        result.append((heading,steps))
+    return result
+
+def apply_final_layout(doc):
+    """Apply approved layout to the guarded Y2 source; retain teacher-entered text."""
+    from copy import deepcopy
+    from docx.shared import Pt
+    from docx.oxml.ns import qn
+    from docx.text.paragraph import Paragraph
+    if len(doc.tables)!=4: raise ValueError('Expected four tables')
+    head,standards,activities,footer=doc.tables
+    left,right=head.rows[0].cells
+    shade=left._tc.xpath('./w:tcPr/w:shd')
+    if len(shade)!=1: raise ValueError('Missing subject color')
+    pr=right._tc.get_or_add_tcPr()
+    for el in pr.xpath('./w:shd'):pr.remove(el)
+    pr.append(deepcopy(shade[0]))
+    gap=standards._tbl.getnext()
+    if gap is None or gap.tag!=qn('w:p') or gap.getnext() is not activities._tbl:
+        raise ValueError('Unexpected curriculum/activity gap')
+    gap2=activities._tbl.getnext()
+    if gap2 is footer._tbl: activities._tbl.addnext(deepcopy(gap))
+    elif gap2 is not None and gap2.tag==qn('w:p') and gap2.getnext() is footer._tbl:
+        gap2.getparent().replace(gap2,deepcopy(gap))
+    else: raise ValueError('Unexpected activity/footer gap')
+    for row in standards.rows:
+        if row.cells[0].text.strip()=='Standard Pembelajaran':
+            c=row.cells[1]
+            if len(c.paragraphs)!=1:raise ValueError('Unexpected SP paragraphs')
+            _replace(c.paragraphs[0],standard_lines(c.text))
+    cell=activities.rows[2].cells[1]
+    if activities.rows[2].cells[0].text.strip()!='Aktiviti Utama':raise ValueError('Unexpected activity row')
+    groups=numbered_groups(cell.text)
+    template=deepcopy(cell.paragraphs[0]._p)
+    for p in cell.paragraphs:cell._tc.remove(p._p)
+    for i,(title,steps) in enumerate(groups):
+        for j,txt in enumerate([title]+[f'{n}.\t{s}' for n,s in enumerate(steps,1)]):
+            q=deepcopy(template)
+            cell._tc.append(q);p=Paragraph(q,cell)
+            _replace(p,txt)
+            f=p.paragraph_format
+            f.space_before=Pt(3 if i and j==0 else 0);f.space_after=Pt(0);f.line_spacing=1.1
+            f.left_indent=Pt(12) if j else None;f.first_line_indent=Pt(-12) if j else None
+            if j:f.tab_stops.add_tab_stop(Pt(12))
+            for r in p.runs:r.bold=(j==0);r.font.size=Pt(9)
+    # Reflection mode must be known before altering teacher-entered text.
+    # Preserve the original reflection here; automatic reflection source formatting
+    # is a separate pending integration.
+    return doc
 
 def word_to_pdf(path):
     """Convert the exact approved Word document; never recreate PDF content."""
