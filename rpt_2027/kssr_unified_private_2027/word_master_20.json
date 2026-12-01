@@ -5,7 +5,7 @@
     "A",
     "B"
   ],
-  "release_id": "word-master-20-20261201",
+  "release_id": "word-master-36-20261201",
   "files": {
     "bahasa_melayu:2": {
       "academic_status": "DRAF",
@@ -24,7 +24,8 @@
         "sha256": "3cd5088636a7a2b8f02c0f21a223b74323169aa00a461109646ab3060edf5495"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "fbaa1d1c81b2feffc1150957c3d3a49c614871ad16440cc6d7bec1798fe5cbbd"
+      "source_sha256": "fbaa1d1c81b2feffc1150957c3d3a49c614871ad16440cc6d7bec1798fe5cbbd",
+      "release_id": "word-master-20-20261201"
     },
     "bahasa_melayu:3": {
       "academic_status": "DRAF",
@@ -43,7 +44,8 @@
         "sha256": "83c47aa7017b19a5344914020757375cf7f5b35bcf22a127194cf524f185736f"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "98db51ca3f37a7be29fa379c6d670061753884517acd2abd9a40a21283552756"
+      "source_sha256": "98db51ca3f37a7be29fa379c6d670061753884517acd2abd9a40a21283552756",
+      "release_id": "word-master-20-20261201"
     },
     "bahasa_melayu:4": {
       "academic_status": "DRAF",
@@ -62,7 +64,8 @@
         "sha256": "e3e01a13478f954a35642d9e4146bd29c9a5146e68cc572aa4d27bf46001b6c8"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "eb231841184177fa27a14f60fd4e2c4d0caf2cb0a15ebf674129e802d38d0c6f"
+      "source_sha256": "eb231841184177fa27a14f60fd4e2c4d0caf2cb0a15ebf674129e802d38d0c6f",
+      "release_id": "word-master-20-20261201"
     },
     "bahasa_melayu:5": {
       "academic_status": "DRAF",
@@ -81,7 +84,8 @@
         "sha256": "a6581fc3195bc25cc9860de9061aae8d09797fb1648db234eb6ca11cc49cf188"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "fbe90a74a6b8768e75215b189de93805decb3aa9f739caae3e0b450e79a0b11e"
+      "source_sha256": "fbe90a74a6b8768e75215b189de93805decb3aa9f739caae3e0b450e79a0b11e",
+      "release_id": "word-master-20-20261201"
     },
     "bahasa_melayu:6": {
       "academic_status": "DRAF",
@@ -100,7 +104,8 @@
         "sha256": "57f04f3951889c545e9c4d7149276ce05b984acac952acde0c88c98ddae2e68c"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "480e8b4f47a807e1d3b1870b5cf224283b77171455a2f033d4fca9d9dea18da2"
+      "source_sha256": "480e8b4f47a807e1d3b1870b5cf224283b77171455a2f033d4fca9d9dea18da2",
+      "release_id": "word-master-20-20261201"
     },
     "matematik:2": {
       "academic_status": "DRAF",
@@ -119,7 +124,8 @@
         "sha256": "998d820b1ccac0079cf1b9c8d4f128b5511a3f0eb4eb98caffd4b79a14c2803b"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "d675e0e419d3597ece0c9e3340fcbdb1f787535988a4912fda8f00c90b8bccf6"
+      "source_sha256": "d675e0e419d3597ece0c9e3340fcbdb1f787535988a4912fda8f00c90b8bccf6",
+      "release_id": "word-master-20-20261201"
     },
     "matematik:3": {
       "academic_status": "DRAF",
@@ -138,7 +144,8 @@
         "sha256": "d770fca863616cb34228be1d76142a7373332d56a5a936e43e2b5ed9d10c348a"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "07a383d5c1f2560093f808affc9770081cb539d026230918d22623fcef0bd88b"
+      "source_sha256": "07a383d5c1f2560093f808affc9770081cb539d026230918d22623fcef0bd88b",
+      "release_id": "word-master-20-20261201"
     },
     "sains:2": {
       "academic_status": "DRAF",
@@ -157,7 +164,8 @@
         "sha256": "bcb7d2ef425196f4717c4c1ee2be1b31d5b20951c9989be999963aba64eb5443"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "0fd06eea9867fa67d2afb898d99a397a74984b578e4f1490be7a3daec16e4386"
+      "source_sha256": "0fd06eea9867fa67d2afb898d99a397a74984b578e4f1490be7a3daec16e4386",
+      "release_id": "word-master-20-20261201"
     },
     "sains:3": {
       "academic_status": "DRAF",
@@ -176,7 +184,8 @@
         "sha256": "4fcd82afa09efd9d83e5a820d4b9931137ec86834e1202446ee521f9ed1be597"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "06cb134948b6ae8e68fc3bc03a2ce5df425df92a9d803dcc05951471d8786fd9"
+      "source_sha256": "06cb134948b6ae8e68fc3bc03a2ce5df425df92a9d803dcc05951471d8786fd9",
+      "release_id": "word-master-20-20261201"
     },
     "sains:4": {
       "academic_status": "DRAF",
@@ -195,7 +204,8 @@
         "sha256": "e87b76c47a3003f035b743b75c5f609e08796a089803cc1b5a57cb669c23dd27"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "05fb79906df3b0c27df77f0c747265980137440382b6b3c22c66c0e689115efa"
+      "source_sha256": "05fb79906df3b0c27df77f0c747265980137440382b6b3c22c66c0e689115efa",
+      "release_id": "word-master-20-20261201"
     },
     "pjpk:2": {
       "academic_status": "DRAF",
@@ -214,7 +224,8 @@
         "sha256": "61df025e64f9ba1235d7c01fbaf3ea07d8ed32d95f60c2e167de615d0118310b"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "6b4896600a55b9c6ef9e759eafc5243c16fea7da1b30a7857b0d2ff447015705"
+      "source_sha256": "6b4896600a55b9c6ef9e759eafc5243c16fea7da1b30a7857b0d2ff447015705",
+      "release_id": "word-master-20-20261201"
     },
     "pjpk:3": {
       "academic_status": "DRAF",
@@ -233,7 +244,8 @@
         "sha256": "02b4eb40adfca67aab00b7a2175dfda53658c640c98819606162099f022458d1"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "33aa07b8347a15aae8955d2151c046eeb9c77b5f34014e6ff597258d68e45be3"
+      "source_sha256": "33aa07b8347a15aae8955d2151c046eeb9c77b5f34014e6ff597258d68e45be3",
+      "release_id": "word-master-20-20261201"
     },
     "pjpk:4": {
       "academic_status": "DRAF",
@@ -252,7 +264,8 @@
         "sha256": "52a31ba89845dcf90c79e43fd2d324b228eb21264158580d31f1e1fff05cfcdc"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "4d635dcc07f8ddb85723390a5f3c6d42142965c070205aead0ff788afa388504"
+      "source_sha256": "4d635dcc07f8ddb85723390a5f3c6d42142965c070205aead0ff788afa388504",
+      "release_id": "word-master-20-20261201"
     },
     "pjpk:5": {
       "academic_status": "DRAF",
@@ -271,7 +284,8 @@
         "sha256": "3e776270ccdd9c59cfecf3f4ef63c498043c9a9f4ea69621988930ae2f7bc3c9"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "2a3d3a905f19001e3ddbe15a79dbd876be3e9e4298f6ab4602d5a610508386e7"
+      "source_sha256": "2a3d3a905f19001e3ddbe15a79dbd876be3e9e4298f6ab4602d5a610508386e7",
+      "release_id": "word-master-20-20261201"
     },
     "pjpk:6": {
       "academic_status": "DRAF",
@@ -290,7 +304,8 @@
         "sha256": "781fd21252067ba8a675fc0abd304bbde59406e1e82da5884067d0cc7058d7af"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "df2a8a1bf6276d652c6c924887fbf8e02695a1d67e81eac241f8c513f49fc0d0"
+      "source_sha256": "df2a8a1bf6276d652c6c924887fbf8e02695a1d67e81eac241f8c513f49fc0d0",
+      "release_id": "word-master-20-20261201"
     },
     "pendidikan_moral:2": {
       "academic_status": "DRAF",
@@ -309,7 +324,8 @@
         "sha256": "943b6e7ae5e8f790ad91f6c6b8ade2d1041859ab601525e85f5f439e40e176a0"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "77f60c620a84775eaf946e199da8870c6e0923274ea2b5680aa1fc06a93e272a"
+      "source_sha256": "77f60c620a84775eaf946e199da8870c6e0923274ea2b5680aa1fc06a93e272a",
+      "release_id": "word-master-20-20261201"
     },
     "pendidikan_moral:3": {
       "academic_status": "DRAF",
@@ -328,7 +344,8 @@
         "sha256": "54b7ab18b8c20842ef18203612a77906fd2e930e58b66fdfca7dabd14100ab36"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "546a4bb5b25a5c84f5db5006697bd8af22e8765dc8cf1e0561cf5481f4506cb4"
+      "source_sha256": "546a4bb5b25a5c84f5db5006697bd8af22e8765dc8cf1e0561cf5481f4506cb4",
+      "release_id": "word-master-20-20261201"
     },
     "pendidikan_moral:4": {
       "academic_status": "DRAF",
@@ -347,7 +364,8 @@
         "sha256": "1f98def30eb94f613a062bd816a9964298a8b6ae468aeae4b0c1f3b4846242ee"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "485c98504de7a24c8f82194713db1c8c5686bf22b2a0e7f9e905655d7459ca03"
+      "source_sha256": "485c98504de7a24c8f82194713db1c8c5686bf22b2a0e7f9e905655d7459ca03",
+      "release_id": "word-master-20-20261201"
     },
     "pendidikan_moral:5": {
       "academic_status": "DRAF",
@@ -366,7 +384,8 @@
         "sha256": "4e7649b225852dd1fcbb11ae1f466742e0f09522cf88fbfb6322d71e65ed8a8e"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "b06700f5a39576638fbc490a8a351efbcf2cc62022f09e1299ce751a4d04c1a6"
+      "source_sha256": "b06700f5a39576638fbc490a8a351efbcf2cc62022f09e1299ce751a4d04c1a6",
+      "release_id": "word-master-20-20261201"
     },
     "pendidikan_moral:6": {
       "academic_status": "DRAF",
@@ -385,7 +404,328 @@
         "sha256": "3f6cf9539d5ebc53b8eccdee9ca50b313213ee2a37473c2a02dfe5e4be3749f0"
       },
       "pdf_derivation": "direct-word-render",
-      "source_sha256": "8ef07730b1d50e8f36e61497b3b87ddb6a833a7bbf04f1d540f05f460ea4294d"
+      "source_sha256": "8ef07730b1d50e8f36e61497b3b87ddb6a833a7bbf04f1d540f05f460ea4294d",
+      "release_id": "word-master-20-20261201"
+    },
+    "rbt:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-rbt-20261201",
+      "cover_image_sha256": "2b9b827813c52cd451df3f4b4372c480161cfc71383436c3725e36c4bd1822bd",
+      "docx": {
+        "bytes": 79779,
+        "path": "word-master-16-20261201/rbt/tahun_4.docx",
+        "sha256": "27f7a11c20583db6fed5799c0f34c55be38920af23adaedc657fc9389fc83484"
+      },
+      "master_docx_sha256": "27f7a11c20583db6fed5799c0f34c55be38920af23adaedc657fc9389fc83484",
+      "pages": 8,
+      "pdf": {
+        "bytes": 213606,
+        "path": "word-master-16-20261201/rbt/tahun_4.pdf",
+        "sha256": "0420811bb72c5e371da5572157455e4fdb25e33749c65683231db020304951d2"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "9ea854b7f0c863d51c33af4403cbc1638d8b954be9e604620970563879d398ee",
+      "release_id": "word-master-16-20261201"
+    },
+    "rbt:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-rbt-20261201",
+      "cover_image_sha256": "f4cd0feb060253bebf38869b3d8a6e68e6d6b9e03631967b4872b00a63dfed43",
+      "docx": {
+        "bytes": 79241,
+        "path": "word-master-16-20261201/rbt/tahun_5.docx",
+        "sha256": "3d5eae263f6843275904ed32915c05d91ea333e743394cfb2ca29a89e8476815"
+      },
+      "master_docx_sha256": "3d5eae263f6843275904ed32915c05d91ea333e743394cfb2ca29a89e8476815",
+      "pages": 8,
+      "pdf": {
+        "bytes": 208196,
+        "path": "word-master-16-20261201/rbt/tahun_5.pdf",
+        "sha256": "028d07b1aa0030f854fb3f1433fa9f6182f8b1b0dba0c6b3efdcd50744b3c2bc"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "2f80ed3a03ad562af9b7d4e3076330f836f7faa6298ffa8e92d6708faa2a9ffd",
+      "release_id": "word-master-16-20261201"
+    },
+    "rbt:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-rbt-20261201",
+      "cover_image_sha256": "fbf6ebf87b9cb0243e9402cb95b6458709f7a084285182e0812f85e4816aa173",
+      "docx": {
+        "bytes": 79021,
+        "path": "word-master-16-20261201/rbt/tahun_6.docx",
+        "sha256": "89ded71e2cdca5d3c93c6d429d333aaa64ffde491f0686c227052923f31cfb05"
+      },
+      "master_docx_sha256": "89ded71e2cdca5d3c93c6d429d333aaa64ffde491f0686c227052923f31cfb05",
+      "pages": 8,
+      "pdf": {
+        "bytes": 205755,
+        "path": "word-master-16-20261201/rbt/tahun_6.pdf",
+        "sha256": "251d96dd0483d84bf7085e24136629c93e256bc9b37c7f0e3d01a31970775ff8"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "8f8ec00e915bbc9757f6886dd16c2e8e79c874f4b1cef384f7580de4e4401500",
+      "release_id": "word-master-16-20261201"
+    },
+    "sejarah:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "8fa3b270ba26b255f2c99fb13b567548d6139530050425e00428fbc8f9743aac",
+      "docx": {
+        "bytes": 77442,
+        "path": "word-master-16-20261201/sejarah/tahun_4.docx",
+        "sha256": "bf5a55308391176906292a78e23b303c481acb83a92fc156ed88db4de786f14b"
+      },
+      "master_docx_sha256": "bf5a55308391176906292a78e23b303c481acb83a92fc156ed88db4de786f14b",
+      "pages": 9,
+      "pdf": {
+        "bytes": 224663,
+        "path": "word-master-16-20261201/sejarah/tahun_4.pdf",
+        "sha256": "d7be27e20bef6b9b80c95973f8db0c097e91fa1db4252b6357cc8486eb72c49e"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "b02475784a2611a730b64c825aeae8c437b22c09ad0c8bd458e0fdcba2ed2742",
+      "release_id": "word-master-16-20261201"
+    },
+    "sejarah:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b58775112165d1ea69e94a8faf54fef98432dcf7fe7488c1c88628ec0b48157e",
+      "docx": {
+        "bytes": 77608,
+        "path": "word-master-16-20261201/sejarah/tahun_5.docx",
+        "sha256": "91db000a3e1e49c1d3f1f9ba066211082502756af5c6b668dd67cfadb640e3b5"
+      },
+      "master_docx_sha256": "91db000a3e1e49c1d3f1f9ba066211082502756af5c6b668dd67cfadb640e3b5",
+      "pages": 9,
+      "pdf": {
+        "bytes": 226071,
+        "path": "word-master-16-20261201/sejarah/tahun_5.pdf",
+        "sha256": "1abb6c8c29d011218427f5c72bca4bc6924562eb1ebbb7ad8809578ce778e48b"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "70dc0c6d2e22ab80486ba51c9fbac1c0548d82d062c05ab9294b4afde1a58519",
+      "release_id": "word-master-16-20261201"
+    },
+    "sejarah:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "0b622bf083fff49b1278c9ab72a590017b577c15d6bbfebcd00bbc7d2ba08d33",
+      "docx": {
+        "bytes": 77171,
+        "path": "word-master-16-20261201/sejarah/tahun_6.docx",
+        "sha256": "31f81a41ff1dcfb30943048ddd3a304e850094f4c2ce85d706f12553c661ff70"
+      },
+      "master_docx_sha256": "31f81a41ff1dcfb30943048ddd3a304e850094f4c2ce85d706f12553c661ff70",
+      "pages": 9,
+      "pdf": {
+        "bytes": 222894,
+        "path": "word-master-16-20261201/sejarah/tahun_6.pdf",
+        "sha256": "25720e006a9cd76f0537dd007a2b9c303a043ac790f0b130120db9407fc8b729"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "c4acfae098d482be802d9432985263da71ba302dfd39eeb6f560e18c940532b7",
+      "release_id": "word-master-16-20261201"
+    },
+    "muzik:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "84701b3acc5d204e03756d2ac598bf17623bd342ac42f545c6ca4f81d8305453",
+      "docx": {
+        "bytes": 78063,
+        "path": "word-master-16-20261201/muzik/tahun_2.docx",
+        "sha256": "db36b3f56d122b5ae6e0ac828683bcd07b7d9005bce7abb4bd7148313e363a45"
+      },
+      "master_docx_sha256": "db36b3f56d122b5ae6e0ac828683bcd07b7d9005bce7abb4bd7148313e363a45",
+      "pages": 8,
+      "pdf": {
+        "bytes": 217691,
+        "path": "word-master-16-20261201/muzik/tahun_2.pdf",
+        "sha256": "a9830e85f4f44074c479c6d9cd82f914b56958837a76699a7d67729e24fd6d3b"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "0bc94d264fd372ed8977fa65db4f2177864e2684465e7a700688398e94936a5b",
+      "release_id": "word-master-16-20261201"
+    },
+    "muzik:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "7d4521d87d700b71b433ec7310f2435c225a6ae03791e3284e334188fe81ef7b",
+      "docx": {
+        "bytes": 78006,
+        "path": "word-master-16-20261201/muzik/tahun_3.docx",
+        "sha256": "422870f88eb9f455c3bc888a262df0c7a6d42d30bab33057bf4da185636d7609"
+      },
+      "master_docx_sha256": "422870f88eb9f455c3bc888a262df0c7a6d42d30bab33057bf4da185636d7609",
+      "pages": 8,
+      "pdf": {
+        "bytes": 217609,
+        "path": "word-master-16-20261201/muzik/tahun_3.pdf",
+        "sha256": "b522fd11bfba8da80e3ca782eb2250a9a44a0fe41f150169a0f31fb4d72d9436"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "7b78a82a30327c44a8673d613eafdba4e4b882ca5acb34d078be2d9fbdcb97a4",
+      "release_id": "word-master-16-20261201"
+    },
+    "muzik:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "48b506364e7b95deec7cb74ab719aa1478a30f78aa5d876293dcc02364c9c817",
+      "docx": {
+        "bytes": 77780,
+        "path": "word-master-16-20261201/muzik/tahun_4.docx",
+        "sha256": "ba28982cc77817d49dffd2a057647069ff336642b100886fb8b431af666e02d9"
+      },
+      "master_docx_sha256": "ba28982cc77817d49dffd2a057647069ff336642b100886fb8b431af666e02d9",
+      "pages": 8,
+      "pdf": {
+        "bytes": 217254,
+        "path": "word-master-16-20261201/muzik/tahun_4.pdf",
+        "sha256": "0bad2153a1bf03ea78d7e7f375fb2c354236c009136768949bb00433cc32a008"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "ffa2f013b54b838e91bbe5498dabd3ebb3ebd9b2a197e88ba5ab2b3c332bb958",
+      "release_id": "word-master-16-20261201"
+    },
+    "muzik:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "d248facf91b771e6ff4c6c920c2da71b96a604c9e5a5fe99a3f9c50e1c6439e7",
+      "docx": {
+        "bytes": 78011,
+        "path": "word-master-16-20261201/muzik/tahun_5.docx",
+        "sha256": "5ccf87e1099960b6d5b15db54afeda8966ea55a41a621284ada1dbb25fc71be0"
+      },
+      "master_docx_sha256": "5ccf87e1099960b6d5b15db54afeda8966ea55a41a621284ada1dbb25fc71be0",
+      "pages": 8,
+      "pdf": {
+        "bytes": 220497,
+        "path": "word-master-16-20261201/muzik/tahun_5.pdf",
+        "sha256": "96c992abbc8ec029a5deefb83a5b229f99d99b92865e7a9df57af072ec82de2b"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "0341ef735063d84d909823bce8d41269be7f540fa4472eda1a9f9f5b3958e385",
+      "release_id": "word-master-16-20261201"
+    },
+    "muzik:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b42b8f9c337a8171df3baf24d1de625b111e87e8f0d10c46d19ef59a209eb046",
+      "docx": {
+        "bytes": 78408,
+        "path": "word-master-16-20261201/muzik/tahun_6.docx",
+        "sha256": "84596c1a1096875cd666b4f075a106dd77c0364a5ad78e2e9db2fc56c6c33b92"
+      },
+      "master_docx_sha256": "84596c1a1096875cd666b4f075a106dd77c0364a5ad78e2e9db2fc56c6c33b92",
+      "pages": 9,
+      "pdf": {
+        "bytes": 230405,
+        "path": "word-master-16-20261201/muzik/tahun_6.pdf",
+        "sha256": "1ceb2529ae2718c68742d7c208d317bdc69369310e78827cae3c1551d32539d5"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "b26671282b6843c735fa3e2bfe5d936537bc58c47f36e18f5d43ab0d83048210",
+      "release_id": "word-master-16-20261201"
+    },
+    "psv:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "7d9fa281c38bdd740a963d133dc39c2c7c27a59fae1ea1452fcff603040ad198",
+      "docx": {
+        "bytes": 82146,
+        "path": "word-master-16-20261201/psv/tahun_2.docx",
+        "sha256": "0cac549762c48ddd5a68af717d72a3664de5b0a9c44f9a44d490a95525de0aa4"
+      },
+      "master_docx_sha256": "0cac549762c48ddd5a68af717d72a3664de5b0a9c44f9a44d490a95525de0aa4",
+      "pages": 12,
+      "pdf": {
+        "bytes": 291815,
+        "path": "word-master-16-20261201/psv/tahun_2.pdf",
+        "sha256": "87eba2857a7a638ef78af26f79aa5ccb1a33fc275b76a4f952fb8005658ab86e"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "b0fdd7aa6f3569692130151859c1c0d10cfed71d969f40bf9ca5bd88565e1a4a",
+      "release_id": "word-master-16-20261201"
+    },
+    "psv:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "2b082252213caf7f774764fdba8dac95816492c601a396b8c95c3c664bad8cb7",
+      "docx": {
+        "bytes": 83333,
+        "path": "word-master-16-20261201/psv/tahun_3.docx",
+        "sha256": "0c0bf4b95f69800ca4160abc8f1dcd0901e59b8c1a2c7cba7d06dd793ce0adb1"
+      },
+      "master_docx_sha256": "0c0bf4b95f69800ca4160abc8f1dcd0901e59b8c1a2c7cba7d06dd793ce0adb1",
+      "pages": 12,
+      "pdf": {
+        "bytes": 293472,
+        "path": "word-master-16-20261201/psv/tahun_3.pdf",
+        "sha256": "faba9659e7bf20da9aeaa80c29cc4b20376831277352635d5c6bb3f10c5b20c2"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "bf434209d5e75a450aa1ce30d92e4e1210d9e3d480d64b93117c54d571fd8765",
+      "release_id": "word-master-16-20261201"
+    },
+    "psv:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "9179970183a66dcd450b7f732925ca72c42dcf911e96c45d1fbd46d3e40969aa",
+      "docx": {
+        "bytes": 82717,
+        "path": "word-master-16-20261201/psv/tahun_4.docx",
+        "sha256": "f1a65b82dbe9f1a7e2b51f2af604a2a8cd69f7514fcce201afaaf4c3b6d99ffd"
+      },
+      "master_docx_sha256": "f1a65b82dbe9f1a7e2b51f2af604a2a8cd69f7514fcce201afaaf4c3b6d99ffd",
+      "pages": 13,
+      "pdf": {
+        "bytes": 298162,
+        "path": "word-master-16-20261201/psv/tahun_4.pdf",
+        "sha256": "aaccc8a874a43825d76dc4ab59be99beb16a3982bbedaa3f6494a8aac0b56c13"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "063041453269d161f246cfeaafcdab97f6ad608981c5cb01ff0162548ea8ae40",
+      "release_id": "word-master-16-20261201"
+    },
+    "psv:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b36f50ce49d2904abbdfa8ff8c3b01a6d46108550403314d052b33da6bf66789",
+      "docx": {
+        "bytes": 83021,
+        "path": "word-master-16-20261201/psv/tahun_5.docx",
+        "sha256": "bdc440b273ce569032884b7512b82cdb23de401852a98a667f53b0f1d387b646"
+      },
+      "master_docx_sha256": "bdc440b273ce569032884b7512b82cdb23de401852a98a667f53b0f1d387b646",
+      "pages": 12,
+      "pdf": {
+        "bytes": 293974,
+        "path": "word-master-16-20261201/psv/tahun_5.pdf",
+        "sha256": "029823a3428296f31cbfb2b34b6c1a99d0910dd0f5a95bc747d828e0572ba601"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "5f49b0d27bac20c9e3131ae63c8fa19fd7d00e0c8419765677291f5abbc5cd81",
+      "release_id": "word-master-16-20261201"
+    },
+    "psv:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "5f9e1a21483468ce9b52a9d89832647993736ab4e2a77b37312d91065ee813de",
+      "docx": {
+        "bytes": 84842,
+        "path": "word-master-16-20261201/psv/tahun_6.docx",
+        "sha256": "e3b3b053c7139e191f79808c487063768465bdc47dc29859777003b69581d7c8"
+      },
+      "master_docx_sha256": "e3b3b053c7139e191f79808c487063768465bdc47dc29859777003b69581d7c8",
+      "pages": 12,
+      "pdf": {
+        "bytes": 294212,
+        "path": "word-master-16-20261201/psv/tahun_6.pdf",
+        "sha256": "6da2c67d7a149979f4af28003be36abc1a5c13e505fd73e3cd671049780530b2"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "91de6e92c2d807f6c38a0de4e3776391e08c92798f126148c3a548ad06010a16",
+      "release_id": "word-master-16-20261201"
     }
   }
 }
