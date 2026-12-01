@@ -62,7 +62,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: kssr-rpt-layout-HOLD-${{ matrix.subject }}
-          path: candidate/
+          name: kssr-rpt-audit-HOLD-${{ matrix.subject }}
+          # Only audit metadata is safe in a public repository. Never upload paid Word/PDF content.
+          path: candidate/audit.json
           if-no-files-found: warn
           retention-days: 14
