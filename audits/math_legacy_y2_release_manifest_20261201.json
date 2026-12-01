@@ -37,7 +37,7 @@
     "previous_run_id": 46627126041,
     "reason": "Owner restored original 21–23 November design with 11 pt identity panel, 9 pt content/teacher panel, regular identity values and Word-derived PDF.",
     "word_style_commit": "e74f0afc0b4e351eee75d6461cb443ae7884b780",
-    "owner_approved_sample": "RPH_Matematik_T2_PdP001_Kemas_Spacing.docx",
+    "owner_approved_sample": "RPH_Matematik_T2_PdP001_Refleksi_Baris_Baharu.docx",
     "local_batch_evidence": {
       "year2": 111,
       "year3": 111,
@@ -46,6 +46,15 @@
       "single_page": 222,
       "source_text_preserved": true,
       "scope": "Offline existing QA documents with test teacher metadata/reflection; not native delivery proof, not new academic sign-off."
+    },
+    "final_offline_batch": {
+      "year": 2,
+      "word": 111,
+      "pdf_from_word": 111,
+      "single_page": 111,
+      "archive": "Matematik_SK_Tahun_2_111_RPH_Format_Diluluskan_QA.zip",
+      "archive_sha256": "21e196f34f1540850143c47c07af91a6419be9b0d58898c812ac3f2583caf599",
+      "scope": "Offline final-format files. Does not certify runtime output."
     }
   },
   "candidate_git_blobs": {
@@ -62,7 +71,7 @@
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
-    "web/math_legacy_y23_premium_header.py": "821181b47011e356a48e84ddc0d6c27d3dab4e6d",
+    "web/math_legacy_y23_premium_header.py": "7e0d1d9d5d825b033a774f0849bda3889dfba327",
     "audits/math_legacy_y23_dskp_descriptions_20261201.json": "12a04e8dc95c8643d331eb0da3e554952ec33b9f",
     "audits/math_legacy_y2_mapping_review_20261201.json": "4be048415a1fd85a527eded2b188adfab991b716",
     "web/telegram_verified_sequence_rph_bridge.py": "a2b29a8a38a179fc6871d584c37268718ff08f33"
@@ -71,5 +80,12 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Runtime PDF-from-Word integration, updated tests for approved typography, real automatic reflection and authenticated teacher delivery remain unverified. Do not activate yet."
+  "blocker": "Final approved formatting is not yet applied by runtime; older typography assertion failed. Confirm supported Word-to-PDF delivery and teacher-authenticated download. No dependency on completion of other years.",
+  "release_priority": "Year 2 independently; do not wait for Year 3 or other subjects.",
+  "current_deploy_observation": {
+    "native_live": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
+    "web_last_live": "8dd092708eafb425466a82de5f0ed52f96806d07",
+    "web_concurrent_build": "4a29dfe39a83ef7b1520099dd856c8d932b36197",
+    "note": "Read-only Render observation; concurrent RPT converter deploy must not be overwritten."
+  }
 }
