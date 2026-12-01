@@ -40,6 +40,19 @@ def allowed_admin_ids(environ=None):
     return {int(part) for part in parts}
 
 
+
+def analytics_excluded_ids(environ=None):
+    """Independent analytics-only filter; never controls account access."""
+    source = os.environ if environ is None else environ
+    raw = source.get("CIKGULAJU_ANALYTICS_EXCLUDED_IDS", "").strip()
+    if not raw:
+        return set()
+    parts = [part.strip() for part in raw.split(",")]
+    if any(not re.fullmatch(r"[1-9][0-9]{0,17}", part) for part in parts):
+        raise RuntimeError("Invalid analytics exclusion configuration")
+    return {int(part) for part in parts}
+
+
 def _api_config(conf):
     if not isinstance(conf, dict) or conf.get("account_backend") != "supabase":
         raise RuntimeError("Authoritative admin data source unavailable")
@@ -124,8 +137,12 @@ def _login_metrics(conf, now, opener=None):
                 "tracking_since": None, "coverage": {}}
 
     since = min(starts.values())
+    excluded = analytics_excluded_ids()
+    login_filter = ({"telegram_user_id": "not.in.(" + ",".join(
+        str(uid) for uid in sorted(excluded)) + ")"} if excluded else {})
     total = _fetch(conf, "web_login_events", {
         "select": "id", "source": "eq.web", "logged_in_at": "gte." + since.isoformat(), "limit": "1",
+        **login_filter,
     }, count=True, opener=opener)
     if total > MAX_LOGIN_EVENTS:
         return {"users_today": None, "users_7d": None, "users_30d": None,
@@ -139,6 +156,7 @@ def _login_metrics(conf, now, opener=None):
             "logged_in_at": "gte." + since.isoformat(),
             "order": "logged_in_at.asc,id.asc",
             "limit": str(PAGE_SIZE), "offset": str(offset),
+            **login_filter,
         }, opener=opener)
         if len(rows) != min(PAGE_SIZE, total - offset):
             raise RuntimeError("Incomplete login event page; refuse partial totals")
@@ -147,6 +165,8 @@ def _login_metrics(conf, now, opener=None):
             at = _parse_utc(row.get("logged_in_at"))
             if type(uid) is not int or uid <= 0:
                 raise RuntimeError("Invalid recorded login identity")
+            if uid in excluded:
+                continue  # Internal account; preserve original event history.
             if at > now:
                 continue  # Skip future-dated entries, never invent usage.
             for window, start in starts.items():
