@@ -28,7 +28,7 @@ def rehearse_source_mapping(path, runtime, records, target_year):
     before=copy.deepcopy(before)
     units_before=copy.deepcopy(units_before)
     ids={r["lesson_id"] for r in records}
-    expected={2:{"MT2-PDP-003","MT2-PDP-012","MT2-PDP-088","MT2-PDP-089"},3:{"MT3-PDP-001","MT3-PDP-002","MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
+    expected={2:{"MT2-PDP-003","MT2-PDP-012","MT2-PDP-088","MT2-PDP-089","MT2-PDP-096"},3:{"MT3-PDP-001","MT3-PDP-002","MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
     assert ids==expected and len(records)==len(expected)
     changes={r["lesson_id"]:r for r in records}
     def selected(rows,key):
@@ -199,7 +199,17 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             assert record["expected_original_objective"] and len(record["activities"])==3
             revisions[record["lesson_id"]]=record
             exact_original[record["lesson_id"]]=record["expected_original_objective"]
-        assert revisions["MT2-PDP-096"]["academic_blocker"]["status"]=="SOURCE_MAPPING_REVIEW_REQUIRED"
+        # Textbook Jilid 2 printed p76 (PDF index80) and DSKP pp54–55:
+        # 6.3.2 is measurement, 6.3.3 is estimation. Only this QA reader
+        # rehearses the correction; the original source remains unchanged.
+        original=revisions["MT2-PDP-096"]
+        blocker=original["academic_blocker"]
+        assert blocker["status"]=="SOURCE_MAPPING_REVIEW_REQUIRED"
+        assert original["sp"]==blocker["catalogue_sp"]=="6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.3"
+        assert blocker["textbook_sp"]=="6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.2"
+        mapping096={"lesson_id":"MT2-PDP-096","sk":"6.1;6.2;6.3","original_title":"Santai Minda","original_sp":original["sp"],"original_tb":"76","proposed_title":"Santai Minda","proposed_sp":blocker["textbook_sp"],"proposed_sp_description":"6.1.1 Mengenal unit panjang; 6.1.2 Mengukur panjang; 6.2.1 Mengenal unit jisim; 6.2.2 Menimbang objek; 6.3.1 Mengenal unit isi padu cecair; 6.3.2 Menyukat isi padu cecair.","ready":False}
+        mass_records.append(mapping096)
+        revisions["MT2-PDP-096"]={**original,"sp":mapping096["proposed_sp"],"objective":"Pada akhir PdP, murid dapat mengenal unit panjang, jisim dan isi padu cecair serta mengukur, menimbang dan menyukat menggunakan alat yang sesuai.","criteria":"Betul 5 daripada 6 tugasan padanan unit dan pengukuran; catat nilai berserta unit.","activities":["Guru modelkan cm dan m, g dan kg, mL dan L dengan pembaris, penimbang dan jag bersenggat.","Pasangan cantum sembilan keping kad segi tiga mengikut ukuran dan sukatan sepadan; ukur jalur 4 cm, timbang objek dan sukat 400 mL air.","Murid padankan cm dengan sentimeter, kg dengan kilogram dan mL dengan mililiter; ukur satu jalur, timbang satu objek dan sukat satu bekas cecair dengan alat bersenggat. Guru semak enam respons termasuk bacaan dan unit."],"closure":"Murid nyatakan alat bagi setiap kuantiti dan cara membaca senggatan.","materials":"Kad cantum, gunting, gam, kertas A4, pembaris, penimbang, jag bersenggat, air","mapping_rehearsal":True}
         assert len(revisions)==107
     else:
         followup3=json.loads((root/"audits/math_legacy_y3_content_followup_batch03_20261201.json").read_text(encoding="utf-8"))
@@ -285,7 +295,8 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         "MT3-PDP-009":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.",
         "MT3-PDP-043":"3.1.6(i) Menolak pecahan wajar berpenyebut sama; 3.1.6(ii) Penyebut 2 dengan 4/6/8/10; 3.1.6(iii) Penyebut 3 dengan 6/9; 3.1.6(v) Penyebut 4 dengan 8."
     } if year==3 else {
-        "MT2-PDP-089":"6.2.2 Menimbang objek; 6.2.3 Menganggar jisim."
+        "MT2-PDP-089":"6.2.2 Menimbang objek; 6.2.3 Menganggar jisim.",
+        "MT2-PDP-096":mapping096["proposed_sp_description"]
     }
     # DSKP KSSR (Semakan 2017), Y2 p54; Y3 pp34,38,42.
     # Only the five rehearsed mapping identities may receive these labels.
@@ -391,7 +402,7 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
         assert sum(len(entry[0]) for entry in result.values())==220
-        assert sum(len(entry[3]) for entry in result.values())==9
+        assert sum(len(entry[3]) for entry in result.values())==10
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
         print("MATH_LEGACY_Y23_BOTH_PRIVATE_INSTALLED",flush=True)
