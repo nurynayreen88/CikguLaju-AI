@@ -94,6 +94,48 @@ Y2_NUMBER_SUPPORT = {
         "pak21": "Banding bekas rujukan; beri alasan anggaran.",
         "pemulihan": "Banding bekas hampir separuh daripada 100 pembilang.",
         "pengayaan": "Anggar set baharu dengan dua rujukan; beri alasan."
+    },
+    "MT2-PDP-013": {
+        "title": "Bundar Nombor",
+        "emk": "Nilai murni: teliti memilih nilai terdekat.",
+        "pak21": "Think-Pair-Share: banding jarak pada garis nombor.",
+        "pemulihan": "Bundarkan 232 dan 237 pada garis bernombor.",
+        "pengayaan": "Bina tiga nombor yang dibundarkan kepada 600."
+    },
+    "MT2-PDP-014": {
+        "title": "Bundar Nombor",
+        "emk": "Nilai murni: yakin dan teliti memberi alasan.",
+        "pak21": "Permainan kad: rakan menyemak sempadan.",
+        "pemulihan": "Tandakan 649, 650 dan 651 pada garis ratus.",
+        "pengayaan": "Cari semua nombor yang dibundarkan kepada 360."
+    },
+    "MT2-PDP-015": {
+        "title": "Pola Nombor",
+        "emk": "Nilai murni: tekun menyemak pola.",
+        "pak21": "Padanan kad: jelaskan beza berturutan.",
+        "pemulihan": "Guna petak nombor bagi sela 2 dan 5.",
+        "pengayaan": "Bina dua pola berbeza yang bermula dengan 500."
+    },
+    "MT2-PDP-016": {
+        "title": "Pola Nombor",
+        "emk": "Nilai murni: kreatif, tekun dan bekerjasama.",
+        "pak21": "Cabaran pasangan: cipta pola untuk rakan.",
+        "pemulihan": "Lengkapkan 216,219,__,225 dengan jalur nombor.",
+        "pengayaan": "Bina pola menurun tujuh-tujuh dari 604."
+    },
+    "MT2-PDP-017": {
+        "title": "Selesaikan",
+        "emk": "Bahasa: fahami kehendak soalan; ketelitian.",
+        "pak21": "Think-Pair-Share: bentang langkah penyelesaian.",
+        "pemulihan": "Bina 704 dengan kad ratus, puluh dan sa.",
+        "pengayaan": "Cipta masalah nombor terbesar dengan tiga digit."
+    },
+    "MT2-PDP-018": {
+        "title": "Santai Minda",
+        "emk": "Nilai murni: kerjasama dan yakin mencuba.",
+        "pak21": "Jelajah stesen: semak hasil pasangan.",
+        "pemulihan": "Ulang stesen bagi kemahiran yang belum tepat.",
+        "pengayaan": "Bina kad cabaran yang menggabungkan dua kemahiran."
     }
 }
 
@@ -221,6 +263,54 @@ Y2_DETAILED_ACTIVITIES = {
         "Pasangan membandingkan empat kumpulan objek dengan set rujukan tanpa mengira satu demi satu. Mereka mencatat anggaran dan menggunakan istilah lebih kurang, kurang daripada atau lebih daripada. Guru membimbing murid menyemak melalui kiraan berkumpulan.",
         "Anggaran munasabah",
         "Guru sediakan empat set gambar berskala sama: hampir separuh daripada 200, jelas kurang daripada 100, jelas lebih daripada 50 dan hampir sama dengan 400. Murid memberi anggaran dan alasan; guru menilai kewajaran berdasarkan gambar, bukan satu jawapan tetap."
+    ],
+    "MT2-PDP-013": [
+        "Garis nombor dan sempadan",
+        "Guru tandakan 230, 235 dan 240 pada garis nombor. Murid letak 232 dan 237, banding jarak ke puluh terdekat serta tentukan keputusan bagi 235. Guru kaitkan strategi yang sama dengan pembundaran kepada ratus.",
+        "Padanan nombor dengan nilai bundar",
+        "Pasangan lukis garis nombor bagi 465 dan 734, tandakan dua hujung serta titik tengah. Murid bundarkan 465 kepada puluh dan 734 kepada ratus. Rakan menyemak kedudukan dan menerangkan alasan; guru membimbing kes sempadan.",
+        "Pentaksiran pembundaran",
+        "Murid bundarkan 341, 485 dan 799 kepada puluh serta 734 dan 851 kepada ratus. Guru semak 340, 490, 800, 700 dan 900; murid betulkan jawapan menggunakan garis nombor sebelum merekod penguasaan 4/5."
+    ],
+    "MT2-PDP-014": [
+        "Uji titik tengah",
+        "Guru papar 859, 649 dan 650 pada garis nombor ratus. Murid membanding jarak ke dua ratus bersebelahan dan menyatakan sebab 859 menjadi 900, 649 menjadi 600 dan 650 menjadi 700. Guru semak alasan titik tengah.",
+        "Cabaran kad dan syiling",
+        "Pasangan ambil kad nombor tiga digit; lambungan syiling menentukan puluh atau ratus terdekat. Seorang membundarkan, seorang menyemak pada garis nombor; kemudian tukar peranan. Guru pilih jawapan bercanggah untuk dibincangkan.",
+        "Pentaksiran nilai bundar",
+        "Murid bundarkan 421, 655, 907 kepada ratus; 257 kepada puluh; pilih nombor yang menjadi 360 daripada 354, 355, 364, 365. Guru semak 400, 700, 900, 260 serta 355 dan 364; rekod 4/5 tugasan tepat."
+    ],
+    "MT2-PDP-015": [
+        "Jejak perubahan tetap",
+        "Guru paparkan 118, 120, 122, 124 dan 635, 535, 435. Murid menulis beza antara dua nombor berturutan pada petak nombor, menyatakan arah dan sela. Guru menerangkan mengapa sela tetap perlu diperiksa pada setiap pasangan.",
+        "Detektif pola",
+        "Pasangan menerima kad pola menaik dan menurun. Mereka padankan kad dengan arah serta sela, kemudian buktikan pilihan dengan dua beza berturutan. Guru meminta murid membanding pola yang mempunyai arah sama tetapi sela berlainan.",
+        "Kenal arah dan sela",
+        "Murid nyatakan arah dan sela bagi 231,234,237; 928,938,948; 795,790,785; 516,512,508; 700,600,500. Guru semak naik 3, naik 10, turun 5, turun 4, turun 100 serta rekod penguasaan 4/5."
+    ],
+    "MT2-PDP-016": [
+        "Sambung pola berpandu",
+        "Guru tunjuk 216, 219, 222 pada jalur nombor; murid menentukan sela 3 dan menambah nombor seterusnya. Guru tunjuk cara menyemak nombor sebelum dan selepas ruang kosong agar semua beza tetap.",
+        "Bina pola rakan",
+        "Pasangan susun 645,650,655,660,665, nyatakan aturan dan bina pola menurun tujuh-tujuh daripada nombor pilihan. Rakan melengkapkan pola yang mempunyai ruang kosong dan menjelaskan cara menyemaknya.",
+        "Lengkap dan bina pola",
+        "Murid lengkapkan 783,789,795,__,807; 103,106,109,__; 465,365,__,165; 320,316,__,308; bina lima nombor menaik lapan-lapan dari 200. Guru semak 801,112,265,312; 200,208,216,224,232 serta sasaran 4/5 termasuk pola binaan."
+    ],
+    "MT2-PDP-017": [
+        "Tafsir petunjuk nombor",
+        "Guru paparkan petunjuk tujuh ratus, sifar puluh dan empat sa. Murid membina 704 dengan kad digit dan menulis namanya dalam perkataan. Guru membimbing murid menanda maklumat penting dan mengenal kehendak masalah.",
+        "Selesaikan situasi harian",
+        "Pasangan banding rekod bacaan 248, 268 dan 246 menggunakan jadual. Mereka lukis garis nombor untuk mencari 10 kurang daripada 458, kemudian terangkan mengapa jawapan memenuhi kehendak soalan. Guru menyemak strategi dan alasan.",
+        "Empat masalah kendiri",
+        "Murid tulis nombor enam ratus, sifar puluh, sembilan sa dalam perkataan; bina nombor terbesar daripada 3,8,1; pilih pemenang kuiz 780,810,800; cari 10 kurang daripada 458. Guru semak enam ratus sembilan, 831, 810, 448 dan alasan 3/4."
+    ],
+    "MT2-PDP-018": [
+        "Imbas kembali konsep nombor",
+        "Guru edar kad nilai tempat dan pimpin murid menyebut nilai ratus, puluh dan sa. Murid menyusun kad sambil mengulang aturan pembundaran. Guru soal cara memilih nombor terbesar dan membetulkan kesilapan konsep.",
+        "Jelajah stesen nombor",
+        "Pasangan bergerak antara stesen: susun 315,351,153; tulis 507 dalam perkataan; tentukan nilai digit 4 dalam 742. Murid catat hasil dan menyemak dengan pasangan berikutnya; guru memantau kemahiran yang belum dikuasai.",
+        "Pentaksiran gabungan",
+        "Murid susun menaik 218,281,128; tulis 609 dalam perkataan; nyatakan nilai digit 5 dalam 352; bundarkan 685 kepada ratus; pilih kutipan tertinggi daripada 403,430,340. Guru semak 128,218,281; enam ratus sembilan; 50; 700; 430 dan rekod 4/5."
     ]
 }
 
@@ -236,7 +326,13 @@ Y2_REFLECTION_TARGETS = {
     "MT2-PDP-009": "membandingkan nilai nombor (4/5)",
     "MT2-PDP-010": "menyusun nombor mengikut tertib (3/4)",
     "MT2-PDP-011": "membilang dan melengkapkan rangkaian (4/5)",
-    "MT2-PDP-012": "memberi anggaran munasabah (3/4)"
+    "MT2-PDP-012": "memberi anggaran munasabah (3/4)",
+    "MT2-PDP-013": "membundarkan nombor (4/5)",
+    "MT2-PDP-014": "membundarkan nombor (4/5)",
+    "MT2-PDP-015": "mengenal arah dan sela pola (4/5)",
+    "MT2-PDP-016": "melengkap dan membina pola (4/5)",
+    "MT2-PDP-017": "menyelesaikan masalah nombor (3/4)",
+    "MT2-PDP-018": "menguasai tugasan nombor gabungan (4/5)"
 }
 
 def reflection_for(state, edit, rows):
