@@ -70,3 +70,7 @@ Dokumen ini ialah kontrak reka bentuk dan penerimaan RPH Word/PDF CikguLaju, **b
 - Keutamaan: semua subjek SK dahulu, batch Tahun 2–6, RPH biasa dan 5P; terbitkan setiap batch yang lulus tanpa menunggu kerja subjek lain. Jangan ubah bahan produksi yang sudah baik.
 
 Status: arahan pemilik direkodkan pada cabang calon, bukan bukti pelaksanaan atau deploy.
+
+### Pengasingan Pemulihan, Pengayaan dan Refleksi — 1 Disember 2026
+
+Arahan pemilik selepas semakan contoh PdP 001: jadual aktiviti PdP berakhir pada Penutup (untuk RPH 5P, fasa terakhir mengikut model 5P). Letakkan Pemulihan dan Pengayaan sebagai dua baris berlabel sendiri dalam satu kotak khusus selepas jadual aktiviti; letakkan Refleksi dalam kotak tersendiri di bawahnya. Lima bahagian jadual ini menggantikan susunan empat jadual yang menggabungkan Pemulihan/Pengayaan/Refleksi dalam satu kotak. Semua bingkai kekal sama lebar, dengan jarak kecil antara jadual aktiviti, kotak Pemulihan/Pengayaan dan Refleksi. Kekalkan warna, saiz font, penjarakan, arah RTL yang diluluskan dan semua ayat kandungan. Jangan pindah atau tulis semula aktiviti asal. PDF mesti ditukar daripada Word. Contoh tempatan `RPH_Matematik_T2_PdP001_Pemulihan_Pengayaan_Asing.docx` telah dirender satu A4; perubahan ini belum diintegrasi atau disahkan dalam produksi. Ujian lama empat jadual perlu diselaraskan dengan spesifikasi lima jadual melalui perubahan yang disemak, bukan dinyahaktifkan.
