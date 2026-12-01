@@ -1,0 +1,25 @@
+name: Sejarah one-run private HOLD transfer
+on:
+  push:
+    branches: [transfer/kssr-sejarah-20261201]
+    paths: ['.github/workflows/kssr-sejarah-private-transfer-20261201.yml']
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  transfer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-liberation fonts-hosny-amiri
+      - name: Generate and privately transfer only Sejarah 4–6
+        run: python -m tools.transfer_sejarah_oidc_hold_20261201
