@@ -198,6 +198,23 @@ def main():
                     text,geometry=inspect(data,fmt)
                     if not premium_header_ok(data,fmt): row["issues"].append(fmt+"_PREMIUM_HEADER_POSITION")
                     folded=" ".join(text.casefold().split())
+                    if teacher["reflection"].casefold() not in folded:
+                        row["issues"].append(fmt+"_MANUAL_REFLECTION_CHANGED")
+                    detail=candidate.Y2_DETAILED_ACTIVITIES.get(lesson)
+                    if detail and any(normalize_bbm(part) not in folded for part in detail):
+                        row["issues"].append(fmt+"_DETAILED_ACTIVITY_MISSING")
+                    if lesson in candidate.Y2_REFLECTION_TARGETS:
+                        auto_teacher={**teacher,"reflection":""}
+                        auto=client.post(ROUTE+"/render",headers=headers,json={"selection":selection,"teacher":auto_teacher,"format":fmt})
+                        if auto.status_code!=200:
+                            row["issues"].append(fmt+"_AUTO_REFLECTION_HTTP_"+str(auto.status_code))
+                        else:
+                            (a.output/(stem+"_auto"+ext)).write_bytes(auto.data)
+                            auto_text,auto_geometry=inspect(auto.data,fmt)
+                            auto_folded=normalize_bbm(auto_text)
+                            expected=normalize_bbm("____ orang murid dapat "+candidate.Y2_REFLECTION_TARGETS[lesson]+". ____ orang murid belum menguasai; "+candidate.Y2_NUMBER_SUPPORT[lesson]["pemulihan"].rstrip(".")+".")
+                            if expected not in auto_folded or auto_geometry is False:
+                                row["issues"].append(fmt+"_AUTO_REFLECTION_MISMATCH")
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
                     if not check_full_standards(text,row["expected_full_standards"]): row["issues"].append(fmt+"_FULL_DSKP_MISMATCH")
                     if lesson in revisions:
@@ -239,6 +256,16 @@ def main():
             if row["lesson_id"] in revisions and (not row.get("expected_bbm") or not check_revised_bbm(printed,row["expected_bbm"])):
                 row["issues"].append("WORD_PRINT_REVISED_BBM_MISMATCH")
             if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
+            if "semak hasil murid." not in normalize_bbm(printed):
+                row["issues"].append("WORD_PRINT_MANUAL_REFLECTION_CHANGED")
+            detail=candidate.Y2_DETAILED_ACTIVITIES.get(row["lesson_id"])
+            if detail and any(normalize_bbm(part) not in normalize_bbm(printed) for part in detail):
+                row["issues"].append("WORD_PRINT_DETAILED_ACTIVITY_MISSING")
+            if row["lesson_id"] in candidate.Y2_REFLECTION_TARGETS:
+                auto_print,auto_geometry=inspect((a.output/(row["stem"]+"_auto.pdf")).read_bytes(),"pdf")
+                expected=normalize_bbm("____ orang murid dapat "+candidate.Y2_REFLECTION_TARGETS[row["lesson_id"]]+". ____ orang murid belum menguasai; "+candidate.Y2_NUMBER_SUPPORT[row["lesson_id"]]["pemulihan"].rstrip(".")+".")
+                if expected not in normalize_bbm(auto_print) or not auto_geometry:
+                    row["issues"].append("WORD_PRINT_AUTO_REFLECTION_MISMATCH")
         except Exception as e: row["issues"].append("WORD_PRINT_ERROR:"+type(e).__name__)
     for row in rows:
         if row["lesson_id"] in revisions and row["lesson_id"] not in applied:

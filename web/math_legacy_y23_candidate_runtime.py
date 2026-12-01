@@ -126,14 +126,117 @@ def full_standard_rows(root, year, pairs):
 # Hand-authored detailed activity sample, retaining existing lesson objectives,
 # task numbers, textbook references and the original premium layout.
 Y2_DETAILED_ACTIVITIES = {
-    "MT2-PDP-006": (
+    "MT2-PDP-001": [
+        "Membaca dan menyebut nombor",
+        "Guru tunjuk 316, 807 dan 1 000 pada kad angka serta bentuk perkataan. Murid membaca kad perkataan dan menyebut angka mengikut ratus, puluh dan sa; guru membetulkan sebutan 807 tanpa menyebut sifar di tempat puluh.",
+        "Latihan sebutan bergilir",
+        "Pasangan bergilir mengambil kad angka 405 dan 540 serta kad perkataan yang sepadan. Seorang membaca atau menyebut nombor, seorang menyemak sebutan berpandukan carta nilai tempat. Tukar peranan dan ulang dengan kad lain.",
+        "Semakan sebutan individu",
+        "Murid baca 'dua ratus tujuh' dan 'enam ratus lima puluh', kemudian sebut 731, 902 dan 1 000. Guru menanda lima respons secara lisan, membetulkan sebutan yang salah dan mengenal pasti murid yang memerlukan bimbingan."
+    ],
+    "MT2-PDP-002": [
+        "Memadankan angka dan nama",
+        "Guru paparkan 407 bersama kad 'empat ratus tujuh' dan model blok asas. Murid menerangkan padanan ketiga-tiganya, kemudian memilih kad perkataan bagi 740. Guru menegaskan susunan nilai ratus, puluh dan sa.",
+        "Permainan padanan kad",
+        "Pasangan memadankan 158, 680 dan 902 dengan nama masing-masing. Murid membaca setiap padanan, bertukar peranan dan menyemak ejaan serta nilai angka. Guru meminta murid menjelaskan kesilapan jika dua kad mempunyai digit sama.",
+        "Semak tiga kemahiran",
+        "Murid baca 'dua ratus tiga puluh lima', sebut 706, padan 819 dengan namanya, padan 'lima ratus sembilan puluh' dengan 590 dan sebut 1000. Guru menyemak lima respons dan mengenal pasti kelemahan membaca, menyebut atau memadan."
+    ],
+    "MT2-PDP-003": [
+        "Menulis dua bentuk nombor",
+        "Guru modelkan 463 dan 709 dalam perkataan serta 'seratus lima puluh' dalam angka pada papan tulis. Murid menyalin, menyebut nilai setiap digit dan menjelaskan fungsi sifar. Guru semak ejaan nama nombor.",
+        "Tukar angka kepada perkataan",
+        "Pasangan memilih kad angka, menulis nama nombor pada papan mini, kemudian menukar kad perkataan kepada angka. Mereka menyemak hasil dengan carta nilai tempat dan membetulkan ejaan atau digit yang tertinggal sebelum bertukar peranan.",
+        "Penulisan kendiri",
+        "Murid tulis 543, 817 dan 902 dalam perkataan serta tiga ratus lima puluh dan enam ratus lapan dalam angka. Guru semak lima jawapan berdasarkan bentuk dan nilai yang betul, lalu tunjuk pembetulan bagi kesilapan sifar atau ejaan."
+    ],
+    "MT2-PDP-004": [
+        "Membina kuantiti",
+        "Guru bina 347 dengan tiga blok ratus, empat blok puluh dan tujuh blok sa. Murid mengira nilai kumpulan, menyatakan nombor dan membina model yang sama. Guru tunjuk kesan mengeluarkan satu blok ratus.",
+        "Eksplorasi model nombor",
+        "Pasangan membina 206 dan 580 menggunakan blok asas atau abakus. Seorang membina model, seorang membaca dan menyemak jumlahnya. Murid membanding kedudukan yang kosong dan menerangkan mengapa nilai sifar mesti dikekalkan.",
+        "Mewakilkan lima kuantiti",
+        "Murid bina 428, 705 dan 960; kemudian kenal nombor bagi model 6 ratus 3 puluh 2 sa dan 9 ratus 0 puluh 4 sa. Guru menyemak model dan jawapan 632 serta 904, dan memberi bimbingan jika nilai blok tertukar."
+    ],
+    "MT2-PDP-005": [
+        "Padanan model dengan angka",
+        "Guru paparkan model 4 ratus, 2 puluh dan 5 sa. Murid memilih kad 425 dan menerangkan mengapa 452 tidak tepat. Guru meminta murid mengira nilai setiap lajur sebelum mencantum digit.",
+        "Memori kad nombor",
+        "Pasangan bermain memori menggunakan kad model dan angka 160, 517, 739 dan 908. Setiap padanan perlu disahkan dengan menyebut bilangan ratus, puluh dan sa. Rakan membetulkan padanan melalui model blok.",
+        "Padanan secara individu",
+        "Murid padankan model 2r 4p 1s; 7r 0p 6s; 3r 8p 0s; 5r 1p 9s; 9r 9p 9s. Guru semak jawapan 241, 706, 380, 519 dan 999 serta mengenal pasti murid yang keliru dengan nilai kosong."
+    ],
+    "MT2-PDP-006": [
         "Memodelkan nilai tempat",
-        "Guru bina 463 menggunakan blok asas sepuluh pada carta ratus, puluh dan sa. Murid menyebut kedudukan digit 6 dan nilai 60. Murid membina 725 sendiri, mengisi carta dan menerangkan nilai setiap digit; guru membimbing murid yang mengelirukan tempat dengan nilai.",
+        "Guru bina 463 dengan blok asas sepuluh pada carta ratus, puluh dan sa. Murid menyebut kedudukan digit 6 dan nilai 60, kemudian membina 725 dan mengisi carta. Guru membimbing murid membezakan nilai tempat dan nilai digit.",
         "Membandingkan nilai digit",
-        "Secara berpasangan, murid menyusun kad 352 dan 527, membulatkan digit 5, kemudian merekod tempat dan nilainya dalam carta. Pasangan bertukar jawapan dan menerangkan mengapa digit sama mempunyai nilai berbeza. Guru menyemak alasan menggunakan blok.",
-        "Pentaksiran individu",
-        "Murid menentukan tempat dan nilai bagi digit 7 dalam 374, 2 dalam 208, 9 dalam 691 dan 4 dalam 845. Guru menyemak jawapan (puluh/70, ratus/200, puluh/90, puluh/40), merekod penguasaan 3/4 dan membimbing murid yang masih keliru."
-    )
+        "Pasangan menyusun kad 352 dan 527, membulatkan digit 5 dan merekod tempat serta nilainya. Mereka bertukar jawapan dan menjelaskan mengapa digit yang sama mempunyai nilai berbeza. Guru menyemak alasan menggunakan blok.",
+        "Pentaksiran nilai digit",
+        "Murid tentukan tempat dan nilai digit 7 dalam 374, 2 dalam 208, 9 dalam 691 dan 4 dalam 845. Guru semak jawapan puluh/70, ratus/200, puluh/90, puluh/40 dan merekod murid yang memenuhi kriteria 3/4."
+    ],
+    "MT2-PDP-007": [
+        "Sifar sebagai pemegang tempat",
+        "Guru meminta murid membina 306 dan 630 dengan blok. Murid menunjukkan lajur yang tiada blok serta menyatakan nilai digit sifar. Guru membezakan tempat sa dan puluh walaupun nilainya sama-sama sifar.",
+        "Tukar kedudukan digit",
+        "Pasangan menyusun digit 2, 0 dan 5 menjadi 205, 520 dan 502. Mereka merekod kedudukan dan nilai digit 2, kemudian membandingkan digit sifar. Guru meminta murid membuktikan jawapan pada carta nilai tempat.",
+        "Semak tempat dan nilai",
+        "Murid tentukan tempat dan nilai digit 5 dan 0 dalam 503, 3 dalam 731 serta 6 dalam 176. Guru semak ratus/500, puluh/0, puluh/30 dan sa/6, kemudian merekod murid yang menguasai sekurang-kurangnya tiga item termasuk sifar."
+    ],
+    "MT2-PDP-008": [
+        "Cerakin melalui model",
+        "Guru tunjuk model 572 dan menulis 5 ratus + 7 puluh + 2 sa, kemudian 500 + 70 + 2. Murid menerangkan perbezaan cerakin nilai tempat dan nilai digit serta membina semula nombor daripada cerakinnya.",
+        "Dua bentuk cerakin",
+        "Pasangan membina 408 dan 630 pada carta nilai tempat. Mereka merekod kedua-dua bentuk cerakin dan membandingkan nilai sifar. Guru menyemak sama ada jumlah nilai digit membentuk nombor asal.",
+        "Cerakin kendiri",
+        "Murid cerakinkan 294, 705, 810 dan 963 mengikut kedua-dua bentuk. Guru semak nilai digit 200+90+4, 700+0+5, 800+10+0 dan 900+60+3 serta padanan tempat; murid membetulkan cerakin melalui model."
+    ],
+    "MT2-PDP-009": [
+        "Banding dari nilai tertinggi",
+        "Guru banding 254 dengan 354 menggunakan carta nilai tempat. Murid menyatakan digit ratus yang menentukan nilai lebih besar. Apabila membanding 623 dengan 643, murid menerangkan mengapa perbandingan diteruskan ke lajur puluh.",
+        "Buktikan perbandingan",
+        "Pasangan membanding 415/418 dan 97/457 menggunakan carta atau garis nombor. Murid menunjukkan kedudukan nombor, menyatakan lebih besar atau lebih kecil dan menjelaskan digit penentu. Guru membimbing pasangan yang hanya melihat digit sa.",
+        "Pilih nombor tepat",
+        "Murid pilih lebih besar bagi 268/286, 509/590, 88/101 serta lebih kecil bagi 715/712 dan 998/1 000. Guru semak 286, 590, 101, 712 dan 998 serta meminta alasan ringkas sebelum mencatat penguasaan."
+    ],
+    "MT2-PDP-010": [
+        "Menyusun kad nombor",
+        "Guru papar 215, 160, 206 dan 170 pada kad. Murid menyusun daripada kecil ke besar menggunakan nilai tempat, kemudian menyongsangkan urutan. Guru menegaskan istilah tertib menaik dan tertib menurun.",
+        "Cabaran tertib",
+        "Pasangan menyusun 120, 126, 122 dan 124 dalam kedua-dua tertib. Seorang memilih arah, seorang menyusun kad serta menerangkan kedudukan nombor. Rakan bertukar tugas dan menyemak susunan melalui garis nombor.",
+        "Empat set susunan",
+        "Murid susun menaik 809,920,909,816; menurun 461,416,641,614; menaik 99,109,90,100; menurun 705,750,507,570. Guru semak setiap urutan dengan nilai tempat dan meminta murid menerangkan pembetulan bagi set yang tersalah arah."
+    ],
+    "MT2-PDP-011": [
+        "Mengenal arah dan sela",
+        "Guru tunjuk 200,300,400 serta 630,620,610 pada garis nombor. Murid menentukan arah dan beza antara nombor berturutan. Guru meminta murid menyambung urutan secara lisan dan menunjukkan lompatan pada garis nombor.",
+        "Bilang bersama rakan",
+        "Pasangan memilih kad sela 3, 6, 8, 10 atau 100. Mereka menentukan nombor mula dan arah, membilang beberapa langkah, kemudian menukar peranan. Guru menyemak sela dan membimbing murid jika urutan berubah arah.",
+        "Lengkapkan rangkaian",
+        "Murid isi 157,156,__,154; 105,110,__,120; 400,406,__,418; 800,792,__,776; 718,618,__,418. Guru semak 155,115,412,784,518 dan meminta murid membuktikan sela setiap rangkaian."
+    ],
+    "MT2-PDP-012": [
+        "Anggaran daripada rujukan",
+        "Guru banding bekas rujukan 200 pembilang dengan bekas hampir separuh penuh. Murid menyatakan anggaran lebih kurang 100 dan kurang daripada 200. Guru membincangkan sebab anggaran tidak perlu sama dengan kiraan sebenar.",
+        "Anggar dan beri alasan",
+        "Pasangan membandingkan empat kumpulan objek dengan set rujukan tanpa mengira satu demi satu. Mereka mencatat anggaran dan menggunakan istilah lebih kurang, kurang daripada atau lebih daripada. Guru membimbing murid menyemak melalui kiraan berkumpulan.",
+        "Anggaran munasabah",
+        "Guru sediakan empat set gambar berskala sama: hampir separuh daripada 200, jelas kurang daripada 100, jelas lebih daripada 50 dan hampir sama dengan 400. Murid memberi anggaran dan alasan; guru menilai kewajaran berdasarkan gambar, bukan satu jawapan tetap."
+    ]
+}
+
+Y2_REFLECTION_TARGETS = {
+    "MT2-PDP-001": "membaca dan menyebut nombor (4/5)",
+    "MT2-PDP-002": "membaca, menyebut dan memadan nombor (4/5)",
+    "MT2-PDP-003": "menulis angka dan perkataan (4/5)",
+    "MT2-PDP-004": "membina atau mengenal kuantiti (4/5)",
+    "MT2-PDP-005": "memadan kuantiti dengan angka (4/5)",
+    "MT2-PDP-006": "menentukan nilai tempat dan nilai digit (3/4)",
+    "MT2-PDP-007": "menentukan nilai tempat dan digit termasuk sifar (3/4)",
+    "MT2-PDP-008": "mencerakin nombor dalam dua bentuk (3/4)",
+    "MT2-PDP-009": "membandingkan nilai nombor (4/5)",
+    "MT2-PDP-010": "menyusun nombor mengikut tertib (3/4)",
+    "MT2-PDP-011": "membilang dan melengkapkan rangkaian (4/5)",
+    "MT2-PDP-012": "memberi anggaran munasabah (3/4)"
 }
 
 def reflection_for(state, edit, rows):
@@ -142,6 +245,10 @@ def reflection_for(state, edit, rows):
         return {}
     if "REFLEKSI" not in rows:
         return {}
+    target=Y2_REFLECTION_TARGETS.get(edit["lesson_id"])
+    if target:
+        action=Y2_NUMBER_SUPPORT[edit["lesson_id"]]["pemulihan"].rstrip(".")
+        return {"REFLEKSI":"____ orang murid dapat "+target+". ____ orang murid belum menguasai; "+action+"."}
     criterion=" ".join(edit["criteria"].split()).rstrip(".")
     support=Y2_NUMBER_SUPPORT.get(edit["lesson_id"])
     followup=(support["pemulihan"].rstrip(".") if support else "Bimbing semula item kriteria yang belum tepat")
