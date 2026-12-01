@@ -1,0 +1,144 @@
+{
+  "status": "QA_HOLD",
+  "source_head": "cf37a111020b3a2b7d294e4ab6b6fe5b027cdf4f",
+  "source_file": "GuruBesar_BukuTeks_Matematik_T5_SK_Bahagian2.pdf",
+  "source_drive_id": "1DJX2k5sZUrbK_WhEqyrvDdszxjfsSxF-",
+  "source_register": "audits/math_sk_y5_y6_5p_source_register_20261130.json",
+  "scope": "12 exact Year 5 30-minute measurement candidates checked against relevant original textbook text and arithmetic; visual layout, remaining 60-minute source sets, academic signoff and live preflight not approved. Three clarifications proposed only; no runtime changes.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L069",
+      "sp": "5.1.1",
+      "textbook_pages": "177–178",
+      "scope": "Decimal mm/cm and cm/m conversions",
+      "checked": "34+7/10=34.7 cm; 2.8×10=28 mm; 3+25/100=3.25 m.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L071",
+      "sp": "5.1.2",
+      "textbook_pages": "179–180",
+      "scope": "Fractional km/m conversions",
+      "checked": "2.75×1000=2750 m; 1250/1000=1 1/4 km.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L073",
+      "sp": "5.1.3",
+      "textbook_pages": "181–182",
+      "scope": "Add lengths after conversion",
+      "checked": "1.8+0.65=2.45 m; 2.25+0.85=3.10 m.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L076",
+      "sp": "5.1.5",
+      "textbook_pages": "185–186",
+      "scope": "Multiply length by 100 and 1000; convert output",
+      "checked": "100×1.25=125 m; 1000×2.4 cm=2400 cm=24 m.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L079",
+      "sp": "5.2.1",
+      "textbook_pages": "189–190",
+      "scope": "Decimal kg/g conversions",
+      "checked": "2.405×1000=2405 g; 735/1000=0.735 kg; 6+80/1000=6.08 kg.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L082",
+      "sp": "5.2.3",
+      "textbook_pages": "193–194",
+      "scope": "Successive subtraction after converting grams to kg",
+      "checked": "7.2−0.85=6.35 kg; 6.35−1.35=5 kg.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L083",
+      "sp": "5.2.4",
+      "textbook_pages": "195–196",
+      "scope": "Multiply mass by whole numbers",
+      "checked": "8×0.375=3 kg; 15×0.6=9 kg.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L084",
+      "sp": "5.2.4",
+      "textbook_pages": "195–196",
+      "scope": "Multiply mass by 100 and 1000",
+      "checked": "100×1.25=125 kg; 1000×2.6 g=2600 g=2.6 kg.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L087",
+      "sp": "5.3.1",
+      "textbook_pages": "199–200",
+      "scope": "Convert L/mL including compound units",
+      "checked": "3+75/1000=3.075 L; 2.045×1000=2045 mL; inverse conversion must be observed.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false,
+      "followup": {
+        "status": "PROPOSED_ONLY",
+        "reason": "PBD requires one inverse conversion; answer evidence should explicitly require 3.075 L=3075 mL or 2045 mL=2.045 L."
+      }
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L090",
+      "sp": "5.3.3",
+      "textbook_pages": "203–204",
+      "scope": "Successive subtraction with mixed L and mL, converted to common unit",
+      "checked": "9.5−1.75=7.75 L; 7.75−0.680=7.07 L.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false,
+      "followup": {
+        "original_title": "menolak isi padu cecair dalam unit yang sama",
+        "proposed_title": "menolak isi padu cecair selepas menyamakan unit",
+        "status": "PROPOSED_ONLY",
+        "reason": "Task has L and mL; textbook page 204 explicitly uses conversion and successive subtraction."
+      }
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L093",
+      "sp": "5.3.5",
+      "textbook_pages": "207–208",
+      "scope": "Divide liquid volume by 100 and 1000",
+      "checked": "4500/100=45 mL; 8250/1000=8.25 mL.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L095",
+      "sp": "5.4.1",
+      "textbook_pages": "209–213",
+      "scope": "Apply multiple operations to volume problems",
+      "checked": "8×1.25=10 L; 10−0.75=9.25 L=9250 mL.",
+      "answer_match": true,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED",
+      "ready": false,
+      "followup": {
+        "status": "PROPOSED_ONLY",
+        "reason": "PBD asks to check in mL; show 9250+750=10000 mL, not just unit equivalence."
+      }
+    }
+  ]
+}
