@@ -475,7 +475,10 @@ def create_all_rpt_blueprint(*,root=ROOT):
             from web.kp2027_year1_rpt_personalize import for_download as personalize_rpt
             from web.teacher_profile_store import ProfileUnavailable, ProfileValidation
             try:
-                content,personalized=personalize_rpt(account,source_key or subject,fmt,content)
+                if source_key is None:
+                    content,personalized=personalize_rpt(account,subject,fmt,content)
+                else:
+                    content,personalized=personalize_rpt(account,source_key,fmt,content)
             except (ProfileUnavailable,ProfileValidation):
                 return jsonify({"error":"RPT dengan identiti sekolah belum dapat disediakan. Sila semak Profil Saya dan cuba lagi."}),503
         response=send_file(BytesIO(content),mimetype=mimetype,as_attachment=True,
