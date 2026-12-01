@@ -52,8 +52,9 @@ def emphasize_pdf_header(data):
         ops[font][0][1]=FloatObject(size)
     # Reflow ONLY the existing reflection text block inside its existing row.
     # Preserve the words and table geometry.
-    from pypdf.generic import ArrayObject, TextStringObject
-    from reportlab.pdfbase.pdfmetrics import stringWidth
+    from pypdf.generic import ArrayObject, ByteStringObject
+    from reportlab.pdfbase.pdfmetrics import getFont, stringWidth, unicode2T1
+    from reportlab.pdfbase.rl_codecs import RL_Codecs
     label=find_label("Refleksi")
     label_font=max(i for i in range(label) if ops[i][1]==b'Tf')
     assert str(ops[label_font][0][0])=='/F2'
@@ -63,8 +64,26 @@ def emphasize_pdf_header(data):
     body_end=next(i for i in range(body_start+1,len(ops)) if ops[i][1]==b'ET')
     body_ops=ops[body_start:body_end]
     assert all(op in (b'BT',b'Tm',b'Tf',b'TL',b'Tw',b'Tj',b'T*') for _,op in body_ops)
-    text_lines=[str(args[0]) for args,op in body_ops if op==b'Tj']
-    assert text_lines
+    # ReportLab can switch fonts within one word, such as 8−3. Decode
+    # the glyph bytes using their PDF font encoding and retain the run.
+    RL_Codecs.register()
+    encodings={"Helvetica":"winansi","Symbol":"symbol","ZapfDingbats":"zapfdingbats"}
+    font_refs={}
+    text_lines=[]
+    line_parts=[]
+    for args,op in body_ops:
+        if op==b'Tf':
+            font_ref=args[0]
+            base=str(page["/Resources"]["/Font"][font_ref].get_object()["/BaseFont"])[1:]
+            font_refs[base]=font_ref
+        elif op==b'Tj':
+            line_parts.append(args[0].original_bytes.decode(encodings[base]))
+        elif op==b'T*':
+            text_lines.append("".join(line_parts))
+            line_parts.clear()
+    if line_parts:
+        text_lines.append("".join(line_parts))
+    assert text_lines and "Helvetica" in font_refs
     transform=max(i for i in range(label_end+1,body_start) if ops[i][1]==b'cm')
     offset=ops[transform][0]
     assert abs(float(offset[4])-141.063)<0.01 and abs(float(offset[5])-3)<0.01
@@ -100,12 +119,21 @@ def emphasize_pdf_header(data):
     lead=next(args for args,op in body_ops if op==b'TL')
     lead[0]=FloatObject(leading)
     text_start=next(i+1 for i in range(body_start,body_end) if ops[i][1]==b'TL')
-    assert all(op in (b'Tw',b'Tj',b'T*') for _,op in ops[text_start:body_end])
-    # The source justifies some wrapped lines with Tw. Clear its spacing
-    # before writing the newly wrapped lines at the measured natural width.
+    assert all(op in (b'Tf',b'TL',b'Tw',b'Tj',b'T*') for _,op in ops[text_start:body_end])
+    # Clear source justification and reproduce the text with the same
+    # available fonts at 9 pt. Append each glyph run without extra spacing.
+    fonts=[getFont(name) for name in encodings if name in font_refs]
     new_ops=[(ArrayObject([FloatObject(0)]),b'Tw')]
+    active="Helvetica"
     for line in lines:
-        new_ops.extend([(ArrayObject([TextStringObject(line)]),b'Tj'),([],b'T*')])
+        segments=unicode2T1(line,fonts)
+        assert "".join(chunk.decode(encodings[face.fontName]) for face,chunk in segments)==line
+        for face,chunk in segments:
+            if face.fontName!=active:
+                active=face.fontName
+                new_ops.append((ArrayObject([font_refs[active],FloatObject(9)]),b'Tf'))
+            new_ops.append((ArrayObject([ByteStringObject(chunk)]),b'Tj'))
+        new_ops.append(([],b'T*'))
     ops[text_start:body_end]=new_ops
     stream.operations=ops
     page.replace_contents(stream)

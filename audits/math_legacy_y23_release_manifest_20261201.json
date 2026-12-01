@@ -52,7 +52,7 @@
     "audits/math_legacy_y3_content_followup_batch03_20261201.json": "84876d528b4e509124d30b93308f67737a77a48b",
     "audits/math_legacy_y3_content_followup_batch04_20261201.json": "2ccaeca674827b898abeed1c3bd3dbaa7ac8c86a",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "e6ac1bad118ca6f4050629e242836b7898ebb0da",
+    "tools/audit_math_legacy_y23_20261130.py": "2f1a1a7c531c7243bef85f8605e334d8671c4db6",
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
@@ -60,7 +60,7 @@
     "audits/math_legacy_y3_content_followup_batch06_20261201.json": "38344ff735f4e6fa315081f55a42ccade9949b18",
     "audits/math_legacy_y3_content_followup_batch07_20261201.json": "a1c9394cc4c8db1b39c8f78f0473fdda1e6dab1c",
     "audits/math_legacy_y3_content_followup_batch08_20261201.json": "8e3b4e1e2c3c5f149f8a4e8d9cd62fc1a46a20f1",
-    "web/math_legacy_y23_premium_header.py": "5bafc934869634f88ad7d6a8a17eee55c647e47f",
+    "web/math_legacy_y23_premium_header.py": "61511a2ae3a1cb629cb70e85c804435f987718cf",
     "audits/math_legacy_y23_dskp_descriptions_20261201.json": "12a04e8dc95c8643d331eb0da3e554952ec33b9f"
   },
   "release_conditions": {
@@ -323,6 +323,7 @@
       "MT2-PDP-021"
     ],
     "prior_run_46620230132": "Both Y2 jobs: 101/111. Eight auto-reflection PDF failures (022, 026, 032, 050, 052, 058, 079, 094) and two PDF activity text failures (109, 110). Both Y3 jobs: 111/111.",
-    "prior_local_9454832": "111/111 technical audit on native b04a499 and 440 single-page A4 PDFs, no extracted words off-page. Additional readback identified four clipped remedial numbers (015, 038, 044, 077) and one unbold activity group (061). Rephrased those values without changing the quantities and added native PDF assertions for revised support and headings."
+    "prior_local_9454832": "111/111 technical audit on native b04a499 and 440 single-page A4 PDFs, no extracted words off-page. Additional readback identified four clipped remedial numbers (015, 038, 044, 077) and one unbold activity group (061). Rephrased those values without changing the quantities and added native PDF assertions for revised support and headings.",
+    "prior_local_35b03bd": "111/111 in each year on pinned live engine b04a499. Extra test of manual reflection containing the minus sign exposed a PDF font-run failure. Reflow now preserves the source text and actual PDF font runs. Targeted retest: 6/6 including Word, native PDF and Word-to-PDF with manual 8−3=5."
   }
 }

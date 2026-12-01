@@ -208,6 +208,9 @@ def main():
                 row["source_error"]=type(exc).__name__+":"+str(exc)[:150]
                 print("SOURCE_DIAGNOSTIC",lesson,row["source_error"],flush=True)
             teacher={"class":f"{a.year} Amanah","date":"2027-02-01","time":"08:00 - 09:00","students":"30","reflection":"Semak hasil murid."}
+            if lesson=="MT2-PDP-057":
+                teacher["reflection"]="Semak hasil murid. Murid membetulkan operasi 8−3=5."
+            row["expected_manual_reflection"]=teacher["reflection"]
             stem=f"Y{a.year}_{i:03d}"
             for fmt in ("word","pdf"):
                 try:
@@ -294,7 +297,7 @@ def main():
             if row["lesson_id"] in revisions and (not row.get("expected_bbm") or not check_revised_bbm(printed,row["expected_bbm"])):
                 row["issues"].append("WORD_PRINT_REVISED_BBM_MISMATCH")
             if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
-            if "semak hasil murid." not in normalize_bbm(printed):
+            if normalize_bbm(row["expected_manual_reflection"]) not in normalize_bbm(printed):
                 row["issues"].append("WORD_PRINT_MANUAL_REFLECTION_CHANGED")
             detail=candidate.Y2_DETAILED_ACTIVITIES.get(row["lesson_id"])
             if detail and any(normalize_activity(part) not in normalize_activity(printed) for part in detail):
