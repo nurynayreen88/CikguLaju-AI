@@ -94,6 +94,14 @@ def check_revised_bbm(text,expected):
     match=re.search(r"bahan bantu mengajar\s*:?\s*(.*?)\s*emk\s*/\s*nilai",normalize_bbm(text))
     return bool(match and match.group(1)==normalize_bbm(expected))
 
+def check_full_standards(text, expected):
+    folded=" ".join(text.casefold().split())
+    for label,next_label in (("STANDARD KANDUNGAN","standard pembelajaran"),("STANDARD PEMBELAJARAN","objektif pembelajaran")):
+        match=re.search(label.casefold()+r"\s*:?\s*(.*?)\s*"+next_label,folded)
+        if not match or " ".join(match.group(1).split()).rstrip(".")!=" ".join(expected[label].casefold().split()).rstrip("."):
+            return False
+    return True
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--year",type=int,choices=(2,3),required=True)
@@ -152,6 +160,7 @@ def main():
             # Inspect source rows separately from the actual delivery check.
             # This is an offline diagnostic on the temporary source database.
             row["source_standards"]=[{"sk":g.get("sk_code"),"sp":g.get("sp_code")} for g in group]
+            row["expected_full_standards"]=candidate.full_standard_rows(Path(__file__).resolve().parents[1],a.year,[{"sk_code":g.get("sk_code"),"sp_code":g.get("sp_code")} for g in group])
             print("LEGACY_SOURCE_IDENTITY",json.dumps({"lesson_id":lesson,"title":row["title"],"standards":row["source_standards"],"textbook_refs":list(dict.fromkeys(str(g.get("textbook_ref") or "") for g in group)),"skill_metadata":list(dict.fromkeys(str(g.get("skill_metadata") or "") for g in group))},ensure_ascii=False),flush=True)
             try:
                 from web.telegram_verified_sequence_rph_bridge import _build_state,_source_text
@@ -190,8 +199,7 @@ def main():
                     if not premium_header_ok(data,fmt): row["issues"].append(fmt+"_PREMIUM_HEADER_POSITION")
                     folded=" ".join(text.casefold().split())
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
-                    if not check_corrected_sk(text,lesson): row["issues"].append(fmt+"_CORRECTED_SK_LABEL_MISMATCH")
-                    if not check_corrected_sp(text,lesson,mass_records): row["issues"].append(fmt+"_CORRECTED_SP_DESCRIPTION_MISMATCH")
+                    if not check_full_standards(text,row["expected_full_standards"]): row["issues"].append(fmt+"_FULL_DSKP_MISMATCH")
                     if lesson in revisions:
                         if not row.get("expected_bbm") or not check_revised_bbm(text,row["expected_bbm"]):
                             row["issues"].append(fmt+"_REVISED_BBM_MISMATCH")
@@ -227,8 +235,7 @@ def main():
             word_print=(a.output/(row["stem"]+".pdf")).read_bytes()
             printed,geometry=inspect(word_print,"pdf")
             if not premium_header_ok(word_print,"pdf"): row["issues"].append("WORD_PRINT_PREMIUM_HEADER_POSITION")
-            if not check_corrected_sk(printed,row["lesson_id"]): row["issues"].append("WORD_PRINT_CORRECTED_SK_LABEL_MISMATCH")
-            if not check_corrected_sp(printed,row["lesson_id"],mass_records): row["issues"].append("WORD_PRINT_CORRECTED_SP_DESCRIPTION_MISMATCH")
+            if not check_full_standards(printed,row["expected_full_standards"]): row["issues"].append("WORD_PRINT_FULL_DSKP_MISMATCH")
             if row["lesson_id"] in revisions and (not row.get("expected_bbm") or not check_revised_bbm(printed,row["expected_bbm"])):
                 row["issues"].append("WORD_PRINT_REVISED_BBM_MISMATCH")
             if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")

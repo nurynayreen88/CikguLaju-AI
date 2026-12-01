@@ -113,6 +113,40 @@ def revised_support(rows, edit):
         output[matches[0]]=value
     return output
 
+def full_standard_rows(root, year, pairs):
+    """Display selected DSKP descriptions; do not change the source codes."""
+    register=json.loads((Path(root)/"audits/math_legacy_y23_dskp_descriptions_20261201.json").read_text(encoding="utf-8"))["years"][str(year)]
+    result={}
+    for kind,label in (("sk","STANDARD KANDUNGAN"),("sp","STANDARD PEMBELAJARAN")):
+        codes=list(dict.fromkeys(c.strip() for pair in pairs for c in str(pair.get(kind+"_code") or "").split(";") if c.strip()))
+        assert codes and all(c in register[kind] for c in codes), ("MISSING_DSKP_DESCRIPTION",year,kind,codes)
+        result[label]="; ".join(c+" "+register[kind][c] for c in codes)
+    return result
+
+# Hand-authored detailed activity sample, retaining existing lesson objectives,
+# task numbers, textbook references and the original premium layout.
+Y2_DETAILED_ACTIVITIES = {
+    "MT2-PDP-006": (
+        "Memodelkan nilai tempat",
+        "Guru bina 463 menggunakan blok asas sepuluh pada carta ratus, puluh dan sa. Murid menyebut kedudukan digit 6 dan nilai 60. Murid membina 725 sendiri, mengisi carta dan menerangkan nilai setiap digit; guru membimbing murid yang mengelirukan tempat dengan nilai.",
+        "Membandingkan nilai digit",
+        "Secara berpasangan, murid menyusun kad 352 dan 527, membulatkan digit 5, kemudian merekod tempat dan nilainya dalam carta. Pasangan bertukar jawapan dan menerangkan mengapa digit sama mempunyai nilai berbeza. Guru menyemak alasan menggunakan blok.",
+        "Pentaksiran individu",
+        "Murid menentukan tempat dan nilai bagi digit 7 dalam 374, 2 dalam 208, 9 dalam 691 dan 4 dalam 845. Guru menyemak jawapan (puluh/70, ratus/200, puluh/90, puluh/40), merekod penguasaan 3/4 dan membimbing murid yang masih keliru."
+    )
+}
+
+def reflection_for(state, edit, rows):
+    """Teacher input wins, including explicit manual mode; no invented counts."""
+    if str(state.get("rph_teacher_reflection") or "").strip() or str(state.get("rph_reflection_mode") or "").casefold()=="manual":
+        return {}
+    if "REFLEKSI" not in rows:
+        return {}
+    criterion=" ".join(edit["criteria"].split()).rstrip(".")
+    support=Y2_NUMBER_SUPPORT.get(edit["lesson_id"])
+    followup=(support["pemulihan"].rstrip(".") if support else "Bimbing semula item kriteria yang belum tepat")
+    return {"REFLEKSI":"____ murid mencapai kriteria: "+criterion+". ____ murid belum menguasai. Susulan: "+followup+"."}
+
 def parse_standard_codes(value):
     return {c.strip() for c in str(value or "").split(";") if c.strip()}
 
@@ -420,8 +454,18 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
     def proposed_rows(state,*args,**kwargs):
         rows=original_rows(state,*args,**kwargs)
         edit=revisions.get(state.get("pdp_sequence_code"))
-        if not edit or state.get("subject")!="Matematik" or state.get("year")!=f"Tahun {year}":
+        if state.get("subject")!="Matematik" or state.get("year")!=f"Tahun {year}":
             return rows
+        code=state.get("pdp_sequence_code")
+        if code not in {f"MT{year}-PDP-{n:03d}" for n in range(1,112)}:
+            return rows
+        pairs=state.get("_rph_verified_display_standard_pairs") or []
+        if not pairs:
+            return rows
+        full=full_standard_rows(root,year,pairs)
+        full_standard_values.update(" ".join(v.split()) for v in full.values())
+        if not edit:
+            return {**rows,**full}
         if state.get("pdp_title")!=edit["title"]:
             return rows
         pairs=state.get("_rph_verified_display_standard_pairs") or []
@@ -443,7 +487,10 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         if edit["lesson_id"] in compound_display:
             rows={**rows,"STANDARD PEMBELAJARAN":compound_display[edit["lesson_id"]]}
         applied.add(edit["lesson_id"])
-        phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
+        detail=Y2_DETAILED_ACTIVITIES.get(edit["lesson_id"])
+        labels=detail[::2] if detail else ("Penerangan berpandu","Latihan pasangan","Pentaksiran individu")
+        activities=detail[1::2] if detail else edit["activities"]
+        phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(labels,activities),1))
         # Do not append stale topic-generic native BBM (e.g. geometry models
         # on number lessons). Preserve the exact selected textbook reference.
         reference=str(state.get("textbook_ref") or "").strip()
@@ -454,7 +501,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         elif edit["lesson_id"]=="MT2-PDP-007":
             assert edit.get("scope_reference")=="Jilid 1, hlm. 13–15 (rujukan topik disahkan, halaman sesi asal tidak direkodkan)"
             materials+="; Buku teks Jilid 1, hlm. 13–15 (rujukan topik)"
-        return {**rows,**revised_support(rows,edit),"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
+        return {**rows,**full,**revised_support(rows,edit),**reflection_for(state,edit,rows),"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
                 "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
                 "BAHAN BANTU MENGAJAR":materials,
                 "PENTAKSIRAN":edit["activities"][2]}
@@ -471,11 +518,16 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
            "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)")
     }
     approved={tuple(x.strip() for x in v.split(";")) for v in compound_codes[year]}
+    # Preserve exact, full descriptions generated from the DSKP register,
+    # including Roman subclauses and multi-standard selections.
+    full_standard_values=set()
+    # The selected rows can be corrected later by the guarded mapping overlay;
+    # record full strings when the final row wrapper produces them instead.
     previous_dedup=runtime._dedup_standard_lines_v25216
     def preserve_exact_subclauses(value):
         if isinstance(value,str):
             normalized=" ".join(value.split())
-            if normalized in compound_display.values():
+            if normalized in full_standard_values or normalized in compound_display.values():
                 return normalized
             pieces=tuple(x.strip() for x in re.split(r"[;\n]+",value) if x.strip())
             if pieces in approved:

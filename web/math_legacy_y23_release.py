@@ -33,6 +33,7 @@ def reviewed_manifest(root, env):
         raise ValueError("Math legacy QA evidence incomplete")
     blobs=m.get("candidate_git_blobs",{})
     expected_paths={
+        "audits/math_legacy_y23_dskp_descriptions_20261201.json",
         "audits/math_legacy_y23_number_mapping_followup_20261201.json",
         "audits/math_legacy_y23_pdf_subclause_content_followup_20261201.json",
         "audits/math_legacy_y2_content_followup_batch05_20261201.json",
