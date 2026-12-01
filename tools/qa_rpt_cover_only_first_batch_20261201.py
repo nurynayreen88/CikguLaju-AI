@@ -49,12 +49,12 @@ def approved_cover(subject,year,identity=None):
         p.draw_line((W/2-210,187.3),(W/2+210,187.3),color=LINE,width=.8)
         text(p,fitz.Rect(70,197,W-70,218),"KURIKULUM STANDARD SEKOLAH RENDAH (KSSR)",11,color=MUTED)
         text(p,fitz.Rect(65,223,W-65,265),"RANCANGAN PENGAJARAN TAHUNAN",30,"Heavy")
-        text(p,fitz.Rect(70,266,W-70,318),"2027",42,"Heavy",ACCENT)
+        text(p,fitz.Rect(70,266,W-70,318),"2027",42,"Heavy",accent)
         text(p,fitz.Rect(55,321,W-55,352),label,23)
         text(p,fitz.Rect(90,354,W-90,380),f"TAHUN {year}",13,color=MUTED)
         for y in (394.3,438.3,478.3,518.3):p.draw_line((W/2-192,y),(W/2+192,y),color=LINE,width=.7)
-        for y,label in ((406,"Disediakan oleh:"),(446,"Disemak oleh:"),(486,"Disahkan oleh:")):
-            text(p,fitz.Rect(205,y,345,y+26),label,11,"Regular",MUTED,0)
+        for y,approval_label in ((406,"Disediakan oleh:"),(446,"Disemak oleh:"),(486,"Disahkan oleh:")):
+            text(p,fitz.Rect(205,y,345,y+26),approval_label,11,"Regular",MUTED,0)
         text(p,fitz.Rect(348,406,607,433),teacher,12,align=0)
         raw=doc.tobytes(garbage=4,deflate=True)
         png=p.get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).tobytes("png")
@@ -76,7 +76,7 @@ def make(subject,year,out):
                 assert a.get_text()==b.get_text()
                 assert a.get_pixmap().samples==b.get_pixmap().samples
                 assert [(l.get("uri"),l.get("from")) for l in a.get_links()]==[(l.get("uri"),l.get("from")) for l in b.get_links()]
-            assert SUBJECTS[subject][0] in checked[0].get_text()
+            assert SUBJECTS[subject][0] in " ".join(checked[0].get_text().split()),repr(checked[0].get_text())
     doc=Document(BytesIO(word));body=doc.element.body.xml
     word_image_part(doc)._blob=png
     buffer=BytesIO();doc.save(buffer);new=buffer.getvalue()
