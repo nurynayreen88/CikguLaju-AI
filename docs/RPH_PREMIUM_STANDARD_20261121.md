@@ -59,3 +59,14 @@ Dokumen ini ialah kontrak reka bentuk dan penerimaan RPH Word/PDF CikguLaju, **b
 ## 5. Peraturan masa depan
 
 **Tidak boleh merendahkan piawaian ini apabila menambah subjek/tahun baharu.** Jika subjek baharu menggunakan template lain, templat itu perlu memenuhi *hasil visual dan kandungan* yang sama dengan cara selamat untuk bahasa/formatnya sendiri. Simpan dalam PR + CI + matriks audit sebelum penerbitan; jangan buat full replace atau operasi pukal yang berisiko pada RPH sedia ada.
+
+## Arahan pemilik — 1 Disember 2026: pemulihan format sebelum audit
+
+- Rujukan asal: PR #1352 (merge 1bd2fcf317175c35f6981a612b00cd48a515f154, 23 November 2026) dan kontrak 21–22 November. Kekalkan empat kotak, lebar luar sejajar, warna pastel asal, tajuk tengah dan paksi label/nilai. Jangan rollback keseluruhan aplikasi atau membuang pembetulan isi.
+- Audit kandungan tidak dibenarkan mengubah gaya. Audit gaya tidak dibenarkan mengubah kandungan. Kunci kandungan dan kelulusan lima padanan SK/SP Matematik Tahun 2; jangan ulang audit kandungan tanpa perubahan kandungan.
+- Untuk SK LTR, kotak identiti besar di KIRI: Mata Pelajaran, Tahun/Tingkatan dan Tajuk, semuanya 11 pt; nilai subjek, tahun dan tajuk biasa (tidak bold). Kotak kecil guru di KANAN: Kelas, Tarikh, Hari, Masa, Bilangan Murid, semuanya 9 pt. Label dan nilai menggunakan paksi tetap masing-masing. Isi, label jadual dan refleksi 9 pt; label dan tajuk aktiviti boleh bold. Tajuk utama kekal mengikut template asal. PI/BA RTL kekalkan arah khusus yang diluluskan.
+- Refleksi: label Refleksi sahaja; font, jarak dan tinggi mengikut isi sebenar seperti jadual asal. Refleksi automatik berkaitan kriteria sebenar; teks manual guru dipelihara; medan guru kosong tanpa garis isian. Jangan kecilkan font untuk memaksa satu halaman.
+- Word merupakan dokumen induk. PDF pengguna hendaklah hasil penukaran Word yang sama, bukan penjana reka bentuk PDF berasingan. Uji perubahan reka bentuk/penukaran sahaja menggunakan bukti kandungan sedia ada. Penerbitan hanya selepas penukaran dan muat turun sebenar disahkan; jangan tandakan CI sebagai LIVE.
+- Keutamaan: semua subjek SK dahulu, batch Tahun 2–6, RPH biasa dan 5P; terbitkan setiap batch yang lulus tanpa menunggu kerja subjek lain. Jangan ubah bahan produksi yang sudah baik.
+
+Status: arahan pemilik direkodkan pada cabang calon, bukan bukti pelaksanaan atau deploy.
