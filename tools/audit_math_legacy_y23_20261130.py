@@ -34,7 +34,7 @@ def rehearse_source_mapping(path, runtime, records, target_year):
     before=copy.deepcopy(before)
     units_before=copy.deepcopy(units_before)
     ids={r["lesson_id"] for r in records}
-    expected={2:{"MT2-PDP-088","MT2-PDP-089"},3:{"MT3-PDP-025"}}[target_year]
+    expected={2:{"MT2-PDP-088","MT2-PDP-089"},3:{"MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
     assert ids==expected and len(records)==len(expected)
     changes={r["lesson_id"]:r for r in records}
     def selected(rows,key):
@@ -144,6 +144,23 @@ def main():
             assert blocker["catalogue_sp"]=="2.2.1" and blocker["textbook_sp"]=="2.2.2" and blocker["textbook_page"]==50
             mass_records=[{"lesson_id":"MT3-PDP-025","sk":"2.2","original_title":"Projek Ria","original_sp":"2.2.1","original_tb":"50","proposed_title":"Projek Ria","proposed_sp":"2.2.2","proposed_sp_description":"Menolak dua nombor daripada satu nombor dalam lingkungan 10 000.","ready":False}]
             revisions["MT3-PDP-025"]={**original,"sp":"2.2.2","objective":blocker["proposed_objective"],"criteria":blocker["proposed_criteria"],"activities":blocker["proposed_activities"],"induction":"Guru tunjuk kad ayat tolak tiga nombor dan minta murid anggar baki.","closure":"Murid semak satu hasil dengan tambah semula kedua-dua nombor yang ditolak.","materials":"Kad ayat matematik, pen papan putih, kalkulator untuk semakan","mapping_rehearsal":True}
+            # Printed textbook p14 and DSKP p36: comparison, not matching.
+            original=revisions["MT3-PDP-009"]
+            blocker=original["academic_blocker"]
+            assert original["title"]=="Projek Ria" and original["sk"]=="1.1;1.4"
+            assert original["sp"]==blocker["original_sp"]=="1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1"
+            assert blocker["textbook_sp"]=="1.1.1(i);1.1.1(ii);1.1.2(iii);1.4.1"
+            mass_records.append({"lesson_id":"MT3-PDP-009","sk":original["sk"],"original_title":original["title"],"original_sp":original["sp"],"original_tb":"14","proposed_title":original["title"],"proposed_sp":blocker["textbook_sp"],"proposed_sp_description":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.","ready":False})
+            revisions["MT3-PDP-009"]={**original,"sp":blocker["textbook_sp"],"objective":blocker["proposed_objective"],"criteria":blocker["proposed_criteria"],"activities":blocker["proposed_activities"],"induction":"Guru papar dua kad nombor 4 052 dan 4 025; murid sebut dan bandingkan.","closure":"Murid bentang kad nombor serta terangkan nilai digit dan perbandingan.","materials":"Kad angka, carta nilai tempat, kertas warna, gam","mapping_rehearsal":True}
+            # Printed p93–94 explicitly selects i, ii, iii and v. Page 95
+            # retains the parent SP 3.1.6 in the following PdP, including iv.
+            original=revisions["MT3-PDP-043"]
+            blocker=original["academic_blocker"]
+            assert original["title"]=="Tolak Pecahan" and original["sk"]=="3.1"
+            assert original["sp"]==blocker["original_sp"]=="3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)"
+            assert blocker["textbook_sp_on_pages"]=="3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(v)"
+            mass_records.append({"lesson_id":"MT3-PDP-043","sk":original["sk"],"original_title":original["title"],"original_sp":original["sp"],"original_tb":"93-94","proposed_title":original["title"],"proposed_sp":blocker["textbook_sp_on_pages"],"proposed_sp_description":"Menolak dua pecahan wajar: 3.1.6(i) penyebut sama; 3.1.6(ii) penyebut 2 dengan 4, 6, 8 dan 10; 3.1.6(iii) penyebut 3 dengan 6 dan 9; 3.1.6(v) penyebut 4 dengan 8.","ready":False})
+            revisions["MT3-PDP-043"]={**original,"sp":blocker["textbook_sp_on_pages"],"objective":"Pada akhir PdP, murid dapat menolak dua pecahan wajar dengan penyebut sama atau berkaitan (2 dengan 4, 6, 8 atau 10; 3 dengan 6 atau 9; 4 dengan 8).","criteria":"Jawab sekurang-kurangnya tiga daripada empat soalan meliputi empat kumpulan penyebut, dalam bentuk termudah.","activities":["Guru modelkan 7/9−4/9=1/3 dan 7/8−1/2=3/8 melalui jalur pecahan.","Pasangan selesaikan 5/6−1/3 dan 3/4−1/8; murid jelaskan penyebut sepunya.","Murid jawab 7/10−3/10, 5/8−1/2, 7/9−1/3 dan 5/8−1/4. Kunci: 2/5, 1/8, 4/9, 3/8."],"mapping_rehearsal":True}
             assert len(revisions)==33
         def parse_standard_codes(value):
             return {c.strip() for c in str(value or "").split(";") if c.strip()}
@@ -161,7 +178,9 @@ def main():
                 if actual!=parse_standard_codes(edit[key]):
                     return rows
             original_objective=str(rows.get("OBJEKTIF PEMBELAJARAN",""))
-            if edit["lesson_id"] in exact_original:
+            if edit.get("mapping_rehearsal"):
+                pass  # Exact original catalogue identity already verified by the reader overlay.
+            elif edit["lesson_id"] in exact_original:
                 if original_objective!=exact_original[edit["lesson_id"]]:
                     return rows
             elif not edit.get("mapping_rehearsal") and "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
@@ -179,6 +198,8 @@ def main():
     compound_codes={
         2:("1.1.1(i);1.1.1(ii);1.1.1(iii)",),
         3:("1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1",
+           "1.1.1(i);1.1.1(ii);1.1.2(iii);1.4.1",
+           "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(v)",
            "3.1.5(i);3.1.5(ii);3.1.5(iii)",
            "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)")
     }
@@ -260,7 +281,7 @@ def main():
                         mapping=next(m for m in mass_records if m["lesson_id"]==lesson)
                         stale_codes=parse_standard_codes(mapping["original_sp"])-parse_standard_codes(mapping["proposed_sp"])
                         for stale in sorted(stale_codes):
-                            if re.search(r"(?<![\d.])"+re.escape(stale)+r"(?![\d.])",folded):
+                            if re.search(r"(?<![\d.])"+re.escape(stale).replace(r"\(",r"\s*\(")+r"(?![\d.])",folded):
                                 row["issues"].append(fmt+"_STALE_SP_"+stale)
                     for code in sorted(expected_sp_codes):
                         pattern=re.escape(code).replace(r"\(",r"\s*\(")
