@@ -246,6 +246,17 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             revisions[record["lesson_id"]]=record
             exact_original[record["lesson_id"]]=record["expected_original_objective"]
         assert len(revisions)==78
+        followup7=json.loads((root/"audits/math_legacy_y3_content_followup_batch07_20261201.json").read_text(encoding="utf-8"))
+        assert followup7["source_commit"]==PIN and followup7["status"]=="QA_HOLD" and followup7["ready"] is False
+        expected7={f"MT3-PDP-{n:03d}" for n in (55,56,57,58,61,62,63,64,65,66)}
+        assert {r["lesson_id"] for r in followup7["records"]}==expected7 and len(followup7["records"])==10
+        assert set(revisions).isdisjoint(expected7)
+        for record in followup7["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==88
     number_mapping=json.loads((root/"audits/math_legacy_y23_number_mapping_followup_20261201.json").read_text(encoding="utf-8"))
     assert number_mapping["source_commit"]==PIN and number_mapping["status"]=="QA_HOLD" and number_mapping["ready"] is False
     number_records=[r for r in number_mapping["records"] if r["year"]==year]
@@ -256,7 +267,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         assert record["ready"] is False and len(record["activities"])==3
         mass_records.append(record)
         revisions[record["lesson_id"]]={**record,"title":record["proposed_title"],"sk":record["proposed_sk"],"sp":record["proposed_sp"],"mapping_rehearsal":True}
-    assert len(revisions)==(109 if year==2 else 80)
+    assert len(revisions)==(109 if year==2 else 90)
     # Full descriptive compounds for exact reviewed mapping identities.
     # The source identity guard below must succeed before replacing the field.
     compound_display={
@@ -368,7 +379,7 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==189
+        assert sum(len(entry[0]) for entry in result.values())==199
         assert sum(len(entry[3]) for entry in result.values())==9
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
