@@ -30,6 +30,30 @@
     registrationCard.insertAdjacentElement("afterend", refreshRow);
   }
 
+  // Separate customer analytics from operational affiliate wallets and claims.
+  if (statsGrid) {
+    for (const [id, label] of [
+      ["web-admin-subscriptions", "Langganan aktif"],
+      ["web-admin-referral-registrations", "Pendaftaran melalui referral"],
+      ["web-admin-referral-payment-events", "Rekod ganjaran referral"]
+    ]) {
+      if (document.getElementById(id)) continue;
+      const card = document.createElement("div");
+      card.className = "admin-stats-card";
+      const name = document.createElement("span");
+      name.textContent = label;
+      const count = document.createElement("strong");
+      count.id = id;
+      count.textContent = "—";
+      card.append(name, count);
+      statsGrid.appendChild(card);
+    }
+    const note = document.createElement("p");
+    note.className = "notice";
+    note.textContent = "Analitik pengguna tidak termasuk akaun admin atau ujian dalaman. Rekod kewangan dan baki affiliate sebenar tidak berubah.";
+    statsGrid.insertAdjacentElement("afterend", note);
+  }
+
   const text = (id, value) => {
     const node = document.getElementById(id);
     if (node) node.textContent = value;
@@ -48,6 +72,9 @@
     text("web-admin-month", number(data.users_30d));
     text("web-admin-credits", number(data.trial_credit_debits));
     text("web-admin-rph", number(data.confirmed_rph_records));
+    text("web-admin-subscriptions", number(data.active_subscriptions));
+    text("web-admin-referral-registrations", number(data.referral_registrations));
+    text("web-admin-referral-payment-events", number(data.referral_payment_events));
     const coverage = data.coverage || {};
     if (data.tracking_status === "not_started") {
       status.textContent =
