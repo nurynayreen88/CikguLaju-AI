@@ -1,0 +1,57 @@
+{
+  "status": "QA_HOLD",
+  "source_head": "9e9c6e1962dde475eb14531b4b27737dde1ad490",
+  "scope": "Independent cross-source transcription and arithmetic corroboration of two exact Y5 textbook chart tasks; no image approval or production release.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "printed_page": 252,
+      "source_urls": [
+        "https://online.anyflip.com/gweqz/hqyr/files/basic-html/page260.html",
+        "https://fliphtml5.com/hkvtu/zoxv/SK_Matematik_Tahun_5_KSSR/260/"
+      ],
+      "observed": {
+        "total": 80,
+        "saidina_percent": 15,
+        "sudoku_percent": 10,
+        "sahibba_percent": 35
+      },
+      "recomputed": {
+        "saidina": 12,
+        "sudoku": 8,
+        "combined": 20,
+        "sahibba": 28,
+        "difference": 8
+      },
+      "answer_match": true,
+      "visual_image_review": false,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L114",
+      "printed_page": 253,
+      "source_urls": [
+        "https://online.anyflip.com/gweqz/hqyr/files/basic-html/page261.html",
+        "https://fliphtml5.com/ljgld/tlng/Matematik_Tahun_5_(Bahagian_2)/129/"
+      ],
+      "observed": {
+        "total": 200,
+        "football_percent": 60,
+        "hockey_percent": 20,
+        "badminton_percent": 15
+      },
+      "recomputed": {
+        "table_tennis_percent": 5,
+        "football": 120,
+        "hockey": 40,
+        "badminton": 30,
+        "table_tennis": 10,
+        "football_hockey_difference": 80
+      },
+      "answer_match": true,
+      "visual_image_review": false,
+      "ready": false
+    }
+  ],
+  "limitation": "Online page image request returned HTTP 403; textual/position-preserving HTML corroboration only. Original PDF/chart still needed for independent visual inspection. No changes to runtime, prior evidence overlay or release manifest."
+}
