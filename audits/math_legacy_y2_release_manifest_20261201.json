@@ -8,20 +8,39 @@
     "source_mappings": 5
   },
   "release_conditions": {
-    "combined_qa": false,
+    "combined_qa": true,
     "academic_review": true,
     "visual_review_complete": false,
-    "persistent_mapping_or_reviewed_runtime_installation": false,
+    "persistent_mapping_or_reviewed_runtime_installation": true,
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
   "combined_evidence": {
-    "status": "PENDING",
-    "prior_candidate_run_id": 46622650359
+    "status": "PASS",
+    "candidate_head": "5c1655648cf66f26dcfe6e6df43bfbb3b8fbd7f7",
+    "run_id": 46627126041,
+    "year2_per_native_version": "111/111",
+    "jobs": [
+      142571704899,
+      142571705391
+    ],
+    "artifacts": [
+      15477546033,
+      15476925603
+    ],
+    "telegram_mapped_lessons": 5,
+    "worksheet_identity_control": "PASS",
+    "scope": "Isolated native Web and Telegram document rendering"
   },
   "header_evidence": {
-    "status": "PENDING",
-    "prior_candidate_run_id": 46622650359
+    "status": "PASS",
+    "run_id": 46627126041,
+    "formats": [
+      "Word",
+      "native PDF",
+      "Word to PDF"
+    ],
+    "manual_review": "Five corrected PdP sampled from native PDF, Word print and Telegram outputs"
   },
   "candidate_git_blobs": {
     "web/math_legacy_y23_candidate_runtime.py": "0c09921252f6b10123596bb25b54fcbf6d668a6b",
@@ -45,5 +64,6 @@
   "live_baseline": {
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
-  }
+  },
+  "blocker": "Authenticated production download through a real teacher account remains unverified. The feature remains disabled on production."
 }
