@@ -26,6 +26,19 @@ def emphasize_word_header(data):
                             node=run._element.find("w:rPr/"+tag,run._element.nsmap)
                             if node is not None:
                                 node.set(qn("w:val"),"22" if c._tc is left._tc else "18")
+    # Exact approved sample PdP001 Kemas Spacing, 1 December 2026.
+    # The source phase labels and activity text are preserved.
+    for ti,t in enumerate(doc.tables):
+        for row in t.rows:
+            for ci,c in enumerate(row.cells):
+                for paragraph in c.paragraphs:
+                    fmt=paragraph.paragraph_format
+                    fmt.space_before=Pt(0 if ti==0 else 2)
+                    fmt.space_after=Pt(1 if ti==0 else 2)
+                    fmt.line_spacing=1.0 if ti==0 else 1.1
+                    if ti==2 and ci==0 and paragraph.text.strip().casefold() in ("set induksi","aktiviti utama","penutup"):
+                        for run in paragraph.runs:
+                            run.bold=True
     for c,size in ((left,11),(right,9)):
         for paragraph in c.paragraphs:
             after_tab=False
