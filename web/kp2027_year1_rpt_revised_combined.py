@@ -10,9 +10,9 @@ from web.kp2027_year1_rpt_combined import BundleUnavailable
 from web.kp2027_year1_rpt_four_subject_registry import SUBJECTS
 
 ROOT = Path(__file__).resolve().parents[1]
-BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_revised_header_HOLD.zip"
-BUNDLE_SHA = "a8ad8c001d2e393c54ff6b114bc69524e56e32eed15541105d49f80fce126183"
-INNER_SHA = "a132fa477f37146e65d982ba572aff12cfa2da91386f77a85263120fb61f7de5"
+BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_replacement_HOLD.zip"
+BUNDLE_SHA = "11ec61b9552776b25f5fd8705d69496bb1a8586e26c627ab8b10d78c6e433d6d"
+INNER_SHA = "87660f932f0ef152f1355571ebe7985684f9c0e129d6ff5f7223c837005654b4"
 LABELS = {"bahasa_inggeris_sk":"Bahasa Inggeris SK", "bahasa_arab":"Bahasa Arab",
           "pendidikan_islam":"Pendidikan Islam", "pendidikan_moral":"Pendidikan Moral"}
 SP_COUNTS = dict(zip(LABELS,(24,20,24,57)))
@@ -27,11 +27,11 @@ def read_review():
         if BUNDLE.is_symlink() or not BUNDLE.is_file():
             raise ValueError("Missing revised package")
         payload = BUNDLE.read_bytes()
-        if len(payload)!=622581 or sha256(payload).hexdigest()!=BUNDLE_SHA:
+        if len(payload)!=623848 or sha256(payload).hexdigest()!=BUNDLE_SHA:
             raise ValueError("Outer digest mismatch")
         with ZipFile(BytesIO(payload)) as outer:
             member = "KP2027_RPT_4_SUBJEK_AB_REVISED_HOLD.zip"
-            if outer.namelist()!=[member] or outer.getinfo(member).file_size!=625604:
+            if outer.namelist()!=[member] or outer.getinfo(member).file_size!=626982:
                 raise ValueError("Unexpected outer contents")
             inner = outer.read(member)
         if sha256(inner).hexdigest()!=INNER_SHA:
@@ -53,6 +53,9 @@ def read_review():
                     raise ValueError("Subject manifest mismatch")
                 if s=="pendidikan_islam" and q["focus_coverage"]!={"A":80,"B":80}:
                     raise ValueError("Missing focus points")
+            plan=ROOT/"audits/kp2027_rpt_four_subject_state_replacement_plan_20261201.json"
+            if sha256(plan.read_bytes()).hexdigest()!=m["subjects"]["bahasa_inggeris_sk"]["replacement_plan_sha256"]:
+                raise ValueError("English replacement plan changed since rendering")
             result={}
             for name,(s,f) in expected.items():
                 entry=entries[name]
