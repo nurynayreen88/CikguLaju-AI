@@ -1,0 +1,87 @@
+{
+  "files": {
+    "sains:2": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "d1b4e968827f49700c886186b8631257a18d78dc775aff18e39617725629bf1d",
+      "docx": {
+        "bytes": 103941,
+        "path": "pilot-sains-20261201/sains/tahun_2.docx",
+        "sha256": "d4cc966a8803bc6d7df3425d657ba6f5b6e4a631e3af6295e4345d31329a0980"
+      },
+      "pdf": {
+        "bytes": 152753,
+        "path": "pilot-sains-20261201/sains/tahun_2.pdf",
+        "sha256": "f98824fc567672fafce2633e2560c03ae5983c88245c13bd82b60676e4f16620"
+      },
+      "source_sha256": "0fd06eea9867fa67d2afb898d99a397a74984b578e4f1490be7a3daec16e4386"
+    },
+    "sains:3": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "bb7877c562dde093f0e86d3667282a81f2466815b91cd557ba4fa151e504d229",
+      "docx": {
+        "bytes": 103605,
+        "path": "pilot-sains-20261201/sains/tahun_3.docx",
+        "sha256": "2b1e799c7a6c771233a7258f9c07661b57cdc61603e4b8b80fb0b716bc8420bf"
+      },
+      "pdf": {
+        "bytes": 156412,
+        "path": "pilot-sains-20261201/sains/tahun_3.pdf",
+        "sha256": "d8b2e160265f5859b04a831a93f4266f72e85e53b6fcc609160afafbb62ad243"
+      },
+      "source_sha256": "06cb134948b6ae8e68fc3bc03a2ce5df425df92a9d803dcc05951471d8786fd9"
+    },
+    "sains:4": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "0e818b182614852628e8babe591f02a68ec61ecbe5d73ffa4a9a642c90814515",
+      "docx": {
+        "bytes": 104196,
+        "path": "pilot-sains-20261201/sains/tahun_4.docx",
+        "sha256": "0f964d1c0d1020126e5557d6efa69d29b35764017e339bf66c70e9fb4ef02f57"
+      },
+      "pdf": {
+        "bytes": 156038,
+        "path": "pilot-sains-20261201/sains/tahun_4.pdf",
+        "sha256": "800da91b63f75a96951b116d8d1fd4b619a72dd660299c126546d04197c03571"
+      },
+      "source_sha256": "05fb79906df3b0c27df77f0c747265980137440382b6b3c22c66c0e689115efa"
+    },
+    "sains:5": {
+      "academic_status": "TERSEDIA",
+      "cover_image_sha256": "86d1eab98418888b5244b0ebceb25da341cd1d9322eb96b5fee7c30093fa02bf",
+      "docx": {
+        "bytes": 113271,
+        "path": "pilot-sains-20261201/sains/tahun_5.docx",
+        "sha256": "62d64cbe7d15a7ce38cffead76aa4fb87343db97423d9d5d80261c5ab6cd2cd0"
+      },
+      "pdf": {
+        "bytes": 176263,
+        "path": "pilot-sains-20261201/sains/tahun_5.pdf",
+        "sha256": "831d1ba8d2d54e5a41f521566b847479302c8fc9580e8ccd107425e63152e40e"
+      },
+      "source_sha256": "281d25b8b37cfda50caa22ebcc9ee235767e1bfb4a8a4cfad171a5bf324a1e8b"
+    },
+    "sains:6": {
+      "academic_status": "TERSEDIA",
+      "cover_image_sha256": "ae12525734f8f52a7a8a755ccb085aa4d3c11e8fe6641431c8182334a2735149",
+      "docx": {
+        "bytes": 111506,
+        "path": "pilot-sains-20261201/sains/tahun_6.docx",
+        "sha256": "26d3c68c6e9c80789e09b219742b5694ca324ae2a3495918bf58a9abe9f24588"
+      },
+      "pdf": {
+        "bytes": 171437,
+        "path": "pilot-sains-20261201/sains/tahun_6.pdf",
+        "sha256": "8d1582ddf5c8c1c85bcd956dc0405658577cec8d918038f5eac8980de7b5e29b"
+      },
+      "source_sha256": "0f168595c8c6259c455f143aeeb98489152a85cc599e5c1d60db88d19503d477"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "pilot-sains-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "sains",
+  "year": 2027
+}
