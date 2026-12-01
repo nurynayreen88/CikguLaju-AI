@@ -36,3 +36,24 @@ def test_remote_pdf_validated(monkeypatch):
     with patch.object(r,"build_opener",return_value=Opener()):
         assert r.convert(b"x"*9000,1)==pdf
         with pytest.raises(ValueError,match="Pagination"):r.convert(b"x"*9000,2)
+
+
+def test_warmup_fixed_public_endpoint():
+    class Reply(BytesIO):
+        status=200
+    class Opener:
+        def open(self, req, timeout):
+            assert req.full_url==r.HEALTH_URL
+            assert req.get_method()=="GET"
+            assert req.get_header("Authorization") is None
+            assert req.data is None
+            assert timeout==90
+            return Reply()
+    with patch.object(r,"build_opener",return_value=Opener()):
+        r.warmup()
+
+def test_smoke_stops_if_warmup_fails():
+    with patch.object(r,"warmup",side_effect=TimeoutError),patch.object(r,"convert") as convert:
+        with pytest.raises(TimeoutError):
+            r.smoke()
+        convert.assert_not_called()
