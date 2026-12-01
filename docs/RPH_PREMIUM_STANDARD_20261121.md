@@ -87,3 +87,9 @@ Rujukan visual muktamad: RPH_Matematik_T2_PdP001_Refleksi_Baris_Baharu.docx dan 
 - Word ialah induk; PDF dihasilkan terus daripada Word. Pelihara isi yang sudah disahkan; jangan audit akademik semula semata-mata untuk pembetulan susun atur. Selesaikan secara batch besar KSSR SK Tahun 2–6, RPH biasa dan 5P. Jangan ubah lagi reka bentuk diluluskan tanpa arahan pemilik.
 
 Status: contoh tempatan diluluskan; integrasi dan penerbitan sebenar masih memerlukan pengesahan. Tiada kelulusan produksi palsu.
+
+### Penulisan standard dan kriteria kejayaan — arahan pemilik 1 Disember 2026
+
+- Dalam sel berlabel Standard Kandungan dan Standard Pembelajaran, papar kod dan deskripsi penuh sahaja. Jangan ulang awalan `SK` atau `SP`; jangan buang kod, pecahan atau deskripsi.
+- Kriteria kejayaan mestilah ayat jelas, boleh diukur dan berkaitan tugasan sebenar. Jangan papar `Sasaran 3/4` sahaja. Contoh PdP 001 Matematik Tahun 4: `Murid menjawab sekurang-kurangnya 3 daripada 4 soalan berkaitan nilai nombor dengan betul.` Pentaksiran menggunakan `Sekurang-kurangnya 3 daripada 4 jawapan betul.` Kekalkan sasaran asal yang disahkan; jika tiada, semak tugasan sebenar dan jangan reka bilangan. Terpakai pada RPH biasa dan 5P. Jangan ubah format lain.
+- Contoh Tahun 4 PdP 001 telah dibetulkan secara tempatan dan dirender satu halaman; belum menjadi pengesahan produksi.
