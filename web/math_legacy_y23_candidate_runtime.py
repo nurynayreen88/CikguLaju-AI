@@ -388,12 +388,397 @@ Y2_NUMBER_SUPPORT = {
         "pak21": "Padanan kad: terangkan model pecahan.",
         "pemulihan": "Warnakan dua daripada lima petak.",
         "pengayaan": "Bina dua pecahan dengan penyebut 9."
+    },
+    "MT2-PDP-057": {
+        "title": "Tulis Pecahan",
+        "emk": "Bahasa: eja nama pecahan.",
+        "pak21": "Pasangan bertukar model berlorek.",
+        "pemulihan": "Padankan satu perlima dengan 1/5.",
+        "pengayaan": "Wakili 3/5 pada dua model."
+    },
+    "MT2-PDP-058": {
+        "title": "Tulis Pecahan",
+        "emk": "Bahasa: sebut pengangka dan penyebut.",
+        "pak21": "Semak kad angka dan perkataan rakan.",
+        "pemulihan": "Lorek 4/7 pada jalur tujuh petak.",
+        "pengayaan": "Terangkan beza 2/6 dengan 6/2."
+    },
+    "MT2-PDP-059": {
+        "title": "Banding Pecahan",
+        "emk": "Nilai murni: gunakan model sama saiz.",
+        "pak21": "Pasangan tindihkan jalur pecahan.",
+        "pemulihan": "Banding 1/3 dengan 1/4.",
+        "pengayaan": "Cari pecahan antara 2/7 dengan 5/7."
+    },
+    "MT2-PDP-060": {
+        "title": "Banding Pecahan",
+        "emk": "Nilai murni: semak sebelum memilih.",
+        "pak21": "Pasangan pertahan satu perbandingan.",
+        "pemulihan": "Banding 2/4 dengan 3/4 pada jalur.",
+        "pengayaan": "Buktikan 2/3 kurang daripada 5/6."
+    },
+    "MT2-PDP-061": {
+        "title": "Tukar Pecahan Kepada Perpuluhan",
+        "emk": "Bahasa: sebut titik perpuluhan.",
+        "pak21": "Rakan semak kedudukan pada garis nombor.",
+        "pemulihan": "Lorek 3/10 dan padankan dengan 0.3.",
+        "pengayaan": "Cipta tiga tanda antara sifar dengan satu."
+    },
+    "MT2-PDP-062": {
+        "title": "Tukar Pecahan Kepada Perpuluhan",
+        "emk": "Nilai murni: teliti menanda titik.",
+        "pak21": "Padanan kad secara bergilir.",
+        "pemulihan": "Padankan 7/10 dengan 0.7.",
+        "pengayaan": "Lukis dua model bagi 0.8."
+    },
+    "MT2-PDP-063": {
+        "title": "Banding Perpuluhan",
+        "emk": "Nilai murni: semak kedudukan dengan teliti.",
+        "pak21": "Pasangan terangkan susunan kad.",
+        "pemulihan": "Letakkan 0.2 dan 0.6 pada garis nombor.",
+        "pengayaan": "Cari semua nilai persepuluh antara 0.2 dan 0.8."
+    },
+    "MT2-PDP-064": {
+        "title": "Banding Pecahan dan Perpuluhan",
+        "emk": "Nilai murni: semak kedua-dua nilai dahulu.",
+        "pak21": "Rakan semak penukaran sebelum simbol.",
+        "pemulihan": "Padankan 4/10 dengan 0.4.",
+        "pengayaan": "Bina pasangan dengan nilai sama dalam dua bentuk."
+    },
+    "MT2-PDP-065": {
+        "title": "Selesaikan",
+        "emk": "Bahasa: kenal kehendak soalan.",
+        "pak21": "Tukar model dan jelaskan jawapan.",
+        "pemulihan": "Lukis lima daripada lapan bahagian.",
+        "pengayaan": "Tulis masalah reben dengan dua nilai persepuluh."
+    },
+    "MT2-PDP-066": {
+        "title": "Selesaikan",
+        "emk": "Nilai murni: gunakan alasan yang jelas.",
+        "pak21": "Pasangan banding dua model jawapan.",
+        "pemulihan": "Tukar enam daripada sepuluh petak kepada 0.6.",
+        "pengayaan": "Lukis baki kek selepas dua bahagian 1/4 dimakan."
+    },
+    "MT2-PDP-067": {
+        "title": "Kenali Wang",
+        "emk": "Pendidikan kewangan: kenali denominasi.",
+        "pak21": "Murid uji pasangan dengan kad replika.",
+        "pemulihan": "Padankan replika RM20 dan RM50 dengan kad nilai.",
+        "pengayaan": "Bezakan RM50 daripada RM100 menggunakan lebih daripada satu ciri."
+    },
+    "MT2-PDP-068": {
+        "title": "Nilai Wang",
+        "emk": "Pendidikan kewangan: catat ringgit dan sen.",
+        "pak21": "Semak gabungan wang rakan.",
+        "pemulihan": "Bina RM20.05 dengan replika.",
+        "pengayaan": "Bina dua gabungan untuk RM20.90."
+    },
+    "MT2-PDP-069": {
+        "title": "Tambah Wang",
+        "emk": "Pendidikan kewangan: semak jumlah di kaunter.",
+        "pak21": "Pasangan banding model dan bentuk lazim.",
+        "pemulihan": "Gunakan replika untuk RM24 tambah RM35.",
+        "pengayaan": "Cipta dua harga yang berjumlah RM90."
+    },
+    "MT2-PDP-070": {
+        "title": "Tambah Wang",
+        "emk": "Pendidikan kewangan: semak catatan jumlah harga.",
+        "pak21": "Rakan semak kedudukan titik.",
+        "pemulihan": "Modelkan pertukaran 100 sen kepada RM1.",
+        "pengayaan": "Bina belian dua item yang berjumlah RM41.25."
+    },
+    "MT2-PDP-071": {
+        "title": "Tolak Wang",
+        "emk": "Pendidikan kewangan: semak baki belian.",
+        "pak21": "Semak hasil rakan melalui tambah semula.",
+        "pemulihan": "Gunakan replika untuk RM75 tolak RM28.",
+        "pengayaan": "Bina dua harga dengan beza RM47."
+    },
+    "MT2-PDP-072": {
+        "title": "Tolak Wang",
+        "emk": "Pendidikan kewangan: semak baki dengan harga.",
+        "pak21": "Pasangan banding bentuk lazim dan semakan tambah.",
+        "pemulihan": "Modelkan RM1 menjadi 100 sen.",
+        "pengayaan": "Bina situasi belian dengan baki RM54.45."
+    },
+    "MT2-PDP-073": {
+        "title": "Darab Wang",
+        "emk": "Pendidikan kewangan: kira kos berbilang unit.",
+        "pak21": "Pasangan banding darab dan tambah berulang.",
+        "pemulihan": "Susun empat kad bernilai RM12.",
+        "pengayaan": "Bina dua cara memperoleh jumlah RM48."
+    },
+    "MT2-PDP-074": {
+        "title": "Bahagi Wang",
+        "emk": "Pendidikan kewangan: agih wang secara adil.",
+        "pak21": "Pasangan uji hasil dengan darab.",
+        "pemulihan": "Agih RM48 kepada empat kumpulan.",
+        "pengayaan": "Bina cerita agihan dengan bahagian RM12."
+    },
+    "MT2-PDP-075": {
+        "title": "Celik Wang Selesaikan",
+        "emk": "Pendidikan kewangan: dahulukan simpanan.",
+        "pak21": "Pasangan beri maklum balas belanjawan.",
+        "pemulihan": "Asing RM60 kepada simpanan dan belanja.",
+        "pengayaan": "Bina dua pelan dengan simpanan berbeza."
+    },
+    "MT2-PDP-076": {
+        "title": "Selesaikan Santai Minda",
+        "emk": "Pendidikan kewangan: banding harga sebelum membeli.",
+        "pak21": "Kumpulan terangkan operasi pilihan.",
+        "pemulihan": "Bina RM23 menggunakan wang mainan.",
+        "pengayaan": "Tulis satu masalah harga yang melibatkan dua operasi."
+    },
+    "MT2-PDP-077": {
+        "title": "Kenali Minit",
+        "emk": "Nilai murni: teliti mengira senggatan.",
+        "pak21": "Pasangan gerakkan dan baca jarum secara bergilir.",
+        "pemulihan": "Kira lima senggatan dari angka 12.",
+        "pengayaan": "Cari dua kedudukan yang berjarak sepuluh minit."
+    },
+    "MT2-PDP-078": {
+        "title": "Sebut dan Tulis Waktu",
+        "emk": "Bahasa: sebut suku dan setengah.",
+        "pak21": "Rakan semak jarum dan angka.",
+        "pemulihan": "Modelkan pukul lima suku.",
+        "pengayaan": "Beza pukul dua suku dengan dua setengah pada model."
+    },
+    "MT2-PDP-079": {
+        "title": "Sebut dan Tulis Waktu",
+        "emk": "Bahasa: sebut minit dengan jelas.",
+        "pak21": "Pasangan tukar dan semak kad waktu.",
+        "pemulihan": "Padankan 10:05 dengan sebutannya.",
+        "pengayaan": "Cipta tiga kad waktu yang menunjukkan minit berbeza."
+    },
+    "MT2-PDP-080": {
+        "title": "Rekod Waktu",
+        "emk": "Nilai murni: hargai ketepatan masa.",
+        "pak21": "Pasangan semak turutan jadual.",
+        "pemulihan": "Susun tiga kad waktu dan aktiviti.",
+        "pengayaan": "Tambah dua aktiviti pada jadual tanpa menukar turutan."
+    },
+    "MT2-PDP-081": {
+        "title": "Perkaitan Waktu",
+        "emk": "Nilai murni: urus masa dengan teratur.",
+        "pak21": "Rakan semak padanan unit dengan model jam.",
+        "pemulihan": "Gerakkan jarum minit satu pusingan.",
+        "pengayaan": "Terangkan jumlah jam dalam dua hari."
+    },
+    "MT2-PDP-082": {
+        "title": "Selesaikan Santai Minda",
+        "emk": "Nilai murni: rancang masa dengan cermat.",
+        "pak21": "Pasangan semak waktu tamat pada jam.",
+        "pemulihan": "Tambah 20 minit dari pukul tujuh.",
+        "pengayaan": "Bina soalan waktu tamat yang melintasi angka 12."
+    },
+    "MT2-PDP-083": {
+        "title": "Kenali Unit Sentimeter dan Meter",
+        "emk": "Nilai murni: teliti menulis unit.",
+        "pak21": "Rakan jelaskan pilihan cm atau m.",
+        "pemulihan": "Kenal tanda satu sentimeter pada pembaris.",
+        "pengayaan": "Pilih unit bagi tiga objek di bilik darjah."
+    },
+    "MT2-PDP-084": {
+        "title": "Ukur Panjang Objek dan Lukis Garis Lurus",
+        "emk": "Nilai murni: ukur dengan cermat.",
+        "pak21": "Pasangan semak titik mula dan akhir.",
+        "pemulihan": "Lukis garis 6 cm dari tanda sifar.",
+        "pengayaan": "Lukis dua garis dengan beza 3 cm."
+    },
+    "MT2-PDP-085": {
+        "title": "Ukur Panjang Objek dan Lukis Garis Lurus",
+        "emk": "Nilai murni: catat unit bersama ukuran.",
+        "pak21": "Pasangan tukar peranan pengukur dan pencatat.",
+        "pemulihan": "Tanda dua titik untuk garis 8 cm.",
+        "pengayaan": "Terangkan pemilihan pita ukur bagi objek panjang."
+    },
+    "MT2-PDP-086": {
+        "title": "Anggar Panjang Objek",
+        "emk": "Nilai murni: jujur merekod anggaran awal.",
+        "pak21": "Pasangan semak anggaran dan ukuran sebenar.",
+        "pemulihan": "Anggar panjang jalur dengan rujukan 10 cm.",
+        "pengayaan": "Cari objek yang hampir satu meter."
+    },
+    "MT2-PDP-087": {
+        "title": "Kenali Unit Gram dan Kilogram",
+        "emk": "Nilai murni: teliti membaca label.",
+        "pak21": "Rakan terangkan sela pada skala.",
+        "pemulihan": "Baca skala bertanda setiap 50 g.",
+        "pengayaan": "Pilih unit sesuai untuk dua bungkusan."
+    },
+    "MT2-PDP-088": {
+        "title": "Timbang Jisim Objek",
+        "emk": "Nilai murni: semak ketepatan alat.",
+        "pak21": "Pasangan bertukar tugas timbang dan rekod.",
+        "pemulihan": "Baca tanda 200 g pada penimbang.",
+        "pengayaan": "Susun tiga objek mengikut jisim yang diukur."
+    },
+    "MT2-PDP-089": {
+        "title": "Anggar Jisim Objek",
+        "emk": "Nilai murni: jujur mencatat anggaran.",
+        "pak21": "Rakan semak sifar dan unit penimbang.",
+        "pemulihan": "Banding objek dengan rujukan 100 g.",
+        "pengayaan": "Susun empat bungkusan mengikut jisim sebenar."
+    },
+    "MT2-PDP-090": {
+        "title": "Kenali Unit Mililiter dan Liter",
+        "emk": "Nilai murni: cermat menggunakan air.",
+        "pak21": "Pasangan jelaskan perbezaan skala bekas.",
+        "pemulihan": "Baca dua senggatan pada skala 10 mL.",
+        "pengayaan": "Cadang unit untuk botol kecil dan jag besar."
+    },
+    "MT2-PDP-091": {
+        "title": "Sukat Isi Padu Cecair",
+        "emk": "Kelestarian alam: guna semula air sukatan.",
+        "pak21": "Rakan semak bacaan pada aras mata.",
+        "pemulihan": "Tuang air hingga tanda 200 mL.",
+        "pengayaan": "Dapatkan satu sukatan melalui dua tuangan."
+    },
+    "MT2-PDP-092": {
+        "title": "Sukat Isi Padu Cecair",
+        "emk": "Kelestarian alam: elakkan pembaziran air.",
+        "pak21": "Pasangan rekod setiap tuangan.",
+        "pemulihan": "Bina 2 L dengan dua sukatan 1 L.",
+        "pengayaan": "Terangkan cara menyukat 3 L dengan bekas 1 L."
+    },
+    "MT2-PDP-093": {
+        "title": "Anggar Isi Padu Cecair",
+        "emk": "Kelestarian alam: gunakan semula air.",
+        "pak21": "Pasangan banding anggaran dan bacaan sebenar.",
+        "pemulihan": "Anggar dengan rujukan 500 mL.",
+        "pengayaan": "Terangkan mengapa bekas tinggi tidak semestinya berisi lebih."
+    },
+    "MT2-PDP-094": {
+        "title": "Selesaikan",
+        "emk": "Nilai murni: semak ukuran sebelum memilih.",
+        "pak21": "Rakan jelaskan ukuran yang munasabah.",
+        "pemulihan": "Banding jalur 12 cm dengan 18 cm.",
+        "pengayaan": "Reka masalah panjang berdasarkan syarat kurang daripada 1 m."
+    },
+    "MT2-PDP-095": {
+        "title": "Selesaikan",
+        "emk": "Nilai murni: buat keputusan berdasarkan ukuran.",
+        "pak21": "Pasangan semak bacaan dan alasan.",
+        "pemulihan": "Pilih nilai jisim antara 15 kg dengan 18 kg.",
+        "pengayaan": "Cipta situasi laluan yang memerlukan semakan ketinggian."
+    },
+    "MT2-PDP-096": {
+        "title": "Santai Minda",
+        "emk": "Nilai murni: gunakan dan simpan alat dengan cermat.",
+        "pak21": "Kumpulan semak cantuman dan ukuran rakan.",
+        "pemulihan": "Padankan pembaris, penimbang dan jag dengan unit.",
+        "pengayaan": "Sediakan tiga stesen dengan ukuran sebenar untuk disemak."
+    },
+    "MT2-PDP-097": {
+        "title": "Kenal Pasti Bentuk 3D",
+        "emk": "Bahasa: gunakan nama bentuk yang tepat.",
+        "pak21": "Pasangan beri petunjuk bentuk kepada rakan.",
+        "pemulihan": "Padankan silinder dengan model yang sepadan.",
+        "pengayaan": "Cari objek sekeliling yang menyerupai piramid atau kon."
+    },
+    "MT2-PDP-098": {
+        "title": "Kenal Pasti Bentuk 3D",
+        "emk": "Nilai murni: periksa semua permukaan dengan teliti.",
+        "pak21": "Pasangan banding ciri dua model.",
+        "pemulihan": "Banding permukaan kubus dan silinder.",
+        "pengayaan": "Kelaskan model dengan dua cara menggunakan ciri berbeza."
+    },
+    "MT2-PDP-099": {
+        "title": "Kenal Pasti Bentuk Asas",
+        "emk": "Bahasa: namakan bentuk asas dengan tepat.",
+        "pak21": "Tukar kad model dan padankan permukaannya.",
+        "pemulihan": "Tekap tapak silinder untuk mendapatkan bulatan.",
+        "pengayaan": "Kenal pasti bentuk asas pada model piramid."
+    },
+    "MT2-PDP-100": {
+        "title": "Kenali Bentangan Bentuk 3D",
+        "emk": "Kreativiti: uji susunan petak yang berbeza.",
+        "pak21": "Pasangan ramal lipatan dan buktikan dengan model.",
+        "pemulihan": "Lipat satu bentangan kubus yang ditandakan.",
+        "pengayaan": "Ubah kedudukan satu petak dan uji semula."
+    },
+    "MT2-PDP-101": {
+        "title": "Kenali Bentangan Bentuk 3D",
+        "emk": "Kreativiti: bina model daripada bentuk asas.",
+        "pak21": "Rakan semak padanan tapak dan permukaan sisi.",
+        "pemulihan": "Padankan tapak piramid dengan segi empat sama.",
+        "pengayaan": "Banding peranan sektor dan bulatan pada bentangan kon."
+    },
+    "MT2-PDP-102": {
+        "title": "Kenali Bentangan Bentuk 3D",
+        "emk": "Kreativiti: cantum bentuk asas dengan tepat.",
+        "pak21": "Bincang bentangan yang sepadan sebelum mencantum.",
+        "pemulihan": "Padankan dua bulatan dan satu segi empat tepat.",
+        "pengayaan": "Lakar bentangan silinder dengan dua bulatan yang sepadan."
+    },
+    "MT2-PDP-103": {
+        "title": "Kenal Pasti Bentuk 2D",
+        "emk": "Bahasa: bezakan sisi lurus dengan sisi melengkung.",
+        "pak21": "Pasangan beri petunjuk berdasarkan ciri.",
+        "pemulihan": "Jejak sisi dan bucu pada segi tiga.",
+        "pengayaan": "Bina teka bentuk menggunakan dua ciri."
+    },
+    "MT2-PDP-104": {
+        "title": "Lukis Bentuk 2D",
+        "emk": "Kreativiti: pilih alat mengikut bentuk.",
+        "pak21": "Rakan semak sisi dan bucu pada lukisan.",
+        "pemulihan": "Lukis segi empat sama pada petak.",
+        "pengayaan": "Lukis dua segi empat tepat dengan saiz berbeza."
+    },
+    "MT2-PDP-105": {
+        "title": "Selesaikan",
+        "emk": "Bahasa: berikan alasan menggunakan ciri.",
+        "pak21": "Tukar teka bentuk antara pasangan.",
+        "pemulihan": "Padankan enam muka segi empat sama dengan kubus.",
+        "pengayaan": "Tulis petunjuk yang membezakan bulatan dan silinder."
+    },
+    "MT2-PDP-106": {
+        "title": "Santai Minda",
+        "emk": "Kreativiti: bina model yang boleh berdiri.",
+        "pak21": "Rakan semak lipatan sebelum dilekatkan.",
+        "pemulihan": "Lipat bentangan bertanda dengan bantuan.",
+        "pengayaan": "Bina model kedua dan bandingkan cirinya."
+    },
+    "MT2-PDP-107": {
+        "title": "Cara Kumpul Data",
+        "emk": "Nilai murni: rekod setiap respons secara jujur.",
+        "pak21": "Rakan semak jumlah daripada senarai respons.",
+        "pemulihan": "Kumpulkan lima gundal dengan betul.",
+        "pengayaan": "Bina jadual kekerapan daripada data baharu."
+    },
+    "MT2-PDP-108": {
+        "title": "Kenali Carta Palang",
+        "emk": "Nilai murni: baca skala dengan teliti.",
+        "pak21": "Pasangan semak bacaan palang antara orientasi.",
+        "pemulihan": "Jejak palang ke tanda skala yang tepat.",
+        "pengayaan": "Lakar carta mengufuk bagi data mencancang."
+    },
+    "MT2-PDP-109": {
+        "title": "Kenali Carta Palang",
+        "emk": "Nilai murni: gunakan data untuk menyokong jawapan.",
+        "pak21": "Rakan semak kategori yang dipilih.",
+        "pemulihan": "Jejak nilai palang B dan D pada skala.",
+        "pengayaan": "Kira beza kategori tertinggi dengan terendah."
+    },
+    "MT2-PDP-110": {
+        "title": "Selesaikan",
+        "emk": "Nilai murni: terima keputusan seri apabila data sama.",
+        "pak21": "Pasangan tunjuk dua palang sama tinggi.",
+        "pemulihan": "Padankan dua kategori yang berkongsi nilai enam.",
+        "pengayaan": "Bina soalan yang mempunyai dua kategori sebagai jawapan."
+    },
+    "MT2-PDP-111": {
+        "title": "Santai Minda",
+        "emk": "Nilai murni: rekod satu undi bagi setiap murid.",
+        "pak21": "Kumpulan kongsi tugas mengumpul dan menyemak data.",
+        "pemulihan": "Kira semula gundal menggunakan kad nama.",
+        "pengayaan": "Paparkan hasil tinjauan sebagai carta palang."
     }
 }
 
 
 def revised_support(rows, edit):
-    """Twelve authored additions based on the actual reviewed lesson activities."""
+    """Differentiate support using the selected lesson activities."""
     support=Y2_NUMBER_SUPPORT.get(edit['lesson_id'])
     if support is None:
         return {}
@@ -417,7 +802,7 @@ def full_standard_rows(root, year, pairs):
         result[label]="; ".join(c+" "+register[kind][c] for c in codes)
     return result
 
-# Hand-authored detailed activity sample, retaining existing lesson objectives,
+# Lesson-specific activities retain the selected objectives,
 # task numbers, textbook references and the original premium layout.
 Y2_DETAILED_ACTIVITIES = {
     "MT2-PDP-001": [
@@ -851,6 +1236,446 @@ Y2_DETAILED_ACTIVITIES = {
         "Pasangan bermain padanan kad model dan kad pecahan menggunakan cakera serta jalur petak. Mereka banding 1/7 dan 4/7, menerangkan persamaan penyebut serta perbezaan pengangka. Guru membimbing murid membaca pecahan.",
         "Pentaksiran lima model",
         "Murid sebut pecahan bagi model satu daripada tiga, satu daripada lapan, dua daripada lima, lima daripada sembilan dan tujuh daripada sepuluh. Guru semak (1/3; 1/8; 2/5; 5/9; 7/10) serta sebutan; rekod 4/5."
+    ],
+    "MT2-PDP-057": [
+        "Tulis simbol dan perkataan",
+        "Guru modelkan satu pertiga dan dua perempat, tulis angka serta perkataan; murid namakan pengangka dan penyebut.",
+        "Padankan angka dengan lorekan",
+        "Pasangan pilih kad 3/5 dan dua pertujuh, tulis bentuk sepadan serta lorek pada jalur sama besar.",
+        "Tulis dan lorek lima pecahan",
+        "Murid tulis pecahan bagi 1 daripada 6 dan 4 daripada 9 petak, tulis dua perlapan dalam angka dan 5/7 dalam perkataan, lorek (3/10). Guru semak 1/6; 4/9; 2/8;lima pertujuh;lorekan."
+    ],
+    "MT2-PDP-058": [
+        "Eja pecahan daripada simbol",
+        "Guru bimbing murid menulis 2/3 sebagai dua pertiga dan empat perlima sebagai 4/5; semak ejaan.",
+        "Bina kad pecahan dua hala",
+        "Pasangan bina dua model pecahan daripada petak sama besar dan bertukar kad soalan.",
+        "Tukar enam perwakilan pecahan",
+        "Murid tulis 1/5 dan 7/10 dalam perkataan; tiga perlapan dan lima persembilan dalam angka; lorek 4/7 dan tulis pecahan bagi 2 daripada 6 petak. Kunci: satu perlima;tujuh persepuluh;3/8; 5/9; 4/7; 2/6."
+    ],
+    "MT2-PDP-059": [
+        "Banding jalur sama penyebut",
+        "Guru banding 2/5 dengan 4/5 dan 3/6 dengan 5/6 melalui jalur sama panjang.",
+        "Uji saiz pecahan unit",
+        "Pasangan lipat dua jalur kepada 3 dan 4 bahagian sama besar; banding 1/3 dengan 1/4 dan bincang sebab.",
+        "Buktikan lima perbandingan",
+        "Murid pilih pecahan lebih besar: 2/7 atau 5/7; 4/9 atau 3/9; 1/2 atau 1/6; 1/5 atau 1/8; 6/10 atau (7/10). Kunci: 5/7; 4/9; 1/2; 1/5; 7/10."
+    ],
+    "MT2-PDP-060": [
+        "Tindihkan jalur pecahan",
+        "Guru tindihkan jalur 1/2 dan 1/10, kemudian banding 2/3 dengan 5/6.",
+        "Banding model berlainan penyebut",
+        "Pasangan bina dan banding model 3/8 dengan 3/4 dan 2/6 dengan 4/6.",
+        "Pilih dan jelaskan pecahan lebih besar",
+        "Murid pilih nilai lebih besar: 1/8 atau 1/3; 2/4 atau 3/4; 2/5 atau 4/5; 1/2 atau 3/8; 2/3 atau (5/6). Kunci: 1/3; 3/4; 4/5; 1/2; 5/6."
+    ],
+    "MT2-PDP-061": [
+        "Dari satu persepuluh ke perpuluhan",
+        "Guru padankan 1/10 dengan 0.1; murid baca sifar perpuluhan satu dan kenal titik perpuluhan.",
+        "Lorek dan tanda pada garis nombor",
+        "Pasangan lorek 4/10 dan 9/10, tulis 0.4 dan 0.9 serta letakkan pada garis 0 hingga 1.",
+        "Semak enam perwakilan persepuluh",
+        "Murid tukar 3/10 dan 7/10; sebut 0.5; tulis sifar perpuluhan dua; lorek 0.6; tanda 0.8 pada garis nombor. Kunci: 0.3; 0.7;sifar perpuluhan lima;0.2; 6 petak;0.8."
+    ],
+    "MT2-PDP-062": [
+        "Baca nilai daripada petak",
+        "Guru modelkan cara memperoleh 0.7 daripada tujuh petak daripada sepuluh; murid sebut nilai.",
+        "Padankan model dengan kad nilai",
+        "Pasangan pilih model yang sepadan dengan 0.3 dan 0.8; tukar kepada kad pecahan persepuluh.",
+        "Tukar pecahan persepuluh",
+        "Murid tukar 2/10 dan 9/10 kepada perpuluhan; tulis sifar perpuluhan empat; sebut 0.6; pilih model 5/10 bagi 0.5; lorek (0.1). Kunci: 0.2; 0.9; 0.4;sifar perpuluhan enam;5 petak;1 petak."
+    ],
+    "MT2-PDP-063": [
+        "Banding kedudukan perpuluhan",
+        "Guru banding 0.5 dan 0.8 menggunakan jalur sama panjang dan garis nombor.",
+        "Susun kad nilai pada garis",
+        "Pasangan susun kad 0.3, 0.7, 0.1, 0.9 mengikut tertib; sebut lebih besar atau lebih kecil.",
+        "Cari nilai antara dua nombor",
+        "Murid banding 0.2 dengan 0.6; 0.9 dengan 0.4; 0.3 dengan 0.5; 0.8 dengan 0.7; nyatakan satu nombor di antara 0.4 dan (0.7). Kunci: kurang;lebih;kurang;lebih;0.5 atau 0.6."
+    ],
+    "MT2-PDP-064": [
+        "Samakan bentuk nilai",
+        "Murid padankan 4/10 dengan 0.4 menggunakan jalur sepuluh petak; guru banding 4/10 dengan 0.7.",
+        "Banding pasangan kad campuran",
+        "Pasangan lorek dua jalur untuk membanding 6/10 dengan 0.2 dan 2/10 dengan 0.2.",
+        "Pilih simbol kurang, lebih atau sama",
+        "Murid banding 3/10 dengan 0.8, 9/10 dengan 0.4, 5/10 dengan 0.5, 1/10 dengan (0.2). Kunci: <, >, =, <."
+    ],
+    "MT2-PDP-065": [
+        "Lukis model masalah",
+        "Guru modelkan empat daripada lapan bahagian kek dan banding 1/4 dengan 1/6 menggunakan jalur.",
+        "Buktikan pecahan dengan jalur",
+        "Pasangan tentukan perpuluhan bagi enam daripada sepuluh petak berwarna dan banding panjang reben 0.4 m dengan 0.7 m.",
+        "Selesaikan empat situasi",
+        "Murid jawab: 5 daripada 8 keping coklat dimakan; banding 1/3 dengan 1/5 daripada kek sama saiz; 9 daripada 10 petak dicat; pilih reben 0.3 m atau 0.8 m yang lebih panjang. Kunci: 5/8; 1/3; 0.9; 0.8 m."
+    ],
+    "MT2-PDP-066": [
+        "Cari bahagian dan keseluruhan",
+        "Guru bimbing murid lukis model bagi 5 daripada 8 bahagian coklat dan bahagian yang belum dimakan.",
+        "Pilih perwakilan bagi cerita",
+        "Kumpulan tiga orang bermain memori dengan kad 1/10 hingga 9/10 dan perpuluhan sepadan; setiap padanan perlu diterangkan.",
+        "Selesaikan lima masalah bergambar",
+        "Murid selesaikan: 3 daripada 7 bahagian dicat; 6 daripada 10 petak biru dalam perpuluhan; pilih 0.7 atau 0.4 yang lebih besar; padankan 8/10; bagi dua orang yang masing-masing makan 1/4 kek sama, adakah kek habis? Kunci: 3/7; 0.6; 0.7; 0.8;tidak, separuh masih ada melalui model."
+    ],
+    "MT2-PDP-067": [
+        "Kenali ciri wang kertas",
+        "Guru tunjuk replika RM20, RM50 dan RM100; murid perhatikan angka nilai, warna dan saiz.",
+        "Asing dan namakan denominasi",
+        "Pasangan padankan tiga replika dengan kad nilai dan terangkan satu persamaan serta perbezaan.",
+        "Cam tiga nilai wang kertas",
+        "Murid padankan tiga replika RM20, RM50 dan RM100 yang disusun rawak dengan kad nilai. Nyatakan satu ciri yang membezakan dua replika. Guru semak tiga padanan dan satu ciri berdasarkan replika."
+    ],
+    "MT2-PDP-068": [
+        "Gabungkan ringgit dan sen",
+        "Guru modelkan RM20 bersama 90 sen sebagai RM20.90; tegaskan 5 sen ditulis RM0.05.",
+        "Bina nilai wang setara",
+        "Pasangan bentuk RM36.50 dan RM80.05 dengan wang mainan; tukar satu gabungan kepada gabungan setara.",
+        "Rekod empat set wang",
+        "Murid kira RM20+RM10+50 sen; RM50+RM20+20 sen+5 sen; RM10+RM5+5 sen; RM50+(RM50). Kunci: RM30.50, RM70.25, RM15.05, (RM100.00). Tunjuk satu gabungan lain."
+    ],
+    "MT2-PDP-069": [
+        "Tambah nilai wang bulat",
+        "Guru modelkan RM24+RM35=RM59 menggunakan replika dan bentuk lazim.",
+        "Kira jumlah belian",
+        "Pasangan selesaikan RM18+RM26 dan RM37+RM42; semak jumlah melalui replika.",
+        "Semak empat hasil tambah wang",
+        "Murid jawab RM15+RM23, RM28+RM34, RM46+RM27, RM55+(RM45). Kunci: RM38, RM62, RM73, RM100."
+    ],
+    "MT2-PDP-070": [
+        "Susun titik dan kumpul semula sen",
+        "Guru modelkan RM16.75+RM24.50=RM41.25; murid susun titik perpuluhan dan kumpul 100 sen menjadi RM1.",
+        "Kira jumlah dua kad harga",
+        "Pasangan kira RM25.40+RM14.85 dan RM32.60+RM18.75; semak dengan replika wang.",
+        "Tambah wang dengan ringgit dan sen",
+        "Murid jawab RM10.50+RM15.25, RM28.75+RM12.40, RM35.90+RM20.15, RM45.50+(RM54.50). Kunci: RM25.75, RM41.15, RM56.05, RM100."
+    ],
+    "MT2-PDP-071": [
+        "Tukar wang untuk menolak",
+        "Guru modelkan RM75−RM28=RM47 dengan pertukaran dan bentuk lazim.",
+        "Kira beza harga dan baki",
+        "Pasangan kira RM60−RM24 dan RM85−RM37; semak melalui tambah.",
+        "Semak empat penolakan wang",
+        "Murid jawab RM40−RM15, RM65−RM29, RM90−RM48, RM100−(RM57). Kunci: RM25, RM36, RM42, RM43."
+    ],
+    "MT2-PDP-072": [
+        "Tukar satu ringgit kepada sen",
+        "Guru modelkan RM80.20−RM25.75=RM54.45 dengan pertukaran RM1 kepada 100 sen.",
+        "Buktikan baki melalui operasi songsang",
+        "Pasangan kira baki RM70−RM18.65 dan RM90.50−RM35.80; semak melalui tambah.",
+        "Tolak wang hingga nilai sen",
+        "Murid jawab RM60−RM12.35, RM75.50−RM20.85, RM100−RM36.75, RM95.20−(RM28.45). Kunci: RM47.65, RM54.65, RM63.25, RM66.75."
+    ],
+    "MT2-PDP-073": [
+        "Darab harga barang yang sama",
+        "Guru modelkan 4×RM12=RM48 melalui tambah berulang.",
+        "Bina kumpulan harga seragam",
+        "Pasangan kira harga 3 buku RM15 setiap satu dan 10 pen RM8 setiap satu.",
+        "Semak empat hasil darab wang",
+        "Murid jawab 4×RM7, 6×RM9, 5×RM12, 10×(RM9). Kunci: RM28,RM54,RM60,RM90."
+    ],
+    "MT2-PDP-074": [
+        "Agihkan wang sama rata",
+        "Guru modelkan RM48÷4=RM12 dengan replika; semak dengan darab.",
+        "Semak bahagian dengan darab",
+        "Pasangan agihkan RM35 kepada 5 murid dan RM80 kepada 10 murid.",
+        "Semak empat hasil bahagi wang",
+        "Murid jawab RM24÷3,RM40÷5,RM56÷7,RM90÷(10). Kunci: RM8,RM8,RM8,RM9."
+    ],
+    "MT2-PDP-075": [
+        "Asingkan simpanan dan belanja",
+        "Guru modelkan pelan RM100: simpan RM50, buku RM30, makanan (RM20). Murid semak jumlah.",
+        "Uji pelan kewangan mudah",
+        "Pasangan kira simpanan RM24.50+RM35.70 dan baki RM80 selepas membeli barang RM32.50 dan RM15.",
+        "Nilai pelan dan baki wang",
+        "Murid rancang penggunaan RM60 dengan simpanan sekurang-kurangnya RM20; kira RM12.50+RM23.80, RM90−RM27.50 dan RM100−RM45−(RM18). Kunci: RM36.30; RM62.50; RM37."
+    ],
+    "MT2-PDP-076": [
+        "Pilih operasi mengikut belian",
+        "Guru modelkan 5×RM8 dan RM36÷4 dengan wang mainan; semak operasi songsang.",
+        "Baca brosur dan bandingkan harga",
+        "Kumpulan pilih barang daripada brosur: buku RM7, pensel RM2, beg RM25; cari jumlah kurang RM10 dan beza melebihi RM12.",
+        "Selesaikan lima tugasan wang",
+        "Murid jawab RM18.50+RM32; RM50−RM16.80; 4×RM9; RM42÷6; gabungan wang tepat (RM23). Kunci: RM50.50; RM33.20; RM36; RM7;contoh RM20+RM2+RM1."
+    ],
+    "MT2-PDP-077": [
+        "Baca senggatan minit",
+        "Guru tunjuk cara mengira satu minit bagi setiap tanda kecil dan lima minit antara dua angka berturutan. Murid gerakkan jarum minit dari angka 12 pada jam model.",
+        "Gerakkan jarum pada model",
+        "Pasangan tunjuk suku jam, setengah jam dan satu pusingan penuh dengan model jam.",
+        "Kenal dan kira lima kedudukan jarum",
+        "Murid nyatakan tempoh bagi 7 senggatan, jarum bergerak dari 12 ke 8, suku jam, setengah jam dan satu pusingan penuh. Kunci: 7, 40, 15, 30, 60 minit."
+    ],
+    "MT2-PDP-078": [
+        "Sebut waktu daripada jam analog",
+        "Guru modelkan 8:05, 5:15 dan 2:30, termasuk sebutan suku dan setengah.",
+        "Padankan jarum dengan angka",
+        "Pasangan bergilir menyebut waktu model dan menulis bentuk angka; semak kedudukan kedua-dua jarum.",
+        "Baca dan tulis lima waktu",
+        "Murid sebut waktu pada model 7:10 dan 4:45; tulis pukul enam dua puluh, pukul sembilan suku dan pukul tiga setengah. Kunci: 7:10; 4:45; 6:20; 9:15; 3:30."
+    ],
+    "MT2-PDP-079": [
+        "Tukar paparan jam kepada perkataan",
+        "Guru padankan jam analog 11:20, 2:15 dan 6:50 dengan kad digital serta perkataan.",
+        "Bina padanan tiga bentuk waktu",
+        "Pasangan bermain kad padanan, bergilir menetapkan model dan menyebut waktu.",
+        "Tukar enam waktu secara individu",
+        "Murid tulis 8:35, 10:05 dan 3:30 dalam perkataan; tulis pukul empat suku, tujuh lima puluh dan dua dua puluh lima dalam angka. Kunci: 4:15; 7:50; 2:25 bagi tiga terakhir."
+    ],
+    "MT2-PDP-080": [
+        "Rekod waktu dalam jadual",
+        "Guru modelkan jadual hari sukan: 8:00 pagi senaman, 9:15 pagi larian, 12:00 tengah hari makan.",
+        "Susun kad mengikut turutan",
+        "Pasangan susun kad aktiviti hari keluarga mengikut masa dan lengkapkan jadual dua lajur.",
+        "Bina jadual lima peristiwa",
+        "Murid rekod lima kad: 7:30 pagi sarapan;8:45 pagi permainan;10:10 pagi rehat;12:15 tengah hari makan;3:20 petang melukis. Semak waktu, aktiviti dan urutan."
+    ],
+    "MT2-PDP-081": [
+        "Hubungkan minit, jam dan hari",
+        "Guru gerakkan jarum minit satu pusingan untuk menunjukkan 60 minit bersamaan satu jam. Pada jam 12 jam, guru tunjuk dua pusingan jarum jam untuk mewakili 24 jam, iaitu satu hari.",
+        "Padan satu hari dengan dua pusingan",
+        "Pasangan padankan kad 1 hari, 24 jam, 1 jam dan 60 minit serta jelaskan padanan.",
+        "Uji empat hubungan masa",
+        "Murid lengkapkan 1 hari=__ jam, 1 jam=__ minit, 24 jam=__ hari, 60 minit=__ jam. Kunci: 24, 60, 1, 1."
+    ],
+    "MT2-PDP-082": [
+        "Gerakkan jarum mengikut tempoh",
+        "Guru modelkan 8:00+25 minit dan 2:00+1 jam menggunakan gerakan jarum.",
+        "Tentukan waktu tamat secara berpasangan",
+        "Pasangan bergilir membaca kad waktu mula serta menggerakkan jarum mengikut tempoh diberikan.",
+        "Selesaikan masalah waktu dan tempoh",
+        "Murid jawab: mula 7:00, selepas 20 minit; mula 3:00, selepas 1 jam; 1 jam berapa minit; pukul lima suku dalam angka; 9:30 pagi dalam perkataan. Kunci: 7:20; 4:00; 60; 5:15;pukul sembilan setengah pagi."
+    ],
+    "MT2-PDP-083": [
+        "Baca simbol dan skala panjang",
+        "Guru tunjuk tanda sentimeter pada pembaris dan pita ukur. Murid ukur jarak antara dua tanda sentimeter berturutan dan padankan tanda 100 cm dengan satu meter.",
+        "Pilih unit untuk objek",
+        "Pasangan pilih cm atau m untuk panjang objek dan padankan kad perkataan dengan simbol.",
+        "Semak simbol, unit dan senggatan",
+        "Murid tulis simbol bagi 12 sentimeter dan 3 meter, nyatakan panjang antara senggatan 0 dan 1 pada pembaris, pilih unit panjang pensel dan panjang padang. Kunci: 12 cm,3 m,1 cm,cm,m."
+    ],
+    "MT2-PDP-084": [
+        "Mula mengukur pada sifar",
+        "Guru modelkan mengukur jalur 8 cm bermula pada sifar dan melukis garis 6 cm.",
+        "Ukur jalur dan lukis garis",
+        "Pasangan ukur dua jalur tanpa label yang guru sediakan sepanjang 5 cm dan 12 cm; semak bacaan.",
+        "Semak empat ukuran dan lukisan",
+        "Murid ukur jalur 7 cm dan 10 cm yang disediakan tanpa label, kemudian lukis garis 4 cm dan 9 cm. Guru semak empat panjang."
+    ],
+    "MT2-PDP-085": [
+        "Pilih alat untuk panjang berbeza",
+        "Guru ukur meja dalam cm dan tali dalam m; tunjuk cara menanda dua titik dari sifar lalu menyambungnya.",
+        "Uji ukuran dalam cm dan m",
+        "Pasangan ukur tali tanpa label dan lukis garis 1 m pada kertas gulung dengan pembaris meter.",
+        "Ukur dan lukis empat panjang",
+        "Murid ukur dua jalur tanpa label sepanjang 25 cm dan 2 m; lukis garis 15 cm pada kertas dan 1 m pada kertas gulung. Guru semak empat hasil."
+    ],
+    "MT2-PDP-086": [
+        "Anggar melalui objek rujukan",
+        "Guru ukur pensel rujukan 10 cm dan pembaris 1 m; murid anggar panjang jalur dan tali tanpa label.",
+        "Ukur untuk menyemak anggaran",
+        "Pasangan anggar panjang buku dan jarak dua tanda berpandukan rujukan; ukur dan bincangkan perbezaan.",
+        "Banding empat anggaran dan ukuran",
+        "Guru sediakan jalur 8 cm dan 16 cm serta tali 2 m dan 3 m tanpa label. Murid catat anggaran sebelum mengukur, rekod bacaan sebenar dan bandingkan. Guru semak anggaran berpandukan rujukan dan bacaan tepat."
+    ],
+    "MT2-PDP-087": [
+        "Kenali gram dan kilogram",
+        "Guru perkenal g dan kg menggunakan label bungkusan; tunjuk penimbang dengan senggatan 50 g dan 100 g.",
+        "Baca beza antara senggatan",
+        "Pasangan baca nilai setiap senggatan pada dua skala yang disediakan dan padankan unit dengan objek.",
+        "Semak lima nilai dan unit jisim",
+        "Murid tulis 120 gram dan 3 kilogram menggunakan simbol; pilih unit bagi klip kertas dan beg beras; baca nilai satu senggatan pada skala 0, 50, 100, 150 g. Kunci: 120 g,3 kg,g,kg,50 g."
+    ],
+    "MT2-PDP-088": [
+        "Sifar dan baca penimbang",
+        "Guru modelkan menimbang bungkusan dan membaca jisim 200 g; murid menyebut unit.",
+        "Timbang bungkusan bergilir",
+        "Pasangan timbang dua bungkusan tanpa label yang disediakan seberat 300 g dan 1 kg.",
+        "Rekod empat bacaan jisim",
+        "Guru sediakan bungkusan tanpa label 100 g, 500 g, 1 kg dan 2 kg. Murid timbang, catat bacaan dan unit; guru semak menggunakan jisim rujukan."
+    ],
+    "MT2-PDP-089": [
+        "Guna objek rujukan jisim",
+        "Guru tunjuk cara menimbang objek rujukan 100 g dan 1 kg; murid anggar jisim objek lain sebelum menimbang.",
+        "Anggar dahulu, timbang kemudian",
+        "Pasangan anggar jisim dua objek menggunakan rujukan, timbang selepas memastikan penimbang pada sifar, rekod anggaran dan bacaan sebenar.",
+        "Banding anggaran dan jisim sebenar",
+        "Murid anggar dan timbang empat bungkusan tanpa label (200 g, 450 g, 1 kg dan 2 kg). Catat anggaran dan bacaan, kemudian bandingkan kedua-duanya. Guru semak bacaan, unit dan perbandingan bagi empat bungkusan."
+    ],
+    "MT2-PDP-090": [
+        "Kenal simbol mL dan L",
+        "Guru tunjuk bikar bertanda 20 mL setiap senggatan dan silinder bertanda 10 mL setiap senggatan; murid kenal pasti simbol mL dan L.",
+        "Banding senggatan pada dua bekas",
+        "Pasangan baca nilai senggatan dan padankan unit dengan bekas dalam kehidupan harian.",
+        "Semak unit dan nilai skala",
+        "Murid tulis 200 mililiter dan 4 liter menggunakan simbol, pilih unit untuk ubat cecair dan baldi air, nyatakan nilai satu senggatan pada skala 0, 20, 40, 60 mL. Kunci: 200 mL,4 L,mL,L,20 mL."
+    ],
+    "MT2-PDP-091": [
+        "Baca paras air pada aras mata",
+        "Guru modelkan menuang air hingga tanda 200 mL; murid baca pada aras mata.",
+        "Sukat air mengikut tanda mL",
+        "Pasangan sukat 100 mL dan 300 mL menggunakan jag bertanda.",
+        "Semak empat sukatan dalam mL",
+        "Murid sukat 50 mL, 150 mL, 250 mL dan 400 mL menggunakan alat yang mempunyai tanda sepadan. Guru semak setiap bacaan."
+    ],
+    "MT2-PDP-092": [
+        "Bina sukatan liter daripada unit 1 L",
+        "Guru modelkan sukatan 2 L dengan dua tuangan 1 L ke dalam bekas bertanda.",
+        "Tuang dan rekod sukatan liter",
+        "Pasangan sukat 1 L dan 3 L dengan jag; seorang menyukat, seorang merekod.",
+        "Semak empat bacaan dalam liter",
+        "Murid sukat 1 L dan 2 L; kemudian baca dua bekas bertanda yang guru sediakan berisi 3 L dan 4 L tanpa memberitahu bacaan. Kunci: 1, 2, 3, 4 L."
+    ],
+    "MT2-PDP-093": [
+        "Banding bekas dengan sukatan rujukan",
+        "Guru banding bekas dengan rujukan 1 L dan 500 mL; murid beri anggaran sebelum menyukat.",
+        "Anggar sebelum membaca jag",
+        "Pasangan anggar dan sukat dua bekas air menggunakan jag bersenggat; catat kedua-dua nilai.",
+        "Semak empat anggaran isi padu",
+        "Murid anggar empat bekas, kemudian ukur dan catat unit sebenar. Guru sediakan aras berbeza dalam julat senggat alat dan semak bacaan serta alasan anggaran."
+    ],
+    "MT2-PDP-094": [
+        "Pilih model dan unit",
+        "Guru modelkan perbandingan panjang serta bacaan aras 15 mL pada bekas bersenggat.",
+        "Banding ukuran dengan syarat masalah",
+        "Pasangan pilih ukuran munasabah untuk kanak-kanak yang tingginya kurang daripada 90 cm dan banding dengan 1 m.",
+        "Selesaikan lima masalah ukuran",
+        "Murid pilih jalur lebih panjang antara 12 dan 18 cm; tanda 20 mL pada gambar; pilih 75 atau 95 cm bagi syarat kurang 90 cm; nyatakan 1 m dalam cm; lukis garis 7 cm. Kunci: 18 cm;20 mL;75 cm;100 cm;garis tepat."
+    ],
+    "MT2-PDP-095": [
+        "Anggar nilai antara dua ukuran",
+        "Guru modelkan jisim antara 22 kg dan 25 kg; murid cadangkan 23 atau 24 kg.",
+        "Padankan kuantiti dengan alat",
+        "Pasangan pilih bekas bagi 350 mL atau 2 L serta banding tinggi kenderaan dengan terowong.",
+        "Selesaikan lima situasi ukuran",
+        "Murid lukis garis 9 cm; pilih jisim antara 15 dan 18 kg; baca penimbang gambar 400 g; pilih bekas 1 L atau 100 mL untuk 1 L air; tentukan lori 3 m boleh melalui terowong 2 m. Kunci: 9 cm;16/17 kg;400 g;1 L;tidak."
+    ],
+    "MT2-PDP-096": [
+        "Padankan unit dengan alat",
+        "Guru modelkan cm dan m, g dan kg, mL dan L dengan pembaris, penimbang dan jag bersenggat.",
+        "Cantum kad dan semak sukatan",
+        "Pasangan cantum sembilan keping kad segi tiga mengikut ukuran dan sukatan sepadan. Ukur jalur 4 cm, timbang objek dan sukat 400 mL air.",
+        "Uji enam padanan dan ukuran",
+        "Murid padankan cm dengan sentimeter, kg dengan kilogram dan mL dengan mililiter. Ukur satu jalur, timbang satu objek dan sukat satu bekas cecair. Guru semak enam respons termasuk unit."
+    ],
+    "MT2-PDP-097": [
+        "Kenali bentuk melalui objek",
+        "Guru perkenal kubus, kuboid, piramid tapak segi empat sama, silinder dan kon dengan model sebenar serta huraian ciri.",
+        "Padan model dengan ciri",
+        "Pasangan padankan kad huraian muka, tapak dan bucu dengan lima model serta beri satu alasan.",
+        "Namakan bentuk daripada petunjuk",
+        "Murid namakan bentuk berdasarkan ciri: enam muka segi empat sama; enam muka segi empat tepat pada model kotak kasut; tapak segi empat sama dan empat muka segi tiga; dua tapak bulat; satu tapak bulat dan satu puncak. Kunci: kubus, kuboid, piramid tapak segi empat sama, silinder, kon."
+    ],
+    "MT2-PDP-098": [
+        "Bezakan permukaan rata dan melengkung",
+        "Guru tunjuk muka rata pada kubus, kuboid dan piramid tapak segi empat sama serta permukaan rata dan melengkung pada silinder dan kon.",
+        "Periksa serta kelaskan model",
+        "Pasangan kelaskan model berdasarkan permukaan rata sahaja atau gabungan rata dan melengkung; huraikan ciri tapak.",
+        "Kenal bentuk melalui ciri permukaan",
+        "Murid namakan bentuk bagi ciri: enam muka segi empat sama; dua muka bulat dan permukaan melengkung; satu tapak segi empat sama dan empat muka segi tiga; satu tapak bulat dan satu puncak; model kotak kasut. Kunci: kubus, silinder, piramid tapak segi empat sama, kon, kuboid."
+    ],
+    "MT2-PDP-099": [
+        "Jejak bentuk asas pada permukaan",
+        "Guru tunjuk bentuk segi empat sama pada kubus, segi empat tepat pada kuboid, segi tiga pada piramid dan bulatan pada tapak silinder.",
+        "Padankan model dengan kad bentuk",
+        "Pasangan tekap permukaan rata model dan padankan bentuk jejak.",
+        "Kenal pasti lima bentuk asas",
+        "Murid kenal bentuk pada muka kubus, muka panjang kuboid, tapak silinder, tapak kon dan muka segi tiga piramid tapak segi empat sama. Kunci: segi empat sama, segi empat tepat, bulatan, bulatan, segi tiga."
+    ],
+    "MT2-PDP-100": [
+        "Lipat enam petak menjadi kubus",
+        "Guru tunjuk bentangan enam petak: empat petak sebaris, satu di atas petak kedua dan satu di bawah petak kedua; murid lipat salinan.",
+        "Uji bentangan yang bertindih",
+        "Pasangan cuba melipat bentangan lain dan banding dengan enam petak sebaris.",
+        "Bezakan empat bentangan kubus",
+        "Murid lipat empat pola. A: empat sebaris dengan satu petak di atas dan di bawah petak kedua. B: enam sebaris. C: tiga sebaris dengan satu di atas petak pertama dan satu di bawah setiap petak kedua dan ketiga. D: blok 2×(3). Guru semak sama ada muka bertindih."
+    ],
+    "MT2-PDP-101": [
+        "Buka bentangan piramid dan kon",
+        "Guru buka piramid bertapak segi empat sama dan kon; murid kenal empat segi tiga dan satu segi empat sama, serta sektor bulatan dan satu bulatan.",
+        "Label bentuk asas bentangan",
+        "Pasangan gunting dan cantumkan dua bentangan yang disediakan; bandingkan dengan model sebenar.",
+        "Padankan empat bentangan dengan model",
+        "Guru sediakan dua bentangan piramid dan dua bentangan kon yang sah. Murid namakan bentuk bagi setiap bentangan dan sahkan melalui lipatan. Kunci: untuk kad yang guru labelkan: A dan B ialah piramid, C dan D ialah kon."
+    ],
+    "MT2-PDP-102": [
+        "Buka dua tapak dan permukaan silinder",
+        "Guru buka silinder kepada satu segi empat tepat dan dua bulatan sepadan; murid cantumkan semula.",
+        "Cantum semula bentangan daripada kad",
+        "Pasangan padankan lima kad bentangan sah kepada model dan semak bentuk asas.",
+        "Padankan lima bentangan bentuk",
+        "Murid padankan lima bentangan berlabel dengan model dan nyatakan bentuk asas silinder. Kunci: A kubus, B kuboid, C piramid tapak segi empat sama, D kon dan E silinder. Silinder mempunyai dua bulatan dan satu segi empat tepat dalam bentangannya."
+    ],
+    "MT2-PDP-103": [
+        "Kira sisi dan bucu",
+        "Guru kenalkan segi tiga, segi empat sama, segi empat tepat dan bulatan melalui kad serta bilangan sisi lurus dan bucu.",
+        "Asing kad mengikut ciri",
+        "Pasangan asingkan kad bentuk yang diputar; murid terangkan ciri yang kekal.",
+        "Namakan bentuk daripada lima kad",
+        "Murid namakan bentuk berdasarkan lima huraian: tiga sisi lurus; tiada sisi lurus atau bucu; empat sisi sama panjang dan empat sudut siku-siku; empat sudut siku-siku dengan dua pasang sisi bertentangan sama panjang tetapi bukan semua sama panjang; tiga bucu. Kunci: segi tiga, bulatan, segi empat sama, segi empat tepat, segi tiga."
+    ],
+    "MT2-PDP-104": [
+        "Pilih pembaris atau acuan",
+        "Guru modelkan segi empat sama dan segi empat tepat menggunakan pembaris serta bulatan menggunakan acuan.",
+        "Lukis bentuk mengikut ciri",
+        "Pasangan lukis segi tiga dan segi empat sama pada kertas petak; rakan semak ciri.",
+        "Semak empat lukisan bentuk",
+        "Murid lukis segi tiga, segi empat sama, segi empat tepat bukan segi empat sama dan bulatan. Guru semak bentuk tertutup, sisi dan bucu yang sesuai."
+    ],
+    "MT2-PDP-105": [
+        "Teka bentuk daripada ciri",
+        "Guru modelkan teka dan uji: enam permukaan rata sama besar ialah kubus; satu sisi melengkung ialah bulatan.",
+        "Uji petunjuk dengan model",
+        "Pasangan padankan model dan bentuk asas, termasuk dua bulatan dan satu segi empat tepat untuk silinder.",
+        "Jawab lima teka bentuk",
+        "Murid namakan bentuk bagi lima petunjuk: enam muka segi empat sama, dua tapak bulat dan permukaan melengkung, tiga sisi lurus, bentuk bulat tanpa bucu, serta bentangan dua bulatan dan satu segi empat tepat. Kunci: kubus, silinder, segi tiga, bulatan, silinder."
+    ],
+    "MT2-PDP-106": [
+        "Kenal model dan ciri permukaan",
+        "Guru tunjuk tabung silinder atau kuboid dan minta murid mengenal bentuk serta ciri permukaan.",
+        "Lipat dan lekatkan bentangan",
+        "Pasangan gunting, lipat dan cantumkan kad bentangan yang guru sediakan; hias tabung dengan pelekat.",
+        "Bentang model serta dua ciri",
+        "Murid pamer tabung dan namakan bentuk, kemudian nyatakan dua cirinya. Kunci: mengikut model: silinder mempunyai dua permukaan rata berbentuk bulatan dan satu permukaan melengkung; kuboid mempunyai enam permukaan rata dan lapan bucu."
+    ],
+    "MT2-PDP-107": [
+        "Tanda satu gundal bagi satu respons",
+        "Guru modelkan merekod satu tanda gundal bagi setiap respons, mengumpulkan lima tanda.",
+        "Kumpul dan semak data pasangan",
+        "Pasangan rekod pilihan daripada 10 kad warna yang guru sediakan; banding jumlah kad dengan jumlah gundal.",
+        "Kira empat kekerapan",
+        "Murid rekod urutan kad merah, biru, hijau, merah, kuning, biru, merah, hijau, kuning, merah, biru, merah. Kunci: merah 5, biru 3, hijau 2, kuning 2; jumlah 12."
+    ],
+    "MT2-PDP-108": [
+        "Baca carta mencancang dan mengufuk",
+        "Guru tunjuk tajuk, paksi dan skala carta palang mencancang dan mengufuk; murid banding cara membaca kedua-duanya.",
+        "Padankan kategori dan nilai palang",
+        "Pasangan baca carta mencancang buah pilihan: epal 4,pisang 6,oren 3; kemudian baca carta mengufuk yang mewakili data sama.",
+        "Tafsir empat soalan dua orientasi",
+        "Guru sediakan carta mencancang buku 7,pen 5 dan carta mengufuk pemadam 3,pembaris 4; kedua-duanya berskala satu dan berlabel. Murid nyatakan bilangan buku,beza buku dengan pen,bilangan pemadam dan jumlah pembaris dengan pemadam. Kunci: 7, 2, 3, 7."
+    ],
+    "MT2-PDP-109": [
+        "Baca tinggi palang mengikut skala",
+        "Guru tunjuk cara membaca tinggi palang bagi roti 6, biskut 3, nasi lemak 8 dan mi 5.",
+        "Banding kekerapan mengikut kategori",
+        "Pasangan bina jadual gundal bagi data permainan: wau 4, congkak 7, gasing 5; tafsir kategori.",
+        "Tafsir lima soalan carta palang",
+        "Murid baca carta rekaan buku A=4,B=7,C=2,D=(6). Jawab nilai B, nilai D, paling banyak, paling sedikit, kategori kedua tertinggi. Kunci: 7; 6; B;C;D."
+    ],
+    "MT2-PDP-110": [
+        "Baca nilai dan kesamaan palang",
+        "Guru modelkan bacaan nilai dan kategori sama banyak: Ali 5, Siti 7, Mei 5, Ravi 3.",
+        "Buktikan perbandingan kategori",
+        "Pasangan baca jadual gundal saiz kasut dengan data 28=3, 29=5, 30=7, 31=4.",
+        "Jawab lima soalan data carta",
+        "Murid jawab carta cita-cita doktor 8, polis 6, jururawat 4, tukang masak 6: nilai polis; paling diminati; paling kurang; dua kategori sama banyak; bilangan tukang masak. Kunci: 6;doktor;jururawat;polis dan tukang masak;6."
+    ],
+    "MT2-PDP-111": [
+        "Pilih satu kategori bagi setiap murid",
+        "Murid pilih satu kategori: bas, kereta, basikal atau berjalan kaki; guru modelkan gundal.",
+        "Gundal dan semak senarai respons",
+        "Kumpulan tampal satu kad nama setiap murid dan bina jadual bilangan mengikut kategori.",
+        "Tafsir empat soalan tinjauan",
+        "Murid jawab empat soalan daripada data sebenar: bilangan pengguna bas, kategori paling banyak, kategori paling sedikit dan jumlah responden. Guru semak dengan kad nama; terima kategori seri jika ada."
     ]
 }
 
@@ -908,7 +1733,62 @@ Y2_REFLECTION_TARGETS = {
     "MT2-PDP-053": "menyelesaikan masalah darab bahagi (4/5)",
     "MT2-PDP-054": "menguasai empat operasi (8/10)",
     "MT2-PDP-055": "mengenal pecahan unit (4/5)",
-    "MT2-PDP-056": "menyebut pecahan wajar (4/5)"
+    "MT2-PDP-056": "menyebut pecahan wajar (4/5)",
+    "MT2-PDP-057": "menulis dan melorek pecahan (4/5)",
+    "MT2-PDP-058": "menukar bentuk pecahan (5/6)",
+    "MT2-PDP-059": "membanding pecahan dengan model (4/5)",
+    "MT2-PDP-060": "membanding lima pasangan pecahan (4/5)",
+    "MT2-PDP-061": "mewakili nilai persepuluh (5/6)",
+    "MT2-PDP-062": "memadankan pecahan dan perpuluhan (5/6)",
+    "MT2-PDP-063": "membanding perpuluhan (4/5)",
+    "MT2-PDP-064": "membanding pecahan dan perpuluhan (3/4)",
+    "MT2-PDP-065": "menyelesaikan masalah pecahan dan perpuluhan (3/4)",
+    "MT2-PDP-066": "menyelesaikan masalah dengan model (4/5)",
+    "MT2-PDP-067": "mengenal ketiga-tiga nilai wang",
+    "MT2-PDP-068": "menulis nilai gabungan wang (3/4)",
+    "MT2-PDP-069": "menambah nilai wang bulat (3/4)",
+    "MT2-PDP-070": "menambah wang melibatkan sen (3/4)",
+    "MT2-PDP-071": "menolak nilai wang bulat (3/4)",
+    "MT2-PDP-072": "menolak wang melibatkan sen (3/4)",
+    "MT2-PDP-073": "mendarab nilai wang (3/4)",
+    "MT2-PDP-074": "membahagi wang sama rata (3/4)",
+    "MT2-PDP-075": "merancang belanja dan mengira baki (3/4)",
+    "MT2-PDP-076": "menyelesaikan masalah wang (4/5)",
+    "MT2-PDP-077": "membaca senggatan minit (4/5)",
+    "MT2-PDP-078": "menyebut dan menulis waktu (4/5)",
+    "MT2-PDP-079": "menukar antara angka dan perkataan waktu (5/6)",
+    "MT2-PDP-080": "merekod waktu dan aktiviti (4/5)",
+    "MT2-PDP-081": "memadankan hubungan unit masa (3/4)",
+    "MT2-PDP-082": "menyelesaikan masalah waktu (4/5)",
+    "MT2-PDP-083": "mengenal unit panjang dan senggatan (4/5)",
+    "MT2-PDP-084": "mengukur dan melukis garis (3/4)",
+    "MT2-PDP-085": "mengukur dan merekod panjang (3/4)",
+    "MT2-PDP-086": "menganggar dan menyemak panjang (3/4)",
+    "MT2-PDP-087": "mengenal unit dan skala jisim (4/5)",
+    "MT2-PDP-088": "menimbang dengan unit tepat (3/4)",
+    "MT2-PDP-089": "menganggar dan membanding jisim (3/4)",
+    "MT2-PDP-090": "mengenal unit dan skala isi padu (4/5)",
+    "MT2-PDP-091": "menyukat isi padu dalam mL (3/4)",
+    "MT2-PDP-092": "menyukat isi padu dalam liter (3/4)",
+    "MT2-PDP-093": "menganggar dan menyukat isi padu (3/4)",
+    "MT2-PDP-094": "menyelesaikan masalah ukuran (4/5)",
+    "MT2-PDP-095": "menyelesaikan masalah panjang, jisim dan isi padu (4/5)",
+    "MT2-PDP-096": "memadankan unit dan mengukur (5/6)",
+    "MT2-PDP-097": "mengenal bentuk tiga dimensi (4/5)",
+    "MT2-PDP-098": "mengecam bentuk melalui permukaan (4/5)",
+    "MT2-PDP-099": "memadankan permukaan dan bentuk asas (4/5)",
+    "MT2-PDP-100": "mengecam bentangan kubus (3/4)",
+    "MT2-PDP-101": "memadankan bentangan dengan model (3/4)",
+    "MT2-PDP-102": "mengenal bentangan tiga dimensi (4/5)",
+    "MT2-PDP-103": "menamakan bentuk dua dimensi (4/5)",
+    "MT2-PDP-104": "melukis bentuk dua dimensi (3/4)",
+    "MT2-PDP-105": "menyelesaikan teka bentuk (4/5)",
+    "MT2-PDP-106": "membina model dan menyebut dua ciri",
+    "MT2-PDP-107": "merekod kekerapan data (3/4)",
+    "MT2-PDP-108": "membaca dua orientasi carta (3/4)",
+    "MT2-PDP-109": "mentafsir nilai carta palang (4/5)",
+    "MT2-PDP-110": "mentafsir perbandingan data (4/5)",
+    "MT2-PDP-111": "mengumpul dan mentafsir data (3/4)"
 }
 
 def reflection_for(state, edit, rows):
