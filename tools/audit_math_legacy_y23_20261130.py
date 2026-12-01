@@ -28,29 +28,32 @@ def main():
     a.output.mkdir(parents=True,exist_ok=True)
     from tools import run_telegram_with_curriculum_api as live
     runtime=live.telegram_runtime
-    if a.year==2:
+    if a.year in (2,3):
         # Local QA process only. Exact source identity and generic original
         # objective required; this does not install anything in production.
         revisions={}
-        for batch,count,stamp in ((1,12,"20261130"),(2,11,"20261130"),(3,11,"20261130"),(4,20,"20261201")):
-            proposal_path=Path(__file__).resolve().parents[1]/f"audits/math_legacy_y2_ordinary_batch{batch:02d}_{stamp}.json"
+        applied=set()
+        batches=((1,12,"20261130"),(2,11,"20261130"),(3,11,"20261130"),(4,20,"20261201")) if a.year==2 else ((1,8,"20261201"),(2,22,"20261201"))
+        for batch,count,stamp in batches:
+            proposal_path=Path(__file__).resolve().parents[1]/f"audits/math_legacy_y{a.year}_ordinary_batch{batch:02d}_{stamp}.json"
             proposal=json.loads(proposal_path.read_text(encoding="utf-8"))
             assert proposal["source_commit"]==PIN and proposal["status"]=="QA_HOLD"
             assert len(proposal["records"])==count
             for record in proposal["records"]:
                 assert record["ready"] is False and record["lesson_id"] not in revisions
                 revisions[record["lesson_id"]]=record
-        assert len(revisions)==54
+        assert len(revisions)==(54 if a.year==2 else 30)
         original_rows=runtime._rph_rows
         def proposed_rows(state,*args,**kwargs):
             rows=original_rows(state,*args,**kwargs)
             edit=revisions.get(state.get("pdp_sequence_code"))
-            if not edit or state.get("subject")!="Matematik" or state.get("year")!="Tahun 2":
+            if not edit or state.get("subject")!="Matematik" or state.get("year")!=f"Tahun {a.year}":
                 return rows
             if (state.get("pdp_title")!=edit["title"] or state.get("sk_code")!=edit["sk"]
                     or state.get("sp_code")!=edit["sp"] or
                     "menunjukkan pengetahuan atau kemahiran berdasarkan" not in str(rows.get("OBJEKTIF PEMBELAJARAN",""))):
                 return rows
+            applied.add(edit["lesson_id"])
             phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
             return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
                     "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
@@ -134,7 +137,10 @@ def main():
             _,geometry=inspect((a.output/(row["stem"]+".pdf")).read_bytes(),"pdf")
             if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
         except Exception as e: row["issues"].append("WORD_PRINT_ERROR:"+type(e).__name__)
-    report={"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    for row in rows:
+        if row["lesson_id"] in revisions and row["lesson_id"] not in applied:
+            row["issues"].append("PROPOSAL_NOT_APPLIED")
+    report={"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
     for row in rows:
