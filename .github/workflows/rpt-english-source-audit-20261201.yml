@@ -1,0 +1,41 @@
+name: RPT English source identity audit
+on:
+  push:
+    branches: [qa/rpt-approved-cover-layout-rbt-20261201]
+    paths: ['.github/workflows/rpt-english-source-audit-20261201.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          import json
+          from web import rpt_2027_all_http as routes
+          from tools.build_english_rpt_merged_week_word_pdf_20261126 import source_identity
+          from tools.audit_rpt_selective_whitespace_20261201 import measure
+          root=Path("rpt_2027")
+          lock=json.loads((root/"web_2027_pdfs/original_cover_layout_verified.json").read_text())
+          pins=lock.get("english_integrated",{}).get("source_sha256_by_subject_year",{})
+          for y in range(2,7):
+              row={"year":y}
+              try:
+                  path,digest=source_identity(y)
+                  route,pin=routes._integrated_english_file("english",y,root)
+                  row.update(source=str(path),sha256=digest,bytes=path.stat().st_size,route=str(route),route_pin=pin,expected=pins.get(f"english:{y}"))
+                  n,flags=measure(path)
+                  row.update(pages=n,flagged_pages=flags,route_match=pin==digest)
+              except Exception as exc:row["error"]=str(exc)
+              print("ENGLISH_SOURCE_AUDIT="+json.dumps(row),flush=True)
+          PY
