@@ -71,12 +71,11 @@ def fetch(subject,year,fmt,source_sha256,account,config,*,root,opener=None):
     if e is None:raise ReleaseUnavailable("Unverified or changed RPT source")
     return fetch_entry(e,fmt,account,config,opener=opener)
 
-def fetch_entry(e,fmt,account,config,*,opener=None,internal_pdf_master=False):
-    # Internal DOCX access is allowed only for a verified PDF request after
-    # the route has authenticated the account; never expose it to free users.
+def fetch_entry(e,fmt,account,config,*,opener=None):
+    # Both legacy and Word-master paths keep the same paid Word entitlement.
     from web.english_rpt_2027_http import _has_paid_access
     if not account:raise PermissionError("Authenticated RPT only")
-    if fmt=="docx" and not internal_pdf_master and not _has_paid_access(account):raise PermissionError("Paid RPT Word only")
+    if fmt=="docx" and not _has_paid_access(account):raise PermissionError("Paid RPT Word only")
     if fmt not in MIME:raise ReleaseUnavailable("Unknown format")
     f=e[fmt];base,key=_server_settings(config)
     headers={"apikey":key,"Accept":MIME[fmt],"Cache-Control":"no-store"}
