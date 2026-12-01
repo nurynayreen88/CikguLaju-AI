@@ -1,0 +1,22 @@
+{
+  "status": "OWNER_REQUIRED",
+  "scope": [
+    "RPT",
+    "RPH",
+    "RPH 5P",
+    "worksheet",
+    "PBD",
+    "all document exports"
+  ],
+  "owner_instruction": "apa2 dokumen hasilkan dalam word dulu kemudian convert ke pdf. itu akan menjadikan kedua2nya menghasilkan hasil yang sama",
+  "effective_date": "2026-12-01",
+  "requirements": [
+    "DOCX is canonical; PDF is the direct output of rendering that exact DOCX.",
+    "Personalize the DOCX first, then convert personalized DOCX to PDF.",
+    "Preserve content and approved layout; verify ordered source IDs, hyperlinks, repeated headers, no overflow and expected page count.",
+    "Do not substitute an independent PDF template, old PDF body, or PDF-generated cover into final PDF.",
+    "Bind PDF to exact master DOCX SHA256 and rendering engine/version.",
+    "Keep previous production assets until verified migration; no destructive overwrite.",
+    "Free/paid entitlements remain unchanged."
+  ]
+}
