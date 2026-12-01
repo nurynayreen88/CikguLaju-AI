@@ -71,7 +71,26 @@ def make(subject,year,folder,manifest,lock):
     blob,raw,source,ids,links,ranges=existing.build_word(subject,year,manifest,lock)
     key=f"{subject}:{year}"
     assert sha256(raw).hexdigest()==manifest["files"][key]["sha256"]
-    doc=Document(BytesIO(blob));before=snapshot(doc)
+    doc=Document(BytesIO(blob))
+    # Exact audited references in PSV Y2/Y6 only; strip the house name, not pedagogy.
+    changes=0
+    if subject=="psv" and year in (2,6):
+        expected={2:{"galeri PSV CikguLaju selepas Unit 5":"galeri PSV selepas Unit 5",
+                     "galeri PSV CikguLaju selepas Unit 10":"galeri PSV selepas Unit 10"},
+                  6:{"jadual CikguLaju selepas Unit 7":"jadual selepas Unit 7"}}[year]
+        for node in doc.element.xpath(".//w:tbl//w:t"):
+            original_text=node.text or ""
+            if "cikgulaju" not in original_text.casefold():continue
+            matches=[(a,b) for a,b in expected.items() if a in original_text]
+            assert len(matches)==1,"Unexpected branding context"
+            a,b=matches[0]
+            assert original_text.count(a)==1
+            node.text=original_text.replace(a,b)
+            assert node.text==original_text.replace(" CikguLaju","")
+            changes+=1
+        assert changes=={2:4,6:3}[year],"Unexpected branded-reference count"
+        assert not any("cikgulaju" in t.casefold() for t in doc.element.xpath(".//w:tbl//w:t/text()"))
+    before=snapshot(doc)
     with tempfile.TemporaryDirectory() as temp:
         temp=Path(temp)
         vector,png=cover(subject,year,len(ids),temp)
@@ -106,7 +125,7 @@ def make(subject,year,folder,manifest,lock):
             pdf[1].get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False).save(folder/(name+"_body.png"))
             result={"key":key,"lessons":len(ids),"pages":len(pdf),"source_sha256":sha256(raw).hexdigest(),
                     "word_sha256":sha256(word.read_bytes()).hexdigest(),"pdf_sha256":sha256(target.read_bytes()).hexdigest(),
-                    "status":"HOLD_LAYOUT_QA_ONLY"}
+                    "branding_references_removed":changes,"status":"HOLD_LAYOUT_QA_ONLY"}
     return result
 
 def main():
