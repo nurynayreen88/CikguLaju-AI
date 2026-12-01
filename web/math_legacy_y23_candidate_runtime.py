@@ -10,6 +10,109 @@ from pathlib import Path
 
 PIN="1ca403698362ceddc850b0ac8f0aab758920bd48"
 
+Y2_NUMBER_SUPPORT = {
+    "MT2-PDP-001": {
+        "title": "Kenali Nombor",
+        "emk": "Bahasa: sebutan nombor; yakin dan teliti.",
+        "pak21": "Padanan kad berpasangan; semak sebutan rakan.",
+        "pemulihan": "Baca kad 120 dan 205 dengan bimbingan.",
+        "pengayaan": "Sebut 608 dan 860; jelaskan perbezaan."
+    },
+    "MT2-PDP-002": {
+        "title": "Kenali Nombor",
+        "emk": "Bahasa: nama nombor; kerjasama.",
+        "pak21": "Padan angka-perkataan dan semak bersama.",
+        "pemulihan": "Padankan 105 dan 150 dengan nama diberi.",
+        "pengayaan": "Bina dua kad angka-nama yang mudah dikelirukan."
+    },
+    "MT2-PDP-003": {
+        "title": "Tulis Nombor",
+        "emk": "Bahasa: ejaan nama nombor; ketelitian.",
+        "pak21": "Semak silang tulisan angka dan perkataan.",
+        "pemulihan": "Tulis 120 dan 305 berpandukan kad nama.",
+        "pengayaan": "Tulis 907 dan 970 dalam perkataan tanpa kad."
+    },
+    "MT2-PDP-004": {
+        "title": "Nilai Nombor",
+        "emk": "Nilai murni: cermat mengira blok.",
+        "pak21": "Bina model nombor dan terangkan kuantiti.",
+        "pemulihan": "Bina 125 dengan blok ratus, puluh dan sa.",
+        "pengayaan": "Bina 704 dengan abakus dan blok; banding."
+    },
+    "MT2-PDP-005": {
+        "title": "Nilai Nombor",
+        "emk": "Nilai murni: jujur menyemak padanan.",
+        "pak21": "Permainan memori kad model dan angka.",
+        "pemulihan": "Padankan model 230 dan 203 dengan kad.",
+        "pengayaan": "Lukis model 506 dan sediakan kad padanan."
+    },
+    "MT2-PDP-006": {
+        "title": "Nilai Tempat dan Nilai Digit",
+        "emk": "Nilai murni: ketelitian merekod nilai.",
+        "pak21": "Banding nilai digit sama pada dua kad.",
+        "pemulihan": "Label digit 4 dalam 245 dan 425 pada carta.",
+        "pengayaan": "Bina dua nombor dengan digit 7 bernilai 70 dan 700."
+    },
+    "MT2-PDP-007": {
+        "title": "Nilai Tempat dan Nilai Digit",
+        "emk": "Nilai murni: sabar menyemak sifar.",
+        "pak21": "Tukar kedudukan digit dan bincang nilainya.",
+        "pemulihan": "Susun blok 203; label tempat puluh kosong.",
+        "pengayaan": "Banding nilai digit 6 dalam 606 dan 660."
+    },
+    "MT2-PDP-008": {
+        "title": "Cerakin Nombor",
+        "emk": "Nilai murni: cermat menulis cerakin.",
+        "pak21": "Bina model dan semak dua bentuk cerakin.",
+        "pemulihan": "Cerakinkan 243 menggunakan blok asas.",
+        "pengayaan": "Bina nombor daripada 800+5; tulis dua cerakin."
+    },
+    "MT2-PDP-009": {
+        "title": "Banding Nombor",
+        "emk": "Nilai murni: menghormati alasan rakan.",
+        "pak21": "Banding kad nombor; jelaskan digit penentu.",
+        "pemulihan": "Banding 120 dan 210 dengan carta nilai tempat.",
+        "pengayaan": "Cipta pasangan nombor yang hanya berbeza pada sa."
+    },
+    "MT2-PDP-010": {
+        "title": "Susun Nombor",
+        "emk": "Nilai murni: kerjasama dan tertib.",
+        "pak21": "Susun kad bersama; terangkan arah urutan.",
+        "pemulihan": "Susun 210,120,201 dengan garis nombor.",
+        "pengayaan": "Susun 509,590,905,950 dalam kedua-dua tertib."
+    },
+    "MT2-PDP-011": {
+        "title": "Bilang Nombor",
+        "emk": "Nilai murni: tekun melengkapkan urutan.",
+        "pak21": "Rakan pilih sela dan semak turutan lisan.",
+        "pemulihan": "Lengkapkan 100,110,120,___ dengan garis nombor.",
+        "pengayaan": "Cipta urutan menurun bersela 8; rakan lengkapkan."
+    },
+    "MT2-PDP-012": {
+        "title": "Anggar Nombor",
+        "emk": "Nilai murni: jujur membuat anggaran.",
+        "pak21": "Banding bekas rujukan; beri alasan anggaran.",
+        "pemulihan": "Banding bekas hampir separuh daripada 100 pembilang.",
+        "pengayaan": "Anggar set baharu dengan dua rujukan; beri alasan."
+    }
+}
+
+
+def revised_support(rows, edit):
+    """Twelve authored additions based on the actual reviewed lesson activities."""
+    support=Y2_NUMBER_SUPPORT.get(edit['lesson_id'])
+    if support is None:
+        return {}
+    assert support['title']==edit['title'], ('SUPPORT_TITLE_DRIFT',edit['lesson_id'])
+    values={'EMK/NILAI':support['emk'],'KBAT/PAK21':support['pak21'],
+        'PEMULIHAN/PENGAYAAN':'Pemulihan: '+support['pemulihan']+'\nPengayaan: '+support['pengayaan']}
+    output={}
+    for label,value in values.items():
+        matches=[key for key in rows if re.sub(r'\s+','',str(key).upper())==label]
+        assert len(matches)==1, ('SUPPORT_FIELD_DRIFT',label,list(rows))
+        output[matches[0]]=value
+    return output
+
 def parse_standard_codes(value):
     return {c.strip() for c in str(value or "").split(";") if c.strip()}
 
@@ -351,7 +454,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         elif edit["lesson_id"]=="MT2-PDP-007":
             assert edit.get("scope_reference")=="Jilid 1, hlm. 13–15 (rujukan topik disahkan, halaman sesi asal tidak direkodkan)"
             materials+="; Buku teks Jilid 1, hlm. 13–15 (rujukan topik)"
-        return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
+        return {**rows,**revised_support(rows,edit),"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
                 "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
                 "BAHAN BANTU MENGAJAR":materials,
                 "PENTAKSIRAN":edit["activities"][2]}
