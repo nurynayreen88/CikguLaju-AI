@@ -189,6 +189,18 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             revisions[record["lesson_id"]]=record
             exact_original[record["lesson_id"]]=record["expected_original_objective"]
         assert len(revisions)==93
+        followup8=json.loads((root/"audits/math_legacy_y2_content_followup_batch08_20261201.json").read_text(encoding="utf-8"))
+        assert followup8["source_commit"]==PIN and followup8["status"]=="QA_HOLD" and followup8["ready"] is False
+        expected8={f"MT2-PDP-{n:03d}" for n in (75,76,78,79,80,82,93,94,95,96,105,109,110,111)}
+        assert {r["lesson_id"] for r in followup8["records"]}==expected8 and len(followup8["records"])==14
+        assert set(revisions).isdisjoint(expected8)
+        for record in followup8["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert revisions["MT2-PDP-096"]["academic_blocker"]["status"]=="SOURCE_MAPPING_REVIEW_REQUIRED"
+        assert len(revisions)==107
     else:
         followup3=json.loads((root/"audits/math_legacy_y3_content_followup_batch03_20261201.json").read_text(encoding="utf-8"))
         assert followup3["source_commit"]==PIN and followup3["status"]=="QA_HOLD" and followup3["ready"] is False
@@ -233,7 +245,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         assert record["ready"] is False and len(record["activities"])==3
         mass_records.append(record)
         revisions[record["lesson_id"]]={**record,"title":record["proposed_title"],"sk":record["proposed_sk"],"sp":record["proposed_sp"],"mapping_rehearsal":True}
-    assert len(revisions)==(95 if year==2 else 67)
+    assert len(revisions)==(109 if year==2 else 67)
     # Full descriptive compounds for exact reviewed mapping identities.
     # The source identity guard below must succeed before replacing the field.
     compound_display={
@@ -345,7 +357,7 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==162
+        assert sum(len(entry[0]) for entry in result.values())==176
         assert sum(len(entry[3]) for entry in result.values())==9
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
