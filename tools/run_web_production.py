@@ -9,6 +9,12 @@ from tools.run_web_v1_preview import app
 from web_v1_telegram_auth_routes import _config
 from web.teacher_profile_routes import bp as teacher_profile_bp
 app.register_blueprint(teacher_profile_bp)
+
+# Read-only capability probe; does not enable Word-master downloads.
+import shutil as _rpt_shutil
+import logging as _rpt_logging
+_rpt_logging.getLogger("gunicorn.error").info("RPT_WORD_MASTER_RUNTIME converter_present=%s", bool(_rpt_shutil.which("libreoffice") or _rpt_shutil.which("soffice")))
+
 from web.rph_hari_ini_web import bp as rph_hari_ini_bp
 app.register_blueprint(rph_hari_ini_bp)
 from web.erph_records_web import bp as erph_records_bp
