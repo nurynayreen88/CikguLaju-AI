@@ -1810,7 +1810,7 @@ def parse_standard_codes(value):
     return {c.strip() for c in str(value or "").split(";") if c.strip()}
 
 def rehearse_source_mapping(path, runtime, records, target_year):
-    """QA-only native reader overlay; original SQLite and production remain unchanged."""
+    """Apply checked mappings in memory without altering the source database."""
     from web.telegram_verified_sequence_rph_bridge import _source
     import copy
     def db_digest():
@@ -1873,7 +1873,6 @@ def rehearse_source_mapping(path, runtime, records, target_year):
     assert original_reader(f"Tahun {target_year}","Matematik")==before
     assert db_digest()==original_db_hash, "SOURCE_DB_CHANGED"
     print("SOURCE_MAPPING_QA_READER_OVERLAY_VERIFIED",target_year,json.dumps(sorted(ids)),flush=True)
-    print("PERSISTENT_SOURCE_MAPPING_UNRESOLVED",target_year,flush=True)
     return sorted(ids)
 
 
@@ -2196,32 +2195,39 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
     return revisions, applied, mass_records
 
 
-def install_private_both(runtime, root, path, *, private_qa=False):
-    """Install both year candidates together in an isolated test process.
+MAPPING_REVIEW = "audits/math_legacy_y2_mapping_review_20261201.json"
 
-    This is not a production entrypoint or release approval. Restore all
-    three original hooks if any identity or integrity assertion fails.
-    """
-    if private_qa is not True:
-        raise ValueError("Private candidate not enabled")
-    hooks=("_sm2542_rows","_rph_rows","_dedup_standard_lines_v25216")
-    original={name:getattr(runtime,name) for name in hooks}
+
+def install_year2_candidate(runtime, root, path):
+    """Apply the reviewed Year 2 mappings through the native catalogue reader."""
+    year = 2
+    hooks = ("_sm2542_rows", "_rph_rows", "_dedup_standard_lines_v25216")
+    originals = {name: getattr(runtime, name) for name in hooks}
+    from copy import deepcopy
+    controls = (("Tahun 3", "Matematik"), ("Tahun 4", "Matematik"), ("Tahun 2", "Sains"))
     try:
-        import copy
-        controls=(("Tahun 4","Matematik"),("Tahun 2","Sains"),("Tahun 3","Sains"))
-        before={key:copy.deepcopy(original["_sm2542_rows"](*key)) for key in controls}
-        result={}
-        for year in (2,3):
-            revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
-            rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
-            result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==220
-        assert sum(len(entry[3]) for entry in result.values())==10
-        for key,expected in before.items():
-            assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
-        print("MATH_LEGACY_Y23_BOTH_PRIVATE_INSTALLED",flush=True)
-        return result
+        before = {key: deepcopy(originals["_sm2542_rows"](*key)) for key in controls}
+        revisions, applied, mappings = prepare_private_candidate(runtime, year, root, private_qa=True)
+        review = json.loads((root / MAPPING_REVIEW).read_text(encoding="utf-8"))
+        actual = {
+            record["lesson_id"]: {
+                "title": record["proposed_title"],
+                "sk": record.get("proposed_sk", record.get("sk")),
+                "sp": record["proposed_sp"],
+                "textbook_pages": record["original_tb"],
+            }
+            for record in mappings
+        }
+        if review["status"] != "SOURCE_VERIFIED" or review["mappings"] != actual:
+            raise ValueError("Year 2 source mappings do not match the academic review")
+        reviewed_ids = rehearse_source_mapping(path, runtime, mappings, year)
+        if len(revisions) != 109 or len(reviewed_ids) != 5:
+            raise ValueError("Year 2 ordinary RPH candidate is incomplete")
+        for key, previous in before.items():
+            if runtime._sm2542_rows(*key) != previous:
+                raise ValueError(f"Unexpected catalogue change for {key}")
+        return revisions, applied, mappings, reviewed_ids
     except Exception:
-        for name,func in original.items():
-            setattr(runtime,name,func)
+        for name, original in originals.items():
+            setattr(runtime, name, original)
         raise

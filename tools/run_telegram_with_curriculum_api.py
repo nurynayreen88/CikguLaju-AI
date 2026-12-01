@@ -1025,8 +1025,8 @@ except Exception as _science_identity_error:
 # Optional legacy mainstream SK Maths Year 2/3 ordinary RPH release.
 # QA_HOLD never activates. Keep this after existing subject and style adapters.
 try:
-    from web.math_legacy_y23_release import install as install_math_legacy_y23
-    MATH_SK_LEGACY_Y23_ACTIVE = bool(install_math_legacy_y23(telegram_runtime))
+    from web.math_legacy_y23_release import install as install_math_legacy_y2
+    MATH_SK_LEGACY_Y2_ACTIVE = bool(install_math_legacy_y2(telegram_runtime))
 except Exception as _math_legacy_release_error:
-    MATH_SK_LEGACY_Y23_ACTIVE = False
-    print("MATH_SK_LEGACY_Y23_RELEASE_BLOCKED", type(_math_legacy_release_error).__name__, flush=True)
+    MATH_SK_LEGACY_Y2_ACTIVE = False
+    print("MATH_SK_LEGACY_Y2_RELEASE_BLOCKED", type(_math_legacy_release_error).__name__, flush=True)

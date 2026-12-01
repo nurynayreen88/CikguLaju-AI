@@ -127,7 +127,7 @@ def reflection_9pt(data,fmt):
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("--year",type=int,choices=(2,3),required=True)
+    p.add_argument("--year",type=int,choices=(2,),required=True)
     p.add_argument("--output",type=Path,required=True)
     a=p.parse_args()
     # Keep the proposal source pin immutable; test against either the original
@@ -151,8 +151,7 @@ def main():
     try:
         runtime.DB_PATH=str(path)
         runtime.CIKGULAJU_DB_V2600_ACTIVE=True
-        combined=candidate.install_private_both(runtime,Path(__file__).resolve().parents[1],path,private_qa=True)
-        revisions,applied,mass_records,mapping_rehearsed=combined[a.year]
+        revisions,applied,mass_records,mapping_rehearsed=candidate.install_year2_candidate(runtime,Path(__file__).resolve().parents[1],path)
         header_path=candidate_path.with_name('math_legacy_y23_premium_header.py')
         header_spec=importlib.util.spec_from_file_location('math_legacy_y23_premium_header',header_path)
         header_module=importlib.util.module_from_spec(header_spec)
@@ -164,6 +163,7 @@ def main():
         app.register_blueprint(create_native_sequence_rph_blueprint(runtime))
         client=app.test_client()
         headers={"Authorization":"Bearer "+AUTH}
+        assert client.post(ROUTE+"/render",json={}).status_code==401
         query={"year":a.year,"subject":"MATH"}
         def get(endpoint,params):
             res=client.get(ROUTE+"/"+endpoint,query_string=params,headers=headers)

@@ -1,4 +1,4 @@
-name: Math mainstream SK Y2 Y3 ordinary RPH native QA
+name: Matematik SK Tahun 2 ordinary RPH native QA
 on:
   pull_request:
     paths:
@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        year: [2, 3]
+        year: [2]
         native_pin: [1ca403698362ceddc850b0ac8f0aab758920bd48, b04a499a0041746069e3a7ef8e62c828316b8e4d]
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -29,7 +29,7 @@ jobs:
       - run: |
           cd qa_native
           bash build_jawi.sh
-          pip install pymupdf pypdf python-docx
+          pip install -r requirements.txt
           sudo apt-get install -y --no-install-recommends libreoffice-writer
       - env:
           MATH_LEGACY_QA_NATIVE_PIN: ${{ matrix.native_pin }}

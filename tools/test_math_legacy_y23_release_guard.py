@@ -49,6 +49,8 @@ class ReleaseGuardTests(unittest.TestCase):
         manifest["status"]="APPROVED_FOR_RELEASE"
         manifest["ready"]=True
         manifest["release_conditions"]={k:True for k in release.CONDITIONS}
+        manifest["combined_evidence"]={"status":"PASS"}
+        manifest["header_evidence"]={"status":"PASS"}
         path=root/release.MANIFEST
         path.parent.mkdir(parents=True,exist_ok=True)
         data=json.dumps(manifest).encode()
@@ -81,7 +83,7 @@ class ReleaseGuardTests(unittest.TestCase):
                 for name in release.HOOKS[3:]:
                     setattr(runtime,name,object())
                 raise RuntimeError("synthetic header failure")
-            with patch("web.math_legacy_y23_candidate_runtime.install_private_both",side_effect=partial_install), patch("web.math_legacy_y23_premium_header.install_private_header",side_effect=fail_header):
+            with patch("web.math_legacy_y23_candidate_runtime.install_year2_candidate",side_effect=partial_install), patch("web.math_legacy_y23_premium_header.install_private_header",side_effect=fail_header):
                 with self.assertRaisesRegex(RuntimeError,"synthetic header failure"):
                     release.install(runtime,root=root,environ=env)
             for name,value in originals.items():

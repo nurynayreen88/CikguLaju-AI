@@ -1,0 +1,45 @@
+{
+  "status": "SOURCE_VERIFIED",
+  "year": 2,
+  "track": "KSSR Semakan 2017 SK, RPH biasa",
+  "checked_on": "2026-12-01",
+  "sources": {
+    "dskp": "https://asiemodel.net/wp-content/uploads/2022/08/5-DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-2.pdf",
+    "dskp_printed_pages": "34–35, 54–55",
+    "textbook_jilid_1_writing": "https://fliphtml5.com/laiqy/cgdt/Buku_Teks_Matematik_Tahun_2_SK_Jilid_1/14/",
+    "textbook_jilid_1_estimation": "https://anyflip.com/unzx/qbme/basic",
+    "textbook_jilid_2": "https://pdfcoffee.com/matematik-tahun-2-sk-jilid-2-teks-kssr-semakan-pdf-free.html"
+  },
+  "mappings": {
+    "MT2-PDP-003": {
+      "title": "Tulis Nombor",
+      "sk": "1.2",
+      "sp": "1.2.1",
+      "textbook_pages": "6-7"
+    },
+    "MT2-PDP-012": {
+      "title": "Anggar Nombor",
+      "sk": "1.5",
+      "sp": "1.5.1",
+      "textbook_pages": "29-31"
+    },
+    "MT2-PDP-088": {
+      "title": "Timbang Jisim Objek",
+      "sk": "6.2",
+      "sp": "6.2.2",
+      "textbook_pages": "63"
+    },
+    "MT2-PDP-089": {
+      "title": "Anggar Jisim Objek",
+      "sk": "6.2",
+      "sp": "6.2.2;6.2.3",
+      "textbook_pages": "64-65"
+    },
+    "MT2-PDP-096": {
+      "title": "Santai Minda",
+      "sk": "6.1;6.2;6.3",
+      "sp": "6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.2",
+      "textbook_pages": "76"
+    }
+  }
+}
