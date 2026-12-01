@@ -1,0 +1,347 @@
+{
+  "status": "QA_HOLD",
+  "scope": "20 remaining rejected mainstream SK Y2 lessons, exact source catalogue title and codes. Proposed new exercises, models and teacher keys. Official wording and textbook lesson-by-lesson coverage still pending; no production release.",
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-083",
+      "title": "Kenali Unit Sentimeter dan Meter",
+      "sk": "6.1",
+      "sp": "6.1.1",
+      "objective": "Pada akhir PdP, murid dapat memilih unit sentimeter atau meter yang sesuai untuk menyatakan panjang objek.",
+      "criteria": "Pilih unit yang sesuai bagi sekurang-kurangnya 4 daripada 5 objek.",
+      "induction": "Guru tunjuk pembaris 30 cm dan pita ukur 1 m; murid banding kegunaannya.",
+      "activities": [
+        "Guru ukur pensel menggunakan sentimeter dan lebar pintu menggunakan meter; murid sebut unit.",
+        "Pasangan pilih alat dan unit bagi pemadam, buku, meja serta panjang bilik.",
+        "Murid pilih unit bagi klip kertas, panjang buku, tinggi pokok besar, panjang padang dan panjang sudu. Kunci: cm, cm, m, m, cm."
+      ],
+      "closure": "Murid beri satu contoh objek bagi setiap unit.",
+      "materials": "Pembaris, pita ukur, objek kelas",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-084",
+      "title": "Ukur Panjang Objek dan Lukis Garis Lurus",
+      "sk": "6.1",
+      "sp": "6.1.2",
+      "objective": "Pada akhir PdP, murid dapat mengukur panjang objek dan melukis garis lurus dalam sentimeter.",
+      "criteria": "Ukur atau lukis sekurang-kurangnya 3 daripada 4 panjang dengan tepat hingga sentimeter terdekat.",
+      "induction": "Guru tunjuk pembaris yang tidak bermula pada sifar; murid kesan kesilapan.",
+      "activities": [
+        "Guru modelkan mengukur jalur 8 cm bermula pada sifar dan melukis garis 6 cm.",
+        "Pasangan ukur dua jalur tanpa label yang guru sediakan sepanjang 5 cm dan 12 cm; semak bacaan.",
+        "Murid ukur jalur 7 cm dan 10 cm yang disediakan tanpa label, kemudian lukis garis 4 cm dan 9 cm. Guru semak empat panjang."
+      ],
+      "closure": "Murid terangkan kepentingan menyelaraskan hujung objek dengan sifar.",
+      "materials": "Pembaris, jalur kertas, pensel",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-085",
+      "title": "Ukur Panjang Objek dan Lukis Garis Lurus",
+      "sk": "6.1",
+      "sp": "6.1.2",
+      "objective": "Pada akhir PdP, murid dapat mengukur panjang dalam meter serta melukis garis lurus mengikut panjang diberi.",
+      "criteria": "Lengkapkan sekurang-kurangnya 3 daripada 4 tugasan ukuran dan lukisan dengan tepat.",
+      "induction": "Guru tunjuk pita ukur satu meter; murid pilih objek yang sesuai diukur.",
+      "activities": [
+        "Guru modelkan mengukur reben panjang 2 m dan melukis garis 13 cm pada kertas.",
+        "Pasangan ukur dua tali tanpa label sepanjang 1 m dan 3 m; murid rekod bacaan.",
+        "Murid ukur tali 2 m dan 1 m tanpa label, kemudian lukis garis 11 cm dan 15 cm. Guru semak bacaan dan garis."
+      ],
+      "closure": "Murid nyatakan perbezaan penggunaan pembaris dan pita ukur.",
+      "materials": "Pita ukur, tali, pembaris, kertas",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-086",
+      "title": "Anggar Panjang Objek",
+      "sk": "6.1",
+      "sp": "6.1.3",
+      "objective": "Pada akhir PdP, murid dapat menganggar panjang objek menggunakan rujukan yang diketahui dan menyemaknya dengan ukuran.",
+      "criteria": "Buat anggaran dan semakan bagi 3 daripada 4 objek, dengan beza tidak melebihi 2 cm bagi jalur yang diuji.",
+      "induction": "Guru tunjuk jalur rujukan 10 cm; murid ramal panjang satu jalur tanpa label.",
+      "activities": [
+        "Guru bandingkan jalur tanpa label dengan rujukan 10 cm; murid catat anggaran sebelum mengukur.",
+        "Pasangan anggar dan ukur jalur 6 cm dan 14 cm yang tidak dilabel; bincang beza anggaran.",
+        "Guru sediakan jalur tanpa label 8, 12, 16 dan 20 cm. Murid anggar dahulu, ukur dan catat beza. Guru semak beza bagi setiap jalur."
+      ],
+      "closure": "Murid terangkan bagaimana rujukan membantu membuat anggaran.",
+      "materials": "Jalur kertas, pembaris",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-087",
+      "title": "Kenali Unit Gram dan Kilogram",
+      "sk": "6.2",
+      "sp": "6.2.1",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti unit gram dan kilogram untuk menyatakan jisim objek.",
+      "criteria": "Pilih unit gram atau kilogram yang sesuai bagi 4 daripada 5 contoh.",
+      "induction": "Guru tunjuk sebungkus gula 1 kg dan bungkusan kecil 50 g; murid banding jisim.",
+      "activities": [
+        "Guru perkenal simbol g dan kg serta skala penimbang; murid pilih unit bagi objek ringan dan berat.",
+        "Pasangan padankan unit bagi sebiji epal, beg beras, pemadam dan beg sekolah berisi.",
+        "Murid pilih unit bagi klip kertas, beg beras 5 kg, sebiji oren, tembikai besar dan sebatang pensel. Kunci: g, kg, g, kg, g."
+      ],
+      "closure": "Murid nyatakan satu objek yang sesuai ditimbang dalam setiap unit.",
+      "materials": "Penimbang, bungkusan contoh, kad unit",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-088",
+      "title": "Timbang Jisim Objek",
+      "sk": "6.2",
+      "sp": "6.2.1",
+      "objective": "Pada akhir PdP, murid dapat menimbang objek dan membaca jisim dalam gram atau kilogram.",
+      "criteria": "Baca sekurang-kurangnya 3 daripada 4 bacaan penimbang dengan unit tepat.",
+      "induction": "Guru tunjuk penimbang kosong; murid semak bacaan sifar.",
+      "activities": [
+        "Guru modelkan menimbang bungkusan dan membaca jisim 200 g; murid menyebut unit.",
+        "Pasangan timbang dua bungkusan tanpa label yang disediakan seberat 300 g dan 1 kg.",
+        "Guru sediakan bungkusan tanpa label 100 g, 500 g, 1 kg dan 2 kg. Murid timbang, catat bacaan dan unit; guru semak menggunakan jisim rujukan."
+      ],
+      "closure": "Murid terangkan sebab penimbang perlu bermula pada sifar.",
+      "materials": "Penimbang yang sesuai, bungkusan objek",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-090",
+      "title": "Kenali Unit Mililiter dan Liter",
+      "sk": "6.3",
+      "sp": "6.3.1",
+      "objective": "Pada akhir PdP, murid dapat memilih unit mililiter dan liter yang sesuai bagi isi padu cecair.",
+      "criteria": "Pilih unit yang sesuai bagi sekurang-kurangnya 4 daripada 5 contoh.",
+      "induction": "Guru tunjuk botol 1 L dan bekas 100 mL; murid banding kuantiti.",
+      "activities": [
+        "Guru perkenal simbol mL dan L pada alat penyukat; murid kenal pasti tanda bacaan.",
+        "Pasangan padankan unit bagi ubat cecair, botol minuman kecil, jag besar dan baldi air.",
+        "Murid pilih unit bagi satu sudu sirap, tangki air, segelas jus, sebotol air 1 liter dan botol kecil pewarna. Kunci: mL, L, mL, L, mL."
+      ],
+      "closure": "Murid beri contoh cecair yang sesuai disukat dengan mL dan L.",
+      "materials": "Bekas sukatan, botol berlabel, kad unit",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-091",
+      "title": "Sukat Isi Padu Cecair",
+      "sk": "6.3",
+      "sp": "6.3.2",
+      "objective": "Pada akhir PdP, murid dapat menyukat isi padu cecair dalam mililiter menggunakan alat penyukat.",
+      "criteria": "Sukat dan rekod sekurang-kurangnya 3 daripada 4 isi padu dalam mL dengan tepat pada tanda skala.",
+      "induction": "Guru tunjuk cawan penyukat di atas meja; murid kesan kedudukan mata yang betul.",
+      "activities": [
+        "Guru modelkan menuang air hingga tanda 200 mL; murid baca pada aras mata.",
+        "Pasangan sukat 100 mL dan 300 mL menggunakan jag bertanda.",
+        "Murid sukat 50 mL, 150 mL, 250 mL dan 400 mL menggunakan alat yang mempunyai tanda sepadan. Guru semak setiap bacaan."
+      ],
+      "closure": "Murid terangkan mengapa bacaan dibuat pada aras mata.",
+      "materials": "Cawan atau silinder penyukat, air, dulang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-092",
+      "title": "Sukat Isi Padu Cecair",
+      "sk": "6.3",
+      "sp": "6.3.2",
+      "objective": "Pada akhir PdP, murid dapat menyukat isi padu cecair dalam liter menggunakan alat penyukat.",
+      "criteria": "Sukat atau baca 3 daripada 4 isi padu dalam liter dengan tepat.",
+      "induction": "Guru tunjuk jag 1 L; murid banding dengan bekas lebih besar.",
+      "activities": [
+        "Guru modelkan sukatan 2 L dengan dua tuangan 1 L ke dalam bekas bertanda.",
+        "Pasangan sukat 1 L dan 3 L dengan jag; seorang menyukat, seorang merekod.",
+        "Murid sukat 1 L dan 2 L; kemudian baca dua bekas bertanda yang guru sediakan berisi 3 L dan 4 L tanpa memberitahu bacaan. Kunci: 1, 2, 3, 4 L."
+      ],
+      "closure": "Murid jelaskan cara menyukat lebih daripada satu liter.",
+      "materials": "Jag 1 L, bekas bertanda hingga 4 L, air, dulang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-097",
+      "title": "Kenal Pasti Bentuk 3D",
+      "sk": "7.1",
+      "sp": "7.1.1",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti dan menamakan bentuk tiga dimensi.",
+      "criteria": "Namakan 4 daripada 5 model bentuk 3D dengan tepat.",
+      "induction": "Guru tunjuk kotak dan bola; murid banding bentuk.",
+      "activities": [
+        "Guru perkenal kubus, kuboid, silinder, kon dan sfera menggunakan model sebenar.",
+        "Pasangan padankan objek harian dengan lima model dan beri satu alasan.",
+        "Guru papar model rawak silinder, kubus, sfera, kon dan kuboid tanpa label. Murid namakan; guru semak 4/5."
+      ],
+      "closure": "Murid namakan satu objek harian berbentuk silinder.",
+      "materials": "Model pepejal, objek harian, kad nama",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-098",
+      "title": "Kenal Pasti Bentuk 3D",
+      "sk": "7.1",
+      "sp": "7.1.1",
+      "objective": "Pada akhir PdP, murid dapat membezakan bentuk tiga dimensi menggunakan ciri permukaan.",
+      "criteria": "Kenal pasti 4 daripada 5 bentuk berdasarkan ciri yang diperhatikan.",
+      "induction": "Guru gelongsorkan kubus dan gulingkan sfera; murid banding permukaan.",
+      "activities": [
+        "Guru tunjuk permukaan rata dan melengkung pada kubus, kuboid, silinder, kon dan sfera.",
+        "Pasangan kumpulkan model mengikut permukaan rata sahaja, melengkung sahaja atau kedua-duanya.",
+        "Murid namakan bentuk bagi ciri: enam muka segi empat sama; dua muka bulat dan permukaan melengkung; satu permukaan melengkung sahaja; satu tapak bulat dan satu puncak; model kotak kasut. Kunci: kubus, silinder, sfera, kon, kuboid."
+      ],
+      "closure": "Murid sebut satu ciri yang membezakan kubus dan sfera.",
+      "materials": "Model 3D, kad ciri",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-099",
+      "title": "Kenal Pasti Bentuk Asas",
+      "sk": "7.1",
+      "sp": "7.1.2",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti bentuk dua dimensi pada permukaan bentuk tiga dimensi.",
+      "criteria": "Padankan 4 daripada 5 permukaan model dengan bentuk asas yang tepat.",
+      "induction": "Guru tekap muka kubus pada kertas; murid namakan bentuk jejak.",
+      "activities": [
+        "Guru tunjuk bentuk segi empat sama pada kubus, segi empat tepat pada kuboid dan bulatan pada tapak silinder.",
+        "Pasangan tekap permukaan rata model dan padankan bentuk jejak.",
+        "Murid kenal bentuk pada muka kubus, muka panjang kuboid, tapak silinder, tapak kon dan muka segi tiga prisma segi tiga. Kunci: segi empat sama, segi empat tepat, bulatan, bulatan, segi tiga."
+      ],
+      "closure": "Murid jelaskan perbezaan model pepejal dengan jejak rata.",
+      "materials": "Model pepejal termasuk prisma segi tiga, kertas, pensel",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-100",
+      "title": "Kenali Bentangan Bentuk 3D",
+      "sk": "7.1",
+      "sp": "7.1.3",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti bentangan kubus yang boleh dilipat.",
+      "criteria": "Bezakan sekurang-kurangnya 3 daripada 4 bentangan yang boleh atau tidak boleh membentuk kubus.",
+      "induction": "Guru buka kotak kubus pada sambungan yang sesuai; murid perhatikan enam muka.",
+      "activities": [
+        "Guru tunjuk bentangan enam petak: empat petak sebaris, satu di atas petak kedua dan satu di bawah petak kedua; murid lipat salinan.",
+        "Pasangan cuba melipat bentangan lain dan banding dengan enam petak sebaris.",
+        "Guru sediakan empat pola petak: A empat sebaris, atas/bawah petak kedua; B enam sebaris; C tiga sebaris, tambah satu di atas petak pertama, satu di bawah petak kedua dan satu di bawah petak ketiga; D blok 2×3. Murid lipat pola untuk mengesahkan; guru gunakan model lipatan sebagai kunci, bukan tekaan."
+      ],
+      "closure": "Murid nyatakan bahawa enam petak sahaja belum menjamin bentangan sah.",
+      "materials": "Kertas petak, gunting selamat, model kubus",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-101",
+      "title": "Kenali Bentangan Bentuk 3D",
+      "sk": "7.1",
+      "sp": "7.1.3",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti bentangan kuboid berdasarkan bentuk mukanya.",
+      "criteria": "Kenal pasti 3 daripada 4 bentangan kuboid menggunakan semakan muka dan lipatan.",
+      "induction": "Guru buka kotak kecil berbentuk kuboid; murid kenal tiga pasangan muka.",
+      "activities": [
+        "Guru tunjuk bentangan kotak 2×3×4 unit; murid padankan dua muka 2×3, dua 2×4 dan dua 3×4.",
+        "Pasangan lipat salinan bentangan kuboid dan kenal muka bertentangan.",
+        "Guru sediakan empat kad: dua bentangan sah daripada kotak kuboid sebenar; satu kehilangan satu muka; satu mempunyai tujuh muka. Murid pilih dan jelaskan melalui kiraan serta lipatan. Kunci: dua pola daripada kotak sebenar sahaja."
+      ],
+      "closure": "Murid jelaskan perlunya enam muka dengan saiz sepadan.",
+      "materials": "Kotak kuboid, salinan bentangan, gunting selamat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-102",
+      "title": "Kenali Bentangan Bentuk 3D",
+      "sk": "7.1",
+      "sp": "7.1.3",
+      "objective": "Pada akhir PdP, murid dapat memadankan bentangan dengan model silinder dan kon serta bentuk berpermukaan rata.",
+      "criteria": "Padankan 3 daripada 4 bentangan dengan model bentuk 3D yang tepat.",
+      "induction": "Guru tunjuk bekas silinder dan kon kertas yang boleh dibuka.",
+      "activities": [
+        "Guru buka silinder menjadi segi empat tepat dan dua bulatan; buka kon menjadi sektor bulatan dan satu bulatan.",
+        "Pasangan padankan bentangan kubus, kuboid, silinder dan kon dengan model lalu cuba lipat.",
+        "Murid padankan A enam petak dalam bentangan kubus sah; B enam muka segi empat tepat yang sepadan daripada kotak kuboid; C segi empat tepat dan dua bulatan sepadan; D sektor bulatan dan satu bulatan sepadan. Kunci: kubus, kuboid, silinder, kon."
+      ],
+      "closure": "Murid namakan bentuk yang mempunyai dua tapak bulat.",
+      "materials": "Bentangan model sebenar, kad padanan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-103",
+      "title": "Kenal Pasti Bentuk 2D",
+      "sk": "7.2",
+      "sp": "7.2.1",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti bentuk dua dimensi berdasarkan sisi dan bucu.",
+      "criteria": "Namakan 4 daripada 5 bentuk 2D dengan tepat.",
+      "induction": "Guru papar kad bulatan dan segi tiga; murid banding sisi.",
+      "activities": [
+        "Guru kenalkan segi tiga, segi empat sama, segi empat tepat dan bulatan dengan kad serta kiraan sisi dan bucu.",
+        "Pasangan asingkan kad bentuk yang diputar; murid terangkan ciri yang kekal.",
+        "Murid namakan segi tiga, bulatan, segi empat sama yang diputar, segi empat tepat menegak dan segi tiga songsang pada kad tanpa label. Guru semak 4/5."
+      ],
+      "closure": "Murid nyatakan bahawa putaran tidak mengubah jenis bentuk.",
+      "materials": "Kad bentuk 2D, papan putih",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-104",
+      "title": "Lukis Bentuk 2D",
+      "sk": "7.2",
+      "sp": "7.2.2",
+      "objective": "Pada akhir PdP, murid dapat melukis bentuk dua dimensi mengikut ciri asas.",
+      "criteria": "Lukis 3 daripada 4 bentuk dengan ciri yang tepat.",
+      "induction": "Guru tunjuk lukisan segi tiga yang tidak tertutup; murid kesan masalah.",
+      "activities": [
+        "Guru modelkan segi empat sama dan segi empat tepat menggunakan pembaris serta bulatan menggunakan acuan.",
+        "Pasangan lukis segi tiga dan segi empat sama pada kertas petak; rakan semak ciri.",
+        "Murid lukis segi tiga, segi empat sama, segi empat tepat bukan segi empat sama dan bulatan. Guru semak bentuk tertutup, sisi dan bucu yang sesuai."
+      ],
+      "closure": "Murid terangkan cara memastikan segi empat sama mempunyai empat sisi sama panjang.",
+      "materials": "Kertas petak, pembaris, acuan bulatan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-106",
+      "title": "Santai Minda",
+      "sk": "7.1",
+      "sp": "7.1.1",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan bentuk tiga dimensi dalam situasi harian.",
+      "criteria": "Padankan 4 daripada 5 objek dengan model 3D yang tepat serta beri satu alasan.",
+      "induction": "Guru tunjuk beg misteri berisi objek; murid teka melalui sentuhan.",
+      "activities": [
+        "Guru modelkan cara mengenal bentuk tin dan dadu melalui ciri permukaan.",
+        "Pasangan jalankan stesen bentuk, padankan objek kepada model dan terangkan satu ciri.",
+        "Murid padankan dadu, kotak kasut, bola, tin minuman dan kon trafik dengan nama bentuk. Kunci: kubus, kuboid, sfera, silinder, kon. Beri satu alasan."
+      ],
+      "closure": "Murid pilih bentuk yang boleh bergolek dan jelaskan sebab.",
+      "materials": "Objek harian, model 3D, kad stesen",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-107",
+      "title": "Cara Kumpul Data",
+      "sk": "8.1",
+      "sp": "8.1.1",
+      "objective": "Pada akhir PdP, murid dapat mengumpul dan merekod data kategori menggunakan tanda gundal.",
+      "criteria": "Rekod 3 daripada 4 kekerapan kategori dengan tepat dan semak jumlah.",
+      "induction": "Guru tanya pilihan warna daripada empat kad; murid cadang cara merekod.",
+      "activities": [
+        "Guru modelkan merekod satu tanda gundal bagi setiap respons, mengumpulkan lima tanda.",
+        "Pasangan rekod pilihan daripada 10 kad warna yang guru sediakan; banding jumlah kad dengan jumlah gundal.",
+        "Murid rekod urutan kad merah, biru, hijau, merah, kuning, biru, merah, hijau, kuning, merah, biru, merah. Kunci: merah 5, biru 3, hijau 2, kuning 2; jumlah 12."
+      ],
+      "closure": "Murid nyatakan cara memastikan tiada data dikira dua kali.",
+      "materials": "Kad warna, jadual gundal",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-108",
+      "title": "Kenali Carta Palang",
+      "sk": "8.2",
+      "sp": "8.2.1",
+      "objective": "Pada akhir PdP, murid dapat membaca dan mentafsir carta palang berskala satu.",
+      "criteria": "Jawab sekurang-kurangnya 3 daripada 4 soalan berdasarkan carta palang dengan tepat.",
+      "induction": "Guru papar carta empat kategori dengan palang berlainan tinggi; murid banding secara visual.",
+      "activities": [
+        "Guru modelkan cara membaca tajuk, label dan skala satu unit pada carta.",
+        "Pasangan baca carta contoh buah pilihan: epal 4, pisang 6, oren 3; nyatakan nilai dan beza.",
+        "Guru sediakan carta palang berskala 1 dengan kategori buku 7, pen 5, pemadam 3 dan pembaris 4. Murid jawab kategori tertinggi, terendah, beza buku dengan pen, jumlah pembaris dan pemadam. Kunci: buku, pemadam, 2, 7."
+      ],
+      "closure": "Murid jelaskan bagaimana tinggi palang mewakili kekerapan.",
+      "materials": "Carta palang guru, kad soalan",
+      "ready": false
+    }
+  ]
+}
