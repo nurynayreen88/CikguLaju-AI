@@ -106,6 +106,106 @@
       "pdf_derivation": "direct-word-render",
       "source_sha256": "8ef07730b1d50e8f36e61497b3b87ddb6a833a7bbf04f1d540f05f460ea4294d",
       "release_id": "word-master-20-20261201"
+    },
+    "bahasa_melayu:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "6e79df3f017b20f688eb438955ff5c0f7f294e6b5324f506368937ddf74b79a7",
+      "docx": {
+        "bytes": 91998,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_2.docx",
+        "sha256": "e900b5c718b55504a396d26148786c4130673e0e236db0cf00ff652f64793e34"
+      },
+      "master_docx_sha256": "e900b5c718b55504a396d26148786c4130673e0e236db0cf00ff652f64793e34",
+      "pages": 20,
+      "pdf": {
+        "bytes": 541368,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_2.pdf",
+        "sha256": "3cd5088636a7a2b8f02c0f21a223b74323169aa00a461109646ab3060edf5495"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "fbaa1d1c81b2feffc1150957c3d3a49c614871ad16440cc6d7bec1798fe5cbbd",
+      "release_id": "word-master-20-20261201"
+    },
+    "bahasa_melayu:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "630f1f255f623173b1aad25ea0d6ac1771c52a4e8b3642be5ba1f4dc88af0e75",
+      "docx": {
+        "bytes": 95201,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_3.docx",
+        "sha256": "f9b68c2cb190305c6bddb0f54770d4a05f5644b6083b23ce7ef1ea781ec1cb00"
+      },
+      "master_docx_sha256": "f9b68c2cb190305c6bddb0f54770d4a05f5644b6083b23ce7ef1ea781ec1cb00",
+      "pages": 23,
+      "pdf": {
+        "bytes": 567647,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_3.pdf",
+        "sha256": "83c47aa7017b19a5344914020757375cf7f5b35bcf22a127194cf524f185736f"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "98db51ca3f37a7be29fa379c6d670061753884517acd2abd9a40a21283552756",
+      "release_id": "word-master-20-20261201"
+    },
+    "bahasa_melayu:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "247e44062faddefe4b2505d73918a6fb0ed7104bb0f22ab5f2610ee3e1cd7534",
+      "docx": {
+        "bytes": 91998,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_4.docx",
+        "sha256": "c9f15164bf62f530ac1be1b8df2ace9fefc6ca9ba83c0ee980b04f63c70bd21e"
+      },
+      "master_docx_sha256": "c9f15164bf62f530ac1be1b8df2ace9fefc6ca9ba83c0ee980b04f63c70bd21e",
+      "pages": 20,
+      "pdf": {
+        "bytes": 548263,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_4.pdf",
+        "sha256": "e3e01a13478f954a35642d9e4146bd29c9a5146e68cc572aa4d27bf46001b6c8"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "eb231841184177fa27a14f60fd4e2c4d0caf2cb0a15ebf674129e802d38d0c6f",
+      "release_id": "word-master-20-20261201"
+    },
+    "bahasa_melayu:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "efe2f839cbb4541772d22ed74730f70954d04a5679b279ca60a53389c7af3792",
+      "docx": {
+        "bytes": 93516,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_5.docx",
+        "sha256": "c5f157e6d3c437e5f2bf6c25ab6e5300ebd05fac97606136a1dea949750205de"
+      },
+      "master_docx_sha256": "c5f157e6d3c437e5f2bf6c25ab6e5300ebd05fac97606136a1dea949750205de",
+      "pages": 20,
+      "pdf": {
+        "bytes": 554220,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_5.pdf",
+        "sha256": "a6581fc3195bc25cc9860de9061aae8d09797fb1648db234eb6ca11cc49cf188"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "fbe90a74a6b8768e75215b189de93805decb3aa9f739caae3e0b450e79a0b11e",
+      "release_id": "word-master-20-20261201"
+    },
+    "bahasa_melayu:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "2879e8286793be15621addf3ec8603f138828f149646a480135aa9058f8ab8b7",
+      "docx": {
+        "bytes": 94529,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_6.docx",
+        "sha256": "6fc0b1cc26ccafef0ec3025f6cd3e236712150180fd9ef77ff54cd920c02cd29"
+      },
+      "master_docx_sha256": "6fc0b1cc26ccafef0ec3025f6cd3e236712150180fd9ef77ff54cd920c02cd29",
+      "pages": 20,
+      "pdf": {
+        "bytes": 554565,
+        "path": "word-master-20-20261201/bahasa_melayu/tahun_6.pdf",
+        "sha256": "57f04f3951889c545e9c4d7149276ce05b984acac952acde0c88c98ddae2e68c"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "480e8b4f47a807e1d3b1870b5cf224283b77171455a2f033d4fca9d9dea18da2",
+      "release_id": "word-master-20-20261201"
     }
   }
 }
