@@ -1,0 +1,20 @@
+name: Math legacy native release guard QA
+on:
+  pull_request:
+    paths:
+      - 'web/math_legacy_y23_*.py'
+      - 'audits/math_legacy_y*_2026*.json'
+      - 'tools/run_telegram_with_curriculum_api.py'
+      - 'tools/test_math_legacy_y23_release_guard.py'
+      - '.github/workflows/math-legacy-y23-release-guard.yml'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH=. python tools/test_math_legacy_y23_release_guard.py

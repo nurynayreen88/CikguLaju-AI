@@ -1,0 +1,323 @@
+"""Read-only audit of ordinary mainstream SK Maths Y2/Y3, never DPK."""
+import argparse, hashlib, json, os, subprocess, re
+from pathlib import Path
+from io import BytesIO
+import fitz
+from docx import Document
+from flask import Flask
+from tools.bm_native_v26_navigation_audit import database
+from web.telegram_verified_sequence_rph_bridge import create_native_sequence_rph_blueprint
+
+PIN="1ca403698362ceddc850b0ac8f0aab758920bd48"
+ROUTE="/internal/rph/v1/sequence"
+AUTH="ci-only-math-legacy-audit-"+"a"*48
+
+def inspect(data,fmt):
+    if fmt=="word":
+        doc=Document(BytesIO(data))
+        return " ".join([*(p.text for p in doc.paragraphs),*(c.text for t in doc.tables for r in t.rows for c in r.cells)]),None
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
+
+def premium_header_ok(data,fmt):
+    """Check wider left subject, emphasized subject/year, ordered right fields and date-derived day."""
+    if fmt=="word":
+        doc=Document(BytesIO(data))
+        table=doc.tables[0]
+        if len(table.rows)!=1 or len(table.columns)!=2:
+            return False
+        left,right=table.rows[0].cells
+        return (table.columns[0].width>table.columns[1].width
+                and left.text.startswith("Mata Pelajaran\tMatematik\nTahun/Tingkatan\t")
+                and "\nTajuk\t" in left.text
+                and [p.text.split("\t",1)[0] for p in right.paragraphs]==["Kelas","Tarikh","Hari","Masa","Bilangan Murid"]
+                and "\nHari\tIsnin" in right.text
+                and all(p.runs[2].bold and p.runs[2].font.size.pt>=11 for p in left.paragraphs[:2]))
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        if len(pdf)!=1:
+            return False
+        page=pdf[0]
+        subject=page.search_for("Mata Pelajaran")
+        year=page.search_for("Tahun/Tingkatan")
+        # Match complete label spans, not substrings of the document title
+        # (Hari is contained in HARIAN) or body text.
+        header_spans=[s for b in page.get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"] if s["bbox"][1]<160]
+        fields=[[fitz.Rect(s["bbox"]) for s in header_spans if s["text"].strip()==label] for label in ("Kelas","Tarikh","Hari","Masa","Bilangan Murid")]
+        if not subject or not year or not all(fields):
+            return False
+        boundary=max(subject[0].x1,year[0].x1)
+        first=[r[0] for r in fields]
+        if not all(r.x0>boundary for r in first) or not all(a.y0<b.y0 for a,b in zip(first,first[1:])):
+            return False
+        if not any(r.x0>boundary and abs(r.y0-first[2].y0)<5 for r in page.search_for("Isnin")):
+            return False
+        spans=[s for block in page.get_text("dict")["blocks"] for line in block.get("lines",[]) for s in line["spans"]]
+        title_spans=[s for s in spans if s["text"]=="Matematik" and s["bbox"][0]<first[0].x0]
+        year_spans=[s for s in spans if s["text"] in ("Tahun 2","Tahun 3") and s["bbox"][0]<first[0].x0]
+        return all(any(s["size"]>=9.9 and (s["flags"]&16) for s in matches) for matches in (title_spans,year_spans))
+
+EXPECTED_SK={
+    "MT2-PDP-003":"1.2 Menulis nombor",
+    "MT2-PDP-012":"1.5 Menganggar",
+    "MT3-PDP-001":"1.1 Nilai nombor",
+    "MT3-PDP-002":"1.1 Nilai nombor",
+    "MT2-PDP-088":"6.2 Jisim",
+    "MT2-PDP-089":"6.2 Jisim",
+    "MT3-PDP-009":"1.1 Nilai nombor; 1.4 Nilai tempat",
+    "MT3-PDP-025":"2.2 Tolak dalam lingkungan 10 000",
+    "MT3-PDP-043":"3.1 Pecahan",
+}
+
+def check_corrected_sk(text,lesson):
+    if lesson not in EXPECTED_SK:
+        return True
+    folded=" ".join(text.casefold().split())
+    match=re.search(r"standard kandungan\s*[:]?\s*(.*?)\s*standard pembelajaran",folded)
+    return bool(match and match.group(1).rstrip(".").strip()==EXPECTED_SK[lesson].casefold())
+
+def check_corrected_sp(text, lesson, mappings):
+    """Check exact newly reviewed descriptive SP in each of the three print paths."""
+    mapping=next((m for m in mappings if m["lesson_id"]==lesson and "proposed_sk_label" in m),None)
+    if mapping is None:
+        return True
+    folded=" ".join(text.casefold().split())
+    match=re.search(r"standard pembelajaran\s*[:]?\s*(.*?)\s*objektif pembelajaran",folded)
+    expected=mapping["proposed_sp_description"]
+    if ";" not in mapping["proposed_sp"]:
+        expected=mapping["proposed_sp"]+" "+expected
+    return bool(match and match.group(1).rstrip(".").strip()==" ".join(expected.casefold().split()).rstrip("."))
+
+def normalize_bbm(value):
+    return " ".join(str(value or "").casefold().split())
+
+def normalize_activity(value):
+    # Remove only whitespace introduced at an existing hyphen on a
+    # physical print line. All numeric tokens and operators stay exact.
+    return normalize_bbm(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", str(value or "")))
+
+def check_revised_bbm(text,expected):
+    match=re.search(r"bahan bantu mengajar\s*:?\s*(.*?)\s*emk\s*/\s*nilai",normalize_bbm(text))
+    return bool(match and match.group(1)==normalize_bbm(expected))
+
+def check_full_standards(text, expected):
+    folded=" ".join(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", text.casefold()).split())
+    for label,next_label in (("STANDARD KANDUNGAN","standard pembelajaran"),("STANDARD PEMBELAJARAN","objektif pembelajaran")):
+        match=re.search(label.casefold()+r"\s*:?\s*(.*?)\s*"+next_label,folded)
+        if not match or " ".join(match.group(1).split()).rstrip(".")!=" ".join(expected[label].casefold().split()).rstrip("."):
+            return False
+    return True
+
+def reflection_9pt(data,fmt):
+    if fmt=="word":
+        doc=Document(BytesIO(data))
+        rows=[row for table in doc.tables for row in table.rows
+              if row.cells[0].text.strip().casefold()=="refleksi"]
+        return len(rows)==1 and all(run.font.size is not None and abs(run.font.size.pt-9)<0.01
+            for cell in rows[0].cells for p in cell.paragraphs for run in p.runs if run.text.strip())
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        if len(pdf)!=1:
+            return False
+        spans=[s for b in pdf[0].get_text("dict")["blocks"] for line in b.get("lines",[]) for s in line["spans"]]
+        labels=[s for s in spans if s["text"].strip().casefold()=="refleksi"]
+        if len(labels)!=1:
+            return False
+        label=labels[0]
+        body=[s for s in spans if s["bbox"][0]>label["bbox"][2] and s["bbox"][1]>=label["bbox"][1]-20 and s["bbox"][3]<pdf[0].rect.height-20 and s["text"].strip()]
+        return abs(label["size"]-9)<0.1 and bool(body) and all(abs(s["size"]-9)<0.1 for s in body if s["bbox"][1]>=label["bbox"][1]-2)
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--year",type=int,choices=(2,3),required=True)
+    p.add_argument("--output",type=Path,required=True)
+    a=p.parse_args()
+    # Keep the proposal source pin immutable; test against either the original
+    # verified native engine or the explicitly compared current live engine.
+    native_pin=os.environ.get("MATH_LEGACY_QA_NATIVE_PIN",PIN)
+    assert native_pin in (PIN,"b04a499a0041746069e3a7ef8e62c828316b8e4d")
+    assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==native_pin
+    a.output.mkdir(parents=True,exist_ok=True)
+    from tools import run_telegram_with_curriculum_api as live
+    runtime=live.telegram_runtime
+    # Load the exact staging candidate, keeping the pinned native web package.
+    import importlib.util
+    candidate_path=Path(__file__).resolve().parents[1]/"web/math_legacy_y23_candidate_runtime.py"
+    spec=importlib.util.spec_from_file_location("math_legacy_y23_candidate_runtime",candidate_path)
+    candidate=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(candidate)
+    assert candidate.PIN==PIN
+    parse_standard_codes=candidate.parse_standard_codes
+    temp,path=database()
+    rows=[]
+    try:
+        runtime.DB_PATH=str(path)
+        runtime.CIKGULAJU_DB_V2600_ACTIVE=True
+        combined=candidate.install_private_both(runtime,Path(__file__).resolve().parents[1],path,private_qa=True)
+        revisions,applied,mass_records,mapping_rehearsed=combined[a.year]
+        header_path=candidate_path.with_name('math_legacy_y23_premium_header.py')
+        header_spec=importlib.util.spec_from_file_location('math_legacy_y23_premium_header',header_path)
+        header_module=importlib.util.module_from_spec(header_spec)
+        header_spec.loader.exec_module(header_module)
+        header_module.install_private_header(runtime,private_qa=True)
+        os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
+        os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
+        app=Flask("private_math_legacy_audit")
+        app.register_blueprint(create_native_sequence_rph_blueprint(runtime))
+        client=app.test_client()
+        headers={"Authorization":"Bearer "+AUTH}
+        query={"year":a.year,"subject":"MATH"}
+        def get(endpoint,params):
+            res=client.get(ROUTE+"/"+endpoint,query_string=params,headers=headers)
+            assert res.status_code==200,(endpoint,res.status_code,res.get_json(silent=True))
+            return res.get_json()
+        from web.telegram_verified_sequence_rph_bridge import _source,_unit_catalog,_available_groups
+        source,units=_source(runtime,a.year,"MATH")
+        catalog=_unit_catalog(units)
+        choices=[]
+        for unit in catalog:
+            for lesson,group in _available_groups(source,unit,a.year,"MATH").items():
+                choices.append((unit["value"],lesson,group))
+        assert choices and len({(u,l) for u,l,_ in choices})==len(choices)
+        for i,(unit,lesson,group) in enumerate(choices,1):
+            row={"lesson_id":lesson,"unit":unit,"title":group[0].get("pdp_title"),"issues":[],"ready":False}
+            selection={**query,"unit":unit,"lesson":lesson}
+            # Inspect source rows separately from the actual delivery check.
+            # This is an offline diagnostic on the temporary source database.
+            row["source_standards"]=[{"sk":g.get("sk_code"),"sp":g.get("sp_code")} for g in group]
+            row["expected_full_standards"]=candidate.full_standard_rows(Path(__file__).resolve().parents[1],a.year,[{"sk_code":g.get("sk_code"),"sp_code":g.get("sp_code")} for g in group])
+            print("LEGACY_SOURCE_IDENTITY",json.dumps({"lesson_id":lesson,"title":row["title"],"standards":row["source_standards"],"textbook_refs":list(dict.fromkeys(str(g.get("textbook_ref") or "") for g in group)),"skill_metadata":list(dict.fromkeys(str(g.get("skill_metadata") or "") for g in group))},ensure_ascii=False),flush=True)
+            try:
+                from web.telegram_verified_sequence_rph_bridge import _build_state,_source_text
+                state=_build_state(runtime,a.year,"MATH",unit,lesson,{"class":"","date":"","time":"08:00 - 09:00","students":""})
+                native=_source_text(runtime,state)
+                fields=runtime._rph_rows(state,native)
+                wanted=("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN","SET INDUKSI","AKTIVITI UTAMA","PENUTUP","PENTAKSIRAN","BAHAN BANTU MENGAJAR")
+                row["source_fields"]={k:str(fields.get(k,"")) for k in wanted}
+                if lesson in revisions:
+                    expected_bbm=revisions[lesson]["materials"].strip().rstrip(";")
+                    ref=str(state.get("textbook_ref") or "").strip()
+                    if ref:
+                        expected_bbm+="; Buku teks (rujukan: "+ref+")"
+                    elif lesson=="MT2-PDP-007":
+                        expected_bbm+="; Buku teks Jilid 1, hlm. 13–15 (rujukan topik)"
+                    else:
+                        row["issues"].append("REVISED_BBM_SOURCE_REFERENCE_MISSING")
+                    row["expected_bbm"]=expected_bbm
+                    if normalize_bbm(fields.get("BAHAN BANTU MENGAJAR"))!=normalize_bbm(expected_bbm):
+                        row["issues"].append("REVISED_BBM_SOURCE_FIELD_MISMATCH")
+            except Exception as exc:
+                row["source_error"]=type(exc).__name__+":"+str(exc)[:150]
+                print("SOURCE_DIAGNOSTIC",lesson,row["source_error"],flush=True)
+            teacher={"class":f"{a.year} Amanah","date":"2027-02-01","time":"08:00 - 09:00","students":"30","reflection":"Semak hasil murid."}
+            if lesson=="MT2-PDP-057":
+                teacher["reflection"]="Semak hasil murid. Murid membetulkan operasi 8−3=5."
+            row["expected_manual_reflection"]=teacher["reflection"]
+            stem=f"Y{a.year}_{i:03d}"
+            for fmt in ("word","pdf"):
+                try:
+                    res=client.post(ROUTE+"/render",headers=headers,json={"selection":selection,"teacher":teacher,"format":fmt})
+                    if res.status_code!=200:
+                        row["issues"].append(f"{fmt}:HTTP_{res.status_code}:{res.get_json(silent=True)}")
+                        continue
+                    data=res.data
+                    ext=".docx" if fmt=="word" else "_native.pdf"
+                    (a.output/(stem+ext)).write_bytes(data)
+                    text,geometry=inspect(data,fmt)
+                    if not premium_header_ok(data,fmt): row["issues"].append(fmt+"_PREMIUM_HEADER_POSITION")
+                    folded=" ".join(text.casefold().split())
+                    if teacher["reflection"].casefold() not in folded:
+                        row["issues"].append(fmt+"_MANUAL_REFLECTION_CHANGED")
+                    detail=candidate.Y2_DETAILED_ACTIVITIES.get(lesson)
+                    if detail and any(normalize_activity(part) not in normalize_activity(text) for part in detail):
+                        row["issues"].append(fmt+"_DETAILED_ACTIVITY_MISSING")
+                    if fmt=="pdf" and detail:
+                        support=candidate.Y2_NUMBER_SUPPORT[lesson]
+                        for key in ("emk","pak21","pemulihan","pengayaan"):
+                            if normalize_activity(support[key]) not in normalize_activity(text):
+                                row["issues"].append("pdf_REVISED_SUPPORT_MISSING:"+key)
+                        with fitz.open(stream=data,filetype="pdf") as rendered:
+                            bold_spans=[span["text"] for page in rendered
+                                for block in page.get_text("dict")["blocks"]
+                                for line in block.get("lines",[])
+                                for span in line["spans"] if span["flags"]&16]
+                        if any(not any(span.startswith(f"Aktiviti {i} – ") for span in bold_spans)
+                               for i in range(1,4)):
+                            row["issues"].append("pdf_DETAILED_ACTIVITY_HEADING_NOT_BOLD")
+                    if lesson in candidate.Y2_REFLECTION_TARGETS:
+                        auto_teacher={**teacher,"reflection":""}
+                        auto=client.post(ROUTE+"/render",headers=headers,json={"selection":selection,"teacher":auto_teacher,"format":fmt})
+                        if auto.status_code!=200:
+                            row["issues"].append(fmt+"_AUTO_REFLECTION_HTTP_"+str(auto.status_code))
+                        else:
+                            (a.output/(stem+"_auto"+ext)).write_bytes(auto.data)
+                            auto_text,auto_geometry=inspect(auto.data,fmt)
+                            auto_folded=normalize_bbm(auto_text)
+                            expected=normalize_bbm("____ orang murid dapat "+candidate.Y2_REFLECTION_TARGETS[lesson]+". ____ orang murid belum menguasai; "+candidate.Y2_NUMBER_SUPPORT[lesson]["pemulihan"].rstrip(".")+".")
+                            if not reflection_9pt(auto.data,fmt): row["issues"].append(fmt+"_AUTO_REFLECTION_FONT_9PT")
+                            if expected not in auto_folded or auto_geometry is False:
+                                row["issues"].append(fmt+"_AUTO_REFLECTION_MISMATCH")
+                    row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
+                    if not check_full_standards(text,row["expected_full_standards"]): row["issues"].append(fmt+"_FULL_DSKP_MISMATCH")
+                    if lesson in revisions:
+                        if not row.get("expected_bbm") or not check_revised_bbm(text,row["expected_bbm"]):
+                            row["issues"].append(fmt+"_REVISED_BBM_MISMATCH")
+                        objective=" ".join(revisions[lesson]["objective"].casefold().split())
+                        if objective not in folded:
+                            row["issues"].append(fmt+"_REVISED_OBJECTIVE_NOT_FOUND")
+                    if geometry is False: row["issues"].append("NATIVE_PDF_PAGE_GEOMETRY")
+                    if not reflection_9pt(data,fmt): row["issues"].append(fmt+"_REFLECTION_FONT_9PT")
+                    for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
+                        if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
+                    # Each semicolon-separated source SP must be checked independently.
+                    expected_sp_codes={c.strip().casefold() for g in group for c in str(g.get("sp_code") or "").split(";") if c.strip()}
+                    if lesson in mapping_rehearsed:
+                        mapping=next(m for m in mass_records if m["lesson_id"]==lesson)
+                        stale_codes=parse_standard_codes(mapping["original_sp"])-parse_standard_codes(mapping["proposed_sp"])
+                        for stale in sorted(stale_codes):
+                            if re.search(r"(?<![\d.])"+re.escape(stale).replace(r"\(",r"\s*\(")+r"(?![\d.])",folded):
+                                row["issues"].append(fmt+"_STALE_SP_"+stale)
+                    for code in sorted(expected_sp_codes):
+                        pattern=re.escape(code).replace(r"\(",r"\s*\(")
+                        if not re.search(r"(?<![\d.])"+pattern+r"(?![\d.])",folded):
+                            row["issues"].append(fmt+"_MISSING_SP_"+code)
+                except Exception as e:
+                    row["issues"].append(fmt+":"+type(e).__name__+":"+str(e)[:180])
+            row["stem"]=stem
+            rows.append(row)
+    finally:
+        temp.cleanup()
+    files=list(a.output.glob("*.docx"))
+    if files:
+        subprocess.run(["libreoffice","-env:UserInstallation=file:///tmp/lo-math-legacy-"+str(a.year),"--headless","--convert-to","pdf","--outdir",str(a.output),*[str(x) for x in files]],check=True,timeout=600)
+    for row in rows:
+        try:
+            word_print=(a.output/(row["stem"]+".pdf")).read_bytes()
+            printed,geometry=inspect(word_print,"pdf")
+            if not premium_header_ok(word_print,"pdf"): row["issues"].append("WORD_PRINT_PREMIUM_HEADER_POSITION")
+            if not check_full_standards(printed,row["expected_full_standards"]): row["issues"].append("WORD_PRINT_FULL_DSKP_MISMATCH")
+            if row["lesson_id"] in revisions and (not row.get("expected_bbm") or not check_revised_bbm(printed,row["expected_bbm"])):
+                row["issues"].append("WORD_PRINT_REVISED_BBM_MISMATCH")
+            if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
+            if normalize_bbm(row["expected_manual_reflection"]) not in normalize_bbm(printed):
+                row["issues"].append("WORD_PRINT_MANUAL_REFLECTION_CHANGED")
+            detail=candidate.Y2_DETAILED_ACTIVITIES.get(row["lesson_id"])
+            if detail and any(normalize_activity(part) not in normalize_activity(printed) for part in detail):
+                row["issues"].append("WORD_PRINT_DETAILED_ACTIVITY_MISSING")
+            if row["lesson_id"] in candidate.Y2_REFLECTION_TARGETS:
+                auto_print,auto_geometry=inspect((a.output/(row["stem"]+"_auto.pdf")).read_bytes(),"pdf")
+                expected=normalize_bbm("____ orang murid dapat "+candidate.Y2_REFLECTION_TARGETS[row["lesson_id"]]+". ____ orang murid belum menguasai; "+candidate.Y2_NUMBER_SUPPORT[row["lesson_id"]]["pemulihan"].rstrip(".")+".")
+                if expected not in normalize_bbm(auto_print) or not auto_geometry:
+                    row["issues"].append("WORD_PRINT_AUTO_REFLECTION_MISMATCH")
+        except Exception as e: row["issues"].append("WORD_PRINT_ERROR:"+type(e).__name__)
+    for row in rows:
+        if row["lesson_id"] in revisions and row["lesson_id"] not in applied:
+            row["issues"].append("PROPOSAL_NOT_APPLIED")
+    report={"native_commit":native_pin,"combined_private_candidate":True,"mapping_rehearsed":mapping_rehearsed,"mapping_mode":"QA_READER_OVERLAY_ONLY" if mapping_rehearsed else None,"persistent_mapping_verified":False,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+    print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
+    for row in rows:
+        if row["issues"]:
+            print(row["lesson_id"],row["issues"],flush=True)
+            fields=row.get("source_fields",{})
+            print("SOURCE_REVIEW",row["lesson_id"],json.dumps({k:fields.get(k,"") for k in ("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN")},ensure_ascii=False),flush=True)
+    assert len(rows)==111 and set(revisions)==applied and all(not r["issues"] for r in rows),"Review defects; no production mutation"
+if __name__=="__main__": main()

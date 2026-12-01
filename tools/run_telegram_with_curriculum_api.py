@@ -1020,3 +1020,13 @@ try:
         log_read_only(telegram_runtime)
 except Exception as _science_identity_error:
     print("CIKGULAJU_SCIENCE_5P_NATIVE_AUDIT_UNAVAILABLE",type(_science_identity_error).__name__,flush=True)
+
+
+# Optional legacy mainstream SK Maths Year 2/3 ordinary RPH release.
+# QA_HOLD never activates. Keep this after existing subject and style adapters.
+try:
+    from web.math_legacy_y23_release import install as install_math_legacy_y23
+    MATH_SK_LEGACY_Y23_ACTIVE = bool(install_math_legacy_y23(telegram_runtime))
+except Exception as _math_legacy_release_error:
+    MATH_SK_LEGACY_Y23_ACTIVE = False
+    print("MATH_SK_LEGACY_Y23_RELEASE_BLOCKED", type(_math_legacy_release_error).__name__, flush=True)
