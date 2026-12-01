@@ -208,7 +208,7 @@ def _unified_entry(subject,year,root):
     # Off by default: no effect on legacy routes or catalogs.
     if not unified_private.enabled() or f"{subject}:{year}" not in unified_private.KEYS:
         return None
-    if unified_private.manifest(root) is None:
+    if unified_private.manifest(root,subject) is None:
         return None
     if subject=="english":
         _,source_sha=_integrated_english_file(subject,year,root)
