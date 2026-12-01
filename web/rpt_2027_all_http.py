@@ -234,7 +234,10 @@ def _unified_response(subject,year,fmt,account,root,entry):
     if fmt=="docx" and not paid:
         return jsonify({"error":"RPT Word hanya untuk Rakan Pembangun dan pengguna berbayar aktif."}),403
     from web_v1_telegram_auth_routes import _config
-    from web.rpt_kssr_unified_cover_candidate import cover_pdf,cover_word
+    if entry.get('cover_design')=='centered-rbt-20261201':
+        from web.rpt_approved_cover_20261201 import cover_pdf,cover_word
+    else:
+        from web.rpt_kssr_unified_cover_candidate import cover_pdf,cover_word
     from web.rpt_school_cover import school_identity
     from web.kp2027_year1_rpt_personalize import _identity_fields
     try:
