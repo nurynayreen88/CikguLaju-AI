@@ -206,6 +206,97 @@ Y2_NUMBER_SUPPORT = {
         "pak21": "Perbincangan pasangan: banding model bar.",
         "pemulihan": "Label rujukan dan beza pada model bar.",
         "pengayaan": "Cipta dua masalah lebih dan kurang daripada rujukan."
+    },
+    "MT2-PDP-031": {
+        "title": "Darab",
+        "emk": "Nilai murni: teliti mengira objek.",
+        "pak21": "Model berpasangan: kaitkan tambah berulang dengan darab.",
+        "pemulihan": "Bina 2 kumpulan 4 objek.",
+        "pengayaan": "Cipta dua model darab dengan hasil 12."
+    },
+    "MT2-PDP-032": {
+        "title": "Darab",
+        "emk": "Nilai murni: terbuka kepada strategi rakan.",
+        "pak21": "Putar model: jelaskan hasil yang sama.",
+        "pemulihan": "Putarkan susunan 2×3.",
+        "pengayaan": "Cari tiga tatasusunan bagi 24 objek."
+    },
+    "MT2-PDP-033": {
+        "title": "Bina Sifir Darab",
+        "emk": "Nilai murni: tekun mengenal pola.",
+        "pak21": "Bina jadual bersama dan semak fakta.",
+        "pemulihan": "Ulang lompatan dua dan tiga.",
+        "pengayaan": "Terangkan kaitan sifir 2 dengan sifir 4."
+    },
+    "MT2-PDP-034": {
+        "title": "Bina Sifir Darab",
+        "emk": "Nilai murni: tekun membina pola.",
+        "pak21": "Pasangan bina dan semak fakta sifir.",
+        "pemulihan": "Bina kumpulan enam dan tujuh.",
+        "pengayaan": "Cari dua cara memperoleh 8×6."
+    },
+    "MT2-PDP-035": {
+        "title": "Bina Sifir Darab",
+        "emk": "Nilai murni: sabar menguji strategi.",
+        "pak21": "Pasangan lengkap dan semak jadual.",
+        "pemulihan": "Ulang fakta sifir 8 dan 9 berpandu.",
+        "pengayaan": "Buktikan 9×8 menggunakan dua strategi."
+    },
+    "MT2-PDP-036": {
+        "title": "Bina Sifir Darab",
+        "emk": "Nilai murni: jujur menyemak fakta.",
+        "pak21": "Permainan kad ayat darab dan hasil.",
+        "pemulihan": "Ulang kad sifir yang belum dikuasai.",
+        "pengayaan": "Bina kuiz fakta songsang untuk rakan."
+    },
+    "MT2-PDP-037": {
+        "title": "Bina Sifir Darab 1, 0 dan 10",
+        "emk": "Nilai murni: teliti menafsir sifar.",
+        "pak21": "Terangkan pola kepada pasangan.",
+        "pemulihan": "Bina model 4×0 dan 4×1.",
+        "pengayaan": "Cipta tiga soalan anu sifir 1, 0, 10."
+    },
+    "MT2-PDP-038": {
+        "title": "Bina Sifir Darab 1, 0 dan 10",
+        "emk": "Nilai murni: adil dan jujur mencatat skor.",
+        "pak21": "Permainan kad skor berpasangan.",
+        "pemulihan": "Ulang fakta sifir 1, 0 dan 10.",
+        "pengayaan": "Cari dua lagi ayat darab dengan hasil sama."
+    },
+    "MT2-PDP-039": {
+        "title": "Bahagi",
+        "emk": "Nilai murni: teliti menyusun objek.",
+        "pak21": "Model berpasangan: semak saiz kumpulan.",
+        "pemulihan": "Kumpulkan lapan pembilang dua-dua.",
+        "pengayaan": "Cipta dua pembahagian bagi 24 objek."
+    },
+    "MT2-PDP-040": {
+        "title": "Bahagi",
+        "emk": "Nilai murni: adil semasa berkongsi.",
+        "pak21": "Agihan berpasangan: semak sama rata.",
+        "pemulihan": "Kongsi lapan objek kepada dua penerima.",
+        "pengayaan": "Cipta situasi pengongsian 24 objek."
+    },
+    "MT2-PDP-041": {
+        "title": "Bahagi",
+        "emk": "Nilai murni: sistematik mengira langkah.",
+        "pak21": "Rakan semak lompatan garis nombor.",
+        "pemulihan": "Bina lompatan bagi 12÷3.",
+        "pengayaan": "Tunjuk dua cara menyemak 24÷4."
+    },
+    "MT2-PDP-042": {
+        "title": "Bahagi",
+        "emk": "Nilai murni: teliti memilih fakta songsang.",
+        "pak21": "Bina keluarga fakta bersama pasangan.",
+        "pemulihan": "Padankan 18÷3 dengan 3×6.",
+        "pengayaan": "Bina keluarga fakta bagi 7×8."
+    },
+    "MT2-PDP-043": {
+        "title": "Bina Sifir Bahagi",
+        "emk": "Nilai murni: tekun menyemak hasil.",
+        "pak21": "Pasangan bina jadual bahagi.",
+        "pemulihan": "Ulang fakta bahagi menggunakan pembilang.",
+        "pengayaan": "Cipta kuiz bahagi dan fakta darab sepadan."
     }
 }
 
@@ -461,6 +552,110 @@ Y2_DETAILED_ACTIVITIES = {
         "Pasangan gunakan jadual 306 peserta dewasa dan 129 kanak-kanak. Mereka kira jumlah dan beza, kemudian tulis dua ayat jawapan dengan unit. Guru meminta pasangan menerangkan perbezaan kehendak kedua-dua soalan.",
         "Pentaksiran lima situasi",
         "Murid selesaikan 245 buku dan 38 lebih; 316 biji dan 97 kurang; jumlah 187+246 peserta; beza 405−189 peserta; tinggi 128 cm dan 3 cm lebih. Guru semak 283, 219, 433, 216, 131 cm serta strategi dan unit; rekod 4/5."
+    ],
+    "MT2-PDP-031": [
+        "Darab melalui kumpulan sama banyak",
+        "Guru susun empat dulang dengan tiga pembilang setiap satu. Murid mengira jumlah melalui 3+3+3+3=12 dan memadankan 4×3=12. Guru menerangkan maksud bilangan kumpulan dan bilangan objek setiap kumpulan.",
+        "Bina model dan ayat darab",
+        "Pasangan membina dua kumpulan lima objek dan tiga kumpulan empat objek. Seorang menyusun pembilang, seorang merekod ayat tambah berulang dan darab. Mereka bertukar peranan dan menyemak bilangan kumpulan.",
+        "Pentaksiran ayat darab",
+        "Murid bina ayat darab bagi dua kumpulan 4, lima kumpulan 2, tiga kumpulan 3 dan empat kumpulan 5. Guru semak 2×4=8, 5×2=10, 3×3=9, 4×5=20; rekod 3/4 tepat."
+    ],
+    "MT2-PDP-032": [
+        "Putar tatasusunan",
+        "Guru susun dua baris lima pembilang dan putarkan susunan. Murid mengira jumlah yang tidak berubah serta menulis 2×5=5×2=10. Guru menjelaskan hubungan bilangan baris dan lajur dengan ayat darab.",
+        "Banding dua susunan",
+        "Pasangan bina tatasusunan 3×4 dan 2×6, putarkan setiap susunan dan tulis kedua-dua ayat darab. Murid menerangkan mengapa hasil darab sama walaupun baris dan lajur bertukar.",
+        "Pentaksiran pasangan fakta",
+        "Murid bina pasangan ayat bagi 2×3, 3×4, 4×5 dan 2×7. Guru semak 2×3=3×2=6; 3×4=4×3=12; 4×5=5×4=20; 2×7=7×2=14. Rekod 3/4 tepat."
+    ],
+    "MT2-PDP-033": [
+        "Bina sifir daripada pola",
+        "Guru tunjuk lompatan dua-dua dan tiga-tiga pada garis nombor. Murid membina jadual sifir 2 dan 3, kemudian menggunakan dua kali hasil sifir 2 untuk memperoleh sifir 4. Guru semak perkaitan setiap kumpulan.",
+        "Lengkap jadual sifir",
+        "Pasangan gunakan kad kumpulan sama banyak untuk membina pola sifir 4 dan 5. Seorang melengkapkan jadual, seorang menyemak melalui tambah berulang. Murid menerangkan perubahan hasil apabila bilangan kumpulan bertambah.",
+        "Semak empat sifir",
+        "Murid jawab 7×2, 6×3, 8×4 dan 9×5. Guru semak hasil 14, 18, 32 dan 45, minta murid tunjuk strategi bagi satu fakta serta merekod 3/4 tepat."
+    ],
+    "MT2-PDP-034": [
+        "Hubungkan sifir 3 dan 6",
+        "Guru bina tiga kumpulan enam objek sebagai dua set tiga bagi setiap kumpulan. Murid menggunakan dua kali hasil sifir 3 untuk membina sifir 6 dan meneruskan pola enam-enam. Guru semak pengiraan melalui garis nombor.",
+        "Bina sifir 7",
+        "Pasangan menyusun kumpulan tujuh objek, merekod hasil bagi bilangan kumpulan berbeza dan melengkapkan garis nombor. Mereka menukar kad soalan serta menyemak jawapan berdasarkan pola tambah tujuh.",
+        "Uji sifir 6 dan 7",
+        "Murid jawab 4×6, 8×6, 3×7 dan 9×7. Guru semak 24, 48, 21 dan 63 serta meminta penerangan satu strategi pengiraan. Rekod 3/4 tepat."
+    ],
+    "MT2-PDP-035": [
+        "Pola sifir 8 dan 9",
+        "Guru modelkan sifir 8 melalui dua kali hasil sifir 4 dan sifir 9 melalui kumpulan sembilan. Murid memerhatikan beza hasil berturutan serta menyemak dengan pembilang. Guru menerangkan strategi mendapatkan fakta yang belum dihafal.",
+        "Jadual sifir berlubang",
+        "Pasangan melengkapkan jadual sifir 8 dan 9. Seorang menggunakan pola, seorang menyemak melalui tambah berulang. Mereka menerangkan jawapan yang bercanggah sebelum guru mengesahkan hasil.",
+        "Pentaksiran fakta darab",
+        "Murid jawab 3×8, 7×8, 4×9 dan 8×9. Guru semak 24, 56, 36, 72 dan meminta murid membuktikan satu jawapan melalui pola. Rekod 3/4 tepat."
+    ],
+    "MT2-PDP-036": [
+        "Imbas kembali fakta",
+        "Guru menggunakan kad sifir 2 hingga 9. Murid pilih strategi kumpulan sama banyak, pola atau fakta yang diketahui untuk mendapatkan hasil. Guru membincangkan fakta yang kerap dikelirukan tanpa bergantung pada hafalan sahaja.",
+        "Padanan pantas dengan alasan",
+        "Pasangan memadankan kad ayat darab dengan kad hasil pada papan putih mini. Mereka bergilir sebagai penjawab dan penyemak, menerangkan strategi jika tersalah, lalu mengulang kad yang belum dikuasai.",
+        "Pentaksiran lapan fakta",
+        "Murid jawab 7×2, 6×3, 8×4, 9×5, 4×6, 3×7, 7×8 dan 8×9. Guru semak 14, 18, 32, 45, 24, 21, 56, 72 dan merekod penguasaan 6/8."
+    ],
+    "MT2-PDP-037": [
+        "Kumpulan satu, kosong dan sepuluh",
+        "Guru sediakan empat piring dan modelkan empat kumpulan satu, kosong dan sepuluh manik. Murid menulis 4×1=4, 4×0=0, 4×10=40 dan menjelaskan maksud kumpulan kosong. Guru menghubungkan model dengan jadual sifir.",
+        "Banding pola hasil",
+        "Pasangan lengkapkan jadual sifir 1, 0 dan 10 hingga sembilan. Murid menerangkan hasil sifir 1, hasil sifir 0 serta pertambahan sepuluh bagi sifir 10. Guru menyemak kefahaman dengan pertukaran bilangan kumpulan.",
+        "Pentaksiran tiga sifir",
+        "Murid jawab 7×1; 6×0; 8×10; 4×?=40; ?×1=9; 5×?=0. Guru semak 7, 0, 80, 10, 9, 0 dan rekod 5/6 termasuk satu fakta setiap sifir."
+    ],
+    "MT2-PDP-038": [
+        "Kira skor sasaran",
+        "Guru tunjuk jadual skor bagi enam sasaran bernilai 1, tiga sasaran bernilai 5 dan sifar sasaran bernilai 10. Murid tulis 6×1, 3×5 dan 0×10, kemudian terangkan makna setiap hasil. Guru kaitkan skor dengan pola sifir.",
+        "Cabaran kad skor",
+        "Pasangan bermain kad soalan dan jawapan secara bergilir menggunakan penutup botol berlabel. Mereka menyemak sifir yang belum dikuasai dan mencari dua ayat darab yang memberikan hasil sama. Guru meminta alasan melalui model.",
+        "Pentaksiran fakta campuran",
+        "Murid kira 7×10; 9×0; 8×1; 6×4; 3×8; ?×5=35. Guru semak 70, 0, 8, 24, 24, 7 serta padanan 6×4 dan 3×8. Rekod 5/6 dan satu pasangan hasil sama."
+    ],
+    "MT2-PDP-039": [
+        "Kumpulkan objek mengikut saiz",
+        "Guru agihkan sepuluh pembilang ke dalam bekas, dua objek setiap bekas. Murid mengira lima kumpulan dan menulis 10÷2=5. Guru membezakan jumlah objek, saiz kumpulan dan bilangan kumpulan.",
+        "Bina kumpulan sama banyak",
+        "Pasangan kumpulkan 16 objek empat-empat dan 18 objek tiga-tiga. Seorang menyusun, seorang mencatat ayat bahagi dan menyemak tiada objek tertinggal. Mereka bertukar peranan sebelum menerangkan hasil.",
+        "Pentaksiran pengumpulan",
+        "Murid kumpulkan lapan objek dua-dua, 12 empat-empat, 15 lima-lima dan 20 empat-empat. Guru semak bilangan kumpulan 4, 3, 3, 5 serta model yang betul; rekod 3/4."
+    ],
+    "MT2-PDP-040": [
+        "Kongsi sama rata",
+        "Guru mengagihkan 12 pembilang satu demi satu kepada tiga penerima. Murid menyemak setiap penerima mendapat empat objek dan menulis 12÷3=4. Guru membincangkan perbezaan pengongsian dengan pengumpulan mengikut saiz.",
+        "Agih dan semak",
+        "Pasangan kongsi 16 objek kepada empat penerima dan 18 objek kepada tiga penerima. Seorang mengagih, seorang memastikan setiap penerima mendapat bilangan sama, kemudian mereka menulis ayat bahagi dan bertukar peranan.",
+        "Pentaksiran pengongsian",
+        "Murid kongsi sepuluh objek kepada dua penerima, 16 kepada empat, 25 kepada lima dan 21 kepada tiga. Guru semak 5, 4, 5, 7 objek setiap penerima serta agihan sama rata; rekod 3/4."
+    ],
+    "MT2-PDP-041": [
+        "Bahagi melalui tolak berulang",
+        "Guru modelkan 16−4−4−4−4=0 pada garis nombor. Murid mengira empat lompatan dan menulis 16÷4=4. Guru menerangkan bahawa bilangan lompatan, bukan saiz lompatan, ialah hasil bagi.",
+        "Lompatan menurun",
+        "Pasangan gunakan garis nombor untuk 18÷3 dan 30÷5. Mereka mula daripada jumlah objek, menolak kuantiti sama hingga sifar dan mengira bilangan langkah. Guru menyemak arah serta saiz lompatan.",
+        "Pentaksiran tolak berulang",
+        "Murid jawab 12÷3, 20÷5, 24÷4 dan 28÷4 serta tunjuk satu tolak berulang. Guru semak 4, 4, 6, 7 dan langkah yang berakhir pada sifar; rekod 3/4."
+    ],
+    "MT2-PDP-042": [
+        "Hubungkan darab dengan bahagi",
+        "Guru papar tatasusunan 3×6=18. Murid membina 18÷3=6 dan 18÷6=3 daripada baris dan lajur yang sama. Guru menerangkan bagaimana fakta darab membantu mendapatkan dan menyemak hasil bahagi.",
+        "Bina keluarga fakta",
+        "Pasangan membina model untuk 4×6=24 dan 5×7=35. Mereka menulis fakta darab serta dua fakta bahagi bagi setiap model, bertukar kad dan menyemak sama ada ketiga-tiga nombor digunakan dengan betul.",
+        "Pentaksiran fakta songsang",
+        "Murid jawab 18÷2, 24÷3, 32÷4 dan 40÷5 serta semak satu jawapan menggunakan darab. Guru semak 9, 8, 8, 8 dan operasi songsang; rekod 3/4."
+    ],
+    "MT2-PDP-043": [
+        "Bina fakta bahagi daripada pola",
+        "Guru modelkan sifir bahagi 2 dan 4 melalui lompatan menurun pada garis nombor. Murid menghubungkan bilangan lompatan dengan hasil bahagi dan fakta darab. Guru menunjukkan cara menyemak jika hasil belum dihafal.",
+        "Lengkap jadual bahagi",
+        "Pasangan bina sifir bahagi 3 dan 5 menggunakan pembilang serta fakta darab. Mereka melengkapkan jadual, bergilir menyoal dan menjelaskan hasil melalui operasi songsang. Guru membimbing fakta yang masih mengelirukan.",
+        "Pentaksiran empat sifir",
+        "Murid jawab 18÷2, 21÷3, 32÷4 dan 35÷5. Guru semak 9, 7, 8, 7 dan minta murid membuktikan satu hasil dengan darab. Rekod 3/4 tepat."
     ]
 }
 
@@ -492,7 +687,20 @@ Y2_REFLECTION_TARGETS = {
     "MT2-PDP-027": "menolak berturut-turut dalam dua langkah (4/5)",
     "MT2-PDP-028": "mereka cerita bagi ayat matematik (3/4)",
     "MT2-PDP-029": "menyelesaikan masalah tambah dan tolak (3/4)",
-    "MT2-PDP-030": "menyelesaikan masalah perbandingan (4/5)"
+    "MT2-PDP-030": "menyelesaikan masalah perbandingan (4/5)",
+    "MT2-PDP-031": "menulis ayat darab (3/4)",
+    "MT2-PDP-032": "membina pasangan fakta darab (3/4)",
+    "MT2-PDP-033": "menguasai sifir 2 hingga 5 (3/4)",
+    "MT2-PDP-034": "menguasai sifir 6 dan 7 (3/4)",
+    "MT2-PDP-035": "menguasai sifir 8 dan 9 (3/4)",
+    "MT2-PDP-036": "menguasai fakta darab (6/8)",
+    "MT2-PDP-037": "menguasai sifir 1, 0 dan 10 (5/6)",
+    "MT2-PDP-038": "menguasai fakta darab (5/6) dan hasil sama",
+    "MT2-PDP-039": "membahagi melalui pengumpulan (3/4)",
+    "MT2-PDP-040": "membahagi melalui pengongsian (3/4)",
+    "MT2-PDP-041": "membahagi melalui tolak berulang (3/4)",
+    "MT2-PDP-042": "membahagi dan menyemak dengan darab (3/4)",
+    "MT2-PDP-043": "menguasai sifir bahagi 2 hingga 5 (3/4)"
 }
 
 def reflection_for(state, edit, rows):
