@@ -157,7 +157,9 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
     compound_display={
         "MT3-PDP-009":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.",
         "MT3-PDP-043":"3.1.6(i) Menolak pecahan wajar berpenyebut sama; 3.1.6(ii) Penyebut 2 dengan 4/6/8/10; 3.1.6(iii) Penyebut 3 dengan 6/9; 3.1.6(v) Penyebut 4 dengan 8."
-    } if year==3 else {}
+    } if year==3 else {
+        "MT2-PDP-089":"6.2.2 Menimbang objek; 6.2.3 Menganggar jisim."
+    }
     # DSKP KSSR (Semakan 2017), Y2 p54; Y3 pp34,38,42.
     # Only the five rehearsed mapping identities may receive these labels.
     sk_display={
