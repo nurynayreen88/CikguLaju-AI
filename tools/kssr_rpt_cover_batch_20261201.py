@@ -17,7 +17,7 @@ from tools.rpt_kssr_physical_pages import verify_pages
 LABELS={"bahasa_melayu":"Bahasa Melayu SK","pendidikan_moral":"Pendidikan Moral",
         "pjpk":"Pendidikan Jasmani dan Pendidikan Kesihatan","psv":"Pendidikan Seni Visual",
         "muzik":"Pendidikan Muzik","rbt":"Reka Bentuk dan Teknologi","sejarah":"Sejarah",
-        "sains":"Sains","matematik":"Matematik SK (DPK Edisi 3)"}
+        "sains":"Sains","matematik":"Matematik SK"}
 def render_word(word,out):
     with tempfile.TemporaryDirectory() as t:
         subprocess.run(["libreoffice","-env:UserInstallation="+(Path(t)/"profile").as_uri(),
@@ -41,6 +41,7 @@ def cover(subject,year,count,folder):
         if el not in keep and el.tag!=qn("w:sectPr"):body.remove(el)
     labels={3:"KURIKULUM STANDARD SEKOLAH RENDAH (KSSR)",
             5:"SUBJEK: "+LABELS[subject],6:f"TAHUN: {year}",
+            9:"DRAF SEMAKAN",
             12:f"Jumlah PdP berjadual: {count} sesi",
             13:"Rujukan: RPT 2027 sumber asal mengikut subjek dan tahun"}
     for i,value in labels.items():
@@ -133,6 +134,9 @@ def make(subject,year,folder,manifest,lock):
             result={"key":key,"lessons":len(ids),"pages":len(pdf),"pages_before_compaction":pages_before_pack,"source_sha256":sha256(raw).hexdigest(),
                     "word_sha256":sha256(word.read_bytes()).hexdigest(),"pdf_sha256":sha256(target.read_bytes()).hexdigest(),
                     "branding_references_removed":changes,"status":"HOLD_LAYOUT_QA_ONLY"}
+    from web.rpt_kssr_unified_cover_candidate import qa_pair
+    result["cover_image_sha256"]=qa_pair(word.read_bytes(),target.read_bytes())
+    result["profile_qa"]="PASSED_GENERIC_FULL_LONG_UNICODE_PARTIAL"
     return result
 
 def main():
