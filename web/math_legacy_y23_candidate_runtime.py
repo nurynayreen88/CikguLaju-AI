@@ -152,6 +152,18 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         mass_records.append({"lesson_id":"MT3-PDP-043","sk":original["sk"],"original_title":original["title"],"original_sp":original["sp"],"original_tb":"93-94","proposed_title":original["title"],"proposed_sp":blocker["textbook_sp_on_pages"],"proposed_sp_description":"Menolak dua pecahan wajar: 3.1.6(i) penyebut sama; 3.1.6(ii) penyebut 2 dengan 4, 6, 8 dan 10; 3.1.6(iii) penyebut 3 dengan 6 dan 9; 3.1.6(v) penyebut 4 dengan 8.","ready":False})
         revisions["MT3-PDP-043"]={**original,"sp":blocker["textbook_sp_on_pages"],"objective":"Pada akhir PdP, murid dapat menolak dua pecahan wajar dengan penyebut sama atau berkaitan (2 dengan 4, 6, 8 atau 10; 3 dengan 6 atau 9; 4 dengan 8).","criteria":"Jawab sekurang-kurangnya tiga daripada empat soalan meliputi empat kumpulan penyebut, dalam bentuk termudah.","activities":["Guru modelkan 7/9−4/9=1/3 dan 7/8−1/2=3/8 melalui jalur pecahan.","Pasangan selesaikan 5/6−1/3 dan 3/4−1/8; murid jelaskan penyebut sepunya.","Murid jawab 7/10−3/10, 5/8−1/2, 7/9−1/3 dan 5/8−1/4. Kunci: 2/5, 1/8, 4/9, 3/8."],"mapping_rehearsal":True}
         assert len(revisions)==33
+    if year==2:
+        followup5=json.loads((root/"audits/math_legacy_y2_content_followup_batch05_20261201.json").read_text(encoding="utf-8"))
+        assert followup5["source_commit"]==PIN and followup5["status"]=="QA_HOLD" and followup5["ready"] is False
+        expected5={f"MT2-PDP-{n:03d}" for n in (1,4,5,8,9,10,11,13,14,15,16,17,18)}
+        assert {r["lesson_id"] for r in followup5["records"]}==expected5 and len(followup5["records"])==13
+        assert set(revisions).isdisjoint(expected5)
+        for record in followup5["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==69
     # Full descriptive compounds for exactly the two observed failing PDFs.
     # The source identity guard below must succeed before replacing the field.
     compound_display={
@@ -248,7 +260,7 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==89
+        assert sum(len(entry[0]) for entry in result.values())==102
         assert sum(len(entry[3]) for entry in result.values())==5
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
