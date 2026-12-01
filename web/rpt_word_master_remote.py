@@ -4,7 +4,6 @@ Never expose the credential or forward arbitrary user-supplied destinations.
 import os
 from urllib.request import Request,build_opener,HTTPRedirectHandler
 from io import BytesIO
-import fitz
 URL="https://cikgulaju-word-master-converter.onrender.com/convert"
 class NoRedirects(HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs):return None
@@ -19,6 +18,7 @@ def convert(raw,expected_pages,*,timeout=22):
         if r.status!=200 or r.headers.get_content_type()!="application/pdf":raise RuntimeError("Converter response")
         pdf=r.read(25*1024*1024+1)
     if not 8000<=len(pdf)<=25*1024*1024 or not pdf.startswith(b"%PDF-"):raise ValueError("Invalid PDF")
+    import fitz
     with fitz.open(stream=pdf,filetype="pdf") as d:
         if len(d)!=expected_pages:raise ValueError("Pagination mismatch")
     return pdf
@@ -34,6 +34,7 @@ def smoke():
     t.cell(1,0).text="PdP 001";t.cell(1,1).text="Synthetic sample only"
     b=BytesIO();d.save(b)
     pdf=convert(b.getvalue(),1,timeout=22)
+    import fitz
     with fitz.open(stream=pdf,filetype="pdf") as p:
         if "PdP 001" not in p[0].get_text():raise ValueError("Synthetic text missing")
     return True
