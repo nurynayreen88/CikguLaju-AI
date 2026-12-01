@@ -1022,7 +1022,7 @@ except Exception as _science_identity_error:
     print("CIKGULAJU_SCIENCE_5P_NATIVE_AUDIT_UNAVAILABLE",type(_science_identity_error).__name__,flush=True)
 
 
-# Optional legacy mainstream SK Maths Year 2/3 ordinary RPH release.
+# Optional legacy mainstream SK Maths Year 2 ordinary RPH release.
 # QA_HOLD never activates. Keep this after existing subject and style adapters.
 try:
     from web.math_legacy_y23_release import install as install_math_legacy_y2

@@ -2119,14 +2119,28 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             return rows
         pairs=state.get("_rph_verified_display_standard_pairs") or []
         if not pairs:
-            return rows
+            # Telegram's PdP picker stores grouped codes instead of Web's
+            # display pairs. Match those selections to the current catalogue
+            # so a stale bot menu cannot silently override reviewed mappings.
+            if not state.get("quick_material_flow"):
+                return rows
+            pairs=[
+                row for row in runtime._sm2542_rows(state["year"],state["subject"])
+                if row.get("pdp_sequence_code")==code and row.get("pdp_title")==state.get("pdp_title")
+            ]
+            for kind in ("sk","sp"):
+                selected=set().union(*(parse_standard_codes(value)
+                    for value in state.get("grouped_"+kind+"_codes",[])))
+                expected=set().union(*(parse_standard_codes(pair.get(kind+"_code"))
+                    for pair in pairs))
+                if not selected or selected!=expected:
+                    return rows
         full=full_standard_rows(root,year,pairs)
         full_standard_values.update(" ".join(v.split()) for v in full.values())
         if not edit:
             return {**rows,**full}
         if state.get("pdp_title")!=edit["title"]:
             return rows
-        pairs=state.get("_rph_verified_display_standard_pairs") or []
         for key in ("sk","sp"):
             actual=set().union(*(parse_standard_codes(pair.get(key+"_code")) for pair in pairs))
             if actual!=parse_standard_codes(edit[key]):

@@ -24,7 +24,7 @@
     "prior_candidate_run_id": 46622650359
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "a6cb2c888fab6d0be9a8a81dd78965486e1835ba",
+    "web/math_legacy_y23_candidate_runtime.py": "f14dcadc81ab33719aa7d4b31c1b953862feef68",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -33,7 +33,7 @@
     "audits/math_legacy_y2_jisim_source_mapping_20261201.json": "762aa155f74f50c7aaf42c9325d617659df1a7a8",
     "audits/math_legacy_y2_content_followup_batch05_20261201.json": "7300ee463535a752166a00e77d983275f196fbba",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "5fe4ef0f027e023059d11f49ab9d11ff75e8d26e",
+    "tools/audit_math_legacy_y23_20261130.py": "b97976d468adf9b23c19d57b1796e495afec9ba9",
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",

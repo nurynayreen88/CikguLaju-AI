@@ -125,6 +125,49 @@ def reflection_9pt(data,fmt):
         body=[s for s in spans if s["bbox"][0]>label["bbox"][2] and s["bbox"][1]>=label["bbox"][1]-20 and s["bbox"][3]<pdf[0].rect.height-20 and s["text"].strip()]
         return abs(label["size"]-9)<0.1 and bool(body) and all(abs(s["size"]-9)<0.1 for s in body if s["bbox"][1]>=label["bbox"][1]-2)
 
+def check_telegram_selection(runtime, year, lesson, source, candidate, root, output):
+    """Exercise the bot's own selection state and both native writers."""
+    from pathlib import Path
+    from unittest.mock import patch
+    from uuid import uuid4
+    cid = -144200002
+    initial = {
+        "year": f"Tahun {year}",
+        "subject": "Matematik",
+        "_sm2542_rows": source,
+        "_sm2542_pdp_codes": [lesson],
+    }
+    with patch.dict(runtime.state, {cid: initial}), patch.object(
+        runtime, "_temporary_auto_pack_v2386", return_value="selection_ready"
+    ):
+        assert runtime._math2599_auto_commit_v25169(cid, 0)=="selection_ready"
+        state=dict(runtime.state[cid])
+    assert "_rph_verified_display_standard_pairs" not in state
+    group=[row for row in source if row.get("pdp_sequence_code")==lesson]
+    expected=candidate.full_standard_rows(root, year, group)
+    state.update(rph_class="2 Amanah", rph_date="01/02/2027",
+                 rph_day="Isnin", rph_time="08:00 - 09:00", rph_students="30",
+                 rph_teacher_reflection="Semak hasil murid.")
+    source_text=runtime._local_rph_text(state)
+    fields=runtime._rph_rows(state, source_text)
+    assert "Aktiviti 1" in fields["AKTIVITI UTAMA"], lesson
+    for fmt, writer, suffix in (
+        ("word", runtime.create_word_file, ".docx"),
+        ("pdf", runtime.create_pdf_file, ".pdf"),
+    ):
+        path=Path(writer(state, source_text, "qa"+uuid4().hex))
+        try:
+            payload=path.read_bytes()
+            text, geometry=inspect(payload, fmt)
+            assert geometry and check_full_standards(text, expected), (lesson,fmt)
+            assert premium_header_ok(payload, fmt), (lesson,fmt)
+            assert "Aktiviti 1" in text, (lesson,fmt)
+            (output/"telegram"/(lesson+suffix)).write_bytes(payload)
+        finally:
+            path.unlink(missing_ok=True)
+    print("TELEGRAM_RPH_SELECTION_PASS", lesson, flush=True)
+
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--year",type=int,choices=(2,),required=True)
@@ -177,6 +220,9 @@ def main():
             for lesson,group in _available_groups(source,unit,a.year,"MATH").items():
                 choices.append((unit["value"],lesson,group))
         assert choices and len({(u,l) for u,l,_ in choices})==len(choices)
+        (a.output/"telegram").mkdir(exist_ok=True)
+        for lesson in mapping_rehearsed:
+            check_telegram_selection(runtime,a.year,lesson,source,candidate,candidate_path.parents[1],a.output)
         for i,(unit,lesson,group) in enumerate(choices,1):
             row={"lesson_id":lesson,"unit":unit,"title":group[0].get("pdp_title"),"issues":[],"ready":False}
             selection={**query,"unit":unit,"lesson":lesson}
