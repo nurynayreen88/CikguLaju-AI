@@ -14,6 +14,14 @@ from flask import Flask
 from web.english_rpt_2027_http import _has_paid_access
 from web.rpt_2027_all_http import create_all_rpt_blueprint
 from web.kp2027_year1_rpt_combined import SUBJECTS, document
+from web.kp2027_year1_rpt_revised_combined import document as revised_document
+
+NEW_SUBJECTS = {"english":"bahasa_inggeris_sk", "bahasa_arab":"bahasa_arab",
+                "pendidikan_islam":"pendidikan_islam", "pendidikan_moral":"pendidikan_moral"}
+ALL_CODES = tuple(SUBJECTS) + tuple(NEW_SUBJECTS)
+
+def combined_document(code, fmt):
+    return revised_document(NEW_SUBJECTS[code], fmt) if code in NEW_SUBJECTS else document(code, fmt)
 
 PREFIX="/api/rpt/2027/kp2027/tahun-1/gabungan/"
 
@@ -52,21 +60,22 @@ class RPTWordPaidOnlyGate(unittest.TestCase):
             catalogue=self.client.get("/api/rpt/2027/catalog").get_json()
             self.assertFalse(catalogue["personalization_allowed"])
             options=catalogue["kp2027_rpt_available"]
-            self.assertEqual(len(options),3)
+            self.assertEqual(len(options),7)
+            self.assertEqual({row["code"] for row in options}, set(ALL_CODES))
             for row in options:
                 self.assertTrue(row["pdf_ready"])
                 self.assertTrue(row["docx_ready"])
                 self.assertTrue(row["download_enabled"])
                 self.assertFalse(row["docx_download_enabled"])
                 self.assertTrue(row["word_paid_only"])
-            for code in SUBJECTS:
+            for code in ALL_CODES:
                 with self.subTest(subject=code):
                     word=self.client.get(PREFIX+code+".docx")
                     self.assertEqual(word.status_code,403)
                     self.assertIn("berbayar",word.get_json()["error"])
                     self.assertEqual(word.headers["Cache-Control"],"no-store, private")
                     pdf=self.client.get(PREFIX+code+".pdf")
-                    expected,name,digest=document(code,"pdf")
+                    expected,name,digest=combined_document(code,"pdf")
                     self.assertEqual(pdf.status_code,200)
                     self.assertEqual(pdf.data,expected)
                     self.assertEqual(pdf.headers["X-RPT-Source-SHA256"],digest)
@@ -92,9 +101,9 @@ class RPTWordPaidOnlyGate(unittest.TestCase):
                         self.assertTrue(catalogue["personalization_allowed"])
                         self.assertTrue(all(row["docx_download_enabled"]
                                             for row in catalogue["kp2027_rpt_available"]))
-                        for code in SUBJECTS:
+                        for code in ALL_CODES:
                             response=self.client.get(PREFIX+code+".docx")
-                            expected,name,digest=document(code,"docx")
+                            expected,name,digest=combined_document(code,"docx")
                             self.assertEqual(response.status_code,200)
                             self.assertEqual(response.data,expected)
                             self.assertEqual(response.mimetype,
