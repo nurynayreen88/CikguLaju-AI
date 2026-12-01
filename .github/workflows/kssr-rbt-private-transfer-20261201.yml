@@ -1,4 +1,4 @@
-name: RBT one-run private HOLD transfer
+name: RBT one-run private HOLD transfer retry (RBT scope only)
 on:
   push:
     branches: [staging/kssr-rpt-cover-batch-20261201]
