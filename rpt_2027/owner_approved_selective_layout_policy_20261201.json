@@ -1,0 +1,29 @@
+{
+  "version": "2026-12-01",
+  "status": "OWNER_APPROVED_POLICY",
+  "scope": "All RPT; audit actual current delivered Word and PDF independently before deciding",
+  "cover": {
+    "rule": "Standardize cover only for every existing RPT; use approved centered crest geometry and per-subject colors; no group designation, no duplicate teacher name.",
+    "reference": "rpt_2027/approved_cover_geometry_20261201.json"
+  },
+  "body": {
+    "default": "PRESERVE",
+    "classifications": [
+      "COVER_ONLY",
+      "REVIEW_EXCESS_WHITESPACE",
+      "REFLOW_VERIFIED"
+    ],
+    "rule": "Retain good teaching pages; adjust pagination only where nonfinal teaching pages have substantial avoidable blank space. Final pages, closure pages, large indivisible content, and deliberate section transitions are exempt from automatic reflow.",
+    "preservation": [
+      "SK/SP/CS/LS full content",
+      "PdP/Lesson sequence and identifiers",
+      "dates and weekly allocation for both groups",
+      "time allocation",
+      "source references and hyperlinks",
+      "academic status",
+      "font readability"
+    ],
+    "acceptance": "Compare rendered before/after; cover-only PDF teaching pages must be pixel-identical with unchanged links; Word must retain all body table and paragraph XML and render unchanged except cover. Reflow requires row-content and ordered lesson parity plus actual render heading, margin, clipping, and whitespace checks.",
+    "release": "Separate per subject and year where necessary. Never overwrite approved or concurrent releases; verify current production source and use immutable versioned objects. No change to entitlements or academic approval."
+  }
+}
