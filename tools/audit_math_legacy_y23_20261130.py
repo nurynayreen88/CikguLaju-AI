@@ -145,10 +145,11 @@ def check_telegram_selection(runtime, year, lesson, source, candidate, root, out
     assert "_rph_verified_display_standard_pairs" not in state
     group=[row for row in source if row.get("pdp_sequence_code")==lesson]
     expected=candidate.full_standard_rows(root, year, group)
-    state.update(rph_class="2 Amanah", rph_date="01/02/2027",
+    # The bot sets task to rph when the teacher submits Word or PDF.
+    state.update(task="rph", rph_class="2 Amanah", rph_date="01/02/2027",
                  rph_day="Isnin", rph_time="08:00 - 09:00", rph_students="30",
                  rph_teacher_reflection="Semak hasil murid.")
-    source_text=runtime._local_rph_text(state)
+    source_text=runtime._inject_worksheet_differentiation_into_rph(runtime._local_rph_text(state))
     fields=runtime._rph_rows(state, source_text)
     assert "Aktiviti 1" in fields["AKTIVITI UTAMA"], lesson
     for fmt, writer, suffix in (

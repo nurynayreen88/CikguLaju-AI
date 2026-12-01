@@ -152,7 +152,7 @@ def install_private_header(runtime, *, private_qa=False):
         @wraps(original)
         def scoped(state,*args,**kwargs):
             result=original(state,*args,**kwargs)
-            if state.get("subject")!="Matematik" or state.get("year")!="Tahun 2":
+            if state.get("task")!="rph" or state.get("subject")!="Matematik" or state.get("year")!="Tahun 2":
                 return result
             year=int(state["year"][-1])
             key=state.get("pdp_sequence_code")
