@@ -74,3 +74,16 @@ Status: arahan pemilik direkodkan pada cabang calon, bukan bukti pelaksanaan ata
 ### Tiga jadual isi RPH — pembetulan arahan pemilik 1 Disember 2026
 
 Kekalkan kotak maklumat atas dan TIGA jadual isi: (1) SK/SP hingga Pentaksiran; (2) Set Induksi, Aktiviti Utama dan Penutup atau fasa 5P; (3) Pemulihan / Pengayaan bersama dalam satu baris, diikuti baris Refleksi dalam jadual yang sama. Jarak antara jadual 1 dan 2 mesti sama dengan jarak antara jadual 2 dan 3. Semua bingkai sama lebar dan sejajar. Setiap SP bermula pada baris baharu, sejajar mengikut arah bahasa, dengan kod dan deskripsi penuh dipelihara. Kekalkan warna, font, penjarakan dan isi yang diluluskan. Jangan pecahkan Pemulihan/Pengayaan atau Refleksi menjadi jadual tambahan. Contoh `RPH_Matematik_T2_PdP001_Tiga_Jadual.docx` telah dirender satu halaman A4. PDF ditukar daripada Word. Pembetulan ini menggantikan arahan lima jadual sebelumnya; belum dilaksanakan dalam produksi.
+
+### Format induk muktamad — diluluskan pemilik 1 Disember 2026
+
+Rujukan visual muktamad: RPH_Matematik_T2_PdP001_Refleksi_Baris_Baharu.docx dan PDF hasil penukaran Word. Pemilik mengesahkan contoh ini dengan arahan “ok cun. teruskan ikut format ni”. Ketetapan ini menggantikan contoh pertengahan yang bercanggah.
+
+- Kotak identiti dan maklumat guru menggunakan pastel sama mengikut subjek; label jadual sewarna, ruang isi putih. Kekalkan empat kotak keseluruhan (satu kepala dan tiga jadual isi), lebar sejajar dan jarak antara jadual seragam. Jangan pecahkan Pemulihan / Pengayaan dan Refleksi kepada jadual tambahan.
+- Font panel identiti LTR 11 pt, nilai tidak bold; panel guru dan isi 9 pt; tajuk utama tengah; label fasa dan tajuk aktiviti bold. Kekalkan penjajaran label/nilai dan spacing contoh. PI/BA kekalkan arah tulisan yang telah diluluskan.
+- SK dan SP lengkap mengikut sumber, setiap kod berlainan pada baris sendiri. Ayat induk SP yang mempunyai pecahan (i), (ii), (iii) dipaparkan sekali sahaja, kemudian setiap pecahan pada baris sendiri tanpa kehilangan deskripsi atau kod. Tiada pengulangan induk.
+- Aktiviti khusus berdasarkan tajuk, SK/SP dan sumber buku. Tajuk Aktiviti 1, 2, 3 kekal bold; setiap tindakan guru/murid ialah langkah bernombor pada baris sendiri. Nombor bermula semula pada 1 bagi setiap aktiviti. Prinsip sama bagi fasa RPH 5P.
+- Refleksi automatik menggunakan kriteria kejayaan sebenar; ayat murid belum/tidak menguasai bermula pada baris baharu, diikuti tindakan susulan khusus. Refleksi manual guru tidak diubah.
+- Word ialah induk; PDF dihasilkan terus daripada Word. Pelihara isi yang sudah disahkan; jangan audit akademik semula semata-mata untuk pembetulan susun atur. Selesaikan secara batch besar KSSR SK Tahun 2–6, RPH biasa dan 5P. Jangan ubah lagi reka bentuk diluluskan tanpa arahan pemilik.
+
+Status: contoh tempatan diluluskan; integrasi dan penerbitan sebenar masih memerlukan pengesahan. Tiada kelulusan produksi palsu.
