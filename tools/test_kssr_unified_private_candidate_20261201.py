@@ -73,4 +73,24 @@ class TestPrivateRelease(unittest.TestCase):
         with patch("web.english_rpt_2027_http._has_paid_access",return_value=True):
             with self.assertRaises(r.ReleaseUnavailable):self.read("docx",{"id":1},lambda *a,**k:Response(b"x"*len(self.word)))
             with self.assertRaises(r.ReleaseUnavailable):self.read("pdf",{"id":1},lambda *a,**k:self.fail("Unexpected network"),"f"*64)
+    def test_incremental_subject_release_does_not_enable_other_subjects(self):
+        self.path.unlink()
+        self.data["subject"]="rbt"
+        self.data["files"]={k:v for k,v in self.data["files"].items() if k.startswith("rbt:")}
+        path=self.path.with_name("rbt.json")
+        def pin_batch():
+            raw=json.dumps(self.data).encode();path.write_bytes(raw)
+            return json.dumps({"rbt":r.digest(raw)})
+        with patch.dict(os.environ,{"CIKGULAJU_RPT_KSSR_SUBJECT_MANIFEST_PINS":pin_batch()}):
+            self.assertEqual(set(r.manifest(self.root,"rbt")["files"]),{"rbt:4","rbt:5","rbt:6"})
+            self.assertIsNotNone(r.entry("rbt",4,self.source,root=self.root))
+            self.assertIsNone(r.entry("psv",2,self.source,root=self.root))
+            self.assertIsNone(r.entry("rbt",2,self.source,root=self.root))
+            self.assertIsNone(r.manifest(self.root))
+        self.data["files"].pop("rbt:6")
+        with patch.dict(os.environ,{"CIKGULAJU_RPT_KSSR_SUBJECT_MANIFEST_PINS":pin_batch()}):
+            self.assertIsNone(r.manifest(self.root,"rbt"))
+        self.data["status"]="HOLD"
+        with patch.dict(os.environ,{"CIKGULAJU_RPT_KSSR_SUBJECT_MANIFEST_PINS":pin_batch()}):
+            self.assertIsNone(r.manifest(self.root,"rbt"))
 if __name__=="__main__":unittest.main()
