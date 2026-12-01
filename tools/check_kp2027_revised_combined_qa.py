@@ -55,8 +55,8 @@ def main():
             assert "VERSI SEMAKAN" in text
             assert [t._tbl.xml for t in a.tables] == [t._tbl.xml for t in b.tables]
         print("PASS", subject, fmt)
-    assert unchanged == 50
-    print("All 8 documents passed; 50 non-cover PDF pages identical; status remains HOLD.")
+    assert unchanged == 51
+    print("All 8 documents passed; 51 non-cover PDF pages identical; status remains HOLD.")
 
 
 if __name__ == "__main__":

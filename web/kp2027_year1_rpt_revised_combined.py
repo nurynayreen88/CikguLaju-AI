@@ -10,13 +10,12 @@ from web.kp2027_year1_rpt_combined import BundleUnavailable
 from web.kp2027_year1_rpt_four_subject_registry import SUBJECTS
 
 ROOT = Path(__file__).resolve().parents[1]
-BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_replacement_HOLD.zip"
-BUNDLE_SHA = "11ec61b9552776b25f5fd8705d69496bb1a8586e26c627ab8b10d78c6e433d6d"
-INNER_SHA = "87660f932f0ef152f1355571ebe7985684f9c0e129d6ff5f7223c837005654b4"
+BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_activity_HOLD.zip"
+BUNDLE_SHA = "1112d88c3393da79355a15bebc6585e0a1c86167f8c8e4303e0ee3ea8ffc84a6"
 LABELS = {"bahasa_inggeris_sk":"Bahasa Inggeris SK", "bahasa_arab":"Bahasa Arab",
           "pendidikan_islam":"Pendidikan Islam", "pendidikan_moral":"Pendidikan Moral"}
 SP_COUNTS = dict(zip(LABELS,(24,20,24,57)))
-PAGES = dict(zip(LABELS,(18,13,11,12)))
+PAGES = dict(zip(LABELS,(19,13,11,12)))
 # Deliberately empty. A future separately approved release must replace the
 # HOLD source and explicitly approve each subject; not an environment toggle.
 APPROVED_SUBJECTS = frozenset()
@@ -27,15 +26,9 @@ def read_review():
         if BUNDLE.is_symlink() or not BUNDLE.is_file():
             raise ValueError("Missing revised package")
         payload = BUNDLE.read_bytes()
-        if len(payload)!=623848 or sha256(payload).hexdigest()!=BUNDLE_SHA:
+        if len(payload)!=649433 or sha256(payload).hexdigest()!=BUNDLE_SHA:
             raise ValueError("Outer digest mismatch")
-        with ZipFile(BytesIO(payload)) as outer:
-            member = "KP2027_RPT_4_SUBJEK_AB_REVISED_HOLD.zip"
-            if outer.namelist()!=[member] or outer.getinfo(member).file_size!=626982:
-                raise ValueError("Unexpected outer contents")
-            inner = outer.read(member)
-        if sha256(inner).hexdigest()!=INNER_SHA:
-            raise ValueError("Inner digest mismatch")
+        inner = payload
         with ZipFile(BytesIO(inner)) as z:
             expected = {f"RPT_KP2027_T1_{s}_AB_GABUNGAN_SEMAKAN.{f}":(s,f)
                         for s in SUBJECTS for f in ("docx","pdf")}
