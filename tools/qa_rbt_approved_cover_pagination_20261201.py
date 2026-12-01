@@ -9,6 +9,9 @@ from collections import Counter
 import fitz
 from docx import Document
 from docx.oxml.ns import qn
+from copy import deepcopy
+from docx.text.paragraph import Paragraph
+from docx.oxml import OxmlElement
 from tools import build_kssr_rpt_merged_week_batch_20261126 as source
 from tools.kssr_rpt_compact_measured_20261201 import compact,snapshot
 from tools.rpt_kssr_physical_pages import verify_pages
@@ -52,7 +55,7 @@ def approved_cover(year,identity=None):
         text(p,fitz.Rect(90,354,W-90,380),f"TAHUN {year}",13,color=MUTED)
         for y in (394.3,438.3,478.3,518.3):p.draw_line((W/2-192,y),(W/2+192,y),color=LINE,width=.7)
         for y,label in ((406,"Disediakan oleh:"),(446,"Disemak oleh:"),(486,"Disahkan oleh:")):
-            text(p,fitz.Rect(236,y,343,y+26),label,11,"Regular",MUTED,0)
+            text(p,fitz.Rect(205,y,345,y+26),label,11,"Regular",MUTED,0)
         text(p,fitz.Rect(348,406,607,433),teacher,12,align=0)
         raw=doc.tobytes(garbage=4,deflate=True)
         png=p.get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).tobytes("png")
@@ -77,6 +80,60 @@ def check(blob,raw,ids,links):
         assert actual==ids
         assert Counter(l["uri"] for page in list(p)[1:] for l in page.get_links() if l["kind"]==fitz.LINK_URI)==Counter(links)
         return len(p),used_heights(p)
+def repack_rows(blob,rows_per_page):
+    """RBT pilot: repack whole weeks, preserve original lesson cell XML."""
+    doc=Document(BytesIO(blob));original=doc.tables;before=snapshot(doc)
+    weeks=[]
+    for t in original:
+        for row in t.rows[1:]:
+            label=row.cells[0].text
+            if not weeks or weeks[-1][0]!=label:weeks.append((label,[]))
+            weeks[-1][1].append(deepcopy(row._tr))
+    groups=[];current=[];n=0
+    for label,rows in weeks:
+        if current and n+len(rows)>rows_per_page:
+            groups.append(current);current=[];n=0
+        current.append((label,rows));n+=len(rows)
+    if current:groups.append(current)
+    assert all(sum(len(rows) for _,rows in g)<=rows_per_page for g in groups)
+    first=original[0]._tbl;template=deepcopy(first)
+    for tr in list(template.tr_lst)[1:]:template.remove(tr)
+    from tools.rpt_physical_page_tables import next_page_section
+    for t in original[1:]:
+        between=t._tbl.getprevious()
+        assert between.tag==qn("w:p") and between.xpath("./w:pPr/w:sectPr")
+        between.getparent().remove(between);t._tbl.getparent().remove(t._tbl)
+    for i,g in enumerate(groups):
+        if i:next_page_section(doc,first)
+        clone=deepcopy(template)
+        for label,rows in g:
+            label_tc=deepcopy(rows[0].tc_lst[0])
+            for k,row in enumerate(rows):
+                tr=deepcopy(row)
+                if k==0:tr.replace(tr.tc_lst[0],deepcopy(label_tc))
+                else:
+                    tc=tr.tc_lst[0];prop=tc.get_or_add_tcPr()
+                    m=prop.find(qn("w:vMerge"))
+                    if m is None:m=OxmlElement("w:vMerge");prop.append(m)
+                    m.set(qn("w:val"),"continue")
+                    for p in list(tc.p_lst):tc.remove(p)
+                    tc.append(OxmlElement("w:p"))
+                if k==0 and len(rows)>1:
+                    prop=tr.tc_lst[0].get_or_add_tcPr();m=prop.find(qn("w:vMerge"))
+                    if m is None:m=OxmlElement("w:vMerge");prop.append(m)
+                    m.set(qn("w:val"),"restart")
+                clone.append(tr)
+        for j,tr in enumerate(clone.tr_lst):
+            for node in tr.xpath(".//w:p"):
+                fmt=Paragraph(node,doc).paragraph_format
+                fmt.keep_with_next=j<len(clone.tr_lst)-1
+                fmt.keep_together=True
+        first.addprevious(clone)
+    first.getparent().remove(first)
+    out=BytesIO();doc.save(out);raw=out.getvalue()
+    assert snapshot(Document(BytesIO(raw)))==before,"Row text changed"
+    return raw
+
 def main():
     year=4
     manifest=json.loads((source.ROOT/"manifest.json").read_text())
@@ -105,6 +162,16 @@ def main():
                 print(json.dumps({"limit":limit,"pages":count,"table_heights_pt":heights,"status":"PASS"}),flush=True)
             except (AssertionError,ValueError,subprocess.SubprocessError) as e:
                 print(json.dumps({"limit":limit,"status":"REJECTED","reason":str(e)}),flush=True)
+        for target in (6,7,8,9,10,11,12):
+            try:
+                packed=repack_rows(base,target)
+                word.write_bytes(packed);pdf=render(word,folder,"rows"+str(target))
+                count,heights=check(packed,pdf,ids,links)
+                score=(count,sum(max(0,450-h) for h in heights[:-1]),-min(heights[:-1] or heights))
+                options.append((score,"rows-"+str(target),packed,pdf,heights))
+                print(json.dumps({"target_rows":target,"pages":count,"table_heights_pt":heights,"status":"PASS"}),flush=True)
+            except (AssertionError,ValueError,subprocess.SubprocessError) as e:
+                print(json.dumps({"target_rows":target,"status":"REJECTED","reason":str(e)}),flush=True)
         assert options,"No valid compact layout"
         score,limit,packed,pdf,heights=min(options,key=lambda x:x[0])
         assert score[0]<=baseline[0]
@@ -121,7 +188,7 @@ def main():
                 t=check_cover[0].get_text()
                 assert len(check_cover)==1
                 assert "Kumpulan" not in t and "NAMA GURU" not in t
-                assert all(t.count(x)==1 for x in ("Disediakan oleh:","Disemak oleh:","Disahkan oleh:"))
+                assert all(" ".join(t.split()).count(x)==1 for x in ("Disediakan oleh:","Disemak oleh:","Disahkan oleh:")), repr(t)
                 teacher=profile.get("teacher","")
                 if teacher and teacher.isascii():assert " ".join(teacher.split()) in " ".join(t.split())
                 if profile.get("logo"):
