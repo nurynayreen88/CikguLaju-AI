@@ -1,4 +1,4 @@
-name: Approved RBT cover and flexible physical page pilot — week row packing
+name: Approved RBT cover and flexible physical page pilot — continuous table
 on:
   push:
     branches: [qa/rpt-approved-cover-layout-rbt-20261201]
