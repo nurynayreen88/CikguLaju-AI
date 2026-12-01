@@ -152,6 +152,12 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         mass_records.append({"lesson_id":"MT3-PDP-043","sk":original["sk"],"original_title":original["title"],"original_sp":original["sp"],"original_tb":"93-94","proposed_title":original["title"],"proposed_sp":blocker["textbook_sp_on_pages"],"proposed_sp_description":"Menolak dua pecahan wajar: 3.1.6(i) penyebut sama; 3.1.6(ii) penyebut 2 dengan 4, 6, 8 dan 10; 3.1.6(iii) penyebut 3 dengan 6 dan 9; 3.1.6(v) penyebut 4 dengan 8.","ready":False})
         revisions["MT3-PDP-043"]={**original,"sp":blocker["textbook_sp_on_pages"],"objective":"Pada akhir PdP, murid dapat menolak dua pecahan wajar dengan penyebut sama atau berkaitan (2 dengan 4, 6, 8 atau 10; 3 dengan 6 atau 9; 4 dengan 8).","criteria":"Jawab sekurang-kurangnya tiga daripada empat soalan meliputi empat kumpulan penyebut, dalam bentuk termudah.","activities":["Guru modelkan 7/9−4/9=1/3 dan 7/8−1/2=3/8 melalui jalur pecahan.","Pasangan selesaikan 5/6−1/3 dan 3/4−1/8; murid jelaskan penyebut sepunya.","Murid jawab 7/10−3/10, 5/8−1/2, 7/9−1/3 dan 5/8−1/4. Kunci: 2/5, 1/8, 4/9, 3/8."],"mapping_rehearsal":True}
         assert len(revisions)==33
+    # Full descriptive compounds for exactly the two observed failing PDFs.
+    # The source identity guard below must succeed before replacing the field.
+    compound_display={
+        "MT3-PDP-009":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.",
+        "MT3-PDP-043":"3.1.6(i) Menolak pecahan wajar berpenyebut sama; 3.1.6(ii) Penyebut 2 dengan 4/6/8/10; 3.1.6(iii) Penyebut 3 dengan 6/9; 3.1.6(v) Penyebut 4 dengan 8."
+    } if year==3 else {}
     original_rows=runtime._rph_rows
     def proposed_rows(state,*args,**kwargs):
         rows=original_rows(state,*args,**kwargs)
@@ -173,6 +179,8 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
                 return rows
         elif not edit.get("mapping_rehearsal") and "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
             return rows
+        if edit["lesson_id"] in compound_display:
+            rows={**rows,"STANDARD PEMBELAJARAN":compound_display[edit["lesson_id"]]}
         applied.add(edit["lesson_id"])
         phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
         return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
@@ -195,6 +203,9 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
     previous_dedup=runtime._dedup_standard_lines_v25216
     def preserve_exact_subclauses(value):
         if isinstance(value,str):
+            normalized=" ".join(value.split())
+            if normalized in compound_display.values():
+                return normalized
             pieces=tuple(x.strip() for x in re.split(r"[;\n]+",value) if x.strip())
             if pieces in approved:
                 return "; ".join(pieces)
