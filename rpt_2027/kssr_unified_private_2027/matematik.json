@@ -1,0 +1,87 @@
+{
+  "files": {
+    "matematik:2": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "df049f5b61534a7962dac85ae9eefe5f5235fef05d0ae7438fd374fa409482e9",
+      "docx": {
+        "bytes": 110107,
+        "path": "pilot-matematik-20261201/matematik/tahun_2.docx",
+        "sha256": "d128d68368a569aedbb4946c0536edac87775589a56cda76a09003f0bdd189dc"
+      },
+      "pdf": {
+        "bytes": 205660,
+        "path": "pilot-matematik-20261201/matematik/tahun_2.pdf",
+        "sha256": "fba7dab1da04d318b45047d0997340be77b633a1267da3497aceea8657096168"
+      },
+      "source_sha256": "d675e0e419d3597ece0c9e3340fcbdb1f787535988a4912fda8f00c90b8bccf6"
+    },
+    "matematik:3": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "220180454cfea6eece25b7c1662f9b8ae9ece017185a89f6b124c6c77be12116",
+      "docx": {
+        "bytes": 112478,
+        "path": "pilot-matematik-20261201/matematik/tahun_3.docx",
+        "sha256": "bf411ba14cdb631aaf26b695570a02894b6557fbda7f06fc3d7e3c1999c11aa4"
+      },
+      "pdf": {
+        "bytes": 213993,
+        "path": "pilot-matematik-20261201/matematik/tahun_3.pdf",
+        "sha256": "6982313dce628206716b3b01329e9db656b39cfb3724013615cead5a580db79c"
+      },
+      "source_sha256": "07a383d5c1f2560093f808affc9770081cb539d026230918d22623fcef0bd88b"
+    },
+    "matematik:4": {
+      "academic_status": "TERSEDIA",
+      "cover_image_sha256": "a773d65b1082c751f1e0e660a857c7a855cc3790c6dc1b4a1919b954b1e080f7",
+      "docx": {
+        "bytes": 113849,
+        "path": "pilot-matematik-20261201/matematik/tahun_4.docx",
+        "sha256": "c54606e19595da9456214e269ae18f59976758695e1a49c3ac82806823db17f0"
+      },
+      "pdf": {
+        "bytes": 141743,
+        "path": "pilot-matematik-20261201/matematik/tahun_4.pdf",
+        "sha256": "894a5d2ad9736000eb7308e3fd7ac9fc8547f7020811b60c0dc65fe5d61c760a"
+      },
+      "source_sha256": "57f3e88155422c3f34327145beaae8067b114fb01cf65f2b231d17f378b05de3"
+    },
+    "matematik:5": {
+      "academic_status": "TERSEDIA",
+      "cover_image_sha256": "747ef6db77d42b4ad830a5e30bdc42e1fb34a0a7d665179b0d0824cedfdda455",
+      "docx": {
+        "bytes": 114718,
+        "path": "pilot-matematik-20261201/matematik/tahun_5.docx",
+        "sha256": "bf2435d6f0538618aab7631b87736c3c1b5201d75baf33288b30eccf60577917"
+      },
+      "pdf": {
+        "bytes": 144125,
+        "path": "pilot-matematik-20261201/matematik/tahun_5.pdf",
+        "sha256": "b3ca0c8d3f1886911504cff8456899fadf8bd40a530803797da8a1e9e1e101e0"
+      },
+      "source_sha256": "c740fb70bfa711b8ebdd54dbaf6b13aeb9c66018bf9dda1b7b3d1153ddaf4909"
+    },
+    "matematik:6": {
+      "academic_status": "TERSEDIA",
+      "cover_image_sha256": "31e7b3ca51cde71dd2d4bd72958587cc2c401bbe6e17acda8301361e6677bad7",
+      "docx": {
+        "bytes": 114539,
+        "path": "pilot-matematik-20261201/matematik/tahun_6.docx",
+        "sha256": "4080f70b1a614026b96d3fd99d3aa79dd776a878a61cba7daa9c279711578d5c"
+      },
+      "pdf": {
+        "bytes": 144353,
+        "path": "pilot-matematik-20261201/matematik/tahun_6.pdf",
+        "sha256": "7daf2503a0cabe1629040961d08e60123ed80a107405cfdecefd04ca431ff686"
+      },
+      "source_sha256": "1eda26ae8a13fda98535ce95e62e0f94ebfe7924106127df3581c21a55720847"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "pilot-matematik-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "matematik",
+  "year": 2027
+}
