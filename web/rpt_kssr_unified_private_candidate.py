@@ -20,17 +20,28 @@ class ReleaseUnavailable(Exception):pass
 def digest(b):return hashlib.sha256(b).hexdigest()
 def valid_sha(s):return isinstance(s,str) and re.fullmatch(r"[0-9a-f]{64}",s) is not None
 def enabled():return os.environ.get("CIKGULAJU_RPT_KSSR_UNIFIED_PRIVATE")=="1"
-def manifest(root):
+def manifest(root,subject=None):
     if not enabled():return None
+    # A subject is activated only with a complete, separately pinned manifest.
+    # Legacy all-56 mode stays compatible when no subject-specific pin is set.
     pin=os.environ.get("CIKGULAJU_RPT_KSSR_UNIFIED_MANIFEST_SHA256")
-    if not valid_sha(pin):return None
+    filename="manifest.json"
+    expected=KEYS
     try:
-        path=Path(root)/"kssr_unified_private_2027"/"manifest.json"
+        pins=json.loads(os.environ.get("CIKGULAJU_RPT_KSSR_SUBJECT_MANIFEST_PINS","{}"))
+        if not isinstance(pins,dict) or any(s not in SCOPE or not valid_sha(v) for s,v in pins.items()):return None
+        if subject is not None and subject in pins:
+            pin=pins[subject]
+            filename=subject+".json"
+            expected={f"{subject}:{year}" for year in SCOPE[subject]}
+        if not valid_sha(pin):return None
+        path=Path(root)/"kssr_unified_private_2027"/filename
         if path.is_symlink() or path.stat().st_size>512000:return None
         raw=path.read_bytes()
         if digest(raw)!=pin:return None
         m=json.loads(raw)
-        if m["status"]!="RELEASE_VERIFIED" or m["year"]!=2027 or m["groups"]!=["A","B"] or set(m["files"])!=KEYS:return None
+        if m["status"]!="RELEASE_VERIFIED" or m["year"]!=2027 or m["groups"]!=["A","B"] or set(m["files"])!=expected:return None
+        if filename!="manifest.json" and m.get("subject")!=subject:return None
         release=m["release_id"]
         if not isinstance(release,str) or not re.fullmatch(r"[a-z0-9-]{8,64}",release):return None
         for k,e in m["files"].items():
@@ -46,10 +57,10 @@ def manifest(root):
 
 def entry(subject,year,source_sha256,*,root):
     if type(year) is not int or f"{subject}:{year}" not in KEYS:return None
-    m=manifest(root)
+    m=manifest(root,subject)
     if m is None:return None
-    e=m["files"][f"{subject}:{year}"]
-    return e if e["source_sha256"]==source_sha256 else None
+    e=m["files"].get(f"{subject}:{year}")
+    return e if e is not None and e["source_sha256"]==source_sha256 else None
 
 def fetch(subject,year,fmt,source_sha256,account,config,*,root,opener=None):
     from web.english_rpt_2027_http import _has_paid_access
