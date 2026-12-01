@@ -1,0 +1,20 @@
+name: RPT selective source whitespace audit
+on:
+  push:
+    branches: [qa/rpt-approved-cover-layout-rbt-20261201]
+    paths: ['.github/workflows/rpt-selective-whitespace-20261201.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m tools.audit_rpt_selective_whitespace_20261201
