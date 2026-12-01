@@ -1,12 +1,12 @@
 {
   "status": "QA_HOLD",
-  "scope": "22 remaining rejected legacy Year 3 RPH. Exact SK/SP from CI 46419478521; scope checked visually against KSSR Semakan 2017 DSKP printed pages 42,48,58,59,62,66,70. Original teaching tasks; exact source title and textbook session scope remain pending. No production integration.",
+  "scope": "Draft proposals with exact source title and SK/SP matched to original CI report 46419478521 artifact 15377214975. New teaching tasks, not textbook reproductions. Exact textbook session scope pending; no production release.",
   "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
   "dskp_url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-3.pdf",
   "records": [
     {
       "lesson_id": "MT3-PDP-037",
-      "title": null,
+      "title": "Pecahan Wajar",
       "sk": "3.1",
       "sp": "3.1.1",
       "dskp_print_page": 42,
@@ -21,11 +21,11 @@
       "closure": "Murid jelaskan penyebut sebagai jumlah objek.",
       "materials": "Pembilang, kad pecahan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-038",
-      "title": null,
+      "title": "Pecahan Setara",
       "sk": "3.1",
       "sp": "3.1.2",
       "dskp_print_page": 42,
@@ -40,11 +40,11 @@
       "closure": "Murid terangkan mengapa nilai tidak berubah.",
       "materials": "Jalur pecahan, kad padanan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-039",
-      "title": null,
+      "title": "Pecahan Bentuk Termudah",
       "sk": "3.1",
       "sp": "3.1.3",
       "dskp_print_page": 42,
@@ -59,11 +59,11 @@
       "closure": "Murid semak tiada faktor sepunya melebihi satu.",
       "materials": "Jalur pecahan, kad faktor",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-042",
-      "title": null,
+      "title": "Tambah Pecahan",
       "sk": "3.1",
       "sp": "3.1.5",
       "dskp_print_page": 42,
@@ -78,11 +78,11 @@
       "closure": "Murid jelaskan keperluan penyebut sama sebelum tambah.",
       "materials": "Jalur pecahan, kad soalan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-059",
-      "title": null,
+      "title": "Tambah dan Tolak Wang",
       "sk": "4.3",
       "sp": "4.3.1",
       "dskp_print_page": 48,
@@ -97,11 +97,11 @@
       "closure": "Murid semak satu baki melalui operasi songsang.",
       "materials": "Kad transaksi, jadual baki",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-060",
-      "title": null,
+      "title": "Darab Wang",
       "sk": "4.4",
       "sp": "4.4.1",
       "dskp_print_page": 48,
@@ -116,11 +116,11 @@
       "closure": "Murid jelaskan semakan hasil dengan bahagi.",
       "materials": "Kad harga, carta nilai tempat",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-080",
-      "title": null,
+      "title": "Tukar Unit Panjang",
       "sk": "6.1",
       "sp": "6.1.1",
       "dskp_print_page": 58,
@@ -135,11 +135,11 @@
       "closure": "Murid nyatakan faktor penukaran.",
       "materials": "Pita ukur, kad unit",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-081",
-      "title": null,
+      "title": "Tambah Panjang",
       "sk": "6.1",
       "sp": "6.1.2",
       "dskp_print_page": 58,
@@ -154,11 +154,11 @@
       "closure": "Murid jelaskan pengumpulan 100 cm menjadi 1 m.",
       "materials": "Jalur, carta unit",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-082",
-      "title": null,
+      "title": "Tolak Panjang",
       "sk": "6.1",
       "sp": "6.1.3",
       "dskp_print_page": 58,
@@ -173,11 +173,11 @@
       "closure": "Murid semak satu baki melalui tambah.",
       "materials": "Pita ukur, kad panjang",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-085",
-      "title": null,
+      "title": "Tukar Unit Jisim",
       "sk": "6.2",
       "sp": "6.2.1",
       "dskp_print_page": 58,
@@ -192,11 +192,11 @@
       "closure": "Murid nyatakan faktor penukaran.",
       "materials": "Penimbang, bungkusan, kad unit",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-086",
-      "title": null,
+      "title": "Tambah Jisim",
       "sk": "6.2",
       "sp": "6.2.2",
       "dskp_print_page": 58,
@@ -211,11 +211,11 @@
       "closure": "Murid jelaskan pengumpulan 1000 g menjadi 1 kg.",
       "materials": "Kad jisim, carta unit",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-087",
-      "title": null,
+      "title": "Tolak Jisim",
       "sk": "6.2",
       "sp": "6.2.3",
       "dskp_print_page": 58,
@@ -230,11 +230,11 @@
       "closure": "Murid semak satu baki melalui tambah.",
       "materials": "Kad jisim, carta unit",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-090",
-      "title": null,
+      "title": "Tukar Unit Isi Padu Cecair",
       "sk": "6.3",
       "sp": "6.3.1",
       "dskp_print_page": 59,
@@ -249,11 +249,11 @@
       "closure": "Murid nyatakan hubungan liter dan mililiter.",
       "materials": "Jag, cawan penyukat, kad unit",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-091",
-      "title": null,
+      "title": "Tambah Isi Padu Cecair",
       "sk": "6.3",
       "sp": "6.3.2",
       "dskp_print_page": 59,
@@ -268,11 +268,11 @@
       "closure": "Murid jelaskan bila perlu menukar mL kepada L.",
       "materials": "Jag penyukat, kad sukatan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-092",
-      "title": null,
+      "title": "Tolak Isi Padu Cecair",
       "sk": "6.3",
       "sp": "6.3.3",
       "dskp_print_page": 59,
@@ -287,11 +287,11 @@
       "closure": "Murid semak baki melalui tambah.",
       "materials": "Jag, kad sukatan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-098",
-      "title": null,
+      "title": "Banding Prisma dan Bukan Prisma",
       "sk": "7.2",
       "sp": "7.2.1",
       "dskp_print_page": 62,
@@ -306,11 +306,11 @@
       "closure": "Murid rumuskan prisma mempunyai dua tapak poligon sepadan.",
       "materials": "Model pepejal, kad ciri",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-099",
-      "title": null,
+      "title": "Kenali Poligon Sekata",
       "sk": "7.3",
       "sp": "7.3.1",
       "dskp_print_page": 62,
@@ -325,11 +325,11 @@
       "closure": "Murid jelaskan maksud poligon sekata.",
       "materials": "Kad poligon sekata, pembaris",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-104",
-      "title": null,
+      "title": "Kenal Kedudukan pada Paksi",
       "sk": "8.1",
       "sp": "8.1.2",
       "dskp_print_page": 66,
@@ -344,11 +344,11 @@
       "closure": "Murid terangkan urutan membaca paksi.",
       "materials": "Grid, kad gambar",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-105",
-      "title": null,
+      "title": "Tentukan Kedudukan",
       "sk": "8.1",
       "sp": "8.1.3",
       "dskp_print_page": 66,
@@ -363,11 +363,11 @@
       "closure": "Murid terangkan beza (1,4) dengan (4,1).",
       "materials": "Grid, kad haiwan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-107",
-      "title": null,
+      "title": "Relaks Minda Kedudukan",
       "sk": "8.1",
       "sp": "8.1.3",
       "dskp_print_page": 66,
@@ -382,11 +382,11 @@
       "closure": "Murid jelaskan kepentingan urutan paksi ketika membaca peta.",
       "materials": "Peta grid rekaan, simbol lokasi",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-108",
-      "title": null,
+      "title": "Kumpul, Kelas dan Susun Data",
       "sk": "9.1",
       "sp": "9.1.1",
       "dskp_print_page": 70,
@@ -401,11 +401,11 @@
       "closure": "Murid jelaskan bagaimana jadual membantu menyemak data.",
       "materials": "Kad kategori, jadual gundal",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-109",
-      "title": null,
+      "title": "Kenal Carta Pai",
       "sk": "9.2",
       "sp": "9.2.1",
       "dskp_print_page": 70,
@@ -420,7 +420,13 @@
       "closure": "Murid jelaskan fungsi petunjuk carta.",
       "materials": "Carta pai guru dengan sektor sama saiz, kad soalan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     }
-  ]
+  ],
+  "identity_evidence": {
+    "workflow_run": 46419478521,
+    "artifact_id": 15377214975,
+    "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+    "record_count": 22
+  }
 }
