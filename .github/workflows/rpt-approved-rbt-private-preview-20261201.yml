@@ -1,0 +1,37 @@
+name: RBT approved cover private review previews
+on:
+  push:
+    branches: [qa/rpt-approved-cover-layout-rbt-20261201]
+    paths: ['.github/workflows/rpt-approved-rbt-private-preview-20261201.yml']
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-liberation fonts-lato fonts-hosny-amiri
+      - name: Build review-only example
+        run: |
+          python -m py_compile tools/qa_rbt_approved_cover_pagination_20261201.py tools/transfer_approved_rbt_preview_20261201.py
+          if [ "${{ matrix.year }}" = "5" ]; then
+            python -m tools.qa_rbt_approved_cover_pagination_20261201 --year 5 --cover-only --out /tmp/rbt-preview
+          else
+            python -m tools.qa_rbt_approved_cover_pagination_20261201 --year ${{ matrix.year }} --out /tmp/rbt-preview
+          fi
+      - name: Private storage transfer
+        run: python -m tools.transfer_approved_rbt_preview_20261201 --year ${{ matrix.year }} --out /tmp/rbt-preview
