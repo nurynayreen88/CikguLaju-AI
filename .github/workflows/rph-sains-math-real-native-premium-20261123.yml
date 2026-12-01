@@ -1,5 +1,7 @@
 name: Native KSSR Sains and Matematik T2-T6 — source and A4 header guard
 on:
+  push:
+    branches: [qa/recover-original-rph-20261123]
   pull_request:
     paths:
       - "web/rph_reference_style_20261121.py"
@@ -40,4 +42,4 @@ jobs:
           name: CIKGULAJU_SAINS_MATH_10_REAL_NATIVE_HEADERS_20261123
           path: qa/native-sains-math-header/*
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 30
