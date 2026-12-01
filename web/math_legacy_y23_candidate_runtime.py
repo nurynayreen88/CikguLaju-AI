@@ -28,7 +28,7 @@ def rehearse_source_mapping(path, runtime, records, target_year):
     before=copy.deepcopy(before)
     units_before=copy.deepcopy(units_before)
     ids={r["lesson_id"] for r in records}
-    expected={2:{"MT2-PDP-088","MT2-PDP-089"},3:{"MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
+    expected={2:{"MT2-PDP-003","MT2-PDP-012","MT2-PDP-088","MT2-PDP-089"},3:{"MT3-PDP-001","MT3-PDP-002","MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
     assert ids==expected and len(records)==len(expected)
     changes={r["lesson_id"]:r for r in records}
     def selected(rows,key):
@@ -36,7 +36,7 @@ def rehearse_source_mapping(path, runtime, records, target_year):
         assert len(found)==1, ("SOURCE_ROW_COUNT",key,len(found))
         return found[0]
     def check(row,record,corrected=False):
-        assert row.get("sk_code")==record["sk"]
+        assert row.get("sk_code")==record.get("proposed_sk" if corrected else "original_sk",record.get("sk"))
         assert row.get("pdp_title")==record["proposed_title" if corrected else "original_title"]
         assert row.get("sp_code")==record["proposed_sp" if corrected else "original_sp"]
         assert str(row.get("textbook_ref") or "").replace("–","-")==record["original_tb"]
@@ -60,8 +60,11 @@ def rehearse_source_mapping(path, runtime, records, target_year):
             check(row,record)
             revised={**row,"pdp_title":record["proposed_title"],"sp_code":record["proposed_sp"],
                 "sp_text":record.get("proposed_sp_description") or "; ".join(record["proposed_sp_descriptions"])}
+            if "proposed_sk" in record:
+                revised["sk_code"]=record["proposed_sk"]
+                revised["sk_text"]=record["proposed_sk_label"].split(" ",1)[1]
             check(revised,record,True)
-            assert {k for k in set(row)|set(revised) if row.get(k)!=revised.get(k)}<={"pdp_title","sp_code","sp_text"}
+            assert {k for k in set(row)|set(revised) if row.get(k)!=revised.get(k)}<={"pdp_title","sp_code","sp_text","sk_code","sk_text"}
             result.append(revised)
         return result
     runtime._sm2542_rows=reader
@@ -187,7 +190,18 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             revisions[record["lesson_id"]]=record
             exact_original[record["lesson_id"]]=record["expected_original_objective"]
         assert len(revisions)==57
-    # Full descriptive compounds for exactly the two observed failing PDFs.
+    number_mapping=json.loads((root/"audits/math_legacy_y23_number_mapping_followup_20261201.json").read_text(encoding="utf-8"))
+    assert number_mapping["source_commit"]==PIN and number_mapping["status"]=="QA_HOLD" and number_mapping["ready"] is False
+    number_records=[r for r in number_mapping["records"] if r["year"]==year]
+    expected_number={2:{"MT2-PDP-003","MT2-PDP-012"},3:{"MT3-PDP-001","MT3-PDP-002"}}[year]
+    assert {r["lesson_id"] for r in number_records}==expected_number and len(number_records)==2
+    assert set(revisions).isdisjoint(expected_number)
+    for record in number_records:
+        assert record["ready"] is False and len(record["activities"])==3
+        mass_records.append(record)
+        revisions[record["lesson_id"]]={**record,"title":record["proposed_title"],"sk":record["proposed_sk"],"sp":record["proposed_sp"],"mapping_rehearsal":True}
+    assert len(revisions)==(71 if year==2 else 59)
+    # Full descriptive compounds for exact reviewed mapping identities.
     # The source identity guard below must succeed before replacing the field.
     compound_display={
         "MT3-PDP-009":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.",
@@ -205,6 +219,11 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         "MT3-PDP-025":"2.2 Tolak dalam lingkungan 10 000",
         "MT3-PDP-043":"3.1 Pecahan",
     }
+    for record in number_records:
+        key=record["lesson_id"]
+        sk_display[key]=record["proposed_sk_label"]
+        desc=record["proposed_sp_description"]
+        compound_display[key]=desc if ";" in record["proposed_sp"] else record["proposed_sp"]+" "+desc
     original_rows=runtime._rph_rows
     def proposed_rows(state,*args,**kwargs):
         rows=original_rows(state,*args,**kwargs)
@@ -283,8 +302,8 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==126
-        assert sum(len(entry[3]) for entry in result.values())==5
+        assert sum(len(entry[0]) for entry in result.values())==130
+        assert sum(len(entry[3]) for entry in result.values())==9
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
         print("MATH_LEGACY_Y23_BOTH_PRIVATE_INSTALLED",flush=True)
