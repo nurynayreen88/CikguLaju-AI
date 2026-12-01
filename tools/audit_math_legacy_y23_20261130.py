@@ -54,14 +54,14 @@ def main():
     candidate=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(candidate)
     assert candidate.PIN==PIN
-    revisions,applied,mass_records=candidate.prepare_private_candidate(runtime,a.year,Path(__file__).resolve().parents[1],private_qa=True)
     parse_standard_codes=candidate.parse_standard_codes
     temp,path=database()
     rows=[]
     try:
         runtime.DB_PATH=str(path)
         runtime.CIKGULAJU_DB_V2600_ACTIVE=True
-        mapping_rehearsed=candidate.rehearse_source_mapping(path,runtime,mass_records,a.year) if mass_records else []
+        combined=candidate.install_private_both(runtime,Path(__file__).resolve().parents[1],path,private_qa=True)
+        revisions,applied,mass_records,mapping_rehearsed=combined[a.year]
         os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
         os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
         app=Flask("private_math_legacy_audit")
@@ -150,7 +150,7 @@ def main():
     for row in rows:
         if row["lesson_id"] in revisions and row["lesson_id"] not in applied:
             row["issues"].append("PROPOSAL_NOT_APPLIED")
-    report={"native_commit":native_pin,"mapping_rehearsed":mapping_rehearsed,"mapping_mode":"QA_READER_OVERLAY_ONLY" if mapping_rehearsed else None,"persistent_mapping_verified":False,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    report={"native_commit":native_pin,"combined_private_candidate":True,"mapping_rehearsed":mapping_rehearsed,"mapping_mode":"QA_READER_OVERLAY_ONLY" if mapping_rehearsed else None,"persistent_mapping_verified":False,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
     for row in rows:
