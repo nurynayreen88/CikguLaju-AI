@@ -178,6 +178,17 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             revisions[record["lesson_id"]]=record
             exact_original[record["lesson_id"]]=record["expected_original_objective"]
         assert len(revisions)==82
+        followup7=json.loads((root/"audits/math_legacy_y2_content_followup_batch07_20261201.json").read_text(encoding="utf-8"))
+        assert followup7["source_commit"]==PIN and followup7["status"]=="QA_HOLD" and followup7["ready"] is False
+        expected7={f"MT2-PDP-{n:03d}" for n in (55,56,57,58,59,60,61,62,63,65,66)}
+        assert {r["lesson_id"] for r in followup7["records"]}==expected7 and len(followup7["records"])==11
+        assert set(revisions).isdisjoint(expected7)
+        for record in followup7["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==93
     else:
         followup3=json.loads((root/"audits/math_legacy_y3_content_followup_batch03_20261201.json").read_text(encoding="utf-8"))
         assert followup3["source_commit"]==PIN and followup3["status"]=="QA_HOLD" and followup3["ready"] is False
@@ -222,7 +233,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         assert record["ready"] is False and len(record["activities"])==3
         mass_records.append(record)
         revisions[record["lesson_id"]]={**record,"title":record["proposed_title"],"sk":record["proposed_sk"],"sp":record["proposed_sp"],"mapping_rehearsal":True}
-    assert len(revisions)==(84 if year==2 else 67)
+    assert len(revisions)==(95 if year==2 else 67)
     # Full descriptive compounds for exact reviewed mapping identities.
     # The source identity guard below must succeed before replacing the field.
     compound_display={
@@ -334,7 +345,7 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==151
+        assert sum(len(entry[0]) for entry in result.values())==162
         assert sum(len(entry[3]) for entry in result.values())==9
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
