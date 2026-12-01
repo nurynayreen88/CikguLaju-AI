@@ -297,6 +297,97 @@ Y2_NUMBER_SUPPORT = {
         "pak21": "Pasangan bina jadual bahagi.",
         "pemulihan": "Ulang fakta bahagi menggunakan pembilang.",
         "pengayaan": "Cipta kuiz bahagi dan fakta darab sepadan."
+    },
+    "MT2-PDP-044": {
+        "title": "Bina Sifir Bahagi",
+        "emk": "Nilai murni: tekun menyemak fakta.",
+        "pak21": "Padanan kad: terangkan fakta songsang.",
+        "pemulihan": "Ulang fakta bahagi 6 dan 7.",
+        "pengayaan": "Bina kuiz bahagi 8 dan 9."
+    },
+    "MT2-PDP-045": {
+        "title": "Bina Sifir Bahagi",
+        "emk": "Nilai murni: teliti mengenal anu.",
+        "pak21": "Tukar kad anu dan semak jawapan.",
+        "pemulihan": "Guna kad darab untuk 24÷□=4.",
+        "pengayaan": "Bina tiga ayat bahagi beranu."
+    },
+    "MT2-PDP-046": {
+        "title": "Bahagi Melibatkan 1,10 dan 0",
+        "emk": "Nilai murni: teliti menafsir sifar.",
+        "pak21": "Demonstrasi pasangan: banding kumpulan.",
+        "pemulihan": "Modelkan 0÷4 dan 8÷1.",
+        "pengayaan": "Jelaskan perbezaan 0÷4 dan 4÷0."
+    },
+    "MT2-PDP-047": {
+        "title": "Bahagi Melibatkan 1,10 dan 0",
+        "emk": "Nilai murni: yakin menerangkan strategi.",
+        "pak21": "Kuiz pasangan: fakta berlainan, hasil sama.",
+        "pemulihan": "Rujuk carta bagi fakta yang salah.",
+        "pengayaan": "Cipta tiga ayat yang menghasilkan 6."
+    },
+    "MT2-PDP-048": {
+        "title": "Bahagi Lagi",
+        "emk": "Nilai murni: adil semasa mengagih.",
+        "pak21": "Model pasangan: semak baki.",
+        "pemulihan": "Kongsi 11 objek kepada tiga penerima.",
+        "pengayaan": "Cipta situasi berbaki dengan pembahagi 5."
+    },
+    "MT2-PDP-049": {
+        "title": "Bahagi Lagi",
+        "emk": "Nilai murni: cermat menilai jawapan.",
+        "pak21": "Think-Pair-Share: justifikasi baki.",
+        "pemulihan": "Modelkan 19÷4 dengan pembilang.",
+        "pengayaan": "Bina contoh jawapan baki salah untuk dibaiki."
+    },
+    "MT2-PDP-050": {
+        "title": "Bahagi Lagi",
+        "emk": "Nilai murni: tekun mengesan pola.",
+        "pak21": "Jadual bersama: ramal baki berikutnya.",
+        "pemulihan": "Guna sifir 9 bagi 17÷9.",
+        "pengayaan": "Ramalkan baki bagi nombor selepas 98."
+    },
+    "MT2-PDP-051": {
+        "title": "Bahagi Lagi",
+        "emk": "Bahasa: tafsir hasil dan baki dalam cerita.",
+        "pak21": "Tukar cerita dan semak ayat bahagi.",
+        "pemulihan": "Modelkan 23÷4 dan semak jumlah.",
+        "pengayaan": "Cipta cerita baki dua dengan pembahagi 6."
+    },
+    "MT2-PDP-052": {
+        "title": "Reka Cerita",
+        "emk": "Bahasa: gunakan unit yang konsisten.",
+        "pak21": "Tukar cerita: rakan tulis ayat matematik.",
+        "pemulihan": "Lengkapkan rangka cerita 3×5.",
+        "pengayaan": "Bina cerita pengumpulan dan pengongsian."
+    },
+    "MT2-PDP-053": {
+        "title": "Selesaikan",
+        "emk": "Nilai murni: prihatin terhadap keperluan sebenar.",
+        "pak21": "Perbincangan pasangan: tafsir baki.",
+        "pemulihan": "Lukis model 48 gambar dalam 6 album.",
+        "pengayaan": "Cipta masalah yang memerlukan van tambahan."
+    },
+    "MT2-PDP-054": {
+        "title": "Selesaikan Santai Minda",
+        "emk": "Nilai murni: adil dan bekerjasama.",
+        "pak21": "Permainan kumpulan: semak strategi.",
+        "pemulihan": "Ulang kad operasi yang belum tepat.",
+        "pengayaan": "Cipta kad cabaran dua operasi."
+    },
+    "MT2-PDP-055": {
+        "title": "Kenali Pecahan",
+        "emk": "Nilai murni: cermat membahagi sama besar.",
+        "pak21": "Model jalur: jelaskan pengangka dan penyebut.",
+        "pemulihan": "Lipat dan lorek satu daripada empat bahagian.",
+        "pengayaan": "Bina dua model berlainan bagi 1/3."
+    },
+    "MT2-PDP-056": {
+        "title": "Kenali Pecahan",
+        "emk": "Nilai murni: teliti mengira bahagian.",
+        "pak21": "Padanan kad: terangkan model pecahan.",
+        "pemulihan": "Warnakan dua daripada lima petak.",
+        "pengayaan": "Bina dua pecahan dengan penyebut 9."
     }
 }
 
@@ -656,6 +747,110 @@ Y2_DETAILED_ACTIVITIES = {
         "Pasangan bina sifir bahagi 3 dan 5 menggunakan pembilang serta fakta darab. Mereka melengkapkan jadual, bergilir menyoal dan menjelaskan hasil melalui operasi songsang. Guru membimbing fakta yang masih mengelirukan.",
         "Pentaksiran empat sifir",
         "Murid jawab 18÷2, 21÷3, 32÷4 dan 35÷5. Guru semak 9, 7, 8, 7 dan minta murid membuktikan satu hasil dengan darab. Rekod 3/4 tepat."
+    ],
+    "MT2-PDP-044": [
+        "Bina fakta daripada darab",
+        "Guru papar kad 6×8=48 dan 7×8=56. Murid membina ayat bahagi yang sepadan serta menunjukkan bilangan kumpulan dengan pembilang. Guru membimbing murid menggunakan fakta darab yang diketahui untuk mendapatkan hasil bahagi.",
+        "Jadual sifir 8 dan 9",
+        "Pasangan bina jadual bahagi 8 dan 9 melalui tolak berulang dan kad fakta. Seorang memilih gandaan, seorang menentukan hasil bahagi dan menyemak melalui darab. Mereka bertukar peranan selepas setiap kad.",
+        "Semakan empat sifir",
+        "Murid jawab 48÷6, 56÷7, 72÷8 dan 63÷9. Guru semak hasil (8, 8, 9, 7), minta murid menerangkan satu fakta songsang serta merekod penguasaan 3/4."
+    ],
+    "MT2-PDP-045": [
+        "Hubungan keluarga fakta",
+        "Guru gunakan kad 45÷5=9 dan 45÷9=5. Murid membina fakta darab yang berkaitan dan mengenal pasti kedudukan anu. Guru menerangkan cara mencari pembahagi atau nombor yang dibahagi.",
+        "Cari anu secara berpasangan",
+        "Pasangan menerima kad ayat bahagi dengan anu pada kedudukan berlainan. Murid memilih fakta darab, melengkapkan ayat dan menguji jawapan dengan menggantikan anu. Guru membimbing murid membezakan pembahagi dengan hasil bahagi.",
+        "Pentaksiran fakta campuran",
+        "Murid lengkapkan 24÷□=4, □÷7=8, 72÷9=□ dan 40÷□=5. Guru semak jawapan (6, 56, 8, 8) serta langkah semakan melalui darab; rekod 3/4 tepat."
+    ],
+    "MT2-PDP-046": [
+        "Teroka pembahagian khas",
+        "Guru tunjuk lapan pembilang dibahagi dengan satu, 30 dikumpul sepuluh-sepuluh dan sifar objek dikongsi kepada empat penerima. Murid merekod 8÷1=8, 30÷10=3 dan 0÷4=0. Guru bezakan sifar sebagai nombor dibahagi daripada pembahagi sifar yang tidak ditakrifkan.",
+        "Kumpul sepuluh-sepuluh",
+        "Pasangan membentuk kumpulan sepuluh daripada 40 dan 70 pembilang. Seorang merekod hasil, seorang menyemak dengan fakta darab. Guru menguji kefahaman murid dengan menukar bilangan objek atau penerima.",
+        "Semakan enam fakta",
+        "Murid jawab 9÷1; 60÷10; 0÷7; 80÷10; 10÷10; 4÷0. Guru semak (9; 6; 0; 8; 1; tidak ditakrifkan) dan rekod 5/6 termasuk pembahagi sifar."
+    ],
+    "MT2-PDP-047": [
+        "Bina jadual daripada darab",
+        "Guru papar carta sifir darab 1 hingga 10 dan tunjuk cara mendapatkan fakta bahagi. Murid menghubungkan gandaan dengan hasil bahagi serta menerangkan cara menyemak menggunakan darab.",
+        "Cari hasil bahagi yang sama",
+        "Pasangan mencari tiga ayat yang menghasilkan 8, seperti 8÷1, 16÷2 dan 80÷10. Murid mencatat persamaan hasil pada papan mini, menerangkan pilihan dan menukar kad kuiz dengan rakan.",
+        "Pentaksiran fakta bahagi",
+        "Murid jawab 54÷6; 72÷8; 35÷7; 40÷10; 0÷3; ?÷7=5. Guru semak (9; 9; 5; 4; 0; 35) dan satu semakan darab; rekod 5/6."
+    ],
+    "MT2-PDP-048": [
+        "Kongsi objek berbaki",
+        "Guru agihkan 11 pembilang kepada tiga penerima secara sama rata. Murid kenal pasti tiga objek setiap penerima dan baki dua, lalu menulis 11÷3=3 baki 2. Guru menerangkan mengapa baki mesti kurang daripada pembahagi.",
+        "Model kumpulan dan baki",
+        "Pasangan kumpulkan 23 objek enam-enam. Mereka mencatat tiga kumpulan lengkap dan baki lima, kemudian menyemak jumlah melalui darab tambah baki. Guru membimbing murid yang memasukkan baki sebagai kumpulan lengkap.",
+        "Pentaksiran situasi berbaki",
+        "Murid kongsi 15 pelekat kepada 2 murid, 29 kad kepada 3 murid, kumpul 37 pensel empat-empat dan 47 buku lima-lima. Guru semak (7 b1; 9 b2; 9 b1; 9 b2), dengan b bermaksud baki. Rekod 3/4."
+    ],
+    "MT2-PDP-049": [
+        "Semak hasil dan baki",
+        "Guru modelkan 43÷5=8 baki 3 dengan fakta 8×5=40. Murid menyemak bahawa 8×5+3=43 dan baki lebih kecil daripada lima. Guru tunjuk cara memilih gandaan terdekat yang tidak melebihi nombor asal.",
+        "Banding jawapan",
+        "Pasangan menilai dua cadangan jawapan untuk 30÷8, iaitu 3 baki 6 dan 2 baki 14. Mereka membuktikan kedua-dua jumlah dengan darab tambah baki, lalu menjelaskan mengapa hanya baki enam memenuhi syarat.",
+        "Pentaksiran empat operasi",
+        "Murid jawab 19÷4, 26÷5, 47÷7 dan 38÷8. Guru semak (4 baki 3; 5 baki 1; 6 baki 5; 4 baki 6), minta satu semakan songsang dan rekod 3/4."
+    ],
+    "MT2-PDP-050": [
+        "Gandaan terdekat",
+        "Guru gunakan jadual sifir 9 untuk memilih 36 sebagai gandaan terdekat di bawah 40. Murid memperoleh 40÷9=4 baki 4 dan menyemak dengan darab tambah baki. Guru membandingkan keadaan apabila nombor asal ialah gandaan tepat.",
+        "Teroka pola baki",
+        "Pasangan bina jadual bagi nombor berturutan dengan pembahagi 9 atau 10. Mereka mencatat hasil dan baki, mengesan bila baki kembali kepada sifar serta menerangkan perubahan hasil bahagi. Guru menyemak pola.",
+        "Uji pengiraan berbaki",
+        "Murid jawab 17÷9, 40÷9, 56÷10 dan 98÷10. Guru semak (1 baki 8; 4 baki 4; 5 baki 6; 9 baki 8), minta murid nyatakan gandaan yang digunakan serta rekod 3/4."
+    ],
+    "MT2-PDP-051": [
+        "Buktikan pembahagian berbaki",
+        "Guru modelkan 23÷4=5 baki 3 dengan pembilang. Murid menyemak 5×4+3=23 dan menerangkan sebab baki tiga bukan kumpulan lengkap. Guru mengaitkan pengiraan dengan cerita pengumpulan objek.",
+        "Banding dua cerita",
+        "Pasangan bina cerita bagi 38÷6=6 baki 2 dan satu situasi tanpa baki. Mereka melukis kumpulan, menulis ayat bahagi dan menerangkan maksud baki dalam cerita. Guru menyemak unit dan makna hasil.",
+        "Pentaksiran empat situasi",
+        "Murid bahagi 17 objek kepada 2, 31 kepada 3, kumpul 43 empat-empat dan 58 sepuluh-sepuluh. Guru semak (8 baki 1; 10 baki 1; 10 baki 3; 5 baki 8) serta satu semakan darab tambah baki. Rekod 3/4."
+    ],
+    "MT2-PDP-052": [
+        "Tukar ayat kepada cerita",
+        "Guru modelkan cerita bagi 3×5=15, 18÷9=2 dan 22÷3=7 baki 1 dengan pembilang. Murid mengenal pasti kumpulan, bilangan objek dan baki; guru menegaskan operasi serta unit yang mesti dikekalkan.",
+        "Bengkel cerita matematik",
+        "Pasangan memilih kad gambar bakul dan objek untuk membina cerita darab atau bahagi. Mereka bertukar cerita, menulis ayat matematik daripada cerita rakan dan menyemak ketepatan kuantiti serta tindakan.",
+        "Reka empat cerita",
+        "Murid bina cerita bagi 6×4=24; 35÷5=7; 43÷6=7 baki 1; 82÷10=8 baki 2. Guru menilai padanan operasi, kuantiti, unit, soalan dan baki; rekod 3/4 cerita tepat."
+    ],
+    "MT2-PDP-053": [
+        "Pilih operasi melalui rajah",
+        "Guru modelkan 4×8 melalui kumpulan sama banyak dan 12÷4 melalui rajah pengongsian. Murid menanda kuantiti yang diketahui, kehendak soalan dan unit jawapan. Guru membezakan pengumpulan daripada pengongsian.",
+        "Masalah pengangkutan",
+        "Pasangan tentukan bilangan van untuk 50 murid dengan kapasiti 10 dan 9 orang. Mereka melukis kumpulan, membandingkan lima van dengan enam van dan menerangkan mengapa van tambahan diperlukan apabila berbaki.",
+        "Pentaksiran lima masalah",
+        "Murid jawab 7 kotak×6 pensel, 48 gambar dalam 6 album, 63 buah dalam 9 bakul, 41 murid dengan van 8 tempat dan 29 gula-gula untuk 4 murid. Guru semak (42; 8; 7; 6 van; 7 setiap murid baki 1). Rekod 4/5."
+    ],
+    "MT2-PDP-054": [
+        "Imbas empat operasi",
+        "Guru papar contoh tambah dua atau tiga nombor, tolak satu atau dua nombor dan fakta darab serta bahagi. Murid memilih operasi berdasarkan kehendak soalan dan menunjukkan strategi pada papan mini. Guru membetulkan kesilapan sebelum permainan.",
+        "Permainan papan dadu",
+        "Kumpulan jawab kad 308+142, 100+54+200, 637−52, 900−150−50, 6×8, 7×?=70, 56÷8, 29÷4. Guru semak (450; 354; 585; 700; 48; 10; 7; 7 baki 1). Setiap murid merekod jawapan sendiri.",
+        "Dua cabaran akhir",
+        "Murid selesaikan sembilan kereta dengan lima penumpang setiap satu dan reka cerita bagi 28÷7=4. Guru semak 45 orang dan cerita munasabah; gabungkan lapan kad permainan dengan dua tugasan akhir untuk merekod 8/10."
+    ],
+    "MT2-PDP-055": [
+        "Satu bahagian daripada keseluruhan",
+        "Guru lipat jalur sama panjang kepada dua, tiga dan lima bahagian sama besar. Murid melorek satu bahagian, menyebut pecahan dan menunjukkan pengangka serta penyebut. Guru bandingkan bahagian sama besar dengan bahagian tidak sama besar.",
+        "Bina model pecahan",
+        "Pasangan melipat jalur kepada empat dan enam bahagian sama besar untuk mewakili 1/4 dan 1/6. Murid label pengangka dan penyebut, menerangkan maksud setiap angka dan menyemak ukuran bahagian bersama rakan.",
+        "Pentaksiran lima respons",
+        "Murid lorek satu daripada 2, 3 dan 5 petak sama besar, kemudian sebut pecahan. Pada kad 1/4 dan 1/6, murid nyatakan pengangka dan penyebut. Guru semak model, sebutan dan label; rekod 4/5."
+    ],
+    "MT2-PDP-056": [
+        "Pecahan lebih daripada satu bahagian",
+        "Guru papar model 3/10 dan 5/8. Murid mengira semua bahagian sama besar dan bahagian berwarna, menulis pecahan serta menyebutnya. Guru menjelaskan pengangka menunjukkan bahagian yang dipilih, bukan jumlah keseluruhan.",
+        "Padankan gambar dan simbol",
+        "Pasangan bermain padanan kad model dan kad pecahan menggunakan cakera serta jalur petak. Mereka banding 1/7 dan 4/7, menerangkan persamaan penyebut serta perbezaan pengangka. Guru membimbing murid membaca pecahan.",
+        "Pentaksiran lima model",
+        "Murid sebut pecahan bagi model satu daripada tiga, satu daripada lapan, dua daripada lima, lima daripada sembilan dan tujuh daripada sepuluh. Guru semak (1/3; 1/8; 2/5; 5/9; 7/10) serta sebutan; rekod 4/5."
     ]
 }
 
@@ -700,7 +895,20 @@ Y2_REFLECTION_TARGETS = {
     "MT2-PDP-040": "membahagi melalui pengongsian (3/4)",
     "MT2-PDP-041": "membahagi melalui tolak berulang (3/4)",
     "MT2-PDP-042": "membahagi dan menyemak dengan darab (3/4)",
-    "MT2-PDP-043": "menguasai sifir bahagi 2 hingga 5 (3/4)"
+    "MT2-PDP-043": "menguasai sifir bahagi 2 hingga 5 (3/4)",
+    "MT2-PDP-044": "menguasai sifir bahagi 6–9 (3/4)",
+    "MT2-PDP-045": "melengkapkan ayat bahagi (3/4)",
+    "MT2-PDP-046": "menguasai bahagi 1, 10 dan 0 (5/6)",
+    "MT2-PDP-047": "menguasai fakta bahagi (5/6)",
+    "MT2-PDP-048": "menentukan hasil bahagi dan baki (3/4)",
+    "MT2-PDP-049": "membahagi dengan baki tepat (3/4)",
+    "MT2-PDP-050": "membahagi berbaki (3/4)",
+    "MT2-PDP-051": "menyelesaikan bahagi berbaki (3/4)",
+    "MT2-PDP-052": "mereka cerita darab dan bahagi (3/4)",
+    "MT2-PDP-053": "menyelesaikan masalah darab bahagi (4/5)",
+    "MT2-PDP-054": "menguasai empat operasi (8/10)",
+    "MT2-PDP-055": "mengenal pecahan unit (4/5)",
+    "MT2-PDP-056": "menyebut pecahan wajar (4/5)"
 }
 
 def reflection_for(state, edit, rows):

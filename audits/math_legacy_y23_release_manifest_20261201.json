@@ -39,7 +39,7 @@
     "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7"
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "dca4f31d7a652d65dd227b897940ea50e17caf4d",
+    "web/math_legacy_y23_candidate_runtime.py": "1c849f71c464cde610706ca1b69e2363fd5d6e0c",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -71,7 +71,7 @@
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
-  "note": "QA_HOLD. Added thirteen Y2 multiplication/division lessons, preserving existing assessment items and criteria. Prior four Y2 defect fixes pending confirmation. No production mutation.",
+  "note": "QA_HOLD. Added thirteen Y2 detailed lesson revisions 044–056 (division, problems, consolidation and fraction introduction). Existing assessment items and criteria retained. No production mutation; pending current render review.",
   "production_snapshot": {
     "web_commit": "5a63a2a60f511304bb1785151df9bda32e8fb31a",
     "web_deploy": "dep-dc779im7bikc73bku9cg",
@@ -198,7 +198,7 @@
     "distinct_codes": 276,
     "scope": 222,
     "activity_detail_sample": "MT2-PDP-006",
-    "auto_reflection": "41 lesson-specific targets, two blank counts, remediation; actual render checks required.",
+    "auto_reflection": "54 lesson-specific targets, two blank counts, remediation; actual render checks required.",
     "activity_detail_batch": [
       "MT2-PDP-001",
       "MT2-PDP-002",
@@ -240,7 +240,20 @@
       "MT2-PDP-040",
       "MT2-PDP-041",
       "MT2-PDP-042",
-      "MT2-PDP-043"
+      "MT2-PDP-043",
+      "MT2-PDP-044",
+      "MT2-PDP-045",
+      "MT2-PDP-046",
+      "MT2-PDP-047",
+      "MT2-PDP-048",
+      "MT2-PDP-049",
+      "MT2-PDP-050",
+      "MT2-PDP-051",
+      "MT2-PDP-052",
+      "MT2-PDP-053",
+      "MT2-PDP-054",
+      "MT2-PDP-055",
+      "MT2-PDP-056"
     ],
     "activity_detail_status": "QA_HOLD",
     "reflection_font_defect": "Staged scoped 9pt Word/native reflection reflow with existing row geometry and overflow guard; pending actual render checks.",
