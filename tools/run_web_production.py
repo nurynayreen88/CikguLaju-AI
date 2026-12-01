@@ -18,11 +18,14 @@ _rpt_logging.getLogger("gunicorn.error").info("RPT_WORD_MASTER_RUNTIME converter
 # healthy if the free converter is sleeping or temporarily unavailable.
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE")=="1":
     from web import rpt_word_master_remote as _rpt_remote
-    try:
-        _rpt_remote.smoke()
-        _rpt_logging.getLogger("gunicorn.error").info("RPT_WORD_MASTER_HTTPS_SMOKE_OK")
-    except Exception as exc:
-        _rpt_logging.getLogger("gunicorn.error").warning("RPT_WORD_MASTER_HTTPS_SMOKE_FAILED %s",type(exc).__name__)
+    import threading as _rpt_threading
+    def _rpt_synthetic_probe():
+        try:
+            _rpt_remote.smoke()
+            _rpt_logging.getLogger("gunicorn.error").info("RPT_WORD_MASTER_HTTPS_SMOKE_OK")
+        except Exception as exc:
+            _rpt_logging.getLogger("gunicorn.error").warning("RPT_WORD_MASTER_HTTPS_SMOKE_FAILED %s",type(exc).__name__)
+    _rpt_threading.Thread(target=_rpt_synthetic_probe, name="rpt-synthetic-probe", daemon=True).start()
 
 
 from web.rph_hari_ini_web import bp as rph_hari_ini_bp
