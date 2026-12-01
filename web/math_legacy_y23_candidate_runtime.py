@@ -164,6 +164,18 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             revisions[record["lesson_id"]]=record
             exact_original[record["lesson_id"]]=record["expected_original_objective"]
         assert len(revisions)==69
+    else:
+        followup3=json.loads((root/"audits/math_legacy_y3_content_followup_batch03_20261201.json").read_text(encoding="utf-8"))
+        assert followup3["source_commit"]==PIN and followup3["status"]=="QA_HOLD" and followup3["ready"] is False
+        expected3={f"MT3-PDP-{n:03d}" for n in (3,4,5,6,7,10,11,12,13,14,15)}
+        assert {r["lesson_id"] for r in followup3["records"]}==expected3 and len(followup3["records"])==11
+        assert set(revisions).isdisjoint(expected3)
+        for record in followup3["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==44
     # Full descriptive compounds for exactly the two observed failing PDFs.
     # The source identity guard below must succeed before replacing the field.
     compound_display={
@@ -260,7 +272,7 @@ def install_private_both(runtime, root, path, *, private_qa=False):
             revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
             rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
             result[year]=(revisions,applied,mappings,rehearsed)
-        assert sum(len(entry[0]) for entry in result.values())==102
+        assert sum(len(entry[0]) for entry in result.values())==113
         assert sum(len(entry[3]) for entry in result.values())==5
         for key,expected in before.items():
             assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
