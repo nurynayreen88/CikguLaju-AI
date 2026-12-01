@@ -39,7 +39,11 @@ def main():
     p.add_argument("--year",type=int,choices=(2,3),required=True)
     p.add_argument("--output",type=Path,required=True)
     a=p.parse_args()
-    assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==PIN
+    # Keep the proposal source pin immutable; test against either the original
+    # verified native engine or the explicitly compared current live engine.
+    native_pin=os.environ.get("MATH_LEGACY_QA_NATIVE_PIN",PIN)
+    assert native_pin in (PIN,"b04a499a0041746069e3a7ef8e62c828316b8e4d")
+    assert subprocess.check_output(["git","rev-parse","HEAD"],text=True).strip()==native_pin
     a.output.mkdir(parents=True,exist_ok=True)
     from tools import run_telegram_with_curriculum_api as live
     runtime=live.telegram_runtime
@@ -146,7 +150,7 @@ def main():
     for row in rows:
         if row["lesson_id"] in revisions and row["lesson_id"] not in applied:
             row["issues"].append("PROPOSAL_NOT_APPLIED")
-    report={"mapping_rehearsed":mapping_rehearsed,"mapping_mode":"QA_READER_OVERLAY_ONLY" if mapping_rehearsed else None,"persistent_mapping_verified":False,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    report={"native_commit":native_pin,"mapping_rehearsed":mapping_rehearsed,"mapping_mode":"QA_READER_OVERLAY_ONLY" if mapping_rehearsed else None,"persistent_mapping_verified":False,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
     for row in rows:
