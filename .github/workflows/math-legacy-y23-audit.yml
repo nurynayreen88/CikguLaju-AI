@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'tools/audit_math_legacy_y23_20261130.py'
+      - 'web/math_legacy_y23_candidate_runtime.py'
+      - 'audits/math_legacy_y*_2026*.json'
       - '.github/workflows/math-legacy-y23-audit.yml'
 permissions:
   contents: read
@@ -12,13 +14,14 @@ jobs:
       fail-fast: false
       matrix:
         year: [2, 3]
+        native_pin: [1ca403698362ceddc850b0ac8f0aab758920bd48, b04a499a0041746069e3a7ef8e62c828316b8e4d]
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          ref: 1ca403698362ceddc850b0ac8f0aab758920bd48
+          ref: ${{ matrix.native_pin }}
           path: qa_native
       - uses: actions/setup-python@v5
         with:
@@ -28,13 +31,15 @@ jobs:
           bash build_jawi.sh
           pip install pymupdf pypdf python-docx
           sudo apt-get install -y --no-install-recommends libreoffice-writer
-      - run: |
+      - env:
+          MATH_LEGACY_QA_NATIVE_PIN: ${{ matrix.native_pin }}
+        run: |
           cd qa_native
           PYTHONPATH=. python ../tools/audit_math_legacy_y23_20261130.py --year ${{ matrix.year }} --output ../qa_legacy
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: math-sk-legacy-y${{ matrix.year }}-audit
+          name: math-sk-legacy-y${{ matrix.year }}-${{ matrix.native_pin }}-audit
           path: qa_legacy/
           if-no-files-found: warn
           retention-days: 7
