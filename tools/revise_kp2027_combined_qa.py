@@ -25,6 +25,37 @@ def replace(cell, value):
     for run in p.runs[1:]:
         run.text = ""
 
+def add_english_replacement_note(doc):
+    """Use the stored state audit; do not invent exact replacement dates."""
+    plan_path = ROOT / "audits/kp2027_rpt_four_subject_state_replacement_plan_20261201.json"
+    plan_bytes = plan_path.read_bytes()
+    plan = json.loads(plan_bytes)
+    assert plan["status"] == "CONDITIONAL_CALENDAR_REVIEW"
+    groups = plan["results"]["Bahasa Inggeris SK"]
+    footer = next(p for p in doc.paragraphs if p.text.startswith("Status HOLD:"))
+    p = footer.insert_paragraph_before()
+    p.add_run("Panduan sesi ganti Bahasa Inggeris (2027)").bold = True
+    for group, states in groups.items():
+        windows = {}
+        for state, info in states.items():
+            for window in info["windows"]:
+                key = (window["from"], window["until"], window["extra_sessions"])
+                windows.setdefault(key, []).append(state)
+        for (start, end, count), names in sorted(windows.items()):
+            text = (f"Kumpulan {group} • {start[8:]}/{start[5:7]}–{end[8:]}/{end[5:7]}: "
+                    f"{', '.join(sorted(names))} — {count} sesi ganti.")
+            p = footer.insert_paragraph_before(text)
+            p.paragraph_format.space_after = Pt(2)
+            for run in p.runs:
+                run.font.size = Pt(9)
+    p = footer.insert_paragraph_before(
+        "Kekalkan urutan Lesson dan jumlah sesi. Gunakan hari PdP yang tersedia jika jadual sekolah "
+        "mengizinkan, atau susun sesi ganti dalam hari PdP berikutnya. Jangan jadualkan pada cuti "
+        "atau tempoh pentaksiran. Tarikh sebenar tertakluk kepada jadual sekolah dan cuti negeri.")
+    for run in p.runs:
+        run.font.size = Pt(9)
+    return sha256(plan_bytes).hexdigest()
+
 def main(out):
     out.mkdir(parents=True, exist_ok=False)
     original = read_qa_bundle(SOURCE.read_bytes())
@@ -87,6 +118,7 @@ def main(out):
             assert seen[g]==[x[0] for x in expected[g]]
             if subject=="pendidikan_islam":
                 assert all(len(focus_seen[g][c])==len(s["source_focus_ms"]) for c,s in data["standards"].items())
+        replacement_plan_sha = add_english_replacement_note(doc) if subject == "bahasa_inggeris_sk" else None
         target=out/name
         doc.save(target)
         verified=Document(target)
@@ -98,6 +130,8 @@ def main(out):
             "sp_count":len(data["standards"]),"changed_sp_rows":edited,
             "source_sp_sequence_identical":{"A":True,"B":True},
             "focus_coverage":{g:sum(len(v) for v in c.values()) for g,c in focus_seen.items()} if subject=="pendidikan_islam" else None}
+        if replacement_plan_sha:
+            manifest["subjects"][subject]["replacement_plan_sha256"] = replacement_plan_sha
         print(subject, manifest["subjects"][subject])
     assert len(manifest["files"]) == 4
     (out/"MANIFEST_QA.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding="utf-8")
