@@ -1,11 +1,11 @@
 {
   "status": "QA_HOLD",
-  "scope": "8 Year 3 rejected SK legacy IDs and SK/SP confirmed by run 46419478521; proposed operation exercises, title and exact textbook session focus pending. Must not be applied until confirmed.",
+  "scope": "Draft proposals with exact source title and SK/SP matched to original CI report 46419478521 artifact 15377214975. New teaching tasks, not textbook reproductions. Exact textbook session scope pending; no production release.",
   "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
   "records": [
     {
       "lesson_id": "MT3-PDP-017",
-      "title": null,
+      "title": "Tambah",
       "sk": "2.1",
       "sp": "2.1.1",
       "objective": "Pada akhir PdP, murid dapat menambah nombor dalam lingkungan 10 000 tanpa mengumpul semula.",
@@ -19,11 +19,11 @@
       "closure": "Murid jelaskan mengapa digit mesti disusun mengikut nilai tempat.",
       "materials": "Carta nilai tempat, blok asas 10",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-018",
-      "title": null,
+      "title": "Tambah",
       "sk": "2.1",
       "sp": "2.1.1",
       "objective": "Pada akhir PdP, murid dapat menambah nombor dalam lingkungan 10 000 dengan pengumpulan semula.",
@@ -37,11 +37,11 @@
       "closure": "Murid nyatakan nilai yang ditukar apabila jumlah satu lajur melebihi sembilan.",
       "materials": "Carta nilai tempat, kad nombor",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-019",
-      "title": null,
+      "title": "Tambah Lagi",
       "sk": "2.1",
       "sp": "2.1.1",
       "objective": "Pada akhir PdP, murid dapat menambah dua nombor dalam lingkungan 10 000 melibatkan pengumpulan semula berturutan.",
@@ -55,11 +55,11 @@
       "closure": "Murid terangkan satu pengumpulan semula berturutan.",
       "materials": "Carta nilai tempat, papan putih mini",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-020",
-      "title": null,
+      "title": "Tambah Tiga Nombor",
       "sk": "2.1",
       "sp": "2.1.2",
       "objective": "Pada akhir PdP, murid dapat menambah tiga nombor dengan hasil tambah dalam lingkungan 10 000.",
@@ -73,11 +73,11 @@
       "closure": "Murid jelaskan cara memilih urutan tambah yang mudah.",
       "materials": "Kad nombor, carta nilai tempat",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-021",
-      "title": null,
+      "title": "Tolak",
       "sk": "2.2",
       "sp": "2.2.1",
       "objective": "Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 10 000 tanpa pengumpulan semula.",
@@ -91,11 +91,11 @@
       "closure": "Murid semak satu baki dengan operasi tambah.",
       "materials": "Carta nilai tempat, kad soalan",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-022",
-      "title": null,
+      "title": "Tolak Lagi",
       "sk": "2.2",
       "sp": "2.2.1",
       "objective": "Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 10 000 dengan pengumpulan semula sa.",
@@ -109,11 +109,11 @@
       "closure": "Murid terangkan bila pertukaran sa diperlukan.",
       "materials": "Blok asas 10, carta nilai tempat",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-023",
-      "title": null,
+      "title": "Tolak Lagi",
       "sk": "2.2",
       "sp": "2.2.1",
       "objective": "Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 10 000 dengan pengumpulan semula puluh dan ratus.",
@@ -127,25 +127,31 @@
       "closure": "Murid semak satu baki melalui tambah.",
       "materials": "Carta nilai tempat, kad nombor",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     },
     {
       "lesson_id": "MT3-PDP-025",
-      "title": null,
+      "title": "Projek Ria",
       "sk": "2.2",
       "sp": "2.2.1",
-      "objective": "Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 10 000 apabila terdapat digit sifar.",
-      "criteria": "Jawab sekurang-kurangnya 3 daripada 4 hasil tolak dengan tepat.",
-      "induction": "Guru papar 5 000−1; murid cadang cara pertukaran berturutan.",
+      "objective": "Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 10 000 melalui projek rekod inventori kelas.",
+      "criteria": "Lengkapkan sekurang-kurangnya 3 daripada 4 pengiraan baki inventori dengan tepat.",
+      "induction": "Guru paparkan rekod stok 5 000 kad dan 1 236 kad telah digunakan; murid cadang cara mencari baki.",
       "activities": [
-        "Guru modelkan 6 004−2 578=3 426; murid catat setiap pertukaran.",
-        "Pasangan jawab 7 002−3 456 dan 8 100−2 875; semak melalui tambah.",
-        "Murid jawab 4 000−1 236, 5 004−2 789, 7 200−3 457, 9 010−4 684. Kunci: 2 764, 2 215, 3 743, 4 326."
+        "Guru modelkan rekod stok 6 004−2 578=3 426 dengan carta nilai tempat, kemudian masukkan baki dalam jadual.",
+        "Pasangan jalankan projek inventori rekaan: kira baki 7 002−3 456 dan 8 100−2 875, rekod stok awal, keluar dan baki, semak dengan tambah.",
+        "Murid lengkapkan jadual inventori: 4 000−1 236, 5 004−2 789, 7 200−3 457, 9 010−4 684. Kunci: 2 764, 2 215, 3 743, 4 326."
       ],
-      "closure": "Murid jelaskan cara menukar melalui digit sifar.",
-      "materials": "Carta nilai tempat, kad nombor",
+      "closure": "Murid bentang satu baki inventori dan tunjuk semakan melalui tambah.",
+      "materials": "Carta nilai tempat, kad rekod inventori, jadual stok",
       "ready": false,
-      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
     }
-  ]
+  ],
+  "identity_evidence": {
+    "workflow_run": 46419478521,
+    "artifact_id": 15377214975,
+    "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+    "record_count": 8
+  }
 }
