@@ -50,6 +50,13 @@ def check_corrected_sp(text, lesson, mappings):
         expected=mapping["proposed_sp"]+" "+expected
     return bool(match and match.group(1).rstrip(".").strip()==" ".join(expected.casefold().split()).rstrip("."))
 
+def normalize_bbm(value):
+    return " ".join(str(value or "").casefold().split())
+
+def check_revised_bbm(text,expected):
+    match=re.search(r"bahan bantu mengajar\s*:?\s*(.*?)\s*emk\s*/\s*nilai",normalize_bbm(text))
+    return bool(match and match.group(1)==normalize_bbm(expected))
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--year",type=int,choices=(2,3),required=True)
@@ -109,8 +116,20 @@ def main():
                 state=_build_state(runtime,a.year,"MATH",unit,lesson,{"class":"","date":"","time":"08:00 - 09:00","students":""})
                 native=_source_text(runtime,state)
                 fields=runtime._rph_rows(state,native)
-                wanted=("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN","SET INDUKSI","AKTIVITI UTAMA","PENUTUP","PENTAKSIRAN")
+                wanted=("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN","SET INDUKSI","AKTIVITI UTAMA","PENUTUP","PENTAKSIRAN","BAHAN BANTU MENGAJAR")
                 row["source_fields"]={k:str(fields.get(k,"")) for k in wanted}
+                if lesson in revisions:
+                    expected_bbm=revisions[lesson]["materials"].strip().rstrip(";")
+                    ref=str(state.get("textbook_ref") or "").strip()
+                    if ref:
+                        expected_bbm+="; Buku teks (rujukan: "+ref+")"
+                    elif lesson=="MT2-PDP-007":
+                        expected_bbm+="; Buku teks Jilid 1, hlm. 13–15 (rujukan topik)"
+                    else:
+                        row["issues"].append("REVISED_BBM_SOURCE_REFERENCE_MISSING")
+                    row["expected_bbm"]=expected_bbm
+                    if normalize_bbm(fields.get("BAHAN BANTU MENGAJAR"))!=normalize_bbm(expected_bbm):
+                        row["issues"].append("REVISED_BBM_SOURCE_FIELD_MISMATCH")
             except Exception as exc:
                 row["source_error"]=type(exc).__name__+":"+str(exc)[:150]
                 print("SOURCE_DIAGNOSTIC",lesson,row["source_error"],flush=True)
@@ -131,6 +150,8 @@ def main():
                     if not check_corrected_sk(text,lesson): row["issues"].append(fmt+"_CORRECTED_SK_LABEL_MISMATCH")
                     if not check_corrected_sp(text,lesson,mass_records): row["issues"].append(fmt+"_CORRECTED_SP_DESCRIPTION_MISMATCH")
                     if lesson in revisions:
+                        if not row.get("expected_bbm") or not check_revised_bbm(text,row["expected_bbm"]):
+                            row["issues"].append(fmt+"_REVISED_BBM_MISMATCH")
                         objective=" ".join(revisions[lesson]["objective"].casefold().split())
                         if objective not in folded:
                             row["issues"].append(fmt+"_REVISED_OBJECTIVE_NOT_FOUND")
@@ -163,6 +184,8 @@ def main():
             printed,geometry=inspect((a.output/(row["stem"]+".pdf")).read_bytes(),"pdf")
             if not check_corrected_sk(printed,row["lesson_id"]): row["issues"].append("WORD_PRINT_CORRECTED_SK_LABEL_MISMATCH")
             if not check_corrected_sp(printed,row["lesson_id"],mass_records): row["issues"].append("WORD_PRINT_CORRECTED_SP_DESCRIPTION_MISMATCH")
+            if row["lesson_id"] in revisions and (not row.get("expected_bbm") or not check_revised_bbm(printed,row["expected_bbm"])):
+                row["issues"].append("WORD_PRINT_REVISED_BBM_MISMATCH")
             if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
         except Exception as e: row["issues"].append("WORD_PRINT_ERROR:"+type(e).__name__)
     for row in rows:
