@@ -1,0 +1,25 @@
+name: RPT Word master remote integration QA
+on:
+  push:
+    branches: [qa/word-master-remote-release-20261201]
+    paths: ['.github/workflows/rpt-word-master-remote-20261201.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt pytest
+      - run: python -m compileall -q web/rpt_word_master_remote.py web/rpt_word_master_release_gate.py tools/run_web_production.py
+      - run: python -m pytest -q tests/test_rpt_word_master_remote_20261201.py tests/test_rpt_word_master_gate_20261201.py tests/test_web_rpt_2027_all.py tools/test_kssr_unified_private_candidate_20261201.py
+      - run: |
+          curl -fsS --retry 2 --max-time 90 https://cikgulaju-word-master-converter.onrender.com/healthz
+          code=$(curl -sS --max-time 30 -o /dev/null -w '%{http_code}' -X POST https://cikgulaju-word-master-converter.onrender.com/convert)
+          test "$code" = 401
