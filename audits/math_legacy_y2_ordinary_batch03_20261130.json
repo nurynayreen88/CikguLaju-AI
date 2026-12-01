@@ -18,41 +18,44 @@
       ],
       "closure": "Murid terangkan mengapa 5/10 sama nilai dengan 0.5.",
       "materials": "Jalur sepuluh petak, kad pecahan dan perpuluhan",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 14"
     },
     {
       "lesson_id": "MT2-PDP-067",
       "title": "Kenali Wang",
       "sk": "4.1",
       "sp": "4.1.1",
-      "objective": "Pada akhir PdP, murid dapat mengenal pasti wang kertas Malaysia sehingga RM100.",
-      "criteria": "Namakan sekurang-kurangnya 4 daripada 5 nilai wang kertas dengan tepat.",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti dan membezakan wang kertas RM20, RM50 dan RM100 berdasarkan nilai dan ciri fizikal.",
+      "criteria": "Kenal pasti ketiga-tiga nilai wang dan nyatakan satu ciri pembeza dengan tepat.",
       "induction": "Guru papar replika RM10 dan RM50; murid sebut nilai pada wang.",
       "activities": [
-        "Guru perkenal wang kertas RM1, RM5, RM10, RM20, RM50 dan RM100; murid susun mengikut nilai.",
-        "Pasangan padankan replika dengan kad nilai, kemudian pilih wang bernilai RM20 atau RM100.",
-        "Murid namakan lima replika yang disusun rawak: RM5, RM100, RM20, RM1, RM50. Guru semak padanan 4/5."
+        "Guru tunjuk replika RM20, RM50 dan RM100; murid perhatikan angka nilai, warna dan saiz.",
+        "Pasangan padankan tiga replika dengan kad nilai dan terangkan satu persamaan serta perbezaan.",
+        "Murid padankan tiga replika RM20, RM50 dan RM100 yang disusun rawak dengan kad nilai; nyatakan satu ciri yang membezakan dua replika. Guru semak semua padanan dan ciri sebenar replika."
       ],
       "closure": "Murid nyatakan wang kertas terbesar dalam set.",
       "materials": "Replika wang kertas Malaysia, kad nilai",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 19–20"
     },
     {
       "lesson_id": "MT2-PDP-068",
       "title": "Nilai Wang",
       "sk": "4.1",
       "sp": "4.1.2",
-      "objective": "Pada akhir PdP, murid dapat menentukan nilai gabungan wang sehingga RM100.",
-      "criteria": "Nyatakan jumlah nilai 3 daripada 4 set wang dengan tepat.",
+      "objective": "Pada akhir PdP, murid dapat menyebut dan menulis nilai tunggal serta gabungan wang dalam ringgit dan sen sehingga RM100.",
+      "criteria": "Tulis nilai 3 daripada 4 set dengan tepat dan tunjuk satu gabungan setara.",
       "induction": "Guru tunjuk RM20 dan dua keping RM5; murid ramal jumlah.",
       "activities": [
-        "Guru modelkan cara membilang RM50, RM10 dan RM5 menjadi RM65.",
-        "Pasangan bentuk RM36 dan RM80 dengan replika berlainan; banding dua kombinasi setara.",
-        "Murid kira RM20+RM10+RM5; RM50+RM20+RM10; RM10+RM10+RM5+RM1; RM50+RM50. Kunci: RM35, RM80, RM26, RM100."
+        "Guru modelkan RM20 bersama 90 sen sebagai RM20.90; tegaskan 5 sen ditulis RM0.05.",
+        "Pasangan bentuk RM36.50 dan RM80.05 dengan wang mainan; tukar satu gabungan kepada gabungan setara.",
+        "Murid kira RM20+RM10+50 sen; RM50+RM20+20 sen+5 sen; RM10+RM5+5 sen; RM50+RM50. Kunci: RM30.50, RM70.25, RM15.05, RM100.00. Tunjuk satu gabungan lain."
       ],
-      "closure": "Murid terangkan dua kombinasi yang menghasilkan RM20.",
+      "closure": "Murid terangkan fungsi titik pemisah ringgit dan sen.",
       "materials": "Replika wang, kad nilai",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 21–22"
     },
     {
       "lesson_id": "MT2-PDP-069",
@@ -69,7 +72,8 @@
       ],
       "closure": "Murid nyatakan cara menyemak jumlah wang.",
       "materials": "Replika wang, kad harga",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 23–24"
     },
     {
       "lesson_id": "MT2-PDP-070",
@@ -88,7 +92,8 @@
       "materials": "Kad harga ringgit dan sen, replika wang",
       "ready": false,
       "dskp_print_page": 46,
-      "academic_followup": "DSKP scope corrected; exact textbook session still pending"
+      "academic_followup": "DSKP scope corrected; exact textbook session still pending",
+      "scope_reference": "Jilid 2, hlm. 25"
     },
     {
       "lesson_id": "MT2-PDP-071",
@@ -105,7 +110,8 @@
       ],
       "closure": "Murid semak satu baki dengan operasi tambah.",
       "materials": "Replika wang, kad harga",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 26–27"
     },
     {
       "lesson_id": "MT2-PDP-072",
@@ -124,58 +130,62 @@
       "materials": "Kad harga, replika wang",
       "ready": false,
       "dskp_print_page": 46,
-      "academic_followup": "DSKP scope corrected; exact textbook session still pending"
+      "academic_followup": "DSKP scope corrected; exact textbook session still pending",
+      "scope_reference": "Jilid 2, hlm. 27"
     },
     {
       "lesson_id": "MT2-PDP-073",
       "title": "Darab Wang",
       "sk": "4.4",
       "sp": "4.4.1",
-      "objective": "Pada akhir PdP, murid dapat mendarab nilai wang dengan nombor satu digit dalam lingkungan RM100.",
+      "objective": "Pada akhir PdP, murid dapat mendarab nilai wang bulat dengan nombor hingga 10 dalam lingkungan RM100.",
       "criteria": "Jawab 3 daripada 4 hasil darab wang dengan tepat.",
       "induction": "Guru tunjuk tiga barangan berharga RM6 setiap satu; murid cari jumlah.",
       "activities": [
-        "Guru modelkan RM12×4=RM48 melalui tambah berulang.",
-        "Pasangan kira harga 3 buku RM15 setiap satu dan 5 pen RM8 setiap satu.",
-        "Murid jawab RM7×4, RM9×6, RM12×5, RM15×6. Kunci: RM28, RM54, RM60, RM90."
+        "Guru modelkan 4×RM12=RM48 melalui tambah berulang.",
+        "Pasangan kira harga 3 buku RM15 setiap satu dan 10 pen RM8 setiap satu.",
+        "Murid jawab 4×RM7,6×RM9,5×RM12,10×RM9. Kunci: RM28,RM54,RM60,RM90."
       ],
       "closure": "Murid nyatakan hubungan darab dengan tambah berulang.",
       "materials": "Kad harga, replika wang",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 29–30"
     },
     {
       "lesson_id": "MT2-PDP-074",
       "title": "Bahagi Wang",
       "sk": "4.5",
       "sp": "4.5.1",
-      "objective": "Pada akhir PdP, murid dapat membahagi nilai wang kepada kumpulan sama banyak dalam lingkungan RM100.",
+      "objective": "Pada akhir PdP, murid dapat membahagi nilai wang bulat dengan nombor hingga 10 dalam lingkungan RM100.",
       "criteria": "Jawab 3 daripada 4 hasil bahagi wang dengan tepat.",
       "induction": "Guru papar RM20 untuk empat murid; murid cadang agihan sama banyak.",
       "activities": [
-        "Guru modelkan RM48÷4=RM12 dengan replika; murid semak melalui darab.",
-        "Pasangan agihkan RM35 kepada 5 murid dan RM63 kepada 7 murid.",
-        "Murid jawab RM24÷3, RM40÷5, RM56÷7, RM81÷9. Kunci: RM8, RM8, RM8, RM9."
+        "Guru modelkan RM48÷4=RM12 dengan replika; semak dengan darab.",
+        "Pasangan agihkan RM35 kepada 5 murid dan RM80 kepada 10 murid.",
+        "Murid jawab RM24÷3,RM40÷5,RM56÷7,RM90÷10. Kunci: RM8,RM8,RM8,RM9."
       ],
       "closure": "Murid semak satu hasil dengan darab.",
       "materials": "Replika wang, sampul, kad soalan",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 31–32"
     },
     {
       "lesson_id": "MT2-PDP-077",
       "title": "Kenali Minit",
       "sk": "5.1",
       "sp": "5.1.1",
-      "objective": "Pada akhir PdP, murid dapat mengenal pasti senggatan minit pada muka jam.",
-      "criteria": "Nyatakan minit yang ditunjukkan oleh jarum minit bagi 4 daripada 5 muka jam.",
+      "objective": "Pada akhir PdP, murid dapat mengira senggatan minit dan menyatakan suku jam, setengah jam serta satu pusingan lengkap dalam minit.",
+      "criteria": "Jawab 4 daripada 5 tugasan senggatan dan pergerakan jarum minit dengan tepat.",
       "induction": "Guru tunjuk jam analog; murid kesan dua senggatan bersebelahan.",
       "activities": [
-        "Guru tunjuk satu senggatan satu minit dan kira lima minit antara dua angka; murid gerakkan jarum.",
-        "Pasangan tetapkan jarum minit pada angka 2, 5 dan 8; rakan sebut minit.",
-        "Murid nyatakan minit apabila jarum pada angka 1, 3, 6, 9 dan 11. Kunci: 5, 15, 30, 45, 55 minit."
+        "Guru tunjuk satu senggatan bersamaan satu minit, dan lima senggatan antara dua angka; murid gerakkan jarum minit dari 12.",
+        "Pasangan tunjuk suku jam, setengah jam dan satu pusingan penuh dengan model jam.",
+        "Murid nyatakan tempoh bagi 7 senggatan, jarum bergerak dari 12 ke 8, suku jam, setengah jam dan satu pusingan penuh. Kunci: 7,40,15,30,60 minit."
       ],
       "closure": "Murid sebut jumlah minit bagi satu pusingan jarum minit.",
       "materials": "Jam analog boleh laras, kad muka jam",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 2, hlm. 39–41"
     },
     {
       "lesson_id": "MT2-PDP-081",
@@ -194,7 +204,8 @@
       "materials": "Jam analog, jadual satu hari, kad unit",
       "ready": false,
       "dskp_print_page": 50,
-      "academic_followup": "DSKP scope corrected; exact textbook session still pending"
+      "academic_followup": "DSKP scope corrected; exact textbook session still pending",
+      "scope_reference": "Jilid 2, hlm. 47–48"
     }
   ],
   "academic_followup": {
@@ -209,5 +220,19 @@
       "MT2-PDP-081"
     ],
     "status": "QA_HOLD"
+  },
+  "textbook_review": {
+    "source_drive_id": "1HqRNqNBt7xmjYXX6EFo86RXqeBtZTtFT",
+    "sha256": "0a53dece3d198f65147753bfe71235e533f3dca49e1e21d14b7002ca414c6799",
+    "status": "QA_HOLD",
+    "reviewed_count": 11,
+    "corrected_ids": [
+      "MT2-PDP-067",
+      "MT2-PDP-068",
+      "MT2-PDP-073",
+      "MT2-PDP-074",
+      "MT2-PDP-077"
+    ],
+    "note": "Pages 24–25 and 27 include additional three-value operations under separate SP 4.2.2 and 4.3.2. Preserve only original selected SP. All reviewed against original printed textbook; no release approval."
   }
 }
