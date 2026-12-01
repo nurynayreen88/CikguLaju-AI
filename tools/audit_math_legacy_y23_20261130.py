@@ -1,5 +1,5 @@
 """Read-only audit of ordinary mainstream SK Maths Y2/Y3, never DPK."""
-import argparse, hashlib, json, os, subprocess, re, sqlite3
+import argparse, hashlib, json, os, subprocess, re
 from pathlib import Path
 from io import BytesIO
 import fitz
@@ -20,71 +20,66 @@ def inspect(data,fmt):
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
 def rehearse_mass_mapping(path, runtime, records):
-    """Modify only the manifest-verified temporary copy; fail closed on schema/identity drift."""
+    """QA-only native reader overlay; original SQLite and production remain unchanged."""
     from web.telegram_verified_sequence_rph_bridge import _source
-    before, units_before = _source(runtime, 2, "MATH")
+    import copy
+    def db_digest():
+        h=hashlib.sha256()
+        with path.open("rb") as f:
+            for block in iter(lambda:f.read(1024*1024),b""):
+                h.update(block)
+        return h.hexdigest()
+    original_db_hash=db_digest()
+    before, units_before=_source(runtime,2,"MATH")
+    before=copy.deepcopy(before)
+    units_before=copy.deepcopy(units_before)
     ids={r["lesson_id"] for r in records}
-    assert ids=={"MT2-PDP-088","MT2-PDP-089"}
-    def selected(rows, key):
+    assert ids=={"MT2-PDP-088","MT2-PDP-089"} and len(records)==2
+    changes={r["lesson_id"]:r for r in records}
+    def selected(rows,key):
         found=[r for r in rows if r.get("pdp_sequence_code")==key]
         assert len(found)==1, ("SOURCE_ROW_COUNT",key,len(found))
         return found[0]
-    def check(row, record, corrected=False):
+    def check(row,record,corrected=False):
         assert row.get("sk_code")==record["sk"]
         assert row.get("pdp_title")==record["proposed_title" if corrected else "original_title"]
         assert row.get("sp_code")==record["proposed_sp" if corrected else "original_sp"]
         assert str(row.get("textbook_ref") or "").replace("–","-")==record["original_tb"]
     for record in records:
         check(selected(before,record["lesson_id"]),record)
-    # The verified SQLite schema stores source IDs, not generated PdP tokens.
-    # Bind each token to its exact original year/subject/title/SK/SP/page and
-    # unit identity; ambiguity or missing rows blocks the temporary rehearsal.
-    with sqlite3.connect(str(path)) as con:
-        con.row_factory=sqlite3.Row
-        table="verified_pdp_sequence"
-        cols={r[1] for r in con.execute("PRAGMA table_info(verified_pdp_sequence)")}
-        required={"id","year_label","subject","unit_code","unit_title","pdp_title","sk_code","sp_code","textbook_ref"}
-        assert required<=cols, ("SCHEMA_MISMATCH",sorted(cols))
-        by_id={}
-        for rec in records:
-            native=selected(before,rec["lesson_id"])
-            found=con.execute("SELECT rowid AS qa_rowid,* FROM verified_pdp_sequence WHERE lower(trim(year_label)) IN ('tahun 2','2') AND lower(trim(subject)) IN ('matematik','math') AND trim(pdp_title)=? AND trim(sk_code)=? AND trim(sp_code)=? AND replace(trim(textbook_ref),'–','-')=?",
-                (rec["original_title"],rec["sk"],rec["original_sp"],rec["original_tb"])).fetchall()
-            print("MASS_MAPPING_ROW_MATCH",rec["lesson_id"],len(found),flush=True)
-            assert len(found)==1, ("EXACT_SOURCE_ROW_COUNT",rec["lesson_id"],len(found))
-            old=dict(found[0])
-            check(old,rec)
-            for field in ("unit_code","unit_title"):
-                assert str(old.get(field) or "").strip()==str(native.get(field) or "").strip(), ("UNIT_DRIFT",rec["lesson_id"],field)
-            by_id[rec["lesson_id"]]=old
-        rowids=tuple(sorted(row["qa_rowid"] for row in by_id.values()))
-        assert len(set(rowids))==2
-        def other_digest():
-            h=hashlib.sha256()
-            for row in con.execute("SELECT * FROM verified_pdp_sequence WHERE rowid NOT IN (?,?) ORDER BY rowid",rowids):
-                h.update(json.dumps(list(row),ensure_ascii=False,default=str).encode("utf-8"))
-                h.update(b"\n")
-            return h.hexdigest()
-        digest=other_digest()
-        for rec in records:
-            old=by_id[rec["lesson_id"]]
-            changed=con.execute("UPDATE verified_pdp_sequence SET pdp_title=?,sp_code=? WHERE rowid=? AND id=? AND sk_code=? AND sp_code=? AND pdp_title=?",
-                (rec["proposed_title"],rec["proposed_sp"],old["qa_rowid"],old["id"],old["sk_code"],old["sp_code"],old["pdp_title"]))
-            assert changed.rowcount==1
-            new=dict(con.execute("SELECT rowid AS qa_rowid,* FROM verified_pdp_sequence WHERE rowid=?",(old["qa_rowid"],)).fetchone())
-            check(new,rec,True)
-            assert {k for k in old if old[k]!=new[k]}<={"pdp_title","sp_code"}
-        assert other_digest()==digest, "UNRELATED_SOURCE_ROWS_CHANGED"
-        assert con.execute("PRAGMA quick_check").fetchone()[0]=="ok"
-        # Verify through the actual runtime reader before committing even to
-        # the disposable database. The native check below runs after commit
-        # because it opens an independent SQLite connection.
-    after, units_after=_source(runtime,2,"MATH")
-    assert units_before==units_after
-    assert [r for r in before if r.get("pdp_sequence_code") not in ids]==[r for r in after if r.get("pdp_sequence_code") not in ids], "UNRELATED_NATIVE_ROWS_CHANGED"
+    # Actual pinned runtime generates these IDs from its catalogue. Raw DB
+    # rows did not match the proposed identities, so do not write SQL or
+    # imply that a persistent correction has been made.
+    original_reader=runtime._sm2542_rows
+    def reader(year,subject,*args,**kwargs):
+        original=original_reader(year,subject,*args,**kwargs)
+        if (year,subject)!=("Tahun 2","Matematik"):
+            return original
+        assert original==before, "NATIVE_CATALOGUE_DRIFT"
+        result=[]
+        for row in original:
+            record=changes.get(row.get("pdp_sequence_code"))
+            if record is None:
+                result.append(row.copy())
+                continue
+            check(row,record)
+            revised={**row,"pdp_title":record["proposed_title"],"sp_code":record["proposed_sp"],
+                "sp_text":record.get("proposed_sp_description") or "; ".join(record["proposed_sp_descriptions"])}
+            check(revised,record,True)
+            assert {k for k in set(row)|set(revised) if row.get(k)!=revised.get(k)}<={"pdp_title","sp_code","sp_text"}
+            result.append(revised)
+        return result
+    runtime._sm2542_rows=reader
+    after,units_after=_source(runtime,2,"MATH")
+    assert units_after==units_before and len(after)==len(before)
+    assert [r.get("pdp_sequence_code") for r in before]==[r.get("pdp_sequence_code") for r in after]
+    assert [r for r in before if r.get("pdp_sequence_code") not in ids]==[r for r in after if r.get("pdp_sequence_code") not in ids]
     for record in records:
         check(selected(after,record["lesson_id"]),record,True)
-    print("MASS_MAPPING_TEMP_DB_VERIFIED",json.dumps(sorted(ids)),flush=True)
+    assert original_reader("Tahun 2","Matematik")==before
+    assert db_digest()==original_db_hash, "SOURCE_DB_CHANGED"
+    print("MASS_MAPPING_QA_READER_OVERLAY_VERIFIED",json.dumps(sorted(ids)),flush=True)
+    print("MASS_MAPPING_PERSISTENT_SOURCE_UNRESOLVED",flush=True)
     return sorted(ids)
 
 def main():
@@ -276,7 +271,7 @@ def main():
     for row in rows:
         if row["lesson_id"] in revisions and row["lesson_id"] not in applied:
             row["issues"].append("PROPOSAL_NOT_APPLIED")
-    report={"mapping_rehearsed":mapping_rehearsed,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    report={"mapping_rehearsed":mapping_rehearsed,"mapping_mode":"QA_READER_OVERLAY_ONLY" if mapping_rehearsed else None,"persistent_mapping_verified":False,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
     for row in rows:
