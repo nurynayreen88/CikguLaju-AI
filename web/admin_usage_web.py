@@ -42,15 +42,22 @@ def allowed_admin_ids(environ=None):
 
 
 def analytics_excluded_ids(environ=None):
-    """Independent analytics-only filter; never controls account access."""
+    """Exclude configured admins and optional test accounts in analytics only."""
     source = os.environ if environ is None else environ
     raw = source.get("CIKGULAJU_ANALYTICS_EXCLUDED_IDS", "").strip()
+    admins = allowed_admin_ids(source)
     if not raw:
-        return set()
+        return admins
     parts = [part.strip() for part in raw.split(",")]
     if any(not re.fullmatch(r"[1-9][0-9]{0,17}", part) for part in parts):
         raise RuntimeError("Invalid analytics exclusion configuration")
-    return {int(part) for part in parts}
+    return admins | {int(part) for part in parts}
+
+
+def _analytics_user_filter():
+    excluded = analytics_excluded_ids()
+    return ({"telegram_user_id": "not.in.(" + ",".join(
+        str(uid) for uid in sorted(excluded)) + ")"} if excluded else {})
 
 
 def _api_config(conf):
@@ -138,8 +145,7 @@ def _login_metrics(conf, now, opener=None):
 
     since = min(starts.values())
     excluded = analytics_excluded_ids()
-    login_filter = ({"telegram_user_id": "not.in.(" + ",".join(
-        str(uid) for uid in sorted(excluded)) + ")"} if excluded else {})
+    login_filter = _analytics_user_filter()
     total = _fetch(conf, "web_login_events", {
         "select": "id", "source": "eq.web", "logged_in_at": "gte." + since.isoformat(), "limit": "1",
         **login_filter,
@@ -200,6 +206,7 @@ def _new_user_metrics(conf, now, opener=None):
             "select": "telegram_user_id",
             "created_at": "gte." + since.isoformat(),
             "limit": "1",
+            **_analytics_user_filter(),
         }, count=True, opener=opener)
     return metrics
 
@@ -209,17 +216,18 @@ def summarize_admin_usage(conf, *, now=None, opener=None):
     if now.tzinfo is None:
         raise ValueError("Summary time must be timezone-aware")
     now = now.astimezone(timezone.utc)
+    user_filter = _analytics_user_filter()
     users = _fetch(conf, "cikgulaju_users", {
-        "select": "telegram_user_id", "limit": "1"
+        "select": "telegram_user_id", "limit": "1", **user_filter
     }, count=True, opener=opener)
     pioneers = _fetch(conf, "pioneer_entitlements", {
-        "select": "telegram_user_id", "revoked_at": "is.null", "limit": "1"
+        "select": "telegram_user_id", "revoked_at": "is.null", "limit": "1", **user_filter
     }, count=True, opener=opener)
     credit_usage = _fetch(conf, "trial_ledger", {
-        "select": "id", "amount": "lt.0", "limit": "1"
+        "select": "id", "amount": "lt.0", "limit": "1", **user_filter
     }, count=True, opener=opener)
     confirmed = _fetch(conf, "admin_rph_deliveries", {
-        "select": "telegram_user_id", "limit": "1"
+        "select": "telegram_user_id", "limit": "1", **user_filter
     }, count=True, opener=opener)
     login = _login_metrics(conf, now, opener=opener)
     new_users = _new_user_metrics(conf, now, opener=opener)
