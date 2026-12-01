@@ -19,6 +19,21 @@ def inspect(data,fmt):
     with fitz.open(stream=data,filetype="pdf") as pdf:
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
+EXPECTED_SK={
+    "MT2-PDP-088":"6.2 Jisim",
+    "MT2-PDP-089":"6.2 Jisim",
+    "MT3-PDP-009":"1.1 Nilai nombor; 1.4 Nilai tempat",
+    "MT3-PDP-025":"2.2 Tolak dalam lingkungan 10 000",
+    "MT3-PDP-043":"3.1 Pecahan",
+}
+
+def check_corrected_sk(text,lesson):
+    if lesson not in EXPECTED_SK:
+        return True
+    folded=" ".join(text.casefold().split())
+    match=re.search(r"standard kandungan\s*[:]?\s*(.*?)\s*standard pembelajaran",folded)
+    return bool(match and match.group(1).rstrip(".").strip()==EXPECTED_SK[lesson].casefold())
+
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--year",type=int,choices=(2,3),required=True)
@@ -93,6 +108,7 @@ def main():
                     text,geometry=inspect(data,fmt)
                     folded=" ".join(text.casefold().split())
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
+                    if not check_corrected_sk(text,lesson): row["issues"].append(fmt+"_CORRECTED_SK_LABEL_MISMATCH")
                     if lesson in revisions:
                         objective=" ".join(revisions[lesson]["objective"].casefold().split())
                         if objective not in folded:
@@ -123,7 +139,8 @@ def main():
         subprocess.run(["libreoffice","-env:UserInstallation=file:///tmp/lo-math-legacy-"+str(a.year),"--headless","--convert-to","pdf","--outdir",str(a.output),*[str(x) for x in files]],check=True,timeout=600)
     for row in rows:
         try:
-            _,geometry=inspect((a.output/(row["stem"]+".pdf")).read_bytes(),"pdf")
+            printed,geometry=inspect((a.output/(row["stem"]+".pdf")).read_bytes(),"pdf")
+            if not check_corrected_sk(printed,row["lesson_id"]): row["issues"].append("WORD_PRINT_CORRECTED_SK_LABEL_MISMATCH")
             if not geometry: row["issues"].append("WORD_PRINT_PAGE_GEOMETRY")
         except Exception as e: row["issues"].append("WORD_PRINT_ERROR:"+type(e).__name__)
     for row in rows:
