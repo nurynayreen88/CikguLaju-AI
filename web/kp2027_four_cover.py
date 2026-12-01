@@ -1,5 +1,6 @@
 """Personalize only the four-subject QA cover; never modify teaching pages."""
 import fitz
+import html
 
 
 def personalize_pdf(original, identity):
@@ -31,6 +32,15 @@ def personalize_pdf(original, identity):
             page.apply_redactions(images=0, graphics=0, text=0)
         for value, label, erase, area, replacement in fields:
             if not value:
+                continue
+            try:
+                replacement.encode('cp1252')
+            except UnicodeEncodeError:
+                css = ('div { font-family: sans-serif; font-weight: bold; font-size: 11pt; '
+                       'color: #20384f; text-align: center; margin: 0; padding: 0; line-height: 1.0; }')
+                spare, scale = page.insert_htmlbox(fitz.Rect(area), '<div>'+html.escape(replacement)+'</div>', css=css, scale_low=0.55)
+                if spare < 0:
+                    raise ValueError('Four-subject Unicode identity field does not fit')
                 continue
             for size in (11, 10, 9, 8, 7, 6):
                 if fitz.get_text_length(replacement, fontname='hebo', fontsize=size) > 748:
