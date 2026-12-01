@@ -74,7 +74,10 @@ def emphasize_pdf_header(data):
     assert width>400 and height>10 and float(ops[border][0][0])==0
     available=width-float(offset[4])-5
     lines=[]
-    for original_line in text_lines:
+    # Native text_lines are automatic line wraps, not separate paragraphs.
+    # Reflow the same complete text at 9 pt rather than wrapping each
+    # already-wrapped line independently (which can create extra lines).
+    for original_line in [" ".join(text_lines)]:
         line=""
         for word in original_line.split():
             proposal=(line+" "+word).strip()

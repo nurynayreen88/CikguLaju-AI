@@ -90,6 +90,11 @@ def check_corrected_sp(text, lesson, mappings):
 def normalize_bbm(value):
     return " ".join(str(value or "").casefold().split())
 
+def normalize_activity(value):
+    # Remove only whitespace introduced at an existing hyphen on a
+    # physical print line. All numeric tokens and operators stay exact.
+    return normalize_bbm(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", str(value or "")))
+
 def check_revised_bbm(text,expected):
     match=re.search(r"bahan bantu mengajar\s*:?\s*(.*?)\s*emk\s*/\s*nilai",normalize_bbm(text))
     return bool(match and match.group(1)==normalize_bbm(expected))
@@ -219,7 +224,7 @@ def main():
                     if teacher["reflection"].casefold() not in folded:
                         row["issues"].append(fmt+"_MANUAL_REFLECTION_CHANGED")
                     detail=candidate.Y2_DETAILED_ACTIVITIES.get(lesson)
-                    if detail and any(normalize_bbm(part) not in folded for part in detail):
+                    if detail and any(normalize_activity(part) not in normalize_activity(text) for part in detail):
                         row["issues"].append(fmt+"_DETAILED_ACTIVITY_MISSING")
                     if lesson in candidate.Y2_REFLECTION_TARGETS:
                         auto_teacher={**teacher,"reflection":""}
@@ -279,7 +284,7 @@ def main():
             if "semak hasil murid." not in normalize_bbm(printed):
                 row["issues"].append("WORD_PRINT_MANUAL_REFLECTION_CHANGED")
             detail=candidate.Y2_DETAILED_ACTIVITIES.get(row["lesson_id"])
-            if detail and any(normalize_bbm(part) not in normalize_bbm(printed) for part in detail):
+            if detail and any(normalize_activity(part) not in normalize_activity(printed) for part in detail):
                 row["issues"].append("WORD_PRINT_DETAILED_ACTIVITY_MISSING")
             if row["lesson_id"] in candidate.Y2_REFLECTION_TARGETS:
                 auto_print,auto_geometry=inspect((a.output/(row["stem"]+"_auto.pdf")).read_bytes(),"pdf")

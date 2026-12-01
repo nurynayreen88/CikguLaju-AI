@@ -309,7 +309,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Bina Sifir Bahagi",
         "emk": "Nilai murni: teliti mengenal anu.",
         "pak21": "Tukar kad anu dan semak jawapan.",
-        "pemulihan": "Guna kad darab untuk 24÷□=4.",
+        "pemulihan": "Guna kad darab untuk 24÷?=4.",
         "pengayaan": "Bina tiga ayat bahagi beranu."
     },
     "MT2-PDP-046": {
@@ -592,17 +592,17 @@ Y2_DETAILED_ACTIVITIES = {
         "Strategi imbangan beza",
         "Guru tunjuk kesamaan beza pada garis nombor: (452−198) = (454−200) = 254. Murid menerangkan mengapa menambah dua kepada kedua-dua nombor mengekalkan beza. Guru banding strategi itu dengan cerakin 536−214.",
         "Cari nombor tersembunyi",
-        "Pasangan cari anu dalam 735−□=412 melalui tolak dan semak 412+323=735. Mereka terangkan nombor yang diketahui serta yang perlu dicari. Guru membimbing murid membezakan anu pada nombor awal dan nombor yang ditolak.",
+        "Pasangan cari anu dalam 735−?=412 melalui tolak dan semak 412+323=735. Mereka terangkan nombor yang diketahui serta yang perlu dicari. Guru membimbing murid membezakan anu pada nombor awal dan nombor yang ditolak.",
         "Uji strategi dan anu",
-        "Murid jawab 643−298, 821−399, 654−□=321 dan □−247=352. Guru semak jawapan (345, 422, 333, 599) dan operasi songsang bagi anu. Rekod 3/4 termasuk satu anu."
+        "Murid jawab 643−298, 821−399, 654−?=321 dan ?−247=352. Guru semak jawapan (345, 422, 333, 599) dan operasi songsang bagi anu. Rekod 3/4 termasuk satu anu."
     ],
     "MT2-PDP-025": [
         "Penolakan melibatkan sifar",
         "Guru modelkan 910−584 menggunakan abakus jika ada atau blok asas. Murid mengikuti pertukaran antara ratus, puluh dan sa lalu menulis bentuk lazim. Guru membanding model dengan pengiraan dan mengesan kesilapan pada lajur sifar.",
         "Buktikan pengiraan",
-        "Pasangan selesaikan (704−389) dan (509−□=72). Seorang menunjukkan pertukaran dengan model dan seorang menulis bentuk lazim atau operasi songsang. Murid menyemak nilai yang dipindahkan sebelum bertukar peranan.",
+        "Pasangan selesaikan (704−389) dan (509−?=72). Seorang menunjukkan pertukaran dengan model dan seorang menulis bentuk lazim atau operasi songsang. Murid menyemak nilai yang dipindahkan sebelum bertukar peranan.",
         "Penolakan dan anu kendiri",
-        "Murid jawab 500−236, 900−457, 631−284 dan 609−□=172. Guru semak jawapan (264, 443, 347, 437) melalui tambah semula. Rekod 3/4 termasuk satu anu."
+        "Murid jawab 500−236, 900−457, 631−284 dan 609−?=172. Guru semak jawapan (264, 443, 347, 437) melalui tambah semula. Rekod 3/4 termasuk satu anu."
     ],
     "MT2-PDP-026": [
         "Dua langkah penolakan",
@@ -650,7 +650,7 @@ Y2_DETAILED_ACTIVITIES = {
         "Bina model dan ayat darab",
         "Pasangan membina dua kumpulan lima objek dan tiga kumpulan empat objek. Seorang menyusun pembilang, seorang merekod ayat tambah berulang dan darab. Mereka bertukar peranan dan menyemak bilangan kumpulan.",
         "Pentaksiran ayat darab",
-        "Murid bina ayat darab bagi dua kumpulan 4, lima kumpulan 2, tiga kumpulan 3 dan empat kumpulan 5. Guru semak 2×4=8, 5×2=10, 3×3=9, 4×5=20; rekod 3/4 tepat."
+        "Murid bina ayat darab bagi dua kumpulan 4, lima kumpulan 2, tiga kumpulan 3 dan empat kumpulan lima objek. Guru semak 2×4=8, 5×2=10, 3×3=9, 4×5=20; rekod 3/4 tepat."
     ],
     "MT2-PDP-032": [
         "Putar tatasusunan",
@@ -662,9 +662,9 @@ Y2_DETAILED_ACTIVITIES = {
     ],
     "MT2-PDP-033": [
         "Bina sifir daripada pola",
-        "Guru tunjuk lompatan dua-dua dan tiga-tiga pada garis nombor. Murid membina jadual sifir 2 dan 3, kemudian menggunakan dua kali hasil sifir 2 untuk memperoleh sifir 4. Guru semak perkaitan setiap kumpulan.",
+        "Guru tunjuk lompatan dua-dua dan tiga-tiga pada garis nombor. Murid membina jadual sifir 2 dan 3, kemudian menggunakan dua kali hasil sifir 2 untuk memperoleh sifir 4 daripada pola. Guru semak perkaitan setiap kumpulan.",
         "Lengkap jadual sifir",
-        "Pasangan gunakan kad kumpulan sama banyak untuk membina pola sifir 4 dan 5. Seorang melengkapkan jadual, seorang menyemak melalui tambah berulang. Murid menerangkan perubahan hasil apabila bilangan kumpulan bertambah.",
+        "Pasangan gunakan kad kumpulan sama banyak untuk membina pola sifir 4 dan 5 menggunakan kad. Seorang melengkapkan jadual, seorang menyemak melalui tambah berulang. Murid menerangkan perubahan hasil apabila bilangan kumpulan bertambah.",
         "Semak empat sifir",
         "Murid jawab 7×2, 6×3, 8×4 dan 9×5. Guru semak hasil 14, 18, 32 dan 45, minta murid tunjuk strategi bagi satu fakta serta merekod 3/4 tepat."
     ],
@@ -680,13 +680,13 @@ Y2_DETAILED_ACTIVITIES = {
         "Pola sifir 8 dan 9",
         "Guru modelkan sifir 8 melalui dua kali hasil sifir 4 dan sifir 9 melalui kumpulan sembilan. Murid memerhatikan beza hasil berturutan serta menyemak dengan pembilang. Guru menerangkan strategi mendapatkan fakta yang belum dihafal.",
         "Jadual sifir berlubang",
-        "Pasangan melengkapkan jadual sifir 8 dan 9. Seorang menggunakan pola, seorang menyemak melalui tambah berulang. Mereka menerangkan jawapan yang bercanggah sebelum guru mengesahkan hasil.",
+        "Pasangan melengkapkan jadual sifir 8 dan 9 pada kad. Seorang menggunakan pola, seorang menyemak melalui tambah berulang. Mereka menerangkan jawapan yang bercanggah sebelum guru mengesahkan hasil.",
         "Pentaksiran fakta darab",
         "Murid jawab 3×8, 7×8, 4×9 dan 8×9. Guru semak 24, 56, 36, 72 dan meminta murid membuktikan satu jawapan melalui pola. Rekod 3/4 tepat."
     ],
     "MT2-PDP-036": [
         "Imbas kembali fakta",
-        "Guru menggunakan kad sifir 2 hingga 9. Murid pilih strategi kumpulan sama banyak, pola atau fakta yang diketahui untuk mendapatkan hasil. Guru membincangkan fakta yang kerap dikelirukan tanpa bergantung pada hafalan sahaja.",
+        "Guru menggunakan kad sifir 2 hingga 9 untuk ulang kaji. Murid pilih strategi kumpulan sama banyak, pola atau fakta yang diketahui untuk mendapatkan hasil. Guru membincangkan fakta yang kerap dikelirukan tanpa bergantung pada hafalan sahaja.",
         "Padanan pantas dengan alasan",
         "Pasangan memadankan kad ayat darab dengan kad hasil pada papan putih mini. Mereka bergilir sebagai penjawab dan penyemak, menerangkan strategi jika tersalah, lalu mengulang kad yang belum dikuasai.",
         "Pentaksiran lapan fakta",
@@ -696,13 +696,13 @@ Y2_DETAILED_ACTIVITIES = {
         "Kumpulan satu, kosong dan sepuluh",
         "Guru sediakan empat piring dan modelkan empat kumpulan satu, kosong dan sepuluh manik. Murid menulis 4×1=4, 4×0=0, 4×10=40 dan menjelaskan maksud kumpulan kosong. Guru menghubungkan model dengan jadual sifir.",
         "Banding pola hasil",
-        "Pasangan lengkapkan jadual sifir 1, 0 dan 10 hingga sembilan. Murid menerangkan hasil sifir 1, hasil sifir 0 serta pertambahan sepuluh bagi sifir 10. Guru menyemak kefahaman dengan pertukaran bilangan kumpulan.",
+        "Pasangan lengkapkan jadual sifir 1, 0 dan 10 hingga sembilan. Murid menerangkan hasil sifir 1, hasil sifir 0 serta pertambahan sepuluh bagi sifir 10 pada jadual. Guru menyemak kefahaman dengan pertukaran bilangan kumpulan.",
         "Pentaksiran tiga sifir",
         "Murid jawab 7×1; 6×0; 8×10; 4×?=40; ?×1=9; 5×?=0. Guru semak 7, 0, 80, 10, 9, 0 dan rekod 5/6 termasuk satu fakta setiap sifir."
     ],
     "MT2-PDP-038": [
         "Kira skor sasaran",
-        "Guru tunjuk jadual skor bagi enam sasaran bernilai 1, tiga sasaran bernilai 5 dan sifar sasaran bernilai 10. Murid tulis 6×1, 3×5 dan 0×10, kemudian terangkan makna setiap hasil. Guru kaitkan skor dengan pola sifir.",
+        "Guru tunjuk jadual skor bagi enam sasaran bernilai 1, tiga sasaran bernilai 5 dan sifar sasaran bernilai 10 mata. Murid tulis 6×1, 3×5 dan 0×10, kemudian terangkan makna setiap hasil. Guru kaitkan skor dengan pola sifir.",
         "Cabaran kad skor",
         "Pasangan bermain kad soalan dan jawapan secara bergilir menggunakan penutup botol berlabel. Mereka menyemak sifir yang belum dikuasai dan mencari dua ayat darab yang memberikan hasil sama. Guru meminta alasan melalui model.",
         "Pentaksiran fakta campuran",
@@ -762,7 +762,7 @@ Y2_DETAILED_ACTIVITIES = {
         "Cari anu secara berpasangan",
         "Pasangan menerima kad ayat bahagi dengan anu pada kedudukan berlainan. Murid memilih fakta darab, melengkapkan ayat dan menguji jawapan dengan menggantikan anu. Guru membimbing murid membezakan pembahagi dengan hasil bahagi.",
         "Pentaksiran fakta campuran",
-        "Murid lengkapkan 24÷□=4, □÷7=8, 72÷9=□ dan 40÷□=5. Guru semak jawapan (6, 56, 8, 8) serta langkah semakan melalui darab; rekod 3/4 tepat."
+        "Murid lengkapkan 24÷?=4, ?÷7=8, 72÷9=? dan 40÷?=5. Guru semak jawapan (6, 56, 8, 8) serta langkah semakan melalui darab; rekod 3/4 tepat."
     ],
     "MT2-PDP-046": [
         "Teroka pembahagian khas",
@@ -782,7 +782,7 @@ Y2_DETAILED_ACTIVITIES = {
     ],
     "MT2-PDP-048": [
         "Kongsi objek berbaki",
-        "Guru agihkan 11 pembilang kepada tiga penerima secara sama rata. Murid kenal pasti tiga objek setiap penerima dan baki dua, lalu menulis 11÷3=3 baki 2. Guru menerangkan mengapa baki mesti kurang daripada pembahagi.",
+        "Guru agihkan 11 pembilang kepada tiga penerima secara sama rata. Murid kenal pasti tiga objek setiap penerima dan baki dua, lalu menulis 11÷3=3 baki dua. Guru menerangkan mengapa baki mesti kurang daripada pembahagi.",
         "Model kumpulan dan baki",
         "Pasangan kumpulkan 23 objek enam-enam. Mereka mencatat tiga kumpulan lengkap dan baki lima, kemudian menyemak jumlah melalui darab tambah baki. Guru membimbing murid yang memasukkan baki sebagai kumpulan lengkap.",
         "Pentaksiran situasi berbaki",
@@ -792,7 +792,7 @@ Y2_DETAILED_ACTIVITIES = {
         "Semak hasil dan baki",
         "Guru modelkan 43÷5=8 baki 3 dengan fakta 8×5=40. Murid menyemak bahawa 8×5+3=43 dan baki lebih kecil daripada lima. Guru tunjuk cara memilih gandaan terdekat yang tidak melebihi nombor asal.",
         "Banding jawapan",
-        "Pasangan menilai dua cadangan jawapan untuk 30÷8, iaitu 3 baki 6 dan 2 baki 14. Mereka membuktikan kedua-dua jumlah dengan darab tambah baki, lalu menjelaskan mengapa hanya baki enam memenuhi syarat.",
+        "Pasangan menilai dua cadangan jawapan untuk 30÷8, iaitu 3 baki 6 dan 2 baki 14 objek. Mereka membuktikan kedua-dua jumlah dengan darab tambah baki, lalu menjelaskan mengapa hanya baki enam memenuhi syarat.",
         "Pentaksiran empat operasi",
         "Murid jawab 19÷4, 26÷5, 47÷7 dan 38÷8. Guru semak (4 baki 3; 5 baki 1; 6 baki 5; 4 baki 6), minta satu semakan songsang dan rekod 3/4."
     ],
@@ -800,7 +800,7 @@ Y2_DETAILED_ACTIVITIES = {
         "Gandaan terdekat",
         "Guru gunakan jadual sifir 9 untuk memilih 36 sebagai gandaan terdekat di bawah 40. Murid memperoleh 40÷9=4 baki 4 dan menyemak dengan darab tambah baki. Guru membandingkan keadaan apabila nombor asal ialah gandaan tepat.",
         "Teroka pola baki",
-        "Pasangan bina jadual bagi nombor berturutan dengan pembahagi 9 atau 10. Mereka mencatat hasil dan baki, mengesan bila baki kembali kepada sifar serta menerangkan perubahan hasil bahagi. Guru menyemak pola.",
+        "Pasangan bina jadual bagi nombor berturutan dengan pembahagi 9 atau 10 pada jadual. Mereka mencatat hasil dan baki, mengesan bila baki kembali kepada sifar serta menerangkan perubahan hasil bahagi. Guru menyemak pola.",
         "Uji pengiraan berbaki",
         "Murid jawab 17÷9, 40÷9, 56÷10 dan 98÷10. Guru semak (1 baki 8; 4 baki 4; 5 baki 6; 9 baki 8), minta murid nyatakan gandaan yang digunakan serta rekod 3/4."
     ],
@@ -818,7 +818,7 @@ Y2_DETAILED_ACTIVITIES = {
         "Bengkel cerita matematik",
         "Pasangan memilih kad gambar bakul dan objek untuk membina cerita darab atau bahagi. Mereka bertukar cerita, menulis ayat matematik daripada cerita rakan dan menyemak ketepatan kuantiti serta tindakan.",
         "Reka empat cerita",
-        "Murid bina cerita bagi 6×4=24; 35÷5=7; 43÷6=7 baki 1; 82÷10=8 baki 2. Guru menilai padanan operasi, kuantiti, unit, soalan dan baki; rekod 3/4 cerita tepat."
+        "Murid bina cerita bagi 6×4=24; 35÷5=7; 43÷6=7 baki 1; 82÷10=8 baki dua. Guru menilai padanan operasi, kuantiti, unit, soalan dan baki; rekod 3/4 cerita tepat."
     ],
     "MT2-PDP-053": [
         "Pilih operasi melalui rajah",
@@ -1283,7 +1283,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         return {**rows,**full,**revised_support(rows,edit),**reflection_for(state,edit,rows),"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
                 "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
                 "BAHAN BANTU MENGAJAR":materials,
-                "PENTAKSIRAN":edit["activities"][2]}
+                "PENTAKSIRAN":(detail[-1] if detail else edit["activities"][2].replace("□","?"))}
     runtime._rph_rows=proposed_rows
     # Exact observed code-only strings in four original audit PDFs.
     # Keep each Roman-numeral subclause, not just its numeric parent.
