@@ -1,0 +1,60 @@
+{
+  "files": {
+    "sejarah:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "8fa3b270ba26b255f2c99fb13b567548d6139530050425e00428fbc8f9743aac",
+      "docx": {
+        "bytes": 77442,
+        "path": "selective-final-13-20261201/sejarah/tahun_4.docx",
+        "sha256": "bf5a55308391176906292a78e23b303c481acb83a92fc156ed88db4de786f14b"
+      },
+      "pdf": {
+        "bytes": 1113912,
+        "path": "selective-final-13-20261201/sejarah/tahun_4.pdf",
+        "sha256": "4a34fad8bdf620845e8502b068b87fecf66c6f35aaa3c65faefbef1c1aacafcf"
+      },
+      "source_sha256": "b02475784a2611a730b64c825aeae8c437b22c09ad0c8bd458e0fdcba2ed2742"
+    },
+    "sejarah:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b58775112165d1ea69e94a8faf54fef98432dcf7fe7488c1c88628ec0b48157e",
+      "docx": {
+        "bytes": 77608,
+        "path": "selective-final-13-20261201/sejarah/tahun_5.docx",
+        "sha256": "91db000a3e1e49c1d3f1f9ba066211082502756af5c6b668dd67cfadb640e3b5"
+      },
+      "pdf": {
+        "bytes": 1114066,
+        "path": "selective-final-13-20261201/sejarah/tahun_5.pdf",
+        "sha256": "d4cb2a2c216e5d67277d6e6b93f4fa455cba9cda52240efbfdd66805fb3fdc0f"
+      },
+      "source_sha256": "70dc0c6d2e22ab80486ba51c9fbac1c0548d82d062c05ab9294b4afde1a58519"
+    },
+    "sejarah:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "0b622bf083fff49b1278c9ab72a590017b577c15d6bbfebcd00bbc7d2ba08d33",
+      "docx": {
+        "bytes": 77171,
+        "path": "selective-final-13-20261201/sejarah/tahun_6.docx",
+        "sha256": "31f81a41ff1dcfb30943048ddd3a304e850094f4c2ce85d706f12553c661ff70"
+      },
+      "pdf": {
+        "bytes": 1113426,
+        "path": "selective-final-13-20261201/sejarah/tahun_6.pdf",
+        "sha256": "4ff0e72f471f938d54dd05d135e939078c3316ad5ffb0a568915b7e9f9b004cd"
+      },
+      "source_sha256": "c4acfae098d482be802d9432985263da71ba302dfd39eeb6f560e18c940532b7"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "selective-final-13-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "sejarah",
+  "year": 2027
+}
