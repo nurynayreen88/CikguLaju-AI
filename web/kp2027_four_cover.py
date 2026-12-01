@@ -21,7 +21,7 @@ def personalize_pdf(original, identity):
         lines = {line['spans'][0]['text'].strip(): line['spans'][0]['bbox']
                  for b in page.get_text('dict')['blocks'] if 'lines' in b
                  for line in b['lines'] if len(line['spans']) == 1}
-        if 'VERSI SEMAKAN • BELUM DILULUSKAN' not in lines:
+        if not {'VERSI SEMAKAN • BELUM DILULUSKAN', 'VERSI SEMAKAN PELAKSANAAN'} & lines.keys():
             raise ValueError('Unexpected four-subject cover version')
         for value, label, erase, area, replacement in fields:
             if label not in lines or not fitz.Rect(erase).contains(fitz.Rect(lines[label])):

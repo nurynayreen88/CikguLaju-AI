@@ -13,20 +13,20 @@ class FourSubjectHTTP(unittest.TestCase):
         app.testing = True
         app.register_blueprint(http.create_all_rpt_blueprint())
         self.client = app.test_client()
-        self.payloads = revised.read_review()
+        self.payloads = revised.read_release()
 
     def url(self, code, fmt):
         return f"/api/rpt/2027/kp2027/tahun-1/gabungan/{code}.{fmt}"
 
     def test_held_files_not_served_even_to_paid_account(self):
-        with patch.object(http, "_account", return_value=({"telegram_user_id":419,"rakan_pembangun":True},None)):
+        with patch.object(http, "_account", return_value=({"telegram_user_id":419,"rakan_pembangun":True},None)), patch.object(revised,"read_release",side_effect=revised.BundleUnavailable("missing release")):
             for code in http.KP2027_REVISED_CODES:
                 for fmt in ("pdf","docx"):
                     self.assertEqual(self.client.get(self.url(code,fmt)).status_code,404)
 
-    def test_simulated_approved_delivery_and_entitlement(self):
-        # Override readiness and loader only inside this test; use actual QA bytes.
-        with patch.object(revised,"ready",return_value=True), patch.object(revised,"document",side_effect=lambda s,f:self.payloads[(s,f)]):
+    def test_review_delivery_and_entitlement(self):
+        # Actual release reader and entitlement path; only account/profile are simulated.
+        with self.client:
             for paid in (False,True):
                 account={"telegram_user_id":419,"rakan_pembangun":paid}
                 with patch.object(http,"_account",return_value=(account,None)), \

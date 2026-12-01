@@ -1,4 +1,4 @@
-"""Read the latest revised combined A/B QA package. HOLD is never public."""
+"""Separate immutable QA/HOLD and review-publication packages. HOLD is never served."""
 from functools import lru_cache
 from hashlib import sha256
 from io import BytesIO
@@ -12,21 +12,21 @@ from web.kp2027_year1_rpt_four_subject_registry import SUBJECTS
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_activity_HOLD.zip"
 BUNDLE_SHA = "1112d88c3393da79355a15bebc6585e0a1c86167f8c8e4303e0ee3ea8ffc84a6"
+RELEASE_BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_review_release.zip"
+RELEASE_SHA = "9c332a338abdab3aa74ee0c911cafe8e0c3f417dd383f8cf1a8e6053795d42bb"
 LABELS = {"bahasa_inggeris_sk":"Bahasa Inggeris SK", "bahasa_arab":"Bahasa Arab",
           "pendidikan_islam":"Pendidikan Islam", "pendidikan_moral":"Pendidikan Moral"}
 SP_COUNTS = dict(zip(LABELS,(24,20,24,57)))
 PAGES = dict(zip(LABELS,(19,13,11,12)))
-# Deliberately empty. A future separately approved release must replace the
-# HOLD source and explicitly approve each subject; not an environment toggle.
-APPROVED_SUBJECTS = frozenset()
+# Publication for teacher implementation review, not official curriculum approval.
+APPROVED_SUBJECTS = frozenset(SUBJECTS)
 
-@lru_cache(maxsize=1)
-def read_review():
+def _read_bundle(path, size, digest, status):
     try:
-        if BUNDLE.is_symlink() or not BUNDLE.is_file():
+        if path.is_symlink() or not path.is_file():
             raise ValueError("Missing revised package")
-        payload = BUNDLE.read_bytes()
-        if len(payload)!=649433 or sha256(payload).hexdigest()!=BUNDLE_SHA:
+        payload = path.read_bytes()
+        if len(payload)!=size or sha256(payload).hexdigest()!=digest:
             raise ValueError("Outer digest mismatch")
         inner = payload
         with ZipFile(BytesIO(inner)) as z:
@@ -35,8 +35,10 @@ def read_review():
             if len(z.namelist())!=9 or set(z.namelist())!=set(expected)|{"MANIFEST_QA.json"}:
                 raise ValueError("Unexpected review members")
             m=json.loads(z.read("MANIFEST_QA.json"))
-            if m["status"]!="HOLD" or set(m["subjects"])!=set(SUBJECTS):
+            if m["status"]!=status or set(m["subjects"])!=set(SUBJECTS):
                 raise ValueError("Unexpected manifest status")
+            if status=="SEMAKAN_PELAKSANAAN" and (m.get("qa_source_sha256")!=BUNDLE_SHA or m.get("qa_run_id")!=46551083432):
+                raise ValueError("Missing verified review provenance")
             entries={e["name"]:e for e in m["files"]}
             if len(m["files"])!=8 or set(entries)!=set(expected):
                 raise ValueError("Unexpected manifest file list")
@@ -63,11 +65,23 @@ def read_review():
     except (ValueError,KeyError,TypeError,OSError,BadZipFile) as exc:
         raise BundleUnavailable("Arkib semakan KP2027 belum sah") from exc
 
+@lru_cache(maxsize=1)
+def read_review():
+    return _read_bundle(BUNDLE,649433,BUNDLE_SHA,"HOLD")
+
+@lru_cache(maxsize=1)
+def read_release():
+    return _read_bundle(RELEASE_BUNDLE,824590,RELEASE_SHA,"SEMAKAN_PELAKSANAAN")
+
 def ready(subject):
-    # HOLD files may not be published even if their technical QA succeeds.
-    return False
+    if subject not in APPROVED_SUBJECTS:
+        return False
+    try:
+        return all((subject,f) in read_release() for f in ("docx","pdf"))
+    except BundleUnavailable:
+        return False
 
 def document(subject, fmt):
     if not ready(subject):
         raise BundleUnavailable("RPT masih dalam semakan")
-    return read_review()[(subject,fmt)]
+    return read_release()[(subject,fmt)]

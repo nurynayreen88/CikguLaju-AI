@@ -9,22 +9,31 @@ from io import BytesIO
 import fitz
 from docx import Document
 from PIL import Image, ImageDraw
-from web.kp2027_year1_rpt_revised_combined import read_review, ready, document, SUBJECTS, BundleUnavailable
+from unittest.mock import patch
+from web.kp2027_year1_rpt_revised_combined import read_review, read_release, ready, document, SUBJECTS, BundleUnavailable
 from web.kp2027_four_cover import personalize_pdf
 from web.kp2027_year1_rpt_personalize import personalize_docx
 
 
 def main():
-    payloads = read_review()
+    held = read_review()
+    payloads = read_release()
+    assert len(held)==len(payloads)==8
     for subject in SUBJECTS:
-        assert not ready(subject)
+        assert ready(subject)
         for fmt in ("docx", "pdf"):
-            try:
-                document(subject, fmt)
-            except BundleUnavailable:
-                pass
-            else:
-                raise AssertionError("HOLD leaked through download loader")
+            assert document(subject, fmt)==payloads[(subject,fmt)]
+            assert held[(subject,fmt)][2]!=payloads[(subject,fmt)][2]
+    with patch("web.kp2027_year1_rpt_revised_combined.read_release",side_effect=BundleUnavailable("missing release")):
+        for subject in SUBJECTS:
+            assert not ready(subject)
+            for fmt in ("docx","pdf"):
+                try:
+                    document(subject,fmt)
+                except BundleUnavailable:
+                    pass
+                else:
+                    raise AssertionError("HOLD fallback leaked")
     image = Image.new("RGB", (100, 100), "white")
     ImageDraw.Draw(image).ellipse((5, 5, 95, 95), outline="navy", width=7)
     buf = BytesIO()
@@ -43,7 +52,7 @@ def main():
                 assert len(a) == len(b)
                 text = b[0].get_text()
                 assert all(identity[key] in text for key in ("school", "teacher", "state"))
-                assert "VERSI SEMAKAN" in text
+                assert "VERSI SEMAKAN PELAKSANAAN" in text
                 for i in range(1, len(a)):
                     assert a[i].get_pixmap().samples == b[i].get_pixmap().samples, (name, i)
                     unchanged += 1
@@ -52,11 +61,11 @@ def main():
             b = Document(BytesIO(personalized))
             text = "\n".join(p.text for p in b.paragraphs[:14])
             assert all(identity[key] in text for key in ("school", "teacher", "state"))
-            assert "VERSI SEMAKAN" in text
+            assert "VERSI SEMAKAN PELAKSANAAN" in text
             assert [t._tbl.xml for t in a.tables] == [t._tbl.xml for t in b.tables]
         print("PASS", subject, fmt)
     assert unchanged == 51
-    print("All 8 documents passed; 51 non-cover PDF pages identical; status remains HOLD.")
+    print("All 8 documents passed; 51 non-cover PDF pages identical; HOLD fallback blocked, review package validated.")
 
 
 if __name__ == "__main__":

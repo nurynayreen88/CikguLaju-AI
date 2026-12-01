@@ -12,6 +12,7 @@ on:
       - 'web_v1_static_preview/index.html'
       - 'rpt_2027/kp2027/year1_four_subject_revised_header_HOLD.zip'
       - 'rpt_2027/kp2027/year1_four_subject_activity_HOLD.zip'
+      - 'rpt_2027/kp2027/year1_four_subject_review_release.zip'
       - 'web/kp2027_four_cover.py'
       - 'web/kp2027_year1_rpt_four_subject_*.py'
       - 'web/kp2027_year1_rpt_personalize.py'
