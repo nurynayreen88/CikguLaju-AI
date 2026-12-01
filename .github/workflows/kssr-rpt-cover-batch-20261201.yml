@@ -1,0 +1,35 @@
+name: KSSR SK 36 RPT cover and merged-week candidates HOLD
+on:
+  push:
+    branches: [staging/kssr-rpt-cover-batch-20261201]
+    paths:
+      - 'tools/kssr_rpt_cover_batch_20261201.py'
+      - '.github/workflows/kssr-rpt-cover-batch-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        subject: [bahasa_melayu, pendidikan_moral, pjpk, psv, muzik, rbt, sejarah, sains, matematik]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install python-docx pymupdf pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-liberation
+      - run: python -m tools.kssr_rpt_cover_batch_20261201 --subject ${{ matrix.subject }} --out candidate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kssr-rpt-layout-HOLD-${{ matrix.subject }}
+          path: candidate/
+          if-no-files-found: warn
+          retention-days: 14
