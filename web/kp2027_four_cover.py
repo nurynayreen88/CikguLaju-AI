@@ -23,6 +23,12 @@ def personalize_pdf(original, identity):
                  for line in b['lines'] if len(line['spans']) == 1}
         if not {'VERSI SEMAKAN • BELUM DILULUSKAN', 'VERSI SEMAKAN PELAKSANAAN'} & lines.keys():
             raise ValueError('Unexpected four-subject cover version')
+        if 'SEKOLAH RENDAH' in lines:
+            for label in ('Disediakan oleh:', 'Disemak oleh:', 'Disahkan oleh:'):
+                if label not in lines:
+                    raise ValueError('Separate approval row missing: '+label)
+            fields[-1] = (teacher, 'Disediakan oleh:', (375,338,467,354),
+                          (45,337,797,355), 'Disediakan oleh: '+teacher)
         for value, label, erase, area, replacement in fields:
             if label not in lines or not fitz.Rect(erase).contains(fitz.Rect(lines[label])):
                 raise ValueError('Four-subject cover marker changed: '+label)

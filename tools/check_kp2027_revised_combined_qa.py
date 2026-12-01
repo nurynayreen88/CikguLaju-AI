@@ -51,6 +51,8 @@ def main():
             with fitz.open(stream=original, filetype="pdf") as a, fitz.open(stream=personalized, filetype="pdf") as b:
                 assert len(a) == len(b)
                 text = b[0].get_text()
+                assert not any("cikgulaju" in p.get_text().casefold() for p in a)
+                assert all(label in text for label in ("Disediakan oleh:", "Disemak oleh:", "Disahkan oleh:"))
                 assert all(identity[key] in text for key in ("school", "teacher", "state"))
                 assert "VERSI SEMAKAN PELAKSANAAN" in text
                 for i in range(1, len(a)):
@@ -63,9 +65,12 @@ def main():
             assert all(identity[key] in text for key in ("school", "teacher", "state"))
             assert "VERSI SEMAKAN PELAKSANAAN" in text
             assert [t._tbl.xml for t in a.tables] == [t._tbl.xml for t in b.tables]
+            assert b.paragraphs[10].text.splitlines()[1:] == ["Disemak oleh:", "Disahkan oleh:"]
+            assert "cikgulaju" not in " ".join(p.text for p in a.paragraphs).casefold()
+            assert "w:vMerge" in a.tables[0]._tbl.xml
         print("PASS", subject, fmt)
-    assert unchanged == 51
-    print("All 8 documents passed; 51 non-cover PDF pages identical; HOLD fallback blocked, review package validated.")
+    assert unchanged == 56
+    print("All 8 documents passed; 56 non-cover PDF pages identical; HOLD fallback blocked, review package validated.")
 
 
 if __name__ == "__main__":

@@ -93,7 +93,12 @@ def personalize_docx(original, identity):
         if len(p.runs)!=1 or "NEGERI:" not in p.text: raise ValueError("Original state field missing")
         p.runs[0].text=p.text.split("NEGERI:",1)[0]+"NEGERI: "+state
     if teacher:
-        update(10,"Disediakan oleh: "+teacher+"     Disemak oleh: ____________________")
+        if doc.paragraphs[0].text == "SEKOLAH RENDAH":
+            if doc.paragraphs[10].text != "Disediakan oleh:\nDisemak oleh:\nDisahkan oleh:":
+                raise ValueError("Separate approval rows missing")
+            update(10,"Disediakan oleh: "+teacher+"\nDisemak oleh:\nDisahkan oleh:")
+        else:
+            update(10,"Disediakan oleh: "+teacher+"     Disemak oleh: ____________________")
     if logo:
         _word_logo(doc.paragraphs[0],logo)
     buf=BytesIO();doc.save(buf)
