@@ -1,0 +1,51 @@
+{
+  "status": "HOLD",
+  "inner_sha256": "a132fa477f37146e65d982ba572aff12cfa2da91386f77a85263120fb61f7de5",
+  "source_run": 46419186913,
+  "review_date": "2026-12-01",
+  "method": "Rendered PDF SP columns on every teaching page; visually inspected connected Arabic/Jawi glyphs, text within cell, numerals and line breaks; checked extracted Arabic-block characters and replacement characters.",
+  "subjects": {
+    "bahasa_arab": {
+      "pdf_sha256": "bc99894eb8bf73e028da2faebac712c3108b53e9f63c1732ebf0405e49009e9e",
+      "pages_reviewed": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "replacement_character_count": 0,
+      "rendering": "PASS",
+      "notes": "Arabic connected text legible. SP paragraphs left-aligned within cells; right alignment recommended for consistency, not observed clipping."
+    },
+    "pendidikan_islam": {
+      "pdf_sha256": "3f3a7d272177d94e44949108d991539c33576607bbadde56f41a22fb416db2e1",
+      "pages_reviewed": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "replacement_character_count": 0,
+      "rendering": "PASS",
+      "notes": "Jawi connected text and Arabic-Indic PdP numerals visible; focus column is Rumi. PDF text extraction reverses some numeric sequences; visual numerals checked, do not use extraction order as proof of code mismatch."
+    }
+  },
+  "remaining": [
+    "Academic approval of revised statements and activities, including full Arabic wording against source",
+    "Verify textbook mapping and school-specific calendar; English schedule state-day capacity remains a separate audit",
+    "Update outdated HOLD footer claims only after relevant checks pass",
+    "Full production-branch reconciliation and authenticated download tests before any publish"
+  ]
+}

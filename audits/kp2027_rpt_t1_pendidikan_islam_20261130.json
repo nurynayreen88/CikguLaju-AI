@@ -1,0 +1,4082 @@
+{
+  "status": "HOLD",
+  "subject": "Pendidikan Islam",
+  "pdf_sha256": "cf8c5ad9586e912b3d264207aefe04f715432f1808c057ca1b02c7a37a3a8315",
+  "source": "6.-DK-PENDIDIKAN-ISLAM-TAHUN-1_ISBN.pdf",
+  "standards": {
+    "1.1.1": {
+      "pdf_page": 31,
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+      "activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal huruf hijaiyah tunggal.",
+        "Sebut dengan makhraj yang betul."
+      ],
+      "prior_statement": "مڽبوت حروف هجائيه توڠڬل (ا هيڠݢ ي)"
+    },
+    "2.1.1": {
+      "pdf_page": 39,
+      "statement": "ملقساناکن تونتوتن سنة ممبري سالم",
+      "activity": "Lakonkan cara memberi dan menjawab salam dalam situasi sebenar.",
+      "content_topic_code": "2.1",
+      "content_topic": "Bacaan dan Kefahaman Hadis Pilihan",
+      "learning_field": "Bidang Hadis",
+      "source_focus_ms": [
+        "Nyatakan tuntutan hadis memberi salam.",
+        "Terangkan hukum memberi dan menjawab salam.",
+        "Jelaskan cara memberi dan menjawab salam mengikut sunnah.",
+        "Huraikan kesan amalan memberi salam.",
+        "Sarankan tindakan berdasarkan situasi."
+      ]
+    },
+    "7.1.1": {
+      "pdf_page": 67,
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal huruf Jawi tunggal.",
+        "Sebut huruf Jawi tunggal.",
+        "Tulis huruf Jawi tunggal dengan betul."
+      ]
+    },
+    "3.1.1": {
+      "pdf_page": 43,
+      "statement": "مياقيني رکن ايمان",
+      "activity": "Susun kad enam Rukun Iman dan nyatakannya.",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "learning_field": "Bidang Akidah",
+      "source_focus_ms": [
+        "Nyatakan pengertian rukun iman.",
+        "Terangkan rukun iman.",
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun iman.",
+        "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+      ]
+    },
+    "1.1.2": {
+      "pdf_page": 31,
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+      "activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal huruf berbaris satu dan bertanwin.",
+        "Baca dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ حروف هجائيه يڠ برباريس ساتو دان برتندا تنوين"
+    },
+    "3.1.2": {
+      "pdf_page": 43,
+      "statement": "مياقيني رکن إسلام",
+      "activity": "Susun kad lima Rukun Islam dan sebut mengikut turutan.",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "learning_field": "Bidang Akidah",
+      "source_focus_ms": [
+        "Nyatakan pengertian rukun Islam.",
+        "Terangkan rukun Islam.",
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun Islam.",
+        "Sarankan tindakan membuktikan keimanan kepada rukun Islam berdasarkan situasi."
+      ],
+      "prior_statement": "مياقيني رکن اسلام"
+    },
+    "1.1.3": {
+      "pdf_page": 31,
+      "statement": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+      "activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad.",
+        "Baca dengan betul dan bertajwid."
+      ]
+    },
+    "3.1.3": {
+      "pdf_page": 44,
+      "statement": "برايمان کڤد الله",
+      "activity": "Perhatikan ciptaan Allah dan kaitkan dengan amalan bersyukur.",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "learning_field": "Bidang Akidah",
+      "source_focus_ms": [
+        "Nyatakan pengertian beriman kepada Allah.",
+        "Nyatakan hukum serta dalil naqli dan aqli.",
+        "Huraikan kesan beriman dan akibat tidak beriman kepada Allah.",
+        "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+      ]
+    },
+    "7.1.2": {
+      "pdf_page": 68,
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal dan tulis huruf Jawi tidak bersambung.",
+        "Kenal dan tulis huruf Jawi bersambung."
+      ]
+    },
+    "4.1.1": {
+      "pdf_page": 49,
+      "statement": "ملقساناکن عملن برسوچي",
+      "activity": "Pilih cara bersuci yang sesuai berdasarkan situasi.",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "learning_field": "Bidang Fiqah",
+      "source_focus_ms": [
+        "Nyatakan pengertian dan hukum bersuci.",
+        "Terangkan sebab hadas kecil dan besar.",
+        "Nyatakan pengertian, syarat dan contoh air mutlak.",
+        "Jelaskan cara bersuci dan laksanakan mengikut situasi.",
+        "Huraikan hikmah bersuci dan akibat tidak bersuci."
+      ]
+    },
+    "1.1.4": {
+      "pdf_page": 32,
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا سكون",
+      "activity": "Kenal tanda sukun dan baca perkataan secara talaqqi.",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal kalimah bertanda sukun.",
+        "Baca kalimah bertanda sukun dengan betul dan bertajwid.",
+        "Baca kalimah yang mengandungi qalqalah dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ کلمه يڠ مڠاندوڠي تندا سکون"
+    },
+    "4.1.2": {
+      "pdf_page": 49,
+      "statement": "ملقساناکن عملن بروضوء",
+      "activity": "Susun urutan dan tunjuk cara berwuduk secara berpandu.",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "learning_field": "Bidang Fiqah",
+      "source_focus_ms": [
+        "Nyatakan pengertian dan hukum wuduk.",
+        "Terangkan rukun, syarat sah dan sunat wuduk.",
+        "Jelaskan cara berwuduk dengan tertib.",
+        "Jelaskan perkara yang membatalkan wuduk.",
+        "Huraikan hikmah berwuduk dan akibat tidak berwuduk."
+      ]
+    },
+    "1.1.5": {
+      "pdf_page": 32,
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
+      "activity": "Baca perkataan bertanda syaddah selepas model guru.",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Kenal kalimah bertanda syaddah.",
+        "Baca kalimah bertanda syaddah dengan betul dan bertajwid.",
+        "Baca syaddah pada nun dan mim dengan betul dan bertajwid.",
+        "Baca lafaz al-Jalalah dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ کلمه يڠ مڠاندوڠي تندا شدة"
+    },
+    "4.2.1": {
+      "pdf_page": 52,
+      "statement": "ملقساناکن عملي صلاة",
+      "activity": "Latih urutan perbuatan dan bacaan solat melalui amali berpandu.",
+      "content_topic_code": "4.2",
+      "content_topic": "Kesempurnaan Solat",
+      "learning_field": "Bidang Fiqah",
+      "source_focus_ms": [
+        "Nyatakan pengertian dan hukum solat.",
+        "Terangkan perlakuan solat secara tertib.",
+        "Jelaskan amali solat secara tertib.",
+        "Huraikan kesan solat secara tertib.",
+        "Huraikan akibat meninggalkan solat."
+      ]
+    },
+    "7.1.3": {
+      "pdf_page": 68,
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal padanan Rumi-Jawi.",
+        "Sebut padanan Rumi-Jawi.",
+        "Tulis padanan Rumi-Jawi dengan betul."
+      ]
+    },
+    "5.1.1": {
+      "pdf_page": 57,
+      "statement": "مڽايڠي ديري سنديري برداسرکن سنة رسول الله ﷺ",
+      "activity": "Pilih amalan menyayangi diri dan tunjuk melalui lakonan.",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian menyayangi diri.",
+        "Jelaskan cara menyayangi diri.",
+        "Huraikan kelebihan dan akibat mengabaikannya.",
+        "Sarankan amalan adab menyayangi diri mengikut situasi."
+      ]
+    },
+    "1.1.6": {
+      "pdf_page": 32,
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "activity": "Baca kad campuran tanda dan baris secara individu.",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "prior_statement": "ممباچ کلمه يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا"
+    },
+    "5.1.2": {
+      "pdf_page": 57,
+      "statement": "منطاعتي الله ماللوءي عملن ذکر الله برداسرکن سنة رسول الله ﷺ",
+      "activity": "Amalkan zikir berpandu dan pilih situasi untuk mengamalkannya.",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian mentaati Allah melalui zikrullah.",
+        "Jelaskan cara berzikir dalam kehidupan.",
+        "Huraikan kelebihan zikrullah dan akibat mengabaikannya.",
+        "Sarankan amalan zikrullah berdasarkan situasi."
+      ]
+    },
+    "1.2.1": {
+      "pdf_page": 35,
+      "statement": "ممباچ دان مڠحفظ سورة الفاتحة",
+      "activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Baca al-Fatihah dengan betul dan bertajwid.",
+        "Hafaz al-Fatihah dengan betul dan bertajwid."
+      ]
+    },
+    "5.1.3": {
+      "pdf_page": 58,
+      "statement": "کسوڤنن ماکن دان مينوم برداسرکن سنة رسول الله ﷺ",
+      "activity": "Lakonkan adab sebelum, semasa dan selepas makan.",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian makan dan minum secara sopan.",
+        "Jelaskan caranya.",
+        "Huraikan kelebihan adab makan dan minum serta akibat mengabaikannya.",
+        "Sarankan amalan berdasarkan situasi."
+      ]
+    },
+    "7.1.4": {
+      "pdf_page": 69,
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "learning_field": "Bidang Jawi",
+      "source_focus_ms": [
+        "Kenal huruf vokal dan konsonan.",
+        "Baca suku kata terbuka.",
+        "Tulis suku kata terbuka dengan betul."
+      ]
+    },
+    "5.1.4": {
+      "pdf_page": 58,
+      "statement": "برتڠݢوڠجواب ترهادڤ اهلي کلوارݢ برداسرکن سنة رسول الله ﷺ",
+      "activity": "Pilih satu tanggungjawab keluarga dan demonstrasikan.",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "learning_field": "Bidang Akhlak dan Tasawuf",
+      "source_focus_ms": [
+        "Nyatakan pengertian tanggungjawab terhadap keluarga.",
+        "Jelaskan caranya.",
+        "Huraikan kelebihan bertanggungjawab dan akibat mengabaikannya.",
+        "Sarankan amalan adab terhadap keluarga berdasarkan situasi."
+      ]
+    },
+    "1.2.2": {
+      "pdf_page": 35,
+      "statement": "ممباچ دان مڠحفظ سورة الإخلاص",
+      "activity": "Baca dan hafaz al-Ikhlas secara berperingkat dengan semakan lisan.",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "learning_field": "Bidang al-Quran",
+      "source_focus_ms": [
+        "Baca al-Ikhlas dengan betul dan bertajwid.",
+        "Hafaz al-Ikhlas dengan betul dan bertajwid."
+      ]
+    },
+    "6.1.1": {
+      "pdf_page": 63,
+      "statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق٢ بݢيندا",
+      "activity": "Susun kad peristiwa dan nyatakan satu teladan daripada kisah.",
+      "content_topic_code": "6.1",
+      "content_topic": "Perjalanan Hidup Nabi Muhammad SAW",
+      "learning_field": "Bidang Sirah",
+      "source_focus_ms": [
+        "Nyatakan keistimewaan salasilah Rasulullah sebelah bapa dan ibu.",
+        "Terangkan keistimewaan dan irhas dalam kelahiran dan kehidupan kanak-kanak baginda.",
+        "Jelaskan tindakan yang boleh dicontohi daripada ibrah peristiwa tersebut berdasarkan situasi."
+      ],
+      "prior_statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق-کانق بݢيندا"
+    }
+  },
+  "calendar": {
+    "A": [
+      {
+        "from": "2027-01-04",
+        "until": "2027-01-07",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-10",
+        "until": "2027-01-14",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-17",
+        "until": "2027-01-21",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-24",
+        "until": "2027-01-28",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-31",
+        "until": "2027-02-04",
+        "standards": [
+          "1.1.1",
+          "3.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-14",
+        "until": "2027-02-18",
+        "standards": [
+          "1.1.2",
+          "3.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-21",
+        "until": "2027-02-25",
+        "standards": [
+          "1.1.2",
+          "3.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-28",
+        "until": "2027-03-04",
+        "standards": [
+          "1.1.2",
+          "3.1.2",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-15",
+        "until": "2027-03-18",
+        "standards": [
+          "1.1.2",
+          "3.1.2",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-21",
+        "until": "2027-03-25",
+        "standards": [
+          "1.1.2",
+          "3.1.2",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-28",
+        "until": "2027-04-01",
+        "standards": [
+          "1.1.3",
+          "3.1.3",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-04",
+        "until": "2027-04-08",
+        "standards": [
+          "1.1.3",
+          "3.1.3",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-11",
+        "until": "2027-04-15",
+        "standards": [
+          "1.1.3",
+          "3.1.3",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-18",
+        "until": "2027-04-22",
+        "standards": [
+          "1.1.3",
+          "4.1.1",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-25",
+        "until": "2027-04-29",
+        "standards": [
+          "1.1.3",
+          "4.1.1",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-05-02",
+        "until": "2027-05-06",
+        "standards": [
+          "1.1.4",
+          "4.1.1",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-05-09",
+        "until": "2027-05-13",
+        "standards": [
+          "1.1.4",
+          "4.1.2",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-06",
+        "until": "2027-06-10",
+        "standards": [
+          "1.1.4",
+          "4.1.2",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-13",
+        "until": "2027-06-17",
+        "standards": [
+          "1.1.4",
+          "4.1.2",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-20",
+        "until": "2027-06-24",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-06-27",
+        "until": "2027-07-01",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-04",
+        "until": "2027-07-08",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-11",
+        "until": "2027-07-15",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-18",
+        "until": "2027-07-22",
+        "standards": [
+          "1.1.5",
+          "5.1.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-25",
+        "until": "2027-07-29",
+        "standards": [
+          "1.1.6",
+          "5.1.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-01",
+        "until": "2027-08-05",
+        "standards": [
+          "1.1.6",
+          "5.1.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-08",
+        "until": "2027-08-12",
+        "standards": [
+          "1.1.6",
+          "5.1.2",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-15",
+        "until": "2027-08-19",
+        "standards": [
+          "1.1.6",
+          "5.1.2",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-22",
+        "until": "2027-08-26",
+        "standards": [
+          "1.1.6",
+          "5.1.2",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-09-05",
+        "until": "2027-09-09",
+        "standards": [
+          "1.2.1",
+          "5.1.3",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-09-12",
+        "until": "2027-09-16",
+        "standards": [
+          "1.2.1",
+          "5.1.3",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-09-19",
+        "until": "2027-09-23",
+        "standards": [
+          "1.2.1",
+          "5.1.3",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-09-26",
+        "until": "2027-09-30",
+        "standards": [
+          "1.2.1",
+          "5.1.4",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-03",
+        "until": "2027-10-07",
+        "standards": [
+          "1.2.1",
+          "5.1.4",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-10",
+        "until": "2027-10-14",
+        "standards": [
+          "1.2.2",
+          "5.1.4",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-17",
+        "until": "2027-10-21",
+        "standards": [
+          "1.2.2",
+          "6.1.1",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-24",
+        "until": "2027-10-26",
+        "standards": [
+          "1.2.2",
+          "6.1.1"
+        ]
+      },
+      {
+        "from": "2027-10-31",
+        "until": "2027-11-04",
+        "standards": [
+          "1.2.2",
+          "6.1.1",
+          "7.1.4"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "from": "2027-01-04",
+        "until": "2027-01-08",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-11",
+        "until": "2027-01-15",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-18",
+        "until": "2027-01-22",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-01-25",
+        "until": "2027-01-29",
+        "standards": [
+          "1.1.1",
+          "2.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-01",
+        "until": "2027-02-05",
+        "standards": [
+          "1.1.1",
+          "3.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-15",
+        "until": "2027-02-19",
+        "standards": [
+          "1.1.2",
+          "3.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-02-22",
+        "until": "2027-02-26",
+        "standards": [
+          "1.1.2",
+          "3.1.1",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-01",
+        "until": "2027-03-05",
+        "standards": [
+          "1.1.2",
+          "3.1.2",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-15",
+        "until": "2027-03-19",
+        "standards": [
+          "1.1.2",
+          "3.1.2",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-22",
+        "until": "2027-03-26",
+        "standards": [
+          "1.1.2",
+          "3.1.2",
+          "7.1.1"
+        ]
+      },
+      {
+        "from": "2027-03-29",
+        "until": "2027-04-02",
+        "standards": [
+          "1.1.3",
+          "3.1.3",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-05",
+        "until": "2027-04-09",
+        "standards": [
+          "1.1.3",
+          "3.1.3",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-12",
+        "until": "2027-04-16",
+        "standards": [
+          "1.1.3",
+          "3.1.3",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-19",
+        "until": "2027-04-23",
+        "standards": [
+          "1.1.3",
+          "4.1.1",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-04-26",
+        "until": "2027-04-30",
+        "standards": [
+          "1.1.3",
+          "4.1.1",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-05-03",
+        "until": "2027-05-07",
+        "standards": [
+          "1.1.4",
+          "4.1.1",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-05-10",
+        "until": "2027-05-14",
+        "standards": [
+          "1.1.4",
+          "4.1.2",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-07",
+        "until": "2027-06-11",
+        "standards": [
+          "1.1.4",
+          "4.1.2",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-14",
+        "until": "2027-06-18",
+        "standards": [
+          "1.1.4",
+          "4.1.2",
+          "7.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-21",
+        "until": "2027-06-25",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-06-28",
+        "until": "2027-07-02",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-05",
+        "until": "2027-07-09",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-12",
+        "until": "2027-07-16",
+        "standards": [
+          "1.1.5",
+          "4.2.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-19",
+        "until": "2027-07-23",
+        "standards": [
+          "1.1.5",
+          "5.1.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-07-26",
+        "until": "2027-07-30",
+        "standards": [
+          "1.1.6",
+          "5.1.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-02",
+        "until": "2027-08-06",
+        "standards": [
+          "1.1.6",
+          "5.1.1",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-09",
+        "until": "2027-08-13",
+        "standards": [
+          "1.1.6",
+          "5.1.2",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-16",
+        "until": "2027-08-20",
+        "standards": [
+          "1.1.6",
+          "5.1.2",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-23",
+        "until": "2027-08-27",
+        "standards": [
+          "1.1.6",
+          "5.1.2",
+          "7.1.3"
+        ]
+      },
+      {
+        "from": "2027-09-06",
+        "until": "2027-09-10",
+        "standards": [
+          "1.2.1",
+          "5.1.3",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-09-13",
+        "until": "2027-09-17",
+        "standards": [
+          "1.2.1",
+          "5.1.3",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-09-20",
+        "until": "2027-09-24",
+        "standards": [
+          "1.2.1",
+          "5.1.3",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-09-27",
+        "until": "2027-10-01",
+        "standards": [
+          "1.2.1",
+          "5.1.4",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-04",
+        "until": "2027-10-08",
+        "standards": [
+          "1.2.1",
+          "5.1.4",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-11",
+        "until": "2027-10-15",
+        "standards": [
+          "1.2.2",
+          "5.1.4",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-18",
+        "until": "2027-10-22",
+        "standards": [
+          "1.2.2",
+          "6.1.1",
+          "7.1.4"
+        ]
+      },
+      {
+        "from": "2027-10-25",
+        "until": "2027-10-26",
+        "standards": [
+          "1.2.2",
+          "6.1.1"
+        ]
+      },
+      {
+        "from": "2027-11-01",
+        "until": "2027-11-05",
+        "standards": [
+          "1.2.2",
+          "6.1.1",
+          "7.1.4"
+        ]
+      }
+    ]
+  },
+  "content_topics": {
+    "1.1": "Asas Bacaan al-Quran",
+    "1.2": "Bacaan dan Hafazan",
+    "2.1": "Bacaan dan Kefahaman Hadis Pilihan",
+    "3.1": "Keimanan Asas Kehidupan Mukmin",
+    "4.1": "Konsep Bersuci",
+    "4.2": "Kesempurnaan Solat",
+    "5.1": "Pembentukan Karakter Peribadi Mukmin",
+    "6.1": "Perjalanan Hidup Nabi Muhammad SAW",
+    "7.1": "Asas Membaca dan Menulis Jawi"
+  },
+  "learning_fields": [
+    "Bidang al-Quran",
+    "Bidang Hadis",
+    "Bidang Akidah",
+    "Bidang Fiqah",
+    "Bidang Akhlak dan Tasawuf",
+    "Bidang Sirah",
+    "Bidang Jawi"
+  ],
+  "content_topic_source": "DK Pendidikan Islam Tahun 1 KP2027, halaman bercetak 15, Organisasi Kandungan.",
+  "source_focus_review": {
+    "status": "HOLD",
+    "pages": [
+      31,
+      32,
+      35,
+      39,
+      43,
+      44,
+      49,
+      52,
+      57,
+      58,
+      63,
+      67,
+      68,
+      69
+    ],
+    "sp_count": 24,
+    "focus_count": 80,
+    "method": "Compared official PDF page images and text. Malay focus entries are summaries of roman-numbered curriculum subpoints, not verbatim Jawi transcriptions.",
+    "next": "Allocate focus coverage to individual PdP; regenerate documents and visually inspect Jawi."
+  },
+  "pdp_focus_allocation": {
+    "A": [
+      {
+        "pdp": 1,
+        "from": "2027-01-04",
+        "until": "2027-01-07",
+        "sp": "1.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf hijaiyah tunggal."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 2,
+        "from": "2027-01-04",
+        "until": "2027-01-07",
+        "sp": "2.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan tuntutan hadis memberi salam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 3,
+        "from": "2027-01-04",
+        "until": "2027-01-07",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 4,
+        "from": "2027-01-10",
+        "until": "2027-01-14",
+        "sp": "1.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf hijaiyah tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 5,
+        "from": "2027-01-10",
+        "until": "2027-01-14",
+        "sp": "2.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan hukum memberi dan menjawab salam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 6,
+        "from": "2027-01-10",
+        "until": "2027-01-14",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 7,
+        "from": "2027-01-17",
+        "until": "2027-01-21",
+        "sp": "1.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf hijaiyah tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 8,
+        "from": "2027-01-17",
+        "until": "2027-01-21",
+        "sp": "2.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Jelaskan cara memberi dan menjawab salam mengikut sunnah."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 9,
+        "from": "2027-01-17",
+        "until": "2027-01-21",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 10,
+        "from": "2027-01-24",
+        "until": "2027-01-28",
+        "sp": "1.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut dengan makhraj yang betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 11,
+        "from": "2027-01-24",
+        "until": "2027-01-28",
+        "sp": "2.1.1",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Huraikan kesan amalan memberi salam.",
+          "Sarankan tindakan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 12,
+        "from": "2027-01-24",
+        "until": "2027-01-28",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 13,
+        "from": "2027-01-31",
+        "until": "2027-02-04",
+        "sp": "1.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut dengan makhraj yang betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 14,
+        "from": "2027-01-31",
+        "until": "2027-02-04",
+        "sp": "3.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian rukun iman."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 15,
+        "from": "2027-01-31",
+        "until": "2027-02-04",
+        "sp": "7.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut huruf Jawi tunggal."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 16,
+        "from": "2027-02-14",
+        "until": "2027-02-18",
+        "sp": "1.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris satu dan bertanwin."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 17,
+        "from": "2027-02-14",
+        "until": "2027-02-18",
+        "sp": "3.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan rukun iman."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 18,
+        "from": "2027-02-14",
+        "until": "2027-02-18",
+        "sp": "7.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 19,
+        "from": "2027-02-21",
+        "until": "2027-02-25",
+        "sp": "1.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris satu dan bertanwin."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 20,
+        "from": "2027-02-21",
+        "until": "2027-02-25",
+        "sp": "3.1.1",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kesan meyakini dan akibat tidak meyakini rukun iman.",
+          "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 21,
+        "from": "2027-02-21",
+        "until": "2027-02-25",
+        "sp": "7.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 22,
+        "from": "2027-02-28",
+        "until": "2027-03-04",
+        "sp": "1.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris satu dan bertanwin."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 23,
+        "from": "2027-02-28",
+        "until": "2027-03-04",
+        "sp": "3.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian rukun Islam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 24,
+        "from": "2027-02-28",
+        "until": "2027-03-04",
+        "sp": "7.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis huruf Jawi tunggal dengan betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 25,
+        "from": "2027-03-15",
+        "until": "2027-03-18",
+        "sp": "1.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 26,
+        "from": "2027-03-15",
+        "until": "2027-03-18",
+        "sp": "3.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan rukun Islam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 27,
+        "from": "2027-03-15",
+        "until": "2027-03-18",
+        "sp": "7.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis huruf Jawi tunggal dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 28,
+        "from": "2027-03-21",
+        "until": "2027-03-25",
+        "sp": "1.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 29,
+        "from": "2027-03-21",
+        "until": "2027-03-25",
+        "sp": "3.1.2",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kesan meyakini dan akibat tidak meyakini rukun Islam.",
+          "Sarankan tindakan membuktikan keimanan kepada rukun Islam berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 30,
+        "from": "2027-03-21",
+        "until": "2027-03-25",
+        "sp": "7.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis huruf Jawi tunggal dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 31,
+        "from": "2027-03-28",
+        "until": "2027-04-01",
+        "sp": "1.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris yang bersambung dengan huruf mad."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 32,
+        "from": "2027-03-28",
+        "until": "2027-04-01",
+        "sp": "3.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian beriman kepada Allah."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 33,
+        "from": "2027-03-28",
+        "until": "2027-04-01",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 34,
+        "from": "2027-04-04",
+        "until": "2027-04-08",
+        "sp": "1.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris yang bersambung dengan huruf mad."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 35,
+        "from": "2027-04-04",
+        "until": "2027-04-08",
+        "sp": "3.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Nyatakan hukum serta dalil naqli dan aqli."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 36,
+        "from": "2027-04-04",
+        "until": "2027-04-08",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 37,
+        "from": "2027-04-11",
+        "until": "2027-04-15",
+        "sp": "1.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris yang bersambung dengan huruf mad."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 38,
+        "from": "2027-04-11",
+        "until": "2027-04-15",
+        "sp": "3.1.3",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kesan beriman dan akibat tidak beriman kepada Allah.",
+          "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 39,
+        "from": "2027-04-11",
+        "until": "2027-04-15",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 40,
+        "from": "2027-04-18",
+        "until": "2027-04-22",
+        "sp": "1.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 41,
+        "from": "2027-04-18",
+        "until": "2027-04-22",
+        "sp": "4.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian dan hukum bersuci."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 42,
+        "from": "2027-04-18",
+        "until": "2027-04-22",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 43,
+        "from": "2027-04-25",
+        "until": "2027-04-29",
+        "sp": "1.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 44,
+        "from": "2027-04-25",
+        "until": "2027-04-29",
+        "sp": "4.1.1",
+        "focus_indices": [
+          2,
+          3
+        ],
+        "focus": [
+          "Terangkan sebab hadas kecil dan besar.",
+          "Nyatakan pengertian, syarat dan contoh air mutlak."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 45,
+        "from": "2027-04-25",
+        "until": "2027-04-29",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 46,
+        "from": "2027-05-02",
+        "until": "2027-05-06",
+        "sp": "1.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda sukun."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 47,
+        "from": "2027-05-02",
+        "until": "2027-05-06",
+        "sp": "4.1.1",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Jelaskan cara bersuci dan laksanakan mengikut situasi.",
+          "Huraikan hikmah bersuci dan akibat tidak bersuci."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 48,
+        "from": "2027-05-02",
+        "until": "2027-05-06",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 49,
+        "from": "2027-05-09",
+        "until": "2027-05-13",
+        "sp": "1.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda sukun."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 50,
+        "from": "2027-05-09",
+        "until": "2027-05-13",
+        "sp": "4.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian dan hukum wuduk."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 51,
+        "from": "2027-05-09",
+        "until": "2027-05-13",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 52,
+        "from": "2027-06-06",
+        "until": "2027-06-10",
+        "sp": "1.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca kalimah bertanda sukun dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 53,
+        "from": "2027-06-06",
+        "until": "2027-06-10",
+        "sp": "4.1.2",
+        "focus_indices": [
+          2,
+          3
+        ],
+        "focus": [
+          "Terangkan rukun, syarat sah dan sunat wuduk.",
+          "Jelaskan cara berwuduk dengan tertib."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 54,
+        "from": "2027-06-06",
+        "until": "2027-06-10",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 55,
+        "from": "2027-06-13",
+        "until": "2027-06-17",
+        "sp": "1.1.4",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Baca kalimah yang mengandungi qalqalah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 56,
+        "from": "2027-06-13",
+        "until": "2027-06-17",
+        "sp": "4.1.2",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Jelaskan perkara yang membatalkan wuduk.",
+          "Huraikan hikmah berwuduk dan akibat tidak berwuduk."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 57,
+        "from": "2027-06-13",
+        "until": "2027-06-17",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 58,
+        "from": "2027-06-20",
+        "until": "2027-06-24",
+        "sp": "1.1.5",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda syaddah."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 59,
+        "from": "2027-06-20",
+        "until": "2027-06-24",
+        "sp": "4.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian dan hukum solat."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 60,
+        "from": "2027-06-20",
+        "until": "2027-06-24",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 61,
+        "from": "2027-06-27",
+        "until": "2027-07-01",
+        "sp": "1.1.5",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda syaddah."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 62,
+        "from": "2027-06-27",
+        "until": "2027-07-01",
+        "sp": "4.2.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan perlakuan solat secara tertib."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 63,
+        "from": "2027-06-27",
+        "until": "2027-07-01",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 64,
+        "from": "2027-07-04",
+        "until": "2027-07-08",
+        "sp": "1.1.5",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca kalimah bertanda syaddah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 65,
+        "from": "2027-07-04",
+        "until": "2027-07-08",
+        "sp": "4.2.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Jelaskan amali solat secara tertib."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 66,
+        "from": "2027-07-04",
+        "until": "2027-07-08",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 67,
+        "from": "2027-07-11",
+        "until": "2027-07-15",
+        "sp": "1.1.5",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Baca syaddah pada nun dan mim dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 68,
+        "from": "2027-07-11",
+        "until": "2027-07-15",
+        "sp": "4.2.1",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Huraikan kesan solat secara tertib.",
+          "Huraikan akibat meninggalkan solat."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 69,
+        "from": "2027-07-11",
+        "until": "2027-07-15",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 70,
+        "from": "2027-07-18",
+        "until": "2027-07-22",
+        "sp": "1.1.5",
+        "focus_indices": [
+          4
+        ],
+        "focus": [
+          "Baca lafaz al-Jalalah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 71,
+        "from": "2027-07-18",
+        "until": "2027-07-22",
+        "sp": "5.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian menyayangi diri."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 72,
+        "from": "2027-07-18",
+        "until": "2027-07-22",
+        "sp": "7.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut padanan Rumi-Jawi."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 73,
+        "from": "2027-07-25",
+        "until": "2027-07-29",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 74,
+        "from": "2027-07-25",
+        "until": "2027-07-29",
+        "sp": "5.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan cara menyayangi diri."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 75,
+        "from": "2027-07-25",
+        "until": "2027-07-29",
+        "sp": "7.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 76,
+        "from": "2027-08-01",
+        "until": "2027-08-05",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 77,
+        "from": "2027-08-01",
+        "until": "2027-08-05",
+        "sp": "5.1.1",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan dan akibat mengabaikannya.",
+          "Sarankan amalan adab menyayangi diri mengikut situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 78,
+        "from": "2027-08-01",
+        "until": "2027-08-05",
+        "sp": "7.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 79,
+        "from": "2027-08-08",
+        "until": "2027-08-12",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 80,
+        "from": "2027-08-08",
+        "until": "2027-08-12",
+        "sp": "5.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian mentaati Allah melalui zikrullah."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 81,
+        "from": "2027-08-08",
+        "until": "2027-08-12",
+        "sp": "7.1.3",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis padanan Rumi-Jawi dengan betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 82,
+        "from": "2027-08-15",
+        "until": "2027-08-19",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 83,
+        "from": "2027-08-15",
+        "until": "2027-08-19",
+        "sp": "5.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan cara berzikir dalam kehidupan."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 84,
+        "from": "2027-08-15",
+        "until": "2027-08-19",
+        "sp": "7.1.3",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis padanan Rumi-Jawi dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 85,
+        "from": "2027-08-22",
+        "until": "2027-08-26",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 86,
+        "from": "2027-08-22",
+        "until": "2027-08-26",
+        "sp": "5.1.2",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan zikrullah dan akibat mengabaikannya.",
+          "Sarankan amalan zikrullah berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 87,
+        "from": "2027-08-22",
+        "until": "2027-08-26",
+        "sp": "7.1.3",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis padanan Rumi-Jawi dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 88,
+        "from": "2027-09-05",
+        "until": "2027-09-09",
+        "sp": "1.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 89,
+        "from": "2027-09-05",
+        "until": "2027-09-09",
+        "sp": "5.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian makan dan minum secara sopan."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 90,
+        "from": "2027-09-05",
+        "until": "2027-09-09",
+        "sp": "7.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf vokal dan konsonan."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 91,
+        "from": "2027-09-12",
+        "until": "2027-09-16",
+        "sp": "1.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 92,
+        "from": "2027-09-12",
+        "until": "2027-09-16",
+        "sp": "5.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan caranya."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 93,
+        "from": "2027-09-12",
+        "until": "2027-09-16",
+        "sp": "7.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf vokal dan konsonan."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 94,
+        "from": "2027-09-19",
+        "until": "2027-09-23",
+        "sp": "1.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 95,
+        "from": "2027-09-19",
+        "until": "2027-09-23",
+        "sp": "5.1.3",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan adab makan dan minum serta akibat mengabaikannya.",
+          "Sarankan amalan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 96,
+        "from": "2027-09-19",
+        "until": "2027-09-23",
+        "sp": "7.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf vokal dan konsonan."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 97,
+        "from": "2027-09-26",
+        "until": "2027-09-30",
+        "sp": "1.2.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 98,
+        "from": "2027-09-26",
+        "until": "2027-09-30",
+        "sp": "5.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian tanggungjawab terhadap keluarga."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 99,
+        "from": "2027-09-26",
+        "until": "2027-09-30",
+        "sp": "7.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca suku kata terbuka."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 100,
+        "from": "2027-10-03",
+        "until": "2027-10-07",
+        "sp": "1.2.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 101,
+        "from": "2027-10-03",
+        "until": "2027-10-07",
+        "sp": "5.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan caranya."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 102,
+        "from": "2027-10-03",
+        "until": "2027-10-07",
+        "sp": "7.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca suku kata terbuka."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 103,
+        "from": "2027-10-10",
+        "until": "2027-10-14",
+        "sp": "1.2.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 104,
+        "from": "2027-10-10",
+        "until": "2027-10-14",
+        "sp": "5.1.4",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan bertanggungjawab dan akibat mengabaikannya.",
+          "Sarankan amalan adab terhadap keluarga berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 105,
+        "from": "2027-10-10",
+        "until": "2027-10-14",
+        "sp": "7.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca suku kata terbuka."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 106,
+        "from": "2027-10-17",
+        "until": "2027-10-21",
+        "sp": "1.2.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 107,
+        "from": "2027-10-17",
+        "until": "2027-10-21",
+        "sp": "6.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan keistimewaan salasilah Rasulullah sebelah bapa dan ibu."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 108,
+        "from": "2027-10-17",
+        "until": "2027-10-21",
+        "sp": "7.1.4",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis suku kata terbuka dengan betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 109,
+        "from": "2027-10-24",
+        "until": "2027-10-26",
+        "sp": "1.2.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 110,
+        "from": "2027-10-24",
+        "until": "2027-10-26",
+        "sp": "6.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan keistimewaan dan irhas dalam kelahiran dan kehidupan kanak-kanak baginda."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 111,
+        "from": "2027-10-31",
+        "until": "2027-11-04",
+        "sp": "1.2.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 112,
+        "from": "2027-10-31",
+        "until": "2027-11-04",
+        "sp": "6.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Jelaskan tindakan yang boleh dicontohi daripada ibrah peristiwa tersebut berdasarkan situasi."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 113,
+        "from": "2027-10-31",
+        "until": "2027-11-04",
+        "sp": "7.1.4",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis suku kata terbuka dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      }
+    ],
+    "B": [
+      {
+        "pdp": 1,
+        "from": "2027-01-04",
+        "until": "2027-01-08",
+        "sp": "1.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf hijaiyah tunggal."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 2,
+        "from": "2027-01-04",
+        "until": "2027-01-08",
+        "sp": "2.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan tuntutan hadis memberi salam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 3,
+        "from": "2027-01-04",
+        "until": "2027-01-08",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 4,
+        "from": "2027-01-11",
+        "until": "2027-01-15",
+        "sp": "1.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf hijaiyah tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 5,
+        "from": "2027-01-11",
+        "until": "2027-01-15",
+        "sp": "2.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan hukum memberi dan menjawab salam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 6,
+        "from": "2027-01-11",
+        "until": "2027-01-15",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 7,
+        "from": "2027-01-18",
+        "until": "2027-01-22",
+        "sp": "1.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf hijaiyah tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 8,
+        "from": "2027-01-18",
+        "until": "2027-01-22",
+        "sp": "2.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Jelaskan cara memberi dan menjawab salam mengikut sunnah."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 9,
+        "from": "2027-01-18",
+        "until": "2027-01-22",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 10,
+        "from": "2027-01-25",
+        "until": "2027-01-29",
+        "sp": "1.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut dengan makhraj yang betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 11,
+        "from": "2027-01-25",
+        "until": "2027-01-29",
+        "sp": "2.1.1",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Huraikan kesan amalan memberi salam.",
+          "Sarankan tindakan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 12,
+        "from": "2027-01-25",
+        "until": "2027-01-29",
+        "sp": "7.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 13,
+        "from": "2027-02-01",
+        "until": "2027-02-05",
+        "sp": "1.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut dengan makhraj yang betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 14,
+        "from": "2027-02-01",
+        "until": "2027-02-05",
+        "sp": "3.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian rukun iman."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 15,
+        "from": "2027-02-01",
+        "until": "2027-02-05",
+        "sp": "7.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut huruf Jawi tunggal."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 16,
+        "from": "2027-02-15",
+        "until": "2027-02-19",
+        "sp": "1.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris satu dan bertanwin."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 17,
+        "from": "2027-02-15",
+        "until": "2027-02-19",
+        "sp": "3.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan rukun iman."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 18,
+        "from": "2027-02-15",
+        "until": "2027-02-19",
+        "sp": "7.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 19,
+        "from": "2027-02-22",
+        "until": "2027-02-26",
+        "sp": "1.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris satu dan bertanwin."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 20,
+        "from": "2027-02-22",
+        "until": "2027-02-26",
+        "sp": "3.1.1",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kesan meyakini dan akibat tidak meyakini rukun iman.",
+          "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 21,
+        "from": "2027-02-22",
+        "until": "2027-02-26",
+        "sp": "7.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut huruf Jawi tunggal."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 22,
+        "from": "2027-03-01",
+        "until": "2027-03-05",
+        "sp": "1.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris satu dan bertanwin."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 23,
+        "from": "2027-03-01",
+        "until": "2027-03-05",
+        "sp": "3.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian rukun Islam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 24,
+        "from": "2027-03-01",
+        "until": "2027-03-05",
+        "sp": "7.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis huruf Jawi tunggal dengan betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 25,
+        "from": "2027-03-15",
+        "until": "2027-03-19",
+        "sp": "1.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 26,
+        "from": "2027-03-15",
+        "until": "2027-03-19",
+        "sp": "3.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan rukun Islam."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 27,
+        "from": "2027-03-15",
+        "until": "2027-03-19",
+        "sp": "7.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis huruf Jawi tunggal dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 28,
+        "from": "2027-03-22",
+        "until": "2027-03-26",
+        "sp": "1.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 29,
+        "from": "2027-03-22",
+        "until": "2027-03-26",
+        "sp": "3.1.2",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kesan meyakini dan akibat tidak meyakini rukun Islam.",
+          "Sarankan tindakan membuktikan keimanan kepada rukun Islam berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 30,
+        "from": "2027-03-22",
+        "until": "2027-03-26",
+        "sp": "7.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis huruf Jawi tunggal dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 31,
+        "from": "2027-03-29",
+        "until": "2027-04-02",
+        "sp": "1.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris yang bersambung dengan huruf mad."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 32,
+        "from": "2027-03-29",
+        "until": "2027-04-02",
+        "sp": "3.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian beriman kepada Allah."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 33,
+        "from": "2027-03-29",
+        "until": "2027-04-02",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 34,
+        "from": "2027-04-05",
+        "until": "2027-04-09",
+        "sp": "1.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris yang bersambung dengan huruf mad."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 35,
+        "from": "2027-04-05",
+        "until": "2027-04-09",
+        "sp": "3.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Nyatakan hukum serta dalil naqli dan aqli."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 36,
+        "from": "2027-04-05",
+        "until": "2027-04-09",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 37,
+        "from": "2027-04-12",
+        "until": "2027-04-16",
+        "sp": "1.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf berbaris yang bersambung dengan huruf mad."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 38,
+        "from": "2027-04-12",
+        "until": "2027-04-16",
+        "sp": "3.1.3",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kesan beriman dan akibat tidak beriman kepada Allah.",
+          "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 39,
+        "from": "2027-04-12",
+        "until": "2027-04-16",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 40,
+        "from": "2027-04-19",
+        "until": "2027-04-23",
+        "sp": "1.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 41,
+        "from": "2027-04-19",
+        "until": "2027-04-23",
+        "sp": "4.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian dan hukum bersuci."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 42,
+        "from": "2027-04-19",
+        "until": "2027-04-23",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 43,
+        "from": "2027-04-26",
+        "until": "2027-04-30",
+        "sp": "1.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 44,
+        "from": "2027-04-26",
+        "until": "2027-04-30",
+        "sp": "4.1.1",
+        "focus_indices": [
+          2,
+          3
+        ],
+        "focus": [
+          "Terangkan sebab hadas kecil dan besar.",
+          "Nyatakan pengertian, syarat dan contoh air mutlak."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 45,
+        "from": "2027-04-26",
+        "until": "2027-04-30",
+        "sp": "7.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi tidak bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 46,
+        "from": "2027-05-03",
+        "until": "2027-05-07",
+        "sp": "1.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda sukun."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 47,
+        "from": "2027-05-03",
+        "until": "2027-05-07",
+        "sp": "4.1.1",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Jelaskan cara bersuci dan laksanakan mengikut situasi.",
+          "Huraikan hikmah bersuci dan akibat tidak bersuci."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 48,
+        "from": "2027-05-03",
+        "until": "2027-05-07",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 49,
+        "from": "2027-05-10",
+        "until": "2027-05-14",
+        "sp": "1.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda sukun."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 50,
+        "from": "2027-05-10",
+        "until": "2027-05-14",
+        "sp": "4.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian dan hukum wuduk."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 51,
+        "from": "2027-05-10",
+        "until": "2027-05-14",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 52,
+        "from": "2027-06-07",
+        "until": "2027-06-11",
+        "sp": "1.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca kalimah bertanda sukun dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 53,
+        "from": "2027-06-07",
+        "until": "2027-06-11",
+        "sp": "4.1.2",
+        "focus_indices": [
+          2,
+          3
+        ],
+        "focus": [
+          "Terangkan rukun, syarat sah dan sunat wuduk.",
+          "Jelaskan cara berwuduk dengan tertib."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 54,
+        "from": "2027-06-07",
+        "until": "2027-06-11",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 55,
+        "from": "2027-06-14",
+        "until": "2027-06-18",
+        "sp": "1.1.4",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Baca kalimah yang mengandungi qalqalah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 56,
+        "from": "2027-06-14",
+        "until": "2027-06-18",
+        "sp": "4.1.2",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Jelaskan perkara yang membatalkan wuduk.",
+          "Huraikan hikmah berwuduk dan akibat tidak berwuduk."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 57,
+        "from": "2027-06-14",
+        "until": "2027-06-18",
+        "sp": "7.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Kenal dan tulis huruf Jawi bersambung."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 58,
+        "from": "2027-06-21",
+        "until": "2027-06-25",
+        "sp": "1.1.5",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda syaddah."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 59,
+        "from": "2027-06-21",
+        "until": "2027-06-25",
+        "sp": "4.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian dan hukum solat."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 60,
+        "from": "2027-06-21",
+        "until": "2027-06-25",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 61,
+        "from": "2027-06-28",
+        "until": "2027-07-02",
+        "sp": "1.1.5",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal kalimah bertanda syaddah."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 62,
+        "from": "2027-06-28",
+        "until": "2027-07-02",
+        "sp": "4.2.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan perlakuan solat secara tertib."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 63,
+        "from": "2027-06-28",
+        "until": "2027-07-02",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 64,
+        "from": "2027-07-05",
+        "until": "2027-07-09",
+        "sp": "1.1.5",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca kalimah bertanda syaddah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 65,
+        "from": "2027-07-05",
+        "until": "2027-07-09",
+        "sp": "4.2.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Jelaskan amali solat secara tertib."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 66,
+        "from": "2027-07-05",
+        "until": "2027-07-09",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 67,
+        "from": "2027-07-12",
+        "until": "2027-07-16",
+        "sp": "1.1.5",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Baca syaddah pada nun dan mim dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 68,
+        "from": "2027-07-12",
+        "until": "2027-07-16",
+        "sp": "4.2.1",
+        "focus_indices": [
+          4,
+          5
+        ],
+        "focus": [
+          "Huraikan kesan solat secara tertib.",
+          "Huraikan akibat meninggalkan solat."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 69,
+        "from": "2027-07-12",
+        "until": "2027-07-16",
+        "sp": "7.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 70,
+        "from": "2027-07-19",
+        "until": "2027-07-23",
+        "sp": "1.1.5",
+        "focus_indices": [
+          4
+        ],
+        "focus": [
+          "Baca lafaz al-Jalalah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 71,
+        "from": "2027-07-19",
+        "until": "2027-07-23",
+        "sp": "5.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian menyayangi diri."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 72,
+        "from": "2027-07-19",
+        "until": "2027-07-23",
+        "sp": "7.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut padanan Rumi-Jawi."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 73,
+        "from": "2027-07-26",
+        "until": "2027-07-30",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 74,
+        "from": "2027-07-26",
+        "until": "2027-07-30",
+        "sp": "5.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan cara menyayangi diri."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 75,
+        "from": "2027-07-26",
+        "until": "2027-07-30",
+        "sp": "7.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 76,
+        "from": "2027-08-02",
+        "until": "2027-08-06",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 77,
+        "from": "2027-08-02",
+        "until": "2027-08-06",
+        "sp": "5.1.1",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan dan akibat mengabaikannya.",
+          "Sarankan amalan adab menyayangi diri mengikut situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 78,
+        "from": "2027-08-02",
+        "until": "2027-08-06",
+        "sp": "7.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Sebut padanan Rumi-Jawi."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 79,
+        "from": "2027-08-09",
+        "until": "2027-08-13",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 80,
+        "from": "2027-08-09",
+        "until": "2027-08-13",
+        "sp": "5.1.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian mentaati Allah melalui zikrullah."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 81,
+        "from": "2027-08-09",
+        "until": "2027-08-13",
+        "sp": "7.1.3",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis padanan Rumi-Jawi dengan betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 82,
+        "from": "2027-08-16",
+        "until": "2027-08-20",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 83,
+        "from": "2027-08-16",
+        "until": "2027-08-20",
+        "sp": "5.1.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan cara berzikir dalam kehidupan."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 84,
+        "from": "2027-08-16",
+        "until": "2027-08-20",
+        "sp": "7.1.3",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis padanan Rumi-Jawi dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 85,
+        "from": "2027-08-23",
+        "until": "2027-08-27",
+        "sp": "1.1.6",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 86,
+        "from": "2027-08-23",
+        "until": "2027-08-27",
+        "sp": "5.1.2",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan zikrullah dan akibat mengabaikannya.",
+          "Sarankan amalan zikrullah berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 87,
+        "from": "2027-08-23",
+        "until": "2027-08-27",
+        "sp": "7.1.3",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis padanan Rumi-Jawi dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 88,
+        "from": "2027-09-06",
+        "until": "2027-09-10",
+        "sp": "1.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 89,
+        "from": "2027-09-06",
+        "until": "2027-09-10",
+        "sp": "5.1.3",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian makan dan minum secara sopan."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 90,
+        "from": "2027-09-06",
+        "until": "2027-09-10",
+        "sp": "7.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf vokal dan konsonan."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 91,
+        "from": "2027-09-13",
+        "until": "2027-09-17",
+        "sp": "1.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 92,
+        "from": "2027-09-13",
+        "until": "2027-09-17",
+        "sp": "5.1.3",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan caranya."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 93,
+        "from": "2027-09-13",
+        "until": "2027-09-17",
+        "sp": "7.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf vokal dan konsonan."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 94,
+        "from": "2027-09-20",
+        "until": "2027-09-24",
+        "sp": "1.2.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 95,
+        "from": "2027-09-20",
+        "until": "2027-09-24",
+        "sp": "5.1.3",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan adab makan dan minum serta akibat mengabaikannya.",
+          "Sarankan amalan berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 96,
+        "from": "2027-09-20",
+        "until": "2027-09-24",
+        "sp": "7.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Kenal huruf vokal dan konsonan."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 97,
+        "from": "2027-09-27",
+        "until": "2027-10-01",
+        "sp": "1.2.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 98,
+        "from": "2027-09-27",
+        "until": "2027-10-01",
+        "sp": "5.1.4",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan pengertian tanggungjawab terhadap keluarga."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 99,
+        "from": "2027-09-27",
+        "until": "2027-10-01",
+        "sp": "7.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca suku kata terbuka."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 100,
+        "from": "2027-10-04",
+        "until": "2027-10-08",
+        "sp": "1.2.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Fatihah dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 101,
+        "from": "2027-10-04",
+        "until": "2027-10-08",
+        "sp": "5.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Jelaskan caranya."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 102,
+        "from": "2027-10-04",
+        "until": "2027-10-08",
+        "sp": "7.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca suku kata terbuka."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 103,
+        "from": "2027-10-11",
+        "until": "2027-10-15",
+        "sp": "1.2.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 104,
+        "from": "2027-10-11",
+        "until": "2027-10-15",
+        "sp": "5.1.4",
+        "focus_indices": [
+          3,
+          4
+        ],
+        "focus": [
+          "Huraikan kelebihan bertanggungjawab dan akibat mengabaikannya.",
+          "Sarankan amalan adab terhadap keluarga berdasarkan situasi."
+        ],
+        "phase": "Pembelajaran bersepadu dan PBD"
+      },
+      {
+        "pdp": 105,
+        "from": "2027-10-11",
+        "until": "2027-10-15",
+        "sp": "7.1.4",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Baca suku kata terbuka."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 106,
+        "from": "2027-10-18",
+        "until": "2027-10-22",
+        "sp": "1.2.2",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Baca al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 107,
+        "from": "2027-10-18",
+        "until": "2027-10-22",
+        "sp": "6.1.1",
+        "focus_indices": [
+          1
+        ],
+        "focus": [
+          "Nyatakan keistimewaan salasilah Rasulullah sebelah bapa dan ibu."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 108,
+        "from": "2027-10-18",
+        "until": "2027-10-22",
+        "sp": "7.1.4",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis suku kata terbuka dengan betul."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 109,
+        "from": "2027-10-25",
+        "until": "2027-10-26",
+        "sp": "1.2.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 110,
+        "from": "2027-10-25",
+        "until": "2027-10-26",
+        "sp": "6.1.1",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Terangkan keistimewaan dan irhas dalam kelahiran dan kehidupan kanak-kanak baginda."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 111,
+        "from": "2027-11-01",
+        "until": "2027-11-05",
+        "sp": "1.2.2",
+        "focus_indices": [
+          2
+        ],
+        "focus": [
+          "Hafaz al-Ikhlas dengan betul dan bertajwid."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      },
+      {
+        "pdp": 112,
+        "from": "2027-11-01",
+        "until": "2027-11-05",
+        "sp": "6.1.1",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Jelaskan tindakan yang boleh dicontohi daripada ibrah peristiwa tersebut berdasarkan situasi."
+        ],
+        "phase": "Pengenalan dan latihan berpandu"
+      },
+      {
+        "pdp": 113,
+        "from": "2027-11-01",
+        "until": "2027-11-05",
+        "sp": "7.1.4",
+        "focus_indices": [
+          3
+        ],
+        "focus": [
+          "Tulis suku kata terbuka dengan betul."
+        ],
+        "phase": "Pengukuhan dan PBD"
+      }
+    ]
+  },
+  "pdp_focus_allocation_audit": {
+    "status": "HOLD",
+    "method": "Preserve calendar and SP order. Allocate contiguous source-focus groups where sessions fewer than subpoints, otherwise repeat a focus for practice and assessment. Proposed pedagogical allocation, not source-prescribed schedule.",
+    "totals": {
+      "A": {
+        "pdp": 113,
+        "standards": 24,
+        "focus": 80,
+        "multi_focus_sessions": 13
+      },
+      "B": {
+        "pdp": 113,
+        "standards": 24,
+        "focus": 80,
+        "multi_focus_sessions": 13
+      }
+    },
+    "remaining": "Review session workload and specify activities and Jawi wording; regenerate combined Word/PDF."
+  }
+}

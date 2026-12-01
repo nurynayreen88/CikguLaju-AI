@@ -1,0 +1,783 @@
+{
+  "status": "CONDITIONAL_CALENDAR_REVIEW",
+  "source_calendar_sha256": "36bd51232d3e4932444facf60a9b0ad598bd542d9cf08cc90f44ec02cb57353c",
+  "source_file": "08181b9ef64ece1f60f6dbc2169aeae0ca8180f0",
+  "assumption": "Perbandingan slot menganggap paling banyak satu sesi sehari bagi mata pelajaran yang sama. Jadual sekolah boleh menjadualkan lebih daripada satu sesi sehari. Tiada perubahan automatik pada RPT.",
+  "decision": "Maintain a single combined A/B RPT and existing lesson order and counts. No exact replacement date is assigned without school timetable. No extra teaching in assessment or school holiday periods.",
+  "results": {
+    "Bahasa Inggeris SK": {
+      "A": {
+        "Kedah": {
+          "planned": 151,
+          "baseline": 149,
+          "extra_sessions_needed": 2,
+          "conditional_total": 151,
+          "windows": [
+            {
+              "from": "2027-01-04",
+              "until": "2027-01-07",
+              "available_days": [
+                "2027-01-04",
+                "2027-01-05",
+                "2027-01-07"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            },
+            {
+              "from": "2027-06-06",
+              "until": "2027-06-10",
+              "available_days": [
+                "2027-06-08",
+                "2027-06-09",
+                "2027-06-10"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Kelantan": {
+          "planned": 151,
+          "baseline": 149,
+          "extra_sessions_needed": 2,
+          "conditional_total": 151,
+          "windows": [
+            {
+              "from": "2027-06-06",
+              "until": "2027-06-10",
+              "available_days": [
+                "2027-06-08",
+                "2027-06-09",
+                "2027-06-10"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            },
+            {
+              "from": "2027-09-26",
+              "until": "2027-09-30",
+              "available_days": [
+                "2027-09-26",
+                "2027-09-27",
+                "2027-09-28"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Terengganu": {
+          "planned": 151,
+          "baseline": 149,
+          "extra_sessions_needed": 2,
+          "conditional_total": 151,
+          "windows": [
+            {
+              "from": "2027-01-04",
+              "until": "2027-01-07",
+              "available_days": [
+                "2027-01-04",
+                "2027-01-05",
+                "2027-01-07"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            },
+            {
+              "from": "2027-06-06",
+              "until": "2027-06-10",
+              "available_days": [
+                "2027-06-08",
+                "2027-06-09",
+                "2027-06-10"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        }
+      },
+      "B": {
+        "Johor": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Kuala Lumpur": {
+          "planned": 150,
+          "baseline": 148,
+          "extra_sessions_needed": 2,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-02-01",
+              "until": "2027-02-05",
+              "available_days": [
+                "2027-02-02",
+                "2027-02-03",
+                "2027-02-04"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            },
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Labuan": {
+          "planned": 150,
+          "baseline": 148,
+          "extra_sessions_needed": 2,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-02-01",
+              "until": "2027-02-05",
+              "available_days": [
+                "2027-02-02",
+                "2027-02-03",
+                "2027-02-04"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            },
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Melaka": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Negeri Sembilan": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Pahang": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Perak": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Perlis": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Pulau Pinang": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Putrajaya": {
+          "planned": 150,
+          "baseline": 148,
+          "extra_sessions_needed": 2,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-02-01",
+              "until": "2027-02-05",
+              "available_days": [
+                "2027-02-02",
+                "2027-02-03",
+                "2027-02-04"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            },
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Sabah": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Sarawak": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        },
+        "Selangor": {
+          "planned": 150,
+          "baseline": 149,
+          "extra_sessions_needed": 1,
+          "conditional_total": 150,
+          "windows": [
+            {
+              "from": "2027-06-07",
+              "until": "2027-06-11",
+              "available_days": [
+                "2027-06-09",
+                "2027-06-10",
+                "2027-06-11"
+              ],
+              "planned_sessions": 4,
+              "extra_sessions": 1,
+              "extra_minutes": 60,
+              "option": "If school timetable permits, place the extra session on one of the listed teaching days, otherwise carry forward in sequence and arrange a replacement slot; never schedule on a holiday."
+            }
+          ]
+        }
+      }
+    },
+    "Bahasa Arab": {
+      "A": {
+        "Kedah": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Kelantan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Terengganu": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        }
+      },
+      "B": {
+        "Johor": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Kuala Lumpur": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Labuan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Melaka": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Negeri Sembilan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Pahang": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Perak": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Perlis": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Pulau Pinang": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Putrajaya": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Sabah": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Sarawak": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Selangor": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        }
+      }
+    },
+    "Pendidikan Moral": {
+      "A": {
+        "Kedah": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Kelantan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Terengganu": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        }
+      },
+      "B": {
+        "Johor": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Kuala Lumpur": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Labuan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Melaka": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Negeri Sembilan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Pahang": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Perak": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Perlis": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Pulau Pinang": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Putrajaya": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Sabah": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Sarawak": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Selangor": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        }
+      }
+    },
+    "Pendidikan Islam": {
+      "A": {
+        "Kedah": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Kelantan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Terengganu": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        }
+      },
+      "B": {
+        "Johor": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Kuala Lumpur": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Labuan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Melaka": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Negeri Sembilan": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Pahang": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Perak": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Perlis": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Pulau Pinang": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Putrajaya": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Sabah": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Sarawak": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        },
+        "Selangor": {
+          "planned": 113,
+          "baseline": 113,
+          "extra_sessions_needed": 0,
+          "conditional_total": 113,
+          "windows": []
+        }
+      }
+    }
+  }
+}

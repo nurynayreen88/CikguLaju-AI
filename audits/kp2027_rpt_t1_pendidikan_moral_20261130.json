@@ -1,0 +1,1188 @@
+{
+  "status": "HOLD",
+  "subject": "Pendidikan Moral",
+  "pdf_sha256": "1109d648734bdc4655baab8e61dbd11ef3f64f71d5c1899f6ec4fa5d28dee76f",
+  "source": "17.-DK-PENDIDIKAN-MORAL-TAHUN-1_ISBN.pdf",
+  "standards": {
+    "1.1.1": {
+      "pdf_page": 32,
+      "statement": "Mengenal pasti maklumat diri.",
+      "activity": "Temu bual nama dan hobi.",
+      "content_topic_code": "1.1",
+      "content_topic": "Kenali Diri"
+    },
+    "1.1.2": {
+      "pdf_page": 32,
+      "statement": "Mengekspresikan perasaan apabila menyatakan maklumat diri.",
+      "activity": "Kad emosi selepas memperkenalkan diri.",
+      "content_topic_code": "1.1",
+      "content_topic": "Kenali Diri"
+    },
+    "1.1.3": {
+      "pdf_page": 32,
+      "statement": "Mempamerkan keyakinan semasa berkongsi maklumat diri.",
+      "activity": "Bicara 30 saat dalam kumpulan.",
+      "content_topic_code": "1.1",
+      "content_topic": "Kenali Diri"
+    },
+    "1.2.1": {
+      "pdf_page": 32,
+      "statement": "Menyatakan cara menyayangi diri daripada aspek kebersihan.",
+      "activity": "Kad kebersihan badan dan pakaian.",
+      "content_topic_code": "1.2",
+      "content_topic": "Sayangi Diri"
+    },
+    "1.2.2": {
+      "pdf_page": 32,
+      "statement": "Mengekspresikan perasaan apabila menyayangi diri.",
+      "activity": "Pilih emoji sebelum dan selepas rutin bersih.",
+      "content_topic_code": "1.2",
+      "content_topic": "Sayangi Diri"
+    },
+    "1.2.3": {
+      "pdf_page": 32,
+      "statement": "Menjaga kebersihan diri.",
+      "activity": "Tunjuk rutin cuci tangan.",
+      "content_topic_code": "1.2",
+      "content_topic": "Sayangi Diri"
+    },
+    "1.3.1": {
+      "pdf_page": 32,
+      "statement": "Menyatakan cara mengurus masa dengan baik.",
+      "activity": "Susun jadual pagi hingga malam.",
+      "content_topic_code": "1.3",
+      "content_topic": "Disiplin Diri"
+    },
+    "1.3.2": {
+      "pdf_page": 32,
+      "statement": "Mengekspresikan perasaan apabila mengurus masa dengan baik.",
+      "activity": "Bincang perasaan apabila lewat atau tepat masa.",
+      "content_topic_code": "1.3",
+      "content_topic": "Disiplin Diri"
+    },
+    "1.3.3": {
+      "pdf_page": 32,
+      "statement": "Mengurus masa dengan baik.",
+      "activity": "Tanda tugasan siap pada jadual mini.",
+      "content_topic_code": "1.3",
+      "content_topic": "Disiplin Diri"
+    },
+    "1.4.1": {
+      "pdf_page": 33,
+      "statement": "Menyatakan cara berbelanja secara berhemat.",
+      "activity": "Bezakan keperluan dan kehendak.",
+      "content_topic_code": "1.4",
+      "content_topic": "Hemat Berbelanja"
+    },
+    "1.4.2": {
+      "pdf_page": 33,
+      "statement": "Mengekspresikan perasaan apabila berbelanja secara berhemat.",
+      "activity": "Nyatakan perasaan apabila memilih untuk menyimpan baki.",
+      "content_topic_code": "1.4",
+      "content_topic": "Hemat Berbelanja"
+    },
+    "1.4.3": {
+      "pdf_page": 33,
+      "statement": "Berbelanja secara berhemat.",
+      "activity": "Simulasi beli dengan bajet.",
+      "content_topic_code": "1.4",
+      "content_topic": "Hemat Berbelanja"
+    },
+    "2.1.1": {
+      "pdf_page": 38,
+      "statement": "Menyatakan peranan ahli keluarga.",
+      "activity": "Padankan peranan dengan situasi keluarga.",
+      "content_topic_code": "2.1",
+      "content_topic": "Kenali Peranan Ahli Keluarga"
+    },
+    "2.1.2": {
+      "pdf_page": 38,
+      "statement": "Mengekspresikan perasaan tentang peranan ahli keluarga.",
+      "activity": "Nyatakan rasa apabila dibantu ahli keluarga.",
+      "content_topic_code": "2.1",
+      "content_topic": "Kenali Peranan Ahli Keluarga"
+    },
+    "2.1.3": {
+      "pdf_page": 38,
+      "statement": "Menunjukkan peranan sebagai ahli keluarga.",
+      "activity": "Lakon satu tugasan rumah.",
+      "content_topic_code": "2.1",
+      "content_topic": "Kenali Peranan Ahli Keluarga"
+    },
+    "2.2.1": {
+      "pdf_page": 39,
+      "statement": "Menyatakan cara menyayangi ahli keluarga.",
+      "activity": "Cadangkan tindakan prihatin daripada kad situasi.",
+      "content_topic_code": "2.2",
+      "content_topic": "Sayangi Ahli Keluarga"
+    },
+    "2.2.2": {
+      "pdf_page": 39,
+      "statement": "Mengekspresikan perasaan apabila menyayangi ahli keluarga.",
+      "activity": "Nyatakan perasaan sendiri selepas menunjukkan kasih sayang kepada ahli keluarga.",
+      "content_topic_code": "2.2",
+      "content_topic": "Sayangi Ahli Keluarga",
+      "prior_activity": "Ceritakan perasaan apabila menerima bantuan keluarga."
+    },
+    "2.2.3": {
+      "pdf_page": 39,
+      "statement": "Mempamerkan cara menyayangi ahli keluarga.",
+      "activity": "Hasil dan sampaikan kad penghargaan.",
+      "content_topic_code": "2.2",
+      "content_topic": "Sayangi Ahli Keluarga"
+    },
+    "2.3.1": {
+      "pdf_page": 39,
+      "statement": "Menjelaskan cara menghormati ahli keluarga.",
+      "activity": "Pilih cara meminta izin dengan sopan.",
+      "content_topic_code": "2.3",
+      "content_topic": "Hormati Ahli Keluarga"
+    },
+    "2.3.2": {
+      "pdf_page": 39,
+      "statement": "Mengekspresikan perasaan apabila menghormati ahli keluarga.",
+      "activity": "Nyatakan perasaan sendiri selepas menghormati ahli keluarga dalam lakonan.",
+      "content_topic_code": "2.3",
+      "content_topic": "Hormati Ahli Keluarga",
+      "prior_activity": "Bezakan perasaan apabila disapa dengan sopan."
+    },
+    "2.3.3": {
+      "pdf_page": 39,
+      "statement": "Menunjukkan cara menghormati ahli keluarga.",
+      "activity": "Lakon dialog menghormati ahli keluarga.",
+      "content_topic_code": "2.3",
+      "content_topic": "Hormati Ahli Keluarga"
+    },
+    "2.4.1": {
+      "pdf_page": 39,
+      "statement": "Menyatakan amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+      "activity": "Kongsi contoh amalan keluarga secara sukarela.",
+      "content_topic_code": "2.4",
+      "content_topic": "Amalan Agama atau Kepercayaan Keluarga"
+    },
+    "2.4.2": {
+      "pdf_page": 39,
+      "statement": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+      "activity": "Secara sukarela, nyatakan perasaan terhadap amalan harian keluarga sendiri; hormati sensitiviti setiap murid.",
+      "content_topic_code": "2.4",
+      "content_topic": "Amalan Agama atau Kepercayaan Keluarga",
+      "prior_activity": "Gunakan ayat hormat ketika mendengar pengalaman rakan."
+    },
+    "2.4.3": {
+      "pdf_page": 39,
+      "statement": "Menunjukkan amalan agama atau kepercayaan keluarga dalam kehidupan harian.",
+      "activity": "Tunjukkan secara sukarela contoh amalan harian keluarga sendiri melalui penerangan atau demonstrasi yang sesuai; hormati sensitiviti agama dan kepercayaan.",
+      "content_topic_code": "2.4",
+      "content_topic": "Amalan Agama atau Kepercayaan Keluarga",
+      "prior_activity": "Tunjukkan cara menghormati amalan pelbagai keluarga."
+    },
+    "3.1.1": {
+      "pdf_page": 44,
+      "statement": "Menyatakan cara menjaga kemudahan sekolah.",
+      "activity": "Kenal pasti kemudahan melalui pemerhatian sekolah.",
+      "content_topic_code": "3.1",
+      "content_topic": "Kenali Sekolah"
+    },
+    "3.1.2": {
+      "pdf_page": 44,
+      "statement": "Mengekspresikan perasaan apabila menjaga kemudahan sekolah.",
+      "activity": "Nyatakan perasaan melihat kemudahan dijaga.",
+      "content_topic_code": "3.1",
+      "content_topic": "Kenali Sekolah"
+    },
+    "3.1.3": {
+      "pdf_page": 44,
+      "statement": "Menjaga kemudahan sekolah.",
+      "activity": "Tunjukkan cara menggunakan dan mengemas kemudahan.",
+      "content_topic_code": "3.1",
+      "content_topic": "Kenali Sekolah"
+    },
+    "3.2.1": {
+      "pdf_page": 44,
+      "statement": "Menyatakan cara menjaga kebersihan sekolah.",
+      "activity": "Kelaskan gambar kawasan bersih dan kotor.",
+      "content_topic_code": "3.2",
+      "content_topic": "Sayangi Sekolah"
+    },
+    "3.2.2": {
+      "pdf_page": 44,
+      "statement": "Mengekspresikan perasaan apabila menjaga kebersihan sekolah.",
+      "activity": "Pilih emoji selepas mengemas kawasan.",
+      "content_topic_code": "3.2",
+      "content_topic": "Sayangi Sekolah"
+    },
+    "3.2.3": {
+      "pdf_page": 44,
+      "statement": "Menjaga kebersihan sekolah.",
+      "activity": "Laksanakan tugas kebersihan kelas.",
+      "content_topic_code": "3.2",
+      "content_topic": "Sayangi Sekolah"
+    },
+    "3.3.1": {
+      "pdf_page": 44,
+      "statement": "Menyatakan cara menghormati warga sekolah.",
+      "activity": "Kenal warga sekolah dan pilih sapaan yang sesuai.",
+      "content_topic_code": "3.3",
+      "content_topic": "Hormati Warga Sekolah"
+    },
+    "3.3.2": {
+      "pdf_page": 44,
+      "statement": "Mengekspresikan perasaan apabila menghormati warga sekolah.",
+      "activity": "Kongsi perasaan apabila disapa.",
+      "content_topic_code": "3.3",
+      "content_topic": "Hormati Warga Sekolah"
+    },
+    "3.3.3": {
+      "pdf_page": 44,
+      "statement": "Menghormati warga sekolah.",
+      "activity": "Praktikkan senyum, salam atau sapaan sopan.",
+      "content_topic_code": "3.3",
+      "content_topic": "Hormati Warga Sekolah"
+    },
+    "3.4.1": {
+      "pdf_page": 45,
+      "statement": "Menyatakan cara mematuhi peraturan sekolah.",
+      "activity": "Padankan peraturan sekolah dengan gambar.",
+      "content_topic_code": "3.4",
+      "content_topic": "Patuhi Peraturan Sekolah"
+    },
+    "3.4.2": {
+      "pdf_page": 45,
+      "statement": "Mengekspresikan perasaan apabila mematuhi peraturan sekolah.",
+      "activity": "Nyatakan kesan emosi apabila peraturan dipatuhi.",
+      "content_topic_code": "3.4",
+      "content_topic": "Patuhi Peraturan Sekolah"
+    },
+    "3.4.3": {
+      "pdf_page": 45,
+      "statement": "Mematuhi peraturan sekolah.",
+      "activity": "Demonstrasikan cara beratur.",
+      "content_topic_code": "3.4",
+      "content_topic": "Patuhi Peraturan Sekolah"
+    },
+    "4.1.1": {
+      "pdf_page": 50,
+      "statement": "Menyatakan cara berinteraksi dengan sopan.",
+      "activity": "Bandingkan dua dialog dengan nada berbeza.",
+      "content_topic_code": "4.1",
+      "content_topic": "Interaksi dalam Pergaulan"
+    },
+    "4.1.2": {
+      "pdf_page": 50,
+      "statement": "Mengekspresikan perasaan apabila berinteraksi dengan sopan.",
+      "activity": "Pilih perasaan watak apabila didengar.",
+      "content_topic_code": "4.1",
+      "content_topic": "Interaksi dalam Pergaulan"
+    },
+    "4.1.3": {
+      "pdf_page": 50,
+      "statement": "Menunjukkan cara berinteraksi dengan sopan.",
+      "activity": "Lakon giliran bercakap dan meminta maaf.",
+      "content_topic_code": "4.1",
+      "content_topic": "Interaksi dalam Pergaulan"
+    },
+    "4.2.1": {
+      "pdf_page": 50,
+      "statement": "Menyatakan cara menyayangi haiwan.",
+      "activity": "Pilih makanan, air atau tempat sesuai untuk haiwan.",
+      "content_topic_code": "4.2",
+      "content_topic": "Keprihatinan terhadap Haiwan"
+    },
+    "4.2.2": {
+      "pdf_page": 50,
+      "statement": "Mengekspresikan perasaan apabila menyayangi haiwan.",
+      "activity": "Ceritakan perasaan terhadap haiwan yang terbiar.",
+      "content_topic_code": "4.2",
+      "content_topic": "Keprihatinan terhadap Haiwan"
+    },
+    "4.2.3": {
+      "pdf_page": 50,
+      "statement": "Menunjukkan cara menyayangi haiwan.",
+      "activity": "Tunjukkan cara membantu menggunakan model haiwan.",
+      "content_topic_code": "4.2",
+      "content_topic": "Keprihatinan terhadap Haiwan"
+    },
+    "4.3.1": {
+      "pdf_page": 51,
+      "statement": "Menyatakan cara menggunakan peranti digital secara beradab.",
+      "activity": "Asingkan tindakan selamat dan tidak selamat di skrin.",
+      "content_topic_code": "4.3",
+      "content_topic": "Adab Penggunaan Peranti Digital"
+    },
+    "4.3.2": {
+      "pdf_page": 51,
+      "statement": "Mengekspresikan perasaan apabila menggunakan peranti digital secara beradab.",
+      "activity": "Bincang perasaan apabila gambar dikongsi tanpa izin.",
+      "content_topic_code": "4.3",
+      "content_topic": "Adab Penggunaan Peranti Digital"
+    },
+    "4.3.3": {
+      "pdf_page": 51,
+      "statement": "Menggunakan peranti digital secara beradab.",
+      "activity": "Lakon meminta izin menggunakan peranti.",
+      "content_topic_code": "4.3",
+      "content_topic": "Adab Penggunaan Peranti Digital"
+    },
+    "5.1.1": {
+      "pdf_page": 56,
+      "statement": "Menyatakan kepelbagaian bangsa di Malaysia.",
+      "activity": "Kenali contoh komuniti malaysia melalui kad gambar.",
+      "content_topic_code": "5.1",
+      "content_topic": "Mengenali Kepelbagaian Bangsa"
+    },
+    "5.1.2": {
+      "pdf_page": 56,
+      "statement": "Mengekspresikan perasaan apabila berinteraksi dengan pelbagai bangsa di Malaysia.",
+      "activity": "Nyatakan perasaan ketika bekerjasama dengan rakan berbeza latar.",
+      "content_topic_code": "5.1",
+      "content_topic": "Mengenali Kepelbagaian Bangsa"
+    },
+    "5.1.3": {
+      "pdf_page": 56,
+      "statement": "Menunjukkan sikap hormat terhadap kepelbagaian bangsa di Malaysia.",
+      "activity": "Praktikkan ajakan bermain yang inklusif.",
+      "content_topic_code": "5.1",
+      "content_topic": "Mengenali Kepelbagaian Bangsa"
+    },
+    "5.2.1": {
+      "pdf_page": 56,
+      "statement": "Menyatakan kepelbagaian bahasa di Malaysia.",
+      "activity": "Dengar contoh bahasa dan dialek tempatan.",
+      "content_topic_code": "5.2",
+      "content_topic": "Mengenali Kepelbagaian Bahasa"
+    },
+    "5.2.2": {
+      "pdf_page": 56,
+      "statement": "Mengekspresikan perasaan apabila mengetahui kepelbagaian bahasa di Malaysia.",
+      "activity": "Kongsi perasaan apabila mempelajari sapaan baharu.",
+      "content_topic_code": "5.2",
+      "content_topic": "Mengenali Kepelbagaian Bahasa"
+    },
+    "5.2.3": {
+      "pdf_page": 56,
+      "statement": "Menunjukkan sikap hormat terhadap kepelbagaian bahasa di Malaysia.",
+      "activity": "Balas sapaan rakan dengan sopan.",
+      "content_topic_code": "5.2",
+      "content_topic": "Mengenali Kepelbagaian Bahasa"
+    },
+    "5.3.1": {
+      "pdf_page": 57,
+      "statement": "Menyenaraikan kepelbagaian budaya di Malaysia.",
+      "activity": "Kelaskan contoh pakaian, makanan dan kesenian.",
+      "content_topic_code": "5.3",
+      "content_topic": "Mengenali Kepelbagaian Budaya"
+    },
+    "5.3.2": {
+      "pdf_page": 57,
+      "statement": "Mengekspresikan perasaan apabila menghormati kepelbagaian budaya di Malaysia.",
+      "activity": "Kongsi perasaan selepas melihat persembahan budaya.",
+      "content_topic_code": "5.3",
+      "content_topic": "Mengenali Kepelbagaian Budaya"
+    },
+    "5.3.3": {
+      "pdf_page": 57,
+      "statement": "Menunjukkan sikap hormat terhadap kepelbagaian budaya di Malaysia.",
+      "activity": "Lakon cara menunjukkan minat dan hormat.",
+      "content_topic_code": "5.3",
+      "content_topic": "Mengenali Kepelbagaian Budaya",
+      "prior_statement": "Menunjukkan di Malaysia."
+    },
+    "5.4.1": {
+      "pdf_page": 57,
+      "statement": "Menyatakan kepelbagaian agama atau kepercayaan di Malaysia.",
+      "activity": "Kenali contoh agama dan kepercayaan dengan bahasa yang sesuai.",
+      "content_topic_code": "5.4",
+      "content_topic": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+    },
+    "5.4.2": {
+      "pdf_page": 57,
+      "statement": "Mengekspresikan perasaan apabila mengetahui kepelbagaian agama atau kepercayaan di Malaysia.",
+      "activity": "Nyatakan perasaan ketika mendengar pengalaman rakan.",
+      "content_topic_code": "5.4",
+      "content_topic": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+    },
+    "5.4.3": {
+      "pdf_page": 57,
+      "statement": "Menunjukkan sikap hormat terhadap kepelbagaian agama atau kepercayaan di Malaysia.",
+      "activity": "Pilih tindakan hormat dalam simulasi.",
+      "content_topic_code": "5.4",
+      "content_topic": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+    }
+  },
+  "calendar": {
+    "A": [
+      {
+        "from": "2027-01-04",
+        "until": "2027-01-07",
+        "standards": [
+          "1.1.1",
+          "1.1.1",
+          "1.1.2"
+        ]
+      },
+      {
+        "from": "2027-01-10",
+        "until": "2027-01-14",
+        "standards": [
+          "1.1.2",
+          "1.1.3",
+          "1.1.3"
+        ]
+      },
+      {
+        "from": "2027-01-17",
+        "until": "2027-01-21",
+        "standards": [
+          "1.2.1",
+          "1.2.1",
+          "1.2.2"
+        ]
+      },
+      {
+        "from": "2027-01-24",
+        "until": "2027-01-28",
+        "standards": [
+          "1.2.2",
+          "1.2.3",
+          "1.2.3"
+        ]
+      },
+      {
+        "from": "2027-01-31",
+        "until": "2027-02-04",
+        "standards": [
+          "1.3.1",
+          "1.3.1",
+          "1.3.2"
+        ]
+      },
+      {
+        "from": "2027-02-14",
+        "until": "2027-02-18",
+        "standards": [
+          "1.3.2",
+          "1.3.3",
+          "1.3.3"
+        ]
+      },
+      {
+        "from": "2027-02-21",
+        "until": "2027-02-25",
+        "standards": [
+          "1.4.1",
+          "1.4.1",
+          "1.4.2"
+        ]
+      },
+      {
+        "from": "2027-02-28",
+        "until": "2027-03-04",
+        "standards": [
+          "1.4.2",
+          "1.4.3",
+          "1.4.3"
+        ]
+      },
+      {
+        "from": "2027-03-15",
+        "until": "2027-03-18",
+        "standards": [
+          "2.1.1",
+          "2.1.1",
+          "2.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-21",
+        "until": "2027-03-25",
+        "standards": [
+          "2.1.2",
+          "2.1.3",
+          "2.1.3"
+        ]
+      },
+      {
+        "from": "2027-03-28",
+        "until": "2027-04-01",
+        "standards": [
+          "2.2.1",
+          "2.2.1",
+          "2.2.2"
+        ]
+      },
+      {
+        "from": "2027-04-04",
+        "until": "2027-04-08",
+        "standards": [
+          "2.2.2",
+          "2.2.3",
+          "2.2.3"
+        ]
+      },
+      {
+        "from": "2027-04-11",
+        "until": "2027-04-15",
+        "standards": [
+          "2.3.1",
+          "2.3.1",
+          "2.3.2"
+        ]
+      },
+      {
+        "from": "2027-04-18",
+        "until": "2027-04-22",
+        "standards": [
+          "2.3.2",
+          "2.3.3",
+          "2.3.3"
+        ]
+      },
+      {
+        "from": "2027-04-25",
+        "until": "2027-04-29",
+        "standards": [
+          "2.4.1",
+          "2.4.1",
+          "2.4.2"
+        ]
+      },
+      {
+        "from": "2027-05-02",
+        "until": "2027-05-06",
+        "standards": [
+          "2.4.2",
+          "2.4.3",
+          "2.4.3"
+        ]
+      },
+      {
+        "from": "2027-05-09",
+        "until": "2027-05-13",
+        "standards": [
+          "3.1.1",
+          "3.1.1",
+          "3.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-06",
+        "until": "2027-06-10",
+        "standards": [
+          "3.1.2",
+          "3.1.3",
+          "3.1.3"
+        ]
+      },
+      {
+        "from": "2027-06-13",
+        "until": "2027-06-17",
+        "standards": [
+          "3.2.1",
+          "3.2.1",
+          "3.2.2"
+        ]
+      },
+      {
+        "from": "2027-06-20",
+        "until": "2027-06-24",
+        "standards": [
+          "3.2.2",
+          "3.2.3",
+          "3.2.3"
+        ]
+      },
+      {
+        "from": "2027-06-27",
+        "until": "2027-07-01",
+        "standards": [
+          "3.3.1",
+          "3.3.1",
+          "3.3.2"
+        ]
+      },
+      {
+        "from": "2027-07-04",
+        "until": "2027-07-08",
+        "standards": [
+          "3.3.2",
+          "3.3.3",
+          "3.3.3"
+        ]
+      },
+      {
+        "from": "2027-07-11",
+        "until": "2027-07-15",
+        "standards": [
+          "3.4.1",
+          "3.4.1",
+          "3.4.2"
+        ]
+      },
+      {
+        "from": "2027-07-18",
+        "until": "2027-07-22",
+        "standards": [
+          "3.4.2",
+          "3.4.3",
+          "3.4.3"
+        ]
+      },
+      {
+        "from": "2027-07-25",
+        "until": "2027-07-29",
+        "standards": [
+          "4.1.1",
+          "4.1.1",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-08-01",
+        "until": "2027-08-05",
+        "standards": [
+          "4.1.2",
+          "4.1.3",
+          "4.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-08",
+        "until": "2027-08-12",
+        "standards": [
+          "4.2.1",
+          "4.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-08-15",
+        "until": "2027-08-19",
+        "standards": [
+          "4.2.2",
+          "4.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-08-22",
+        "until": "2027-08-26",
+        "standards": [
+          "4.3.1",
+          "4.3.1",
+          "4.3.2"
+        ]
+      },
+      {
+        "from": "2027-09-05",
+        "until": "2027-09-09",
+        "standards": [
+          "4.3.2",
+          "4.3.3",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-09-12",
+        "until": "2027-09-16",
+        "standards": [
+          "5.1.1",
+          "5.1.1",
+          "5.1.2"
+        ]
+      },
+      {
+        "from": "2027-09-19",
+        "until": "2027-09-23",
+        "standards": [
+          "5.1.2",
+          "5.1.3",
+          "5.1.3"
+        ]
+      },
+      {
+        "from": "2027-09-26",
+        "until": "2027-09-30",
+        "standards": [
+          "5.2.1",
+          "5.2.1",
+          "5.2.2"
+        ]
+      },
+      {
+        "from": "2027-10-03",
+        "until": "2027-10-07",
+        "standards": [
+          "5.2.2",
+          "5.2.3",
+          "5.2.3"
+        ]
+      },
+      {
+        "from": "2027-10-10",
+        "until": "2027-10-14",
+        "standards": [
+          "5.3.1",
+          "5.3.1",
+          "5.3.2"
+        ]
+      },
+      {
+        "from": "2027-10-17",
+        "until": "2027-10-21",
+        "standards": [
+          "5.3.2",
+          "5.3.3",
+          "5.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-24",
+        "until": "2027-10-26",
+        "standards": [
+          "5.4.1",
+          "5.4.1"
+        ]
+      },
+      {
+        "from": "2027-10-31",
+        "until": "2027-11-04",
+        "standards": [
+          "5.4.2",
+          "5.4.2",
+          "5.4.3"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "from": "2027-01-04",
+        "until": "2027-01-08",
+        "standards": [
+          "1.1.1",
+          "1.1.1",
+          "1.1.2"
+        ]
+      },
+      {
+        "from": "2027-01-11",
+        "until": "2027-01-15",
+        "standards": [
+          "1.1.2",
+          "1.1.3",
+          "1.1.3"
+        ]
+      },
+      {
+        "from": "2027-01-18",
+        "until": "2027-01-22",
+        "standards": [
+          "1.2.1",
+          "1.2.1",
+          "1.2.2"
+        ]
+      },
+      {
+        "from": "2027-01-25",
+        "until": "2027-01-29",
+        "standards": [
+          "1.2.2",
+          "1.2.3",
+          "1.2.3"
+        ]
+      },
+      {
+        "from": "2027-02-01",
+        "until": "2027-02-05",
+        "standards": [
+          "1.3.1",
+          "1.3.1",
+          "1.3.2"
+        ]
+      },
+      {
+        "from": "2027-02-15",
+        "until": "2027-02-19",
+        "standards": [
+          "1.3.2",
+          "1.3.3",
+          "1.3.3"
+        ]
+      },
+      {
+        "from": "2027-02-22",
+        "until": "2027-02-26",
+        "standards": [
+          "1.4.1",
+          "1.4.1",
+          "1.4.2"
+        ]
+      },
+      {
+        "from": "2027-03-01",
+        "until": "2027-03-05",
+        "standards": [
+          "1.4.2",
+          "1.4.3",
+          "1.4.3"
+        ]
+      },
+      {
+        "from": "2027-03-15",
+        "until": "2027-03-19",
+        "standards": [
+          "2.1.1",
+          "2.1.1",
+          "2.1.2"
+        ]
+      },
+      {
+        "from": "2027-03-22",
+        "until": "2027-03-26",
+        "standards": [
+          "2.1.2",
+          "2.1.3",
+          "2.1.3"
+        ]
+      },
+      {
+        "from": "2027-03-29",
+        "until": "2027-04-02",
+        "standards": [
+          "2.2.1",
+          "2.2.1",
+          "2.2.2"
+        ]
+      },
+      {
+        "from": "2027-04-05",
+        "until": "2027-04-09",
+        "standards": [
+          "2.2.2",
+          "2.2.3",
+          "2.2.3"
+        ]
+      },
+      {
+        "from": "2027-04-12",
+        "until": "2027-04-16",
+        "standards": [
+          "2.3.1",
+          "2.3.1",
+          "2.3.2"
+        ]
+      },
+      {
+        "from": "2027-04-19",
+        "until": "2027-04-23",
+        "standards": [
+          "2.3.2",
+          "2.3.3",
+          "2.3.3"
+        ]
+      },
+      {
+        "from": "2027-04-26",
+        "until": "2027-04-30",
+        "standards": [
+          "2.4.1",
+          "2.4.1",
+          "2.4.2"
+        ]
+      },
+      {
+        "from": "2027-05-03",
+        "until": "2027-05-07",
+        "standards": [
+          "2.4.2",
+          "2.4.3",
+          "2.4.3"
+        ]
+      },
+      {
+        "from": "2027-05-10",
+        "until": "2027-05-14",
+        "standards": [
+          "3.1.1",
+          "3.1.1",
+          "3.1.2"
+        ]
+      },
+      {
+        "from": "2027-06-07",
+        "until": "2027-06-11",
+        "standards": [
+          "3.1.2",
+          "3.1.3",
+          "3.1.3"
+        ]
+      },
+      {
+        "from": "2027-06-14",
+        "until": "2027-06-18",
+        "standards": [
+          "3.2.1",
+          "3.2.1",
+          "3.2.2"
+        ]
+      },
+      {
+        "from": "2027-06-21",
+        "until": "2027-06-25",
+        "standards": [
+          "3.2.2",
+          "3.2.3",
+          "3.2.3"
+        ]
+      },
+      {
+        "from": "2027-06-28",
+        "until": "2027-07-02",
+        "standards": [
+          "3.3.1",
+          "3.3.1",
+          "3.3.2"
+        ]
+      },
+      {
+        "from": "2027-07-05",
+        "until": "2027-07-09",
+        "standards": [
+          "3.3.2",
+          "3.3.3",
+          "3.3.3"
+        ]
+      },
+      {
+        "from": "2027-07-12",
+        "until": "2027-07-16",
+        "standards": [
+          "3.4.1",
+          "3.4.1",
+          "3.4.2"
+        ]
+      },
+      {
+        "from": "2027-07-19",
+        "until": "2027-07-23",
+        "standards": [
+          "3.4.2",
+          "3.4.3",
+          "3.4.3"
+        ]
+      },
+      {
+        "from": "2027-07-26",
+        "until": "2027-07-30",
+        "standards": [
+          "4.1.1",
+          "4.1.1",
+          "4.1.2"
+        ]
+      },
+      {
+        "from": "2027-08-02",
+        "until": "2027-08-06",
+        "standards": [
+          "4.1.2",
+          "4.1.3",
+          "4.1.3"
+        ]
+      },
+      {
+        "from": "2027-08-09",
+        "until": "2027-08-13",
+        "standards": [
+          "4.2.1",
+          "4.2.1",
+          "4.2.2"
+        ]
+      },
+      {
+        "from": "2027-08-16",
+        "until": "2027-08-20",
+        "standards": [
+          "4.2.2",
+          "4.2.3",
+          "4.2.3"
+        ]
+      },
+      {
+        "from": "2027-08-23",
+        "until": "2027-08-27",
+        "standards": [
+          "4.3.1",
+          "4.3.1",
+          "4.3.2"
+        ]
+      },
+      {
+        "from": "2027-09-06",
+        "until": "2027-09-10",
+        "standards": [
+          "4.3.2",
+          "4.3.3",
+          "4.3.3"
+        ]
+      },
+      {
+        "from": "2027-09-13",
+        "until": "2027-09-17",
+        "standards": [
+          "5.1.1",
+          "5.1.1",
+          "5.1.2"
+        ]
+      },
+      {
+        "from": "2027-09-20",
+        "until": "2027-09-24",
+        "standards": [
+          "5.1.2",
+          "5.1.3",
+          "5.1.3"
+        ]
+      },
+      {
+        "from": "2027-09-27",
+        "until": "2027-10-01",
+        "standards": [
+          "5.2.1",
+          "5.2.1",
+          "5.2.2"
+        ]
+      },
+      {
+        "from": "2027-10-04",
+        "until": "2027-10-08",
+        "standards": [
+          "5.2.2",
+          "5.2.3",
+          "5.2.3"
+        ]
+      },
+      {
+        "from": "2027-10-11",
+        "until": "2027-10-15",
+        "standards": [
+          "5.3.1",
+          "5.3.1",
+          "5.3.2"
+        ]
+      },
+      {
+        "from": "2027-10-18",
+        "until": "2027-10-22",
+        "standards": [
+          "5.3.2",
+          "5.3.3",
+          "5.3.3"
+        ]
+      },
+      {
+        "from": "2027-10-25",
+        "until": "2027-10-26",
+        "standards": [
+          "5.4.1",
+          "5.4.1"
+        ]
+      },
+      {
+        "from": "2027-11-01",
+        "until": "2027-11-05",
+        "standards": [
+          "5.4.2",
+          "5.4.2",
+          "5.4.3"
+        ]
+      }
+    ]
+  },
+  "content_topics": {
+    "1.2": "Sayangi Diri",
+    "1.3": "Disiplin Diri",
+    "1.4": "Hemat Berbelanja",
+    "2.1": "Kenali Peranan Ahli Keluarga",
+    "2.2": "Sayangi Ahli Keluarga",
+    "2.3": "Hormati Ahli Keluarga",
+    "2.4": "Amalan Agama atau Kepercayaan Keluarga",
+    "3.1": "Kenali Sekolah",
+    "3.2": "Sayangi Sekolah",
+    "3.3": "Hormati Warga Sekolah",
+    "3.4": "Patuhi Peraturan Sekolah",
+    "4.1": "Interaksi dalam Pergaulan",
+    "4.2": "Keprihatinan terhadap Haiwan",
+    "4.3": "Adab Penggunaan Peranti Digital",
+    "5.1": "Mengenali Kepelbagaian Bangsa",
+    "5.2": "Mengenali Kepelbagaian Bahasa",
+    "5.3": "Mengenali Kepelbagaian Budaya",
+    "5.4": "Mengenali Kepelbagaian Agama atau Kepercayaan",
+    "1.1": "Kenali Diri"
+  },
+  "source_topic_notes_ms": {
+    "1.1": "Maklumat diri meliputi nama, umur, jantina dan hobi.",
+    "1.2": "Kebersihan anggota badan dan pakaian.",
+    "1.3": "Pengurusan masa aktiviti harian.",
+    "1.4": "Simulasi berbelanja secara berhemat di kantin.",
+    "2.4": "Hormati sensitiviti agama atau kepercayaan sepanjang PdP.",
+    "3.1": "Teroka kemudahan sekolah.",
+    "3.3": "Amalkan senyum, salam dan sapa.",
+    "3.4": "Gunakan sumber peraturan sekolah seperti papan tanda atau risalah.",
+    "4.1": "Interaksi dengan guru, rakan sebaya dan keluarga.",
+    "4.2": "Patung haiwan lembut boleh digunakan untuk simulasi.",
+    "4.3": "Pengurusan masa, pengawasan serta kebenaran ibu bapa atau penjaga.",
+    "5.1": "Termasuk kaum, etnik dan peribumi.",
+    "5.2": "Sapaan pelbagai bahasa atau dialek mengikut lokaliti.",
+    "5.3": "Makanan, pakaian, kesenian, adat dan tradisi.",
+    "5.4": "Perasaan hormat dan toleransi terhadap kepelbagaian agama atau kepercayaan."
+  },
+  "source_statement_review": {
+    "status": "HOLD",
+    "count": 57,
+    "pages": [
+      32,
+      33,
+      38,
+      39,
+      44,
+      45,
+      50,
+      51,
+      56,
+      57
+    ],
+    "method": "Compared active numbered statements with extracted official PDF text; inspected relevant page images for ambiguous text. Notes recorded separately as concise paraphrases.",
+    "corrections": [
+      {
+        "code": "5.3.3",
+        "before": "Menunjukkan di Malaysia.",
+        "after": "Menunjukkan sikap hormat terhadap kepelbagaian budaya di Malaysia."
+      }
+    ],
+    "remaining": "Review activities, content-topic fidelity, calendar and regenerate combined documents. Not academic release approval."
+  },
+  "activity_alignment_review": {
+    "status": "TARGETED_CORRECTION",
+    "pages": [
+      39
+    ],
+    "affected": {
+      "2.2.2": {
+        "A": 2,
+        "B": 2
+      },
+      "2.3.2": {
+        "A": 2,
+        "B": 2
+      },
+      "2.4.2": {
+        "A": 2,
+        "B": 2
+      },
+      "2.4.3": {
+        "A": 2,
+        "B": 2
+      }
+    },
+    "notes": "Pedagogical examples corrected to cover the intended learning standard. Calendar and full statements unchanged."
+  }
+}

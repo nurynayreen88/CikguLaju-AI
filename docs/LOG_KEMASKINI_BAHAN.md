@@ -124,3 +124,26 @@
 - Bucket Supabase `cikgulaju-materials` disahkan PRIVATE; belum ada objek RPT Word English, jadi jangan buka butang Word English atau dakwa sudah tersedia untuk pengguna berbayar.
 - Amaran: repositori `CikguLaju-AI` diketahui PUBLIC. Sekatan endpoint Word berbayar bukan perlindungan jika fail Word masih boleh diakses secara langsung daripada GitHub. Lima Word BM KSSR terdahulu berada dalam repositori awam dan memerlukan penghijrahan storan PRIVATE serta remedi sejarah Git.
 - Fail Word English tidak diterbitkan sehingga sumber, kawalan akses private, dan ujian muat turun berbayar disahkan. Perlindungan regression dalam tests/test_rpt_english_private_word_qa_20261123.py.
+
+### 2026-11-30 — RPT KP2027 Tahun 1 empat subjek
+
+**HOLD.** Pemetaan sumber Bahasa Inggeris SK, Bahasa Arab, Pendidikan Moral dan Pendidikan Islam direkodkan dengan SHA-256 DK, halaman PDF dan agihan Kumpulan A/B. Semakan setempat meliputi kesemua 125 kod SP yang berkenaan dan struktur lima lajur pada templat gabungan BM SK #1269. Fail Word dan PDF semakan disimpan dalam Drive.
+
+Sebelum penerbitan: semak padanan bahan buku teks dan buku aktiviti, indikator PBD setiap PdP, agihan waktu dan cuti negeri, serta bezakan entri Pendidikan Islam yang telah wujud. Integrasi perlu menggunakan storan Word terlindung dan ujian muat turun Web dengan profil berbayar serta profil biasa. Status Web dan Telegram: BELUM DISAHKAN.
+
+#### Agihan waktu dipersetujui pemilik — 30 November 2026
+
+Gunakan satu waktu 30 minit. Agihan ini sudah sepadan dengan draf RPT bagi minggu PdP penuh.
+
+| Subjek Tahun 1 SK | Waktu seminggu | Agihan RPT | Rujukan |
+| --- | ---: | --- | --- |
+| Bahasa Inggeris SK | 8 | 4 Lesson × 60 minit, boleh dipecah kepada 2 × 30 minit setiap Lesson | Jadual Perincian Masa Mingguan Tahap 1 yang dikongsi, diterima sebagai asas perancangan oleh pemilik |
+| Bahasa Arab | 3 | 3 PdP × 30 minit | Dokumen Kurikulum, hlm. bercetak 16 |
+| Pendidikan Moral | 6 | 3 PdP × 60 minit | Dokumen Kurikulum, hlm. bercetak 15 |
+| Pendidikan Islam | 6 | 3 PdP × 60 minit | Dokumen Kurikulum, hlm. bercetak 15 |
+
+Kelulusan ini meliputi kadar minggu penuh. Jumlah tahunan perlu dikira mengikut slot tersedia dalam takwim Kumpulan A dan B selepas cuti dan pentaksiran. Status penerbitan kekal HOLD.
+
+#### Semakan agihan tahunan mengikut negeri
+
+Semakan berdasarkan `web/school_days_2027.py` daripada produksi `7a8c8c1f57da`, dengan andaian maksimum satu sesi subjek yang sama sehari. Bahasa Arab, Pendidikan Moral dan Pendidikan Islam masing-masing memuatkan 113 PdP untuk A dan B bagi semua negeri dalam model ini. Bahasa Inggeris SK memerlukan penjadualan dua Lesson tambahan di luar model tersebut dalam Kumpulan A dan satu hingga dua dalam Kumpulan B. Jadual sebenar sekolah menentukan cara mengagihkan semula slot. Semakan mengekalkan tarikh akhir 5 November dan ruang pentaksiran 16–21 Mei. Butiran negeri dan julat tarikh dalam `audits/kp2027_rpt_t1_four_subject_state_calendar_20261130.json`. Status penerbitan kekal HOLD sehingga padanan akademik dan aliran muat turun lulus.
