@@ -1,4 +1,4 @@
-name: RPT cover-only first batch
+name: RPT cover-only first batch - heading QA
 on:
   push:
     branches: [qa/rpt-approved-cover-layout-rbt-20261201]
