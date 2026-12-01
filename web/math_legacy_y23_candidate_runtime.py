@@ -158,6 +158,16 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         "MT3-PDP-009":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.",
         "MT3-PDP-043":"3.1.6(i) Menolak pecahan wajar berpenyebut sama; 3.1.6(ii) Penyebut 2 dengan 4/6/8/10; 3.1.6(iii) Penyebut 3 dengan 6/9; 3.1.6(v) Penyebut 4 dengan 8."
     } if year==3 else {}
+    # DSKP KSSR (Semakan 2017), Y2 p54; Y3 pp34,38,42.
+    # Only the five rehearsed mapping identities may receive these labels.
+    sk_display={
+        "MT2-PDP-088":"6.2 Jisim",
+        "MT2-PDP-089":"6.2 Jisim",
+    } if year==2 else {
+        "MT3-PDP-009":"1.1 Nilai nombor; 1.4 Nilai tempat",
+        "MT3-PDP-025":"2.2 Tolak dalam lingkungan 10 000",
+        "MT3-PDP-043":"3.1 Pecahan",
+    }
     original_rows=runtime._rph_rows
     def proposed_rows(state,*args,**kwargs):
         rows=original_rows(state,*args,**kwargs)
@@ -179,6 +189,9 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
                 return rows
         elif not edit.get("mapping_rehearsal") and "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
             return rows
+        if edit["lesson_id"] in sk_display:
+            assert edit.get("mapping_rehearsal"), "SK_LABEL_OUTSIDE_MAPPING"
+            rows={**rows,"STANDARD KANDUNGAN":sk_display[edit["lesson_id"]]}
         if edit["lesson_id"] in compound_display:
             rows={**rows,"STANDARD PEMBELAJARAN":compound_display[edit["lesson_id"]]}
         applied.add(edit["lesson_id"])
