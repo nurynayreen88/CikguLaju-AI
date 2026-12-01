@@ -13,9 +13,15 @@ def entry(subject,year,source_sha,academic_status,root):
         pins=json.loads(os.environ.get("CIKGULAJU_WORD_MASTER_YEAR_PINS","{}"))
         pin=pins.get(key)
         if not private.valid_sha(pin):return None
-        path=Path(root)/"kssr_unified_private_2027"/"word_master_20.json"
-        raw=path.read_bytes()
-        if private.digest(raw)!=pin:return None
+        if subject not in private.SCOPE or type(year) is not int or year not in private.SCOPE[subject]:return None
+        folder=Path(root)/"kssr_unified_private_2027"
+        raw=None
+        for path in (folder/f"word_master_{subject}.json",folder/"word_master_20.json"):
+            if not path.is_file() or path.is_symlink() or path.stat().st_size>512000:continue
+            candidate=path.read_bytes()
+            if private.digest(candidate)==pin:
+                raw=candidate;break
+        if raw is None:return None
         m=json.loads(raw)
         if m["status"]!="RELEASE_VERIFIED" or m["year"]!=2027 or m["groups"]!=["A","B"]:return None
         if m["release_id"] not in ("word-master-20-20261201","word-master-16-20261201","word-master-36-20261201"):return None
