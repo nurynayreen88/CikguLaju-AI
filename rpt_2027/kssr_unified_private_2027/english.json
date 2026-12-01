@@ -1,0 +1,87 @@
+{
+  "files": {
+    "english:2": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "0e5222f5d98eb8839fc8285e9c372575ed315a3b22756852062f72e89abe48e2",
+      "docx": {
+        "bytes": 130232,
+        "path": "pilot-english-20261201/english/tahun_2.docx",
+        "sha256": "ef62188fbc1cc524611b441de31e41feb34e1b6105e84abe9126fe544c32aa69"
+      },
+      "pdf": {
+        "bytes": 300017,
+        "path": "pilot-english-20261201/english/tahun_2.pdf",
+        "sha256": "b5b33597832aa30df96f7d6805da743013aa8bf0e00e4d18be5f04e81642a49f"
+      },
+      "source_sha256": "7cd4dd1eabd568dcaa9de3faba1fa0de3c4f8469ed69c3df7101b7c74a8600e9"
+    },
+    "english:3": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "1ba4100011442232ce57ee2b0f6e7397f81ad1dbc8e4505e314722a45c972607",
+      "docx": {
+        "bytes": 127548,
+        "path": "pilot-english-20261201/english/tahun_3.docx",
+        "sha256": "1253d7a3b51e1b509330be34e30524b798cef7256c62dd0ce20fbd8a402fa6b1"
+      },
+      "pdf": {
+        "bytes": 293978,
+        "path": "pilot-english-20261201/english/tahun_3.pdf",
+        "sha256": "6120993a28a58b0cc756f61f3f8d80c65113fbc8b2161d6f0d501b67d91fe016"
+      },
+      "source_sha256": "55528e8481f9af52386d6f7b898458aad80dcf1996f70c6b424a10da89515eb2"
+    },
+    "english:4": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "baf42f9c6bfe77c9cafb60f7fcea6c3267326f43dd0390047794419d429c3f8c",
+      "docx": {
+        "bytes": 135898,
+        "path": "pilot-english-20261201/english/tahun_4.docx",
+        "sha256": "13351a16e120189579f7d2ca9a3f44643d4ee729bdda678ca3f68e2e62932b0d"
+      },
+      "pdf": {
+        "bytes": 309327,
+        "path": "pilot-english-20261201/english/tahun_4.pdf",
+        "sha256": "5ea3c95943c9861555fa9024fb327c4b271e18c5ef1128ae36cd9f8d78b5d038"
+      },
+      "source_sha256": "0e72c8e993c9ef9e0d8112872b343cf58efcb512400a76d355d65bfdb4cb347e"
+    },
+    "english:5": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "45b71772583a25c259175a5e8b931716ad824f5fb997cdd90b3240f4bad48069",
+      "docx": {
+        "bytes": 137724,
+        "path": "pilot-english-20261201/english/tahun_5.docx",
+        "sha256": "a70fafecdd06c002542f2cbcaadab9fcd1c88f2f63d2a5e55de334ddd7752092"
+      },
+      "pdf": {
+        "bytes": 321872,
+        "path": "pilot-english-20261201/english/tahun_5.pdf",
+        "sha256": "9424ff8097a85f691dfc53b1a5dbcc32476e619ab30873e82a90cec065176306"
+      },
+      "source_sha256": "5a58b042920643d342060a7d9634481c57e67261245ca6b98b416aa470020019"
+    },
+    "english:6": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "d2b1bc19ae986d9e49bef5f429d83ba706932e8a35258647d6c1a5d59fdb6b57",
+      "docx": {
+        "bytes": 137658,
+        "path": "pilot-english-20261201/english/tahun_6.docx",
+        "sha256": "2b9c2bf15c699a0ddc4a0de434b4a567d1c31241a5b1bc9594cd6b72cd484a5e"
+      },
+      "pdf": {
+        "bytes": 324750,
+        "path": "pilot-english-20261201/english/tahun_6.pdf",
+        "sha256": "fdbcbf5ab3b3604f5cfaab33ed8d2edbad499c10bf96dac197403748e3865dd0"
+      },
+      "source_sha256": "f9c8ca388328f123aad9202e26397eeb1fae5359ac1e9b1fbda1004541fda34f"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "pilot-english-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "english",
+  "year": 2027
+}
