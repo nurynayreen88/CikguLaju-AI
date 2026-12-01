@@ -1,0 +1,134 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "scope": "Matematik SK biasa KSSR Semakan 2017 Tahun 2–3; exclude DPK Edisi 3, SJKC/SJKT, KP2027 and 5P",
+  "candidate_ref": "f78729f55536fde06d7264937b3ddde75e05f545",
+  "source_pin": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "rpt_registry_evidence": {
+    "web_commit": "81098b010c9db8d0ef3d0f0e3a8ca2368489cd3b",
+    "registry": "rpt_2027/matematik/sk_documents.py",
+    "approved_sk_years": [
+      4,
+      5,
+      6
+    ],
+    "approved_dpk_years": [
+      2,
+      3
+    ],
+    "legacy_route": "web/rpt_2027_all_http.py",
+    "legacy_filename": "RPT_Matematik_Tahun_%d_2027_v28_SEMENTARA.pdf",
+    "note": "Legacy route exists; actual Y2/Y3 legacy file availability and content have not been verified. Do not alter approved DPK or existing SK Y4–6 digests."
+  },
+  "expected_source_count": {
+    "2": 111,
+    "3": 111
+  },
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-003",
+      "year": 2,
+      "original_sk": "1.1",
+      "proposed_sk": "1.2",
+      "original_sp": "1.1.2(i-iv)",
+      "proposed_sp": "1.2.1",
+      "original_title": "Tulis Nombor",
+      "proposed_title": "Tulis Nombor",
+      "textbook_ref": "6-7"
+    },
+    {
+      "lesson_id": "MT2-PDP-012",
+      "year": 2,
+      "original_sk": "1.1",
+      "proposed_sk": "1.5",
+      "original_sp": "1.1.2(iii)",
+      "proposed_sp": "1.5.1",
+      "original_title": "Anggar Nombor",
+      "proposed_title": "Anggar Nombor",
+      "textbook_ref": "29-31"
+    },
+    {
+      "lesson_id": "MT3-PDP-001",
+      "year": 3,
+      "original_sk": "1.1",
+      "proposed_sk": "1.1",
+      "original_sp": "1.1.1(ii);1.1.1(iii)",
+      "proposed_sp": "1.1.1(i);1.1.1(ii)",
+      "original_title": "Kenal dan Tulis Nombor",
+      "proposed_title": "Kenal dan Tulis Nombor",
+      "textbook_ref": "1"
+    },
+    {
+      "lesson_id": "MT3-PDP-002",
+      "year": 3,
+      "original_sk": "1.1",
+      "proposed_sk": "1.1",
+      "original_sp": "1.1.1(ii);1.1.1(iii)",
+      "proposed_sp": "1.1.1(i);1.1.1(ii);1.1.1(iii)",
+      "original_title": "Kenal dan Tulis Nombor",
+      "proposed_title": "Kenal dan Tulis Nombor",
+      "textbook_ref": "2"
+    },
+    {
+      "year": 2,
+      "lesson_id": "MT2-PDP-088",
+      "original_sk": "6.2",
+      "proposed_sk": "6.2",
+      "original_sp": "6.2.1",
+      "proposed_sp": "6.2.2",
+      "original_title": "Timbang Jisim Objek",
+      "proposed_title": "Timbang Jisim Objek",
+      "textbook_ref": "63"
+    },
+    {
+      "year": 2,
+      "lesson_id": "MT2-PDP-089",
+      "original_sk": "6.2",
+      "proposed_sk": "6.2",
+      "original_sp": "6.2.1;6.2.3",
+      "proposed_sp": "6.2.2;6.2.3",
+      "original_title": "Timbang Jisim Objek",
+      "proposed_title": "Anggar Jisim Objek",
+      "textbook_ref": "64-65"
+    },
+    {
+      "year": 3,
+      "lesson_id": "MT3-PDP-009",
+      "original_sk": "1.1;1.4",
+      "proposed_sk": "1.1;1.4",
+      "original_sp": "1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1",
+      "proposed_sp": "1.1.1(i);1.1.1(ii);1.1.2(iii);1.4.1",
+      "original_title": "Projek Ria",
+      "proposed_title": "Projek Ria",
+      "textbook_ref": "14"
+    },
+    {
+      "year": 3,
+      "lesson_id": "MT3-PDP-043",
+      "original_sk": "3.1",
+      "proposed_sk": "3.1",
+      "original_sp": "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)",
+      "proposed_sp": "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(v)",
+      "original_title": "Tolak Pecahan",
+      "proposed_title": "Tolak Pecahan",
+      "textbook_ref": "93-94"
+    },
+    {
+      "year": 3,
+      "lesson_id": "MT3-PDP-025",
+      "original_sk": "2.2",
+      "proposed_sk": "2.2",
+      "original_sp": "2.2.1",
+      "proposed_sp": "2.2.2",
+      "original_title": "Projek Ria",
+      "proposed_title": "Projek Ria",
+      "textbook_ref": "50"
+    }
+  ],
+  "release_requirements": [
+    "Build separate mainstream SK Y2 and Y3 RPT from reviewed native sequence, not DPK.",
+    "Preserve all non-target identities and textbook references; apply nine exact mapping deltas.",
+    "Verify Group A/B calendar, allocation, SK/SP descriptions and lesson count; compare each row to corrected RPH source.",
+    "Generate and inspect actual Word and PDF before registering new hashes or releasing."
+  ]
+}
