@@ -1434,6 +1434,12 @@ def create_blueprint():
             if len(found) != 1:
                 raise ValueError("English Lesson identity mismatch")
             return year, sub, unit, lesson, found[0]["lesson"]
+        if sub == "PSV" and year == 2:
+            found = [row for row in source_records(year, sub)
+                     if row["unit"] == unit and row["token"] == lesson]
+            if len(found) != 1:
+                raise ValueError("PSV PdP identity mismatch")
+            return year, sub, unit, lesson, found[0]["lesson"]
         if sub == "MATH" and year in range(1, 7):
             from web.native_telegram_sequence_rph_client import _selection as math_selection
             math_selection(year, sub, unit, lesson)
@@ -1473,6 +1479,17 @@ def create_blueprint():
         except (ValueError, TypeError):
             return jsonify({"items": [], "status": "BELUM_TERSEDIA"})
         try:
+            if sub == "PSV":
+                from urllib.parse import urlencode
+                from web.psv_worksheet_complete_pdf import available_psv
+                if not available_psv(year, unit, token):
+                    return jsonify({"items": [], "status": "BELUM_TERSEDIA"})
+                params = urlencode({"year": year, "subject": sub, "unit": unit, "lesson": token})
+                return jsonify({"status": "SUMBER_DISAHKAN", "items": [
+                    {"type": "worksheet", "title": title,
+                     "url": "/api/web/rph/psv-worksheet-pdf/" + kind + "?" + params,
+                     "action": "Download PDF"}
+                    for kind, title in (("murid", "Lembaran Latihan Murid"), ("skema", "Skema Jawapan Guru"))]})
             if sub == "MATH":
                 from urllib.parse import urlencode
                 from web.math_worksheet_complete_pdf import resolve_math, worksheet_parts
@@ -1696,6 +1713,29 @@ def create_blueprint():
         name = f"CikguLaju_English_Y{year}_L{pair[0]:03d}-{pair[1]:03d}_{asset}.{extension}"
         return send_file(BytesIO(data), mimetype=mime, as_attachment=True,
                          conditional=False, download_name=name)
+
+    @bp.get("/api/web/rph/psv-worksheet-pdf/<kind>")
+    def psv_worksheet_pdf(kind):
+        error = materials_access_error()
+        if error is not None:
+            return error
+        try:
+            year, sub, unit, token, _ = _extra_selection()
+            if sub != "PSV" or kind not in ("murid", "skema"):
+                raise ValueError("Wrong worksheet source")
+            from web.psv_worksheet_complete_pdf import complete_psv_pdf
+            result = complete_psv_pdf(year, unit, token, kind)
+        except (ValueError, TypeError):
+            return jsonify({"error": "Pilihan latihan tidak sah"}), 404
+        except Exception:
+            return jsonify({"error": "Fail latihan belum dapat dicapai"}), 503
+        if result is None:
+            return jsonify({"error": "Latihan belum tersedia"}), 404
+        data, filename = result
+        response = send_file(BytesIO(data), mimetype="application/pdf",
+                             as_attachment=True, conditional=False, download_name=filename)
+        response.headers["Cache-Control"] = "no-store, private"
+        return response
 
     @bp.get("/api/web/rph/math-worksheet-pdf/<kind>")
     def math_worksheet_pdf(kind):
