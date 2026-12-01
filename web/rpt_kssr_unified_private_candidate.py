@@ -69,6 +69,14 @@ def fetch(subject,year,fmt,source_sha256,account,config,*,root,opener=None):
     if fmt not in MIME:raise ReleaseUnavailable("Unknown format")
     e=entry(subject,year,source_sha256,root=root)
     if e is None:raise ReleaseUnavailable("Unverified or changed RPT source")
+    return fetch_entry(e,fmt,account,config,opener=opener)
+
+def fetch_entry(e,fmt,account,config,*,opener=None):
+    # Both legacy and Word-master paths keep the same paid Word entitlement.
+    from web.english_rpt_2027_http import _has_paid_access
+    if not account:raise PermissionError("Authenticated RPT only")
+    if fmt=="docx" and not _has_paid_access(account):raise PermissionError("Paid RPT Word only")
+    if fmt not in MIME:raise ReleaseUnavailable("Unknown format")
     f=e[fmt];base,key=_server_settings(config)
     headers={"apikey":key,"Accept":MIME[fmt],"Cache-Control":"no-store"}
     if not key.startswith("sb_secret_"):headers["Authorization"]="Bearer "+key
