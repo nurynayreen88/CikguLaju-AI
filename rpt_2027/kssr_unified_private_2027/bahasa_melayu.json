@@ -1,0 +1,87 @@
+{
+  "files": {
+    "bahasa_melayu:2": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "9a0080e67edce6687348d242023b7fe4e8f8856feb96d36996c2723fe0c21bec",
+      "docx": {
+        "bytes": 117227,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_2.docx",
+        "sha256": "7a6a7c602e8e3a31b42e563efabfbff23f2635d4850b57ff498f5227aaaeb21a"
+      },
+      "pdf": {
+        "bytes": 197867,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_2.pdf",
+        "sha256": "5ac34401618684975e703f0e653462384110275babd786afff62b75c33637a3f"
+      },
+      "source_sha256": "fbaa1d1c81b2feffc1150957c3d3a49c614871ad16440cc6d7bec1798fe5cbbd"
+    },
+    "bahasa_melayu:3": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "ff5ff4f75608d0c1deef2e3a35f0bbda86be27ebfa6670495c0f1ee1313faa7b",
+      "docx": {
+        "bytes": 120578,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_3.docx",
+        "sha256": "25c0c0210941692d24b89fb7cd3faa2418a29bf31a3e10ab2a6b439bbea9a654"
+      },
+      "pdf": {
+        "bytes": 211390,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_3.pdf",
+        "sha256": "bfa7e60f6d366b72e6d15574d30c4999d6e7a2786d3b5536a1331e36b21e1d86"
+      },
+      "source_sha256": "98db51ca3f37a7be29fa379c6d670061753884517acd2abd9a40a21283552756"
+    },
+    "bahasa_melayu:4": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "95f02ed8b4c83fa2d19a1090de5b49753037b6cb8cd6a14dbeec81700c17c54b",
+      "docx": {
+        "bytes": 118152,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_4.docx",
+        "sha256": "aeecd6ebab41fb8b6dd241b3a0f68c8c0481f241792bbc896b29665c907ca239"
+      },
+      "pdf": {
+        "bytes": 202083,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_4.pdf",
+        "sha256": "7f1477bb803c8bb66cd4a5e80dcdd29711a2e09ee49332eba85c04a3c8b13ff5"
+      },
+      "source_sha256": "eb231841184177fa27a14f60fd4e2c4d0caf2cb0a15ebf674129e802d38d0c6f"
+    },
+    "bahasa_melayu:5": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "9699bdab5327d7e8b9a429261644e1a246c47bf5ff0d3935a1ad6ba355cd3b38",
+      "docx": {
+        "bytes": 118192,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_5.docx",
+        "sha256": "b6ef88bfecad360f21c30f3369dfb790d4ebdc6ddfd0cf6488b83b6557cd9773"
+      },
+      "pdf": {
+        "bytes": 205474,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_5.pdf",
+        "sha256": "0b0d28819f35dffdce4aa32487799792d2c0f07ce887a47ffe99f0162e279dd5"
+      },
+      "source_sha256": "fbe90a74a6b8768e75215b189de93805decb3aa9f739caae3e0b450e79a0b11e"
+    },
+    "bahasa_melayu:6": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "b2ad2f38a3d8b488e4801925e8f7ca26baf9fa0cc3f28cd5c72b70a02770f6d1",
+      "docx": {
+        "bytes": 119937,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_6.docx",
+        "sha256": "0e5430d127fa0de5ec5e4d041ccd87c39acb4d14405ceb72734bf4fc7d8b7853"
+      },
+      "pdf": {
+        "bytes": 210663,
+        "path": "pilot-bahasa_melayu-20261201/bahasa_melayu/tahun_6.pdf",
+        "sha256": "3ee4cdc1ddd956f0c7090486ba573b75612c5fbbf146d7b9a14e0ac34a2bb071"
+      },
+      "source_sha256": "480e8b4f47a807e1d3b1870b5cf224283b77171455a2f033d4fca9d9dea18da2"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "pilot-bahasa_melayu-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "bahasa_melayu",
+  "year": 2027
+}
