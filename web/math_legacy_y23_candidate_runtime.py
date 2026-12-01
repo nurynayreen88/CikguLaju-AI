@@ -184,7 +184,7 @@ Y2_DETAILED_ACTIVITIES = {
     ],
     "MT2-PDP-008": [
         "Cerakin melalui model",
-        "Guru tunjuk model 572 dan menulis 5 ratus + 7 puluh + 2 sa, kemudian 500 + 70 + 2. Murid menerangkan perbezaan cerakin nilai tempat dan nilai digit serta membina semula nombor daripada cerakinnya.",
+        "Guru tunjuk model 572 dan menulis 5 ratus + 7 puluh + 2 sa, kemudian 500 + 70 + 2 = 572. Murid menerangkan perbezaan cerakin nilai tempat dan nilai digit serta membina semula nombor daripada cerakinnya.",
         "Dua bentuk cerakin",
         "Pasangan membina 408 dan 630 pada carta nilai tempat. Mereka merekod kedua-dua bentuk cerakin dan membandingkan nilai sifar. Guru menyemak sama ada jumlah nilai digit membentuk nombor asal.",
         "Cerakin kendiri",

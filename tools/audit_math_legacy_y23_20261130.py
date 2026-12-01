@@ -95,12 +95,30 @@ def check_revised_bbm(text,expected):
     return bool(match and match.group(1)==normalize_bbm(expected))
 
 def check_full_standards(text, expected):
-    folded=" ".join(text.casefold().split())
+    folded=" ".join(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", text.casefold()).split())
     for label,next_label in (("STANDARD KANDUNGAN","standard pembelajaran"),("STANDARD PEMBELAJARAN","objektif pembelajaran")):
         match=re.search(label.casefold()+r"\s*:?\s*(.*?)\s*"+next_label,folded)
         if not match or " ".join(match.group(1).split()).rstrip(".")!=" ".join(expected[label].casefold().split()).rstrip("."):
             return False
     return True
+
+def reflection_9pt(data,fmt):
+    if fmt=="word":
+        doc=Document(BytesIO(data))
+        rows=[row for table in doc.tables for row in table.rows
+              if row.cells[0].text.strip().casefold()=="refleksi"]
+        return len(rows)==1 and all(run.font.size is not None and abs(run.font.size.pt-9)<0.01
+            for cell in rows[0].cells for p in cell.paragraphs for run in p.runs if run.text.strip())
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        if len(pdf)!=1:
+            return False
+        spans=[s for b in pdf[0].get_text("dict")["blocks"] for line in b.get("lines",[]) for s in line["spans"]]
+        labels=[s for s in spans if s["text"].strip().casefold()=="refleksi"]
+        if len(labels)!=1:
+            return False
+        label=labels[0]
+        body=[s for s in spans if s["bbox"][0]>label["bbox"][2] and s["bbox"][1]>=label["bbox"][1]-20 and s["bbox"][3]<pdf[0].rect.height-20 and s["text"].strip()]
+        return abs(label["size"]-9)<0.1 and bool(body) and all(abs(s["size"]-9)<0.1 for s in body if s["bbox"][1]>=label["bbox"][1]-2)
 
 def main():
     p=argparse.ArgumentParser()
@@ -213,6 +231,7 @@ def main():
                             auto_text,auto_geometry=inspect(auto.data,fmt)
                             auto_folded=normalize_bbm(auto_text)
                             expected=normalize_bbm("____ orang murid dapat "+candidate.Y2_REFLECTION_TARGETS[lesson]+". ____ orang murid belum menguasai; "+candidate.Y2_NUMBER_SUPPORT[lesson]["pemulihan"].rstrip(".")+".")
+                            if not reflection_9pt(auto.data,fmt): row["issues"].append(fmt+"_AUTO_REFLECTION_FONT_9PT")
                             if expected not in auto_folded or auto_geometry is False:
                                 row["issues"].append(fmt+"_AUTO_REFLECTION_MISMATCH")
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
@@ -224,6 +243,7 @@ def main():
                         if objective not in folded:
                             row["issues"].append(fmt+"_REVISED_OBJECTIVE_NOT_FOUND")
                     if geometry is False: row["issues"].append("NATIVE_PDF_PAGE_GEOMETRY")
+                    if not reflection_9pt(data,fmt): row["issues"].append(fmt+"_REFLECTION_FONT_9PT")
                     for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
                         if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
                     # Each semicolon-separated source SP must be checked independently.

@@ -16,6 +16,13 @@ def emphasize_word_header(data):
         assert p.runs[0].text in ('Mata Pelajaran','Tahun/Tingkatan')
         p.runs[2].bold=True
         p.runs[2].font.size=Pt(size)
+    reflection=[row for table in doc.tables for row in table.rows
+                if row.cells[0].text.strip().casefold()=="refleksi"]
+    assert len(reflection)==1 and len(reflection[0].cells)==2
+    for cell in reflection[0].cells:
+        for paragraph in cell.paragraphs:
+            for run in paragraph.runs:
+                run.font.size=Pt(9)
     out=BytesIO(); doc.save(out)
     return out.getvalue()
 
@@ -43,6 +50,59 @@ def emphasize_pdf_header(data):
         assert str(page['/Resources']['/Font']['/F2'].get_object()['/BaseFont'])=='/Helvetica-Bold'
         ops[font][0][0]=NameObject('/F2')
         ops[font][0][1]=FloatObject(size)
+    # Reflow ONLY the existing reflection text block inside its existing row.
+    # Preserve the words, existing line boundaries and all table geometry.
+    from pypdf.generic import TextStringObject
+    from reportlab.pdfbase.pdfmetrics import stringWidth
+    label=find_label("Refleksi")
+    label_font=max(i for i in range(label) if ops[i][1]==b'Tf')
+    assert str(ops[label_font][0][0])=='/F2'
+    ops[label_font][0][1]=FloatObject(9)
+    label_end=next(i for i in range(label+1,len(ops)) if ops[i][1]==b'ET')
+    body_start=next(i for i in range(label_end+1,len(ops)) if ops[i][1]==b'BT')
+    body_end=next(i for i in range(body_start+1,len(ops)) if ops[i][1]==b'ET')
+    body_ops=ops[body_start:body_end]
+    assert all(op in (b'BT',b'Tm',b'Tf',b'TL',b'Tj',b'T*') for _,op in body_ops)
+    text_lines=[str(args[0]) for args,op in body_ops if op==b'Tj']
+    assert text_lines
+    transform=max(i for i in range(label_end+1,body_start) if ops[i][1]==b'cm')
+    offset=ops[transform][0]
+    assert abs(float(offset[4])-141.063)<0.01 and abs(float(offset[5])-3)<0.01
+    border=next(i for i in range(body_end+1,len(ops)-1)
+                if ops[i][1]==b'm' and ops[i+1][1]==b'l')
+    height=float(ops[border][0][1]); width=float(ops[border+1][0][0])
+    assert width>400 and height>10 and float(ops[border][0][0])==0
+    available=width-float(offset[4])-5
+    lines=[]
+    for original_line in text_lines:
+        line=""
+        for word in original_line.split():
+            proposal=(line+" "+word).strip()
+            if stringWidth(proposal,"Helvetica",9)>available:
+                assert line and stringWidth(word,"Helvetica",9)<=available
+                lines.append(line)
+                line=word
+            else:
+                line=proposal
+        lines.append(line)
+    assert " ".join(" ".join(lines).split())==" ".join(" ".join(text_lines).split())
+    leading=10.5
+    baseline=2.3+leading*(len(lines)-1)
+    assert 3+baseline+7.2<=height-2, "REFLECTION_9PT_ROW_OVERFLOW"
+    tm=next(args for args,op in body_ops if op==b'Tm')
+    font=next(args for args,op in body_ops if op==b'Tf')
+    assert str(font[0])=='/F1'
+    tm[5]=FloatObject(baseline)
+    font[1]=FloatObject(9)
+    lead=next(args for args,op in body_ops if op==b'TL')
+    lead[0]=FloatObject(leading)
+    first=next(i for i in range(body_start,body_end) if ops[i][1]==b'Tj')
+    assert all(op in (b'Tj',b'T*') for _,op in ops[first:body_end])
+    new_ops=[]
+    for line in lines:
+        from pypdf.generic import ArrayObject
+        new_ops.extend([(ArrayObject([TextStringObject(line)]),b'Tj'),([],b'T*')])
+    ops[first:body_end]=new_ops
     stream.operations=ops
     page.replace_contents(stream)
     out=BytesIO(); writer.write(out)
