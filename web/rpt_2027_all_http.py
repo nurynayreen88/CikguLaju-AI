@@ -28,6 +28,7 @@ from web import rpt_2027_kssr_bm_word as bm_word
 from web import rpt_kssr_bm_private_storage as private_bm_word
 from web import rpt_native_word_batch as native_word
 from web import rpt_compact_pdf as compact_pdf
+from web import rpt_kssr_unified_private_candidate as unified_private
 from web.english_rpt_2027_http import _account, _has_paid_access, integrated_pdf_path
 from rpt_2027.dlp.documents import PUBLISHED_YEARS, SUBJECTS as DLP_SUBJECTS, document_path
 from rpt_2027.matematik import sk_documents as matematik_sk
@@ -203,6 +204,74 @@ def _approved_sk_science_file(subject, year, root):
         return sains_sk.document_path(year, root=Path(root) / "sains")
     return None
 
+def _unified_entry(subject,year,root):
+    # Off by default: no effect on legacy routes or catalogs.
+    if not unified_private.enabled() or f"{subject}:{year}" not in unified_private.KEYS:
+        return None
+    if unified_private.manifest(root,subject) is None:
+        return None
+    if subject=="english":
+        _,source_sha=_integrated_english_file(subject,year,root)
+    else:
+        path=None
+        if subject=="matematik" and year in matematik_sk.DIGESTS:
+            path=matematik_sk.document_path(year,root=Path(root)/"matematik")
+        elif subject=="sains" and year in native_word.APPROVED_SCIENCE_PINS:
+            path=_approved_sk_science_file(subject,year,root)
+        else:
+            path=_staged_file(subject,year,root=root)
+        if path is None:return None
+        try:source_sha=hashlib.sha256(path.read_bytes()).hexdigest()
+        except OSError:return None
+    e=unified_private.entry(subject,year,source_sha,root=root)
+    if e is None:return None
+    approved=(subject=="matematik" and year in matematik_sk.DIGESTS) or (subject=="sains" and year in native_word.APPROVED_SCIENCE_PINS)
+    if e["academic_status"]!=("TERSEDIA" if approved else "DRAF"):return None
+    return e
+
+def _unified_response(subject,year,fmt,account,root,entry):
+    paid=_has_paid_access(account)
+    if fmt=="docx" and not paid:
+        return jsonify({"error":"RPT Word hanya untuk Rakan Pembangun dan pengguna berbayar aktif."}),403
+    from web_v1_telegram_auth_routes import _config
+    from web.rpt_kssr_unified_cover_candidate import cover_pdf,cover_word
+    from web.rpt_school_cover import school_identity
+    from web.kp2027_year1_rpt_personalize import _identity_fields
+    try:
+        config=_config()
+        raw,e=unified_private.fetch(subject,year,fmt,entry["source_sha256"],account,config,root=root)
+        output=raw
+        fields=("", "", "", None)
+        if paid:
+            uid=account.get("telegram_user_id")
+            if type(uid) is not int or uid<1:raise ValueError("Invalid account")
+            identity=school_identity(config,uid,allow_teacher_only=True) or {}
+            fields=_identity_fields(identity)
+            if any(fields):
+                if fmt=="pdf":
+                    output=cover_pdf(raw,identity)
+                else:
+                    pdf,_=unified_private.fetch(subject,year,"pdf",entry["source_sha256"],account,config,root=root)
+                    output=cover_word(raw,pdf,identity,e["cover_image_sha256"])
+        school,teacher,state,logo=fields
+        response=send_file(BytesIO(output),mimetype=unified_private.MIME[fmt],as_attachment=True,conditional=False,
+            download_name=f"CIKGULAJU_RPT_{subject.upper()}_SK_TAHUN_{year}_2027.{fmt}")
+        response.headers["Cache-Control"]="private, no-store"
+        response.headers["X-RPT-Source-SHA256"]=hashlib.sha256(output).hexdigest()
+        response.headers["X-RPT-Original-Source-SHA256"]=e["source_sha256"]
+        response.headers["X-RPT-Personalization-Allowed"]="1" if paid else "0"
+        response.headers["X-RPT-Personalization-Mode"]="server-unified-v1"
+        response.headers["X-RPT-Personalization-Applied"]="1" if output!=raw else "0"
+        response.headers["X-RPT-Has-School"]="1" if school else "0"
+        response.headers["X-RPT-Has-Teacher"]="1" if teacher else "0"
+        response.headers["X-RPT-Has-Logo"]="1" if logo else "0"
+        response.headers["X-RPT-Academic-Status"]=e["academic_status"]
+        if fmt=="docx":response.headers["X-RPT-Word-Access"]="paid-founder-only"
+        return response
+    except Exception:
+        # No storage URLs or profile details in errors. Never debit credits.
+        return jsonify({"error":"RPT versi baharu belum dapat disediakan. Sila cuba semula."}),503
+
 def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
     subjects=[]
     available=0
@@ -222,6 +291,17 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
                     "is_draft":True,
                     "coming_soon":True,
                 })
+                continue
+            unified=_unified_entry(code,year,root)
+            if unified is not None:
+                available+=1
+                entry={"year":year,"pdf_ready":True,"download_enabled":bool(allowed),
+                    "docx_ready":bool(personalization_allowed),"word_paid_only":True,
+                    "docx_url":f"/api/rpt/2027/all/{code}/{year}.docx" if personalization_allowed else None,
+                    "status":unified["academic_status"],"is_draft":unified["academic_status"]!="TERSEDIA",
+                    "note":"Kumpulan A dan B. "+(NOTES.get(code,DEFAULT_NOTE) if unified["academic_status"]=="DRAF" else "Sumber akademik asal dikekalkan.")}
+                if code=="english":entry["year_label"]=f"Year {year}"
+                entries.append(entry)
                 continue
             integrated, digest = _integrated_english_file(code, year, root)
             if integrated is not None:
@@ -552,6 +632,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        unified=_unified_entry(subject,year,root)
+        if unified is not None:
+            return _unified_response(subject,year,"docx",account,root,unified)
         approved_science=subject=="sains" and year in native_word.APPROVED_SCIENCE_PINS
         approved_math=subject=="matematik" and year in matematik_sk.DIGESTS
         integrated_english,english_digest=_integrated_english_file(subject,year,root)
@@ -662,6 +745,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Source-SHA256"] = hashlib.sha256(document.getvalue()).hexdigest()
             response.headers["X-RPT-Personalization-Allowed"] = "0"
             return response
+        unified=_unified_entry(subject,year,root)
+        if unified is not None:
+            return _unified_response(subject,year,"pdf",account,root,unified)
         math_dpk = subject == MATH_DPK_CODE and year in matematik_sk.DPK_DIGESTS
         math_sk = subject == "matematik" and year in matematik_sk.DIGESTS
         approved_sains = _approved_sk_science_file(subject, year, root)

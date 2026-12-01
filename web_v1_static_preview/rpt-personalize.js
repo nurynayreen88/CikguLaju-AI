@@ -240,6 +240,11 @@
     }else if(actualSha!==declaredSha)throw Error("Checksum PDF tidak sepadan. Muat turun dibatalkan.");
     return {bytes,sha:transformed?declaredSha:actualSha,paidCover:response.headers.get("X-RPT-Personalization-Allowed")==="1",
             coverUnverified:response.headers.get("X-RPT-Cover-Status")==="unverified",
+            serverCover:response.headers.get("X-RPT-Personalization-Mode")==="server-unified-v1",
+            serverApplied:response.headers.get("X-RPT-Personalization-Applied")==="1",
+            serverSchool:response.headers.get("X-RPT-Has-School")==="1",
+            serverTeacher:response.headers.get("X-RPT-Has-Teacher")==="1",
+            serverLogo:response.headers.get("X-RPT-Has-Logo")==="1",
             ppkiUnits:response.headers.get("content-disposition")?.match(/UNIT_(1_2_3_4_5|2(?:_3(?:_4(?:_5)?)?)?)_2027\.pdf/)?.[1]||"2"};
   }
   async function downloadWithOriginalCover(code,year,openedViewer=null,mobileRequest=false){
@@ -250,7 +255,13 @@
     let output=source.bytes;
     let result={hasLogo:false,hasSchool:false,hasTeacher:false,
                 personalized:false,coverUnverified:source.paidCover&&source.coverUnverified};
-    if(source.paidCover&&!source.coverUnverified){
+    if(source.serverCover){
+      // The exact bytes have already been checked against the response hash.
+      // Never fetch a profile or stamp a second cover on this path.
+      result={hasLogo:source.serverLogo,hasSchool:source.serverSchool,hasTeacher:source.serverTeacher,
+              personalized:source.paidCover&&source.serverApplied,coverUnverified:false,
+              serverGenericPaid:source.paidCover&&!source.serverApplied};
+    }else if(source.paidCover&&!source.coverUnverified){
       const PDF=window.PDFLib;
       if(!PDF||!PDF.PDFDocument)
         throw Error("Modul PDF tidak dapat dimuatkan. Refresh laman Web dan cuba semula.");
@@ -270,7 +281,7 @@
     const filename=ppki?"CIKGULAJU_RPT_PPKI_PENGURUSAN_KEHIDUPAN_TAHUN_2_UNIT_"+
       source.ppkiUnits+"_2027.pdf":
       "CIKGULAJU_RPT_"+code.toUpperCase()+yearLabel+year+
-      (result.personalized?"_2027_ISI_PROFIL.pdf":result.coverUnverified?"_2027_ASAL.pdf":"_2027_PERCUMA.pdf");
+      (result.personalized?"_2027_ISI_PROFIL.pdf":(result.coverUnverified||result.serverGenericPaid)?"_2027_ASAL.pdf":"_2027_PERCUMA.pdf");
     if(ppki)result.ppkiEdition=ppkiEdition;
     function downloadLink(doc){
       const link=doc.createElement("a");
@@ -310,7 +321,9 @@
                  [!status.hasLogo&&"logo sekolah",!status.hasSchool&&"nama sekolah",
                   !status.hasTeacher&&"nama guru"].filter(Boolean).join(", ")+
                  ". Lengkapkan dalam Profil Guru.":"")
-           : status.coverUnverified
+           : status.serverGenericPaid
+             ? "RPT asal dimuat turun. Lengkapkan Profil Guru untuk mencetak identiti sekolah."
+             : status.coverUnverified
              ? "PDF asal dimuat turun tanpa cetakan identiti sekolah kerana muka depan versi ini belum disahkan. Akses berbayar anda kekal."
              : code==="pengurusan_kehidupan_ppki"
              ? "Agihan PdP bagi "+status.ppkiEdition+"."

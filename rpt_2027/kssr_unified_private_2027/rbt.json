@@ -1,0 +1,57 @@
+{
+  "files": {
+    "rbt:4": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "a071950e4e8ddaababda7821a0e60b523e030a2e95148d128331a4c0c547eaba",
+      "docx": {
+        "bytes": 105617,
+        "path": "pilot-rbt-20261201/rbt/tahun_4.docx",
+        "sha256": "97c15f661174a6801e231af8102f8aabaedf2be4279a0cb4eb10f7dae4f1d2eb"
+      },
+      "pdf": {
+        "bytes": 141604,
+        "path": "pilot-rbt-20261201/rbt/tahun_4.pdf",
+        "sha256": "291c6dc6807a588dc6a348f72f1850f4ec0aaca301108a375f444dd18fc37659"
+      },
+      "source_sha256": "9ea854b7f0c863d51c33af4403cbc1638d8b954be9e604620970563879d398ee"
+    },
+    "rbt:5": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "5183cfc9e23428523ea672671541c22b6909b2bc2b93ea9c51cb08bc49794851",
+      "docx": {
+        "bytes": 105132,
+        "path": "pilot-rbt-20261201/rbt/tahun_5.docx",
+        "sha256": "4ac0f4a3b496e9b4fb189db085df989758a01458aa163cfe8b34170b999f2596"
+      },
+      "pdf": {
+        "bytes": 139666,
+        "path": "pilot-rbt-20261201/rbt/tahun_5.pdf",
+        "sha256": "c56e33b95ce76cefe7dcbf30274100dd8190909f498fce90c8f412f13d863f73"
+      },
+      "source_sha256": "2f80ed3a03ad562af9b7d4e3076330f836f7faa6298ffa8e92d6708faa2a9ffd"
+    },
+    "rbt:6": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "8bb9dd69aefd440850b334eaec3a403cdcbb1abf14f4cb7f234e71006d55a5bc",
+      "docx": {
+        "bytes": 105034,
+        "path": "pilot-rbt-20261201/rbt/tahun_6.docx",
+        "sha256": "4c037b9d106fabd1681fec661fab8cf1255cc8c1e7e4cd27730d3bc9065e9500"
+      },
+      "pdf": {
+        "bytes": 139053,
+        "path": "pilot-rbt-20261201/rbt/tahun_6.pdf",
+        "sha256": "3d51007802012760c6db6cd53d1ed872c1a4f98ce6e592717f05843bb1895358"
+      },
+      "source_sha256": "8f8ec00e915bbc9757f6886dd16c2e8e79c874f4b1cef384f7580de4e4401500"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "pilot-rbt-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "rbt",
+  "year": 2027
+}
