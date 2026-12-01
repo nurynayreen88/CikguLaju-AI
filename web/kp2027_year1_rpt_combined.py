@@ -68,15 +68,53 @@ def _approved():
     except (BadZipFile,KeyError,TypeError,ValueError,OSError) as ex:
         raise BundleUnavailable("Arkib RPT KP2027 gabungan rosak") from ex
 
+RELEASE_BUNDLE = BUNDLE.parent / "year1_three_subject_layout_release.zip"
+RELEASE_SHA = "2cff12f9b216f6b17731838a603c92fbbb050012f5db9e97be73d3a2dac56454"
+
+@lru_cache(maxsize=1)
+def _release():
+    try:
+        if RELEASE_BUNDLE.is_symlink() or not RELEASE_BUNDLE.is_file():
+            raise BundleUnavailable("Arkib format baharu belum tersedia")
+        raw = RELEASE_BUNDLE.read_bytes()
+        if len(raw)!=934899 or sha256(raw).hexdigest()!=RELEASE_SHA:
+            raise BundleUnavailable("Checksum format baharu tidak sah")
+        with ZipFile(BytesIO(raw)) as z:
+            m=json.loads(z.read("MANIFEST_QA.json"))
+            if (m["status"]!="SEMAKAN_PELAKSANAAN" or m["source_bundle_sha256"]!=BUNDLE_SHA
+                or m["corrected_layout_qa_run_id"]!=46563862579
+                or m["qa_candidate_sha256"]!="74fa3561833adafa83e8a7f9de0fcb35ae2c9f3334762a1ec86ebb059a41d53a"
+                or m["layout_revision"]!="2026-12-01-v2" or set(m["subjects"])!=set(SUBJECTS)):
+                raise BundleUnavailable("Manifest format baharu tidak sah")
+            names={f"RPT_KP2027_T1_{s}_AB_FORMAT_SEMAKAN.{f}":(s,f) for s in SUBJECTS for f in FORMATS}
+            if len(z.namelist())!=7 or set(z.namelist())!=set(names)|{"MANIFEST_QA.json"} or set(m["files"])!=set(names):
+                raise BundleUnavailable("Senarai fail tidak sah")
+            source=_approved()
+            out={}
+            for name,(subject,fmt) in names.items():
+                q=m["subjects"][subject]
+                if (q["counts"]!=list(COUNTS[subject]) or q["source_word_sha256"]!=source[(subject,"docx")][2]
+                    or q["table_text_unchanged"] is not True):
+                    raise BundleUnavailable("Sumber atau jumlah PdP berubah")
+                data=z.read(name)
+                entry=m["files"][name]
+                digest=sha256(data).hexdigest()
+                if len(data)!=entry["bytes"] or digest!=entry["sha256"] or not data.startswith(b"%PDF-" if fmt=="pdf" else b"PK\x03\x04"):
+                    raise BundleUnavailable("Fail format baharu rosak")
+                out[(subject,fmt)]=(data,f"RPT_KP2027_T1_{SUBJECTS[subject]}_KUMPULAN_AB_GABUNGAN_2027.{fmt}",digest)
+            return out
+    except (BadZipFile,KeyError,TypeError,ValueError,OSError) as ex:
+        raise BundleUnavailable("Arkib format baharu tidak sah") from ex
+
 def ready():
     try:
-        _approved()
+        _release()
         return True
     except (BundleUnavailable,OSError):
         return False
 
 def document(subject,fmt):
     try:
-        return _approved()[(subject,fmt)]
+        return _release()[(subject,fmt)]
     except KeyError as ex:
         raise BundleUnavailable("Pilihan RPT KP2027 tidak sah") from ex

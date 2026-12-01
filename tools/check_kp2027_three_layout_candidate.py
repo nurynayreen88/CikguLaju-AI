@@ -28,7 +28,7 @@ with ZipFile(path) as z:
   docx=z.read(name+".docx");pdf=z.read(name+".pdf")
   for ext,data in (("docx",docx),("pdf",pdf)):
    entry=m["files"][name+"."+ext]; assert len(data)==entry["bytes"] and sha256(data).hexdigest()==entry["sha256"]
-  source,_,digest=old.document(subject,"docx")
+  source,_,digest=old._approved()[(subject,"docx")]
   assert digest==m["subjects"][subject]["source_word_sha256"]
   def table_text(data):
    return [[tuple(c.text for c in r.cells) for r in t.rows] for t in Document(BytesIO(data)).tables]

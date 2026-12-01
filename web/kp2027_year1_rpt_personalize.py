@@ -187,6 +187,9 @@ def for_download(account, subject, fmt, original):
         if fmt == "pdf" and subject in ("bahasa_inggeris_sk", "bahasa_arab", "pendidikan_islam", "pendidikan_moral"):
             from web.kp2027_four_cover import personalize_pdf as revised_cover
             final = revised_cover(original, identity)
+        elif fmt == "pdf" and subject in ("bahasa_melayu", "matematik", "alam_dan_manusia"):
+            from web.kp2027_three_cover import personalize_pdf as three_cover
+            final = three_cover(original, identity)
         else:
             final = personalize_pdf(original, identity) if fmt == "pdf" else personalize_docx(original, identity)
     except (ValueError, RuntimeError, TypeError, OSError) as ex:
