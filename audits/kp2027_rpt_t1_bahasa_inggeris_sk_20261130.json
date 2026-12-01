@@ -14,9 +14,10 @@
     "2.1.1": {
       "pdf_page": 43,
       "statement": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
-      "activity": "Use picture prompts to share short phrases about yourself.",
+      "activity": "Prepare a picture prompt, then say short phrases about your name, age and family.",
       "content_topic_code": "2.1",
-      "content_topic": "Describe experiences in monologue"
+      "content_topic": "Describe experiences in monologue",
+      "prior_activity": "Use picture prompts to share short phrases about yourself."
     },
     "3.1.1": {
       "pdf_page": 47,
@@ -35,9 +36,10 @@
     "3.1.2": {
       "pdf_page": 47,
       "statement": "Recognise and sound out with support initial, medial and final sounds in a word.",
-      "activity": "Sound out and locate the target sound in a short word.",
+      "activity": "With support, identify and sound out initial, medial and final sounds in familiar words.",
       "content_topic_code": "3.1",
-      "content_topic": "Recognise words by using knowledge of the sounds of letters"
+      "content_topic": "Recognise words by using knowledge of the sounds of letters",
+      "prior_activity": "Sound out and locate the target sound in a short word."
     },
     "4.1.2": {
       "pdf_page": 53,
@@ -63,9 +65,10 @@
     "2.2.1": {
       "pdf_page": 43,
       "statement": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
-      "activity": "Practise basic greetings, thanks and apologising in a paired exchange.",
+      "activity": "Role-play greeting, thanking, apologising and saying goodbye using simple expressions.",
       "content_topic_code": "2.2",
-      "content_topic": "Engage in conversation and informal discussion"
+      "content_topic": "Engage in conversation and informal discussion",
+      "prior_activity": "Practise basic greetings, thanks and apologising in a paired exchange."
     },
     "3.1.4": {
       "pdf_page": 47,
@@ -98,9 +101,10 @@
     "2.2.2": {
       "pdf_page": 43,
       "statement": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
-      "activity": "Ask a partner a simple question about a routine and report their answer.",
+      "activity": "Ask and answer simple personal and daily-routine questions using short phrases and gestures.",
       "content_topic_code": "2.2",
-      "content_topic": "Engage in conversation and informal discussion"
+      "content_topic": "Engage in conversation and informal discussion",
+      "prior_activity": "Ask a partner a simple question about a routine and report their answer."
     },
     "4.2.2": {
       "pdf_page": 53,
@@ -126,9 +130,10 @@
     "3.2.3": {
       "pdf_page": 47,
       "statement": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
-      "activity": "Read a simple invitation and identify its event.",
+      "activity": "Read a simple invitation card and locate the event, day, time and place.",
       "content_topic_code": "3.2",
-      "content_topic": "Reading for orientation and for information, and reading correspondence"
+      "content_topic": "Reading for orientation and for information, and reading correspondence",
+      "prior_activity": "Read a simple invitation and identify its event."
     },
     "4.2.3": {
       "pdf_page": 53,
@@ -995,5 +1000,35 @@
     "method": "Compared active numbered statements with extracted official PDF text; inspected relevant page images for ambiguous text. Notes recorded separately as concise paraphrases.",
     "corrections": [],
     "remaining": "Review activities, content-topic fidelity, calendar and regenerate combined documents. Not academic release approval."
+  },
+  "activity_alignment_review": {
+    "status": "TARGETED_CORRECTION",
+    "pages": [
+      43,
+      47
+    ],
+    "affected": {
+      "2.1.1": {
+        "A": 10,
+        "B": 10
+      },
+      "2.2.1": {
+        "A": 9,
+        "B": 9
+      },
+      "2.2.2": {
+        "A": 10,
+        "B": 10
+      },
+      "3.1.2": {
+        "A": 4,
+        "B": 4
+      },
+      "3.2.3": {
+        "A": 4,
+        "B": 4
+      }
+    },
+    "notes": "Pedagogical examples corrected to cover the intended learning standard. Calendar and full statements unchanged."
   }
 }
