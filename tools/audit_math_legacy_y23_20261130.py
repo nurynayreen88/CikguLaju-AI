@@ -40,28 +40,52 @@ def rehearse_mass_mapping(path, runtime, records):
     # Schema absence or any ambiguity stops the rehearsal without a write.
     with sqlite3.connect(str(path)) as con:
         con.row_factory=sqlite3.Row
-        table="verified_pdp_sequence"
-        cols={r[1] for r in con.execute("PRAGMA table_info(verified_pdp_sequence)")}
-        assert {"pdp_sequence_code","pdp_title","sk_code","sp_code","sp_text","textbook_ref"}<=cols, ("SCHEMA_MISMATCH",sorted(cols))
+        def q(name):
+            return '"' + name.replace('"','""') + '"'
+        required={"pdp_sequence_code","pdp_title","sk_code","sp_code","textbook_ref"}
+        candidates=[]
+        schemas=[]
+        for (table_name,) in con.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' ORDER BY name"):
+            cols={r[1] for r in con.execute("PRAGMA table_info("+q(table_name)+")")}
+            if "pdp_title" in cols or "pdp_sequence_code" in cols:
+                schemas.append({"table":table_name,"columns":sorted(cols)})
+            if not required<=cols:
+                continue
+            table=q(table_name)
+            found=con.execute("SELECT rowid AS qa_rowid,* FROM "+table+" WHERE pdp_sequence_code IN (?,?)",tuple(sorted(ids))).fetchall()
+            if len(found)!=2 or {r["pdp_sequence_code"] for r in found}!=ids:
+                continue
+            by_id={r["pdp_sequence_code"]:dict(r) for r in found}
+            try:
+                for record in records:
+                    check(by_id[record["lesson_id"]],record)
+            except AssertionError:
+                continue
+            candidates.append((table_name,cols,by_id))
+        print("MASS_MAPPING_SCHEMA",json.dumps(schemas,ensure_ascii=False),flush=True)
+        assert len(candidates)==1, ("EXACT_SOURCE_TABLE_COUNT",len(candidates),[c[0] for c in candidates])
+        table_name,cols,by_id=candidates[0]
+        table=q(table_name)
+        print("MASS_MAPPING_TABLE",table_name,flush=True)
         def other_digest():
             h=hashlib.sha256()
-            for row in con.execute("SELECT * FROM verified_pdp_sequence WHERE pdp_sequence_code IS NULL OR pdp_sequence_code NOT IN (?,?) ORDER BY rowid",tuple(sorted(ids))):
+            for row in con.execute("SELECT * FROM "+table+" WHERE pdp_sequence_code IS NULL OR pdp_sequence_code NOT IN (?,?) ORDER BY rowid",tuple(sorted(ids))):
                 h.update(json.dumps(list(row),ensure_ascii=False,default=str).encode("utf-8"))
                 h.update(b"\n")
             return h.hexdigest()
         digest=other_digest()
         for rec in records:
-            found=con.execute("SELECT rowid AS qa_rowid,* FROM verified_pdp_sequence WHERE pdp_sequence_code=?",(rec["lesson_id"],)).fetchall()
-            assert len(found)==1, ("DB_ROW_COUNT",rec["lesson_id"],len(found))
-            old=dict(found[0])
-            check(old,rec)
-            desc=rec.get("proposed_sp_description") or "; ".join(rec["proposed_sp_descriptions"])
-            changed=con.execute("UPDATE verified_pdp_sequence SET pdp_title=?,sp_code=?,sp_text=? WHERE rowid=? AND pdp_sequence_code=? AND sk_code=? AND sp_code=? AND pdp_title=?",
-                (rec["proposed_title"],rec["proposed_sp"],desc,old["qa_rowid"],rec["lesson_id"],rec["sk"],rec["original_sp"],rec["original_title"]))
+            old=by_id[rec["lesson_id"]]
+            changes={"pdp_title":rec["proposed_title"],"sp_code":rec["proposed_sp"]}
+            if "sp_text" in cols:
+                desc=rec.get("proposed_sp_description") or "; ".join(rec["proposed_sp_descriptions"])
+                changes["sp_text"]=desc
+            changed=con.execute("UPDATE "+table+" SET "+",".join(q(k)+"=?" for k in changes)+" WHERE rowid=? AND pdp_sequence_code=? AND sk_code=? AND sp_code=? AND pdp_title=?",
+                (*changes.values(),old["qa_rowid"],rec["lesson_id"],rec["sk"],rec["original_sp"],rec["original_title"]))
             assert changed.rowcount==1
-            new=dict(con.execute("SELECT rowid AS qa_rowid,* FROM verified_pdp_sequence WHERE rowid=?",(old["qa_rowid"],)).fetchone())
+            new=dict(con.execute("SELECT rowid AS qa_rowid,* FROM "+table+" WHERE rowid=?",(old["qa_rowid"],)).fetchone())
             check(new,rec,True)
-            assert {k for k in old if old[k]!=new[k]}<={"pdp_title","sp_code","sp_text"}
+            assert {k for k in old if old[k]!=new[k]}<=set(changes)
         assert other_digest()==digest, "UNRELATED_SOURCE_ROWS_CHANGED"
         assert con.execute("PRAGMA quick_check").fetchone()[0]=="ok"
     after, units_after=_source(runtime,2,"MATH")
