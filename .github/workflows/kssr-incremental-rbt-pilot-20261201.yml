@@ -6,6 +6,7 @@ on:
       - 'tools/stage_kssr_unified_private_20261201.py'
       - 'web/rpt_kssr_unified_private_candidate.py'
       - 'web/rpt_2027_all_http.py'
+      - 'tools/test_kssr_rbt_incremental_routes_20261201.py'
       - '.github/workflows/kssr-incremental-rbt-pilot-20261201.yml'
 permissions:
   contents: read
@@ -31,3 +32,4 @@ jobs:
           python -m unittest tools.test_kssr_unified_private_candidate_20261201 -v
           python -m py_compile web/rpt_2027_all_http.py
           node --check web_v1_static_preview/rpt-personalize.js
+          python -m unittest tools.test_kssr_rbt_incremental_routes_20261201 -v
