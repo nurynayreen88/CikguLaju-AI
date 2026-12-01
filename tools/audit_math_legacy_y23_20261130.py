@@ -19,7 +19,7 @@ def inspect(data,fmt):
     with fitz.open(stream=data,filetype="pdf") as pdf:
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
-def rehearse_mass_mapping(path, runtime, records):
+def rehearse_source_mapping(path, runtime, records, target_year):
     """QA-only native reader overlay; original SQLite and production remain unchanged."""
     from web.telegram_verified_sequence_rph_bridge import _source
     import copy
@@ -30,11 +30,12 @@ def rehearse_mass_mapping(path, runtime, records):
                 h.update(block)
         return h.hexdigest()
     original_db_hash=db_digest()
-    before, units_before=_source(runtime,2,"MATH")
+    before, units_before=_source(runtime,target_year,"MATH")
     before=copy.deepcopy(before)
     units_before=copy.deepcopy(units_before)
     ids={r["lesson_id"] for r in records}
-    assert ids=={"MT2-PDP-088","MT2-PDP-089"} and len(records)==2
+    expected={2:{"MT2-PDP-088","MT2-PDP-089"},3:{"MT3-PDP-025"}}[target_year]
+    assert ids==expected and len(records)==len(expected)
     changes={r["lesson_id"]:r for r in records}
     def selected(rows,key):
         found=[r for r in rows if r.get("pdp_sequence_code")==key]
@@ -53,7 +54,7 @@ def rehearse_mass_mapping(path, runtime, records):
     original_reader=runtime._sm2542_rows
     def reader(year,subject,*args,**kwargs):
         original=original_reader(year,subject,*args,**kwargs)
-        if (year,subject)!=("Tahun 2","Matematik"):
+        if (year,subject)!=(f"Tahun {target_year}","Matematik"):
             return original
         assert original==before, "NATIVE_CATALOGUE_DRIFT"
         result=[]
@@ -70,16 +71,16 @@ def rehearse_mass_mapping(path, runtime, records):
             result.append(revised)
         return result
     runtime._sm2542_rows=reader
-    after,units_after=_source(runtime,2,"MATH")
+    after,units_after=_source(runtime,target_year,"MATH")
     assert units_after==units_before and len(after)==len(before)
     assert [r.get("pdp_sequence_code") for r in before]==[r.get("pdp_sequence_code") for r in after]
     assert [r for r in before if r.get("pdp_sequence_code") not in ids]==[r for r in after if r.get("pdp_sequence_code") not in ids]
     for record in records:
         check(selected(after,record["lesson_id"]),record,True)
-    assert original_reader("Tahun 2","Matematik")==before
+    assert original_reader(f"Tahun {target_year}","Matematik")==before
     assert db_digest()==original_db_hash, "SOURCE_DB_CHANGED"
-    print("MASS_MAPPING_QA_READER_OVERLAY_VERIFIED",json.dumps(sorted(ids)),flush=True)
-    print("MASS_MAPPING_PERSISTENT_SOURCE_UNRESOLVED",flush=True)
+    print("SOURCE_MAPPING_QA_READER_OVERLAY_VERIFIED",target_year,json.dumps(sorted(ids)),flush=True)
+    print("PERSISTENT_SOURCE_MAPPING_UNRESOLVED",target_year,flush=True)
     return sorted(ids)
 
 def main():
@@ -136,6 +137,14 @@ def main():
             assert second["lesson_id"] not in revisions
             revisions[second["lesson_id"]]={"lesson_id":second["lesson_id"],"title":second["proposed_title"],"sk":second["sk"],"sp":second["proposed_sp"],"objective":second["proposed_objective"],"criteria":second["criteria"],"activities":second["activities"],"induction":"Guru bandingkan dua bungkusan berlainan saiz; murid ramal jisim dengan objek rujukan.","closure":"Murid nyatakan sebab anggaran boleh berbeza daripada timbangan sebenar.","materials":"Penimbang, bungkusan tanpa label, objek rujukan, jadual rekod","ready":False,"mapping_rehearsal":True}
             assert len(revisions)==56
+        else:
+            original=revisions["MT3-PDP-025"]
+            blocker=original["academic_blocker"]
+            assert original["title"]=="Projek Ria" and original["sk"]=="2.2" and original["sp"]=="2.2.1"
+            assert blocker["catalogue_sp"]=="2.2.1" and blocker["textbook_sp"]=="2.2.2" and blocker["textbook_page"]==50
+            mass_records=[{"lesson_id":"MT3-PDP-025","sk":"2.2","original_title":"Projek Ria","original_sp":"2.2.1","original_tb":"50","proposed_title":"Projek Ria","proposed_sp":"2.2.2","proposed_sp_description":"Menolak dua nombor daripada satu nombor dalam lingkungan 10 000.","ready":False}]
+            revisions["MT3-PDP-025"]={**original,"sp":"2.2.2","objective":blocker["proposed_objective"],"criteria":blocker["proposed_criteria"],"activities":blocker["proposed_activities"],"induction":"Guru tunjuk kad ayat tolak tiga nombor dan minta murid anggar baki.","closure":"Murid semak satu hasil dengan tambah semula kedua-dua nombor yang ditolak.","materials":"Kad ayat matematik, pen papan putih, kalkulator untuk semakan","mapping_rehearsal":True}
+            assert len(revisions)==33
         def parse_standard_codes(value):
             return {c.strip() for c in str(value or "").split(";") if c.strip()}
         original_rows=runtime._rph_rows
@@ -187,7 +196,7 @@ def main():
     try:
         runtime.DB_PATH=str(path)
         runtime.CIKGULAJU_DB_V2600_ACTIVE=True
-        mapping_rehearsed=rehearse_mass_mapping(path,runtime,mass_records) if mass_records else []
+        mapping_rehearsed=rehearse_source_mapping(path,runtime,mass_records,a.year) if mass_records else []
         os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
         os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
         app=Flask("private_math_legacy_audit")
@@ -248,8 +257,11 @@ def main():
                     # Each semicolon-separated source SP must be checked independently.
                     expected_sp_codes={c.strip().casefold() for g in group for c in str(g.get("sp_code") or "").split(";") if c.strip()}
                     if lesson in mapping_rehearsed:
-                        if re.search(r"(?<![\d.])6\.2\.1(?![\d.])",folded):
-                            row["issues"].append(fmt+"_STALE_SP_6.2.1")
+                        mapping=next(m for m in mass_records if m["lesson_id"]==lesson)
+                        stale_codes=parse_standard_codes(mapping["original_sp"])-parse_standard_codes(mapping["proposed_sp"])
+                        for stale in sorted(stale_codes):
+                            if re.search(r"(?<![\d.])"+re.escape(stale)+r"(?![\d.])",folded):
+                                row["issues"].append(fmt+"_STALE_SP_"+stale)
                     for code in sorted(expected_sp_codes):
                         pattern=re.escape(code).replace(r"\(",r"\s*\(")
                         if not re.search(r"(?<![\d.])"+pattern+r"(?![\d.])",folded):
