@@ -1,0 +1,92 @@
+{
+  "files": {
+    "muzik:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "84701b3acc5d204e03756d2ac598bf17623bd342ac42f545c6ca4f81d8305453",
+      "docx": {
+        "bytes": 78063,
+        "path": "selective-final-13-20261201/muzik/tahun_2.docx",
+        "sha256": "db36b3f56d122b5ae6e0ac828683bcd07b7d9005bce7abb4bd7148313e363a45"
+      },
+      "pdf": {
+        "bytes": 1151399,
+        "path": "selective-final-13-20261201/muzik/tahun_2.pdf",
+        "sha256": "15a557d00a2216953cefb408f7713d99db7a7417ddcd4f493b3d21c1909da386"
+      },
+      "source_sha256": "0bc94d264fd372ed8977fa65db4f2177864e2684465e7a700688398e94936a5b"
+    },
+    "muzik:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "7d4521d87d700b71b433ec7310f2435c225a6ae03791e3284e334188fe81ef7b",
+      "docx": {
+        "bytes": 78006,
+        "path": "selective-final-13-20261201/muzik/tahun_3.docx",
+        "sha256": "422870f88eb9f455c3bc888a262df0c7a6d42d30bab33057bf4da185636d7609"
+      },
+      "pdf": {
+        "bytes": 1150078,
+        "path": "selective-final-13-20261201/muzik/tahun_3.pdf",
+        "sha256": "e6345796da377c9685945a4903cf14caabacc09a0b11d4a2f2d888ca30ff6f0d"
+      },
+      "source_sha256": "7b78a82a30327c44a8673d613eafdba4e4b882ca5acb34d078be2d9fbdcb97a4"
+    },
+    "muzik:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "48b506364e7b95deec7cb74ab719aa1478a30f78aa5d876293dcc02364c9c817",
+      "docx": {
+        "bytes": 77780,
+        "path": "selective-final-13-20261201/muzik/tahun_4.docx",
+        "sha256": "ba28982cc77817d49dffd2a057647069ff336642b100886fb8b431af666e02d9"
+      },
+      "pdf": {
+        "bytes": 1151412,
+        "path": "selective-final-13-20261201/muzik/tahun_4.pdf",
+        "sha256": "33f376bedf19a39f0ebcf58bee470c4b5a50b5f688d1d113bfc38cfdf16e4be6"
+      },
+      "source_sha256": "ffa2f013b54b838e91bbe5498dabd3ebb3ebd9b2a197e88ba5ab2b3c332bb958"
+    },
+    "muzik:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "d248facf91b771e6ff4c6c920c2da71b96a604c9e5a5fe99a3f9c50e1c6439e7",
+      "docx": {
+        "bytes": 78011,
+        "path": "selective-final-13-20261201/muzik/tahun_5.docx",
+        "sha256": "5ccf87e1099960b6d5b15db54afeda8966ea55a41a621284ada1dbb25fc71be0"
+      },
+      "pdf": {
+        "bytes": 1150739,
+        "path": "selective-final-13-20261201/muzik/tahun_5.pdf",
+        "sha256": "6eaf4fab9f75f2bdfc023bc83dcc6483ee5c2fa81dc2a57c620e0c598e1123c2"
+      },
+      "source_sha256": "0341ef735063d84d909823bce8d41269be7f540fa4472eda1a9f9f5b3958e385"
+    },
+    "muzik:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b42b8f9c337a8171df3baf24d1de625b111e87e8f0d10c46d19ef59a209eb046",
+      "docx": {
+        "bytes": 78408,
+        "path": "selective-final-13-20261201/muzik/tahun_6.docx",
+        "sha256": "84596c1a1096875cd666b4f075a106dd77c0364a5ad78e2e9db2fc56c6c33b92"
+      },
+      "pdf": {
+        "bytes": 1153263,
+        "path": "selective-final-13-20261201/muzik/tahun_6.pdf",
+        "sha256": "8ee371c90e761dd80f782b18eda6a003ef6508c3e9c0fc00953ef97e4917a94e"
+      },
+      "source_sha256": "b26671282b6843c735fa3e2bfe5d936537bc58c47f36e18f5d43ab0d83048210"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "selective-final-13-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "muzik",
+  "year": 2027
+}
