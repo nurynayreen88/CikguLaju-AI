@@ -19,6 +19,34 @@ def inspect(data,fmt):
     with fitz.open(stream=data,filetype="pdf") as pdf:
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
+def premium_header_ok(data,fmt):
+    """Verify actual positions, not just text presence."""
+    if fmt=="word":
+        doc=Document(BytesIO(data))
+        table=doc.tables[0]
+        if len(table.rows)!=1 or len(table.columns)!=2:
+            return False
+        left,right=table.rows[0].cells
+        return (left.text.startswith("Kelas\t") and "\nTarikh\t" in left.text
+                and "\nMasa\t" in left.text and "\nBilangan Murid\t" in left.text
+                and right.text.startswith("Mata Pelajaran\tMatematik\nTahun/Tingkatan\t")
+                and "\nTajuk\t" in right.text and table.columns[0].width<table.columns[1].width)
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        if len(pdf)!=1:
+            return False
+        page=pdf[0]
+        subject=page.search_for("Mata Pelajaran")
+        year=page.search_for("Tahun/Tingkatan")
+        cls=page.search_for("Kelas")
+        date=page.search_for("Tarikh")
+        time=page.search_for("Masa")
+        pupils=page.search_for("Bilangan Murid")
+        if not all((subject,year,cls,date,time,pupils)):
+            return False
+        # Restrict to first header occurrences before the body.
+        boundary=min(subject[0].x0,year[0].x0)
+        return all(r[0].x0<boundary for r in (cls,date,time,pupils))
+
 EXPECTED_SK={
     "MT2-PDP-003":"1.2 Menulis nombor",
     "MT2-PDP-012":"1.5 Menganggar",
@@ -85,6 +113,11 @@ def main():
         runtime.CIKGULAJU_DB_V2600_ACTIVE=True
         combined=candidate.install_private_both(runtime,Path(__file__).resolve().parents[1],path,private_qa=True)
         revisions,applied,mass_records,mapping_rehearsed=combined[a.year]
+        header_path=candidate_path.with_name('math_legacy_y23_premium_header.py')
+        header_spec=importlib.util.spec_from_file_location('math_legacy_y23_premium_header',header_path)
+        header_module=importlib.util.module_from_spec(header_spec)
+        header_spec.loader.exec_module(header_module)
+        header_module.install_private_header(runtime,private_qa=True)
         os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
         os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
         app=Flask("private_math_legacy_audit")
@@ -145,6 +178,7 @@ def main():
                     ext=".docx" if fmt=="word" else "_native.pdf"
                     (a.output/(stem+ext)).write_bytes(data)
                     text,geometry=inspect(data,fmt)
+                    if not premium_header_ok(data,fmt): row["issues"].append(fmt+"_PREMIUM_HEADER_POSITION")
                     folded=" ".join(text.casefold().split())
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
                     if not check_corrected_sk(text,lesson): row["issues"].append(fmt+"_CORRECTED_SK_LABEL_MISMATCH")
@@ -181,7 +215,9 @@ def main():
         subprocess.run(["libreoffice","-env:UserInstallation=file:///tmp/lo-math-legacy-"+str(a.year),"--headless","--convert-to","pdf","--outdir",str(a.output),*[str(x) for x in files]],check=True,timeout=600)
     for row in rows:
         try:
-            printed,geometry=inspect((a.output/(row["stem"]+".pdf")).read_bytes(),"pdf")
+            word_print=(a.output/(row["stem"]+".pdf")).read_bytes()
+            printed,geometry=inspect(word_print,"pdf")
+            if not premium_header_ok(word_print,"pdf"): row["issues"].append("WORD_PRINT_PREMIUM_HEADER_POSITION")
             if not check_corrected_sk(printed,row["lesson_id"]): row["issues"].append("WORD_PRINT_CORRECTED_SK_LABEL_MISMATCH")
             if not check_corrected_sp(printed,row["lesson_id"],mass_records): row["issues"].append("WORD_PRINT_CORRECTED_SP_DESCRIPTION_MISMATCH")
             if row["lesson_id"] in revisions and (not row.get("expected_bbm") or not check_revised_bbm(printed,row["expected_bbm"])):
