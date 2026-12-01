@@ -1,0 +1,57 @@
+{
+  "files": {
+    "sejarah:4": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "ab6f2d4d1276fa88f37cb4a907d0638770e9d09de262b3a93f203911bd4e9a8e",
+      "docx": {
+        "bytes": 103337,
+        "path": "pilot-sejarah-20261201/sejarah/tahun_4.docx",
+        "sha256": "60105e21a377595b420bd4a04cab719a02ca7e076b3df3dcff83c250ad631459"
+      },
+      "pdf": {
+        "bytes": 140759,
+        "path": "pilot-sejarah-20261201/sejarah/tahun_4.pdf",
+        "sha256": "a151b9baca1824b9a2e0e57600c973efe13905d62dba5fa2adffdb68c9d2b3c9"
+      },
+      "source_sha256": "b02475784a2611a730b64c825aeae8c437b22c09ad0c8bd458e0fdcba2ed2742"
+    },
+    "sejarah:5": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "6bf9322345faabf4f4a385d4eb8dc61625ecae35e7d056ac9cd917aa992afcf4",
+      "docx": {
+        "bytes": 103637,
+        "path": "pilot-sejarah-20261201/sejarah/tahun_5.docx",
+        "sha256": "989783fc52e950acc83aeb6ab8951e12a7509c07923661fda19b03d1a3591f8e"
+      },
+      "pdf": {
+        "bytes": 142204,
+        "path": "pilot-sejarah-20261201/sejarah/tahun_5.pdf",
+        "sha256": "cc4a3527cf15b76be21c8c09806d861d24cafcd930645ca46013caf805ae0d18"
+      },
+      "source_sha256": "70dc0c6d2e22ab80486ba51c9fbac1c0548d82d062c05ab9294b4afde1a58519"
+    },
+    "sejarah:6": {
+      "academic_status": "DRAF",
+      "cover_image_sha256": "4f1b525d776ea3d647673324650169654e8fdc8c9aa35a22b1e8577d5cd60d60",
+      "docx": {
+        "bytes": 103081,
+        "path": "pilot-sejarah-20261201/sejarah/tahun_6.docx",
+        "sha256": "dfc39e31d58fa189d3ee6be1b3520564b11901affc66c369450d556b742ce479"
+      },
+      "pdf": {
+        "bytes": 139793,
+        "path": "pilot-sejarah-20261201/sejarah/tahun_6.pdf",
+        "sha256": "5b500f8eefeb08129b52f0f877b355c6f80467ec01a0932d458dc4dae78a1dee"
+      },
+      "source_sha256": "c4acfae098d482be802d9432985263da71ba302dfd39eeb6f560e18c940532b7"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "pilot-sejarah-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "sejarah",
+  "year": 2027
+}
