@@ -259,6 +259,9 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         assert materials, ("MISSING_REVIEWED_MATERIALS",edit["lesson_id"])
         if reference:
             materials+="; Buku teks (rujukan: "+reference+")"
+        elif edit["lesson_id"]=="MT2-PDP-007":
+            assert edit.get("scope_reference")=="Jilid 1, hlm. 13–15 (rujukan topik disahkan, halaman sesi asal tidak direkodkan)"
+            materials+="; Buku teks Jilid 1, hlm. 13–15 (rujukan topik)"
         return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
                 "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
                 "BAHAN BANTU MENGAJAR":materials,
