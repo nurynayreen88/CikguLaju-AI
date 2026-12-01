@@ -6,6 +6,24 @@ from datetime import datetime, timezone, timedelta
 from admin_usage_stats import initialize, record_event, record_confirmed_delivery, record_daily_active, summary
 
 class UsageStatsTests(unittest.TestCase):
+    def test_internal_account_excluded_from_all_metrics_without_removing_events(self):
+        db = sqlite3.connect(':memory:')
+        initialize(db)
+        now = datetime(2026, 10, 27, 3, 0, tzinfo=timezone.utc)
+        record_event(db, 99, 'bot_active', when=now)
+        record_event(db, 99, 'rph_success', 'Internal', 'Year 1', now)
+        record_event(db, 99, 'rph_failed', when=now)
+        record_event(db, 123, 'bot_active', when=now)
+        record_event(db, 123, 'rph_success', 'English', 'Year 1', now)
+        result = summary(db, now, excluded_ids={99})
+        for key in ('tracked_users', 'users_with_rph', 'active_today',
+                    'active_7d', 'active_30d', 'rph_success'):
+            self.assertEqual(result[key], 1)
+        self.assertEqual(result['rph_failed'], 0)
+        self.assertEqual(result['active_without_rph'], 0)
+        self.assertEqual(result['top_subjects'], [('English', 1)])
+        self.assertEqual(db.execute('SELECT COUNT(*) FROM admin_usage_events').fetchone()[0], 5)
+
     def test_non_destructive_and_counts(self):
         db = sqlite3.connect(':memory:')
         db.execute('CREATE TABLE existing_users (id INTEGER PRIMARY KEY, name TEXT)')

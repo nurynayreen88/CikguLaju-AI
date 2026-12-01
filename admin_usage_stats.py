@@ -4,6 +4,8 @@ Integrate explicitly at existing bot handlers; importing this module does not
 change the database or register routes.
 """
 import sqlite3
+import os
+import re
 from datetime import datetime, timedelta, timezone
 
 SCHEMA = """
@@ -43,39 +45,62 @@ def record_event(connection, user_id, event_type, subject=None, grade=None, when
     )
     connection.commit()
 
-def summary(connection, now=None):
+def analytics_excluded_ids(environ=None):
+    """Read configured internal IDs; this function never grants access."""
+    source = os.environ if environ is None else environ
+    result = set()
+    for key in ("ADMIN_CHAT_ID", "CIKGULAJU_WEB_ADMIN_IDS",
+                "CIKGULAJU_ANALYTICS_EXCLUDED_IDS"):
+        raw = source.get(key, "").strip()
+        if not raw:
+            continue
+        parts = [part.strip() for part in raw.split(",")]
+        if any(not re.fullmatch(r"[1-9][0-9]{0,17}", part) for part in parts):
+            raise ValueError("Invalid analytics exclusion configuration")
+        result.update(parts)
+    return result
+
+
+def summary(connection, now=None, excluded_ids=None):
     """Counts are based only on recorded events, not inferred history."""
+    excluded = sorted(analytics_excluded_ids() if excluded_ids is None
+                      else {str(uid) for uid in excluded_ids})
+    where = (' WHERE telegram_user_id NOT IN (' + ','.join('?' for _ in excluded) + ')'
+             if excluded else '')
+    cte = 'WITH customer_events AS (SELECT * FROM admin_usage_events' + where + ') '
+    def query(sql, params=()):
+        return connection.execute(cte + sql, (*excluded, *params))
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
         raise ValueError('Summary timestamp must include timezone')
     now = now.astimezone(timezone.utc)
     day = now.replace(hour=0, minute=0, second=0, microsecond=0)
     def unique_since(since):
-        return connection.execute(
-            'SELECT COUNT(DISTINCT telegram_user_id) FROM admin_usage_events '
+        return query(
+            'SELECT COUNT(DISTINCT telegram_user_id) FROM customer_events '
             'WHERE created_at >= ? AND created_at <= ?',
             (since.isoformat(), now.isoformat()),
         ).fetchone()[0]
-    counts = dict(connection.execute(
-        'SELECT event_type, COUNT(*) FROM admin_usage_events GROUP BY event_type'
+    counts = dict(query(
+        'SELECT event_type, COUNT(*) FROM customer_events GROUP BY event_type'
     ).fetchall())
-    subjects = connection.execute(
-        "SELECT subject, COUNT(*) AS total FROM admin_usage_events "
+    subjects = query(
+        "SELECT subject, COUNT(*) AS total FROM customer_events "
         "WHERE event_type='rph_success' AND subject IS NOT NULL "
         "GROUP BY subject ORDER BY total DESC, subject ASC LIMIT 10"
     ).fetchall()
     # User conversion is derived from recorded events, not inferred from signups.
-    user_counts = connection.execute(
-        "SELECT COUNT(DISTINCT telegram_user_id) FROM admin_usage_events"
+    user_counts = query(
+        "SELECT COUNT(DISTINCT telegram_user_id) FROM customer_events"
     ).fetchone()[0]
-    successful_users = connection.execute(
-        "SELECT COUNT(DISTINCT telegram_user_id) FROM admin_usage_events "
+    successful_users = query(
+        "SELECT COUNT(DISTINCT telegram_user_id) FROM customer_events "
         "WHERE event_type='rph_success'"
     ).fetchone()[0]
-    active_without_rph = connection.execute(
-        "SELECT COUNT(DISTINCT a.telegram_user_id) FROM admin_usage_events a "
+    active_without_rph = query(
+        "SELECT COUNT(DISTINCT a.telegram_user_id) FROM customer_events a "
         "WHERE a.event_type='bot_active' AND NOT EXISTS ("
-        "SELECT 1 FROM admin_usage_events b WHERE b.telegram_user_id=a.telegram_user_id "
+        "SELECT 1 FROM customer_events b WHERE b.telegram_user_id=a.telegram_user_id "
         "AND b.event_type='rph_success')"
     ).fetchone()[0]
     return {
