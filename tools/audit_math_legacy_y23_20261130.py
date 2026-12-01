@@ -20,32 +20,38 @@ def inspect(data,fmt):
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
 def premium_header_ok(data,fmt):
-    """Verify actual positions, not just text presence."""
+    """Check wider left subject, emphasized subject/year, ordered right fields and date-derived day."""
     if fmt=="word":
         doc=Document(BytesIO(data))
         table=doc.tables[0]
         if len(table.rows)!=1 or len(table.columns)!=2:
             return False
         left,right=table.rows[0].cells
-        return (left.text.startswith("Kelas\t") and "\nTarikh\t" in left.text
-                and "\nMasa\t" in left.text and "\nBilangan Murid\t" in left.text
-                and right.text.startswith("Mata Pelajaran\tMatematik\nTahun/Tingkatan\t")
-                and "\nTajuk\t" in right.text and table.columns[0].width<table.columns[1].width)
+        return (table.columns[0].width>table.columns[1].width
+                and left.text.startswith("Mata Pelajaran\tMatematik\nTahun/Tingkatan\t")
+                and "\nTajuk\t" in left.text
+                and [p.text.split("\t",1)[0] for p in right.paragraphs]==["Kelas","Tarikh","Hari","Masa","Bilangan Murid"]
+                and "\nHari\tIsnin" in right.text
+                and all(p.runs[2].bold and p.runs[2].font.size.pt>=11 for p in left.paragraphs[:2]))
     with fitz.open(stream=data,filetype="pdf") as pdf:
         if len(pdf)!=1:
             return False
         page=pdf[0]
         subject=page.search_for("Mata Pelajaran")
         year=page.search_for("Tahun/Tingkatan")
-        cls=page.search_for("Kelas")
-        date=page.search_for("Tarikh")
-        time=page.search_for("Masa")
-        pupils=page.search_for("Bilangan Murid")
-        if not all((subject,year,cls,date,time,pupils)):
+        fields=[page.search_for(label) for label in ("Kelas","Tarikh","Hari","Masa","Bilangan Murid")]
+        if not subject or not year or not all(fields):
             return False
-        # Restrict to first header occurrences before the body.
-        boundary=min(subject[0].x0,year[0].x0)
-        return all(r[0].x0<boundary for r in (cls,date,time,pupils))
+        boundary=max(subject[0].x1,year[0].x1)
+        first=[r[0] for r in fields]
+        if not all(r.x0>boundary for r in first) or not all(a.y0<b.y0 for a,b in zip(first,first[1:])):
+            return False
+        if not any(r.x0>boundary and abs(r.y0-first[2].y0)<5 for r in page.search_for("Isnin")):
+            return False
+        spans=[s for block in page.get_text("dict")["blocks"] for line in block.get("lines",[]) for s in line["spans"]]
+        title_spans=[s for s in spans if s["text"]=="Matematik" and s["bbox"][0]<first[0].x0]
+        year_spans=[s for s in spans if s["text"] in ("Tahun 2","Tahun 3") and s["bbox"][0]<first[0].x0]
+        return all(any(s["size"]>=9.9 and (s["flags"]&16) for s in matches) for matches in (title_spans,year_spans))
 
 EXPECTED_SK={
     "MT2-PDP-003":"1.2 Menulis nombor",
