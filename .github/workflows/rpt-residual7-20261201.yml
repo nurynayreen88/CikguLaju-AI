@@ -1,0 +1,27 @@
+name: RPT residual whitespace second pass 7
+on:
+  push:
+    branches: [qa/rpt-approved-cover-layout-rbt-20261201]
+    paths: ['.github/workflows/rpt-residual7-20261201.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        subject: [matematik, pendidikan_moral]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update -qq
+          sudo apt-get install -y fonts-lato libreoffice-writer fonts-liberation fonts-hosny-amiri
+      - run: python -m tools.qa_residual7_20261201 --subject ${{ matrix.subject }}
