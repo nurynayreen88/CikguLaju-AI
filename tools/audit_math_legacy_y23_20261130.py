@@ -1,5 +1,5 @@
 """Read-only audit of ordinary mainstream SK Maths Y2/Y3, never DPK."""
-import argparse, hashlib, json, os, subprocess, re
+import argparse, hashlib, json, os, subprocess, re, sqlite3
 from pathlib import Path
 from io import BytesIO
 import fitz
@@ -18,6 +18,59 @@ def inspect(data,fmt):
         return " ".join([*(p.text for p in doc.paragraphs),*(c.text for t in doc.tables for r in t.rows for c in r.cells)]),None
     with fitz.open(stream=data,filetype="pdf") as pdf:
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
+
+def rehearse_mass_mapping(path, runtime, records):
+    """Modify only the manifest-verified temporary copy; fail closed on schema/identity drift."""
+    from web.telegram_verified_sequence_rph_bridge import _source
+    before, units_before = _source(runtime, 2, "MATH")
+    ids={r["lesson_id"] for r in records}
+    assert ids=={"MT2-PDP-088","MT2-PDP-089"}
+    def selected(rows, key):
+        found=[r for r in rows if r.get("pdp_sequence_code")==key]
+        assert len(found)==1, ("SOURCE_ROW_COUNT",key,len(found))
+        return found[0]
+    def check(row, record, corrected=False):
+        assert row.get("sk_code")==record["sk"]
+        assert row.get("pdp_title")==record["proposed_title" if corrected else "original_title"]
+        assert row.get("sp_code")==record["proposed_sp" if corrected else "original_sp"]
+        assert str(row.get("textbook_ref") or "").replace("–","-")==record["original_tb"]
+    for record in records:
+        check(selected(before,record["lesson_id"]),record)
+    # The exact global lesson identifiers must identify one DB row each.
+    # Schema absence or any ambiguity stops the rehearsal without a write.
+    with sqlite3.connect(str(path)) as con:
+        con.row_factory=sqlite3.Row
+        table="verified_pdp_sequence"
+        cols={r[1] for r in con.execute("PRAGMA table_info(verified_pdp_sequence)")}
+        assert {"pdp_sequence_code","pdp_title","sk_code","sp_code","sp_text","textbook_ref"}<=cols, ("SCHEMA_MISMATCH",sorted(cols))
+        def other_digest():
+            h=hashlib.sha256()
+            for row in con.execute("SELECT * FROM verified_pdp_sequence WHERE pdp_sequence_code IS NULL OR pdp_sequence_code NOT IN (?,?) ORDER BY rowid",tuple(sorted(ids))):
+                h.update(json.dumps(list(row),ensure_ascii=False,default=str).encode("utf-8"))
+                h.update(b"\n")
+            return h.hexdigest()
+        digest=other_digest()
+        for rec in records:
+            found=con.execute("SELECT rowid AS qa_rowid,* FROM verified_pdp_sequence WHERE pdp_sequence_code=?",(rec["lesson_id"],)).fetchall()
+            assert len(found)==1, ("DB_ROW_COUNT",rec["lesson_id"],len(found))
+            old=dict(found[0])
+            check(old,rec)
+            desc=rec.get("proposed_sp_description") or "; ".join(rec["proposed_sp_descriptions"])
+            changed=con.execute("UPDATE verified_pdp_sequence SET pdp_title=?,sp_code=?,sp_text=? WHERE rowid=? AND pdp_sequence_code=? AND sk_code=? AND sp_code=? AND pdp_title=?",
+                (rec["proposed_title"],rec["proposed_sp"],desc,old["qa_rowid"],rec["lesson_id"],rec["sk"],rec["original_sp"],rec["original_title"]))
+            assert changed.rowcount==1
+            new=dict(con.execute("SELECT rowid AS qa_rowid,* FROM verified_pdp_sequence WHERE rowid=?",(old["qa_rowid"],)).fetchone())
+            check(new,rec,True)
+            assert {k for k in old if old[k]!=new[k]}<={"pdp_title","sp_code","sp_text"}
+        assert other_digest()==digest, "UNRELATED_SOURCE_ROWS_CHANGED"
+        assert con.execute("PRAGMA quick_check").fetchone()[0]=="ok"
+    after, units_after=_source(runtime,2,"MATH")
+    assert units_before==units_after
+    assert [r for r in before if r.get("pdp_sequence_code") not in ids]==[r for r in after if r.get("pdp_sequence_code") not in ids], "UNRELATED_NATIVE_ROWS_CHANGED"
+    for record in records:
+        check(selected(after,record["lesson_id"]),record,True)
+    print("MASS_MAPPING_TEMP_DB_VERIFIED",json.dumps(sorted(ids)),flush=True)
+    return sorted(ids)
 
 def main():
     p=argparse.ArgumentParser()
@@ -59,6 +112,20 @@ def main():
                 assert record["lesson_id"] not in revisions
                 revisions[record["lesson_id"]]=record
         assert len(revisions)==(55 if a.year==2 else 33)
+        mass_records=[]
+        if a.year==2:
+            mass_path=Path(__file__).resolve().parents[1]/"audits/math_legacy_y2_jisim_source_mapping_20261201.json"
+            mass=json.loads(mass_path.read_text(encoding="utf-8"))
+            assert mass["source_commit"]==PIN and mass["status"]=="QA_HOLD" and mass["ready"] is False
+            mass_records=mass["records"]
+            assert len(mass_records)==2 and all(m["ready"] is False for m in mass_records)
+            first,second=mass_records
+            assert first["lesson_id"]=="MT2-PDP-088" and second["lesson_id"]=="MT2-PDP-089"
+            assert revisions[first["lesson_id"]]["sp"]==first["original_sp"]
+            revisions[first["lesson_id"]]={**revisions[first["lesson_id"]],"sp":first["proposed_sp"],"mapping_rehearsal":True}
+            assert second["lesson_id"] not in revisions
+            revisions[second["lesson_id"]]={"lesson_id":second["lesson_id"],"title":second["proposed_title"],"sk":second["sk"],"sp":second["proposed_sp"],"objective":second["proposed_objective"],"criteria":second["criteria"],"activities":second["activities"],"induction":"Guru bandingkan dua bungkusan berlainan saiz; murid ramal jisim dengan objek rujukan.","closure":"Murid nyatakan sebab anggaran boleh berbeza daripada timbangan sebenar.","materials":"Penimbang, bungkusan tanpa label, objek rujukan, jadual rekod","ready":False,"mapping_rehearsal":True}
+            assert len(revisions)==56
         def parse_standard_codes(value):
             return {c.strip() for c in str(value or "").split(";") if c.strip()}
         original_rows=runtime._rph_rows
@@ -78,7 +145,7 @@ def main():
             if edit["lesson_id"] in exact_original:
                 if original_objective!=exact_original[edit["lesson_id"]]:
                     return rows
-            elif "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
+            elif not edit.get("mapping_rehearsal") and "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
                 return rows
             applied.add(edit["lesson_id"])
             phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
@@ -110,6 +177,7 @@ def main():
     try:
         runtime.DB_PATH=str(path)
         runtime.CIKGULAJU_DB_V2600_ACTIVE=True
+        mapping_rehearsed=rehearse_mass_mapping(path,runtime,mass_records) if mass_records else []
         os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
         os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
         app=Flask("private_math_legacy_audit")
@@ -169,6 +237,9 @@ def main():
                         if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
                     # Each semicolon-separated source SP must be checked independently.
                     expected_sp_codes={c.strip().casefold() for g in group for c in str(g.get("sp_code") or "").split(";") if c.strip()}
+                    if lesson in mapping_rehearsed:
+                        if re.search(r"(?<![\d.])6\.2\.1(?![\d.])",folded):
+                            row["issues"].append(fmt+"_STALE_SP_6.2.1")
                     for code in sorted(expected_sp_codes):
                         pattern=re.escape(code).replace(r"\(",r"\s*\(")
                         if not re.search(r"(?<![\d.])"+pattern+r"(?![\d.])",folded):
@@ -190,7 +261,7 @@ def main():
     for row in rows:
         if row["lesson_id"] in revisions and row["lesson_id"] not in applied:
             row["issues"].append("PROPOSAL_NOT_APPLIED")
-    report={"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
+    report={"mapping_rehearsed":mapping_rehearsed,"proposal_count":len(revisions),"applied_proposal_ids":sorted(applied),"source_commit":PIN,"status":"QA_HOLD","year":a.year,"curriculum":"KSSR SK legacy, non-DPK","count":len(rows),"technical_pass":sum(not r["issues"] for r in rows),"records":rows,"ready":False}
     (a.output/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print("LEGACY SK MATH",a.year,report["technical_pass"],"/",len(rows),flush=True)
     for row in rows:
