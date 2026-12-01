@@ -12,6 +12,11 @@ from web.kp2027_year1_rpt_personalize import _identity_fields
 from web.rpt_kssr_unified_cover_candidate import word_image_part
 from tools import build_kssr_rpt_merged_week_batch_20261126 as source
 SUBJECTS={
+    "bahasa_melayu":("BAHASA MELAYU",(0.20,0.40,0.64)),
+    "matematik":("MATEMATIK",(0.20,0.48,0.60)),
+    "pendidikan_moral":("PENDIDIKAN MORAL",(0.48,0.32,0.59)),
+    "pjpk":("PENDIDIKAN JASMANI DAN PENDIDIKAN KESIHATAN",(0.21,0.47,0.31)),
+    "sains":("SAINS",(0.24,0.50,0.35)),
     "muzik":("PENDIDIKAN MUZIK",(0.43,0.27,0.66)),
     "psv":("PENDIDIKAN SENI VISUAL",(0.76,0.35,0.24)),
     "sejarah":("SEJARAH",(0.48,0.34,0.20)),
