@@ -33,14 +33,9 @@
     "scope": "Isolated native Web and Telegram document rendering"
   },
   "header_evidence": {
-    "status": "PASS",
-    "run_id": 46627126041,
-    "formats": [
-      "Word",
-      "native PDF",
-      "Word to PDF"
-    ],
-    "manual_review": "Five corrected PdP sampled from native PDF, Word print and Telegram outputs"
+    "status": "PENDING",
+    "previous_run_id": 46627126041,
+    "reason": "Owner restored original 21–23 November design with 11 pt identity panel, 9 pt content/teacher panel, regular identity values and Word-derived PDF."
   },
   "candidate_git_blobs": {
     "web/math_legacy_y23_candidate_runtime.py": "0c09921252f6b10123596bb25b54fcbf6d668a6b",
@@ -65,5 +60,5 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Authenticated production download through a real teacher account remains unverified. The feature remains disabled on production."
+  "blocker": "Restore original Word layout and verified Word-derived PDF, then authenticate teacher delivery. Prior academic and content QA retained; no publication yet."
 }
