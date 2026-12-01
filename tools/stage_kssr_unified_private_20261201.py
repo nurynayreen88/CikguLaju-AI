@@ -35,11 +35,14 @@ def record(subject,year,word,pdf,audit,source_sha,status,release,files,objects):
         objects[rel]=path
     files[k]=row
 
-def build(folder,release):
+def build(folder,release,subject_filter=None):
+    if subject_filter is not None and subject_filter not in {k.split(':')[0] for k in KEYS}:raise ValueError('Unknown subject')
+    expected={k for k in KEYS if subject_filter is None or k.split(':')[0]==subject_filter}
     manifest=json.loads((batch.existing.ROOT/"manifest.json").read_text())
     lock=json.loads((batch.existing.ROOT/"original_cover_layout_verified.json").read_text())
     files={};objects={}
     for subject,years in batch.existing.SCOPE.items():
+        if subject_filter is not None and subject!=subject_filter:continue
         out=folder/"batch36"/subject;out.mkdir(parents=True)
         for year in years:
             audit=batch.make(subject,year,out,manifest,lock)
@@ -48,6 +51,7 @@ def build(folder,release):
             record(subject,year,out/(stem+".docx"),out/(stem+".pdf"),audit,audit["source_sha256"],"DRAF",release,files,objects)
     scope={"english":range(2,7),"pendidikan_islam":range(2,7),"bahasa_arab":range(2,7),"matematik":range(4,7),"sains":range(5,7)}
     for subject,years in scope.items():
+        if subject_filter is not None and subject!=subject_filter:continue
         baseline=folder/"baseline"/subject;baseline.mkdir(parents=True)
         out=folder/"special20"/subject;out.mkdir(parents=True)
         for year in years:
@@ -69,8 +73,8 @@ def build(folder,release):
             assert audit["body_unchanged"] and audit["profile_qa"]=="PASSED"
             status="TERSEDIA" if subject in special.APPROVED else "DRAF"
             record(subject,year,out/word.name,out/pdf.name,audit,source_sha,status,release,files,objects)
-    assert set(files)==KEYS and len(objects)==112
-    return {"status":"HOLD","year":2027,"groups":["A","B"],"release_id":release,"files":files},objects
+    assert set(files)==expected and len(objects)==2*len(expected)
+    return {"status":"HOLD","year":2027,"groups":["A","B"],"release_id":release,"subject":subject_filter,"files":files},objects
 
 def upload_hold(manifest,objects,opener=None):
     if os.environ.get("CIKGULAJU_KSSR_HOLD_UPLOAD_OK")!="YES" or os.environ.get("CIKGULAJU_KSSR_HOLD_TRUSTED_HOST")!="YES" or os.environ.get("GITHUB_ACTIONS"):
@@ -106,21 +110,22 @@ def upload_hold(manifest,objects,opener=None):
         ensure(rel,path.read_bytes(),MIME[path.suffix[1:]])
     # Manifest last: partial uploads are never represented as a complete set.
     raw=json.dumps(manifest,ensure_ascii=False,sort_keys=True,indent=2).encode()
-    ensure(manifest["release_id"]+"/manifest-HOLD.json",raw,"application/json")
+    ensure(manifest["release_id"]+"/"+(manifest.get("subject") or "all")+"/manifest-HOLD.json",raw,"application/json")
     return digest(raw)
 
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--release-id",required=True)
     p.add_argument("--upload-hold",action="store_true")
+    p.add_argument("--subject",choices=sorted({k.split(":")[0] for k in KEYS}),help="Generate only one complete subject; default all 56 pairs")
     a=p.parse_args()
     if not re.fullmatch(r"[a-z0-9-]{8,64}",a.release_id):p.error("Invalid release ID")
     if a.upload_hold and (os.environ.get("CIKGULAJU_KSSR_HOLD_UPLOAD_OK")!="YES" or os.environ.get("CIKGULAJU_KSSR_HOLD_TRUSTED_HOST")!="YES" or os.environ.get("GITHUB_ACTIONS")):p.error("Upload approval missing")
     with tempfile.TemporaryDirectory() as tmp:
-        m,objects=build(Path(tmp),a.release_id)
-        print("HOLD LOCAL VERIFIED: 56 pairs, 112 documents",flush=True)
+        m,objects=build(Path(tmp),a.release_id,a.subject)
+        print(f"HOLD LOCAL VERIFIED: {len(m['files'])} pairs, {len(objects)} documents",flush=True)
         if a.upload_hold:
             digest_value=upload_hold(m,objects)
-            print("HOLD PRIVATE VERIFIED: 112 objects, manifest SHA256="+digest_value,flush=True)
+            print(f"HOLD PRIVATE VERIFIED: {len(objects)} objects, manifest SHA256="+digest_value,flush=True)
     # No active manifest or release flag created, even after successful upload.
 if __name__=="__main__":main()
