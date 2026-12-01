@@ -252,9 +252,16 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             rows={**rows,"STANDARD PEMBELAJARAN":compound_display[edit["lesson_id"]]}
         applied.add(edit["lesson_id"])
         phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
+        # Do not append stale topic-generic native BBM (e.g. geometry models
+        # on number lessons). Preserve the exact selected textbook reference.
+        reference=str(state.get("textbook_ref") or "").strip()
+        materials=edit["materials"].strip().rstrip(";")
+        assert materials, ("MISSING_REVIEWED_MATERIALS",edit["lesson_id"])
+        if reference:
+            materials+="; Buku teks (rujukan: "+reference+")"
         return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
                 "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
-                "BAHAN BANTU MENGAJAR":edit["materials"]+"; "+str(rows.get("BAHAN BANTU MENGAJAR","")),
+                "BAHAN BANTU MENGAJAR":materials,
                 "PENTAKSIRAN":edit["activities"][2]}
     runtime._rph_rows=proposed_rows
     # Exact observed code-only strings in four original audit PDFs.
