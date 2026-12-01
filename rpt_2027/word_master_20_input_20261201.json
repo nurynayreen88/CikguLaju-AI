@@ -1,0 +1,325 @@
+{
+  "status": "HOLD",
+  "files": {
+    "matematik:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "a7134bbdf48be463641c324ff2732058412730d792d34bbcc3e177727f668b0d",
+      "docx": {
+        "bytes": 83868,
+        "path": "selective-final-20-20261201/matematik/tahun_2.docx",
+        "sha256": "049a7e7eb7cf41686fbaadd3983de16775411f606eb791d77e1842de3ee9e5d1"
+      },
+      "pdf": {
+        "bytes": 1322900,
+        "path": "selective-final-20-20261201/matematik/tahun_2.pdf",
+        "sha256": "a8f05cf8f564169afc0f437d9c3f6864801b3043e01f1554cc5a6cd64ad50521"
+      },
+      "source_sha256": "d675e0e419d3597ece0c9e3340fcbdb1f787535988a4912fda8f00c90b8bccf6"
+    },
+    "matematik:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "1d2c686428e228cf416f3f57938054468faf3ece7ab275fe4111ca9d35281122",
+      "docx": {
+        "bytes": 86009,
+        "path": "selective-final-20-20261201/matematik/tahun_3.docx",
+        "sha256": "a7a36d6d5282080f88bf4b95240b9a218ceaf48f4a1bd6dda6d06bd3dbbdc510"
+      },
+      "pdf": {
+        "bytes": 1324741,
+        "path": "selective-final-20-20261201/matematik/tahun_3.pdf",
+        "sha256": "d30dca0f64f359664d8e8649512e589658c157a66514b07654b6fed8d1a02dca"
+      },
+      "source_sha256": "07a383d5c1f2560093f808affc9770081cb539d026230918d22623fcef0bd88b"
+    },
+    "sains:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "a865e8cd987f0d2ac30be3ad58800892c55f1bf2ad195f8d96ad65f624c58d1e",
+      "docx": {
+        "bytes": 79294,
+        "path": "selective-final-20-20261201/sains/tahun_2.docx",
+        "sha256": "224fd6d008034f9376b5c149a4531057612482ccf19bf65b10cc8c9c16755d56"
+      },
+      "pdf": {
+        "bytes": 1633819,
+        "path": "selective-final-20-20261201/sains/tahun_2.pdf",
+        "sha256": "96af7ee9e8856cdfa3adfc99de7da16aad31efec59175073c145d3abdcfce72f"
+      },
+      "source_sha256": "0fd06eea9867fa67d2afb898d99a397a74984b578e4f1490be7a3daec16e4386"
+    },
+    "sains:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "d5cbf35d00f747b767979870adb54e72ca28d6633d9dc6d8a1fd3925ccaa2d23",
+      "docx": {
+        "bytes": 79305,
+        "path": "selective-final-20-20261201/sains/tahun_3.docx",
+        "sha256": "52e6227924f9d824d919c3e193a72b7423ecd98dc91475f14d4102076fd3eaf9"
+      },
+      "pdf": {
+        "bytes": 1164496,
+        "path": "selective-final-20-20261201/sains/tahun_3.pdf",
+        "sha256": "1048933d35c9efc4389de46cfa76513f95210e3c7fbcac8de8979e1e3e2fbf90"
+      },
+      "source_sha256": "06cb134948b6ae8e68fc3bc03a2ce5df425df92a9d803dcc05951471d8786fd9"
+    },
+    "sains:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "6ce03f962c6b257d9d138c3896885ffb06e81c8f75f5abbebc03019cf53f8a93",
+      "docx": {
+        "bytes": 79405,
+        "path": "selective-final-20-20261201/sains/tahun_4.docx",
+        "sha256": "1c16dc2bf5e697964536d6fb2f3d49456fe8dcebaf811418b4626d48c999673a"
+      },
+      "pdf": {
+        "bytes": 1164307,
+        "path": "selective-final-20-20261201/sains/tahun_4.pdf",
+        "sha256": "86b57578d38d6f174241eee3a58b987ec35fe020235eb9b1de696ae638cdc792"
+      },
+      "source_sha256": "05fb79906df3b0c27df77f0c747265980137440382b6b3c22c66c0e689115efa"
+    },
+    "bahasa_melayu:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "6e79df3f017b20f688eb438955ff5c0f7f294e6b5324f506368937ddf74b79a7",
+      "docx": {
+        "bytes": 91998,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_2.docx",
+        "sha256": "e900b5c718b55504a396d26148786c4130673e0e236db0cf00ff652f64793e34"
+      },
+      "pdf": {
+        "bytes": 1202750,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_2.pdf",
+        "sha256": "c61e5663aa590d4c6266038a4945c70de5881ae10fd2304c4c1214c8581fd6ab"
+      },
+      "source_sha256": "fbaa1d1c81b2feffc1150957c3d3a49c614871ad16440cc6d7bec1798fe5cbbd"
+    },
+    "bahasa_melayu:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "630f1f255f623173b1aad25ea0d6ac1771c52a4e8b3642be5ba1f4dc88af0e75",
+      "docx": {
+        "bytes": 95201,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_3.docx",
+        "sha256": "f9b68c2cb190305c6bddb0f54770d4a05f5644b6083b23ce7ef1ea781ec1cb00"
+      },
+      "pdf": {
+        "bytes": 1215669,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_3.pdf",
+        "sha256": "57ac64d0079f57494a3a0622263202f0290b8c3e4e98c4d75c53a04780f4c605"
+      },
+      "source_sha256": "98db51ca3f37a7be29fa379c6d670061753884517acd2abd9a40a21283552756"
+    },
+    "bahasa_melayu:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "247e44062faddefe4b2505d73918a6fb0ed7104bb0f22ab5f2610ee3e1cd7534",
+      "docx": {
+        "bytes": 91998,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_4.docx",
+        "sha256": "c9f15164bf62f530ac1be1b8df2ace9fefc6ca9ba83c0ee980b04f63c70bd21e"
+      },
+      "pdf": {
+        "bytes": 1206053,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_4.pdf",
+        "sha256": "925f2ec6672bd2cef6a6b72c8879ff5627418748d7e6a551021e251e10ed2b11"
+      },
+      "source_sha256": "eb231841184177fa27a14f60fd4e2c4d0caf2cb0a15ebf674129e802d38d0c6f"
+    },
+    "bahasa_melayu:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "efe2f839cbb4541772d22ed74730f70954d04a5679b279ca60a53389c7af3792",
+      "docx": {
+        "bytes": 93516,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_5.docx",
+        "sha256": "c5f157e6d3c437e5f2bf6c25ab6e5300ebd05fac97606136a1dea949750205de"
+      },
+      "pdf": {
+        "bytes": 1208437,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_5.pdf",
+        "sha256": "ebf44737c86796996e29bda4080ede852086d6b935754e414af39165368a42f3"
+      },
+      "source_sha256": "fbe90a74a6b8768e75215b189de93805decb3aa9f739caae3e0b450e79a0b11e"
+    },
+    "bahasa_melayu:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "2879e8286793be15621addf3ec8603f138828f149646a480135aa9058f8ab8b7",
+      "docx": {
+        "bytes": 94529,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_6.docx",
+        "sha256": "6fc0b1cc26ccafef0ec3025f6cd3e236712150180fd9ef77ff54cd920c02cd29"
+      },
+      "pdf": {
+        "bytes": 1210472,
+        "path": "selective-final-20-20261201/bahasa_melayu/tahun_6.pdf",
+        "sha256": "83e9a3eebd09558dfbedf472b66190981ed43ef27b7088a4aef5694bcaa8120f"
+      },
+      "source_sha256": "480e8b4f47a807e1d3b1870b5cf224283b77171455a2f033d4fca9d9dea18da2"
+    },
+    "pjpk:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "d6fb05992a3e2ba90ba7c7613d459c090e0296ff76afd2b67c092e8758ac9f6b",
+      "docx": {
+        "bytes": 88998,
+        "path": "selective-final-20-20261201/pjpk/tahun_2.docx",
+        "sha256": "0741f1df7f80e264936782b66fa531ddaa38fa61641bb41dd3ab4242c16f2364"
+      },
+      "pdf": {
+        "bytes": 1189319,
+        "path": "selective-final-20-20261201/pjpk/tahun_2.pdf",
+        "sha256": "073f8a568665f4cf4764075e473754f903df8904592594aa998fb2029b936040"
+      },
+      "source_sha256": "6b4896600a55b9c6ef9e759eafc5243c16fea7da1b30a7857b0d2ff447015705"
+    },
+    "pjpk:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "86cf904eed95b3a7ec2ebeff66a7d3918790174300fc337d770669290c6792ca",
+      "docx": {
+        "bytes": 95413,
+        "path": "selective-final-20-20261201/pjpk/tahun_3.docx",
+        "sha256": "e97bbb0f7bcf70eb492c432fccf81202ac32b380af49e056914866962e152a9b"
+      },
+      "pdf": {
+        "bytes": 1213825,
+        "path": "selective-final-20-20261201/pjpk/tahun_3.pdf",
+        "sha256": "3d46ca8cb340d261ff6831ea29d338df56ff3d682d9a9d099999228f275d1f2b"
+      },
+      "source_sha256": "33aa07b8347a15aae8955d2151c046eeb9c77b5f34014e6ff597258d68e45be3"
+    },
+    "pjpk:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "e5469f1d4519ec160c1a3450de5c0cc6dfaee116ea18fd080405aba7c315a7a1",
+      "docx": {
+        "bytes": 89508,
+        "path": "selective-final-20-20261201/pjpk/tahun_4.docx",
+        "sha256": "ad91cb250b76acf2940b3cb3b511b347f26719a3775b6814c664b56b5ff8fe6e"
+      },
+      "pdf": {
+        "bytes": 1191335,
+        "path": "selective-final-20-20261201/pjpk/tahun_4.pdf",
+        "sha256": "a47d696e19dbf8b91ba9e755fa959a7cad019be01b99b4356966da4dcc2607f1"
+      },
+      "source_sha256": "4d635dcc07f8ddb85723390a5f3c6d42142965c070205aead0ff788afa388504"
+    },
+    "pjpk:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "6e445b45bc292aee3684bb034ef368a883f42ab1db64956a8aa6ae84810d7cbd",
+      "docx": {
+        "bytes": 88365,
+        "path": "selective-final-20-20261201/pjpk/tahun_5.docx",
+        "sha256": "26b8e60e78f746400110e0139ac4cdcfd05fc34760c89d7c229fc90d65732376"
+      },
+      "pdf": {
+        "bytes": 1186035,
+        "path": "selective-final-20-20261201/pjpk/tahun_5.pdf",
+        "sha256": "416f676f71b7478c30a3bf5649657cee474b8a1a1316f4eaedc7b1c9565bfb33"
+      },
+      "source_sha256": "2a3d3a905f19001e3ddbe15a79dbd876be3e9e4298f6ab4602d5a610508386e7"
+    },
+    "pjpk:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "52e47d967f6e03f6a44105886937774eb638a5869215a3e5c888e18a78979e8a",
+      "docx": {
+        "bytes": 89604,
+        "path": "selective-final-20-20261201/pjpk/tahun_6.docx",
+        "sha256": "872f8afa466354b64cad848bc5eadfc63b28e68a20832c4b6a73bbc49bc4fe2b"
+      },
+      "pdf": {
+        "bytes": 1188154,
+        "path": "selective-final-20-20261201/pjpk/tahun_6.pdf",
+        "sha256": "5064de2eaf80dff672b23c3bfdd4186efe0ea39dee83fc1c4052d1a84aa13c0e"
+      },
+      "source_sha256": "df2a8a1bf6276d652c6c924887fbf8e02695a1d67e81eac241f8c513f49fc0d0"
+    },
+    "pendidikan_moral:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "2d2aed65f9aa279950faad0dd7df7104981bbe6a4537f4ba47880039d5a41bf5",
+      "docx": {
+        "bytes": 88200,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_2.docx",
+        "sha256": "4d4808d50701eb7d228ee388779fe3ca0fa502b45ef503532460598fbb6d33c7"
+      },
+      "pdf": {
+        "bytes": 1319156,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_2.pdf",
+        "sha256": "3b180fba9e95c317a1c9126aeac861a64acbadc4d6246e74c8348938c9ddf353"
+      },
+      "source_sha256": "77f60c620a84775eaf946e199da8870c6e0923274ea2b5680aa1fc06a93e272a"
+    },
+    "pendidikan_moral:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "12c536f8078a8b4f7315390da875f8c77fd32bbe568a9b1dc71fcee803579c39",
+      "docx": {
+        "bytes": 87779,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_3.docx",
+        "sha256": "52e33724cf886c4bb0ebe00b3c77c492274a39812b95be15aae58d73dce5235b"
+      },
+      "pdf": {
+        "bytes": 1321973,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_3.pdf",
+        "sha256": "572b8fb916be6e5bd95069d9cc8ae130b3be806ca4909398124f8878336b1948"
+      },
+      "source_sha256": "546a4bb5b25a5c84f5db5006697bd8af22e8765dc8cf1e0561cf5481f4506cb4"
+    },
+    "pendidikan_moral:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "c7acf83b29d6a7c89a33593d84a5b416a90825a38bbbc5667e39bc52fb97fc24",
+      "docx": {
+        "bytes": 87652,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_4.docx",
+        "sha256": "5986d6e4a9b901fd9839415d05bce633bb264d43e3b7e133099fe8bbc944938e"
+      },
+      "pdf": {
+        "bytes": 1324102,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_4.pdf",
+        "sha256": "efcada138f799e88ef11aab47411843d28ecc8c10154d35a4b96a3819cbb000b"
+      },
+      "source_sha256": "485c98504de7a24c8f82194713db1c8c5686bf22b2a0e7f9e905655d7459ca03"
+    },
+    "pendidikan_moral:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "7c056507a623d6b33e8d6ff8c1a83aaf5f2f00ec4161e07866e441410e5dcb54",
+      "docx": {
+        "bytes": 88260,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_5.docx",
+        "sha256": "2153102e02e52a3f1921b089145867a289e80d5283305f72e85f7511b881b064"
+      },
+      "pdf": {
+        "bytes": 1324142,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_5.pdf",
+        "sha256": "3d2b30d1131c85c3be9a03df74bfc2c46eeb15fa1a949b62b80ba7228c24b9d3"
+      },
+      "source_sha256": "b06700f5a39576638fbc490a8a351efbcf2cc62022f09e1299ce751a4d04c1a6"
+    },
+    "pendidikan_moral:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "ae7a71fcb2f3a6f685b1e9a89c9927e2fcb7b26c5a9f9339fd5f85f6586c2aca",
+      "docx": {
+        "bytes": 88417,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_6.docx",
+        "sha256": "68f3f90bb8247672cf9091a1ca04c8553c0c8d7327dcad35dcfd54f7e805ee75"
+      },
+      "pdf": {
+        "bytes": 1323306,
+        "path": "selective-final-20-20261201/pendidikan_moral/tahun_6.pdf",
+        "sha256": "fb4ceffa1554417cd9c633fbb88ed4c88c4a453c0e644cb5116dd056c7304812"
+      },
+      "source_sha256": "8ef07730b1d50e8f36e61497b3b87ddb6a833a7bbf04f1d540f05f460ea4294d"
+    }
+  }
+}
