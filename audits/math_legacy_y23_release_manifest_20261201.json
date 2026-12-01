@@ -1,0 +1,44 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "scope": "KSSR SK legacy Matematik ordinary RPH Tahun 2–3 only; exclude DPK, 5P and all other subjects",
+  "source_pin": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "compared_native_live_pin": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
+  "candidate_head": "5aa7ce636f40fbbce5080e7a11d548e5d9bbc11e",
+  "expected": {
+    "year2": 111,
+    "year3": 111,
+    "content_revisions": 89,
+    "source_mappings": 5
+  },
+  "compatibility_evidence": {
+    "run_id": 46563446912,
+    "mode": "separate year installations",
+    "technical_pass": 444
+  },
+  "combined_evidence": {
+    "run_id": 46563655530,
+    "mode": "combined installation",
+    "status": "PENDING_FINAL_VERIFICATION"
+  },
+  "candidate_git_blobs": {
+    "web/math_legacy_y23_candidate_runtime.py": "d76e722ae72393039b9486c6d08dae01b31fd34d",
+    "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
+    "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
+    "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
+    "audits/math_legacy_y2_ordinary_batch04_20261201.json": "391fa84a0cf8d79a25a7237cfda7168162bd2293",
+    "audits/math_legacy_y3_ordinary_batch01_20261201.json": "2a6d5bec94b0fd4a5d18fe5b7688a70b3a35808f",
+    "audits/math_legacy_y3_ordinary_batch02_20261201.json": "ca20bd606e0e1d18e7dad7f7f4d23573744707d8",
+    "audits/math_legacy_y23_pdf_subclause_content_followup_20261201.json": "3a86a8484b08514ddd7f46f9758633f1940af27b",
+    "audits/math_legacy_y2_jisim_source_mapping_20261201.json": "762aa155f74f50c7aaf42c9325d617659df1a7a8"
+  },
+  "release_conditions": {
+    "combined_qa": false,
+    "academic_review": false,
+    "visual_review_complete": false,
+    "persistent_mapping_or_reviewed_runtime_installation": false,
+    "native_authenticated_review": false,
+    "current_web_native_heads_rechecked": false
+  },
+  "note": "No production activation. A new explicit release decision must bind verified source and candidate blobs, current deployed engine, complete QA and approval. Do not treat separate-year compatibility evidence as combined integration approval."
+}
