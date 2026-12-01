@@ -1,5 +1,5 @@
 {
-  "status": "HOLD_FOR_VISUAL_REVIEW",
+  "status": "MACHINE_VERIFIED_HOLD_VISUAL",
   "run_id": 46619564865,
   "policy": "Preserve original PDF unless fewer pages AND fewer flagged nonfinal pages; verify content and review residual space; Word candidate only; no publication",
   "records": [
@@ -92,12 +92,30 @@
       "source_word_flags": 75,
       "lesson_count": 117,
       "status": "CANDIDATE_REVIEW_REQUIRED",
-      "candidate_word_pages": 33,
-      "candidate_flags": 16,
+      "candidate_word_pages": 32,
+      "candidate_flags": 14,
       "mode": "measure",
-      "limit": 535,
+      "limit": 545,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "matematik",
+        "year": 2,
+        "baseline": [
+          33,
+          16,
+          2917.5,
+          535
+        ],
+        "best": [
+          32,
+          14,
+          2516.9,
+          545
+        ],
+        "improved": true,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "matematik",
@@ -113,7 +131,25 @@
       "mode": "measure",
       "limit": 535,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "matematik",
+        "year": 3,
+        "baseline": [
+          35,
+          21,
+          3708.2,
+          535
+        ],
+        "best": [
+          35,
+          21,
+          3708.2,
+          535
+        ],
+        "improved": false,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "pendidikan_moral",
@@ -125,11 +161,29 @@
       "lesson_count": 96,
       "status": "CANDIDATE_REVIEW_REQUIRED",
       "candidate_word_pages": 25,
-      "candidate_flags": 12,
+      "candidate_flags": 11,
       "mode": "measure",
-      "limit": 535,
+      "limit": 545,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "pendidikan_moral",
+        "year": 2,
+        "baseline": [
+          25,
+          12,
+          2191,
+          535
+        ],
+        "best": [
+          25,
+          11,
+          1956.5,
+          545
+        ],
+        "improved": true,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "pendidikan_moral",
@@ -140,12 +194,30 @@
       "source_word_flags": 53,
       "lesson_count": 96,
       "status": "CANDIDATE_REVIEW_REQUIRED",
-      "candidate_word_pages": 26,
-      "candidate_flags": 13,
+      "candidate_word_pages": 24,
+      "candidate_flags": 8,
       "mode": "measure",
-      "limit": 535,
+      "limit": 545,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "pendidikan_moral",
+        "year": 3,
+        "baseline": [
+          26,
+          13,
+          2437.4,
+          535
+        ],
+        "best": [
+          24,
+          8,
+          1381.7,
+          545
+        ],
+        "improved": true,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "pendidikan_moral",
@@ -156,12 +228,30 @@
       "source_word_flags": 53,
       "lesson_count": 96,
       "status": "CANDIDATE_REVIEW_REQUIRED",
-      "candidate_word_pages": 25,
-      "candidate_flags": 10,
+      "candidate_word_pages": 24,
+      "candidate_flags": 8,
       "mode": "measure",
-      "limit": 535,
+      "limit": 545,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "pendidikan_moral",
+        "year": 4,
+        "baseline": [
+          25,
+          10,
+          1850.5,
+          535
+        ],
+        "best": [
+          24,
+          8,
+          1383.7,
+          545
+        ],
+        "improved": true,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "pendidikan_moral",
@@ -172,12 +262,30 @@
       "source_word_flags": 52,
       "lesson_count": 96,
       "status": "CANDIDATE_REVIEW_REQUIRED",
-      "candidate_word_pages": 26,
-      "candidate_flags": 13,
+      "candidate_word_pages": 25,
+      "candidate_flags": 10,
       "mode": "measure",
-      "limit": 535,
+      "limit": 545,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "pendidikan_moral",
+        "year": 5,
+        "baseline": [
+          26,
+          13,
+          2415.2,
+          535
+        ],
+        "best": [
+          25,
+          10,
+          1792.1,
+          545
+        ],
+        "improved": true,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "pendidikan_moral",
@@ -193,7 +301,25 @@
       "mode": "measure",
       "limit": 535,
       "word_improvement": true,
-      "pdf_candidate_improvement": false
+      "pdf_candidate_improvement": false,
+      "second_pass": {
+        "subject": "pendidikan_moral",
+        "year": 6,
+        "baseline": [
+          26,
+          12,
+          2243.1,
+          535
+        ],
+        "best": [
+          26,
+          12,
+          2243.1,
+          535
+        ],
+        "improved": false,
+        "status": "HOLD_VISUAL"
+      }
     },
     {
       "subject": "pjpk",
@@ -323,5 +449,6 @@
       "word_improvement": true,
       "pdf_candidate_improvement": true
     }
-  ]
+  ],
+  "second_pass_run_id": 46622287484
 }
