@@ -1,4 +1,4 @@
-name: Approved RBT cover and flexible physical page pilot — continuous table
+name: Approved RBT cover and flexible physical page pilot — continuous table verified syntax
 on:
   push:
     branches: [qa/rpt-approved-cover-layout-rbt-20261201]
@@ -20,4 +20,6 @@ jobs:
           python -m pip install -r requirements.txt
           sudo apt-get update -qq
           sudo apt-get install -y libreoffice-writer fonts-liberation fonts-lato fonts-hosny-amiri
-      - run: python -m tools.qa_rbt_approved_cover_pagination_20261201
+      - run: |
+          python -m py_compile tools/qa_rbt_approved_cover_pagination_20261201.py
+          python -m tools.qa_rbt_approved_cover_pagination_20261201
