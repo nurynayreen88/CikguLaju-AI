@@ -4,7 +4,7 @@
   "scope": "KSSR SK legacy Matematik ordinary RPH Tahun 2–3 only; exclude DPK, 5P and all other subjects",
   "source_pin": "1ca403698362ceddc850b0ac8f0aab758920bd48",
   "compared_native_live_pin": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
-  "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7",
+  "candidate_head": "9881d884a2f747cbdc7a32d80f1c9a71a533e5d0",
   "expected": {
     "year2": 111,
     "year3": 111,
@@ -34,10 +34,12 @@
       15462923386,
       15462894270,
       15462389757
-    ]
+    ],
+    "scope": "PRIOR_CANDIDATE_ONLY",
+    "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7"
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "2e31f5cccf811761c67bccceccf5dfb6967d575d",
+    "web/math_legacy_y23_candidate_runtime.py": "8bc403fe38adb013ede01d31a08e357101afcdb5",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -61,14 +63,14 @@
     "web/math_legacy_y23_premium_header.py": "6084bd52aec09ac6841eaaeadf079db64f9c73c5"
   },
   "release_conditions": {
-    "combined_qa": true,
+    "combined_qa": false,
     "academic_review": false,
     "visual_review_complete": false,
     "persistent_mapping_or_reviewed_runtime_installation": false,
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
-  "note": "Technical QA and confirmed header format pass. Academic approval, full visual review, reviewed native production integration and authenticated download remain open. Do not enable production.",
+  "note": "Prior complete technical QA relates to previous candidate. Twelve new support revisions verified on source native pin only. Current full candidate needs re-test, academic and visual review, authenticated delivery. QA_HOLD remains enforced.",
   "production_snapshot": {
     "web_commit": "5a63a2a60f511304bb1785151df9bda32e8fb31a",
     "web_deploy": "dep-dc779im7bikc73bku9cg",
@@ -119,5 +121,74 @@
       "Word-to-PDF"
     ],
     "run_id": 46600166843
+  },
+  "prior_complete_qa": {
+    "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7",
+    "combined_evidence": {
+      "run_id": 46600166843,
+      "mode": "combined installation with scoped premium header, two pinned native versions",
+      "status": "PASS",
+      "jobs": [
+        142479124019,
+        142479124447,
+        142479124595,
+        142479124610
+      ],
+      "technical_pass": 444,
+      "artifacts": [
+        15463965592,
+        15462923386,
+        15462894270,
+        15462389757
+      ]
+    },
+    "header_evidence": {
+      "status": "PASS",
+      "subject_position": "left",
+      "left_wider": true,
+      "subject_year_emphasis": "bold enlarged",
+      "teacher_fields": [
+        "Kelas",
+        "Tarikh",
+        "Hari",
+        "Masa",
+        "Bilangan Murid"
+      ],
+      "date_test": "2027-02-01 / Isnin",
+      "formats": [
+        "Word",
+        "native PDF",
+        "Word-to-PDF"
+      ],
+      "run_id": 46600166843
+    }
+  },
+  "support_followup": {
+    "status": "PARTIAL_QA_HOLD",
+    "year": 2,
+    "lesson_ids": [
+      "MT2-PDP-001",
+      "MT2-PDP-002",
+      "MT2-PDP-003",
+      "MT2-PDP-004",
+      "MT2-PDP-005",
+      "MT2-PDP-006",
+      "MT2-PDP-007",
+      "MT2-PDP-008",
+      "MT2-PDP-009",
+      "MT2-PDP-010",
+      "MT2-PDP-011",
+      "MT2-PDP-012"
+    ],
+    "artifact_id": 15464667420,
+    "run_id": 46602728775,
+    "native_pin": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+    "year_technical_pass": 111,
+    "checked_docx": 12,
+    "checked_native_pdf": 12,
+    "checked_word_print_pdf": 12,
+    "single_page_pdf": 24,
+    "source_identity_match": 12,
+    "notes": "The twelve revised support fields were re-opened in actual Word, native PDF and Word-to-PDF; EMK, PAK21, remediation and enrichment match in all three paths. Current native job 142487755251 failed without output; no current full-run approval."
   }
 }
