@@ -14,7 +14,7 @@ def token():
         return json.load(r)["value"]
 def main():
     with tempfile.TemporaryDirectory() as temp:
-        manifest,objects=build(Path(temp),"pilot-rbt-20261201")
+        manifest,objects=build(Path(temp),"pilot-rbt-20261201","rbt")
         assert manifest["status"]=="HOLD" and set(manifest["files"])=={"rbt:4","rbt:5","rbt:6"} and len(objects)==6
         jwt=token()
         for rel,path in sorted(objects.items()):
