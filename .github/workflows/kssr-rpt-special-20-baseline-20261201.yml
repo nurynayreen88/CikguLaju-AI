@@ -63,7 +63,8 @@ jobs:
               ;;
             *) exit 1 ;;
           esac
-          export QA_OUT="$out"
+          python -m tools.kssr_rpt_special_20_unified_cover_20261201 --family "$FAMILY" --years $YEARS --baseline "$out" --out "$out/unified"
+          export QA_OUT="$out/unified"
           python - <<'PY'
           import os
           from pathlib import Path
@@ -82,9 +83,9 @@ jobs:
                   assert len(pages)>1
                   assert all(abs(p.rect.width-841.89)<2 and abs(p.rect.height-595.28)<2 for p in pages), stem
                   assert all(p.get_text().strip() for p in pages), stem
-                  print(stem, len(pages), "pages, HOLD; baseline only")
+                  print(stem, len(pages), "pages, HOLD; cover-only QA")
           with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
-              f.write(f"### {os.environ['FAMILY']}: {len(words)}/{len(years)} baseline pairs; HOLD, no release\n")
+              f.write(f"### {os.environ['FAMILY']}: {len(words)}/{len(years)} unified cover pairs; HOLD, no release\n")
           PY
       # Never upload editable RPT binaries to the public repository or public CI artifacts.
-      # This workflow validates the existing source layout; it does not certify a new unified cover.
+      # This workflow validates source layout and cover replacement only; visual and personalization QA remain required.
