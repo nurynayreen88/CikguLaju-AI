@@ -119,9 +119,10 @@
     "2.2.2": {
       "pdf_page": 39,
       "statement": "Mengekspresikan perasaan apabila menyayangi ahli keluarga.",
-      "activity": "Ceritakan perasaan apabila menerima bantuan keluarga.",
+      "activity": "Nyatakan perasaan sendiri selepas menunjukkan kasih sayang kepada ahli keluarga.",
       "content_topic_code": "2.2",
-      "content_topic": "Sayangi Ahli Keluarga"
+      "content_topic": "Sayangi Ahli Keluarga",
+      "prior_activity": "Ceritakan perasaan apabila menerima bantuan keluarga."
     },
     "2.2.3": {
       "pdf_page": 39,
@@ -140,9 +141,10 @@
     "2.3.2": {
       "pdf_page": 39,
       "statement": "Mengekspresikan perasaan apabila menghormati ahli keluarga.",
-      "activity": "Bezakan perasaan apabila disapa dengan sopan.",
+      "activity": "Nyatakan perasaan sendiri selepas menghormati ahli keluarga dalam lakonan.",
       "content_topic_code": "2.3",
-      "content_topic": "Hormati Ahli Keluarga"
+      "content_topic": "Hormati Ahli Keluarga",
+      "prior_activity": "Bezakan perasaan apabila disapa dengan sopan."
     },
     "2.3.3": {
       "pdf_page": 39,
@@ -161,16 +163,18 @@
     "2.4.2": {
       "pdf_page": 39,
       "statement": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
-      "activity": "Gunakan ayat hormat ketika mendengar pengalaman rakan.",
+      "activity": "Secara sukarela, nyatakan perasaan terhadap amalan harian keluarga sendiri; hormati sensitiviti setiap murid.",
       "content_topic_code": "2.4",
-      "content_topic": "Amalan Agama atau Kepercayaan Keluarga"
+      "content_topic": "Amalan Agama atau Kepercayaan Keluarga",
+      "prior_activity": "Gunakan ayat hormat ketika mendengar pengalaman rakan."
     },
     "2.4.3": {
       "pdf_page": 39,
       "statement": "Menunjukkan amalan agama atau kepercayaan keluarga dalam kehidupan harian.",
-      "activity": "Tunjukkan cara menghormati amalan pelbagai keluarga.",
+      "activity": "Tunjukkan secara sukarela contoh amalan harian keluarga sendiri melalui penerangan atau demonstrasi yang sesuai; hormati sensitiviti agama dan kepercayaan.",
       "content_topic_code": "2.4",
-      "content_topic": "Amalan Agama atau Kepercayaan Keluarga"
+      "content_topic": "Amalan Agama atau Kepercayaan Keluarga",
+      "prior_activity": "Tunjukkan cara menghormati amalan pelbagai keluarga."
     },
     "3.1.1": {
       "pdf_page": 44,
@@ -1155,5 +1159,30 @@
       }
     ],
     "remaining": "Review activities, content-topic fidelity, calendar and regenerate combined documents. Not academic release approval."
+  },
+  "activity_alignment_review": {
+    "status": "TARGETED_CORRECTION",
+    "pages": [
+      39
+    ],
+    "affected": {
+      "2.2.2": {
+        "A": 2,
+        "B": 2
+      },
+      "2.3.2": {
+        "A": 2,
+        "B": 2
+      },
+      "2.4.2": {
+        "A": 2,
+        "B": 2
+      },
+      "2.4.3": {
+        "A": 2,
+        "B": 2
+      }
+    },
+    "notes": "Pedagogical examples corrected to cover the intended learning standard. Calendar and full statements unchanged."
   }
 }
