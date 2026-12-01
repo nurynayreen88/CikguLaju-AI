@@ -29,6 +29,7 @@ from web import rpt_kssr_bm_private_storage as private_bm_word
 from web import rpt_native_word_batch as native_word
 from web import rpt_compact_pdf as compact_pdf
 from web import rpt_kssr_unified_private_candidate as unified_private
+from web import rpt_word_master_release_gate as word_master_gate
 from web.english_rpt_2027_http import _account, _has_paid_access, integrated_pdf_path
 from rpt_2027.dlp.documents import PUBLISHED_YEARS, SUBJECTS as DLP_SUBJECTS, document_path
 from rpt_2027.matematik import sk_documents as matematik_sk
@@ -206,9 +207,9 @@ def _approved_sk_science_file(subject, year, root):
 
 def _unified_entry(subject,year,root):
     # Off by default: no effect on legacy routes or catalogs.
-    if not unified_private.enabled() or f"{subject}:{year}" not in unified_private.KEYS:
+    if (not unified_private.enabled() and not word_master_gate.ready()) or f"{subject}:{year}" not in unified_private.KEYS:
         return None
-    if unified_private.manifest(root,subject) is None:
+    if unified_private.manifest(root,subject) is None and not word_master_gate.ready():
         return None
     if subject=="english":
         _,source_sha=_integrated_english_file(subject,year,root)
@@ -223,9 +224,11 @@ def _unified_entry(subject,year,root):
         if path is None:return None
         try:source_sha=hashlib.sha256(path.read_bytes()).hexdigest()
         except OSError:return None
+    approved=(subject=="matematik" and year in matematik_sk.DIGESTS) or (subject=="sains" and year in native_word.APPROVED_SCIENCE_PINS)
+    master=word_master_gate.entry(subject,year,source_sha,"TERSEDIA" if approved else "DRAF",root)
+    if master is not None:return master
     e=unified_private.entry(subject,year,source_sha,root=root)
     if e is None:return None
-    approved=(subject=="matematik" and year in matematik_sk.DIGESTS) or (subject=="sains" and year in native_word.APPROVED_SCIENCE_PINS)
     if e["academic_status"]!=("TERSEDIA" if approved else "DRAF"):return None
     return e
 
@@ -242,15 +245,21 @@ def _unified_response(subject,year,fmt,account,root,entry):
     from web.kp2027_year1_rpt_personalize import _identity_fields
     try:
         config=_config()
-        raw,e=unified_private.fetch(subject,year,fmt,entry["source_sha256"],account,config,root=root)
-        output=raw
         fields=("", "", "", None)
+        identity={}
         if paid:
             uid=account.get("telegram_user_id")
             if type(uid) is not int or uid<1:raise ValueError("Invalid account")
             identity=school_identity(config,uid,allow_teacher_only=True) or {}
             fields=_identity_fields(identity)
-            if any(fields):
+        if entry.get("pdf_derivation")=="direct-word-render":
+            e=entry
+            output=word_master_gate.output(e,fmt,account,config,identity)
+            raw=output if not any(fields) else None
+        else:
+            raw,e=unified_private.fetch(subject,year,fmt,entry["source_sha256"],account,config,root=root)
+            output=raw
+            if paid and any(fields):
                 if fmt=="pdf":
                     output=cover_pdf(raw,identity)
                 else:
