@@ -3457,7 +3457,7 @@ function rptKP2027DownloadName(entry,fmt){
  if(revised)return "RPT_KP2027_T1_"+revised+"_AB_GABUNGAN_SEMAKAN."+fmt;
  const code={matematik:"MATH",bahasa_melayu:"BM_SK",
              alam_dan_manusia:"ALAM"}[entry.item.code];
- return code?"CIKGULAJU_RPT_KP2027_T1_"+code+"_KUMPULAN_AB_GABUNGAN_2027."+fmt:null;
+ return code?"RPT_KP2027_T1_"+code+"_KUMPULAN_AB_GABUNGAN_2027."+fmt:null;
 }
 function rptCanDownload(entry){
  if(!entry)return false;
