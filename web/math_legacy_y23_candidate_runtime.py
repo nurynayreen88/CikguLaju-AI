@@ -1811,8 +1811,9 @@ def parse_standard_codes(value):
 
 def rehearse_source_mapping(path, runtime, records, target_year):
     """Apply checked mappings in memory without altering the source database."""
-    from web.telegram_verified_sequence_rph_bridge import _source
     import copy
+    original_reader=runtime._sm2542_rows
+    scope=(f"Tahun {target_year}","Matematik")
     def db_digest():
         h=hashlib.sha256()
         with path.open("rb") as f:
@@ -1820,9 +1821,8 @@ def rehearse_source_mapping(path, runtime, records, target_year):
                 h.update(block)
         return h.hexdigest()
     original_db_hash=db_digest()
-    before, units_before=_source(runtime,target_year,"MATH")
-    before=copy.deepcopy(before)
-    units_before=copy.deepcopy(units_before)
+    before=copy.deepcopy(original_reader(*scope))
+    units_before=copy.deepcopy(runtime._sm2542_unique_units(before))
     ids={r["lesson_id"] for r in records}
     expected={2:{"MT2-PDP-003","MT2-PDP-012","MT2-PDP-088","MT2-PDP-089","MT2-PDP-096"},3:{"MT3-PDP-001","MT3-PDP-002","MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
     assert ids==expected and len(records)==len(expected)
@@ -1841,7 +1841,6 @@ def rehearse_source_mapping(path, runtime, records, target_year):
     # Actual pinned runtime generates these IDs from its catalogue. Raw DB
     # rows did not match the proposed identities, so do not write SQL or
     # imply that a persistent correction has been made.
-    original_reader=runtime._sm2542_rows
     def reader(year,subject,*args,**kwargs):
         original=original_reader(year,subject,*args,**kwargs)
         if (year,subject)!=(f"Tahun {target_year}","Matematik"):
@@ -1863,8 +1862,8 @@ def rehearse_source_mapping(path, runtime, records, target_year):
             assert {k for k in set(row)|set(revised) if row.get(k)!=revised.get(k)}<={"pdp_title","sp_code","sp_text","sk_code","sk_text"}
             result.append(revised)
         return result
-    runtime._sm2542_rows=reader
-    after,units_after=_source(runtime,target_year,"MATH")
+    after=reader(*scope)
+    units_after=runtime._sm2542_unique_units(after)
     assert units_after==units_before and len(after)==len(before)
     assert [r.get("pdp_sequence_code") for r in before]==[r.get("pdp_sequence_code") for r in after]
     assert [r for r in before if r.get("pdp_sequence_code") not in ids]==[r for r in after if r.get("pdp_sequence_code") not in ids]
@@ -1873,6 +1872,7 @@ def rehearse_source_mapping(path, runtime, records, target_year):
     assert original_reader(f"Tahun {target_year}","Matematik")==before
     assert db_digest()==original_db_hash, "SOURCE_DB_CHANGED"
     print("SOURCE_MAPPING_QA_READER_OVERLAY_VERIFIED",target_year,json.dumps(sorted(ids)),flush=True)
+    runtime._math_sk_y2_rph_rows=reader
     return sorted(ids)
 
 
@@ -2125,7 +2125,7 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
             if not state.get("quick_material_flow"):
                 return rows
             pairs=[
-                row for row in runtime._sm2542_rows(state["year"],state["subject"])
+                row for row in runtime._math_sk_y2_rph_rows(state["year"],state["subject"])
                 if row.get("pdp_sequence_code")==code and row.get("pdp_title")==state.get("pdp_title")
             ]
             for kind in ("sk","sp"):
@@ -2209,18 +2209,52 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
     return revisions, applied, mass_records
 
 
+
+def math_year2_rph_document_input(runtime, state, text):
+    """Resolve corrected selections when a teacher requests the RPH file."""
+    if state.get("_rph_verified_display_standard_pairs") or not state.get("quick_material_flow"):
+        return state, text
+    lesson=state.get("pdp_sequence_code")
+    original=[
+        row for row in runtime._sm2542_rows("Tahun 2","Matematik")
+        if row.get("pdp_sequence_code")==lesson
+    ]
+    corrected=[
+        row for row in runtime._math_sk_y2_rph_rows("Tahun 2","Matematik")
+        if row.get("pdp_sequence_code")==lesson
+    ]
+    if not original or original==corrected:
+        return state, text
+    if state.get("pdp_title")!=original[0].get("pdp_title"):
+        return state, text
+    for kind in ("sk","sp"):
+        selected=set().union(*(parse_standard_codes(value)
+            for value in state.get("grouped_"+kind+"_codes",[])))
+        expected=set().union(*(parse_standard_codes(row.get(kind+"_code"))
+            for row in original))
+        if not selected or selected!=expected:
+            return state, text
+    reviewed=dict(state)
+    title=corrected[0]["pdp_title"]
+    reviewed.update(pdp_title=title, subtopic=title, rpt_topic=title,
+                    _rph_verified_display_standard_pairs=corrected)
+    runtime._commit_multi_sp(reviewed, corrected)
+    return reviewed, runtime._local_rph_text(reviewed)
+
 MAPPING_REVIEW = "audits/math_legacy_y2_mapping_review_20261201.json"
 
 
 def install_year2_candidate(runtime, root, path):
     """Apply the reviewed Year 2 mappings through the native catalogue reader."""
     year = 2
-    hooks = ("_sm2542_rows", "_rph_rows", "_dedup_standard_lines_v25216")
-    originals = {name: getattr(runtime, name) for name in hooks}
+    hooks = ("_rph_rows", "_dedup_standard_lines_v25216", "_math_sk_y2_rph_rows")
+    originals = {name: getattr(runtime, name, None) for name in hooks}
     from copy import deepcopy
     controls = (("Tahun 3", "Matematik"), ("Tahun 4", "Matematik"), ("Tahun 2", "Sains"))
     try:
-        before = {key: deepcopy(originals["_sm2542_rows"](*key)) for key in controls}
+        reader = runtime._sm2542_rows
+        before = {key: deepcopy(reader(*key)) for key in controls}
+        worksheets = deepcopy(reader("Tahun 2", "Matematik"))
         revisions, applied, mappings = prepare_private_candidate(runtime, year, root, private_qa=True)
         review = json.loads((root / MAPPING_REVIEW).read_text(encoding="utf-8"))
         actual = {
@@ -2240,6 +2274,8 @@ def install_year2_candidate(runtime, root, path):
         for key, previous in before.items():
             if runtime._sm2542_rows(*key) != previous:
                 raise ValueError(f"Unexpected catalogue change for {key}")
+        if reader("Tahun 2", "Matematik") != worksheets:
+            raise ValueError("Year 2 worksheet catalogue changed")
         return revisions, applied, mappings, reviewed_ids
     except Exception:
         for name, original in originals.items():

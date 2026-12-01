@@ -140,7 +140,7 @@ def emphasize_pdf_header(data):
     out=BytesIO(); writer.write(out)
     return out.getvalue()
 
-def install_private_header(runtime, *, private_qa=False):
+def install_private_header(runtime, *, private_qa=False, prepare_input=None):
     """Explicit staging-only install, with exact target guard and rollback."""
     if private_qa is not True:
         raise ValueError("Private QA only")
@@ -150,14 +150,15 @@ def install_private_header(runtime, *, private_qa=False):
     originals={name:getattr(runtime,name) for name in ("create_word_file","create_pdf_file")}
     def wrap(original,transform):
         @wraps(original)
-        def scoped(state,*args,**kwargs):
-            result=original(state,*args,**kwargs)
+        def scoped(state,ai_text,cid):
             if state.get("task")!="rph" or state.get("subject")!="Matematik" or state.get("year")!="Tahun 2":
-                return result
-            year=int(state["year"][-1])
+                return original(state,ai_text,cid)
             key=state.get("pdp_sequence_code")
-            if key not in {f"MT{year}-PDP-{n:03d}" for n in range(1,112)}:
-                return result
+            if key not in {f"MT2-PDP-{n:03d}" for n in range(1,112)}:
+                return original(state,ai_text,cid)
+            if prepare_input is not None:
+                state,ai_text=prepare_input(runtime,state,ai_text)
+            result=original(state,ai_text,cid)
             path=Path(result)
             try:
                 updated=transform(path.read_bytes())

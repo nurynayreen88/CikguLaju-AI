@@ -54,12 +54,14 @@ def _science_textbook_pages(year, code, rows):
     return SCIENCE_TEXTBOOK_PAGES.get(year, {}).get(sp)
 
 
-def _source(runtime, year, subject):
+def _source(runtime, year, subject, *, for_rph=True):
     if type(year) is not int or not 1 <= year <= 6 or subject not in SUBJECTS:
         raise ValueError("Invalid subject/year")
     if not getattr(runtime, "CIKGULAJU_DB_V2600_ACTIVE", False):
         raise SourceUnavailable("Main Telegram curriculum inactive")
     rows_reader = getattr(runtime, "_sm2542_rows", None)
+    if for_rph and (year, subject) == (2, "MATH"):
+        rows_reader = getattr(runtime, "_math_sk_y2_rph_rows", None) or rows_reader
     units_reader = getattr(runtime, "_sm2542_unique_units", None)
     if not callable(rows_reader) or not callable(units_reader):
         raise SourceUnavailable("Telegram PdP sequence unavailable")
@@ -137,11 +139,11 @@ def _available_groups(rows, unit, year, subject):
     return groups
 
 
-def _resolve(runtime, year, subject, unit_token, pdp_code=None):
+def _resolve(runtime, year, subject, unit_token, pdp_code=None, *, for_rph=True):
     if (not isinstance(unit_token, str)
             or not re.fullmatch(r"u[a-f0-9]{24}", unit_token)):
         raise ValueError("Invalid unit token")
-    rows, units = _source(runtime, year, subject)
+    rows, units = _source(runtime, year, subject, for_rph=for_rph)
     matched = [item for item in _unit_catalog(units) if item["value"] == unit_token]
     if len(matched) != 1:
         raise SourceUnavailable("Unit not verified by Telegram")
@@ -343,7 +345,7 @@ def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v
                     url_prefix == "/internal/rph/v1/matematik-sk-2027" and year in (4, 5, 6))):
                 raise ValueError("Worksheet scope not approved")
             token = request.args["lesson"]
-            unit, rows, mapped = _resolve(runtime, year, sub, request.args["unit"], token)
+            unit, rows, mapped = _resolve(runtime, year, sub, request.args["unit"], token, for_rph=False)
             titles = {str(row.get("pdp_title") or "").strip() for row in rows}
             if len(titles) != 1 or not next(iter(titles)):
                 raise SourceUnavailable("Ambiguous PdP title")

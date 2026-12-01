@@ -15,7 +15,7 @@ CONDITIONS=("combined_qa","academic_review","visual_review_complete",
             "persistent_mapping_or_reviewed_runtime_installation",
             "native_authenticated_review","current_web_native_heads_rechecked")
 EXPECTED={"year2":111,"year2_revisions":109,"source_mappings":5}
-HOOKS=("_sm2542_rows","_rph_rows","_dedup_standard_lines_v25216",
+HOOKS=("_math_sk_y2_rph_rows","_rph_rows","_dedup_standard_lines_v25216",
        "create_word_file","create_pdf_file")
 
 def reviewed_manifest(root, env):
@@ -48,13 +48,14 @@ def reviewed_manifest(root, env):
         "tools/audit_math_legacy_y23_20261130.py",
         "web/math_legacy_y23_candidate_runtime.py",
         "web/math_legacy_y23_premium_header.py",
+        "web/telegram_verified_sequence_rph_bridge.py",
     }
     if set(blobs)!=expected_paths:
         raise ValueError("Math legacy candidate files incomplete")
     for name,expected in blobs.items():
         if not (name.startswith("audits/math_legacy_") or name in {
             "web/math_legacy_y23_candidate_runtime.py","web/math_legacy_y23_premium_header.py",
-            "tools/audit_math_legacy_y23_20261130.py"}):
+            "tools/audit_math_legacy_y23_20261130.py","web/telegram_verified_sequence_rph_bridge.py"}):
             raise ValueError("Unexpected Math legacy release path")
         candidate=(root/name).resolve()
         if not candidate.is_relative_to(root.resolve()):
@@ -78,12 +79,12 @@ def install(runtime, *, root=None, environ=None):
     path=Path(runtime.DB_PATH)
     if not path.is_file():
         raise ValueError("Math legacy master DB unavailable")
-    from web.math_legacy_y23_candidate_runtime import install_year2_candidate
+    from web.math_legacy_y23_candidate_runtime import install_year2_candidate, math_year2_rph_document_input
     from web.math_legacy_y23_premium_header import install_private_header
-    original={name:getattr(runtime,name) for name in HOOKS}
+    original={name:getattr(runtime,name,None) for name in HOOKS}
     try:
         install_year2_candidate(runtime,root,path)
-        install_private_header(runtime,private_qa=True)
+        install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input)
     except Exception:
         for name,fn in original.items():
             setattr(runtime,name,fn)

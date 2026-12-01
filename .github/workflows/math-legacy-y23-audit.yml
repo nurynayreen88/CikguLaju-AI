@@ -4,6 +4,7 @@ on:
     paths:
       - 'tools/audit_math_legacy_y23_20261130.py'
       - 'web/math_legacy_y23_candidate_runtime.py'
+      - 'web/telegram_verified_sequence_rph_bridge.py'
       - 'audits/math_legacy_y*_2026*.json'
       - '.github/workflows/math-legacy-y23-audit.yml'
 permissions:

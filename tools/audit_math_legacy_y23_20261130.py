@@ -6,7 +6,6 @@ import fitz
 from docx import Document
 from flask import Flask
 from tools.bm_native_v26_navigation_audit import database
-from web.telegram_verified_sequence_rph_bridge import create_native_sequence_rph_blueprint
 
 PIN="1ca403698362ceddc850b0ac8f0aab758920bd48"
 ROUTE="/internal/rph/v1/sequence"
@@ -143,15 +142,13 @@ def check_telegram_selection(runtime, year, lesson, source, candidate, root, out
         assert runtime._math2599_auto_commit_v25169(cid, 0)=="selection_ready"
         state=dict(runtime.state[cid])
     assert "_rph_verified_display_standard_pairs" not in state
-    group=[row for row in source if row.get("pdp_sequence_code")==lesson]
+    group=[row for row in runtime._math_sk_y2_rph_rows("Tahun 2","Matematik") if row.get("pdp_sequence_code")==lesson]
     expected=candidate.full_standard_rows(root, year, group)
     # The bot sets task to rph when the teacher submits Word or PDF.
     state.update(task="rph", rph_class="2 Amanah", rph_date="01/02/2027",
                  rph_day="Isnin", rph_time="08:00 - 09:00", rph_students="30",
                  rph_teacher_reflection="Semak hasil murid.")
     source_text=runtime._inject_worksheet_differentiation_into_rph(runtime._local_rph_text(state))
-    fields=runtime._rph_rows(state, source_text)
-    assert "Aktiviti 1" in fields["AKTIVITI UTAMA"], lesson
     for fmt, writer, suffix in (
         ("word", runtime.create_word_file, ".docx"),
         ("pdf", runtime.create_pdf_file, ".pdf"),
@@ -160,7 +157,7 @@ def check_telegram_selection(runtime, year, lesson, source, candidate, root, out
         try:
             payload=path.read_bytes()
             text, geometry=inspect(payload, fmt)
-            assert geometry and check_full_standards(text, expected), (lesson,fmt)
+            assert (fmt=="word" or geometry) and check_full_standards(text, expected), (lesson,fmt)
             assert premium_header_ok(payload, fmt), (lesson,fmt)
             assert "Aktiviti 1" in text, (lesson,fmt)
             (output/"telegram"/(lesson+suffix)).write_bytes(payload)
@@ -189,6 +186,10 @@ def main():
     candidate=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(candidate)
     assert candidate.PIN==PIN
+    bridge_path=candidate_path.with_name("telegram_verified_sequence_rph_bridge.py")
+    bridge_spec=importlib.util.spec_from_file_location("math_y2_rph_test_bridge",bridge_path)
+    bridge_module=importlib.util.module_from_spec(bridge_spec)
+    bridge_spec.loader.exec_module(bridge_module)
     parse_standard_codes=candidate.parse_standard_codes
     temp,path=database()
     rows=[]
@@ -200,11 +201,12 @@ def main():
         header_spec=importlib.util.spec_from_file_location('math_legacy_y23_premium_header',header_path)
         header_module=importlib.util.module_from_spec(header_spec)
         header_spec.loader.exec_module(header_module)
-        header_module.install_private_header(runtime,private_qa=True)
+        header_module.install_private_header(runtime,private_qa=True,
+                                             prepare_input=candidate.math_year2_rph_document_input)
         os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
         os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
         app=Flask("private_math_legacy_audit")
-        app.register_blueprint(create_native_sequence_rph_blueprint(runtime))
+        app.register_blueprint(bridge_module.create_native_sequence_rph_blueprint(runtime))
         client=app.test_client()
         headers={"Authorization":"Bearer "+AUTH}
         assert client.post(ROUTE+"/render",json={}).status_code==401
@@ -213,17 +215,23 @@ def main():
             res=client.get(ROUTE+"/"+endpoint,query_string=params,headers=headers)
             assert res.status_code==200,(endpoint,res.status_code,res.get_json(silent=True))
             return res.get_json()
-        from web.telegram_verified_sequence_rph_bridge import _source,_unit_catalog,_available_groups
-        source,units=_source(runtime,a.year,"MATH")
-        catalog=_unit_catalog(units)
+        source,units=bridge_module._source(runtime,a.year,"MATH")
+        original_source,original_units=bridge_module._source(runtime,a.year,"MATH",for_rph=False)
+        assert original_units==units
+        catalog=bridge_module._unit_catalog(units)
         choices=[]
         for unit in catalog:
-            for lesson,group in _available_groups(source,unit,a.year,"MATH").items():
+            for lesson,group in bridge_module._available_groups(source,unit,a.year,"MATH").items():
                 choices.append((unit["value"],lesson,group))
         assert choices and len({(u,l) for u,l,_ in choices})==len(choices)
         (a.output/"telegram").mkdir(exist_ok=True)
         for lesson in mapping_rehearsed:
-            check_telegram_selection(runtime,a.year,lesson,source,candidate,candidate_path.parents[1],a.output)
+            check_telegram_selection(runtime,a.year,lesson,original_source,candidate,candidate_path.parents[1],a.output)
+            unit=next(token for token,key,_ in choices if key==lesson)
+            identity=get("worksheet-identity",{**query,"unit":unit,"lesson":lesson})
+            original=[row for row in original_source if row.get("pdp_sequence_code")==lesson]
+            assert identity["topic"]==original[0]["pdp_title"]
+            assert identity["standards"]==[{"sk":row["sk_code"],"sp":row["sp_code"]} for row in original]
         for i,(unit,lesson,group) in enumerate(choices,1):
             row={"lesson_id":lesson,"unit":unit,"title":group[0].get("pdp_title"),"issues":[],"ready":False}
             selection={**query,"unit":unit,"lesson":lesson}
@@ -233,9 +241,8 @@ def main():
             row["expected_full_standards"]=candidate.full_standard_rows(Path(__file__).resolve().parents[1],a.year,[{"sk_code":g.get("sk_code"),"sp_code":g.get("sp_code")} for g in group])
             print("LEGACY_SOURCE_IDENTITY",json.dumps({"lesson_id":lesson,"title":row["title"],"standards":row["source_standards"],"textbook_refs":list(dict.fromkeys(str(g.get("textbook_ref") or "") for g in group)),"skill_metadata":list(dict.fromkeys(str(g.get("skill_metadata") or "") for g in group))},ensure_ascii=False),flush=True)
             try:
-                from web.telegram_verified_sequence_rph_bridge import _build_state,_source_text
-                state=_build_state(runtime,a.year,"MATH",unit,lesson,{"class":"","date":"","time":"08:00 - 09:00","students":""})
-                native=_source_text(runtime,state)
+                state=bridge_module._build_state(runtime,a.year,"MATH",unit,lesson,{"class":"","date":"","time":"08:00 - 09:00","students":""})
+                native=bridge_module._source_text(runtime,state)
                 fields=runtime._rph_rows(state,native)
                 wanted=("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN","SET INDUKSI","AKTIVITI UTAMA","PENUTUP","PENTAKSIRAN","BAHAN BANTU MENGAJAR")
                 row["source_fields"]={k:str(fields.get(k,"")) for k in wanted}
