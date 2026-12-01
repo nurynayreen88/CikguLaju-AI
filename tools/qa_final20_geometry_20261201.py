@@ -70,6 +70,8 @@ def run(row,root):
                 assert [(l.get("uri"),l.get("from")) for l in p.get_links()]==[(l.get("uri"),l.get("from")) for l in q.get_links()]
         pdf_flags=None
     print("FINAL20_GEOMETRY="+json.dumps({"subject":s,"year":y,"lessons":len(expected_ids),"word_pages":n,"word_residual":print_geometry(rendered),"pdf_pages":len(fitz.open(stream=pdf,filetype="pdf")),"pdf_reflow":row["pdf_candidate_improvement"],"pdf_residual":pdf_flags,"source_sha256":digest(raw),"word_sha256":digest(best),"pdf_sha256":digest(pdf),"status":"MACHINE_VERIFIED_HOLD_VISUAL"}),flush=True)
+    return best,pdf,raw,png
+
 def main():
     p=argparse.ArgumentParser();p.add_argument("--subject",choices=SCOPE,required=True);a=p.parse_args()
     audit=json.loads(Path("rpt_2027/selective_next20_audit_20261201.json").read_text())
