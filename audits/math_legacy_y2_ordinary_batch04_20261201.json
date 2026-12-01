@@ -161,17 +161,19 @@
       "title": "Kenal Pasti Bentuk 3D",
       "sk": "7.1",
       "sp": "7.1.1",
-      "objective": "Pada akhir PdP, murid dapat mengenal pasti dan menamakan bentuk tiga dimensi.",
-      "criteria": "Namakan 4 daripada 5 model bentuk 3D dengan tepat.",
-      "induction": "Guru tunjuk kotak dan bola; murid banding bentuk.",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti lima bentuk tiga dimensi berdasarkan ciri permukaannya.",
+      "criteria": "Namakan 4 daripada 5 bentuk 3D berdasarkan ciri dengan tepat.",
+      "induction": "Guru tunjuk kotak dan model piramid; murid banding muka dan bucu.",
       "activities": [
-        "Guru perkenal kubus, kuboid, silinder, kon dan sfera menggunakan model sebenar.",
-        "Pasangan padankan objek harian dengan lima model dan beri satu alasan.",
-        "Guru papar model rawak silinder, kubus, sfera, kon dan kuboid tanpa label. Murid namakan; guru semak 4/5."
+        "Guru perkenal kubus, kuboid, piramid tapak segi empat sama, silinder dan kon dengan model sebenar serta huraian ciri.",
+        "Pasangan padankan kad huraian muka, tapak dan bucu dengan lima model serta beri satu alasan.",
+        "Murid namakan bentuk berdasarkan ciri: enam muka segi empat sama; enam muka segi empat tepat pada model kotak kasut; tapak segi empat sama dan empat muka segi tiga; dua tapak bulat; satu tapak bulat dan satu puncak. Kunci: kubus, kuboid, piramid tapak segi empat sama, silinder, kon."
       ],
-      "closure": "Murid namakan satu objek harian berbentuk silinder.",
-      "materials": "Model pepejal, objek harian, kad nama",
-      "ready": false
+      "closure": "Murid nyatakan satu ciri piramid dan kon.",
+      "materials": "Lima model pepejal, kad huraian ciri",
+      "ready": false,
+      "dskp_print_page": 58,
+      "academic_followup": "DSKP shape scope or assessment clarity corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-098",
@@ -180,15 +182,17 @@
       "sp": "7.1.1",
       "objective": "Pada akhir PdP, murid dapat membezakan bentuk tiga dimensi menggunakan ciri permukaan.",
       "criteria": "Kenal pasti 4 daripada 5 bentuk berdasarkan ciri yang diperhatikan.",
-      "induction": "Guru gelongsorkan kubus dan gulingkan sfera; murid banding permukaan.",
+      "induction": "Guru gelongsorkan kubus dan gulingkan silinder; murid banding permukaan.",
       "activities": [
-        "Guru tunjuk permukaan rata dan melengkung pada kubus, kuboid, silinder, kon dan sfera.",
-        "Pasangan kumpulkan model mengikut permukaan rata sahaja, melengkung sahaja atau kedua-duanya.",
-        "Murid namakan bentuk bagi ciri: enam muka segi empat sama; dua muka bulat dan permukaan melengkung; satu permukaan melengkung sahaja; satu tapak bulat dan satu puncak; model kotak kasut. Kunci: kubus, silinder, sfera, kon, kuboid."
+        "Guru tunjuk muka rata pada kubus, kuboid dan piramid tapak segi empat sama serta permukaan rata dan melengkung pada silinder dan kon.",
+        "Pasangan kelaskan model berdasarkan permukaan rata sahaja atau gabungan rata dan melengkung; huraikan ciri tapak.",
+        "Murid namakan bentuk bagi ciri: enam muka segi empat sama; dua muka bulat dan permukaan melengkung; satu tapak segi empat sama dan empat muka segi tiga; satu tapak bulat dan satu puncak; model kotak kasut. Kunci: kubus, silinder, piramid tapak segi empat sama, kon, kuboid."
       ],
-      "closure": "Murid sebut satu ciri yang membezakan kubus dan sfera.",
+      "closure": "Murid sebut satu ciri yang membezakan piramid dan kon.",
       "materials": "Model 3D, kad ciri",
-      "ready": false
+      "ready": false,
+      "dskp_print_page": 58,
+      "academic_followup": "DSKP shape scope or assessment clarity corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-099",
@@ -199,13 +203,15 @@
       "criteria": "Padankan 4 daripada 5 permukaan model dengan bentuk asas yang tepat.",
       "induction": "Guru tekap muka kubus pada kertas; murid namakan bentuk jejak.",
       "activities": [
-        "Guru tunjuk bentuk segi empat sama pada kubus, segi empat tepat pada kuboid dan bulatan pada tapak silinder.",
+        "Guru tunjuk bentuk segi empat sama pada kubus, segi empat tepat pada kuboid, segi tiga pada piramid dan bulatan pada tapak silinder.",
         "Pasangan tekap permukaan rata model dan padankan bentuk jejak.",
-        "Murid kenal bentuk pada muka kubus, muka panjang kuboid, tapak silinder, tapak kon dan muka segi tiga prisma segi tiga. Kunci: segi empat sama, segi empat tepat, bulatan, bulatan, segi tiga."
+        "Murid kenal bentuk pada muka kubus, muka panjang kuboid, tapak silinder, tapak kon dan muka segi tiga piramid tapak segi empat sama. Kunci: segi empat sama, segi empat tepat, bulatan, bulatan, segi tiga."
       ],
       "closure": "Murid jelaskan perbezaan model pepejal dengan jejak rata.",
-      "materials": "Model pepejal termasuk prisma segi tiga, kertas, pensel",
-      "ready": false
+      "materials": "Model kubus, kuboid, piramid tapak segi empat sama, silinder dan kon, kertas",
+      "ready": false,
+      "dskp_print_page": 58,
+      "academic_followup": "DSKP shape scope or assessment clarity corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-100",
@@ -235,11 +241,13 @@
       "activities": [
         "Guru tunjuk bentangan kotak 2×3×4 unit; murid padankan dua muka 2×3, dua 2×4 dan dua 3×4.",
         "Pasangan lipat salinan bentangan kuboid dan kenal muka bertentangan.",
-        "Guru sediakan empat kad: dua bentangan sah daripada kotak kuboid sebenar; satu kehilangan satu muka; satu mempunyai tujuh muka. Murid pilih dan jelaskan melalui kiraan serta lipatan. Kunci: dua pola daripada kotak sebenar sahaja."
+        "Guru sediakan empat kad: A dan B bentangan sah daripada kotak kuboid sebenar; C kehilangan satu muka; D mempunyai tujuh muka. Murid klasifikasikan setiap kad sah atau tidak sah dan jelaskan melalui kiraan atau lipatan. Kunci: A dan B sah, C dan D tidak sah."
       ],
       "closure": "Murid jelaskan perlunya enam muka dengan saiz sepadan.",
       "materials": "Kotak kuboid, salinan bentangan, gunting selamat",
-      "ready": false
+      "ready": false,
+      "dskp_print_page": 58,
+      "academic_followup": "DSKP shape scope or assessment clarity corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-102",
@@ -267,13 +275,15 @@
       "criteria": "Namakan 4 daripada 5 bentuk 2D dengan tepat.",
       "induction": "Guru papar kad bulatan dan segi tiga; murid banding sisi.",
       "activities": [
-        "Guru kenalkan segi tiga, segi empat sama, segi empat tepat dan bulatan dengan kad serta kiraan sisi dan bucu.",
+        "Guru kenalkan segi tiga, segi empat sama, segi empat tepat dan bulatan melalui kad serta bilangan sisi lurus dan bucu.",
         "Pasangan asingkan kad bentuk yang diputar; murid terangkan ciri yang kekal.",
-        "Murid namakan segi tiga, bulatan, segi empat sama yang diputar, segi empat tepat menegak dan segi tiga songsang pada kad tanpa label. Guru semak 4/5."
+        "Murid namakan bentuk berdasarkan lima huraian: tiga sisi lurus; tiada sisi lurus atau bucu; empat sisi sama panjang dan empat sudut siku-siku; empat sudut siku-siku dengan dua pasang sisi bertentangan sama panjang tetapi bukan semua sama panjang; tiga bucu. Kunci: segi tiga, bulatan, segi empat sama, segi empat tepat, segi tiga."
       ],
       "closure": "Murid nyatakan bahawa putaran tidak mengubah jenis bentuk.",
       "materials": "Kad bentuk 2D, papan putih",
-      "ready": false
+      "ready": false,
+      "dskp_print_page": 58,
+      "academic_followup": "DSKP shape scope or assessment clarity corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-104",
@@ -303,11 +313,13 @@
       "activities": [
         "Guru modelkan cara mengenal bentuk tin dan dadu melalui ciri permukaan.",
         "Pasangan jalankan stesen bentuk, padankan objek kepada model dan terangkan satu ciri.",
-        "Murid padankan dadu, kotak kasut, bola, tin minuman dan kon trafik dengan nama bentuk. Kunci: kubus, kuboid, sfera, silinder, kon. Beri satu alasan."
+        "Murid padankan dadu, kotak kasut, model bumbung piramid bertapak segi empat sama, tin minuman dan kon trafik dengan nama bentuk. Kunci: kubus, kuboid, piramid tapak segi empat sama, silinder, kon. Beri satu alasan."
       ],
-      "closure": "Murid pilih bentuk yang boleh bergolek dan jelaskan sebab.",
+      "closure": "Murid pilih satu model yang boleh bergolek dan jelaskan sebab.",
       "materials": "Objek harian, model 3D, kad stesen",
-      "ready": false
+      "ready": false,
+      "dskp_print_page": 58,
+      "academic_followup": "DSKP shape scope or assessment clarity corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-107",
@@ -343,5 +355,20 @@
       "materials": "Carta palang guru, kad soalan",
       "ready": false
     }
-  ]
+  ],
+  "academic_followup": {
+    "source": "https://asiemodel.net/wp-content/uploads/2022/08/5-DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-2.pdf",
+    "printed_pages": [
+      58
+    ],
+    "ids": [
+      "MT2-PDP-097",
+      "MT2-PDP-098",
+      "MT2-PDP-099",
+      "MT2-PDP-101",
+      "MT2-PDP-106",
+      "MT2-PDP-103"
+    ],
+    "status": "QA_HOLD"
+  }
 }
