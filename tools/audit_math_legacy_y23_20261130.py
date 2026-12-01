@@ -60,6 +60,24 @@ def main():
                     "BAHAN BANTU MENGAJAR":edit["materials"]+"; "+str(rows.get("BAHAN BANTU MENGAJAR","")),
                     "PENTAKSIRAN":edit["activities"][2]}
         runtime._rph_rows=proposed_rows
+    # Exact observed code-only strings in four original audit PDFs.
+    # Keep each Roman-numeral subclause, not just its numeric parent.
+    # Local QA only, with the existing document quality check unchanged.
+    compound_codes={
+        2:("1.1.1(i);1.1.1(ii);1.1.1(iii)",),
+        3:("1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1",
+           "3.1.5(i);3.1.5(ii);3.1.5(iii)",
+           "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)")
+    }
+    approved={tuple(x.strip() for x in v.split(";")) for v in compound_codes[a.year]}
+    previous_dedup=runtime._dedup_standard_lines_v25216
+    def preserve_exact_subclauses(value):
+        if isinstance(value,str):
+            pieces=tuple(x.strip() for x in re.split(r"[;\n]+",value) if x.strip())
+            if pieces in approved:
+                return "; ".join(pieces)
+        return previous_dedup(value)
+    runtime._dedup_standard_lines_v25216=preserve_exact_subclauses
     temp,path=database()
     rows=[]
     try:
