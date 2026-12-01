@@ -1,0 +1,66 @@
+{
+  "status": "QA_HOLD",
+  "source_head": "7b1cba00daa6ab241e4bfd5de8901fc387ef986c",
+  "source_file": "GuruBesar_BukuTeks_Matematik_T5_SK_Bahagian2.pdf",
+  "source_drive_id": "1DJX2k5sZUrbK_WhEqyrvDdszxjfsSxF-",
+  "source_register": "audits/math_sk_y5_y6_5p_source_register_20261130.json",
+  "scope": "Five exact Year 5 time lesson candidates; direct textbook text and arithmetic checked, original activities not claimed as copied from book; remaining full lesson review and print/live preflight pending.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L058",
+      "sp": "4.1.1",
+      "textbook_pages": "125–126",
+      "scope": "Count both start and end dates; account for leap year.",
+      "evidence": "Printed page 125 models inclusive dates; page 126 uses 366 days for 2020.",
+      "checked": "2024: Feb 26–29 = 4; Mar 1–5 = 5; total 9. 2025: Feb 26–28 = 3; total 8. Difference 1.",
+      "answer_match": true,
+      "ready": false,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L060",
+      "sp": "4.2.1",
+      "textbook_pages": "130–133",
+      "scope": "Fractional decade to years; century to decades and years, subclauses iv–vi.",
+      "evidence": "Pages 130–132 demonstrate ×10, ×10 and ×100; page 133 consolidates.",
+      "checked": "2.5×10=25 years; 3/5×10=6 decades; 3/4×100=75 years.",
+      "answer_match": true,
+      "ready": false,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L063",
+      "sp": "4.3.1",
+      "textbook_pages": "147–152, 160–164",
+      "scope": "Addition/subtraction with fractional decade and century, target units years/decades.",
+      "evidence": "Pages 147,149,151 show fractional addition; pages 160,162,164 show corresponding subtraction.",
+      "checked": "15+4=19 years; 8−2=6 decades; 125−30=95 years.",
+      "answer_match": true,
+      "ready": false,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L065",
+      "sp": "4.3.2",
+      "textbook_pages": "148,150,152,161,163,164",
+      "scope": "Addition/subtraction with decimal decade and century.",
+      "evidence": "Printed examples use decimal unit conversions for corresponding three pairs of units.",
+      "checked": "17+6=23 years; 9−4=5 decades; 135−18=117 years.",
+      "answer_match": true,
+      "ready": false,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L067",
+      "sp": "4.4.1",
+      "textbook_pages": "166–167",
+      "scope": "Everyday time problem solving, including selecting operations and checking.",
+      "evidence": "Page 167 explicitly uses Polya: understand, plan, solve, check. Proposed bus scenario is original; the pages do not reproduce it.",
+      "checked": "8:15–10:05=110 min; subtract 20 min=90 min. Both answers correct.",
+      "answer_match": true,
+      "followup": "Ensure problem-solving phases explicitly include checking that travel time plus stop duration equals total. This is a review recommendation, not an approved runtime revision.",
+      "ready": false,
+      "review_status": "TEXTBOOK_SCOPE_AND_ANSWER_CHECKED"
+    }
+  ]
+}
