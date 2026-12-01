@@ -1,0 +1,125 @@
+{
+  "status": "OWNER_APPROVED_VISUAL_REFERENCE",
+  "reference_sha256": "3f1a0f093f3b4780dc0d79b4766fcf1b45141bbb39c83de61983019401b0eb8d",
+  "reference_filename": "Contoh_Muka_Depan_RPT_RBT_2027_Tanpa_Kumpulan.pdf",
+  "page_pt": [
+    841.8898,
+    595.2756
+  ],
+  "reference_subject": "rbt",
+  "reference_year": 4,
+  "colors": {
+    "dark": "173B46",
+    "accent": "277773",
+    "line": "B8CDCD"
+  },
+  "geometry": {
+    "outer_border": [
+      25,
+      25,
+      816.89,
+      570.276
+    ],
+    "inner_border": [
+      31,
+      31,
+      810.89,
+      564.276
+    ],
+    "crest": [
+      390.945,
+      76.276,
+      450.945,
+      141.276
+    ],
+    "school_text_y": [
+      153.176,
+      173.176
+    ],
+    "separator": [
+      210.945,
+      187.276,
+      630.945,
+      187.276
+    ],
+    "curriculum_text_y": [
+      200.823,
+      211.323
+    ],
+    "title_text_y": [
+      227.126,
+      257.126
+    ],
+    "year_text_y": [
+      269.466,
+      311.466
+    ],
+    "subject_text_y": [
+      325.761,
+      348.761
+    ],
+    "grade_text_y": [
+      357.169,
+      372.769
+    ],
+    "approval_dividers_y": [
+      394.276,
+      438.276,
+      478.276,
+      518.276
+    ],
+    "approval_divider_x": [
+      228.945,
+      612.945
+    ],
+    "approval_label_x": 236.945,
+    "teacher_x": 348.945,
+    "approval_text_y": [
+      412.421,
+      452.421,
+      492.421
+    ]
+  },
+  "font": {
+    "school": [
+      "Lato-Bold",
+      20
+    ],
+    "curriculum": [
+      "Lato-Bold",
+      10.5
+    ],
+    "title": [
+      "Lato-Heavy",
+      30
+    ],
+    "year": [
+      "Lato-Heavy",
+      42
+    ],
+    "subject": [
+      "Lato-Bold",
+      23
+    ],
+    "grade": [
+      "Lato-Bold",
+      13
+    ],
+    "approval_labels": [
+      "Lato-Regular",
+      11
+    ],
+    "teacher": [
+      "Lato-Bold",
+      12
+    ]
+  },
+  "rules": [
+    "School crest centered; school name below crest; school name and teacher name each once.",
+    "No Kumpulan A/B or separate NAMA GURU field on cover.",
+    "Disediakan oleh populated from teacher profile; Disemak oleh and Disahkan oleh blank.",
+    "Sample crest and example school/teacher are illustrative only; never embed them in generic output.",
+    "Adapt colors and labels by subject, preserve visual geometry; allow long/Unicode identities to fit without overlap.",
+    "Word and PDF share identical cover composition; retain teaching content and group dates in body."
+  ]
+}
