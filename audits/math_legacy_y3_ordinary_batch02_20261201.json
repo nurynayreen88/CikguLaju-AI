@@ -68,17 +68,18 @@
       "sp": "3.1.5",
       "dskp_print_page": 42,
       "objective": "Pada akhir PdP, murid dapat menambah pecahan wajar berpenyebut sama atau berkaitan dengan hasil pecahan wajar.",
-      "criteria": "Jawab 3 daripada 4 hasil tambah tepat.",
+      "criteria": "Jawab 4 daripada 5 hasil tambah pecahan wajar dengan tepat.",
       "induction": "Guru tunjuk dua jalur, 1/4 dan 2/4; murid gabung.",
       "activities": [
-        "Guru modelkan 1/2+1/4=3/4 menggunakan jalur setara.",
-        "Pasangan jawab 1/3+1/6 dan 1/5+3/10.",
-        "Murid jawab 1/8+3/8, 1/2+1/6, 1/3+2/9, 1/4+3/8. Kunci 1/2,2/3,5/9,5/8."
+        "Guru modelkan 1/4+3/8=5/8 dengan jalur pecahan setara; murid perhatikan penyebut yang disamakan.",
+        "Pasangan jawab 1/2+1/10 dan 1/5+3/10; semak menggunakan model persepuluh.",
+        "Murid jawab 1/8+3/8, 1/2+1/6, 1/3+2/9, 1/5+3/10 dan 1/4+1/8. Kunci: 1/2, 2/3, 5/9, 1/2, 3/8."
       ],
-      "closure": "Murid jelaskan keperluan penyebut sama sebelum tambah.",
+      "closure": "Murid jelaskan cara menyamakan penyebut bagi satu pasangan.",
       "materials": "Jalur pecahan, kad soalan",
       "ready": false,
-      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
+      "academic_followup": "DSKP scope and assessment evidence checked; exact textbook session still pending"
     },
     {
       "lesson_id": "MT3-PDP-059",
@@ -295,18 +296,19 @@
       "sk": "7.2",
       "sp": "7.2.1",
       "dskp_print_page": 62,
-      "objective": "Pada akhir PdP, murid dapat membezakan prisma dan bukan prisma melalui ciri model.",
-      "criteria": "Kelaskan 3 daripada 4 model dengan tepat serta nyatakan satu ciri.",
+      "objective": "Pada akhir PdP, murid dapat membandingkan prisma dan bukan prisma berdasarkan permukaan, tapak, bucu dan tepi.",
+      "criteria": "Kelaskan 3 daripada 4 model dengan tepat dan nyatakan sekurang-kurangnya dua perbezaan antara prisma segi tiga dengan piramid tapak segi empat sama.",
       "induction": "Guru tunjuk kuboid dan kon; murid banding tapak.",
       "activities": [
-        "Guru banding prisma segi tiga dengan piramid menggunakan muka, tapak, bucu dan tepi.",
-        "Pasangan asingkan kubus, silinder, kuboid dan sfera serta beri alasan.",
-        "Murid kelaskan kubus, kon, prisma segi tiga dan piramid segi empat sama. Kunci prisma,bukan,prisma,bukan; nyatakan ciri satu model."
+        "Guru banding prisma segi tiga dengan piramid tapak segi empat sama melalui muka rata, tapak, bucu dan tepi. Murid rekod bilangan muka, bucu dan tepi.",
+        "Pasangan periksa model kubus, kuboid, kon dan piramid; bina jadual ciri dan tentukan kumpulan.",
+        "Murid kelaskan kubus, kon, prisma segi tiga dan piramid tapak segi empat sama. Kunci: prisma, bukan prisma, prisma, bukan prisma. Banding prisma segi tiga dengan piramid: masing-masing 5 muka rata, 6 dan 5 bucu, 9 dan 8 tepi; dua tapak segi tiga sepadan berbanding satu tapak segi empat sama."
       ],
-      "closure": "Murid rumuskan prisma mempunyai dua tapak poligon sepadan.",
+      "closure": "Murid nyatakan satu perbezaan tapak dan satu perbezaan bucu atau tepi.",
       "materials": "Model pepejal, kad ciri",
       "ready": false,
-      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
+      "academic_followup": "DSKP scope and assessment evidence checked; exact textbook session still pending"
     },
     {
       "lesson_id": "MT3-PDP-099",
@@ -391,17 +393,18 @@
       "sp": "9.1.1",
       "dskp_print_page": 70,
       "objective": "Pada akhir PdP, murid dapat mengumpul, mengelaskan dan menyusun data kategori harian.",
-      "criteria": "Rekod 4 daripada 5 kekerapan kategori tepat.",
-      "induction": "Guru beri kad pilihan aktiviti; murid cadang kategori.",
+      "criteria": "Kumpul dan kelaskan semua 15 rekod serta nyatakan 4 daripada 5 kekerapan dengan tepat.",
+      "induction": "Guru tanya cara merekod pilihan aktiviti masa rehat daripada beberapa responden.",
       "activities": [
-        "Guru modelkan merekod respons melalui tanda gundal dan jadual kekerapan.",
-        "Pasangan kumpul pilihan daripada sepuluh kad latihan lalu semak jumlah.",
-        "Murid susun data kad A,B,C,A,D,B,E,A,C,D,B,A,E,C,A. Kunci A5,B3,C3,D2,E2; jumlah15. Guru semak kekerapan."
+        "Guru modelkan tanda gundal bagi pilihan membaca, melukis dan bermain; murid semak jumlah respons.",
+        "Pasangan kumpul pilihan sebenar daripada rakan sekumpulan, kelaskan dalam jadual dan semak jumlah respons.",
+        "Murid kumpul 15 kad respons yang guru sediakan, kelaskan mengikut aktiviti dan bina jadual gundal. Kad: Baca, Lukis, Muzik, Baca, Sukan, Lukis, Catur, Baca, Muzik, Sukan, Lukis, Baca, Catur, Muzik, Baca. Kunci: Baca 5, Lukis 3, Muzik 3, Sukan 2, Catur 2; jumlah 15."
       ],
       "closure": "Murid jelaskan bagaimana jadual membantu menyemak data.",
-      "materials": "Kad kategori, jadual gundal",
+      "materials": "Kad respons aktiviti, jadual gundal",
       "ready": false,
-      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING"
+      "identity_status": "TITLE_SK_SP_MATCHED_TEXTBOOK_PENDING",
+      "academic_followup": "DSKP scope and assessment evidence checked; exact textbook session still pending"
     },
     {
       "lesson_id": "MT3-PDP-109",
@@ -428,5 +431,19 @@
     "artifact_id": 15377214975,
     "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
     "record_count": 22
+  },
+  "academic_followup": {
+    "source": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-3.pdf",
+    "printed_pages": [
+      42,
+      62,
+      70
+    ],
+    "ids": [
+      "MT3-PDP-042",
+      "MT3-PDP-098",
+      "MT3-PDP-108"
+    ],
+    "status": "QA_HOLD"
   }
 }
