@@ -4,14 +4,14 @@
   "scope": "KSSR SK legacy Matematik ordinary RPH Tahun 2–3 only; exclude DPK, 5P and all other subjects",
   "source_pin": "1ca403698362ceddc850b0ac8f0aab758920bd48",
   "compared_native_live_pin": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
-  "candidate_head": "7c85eb27474e48b8bb96362d2cd701e736fc8a0e",
+  "candidate_head": "0682cf13885aca8dfc2564c1a2a0db1730b7654b",
   "expected": {
     "year2": 111,
     "year3": 111,
-    "content_revisions": 130,
-    "year2_revisions": 71,
-    "year3_revisions": 59,
-    "source_mappings": 9
+    "content_revisions": 220,
+    "year2_revisions": 109,
+    "year3_revisions": 111,
+    "source_mappings": 10
   },
   "compatibility_evidence": {
     "run_id": 46563446912,
@@ -19,20 +19,25 @@
     "technical_pass": 444
   },
   "combined_evidence": {
-    "run_id": 46578003139,
+    "run_id": 46596435500,
     "mode": "combined installation, two pinned native versions",
     "status": "PASS",
     "jobs": [
-      142405242756,
-      142405243118,
-      142405243123,
-      142405243205
+      142466605334,
+      142466605540,
+      142466605612,
+      142466605646
     ],
     "technical_pass": 444,
-    "prior_exact_sk_sp_run": 46577694016
+    "artifacts": [
+      15462550458,
+      15462240923,
+      15462191140,
+      15461991101
+    ]
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "357a320fa18dea81613efa5d492000769b96669d",
+    "web/math_legacy_y23_candidate_runtime.py": "2e31f5cccf811761c67bccceccf5dfb6967d575d",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -45,7 +50,14 @@
     "audits/math_legacy_y3_content_followup_batch03_20261201.json": "84876d528b4e509124d30b93308f67737a77a48b",
     "audits/math_legacy_y3_content_followup_batch04_20261201.json": "2ccaeca674827b898abeed1c3bd3dbaa7ac8c86a",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "60c22dccd8c95aa5f2a76387b151d692c3406929"
+    "tools/audit_math_legacy_y23_20261130.py": "9167cfec2f9b014ee0a3ade49e69b00202cbc7a1",
+    "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
+    "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
+    "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
+    "audits/math_legacy_y3_content_followup_batch05_20261201.json": "2dab7ea71a46daea5b9b70ea055895dae99b70de",
+    "audits/math_legacy_y3_content_followup_batch06_20261201.json": "38344ff735f4e6fa315081f55a42ccade9949b18",
+    "audits/math_legacy_y3_content_followup_batch07_20261201.json": "a1c9394cc4c8db1b39c8f78f0473fdda1e6dab1c",
+    "audits/math_legacy_y3_content_followup_batch08_20261201.json": "8e3b4e1e2c3c5f149f8a4e8d9cd62fc1a46a20f1"
   },
   "release_conditions": {
     "combined_qa": true,
@@ -55,13 +67,35 @@
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
-  "note": "Technical QA passed; academic and visual completion and safe native production integration remain open. No activation or approval inferred.",
+  "note": "Technical QA passes. Academic review, premium header/layout compliance, isolated native integration and authenticated download remain open. Do not enable production.",
   "production_snapshot": {
-    "web_commit": "9dec025c6cf78444a0c6093eb177a92f97808924",
-    "web_deploy": "dep-dc74ip4ipgvc738bam8g",
+    "web_candidate_commit": "5a63a2a60f511304bb1785151df9bda32e8fb31a",
+    "web_candidate_deploy": "dep-dc777fetlv9c73f56ip0",
+    "web_candidate_status": "build_in_progress when checked",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
     "native_deploy": "dep-dc72amm8bjmc73akrq4g",
-    "note": "Read-only snapshot. Recheck immediately before any deployment; web RPT work is independent and must be preserved."
+    "note": "Read-only snapshot; do not interrupt concurrent RPT deployment. Recheck both services before any deployment."
   },
-  "rpt_scope": "No RPT authoring or modification in this workstream. Nine deltas supplied as reference only to separate RPT workstream."
+  "rpt_scope": "No RPT edits. Ten private source mapping rehearsals, not persistent catalogue or RPT updates.",
+  "print_evidence": {
+    "artifact_ids": [
+      15462550458,
+      15461991101
+    ],
+    "native_pin": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
+    "reports": {
+      "year2": {
+        "technical_pass": 111,
+        "proposal_count": 109
+      },
+      "year3": {
+        "technical_pass": 111,
+        "proposal_count": 111
+      }
+    },
+    "pdf_count": 444,
+    "single_page_count": 444,
+    "out_of_page_word_boxes": 0,
+    "visual_sample": "Inspected 12 rendered pages from both years; shared legacy header has subject on left and class/date/time on right; content occupies upper half. Full visual review and premium header compliance not approved."
+  }
 }
