@@ -148,7 +148,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Tolak",
         "emk": "Nilai murni: cermat menyusun digit.",
         "pak21": "Semakan rakan: tolak dan tambah semula.",
-        "pemulihan": "Modelkan 675−243 dengan blok.",
+        "pemulihan": "Ulang 675−243.",
         "pengayaan": "Bina dua penolakan tiga digit tanpa pertukaran."
     },
     "MT2-PDP-023": {
@@ -176,7 +176,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Tolak Berturut-turut",
         "emk": "Nilai murni: sistematik merekod langkah.",
         "pak21": "Semakan pasangan: semak setiap baki.",
-        "pemulihan": "Asingkan 289−60−105 kepada dua langkah.",
+        "pemulihan": "Ulang 289−60−105.",
         "pengayaan": "Cipta penolakan berturut-turut dengan baki akhir 200."
     },
     "MT2-PDP-027": {
@@ -408,19 +408,19 @@ Y2_DETAILED_ACTIVITIES = {
     ],
     "MT2-PDP-024": [
         "Strategi imbangan beza",
-        "Guru tunjuk 452−198 = 454−200 = 254 pada garis nombor. Murid menerangkan mengapa menambah dua kepada kedua-dua nombor mengekalkan beza. Guru banding strategi itu dengan cerakin 536−214.",
+        "Guru tunjuk kesamaan beza pada garis nombor: (452−198) = (454−200) = 254. Murid menerangkan mengapa menambah dua kepada kedua-dua nombor mengekalkan beza. Guru banding strategi itu dengan cerakin 536−214.",
         "Cari nombor tersembunyi",
         "Pasangan cari anu dalam 735−□=412 melalui tolak dan semak 412+323=735. Mereka terangkan nombor yang diketahui serta yang perlu dicari. Guru membimbing murid membezakan anu pada nombor awal dan nombor yang ditolak.",
         "Uji strategi dan anu",
-        "Murid jawab 643−298, 821−399, 654−□=321 dan □−247=352. Guru semak 345, 422, 333 dan 599 serta meminta semakan songsang bagi anu; rekod 3/4 termasuk sekurang-kurangnya satu anu."
+        "Murid jawab 643−298, 821−399, 654−□=321 dan □−247=352. Guru semak jawapan (345, 422, 333, 599) dan operasi songsang bagi anu. Rekod 3/4 termasuk satu anu."
     ],
     "MT2-PDP-025": [
         "Penolakan melibatkan sifar",
         "Guru modelkan 910−584 menggunakan abakus jika ada atau blok asas. Murid mengikuti pertukaran antara ratus, puluh dan sa lalu menulis bentuk lazim. Guru membanding model dengan pengiraan dan mengesan kesilapan pada lajur sifar.",
         "Buktikan pengiraan",
-        "Pasangan selesaikan 704−389 dan 509−□=72. Seorang menunjukkan pertukaran dengan model dan seorang menulis bentuk lazim atau operasi songsang. Murid menyemak nilai yang dipindahkan sebelum bertukar peranan.",
+        "Pasangan selesaikan (704−389) dan (509−□=72). Seorang menunjukkan pertukaran dengan model dan seorang menulis bentuk lazim atau operasi songsang. Murid menyemak nilai yang dipindahkan sebelum bertukar peranan.",
         "Penolakan dan anu kendiri",
-        "Murid jawab 500−236, 900−457, 631−284 dan 609−□=172. Guru semak 264, 443, 347 dan 437, minta murid menyemak dengan tambah semula serta merekod 3/4 termasuk satu anu."
+        "Murid jawab 500−236, 900−457, 631−284 dan 609−□=172. Guru semak jawapan (264, 443, 347, 437) melalui tambah semula. Rekod 3/4 termasuk satu anu."
     ],
     "MT2-PDP-026": [
         "Dua langkah penolakan",
@@ -484,11 +484,11 @@ Y2_REFLECTION_TARGETS = {
     "MT2-PDP-017": "menyelesaikan masalah nombor (3/4)",
     "MT2-PDP-018": "menguasai tugasan nombor gabungan (4/5)",
     "MT2-PDP-019": "menambah dua nombor (4/5) dan memadan empat simbol",
-    "MT2-PDP-022": "menolak tanpa pengumpulan semula (3/4)",
+    "MT2-PDP-022": "menolak tanpa kumpul semula (3/4)",
     "MT2-PDP-023": "menolak dengan pengumpulan semula sa (3/4)",
     "MT2-PDP-024": "menolak termasuk satu anu (3/4)",
     "MT2-PDP-025": "menolak termasuk satu anu (3/4)",
-    "MT2-PDP-026": "menolak berturut-turut dengan baki perantaraan (4/5)",
+    "MT2-PDP-026": "menolak berturut-turut (4/5)",
     "MT2-PDP-027": "menolak berturut-turut dalam dua langkah (4/5)",
     "MT2-PDP-028": "mereka cerita bagi ayat matematik (3/4)",
     "MT2-PDP-029": "menyelesaikan masalah tambah dan tolak (3/4)",
