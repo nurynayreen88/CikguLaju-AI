@@ -145,7 +145,7 @@ def repack_rows(blob,rows_per_page):
 
 def main():
     import argparse
-    parser=argparse.ArgumentParser();parser.add_argument("--year",type=int,choices=(4,5,6),default=4)
+    parser=argparse.ArgumentParser();parser.add_argument("--year",type=int,choices=(4,5,6),default=4);parser.add_argument("--out",type=Path);parser.add_argument("--cover-only",action="store_true")
     year=parser.parse_args().year
     manifest=json.loads((source.ROOT/"manifest.json").read_text())
     lock=json.loads((source.ROOT/"original_cover_layout_verified.json").read_text())
@@ -156,6 +156,23 @@ def main():
     word_image_part(doc)._blob=png
     stream=BytesIO();doc.save(stream);base=stream.getvalue()
     assert snapshot(Document(BytesIO(base)))==before
+    if parser.parse_args().cover_only:
+        # Original PDF teaching pages are untouched; no reflow of a good layout.
+        with fitz.open(stream=cover,filetype="pdf") as front,fitz.open(stream=raw,filetype="pdf") as original_pdf,fitz.open() as final:
+            final.insert_pdf(front);final.insert_pdf(original_pdf,from_page=1)
+            result=final.tobytes(garbage=4,deflate=True)
+            with fitz.open(stream=result,filetype="pdf") as check_pdf:
+                assert len(check_pdf)==len(original_pdf)
+                for a,b in zip(list(original_pdf)[1:],list(check_pdf)[1:]):
+                    assert a.get_text()==b.get_text()
+                    assert a.get_pixmap().samples==b.get_pixmap().samples
+                    assert [(l.get("uri"),l.get("from")) for l in a.get_links()]==[(l.get("uri"),l.get("from")) for l in b.get_links()]
+        out=parser.parse_args().out
+        assert out is not None
+        out.mkdir(parents=True,exist_ok=True)
+        (out/f"tahun_{year}.pdf").write_bytes(result)
+        print("COVER_ONLY_PDF="+json.dumps({"year":year,"pages":manifest["files"][f"rbt:{year}"]["pages"],"source_body_pixel_identical":True,"sha256":sha256(result).hexdigest()}),flush=True)
+        return
     with tempfile.TemporaryDirectory() as tmp:
         folder=Path(tmp);word=folder/f"RPT_RBT_{year}.docx";word.write_bytes(base)
         first=render(word,folder,"base")
@@ -204,5 +221,10 @@ def main():
                 if teacher and teacher.isascii():assert " ".join(teacher.split()) in " ".join(t.split())
                 if profile.get("logo"):
                     assert any(abs((r.x0+r.x1)/2-W/2)<1 for img in check_cover[0].get_images() for r in check_cover[0].get_image_rects(img[0]))
+        out=parser.parse_args().out
+        if out is not None:
+            out.mkdir(parents=True,exist_ok=True)
+            (out/f"tahun_{year}.docx").write_bytes(packed)
+            (out/f"tahun_{year}.pdf").write_bytes(final_pdf)
         print("APPROVED_RBT_PILOT="+json.dumps({"status":"QA_ONLY","year":year,"source_sha256":sha256(raw).hexdigest(),"lessons":len(ids),"source_pages":manifest["files"][f"rbt:{year}"]["pages"],"base_pages":baseline[0],"selected_limit":limit,"selected_pages":score[0],"heights":heights,"cover_profile_checks":4,"word_sha256":sha256(packed).hexdigest(),"pdf_sha256":sha256(final_pdf).hexdigest()}),flush=True)
 if __name__=="__main__":main()
