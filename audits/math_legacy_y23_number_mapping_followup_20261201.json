@@ -38,8 +38,8 @@
       "original_sp": "1.1.2(iii)",
       "proposed_sp": "1.5.1",
       "original_tb": "29-31",
-      "proposed_sk_label": "1.5 Anggar",
-      "proposed_sp_description": "Menganggar bilangan objek dengan menyatakan lebih kurang, kurang daripada atau lebih daripada berdasarkan set rujukan.",
+      "proposed_sk_label": "1.5 Menganggar",
+      "proposed_sp_description": "Memberi anggaran bilangan objek yang munasabah.",
       "objective": "Pada akhir PdP, murid dapat menganggar bilangan objek hingga 1 000 berdasarkan set rujukan menggunakan lebih kurang, kurang daripada dan lebih daripada.",
       "criteria": "Beri anggaran munasabah dengan bahasa yang sesuai bagi 3 daripada 4 set.",
       "induction": "Guru tunjuk dua bekas pembilang yang sama saiz; satu berisi 100 pembilang sebagai rujukan.",
@@ -63,7 +63,7 @@
       "proposed_sp": "1.1.1(i);1.1.1(ii)",
       "original_tb": "1",
       "proposed_sk_label": "1.1 Nilai nombor",
-      "proposed_sp_description": "1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka.",
+      "proposed_sp_description": "1.1.1(i) Membaca sebarang nombor yang diberi dalam perkataan; 1.1.1(ii) Menyebut sebarang nombor yang diberi dalam bentuk angka.",
       "objective": "Pada akhir PdP, murid dapat membaca nombor dalam perkataan dan menyebut nombor dalam angka hingga 10 000.",
       "criteria": "Baca atau sebut sekurang-kurangnya 4 daripada 5 nombor dengan tepat.",
       "induction": "Guru papar jadual pengeluaran coklat rekaan dan minta murid membaca angka yang dipaparkan.",
@@ -87,7 +87,7 @@
       "proposed_sp": "1.1.1(i);1.1.1(ii);1.1.1(iii)",
       "original_tb": "2",
       "proposed_sk_label": "1.1 Nilai nombor",
-      "proposed_sp_description": "1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.1(iii) Memadankan angka dengan perkataan.",
+      "proposed_sp_description": "1.1.1(i) Membaca sebarang nombor yang diberi dalam perkataan; 1.1.1(ii) Menyebut sebarang nombor yang diberi dalam bentuk angka; 1.1.1(iii) Memadan angka dengan namanya dalam perkataan.",
       "objective": "Pada akhir PdP, murid dapat membaca, menyebut dan memadankan nombor hingga 10 000 dengan perkataannya.",
       "criteria": "Betul 5 daripada 6 tugasan termasuk sekurang-kurangnya satu daripada setiap jenis.",
       "induction": "Guru tunjuk kad digit membentuk 4 230 dan minta murid menyebut nombor.",
@@ -101,5 +101,19 @@
       "ready": false
     }
   ],
-  "notes": "Textbook printed SP codes verified. Proposed SK/SP descriptive labels need exact DSKP wording review; use private reader only, no persistent mapping or RPT mutation. Keep titles and page references unchanged."
+  "notes": "Printed SP codes and selected DSKP wording checked. Private reader only; no persistent mapping or RPT mutation. Keep titles and page references unchanged.",
+  "dskp_evidence": [
+    {
+      "year": 2,
+      "pages": "34–35",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/5-DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-2.pdf",
+      "review": "Page 34 visually checked; page 35 text checked, screenshot unavailable."
+    },
+    {
+      "year": 3,
+      "pages": "34",
+      "url": "https://fliphtml5.com/ubcth/eoma/DSKP_KSSR_Semakan_2017_Matematik_Tahun_3/46/",
+      "review": "Page 34 text cross-checked against DSKP mirror and alignment document."
+    }
+  ]
 }
