@@ -1,0 +1,71 @@
+{
+  "status": "RELEASE_VERIFIED",
+  "year": 2027,
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "word-master-36-20261201",
+  "files": {
+    "rbt:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-rbt-20261201",
+      "cover_image_sha256": "2b9b827813c52cd451df3f4b4372c480161cfc71383436c3725e36c4bd1822bd",
+      "docx": {
+        "bytes": 79779,
+        "path": "word-master-16-20261201/rbt/tahun_4.docx",
+        "sha256": "27f7a11c20583db6fed5799c0f34c55be38920af23adaedc657fc9389fc83484"
+      },
+      "master_docx_sha256": "27f7a11c20583db6fed5799c0f34c55be38920af23adaedc657fc9389fc83484",
+      "pages": 8,
+      "pdf": {
+        "bytes": 213606,
+        "path": "word-master-16-20261201/rbt/tahun_4.pdf",
+        "sha256": "0420811bb72c5e371da5572157455e4fdb25e33749c65683231db020304951d2"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "9ea854b7f0c863d51c33af4403cbc1638d8b954be9e604620970563879d398ee",
+      "release_id": "word-master-16-20261201"
+    },
+    "rbt:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-rbt-20261201",
+      "cover_image_sha256": "f4cd0feb060253bebf38869b3d8a6e68e6d6b9e03631967b4872b00a63dfed43",
+      "docx": {
+        "bytes": 79241,
+        "path": "word-master-16-20261201/rbt/tahun_5.docx",
+        "sha256": "3d5eae263f6843275904ed32915c05d91ea333e743394cfb2ca29a89e8476815"
+      },
+      "master_docx_sha256": "3d5eae263f6843275904ed32915c05d91ea333e743394cfb2ca29a89e8476815",
+      "pages": 8,
+      "pdf": {
+        "bytes": 208196,
+        "path": "word-master-16-20261201/rbt/tahun_5.pdf",
+        "sha256": "028d07b1aa0030f854fb3f1433fa9f6182f8b1b0dba0c6b3efdcd50744b3c2bc"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "2f80ed3a03ad562af9b7d4e3076330f836f7faa6298ffa8e92d6708faa2a9ffd",
+      "release_id": "word-master-16-20261201"
+    },
+    "rbt:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-rbt-20261201",
+      "cover_image_sha256": "fbf6ebf87b9cb0243e9402cb95b6458709f7a084285182e0812f85e4816aa173",
+      "docx": {
+        "bytes": 79021,
+        "path": "word-master-16-20261201/rbt/tahun_6.docx",
+        "sha256": "89ded71e2cdca5d3c93c6d429d333aaa64ffde491f0686c227052923f31cfb05"
+      },
+      "master_docx_sha256": "89ded71e2cdca5d3c93c6d429d333aaa64ffde491f0686c227052923f31cfb05",
+      "pages": 8,
+      "pdf": {
+        "bytes": 205755,
+        "path": "word-master-16-20261201/rbt/tahun_6.pdf",
+        "sha256": "251d96dd0483d84bf7085e24136629c93e256bc9b37c7f0e3d01a31970775ff8"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "8f8ec00e915bbc9757f6886dd16c2e8e79c874f4b1cef384f7580de4e4401500",
+      "release_id": "word-master-16-20261201"
+    }
+  }
+}

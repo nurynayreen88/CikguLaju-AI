@@ -1,0 +1,71 @@
+{
+  "status": "RELEASE_VERIFIED",
+  "year": 2027,
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "word-master-36-20261201",
+  "files": {
+    "sejarah:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "8fa3b270ba26b255f2c99fb13b567548d6139530050425e00428fbc8f9743aac",
+      "docx": {
+        "bytes": 77442,
+        "path": "word-master-16-20261201/sejarah/tahun_4.docx",
+        "sha256": "bf5a55308391176906292a78e23b303c481acb83a92fc156ed88db4de786f14b"
+      },
+      "master_docx_sha256": "bf5a55308391176906292a78e23b303c481acb83a92fc156ed88db4de786f14b",
+      "pages": 9,
+      "pdf": {
+        "bytes": 224663,
+        "path": "word-master-16-20261201/sejarah/tahun_4.pdf",
+        "sha256": "d7be27e20bef6b9b80c95973f8db0c097e91fa1db4252b6357cc8486eb72c49e"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "b02475784a2611a730b64c825aeae8c437b22c09ad0c8bd458e0fdcba2ed2742",
+      "release_id": "word-master-16-20261201"
+    },
+    "sejarah:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b58775112165d1ea69e94a8faf54fef98432dcf7fe7488c1c88628ec0b48157e",
+      "docx": {
+        "bytes": 77608,
+        "path": "word-master-16-20261201/sejarah/tahun_5.docx",
+        "sha256": "91db000a3e1e49c1d3f1f9ba066211082502756af5c6b668dd67cfadb640e3b5"
+      },
+      "master_docx_sha256": "91db000a3e1e49c1d3f1f9ba066211082502756af5c6b668dd67cfadb640e3b5",
+      "pages": 9,
+      "pdf": {
+        "bytes": 226071,
+        "path": "word-master-16-20261201/sejarah/tahun_5.pdf",
+        "sha256": "1abb6c8c29d011218427f5c72bca4bc6924562eb1ebbb7ad8809578ce778e48b"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "70dc0c6d2e22ab80486ba51c9fbac1c0548d82d062c05ab9294b4afde1a58519",
+      "release_id": "word-master-16-20261201"
+    },
+    "sejarah:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "0b622bf083fff49b1278c9ab72a590017b577c15d6bbfebcd00bbc7d2ba08d33",
+      "docx": {
+        "bytes": 77171,
+        "path": "word-master-16-20261201/sejarah/tahun_6.docx",
+        "sha256": "31f81a41ff1dcfb30943048ddd3a304e850094f4c2ce85d706f12553c661ff70"
+      },
+      "master_docx_sha256": "31f81a41ff1dcfb30943048ddd3a304e850094f4c2ce85d706f12553c661ff70",
+      "pages": 9,
+      "pdf": {
+        "bytes": 222894,
+        "path": "word-master-16-20261201/sejarah/tahun_6.pdf",
+        "sha256": "25720e006a9cd76f0537dd007a2b9c303a043ac790f0b130120db9407fc8b729"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "c4acfae098d482be802d9432985263da71ba302dfd39eeb6f560e18c940532b7",
+      "release_id": "word-master-16-20261201"
+    }
+  }
+}
