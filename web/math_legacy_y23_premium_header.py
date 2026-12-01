@@ -2,27 +2,47 @@
 from io import BytesIO
 
 def emphasize_word_header(data):
+    """Keep the existing premium four-box template; normalize typography only."""
     from docx import Document
     from docx.shared import Pt
+    from docx.oxml.ns import qn
     doc=Document(BytesIO(data))
+    assert len(doc.tables)==4
     table=doc.tables[0]
     assert len(table.rows)==1 and len(table.columns)==2
     left,right=table.rows[0].cells
     assert table.columns[0].width>table.columns[1].width
-    assert left.text.startswith('Mata Pelajaran\tMatematik\nTahun/Tingkatan\tTahun ')
-    assert [p.text.split('\t',1)[0] for p in right.paragraphs]==['Kelas','Tarikh','Hari','Masa','Bilangan Murid']
-    for p,size in zip(left.paragraphs[:2],(12,11)):
-        assert len(p.runs)==3
-        assert p.runs[0].text in ('Mata Pelajaran','Tahun/Tingkatan')
-        p.runs[2].bold=True
-        p.runs[2].font.size=Pt(size)
-    reflection=[row for table in doc.tables for row in table.rows
+    assert [p.text.split("\t",1)[0] for p in left.paragraphs]==["Mata Pelajaran","Tahun/Tingkatan","Tajuk"]
+    assert [p.text.split("\t",1)[0] for p in right.paragraphs]==["Kelas","Tarikh","Hari","Masa","Bilangan Murid"]
+    original=tuple(c.text for t in doc.tables for row in t.rows for c in row.cells)
+    for t in doc.tables:
+        for row in t.rows:
+            for c in row.cells:
+                for paragraph in c.paragraphs:
+                    for run in paragraph.runs:
+                        run.font.size=Pt(11 if c._tc is left._tc else 9)
+                        # Keep the inherited approved font family and activity title emphasis.
+                        for tag in ("w:szCs",):
+                            node=run._element.find("w:rPr/"+tag,run._element.nsmap)
+                            if node is not None:
+                                node.set(qn("w:val"),"22" if c._tc is left._tc else "18")
+    for c,size in ((left,11),(right,9)):
+        for paragraph in c.paragraphs:
+            after_tab=False
+            for run in paragraph.runs:
+                if after_tab:
+                    run.bold=False
+                elif "\t" in run.text:
+                    after_tab=True
+                elif run.text:
+                    run.bold=True
+    reflection=[row for t in doc.tables for row in t.rows
                 if row.cells[0].text.strip().casefold()=="refleksi"]
     assert len(reflection)==1 and len(reflection[0].cells)==2
-    for cell in reflection[0].cells:
-        for paragraph in cell.paragraphs:
-            for run in paragraph.runs:
-                run.font.size=Pt(9)
+    # The reflection row must expand naturally, matching the original table.
+    for child in reflection[0]._tr.xpath("./w:trPr/w:trHeight"):
+        child.getparent().remove(child)
+    assert original==tuple(c.text for t in doc.tables for row in t.rows for c in row.cells)
     out=BytesIO(); doc.save(out)
     return out.getvalue()
 
