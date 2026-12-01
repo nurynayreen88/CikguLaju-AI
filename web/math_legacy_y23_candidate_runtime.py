@@ -225,3 +225,34 @@ def prepare_private_candidate(runtime, year, root, *, private_qa=False):
         return previous_dedup(value)
     runtime._dedup_standard_lines_v25216=preserve_exact_subclauses
     return revisions, applied, mass_records
+
+
+def install_private_both(runtime, root, path, *, private_qa=False):
+    """Install both year candidates together in an isolated test process.
+
+    This is not a production entrypoint or release approval. Restore all
+    three original hooks if any identity or integrity assertion fails.
+    """
+    if private_qa is not True:
+        raise ValueError("Private candidate not enabled")
+    hooks=("_sm2542_rows","_rph_rows","_dedup_standard_lines_v25216")
+    original={name:getattr(runtime,name) for name in hooks}
+    try:
+        import copy
+        controls=(("Tahun 4","Matematik"),("Tahun 2","Sains"),("Tahun 3","Sains"))
+        before={key:copy.deepcopy(original["_sm2542_rows"](*key)) for key in controls}
+        result={}
+        for year in (2,3):
+            revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
+            rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
+            result[year]=(revisions,applied,mappings,rehearsed)
+        assert sum(len(entry[0]) for entry in result.values())==89
+        assert sum(len(entry[3]) for entry in result.values())==5
+        for key,expected in before.items():
+            assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
+        print("MATH_LEGACY_Y23_BOTH_PRIVATE_INSTALLED",flush=True)
+        return result
+    except Exception:
+        for name,func in original.items():
+            setattr(runtime,name,func)
+        raise
