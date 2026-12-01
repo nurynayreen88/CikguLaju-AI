@@ -1,21 +1,23 @@
 """Admin summary of registration, Pioneer and future subscriptions.
 Read-only; no entitlement changes and no destructive migrations.
 """
-from admin_usage_stats import initialize, summary
+from admin_usage_stats import initialize, summary, analytics_excluded_ids
 from admin_usage_telegram import format_usage_summary
 
 def show_business_usage(cid, is_admin, db_factory, send, registered_users, sb_request):
     if not is_admin(cid):
         return send(cid, '⛔ Panel ini hanya untuk admin CikguLaju.')
+    excluded = analytics_excluded_ids() | {str(cid)}
     con = db_factory()
     try:
         initialize(con)
-        stats = summary(con)
+        stats = summary(con, excluded_ids=excluded)
     finally:
         con.close()
     # Supabase is the durable source for confirmed RPH deliveries.
     try:
         deliveries = sb_request('GET', 'admin_rph_deliveries?select=telegram_user_id,subject,created_at') or []
+        deliveries = [row for row in deliveries if str(row['telegram_user_id']) not in excluded]
         from collections import Counter
         from datetime import datetime, timedelta, timezone
         now = datetime.now(timezone.utc)
@@ -30,15 +32,23 @@ def show_business_usage(cid, is_admin, db_factory, send, registered_users, sb_re
         print('ADMIN DURABLE RPH SUMMARY WARNING:', repr(exc), flush=True)
     # Registered users come from the existing persistent directory, not event logs.
     try:
-        total_users = len(registered_users())
+        total_users = sum(str(row['chat_id']) not in excluded for row in registered_users())
         registered = f'<b>{total_users}</b>'
     except Exception as exc:
         print('ADMIN REGISTRATION COUNT WARNING:', repr(exc), flush=True)
         registered = '<i>Tidak dapat disemak</i>'
     # Count confirmed Pioneer entitlements only; never count pending receipts.
     try:
-        from pioneer_supabase import pioneer_count
-        pioneers = f'<b>{pioneer_count(sb_request)}</b>'
+        # Report-only count; never modify the operational availability RPC.
+        count = 0
+        offset = 0
+        while True:
+            rows = sb_request('GET', 'pioneer_entitlements?select=telegram_user_id&revoked_at=is.null&order=telegram_user_id.asc&limit=500&offset=' + str(offset)) or []
+            count += sum(str(row['telegram_user_id']) not in excluded for row in rows)
+            if len(rows) < 500:
+                break
+            offset += len(rows)
+        pioneers = f'<b>{count}</b>'
     except Exception as exc:
         print('ADMIN PIONEER COUNT WARNING:', repr(exc), flush=True)
         pioneers = '<i>Tidak dapat disemak</i>'
