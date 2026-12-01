@@ -93,3 +93,9 @@ Status: contoh tempatan diluluskan; integrasi dan penerbitan sebenar masih memer
 - Dalam sel berlabel Standard Kandungan dan Standard Pembelajaran, papar kod dan deskripsi penuh sahaja. Jangan ulang awalan `SK` atau `SP`; jangan buang kod, pecahan atau deskripsi.
 - Kriteria kejayaan mestilah ayat jelas, boleh diukur dan berkaitan tugasan sebenar. Jangan papar `Sasaran 3/4` sahaja. Contoh PdP 001 Matematik Tahun 4: `Murid menjawab sekurang-kurangnya 3 daripada 4 soalan berkaitan nilai nombor dengan betul.` Pentaksiran menggunakan `Sekurang-kurangnya 3 daripada 4 jawapan betul.` Kekalkan sasaran asal yang disahkan; jika tiada, semak tugasan sebenar dan jangan reka bilangan. Terpakai pada RPH biasa dan 5P. Jangan ubah format lain.
 - Contoh Tahun 4 PdP 001 telah dibetulkan secara tempatan dan dirender satu halaman; belum menjadi pengesahan produksi.
+
+### Hierarki tema, unit dan tajuk — arahan pemilik 1 Disember 2026
+
+- Jangan cetak nombor Lesson/PdP atau ID sesi dalam RPH biasa dan 5P. Nombor itu hanya untuk pemilihan bahan dan padanan sumber dalaman. Jangan buang ID daripada katalog atau mengubah tempoh sesi sebenar.
+- Buang baris/kotak Unit/PdP daripada jadual isi. Jika tema/unit wujud dalam sumber, letak bersama tajuk dalam panel identiti atas, selepas Mata Pelajaran dan Tahun/Tingkatan. Susun daripada skop kurikulum paling umum kepada paling khusus berdasarkan hubungan sebenar tema, unit dan tajuk; jangan paksa susunan nama medan jika hierarki sumber berbeza. Jika tiada tema/unit, jangan tambah medan kosong atau reka maklumat. Elakkan pengulangan tajuk. Kekalkan nombor unit kurikulum yang sah, bukan nombor sesi.
+- Kekalkan font 11 pt panel identiti, nilai biasa, label bold dan arah bahasa. Tiga jadual isi, warna, jarak dan semua kandungan akademik lain kekal. Contoh tempatan `RPH_Matematik_T4_Format_Tanpa_Nombor_PdP.docx` dan PDF daripada Word dirender satu halaman. Belum dilaksanakan pada semua penjana produksi.
