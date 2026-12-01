@@ -4,6 +4,10 @@ on:
     branches: [staging/kssr-rpt-cover-batch-20261201]
     paths:
       - 'tools/kssr_rpt_cover_batch_20261201.py'
+      - 'tools/kssr_rpt_compact_measured_20261201.py'
+      - 'web/rpt_kssr_unified_cover_candidate.py'
+      - 'tools/build_kssr_rpt_merged_week_batch_20261126.py'
+      - 'tools/rpt_kssr_physical_pages.py'
       - '.github/workflows/kssr-rpt-cover-batch-20261201.yml'
 permissions:
   contents: read
@@ -26,6 +30,35 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y libreoffice-writer fonts-liberation
       - run: python -m tools.kssr_rpt_cover_batch_20261201 --subject ${{ matrix.subject }} --out candidate
+      - name: Verify complete subject manifest before accepting QA
+        env:
+          RPT_SUBJECT: ${{ matrix.subject }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from hashlib import sha256
+          from tools.build_kssr_rpt_merged_week_batch_20261126 import SCOPE
+          subject = os.environ["RPT_SUBJECT"]
+          root = Path("candidate")
+          audit = json.loads((root / "audit.json").read_text())
+          assert not audit["failed"], audit["failed"]
+          expected = {f"{subject}:{y}" for y in SCOPE[subject]}
+          rows = audit["passed"]
+          assert len(rows) == len(expected) and {r["key"] for r in rows} == expected
+          for row in rows:
+              assert row["status"] == "HOLD_LAYOUT_QA_ONLY"
+              assert row["profile_qa"] == "PASSED_GENERIC_FULL_LONG_UNICODE_PARTIAL"
+              assert 1 < row["pages"] <= row["pages_before_compaction"]
+              year = row["key"].split(":")[1]
+              stem = f"RPT_KSSR_SK_{subject}_TAHUN_{year}_2027"
+              for ext, key in (("docx", "word_sha256"), ("pdf", "pdf_sha256")):
+                  file = root / f"{stem}.{ext}"
+                  assert sha256(file.read_bytes()).hexdigest() == row[key], file
+          print(f"{subject}: {len(rows)}/{len(expected)} pairs verified; HOLD only")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(f"### {subject}: {len(rows)}/{len(expected)} pairs verified (HOLD)\n")
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
