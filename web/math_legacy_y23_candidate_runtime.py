@@ -113,7 +113,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Pola Nombor",
         "emk": "Nilai murni: tekun menyemak pola.",
         "pak21": "Padanan kad: jelaskan beza berturutan.",
-        "pemulihan": "Guna petak nombor bagi sela 2 dan 5.",
+        "pemulihan": "Guna petak nombor untuk sela dua dan lima.",
         "pengayaan": "Bina dua pola berbeza yang bermula dengan 500."
     },
     "MT2-PDP-016": {
@@ -260,7 +260,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Bina Sifir Darab 1, 0 dan 10",
         "emk": "Nilai murni: adil dan jujur mencatat skor.",
         "pak21": "Permainan kad skor berpasangan.",
-        "pemulihan": "Ulang fakta sifir 1, 0 dan 10.",
+        "pemulihan": "Ulang fakta sifir satu, sifar dan sepuluh.",
         "pengayaan": "Cari dua lagi ayat darab dengan hasil sama."
     },
     "MT2-PDP-039": {
@@ -302,7 +302,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Bina Sifir Bahagi",
         "emk": "Nilai murni: tekun menyemak fakta.",
         "pak21": "Padanan kad: terangkan fakta songsang.",
-        "pemulihan": "Ulang fakta bahagi 6 dan 7.",
+        "pemulihan": "Ulang fakta bahagi enam dan tujuh.",
         "pengayaan": "Bina kuiz bahagi 8 dan 9."
     },
     "MT2-PDP-045": {
@@ -533,7 +533,7 @@ Y2_NUMBER_SUPPORT = {
         "title": "Kenali Minit",
         "emk": "Nilai murni: teliti mengira senggatan.",
         "pak21": "Pasangan gerakkan dan baca jarum secara bergilir.",
-        "pemulihan": "Kira lima senggatan dari angka 12.",
+        "pemulihan": "Kira lima senggatan dari angka dua belas.",
         "pengayaan": "Cari dua kedudukan yang berjarak sepuluh minit."
     },
     "MT2-PDP-078": {
@@ -1273,7 +1273,7 @@ Y2_DETAILED_ACTIVITIES = {
         "Dari satu persepuluh ke perpuluhan",
         "Guru padankan 1/10 dengan 0.1; murid baca sifar perpuluhan satu dan kenal titik perpuluhan.",
         "Lorek dan tanda pada garis nombor",
-        "Pasangan lorek 4/10 dan 9/10, tulis 0.4 dan 0.9 serta letakkan pada garis 0 hingga 1.",
+        "Pasangan lorek 4/10 dan 9/10, tulis 0.4 dan 0.9 serta tandakan kedua-dua nilai pada garis nombor dari sifar hingga satu.",
         "Semak enam perwakilan persepuluh",
         "Murid tukar 3/10 dan 7/10; sebut 0.5; tulis sifar perpuluhan dua; lorek 0.6; tanda 0.8 pada garis nombor. Kunci: 0.3; 0.7;sifar perpuluhan lima;0.2; 6 petak;0.8."
     ],

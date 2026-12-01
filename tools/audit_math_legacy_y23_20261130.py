@@ -226,6 +226,19 @@ def main():
                     detail=candidate.Y2_DETAILED_ACTIVITIES.get(lesson)
                     if detail and any(normalize_activity(part) not in normalize_activity(text) for part in detail):
                         row["issues"].append(fmt+"_DETAILED_ACTIVITY_MISSING")
+                    if fmt=="pdf" and detail:
+                        support=candidate.Y2_NUMBER_SUPPORT[lesson]
+                        for key in ("emk","pak21","pemulihan","pengayaan"):
+                            if normalize_activity(support[key]) not in normalize_activity(text):
+                                row["issues"].append("pdf_REVISED_SUPPORT_MISSING:"+key)
+                        with fitz.open(stream=data,filetype="pdf") as rendered:
+                            bold_spans=[span["text"] for page in rendered
+                                for block in page.get_text("dict")["blocks"]
+                                for line in block.get("lines",[])
+                                for span in line["spans"] if span["flags"]&16]
+                        if any(not any(span.startswith(f"Aktiviti {i} – ") for span in bold_spans)
+                               for i in range(1,4)):
+                            row["issues"].append("pdf_DETAILED_ACTIVITY_HEADING_NOT_BOLD")
                     if lesson in candidate.Y2_REFLECTION_TARGETS:
                         auto_teacher={**teacher,"reflection":""}
                         auto=client.post(ROUTE+"/render",headers=headers,json={"selection":selection,"teacher":auto_teacher,"format":fmt})

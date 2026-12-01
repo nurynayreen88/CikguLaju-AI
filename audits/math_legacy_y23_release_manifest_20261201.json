@@ -39,7 +39,7 @@
     "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7"
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "39eb2df8795ac3c392a6f4077b587734d96c1e7b",
+    "web/math_legacy_y23_candidate_runtime.py": "64216da6f25dcec29014391c9857a4fa5b2a13b5",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -52,7 +52,7 @@
     "audits/math_legacy_y3_content_followup_batch03_20261201.json": "84876d528b4e509124d30b93308f67737a77a48b",
     "audits/math_legacy_y3_content_followup_batch04_20261201.json": "2ccaeca674827b898abeed1c3bd3dbaa7ac8c86a",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "0a34c82dcc24d20c9d1aa7ce97280f7c103cc219",
+    "tools/audit_math_legacy_y23_20261130.py": "e6ac1bad118ca6f4050629e242836b7898ebb0da",
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
@@ -71,7 +71,7 @@
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
-  "note": "QA_HOLD. Completed Y2 PdP 057–111 detail, support and reflection. Retained PdP 020–021. Fixed reflection justification operators and numerical labels in 109–110 after exact-matrix review.",
+  "note": "QA_HOLD. Year 2 PdP 057–111 completes detail for the 109 revised lessons; PdP 020–021 retain their existing lesson-specific content. Full source mapping, academic and user-path review remain pending.",
   "production_snapshot": {
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "web_deploy": "dep-dc79d2mtlv9c73dp5q5g",
@@ -322,6 +322,7 @@
       "MT2-PDP-020",
       "MT2-PDP-021"
     ],
-    "prior_run_46620230132": "Both Y2 jobs: 101/111. Eight auto-reflection PDF failures (022, 026, 032, 050, 052, 058, 079, 094) and two PDF activity text failures (109, 110). Both Y3 jobs: 111/111."
+    "prior_run_46620230132": "Both Y2 jobs: 101/111. Eight auto-reflection PDF failures (022, 026, 032, 050, 052, 058, 079, 094) and two PDF activity text failures (109, 110). Both Y3 jobs: 111/111.",
+    "prior_local_9454832": "111/111 technical audit on native b04a499 and 440 single-page A4 PDFs, no extracted words off-page. Additional readback identified four clipped remedial numbers (015, 038, 044, 077) and one unbold activity group (061). Rephrased those values without changing the quantities and added native PDF assertions for revised support and headings."
   }
 }
