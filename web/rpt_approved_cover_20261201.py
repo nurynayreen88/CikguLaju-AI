@@ -9,7 +9,7 @@ from web.kp2027_year1_rpt_personalize import _identity_fields
 def _norm(text):return " ".join(text.split())
 def is_approved_cover(page):
     t=_norm(page.get_text())
-    return abs(page.rect.width-841.89)<2 and abs(page.rect.height-595.28)<2 and all(t.count(x)==1 for x in ("RANCANGAN PENGAJARAN TAHUNAN","2027","Disediakan oleh:","Disemak oleh:","Disahkan oleh:")) and "NAMA GURU" not in t and "Kumpulan" not in t and "REKA BENTUK DAN TEKNOLOGI" in t
+    return abs(page.rect.width-841.89)<2 and abs(page.rect.height-595.28)<2 and all(t.count(x)==1 for x in ("RANCANGAN PENGAJARAN TAHUNAN","2027","Disediakan oleh:","Disemak oleh:","Disahkan oleh:")) and "NAMA GURU" not in t and "Kumpulan" not in t and any(label in t for label in ("REKA BENTUK DAN TEKNOLOGI","PENDIDIKAN MUZIK","PENDIDIKAN SENI VISUAL","SEJARAH"))
 
 def _fill(page,rect,value,size,align):
     if not value:return

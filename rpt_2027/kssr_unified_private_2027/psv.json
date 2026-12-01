@@ -1,0 +1,92 @@
+{
+  "files": {
+    "psv:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "7d9fa281c38bdd740a963d133dc39c2c7c27a59fae1ea1452fcff603040ad198",
+      "docx": {
+        "bytes": 82146,
+        "path": "selective-final-13-20261201/psv/tahun_2.docx",
+        "sha256": "0cac549762c48ddd5a68af717d72a3664de5b0a9c44f9a44d490a95525de0aa4"
+      },
+      "pdf": {
+        "bytes": 1136321,
+        "path": "selective-final-13-20261201/psv/tahun_2.pdf",
+        "sha256": "26fd2de8c4dca9d1b4baffd95c3f53ffc7781be0456d7ed19c2271e05330abf5"
+      },
+      "source_sha256": "b0fdd7aa6f3569692130151859c1c0d10cfed71d969f40bf9ca5bd88565e1a4a"
+    },
+    "psv:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "2b082252213caf7f774764fdba8dac95816492c601a396b8c95c3c664bad8cb7",
+      "docx": {
+        "bytes": 83333,
+        "path": "selective-final-13-20261201/psv/tahun_3.docx",
+        "sha256": "0c0bf4b95f69800ca4160abc8f1dcd0901e59b8c1a2c7cba7d06dd793ce0adb1"
+      },
+      "pdf": {
+        "bytes": 1135317,
+        "path": "selective-final-13-20261201/psv/tahun_3.pdf",
+        "sha256": "fe32ff8325331f19a291877c90c8c2dd0f839859f3162c3bf292115e15847f58"
+      },
+      "source_sha256": "bf434209d5e75a450aa1ce30d92e4e1210d9e3d480d64b93117c54d571fd8765"
+    },
+    "psv:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "9179970183a66dcd450b7f732925ca72c42dcf911e96c45d1fbd46d3e40969aa",
+      "docx": {
+        "bytes": 82717,
+        "path": "selective-final-13-20261201/psv/tahun_4.docx",
+        "sha256": "f1a65b82dbe9f1a7e2b51f2af604a2a8cd69f7514fcce201afaaf4c3b6d99ffd"
+      },
+      "pdf": {
+        "bytes": 1139126,
+        "path": "selective-final-13-20261201/psv/tahun_4.pdf",
+        "sha256": "d1e57bf77dee858f2c8eae5ee15b92542fe5ca27e84d1273b520e3b4740bcf1d"
+      },
+      "source_sha256": "063041453269d161f246cfeaafcdab97f6ad608981c5cb01ff0162548ea8ae40"
+    },
+    "psv:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "b36f50ce49d2904abbdfa8ff8c3b01a6d46108550403314d052b33da6bf66789",
+      "docx": {
+        "bytes": 83021,
+        "path": "selective-final-13-20261201/psv/tahun_5.docx",
+        "sha256": "bdc440b273ce569032884b7512b82cdb23de401852a98a667f53b0f1d387b646"
+      },
+      "pdf": {
+        "bytes": 1137177,
+        "path": "selective-final-13-20261201/psv/tahun_5.pdf",
+        "sha256": "a6672163d677b9c6962db4a6146c75600cb604b7cb05adddd7cb17b5ec65e45e"
+      },
+      "source_sha256": "5f49b0d27bac20c9e3131ae63c8fa19fd7d00e0c8419765677291f5abbc5cd81"
+    },
+    "psv:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "5f9e1a21483468ce9b52a9d89832647993736ab4e2a77b37312d91065ee813de",
+      "docx": {
+        "bytes": 84842,
+        "path": "selective-final-13-20261201/psv/tahun_6.docx",
+        "sha256": "e3b3b053c7139e191f79808c487063768465bdc47dc29859777003b69581d7c8"
+      },
+      "pdf": {
+        "bytes": 1137151,
+        "path": "selective-final-13-20261201/psv/tahun_6.pdf",
+        "sha256": "ab91f5087f595ec5ed2a5b6b42f8424793b6636514f11ab428c795b0274e5866"
+      },
+      "source_sha256": "91de6e92c2d807f6c38a0de4e3776391e08c92798f126148c3a548ad06010a16"
+    }
+  },
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "selective-final-13-20261201",
+  "status": "RELEASE_VERIFIED",
+  "subject": "psv",
+  "year": 2027
+}
