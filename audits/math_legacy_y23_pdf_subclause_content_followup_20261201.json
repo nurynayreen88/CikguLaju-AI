@@ -42,7 +42,21 @@
       ],
       "closure": "Murid bentang satu kad inventori dan terangkan nilai digit yang ditanda.",
       "materials": "Kad inventori, carta nilai tempat, kad angka dan perkataan",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 1, hlm. 14",
+      "academic_blocker": {
+        "status": "SOURCE_MAPPING_REVIEW_REQUIRED",
+        "original_sp": "1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1",
+        "textbook_sp": "1.1.1(i);1.1.1(ii);1.1.2(iii);1.4.1",
+        "reason": "Printed page 14 project explicitly labels comparison SP 1.1.2(iii), not number-word matching SP 1.1.1(iii). Preserve original mapping until verified correction; extend draft to include comparison only after source mapping approval.",
+        "proposed_objective": "Pada akhir PdP, murid dapat membaca dan menyebut nombor hingga 10 000, menyatakan nilai tempat dan nilai digit, serta membandingkan dua nombor melalui projek kad nombor.",
+        "proposed_criteria": "Bina kad nombor empat digit dengan angka dan sebutan, nyatakan nilai tempat dan nilai digit yang ditanda, bandingkan dua nombor dan nyatakan nombor sebelum serta selepas dengan betul.",
+        "proposed_activities": [
+          "Guru modelkan kad 6 284: sebut nombor, tentukan nilai tempat dan nilai digit 2, bandingkan dengan 6 248.",
+          "Pasangan bina poster bagi nombor pilihan empat digit; tulis angka dan perkataan, nilai tempat serta nilai digit, nombor lebih besar dan kecil, sebelum dan selepas.",
+          "Murid bina kad 3 076 dan bentang: tiga ribu tujuh puluh enam; digit 7 di tempat puluh bernilai 70; 3 076 lebih besar daripada 3 067; sebelum 3 075, selepas 3 077. Guru semak dan minta murid membina kad berlainan secara individu."
+        ]
+      }
     },
     {
       "lesson_id": "MT3-PDP-041",
@@ -59,7 +73,10 @@
       ],
       "closure": "Murid jelaskan bahawa penyebut mesti disamakan sebelum menambah pengangka.",
       "materials": "Jalur pecahan dan kad soalan",
-      "ready": false
+      "ready": false,
+      "scope_reference": "Jilid 1, hlm. 90–91",
+      "textbook_review_status": "TEXTBOOK_SCOPE_AND_DSKP_SUBCLAUSES_CHECKED_QA_HOLD",
+      "academic_followup": "All selected groups (i) same denominator, (ii) 2 with 4/6/8/10, (iii) 3 with 6/9 verified; original exercises cover i–iii. Answer keys checked. Retain catalogue scope."
     },
     {
       "lesson_id": "MT3-PDP-043",
@@ -78,7 +95,15 @@
       "materials": "Jalur pecahan, kad soalan, papan putih mini",
       "ready": false,
       "dskp_print_page": 42,
-      "academic_followup": "Each selected SP subclause i–iv represented by an independent assessment item; textbook scope pending"
+      "academic_followup": "All four draft items match original DSKP groups i–iv and answers are correct; page conflict held.",
+      "scope_reference": "Jilid 1, hlm. 93–94",
+      "textbook_review_status": "DSKP_SCOPE_CHECKED_TEXTBOOK_LABEL_CONFLICT_QA_HOLD",
+      "academic_blocker": {
+        "status": "SOURCE_MAPPING_REVIEW_REQUIRED",
+        "original_sp": "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)",
+        "textbook_sp_on_pages": "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(v)",
+        "reason": "Printed p94 includes group (v) denominators 4 and 8, rather than selected group (iv) 5 and 10. p95 includes 5 and 10. Do not silently replace selected subclauses or page mapping; reconcile with RPT first."
+      }
     }
   ],
   "academic_followup": {
@@ -90,5 +115,12 @@
       "MT3-PDP-043"
     ],
     "status": "QA_HOLD"
+  },
+  "y3_textbook_review": {
+    "source_drive_id": "1MW6101G6C_jC3izzpBHDjmzNKSfUeceH",
+    "pages": "14,90–95",
+    "dskp_reference": "https://anyflip.com/pqyxv/xhxj/basic/51-90",
+    "status": "QA_HOLD",
+    "note": "Three Year 3 records checked, two source conflicts flagged. No catalogue mutation or approval."
   }
 }
