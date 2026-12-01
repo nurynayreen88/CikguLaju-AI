@@ -12,12 +12,13 @@ from web.kp2027_year1_rpt_four_subject_registry import SUBJECTS
 ROOT = Path(__file__).resolve().parents[1]
 BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_activity_HOLD.zip"
 BUNDLE_SHA = "1112d88c3393da79355a15bebc6585e0a1c86167f8c8e4303e0ee3ea8ffc84a6"
-RELEASE_BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_review_release.zip"
-RELEASE_SHA = "9c332a338abdab3aa74ee0c911cafe8e0c3f417dd383f8cf1a8e6053795d42bb"
+RELEASE_BUNDLE = ROOT / "rpt_2027/kp2027/year1_four_subject_layout_release.zip"
+RELEASE_SHA = "5d0cb26beb08b5ff8d6fe3256d187fbbc7e6c5c361862c5b0beb6bb6878d688f"
 LABELS = {"bahasa_inggeris_sk":"Bahasa Inggeris SK", "bahasa_arab":"Bahasa Arab",
           "pendidikan_islam":"Pendidikan Islam", "pendidikan_moral":"Pendidikan Moral"}
 SP_COUNTS = dict(zip(LABELS,(24,20,24,57)))
 PAGES = dict(zip(LABELS,(19,13,11,12)))
+RELEASE_PAGES = dict(zip(LABELS,(21,14,12,13)))
 # Publication for teacher implementation review, not official curriculum approval.
 APPROVED_SUBJECTS = frozenset(SUBJECTS)
 
@@ -39,12 +40,15 @@ def _read_bundle(path, size, digest, status):
                 raise ValueError("Unexpected manifest status")
             if status=="SEMAKAN_PELAKSANAAN" and (m.get("qa_source_sha256")!=BUNDLE_SHA or m.get("qa_run_id")!=46551083432):
                 raise ValueError("Missing verified review provenance")
+            if status=="SEMAKAN_PELAKSANAAN" and (m.get("layout_revision")!="2026-12-01" or m.get("previous_release_sha256")!="9c332a338abdab3aa74ee0c911cafe8e0c3f417dd383f8cf1a8e6053795d42bb"):
+                raise ValueError("Unexpected layout revision")
+            pages = RELEASE_PAGES if status=="SEMAKAN_PELAKSANAAN" else PAGES
             entries={e["name"]:e for e in m["files"]}
             if len(m["files"])!=8 or set(entries)!=set(expected):
                 raise ValueError("Unexpected manifest file list")
             for s,(a,b) in SUBJECTS.items():
                 q=m["subjects"][s]
-                if q["counts"]!={"A":a,"B":b} or q["sp_count"]!=SP_COUNTS[s] or q["pdf_pages"]!=PAGES[s] or q["blank_pages"] or q["source_sp_sequence_identical"]!={"A":True,"B":True}:
+                if q["counts"]!={"A":a,"B":b} or q["sp_count"]!=SP_COUNTS[s] or q["pdf_pages"]!=pages[s] or q["blank_pages"] or q["source_sp_sequence_identical"]!={"A":True,"B":True}:
                     raise ValueError("Subject manifest mismatch")
                 if s=="pendidikan_islam" and q["focus_coverage"]!={"A":80,"B":80}:
                     raise ValueError("Missing focus points")
@@ -71,7 +75,7 @@ def read_review():
 
 @lru_cache(maxsize=1)
 def read_release():
-    return _read_bundle(RELEASE_BUNDLE,824590,RELEASE_SHA,"SEMAKAN_PELAKSANAAN")
+    return _read_bundle(RELEASE_BUNDLE,611232,RELEASE_SHA,"SEMAKAN_PELAKSANAAN")
 
 def ready(subject):
     if subject not in APPROVED_SUBJECTS:
