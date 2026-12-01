@@ -1,0 +1,426 @@
+{
+  "status": "QA_HOLD",
+  "scope": "22 remaining rejected legacy Year 3 RPH. Exact SK/SP from CI 46419478521; scope checked visually against KSSR Semakan 2017 DSKP printed pages 42,48,58,59,62,66,70. Original teaching tasks; exact source title and textbook session scope remain pending. No production integration.",
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "dskp_url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-3.pdf",
+  "records": [
+    {
+      "lesson_id": "MT3-PDP-037",
+      "title": null,
+      "sk": "3.1",
+      "sp": "3.1.1",
+      "dskp_print_page": 42,
+      "objective": "Pada akhir PdP, murid dapat menyatakan pecahan wajar bagi sebahagian daripada kumpulan.",
+      "criteria": "Nyatakan 3 daripada 4 pecahan dengan tepat.",
+      "induction": "Guru tunjuk 8 pembilang, 3 merah; murid nyatakan bahagian merah.",
+      "activities": [
+        "Murid asingkan 2 daripada 6 objek dan tulis 2/6; guru jelaskan pengangka dan penyebut.",
+        "Pasangan bina model 4/9 dan 5/8 menggunakan objek.",
+        "Murid nyatakan pecahan 3 daripada 7, 2 daripada 5, 6 daripada 10, 1 daripada 4. Kunci 3/7, 2/5, 6/10, 1/4."
+      ],
+      "closure": "Murid jelaskan penyebut sebagai jumlah objek.",
+      "materials": "Pembilang, kad pecahan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-038",
+      "title": null,
+      "sk": "3.1",
+      "sp": "3.1.2",
+      "dskp_print_page": 42,
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti pecahan setara dengan penyebut hingga 10.",
+      "criteria": "Lengkapkan 3 daripada 4 pecahan setara tepat.",
+      "induction": "Guru lipat dua jalur sama panjang kepada dua dan empat bahagian.",
+      "activities": [
+        "Murid tindihkan model 1/2 dan 2/4; guru tunjuk 3/6.",
+        "Pasangan padankan 1/3 dengan 2/6 dan 2/5 dengan 4/10.",
+        "Murid lengkapkan 1/2=__/8, 1/3=__/9, 3/4=__/8, 2/5=__/10. Kunci 4,3,6,4."
+      ],
+      "closure": "Murid terangkan mengapa nilai tidak berubah.",
+      "materials": "Jalur pecahan, kad padanan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-039",
+      "title": null,
+      "sk": "3.1",
+      "sp": "3.1.3",
+      "dskp_print_page": 42,
+      "objective": "Pada akhir PdP, murid dapat memudahkan pecahan wajar berpenyebut hingga 10.",
+      "criteria": "Permudah 3 daripada 4 pecahan dengan tepat.",
+      "induction": "Guru papar 2/4 dan 1/2; murid banding jalur.",
+      "activities": [
+        "Guru modelkan 6/8=3/4 dengan membahagi kedua-dua nombor dengan 2.",
+        "Pasangan permudah 4/6 dan 6/10 menggunakan model.",
+        "Murid permudah 2/6, 4/8, 3/9, 8/10. Kunci 1/3,1/2,1/3,4/5."
+      ],
+      "closure": "Murid semak tiada faktor sepunya melebihi satu.",
+      "materials": "Jalur pecahan, kad faktor",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-042",
+      "title": null,
+      "sk": "3.1",
+      "sp": "3.1.5",
+      "dskp_print_page": 42,
+      "objective": "Pada akhir PdP, murid dapat menambah pecahan wajar berpenyebut sama atau berkaitan dengan hasil pecahan wajar.",
+      "criteria": "Jawab 3 daripada 4 hasil tambah tepat.",
+      "induction": "Guru tunjuk dua jalur, 1/4 dan 2/4; murid gabung.",
+      "activities": [
+        "Guru modelkan 1/2+1/4=3/4 menggunakan jalur setara.",
+        "Pasangan jawab 1/3+1/6 dan 1/5+3/10.",
+        "Murid jawab 1/8+3/8, 1/2+1/6, 1/3+2/9, 1/4+3/8. Kunci 1/2,2/3,5/9,5/8."
+      ],
+      "closure": "Murid jelaskan keperluan penyebut sama sebelum tambah.",
+      "materials": "Jalur pecahan, kad soalan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-059",
+      "title": null,
+      "sk": "4.3",
+      "sp": "4.3.1",
+      "dskp_print_page": 48,
+      "objective": "Pada akhir PdP, murid dapat mengira operasi gabungan tambah dan tolak wang hingga RM10 000.",
+      "criteria": "Jawab 3 daripada 4 pengiraan tepat.",
+      "induction": "Guru papar rekod baki, simpanan dan belanja.",
+      "activities": [
+        "Guru modelkan RM1250+RM480−RM350=RM1380 dari kiri ke kanan.",
+        "Pasangan kira RM2400−RM850+RM620 dan RM3800+RM900−RM1250.",
+        "Murid jawab RM1500+RM750−RM600, RM3200−RM450+RM125, RM7800−RM2300+RM1500, RM4600+RM850−RM1200. Kunci RM1650, RM2875, RM7000, RM4250."
+      ],
+      "closure": "Murid semak satu baki melalui operasi songsang.",
+      "materials": "Kad transaksi, jadual baki",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-060",
+      "title": null,
+      "sk": "4.4",
+      "sp": "4.4.1",
+      "dskp_print_page": 48,
+      "objective": "Pada akhir PdP, murid dapat mendarab nilai wang dengan nombor satu digit, 10, 100 atau 1000 dalam lingkungan RM10 000.",
+      "criteria": "Jawab 3 daripada 4 hasil darab tepat.",
+      "induction": "Guru papar 4 beg berharga RM125 setiap satu.",
+      "activities": [
+        "Guru modelkan RM125×4=RM500 serta RM12×100=RM1200.",
+        "Pasangan banding RM36×10 dan RM3.60×100.",
+        "Murid jawab RM85×6, RM24×10, RM35×100, RM8×1000. Kunci RM510, RM240, RM3500, RM8000."
+      ],
+      "closure": "Murid jelaskan semakan hasil dengan bahagi.",
+      "materials": "Kad harga, carta nilai tempat",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-080",
+      "title": null,
+      "sk": "6.1",
+      "sp": "6.1.1",
+      "dskp_print_page": 58,
+      "objective": "Pada akhir PdP, murid dapat menukar ukuran meter dan sentimeter.",
+      "criteria": "Tukar 3 daripada 4 ukuran tepat.",
+      "induction": "Guru ukur pita 1 m menggunakan pembaris berskala cm.",
+      "activities": [
+        "Guru tunjuk 1 m=100 cm dan 2 m 35 cm=235 cm.",
+        "Pasangan tukar 4 m 8 cm dan 360 cm kepada unit sepadan.",
+        "Murid tukar 5 m kepada cm, 3 m 42 cm kepada cm, 280 cm kepada m dan cm, 705 cm kepada m dan cm. Kunci 500 cm,342 cm,2 m 80 cm,7 m 5 cm."
+      ],
+      "closure": "Murid nyatakan faktor penukaran.",
+      "materials": "Pita ukur, kad unit",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-081",
+      "title": null,
+      "sk": "6.1",
+      "sp": "6.1.2",
+      "dskp_print_page": 58,
+      "objective": "Pada akhir PdP, murid dapat menambah hingga tiga ukuran panjang melibatkan m dan cm.",
+      "criteria": "Jawab 3 daripada 4 jumlah panjang tepat.",
+      "induction": "Guru gabung dua jalur dan tanya panjang keseluruhan.",
+      "activities": [
+        "Guru modelkan 2 m 75 cm+1 m 40 cm=4 m 15 cm.",
+        "Pasangan jumlahkan 1 m 20 cm+2 m 35 cm+45 cm.",
+        "Murid jawab 3 m+45 cm; 1 m 65 cm+2 m 50 cm; 2 m 30 cm+75 cm+1 m; 90 cm+1 m 40 cm+80 cm. Kunci 3 m 45 cm,4 m 15 cm,4 m 5 cm,3 m 10 cm."
+      ],
+      "closure": "Murid jelaskan pengumpulan 100 cm menjadi 1 m.",
+      "materials": "Jalur, carta unit",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-082",
+      "title": null,
+      "sk": "6.1",
+      "sp": "6.1.3",
+      "dskp_print_page": 58,
+      "objective": "Pada akhir PdP, murid dapat menolak sehingga dua ukuran panjang daripada satu ukuran.",
+      "criteria": "Jawab 3 daripada 4 baki panjang tepat.",
+      "induction": "Guru tunjuk reben 3 m dan potongan 75 cm.",
+      "activities": [
+        "Guru modelkan 4 m 20 cm−1 m 65 cm=2 m 55 cm.",
+        "Pasangan kira 5 m−1 m 40 cm−85 cm.",
+        "Murid jawab 3 m−80 cm; 4 m 10 cm−2 m 35 cm; 6 m−1 m 50 cm−75 cm; 5 m 20 cm−2 m−90 cm. Kunci 2 m 20 cm,1 m 75 cm,3 m 75 cm,2 m 30 cm."
+      ],
+      "closure": "Murid semak satu baki melalui tambah.",
+      "materials": "Pita ukur, kad panjang",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-085",
+      "title": null,
+      "sk": "6.2",
+      "sp": "6.2.1",
+      "dskp_print_page": 58,
+      "objective": "Pada akhir PdP, murid dapat menukar ukuran kilogram dan gram.",
+      "criteria": "Tukar 3 daripada 4 ukuran tepat.",
+      "induction": "Guru papar bungkusan 1 kg dan empat bungkusan 250 g.",
+      "activities": [
+        "Guru modelkan 1 kg=1000 g dan 2 kg 300 g=2300 g.",
+        "Pasangan tukar 4 kg 50 g dan 3750 g.",
+        "Murid tukar 3 kg kepada g, 2 kg 450 g kepada g, 5600 g kepada kg dan g, 7050 g kepada kg dan g. Kunci 3000 g,2450 g,5 kg 600 g,7 kg 50 g."
+      ],
+      "closure": "Murid nyatakan faktor penukaran.",
+      "materials": "Penimbang, bungkusan, kad unit",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-086",
+      "title": null,
+      "sk": "6.2",
+      "sp": "6.2.2",
+      "dskp_print_page": 58,
+      "objective": "Pada akhir PdP, murid dapat menambah sehingga tiga ukuran jisim dalam kg dan g.",
+      "criteria": "Jawab 3 daripada 4 jumlah jisim tepat.",
+      "induction": "Guru papar jisim dua bungkusan makanan.",
+      "activities": [
+        "Guru modelkan 1 kg 750 g+2 kg 400 g=4 kg 150 g.",
+        "Pasangan kira 2 kg 300 g+800 g+1 kg 100 g.",
+        "Murid jawab 2 kg+350 g; 1 kg 650 g+2 kg 500 g; 2 kg+750 g+500 g; 1 kg 200 g+2 kg 400 g+900 g. Kunci 2 kg 350 g,4 kg 150 g,3 kg 250 g,4 kg 500 g."
+      ],
+      "closure": "Murid jelaskan pengumpulan 1000 g menjadi 1 kg.",
+      "materials": "Kad jisim, carta unit",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-087",
+      "title": null,
+      "sk": "6.2",
+      "sp": "6.2.3",
+      "dskp_print_page": 58,
+      "objective": "Pada akhir PdP, murid dapat menolak sehingga dua ukuran jisim daripada satu ukuran.",
+      "criteria": "Jawab 3 daripada 4 baki jisim tepat.",
+      "induction": "Guru tunjuk beg beras dan situasi mengambil sebahagian.",
+      "activities": [
+        "Guru modelkan 5 kg 200 g−2 kg 650 g=2 kg 550 g.",
+        "Pasangan kira 6 kg−1 kg 250 g−750 g.",
+        "Murid jawab 3 kg−450 g; 4 kg 100 g−1 kg 300 g; 7 kg−2 kg 500 g−750 g; 5 kg 200 g−1 kg−900 g. Kunci 2 kg 550 g,2 kg 800 g,3 kg 750 g,3 kg 300 g."
+      ],
+      "closure": "Murid semak satu baki melalui tambah.",
+      "materials": "Kad jisim, carta unit",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-090",
+      "title": null,
+      "sk": "6.3",
+      "sp": "6.3.1",
+      "dskp_print_page": 59,
+      "objective": "Pada akhir PdP, murid dapat menukar ukuran liter dan mililiter.",
+      "criteria": "Tukar 3 daripada 4 ukuran tepat.",
+      "induction": "Guru tunjuk empat cawan 250 mL dan jag 1 L.",
+      "activities": [
+        "Guru modelkan 1 L=1000 mL serta 2 L 350 mL=2350 mL.",
+        "Pasangan tukar 3 L 75 mL dan 4600 mL.",
+        "Murid tukar 4 L kepada mL, 2 L 125 mL kepada mL, 1750 mL kepada L dan mL, 6090 mL kepada L dan mL. Kunci 4000 mL,2125 mL,1 L 750 mL,6 L 90 mL."
+      ],
+      "closure": "Murid nyatakan hubungan liter dan mililiter.",
+      "materials": "Jag, cawan penyukat, kad unit",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-091",
+      "title": null,
+      "sk": "6.3",
+      "sp": "6.3.2",
+      "dskp_print_page": 59,
+      "objective": "Pada akhir PdP, murid dapat menambah hingga tiga isi padu cecair dalam L dan mL.",
+      "criteria": "Jawab 3 daripada 4 jumlah isi padu tepat.",
+      "induction": "Guru papar dua jag air berlabel sukatan.",
+      "activities": [
+        "Guru modelkan 1 L 800 mL+2 L 350 mL=4 L 150 mL.",
+        "Pasangan jumlah 1 L 250 mL+500 mL+1 L 400 mL.",
+        "Murid jawab 2 L+450 mL; 1 L 750 mL+2 L 600 mL; 1 L+800 mL+400 mL; 2 L 100 mL+1 L 300 mL+900 mL. Kunci 2 L 450 mL,4 L 350 mL,2 L 200 mL,4 L 300 mL."
+      ],
+      "closure": "Murid jelaskan bila perlu menukar mL kepada L.",
+      "materials": "Jag penyukat, kad sukatan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-092",
+      "title": null,
+      "sk": "6.3",
+      "sp": "6.3.3",
+      "dskp_print_page": 59,
+      "objective": "Pada akhir PdP, murid dapat menolak sehingga dua isi padu cecair daripada satu ukuran.",
+      "criteria": "Jawab 3 daripada 4 baki isi padu tepat.",
+      "induction": "Guru tunjuk bekas 3 L dan situasi menuang 750 mL.",
+      "activities": [
+        "Guru modelkan 4 L 100 mL−1 L 550 mL=2 L 550 mL.",
+        "Pasangan kira 6 L−2 L 250 mL−500 mL.",
+        "Murid jawab 3 L−250 mL; 5 L 200 mL−2 L 600 mL; 7 L−1 L 500 mL−750 mL; 4 L 150 mL−1 L−800 mL. Kunci 2 L 750 mL,2 L 600 mL,4 L 750 mL,2 L 350 mL."
+      ],
+      "closure": "Murid semak baki melalui tambah.",
+      "materials": "Jag, kad sukatan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-098",
+      "title": null,
+      "sk": "7.2",
+      "sp": "7.2.1",
+      "dskp_print_page": 62,
+      "objective": "Pada akhir PdP, murid dapat membezakan prisma dan bukan prisma melalui ciri model.",
+      "criteria": "Kelaskan 3 daripada 4 model dengan tepat serta nyatakan satu ciri.",
+      "induction": "Guru tunjuk kuboid dan kon; murid banding tapak.",
+      "activities": [
+        "Guru banding prisma segi tiga dengan piramid menggunakan muka, tapak, bucu dan tepi.",
+        "Pasangan asingkan kubus, silinder, kuboid dan sfera serta beri alasan.",
+        "Murid kelaskan kubus, kon, prisma segi tiga dan piramid segi empat sama. Kunci prisma,bukan,prisma,bukan; nyatakan ciri satu model."
+      ],
+      "closure": "Murid rumuskan prisma mempunyai dua tapak poligon sepadan.",
+      "materials": "Model pepejal, kad ciri",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-099",
+      "title": null,
+      "sk": "7.3",
+      "sp": "7.3.1",
+      "dskp_print_page": 62,
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti pentagon, heksagon, heptagon dan oktagon sekata.",
+      "criteria": "Namakan 3 daripada 4 poligon sekata tepat.",
+      "induction": "Guru papar tanda berhenti berbentuk oktagon; murid kira sisi.",
+      "activities": [
+        "Guru perkenal empat poligon sekata melalui bilangan sisi sama panjang dan sudut sama besar.",
+        "Pasangan padankan model lima hingga lapan sisi dengan nama; asingkan contoh tidak sekata.",
+        "Murid namakan empat kad poligon sekata yang diputar: 7,5,8,6 sisi. Kunci heptagon,pentagon,oktagon,heksagon."
+      ],
+      "closure": "Murid jelaskan maksud poligon sekata.",
+      "materials": "Kad poligon sekata, pembaris",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-104",
+      "title": null,
+      "sk": "8.1",
+      "sp": "8.1.2",
+      "dskp_print_page": 66,
+      "objective": "Pada akhir PdP, murid dapat menamakan objek pada kedudukan yang diberikan dalam grid sukuan pertama.",
+      "criteria": "Namakan 3 daripada 4 objek pada koordinat tepat.",
+      "induction": "Guru tunjuk grid dengan objek mainan; murid kenal paksi mengufuk dan mencancang.",
+      "activities": [
+        "Guru letak buku di (2,1), pensel di (4,3); murid baca kedudukan mengufuk dahulu.",
+        "Pasangan gunakan grid lain dengan kerusi (1,3), meja (3,2) dan jam (5,1).",
+        "Guru sediakan grid 0–5: bola (1,2), botol (4,1), topi (3,5), beg (2,4). Murid namakan objek pada empat koordinat itu dalam urutan (3,5),(1,2),(2,4),(4,1). Kunci topi,bola,beg,botol."
+      ],
+      "closure": "Murid terangkan urutan membaca paksi.",
+      "materials": "Grid, kad gambar",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-105",
+      "title": null,
+      "sk": "8.1",
+      "sp": "8.1.3",
+      "dskp_print_page": 66,
+      "objective": "Pada akhir PdP, murid dapat menentukan koordinat objek pada grid sukuan pertama.",
+      "criteria": "Tulis 3 daripada 4 koordinat dengan urutan paksi tepat.",
+      "induction": "Guru tandakan titik asal dan objek pada grid.",
+      "activities": [
+        "Guru modelkan cara mencari koordinat objek di (3,2): kanan tiga, atas dua.",
+        "Pasangan tentukan koordinat dua objek yang diletakkan pada (2,5) dan (4,1).",
+        "Guru letak ikan di (1,4), kucing di (5,2), burung di (3,3), arnab di (2,1) pada grid tanpa label koordinat objek. Murid rekod pasangan tertib. Guru semak 3/4."
+      ],
+      "closure": "Murid terangkan beza (1,4) dengan (4,1).",
+      "materials": "Grid, kad haiwan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-107",
+      "title": null,
+      "sk": "8.1",
+      "sp": "8.1.3",
+      "dskp_print_page": 66,
+      "objective": "Pada akhir PdP, murid dapat menentukan kedudukan objek pada paksi mengufuk dan mencancang dalam peta grid.",
+      "criteria": "Tulis 3 daripada 4 koordinat lokasi dengan tepat.",
+      "induction": "Guru tunjuk peta grid rekaan sekolah; murid kenal titik asal.",
+      "activities": [
+        "Guru modelkan membaca kedudukan kantin pada (4,2) dengan dua paksi.",
+        "Pasangan letak simbol perpustakaan dan pejabat pada grid lalu bertukar peta.",
+        "Guru sediakan peta dengan surau (2,6), makmal (5,3), dewan (6,1), taman (3,4), tanpa label pasangan tertib. Murid rekod koordinat empat lokasi; semak kunci tersebut."
+      ],
+      "closure": "Murid jelaskan kepentingan urutan paksi ketika membaca peta.",
+      "materials": "Peta grid rekaan, simbol lokasi",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-108",
+      "title": null,
+      "sk": "9.1",
+      "sp": "9.1.1",
+      "dskp_print_page": 70,
+      "objective": "Pada akhir PdP, murid dapat mengumpul, mengelaskan dan menyusun data kategori harian.",
+      "criteria": "Rekod 4 daripada 5 kekerapan kategori tepat.",
+      "induction": "Guru beri kad pilihan aktiviti; murid cadang kategori.",
+      "activities": [
+        "Guru modelkan merekod respons melalui tanda gundal dan jadual kekerapan.",
+        "Pasangan kumpul pilihan daripada sepuluh kad latihan lalu semak jumlah.",
+        "Murid susun data kad A,B,C,A,D,B,E,A,C,D,B,A,E,C,A. Kunci A5,B3,C3,D2,E2; jumlah15. Guru semak kekerapan."
+      ],
+      "closure": "Murid jelaskan bagaimana jadual membantu menyemak data.",
+      "materials": "Kad kategori, jadual gundal",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    },
+    {
+      "lesson_id": "MT3-PDP-109",
+      "title": null,
+      "sk": "9.2",
+      "sp": "9.2.1",
+      "dskp_print_page": 70,
+      "objective": "Pada akhir PdP, murid dapat membaca dan mendapatkan maklumat daripada carta pai.",
+      "criteria": "Jawab 3 daripada 4 soalan berdasarkan carta pai tepat.",
+      "induction": "Guru papar carta pai dengan empat sektor; murid kenal tajuk dan petunjuk.",
+      "activities": [
+        "Guru modelkan membaca carta pilihan buah yang dibahagi kepada 8 sektor sama: epal 4, pisang 2, oren 1, anggur 1.",
+        "Pasangan baca carta 10 sektor: merah 5, biru 3, hijau 2; tentukan bahagian terbesar.",
+        "Guru lukis carta pai 12 sektor sama: membaca 5, melukis 3, muzik 2, sukan 2. Murid nyatakan aktiviti terbesar, dua kategori sama, beza membaca dan melukis, jumlah muzik dan sukan. Kunci membaca,muzik/sukan,2,4 sektor."
+      ],
+      "closure": "Murid jelaskan fungsi petunjuk carta.",
+      "materials": "Carta pai guru dengan sektor sama saiz, kad soalan",
+      "ready": false,
+      "identity_status": "TITLE_AND_TEXTBOOK_PENDING"
+    }
+  ]
+}
