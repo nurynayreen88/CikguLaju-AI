@@ -66,17 +66,29 @@
       "title": "Tolak Pecahan",
       "sk": "3.1",
       "sp": "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)",
-      "objective": "Pada akhir PdP, murid dapat menolak pecahan wajar daripada satu keseluruhan atau pecahan wajar berpenyebut sama atau berkaitan.",
-      "criteria": "Jawab sekurang-kurangnya 3 daripada 4 hasil tolak dengan tepat.",
+      "objective": "Pada akhir PdP, murid dapat menolak dua pecahan wajar berpenyebut sama atau berpenyebut berkaitan mengikut SP yang dipilih.",
+      "criteria": "Jawab sekurang-kurangnya 3 daripada 4 hasil tolak, meliputi empat jenis pasangan penyebut yang dipilih.",
       "induction": "Guru lorek 5/8 daripada jalur dan padam 2/8; murid tentukan baki.",
       "activities": [
-        "Guru modelkan 1−3/5=2/5 dan 7/9−4/9=1/3 menggunakan jalur pecahan.",
-        "Pasangan selesaikan 3/4−1/2 dan 5/6−1/3 melalui pecahan setara.",
-        "Murid jawab 1−3/8, 7/10−3/10, 3/4−1/4 dan 5/6−1/2. Kunci: 5/8, 2/5, 1/2, 1/3."
+        "Guru modelkan 7/9−4/9=1/3 dan 7/8−1/2=3/8 menggunakan jalur pecahan setara.",
+        "Pasangan selesaikan 5/6−1/3 dan 7/10−2/5; terangkan penukaran kepada penyebut sama.",
+        "Murid jawab 7/10−3/10, 5/8−1/2, 7/9−1/3 dan 9/10−2/5. Kunci: 2/5, 1/8, 4/9, 1/2."
       ],
       "closure": "Murid semak satu hasil tolak dengan tambah.",
       "materials": "Jalur pecahan, kad soalan, papan putih mini",
-      "ready": false
+      "ready": false,
+      "dskp_print_page": 42,
+      "academic_followup": "Each selected SP subclause i–iv represented by an independent assessment item; textbook scope pending"
     }
-  ]
+  ],
+  "academic_followup": {
+    "source": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-3.pdf",
+    "printed_pages": [
+      42
+    ],
+    "ids": [
+      "MT3-PDP-043"
+    ],
+    "status": "QA_HOLD"
+  }
 }
