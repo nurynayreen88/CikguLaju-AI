@@ -36,7 +36,17 @@
     "status": "PENDING",
     "previous_run_id": 46627126041,
     "reason": "Owner restored original 21–23 November design with 11 pt identity panel, 9 pt content/teacher panel, regular identity values and Word-derived PDF.",
-    "word_style_commit": "6e2b952b6a2d48c4189bc30e179cee2a1d6460b0"
+    "word_style_commit": "e74f0afc0b4e351eee75d6461cb443ae7884b780",
+    "owner_approved_sample": "RPH_Matematik_T2_PdP001_Kemas_Spacing.docx",
+    "local_batch_evidence": {
+      "year2": 111,
+      "year3": 111,
+      "word": 222,
+      "word_derived_pdf": 222,
+      "single_page": 222,
+      "source_text_preserved": true,
+      "scope": "Offline existing QA documents with test teacher metadata/reflection; not native delivery proof, not new academic sign-off."
+    }
   },
   "candidate_git_blobs": {
     "web/math_legacy_y23_candidate_runtime.py": "0c09921252f6b10123596bb25b54fcbf6d668a6b",
@@ -52,7 +62,7 @@
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
-    "web/math_legacy_y23_premium_header.py": "c1693410701154b90d4c9ecd41f20d1958a75516",
+    "web/math_legacy_y23_premium_header.py": "821181b47011e356a48e84ddc0d6c27d3dab4e6d",
     "audits/math_legacy_y23_dskp_descriptions_20261201.json": "12a04e8dc95c8643d331eb0da3e554952ec33b9f",
     "audits/math_legacy_y2_mapping_review_20261201.json": "4be048415a1fd85a527eded2b188adfab991b716",
     "web/telegram_verified_sequence_rph_bridge.py": "a2b29a8a38a179fc6871d584c37268718ff08f33"
@@ -61,5 +71,5 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Restore original Word layout and verified Word-derived PDF, then authenticate teacher delivery. Prior academic and content QA retained; no publication yet."
+  "blocker": "Runtime PDF-from-Word integration, updated tests for approved typography, real automatic reflection and authenticated teacher delivery remain unverified. Do not activate yet."
 }
