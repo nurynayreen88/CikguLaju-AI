@@ -1,63 +1,49 @@
-"""Exact legacy Maths header cell swap, isolated from shared RPH renderers."""
+"""Preserve wider left subject box and the complete right teacher box, including Hari."""
 from io import BytesIO
 
-def swap_word_header(data):
+def emphasize_word_header(data):
     from docx import Document
+    from docx.shared import Pt
     doc=Document(BytesIO(data))
     table=doc.tables[0]
     assert len(table.rows)==1 and len(table.columns)==2
     left,right=table.rows[0].cells
+    assert table.columns[0].width>table.columns[1].width
     assert left.text.startswith('Mata Pelajaran\tMatematik\nTahun/Tingkatan\tTahun ')
-    assert right.text.startswith('Kelas\t') and '\nTarikh\t' in right.text and '\nMasa\t' in right.text and '\nBilangan Murid\t' in right.text
-    # Move complete cells, retaining widths, text, shading, typography and tab stops.
-    left._tc.addprevious(right._tc)
-    a,b=table._tbl.tblGrid.gridCol_lst
-    a.addprevious(b)
+    assert [p.text.split('\t',1)[0] for p in right.paragraphs]==['Kelas','Tarikh','Hari','Masa','Bilangan Murid']
+    for p,size in zip(left.paragraphs[:2],(12,11)):
+        assert len(p.runs)==3
+        assert p.runs[0].text in ('Mata Pelajaran','Tahun/Tingkatan')
+        p.runs[2].bold=True
+        p.runs[2].font.size=Pt(size)
     out=BytesIO(); doc.save(out)
     return out.getvalue()
 
-def swap_pdf_header(data):
+def emphasize_pdf_header(data):
     from pypdf import PdfReader,PdfWriter
-    from pypdf.generic import FloatObject
+    from pypdf.generic import FloatObject,NameObject
     reader=PdfReader(BytesIO(data)); assert len(reader.pages)==1
     writer=PdfWriter(clone_from=reader)
     page=writer.pages[0]; stream=page.get_contents(); ops=stream.operations
-    # Track the graphics-state tree to find the two native header cells.
-    stack=[]; ends={}; parents={}; label_paths={}
-    for i,(args,op) in enumerate(ops):
-        if op==b'q':
-            parents[i]=stack[-1] if stack else None; stack.append(i)
-        elif op==b'Q':
-            assert stack; ends[stack.pop()]=i
-        elif op==b'Tj' and len(args)==1 and str(args[0]) in ('Mata Pelajaran','Kelas'):
-            label=str(args[0]); assert label not in label_paths; label_paths[label]=tuple(stack)
-    assert not stack and set(label_paths)=={'Mata Pelajaran','Kelas'}
-    a,b=label_paths['Mata Pelajaran'],label_paths['Kelas']
-    common=[x for x,y in zip(a,b) if x==y]; header=common[-1]
-    subject,teacher=a[len(common)],b[len(common)]
-    assert parents[subject]==parents[teacher]==header and subject<ends[subject]<teacher<ends[teacher]<ends[header]
-    assert all(ops[x+1][1]==b'cm' and list(ops[x+1][0][:4])==[1,0,0,1] for x in (subject,teacher))
-    rects=[i for i in range(header+1,subject) if ops[i][1]==b're']
-    assert len(rects)==2
-    full,narrow=(ops[i][0] for i in rects)
-    wide,short=float(narrow[0]),float(narrow[2]); h=float(full[1])
-    def near(x,y): return abs(float(x)-float(y))<0.01
-    assert near(full[0],0) and wide>short>0 and near(full[2],wide+short)
-    assert near(narrow[1],h) and near(full[3],-h) and near(narrow[3],-h)
-    assert near(ops[teacher+1][0][4]-ops[subject+1][0][4],wide)
-    narrow[0]=FloatObject(0)
-    divider=[]
-    for i in range(ends[teacher]+1,ends[header]-1):
-        ma,mo=ops[i]; la,lo=ops[i+1]
-        if mo==b'm' and lo==b'l' and near(ma[0],wide) and near(la[0],wide) and near(ma[1],0) and near(la[1],h):
-            divider.append(i)
-    assert len(divider)==1
-    for i in (divider[0],divider[0]+1): ops[i][0][0]=FloatObject(short)
-    for i,dx in ((subject,short),(teacher,-wide)):
-        args=ops[i+1][0]; args[4]=FloatObject(float(args[4])+dx)
-    # Keep semantic reading order as well as physical placement.
-    s_end,t_end=ends[subject],ends[teacher]
-    stream.operations=ops[:subject]+ops[teacher:t_end+1]+ops[s_end+1:teacher]+ops[subject:s_end+1]+ops[t_end+1:]
+    # The native header already provides the correct wide left subject
+    # cell and five right-side teacher fields. Leave every box, position,
+    # title, date, day, body and user value unchanged.
+    def find_label(label):
+        return next(i for i,(args,op) in enumerate(ops) if op==b'Tj' and len(args)==1 and str(args[0])==label)
+    sub,yr,topic,cls,dt,day,tm,n=(find_label(x) for x in ('Mata Pelajaran','Tahun/Tingkatan','Tajuk','Kelas','Tarikh','Hari','Masa','Bilangan Murid'))
+    assert sub<yr<topic<cls<dt<day<tm<n
+    for start,end,prefix,size in ((sub,yr,'Matematik',10.5),(yr,topic,'Tahun ',10)):
+        matches=[i for i in range(start+1,end) if ops[i][1]==b'Tj' and str(ops[i][0][0]).startswith(prefix)]
+        assert len(matches)==1
+        j=matches[0]
+        font=max(i for i in range(start+1,j) if ops[i][1]==b'Tf')
+        assert str(ops[font][0][0])=='/F1'
+        assert float(ops[font][0][1])<size
+        # F2 is the native Helvetica-Bold font already used in labels.
+        assert str(page['/Resources']['/Font']['/F2'].get_object()['/BaseFont'])=='/Helvetica-Bold'
+        ops[font][0][0]=NameObject('/F2')
+        ops[font][0][1]=FloatObject(size)
+    stream.operations=ops
     page.replace_contents(stream)
     out=BytesIO(); writer.write(out)
     return out.getvalue()
@@ -96,8 +82,8 @@ def install_private_header(runtime, *, private_qa=False):
             return result
         return scoped
     try:
-        runtime.create_word_file=wrap(originals["create_word_file"],swap_word_header)
-        runtime.create_pdf_file=wrap(originals["create_pdf_file"],swap_pdf_header)
+        runtime.create_word_file=wrap(originals["create_word_file"],emphasize_word_header)
+        runtime.create_pdf_file=wrap(originals["create_pdf_file"],emphasize_pdf_header)
     except Exception:
         for name,value in originals.items():
             setattr(runtime,name,value)
