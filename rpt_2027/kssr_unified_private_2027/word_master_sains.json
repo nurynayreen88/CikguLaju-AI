@@ -1,0 +1,71 @@
+{
+  "status": "RELEASE_VERIFIED",
+  "year": 2027,
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "word-master-36-20261201",
+  "files": {
+    "sains:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "a865e8cd987f0d2ac30be3ad58800892c55f1bf2ad195f8d96ad65f624c58d1e",
+      "docx": {
+        "bytes": 79294,
+        "path": "word-master-20-20261201/sains/tahun_2.docx",
+        "sha256": "224fd6d008034f9376b5c149a4531057612482ccf19bf65b10cc8c9c16755d56"
+      },
+      "master_docx_sha256": "224fd6d008034f9376b5c149a4531057612482ccf19bf65b10cc8c9c16755d56",
+      "pages": 13,
+      "pdf": {
+        "bytes": 353627,
+        "path": "word-master-20-20261201/sains/tahun_2.pdf",
+        "sha256": "bcb7d2ef425196f4717c4c1ee2be1b31d5b20951c9989be999963aba64eb5443"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "0fd06eea9867fa67d2afb898d99a397a74984b578e4f1490be7a3daec16e4386",
+      "release_id": "word-master-20-20261201"
+    },
+    "sains:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "d5cbf35d00f747b767979870adb54e72ca28d6633d9dc6d8a1fd3925ccaa2d23",
+      "docx": {
+        "bytes": 79305,
+        "path": "word-master-20-20261201/sains/tahun_3.docx",
+        "sha256": "52e6227924f9d824d919c3e193a72b7423ecd98dc91475f14d4102076fd3eaf9"
+      },
+      "master_docx_sha256": "52e6227924f9d824d919c3e193a72b7423ecd98dc91475f14d4102076fd3eaf9",
+      "pages": 15,
+      "pdf": {
+        "bytes": 381582,
+        "path": "word-master-20-20261201/sains/tahun_3.pdf",
+        "sha256": "4fcd82afa09efd9d83e5a820d4b9931137ec86834e1202446ee521f9ed1be597"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "06cb134948b6ae8e68fc3bc03a2ce5df425df92a9d803dcc05951471d8786fd9",
+      "release_id": "word-master-20-20261201"
+    },
+    "sains:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "6ce03f962c6b257d9d138c3896885ffb06e81c8f75f5abbebc03019cf53f8a93",
+      "docx": {
+        "bytes": 79405,
+        "path": "word-master-20-20261201/sains/tahun_4.docx",
+        "sha256": "1c16dc2bf5e697964536d6fb2f3d49456fe8dcebaf811418b4626d48c999673a"
+      },
+      "master_docx_sha256": "1c16dc2bf5e697964536d6fb2f3d49456fe8dcebaf811418b4626d48c999673a",
+      "pages": 13,
+      "pdf": {
+        "bytes": 351660,
+        "path": "word-master-20-20261201/sains/tahun_4.pdf",
+        "sha256": "e87b76c47a3003f035b743b75c5f609e08796a089803cc1b5a57cb669c23dd27"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "05fb79906df3b0c27df77f0c747265980137440382b6b3c22c66c0e689115efa",
+      "release_id": "word-master-20-20261201"
+    }
+  }
+}

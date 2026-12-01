@@ -1,0 +1,51 @@
+{
+  "status": "RELEASE_VERIFIED",
+  "year": 2027,
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "word-master-36-20261201",
+  "files": {
+    "matematik:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "a7134bbdf48be463641c324ff2732058412730d792d34bbcc3e177727f668b0d",
+      "docx": {
+        "bytes": 83868,
+        "path": "word-master-20-20261201/matematik/tahun_2.docx",
+        "sha256": "049a7e7eb7cf41686fbaadd3983de16775411f606eb791d77e1842de3ee9e5d1"
+      },
+      "master_docx_sha256": "049a7e7eb7cf41686fbaadd3983de16775411f606eb791d77e1842de3ee9e5d1",
+      "pages": 32,
+      "pdf": {
+        "bytes": 518287,
+        "path": "word-master-20-20261201/matematik/tahun_2.pdf",
+        "sha256": "998d820b1ccac0079cf1b9c8d4f128b5511a3f0eb4eb98caffd4b79a14c2803b"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "d675e0e419d3597ece0c9e3340fcbdb1f787535988a4912fda8f00c90b8bccf6",
+      "release_id": "word-master-20-20261201"
+    },
+    "matematik:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "1d2c686428e228cf416f3f57938054468faf3ece7ab275fe4111ca9d35281122",
+      "docx": {
+        "bytes": 86009,
+        "path": "word-master-20-20261201/matematik/tahun_3.docx",
+        "sha256": "a7a36d6d5282080f88bf4b95240b9a218ceaf48f4a1bd6dda6d06bd3dbbdc510"
+      },
+      "master_docx_sha256": "a7a36d6d5282080f88bf4b95240b9a218ceaf48f4a1bd6dda6d06bd3dbbdc510",
+      "pages": 35,
+      "pdf": {
+        "bytes": 533838,
+        "path": "word-master-20-20261201/matematik/tahun_3.pdf",
+        "sha256": "d770fca863616cb34228be1d76142a7373332d56a5a936e43e2b5ed9d10c348a"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "07a383d5c1f2560093f808affc9770081cb539d026230918d22623fcef0bd88b",
+      "release_id": "word-master-20-20261201"
+    }
+  }
+}

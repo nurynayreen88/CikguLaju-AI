@@ -1,0 +1,111 @@
+{
+  "status": "RELEASE_VERIFIED",
+  "year": 2027,
+  "groups": [
+    "A",
+    "B"
+  ],
+  "release_id": "word-master-36-20261201",
+  "files": {
+    "pjpk:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "d6fb05992a3e2ba90ba7c7613d459c090e0296ff76afd2b67c092e8758ac9f6b",
+      "docx": {
+        "bytes": 88998,
+        "path": "word-master-20-20261201/pjpk/tahun_2.docx",
+        "sha256": "0741f1df7f80e264936782b66fa531ddaa38fa61641bb41dd3ab4242c16f2364"
+      },
+      "master_docx_sha256": "0741f1df7f80e264936782b66fa531ddaa38fa61641bb41dd3ab4242c16f2364",
+      "pages": 19,
+      "pdf": {
+        "bytes": 393982,
+        "path": "word-master-20-20261201/pjpk/tahun_2.pdf",
+        "sha256": "61df025e64f9ba1235d7c01fbaf3ea07d8ed32d95f60c2e167de615d0118310b"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "6b4896600a55b9c6ef9e759eafc5243c16fea7da1b30a7857b0d2ff447015705",
+      "release_id": "word-master-20-20261201"
+    },
+    "pjpk:3": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "86cf904eed95b3a7ec2ebeff66a7d3918790174300fc337d770669290c6792ca",
+      "docx": {
+        "bytes": 95413,
+        "path": "word-master-20-20261201/pjpk/tahun_3.docx",
+        "sha256": "e97bbb0f7bcf70eb492c432fccf81202ac32b380af49e056914866962e152a9b"
+      },
+      "master_docx_sha256": "e97bbb0f7bcf70eb492c432fccf81202ac32b380af49e056914866962e152a9b",
+      "pages": 21,
+      "pdf": {
+        "bytes": 433040,
+        "path": "word-master-20-20261201/pjpk/tahun_3.pdf",
+        "sha256": "02b4eb40adfca67aab00b7a2175dfda53658c640c98819606162099f022458d1"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "33aa07b8347a15aae8955d2151c046eeb9c77b5f34014e6ff597258d68e45be3",
+      "release_id": "word-master-20-20261201"
+    },
+    "pjpk:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "e5469f1d4519ec160c1a3450de5c0cc6dfaee116ea18fd080405aba7c315a7a1",
+      "docx": {
+        "bytes": 89508,
+        "path": "word-master-20-20261201/pjpk/tahun_4.docx",
+        "sha256": "ad91cb250b76acf2940b3cb3b511b347f26719a3775b6814c664b56b5ff8fe6e"
+      },
+      "master_docx_sha256": "ad91cb250b76acf2940b3cb3b511b347f26719a3775b6814c664b56b5ff8fe6e",
+      "pages": 19,
+      "pdf": {
+        "bytes": 385404,
+        "path": "word-master-20-20261201/pjpk/tahun_4.pdf",
+        "sha256": "52a31ba89845dcf90c79e43fd2d324b228eb21264158580d31f1e1fff05cfcdc"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "4d635dcc07f8ddb85723390a5f3c6d42142965c070205aead0ff788afa388504",
+      "release_id": "word-master-20-20261201"
+    },
+    "pjpk:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "6e445b45bc292aee3684bb034ef368a883f42ab1db64956a8aa6ae84810d7cbd",
+      "docx": {
+        "bytes": 88365,
+        "path": "word-master-20-20261201/pjpk/tahun_5.docx",
+        "sha256": "26b8e60e78f746400110e0139ac4cdcfd05fc34760c89d7c229fc90d65732376"
+      },
+      "master_docx_sha256": "26b8e60e78f746400110e0139ac4cdcfd05fc34760c89d7c229fc90d65732376",
+      "pages": 18,
+      "pdf": {
+        "bytes": 373278,
+        "path": "word-master-20-20261201/pjpk/tahun_5.pdf",
+        "sha256": "3e776270ccdd9c59cfecf3f4ef63c498043c9a9f4ea69621988930ae2f7bc3c9"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "2a3d3a905f19001e3ddbe15a79dbd876be3e9e4298f6ab4602d5a610508386e7",
+      "release_id": "word-master-20-20261201"
+    },
+    "pjpk:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "52e47d967f6e03f6a44105886937774eb638a5869215a3e5c888e18a78979e8a",
+      "docx": {
+        "bytes": 89604,
+        "path": "word-master-20-20261201/pjpk/tahun_6.docx",
+        "sha256": "872f8afa466354b64cad848bc5eadfc63b28e68a20832c4b6a73bbc49bc4fe2b"
+      },
+      "master_docx_sha256": "872f8afa466354b64cad848bc5eadfc63b28e68a20832c4b6a73bbc49bc4fe2b",
+      "pages": 17,
+      "pdf": {
+        "bytes": 374643,
+        "path": "word-master-20-20261201/pjpk/tahun_6.pdf",
+        "sha256": "781fd21252067ba8a675fc0abd304bbde59406e1e82da5884067d0cc7058d7af"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "df2a8a1bf6276d652c6c924887fbf8e02695a1d67e81eac241f8c513f49fc0d0",
+      "release_id": "word-master-20-20261201"
+    }
+  }
+}
