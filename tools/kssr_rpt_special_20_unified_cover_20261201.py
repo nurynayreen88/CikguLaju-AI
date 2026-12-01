@@ -99,10 +99,16 @@ def main():
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     rows=[]
     for y in a.years:
-        pattern=re.compile(r"(?:TAHUN|Year)[_ -]"+str(y)+r"(?:[_ -]|$)",re.I)
-        found=[w for w in a.baseline.glob("*.docx") if pattern.search(w.stem)]
-        assert len(found)==1,(a.family,y,[w.name for w in found])
-        word=found[0];pdf=word.with_suffix(".pdf");assert pdf.is_file()
+        # Dedicated source adapters use distinct, stable filename conventions.
+        stem={
+            "english":f"RPT_English_SK_2027_Year_{y}_A_B",
+            "pendidikan_islam":f"RPT_pendidikan_islam_{y}_2027",
+            "bahasa_arab":f"RPT_bahasa_arab_{y}_2027",
+            "matematik":f"RPT_MATEMATIK_SK_TAHUN_{y}_2027",
+            "sains":f"RPT_SAINS_SK_TAHUN_{y}_2027",
+        }[a.family]
+        word=a.baseline/(stem+".docx");pdf=a.baseline/(stem+".pdf")
+        assert word.is_file() and pdf.is_file(),(a.family,y,stem)
         result=pair(a.family,y,word,pdf,a.out);rows.append(result);print(json.dumps(result),flush=True)
     assert len(rows)==len(a.years)
     (a.out/"audit.json").write_text(json.dumps(rows,indent=2)+"\n")
