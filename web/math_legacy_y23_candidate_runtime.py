@@ -1800,11 +1800,11 @@ def reflection_for(state, edit, rows):
     target=Y2_REFLECTION_TARGETS.get(edit["lesson_id"])
     if target:
         action=Y2_NUMBER_SUPPORT[edit["lesson_id"]]["pemulihan"].rstrip(".")
-        return {"REFLEKSI":"____ orang murid dapat "+target+". ____ orang murid belum menguasai; "+action+"."}
+        return {"REFLEKSI":"____ orang murid dapat "+target+".\n____ orang murid belum menguasai; "+action+"."}
     criterion=" ".join(edit["criteria"].split()).rstrip(".")
     support=Y2_NUMBER_SUPPORT.get(edit["lesson_id"])
     followup=(support["pemulihan"].rstrip(".") if support else "Bimbing semula item kriteria yang belum tepat")
-    return {"REFLEKSI":"____ murid mencapai kriteria: "+criterion+". ____ murid belum menguasai. Susulan: "+followup+"."}
+    return {"REFLEKSI":"____ murid mencapai kriteria: "+criterion+".\n____ murid belum menguasai. Susulan: "+followup+"."}
 
 def parse_standard_codes(value):
     return {c.strip() for c in str(value or "").split(";") if c.strip()}
