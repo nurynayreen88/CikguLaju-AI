@@ -7,6 +7,26 @@
   ],
   "release_id": "word-master-36-20261201",
   "files": {
+    "pendidikan_moral:2": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "2d2aed65f9aa279950faad0dd7df7104981bbe6a4537f4ba47880039d5a41bf5",
+      "docx": {
+        "bytes": 88200,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_2.docx",
+        "sha256": "4d4808d50701eb7d228ee388779fe3ca0fa502b45ef503532460598fbb6d33c7"
+      },
+      "master_docx_sha256": "4d4808d50701eb7d228ee388779fe3ca0fa502b45ef503532460598fbb6d33c7",
+      "pages": 25,
+      "pdf": {
+        "bytes": 452428,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_2.pdf",
+        "sha256": "943b6e7ae5e8f790ad91f6c6b8ade2d1041859ab601525e85f5f439e40e176a0"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "77f60c620a84775eaf946e199da8870c6e0923274ea2b5680aa1fc06a93e272a",
+      "release_id": "word-master-20-20261201"
+    },
     "pendidikan_moral:3": {
       "academic_status": "DRAF",
       "cover_design": "centered-kssr-20261201",
@@ -25,6 +45,66 @@
       },
       "pdf_derivation": "direct-word-render",
       "source_sha256": "546a4bb5b25a5c84f5db5006697bd8af22e8765dc8cf1e0561cf5481f4506cb4",
+      "release_id": "word-master-20-20261201"
+    },
+    "pendidikan_moral:4": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "c7acf83b29d6a7c89a33593d84a5b416a90825a38bbbc5667e39bc52fb97fc24",
+      "docx": {
+        "bytes": 87652,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_4.docx",
+        "sha256": "5986d6e4a9b901fd9839415d05bce633bb264d43e3b7e133099fe8bbc944938e"
+      },
+      "master_docx_sha256": "5986d6e4a9b901fd9839415d05bce633bb264d43e3b7e133099fe8bbc944938e",
+      "pages": 24,
+      "pdf": {
+        "bytes": 450675,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_4.pdf",
+        "sha256": "1f98def30eb94f613a062bd816a9964298a8b6ae468aeae4b0c1f3b4846242ee"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "485c98504de7a24c8f82194713db1c8c5686bf22b2a0e7f9e905655d7459ca03",
+      "release_id": "word-master-20-20261201"
+    },
+    "pendidikan_moral:5": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "7c056507a623d6b33e8d6ff8c1a83aaf5f2f00ec4161e07866e441410e5dcb54",
+      "docx": {
+        "bytes": 88260,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_5.docx",
+        "sha256": "2153102e02e52a3f1921b089145867a289e80d5283305f72e85f7511b881b064"
+      },
+      "master_docx_sha256": "2153102e02e52a3f1921b089145867a289e80d5283305f72e85f7511b881b064",
+      "pages": 25,
+      "pdf": {
+        "bytes": 457410,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_5.pdf",
+        "sha256": "4e7649b225852dd1fcbb11ae1f466742e0f09522cf88fbfb6322d71e65ed8a8e"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "b06700f5a39576638fbc490a8a351efbcf2cc62022f09e1299ce751a4d04c1a6",
+      "release_id": "word-master-20-20261201"
+    },
+    "pendidikan_moral:6": {
+      "academic_status": "DRAF",
+      "cover_design": "centered-kssr-20261201",
+      "cover_image_sha256": "ae7a71fcb2f3a6f685b1e9a89c9927e2fcb7b26c5a9f9339fd5f85f6586c2aca",
+      "docx": {
+        "bytes": 88417,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_6.docx",
+        "sha256": "68f3f90bb8247672cf9091a1ca04c8553c0c8d7327dcad35dcfd54f7e805ee75"
+      },
+      "master_docx_sha256": "68f3f90bb8247672cf9091a1ca04c8553c0c8d7327dcad35dcfd54f7e805ee75",
+      "pages": 26,
+      "pdf": {
+        "bytes": 458278,
+        "path": "word-master-20-20261201/pendidikan_moral/tahun_6.pdf",
+        "sha256": "3f6cf9539d5ebc53b8eccdee9ca50b313213ee2a37473c2a02dfe5e4be3749f0"
+      },
+      "pdf_derivation": "direct-word-render",
+      "source_sha256": "8ef07730b1d50e8f36e61497b3b87ddb6a833a7bbf04f1d540f05f460ea4294d",
       "release_id": "word-master-20-20261201"
     }
   }
