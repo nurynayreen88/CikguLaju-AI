@@ -76,17 +76,19 @@
       "title": "Tambah Wang",
       "sk": "4.2",
       "sp": "4.2.1",
-      "objective": "Pada akhir PdP, murid dapat menambah tiga nilai wang dalam lingkungan RM100.",
-      "criteria": "Jawab 3 daripada 4 operasi tambah tiga nilai wang dengan tepat.",
-      "induction": "Guru papar tiga tanda harga RM12, RM8 dan RM15; murid cari jumlah.",
+      "objective": "Pada akhir PdP, murid dapat menambah dua nilai wang dalam ringgit dan sen dengan jumlah hingga RM100.",
+      "criteria": "Jawab 3 daripada 4 operasi tambah dua nilai wang dengan tepat.",
+      "induction": "Guru papar harga RM12.50 dan RM8.20; murid anggar jumlah belian.",
       "activities": [
-        "Guru modelkan RM16+RM24+RM30=RM70 secara bentuk lazim.",
-        "Pasangan cari jumlah tiga barangan RM25, RM14, RM31 dan RM12, RM18, RM27.",
-        "Murid jawab RM10+RM15+RM22, RM28+RM12+RM19, RM35+RM20+RM15, RM45+RM30+RM25. Kunci: RM47, RM59, RM70, RM100."
+        "Guru modelkan RM16.75+RM24.50=RM41.25; murid susun titik perpuluhan dan kumpul 100 sen menjadi RM1.",
+        "Pasangan kira RM25.40+RM14.85 dan RM32.60+RM18.75; semak dengan replika wang.",
+        "Murid jawab RM10.50+RM15.25, RM28.75+RM12.40, RM35.90+RM20.15, RM45.50+RM54.50. Kunci: RM25.75, RM41.15, RM56.05, RM100."
       ],
-      "closure": "Murid jelaskan cara mengumpulkan dua nilai dahulu.",
-      "materials": "Kad harga, replika wang",
-      "ready": false
+      "closure": "Murid terangkan bagaimana 100 sen dikumpul menjadi RM1.",
+      "materials": "Kad harga ringgit dan sen, replika wang",
+      "ready": false,
+      "dskp_print_page": 46,
+      "academic_followup": "DSKP scope corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-071",
@@ -110,17 +112,19 @@
       "title": "Tolak Wang",
       "sk": "4.3",
       "sp": "4.3.1",
-      "objective": "Pada akhir PdP, murid dapat menolak nilai wang secara berturut-turut dalam lingkungan RM100.",
-      "criteria": "Jawab 3 daripada 4 pengiraan baki selepas dua penolakan dengan tepat.",
-      "induction": "Guru beri bajet RM50 dan dua belian RM12 serta RM8; murid ramal baki.",
+      "objective": "Pada akhir PdP, murid dapat menolak dua nilai wang dalam ringgit dan sen dalam lingkungan RM100.",
+      "criteria": "Jawab 3 daripada 4 pengiraan tolak dua nilai wang dengan tepat.",
+      "induction": "Guru tunjuk bayaran RM50 dan harga RM12.60; murid anggar baki.",
       "activities": [
-        "Guru modelkan RM80−RM25−RM15=RM40, mengira baki selepas setiap belian.",
-        "Pasangan rekod baki RM70 selepas belian RM18 dan RM22 serta baki RM90 selepas RM35 dan RM17.",
-        "Murid jawab RM60−RM12−RM18, RM75−RM20−RM15, RM100−RM36−RM24, RM95−RM28−RM17. Kunci: RM30, RM40, RM40, RM50."
+        "Guru modelkan RM80.20−RM25.75=RM54.45 dengan pertukaran RM1 kepada 100 sen.",
+        "Pasangan kira baki RM70−RM18.65 dan RM90.50−RM35.80; semak melalui tambah.",
+        "Murid jawab RM60−RM12.35, RM75.50−RM20.85, RM100−RM36.75, RM95.20−RM28.45. Kunci: RM47.65, RM54.65, RM63.25, RM66.75."
       ],
-      "closure": "Murid terangkan kepentingan merekod baki selepas setiap belian.",
-      "materials": "Kad bajet, replika wang",
-      "ready": false
+      "closure": "Murid terangkan cara menyemak baki dengan menambah harga barang.",
+      "materials": "Kad harga, replika wang",
+      "ready": false,
+      "dskp_print_page": 46,
+      "academic_followup": "DSKP scope corrected; exact textbook session still pending"
     },
     {
       "lesson_id": "MT2-PDP-073",
@@ -178,17 +182,32 @@
       "title": "Perkaitan Waktu",
       "sk": "5.2",
       "sp": "5.2.1",
-      "objective": "Pada akhir PdP, murid dapat menyatakan hubungan unit masa berdasarkan situasi.",
-      "criteria": "Padankan sekurang-kurangnya 3 daripada 4 hubungan unit masa dengan tepat.",
-      "induction": "Guru tunjuk jam dan kalendar; murid cadang unit sesuai untuk satu hari persekolahan.",
+      "objective": "Pada akhir PdP, murid dapat menyatakan perkaitan hari dengan jam serta jam dengan minit.",
+      "criteria": "Padankan sekurang-kurangnya 3 daripada 4 hubungan hari–jam dan jam–minit dengan tepat.",
+      "induction": "Guru tunjuk jam analog dan jadual satu hari; murid bincang tempoh sehari.",
       "activities": [
-        "Guru bina carta 60 minit=1 jam, 24 jam=1 hari, 7 hari=1 minggu, 12 bulan=1 tahun.",
-        "Pasangan padankan kad 60 minit, 24 jam, 7 hari dan 12 bulan dengan unit setara.",
-        "Murid lengkapkan 1 jam=__ minit, 1 hari=__ jam, 1 minggu=__ hari, 1 tahun=__ bulan. Kunci: 60,24,7,12."
+        "Guru gerakkan jarum minit satu pusingan dan tunjuk dua pusingan jarum jam bagi sehari; murid nyatakan 60 minit=1 jam dan 24 jam=1 hari.",
+        "Pasangan padankan kad 1 hari, 24 jam, 1 jam dan 60 minit serta jelaskan padanan.",
+        "Murid lengkapkan 1 hari=__ jam, 1 jam=__ minit, 24 jam=__ hari, 60 minit=__ jam. Kunci: 24, 60, 1, 1."
       ],
-      "closure": "Murid nyatakan satu hubungan masa yang digunakan dalam kehidupan harian.",
-      "materials": "Jam, kalendar, kad unit masa",
-      "ready": false
+      "closure": "Murid sebut semula kedua-dua hubungan unit masa.",
+      "materials": "Jam analog, jadual satu hari, kad unit",
+      "ready": false,
+      "dskp_print_page": 50,
+      "academic_followup": "DSKP scope corrected; exact textbook session still pending"
     }
-  ]
+  ],
+  "academic_followup": {
+    "source": "https://asiemodel.net/wp-content/uploads/2022/08/5-DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-2.pdf",
+    "printed_pages": [
+      46,
+      50
+    ],
+    "ids": [
+      "MT2-PDP-070",
+      "MT2-PDP-072",
+      "MT2-PDP-081"
+    ],
+    "status": "QA_HOLD"
+  }
 }
