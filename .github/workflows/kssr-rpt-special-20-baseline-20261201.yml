@@ -1,0 +1,90 @@
+name: KSSR SK remaining 20 RPT source and layout QA HOLD
+on:
+  push:
+    branches: [qa/kssr-rpt-special-20-20261201]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - family: english
+            years: "2 3 4 5 6"
+          - family: pendidikan_islam
+            years: "2 3 4 5 6"
+          - family: bahasa_arab
+            years: "2 3 4 5 6"
+          - family: matematik
+            years: "4 5 6"
+          - family: sains
+            years: "5 6"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install python-docx pymupdf pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-liberation fonts-hosny-amiri
+      - name: Generate and audit exact current source in temporary runner storage
+        env:
+          FAMILY: ${{ matrix.family }}
+          YEARS: ${{ matrix.years }}
+        run: |
+          set -euo pipefail
+          out="$(mktemp -d)"
+          trap 'rm -rf "$out"' EXIT
+          case "$FAMILY" in
+            english)
+              python -m tools.build_english_rpt_merged_week_word_pdf_20261126 --out "$out"
+              ;;
+            pendidikan_islam|bahasa_arab)
+              for year in $YEARS; do
+                python -m tools.build_kssr_rpt_rtl_native_20261126 --subject "$FAMILY" --year "$year" --out "$out"
+              done
+              ;;
+            matematik)
+              for year in $YEARS; do
+                python -m tools.build_rpt_math_upper_native_word_20261126 --year "$year" --out "$out"
+              done
+              ;;
+            sains)
+              for year in $YEARS; do
+                python -m tools.build_rpt_science_approved_word_20261126 --year "$year" --out "$out"
+              done
+              ;;
+            *) exit 1 ;;
+          esac
+          export QA_OUT="$out"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import fitz
+          from docx import Document
+          root=Path(os.environ["QA_OUT"])
+          years=os.environ["YEARS"].split()
+          pdfs={p.stem:p for p in root.glob("*.pdf")}
+          words={p.stem:p for p in root.glob("*.docx")}
+          assert len(pdfs)==len(years)==len(words)
+          assert pdfs.keys()==words.keys()
+          for stem,pdf in sorted(pdfs.items()):
+              doc=Document(words[stem])
+              assert doc.tables, stem
+              with fitz.open(pdf) as pages:
+                  assert len(pages)>1
+                  assert all(abs(p.rect.width-841.89)<2 and abs(p.rect.height-595.28)<2 for p in pages), stem
+                  assert all(p.get_text().strip() for p in pages), stem
+                  print(stem, len(pages), "pages, HOLD; baseline only")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f:
+              f.write(f"### {os.environ['FAMILY']}: {len(words)}/{len(years)} baseline pairs; HOLD, no release\n")
+          PY
+      # Never upload editable RPT binaries to the public repository or public CI artifacts.
+      # This workflow validates the existing source layout; it does not certify a new unified cover.
