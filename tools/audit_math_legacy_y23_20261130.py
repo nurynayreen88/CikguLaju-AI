@@ -43,15 +43,42 @@ def main():
                 assert record["ready"] is False and record["lesson_id"] not in revisions
                 revisions[record["lesson_id"]]=record
         assert len(revisions)==(54 if a.year==2 else 30)
+        followup_path=Path(__file__).resolve().parents[1]/"audits/math_legacy_y23_pdf_subclause_content_followup_20261201.json"
+        followup=json.loads(followup_path.read_text(encoding="utf-8"))
+        assert followup["source_commit"]==PIN and followup["status"]=="QA_HOLD" and len(followup["records"])==4
+        exact_original={
+            "MT2-PDP-002":"Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenali Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+            "MT3-PDP-009":"Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+            "MT3-PDP-041":"Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tambah Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+            "MT3-PDP-043":"Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tolak Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+        }
+        assert {r["lesson_id"] for r in followup["records"]}==set(exact_original)
+        for record in followup["records"]:
+            assert record["ready"] is False
+            if record["lesson_id"].startswith(f"MT{a.year}-PDP-"):
+                assert record["lesson_id"] not in revisions
+                revisions[record["lesson_id"]]=record
+        assert len(revisions)==(55 if a.year==2 else 33)
+        def codes(value):
+            return {c.strip() for c in str(value or "").split(";") if c.strip()}
         original_rows=runtime._rph_rows
         def proposed_rows(state,*args,**kwargs):
             rows=original_rows(state,*args,**kwargs)
             edit=revisions.get(state.get("pdp_sequence_code"))
             if not edit or state.get("subject")!="Matematik" or state.get("year")!=f"Tahun {a.year}":
                 return rows
-            if (state.get("pdp_title")!=edit["title"] or state.get("sk_code")!=edit["sk"]
-                    or state.get("sp_code")!=edit["sp"] or
-                    "menunjukkan pengetahuan atau kemahiran berdasarkan" not in str(rows.get("OBJEKTIF PEMBELAJARAN",""))):
+            if state.get("pdp_title")!=edit["title"]:
+                return rows
+            pairs=state.get("_rph_verified_display_standard_pairs") or []
+            for key in ("sk","sp"):
+                actual=set().union(*(codes(pair.get(key+"_code")) for pair in pairs))
+                if actual!=codes(edit[key]):
+                    return rows
+            original_objective=str(rows.get("OBJEKTIF PEMBELAJARAN",""))
+            if edit["lesson_id"] in exact_original:
+                if original_objective!=exact_original[edit["lesson_id"]]:
+                    return rows
+            elif "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
                 return rows
             applied.add(edit["lesson_id"])
             phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
@@ -132,6 +159,10 @@ def main():
                     text,geometry=inspect(data,fmt)
                     folded=" ".join(text.casefold().split())
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
+                    if lesson in revisions:
+                        objective=" ".join(revisions[lesson]["objective"].casefold().split())
+                        if objective not in folded:
+                            row["issues"].append(fmt+"_REVISED_OBJECTIVE_NOT_FOUND")
                     if geometry is False: row["issues"].append("NATIVE_PDF_PAGE_GEOMETRY")
                     for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
                         if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
@@ -166,5 +197,5 @@ def main():
             print(row["lesson_id"],row["issues"],flush=True)
             fields=row.get("source_fields",{})
             print("SOURCE_REVIEW",row["lesson_id"],json.dumps({k:fields.get(k,"") for k in ("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN")},ensure_ascii=False),flush=True)
-    assert rows and all(not r["issues"] for r in rows),"Review defects; no production mutation"
+    assert len(rows)==111 and set(revisions)==applied and all(not r["issues"] for r in rows),"Review defects; no production mutation"
 if __name__=="__main__": main()
