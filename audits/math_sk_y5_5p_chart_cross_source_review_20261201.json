@@ -1,7 +1,7 @@
 {
   "status": "QA_HOLD",
   "source_head": "9e9c6e1962dde475eb14531b4b27737dde1ad490",
-  "scope": "Independent cross-source transcription and arithmetic corroboration of two exact Y5 textbook chart tasks; no image approval or production release.",
+  "scope": "Cross-source transcription, arithmetic and direct visual inspection of two exact Year 5 textbook charts. No production release.",
   "records": [
     {
       "lesson_id": "SK27-MATH-Y5-L113",
@@ -14,7 +14,9 @@
         "total": 80,
         "saidina_percent": 15,
         "sudoku_percent": 10,
-        "sahibba_percent": 35
+        "sahibba_percent": 35,
+        "catur_percent": 22.5,
+        "dam_percent": 17.5
       },
       "recomputed": {
         "saidina": 12,
@@ -24,8 +26,12 @@
         "difference": 8
       },
       "answer_match": true,
-      "visual_image_review": false,
-      "ready": false
+      "visual_image_review": true,
+      "ready": false,
+      "sp": "8.1.1",
+      "pdf_page": 128,
+      "render_sha256": "a82d397b18f0c4db5cf1213bcf7065cb817ecdd5bfed78f04fc146a0fde1b493",
+      "visual_note": "Purple Sahibba 35%; cyan Catur 22.5%; yellow Dam 17.5%; red Saidina missing label calculated 15%; green Sudoku 10%. Printed worked solution confirms 15%, 28 and 8. Proposed combined count 20 and difference 8 correct."
     },
     {
       "lesson_id": "SK27-MATH-Y5-L114",
@@ -49,9 +55,20 @@
         "football_hockey_difference": 80
       },
       "answer_match": true,
-      "visual_image_review": false,
-      "ready": false
+      "visual_image_review": true,
+      "ready": false,
+      "sp": "8.1.1",
+      "pdf_page": 129,
+      "render_sha256": "2acfa340985f2268e05e5f812c19452cc4af869bbb9db784f52d2aeaa3829564",
+      "visual_note": "Green Bola sepak 60%; pink Hoki 20%; purple Badminton 15%; cyan Pingpong unlabeled remainder 5%. Football largest, counts 120 and 40, difference 80."
     }
   ],
-  "limitation": "Online page image request returned HTTP 403; textual/position-preserving HTML corroboration only. Original PDF/chart still needed for independent visual inspection. No changes to runtime, prior evidence overlay or release manifest."
+  "limitation": "Visual chart dependency resolved for these two lessons only; remaining full academic signoff and authenticated production preflight required. Runtime, original hash-locked overlay and release manifest unchanged.",
+  "visual_source": {
+    "file": "GuruBesar_BukuTeks_Matematik_T5_SK_Bahagian2.pdf",
+    "drive_id": "1DJX2k5sZUrbK_WhEqyrvDdszxjfsSxF-",
+    "sha256": "521bd8a0bcaf7aa9f4064d0efae68015a6f311f87ffbc3f8a580b31a5ebda456",
+    "page_count": 150,
+    "inspection": "Direct render at 2x and visual inspection of printed pages, chart legends and labels."
+  }
 }
