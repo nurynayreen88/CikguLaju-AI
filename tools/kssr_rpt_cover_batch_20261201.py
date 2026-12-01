@@ -107,6 +107,13 @@ def make(subject,year,folder,manifest,lock):
         word=folder/(name+".docx");doc.save(word)
         assert snapshot(Document(word))==before,"Teaching tables changed"
         generated=render_word(word,temp)
+        from tools.kssr_rpt_compact_measured_20261201 import compact
+        packed,pages_before_pack,pages_expected=compact(word.read_bytes(),generated.read_bytes())
+        word.write_bytes(packed)
+        generated.unlink()
+        generated=render_word(word,temp)
+        with fitz.open(generated) as check:
+            assert len(check)==pages_expected,"Compacted Word spilled across pages"
         target=folder/(name+".pdf")
         with fitz.open(generated) as d, fitz.open(stream=vector,filetype="pdf") as c,fitz.open() as final:
             assert len(d)>1
@@ -123,7 +130,7 @@ def make(subject,year,folder,manifest,lock):
             assert not any("cikgulaju" in p.get_text().casefold() for p in pdf),"Visible body branding requires manual review"
             pdf[0].get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False).save(folder/(name+"_cover.png"))
             pdf[1].get_pixmap(matrix=fitz.Matrix(1.2,1.2),alpha=False).save(folder/(name+"_body.png"))
-            result={"key":key,"lessons":len(ids),"pages":len(pdf),"source_sha256":sha256(raw).hexdigest(),
+            result={"key":key,"lessons":len(ids),"pages":len(pdf),"pages_before_compaction":pages_before_pack,"source_sha256":sha256(raw).hexdigest(),
                     "word_sha256":sha256(word.read_bytes()).hexdigest(),"pdf_sha256":sha256(target.read_bytes()).hexdigest(),
                     "branding_references_removed":changes,"status":"HOLD_LAYOUT_QA_ONLY"}
     return result
