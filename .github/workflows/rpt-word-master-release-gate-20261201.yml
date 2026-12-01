@@ -1,0 +1,21 @@
+name: Word master per-year release gate QA
+on:
+  push:
+    branches: [qa/word-master-production-gate-20261201]
+    paths: ['.github/workflows/rpt-word-master-release-gate-20261201.yml']
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt pytest
+      - run: python -m compileall -q web/rpt_word_master_release_gate.py web/rpt_word_master_candidate_20261201.py web/rpt_kssr_unified_private_candidate.py web/rpt_2027_all_http.py
+      - run: python -m pytest -q tests/test_rpt_word_master_gate_20261201.py
