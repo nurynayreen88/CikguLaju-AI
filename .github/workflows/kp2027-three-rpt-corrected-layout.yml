@@ -1,0 +1,22 @@
+name: KP2027 three RPT corrected layout QA
+on:
+  push:
+    branches: [staging/rpt-kp2027-tiga-subjek-format-20261201]
+    paths:
+      - 'rpt_2027/kp2027/year1_three_subject_layout_HOLD.zip'
+      - 'web/kp2027_three_cover.py'
+      - 'tools/check_kp2027_three_layout_candidate.py'
+      - '.github/workflows/kp2027-three-rpt-corrected-layout.yml'
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install python-docx pymupdf pillow
+      - run: python -m tools.check_kp2027_three_layout_candidate

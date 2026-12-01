@@ -1,0 +1,65 @@
+name: KP2027 three historical RPT layout candidate
+on:
+  push:
+    branches: [staging/rpt-kp2027-tiga-subjek-format-20261201]
+    paths:
+      - 'tools/kp2027_three_rpt_layout_candidate.py'
+      - '.github/workflows/kp2027-three-rpt-layout-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  layout-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install layout dependencies
+        run: |
+          python -m pip install python-docx pymupdf pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y libreoffice-writer fonts-liberation
+      - name: Prepare cover-only candidates from current source packages
+        run: python -m tools.kp2027_three_rpt_layout_candidate candidate
+      - name: Render and validate PDF candidates
+        run: |
+          libreoffice -env:UserInstallation=file:///tmp/rpt-layout-qa --headless --convert-to pdf --outdir candidate candidate/*.docx
+          python - <<'PY'
+          import fitz
+          from pathlib import Path
+          from PIL import Image, ImageOps, ImageDraw
+          docs=list(Path('candidate').glob('*.pdf'))
+          assert len(docs)==3
+          for path in docs:
+              with fitz.open(path) as d:
+                  assert d.page_count>2
+                  assert all(p.get_text().strip() for p in d)
+                  assert not any('cikgulaju' in p.get_text().lower() for p in d)
+                  cover=d[0].get_text()
+                  assert all(x in cover for x in ('SEKOLAH RENDAH','RPT 2027','Disediakan oleh:','Disemak oleh:','Disahkan oleh:'))
+                  assert 'JADUAL PERANCANGAN' not in cover
+                  images=[]
+                  for i,p in enumerate(d):
+                      pix=p.get_pixmap(matrix=fitz.Matrix(.6,.6),alpha=False)
+                      im=Image.frombytes('RGB',[pix.width,pix.height],pix.samples)
+                      im.thumbnail((420,300))
+                      tile=Image.new('RGB',(440,330),'white')
+                      tile.paste(im,((440-im.width)//2,6))
+                      ImageDraw.Draw(tile).text((10,310),f'Page {i+1}',fill='black')
+                      images.append(tile)
+                  for j in range(0,len(images),12):
+                      subset=images[j:j+12]
+                      sheet=Image.new('RGB',(1320,330*((len(subset)+2)//3)), '#ddd')
+                      for k,im in enumerate(subset):sheet.paste(im,((k%3)*440,(k//3)*330))
+                      sheet.save(path.with_suffix(f'.contact-{j//12+1}.png'))
+                  print(path.name,d.page_count,'pages')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kp2027-three-rpt-layout-HOLD
+          path: candidate/
+          if-no-files-found: warn
+          retention-days: 14

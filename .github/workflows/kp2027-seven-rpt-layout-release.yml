@@ -1,0 +1,27 @@
+name: KP2027 seven RPT unified layout release
+on:
+  push:
+    branches: [staging/rpt-kp2027-tiga-subjek-format-20261201]
+    paths:
+      - 'web/kp2027_year1_rpt_combined.py'
+      - 'web/kp2027_year1_rpt_personalize.py'
+      - 'rpt_2027/kp2027/year1_three_subject_layout_release.zip'
+      - 'tests/test_kp2027_seven_layout_release.py'
+      - '.github/workflows/kp2027-seven-rpt-layout-release.yml'
+permissions:
+  contents: read
+jobs:
+  release-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Flask python-docx pymupdf pillow requests
+      - run: python -m tools.check_kp2027_three_layout_candidate
+      - run: python -m unittest discover -s tests -p test_kp2027_rpt_ab_combined_20261122.py -v
+      - run: python -m unittest discover -s tests -p test_kp2027_rpt_profile_cover_20261122.py -v
+      - run: python -m unittest discover -s tests -p test_rpt_word_paid_founder_gate_20261123.py -v
+      - run: python -m unittest discover -s tests -p test_kp2027_seven_layout_release.py -v
