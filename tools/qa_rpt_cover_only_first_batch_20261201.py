@@ -81,13 +81,17 @@ def make(subject,year,out):
     word_image_part(doc)._blob=png
     buffer=BytesIO();doc.save(buffer);new=buffer.getvalue()
     assert Document(BytesIO(new)).element.body.xml==body
+    return word,raw,new,pdf,png
+
+def save_pair(subject,year,out):
+    word,raw,new,pdf,png=make(subject,year,out)
     out.mkdir(parents=True,exist_ok=True)
     (out/f"{subject}_{year}.pdf").write_bytes(pdf)
     (out/f"{subject}_{year}.docx").write_bytes(new)
-    print("COVER_ONLY_QA="+json.dumps({"subject":subject,"year":year,"source_sha256":sha256(raw).hexdigest(),"pdf_sha256":sha256(pdf).hexdigest(),"word_sha256":sha256(new).hexdigest(),"pdf_body_pixel_identical":True,"word_body_xml_identical":True,"pdf_pages":manifest["files"][f"{subject}:{year}"]["pages"],"status":"QA_ONLY"}),flush=True)
+    print("COVER_ONLY_QA="+json.dumps({"subject":subject,"year":year,"source_sha256":sha256(raw).hexdigest(),"pdf_sha256":sha256(pdf).hexdigest(),"word_sha256":sha256(new).hexdigest(),"pdf_body_pixel_identical":True,"word_body_xml_identical":True,"pdf_pages":len(fitz.open(stream=raw,filetype="pdf")),"status":"QA_ONLY"}),flush=True)
 def main():
     import argparse,tempfile
     p=argparse.ArgumentParser();p.add_argument("--subject",choices=SUBJECTS,required=True);a=p.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
-        for y in (range(4,7) if a.subject=="sejarah" else range(2,7)):make(a.subject,y,Path(tmp))
+        for y in (range(4,7) if a.subject=="sejarah" else range(2,7)):save_pair(a.subject,y,Path(tmp))
 if __name__=="__main__":main()
