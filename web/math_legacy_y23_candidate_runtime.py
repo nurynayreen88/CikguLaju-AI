@@ -1,0 +1,413 @@
+"""Private Maths SK Y2/Y3 candidate runtime, never imported by production startup.
+
+Extracted from the pinned native audit. No automatic activation, database
+mutation, publishing or academic approval. All content remains QA_HOLD.
+"""
+import hashlib
+import json
+import re
+from pathlib import Path
+
+PIN="1ca403698362ceddc850b0ac8f0aab758920bd48"
+
+def parse_standard_codes(value):
+    return {c.strip() for c in str(value or "").split(";") if c.strip()}
+
+def rehearse_source_mapping(path, runtime, records, target_year):
+    """QA-only native reader overlay; original SQLite and production remain unchanged."""
+    from web.telegram_verified_sequence_rph_bridge import _source
+    import copy
+    def db_digest():
+        h=hashlib.sha256()
+        with path.open("rb") as f:
+            for block in iter(lambda:f.read(1024*1024),b""):
+                h.update(block)
+        return h.hexdigest()
+    original_db_hash=db_digest()
+    before, units_before=_source(runtime,target_year,"MATH")
+    before=copy.deepcopy(before)
+    units_before=copy.deepcopy(units_before)
+    ids={r["lesson_id"] for r in records}
+    expected={2:{"MT2-PDP-003","MT2-PDP-012","MT2-PDP-088","MT2-PDP-089","MT2-PDP-096"},3:{"MT3-PDP-001","MT3-PDP-002","MT3-PDP-009","MT3-PDP-025","MT3-PDP-043"}}[target_year]
+    assert ids==expected and len(records)==len(expected)
+    changes={r["lesson_id"]:r for r in records}
+    def selected(rows,key):
+        found=[r for r in rows if r.get("pdp_sequence_code")==key]
+        assert len(found)==1, ("SOURCE_ROW_COUNT",key,len(found))
+        return found[0]
+    def check(row,record,corrected=False):
+        assert row.get("sk_code")==record.get("proposed_sk" if corrected else "original_sk",record.get("sk"))
+        assert row.get("pdp_title")==record["proposed_title" if corrected else "original_title"]
+        assert row.get("sp_code")==record["proposed_sp" if corrected else "original_sp"]
+        assert str(row.get("textbook_ref") or "").replace("–","-")==record["original_tb"]
+    for record in records:
+        check(selected(before,record["lesson_id"]),record)
+    # Actual pinned runtime generates these IDs from its catalogue. Raw DB
+    # rows did not match the proposed identities, so do not write SQL or
+    # imply that a persistent correction has been made.
+    original_reader=runtime._sm2542_rows
+    def reader(year,subject,*args,**kwargs):
+        original=original_reader(year,subject,*args,**kwargs)
+        if (year,subject)!=(f"Tahun {target_year}","Matematik"):
+            return original
+        assert original==before, "NATIVE_CATALOGUE_DRIFT"
+        result=[]
+        for row in original:
+            record=changes.get(row.get("pdp_sequence_code"))
+            if record is None:
+                result.append(row.copy())
+                continue
+            check(row,record)
+            revised={**row,"pdp_title":record["proposed_title"],"sp_code":record["proposed_sp"],
+                "sp_text":record.get("proposed_sp_description") or "; ".join(record["proposed_sp_descriptions"])}
+            if "proposed_sk" in record:
+                revised["sk_code"]=record["proposed_sk"]
+                revised["sk_text"]=record["proposed_sk_label"].split(" ",1)[1]
+            check(revised,record,True)
+            assert {k for k in set(row)|set(revised) if row.get(k)!=revised.get(k)}<={"pdp_title","sp_code","sp_text","sk_code","sk_text"}
+            result.append(revised)
+        return result
+    runtime._sm2542_rows=reader
+    after,units_after=_source(runtime,target_year,"MATH")
+    assert units_after==units_before and len(after)==len(before)
+    assert [r.get("pdp_sequence_code") for r in before]==[r.get("pdp_sequence_code") for r in after]
+    assert [r for r in before if r.get("pdp_sequence_code") not in ids]==[r for r in after if r.get("pdp_sequence_code") not in ids]
+    for record in records:
+        check(selected(after,record["lesson_id"]),record,True)
+    assert original_reader(f"Tahun {target_year}","Matematik")==before
+    assert db_digest()==original_db_hash, "SOURCE_DB_CHANGED"
+    print("SOURCE_MAPPING_QA_READER_OVERLAY_VERIFIED",target_year,json.dumps(sorted(ids)),flush=True)
+    print("PERSISTENT_SOURCE_MAPPING_UNRESOLVED",target_year,flush=True)
+    return sorted(ids)
+
+
+def prepare_private_candidate(runtime, year, root, *, private_qa=False):
+    """Explicit private QA only. Never call from production startup."""
+    if private_qa is not True or year not in (2,3):
+        raise ValueError("Private candidate not enabled")
+    root=Path(root)
+    # Local QA process only. Exact source identity and generic original
+    # objective required; this does not install anything in production.
+    revisions={}
+    applied=set()
+    batches=((1,12,"20261130"),(2,11,"20261130"),(3,11,"20261130"),(4,20,"20261201")) if year==2 else ((1,8,"20261201"),(2,22,"20261201"))
+    for batch,count,stamp in batches:
+        proposal_path=root/f"audits/math_legacy_y{year}_ordinary_batch{batch:02d}_{stamp}.json"
+        proposal=json.loads(proposal_path.read_text(encoding="utf-8"))
+        assert proposal["source_commit"]==PIN and proposal["status"]=="QA_HOLD"
+        assert len(proposal["records"])==count
+        for record in proposal["records"]:
+            assert record["ready"] is False and record["lesson_id"] not in revisions
+            revisions[record["lesson_id"]]=record
+    assert len(revisions)==(54 if year==2 else 30)
+    followup_path=root/"audits/math_legacy_y23_pdf_subclause_content_followup_20261201.json"
+    followup=json.loads(followup_path.read_text(encoding="utf-8"))
+    assert followup["source_commit"]==PIN and followup["status"]=="QA_HOLD" and len(followup["records"])==4
+    exact_original={
+        "MT2-PDP-002":"Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenali Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+        "MT3-PDP-009":"Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+        "MT3-PDP-041":"Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tambah Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+        "MT3-PDP-043":"Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tolak Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+    }
+    assert {r["lesson_id"] for r in followup["records"]}==set(exact_original)
+    for record in followup["records"]:
+        assert record["ready"] is False
+        if record["lesson_id"].startswith(f"MT{year}-PDP-"):
+            assert record["lesson_id"] not in revisions
+            revisions[record["lesson_id"]]=record
+    assert len(revisions)==(55 if year==2 else 33)
+    mass_records=[]
+    if year==2:
+        mass_path=root/"audits/math_legacy_y2_jisim_source_mapping_20261201.json"
+        mass=json.loads(mass_path.read_text(encoding="utf-8"))
+        assert mass["source_commit"]==PIN and mass["status"]=="QA_HOLD" and mass["ready"] is False
+        mass_records=mass["records"]
+        assert len(mass_records)==2 and all(m["ready"] is False for m in mass_records)
+        first,second=mass_records
+        assert first["lesson_id"]=="MT2-PDP-088" and second["lesson_id"]=="MT2-PDP-089"
+        assert revisions[first["lesson_id"]]["sp"]==first["original_sp"]
+        revisions[first["lesson_id"]]={**revisions[first["lesson_id"]],"sp":first["proposed_sp"],"mapping_rehearsal":True}
+        assert second["lesson_id"] not in revisions
+        revisions[second["lesson_id"]]={"lesson_id":second["lesson_id"],"title":second["proposed_title"],"sk":second["sk"],"sp":second["proposed_sp"],"objective":second["proposed_objective"],"criteria":second["criteria"],"activities":second["activities"],"induction":"Guru bandingkan dua bungkusan berlainan saiz; murid ramal jisim dengan objek rujukan.","closure":"Murid nyatakan sebab anggaran boleh berbeza daripada timbangan sebenar.","materials":"Penimbang, bungkusan tanpa label, objek rujukan, jadual rekod","ready":False,"mapping_rehearsal":True}
+        assert len(revisions)==56
+    else:
+        original=revisions["MT3-PDP-025"]
+        blocker=original["academic_blocker"]
+        assert original["title"]=="Projek Ria" and original["sk"]=="2.2" and original["sp"]=="2.2.1"
+        assert blocker["catalogue_sp"]=="2.2.1" and blocker["textbook_sp"]=="2.2.2" and blocker["textbook_page"]==50
+        mass_records=[{"lesson_id":"MT3-PDP-025","sk":"2.2","original_title":"Projek Ria","original_sp":"2.2.1","original_tb":"50","proposed_title":"Projek Ria","proposed_sp":"2.2.2","proposed_sp_description":"Menolak dua nombor daripada satu nombor dalam lingkungan 10 000.","ready":False}]
+        revisions["MT3-PDP-025"]={**original,"sp":"2.2.2","objective":blocker["proposed_objective"],"criteria":blocker["proposed_criteria"],"activities":blocker["proposed_activities"],"induction":"Guru tunjuk kad ayat tolak tiga nombor dan minta murid anggar baki.","closure":"Murid semak satu hasil dengan tambah semula kedua-dua nombor yang ditolak.","materials":"Kad ayat matematik, pen papan putih, kalkulator untuk semakan","mapping_rehearsal":True}
+        # Printed textbook p14 and DSKP p36: comparison, not matching.
+        original=revisions["MT3-PDP-009"]
+        blocker=original["academic_blocker"]
+        assert original["title"]=="Projek Ria" and original["sk"]=="1.1;1.4"
+        assert original["sp"]==blocker["original_sp"]=="1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1"
+        assert blocker["textbook_sp"]=="1.1.1(i);1.1.1(ii);1.1.2(iii);1.4.1"
+        mass_records.append({"lesson_id":"MT3-PDP-009","sk":original["sk"],"original_title":original["title"],"original_sp":original["sp"],"original_tb":"14","proposed_title":original["title"],"proposed_sp":blocker["textbook_sp"],"proposed_sp_description":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.","ready":False})
+        revisions["MT3-PDP-009"]={**original,"sp":blocker["textbook_sp"],"objective":blocker["proposed_objective"],"criteria":blocker["proposed_criteria"],"activities":blocker["proposed_activities"],"induction":"Guru papar dua kad nombor 4 052 dan 4 025; murid sebut dan bandingkan.","closure":"Murid bentang kad nombor serta terangkan nilai digit dan perbandingan.","materials":"Kad angka, carta nilai tempat, kertas warna, gam","mapping_rehearsal":True}
+        # Printed p93–94 explicitly selects i, ii, iii and v. Page 95
+        # retains the parent SP 3.1.6 in the following PdP, including iv.
+        original=revisions["MT3-PDP-043"]
+        blocker=original["academic_blocker"]
+        assert original["title"]=="Tolak Pecahan" and original["sk"]=="3.1"
+        assert original["sp"]==blocker["original_sp"]=="3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)"
+        assert blocker["textbook_sp_on_pages"]=="3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(v)"
+        mass_records.append({"lesson_id":"MT3-PDP-043","sk":original["sk"],"original_title":original["title"],"original_sp":original["sp"],"original_tb":"93-94","proposed_title":original["title"],"proposed_sp":blocker["textbook_sp_on_pages"],"proposed_sp_description":"Menolak dua pecahan wajar: 3.1.6(i) penyebut sama; 3.1.6(ii) penyebut 2 dengan 4, 6, 8 dan 10; 3.1.6(iii) penyebut 3 dengan 6 dan 9; 3.1.6(v) penyebut 4 dengan 8.","ready":False})
+        revisions["MT3-PDP-043"]={**original,"sp":blocker["textbook_sp_on_pages"],"objective":"Pada akhir PdP, murid dapat menolak dua pecahan wajar dengan penyebut sama atau berkaitan (2 dengan 4, 6, 8 atau 10; 3 dengan 6 atau 9; 4 dengan 8).","criteria":"Jawab sekurang-kurangnya tiga daripada empat soalan meliputi empat kumpulan penyebut, dalam bentuk termudah.","activities":["Guru modelkan 7/9−4/9=1/3 dan 7/8−1/2=3/8 melalui jalur pecahan.","Pasangan selesaikan 5/6−1/3 dan 3/4−1/8; murid jelaskan penyebut sepunya.","Murid jawab 7/10−3/10, 5/8−1/2, 7/9−1/3 dan 5/8−1/4. Kunci: 2/5, 1/8, 4/9, 3/8."],"mapping_rehearsal":True}
+        assert len(revisions)==33
+    if year==2:
+        followup5=json.loads((root/"audits/math_legacy_y2_content_followup_batch05_20261201.json").read_text(encoding="utf-8"))
+        assert followup5["source_commit"]==PIN and followup5["status"]=="QA_HOLD" and followup5["ready"] is False
+        expected5={f"MT2-PDP-{n:03d}" for n in (1,4,5,8,9,10,11,13,14,15,16,17,18)}
+        assert {r["lesson_id"] for r in followup5["records"]}==expected5 and len(followup5["records"])==13
+        assert set(revisions).isdisjoint(expected5)
+        for record in followup5["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==69
+        followup6=json.loads((root/"audits/math_legacy_y2_content_followup_batch06_20261201.json").read_text(encoding="utf-8"))
+        assert followup6["source_commit"]==PIN and followup6["status"]=="QA_HOLD" and followup6["ready"] is False
+        expected6={f"MT2-PDP-{n:03d}" for n in (19,26,27,28,29,30,37,38,46,47,52,53,54)}
+        assert {r["lesson_id"] for r in followup6["records"]}==expected6 and len(followup6["records"])==13
+        assert set(revisions).isdisjoint(expected6)
+        for record in followup6["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==82
+        followup7=json.loads((root/"audits/math_legacy_y2_content_followup_batch07_20261201.json").read_text(encoding="utf-8"))
+        assert followup7["source_commit"]==PIN and followup7["status"]=="QA_HOLD" and followup7["ready"] is False
+        expected7={f"MT2-PDP-{n:03d}" for n in (55,56,57,58,59,60,61,62,63,65,66)}
+        assert {r["lesson_id"] for r in followup7["records"]}==expected7 and len(followup7["records"])==11
+        assert set(revisions).isdisjoint(expected7)
+        for record in followup7["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==93
+        followup8=json.loads((root/"audits/math_legacy_y2_content_followup_batch08_20261201.json").read_text(encoding="utf-8"))
+        assert followup8["source_commit"]==PIN and followup8["status"]=="QA_HOLD" and followup8["ready"] is False
+        expected8={f"MT2-PDP-{n:03d}" for n in (75,76,78,79,80,82,93,94,95,96,105,109,110,111)}
+        assert {r["lesson_id"] for r in followup8["records"]}==expected8 and len(followup8["records"])==14
+        assert set(revisions).isdisjoint(expected8)
+        for record in followup8["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        # Textbook Jilid 2 printed p76 (PDF index80) and DSKP pp54–55:
+        # 6.3.2 is measurement, 6.3.3 is estimation. Only this QA reader
+        # rehearses the correction; the original source remains unchanged.
+        original=revisions["MT2-PDP-096"]
+        blocker=original["academic_blocker"]
+        assert blocker["status"]=="SOURCE_MAPPING_REVIEW_REQUIRED"
+        assert original["sp"]==blocker["catalogue_sp"]=="6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.3"
+        assert blocker["textbook_sp"]=="6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.2"
+        mapping096={"lesson_id":"MT2-PDP-096","sk":"6.1;6.2;6.3","original_title":"Santai Minda","original_sp":original["sp"],"original_tb":"76","proposed_title":"Santai Minda","proposed_sp":blocker["textbook_sp"],"proposed_sp_description":"6.1.1 Mengenal unit panjang; 6.1.2 Mengukur panjang; 6.2.1 Mengenal unit jisim; 6.2.2 Menimbang objek; 6.3.1 Mengenal unit isi padu cecair; 6.3.2 Menyukat isi padu cecair.","ready":False}
+        mass_records.append(mapping096)
+        revisions["MT2-PDP-096"]={**original,"sp":mapping096["proposed_sp"],"objective":"Pada akhir PdP, murid dapat mengenal unit panjang, jisim dan isi padu cecair serta mengukur, menimbang dan menyukat menggunakan alat yang sesuai.","criteria":"Betul 5 daripada 6 tugasan padanan unit dan pengukuran; catat nilai berserta unit.","activities":["Guru modelkan cm dan m, g dan kg, mL dan L dengan pembaris, penimbang dan jag bersenggat.","Pasangan cantum sembilan keping kad segi tiga mengikut ukuran dan sukatan sepadan; ukur jalur 4 cm, timbang objek dan sukat 400 mL air.","Murid padankan cm dengan sentimeter, kg dengan kilogram dan mL dengan mililiter; ukur satu jalur, timbang satu objek dan sukat satu bekas cecair dengan alat bersenggat. Guru semak enam respons termasuk bacaan dan unit."],"closure":"Murid nyatakan alat bagi setiap kuantiti dan cara membaca senggatan.","materials":"Kad cantum, gunting, gam, kertas A4, pembaris, penimbang, jag bersenggat, air","mapping_rehearsal":True}
+        assert len(revisions)==107
+    else:
+        followup3=json.loads((root/"audits/math_legacy_y3_content_followup_batch03_20261201.json").read_text(encoding="utf-8"))
+        assert followup3["source_commit"]==PIN and followup3["status"]=="QA_HOLD" and followup3["ready"] is False
+        expected3={f"MT3-PDP-{n:03d}" for n in (3,4,5,6,7,10,11,12,13,14,15)}
+        assert {r["lesson_id"] for r in followup3["records"]}==expected3 and len(followup3["records"])==11
+        assert set(revisions).isdisjoint(expected3)
+        for record in followup3["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==44
+        followup4=json.loads((root/"audits/math_legacy_y3_content_followup_batch04_20261201.json").read_text(encoding="utf-8"))
+        assert followup4["source_commit"]==PIN and followup4["status"]=="QA_HOLD" and followup4["ready"] is False
+        expected4={f"MT3-PDP-{n:03d}" for n in (16,24,26,27,28,29,30,31,32,33,34,35,36)}
+        assert {r["lesson_id"] for r in followup4["records"]}==expected4 and len(followup4["records"])==13
+        assert set(revisions).isdisjoint(expected4)
+        for record in followup4["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==57
+        followup5=json.loads((root/"audits/math_legacy_y3_content_followup_batch05_20261201.json").read_text(encoding="utf-8"))
+        assert followup5["source_commit"]==PIN and followup5["status"]=="QA_HOLD" and followup5["ready"] is False
+        expected5={f"MT3-PDP-{n:03d}" for n in (71,72,73,74,75,94,102,106)}
+        assert {r["lesson_id"] for r in followup5["records"]}==expected5 and len(followup5["records"])==8
+        assert set(revisions).isdisjoint(expected5)
+        for record in followup5["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==65
+        followup6=json.loads((root/"audits/math_legacy_y3_content_followup_batch06_20261201.json").read_text(encoding="utf-8"))
+        assert followup6["source_commit"]==PIN and followup6["status"]=="QA_HOLD" and followup6["ready"] is False
+        expected6={f"MT3-PDP-{n:03d}" for n in (8,40,44,45,46,47,48,49,50,51,52,53,54)}
+        assert {r["lesson_id"] for r in followup6["records"]}==expected6 and len(followup6["records"])==13
+        assert set(revisions).isdisjoint(expected6)
+        for record in followup6["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==78
+        followup7=json.loads((root/"audits/math_legacy_y3_content_followup_batch07_20261201.json").read_text(encoding="utf-8"))
+        assert followup7["source_commit"]==PIN and followup7["status"]=="QA_HOLD" and followup7["ready"] is False
+        expected7={f"MT3-PDP-{n:03d}" for n in (55,56,57,58,61,62,63,64,65,66)}
+        assert {r["lesson_id"] for r in followup7["records"]}==expected7 and len(followup7["records"])==10
+        assert set(revisions).isdisjoint(expected7)
+        for record in followup7["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==88
+        followup8=json.loads((root/"audits/math_legacy_y3_content_followup_batch08_20261201.json").read_text(encoding="utf-8"))
+        assert followup8["source_commit"]==PIN and followup8["status"]=="QA_HOLD" and followup8["ready"] is False
+        expected8={f"MT3-PDP-{n:03d}" for n in (67,68,69,70,76,77,78,79,83,84,88,89,93,95,96,97,100,101,103,110,111)}
+        assert {r["lesson_id"] for r in followup8["records"]}==expected8 and len(followup8["records"])==21
+        assert set(revisions).isdisjoint(expected8)
+        for record in followup8["records"]:
+            assert record["ready"] is False
+            assert record["expected_original_objective"] and len(record["activities"])==3
+            revisions[record["lesson_id"]]=record
+            exact_original[record["lesson_id"]]=record["expected_original_objective"]
+        assert len(revisions)==109
+    number_mapping=json.loads((root/"audits/math_legacy_y23_number_mapping_followup_20261201.json").read_text(encoding="utf-8"))
+    assert number_mapping["source_commit"]==PIN and number_mapping["status"]=="QA_HOLD" and number_mapping["ready"] is False
+    number_records=[r for r in number_mapping["records"] if r["year"]==year]
+    expected_number={2:{"MT2-PDP-003","MT2-PDP-012"},3:{"MT3-PDP-001","MT3-PDP-002"}}[year]
+    assert {r["lesson_id"] for r in number_records}==expected_number and len(number_records)==2
+    assert set(revisions).isdisjoint(expected_number)
+    for record in number_records:
+        assert record["ready"] is False and len(record["activities"])==3
+        mass_records.append(record)
+        revisions[record["lesson_id"]]={**record,"title":record["proposed_title"],"sk":record["proposed_sk"],"sp":record["proposed_sp"],"mapping_rehearsal":True}
+    assert len(revisions)==(109 if year==2 else 111)
+    # Full descriptive compounds for exact reviewed mapping identities.
+    # The source identity guard below must succeed before replacing the field.
+    compound_display={
+        "MT3-PDP-009":"1.1.1(i) Membaca nombor dalam perkataan; 1.1.1(ii) Menyebut nombor dalam angka; 1.1.2(iii) Membandingkan nilai dua nombor; 1.4.1 Menyatakan nilai tempat dan nilai digit.",
+        "MT3-PDP-043":"3.1.6(i) Menolak pecahan wajar berpenyebut sama; 3.1.6(ii) Penyebut 2 dengan 4/6/8/10; 3.1.6(iii) Penyebut 3 dengan 6/9; 3.1.6(v) Penyebut 4 dengan 8."
+    } if year==3 else {
+        "MT2-PDP-089":"6.2.2 Menimbang objek; 6.2.3 Menganggar jisim.",
+        "MT2-PDP-096":mapping096["proposed_sp_description"]
+    }
+    # DSKP KSSR (Semakan 2017), Y2 p54; Y3 pp34,38,42.
+    # Only the five rehearsed mapping identities may receive these labels.
+    sk_display={
+        "MT2-PDP-088":"6.2 Jisim",
+        "MT2-PDP-089":"6.2 Jisim",
+    } if year==2 else {
+        "MT3-PDP-009":"1.1 Nilai nombor; 1.4 Nilai tempat",
+        "MT3-PDP-025":"2.2 Tolak dalam lingkungan 10 000",
+        "MT3-PDP-043":"3.1 Pecahan",
+    }
+    for record in number_records:
+        key=record["lesson_id"]
+        sk_display[key]=record["proposed_sk_label"]
+        desc=record["proposed_sp_description"]
+        compound_display[key]=desc if ";" in record["proposed_sp"] else record["proposed_sp"]+" "+desc
+    original_rows=runtime._rph_rows
+    def proposed_rows(state,*args,**kwargs):
+        rows=original_rows(state,*args,**kwargs)
+        edit=revisions.get(state.get("pdp_sequence_code"))
+        if not edit or state.get("subject")!="Matematik" or state.get("year")!=f"Tahun {year}":
+            return rows
+        if state.get("pdp_title")!=edit["title"]:
+            return rows
+        pairs=state.get("_rph_verified_display_standard_pairs") or []
+        for key in ("sk","sp"):
+            actual=set().union(*(parse_standard_codes(pair.get(key+"_code")) for pair in pairs))
+            if actual!=parse_standard_codes(edit[key]):
+                return rows
+        original_objective=str(rows.get("OBJEKTIF PEMBELAJARAN",""))
+        if edit.get("mapping_rehearsal"):
+            pass  # Exact original catalogue identity already verified by the reader overlay.
+        elif edit["lesson_id"] in exact_original:
+            if original_objective!=exact_original[edit["lesson_id"]]:
+                return rows
+        elif not edit.get("mapping_rehearsal") and "menunjukkan pengetahuan atau kemahiran berdasarkan" not in original_objective:
+            return rows
+        if edit["lesson_id"] in sk_display:
+            assert edit.get("mapping_rehearsal"), "SK_LABEL_OUTSIDE_MAPPING"
+            rows={**rows,"STANDARD KANDUNGAN":sk_display[edit["lesson_id"]]}
+        if edit["lesson_id"] in compound_display:
+            rows={**rows,"STANDARD PEMBELAJARAN":compound_display[edit["lesson_id"]]}
+        applied.add(edit["lesson_id"])
+        phases="\n\n".join("Aktiviti "+str(i)+" – "+label+"\n"+content for i,(label,content) in enumerate(zip(("Penerangan berpandu","Latihan pasangan","Pentaksiran individu"),edit["activities"]),1))
+        # Do not append stale topic-generic native BBM (e.g. geometry models
+        # on number lessons). Preserve the exact selected textbook reference.
+        reference=str(state.get("textbook_ref") or "").strip()
+        materials=edit["materials"].strip().rstrip(";")
+        assert materials, ("MISSING_REVIEWED_MATERIALS",edit["lesson_id"])
+        if reference:
+            materials+="; Buku teks (rujukan: "+reference+")"
+        elif edit["lesson_id"]=="MT2-PDP-007":
+            assert edit.get("scope_reference")=="Jilid 1, hlm. 13–15 (rujukan topik disahkan, halaman sesi asal tidak direkodkan)"
+            materials+="; Buku teks Jilid 1, hlm. 13–15 (rujukan topik)"
+        return {**rows,"OBJEKTIF PEMBELAJARAN":edit["objective"],"KRITERIA KEJAYAAN":edit["criteria"],
+                "SET INDUKSI":edit["induction"],"AKTIVITI UTAMA":phases,"PENUTUP":edit["closure"],
+                "BAHAN BANTU MENGAJAR":materials,
+                "PENTAKSIRAN":edit["activities"][2]}
+    runtime._rph_rows=proposed_rows
+    # Exact observed code-only strings in four original audit PDFs.
+    # Keep each Roman-numeral subclause, not just its numeric parent.
+    # Local QA only, with the existing document quality check unchanged.
+    compound_codes={
+        2:("1.1.1(i);1.1.1(ii);1.1.1(iii)",),
+        3:("1.1.1(i);1.1.1(ii);1.1.1(iii);1.4.1",
+           "1.1.1(i);1.1.1(ii);1.1.2(iii);1.4.1",
+           "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(v)",
+           "3.1.5(i);3.1.5(ii);3.1.5(iii)",
+           "3.1.6(i);3.1.6(ii);3.1.6(iii);3.1.6(iv)")
+    }
+    approved={tuple(x.strip() for x in v.split(";")) for v in compound_codes[year]}
+    previous_dedup=runtime._dedup_standard_lines_v25216
+    def preserve_exact_subclauses(value):
+        if isinstance(value,str):
+            normalized=" ".join(value.split())
+            if normalized in compound_display.values():
+                return normalized
+            pieces=tuple(x.strip() for x in re.split(r"[;\n]+",value) if x.strip())
+            if pieces in approved:
+                return "; ".join(pieces)
+        return previous_dedup(value)
+    runtime._dedup_standard_lines_v25216=preserve_exact_subclauses
+    return revisions, applied, mass_records
+
+
+def install_private_both(runtime, root, path, *, private_qa=False):
+    """Install both year candidates together in an isolated test process.
+
+    This is not a production entrypoint or release approval. Restore all
+    three original hooks if any identity or integrity assertion fails.
+    """
+    if private_qa is not True:
+        raise ValueError("Private candidate not enabled")
+    hooks=("_sm2542_rows","_rph_rows","_dedup_standard_lines_v25216")
+    original={name:getattr(runtime,name) for name in hooks}
+    try:
+        import copy
+        controls=(("Tahun 4","Matematik"),("Tahun 2","Sains"),("Tahun 3","Sains"))
+        before={key:copy.deepcopy(original["_sm2542_rows"](*key)) for key in controls}
+        result={}
+        for year in (2,3):
+            revisions,applied,mappings=prepare_private_candidate(runtime,year,root,private_qa=True)
+            rehearsed=rehearse_source_mapping(path,runtime,mappings,year)
+            result[year]=(revisions,applied,mappings,rehearsed)
+        assert sum(len(entry[0]) for entry in result.values())==220
+        assert sum(len(entry[3]) for entry in result.values())==10
+        for key,expected in before.items():
+            assert runtime._sm2542_rows(*key)==expected, ("NON_TARGET_CATALOGUE_CHANGED",key)
+        print("MATH_LEGACY_Y23_BOTH_PRIVATE_INSTALLED",flush=True)
+        return result
+    except Exception:
+        for name,func in original.items():
+            setattr(runtime,name,func)
+        raise

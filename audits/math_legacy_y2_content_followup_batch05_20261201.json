@@ -1,0 +1,276 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "Buku Teks Matematik Tahun 2 SK Jilid 1, pp.1–44, source file GuruBesar_BukuTeks_Matematik_T2_Jilid1_SK.pdf; native identity run 46563655530 job 142357126787",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-001",
+      "title": "Kenali Nombor",
+      "sk": "1.1",
+      "sp": "1.1.1(i);1.1.1(ii)",
+      "scope_reference": "Jilid 1, hlm. 1–3",
+      "objective": "Pada akhir PdP, murid dapat membaca nombor dalam perkataan dan menyebut nombor dalam angka hingga 1 000.",
+      "criteria": "Sebut atau baca 4 daripada 5 nombor tepat.",
+      "induction": "Guru tunjuk gambar bangunan dan kad bilangan tingkat.",
+      "activities": [
+        "Guru modelkan 316,807 dan 1 000; tegaskan sebutan digit sifar tanpa menyebut sifar di tengah.",
+        "Pasangan bergilir membaca kad perkataan dan menyebut kad angka, termasuk 405 dan 540.",
+        "Murid baca 'dua ratus tujuh', 'enam ratus lima puluh' dan sebut 731, 902, 1 000. Guru semak lima sebutan secara lisan."
+      ],
+      "closure": "Murid sebut satu nombor pilihan dengan jelas.",
+      "materials": "Kad angka dan perkataan, gambar bangunan",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenali Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-004",
+      "title": "Nilai Nombor",
+      "sk": "1.1",
+      "sp": "1.1.2(i)",
+      "scope_reference": "Jilid 1, hlm. 8–10",
+      "objective": "Pada akhir PdP, murid dapat menunjukkan kuantiti nombor menggunakan blok asas dan abakus hingga 1 000.",
+      "criteria": "Bina atau kenal 4 daripada 5 kuantiti tepat.",
+      "induction": "Guru tunjuk satu blok ratus, satu batang puluh dan satu sa.",
+      "activities": [
+        "Guru modelkan 347 dengan 3 ratus,4 puluh,7 sa; murid semak kuantiti.",
+        "Pasangan bina 206 dan 580 menggunakan blok atau abakus; tukar peranan.",
+        "Murid bina 428,705,960; kenal model 6 ratus 3 puluh 2 sa dan 9 ratus 0 puluh 4 sa. Kunci 428,705,960,632,904."
+      ],
+      "closure": "Murid jelaskan hubungan 10 puluh dengan 100.",
+      "materials": "Blok asas sepuluh, abakus, kad nombor",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Nilai Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-005",
+      "title": "Nilai Nombor",
+      "sk": "1.1",
+      "sp": "1.1.2(ii)",
+      "scope_reference": "Jilid 1, hlm. 11–12",
+      "objective": "Pada akhir PdP, murid dapat memadankan kumpulan objek atau perwakilan dengan nombor hingga 1 000.",
+      "criteria": "Padankan 4 daripada 5 kuantiti dengan angka betul.",
+      "induction": "Guru papar dua kumpulan blok yang hampir sama.",
+      "activities": [
+        "Guru padankan model 4 ratus,2 puluh,5 sa dengan kad 425; banding dengan 452.",
+        "Pasangan main memori kad model dan angka 160,517,739,908; sebut nilai setiap padanan.",
+        "Murid padankan model 2r 4p 1s; 7r 0p 6s; 3r 8p 0s; 5r 1p 9s; 9r 9p 9s. Kunci 241,706,380,519,999."
+      ],
+      "closure": "Murid terangkan mengapa 706 tidak sama dengan 760.",
+      "materials": "Kad model, kad nombor, abakus",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Nilai Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-008",
+      "title": "Cerakin Nombor",
+      "sk": "1.4",
+      "sp": "1.4.2",
+      "scope_reference": "Jilid 1, hlm. 16–17",
+      "objective": "Pada akhir PdP, murid dapat mencerakinkan nombor tiga digit mengikut nilai tempat dan nilai digit.",
+      "criteria": "Lengkapkan kedua-dua bentuk cerakin bagi 3 daripada 4 nombor.",
+      "induction": "Guru asingkan kad 572 kepada ratus,puluh,sa.",
+      "activities": [
+        "Guru modelkan 572=5 ratus+7 puluh+2 sa=500+70+2.",
+        "Pasangan bina cerakin 408 dan 630; bincangkan nilai sifar.",
+        "Murid cerakinkan 294,705,810,963 mengikut nilai tempat dan nilai digit. Kunci nilai digit:200+90+4;700+0+5;800+10+0;900+60+3."
+      ],
+      "closure": "Murid gabungkan satu cerakin kepada nombor asal.",
+      "materials": "Kad cerakin, carta nilai tempat",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Cerakin Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-009",
+      "title": "Banding Nombor",
+      "sk": "1.1",
+      "sp": "1.1.2(iii)",
+      "scope_reference": "Jilid 1, hlm. 18–21",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua nombor dalam lingkungan 1 000 menggunakan nilai tempat.",
+      "criteria": "Tentukan nombor lebih besar atau kecil dalam 4 daripada 5 pasangan tepat.",
+      "induction": "Guru papar blok 254 dan 354.",
+      "activities": [
+        "Guru banding 254 dengan 354 dari ratus, kemudian 623 dengan 643 dari puluh.",
+        "Pasangan gunakan carta nilai tempat dan garis nombor untuk banding 415/418 dan 97/457.",
+        "Murid pilih lebih besar antara 268/286, 509/590, 88/101; pilih lebih kecil antara 715/712, 998/1 000. Kunci 286,590,101,712,998."
+      ],
+      "closure": "Murid terangkan digit pertama yang menentukan perbandingan.",
+      "materials": "Blok asas, garis nombor, kad pasangan",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Banding Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-010",
+      "title": "Susun Nombor",
+      "sk": "1.1",
+      "sp": "1.1.2(iv)",
+      "scope_reference": "Jilid 1, hlm. 22–23",
+      "objective": "Pada akhir PdP, murid dapat menyusun nombor hingga 1 000 dalam tertib menaik dan menurun.",
+      "criteria": "Susun 3 daripada 4 set nombor tepat.",
+      "induction": "Guru papar jumlah kutipan kitar semula empat kelas.",
+      "activities": [
+        "Guru susun 215,160,206,170 dari kecil ke besar dan songsangkan urutan.",
+        "Pasangan susun kad 120,126,122,124 dan jelaskan arah tertib.",
+        "Murid susun menaik 809,920,909,816; menurun 461,416,641,614; menaik 99,109,90,100; menurun 705,750,507,570. Kunci 809,816,909,920;641,614,461,416;90,99,100,109;750,705,570,507."
+      ],
+      "closure": "Murid semak nombor awal dan akhir setiap urutan.",
+      "materials": "Kad nombor, jadual kutipan rekaan",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Susun Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-011",
+      "title": "Bilang Nombor",
+      "sk": "1.3",
+      "sp": "1.3.1;1.3.2",
+      "scope_reference": "Jilid 1, hlm. 24–28",
+      "objective": "Pada akhir PdP, murid dapat membilang menaik dan menurun dengan sela satu hingga sepuluh serta seratus dan melengkapkan rangkaian nombor.",
+      "criteria": "Lengkapkan 4 daripada 5 rangkaian tepat.",
+      "induction": "Guru gunakan bundel straw sepuluh dan kad ratus.",
+      "activities": [
+        "Guru modelkan 200,300,400 dan 630,620,610; murid nyatakan arah dan sela.",
+        "Pasangan pilih kad sela 3,6,8,10 atau 100, lalu membilang menaik atau menurun.",
+        "Murid isi tempat kosong: 157,156,__,154; 105,110,__,120; 400,406,__,418; 800,792,__,776; 718,618,__,418. Kunci 155,115,412,784,518."
+      ],
+      "closure": "Murid terangkan bagaimana sela menentukan nombor berikut.",
+      "materials": "Kad sela, garis nombor, straw",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bilang Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-013",
+      "title": "Bundar Nombor",
+      "sk": "1.6",
+      "sp": "1.6.1",
+      "scope_reference": "Jilid 1, hlm. 32–33",
+      "objective": "Pada akhir PdP, murid dapat membundarkan nombor kepada puluh terdekat dan mengenal pembundaran kepada ratus terdekat.",
+      "criteria": "Jawab 4 daripada 5 pembundaran tepat.",
+      "induction": "Guru letakkan penanda pada garis 230 hingga 240.",
+      "activities": [
+        "Guru tunjuk 232 hampir 230,237 hampir 240 dan 235 dibundarkan kepada 240.",
+        "Pasangan bundarkan 465 kepada puluh dan 734 kepada ratus menggunakan garis nombor.",
+        "Murid bundarkan 341,485,799 kepada puluh; 734,851 kepada ratus. Kunci 340,490,800,700,900."
+      ],
+      "closure": "Murid nyatakan peraturan digit penentu 5 atau lebih.",
+      "materials": "Garis nombor, kad nombor",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bundar Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-014",
+      "title": "Bundar Nombor",
+      "sk": "1.6",
+      "sp": "1.6.1",
+      "scope_reference": "Jilid 1, hlm. 34–35",
+      "objective": "Pada akhir PdP, murid dapat membundarkan nombor kepada ratus dan puluh terdekat serta mengenal nombor yang menghasilkan pembundaran sama.",
+      "criteria": "Jawab 4 daripada 5 tugasan tepat.",
+      "induction": "Guru tandakan 859 antara 800 dan 900.",
+      "activities": [
+        "Guru modelkan 859 kepada 900 dan 649 kepada 600; bincang sempadan 650.",
+        "Pasangan lambung duit syiling untuk menentukan puluh atau ratus terdekat bagi kad nombor.",
+        "Murid bundarkan 421,655,907 kepada ratus; 257 kepada puluh; pilih daripada 354,355,364,365 yang menjadi 360 kepada puluh. Kunci 400,700,900,260,355 dan 364."
+      ],
+      "closure": "Murid jelaskan perbezaan membundar puluh dengan ratus.",
+      "materials": "Garis nombor, syiling, kad",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bundar Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-015",
+      "title": "Pola Nombor",
+      "sk": "1.7",
+      "sp": "1.7.1",
+      "scope_reference": "Jilid 1, hlm. 36–37",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti dan menyatakan pola nombor menaik atau menurun.",
+      "criteria": "Nyatakan arah dan sela bagi 4 daripada 5 pola.",
+      "induction": "Guru susun kad 99,100,101,102.",
+      "activities": [
+        "Guru modelkan beza tetap bagi pola 118,120,122,124 dan 635,535,435.",
+        "Pasangan padankan kad pola dengan arah dan sela; jelaskan perubahan antara nombor.",
+        "Murid nyatakan pola 231,234,237; 928,938,948; 795,790,785; 516,512,508; 700,600,500. Kunci menaik 3,menaik 10,menurun 5,menurun 4,menurun 100."
+      ],
+      "closure": "Murid beri contoh pola sendiri dan sebut selanya.",
+      "materials": "Kad pola, petak nombor",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Pola Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-016",
+      "title": "Pola Nombor",
+      "sk": "1.7",
+      "sp": "1.7.1;1.7.2",
+      "scope_reference": "Jilid 1, hlm. 38–39",
+      "objective": "Pada akhir PdP, murid dapat menyatakan, membina dan melengkapkan pola nombor dengan sela tetap.",
+      "criteria": "Lengkapkan 4 daripada 5 pola termasuk satu pola binaan.",
+      "induction": "Guru papar pola yang mempunyai satu tempat kosong.",
+      "activities": [
+        "Guru tentukan sela 3 bagi 216,219,222 lalu tambah nombor berikut.",
+        "Pasangan susun kad 645,650,655,660,665 dan bina pola menurun tujuh-tujuh.",
+        "Murid lengkapkan 783,789,795,__,807; 103,106,109,__; 465,365,__,165; 320,316,__,308; bina lima nombor menaik lapan-lapan dari 200. Kunci 801,112,265,312;200,208,216,224,232."
+      ],
+      "closure": "Murid semak sela antara setiap dua nombor berturutan.",
+      "materials": "Kad nombor, jalur nombor",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Pola Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-017",
+      "title": "Selesaikan",
+      "sk": "1.8",
+      "sp": "1.8.1",
+      "scope_reference": "Jilid 1, hlm. 40–43",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah harian melibatkan nombor, nilai tempat, susunan dan pola hingga 1 000.",
+      "criteria": "Selesaikan 3 daripada 4 masalah dengan alasan atau langkah yang tepat.",
+      "induction": "Guru papar kad 7,0,4 dan situasi nombor rahsia.",
+      "activities": [
+        "Guru modelkan nombor yang mempunyai 7 ratus,0 puluh dan 4 sa; tulis 704 dalam perkataan.",
+        "Pasangan banding rekod bacaan 248,268,246; lukis garis untuk situasi 10 kurang daripada 458.",
+        "Murid jawab: digit 6 ratus,0 puluh,9 sa dalam perkataan; bina nombor terbesar daripada 3,8,1; pemenang kuiz 780,810,800; nombor 10 kurang daripada 458. Kunci enam ratus sembilan,831,810,448."
+      ],
+      "closure": "Murid jelaskan cara memilih strategi daripada maklumat soalan.",
+      "materials": "Kad digit, garis nombor, jadual rekaan",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-018",
+      "title": "Santai Minda",
+      "sk": "1.1;1.2;1.4;1.6;1.8",
+      "sp": "1.1.2(iv);1.2.1;1.4.1;1.6.1;1.8.1",
+      "scope_reference": "Jilid 1, hlm. 44",
+      "objective": "Pada akhir PdP, murid dapat mengukuhkan kemahiran menyusun, menulis, mengenal nilai digit, membundar dan menyelesaikan masalah nombor.",
+      "criteria": "Selesaikan 4 daripada 5 tugasan pengukuhan tepat.",
+      "induction": "Guru gunakan nyanyian atau tepukan irama untuk mengulang ratus,puluh,sa.",
+      "activities": [
+        "Murid nyanyi dengan kad nilai tempat dan sebut peraturan pembundaran.",
+        "Pasangan bermain stesen kad: susun 315,351,153; tulis 507 dalam perkataan; kenal nilai digit 4 dalam 742.",
+        "Murid susun menaik 218,281,128; tulis 609 dalam perkataan; nyatakan nilai digit 5 dalam 352; bundarkan 685 kepada ratus; pilih kutipan paling banyak daripada 403,430,340. Kunci 128,218,281;enam ratus sembilan;50;700;430."
+      ],
+      "closure": "Murid sebut satu peraturan nombor yang dipelajari.",
+      "materials": "Kad nombor, carta nilai tempat, kad stesen",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Santai Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "ready": false
+    }
+  ],
+  "source_mapping_review": [
+    {
+      "lesson_id": "MT2-PDP-003",
+      "original_sk": "1.1",
+      "original_sp": "1.1.2(i-iv)",
+      "book_sk": "1.2",
+      "book_sp": "1.2.1",
+      "pages": "6–7",
+      "status": "HOLD"
+    },
+    {
+      "lesson_id": "MT2-PDP-012",
+      "original_sk": "1.1",
+      "original_sp": "1.1.2(iii)",
+      "book_sk": "1.5",
+      "book_sp": "1.5.1",
+      "pages": "29–31",
+      "status": "HOLD"
+    }
+  ],
+  "notes": "PdP 018 catalogue includes SP 1.8.1 in addition to four labels printed on p44; a contextual problem included to cover selected SP. PdP 005 selected scope is narrower than combined p12 labels. Content candidates not yet wired or printed."
+}
