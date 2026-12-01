@@ -39,7 +39,7 @@
     "candidate_head": "7e2bf9fdfb693b5f3aa3d5c5fb3887a45d08b7d7"
   },
   "candidate_git_blobs": {
-    "web/math_legacy_y23_candidate_runtime.py": "06c450f938fdb2d72d0466cf87f39480cf7f49a4",
+    "web/math_legacy_y23_candidate_runtime.py": "779db73c77641617c4f8dcf42642dad21093b636",
     "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
     "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
     "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
@@ -71,7 +71,7 @@
     "native_authenticated_review": false,
     "current_web_native_heads_rechecked": true
   },
-  "note": "QA_HOLD. Six more detailed Y2 lessons (013–018), preserving existing lesson identities, criteria, exercises and answer keys. Prior original-pin tests 111/111 each year on head 6951ba0. Production-pin results not yet verified on new candidate.",
+  "note": "QA_HOLD. Added 10 operation lessons with original criteria/exercises retained. PdP 020–021 unchanged. Prior full matrix green; new head needs print and academic verification.",
   "production_snapshot": {
     "web_commit": "5a63a2a60f511304bb1785151df9bda32e8fb31a",
     "web_deploy": "dep-dc779im7bikc73bku9cg",
@@ -198,7 +198,7 @@
     "distinct_codes": 276,
     "scope": 222,
     "activity_detail_sample": "MT2-PDP-006",
-    "auto_reflection": "18 specific two-count reflections with lesson-linked remediation; manual preserved; pending current-head render verification.",
+    "auto_reflection": "28 specific two-count reflections with lesson-linked remediation; manual preserved; new batch pending actual render tests.",
     "activity_detail_batch": [
       "MT2-PDP-001",
       "MT2-PDP-002",
@@ -217,13 +217,24 @@
       "MT2-PDP-015",
       "MT2-PDP-016",
       "MT2-PDP-017",
-      "MT2-PDP-018"
+      "MT2-PDP-018",
+      "MT2-PDP-019",
+      "MT2-PDP-022",
+      "MT2-PDP-023",
+      "MT2-PDP-024",
+      "MT2-PDP-025",
+      "MT2-PDP-026",
+      "MT2-PDP-027",
+      "MT2-PDP-028",
+      "MT2-PDP-029",
+      "MT2-PDP-030"
     ],
     "activity_detail_status": "QA_HOLD",
     "reflection_font_defect": "Staged scoped 9pt Word/native reflection reflow with existing row geometry and overflow guard; pending actual render checks.",
     "prior_run_46607117420": {
       "year2": "110/111 each pin; MT2-PDP-008 native arithmetic text corrupted by numeric list conversion",
       "year3": "110/111 each pin; MT3-PDP-013 Word print line-wrap split hyphenated DSKP word"
-    }
+    },
+    "prior_run_46609123437": "All four native audit matrix jobs and release guard succeeded on 2902cf0, including 18 detailed Y2 activities and auto reflections."
   }
 }

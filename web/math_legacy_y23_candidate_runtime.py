@@ -136,6 +136,76 @@ Y2_NUMBER_SUPPORT = {
         "pak21": "Jelajah stesen: semak hasil pasangan.",
         "pemulihan": "Ulang stesen bagi kemahiran yang belum tepat.",
         "pengayaan": "Bina kad cabaran yang menggabungkan dua kemahiran."
+    },
+    "MT2-PDP-019": {
+        "title": "Tambah Dua Nombor",
+        "emk": "Nilai murni: ketelitian memilih operasi.",
+        "pak21": "Semak pasangan: buktikan jumlah dengan model.",
+        "pemulihan": "Bina 120+6 menggunakan blok asas.",
+        "pengayaan": "Cipta situasi bagi setiap simbol operasi."
+    },
+    "MT2-PDP-022": {
+        "title": "Tolak",
+        "emk": "Nilai murni: cermat menyusun digit.",
+        "pak21": "Semakan rakan: tolak dan tambah semula.",
+        "pemulihan": "Modelkan 675−243 dengan blok.",
+        "pengayaan": "Bina dua penolakan tiga digit tanpa pertukaran."
+    },
+    "MT2-PDP-023": {
+        "title": "Tolak",
+        "emk": "Nilai murni: sabar dan teliti.",
+        "pak21": "Penerangan pasangan: tunjuk pertukaran blok.",
+        "pemulihan": "Tukar satu puluh kepada sepuluh sa dengan blok.",
+        "pengayaan": "Cipta penolakan yang memerlukan pertukaran sa."
+    },
+    "MT2-PDP-024": {
+        "title": "Tolak Lagi",
+        "emk": "Nilai murni: yakin menerangkan strategi.",
+        "pak21": "Think-Pair-Share: banding strategi penolakan.",
+        "pemulihan": "Cari anu dengan model bar dan tambah semula.",
+        "pengayaan": "Bina dua ayat tolak dengan anu pada tempat berbeza."
+    },
+    "MT2-PDP-025": {
+        "title": "Tolak Lagi",
+        "emk": "Nilai murni: tekun menyemak pengiraan.",
+        "pak21": "Semakan rakan: jejak pertukaran pada carta.",
+        "pemulihan": "Modelkan pertukaran daripada ratus melalui puluh.",
+        "pengayaan": "Cipta penolakan merentasi dua lajur sifar."
+    },
+    "MT2-PDP-026": {
+        "title": "Tolak Berturut-turut",
+        "emk": "Nilai murni: sistematik merekod langkah.",
+        "pak21": "Semakan pasangan: semak setiap baki.",
+        "pemulihan": "Asingkan 289−60−105 kepada dua langkah.",
+        "pengayaan": "Cipta penolakan berturut-turut dengan baki akhir 200."
+    },
+    "MT2-PDP-027": {
+        "title": "Tolak Berturut-turut",
+        "emk": "Nilai murni: jujur menyemak jawapan.",
+        "pak21": "Rakan penyemak: sahkan baki dengan tambah.",
+        "pemulihan": "Guna carta bagi dua penolakan tanpa pertukaran.",
+        "pengayaan": "Semak penolakan berturut-turut dengan tambah semula."
+    },
+    "MT2-PDP-028": {
+        "title": "Reka Cerita",
+        "emk": "Bahasa: bina cerita dengan unit konsisten.",
+        "pak21": "Tukar cerita: rakan bina ayat matematik.",
+        "pemulihan": "Lengkapkan rangka cerita tambah dan tolak.",
+        "pengayaan": "Cipta dua cerita berbeza bagi ayat yang sama."
+    },
+    "MT2-PDP-029": {
+        "title": "Selesaikan",
+        "emk": "Bahasa: kenal maklumat dan kehendak soalan.",
+        "pak21": "Think-Pair-Share: jelaskan pilihan operasi.",
+        "pemulihan": "Guna model bar untuk satu masalah tambah.",
+        "pengayaan": "Cipta situasi tolak dengan jawapan 250."
+    },
+    "MT2-PDP-030": {
+        "title": "Selesaikan",
+        "emk": "Nilai murni: tepat menafsir kuantiti.",
+        "pak21": "Perbincangan pasangan: banding model bar.",
+        "pemulihan": "Label rujukan dan beza pada model bar.",
+        "pengayaan": "Cipta dua masalah lebih dan kurang daripada rujukan."
     }
 }
 
@@ -311,6 +381,86 @@ Y2_DETAILED_ACTIVITIES = {
         "Pasangan bergerak antara stesen: susun 315,351,153; tulis 507 dalam perkataan; tentukan nilai digit 4 dalam 742. Murid catat hasil dan menyemak dengan pasangan berikutnya; guru memantau kemahiran yang belum dikuasai.",
         "Pentaksiran gabungan",
         "Murid susun menaik 218,281,128; tulis 609 dalam perkataan; nyatakan nilai digit 5 dalam 352; bundarkan 685 kepada ratus; pilih kutipan tertinggi daripada 403,430,340. Guru semak 128,218,281; enam ratus sembilan; 50; 700; 430 dan rekod 4/5."
+    ],
+    "MT2-PDP-019": [
+        "Pilih operasi dan model tambah",
+        "Guru tunjuk kad situasi 20+30, 20−5, 3×4 dan 12÷3. Murid pilih simbol dan menerangkan tindakannya. Guru modelkan 120+6 dan 120+50 dengan blok asas; murid merekod nilai mengikut lajur.",
+        "Tambah bersama pasangan",
+        "Pasangan jumlahkan 231+62 dan 142+205 melalui garis nombor dan carta nilai tempat. Seorang mengira dan seorang menyemak dengan model. Mereka menerangkan mengapa digit mesti disusun mengikut nilai tempat.",
+        "Pentaksiran pengiraan dan simbol",
+        "Murid kira 310+4, 210+60, 312+125, 504+202, 145+230; padankan empat kad situasi dengan +, −, ×, ÷. Guru semak 314, 270, 437, 706, 375 dan ketepatan simbol; rekod sasaran 4/5 tambah serta empat padanan."
+    ],
+    "MT2-PDP-022": [
+        "Penolakan tanpa pertukaran",
+        "Guru bina 675 pada carta ratus, puluh dan sa, kemudian keluarkan 243 blok mengikut nilai tempat. Murid menyatakan baki 432 dan menulis bentuk lazim. Guru menegaskan penolakan bermula pada lajur sa.",
+        "Semak lajur bersama",
+        "Pasangan selesaikan 586−254 dan 798−365 dengan carta nilai tempat. Seorang menunjukkan pengeluaran blok, seorang mencatat bentuk lazim dan menyemak melalui tambah. Guru membimbing murid yang tersalah susun digit.",
+        "Empat penolakan kendiri",
+        "Murid jawab 468−125, 759−236, 987−654 dan 647−313. Guru semak 343, 523, 333 dan 334, meminta murid menyemak satu jawapan dengan tambah serta merekod 3/4 tepat."
+    ],
+    "MT2-PDP-023": [
+        "Pertukaran puluh kepada sa",
+        "Guru bina 352 dan tunjuk mengapa dua sa tidak cukup untuk menolak enam sa. Murid menukar satu puluh kepada sepuluh sa, mengeluarkan 126 dan merekod baki 226. Guru kaitkan pertukaran dengan bentuk lazim.",
+        "Demonstrasi pertukaran",
+        "Pasangan selesaikan 463−217 dan 574−238 menggunakan carta nilai tempat. Murid bergilir menunjukkan pertukaran satu puluh, menulis digit baharu serta menerangkan sebab baki berubah. Guru semak model sebelum jawapan.",
+        "Pentaksiran pengumpulan semula",
+        "Murid jawab 241−116, 563−247, 785−369 dan 692−418. Guru semak 125, 316, 416 dan 274 termasuk langkah pertukaran. Murid membetulkan satu kesilapan menggunakan blok; guru merekod 3/4 tepat."
+    ],
+    "MT2-PDP-024": [
+        "Strategi imbangan beza",
+        "Guru tunjuk 452−198 = 454−200 = 254 pada garis nombor. Murid menerangkan mengapa menambah dua kepada kedua-dua nombor mengekalkan beza. Guru banding strategi itu dengan cerakin 536−214.",
+        "Cari nombor tersembunyi",
+        "Pasangan cari anu dalam 735−□=412 melalui tolak dan semak 412+323=735. Mereka terangkan nombor yang diketahui serta yang perlu dicari. Guru membimbing murid membezakan anu pada nombor awal dan nombor yang ditolak.",
+        "Uji strategi dan anu",
+        "Murid jawab 643−298, 821−399, 654−□=321 dan □−247=352. Guru semak 345, 422, 333 dan 599 serta meminta semakan songsang bagi anu; rekod 3/4 termasuk sekurang-kurangnya satu anu."
+    ],
+    "MT2-PDP-025": [
+        "Penolakan melibatkan sifar",
+        "Guru modelkan 910−584 menggunakan abakus jika ada atau blok asas. Murid mengikuti pertukaran antara ratus, puluh dan sa lalu menulis bentuk lazim. Guru membanding model dengan pengiraan dan mengesan kesilapan pada lajur sifar.",
+        "Buktikan pengiraan",
+        "Pasangan selesaikan 704−389 dan 509−□=72. Seorang menunjukkan pertukaran dengan model dan seorang menulis bentuk lazim atau operasi songsang. Murid menyemak nilai yang dipindahkan sebelum bertukar peranan.",
+        "Penolakan dan anu kendiri",
+        "Murid jawab 500−236, 900−457, 631−284 dan 609−□=172. Guru semak 264, 443, 347 dan 437, minta murid menyemak dengan tambah semula serta merekod 3/4 termasuk satu anu."
+    ],
+    "MT2-PDP-026": [
+        "Dua langkah penolakan",
+        "Guru modelkan 289−60−105; murid merekod baki pertama 229 dan baki akhir 124. Guru tunjuk 325−81−33, dan murid merekod 244 sebelum 211. Guru tekankan urutan kiri ke kanan dan catatan baki.",
+        "Baki perantaraan",
+        "Pasangan selesaikan 600−95−400 dan 463−128−35 pada carta nilai tempat. Seorang merekod baki pertama dan seorang menolak nombor berikutnya. Murid menerangkan mengapa baki pertama digunakan pada langkah kedua; guru menyemak.",
+        "Pentaksiran dua langkah",
+        "Murid kira 376−24−30, 547−82−165, 800−200−75, 925−321−45 dan 418−139−26. Guru semak 322, 300, 525, 559, 253 serta baki perantaraan; rekod sasaran 4/5."
+    ],
+    "MT2-PDP-027": [
+        "Jejak baki menggunakan model",
+        "Guru tunjuk 498−32−21 menggunakan abakus atau blok. Murid merekod baki 466 dan 445, kemudian semak dengan tambah 445+21+32. Guru menerangkan kepentingan menyemak setiap peringkat.",
+        "Penyemak baki",
+        "Pasangan bergilir mengira dan menyemak 820−123−167 serta 537−86−371. Murid tulis baki pertama sebelum meneruskan pengiraan dan sahkan jawapan menggunakan tambah. Guru bincang kesilapan susunan lajur.",
+        "Dua langkah secara individu",
+        "Murid kira 665−43−28, 721−132−69, 900−427−83, 456−98−117 dan 810−215−104. Guru semak 594, 520, 390, 241, 491 dan dua langkah bagi setiap tugasan; rekod 4/5."
+    ],
+    "MT2-PDP-028": [
+        "Tukar ayat kepada cerita",
+        "Guru bina cerita untuk 342+269 dan 295−188 dengan gambar buku atau buah. Murid menyebut kuantiti awal, tindakan tambah atau tolak dan kehendak soalan. Guru menegaskan unit yang konsisten serta nilai yang sepadan.",
+        "Bengkel cerita matematik",
+        "Pasangan pilih gambar buku, buah atau baju dan bina cerita untuk 104+120+135 serta 518−246−137. Mereka bertukar cerita; rakan menulis semula ayat matematik untuk menguji padanan. Guru membimbing urutan tindakan.",
+        "Reka empat cerita kendiri",
+        "Murid reka cerita bagi 152+236=388, 420−115=305, 120+210+35=365 dan 650−180−70=400. Guru menilai kuantiti, tindakan, soalan dan jawapan yang sepadan; rekod 3/4 cerita munasabah."
+    ],
+    "MT2-PDP-029": [
+        "Tafsir dan modelkan masalah",
+        "Guru modelkan 126+279 melalui jadual dan 374−96 melalui model bar. Murid menanda kuantiti diketahui, kehendak masalah dan operasi. Guru meminta murid menyemak sama ada unit serta jawapan munasabah.",
+        "Bincang dua situasi",
+        "Pasangan analisis 218 buku cerita dan 157 buku fakta serta 465 mangga yang dijual 128. Murid lukis model, tulis ayat matematik, kira dan nyatakan unit. Rakan menerangkan sebab memilih tambah atau tolak.",
+        "Masalah kendiri",
+        "Murid selesaikan 246+135 tin, 528−163 batang pensel, 307+196 buah buku dan 630−248 biji buah. Guru semak 381 tin, 365 batang, 503 buah, 382 biji serta ayat matematik; rekod 3/4."
+    ],
+    "MT2-PDP-030": [
+        "Tentukan kuantiti rujukan",
+        "Guru tunjuk model bar bagi situasi lebih 54 dan kurang 136. Murid label kuantiti rujukan, beza dan kuantiti yang dicari. Guru membimbing murid memilih operasi daripada hubungan kuantiti, bukan kata kunci sahaja.",
+        "Analisis jadual peserta",
+        "Pasangan gunakan jadual 306 peserta dewasa dan 129 kanak-kanak. Mereka kira jumlah dan beza, kemudian tulis dua ayat jawapan dengan unit. Guru meminta pasangan menerangkan perbezaan kehendak kedua-dua soalan.",
+        "Pentaksiran lima situasi",
+        "Murid selesaikan 245 buku dan 38 lebih; 316 biji dan 97 kurang; jumlah 187+246 peserta; beza 405−189 peserta; tinggi 128 cm dan 3 cm lebih. Guru semak 283, 219, 433, 216, 131 cm serta strategi dan unit; rekod 4/5."
     ]
 }
 
@@ -332,7 +482,17 @@ Y2_REFLECTION_TARGETS = {
     "MT2-PDP-015": "mengenal arah dan sela pola (4/5)",
     "MT2-PDP-016": "melengkap dan membina pola (4/5)",
     "MT2-PDP-017": "menyelesaikan masalah nombor (3/4)",
-    "MT2-PDP-018": "menguasai tugasan nombor gabungan (4/5)"
+    "MT2-PDP-018": "menguasai tugasan nombor gabungan (4/5)",
+    "MT2-PDP-019": "menambah dua nombor (4/5) dan memadan empat simbol",
+    "MT2-PDP-022": "menolak tanpa pengumpulan semula (3/4)",
+    "MT2-PDP-023": "menolak dengan pengumpulan semula sa (3/4)",
+    "MT2-PDP-024": "menolak termasuk satu anu (3/4)",
+    "MT2-PDP-025": "menolak termasuk satu anu (3/4)",
+    "MT2-PDP-026": "menolak berturut-turut dengan baki perantaraan (4/5)",
+    "MT2-PDP-027": "menolak berturut-turut dalam dua langkah (4/5)",
+    "MT2-PDP-028": "mereka cerita bagi ayat matematik (3/4)",
+    "MT2-PDP-029": "menyelesaikan masalah tambah dan tolak (3/4)",
+    "MT2-PDP-030": "menyelesaikan masalah perbandingan (4/5)"
 }
 
 def reflection_for(state, edit, rows):
