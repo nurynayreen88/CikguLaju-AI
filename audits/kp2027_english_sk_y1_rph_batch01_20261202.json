@@ -1,0 +1,442 @@
+{
+  "schema": "kp2027-english-sk-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "English SK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "source_mapping": {
+    "path": "audits/kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",
+    "git_blob": "d1f249afcbea90febbbf17fe398bac27e115e111",
+    "dk_pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+    "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf"
+  },
+  "scope": "First eight candidate lessons; same SP sequence in first two A/B RPT calendar rows. Candidate IDs only; final sequence, time allocation, exact DK text and teaching references require confirmation. No textbook page claimed.",
+  "layout": "Single premium table; title Daily Lesson Plan centered; class/date/time/pupil count left; subject/year right, not bold; numbered activities with bold titles; reflection label only; no lesson number on printed page; Word master then PDF.",
+  "records": [
+    {
+      "id": "EN-KP2027-Y1-CAND-001",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sounds Around Us",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Recognise target language sounds"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Recognise a limited range of high-frequency target language phonemes.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise /s/ in familiar spoken words.",
+      "success_criteria": "Identify 4 of 5 target-sound picture choices correctly.",
+      "set_induction": "Show a sun picture and model /s/ slowly; pupils listen before repeating.",
+      "main_activities": [
+        {
+          "title": "Listen and point",
+          "steps": [
+            "Model sun, sock and sand with picture cards; mix with cat and dog."
+          ]
+        },
+        {
+          "title": "Sound detective",
+          "steps": [
+            "Pairs listen to five spoken words and place a counter on pictures beginning with /s/."
+          ]
+        },
+        {
+          "title": "Individual listening check",
+          "steps": [
+            "Read five new-order words slowly; pupils independently select the matching target-sound pictures."
+          ]
+        }
+      ],
+      "closure": "Revisit /s/ using a sun card and one contrasting sound.",
+      "remedial": "Offer two contrasting pictures and repeat the model.",
+      "enrichment": "Ask pupils to find another familiar /s/ word and say it.",
+      "materials": "Picture cards, counters, teacher voice",
+      "assessment": "Record correct choices for each pupil.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-002",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "All About Me",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe themselves in two short prepared phrases.",
+      "success_criteria": "Say two of three prepared phrases intelligibly with picture support.",
+      "set_induction": "Show a simple teacher profile and model ‘My name is…’ and ‘I am six/seven’.",
+      "main_activities": [
+        {
+          "title": "Prepare a profile",
+          "steps": [
+            "Pupils choose name, age and favourite colour picture prompts; rehearse with teacher."
+          ]
+        },
+        {
+          "title": "Talk to a partner",
+          "steps": [
+            "Pairs take turns describing themselves with two or three short phrases; use cue cards."
+          ]
+        },
+        {
+          "title": "Share with the group",
+          "steps": [
+            "Each pupil says prepared phrases to a small group; teacher records evidence."
+          ]
+        }
+      ],
+      "closure": "Recall one phrase with a picture cue.",
+      "remedial": "Provide a two-phrase frame and allow quiet rehearsal.",
+      "enrichment": "Add ‘I like…’ using a chosen picture.",
+      "materials": "Profile cards, colour cards, sentence strips",
+      "assessment": "Checklist of intelligible prepared phrases.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-003",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Letter Shapes: S and A",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "Recognise the shapes of the letters in the alphabet.",
+        "pdf_page": 47
+      },
+      "objective": "Recognise the shapes of upper- and lowercase S/s and A/a.",
+      "success_criteria": "Match or identify at least 4 of 5 letter shapes.",
+      "set_induction": "Reveal large letter cards S, s, A and a; pupils trace the shapes in the air.",
+      "main_activities": [
+        {
+          "title": "Explore the shapes",
+          "steps": [
+            "Compare large and small versions; sort letter cards by matching shape."
+          ]
+        },
+        {
+          "title": "Letter matching game",
+          "steps": [
+            "Pairs match S with s and A with a; distinguish from nearby distractor shapes."
+          ]
+        },
+        {
+          "title": "Find the letter",
+          "steps": [
+            "Pupils independently circle or point to the requested letter in five mixed items."
+          ]
+        }
+      ],
+      "closure": "Show one letter and invite pupils to find its partner.",
+      "remedial": "Use oversized contrasting letter cards and tactile tracing.",
+      "enrichment": "Find S/s or A/a in a classroom label.",
+      "materials": "Letter cards, tactile cards, matching sheet",
+      "assessment": "Five-item recognition checklist.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-004",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Ready to Write: Straight Lines",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "Prewriting skill: Demonstrate fine motor control with appropriate posture and pencil hold grip while drawing lines and patterns.",
+        "pdf_page": 53
+      },
+      "objective": "Demonstrate fine motor control while tracing straight lines using suitable posture and grip.",
+      "success_criteria": "Complete 4 of 5 straight-line paths with appropriate posture and pencil grip.",
+      "set_induction": "Model seated posture, paper position and a comfortable pencil hold.",
+      "main_activities": [
+        {
+          "title": "Warm up fingers",
+          "steps": [
+            "Use finger taps and trace horizontal and vertical lines on a large surface."
+          ]
+        },
+        {
+          "title": "Trace the paths",
+          "steps": [
+            "Pupils trace lines from start dots to finish pictures, with teacher checking grip."
+          ]
+        },
+        {
+          "title": "Draw independently",
+          "steps": [
+            "Pupils draw five straight paths on a ruled practice strip while maintaining posture."
+          ]
+        }
+      ],
+      "closure": "Relax hands and revisit the posture and grip cues.",
+      "remedial": "Use thicker pencils and larger paths with guided starts.",
+      "enrichment": "Draw a simple fence using straight lines of varied lengths.",
+      "materials": "Pencils, large tracing cards, practice strip",
+      "assessment": "Observe grip, posture and completion of five paths.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-005",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen for a Sound",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Recognise target language sounds"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Recognise a limited range of high-frequency target language phonemes.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise /m/ in familiar spoken words and distinguish it from a contrasting sound.",
+      "success_criteria": "Identify 4 of 5 /m/ picture choices correctly.",
+      "set_induction": "Model /m/ with a picture of a moon; contrast it with /s/.",
+      "main_activities": [
+        {
+          "title": "Hear the model",
+          "steps": [
+            "Say moon, milk and mat; pupils point to each picture and hear the repeated sound."
+          ]
+        },
+        {
+          "title": "Sort by listening",
+          "steps": [
+            "Pairs listen to a mixed set of spoken words and sort pictures into /m/ and not /m/."
+          ]
+        },
+        {
+          "title": "Listen independently",
+          "steps": [
+            "Give five oral choices with pictures in different positions; pupils respond individually."
+          ]
+        }
+      ],
+      "closure": "Repeat the /m/ model and review one correct match.",
+      "remedial": "Reduce choices to two pictures and repeat slowly.",
+      "enrichment": "Suggest an additional familiar /m/ word with picture support.",
+      "materials": "Picture cards, sorting mats, teacher voice",
+      "assessment": "Record individual correct sound recognition.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-006",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Favourite Things",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe themselves using prepared short phrases about personal preferences.",
+      "success_criteria": "Say at least two of three supported personal phrases intelligibly.",
+      "set_induction": "Display three familiar object pictures and model ‘I like…’.",
+      "main_activities": [
+        {
+          "title": "Choose and prepare",
+          "steps": [
+            "Pupils choose two favourite items and one colour; practise short phrases with a model."
+          ]
+        },
+        {
+          "title": "Show and tell",
+          "steps": [
+            "Pairs show their chosen cards and describe preferences without requiring partner questions."
+          ]
+        },
+        {
+          "title": "Mini presentation",
+          "steps": [
+            "Each pupil presents two prepared phrases; teacher checks intelligibility."
+          ]
+        }
+      ],
+      "closure": "Review the phrase ‘I like…’ using a selected card.",
+      "remedial": "Offer a picture and a single repeated phrase frame before adding a second.",
+      "enrichment": "Add a third prepared phrase about a different item.",
+      "materials": "Object pictures, colour cards, phrase strips",
+      "assessment": "Record the number of intelligible phrases.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-007",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Letter Shapes: M and T",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "Recognise the shapes of the letters in the alphabet.",
+        "pdf_page": 47
+      },
+      "objective": "Recognise upper- and lowercase M/m and T/t letter shapes.",
+      "success_criteria": "Identify or match 4 of 5 requested letter shapes.",
+      "set_induction": "Show M/m and T/t on large cards and invite pupils to trace in the air.",
+      "main_activities": [
+        {
+          "title": "Look and compare",
+          "steps": [
+            "Compare curves and straight strokes visually; identify matching uppercase and lowercase cards."
+          ]
+        },
+        {
+          "title": "Letter hunt",
+          "steps": [
+            "Pairs find M/m or T/t among mixed letter cards and place them on matching mats."
+          ]
+        },
+        {
+          "title": "Individual matching",
+          "steps": [
+            "Pupils match or point to the requested letter in five mixed items."
+          ]
+        }
+      ],
+      "closure": "Review one uppercase/lowercase pair.",
+      "remedial": "Use two large, high-contrast choices at a time.",
+      "enrichment": "Identify the same letters in familiar classroom labels.",
+      "materials": "Letter cards, matching mats, short practice sheet",
+      "assessment": "Record correct matches without assessing phoneme production.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-008",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Ready to Write: Curves and Waves",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "Prewriting skill: Demonstrate fine motor control with appropriate posture and pencil hold grip while drawing lines and patterns.",
+        "pdf_page": 53
+      },
+      "objective": "Demonstrate fine motor control when drawing curves and waves with suitable posture and grip.",
+      "success_criteria": "Complete 4 of 5 curved or wavy paths with suitable posture and grip.",
+      "set_induction": "Model a relaxed seated position and draw a large curved line.",
+      "main_activities": [
+        {
+          "title": "Move and trace",
+          "steps": [
+            "Pupils follow large curved and wavy paths using a finger before holding a pencil."
+          ]
+        },
+        {
+          "title": "Guided pencil practice",
+          "steps": [
+            "Trace curved paths between start and end pictures; teacher checks hand position."
+          ]
+        },
+        {
+          "title": "Independent pattern strip",
+          "steps": [
+            "Draw five curved or wavy patterns with steady hand movement and appropriate grip."
+          ]
+        }
+      ],
+      "closure": "Review grip and display one completed pattern.",
+      "remedial": "Enlarge the paths, use a thicker pencil and guide starting points.",
+      "enrichment": "Combine two curved patterns to make a decorative border.",
+      "materials": "Tracing cards, pencils, pattern strips",
+      "assessment": "Observe posture, grip and completed paths.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    }
+  ]
+}
