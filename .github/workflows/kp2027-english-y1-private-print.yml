@@ -4,6 +4,11 @@ on:
     paths:
       - 'audits/kp2027_english_sk_y1_rph_batch*_20261202.json'
       - 'tools/build_kp2027_english_y1_rph_candidates.py'
+      - 'web/kp2027_english_y1_rph_web.py'
+      - 'tools/run_web_production.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_kp2027_english_y1_rph_pilot.py'
+      - 'tests/test_web_upcoming_materials_menu_20261112.cjs'
       - '.github/workflows/kp2027-english-y1-private-print.yml'
   workflow_dispatch:
 permissions:
@@ -34,3 +39,14 @@ jobs:
           path: candidate-output
           retention-days: 14
           if-no-files-found: error
+  pilot-release-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_kp2027_english_y1_rph_pilot.py
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
