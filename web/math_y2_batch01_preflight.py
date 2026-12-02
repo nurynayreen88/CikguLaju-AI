@@ -38,8 +38,8 @@ def probe(runtime, root=None):
     token=os.environ.get("CIKGULAJU_AUTHORITATIVE_API_TOKEN","")
     if os.environ.get("CIKGULAJU_WEB_NATIVE_RPH_ENABLED")!="1" or len(token)<32:
         raise RuntimeError("Native internal authorization unavailable")
-    # Do not initiate a remote conversion on startup. This read-only probe
-    # verifies local capability or presence of existing server credentials.
+    # Check converter capability without exposing credentials. Actual PDF
+    # conversion is separately opt-in and uses synthetic metadata.
     local=bool(shutil.which("libreoffice") or shutil.which("soffice"))
     from web import rpt_word_master_remote as remote
     configured=remote.configured()
@@ -67,6 +67,21 @@ def probe(runtime, root=None):
         if len(doc.tables)!=1 or "1.2.1" not in "\n".join(c.text for row in doc.tables[0].rows for c in row.cells):
             raise ValueError("Synthetic Word layout or mapping mismatch")
         print("MATH_Y2_PREFLIGHT_AUTH_WORD_PASS MT2-PDP-003; no customer access",flush=True)
+        # Explicit separate opt-in. Use the same internal route that delivers
+        # production PDFs, with synthetic metadata and no customer debit.
+        if os.environ.get("CIKGULAJU_MATH_Y2_PREFLIGHT_PDF")=="1":
+            if not local and not (configured and os.environ.get("CIKGULAJU_MATH_Y2_REMOTE_CONVERTER")=="1"):
+                raise RuntimeError("PDF conversion unavailable")
+            result=client.post(route,json={**req,"format":"pdf"},headers={"Authorization":"Bearer "+token})
+            if result.status_code!=200:
+                raise RuntimeError("Synthetic internal PDF failed")
+            with fitz.open(stream=result.data,filetype="pdf") as pdf:
+                if len(pdf)!=1 or abs(pdf[0].rect.width-595.28)>2 or abs(pdf[0].rect.height-841.89)>2:
+                    raise ValueError("Synthetic PDF geometry mismatch")
+                text=" ".join(pdf[0].get_text().split())
+                if not all(value in text for value in ("1.2.1","2 QA","Semakan sintetik.","Aktiviti 1")):
+                    raise ValueError("Synthetic PDF source or teacher metadata mismatch")
+            print("MATH_Y2_PREFLIGHT_AUTH_PDF_PASS MT2-PDP-003; no customer access",flush=True)
         return True
     finally:
         for name,value in originals.items():
