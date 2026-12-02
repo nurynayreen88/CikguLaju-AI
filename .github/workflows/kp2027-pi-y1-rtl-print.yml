@@ -1,0 +1,28 @@
+name: KP2027 PI Jawi Y1 RTL private print QA
+on:
+  pull_request:
+    paths:
+      - 'audits/kp2027_pendidikan_islam_y1_rph_rtl_batch*_20261202.json'
+      - 'tools/build_kp2027_pi_y1_rtl_candidates.py'
+      - '.github/workflows/kp2027-pi-y1-rtl-print.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-hosny-amiri
+      - run: fc-match Amiri && python -m pip install python-docx pymupdf
+      - run: python tools/build_kp2027_pi_y1_rtl_candidates.py --start 9 --end 12 --output candidate-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pi-y1-jawi-hold-009-012
+          path: candidate-output
+          retention-days: 14
+          if-no-files-found: error
