@@ -44,11 +44,11 @@ def shade(cell, fill):
     node.set(qn("w:fill"), fill)
     cell._tc.get_or_add_tcPr().append(node)
 
-def paragraph(cell, text, bold=False, first=False, size=10):
+def paragraph(cell, text, bold=False, first=False, size=11):
     p = cell.paragraphs[0] if first else cell.add_paragraph()
-    p.paragraph_format.space_after = Pt(1)
-    p.paragraph_format.space_before = Pt(0)
-    p.paragraph_format.line_spacing = 1.02
+    p.paragraph_format.space_after = Pt(3)
+    p.paragraph_format.space_before = Pt(1)
+    p.paragraph_format.line_spacing = 1.12
     r = p.add_run(text)
     r.bold = bold
     r.font.name = "Calibri"
@@ -67,14 +67,14 @@ def render_word(row, path, teacher=None):
     sec.top_margin = sec.bottom_margin = Mm(12)
     style = doc.styles["Normal"]
     style.font.name = "Calibri"
-    style.font.size = Pt(10)
+    style.font.size = Pt(11)
     style.paragraph_format.space_after = Pt(1)
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_after = Pt(5)
+    p.paragraph_format.space_after = Pt(8)
     run = p.add_run("Daily Lesson Plan")
     run.bold = True
-    run.font.size = Pt(15)
+    run.font.size = Pt(16)
     run.font.color.rgb = RGBColor.from_string("203B5B")
     table = doc.add_table(rows=1, cols=3)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
