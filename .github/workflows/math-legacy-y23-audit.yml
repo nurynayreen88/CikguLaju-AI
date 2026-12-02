@@ -15,6 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         year: [2]
+        batch_size: [70, 90, 111]
         native_pin: [1ca403698362ceddc850b0ac8f0aab758920bd48, b04a499a0041746069e3a7ef8e62c828316b8e4d]
     runs-on: ubuntu-latest
     timeout-minutes: 40
@@ -36,11 +37,11 @@ jobs:
           MATH_LEGACY_QA_NATIVE_PIN: ${{ matrix.native_pin }}
         run: |
           cd qa_native
-          PYTHONPATH=. python ../tools/audit_math_legacy_y23_20261130.py --year ${{ matrix.year }} --batch-size 30 --output ../qa_legacy
+          PYTHONPATH=. python ../tools/audit_math_legacy_y23_20261130.py --year ${{ matrix.year }} --batch-size ${{ matrix.batch_size }} --output ../qa_legacy
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: math-sk-legacy-y${{ matrix.year }}-${{ matrix.native_pin }}-audit
+          name: math-sk-legacy-y${{ matrix.year }}-${{ matrix.native_pin }}-through-${{ matrix.batch_size }}-audit
           path: qa_legacy/
           if-no-files-found: warn
           retention-days: 7
