@@ -325,5 +325,65 @@
     "prior_run_46620230132": "Both Y2 jobs: 101/111. Eight auto-reflection PDF failures (022, 026, 032, 050, 052, 058, 079, 094) and two PDF activity text failures (109, 110). Both Y3 jobs: 111/111.",
     "prior_local_9454832": "111/111 technical audit on native b04a499 and 440 single-page A4 PDFs, no extracted words off-page. Additional readback identified four clipped remedial numbers (015, 038, 044, 077) and one unbold activity group (061). Rephrased those values without changing the quantities and added native PDF assertions for revised support and headings.",
     "prior_local_35b03bd": "111/111 in each year on pinned live engine b04a499. Extra test of manual reflection containing the minus sign exposed a PDF font-run failure. Reflow now preserves the source text and actual PDF font runs. Targeted retest: 6/6 including Word, native PDF and Word-to-PDF with manual 8−3=5."
+  },
+  "year3_format_and_source_review": {
+    "status": "PASS_STAGING",
+    "candidate_head": "7327cccc8dfbcda0bf1f07f6315f7d61e135126e",
+    "run_id": 46831182278,
+    "jobs": [
+      143288353070,
+      143288353471
+    ],
+    "artifacts": [
+      15581035073,
+      15579408540
+    ],
+    "technical_pass_per_native_version": 111,
+    "formats": [
+      "Word",
+      "native PDF",
+      "Word-to-PDF"
+    ],
+    "subject_and_year_bold": false,
+    "source_review": {
+      "textbook": "https://fliphtml5.com/ubcth/lpoc/Matematik_Tahun_3_SK_Jilid_1/",
+      "dskp": "https://fliphtml5.com/ksijw/stca/DSKP_MATHEMATICS_YEAR_3/",
+      "mappings": [
+        {
+          "id": "MT3-PDP-001",
+          "pages": "1",
+          "sk": "1.1",
+          "sp": "1.1.1(i), 1.1.1(ii)"
+        },
+        {
+          "id": "MT3-PDP-002",
+          "pages": "2",
+          "sk": "1.1",
+          "sp": "1.1.1(i), 1.1.1(ii), 1.1.1(iii)"
+        },
+        {
+          "id": "MT3-PDP-009",
+          "pages": "14",
+          "sk": "1.1, 1.4",
+          "sp": "1.1.1(i), 1.1.1(ii), 1.1.2(iii), 1.4.1"
+        },
+        {
+          "id": "MT3-PDP-025",
+          "pages": "50",
+          "sk": "2.2",
+          "sp": "2.2.2"
+        },
+        {
+          "id": "MT3-PDP-043",
+          "pages": "93–94",
+          "sk": "3.1",
+          "sp": "3.1.6(i), 3.1.6(ii), 3.1.6(iii), 3.1.6(v)"
+        }
+      ]
+    },
+    "remaining": [
+      "Integrate Year 3 separately on the current native production revision",
+      "Validate visual layouts and authenticated Web/Telegram delivery"
+    ]
   }
 }
