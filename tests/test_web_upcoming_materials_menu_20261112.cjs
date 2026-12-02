@@ -153,11 +153,11 @@ const ctx={
   kpPilotRequests.push({url,options});
   if(url==="/api/web/teacher/profile")return {ok:true,json:async()=>({})};
   if(url.endsWith("/matematik/available"))return {ok:true,json:async()=>({
-   groups:{A:[1,2],B:[1]},
+   groups:{A:[1,2],B:[]},
    items:{
     A:[{no:1,unit:"Nombor Bulat hingga 100 — Nilai Nombor",tajuk:"Kenal Nombor",sp:"1.1.1"},
        {no:2,unit:"Nombor Bulat hingga 100 — Nilai Nombor",tajuk:"Kenal Nombor",sp:"1.1.1"}],
-    B:[{no:1,unit:"Nombor Bulat hingga 100 — Nilai Nombor",tajuk:"Kenal Nombor",sp:"1.1.1"}]
+    B:[]
    }
   })};
   if(url.endsWith("/alam-dan-manusia/available"))return {ok:true,json:async()=>({
@@ -231,11 +231,10 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  subject.value="MATH_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.filter(item=>item.url!=="/api/web/teacher/profile").at(-1).url,"/api/kp2027/sk/tahun-1/matematik/available");
- assert.equal(kpPilotGroup.hidden,false);
- // No school state in the mock profile: the teacher must choose A/B first.
- assert.equal(unit.hidden,true);
- kpPilotGroup.value="A";
- listeners["kp-pilot-group.change"]();
+ assert.equal(kpPilotGroup.hidden,true);
+ assert.equal(kpPilotGroup.disabled,true);
+ assert.equal(kpPilotGroup.value,"A");
+ assert.equal(kpPilotRequests.some(item=>item.url==="/api/web/teacher/profile"),false);
  assert.equal(unit.hidden,false);
  assert.equal(lesson.hidden,true);
  assert.deepEqual(unit.options.map(x=>x.value),["","Nombor Bulat hingga 100 — Nilai Nombor"]);
@@ -250,14 +249,11 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  listeners["lesson.change"]();
  assert.equal(materials.hidden,false);
  assert.equal(kpPilotActions.hidden,true);
- kpPilotGroup.value="B";
+ // Hidden group control must not reset a selected lesson.
  listeners["kp-pilot-group.change"]();
- assert.equal(lesson.hidden,true);
- assert.equal(unit.value,"");
- unit.value="Nombor Bulat hingga 100 — Nilai Nombor";
- await listeners["unit.change"]();
- assert.deepEqual(lesson.options.map(x=>x.value),["","1"]);
- assert.equal(kpPilotWord.disabled,true);
+ assert.equal(lesson.hidden,false);
+ assert.equal(lesson.value,"1");
+ assert.deepEqual(lesson.options.map(x=>x.value),["","1","2"]);
  subject.value="ALAM_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sk/tahun-1/alam-dan-manusia/available");
