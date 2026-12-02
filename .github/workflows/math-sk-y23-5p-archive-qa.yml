@@ -1,0 +1,20 @@
+name: Math SK Y2 Y3 5P closed archive integration QA
+on:
+  pull_request:
+    paths:
+      - 'web/math_sk_y23_5p_archive.py'
+      - 'tests/test_math_sk_y23_5p_archive_gate.py'
+      - 'web/math_sk_5p_candidate_web.py'
+      - '.github/workflows/math-sk-y23-5p-archive-qa.yml'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: PYTHONPATH=. python tests/test_math_sk_y23_5p_archive_gate.py

@@ -399,3 +399,7 @@ Thread(target=check_math_year3_archive, name="math-year3-master", daemon=True).s
 # Exact private Maths upper-primary masters; activation is per approved year.
 from web.math_sk_upper_archive import check_production as check_math_upper_archive
 Thread(target=check_math_upper_archive, name="math-upper-master", daemon=True).start()
+
+# Verify the private 5P archive without activating it or charging any quota.
+from web.math_sk_y23_5p_archive import check_production as check_math_y23_5p
+Thread(target=check_math_y23_5p, name="math-y23-5p-archive", daemon=True).start()

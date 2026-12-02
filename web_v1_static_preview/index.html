@@ -3009,8 +3009,12 @@ async function downloadScience5pReviewed(format){
 function mathSK5pSelection(){
  const p=currentRphParams();
  if(!p||curriculum.value!=="kssr"||subject.value!=="MATH"||
-    !["4","5","6"].includes(year.value))return null;
+    !["2","3","4","5","6"].includes(year.value))return null;
  const sourceUnit=p.get("unit")||"";
+ if(["2","3"].includes(year.value)){
+  if(!/^u[a-f0-9]{24}$/.test(sourceUnit)||!/^MT[23]-PDP-(?:00[1-9]|0[1-9][0-9]|10[0-9]|11[01])$/.test(lesson.value)||!lesson.value.startsWith("MT"+year.value+"-PDP-"))return null;
+  return {year:Number(year.value),subject:"MATH",unit:sourceUnit,lesson:lesson.value};
+ }
  if(!/^m[a-f0-9]{24}$/.test(sourceUnit))return null;
  if(!/^SK27-MATH-Y[456]-L(?:00[1-9]|0[1-9][0-9]|10[0-9]|11[0-7])$/.test(lesson.value)||
     !lesson.value.startsWith("SK27-MATH-Y"+year.value+"-L"))return null;
