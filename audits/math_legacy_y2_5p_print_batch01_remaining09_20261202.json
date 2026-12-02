@@ -1,0 +1,103 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_commit": "2d2ecb1d8f0538225c653b415c8db1eaa523962a",
+  "source_blob": "72905903d3b13a8621575415481a4fdb666ee631",
+  "scope": "Nine offline prototype prints, template cloned from local 022 pilot. Exact source text manually transcribed except 024 proposed elaboration correction. Not native rendering or academic signoff.",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-023",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-024",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-025",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-031",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-032",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-033",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-034",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-035",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-036",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    }
+  ],
+  "proposed_content_correction": {
+    "lesson_id": "MT2-PDP-024",
+    "field": "phases.elaboration",
+    "original": "Pasangan cari anu 735−□=412 dan buktikan dengan tambah; bandingkan dua strategi bagi 643−298 menggunakan contoh lain sebelum penilaian.",
+    "proposed": "Pasangan cari anu 735−□=412 dan buktikan dengan tambah; bandingkan dua strategi bagi 542−298 sebelum penilaian.",
+    "reason": "Avoid repeating assessment item 643−298 during elaboration. Printed in QA sample; bank unchanged."
+  },
+  "cumulative": {
+    "drafts": 111,
+    "print_checked": 12,
+    "remaining": 99
+  },
+  "archive": "Matematik_T2_5P_QA_Batch01_09.zip"
+}
