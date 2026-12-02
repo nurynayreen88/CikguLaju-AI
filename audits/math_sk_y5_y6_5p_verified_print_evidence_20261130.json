@@ -1,0 +1,43 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_run": 46390286978,
+  "source_head": "e3b99a9eefa5b76081d8e0cf273ee5be1f6708ad",
+  "artifact_id": 15363250760,
+  "artifact_sha256": "ddeeb99d0761c147007e7a9a19502bdf2824eecdb418f36f858ebc7c794db484",
+  "report_sha256": "7ddbe32d646cccc6bcd33b3f5ccc762a7875859a54c24299d569e597aa544d27",
+  "print_report_sha256": "9b2c51a43fff358a7c0a260fa4c9f0923f9cad3361409040d07713186b7a0a08",
+  "counts": {
+    "word": 234,
+    "pdf_native": 234,
+    "pdf_word": 234,
+    "unique_source_hashes": 234,
+    "unique_standard_pairs_y5": 72,
+    "unique_standard_pairs_y6": 38
+  },
+  "verification": {
+    "artifact_download_and_hash_match": true,
+    "all_source_hashes_match": true,
+    "all_sk_sp_codes_consistent": true,
+    "all_required_source_fields_present": true,
+    "print_report_issues": 0,
+    "visual_sample": [
+      "SK27-MATH-Y6-L110.pdf",
+      "SK27-MATH-Y6-L086.pdf",
+      "SK27-MATH-Y5-L001_native.pdf"
+    ],
+    "visual_observations": "One table, legible headings, all visible text contained on one page for sampled files. Native and converted Word differ in vertical spacing and subject heading alignment. No claim of full visual or academic review."
+  },
+  "production_snapshot": {
+    "web_live_commit": "e576376ad099edce2f2dd6c24aa6c9f5b2ed16c7",
+    "web_deploy": "dep-dc6j3s0ae00c73ftipc0",
+    "telegram_live_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+    "telegram_deploy": "dep-dc6av6etlv9c73a7r0fg"
+  },
+  "remaining": [
+    "Full academic review",
+    "Actual authenticated native catalogue and identity test",
+    "Runtime delivery and access regression",
+    "Release approval; current branch remains private"
+  ]
+}

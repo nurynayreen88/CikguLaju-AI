@@ -3009,11 +3009,12 @@ async function downloadScience5pReviewed(format){
 function mathSK5pSelection(){
  const p=currentRphParams();
  if(!p||curriculum.value!=="kssr"||subject.value!=="MATH"||
-    year.value!=="4")return null;
+    !["4","5","6"].includes(year.value))return null;
  const sourceUnit=p.get("unit")||"";
  if(!/^m[a-f0-9]{24}$/.test(sourceUnit))return null;
- if(!/^SK27-MATH-Y4-L(?:00[1-9]|0[1-9][0-9]|10[0-9]|11[0-7])$/.test(lesson.value))return null;
- return {year:4,subject:"MATH",unit:sourceUnit,lesson:lesson.value};
+ if(!/^SK27-MATH-Y[456]-L(?:00[1-9]|0[1-9][0-9]|10[0-9]|11[0-7])$/.test(lesson.value)||
+    !lesson.value.startsWith("SK27-MATH-Y"+year.value+"-L"))return null;
+ return {year:Number(year.value),subject:"MATH",unit:sourceUnit,lesson:lesson.value};
 }
 let mathSK5pBusy=false;
 async function downloadMathSK5pReviewed(format){

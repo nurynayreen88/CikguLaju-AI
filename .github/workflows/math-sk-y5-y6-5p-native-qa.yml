@@ -1,0 +1,46 @@
+name: Math SK Y5 Y6 pinned native catalogue QA
+on:
+  pull_request:
+    paths:
+      - 'audits/math_sk_y5_y6_5p_*_20261130.json'
+      - 'tools/audit_math_sk_y5_y6_5p_pinned_native.py'
+      - '.github/workflows/math-sk-y5-y6-5p-native-qa.yml'
+      - 'web/math_sk_5p_y56*.py'
+      - 'web/math_sk_5p_candidate_web.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_math_sk_5p_y56*.py'
+      - 'audits/math_y56_pinned_source/**'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native-catalogue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 1ca403698362ceddc850b0ac8f0aab758920bd48
+          path: qa_native
+      - uses: actions/checkout@v4
+        with:
+          ref: 4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55
+          path: qa_source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-docx pymupdf flask requests reportlab
+      - run: PYTHONPATH=. python tools/build_math_sk_y5_y6_5p_qa.py --source qa_source --output qa_print_artifact
+      - run: python tools/audit_math_sk_y5_y6_5p_pinned_native.py --native qa_native --print-report qa_print_artifact/report.json --output native_catalogue_report.json
+      - run: CI_REQUIRE_MATH_Y56_PRINT_LOCK=1 PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_y56_private.py -v
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_y56_private_web.py -v
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_y56_release_rehearsal.py -v
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p test_math_sk_5p_candidate_web.py -v
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: math-y56-native-catalogue-audit
+          path: native_catalogue_report.json
+          if-no-files-found: warn
+          retention-days: 7

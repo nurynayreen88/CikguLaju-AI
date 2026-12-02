@@ -10,6 +10,13 @@ from web.math_sk_5p_candidate_selection import select_candidate
 from web.math_sk_5p_release import is_released, FLAG
 import os
 
+
+def released(year,lesson):
+    if year==4:
+        return is_released(year,lesson)
+    from web.math_sk_5p_y56_release import is_released as y56_released
+    return y56_released(year,lesson)
+
 URL="/qa/math-sk/5p/download"
 AVAILABILITY_URL="/qa/math-sk/5p/available"
 
@@ -52,7 +59,7 @@ def create_blueprint(*,published=False):
         if set(request.args) != {"year","subject","unit","lesson"} or any(len(request.args.getlist(k))!=1 for k in request.args):
             return error(400,"INVALID_SELECTION")
         y=request.args.get("year")
-        if y!="4" or request.args.get("subject")!="MATH":
+        if y not in (("4","5","6") if published else ("4",)) or request.args.get("subject")!="MATH":
             return error(404,"UNSUPPORTED_SELECTION")
         if not has_active_paid_access(account):
             remaining=account.get("free_remaining")
@@ -61,11 +68,15 @@ def create_blueprint(*,published=False):
             if remaining==0:
                 return error(403,"FREE_TRIAL_EXHAUSTED")
         try:
-            if published and not is_released(int(y),request.args["lesson"]):
+            if published and not released(int(y),request.args["lesson"]):
                 return error(404,"MATH_SK_5P_UNAVAILABLE")
-            row=select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
-            from web.math_sk_5p_candidate_render import locked_source
-            locked_source(row)
+            if y=="4":
+                row=select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
+                from web.math_sk_5p_candidate_render import locked_source
+                locked_source(row)
+            else:
+                from web.math_sk_5p_y56_private_selection import select_private
+                select_private(int(y),"MATH",request.args["unit"],request.args["lesson"])
         except Exception:
             return error(503,"RPH_SOURCE_UNAVAILABLE")
         return jsonify(available=True,formats=["word","pdf"],status=status)
@@ -83,7 +94,7 @@ def create_blueprint(*,published=False):
                 or set(payload)-required-EXTRA_FIELDS):
             return error(400,"INVALID_REQUEST")
         year,fmt=payload["year"],payload["format"]
-        if (type(year) is not int or year!=4 or payload["subject"]!="MATH"
+        if (type(year) is not int or year not in ((4,5,6) if published else (4,)) or payload["subject"]!="MATH"
                 or payload["rph_variant"]!="5p" or fmt not in ("word","pdf")
                 or not isinstance(payload["unit"],str) or not isinstance(payload["lesson"],str)):
             return error(404,"UNSUPPORTED_SELECTION")
@@ -97,11 +108,18 @@ def create_blueprint(*,published=False):
             if balance==0:
                 return error(403,"FREE_TRIAL_EXHAUSTED")
         try:
-            if published and not is_released(year,payload["lesson"]):
+            if published and not released(year,payload["lesson"]):
                 return error(404,"MATH_SK_5P_UNAVAILABLE")
-            row=select_candidate(year,"MATH",payload["unit"],payload["lesson"])
-            from web.math_sk_5p_candidate_render import render_selected
-            output=render_selected(row,fmt,{k:payload[k] for k in EXTRA_FIELDS if k in payload},published=published)
+            teacher={k:payload[k] for k in EXTRA_FIELDS if k in payload}
+            if year==4:
+                row=select_candidate(year,"MATH",payload["unit"],payload["lesson"])
+                from web.math_sk_5p_candidate_render import render_selected
+                output=render_selected(row,fmt,teacher,published=published)
+            else:
+                from web.math_sk_5p_y56_private_selection import select_private
+                from web.math_sk_5p_y56_private import render_published
+                row=select_private(year,"MATH",payload["unit"],payload["lesson"])
+                output=render_published(row["lesson_id"],fmt,teacher)
             if not isinstance(output,bytes) or not 1000 <= len(output) <= 15*1024*1024 or not output.startswith(b"%PDF-" if fmt=="pdf" else b"PK\x03\x04"):
                 raise ValueError("Empty document")
         except TeacherFieldError:

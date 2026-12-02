@@ -1,0 +1,942 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Manual mathematical answer check of all Year 6 tasks; not full pedagogy approval. 115 checked, two evidence clarifications.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y6-L001",
+      "task": "Baca 6 208 015 dan tulis dalam perkataan. Tukar “sembilan juta empat belas ribu enam” kepada angka.",
+      "evidence": "Enam juta dua ratus lapan ribu lima belas dan 9 014 006. Kedua-dua jawapan memelihara nilai tempat.",
+      "review": "6 208 015: enam juta dua ratus lapan ribu lima belas; 9 014 006.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L002",
+      "task": "Pusat A menerima 7 080 204 lawatan. Pusat B menerima “lapan juta seratus ribu dua puluh” lawatan. Tukar bentuk kedua-dua nombor dan bacakan.",
+      "evidence": "Tujuh juta lapan puluh ribu dua ratus empat dan 8 100 020. Angka sifar tepat pada tempat kosong.",
+      "review": "7 080 204: tujuh juta lapan puluh ribu dua ratus empat; 8 100 020.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L003",
+      "task": "Cerakinkan 6 409 050 dan isi dua nombor selepas 6 409 050, 6 509 050, 6 609 050. Nyatakan sela.",
+      "evidence": "6 000 000 + 400 000 + 9 000 + 50. Seterusnya 6 709 050 dan 6 809 050, sela 100 000.",
+      "review": "6000000+400000+9000+50; 6709050,6809050; sela 100000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L004",
+      "task": "Cerakinkan 8 760 040 dan lengkapkan 8 760 040, 8 740 040, __, 8 700 040. Jelaskan digit yang berubah.",
+      "evidence": "8 000 000 + 700 000 + 60 000 + 40. Nilai hilang 8 720 040. Sela −20 000 pada tempat puluh ribu.",
+      "review": "8000000+700000+60000+40; 8720040; sela −20000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L005",
+      "task": "Pusat membaca mencatat 3/4 juta lawatan. Sebut jumlah itu dan 2/5 juta. Tulis lima perlapan juta dan tiga persepuluh juta dalam angka.",
+      "evidence": "Tiga perempat juta, dua perlima juta, 5/8 juta dan 3/10 juta.",
+      "review": "Tiga perempat juta, dua perlima juta; 5/8 juta,3/10 juta.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L006",
+      "task": "Dua pusat mencatat 1 3/4 juta dan 3 1/2 juta lawatan. Bacakan kedua-duanya. Tulis “dua tujuh perlapan juta” dalam angka.",
+      "evidence": "Satu tiga perempat juta, tiga satu perdua juta dan 2 7/8 juta. Tiga setengah juta turut diterima.",
+      "review": "Satu tiga perempat juta; tiga setengah juta; 2 7/8 juta.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L007",
+      "task": "Baca 2.306 juta. Tulis tiga perpuluhan empat sifar lima juta dan enam perpuluhan lapan juta dalam angka.",
+      "evidence": "Dua perpuluhan tiga sifar enam juta, 3.405 juta dan 6.8 juta.",
+      "review": "Dua perpuluhan tiga sifar enam juta; 3.405 juta;6.8 juta.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L008",
+      "task": "Tulis lima perpuluhan sifar tujuh juta dan lima perpuluhan sifar sifar tujuh juta. Baca kedua-duanya kepada guru.",
+      "evidence": "5.07 juta dan 5.007 juta. Kedua-dua bacaan lengkap dan tepat.",
+      "review": "5.07 dan 5.007 juta; bilangan sifar membezakan nilai.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L009",
+      "task": "Tukar 2.048 juta dan 0.125 juta kepada nombor bulat. Tukar 7 350 000 kepada perpuluhan juta.",
+      "evidence": "2 048 000, 125 000 dan 7.35 juta. Faktor 1 000 000 di kedua-dua arah.",
+      "review": "2.048×10⁶=2048000;125000;7.35 juta.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L010",
+      "task": "Tukar 3 3/8 juta kepada nombor bulat. Tukar 2 750 000 dan 400 000 kepada pecahan juta bentuk termudah.",
+      "evidence": "3 375 000, 2 3/4 juta dan 2/5 juta.",
+      "review": "3.375×10⁶=3375000;2 3/4 juta;2/5 juta.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L011",
+      "task": "Tambah 1.45 juta dan 325 000. Bahagi 2 1/2 juta kepada 5 kumpulan sama. Beri jawapan dalam nombor bulat.",
+      "evidence": "1 775 000 dan 500 000. Gunakan bentuk nombor yang sepunya sebelum operasi.",
+      "review": "1450000+325000=1775000;2500000÷5=500000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L012",
+      "task": "Kira 2.75 juta + 420 000 − 0.5 juta dan 3 600 000 − (1.2 juta + 400 000).",
+      "evidence": "2 670 000 dan 2 000 000, dengan hasil perantaraan yang betul.",
+      "review": "2750000+420000−500000=2670000;3600000−1600000=2000000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L013",
+      "task": "Kira 2.7 juta − 3 × 0.4 juta dan (2.7 juta − 0.4 juta) × 3. Nyatakan operasi pertama.",
+      "evidence": "1.5 juta dan 6.9 juta. Darab dahulu pada ayat pertama, tolak dahulu pada ayat kedua.",
+      "review": "2.7−1.2=1.5;2.3×3=6.9 juta.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L014",
+      "task": "Cari n dalam 4 × (n + 0.125 juta) = 1.8 juta. Semak dengan menggantikan nilai n.",
+      "evidence": "n = 0.325 juta. Semakan 4 × 0.45 juta = 1.8 juta.",
+      "review": "1.8÷4−0.125=0.325; semakan 4×0.45=1.8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L015",
+      "task": "Kelaskan 17, 39, 53, 57 dan 87. Beri satu faktor selain 1 dan nombor itu sendiri bagi setiap nombor gubahan.",
+      "evidence": "17 dan 53 perdana. 39, 57 dan 87 gubahan, setiap satu mempunyai faktor 3.",
+      "review": "17 dan 53 perdana;39,57,87 boleh dibahagi 3.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L016",
+      "task": "Kelaskan 0, 1, 2, 9, 49, 79 dan 91. Terangkan mengapa 9 membuktikan bahawa nombor ganjil tidak semestinya perdana.",
+      "evidence": "2 dan 79 perdana. 9, 49 dan 91 gubahan. 0 dan 1 bukan nombor perdana atau gubahan. 9 mempunyai faktor 3.",
+      "review": "2,79 perdana;9=3²,49=7²,91=7×13;0,1 bukan kedua-duanya.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L017",
+      "task": "Kelab ingin menyusun sama banyak 37 atau 42 pek kepada bilangan kumpulan lebih daripada satu dengan sekurang-kurangnya dua pek setiap kumpulan. Pilih jumlah sesuai dan beri dua susunan.",
+      "evidence": "42 pek boleh disusun 6 × 7 atau 3 × 14. 37 ialah perdana dan tidak boleh dibahagi mengikut syarat.",
+      "review": "42=6×7=3×14;37 perdana.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L018",
+      "task": "Kedua-dua tapak semaian membekalkan 3/4 juta dan 1/8 juta anak benih. Kira jumlah dan beza dalam nombor bulat.",
+      "evidence": "Jumlah 875 000 dan beza 625 000 anak benih.",
+      "review": "750000+125000=875000;beza 625000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L019",
+      "task": "Gudang ada 2 1/2 juta pen. Hantar 0.7 juta ke utara dan 3/8 juta ke selatan. Baki dibahagi sama kepada lima pusat. Berapakah pen setiap pusat?",
+      "evidence": "Baki 1.425 juta. Setiap pusat 285 000 pen.",
+      "review": "2.5−0.7−0.375=1.425 juta;285000 setiap pusat.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L020",
+      "task": "Sasaran 2.4 juta tin. Kutipan April 0.95 juta, selebihnya dikutip Mei. Cari kutipan Mei dan semak ayat asal.",
+      "evidence": "1.45 juta tin. 0.95 juta + 1.45 juta = 2.4 juta.",
+      "review": "2.4−0.95=1.45 juta;semak tambah.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L021",
+      "task": "Kira 7/8 ÷ 7 dan 3/5 ÷ 3. Lakarkan pembahagian sama rata bagi satu soalan. Semak satu jawapan dengan darab.",
+      "evidence": "1/8 dan 1/5. Contoh semakan 7 × 1/8 = 7/8.",
+      "review": "7/8÷7=1/8;3/5÷3=1/5; bahagi 7 per lapan kepada 7 kumpulan satu perlapan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L022",
+      "task": "Kira 1 1/2 ÷ 3 dan 3 3/5 ÷ 6. Tunjukkan langkah atau rajah pembahagian sama rata.",
+      "evidence": "1/2 dan 3/5. Contoh semakan 6 × 3/5 = 3 3/5.",
+      "review": "3/2÷3=1/2;18/5÷6=3/5.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L023",
+      "task": "Hitung 5/6 ÷ 5/9 dan 2 2/3 ÷ 4/9. Tunjukkan pecahan songsang yang digunakan.",
+      "evidence": "1 1/2 dan 6. Pecahan songsang ialah 9/5 dan 9/4.",
+      "review": "5/6×9/5=3/2;8/3×9/4=6.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L024",
+      "task": "Wakilkan 0.4 × 0.7 pada petak seratus. Hitung 0.36 × 0.5 dan jelaskan sama ada hasil kurang daripada 0.36.",
+      "evidence": "0.28 dan 0.18. Faktor 0.5 menunjukkan separuh daripada 0.36.",
+      "review": "4/10×7/10=28/100;0.36×0.5=0.18.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L025",
+      "task": "Kira 2.4 × 0.35 dan 0.125 × 0.6. Tunjukkan satu semakan anggaran.",
+      "evidence": "0.84 dan 0.075. Anggaran munasabah bagi salah satu hasil.",
+      "review": "2.4×0.35=0.84;0.125×0.6=0.075; contoh anggaran 2.4×0.4≈0.96 atau 0.1×0.6≈0.06.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L026",
+      "task": "Hitung 1.25 × 0.24 dan 0.825 × 0.4. Bandingkan hasil dengan anggaran yang menggunakan faktor hampir.",
+      "evidence": "0.30 dan 0.33. Contoh 1.25 × 0.25 sekitar 0.31.",
+      "review": "1.25×0.24=0.30;0.825×0.4=0.33;1.25×0.25=0.3125.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L027",
+      "task": "Hitung 3.24 ÷ 0.6 dan 2.25 ÷ 0.75. Tunjukkan satu ayat bahagi setara.",
+      "evidence": "5.4 dan 3. Contoh 225 ÷ 75 = 3.",
+      "review": "3.24÷0.6=5.4;2.25÷0.75=225÷75=3.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L028",
+      "task": "Kira 2.52 ÷ 0.7 dan 4.32 ÷ 1.2. Tunjukkan kedua-dua ayat bahagi setara.",
+      "evidence": "3.6 bagi kedua-duanya. Ayat setara 25.2 ÷ 7 dan 43.2 ÷ 12.",
+      "review": "25.2÷7=3.6;43.2÷12=3.6.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L029",
+      "task": "Hitung 1.512 ÷ 0.24 dan 9.375 ÷ 2.5. Tulis ayat bahagi setara dengan pembahagi nombor bulat bagi setiap item.",
+      "evidence": "1.512 ÷ 0.24 = 151.2 ÷ 24 = 6.3. 9.375 ÷ 2.5 = 93.75 ÷ 25 = 3.75.",
+      "review": "151.2÷24=6.3;93.75÷25=3.75.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L030",
+      "task": "Betulkan dakwaan 3.36 ÷ 0.8 = 0.42 dan kira 5.04 ÷ 1.4. Semak satu hasil dengan darab.",
+      "evidence": "4.2 dan 3.6. 0.8 × 4.2 = 3.36 atau 1.4 × 3.6 = 5.04.",
+      "review": "33.6÷8=4.2;50.4÷14=3.6;darab semula sah.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L031",
+      "task": "Tukar 1.45, 3.025 dan 1.008 kepada peratus. Wakilkan nombor pertama sebagai satu petak penuh dan satu bahagian.",
+      "evidence": "145%, 302.5% dan 100.8%. 1.45 menunjukkan 100% + 45%.",
+      "review": "145%,302.5%,100.8%;100%+45%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L032",
+      "task": "Tukar 112%, 205 1/2% dan 130.8% kepada perpuluhan. Terangkan mengapa ketiga-tiga jawapan melebihi 1.",
+      "evidence": "1.12, 2.055 dan 1.308. 205 1/2% bersamaan 205.5%, kemudian bahagi dengan 100.",
+      "review": "1.12,2.055,1.308 betul; evidens perlu menjelaskan semua peratus asal >100%, maka hasil bahagi 100 >1.",
+      "status": "EVIDENCE_CLARIFICATION_REQUIRED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L033",
+      "task": "Tukar 1.375 kepada peratus dan 245% kepada perpuluhan. Betulkan dakwaan 1.04 = 14% dan beri sebab.",
+      "evidence": "137.5%, 2.45 dan 104%. 1.04 ialah satu keseluruhan dan 0.04 bahagian, bersamaan 100% + 4%.",
+      "review": "137.5%;2.45;1.04×100%=104%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L034",
+      "task": "Kira 45.5% + 68% dan 125% + 37.75%. Bandingkan jumlah dengan 100%.",
+      "evidence": "113.5% dan 162.75%. Kedua-dua hasil melebihi 100%.",
+      "review": "45.5+68=113.5;125+37.75=162.75; kedua-dua >100%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L035",
+      "task": "Kira 212.5% − 89% dan 105.75% − 47.25%. Terangkan satu semakan tambah.",
+      "evidence": "123.5% dan 58.5%. Contoh 123.5% + 89% = 212.5%.",
+      "review": "212.5−89=123.5;105.75−47.25=58.5; semak tambah.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L036",
+      "task": "Kira 68% + 57% dan 145% − 38%. Tunjukkan salah satu langkah menggunakan 100%.",
+      "evidence": "125% dan 107%. Satu penerangan nilai perantaraan tepat.",
+      "review": "68+57=125;145−38=107; contoh 68+32+25=125.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L037",
+      "task": "Kira 140% daripada 2.5 kg dan 65% daripada 4.8 L. Nyatakan kuantiti yang melebihi nilai asal.",
+      "evidence": "3.5 kg dan 3.12 L. Hanya 3.5 kg melebihi nilai asalnya.",
+      "review": "1.4×2.5=3.5 kg;0.65×4.8=3.12 L; hanya pertama melebihi asal.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L038",
+      "task": "Tentukan 4.5 L sebagai peratus daripada 3.6 L, dan 1.26 kg sebagai peratus daripada 1.8 kg.",
+      "evidence": "125% dan 70%. Bahagi nilai perbandingan dengan nilai asas.",
+      "review": "4.5÷3.6=1.25;1.26÷1.8=0.7;125%,70%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L039",
+      "task": "Cari 150% daripada 3.6 kg. Tentukan 7.5 L sebagai peratus daripada 6 L.",
+      "evidence": "5.4 kg dan 125%.",
+      "review": "1.5×3.6=5.4;7.5÷6=1.25=125%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L040",
+      "task": "Hitung 4 − 1.25 + 3/4 dan 6 − (2.4 + 3/5). Tunjukkan bagaimana pecahan ditukar sebelum mengira.",
+      "evidence": "3.5 dan 3. Pecahan setara 0.75 dan 0.6.",
+      "review": "4−1.25+0.75=3.5;6−(2.4+0.6)=3.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L041",
+      "task": "Kira (1/2 + 3/4) × 4 dan 1/2 + 3/4 × 4. Catat langkah yang diberi keutamaan.",
+      "evidence": "5 dan 3 1/2. Keutamaan operasi ditunjukkan pada kedua-dua item.",
+      "review": "(0.5+0.75)×4=5;0.5+3=3.5; tambah dahulu dalam kurungan, darab dahulu tanpa kurungan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L042",
+      "task": "Kira 3/4 × 2.4 ÷ 4 dan 2 ÷ (0.25 × 8). Kenal operasi pertama bagi setiap ayat.",
+      "evidence": "0.45 dan 1. Darab dari kiri dalam ayat pertama dan darab di dalam kurungan dalam ayat kedua.",
+      "review": "0.75×2.4÷4=0.45;2÷2=1; darab dahulu kedua-dua.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L043",
+      "task": "Kira 9.6 − 1.25 × 4 dan (1 1/2 + 3/4) ÷ 3/4. Gariskan operasi pertama bagi setiap ayat.",
+      "evidence": "4.6 dan 3. Darab pada ayat pertama dan tambah pada ayat kedua.",
+      "review": "9.6−5=4.6;2.25÷0.75=3; darab dan tambah dalam kurungan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L044",
+      "task": "Perpustakaan ada 250 buku. 28% dipinjam pada pagi hari, kemudian 1/5 daripada baki dipinjam pada petang hari. Berapakah baki terakhir?",
+      "evidence": "70 dipinjam awal, baki 180. 36 dipinjam petang, baki 144 buku.",
+      "review": "250×.28=70;180×.2=36;144.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L045",
+      "task": "Daripada 240 buku, 35% dipinjam. Satu perempat daripada baki ialah buku rujukan. Tentukan baki dan bilangan buku rujukan.",
+      "evidence": "156 buku berbaki, termasuk 39 buku rujukan.",
+      "review": "240×.65=156;156÷4=39.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L046",
+      "task": "Gerai menyediakan 80 L jus. Sebanyak 0.35 daripada jumlah asal dijual pagi dan 1/4 daripada baki dijual petang. Nyatakan baki dalam L.",
+      "evidence": "28 L dijual pagi, tinggal 52 L. Dijual lagi 13 L, baki 39 L.",
+      "review": "80×.35=28;52÷4=13;39 L.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L047",
+      "task": "Sasaran kertas 24.8 kg. Murid mengumpul 125% sasaran dan menyerahkan 3/5 daripadanya. Cari jumlah dikumpul dan jumlah diserahkan.",
+      "evidence": "31 kg dikumpul dan 18.6 kg diserahkan.",
+      "review": "24.8×1.25=31;31×3/5=18.6 kg.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L048",
+      "task": "Peniaga membeli A pada RM28 dan menjualnya RM35. Barang B berharga kos RM42 dan dijual RM39. Label harga kos dan harga jual, kemudian bezakan untung dengan rugi.",
+      "evidence": "A kos RM28, jual RM35 dan untung RM7. B kos RM42, jual RM39 dan rugi RM3.",
+      "review": "35−28=7 untung;42−39=3 rugi; label harga sah.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L049",
+      "task": "Kelaskan tiga contoh: harga pada tag diturunkan 15%, pembeli layak menerima pulangan RM20 dan pembeli menunjukkan kupon RM8 untuk menebus nilainya.",
+      "evidence": "Diskaun 15%, rebat RM20 dan baucar RM8. Padanan disokong oleh cara setiap nilai digunakan.",
+      "review": "Diskaun menurunkan harga; rebat pulangan; baucar kupon tebus nilai.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L050",
+      "task": "Dokumen A menyenaraikan buku yang dihantar pembekal dan amaun belum dibayar. B ialah penyata tunggakan elektrik. C mengesahkan bayaran diterima. Namakan A hingga C dan kelaskan simpanan tunai serta baki pinjaman.",
+      "evidence": "A invois, B bil dan C resit. Simpanan tunai aset dan baki pinjaman liabiliti.",
+      "review": "A invois, B bil, C resit; tunai aset, baki pinjaman liabiliti.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L051",
+      "task": "Barang berkos RM70 dijual RM85. Barang RM120 diberi diskaun 15%. Barang RM150 layak rebat 8%. Caj RM50 dikenakan cukai contoh 6%. Kira untung, harga selepas diskaun, amaun rebat dan amaun cukai.",
+      "evidence": "Untung RM15, harga selepas diskaun RM102, rebat RM12 dan cukai RM3.",
+      "review": "85−70=15;120×.85=102;150×.08=12;50×.06=3.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L052",
+      "task": "Simpanan RM800 mendapat faedah 2% untuk satu tahun. Pelaburan RM1 500 menerima dividen 4% untuk satu tahun. Kira kedua-dua amaun.",
+      "evidence": "Faedah RM16 dan dividen RM60. Peratus dikira menggunakan amaun asas masing-masing.",
+      "review": "800×.02=16;1500×.04=60.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L053",
+      "task": "Padankan premium, polisi dan pampasan dengan bayaran perlindungan, dokumen syarat dan bayaran tuntutan yang diluluskan. Terangkan satu fungsi polisi.",
+      "evidence": "Tiga padanan tepat. Polisi menerangkan terma seperti risiko, had dan pengecualian.",
+      "review": "Evidens perlu menulis padanan eksplisit: premium ialah bayaran perlindungan, polisi dokumen syarat, pampasan bayaran tuntutan diluluskan; polisi menyatakan risiko, had dan pengecualian.",
+      "status": "EVIDENCE_CLARIFICATION_REQUIRED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L054",
+      "task": "Baca penerangan skim peserta menyumbang ke dana bersama untuk melindungi peserta daripada risiko tertentu. Namakan skim dan terangkan peranan sumbangan.",
+      "evidence": "Takaful. Sumbangan peserta menyokong dana bersama bagi tuntutan yang menepati terma.",
+      "review": "Takaful; sumbangan menyokong dana bersama bagi tuntutan tertakluk terma.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L055",
+      "task": "Kad A ialah polisi insurans yang melindungi rumah daripada kebakaran. Kad B ialah sijil takaful yang meliputi kos rawatan akibat kemalangan. Namakan skim dan risiko bagi setiap kad.",
+      "evidence": "A insurans dengan risiko kebakaran rumah. B takaful dengan risiko kecederaan akibat kemalangan yang memerlukan rawatan.",
+      "review": "A insurans risiko kebakaran; B takaful risiko kecederaan/rawatan kemalangan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L056",
+      "task": "Contoh skim menyatakan ia meliputi kos rawatan akibat kemalangan, tetapi tidak meliputi kehilangan telefon. Terangkan bantuan bagi dua situasi itu.",
+      "evidence": "Kos rawatan boleh dipertimbangkan tertakluk kepada terma. Kehilangan telefon dikecualikan oleh contoh skim.",
+      "review": "Rawatan kemalangan boleh dipertimbang tertakluk terma; telefon dikecualikan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L057",
+      "task": "Dua skim latihan masing-masing mempunyai had RM2 000 dan RM5 000 bagi risiko kebakaran. Terangkan maksud had dan sebab membaca skop sebelum membuat tuntutan.",
+      "evidence": "Had ialah amaun maksimum tertakluk kepada terma. Skop menentukan kejadian yang layak dan apa yang dikecualikan.",
+      "review": "Had maksimum tertakluk syarat; skop menentukan risiko yang diliputi.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L058",
+      "task": "Jelaskan bagaimana perlindungan kerosakan kebakaran dapat membantu dua keluarga contoh. Nyatakan sebab kerosakan banjir tidak termasuk jika hanya kebakaran dilindungi.",
+      "evidence": "Respons menerangkan pengurangan beban kerugian yang dilindungi dan batas syarat perlindungan.",
+      "review": "Perlindungan mengurangkan beban kos kerugian dilindungi; banjir tidak termasuk dalam contoh skop kebakaran sahaja.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L059",
+      "task": "Peniaga membeli 15 bekas pada RM12 setiap satu dan membayar kos angkut RM18. Semua bekas dijual pada RM16 seunit. Tentukan untung atau rugi.",
+      "evidence": "Kos keseluruhan RM198, jualan RM240 dan untung RM42.",
+      "review": "15×12+18=198;15×16=240; untung 42.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L060",
+      "task": "Kelab beli bahan RM120, bayar pembungkusan RM18 dan menerima jualan RM165. Kira jumlah kos dan untung.",
+      "evidence": "Jumlah kos RM138 dan untung RM27.",
+      "review": "120+18=138;165−138=27.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L061",
+      "task": "Kelab ada RM420. Beli kelengkapan RM260 dan bayar perkhidmatan RM95 dengan cukai contoh 6% atas perkhidmatan sahaja. Kira jumlah dibayar dan baki.",
+      "evidence": "Cukai RM5.70. Jumlah RM360.70 dan baki RM59.30.",
+      "review": "95×.06=5.70;260+95+5.70=360.70; baki 59.30.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L062",
+      "task": "Kedai A menawarkan harga RM180 dengan baucer RM22. Kedai B menawarkan harga RM190 dengan diskaun 20%. Tentukan pilihan lebih murah dan beza.",
+      "evidence": "Kedai A RM158, kedai B RM152. Kedai B lebih murah RM6.",
+      "review": "180−22=158;190×.8=152; beza 6.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L063",
+      "task": "Lakar garis dengan UTC+0 sebagai rujukan. Letakkan UTC+6 dan UTC−4 pada sisi yang betul. Terangkan beza waktu setiap zon daripada UTC.",
+      "evidence": "UTC+0 rujukan, UTC+6 enam jam mendahului dan UTC−4 empat jam ketinggalan.",
+      "review": "UTC+6 di kanan dan mendahului 6 jam; UTC−4 di kiri dan ketinggalan 4 jam.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L064",
+      "task": "Letak bandar A pada UTC+4, B pada UTC−3 serta C dan D pada UTC+8. Tandakan jalur UTC. Namakan bandar pada UTC−3 dan pasangan bandar dalam satu zon.",
+      "evidence": "B pada UTC−3. C dan D berkongsi UTC+8. A dan B berada pada sisi berbeza daripada rujukan UTC.",
+      "review": "B UTC−3; C dan D UTC+8; A dan B bertentangan tanda.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L065",
+      "task": "Pada UTC 10:00, baca jadual yang menunjukkan X 13:00, Y 07:00 dan Z 10:00 pada hari sama. Padankan tiga kad offset UTC+3, UTC−3 dan UTC+0.",
+      "evidence": "X UTC+3, Y UTC−3 dan Z UTC+0. Tanda sepadan dengan arah beza masa.",
+      "review": "13−10=+3;7−10=−3;10−10=0.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L066",
+      "task": "Negara rekaan X mempunyai Bandar A di UTC+7 dan Bandar B di UTC+8. Bandar C di negara Y juga di UTC+8. Nyatakan dua zon di X dan pasangan bandar yang sepadan zon.",
+      "evidence": "X mempunyai UTC+7 dan UTC+8. B dan C berada pada zon UTC+8 dalam jadual latihan.",
+      "review": "X mempunyai +7,+8; B dan C +8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L067",
+      "task": "Bandar A UTC+9 dan B UTC+5:30. Cari beza dan waktu B apabila A menunjukkan 16:00.",
+      "evidence": "A mendahului 3 jam 30 minit. B 12:30 pada hari sama.",
+      "review": "9−5.5=3.5 jam;16:00−3:30=12:30.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L068",
+      "task": "Tentukan beza UTC+9 dengan UTC+4 serta beza UTC+3 dengan UTC−4. Bagi setiap pasangan, nyatakan waktu tempatan zon yang mendahului satu lagi pada saat yang sama.",
+      "evidence": "Beza 5 jam dan 7 jam. Waktu tempatan UTC+9 mendahului UTC+4, manakala UTC+3 mendahului UTC−4.",
+      "review": "9−4=5;3−(−4)=7; +9 dan +3 mendahului pasangan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L069",
+      "task": "Bandar A UTC−3 dan B UTC+4. Nyatakan beza serta waktu B ketika A menunjukkan 08:15.",
+      "evidence": "B mendahului 7 jam. Waktu B 15:15 pada hari sama.",
+      "review": "4−(−3)=7;08:15+7 jam=15:15.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L070",
+      "task": "Bandar A di UTC+8 menunjukkan 16:30. Tentukan waktu B di UTC+5 dan C di UTC+11 pada ketika yang sama.",
+      "evidence": "B 13:30 dan C 19:30 dengan anjakan tiga jam setiap arah.",
+      "review": "16:30−3=13:30;16:30+3=19:30.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L071",
+      "task": "Panggilan ditetapkan Khamis 19:40 di UTC+8. Peserta di UTC+2 perlu hadir 15 minit awal. Tentukan waktu mereka perlu hadir.",
+      "evidence": "Panggilan pada 13:40 di UTC+2. Peserta perlu hadir Khamis 13:25.",
+      "review": "19:40−6 jam=13:40;−15 minit=13:25 Khamis.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L072",
+      "task": "Mesyuarat bermula Selasa 23:15 di UTC+7. Tentukan hari dan waktu bagi peserta di UTC+10 dan UTC+3.",
+      "evidence": "Rabu 02:15 dan Selasa 19:15.",
+      "review": "Selasa 23:15+3 jam=Rabu 02:15;−4 jam=Selasa 19:15.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L073",
+      "task": "Siaran bermula Ahad 23:20 di UTC−2 dan berlangsung 50 minit. Nyatakan hari dan waktu mula serta tamat di UTC+5.",
+      "evidence": "Isnin 06:20 hingga Isnin 07:10. Beza zon tujuh jam.",
+      "review": "Ahad 23:20+7 jam=Isnin 06:20; +50 minit=07:10.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L074",
+      "task": "Penerbangan berlepas Isnin 21:40 di UTC+8, terbang 3 jam 35 minit ke UTC+6. Tentukan waktu dan hari tiba.",
+      "evidence": "Isnin 23:15 di UTC+6. Waktu perantaraan dalam UTC+8 ialah Selasa 01:15.",
+      "review": "Isnin 21:40+3:35=Selasa 01:15;−2 jam=Isnin 23:15.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L075",
+      "task": "Hos seragam sepanjang 4 m memuatkan 600 mL air. Cari isi padu bagi 7 m hos yang sama jenis dan diameter, dalam liter.",
+      "evidence": "150 mL bagi setiap meter. 7 m memuatkan 1 050 mL atau 1.05 L.",
+      "review": "600÷4=150 mL/m;×7=1050 mL=1.05 L.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L076",
+      "task": "Seutas tali seragam 6 m dipotong kepada bahagian 75 cm tanpa lebihan. Setiap bahagian berjisim 30 g. Kira bilangan bahagian dan jumlah jisim.",
+      "evidence": "6 m = 600 cm. 600 ÷ 75 = 8 bahagian dan 8 × 30 g = 240 g.",
+      "review": "600÷75=8;8×30=240 g.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L077",
+      "task": "Resipi menggunakan 180 g tepung bagi 0.45 L air pada kadar sama. Hitung tepung dalam g dan kg untuk 1.35 L air.",
+      "evidence": "540 g atau 0.54 kg. Faktor 1.35 ÷ 0.45 = 3.",
+      "review": "1.35÷.45=3;180×3=540 g=.54 kg.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L078",
+      "task": "Setiap 2 m batas memerlukan 750 mL air. Cari keperluan bagi 8 m dan baki daripada bekalan 5 L.",
+      "evidence": "Empat bahagian 2 m memerlukan 3 000 mL atau 3 L. Baki 5 − 3 = 2 L.",
+      "review": "8÷2=4;4×750=3000 mL;5−3=2 L.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L079",
+      "task": "Lukis segi tiga sama sisi dengan empat sela grid setiap sisi pada grid segi tiga sama sisi. Ukur ketiga-tiga sudut pedalaman dan semak panjang sisi.",
+      "evidence": "Tiga sisi sama panjang, masing-masing empat sela. Ketiga-tiga sudut 60° dalam toleransi ±2°.",
+      "review": "Segi tiga sama sisi 4 sela setiap sisi, 60° setiap sudut.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L080",
+      "task": "Bina oktagon sekata dalam perisian geometri. Ukur dua sisi dan tiga sudut pedalaman, kemudian tulis dapatan.",
+      "evidence": "Lapan sisi, kedua-dua sisi diukur sama panjang dan tiga sudut yang diukur 135° dalam toleransi ±2°.",
+      "review": "Oktagon sekata 8 sisi sama panjang, setiap sudut (8−2)×180÷8=135°.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L081",
+      "task": "Bina sudut 35°, 90° dan 125° dengan pembaris dan protraktor. Label bucu dan jenis bagi setiap sudut.",
+      "evidence": "Ketiga-tiga ukuran dalam toleransi ±2°. Sudut tirus, tegak dan cakah dilabel mengikut urutan.",
+      "review": "35° tirus,90° tegak,125° cakah; toleransi ±2°.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L082",
+      "task": "Bina 70° dengan sinar awal menghala ke kiri dan 140° dengan sinar awal menghala ke kanan. Letakkan kedua-dua bukaan di atas garis mendatar dan label ukurannya.",
+      "evidence": "70° dan 140° dalam toleransi ±2°. Bacaan bermula pada sifar yang sejajar dengan setiap sinar awal.",
+      "review": "70° dari kiri dan 140° dari kanan, kedua-dua bukaan di atas garis; skala bermula pada sinar asal.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L083",
+      "task": "Bina sudut 45°, 115° dan 180°. Label bucu serta ukurannya. Semak bahawa sinar bagi 180° berada pada garis lurus yang sama.",
+      "evidence": "45° dan 115° dalam toleransi ±2°. Dua sinar sudut 180° bertentangan dan segaris.",
+      "review": "45°,115° dan dua sinar segaris bertentangan untuk 180°.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L084",
+      "task": "Lukis rajah berpusat O. Letak A dan B bertentangan pada lilitan supaya AB melalui O. Label O, OA dan AB mengikut nama bahagiannya.",
+      "evidence": "O ialah pusat, OA jejari dan AB diameter. A serta B berada pada lilitan dan AB melalui O.",
+      "review": "O pusat; OA jejari; AB diameter melalui O.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L085",
+      "task": "Lukis lakaran bulatan berpusat O dengan diameter AB sepanjang 18 cm dan titik C pada lilitan. Label OA, OB dan OC dan nyatakan panjangnya.",
+      "evidence": "OA, OB dan OC ialah jejari sepanjang 9 cm. A, O dan B segaris dan AB melalui pusat.",
+      "review": "18÷2=9 cm bagi semua jejari; A,O,B segaris.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L086",
+      "task": "Pada rajah, kedua-dua hujung AB dan CD terletak pada lilitan. Hanya AB melalui pusat O. Tentukan diameter, namakan dua jejari dan jelaskan pilihan.",
+      "evidence": "AB ialah diameter. OA dan OB ialah jejari. CD tidak melalui pusat.",
+      "review": "AB diameter kerana melalui O; OA dan OB jejari; CD kord bukan diameter.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L087",
+      "task": "Buka jangka lukis kepada 3.2 cm. Lukis bulatan berpusat O dengan jejari OA. Lanjutkan garis dari A melalui O hingga B pada lilitan. Label dan ukur diameter AB.",
+      "evidence": "Pusat O, jejari OA 3.2 cm dan diameter AB 6.4 cm, dalam toleransi ±1 mm. A, O dan B segaris.",
+      "review": "2×3.2=6.4 cm; toleransi ±1 mm.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L088",
+      "task": "Lukis dua bulatan berpusat P dengan jejari 2 cm dan 3.5 cm. Label jejari dan diameter bagi setiap bulatan. Cari beza diameter.",
+      "evidence": "Diameter 4 cm dan 7 cm dengan beza 3 cm. Kedua-dua diameter melalui P dan hujungnya pada lilitan masing-masing.",
+      "review": "2×2=4;2×3.5=7; beza 3 cm.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L089",
+      "task": "Kawasan segi empat tepat 9 m × 5 m disambung kepada petak bersisi 3 m. Satu sisi petak dirapatkan pada sebahagian sisi 9 m. Lakar kawasan gabungan dan cari panjang pagar di sempadan luar.",
+      "evidence": "Panjang pagar 28 + 12 − 2 × 3 = 34 m. Lakaran menunjukkan bahawa segmen kongsi 3 m tidak dipagar.",
+      "review": "2(9+5)+4×3−2×3=34 m.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L090",
+      "task": "Pada corak jubin, dua bucu jubin segi empat sama dan satu bucu jubin segi tiga sama sisi disusun berturutan pada titik O tanpa celah atau pertindihan antara jubin. Lakar susunan dan cari sudut ruang yang masih kosong.",
+      "evidence": "Sudut yang terisi 90° + 90° + 60° = 240°. Sudut yang belum terisi 360° − 240° = 120°.",
+      "review": "90+90+60=240;360−240=120°.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L091",
+      "task": "Piring berdiameter 22 cm diletakkan di tengah dulang segi empat sama bersisi 26 cm. Lakar keratan merentas pusat dan cari jarak terpendek dari tepi piring ke setiap sisi dulang.",
+      "evidence": "Beza lebar 4 cm dibahagi sama rata pada dua sisi bertentangan. Jarak terpendek ke setiap sisi ialah 2 cm.",
+      "review": "(26−22)÷2=2 cm.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L092",
+      "task": "Penutup berjejari 9 cm hendak dimasukkan rata ke dalam kotak dalaman 20 cm × 17 cm. Tentukan diameter, bandingkannya dengan kedua-dua ukuran dan beri keputusan.",
+      "evidence": "Diameter 18 cm. Ukuran 20 cm mencukupi, tetapi 17 cm kurang daripada 18 cm. Penutup tidak muat rata.",
+      "review": "2×9=18 cm;18>17 maka tidak muat rata.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L093",
+      "task": "Setiap petak grid mempunyai sisi 1 cm. Skala peta ialah 1 cm mewakili 250 m. Dari A(2, 1) ke B(2, 6), cari jarak mengufuk dan mencancang serta nyatakan arah.",
+      "evidence": "Mengufuk 0 m. Mencancang lima sela ke atas, 1 250 m bersamaan 1.25 km.",
+      "review": "Δx=0;Δy=5;5×250=1250 m ke atas.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L094",
+      "task": "Pada skala satu sela mewakili 3 km, cari jarak mengufuk dan mencancang dari C(1, 2) ke D(5, 4). Lakar dua segmen dan label jarak sebenar.",
+      "evidence": "Empat sela mengufuk bersamaan 12 km dan dua sela mencancang bersamaan 6 km.",
+      "review": "Δx=4;Δy=2;4×3=12 km;2×3=6 km.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L095",
+      "task": "Setiap petak mempunyai sisi 1 cm pada grid berskala 1 : 4 000. Cari jarak mengufuk dan mencancang dari C(2, 4) ke D(8, 4), dalam meter.",
+      "evidence": "Enam sela mengufuk. Setiap 1 cm mewakili 4 000 cm atau 40 m, maka jarak 240 m. Jarak mencancang 0 m.",
+      "review": "4000 cm=40 m;6×40=240 m;Δy=0.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L096",
+      "task": "Dari P(2, 6) ke Q(5, 2), cari jarak mengufuk dan mencancang pada skala 2 km bagi satu sela, kemudian ulang pada 5 km bagi satu sela.",
+      "evidence": "Tiga sela mengufuk dan empat mencancang. Pada skala pertama 6 km dan 8 km. Pada skala kedua 15 km dan 20 km.",
+      "review": "Δx=3;|Δy|=4;6,8 km;15,20 km.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L097",
+      "task": "Permudah nisbah 28 : 42 dan 54 : 36. Nyatakan faktor sepunya yang digunakan dan semak urutan.",
+      "evidence": "2 : 3 dan 3 : 2, menggunakan faktor 14 dan 18.",
+      "review": "28:42 ÷14=2:3;54:36 ÷18=3:2.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L098",
+      "task": "Permudah 18:24 dan 21:14. Tunjukkan pembahagi bagi setiap nisbah.",
+      "evidence": "3:4 menggunakan 6 dan 3:2 menggunakan 7.",
+      "review": "18:24 ÷6=3:4;21:14 ÷7=3:2.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L099",
+      "task": "Bandingkan 24 : 36, 18 : 27 dan 21 : 32 selepas dipermudah. Nyatakan pasangan nisbah setara.",
+      "evidence": "24 : 36 dan 18 : 27 masing-masing 2 : 3. 21 : 32 dalam bentuk termudah yang berbeza.",
+      "review": "24:36=2:3;18:27=2:3;21:32 termudah berbeza.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L100",
+      "task": "Lima buku berharga RM40 pada kadar tetap. Cari harga tiga dan 12 buku serta bilangan buku untuk RM64.",
+      "evidence": "RM24, RM96 dan lapan buku. Kadar seunit RM8.",
+      "review": "40÷5=8;3×8=24;12×8=96;64÷8=8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L101",
+      "task": "Dengan nisbah 3 cawan untuk 4 kek, cari cawan bagi 12 kek dan bilangan kek bagi 15 cawan.",
+      "evidence": "9 cawan dan 20 kek.",
+      "review": "12÷4×3=9 cawan;15÷3×4=20 kek.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L102",
+      "task": "3 L cat meliputi 21 m² pada kadar sekata. Tentukan luas bagi 7 L dan jumlah cat bagi 84 m².",
+      "evidence": "49 m² dan 12 L. Kadar 7 m² seliter.",
+      "review": "21÷3=7 m²/L;7×7=49;84÷7=12 L.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L103",
+      "task": "Jika 6 bekas berharga RM21, tentukan harga 10 bekas dan bilangan bekas yang boleh dibeli dengan RM28.",
+      "evidence": "RM35 dan 8 bekas pada harga RM3.50 sebekas.",
+      "review": "21÷6=3.50;10×3.50=35;28÷3.50=8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L104",
+      "task": "Laluan dari A(1, 2) ke B(5, 7) bergerak mengufuk dahulu kemudian mencancang. Setiap dua sela mewakili 60 m. Lakar laluan dan cari panjang dua segmen serta jumlahnya.",
+      "evidence": "Empat sela mengufuk bersamaan 120 m, lima sela mencancang bersamaan 150 m, jumlah 270 m.",
+      "review": "60÷2=30 m/sela;4×30=120;5×30=150;270 m.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L105",
+      "task": "Nisbah pelekat merah kepada putih ialah 4 : 5. Terdapat 63 pelekat. Lakar model bahagian, cari bilangan setiap warna dan nyatakan beza.",
+      "evidence": "Sembilan bahagian, setiap bahagian tujuh pelekat. 28 merah dan 35 putih, dengan beza 7. Jumlahnya 63.",
+      "review": "4+5=9;63÷9=7;28,35;beza7.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L106",
+      "task": "Enam pek alat tulis memerlukan 42 pensel pada kadar tetap. Kedai perlu menyediakan 15 pek dan mempunyai 96 pensel. Nyatakan kecukupan dan beza.",
+      "evidence": "Perlu 105 pensel. Stok kurang 9 pensel. Kadar 7 pensel sepeket.",
+      "review": "42÷6=7;15×7=105;105−96=9.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L107",
+      "task": "Skala 2 km bagi satu sela. Bandingkan laluan A(1, 1)–B(4, 1)–C(4, 3) dengan A–D(1, 4)–E(4, 4)–C. Pilih laluan dalam had 12 km dan beri sebab.",
+      "evidence": "A–B–C ialah 6 + 4 = 10 km dan berbaki 2 km. A–D–E–C ialah 6 + 6 + 2 = 14 km dan melebihi had.",
+      "review": "3×2+2×2=10 km;3×2+3×2+1×2=14 km; pilih pertama.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L108",
+      "task": "Daripada 32 murid, 16 memilih Sains, lapan Seni dan lapan sukan. Lengkapkan dan label carta pada bulatan berpusat. Nyatakan pilihan yang paling ramai dan bezanya dengan Seni.",
+      "evidence": "180°, 90° dan 90°. Sains paling ramai, lapan murid lebih daripada Seni. Jumlah sudut 360°.",
+      "review": "16/32×360=180°;8/32×360=90° dua kali;16−8=8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L109",
+      "task": "Daripada 40 peserta, 20 pilih A, 10 pilih B, lima pilih C dan lima pilih D. Lengkapkan dan label carta pada bulatan berpusat. Cari beza bilangan pemilih A dan C.",
+      "evidence": "180°, 90°, 45° dan 45°. A melebihi C sebanyak 15 orang. Keempat-empat sektor berlabel.",
+      "review": "20/40×360=180°;90°,45°,45°;20−5=15.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L110",
+      "task": "Beg mengandungi empat token hijau dan dua kuning. Satu token dicabut secara rawak. Tentukan sama ada mendapat kuning, merah atau hijau mungkin berlaku dan beri sebab.",
+      "evidence": "Kuning dan hijau mungkin kerana ada dalam beg. Merah tidak mungkin kerana tiada token merah.",
+      "review": "Hijau dan kuning mungkin; merah tiada.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L111",
+      "task": "Kotak mengandungi lima kad nombor genap dan tiga kad nombor ganjil. Satu kad diambil secara rawak. Tentukan sama ada kad ganjil, genap atau berhuruf boleh diperoleh dan beri sebab.",
+      "evidence": "Kad ganjil dan genap mungkin kerana kedua-duanya ada. Kad berhuruf tidak mungkin kerana semua kad bertulis nombor.",
+      "review": "Ganjil dan genap wujud; huruf tiada.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L112",
+      "task": "Beg A ada satu token merah dan lima biru, B tiga merah dan tiga biru, C lima merah dan satu biru. Satu token sama saiz dicabut secara rawak daripada setiap beg. Kelaskan kebolehjadian mendapat merah dan beri sebab.",
+      "evidence": "A kecil kemungkinan kerana 1 kurang daripada 5. B sama kemungkinan kerana 3 sama dengan 3. C besar kemungkinan kerana 5 melebihi 1.",
+      "review": "A 1/6 kecil;B 3/6 sama;C 5/6 besar.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L113",
+      "task": "Dadu adil bernombor 1 hingga 6 dilontar sekali. Kelaskan peristiwa mendapat 7, mendapat 1, mendapat nombor genap, mendapat nombor melebihi 2 dan mendapat nombor kurang daripada 7. Beri sebab.",
+      "evidence": "Mustahil, kecil kemungkinan, sama kemungkinan, besar kemungkinan dan pasti. Bilangan hasil yang menyokongnya ialah 0, 1, 3, 4 dan 6 daripada enam.",
+      "review": "0/6 mustahil;1/6 kecil;3/6 sama;4/6 besar;6/6 pasti.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L114",
+      "task": "Bina carta palang untuk 12 buku cerita, enam komik dan dua atlas. Jika satu buku dipilih secara rawak, kelaskan kebolehjadian memilih atlas dan cari beza bilangannya dengan buku cerita.",
+      "evidence": "Palang berlabel mengikut kategori pada tinggi 12, 6 dan 2. Atlas kecil kemungkinan, dua daripada 20 buku. Beza bilangan buku cerita dengan atlas ialah 10.",
+      "review": "Palang 12,6,2; atlas 2/20 kecil kemungkinan;12−2=10.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L115",
+      "task": "Masukkan lapan kad bola sepak, lima badminton dan tiga hoki yang sama saiz ke dalam bakul. Satu kad dicabut secara rawak. Cari jumlah kad dan tentukan sama ada bola sepak atau hoki lebih mungkin.",
+      "evidence": "16 kad. Bola sepak lebih mungkin daripada hoki kerana bilangannya lapan berbanding tiga daripada 16 kad.",
+      "review": "8+5+3=16;8/16>3/16; bola sepak lebih mungkin.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L116",
+      "task": "Kotak A mengandungi empat token hijau dan empat merah. Kotak B mengandungi empat hijau dan lapan merah. Token sama saiz. Jika satu token dicabut secara rawak, pilih kotak yang lebih berkemungkinan memberikan hijau dan beri sebab.",
+      "evidence": "Kotak A kerana 4 daripada 8 ialah separuh, manakala 4 daripada 12 ialah satu pertiga. Bilangan hijau sama tetapi jumlah token berbeza.",
+      "review": "4/8=1/2>4/12=1/3; pilih A.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L117",
+      "task": "Beg ada enam token biru dan dua merah yang sama saiz. Tambah empat merah. Jika satu token dicabut secara rawak, bandingkan kedua-dua warna sebelum dan selepas tambahan. Nyatakan jumlah baharu.",
+      "evidence": "Biru lebih mungkin pada awalnya. Selepas tambahan, biru dan merah sama kemungkinan kerana masing-masing enam daripada 12 token.",
+      "review": "Awal 6 biru,2 merah; akhir 6 biru,6 merah; jumlah 12, sama kemungkinan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "QA_HOLD",
+  "reviewed_commit": "615bdf00a0f2f1cc75368c9a3efb361a53cb8630",
+  "scope": "Targeted alignment audit of selected Batch 08 RPH 5P; not full academic approval. Original source row, evidence and runtime remain immutable. Proposed evaluation amendments require an explicit source-locked overlay with independent test; do not bypass equality checks. Re-render and recheck print evidence and release fingerprints after integration.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L077",
+      "field": "evaluation",
+      "original": "Bahagikan 3 3/4 m kepada 15 potongan sama. Bahagikan 52.8 km kepada 100 segmen. Nyatakan setiap potongan dalam cm dan segmen dalam m.",
+      "proposed": "Bahagikan 3 3/4 m kepada 15 potongan sama. Bahagikan 52.8 km kepada 100 segmen. Nyatakan setiap potongan dalam cm dan segmen dalam m. Semak satu hasil dengan darab.",
+      "reason": "Objektif, evidens dan kriteria meminta semakan darab, tetapi arahan asal tidak. 25 cm × 15 = 375 cm; 528 m × 100 = 52 800 m.",
+      "ready": false,
+      "status": "PROPOSED_PENDING_INTEGRATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L092",
+      "field": "evaluation",
+      "original": "Bahagi 5 1/4 L antara 14 bekas. Bahagi 18.9 L antara 21 botol. Nyatakan isi setiap bekas dalam mL.",
+      "proposed": "Bahagi 5 1/4 L antara 14 bekas. Bahagi 18.9 L antara 21 botol. Nyatakan isi setiap bekas dalam mL. Semak satu hasil dengan darab.",
+      "reason": "Objektif dan kriteria meminta semakan tetapi arahan tidak. 375 × 14 = 5250 mL; 900 × 21 = 18 900 mL.",
+      "ready": false,
+      "status": "PROPOSED_PENDING_INTEGRATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L109",
+      "field": "engagement",
+      "original": "Papar jadual empat fail RM18 dan ruang kosong; murid ramal kadar seunit.",
+      "proposed": "Papar jadual empat buku nota RM20 dan ruang kosong; murid ramal kadar seunit.",
+      "reason": "Asingkan nilai PBD empat fail RM18 daripada set induksi; contoh baharu RM5 seunit.",
+      "ready": false,
+      "status": "PROPOSED_PENDING_INTEGRATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L115",
+      "field": "success_criteria",
+      "original": "Mod 6 dan 12, median 10.5, min 10 dan julat 9 tepat.",
+      "proposed": "Jadual: 6 (2), 9 (1), 12 (2), 15 (1); mod 6 dan 12, median 10.5, min 10 dan julat 9 tepat.",
+      "reason": "Objektif dan tugasan turut memerlukan jadual kekerapan, bukan hanya empat ukuran.",
+      "ready": false,
+      "status": "PROPOSED_PENDING_INTEGRATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L090",
+      "field": "success_criteria",
+      "original": "Jumlah terisi 240° dan baki 120° tepat.",
+      "proposed": "Lakaran dua sudut 90° dan satu 60° di O tanpa tindihan; jumlah 240° dan baki 120° tepat.",
+      "reason": "Objektif dan tugasan meminta lakaran; kriteria perlu menilai representasi selain angka.",
+      "ready": false,
+      "status": "PROPOSED_PENDING_INTEGRATION"
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L100",
+      "field": "evaluation",
+      "original": "Lima buku berharga RM40 pada kadar tetap. Cari harga tiga dan 12 buku serta bilangan buku untuk RM64.",
+      "proposed": "Lima buku berharga RM40 pada kadar tetap. Nyatakan harga sebuah buku. Cari harga tiga dan 12 buku serta bilangan buku untuk RM64.",
+      "reason": "Kriteria meminta kadar RM8, maka minta murid menyatakan kadar seunit secara jelas.",
+      "ready": false,
+      "status": "PROPOSED_PENDING_INTEGRATION"
+    }
+  ],
+  "ready": false
+}
