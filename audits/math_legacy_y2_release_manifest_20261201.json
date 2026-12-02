@@ -58,8 +58,8 @@
     },
     "runtime_layout_commit": "677a564ba44cb2172a284c1237d9e0984f2b18ce",
     "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6",
-    "current_audit_run_id": 46795094068,
-    "current_audit_status": "FAIL",
+    "current_audit_run_id": 46798932429,
+    "current_audit_status": "FAIL_109_OF_111_BOTH_ENGINES",
     "typography_test_commit": "d211dd62ba1ee98c5ba96e30a61200cbd2569e1a",
     "native_api_fixture_commit": "ae85d0a2f4ce29dd90df76f89114310ef98f7a07",
     "multiline_sp_audit_commit": "eba9e7c542bf0d2e0e399b05f9baf1fd6bcfce8d",
@@ -71,6 +71,13 @@
       "previous_technical_pass": 31,
       "previous_mapping_selection": "5/5 on both engines",
       "local_regression": "Synthetic positive and negative checks only; exact numbered activity sequence and parent-scoped roman SP checks. Full DSKP and all other gates retained."
+    },
+    "focused_activity_regression": {
+      "status": "LOCAL_ARTIFACT_CHECK_PASS",
+      "source_run": 46798932429,
+      "artifact_id": 15564824147,
+      "scope": "MT2-PDP-038 and MT2-PDP-072, Word, native PDF, Word-derived PDF; 6 positive and 6 changed-number negative checks passed. Actual artifact, one engine only. New full CI and final visual layout still required.",
+      "ready": false
     }
   },
   "candidate_git_blobs": {
@@ -83,7 +90,7 @@
     "audits/math_legacy_y2_jisim_source_mapping_20261201.json": "762aa155f74f50c7aaf42c9325d617659df1a7a8",
     "audits/math_legacy_y2_content_followup_batch05_20261201.json": "7300ee463535a752166a00e77d983275f196fbba",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "e7067f4992f2ed685585cd468c2fc58ee4941eec",
+    "tools/audit_math_legacy_y23_20261130.py": "b728733777bc62d702c9583119dce507e2498869",
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",

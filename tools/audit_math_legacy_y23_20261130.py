@@ -92,7 +92,10 @@ def normalize_bbm(value):
 def normalize_activity(value):
     # Remove only whitespace introduced at an existing hyphen on a
     # physical print line. All numeric tokens and operators stay exact.
-    return normalize_bbm(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", str(value or "")))
+    value = re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", str(value or ""))
+    # A PDF line break after a currency subtraction sign is not a changed operator.
+    value = re.sub(r"(?<=\d)−[ \t]*\r?\n[ \t]*(?=\(?RM\d)", "−", value)
+    return normalize_bbm(value)
 
 def check_numbered_activities(text, detail):
     """Require all three headings and each exact numbered step in sequence."""
@@ -104,9 +107,10 @@ def check_numbered_activities(text, detail):
         if not steps or ' '.join(' '.join(steps).split())!=' '.join(body.split()):
             return False
         expected.append(f'Aktiviti {i} – {heading} '+ ' '.join(f'{j}. {step}' for j,step in enumerate(steps,1)))
-    actual=normalize_activity(text)
-    match=re.search(r'aktiviti utama\s*:?\s*(.*?)\s*penutup\b',actual)
-    return bool(match and match.group(1).strip()==normalize_activity(' '.join(expected)))
+    # Match the actual title-case section labels before case folding.
+    # Lowercase "penutup botol" is legitimate teaching material, not a boundary.
+    matches=list(re.finditer(r'\bAktiviti Utama\s*:?\s*(.*?)\s*\bPenutup\b',text,re.S))
+    return len(matches)==1 and normalize_activity(matches[0].group(1))==normalize_activity(' '.join(expected))
 
 def displayed_sp_has_code(text,code):
     """Match roman subclauses within their own displayed parent SP only."""
@@ -133,6 +137,11 @@ def audit_layout_regressions():
     assert displayed_sp_has_code(s,'1.1.1(i)') and displayed_sp_has_code(s,'1.1.1(ii)') and displayed_sp_has_code(s,'1.1.2(iii)')
     assert not displayed_sp_has_code(s,'1.1.1(iii)') and not displayed_sp_has_code(s,'1.1.2(ii)')
     assert not displayed_sp_has_code(s,'1.1.3')
+    d2=['Skor','Murid guna penutup botol.', 'Baki','Murid kira RM95.20−(RM28.45).', 'Nilai','Murid jawab 7×10.']
+    t2='Aktiviti Utama\nAktiviti 1 – Skor\n1. Murid guna penutup botol.\nAktiviti 2 – Baki\n1. Murid kira RM95.20−\n(RM28.45).\nAktiviti 3 – Nilai\n1. Murid jawab 7×10.\nPenutup'
+    assert check_numbered_activities(t2,d2)
+    assert not check_numbered_activities(t2.replace('RM28.45','RM28.46'),d2)
+    assert not check_numbered_activities(t2.replace('7×10','7×11'),d2)
     print('NUMBERED_ACTIVITY_AND_COMPOUND_SP_REGRESSION_PASS',flush=True)
 
 
