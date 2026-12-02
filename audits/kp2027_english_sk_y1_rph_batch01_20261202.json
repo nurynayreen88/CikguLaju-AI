@@ -230,7 +230,7 @@
       "id": "EN-KP2027-Y1-CAND-005",
       "status": "QA_HOLD",
       "ready": false,
-      "title": "Listen for a Sound",
+      "title": "Listen for /t/",
       "content_standard": {
         "code": "1.1",
         "text": "Recognise target language sounds"
@@ -240,34 +240,34 @@
         "text": "Recognise a limited range of high-frequency target language phonemes.",
         "pdf_page": 37
       },
-      "objective": "Recognise /m/ in familiar spoken words and distinguish it from a contrasting sound.",
-      "success_criteria": "Identify 4 of 5 /m/ picture choices correctly.",
-      "set_induction": "Model /m/ with a picture of a moon; contrast it with /s/.",
+      "objective": "Recognise /t/ at the start of familiar spoken words and distinguish it from /s/.",
+      "success_criteria": "Classify at least four of five spoken words correctly as beginning with /t/ or not.",
+      "set_induction": "Model /t/ in tap with a picture and contrast /s/ in sun.",
       "main_activities": [
         {
-          "title": "Hear the model",
+          "title": "Listen to the target sound",
           "steps": [
-            "Say moon, milk and mat; pupils point to each picture and hear the repeated sound."
+            "Say tap, ten and toy. Pupils listen and point to the matching pictures."
           ]
         },
         {
-          "title": "Sort by listening",
+          "title": "Sort the sound cards",
           "steps": [
-            "Pairs listen to a mixed set of spoken words and sort pictures into /m/ and not /m/."
+            "Say tap, ten, toy, sun and sock in mixed order. Pairs sort the five pictures into /t/ and not /t/."
           ]
         },
         {
-          "title": "Listen independently",
+          "title": "Independent listening check",
           "steps": [
-            "Give five oral choices with pictures in different positions; pupils respond individually."
+            "Say the five words in a different order. Each pupil independently classifies the pictures by initial sound."
           ]
         }
       ],
-      "closure": "Repeat the /m/ model and review one correct match.",
-      "remedial": "Reduce choices to two pictures and repeat slowly.",
-      "enrichment": "Suggest an additional familiar /m/ word with picture support.",
-      "materials": "Picture cards, sorting mats, teacher voice",
-      "assessment": "Record individual correct sound recognition.",
+      "closure": "Review the /t/ sound and contrast it with /s/.",
+      "remedial": "Offer two contrasting pictures and repeat the model slowly.",
+      "enrichment": "Identify another familiar spoken word beginning with /t/.",
+      "materials": "Pictures of tap, ten objects, toy, sun and sock; sorting mats",
+      "assessment": "Record five independent classifications including target and contrasting sounds.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -336,7 +336,7 @@
       "id": "EN-KP2027-Y1-CAND-007",
       "status": "QA_HOLD",
       "ready": false,
-      "title": "Letter Shapes: M and T",
+      "title": "Letter Shapes: T and P",
       "content_standard": {
         "code": "3.1",
         "text": "Recognise words by using knowledge of the sounds of letters"
@@ -346,34 +346,34 @@
         "text": "Recognise the shapes of the letters in the alphabet.",
         "pdf_page": 47
       },
-      "objective": "Recognise upper- and lowercase M/m and T/t letter shapes.",
-      "success_criteria": "Identify or match 4 of 5 requested letter shapes.",
-      "set_induction": "Show M/m and T/t on large cards and invite pupils to trace in the air.",
+      "objective": "Recognise upper- and lowercase T/t and P/p letter shapes.",
+      "success_criteria": "Identify or match at least four of five requested letter shapes.",
+      "set_induction": "Show T/t and P/p on large cards and invite pupils to trace their shapes in the air.",
       "main_activities": [
         {
           "title": "Look and compare",
           "steps": [
-            "Compare curves and straight strokes visually; identify matching uppercase and lowercase cards."
+            "Compare the stems, cross strokes and curves of T/t and P/p; match uppercase and lowercase cards."
           ]
         },
         {
           "title": "Letter hunt",
           "steps": [
-            "Pairs find M/m or T/t among mixed letter cards and place them on matching mats."
+            "Pairs find T/t and P/p among mixed S/s, A/a, T/t and P/p cards and place them on matching mats."
           ]
         },
         {
           "title": "Individual matching",
           "steps": [
-            "Pupils match or point to the requested letter in five mixed items."
+            "Pupils independently match or point to the requested letter in five mixed items."
           ]
         }
       ],
-      "closure": "Review one uppercase/lowercase pair.",
-      "remedial": "Use two large, high-contrast choices at a time.",
-      "enrichment": "Identify the same letters in familiar classroom labels.",
-      "materials": "Letter cards, matching mats, short practice sheet",
-      "assessment": "Record correct matches without assessing phoneme production.",
+      "closure": "Review the T/t and P/p pairs.",
+      "remedial": "Use two large, contrasting letter shapes at a time.",
+      "enrichment": "Find T/t or P/p in a familiar classroom label.",
+      "materials": "Letter cards, matching mats, practice sheet",
+      "assessment": "Record five visual letter-shape matches; do not assess phoneme production.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -418,7 +418,7 @@
         {
           "title": "Independent pattern strip",
           "steps": [
-            "Draw five curved or wavy patterns with steady hand movement and appropriate grip."
+            "Preliterate pupils draw five curved or wavy patterns with appropriate posture and grip. Pupils already writing letters practise familiar letter strokes separately, with early-writing feedback."
           ]
         }
       ],
@@ -426,7 +426,7 @@
       "remedial": "Enlarge the paths, use a thicker pencil and guide starting points.",
       "enrichment": "Combine two curved patterns to make a decorative border.",
       "materials": "Tracing cards, pencils, pattern strips",
-      "assessment": "Observe posture, grip and completed paths.",
+      "assessment": "Observe posture, grip and five paths for preliterate pupils. Assess early-writing practice separately.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
