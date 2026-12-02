@@ -19,10 +19,10 @@ jobs:
           python-version: '3.11'
       - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-hosny-amiri
       - run: fc-match Amiri && python -m pip install python-docx pymupdf
-      - run: python tools/build_kp2027_pi_y1_rtl_candidates.py --start 17 --end 20 --output candidate-output
+      - run: python tools/build_kp2027_pi_y1_rtl_candidates.py --start 21 --end 24 --output candidate-output
       - uses: actions/upload-artifact@v4
         with:
-          name: pi-y1-jawi-hold-017-020
+          name: pi-y1-jawi-hold-021-024
           path: candidate-output
           retention-days: 14
           if-no-files-found: error
