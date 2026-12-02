@@ -93,6 +93,8 @@ import threading as _english_rph_threading
 
 from web.kp2027_moral_y1_rph_web import create_blueprint as create_kp2027_moral_rph, check_production as check_kp2027_moral_rph
 app.register_blueprint(create_kp2027_moral_rph())
+from web.kp2027_arabic_y1_rph_web import create_blueprint as create_kp2027_arabic_rph, check_production as check_kp2027_arabic_rph
+app.register_blueprint(create_kp2027_arabic_rph())
 # Converter probes are scheduled by the serial coordinator below.
 
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.
@@ -421,7 +423,8 @@ from web.math_sk_y23_5p_archive import check_pilot_conversion as check_math_y2_5
 # handling and private archive verification are unchanged. Prioritize the
 # pending Moral pilot, then recheck the already-published subjects.
 from web.production_converter_preflight import run_serial_preflights
-_converter_probes = [("moral", check_kp2027_moral_rph),
+_converter_probes = [("arabic", check_kp2027_arabic_rph),
+                     ("moral", check_kp2027_moral_rph),
                      ("english", check_kp2027_english_rph),
                      ("math", check_math_y2_5p_conversion)]
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
