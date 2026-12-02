@@ -1,0 +1,866 @@
+{
+  "schema": "kp2027-english-sk-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "English SK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "source_mapping": {
+    "path": "audits/kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",
+    "git_blob": "d1f249afcbea90febbbf17fe398bac27e115e111",
+    "dk_pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+    "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf"
+  },
+  "scope": "Candidates 033–048; identical A/B standards in RPT rows 9–12. Listening uses teacher-made short recordings; no supplied audio or textbook pages claimed. Exact Appendix A/B sequence, duration, DK original and print QA pending. CCVC word selection requires verified taught phonemes.",
+  "layout": "Single premium table; title Daily Lesson Plan centered; class/date/time/pupil count left; subject/year right, not bold; numbered activities with bold titles; reflection label only; no lesson number on printed page; Word master then PDF.",
+  "records": [
+    {
+      "id": "EN-KP2027-Y1-CAND-033",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen for Names",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.1",
+        "text": "Recognise words, names and numbers that they already know in short, simple recordings, delivered very slowly and clearly.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise familiar names in a short, very slowly delivered recording.",
+      "success_criteria": "Identify 4 of 5 names heard.",
+      "set_induction": "Show five fictional name cards and introduce each name.",
+      "main_activities": [
+        {
+          "title": "Meet the characters",
+          "steps": [
+            "Revise familiar character names using pictures and spoken models."
+          ]
+        },
+        {
+          "title": "Listen and match",
+          "steps": [
+            "Play a short prepared recording twice, with pauses; pupils point to the named character."
+          ]
+        },
+        {
+          "title": "Individual listening card",
+          "steps": [
+            "Play five short recorded name prompts; pupils independently select pictures."
+          ]
+        }
+      ],
+      "closure": "Replay one difficult name.",
+      "remedial": "Reduce choices to two familiar pictures and replay.",
+      "enrichment": "Identify two names in a short recorded sequence.",
+      "materials": "Character pictures, name cards, teacher-made recording",
+      "assessment": "Record correct recognition of five familiar names.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-034",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Colourful World",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe themselves with prepared phrases about favourite colours and objects.",
+      "success_criteria": "Say two of three prepared personal phrases intelligibly.",
+      "set_induction": "Model ‘I like blue’ and ‘I have a red bag’.",
+      "main_activities": [
+        {
+          "title": "Choose colour cues",
+          "steps": [
+            "Select two colour or object pictures and rehearse personal phrases."
+          ]
+        },
+        {
+          "title": "Colour picture talk",
+          "steps": [
+            "Take turns sharing a short prepared monologue with a partner."
+          ]
+        },
+        {
+          "title": "Mini gallery",
+          "steps": [
+            "Pupils present two phrases while showing their chosen pictures."
+          ]
+        }
+      ],
+      "closure": "Recall one phrase with a picture cue.",
+      "remedial": "Provide a model and two picture prompts.",
+      "enrichment": "Add a third prepared phrase.",
+      "materials": "Colour cards, object pictures, phrase strips",
+      "assessment": "Record two intelligible prepared phrases.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-035",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Three Sound Stations",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "Recognise and sound out with support initial, medial and final sounds in a word.",
+        "pdf_page": 47
+      },
+      "objective": "Recognise and sound out initial, medial and final sounds in familiar words with support.",
+      "success_criteria": "Identify and produce the requested sound in 4 of 5 supported word prompts, sampling all three positions.",
+      "set_induction": "Model three sound positions using a familiar word from the verified progression.",
+      "main_activities": [
+        {
+          "title": "Position practice",
+          "steps": [
+            "Use a three-box strip to model initial, medial and final phonemes in selected familiar words."
+          ]
+        },
+        {
+          "title": "Sound stations",
+          "steps": [
+            "Pupils rotate through teacher-supported picture prompts and point to the requested sound position before saying the phoneme."
+          ]
+        },
+        {
+          "title": "Individual supported check",
+          "steps": [
+            "Present five familiar word prompts across the three positions; record identification and production."
+          ]
+        }
+      ],
+      "closure": "Review one sound at each position.",
+      "remedial": "Reduce choices and isolate one sound at a time.",
+      "enrichment": "Identify all three phonemes of another familiar word with support.",
+      "materials": "Picture cards, three-position strips, phoneme cues",
+      "assessment": "Record recognition and production by position.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-036",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Words on a Line",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
+        "pdf_page": 53
+      },
+      "objective": "Write familiar letters and words from left to right with regular spacing.",
+      "success_criteria": "Copy four of five familiar word pairs with correct direction and spacing.",
+      "set_induction": "Show a short word pair on a ruled strip and model a finger space.",
+      "main_activities": [
+        {
+          "title": "Observe the model",
+          "steps": [
+            "Demonstrate left-to-right copying, baseline position and a regular gap between words."
+          ]
+        },
+        {
+          "title": "Guided copy",
+          "steps": [
+            "Pupils copy two familiar word pairs using a spacing marker."
+          ]
+        },
+        {
+          "title": "Independent copying",
+          "steps": [
+            "Copy five short word pairs onto ruled lines; teacher checks alignment and gaps."
+          ]
+        }
+      ],
+      "closure": "Compare one completed strip with the model.",
+      "remedial": "Use larger ruled lines and marked spaces.",
+      "enrichment": "Copy a short familiar three-word sequence.",
+      "materials": "Word cards, ruled strips, pencils, spacing markers",
+      "assessment": "Check direction, baseline and spacing for each pair.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-037",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Number Call",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.1",
+        "text": "Recognise words, names and numbers that they already know in short, simple recordings, delivered very slowly and clearly.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise familiar spoken numbers in very slow, short recordings.",
+      "success_criteria": "Select 4 of 5 familiar numbers correctly.",
+      "set_induction": "Review familiar number cards with the class.",
+      "main_activities": [
+        {
+          "title": "Number listening rehearsal",
+          "steps": [
+            "Play short recordings of known numbers with clear pauses; pupils point to matching cards."
+          ]
+        },
+        {
+          "title": "Number grid",
+          "steps": [
+            "Pupils listen and cover the heard numbers on a small grid."
+          ]
+        },
+        {
+          "title": "Individual listening ticket",
+          "steps": [
+            "Play five recorded number prompts; pupils mark the numbers independently."
+          ]
+        }
+      ],
+      "closure": "Replay one number pair that caused difficulty.",
+      "remedial": "Use a smaller number range and two choices.",
+      "enrichment": "Recognise two familiar numbers in a short recorded list.",
+      "materials": "Number cards, counters, teacher-made recording",
+      "assessment": "Record five independent listening responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-038",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Favourite Place",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe personal preferences in short prepared phrases about familiar places.",
+      "success_criteria": "Say two prepared phrases about a familiar place they like.",
+      "set_induction": "Model ‘I like the park’ with a picture.",
+      "main_activities": [
+        {
+          "title": "Prepare place cues",
+          "steps": [
+            "Select familiar place illustrations and rehearse two phrases with a spoken model."
+          ]
+        },
+        {
+          "title": "Rehearse in pairs",
+          "steps": [
+            "Pupils present their prepared phrases using picture support."
+          ]
+        },
+        {
+          "title": "Share the talk",
+          "steps": [
+            "Each pupil presents at least two intelligible phrases in a small group."
+          ]
+        }
+      ],
+      "closure": "Review one personal preference phrase.",
+      "remedial": "Offer two picture choices and repeated phrase models.",
+      "enrichment": "Add a third phrase about a familiar activity at the place.",
+      "materials": "Place pictures, phrase cards",
+      "assessment": "Record two intelligible prepared phrases.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-039",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Blend and Read: CVC",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "Blend phonemes (CVC, CCVC).",
+        "pdf_page": 47
+      },
+      "objective": "Blend three taught phonemes to read familiar CVC words.",
+      "success_criteria": "Blend and read 4 of 5 decodable CVC words.",
+      "set_induction": "Model blending three previously taught phonemes without inserting extra vowels.",
+      "main_activities": [
+        {
+          "title": "Sound cards",
+          "steps": [
+            "Arrange three cards for words selected from the verified Appendix B progression; model continuous blending."
+          ]
+        },
+        {
+          "title": "Blend and match",
+          "steps": [
+            "Pupils blend the phonemes, read the word and match it to a picture."
+          ]
+        },
+        {
+          "title": "Individual reading check",
+          "steps": [
+            "Present five decodable CVC words without pictures first; record blending accuracy."
+          ]
+        }
+      ],
+      "closure": "Model one word again.",
+      "remedial": "Use two taught words with guided blending.",
+      "enrichment": "Read two additional decodable CVC words.",
+      "materials": "Phoneme cards, word cards, pictures",
+      "assessment": "Record five blending and reading responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-040",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Copy Familiar Words",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
+        "pdf_page": 53
+      },
+      "objective": "Copy familiar high-frequency words correctly.",
+      "success_criteria": "Copy 4 of 5 modelled familiar words accurately.",
+      "set_induction": "Show a familiar high-frequency word and model careful copying.",
+      "main_activities": [
+        {
+          "title": "Look closely",
+          "steps": [
+            "Observe letter order and compare the model with a teacher example."
+          ]
+        },
+        {
+          "title": "Copy and check",
+          "steps": [
+            "Copy three familiar words using a model; check each letter against the original."
+          ]
+        },
+        {
+          "title": "Independent copy strip",
+          "steps": [
+            "Copy five familiar words from visible models."
+          ]
+        }
+      ],
+      "closure": "Review a corrected letter or word.",
+      "remedial": "Provide larger models and shorter words.",
+      "enrichment": "Copy a familiar two-word phrase.",
+      "materials": "Familiar word cards, ruled strips, pencils",
+      "assessment": "Check letter order and accurate copying, not recall spelling.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-041",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Classroom Object Hunt",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.1",
+        "text": "Recognise words, names and numbers that they already know in short, simple recordings, delivered very slowly and clearly.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise familiar classroom-object words in short, very slowly delivered recordings.",
+      "success_criteria": "Identify 4 of 5 familiar object words heard.",
+      "set_induction": "Review the names of five familiar classroom items.",
+      "main_activities": [
+        {
+          "title": "Listen to the objects",
+          "steps": [
+            "Play a clear recording of familiar words; pupils point to pictures."
+          ]
+        },
+        {
+          "title": "Object match",
+          "steps": [
+            "Pupils match heard item names to pictures on a desk mat."
+          ]
+        },
+        {
+          "title": "Private listening check",
+          "steps": [
+            "Play five short word prompts and collect independent picture responses."
+          ]
+        }
+      ],
+      "closure": "Replay one word with its picture.",
+      "remedial": "Offer two objects and repeat slowly.",
+      "enrichment": "Recognise two familiar objects in a short recording.",
+      "materials": "Object pictures, audio recording, matching mats",
+      "assessment": "Record independent word recognition.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-042",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Hello and Goodbye",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+        "pdf_page": 43
+      },
+      "objective": "Understand and use basic formulaic greetings and leave-taking expressions.",
+      "success_criteria": "Use an appropriate greeting and leave-taking expression in 3 of 4 supported exchanges.",
+      "set_induction": "Model a short ‘Hello’ and ‘Goodbye’ exchange using two puppets.",
+      "main_activities": [
+        {
+          "title": "Listen and respond",
+          "steps": [
+            "Model greetings and farewells for arrival and departure."
+          ]
+        },
+        {
+          "title": "Puppet partners",
+          "steps": [
+            "Pairs role-play four picture-cued situations using simple expressions."
+          ]
+        },
+        {
+          "title": "Teacher observation",
+          "steps": [
+            "Pupils perform brief exchanges; record appropriate responses."
+          ]
+        }
+      ],
+      "closure": "Review a greeting and a farewell.",
+      "remedial": "Provide illustrated phrase cards and repeat models.",
+      "enrichment": "Use a second appropriate greeting expression in role-play.",
+      "materials": "Puppets, situation pictures, phrase cards",
+      "assessment": "Observe four supported conversational responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-043",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "CVC Word Slide",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "Blend phonemes (CVC, CCVC).",
+        "pdf_page": 47
+      },
+      "objective": "Blend taught phonemes to read decodable CVC words.",
+      "success_criteria": "Read 4 of 5 decodable CVC words through blending.",
+      "set_induction": "Model a word slide joining three taught phonemes.",
+      "main_activities": [
+        {
+          "title": "Slide the sounds",
+          "steps": [
+            "Use a pointer to blend verified decodable CVC words in sequence."
+          ]
+        },
+        {
+          "title": "Word and picture match",
+          "steps": [
+            "Pairs blend and read words, then match the words to pictures."
+          ]
+        },
+        {
+          "title": "Independent blend",
+          "steps": [
+            "Read five decodable words from print; provide no picture clue until after reading."
+          ]
+        }
+      ],
+      "closure": "Repeat blending for one challenging word.",
+      "remedial": "Guide the pointer and model slower blending.",
+      "enrichment": "Read two new words composed of taught phonemes.",
+      "materials": "Word slides, phoneme cards, pictures",
+      "assessment": "Record accurate decoding for five words.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-044",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Neat Letter Pairs",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
+        "pdf_page": 53
+      },
+      "objective": "Form selected upper- and lowercase letters with regular shape and size.",
+      "success_criteria": "Form 4 of 5 modelled letter pairs legibly.",
+      "set_induction": "Model a letter pair with marked starting points.",
+      "main_activities": [
+        {
+          "title": "Observe formation",
+          "steps": [
+            "Demonstrate direction and size on ruled lines for taught letters."
+          ]
+        },
+        {
+          "title": "Guided practice",
+          "steps": [
+            "Trace and copy selected letter pairs with feedback."
+          ]
+        },
+        {
+          "title": "Independent letter strip",
+          "steps": [
+            "Copy five letter pairs using consistent shape and size."
+          ]
+        }
+      ],
+      "closure": "Review one letter that needs improvement.",
+      "remedial": "Use enlarged letter models and marked starting dots.",
+      "enrichment": "Copy a familiar word containing the practised letters.",
+      "materials": "Letter models, ruled strips, pencils",
+      "assessment": "Check shape and size against each model.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-045",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen to Familiar Words",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.1",
+        "text": "Recognise words, names and numbers that they already know in short, simple recordings, delivered very slowly and clearly.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise familiar names, numbers and words in a short, simple, slowly delivered recording.",
+      "success_criteria": "Identify 4 of 5 familiar items in recorded prompts.",
+      "set_induction": "Review familiar picture, name and number cues.",
+      "main_activities": [
+        {
+          "title": "Listen to a short message",
+          "steps": [
+            "Play a teacher-made recording using known names, numbers and words; pause and replay."
+          ]
+        },
+        {
+          "title": "Choose the heard item",
+          "steps": [
+            "Pupils select matching cards from mixed familiar cues."
+          ]
+        },
+        {
+          "title": "Individual listening review",
+          "steps": [
+            "Play five short recorded prompts covering names, numbers and words; pupils respond privately."
+          ]
+        }
+      ],
+      "closure": "Replay one challenging prompt.",
+      "remedial": "Separate the three categories and offer two choices.",
+      "enrichment": "Identify two known items within a short recorded message.",
+      "materials": "Teacher-made recording, picture/name/number cards",
+      "assessment": "Score five independent recognition responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-046",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Thank You and Sorry",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+        "pdf_page": 43
+      },
+      "objective": "Understand and use simple formulaic thanks and apologies in familiar situations.",
+      "success_criteria": "Choose and use an appropriate expression in 3 of 4 supported exchanges.",
+      "set_induction": "Model ‘Thank you’ after receiving a pencil and ‘Sorry’ after an accidental bump.",
+      "main_activities": [
+        {
+          "title": "Choose the expression",
+          "steps": [
+            "Discuss picture situations and model appropriate thanks or apologies."
+          ]
+        },
+        {
+          "title": "Role-play cards",
+          "steps": [
+            "Pairs enact four safe classroom situations and respond using the expressions."
+          ]
+        },
+        {
+          "title": "Observed exchanges",
+          "steps": [
+            "Teacher checks individual use of the expressions in brief supported role-play."
+          ]
+        }
+      ],
+      "closure": "Review when to say ‘Thank you’ and ‘Sorry’.",
+      "remedial": "Provide visual phrase prompts and spoken models.",
+      "enrichment": "Combine a greeting and thanks in a short exchange.",
+      "materials": "Situation cards, classroom props, phrase strips",
+      "assessment": "Observe appropriateness in four exchanges.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-047",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Blend and Read: CCVC",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "Blend phonemes (CVC, CCVC).",
+        "pdf_page": 47
+      },
+      "objective": "Blend taught phonemes to read decodable CCVC words.",
+      "success_criteria": "Blend and read 4 of 5 verified decodable CCVC words.",
+      "set_induction": "Model blending a word with two initial consonants from the taught progression.",
+      "main_activities": [
+        {
+          "title": "Join the sounds",
+          "steps": [
+            "Arrange four phoneme cards and model blending without inserting vowels."
+          ]
+        },
+        {
+          "title": "Guided word building",
+          "steps": [
+            "Pupils build and blend verified CCVC words before matching to pictures."
+          ]
+        },
+        {
+          "title": "Independent reading",
+          "steps": [
+            "Read five decodable CCVC words; use pictures only after decoding."
+          ]
+        }
+      ],
+      "closure": "Revisit the initial consonant cluster.",
+      "remedial": "Model the two initial consonants closely and blend a simpler word first.",
+      "enrichment": "Read another decodable CCVC word from taught sounds.",
+      "materials": "Phoneme cards, word cards, pictures",
+      "assessment": "Record decoding of five words.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-048",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Copy and Space",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
+        "pdf_page": 53
+      },
+      "objective": "Copy familiar words correctly from left to right with regular spaces.",
+      "success_criteria": "Copy 4 of 5 modelled word pairs accurately with regular spacing.",
+      "set_induction": "Model copying two familiar words with a clear gap.",
+      "main_activities": [
+        {
+          "title": "Check the model",
+          "steps": [
+            "Identify letter order, baseline and spacing in each pair."
+          ]
+        },
+        {
+          "title": "Guided writing",
+          "steps": [
+            "Copy familiar word pairs using a spacing marker and compare with the model."
+          ]
+        },
+        {
+          "title": "Independent practice",
+          "steps": [
+            "Copy five familiar word pairs onto ruled lines."
+          ]
+        }
+      ],
+      "closure": "Check one word pair against the model.",
+      "remedial": "Use enlarged models and marked spaces.",
+      "enrichment": "Copy a familiar short three-word sequence.",
+      "materials": "Word cards, ruled paper, spacing marker, pencils",
+      "assessment": "Check accuracy, direction and spacing.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    }
+  ]
+}
