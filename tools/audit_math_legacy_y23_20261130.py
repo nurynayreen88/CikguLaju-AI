@@ -94,6 +94,48 @@ def normalize_activity(value):
     # physical print line. All numeric tokens and operators stay exact.
     return normalize_bbm(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", str(value or "")))
 
+def check_numbered_activities(text, detail):
+    """Require all three headings and each exact numbered step in sequence."""
+    if not detail or len(detail) != 6:
+        return False
+    expected=[]
+    for i,(heading,body) in enumerate(zip(detail[::2],detail[1::2]),1):
+        steps=[s.strip() for s in re.split(r'(?<=[.!?])\s+(?=[A-Z])|(?<=;)\s+(?=(?:[Gg]uru|[Mm]urid|[Ss]eorang|[Pp]asangan)\b)',body) if s.strip()]
+        if not steps or ' '.join(' '.join(steps).split())!=' '.join(body.split()):
+            return False
+        expected.append(f'Aktiviti {i} – {heading} '+ ' '.join(f'{j}. {step}' for j,step in enumerate(steps,1)))
+    actual=normalize_activity(text)
+    match=re.search(r'aktiviti utama\s*:?\s*(.*?)\s*penutup\b',actual)
+    return bool(match and match.group(1).strip()==normalize_activity(' '.join(expected)))
+
+def displayed_sp_has_code(text,code):
+    """Match roman subclauses within their own displayed parent SP only."""
+    folded=normalize_bbm(text)
+    match=re.search(r'standard pembelajaran\s*:?\s*(.*?)\s*objektif pembelajaran',folded)
+    if not match:return False
+    section=match.group(1)
+    roman=re.fullmatch(r'(\d+\.\d+\.\d+)\(([ivxl]+)\)',code,re.I)
+    if not roman:
+        return bool(re.search(r'(?<![\d.])'+re.escape(code)+r'(?![\d.])',section))
+    parent,number=roman.groups()
+    for part in re.finditer(r'(?<![\d.])'+re.escape(parent)+r'(?![\d.])(?P<body>.*?)(?=\b\d+\.\d+\.\d+\b|$)',section):
+        if re.search(r'\('+re.escape(number)+r'\)',part.group('body')):return True
+    return False
+
+def audit_layout_regressions():
+    d=['Kira','Guru tunjuk 316. Murid membaca; guru menyemak.', 'Latih','Pasangan kira 405. Tukar peranan.', 'Nilai','Murid jawab 731, 902. Guru semak.']
+    t='Aktiviti Utama\nAktiviti 1 – Kira\n1.\tGuru tunjuk 316.\n2. Murid membaca;\n3. guru menyemak.\nAktiviti 2 – Latih\n1. Pasangan kira 405.\n2. Tukar peranan.\nAktiviti 3 – Nilai\n1. Murid jawab 731, 902.\n2. Guru semak.\nPenutup'
+    assert check_numbered_activities(t,d)
+    assert not check_numbered_activities(t.replace('316','361'),d)
+    assert not check_numbered_activities(t.replace('2. Murid membaca;',''),d)
+    assert not check_numbered_activities(t.replace('3. guru','2. guru'),d)
+    s='Standard Pembelajaran\n1.1.1 Menamakan nombor: (i) Membaca. (ii) Menyebut.\n1.1.2 Menentukan nilai: (iii) Membanding.\nObjektif Pembelajaran'
+    assert displayed_sp_has_code(s,'1.1.1(i)') and displayed_sp_has_code(s,'1.1.1(ii)') and displayed_sp_has_code(s,'1.1.2(iii)')
+    assert not displayed_sp_has_code(s,'1.1.1(iii)') and not displayed_sp_has_code(s,'1.1.2(ii)')
+    assert not displayed_sp_has_code(s,'1.1.3')
+    print('NUMBERED_ACTIVITY_AND_COMPOUND_SP_REGRESSION_PASS',flush=True)
+
+
 def check_revised_bbm(text,expected):
     match=re.search(r"bahan bantu mengajar\s*:?\s*(.*?)\s*emk\s*/\s*nilai",normalize_bbm(text))
     return bool(match and match.group(1)==normalize_bbm(expected))
@@ -192,6 +234,7 @@ def check_telegram_selection(runtime, year, lesson, source, candidate, root, out
 
 
 def main():
+    audit_layout_regressions()
     p=argparse.ArgumentParser()
     p.add_argument("--year",type=int,choices=(2,),required=True)
     p.add_argument("--output",type=Path,required=True)
@@ -306,7 +349,7 @@ def main():
                     if teacher["reflection"].casefold() not in folded:
                         row["issues"].append(fmt+"_MANUAL_REFLECTION_CHANGED")
                     detail=candidate.Y2_DETAILED_ACTIVITIES.get(lesson)
-                    if detail and any(normalize_activity(part) not in normalize_activity(text) for part in detail):
+                    if detail and not check_numbered_activities(text,detail):
                         row["issues"].append(fmt+"_DETAILED_ACTIVITY_MISSING")
                     if fmt=="pdf" and detail:
                         support=candidate.Y2_NUMBER_SUPPORT[lesson]
@@ -352,11 +395,10 @@ def main():
                         mapping=next(m for m in mass_records if m["lesson_id"]==lesson)
                         stale_codes=parse_standard_codes(mapping["original_sp"])-parse_standard_codes(mapping["proposed_sp"])
                         for stale in sorted(stale_codes):
-                            if re.search(r"(?<![\d.])"+re.escape(stale).replace(r"\(",r"\s*\(")+r"(?![\d.])",folded):
+                            if displayed_sp_has_code(text,stale):
                                 row["issues"].append(fmt+"_STALE_SP_"+stale)
                     for code in sorted(expected_sp_codes):
-                        pattern=re.escape(code).replace(r"\(",r"\s*\(")
-                        if not re.search(r"(?<![\d.])"+pattern+r"(?![\d.])",folded):
+                        if not displayed_sp_has_code(text,code):
                             row["issues"].append(fmt+"_MISSING_SP_"+code)
                 except Exception as e:
                     row["issues"].append(fmt+":"+type(e).__name__+":"+str(e)[:180])
@@ -379,7 +421,7 @@ def main():
             if normalize_bbm(row["expected_manual_reflection"]) not in normalize_bbm(printed):
                 row["issues"].append("WORD_PRINT_MANUAL_REFLECTION_CHANGED")
             detail=candidate.Y2_DETAILED_ACTIVITIES.get(row["lesson_id"])
-            if detail and any(normalize_activity(part) not in normalize_activity(printed) for part in detail):
+            if detail and not check_numbered_activities(printed,detail):
                 row["issues"].append("WORD_PRINT_DETAILED_ACTIVITY_MISSING")
             if row["lesson_id"] in candidate.Y2_REFLECTION_TARGETS:
                 auto_print,auto_geometry=inspect((a.output/(row["stem"]+"_auto.pdf")).read_bytes(),"pdf")
