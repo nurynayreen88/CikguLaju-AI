@@ -1,0 +1,294 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Targeted phase review across both years; no full pedagogical approval. Original sources, PBD and timing unchanged. Revised print and delivery tests required.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L005",
+      "phase": "elaboration",
+      "original": "Bundarkan 357 268 kepada puluh, ratus dan ribu; rakan menyemak menggunakan garis nombor.",
+      "revised": "Pasangan bundarkan 357 268 kepada ribu, puluh ribu dan ratus ribu; seorang menanda titik tengah dan seorang menyemak pilihan.",
+      "reason": "Latihan sebelumnya tidak melatih ratus ribu, iaitu aras sasaran.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L038",
+      "phase": "elaboration",
+      "original": "Cari 175% daripada 24 dan terangkan nilai 100%.",
+      "revised": "Murid kira 175% daripada 24, kemudian tentukan 45 sebagai peratus daripada 36. Pasangan label 100% pada kedua-dua model.",
+      "reason": "Latih kedua-dua arah kuantiti dan peratus sebelum PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L049",
+      "phase": "explanation",
+      "original": "Guru jelaskan simpanan untuk kegunaan kemudian dan risiko untung atau rugi pelaburan; murid beri alasan pengelasan.",
+      "revised": "Guru jelaskan simpanan untuk kegunaan kemudian dan pelaburan untuk memperoleh pulangan dengan kemungkinan untung atau rugi; murid beri alasan bagi setiap pengelasan.",
+      "reason": "Selaras dengan evidens tujuan pelaburan yang diperincikan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L051",
+      "phase": "explanation",
+      "original": "Guru: Bina jadual dua tahun untuk simpanan rekaan RM200 pada 5% setahun. Label baki yang menjadi asas pada awal setiap tahun. Murid: Jelaskan beza antara mengekalkan RM200 dan menggunakan baki selepas faedah pertama.",
+      "revised": "Guru bina jadual dua tahun bagi RM400 pada kadar rekaan 5%. Murid banding asas tetap RM400 dengan asas RM420 pada tahun kedua serta kira kedua-dua baki.",
+      "reason": "Asingkan nombor contoh daripada PBD RM200 pada 5%.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L074",
+      "phase": "exploration",
+      "original": "Pasangan tukar 125 cm kepada 1.25 m dan 3/4 m kepada 0.75 m.",
+      "revised": "Pasangan tukar 145 cm kepada 1.45 m dan 1/2 m kepada 0.5 m, kemudian tandakan kedua-duanya pada model bar 5 m.",
+      "reason": "Asingkan kedua-dua nilai pengajaran daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L078",
+      "phase": "exploration",
+      "original": "Pasangan padankan 1/8 kg dengan 125 g dan bina model 3 1/8 kg.",
+      "revised": "Pasangan padankan 1/4 kg dengan 250 g dan bina model 2 3/4 kg daripada dua unit penuh dan tiga suku.",
+      "reason": "Asingkan 3 1/8 kg daripada penilaian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L078",
+      "phase": "explanation",
+      "original": "Guru jelaskan faktor 1 000 serta pemudahan 2 500/1 000; murid uji penukaran.",
+      "revised": "Guru jelaskan faktor 1 000 menggunakan 1 750/1 000 = 1 3/4; murid semak penukaran 0.825 kg kepada gram.",
+      "reason": "Elak menunjukkan jawapan 2 500 g daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L078",
+      "phase": "elaboration",
+      "original": "Tukar 2 3/4 kg kepada g, 0.608 kg kepada g dan 1 750 g kepada nombor bercampur kg.",
+      "revised": "Tukar 4 1/4 kg kepada g, 0.608 kg kepada g dan 3 750 g kepada nombor bercampur kg.",
+      "reason": "Latihan berlainan daripada contoh penerangan dan PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L086",
+      "phase": "exploration",
+      "original": "Pasangan bina 1 7/8 L dengan satu unit penuh dan tujuh bahagian 125 mL.",
+      "revised": "Pasangan bina 2 3/4 L dengan dua unit penuh dan tiga bahagian 250 mL menggunakan model jag.",
+      "reason": "Asingkan 1 7/8 L daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L086",
+      "phase": "explanation",
+      "original": "Guru tunjuk 625/1 000 dipermudah kepada 5/8 serta nilai perseribu L.",
+      "revised": "Guru tunjuk 375/1 000 dipermudah kepada 3/8 serta 0.375 L; murid nyatakan maksud tempat perseribu.",
+      "reason": "Elak memberi jawapan 625 mL dalam PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L086",
+      "phase": "elaboration",
+      "original": "Tukar 2 3/4 L kepada mL, 375 mL kepada pecahan L dan 3 026 mL kepada perpuluhan L.",
+      "revised": "Tukar 3 1/4 L kepada mL, 875 mL kepada pecahan L dan 3 026 mL kepada perpuluhan L.",
+      "reason": "Latihan menggunakan nilai baharu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L111",
+      "phase": "explanation",
+      "original": "Guru kaitkan 18 putih dengan faktor enam; murid ramal bilangan biru sebelum semakan.",
+      "revised": "Guru kaitkan 15 putih dengan faktor lima daripada nisbah 2:3; murid kira 10 biru dan jumlah 25 sebelum menyemak.",
+      "reason": "Asingkan 18 putih daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "phase": "engagement",
+      "original": "Papar carta pai perjalanan ke sekolah pada hlm. 251; murid baca tajuk dan petunjuk.",
+      "revised": "Papar carta pai rekaan perjalanan 60 murid dengan petunjuk bas, kereta dan berjalan kaki; murid baca tajuk serta petunjuk.",
+      "reason": "Carta pengajaran berasingan daripada carta penilaian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "phase": "exploration",
+      "original": "Pasangan jumlahkan sektor berlabel pada carta masa lapang hlm. 252.",
+      "revised": "Pasangan jumlahkan dua sektor berlabel 50% dan 30% pada carta rekaan 60 murid, kemudian tandakan sektor ketiga tanpa label.",
+      "reason": "Elak membincangkan carta jawapan halaman 252 terlebih dahulu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "phase": "explanation",
+      "original": "Guru tunjuk cara memperoleh sektor tanpa label daripada baki 100%; murid pilih operasi bagi bilangan daripada 80.",
+      "revised": "Guru tunjuk baki 100% − 50% − 30% = 20% dan cara memperoleh 12 daripada 60 murid; murid menerangkan operasi.",
+      "reason": "Asingkan contoh penyelesaian daripada angka penilaian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L114",
+      "phase": "exploration",
+      "original": "Pasangan guna jumlah 30 murid dan petunjuk carta buku pada hlm. 253 untuk membaca sektor.",
+      "revised": "Pasangan baca carta contoh jenis buku bagi 40 murid: cerita 50%, komik 25%, rujukan 25%; padankan sektor dengan petunjuk.",
+      "reason": "Contoh pengajaran tidak bergantung pada carta halaman yang belum diperiksa secara visual.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L114",
+      "phase": "explanation",
+      "original": "Guru: Buka carta pai jenis buku kegemaran pada hlm. 253. Tunjukkan cara menggunakan jumlah 30 murid untuk menyemak satu pecahan atau peratus pada carta. Murid: Gunakan tajuk dan petunjuk untuk mengenal pasti kategori serta bandingkan dua sektor.",
+      "revised": "Guru modelkan 50% daripada 40 = 20 dan 25% daripada 40 = 10; murid banding beza serta semak jumlah semua kategori.",
+      "reason": "Kekalkan pembacaan carta dan operasi sebelum PBD buku teks.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L005",
+      "phase": "exploration",
+      "original": "Pasangan padankan jalur 2/5 juta dan 3/4 juta dengan kad sebutan.",
+      "revised": "Pasangan padankan jalur 1/5 juta dan 7/8 juta dengan kad sebutan; baca satu sama lain.",
+      "reason": "Asingkan dua pecahan yang dinilai daripada contoh.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L016",
+      "phase": "exploration",
+      "original": "Pasangan cari faktor 49 dan 91 menggunakan jadual darab.",
+      "revised": "Pasangan cari faktor 25 dan 77 menggunakan jadual darab; tandakan faktor selain 1 dan nombor itu sendiri.",
+      "reason": "Elak memberi faktor 49 dan 91 yang dinilai.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L024",
+      "phase": "engagement",
+      "original": "Lorek empat daripada sepuluh lajur pada petak seratus.",
+      "revised": "Papar petak seratus berwarna satu persepuluh dan tiga persepuluh; murid ramal persilangan lorekan.",
+      "reason": "Asingkan model PBD 0.4 × 0.7.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L024",
+      "phase": "exploration",
+      "original": "Murid lorek tujuh daripada sepuluh baris dan kira petak bertindih.",
+      "revised": "Murid lorek tiga daripada sepuluh lajur dan lima daripada sepuluh baris pada petak seratus; kira petak bertindih.",
+      "reason": "Gunakan faktor yang berbeza daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L024",
+      "phase": "explanation",
+      "original": "Guru kaitkan 28 petak dengan 0.28; murid jelaskan nilai dua tempat perpuluhan.",
+      "revised": "Guru kaitkan 15 petak bertindih dengan 0.3 × 0.5 = 0.15; murid jelaskan bahawa darab dengan 0.5 menghasilkan separuh.",
+      "reason": "Asingkan hasil 0.28 dan 0.18 daripada penerangan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L034",
+      "phase": "explanation",
+      "original": "Guru jajarkan titik bagi 45.5% + 68%; murid tunjuk nilai perantaraan.",
+      "revised": "Guru jajarkan titik bagi 52.5% + 63%; murid tunjuk nilai perantaraan dan semak bahawa jumlah 115.5% melebihi 100%.",
+      "reason": "Asingkan soalan 45.5% + 68% daripada penerangan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L039",
+      "phase": "elaboration",
+      "original": "Cari 175% daripada 2.4 kg dengan menanda nilai 100%.",
+      "revised": "Cari 175% daripada 2.4 kg, kemudian nyatakan 4.5 L sebagai peratus daripada 3.0 L. Murid label asas bagi kedua-dua pengiraan.",
+      "reason": "Latih kedua-dua arah sebelum PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L045",
+      "phase": "explanation",
+      "original": "Guru: Lakar 200 buku sebagai 100%. Asingkan 25% yang dipinjam. Murid: Kira bilangan dipinjam dan semak jumlah baki.",
+      "revised": "Guru lakar 200 buku sebagai 100%, asingkan 25% dipinjam, kemudian tanda 1/3 daripada baki sebagai buku rujukan. Murid kira 150 dan 50 buku serta nyatakan dua asas yang berbeza.",
+      "reason": "Modelkan kedua-dua tahap, bukan baki sahaja.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L056",
+      "phase": "exploration",
+      "original": "Pasangan baca jadual skop rekaan yang meliputi rawatan kemalangan sahaja.",
+      "revised": "Pasangan baca jadual skim rekaan yang meliputi kebakaran rumah tetapi mengecualikan banjir; kenal pasti peristiwa yang layak dipertimbangkan.",
+      "reason": "Asingkan risiko rawatan kemalangan daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L058",
+      "phase": "elaboration",
+      "original": "Bincangkan contoh perlindungan kerosakan rumah akibat kebakaran serta situasi kerosakan yang dikecualikan.",
+      "revised": "Bincangkan contoh perlindungan rawatan kecederaan akibat kemalangan dan pengecualian kehilangan barang; terangkan bagaimana beban kos dapat dikurangkan.",
+      "reason": "Asingkan contoh kebakaran dan banjir daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L075",
+      "phase": "exploration",
+      "original": "Pasangan bahagi 450 mL kepada tiga meter dan bina jadual kadar seunit.",
+      "revised": "Pasangan bahagi 480 mL kepada tiga meter dan bina jadual kadar seunit bagi hos seragam.",
+      "reason": "Asingkan kadar 150 mL/m daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L075",
+      "phase": "explanation",
+      "original": "Guru tunjuk isi padu bagi lima meter menggunakan kadar 150 mL/m; murid tukar kepada liter.",
+      "revised": "Guru tunjuk isi padu lima meter menggunakan kadar 160 mL/m = 800 mL; murid tukar kepada 0.8 L.",
+      "reason": "Elak mendedahkan kadar PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L102",
+      "phase": "engagement",
+      "original": "Papar 2 L cat untuk 14 m²; murid ramal liputan 4 L.",
+      "revised": "Papar kad 2 L cat untuk 12 m²; murid ramal liputan 4 L pada kadar tetap.",
+      "reason": "Asingkan kadar 7 m²/L daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L102",
+      "phase": "exploration",
+      "original": "Pasangan bina jadual faktor skala dari 2 L kepada 6 L.",
+      "revised": "Pasangan bina jadual faktor skala dari 2 L kepada 6 L dengan liputan asal 12 m².",
+      "reason": "Contoh pengajaran pada kadar baharu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L102",
+      "phase": "explanation",
+      "original": "Guru tunjuk kedua-dua lajur didarab faktor sama; murid sahkan kadar 7 m²/L.",
+      "revised": "Guru tunjuk kedua-dua lajur didarab faktor sama; murid sahkan 36 m² bagi 6 L dan kadar 6 m²/L.",
+      "reason": "Elak memberi kadar penilaian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L102",
+      "phase": "elaboration",
+      "original": "Cari liputan 5 L dan liter bagi 56 m² pada kadar sama.",
+      "revised": "Cari liputan 5 L dan liter untuk 48 m² pada kadar 6 m²/L; semak kedua-dua lajur.",
+      "reason": "Latihan mengekalkan kadar contoh tetapi bukan nilai PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L104",
+      "phase": "exploration",
+      "original": "Pasangan tukar dua sela kepada 60 m dan cari kadar satu sela.",
+      "revised": "Pasangan tukar dua sela kepada 80 m dan cari kadar satu sela pada pelan contoh.",
+      "reason": "Asingkan skala PBD 30 m/sela.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L104",
+      "phase": "explanation",
+      "original": "Guru tunjuk jarak segmen dengan bilangan sela × 30 m; murid label pada grid.",
+      "revised": "Guru tunjuk jarak segmen daripada bilangan sela × 40 m; murid label pada grid dan jumlahkan dua segmen.",
+      "reason": "Gunakan skala contoh yang berbeza daripada PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L104",
+      "phase": "elaboration",
+      "original": "Kira laluan tiga sela mengufuk dan empat mencancang; semak jumlah tujuh sela.",
+      "revised": "Kira laluan tiga sela mengufuk dan empat mencancang pada skala 40 m/sela; semak jumlah tujuh sela.",
+      "reason": "Nyatakan skala latihan dengan jelas.",
+      "ready": false
+    }
+  ]
+}
