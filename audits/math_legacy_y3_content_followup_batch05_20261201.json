@@ -1,0 +1,161 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "GuruBesar_BukuTeks_Matematik_T3_SK_Jilid2.pdf, printed pp34–43,78–79,94–96,103–105; directly reopened exact pages (coordinate section reordered in PDF). Original objectives and activities verified from report.json artifact 15459595530, run 46590212939. Newly authored exercises aligned to textbook scope.",
+  "records": [
+    {
+      "lesson_id": "MT3-PDP-071",
+      "title": "Tambah Masa",
+      "sk": "5.4",
+      "sp": "5.4.1(i-v)",
+      "scope_reference": "Jilid 2, hlm. 34–35",
+      "expected_original_objective": "Pada akhir PdP, murid dapat menyelesaikan sekurang-kurangnya 4 daripada 5 pengiraan tambah melibatkan masa dengan unit yang betul.",
+      "objective": "Pada akhir PdP, murid dapat menambah dua atau tiga tempoh masa dalam jam, minit, saat, jam dan minit serta minit dan saat.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan unit tepat.",
+      "induction": "Guru tunjuk dua tempoh perjalanan, 18 dan 15 minit.",
+      "activities": [
+        "Guru modelkan 18+15 minit dan 3+2+1 jam; murid susun unit sama dalam lajur.",
+        "Pasangan jumlahkan 2 jam 45 minit dan 1 jam 35 minit; tukar 80 minit kepada 1 jam 20 minit. Semak dengan garis masa.",
+        "Murid kira 8+6 jam; 24+19 minit; 16+17+12 saat; 3 jam 25 minit+2 jam 50 minit; 4 minit 38 saat+2 minit 27 saat. Kunci 14 jam;43 minit;45 saat;6 jam 15 minit;7 minit 5 saat."
+      ],
+      "closure": "Murid terangkan pertukaran 60 saat atau 60 minit.",
+      "materials": "Kad tempoh, carta hubungan unit masa, garis masa",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-072",
+      "title": "Tolak Masa",
+      "sk": "5.5",
+      "sp": "5.5.1(i-v)",
+      "scope_reference": "Jilid 2, hlm. 36–37",
+      "expected_original_objective": "Pada akhir PdP, murid dapat menyelesaikan sekurang-kurangnya 4 daripada 5 pengiraan tolak melibatkan masa dengan unit yang betul.",
+      "objective": "Pada akhir PdP, murid dapat menolak tempoh masa bagi lima jenis unit termasuk pengumpulan semula jam kepada minit dan minit kepada saat.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan langkah dan unit tepat.",
+      "induction": "Guru banding tempoh dua kelas, 180 dan 300 minit.",
+      "activities": [
+        "Guru modelkan 300−180 minit dan 42−39 saat dengan model bar.",
+        "Pasangan kira 5 jam 10 minit−2 jam 45 minit menggunakan pertukaran 1 jam kepada 60 minit; ulang untuk minit dan saat.",
+        "Murid kira 76−28 jam; 83−46 minit; 70−12−19 saat; 4 jam 15 minit−1 jam 40 minit; 12 minit 10 saat−5 minit 35 saat. Kunci 48 jam;37 minit;39 saat;2 jam 35 minit;6 minit 35 saat."
+      ],
+      "closure": "Murid semak satu beza dengan tambah semula.",
+      "materials": "Model bar, carta unit masa, kad pengiraan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-073",
+      "title": "Tambah dan Tolak Masa",
+      "sk": "5.6",
+      "sp": "5.6.1(i-v)",
+      "scope_reference": "Jilid 2, hlm. 38–39",
+      "expected_original_objective": "Pada akhir PdP, murid dapat menyelesaikan sekurang-kurangnya 4 daripada 5 pengiraan tambah dan tolak masa dengan unit yang betul.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan operasi bergabung tambah dan tolak bagi jam, minit, saat, jam dan minit serta minit dan saat.",
+      "criteria": "Betul 4 daripada 5 ayat matematik mengikut turutan operasi.",
+      "induction": "Guru papar tempoh aktiviti bertambah dan berkurang.",
+      "activities": [
+        "Guru modelkan 7+6−4 jam dan 40−9+28 minit mengikut turutan.",
+        "Pasangan kira 5 jam+2 jam 5 minit−1 jam 30 minit; semak melalui garis masa dan pertukaran unit.",
+        "Murid kira 12+4−9 jam; 36+18−15 minit; 48−19+23 saat; 4 jam 45 minit+2 jam 20 minit−1 jam 30 minit; 8 minit 10 saat−2 minit 35 saat+3 minit 15 saat. Kunci 7 jam;39 minit;52 saat;5 jam 35 minit;8 minit 50 saat."
+      ],
+      "closure": "Murid jelaskan mengapa operasi dikira mengikut turutan.",
+      "materials": "Kad situasi, garis masa, carta unit",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-074",
+      "title": "Darab Masa",
+      "sk": "5.7",
+      "sp": "5.7.1(i-v)",
+      "scope_reference": "Jilid 2, hlm. 40–41",
+      "expected_original_objective": "Pada akhir PdP, murid dapat menyelesaikan sekurang-kurangnya 4 daripada 5 pengiraan darab melibatkan unit masa dengan langkah pengiraan yang betul.",
+      "objective": "Pada akhir PdP, murid dapat mendarab tempoh masa dalam lima jenis unit dengan nombor satu digit.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan unit dan pengumpulan semula yang betul.",
+      "induction": "Guru tunjuk jadual latihan 12 jam setiap minggu selama 4 minggu.",
+      "activities": [
+        "Guru modelkan 4×12 jam dan 6×53 minit menggunakan bentuk lazim dan tambah berulang.",
+        "Pasangan kira 3×2 jam 25 minit dan 4×7 minit 20 saat; tukar 60 minit atau saat apabila perlu.",
+        "Murid kira 3×24 jam; 8×17 minit; 6×125 saat; 2×4 jam 35 minit; 3×10 minit 25 saat. Kunci 72 jam;136 minit;750 saat;9 jam 10 minit;31 minit 15 saat."
+      ],
+      "closure": "Murid semak hasil darab dengan tambah berulang.",
+      "materials": "Jadual latihan rekaan, carta sifir, kad tempoh",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-075",
+      "title": "Bahagi Masa",
+      "sk": "5.8",
+      "sp": "5.8.1(i-v)",
+      "scope_reference": "Jilid 2, hlm. 42–43",
+      "expected_original_objective": "Pada akhir PdP, murid dapat menyelesaikan sekurang-kurangnya 4 daripada 5 pengiraan bahagi melibatkan unit masa dengan langkah yang betul.",
+      "objective": "Pada akhir PdP, murid dapat membahagi tempoh masa dalam jam, minit, saat, jam dan minit serta minit dan saat dengan nombor satu digit.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan unit tepat.",
+      "induction": "Guru agihkan tempoh 28 jam sama rata kepada dua minggu.",
+      "activities": [
+        "Guru modelkan 128 minit÷8 dan 364 saat÷7 melalui bahagi panjang; semak dengan darab.",
+        "Pasangan kira 5 jam 45 minit÷5 dan 56 minit 32 saat÷4; bincangkan pembahagian unit berpasangan.",
+        "Murid kira 84 jam÷7; 174 minit÷6; 265 saat÷5; 24 jam 57 minit÷3; 16 minit 8 saat÷8. Kunci 12 jam;29 minit;53 saat;8 jam 19 minit;2 minit 1 saat."
+      ],
+      "closure": "Murid semak satu hasil dengan darab pembahagi.",
+      "materials": "Kad tempoh, carta sifir, papan mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-094",
+      "title": "Bahagi Isi Padu Cecair",
+      "sk": "6.3",
+      "sp": "6.3.5",
+      "scope_reference": "Jilid 2, hlm. 78–79",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bahagi Isi Padu Cecair berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membahagi isi padu cecair dalam liter dan mililiter dengan nombor satu digit termasuk penukaran unit.",
+      "criteria": "Betul 4 daripada 5 pengiraan serta menulis unit jawapan yang diminta.",
+      "induction": "Guru agihkan 900 mL air sama banyak ke dalam dua bekas bersenggat.",
+      "activities": [
+        "Guru modelkan 24 L÷3 dan 1 L 20 mL÷6; tukar 1 020 mL sebelum bahagi.",
+        "Pasangan kira 7 L 500 mL÷5 dan 11 L÷8; semak jumlah isi padu melalui darab songsang.",
+        "Murid kira 36 L÷4;840 mL÷3;1 L 10 mL÷5 dalam mL;9 L 120 mL÷6 dalam L dan mL;6 L÷8 dalam mL. Kunci 9 L;280 mL;202 mL;1 L 520 mL;750 mL."
+      ],
+      "closure": "Murid jelaskan bila perlu menukar L kepada mL.",
+      "materials": "Bekas bersenggat, air, kad unit L/mL",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-102",
+      "title": "Selesaikan Masalah / Relaks Minda",
+      "sk": "7.1;7.2;7.3;7.4;7.5",
+      "sp": "7.1.1;7.1.2;7.2.1;7.3.1;7.4.1;7.5.1",
+      "scope_reference": "Jilid 2, hlm. 94–96",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah / Relaks Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah bentuk dengan mengenal ciri prisma, poligon sekata dan paksi simetri serta memberikan alasan.",
+      "criteria": "Betul 4 daripada 5 kad masalah dengan alasan ciri bentuk.",
+      "induction": "Guru tunjuk model kon, kuboid dan sfera.",
+      "activities": [
+        "Guru bimbing murid bina jadual senarai semak untuk memilih prisma; banding permukaan rata dan tapak sepadan.",
+        "Kumpulan tiga orang bermain padanan cip: pilih kad ciri, cari bentuk sepadan dan buktikan paksi simetri melalui lipatan.",
+        "Murid jawab: bentuk dua bucu lebih daripada pentagon; pilih kuboid atau kon sebagai prisma; bilangan paksi simetri segi empat sama; pilih heksagon sekata berbanding heksagon tidak sekata pada kad; terangkan ciri prisma segi tiga. Kunci heptagon; kuboid;4; sisi dan sudut sama; dua tapak segi tiga sepadan dan tiga muka sisi rata."
+      ],
+      "closure": "Murid jelaskan ciri yang digunakan untuk satu pilihan.",
+      "materials": "Model prisma dan bukan prisma, kad poligon, kertas lipat, cip",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-106",
+      "title": "Selesaikan Masalah Koordinat",
+      "sk": "8.2",
+      "sp": "8.2.1",
+      "scope_reference": "Jilid 2, hlm. 103–105",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah Koordinat berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah kedudukan objek dan tempat menggunakan grid berlajur huruf dan baris nombor.",
+      "criteria": "Betul 4 daripada 5 tugasan kedudukan dengan lajur dan baris tepat.",
+      "induction": "Guru paparkan grid 4×4 dengan lajur A–D dan baris 1–4.",
+      "activities": [
+        "Guru letakkan kad muzium di A3 dan taman di D2; murid baca lajur dahulu, diikuti baris.",
+        "Pasangan letak kad pakaian di A2,B4,C3,D2; pilih baju sukan di C3 berdasarkan situasi sukaneka dan nyatakan kedudukannya.",
+        "Guru sediakan grid rekaan: perpustakaan A1, kantin B3, dewan C2, pejabat D4, padang A4. Murid namakan lokasi B3 dan D4; tulis kedudukan dewan dan padang; pilih tempat meminjam buku dan kedudukan. Kunci kantin,pejabat,C2,A4,perpustakaan A1."
+      ],
+      "closure": "Murid terangkan turutan membaca lajur dan baris.",
+      "materials": "Grid besar, kad tempat, kad pakaian, penanda",
+      "ready": false
+    }
+  ],
+  "notes": "Do not change original SK/SP codes. 102 is a cumulative geometry review; selected codes preserved. Five time lessons retain measurable scope and replace generic activity text. No RPT edits, no deployment."
+}
