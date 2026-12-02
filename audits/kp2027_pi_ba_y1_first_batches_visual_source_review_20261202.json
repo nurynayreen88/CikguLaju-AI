@@ -1,0 +1,92 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "review": "Visual comparison of original PDF pages downloaded from Drive; no OCR",
+  "sources": [
+    {
+      "subject": "Pendidikan Islam",
+      "drive_id": "1yg9-rpiePVdNP4N5McTSSA9HuywDkdPe",
+      "sha256": "cf8c5ad9586e912b3d264207aefe04f715432f1808c057ca1b02c7a37a3a8315",
+      "pages": [
+        {
+          "pdf": 31,
+          "printed": 19,
+          "sp": [
+            "1.1.1",
+            "1.1.2"
+          ],
+          "note": "Identify then pronounce accurately; teacher teaches recitation with tajwid, not abstract tajwid rules."
+        },
+        {
+          "pdf": 39,
+          "printed": 27,
+          "sp": [
+            "2.1.1"
+          ],
+          "note": "Hadith from Muslim on spreading salam; teacher should also explain situations with non-Muslims."
+        },
+        {
+          "pdf": 43,
+          "printed": 31,
+          "sp": [
+            "3.1.1",
+            "3.1.2"
+          ],
+          "note": "Meaning, explanation, effect and appropriate action; basic fardu ain assessment."
+        },
+        {
+          "pdf": 67,
+          "printed": 55,
+          "sp": [
+            "7.1.1"
+          ],
+          "note": "Introduce all 37 Jawi letters first; then focus on letters used for Malay spelling."
+        }
+      ],
+      "candidate_scope": "001–024",
+      "remaining": "Check all 37 letters in the teaching sequence, exact Jawi orthography and glyphs, full Jawi rendering and print QA."
+    },
+    {
+      "subject": "Bahasa Arab",
+      "drive_id": "1xlGhXJmorAOKLiZU20F9o24BLaYLWxJX",
+      "sha256": "2bb62a0989e58376552a973eab9dbf3b257151c41cd167e80dce751cd2138f14",
+      "pages": [
+        {
+          "pdf": 31,
+          "printed": 19,
+          "sp": [
+            "1.1.1"
+          ],
+          "note": "Listen to analogous sounds and imitate; example ambulance sound associated with ن."
+        },
+        {
+          "pdf": 37,
+          "printed": 25,
+          "sp": [
+            "2.1.1"
+          ],
+          "note": "Produce analogous sounds correctly via identification, discrimination and presentation."
+        },
+        {
+          "pdf": 43,
+          "printed": 31,
+          "sp": [
+            "3.1.1"
+          ],
+          "note": "Read target letters in words correctly."
+        },
+        {
+          "pdf": 47,
+          "printed": 35,
+          "sp": [
+            "4.1.1"
+          ],
+          "note": "Imitate drawing letter forms, correct grip and movement direction."
+        }
+      ],
+      "candidate_scope": "001–012",
+      "remaining": "Confirm phonetic exemplars, actual word cards, full Arabic wording and RTL print."
+    }
+  ],
+  "production_changed": false
+}
