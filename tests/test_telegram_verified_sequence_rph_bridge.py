@@ -31,6 +31,9 @@ class NativeMathScienceTests(unittest.TestCase):
         self.runtime=Mock()
         self.runtime.CIKGULAJU_DB_V2600_ACTIVE=True
         self.runtime._sm2542_rows.return_value=rows()
+        # Optional Year 2 RPH-only reader is absent when release is OFF.
+        # Mock would otherwise fabricate a callable for any attribute.
+        self.runtime._math_sk_y2_rph_rows=None
         self.runtime._sm2542_unique_units.return_value=[("1.0","Nombor Bulat")]
         def commit(state,mapped):
             state["sp_code"]=mapped[0]["sp_code"]
@@ -54,6 +57,18 @@ class NativeMathScienceTests(unittest.TestCase):
         self.assertEqual(state["pdp_title"],"Tambah dengan mengumpul semula")
         self.assertEqual(state["rph_students"],"32")
         self.assertEqual(state["rph_date"],"06/11/2026")
+
+    def test_year2_rph_overlay_does_not_change_worksheet_source(self):
+        original=rows()
+        corrected=[{**original[0], "sp_code":"2.1.2"}]
+        self.runtime._math_sk_y2_rph_rows=Mock(return_value=corrected)
+        actual,_=_source(self.runtime,2,"MATH")
+        self.assertEqual(actual,corrected)
+        self.runtime._math_sk_y2_rph_rows.assert_called_once_with("Tahun 2","Matematik")
+        self.runtime._sm2542_rows.assert_not_called()
+        worksheet,_=_source(self.runtime,2,"MATH",for_rph=False)
+        self.assertEqual(worksheet,original)
+        self.runtime._sm2542_rows.assert_called_once_with("Tahun 2","Matematik")
 
     def test_wrong_unit_or_pdp_is_rejected(self):
         for unit, pdp in (("u"+"0"*24,"M2-PDP-007"),
