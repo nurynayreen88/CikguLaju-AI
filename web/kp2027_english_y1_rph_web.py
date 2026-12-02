@@ -15,9 +15,13 @@ from web_v1_sessions import verify_session_ticket
 from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_ENABLED"
-APPROVED = frozenset((1, 2, 3, 4))
+BATCH02_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH02_ENABLED"
+APPROVED = frozenset(range(1, 9))
+
+def released(number):
+    return number in APPROVED and (number <= 4 or os.getenv(BATCH02_FLAG) == "1")
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "4515416881bf3bf046b01220cb29bf14187a4a64"
+SOURCE_BLOB = "3bb4605ba20150aafd5f920d9b5c7534ac685454"
 MAPPING_BLOB = "d1f249afcbea90febbbf17fe398bac27e115e111"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -43,7 +47,7 @@ def inventory():
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["text"] != s["content_topic"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(mapping["calendar"][g][0]["standards"][n-1] != sp for g in ("A","B"))):
+                or any(mapping["calendar"][g][(n-1)//4]["standards"][(n-1)%4] != sp for g in ("A","B"))):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
@@ -83,7 +87,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
             log.info("KP2027_ENGLISH_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 4 samples; synthetic only")
+        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 8 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_ENGLISH_Y1_PILOT_PENDING %s",type(exc).__name__)
 
@@ -121,7 +125,7 @@ def create_blueprint():
             return error("RPH Bahasa Inggeris KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
         _,_,denied=account_for_request()
         if denied is not None:return denied
-        try: rows=inventory()
+        try: rows={n:row for n,row in inventory().items() if released(n)}
         except (ValueError,KeyError,OSError):
             return error("Sumber RPH belum tersedia.",503,"INVENTORY_UNAVAILABLE")
         return jsonify({"lessons":sorted(rows),"items":[{"no":n,"unit":row["content_standard"]["text"],
@@ -141,7 +145,7 @@ def create_blueprint():
                 or set(payload)-{"lesson","format"}-EXTRA_FIELDS):
             return error("Pilihan RPH tidak sah.",400,"INVALID_SELECTION")
         number,fmt=payload["lesson"],payload["format"]
-        if type(number) is not int or number not in APPROVED or not isinstance(fmt,str) or fmt not in FMTS:
+        if type(number) is not int or not released(number) or not isinstance(fmt,str) or fmt not in FMTS:
             return error("PdP belum tersedia.",404,"LESSON_NOT_AVAILABLE")
         config,account,denied=account_for_request()
         if denied is not None:return denied
