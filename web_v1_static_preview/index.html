@@ -2143,7 +2143,7 @@ const kp2027PilotGroup=document.getElementById("kp2027-pilot-group");
 const kp2027PilotActions=document.getElementById("kp2027-pilot-downloads");
 const kp2027PilotStatus=document.getElementById("kp2027-pilot-status");
 const kp2027PilotButtons=[document.getElementById("kp2027-pilot-word"),document.getElementById("kp2027-pilot-pdf")];
-const kp2027PilotRoutes={MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral"};
+const kp2027PilotRoutes={MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab"};
 let kp2027PilotEpoch=0,kp2027PilotInventory=null,kp2027PilotBusy=false;
 // Match the 2027 school calendar: Kedah, Kelantan and Terengganu are A.
 function kp2027GroupForState(value){
@@ -2559,7 +2559,8 @@ year.addEventListener("change",async()=>{
    {value:"BM_SK_KP2027",label:"Bahasa Melayu SK (KP2027)"},
    {value:"PJ_KP2027",label:"Pendidikan Jasmani (KP2027)"},
    {value:"ENGLISH_SK_KP2027",label:"Bahasa Inggeris SK (KP2027)"},
-   {value:"MORAL_KP2027",label:"Pendidikan Moral (KP2027)"}
+   {value:"MORAL_KP2027",label:"Pendidikan Moral (KP2027)"},
+   {value:"ARABIC_KP2027",label:"Bahasa Arab (KP2027)"}
   ],"Pilih Subjek");
   showStep(subject,true);
   updateSelectionHelp("Pilih subjek. Download Word/PDF hanya untuk Lesson yang telah diluluskan.");
@@ -2634,6 +2635,10 @@ subject.addEventListener("change",async()=>{
        !kp2027ValidEntries(data.items.B,data.groups.B,63))
      throw Error("Padanan PdP Pendidikan Jasmani belum dapat disahkan.");
     inventory={groups:data.groups,items:data.items};
+   }else if(code==="ARABIC_KP2027"){
+    if(!kp2027ValidList(data.lessons,113)||!kp2027ValidEntries(data.items,data.lessons,113))
+     throw Error("Padanan PdP Bahasa Arab belum dapat disahkan.");
+    inventory={lessons:data.lessons,items:data.items};
    }else if(code==="MORAL_KP2027"){
     if(!kp2027ValidList(data.lessons,113)||!kp2027ValidEntries(data.items,data.lessons,113))
      throw Error("Padanan PdP Pendidikan Moral belum dapat disahkan.");
@@ -2841,11 +2846,11 @@ async function kp2027DownloadVariant(format,variant){
   }
   const documentBlob=await response.blob();
   if(format==="word"&&revision===kp2027PilotEpoch){
-   const labels={MATH_KP2027:"Matematik SK",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",MORAL_KP2027:"Pendidikan Moral"};
+   const labels={MATH_KP2027:"Matematik SK",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",MORAL_KP2027:"Pendidikan Moral",ARABIC_KP2027:"Bahasa Arab"};
    offerErphDownloadedWord(documentBlob,{teaching_date:teacherPayload.teacher_date,class_name:teacherPayload.teacher_class,subject_name:labels[code],start_time:teacherPayload.teacher_start,end_time:teacherPayload.teacher_end,rph_format:variant==="5p"?"5p":"biasa"},status);
   }
   const ext=format==="pdf"?"pdf":"docx";
-  const stem=code==="MATH_KP2027"?"MATH_T1":code==="BM_SK_KP2027"?"BM_SK_T1_"+group:code==="PJ_KP2027"?"PJ_T1_"+group:code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="MORAL_KP2027"?"MORAL_T1":"ALAM_T1";
+  const stem=code==="MATH_KP2027"?"MATH_T1":code==="BM_SK_KP2027"?"BM_SK_T1_"+group:code==="PJ_KP2027"?"PJ_T1_"+group:code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="MORAL_KP2027"?"MORAL_T1":code==="ARABIC_KP2027"?"ARABIC_T1":"ALAM_T1";
   const fileName="CIKGULAJU_KP2027_"+stem+"_PDP"+String(value).padStart(3,"0")+(alam5p||payload.rph_variant==="5p"?"_5P":payload.rph_variant==="V2_DARAT"?"_AKUATIK_V2":"")+"."+ext;
   const fileUrl=URL.createObjectURL(documentBlob),anchor=document.createElement("a");
   anchor.href=fileUrl;anchor.download=fileName;anchor.click();
