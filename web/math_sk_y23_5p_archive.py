@@ -147,3 +147,50 @@ def check_production():
         logger.info("MATH_SK_Y23_5P_NATIVE_IDENTITY_VERIFIED 4 samples")
     except Exception as exc:
         logger.warning("MATH_SK_Y23_5P_NATIVE_IDENTITY_PENDING %s",type(exc).__name__)
+
+
+def check_pilot_conversion():
+    """Internal synthetic preflight, independent of the customer release flag.
+
+    Uses the existing immutable masters and the same personalization/converter
+    path as delivery. Does not invoke a download route, consume quota or alter
+    approved IDs. The service stays fail-closed on any exception.
+    """
+    import logging
+    from docx import Document
+    import fitz
+    logger=logging.getLogger("gunicorn.error")
+    teacher={"teacher_class":"2 QA", "teacher_date":"2027-02-01",
+             "teacher_start":"08:00", "teacher_end":"09:00",
+             "teacher_students":"29", "reflection_mode":"manual",
+             "reflection":"Semakan sintetik RPH."}
+    try:
+        rows=inventory()
+        rpt_word_master_remote.warmup()
+        for lesson in ("MT2-PDP-001","MT2-PDP-010"):
+            if lesson not in APPROVED:
+                raise ValueError("Pilot approval missing")
+            row=rows[lesson]
+            check_native_identity(row)
+            word=personalized_word(locked_file(row,"word"),teacher)
+            doc=Document(BytesIO(word))
+            fields=doc.tables[0].cell(0,0).text
+            for value in ("2 QA","01/02/2027","08:00","09:00","29"):
+                if value not in fields:
+                    raise ValueError("Personalized field missing")
+            if teacher["reflection"] not in doc.tables[0].rows[-1].cells[1].text:
+                raise ValueError("Personalized reflection missing")
+            pdf=rpt_word_master_remote.convert(word,1)
+            with fitz.open(stream=pdf,filetype="pdf") as parsed:
+                if len(parsed)!=1:
+                    raise ValueError("Pilot pagination mismatch")
+                text=" ".join(parsed[0].get_text().split())
+                for value in ("2 QA","01/02/2027","08:00","09:00","29",teacher["reflection"]):
+                    if value not in text:
+                        raise ValueError("Converted field missing")
+            logger.info("MATH_SK_Y2_5P_PILOT_CONVERTER_PASS %s",lesson)
+        logger.info("MATH_SK_Y2_5P_PILOT_CONVERTER_VERIFIED 2 samples; synthetic only")
+        return True
+    except Exception as exc:
+        logger.warning("MATH_SK_Y2_5P_PILOT_CONVERTER_PENDING %s",type(exc).__name__)
+        return False

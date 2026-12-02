@@ -403,3 +403,5 @@ Thread(target=check_math_upper_archive, name="math-upper-master", daemon=True).s
 # Verify the private 5P archive without activating it or charging any quota.
 from web.math_sk_y23_5p_archive import check_production as check_math_y23_5p
 Thread(target=check_math_y23_5p, name="math-y23-5p-archive", daemon=True).start()
+from web.math_sk_y23_5p_archive import check_pilot_conversion as check_math_y2_5p_conversion
+Thread(target=check_math_y2_5p_conversion, name="math-y2-5p-converter-probe", daemon=True).start()

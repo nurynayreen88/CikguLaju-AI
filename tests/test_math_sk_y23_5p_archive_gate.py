@@ -26,4 +26,11 @@ class Gate(unittest.TestCase):
             archive.check_production()
             self.assertEqual(identity.call_count,4)
             self.assertEqual(archive.APPROVED,before)
+    def test_converter_probe_failure_does_not_open_gate(self):
+        before=archive.APPROVED
+        with patch.dict(os.environ,{archive.FLAG:"0"}),patch.object(archive,"inventory",return_value={}),patch.object(archive.rpt_word_master_remote,"warmup",side_effect=RuntimeError("unavailable")),patch.object(archive,"locked_file") as locked:
+            self.assertFalse(archive.check_pilot_conversion())
+            locked.assert_not_called()
+            self.assertFalse(any(archive.is_released(2,k) for k in before))
+        self.assertEqual(archive.APPROVED,before)
 if __name__=="__main__":unittest.main()
