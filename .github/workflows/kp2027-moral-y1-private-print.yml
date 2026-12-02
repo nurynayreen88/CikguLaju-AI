@@ -2,7 +2,7 @@ name: KP2027 Moral Y1 private print QA
 on:
   pull_request:
     paths:
-      - 'audits/kp2027_pendidikan_moral_y1_rph_batch*_20261202.json'
+      - 'audits/kp2027_pendidikan_moral_y1_rph_batch*_202612*.json'
       - 'tools/build_kp2027_moral_y1_rph_candidates.py'
       - '.github/workflows/kp2027-moral-y1-private-print.yml'
   workflow_dispatch:
@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {start: 25, end: 36}
+          - {start: 37, end: 48}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
