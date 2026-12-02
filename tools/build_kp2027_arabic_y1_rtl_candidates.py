@@ -18,10 +18,12 @@ def digits(s):
     return str(s).translate(DIGITS)
 
 def load():
-    src=json.loads((AUDITS/"kp2027_bahasa_arab_y1_rph_rtl_batch01_20261202.json").read_text())
     mapping=json.loads((AUDITS/"kp2027_rpt_t1_bahasa_arab_20261130.json").read_text())
-    rows=src["records"]
-    if src["ready"] is not False or len(rows)!=4:raise ValueError("Invalid private scope")
+    rows=[]
+    for batch in (1,2):
+        src=json.loads((AUDITS/f"kp2027_bahasa_arab_y1_rph_rtl_batch{batch:02d}_20261202.json").read_text())
+        if src["ready"] is not False or len(src["records"])!=4:raise ValueError("Invalid private scope")
+        rows.extend(src["records"])
     for i,row in enumerate(rows):
         sp=row["learning_standard"]["code"]
         if row["ready"] is not False or row["status"]!="QA_HOLD" or row["id"]!=f"BA-KP2027-Y1-CAND-{i+1:03d}" or any(mapping["calendar"][g][i//3]["standards"][i%3]!=sp for g in ("A","B")) or row["learning_standard"]["text"]!=mapping["standards"][sp]["statement"]:
@@ -88,10 +90,11 @@ def render(row,path):
 
 def main():
     import argparse,fitz
-    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=8);a=p.parse_args()
+    if not 1<=a.start<=a.end<=8:raise ValueError("Invalid range")
     out=a.output.resolve();word=out/"Word";pdf=out/"PDF";preview=out/"Previews"
     for folder in (word,pdf,preview):folder.mkdir(parents=True,exist_ok=True)
-    rows=load()
+    rows=load()[a.start-1:a.end]
     for row in rows:render(row,word/(row["id"]+".docx"))
     with tempfile.TemporaryDirectory() as tmp:
         subprocess.run(["libreoffice","-env:UserInstallation="+Path(tmp).as_uri(),"--headless","--convert-to","pdf","--outdir",str(pdf),*map(str,word.glob("*.docx"))],check=True,timeout=180)
