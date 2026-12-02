@@ -90,5 +90,66 @@ class ReleaseGuardTests(unittest.TestCase):
                 self.assertIs(getattr(runtime,name),value)
             self.assertEqual(db.read_bytes(),b"")
 
+class ConverterGuardTests(unittest.TestCase):
+    def test_remote_opt_in_and_exact_word_payload(self):
+        from web import math_legacy_y23_premium_header as header
+        from web import rpt_word_master_remote as remote
+        from unittest.mock import MagicMock
+        fake_fitz=MagicMock()
+        fake_fitz.open.return_value.__enter__.return_value=[
+            SimpleNamespace(rect=SimpleNamespace(width=595.28,height=841.89))]
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/"lesson.docx"
+            path.write_bytes(b"exact synthetic Word")
+            with patch("shutil.which",return_value=None), patch.dict("sys.modules",{"fitz":fake_fitz}), patch.object(remote,"convert",return_value=b"synthetic PDF") as convert:
+                with patch.dict("os.environ",{"CIKGULAJU_MATH_Y2_REMOTE_CONVERTER":"0"}):
+                    with self.assertRaisesRegex(RuntimeError,"unavailable"):
+                        header.word_to_pdf(path)
+                convert.assert_not_called()
+                with patch.dict("os.environ",{"CIKGULAJU_MATH_Y2_REMOTE_CONVERTER":"1"}):
+                    with patch.object(remote,"configured",return_value=False):
+                        with self.assertRaisesRegex(RuntimeError,"not configured"):
+                            header.word_to_pdf(path)
+                    convert.assert_not_called()
+                    with patch.object(remote,"configured",return_value=True):
+                        output=Path(header.word_to_pdf(path))
+                        convert.assert_called_once_with(b"exact synthetic Word",1,timeout=90)
+                        self.assertEqual(output.read_bytes(),b"synthetic PDF")
+                        output.unlink()
+                        fake_fitz.open.return_value.__enter__.return_value=[]
+                        with self.assertRaisesRegex(ValueError,"geometry"):
+                            header.word_to_pdf(path)
+                        self.assertFalse(output.exists())
+                        convert.side_effect=RuntimeError("synthetic conversion error")
+                        with self.assertRaisesRegex(RuntimeError,"synthetic conversion error"):
+                            header.word_to_pdf(path)
+                        self.assertFalse(output.exists())
+                        self.assertFalse(path.with_suffix(".pdf.tmp").exists())
+
+    def test_scope_and_cleanup_without_native_pdf_fallback(self):
+        from web import math_legacy_y23_premium_header as header
+        from unittest.mock import Mock
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/"lesson.docx"
+            def writer(*args):
+                path.write_bytes(b"synthetic Word")
+                return str(path)
+            runtime=SimpleNamespace(create_word_file=Mock(side_effect=writer),
+                                    create_pdf_file=Mock(return_value="legacy"))
+            original_pdf=runtime.create_pdf_file
+            state={"task":"rph","subject":"Matematik","year":"Tahun 2",
+                   "pdp_sequence_code":"MT2-PDP-001"}
+            with patch.object(header,"emphasize_word_header",side_effect=lambda raw:raw), patch.object(header,"word_to_pdf",side_effect=RuntimeError("synthetic fail")) as converter:
+                header.install_private_header(runtime,private_qa=True)
+                with self.assertRaisesRegex(RuntimeError,"synthetic fail"):
+                    runtime.create_pdf_file(state,"",123)
+                self.assertFalse(path.exists())
+                converter.assert_called_once_with(str(path))
+                original_pdf.assert_not_called()
+                for changes in ({"year":"Tahun 3"},{"subject":"Sains"},{"task":"worksheet"},
+                                {"pdp_sequence_code":"MT2-PDP-112"}):
+                    self.assertEqual(runtime.create_pdf_file({**state,**changes},"",123),"legacy")
+                self.assertEqual(original_pdf.call_count,4)
+
 if __name__=="__main__":
     unittest.main()
