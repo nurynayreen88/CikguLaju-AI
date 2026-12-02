@@ -18,6 +18,59 @@ EXPECTED={"year2":111,"year2_revisions":109,"source_mappings":5}
 HOOKS=("_math_sk_y2_rph_rows","_rph_rows","_dedup_standard_lines_v25216",
        "create_word_file","create_pdf_file")
 
+def batch_lesson_ids(manifest):
+    """Cumulative ordered release: 10 lessons at a time, final lesson 111."""
+    ids=manifest.get("approved_lesson_ids")
+    if not isinstance(ids,list) or len(ids) not in (*range(10,111,10),111):
+        raise ValueError("Math legacy approved batch size invalid")
+    expected=[f"MT2-PDP-{n:03d}" for n in range(1,len(ids)+1)]
+    if ids!=expected:
+        raise ValueError("Math legacy approved batch IDs invalid")
+    return frozenset(ids)
+
+def restrict_installed_hooks(runtime, original, allowed):
+    """Route only approved RPH lessons to the candidate, thread-safe.
+    Keep original writers and reader rows for the remaining lessons.
+    """
+    from contextvars import ContextVar
+    from functools import wraps
+    active=ContextVar("math_y2_approved_batch",default=False)
+    installed={name:getattr(runtime,name) for name in HOOKS}
+    def selected(state):
+        return (state.get("task")=="rph" and state.get("year")=="Tahun 2"
+                and state.get("subject")=="Matematik"
+                and state.get("pdp_sequence_code") in allowed)
+    def dispatch(name):
+        def scoped(state,*args,**kwargs):
+            if not selected(state):
+                token=active.set(False)
+                try:
+                    return original[name](state,*args,**kwargs)
+                finally:
+                    active.reset(token)
+            token=active.set(True)
+            try:
+                return installed[name](state,*args,**kwargs)
+            finally:
+                active.reset(token)
+        return scoped
+    def reader(year,subject,*args,**kwargs):
+        previous=original["_math_sk_y2_rph_rows"] or runtime._sm2542_rows
+        before=previous(year,subject,*args,**kwargs)
+        if (year,subject)!=("Tahun 2","Matematik"):
+            return before
+        after=installed["_math_sk_y2_rph_rows"](year,subject,*args,**kwargs)
+        if len(before)!=len(after) or any(a.get("pdp_sequence_code")!=b.get("pdp_sequence_code") for a,b in zip(before,after)):
+            raise ValueError("Math legacy batch catalogue identity changed")
+        return [b if a.get("pdp_sequence_code") in allowed else a for a,b in zip(before,after)]
+    def dedup(value):
+        return (installed["_dedup_standard_lines_v25216"] if active.get()
+                else original["_dedup_standard_lines_v25216"])(value)
+    runtime._math_sk_y2_rph_rows=reader
+    runtime._dedup_standard_lines_v25216=dedup
+    for name in ("_rph_rows","create_word_file","create_pdf_file"):
+        setattr(runtime,name,dispatch(name))
+
 def reviewed_manifest(root, env):
     path=root/MANIFEST
     data=path.read_bytes()
@@ -30,6 +83,7 @@ def reviewed_manifest(root, env):
         raise ValueError("Math legacy release conditions incomplete")
     if m.get("combined_evidence",{}).get("status")!="PASS" or m.get("header_evidence",{}).get("status")!="PASS":
         raise ValueError("Math legacy QA evidence incomplete")
+    batch_lesson_ids(m)
     blobs=m.get("candidate_git_blobs",{})
     expected_paths={
         "audits/math_legacy_y23_dskp_descriptions_20261201.json",
@@ -75,7 +129,8 @@ def install(runtime, *, root=None, environ=None):
     if not __debug__:
         raise RuntimeError("Math legacy identity assertions must be active")
     root=Path(root or Path(__file__).resolve().parents[1])
-    reviewed_manifest(root,env)
+    manifest=reviewed_manifest(root,env)
+    allowed=batch_lesson_ids(manifest)
     if getattr(runtime,"CIKGULAJU_DB_V2600_ACTIVE",False) is not True:
         raise ValueError("Math legacy master DB unavailable")
     path=Path(runtime.DB_PATH)
@@ -87,6 +142,7 @@ def install(runtime, *, root=None, environ=None):
     try:
         install_year2_candidate(runtime,root,path)
         install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input)
+        restrict_installed_hooks(runtime,original,allowed)
     except Exception:
         for name,fn in original.items():
             setattr(runtime,name,fn)

@@ -48,6 +48,7 @@ class ReleaseGuardTests(unittest.TestCase):
             shutil.copyfile(source/name,target)
         manifest["status"]="APPROVED_FOR_RELEASE"
         manifest["ready"]=True
+        manifest["approved_lesson_ids"]=[f"MT2-PDP-{n:03d}" for n in range(1,11)]
         manifest["release_conditions"]={k:True for k in release.CONDITIONS}
         manifest["combined_evidence"]={"status":"PASS"}
         manifest["header_evidence"]={"status":"PASS"}
@@ -89,6 +90,37 @@ class ReleaseGuardTests(unittest.TestCase):
             for name,value in originals.items():
                 self.assertIs(getattr(runtime,name),value)
             self.assertEqual(db.read_bytes(),b"")
+
+    def test_batch_scope_and_original_fallback(self):
+        allowed=release.batch_lesson_ids({"approved_lesson_ids":[f"MT2-PDP-{n:03d}" for n in range(1,11)]})
+        for ids in ([],["MT2-PDP-001"]*10,[f"MT2-PDP-{n:03d}" for n in range(2,12)]):
+            with self.assertRaises(ValueError):
+                release.batch_lesson_ids({"approved_lesson_ids":ids})
+        before=[{"pdp_sequence_code":f"MT2-PDP-{n:03d}","version":"old"} for n in range(1,112)]
+        after=[{**r,"version":"new"} for r in before]
+        runtime=SimpleNamespace()
+        def writer(tag):
+            return lambda state,*a,**kw: (tag,runtime._dedup_standard_lines_v25216("text"))
+        original={"_math_sk_y2_rph_rows":lambda *a,**kw: before,
+                  "_dedup_standard_lines_v25216":lambda value:"old:"+value,
+                  "_rph_rows":writer("old-rows"),"create_word_file":writer("old-word"),
+                  "create_pdf_file":writer("old-pdf")}
+        installed={"_math_sk_y2_rph_rows":lambda *a,**kw: after,
+                   "_dedup_standard_lines_v25216":lambda value:"new:"+value,
+                   "_rph_rows":writer("new-rows"),"create_word_file":writer("new-word"),
+                   "create_pdf_file":writer("new-pdf")}
+        for key,value in installed.items():setattr(runtime,key,value)
+        release.restrict_installed_hooks(runtime,original,allowed)
+        rows=runtime._math_sk_y2_rph_rows("Tahun 2","Matematik")
+        self.assertEqual(rows,after[:10]+before[10:])
+        self.assertEqual(runtime._math_sk_y2_rph_rows("Tahun 3","Matematik"),before)
+        base={"task":"rph","year":"Tahun 2","subject":"Matematik","pdp_sequence_code":"MT2-PDP-010"}
+        for name,suffix in (("_rph_rows","rows"),("create_word_file","word"),("create_pdf_file","pdf")):
+            fn=getattr(runtime,name)
+            self.assertEqual(fn(base),("new-"+suffix,"new:text"))
+            for changes in ({"pdp_sequence_code":"MT2-PDP-011"},{"year":"Tahun 3"},{"subject":"Sains"},{"task":"worksheet"}):
+                self.assertEqual(fn({**base,**changes}),("old-"+suffix,"old:text"))
+        self.assertEqual(runtime._dedup_standard_lines_v25216("text"),"old:text")
 
 class ConverterGuardTests(unittest.TestCase):
     def test_remote_opt_in_and_exact_word_payload(self):

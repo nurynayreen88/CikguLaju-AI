@@ -17,20 +17,18 @@
   },
   "combined_evidence": {
     "status": "PASS",
-    "candidate_head": "5c1655648cf66f26dcfe6e6df43bfbb3b8fbd7f7",
-    "run_id": 46627126041,
+    "candidate_head": "bf5f6b19a358fc0b36a27e8047ed3304eccb05c4",
+    "run_id": 46801809523,
     "year2_per_native_version": "111/111",
     "jobs": [
-      142571704899,
-      142571705391
+      143189859997,
+      143189860442
     ],
     "artifacts": [
-      15477546033,
-      15476925603
+      15566328357,
+      15567700064
     ],
-    "telegram_mapped_lessons": 5,
-    "worksheet_identity_control": "PASS",
-    "scope": "Isolated native Web and Telegram document rendering"
+    "scope": "Full isolated candidate, before incremental release routing. New scoped routing regression still required."
   },
   "header_evidence": {
     "status": "PENDING",
@@ -58,8 +56,8 @@
     },
     "runtime_layout_commit": "677a564ba44cb2172a284c1237d9e0984f2b18ce",
     "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6",
-    "current_audit_run_id": 46798932429,
-    "current_audit_status": "FAIL_109_OF_111_BOTH_ENGINES",
+    "current_audit_run_id": 46801809523,
+    "current_audit_status": "PASS_111_OF_111_BOTH_ENGINES",
     "typography_test_commit": "d211dd62ba1ee98c5ba96e30a61200cbd2569e1a",
     "native_api_fixture_commit": "ae85d0a2f4ce29dd90df76f89114310ef98f7a07",
     "multiline_sp_audit_commit": "eba9e7c542bf0d2e0e399b05f9baf1fd6bcfce8d",
@@ -104,12 +102,25 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Final-format CI, authenticated remote converter configuration and real teacher download remain unverified; activation remains off.",
-  "release_priority": "Year 2 independently; do not wait for Year 3 or other subjects.",
+  "blocker": "First 10 require scoped-routing test, current layout confirmation, authenticated production converter and teacher download checks. No approved IDs yet.",
+  "release_priority": "Cumulative batches of ten, first 001–010, remaining lessons retain original output; final batch 111.",
   "current_deploy_observation": {
     "native_live": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
     "web_last_live": "8dd092708eafb425466a82de5f0ed52f96806d07",
     "web_concurrent_build": "4a29dfe39a83ef7b1520099dd856c8d932b36197",
     "note": "Read-only Render observation; concurrent RPT converter deploy must not be overwritten."
-  }
+  },
+  "approved_lesson_ids": [],
+  "pending_batch_lesson_ids": [
+    "MT2-PDP-001",
+    "MT2-PDP-002",
+    "MT2-PDP-003",
+    "MT2-PDP-004",
+    "MT2-PDP-005",
+    "MT2-PDP-006",
+    "MT2-PDP-007",
+    "MT2-PDP-008",
+    "MT2-PDP-009",
+    "MT2-PDP-010"
+  ]
 }
