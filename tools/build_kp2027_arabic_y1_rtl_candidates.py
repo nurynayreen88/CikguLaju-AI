@@ -52,7 +52,8 @@ def rtl_paragraph(p,value,bold=False,size=12,center=False):
 def shade(cell):
     node=OxmlElement("w:shd");node.set(qn("w:fill"),"E2F1E9");cell._tc.get_or_add_tcPr().append(node)
 
-def render(row,path):
+def render(row,path,teacher=None):
+    teacher = teacher or {}
     d=Document();d.core_properties.title=row["title"];d.core_properties.subject="Arabic KP2027 Y1 private QA HOLD"
     sec=d.sections[0];sec.page_width=Mm(210);sec.page_height=Mm(297);sec.left_margin=sec.right_margin=Mm(14);sec.top_margin=sec.bottom_margin=Mm(12)
     rtl_paragraph(d.add_paragraph(),"خطة الدرس اليومية",True,17,True).font.color.rgb=RGBColor.from_string("225744")
@@ -64,7 +65,7 @@ def render(row,path):
     for c in (right,left):shade(c)
     def fill(c,lines):
         for i,(v,b) in enumerate(lines):rtl_paragraph(c.paragraphs[0] if i==0 else c.add_paragraph(),v,b)
-    fill(right,[(x+": ______________",False) for x in ("الفصل","التاريخ","الوقت","عدد التلاميذ")])
+    fill(right,[(label+": "+(teacher.get(key) or "______________"),False) for label,key in (("الفصل","Kelas:"),("التاريخ","Tarikh:"),("الوقت","Masa:"),("عدد التلاميذ","Bil. Murid:"))])
     fill(left,[("المادة: اللغة العربية",False),("السنة: ١",False),("المنهج: ٢٠٢٧",False)])
     def add(label,lines):
         cells=t.add_row().cells
@@ -83,7 +84,7 @@ def render(row,path):
     add("الأنشطة الرئيسة",lines)
     add("الختام",[("١. "+row["closure"],False)])
     for label,k in (("العلاج","remedial"),("الإثراء","enrichment"),("القيم","cross_curricular_element"),("التعلم في القرن الحادي والعشرين","pak21"),("الوسائل التعليمية","materials"),("التقويم","assessment"),("التأمل","reflection")):
-        add(label,[(row[k],False)])
+        add(label,[((teacher.get("_reflection") or row[k]) if k=="reflection" else row[k],False)])
     for tr in t.rows:
         tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
         for cell in tr.cells:cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
