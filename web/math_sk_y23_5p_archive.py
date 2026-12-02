@@ -59,7 +59,7 @@ def select_verified(year,unit,lesson):
     if unit!=row["native_unit"]: raise ValueError("Wrong unit")
     route,args=native._selection(year,"MATH",unit,lesson)
     if route!=native.SEQUENCE_ROUTE: raise ValueError("Wrong curriculum")
-    got=native._read("worksheet-identity",args,route=route)
+    got=native._read("math-sk-y23-5p-identity",args,route=route)
     if (got.get("available") is not True or (got.get("year"),got.get("subject"),got.get("unit"),got.get("token"))!=(year,"MATH",unit,lesson)
             or sorted({(str(s["sk"]),str(s["sp"])) for s in got["standards"]})!=sorted({tuple(s) for s in row["native_standards"]})
             or got.get("topic") not in row["native_title"]
