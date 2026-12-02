@@ -1,0 +1,255 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "Reopened local GuruBesar_BukuTeks_Matematik_T2_Jilid1_SK.pdf printed pp45–47,73–80,91–94,104–108,116–122. Exact native identities from job 142445928141 and original objective strings from report.json in artifact 15458513979. New authored examples, not copied textbook exercises.",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-019",
+      "title": "Tambah Dua Nombor",
+      "sk": "2.1;2.2;2.3;2.4",
+      "sp": "2.1.1;2.2.1;2.3.1;2.4.1",
+      "scope_reference": "Jilid 1, hlm. 45–47",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tambah Dua Nombor berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menambah dua nombor tanpa mengumpul semula dalam lingkungan 1 000 serta membezakan empat operasi asas.",
+      "criteria": "Jawab 4 daripada 5 pengiraan tambah dan padankan empat situasi operasi dengan betul.",
+      "induction": "Guru papar situasi kedai: tambah stok, jual stok, kumpulan sama banyak dan kongsi sama rata.",
+      "activities": [
+        "Guru bimbing murid pilih simbol bagi 20+30,20−5,3×4 dan 12÷3; fokus kepada tambah 120+6 dan 120+50 menggunakan blok.",
+        "Pasangan jumlahkan 231+62 dan 142+205 melalui garis nombor dan carta nilai tempat.",
+        "Murid kira 310+4; 210+60; 312+125; 504+202; 145+230. Kunci 314;270;437;706;375. Padankan empat kad situasi dengan simbol +,−,×,÷."
+      ],
+      "closure": "Murid terangkan mengapa digit perlu disusun mengikut nilai tempat.",
+      "materials": "Kad situasi, blok asas, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-026",
+      "title": "Tolak Berturut-turut",
+      "sk": "2.2",
+      "sp": "2.2.2",
+      "scope_reference": "Jilid 1, hlm. 73–74",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tolak Berturut-turut berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menolak dua nombor daripada satu nombor dalam lingkungan 1 000 termasuk pengumpulan semula.",
+      "criteria": "Betul 4 daripada 5 pengiraan dan catat baki perantaraan.",
+      "induction": "Guru tunjuk 289 pembilang dalam model blok; keluarkan 60 dan 105.",
+      "activities": [
+        "Guru modelkan 289−60−105 secara dua langkah dan 325−81−33 dengan pengumpulan semula.",
+        "Pasangan selesaikan 600−95−400 dan 463−128−35 menggunakan carta nilai tempat.",
+        "Murid kira 376−24−30; 547−82−165; 800−200−75; 925−321−45; 418−139−26. Kunci 322;300;525;559;253."
+      ],
+      "closure": "Murid semak satu baki dengan tambah semula kedua-dua nombor.",
+      "materials": "Blok asas, carta nilai tempat, papan mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-027",
+      "title": "Tolak Berturut-turut",
+      "sk": "2.2",
+      "sp": "2.2.2",
+      "scope_reference": "Jilid 1, hlm. 75",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tolak Berturut-turut berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengira tolak berturut-turut dengan memindahkan baki perantaraan secara tepat.",
+      "criteria": "Betul 4 daripada 5 pengiraan serta tunjuk dua langkah.",
+      "induction": "Guru paparkan kerja 498−32−21 dengan baki perantaraan salah; murid cari kesilapan.",
+      "activities": [
+        "Guru tunjuk abakus atau blok bagi 498−32−21 dan semak setiap peringkat.",
+        "Pasangan bergilir menjadi penyemak baki: 820−123−167 dan 537−86−371; semak jawapan dengan tambah.",
+        "Murid kira 665−43−28; 721−132−69; 900−427−83; 456−98−117; 810−215−104. Kunci 594;520;390;241;491."
+      ],
+      "closure": "Murid nyatakan nombor yang perlu dibawa ke langkah kedua.",
+      "materials": "Abakus, blok asas, kad kesilapan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-028",
+      "title": "Reka Cerita",
+      "sk": "2.5",
+      "sp": "2.5.1",
+      "scope_reference": "Jilid 1, hlm. 76–77",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Reka Cerita berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka cerita tambah dan tolak yang sepadan dengan ayat matematik termasuk tiga nombor.",
+      "criteria": "Hasilkan 3 daripada 4 cerita dengan kuantiti, tindakan dan jawapan tepat.",
+      "induction": "Guru tunjuk 203+84=287 dan minta murid bayangkan situasi harian.",
+      "activities": [
+        "Guru bina cerita tambah 342+269 dan tolak 295−188 dengan unit konsisten.",
+        "Pasangan pilih gambar buku, buah atau baju dan reka cerita bagi 104+120+135 serta 518−246−137.",
+        "Murid reka cerita untuk 152+236=388; 420−115=305; 120+210+35=365; 650−180−70=400. Terima cerita munasabah yang memelihara semua nilai dan operasi."
+      ],
+      "closure": "Murid bacakan satu cerita; rakan kenal pasti ayat matematik.",
+      "materials": "Kad ayat matematik, kad gambar, buku latihan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-029",
+      "title": "Selesaikan",
+      "sk": "2.5",
+      "sp": "2.5.2",
+      "scope_reference": "Jilid 1, hlm. 78",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah harian tambah dan tolak dalam lingkungan 1 000.",
+      "criteria": "Betul 3 daripada 4 masalah dengan ayat matematik dan unit jawapan.",
+      "induction": "Guru tunjuk jadual sumbangan dua jenis biskut.",
+      "activities": [
+        "Guru modelkan 126+279 menggunakan jadual dan 374−96 menggunakan model bar.",
+        "Pasangan tandakan maklumat penting pada dua kad masalah: 218 buku cerita dan 157 buku fakta; 465 buah mangga dijual 128.",
+        "Murid selesaikan: 246+135 tin; 528−163 batang pensel; 307+196 buah buku; 630−248 biji buah. Kunci 381 tin;365 batang;503 buah;382 biji."
+      ],
+      "closure": "Murid jelaskan petunjuk yang menentukan operasi.",
+      "materials": "Kad masalah, model bar, jadual data",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-030",
+      "title": "Selesaikan",
+      "sk": "2.5",
+      "sp": "2.5.2",
+      "scope_reference": "Jilid 1, hlm. 79–80",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah perbandingan lebih atau kurang serta jumlah dan beza.",
+      "criteria": "Betul 4 daripada 5 masalah dengan strategi dan unit tepat.",
+      "induction": "Guru banding 298 kambing dengan kumpulan 54 lebih banyak.",
+      "activities": [
+        "Guru modelkan perbandingan lebih 54 dan kurang 136 menggunakan bar; tekankan kuantiti rujukan.",
+        "Pasangan analisis jadual peserta 306 dewasa dan 129 kanak-kanak; kira jumlah dan beza.",
+        "Murid selesaikan: 245 buku dan 38 lebih; 316 biji dan 97 kurang; jumlah 187+246 peserta; beza 405−189 peserta; tinggi 128 cm dan 3 cm lebih. Kunci 283;219;433;216;131 cm."
+      ],
+      "closure": "Murid semak satu jawapan menggunakan operasi songsang.",
+      "materials": "Model bar, jadual peserta, kad perbandingan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-037",
+      "title": "Bina Sifir Darab 1, 0 dan 10",
+      "sk": "2.3",
+      "sp": "2.3.1;2.3.2",
+      "scope_reference": "Jilid 1, hlm. 91–92",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bina Sifir Darab 1, 0 dan 10 berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membina sifir darab 1, 0 dan 10 serta melengkapkan ayat darab.",
+      "criteria": "Betul 5 daripada 6 fakta darab termasuk satu fakta bagi setiap sifir.",
+      "induction": "Guru tunjuk piring dengan satu objek, piring kosong dan baris 10 manik.",
+      "activities": [
+        "Murid bina 4×1,4×0 dan 4×10 dengan objek dan tambah berulang.",
+        "Pasangan lengkapkan jadual sifir 1,0,10 hingga 9 dan terangkan pola hasil.",
+        "Murid jawab 7×1;6×0;8×10;4×?=40;?×1=9;5×?=0. Kunci 7;0;80;10;9;0."
+      ],
+      "closure": "Murid nyatakan peraturan darab 1 dan darab 0.",
+      "materials": "Piring, pembilang, manik, kad sifir",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-038",
+      "title": "Bina Sifir Darab 1, 0 dan 10",
+      "sk": "2.3",
+      "sp": "2.3.1;2.3.2",
+      "scope_reference": "Jilid 1, hlm. 93–94",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bina Sifir Darab 1, 0 dan 10 berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menggunakan fakta sifir darab 0 hingga 10 dan mencari pasangan faktor yang memberi hasil sama.",
+      "criteria": "Betul 5 daripada 6 fakta darab dan satu pasangan hasil sama.",
+      "induction": "Guru tunjuk dua kad 3×6 dan 2×9; murid banding hasil.",
+      "activities": [
+        "Guru bina jadual skor sasaran: 6 sasaran bernilai 1,3 sasaran bernilai 5,0 sasaran bernilai 10.",
+        "Pasangan bermain kad soalan dan jawapan secara giliran; semak sifir yang belum dikuasai.",
+        "Murid kira 7×10;9×0;8×1;6×4;3×8;?×5=35. Kunci 70;0;8;24;24;7. Bulatkan dua ayat dengan hasil sama."
+      ],
+      "closure": "Murid terangkan dua fakta berlainan yang menghasilkan 24.",
+      "materials": "Kad sifir, penutup botol berlabel, jadual skor",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-046",
+      "title": "Bahagi Melibatkan 1,10 dan 0",
+      "sk": "2.4",
+      "sp": "2.4.1;2.4.2",
+      "scope_reference": "Jilid 1, hlm. 104–105",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bahagi Melibatkan 1,10 dan 0 berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membahagi nombor dengan 1 dan 10 serta membahagi sifar dengan nombor bukan sifar.",
+      "criteria": "Betul 5 daripada 6 item termasuk mengenal pembahagian dengan sifar tidak ditakrifkan.",
+      "induction": "Guru agihkan 30 pembilang ke dalam kumpulan 10.",
+      "activities": [
+        "Guru modelkan 8÷1,30÷10 dan 0÷4; tegaskan tiada pembahagian dengan sifar.",
+        "Pasangan bina kumpulan 10 daripada 40 dan 70 pembilang; semak melalui fakta darab.",
+        "Murid jawab 9÷1;60÷10;0÷7;80÷10;10÷10;4÷0. Kunci 9;6;0;8;1;tidak ditakrifkan."
+      ],
+      "closure": "Murid bezakan 0÷5 daripada 5÷0.",
+      "materials": "Pembilang, bekas, kad sifir",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-047",
+      "title": "Bahagi Melibatkan 1,10 dan 0",
+      "sk": "2.4",
+      "sp": "2.4.1;2.4.2",
+      "scope_reference": "Jilid 1, hlm. 106–108",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bahagi Melibatkan 1,10 dan 0 berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menggunakan fakta bahagi 1 hingga 10 serta membina ayat bahagi dengan hasil sama.",
+      "criteria": "Betul 5 daripada 6 fakta bahagi dan semak satu dengan darab.",
+      "induction": "Guru paparkan 6÷1 dan 30÷5; murid cari hasil.",
+      "activities": [
+        "Guru bimbing murid membina jadual bahagi daripada sifir darab 1 hingga 10.",
+        "Pasangan mencari tiga ayat bahagi yang menghasilkan 8 seperti 8÷1,16÷2 dan 80÷10.",
+        "Murid jawab 54÷6;72÷8;35÷7;40÷10;0÷3;?÷7=5. Kunci 9;9;5;4;0;35."
+      ],
+      "closure": "Murid semak hasil melalui fakta darab songsang.",
+      "materials": "Carta sifir bahagi, kad kuiz, papan mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-052",
+      "title": "Reka Cerita",
+      "sk": "2.5",
+      "sp": "2.5.1",
+      "scope_reference": "Jilid 1, hlm. 116–117",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Reka Cerita berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka cerita darab dan bahagi termasuk pembahagian berbaki.",
+      "criteria": "Betul 3 daripada 4 cerita dengan bilangan kumpulan, bilangan setiap kumpulan dan baki jika ada.",
+      "induction": "Guru tunjuk 3 pasu dengan 5 bunga setiap pasu.",
+      "activities": [
+        "Guru modelkan cerita 3×5=15,18÷9=2 dan 22÷3=7 baki 1.",
+        "Pasangan reka cerita berdasarkan gambar bakul dan objek; tukar ayat matematik dengan pasangan.",
+        "Murid reka cerita untuk 6×4=24; 35÷5=7; 43÷6=7 baki 1; 82÷10=8 baki 2. Terima cerita yang mematuhi operasi, unit dan baki."
+      ],
+      "closure": "Murid sebut maksud baki dalam satu cerita.",
+      "materials": "Kad gambar, pembilang, kad ayat matematik",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-053",
+      "title": "Selesaikan",
+      "sk": "2.5",
+      "sp": "2.5.2",
+      "scope_reference": "Jilid 1, hlm. 118–120",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah darab dan bahagi dalam situasi kumpulan sama banyak termasuk baki.",
+      "criteria": "Betul 4 daripada 5 masalah dengan jawapan munasabah.",
+      "induction": "Guru tunjuk empat pek biskut dengan lapan biskut setiap pek.",
+      "activities": [
+        "Guru modelkan 4×8 dengan rajah dan 12÷4 dengan kumpulan; banding dua jenis bahagi.",
+        "Pasangan selesaikan situasi 50 murid menaiki van berkapasiti 10 dan 9; bincang van tambahan jika berbaki.",
+        "Murid jawab: 7 kotak×6 pensel; 48 gambar dalam 6 album; 63 buah dalam 9 bakul; 41 murid dengan van 8 tempat; 29 gula-gula untuk 4 murid. Kunci 42;8;7;6 van;7 setiap murid baki 1."
+      ],
+      "closure": "Murid terangkan apabila baki memerlukan satu kumpulan tambahan.",
+      "materials": "Kad masalah, model bar, pembilang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-054",
+      "title": "Selesaikan Santai Minda",
+      "sk": "2.1;2.2;2.3;2.4;2.5",
+      "sp": "2.1.1;2.1.2;2.2.1;2.2.2;2.3.1;2.3.2;2.4.1;2.4.2;2.5.1;2.5.2",
+      "scope_reference": "Jilid 1, hlm. 121–122",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Santai Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menggunakan empat operasi asas, mereka cerita dan menyelesaikan masalah dalam lingkungan pembelajaran.",
+      "criteria": "Betul 8 daripada 10 kad cabaran termasuk satu masalah dan satu cerita yang munasabah.",
+      "induction": "Guru tunjuk papan permainan dan simbol empat operasi.",
+      "activities": [
+        "Guru imbas tambah dua/tiga nombor, tolak satu/dua nombor dan fakta darab/bahagi.",
+        "Kumpulan bermain papan dadu; jawab 308+142,100+54+200,637−52,900−150−50,6×8,7×?=70,56÷8,29÷4. Kunci 450;354;585;700;48;10;7;7 baki 1.",
+        "Murid selesaikan 9 kereta dengan 5 penumpang setiap satu (45 orang) dan reka cerita bagi 28÷7=4. Guru rekod 10 item termasuk hasil permainan."
+      ],
+      "closure": "Murid pilih operasi yang perlu latihan lanjut.",
+      "materials": "Papan permainan, dadu, penanda, kad soalan",
+      "ready": false
+    }
+  ]
+}

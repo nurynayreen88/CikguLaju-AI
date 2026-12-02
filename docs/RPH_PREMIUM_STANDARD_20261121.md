@@ -59,3 +59,43 @@ Dokumen ini ialah kontrak reka bentuk dan penerimaan RPH Word/PDF CikguLaju, **b
 ## 5. Peraturan masa depan
 
 **Tidak boleh merendahkan piawaian ini apabila menambah subjek/tahun baharu.** Jika subjek baharu menggunakan template lain, templat itu perlu memenuhi *hasil visual dan kandungan* yang sama dengan cara selamat untuk bahasa/formatnya sendiri. Simpan dalam PR + CI + matriks audit sebelum penerbitan; jangan buat full replace atau operasi pukal yang berisiko pada RPH sedia ada.
+
+## Arahan pemilik — 1 Disember 2026: pemulihan format sebelum audit
+
+- Rujukan asal: PR #1352 (merge 1bd2fcf317175c35f6981a612b00cd48a515f154, 23 November 2026) dan kontrak 21–22 November. Kekalkan empat kotak, lebar luar sejajar, warna pastel asal, tajuk tengah dan paksi label/nilai. Jangan rollback keseluruhan aplikasi atau membuang pembetulan isi.
+- Audit kandungan tidak dibenarkan mengubah gaya. Audit gaya tidak dibenarkan mengubah kandungan. Kunci kandungan dan kelulusan lima padanan SK/SP Matematik Tahun 2; jangan ulang audit kandungan tanpa perubahan kandungan.
+- Untuk SK LTR, kotak identiti besar di KIRI: Mata Pelajaran, Tahun/Tingkatan dan Tajuk, semuanya 11 pt; nilai subjek, tahun dan tajuk biasa (tidak bold). Kotak kecil guru di KANAN: Kelas, Tarikh, Hari, Masa, Bilangan Murid, semuanya 9 pt. Label dan nilai menggunakan paksi tetap masing-masing. Isi, label jadual dan refleksi 9 pt; label dan tajuk aktiviti boleh bold. Tajuk utama kekal mengikut template asal. PI/BA RTL kekalkan arah khusus yang diluluskan.
+- Refleksi: label Refleksi sahaja; font, jarak dan tinggi mengikut isi sebenar seperti jadual asal. Refleksi automatik berkaitan kriteria sebenar; teks manual guru dipelihara; medan guru kosong tanpa garis isian. Jangan kecilkan font untuk memaksa satu halaman.
+- Word merupakan dokumen induk. PDF pengguna hendaklah hasil penukaran Word yang sama, bukan penjana reka bentuk PDF berasingan. Uji perubahan reka bentuk/penukaran sahaja menggunakan bukti kandungan sedia ada. Penerbitan hanya selepas penukaran dan muat turun sebenar disahkan; jangan tandakan CI sebagai LIVE.
+- Keutamaan: semua subjek SK dahulu, batch Tahun 2–6, RPH biasa dan 5P; terbitkan setiap batch yang lulus tanpa menunggu kerja subjek lain. Jangan ubah bahan produksi yang sudah baik.
+
+Status: arahan pemilik direkodkan pada cabang calon, bukan bukti pelaksanaan atau deploy.
+
+### Tiga jadual isi RPH — pembetulan arahan pemilik 1 Disember 2026
+
+Kekalkan kotak maklumat atas dan TIGA jadual isi: (1) SK/SP hingga Pentaksiran; (2) Set Induksi, Aktiviti Utama dan Penutup atau fasa 5P; (3) Pemulihan / Pengayaan bersama dalam satu baris, diikuti baris Refleksi dalam jadual yang sama. Jarak antara jadual 1 dan 2 mesti sama dengan jarak antara jadual 2 dan 3. Semua bingkai sama lebar dan sejajar. Setiap SP bermula pada baris baharu, sejajar mengikut arah bahasa, dengan kod dan deskripsi penuh dipelihara. Kekalkan warna, font, penjarakan dan isi yang diluluskan. Jangan pecahkan Pemulihan/Pengayaan atau Refleksi menjadi jadual tambahan. Contoh `RPH_Matematik_T2_PdP001_Tiga_Jadual.docx` telah dirender satu halaman A4. PDF ditukar daripada Word. Pembetulan ini menggantikan arahan lima jadual sebelumnya; belum dilaksanakan dalam produksi.
+
+### Format induk muktamad — diluluskan pemilik 1 Disember 2026
+
+Rujukan visual muktamad: RPH_Matematik_T2_PdP001_Refleksi_Baris_Baharu.docx dan PDF hasil penukaran Word. Pemilik mengesahkan contoh ini dengan arahan “ok cun. teruskan ikut format ni”. Ketetapan ini menggantikan contoh pertengahan yang bercanggah.
+
+- Kotak identiti dan maklumat guru menggunakan pastel sama mengikut subjek; label jadual sewarna, ruang isi putih. Kekalkan empat kotak keseluruhan (satu kepala dan tiga jadual isi), lebar sejajar dan jarak antara jadual seragam. Jangan pecahkan Pemulihan / Pengayaan dan Refleksi kepada jadual tambahan.
+- Font panel identiti LTR 11 pt, nilai tidak bold; panel guru dan isi 9 pt; tajuk utama tengah; label fasa dan tajuk aktiviti bold. Kekalkan penjajaran label/nilai dan spacing contoh. PI/BA kekalkan arah tulisan yang telah diluluskan.
+- SK dan SP lengkap mengikut sumber, setiap kod berlainan pada baris sendiri. Ayat induk SP yang mempunyai pecahan (i), (ii), (iii) dipaparkan sekali sahaja, kemudian setiap pecahan pada baris sendiri tanpa kehilangan deskripsi atau kod. Tiada pengulangan induk.
+- Aktiviti khusus berdasarkan tajuk, SK/SP dan sumber buku. Tajuk Aktiviti 1, 2, 3 kekal bold; setiap tindakan guru/murid ialah langkah bernombor pada baris sendiri. Nombor bermula semula pada 1 bagi setiap aktiviti. Prinsip sama bagi fasa RPH 5P.
+- Refleksi automatik menggunakan kriteria kejayaan sebenar; ayat murid belum/tidak menguasai bermula pada baris baharu, diikuti tindakan susulan khusus. Refleksi manual guru tidak diubah.
+- Word ialah induk; PDF dihasilkan terus daripada Word. Pelihara isi yang sudah disahkan; jangan audit akademik semula semata-mata untuk pembetulan susun atur. Selesaikan secara batch besar KSSR SK Tahun 2–6, RPH biasa dan 5P. Jangan ubah lagi reka bentuk diluluskan tanpa arahan pemilik.
+
+Status: contoh tempatan diluluskan; integrasi dan penerbitan sebenar masih memerlukan pengesahan. Tiada kelulusan produksi palsu.
+
+### Penulisan standard dan kriteria kejayaan — arahan pemilik 1 Disember 2026
+
+- Dalam sel berlabel Standard Kandungan dan Standard Pembelajaran, papar kod dan deskripsi penuh sahaja. Jangan ulang awalan `SK` atau `SP`; jangan buang kod, pecahan atau deskripsi.
+- Kriteria kejayaan mestilah ayat jelas, boleh diukur dan berkaitan tugasan sebenar. Jangan papar `Sasaran 3/4` sahaja. Contoh PdP 001 Matematik Tahun 4: `Murid menjawab sekurang-kurangnya 3 daripada 4 soalan berkaitan nilai nombor dengan betul.` Pentaksiran menggunakan `Sekurang-kurangnya 3 daripada 4 jawapan betul.` Kekalkan sasaran asal yang disahkan; jika tiada, semak tugasan sebenar dan jangan reka bilangan. Terpakai pada RPH biasa dan 5P. Jangan ubah format lain.
+- Contoh Tahun 4 PdP 001 telah dibetulkan secara tempatan dan dirender satu halaman; belum menjadi pengesahan produksi.
+
+### Hierarki tema, unit dan tajuk — arahan pemilik 1 Disember 2026
+
+- Jangan cetak nombor Lesson/PdP atau ID sesi dalam RPH biasa dan 5P. Nombor itu hanya untuk pemilihan bahan dan padanan sumber dalaman. Jangan buang ID daripada katalog atau mengubah tempoh sesi sebenar.
+- Buang baris/kotak Unit/PdP daripada jadual isi. Jika tema/unit wujud dalam sumber, letak bersama tajuk dalam panel identiti atas, selepas Mata Pelajaran dan Tahun/Tingkatan. Susun daripada skop kurikulum paling umum kepada paling khusus berdasarkan hubungan sebenar tema, unit dan tajuk; jangan paksa susunan nama medan jika hierarki sumber berbeza. Jika tiada tema/unit, jangan tambah medan kosong atau reka maklumat. Elakkan pengulangan tajuk. Kekalkan nombor unit kurikulum yang sah, bukan nombor sesi.
+- Kekalkan font 11 pt panel identiti, nilai biasa, label bold dan arah bahasa. Tiga jadual isi, warna, jarak dan semua kandungan akademik lain kekal. Contoh tempatan `RPH_Matematik_T4_Format_Tanpa_Nombor_PdP.docx` dan PDF daripada Word dirender satu halaman. Belum dilaksanakan pada semua penjana produksi.

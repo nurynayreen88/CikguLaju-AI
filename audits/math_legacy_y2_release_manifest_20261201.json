@@ -1,0 +1,154 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "scope": "KSSR Semakan 2017 SK Matematik Tahun 2, ordinary RPH only",
+  "expected": {
+    "year2": 111,
+    "year2_revisions": 109,
+    "source_mappings": 5
+  },
+  "release_conditions": {
+    "combined_qa": false,
+    "academic_review": true,
+    "visual_review_complete": false,
+    "persistent_mapping_or_reviewed_runtime_installation": true,
+    "native_authenticated_review": false,
+    "current_web_native_heads_rechecked": false
+  },
+  "combined_evidence": {
+    "status": "PASS",
+    "candidate_head": "bf5f6b19a358fc0b36a27e8047ed3304eccb05c4",
+    "run_id": 46801809523,
+    "year2_per_native_version": "111/111",
+    "jobs": [
+      143189859997,
+      143189860442
+    ],
+    "artifacts": [
+      15566328357,
+      15567700064
+    ],
+    "scope": "Full isolated candidate, before incremental release routing. New scoped routing regression still required."
+  },
+  "header_evidence": {
+    "status": "PENDING",
+    "previous_run_id": 46627126041,
+    "reason": "Owner restored original 21–23 November design with 11 pt identity panel, 9 pt content/teacher panel, regular identity values and Word-derived PDF.",
+    "word_style_commit": "e74f0afc0b4e351eee75d6461cb443ae7884b780",
+    "owner_approved_sample": "RPH_Matematik_T2_PdP001_Refleksi_Baris_Baharu.docx",
+    "local_batch_evidence": {
+      "year2": 111,
+      "year3": 111,
+      "word": 222,
+      "word_derived_pdf": 222,
+      "single_page": 222,
+      "source_text_preserved": true,
+      "scope": "Offline existing QA documents with test teacher metadata/reflection; not native delivery proof, not new academic sign-off."
+    },
+    "final_offline_batch": {
+      "year": 2,
+      "word": 111,
+      "pdf_from_word": 111,
+      "single_page": 111,
+      "archive": "Matematik_SK_Tahun_2_111_RPH_Format_Diluluskan_QA.zip",
+      "archive_sha256": "21e196f34f1540850143c47c07af91a6419be9b0d58898c812ac3f2583caf599",
+      "scope": "Offline final-format files. Does not certify runtime output."
+    },
+    "runtime_layout_commit": "677a564ba44cb2172a284c1237d9e0984f2b18ce",
+    "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6",
+    "current_audit_run_id": 46801809523,
+    "current_audit_status": "PASS_111_OF_111_BOTH_ENGINES",
+    "typography_test_commit": "d211dd62ba1ee98c5ba96e30a61200cbd2569e1a",
+    "native_api_fixture_commit": "ae85d0a2f4ce29dd90df76f89114310ef98f7a07",
+    "multiline_sp_audit_commit": "eba9e7c542bf0d2e0e399b05f9baf1fd6bcfce8d",
+    "remote_converter_candidate_commit": "15d3f1afcdcec0b8d909ff750b1a471367fc90ec",
+    "remote_converter_status": "PENDING",
+    "numbered_activity_and_grouped_sp_audit": {
+      "status": "PENDING_FULL_CI",
+      "previous_run": 46795094068,
+      "previous_technical_pass": 31,
+      "previous_mapping_selection": "5/5 on both engines",
+      "local_regression": "Synthetic positive and negative checks only; exact numbered activity sequence and parent-scoped roman SP checks. Full DSKP and all other gates retained."
+    },
+    "focused_activity_regression": {
+      "status": "LOCAL_ARTIFACT_CHECK_PASS",
+      "source_run": 46798932429,
+      "artifact_id": 15564824147,
+      "scope": "MT2-PDP-038 and MT2-PDP-072, Word, native PDF, Word-derived PDF; 6 positive and 6 changed-number negative checks passed. Actual artifact, one engine only. New full CI and final visual layout still required.",
+      "ready": false
+    },
+    "batch01_single_table": {
+      "status": "LOCAL_PRINT_PASS",
+      "source_run": 46801809523,
+      "source_artifact": 15566328357,
+      "lessons": [
+        "MT2-PDP-001",
+        "MT2-PDP-002",
+        "MT2-PDP-003",
+        "MT2-PDP-004",
+        "MT2-PDP-005",
+        "MT2-PDP-006",
+        "MT2-PDP-007",
+        "MT2-PDP-008",
+        "MT2-PDP-009",
+        "MT2-PDP-010"
+      ],
+      "word": 10,
+      "pdf_from_word": 10,
+      "single_a4": 10,
+      "body_preserved": true,
+      "scope": "Actual passed CI Word documents transformed locally; preview overview inspected; new native scoped test pending. Hari retained; empty Catatan removed only after checking empty. No teacher production test."
+    },
+    "batch01_native_run": {
+      "id": 46809033687,
+      "status": "FAIL",
+      "cause": "Web legacy Notes compactor rejects one-table documents; direct Telegram selection MT2-PDP-003 passed on both versions.",
+      "next": "Scope-limited exact single-table shape validation; keep all subsequent document quality checks."
+    }
+  },
+  "candidate_git_blobs": {
+    "web/math_legacy_y23_candidate_runtime.py": "4200d212cbd78d1ab77df8c36f9ae3c25ad64bd5",
+    "audits/math_legacy_y2_ordinary_batch01_20261130.json": "f9801d404afa9d3748eb673ee6927e497e91d239",
+    "audits/math_legacy_y2_ordinary_batch02_20261130.json": "3e8759c44d2a53c640ce040e9c4da3f7aa03ff90",
+    "audits/math_legacy_y2_ordinary_batch03_20261130.json": "0f56c0a35e34f6c33fa569ad88140aaec642d3aa",
+    "audits/math_legacy_y2_ordinary_batch04_20261201.json": "391fa84a0cf8d79a25a7237cfda7168162bd2293",
+    "audits/math_legacy_y23_pdf_subclause_content_followup_20261201.json": "3a86a8484b08514ddd7f46f9758633f1940af27b",
+    "audits/math_legacy_y2_jisim_source_mapping_20261201.json": "762aa155f74f50c7aaf42c9325d617659df1a7a8",
+    "audits/math_legacy_y2_content_followup_batch05_20261201.json": "7300ee463535a752166a00e77d983275f196fbba",
+    "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
+    "tools/audit_math_legacy_y23_20261130.py": "fe8b9791e69452fc36f839c01cfd1074acc1f11c",
+    "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
+    "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
+    "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
+    "web/math_legacy_y23_premium_header.py": "828260b0b84b340b5d5bba5cde7ac7614334b183",
+    "audits/math_legacy_y23_dskp_descriptions_20261201.json": "12a04e8dc95c8643d331eb0da3e554952ec33b9f",
+    "audits/math_legacy_y2_mapping_review_20261201.json": "4be048415a1fd85a527eded2b188adfab991b716",
+    "web/telegram_verified_sequence_rph_bridge.py": "2d56576633ccd6ef735722a60ccadf52fcb0c180",
+    "web/rpt_word_master_remote.py": "97756e0054c8ebe61103bbb47857417bc0213260"
+  },
+  "live_baseline": {
+    "web_commit": "3902019bf1489727988e21572079534df0af9705",
+    "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
+  },
+  "blocker": "Scoped Web single-table adapter must pass native CI, then authenticate converter and verify teacher downloads. Activation remains OFF.",
+  "release_priority": "Cumulative batches of ten, first 001–010, remaining lessons retain original output; final batch 111.",
+  "current_deploy_observation": {
+    "native_live": "b04a499a0041746069e3a7ef8e62c828316b8e4d",
+    "web_last_live": "8dd092708eafb425466a82de5f0ed52f96806d07",
+    "web_concurrent_build": "4a29dfe39a83ef7b1520099dd856c8d932b36197",
+    "note": "Read-only Render observation; concurrent RPT converter deploy must not be overwritten."
+  },
+  "approved_lesson_ids": [],
+  "pending_batch_lesson_ids": [
+    "MT2-PDP-001",
+    "MT2-PDP-002",
+    "MT2-PDP-003",
+    "MT2-PDP-004",
+    "MT2-PDP-005",
+    "MT2-PDP-006",
+    "MT2-PDP-007",
+    "MT2-PDP-008",
+    "MT2-PDP-009",
+    "MT2-PDP-010"
+  ]
+}

@@ -54,12 +54,14 @@ def _science_textbook_pages(year, code, rows):
     return SCIENCE_TEXTBOOK_PAGES.get(year, {}).get(sp)
 
 
-def _source(runtime, year, subject):
+def _source(runtime, year, subject, *, for_rph=True):
     if type(year) is not int or not 1 <= year <= 6 or subject not in SUBJECTS:
         raise ValueError("Invalid subject/year")
     if not getattr(runtime, "CIKGULAJU_DB_V2600_ACTIVE", False):
         raise SourceUnavailable("Main Telegram curriculum inactive")
     rows_reader = getattr(runtime, "_sm2542_rows", None)
+    if for_rph and (year, subject) == (2, "MATH"):
+        rows_reader = getattr(runtime, "_math_sk_y2_rph_rows", None) or rows_reader
     units_reader = getattr(runtime, "_sm2542_unique_units", None)
     if not callable(rows_reader) or not callable(units_reader):
         raise SourceUnavailable("Telegram PdP sequence unavailable")
@@ -137,11 +139,11 @@ def _available_groups(rows, unit, year, subject):
     return groups
 
 
-def _resolve(runtime, year, subject, unit_token, pdp_code=None):
+def _resolve(runtime, year, subject, unit_token, pdp_code=None, *, for_rph=True):
     if (not isinstance(unit_token, str)
             or not re.fullmatch(r"u[a-f0-9]{24}", unit_token)):
         raise ValueError("Invalid unit token")
-    rows, units = _source(runtime, year, subject)
+    rows, units = _source(runtime, year, subject, for_rph=for_rph)
     matched = [item for item in _unit_catalog(units) if item["value"] == unit_token]
     if len(matched) != 1:
         raise SourceUnavailable("Unit not verified by Telegram")
@@ -246,6 +248,59 @@ def _source_text(runtime, state):
     return text
 
 
+
+def compact_sequence_word_notes(document, selection):
+    """Preserve a verified single-table mainstream Year 2 Maths Word master.
+
+    Only the new exact structure bypasses legacy Notes column resizing.
+    All other shapes use the existing validator; subsequent quality checks
+    and entitlement handling remain unchanged.
+    """
+    from xml.etree import ElementTree as ET
+    ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+    scope=(selection.get("year")==2 and selection.get("subject")=="MATH"
+           and selection.get("lesson") in {f"MT2-PDP-{n:03d}" for n in range(1,112)})
+    if not scope:
+        return compact_web_word_notes(document)
+    with ZipFile(io.BytesIO(document)) as archive:
+        root=ET.fromstring(archive.read("word/document.xml"))
+    tables=root.findall("./w:body/w:tbl",ns)
+    if len(tables)!=1:
+        return compact_web_word_notes(document)
+    t=tables[0]
+    rows=t.findall("./w:tr",ns)
+    labels=("Tajuk","Standard Kandungan","Standard Pembelajaran",
+            "Objektif Pembelajaran","Kriteria Kejayaan","Pengetahuan Sedia Ada",
+            "Bahan Bantu Mengajar","EMK / NILAI","KBAT / PAK21","Pentaksiran",
+            "Set Induksi","Aktiviti Utama","Penutup","Pemulihan / Pengayaan","Refleksi")
+    def cells(row):return row.findall("./w:tc",ns)
+    def plain(el):return "".join(x.text or "" for x in el.findall(".//w:t",ns))
+    def span(cell):
+        node=cell.find("./w:tcPr/w:gridSpan",ns)
+        return node.get("{"+ns["w"]+"}val") if node is not None else "1"
+    if len(t.findall("./w:tblGrid/w:gridCol",ns))!=3 or len(rows)!=len(labels)+1:
+        raise ValueError("Unexpected single-table Maths grid")
+    if any(len(cells(row))!=2 for row in rows):
+        raise ValueError("Unexpected single-table Maths cells")
+    left,right=cells(rows[0])
+    profile=[plain(p) for p in left.findall("./w:p",ns)]
+    subject=[plain(p) for p in right.findall("./w:p",ns)]
+    if ([span(left),span(right)]!=["2","1"]
+            or len(profile)!=5 or not all(p.startswith(k) for p,k in zip(profile,("Kelas","Tarikh","Hari","Masa","Bilangan Murid")))
+            or subject!=["Mata PelajaranMatematik","Tahun/TingkatanTahun 2"]):
+        raise ValueError("Unexpected single-table Maths identity")
+    for row,label in zip(rows[1:],labels):
+        left,right=cells(row)
+        if [span(left),span(right)]!=["1","2"] or plain(left)!=label:
+            raise ValueError("Unexpected single-table Maths section")
+        if label!="Refleksi" and not plain(right).strip():
+            raise ValueError("Empty single-table Maths section")
+    titles=root.findall("./w:body/w:p",ns)
+    if not any(plain(p).casefold()=="rancangan pengajaran harian" for p in titles):
+        raise ValueError("Missing single-table Maths title")
+    return document
+
+
 def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v1/sequence"):
     if not all(callable(getattr(runtime, x, None)) for x in (
             "_sm2542_rows", "_sm2542_unique_units", "_commit_multi_sp",
@@ -343,7 +398,7 @@ def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v
                     url_prefix == "/internal/rph/v1/matematik-sk-2027" and year in (4, 5, 6))):
                 raise ValueError("Worksheet scope not approved")
             token = request.args["lesson"]
-            unit, rows, mapped = _resolve(runtime, year, sub, request.args["unit"], token)
+            unit, rows, mapped = _resolve(runtime, year, sub, request.args["unit"], token, for_rph=False)
             titles = {str(row.get("pdp_title") or "").strip() for row in rows}
             if len(titles) != 1 or not next(iter(titles)):
                 raise SourceUnavailable("Ambiguous PdP title")
@@ -402,7 +457,7 @@ def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v
                 raise ValueError("Invalid RPH length")
             content = path.read_bytes()
             if fmt == "word":
-                content = compact_web_word_notes(content)
+                content = compact_sequence_word_notes(content, sel)
                 if not content.startswith(b"PK\x03\x04"):
                     raise ValueError("Invalid Word file")
                 with ZipFile(io.BytesIO(content)) as archive:
