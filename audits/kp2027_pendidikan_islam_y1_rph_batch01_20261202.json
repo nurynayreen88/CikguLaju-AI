@@ -7,7 +7,8 @@
   "source": {
     "mapping_blob": "2e261ec547423b3cca94b5417c82ba40b4a3928e",
     "dk_drive_id": "1yg9-rpiePVdNP4N5McTSSA9HuywDkdPe",
-    "text_crosscheck": "Jawi PDF text extraction does not permit exact substring verification; original page visual comparison required"
+    "text_crosscheck": "Jawi PDF text extraction does not permit exact substring verification; original page visual comparison required",
+    "visual_review": "DK PDF p31,39,43,67 (printed pp19,27,31,55): mapped six relevant SP checked by visual reading; Jawi note introduces all 37 letters before focusing on Malay spelling. Remaining full-Jawi wording and print QA pending."
   },
   "scope": "001–012 shared A/B, Rumi working content with exact mapped Jawi SP; final full Jawi RTL, numerals, Amiri, source-page verification, timing and print QA pending",
   "records": [
@@ -117,7 +118,7 @@
       "id": "PI-KP2027-Y1-CAND-003",
       "status": "QA_HOLD",
       "ready": false,
-      "title": "Kenali Huruf Jawi: ا ب ت ث ج چ",
+      "title": "Pengenalan Huruf Jawi Tunggal",
       "learning_field": "Bidang Jawi",
       "content_standard": {
         "code": "7.1",
@@ -131,20 +132,20 @@
       "source_focus": [
         "Kenal huruf Jawi tunggal."
       ],
-      "objective": "Mengenal bentuk huruf Jawi tunggal yang dipilih.",
+      "objective": "Mengenal carta kesemua 37 huruf Jawi tunggal dan mengecam enam bentuk pilihan.",
       "success_criteria": "Padankan lima daripada enam bentuk huruf dengan kad model.",
-      "set_induction": "Guru tunjuk ب dan ت serta minta murid memerhati titik.",
+      "set_induction": "Guru memperkenalkan carta lengkap 37 huruf Jawi tunggal mengikut DK sebelum memfokuskan enam bentuk pilihan.",
       "main_activities": [
         {
           "title": "Bentuk dan titik",
           "steps": [
-            "Murid memerhati ا ب ت ث ج چ pada kad tunggal; guru menerangkan perbezaan bentuk dan titik."
+            "Guru memperlihatkan semua 37 huruf pada carta, kemudian murid membandingkan ا ب ت ج چ د dengan model bentuk dan titik."
           ]
         },
         {
           "title": "Permainan pasangan",
           "steps": [
-            "Murid padankan bentuk yang sama dan bandingkan ج dengan چ."
+            "Murid memadankan enam bentuk pilihan, termasuk perbezaan ج dan چ."
           ]
         },
         {
@@ -154,11 +155,11 @@
           ]
         }
       ],
-      "closure": "Ulang perbezaan titik ج dan چ.",
+      "closure": "Ulang perbezaan titik ج dan چ serta tunjuk carta lengkap.",
       "remedial": "Gunakan dua bentuk pada satu masa.",
-      "enrichment": "Susun kad mengikut bilangan titik.",
-      "materials": "Kad huruf Jawi besar, kad padanan",
-      "assessment": "Rekod lima padanan tepat; fokus pengenalan, bukan tulisan.",
+      "enrichment": "Cari huruf pilihan pada carta 37 huruf.",
+      "materials": "Carta lengkap 37 huruf Jawi yang disahkan guru, kad enam huruf, kad padanan",
+      "assessment": "Rekod lima padanan tepat daripada enam; pengenalan carta lengkap bukan tuntutan menguasai semua 37 huruf dalam satu PdP.",
       "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
       "pak21": "Latihan berpasangan dan pentaksiran individu",
       "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
