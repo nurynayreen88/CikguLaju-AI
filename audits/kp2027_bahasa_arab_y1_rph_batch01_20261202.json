@@ -7,7 +7,8 @@
   "source": {
     "mapping_blob": "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4",
     "dk_drive_id": "1xlGhXJmorAOKLiZU20F9o24BLaYLWxJX",
-    "text_crosscheck": "Arabic extraction failed exact matching; visual verification of source pages and phonetic guide required"
+    "text_crosscheck": "Arabic extraction failed exact matching; visual verification of source pages and phonetic guide required",
+    "visual_review": "DK PDF pp31,37,43,47 (printed pp19,25,31,35): four mapped SP and associated notes checked visually. Listening notes specify analogous sounds (e.g. ambulance sound for ن), imitation and response; exact glyphs/diacritics and full Arabic rendering still pending."
   },
   "scope": "001–012 shared A/B; Rumi working instructions, Arabic examples provisional; full Arabic RTL/Amiri, approved vocabulary, source verification, timing and print QA pending",
   "records": [
@@ -33,7 +34,7 @@
         {
           "title": "Dengar model",
           "steps": [
-            "Murid mendengar bunyi م dan ب yang dimodelkan guru secara berasingan tanpa melihat bentuk huruf dahulu."
+            "Murid mendengar bunyi م dan ب yang dimodelkan guru secara berasingan tanpa melihat bentuk huruf dahulu. Gunakan bunyi hampir yang sesuai, melalui contoh bunyi persekitaran atau lakonan bunyi yang disahkan guru, kemudian murid menirunya; bukan hafalan nama huruf semata-mata."
           ]
         },
         {
@@ -53,7 +54,7 @@
       "remedial": "Model satu bunyi pada satu masa dan beri masa meniru.",
       "enrichment": "Tiru dua bunyi berturutan dengan model.",
       "materials": "Gambar keluarga, model suara guru",
-      "assessment": "Senarai semak lima tiruan bunyi; tidak menilai bacaan perkataan.",
+      "assessment": "Senarai semak lima tiruan bunyi; tidak menilai bacaan perkataan. Semak tiruan bunyi hampir sasaran mengikut nota DK.",
       "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
       "pak21": "Latihan berpasangan dan pentaksiran individu",
       "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
@@ -225,7 +226,7 @@
         {
           "title": "Dengar dan perhatikan",
           "steps": [
-            "Guru memodelkan ت dan bunyi yang ditetapkan bagi ا mengikut panduan DK; elakkan menyamakan alif dengan semua bentuk hamzah."
+            "Guru memodelkan ت dan bunyi yang ditetapkan bagi ا mengikut panduan DK; elakkan menyamakan alif dengan semua bentuk hamzah. Gunakan bunyi hampir yang sesuai, melalui contoh bunyi persekitaran atau lakonan bunyi yang disahkan guru, kemudian murid menirunya; bukan hafalan nama huruf semata-mata."
           ]
         },
         {
@@ -245,7 +246,7 @@
       "remedial": "Model bunyi secara tunggal dan beri masa tindak balas.",
       "enrichment": "Tiru urutan dua bunyi dengan sokongan.",
       "materials": "Model suara guru, kad isyarat",
-      "assessment": "Rekod lima tiruan; model alif perlu pengesahan panduan fonetik DK.",
+      "assessment": "Rekod lima tiruan; model alif perlu pengesahan panduan fonetik DK. Semak tiruan bunyi hampir sasaran mengikut nota DK.",
       "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
       "pak21": "Latihan berpasangan dan pentaksiran individu",
       "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
@@ -417,7 +418,7 @@
         {
           "title": "Dengar bunyi",
           "steps": [
-            "Guru memodelkan ج dan د mengikut sebutan bahasa Arab standard yang digunakan dalam DK."
+            "Guru memodelkan ج dan د mengikut sebutan bahasa Arab standard yang digunakan dalam DK. Gunakan bunyi hampir yang sesuai, melalui contoh bunyi persekitaran atau lakonan bunyi yang disahkan guru, kemudian murid menirunya; bukan hafalan nama huruf semata-mata."
           ]
         },
         {
@@ -437,7 +438,7 @@
       "remedial": "Latih satu bunyi pada satu masa.",
       "enrichment": "Tiru urutan dua bunyi bersama guru.",
       "materials": "Model suara guru, kad isyarat",
-      "assessment": "Rekod lima tiruan; bukan penilaian tulisan.",
+      "assessment": "Rekod lima tiruan; bukan penilaian tulisan. Semak tiruan bunyi hampir sasaran mengikut nota DK.",
       "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
       "pak21": "Latihan berpasangan dan pentaksiran individu",
       "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
