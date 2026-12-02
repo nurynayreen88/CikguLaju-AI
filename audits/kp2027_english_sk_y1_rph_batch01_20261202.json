@@ -29,7 +29,7 @@
         "pdf_page": 37
       },
       "objective": "Recognise /s/ in familiar spoken words.",
-      "success_criteria": "Identify 4 of 5 target-sound picture choices correctly.",
+      "success_criteria": "Classify at least 4 of 5 spoken-word picture items correctly as beginning with /s/ or not.",
       "set_induction": "Show a sun picture and model /s/ slowly; pupils listen before repeating.",
       "main_activities": [
         {
@@ -41,13 +41,13 @@
         {
           "title": "Sound detective",
           "steps": [
-            "Pairs listen to five spoken words and place a counter on pictures beginning with /s/."
+            "Pairs listen to sun, sock, sand, cat and dog; for each picture, place it in the /s/ or not-/s/ group."
           ]
         },
         {
           "title": "Individual listening check",
           "steps": [
-            "Read five new-order words slowly; pupils independently select the matching target-sound pictures."
+            "Say the five words in a different order; pupils independently classify each picture as /s/ or not-/s/."
           ]
         }
       ],
@@ -55,7 +55,7 @@
       "remedial": "Offer two contrasting pictures and repeat the model.",
       "enrichment": "Ask pupils to find another familiar /s/ word and say it.",
       "materials": "Picture cards, counters, teacher voice",
-      "assessment": "Record correct choices for each pupil.",
+      "assessment": "Record five individual classifications, including target and contrasting words.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -206,7 +206,7 @@
         {
           "title": "Draw independently",
           "steps": [
-            "Pupils draw five straight paths on a ruled practice strip while maintaining posture."
+            "Preliterate pupils draw five straight paths on a practice strip. Pupils already writing letters may consolidate familiar letter strokes separately, with early-writing feedback."
           ]
         }
       ],
@@ -214,7 +214,7 @@
       "remedial": "Use thicker pencils and larger paths with guided starts.",
       "enrichment": "Draw a simple fence using straight lines of varied lengths.",
       "materials": "Pencils, large tracing cards, practice strip",
-      "assessment": "Observe grip, posture and completion of five paths.",
+      "assessment": "For preliterate pupils, observe grip, posture and completion of five paths; assess early-writing practice separately.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
