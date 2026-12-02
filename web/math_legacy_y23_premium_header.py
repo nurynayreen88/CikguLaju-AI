@@ -153,9 +153,26 @@ def word_to_pdf(path):
     import fitz
     source=Path(path)
     converter=shutil.which("libreoffice") or shutil.which("soffice")
-    if converter is None:
-        raise RuntimeError("Word-to-PDF converter unavailable")
     target=source.with_suffix(".pdf")
+    if converter is None:
+        # Explicit opt-in for this guarded Y2 RPH only. Do not silently use
+        # the old independent PDF writer or send data to any other endpoint.
+        if os.environ.get("CIKGULAJU_MATH_Y2_REMOTE_CONVERTER")!="1":
+            raise RuntimeError("Word-to-PDF converter unavailable")
+        from web import rpt_word_master_remote
+        if not rpt_word_master_remote.configured():
+            raise RuntimeError("Maths Word-to-PDF converter not configured")
+        payload=rpt_word_master_remote.convert(source.read_bytes(),1,timeout=90)
+        with fitz.open(stream=payload,filetype="pdf") as pdf:
+            if len(pdf)!=1 or any(abs(p.rect.width-595)>2 or abs(p.rect.height-842)>2 for p in pdf):
+                raise ValueError("Unexpected RPH PDF page geometry")
+        tmp=target.with_name(target.name+".tmp")
+        try:
+            tmp.write_bytes(payload)
+            os.replace(tmp,target)
+        finally:
+            tmp.unlink(missing_ok=True)
+        return str(target)
     with TemporaryDirectory(prefix="cikgulaju-rph-pdf-") as directory:
         root=Path(directory)
         subprocess.run([converter,"-env:UserInstallation="+(root/"profile").as_uri(),
@@ -165,7 +182,7 @@ def word_to_pdf(path):
         if not converted.is_file():
             raise RuntimeError("Word-to-PDF conversion did not produce a file")
         with fitz.open(str(converted)) as pdf:
-            if not len(pdf) or any(abs(p.rect.width-595)>2 or abs(p.rect.height-842)>2 for p in pdf):
+            if len(pdf)!=1 or any(abs(p.rect.width-595)>2 or abs(p.rect.height-842)>2 for p in pdf):
                 raise ValueError("Unexpected RPH PDF page geometry")
         tmp=target.with_name(target.name+".tmp")
         try:
