@@ -141,7 +141,7 @@ def install(runtime, *, root=None, environ=None):
     original={name:getattr(runtime,name,None) for name in HOOKS}
     try:
         install_year2_candidate(runtime,root,path)
-        install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input,single_table_ids=allowed)
+        install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input,single_table_ids=allowed,native_pdf=True)
         restrict_installed_hooks(runtime,original,allowed)
     except Exception:
         for name,fn in original.items():

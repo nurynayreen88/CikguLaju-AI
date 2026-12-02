@@ -270,7 +270,7 @@ def word_to_pdf(path):
             tmp.unlink(missing_ok=True)
     return str(target)
 
-def install_private_header(runtime, *, private_qa=False, prepare_input=None, single_table_ids=()):
+def install_private_header(runtime, *, private_qa=False, prepare_input=None, single_table_ids=(), native_pdf=False):
     """Explicit staging-only install, with exact target guard and rollback."""
     if private_qa is not True:
         raise ValueError("Private QA only")
@@ -311,6 +311,10 @@ def install_private_header(runtime, *, private_qa=False, prepare_input=None, sin
             if state.get("task")!="rph" or state.get("subject")!="Matematik" or state.get("year")!="Tahun 2":
                 return originals["create_pdf_file"](state,ai_text,cid)
             if state.get("pdp_sequence_code") not in {f"MT2-PDP-{n:03d}" for n in range(1,112)}:
+                return originals["create_pdf_file"](state,ai_text,cid)
+            if native_pdf:
+                if prepare_input is not None:
+                    state,ai_text=prepare_input(runtime,state,ai_text)
                 return originals["create_pdf_file"](state,ai_text,cid)
             word=runtime.create_word_file(state,ai_text,cid)
             try:

@@ -201,6 +201,27 @@ def reflection_9pt(data,fmt):
         body=[s for s in spans if s["bbox"][0]>label["bbox"][2] and s["bbox"][1]>=label["bbox"][1]-20 and s["bbox"][3]<pdf[0].rect.height-20 and s["text"].strip()]
         return abs(label["size"]-9)<0.1 and bool(body) and all(abs(s["size"]-9)<0.1 for s in body if s["bbox"][1]>=label["bbox"][1]-2)
 
+def check_native_pdf_activities(text,detail):
+    """Native writer need not insert Word's step numbering; all source steps required."""
+    matches=list(re.finditer(r'\bAktiviti Utama\s*:?\s*(.*?)\s*\bPenutup\b',text,re.S))
+    if len(matches)!=1:return False
+    expected=" ".join(f"Aktiviti {i} – {heading} {body}" for i,(heading,body) in enumerate(zip(detail[::2],detail[1::2]),1))
+    return normalize_activity(matches[0].group(1))==normalize_activity(expected) or check_numbered_activities(text,detail)
+
+def check_native_pdf_standards(text,expected):
+    if check_full_standards(text,expected):return True
+    folded=normalize_bbm(text)
+    for label,next_label in (("standard kandungan","standard pembelajaran"),("standard pembelajaran","objektif pembelajaran")):
+        match=re.search(label+r"\s*:?\s*(.*?)\s*"+next_label,folded)
+        if not match or match.group(1).strip().rstrip(".")!=normalize_bbm(expected[label.upper()]).rstrip("."):return False
+    return True
+
+def native_pdf_identity_ok(data):
+    with fitz.open(stream=data,filetype="pdf") as pdf:
+        if len(pdf)!=1:return False
+        text=" ".join(pdf[0].get_text().casefold().split())
+        return all(k in text for k in ("rancangan pengajaran harian","matematik","tahun 2","kelas","tarikh","masa","bilangan murid","tajuk"))
+
 def check_telegram_selection(runtime, year, lesson, source, candidate, root, output):
     """Exercise the bot's own selection state and both native writers."""
     from pathlib import Path
@@ -234,8 +255,8 @@ def check_telegram_selection(runtime, year, lesson, source, candidate, root, out
         try:
             payload=path.read_bytes()
             text, geometry=inspect(payload, fmt)
-            assert (fmt=="word" or geometry) and check_full_standards(text, expected), (lesson,fmt)
-            assert premium_header_ok(payload, fmt), (lesson,fmt)
+            assert (fmt=="word" or geometry) and (check_full_standards(text,expected) if fmt=="word" else check_native_pdf_standards(text,expected)), (lesson,fmt)
+            assert (premium_header_ok(payload,fmt) if fmt=="word" else native_pdf_identity_ok(payload)), (lesson,fmt)
             assert "Aktiviti 1" in text, (lesson,fmt)
             (output/"telegram"/(lesson+suffix)).write_bytes(payload)
         finally:
@@ -284,7 +305,7 @@ def main():
         header_module=importlib.util.module_from_spec(header_spec)
         header_spec.loader.exec_module(header_module)
         header_module.install_private_header(runtime,private_qa=True,
-                                             prepare_input=candidate.math_year2_rph_document_input,single_table_ids=allowed)
+                                             prepare_input=candidate.math_year2_rph_document_input,single_table_ids=allowed,native_pdf=True)
         release_path=candidate_path.with_name('math_legacy_y23_release.py')
         release_spec=importlib.util.spec_from_file_location('math_y2_batch_release',release_path)
         release_module=importlib.util.module_from_spec(release_spec)
@@ -379,12 +400,12 @@ def main():
                     ext=".docx" if fmt=="word" else "_native.pdf"
                     (a.output/(stem+ext)).write_bytes(data)
                     text,geometry=inspect(data,fmt)
-                    if not premium_header_ok(data,fmt): row["issues"].append(fmt+"_PREMIUM_HEADER_POSITION")
+                    if not (premium_header_ok(data,fmt) if fmt=="word" else native_pdf_identity_ok(data)): row["issues"].append(fmt+"_HEADER_IDENTITY")
                     folded=" ".join(text.casefold().split())
                     if teacher["reflection"].casefold() not in folded:
                         row["issues"].append(fmt+"_MANUAL_REFLECTION_CHANGED")
                     detail=candidate.Y2_DETAILED_ACTIVITIES.get(lesson)
-                    if detail and not check_numbered_activities(text,detail):
+                    if detail and not (check_numbered_activities(text,detail) if fmt=="word" else check_native_pdf_activities(text,detail)):
                         row["issues"].append(fmt+"_DETAILED_ACTIVITY_MISSING")
                     if fmt=="pdf" and detail:
                         support=candidate.Y2_NUMBER_SUPPORT[lesson]
@@ -413,7 +434,7 @@ def main():
                             if expected not in auto_folded or auto_geometry is False:
                                 row["issues"].append(fmt+"_AUTO_REFLECTION_MISMATCH")
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
-                    if not check_full_standards(text,row["expected_full_standards"]): row["issues"].append(fmt+"_FULL_DSKP_MISMATCH")
+                    if not (check_full_standards(text,row["expected_full_standards"]) if fmt=="word" else check_native_pdf_standards(text,row["expected_full_standards"])): row["issues"].append(fmt+"_FULL_DSKP_MISMATCH")
                     if lesson in revisions:
                         if not row.get("expected_bbm") or not check_revised_bbm(text,row["expected_bbm"]):
                             row["issues"].append(fmt+"_REVISED_BBM_MISMATCH")

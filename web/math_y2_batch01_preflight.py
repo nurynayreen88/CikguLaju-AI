@@ -47,7 +47,7 @@ def probe(runtime, root=None):
     originals={name:getattr(runtime,name,None) for name in release.HOOKS}
     try:
         install_year2_candidate(runtime,root,Path(runtime.DB_PATH))
-        install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input,single_table_ids=allowed)
+        install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input,single_table_ids=allowed,native_pdf=True)
         release.restrict_installed_hooks(runtime,originals,allowed)
         app=Flask("math_y2_production_synthetic_preflight")
         app.register_blueprint(create_native_sequence_rph_blueprint(runtime))
@@ -67,6 +67,16 @@ def probe(runtime, root=None):
         if len(doc.tables)!=1 or "1.2.1" not in "\n".join(c.text for row in doc.tables[0].rows for c in row.cells):
             raise ValueError("Synthetic Word layout or mapping mismatch")
         print("MATH_Y2_PREFLIGHT_AUTH_WORD_PASS MT2-PDP-003; no customer access",flush=True)
+        result=client.post(route,json={**req,"format":"pdf"},headers={"Authorization":"Bearer "+token})
+        if result.status_code!=200:
+            raise RuntimeError("Synthetic native PDF failed")
+        with fitz.open(stream=result.data,filetype="pdf") as pdf:
+            if len(pdf)!=1 or abs(pdf[0].rect.width-595.28)>2 or abs(pdf[0].rect.height-841.89)>2:
+                raise ValueError("Native PDF geometry mismatch")
+            text=" ".join(pdf[0].get_text().split())
+            if not all(value in text for value in ("1.2.1","2 QA","Semakan sintetik.","Aktiviti 1")):
+                raise ValueError("Native PDF source or teacher metadata mismatch")
+        print("MATH_Y2_PREFLIGHT_AUTH_NATIVE_PDF_PASS MT2-PDP-003; no customer access",flush=True)
         return True
     finally:
         for name,value in originals.items():
