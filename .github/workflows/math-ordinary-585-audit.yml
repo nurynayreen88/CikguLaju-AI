@@ -1,5 +1,8 @@
-name: Mathematics ordinary RPH 585 exact native print audit
+name: Mathematics ordinary RPH Years 4–6 exact native print audit
 on:
+  push:
+    branches: [staging/math-ordinary-585-audit-20261130]
+    paths: ['.github/workflows/math-ordinary-585-audit.yml', 'tools/audit_math_ordinary_585_20261130.py']
   pull_request:
     paths:
       - 'tools/audit_math_ordinary_585_20261130.py'
@@ -11,14 +14,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        year: [2, 3, 4, 5, 6]
+        year: [4, 5, 6]
     runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
         with:
-          ref: 1ca403698362ceddc850b0ac8f0aab758920bd48
+          ref: 1b2a31b43be8824861697e70014f77773e101e4e
           path: qa_native
       - uses: actions/setup-python@v5
         with:

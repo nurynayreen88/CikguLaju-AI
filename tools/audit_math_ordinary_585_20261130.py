@@ -7,7 +7,7 @@ import fitz
 from docx import Document
 from staging.matematik.documents_2027 import lessons_for_year, render_download
 
-PIN="1ca403698362ceddc850b0ac8f0aab758920bd48"
+PIN="1b2a31b43be8824861697e70014f77773e101e4e"
 def norm(s):
     return " ".join(unicodedata.normalize("NFKC",s).split()).casefold()
 def page_check(path):
