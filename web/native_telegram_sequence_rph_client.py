@@ -311,4 +311,13 @@ def request_native_sequence_rph(selection, fmt, *, opener=None):
                 return math_sk_archive.render(args["lesson"], fmt, teacher)
             except Exception as exc:
                 raise NativeRPHUnavailable("Mathematics Year 3 master unavailable") from exc
+    if (args.get("subject") == "MATH" and args.get("year") in MATH_SK_2027_YEARS
+            and route == MATH_SK_2027_ROUTE
+            and re.fullmatch(rf"SK27-MATH-Y{args['year']}-L\d{{3}}", args.get("lesson", ""))):
+        from web import math_sk_upper_archive
+        if args["year"] in math_sk_upper_archive.active_years:
+            try:
+                return math_sk_upper_archive.render(args["year"], args["lesson"], fmt, teacher)
+            except Exception as exc:
+                raise NativeRPHUnavailable("Mathematics master unavailable") from exc
     return io.BytesIO(contents)
