@@ -1,0 +1,122 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_commit": "2d2ecb1d8f0538225c653b415c8db1eaa523962a",
+  "source_blob": "4316561bb81aa16e3f49f03f890d69453a1e79fa",
+  "scope": "Offline Word-master prototype prints, manual transcription from batch02 source, one table; not native runtime or academic signoff.",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-039",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-040",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-041",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-042",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-043",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-044",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-045",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-048",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-049",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-050",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-051",
+      "word": "PASS",
+      "word_derived_pdf": "PASS",
+      "a4_pages": 1,
+      "body_fields_matched": 16,
+      "visual_overview": "PASS",
+      "ready": false
+    }
+  ],
+  "correction": {
+    "lesson_id": "MT2-PDP-041",
+    "field": "phases.exploration",
+    "original": "tiga- tiga",
+    "printed": "tiga-tiga",
+    "bank_changed": false
+  },
+  "archive": "Matematik_T2_5P_QA_Batch02_11.zip",
+  "archive_sha256": "92eeace28b64dd157d6e94feb70d736c5642931ee90b37cc1f6d7be31cd947e4",
+  "cumulative": {
+    "drafts": 111,
+    "print_checked": 23,
+    "remaining": 88
+  }
+}
