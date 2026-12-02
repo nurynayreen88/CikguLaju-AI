@@ -32,6 +32,9 @@ def rtl_paragraph(p,value,bold=False,size=12,center=False):
     pr=p._p.get_or_add_pPr()
     bidi=OxmlElement("w:bidi");bidi.set(qn("w:val"),"1");pr.append(bidi)
     p.alignment=WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.RIGHT
+    if not center:
+        # Logical start aligns to the right for bidi paragraphs in Word and LibreOffice.
+        pr.jc.set(qn("w:val"),"start")
     p.paragraph_format.space_before=Pt(0)
     p.paragraph_format.space_after=Pt(2)
     p.paragraph_format.line_spacing=1.02
