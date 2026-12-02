@@ -20,15 +20,15 @@
     "candidate_head": "af5e80009df89c3f424228edbf5a4cd568751ac6",
     "run_id": 46825637644,
     "jobs": [
-      143269893577,
-      143269892885
+      143269893248,
+      143269893153
     ],
     "artifacts": [
-      15578037297,
-      15578141862
+      15578057311,
+      15576629275
     ],
-    "scope": "PdP001–090; both original native generators. CI conclusion failure preserved; sole issue WORD_PRINT_DETAILED_ACTIVITY_MISSING on 070 is a physical PDF wrap after plus. Manual verification on both exact artifacts established identical non-whitespace Aktiviti Utama text (386 characters each) between DOCX and printed PDF, preserving all operands/operators. No audit rules or source files altered.",
-    "batch05_per_native_version": "89/90 automatic, 1/90 individually verified"
+    "scope": "PdP001–111; both original native generators. CI conclusion failure preserved; sole issue WORD_PRINT_DETAILED_ACTIVITY_MISSING on 070 is a physical PDF wrap after plus. Manual verification on both exact artifacts established identical non-whitespace Aktiviti Utama text (386 characters each) between DOCX and printed PDF, preserving all operands/operators. No audit rules or source files altered.",
+    "batch06_per_native_version": "110/111 automatic, 1/111 individually verified"
   },
   "header_evidence": {
     "status": "PASS",
@@ -57,7 +57,7 @@
     "runtime_layout_commit": "677a564ba44cb2172a284c1237d9e0984f2b18ce",
     "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6",
     "current_audit_run_id": 46825637644,
-    "current_audit_status": "89_AUTO_PASS_PLUS_1_MANUAL_VERIFIED_BOTH_ENGINES",
+    "current_audit_status": "110_AUTO_PASS_PLUS_1_MANUAL_VERIFIED_BOTH_ENGINES",
     "typography_test_commit": "d211dd62ba1ee98c5ba96e30a61200cbd2569e1a",
     "native_api_fixture_commit": "ae85d0a2f4ce29dd90df76f89114310ef98f7a07",
     "multiline_sp_audit_commit": "eba9e7c542bf0d2e0e399b05f9baf1fd6bcfce8d",
@@ -165,6 +165,18 @@
       "scope": "PdP071–090 visual review confirmed in handoff, Word and native PDF A4.",
       "native_pdf": 20,
       "word_print": 20
+    },
+    "batch06_visual": {
+      "status": "PASS",
+      "source_artifact": 15578057311,
+      "scope": "PdP091–111 visual review confirmed in handoff, Word and native PDF A4.",
+      "native_pdf": 21,
+      "word_print": 21
+    },
+    "batch05_live": {
+      "status": "PASS",
+      "deploy": "dep-dc7rvphjfqoc73fkhdcg",
+      "activation_log": "MATH_SK_LEGACY_Y2_RELEASE_ACTIVE 90"
     }
   },
   "candidate_git_blobs": {
@@ -191,10 +203,10 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Confirm active count 90 and customer account downloads.",
-  "release_priority": "Roll out PdP071–090, cumulative 90.",
+  "blocker": "Confirm active count 111 and customer account downloads.",
+  "release_priority": "Roll out PdP091–111, cumulative 111.",
   "current_deploy_observation": {
-    "native_last_live": "78956f1ced3ba2d6916d595302f3b7ed4eb3a046",
+    "native_last_live": "d7e95368eae5acb30695e6dd8357d50b85243f66",
     "web_last_live": "1f4f030ddddde2bb7eb29777bc433572d64b03d7"
   },
   "approved_lesson_ids": [
@@ -287,29 +299,51 @@
     "MT2-PDP-087",
     "MT2-PDP-088",
     "MT2-PDP-089",
-    "MT2-PDP-090"
+    "MT2-PDP-090",
+    "MT2-PDP-091",
+    "MT2-PDP-092",
+    "MT2-PDP-093",
+    "MT2-PDP-094",
+    "MT2-PDP-095",
+    "MT2-PDP-096",
+    "MT2-PDP-097",
+    "MT2-PDP-098",
+    "MT2-PDP-099",
+    "MT2-PDP-100",
+    "MT2-PDP-101",
+    "MT2-PDP-102",
+    "MT2-PDP-103",
+    "MT2-PDP-104",
+    "MT2-PDP-105",
+    "MT2-PDP-106",
+    "MT2-PDP-107",
+    "MT2-PDP-108",
+    "MT2-PDP-109",
+    "MT2-PDP-110",
+    "MT2-PDP-111"
   ],
   "pending_batch_lesson_ids": [
-    "MT2-PDP-071",
-    "MT2-PDP-072",
-    "MT2-PDP-073",
-    "MT2-PDP-074",
-    "MT2-PDP-075",
-    "MT2-PDP-076",
-    "MT2-PDP-077",
-    "MT2-PDP-078",
-    "MT2-PDP-079",
-    "MT2-PDP-080",
-    "MT2-PDP-081",
-    "MT2-PDP-082",
-    "MT2-PDP-083",
-    "MT2-PDP-084",
-    "MT2-PDP-085",
-    "MT2-PDP-086",
-    "MT2-PDP-087",
-    "MT2-PDP-088",
-    "MT2-PDP-089",
-    "MT2-PDP-090"
+    "MT2-PDP-091",
+    "MT2-PDP-092",
+    "MT2-PDP-093",
+    "MT2-PDP-094",
+    "MT2-PDP-095",
+    "MT2-PDP-096",
+    "MT2-PDP-097",
+    "MT2-PDP-098",
+    "MT2-PDP-099",
+    "MT2-PDP-100",
+    "MT2-PDP-101",
+    "MT2-PDP-102",
+    "MT2-PDP-103",
+    "MT2-PDP-104",
+    "MT2-PDP-105",
+    "MT2-PDP-106",
+    "MT2-PDP-107",
+    "MT2-PDP-108",
+    "MT2-PDP-109",
+    "MT2-PDP-110",
+    "MT2-PDP-111"
   ],
   "startup_native_review": true
 }
