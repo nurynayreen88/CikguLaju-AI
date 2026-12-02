@@ -102,7 +102,32 @@ def check_full_standards(text, expected):
     folded=" ".join(re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", text.casefold()).split())
     for label,next_label in (("STANDARD KANDUNGAN","standard pembelajaran"),("STANDARD PEMBELAJARAN","objektif pembelajaran")):
         match=re.search(label.casefold()+r"\s*:?\s*(.*?)\s*"+next_label,folded)
-        if not match or " ".join(match.group(1).split()).rstrip(".")!=" ".join(expected[label].casefold().split()).rstrip("."):
+        if not match:
+            return False
+        wanted=expected[label]
+        if label=="STANDARD PEMBELAJARAN":
+            # The approved layout puts each separate SP on its own line.
+            # For roman subclauses of the same standard, print the common
+            # code and description once, retaining each numbered subclause.
+            entries=[]
+            prior=None
+            for entry in re.split(r";\s*(?=\d+\.\d+\.\d+\b)", wanted):
+                entry=entry.strip()
+                sub=re.fullmatch(r"(\d+\.\d+\.\d+)\(([ivxl]+)\)\s+(.+?):\s*\(\2\)\s*(.+)",entry,re.I|re.S)
+                if sub:
+                    code,number,description,body=sub.groups()
+                    identity=(code,description)
+                    if identity!=prior:
+                        entries.append(code+" "+description+":")
+                    entries.append("("+number+") "+body)
+                    prior=identity
+                else:
+                    entries.append(entry)
+                    prior=None
+            wanted=" ".join(entries)
+        actual=match.group(1).strip().rstrip(".")
+        if actual!=" ".join(wanted.casefold().split()).rstrip("."):
+            print("STANDARD_MISMATCH",label,repr(actual),repr(wanted),flush=True)
             return False
     return True
 
