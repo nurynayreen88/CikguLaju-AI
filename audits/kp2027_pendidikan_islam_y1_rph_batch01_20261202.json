@@ -1,0 +1,628 @@
+{
+  "schema": "kp2027-pi-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Islam",
+  "year": 1,
+  "source": {
+    "mapping_blob": "2e261ec547423b3cca94b5417c82ba40b4a3928e",
+    "dk_drive_id": "1yg9-rpiePVdNP4N5McTSSA9HuywDkdPe",
+    "text_crosscheck": "Jawi PDF text extraction does not permit exact substring verification; original page visual comparison required"
+  },
+  "scope": "001–012 shared A/B, Rumi working content with exact mapped Jawi SP; final full Jawi RTL, numerals, Amiri, source-page verification, timing and print QA pending",
+  "records": [
+    {
+      "id": "PI-KP2027-Y1-CAND-001",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Hijaiyah: ا ب ت ث ج ح خ",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "objective": "Mengenal bentuk tujuh huruf hijaiyah tunggal awal.",
+      "success_criteria": "Padankan sekurang-kurangnya lima daripada tujuh bentuk huruf dengan model.",
+      "set_induction": "Guru membuka kad besar ا dan ب, murid memerhati bentuk dan titik.",
+      "main_activities": [
+        {
+          "title": "Kenal bentuk",
+          "steps": [
+            "Guru perkenal ا ب ت ث ج ح خ satu persatu dengan sebutan model; murid menelusuri bentuk dengan jari."
+          ]
+        },
+        {
+          "title": "Padanan kad",
+          "steps": [
+            "Murid padankan bentuk huruf tunggal yang sama serta bandingkan bilangan dan kedudukan titik."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid memilih bentuk sepadan bagi tujuh kad rawak tanpa meniru rakan."
+          ]
+        }
+      ],
+      "closure": "Ulang bentuk yang mempunyai titik berbeza.",
+      "remedial": "Kurangkan pilihan kepada dua kad dan gunakan kad besar.",
+      "enrichment": "Bezakan tiga bentuk yang hampir sama.",
+      "materials": "Kad huruf, kad titik",
+      "assessment": "Rekod padanan tepat; sebutan hanya dimodelkan pada tahap kenal bentuk.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-002",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Salam Amalan Sunnah",
+      "learning_field": "Bidang Hadis",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Bacaan dan Kefahaman Hadis Pilihan"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "ملقساناکن تونتوتن سنة ممبري سالم",
+        "pdf_page": 39
+      },
+      "source_focus": [
+        "Nyatakan tuntutan hadis memberi salam."
+      ],
+      "objective": "Menyatakan tuntutan hadis supaya memberi salam dalam pertemuan.",
+      "success_criteria": "Nyatakan tuntutan memberi salam dan kenal pasti dua situasi sesuai.",
+      "set_induction": "Guru lakonkan dua rakan bertemu di pintu kelas.",
+      "main_activities": [
+        {
+          "title": "Kenal tuntutan hadis",
+          "steps": [
+            "Guru jelaskan dengan bahasa mudah bahawa hadis menggalakkan amalan memberi salam; gunakan teks hadis daripada DK atau bahan guru yang disahkan."
+          ]
+        },
+        {
+          "title": "Kad situasi",
+          "steps": [
+            "Murid memilih gambar pertemuan seperti tiba di kelas dan bertemu guru serta menyatakan amalan memberi salam."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tuntutan memberi salam dan memilih dua situasi yang sesuai."
+          ]
+        }
+      ],
+      "closure": "Ulang mesej bahawa memberi salam ialah amalan sunnah.",
+      "remedial": "Beri gambar dan rangka ayat mudah.",
+      "enrichment": "Cadangkan satu lagi situasi memberi salam.",
+      "materials": "Kad situasi, teks hadis rujukan guru",
+      "assessment": "Rekod tuntutan dan dua pilihan; semak lafaz sumber sebelum cetakan akhir.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-003",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Jawi: ا ب ت ث ج چ",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.1",
+        "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+        "pdf_page": 67
+      },
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "objective": "Mengenal bentuk huruf Jawi tunggal yang dipilih.",
+      "success_criteria": "Padankan lima daripada enam bentuk huruf dengan kad model.",
+      "set_induction": "Guru tunjuk ب dan ت serta minta murid memerhati titik.",
+      "main_activities": [
+        {
+          "title": "Bentuk dan titik",
+          "steps": [
+            "Murid memerhati ا ب ت ث ج چ pada kad tunggal; guru menerangkan perbezaan bentuk dan titik."
+          ]
+        },
+        {
+          "title": "Permainan pasangan",
+          "steps": [
+            "Murid padankan bentuk yang sama dan bandingkan ج dengan چ."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid memilih kad yang sepadan untuk enam contoh huruf tanpa menyalin jawapan rakan."
+          ]
+        }
+      ],
+      "closure": "Ulang perbezaan titik ج dan چ.",
+      "remedial": "Gunakan dua bentuk pada satu masa.",
+      "enrichment": "Susun kad mengikut bilangan titik.",
+      "materials": "Kad huruf Jawi besar, kad padanan",
+      "assessment": "Rekod lima padanan tepat; fokus pengenalan, bukan tulisan.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-004",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Hijaiyah: د ذ ر ز س ش ص",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "objective": "Mengenal bentuk tujuh huruf hijaiyah tunggal seterusnya.",
+      "success_criteria": "Padankan lima daripada tujuh bentuk dengan model yang betul.",
+      "set_induction": "Guru tunjuk د dan ذ serta perbezaan titik.",
+      "main_activities": [
+        {
+          "title": "Kenal kumpulan bentuk",
+          "steps": [
+            "Guru perkenal د ذ ر ز س ش ص dengan model sebutan, murid memerhati persamaan dan perbezaan."
+          ]
+        },
+        {
+          "title": "Cari pasangan",
+          "steps": [
+            "Murid padankan kad bentuk yang sama dan bezakan د/ذ, ر/ز serta س/ش."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid memilih bentuk sepadan bagi tujuh kad rawak."
+          ]
+        }
+      ],
+      "closure": "Ulang bentuk yang sering tertukar.",
+      "remedial": "Gunakan pasangan dua bentuk dengan kontras titik.",
+      "enrichment": "Cari huruf yang sama dalam set kad campuran.",
+      "materials": "Kad huruf, papan padanan",
+      "assessment": "Rekod tujuh padanan, sasaran lima tepat.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-005",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Hukum Memberi dan Menjawab Salam",
+      "learning_field": "Bidang Hadis",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Bacaan dan Kefahaman Hadis Pilihan"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "ملقساناکن تونتوتن سنة ممبري سالم",
+        "pdf_page": 39
+      },
+      "source_focus": [
+        "Terangkan hukum memberi dan menjawab salam."
+      ],
+      "objective": "Menerangkan hukum memberi dan menjawab salam dalam situasi asas.",
+      "success_criteria": "Bezakan hukum memberi salam (sunat) dan menjawab salam (wajib) dalam situasi seorang penerima.",
+      "set_induction": "Guru lakon seorang murid memberi salam dan seorang lagi menjawab.",
+      "main_activities": [
+        {
+          "title": "Kenal dua hukum",
+          "steps": [
+            "Guru menerangkan hukum memberi salam ialah sunat dan menjawab salam kepada seorang penerima ialah wajib; perincian kumpulan dirujuk kepada guru."
+          ]
+        },
+        {
+          "title": "Padankan tindakan",
+          "steps": [
+            "Murid padankan kad memberi dan menjawab salam dengan hukum yang betul berdasarkan dua situasi bergambar."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menjawab dua soalan ringkas tentang hukum dalam situasi seorang pemberi dan seorang penerima."
+          ]
+        }
+      ],
+      "closure": "Rumus perbezaan dua hukum.",
+      "remedial": "Gunakan dua kad hukum dan ulang contoh.",
+      "enrichment": "Jelaskan tindakan apabila seorang rakan memberi salam.",
+      "materials": "Kad situasi, kad hukum",
+      "assessment": "Rekod dua padanan hukum yang betul; perincian hukum berjemaah belum diuji.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-006",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Jawi: ح خ د ذ ر ز",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.1",
+        "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+        "pdf_page": 67
+      },
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "objective": "Mengenal bentuk enam huruf Jawi tunggal seterusnya.",
+      "success_criteria": "Padankan lima daripada enam bentuk huruf dengan model.",
+      "set_induction": "Guru tunjuk ح dan خ, murid memerhati titik.",
+      "main_activities": [
+        {
+          "title": "Bandingkan bentuk",
+          "steps": [
+            "Guru paparkan ح خ د ذ ر ز, murid mengenal persamaan bentuk dan kedudukan titik."
+          ]
+        },
+        {
+          "title": "Bingo bentuk",
+          "steps": [
+            "Murid mencari kad yang sepadan dengan bentuk yang guru paparkan; fokus pengecaman visual."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid padankan enam bentuk pada lembaran atau kad individu."
+          ]
+        }
+      ],
+      "closure": "Ulang pasangan bentuk bertitik dan tanpa titik.",
+      "remedial": "Kurangkan pilihan kepada dua bentuk.",
+      "enrichment": "Kenal pasti huruf yang sama dalam kad bercampur.",
+      "materials": "Kad huruf, papan bingo",
+      "assessment": "Rekod lima padanan tepat.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-007",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Hijaiyah: ض ط ظ ع غ ف ق",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "objective": "Mengenal tujuh bentuk huruf hijaiyah tunggal.",
+      "success_criteria": "Padankan lima daripada tujuh bentuk dengan model.",
+      "set_induction": "Guru menunjukkan ط dan ظ untuk membandingkan bentuk.",
+      "main_activities": [
+        {
+          "title": "Kenal bentuk baharu",
+          "steps": [
+            "Guru paparkan ض ط ظ ع غ ف ق secara berperingkat dan model sebutan tanpa memaksa penguasaan makhraj pada tahap ini."
+          ]
+        },
+        {
+          "title": "Kumpulan huruf",
+          "steps": [
+            "Murid mengasingkan kad mengikut bentuk dan titik serta memadankan kad yang sama."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid memilih tujuh bentuk yang sepadan daripada pilihan rawak."
+          ]
+        }
+      ],
+      "closure": "Ulang perbezaan ع/غ dan ط/ظ.",
+      "remedial": "Beri dua kad dan bimbing pemerhatian.",
+      "enrichment": "Gabungkan bentuk baharu dengan huruf terdahulu.",
+      "materials": "Kad huruf besar, papan kumpulan",
+      "assessment": "Rekod lima padanan tepat.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-008",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Cara Memberi dan Menjawab Salam",
+      "learning_field": "Bidang Hadis",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Bacaan dan Kefahaman Hadis Pilihan"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "ملقساناکن تونتوتن سنة ممبري سالم",
+        "pdf_page": 39
+      },
+      "source_focus": [
+        "Jelaskan cara memberi dan menjawab salam mengikut sunnah."
+      ],
+      "objective": "Menjelaskan cara memberi dan menjawab salam mengikut sunnah melalui contoh mudah.",
+      "success_criteria": "Demonstrasikan lafaz memberi dan menjawab salam dengan betul dalam dua lakonan berpandu.",
+      "set_induction": "Guru model pertemuan dua watak secara sopan.",
+      "main_activities": [
+        {
+          "title": "Model lafaz",
+          "steps": [
+            "Guru membimbing lafaz السلام عليكم dan وعليكم السلام dengan sebutan yang tepat; murid mendengar dan mengulang."
+          ]
+        },
+        {
+          "title": "Lakonan pasangan",
+          "steps": [
+            "Murid bergilir menjadi pemberi dan penerima salam dalam situasi masuk kelas dan bertemu rakan."
+          ]
+        },
+        {
+          "title": "Demonstrasi individu",
+          "steps": [
+            "Guru memerhati setiap murid melakukan kedua-dua peranan dengan bimbingan jika diperlukan."
+          ]
+        }
+      ],
+      "closure": "Ulang lafaz dan adab secara sopan.",
+      "remedial": "Beri kad lafaz dan model perlahan.",
+      "enrichment": "Lakonkan satu situasi tambahan bersama rakan.",
+      "materials": "Kad lafaz, gambar pertemuan",
+      "assessment": "Senarai semak lafaz dan dua peranan; semak sebutan guru.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-009",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Jawi: س ش ص ض ط ظ",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.1",
+        "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+        "pdf_page": 67
+      },
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "objective": "Mengenal enam bentuk huruf Jawi tunggal.",
+      "success_criteria": "Padankan lima daripada enam huruf dengan model.",
+      "set_induction": "Guru tunjuk س dan ش serta titiknya.",
+      "main_activities": [
+        {
+          "title": "Kenal bentuk",
+          "steps": [
+            "Guru paparkan س ش ص ض ط ظ; murid memerhati rupa dan kedudukan titik."
+          ]
+        },
+        {
+          "title": "Teka bentuk",
+          "steps": [
+            "Murid memadankan kad bentuk dan mengelaskan pasangan yang hampir sama."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid memilih bentuk sepadan untuk enam kad yang ditunjukkan secara rawak."
+          ]
+        }
+      ],
+      "closure": "Ulang pasangan س/ش dan ص/ض.",
+      "remedial": "Gunakan kad besar dengan titik jelas.",
+      "enrichment": "Campurkan dua huruf terdahulu untuk pengukuhan.",
+      "materials": "Kad huruf, kad pasangan",
+      "assessment": "Rekod lima padanan tepat.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-010",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sebut Huruf Hijaiyah dengan Makhraj: ك ل م ن ه و ي",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Sebut dengan makhraj yang betul."
+      ],
+      "objective": "Menyebut huruf hijaiyah tunggal pilihan dengan bimbingan makhraj yang tepat.",
+      "success_criteria": "Sebut lima daripada tujuh huruf pilihan dengan makhraj yang disemak guru.",
+      "set_induction": "Guru tunjuk kad ك dan ل serta model sebutan yang betul.",
+      "main_activities": [
+        {
+          "title": "Talaqqi berpandu",
+          "steps": [
+            "Guru memperkenalkan ك ل م ن ه و ي dan memodelkan makhraj setiap huruf; murid mendengar dan mengulang secara berperingkat."
+          ]
+        },
+        {
+          "title": "Latihan sebutan",
+          "steps": [
+            "Murid menyebut kad huruf secara bergilir; guru membetulkan sebutan secara individu, bukan berdasarkan transliterasi Rumi."
+          ]
+        },
+        {
+          "title": "Semak sebutan",
+          "steps": [
+            "Guru tunjuk tujuh huruf tunggal dalam susunan rawak dan menilai sebutan setiap murid."
+          ]
+        }
+      ],
+      "closure": "Ulang dua huruf yang memerlukan pengukuhan.",
+      "remedial": "Latih dua huruf dengan model perlahan.",
+      "enrichment": "Sebut huruf terdahulu yang sudah dikenal dalam set campuran.",
+      "materials": "Kad hijaiyah, model sebutan guru",
+      "assessment": "Rekod makhraj dan ketepatan lima daripada tujuh huruf; semak bentuk ya sumber asal.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-011",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Salam Mengeratkan Hubungan",
+      "learning_field": "Bidang Hadis",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Bacaan dan Kefahaman Hadis Pilihan"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "ملقساناکن تونتوتن سنة ممبري سالم",
+        "pdf_page": 39
+      },
+      "source_focus": [
+        "Huraikan kesan amalan memberi salam.",
+        "Sarankan tindakan berdasarkan situasi."
+      ],
+      "objective": "Menghuraikan kesan amalan memberi salam dan mencadangkan tindakan dalam situasi harian.",
+      "success_criteria": "Nyatakan dua kesan yang munasabah dan satu tindakan sesuai dalam situasi bergambar.",
+      "set_induction": "Guru tunjuk dua watak bertemu dan saling memberi salam.",
+      "main_activities": [
+        {
+          "title": "Kenal kesan baik",
+          "steps": [
+            "Murid bincang bagaimana salam menyampaikan doa kesejahteraan dan mengeratkan hubungan."
+          ]
+        },
+        {
+          "title": "Pilih tindakan",
+          "steps": [
+            "Murid meneliti gambar bertemu guru, rakan dan ahli keluarga; cadangkan cara memberi atau menjawab salam."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan dua kesan amalan salam dan mencadangkan satu tindakan untuk gambar baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus amalan salam dengan adab.",
+      "remedial": "Gunakan gambar pilihan dan rangka jawapan.",
+      "enrichment": "Jelaskan satu sebab tindakan yang dicadangkan.",
+      "materials": "Kad situasi, gambar pertemuan",
+      "assessment": "Rekod dua kesan dan satu tindakan sesuai.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-012",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Huruf Jawi: ع غ ڠ ف ڤ ق ك ݢ",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.1",
+        "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+        "pdf_page": 67
+      },
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "objective": "Mengenal bentuk huruf Jawi tunggal pilihan termasuk huruf tambahan Jawi.",
+      "success_criteria": "Padankan enam daripada lapan bentuk dengan model.",
+      "set_induction": "Guru tunjuk ع dan ڠ serta perbezaan titik.",
+      "main_activities": [
+        {
+          "title": "Kenal bentuk dan titik",
+          "steps": [
+            "Guru paparkan ع غ ڠ ف ڤ ق ك ݢ, memodelkan bentuk tunggal dan sebutan tanpa menyamakan semua huruf dengan hijaiyah."
+          ]
+        },
+        {
+          "title": "Padanan kumpulan",
+          "steps": [
+            "Murid mengasingkan bentuk hampir sama dan memadankan setiap kad dengan model."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid memilih bentuk yang sama bagi lapan kad rawak."
+          ]
+        }
+      ],
+      "closure": "Ulang perbezaan ف/ڤ dan ك/ݢ.",
+      "remedial": "Beri dua pilihan bentuk yang jelas.",
+      "enrichment": "Cari huruf tambahan Jawi dalam kad campuran.",
+      "materials": "Kad Jawi, papan bentuk",
+      "assessment": "Rekod enam padanan; semak bentuk glif ga dalam font Amiri sebelum cetak.",
+      "cross_curricular_element": "Nilai murni: adab, hormat dan ketekunan",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}
