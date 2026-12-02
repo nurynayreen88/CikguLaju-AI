@@ -1,0 +1,628 @@
+{
+  "schema": "kp2027-pi-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Islam",
+  "year": 1,
+  "source": {
+    "mapping_blob": "2e261ec547423b3cca94b5417c82ba40b4a3928e",
+    "dk_drive_id": "1yg9-rpiePVdNP4N5McTSSA9HuywDkdPe",
+    "text_crosscheck": "Jawi PDF text extraction does not permit exact substring verification; original page visual comparison required"
+  },
+  "scope": "025–036; source-linked Rumi working content with exact mapped Jawi SP and A/B focus; full Jawi conversion, academic and print QA pending.",
+  "records": [
+    {
+      "id": "PI-KP2027-Y1-CAND-025",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Bacaan Huruf Berbaris Satu",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.2",
+        "text": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Baca dengan betul dan bertajwid."
+      ],
+      "objective": "Membaca huruf hijaiyah berbaris satu dengan betul berpandukan model guru.",
+      "success_criteria": "Baca sekurang-kurangnya lima daripada enam kad huruf berbaris satu dengan tepat.",
+      "set_induction": "Guru menunjukkan بَ بِ بُ dan membaca setiap contoh.",
+      "main_activities": [
+        {
+          "title": "Talaqqi bacaan",
+          "steps": [
+            "Guru memperdengarkan enam contoh بَ بِ بُ تَ تِ تُ dengan makhraj dan baris betul; murid mendengar dan mengulang."
+          ]
+        },
+        {
+          "title": "Pusingan kad",
+          "steps": [
+            "Murid bergilir membaca kad berbaris satu; guru memberi pembetulan terus pada bacaan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Guru menunjukkan enam kad dalam urutan baharu; murid membaca tanpa model serentak."
+          ]
+        }
+      ],
+      "closure": "Ulang bacaan yang memerlukan pembetulan.",
+      "remedial": "Bimbing dua contoh dengan baris berbeza secara perlahan.",
+      "enrichment": "Baca tiga kad huruf lain yang telah dipelajari.",
+      "materials": "Kad huruf berbaris, model bacaan guru",
+      "assessment": "Rekod ketepatan lima daripada enam bacaan; fokus amali, bukan hafalan hukum tajwid.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-026",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Lima Rukun Islam",
+      "learning_field": "Bidang Akidah",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Keimanan Asas Kehidupan Mukmin"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "مياقيني رکن إسلام",
+        "pdf_page": 43
+      },
+      "source_focus": [
+        "Terangkan rukun Islam."
+      ],
+      "objective": "Menerangkan lima rukun Islam secara ringkas dengan bimbingan.",
+      "success_criteria": "Nyatakan lima rukun dan terangkan dua daripadanya secara ringkas.",
+      "set_induction": "Guru memaparkan carta lima petak daripada PdP terdahulu.",
+      "main_activities": [
+        {
+          "title": "Kenal lima rukun",
+          "steps": [
+            "Guru menerangkan mengucap dua kalimah syahadah, solat lima waktu, zakat, puasa Ramadan dan haji bagi yang berkemampuan."
+          ]
+        },
+        {
+          "title": "Padanan gambar",
+          "steps": [
+            "Murid memadankan kad rukun dengan gambar atau penerangan yang sesuai, termasuk syarat kemampuan bagi haji."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyusun lima kad dan menerangkan dua rukun menggunakan bahasa mudah."
+          ]
+        }
+      ],
+      "closure": "Rumus lima asas amalan Islam.",
+      "remedial": "Gunakan carta bernombor dan kad frasa ringkas.",
+      "enrichment": "Terangkan satu lagi rukun dengan contoh yang sesuai.",
+      "materials": "Carta, kad rukun, gambar situasi",
+      "assessment": "Rekod lima nama dan dua penerangan betul.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-027",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Tulis Huruf Jawi Tunggal: ر ز س ڠ ف ڤ",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.1",
+        "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+        "pdf_page": 67
+      },
+      "source_focus": [
+        "Tulis huruf Jawi tunggal dengan betul."
+      ],
+      "objective": "Menulis enam huruf Jawi tunggal pilihan dengan bentuk serta titik betul.",
+      "success_criteria": "Tulis lima daripada enam huruf mengikut model.",
+      "set_induction": "Guru membandingkan bentuk ر dan ز pada carta Jawi.",
+      "main_activities": [
+        {
+          "title": "Model tulisan",
+          "steps": [
+            "Guru menunjukkan bentuk tunggal ر ز س ڠ ف ڤ mengikut carta yang disahkan, termasuk kedudukan titik."
+          ]
+        },
+        {
+          "title": "Latihan stesen",
+          "steps": [
+            "Murid menelusuri bentuk besar, menekap dan menyalin enam huruf dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyalin enam huruf pada ruang berasingan; guru menyemak titik dan bentuk."
+          ]
+        }
+      ],
+      "closure": "Ulang pembetulan satu huruf.",
+      "remedial": "Gunakan dua kad besar dan tanda mula.",
+      "enrichment": "Tulis dua huruf daripada ingatan selepas model dialihkan.",
+      "materials": "Carta Jawi, kad model, pensel",
+      "assessment": "Rekod lima bentuk tepat; semak glif dan arah tulisan.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-028",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Bacaan Huruf Bertanwin",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.2",
+        "text": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Baca dengan betul dan bertajwid."
+      ],
+      "objective": "Membaca huruf hijaiyah bertanda tanwin dengan betul dan bertajwid melalui amali.",
+      "success_criteria": "Baca lima daripada enam contoh huruf bertanwin dengan tepat.",
+      "set_induction": "Guru membandingkan بَ dengan بً melalui model bacaan.",
+      "main_activities": [
+        {
+          "title": "Talaqqi tanwin",
+          "steps": [
+            "Guru memperdengarkan enam kad yang menggunakan baris dua atas, bawah dan hadapan pada huruf yang dikenal, dengan penulisan disemak guru."
+          ]
+        },
+        {
+          "title": "Latihan bacaan campuran",
+          "steps": [
+            "Murid membaca kad tanwin mengikut giliran, membezakan tanda dan bunyi daripada baris satu."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Guru menunjukkan enam kad bertanwin secara rawak; murid membaca, guru merekod ketepatan sebelum pembetulan."
+          ]
+        }
+      ],
+      "closure": "Ulang bacaan satu contoh bagi setiap jenis tanwin.",
+      "remedial": "Model dua contoh secara perlahan dan bimbing ulangan.",
+      "enrichment": "Baca kad campuran baris satu dan tanwin yang telah disemak.",
+      "materials": "Kad bacaan bertanwin yang disahkan guru",
+      "assessment": "Rekod lima bacaan tepat; tidak menguji teori hukum tajwid.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-029",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Meyakini dan Mengamalkan Rukun Islam",
+      "learning_field": "Bidang Akidah",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Keimanan Asas Kehidupan Mukmin"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "مياقيني رکن إسلام",
+        "pdf_page": 43
+      },
+      "source_focus": [
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun Islam.",
+        "Sarankan tindakan membuktikan keimanan kepada rukun Islam berdasarkan situasi."
+      ],
+      "objective": "Menghuraikan kesan baik meyakini rukun Islam dan mencadangkan tindakan yang sesuai.",
+      "success_criteria": "Nyatakan satu kesan baik, satu akibat mengabaikan keyakinan dan satu tindakan sesuai.",
+      "set_induction": "Guru menceritakan watak yang berusaha menjaga solat dan amanah.",
+      "main_activities": [
+        {
+          "title": "Bincang kesan",
+          "steps": [
+            "Guru menerangkan hubungan keyakinan dengan usaha beribadah dan disiplin, serta kesan mengabaikan tuntutan agama tanpa melabel keimanan murid."
+          ]
+        },
+        {
+          "title": "Pilih tindakan",
+          "steps": [
+            "Murid memilih tindakan dalam situasi rekaan seperti mendengar azan atau belajar tentang puasa dan menerangkan sebab."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan satu kesan baik, satu akibat dan satu tindakan bagi gambar baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa keyakinan disertai usaha mengamalkan tuntutan mengikut kemampuan.",
+      "remedial": "Gunakan kad situasi dan rangka jawapan.",
+      "enrichment": "Jelaskan sebab satu tindakan sesuai.",
+      "materials": "Kad situasi, carta rukun Islam",
+      "assessment": "Rekod tiga respons; tidak menilai atau menyiasat amalan peribadi keluarga.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-030",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Tulis Huruf Jawi Tunggal: ق ک ݢ ل م ن",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.1",
+        "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+        "pdf_page": 67
+      },
+      "source_focus": [
+        "Tulis huruf Jawi tunggal dengan betul."
+      ],
+      "objective": "Menulis enam huruf Jawi tunggal pilihan dengan bentuk dan titik betul.",
+      "success_criteria": "Tulis lima daripada enam huruf berdasarkan model yang disahkan.",
+      "set_induction": "Guru menunjukkan ک dan ݢ serta perbezaan titik.",
+      "main_activities": [
+        {
+          "title": "Kenal model",
+          "steps": [
+            "Guru memodelkan ق ک ݢ ل م ن daripada carta Jawi dan menunjukkan arah pembentukan."
+          ]
+        },
+        {
+          "title": "Latihan papan mini",
+          "steps": [
+            "Murid menulis huruf satu demi satu pada papan mini, memeriksa bentuk dengan kad model."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyalin enam huruf pada lembaran; guru memberi pembetulan khusus."
+          ]
+        }
+      ],
+      "closure": "Ulang beza ک dan ݢ.",
+      "remedial": "Gunakan dua model besar pada satu masa.",
+      "enrichment": "Tulis dua huruf pilihan tanpa tekapan.",
+      "materials": "Carta Jawi, papan mini, lembaran",
+      "assessment": "Rekod lima tulisan tepat; semak bentuk ga dan kaf dalam cetakan.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-031",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenal Huruf Mad Alif",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.3",
+        "text": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad."
+      ],
+      "objective": "Mengecam huruf berbaris atas yang bersambung dengan alif mad.",
+      "success_criteria": "Kenal pasti empat daripada lima contoh yang mengandungi alif mad.",
+      "set_induction": "Guru memperlihatkan بَ dan بَا dengan bacaan model.",
+      "main_activities": [
+        {
+          "title": "Bandingkan kad",
+          "steps": [
+            "Guru menunjukkan pasangan pendek dan panjang seperti بَ/بَا, تَ/تَا dan نَ/نَا; murid meneliti tambahan alif."
+          ]
+        },
+        {
+          "title": "Padanan bentuk",
+          "steps": [
+            "Murid memadankan huruf berbaris atas dengan bentuk bersambung alif mad; guru memodelkan bacaan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid memilih empat daripada lima contoh alif mad pada kad campuran yang disahkan guru."
+          ]
+        }
+      ],
+      "closure": "Ulang tanda baris atas dan bentuk alif mad.",
+      "remedial": "Hadkan kepada dua kad kontras.",
+      "enrichment": "Kenal alif mad pada kad huruf lain.",
+      "materials": "Kad kontras, model bacaan guru",
+      "assessment": "Rekod pengecaman bentuk, bukan teori hukum tajwid.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-032",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pengertian Beriman kepada Allah",
+      "learning_field": "Bidang Akidah",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Keimanan Asas Kehidupan Mukmin"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "برايمان کڤد الله",
+        "pdf_page": 44
+      },
+      "source_focus": [
+        "Nyatakan pengertian beriman kepada Allah."
+      ],
+      "objective": "Menyatakan pengertian beriman kepada Allah dengan bahasa mudah.",
+      "success_criteria": "Nyatakan bahawa Allah itu ada dan Maha Esa serta satu contoh ungkapan syukur.",
+      "set_induction": "Guru mengajak murid memerhatikan gambar alam.",
+      "main_activities": [
+        {
+          "title": "Kenal pengertian",
+          "steps": [
+            "Guru menerangkan bahawa beriman kepada Allah bermaksud meyakini kewujudan dan keesaan Allah serta sifat kesempurnaan-Nya dengan bahasa mudah."
+          ]
+        },
+        {
+          "title": "Bina ayat",
+          "steps": [
+            "Murid memilih kad frasa dan melengkapkan ayat pengertian dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan pengertian ringkas dan satu ungkapan syukur."
+          ]
+        }
+      ],
+      "closure": "Rumus pengertian tanpa menggambarkan zat Allah.",
+      "remedial": "Beri dua pilihan kad frasa.",
+      "enrichment": "Nyatakan satu contoh mensyukuri nikmat Allah.",
+      "materials": "Gambar alam, kad frasa",
+      "assessment": "Rekod pengertian dan contoh syukur; bukan penilaian akidah peribadi.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-033",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Huruf Jawi Tidak Bersambung Selepasnya",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.2",
+        "text": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+        "pdf_page": 68
+      },
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "objective": "Mengenal dan menulis empat huruf Jawi yang tidak bersambung dengan huruf selepasnya.",
+      "success_criteria": "Kenal pasti dan tulis sekurang-kurangnya tiga daripada empat huruf ا د ر ز.",
+      "set_induction": "Guru menunjukkan kad ا د ر ز dan ruang pemisah.",
+      "main_activities": [
+        {
+          "title": "Pemerhatian bentuk",
+          "steps": [
+            "Guru memodelkan bentuk empat huruf yang tidak menyambung ke huruf selepasnya, menggunakan pasangan tulisan disahkan guru."
+          ]
+        },
+        {
+          "title": "Latihan tulis",
+          "steps": [
+            "Murid menulis empat huruf tunggal dan menyalin pasangan contoh dengan ruang pemisah yang betul."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid mengenal pasti dan menulis empat contoh; guru menyemak bentuk serta pemisahan."
+          ]
+        }
+      ],
+      "closure": "Ulang bahawa huruf tertentu tidak menyambung ke huruf selepasnya.",
+      "remedial": "Gunakan dua huruf dan tanda ruang.",
+      "enrichment": "Kenal contoh lain daripada carta rasmi.",
+      "materials": "Kad huruf, carta sambungan, lembaran",
+      "assessment": "Rekod sekurang-kurangnya tiga pengecaman dan tulisan betul.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-034",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenal Huruf Mad Wau dan Ya",
+      "learning_field": "Bidang al-Quran",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Asas Bacaan al-Quran"
+      },
+      "learning_standard": {
+        "code": "1.1.3",
+        "text": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+        "pdf_page": 31
+      },
+      "source_focus": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad."
+      ],
+      "objective": "Mengecam huruf berbaris hadapan bersambung wau mad dan huruf berbaris bawah bersambung ya mad.",
+      "success_criteria": "Kenal pasti empat daripada lima contoh wau atau ya mad dengan tepat.",
+      "set_induction": "Guru menunjukkan بُ/بُو dan بِ/بِي sambil membaca model.",
+      "main_activities": [
+        {
+          "title": "Bandingkan bentuk",
+          "steps": [
+            "Guru memperlihatkan kad seperti تُو، نُو، تِي، نِي serta contoh baris tunggal; murid mengenal pasangan baris dan huruf mad."
+          ]
+        },
+        {
+          "title": "Pengelasan kad",
+          "steps": [
+            "Murid mengelaskan kad wau mad, ya mad dan bukan mad berdasarkan bentuk serta baris."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Guru memaparkan lima kad campuran; murid menunjukkan bentuk wau atau ya mad yang betul."
+          ]
+        }
+      ],
+      "closure": "Ulang kaitan baris hadapan dengan wau dan baris bawah dengan ya.",
+      "remedial": "Gunakan satu pasangan kontras dahulu.",
+      "enrichment": "Kenal tiga jenis huruf mad pada carta campuran.",
+      "materials": "Kad huruf mad, carta baris",
+      "assessment": "Rekod empat pengecaman tepat; bacaan bertajwid menjadi fokus berikutnya.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-035",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Hukum dan Dalil Beriman kepada Allah",
+      "learning_field": "Bidang Akidah",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Keimanan Asas Kehidupan Mukmin"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "برايمان کڤد الله",
+        "pdf_page": 44
+      },
+      "source_focus": [
+        "Nyatakan hukum serta dalil naqli dan aqli."
+      ],
+      "objective": "Menyatakan hukum beriman kepada Allah dan mengenal contoh dalil naqli serta aqli.",
+      "success_criteria": "Nyatakan hukum wajib dan kenal pasti satu contoh dalil naqli dan satu contoh dalil aqli.",
+      "set_induction": "Guru mengimbas pengertian beriman kepada Allah.",
+      "main_activities": [
+        {
+          "title": "Kenal hukum dan dalil naqli",
+          "steps": [
+            "Guru menerangkan hukum wajib beriman kepada Allah dan membaca ayat Surah al-Ikhlas 112:1 dengan maksud yang disahkan guru."
+          ]
+        },
+        {
+          "title": "Perhatikan ciptaan",
+          "steps": [
+            "Guru membimbing murid memahami bahawa kewujudan dan keteraturan alam menjadi contoh hujah akal tentang adanya Pencipta, tanpa menyamakan ciptaan dengan Allah."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan hukum dan memadankan contoh wahyu dengan dalil naqli serta hujah akal dengan dalil aqli."
+          ]
+        }
+      ],
+      "closure": "Rumus hukum wajib dan dua jenis dalil secara mudah.",
+      "remedial": "Beri kad bergambar dan rangka ayat.",
+      "enrichment": "Terangkan perbezaan dua jenis dalil dengan bimbingan.",
+      "materials": "Teks al-Quran disahkan guru, gambar alam, kad padanan",
+      "assessment": "Rekod hukum serta dua padanan dalil; semakan akademik diperlukan.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PI-KP2027-Y1-CAND-036",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Huruf Jawi Tidak Bersambung: ة ذ و ۏ dan ء",
+      "learning_field": "Bidang Jawi",
+      "content_standard": {
+        "code": "7.1",
+        "text": "Asas Membaca dan Menulis Jawi"
+      },
+      "learning_standard": {
+        "code": "7.1.2",
+        "text": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+        "pdf_page": 68
+      },
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "objective": "Mengenal dan menulis huruf Jawi tidak bersambung mengikut jenis sambungannya.",
+      "success_criteria": "Kenal pasti empat daripada lima huruf dan tulis bentuk contoh dengan pemisahan tepat.",
+      "set_induction": "Guru mengimbas empat huruf tidak bersambung selepasnya daripada pelajaran terdahulu.",
+      "main_activities": [
+        {
+          "title": "Kenal kumpulan",
+          "steps": [
+            "Guru memperkenalkan ة ذ و ۏ yang tidak bersambung selepasnya serta ء yang tidak bersambung sebelum dan selepasnya, berpandukan nota DK."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyalin contoh huruf dan gabungan disahkan guru; perhatikan kedudukan pemisahan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid mengelaskan lima kad dan menulis lima bentuk contoh; guru menyemak kedua-dua kemahiran."
+          ]
+        }
+      ],
+      "closure": "Rumus perbezaan dua kumpulan huruf.",
+      "remedial": "Gunakan satu contoh setiap kumpulan dengan tanda ruang.",
+      "enrichment": "Kelaskan semula huruf daripada PdP 033 dan 036.",
+      "materials": "Carta DK, kad huruf, lembaran tulis",
+      "assessment": "Rekod pengecaman dan tulisan tepat; semak ejaan dan bentuk sambungan sebelum cetakan.",
+      "cross_curricular_element": "Nilai murni: adab, ketekunan dan tanggungjawab",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}
