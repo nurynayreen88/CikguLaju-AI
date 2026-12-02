@@ -1,0 +1,673 @@
+{
+  "status": "QA_HOLD",
+  "scope": "40 numerical PBD answer checks (20 per year), not a complete academic or pedagogy approval. Date/time cases expressed in elapsed minutes or hours as documented.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L009",
+      "task": "Jumlahkan 124 086, 203 714, 7 890, 36 210 dan 4 100. Anggarkan jumlah pada ribu terdekat.",
+      "original_evidence": "376 000. Anggaran 376 000 dengan pembundaran setiap sebutan.",
+      "independent_calculation": "124086+203714+7890+36210+4100",
+      "computed": [
+        376000
+      ],
+      "expected_from_evidence": [
+        376000
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L010",
+      "task": "Kira 850 024 − 147 605 − 28 919. Semak dengan menambah semula kedua-dua penolakan.",
+      "original_evidence": "673 500. Jumlah semakan 850 024.",
+      "independent_calculation": "850024-147605-28919",
+      "computed": [
+        673500
+      ],
+      "expected_from_evidence": [
+        673500
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L011",
+      "task": "Hitung 8 416 × 37, 4 205 × 100 dan 386 × 1 000. Tunjuk hasil darab separa bagi soalan pertama.",
+      "original_evidence": "311 392, 420 500 dan 386 000. Hasil separa 252 480 dan 58 912.",
+      "independent_calculation": "8416*37, 4205*100, 386*1000, 8416*30, 8416*7",
+      "computed": [
+        311392,
+        420500,
+        386000,
+        252480,
+        58912
+      ],
+      "expected_from_evidence": [
+        311392,
+        420500,
+        386000,
+        252480,
+        58912
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L012",
+      "task": "Hitung 215 136 ÷ 24, 85 700 ÷ 100 dan 601 000 ÷ 1 000. Semak soalan pertama dengan darab.",
+      "original_evidence": "8 964, 857 dan 601. 8 964 × 24 = 215 136.",
+      "independent_calculation": "215136/24, 85700/100, 601000/1000",
+      "computed": [
+        8964,
+        857,
+        601
+      ],
+      "expected_from_evidence": [
+        8964,
+        857,
+        601
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L013",
+      "task": "Hitung 32 000 − 480 × 25 dan 36 000 ÷ 12 + 7 500. Nyatakan operasi pertama bagi setiap ayat.",
+      "original_evidence": "20 000 dan 10 500. Ayat pertama bermula dengan 480 × 25. Ayat kedua bermula dengan 36 000 ÷ 12.",
+      "independent_calculation": "32000-480*25, 36000/12+7500",
+      "computed": [
+        20000,
+        10500
+      ],
+      "expected_from_evidence": [
+        20000,
+        10500
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L014",
+      "task": "Bandingkan 12 × (160 − 45) dengan 12 × 160 − 45. Kira juga (12 000 − 960) ÷ 30. Nyatakan operasi pertama setiap kali.",
+      "original_evidence": "1 380, 1 875 dan 368. Operasi pertama berturut-turut ialah tolak, darab dan tolak.",
+      "independent_calculation": "12*(160-45),12*160-45,(12000-960)/30",
+      "computed": [
+        1380,
+        1875,
+        368
+      ],
+      "expected_from_evidence": [
+        1380,
+        1875,
+        368
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L019",
+      "task": "Lawatan tiga muzium ialah 290 510, 295 010 dan 290 501. Tentukan muzium paling ramai dan bezanya dengan paling sedikit.",
+      "original_evidence": "295 010 paling ramai. Beza dengan 290 501 ialah 4 509 lawatan.",
+      "independent_calculation": "max and range",
+      "computed": [
+        295010,
+        4509
+      ],
+      "expected_from_evidence": [
+        295010,
+        4509
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L021",
+      "task": "Daripada 5 600 buku, 800 disimpan. Baki dibahagi sama rata kepada 24 kelas. Hitung bilangan buku sekelas.",
+      "original_evidence": "(5 600 − 800) ÷ 24 = 200 buku. Tolak sebelum bahagi.",
+      "independent_calculation": "(5600-800)/24",
+      "computed": [
+        200
+      ],
+      "expected_from_evidence": [
+        200
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L023",
+      "task": "Kedai menerima 28 kotak yang sama, berjumlah 1 624 pen. Wakilkan kuantiti sekotak dengan satu anu dan selesaikan.",
+      "original_evidence": "28 × n = 1 624. n = 58 pen. 28 × 58 = 1 624.",
+      "independent_calculation": "1624/28",
+      "computed": [
+        58
+      ],
+      "expected_from_evidence": [
+        58
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L024",
+      "task": "Guru membahagi semua lencana kepada 36 kumpulan yang mendapat 45 setiap satu. Bina persamaan dan tentukan bilangan asal.",
+      "original_evidence": "n ÷ 36 = 45. n = 1 620 lencana. Semakan 1 620 ÷ 36 = 45.",
+      "independent_calculation": "36*45",
+      "computed": [
+        1620
+      ],
+      "expected_from_evidence": [
+        1620
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L029",
+      "task": "Kira 9.65 + 0.375 − 4.58. Kemudian kira 7.25 − 0.68 + 0.555.",
+      "original_evidence": "5.445 dan 7.125. Langkah pertama 10.025 dan 6.57.",
+      "independent_calculation": "9.65+.375-4.58,7.25-.68+.555",
+      "computed": [
+        5.445,
+        7.125
+      ],
+      "expected_from_evidence": [
+        5.445,
+        7.125
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L041",
+      "task": "Jumlahkan RM236 048.75, RM18 502.90 dan RM76 450.25. Tunjukkan pengumpulan bahagiannya kepada ringgit penuh.",
+      "original_evidence": "RM331 001.90. Nilai pecahan berjumlah RM1.90.",
+      "independent_calculation": "236048.75+18502.9+76450.25",
+      "computed": [
+        331001.9
+      ],
+      "expected_from_evidence": [
+        331001.9
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L042",
+      "task": "Peruntukan RM725 300.00 digunakan untuk kos RM240 237.15 dan RM42 068.80. Cari baki dan semak.",
+      "original_evidence": "RM442 994.05. Jumlah baki dan kedua-dua kos kembali kepada RM725 300.00.",
+      "independent_calculation": "725300-240237.15-42068.8",
+      "computed": [
+        442994.05
+      ],
+      "expected_from_evidence": [
+        442994.05
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L050",
+      "task": "Simpanan rekaan RM500 diberi 4% setahun. Nyatakan faedah tahun pertama dan kedua apabila asas kekal RM500, kemudian apabila faedah pertama ditambah pada baki. Cari jumlah faedah setiap kaedah.",
+      "original_evidence": "Mudah: RM20 dan RM20, jumlah RM40. Kompaun: RM20 dan RM20.80, jumlah RM40.80. Asas kompaun tahun kedua ialah RM520.",
+      "independent_calculation": "simple and compound interest",
+      "computed": [
+        20,
+        40,
+        20.8,
+        40.8
+      ],
+      "expected_from_evidence": [
+        20,
+        40,
+        20.8,
+        40.8
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L055",
+      "task": "Sekolah ada RM11 200. Beli 42 kerusi pada RM186.50 dan tiga meja pada RM680. Hitung baki.",
+      "original_evidence": "Kos kerusi RM7 833, meja RM2 040 dan baki RM1 327.",
+      "independent_calculation": "42*186.5,3*680,11200-total",
+      "computed": [
+        7833,
+        2040,
+        1327
+      ],
+      "expected_from_evidence": [
+        7833,
+        2040,
+        1327
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L057",
+      "task": "Projek berjalan dari 1 Disember 2023 hingga 20 Januari 2025. Kira jumlah hari termasuk kedua-dua tarikh. Kira juga tempoh dari 3 Jun pukul 07:00 hingga 4 Jun pukul 10:00 dalam hari dan jam.",
+      "original_evidence": "31 + 366 + 20 = 417 hari. Tahun 2024 ialah tahun lompat. Tempoh kedua ialah satu hari tiga jam.",
+      "independent_calculation": "inclusive dates; 27 hours = 1 day 3 hours",
+      "computed": [
+        417,
+        27
+      ],
+      "expected_from_evidence": [
+        417,
+        27
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L066",
+      "task": "Aktiviti tamat 15:20 selepas dua sesi, 45 dan 55 minit, dengan sela 20 minit. Tentukan waktu mula dan jumlah masa bagi dua sesi sahaja.",
+      "original_evidence": "Mula 13:20. Dua sesi mengambil 100 minit. Sela dikira ketika mencari waktu mula.",
+      "independent_calculation": "end minutes minus sessions and break",
+      "computed": [
+        800,
+        100
+      ],
+      "expected_from_evidence": [
+        800,
+        100
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L094",
+      "task": "Dapur ada 8.25 kg tepung. Dua belas adunan menggunakan 475 g setiap satu. Adakah baki cukup untuk enam adunan lagi? Beri beza.",
+      "original_evidence": "Guna 5.7 kg, baki 2.55 kg. Enam adunan memerlukan 2.85 kg, kurang 0.3 kg.",
+      "independent_calculation": "12*.475, stock-use,6*.475, shortage",
+      "computed": [
+        5.7,
+        2.55,
+        2.85,
+        0.3
+      ],
+      "expected_from_evidence": [
+        5.7,
+        2.55,
+        2.85,
+        0.3
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L103",
+      "task": "Laman segi empat tepat 12 m × 8 m disambung kepada anjung segi empat sama 4 m × 4 m. Rapatkan satu sisi anjung pada sebahagian sisi 12 m. Lakar dan cari panjang pagar luar.",
+      "original_evidence": "40 + 16 − 8 = 48 m. Tolak sisi kongsi dua kali.",
+      "independent_calculation": "outer perimeter",
+      "computed": [
+        48
+      ],
+      "expected_from_evidence": [
+        48
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L115",
+      "task": "Rekod bilangan buku yang dibaca oleh enam murid ialah 9, 6, 12, 6, 15 dan 12. Bina jadual kekerapan, kemudian cari semua mod, median, min dan julat.",
+      "original_evidence": "Mod 6 dan 12, median 10.5, min 10 dan julat 9. Nilai 6 dan 12 masing-masing muncul dua kali.",
+      "independent_calculation": "mean, median, range",
+      "computed": [
+        10,
+        10.5,
+        9
+      ],
+      "expected_from_evidence": [
+        10,
+        10.5,
+        9
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L009",
+      "task": "Tukar 2.048 juta dan 0.125 juta kepada nombor bulat. Tukar 7 350 000 kepada perpuluhan juta.",
+      "original_evidence": "2 048 000, 125 000 dan 7.35 juta. Faktor 1 000 000 di kedua-dua arah.",
+      "independent_calculation": "million conversion",
+      "computed": [
+        2048000,
+        125000,
+        7.35
+      ],
+      "expected_from_evidence": [
+        2048000,
+        125000,
+        7.35
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L013",
+      "task": "Kira 2.7 juta − 3 × 0.4 juta dan (2.7 juta − 0.4 juta) × 3. Nyatakan operasi pertama.",
+      "original_evidence": "1.5 juta dan 6.9 juta. Darab dahulu pada ayat pertama, tolak dahulu pada ayat kedua.",
+      "independent_calculation": "2.7-3*.4,(2.7-.4)*3",
+      "computed": [
+        1.5,
+        6.9
+      ],
+      "expected_from_evidence": [
+        1.5,
+        6.9
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L014",
+      "task": "Cari n dalam 4 × (n + 0.125 juta) = 1.8 juta. Semak dengan menggantikan nilai n.",
+      "original_evidence": "n = 0.325 juta. Semakan 4 × 0.45 juta = 1.8 juta.",
+      "independent_calculation": "1.8/4-.125",
+      "computed": [
+        0.325
+      ],
+      "expected_from_evidence": [
+        0.325
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L019",
+      "task": "Gudang ada 2 1/2 juta pen. Hantar 0.7 juta ke utara dan 3/8 juta ke selatan. Baki dibahagi sama kepada lima pusat. Berapakah pen setiap pusat?",
+      "original_evidence": "Baki 1.425 juta. Setiap pusat 285 000 pen.",
+      "independent_calculation": "stock and division",
+      "computed": [
+        1.425,
+        285000
+      ],
+      "expected_from_evidence": [
+        1.425,
+        285000
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L024",
+      "task": "Wakilkan 0.4 × 0.7 pada petak seratus. Hitung 0.36 × 0.5 dan jelaskan sama ada hasil kurang daripada 0.36.",
+      "original_evidence": "0.28 dan 0.18. Faktor 0.5 menunjukkan separuh daripada 0.36.",
+      "independent_calculation": ".4*.7,.36*.5",
+      "computed": [
+        0.28,
+        0.18
+      ],
+      "expected_from_evidence": [
+        0.28,
+        0.18
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L027",
+      "task": "Hitung 3.24 ÷ 0.6 dan 2.25 ÷ 0.75. Tunjukkan satu ayat bahagi setara.",
+      "original_evidence": "5.4 dan 3. Contoh 225 ÷ 75 = 3.",
+      "independent_calculation": "3.24/.6,2.25/.75",
+      "computed": [
+        5.4,
+        3
+      ],
+      "expected_from_evidence": [
+        5.4,
+        3
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L029",
+      "task": "Hitung 1.512 ÷ 0.24 dan 9.375 ÷ 2.5. Tulis ayat bahagi setara dengan pembahagi nombor bulat bagi setiap item.",
+      "original_evidence": "1.512 ÷ 0.24 = 151.2 ÷ 24 = 6.3. 9.375 ÷ 2.5 = 93.75 ÷ 25 = 3.75.",
+      "independent_calculation": "1.512/.24,9.375/2.5",
+      "computed": [
+        6.3,
+        3.75
+      ],
+      "expected_from_evidence": [
+        6.3,
+        3.75
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L044",
+      "task": "Perpustakaan ada 250 buku. 28% dipinjam pada pagi hari, kemudian 1/5 daripada baki dipinjam pada petang hari. Berapakah baki terakhir?",
+      "original_evidence": "70 dipinjam awal, baki 180. 36 dipinjam petang, baki 144 buku.",
+      "independent_calculation": "two bases",
+      "computed": [
+        70,
+        180,
+        36,
+        144
+      ],
+      "expected_from_evidence": [
+        70,
+        180,
+        36,
+        144
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L046",
+      "task": "Gerai menyediakan 80 L jus. Sebanyak 0.35 daripada jumlah asal dijual pagi dan 1/4 daripada baki dijual petang. Nyatakan baki dalam L.",
+      "original_evidence": "28 L dijual pagi, tinggal 52 L. Dijual lagi 13 L, baki 39 L.",
+      "independent_calculation": "two-stage sale",
+      "computed": [
+        28,
+        52,
+        13,
+        39
+      ],
+      "expected_from_evidence": [
+        28,
+        52,
+        13,
+        39
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L051",
+      "task": "Barang berkos RM70 dijual RM85. Barang RM120 diberi diskaun 15%. Barang RM150 layak rebat 8%. Caj RM50 dikenakan cukai contoh 6%. Kira untung, harga selepas diskaun, amaun rebat dan amaun cukai.",
+      "original_evidence": "Untung RM15, harga selepas diskaun RM102, rebat RM12 dan cukai RM3.",
+      "independent_calculation": "profit, discount, rebate, sample tax",
+      "computed": [
+        15,
+        102,
+        12,
+        3
+      ],
+      "expected_from_evidence": [
+        15,
+        102,
+        12,
+        3
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L059",
+      "task": "Peniaga membeli 15 bekas pada RM12 setiap satu dan membayar kos angkut RM18. Semua bekas dijual pada RM16 seunit. Tentukan untung atau rugi.",
+      "original_evidence": "Kos keseluruhan RM198, jualan RM240 dan untung RM42.",
+      "independent_calculation": "cost, revenue, profit",
+      "computed": [
+        198,
+        240,
+        42
+      ],
+      "expected_from_evidence": [
+        198,
+        240,
+        42
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L061",
+      "task": "Kelab ada RM420. Beli kelengkapan RM260 dan bayar perkhidmatan RM95 dengan cukai contoh 6% atas perkhidmatan sahaja. Kira jumlah dibayar dan baki.",
+      "original_evidence": "Cukai RM5.70. Jumlah RM360.70 dan baki RM59.30.",
+      "independent_calculation": "tax only on service",
+      "computed": [
+        5.7,
+        360.7,
+        59.3
+      ],
+      "expected_from_evidence": [
+        5.7,
+        360.7,
+        59.3
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L067",
+      "task": "Bandar A UTC+9 dan B UTC+5:30. Cari beza dan waktu B apabila A menunjukkan 16:00.",
+      "original_evidence": "A mendahului 3 jam 30 minit. B 12:30 pada hari sama.",
+      "independent_calculation": "difference and local clock minutes",
+      "computed": [
+        210,
+        750
+      ],
+      "expected_from_evidence": [
+        210,
+        750
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L073",
+      "task": "Siaran bermula Ahad 23:20 di UTC−2 dan berlangsung 50 minit. Nyatakan hari dan waktu mula serta tamat di UTC+5.",
+      "original_evidence": "Isnin 06:20 hingga Isnin 07:10. Beza zon tujuh jam.",
+      "independent_calculation": "next day start and end minutes",
+      "computed": [
+        380,
+        430
+      ],
+      "expected_from_evidence": [
+        380,
+        430
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L075",
+      "task": "Hos seragam sepanjang 4 m memuatkan 600 mL air. Cari isi padu bagi 7 m hos yang sama jenis dan diameter, dalam liter.",
+      "original_evidence": "150 mL bagi setiap meter. 7 m memuatkan 1 050 mL atau 1.05 L.",
+      "independent_calculation": "rate and litres",
+      "computed": [
+        150,
+        1.05
+      ],
+      "expected_from_evidence": [
+        150,
+        1.05
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L077",
+      "task": "Resipi menggunakan 180 g tepung bagi 0.45 L air pada kadar sama. Hitung tepung dalam g dan kg untuk 1.35 L air.",
+      "original_evidence": "540 g atau 0.54 kg. Faktor 1.35 ÷ 0.45 = 3.",
+      "independent_calculation": "grams and kilograms",
+      "computed": [
+        540,
+        0.54
+      ],
+      "expected_from_evidence": [
+        540,
+        0.54
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L089",
+      "task": "Kawasan segi empat tepat 9 m × 5 m disambung kepada petak bersisi 3 m. Satu sisi petak dirapatkan pada sebahagian sisi 9 m. Lakar kawasan gabungan dan cari panjang pagar di sempadan luar.",
+      "original_evidence": "Panjang pagar 28 + 12 − 2 × 3 = 34 m. Lakaran menunjukkan bahawa segmen kongsi 3 m tidak dipagar.",
+      "independent_calculation": "outer perimeter",
+      "computed": [
+        34
+      ],
+      "expected_from_evidence": [
+        34
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L090",
+      "task": "Pada corak jubin, dua bucu jubin segi empat sama dan satu bucu jubin segi tiga sama sisi disusun berturutan pada titik O tanpa celah atau pertindihan antara jubin. Lakar susunan dan cari sudut ruang yang masih kosong.",
+      "original_evidence": "Sudut yang terisi 90° + 90° + 60° = 240°. Sudut yang belum terisi 360° − 240° = 120°.",
+      "independent_calculation": "angles",
+      "computed": [
+        240,
+        120
+      ],
+      "expected_from_evidence": [
+        240,
+        120
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L104",
+      "task": "Laluan dari A(1, 2) ke B(5, 7) bergerak mengufuk dahulu kemudian mencancang. Setiap dua sela mewakili 60 m. Lakar laluan dan cari panjang dua segmen serta jumlahnya.",
+      "original_evidence": "Empat sela mengufuk bersamaan 120 m, lima sela mencancang bersamaan 150 m, jumlah 270 m.",
+      "independent_calculation": "scaled segment distances",
+      "computed": [
+        120,
+        150,
+        270
+      ],
+      "expected_from_evidence": [
+        120,
+        150,
+        270
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L105",
+      "task": "Nisbah pelekat merah kepada putih ialah 4 : 5. Terdapat 63 pelekat. Lakar model bahagian, cari bilangan setiap warna dan nyatakan beza.",
+      "original_evidence": "Sembilan bahagian, setiap bahagian tujuh pelekat. 28 merah dan 35 putih, dengan beza 7. Jumlahnya 63.",
+      "independent_calculation": "ratio parts",
+      "computed": [
+        7,
+        28,
+        35,
+        7
+      ],
+      "expected_from_evidence": [
+        7,
+        28,
+        35,
+        7
+      ],
+      "status": "PASS_NUMERICAL_ONLY",
+      "ready": false
+    }
+  ],
+  "remaining_full_academic_review": true
+}

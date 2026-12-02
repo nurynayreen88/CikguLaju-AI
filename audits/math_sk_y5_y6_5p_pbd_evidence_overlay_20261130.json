@@ -1,0 +1,70 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Non-destructive answer evidence overlay; no change to original source or approval. Text transcription checked, chart image not independently inspected.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L032",
+      "original_task": "Kira 2.375 × 14 dan 0.486 × 100. Tunjukkan nilai tempat hasil kedua.",
+      "original_evidence": "33.250 dan 48.6.",
+      "reviewed_evidence": "33.250 dan 48.6. Bagi 48.6, digit 4 pada tempat puluh, digit 8 pada tempat sa dan digit 6 pada tempat persepuluh; nilai digit masing-masing ialah 40, 8 dan 0.6.",
+      "status": "CLARIFIED",
+      "reference": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L049",
+      "original_task": "Kelaskan wang kecemasan dalam akaun bank, wang yang dimasukkan dalam dana yang nilainya berubah, dan wang yang dibelanjakan terus. Nyatakan tujuan kedua-dua pilihan pertama.",
+      "original_evidence": "Simpanan, pelaburan dan perbelanjaan. Simpanan menyimpan wang untuk kegunaan kemudian, pelaburan mempunyai kemungkinan untung atau rugi.",
+      "reviewed_evidence": "Simpanan, pelaburan dan perbelanjaan, mengikut urutan. Simpanan bertujuan menyediakan wang untuk kegunaan kemudian; pelaburan bertujuan memperoleh pulangan daripada modal, dengan kemungkinan untung atau rugi.",
+      "status": "CLARIFIED",
+      "reference": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "original_task": "Rujuk carta aktiviti masa lapang 80 murid pada Buku Teks hlm. 252. Tentukan peratus Saidina. Kira jumlah murid yang memilih Saidina dan Sudoku, kemudian bandingkan dengan Sahibba.",
+      "original_evidence": "Saidina 15%. Saidina dan Sudoku berjumlah 25% atau 20 murid. Sahibba 28 murid, iaitu lapan lebih ramai.",
+      "reviewed_evidence": "Saidina 15%. Saidina dan Sudoku berjumlah 25% atau 20 murid. Sahibba 28 murid, iaitu lapan lebih ramai.",
+      "status": "TEXTBOOK_TRANSCRIPTION_VERIFIED",
+      "reference": {
+        "page": 252,
+        "url": "https://fliphtml5.com/hkvtu/zoxv/SK_Matematik_Tahun_5_KSSR/260/",
+        "verification": "Text transcription and worked examples of textbook: Saidina 15%, Sudoku 10% (8), Sahibba 35% (28). Recomputed Saidina+Sudoku=25% of 80=20; difference 8.",
+        "visual_image_review": false
+      },
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L114",
+      "original_task": "Rujuk carta pai minat sukan 200 murid pada hlm. 253. Namakan sukan yang paling diminati. Kira bilangan pada sektor 60% dan 20%, serta beza kedua-duanya.",
+      "original_evidence": "Bola sepak ialah sukan paling diminati. Sektor 60% mewakili 120 murid dan 20% mewakili 40 murid. Bezanya 80 murid.",
+      "reviewed_evidence": "Bola sepak ialah sukan paling diminati. Sektor 60% mewakili 120 murid dan 20% mewakili 40 murid. Bezanya 80 murid.",
+      "status": "TEXTBOOK_TRANSCRIPTION_VERIFIED",
+      "reference": {
+        "page": 253,
+        "url": "https://fliphtml5.com/ljgld/tlng/Matematik_Tahun_5_(Bahagian_2)/129/",
+        "verification": "Text transcription of textbook chart: football 60%, hockey 20%, badminton 15%, table tennis remainder 5%. Recomputed 120 and 40; difference 80.",
+        "visual_image_review": false
+      },
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L032",
+      "original_task": "Tukar 112%, 205 1/2% dan 130.8% kepada perpuluhan. Terangkan mengapa ketiga-tiga jawapan melebihi 1.",
+      "original_evidence": "1.12, 2.055 dan 1.308. 205 1/2% bersamaan 205.5%, kemudian bahagi dengan 100.",
+      "reviewed_evidence": "1.12, 2.055 dan 1.308. 205 1/2% = 205.5%. Bahagi setiap nilai peratus dengan 100; ketiga-tiga peratus asal melebihi 100%, maka setiap perpuluhan melebihi 1.",
+      "status": "CLARIFIED",
+      "reference": null,
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y6-L053",
+      "original_task": "Padankan premium, polisi dan pampasan dengan bayaran perlindungan, dokumen syarat dan bayaran tuntutan yang diluluskan. Terangkan satu fungsi polisi.",
+      "original_evidence": "Tiga padanan tepat. Polisi menerangkan terma seperti risiko, had dan pengecualian.",
+      "reviewed_evidence": "Premium: bayaran untuk perlindungan insurans. Polisi: dokumen yang menyatakan terma perlindungan. Pampasan: bayaran bagi tuntutan yang diluluskan, tertakluk kepada terma. Polisi menyatakan risiko yang diliputi, had dan pengecualian.",
+      "status": "CLARIFIED",
+      "reference": null,
+      "ready": false
+    }
+  ]
+}

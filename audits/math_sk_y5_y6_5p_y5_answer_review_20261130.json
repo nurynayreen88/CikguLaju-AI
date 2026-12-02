@@ -1,0 +1,942 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Manual mathematical answer check of all Year 5 tasks; no full pedagogy approval. 113 checked, two evidence clarifications, two textbook visual dependencies.",
+  "records": [
+    {
+      "lesson_id": "SK27-MATH-Y5-L001",
+      "task": "Tulis 706 012 dalam perkataan, tulis “lapan ratus dua ribu tiga” dalam angka, kemudian baca kedua-dua jawapan.",
+      "evidence": "Tujuh ratus enam ribu dua belas. 802 003. Dua bacaan mengikut nilai tempat.",
+      "review": "706 012 = tujuh ratus enam ribu dua belas; 802 003 tepat.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L002",
+      "task": "Cerakinkan 507 081. Nyatakan nilai tempat digit 7 dan nilai digit itu. Susun 507 081, 570 081 dan 507 018 secara menaik.",
+      "evidence": "500 000 + 7 000 + 80 + 1. Digit 7 pada tempat ribu dan bernilai 7 000. Tertib menaik ialah 507 018, 507 081, 570 081.",
+      "review": "500000+7000+80+1=507081; ribu; 507018<507081<570081.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L003",
+      "task": "Daripada 1, 29, 57, 83 dan 91, pilih nombor perdana. Senaraikan faktor 29 dan beri satu faktor selain 1 serta nombor itu sendiri bagi 57 dan 91.",
+      "evidence": "29 dan 83 perdana. Faktor 29 ialah 1 dan 29. 57 mempunyai faktor 3 dan 91 faktor 7. Nombor 1 mempunyai satu faktor sahaja.",
+      "review": "29 dan 83 perdana; 57=3×19, 91=7×13; 1 bukan perdana.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L004",
+      "task": "Satu lapisan dalam dulang rujukan memuatkan 80 pembilang. Dulang B yang sama saiz mempunyai kira-kira dua lapisan dengan susunan hampir sama. Anggar bilangannya dan semak jika kiraan sebenar 152.",
+      "evidence": "Kira-kira 160 pembilang. Anggaran melebihi kiraan sebenar sebanyak lapan, munasabah bagi susunan hampir dua lapisan.",
+      "review": "80×2=160; beza 160−152=8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L005",
+      "task": "Bundarkan 684 735 kepada ribu, puluh ribu dan ratus ribu terdekat. Terangkan pilihan ratus ribu pada garis nombor.",
+      "evidence": "685 000, 680 000 dan 700 000. Kedudukan melebihi 650 000.",
+      "review": "685000; 680000; 700000; 684735>650000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L006",
+      "task": "Pilih nombor yang menjadi 600 000 apabila dibundarkan kepada ratus ribu daripada 549 999, 550 000, 649 999 dan 650 000. Nyatakan julatnya.",
+      "evidence": "550 000 dan 649 999. Julat nombor bulat 550 000 hingga 649 999.",
+      "review": "550000 hingga 649999 termasuk kedua-dua sempadan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L007",
+      "task": "Nyatakan peraturan bagi 701 600, 701 700, 701 800 dan 870 000, 860 000, 850 000. Sambung satu nombor bagi setiap pola.",
+      "evidence": "Tambah 100, seterusnya 701 900. Tolak 10 000, seterusnya 840 000.",
+      "review": "Tambah 100→701900; tolak 10000→840000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L008",
+      "task": "Isi 415 008, 415 016, __, 415 032 dan 905 000, __, 903 000, 902 000. Nyatakan sela setiap pola.",
+      "evidence": "415 024 dengan tambah 8. 904 000 dengan tolak 1 000.",
+      "review": "415024 (+8); 904000 (−1000).",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L009",
+      "task": "Jumlahkan 124 086, 203 714, 7 890, 36 210 dan 4 100. Anggarkan jumlah pada ribu terdekat.",
+      "evidence": "376 000. Anggaran 376 000 dengan pembundaran setiap sebutan.",
+      "review": "Jumlah 376000; anggaran 124000+204000+8000+36000+4000=376000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L010",
+      "task": "Kira 850 024 − 147 605 − 28 919. Semak dengan menambah semula kedua-dua penolakan.",
+      "evidence": "673 500. Jumlah semakan 850 024.",
+      "review": "850024−147605−28919=673500; tambah kembali tepat.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L011",
+      "task": "Hitung 8 416 × 37, 4 205 × 100 dan 386 × 1 000. Tunjuk hasil darab separa bagi soalan pertama.",
+      "evidence": "311 392, 420 500 dan 386 000. Hasil separa 252 480 dan 58 912.",
+      "review": "8416×37=311392; 252480+58912; 420500; 386000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L012",
+      "task": "Hitung 215 136 ÷ 24, 85 700 ÷ 100 dan 601 000 ÷ 1 000. Semak soalan pertama dengan darab.",
+      "evidence": "8 964, 857 dan 601. 8 964 × 24 = 215 136.",
+      "review": "8964×24=215136; 857; 601.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L013",
+      "task": "Hitung 32 000 − 480 × 25 dan 36 000 ÷ 12 + 7 500. Nyatakan operasi pertama bagi setiap ayat.",
+      "evidence": "20 000 dan 10 500. Ayat pertama bermula dengan 480 × 25. Ayat kedua bermula dengan 36 000 ÷ 12.",
+      "review": "32000−12000=20000; 3000+7500=10500.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L014",
+      "task": "Bandingkan 12 × (160 − 45) dengan 12 × 160 − 45. Kira juga (12 000 − 960) ÷ 30. Nyatakan operasi pertama setiap kali.",
+      "evidence": "1 380, 1 875 dan 368. Operasi pertama berturut-turut ialah tolak, darab dan tolak.",
+      "review": "12×115=1380; 1920−45=1875; 11040÷30=368.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L015",
+      "task": "Cari n bagi 36 × n = 1 404 dan 100 × n = 57 600. Gantikan n dalam persamaan kedua-duanya.",
+      "evidence": "39 dan 576. Hasil darab tepat selepas penggantian.",
+      "review": "1404÷36=39; 57600÷100=576.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L016",
+      "task": "Cari nilai bagi p × 24 = 11 520 dan 1 000 × q = 746 000. Tunjukkan satu persamaan songsang.",
+      "evidence": "p = 480, q = 746. Contoh 11 520 ÷ 24 = 480.",
+      "review": "11520÷24=480; 746000÷1000=746.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L017",
+      "task": "Cari a jika 7 560 ÷ a = 84 dan b jika 4 700 ÷ b = 47. Semak satu jawapan.",
+      "evidence": "a = 90, b = 100. Contoh 90 × 84 = 7 560.",
+      "review": "7560÷84=90; 4700÷47=100.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L018",
+      "task": "Cari p jika p ÷ 16 = 325 dan q jika q ÷ 1 000 = 714. Semak kedua-duanya dengan bahagi.",
+      "evidence": "p = 5 200 dan q = 714 000. Penggantian menghasilkan 325 dan 714.",
+      "review": "16×325=5200; 1000×714=714000.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L019",
+      "task": "Lawatan tiga muzium ialah 290 510, 295 010 dan 290 501. Tentukan muzium paling ramai dan bezanya dengan paling sedikit.",
+      "evidence": "295 010 paling ramai. Beza dengan 290 501 ialah 4 509 lawatan.",
+      "review": "295010−290501=4509.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L020",
+      "task": "Tiga muzium menerima 218 450, 281 540 dan 218 540 pelawat. Susun secara menurun dan jelaskan kedudukan dua bilangan bermula dengan 218 ribu.",
+      "evidence": "281 540, 218 540, 218 450. Dua bilangan terakhir dibezakan pada digit ratus.",
+      "review": "281540>218540>218450; digit ratus membezakan dua terakhir.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L021",
+      "task": "Daripada 5 600 buku, 800 disimpan. Baki dibahagi sama rata kepada 24 kelas. Hitung bilangan buku sekelas.",
+      "evidence": "(5 600 − 800) ÷ 24 = 200 buku. Tolak sebelum bahagi.",
+      "review": "(5600−800)÷24=200.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L022",
+      "task": "Stok 64 500 buku menerima sumbangan 5 100 buku. Jumlah dibahagi sama rata kepada 24 stor. Bina ayat dengan kurungan dan cari bilangan buku setiap stor.",
+      "evidence": "(64 500 + 5 100) ÷ 24 = 2 900 buku bagi setiap stor.",
+      "review": "(64500+5100)÷24=2900.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L023",
+      "task": "Kedai menerima 28 kotak yang sama, berjumlah 1 624 pen. Wakilkan kuantiti sekotak dengan satu anu dan selesaikan.",
+      "evidence": "28 × n = 1 624. n = 58 pen. 28 × 58 = 1 624.",
+      "review": "28×58=1624.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L024",
+      "task": "Guru membahagi semua lencana kepada 36 kumpulan yang mendapat 45 setiap satu. Bina persamaan dan tentukan bilangan asal.",
+      "evidence": "n ÷ 36 = 45. n = 1 620 lencana. Semakan 1 620 ÷ 36 = 45.",
+      "review": "36×45=1620.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L025",
+      "task": "Kira 18 × 2/3 dan 1 2/3 × 3/5. Gunakan model atau nyatakan pecahan tak wajar yang digunakan.",
+      "evidence": "12 dan 1. Nombor bercampur ditulis sebagai 5/3 sebelum darab.",
+      "review": "18×2/3=12; 5/3×3/5=1.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L026",
+      "task": "Cari 2/3 × 12 dan 2/3 × 3/4. Tunjuk satu jawapan dengan rajah.",
+      "evidence": "8 dan 1/2. Rajah menunjukkan pecahan yang sepadan.",
+      "review": "2/3×12=8; 2/3×3/4=1/2.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L027",
+      "task": "Bundarkan 5.384 kepada persepuluh dan perseratus terdekat. Letak 8.375 pada garis nombor antara 8.37 dengan 8.38, kemudian bundarkan kepada perseratus.",
+      "evidence": "5.4, 5.38 dan 8.38. 8.375 tepat di tengah antara 8.37 dengan 8.38.",
+      "review": "5.4, 5.38, 8.38; 8.375 ialah titik tengah.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L028",
+      "task": "Bundarkan 7.684 kepada satu dan dua tempat perpuluhan, serta 0.4976 kepada tiga tempat perpuluhan.",
+      "evidence": "7.7, 7.68 dan 0.498 secara tepat.",
+      "review": "7.7, 7.68, 0.498.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L029",
+      "task": "Kira 9.65 + 0.375 − 4.58. Kemudian kira 7.25 − 0.68 + 0.555.",
+      "evidence": "5.445 dan 7.125. Langkah pertama 10.025 dan 6.57.",
+      "review": "10.025−4.58=5.445; 6.57+0.555=7.125.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L030",
+      "task": "Kira 8.075 + 2.4 − 0.365 dan 12.3 − 4.56 + 0.125. Tunjukkan hasil langkah pertama.",
+      "evidence": "10.110 dan 7.865. Hasil perantaraan 10.475 dan 7.740.",
+      "review": "10.475−0.365=10.110; 7.74+0.125=7.865.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L031",
+      "task": "Kira 2.375 × 8, 0.646 × 100 dan 0.057 × 1 000. Semak kewajaran pendaraban pertama dengan anggaran.",
+      "evidence": "19, 64.6 dan 57. Anggaran sekitar 2.4 × 8 = 19.2.",
+      "review": "2.375×8=19; 64.6; 57; anggaran 19.2.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L032",
+      "task": "Kira 2.375 × 14 dan 0.486 × 100. Tunjukkan nilai tempat hasil kedua.",
+      "evidence": "33.250 dan 48.6.",
+      "review": "2.375×14=33.25; 0.486×100=48.6. Evidens tidak menyatakan nilai tempat yang diminta; tambah 4 puluh, 8 sa, 6 persepuluh.",
+      "status": "EVIDENCE_CLARIFICATION_REQUIRED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L033",
+      "task": "Kira 7.56 ÷ 9, 4.8 ÷ 12, 12.6 ÷ 100 dan 67 ÷ 1 000. Semak jawapan kedua melalui darab.",
+      "evidence": "0.84, 0.4, 0.126 dan 0.067. 0.4 × 12 = 4.8.",
+      "review": "0.84, 0.4, 0.126, 0.067; 0.4×12=4.8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L034",
+      "task": "Kira 9.456 ÷ 4 dan 32.6 ÷ 100. Semak hasil pertama dengan darab.",
+      "evidence": "2.364 dan 0.326. 2.364 × 4 = 9.456.",
+      "review": "2.364×4=9.456; 0.326.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L035",
+      "task": "Tukar 1 3/5 dan 2 1/4 kepada peratus. Tukar 145% kepada nombor bercampur termudah.",
+      "evidence": "160%, 225% dan 1 9/20. Kenal satu bahagian penuh sebagai 100%.",
+      "review": "160%, 225%, 145%=1 9/20.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L036",
+      "task": "Tukar 1 3/4 kepada peratus dan 125% kepada nombor bercampur. Lakar satu perwakilan.",
+      "evidence": "175% dan 1 1/4 dengan rajah yang tepat.",
+      "review": "175%; 125%=1 1/4.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L037",
+      "task": "Kira 140% daripada 75. Nyatakan 96 sebagai peratus daripada 80 dan tulis operasi yang digunakan.",
+      "evidence": "105 dan 120%. 96 ÷ 80 × 100%.",
+      "review": "1.4×75=105; 96÷80×100%=120%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L038",
+      "task": "Cari 150% daripada 36. Nyatakan 65 sebagai peratus daripada 50.",
+      "evidence": "54 dan 130%. Kedua-dua rujukan 100% dikenal pasti.",
+      "review": "1.5×36=54; 65÷50×100%=130%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L039",
+      "task": "Guni berisi 20 kg beras. Gunakan 1/4 daripada guni pada pagi dan 0.35 daripada isi asal pada petang. Nyatakan baki dalam kg dan peratus.",
+      "evidence": "5 kg dan 7 kg digunakan. Baki 8 kg atau 40%.",
+      "review": "20×1/4=5; 20×0.35=7; baki 8=40%.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L040",
+      "task": "Kelab menyasar 64 buku. Kelas A mengumpul 125% sasaran, kelas B mengumpul 72 buku. Hitung kutipan A dan bezanya dengan B.",
+      "evidence": "80 buku dan 8 buku. Panduan pengiraan 64 × 1.25.",
+      "review": "64×1.25=80; 80−72=8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L041",
+      "task": "Jumlahkan RM236 048.75, RM18 502.90 dan RM76 450.25. Tunjukkan pengumpulan bahagiannya kepada ringgit penuh.",
+      "evidence": "RM331 001.90. Nilai pecahan berjumlah RM1.90.",
+      "review": "331001.90; jumlah sen=190 sen.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L042",
+      "task": "Peruntukan RM725 300.00 digunakan untuk kos RM240 237.15 dan RM42 068.80. Cari baki dan semak.",
+      "evidence": "RM442 994.05. Jumlah baki dan kedua-dua kos kembali kepada RM725 300.00.",
+      "review": "725300−240237.15−42068.80=442994.05.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L043",
+      "task": "Tolak RM138.65 dan RM74.80 daripada RM600. Tunjukkan kedua-dua baki.",
+      "evidence": "RM461.35 kemudian RM386.55.",
+      "review": "600−138.65=461.35; −74.80=386.55.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L044",
+      "task": "Hitung kos 18 alat pada RM42.75 seunit, 100 buku pada RM5.60 dan 1 000 label pada RM0.85.",
+      "evidence": "RM769.50, RM560.00 dan RM850.00. Semua amaun hingga sen.",
+      "review": "18×42.75=769.50; 560; 850.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L045",
+      "task": "Kira harga 24 kit pada RM12.75 seunit dan 16 fail pada RM7.50 seunit.",
+      "evidence": "RM306.00 dan RM120.00 dalam format wang.",
+      "review": "24×12.75=306; 16×7.50=120.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L046",
+      "task": "Bahagi RM2 437.50 kepada 25 kumpulan, RM5 650 kepada 100 orang dan RM7 800 kepada 1 000 orang.",
+      "evidence": "RM97.50, RM56.50 dan RM7.80. Semak satu amaun melalui darab.",
+      "review": "2437.50÷25=97.50; 56.50; 7.80.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L047",
+      "task": "Banding 4 × (RM54.20 + RM12.80) dengan 4 × RM54.20 + RM12.80 dan terangkan bilangan pembelian RM12.80.",
+      "evidence": "RM268.00 dan RM229.60. Caj RM12.80 muncul empat kali atau sekali.",
+      "review": "4×67=268; 216.80+12.80=229.60.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L048",
+      "task": "Kira (RM480 + RM120) ÷ 5 dan RM280 − RM100 ÷ 4. Nyatakan operasi pertama bagi setiap ayat.",
+      "evidence": "RM120.00 dan RM255.00. Operasi pertama ialah tambah dalam kurungan dan bahagi tanpa kurungan.",
+      "review": "600÷5=120; 280−25=255.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L049",
+      "task": "Kelaskan wang kecemasan dalam akaun bank, wang yang dimasukkan dalam dana yang nilainya berubah, dan wang yang dibelanjakan terus. Nyatakan tujuan kedua-dua pilihan pertama.",
+      "evidence": "Simpanan, pelaburan dan perbelanjaan. Simpanan menyimpan wang untuk kegunaan kemudian, pelaburan mempunyai kemungkinan untung atau rugi.",
+      "review": "Simpanan, pelaburan, perbelanjaan tepat; tujuan pelaburan perlu dinyatakan sebagai usaha memperoleh pulangan dengan risiko untung/rugi, bukan risiko sahaja.",
+      "status": "EVIDENCE_CLARIFICATION_REQUIRED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L050",
+      "task": "Simpanan rekaan RM500 diberi 4% setahun. Nyatakan faedah tahun pertama dan kedua apabila asas kekal RM500, kemudian apabila faedah pertama ditambah pada baki. Cari jumlah faedah setiap kaedah.",
+      "evidence": "Mudah: RM20 dan RM20, jumlah RM40. Kompaun: RM20 dan RM20.80, jumlah RM40.80. Asas kompaun tahun kedua ialah RM520.",
+      "review": "Faedah mudah 20+20=40; kompaun 20+20.80=40.80.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L051",
+      "task": "Bagi simpanan rekaan RM200 pada 5% setahun, kira baki akhir tahun kedua dengan faedah mudah dan dengan faedah kompaun. Jelaskan perbezaan.",
+      "evidence": "RM220.00 dan RM220.50. Faedah tahun kedua ialah RM10 pada asas RM200 atau RM10.50 pada asas RM210.",
+      "review": "200+20=220; 200×1.05²=220.50.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L052",
+      "task": "Kedai membenarkan pembeli menerima barang RM900 dan membayar kemudian. Selepas RM250 dibayar tanpa caj, nyatakan kemudahan, tanggungan dan baki.",
+      "evidence": "Kemudahan pembayaran kemudian ialah kredit. Tanggungan ialah hutang. Baki RM650.",
+      "review": "Kredit; hutang; 900−250=650.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L053",
+      "task": "Basikal berharga RM540 tunai. Tawaran kredit ialah sembilan ansuran RM64. Cari jumlah kredit, beza dan pilihan dengan jumlah lebih rendah.",
+      "evidence": "RM576, beza RM36. Tunai mempunyai jumlah lebih rendah.",
+      "review": "9×64=576; 576−540=36; tunai lebih rendah.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L054",
+      "task": "Bandingkan harga tunai RM720 dengan 8 ansuran RM98. Beri satu perbezaan selain harga.",
+      "evidence": "Jumlah kredit RM784, beza RM64. Dalam contoh ini, tunai dibayar penuh dan pembelian kredit dibayar dalam lapan ansuran.",
+      "review": "8×98=784; beza 64; tunai penuh vs ansuran.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L055",
+      "task": "Sekolah ada RM11 200. Beli 42 kerusi pada RM186.50 dan tiga meja pada RM680. Hitung baki.",
+      "evidence": "Kos kerusi RM7 833, meja RM2 040 dan baki RM1 327.",
+      "review": "42×186.50=7833; 3×680=2040; baki 1327.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L056",
+      "task": "Belanjawan karnival RM750. Beli 8 kit RM32.50 seunit dan bayar pengangkutan RM85. Cari baki dan semak jumlah.",
+      "evidence": "Baki RM405.00. RM260.00 + RM85.00 + RM405.00 = RM750.00.",
+      "review": "750−260−85=405.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L057",
+      "task": "Projek berjalan dari 1 Disember 2023 hingga 20 Januari 2025. Kira jumlah hari termasuk kedua-dua tarikh. Kira juga tempoh dari 3 Jun pukul 07:00 hingga 4 Jun pukul 10:00 dalam hari dan jam.",
+      "evidence": "31 + 366 + 20 = 417 hari. Tahun 2024 ialah tahun lompat. Tempoh kedua ialah satu hari tiga jam.",
+      "review": "31+366+20=417 hari inklusif; 27 jam.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L058",
+      "task": "Bandingkan tempoh program 26 Februari hingga 5 Mac pada 2024 dan pada 2025. Kira dalam hari dengan memasukkan kedua-dua tarikh bagi setiap tahun.",
+      "evidence": "2024: 4 + 5 = 9 hari. 2025: 3 + 5 = 8 hari. Beza satu hari kerana 29 Februari.",
+      "review": "2024: 4+5=9; 2025: 3+5=8.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L059",
+      "task": "Tukar 2 1/4 jam kepada minit, 3/8 hari kepada jam dan 2 1/2 tahun kepada bulan. Nyatakan faktor bagi setiap penukaran.",
+      "evidence": "135 minit, sembilan jam dan 30 bulan. Faktor berturut-turut ialah 60, 24 dan 12.",
+      "review": "2.25×60=135; 3/8×24=9; 2.5×12=30.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L060",
+      "task": "Tukar 2 1/2 dekad kepada tahun, 3/5 abad kepada dekad dan 3/4 abad kepada tahun. Tunjukkan langkah setiap item.",
+      "evidence": "25 tahun, enam dekad dan 75 tahun. Faktor yang digunakan ialah 10, 10 dan 100.",
+      "review": "2.5×10=25; 0.6×10=6; 0.75×100=75.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L061",
+      "task": "Tukar 0.35 jam, 1.75 hari, 1.25 tahun, 2.4 dekad, 0.7 abad dan 0.42 abad masing-masing kepada minit, jam, bulan, tahun, dekad dan tahun.",
+      "evidence": "21 minit, 42 jam, 15 bulan, 24 tahun, tujuh dekad dan 42 tahun. Faktor 60, 24, 12, 10, 10 dan 100.",
+      "review": "21 minit; 42 jam; 15 bulan; 24 tahun; 7 dekad; 42 tahun.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L062",
+      "task": "Kira 1 3/4 hari + 1/3 hari dalam jam, 2 1/2 jam − 3/5 jam dalam minit dan 1 1/2 tahun + 9 bulan dalam bulan.",
+      "evidence": "50 jam, 114 minit dan 27 bulan. Penukaran memberi 42 + 8, 150 − 36 dan 18 + 9.",
+      "review": "42+8=50 jam; 150−36=114 minit; 18+9=27 bulan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L063",
+      "task": "Kira 1 1/2 dekad + 4 tahun dalam tahun, 4/5 abad − 2 dekad dalam dekad dan 1 1/4 abad − 30 tahun dalam tahun.",
+      "evidence": "19 tahun, enam dekad dan 95 tahun. Hasil perantaraan 15, lapan dan 125 mengikut unit sasaran.",
+      "review": "15+4=19; 8−2=6; 125−30=95.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L064",
+      "task": "Kira 2.75 hari + 0.5 hari dalam jam, 1.8 jam − 0.35 jam dalam minit dan 2.25 tahun − 9 bulan dalam bulan.",
+      "evidence": "78 jam, 87 minit dan 18 bulan. Langkah terakhir 2.25 tahun = 27 bulan, kemudian 27 − 9.",
+      "review": "3.25×24=78; 1.45×60=87; 27−9=18.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L065",
+      "task": "Kira 1.7 dekad + 6 tahun dalam tahun, 0.9 abad − 4 dekad dalam dekad dan 1.35 abad − 18 tahun dalam tahun.",
+      "evidence": "23 tahun, lima dekad dan 117 tahun. Hasil perantaraan 17, sembilan dan 135 mengikut unit sasaran.",
+      "review": "17+6=23; 9−4=5; 135−18=117.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L066",
+      "task": "Aktiviti tamat 15:20 selepas dua sesi, 45 dan 55 minit, dengan sela 20 minit. Tentukan waktu mula dan jumlah masa bagi dua sesi sahaja.",
+      "evidence": "Mula 13:20. Dua sesi mengambil 100 minit. Sela dikira ketika mencari waktu mula.",
+      "review": "15:20−120 minit=13:20; sesi 100 minit.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L067",
+      "task": "Bas bertolak pada 8:15 pagi, tiba pada 10:05 pagi dan berhenti 20 minit. Kira tempoh perjalanan dan masa bas bergerak.",
+      "evidence": "1 jam 50 minit keseluruhan dan 1 jam 30 minit bergerak.",
+      "review": "10:05−8:15=110 minit; 110−20=90.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L068",
+      "task": "Tukar 72.5 mm kepada cm, 3.48 m kepada cm dan 0.625 km kepada m.",
+      "evidence": "7.25 cm, 348 cm dan 625 m. Arah darab atau bahagi tepat.",
+      "review": "72.5÷10=7.25; 3.48×100=348; 0.625×1000=625.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L069",
+      "task": "Tukar 34 cm 7 mm kepada cm, 2.8 cm kepada mm dan 3 m 25 cm kepada m.",
+      "evidence": "34.7 cm, 28 mm dan 3.25 m.",
+      "review": "34+0.7=34.7; 2.8×10=28; 3+0.25=3.25.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L070",
+      "task": "Tukar 3 1/2 cm kepada mm, 1 3/4 m kepada cm dan 750 m kepada km dalam pecahan termudah.",
+      "evidence": "35 mm, 175 cm dan 3/4 km.",
+      "review": "3.5×10=35; 1.75×100=175; 750/1000=3/4.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L071",
+      "task": "Tukar 2 3/4 km kepada meter dan 1 250 m kepada km dalam bentuk nombor bercampur.",
+      "evidence": "2 750 m dan 1 1/4 km.",
+      "review": "2.75×1000=2750; 1250/1000=1 1/4.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L072",
+      "task": "Hitung 1/2 m + 35 cm + 0.2 m dalam cm. Hitung 1 1/4 km + 0.35 km + 125 m dalam km.",
+      "evidence": "105 cm dan 1.725 km. Ketiga-tiga sebutan ditukar kepada unit sama.",
+      "review": "50+35+20=105 cm; 1.25+0.35+0.125=1.725 km.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L073",
+      "task": "Kira 1.8 m + 65 cm dan 2 1/4 m + 85 cm. Beri jawapan dalam m.",
+      "evidence": "2.45 m dan 3.10 m.",
+      "review": "1.8+0.65=2.45; 2.25+0.85=3.10.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L074",
+      "task": "Tolak 125 cm dan 3/4 m daripada 4.6 m. Hitung pula 0.75 km − 180 m dalam meter.",
+      "evidence": "2.6 m dan 570 m. Pengiraan pertama 4.6 − 1.25 − 0.75.",
+      "review": "4.6−1.25−0.75=2.6; 750−180=570.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L075",
+      "task": "Hitung 24 × 1 1/4 m dalam m dan 18 × 2.35 cm dalam mm. Tunjukkan satu cara menukar unit selepas darab.",
+      "evidence": "30 m dan 423 mm. 18 × 2.35 cm = 42.3 cm.",
+      "review": "24×1.25=30; 18×2.35×10=423.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L076",
+      "task": "Kira panjang 100 jalur yang setiap satunya 1 1/4 m. Kira juga panjang 1 000 jalur 2.4 cm sejalur. Beri kedua-dua jawapan dalam meter.",
+      "evidence": "125 m dan 24 m. Hasil kedua 2 400 cm sebelum ditukar kepada meter.",
+      "review": "100×1.25=125; 1000×2.4÷100=24.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L077",
+      "task": "Bahagikan 3 3/4 m kepada 15 potongan sama. Bahagikan 52.8 km kepada 100 segmen. Nyatakan setiap potongan dalam cm dan segmen dalam m.",
+      "evidence": "25 cm dan 528 m. Semak pendaraban songsang untuk satu jawapan.",
+      "review": "375÷15=25 cm; 52800÷100=528 m.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L078",
+      "task": "Tukar 3 1/8 kg kepada g, 0.945 kg kepada g dan 2 500 g kepada kg dalam nombor bercampur.",
+      "evidence": "3 125 g, 945 g dan 2 1/2 kg.",
+      "review": "3.125×1000=3125; 945; 2.5 kg.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L079",
+      "task": "Tukar 2.405 kg kepada g, 735 g kepada kg dan 6 kg 80 g kepada kg.",
+      "evidence": "2 405 g, 0.735 kg dan 6.08 kg.",
+      "review": "2405 g; 0.735 kg; 6.08 kg.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L080",
+      "task": "Kira 1.625 kg + 850 g + 2 1/4 kg dan nyatakan hasil dalam kg. Ulang dalam g untuk menyemak.",
+      "evidence": "4.725 kg atau 4 725 g. Penukaran 850 g = 0.85 kg.",
+      "review": "1.625+0.85+2.25=4.725.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L081",
+      "task": "Tolak 0.375 kg dan 3/4 kg daripada 2.5 kg. Nyatakan baki dalam g dan semak jumlah jisim.",
+      "evidence": "1.375 kg atau 1 375 g. Baki dan dua jisim yang dikeluarkan berjumlah 2.5 kg.",
+      "review": "2.5−0.375−0.75=1.375 kg=1375 g.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L082",
+      "task": "Daripada 7.2 kg tepung, gunakan 850 g dan 1.35 kg. Tunjuk baki selepas kedua-dua penggunaan.",
+      "evidence": "6.35 kg dan 5.00 kg. 850 g ditukar kepada 0.85 kg.",
+      "review": "7.2−0.85=6.35; 6.35−1.35=5.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L083",
+      "task": "Cari jisim 8 pek 0.375 kg sepek dan 15 pek 0.6 kg sepek.",
+      "evidence": "3 kg dan 9 kg, dengan ayat darab yang sepadan.",
+      "review": "8×0.375=3; 15×0.6=9.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L084",
+      "task": "Kira jisim 100 pek 1 1/4 kg sepek. Kemudian kira jisim 1 000 biji yang setiap satunya 2 3/5 g. Beri kedua-dua hasil dalam kg.",
+      "evidence": "125 kg dan 2.6 kg. Hasil kedua 2 600 g sebelum ditukar kepada kg.",
+      "review": "100×1.25=125 kg; 1000×2.6 g=2.6 kg.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L085",
+      "task": "Bahagi 15 3/4 kg kepada 25 paket. Bahagi 23.5 kg kepada 100 paket. Tulis jisim sepeket dalam g.",
+      "evidence": "630 g dan 235 g. Pengiraan menggunakan 15 750 g dan 23 500 g.",
+      "review": "15750÷25=630; 23500÷100=235.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L086",
+      "task": "Tukar 1 7/8 L kepada mL, 625 mL kepada pecahan L dan 4 508 mL kepada perpuluhan L.",
+      "evidence": "1 875 mL, 5/8 L dan 4.508 L.",
+      "review": "1.875×1000=1875; 625/1000=5/8; 4.508.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L087",
+      "task": "Tukar 3 L 75 mL kepada L dan 2.045 L kepada mL. Tunjuk satu penukaran songsang.",
+      "evidence": "3.075 L dan 2 045 mL.",
+      "review": "3+0.075=3.075; 2.045×1000=2045.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L088",
+      "task": "Jumlahkan 1 3/4 L, 825 mL dan 0.95 L. Tulis jumlah dalam L dan mL.",
+      "evidence": "3.525 L atau 3 525 mL. 825 mL ditukar kepada 0.825 L.",
+      "review": "1.75+0.825+0.95=3.525.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L089",
+      "task": "Daripada 5.125 L, tolak 1 1/2 L dan 875 mL. Semak baki dengan penambahan.",
+      "evidence": "2.75 L. 2.75 + 1.5 + 0.875 = 5.125 L.",
+      "review": "5.125−1.5−0.875=2.75.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L090",
+      "task": "Tangki berisi 9.5 L. Gunakan 1.75 L dan 680 mL. Hitung baki selepas setiap penggunaan.",
+      "evidence": "7.75 L dan 7.07 L.",
+      "review": "9.5−1.75=7.75; 7.75−0.68=7.07.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L091",
+      "task": "Hitung 36 × 0.275 L dalam mL, 100 × 3/4 L dalam L dan 1 000 × 0.125 L dalam L.",
+      "evidence": "9 900 mL, 75 L dan 125 L. Catat 9.9 L sebelum penukaran pertama.",
+      "review": "36×0.275×1000=9900; 75; 125.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L092",
+      "task": "Bahagi 5 1/4 L antara 14 bekas. Bahagi 18.9 L antara 21 botol. Nyatakan isi setiap bekas dalam mL.",
+      "evidence": "375 mL dan 900 mL. Semak satu hasil dengan darab bilangan bekas.",
+      "review": "5250÷14=375; 18900÷21=900.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L093",
+      "task": "Bahagikan 4.5 L kepada 100 bekas dan 8.25 L kepada 1 000 bekas. Beri isi padu setiap bekas dalam mL.",
+      "evidence": "45 mL dan 8.25 mL. Pengiraan bermula daripada 4 500 mL dan 8 250 mL.",
+      "review": "4500÷100=45; 8250÷1000=8.25.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L094",
+      "task": "Dapur ada 8.25 kg tepung. Dua belas adunan menggunakan 475 g setiap satu. Adakah baki cukup untuk enam adunan lagi? Beri beza.",
+      "evidence": "Guna 5.7 kg, baki 2.55 kg. Enam adunan memerlukan 2.85 kg, kurang 0.3 kg.",
+      "review": "12×0.475=5.7; baki 2.55; perlu 2.85; kurang 0.3.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L095",
+      "task": "Lapan jag masing-masing berisi 1.25 L. Selepas menggunakan 750 mL, cari baki dan semak dalam mL.",
+      "evidence": "9.25 L atau 9 250 mL. Jumlah awal 10 L.",
+      "review": "8×1.25−0.75=9.25 L.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L096",
+      "task": "Pada rajah pentagon sekata, tanda satu sisi, penjuru, sudut pedalaman, paksi simetri dan pepenjuru. Nyatakan bilangan sisi, penjuru dan paksi simetri.",
+      "evidence": "Kelima-lima tanda tepat. Pentagon sekata mempunyai lima sisi, lima penjuru dan lima paksi simetri.",
+      "review": "Pentagon sekata: 5 sisi, 5 bucu, 5 paksi; kedudukan tanda dinilai pada rajah murid.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L097",
+      "task": "Ukur pada model segi tiga sama sisi, segi empat sama dan pentagon sekata yang disediakan guru. Tandakan pusat protraktor pada bucu.",
+      "evidence": "60°, 90° dan 108°, dengan toleransi 2°. Kedudukan protraktor sah.",
+      "review": "Sudut sekata (n−2)×180/n: 60°,90°,108°; toleransi 2°.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L098",
+      "task": "Ukur sudut pedalaman model heksagon, heptagon dan oktagon sekata. Nyatakan poligon dengan sudut paling besar.",
+      "evidence": "120°, kira-kira 129° dan 135°, dengan toleransi 2°. Oktagon paling besar.",
+      "review": "120°, 900/7≈128.57°,135°; oktagon terbesar.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L099",
+      "task": "Segi empat sama bersisi 6 cm berkongsi satu sisi dengan segi tiga sama sisi bersisi 6 cm. Lakarkan dan hitung perimeter luar.",
+      "evidence": "Lima sisi luar, perimeter 30 cm. Sisi kongsi tidak dimasukkan.",
+      "review": "(4+3−2)×6=30.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L100",
+      "task": "Segi empat sama bersisi 6 cm disambung pada sisi yang panjangnya 6 cm bagi segi tiga bersudut tegak bertapak 4 cm dan tinggi 6 cm. Lakar tanpa pertindihan dan kira luas gabungan.",
+      "evidence": "36 cm² + 12 cm² = 48 cm².",
+      "review": "6²+4×6/2=48 cm².",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L101",
+      "task": "Lakar segi empat tepat A berukuran 6 m × 3 m. Rapatkan sisi 4 m bagi segi empat tepat B berukuran 4 m × 2 m pada sebelah kiri sisi 6 m A untuk membentuk L tanpa bertindih. Kira luas gabungan.",
+      "evidence": "18 m² + 8 m² = 26 m² disertai lakaran berlabel.",
+      "review": "6×3+4×2=26 m²; dua bentuk boleh disusun L tanpa tindihan.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L102",
+      "task": "Kubus sisi 3 cm diletakkan di atas kuboid berukuran 3 cm × 5 cm × 2 cm. Hitung jumlah isi padu tanpa tindihan.",
+      "evidence": "27 cm³ + 30 cm³ = 57 cm³. Unit padu digunakan.",
+      "review": "3³+3×5×2=57 cm³.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L103",
+      "task": "Laman segi empat tepat 12 m × 8 m disambung kepada anjung segi empat sama 4 m × 4 m. Rapatkan satu sisi anjung pada sebahagian sisi 12 m. Lakar dan cari panjang pagar luar.",
+      "evidence": "40 + 16 − 8 = 48 m. Tolak sisi kongsi dua kali.",
+      "review": "40+16−8=48 m.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L104",
+      "task": "Bekas menggabungkan dua ruang berukuran 10 cm × 8 cm × 6 cm dan 4 cm × 4 cm × 4 cm tanpa bertindih. Cari kapasiti keseluruhan dalam cm³.",
+      "evidence": "480 + 64 = 544 cm³. Rajah atau ayat matematik menunjukkan kedua-dua bahagian.",
+      "review": "10×8×6+4³=544 cm³.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L105",
+      "task": "Plot A(6, 2), B(3, 8) dan C(6, 8). Cari jarak mengufuk dan mencancang dari A ke B. Gunakan C untuk melakar laluan dua segmen dan nyatakan arah.",
+      "evidence": "3 unit mengufuk ke kiri dan 6 unit mencancang ke atas. Laluan A–C–B melabel kedua-dua segmen dengan betul.",
+      "review": "Δx=−3, Δy=+6; A–C–B betul.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L106",
+      "task": "Plot C(2, 2), D(6, 5) dan E(6, 1). Catat jarak mengufuk dan mencancang bagi C ke D serta D ke E dalam unit; tunjuk arah pada grid.",
+      "evidence": "C ke D empat unit ke kanan dan tiga unit ke atas. D ke E sifar unit mengufuk dan empat unit ke bawah.",
+      "review": "C→D (+4,+3); D→E (0,−4).",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L107",
+      "task": "Kotak berisi tujuh pensel merah dan 11 biru. Nyatakan nisbah merah kepada biru, merah kepada semua dan semua kepada biru.",
+      "evidence": "7 : 11, 7 : 18 dan 18 : 11. Jumlah dan urutan tepat.",
+      "review": "7:11, 7:18, 18:11.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L108",
+      "task": "Kain A panjangnya 7 m dan kain B panjangnya 900 cm. Tulis nisbah A kepada B, A kepada jumlah dan jumlah kepada B, selepas menyeragamkan unit.",
+      "evidence": "B ialah 9 m dan jumlahnya 16 m. Nisbah 7 : 9, 7 : 16 dan 16 : 9.",
+      "review": "900 cm=9 m; 7:9,7:16,16:9.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L109",
+      "task": "Empat fail berharga RM18. Hitung jumlah untuk 6 dan 14 fail serta bilangan fail untuk RM45, dengan kadar tetap.",
+      "evidence": "RM27, RM63 dan 10 fail. Kadar seunit RM4.50.",
+      "review": "18÷4=4.50; 6×4.50=27; 14×4.50=63; 45÷4.50=10.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L110",
+      "task": "Lapan pek kertas latihan berharga RM30.40 pada harga seunit yang tetap. Cari harga satu pek dan 13 pek.",
+      "evidence": "RM3.80 dan RM49.40. Bahagi lapan untuk harga sepek, kemudian darab 13.",
+      "review": "30.40÷8=3.80; 13×3.80=49.40.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L111",
+      "task": "Kumpulan menggunakan 2 helai biru untuk setiap 3 helai putih. Ia telah guna 18 helai putih. Cari helai biru dan jumlah semua helai.",
+      "evidence": "12 biru dan 30 jumlah. Kedua-dua bahagian didarab 6.",
+      "review": "18÷3=6; biru 12; jumlah 30.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L112",
+      "task": "P(1, 2) ke R(5, 5) boleh melalui Q(5, 2) atau melalui S(1, 6) dan T(5, 6). Lakar kedua-duanya mengikut garis grid. Pilih laluan lebih pendek dan nyatakan bezanya.",
+      "evidence": "P–Q–R ialah 4 + 3 = 7 unit. P–S–T–R ialah 4 + 4 + 1 = 9 unit. Laluan melalui Q lebih pendek dua unit.",
+      "review": "4+3=7; 4+4+1=9; beza 2.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L113",
+      "task": "Rujuk carta aktiviti masa lapang 80 murid pada Buku Teks hlm. 252. Tentukan peratus Saidina. Kira jumlah murid yang memilih Saidina dan Sudoku, kemudian bandingkan dengan Sahibba.",
+      "evidence": "Saidina 15%. Saidina dan Sudoku berjumlah 25% atau 20 murid. Sahibba 28 murid, iaitu lapan lebih ramai.",
+      "review": "20/80=25%; 28−20=8. Label dan peratus Saidina/Sudoku/Sahibba memerlukan carta asal hlm.252; belum disahkan secara visual.",
+      "status": "TEXTBOOK_VISUAL_REQUIRED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L114",
+      "task": "Rujuk carta pai minat sukan 200 murid pada hlm. 253. Namakan sukan yang paling diminati. Kira bilangan pada sektor 60% dan 20%, serta beza kedua-duanya.",
+      "evidence": "Bola sepak ialah sukan paling diminati. Sektor 60% mewakili 120 murid dan 20% mewakili 40 murid. Bezanya 80 murid.",
+      "review": "60%×200=120; 20%×200=40; beza 80. Label bola sepak memerlukan carta asal hlm.253; belum disahkan secara visual.",
+      "status": "TEXTBOOK_VISUAL_REQUIRED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L115",
+      "task": "Rekod bilangan buku yang dibaca oleh enam murid ialah 9, 6, 12, 6, 15 dan 12. Bina jadual kekerapan, kemudian cari semua mod, median, min dan julat.",
+      "evidence": "Mod 6 dan 12, median 10.5, min 10 dan julat 9. Nilai 6 dan 12 masing-masing muncul dua kali.",
+      "review": "Susunan 6,6,9,12,12,15; mod 6 dan 12; median 10.5; min 10; julat 9.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L116",
+      "task": "Bilangan buku yang dipinjam setiap minggu ialah 4, 6, 8 dan 10 bagi kelas A, serta 6, 7, 7 dan 8 bagi kelas B. Bandingkan min dan julat untuk menentukan kelas yang lebih konsisten.",
+      "evidence": "Kedua-dua min 7. Julat A ialah 6, B ialah 2. B lebih seragam berdasarkan julat.",
+      "review": "Min 7 bagi kedua-dua; julat 6 dan 2; B lebih seragam berdasarkan julat.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-MATH-Y5-L117",
+      "task": "Guru sediakan carta palang untuk empat kelas dengan bilangan 8, 12, 10 dan 6. Sasaran ialah purata 10 buku setiap kelas. Kira purata semasa dan tambahan buku yang diperlukan.",
+      "evidence": "Jumlah 36 dan purata sembilan. Sasaran berjumlah 40, maka perlu empat buku tambahan.",
+      "review": "8+12+10+6=36; min 9; 40−36=4.",
+      "status": "ANSWER_CHECKED",
+      "ready": false
+    }
+  ]
+}
