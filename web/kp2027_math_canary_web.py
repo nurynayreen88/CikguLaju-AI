@@ -224,7 +224,7 @@ def debit_shared_trial(url, key, uid, reference):
 _PAGE = '''<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KP2027 Matematik Tahun 1 | CikguLaju</title>
 <style>body{margin:0;font:16px system-ui,sans-serif;background:#f5f7fa;color:#1a2735}.wrap{max-width:560px;margin:36px auto;background:white;border-radius:12px;padding:28px;box-shadow:0 6px 22px #19324916}h1{font-size:24px;margin:0 0 10px}p{line-height:1.55}label{display:block;margin:17px 0 7px;font-weight:600}select,button{width:100%;padding:13px;border-radius:7px;font:inherit}select{border:1px solid #bac6d2;background:#fff}button{margin-top:24px;border:0;background:#193755;color:white;font-weight:700;cursor:pointer}button:disabled{opacity:.55}small{color:#586779}.status{min-height:26px;margin-top:18px}a{color:#1c528e}</style></head>
 <body><main class="wrap"><h1>Matematik â¢ KP2027 Tahun 1</h1><p>RPH Lesson awal, format Word dan PDF. Sila log masuk menggunakan akaun CikguLaju. Setiap muat turun pengguna percubaan menggunakan kuota janaan sedia ada.</p>
-<label for="group">Kumpulan sekolah</label><select id="group"><option value="A">Kumpulan A</option><option value="B">Kumpulan B</option></select>
+<input type="hidden" id="group" value="A"><p>Satu bank PdP untuk semua sekolah.</p>
 <label for="lesson">Lesson</label><select id="lesson" disabled><option value="">Semak senarai Lesson...</option></select>
 <label for="fmt">Format bahan</label><select id="fmt"><option value="pdf">PDF</option><option value="word">Word (.docx)</option></select>
 <button id="download" type="button">Download RPH</button><p class="status" id="message" role="status" aria-live="polite"></p>
@@ -232,7 +232,7 @@ _PAGE = '''<!doctype html><html lang="ms"><head><meta charset="utf-8"><meta name
 <script>
 const g=document.getElementById('group'),l=document.getElementById('lesson'),f=document.getElementById('fmt'),b=document.getElementById('download'),m=document.getElementById('message');
 let choices={A:[],B:[]};b.disabled=true;
-function refresh(){l.replaceChildren();const list=choices[g.value]||[];for(const n of list){const o=document.createElement('option');o.value=String(n);o.textContent='Lesson '+String(n).padStart(3,'0');l.appendChild(o)}l.disabled=list.length===0;b.disabled=list.length===0;if(!list.length)m.textContent='Tiada Lesson yang diluluskan untuk kumpulan ini.';else m.textContent=list.length+' Lesson tersedia untuk Kumpulan '+g.value+'.'}
+function refresh(){l.replaceChildren();const list=choices[g.value]||[];for(const n of list){const o=document.createElement('option');o.value=String(n);o.textContent='Lesson '+String(n).padStart(3,'0');l.appendChild(o)}l.disabled=list.length===0;b.disabled=list.length===0;if(!list.length)m.textContent='Tiada PdP yang diluluskan.';else m.textContent=list.length+' PdP tersedia.'}
 g.addEventListener('change',refresh);
 (async()=>{try{const r=await fetch('/api/kp2027/sk/tahun-1/matematik/available',{credentials:'same-origin',headers:{Accept:'application/json'}});const j=await r.json().catch(()=>({}));if(!r.ok)throw Error(j.error||'Senarai Lesson belum tersedia ('+r.status+')');if(!j.groups||!Array.isArray(j.groups.A)||!Array.isArray(j.groups.B))throw Error('Senarai Lesson tidak sah');choices=j.groups;refresh()}catch(e){m.textContent=e.message}})();
 b.addEventListener('click',async()=>{if(l.disabled||!l.value)return;b.disabled=true;m.textContent='Menyediakan fail...';const group=g.value,lesson=Number(l.value),format=f.value;try{const r=await fetch('/api/kp2027/sk/tahun-1/matematik/download',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','Accept':'application/octet-stream'},body:JSON.stringify({group,lesson,format})});if(!r.ok){const j=await r.json().catch(()=>({}));throw Error(j.error||'Muat turun belum tersedia ('+r.status+')')}const blob=await r.blob();const ext=format==='pdf'?'pdf':'docx',name='CIKGULAJU_KP2027_MATH_T1_'+group+'_LESSON'+String(lesson).padStart(3,'0')+'.'+ext;const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),30000);m.textContent='Fail disediakan. Semak folder Downloads.';}catch(e){m.textContent=e.message}finally{b.disabled=l.disabled}})
@@ -291,7 +291,9 @@ def create_blueprint():
         if error is not None:
             return error
         try:
-            groups = fetch_approved_catalog(config)
+            source_groups = fetch_approved_catalog(config)
+            # One common 125-PdP bank for all school calendars. B remains archived.
+            groups = {"A": source_groups["A"], "B": []}
             items = math_approved_items(groups, _CATALOG)
         except (PilotUnavailable, ValueError, KeyError):
             return denied("Senarai PdP belum tersedia. Sila cuba lagi.", 503, "INVENTORY_UNAVAILABLE")
@@ -316,6 +318,8 @@ def create_blueprint():
             return denied("Pilihan PdP atau maklumat PdP tidak lengkap.", 400, "INVALID_SELECTION")
         try:
             group, lesson, fmt = valid_selection(payload["group"], payload["lesson"], payload["format"])
+            if group != "A":
+                raise ValueError("Only the common 125-PdP bank is selectable")
         except ValueError:
             return denied("PdP yang dipilih belum tersedia.", 404, "LESSON_NOT_AVAILABLE")
         variant = payload.get("rph_variant", "lengkap")

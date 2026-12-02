@@ -209,12 +209,22 @@ class TestFlaskDownloadContract(unittest.TestCase):
             with patch.dict('os.environ',{c.FEATURE_FLAG:'1'}):
                 res=client.get('/api/kp2027/sk/tahun-1/matematik/available')
                 self.assertEqual(res.status_code,200)
-                self.assertEqual(res.get_json()['groups']['A'],[1,2,11])
+                self.assertEqual(res.get_json()['groups'],{'A':[1,2,11],'B':[]})
+                self.assertEqual(res.get_json()['items']['B'],[])
+                self.assertEqual(res.get_json()['five_p_groups']['B'],[])
                 self.assertEqual(self.mocks[4].call_count,0)  # no trial debit for inventory
                 feed.assert_called_once()
                 self.mocks[2].return_value=None
                 res2=client.get('/api/kp2027/sk/tahun-1/matematik/available')
                 self.assertEqual(res2.status_code,401)
+
+    def test_archived_b_cannot_download_or_charge(self):
+        client=self._client()
+        with patch.dict('os.environ',{c.FEATURE_FLAG:'1'}):
+            for variant in ('lengkap','5p'):
+                response=client.post('/api/kp2027/sk/tahun-1/matematik/download',json={'group':'B','lesson':1,'format':'pdf','rph_variant':variant},headers={'Origin':c.ORIGIN})
+                self.assertEqual(response.status_code,404)
+            self.assertEqual(self.mocks[4].call_count,0)
 
     def test_no_publish_flag_remains_disabled(self):
         client=self._client()
