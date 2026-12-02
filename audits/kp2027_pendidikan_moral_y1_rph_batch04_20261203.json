@@ -1,0 +1,579 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "57/57 mapped SP and content topics matched whitespace-normalized original DK text extraction; visual PDF and raw hash not rechecked"
+  },
+  "scope": "037–048; exact six original DK SP and topic labels, shared A/B; voluntary or fictional examples, no disclosure or ritual required; print and academic QA pending",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-037",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Meminta Izin dengan Sopan",
+      "content_standard": {
+        "code": "2.3",
+        "text": "Hormati Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.3.1",
+        "text": "Menjelaskan cara menghormati ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Menjelaskan cara menghormati ahli keluarga apabila ingin menggunakan barang mereka.",
+      "success_criteria": "Jelaskan dua cara meminta izin dengan sopan dalam dua situasi.",
+      "set_induction": "Guru menunjukkan dua boneka yang ingin menggunakan buku yang sama.",
+      "main_activities": [
+        {
+          "title": "Kenali tindakan hormat",
+          "steps": [
+            "Murid membandingkan watak yang meminta izin dengan watak yang terus mengambil barang."
+          ]
+        },
+        {
+          "title": "Kad situasi",
+          "steps": [
+            "Pasangan memilih respons sesuai apabila ingin meminjam buku atau memasuki ruang peribadi, lalu menjelaskan sebab."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menerangkan cara meminta izin dalam dua situasi baharu menggunakan gambar atau lisan."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa izin perlu diminta dan jawapan orang lain dihormati.",
+      "remedial": "Beri dua pilihan respons bergambar.",
+      "enrichment": "Terangkan tindakan jika permintaan tidak diizinkan.",
+      "materials": "Boneka, buku, kad situasi",
+      "assessment": "Rekod dua penjelasan yang sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-038",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Mendengar dan Menghormati",
+      "content_standard": {
+        "code": "2.3",
+        "text": "Hormati Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.3.1",
+        "text": "Menjelaskan cara menghormati ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Menjelaskan cara menghormati ahli keluarga ketika berkomunikasi.",
+      "success_criteria": "Jelaskan tiga tindakan hormat daripada empat situasi rekaan.",
+      "set_induction": "Guru melakonkan watak yang mendengar dengan baik dan watak yang menyampuk.",
+      "main_activities": [
+        {
+          "title": "Bandingkan perlakuan",
+          "steps": [
+            "Murid mengenal tindakan mendengar, menunggu giliran bercakap dan menggunakan kata sopan."
+          ]
+        },
+        {
+          "title": "Susun dialog",
+          "steps": [
+            "Pasangan memilih respons yang menghormati watak dalam empat situasi keluarga rekaan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menerangkan tiga tindakan hormat dan kaitannya dengan situasi."
+          ]
+        }
+      ],
+      "closure": "Rumus cara berbincang secara sopan walaupun berbeza pendapat.",
+      "remedial": "Gunakan satu situasi dan dua respons pada satu masa.",
+      "enrichment": "Cadangkan cara menyatakan ketidaksetujuan dengan sopan.",
+      "materials": "Kad dialog, boneka",
+      "assessment": "Rekod tiga penjelasan sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-039",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Meminta Izin",
+      "content_standard": {
+        "code": "2.3",
+        "text": "Hormati Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.3.2",
+        "text": "Mengekspresikan perasaan apabila menghormati ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Mengekspresikan perasaan sendiri selepas menunjukkan rasa hormat kepada ahli keluarga.",
+      "success_criteria": "Ekspresikan perasaan selepas dua lakonan meminta izin dan mendengar jawapan.",
+      "set_induction": "Guru menunjukkan kad emosi dan cerita rekaan meminjam barang keluarga.",
+      "main_activities": [
+        {
+          "title": "Kenal perasaan",
+          "steps": [
+            "Murid mengenal pelbagai perasaan yang mungkin dialami selepas meminta izin dengan sopan."
+          ]
+        },
+        {
+          "title": "Lakonan berpasangan",
+          "steps": [
+            "Murid meminta izin dalam dua situasi rekaan dan menerima respons watak dengan sopan."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid memilih kad emosi atau menyatakan perasaan sendiri selepas kedua-dua lakonan."
+          ]
+        }
+      ],
+      "closure": "Terima kepelbagaian perasaan tanpa memaksa murid berkongsi pengalaman sebenar.",
+      "remedial": "Beri pilihan kad emosi dan benarkan isyarat.",
+      "enrichment": "Jelaskan sebab satu perasaan pilihan.",
+      "materials": "Kad emosi, bahan simulasi",
+      "assessment": "Rekod dua ekspresi berkaitan tindakan menghormati, bukan jenis emosi tertentu.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-040",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Selepas Mendengar dengan Sopan",
+      "content_standard": {
+        "code": "2.3",
+        "text": "Hormati Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.3.2",
+        "text": "Mengekspresikan perasaan apabila menghormati ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Mengekspresikan perasaan apabila menghormati ahli keluarga ketika berbual.",
+      "success_criteria": "Ekspresikan perasaan sendiri bagi dua tindakan menghormati dalam simulasi.",
+      "set_induction": "Guru bercerita tentang watak yang menunggu giliran bercakap.",
+      "main_activities": [
+        {
+          "title": "Kenal situasi",
+          "steps": [
+            "Murid memerhatikan dua contoh mendengar dan menunggu giliran."
+          ]
+        },
+        {
+          "title": "Lakon dan rasa",
+          "steps": [
+            "Murid melakonkan kedua-dua tindakan dengan boneka atau pasangan dan memilih kad perasaan selepas setiap lakonan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan atau menunjukkan perasaan sendiri bagi setiap tindakan."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa pelbagai perasaan boleh dialami dan dinyatakan secara sopan.",
+      "remedial": "Gunakan gambar emosi dan satu situasi pada satu masa.",
+      "enrichment": "Ceritakan sebab satu perasaan yang dialami.",
+      "materials": "Boneka, kad situasi, kad emosi",
+      "assessment": "Rekod dua ekspresi sendiri berkaitan tindakan menghormati.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-041",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Lakonan Meminjam Barang",
+      "content_standard": {
+        "code": "2.3",
+        "text": "Hormati Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.3.3",
+        "text": "Menunjukkan cara menghormati ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Menunjukkan cara menghormati ahli keluarga ketika ingin meminjam barang.",
+      "success_criteria": "Demonstrasikan meminta izin, mendengar jawapan dan memulangkan barang dalam simulasi.",
+      "set_induction": "Guru memaparkan buku dan melakonkan cara meminjamnya.",
+      "main_activities": [
+        {
+          "title": "Model tindakan",
+          "steps": [
+            "Guru menunjukkan permintaan sopan, menunggu jawapan dan cara memulangkan barang."
+          ]
+        },
+        {
+          "title": "Latihan giliran",
+          "steps": [
+            "Murid bergilir menjadi peminjam dan pemilik dalam situasi rekaan, termasuk apabila izin tidak diberikan."
+          ]
+        },
+        {
+          "title": "Demonstrasi individu",
+          "steps": [
+            "Murid menunjukkan tiga tindakan hormat dalam lakonan ringkas."
+          ]
+        }
+      ],
+      "closure": "Ulang bahawa keputusan pemilik barang perlu dihormati.",
+      "remedial": "Bimbing murid menggunakan kad urutan tindakan.",
+      "enrichment": "Lakonkan cara meminta izin dalam situasi lain.",
+      "materials": "Buku, kad dialog, kad urutan",
+      "assessment": "Senarai semak tiga tindakan yang ditunjukkan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-042",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amalan Hormat Ketika Berbual",
+      "content_standard": {
+        "code": "2.3",
+        "text": "Hormati Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.3.3",
+        "text": "Menunjukkan cara menghormati ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Menunjukkan cara menghormati ahli keluarga dalam komunikasi harian.",
+      "success_criteria": "Demonstrasikan dua tindakan hormat dalam dua lakonan.",
+      "set_induction": "Guru melakonkan dua watak yang mempunyai pendapat berbeza.",
+      "main_activities": [
+        {
+          "title": "Model komunikasi",
+          "steps": [
+            "Guru menunjukkan cara mendengar, menunggu giliran dan menyatakan pandangan dengan sopan."
+          ]
+        },
+        {
+          "title": "Stesen dialog",
+          "steps": [
+            "Murid melakonkan situasi menyampaikan permintaan dan menyatakan pilihan yang berbeza secara sopan."
+          ]
+        },
+        {
+          "title": "Pemerhatian individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan hormat dalam situasi yang dipilih guru."
+          ]
+        }
+      ],
+      "closure": "Rumus menghormati tidak bermakna mesti bersetuju dengan semua perkara.",
+      "remedial": "Beri model dialog pendek dan masa berlatih.",
+      "enrichment": "Tunjukkan cara menyatakan sempadan diri secara sopan.",
+      "materials": "Kad dialog, boneka, gambar situasi",
+      "assessment": "Rekod dua tindakan sebenar dalam simulasi.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-043",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amalan Harian Agama atau Kepercayaan Keluarga",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Amalan Agama atau Kepercayaan Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Menyatakan amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+        "pdf_page": 39
+      },
+      "objective": "Menyatakan contoh amalan agama atau kepercayaan keluarga dalam kehidupan harian secara sukarela atau melalui contoh rekaan.",
+      "success_criteria": "Nyatakan satu contoh amalan harian keluarga daripada pilihan contoh yang sesuai.",
+      "set_induction": "Guru memperkenalkan gambar neutral keluarga menjalankan rutin harian dan menerangkan bahawa amalan boleh berbeza.",
+      "main_activities": [
+        {
+          "title": "Kenal contoh amalan",
+          "steps": [
+            "Guru menerangkan contoh amalan daripada bahan pembelajaran yang disemak, seperti berdoa mengikut kepercayaan masing-masing; tiada amalan khusus dipaksakan."
+          ]
+        },
+        {
+          "title": "Pilih contoh",
+          "steps": [
+            "Murid memilih satu contoh rekaan atau secara sukarela menyatakan contoh keluarga sendiri, tanpa wajib menyatakan agama."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan satu amalan agama atau kepercayaan keluarga melalui gambar, lisan atau penerangan situasi rekaan."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa amalan setiap keluarga boleh berbeza dan perlu dihormati.",
+      "remedial": "Beri kad contoh neutral dan pilihan untuk menjawab secara peribadi.",
+      "enrichment": "Terangkan bila satu contoh amalan dilakukan.",
+      "materials": "Kad rutin, ilustrasi contoh disemak guru",
+      "assessment": "Rekod satu contoh amalan yang sesuai; tidak menilai pegangan agama atau keluarga murid.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-044",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amalan Keluarga dalam Rutin Harian",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Amalan Agama atau Kepercayaan Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Menyatakan amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+        "pdf_page": 39
+      },
+      "objective": "Menyatakan amalan agama atau kepercayaan keluarga yang berkaitan dengan rutin kehidupan harian.",
+      "success_criteria": "Nyatakan dua contoh situasi amalan harian berdasarkan bahan yang disemak guru.",
+      "set_induction": "Guru menunjukkan garis masa bergambar pagi dan petang bagi keluarga rekaan.",
+      "main_activities": [
+        {
+          "title": "Kenal rutin",
+          "steps": [
+            "Murid meneliti contoh amalan harian keluarga rekaan daripada kad yang tidak menetapkan amalan sama untuk semua keluarga."
+          ]
+        },
+        {
+          "title": "Susun contoh",
+          "steps": [
+            "Murid memilih dua kad contoh dan memadankannya dengan situasi yang sesuai tanpa mengelaskan agama rakan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan dua contoh situasi amalan agama atau kepercayaan keluarga berdasarkan bahan atau perkongsian sukarela."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa setiap keluarga mungkin mempunyai rutin berlainan.",
+      "remedial": "Gunakan satu kad bergambar dan rangka ayat.",
+      "enrichment": "Terangkan satu contoh rutin dengan lebih jelas.",
+      "materials": "Garis masa gambar, kad contoh disemak guru",
+      "assessment": "Rekod dua contoh yang sesuai; perkongsian amalan peribadi tidak diwajibkan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-045",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Terhadap Amalan Keluarga",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Amalan Agama atau Kepercayaan Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.4.2",
+        "text": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+        "pdf_page": 39
+      },
+      "objective": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga dalam kehidupan harian.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri terhadap contoh amalan pilihan secara sukarela atau melalui situasi rekaan.",
+      "set_induction": "Guru menunjukkan kad emosi dan mengingatkan murid bahawa perkongsian amalan keluarga adalah pilihan.",
+      "main_activities": [
+        {
+          "title": "Kenal pilihan emosi",
+          "steps": [
+            "Murid mendengar cerita neutral tentang watak keluarga dengan amalan harian yang sesuai dan mengenal kemungkinan perasaan."
+          ]
+        },
+        {
+          "title": "Pilih contoh",
+          "steps": [
+            "Murid memilih satu contoh amalan rekaan atau amalan keluarga sendiri jika selesa; pilih kad emosi tanpa perlu menyatakan agama."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menunjukkan atau menyatakan perasaan terhadap contoh pilihan secara peribadi kepada guru atau melalui kad."
+          ]
+        }
+      ],
+      "closure": "Terima semua perasaan dan hormati pilihan untuk tidak berkongsi maklumat peribadi.",
+      "remedial": "Gunakan dua kad emosi dan contoh rekaan.",
+      "enrichment": "Nyatakan sebab perasaan pilihan jika selesa.",
+      "materials": "Kad emosi, cerita bergambar disemak guru",
+      "assessment": "Rekod ekspresi yang berkaitan; tiada emosi atau pegangan tertentu dinilai.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-046",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan dalam Rutin Amalan Harian",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Amalan Agama atau Kepercayaan Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.4.2",
+        "text": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga yang dilaksanakan dalam kehidupan harian.",
+        "pdf_page": 39
+      },
+      "objective": "Mengekspresikan perasaan terhadap amalan agama atau kepercayaan keluarga dalam situasi harian.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan berkaitan amalan harian keluarga yang dipilih.",
+      "set_induction": "Guru bercerita tentang watak rekaan menjalankan amalan keluarga yang telah disemak guru.",
+      "main_activities": [
+        {
+          "title": "Kenal perasaan watak",
+          "steps": [
+            "Murid membezakan perasaan yang mungkin timbul dalam cerita tanpa menilai agama atau kepercayaan."
+          ]
+        },
+        {
+          "title": "Kad pilihan",
+          "steps": [
+            "Murid memilih contoh situasi dan kad perasaan sendiri terhadap amalan tersebut, dengan pilihan menjawab secara peribadi."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan atau menunjukkan satu perasaan terhadap amalan pilihan, menggunakan contoh rekaan jika tidak mahu mendedahkan amalan keluarga."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa perasaan boleh berbeza dan patut dihormati.",
+      "remedial": "Benarkan murid menunjuk gambar tanpa bercakap.",
+      "enrichment": "Jelaskan sebab perasaan dengan gambar atau ayat ringkas.",
+      "materials": "Kad situasi disemak guru, kad emosi",
+      "assessment": "Rekod satu ekspresi berkaitan amalan pilihan; tidak memaksa pendedahan kepercayaan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-047",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Tunjuk Cara Amalan Harian Keluarga",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Amalan Agama atau Kepercayaan Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.4.3",
+        "text": "Menunjukkan amalan agama atau kepercayaan keluarga dalam kehidupan harian.",
+        "pdf_page": 39
+      },
+      "objective": "Menunjukkan contoh amalan agama atau kepercayaan keluarga dalam kehidupan harian secara sukarela dan sesuai.",
+      "success_criteria": "Tunjukkan satu contoh amalan melalui demonstrasi yang sesuai atau penerangan bergambar.",
+      "set_induction": "Guru menjelaskan bahawa murid boleh memilih contoh rekaan dan tidak perlu meniru ritual agama lain.",
+      "main_activities": [
+        {
+          "title": "Pilih amalan",
+          "steps": [
+            "Murid memilih contoh amalan harian yang sesuai dengan keluarga atau bahan rekaan yang disemak guru."
+          ]
+        },
+        {
+          "title": "Rancang persembahan",
+          "steps": [
+            "Murid menyediakan gambar urutan atau penerangan langkah amalan; demonstrasi hanya bagi amalan sendiri yang selamat dan dipersetujui."
+          ]
+        },
+        {
+          "title": "Tunjuk secara individu",
+          "steps": [
+            "Murid menunjukkan contoh amalan melalui gambar urutan, penerangan atau demonstrasi sukarela."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa amalan keluarga tidak semestinya sama.",
+      "remedial": "Beri gambar urutan dan bantu murid menunjukkan langkah.",
+      "enrichment": "Terangkan masa atau situasi amalan jika selesa.",
+      "materials": "Kad urutan, bahan ilustrasi disemak guru",
+      "assessment": "Rekod satu contoh amalan yang ditunjukkan; tidak menilai ritual, pegangan atau tahap keagamaan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-048",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Persembahan Amalan Keluarga",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Amalan Agama atau Kepercayaan Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.4.3",
+        "text": "Menunjukkan amalan agama atau kepercayaan keluarga dalam kehidupan harian.",
+        "pdf_page": 39
+      },
+      "objective": "Menunjukkan amalan agama atau kepercayaan keluarga dalam rutin harian melalui persembahan yang sesuai.",
+      "success_criteria": "Tunjukkan satu contoh amalan harian yang sesuai dan kaitkan dengan rutin melalui gambar atau demonstrasi sukarela.",
+      "set_induction": "Guru memaparkan contoh garis masa keluarga rekaan dan mengingatkan perbezaan amalan.",
+      "main_activities": [
+        {
+          "title": "Rancang kad rutin",
+          "steps": [
+            "Murid memilih satu contoh amalan yang sesuai dan meletakkan gambar pada garis masa rutin."
+          ]
+        },
+        {
+          "title": "Persembahan pilihan",
+          "steps": [
+            "Murid menggunakan kad urutan, penerangan atau demonstrasi amalan keluarga sendiri jika selesa; tiada ritual agama lain diwajibkan."
+          ]
+        },
+        {
+          "title": "Pemerhatian individu",
+          "steps": [
+            "Murid menunjukkan satu contoh amalan harian dalam konteks rutin; guru memberi maklum balas pada kejelasan."
+          ]
+        }
+      ],
+      "closure": "Rumus kepelbagaian amalan keluarga secara hormat.",
+      "remedial": "Bantu murid memilih gambar dan menyusun urutan.",
+      "enrichment": "Tambah satu gambar konteks masa amalan.",
+      "materials": "Garis masa, kad gambar disemak guru",
+      "assessment": "Rekod contoh amalan dan konteks rutin, bukan penilaian kepercayaan peribadi.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan tanggungjawab",
+      "pak21": "Perbincangan berpasangan, lakonan pilihan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}
