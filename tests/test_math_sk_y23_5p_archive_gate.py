@@ -14,4 +14,11 @@ class Gate(unittest.TestCase):
     def test_no_storage_read_when_closed(self):
         with patch.dict(os.environ,{archive.FLAG:"0"}),patch.object(archive,"fetch_locked",side_effect=AssertionError("unexpected storage access")):
             with self.assertRaises(ValueError): archive.select_verified(2,"u"+"0"*24,"MT2-PDP-001")
+    def test_storage_prefix(self):
+        self.assertEqual(archive.PREFIX,"rph-premium/matematik-sk/20261202/")
+    def test_probe_never_changes_gate(self):
+        with patch.object(archive,"check_storage_integrity",return_value=222),patch.object(archive,"inventory",return_value={k:{"lesson_id":k} for k in archive.IDS}),patch.object(archive,"check_native_identity") as identity:
+            archive.check_production()
+            self.assertEqual(identity.call_count,4)
+            self.assertFalse(archive.APPROVED)
 if __name__=="__main__":unittest.main()

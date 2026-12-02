@@ -9,7 +9,7 @@ from zipfile import ZipFile
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web import rpt_word_master_remote
 FLAG="CIKGULAJU_MATH_SK_Y23_5P_ENABLED"
-PREFIX="rph-premium/matematik-sk/5p/20261202/"
+PREFIX="rph-premium/matematik-sk/20261202/"
 ARCHIVE=("tahun-2-3.zip",14570028,"7942dda909800a88eca42b9de004076ff9063b6264ff7863d1bf761b15d68f5f")
 REGISTER=("register.json",288720,"9eb479d1270978ce0c04a8e05dbc4b396ccb9e74f76466b997cefbaf225b7abe")
 IDS=frozenset(f"MT{y}-PDP-{n:03d}" for y in (2,3) for n in range(1,112))
@@ -53,10 +53,15 @@ def inventory():
             raise ValueError("Register row mismatch")
     return {r["lesson_id"]:r for r in rows}
 def select_verified(year,unit,lesson):
-    from web import native_telegram_sequence_rph_client as native
     if not is_released(year,lesson): raise ValueError("Not released")
     row=inventory()[lesson]
     if unit!=row["native_unit"]: raise ValueError("Wrong unit")
+    check_native_identity(row)
+    return row
+
+def check_native_identity(row):
+    from web import native_telegram_sequence_rph_client as native
+    year,unit,lesson=row["year"],row["native_unit"],row["lesson_id"]
     route,args=native._selection(year,"MATH",unit,lesson)
     if route!=native.SEQUENCE_ROUTE: raise ValueError("Wrong curriculum")
     got=native._read("math-sk-y23-5p-identity",args,route=route)
@@ -111,3 +116,34 @@ def render_published(row,fmt,teacher):
         # Same personalized Word master; fail closed on converter or page mismatch.
         return rpt_word_master_remote.convert(word,1)
     raise ValueError("Wrong format")
+
+
+def check_storage_integrity():
+    """Read-only exact-object and individual-file verification. No release changes."""
+    rows=inventory()
+    with ZipFile(BytesIO(fetch_locked(ARCHIVE))) as z:
+        for row in rows.values():
+            for fmt in ("word","pdf"):
+                info=z.getinfo(row[fmt+"_path"])
+                if not 1000<=info.file_size<=15*1024*1024:
+                    raise ValueError("Invalid file size")
+                if sha256(z.read(info)).hexdigest()!=row[fmt+"_sha256"]:
+                    raise ValueError("File lock mismatch")
+    return len(rows)
+
+def check_production():
+    """Run once in a background startup probe, never charge or activate lessons."""
+    import logging
+    logger=logging.getLogger("gunicorn.error")
+    try:
+        count=check_storage_integrity()
+        logger.info("MATH_SK_Y23_5P_STORAGE_VERIFIED %s lessons %s documents",count,count*2)
+    except Exception as exc:
+        logger.warning("MATH_SK_Y23_5P_STORAGE_PENDING %s",type(exc).__name__)
+        return
+    try:
+        for lesson in ("MT2-PDP-001","MT2-PDP-089","MT3-PDP-009","MT3-PDP-025"):
+            check_native_identity(inventory()[lesson])
+        logger.info("MATH_SK_Y23_5P_NATIVE_IDENTITY_VERIFIED 4 samples")
+    except Exception as exc:
+        logger.warning("MATH_SK_Y23_5P_NATIVE_IDENTITY_PENDING %s",type(exc).__name__)
