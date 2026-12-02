@@ -1,0 +1,1329 @@
+{
+  "schema": "kp2027-english-sk-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "English SK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "source_mapping": {
+    "path": "audits/kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",
+    "git_blob": "d1f249afcbea90febbbf17fe398bac27e115e111",
+    "dk_pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+    "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf"
+  },
+  "scope": "Candidates 129–151. A has 151 sessions and B has 150; A ordinal 147 has no B counterpart, and A 148–151 map to B 147–150. Shared content bank only, not a decision to expose calendar group selectors. DK text previously verified. Duration, final phonics/content review, supporting materials and Word/PDF QA remain pending.",
+  "layout": "Single premium table; title Daily Lesson Plan centered; class/date/time/pupil count left; subject/year right, not bold; numbered activities with bold titles; reflection label only; no lesson number on printed page; Word master then PDF.",
+  "records": [
+    {
+      "id": "EN-KP2027-Y1-CAND-129",
+      "rpt_ordinal": {
+        "A": 129,
+        "B": 129
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Garden Words",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Infer unfamiliar spoken word meanings from accompanying illustrations.",
+      "success_criteria": "Infer 4 of 5 meanings from clear picture cues.",
+      "set_induction": "Say ‘bud’ while pointing to a clearly highlighted flower bud.",
+      "main_activities": [
+        {
+          "title": "Look and listen",
+          "steps": [
+            "Model the inference process with one unfamiliar word and two contrasting meaning pictures."
+          ]
+        },
+        {
+          "title": "Garden clue cards",
+          "steps": [
+            "Say bud, stem, petal, root and thorn with highlighted illustrations; pupils select matching meaning pictures."
+          ]
+        },
+        {
+          "title": "Individual inference check",
+          "steps": [
+            "Present five unfamiliar spoken words with visual cues and record the pupils’ selections before explaining each meaning."
+          ]
+        }
+      ],
+      "closure": "Review how the highlighted picture helped.",
+      "remedial": "Use enlarged pictures and two contrasting meanings.",
+      "enrichment": "Infer an additional unfamiliar garden word from a picture.",
+      "materials": "Highlighted garden pictures, meaning cards, teacher voice",
+      "assessment": "Score five picture-supported inferences; replace any already-known target words.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-130",
+      "rpt_ordinal": {
+        "A": 130,
+        "B": 130
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Help at the Art Table",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Signal lack of understanding using simple words or gestures.",
+      "success_criteria": "Use an appropriate signal in 3 of 4 simulated unclear-message situations.",
+      "set_induction": "Model a puppet looking puzzled after an unclear art instruction.",
+      "main_activities": [
+        {
+          "title": "Choose a help signal",
+          "steps": [
+            "Model a puzzled gesture, ‘Sorry?’ and ‘I don’t understand’ using illustrated cues."
+          ]
+        },
+        {
+          "title": "Art-table role-play",
+          "steps": [
+            "Pairs use scenario cards and practise signalling that an instruction is unclear without carrying it out."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Present four simulated unclear-message prompts and record suitable words or gestures."
+          ]
+        }
+      ],
+      "closure": "Recall two acceptable signals.",
+      "remedial": "Offer two visual choices and model a response.",
+      "enrichment": "Combine a phrase with a gesture.",
+      "materials": "Art props, gesture cards, scenario cards",
+      "assessment": "Observe appropriate signals in four situations.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-131",
+      "rpt_ordinal": {
+        "A": 131,
+        "B": 131
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Clues: In the Garden",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.1",
+        "text": "Deduce the meaning of a word from an accompanying picture or icon.",
+        "pdf_page": 48
+      },
+      "objective": "Deduce meanings of unfamiliar printed words from accompanying pictures.",
+      "success_criteria": "Infer 4 of 5 printed word meanings using unambiguous visuals.",
+      "set_induction": "Display ‘bud’ with an arrow pointing to a flower bud.",
+      "main_activities": [
+        {
+          "title": "Model reading clues",
+          "steps": [
+            "Explain how a highlighted illustration provides a clue to the printed word’s meaning."
+          ]
+        },
+        {
+          "title": "Match the clues",
+          "steps": [
+            "Pupils infer meanings of seedling, stem, petal, root and thorn from illustrated word cards; substitute unfamiliar examples as needed."
+          ]
+        },
+        {
+          "title": "Independent reading strategy check",
+          "steps": [
+            "Present five illustrated printed words with two meaning choices and record responses before confirming meanings."
+          ]
+        }
+      ],
+      "closure": "Review one useful picture clue.",
+      "remedial": "Highlight the relevant part of each illustration.",
+      "enrichment": "Infer a new printed word from a clear picture.",
+      "materials": "Illustrated word cards, meaning pictures",
+      "assessment": "Score five inferences; no independent decoding score claimed.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-132",
+      "rpt_ordinal": {
+        "A": 132,
+        "B": 132
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Name Card",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Produce creative texts, essays and correspondence"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Convey basic personal information in short phrases and sentences.",
+        "pdf_page": 54
+      },
+      "objective": "Convey basic personal information in short written phrases and sentences.",
+      "success_criteria": "Write 3 of 4 relevant personal-information entries using a supported profile card.",
+      "set_induction": "Show a fictional example with name, age, favourite colour and hobby.",
+      "main_activities": [
+        {
+          "title": "Explore the profile",
+          "steps": [
+            "Read model entries such as ‘My name is Lina’, ‘I am seven’, ‘I like blue’ and ‘I like drawing’."
+          ]
+        },
+        {
+          "title": "Plan a profile",
+          "steps": [
+            "Pupils choose familiar words from a bank and complete a draft profile using real or fictional details."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write four short profile entries with the available frames; check meaning and relevance."
+          ]
+        }
+      ],
+      "closure": "Read one entry and check it conveys the intended information.",
+      "remedial": "Provide a complete model and two word choices per field.",
+      "enrichment": "Add one short personal-interest sentence.",
+      "materials": "Profile cards, picture word bank, pencils",
+      "assessment": "Check four relevant entries; never require sensitive personal information.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-133",
+      "rpt_ordinal": {
+        "A": 133,
+        "B": 133
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Classroom Parts",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Deduce unfamiliar spoken word meanings from pictures.",
+      "success_criteria": "Infer 4 of 5 meanings using clear picture cues.",
+      "set_induction": "Say ‘hinge’ with a picture highlighting a door hinge.",
+      "main_activities": [
+        {
+          "title": "Hear the clue",
+          "steps": [
+            "Model using an image rather than a translation to infer meaning."
+          ]
+        },
+        {
+          "title": "Object-part detectives",
+          "steps": [
+            "Say hinge, rim, clip, latch and sleeve with clear highlighted images; pupils match each to a meaning picture."
+          ]
+        },
+        {
+          "title": "Independent inference",
+          "steps": [
+            "Present five suitable unfamiliar spoken words with two picture choices and record selections before explaining meanings."
+          ]
+        }
+      ],
+      "closure": "Review one helpful clue.",
+      "remedial": "Use two large contrasting pictures.",
+      "enrichment": "Infer another unfamiliar word from a new image.",
+      "materials": "Object-part illustrations, meaning cards",
+      "assessment": "Score five inferences, replacing any already familiar examples.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-134",
+      "rpt_ordinal": {
+        "A": 134,
+        "B": 134
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Ask for Help in the Library",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Indicate non-understanding with simple words or gestures.",
+      "success_criteria": "Signal appropriately in 3 of 4 supported situations.",
+      "set_induction": "Model a puppet receiving an unclear library message and looking puzzled.",
+      "main_activities": [
+        {
+          "title": "Practise signals",
+          "steps": [
+            "Demonstrate ‘Sorry?’, ‘I don’t understand’ and a puzzled gesture."
+          ]
+        },
+        {
+          "title": "Library role-play",
+          "steps": [
+            "Pairs enact brief fictional unclear-message situations and use a suitable signal."
+          ]
+        },
+        {
+          "title": "Teacher check",
+          "steps": [
+            "Observe four role-play prompts for each pupil and accept simple words or gestures."
+          ]
+        }
+      ],
+      "closure": "Review one signal suitable for a quiet library.",
+      "remedial": "Provide a visual signal card and a spoken model.",
+      "enrichment": "Combine a word with a gesture.",
+      "materials": "Books, puppet, cue cards",
+      "assessment": "Observe four opportunities to signal non-understanding.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-135",
+      "rpt_ordinal": {
+        "A": 135,
+        "B": 135
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Clues: Around the House",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.1",
+        "text": "Deduce the meaning of a word from an accompanying picture or icon.",
+        "pdf_page": 48
+      },
+      "objective": "Deduce unfamiliar written word meanings from illustrations.",
+      "success_criteria": "Infer 4 of 5 meanings from picture clues.",
+      "set_induction": "Show ‘shelf’ beside an image clearly pointing to a shelf.",
+      "main_activities": [
+        {
+          "title": "Locate the visual clue",
+          "steps": [
+            "Model identifying the highlighted object in an illustration with an unfamiliar printed word."
+          ]
+        },
+        {
+          "title": "House picture detectives",
+          "steps": [
+            "Match meanings of shelf, curtain, mat, tap and latch from distinct illustrated word cards; select unfamiliar examples for the class."
+          ]
+        },
+        {
+          "title": "Individual inference check",
+          "steps": [
+            "Present five printed words with corresponding illustrations and two meaning choices; record each response."
+          ]
+        }
+      ],
+      "closure": "Review which illustration helped.",
+      "remedial": "Enlarge and highlight the relevant object.",
+      "enrichment": "Infer an additional printed word from an illustration.",
+      "materials": "Illustrated word cards, object pictures",
+      "assessment": "Score five picture-supported meaning inferences.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-136",
+      "rpt_ordinal": {
+        "A": 136,
+        "B": 136
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Favourite Things Profile",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Produce creative texts, essays and correspondence"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Convey basic personal information in short phrases and sentences.",
+        "pdf_page": 54
+      },
+      "objective": "Convey basic personal preferences through short written phrases and sentences.",
+      "success_criteria": "Write 3 of 4 meaningful profile entries about familiar preferences.",
+      "set_induction": "Show a fictional favourite-things profile with colour and activity pictures.",
+      "main_activities": [
+        {
+          "title": "Read the model",
+          "steps": [
+            "Read short entries ‘I like green’, ‘I like rice’, ‘I like reading’ and ‘I like cats’."
+          ]
+        },
+        {
+          "title": "Choose profile words",
+          "steps": [
+            "Pupils select familiar picture words and prepare four personal-interest entries."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write four short phrases or sentences in the profile with a word bank and supported frames."
+          ]
+        }
+      ],
+      "closure": "Check one entry for intended meaning.",
+      "remedial": "Provide two illustrated choices for each entry.",
+      "enrichment": "Add a short sentence about another familiar interest.",
+      "materials": "Profile template, pictures, word bank",
+      "assessment": "Check relevance and meaning of four entries.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-137",
+      "rpt_ordinal": {
+        "A": 137,
+        "B": 137
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Weather Pictures",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Infer unfamiliar spoken word meanings from accompanying images.",
+      "success_criteria": "Infer 4 of 5 meanings from visual clues.",
+      "set_induction": "Say ‘drizzle’ alongside a clear illustration of light rain.",
+      "main_activities": [
+        {
+          "title": "Model visual inference",
+          "steps": [
+            "Demonstrate identifying the intended meaning using contrasting weather pictures."
+          ]
+        },
+        {
+          "title": "Weather picture clues",
+          "steps": [
+            "Say drizzle, fog, hail, frost and rainbow with unambiguous illustrations; select unfamiliar examples suited to the class."
+          ]
+        },
+        {
+          "title": "Individual listening strategy check",
+          "steps": [
+            "Present five spoken target words with clear pictures and two meaning choices; record responses before revealing meanings."
+          ]
+        }
+      ],
+      "closure": "Review one visual clue.",
+      "remedial": "Use contrasting large images and repeat slowly.",
+      "enrichment": "Infer another unfamiliar weather word from a picture.",
+      "materials": "Weather illustrations, meaning choices",
+      "assessment": "Score five inferences without displaying written targets.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-138",
+      "rpt_ordinal": {
+        "A": 138,
+        "B": 138
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Help During Reading",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Indicate that a message is not understood using simple words or gestures.",
+      "success_criteria": "Use an appropriate help signal in 3 of 4 supported role-plays.",
+      "set_induction": "Model a puppet receiving an unclear explanation during a reading activity.",
+      "main_activities": [
+        {
+          "title": "Recognise help signals",
+          "steps": [
+            "Compare a puzzled gesture, ‘Sorry?’ and ‘I don’t understand’ as acceptable signals."
+          ]
+        },
+        {
+          "title": "Reading-partner practice",
+          "steps": [
+            "Pairs practise signalling non-understanding using simulated unclear-message cards."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Give four fictional unclear-message cues and record each pupil’s words or gestures."
+          ]
+        }
+      ],
+      "closure": "Recall one signal pupils can use in lessons.",
+      "remedial": "Offer two visual signal options.",
+      "enrichment": "Use a short signal together with a gesture.",
+      "materials": "Reading cards, gesture cards, puppet",
+      "assessment": "Observe four opportunities, accepting non-verbal signals.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-139",
+      "rpt_ordinal": {
+        "A": 139,
+        "B": 139
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Dictionary: Food and Drinks",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.2",
+        "text": "Use a simple picture dictionary to find, list and categorise words.",
+        "pdf_page": 48
+      },
+      "objective": "Use a simple picture dictionary to find, list and categorise familiar words.",
+      "success_criteria": "Find and list at least 4 of 5 target entries and categorise at least 4 correctly.",
+      "set_induction": "Show a simple teacher-made dictionary with alphabetical illustrated entries.",
+      "main_activities": [
+        {
+          "title": "Find a word",
+          "steps": [
+            "Model locating apple using the first letter and picture, then recording the printed entry."
+          ]
+        },
+        {
+          "title": "Dictionary partners",
+          "steps": [
+            "Find apple, bread, rice, milk and water; list each entry and sort into food or drinks."
+          ]
+        },
+        {
+          "title": "Independent dictionary check",
+          "steps": [
+            "Use a dictionary containing the five entries; pupils locate, record and categorise them using a two-column chart."
+          ]
+        }
+      ],
+      "closure": "Review one word and its category.",
+      "remedial": "Provide letter tabs and a smaller dictionary.",
+      "enrichment": "Find and categorise an additional dictionary entry.",
+      "materials": "Simple picture dictionary, category chart",
+      "assessment": "Check retrieval, written list and category separately.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-140",
+      "rpt_ordinal": {
+        "A": 140,
+        "B": 140
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My School Profile",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Produce creative texts, essays and correspondence"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Convey basic personal information in short phrases and sentences.",
+        "pdf_page": 54
+      },
+      "objective": "Convey basic personal information about familiar school activities in short phrases and sentences.",
+      "success_criteria": "Write at least 3 of 4 relevant profile entries.",
+      "set_induction": "Show a fictional pupil profile with class and familiar school interests.",
+      "main_activities": [
+        {
+          "title": "Explore short entries",
+          "steps": [
+            "Read models ‘I am in Year 1’, ‘I like art’, ‘I read books’ and ‘I play games’."
+          ]
+        },
+        {
+          "title": "Plan with pictures",
+          "steps": [
+            "Pupils choose appropriate familiar words and prepare a four-entry school profile."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write four personal-information entries using supported frames and a word bank; fictional details may be used."
+          ]
+        }
+      ],
+      "closure": "Check one entry for meaning.",
+      "remedial": "Provide a model and picture choices.",
+      "enrichment": "Add one further short sentence about a familiar school activity.",
+      "materials": "Profile cards, school pictures, word bank",
+      "assessment": "Check four relevant written entries; do not ask for identifying school details.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-141",
+      "rpt_ordinal": {
+        "A": 141,
+        "B": 141
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Kitchen Objects",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Deduce unfamiliar spoken word meanings using picture clues.",
+      "success_criteria": "Infer 4 of 5 meanings from accompanying images.",
+      "set_induction": "Say ‘whisk’ while showing a clear picture of a whisk.",
+      "main_activities": [
+        {
+          "title": "Hear and infer",
+          "steps": [
+            "Model selecting a meaning picture without translating the spoken target first."
+          ]
+        },
+        {
+          "title": "Kitchen clue cards",
+          "steps": [
+            "Say whisk, ladle, sieve, jug and tray with distinct illustrations; adjust unfamiliar targets to class knowledge."
+          ]
+        },
+        {
+          "title": "Independent listening check",
+          "steps": [
+            "Present five spoken target words with accompanying pictures and two meaning choices; record inferences."
+          ]
+        }
+      ],
+      "closure": "Review one picture clue.",
+      "remedial": "Enlarge pictures and repeat the spoken word.",
+      "enrichment": "Infer another unfamiliar kitchen-object word.",
+      "materials": "Safe kitchen-object pictures, meaning cards",
+      "assessment": "Score five picture-supported inferences.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-142",
+      "rpt_ordinal": {
+        "A": 142,
+        "B": 142
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Help at the Picture Station",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Signal non-understanding using a simple phrase or gesture.",
+      "success_criteria": "Use a suitable signal in 3 of 4 simulated unclear-message situations.",
+      "set_induction": "Model a pupil signalling confusion after a puppet gives an unclear picture cue.",
+      "main_activities": [
+        {
+          "title": "Practise signal choices",
+          "steps": [
+            "Rehearse a puzzled gesture, ‘Sorry?’ and ‘I don’t understand’."
+          ]
+        },
+        {
+          "title": "Picture station role-play",
+          "steps": [
+            "Pairs use simulated unclear-message cards and select a suitable signal before the partner repeats or clarifies."
+          ]
+        },
+        {
+          "title": "Individual speaking strategy check",
+          "steps": [
+            "Present four role-play cues and record appropriate words or gestures."
+          ]
+        }
+      ],
+      "closure": "Review a signal and how a partner can respond.",
+      "remedial": "Provide a gesture or phrase choice.",
+      "enrichment": "Combine a simple phrase with a gesture.",
+      "materials": "Picture cards, gesture prompts, puppet",
+      "assessment": "Observe four supported opportunities.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-143",
+      "rpt_ordinal": {
+        "A": 143,
+        "B": 143
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Dictionary: Animals and Objects",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.2",
+        "text": "Use a simple picture dictionary to find, list and categorise words.",
+        "pdf_page": 48
+      },
+      "objective": "Find, list and categorise words using a simple picture dictionary.",
+      "success_criteria": "Find and list 4 of 5 entries and categorise at least 4 correctly.",
+      "set_induction": "Display an illustrated alphabetical dictionary with animal and object entries.",
+      "main_activities": [
+        {
+          "title": "Model dictionary search",
+          "steps": [
+            "Find cat by its initial letter and picture; record the word under Animals."
+          ]
+        },
+        {
+          "title": "Find and sort",
+          "steps": [
+            "Pairs locate cat, dog, hen, bag and pen, then list and categorise the words."
+          ]
+        },
+        {
+          "title": "Independent dictionary check",
+          "steps": [
+            "Pupils find five specified entries in the supplied dictionary, write a list and place each into Animals or Objects."
+          ]
+        }
+      ],
+      "closure": "Review one dictionary entry and its category.",
+      "remedial": "Use alphabet tabs and two category pictures.",
+      "enrichment": "Find another entry for each category.",
+      "materials": "Teacher-made picture dictionary, two-column chart",
+      "assessment": "Check finding, listing and categorising separately.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-144",
+      "rpt_ordinal": {
+        "A": 144,
+        "B": 144
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Daily Routine Profile",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Produce creative texts, essays and correspondence"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Convey basic personal information in short phrases and sentences.",
+        "pdf_page": 54
+      },
+      "objective": "Convey basic personal information about daily routines in short written phrases and sentences.",
+      "success_criteria": "Write 3 of 4 meaningful routine entries with supported frames.",
+      "set_induction": "Show a fictional four-picture daily routine profile.",
+      "main_activities": [
+        {
+          "title": "Read the routine models",
+          "steps": [
+            "Read ‘I wake up’, ‘I eat breakfast’, ‘I read’ and ‘I brush my teeth’ beside illustrations."
+          ]
+        },
+        {
+          "title": "Plan the profile",
+          "steps": [
+            "Pupils select four familiar routine pictures and use a word bank to prepare personal entries."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write four short phrases or sentences describing a real or fictional daily routine."
+          ]
+        }
+      ],
+      "closure": "Check one entry against its intended picture.",
+      "remedial": "Provide complete frames and two verb choices.",
+      "enrichment": "Add a short sentence about a different routine.",
+      "materials": "Routine pictures, profile sheet, word bank",
+      "assessment": "Check four relevant written entries.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-145",
+      "rpt_ordinal": {
+        "A": 145,
+        "B": 145
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Travel Objects",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Infer unfamiliar spoken word meanings from accompanying visuals.",
+      "success_criteria": "Infer 4 of 5 target meanings from pictures.",
+      "set_induction": "Say ‘helmet’ while pointing to a clearly illustrated helmet.",
+      "main_activities": [
+        {
+          "title": "Model the clue",
+          "steps": [
+            "Demonstrate using a picture to work out an unfamiliar spoken word."
+          ]
+        },
+        {
+          "title": "Travel picture clues",
+          "steps": [
+            "Say helmet, pedal, saddle, handlebar and ticket with distinct highlighted illustrations; substitute unfamiliar examples as needed."
+          ]
+        },
+        {
+          "title": "Independent inference",
+          "steps": [
+            "Present five spoken words with visual cues and two meaning choices; record responses before confirming meanings."
+          ]
+        }
+      ],
+      "closure": "Review one helpful picture detail.",
+      "remedial": "Use two large contrasting pictures and slower speech.",
+      "enrichment": "Infer another unfamiliar travel-related word.",
+      "materials": "Travel-object illustrations, meaning cards",
+      "assessment": "Score five listening inferences; no written targets.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-146",
+      "rpt_ordinal": {
+        "A": 146,
+        "B": 146
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Help in a Partner Task",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Indicate non-understanding with simple words or gestures during a supported exchange.",
+      "success_criteria": "Use an appropriate signal in 3 of 4 simulated unclear-message situations.",
+      "set_induction": "Model a partner giving an unclear message and the listener signalling difficulty.",
+      "main_activities": [
+        {
+          "title": "Choose a response",
+          "steps": [
+            "Practise simple signals and distinguish them from pretending to understand."
+          ]
+        },
+        {
+          "title": "Paired practice",
+          "steps": [
+            "Pupils take turns using a gesture or simple phrase in four fictional unclear-message scenarios."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Check four supported situations per pupil, accepting either words or gestures."
+          ]
+        }
+      ],
+      "closure": "Recall a signal to use during future lessons.",
+      "remedial": "Offer two visual response choices.",
+      "enrichment": "Use a phrase and gesture together.",
+      "materials": "Scenario cards, gesture cards",
+      "assessment": "Record four opportunities to indicate non-understanding.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-147",
+      "rpt_ordinal": {
+        "A": 147,
+        "B": null
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Dictionary: Classroom and Home",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.2",
+        "text": "Use a simple picture dictionary to find, list and categorise words.",
+        "pdf_page": 48
+      },
+      "objective": "Find, list and categorise familiar words using a simple picture dictionary.",
+      "success_criteria": "Find and list at least 4 of 5 words and categorise at least 4 correctly.",
+      "set_induction": "Show a teacher-made dictionary containing school items and household furniture.",
+      "main_activities": [
+        {
+          "title": "Model finding an entry",
+          "steps": [
+            "Locate ruler using its initial letter and illustration, then record it under School items."
+          ]
+        },
+        {
+          "title": "Dictionary search",
+          "steps": [
+            "Find ruler, pencil, eraser, sofa and bed; list and sort each into the supplied categories."
+          ]
+        },
+        {
+          "title": "Independent check",
+          "steps": [
+            "Use the supplied dictionary to locate five entries, write a list and categorise each word."
+          ]
+        }
+      ],
+      "closure": "Review one category match.",
+      "remedial": "Provide alphabet tabs and illustrated category labels.",
+      "enrichment": "Find another entry for either category.",
+      "materials": "Picture dictionary, category sheet",
+      "assessment": "Check retrieval, listing and sorting separately.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-148",
+      "rpt_ordinal": {
+        "A": 148,
+        "B": 147
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Sea Animals",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Deduce unfamiliar spoken word meanings from accompanying pictures.",
+      "success_criteria": "Infer the meanings of 4 of 5 spoken target words from clear visual clues.",
+      "set_induction": "Say ‘seahorse’ beside a clear illustration if unfamiliar to pupils.",
+      "main_activities": [
+        {
+          "title": "Model listening inference",
+          "steps": [
+            "Demonstrate matching an unfamiliar spoken word to its picture-supported meaning without displaying print."
+          ]
+        },
+        {
+          "title": "Sea-life clue cards",
+          "steps": [
+            "Use clear images of seahorse, starfish, jellyfish, stingray and crab; choose unfamiliar targets and say each slowly."
+          ]
+        },
+        {
+          "title": "Independent meaning check",
+          "steps": [
+            "Present five suitable unfamiliar spoken words with visual clues and two meaning choices; record selections before confirming answers."
+          ]
+        }
+      ],
+      "closure": "Review which illustration helped.",
+      "remedial": "Use two contrasting enlarged pictures.",
+      "enrichment": "Infer another unfamiliar sea-life word from an image.",
+      "materials": "Sea-life illustrations, meaning cards",
+      "assessment": "Score five picture-supported inferences.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-149",
+      "rpt_ordinal": {
+        "A": 149,
+        "B": 148
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Help Signals Review",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Indicate lack of understanding using simple words or gestures across familiar situations.",
+      "success_criteria": "Use appropriate signals in 3 of 4 supported scenarios.",
+      "set_induction": "Review a puppet using a puzzled gesture and ‘I don’t understand’.",
+      "main_activities": [
+        {
+          "title": "Recall the signals",
+          "steps": [
+            "Model three acceptable ways of indicating that a message is not understood."
+          ]
+        },
+        {
+          "title": "Four-situation practice",
+          "steps": [
+            "Pairs practise unclear-message scenarios from art, reading, games and partner tasks."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Present four simulated unclear-message cues and observe the pupil’s chosen word or gesture."
+          ]
+        }
+      ],
+      "closure": "Review which signal each pupil prefers.",
+      "remedial": "Provide visual choices and a spoken model.",
+      "enrichment": "Combine a signal with a gesture naturally.",
+      "materials": "Four scenario cards, gesture prompts",
+      "assessment": "Observe appropriate signals across four situations.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-150",
+      "rpt_ordinal": {
+        "A": 150,
+        "B": 149
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Dictionary: Transport and Clothes",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.2",
+        "text": "Use a simple picture dictionary to find, list and categorise words.",
+        "pdf_page": 48
+      },
+      "objective": "Find, list and categorise words using a simple illustrated dictionary.",
+      "success_criteria": "Find and list 4 of 5 target words and categorise at least 4 correctly.",
+      "set_induction": "Display a picture dictionary containing transport and clothing entries.",
+      "main_activities": [
+        {
+          "title": "Find the entry",
+          "steps": [
+            "Model locating bus by its initial letter, checking the image and recording the word."
+          ]
+        },
+        {
+          "title": "Search and sort",
+          "steps": [
+            "Pupils find bus, car, train, shirt and hat; list and sort them under Transport or Clothes."
+          ]
+        },
+        {
+          "title": "Independent dictionary task",
+          "steps": [
+            "Use the supplied dictionary to locate, list and categorise five target entries."
+          ]
+        }
+      ],
+      "closure": "Review how the dictionary helped locate a word.",
+      "remedial": "Use alphabet tabs and category pictures.",
+      "enrichment": "Find an extra word for either category.",
+      "materials": "Picture dictionary, category chart",
+      "assessment": "Check finding, listing and categorising separately.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-151",
+      "rpt_ordinal": {
+        "A": 151,
+        "B": 150
+      },
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "All About Me: Final Profile",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Produce creative texts, essays and correspondence"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Convey basic personal information in short phrases and sentences.",
+        "pdf_page": 54
+      },
+      "objective": "Convey basic personal information in short written phrases and sentences.",
+      "success_criteria": "Write at least 4 of 5 meaningful personal-information entries using available supports.",
+      "set_induction": "Show a fictional five-entry profile with familiar pictures.",
+      "main_activities": [
+        {
+          "title": "Review the profile frames",
+          "steps": [
+            "Read model entries for name, age, favourite colour, interest and daily routine."
+          ]
+        },
+        {
+          "title": "Plan and draft",
+          "steps": [
+            "Pupils select familiar words and create a personal or fictional profile draft using picture and word banks."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write five short phrases or sentences that communicate the chosen details; check meaning and legibility."
+          ]
+        }
+      ],
+      "closure": "Share one non-sensitive entry voluntarily and review a writing goal.",
+      "remedial": "Provide model frames and two choices for each entry.",
+      "enrichment": "Add one further short sentence about a familiar interest.",
+      "materials": "Profile sheet, picture word bank, pencils",
+      "assessment": "Check five relevant written entries; never require private identifiers.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    }
+  ]
+}
