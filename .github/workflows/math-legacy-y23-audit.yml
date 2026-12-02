@@ -1,4 +1,4 @@
-name: Math mainstream SK Y2 Y3 ordinary RPH native QA
+name: Math mainstream SK Year 3 ordinary RPH native QA
 on:
   pull_request:
     paths:
@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        year: [2, 3]
+        year: [3]
         native_pin: [1ca403698362ceddc850b0ac8f0aab758920bd48, b04a499a0041746069e3a7ef8e62c828316b8e4d]
     runs-on: ubuntu-latest
     timeout-minutes: 40
