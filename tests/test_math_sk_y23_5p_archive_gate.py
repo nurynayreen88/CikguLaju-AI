@@ -2,10 +2,14 @@ import os, unittest
 from unittest.mock import patch
 from web import math_sk_y23_5p_archive as archive
 class Gate(unittest.TestCase):
-    def test_default_denied_even_flag_on(self):
-        with patch.dict(os.environ,{archive.FLAG:"1"}):
-            self.assertEqual(len(archive.IDS),222)
+    def test_default_denied_and_exact_pilot_scope(self):
+        self.assertEqual(len(archive.IDS),222)
+        expected={f"MT2-PDP-{n:03d}" for n in range(1,11)}
+        self.assertEqual(archive.APPROVED,expected)
+        with patch.dict(os.environ,{archive.FLAG:"0"}):
             self.assertTrue(all(not archive.is_released(int(k[2]),k) for k in archive.IDS))
+        with patch.dict(os.environ,{archive.FLAG:"1"}):
+            self.assertEqual({k for k in archive.IDS if archive.is_released(int(k[2]),k)},expected)
     def test_scope(self):
         with patch.dict(os.environ,{archive.FLAG:"1"}),patch.object(archive,"APPROVED",frozenset({"MT2-PDP-001"})):
             self.assertTrue(archive.is_released(2,"MT2-PDP-001"))
@@ -18,7 +22,8 @@ class Gate(unittest.TestCase):
         self.assertEqual(archive.PREFIX,"rph-premium/matematik-sk/20261202/")
     def test_probe_never_changes_gate(self):
         with patch.object(archive,"check_storage_integrity",return_value=222),patch.object(archive,"inventory",return_value={k:{"lesson_id":k} for k in archive.IDS}),patch.object(archive,"check_native_identity") as identity:
+            before=archive.APPROVED
             archive.check_production()
             self.assertEqual(identity.call_count,4)
-            self.assertFalse(archive.APPROVED)
+            self.assertEqual(archive.APPROVED,before)
 if __name__=="__main__":unittest.main()

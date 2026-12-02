@@ -14,7 +14,7 @@ ARCHIVE=("tahun-2-3.zip",14570028,"7942dda909800a88eca42b9de004076ff9063b6264ff7
 REGISTER=("register.json",288720,"9eb479d1270978ce0c04a8e05dbc4b396ccb9e74f76466b997cefbaf225b7abe")
 IDS=frozenset(f"MT{y}-PDP-{n:03d}" for y in (2,3) for n in range(1,112))
 # Separate explicit academic/delivery release approval required. Never populate from raw QA records.
-APPROVED=frozenset()
+APPROVED=frozenset({"MT2-PDP-001", "MT2-PDP-002", "MT2-PDP-003", "MT2-PDP-004", "MT2-PDP-005", "MT2-PDP-006", "MT2-PDP-007", "MT2-PDP-008", "MT2-PDP-009", "MT2-PDP-010"})  # internal pilot review; see audits/math_sk_y23_5p_batch01_review_20261202.md
 class NoRedirect(HTTPRedirectHandler):
     def redirect_request(self,*args,**kwargs): return None
 def is_released(year,lesson):
