@@ -1,0 +1,20 @@
+name: Math SK Y2 Y3 5P private native identity QA
+on:
+  pull_request:
+    paths:
+      - 'web/telegram_verified_sequence_rph_bridge.py'
+      - 'tests/test_math_sk_y23_5p_native_identity.py'
+      - '.github/workflows/math-sk-y23-5p-native-identity.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: PYTHONPATH=. python tests/test_math_sk_y23_5p_native_identity.py
+      - run: PYTHONPATH=. python tests/test_telegram_verified_sequence_rph_bridge.py
