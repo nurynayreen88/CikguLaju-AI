@@ -25,7 +25,7 @@ if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE")=="1":
             _rpt_logging.getLogger("gunicorn.error").info("RPT_WORD_MASTER_HTTPS_SMOKE_OK")
         except Exception as exc:
             _rpt_logging.getLogger("gunicorn.error").warning("RPT_WORD_MASTER_HTTPS_SMOKE_FAILED %s",type(exc).__name__)
-    _rpt_threading.Thread(target=_rpt_synthetic_probe, name="rpt-synthetic-probe", daemon=True).start()
+# Converter probes are scheduled by the serial coordinator below.
 
 
 from web.rph_hari_ini_web import bp as rph_hari_ini_bp
@@ -89,11 +89,11 @@ app.register_blueprint(create_kp2027_bm_rph())
 from web.kp2027_english_y1_rph_web import create_blueprint as create_kp2027_english_rph, check_production as check_kp2027_english_rph
 app.register_blueprint(create_kp2027_english_rph())
 import threading as _english_rph_threading
-_english_rph_threading.Thread(target=check_kp2027_english_rph, name="kp2027-english-rph-probe", daemon=True).start()
+# Converter probes are scheduled by the serial coordinator below.
 
 from web.kp2027_moral_y1_rph_web import create_blueprint as create_kp2027_moral_rph, check_production as check_kp2027_moral_rph
 app.register_blueprint(create_kp2027_moral_rph())
-_english_rph_threading.Thread(target=check_kp2027_moral_rph, name="kp2027-moral-rph-probe", daemon=True).start()
+# Converter probes are scheduled by the serial coordinator below.
 
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.
 from web.kp2027_pj_private_web import create_blueprint as create_kp2027_pj_private
@@ -414,4 +414,17 @@ Thread(target=check_math_upper_archive, name="math-upper-master", daemon=True).s
 from web.math_sk_y23_5p_archive import check_production as check_math_y23_5p
 Thread(target=check_math_y23_5p, name="math-y23-5p-archive", daemon=True).start()
 from web.math_sk_y23_5p_archive import check_pilot_conversion as check_math_y2_5p_conversion
-Thread(target=check_math_y2_5p_conversion, name="math-y2-5p-converter-probe", daemon=True).start()
+# Converter probes are scheduled by the serial coordinator below.
+
+
+# Only synthetic converter preflights are serialized; live customer request
+# handling and private archive verification are unchanged. Prioritize the
+# pending Moral pilot, then recheck the already-published subjects.
+from web.production_converter_preflight import run_serial_preflights
+_converter_probes = [("moral", check_kp2027_moral_rph),
+                     ("english", check_kp2027_english_rph),
+                     ("math", check_math_y2_5p_conversion)]
+if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
+    _converter_probes.append(("rpt", _rpt_synthetic_probe))
+Thread(target=run_serial_preflights, args=(_converter_probes,),
+       name="serial-converter-preflights", daemon=True).start()
