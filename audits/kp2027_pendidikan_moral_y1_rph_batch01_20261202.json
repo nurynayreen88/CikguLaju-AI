@@ -1,0 +1,579 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "57/57 mapped SP and content topics matched whitespace-normalized original DK text extraction; visual PDF and raw hash not rechecked"
+  },
+  "scope": "001–012 shared A/B; timing, print and release pending",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-001",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Nama dan Hobi",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Kenali Diri"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Mengenal pasti maklumat diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mengenal pasti nama dan hobi sendiri.",
+      "success_criteria": "Nyatakan dua maklumat diri dengan tepat.",
+      "set_induction": "Guru memperkenalkan watak rekaan melalui kad gambar.",
+      "main_activities": [
+        {
+          "title": "Pilih kad maklumat",
+          "steps": [
+            "Murid padankan kad nama dan gambar hobi dengan profil watak."
+          ]
+        },
+        {
+          "title": "Temu bual berpasangan",
+          "steps": [
+            "Murid bergilir menyatakan nama panggilan dan hobi; pasangan mendengar."
+          ]
+        },
+        {
+          "title": "Kad profil",
+          "steps": [
+            "Murid melengkapkan dua ruang maklumat diri secara lisan atau bergambar."
+          ]
+        }
+      ],
+      "closure": "Ulang dua jenis maklumat diri.",
+      "remedial": "Gunakan dua gambar pilihan dan contoh guru.",
+      "enrichment": "Tambah satu minat yang selesa dikongsi.",
+      "materials": "Kad gambar, kad profil",
+      "assessment": "Semak dua maklumat; tidak meminta alamat atau nombor pengenalan.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-002",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Minat Saya",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Kenali Diri"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Mengenal pasti maklumat diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mengenal pasti maklumat tentang minat dan kegemaran diri.",
+      "success_criteria": "Nyatakan sekurang-kurangnya dua kegemaran sendiri.",
+      "set_induction": "Tunjukkan gambar buku, permainan, makanan dan warna.",
+      "main_activities": [
+        {
+          "title": "Pilih kegemaran",
+          "steps": [
+            "Murid memilih gambar dua kegemaran daripada beberapa pilihan."
+          ]
+        },
+        {
+          "title": "Galeri kegemaran",
+          "steps": [
+            "Murid menerangkan pilihan kepada pasangan dengan satu frasa bagi setiap gambar."
+          ]
+        },
+        {
+          "title": "Tiket keluar",
+          "steps": [
+            "Murid menyatakan atau menanda dua kegemaran sendiri."
+          ]
+        }
+      ],
+      "closure": "Raikan perbezaan minat.",
+      "remedial": "Beri pilihan bergambar dan bimbingan lisan.",
+      "enrichment": "Tambah satu aktiviti kegemaran.",
+      "materials": "Kad pilihan bergambar, tiket keluar",
+      "assessment": "Rekod dua maklumat diri yang dinyatakan.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-003",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Ketika Memperkenalkan Diri",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Kenali Diri"
+      },
+      "learning_standard": {
+        "code": "1.1.2",
+        "text": "Mengekspresikan perasaan apabila menyatakan maklumat diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mengekspresikan perasaan ketika menyatakan maklumat diri.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri selepas memperkenalkan diri dan beri satu sebab mudah jika mampu.",
+      "set_induction": "Guru menunjukkan watak yang berasa gembira dan gugup semasa berkenalan.",
+      "main_activities": [
+        {
+          "title": "Kenali emosi",
+          "steps": [
+            "Murid padankan gambar wajah dengan perkataan gembira, malu, tenang atau gugup."
+          ]
+        },
+        {
+          "title": "Perkenalan selamat",
+          "steps": [
+            "Murid berkongsi satu minat kepada pasangan atau guru secara sukarela."
+          ]
+        },
+        {
+          "title": "Kad perasaan",
+          "steps": [
+            "Murid memilih kad yang menggambarkan perasaan sendiri dan menyatakan atau menunjukkan sebab melalui gambar."
+          ]
+        }
+      ],
+      "closure": "Terima semua perasaan yang sesuai.",
+      "remedial": "Benarkan murid menunjuk kad tanpa bercakap.",
+      "enrichment": "Ceritakan satu cara berasa lebih selesa.",
+      "materials": "Kad emosi, gambar minat",
+      "assessment": "Nilai ekspresi perasaan, bukan jenis emosi yang dipilih.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-004",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Saya Berubah",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Kenali Diri"
+      },
+      "learning_standard": {
+        "code": "1.1.2",
+        "text": "Mengekspresikan perasaan apabila menyatakan maklumat diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mengekspresikan perasaan sebelum dan selepas menyatakan maklumat diri.",
+      "success_criteria": "Tunjukkan atau sebut perasaan pada dua masa, sebelum dan selepas berkongsi.",
+      "set_induction": "Guru menggunakan dua kad emosi untuk menceritakan pengalaman watak rekaan.",
+      "main_activities": [
+        {
+          "title": "Semak perasaan awal",
+          "steps": [
+            "Murid pilih satu kad emosi sebelum memperkenalkan minat."
+          ]
+        },
+        {
+          "title": "Berkongsi secara berperingkat",
+          "steps": [
+            "Murid berkongsi satu maklumat kepada rakan pilihan atau guru."
+          ]
+        },
+        {
+          "title": "Semak perasaan akhir",
+          "steps": [
+            "Murid pilih kad emosi kedua dan bandingkan kedua-duanya dengan sokongan guru."
+          ]
+        }
+      ],
+      "closure": "Tegaskan bahawa perasaan boleh berubah.",
+      "remedial": "Gunakan pilihan dua kad; tidak memaksa bercakap.",
+      "enrichment": "Jelaskan perubahan perasaan dengan ayat mudah.",
+      "materials": "Kad emosi, papan sebelum/selepas",
+      "assessment": "Rekod kedua-dua ekspresi tanpa menghakimi emosi.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-005",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Berani Berkongsi",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Kenali Diri"
+      },
+      "learning_standard": {
+        "code": "1.1.3",
+        "text": "Mempamerkan keyakinan semasa berkongsi maklumat diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mempamerkan keyakinan semasa berkongsi maklumat diri dalam suasana selamat.",
+      "success_criteria": "Kongsi dua maklumat diri menggunakan cara komunikasi yang sesuai dengan murid.",
+      "set_induction": "Guru model cara berkongsi minat dengan suara jelas atau kad bergambar.",
+      "main_activities": [
+        {
+          "title": "Latihan kendiri",
+          "steps": [
+            "Murid menyediakan dua kad maklumat diri dan berlatih bersama guru."
+          ]
+        },
+        {
+          "title": "Perkongsian pasangan",
+          "steps": [
+            "Murid berkongsi dua maklumat secara lisan, isyarat atau kad dan memberi ruang kepada rakan."
+          ]
+        },
+        {
+          "title": "Perkongsian pilihan",
+          "steps": [
+            "Murid menyampaikan dua maklumat kepada pasangan atau kumpulan kecil pilihan."
+          ]
+        }
+      ],
+      "closure": "Puji usaha dan kemajuan individu.",
+      "remedial": "Benarkan perkongsian kepada seorang dewasa dipercayai dahulu.",
+      "enrichment": "Kongsi satu maklumat tambahan jika bersedia.",
+      "materials": "Kad profil, kad gambar",
+      "assessment": "Perhatikan kesediaan berkongsi, bukan kelantangan atau kontak mata.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-006",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pentas Mini Saya",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Kenali Diri"
+      },
+      "learning_standard": {
+        "code": "1.1.3",
+        "text": "Mempamerkan keyakinan semasa berkongsi maklumat diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mempamerkan keyakinan semasa berkongsi maklumat diri kepada pendengar yang menyokong.",
+      "success_criteria": "Kongsi sekurang-kurangnya dua maklumat diri dengan satu bentuk sokongan jika perlu.",
+      "set_induction": "Guru model pembentangan ringkas watak rekaan.",
+      "main_activities": [
+        {
+          "title": "Sediakan kad petunjuk",
+          "steps": [
+            "Murid memilih dua perkara yang selesa dikongsi dan berlatih."
+          ]
+        },
+        {
+          "title": "Pentas mini",
+          "steps": [
+            "Murid berkongsi kepada kumpulan kecil atau guru dengan kad petunjuk; rakan memberikan galakan sopan."
+          ]
+        },
+        {
+          "title": "Refleksi keyakinan",
+          "steps": [
+            "Murid memilih satu langkah yang telah berjaya dan satu langkah latihan seterusnya."
+          ]
+        }
+      ],
+      "closure": "Hargai kemajuan setiap murid.",
+      "remedial": "Gunakan boneka atau kad sebagai medium komunikasi.",
+      "enrichment": "Tambah satu kegemaran dalam perkongsian.",
+      "materials": "Kad petunjuk, boneka",
+      "assessment": "Senarai semak dua maklumat yang berjaya disampaikan.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-007",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Badan Bersih",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Sayangi Diri"
+      },
+      "learning_standard": {
+        "code": "1.2.1",
+        "text": "Menyatakan cara menyayangi diri daripada aspek kebersihan.",
+        "pdf_page": 32
+      },
+      "objective": "Menyatakan cara menyayangi diri melalui kebersihan badan.",
+      "success_criteria": "Nyatakan tiga daripada empat amalan kebersihan badan.",
+      "set_induction": "Tunjukkan gambar sabun, berus gigi, tuala dan sikat.",
+      "main_activities": [
+        {
+          "title": "Padankan alat",
+          "steps": [
+            "Murid padankan alat kebersihan dengan tindakan mandi, memberus gigi dan menyikat rambut."
+          ]
+        },
+        {
+          "title": "Pilih amalan",
+          "steps": [
+            "Murid meneliti gambar dan menyatakan cara menjaga kebersihan tangan serta badan."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga amalan daripada empat gambar tanpa meniru rakan."
+          ]
+        }
+      ],
+      "closure": "Ulang amalan kebersihan harian.",
+      "remedial": "Gunakan dua gambar dan model ayat mudah.",
+      "enrichment": "Terangkan satu sebab amalan kebersihan penting.",
+      "materials": "Gambar alat kebersihan, kad tindakan",
+      "assessment": "Rekod tiga amalan yang dinyatakan dengan betul.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-008",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pakaian dan Diri Kemas",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Sayangi Diri"
+      },
+      "learning_standard": {
+        "code": "1.2.1",
+        "text": "Menyatakan cara menyayangi diri daripada aspek kebersihan.",
+        "pdf_page": 32
+      },
+      "objective": "Menyatakan cara menjaga kebersihan pakaian dan diri.",
+      "success_criteria": "Nyatakan tiga amalan kebersihan daripada empat situasi bergambar.",
+      "set_induction": "Guru menunjukkan gambar pakaian bersih dan pakaian kotor.",
+      "main_activities": [
+        {
+          "title": "Kenal keadaan",
+          "steps": [
+            "Murid bezakan pakaian bersih dan kotor tanpa mengaitkan kebersihan dengan nilai seseorang."
+          ]
+        },
+        {
+          "title": "Susun amalan",
+          "steps": [
+            "Murid padankan gambar menukar pakaian kotor, membasuh pakaian, menyimpan pakaian bersih dan menggunakan tuala sendiri."
+          ]
+        },
+        {
+          "title": "Tiket amalan",
+          "steps": [
+            "Murid menyatakan tiga tindakan sesuai dalam empat situasi."
+          ]
+        }
+      ],
+      "closure": "Rumuskan cara menjaga diri mengikut kemampuan keluarga.",
+      "remedial": "Gunakan gambar pilihan dan model lisan.",
+      "enrichment": "Cadangkan rutin selepas aktiviti luar.",
+      "materials": "Kad situasi, gambar pakaian",
+      "assessment": "Rekod tiga cara kebersihan yang sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-009",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Selepas Menjaga Diri",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Sayangi Diri"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Mengekspresikan perasaan apabila menyayangi diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mengekspresikan perasaan apabila menyayangi diri melalui kebersihan.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri selepas melakukan rutin kebersihan dan kaitkan dengan rutin tersebut.",
+      "set_induction": "Guru menunjukkan kad emosi dan gambar mencuci tangan.",
+      "main_activities": [
+        {
+          "title": "Kenal perasaan",
+          "steps": [
+            "Murid memilih emosi watak dalam situasi sebelum dan selepas membersihkan tangan."
+          ]
+        },
+        {
+          "title": "Rutin simulasi",
+          "steps": [
+            "Murid melakukan simulasi mencuci tangan atau mengemas diri."
+          ]
+        },
+        {
+          "title": "Kad emosi sendiri",
+          "steps": [
+            "Murid memilih atau menyebut perasaan sendiri selepas rutin dan menunjukkan kaitannya dengan tindakan."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan yang pelbagai tanpa memaksa jawapan positif.",
+      "remedial": "Benarkan pilihan gambar dan isyarat.",
+      "enrichment": "Nyatakan satu sebab perasaan itu timbul.",
+      "materials": "Kad emosi, gambar rutin",
+      "assessment": "Rekod satu ekspresi dan kaitannya dengan rutin.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-010",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Jaga Diri, Kenali Emosi",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Sayangi Diri"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Mengekspresikan perasaan apabila menyayangi diri.",
+        "pdf_page": 32
+      },
+      "objective": "Mengekspresikan perasaan apabila melakukan amalan menjaga kebersihan diri.",
+      "success_criteria": "Ekspresikan perasaan bagi dua situasi penjagaan diri.",
+      "set_induction": "Tunjukkan dua ilustrasi menyikat rambut dan memakai pakaian bersih.",
+      "main_activities": [
+        {
+          "title": "Cerita bergambar",
+          "steps": [
+            "Murid membincangkan perasaan yang mungkin dialami oleh watak tanpa menetapkan satu jawapan wajib."
+          ]
+        },
+        {
+          "title": "Pilihan emosi",
+          "steps": [
+            "Murid memilih kad emosi bagi setiap situasi berdasarkan pengalaman atau imaginasi sendiri."
+          ]
+        },
+        {
+          "title": "Kongsi secara pilihan",
+          "steps": [
+            "Murid menunjukkan atau menyatakan dua perasaan dan tindakan yang berkaitan."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa menjaga diri boleh menimbulkan pelbagai perasaan.",
+      "remedial": "Berikan dua kad dan satu situasi pada satu masa.",
+      "enrichment": "Jelaskan sebab satu perasaan dengan frasa pendek.",
+      "materials": "Kad situasi, kad emosi",
+      "assessment": "Semak dua ekspresi yang berkaitan dengan situasi.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-011",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Cuci Tangan dengan Betul",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Sayangi Diri"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Menjaga kebersihan diri.",
+        "pdf_page": 32
+      },
+      "objective": "Menunjukkan amalan menjaga kebersihan diri melalui mencuci tangan.",
+      "success_criteria": "Laksanakan rutin mencuci tangan dengan sabun, menggosok seluruh tangan, membilas dan mengeringkan dengan bimbingan jika perlu.",
+      "set_induction": "Guru menunjukkan gambar tangan sebelum dan selepas dibersihkan.",
+      "main_activities": [
+        {
+          "title": "Model rutin",
+          "steps": [
+            "Guru tunjuk basahkan tangan, sabun, gosok semua permukaan sekurang-kurangnya 20 saat, bilas dan keringkan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid susun kad langkah dan melakukan rutin secara bergilir di sinki dengan pengawasan."
+          ]
+        },
+        {
+          "title": "Amalan individu",
+          "steps": [
+            "Murid tunjuk rutin sebenar atau simulasi jika kemudahan terhad; guru merekod langkah."
+          ]
+        }
+      ],
+      "closure": "Ulang masa penting mencuci tangan.",
+      "remedial": "Gunakan kad langkah dan demonstrasi bersama.",
+      "enrichment": "Kenal pasti dua masa perlu mencuci tangan.",
+      "materials": "Air, sabun, tuala bersih, kad langkah",
+      "assessment": "Senarai semak langkah; bezakan simulasi daripada amalan sebenar.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-012",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Rutin Kebersihan Harian",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Sayangi Diri"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Menjaga kebersihan diri.",
+        "pdf_page": 32
+      },
+      "objective": "Menunjukkan amalan menjaga kebersihan diri melalui rutin yang sesuai.",
+      "success_criteria": "Demonstrasikan dua amalan kebersihan diri dengan alat atau simulasi yang sesuai.",
+      "set_induction": "Guru menunjukkan gambar rutin pagi sebelum sekolah.",
+      "main_activities": [
+        {
+          "title": "Kenal alat",
+          "steps": [
+            "Murid memilih alat sesuai untuk menyikat rambut, mengelap muka atau menjaga kebersihan tangan."
+          ]
+        },
+        {
+          "title": "Stesen rutin",
+          "steps": [
+            "Murid berlatih dua rutin dengan alat peribadi atau bahan simulasi; tidak berkongsi sikat atau tuala."
+          ]
+        },
+        {
+          "title": "Tunjuk dan semak",
+          "steps": [
+            "Murid demonstrasikan dua amalan pilihan dan guru memberi maklum balas khusus."
+          ]
+        }
+      ],
+      "closure": "Pilih satu rutin untuk diamalkan secara konsisten.",
+      "remedial": "Gunakan urutan gambar dan bimbingan langkah demi langkah.",
+      "enrichment": "Susun pelan rutin pagi tiga langkah.",
+      "materials": "Kad rutin, alat demonstrasi peribadi",
+      "assessment": "Rekod dua demonstrasi; tiada penilaian keadaan fizikal murid.",
+      "cross_curricular_element": "Nilai murni: hormat, kasih sayang dan tanggungjawab",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}
