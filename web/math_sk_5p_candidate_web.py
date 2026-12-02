@@ -14,6 +14,9 @@ import os
 def released(year,lesson):
     if year==4:
         return is_released(year,lesson)
+    if year in (2,3):
+        from web.math_sk_y23_5p_archive import is_released as y23_released
+        return y23_released(year,lesson)
     from web.math_sk_5p_y56_release import is_released as y56_released
     return y56_released(year,lesson)
 
@@ -59,7 +62,7 @@ def create_blueprint(*,published=False):
         if set(request.args) != {"year","subject","unit","lesson"} or any(len(request.args.getlist(k))!=1 for k in request.args):
             return error(400,"INVALID_SELECTION")
         y=request.args.get("year")
-        if y not in (("4","5","6") if published else ("4",)) or request.args.get("subject")!="MATH":
+        if y not in (("2","3","4","5","6") if published else ("4",)) or request.args.get("subject")!="MATH":
             return error(404,"UNSUPPORTED_SELECTION")
         if not has_active_paid_access(account):
             remaining=account.get("free_remaining")
@@ -70,7 +73,10 @@ def create_blueprint(*,published=False):
         try:
             if published and not released(int(y),request.args["lesson"]):
                 return error(404,"MATH_SK_5P_UNAVAILABLE")
-            if y=="4":
+            if y in ("2","3"):
+                from web.math_sk_y23_5p_archive import select_verified
+                select_verified(int(y),request.args["unit"],request.args["lesson"])
+            elif y=="4":
                 row=select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
                 from web.math_sk_5p_candidate_render import locked_source
                 locked_source(row)
@@ -94,7 +100,7 @@ def create_blueprint(*,published=False):
                 or set(payload)-required-EXTRA_FIELDS):
             return error(400,"INVALID_REQUEST")
         year,fmt=payload["year"],payload["format"]
-        if (type(year) is not int or year not in ((4,5,6) if published else (4,)) or payload["subject"]!="MATH"
+        if (type(year) is not int or year not in ((2,3,4,5,6) if published else (4,)) or payload["subject"]!="MATH"
                 or payload["rph_variant"]!="5p" or fmt not in ("word","pdf")
                 or not isinstance(payload["unit"],str) or not isinstance(payload["lesson"],str)):
             return error(404,"UNSUPPORTED_SELECTION")
@@ -111,7 +117,11 @@ def create_blueprint(*,published=False):
             if published and not released(year,payload["lesson"]):
                 return error(404,"MATH_SK_5P_UNAVAILABLE")
             teacher={k:payload[k] for k in EXTRA_FIELDS if k in payload}
-            if year==4:
+            if year in (2,3):
+                from web.math_sk_y23_5p_archive import select_verified, render_published
+                row=select_verified(year,payload["unit"],payload["lesson"])
+                output=render_published(row,fmt,teacher)
+            elif year==4:
                 row=select_candidate(year,"MATH",payload["unit"],payload["lesson"])
                 from web.math_sk_5p_candidate_render import render_selected
                 output=render_selected(row,fmt,teacher,published=published)
