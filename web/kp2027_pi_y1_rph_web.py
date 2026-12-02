@@ -1,0 +1,177 @@
+"""KP2027 Pendidikan Islam Year 1: individually reviewed, closed-by-default RPH pilot."""
+from functools import lru_cache
+from hashlib import sha1
+from io import BytesIO
+import json
+import os
+from pathlib import Path
+
+from flask import Blueprint, jsonify, request, send_file
+from web.kp2027_math_canary_web import ORIGIN, debit_shared_trial
+from web.kp2027_pilot_teacher_fields import EXTRA_FIELDS, TeacherFieldError, parse_teacher_fields
+from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
+from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
+from web_v1_sessions import verify_session_ticket
+from web import rpt_word_master_remote
+
+FLAG = "CIKGULAJU_KP2027_PI_Y1_RPH_ENABLED"
+APPROVED = frozenset(range(1, 5))
+
+def released(number):
+    return number in APPROVED
+
+AUDITS = Path(__file__).resolve().parents[1] / "audits"
+SOURCE_BLOB = "98fd7ed26d1491728ed6c5f454829889eafa3f2b"
+MAPPING_BLOB = "2e261ec547423b3cca94b5417c82ba40b4a3928e"
+FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
+
+def read_locked(name, digest):
+    raw = (AUDITS / name).read_bytes()
+    if sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() != digest:
+        raise ValueError("Source lock mismatch")
+    return json.loads(raw)
+
+@lru_cache(maxsize=1)
+def inventory():
+    data = read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
+    mapping = read_locked("kp2027_rpt_t1_pendidikan_islam_20261130.json", MAPPING_BLOB)
+    if data["ready"] is not False or len(data["records"]) != 4:
+        raise ValueError("Candidate source changed")
+    candidates = data["records"]
+    records = {}
+    for n in sorted(APPROVED):
+        row = candidates[n-1]
+        sp = row["learning_standard"]["code"]
+        s = mapping["standards"][sp]
+        if (row["id"] != f"PI-KP2027-Y1-CAND-{n:03d}" or row["ready"] is not False
+                or row["status"] != "QA_HOLD" or len(row["main_activities"]) != 3
+                or row["learning_standard"]["text"] != s["statement"]
+                or row["content_standard"]["code"] != s["content_topic_code"]
+                or any(mapping["calendar"][g][(n-1)//3]["standards"][(n-1)%3] != sp for g in ("A","B"))):
+            raise ValueError("Pilot source mismatch")
+        records[n] = row
+    return records
+
+def render_pair(number, fields):
+    from tools.build_kp2027_pi_y1_rtl_candidates import render
+    import fitz
+    if type(number) is not int or number not in APPROVED:
+        raise ValueError("Not approved")
+    row = inventory()[number]
+    teacher = parse_teacher_fields(fields)
+    target = BytesIO()
+    render(row, target, teacher)
+    word = target.getvalue()
+    pdf = rpt_word_master_remote.convert(word,1)
+    with fitz.open(stream=pdf,filetype="pdf") as d:
+        page=d[0]
+        if len(d)!=1 or abs(page.rect.width-595.28)>2 or abs(page.rect.height-841.89)>2:
+            raise ValueError("Not single A4")
+        content=page.get_text()
+        if "\ufffd" in content or sum("\u0600"<=ch<="\u06ff" for ch in content)<200:
+            raise ValueError("RTL extraction failed")
+        for block in page.get_text("blocks"):
+            if block[0]<5 or block[1]<5 or block[2]>page.rect.width-5 or block[3]>page.rect.height-5:
+                raise ValueError("Text outside safe bounds")
+    return word,pdf
+
+def check_production():
+    """Read-only synthetic probe, independent of access flag and user quota."""
+    import logging
+    log=logging.getLogger("gunicorn.error")
+    try:
+        rpt_word_master_remote.warmup()
+        for n in sorted(APPROVED):
+            render_pair(n,{"teacher_class":"١ امانه","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"ببراڤ موريد ممرلوکن بيمبيڠن سوسولن."})
+            log.info("KP2027_PI_Y1_PILOT_PASS %03d",n)
+        log.info("KP2027_PI_Y1_PILOT_VERIFIED 4 samples; synthetic only")
+    except Exception as exc:
+        log.warning("KP2027_PI_Y1_PILOT_PENDING %s",type(exc).__name__)
+
+def create_blueprint():
+    bp=Blueprint("kp2027_pi_y1_rph",__name__)
+    prefix="/api/kp2027/sk/tahun-1/pendidikan-islam"
+
+    @bp.after_request
+    def private_headers(resp):
+        resp.headers["Cache-Control"]="no-store, private"
+        resp.headers["X-Content-Type-Options"]="nosniff"
+        resp.headers["Vary"]="Cookie"
+        return resp
+
+    def error(message,status,code):
+        return jsonify({"error":message,"code":code}),status
+
+    def account_for_request():
+        config=_config()
+        if not config or config.get("account_backend")!="supabase":
+            return None,None,error("Semakan akses Web belum tersedia.",503,"LOGIN_BACKEND_UNAVAILABLE")
+        uid=verify_session_ticket(request.cookies.get(COOKIE),config["CIKGULAJU_WEB_SESSION_SECRET"])
+        if type(uid) is not int or uid<=0:
+            return None,None,error("Sila log masuk terlebih dahulu.",401,"AUTH_REQUIRED")
+        try: account=_lookup(config,uid)
+        except Exception:
+            return None,None,error("Semakan akaun belum tersedia.",503,"ACCOUNT_LOOKUP_FAILED")
+        if not isinstance(account,dict) or account.get("authenticated") is not True or account.get("telegram_user_id")!=uid:
+            return None,None,error("Akaun belum disahkan.",403,"ACCOUNT_NOT_VERIFIED")
+        return config,account,None
+
+    @bp.get(prefix+"/available")
+    def available():
+        if os.getenv(FLAG)!="1":
+            return error("RPH Pendidikan Islam KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
+        _,_,denied=account_for_request()
+        if denied is not None:return denied
+        try: rows={n:row for n,row in inventory().items() if released(n)}
+        except (ValueError,KeyError,OSError):
+            return error("Sumber RPH belum tersedia.",503,"INVENTORY_UNAVAILABLE")
+        return jsonify({"lessons":sorted(rows),"items":[{"no":n,"unit":row["content_standard"]["text"],
+                      "tajuk":row["title"],"sp":row["learning_standard"]["code"]} for n,row in sorted(rows.items())],
+                      "source":"kp2027-pi-y1-internal-pilot","academic_status":"SEMAKAN PELAKSANAAN"})
+
+    @bp.post(prefix+"/download")
+    def download():
+        if os.getenv(FLAG)!="1":
+            return error("RPH Pendidikan Islam KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
+        if request.headers.get("Origin")!=ORIGIN:
+            return error("Permintaan mesti daripada Web CikguLaju.",403,"ORIGIN_REQUIRED")
+        if not request.is_json or not 0<(request.content_length or 0)<=1024:
+            return error("Maklumat RPH tidak sah.",400,"INVALID_REQUEST")
+        payload=request.get_json(silent=True)
+        if (not isinstance(payload,dict) or not {"lesson","format"}.issubset(payload)
+                or set(payload)-{"lesson","format"}-EXTRA_FIELDS):
+            return error("Pilihan RPH tidak sah.",400,"INVALID_SELECTION")
+        number,fmt=payload["lesson"],payload["format"]
+        if type(number) is not int or not released(number) or not isinstance(fmt,str) or fmt not in FMTS:
+            return error("PdP belum tersedia.",404,"LESSON_NOT_AVAILABLE")
+        config,account,denied=account_for_request()
+        if denied is not None:return denied
+        paid=has_active_paid_access(account)
+        if not paid:
+            remaining=account.get("free_remaining")
+            if type(remaining) is not int or not 0<=remaining<=10:
+                return error("Baki janaan tidak dapat disahkan.",503,"TRIAL_UNVERIFIED")
+            if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
+        try:
+            word,pdf=render_pair(number,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
+            output=word if fmt=="word" else pdf
+        except TeacherFieldError as exc:
+            return error(str(exc),400,"INVALID_TEACHER_FIELDS")
+        except Exception:
+            return error("RPH belum berjaya disediakan. Kuota tidak ditolak.",503,"RPH_RENDER_UNAVAILABLE")
+        trial_remaining=None
+        if not paid:
+            try:
+                result=authorize_rendered_document(account,account["telegram_user_id"],output,
+                    config["supabase_url"],config["supabase_key"],debit=debit_shared_trial)
+            except Exception:
+                return error("Status kuota belum dapat disahkan. Sila semak baki akaun.",503,"TRIAL_CHARGE_UNCONFIRMED")
+            if not result["allowed"]:return error("Baki janaan RPH telah habis.",403,"FREE_TRIAL_EXHAUSTED")
+            trial_remaining=result["remaining"]
+        ext,mime=FMTS[fmt]
+        resp=send_file(BytesIO(output),mimetype=mime,as_attachment=True,
+            download_name=f"CIKGULAJU_KP2027_PI_Y1_PDP{number:03d}.{ext}",conditional=False)
+        resp.headers["X-RPH-QA-Status"]="SEMAKAN-PELAKSANAAN"
+        if trial_remaining is not None:resp.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
+        return resp
+    return bp
