@@ -17,10 +17,11 @@ from web import rpt_word_master_remote
 FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH02_ENABLED"
 BATCH03_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH03_ENABLED"
-APPROVED = frozenset(range(1, 37))
+BATCH04_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH04_ENABLED"
+APPROVED = frozenset(range(1, 49))
 
 def released(number):
-    return number in APPROVED and (number <= 12 or (13 <= number <= 24 and os.getenv(BATCH02_FLAG) == "1") or (25 <= number <= 36 and os.getenv(BATCH03_FLAG) == "1"))
+    return number in APPROVED and (number <= 12 or (13 <= number <= 24 and os.getenv(BATCH02_FLAG) == "1") or (25 <= number <= 36 and os.getenv(BATCH03_FLAG) == "1") or (37 <= number <= 48 and os.getenv(BATCH04_FLAG) == "1"))
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
 SOURCE_BLOB = "2addb3bb9b28dc2250c4d3ea5e5a4af2c576ce9a"
@@ -37,7 +38,8 @@ def read_locked(name, digest):
 def inventory():
     batches = [read_locked("kp2027_pendidikan_moral_y1_rph_batch01_20261202.json", SOURCE_BLOB),
                read_locked("kp2027_pendidikan_moral_y1_rph_batch02_20261202.json", "d12df3fa47ebedb2217e2f19edc2e952892f23c8"),
-               read_locked("kp2027_pendidikan_moral_y1_rph_batch03_20261202.json", "457c6869318f0bb82974e0bdbc600586d244a184")]
+               read_locked("kp2027_pendidikan_moral_y1_rph_batch03_20261202.json", "457c6869318f0bb82974e0bdbc600586d244a184"),
+               read_locked("kp2027_pendidikan_moral_y1_rph_batch04_20261203.json", "ce71aa918295c8f71f08a6cefffe71cb38ec0e98")]
     mapping = read_locked("kp2027_rpt_t1_pendidikan_moral_20261130.json", MAPPING_BLOB)
     if any(data["ready"] is not False or len(data["records"]) != 12 for data in batches):
         raise ValueError("Candidate source changed")
@@ -92,7 +94,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
             log.info("KP2027_MORAL_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_MORAL_Y1_PILOT_VERIFIED 36 samples; synthetic only")
+        log.info("KP2027_MORAL_Y1_PILOT_VERIFIED 48 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_MORAL_Y1_PILOT_PENDING %s",type(exc).__name__)
 
