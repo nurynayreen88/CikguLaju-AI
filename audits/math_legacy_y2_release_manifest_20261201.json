@@ -8,12 +8,12 @@
     "source_mappings": 5
   },
   "release_conditions": {
-    "combined_qa": true,
+    "combined_qa": false,
     "academic_review": true,
     "visual_review_complete": false,
     "persistent_mapping_or_reviewed_runtime_installation": true,
     "native_authenticated_review": false,
-    "current_web_native_heads_rechecked": true
+    "current_web_native_heads_rechecked": false
   },
   "combined_evidence": {
     "status": "PASS",
@@ -57,7 +57,11 @@
       "scope": "Offline final-format files. Does not certify runtime output."
     },
     "runtime_layout_commit": "677a564ba44cb2172a284c1237d9e0984f2b18ce",
-    "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6"
+    "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6",
+    "current_audit_run_id": 46794173466,
+    "current_audit_status": "PENDING",
+    "typography_test_commit": "d211dd62ba1ee98c5ba96e30a61200cbd2569e1a",
+    "native_api_fixture_commit": "ae85d0a2f4ce29dd90df76f89114310ef98f7a07"
   },
   "candidate_git_blobs": {
     "web/math_legacy_y23_candidate_runtime.py": "4200d212cbd78d1ab77df8c36f9ae3c25ad64bd5",
@@ -69,7 +73,7 @@
     "audits/math_legacy_y2_jisim_source_mapping_20261201.json": "762aa155f74f50c7aaf42c9325d617659df1a7a8",
     "audits/math_legacy_y2_content_followup_batch05_20261201.json": "7300ee463535a752166a00e77d983275f196fbba",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "9a4bc7b7a3dfdb13f8864d6f44b5c4cb15765618",
+    "tools/audit_math_legacy_y23_20261130.py": "3a8e5d32d48bf92b6ea89cc4d0ecd1024585fb83",
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
