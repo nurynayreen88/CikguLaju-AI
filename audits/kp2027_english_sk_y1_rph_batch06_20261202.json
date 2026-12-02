@@ -1,0 +1,1078 @@
+{
+  "schema": "kp2027-english-sk-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "English SK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "source_mapping": {
+    "path": "audits/kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",
+    "git_blob": "d1f249afcbea90febbbf17fe398bac27e115e111",
+    "dk_pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+    "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf"
+  },
+  "scope": "Candidates 065–084; identical A/B standards in RPT rows 17–21. DK text previously cross-checked. Phonics prerequisites and final lesson time remain pending. Teacher-made reading texts and visuals must be provided; no textbook/audio link claimed.",
+  "layout": "Single premium table; title Daily Lesson Plan centered; class/date/time/pupil count left; subject/year right, not bold; numbered activities with bold titles; reflection label only; no lesson number on printed page; Word master then PDF.",
+  "records": [
+    {
+      "id": "EN-KP2027-Y1-CAND-065",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Classroom Action Cards",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Follow short one-step classroom instructions supported by gestures.",
+      "success_criteria": "Carry out 4 of 5 spoken instructions correctly.",
+      "set_induction": "Model ‘Stand up’ and ‘Sit down’ with gestures.",
+      "main_activities": [
+        {
+          "title": "Watch and listen",
+          "steps": [
+            "Model open your book, close your book, stand up, sit down and raise your hand, with matching icons."
+          ]
+        },
+        {
+          "title": "Action practice",
+          "steps": [
+            "Say each instruction slowly while showing its icon; pupils perform the action."
+          ]
+        },
+        {
+          "title": "Individual action check",
+          "steps": [
+            "Say five instructions in changed order with gestures or visuals; observe each pupil without relying on peers."
+          ]
+        }
+      ],
+      "closure": "Review one difficult instruction.",
+      "remedial": "Repeat slowly with one icon at a time.",
+      "enrichment": "Follow a new familiar one-step instruction with a visual cue.",
+      "materials": "Action icons, classroom materials",
+      "assessment": "Record correct actions for five prompts.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-066",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Polite Day",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+        "pdf_page": 43
+      },
+      "objective": "Use basic greetings, thanks, apologies and farewells in appropriate situations.",
+      "success_criteria": "Respond appropriately in 3 of 4 supported role-plays.",
+      "set_induction": "Show pictures of arriving at school, receiving help, making a mistake and leaving.",
+      "main_activities": [
+        {
+          "title": "Choose an expression",
+          "steps": [
+            "Match Hello, Thank you, Sorry and Goodbye to the four pictures."
+          ]
+        },
+        {
+          "title": "Paired scenes",
+          "steps": [
+            "Pairs draw situation cards and enact brief exchanges with visual prompts."
+          ]
+        },
+        {
+          "title": "Observation check",
+          "steps": [
+            "Each pupil responds to four situation prompts using an appropriate expression."
+          ]
+        }
+      ],
+      "closure": "Review the four expressions.",
+      "remedial": "Use a visual script and teacher modelling.",
+      "enrichment": "Join two suitable expressions in one exchange.",
+      "materials": "Situation cards, phrase strips",
+      "assessment": "Record appropriateness of four responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-067",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sound Detective Review",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.4",
+        "text": "Segment phonemes (CVC, CCVC).",
+        "pdf_page": 47
+      },
+      "objective": "Segment CVC and CCVC words into phonemes using taught sounds.",
+      "success_criteria": "Segment 4 of 5 words accurately, including both patterns.",
+      "set_induction": "Model pin and spin using counters.",
+      "main_activities": [
+        {
+          "title": "Count the sounds",
+          "steps": [
+            "Compare mat, tap and snap; model each phoneme without adding vowels."
+          ]
+        },
+        {
+          "title": "Sound detective",
+          "steps": [
+            "Pupils segment sat, pin, map, spin and snap using three- or four-box strips."
+          ]
+        },
+        {
+          "title": "Independent check",
+          "steps": [
+            "Say tap, pan, mat, spit and snap; pupils move counters and say the individual phonemes."
+          ]
+        }
+      ],
+      "closure": "Review the two initial consonants in snap.",
+      "remedial": "Use three boxes and teacher modelling before moving to four.",
+      "enrichment": "Segment stop if all its phonemes have been taught.",
+      "materials": "Counters, sound boxes, picture prompts",
+      "assessment": "Record exact phoneme sequence for five words.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-068",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Name Tags and Labels",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.1",
+        "text": "Use capital letters in personal and place names.",
+        "pdf_page": 53
+      },
+      "objective": "Use capital letters in personal and place names.",
+      "success_criteria": "Correct 4 of 5 mixed names.",
+      "set_induction": "Show a fictional classroom label ‘ali — ipoh’ and model both capitals.",
+      "main_activities": [
+        {
+          "title": "Find the capitals",
+          "steps": [
+            "Compare Ali, Mei, Siti, Ipoh and Miri with incorrectly capitalised forms."
+          ]
+        },
+        {
+          "title": "Repair the labels",
+          "steps": [
+            "Pupils edit fictional name tags and place labels using reference models."
+          ]
+        },
+        {
+          "title": "Individual editing",
+          "steps": [
+            "Correct ali, mei, ipoh, siti and miri on a practice strip."
+          ]
+        }
+      ],
+      "closure": "Review the rule for personal and place names.",
+      "remedial": "Provide uppercase letter choices and highlight initial positions.",
+      "enrichment": "Write a fictional name and a place name correctly.",
+      "materials": "Name tags, place cards, pencils",
+      "assessment": "Check five initial capitals.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-069",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Get Ready for Class",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Follow short, simple instructions with visuals and gestures.",
+      "success_criteria": "Perform 4 of 5 instructions correctly.",
+      "set_induction": "Show a book and pencil; model ‘Pick up your pencil’.",
+      "main_activities": [
+        {
+          "title": "Prepare materials",
+          "steps": [
+            "Model pick up your pencil, put down your pencil, open your book, close your book and show your book."
+          ]
+        },
+        {
+          "title": "Listen and do",
+          "steps": [
+            "Give one instruction at a time with a picture and gesture; pupils respond."
+          ]
+        },
+        {
+          "title": "Independent observation",
+          "steps": [
+            "Use five prompts in changed order and check individual responses."
+          ]
+        }
+      ],
+      "closure": "Repeat the most difficult instruction.",
+      "remedial": "Use real objects and repeat the prompt slowly.",
+      "enrichment": "Respond to a new one-step classroom instruction with a picture.",
+      "materials": "Books, pencils, instruction icons",
+      "assessment": "Record five correct actions.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-070",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Welcome to Our Class",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+        "pdf_page": 43
+      },
+      "objective": "Use basic formulaic greetings and leave-taking expressions in a supported conversation.",
+      "success_criteria": "Use an appropriate expression in 3 of 4 brief exchanges.",
+      "set_induction": "Model welcoming a fictional new pupil with puppets.",
+      "main_activities": [
+        {
+          "title": "Listen and choose",
+          "steps": [
+            "Match Hello, Good morning, Nice to meet you and Goodbye to suitable pictures."
+          ]
+        },
+        {
+          "title": "Welcome role-play",
+          "steps": [
+            "Pairs greet and take leave using cue cards and a pretend classroom setting."
+          ]
+        },
+        {
+          "title": "Observed responses",
+          "steps": [
+            "Give four short supported scenarios and check pupils’ chosen expressions."
+          ]
+        }
+      ],
+      "closure": "Review one welcome and one farewell.",
+      "remedial": "Provide a two-line visual script.",
+      "enrichment": "Add an appropriate thanks after receiving help.",
+      "materials": "Puppets, picture cards, phrase strips",
+      "assessment": "Observe four responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-071",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Where Is the Fair?",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.1",
+        "text": "Find information about places, times and prices on posters, flyers and notices.",
+        "pdf_page": 47
+      },
+      "objective": "Find place information on simple illustrated notices.",
+      "success_criteria": "Locate the correct place in 4 of 5 notices.",
+      "set_induction": "Show a teacher-made notice ‘Book Fair — School Hall’.",
+      "main_activities": [
+        {
+          "title": "Find the place",
+          "steps": [
+            "Model reading the event and locating the place label on two simple notices."
+          ]
+        },
+        {
+          "title": "Notice match",
+          "steps": [
+            "Match notices to school hall, library and classroom pictures using printed labels."
+          ]
+        },
+        {
+          "title": "Independent reading check",
+          "steps": [
+            "Use five short notices with clearly printed places and ask pupils to point to or copy each place."
+          ]
+        }
+      ],
+      "closure": "Review where the place appears on a notice.",
+      "remedial": "Highlight the place field and offer two word choices.",
+      "enrichment": "Find the time as well on one simple notice.",
+      "materials": "Teacher-made notices, place pictures",
+      "assessment": "Score five extracted place details.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-072",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Capitalise the Map",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.1",
+        "text": "Use capital letters in personal and place names.",
+        "pdf_page": 53
+      },
+      "objective": "Use initial capitals in place names.",
+      "success_criteria": "Correct 4 of 5 place names.",
+      "set_induction": "Show map labels ‘johor’ and ‘Johor’.",
+      "main_activities": [
+        {
+          "title": "Compare map labels",
+          "steps": [
+            "Model Johor, Kedah and Perak; identify the first letter."
+          ]
+        },
+        {
+          "title": "Map-card editing",
+          "steps": [
+            "Pairs edit five lowercase place labels with visible correct models."
+          ]
+        },
+        {
+          "title": "Independent practice",
+          "steps": [
+            "Correct johor, kedah, perak, sabah and pahang."
+          ]
+        }
+      ],
+      "closure": "Review the capital-letter rule.",
+      "remedial": "Offer uppercase choices and mark the first position.",
+      "enrichment": "Write two correctly capitalised place names.",
+      "materials": "Simple map, reference cards, pencils",
+      "assessment": "Check five initial capitals.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-073",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Move and Freeze",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand and follow one-step movement instructions with gestures.",
+      "success_criteria": "Perform 4 of 5 supported actions correctly.",
+      "set_induction": "Model ‘Clap your hands’ and ‘Stop’ in personal space.",
+      "main_activities": [
+        {
+          "title": "Action modelling",
+          "steps": [
+            "Demonstrate clap, wave, touch your head, turn around and stop safely."
+          ]
+        },
+        {
+          "title": "Action game",
+          "steps": [
+            "Give slow individual instructions with gesture cards; pupils perform each action in place."
+          ]
+        },
+        {
+          "title": "Individual check",
+          "steps": [
+            "Observe responses to five commands in a changed order, with visuals retained."
+          ]
+        }
+      ],
+      "closure": "Repeat one action and its cue.",
+      "remedial": "Model and repeat one action at a time.",
+      "enrichment": "Follow a new familiar safe action with a picture cue.",
+      "materials": "Action cards, clear floor space",
+      "assessment": "Record five independent action responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-074",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Thank You at the Library",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+        "pdf_page": 43
+      },
+      "objective": "Use basic expressions of thanks and apologies in familiar exchanges.",
+      "success_criteria": "Choose and say appropriate expressions in 3 of 4 supported situations.",
+      "set_induction": "Model thanking someone for a book and apologising for an accidental mistake.",
+      "main_activities": [
+        {
+          "title": "Picture rehearsal",
+          "steps": [
+            "Match Thank you, Sorry and Goodbye to illustrated library situations."
+          ]
+        },
+        {
+          "title": "Library role-play",
+          "steps": [
+            "Pairs practise receiving a book, returning a book and apologising after a pretend mix-up."
+          ]
+        },
+        {
+          "title": "Teacher check",
+          "steps": [
+            "Respond to four picture cues; teacher records suitable expressions."
+          ]
+        }
+      ],
+      "closure": "Review thanks and apology.",
+      "remedial": "Provide illustrated phrase prompts.",
+      "enrichment": "Combine thanks and leave-taking in a brief exchange.",
+      "materials": "Books, situation cards, phrase strips",
+      "assessment": "Record four appropriate responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-075",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "What Time Is the Show?",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.1",
+        "text": "Find information about places, times and prices on posters, flyers and notices.",
+        "pdf_page": 47
+      },
+      "objective": "Find time information on simple posters and notices.",
+      "success_criteria": "Identify the correct time in 4 of 5 illustrated notices.",
+      "set_induction": "Show a poster ‘Puppet Show — 10 am’.",
+      "main_activities": [
+        {
+          "title": "Read the time field",
+          "steps": [
+            "Model finding 9 am, 10 am and 11 am on simple event notices."
+          ]
+        },
+        {
+          "title": "Time matching",
+          "steps": [
+            "Pupils match five notice time labels to identical time cards."
+          ]
+        },
+        {
+          "title": "Independent notice check",
+          "steps": [
+            "Present five simple notices; pupils point to or copy the printed time for each."
+          ]
+        }
+      ],
+      "closure": "Review where the time is printed.",
+      "remedial": "Highlight the time field and offer two matching labels.",
+      "enrichment": "Find both time and place on one notice.",
+      "materials": "Teacher-made posters, time labels",
+      "assessment": "Score five extracted time details, not clock-reading ability.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-076",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Our Fictional Class Register",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.1",
+        "text": "Use capital letters in personal and place names.",
+        "pdf_page": 53
+      },
+      "objective": "Use initial capitals in personal names.",
+      "success_criteria": "Correct 4 of 5 fictional names.",
+      "set_induction": "Display fictional names ‘ben’ and ‘Ben’.",
+      "main_activities": [
+        {
+          "title": "Find the first letter",
+          "steps": [
+            "Model Ben, Lina, Hana and Raj; compare initial letters."
+          ]
+        },
+        {
+          "title": "Register repair",
+          "steps": [
+            "Edit lowercase fictional names on a pretend register using uppercase reference cards."
+          ]
+        },
+        {
+          "title": "Individual check",
+          "steps": [
+            "Correct ben, lina, hana, raj and sara on a strip."
+          ]
+        }
+      ],
+      "closure": "Review why names start with capitals.",
+      "remedial": "Provide capital-letter choices beside each item.",
+      "enrichment": "Write two fictional names correctly without a model.",
+      "materials": "Fictional register, name cards, pencils",
+      "assessment": "Check five initial capitals.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-077",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Art Table Instructions",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Follow short, simple one-step instructions with gestures and visual support.",
+      "success_criteria": "Complete 4 of 5 supported art-table actions correctly.",
+      "set_induction": "Model ‘Pick up the crayon’ using a real object.",
+      "main_activities": [
+        {
+          "title": "Model the actions",
+          "steps": [
+            "Demonstrate pick up the crayon, put it down, draw a line, colour the circle and show your paper."
+          ]
+        },
+        {
+          "title": "Guided practice",
+          "steps": [
+            "Say each instruction slowly with a visual; pupils respond using safe materials."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Give five one-step prompts in changed order and observe each pupil."
+          ]
+        }
+      ],
+      "closure": "Repeat the instruction that caused difficulty.",
+      "remedial": "Use one material and one visual at a time.",
+      "enrichment": "Follow a new familiar art instruction with a cue.",
+      "materials": "Crayons, paper, action icons",
+      "assessment": "Record correct action responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-078",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "What Is Your Name?",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
+        "pdf_page": 43
+      },
+      "objective": "Ask and answer simple questions about themselves with short formulaic expressions and gestures.",
+      "success_criteria": "Ask and answer at least two of three supported personal-question exchanges.",
+      "set_induction": "Model ‘What’s your name?’ and ‘How old are you?’ using a fictional character.",
+      "main_activities": [
+        {
+          "title": "Rehearse questions",
+          "steps": [
+            "Practise name, age and favourite colour question-answer frames with picture or number cues."
+          ]
+        },
+        {
+          "title": "Partner interview",
+          "steps": [
+            "Pairs take turns asking and answering the three questions; pupils may use fictional identities."
+          ]
+        },
+        {
+          "title": "Teacher observation",
+          "steps": [
+            "Observe each pupil in three exchanges, checking both asking and answering."
+          ]
+        }
+      ],
+      "closure": "Review one question and response.",
+      "remedial": "Use visual scripts and one question at a time.",
+      "enrichment": "Ask a further familiar question using a model.",
+      "materials": "Picture cues, number cards, question strips",
+      "assessment": "Record both asking and answering; respect privacy.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-079",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "How Much Is It?",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.1",
+        "text": "Find information about places, times and prices on posters, flyers and notices.",
+        "pdf_page": 47
+      },
+      "objective": "Find price information on simple illustrated flyers.",
+      "success_criteria": "Identify the printed price in 4 of 5 flyer items.",
+      "set_induction": "Show a toy flyer ‘Ball — RM3’.",
+      "main_activities": [
+        {
+          "title": "Locate the price",
+          "steps": [
+            "Model finding RM2, RM3 and RM5 beside familiar pictures."
+          ]
+        },
+        {
+          "title": "Price match",
+          "steps": [
+            "Match item pictures on a teacher-made flyer to their printed price cards."
+          ]
+        },
+        {
+          "title": "Independent reading",
+          "steps": [
+            "Use five labelled flyer items; pupils point to or copy the price shown for each."
+          ]
+        }
+      ],
+      "closure": "Review where the price appears.",
+      "remedial": "Highlight the price and give two matching labels.",
+      "enrichment": "Find the price of a second item on one flyer.",
+      "materials": "Teacher-made flyer, price cards",
+      "assessment": "Score five extracted prices; no calculation required.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-080",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Spell Familiar Words: I, my, you, is, the",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.2",
+        "text": "Spell familiar high-frequency words.",
+        "pdf_page": 53
+      },
+      "objective": "Spell familiar high-frequency words from memory.",
+      "success_criteria": "Spell 4 of 5 familiar target words correctly.",
+      "set_induction": "Read the five words in short familiar phrases.",
+      "main_activities": [
+        {
+          "title": "Build the words",
+          "steps": [
+            "Use letter tiles to build I, my, you, is and the; model letter order."
+          ]
+        },
+        {
+          "title": "Look-cover-write-check",
+          "steps": [
+            "Pupils study, cover, write and compare each word against its model."
+          ]
+        },
+        {
+          "title": "Independent spelling",
+          "steps": [
+            "Dictate the five words in short clear contexts; pupils write without visible models."
+          ]
+        }
+      ],
+      "closure": "Review one difficult spelling.",
+      "remedial": "Practise two words with letter tiles before reassessment.",
+      "enrichment": "Spell an additional familiar high-frequency word.",
+      "materials": "Word cards, letter tiles, pencils",
+      "assessment": "Check exact letter order and correct uppercase I.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-081",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pack Your School Bag",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.2",
+        "text": "Understand short, simple instructions for actions, delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand and carry out short one-step instructions with visual cues.",
+      "success_criteria": "Perform 4 of 5 instructions correctly.",
+      "set_induction": "Show a bag and model ‘Put the book in the bag’.",
+      "main_activities": [
+        {
+          "title": "Object practice",
+          "steps": [
+            "Model put the book in the bag, take it out, pick up the pencil, put it down and close the bag."
+          ]
+        },
+        {
+          "title": "Listen and act",
+          "steps": [
+            "Give each instruction slowly with gestures; pupils follow using real or picture objects."
+          ]
+        },
+        {
+          "title": "Individual check",
+          "steps": [
+            "Present five one-step prompts with visuals in changed order."
+          ]
+        }
+      ],
+      "closure": "Review one confusing instruction.",
+      "remedial": "Reduce materials and repeat the prompt.",
+      "enrichment": "Follow a new familiar packing instruction with a visual.",
+      "materials": "School bags, books, pencils, visual cues",
+      "assessment": "Record five correct actions.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-082",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Morning Routine",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
+        "pdf_page": 43
+      },
+      "objective": "Ask and answer simple questions about daily routines using short formulaic expressions and gestures.",
+      "success_criteria": "Ask and answer at least two of three supported routine exchanges.",
+      "set_induction": "Model ‘What do you do in the morning?’ — ‘I brush my teeth’ with a picture.",
+      "main_activities": [
+        {
+          "title": "Rehearse the routine",
+          "steps": [
+            "Practise questions and short responses for waking, brushing teeth and eating breakfast."
+          ]
+        },
+        {
+          "title": "Picture interview",
+          "steps": [
+            "Pairs take turns asking and answering with routine picture cues."
+          ]
+        },
+        {
+          "title": "Teacher check",
+          "steps": [
+            "Observe three brief supported exchanges for each pupil; assess both question and response."
+          ]
+        }
+      ],
+      "closure": "Review one routine phrase.",
+      "remedial": "Use a visual script and one response choice.",
+      "enrichment": "Ask a further familiar routine question with a model.",
+      "materials": "Routine cards, question and response strips",
+      "assessment": "Record asking and answering in three exchanges.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-083",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Find It on the Poster",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.1",
+        "text": "Find information about places, times and prices on posters, flyers and notices.",
+        "pdf_page": 47
+      },
+      "objective": "Find places, times and prices on simple posters, flyers and notices.",
+      "success_criteria": "Locate 4 of 5 requested details across all three types of information.",
+      "set_induction": "Show a simple school-fair poster with a place, time and price.",
+      "main_activities": [
+        {
+          "title": "Read the fields",
+          "steps": [
+            "Model locating School Hall, 10 am and RM2 in printed labels."
+          ]
+        },
+        {
+          "title": "Information hunt",
+          "steps": [
+            "Pairs find requested details in short teacher-made posters, notices and flyers."
+          ]
+        },
+        {
+          "title": "Independent reading check",
+          "steps": [
+            "Ask five questions across three simple texts, covering place, time and price."
+          ]
+        }
+      ],
+      "closure": "Review how to locate each field.",
+      "remedial": "Highlight the relevant field and offer two choices.",
+      "enrichment": "Find two details in one new notice.",
+      "materials": "Teacher-made texts, field labels",
+      "assessment": "Score five extracted details; sample all three categories.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-084",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Spell Familiar Words: we, he, she, it, and",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.2",
+        "text": "Spell familiar high-frequency words.",
+        "pdf_page": 53
+      },
+      "objective": "Spell familiar high-frequency words accurately from memory.",
+      "success_criteria": "Spell 4 of 5 familiar target words correctly.",
+      "set_induction": "Review the five words in familiar short phrases.",
+      "main_activities": [
+        {
+          "title": "Letter order practice",
+          "steps": [
+            "Build we, he, she, it and and with letter tiles and say each word."
+          ]
+        },
+        {
+          "title": "Cover and recall",
+          "steps": [
+            "Use look-cover-write-check with each word and correct errors."
+          ]
+        },
+        {
+          "title": "Independent spelling",
+          "steps": [
+            "Dictate five words in clear short contexts; pupils write from memory."
+          ]
+        }
+      ],
+      "closure": "Review one corrected spelling.",
+      "remedial": "Practise two words at a time with tiles.",
+      "enrichment": "Spell one more familiar high-frequency word.",
+      "materials": "Word cards, letter tiles, paper",
+      "assessment": "Check exact letter sequence for all five words.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "schema": "kp2027-english-sk-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "English SK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "source_mapping": {
+    "path": "audits/kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",
+    "git_blob": "d1f249afcbea90febbbf17fe398bac27e115e111",
+    "dk_pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+    "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf"
+  },
+  "scope": "Candidates 021–032; same standards sequence in A/B RPT rows 6–8. Exact Appendix A/B phoneme and letter order, duration, original DK and print QA remain pending. Prewriting for preliterate pupils; 4.1.2 subskills staged across lessons.",
+  "layout": "Single premium table; title Daily Lesson Plan centered; class/date/time/pupil count left; subject/year right, not bold; numbered activities with bold titles; reflection label only; no lesson number on printed page; Word master then PDF.",
+  "records": [
+    {
+      "id": "EN-KP2027-Y1-CAND-021",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sound Traffic Lights",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Recognise target language sounds"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Recognise a limited range of high-frequency target language phonemes.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise a selected high-frequency phoneme in spoken familiar words.",
+      "success_criteria": "Identify 4 of 5 target-sound choices.",
+      "set_induction": "Model a target phoneme from Appendix A with a familiar picture.",
+      "main_activities": [
+        {
+          "title": "Listen to the signal",
+          "steps": [
+            "Say target and contrasting words slowly, using pictures to establish meaning."
+          ]
+        },
+        {
+          "title": "Sound traffic lights",
+          "steps": [
+            "Pupils raise green cards for the target sound and red cards for the contrast."
+          ]
+        },
+        {
+          "title": "Private listening check",
+          "steps": [
+            "Say five mixed words; pupils mark a private response sheet."
+          ]
+        }
+      ],
+      "closure": "Repeat a challenging contrast with a model.",
+      "remedial": "Use two picture choices and slower speech.",
+      "enrichment": "Choose a new familiar picture for the target sound.",
+      "materials": "Picture cards, coloured cards, response sheets",
+      "assessment": "Record five independent listening responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-022",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My School Bag",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe themselves using short prepared phrases about their belongings.",
+      "success_criteria": "Say two of three prepared phrases intelligibly.",
+      "set_induction": "Show a bag and model ‘I have a pencil’.",
+      "main_activities": [
+        {
+          "title": "Choose objects",
+          "steps": [
+            "Pupils choose familiar school objects or pictures and rehearse short personal phrases."
+          ]
+        },
+        {
+          "title": "Bag show and tell",
+          "steps": [
+            "Partners take turns presenting their prepared phrases; listeners point to the objects."
+          ]
+        },
+        {
+          "title": "Small-group talk",
+          "steps": [
+            "Each pupil says at least two prepared phrases with object support."
+          ]
+        }
+      ],
+      "closure": "Recall one useful phrase.",
+      "remedial": "Provide one object and a repeated phrase frame.",
+      "enrichment": "Add a prepared colour description.",
+      "materials": "School objects, picture cards, phrase strips",
+      "assessment": "Record intelligible phrases; no spontaneous question requirement.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-023",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "First Sound Detectives",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "Recognise and sound out with support initial, medial and final sounds in a word.",
+        "pdf_page": 47
+      },
+      "objective": "Recognise and sound out initial phonemes with support.",
+      "success_criteria": "Identify and produce the initial sound in 4 of 5 supported words.",
+      "set_induction": "Show a picture and model its first phoneme without adding a vowel.",
+      "main_activities": [
+        {
+          "title": "Model the first sound",
+          "steps": [
+            "Use familiar words from the verified Appendix B progression; isolate initial sounds orally."
+          ]
+        },
+        {
+          "title": "Picture and sound match",
+          "steps": [
+            "Pupils match picture cards to initial-sound cues with teacher modelling."
+          ]
+        },
+        {
+          "title": "Supported sound check",
+          "steps": [
+            "Present five words individually; pupils point to the initial-sound cue and say the sound with support."
+          ]
+        }
+      ],
+      "closure": "Repeat one initial phoneme accurately.",
+      "remedial": "Offer two contrasting sounds and model both.",
+      "enrichment": "Identify initial sounds in additional verified words.",
+      "materials": "Picture cards, sound cards, teacher model",
+      "assessment": "Record recognition and sound production separately.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-024",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pencil Control: Narrow Paths",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "Prewriting skill: Demonstrate fine motor control with appropriate posture and pencil hold grip while drawing lines and patterns.",
+        "pdf_page": 53
+      },
+      "objective": "Draw lines and patterns with controlled movement and appropriate posture and grip.",
+      "success_criteria": "Complete 4 of 5 paths with suitable posture and grip.",
+      "set_induction": "Demonstrate seated posture and a relaxed pencil grip.",
+      "main_activities": [
+        {
+          "title": "Finger trail",
+          "steps": [
+            "Trace large straight and curved tracks with a finger."
+          ]
+        },
+        {
+          "title": "Guided paths",
+          "steps": [
+            "Follow progressively narrower tracks using teacher feedback."
+          ]
+        },
+        {
+          "title": "Independent trail",
+          "steps": [
+            "Complete five paths within boundaries at a comfortable pace."
+          ]
+        }
+      ],
+      "closure": "Review pencil grip and one successful path.",
+      "remedial": "Use wider paths and thicker pencils.",
+      "enrichment": "Create a simple path for a partner.",
+      "materials": "Pencils, tracing cards, practice strips",
+      "assessment": "Observe posture, grip and controlled tracing; prewriting for preliterate pupils.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-025",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sound Windows",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Recognise target language sounds"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Recognise a limited range of high-frequency target language phonemes.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise a selected high-frequency phoneme in familiar spoken words.",
+      "success_criteria": "Select 4 of 5 correct pictures from oral prompts.",
+      "set_induction": "Reveal a picture through a paper window and model the target phoneme.",
+      "main_activities": [
+        {
+          "title": "Hear and compare",
+          "steps": [
+            "Present familiar words from the approved range; model a contrast."
+          ]
+        },
+        {
+          "title": "Open the right window",
+          "steps": [
+            "Pupils listen to a word and open the matching picture flap if it contains the target sound."
+          ]
+        },
+        {
+          "title": "Individual listening strip",
+          "steps": [
+            "Say five words slowly; each pupil marks pictures containing the target sound."
+          ]
+        }
+      ],
+      "closure": "Review a missed contrast.",
+      "remedial": "Use two pictures and repeat the model.",
+      "enrichment": "Suggest another familiar target-sound word.",
+      "materials": "Picture flaps, response strips",
+      "assessment": "Score five individual recognition choices.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-026",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Favourite Animal",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe personal preferences using short prepared phrases.",
+      "success_criteria": "Say two prepared phrases about an animal they like.",
+      "set_induction": "Show animal cards and model ‘I like cats’.",
+      "main_activities": [
+        {
+          "title": "Plan the talk",
+          "steps": [
+            "Choose an animal card and rehearse two short personal preference phrases."
+          ]
+        },
+        {
+          "title": "Partner rehearsal",
+          "steps": [
+            "Use two picture prompts to practise a short monologue; partner listens."
+          ]
+        },
+        {
+          "title": "Animal talk",
+          "steps": [
+            "Each pupil shares two prepared phrases with a small group."
+          ]
+        }
+      ],
+      "closure": "Review the personal preference phrase.",
+      "remedial": "Use picture choices and a spoken phrase frame.",
+      "enrichment": "Add a third prepared phrase about a familiar animal.",
+      "materials": "Animal cards, phrase strips",
+      "assessment": "Check two intelligible prepared phrases.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-027",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Middle Sound Boxes",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "Recognise and sound out with support initial, medial and final sounds in a word.",
+        "pdf_page": 47
+      },
+      "objective": "Recognise and sound out medial phonemes in familiar words with support.",
+      "success_criteria": "Identify and say the medial sound in 4 of 5 supported words.",
+      "set_induction": "Model the middle sound in one verified familiar word.",
+      "main_activities": [
+        {
+          "title": "Listen to the middle",
+          "steps": [
+            "Say selected words slowly; mark the medial position on a three-position strip."
+          ]
+        },
+        {
+          "title": "Sound-box match",
+          "steps": [
+            "Pupils point to the medial box and match its sound to a cue with teacher support."
+          ]
+        },
+        {
+          "title": "Supported oral check",
+          "steps": [
+            "Give five familiar words and prompt pupils to identify and produce the medial sound."
+          ]
+        }
+      ],
+      "closure": "Repeat the middle sound in a familiar word.",
+      "remedial": "Contrast two medial sounds with explicit modelling.",
+      "enrichment": "Try another familiar word from the verified progression.",
+      "materials": "Picture cards, position strips, sound cues",
+      "assessment": "Record medial recognition and production.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-028",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pattern Trail",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "Prewriting skill: Demonstrate fine motor control with appropriate posture and pencil hold grip while drawing lines and patterns.",
+        "pdf_page": 53
+      },
+      "objective": "Draw mixed lines and patterns with fine motor control and appropriate grip.",
+      "success_criteria": "Complete 4 of 5 mixed pattern paths with appropriate posture and grip.",
+      "set_induction": "Model a path joining a curve and a straight line.",
+      "main_activities": [
+        {
+          "title": "Trace and turn",
+          "steps": [
+            "Trace large paths and practise smooth direction changes."
+          ]
+        },
+        {
+          "title": "Guide the pencil",
+          "steps": [
+            "Follow dotted mixed paths with feedback on hand and paper position."
+          ]
+        },
+        {
+          "title": "Independent design",
+          "steps": [
+            "Complete five short mixed-pattern paths."
+          ]
+        }
+      ],
+      "closure": "Review one effective movement.",
+      "remedial": "Separate each stroke and enlarge the paths.",
+      "enrichment": "Design a decorative border using mixed patterns.",
+      "materials": "Pencils, dotted paths, pattern strips",
+      "assessment": "Observe grip, posture and controlled path completion.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-029",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sound Shopping Basket",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Recognise target language sounds"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "Recognise a limited range of high-frequency target language phonemes.",
+        "pdf_page": 37
+      },
+      "objective": "Recognise a selected high-frequency target phoneme in spoken familiar item names.",
+      "success_criteria": "Identify 4 of 5 target-sound items.",
+      "set_induction": "Model a familiar item name and its target sound.",
+      "main_activities": [
+        {
+          "title": "Listen to items",
+          "steps": [
+            "Say familiar item names from the verified sound range and contrast other sounds."
+          ]
+        },
+        {
+          "title": "Fill the basket",
+          "steps": [
+            "Pupils place pictures in a pretend basket only after hearing the target sound."
+          ]
+        },
+        {
+          "title": "Individual sound receipt",
+          "steps": [
+            "Say five item names; pupils independently mark target-sound pictures."
+          ]
+        }
+      ],
+      "closure": "Repeat one contrast.",
+      "remedial": "Use two choices and model the sound slowly.",
+      "enrichment": "Find another item with the same sound.",
+      "materials": "Item pictures, baskets, response sheets",
+      "assessment": "Five-choice listening check.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-030",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Favourite Food",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Describe experiences in monologue"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
+        "pdf_page": 43
+      },
+      "objective": "Describe themselves using prepared short phrases about food preferences.",
+      "success_criteria": "Say two of three prepared phrases intelligibly.",
+      "set_induction": "Model ‘I like rice’ with food illustrations.",
+      "main_activities": [
+        {
+          "title": "Prepare picture cues",
+          "steps": [
+            "Choose familiar food cards and rehearse two or three personal phrases."
+          ]
+        },
+        {
+          "title": "Food picture talk",
+          "steps": [
+            "Pupils practise their short monologues in pairs without requiring spontaneous exchanges."
+          ]
+        },
+        {
+          "title": "Share preferences",
+          "steps": [
+            "Each pupil says two prepared phrases using picture support."
+          ]
+        }
+      ],
+      "closure": "Recall one personal preference phrase.",
+      "remedial": "Offer two choices and a spoken model.",
+      "enrichment": "Add a third prepared preference phrase.",
+      "materials": "Food pictures, phrase strips",
+      "assessment": "Record intelligible prepared phrases.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-031",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Last Sound Detectives",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Recognise words by using knowledge of the sounds of letters"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "Recognise and sound out with support initial, medial and final sounds in a word.",
+        "pdf_page": 47
+      },
+      "objective": "Recognise and sound out final phonemes in familiar words with support.",
+      "success_criteria": "Identify and say the final sound in 4 of 5 supported words.",
+      "set_induction": "Model the last sound in a verified familiar word.",
+      "main_activities": [
+        {
+          "title": "Hear the ending",
+          "steps": [
+            "Use familiar words from the confirmed phonics progression and model their endings."
+          ]
+        },
+        {
+          "title": "Final-sound match",
+          "steps": [
+            "Pupils match pictures with final-sound cues and say the sound with support."
+          ]
+        },
+        {
+          "title": "Individual sound check",
+          "steps": [
+            "Present five words; pupils identify and produce the final sound with teacher scaffolding."
+          ]
+        }
+      ],
+      "closure": "Repeat one ending sound.",
+      "remedial": "Give two choices and isolate the ending.",
+      "enrichment": "Find another familiar word sharing a final sound.",
+      "materials": "Picture cards, sound cues, position strips",
+      "assessment": "Record recognition and sound production separately.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-032",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Letter Formation",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Form letters and words in neat legible print"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Early writing skills: (i) Form upper and lower case letters using regular shape and size. (ii) Write letters and words in a straight line from left to right with regular spaces between words. (iii) Copy letters and familiar high-frequency words correctly.",
+        "pdf_page": 53
+      },
+      "objective": "Form selected uppercase and lowercase letters using regular shape and size.",
+      "success_criteria": "Form 4 of 5 letter pairs legibly on ruled lines.",
+      "set_induction": "Model a selected uppercase/lowercase pair from the verified sequence.",
+      "main_activities": [
+        {
+          "title": "Watch the strokes",
+          "steps": [
+            "Show starting points and stroke direction for selected letters."
+          ]
+        },
+        {
+          "title": "Guided letter practice",
+          "steps": [
+            "Pupils trace then copy letter pairs with size and shape feedback."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Copy five letter pairs onto ruled lines, maintaining regular shape and size."
+          ]
+        }
+      ],
+      "closure": "Review one letter formation.",
+      "remedial": "Use large ruled guides and starting dots.",
+      "enrichment": "Copy a familiar word containing the letters if ready.",
+      "materials": "Letter models, ruled paper, pencils",
+      "assessment": "Check shape and size of five letter pairs.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    }
+  ]
+}
