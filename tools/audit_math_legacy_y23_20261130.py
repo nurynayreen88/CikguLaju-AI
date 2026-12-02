@@ -14,46 +14,47 @@ AUTH="ci-only-math-legacy-audit-"+"a"*48
 def inspect(data,fmt):
     if fmt=="word":
         doc=Document(BytesIO(data))
-        return " ".join([*(p.text for p in doc.paragraphs),*(c.text for t in doc.tables for r in t.rows for c in r.cells)]),None
+        parts=[p.text for p in doc.paragraphs]
+        for t in doc.tables:
+            for row in t.rows:
+                seen=set()
+                for cell in row.cells:
+                    if cell._tc not in seen:
+                        seen.add(cell._tc)
+                        parts.append(cell.text)
+        return " ".join(parts),None
     with fitz.open(stream=data,filetype="pdf") as pdf:
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
 def premium_header_ok(data,fmt):
-    """Check current candidate header positions, regular-weight subject/year and date-derived day."""
+    """Require a single table and teacher left, subject/year regular right."""
     if fmt=="word":
         doc=Document(BytesIO(data))
+        if len(doc.tables)!=1 or len(doc.tables[0].columns)!=3:return False
         table=doc.tables[0]
-        if len(table.rows)!=1 or len(table.columns)!=2:
-            return False
-        left,right=table.rows[0].cells
-        return (table.columns[0].width>table.columns[1].width
-                and left.text.startswith("Mata Pelajaran\tMatematik\nTahun/Tingkatan\t")
-                and "\nTajuk\t" in left.text
-                and [p.text.split("\t",1)[0] for p in right.paragraphs]==["Kelas","Tarikh","Hari","Masa","Bilangan Murid"]
-                and "\nHari\tIsnin" in right.text
-                and all(p.runs[2].bold is False and p.runs[2].font.size is not None and abs(p.runs[2].font.size.pt-11)<0.01 for p in left.paragraphs[:2]))
+        left,right=table.cell(0,0),table.cell(0,2)
+        return (table.cell(0,1)._tc is left._tc
+                and [p.text.split("\t",1)[0] for p in left.paragraphs]==["Kelas","Tarikh","Hari","Masa","Bilangan Murid"]
+                and "\nHari\tIsnin" in left.text
+                and right.text.startswith("Mata Pelajaran\tMatematik\nTahun/Tingkatan\tTahun 2")
+                and len(right.paragraphs)==2 and table.cell(1,0).text=="Tajuk"
+                and bool(table.cell(1,1).text.strip())
+                and all(p.runs[2].bold is False and p.runs[2].font.size is not None and abs(p.runs[2].font.size.pt-11)<0.01 for p in right.paragraphs)
+                and any(p.text.casefold()=="rancangan pengajaran harian" and p.alignment==1 for p in doc.paragraphs))
     with fitz.open(stream=data,filetype="pdf") as pdf:
-        if len(pdf)!=1:
-            return False
+        if len(pdf)!=1:return False
         page=pdf[0]
-        subject=page.search_for("Mata Pelajaran")
-        year=page.search_for("Tahun/Tingkatan")
-        # Match complete label spans, not substrings of the document title
-        # (Hari is contained in HARIAN) or body text.
-        header_spans=[s for b in page.get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"] if s["bbox"][1]<160]
-        fields=[[fitz.Rect(s["bbox"]) for s in header_spans if s["text"].strip()==label] for label in ("Kelas","Tarikh","Hari","Masa","Bilangan Murid")]
-        if not subject or not year or not all(fields):
-            return False
-        boundary=max(subject[0].x1,year[0].x1)
-        first=[r[0] for r in fields]
-        if not all(r.x0>boundary for r in first) or not all(a.y0<b.y0 for a,b in zip(first,first[1:])):
-            return False
-        if not any(r.x0>boundary and abs(r.y0-first[2].y0)<5 for r in page.search_for("Isnin")):
-            return False
-        spans=[s for block in page.get_text("dict")["blocks"] for line in block.get("lines",[]) for s in line["spans"]]
-        title_spans=[s for s in spans if s["text"]=="Matematik" and s["bbox"][0]<first[0].x0]
-        year_spans=[s for s in spans if s["text"] in ("Tahun 2","Tahun 3") and s["bbox"][0]<first[0].x0]
-        return all(any(abs(s["size"]-11)<0.2 and not (s["flags"]&16) for s in matches) for matches in (title_spans,year_spans))
+        spans=[s for b in page.get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"] if s["bbox"][1]<160]
+        def rects(label):return [fitz.Rect(s["bbox"]) for s in spans if s["text"].strip()==label]
+        fields=[rects(k) for k in ("Kelas","Tarikh","Hari","Masa","Bilangan Murid")]
+        subject=rects("Mata Pelajaran");year=rects("Tahun/Tingkatan")
+        if not subject or not year or not all(fields):return False
+        first=[f[0] for f in fields]
+        boundary=min(subject[0].x0,year[0].x0)
+        if not all(r.x1<boundary for r in first) or not all(x.y0<y.y0 for x,y in zip(first,first[1:])):return False
+        if not any(r.x1<boundary and abs(r.y0-first[2].y0)<5 for r in rects("Isnin")):return False
+        return all(any(s["text"].strip()==label and s["bbox"][0]>boundary and abs(s["size"]-11)<0.2 and not s["flags"]&16 for s in spans) for label in ("Matematik","Tahun 2"))
+
 
 EXPECTED_SK={
     "MT2-PDP-003":"1.2 Menulis nombor",
@@ -247,6 +248,7 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument("--year",type=int,choices=(2,),required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--batch-size",type=int,choices=[*range(10,111,10),111],default=111)
     a=p.parse_args()
     # Keep the proposal source pin immutable; test against either the original
     # verified native engine or the explicitly compared current live engine.
@@ -273,13 +275,22 @@ def main():
     try:
         runtime.DB_PATH=str(path)
         runtime.CIKGULAJU_DB_V2600_ACTIVE=True
+        allowed={f"MT2-PDP-{n:03d}" for n in range(1,a.batch_size+1)}
+        names=("_math_sk_y2_rph_rows","_rph_rows","_dedup_standard_lines_v25216","create_word_file","create_pdf_file")
+        original={name:getattr(runtime,name,None) for name in names}
         revisions,applied,mass_records,mapping_rehearsed=candidate.install_year2_candidate(runtime,Path(__file__).resolve().parents[1],path)
         header_path=candidate_path.with_name('math_legacy_y23_premium_header.py')
         header_spec=importlib.util.spec_from_file_location('math_legacy_y23_premium_header',header_path)
         header_module=importlib.util.module_from_spec(header_spec)
         header_spec.loader.exec_module(header_module)
         header_module.install_private_header(runtime,private_qa=True,
-                                             prepare_input=candidate.math_year2_rph_document_input)
+                                             prepare_input=candidate.math_year2_rph_document_input,single_table_ids=allowed)
+        release_path=candidate_path.with_name('math_legacy_y23_release.py')
+        release_spec=importlib.util.spec_from_file_location('math_y2_batch_release',release_path)
+        release_module=importlib.util.module_from_spec(release_spec)
+        release_spec.loader.exec_module(release_module)
+        release_module.restrict_installed_hooks(runtime,original,allowed)
+        mapping_rehearsed=[key for key in mapping_rehearsed if key in allowed]
         os.environ["CIKGULAJU_WEB_NATIVE_RPH_ENABLED"]="1"
         os.environ["CIKGULAJU_AUTHORITATIVE_API_TOKEN"]=AUTH
         app=Flask("private_math_legacy_audit")
@@ -300,7 +311,9 @@ def main():
         for unit in catalog:
             for lesson,group in bridge_module._available_groups(source,unit,a.year,"MATH").items():
                 choices.append((unit["value"],lesson,group))
-        assert choices and len({(u,l) for u,l,_ in choices})==len(choices)
+        assert len(choices)==111 and len({(u,l) for u,l,_ in choices})==len(choices)
+        choices=[(u,l,g) for u,l,g in choices if l in allowed]
+        assert {l for _,l,_ in choices}==allowed
         (a.output/"telegram").mkdir(exist_ok=True)
         for lesson in mapping_rehearsed:
             check_telegram_selection(runtime,a.year,lesson,original_source,candidate,candidate_path.parents[1],a.output)
@@ -449,5 +462,5 @@ def main():
             print(row["lesson_id"],row["issues"],flush=True)
             fields=row.get("source_fields",{})
             print("SOURCE_REVIEW",row["lesson_id"],json.dumps({k:fields.get(k,"") for k in ("STANDARD KANDUNGAN","STANDARD PEMBELAJARAN","OBJEKTIF PEMBELAJARAN","KRITERIA KEJAYAAN")},ensure_ascii=False),flush=True)
-    assert len(rows)==111 and set(revisions)==applied and all(not r["issues"] for r in rows),"Review defects; no production mutation"
+    assert len(rows)==a.batch_size and (set(revisions)&allowed)==applied and all(not r["issues"] for r in rows),"Review defects; no production mutation"
 if __name__=="__main__": main()

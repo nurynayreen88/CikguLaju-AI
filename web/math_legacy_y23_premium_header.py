@@ -1,7 +1,7 @@
 """Preserve wider left subject box and the complete right teacher box, including Hari."""
 from io import BytesIO
 
-def emphasize_word_header(data):
+def emphasize_word_header(data, *, single_table=False):
     """Keep the existing premium four-box template; normalize typography only."""
     from docx import Document
     from docx.shared import Pt
@@ -57,6 +57,8 @@ def emphasize_word_header(data):
         child.getparent().remove(child)
     assert original==tuple(c.text for t in doc.tables for row in t.rows for c in row.cells)
     apply_final_layout(doc)
+    if single_table:
+        apply_single_table(doc)
     out=BytesIO(); doc.save(out)
     return out.getvalue()
 
@@ -143,6 +145,82 @@ def apply_final_layout(doc):
     # is a separate pending integration.
     return doc
 
+
+def apply_single_table(doc):
+    """Strict single-table layout; preserve all body content and teacher values."""
+    from copy import deepcopy
+    from docx.shared import Cm, Pt
+    from docx.oxml.ns import qn
+    from docx.oxml import OxmlElement
+    from docx.enum.table import WD_TABLE_ALIGNMENT
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    if len(doc.tables)!=4:
+        raise ValueError('Expected reviewed four-table source')
+    header, standards, activities, footer = doc.tables
+    if len(header.rows)!=1 or len(activities.rows)!=4:
+        raise ValueError('Unexpected source rows')
+    left,right=header.rows[0].cells
+    if [p.text.split('\t',1)[0] for p in left.paragraphs]!=['Mata Pelajaran','Tahun/Tingkatan','Tajuk']:
+        raise ValueError('Unexpected source identity')
+    if [p.text.split('\t',1)[0] for p in right.paragraphs]!=['Kelas','Tarikh','Hari','Masa','Bilangan Murid']:
+        raise ValueError('Unexpected teacher fields')
+    if [r.cells[0].text for r in activities.rows]!=['Fasa','Set Induksi','Aktiviti Utama','Penutup']:
+        raise ValueError('Unexpected phases')
+    if any(r.cells[2].text.strip() for r in activities.rows[1:]):
+        raise ValueError('Nonempty remarks must not be dropped')
+    if [r.cells[0].text for r in footer.rows]!=['Pemulihan / Pengayaan','Refleksi']:
+        raise ValueError('Unexpected footer')
+    identity=[p.text.split('\t',1)[1] for p in left.paragraphs]
+    profile=[p.text for p in right.paragraphs]
+    data=[(r.cells[0],r.cells[1]) for r in standards.rows]+[(r.cells[0],r.cells[1]) for r in activities.rows[1:]]+[(r.cells[0],r.cells[1]) for r in footer.rows]
+    expected=[(a.text,b.text) for a,b in data]
+    table=doc.add_table(rows=2+len(data),cols=3)
+    table.style=standards.style; table.autofit=False; table.alignment=WD_TABLE_ALIGNMENT.CENTER
+    for i,w in enumerate([5.30,4.075,9.375]):
+        table.columns[i].width=Cm(w)
+        for row in table.rows:row.cells[i].width=Cm(w)
+    oldpr=standards._tbl.tblPr
+    for tag in ('tblBorders','tblCellMar'):
+        el=oldpr.find(qn('w:'+tag))
+        if el is not None:table._tbl.tblPr.append(deepcopy(el))
+    pr=table._tbl.tblPr
+    for el in pr.xpath('./w:tblBorders'):pr.remove(el)
+    borders=OxmlElement('w:tblBorders')
+    for edge in ('top','left','bottom','right','insideH','insideV'):
+        el=OxmlElement('w:'+edge);el.set(qn('w:val'),'single');el.set(qn('w:sz'),'4');el.set(qn('w:color'),'A5A1B5');borders.append(el)
+    pr.append(borders)
+    def copy_paras(dest,src):
+        for p in dest.paragraphs:dest._tc.remove(p._p)
+        for p in src.paragraphs:dest._tc.append(deepcopy(p._p))
+        shade=src._tc.xpath('./w:tcPr/w:shd')
+        if shade:dest._tc.get_or_add_tcPr().append(deepcopy(shade[0]))
+    def text(cell,value,bold=False,size=9):
+        cell.text='';p=cell.paragraphs[0];p.paragraph_format.space_before=Pt(2);p.paragraph_format.space_after=Pt(2);r=p.add_run(value);r.bold=bold;r.font.name='Arial';r.font.size=Pt(size)
+    a=table.cell(0,0).merge(table.cell(0,1));b=table.cell(0,2)
+    copy_paras(a,right);copy_paras(b,left)
+    for p in b.paragraphs[2:]:b._tc.remove(p._p)
+    for p in b.paragraphs:
+        for run in p.runs:run.font.size=Pt(11)
+    for p in a.paragraphs:
+        for run in p.runs:run.font.size=Pt(9)
+    text(table.cell(1,0),'Tajuk',True)
+    topic=table.cell(1,1).merge(table.cell(1,2));text(topic,identity[2])
+    shade=standards.rows[0].cells[0]._tc.xpath('./w:tcPr/w:shd')
+    if shade:table.cell(1,0)._tc.get_or_add_tcPr().append(deepcopy(shade[0]))
+    for i,(src_a,src_b) in enumerate(data,2):
+        a=table.cell(i,0);b=table.cell(i,1).merge(table.cell(i,2));copy_paras(a,src_a);copy_paras(b,src_b)
+        if (a.text,b.text)!=expected[i-2]:raise ValueError('Body text changed')
+        if a.text=='Pemulihan / Pengayaan':
+            for c in (a,b):c.paragraphs[0].paragraph_format.space_before=Pt(6)
+    if table.cell(0,0).text.split('\n')!=profile or [p.text.split('\t',1)[1] for p in table.cell(0,2).paragraphs]!=identity[:2] or topic.text!=identity[2]:
+        raise ValueError('Teacher or topic text changed')
+    header._tbl.addprevious(table._tbl)
+    for t in (header,standards,activities,footer):t._tbl.getparent().remove(t._tbl)
+    for p in list(doc.paragraphs):
+        if not p.text.strip():p._p.getparent().remove(p._p)
+        elif p.text.casefold()=='rancangan pengajaran harian':p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    return doc
+
 def word_to_pdf(path):
     """Convert the exact approved Word document; never recreate PDF content."""
     import shutil
@@ -192,7 +270,7 @@ def word_to_pdf(path):
             tmp.unlink(missing_ok=True)
     return str(target)
 
-def install_private_header(runtime, *, private_qa=False, prepare_input=None):
+def install_private_header(runtime, *, private_qa=False, prepare_input=None, single_table_ids=()):
     """Explicit staging-only install, with exact target guard and rollback."""
     if private_qa is not True:
         raise ValueError("Private QA only")
@@ -213,7 +291,7 @@ def install_private_header(runtime, *, private_qa=False, prepare_input=None):
             result=original(state,ai_text,cid)
             path=Path(result)
             try:
-                updated=transform(path.read_bytes())
+                updated=(transform(path.read_bytes(), single_table=True) if key in single_table_ids else transform(path.read_bytes()))
                 # Atomic replace within the same temporary directory.
                 tmp=path.with_name(path.name+".header_qa_tmp")
                 try:
