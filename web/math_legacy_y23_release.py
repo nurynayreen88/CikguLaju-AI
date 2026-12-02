@@ -48,6 +48,7 @@ def reviewed_manifest(root, env):
         "tools/audit_math_legacy_y23_20261130.py",
         "web/math_legacy_y23_candidate_runtime.py",
         "web/math_legacy_y23_premium_header.py",
+        "web/rpt_word_master_remote.py",
         "web/telegram_verified_sequence_rph_bridge.py",
     }
     if set(blobs)!=expected_paths:
@@ -55,6 +56,7 @@ def reviewed_manifest(root, env):
     for name,expected in blobs.items():
         if not (name.startswith("audits/math_legacy_") or name in {
             "web/math_legacy_y23_candidate_runtime.py","web/math_legacy_y23_premium_header.py",
+            "web/rpt_word_master_remote.py",
             "tools/audit_math_legacy_y23_20261130.py","web/telegram_verified_sequence_rph_bridge.py"}):
             raise ValueError("Unexpected Math legacy release path")
         candidate=(root/name).resolve()
