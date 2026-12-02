@@ -1,0 +1,22 @@
+name: KP2027 Moral Y1 release guard
+on:
+  pull_request:
+    paths:
+      - 'web/kp2027_moral_y1_rph_web.py'
+      - 'tests/test_kp2027_moral_y1_rph_pilot.py'
+      - 'web_v1_static_preview/index.html'
+      - '.github/workflows/kp2027-moral-y1-release.yml'
+permissions:
+  contents: read
+jobs:
+  release-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_kp2027_moral_y1_rph_pilot.py
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
