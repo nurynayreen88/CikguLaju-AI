@@ -2,7 +2,7 @@ name: Math mainstream SK Year 3 ordinary RPH native QA
 on:
   push:
     branches: [staging/math-sk-legacy-y23-native-release-20261201]
-    paths: ['.github/workflows/math-legacy-y23-audit.yml']
+    paths: ['.github/workflows/math-legacy-y23-audit.yml', 'web/math_legacy_y23_premium_header.py', 'tools/audit_math_legacy_y23_20261130.py']
   pull_request:
     paths:
       - 'tools/audit_math_legacy_y23_20261130.py'

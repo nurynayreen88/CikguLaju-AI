@@ -20,7 +20,7 @@ def inspect(data,fmt):
         return " ".join(p.get_text() for p in pdf),len(pdf) == 1 and all(abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2 for p in pdf)
 
 def premium_header_ok(data,fmt):
-    """Check wider left subject, emphasized subject/year, ordered right fields and date-derived day."""
+    """Check wider left subject, regular subject/year, ordered right fields and date-derived day."""
     if fmt=="word":
         doc=Document(BytesIO(data))
         table=doc.tables[0]
@@ -32,7 +32,7 @@ def premium_header_ok(data,fmt):
                 and "\nTajuk\t" in left.text
                 and [p.text.split("\t",1)[0] for p in right.paragraphs]==["Kelas","Tarikh","Hari","Masa","Bilangan Murid"]
                 and "\nHari\tIsnin" in right.text
-                and all(p.runs[2].bold and p.runs[2].font.size.pt>=11 for p in left.paragraphs[:2]))
+                and all(p.runs[2].bold is False and p.runs[2].font.size.pt>=11 for p in left.paragraphs[:2]))
     with fitz.open(stream=data,filetype="pdf") as pdf:
         if len(pdf)!=1:
             return False
@@ -54,7 +54,7 @@ def premium_header_ok(data,fmt):
         spans=[s for block in page.get_text("dict")["blocks"] for line in block.get("lines",[]) for s in line["spans"]]
         title_spans=[s for s in spans if s["text"]=="Matematik" and s["bbox"][0]<first[0].x0]
         year_spans=[s for s in spans if s["text"] in ("Tahun 2","Tahun 3") and s["bbox"][0]<first[0].x0]
-        return all(any(s["size"]>=9.9 and (s["flags"]&16) for s in matches) for matches in (title_spans,year_spans))
+        return all(any(s["size"]>=9.9 and not (s["flags"]&16) for s in matches) for matches in (title_spans,year_spans))
 
 EXPECTED_SK={
     "MT2-PDP-003":"1.2 Menulis nombor",

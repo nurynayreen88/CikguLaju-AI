@@ -14,7 +14,7 @@ def emphasize_word_header(data):
     for p,size in zip(left.paragraphs[:2],(12,11)):
         assert len(p.runs)==3
         assert p.runs[0].text in ('Mata Pelajaran','Tahun/Tingkatan')
-        p.runs[2].bold=True
+        p.runs[2].bold=False
         p.runs[2].font.size=Pt(size)
     reflection=[row for table in doc.tables for row in table.rows
                 if row.cells[0].text.strip().casefold()=="refleksi"]
@@ -28,7 +28,7 @@ def emphasize_word_header(data):
 
 def emphasize_pdf_header(data):
     from pypdf import PdfReader,PdfWriter
-    from pypdf.generic import FloatObject,NameObject
+    from pypdf.generic import FloatObject
     reader=PdfReader(BytesIO(data)); assert len(reader.pages)==1
     writer=PdfWriter(clone_from=reader)
     page=writer.pages[0]; stream=page.get_contents(); ops=stream.operations
@@ -46,9 +46,6 @@ def emphasize_pdf_header(data):
         font=max(i for i in range(start+1,j) if ops[i][1]==b'Tf')
         assert str(ops[font][0][0])=='/F1'
         assert float(ops[font][0][1])<size
-        # F2 is the native Helvetica-Bold font already used in labels.
-        assert str(page['/Resources']['/Font']['/F2'].get_object()['/BaseFont'])=='/Helvetica-Bold'
-        ops[font][0][0]=NameObject('/F2')
         ops[font][0][1]=FloatObject(size)
     # Reflow ONLY the existing reflection text block inside its existing row.
     # Preserve the words and table geometry.
