@@ -84,8 +84,8 @@ def reviewed_manifest(root, env):
     required=tuple(k for k in CONDITIONS if k!="native_authenticated_review" or not startup_review)
     if m.get("expected")!=EXPECTED or any(conditions.get(k) is not True for k in required):
         raise ValueError("Math legacy release conditions incomplete")
-    if startup_review and len(batch_lesson_ids(m))!=10:
-        raise ValueError("Startup review limited to first ten RPH")
+    if startup_review and len(batch_lesson_ids(m)) not in (10,30,50,70,90,110,111):
+        raise ValueError("Startup review requires an ordered approved batch")
     if m.get("combined_evidence",{}).get("status")!="PASS" or m.get("header_evidence",{}).get("status")!="PASS":
         raise ValueError("Math legacy QA evidence incomplete")
     batch_lesson_ids(m)
