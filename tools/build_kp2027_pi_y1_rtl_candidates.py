@@ -20,7 +20,7 @@ def digits(s):
 def load():
     mapping=json.loads((AUDITS/"kp2027_rpt_t1_pendidikan_islam_20261130.json").read_text())
     rows=[]
-    for batch in (1,2):
+    for batch in (1,2,3):
         src=json.loads((AUDITS/f"kp2027_pendidikan_islam_y1_rph_rtl_batch{batch:02d}_20261202.json").read_text())
         if src["ready"] is not False or len(src["records"])!=4:raise ValueError("Invalid private scope")
         rows.extend(src["records"])
@@ -90,8 +90,8 @@ def render(row,path):
 
 def main():
     import argparse,fitz
-    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=8);a=p.parse_args()
-    if not 1<=a.start<=a.end<=8:raise ValueError("Invalid range")
+    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=12);a=p.parse_args()
+    if not 1<=a.start<=a.end<=12:raise ValueError("Invalid range")
     out=a.output.resolve();word=out/"Word";pdf=out/"PDF";preview=out/"Previews"
     for folder in (word,pdf,preview):folder.mkdir(parents=True,exist_ok=True)
     rows=load()[a.start-1:a.end]
