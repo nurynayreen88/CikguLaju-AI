@@ -1035,6 +1035,7 @@ except Exception as _math_legacy_release_error:
 # Explicit synthetic production preflight; no customer release or quota use.
 try:
     from web.math_y2_batch01_preflight import probe as _math_y2_preflight
-    _math_y2_preflight(telegram_runtime)
+    if not MATH_SK_LEGACY_Y2_ACTIVE:
+        _math_y2_preflight(telegram_runtime)
 except Exception as _math_y2_preflight_error:
     print('MATH_Y2_PREFLIGHT_BLOCKED',type(_math_y2_preflight_error).__name__,flush=True)

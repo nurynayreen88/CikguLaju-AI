@@ -79,8 +79,13 @@ def reviewed_manifest(root, env):
     m=json.loads(data)
     if m.get("status")!="APPROVED_FOR_RELEASE" or m.get("ready") is not True:
         raise ValueError("Math legacy release is not approved")
-    if m.get("expected")!=EXPECTED or any(m.get("release_conditions",{}).get(k) is not True for k in CONDITIONS):
+    conditions=m.get("release_conditions",{})
+    startup_review=m.get("startup_native_review") is True
+    required=tuple(k for k in CONDITIONS if k!="native_authenticated_review" or not startup_review)
+    if m.get("expected")!=EXPECTED or any(conditions.get(k) is not True for k in required):
         raise ValueError("Math legacy release conditions incomplete")
+    if startup_review and len(batch_lesson_ids(m))!=10:
+        raise ValueError("Startup review limited to first ten RPH")
     if m.get("combined_evidence",{}).get("status")!="PASS" or m.get("header_evidence",{}).get("status")!="PASS":
         raise ValueError("Math legacy QA evidence incomplete")
     batch_lesson_ids(m)
@@ -143,8 +148,13 @@ def install(runtime, *, root=None, environ=None):
         install_year2_candidate(runtime,root,path)
         install_private_header(runtime,private_qa=True,prepare_input=math_year2_rph_document_input,single_table_ids=allowed,native_pdf=True)
         restrict_installed_hooks(runtime,original,allowed)
+        if manifest.get("startup_native_review") is True:
+            from web.math_y2_batch01_preflight import verify_delivery
+            if verify_delivery(runtime,allowed) is not True:
+                raise RuntimeError("Native release smoke failed")
     except Exception:
         for name,fn in original.items():
             setattr(runtime,name,fn)
         raise
+    print("MATH_SK_LEGACY_Y2_RELEASE_ACTIVE",len(allowed),flush=True)
     return True

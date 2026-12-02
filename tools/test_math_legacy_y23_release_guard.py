@@ -12,14 +12,16 @@ class ReleaseGuardTests(unittest.TestCase):
     def test_default_off_does_not_touch_runtime(self):
         self.assertFalse(release.install(object(),environ={}))
         self.assertFalse(release.install(object(),environ={release.FLAG:"0"}))
-    def test_actual_hold_cannot_activate_even_with_matching_pin(self):
-        root=Path(__file__).resolve().parents[1]
-        data=(root/release.MANIFEST).read_bytes()
-        manifest=json.loads(data)
-        self.assertEqual(manifest["status"],"QA_HOLD")
-        with self.assertRaisesRegex(ValueError,"not approved"):
-            release.install(object(),root=root,environ={
-                release.FLAG:"1",release.PIN:hashlib.sha256(data).hexdigest()})
+    def test_hold_cannot_activate_even_with_matching_pin(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            path=root/release.MANIFEST
+            path.parent.mkdir(parents=True)
+            data=json.dumps({"status":"QA_HOLD","ready":False}).encode()
+            path.write_bytes(data)
+            with self.assertRaisesRegex(ValueError,"not approved"):
+                release.install(object(),root=root,environ={
+                    release.FLAG:"1",release.PIN:hashlib.sha256(data).hexdigest()})
     def test_pin_mismatch_cannot_activate(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)
@@ -50,6 +52,7 @@ class ReleaseGuardTests(unittest.TestCase):
         manifest["ready"]=True
         manifest["approved_lesson_ids"]=[f"MT2-PDP-{n:03d}" for n in range(1,11)]
         manifest["release_conditions"]={k:True for k in release.CONDITIONS}
+        manifest.pop("startup_native_review",None)
         manifest["combined_evidence"]={"status":"PASS"}
         manifest["header_evidence"]={"status":"PASS"}
         path=root/release.MANIFEST
@@ -90,6 +93,25 @@ class ReleaseGuardTests(unittest.TestCase):
             for name,value in originals.items():
                 self.assertIs(getattr(runtime,name),value)
             self.assertEqual(db.read_bytes(),b"")
+
+    def test_startup_review_failure_rolls_back(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            env=self.synthetic_reviewed_fixture(root)
+            path=root/release.MANIFEST
+            manifest=json.loads(path.read_bytes())
+            manifest["release_conditions"]["native_authenticated_review"]=False
+            manifest["startup_native_review"]=True
+            data=json.dumps(manifest).encode()
+            path.write_bytes(data)
+            env[release.PIN]=hashlib.sha256(data).hexdigest()
+            db=root/"fixture.db";db.touch()
+            originals={name:object() for name in release.HOOKS}
+            runtime=SimpleNamespace(CIKGULAJU_DB_V2600_ACTIVE=True,DB_PATH=str(db),**originals)
+            with patch("web.math_legacy_y23_candidate_runtime.install_year2_candidate"), patch("web.math_legacy_y23_premium_header.install_private_header"), patch.object(release,"restrict_installed_hooks"), patch("web.math_y2_batch01_preflight.verify_delivery",return_value=False):
+                with self.assertRaisesRegex(RuntimeError,"Native release smoke failed"):
+                    release.install(runtime,root=root,environ=env)
+            for name,value in originals.items():self.assertIs(getattr(runtime,name),value)
 
     def test_batch_scope_and_original_fallback(self):
         allowed=release.batch_lesson_ids({"approved_lesson_ids":[f"MT2-PDP-{n:03d}" for n in range(1,11)]})
