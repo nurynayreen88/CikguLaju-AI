@@ -28,15 +28,35 @@ def health():
 def convert_route():
     key=os.environ.get("WORD_MASTER_CONVERTER_TOKEN","")
     provided=request.headers.get("Authorization","")
-    if len(key)<48 or not hmac.compare_digest(provided,"Bearer "+key):return jsonify({"error":"unauthorized"}),401
+    math_key=os.environ.get("MATH_WORD_MASTER_CONVERTER_TOKEN","")
+    legacy_ok=len(key)>=48 and hmac.compare_digest(provided,"Bearer "+key)
+    math_ok=len(math_key)>=48 and hmac.compare_digest(provided,"Bearer "+math_key)
+    if not (legacy_ok or math_ok):return jsonify({"error":"unauthorized"}),401
     try:
         expected=int(request.headers.get("X-Expected-Pages","0"))
         if not 1<=expected<=250:raise ValueError("page count")
-        pdf=convert(request.get_data(cache=False),expected)
+        # Independent RPH credential: one-page Word master only.
+        if not legacy_ok and (expected!=1 or (request.content_length or 0)>2*1024*1024):
+            raise ValueError("RPH scope")
+        raw=request.get_data(cache=False)
+        if not legacy_ok and len(raw)>2*1024*1024:raise ValueError("RPH size")
+        pdf=convert(raw,expected)
         return Response(pdf,mimetype="application/pdf",headers={"Cache-Control":"no-store"})
     except (ValueError,OSError,subprocess.SubprocessError,zipfile.BadZipFile):return jsonify({"error":"conversion failed"}),422
 if __name__=="__main__":
     # Synthetic smoke test only; no teacher data.
     doc=Document();doc.add_paragraph("Word master converter self-test");b=BytesIO();doc.save(b)
     assert b"PDF" in convert(b.getvalue(),1)[:8]
+    # Test access separation with synthetic credentials, never live secrets.
+    from unittest.mock import patch
+    with patch.dict(os.environ,{"WORD_MASTER_CONVERTER_TOKEN":"a"*48,"MATH_WORD_MASTER_CONVERTER_TOKEN":"b"*48}):
+        with patch(__name__+".convert",return_value=b"%PDF-test") as writer:
+            c=app.test_client()
+            def check(key,pages):
+                return c.post("/convert",data=b"synthetic",headers={"Authorization":"Bearer "+key,"X-Expected-Pages":str(pages)}).status_code
+            assert check("a"*48,2)==200
+            assert check("b"*48,1)==200
+            assert check("b"*48,2)==422
+            assert check("c"*48,1)==401
+            assert writer.call_count==2
     print("WORD_MASTER_SMOKE_OK")
