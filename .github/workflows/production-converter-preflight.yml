@@ -1,5 +1,9 @@
 name: Production converter serial preflight guard
 on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'qa/serialize-production-converter-probes-20261203'
   pull_request:
     paths:
       - 'tools/run_web_production.py'
