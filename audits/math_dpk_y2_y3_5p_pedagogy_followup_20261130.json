@@ -1,0 +1,71 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Targeted eight-lesson pedagogical revision; original content untouched; no academic approval.",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L092",
+      "phase": "evaluation",
+      "original": "Dengan rujukan 12 cm, anggar hubungan jalur 8 cm, 15 cm dan 19 cm. Terangkan satu pilihan sebelum mengukur.",
+      "revised": "Guru sediakan jalur 8, 15 dan 19 cm tanpa label. Murid banding dengan rujukan 12 cm, catat kurang atau lebih, beri satu alasan dan ukur.",
+      "reason": "Pastikan panjang sebenar tidak diberitahu sebelum anggaran.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L096",
+      "phase": "evaluation",
+      "original": "Anggar bagi bungkusan 300 g, 450 g dan 700 g sebagai lebih ringan atau berat berbanding 500 g; kemudian timbang.",
+      "revised": "Guru sediakan bungkusan 300, 450 dan 700 g tanpa label. Murid angkat dan banding dengan rujukan 500 g, catat anggaran, kemudian timbang.",
+      "reason": "Asingkan anggaran daripada bacaan sebenar.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L097",
+      "phase": "evaluation",
+      "original": "Anggar jisim bungkusan 700 g dan 1300 g berbanding 1 kg, lalu periksa dengan timbangan.",
+      "revised": "Guru sediakan bungkusan 700 dan 1300 g tanpa label. Murid anggar lebih ringan atau berat daripada 1 kg, timbang dan catat kedua-dua bacaan.",
+      "reason": "Kriteria memerlukan hubungan dan bacaan semakan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L102",
+      "phase": "evaluation",
+      "original": "Anggar 350 mL dan 600 mL sebagai kurang atau lebih daripada rujukan 500 mL; semak dengan cawan penyukat.",
+      "revised": "Guru sediakan air 350 dan 600 mL dalam bekas seragam tanpa label. Murid banding dengan 500 mL, catat anggaran, kemudian sukat.",
+      "reason": "Elak memberi nilai sebenar kepada murid.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L103",
+      "phase": "evaluation",
+      "original": "Nyatakan hubungan bekas berisi 240 mL dan 380 mL berbanding rujukan 300 mL, lalu sukat kedua-duanya.",
+      "revised": "Guru sediakan bekas 240 dan 380 mL tanpa label. Murid anggar kurang atau lebih daripada 300 mL, kemudian sukat dan catat kedua-dua bacaan.",
+      "reason": "Dua anggaran dan dua bacaan dinilai.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L105",
+      "phase": "evaluation",
+      "original": "Minta bandingkan bekas berisi 200 mL dan 300 mL dengan sasaran 250 mL; sukat setiap satu.",
+      "revised": "Guru sediakan bekas 200 dan 300 mL tanpa label. Murid anggar hubungan dengan sasaran 250 mL, catat, kemudian sukat setiap bekas.",
+      "reason": "Anggaran dibuat sebelum sukatan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L108",
+      "phase": "engagement",
+      "original": "Papar enam petak sebaris dan bentangan silang.",
+      "revised": "Papar lima petak sebaris dan bentangan enam petak yang berbeza daripada kad PBD; murid kira muka dan ramal kebolehlipatan.",
+      "reason": "Tidak menunjukkan bentangan PBD A/B di set induksi.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L108",
+      "phase": "exploration",
+      "original": "Pasangan gerakkan penanda dua petak ke kanan dan satu ke atas.",
+      "revised": "Pasangan gerakkan penanda tiga petak ke kanan dan satu ke bawah dari titik rujukan.",
+      "reason": "Asingkan kedudukan latihan daripada objek A pada PBD revisi.",
+      "ready": false
+    }
+  ],
+  "ready": false
+}

@@ -1,0 +1,141 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Teacher-prepared representations; no claim of textbook image verification. Original source remains unchanged.",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L004",
+      "original_task": "Beri pasangan 415/451, 720/702, 368/368 dan 999/1000. Minta satu alasan pada pasangan 720/702.",
+      "original_evidence": "Sekurang-kurangnya 3 daripada 4 perbandingan tepat. Untuk 720 dan 702, 2 puluh melebihi 0 puluh.",
+      "revised_task": "Beri pasangan 415/451, 720/702, 368/368 dan 999/1000. Minta satu alasan pada pasangan 720/702.",
+      "revised_evidence": "415 < 451; 720 > 702; 368 = 368; 999 < 1000. Sekurang-kurangnya tiga daripada empat perbandingan tepat; 720 mempunyai 2 puluh, manakala 702 mempunyai 0 puluh.",
+      "reason": "Jawapan asal tidak menyatakan semua simbol perbandingan; tambah kunci lengkap.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L076",
+      "original_task": "Minta murid tunjuk senggatan minit ke-8, ke-15 dan ke-27 pada jam kosong.",
+      "original_evidence": "Penanda berada selepas angka 1, pada angka 3, dan dua senggatan selepas angka 5.",
+      "revised_task": "Minta murid tunjuk senggatan minit ke-8, ke-15 dan ke-27 pada jam kosong.",
+      "revised_evidence": "Senggatan ke-8 ialah tiga senggatan selepas angka 1; ke-15 tepat pada angka 3; ke-27 dua senggatan selepas angka 5.",
+      "reason": "Senggatan ke-8 perlu dinyatakan tiga senggatan selepas angka 1, bukan sekadar selepas angka 1.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L087",
+      "original_task": "Minta murid pilih alat dan unit untuk ketinggian pintu, panjang pemadam dan panjang meja kelas.",
+      "original_evidence": "Pintu dan meja sesuai dengan pita ukur, pemadam dengan pembaris. Terima cm atau m bagi meja dengan alasan yang munasabah.",
+      "revised_task": "Minta murid pilih alat dan unit untuk ketinggian pintu, panjang pemadam dan panjang meja kelas.",
+      "revised_evidence": "Pintu: pita ukur, m; pemadam: pembaris, cm; meja: pita ukur, cm atau m dengan alasan munasabah. Terima alat alternatif yang praktikal dan tepat.",
+      "reason": "Nyatakan unit bagi pintu (m), pemadam (cm) dan meja (cm atau m dengan alasan).",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L108",
+      "original_task": "Berikan dua bentangan tersebut tanpa label. Murid pilih bentangan kubus, lipat dan kenal pasti petak yang menjadi penutup.",
+      "original_evidence": "Bentangan dengan empat sebaris serta satu di atas dan satu di bawah petak kedua boleh menjadi kubus.",
+      "revised_task": "Sediakan A: empat petak sebaris (1–4), satu di atas petak 2 (5) dan satu di bawah petak 2 (6). B: enam petak sebaris. Pilih dan lipat bentangan kubus. Jika petak 2 menjadi dasar, tunjuk muka bertentangan.",
+      "revised_evidence": "A sah, B tidak sah. Dengan petak 2 sebagai dasar, petak 4 ialah muka penutup. Murid membuktikan melalui lipatan.",
+      "reason": "Nyatakan dua bentangan secara eksplisit dan pilih muka dasar sebelum menentukan penutup.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L115",
+      "original_task": "Minta kenal pasti paksi kategori, bilangan hijau dan kategori dengan palang tertinggi. Tunjuk senggatan yang digunakan.",
+      "original_evidence": "Paksi kategori mendatar, hijau 3 dan kuning tertinggi.",
+      "revised_task": "Guru sediakan carta palang menegak: biru 5, hijau 3, kuning 7; skala satu. Murid kenal pasti paksi kategori, bilangan hijau dan palang tertinggi serta tunjuk senggatan.",
+      "revised_evidence": "Paksi mendatar; hijau 3; kuning tertinggi (7).",
+      "reason": "Data carta asal mesti dinyatakan semula pada fasa PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L116",
+      "original_task": "Minta murid baca bilangan badminton, kenal pasti kategori terendah dan nyatakan beza antara bola dengan larian.",
+      "original_evidence": "6, larian dan beza 4.",
+      "revised_task": "Guru sediakan carta palang menegak: bola 8, badminton 6, larian 4; skala satu. Murid baca bilangan badminton, kategori terendah dan beza bola dengan larian.",
+      "revised_evidence": "Badminton 6; larian 4 terendah; 8−4=4.",
+      "reason": "Data carta asal mesti dinyatakan semula pada fasa PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L117",
+      "original_task": "Tanya bilangan botol, kategori paling sedikit dan beza botol dengan kertas. Murid tunjuk dua palang yang dibandingkan.",
+      "original_evidence": "7 botol, kertas paling sedikit dan beza 4.",
+      "revised_task": "Guru sediakan carta palang menegak: tin 4, botol 7, kertas 3; skala satu. Murid baca bilangan botol, kategori paling sedikit dan beza botol dengan kertas; tunjuk dua palang.",
+      "revised_evidence": "Botol 7; kertas 3 paling sedikit; 7−3=4.",
+      "reason": "Data carta asal mesti dinyatakan semula pada fasa PBD.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L035",
+      "original_task": "Baca dan tulis 15/100, 4/100 dan 72/100. Pada satu item, nyatakan digit pada tempat perseratus.",
+      "original_evidence": "0.15, 0.04 dan 0.72. Digit terakhir ialah tempat perseratus.",
+      "revised_task": "Baca dan tulis 15/100, 4/100 dan 72/100. Pada satu item, nyatakan digit pada tempat perseratus.",
+      "revised_evidence": "0.15, 0.04 dan 0.72; digit perseratus masing-masing 5, 4 dan 2. Murid menyatakan digit bagi sekurang-kurangnya satu item.",
+      "reason": "Nyatakan digit perseratus untuk setiap item (5,4,2).",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L100",
+      "original_task": "Namakan tiga model berkedudukan berbeza dan tunjuk salah satu daripada dua tapak bagi setiap model.",
+      "original_evidence": "Nama bergantung pada bentuk tapak yang ditanda, dengan dua muka tapak sepadan.",
+      "revised_task": "Guru sediakan A: prisma dengan tapak segi empat sama; B: prisma dengan tapak segi empat tepat bukan segi empat sama; C: prisma segi tiga. Pusing model tanpa menukar tanda tapak. Murid namakan dan tunjuk satu tapak setiap model.",
+      "revised_evidence": "A prisma segi empat sama; B prisma segi empat tepat; C prisma segi tiga. Dua tapak bagi setiap prisma kongruen dan selari.",
+      "reason": "Model perlu dilabel mengikut tapak yang ditetapkan; bezakan prisma segi empat sama dan segi empat tepat bukan sama.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L104",
+      "original_task": "Cipta dua ulangan pola heksagon–pentagon–pentagon. Kemudian sambung pola tiga jenis kad yang dibekalkan.",
+      "original_evidence": "Dua kumpulan ulangan yang tepat; sambungan mengekalkan susunan pola yang diberikan.",
+      "revised_task": "Bina dua ulangan heksagon–pentagon–pentagon. Sambung pola kad sekata: pentagon–heksagon–oktagon–pentagon–heksagon dengan tiga kad berikutnya.",
+      "revised_evidence": "HPP HPP; sambungan kedua ialah oktagon, pentagon, heksagon.",
+      "reason": "Pola tiga jenis kad kedua perlu disediakan secara eksplisit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L108",
+      "original_task": "Beri grid dengan titik rujukan baharu. Minta tulis kedudukan dua objek menggunakan bilangan langkah dan arah.",
+      "original_evidence": "Terima keterangan tepat bagi kedua-dua arah dan bilangan langkah pada grid.",
+      "revised_task": "Guru sediakan grid 7×7, rujukan di petak tengah. Letak A dua petak ke kanan dan satu ke atas; B satu petak ke kiri dan dua ke bawah. Murid tulis dua kedudukan relatif dari rujukan sama.",
+      "revised_evidence": "A: dua ke kanan, satu ke atas; B: satu ke kiri, dua ke bawah.",
+      "reason": "Grid baharu dan koordinat relatif perlu ditetapkan oleh guru.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L109",
+      "original_task": "Pada grid contoh, nyatakan objek di (4,1), (1,4) dan (2,3). Terangkan arah bagi satu pasangan.",
+      "original_evidence": "Pensel, beg dan buku. Nombor pertama mengufuk.",
+      "revised_task": "Guru sediakan grid asal: buku (2,3), pensel (4,1), beg (1,4). Murid namakan objek di (4,1), (1,4) dan (2,3); terangkan arah bagi satu pasangan.",
+      "revised_evidence": "Pensel, beg, buku; nombor pertama mengufuk, kedua mencancang.",
+      "reason": "Grid asal perlu dinyatakan semula kerana latihan penerokaan menggunakan objek lain.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L114",
+      "original_task": "Tanya kategori paling ramai dan dua kategori sama ramai pada carta dengan membaca petunjuk. Minta jelaskan satu jawapan.",
+      "original_evidence": "Membaca paling ramai; melukis dan bermain sama ramai.",
+      "revised_task": "Guru sediakan carta pai: membaca separuh, melukis suku dan bermain suku, dengan petunjuk. Murid namakan kategori paling ramai dan dua yang sama ramai serta beri satu alasan.",
+      "revised_evidence": "Membaca paling ramai; melukis dan bermain sama ramai kerana dua sektor suku sama besar.",
+      "reason": "Carta pai asal perlu dinyatakan semula.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L115",
+      "original_task": "Padankan sebuah piktograf dengan carta palang dan pai yang menggunakan data sama. Kenal pasti satu carta yang menukar teh daripada 6 kepada 5.",
+      "original_evidence": "Padanan menggunakan 6, 3, 3. Carta 5, 3, 3 tidak sepadan dengan jumlah asal.",
+      "revised_task": "Guru sediakan piktograf 1 simbol=1 respons: teh 6, susu 3, air 3; carta palang dan pai sepadan (separuh, suku, suku), serta carta salah teh 5, susu 3, air 3. Murid padankan dan kesan carta salah.",
+      "revised_evidence": "Carta sepadan 6,3,3 (12 respons); carta salah 5,3,3 (11 respons).",
+      "reason": "Gunakan data asal teh 6, susu 3, air 3; jelaskan carta salah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L116",
+      "original_task": "Namakan kategori paling ramai dan dua kategori sama ramai, kemudian bandingkan merah dan hijau tanpa menukar petunjuk.",
+      "original_evidence": "Merah paling ramai; biru dan hijau sama ramai; merah dua kali bahagian hijau.",
+      "revised_task": "Guru sediakan carta pai dengan petunjuk merah separuh, biru suku dan hijau suku. Murid namakan kategori paling ramai, dua sama ramai dan banding merah dengan hijau.",
+      "revised_evidence": "Merah paling ramai; biru dan hijau sama ramai; merah dua kali bahagian hijau.",
+      "reason": "Carta warna asal perlu dinyatakan semula.",
+      "ready": false
+    }
+  ]
+}

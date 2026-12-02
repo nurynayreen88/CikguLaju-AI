@@ -1,0 +1,654 @@
+{
+  "status": "QA_HOLD",
+  "source_blob": "aa688e749973646c4a07c7430b588019b5657748",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L001",
+      "year": 2,
+      "lesson": 1,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(i)",
+          "text": "Menamakan nombor hingga 1000: Membilang seratus-seratus hingga 1000 serta menulis dalam angka dan perkataan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 2–5, 24–28",
+      "title": "Membilang seratus-seratus hingga 1000",
+      "objective": "Pada akhir PdP, murid dapat membilang seratus-seratus hingga 1000 dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat bacaan atau tulisan nombor tepat.",
+      "phases": {
+        "engagement": "Papar empat blok ratus dan tanya nilai selepas satu blok ditambah.",
+        "exploration": "Pasangan bina 200, 500 dan 800 dengan blok; padankan kad angka.",
+        "explanation": "Guru tunjuk bahawa sepuluh ratus membentuk satu ribu; murid baca 300 dan 800 dalam perkataan.",
+        "elaboration": "Padankan 100, 400 dan 500 dengan tiga kad perkataan; rakan semak.",
+        "evaluation": "Beri empat item: nilai tujuh blok, sebutan 900, angka bagi enam ratus, dan nilai sepuluh blok. Rekod item yang betul."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: 700, sembilan ratus, 600 dan 1000.",
+      "materials": "Kad angka, blok ratus dan kad perkataan",
+      "remedial": "Gunakan blok dan kad 100–500.",
+      "enrichment": "Bina pola menurun seratus-seratus daripada 1000.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L002",
+      "year": 2,
+      "lesson": 2,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.2",
+          "text": "Nilai tempat"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan nilai tempat dan nilai digit bagi sebarang nombor."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 13–15",
+      "title": "Menentukan nilai tempat dan nilai digit",
+      "objective": "Pada akhir PdP, murid dapat menentukan nilai tempat dan nilai digit dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat pasangan nilai tempat dan nilai digit tepat.",
+      "phases": {
+        "engagement": "Papar kad 362 dan 326; murid cari kedudukan digit 6.",
+        "exploration": "Pasangan bina 218 dan 630 pada carta nilai tempat.",
+        "explanation": "Guru pindahkan digit 3 antara lajur ratus dan puluh; murid sebut nilai digit.",
+        "elaboration": "Nyatakan tempat dan nilai digit 2 dalam 247 dan 427; semak dengan blok.",
+        "evaluation": "Gariskan 5 dalam 542, 7 dalam 578, 0 dalam 306 dan 6 dalam 306. Terima satu jawapan hanya jika kedua-dua maklumat tepat."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 pasangan lengkap: ratus/500, puluh/70, puluh/0 dan sa/6.",
+      "materials": "Carta ratus, puluh, sa dan kad digit",
+      "remedial": "Sediakan carta tiga lajur berwarna.",
+      "enrichment": "Bina dua nombor dengan digit 9 bernilai 900 dan 9.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L003",
+      "year": 2,
+      "lesson": 3,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.1(ii)",
+          "text": "Menamakan nombor hingga 1000: Membilang satu-satu dan sepuluh-sepuluh hingga 1000 serta menulis dalam angka dan perkataan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 6–7",
+      "title": "Menulis nombor dalam angka dan perkataan",
+      "objective": "Pada akhir PdP, murid dapat menulis nombor dalam angka dan perkataan dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat penukaran tepat.",
+      "phases": {
+        "engagement": "Angkat kad 305; murid cuba baca tanpa menyebut sifar.",
+        "exploration": "Pasangan padankan 405, 409 dan 560 dengan kad perkataan.",
+        "explanation": "Guru modelkan bacaan 608 dan penulisan empat ratus dua puluh; murid jelaskan sifar.",
+        "elaboration": "Tulis 512 dalam perkataan dan lapan ratus enam dalam angka; tukar papan mini.",
+        "evaluation": "Imbas empat item: 207, 890, tujuh ratus tiga dan sembilan ratus empat puluh. Beri maklum balas tentang ejaan dan kedudukan sifar."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: dua ratus tujuh, lapan ratus sembilan puluh, 703 dan 940.",
+      "materials": "Kad angka, kad perkataan dan papan putih mini",
+      "remedial": "Gunakan kad ratus dan puluh yang boleh dicantum.",
+      "enrichment": "Cipta nombor dengan sifar di tengah dan akhir serta tulis nama.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L004",
+      "year": 2,
+      "lesson": 4,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai dua nombor."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 18–21",
+      "title": "Membandingkan nilai dua nombor",
+      "objective": "Pada akhir PdP, murid dapat membandingkan nilai dua nombor dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat perbandingan tepat dan satu alasan sepadan.",
+      "phases": {
+        "engagement": "Papar 297 dan 302 sebagai jumlah buku; murid pilih lebih banyak.",
+        "exploration": "Pasangan susun 673 dan 638 pada carta tempat; banding digit kiri dahulu.",
+        "explanation": "Guru tunjuk perbandingan 472 dan 478 serta simbol lebih besar, kecil dan sama.",
+        "elaboration": "Banding 508/580, 621/612 dan 434/434; terangkan satu alasan.",
+        "evaluation": "Beri pasangan 415/451, 720/702, 368/368 dan 999/1000. Minta satu alasan pada pasangan 720/702."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 perbandingan tepat. Untuk 720 dan 702, 2 puluh melebihi 0 puluh.",
+      "materials": "Jalur nilai tempat dan kad nombor",
+      "remedial": "Gunakan blok ratus dan puluh.",
+      "enrichment": "Bina pasangan yang hanya berbeza pada tempat sa.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L005",
+      "year": 2,
+      "lesson": 5,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.3",
+          "text": "Melengkapkan nombor mengikut tertib menaik dan menurun."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 22–23, 24–28",
+      "title": "Melengkapkan tertib menaik dan menurun",
+      "objective": "Pada akhir PdP, murid dapat melengkapkan tertib menaik dan menurun dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat nombor hilang tepat.",
+      "phases": {
+        "engagement": "Murid susun kad 200, 300 dan 400 mengikut arah anak panah.",
+        "exploration": "Pasangan isi ruang kosong bagi 240,250,kosong,270 dan 720,710,kosong,690.",
+        "explanation": "Guru tunjuk cara menentukan arah dan sela daripada dua nombor bersebelahan.",
+        "elaboration": "Lengkapkan 120,130,kosong,150 dan 690,kosong,670,660; rakan semak sela.",
+        "evaluation": "Beri empat turutan dengan tempat kosong: 342, 352, __, 372; 810, 800, __, 780; 210, 310, __, 510; 900, __, 700, 600."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 nombor tepat: 362, 790, 410 dan 800. Arah ialah menaik, menurun, menaik dan menurun.",
+      "materials": "Garis nombor, kad arah dan jalur turutan",
+      "remedial": "Gunakan garis nombor berlabel.",
+      "enrichment": "Bina satu pola menaik dan satu menurun dengan sela 100.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L006",
+      "year": 2,
+      "lesson": 6,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.2",
+          "text": "Nilai tempat"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan nilai tempat dan nilai digit bagi sebarang nombor."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 13–15",
+      "title": "Menjelaskan nilai digit apabila terdapat sifar",
+      "objective": "Pada akhir PdP, murid dapat menjelaskan nilai digit apabila terdapat sifar dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat pasangan tempat dan nilai tepat.",
+      "phases": {
+        "engagement": "Banding 409 dengan 490; murid kenal pasti tempat sifar.",
+        "exploration": "Pasangan bina 205 dan 250 menggunakan blok pada carta tiga lajur.",
+        "explanation": "Guru terangkan sifar sebagai pemegang tempat; murid nyatakan nilai digit 2 dan 5.",
+        "elaboration": "Banding 306 dan 360; tulis nilai tempat dan digit 3 serta 6.",
+        "evaluation": "Beri empat digit sasaran: 7 dalam 704, 0 tengah dalam 704, 4 dalam 740 dan 0 akhir dalam 740. Semak pasangan tempat dan nilai."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 pasangan lengkap: ratus/700, puluh/0, puluh/40 dan sa/0.",
+      "materials": "Blok ratus dan sa serta carta tempat berjalur",
+      "remedial": "Carta ratus-puluh-sa dengan ruang kosong yang jelas.",
+      "enrichment": "Cipta tiga nombor menggunakan 0, 2 dan 5; terangkan nilai digit.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L007",
+      "year": 2,
+      "lesson": 7,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.2",
+          "text": "Nilai tempat"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan nilai tempat dan nilai digit bagi sebarang nombor."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 16–17",
+      "title": "Mencerakinkan nombor mengikut tempat dan nilai",
+      "objective": "Pada akhir PdP, murid dapat mencerakinkan nombor mengikut tempat dan nilai dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat cerakinan tepat.",
+      "phases": {
+        "engagement": "Papar 482 sebagai tiga kumpulan blok; murid sebut bahagiannya.",
+        "exploration": "Pasangan cerakinkan 351 kepada ratus, puluh dan sa menggunakan kad.",
+        "explanation": "Guru tunjuk 482 = 400 + 80 + 2 dan contoh 609 = 600 + 9.",
+        "elaboration": "Cerakinkan 724 mengikut tempat dan 906 mengikut nilai; bina semula 500+20+8.",
+        "evaluation": "Minta cerakin tempat bagi 653 dan 280, serta cerakin nilai bagi 807 dan 540."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 cerakinan tepat: 6 ratus + 5 puluh + 3 sa; 2 ratus + 8 puluh; 800 + 7; 500 + 40.",
+      "materials": "Carta tempat, blok asas sepuluh dan kad cerakinan",
+      "remedial": "Beri carta dan kad nilai yang boleh disusun.",
+      "enrichment": "Bina nombor daripada dua cerakinan yang setara.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L008",
+      "year": 2,
+      "lesson": 8,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.4",
+          "text": "Menganggar"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.4.1",
+          "text": "Memberi anggaran bilangan objek yang munasabah."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 29–31",
+      "title": "Menganggar kuantiti dengan set rujukan",
+      "objective": "Pada akhir PdP, murid dapat menganggar kuantiti dengan set rujukan dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat pengelasan anggaran tepat.",
+      "phases": {
+        "engagement": "Papar bekas rujukan 100 pembilang; murid ramal isi bekas lebih rendah.",
+        "exploration": "Pasangan banding dua bekas seragam dengan isi sekitar separuh dan lebih penuh.",
+        "explanation": "Guru terangkan anggaran kurang atau lebih daripada 100 berdasarkan saiz objek sama; semak kiraan.",
+        "elaboration": "Anggar dua bekas contoh 60 dan 110 sebelum guru dedahkan kiraan sebenar.",
+        "evaluation": "Sediakan empat set telah dikira guru, dengan 70, 120, 85 dan 145 objek. Minta murid anggar hubungan bagi setiap satu dahulu, kemudian dedahkan bilangan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 anggaran tepat: kurang, lebih, kurang dan lebih daripada 100.",
+      "materials": "Bekas lutsinar seragam dan set pembilang yang sudah diperiksa guru",
+      "remedial": "Gunakan bekas lutsinar dengan perbezaan isi ketara.",
+      "enrichment": "Pilih set yang paling hampir dengan 100 dan jelaskan sebab.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L009",
+      "year": 2,
+      "lesson": 9,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.5",
+          "text": "Membundarkan nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.5.1",
+          "text": "Membundarkan nombor bulat hingga puluh dan ratus terdekat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 32–34",
+      "title": "Membundarkan nombor kepada puluh dan ratus terdekat",
+      "objective": "Pada akhir PdP, murid dapat membundarkan nombor kepada puluh dan ratus terdekat dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat pembundaran tepat dan satu lakaran sepadan.",
+      "phases": {
+        "engagement": "Letakkan 346 pada garis 340–350; murid cari hujung terdekat.",
+        "exploration": "Pasangan tandakan 346 pada garis 300–400 dan titik tengah 350.",
+        "explanation": "Guru bezakan pembundaran puluh dan ratus, termasuk nombor tepat di tengah.",
+        "elaboration": "Bundarkan 185 kepada puluh dan 438 kepada ratus; lakar titik tengah.",
+        "evaluation": "Beri 274 ke puluh, 659 ke puluh, 327 ke ratus dan 687 ke ratus. Minta satu lakaran garis nombor yang lengkap."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: 270, 660, 300 dan 700. Satu garis nombor menunjukkan nombor asal dan dua sempadan.",
+      "materials": "Garis nombor, kad puluh/ratus dan papan putih mini",
+      "remedial": "Beri garis nombor dengan sempadan dan titik tengah.",
+      "enrichment": "Cari nombor asal yang boleh dibundarkan kepada 500.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L010",
+      "year": 2,
+      "lesson": 10,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.3",
+          "text": "Pola nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.3.1",
+          "text": "Menyebut sebarang pola nombor satu-satu hingga sepuluh-sepuluh dan seratus-seratus."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 36–39",
+      "title": "Menyebut pola nombor menaik",
+      "objective": "Pada akhir PdP, murid dapat menyebut pola nombor menaik dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat nombor seterusnya tepat dan satu sela betul.",
+      "phases": {
+        "engagement": "Murid sambung lisan 201,202,203.",
+        "exploration": "Pasangan gerakkan penanda dua-dua dan lima-lima bermula 312 dan 225.",
+        "explanation": "Guru model pola 410,420,430 dan cara menentukan sela melalui beza.",
+        "elaboration": "Sambung 111,113,115 dan 630,640,650; nyatakan sela.",
+        "evaluation": "Baca empat rangkaian: 454, 455, 456; 307, 309, 311; 135, 140, 145; 500, 510, 520. Minta nombor seterusnya dan satu sela."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: 457, 313, 150 dan 530. Nyatakan sela 1, 2, 5 atau 10 bagi item yang sepadan.",
+      "materials": "Kad pola dan jalur garis nombor",
+      "remedial": "Gunakan jalur nombor dengan anak panah.",
+      "enrichment": "Cipta pola lima sebutan yang melintasi 500.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L011",
+      "year": 2,
+      "lesson": 11,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.3",
+          "text": "Pola nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.3.1",
+          "text": "Menyebut sebarang pola nombor satu-satu hingga sepuluh-sepuluh dan seratus-seratus."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 36–39",
+      "title": "Menyebut pola nombor menurun",
+      "objective": "Pada akhir PdP, murid dapat menyebut pola nombor menurun dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat nombor seterusnya tepat dan satu sela betul.",
+      "phases": {
+        "engagement": "Papar 516,514,512; murid tunjuk arah gerakan.",
+        "exploration": "Pasangan gerakkan penanda menurun satu dan lima dari 245 dan 360.",
+        "explanation": "Guru banding sela −2 dan −10 dengan 516,514,512 dan 900,890,880.",
+        "elaboration": "Sambung 345,340,335 serta 560,550,540; sebut sela.",
+        "evaluation": "Berikan 410,409,408; 730,728,726; 305,300,295; 670,660,650. Minta satu nombor tambahan bagi setiap pola."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: 407, 724, 290 dan 640. Nyatakan sela 1, 2, 5 atau 10 bagi item yang sepadan.",
+      "materials": "Kad pola, garis nombor dan penanda langkah",
+      "remedial": "Beri garis nombor dengan lompatan berwarna.",
+      "enrichment": "Cipta pola menurun yang melintasi 300.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L012",
+      "year": 2,
+      "lesson": 12,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.3",
+          "text": "Pola nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.3.2",
+          "text": "Melengkapkan pelbagai pola nombor yang mudah."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 36–39",
+      "title": "Melengkapkan pola nombor mudah",
+      "objective": "Pada akhir PdP, murid dapat melengkapkan pola nombor mudah dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat nombor hilang tepat.",
+      "phases": {
+        "engagement": "Tunjuk kad 720,kosong,700,690; murid teka sela.",
+        "exploration": "Pasangan susun kad 405,407,kosong,411 dan uji jiran kedua-dua sisi.",
+        "explanation": "Guru tunjuk semakan sela menggunakan dua nombor diketahui.",
+        "elaboration": "Isi 315,320,kosong,330 dan 680,kosong,660,650.",
+        "evaluation": "Beri empat pola: 700,701,__,703; 442,__,438,436; 615,620,__,630; 920,__,900,890."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 nombor tepat: 702, 440, 625 dan 910.",
+      "materials": "Kad nombor dan jalur pola berlubang",
+      "remedial": "Berikan jalur pola dengan satu lompatan lengkap.",
+      "enrichment": "Cipta pola dua ruang kosong tidak bersebelahan.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L013",
+      "year": 2,
+      "lesson": 13,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai dua nombor."
+        },
+        {
+          "code": "1.1.3",
+          "text": "Melengkapkan nombor mengikut tertib menaik dan menurun."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 18–23",
+      "title": "Menggunakan perbandingan dalam situasi harian",
+      "objective": "Pada akhir PdP, murid dapat menggunakan perbandingan dalam situasi harian dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat pilihan tepat.",
+      "phases": {
+        "engagement": "Papar kad kutipan 602 dan 620; murid pilih yang lebih besar.",
+        "exploration": "Pasangan susun 602,620,632 pada carta nilai tempat.",
+        "explanation": "Guru modelkan perbandingan dari ratus hingga sa dan arah pola.",
+        "elaboration": "Pilih lebih besar 354/345; lengkapkan 560,kosong,580 daripada dua pilihan.",
+        "evaluation": "Minta pilih nombor lebih besar bagi 420/402 dan 537/573. Lengkapkan 302, __, 322 dengan 312 atau 332, serta 875, __, 855 dengan 845 atau 865."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: 420, 573, 312 dan 865, menggunakan pilihan yang diberi.",
+      "materials": "Kad jumlah buku dan carta nilai tempat",
+      "remedial": "Guna kad dua digit dahulu sebelum tiga digit.",
+      "enrichment": "Cipta tiga jumlah kutipan dan susun menurun.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L014",
+      "year": 2,
+      "lesson": 14,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "1.1",
+          "text": "Nilai nombor"
+        }
+      ],
+      "sp": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai dua nombor."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 18–21",
+      "title": "Membandingkan dua nombor dalam situasi berlabel",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua nombor dalam situasi berlabel dengan memenuhi kriteria kejayaan.",
+      "criteria": "Sekurang-kurangnya tiga daripada empat pilihan tepat dan satu alasan betul.",
+      "phases": {
+        "engagement": "Papar dua kad kutipan 604 dan 640; murid ramal yang lebih besar.",
+        "exploration": "Pasangan susun 479 dan 487 pada carta nilai tempat.",
+        "explanation": "Guru tunjuk perbandingan dari ratus ke sa; murid jelaskan digit pertama berbeza.",
+        "elaboration": "Banding 526/562 dan 819/891; nyatakan sebab satu pilihan.",
+        "evaluation": "Beri empat pasangan tulis: 312/321, 705/750, 988/989 dan 960/906. Minta satu sebab untuk item kedua."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid jelaskan satu strategi yang digunakan; guru semak satu kesilapan dan tetapkan tindakan susulan.",
+      "teacher_evidence": "Sekurang-kurangnya 3 daripada 4 tepat: 321, 750, 989 dan 960. Untuk 750 dan 705, 5 puluh melebihi 0 puluh.",
+      "materials": "Kad jumlah kutipan kelas dan carta nilai tempat",
+      "remedial": "Guna carta ratus, puluh, sa.",
+      "enrichment": "Bina dua nombor menggunakan digit sama dan bandingkan.",
+      "pak21": "Think-Pair-Share / semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    }
+  ]
+}

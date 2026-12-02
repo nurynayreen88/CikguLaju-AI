@@ -1,0 +1,1218 @@
+{
+  "status": "QA_HOLD",
+  "source_blob": "aa688e749973646c4a07c7430b588019b5657748",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L092",
+      "year": 2,
+      "lesson": 92,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menganggar panjang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 59–60",
+      "title": "Membuat anggaran relatif menggunakan sentimeter",
+      "objective": "Pada akhir PdP, murid dapat membuat anggaran relatif menggunakan sentimeter mengikut kriteria kejayaan.",
+      "criteria": "Tiga anggaran hubungan tepat dan satu alasan sejajar pangkal.",
+      "phases": {
+        "engagement": "Papar jalur rujukan 12 cm dan satu jalur tanpa label.",
+        "exploration": "Pasangan sejajarkan pangkal jalur contoh 9 cm dan 16 cm dengan rujukan.",
+        "explanation": "Guru bezakan anggaran visual daripada ukuran sebenar; tunjuk bacaan bermula sifar.",
+        "elaboration": "Anggar jalur 10,14 dan 17 cm berbanding rujukan, kemudian ukur.",
+        "evaluation": "Dengan rujukan 12 cm, anggar hubungan jalur 8 cm, 15 cm dan 19 cm. Terangkan satu pilihan sebelum mengukur."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Kurang, lebih dan lebih daripada 12 cm. Tunjuk bagaimana pangkal disejajarkan.",
+      "materials": "Jalur terukur, pembaris",
+      "remedial": "Banding dua jalur dengan beza panjang ketara.",
+      "enrichment": "Cari objek paling hampir kepada 12 cm.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L093",
+      "year": 2,
+      "lesson": 93,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.1",
+          "text": "Mengenal unit jisim."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 61–62",
+      "title": "Memilih gram atau kilogram",
+      "objective": "Pada akhir PdP, murid dapat memilih gram atau kilogram mengikut kriteria kejayaan.",
+      "criteria": "Tiga pilihan unit sesuai serta dua nama penuh tepat.",
+      "phases": {
+        "engagement": "Papar pensel dan bungkusan rujukan 1 kg.",
+        "exploration": "Pasangan angkat objek ringan dan berat, kemudian padankan kad g atau kg.",
+        "explanation": "Guru terangkan gram untuk jisim kecil dan kilogram bagi jisim lebih besar; murid baca nama unit.",
+        "elaboration": "Pilih unit bagi pemadam, sebiji tembikai dan sebotol air besar; bincang pilihan munasabah.",
+        "evaluation": "Pilih g atau kg untuk sebatang pensel, sekampit beras dan sebuah beg sekolah. Sebut nama kedua-dua unit."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "g, kg dan kg dalam konteks objek biasa; gram dan kilogram.",
+      "materials": "Penimbang, pemberat rujukan, kad unit",
+      "remedial": "Banding dua objek yang sangat berbeza jisim.",
+      "enrichment": "Beri dua unit yang mungkin sesuai bagi satu objek dan alasan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L094",
+      "year": 2,
+      "lesson": 94,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.2",
+          "text": "Menimbang objek."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 63–64",
+      "title": "Menimbang objek dan membaca skala",
+      "objective": "Pada akhir PdP, murid dapat menimbang objek dan membaca skala mengikut kriteria kejayaan.",
+      "criteria": "Dua bacaan dalam gram tepat mengikut ketepatan alat.",
+      "phases": {
+        "engagement": "Papar penimbang kosong dan minta murid semak sifar.",
+        "exploration": "Pasangan letak bungkusan contoh 250 g di tengah penimbang dan baca skala.",
+        "explanation": "Guru tunjuk tanda senggatan serta cara mengelak bacaan ketika penimbang belum stabil.",
+        "elaboration": "Timbang bungkusan latihan 100 g dan 300 g tanpa melihat label; semak selepas catat.",
+        "evaluation": "Sediakan bungkusan berlabel pada bahagian bawah dengan 200 g dan 350 g. Murid timbang tanpa melihat label."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "200 g dan 350 g pada skala yang sesuai; terima penyimpangan alat yang dijelaskan.",
+      "materials": "Penimbang, bungkusan berjisim diketahui",
+      "remedial": "Gunakan penimbang dengan senggatan besar dan jelas.",
+      "enrichment": "Banding bacaan dua penimbang dan jelaskan beza kecil.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L095",
+      "year": 2,
+      "lesson": 95,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.2",
+          "text": "Menimbang objek."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 63–64",
+      "title": "Merekod bacaan penimbang dalam gram",
+      "objective": "Pada akhir PdP, murid dapat merekod bacaan penimbang dalam gram mengikut kriteria kejayaan.",
+      "criteria": "Dua bacaan jisim dan unit tepat.",
+      "phases": {
+        "engagement": "Papar skala penimbang dengan sela 50 g.",
+        "exploration": "Pasangan tentukan nilai setiap senggatan dan baca contoh 300 g.",
+        "explanation": "Guru tunjuk semakan sifar selepas objek dialih; murid sebut unit g.",
+        "elaboration": "Timbang bungkusan latihan 250 g dan 450 g; rekod bacaan.",
+        "evaluation": "Timbang dua bungkusan disediakan dengan 150 g dan 400 g; periksa sifar sebelum setiap ukuran."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "150 g dan 400 g, dengan unit g.",
+      "materials": "Penimbang, bungkusan terukur",
+      "remedial": "Baca gambar skala yang berlabel penuh.",
+      "enrichment": "Cipta tiga gambar skala untuk dibaca rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L096",
+      "year": 2,
+      "lesson": 96,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menganggar jisim."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 64–65",
+      "title": "Menganggar jisim berbanding bungkusan rujukan",
+      "objective": "Pada akhir PdP, murid dapat menganggar jisim berbanding bungkusan rujukan mengikut kriteria kejayaan.",
+      "criteria": "Tiga perbandingan tepat, anggaran dicatat sebelum ukuran.",
+      "phases": {
+        "engagement": "Papar bungkusan rujukan 500 g tanpa menukar saiz bekas.",
+        "exploration": "Pasangan banding dua bungkusan latihan 400 g dan 650 g melalui angkatan.",
+        "explanation": "Guru jelaskan lebih ringan atau berat sebagai anggaran; timbang untuk menguji.",
+        "elaboration": "Anggar dan timbang bungkusan 250,550 dan 800 g berbanding 500 g.",
+        "evaluation": "Anggar bagi bungkusan 300 g, 450 g dan 700 g sebagai lebih ringan atau berat berbanding 500 g; kemudian timbang."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Lebih ringan, lebih ringan dan lebih berat. Bezakan anggaran awal dengan bacaan sebenar.",
+      "materials": "Bungkusan seragam, penimbang",
+      "remedial": "Banding rujukan dengan objek jauh lebih ringan.",
+      "enrichment": "Susun empat bungkusan mengikut anggaran jisim dan semak.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L097",
+      "year": 2,
+      "lesson": 97,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menganggar jisim."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 64–65",
+      "title": "Menguji anggaran jisim melalui timbangan",
+      "objective": "Pada akhir PdP, murid dapat menguji anggaran jisim melalui timbangan mengikut kriteria kejayaan.",
+      "criteria": "Dua hubungan anggaran dan bacaan semakan tepat.",
+      "phases": {
+        "engagement": "Papar pemberat rujukan 1 kg.",
+        "exploration": "Pasangan banding bungkusan latihan 800 g dan 1 200 g tanpa melihat label.",
+        "explanation": "Guru tunjuk penggunaan penimbang untuk mengesahkan lebih ringan atau berat.",
+        "elaboration": "Anggar bungkusan 600 g dan 1 400 g; timbang dan catat hubungan.",
+        "evaluation": "Anggar jisim bungkusan 700 g dan 1300 g berbanding 1 kg, lalu periksa dengan timbangan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Satu lebih ringan, satu lebih berat; setiap anggaran disokong bacaan.",
+      "materials": "Penimbang, bungkusan terukur",
+      "remedial": "Guna bungkusan yang mempunyai beza besar daripada 1 kg.",
+      "enrichment": "Cari bungkusan paling hampir kepada 1 kg.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L098",
+      "year": 2,
+      "lesson": 98,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.1",
+          "text": "Mengenal unit isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 66–67",
+      "title": "Mengenal liter dan mililiter pada bekas",
+      "objective": "Pada akhir PdP, murid dapat mengenal liter dan mililiter pada bekas mengikut kriteria kejayaan.",
+      "criteria": "Tiga unit dikenal pasti dan dua nama penuh tepat.",
+      "phases": {
+        "engagement": "Papar label 1 L dan 250 mL pada bekas.",
+        "exploration": "Pasangan cari label unit pada beberapa bekas kosong.",
+        "explanation": "Guru sebut nama liter dan mililiter; murid padankan dengan simbol.",
+        "elaboration": "Kelaskan label 3 L,100 mL dan 750 mL; sebut nama unit.",
+        "evaluation": "Kenal pasti unit pada tiga label: 2 L, 150 mL dan 500 mL. Sebut nama penuh kedua-dua unit."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Liter bagi 2 L, mililiter bagi 150 mL dan 500 mL.",
+      "materials": "Bekas kosong, kad label",
+      "remedial": "Padankan satu label L dan satu mL.",
+      "enrichment": "Cipta label untuk dua bekas berbeza saiz.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L099",
+      "year": 2,
+      "lesson": 99,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.1",
+          "text": "Mengenal unit isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 66–67",
+      "title": "Memilih unit bagi isi padu cecair",
+      "objective": "Pada akhir PdP, murid dapat memilih unit bagi isi padu cecair mengikut kriteria kejayaan.",
+      "criteria": "Tiga pilihan unit munasabah dengan nama atau alasan.",
+      "phases": {
+        "engagement": "Papar cawan kecil serta jag air besar.",
+        "exploration": "Pasangan pilih mL atau L bagi sukatan contoh dan jelaskan saiz.",
+        "explanation": "Guru bezakan unit yang praktikal mengikut isi padu yang disukat.",
+        "elaboration": "Pilih unit bagi sudu teh, baldi besar dan botol kecil.",
+        "evaluation": "Pilih mL atau L untuk satu sudu sirap, satu jag besar dan satu cawan kecil; nyatakan nama unit."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "mL, L dan mL, dengan alasan yang mengambil kira saiz sukatan.",
+      "materials": "Kad bekas, jag dan cawan penyukat",
+      "remedial": "Banding dua bekas berbeza saiz ketara.",
+      "enrichment": "Cadangkan dua unit yang boleh digunakan bagi satu bekas dan alasan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L100",
+      "year": 2,
+      "lesson": 100,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyukat isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 68–69",
+      "title": "Menyukat air pada paras mata",
+      "objective": "Pada akhir PdP, murid dapat menyukat air pada paras mata mengikut kriteria kejayaan.",
+      "criteria": "Dua sukatan tepat dan amalan bacaan pada paras mata.",
+      "phases": {
+        "engagement": "Papar cawan penyukat di atas meja rata.",
+        "exploration": "Pasangan tentukan paras mata dan baca contoh air 200 mL.",
+        "explanation": "Guru tunjuk bacaan pada bahagian bawah meniskus air; pastikan bekas tegak.",
+        "elaboration": "Sukat 100 mL dan 300 mL menggunakan air; rakan semak posisi mata.",
+        "evaluation": "Minta sukat 150 mL dan 350 mL dalam bekas bersenggat. Rakan semak kestabilan pandangan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Bacaan pada tanda 150 mL dan 350 mL bagi bekas masing-masing.",
+      "materials": "Cawan penyukat, air, dulang",
+      "remedial": "Gunakan senggatan besar yang jelas.",
+      "enrichment": "Sukat isi padu antara dua senggatan dengan alat sesuai.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L101",
+      "year": 2,
+      "lesson": 101,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyukat isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 68–69",
+      "title": "Merekod dua bacaan isi padu",
+      "objective": "Pada akhir PdP, murid dapat merekod dua bacaan isi padu mengikut kriteria kejayaan.",
+      "criteria": "Dua bacaan isi padu dengan unit tepat.",
+      "phases": {
+        "engagement": "Papar silinder penyukat dengan sela 50 mL.",
+        "exploration": "Pasangan kira sela dari sifar dan tentukan tanda 250 mL.",
+        "explanation": "Guru modelkan bacaan pada permukaan rata dan paras mata.",
+        "elaboration": "Sukat 200 mL dan 400 mL; tulis bacaan dan unit.",
+        "evaluation": "Sukat dan catat 100 mL serta 450 mL menggunakan alat yang sama."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "100 mL dan 450 mL dengan permukaan bekas rata.",
+      "materials": "Silinder penyukat, air, dulang",
+      "remedial": "Sukat satu bacaan pada tanda besar.",
+      "enrichment": "Banding dua alat yang mempunyai sela berlainan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L102",
+      "year": 2,
+      "lesson": 102,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.3",
+          "text": "Menganggar isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 70–71",
+      "title": "Menganggar isi padu menggunakan bekas rujukan",
+      "objective": "Pada akhir PdP, murid dapat menganggar isi padu menggunakan bekas rujukan mengikut kriteria kejayaan.",
+      "criteria": "Dua hubungan anggaran dan semakan sukatan tepat.",
+      "phases": {
+        "engagement": "Papar bekas rujukan 500 mL.",
+        "exploration": "Pasangan banding bekas sama bentuk dengan isi latihan 400 dan 700 mL.",
+        "explanation": "Guru tunjuk anggaran paras air dahulu sebelum menyukat.",
+        "elaboration": "Anggar 300 dan 650 mL berbanding 500 mL; semak dalam jag penyukat.",
+        "evaluation": "Anggar 350 mL dan 600 mL sebagai kurang atau lebih daripada rujukan 500 mL; semak dengan cawan penyukat."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Kurang dan lebih daripada 500 mL. Anggaran dibuat dahulu.",
+      "materials": "Bekas seragam, jag penyukat",
+      "remedial": "Banding bekas hampir kosong dan hampir penuh.",
+      "enrichment": "Susun tiga bekas mengikut isi padu anggaran.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L103",
+      "year": 2,
+      "lesson": 103,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.3",
+          "text": "Menganggar isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 70–71",
+      "title": "Menyemak anggaran isi padu dengan sukatan",
+      "objective": "Pada akhir PdP, murid dapat menyemak anggaran isi padu dengan sukatan mengikut kriteria kejayaan.",
+      "criteria": "Dua hubungan dan dua bacaan semakan tepat.",
+      "phases": {
+        "engagement": "Papar bekas rujukan 300 mL.",
+        "exploration": "Pasangan pilih bekas yang lebih atau kurang penuh daripada rujukan.",
+        "explanation": "Guru tunjuk cara menguji anggaran dengan senggatan penyukat.",
+        "elaboration": "Anggar dan sukat 220 serta 420 mL menggunakan alat berskala sesuai.",
+        "evaluation": "Nyatakan hubungan bekas berisi 240 mL dan 380 mL berbanding rujukan 300 mL, lalu sukat kedua-duanya."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Kurang dan lebih daripada 300 mL; ukuran semakan 240 mL dan 380 mL.",
+      "materials": "Bekas seragam, cawan penyukat",
+      "remedial": "Banding dua paras dengan beza ketara.",
+      "enrichment": "Cari isi padu paling hampir kepada 300 mL.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L104",
+      "year": 2,
+      "lesson": 104,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Mengukur panjang."
+        },
+        {
+          "code": "6.1.3",
+          "text": "Menganggar panjang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 56–60, 72–73",
+      "title": "Menganggar dan mengukur objek dalam situasi harian",
+      "objective": "Pada akhir PdP, murid dapat menganggar dan mengukur objek dalam situasi harian mengikut kriteria kejayaan.",
+      "criteria": "Dua keputusan muat atau tidak serta ukuran yang menyokongnya tepat.",
+      "phases": {
+        "engagement": "Papar bekas panjang 20 cm serta dua jalur latihan.",
+        "exploration": "Pasangan anggar jalur 18 cm dan 26 cm yang boleh dimuatkan tanpa dilipat.",
+        "explanation": "Guru tunjuk ukuran dari sifar dan banding panjang dengan ruang bekas.",
+        "elaboration": "Uji jalur 14 dan 22 cm terhadap bekas 20 cm; catat anggaran serta ukuran.",
+        "evaluation": "Sediakan jalur 16 cm dan 24 cm. Murid anggar jalur yang muat dan ukur kedua-duanya untuk menerangkan keputusan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Jalur 16 cm muat; jalur 24 cm tidak muat. Anggaran disemak dengan bacaan panjang.",
+      "materials": "Bekas 20 cm, jalur, pembaris",
+      "remedial": "Banding satu jalur dengan panjang rujukan.",
+      "enrichment": "Cari panjang maksimum jalur yang boleh dimuatkan lurus.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L105",
+      "year": 2,
+      "lesson": 105,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isi padu cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.2",
+          "text": "Menyukat isi padu cecair."
+        },
+        {
+          "code": "6.3.3",
+          "text": "Menganggar isi padu cecair."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 68–71, 72–75",
+      "title": "Menganggar sukatan minuman dan mengujinya",
+      "objective": "Pada akhir PdP, murid dapat menganggar sukatan minuman dan mengujinya mengikut kriteria kejayaan.",
+      "criteria": "Dua hubungan dan bacaan tepat.",
+      "phases": {
+        "engagement": "Papar sasaran air 250 mL dan bekas seragam.",
+        "exploration": "Pasangan banding bekas latihan 180 dan 320 mL tanpa label.",
+        "explanation": "Guru tunjuk anggaran kurang atau lebih diikuti bacaan senggatan.",
+        "elaboration": "Anggar dan sukat 150 serta 350 mL; banding dengan sasaran.",
+        "evaluation": "Minta bandingkan bekas berisi 200 mL dan 300 mL dengan sasaran 250 mL; sukat setiap satu."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "200 mL kurang dan 300 mL lebih daripada sasaran, dengan bacaan berpandukan senggatan.",
+      "materials": "Cawan penyukat, bekas seragam, air",
+      "remedial": "Gunakan dua paras air yang jauh berbeza.",
+      "enrichment": "Tentukan bekas paling hampir dengan sasaran dan jelaskan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L106",
+      "year": 2,
+      "lesson": 106,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Bentuk tiga dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.1",
+          "text": "Mengenal pasti bentuk tiga dimensi berdasarkan huraian ciri-cirinya."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 78–80",
+      "title": "Membezakan kubus, kuboid dan piramid",
+      "objective": "Pada akhir PdP, murid dapat membezakan kubus, kuboid dan piramid mengikut kriteria kejayaan.",
+      "criteria": "Tiga nama pepejal tepat berdasarkan ciri.",
+      "phases": {
+        "engagement": "Papar kubus, kuboid, piramid, silinder dan kon.",
+        "exploration": "Pasangan pusing model dan jejak muka rata serta permukaan melengkung.",
+        "explanation": "Guru bezakan ciri kubus, piramid tapak segi empat sama dan kon tanpa bergantung pada kedudukan model.",
+        "elaboration": "Kelaskan model kuboid, silinder dan piramid; nyatakan satu ciri setiap model.",
+        "evaluation": "Namakan model beralas segi empat sama yang mempunyai satu puncak, model dengan enam muka segi empat sama, dan model beralas bulat yang mempunyai satu puncak."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Piramid tapak segi empat sama; kubus; kon.",
+      "materials": "Model pepejal, kad ciri",
+      "remedial": "Padankan kubus dan silinder dengan gambar.",
+      "enrichment": "Cari objek sekeliling yang menyerupai tiga pepejal.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L107",
+      "year": 2,
+      "lesson": 107,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Bentuk tiga dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.2",
+          "text": "Mengenal pasti bentuk asas bagi bentuk tiga dimensi."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 80–81",
+      "title": "Mengenal bentuk asas pada permukaan pepejal",
+      "objective": "Pada akhir PdP, murid dapat mengenal bentuk asas pada permukaan pepejal mengikut kriteria kejayaan.",
+      "criteria": "Tiga padanan dan satu bukti tekapan tepat.",
+      "phases": {
+        "engagement": "Papar tapak silinder dan satu muka kubus.",
+        "exploration": "Pasangan tekap permukaan rata pada kertas dan banding sempadan.",
+        "explanation": "Guru padankan bulatan, segi empat sama dan segi empat tepat dengan muka yang sesuai.",
+        "elaboration": "Tekap muka kotak segi empat tepat dan tapak bekas bulat; label hasil.",
+        "evaluation": "Padankan permukaan rata pada model yang disediakan dengan bulatan, segi empat sama atau segi empat tepat. Minta satu bukti melalui tekapan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Silinder beralas bulatan, model kubus menghasilkan segi empat sama dan muka kuboid yang dipilih menghasilkan segi empat tepat.",
+      "materials": "Model pepejal, kertas, pensel",
+      "remedial": "Tekap satu muka kubus dahulu.",
+      "enrichment": "Cari dua pepejal berlainan yang mempunyai bentuk muka sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L108",
+      "year": 2,
+      "lesson": 108,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Bentuk tiga dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.3",
+          "text": "Mengenal pasti pelbagai bentangan bentuk tiga dimensi."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 81–83",
+      "title": "Mengenal bentangan kubus yang boleh dilipat",
+      "objective": "Pada akhir PdP, murid dapat mengenal bentangan kubus yang boleh dilipat mengikut kriteria kejayaan.",
+      "criteria": "Bentangan sah dipilih dan dilipat, satu muka penutup dikenal pasti.",
+      "phases": {
+        "engagement": "Papar enam petak sebaris dan bentangan silang.",
+        "exploration": "Pasangan gunting serta lipat bentangan alternatif empat sebaris dengan petak tambahan di kedudukan berbeza yang sesuai.",
+        "explanation": "Guru tunjuk pertindihan yang berlaku jika bentangan tidak sah; murid kenal pasti enam muka.",
+        "elaboration": "Uji bentangan empat sebaris dengan petak atas dan bawah pada petak ketiga; jelaskan pilihan.",
+        "evaluation": "Berikan dua bentangan tersebut tanpa label. Murid pilih bentangan kubus, lipat dan kenal pasti petak yang menjadi penutup."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Bentangan dengan empat sebaris serta satu di atas dan satu di bawah petak kedua boleh menjadi kubus.",
+      "materials": "Bentangan kertas, gunting keselamatan, pita",
+      "remedial": "Gunakan bentangan siap berlipat.",
+      "enrichment": "Cipta satu lagi bentangan kubus dan uji.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L109",
+      "year": 2,
+      "lesson": 109,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk dua dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.1",
+          "text": "Mengenal pasti bentuk dua dimensi berdasarkan huraian ciri-cirinya."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 84–85",
+      "title": "Mengenal bentuk rata daripada ciri-cirinya",
+      "objective": "Pada akhir PdP, murid dapat mengenal bentuk rata daripada ciri-cirinya mengikut kriteria kejayaan.",
+      "criteria": "Tiga padanan bentuk dan ciri tepat.",
+      "phases": {
+        "engagement": "Papar kad segi tiga, segi empat sama, segi empat tepat dan bulatan.",
+        "exploration": "Pasangan jejak sempadan serta kira sisi lurus dan bucu.",
+        "explanation": "Guru bezakan ciri setiap bentuk rata dengan kad contoh yang diputar.",
+        "elaboration": "Padankan empat sisi sama panjang, empat sisi dengan panjang berbeza dan tiga sisi lurus kepada kad.",
+        "evaluation": "Padankan ciri tiga sisi lurus, empat sisi sama panjang dengan sudut tepat dan bentuk melengkung tanpa bucu kepada kad."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Segi tiga, segi empat sama dan bulatan.",
+      "materials": "Kad bentuk rata, pembaris",
+      "remedial": "Padankan bentuk dengan bayangannya.",
+      "enrichment": "Cipta teka-teki ciri bagi satu bentuk rata.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L110",
+      "year": 2,
+      "lesson": 110,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk dua dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.2",
+          "text": "Melukis bentuk dua dimensi."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 86–87",
+      "title": "Melukis bentuk rata melalui tekapan",
+      "objective": "Pada akhir PdP, murid dapat melukis bentuk rata melalui tekapan mengikut kriteria kejayaan.",
+      "criteria": "Dua tekapan lengkap dan label tepat.",
+      "phases": {
+        "engagement": "Papar kubus dan silinder dengan kertas kosong.",
+        "exploration": "Pasangan pilih muka rata dan cuba membuat tekapan kemas.",
+        "explanation": "Guru tunjuk cara memegang model supaya sempadan tertutup.",
+        "elaboration": "Tekap muka kuboid dan tapak bekas bulat, kemudian label.",
+        "evaluation": "Lukis segi empat sama dan bulatan daripada objek yang sesuai, kemudian labelkan kedua-duanya."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Dua garis bentuk lengkap dan nama tepat; model kubus dan silinder boleh digunakan.",
+      "materials": "Model pepejal, kertas, pensel",
+      "remedial": "Gunakan templat bentuk yang stabil.",
+      "enrichment": "Lukis gabungan dua bentuk daripada tekapan berlainan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L111",
+      "year": 2,
+      "lesson": 111,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "7.1",
+          "text": "Bentuk tiga dimensi"
+        },
+        {
+          "code": "7.2",
+          "text": "Bentuk dua dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.1.2",
+          "text": "Mengenal pasti bentuk asas bagi bentuk tiga dimensi."
+        },
+        {
+          "code": "7.2.1",
+          "text": "Mengenal pasti bentuk dua dimensi berdasarkan huraian ciri-cirinya."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 80, 84–85",
+      "title": "Membezakan bentuk objek dan bentuk pada permukaannya",
+      "objective": "Pada akhir PdP, murid dapat membezakan bentuk objek dan bentuk pada permukaannya mengikut kriteria kejayaan.",
+      "criteria": "Dua nama bentuk rata dan dua ciri tepat.",
+      "phases": {
+        "engagement": "Papar tabung silinder bersama kad bulatan.",
+        "exploration": "Pasangan pusing tabung, kenal pasti tapak dan tekap bentuknya.",
+        "explanation": "Guru jelaskan perbezaan nama pepejal daripada nama bentuk permukaan.",
+        "elaboration": "Tekap satu muka kuboid dan tapak kon; nyatakan satu ciri setiap bentuk rata.",
+        "evaluation": "Tekap tapak silinder dan muka kubus. Namakan kedua-dua bentuk rata dan nyatakan satu ciri setiap bentuk."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Tapak silinder berbentuk bulatan tanpa sisi lurus. Muka kubus berbentuk segi empat sama dengan empat sisi sama panjang.",
+      "materials": "Silinder, kubus, kuboid, kon, kertas",
+      "remedial": "Padankan satu pepejal dengan hasil tekapan.",
+      "enrichment": "Cari bentuk rata yang sama daripada dua pepejal berlainan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L112",
+      "year": 2,
+      "lesson": 112,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "7.2",
+          "text": "Bentuk dua dimensi"
+        }
+      ],
+      "sp": [
+        {
+          "code": "7.2.2",
+          "text": "Melukis bentuk dua dimensi."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 84–87,88–89",
+      "title": "Melukis bentuk untuk label bergambar",
+      "objective": "Pada akhir PdP, murid dapat melukis bentuk untuk label bergambar mengikut kriteria kejayaan.",
+      "criteria": "Dua bentuk diminta dengan sempadan tertutup dan label tepat.",
+      "phases": {
+        "engagement": "Papar contoh label bulat dan segi empat tepat.",
+        "exploration": "Pasangan pilih permukaan objek yang sesuai untuk tekapan.",
+        "explanation": "Guru tunjuk sempadan tertutup dan cara melabel hasil.",
+        "elaboration": "Tekap segi empat sama dan bulatan daripada objek latihan; banding sempadan.",
+        "evaluation": "Lukis dua bentuk untuk label, satu bulatan dan satu segi empat tepat. Pilih permukaan yang sesuai dan labelkan lukisan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Bulatan dan segi empat tepat dengan sempadan tertutup; tegaskan muka yang dipilih.",
+      "materials": "Bekas bulat, kotak, kertas, pensel",
+      "remedial": "Gunakan templat yang sudah ditetapkan.",
+      "enrichment": "Reka dua label menggunakan bentuk berlainan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L113",
+      "year": 2,
+      "lesson": 113,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Mengumpul, mengelas dan menyusun data"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.1",
+          "text": "Mengumpul data berdasarkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 92–93",
+      "title": "Mengumpul data pilihan kelas melalui gundalan",
+      "objective": "Pada akhir PdP, murid dapat mengumpul data pilihan kelas melalui gundalan mengikut kriteria kejayaan.",
+      "criteria": "Tiga kekerapan dan jumlah enam respons tepat.",
+      "phases": {
+        "engagement": "Papar tiga pilihan buah bergambar.",
+        "exploration": "Pasangan jalankan undian contoh menggunakan satu kad seorang tanpa nama.",
+        "explanation": "Guru tunjuk satu gundal bagi satu respons serta semakan jumlah.",
+        "elaboration": "Kelaskan data mangga, oren, mangga, tembikai, oren kepada jadual gundal.",
+        "evaluation": "Kelas contoh memberikan pisang, epal, pisang, jambu, epal, pisang. Susun jawapan mengikut kategori dan catat jumlah."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Pisang 3, epal 2 dan jambu 1; jumlah 6 respons.",
+      "materials": "Kad gambar, jadual gundal",
+      "remedial": "Gunakan tiga respons dan dua kategori.",
+      "enrichment": "Bina jadual pilihan lima rakan tanpa nama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L114",
+      "year": 2,
+      "lesson": 114,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "8.1",
+          "text": "Mengumpul, mengelas dan menyusun data"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.1.1",
+          "text": "Mengumpul data berdasarkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 92–93",
+      "title": "Mengelas dan merekod data ringkas",
+      "objective": "Pada akhir PdP, murid dapat mengelas dan merekod data ringkas mengikut kriteria kejayaan.",
+      "criteria": "Tiga kekerapan dan jumlah tujuh respons tepat.",
+      "phases": {
+        "engagement": "Papar kad perjalanan bas, kereta dan jalan kaki.",
+        "exploration": "Pasangan modelkan satu tanda gundal bagi setiap kad.",
+        "explanation": "Guru tunjuk semakan jumlah supaya tiada kad dikira dua kali.",
+        "elaboration": "Kelaskan data kereta, bas, bas, jalan kaki, kereta.",
+        "evaluation": "Beri kad bas, jalan kaki, bas, kereta, bas, jalan kaki dan kereta. Minta lengkapkan tiga baris jadual."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Bas 3, jalan kaki 2 dan kereta 2; jumlah 7.",
+      "materials": "Kad perjalanan, jadual gundal",
+      "remedial": "Guna dua kategori dahulu.",
+      "enrichment": "Cipta set data lapan respons serta semak jumlah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L115",
+      "year": 2,
+      "lesson": 115,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "8.2",
+          "text": "Carta palang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta palang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 94–95",
+      "title": "Membaca kedua-dua paksi carta palang",
+      "objective": "Pada akhir PdP, murid dapat membaca kedua-dua paksi carta palang mengikut kriteria kejayaan.",
+      "criteria": "Paksi kategori, satu bilangan dan kategori tertinggi tepat.",
+      "phases": {
+        "engagement": "Papar carta warna contoh merah 4, ungu 6, jingga 2.",
+        "exploration": "Pasangan kenal pasti paksi kategori dan bilangan serta jejak hujung palang.",
+        "explanation": "Guru terangkan skala sela satu dan cara membaca palang.",
+        "elaboration": "Gunakan carta latihan dengan tiga kategori lain untuk membaca satu nilai dan palang tertinggi.",
+        "evaluation": "Minta kenal pasti paksi kategori, bilangan hijau dan kategori dengan palang tertinggi. Tunjuk senggatan yang digunakan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Paksi kategori mendatar, hijau 3 dan kuning tertinggi.",
+      "materials": "Carta palang rekaan, pembaris, kad paksi",
+      "remedial": "Gunakan dua palang dengan label angka jelas.",
+      "enrichment": "Bina carta tiga kategori daripada jadual kecil.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L116",
+      "year": 2,
+      "lesson": 116,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "8.2",
+          "text": "Carta palang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta palang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 94–96",
+      "title": "Mendapatkan maklumat daripada palang yang tinggi berbeza",
+      "objective": "Pada akhir PdP, murid dapat mendapatkan maklumat daripada palang yang tinggi berbeza mengikut kriteria kejayaan.",
+      "criteria": "Satu bacaan, kategori terendah dan beza tepat.",
+      "phases": {
+        "engagement": "Papar carta aktiviti membaca 7, melukis 5 dan menyanyi 2.",
+        "exploration": "Pasangan jejak hujung palang dan banding tinggi.",
+        "explanation": "Guru tunjuk cara mencari beza melalui tolakan dua nilai.",
+        "elaboration": "Baca nilai melukis, kategori terendah dan beza membaca dengan menyanyi pada carta latihan.",
+        "evaluation": "Minta murid baca bilangan badminton, kenal pasti kategori terendah dan nyatakan beza antara bola dengan larian."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "6, larian dan beza 4.",
+      "materials": "Carta palang rekaan, kad soalan",
+      "remedial": "Baca dua palang berlabel penuh.",
+      "enrichment": "Cipta dua soalan perbandingan bagi carta baharu.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L117",
+      "year": 2,
+      "lesson": 117,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "8.2",
+          "text": "Carta palang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "8.2.1",
+          "text": "Membaca dan mendapatkan maklumat dari carta palang."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 94–96, 98",
+      "title": "Menjawab soalan situasi daripada carta palang",
+      "objective": "Pada akhir PdP, murid dapat menjawab soalan situasi daripada carta palang mengikut kriteria kejayaan.",
+      "criteria": "Tiga jawapan carta dan dua palang dibandingkan tepat.",
+      "phases": {
+        "engagement": "Papar carta latihan kertas 5, plastik 2 dan kaca 8.",
+        "exploration": "Pasangan periksa skala dan baca setiap palang.",
+        "explanation": "Guru tunjuk cara mencari kategori paling sedikit dan beza dua palang.",
+        "elaboration": "Nyatakan bilangan kaca, kategori paling sedikit dan beza kaca dengan kertas.",
+        "evaluation": "Tanya bilangan botol, kategori paling sedikit dan beza botol dengan kertas. Murid tunjuk dua palang yang dibandingkan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "7 botol, kertas paling sedikit dan beza 4.",
+      "materials": "Carta palang rekaan, pembaris",
+      "remedial": "Baca palang tertinggi dan terendah dahulu.",
+      "enrichment": "Bina satu soalan beza dan satu soalan jumlah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    }
+  ]
+}
