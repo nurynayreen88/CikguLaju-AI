@@ -1,0 +1,1290 @@
+{
+  "schema": "kp2027-english-sk-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "English SK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "source_mapping": {
+    "path": "audits/kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",
+    "git_blob": "d1f249afcbea90febbbf17fe398bac27e115e111",
+    "dk_pdf_sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+    "source": "7.-DK-BAHASA-INGGERIS-SK-TAHUN-1_ISBN.pdf"
+  },
+  "scope": "Candidates 105–128; identical A/B standards in RPT rows 27–32. DK text previously verified. Invitations are fictional teacher-made texts; inferencing words must be unfamiliar to the class, with unambiguous visual cues. Duration, final sequence, supporting materials and print QA pending.",
+  "layout": "Single premium table; title Daily Lesson Plan centered; class/date/time/pupil count left; subject/year right, not bold; numbered activities with bold titles; reflection label only; no lesson number on printed page; Word master then PDF.",
+  "records": [
+    {
+      "id": "EN-KP2027-Y1-CAND-105",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Where Are the Toys?",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand very simple questions and statements about familiar objects and locations.",
+      "success_criteria": "Choose 4 of 5 correct picture responses to supported spoken prompts.",
+      "set_induction": "Show a ball under a chair and model ‘The ball is under the chair’.",
+      "main_activities": [
+        {
+          "title": "Listen to positions",
+          "steps": [
+            "Model simple questions and statements using in, on and under with real objects and gestures."
+          ]
+        },
+        {
+          "title": "Picture detectives",
+          "steps": [
+            "Pupils listen and point to the matching toy-position illustration; repeat slowly if needed."
+          ]
+        },
+        {
+          "title": "Individual listening check",
+          "steps": [
+            "Present five supported prompts with contrasting pictures and record individual selections."
+          ]
+        }
+      ],
+      "closure": "Review one misunderstood location prompt.",
+      "remedial": "Offer two clear pictures and repeat the prompt.",
+      "enrichment": "Respond to a new supported statement about a familiar object.",
+      "materials": "Toy pictures, chair, box, response cards",
+      "assessment": "Record correct comprehension choices for five prompts.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-106",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Weekend",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
+        "pdf_page": 43
+      },
+      "objective": "Ask and answer simple questions about daily routines using short formulaic expressions and gestures.",
+      "success_criteria": "Ask and answer at least two of three supported exchanges.",
+      "set_induction": "Model ‘What do you do on Saturday?’ — ‘I play’ using a picture.",
+      "main_activities": [
+        {
+          "title": "Practise routine phrases",
+          "steps": [
+            "Rehearse questions and short responses using reading, playing and helping pictures."
+          ]
+        },
+        {
+          "title": "Weekend interview",
+          "steps": [
+            "Pairs take turns asking and answering three familiar questions with picture support."
+          ]
+        },
+        {
+          "title": "Individual speaking check",
+          "steps": [
+            "Observe each pupil in three exchanges and record asking and answering separately."
+          ]
+        }
+      ],
+      "closure": "Recall one question and its response.",
+      "remedial": "Use a single visual script and two response choices.",
+      "enrichment": "Ask one additional familiar routine question.",
+      "materials": "Routine pictures, question strips",
+      "assessment": "Record two successful paired exchanges.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-107",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Birthday Invitation",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.3",
+        "text": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
+        "pdf_page": 47
+      },
+      "objective": "Understand the event, day, time and location on a simple illustrated invitation.",
+      "success_criteria": "Locate at least 3 of 4 details, including the event, on one invitation.",
+      "set_induction": "Show a fictional birthday card with a cake icon.",
+      "main_activities": [
+        {
+          "title": "Read the invitation",
+          "steps": [
+            "Model locating Birthday Party, Saturday, 3 pm and Lina’s House in a teacher-made card."
+          ]
+        },
+        {
+          "title": "Invitation detectives",
+          "steps": [
+            "Pairs highlight the event, day, time and location using four colour-coded labels."
+          ]
+        },
+        {
+          "title": "Independent reading",
+          "steps": [
+            "Read a second fictional invitation, ‘Birthday Party — Sunday — 2 pm — School Hall’; answer four detail prompts."
+          ]
+        }
+      ],
+      "closure": "Review the four fields using the printed card.",
+      "remedial": "Provide highlighted fields and two matching word choices.",
+      "enrichment": "Compare one detail across the two invitations.",
+      "materials": "Teacher-made invitation cards, highlighters",
+      "assessment": "Score four extracted details; use fictional venues.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-108",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Thank-you Message",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+        "pdf_page": 53
+      },
+      "objective": "Write a simple one-clause message using familiar vocabulary and a supported frame.",
+      "success_criteria": "Write 2 of 3 meaningful one-clause messages using familiar words.",
+      "set_induction": "Show a pretend gift and model a short written message ‘I like the book’.",
+      "main_activities": [
+        {
+          "title": "Read message models",
+          "steps": [
+            "Compare I like the book, I like the bag and I like the card with matching illustrations."
+          ]
+        },
+        {
+          "title": "Build a message",
+          "steps": [
+            "Pupils choose a familiar noun and assemble a one-clause message from a word bank."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write three one-clause messages from picture prompts using the supported ‘I like the…’ frame."
+          ]
+        }
+      ],
+      "closure": "Read one completed message and check meaning.",
+      "remedial": "Provide a full frame and two noun choices.",
+      "enrichment": "Write a new one-clause message with a familiar noun.",
+      "materials": "Gift pictures, word bank, message slips",
+      "assessment": "Check meaning and one-clause structure in three messages.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-109",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Is It Big or Small?",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand short spoken questions and statements about familiar sizes and objects with visuals.",
+      "success_criteria": "Select correct pictures for 4 of 5 supported prompts.",
+      "set_induction": "Show a large and small toy and model ‘This is a small car’.",
+      "main_activities": [
+        {
+          "title": "Listen and compare",
+          "steps": [
+            "Model simple prompts involving big/small and familiar nouns with gestures."
+          ]
+        },
+        {
+          "title": "Picture match",
+          "steps": [
+            "Pupils hear a question or statement and choose its matching picture."
+          ]
+        },
+        {
+          "title": "Independent response",
+          "steps": [
+            "Use five slow prompts with clear pictures; allow repetition and record selections."
+          ]
+        }
+      ],
+      "closure": "Repeat one contrasting size prompt.",
+      "remedial": "Use two highly contrasting pictures.",
+      "enrichment": "Respond to a new supported description.",
+      "materials": "Size cards, toy pictures, response sheets",
+      "assessment": "Record five listening comprehension responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-110",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "How Do You Go to School?",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
+        "pdf_page": 43
+      },
+      "objective": "Ask and answer simple questions about personal travel routines using short formulaic expressions and gestures.",
+      "success_criteria": "Ask and answer at least two of three supported exchanges.",
+      "set_induction": "Model ‘How do you go to school?’ — ‘By bus’ with a picture.",
+      "main_activities": [
+        {
+          "title": "Rehearse responses",
+          "steps": [
+            "Practise walking, bus and car picture cues and short question-answer frames."
+          ]
+        },
+        {
+          "title": "Transport interview",
+          "steps": [
+            "Pairs alternate asking and answering familiar routine questions; use imaginary routines if preferred."
+          ]
+        },
+        {
+          "title": "Teacher observation",
+          "steps": [
+            "Observe three supported exchanges for each pupil, checking both question and response."
+          ]
+        }
+      ],
+      "closure": "Review one question and response.",
+      "remedial": "Provide a visual script and two choices.",
+      "enrichment": "Ask a further familiar travel-routine question.",
+      "materials": "Transport pictures, question strips",
+      "assessment": "Observe both parts of three exchanges.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-111",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "An Invitation to a Reading Day",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.3",
+        "text": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
+        "pdf_page": 47
+      },
+      "objective": "Locate event, day, time and location in a simple illustrated invitation card.",
+      "success_criteria": "Identify at least 3 of 4 invitation details, including the event.",
+      "set_induction": "Display a reading-day invitation with a book icon.",
+      "main_activities": [
+        {
+          "title": "Find the details",
+          "steps": [
+            "Model extracting Reading Day, Monday, 10 am and Library from a simple printed invitation."
+          ]
+        },
+        {
+          "title": "Match the invitation fields",
+          "steps": [
+            "Pairs match four field cards to the printed invitation and explain by pointing to the text."
+          ]
+        },
+        {
+          "title": "Independent reading",
+          "steps": [
+            "Read ‘Story Day — Tuesday — 9 am — Classroom’; identify the event, day, time and location."
+          ]
+        }
+      ],
+      "closure": "Review one field with its printed evidence.",
+      "remedial": "Highlight the relevant line and offer two choices.",
+      "enrichment": "Compare the venues on two invitations.",
+      "materials": "Teacher-made invitations, field cards",
+      "assessment": "Record four text-based responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-112",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Message to a Friend",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+        "pdf_page": 53
+      },
+      "objective": "Write simple one-clause messages using very basic vocabulary and structures.",
+      "success_criteria": "Write 2 of 3 meaningful one-clause messages with a supported word bank.",
+      "set_induction": "Show a pretend note ‘I have a pen’.",
+      "main_activities": [
+        {
+          "title": "Explore the message frame",
+          "steps": [
+            "Read I have a pen, I have a book and I have a ruler with corresponding pictures."
+          ]
+        },
+        {
+          "title": "Build and check",
+          "steps": [
+            "Use word cards to construct one-clause messages from object prompts."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write three simple messages using the ‘I have a…’ frame and familiar nouns."
+          ]
+        }
+      ],
+      "closure": "Check one message against its picture.",
+      "remedial": "Provide the frame with a choice of two nouns.",
+      "enrichment": "Write a new message using a different familiar object.",
+      "materials": "Object pictures, word cards, message paper",
+      "assessment": "Check two or more meaningful one-clause messages.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-113",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "What Is in the Lunchbox?",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand very simple spoken questions and statements about familiar food with pictures or gestures.",
+      "success_criteria": "Identify correct picture responses to 4 of 5 supported prompts.",
+      "set_induction": "Show an illustrated lunchbox and model ‘There is an apple’.",
+      "main_activities": [
+        {
+          "title": "Listen to food clues",
+          "steps": [
+            "Model simple questions and statements with familiar food illustrations."
+          ]
+        },
+        {
+          "title": "Lunchbox match",
+          "steps": [
+            "Pupils point to matching food or lunchbox pictures after each slow prompt."
+          ]
+        },
+        {
+          "title": "Individual listening check",
+          "steps": [
+            "Present five simple supported prompts in changed order; record individual selections."
+          ]
+        }
+      ],
+      "closure": "Replay one difficult question.",
+      "remedial": "Offer two familiar food pictures.",
+      "enrichment": "Respond to a new supported food statement.",
+      "materials": "Food pictures, lunchbox illustration, response cards",
+      "assessment": "Score five comprehension responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-114",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "My Lunch Break",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Engage in conversation and informal discussion"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Ask and answer simple questions about themselves and daily routines, using short, formulaic expressions and relying on gestures to reinforce the information.",
+        "pdf_page": 43
+      },
+      "objective": "Ask and answer simple routine questions using short formulaic expressions and gestures.",
+      "success_criteria": "Ask and answer at least two of three supported lunch-routine exchanges.",
+      "set_induction": "Model ‘What do you eat at lunch?’ — ‘I eat rice’ with a picture.",
+      "main_activities": [
+        {
+          "title": "Rehearse the routine",
+          "steps": [
+            "Practise eating, drinking and washing hands question-answer frames with pictures."
+          ]
+        },
+        {
+          "title": "Partner interview",
+          "steps": [
+            "Pairs alternate asking and answering three familiar routine questions."
+          ]
+        },
+        {
+          "title": "Observed exchanges",
+          "steps": [
+            "Check each pupil’s asking and answering in three supported exchanges."
+          ]
+        }
+      ],
+      "closure": "Review one useful phrase.",
+      "remedial": "Provide two answer pictures and a spoken question model.",
+      "enrichment": "Ask a new familiar lunch-routine question.",
+      "materials": "Routine pictures, phrase strips",
+      "assessment": "Record asking and answering in each exchange.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-115",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Sports Day Invitation",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.3",
+        "text": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
+        "pdf_page": 47
+      },
+      "objective": "Understand invitation information about the event, day, time and location.",
+      "success_criteria": "Extract at least 3 of 4 details, including the event, from a simple invitation.",
+      "set_induction": "Show a fictional Sports Day card with a running icon.",
+      "main_activities": [
+        {
+          "title": "Read the fields",
+          "steps": [
+            "Model finding Sports Day, Friday, 8 am and School Field in printed text."
+          ]
+        },
+        {
+          "title": "Invitation match",
+          "steps": [
+            "Pairs place the four corresponding field labels beside the invitation information."
+          ]
+        },
+        {
+          "title": "Independent check",
+          "steps": [
+            "Read ‘Fun Games — Saturday — 9 am — School Hall’; identify event, day, time and location."
+          ]
+        }
+      ],
+      "closure": "Review how to find the location.",
+      "remedial": "Provide highlighted lines and matching word cards.",
+      "enrichment": "Compare the times on two invitations.",
+      "materials": "Teacher-made fictional invitation cards, field labels",
+      "assessment": "Score four extracted details.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-116",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Friendly Reminder",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+        "pdf_page": 53
+      },
+      "objective": "Write simple one-clause messages using familiar imperative structures.",
+      "success_criteria": "Write 2 of 3 meaningful one-clause reminder messages using a word bank.",
+      "set_induction": "Show a water bottle and model ‘Bring your water’.",
+      "main_activities": [
+        {
+          "title": "Read reminder models",
+          "steps": [
+            "Match Bring your water, Bring your book and Bring your bag to familiar illustrations."
+          ]
+        },
+        {
+          "title": "Build a reminder",
+          "steps": [
+            "Choose a picture and arrange a supported ‘Bring your…’ message."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write three one-clause reminder messages using the supplied word bank."
+          ]
+        }
+      ],
+      "closure": "Read one message and check that it matches the picture.",
+      "remedial": "Supply the fixed frame and noun choices.",
+      "enrichment": "Write a new familiar one-clause reminder.",
+      "materials": "Object pictures, word bank, note slips",
+      "assessment": "Check message meaning and one-clause structure.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-117",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "What Are They Doing?",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand short spoken questions and statements about familiar actions with visual support.",
+      "success_criteria": "Choose 4 of 5 correct picture responses.",
+      "set_induction": "Show a reading illustration and model ‘She is reading’.",
+      "main_activities": [
+        {
+          "title": "Listen to familiar actions",
+          "steps": [
+            "Model questions and statements using reading, writing, drawing and playing illustrations."
+          ]
+        },
+        {
+          "title": "Action picture match",
+          "steps": [
+            "Pupils hear a supported prompt and identify its matching illustration."
+          ]
+        },
+        {
+          "title": "Individual comprehension check",
+          "steps": [
+            "Present five slow questions or statements with visuals; repeat when needed."
+          ]
+        }
+      ],
+      "closure": "Replay one difficult action prompt.",
+      "remedial": "Use two contrasting action pictures.",
+      "enrichment": "Respond to a new supported action statement.",
+      "materials": "Action illustrations, response cards",
+      "assessment": "Score five listening responses without requiring oral production.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-118",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "I Don’t Understand",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Indicate lack of understanding using simple words or gestures.",
+      "success_criteria": "Use an appropriate clarification signal in 3 of 4 supported situations.",
+      "set_induction": "Model a puzzled expression and ‘I don’t understand’.",
+      "main_activities": [
+        {
+          "title": "Explore help signals",
+          "steps": [
+            "Demonstrate a puzzled gesture, ‘Sorry?’ and ‘I don’t understand’ as acceptable ways to signal difficulty."
+          ]
+        },
+        {
+          "title": "Safe role-play",
+          "steps": [
+            "Pairs practise signalling lack of understanding when a puppet presents an unfamiliar message."
+          ]
+        },
+        {
+          "title": "Observation check",
+          "steps": [
+            "Give four supported role-play cues where the pupil is asked to signal non-understanding; accept a simple phrase or gesture."
+          ]
+        }
+      ],
+      "closure": "Review two acceptable help signals.",
+      "remedial": "Provide a visual choice of gesture or phrase.",
+      "enrichment": "Combine a gesture with a short clarification phrase.",
+      "materials": "Puppet, gesture cards, phrase strips",
+      "assessment": "Record three appropriate signals, not whether pupils know unknown vocabulary.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-119",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "An Email Invitation",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Reading for orientation and for information, and reading correspondence"
+      },
+      "learning_standard": {
+        "code": "3.2.3",
+        "text": "Understand from a letter, card or email the event to which they are being invited and the information given about day, time and location.",
+        "pdf_page": 47
+      },
+      "objective": "Understand the event, day, time and location in a simple printed email invitation.",
+      "success_criteria": "Locate at least 3 of 4 details, including the event.",
+      "set_induction": "Display a fictional printed email inviting pupils to an Art Day.",
+      "main_activities": [
+        {
+          "title": "Read the email",
+          "steps": [
+            "Model locating Art Day, Wednesday, 11 am and Art Room in a short illustrated email."
+          ]
+        },
+        {
+          "title": "Email detectives",
+          "steps": [
+            "Pairs match the four field cards to the appropriate printed words or phrases."
+          ]
+        },
+        {
+          "title": "Independent check",
+          "steps": [
+            "Read a new fictional email: ‘Music Day — Thursday — 10 am — Hall’; find all four details."
+          ]
+        }
+      ],
+      "closure": "Review one field and its textual evidence.",
+      "remedial": "Highlight each field and provide matching word choices.",
+      "enrichment": "Compare the event and day in two emails.",
+      "materials": "Teacher-made printed email invitations, field cards",
+      "assessment": "Score four extracted details; no real email accounts used.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-120",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Short Invitation Message",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+        "pdf_page": 53
+      },
+      "objective": "Write simple one-clause messages using basic vocabulary and a supported structure.",
+      "success_criteria": "Write 2 of 3 meaningful one-clause invitation messages.",
+      "set_induction": "Show an illustrated invitation and model ‘Come to my party’.",
+      "main_activities": [
+        {
+          "title": "Read model invitations",
+          "steps": [
+            "Match Come to my party, Come to my show and Come to my game to pictures."
+          ]
+        },
+        {
+          "title": "Arrange a message",
+          "steps": [
+            "Use word cards and a familiar event picture to build a one-clause message."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write three short invitation messages with a word bank and ‘Come to my…’ frame."
+          ]
+        }
+      ],
+      "closure": "Check one message for meaning.",
+      "remedial": "Provide the fixed frame and two event choices.",
+      "enrichment": "Write a new one-clause invitation using a familiar event noun.",
+      "materials": "Event pictures, word bank, message slips",
+      "assessment": "Check one-clause structure and meaning.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-121",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Which One Is Mine?",
+      "content_standard": {
+        "code": "1.2",
+        "text": "Understand meaning in a variety of contexts"
+      },
+      "learning_standard": {
+        "code": "1.2.3",
+        "text": "Understand short, very simple questions and statements delivered slowly and clearly, and accompanied by visuals or gestures, to be repeated if necessary.",
+        "pdf_page": 37
+      },
+      "objective": "Understand very simple spoken statements and questions about familiar possessions with visuals.",
+      "success_criteria": "Choose 4 of 5 correct responses from illustrated options.",
+      "set_induction": "Show two fictional character bags and model ‘This is Mei’s bag’.",
+      "main_activities": [
+        {
+          "title": "Listen and identify",
+          "steps": [
+            "Model short questions and statements about familiar names, bags, books and pencils."
+          ]
+        },
+        {
+          "title": "Ownership match",
+          "steps": [
+            "Pupils listen and select the correct character-object picture pair."
+          ]
+        },
+        {
+          "title": "Independent response",
+          "steps": [
+            "Present five supported prompts using familiar names and objects; repeat slowly if required."
+          ]
+        }
+      ],
+      "closure": "Review one ownership prompt.",
+      "remedial": "Offer two contrasting illustrated pairs.",
+      "enrichment": "Respond to a new supported possession statement.",
+      "materials": "Fictional character pictures, object cards",
+      "assessment": "Record five independent comprehension responses.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-122",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Please Show Me Again",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Signal non-understanding through simple words or gestures.",
+      "success_criteria": "Use an appropriate non-understanding signal in 3 of 4 role-play situations.",
+      "set_induction": "Model a puppet giving an unclear message and a pupil signalling ‘Sorry?’.",
+      "main_activities": [
+        {
+          "title": "Practise help signals",
+          "steps": [
+            "Model ‘I don’t understand’, ‘Sorry?’ and a puzzled gesture; explain that each may signal difficulty."
+          ]
+        },
+        {
+          "title": "Help-signal pairs",
+          "steps": [
+            "Pairs use scenario cards labelled unclear message and practise one acceptable signal."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Present four simulated unclear-message cues and record the pupil’s simple word or gesture response."
+          ]
+        }
+      ],
+      "closure": "Review the signals pupils can use.",
+      "remedial": "Provide gesture and phrase choices.",
+      "enrichment": "Use a gesture together with a simple spoken signal.",
+      "materials": "Puppet, visual scenario cards, phrase prompts",
+      "assessment": "Check three appropriate signals without demanding complete sentences.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-123",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Clues: Animals",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.1",
+        "text": "Deduce the meaning of a word from an accompanying picture or icon.",
+        "pdf_page": 48
+      },
+      "objective": "Deduce a word’s meaning using an accompanying picture or icon.",
+      "success_criteria": "Infer the meaning of 4 of 5 unfamiliar printed words from unambiguous illustrations.",
+      "set_induction": "Show a word card ‘fin’ beside an illustration clearly pointing to a fish fin.",
+      "main_activities": [
+        {
+          "title": "Model picture clues",
+          "steps": [
+            "Demonstrate how an illustration helps identify the meaning of a new printed word, without first translating it."
+          ]
+        },
+        {
+          "title": "Picture detective pairs",
+          "steps": [
+            "Use cards showing fin, paw, beak, tail and wing with clear highlighted illustrations; pupils match each word to its meaning picture."
+          ]
+        },
+        {
+          "title": "Independent inference",
+          "steps": [
+            "Present five printed words with accompanying illustrations and two possible meaning pictures; record each selection before confirming meanings."
+          ]
+        }
+      ],
+      "closure": "Review how a picture gave a useful clue.",
+      "remedial": "Highlight the relevant part of each illustration.",
+      "enrichment": "Infer another unfamiliar animal word from a new illustration.",
+      "materials": "Illustrated word cards, meaning pictures",
+      "assessment": "Score five picture-supported meaning inferences; select words unfamiliar to the class.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-124",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Message About My Pet",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+        "pdf_page": 53
+      },
+      "objective": "Write simple one-clause messages using basic vocabulary and structures.",
+      "success_criteria": "Write 2 of 3 meaningful one-clause messages with a supported frame.",
+      "set_induction": "Show a fictional pet picture and model ‘I like my cat’.",
+      "main_activities": [
+        {
+          "title": "Explore messages",
+          "steps": [
+            "Read I like my cat, I like my dog and I like my fish with matching illustrations."
+          ]
+        },
+        {
+          "title": "Build the clause",
+          "steps": [
+            "Choose a familiar animal picture and assemble a message from a word bank."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write three short one-clause messages using the ‘I like my…’ frame; imaginary pets are allowed."
+          ]
+        }
+      ],
+      "closure": "Check one message against its illustration.",
+      "remedial": "Provide a fixed frame and two animal choices.",
+      "enrichment": "Write another one-clause message using a familiar animal.",
+      "materials": "Pet illustrations, word bank, note slips",
+      "assessment": "Check two meaningful messages; no real pet ownership required.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-125",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Listen and Guess: Animal Parts",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Use appropriate listening strategies"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Deduce the meaning of a word they hear, accompanied by a picture or an icon.",
+        "pdf_page": 38
+      },
+      "objective": "Deduce the meaning of an unfamiliar spoken word using an accompanying picture.",
+      "success_criteria": "Infer the meaning of 4 of 5 spoken words from clear picture cues.",
+      "set_induction": "Say an unfamiliar word such as ‘hoof’ while pointing to the relevant part of a horse illustration.",
+      "main_activities": [
+        {
+          "title": "Hear and infer",
+          "steps": [
+            "Model using a highlighted picture to infer a spoken word’s meaning without showing the written word or translating first."
+          ]
+        },
+        {
+          "title": "Listening detectives",
+          "steps": [
+            "Say selected unfamiliar words slowly with highlighted illustrations, such as hoof, claw, shell, horn and mane; pupils choose corresponding meaning pictures."
+          ]
+        },
+        {
+          "title": "Independent inference check",
+          "steps": [
+            "Present five spoken words with unambiguous picture cues and two meaning choices; record selections before revealing answers."
+          ]
+        }
+      ],
+      "closure": "Review which picture clues helped.",
+      "remedial": "Use larger illustrations and two clear contrasting choices.",
+      "enrichment": "Infer another unfamiliar spoken word with a new illustration.",
+      "materials": "Highlighted animal illustrations, meaning cards, teacher voice",
+      "assessment": "Score five meaning inferences; replace known words with suitable unfamiliar examples.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-126",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Help During a Game",
+      "content_standard": {
+        "code": "2.4",
+        "text": "Use appropriate speaking strategies"
+      },
+      "learning_standard": {
+        "code": "2.4.1",
+        "text": "Indicate with simple words or gestures that they do not understand.",
+        "pdf_page": 43
+      },
+      "objective": "Indicate lack of understanding using a simple word or gesture during a supported activity.",
+      "success_criteria": "Signal non-understanding appropriately in 3 of 4 role-play prompts.",
+      "set_induction": "Model a pupil receiving an unclear game instruction and signalling confusion.",
+      "main_activities": [
+        {
+          "title": "Choose a signal",
+          "steps": [
+            "Practise a puzzled gesture, ‘Sorry?’ and ‘I don’t understand’ with visual prompts."
+          ]
+        },
+        {
+          "title": "Game role-play",
+          "steps": [
+            "Pairs enact safe simulated unclear instructions using picture cards; pupils signal difficulty without needing to follow the unclear instruction."
+          ]
+        },
+        {
+          "title": "Individual observation",
+          "steps": [
+            "Use four role-play cues and record appropriate words or gestures."
+          ]
+        }
+      ],
+      "closure": "Review a helpful signal for classroom games.",
+      "remedial": "Offer two visual signal choices.",
+      "enrichment": "Use a simple phrase with a gesture.",
+      "materials": "Game picture cards, gesture cards, phrase prompts",
+      "assessment": "Observe three appropriate signals.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-127",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Picture Clues: Everyday Objects",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Use appropriate reading strategies"
+      },
+      "learning_standard": {
+        "code": "3.3.1",
+        "text": "Deduce the meaning of a word from an accompanying picture or icon.",
+        "pdf_page": 48
+      },
+      "objective": "Deduce printed word meanings from accompanying pictures or icons.",
+      "success_criteria": "Infer 4 of 5 unfamiliar word meanings from picture clues.",
+      "set_induction": "Show ‘zip’ next to a close-up illustration of a bag zip.",
+      "main_activities": [
+        {
+          "title": "Look for the clue",
+          "steps": [
+            "Model how a clearly highlighted picture suggests the meaning of an unfamiliar printed word."
+          ]
+        },
+        {
+          "title": "Word-clue match",
+          "steps": [
+            "Use cards showing zip, lid, handle, strap and buckle with distinct highlighted illustrations; pupils infer the meaning from each picture."
+          ]
+        },
+        {
+          "title": "Independent reading strategy check",
+          "steps": [
+            "Present five illustrated printed words and two matching meaning choices; record selections before explaining meanings."
+          ]
+        }
+      ],
+      "closure": "Review one useful visual clue.",
+      "remedial": "Enlarge the highlighted object part and offer two choices.",
+      "enrichment": "Infer another printed word using a new picture clue.",
+      "materials": "Illustrated word cards, object-part pictures",
+      "assessment": "Score five inferences; use unfamiliar but suitable words.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    },
+    {
+      "id": "EN-KP2027-Y1-CAND-128",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "A Message About My Day",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Demonstrate orthographic control, the use of vocabulary and language forms, and text organisation"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Use very basic vocabulary and structures in one-clause sentences to write simple messages.",
+        "pdf_page": 53
+      },
+      "objective": "Write simple one-clause messages with very basic vocabulary and structures.",
+      "success_criteria": "Write 2 of 3 meaningful one-clause messages using familiar action words.",
+      "set_induction": "Show a drawing of reading and model the message ‘I read’.",
+      "main_activities": [
+        {
+          "title": "Read action messages",
+          "steps": [
+            "Match I read, I draw and I play to familiar routine pictures."
+          ]
+        },
+        {
+          "title": "Build a message",
+          "steps": [
+            "Use a word bank to arrange one-clause messages that match chosen action pictures."
+          ]
+        },
+        {
+          "title": "Independent writing",
+          "steps": [
+            "Write three simple one-clause routine messages from illustrated prompts, using a supported frame."
+          ]
+        }
+      ],
+      "closure": "Check that one message expresses the intended action.",
+      "remedial": "Provide ‘I…’ and two verb choices.",
+      "enrichment": "Write a new one-clause message using another familiar verb.",
+      "materials": "Action pictures, word bank, message slips",
+      "assessment": "Check meaning and one-clause structure.",
+      "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
+      "pak21": "Pair practice and individual formative assessment",
+      "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
+      "duration_minutes": null,
+      "teacher_fields": [
+        "Class",
+        "Date",
+        "Time",
+        "Number of pupils"
+      ]
+    }
+  ]
+}
