@@ -1,0 +1,50 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_commit": "2d2ecb1d8f0538225c653b415c8db1eaa523962a",
+  "source_blob": "72905903d3b13a8621575415481a4fdb666ee631",
+  "scope": "Offline three-document pilot; not existing production V5 renderer or native authenticated download. Source transcribed from exact three batch-01 records; test teacher metadata and reflection. Direct individual phase labels rather than merged V5 phase group; subject and year regular weight, profile on physical left, one table, A4.",
+  "checks": [
+    "Actual DOCX created and converted to PDF with LibreOffice",
+    "Each document one A4 page",
+    "All five phases, standards, objectives, criteria, closure, BBM and differentiation strings present in both",
+    "All three page images inspected"
+  ],
+  "proposed_content_correction": {
+    "lesson_id": "MT2-PDP-006",
+    "field": "phases.engagement",
+    "original": "Murid bina 463 tanpa label, kemudian tukar blok 4 ratus dengan blok 6 puluh untuk meramal kesan kedudukan digit.",
+    "proposed": "Murid bina 463 menggunakan blok, kemudian susun semula kad digit 4 dan 6 untuk membentuk 643. Murid bina model baharu dan bandingkan nilai kedua-dua digit.",
+    "reason": "Clarify changing digit positions rather than exchanging unequal blocks. Printed in pilot; original bank untouched; pending academic review."
+  },
+  "records": [
+    {
+      "id": "MT2-PDP-006",
+      "word_sha256": "fdbd42a0965143f874306ac408cb7bb32c936387a2aef77549f9e343be0bfd73",
+      "pdf_sha256": "3acc6c39097db604acae659b7439a391d59cb30f25f7513f32ea06df1f27f27a",
+      "page_count": 1,
+      "content_check": "PASS",
+      "visual_check": "PASS",
+      "ready": false
+    },
+    {
+      "id": "MT2-PDP-007",
+      "word_sha256": "53a1233fd1000a4464d84c1b59f499a9becc8ba4900cf8aec10ebe9edb0f994e",
+      "pdf_sha256": "154bfe89a0d85b99c1a0e94e279eab300930ed815b200ea944ad9dc34f172b8c",
+      "page_count": 1,
+      "content_check": "PASS",
+      "visual_check": "PASS",
+      "ready": false
+    },
+    {
+      "id": "MT2-PDP-022",
+      "word_sha256": "362c99b16e4132cbc0364a4b1a139860e921de88cf94d05ff2af985d2425f189",
+      "pdf_sha256": "cdfc667c3d0641e4d7a62d23877f703b2e776115f61ae87070bbd8626b162dd4",
+      "page_count": 1,
+      "content_check": "PASS",
+      "visual_check": "PASS",
+      "ready": false
+    }
+  ],
+  "remaining_print_checks": 108
+}
