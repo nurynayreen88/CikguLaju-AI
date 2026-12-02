@@ -15,10 +15,11 @@ from web_v1_sessions import verify_session_ticket
 from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_ENABLED"
-APPROVED = frozenset(range(1, 13))
+BATCH02_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH02_ENABLED"
+APPROVED = frozenset(range(1, 25))
 
 def released(number):
-    return number in APPROVED
+    return number in APPROVED and (number <= 12 or os.getenv(BATCH02_FLAG) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
 SOURCE_BLOB = "2addb3bb9b28dc2250c4d3ea5e5a4af2c576ce9a"
@@ -33,13 +34,15 @@ def read_locked(name, digest):
 
 @lru_cache(maxsize=1)
 def inventory():
-    data = read_locked("kp2027_pendidikan_moral_y1_rph_batch01_20261202.json", SOURCE_BLOB)
+    batches = [read_locked("kp2027_pendidikan_moral_y1_rph_batch01_20261202.json", SOURCE_BLOB),
+               read_locked("kp2027_pendidikan_moral_y1_rph_batch02_20261202.json", "d12df3fa47ebedb2217e2f19edc2e952892f23c8")]
     mapping = read_locked("kp2027_rpt_t1_pendidikan_moral_20261130.json", MAPPING_BLOB)
-    if data["ready"] is not False or len(data["records"]) != 12:
+    if any(data["ready"] is not False or len(data["records"]) != 12 for data in batches):
         raise ValueError("Candidate source changed")
+    candidates = [row for data in batches for row in data["records"]]
     records = {}
     for n in sorted(APPROVED):
-        row = data["records"][n-1]
+        row = candidates[n-1]
         sp = row["learning_standard"]["code"]
         s = mapping["standards"][sp]
         if (row["id"] != f"PM-KP2027-Y1-CAND-{n:03d}" or row["ready"] is not False
@@ -87,7 +90,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
             log.info("KP2027_MORAL_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_MORAL_Y1_PILOT_VERIFIED 12 samples; synthetic only")
+        log.info("KP2027_MORAL_Y1_PILOT_VERIFIED 24 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_MORAL_Y1_PILOT_PENDING %s",type(exc).__name__)
 
