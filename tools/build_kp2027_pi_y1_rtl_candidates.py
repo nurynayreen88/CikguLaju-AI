@@ -52,7 +52,8 @@ def rtl_paragraph(p,value,bold=False,size=12,center=False):
 def shade(cell):
     node=OxmlElement("w:shd");node.set(qn("w:fill"),"E7F1D9");cell._tc.get_or_add_tcPr().append(node)
 
-def render(row,path):
+def render(row,path,teacher=None):
+    teacher = teacher or {}
     d=Document();d.core_properties.title=row["title"];d.core_properties.subject="Pendidikan Islam KP2027 Y1 private QA HOLD"
     sec=d.sections[0];sec.page_width=Mm(210);sec.page_height=Mm(297);sec.left_margin=sec.right_margin=Mm(14);sec.top_margin=sec.bottom_margin=Mm(12)
     rtl_paragraph(d.add_paragraph(),"رانچڠن ڤڠاجرن هارين",True,17,True).font.color.rgb=RGBColor.from_string("365126")
@@ -64,14 +65,14 @@ def render(row,path):
     for c in (right,left):shade(c)
     def fill(c,lines):
         for i,(v,b) in enumerate(lines):rtl_paragraph(c.paragraphs[0] if i==0 else c.add_paragraph(),v,b)
-    fill(right,[(x+": ______________",False) for x in ("کلس","تاريخ","ماس","بيلڠن موريد")])
+    fill(right,[(label+": "+(teacher.get(key) or "______________"),False) for label,key in (("کلس","Kelas:"),("تاريخ","Tarikh:"),("ماس","Masa:"),("بيلڠن موريد","Bil. Murid:"))])
     fill(left,[("مات ڤلاجرن: ڤنديديقن اسلام",False),("تاهون: ١",False),("کوريکولوم: ٢٠٢٧",False)])
     def add(label,lines):
         cells=t.add_row().cells
         for c,w in zip(cells,widths):c.width=Mm(w)
         content=cells[1].merge(cells[2]);shade(cells[0]);fill(cells[0],[(label,True)]);fill(content,lines)
     add("تاجوق",[(row["title"],True)])
-    for label,k in (("کندوڠن ڤمبلاجرن","content_standard"),("ستندرد ڤمبلاجرن","learning_standard")):
+    for label,k in (("ستندرد کندوڠن","content_standard"),("ستندرد ڤمبلاجرن","learning_standard")):
         v=row[k];add(label,[(v["code"]+" "+v["text"],False)])
     add("اوبجيکتيف ڤمبلاجرن",[(row["objective"],False)])
     add("کريتيريا کجاياءن",[(row["success_criteria"],False)])
@@ -83,7 +84,7 @@ def render(row,path):
     add("اکتيۏيتي اوتام",lines)
     add("ڤنوتوڤ",[("١. "+row["closure"],False)])
     for label,k in (("ڤموليهن","remedial"),("ڤڠاياءن","enrichment"),("نيلاي مورني","cross_curricular_element"),("ڤمبلاجرن ابد ک٢١","pak21"),("باهن بنتو مڠاجر","materials"),("ڤنتکسيرن","assessment"),("ريفليکسي","reflection")):
-        add(label,[(row[k],False)])
+        add(label,[((teacher.get("_reflection") or row[k]) if k=="reflection" else row[k],False)])
     for tr in t.rows:
         tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
         for cell in tr.cells:cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
