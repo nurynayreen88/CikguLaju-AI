@@ -1,0 +1,592 @@
+{
+  "schema": "kp2027-arab-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Bahasa Arab",
+  "year": 1,
+  "source": {
+    "mapping_blob": "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4",
+    "dk_drive_id": "1xlGhXJmorAOKLiZU20F9o24BLaYLWxJX",
+    "text_crosscheck": "Arabic extraction failed exact matching; visual verification of source pages and phonetic guide required",
+    "visual_review": "DK PDF pp31,37,43,47 (printed pp19,25,31,35): four mapped SP and associated notes checked visually. Listening notes specify analogous sounds (e.g. ambulance sound for ن), imitation and response; exact glyphs/diacritics and full Arabic rendering still pending."
+  },
+  "scope": "001–012 shared A/B; Rumi working instructions, Arabic examples provisional; full Arabic RTL/Amiri, approved vocabulary, source verification, timing and print QA pending",
+  "records": [
+    {
+      "id": "BA-KP2027-Y1-CAND-001",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keluarga: Bunyi م dan ب",
+      "learning_field": "Mendengar",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Mendengar bunyi huruf"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+        "pdf_page": 31
+      },
+      "objective": "Meniru bunyi sasaran م dan ب selepas mendengar model guru.",
+      "success_criteria": "Tiru sekurang-kurangnya empat daripada lima bunyi yang diperdengarkan dengan tepat.",
+      "set_induction": "Guru menunjukkan gambar ibu dan bapa, kemudian memodelkan bunyi م dan ب secara jelas.",
+      "main_activities": [
+        {
+          "title": "Dengar model",
+          "steps": [
+            "Murid mendengar bunyi م dan ب yang dimodelkan guru secara berasingan tanpa melihat bentuk huruf dahulu. Gunakan bunyi hampir yang sesuai, melalui contoh bunyi persekitaran atau lakonan bunyi yang disahkan guru, kemudian murid menirunya; bukan hafalan nama huruf semata-mata."
+          ]
+        },
+        {
+          "title": "Gema bunyi",
+          "steps": [
+            "Guru memperdengarkan lima bunyi berselang-seli; murid meniru setiap bunyi secara berpasangan selepas model."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Guru memodelkan lima bunyi dalam urutan baharu; murid meniru secara individu dan guru menyemak artikulasi."
+          ]
+        }
+      ],
+      "closure": "Ulang dua bunyi sasaran secara perlahan.",
+      "remedial": "Model satu bunyi pada satu masa dan beri masa meniru.",
+      "enrichment": "Tiru dua bunyi berturutan dengan model.",
+      "materials": "Gambar keluarga, model suara guru",
+      "assessment": "Senarai semak lima tiruan bunyi; tidak menilai bacaan perkataan. Semak tiruan bunyi hampir sasaran mengikut nota DK.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-002",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keluarga: Sebut Bunyi م dan ب",
+      "learning_field": "Bertutur",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Menyebut bunyi huruf"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+        "pdf_page": 37
+      },
+      "objective": "Menyebut bunyi م dan ب secara tepat dengan sokongan isyarat.",
+      "success_criteria": "Sebut empat daripada lima bunyi sasaran dengan tepat apabila diberi isyarat.",
+      "set_induction": "Guru imbas semula dua bunyi menggunakan isyarat tangan yang telah diperkenalkan.",
+      "main_activities": [
+        {
+          "title": "Latihan artikulasi",
+          "steps": [
+            "Guru memodelkan kedudukan bibir bagi م dan ب; murid berlatih dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Giliran menyebut",
+          "steps": [
+            "Murid menggunakan dua isyarat yang telah dipersetujui untuk meminta pasangan menyebut bunyi sasaran."
+          ]
+        },
+        {
+          "title": "Semak sebutan",
+          "steps": [
+            "Guru memberi lima isyarat tanpa menyebut jawapan; murid menghasilkan bunyi dan guru memberi pembetulan."
+          ]
+        }
+      ],
+      "closure": "Ulang bunyi yang perlu pengukuhan.",
+      "remedial": "Beri model sebelum percubaan semula.",
+      "enrichment": "Sebut urutan dua bunyi yang diminta.",
+      "materials": "Kad isyarat, model guru",
+      "assessment": "Rekod lima sebutan; bezakan percubaan berpandu dan tanpa model.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-003",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keluarga: Huruf م dan ب dalam Perkataan",
+      "learning_field": "Membaca",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Membaca huruf"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+        "pdf_page": 43
+      },
+      "objective": "Membaca huruf sasaran م dan ب dalam perkataan bergambar.",
+      "success_criteria": "Baca bunyi huruf yang ditandakan dengan betul dalam empat daripada lima kad perkataan.",
+      "set_induction": "Guru tunjuk kad أُمّ dan أَب dengan huruf sasaran ditandakan.",
+      "main_activities": [
+        {
+          "title": "Kenal huruf dalam perkataan",
+          "steps": [
+            "Guru menunjukkan م dan ب dalam kad perkataan seperti أُمّ، أَب، ماما، بابا، بَيْت dan memodelkan bacaan bahagian sasaran."
+          ]
+        },
+        {
+          "title": "Cari dan baca",
+          "steps": [
+            "Murid menunjuk huruf sasaran pada kad dan membaca bunyinya dengan model guru apabila diperlukan."
+          ]
+        },
+        {
+          "title": "Semak bacaan",
+          "steps": [
+            "Guru tunjuk lima kad; murid membaca huruf yang ditandakan mengikut model konteks, bukan seluruh perkataan."
+          ]
+        }
+      ],
+      "closure": "Ulang kedudukan huruf sasaran.",
+      "remedial": "Gunakan dua kad dengan huruf ditandakan jelas.",
+      "enrichment": "Cari huruf sasaran pada satu kad tambahan yang disemak guru.",
+      "materials": "Kad perkataan bergambar, kad huruf",
+      "assessment": "Rekod bacaan huruf sasaran; vokalisasi dan pilihan perkataan disemak guru sebelum cetak.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-004",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keluarga: Tekap Bentuk م dan ب",
+      "learning_field": "Menulis",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Menulis bentuk huruf"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+        "pdf_page": 47
+      },
+      "objective": "Meniru bentuk dua huruf Arab tunggal dengan tepat.",
+      "success_criteria": "Tekap atau salin empat daripada lima bentuk sasaran dengan rupa dan titik yang sesuai.",
+      "set_induction": "Guru menunjukkan bentuk besar م dan ب serta memodelkan pegangan pensel.",
+      "main_activities": [
+        {
+          "title": "Model bentuk",
+          "steps": [
+            "Guru menunjukkan pergerakan pen bagi bentuk tunggal م dan ب serta kedudukan titik ب."
+          ]
+        },
+        {
+          "title": "Latihan menekap",
+          "steps": [
+            "Murid menelusuri kad besar dengan jari, kemudian menekap bentuk yang ditetapkan."
+          ]
+        },
+        {
+          "title": "Semak tulisan",
+          "steps": [
+            "Murid meniru lima bentuk daripada model; guru memerhati bentuk dan titik, bukan kemahiran ejaan."
+          ]
+        }
+      ],
+      "closure": "Tunjukkan satu pembetulan bentuk.",
+      "remedial": "Gunakan model besar dan titik mula.",
+      "enrichment": "Salin satu bentuk pilihan tanpa menekap.",
+      "materials": "Kad huruf, lembaran tekap, pensel",
+      "assessment": "Semak empat bentuk tepat; arah tulisan dan glif RTL perlu QA.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-005",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Di Kelas: Bunyi ت dan ا",
+      "learning_field": "Mendengar",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Mendengar bunyi huruf"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+        "pdf_page": 31
+      },
+      "objective": "Meniru bunyi sasaran ت dan ا mengikut model guru yang tepat.",
+      "success_criteria": "Tiru empat daripada lima contoh bunyi dengan tepat.",
+      "set_induction": "Guru memperkenalkan dua bunyi melalui model suara perlahan.",
+      "main_activities": [
+        {
+          "title": "Dengar dan perhatikan",
+          "steps": [
+            "Guru memodelkan ت dan bunyi yang ditetapkan bagi ا mengikut panduan DK; elakkan menyamakan alif dengan semua bentuk hamzah. Gunakan bunyi hampir yang sesuai, melalui contoh bunyi persekitaran atau lakonan bunyi yang disahkan guru, kemudian murid menirunya; bukan hafalan nama huruf semata-mata."
+          ]
+        },
+        {
+          "title": "Gema kelas",
+          "steps": [
+            "Murid meniru bunyi mengikut urutan yang guru sebut dan menerima pembetulan secara berpandu."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Guru memberi lima model bunyi dalam urutan rawak; murid meniru dan guru mencatat ketepatan."
+          ]
+        }
+      ],
+      "closure": "Ulang satu bunyi yang sukar.",
+      "remedial": "Model bunyi secara tunggal dan beri masa tindak balas.",
+      "enrichment": "Tiru urutan dua bunyi dengan sokongan.",
+      "materials": "Model suara guru, kad isyarat",
+      "assessment": "Rekod lima tiruan; model alif perlu pengesahan panduan fonetik DK. Semak tiruan bunyi hampir sasaran mengikut nota DK.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-006",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Di Kelas: Sebut Bunyi ت dan ا",
+      "learning_field": "Bertutur",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Menyebut bunyi huruf"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+        "pdf_page": 37
+      },
+      "objective": "Menghasilkan bunyi sasaran ت dan ا yang telah dimodelkan.",
+      "success_criteria": "Sebut empat daripada lima bunyi sasaran dengan tepat berdasarkan isyarat yang dipelajari.",
+      "set_induction": "Guru mengulang model dua bunyi dan isyaratnya.",
+      "main_activities": [
+        {
+          "title": "Latihan mulut",
+          "steps": [
+            "Guru memodelkan bunyi dan membimbing posisi artikulasi mengikut panduan yang disahkan."
+          ]
+        },
+        {
+          "title": "Isyarat dan sebut",
+          "steps": [
+            "Pasangan bergilir menunjukkan isyarat dan menghasilkan bunyi; guru membetulkan apabila perlu."
+          ]
+        },
+        {
+          "title": "Semak sebutan",
+          "steps": [
+            "Guru menunjukkan lima isyarat rawak tanpa membisikkan jawapan; murid menyebut bunyi sasaran."
+          ]
+        }
+      ],
+      "closure": "Ulang satu sebutan dengan model.",
+      "remedial": "Beri satu isyarat dan model sebelum percubaan kedua.",
+      "enrichment": "Hasilkan urutan dua bunyi sasaran.",
+      "materials": "Kad isyarat, model guru",
+      "assessment": "Rekod sebutan lima item; semak model alif sebelum penerbitan.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-007",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Di Kelas: Huruf ت dan ا dalam Perkataan",
+      "learning_field": "Membaca",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Membaca huruf"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+        "pdf_page": 43
+      },
+      "objective": "Membaca huruf ت dan ا yang ditandakan dalam perkataan mudah.",
+      "success_criteria": "Baca empat daripada lima contoh huruf sasaran dalam konteks perkataan dengan tepat.",
+      "set_induction": "Guru menunjukkan kad bertanda daripada kosa kata kelas yang telah disahkan.",
+      "main_activities": [
+        {
+          "title": "Kenal konteks tulisan",
+          "steps": [
+            "Guru paparkan kad seperti كِتَاب dan بَاب serta kad ت lain yang sesuai, tandakan huruf sasaran dan model bunyi dalam konteks."
+          ]
+        },
+        {
+          "title": "Padan huruf",
+          "steps": [
+            "Murid mencari ت atau ا yang ditandakan pada kad, membandingkan bentuk bersambung dan tunggal dengan model."
+          ]
+        },
+        {
+          "title": "Semak bacaan individu",
+          "steps": [
+            "Gunakan lima kad perkataan bervokal yang disemak guru; murid membaca bahagian sasaran mengikut konteks."
+          ]
+        }
+      ],
+      "closure": "Ulang perbezaan bentuk dan bunyi dalam perkataan.",
+      "remedial": "Gunakan dua kad dengan huruf sasaran jelas.",
+      "enrichment": "Cari huruf sasaran dalam perkataan tambahan.",
+      "materials": "Kad perkataan bervokal, gambar kelas",
+      "assessment": "Semak bacaan empat item; bentuk alif panjang berbeza daripada bunyi hamzah.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-008",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Di Kelas: Tekap Bentuk ت dan ا",
+      "learning_field": "Menulis",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Menulis bentuk huruf"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+        "pdf_page": 47
+      },
+      "objective": "Meniru bentuk tunggal ت dan ا dengan tepat.",
+      "success_criteria": "Tiru empat daripada lima bentuk dengan kedudukan titik dan garis yang sesuai.",
+      "set_induction": "Guru memodelkan bentuk besar ت dan ا.",
+      "main_activities": [
+        {
+          "title": "Pergerakan pen",
+          "steps": [
+            "Guru menunjukkan pembentukan kedua-dua huruf serta dua titik ت."
+          ]
+        },
+        {
+          "title": "Tekap berpandu",
+          "steps": [
+            "Murid menelusuri bentuk besar dan menekap pada lembaran mengikut model."
+          ]
+        },
+        {
+          "title": "Semak tulisan",
+          "steps": [
+            "Murid meniru lima bentuk daripada model dan guru membetulkan titik serta rupa huruf."
+          ]
+        }
+      ],
+      "closure": "Ulang satu contoh bentuk yang perlu dibetulkan.",
+      "remedial": "Beri model besar dan tanda mula.",
+      "enrichment": "Salin satu bentuk tanpa bantuan tekapan.",
+      "materials": "Kad model, lembaran garis, pensel",
+      "assessment": "Rekod empat bentuk yang menepati model.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-009",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Alat Tulis: Bunyi ج dan د",
+      "learning_field": "Mendengar",
+      "content_standard": {
+        "code": "1.1",
+        "text": "Mendengar bunyi huruf"
+      },
+      "learning_standard": {
+        "code": "1.1.1",
+        "text": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+        "pdf_page": 31
+      },
+      "objective": "Meniru bunyi ج dan د selepas mendengar model guru.",
+      "success_criteria": "Tiru empat daripada lima contoh bunyi dengan artikulasi yang sesuai.",
+      "set_induction": "Guru memperdengarkan dua bunyi sasaran secara jelas.",
+      "main_activities": [
+        {
+          "title": "Dengar bunyi",
+          "steps": [
+            "Guru memodelkan ج dan د mengikut sebutan bahasa Arab standard yang digunakan dalam DK. Gunakan bunyi hampir yang sesuai, melalui contoh bunyi persekitaran atau lakonan bunyi yang disahkan guru, kemudian murid menirunya; bukan hafalan nama huruf semata-mata."
+          ]
+        },
+        {
+          "title": "Gema berpasangan",
+          "steps": [
+            "Murid meniru setiap bunyi selepas guru; rakan menunggu giliran dan mendengar."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Guru memperdengarkan lima bunyi dalam urutan campuran; murid meniru satu demi satu."
+          ]
+        }
+      ],
+      "closure": "Ulang dua bunyi secara perlahan.",
+      "remedial": "Latih satu bunyi pada satu masa.",
+      "enrichment": "Tiru urutan dua bunyi bersama guru.",
+      "materials": "Model suara guru, kad isyarat",
+      "assessment": "Rekod lima tiruan; bukan penilaian tulisan. Semak tiruan bunyi hampir sasaran mengikut nota DK.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-010",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Alat Tulis: Sebut Bunyi ج dan د",
+      "learning_field": "Bertutur",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Menyebut bunyi huruf"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+        "pdf_page": 37
+      },
+      "objective": "Menyebut bunyi ج dan د menggunakan isyarat yang telah dipelajari.",
+      "success_criteria": "Hasilkan empat daripada lima bunyi sasaran dengan tepat.",
+      "set_induction": "Guru imbas model ج dan د.",
+      "main_activities": [
+        {
+          "title": "Latih sebutan",
+          "steps": [
+            "Guru membimbing artikulasi kedua-dua bunyi tanpa menggunakan transliterasi Rumi sebagai pengganti model."
+          ]
+        },
+        {
+          "title": "Giliran bunyi",
+          "steps": [
+            "Murid bergilir menghasilkan bunyi berdasarkan kad isyarat, dengan maklum balas guru."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Guru beri lima isyarat rawak dan rekod sebutan murid sebelum pembetulan."
+          ]
+        }
+      ],
+      "closure": "Ulang bunyi yang keliru.",
+      "remedial": "Beri model perlahan dan latihan ulangan.",
+      "enrichment": "Sebut dua bunyi mengikut urutan isyarat.",
+      "materials": "Kad isyarat, model suara",
+      "assessment": "Rekod lima respons sebutan.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-011",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Alat Tulis: Huruf ج dan د dalam Perkataan",
+      "learning_field": "Membaca",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Membaca huruf"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+        "pdf_page": 43
+      },
+      "objective": "Membaca huruf ج dan د dalam perkataan mudah yang telah dimodelkan.",
+      "success_criteria": "Baca empat daripada lima contoh sasaran bertanda dengan betul.",
+      "set_induction": "Guru menunjukkan kad دَفْتَر dan جَرَس sebagai contoh konteks sekolah.",
+      "main_activities": [
+        {
+          "title": "Kenal huruf dalam perkataan",
+          "steps": [
+            "Guru paparkan kad bervokal seperti دَفْتَر، جَرَس، جِدَار serta dua contoh tambahan yang disahkan; model bahagian sasaran."
+          ]
+        },
+        {
+          "title": "Cari dan baca",
+          "steps": [
+            "Murid mencari ج atau د yang ditandakan dan membaca bunyinya dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Guru gunakan lima kad yang telah diperkenalkan; murid membaca bahagian sasaran mengikut vokal konteks."
+          ]
+        }
+      ],
+      "closure": "Ulang satu huruf dalam perkataan.",
+      "remedial": "Beri dua kad dengan sasaran besar.",
+      "enrichment": "Cari satu huruf dalam perkataan tambahan yang disahkan.",
+      "materials": "Kad perkataan bervokal, gambar sekolah",
+      "assessment": "Rekod empat bacaan tepat; semak kosa kata DK dan baris sebelum cetakan.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-012",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Alat Tulis: Tekap Bentuk ج dan د",
+      "learning_field": "Menulis",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Menulis bentuk huruf"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+        "pdf_page": 47
+      },
+      "objective": "Meniru bentuk huruf tunggal ج dan د dengan tepat.",
+      "success_criteria": "Tiru empat daripada lima bentuk mengikut model termasuk titik ج.",
+      "set_induction": "Guru tunjuk kad besar ج dan د.",
+      "main_activities": [
+        {
+          "title": "Model bentuk",
+          "steps": [
+            "Guru menunjukkan pembentukan kedua-dua bentuk tunggal dan kedudukan titik ج."
+          ]
+        },
+        {
+          "title": "Latihan meniru",
+          "steps": [
+            "Murid menelusuri bentuk, menekap dan menyalin dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Semak tulisan",
+          "steps": [
+            "Murid meniru lima bentuk daripada model; guru menyemak rupa dan titik."
+          ]
+        }
+      ],
+      "closure": "Ulang satu bentuk yang sukar.",
+      "remedial": "Gunakan kad besar dengan panduan pergerakan.",
+      "enrichment": "Salin satu bentuk tanpa tekapan.",
+      "materials": "Kad model, lembaran tekap, pensel",
+      "assessment": "Semak empat bentuk tepat; semakan cetakan RTL diperlukan.",
+      "cross_curricular_element": "Bahasa dan nilai: adab, ketekunan dan kerjasama",
+      "pak21": "Latihan berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}
