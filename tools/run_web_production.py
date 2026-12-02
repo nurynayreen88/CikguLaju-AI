@@ -395,3 +395,7 @@ except Exception as _private_word_stage_error:
 from threading import Thread
 from web.math_sk_archive import check_production as check_math_year3_archive
 Thread(target=check_math_year3_archive, name="math-year3-master", daemon=True).start()
+
+# Exact private Maths upper-primary masters; activation is per approved year.
+from web.math_sk_upper_archive import check_production as check_math_upper_archive
+Thread(target=check_math_upper_archive, name="math-upper-master", daemon=True).start()
