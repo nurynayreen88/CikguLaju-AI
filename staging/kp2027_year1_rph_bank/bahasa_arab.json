@@ -1,0 +1,1405 @@
+{
+  "subject": "Bahasa Arab",
+  "year": 1,
+  "curriculum": "KP2027",
+  "status": "DRAFT_NOT_FOR_RELEASE",
+  "source_pdf": "13.-DK-BAHASA-ARAB-TAHUN-1_ISBN.pdf",
+  "source_pdf_sha256": "2bb62a0989e58376552a973eab9dbf3b257151c41cd167e80dce751cd2138f14",
+  "source_review_status": "HOLD",
+  "sequence_basis": "Existing RPT A sequence used as proposed common bank; school-specific dates separate; no duplicate B bank; official review and timetable alignment pending.",
+  "source_A_count": 113,
+  "source_B_count": 113,
+  "expected_pdp": 113,
+  "prepared_content": 12,
+  "remaining": 101,
+  "variants": [
+    "lengkap",
+    "5p"
+  ],
+  "index": [
+    {
+      "pdp": 1,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar bunyi sasaran yang dimodelkan oleh guru dan tiru dengan sebutan yang betul.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 2,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut pasangan bunyi secara bergilir dan bezakan bunyi yang didengar rakan.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 3,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 4,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 5,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar bunyi sasaran yang dimodelkan oleh guru dan tiru dengan sebutan yang betul.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 6,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut pasangan bunyi secara bergilir dan bezakan bunyi yang didengar rakan.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 7,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 8,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 9,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar bunyi sasaran yang dimodelkan oleh guru dan tiru dengan sebutan yang betul.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 10,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut pasangan bunyi secara bergilir dan bezakan bunyi yang didengar rakan.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 11,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 12,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 13,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar bunyi sasaran yang dimodelkan oleh guru dan tiru dengan sebutan yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 14,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut pasangan bunyi secara bergilir dan bezakan bunyi yang didengar rakan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 15,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 16,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 17,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) ومحاكاتها محاكاة صحيحة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar bunyi sasaran yang dimodelkan oleh guru dan tiru dengan sebutan yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 18,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق الأصوات القريبة المناسبة من أصوات الحروف (م/ب/ت/ا/ج/د/ك/ن) نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut pasangan bunyi secara bergilir dan bezakan bunyi yang didengar rakan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 19,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 20,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 21,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى أصوات الحروف المركزة في الكلمات والاستجابة لها.",
+      "source_pdf_page": 31,
+      "source_activity": "Angkat kad huruf sasaran apabila bunyinya didengar dalam perkataan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 22,
+      "sp": "2.1.2",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق أصوات الحروف المركزة في الكلمات نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut perkataan dan jelas bunyikan huruf sasaran.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 23,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 24,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 25,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى أصوات الحروف المركزة في الكلمات والاستجابة لها.",
+      "source_pdf_page": 31,
+      "source_activity": "Angkat kad huruf sasaran apabila bunyinya didengar dalam perkataan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 26,
+      "sp": "2.1.2",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق أصوات الحروف المركزة في الكلمات نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut perkataan dan jelas bunyikan huruf sasaran.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 27,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Membaca huruf",
+      "statement": "القدرة على قراءة الحروف (م/ب/ت/ا/ج/د/ك/ن) في الكلمات قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad huruf sasaran secara rawak dan padankan dengan sebutannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 28,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على تقليد رسم أشكال الحروف تقليدا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Tekap bentuk huruf selepas guru menunjukkan arah pergerakan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 29,
+      "sp": "2.1.2",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق أصوات الحروف المركزة في الكلمات نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut perkataan dan jelas bunyikan huruf sasaran.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 30,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 31,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 32,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى أصوات الحروف المركزة في الكلمات والاستجابة لها.",
+      "source_pdf_page": 31,
+      "source_activity": "Angkat kad huruf sasaran apabila bunyinya didengar dalam perkataan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 33,
+      "sp": "2.1.2",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق أصوات الحروف المركزة في الكلمات نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut perkataan dan jelas bunyikan huruf sasaran.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 34,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 35,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 36,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Mendengar bunyi huruf",
+      "statement": "القدرة على الاستماع إلى أصوات الحروف المركزة في الكلمات والاستجابة لها.",
+      "source_pdf_page": 31,
+      "source_activity": "Angkat kad huruf sasaran apabila bunyinya didengar dalam perkataan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 37,
+      "sp": "2.1.2",
+      "content_topic_code": "2.1",
+      "content_topic": "Menyebut bunyi huruf",
+      "statement": "القدرة على نطق أصوات الحروف المركزة في الكلمات نطقا صحيحا.",
+      "source_pdf_page": 37,
+      "source_activity": "Sebut perkataan dan jelas bunyikan huruf sasaran.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 38,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 39,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 40,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Mendengar perkataan",
+      "statement": "القدرة على الاستماع إلى الكلمات في المحاور المدروسة والاستجابة لها: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar perkataan tema dan padankan dengan gambar atau objek.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 41,
+      "sp": "2.2.1",
+      "content_topic_code": "2.2",
+      "content_topic": "Menyebut perkataan",
+      "statement": "القدرة على نطق الكلمات في المحاور المدروسة نطقا صحيحا: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 37,
+      "source_activity": "Namakan objek atau watak pada kad gambar tanpa membaca label.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 42,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 43,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 44,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Mendengar perkataan",
+      "statement": "القدرة على الاستماع إلى الكلمات في المحاور المدروسة والاستجابة لها: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar perkataan tema dan padankan dengan gambar atau objek.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 45,
+      "sp": "2.2.1",
+      "content_topic_code": "2.2",
+      "content_topic": "Menyebut perkataan",
+      "statement": "القدرة على نطق الكلمات في المحاور المدروسة نطقا صحيحا: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 37,
+      "source_activity": "Namakan objek atau watak pada kad gambar tanpa membaca label.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 46,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 47,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 48,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Mendengar perkataan",
+      "statement": "القدرة على الاستماع إلى الكلمات في المحاور المدروسة والاستجابة لها: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar perkataan tema dan padankan dengan gambar atau objek.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 49,
+      "sp": "2.2.1",
+      "content_topic_code": "2.2",
+      "content_topic": "Menyebut perkataan",
+      "statement": "القدرة على نطق الكلمات في المحاور المدروسة نطقا صحيحا: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 37,
+      "source_activity": "Namakan objek atau watak pada kad gambar tanpa membaca label.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 50,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 51,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 52,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Mendengar perkataan",
+      "statement": "القدرة على الاستماع إلى الكلمات في المحاور المدروسة والاستجابة لها: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar perkataan tema dan padankan dengan gambar atau objek.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 53,
+      "sp": "2.2.1",
+      "content_topic_code": "2.2",
+      "content_topic": "Menyebut perkataan",
+      "statement": "القدرة على نطق الكلمات في المحاور المدروسة نطقا صحيحا: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 37,
+      "source_activity": "Namakan objek atau watak pada kad gambar tanpa membaca label.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 54,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 55,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Menulis bentuk huruf",
+      "statement": "القدرة على نسخ الحروف نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin huruf daripada model tulisan dengan bentuk dan titik yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 56,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Mendengar perkataan",
+      "statement": "القدرة على الاستماع إلى الكلمات في المحاور المدروسة والاستجابة لها: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 31,
+      "source_activity": "Dengar perkataan tema dan padankan dengan gambar atau objek.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 57,
+      "sp": "3.2.1",
+      "content_topic_code": "3.2",
+      "content_topic": "Membaca perkataan",
+      "statement": "القدرة على قراءة الكلمات في المحاور المدروسة قراءة صحيحة: أسرتي؛ في الفصل؛ الأدوات الدراسية؛ الأشخاص في المدرسة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca label perkataan tema dan letakkan pada gambar yang betul.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 58,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 59,
+      "sp": "1.3.1",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستماع إلى العبارات المتداولة وفهمها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar ungkapan dan pilih situasi yang sepadan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 60,
+      "sp": "2.3.1",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على نطق العبارات المتداولة وفهمها.",
+      "source_pdf_page": 38,
+      "source_activity": "Sebut ungkapan lazim pada situasi yang sesuai.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 61,
+      "sp": "3.3.1",
+      "content_topic_code": "3.3",
+      "content_topic": "Membaca ungkapan",
+      "statement": "القدرة على قراءة العبارات المتداولة وفهمها.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad ungkapan dan pilih situasi penggunaannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 62,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 63,
+      "sp": "1.3.1",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستماع إلى العبارات المتداولة وفهمها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar ungkapan dan pilih situasi yang sepadan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 64,
+      "sp": "2.3.1",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على نطق العبارات المتداولة وفهمها.",
+      "source_pdf_page": 38,
+      "source_activity": "Sebut ungkapan lazim pada situasi yang sesuai.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 65,
+      "sp": "3.3.1",
+      "content_topic_code": "3.3",
+      "content_topic": "Membaca ungkapan",
+      "statement": "القدرة على قراءة العبارات المتداولة وفهمها.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad ungkapan dan pilih situasi penggunaannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 66,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 67,
+      "sp": "1.3.1",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستماع إلى العبارات المتداولة وفهمها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar ungkapan dan pilih situasi yang sepadan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 68,
+      "sp": "2.3.1",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على نطق العبارات المتداولة وفهمها.",
+      "source_pdf_page": 38,
+      "source_activity": "Sebut ungkapan lazim pada situasi yang sesuai.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 69,
+      "sp": "3.3.1",
+      "content_topic_code": "3.3",
+      "content_topic": "Membaca ungkapan",
+      "statement": "القدرة على قراءة العبارات المتداولة وفهمها.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad ungkapan dan pilih situasi penggunaannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 70,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 71,
+      "sp": "1.3.1",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستماع إلى العبارات المتداولة وفهمها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar ungkapan dan pilih situasi yang sepadan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 72,
+      "sp": "2.3.1",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على نطق العبارات المتداولة وفهمها.",
+      "source_pdf_page": 38,
+      "source_activity": "Sebut ungkapan lazim pada situasi yang sesuai.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 73,
+      "sp": "3.3.1",
+      "content_topic_code": "3.3",
+      "content_topic": "Membaca ungkapan",
+      "statement": "القدرة على قراءة العبارات المتداولة وفهمها.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad ungkapan dan pilih situasi penggunaannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 74,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 75,
+      "sp": "1.3.1",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستماع إلى العبارات المتداولة وفهمها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar ungkapan dan pilih situasi yang sepadan.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 76,
+      "sp": "2.3.1",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على نطق العبارات المتداولة وفهمها.",
+      "source_pdf_page": 38,
+      "source_activity": "Sebut ungkapan lazim pada situasi yang sesuai.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 77,
+      "sp": "3.3.1",
+      "content_topic_code": "3.3",
+      "content_topic": "Membaca ungkapan",
+      "statement": "القدرة على قراءة العبارات المتداولة وفهمها.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad ungkapan dan pilih situasi penggunaannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 78,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 79,
+      "sp": "1.3.2",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات المسموعة استجابة صحيحة.",
+      "source_pdf_page": 32,
+      "source_activity": "Balas soalan atau sapaan lisan dalam simulasi ringkas.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 80,
+      "sp": "2.3.2",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات استجابة صحيحة.",
+      "source_pdf_page": 38,
+      "source_activity": "Bergilir bertanya atau menyapa dan memberikan respons.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 81,
+      "sp": "3.3.1",
+      "content_topic_code": "3.3",
+      "content_topic": "Membaca ungkapan",
+      "statement": "القدرة على قراءة العبارات المتداولة وفهمها.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca kad ungkapan dan pilih situasi penggunaannya.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 82,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 83,
+      "sp": "1.3.2",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات المسموعة استجابة صحيحة.",
+      "source_pdf_page": 32,
+      "source_activity": "Balas soalan atau sapaan lisan dalam simulasi ringkas.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 84,
+      "sp": "2.3.2",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات استجابة صحيحة.",
+      "source_pdf_page": 38,
+      "source_activity": "Bergilir bertanya atau menyapa dan memberikan respons.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 85,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Menulis perkataan",
+      "statement": "القدرة على نسخ الكلمات نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin label tema dari kanan ke kiri dan semak bentuk huruf.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 86,
+      "sp": "1.3.2",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات المسموعة استجابة صحيحة.",
+      "source_pdf_page": 32,
+      "source_activity": "Balas soalan atau sapaan lisan dalam simulasi ringkas.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 87,
+      "sp": "2.3.2",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات استجابة صحيحة.",
+      "source_pdf_page": 38,
+      "source_activity": "Bergilir bertanya atau menyapa dan memberikan respons.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 88,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 89,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 90,
+      "sp": "1.3.2",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات المسموعة استجابة صحيحة.",
+      "source_pdf_page": 32,
+      "source_activity": "Balas soalan atau sapaan lisan dalam simulasi ringkas.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 91,
+      "sp": "2.3.2",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات استجابة صحيحة.",
+      "source_pdf_page": 38,
+      "source_activity": "Bergilir bertanya atau menyapa dan memberikan respons.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 92,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 93,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 94,
+      "sp": "1.3.2",
+      "content_topic_code": "1.3",
+      "content_topic": "Mendengar ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات المسموعة استجابة صحيحة.",
+      "source_pdf_page": 32,
+      "source_activity": "Balas soalan atau sapaan lisan dalam simulasi ringkas.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 95,
+      "sp": "2.3.2",
+      "content_topic_code": "2.3",
+      "content_topic": "Menyebut ungkapan",
+      "statement": "القدرة على الاستجابة للأسئلة والتحيات والترحيبات استجابة صحيحة.",
+      "source_pdf_page": 38,
+      "source_activity": "Bergilir bertanya atau menyapa dan memberikan respons.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 96,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 97,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 98,
+      "sp": "1.4.1",
+      "content_topic_code": "1.4",
+      "content_topic": "Mendengar nombor",
+      "statement": "القدرة على الاستماع إلى الأرقام والاستجابة لها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar nombor, pilih kad yang betul dan tunjuk kuantiti.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 99,
+      "sp": "2.4.1",
+      "content_topic_code": "2.4",
+      "content_topic": "Menyebut nombor",
+      "statement": "القدرة على نطق الأرقام نطقا صحيحا.",
+      "source_pdf_page": 38,
+      "source_activity": "Bilang objek dan sebut nombor dalam bahasa Arab.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 100,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 101,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 102,
+      "sp": "1.4.1",
+      "content_topic_code": "1.4",
+      "content_topic": "Mendengar nombor",
+      "statement": "القدرة على الاستماع إلى الأرقام والاستجابة لها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar nombor, pilih kad yang betul dan tunjuk kuantiti.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 103,
+      "sp": "2.4.1",
+      "content_topic_code": "2.4",
+      "content_topic": "Menyebut nombor",
+      "statement": "القدرة على نطق الأرقام نطقا صحيحا.",
+      "source_pdf_page": 38,
+      "source_activity": "Bilang objek dan sebut nombor dalam bahasa Arab.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 104,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 105,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 106,
+      "sp": "1.4.1",
+      "content_topic_code": "1.4",
+      "content_topic": "Mendengar nombor",
+      "statement": "القدرة على الاستماع إلى الأرقام والاستجابة لها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar nombor, pilih kad yang betul dan tunjuk kuantiti.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 107,
+      "sp": "2.4.1",
+      "content_topic_code": "2.4",
+      "content_topic": "Menyebut nombor",
+      "statement": "القدرة على نطق الأرقام نطقا صحيحا.",
+      "source_pdf_page": 38,
+      "source_activity": "Bilang objek dan sebut nombor dalam bahasa Arab.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 108,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 109,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 110,
+      "sp": "1.4.1",
+      "content_topic_code": "1.4",
+      "content_topic": "Mendengar nombor",
+      "statement": "القدرة على الاستماع إلى الأرقام والاستجابة لها.",
+      "source_pdf_page": 32,
+      "source_activity": "Dengar nombor, pilih kad yang betul dan tunjuk kuantiti.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 111,
+      "sp": "2.4.1",
+      "content_topic_code": "2.4",
+      "content_topic": "Menyebut nombor",
+      "statement": "القدرة على نطق الأرقام نطقا صحيحا.",
+      "source_pdf_page": 38,
+      "source_activity": "Bilang objek dan sebut nombor dalam bahasa Arab.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 112,
+      "sp": "3.4.1",
+      "content_topic_code": "3.4",
+      "content_topic": "Membaca nombor",
+      "statement": "القدرة على قراءة الأرقام قراءة صحيحة.",
+      "source_pdf_page": 43,
+      "source_activity": "Baca angka Arab pada kad tanpa bantuan audio.",
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 113,
+      "sp": "4.3.1",
+      "content_topic_code": "4.3",
+      "content_topic": "Menulis nombor",
+      "statement": "القدرة على نسخ الأرقام نسخا صحيحا.",
+      "source_pdf_page": 47,
+      "source_activity": "Salin angka daripada model dan semak bentuk angka.",
+      "status": "CONTENT_PENDING"
+    }
+  ],
+  "content": [
+    {
+      "pdp": 1,
+      "sp": "1.1.1",
+      "title": "الاستماع إلى م وب",
+      "objective": "أن يحاكي التلميذ صوتي م وب في أربع محاولات من خمس.",
+      "phases": {
+        "engagement": "يعرض المعلم بطاقتي م وب ويستمع التلاميذ إلى النموذج.",
+        "exploration": "يستمع التلاميذ إلى الصوتين ويختارون البطاقة المطابقة.",
+        "explanation": "ينطق المعلم الصوتين بوضوح ويبين حركة الشفتين دون إضافة حركة غير مقصودة.",
+        "elaboration": "يستمع التلاميذ في أزواج إلى نموذج المعلم ويرددون الصوت المقصود.",
+        "evaluation": "يحاكي كل تلميذ أربعة أصوات من خمس محاولات."
+      },
+      "remedial": "يعيد المعلم النموذج ببطء مع بطاقتين.",
+      "enrichment": "يميز التلميذ الصوت في كلمات مألوفة ينطقها المعلم.",
+      "materials": "بطاقات الحروف والصور",
+      "pbd": "يحاكي كل تلميذ أربعة أصوات من خمس محاولات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 2,
+      "sp": "2.1.1",
+      "title": "نطق م وب",
+      "objective": "أن ينطق التلميذ م وب نطقا صحيحا في أربع محاولات من خمس.",
+      "phases": {
+        "engagement": "يردد التلاميذ صوتين من الدرس السابق.",
+        "exploration": "يجرب التلاميذ نطق الصوتين أمام مرآة آمنة.",
+        "explanation": "يقدم المعلم نموذجا واضحا لنطق م وب.",
+        "elaboration": "يتبادل التلاميذ النطق والاستماع في أزواج باستخدام بطاقات عشوائية.",
+        "evaluation": "ينطق التلميذ أربعة من خمسة أصوات وفق النموذج."
+      },
+      "remedial": "يقلد التلميذ المعلم صوتا واحدا كل مرة.",
+      "enrichment": "ينطق الصوتين ضمن كلمات مألوفة بمساعدة المعلم.",
+      "materials": "بطاقات ومرآة آمنة",
+      "pbd": "ينطق التلميذ أربعة من خمسة أصوات وفق النموذج.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 3,
+      "sp": "3.1.1",
+      "title": "قراءة م وب في الكلمات",
+      "objective": "أن يحدد التلميذ ويقرأ الحرف المقصود في أربع من خمس كلمات.",
+      "phases": {
+        "engagement": "يعرض المعلم كلمتي ماء وباب.",
+        "exploration": "يشير التلاميذ إلى م وب في كلمات مصورة.",
+        "explanation": "يقرأ المعلم الكلمات ويبرز الحرف في مواضعه المختلفة.",
+        "elaboration": "يطابق التلاميذ بطاقات الحروف مع الكلمات المصورة ويقرأون الحرف المستهدف.",
+        "evaluation": "يقرأ التلميذ الحرف المقصود في أربع من خمس بطاقات."
+      },
+      "remedial": "يستخدم المعلم حروفا ملونة وكلمات قصيرة.",
+      "enrichment": "يبحث التلميذ عن الحرف في كلمة جديدة.",
+      "materials": "بطاقات كلمات وصور",
+      "pbd": "يقرأ التلميذ الحرف المقصود في أربع من خمس بطاقات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 4,
+      "sp": "4.1.1",
+      "title": "رسم خطوط وأقواس الحروف",
+      "objective": "أن يقلد التلميذ أربعة أشكال من خمسة وفق نموذج المعلم.",
+      "phases": {
+        "engagement": "يحرك المعلم إصبعه في الهواء لرسم خطوط وأقواس.",
+        "exploration": "يتتبع التلاميذ الأشكال الكبيرة بأصابعهم.",
+        "explanation": "يوضح المعلم اتجاه الرسم من خلال نموذج مرئي.",
+        "elaboration": "يتتبع التلاميذ خطوطا وأقواسا ثم يرسمونها على ورق.",
+        "evaluation": "يرسم التلميذ أربعة أشكال وفق النموذج."
+      },
+      "remedial": "يستخدم ورقا عريضا ونقاط بداية واضحة.",
+      "enrichment": "يرسم شكلا متكررا دون نقاط إرشادية.",
+      "materials": "ورق وأقلام وبطاقات أشكال",
+      "pbd": "يرسم التلميذ أربعة أشكال وفق النموذج.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 5,
+      "sp": "1.1.1",
+      "title": "الاستماع إلى ت ود",
+      "objective": "أن يحاكي التلميذ صوتي ت ود في أربع محاولات من خمس.",
+      "phases": {
+        "engagement": "يستمع التلاميذ إلى صوتين جديدين من المعلم.",
+        "exploration": "يختارون بطاقة ت أو د بعد سماع الصوت.",
+        "explanation": "يقارن المعلم نموذج النطق الصحيح للصوتين.",
+        "elaboration": "ينظم المعلم لعبة الاستماع والترديد باستخدام صور تمر ودار.",
+        "evaluation": "يحاكي التلميذ الصوت المستهدف في أربع من خمس محاولات."
+      },
+      "remedial": "يعيد المعلم الصوت مع إشارة بصرية.",
+      "enrichment": "يميز الصوت في كلمات أخرى مألوفة.",
+      "materials": "بطاقات ت ود وصور",
+      "pbd": "يحاكي التلميذ الصوت المستهدف في أربع من خمس محاولات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 6,
+      "sp": "2.1.1",
+      "title": "نطق ت ود",
+      "objective": "أن ينطق التلميذ ت ود وفق نموذج المعلم في أربع محاولات من خمس.",
+      "phases": {
+        "engagement": "يراجع المعلم بطاقتي ت ود.",
+        "exploration": "يجرب التلاميذ النطق بالتناوب.",
+        "explanation": "يقدم المعلم نموذجا للنطق دون إجبار التلميذ على السرعة.",
+        "elaboration": "يسحب كل تلميذ بطاقة وينطق الصوت لصديقه.",
+        "evaluation": "ينطق التلميذ أربعة أصوات من خمس بطاقات."
+      },
+      "remedial": "يكرر المعلم الصوت منفردا قبل المحاولة.",
+      "enrichment": "ينطق الحرف في كلمة مصورة مع المعلم.",
+      "materials": "بطاقات حروف وصور",
+      "pbd": "ينطق التلميذ أربعة أصوات من خمس بطاقات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 7,
+      "sp": "3.1.1",
+      "title": "قراءة ت ود في الكلمات",
+      "objective": "أن يقرأ التلميذ الحرف المقصود في أربع من خمس كلمات مصورة.",
+      "phases": {
+        "engagement": "يعرض المعلم صور تمر ودار.",
+        "exploration": "يبحث التلاميذ عن ت ود في البطاقات المطبوعة.",
+        "explanation": "يقرأ المعلم الكلمات ويشير إلى الحروف المستهدفة.",
+        "elaboration": "يطابق التلاميذ الحروف مع الكلمات ثم يقرأونها وفق النموذج.",
+        "evaluation": "يقرأ التلميذ الحرف في أربع من خمس كلمات."
+      },
+      "remedial": "تبرز الحروف المستهدفة بالألوان.",
+      "enrichment": "يحدد الحرف في موضع آخر من كلمة مألوفة.",
+      "materials": "بطاقات كلمات وصور",
+      "pbd": "يقرأ التلميذ الحرف في أربع من خمس كلمات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 8,
+      "sp": "4.1.1",
+      "title": "رسم أشكال الحروف ت ود",
+      "objective": "أن يقلد التلميذ أربعة أشكال من خمسة وفق النموذج.",
+      "phases": {
+        "engagement": "يعرض المعلم شكلين كبيرين.",
+        "exploration": "يتتبع التلاميذ الشكل بالإصبع قبل استخدام القلم.",
+        "explanation": "يوضح المعلم نقطة البداية والاتجاه وعدد النقاط في النموذج.",
+        "elaboration": "يرسم التلاميذ الأشكال على ورقة موجهة ثم على سطر فارغ.",
+        "evaluation": "يقارن المعلم أربعة أشكال صحيحة من خمس محاولات بالنموذج."
+      },
+      "remedial": "يستخدم التلميذ أشكالا كبيرة ونقاطا إرشادية.",
+      "enrichment": "يرسم الشكل دون خطوط منقطة.",
+      "materials": "أوراق وأقلام وبطاقات",
+      "pbd": "يقارن المعلم أربعة أشكال صحيحة من خمس محاولات بالنموذج.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 9,
+      "sp": "1.1.1",
+      "title": "الاستماع إلى ك ون",
+      "objective": "أن يحاكي التلميذ صوتي ك ون في أربع محاولات من خمس.",
+      "phases": {
+        "engagement": "يعرض المعلم صور كتاب ونجم.",
+        "exploration": "يستمع التلاميذ إلى الصوت ويشيرون إلى البطاقة.",
+        "explanation": "ينطق المعلم ك ون بوضوح ويتيح وقتا للترديد.",
+        "elaboration": "يختار التلاميذ بطاقة الصوت بعد سماع أمثلة عشوائية ثم يرددونه.",
+        "evaluation": "يحاكي التلميذ أربعة أصوات من خمس محاولات."
+      },
+      "remedial": "يعاد النموذج ببطء مع خيارين.",
+      "enrichment": "يميز الحرف في كلمات مصورة جديدة.",
+      "materials": "بطاقات حروف وصور",
+      "pbd": "يحاكي التلميذ أربعة أصوات من خمس محاولات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 10,
+      "sp": "2.1.1",
+      "title": "نطق ك ون",
+      "objective": "أن ينطق التلميذ ك ون نطقا صحيحا في أربع محاولات من خمس.",
+      "phases": {
+        "engagement": "يسترجع التلاميذ صوتي ك ون.",
+        "exploration": "يجرب التلاميذ نطق الصوتين مع نموذج المعلم.",
+        "explanation": "يصحح المعلم النطق بلطف ويعيد النموذج.",
+        "elaboration": "يتناوب التلاميذ على اختيار بطاقة ونطق الصوت.",
+        "evaluation": "ينطق التلميذ أربعة أصوات وفق النموذج."
+      },
+      "remedial": "يدرب المعلم التلميذ على صوت واحد أولا.",
+      "enrichment": "ينطق التلميذ الصوت في كلمة مألوفة بمساعدة.",
+      "materials": "بطاقات حروف وصور",
+      "pbd": "ينطق التلميذ أربعة أصوات وفق النموذج.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 11,
+      "sp": "3.1.1",
+      "title": "قراءة ك ون في الكلمات",
+      "objective": "أن يقرأ التلميذ الحرف المستهدف في أربع من خمس كلمات.",
+      "phases": {
+        "engagement": "يعرض المعلم كلمتي كتاب ونجم.",
+        "exploration": "يحدد التلاميذ الحروف في الكلمات المصورة.",
+        "explanation": "يقرأ المعلم الكلمات ويبين شكل الحرف عند اتصاله.",
+        "elaboration": "يطابق التلاميذ البطاقات ويقرأون الحرف في الكلمات.",
+        "evaluation": "يقرأ التلميذ أربعة حروف مستهدفة من خمس كلمات."
+      },
+      "remedial": "تستخدم نماذج كبيرة مع تلوين الحرف.",
+      "enrichment": "يبحث عن الحرف في موضع مختلف من كلمة.",
+      "materials": "بطاقات كلمات وصور",
+      "pbd": "يقرأ التلميذ أربعة حروف مستهدفة من خمس كلمات.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 12,
+      "sp": "4.1.1",
+      "title": "رسم أشكال ك ون",
+      "objective": "أن يقلد التلميذ أربعة أشكال من خمسة بصورة صحيحة.",
+      "phases": {
+        "engagement": "يرسم المعلم الشكل في الهواء.",
+        "exploration": "يتتبع التلاميذ النماذج الكبيرة بالإصبع.",
+        "explanation": "يوضح المعلم ترتيب الخطوط والنقاط.",
+        "elaboration": "يرسم التلاميذ الأشكال على ورق منقط ثم ورق مسطر.",
+        "evaluation": "يفحص المعلم أربعة أشكال من خمس وفق النموذج."
+      },
+      "remedial": "توفر أشكال أكبر وإرشادات بداية.",
+      "enrichment": "يرسم التلميذ شكلا من الذاكرة ثم يقارنه بالنموذج.",
+      "materials": "أوراق وأقلام ونماذج",
+      "pbd": "يفحص المعلم أربعة أشكال من خمس وفق النموذج.",
+      "emk": "اللغة والقيم",
+      "pak21": "التواصل والتعاون",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT"
+    }
+  ]
+}

@@ -1,0 +1,1806 @@
+{
+  "subject": "Pendidikan Islam",
+  "year": 1,
+  "curriculum": "KP2027",
+  "status": "DRAFT_NOT_FOR_RELEASE",
+  "source_pdf": "6.-DK-PENDIDIKAN-ISLAM-TAHUN-1_ISBN.pdf",
+  "source_pdf_sha256": "cf8c5ad9586e912b3d264207aefe04f715432f1808c057ca1b02c7a37a3a8315",
+  "source_review_status": "HOLD",
+  "sequence_basis": "Existing RPT A sequence used as proposed common bank; school-specific dates separate; no duplicate B bank; official review and timetable alignment pending.",
+  "source_A_count": 113,
+  "source_B_count": 113,
+  "expected_pdp": 113,
+  "prepared_content": 12,
+  "remaining": 101,
+  "variants": [
+    "lengkap",
+    "5p"
+  ],
+  "index": [
+    {
+      "pdp": 1,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+      "source_pdf_page": 31,
+      "source_activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 2,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Bacaan dan Kefahaman Hadis Pilihan",
+      "statement": "ملقساناکن تونتوتن سنة ممبري سالم",
+      "source_pdf_page": 39,
+      "source_activity": "Lakonkan cara memberi dan menjawab salam dalam situasi sebenar.",
+      "source_focus": [
+        "Nyatakan tuntutan hadis memberi salam."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 3,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 4,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+      "source_pdf_page": 31,
+      "source_activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 5,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Bacaan dan Kefahaman Hadis Pilihan",
+      "statement": "ملقساناکن تونتوتن سنة ممبري سالم",
+      "source_pdf_page": 39,
+      "source_activity": "Lakonkan cara memberi dan menjawab salam dalam situasi sebenar.",
+      "source_focus": [
+        "Terangkan hukum memberi dan menjawab salam."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 6,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 7,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+      "source_pdf_page": 31,
+      "source_activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 8,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Bacaan dan Kefahaman Hadis Pilihan",
+      "statement": "ملقساناکن تونتوتن سنة ممبري سالم",
+      "source_pdf_page": 39,
+      "source_activity": "Lakonkan cara memberi dan menjawab salam dalam situasi sebenar.",
+      "source_focus": [
+        "Jelaskan cara memberi dan menjawab salam mengikut sunnah."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 9,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 10,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+      "source_pdf_page": 31,
+      "source_activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
+      "source_focus": [
+        "Sebut dengan makhraj yang betul."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 11,
+      "sp": "2.1.1",
+      "content_topic_code": "2.1",
+      "content_topic": "Bacaan dan Kefahaman Hadis Pilihan",
+      "statement": "ملقساناکن تونتوتن سنة ممبري سالم",
+      "source_pdf_page": 39,
+      "source_activity": "Lakonkan cara memberi dan menjawab salam dalam situasi sebenar.",
+      "source_focus": [
+        "Huraikan kesan amalan memberi salam.",
+        "Sarankan tindakan berdasarkan situasi."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 12,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "status": "DRAFT_CONTENT"
+    },
+    {
+      "pdp": 13,
+      "sp": "1.1.1",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "مڽبوت حروف هجائية توڠڬل (ا هيڠݢ ى)",
+      "source_pdf_page": 31,
+      "source_activity": "Sebut huruf hijaiyah tunggal menggunakan kad imbas.",
+      "source_focus": [
+        "Sebut dengan makhraj yang betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 14,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "مياقيني رکن ايمان",
+      "source_pdf_page": 43,
+      "source_activity": "Susun kad enam Rukun Iman dan nyatakannya.",
+      "source_focus": [
+        "Nyatakan pengertian rukun iman."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 15,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Sebut huruf Jawi tunggal."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 16,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+      "source_pdf_page": 31,
+      "source_activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
+      "source_focus": [
+        "Kenal huruf berbaris satu dan bertanwin."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 17,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "مياقيني رکن ايمان",
+      "source_pdf_page": 43,
+      "source_activity": "Susun kad enam Rukun Iman dan nyatakannya.",
+      "source_focus": [
+        "Terangkan rukun iman."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 18,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Sebut huruf Jawi tunggal."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 19,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+      "source_pdf_page": 31,
+      "source_activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
+      "source_focus": [
+        "Kenal huruf berbaris satu dan bertanwin."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 20,
+      "sp": "3.1.1",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "مياقيني رکن ايمان",
+      "source_pdf_page": 43,
+      "source_activity": "Susun kad enam Rukun Iman dan nyatakannya.",
+      "source_focus": [
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun iman.",
+        "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 21,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Sebut huruf Jawi tunggal."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 22,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+      "source_pdf_page": 31,
+      "source_activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
+      "source_focus": [
+        "Kenal huruf berbaris satu dan bertanwin."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 23,
+      "sp": "3.1.2",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "مياقيني رکن إسلام",
+      "source_pdf_page": 43,
+      "source_activity": "Susun kad lima Rukun Islam dan sebut mengikut turutan.",
+      "source_focus": [
+        "Nyatakan pengertian rukun Islam."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 24,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Tulis huruf Jawi tunggal dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 25,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+      "source_pdf_page": 31,
+      "source_activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
+      "source_focus": [
+        "Baca dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 26,
+      "sp": "3.1.2",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "مياقيني رکن إسلام",
+      "source_pdf_page": 43,
+      "source_activity": "Susun kad lima Rukun Islam dan sebut mengikut turutan.",
+      "source_focus": [
+        "Terangkan rukun Islam."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 27,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Tulis huruf Jawi tunggal dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 28,
+      "sp": "1.1.2",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف هجائية يڠ برباريس ساتو دان برتندا تنوين",
+      "source_pdf_page": 31,
+      "source_activity": "Baca kad huruf berbaris tunggal dan bandingkan dengan tanwin.",
+      "source_focus": [
+        "Baca dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 29,
+      "sp": "3.1.2",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "مياقيني رکن إسلام",
+      "source_pdf_page": 43,
+      "source_activity": "Susun kad lima Rukun Islam dan sebut mengikut turutan.",
+      "source_focus": [
+        "Huraikan kesan meyakini dan akibat tidak meyakini rukun Islam.",
+        "Sarankan tindakan membuktikan keimanan kepada rukun Islam berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 30,
+      "sp": "7.1.1",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس حروف جاوي توڠڬل",
+      "source_pdf_page": 67,
+      "source_activity": "Sebut dan tulis huruf Jawi tunggal dengan titik yang betul.",
+      "source_focus": [
+        "Tulis huruf Jawi tunggal dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 31,
+      "sp": "1.1.3",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+      "source_pdf_page": 31,
+      "source_activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
+      "source_focus": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 32,
+      "sp": "3.1.3",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "برايمان کڤد الله",
+      "source_pdf_page": 44,
+      "source_activity": "Perhatikan ciptaan Allah dan kaitkan dengan amalan bersyukur.",
+      "source_focus": [
+        "Nyatakan pengertian beriman kepada Allah."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 33,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 34,
+      "sp": "1.1.3",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+      "source_pdf_page": 31,
+      "source_activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
+      "source_focus": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 35,
+      "sp": "3.1.3",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "برايمان کڤد الله",
+      "source_pdf_page": 44,
+      "source_activity": "Perhatikan ciptaan Allah dan kaitkan dengan amalan bersyukur.",
+      "source_focus": [
+        "Nyatakan hukum serta dalil naqli dan aqli."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 36,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 37,
+      "sp": "1.1.3",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+      "source_pdf_page": 31,
+      "source_activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
+      "source_focus": [
+        "Kenal huruf berbaris yang bersambung dengan huruf mad."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 38,
+      "sp": "3.1.3",
+      "content_topic_code": "3.1",
+      "content_topic": "Keimanan Asas Kehidupan Mukmin",
+      "statement": "برايمان کڤد الله",
+      "source_pdf_page": 44,
+      "source_activity": "Perhatikan ciptaan Allah dan kaitkan dengan amalan bersyukur.",
+      "source_focus": [
+        "Huraikan kesan beriman dan akibat tidak beriman kepada Allah.",
+        "Sarankan tindakan membuktikan keimanan berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 39,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 40,
+      "sp": "1.1.3",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+      "source_pdf_page": 31,
+      "source_activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
+      "source_focus": [
+        "Baca dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 41,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "statement": "ملقساناکن عملن برسوچي",
+      "source_pdf_page": 49,
+      "source_activity": "Pilih cara bersuci yang sesuai berdasarkan situasi.",
+      "source_focus": [
+        "Nyatakan pengertian dan hukum bersuci."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 42,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 43,
+      "sp": "1.1.3",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ حروف برباريس يڠ برسامبوڠ دڠن حروف مد (ا، و، ي)",
+      "source_pdf_page": 31,
+      "source_activity": "Bandingkan bunyi pendek dan mad dalam bacaan berpandu.",
+      "source_focus": [
+        "Baca dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 44,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "statement": "ملقساناکن عملن برسوچي",
+      "source_pdf_page": 49,
+      "source_activity": "Pilih cara bersuci yang sesuai berdasarkan situasi.",
+      "source_focus": [
+        "Terangkan sebab hadas kecil dan besar.",
+        "Nyatakan pengertian, syarat dan contoh air mutlak."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 45,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi tidak bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 46,
+      "sp": "1.1.4",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا سكون",
+      "source_pdf_page": 32,
+      "source_activity": "Kenal tanda sukun dan baca perkataan secara talaqqi.",
+      "source_focus": [
+        "Kenal kalimah bertanda sukun."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 47,
+      "sp": "4.1.1",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "statement": "ملقساناکن عملن برسوچي",
+      "source_pdf_page": 49,
+      "source_activity": "Pilih cara bersuci yang sesuai berdasarkan situasi.",
+      "source_focus": [
+        "Jelaskan cara bersuci dan laksanakan mengikut situasi.",
+        "Huraikan hikmah bersuci dan akibat tidak bersuci."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 48,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 49,
+      "sp": "1.1.4",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا سكون",
+      "source_pdf_page": 32,
+      "source_activity": "Kenal tanda sukun dan baca perkataan secara talaqqi.",
+      "source_focus": [
+        "Kenal kalimah bertanda sukun."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 50,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "statement": "ملقساناکن عملن بروضوء",
+      "source_pdf_page": 49,
+      "source_activity": "Susun urutan dan tunjuk cara berwuduk secara berpandu.",
+      "source_focus": [
+        "Nyatakan pengertian dan hukum wuduk."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 51,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 52,
+      "sp": "1.1.4",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا سكون",
+      "source_pdf_page": 32,
+      "source_activity": "Kenal tanda sukun dan baca perkataan secara talaqqi.",
+      "source_focus": [
+        "Baca kalimah bertanda sukun dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 53,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "statement": "ملقساناکن عملن بروضوء",
+      "source_pdf_page": 49,
+      "source_activity": "Susun urutan dan tunjuk cara berwuduk secara berpandu.",
+      "source_focus": [
+        "Terangkan rukun, syarat sah dan sunat wuduk.",
+        "Jelaskan cara berwuduk dengan tertib."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 54,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 55,
+      "sp": "1.1.4",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا سكون",
+      "source_pdf_page": 32,
+      "source_activity": "Kenal tanda sukun dan baca perkataan secara talaqqi.",
+      "source_focus": [
+        "Baca kalimah yang mengandungi qalqalah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 56,
+      "sp": "4.1.2",
+      "content_topic_code": "4.1",
+      "content_topic": "Konsep Bersuci",
+      "statement": "ملقساناکن عملن بروضوء",
+      "source_pdf_page": 49,
+      "source_activity": "Susun urutan dan tunjuk cara berwuduk secara berpandu.",
+      "source_focus": [
+        "Jelaskan perkara yang membatalkan wuduk.",
+        "Huraikan hikmah berwuduk dan akibat tidak berwuduk."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 57,
+      "sp": "7.1.2",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "منوليس حروف جاوي تيدق برسامبوڠ دان برسامبوڠ",
+      "source_pdf_page": 68,
+      "source_activity": "Kelaskan huruf dan tulis bentuk bersambung atau tidak bersambung.",
+      "source_focus": [
+        "Kenal dan tulis huruf Jawi bersambung."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 58,
+      "sp": "1.1.5",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
+      "source_pdf_page": 32,
+      "source_activity": "Baca perkataan bertanda syaddah selepas model guru.",
+      "source_focus": [
+        "Kenal kalimah bertanda syaddah."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 59,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Kesempurnaan Solat",
+      "statement": "ملقساناکن عملي صلاة",
+      "source_pdf_page": 52,
+      "source_activity": "Latih urutan perbuatan dan bacaan solat melalui amali berpandu.",
+      "source_focus": [
+        "Nyatakan pengertian dan hukum solat."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 60,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Kenal padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 61,
+      "sp": "1.1.5",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
+      "source_pdf_page": 32,
+      "source_activity": "Baca perkataan bertanda syaddah selepas model guru.",
+      "source_focus": [
+        "Kenal kalimah bertanda syaddah."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 62,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Kesempurnaan Solat",
+      "statement": "ملقساناکن عملي صلاة",
+      "source_pdf_page": 52,
+      "source_activity": "Latih urutan perbuatan dan bacaan solat melalui amali berpandu.",
+      "source_focus": [
+        "Terangkan perlakuan solat secara tertib."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 63,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Kenal padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 64,
+      "sp": "1.1.5",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
+      "source_pdf_page": 32,
+      "source_activity": "Baca perkataan bertanda syaddah selepas model guru.",
+      "source_focus": [
+        "Baca kalimah bertanda syaddah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 65,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Kesempurnaan Solat",
+      "statement": "ملقساناکن عملي صلاة",
+      "source_pdf_page": 52,
+      "source_activity": "Latih urutan perbuatan dan bacaan solat melalui amali berpandu.",
+      "source_focus": [
+        "Jelaskan amali solat secara tertib."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 66,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Kenal padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 67,
+      "sp": "1.1.5",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
+      "source_pdf_page": 32,
+      "source_activity": "Baca perkataan bertanda syaddah selepas model guru.",
+      "source_focus": [
+        "Baca syaddah pada nun dan mim dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 68,
+      "sp": "4.2.1",
+      "content_topic_code": "4.2",
+      "content_topic": "Kesempurnaan Solat",
+      "statement": "ملقساناکن عملي صلاة",
+      "source_pdf_page": 52,
+      "source_activity": "Latih urutan perbuatan dan bacaan solat melalui amali berpandu.",
+      "source_focus": [
+        "Huraikan kesan solat secara tertib.",
+        "Huraikan akibat meninggalkan solat."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 69,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Kenal padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 70,
+      "sp": "1.1.5",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي تندا شدة",
+      "source_pdf_page": 32,
+      "source_activity": "Baca perkataan bertanda syaddah selepas model guru.",
+      "source_focus": [
+        "Baca lafaz al-Jalalah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 71,
+      "sp": "5.1.1",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "مڽايڠي ديري سنديري برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 57,
+      "source_activity": "Pilih amalan menyayangi diri dan tunjuk melalui lakonan.",
+      "source_focus": [
+        "Nyatakan pengertian menyayangi diri."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 72,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Sebut padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 73,
+      "sp": "1.1.6",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "source_pdf_page": 32,
+      "source_activity": "Baca kad campuran tanda dan baris secara individu.",
+      "source_focus": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 74,
+      "sp": "5.1.1",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "مڽايڠي ديري سنديري برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 57,
+      "source_activity": "Pilih amalan menyayangi diri dan tunjuk melalui lakonan.",
+      "source_focus": [
+        "Jelaskan cara menyayangi diri."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 75,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Sebut padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 76,
+      "sp": "1.1.6",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "source_pdf_page": 32,
+      "source_activity": "Baca kad campuran tanda dan baris secara individu.",
+      "source_focus": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 77,
+      "sp": "5.1.1",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "مڽايڠي ديري سنديري برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 57,
+      "source_activity": "Pilih amalan menyayangi diri dan tunjuk melalui lakonan.",
+      "source_focus": [
+        "Huraikan kelebihan dan akibat mengabaikannya.",
+        "Sarankan amalan adab menyayangi diri mengikut situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 78,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Sebut padanan Rumi-Jawi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 79,
+      "sp": "1.1.6",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "source_pdf_page": 32,
+      "source_activity": "Baca kad campuran tanda dan baris secara individu.",
+      "source_focus": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 80,
+      "sp": "5.1.2",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "منطاعتي الله ماللوءي عملن ذکر الله برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 57,
+      "source_activity": "Amalkan zikir berpandu dan pilih situasi untuk mengamalkannya.",
+      "source_focus": [
+        "Nyatakan pengertian mentaati Allah melalui zikrullah."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 81,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Tulis padanan Rumi-Jawi dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 82,
+      "sp": "1.1.6",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "source_pdf_page": 32,
+      "source_activity": "Baca kad campuran tanda dan baris secara individu.",
+      "source_focus": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 83,
+      "sp": "5.1.2",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "منطاعتي الله ماللوءي عملن ذکر الله برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 57,
+      "source_activity": "Amalkan zikir berpandu dan pilih situasi untuk mengamalkannya.",
+      "source_focus": [
+        "Jelaskan cara berzikir dalam kehidupan."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 84,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Tulis padanan Rumi-Jawi dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 85,
+      "sp": "1.1.6",
+      "content_topic_code": "1.1",
+      "content_topic": "Asas Bacaan al-Quran",
+      "statement": "ممباچ کلمة يڠ مڠاندوڠي ڤلباݢاي باريس دان تندا",
+      "source_pdf_page": 32,
+      "source_activity": "Baca kad campuran tanda dan baris secara individu.",
+      "source_focus": [
+        "Baca kalimah pelbagai baris dan tanda dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 86,
+      "sp": "5.1.2",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "منطاعتي الله ماللوءي عملن ذکر الله برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 57,
+      "source_activity": "Amalkan zikir berpandu dan pilih situasi untuk mengamalkannya.",
+      "source_focus": [
+        "Huraikan kelebihan zikrullah dan akibat mengabaikannya.",
+        "Sarankan amalan zikrullah berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 87,
+      "sp": "7.1.3",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "مڽبوت دان منوليس ڤادنن حروف رومي-جاوي",
+      "source_pdf_page": 68,
+      "source_activity": "Padankan kad Rumi dengan Jawi dan tulis padanan.",
+      "source_focus": [
+        "Tulis padanan Rumi-Jawi dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 88,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الفاتحة",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
+      "source_focus": [
+        "Baca al-Fatihah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 89,
+      "sp": "5.1.3",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "کسوڤنن ماکن دان مينوم برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 58,
+      "source_activity": "Lakonkan adab sebelum, semasa dan selepas makan.",
+      "source_focus": [
+        "Nyatakan pengertian makan dan minum secara sopan."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 90,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Kenal huruf vokal dan konsonan."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 91,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الفاتحة",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
+      "source_focus": [
+        "Baca al-Fatihah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 92,
+      "sp": "5.1.3",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "کسوڤنن ماکن دان مينوم برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 58,
+      "source_activity": "Lakonkan adab sebelum, semasa dan selepas makan.",
+      "source_focus": [
+        "Jelaskan caranya."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 93,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Kenal huruf vokal dan konsonan."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 94,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الفاتحة",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
+      "source_focus": [
+        "Baca al-Fatihah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 95,
+      "sp": "5.1.3",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "کسوڤنن ماکن دان مينوم برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 58,
+      "source_activity": "Lakonkan adab sebelum, semasa dan selepas makan.",
+      "source_focus": [
+        "Huraikan kelebihan adab makan dan minum serta akibat mengabaikannya.",
+        "Sarankan amalan berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 96,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Kenal huruf vokal dan konsonan."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 97,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الفاتحة",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
+      "source_focus": [
+        "Hafaz al-Fatihah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 98,
+      "sp": "5.1.4",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "برتڠݢوڠجواب ترهادڤ اهلي کلوارݢ برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 58,
+      "source_activity": "Pilih satu tanggungjawab keluarga dan demonstrasikan.",
+      "source_focus": [
+        "Nyatakan pengertian tanggungjawab terhadap keluarga."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 99,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Baca suku kata terbuka."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 100,
+      "sp": "1.2.1",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الفاتحة",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Fatihah secara berperingkat dengan semakan bacaan individu.",
+      "source_focus": [
+        "Hafaz al-Fatihah dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 101,
+      "sp": "5.1.4",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "برتڠݢوڠجواب ترهادڤ اهلي کلوارݢ برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 58,
+      "source_activity": "Pilih satu tanggungjawab keluarga dan demonstrasikan.",
+      "source_focus": [
+        "Jelaskan caranya."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 102,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Baca suku kata terbuka."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 103,
+      "sp": "1.2.2",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الإخلاص",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Ikhlas secara berperingkat dengan semakan lisan.",
+      "source_focus": [
+        "Baca al-Ikhlas dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 104,
+      "sp": "5.1.4",
+      "content_topic_code": "5.1",
+      "content_topic": "Pembentukan Karakter Peribadi Mukmin",
+      "statement": "برتڠݢوڠجواب ترهادڤ اهلي کلوارݢ برداسرکن سنة رسول الله ﷺ",
+      "source_pdf_page": 58,
+      "source_activity": "Pilih satu tanggungjawab keluarga dan demonstrasikan.",
+      "source_focus": [
+        "Huraikan kelebihan bertanggungjawab dan akibat mengabaikannya.",
+        "Sarankan amalan adab terhadap keluarga berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 105,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Baca suku kata terbuka."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 106,
+      "sp": "1.2.2",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الإخلاص",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Ikhlas secara berperingkat dengan semakan lisan.",
+      "source_focus": [
+        "Baca al-Ikhlas dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 107,
+      "sp": "6.1.1",
+      "content_topic_code": "6.1",
+      "content_topic": "Perjalanan Hidup Nabi Muhammad SAW",
+      "statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق٢ بݢيندا",
+      "source_pdf_page": 63,
+      "source_activity": "Susun kad peristiwa dan nyatakan satu teladan daripada kisah.",
+      "source_focus": [
+        "Nyatakan keistimewaan salasilah Rasulullah sebelah bapa dan ibu."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 108,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Tulis suku kata terbuka dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 109,
+      "sp": "1.2.2",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الإخلاص",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Ikhlas secara berperingkat dengan semakan lisan.",
+      "source_focus": [
+        "Hafaz al-Ikhlas dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 110,
+      "sp": "6.1.1",
+      "content_topic_code": "6.1",
+      "content_topic": "Perjalanan Hidup Nabi Muhammad SAW",
+      "statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق٢ بݢيندا",
+      "source_pdf_page": 63,
+      "source_activity": "Susun kad peristiwa dan nyatakan satu teladan daripada kisah.",
+      "source_focus": [
+        "Terangkan keistimewaan dan irhas dalam kelahiran dan kehidupan kanak-kanak baginda."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 111,
+      "sp": "1.2.2",
+      "content_topic_code": "1.2",
+      "content_topic": "Bacaan dan Hafazan",
+      "statement": "ممباچ دان مڠحفظ سورة الإخلاص",
+      "source_pdf_page": 35,
+      "source_activity": "Baca dan hafaz al-Ikhlas secara berperingkat dengan semakan lisan.",
+      "source_focus": [
+        "Hafaz al-Ikhlas dengan betul dan bertajwid."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 112,
+      "sp": "6.1.1",
+      "content_topic_code": "6.1",
+      "content_topic": "Perjalanan Hidup Nabi Muhammad SAW",
+      "statement": "منالدني ڤريستيوا کالهيرن نبي محمد ﷺ دان کهيدوڤن کانق٢ بݢيندا",
+      "source_pdf_page": 63,
+      "source_activity": "Susun kad peristiwa dan nyatakan satu teladan daripada kisah.",
+      "source_focus": [
+        "Jelaskan tindakan yang boleh dicontohi daripada ibrah peristiwa tersebut berdasarkan situasi."
+      ],
+      "status": "CONTENT_PENDING"
+    },
+    {
+      "pdp": 113,
+      "sp": "7.1.4",
+      "content_topic_code": "7.1",
+      "content_topic": "Asas Membaca dan Menulis Jawi",
+      "statement": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+      "source_pdf_page": 69,
+      "source_activity": "Gabung dua suku kata terbuka, kemudian baca dan tulis perkataan.",
+      "source_focus": [
+        "Tulis suku kata terbuka dengan betul."
+      ],
+      "status": "CONTENT_PENDING"
+    }
+  ],
+  "content": [
+    {
+      "pdp": 1,
+      "sp": "1.1.1",
+      "title": "Kenal huruf hijaiyah: ا ب ت ث ج",
+      "objective": "Mengenal pasti empat daripada lima huruf tunggal yang ditunjukkan.",
+      "phases": {
+        "engagement": "Guru memperlihatkan kad huruf besar secara berturutan.",
+        "exploration": "Murid memadankan kad huruf yang sama.",
+        "explanation": "Guru memperkenalkan nama huruf dan ciri titik melalui model yang betul.",
+        "elaboration": "Murid bermain padanan kad huruf dalam kumpulan kecil.",
+        "evaluation": "Murid menunjuk empat daripada lima huruf yang disebut guru."
+      },
+      "remedial": "Gunakan tiga kad besar dan ulang model.",
+      "enrichment": "Kenal pasti huruf sama dalam susunan rawak.",
+      "materials": "Kad huruf hijaiyah",
+      "pbd": "Murid menunjuk empat daripada lima huruf yang disebut guru.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 2,
+      "sp": "2.1.1",
+      "title": "Tuntutan memberi salam",
+      "objective": "Menyatakan tuntutan hadis tentang memberi salam dan satu situasi sesuai.",
+      "phases": {
+        "engagement": "Guru lakonkan dua rakan bertemu.",
+        "exploration": "Murid bandingkan pertemuan dengan dan tanpa salam.",
+        "explanation": "Guru menerangkan tuntutan memberi salam berdasarkan kandungan hadis DK tanpa mereka petikan hadis.",
+        "elaboration": "Murid pilih kad situasi dan nyatakan amalan memberi salam.",
+        "evaluation": "Murid menyatakan tuntutan serta satu situasi yang sesuai."
+      },
+      "remedial": "Beri pilihan gambar pertemuan.",
+      "enrichment": "Cadangkan situasi lain untuk mengamalkan salam.",
+      "materials": "Kad situasi, sumber hadis DK",
+      "pbd": "Murid menyatakan tuntutan serta satu situasi yang sesuai.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Nyatakan tuntutan hadis memberi salam."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 3,
+      "sp": "7.1.1",
+      "title": "Kenal huruf Jawi: ا ب ت ث",
+      "objective": "Mengenal pasti empat huruf Jawi tunggal melalui bentuk dan titik.",
+      "phases": {
+        "engagement": "Guru tunjuk kad huruf besar.",
+        "exploration": "Murid padankan bentuk yang sama.",
+        "explanation": "Guru jelaskan perbezaan titik pada huruf sasaran.",
+        "elaboration": "Murid pilih dan susun kad huruf mengikut contoh.",
+        "evaluation": "Murid menunjukkan empat huruf yang disebut atau ditunjukkan guru."
+      },
+      "remedial": "Sediakan dua pilihan huruf pada satu masa.",
+      "enrichment": "Cari huruf sasaran dalam susunan baharu.",
+      "materials": "Kad Jawi, papan putih",
+      "pbd": "Murid menunjukkan empat huruf yang disebut atau ditunjukkan guru.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 4,
+      "sp": "1.1.1",
+      "title": "Kenal huruf hijaiyah: ح خ د ذ ر",
+      "objective": "Mengenal pasti empat daripada lima huruf tunggal melalui kad rawak.",
+      "phases": {
+        "engagement": "Ulang kad huruf yang pernah diperkenalkan.",
+        "exploration": "Murid kumpulkan kad huruf mengikut persamaan bentuk.",
+        "explanation": "Guru perkenalkan nama dan perbezaan bentuk serta titik.",
+        "elaboration": "Murid padankan huruf model dengan kad yang bercampur.",
+        "evaluation": "Murid menunjukkan empat huruf yang disebut guru."
+      },
+      "remedial": "Gunakan dua kad berbeza dahulu.",
+      "enrichment": "Padankan huruf baharu dengan kad pelbagai saiz.",
+      "materials": "Kad huruf hijaiyah",
+      "pbd": "Murid menunjukkan empat huruf yang disebut guru.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 5,
+      "sp": "2.1.1",
+      "title": "Hukum memberi dan menjawab salam",
+      "objective": "Menyatakan hukum memulakan salam dan menjawab salam dalam situasi individu.",
+      "phases": {
+        "engagement": "Guru lakonkan pertemuan dua orang Muslim.",
+        "exploration": "Murid membezakan orang yang memberi salam dan yang menjawab.",
+        "explanation": "Guru jelaskan memulakan salam sunat dan menjawab salam yang ditujukan kepada individu adalah wajib; gunakan situasi mudah.",
+        "elaboration": "Murid susun kad hukum mengikut dua watak dan lakonkan pertemuan.",
+        "evaluation": "Murid menyatakan dua hukum berdasarkan situasi yang diberikan."
+      },
+      "remedial": "Gunakan kad sunat dan wajib dengan bimbingan.",
+      "enrichment": "Jelaskan perbezaan tindakan pemberi dan penerima salam.",
+      "materials": "Kad watak dan hukum, DK",
+      "pbd": "Murid menyatakan dua hukum berdasarkan situasi yang diberikan.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Terangkan hukum memberi dan menjawab salam."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 6,
+      "sp": "7.1.1",
+      "title": "Kenal huruf Jawi: ج چ ح خ",
+      "objective": "Mengenal pasti empat huruf Jawi melalui bentuk dan bilangan titik.",
+      "phases": {
+        "engagement": "Guru tunjuk kad ج dan چ.",
+        "exploration": "Murid membandingkan bentuk serta titik.",
+        "explanation": "Guru modelkan nama huruf dan bezakan titik mengikut kad.",
+        "elaboration": "Murid bermain padanan kad huruf berpasangan.",
+        "evaluation": "Murid menunjuk empat huruf yang diminta guru."
+      },
+      "remedial": "Gunakan kad besar dan pilihan dua huruf.",
+      "enrichment": "Kenal pasti huruf dalam susunan bercampur.",
+      "materials": "Kad Jawi",
+      "pbd": "Murid menunjuk empat huruf yang diminta guru.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 7,
+      "sp": "1.1.1",
+      "title": "Kenal huruf hijaiyah: ز س ش ص ض",
+      "objective": "Mengenal pasti empat daripada lima huruf tunggal.",
+      "phases": {
+        "engagement": "Guru tunjuk kad س dan ش.",
+        "exploration": "Murid mengasingkan kad berdasarkan titik.",
+        "explanation": "Guru perkenalkan nama dan ciri huruf sasaran.",
+        "elaboration": "Murid bermain cari kad yang sepadan dengan model.",
+        "evaluation": "Murid menunjukkan empat huruf daripada lima yang disebut guru."
+      },
+      "remedial": "Hadkan pilihan kepada dua huruf dan ulang.",
+      "enrichment": "Kenal huruf dalam susunan yang berubah.",
+      "materials": "Kad huruf hijaiyah",
+      "pbd": "Murid menunjukkan empat huruf daripada lima yang disebut guru.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf hijaiyah tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 8,
+      "sp": "2.1.1",
+      "title": "Cara memberi dan menjawab salam",
+      "objective": "Menunjukkan cara memberi dan menjawab salam melalui satu lakonan berpasangan.",
+      "phases": {
+        "engagement": "Guru modelkan pertemuan dengan ucapan salam.",
+        "exploration": "Murid dengar model ucapan dan jawapan.",
+        "explanation": "Guru menunjukkan ucapan السلام عليكم dan jawapan وعليكم السلام dengan sopan.",
+        "elaboration": "Murid berlatih pertemuan dengan bertukar peranan.",
+        "evaluation": "Guru perhatikan ucapan dan jawapan dalam lakonan."
+      },
+      "remedial": "Gunakan kad lafaz dan bimbing sebutan.",
+      "enrichment": "Lakonkan pertemuan dalam situasi sekolah lain.",
+      "materials": "Kad lafaz, kad situasi",
+      "pbd": "Guru perhatikan ucapan dan jawapan dalam lakonan.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Jelaskan cara memberi dan menjawab salam mengikut sunnah."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 9,
+      "sp": "7.1.1",
+      "title": "Kenal huruf Jawi: د ذ ر ز ژ",
+      "objective": "Mengenal pasti empat daripada lima huruf Jawi tunggal melalui bentuk dan titik.",
+      "phases": {
+        "engagement": "Tunjuk kad ر dan ز.",
+        "exploration": "Murid membandingkan bentuk huruf dan titik.",
+        "explanation": "Guru modelkan nama lima huruf berpandukan carta Jawi.",
+        "elaboration": "Murid susun kad mengikut bentuk dan bilangan titik.",
+        "evaluation": "Murid menunjukkan empat huruf yang disebut guru."
+      },
+      "remedial": "Gunakan model besar dengan titik berwarna.",
+      "enrichment": "Padankan huruf dalam susunan rawak.",
+      "materials": "Carta Jawi, kad huruf",
+      "pbd": "Murid menunjukkan empat huruf yang disebut guru.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 10,
+      "sp": "1.1.1",
+      "title": "Sebutan huruf hijaiyah terpilih",
+      "objective": "Menyebut empat daripada lima huruf ا ب ت ث ج mengikut model makhraj guru.",
+      "phases": {
+        "engagement": "Guru tunjuk kad huruf yang telah dipelajari.",
+        "exploration": "Murid mendengar dan meniru model setiap huruf.",
+        "explanation": "Guru memperbetul makhraj secara individu tanpa tergesa-gesa.",
+        "elaboration": "Murid berlatih bergilir dengan kad rawak dan guru mendengar.",
+        "evaluation": "Guru merekod empat sebutan tepat daripada lima huruf."
+      },
+      "remedial": "Ulang satu huruf pada satu masa dengan model.",
+      "enrichment": "Sebut huruf sasaran dalam susunan baharu.",
+      "materials": "Kad hijaiyah, model bacaan guru",
+      "pbd": "Guru merekod empat sebutan tepat daripada lima huruf.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Sebut dengan makhraj yang betul."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 11,
+      "sp": "2.1.1",
+      "title": "Kesan amalan memberi salam",
+      "objective": "Menyatakan satu kesan memberi salam dan satu tindakan sesuai berdasarkan situasi.",
+      "phases": {
+        "engagement": "Guru tunjuk situasi rakan baru masuk kelas.",
+        "exploration": "Murid bandingkan reaksi watak apabila disambut dengan salam.",
+        "explanation": "Guru bincangkan kesan kasih sayang dan hubungan baik.",
+        "elaboration": "Murid pilih satu kad situasi dan cadangkan tindakan yang sesuai.",
+        "evaluation": "Murid menyatakan satu kesan dan satu tindakan."
+      },
+      "remedial": "Gunakan pilihan jawapan bergambar.",
+      "enrichment": "Cadangkan cara mengamalkan salam dengan sopan di rumah.",
+      "materials": "Kad situasi dan emosi",
+      "pbd": "Murid menyatakan satu kesan dan satu tindakan.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Huraikan kesan amalan memberi salam.",
+        "Sarankan tindakan berdasarkan situasi."
+      ],
+      "jawi_editorial_review_required": true
+    },
+    {
+      "pdp": 12,
+      "sp": "7.1.1",
+      "title": "Kenal huruf Jawi: س ش ص ض ط",
+      "objective": "Mengenal pasti empat daripada lima huruf Jawi tunggal dengan betul.",
+      "phases": {
+        "engagement": "Guru tunjuk huruf س dan ش.",
+        "exploration": "Murid cari kad yang sama dan bandingkan titik.",
+        "explanation": "Guru memperkenalkan nama huruf serta bentuk yang membezakan.",
+        "elaboration": "Murid bermain cari pasangan huruf dan susun semula kad.",
+        "evaluation": "Murid menunjuk empat daripada lima huruf yang diminta."
+      },
+      "remedial": "Kurangkan pilihan kad dan gunakan saiz besar.",
+      "enrichment": "Kenal pasti huruf sasaran dalam gabungan kad lama.",
+      "materials": "Kad Jawi dan carta huruf",
+      "pbd": "Murid menunjuk empat daripada lima huruf yang diminta.",
+      "emk": "Bahasa dan nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "reflection_mode": "auto_or_manual",
+      "status": "DRAFT_CONTENT",
+      "source_focus": [
+        "Kenal huruf Jawi tunggal."
+      ],
+      "jawi_editorial_review_required": true
+    }
+  ]
+}
