@@ -303,4 +303,12 @@ def request_native_sequence_rph(selection, fmt, *, opener=None):
                     raise NativeRPHUnavailable("Invalid Word archive")
         except (OSError,ValueError,BadZipFile):
             raise NativeRPHUnavailable("Invalid Word archive") from None
+    if (args.get("subject") == "MATH" and args.get("year") == 3
+            and route == SEQUENCE_ROUTE and re.fullmatch(r"MT3-PDP-\d{3}", args.get("lesson", ""))):
+        from web import math_sk_archive
+        if math_sk_archive.available:
+            try:
+                return math_sk_archive.render(args["lesson"], fmt, teacher)
+            except Exception as exc:
+                raise NativeRPHUnavailable("Mathematics Year 3 master unavailable") from exc
     return io.BytesIO(contents)

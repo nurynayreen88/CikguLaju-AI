@@ -390,3 +390,8 @@ except Exception as _private_word_stage_error:
     # Never log HTTP request details, credentials or Storage paths.
     print("CIKGULAJU_BM_KSSR_PRIVATE_WORD_STAGE_FAILED",
           type(_private_word_stage_error).__name__, flush=True)
+
+# Verify the Year 3 private archive outside the Web boot path.
+from threading import Thread
+from web.math_sk_archive import check_production as check_math_year3_archive
+Thread(target=check_math_year3_archive, name="math-year3-master", daemon=True).start()
