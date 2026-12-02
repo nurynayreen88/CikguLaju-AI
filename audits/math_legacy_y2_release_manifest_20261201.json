@@ -17,14 +17,18 @@
   },
   "combined_evidence": {
     "status": "PASS",
-    "candidate_head": "f22002462d16fb6c6e36816cb4a5445de56bd8ba",
-    "run_id": 46822098963,
-    "batch01_per_native_version": "10/10",
+    "candidate_head": "923db808a41f52825454a9271827b1344e51ea1b",
+    "run_id": 46823547612,
+    "batch02_per_native_version": "30/30",
     "jobs": [
-      143258080223,
-      143258080674
+      143262916393,
+      143262916745
     ],
-    "scope": "First ten only, original independent PDF and reviewed Word, both engines. Guard and premium standard tests passed."
+    "artifacts": [
+      15577470199,
+      15575893927
+    ],
+    "scope": "Cumulative PdP001–030; independent native PDF and Word; both engines and guard passed."
   },
   "header_evidence": {
     "status": "PASS",
@@ -52,8 +56,8 @@
     },
     "runtime_layout_commit": "677a564ba44cb2172a284c1237d9e0984f2b18ce",
     "automatic_reflection_commit": "35849cade876c7a62b22863a8bc3e50132fea0f6",
-    "current_audit_run_id": 46822098963,
-    "current_audit_status": "PASS_10_OF_10_BOTH_ENGINES_NATIVE_PDF",
+    "current_audit_run_id": 46823547612,
+    "current_audit_status": "PASS_30_OF_30_BOTH_ENGINES_NATIVE_PDF",
     "typography_test_commit": "d211dd62ba1ee98c5ba96e30a61200cbd2569e1a",
     "native_api_fixture_commit": "ae85d0a2f4ce29dd90df76f89114310ef98f7a07",
     "multiline_sp_audit_commit": "eba9e7c542bf0d2e0e399b05f9baf1fd6bcfce8d",
@@ -111,6 +115,19 @@
       "word_reflection_pt": 9,
       "visual_contact_sheet": "10 original native PDFs inspected; single A4 pages, original 4-section layout and smaller font. Owner permits original independent rendering; do not claim matching layout.",
       "prior_ci_issues": "Only 7.75pt vs 9pt reflection font mismatch on current live native engine. Content and A4 checks passed."
+    },
+    "batch02_visual": {
+      "status": "PASS",
+      "source_artifact": 15575893927,
+      "scope": "PdP011–030, visual overview inspected of all 20 native PDFs and all 20 Word print PDFs; all one page, no obvious clipping. Native original layout retained.",
+      "native_pdf": 20,
+      "word_print": 20
+    },
+    "batch01_live": {
+      "status": "PASS",
+      "deploy": "dep-dc7rdevs0eoc73d1d89g",
+      "activation_log": "MATH_SK_LEGACY_Y2_RELEASE_ACTIVE 10",
+      "synthetic_word_pdf": "PASS MT2-PDP-003"
     }
   },
   "candidate_git_blobs": {
@@ -137,12 +154,14 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Approved first ten for staged rollout; actual authenticated Word/PDF smoke required during service startup. Customer teacher download not yet verified. No subsequent lesson approved.",
-  "release_priority": "First 10 only; 101 retain prior output. Owner approved original independent native PDF.",
+  "blocker": "Approved 30 for startup-controlled rollout. Verify authenticated internal Word/PDF smoke for 003 and corrected 012; customer account download not yet verified.",
+  "release_priority": "20 additional RPH (011–030), cumulative 30; remaining 81 retain prior output.",
   "current_deploy_observation": {
-    "web_last_live": "1f4f030ddddde2bb7eb29777bc433572d64b03d7",
-    "native_merged": "36e0806dc3adbb3445585ae7a9d21148b8d6c51d",
-    "note": "Owner directed original independent native PDF and immediate staged publication; no RPT changes."
+    "native_latest": "4d4ab776f417adf88790e69b869662e8930cc32b",
+    "native_last_live": "4d4ab776f417adf88790e69b869662e8930cc32b",
+    "web_latest": "1f4f030ddddde2bb7eb29777bc433572d64b03d7",
+    "web_status": "live",
+    "note": "Existing RPT and other subjects unchanged."
   },
   "approved_lesson_ids": [
     "MT2-PDP-001",
@@ -154,19 +173,49 @@
     "MT2-PDP-007",
     "MT2-PDP-008",
     "MT2-PDP-009",
-    "MT2-PDP-010"
+    "MT2-PDP-010",
+    "MT2-PDP-011",
+    "MT2-PDP-012",
+    "MT2-PDP-013",
+    "MT2-PDP-014",
+    "MT2-PDP-015",
+    "MT2-PDP-016",
+    "MT2-PDP-017",
+    "MT2-PDP-018",
+    "MT2-PDP-019",
+    "MT2-PDP-020",
+    "MT2-PDP-021",
+    "MT2-PDP-022",
+    "MT2-PDP-023",
+    "MT2-PDP-024",
+    "MT2-PDP-025",
+    "MT2-PDP-026",
+    "MT2-PDP-027",
+    "MT2-PDP-028",
+    "MT2-PDP-029",
+    "MT2-PDP-030"
   ],
   "pending_batch_lesson_ids": [
-    "MT2-PDP-001",
-    "MT2-PDP-002",
-    "MT2-PDP-003",
-    "MT2-PDP-004",
-    "MT2-PDP-005",
-    "MT2-PDP-006",
-    "MT2-PDP-007",
-    "MT2-PDP-008",
-    "MT2-PDP-009",
-    "MT2-PDP-010"
+    "MT2-PDP-011",
+    "MT2-PDP-012",
+    "MT2-PDP-013",
+    "MT2-PDP-014",
+    "MT2-PDP-015",
+    "MT2-PDP-016",
+    "MT2-PDP-017",
+    "MT2-PDP-018",
+    "MT2-PDP-019",
+    "MT2-PDP-020",
+    "MT2-PDP-021",
+    "MT2-PDP-022",
+    "MT2-PDP-023",
+    "MT2-PDP-024",
+    "MT2-PDP-025",
+    "MT2-PDP-026",
+    "MT2-PDP-027",
+    "MT2-PDP-028",
+    "MT2-PDP-029",
+    "MT2-PDP-030"
   ],
   "startup_native_review": true
 }
