@@ -363,6 +363,19 @@ def main():
                         row["issues"].append(f"{fmt}:HTTP_{res.status_code}:{res.get_json(silent=True)}")
                         continue
                     data=res.data
+                    if fmt=="word":
+                        # Verify exact bytes survive the new scope adapter and
+                        # malformed single-table structures cannot bypass it.
+                        assert bridge_module.compact_sequence_word_notes(data,selection)==data
+                        bad=Document(BytesIO(data))
+                        bad.tables[0].cell(2,0).text="INVALID"
+                        buf=BytesIO();bad.save(buf)
+                        try:
+                            bridge_module.compact_sequence_word_notes(buf.getvalue(),selection)
+                        except ValueError:
+                            pass
+                        else:
+                            raise AssertionError("Malformed one-table document accepted")
                     ext=".docx" if fmt=="word" else "_native.pdf"
                     (a.output/(stem+ext)).write_bytes(data)
                     text,geometry=inspect(data,fmt)

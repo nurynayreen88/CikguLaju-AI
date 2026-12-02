@@ -248,6 +248,59 @@ def _source_text(runtime, state):
     return text
 
 
+
+def compact_sequence_word_notes(document, selection):
+    """Preserve a verified single-table mainstream Year 2 Maths Word master.
+
+    Only the new exact structure bypasses legacy Notes column resizing.
+    All other shapes use the existing validator; subsequent quality checks
+    and entitlement handling remain unchanged.
+    """
+    from xml.etree import ElementTree as ET
+    ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+    scope=(selection.get("year")==2 and selection.get("subject")=="MATH"
+           and selection.get("lesson") in {f"MT2-PDP-{n:03d}" for n in range(1,112)})
+    if not scope:
+        return compact_web_word_notes(document)
+    with ZipFile(io.BytesIO(document)) as archive:
+        root=ET.fromstring(archive.read("word/document.xml"))
+    tables=root.findall("./w:body/w:tbl",ns)
+    if len(tables)!=1:
+        return compact_web_word_notes(document)
+    t=tables[0]
+    rows=t.findall("./w:tr",ns)
+    labels=("Tajuk","Standard Kandungan","Standard Pembelajaran",
+            "Objektif Pembelajaran","Kriteria Kejayaan","Pengetahuan Sedia Ada",
+            "Bahan Bantu Mengajar","EMK / NILAI","KBAT / PAK21","Pentaksiran",
+            "Set Induksi","Aktiviti Utama","Penutup","Pemulihan / Pengayaan","Refleksi")
+    def cells(row):return row.findall("./w:tc",ns)
+    def plain(el):return "".join(x.text or "" for x in el.findall(".//w:t",ns))
+    def span(cell):
+        node=cell.find("./w:tcPr/w:gridSpan",ns)
+        return node.get("{"+ns["w"]+"}val") if node is not None else "1"
+    if len(t.findall("./w:tblGrid/w:gridCol",ns))!=3 or len(rows)!=len(labels)+1:
+        raise ValueError("Unexpected single-table Maths grid")
+    if any(len(cells(row))!=2 for row in rows):
+        raise ValueError("Unexpected single-table Maths cells")
+    left,right=cells(rows[0])
+    profile=[plain(p) for p in left.findall("./w:p",ns)]
+    subject=[plain(p) for p in right.findall("./w:p",ns)]
+    if ([span(left),span(right)]!=["2","1"]
+            or len(profile)!=5 or not all(p.startswith(k) for p,k in zip(profile,("Kelas","Tarikh","Hari","Masa","Bilangan Murid")))
+            or subject!=["Mata PelajaranMatematik","Tahun/TingkatanTahun 2"]):
+        raise ValueError("Unexpected single-table Maths identity")
+    for row,label in zip(rows[1:],labels):
+        left,right=cells(row)
+        if [span(left),span(right)]!=["1","2"] or plain(left)!=label:
+            raise ValueError("Unexpected single-table Maths section")
+        if label!="Refleksi" and not plain(right).strip():
+            raise ValueError("Empty single-table Maths section")
+    titles=root.findall("./w:body/w:p",ns)
+    if not any(plain(p).casefold()=="rancangan pengajaran harian" for p in titles):
+        raise ValueError("Missing single-table Maths title")
+    return document
+
+
 def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v1/sequence"):
     if not all(callable(getattr(runtime, x, None)) for x in (
             "_sm2542_rows", "_sm2542_unique_units", "_commit_multi_sp",
@@ -404,7 +457,7 @@ def create_native_sequence_rph_blueprint(runtime, *, url_prefix="/internal/rph/v
                 raise ValueError("Invalid RPH length")
             content = path.read_bytes()
             if fmt == "word":
-                content = compact_web_word_notes(content)
+                content = compact_sequence_word_notes(content, sel)
                 if not content.startswith(b"PK\x03\x04"):
                     raise ValueError("Invalid Word file")
                 with ZipFile(io.BytesIO(content)) as archive:
