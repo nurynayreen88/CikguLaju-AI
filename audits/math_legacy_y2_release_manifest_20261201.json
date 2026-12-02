@@ -105,7 +105,17 @@
       "cause": "Web legacy Notes compactor rejects one-table documents; direct Telegram selection MT2-PDP-003 passed on both versions.",
       "next": "Scope-limited exact single-table shape validation; keep all subsequent document quality checks."
     },
-    "pdf_policy": "Owner 2026-12-02: restore original independent native RPH PDF writer, retain new Word formatting; RPT conversion unchanged. Native PDF layout can differ; content checks retained."
+    "pdf_policy": "Owner 2026-12-02: restore original independent native RPH PDF writer, retain new Word formatting; RPT conversion unchanged. Native PDF layout can differ; content checks retained.",
+    "native_pdf_original_layout": {
+      "status": "FOCUSED_LOCAL_PASS",
+      "source_run": 46821689889,
+      "source_artifact": 15575974090,
+      "manual_and_auto_reflection_checks": 20,
+      "original_native_pdf_reflection_pt": 7.75,
+      "word_reflection_pt": 9,
+      "visual_contact_sheet": "10 original native PDFs inspected; single A4 pages, original 4-section layout and smaller font. Owner permits original independent rendering; do not claim matching layout.",
+      "prior_ci_issues": "Only 7.75pt vs 9pt reflection font mismatch on current live native engine. Content and A4 checks passed."
+    }
   },
   "candidate_git_blobs": {
     "web/math_legacy_y23_candidate_runtime.py": "4200d212cbd78d1ab77df8c36f9ae3c25ad64bd5",
@@ -117,7 +127,7 @@
     "audits/math_legacy_y2_jisim_source_mapping_20261201.json": "762aa155f74f50c7aaf42c9325d617659df1a7a8",
     "audits/math_legacy_y2_content_followup_batch05_20261201.json": "7300ee463535a752166a00e77d983275f196fbba",
     "audits/math_legacy_y23_number_mapping_followup_20261201.json": "6577856a0bb8fe2540d84521d10fb345ee83aa9f",
-    "tools/audit_math_legacy_y23_20261130.py": "fb63ac052c8070e54943b1807229d8928fc81309",
+    "tools/audit_math_legacy_y23_20261130.py": "3334260f9fcd9656d71f97829a59389f2a32bf40",
     "audits/math_legacy_y2_content_followup_batch06_20261201.json": "c687ac1e83e8b62bd9cceabd81ca97dc07e2633a",
     "audits/math_legacy_y2_content_followup_batch07_20261201.json": "9f9aee7ddbbbea149df65d937072a30da4cbff48",
     "audits/math_legacy_y2_content_followup_batch08_20261201.json": "c1ee70d74b82bc07167679b5a0b0d197cebddf47",
@@ -131,7 +141,7 @@
     "web_commit": "3902019bf1489727988e21572079534df0af9705",
     "native_commit": "b04a499a0041746069e3a7ef8e62c828316b8e4d"
   },
-  "blocker": "Focused native Word and original PDF QA pending. Remote converter no longer needed for ordinary RPH.",
+  "blocker": "Re-run focused native QA with original PDF reflection font; production preflight and batch activation remain pending.",
   "release_priority": "Cumulative batches of ten, first 001–010, remaining lessons retain original output; final batch 111.",
   "current_deploy_observation": {
     "native_live": "b04a499a0041746069e3a7ef8e62c828316b8e4d",

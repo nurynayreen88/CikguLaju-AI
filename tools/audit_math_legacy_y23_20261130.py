@@ -183,7 +183,7 @@ def check_full_standards(text, expected):
             return False
     return True
 
-def reflection_9pt(data,fmt):
+def reflection_9pt(data,fmt,*,native_pdf=False):
     if fmt=="word":
         doc=Document(BytesIO(data))
         rows=[row for table in doc.tables for row in table.rows
@@ -199,7 +199,8 @@ def reflection_9pt(data,fmt):
             return False
         label=labels[0]
         body=[s for s in spans if s["bbox"][0]>label["bbox"][2] and s["bbox"][1]>=label["bbox"][1]-20 and s["bbox"][3]<pdf[0].rect.height-20 and s["text"].strip()]
-        return abs(label["size"]-9)<0.1 and bool(body) and all(abs(s["size"]-9)<0.1 for s in body if s["bbox"][1]>=label["bbox"][1]-2)
+        expected_size=7.75 if native_pdf else 9
+        return abs(label["size"]-expected_size)<0.1 and bool(body) and all(abs(s["size"]-expected_size)<0.1 for s in body if s["bbox"][1]>=label["bbox"][1]-2)
 
 def check_native_pdf_activities(text,detail):
     """Native writer need not insert Word's step numbering; all source steps required."""
@@ -430,7 +431,7 @@ def main():
                             auto_text,auto_geometry=inspect(auto.data,fmt)
                             auto_folded=normalize_bbm(auto_text)
                             expected=normalize_bbm("____ orang murid dapat "+candidate.Y2_REFLECTION_TARGETS[lesson]+". ____ orang murid belum menguasai; "+candidate.Y2_NUMBER_SUPPORT[lesson]["pemulihan"].rstrip(".")+".")
-                            if not reflection_9pt(auto.data,fmt): row["issues"].append(fmt+"_AUTO_REFLECTION_FONT_9PT")
+                            if not reflection_9pt(auto.data,fmt,native_pdf=fmt=="pdf"): row["issues"].append(fmt+"_AUTO_REFLECTION_FONT_MISMATCH")
                             if expected not in auto_folded or auto_geometry is False:
                                 row["issues"].append(fmt+"_AUTO_REFLECTION_MISMATCH")
                     row[fmt+"_sha256"]=hashlib.sha256(data).hexdigest()
@@ -442,7 +443,7 @@ def main():
                         if objective not in folded:
                             row["issues"].append(fmt+"_REVISED_OBJECTIVE_NOT_FOUND")
                     if geometry is False: row["issues"].append("NATIVE_PDF_PAGE_GEOMETRY")
-                    if not reflection_9pt(data,fmt): row["issues"].append(fmt+"_REFLECTION_FONT_9PT")
+                    if not reflection_9pt(data,fmt,native_pdf=fmt=="pdf"): row["issues"].append(fmt+"_REFLECTION_FONT_MISMATCH")
                     for label in ("standard kandungan","standard pembelajaran","refleksi",teacher["class"].casefold()):
                         if label not in folded: row["issues"].append(fmt+"_MISSING_"+label)
                     # Each semicolon-separated source SP must be checked independently.
