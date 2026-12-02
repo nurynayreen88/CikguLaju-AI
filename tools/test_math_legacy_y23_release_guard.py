@@ -158,6 +158,18 @@ class ConverterGuardTests(unittest.TestCase):
                         self.assertFalse(output.exists())
                         self.assertFalse(path.with_suffix(".pdf.tmp").exists())
 
+    def test_native_pdf_uses_original_writer_without_conversion(self):
+        from web import math_legacy_y23_premium_header as header
+        from unittest.mock import Mock
+        runtime=SimpleNamespace(create_word_file=Mock(),create_pdf_file=Mock(return_value="native"))
+        prepare=Mock(side_effect=lambda rt,s,txt:(s,txt+" reviewed"))
+        state={"task":"rph","subject":"Matematik","year":"Tahun 2","pdp_sequence_code":"MT2-PDP-003"}
+        with patch.object(header,"word_to_pdf") as converter:
+            header.install_private_header(runtime,private_qa=True,prepare_input=prepare,native_pdf=True)
+            self.assertEqual(runtime.create_pdf_file(state,"source",123),"native")
+            prepare.assert_called_once_with(runtime,state,"source")
+            converter.assert_not_called()
+
     def test_scope_and_cleanup_without_native_pdf_fallback(self):
         from web import math_legacy_y23_premium_header as header
         from unittest.mock import Mock
