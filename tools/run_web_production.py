@@ -91,6 +91,10 @@ app.register_blueprint(create_kp2027_english_rph())
 import threading as _english_rph_threading
 _english_rph_threading.Thread(target=check_kp2027_english_rph, name="kp2027-english-rph-probe", daemon=True).start()
 
+from web.kp2027_moral_y1_rph_web import create_blueprint as create_kp2027_moral_rph, check_production as check_kp2027_moral_rph
+app.register_blueprint(create_kp2027_moral_rph())
+_english_rph_threading.Thread(target=check_kp2027_moral_rph, name="kp2027-moral-rph-probe", daemon=True).start()
+
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.
 from web.kp2027_pj_private_web import create_blueprint as create_kp2027_pj_private
 app.register_blueprint(create_kp2027_pj_private())

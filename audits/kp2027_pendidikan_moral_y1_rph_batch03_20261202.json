@@ -1,0 +1,579 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "57/57 mapped SP and content topics matched whitespace-normalized original DK text extraction; visual PDF and raw hash not rechecked"
+  },
+  "scope": "025–036 shared A/B; family roles and care; fictional or voluntary examples; timing, print and release pending",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-025",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Peranan Ahli Keluarga",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Kenali Peranan Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Menyatakan peranan ahli keluarga.",
+        "pdf_page": 38
+      },
+      "objective": "Menyatakan peranan ahli keluarga dalam kehidupan seharian.",
+      "success_criteria": "Nyatakan tiga peranan daripada empat situasi keluarga rekaan.",
+      "set_induction": "Guru paparkan gambar ahli keluarga menyediakan makanan, mengemas dan membantu belajar.",
+      "main_activities": [
+        {
+          "title": "Kenal peranan",
+          "steps": [
+            "Murid mengenal tindakan menjaga, membimbing dan membantu melalui kad gambar tanpa menetapkan tugasan mengikut jantina."
+          ]
+        },
+        {
+          "title": "Padankan tindakan",
+          "steps": [
+            "Pasangan memadankan empat situasi dengan peranan yang sesuai dan menerangkan pilihan."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga peranan ahli keluarga daripada empat gambar baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa ahli keluarga saling membantu.",
+      "remedial": "Gunakan dua kad pilihan dan rangka ayat.",
+      "enrichment": "Cadangkan satu lagi peranan yang sesuai.",
+      "materials": "Kad gambar keluarga rekaan, kad tindakan",
+      "assessment": "Rekod tiga peranan tepat; tidak meminta murid mendedahkan keadaan keluarga.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-026",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keluarga Saling Membantu",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Kenali Peranan Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.1.1",
+        "text": "Menyatakan peranan ahli keluarga.",
+        "pdf_page": 38
+      },
+      "objective": "Menyatakan peranan ahli keluarga apabila melakukan tugasan bersama.",
+      "success_criteria": "Nyatakan tiga peranan yang sesuai dalam empat situasi harian.",
+      "set_induction": "Guru tunjuk gambar keluarga rekaan mengemas ruang bersama.",
+      "main_activities": [
+        {
+          "title": "Peranan dalam situasi",
+          "steps": [
+            "Murid memerhati gambar menyediakan meja, menjaga barang, menyusun buku dan membantu orang lain."
+          ]
+        },
+        {
+          "title": "Roda peranan",
+          "steps": [
+            "Pasangan memilih satu situasi dan menyatakan peranan dua ahli keluarga yang boleh dikongsi mengikut kemampuan."
+          ]
+        },
+        {
+          "title": "Semak kefahaman",
+          "steps": [
+            "Murid menjawab empat situasi bergambar dengan menyatakan tiga peranan yang sesuai."
+          ]
+        }
+      ],
+      "closure": "Ulang bahawa tugas boleh dikongsi.",
+      "remedial": "Beri dua gambar dan contoh respons.",
+      "enrichment": "Cadangkan pembahagian tugas mudah secara adil.",
+      "materials": "Kad situasi, roda gambar",
+      "assessment": "Rekod tiga peranan yang munasabah, tanpa stereotaip jantina.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-027",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Keluarga Membantu",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Kenali Peranan Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.1.2",
+        "text": "Mengekspresikan perasaan tentang peranan ahli keluarga.",
+        "pdf_page": 38
+      },
+      "objective": "Mengekspresikan perasaan tentang peranan ahli keluarga.",
+      "success_criteria": "Ekspresikan perasaan bagi dua situasi ahli keluarga saling membantu.",
+      "set_induction": "Guru bercerita tentang watak yang dibantu menyediakan buku sekolah.",
+      "main_activities": [
+        {
+          "title": "Kenali perasaan",
+          "steps": [
+            "Murid memilih kad perasaan yang mungkin dialami watak dan mengaitkannya dengan tindakan bantuan."
+          ]
+        },
+        {
+          "title": "Cerita bergambar",
+          "steps": [
+            "Murid meneliti dua situasi rekaan: menerima bantuan dan melihat ahli keluarga bekerjasama."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menunjukkan atau menyatakan perasaan sendiri bagi kedua-dua situasi, tanpa wajib berkongsi pengalaman sebenar."
+          ]
+        }
+      ],
+      "closure": "Terima pelbagai perasaan dengan hormat.",
+      "remedial": "Benarkan murid menunjuk kad tanpa bercakap.",
+      "enrichment": "Nyatakan sebab bagi satu perasaan.",
+      "materials": "Kad emosi, ilustrasi situasi keluarga",
+      "assessment": "Rekod dua ekspresi yang berkaitan dengan peranan keluarga.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-028",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Tanggungjawab Dikongsi",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Kenali Peranan Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.1.2",
+        "text": "Mengekspresikan perasaan tentang peranan ahli keluarga.",
+        "pdf_page": 38
+      },
+      "objective": "Mengekspresikan perasaan tentang peranan sendiri dan ahli keluarga dalam tugasan bersama.",
+      "success_criteria": "Tunjukkan dua ekspresi perasaan bagi dua keadaan pembahagian tugasan.",
+      "set_induction": "Guru menunjukkan cerita rekaan tentang menyediakan ruang makan bersama.",
+      "main_activities": [
+        {
+          "title": "Teroka peranan",
+          "steps": [
+            "Murid mengenal peranan watak dan memilih kad perasaan bagi situasi tersebut."
+          ]
+        },
+        {
+          "title": "Pilih dan bincang",
+          "steps": [
+            "Pasangan membincangkan situasi menerima bantuan dan melakukan bahagian tugasan sendiri; terima perasaan yang pelbagai."
+          ]
+        },
+        {
+          "title": "Kad emosi individu",
+          "steps": [
+            "Murid memilih atau menyebut perasaan bagi dua situasi dan mengaitkannya dengan peranan."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa ahli keluarga boleh saling menyokong.",
+      "remedial": "Gunakan dua kad emosi dan satu situasi pada satu masa.",
+      "enrichment": "Jelaskan satu sebab perasaan yang dipilih.",
+      "materials": "Kad peranan, kad emosi",
+      "assessment": "Rekod dua ekspresi tanpa menilai jenis emosi.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-029",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Saya Membantu Mengemas",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Kenali Peranan Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.1.3",
+        "text": "Menunjukkan peranan sebagai ahli keluarga.",
+        "pdf_page": 38
+      },
+      "objective": "Menunjukkan peranan sebagai ahli keluarga melalui tugasan mengemas yang sesuai usia.",
+      "success_criteria": "Demonstrasikan tiga langkah mengemas barang dengan bimbingan jika perlu.",
+      "set_induction": "Guru menunjukkan meja dengan bahan mainan yang berselerak.",
+      "main_activities": [
+        {
+          "title": "Model tugasan",
+          "steps": [
+            "Guru menunjukkan cara mengasingkan barang, menyimpan pada tempatnya dan memeriksa ruang."
+          ]
+        },
+        {
+          "title": "Latihan peranan",
+          "steps": [
+            "Murid bergilir mengemas bahan selamat dalam simulasi ruang rumah."
+          ]
+        },
+        {
+          "title": "Tunjuk peranan",
+          "steps": [
+            "Murid melaksanakan tiga langkah mengemas secara individu atau dengan sokongan yang sesuai."
+          ]
+        }
+      ],
+      "closure": "Pilih satu tugasan selamat untuk diamalkan.",
+      "remedial": "Gunakan kad urutan dan bimbingan satu langkah.",
+      "enrichment": "Bantu merancang cara menyimpan bahan kumpulan.",
+      "materials": "Bekas, bahan mainan selamat, kad urutan",
+      "assessment": "Senarai semak tiga tindakan sebenar dalam simulasi.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-030",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Tanggungjawab Saya di Rumah",
+      "content_standard": {
+        "code": "2.1",
+        "text": "Kenali Peranan Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.1.3",
+        "text": "Menunjukkan peranan sebagai ahli keluarga.",
+        "pdf_page": 38
+      },
+      "objective": "Menunjukkan peranan sebagai ahli keluarga melalui tugasan harian yang sesuai kemampuan.",
+      "success_criteria": "Laksanakan dua tugasan mudah secara demonstrasi.",
+      "set_induction": "Guru paparkan gambar menyusun buku, melipat kain kecil dan meletakkan barang di tempatnya.",
+      "main_activities": [
+        {
+          "title": "Kenal tugas selamat",
+          "steps": [
+            "Murid memilih dua tugasan yang sesuai usia dan kemampuan."
+          ]
+        },
+        {
+          "title": "Stesen tanggungjawab",
+          "steps": [
+            "Murid berlatih dua tugasan menggunakan bahan simulasi yang selamat."
+          ]
+        },
+        {
+          "title": "Pemerhatian individu",
+          "steps": [
+            "Murid menunjukkan dua tugasan pilihan dan guru memberi maklum balas khusus."
+          ]
+        }
+      ],
+      "closure": "Rumus membantu keluarga mengikut kemampuan.",
+      "remedial": "Gunakan satu model dan sokongan langkah demi langkah.",
+      "enrichment": "Rancang satu tugasan lain yang selamat.",
+      "materials": "Buku, kain kecil, bekas, kad tugas",
+      "assessment": "Rekod dua demonstrasi; tidak memerlukan bukti dari rumah.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-031",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Cara Menyayangi Ahli Keluarga",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Sayangi Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Menyatakan cara menyayangi ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Menyatakan cara menunjukkan kasih sayang kepada ahli keluarga.",
+      "success_criteria": "Nyatakan tiga cara daripada empat situasi bergambar.",
+      "set_induction": "Guru menunjukkan gambar watak mendengar dan membantu ahli keluarga.",
+      "main_activities": [
+        {
+          "title": "Kenal tindakan penyayang",
+          "steps": [
+            "Murid mengenal mendengar dengan baik, membantu, mengucapkan terima kasih dan menjaga barang bersama."
+          ]
+        },
+        {
+          "title": "Kad pilihan",
+          "steps": [
+            "Pasangan memilih tindakan sesuai bagi empat situasi rekaan dan menyatakan sebab mudah."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga cara menyayangi ahli keluarga daripada empat situasi."
+          ]
+        }
+      ],
+      "closure": "Rumus kasih sayang boleh ditunjukkan tanpa paksaan sentuhan.",
+      "remedial": "Gunakan gambar dan dua pilihan tindakan.",
+      "enrichment": "Cadangkan tindakan penyayang lain yang selamat.",
+      "materials": "Kad situasi, gambar tindakan",
+      "assessment": "Rekod tiga cara yang sesuai; hormati batas diri murid.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-032",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kata-kata yang Penyayang",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Sayangi Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.2.1",
+        "text": "Menyatakan cara menyayangi ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Menyatakan cara menyayangi ahli keluarga melalui kata-kata dan tindakan prihatin.",
+      "success_criteria": "Nyatakan tiga respons penyayang dalam empat situasi rekaan.",
+      "set_induction": "Guru mempersembahkan boneka mengucapkan terima kasih selepas dibantu.",
+      "main_activities": [
+        {
+          "title": "Kenal ucapan",
+          "steps": [
+            "Murid mengenal ucapan terima kasih, bertanya khabar dan menawarkan bantuan dengan sopan."
+          ]
+        },
+        {
+          "title": "Padankan respons",
+          "steps": [
+            "Murid memilih ucapan atau tindakan prihatin bagi situasi ahli keluarga letih, sedih, berjaya atau memerlukan bantuan."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga respons sesuai bagi empat kad situasi."
+          ]
+        }
+      ],
+      "closure": "Ulang cara menunjukkan perhatian dengan sopan.",
+      "remedial": "Gunakan jalur ayat dan dua gambar.",
+      "enrichment": "Cadangkan satu cara membantu tanpa mengganggu orang lain.",
+      "materials": "Boneka, kad situasi, jalur ucapan",
+      "assessment": "Rekod tiga respons yang sesuai.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-033",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Menunjukkan Kasih Sayang",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Sayangi Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Mengekspresikan perasaan apabila menyayangi ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Mengekspresikan perasaan sendiri apabila melakukan tindakan penyayang terhadap ahli keluarga.",
+      "success_criteria": "Ekspresikan perasaan sendiri bagi dua tindakan penyayang dalam simulasi.",
+      "set_induction": "Guru tunjuk watak memberi ucapan terima kasih kepada ahli keluarga.",
+      "main_activities": [
+        {
+          "title": "Kenal emosi",
+          "steps": [
+            "Murid memilih kad emosi bagi pelbagai kemungkinan perasaan selepas menunjukkan kasih sayang."
+          ]
+        },
+        {
+          "title": "Lakon tindakan",
+          "steps": [
+            "Murid berlatih mengucapkan terima kasih atau menawarkan bantuan kepada watak rekaan."
+          ]
+        },
+        {
+          "title": "Ekspresi sendiri",
+          "steps": [
+            "Murid memilih atau menyebut perasaan selepas dua tindakan dan mengaitkannya dengan tindakan tersebut."
+          ]
+        }
+      ],
+      "closure": "Terima emosi yang berbeza tanpa jawapan wajib.",
+      "remedial": "Benarkan respons melalui gambar atau isyarat.",
+      "enrichment": "Nyatakan satu sebab perasaan yang dipilih.",
+      "materials": "Kad emosi, boneka, kad tindakan",
+      "assessment": "Rekod dua ekspresi berkaitan tindakan menyayangi, bukan menerima kasih sayang semata-mata.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-034",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Selepas Menghargai Keluarga",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Sayangi Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.2.2",
+        "text": "Mengekspresikan perasaan apabila menyayangi ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Mengekspresikan perasaan apabila menunjukkan penghargaan kepada ahli keluarga.",
+      "success_criteria": "Tunjukkan perasaan bagi dua situasi menghargai ahli keluarga.",
+      "set_induction": "Guru menunjukkan kad penghargaan rekaan dan menceritakan watak yang menghasilkannya.",
+      "main_activities": [
+        {
+          "title": "Teroka pilihan",
+          "steps": [
+            "Murid meneliti dua tindakan: mengucapkan penghargaan dan menawarkan bantuan yang sesuai."
+          ]
+        },
+        {
+          "title": "Simulasi penghargaan",
+          "steps": [
+            "Murid memilih tindakan dan melakonkannya menggunakan boneka atau kad gambar."
+          ]
+        },
+        {
+          "title": "Refleksi perasaan",
+          "steps": [
+            "Murid menandakan kad emosi bagi kedua-dua tindakan serta menunjukkan sebab dengan gambar jika mampu."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa kasih sayang boleh ditunjukkan dalam pelbagai cara.",
+      "remedial": "Beri satu situasi dan dua kad perasaan.",
+      "enrichment": "Ceritakan perubahan perasaan sebelum dan selepas tindakan.",
+      "materials": "Kad penghargaan, kad emosi, boneka",
+      "assessment": "Rekod dua ekspresi; tiada keperluan mendedahkan pengalaman keluarga sebenar.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-035",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kad Penghargaan untuk Keluarga",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Sayangi Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.2.3",
+        "text": "Mempamerkan cara menyayangi ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Mempamerkan cara menyayangi ahli keluarga melalui penghargaan yang sesuai.",
+      "success_criteria": "Hasilkan dan sampaikan satu ucapan penghargaan secara lisan, tulisan atau gambar dalam simulasi.",
+      "set_induction": "Guru menunjukkan contoh kad penghargaan kepada watak keluarga rekaan.",
+      "main_activities": [
+        {
+          "title": "Rancang ucapan",
+          "steps": [
+            "Murid memilih penerima rekaan atau orang yang selesa dihargai, serta satu mesej sopan."
+          ]
+        },
+        {
+          "title": "Hasilkan kad",
+          "steps": [
+            "Murid melukis atau menulis mesej penghargaan ringkas menggunakan model."
+          ]
+        },
+        {
+          "title": "Sampaikan penghargaan",
+          "steps": [
+            "Murid menunjukkan cara menyampaikan kad atau ucapan melalui lakonan kepada guru atau pasangan."
+          ]
+        }
+      ],
+      "closure": "Rumus kepentingan menghargai bantuan.",
+      "remedial": "Gunakan kad siap dengan pilihan gambar atau ucapan.",
+      "enrichment": "Tambah satu tindakan prihatin yang boleh dilakukan.",
+      "materials": "Kertas, pensel warna, contoh ucapan",
+      "assessment": "Semak penghasilan dan demonstrasi penghargaan; tiada penghantaran sebenar diwajibkan.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-036",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amalan Prihatin dalam Keluarga",
+      "content_standard": {
+        "code": "2.2",
+        "text": "Sayangi Ahli Keluarga"
+      },
+      "learning_standard": {
+        "code": "2.2.3",
+        "text": "Mempamerkan cara menyayangi ahli keluarga.",
+        "pdf_page": 39
+      },
+      "objective": "Mempamerkan dua cara menyayangi ahli keluarga dalam situasi mudah.",
+      "success_criteria": "Demonstrasikan dua tindakan penyayang yang sesuai daripada tiga situasi.",
+      "set_induction": "Guru menunjukkan boneka yang sedang mencari buku dan memerlukan bantuan.",
+      "main_activities": [
+        {
+          "title": "Pilih tindakan",
+          "steps": [
+            "Murid memilih tindakan mendengar, menawarkan bantuan atau mengucapkan penghargaan bagi tiga situasi."
+          ]
+        },
+        {
+          "title": "Lakonan stesen",
+          "steps": [
+            "Murid melakukan tindakan pilihan melalui simulasi berpasangan menggunakan bahan selamat."
+          ]
+        },
+        {
+          "title": "Pemerhatian individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan penyayang; guru memberi maklum balas tentang kesesuaian dan kesopanan."
+          ]
+        }
+      ],
+      "closure": "Ulang satu cara menunjukkan kasih sayang dengan menghormati batas diri.",
+      "remedial": "Beri model dan gambar langkah.",
+      "enrichment": "Cadangkan satu tindakan tambahan yang selamat dan sesuai.",
+      "materials": "Boneka, kad situasi, bahan simulasi",
+      "assessment": "Rekod dua tindakan yang ditunjukkan; tidak menilai keadaan sebenar keluarga.",
+      "cross_curricular_element": "Nilai murni: kasih sayang, tanggungjawab dan hormat",
+      "pak21": "Lakonan, pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}

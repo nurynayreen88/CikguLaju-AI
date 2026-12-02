@@ -1,0 +1,579 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "57/57 mapped SP and content topics matched whitespace-normalized original DK text extraction; visual PDF and raw hash not rechecked"
+  },
+  "scope": "013–024 shared A/B; timing, print and release pending",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-013",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Susun Rutin Pagi",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Disiplin Diri"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Menyatakan cara mengurus masa dengan baik.",
+        "pdf_page": 32
+      },
+      "objective": "Menyatakan cara mengurus masa melalui rutin pagi yang teratur.",
+      "success_criteria": "Nyatakan tiga cara mengurus masa sebelum ke sekolah.",
+      "set_induction": "Guru paparkan gambar watak bersiap tanpa jadual.",
+      "main_activities": [
+        {
+          "title": "Kenal tugasan pagi",
+          "steps": [
+            "Murid pilih gambar bangun, bersiap, bersarapan dan menyediakan beg."
+          ]
+        },
+        {
+          "title": "Susun rutin",
+          "steps": [
+            "Murid susun kad mengikut turutan yang munasabah dan nyatakan tindakan seperti menyediakan beg lebih awal."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga cara mengurus masa melalui kad situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus kepentingan persediaan awal.",
+      "remedial": "Gunakan tiga kad urutan dan model guru.",
+      "enrichment": "Cadangkan cara mengurangkan kelewatan.",
+      "materials": "Kad rutin, papan urutan",
+      "assessment": "Rekod tiga cara yang sesuai.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-014",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Masa Belajar dan Berehat",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Disiplin Diri"
+      },
+      "learning_standard": {
+        "code": "1.3.1",
+        "text": "Menyatakan cara mengurus masa dengan baik.",
+        "pdf_page": 32
+      },
+      "objective": "Menyatakan cara membahagikan masa untuk tugasan dan rehat.",
+      "success_criteria": "Nyatakan tiga cara pengurusan masa yang sesuai daripada empat situasi.",
+      "set_induction": "Guru menunjukkan dua jadual bergambar dengan susunan berbeza.",
+      "main_activities": [
+        {
+          "title": "Kenal aktiviti",
+          "steps": [
+            "Murid mengenal masa belajar, bermain, makan dan berehat melalui kad."
+          ]
+        },
+        {
+          "title": "Jadual seimbang",
+          "steps": [
+            "Pasangan memilih susunan aktiviti yang membolehkan tugasan dan rehat dilakukan."
+          ]
+        },
+        {
+          "title": "Tiket keluar",
+          "steps": [
+            "Murid menjawab empat situasi ringkas; nyatakan tiga cara seperti mula tepat masa, ikut jadual atau sediakan alat."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa rehat juga penting.",
+      "remedial": "Beri pilihan dua gambar bagi setiap situasi.",
+      "enrichment": "Cadangkan jadual petang sendiri.",
+      "materials": "Kad aktiviti, jadual bergambar",
+      "assessment": "Rekod tiga cadangan sesuai, tanpa menetapkan rutin keluarga.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-015",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Bersedia Awal",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Disiplin Diri"
+      },
+      "learning_standard": {
+        "code": "1.3.2",
+        "text": "Mengekspresikan perasaan apabila mengurus masa dengan baik.",
+        "pdf_page": 32
+      },
+      "objective": "Mengekspresikan perasaan apabila mengurus masa dengan baik.",
+      "success_criteria": "Tunjukkan atau sebut dua perasaan dalam dua situasi pengurusan masa.",
+      "set_induction": "Guru tunjuk watak yang mempunyai masa cukup untuk menyiapkan beg.",
+      "main_activities": [
+        {
+          "title": "Kenali emosi",
+          "steps": [
+            "Murid memilih kad emosi dan menerangkan kaitannya dengan situasi bersedia awal."
+          ]
+        },
+        {
+          "title": "Cerita dua situasi",
+          "steps": [
+            "Murid membandingkan watak yang bersiap awal dan yang tergesa-gesa; pelbagai emosi diterima."
+          ]
+        },
+        {
+          "title": "Kad emosi individu",
+          "steps": [
+            "Murid menunjukkan perasaan yang mungkin dialami sendiri apabila bersedia awal dan apabila menyelesaikan tugasan tepat masa."
+          ]
+        }
+      ],
+      "closure": "Raikan pelbagai cara mengekspresikan emosi.",
+      "remedial": "Gunakan dua kad emosi dan bimbingan lisan.",
+      "enrichment": "Beri sebab mudah bagi satu perasaan.",
+      "materials": "Kad emosi, ilustrasi rutin",
+      "assessment": "Rekod dua ekspresi berkaitan situasi.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-016",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Tugasan Selesai",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Disiplin Diri"
+      },
+      "learning_standard": {
+        "code": "1.3.2",
+        "text": "Mengekspresikan perasaan apabila mengurus masa dengan baik.",
+        "pdf_page": 32
+      },
+      "objective": "Mengekspresikan perasaan selepas mengurus masa semasa tugasan ringkas.",
+      "success_criteria": "Ekspresikan perasaan sebelum dan selepas menyiapkan tugasan mengikut pelan.",
+      "set_induction": "Guru memperkenalkan tugasan menyusun tiga kad dengan masa yang fleksibel.",
+      "main_activities": [
+        {
+          "title": "Semak perasaan awal",
+          "steps": [
+            "Murid pilih kad emosi sebelum memulakan tugasan."
+          ]
+        },
+        {
+          "title": "Laksana tugasan berpandu",
+          "steps": [
+            "Murid menyusun alat, melengkapkan tugasan ringkas dan mengambil rehat apabila perlu."
+          ]
+        },
+        {
+          "title": "Semak perasaan akhir",
+          "steps": [
+            "Murid memilih kad perasaan selepas tugasan dan mengaitkannya dengan cara mengurus masa."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan tanpa menilai murid berdasarkan kelajuan.",
+      "remedial": "Benarkan murid menunjuk kad sahaja.",
+      "enrichment": "Nyatakan satu sebab perasaan berubah atau kekal.",
+      "materials": "Kad emosi, kad tugasan",
+      "assessment": "Rekod ekspresi sebelum dan selepas; bukan kelajuan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-017",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Ikut Jadual Mini",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Disiplin Diri"
+      },
+      "learning_standard": {
+        "code": "1.3.3",
+        "text": "Mengurus masa dengan baik.",
+        "pdf_page": 32
+      },
+      "objective": "Mengamalkan pengurusan masa dalam tugasan kelas.",
+      "success_criteria": "Laksanakan tiga langkah tugasan mengikut jadual bergambar dengan bimbingan jika perlu.",
+      "set_induction": "Guru memperkenalkan jadual mini sediakan alat, buat tugasan dan kemas.",
+      "main_activities": [
+        {
+          "title": "Rancang langkah",
+          "steps": [
+            "Murid menyusun tiga kad langkah dan memilih alat yang diperlukan."
+          ]
+        },
+        {
+          "title": "Laksanakan jadual",
+          "steps": [
+            "Murid menyiapkan tugasan memadankan gambar mengikut urutan dan menggunakan penanda siap."
+          ]
+        },
+        {
+          "title": "Semak amalan",
+          "steps": [
+            "Murid menyemak tiga langkah yang telah dilakukan dan mengemas alat pada akhir aktiviti."
+          ]
+        }
+      ],
+      "closure": "Kenal pasti langkah yang membantu tugasan selesai.",
+      "remedial": "Gunakan arahan satu demi satu dan penanda visual.",
+      "enrichment": "Rancang satu langkah tambahan jika siap awal.",
+      "materials": "Jadual mini, kad padanan, penanda siap",
+      "assessment": "Pemerhatian pelaksanaan tiga langkah, bukan semata-mata jawapan lisan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-018",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Rancang dan Selesaikan Tugasan",
+      "content_standard": {
+        "code": "1.3",
+        "text": "Disiplin Diri"
+      },
+      "learning_standard": {
+        "code": "1.3.3",
+        "text": "Mengurus masa dengan baik.",
+        "pdf_page": 32
+      },
+      "objective": "Mengurus masa dengan merancang serta melaksanakan tugasan harian mudah.",
+      "success_criteria": "Laksanakan sekurang-kurangnya tiga daripada empat langkah dalam pelan tugasan.",
+      "set_induction": "Guru menunjukkan bekas kad yang perlu disusun dan dikemas.",
+      "main_activities": [
+        {
+          "title": "Bina pelan",
+          "steps": [
+            "Murid menyusun kad persediaan, tugasan, semakan dan mengemas."
+          ]
+        },
+        {
+          "title": "Laksana pelan",
+          "steps": [
+            "Murid mengikut jadual bergambar untuk mengasingkan kad, menyemak dan mengemas bahan."
+          ]
+        },
+        {
+          "title": "Semak kendiri",
+          "steps": [
+            "Murid menanda langkah yang selesai dan guru memerhati pelaksanaan sebenar."
+          ]
+        }
+      ],
+      "closure": "Rumus manfaat menggunakan pelan.",
+      "remedial": "Berikan pelan satu langkah pada satu masa.",
+      "enrichment": "Bina pelan tugasan mudah yang lain.",
+      "materials": "Kad jadual, bahan susun, senarai semak",
+      "assessment": "Rekod sekurang-kurangnya tiga langkah yang dilaksanakan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-019",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keperluan dan Kehendak",
+      "content_standard": {
+        "code": "1.4",
+        "text": "Hemat Berbelanja"
+      },
+      "learning_standard": {
+        "code": "1.4.1",
+        "text": "Menyatakan cara berbelanja secara berhemat.",
+        "pdf_page": 33
+      },
+      "objective": "Menyatakan cara berbelanja secara berhemat melalui pilihan keperluan dan kehendak.",
+      "success_criteria": "Nyatakan tiga cara berhemat daripada empat situasi mudah.",
+      "set_induction": "Guru menunjukkan gambar makanan, alat tulis dan mainan.",
+      "main_activities": [
+        {
+          "title": "Bezakan pilihan",
+          "steps": [
+            "Murid mengenal keperluan asas dan kehendak dalam situasi rekaan; jelaskan bahawa konteks keluarga berbeza."
+          ]
+        },
+        {
+          "title": "Pilih tindakan",
+          "steps": [
+            "Murid membandingkan membeli barang diperlukan, merancang pembelian dan menyimpan baki."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan cara berhemat bagi empat situasi bergambar; sasaran tiga sesuai."
+          ]
+        }
+      ],
+      "closure": "Rumus memilih mengikut keperluan dan kemampuan.",
+      "remedial": "Beri dua tindakan pilihan bagi setiap situasi.",
+      "enrichment": "Jelaskan sebab menangguhkan satu pembelian.",
+      "materials": "Kad barang, kad situasi",
+      "assessment": "Rekod tiga cadangan berhemat yang munasabah.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-020",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Senarai Sebelum Membeli",
+      "content_standard": {
+        "code": "1.4",
+        "text": "Hemat Berbelanja"
+      },
+      "learning_standard": {
+        "code": "1.4.1",
+        "text": "Menyatakan cara berbelanja secara berhemat.",
+        "pdf_page": 33
+      },
+      "objective": "Menyatakan cara merancang perbelanjaan sebelum membeli.",
+      "success_criteria": "Nyatakan tiga cara berhemat ketika membuat pilihan pembelian.",
+      "set_induction": "Guru tunjuk senarai belian watak rekaan dan gambar barang tambahan.",
+      "main_activities": [
+        {
+          "title": "Kenal langkah merancang",
+          "steps": [
+            "Murid mengenal membuat senarai, menyemak barang yang sudah ada dan memilih mengikut kemampuan."
+          ]
+        },
+        {
+          "title": "Padankan situasi",
+          "steps": [
+            "Pasangan memilih tindakan sesuai untuk empat situasi belian rekaan."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga cara berhemat tanpa perlu mengira wang."
+          ]
+        }
+      ],
+      "closure": "Ulang manfaat senarai belian.",
+      "remedial": "Gunakan gambar dan rangka ayat.",
+      "enrichment": "Cadangkan satu pilihan apabila barang tidak diperlukan.",
+      "materials": "Senarai bergambar, kad barang",
+      "assessment": "Rekod tiga cara yang sesuai; bukan kemahiran aritmetik.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-021",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Menyimpan Baki",
+      "content_standard": {
+        "code": "1.4",
+        "text": "Hemat Berbelanja"
+      },
+      "learning_standard": {
+        "code": "1.4.2",
+        "text": "Mengekspresikan perasaan apabila berbelanja secara berhemat.",
+        "pdf_page": 33
+      },
+      "objective": "Mengekspresikan perasaan apabila membuat pilihan perbelanjaan berhemat.",
+      "success_criteria": "Ekspresikan perasaan bagi dua situasi berbelanja berhemat.",
+      "set_induction": "Guru menceritakan watak yang memilih barang diperlukan dan menyimpan baki token.",
+      "main_activities": [
+        {
+          "title": "Kenal emosi",
+          "steps": [
+            "Murid memilih kad emosi yang mungkin dialami watak; terima jawapan berbeza."
+          ]
+        },
+        {
+          "title": "Pilihan rekaan",
+          "steps": [
+            "Murid menggunakan gambar untuk membuat dua pilihan berhemat dan memikirkan perasaan sendiri."
+          ]
+        },
+        {
+          "title": "Semak emosi",
+          "steps": [
+            "Murid menyatakan atau menunjukkan dua perasaan berkaitan pilihan tersebut."
+          ]
+        }
+      ],
+      "closure": "Tekankan bahawa emosi tidak perlu sentiasa positif.",
+      "remedial": "Benarkan pilihan kad tanpa bercakap.",
+      "enrichment": "Jelaskan satu sebab perasaan yang dipilih.",
+      "materials": "Token mainan, kad emosi, gambar barang",
+      "assessment": "Rekod dua ekspresi berkaitan tindakan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-022",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Menangguhkan Pembelian",
+      "content_standard": {
+        "code": "1.4",
+        "text": "Hemat Berbelanja"
+      },
+      "learning_standard": {
+        "code": "1.4.2",
+        "text": "Mengekspresikan perasaan apabila berbelanja secara berhemat.",
+        "pdf_page": 33
+      },
+      "objective": "Mengekspresikan perasaan apabila memilih tindakan berhemat dalam situasi rekaan.",
+      "success_criteria": "Tunjukkan atau sebut satu perasaan bagi setiap dua situasi.",
+      "set_induction": "Guru menunjukkan watak yang ingin membeli mainan tetapi memilih menggunakan barang sedia ada.",
+      "main_activities": [
+        {
+          "title": "Cerita pilihan",
+          "steps": [
+            "Murid membincangkan pelbagai perasaan yang mungkin dialami watak."
+          ]
+        },
+        {
+          "title": "Lakonan bergambar",
+          "steps": [
+            "Murid membuat pilihan menangguhkan belian atau menyimpan token untuk keperluan lain."
+          ]
+        },
+        {
+          "title": "Kad perasaan",
+          "steps": [
+            "Murid memilih kad perasaan bagi dua situasi dan mengaitkannya dengan pilihan sendiri."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan kecewa atau gembira secara setara.",
+      "remedial": "Gunakan dua kad dan satu situasi pada satu masa.",
+      "enrichment": "Ceritakan satu cara menangani perasaan selepas pilihan.",
+      "materials": "Kad situasi, kad emosi",
+      "assessment": "Rekod dua ekspresi yang berkaitan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-023",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kedai Mini Berhemat",
+      "content_standard": {
+        "code": "1.4",
+        "text": "Hemat Berbelanja"
+      },
+      "learning_standard": {
+        "code": "1.4.3",
+        "text": "Berbelanja secara berhemat.",
+        "pdf_page": 33
+      },
+      "objective": "Menunjukkan amalan berbelanja secara berhemat melalui simulasi.",
+      "success_criteria": "Buat dua pilihan pembelian sesuai dengan senarai dan had token yang diberikan.",
+      "set_induction": "Guru mempamerkan kedai mini dengan harga satu atau dua token.",
+      "main_activities": [
+        {
+          "title": "Rancang belian",
+          "steps": [
+            "Murid memilih barang diperlukan daripada senarai bergambar dan menerima jumlah token rekaan."
+          ]
+        },
+        {
+          "title": "Simulasi membeli",
+          "steps": [
+            "Murid memilih barang mengikut senarai serta had token; guru membantu pengiraan jika perlu."
+          ]
+        },
+        {
+          "title": "Semak tindakan",
+          "steps": [
+            "Murid menunjukkan barang yang dipilih dan baki token serta menerangkan pilihan dengan gambar atau lisan."
+          ]
+        }
+      ],
+      "closure": "Rumus amalan merancang sebelum membeli.",
+      "remedial": "Gunakan harga satu token dan dua pilihan.",
+      "enrichment": "Rancang pilihan bagi senarai lain tanpa melebihi had.",
+      "materials": "Token mainan, kad harga, senarai gambar",
+      "assessment": "Nilai dua tindakan berhemat, bukan penguasaan matematik.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-024",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Gunakan Semula Sebelum Membeli",
+      "content_standard": {
+        "code": "1.4",
+        "text": "Hemat Berbelanja"
+      },
+      "learning_standard": {
+        "code": "1.4.3",
+        "text": "Berbelanja secara berhemat.",
+        "pdf_page": 33
+      },
+      "objective": "Mengamalkan pilihan perbelanjaan berhemat dengan menggunakan barang sedia ada apabila sesuai.",
+      "success_criteria": "Laksanakan dua keputusan berhemat dalam tiga situasi simulasi.",
+      "set_induction": "Guru tunjuk alat tulis yang masih boleh digunakan dan barang yang perlu diganti.",
+      "main_activities": [
+        {
+          "title": "Semak barang",
+          "steps": [
+            "Murid memeriksa gambar barang yang masih elok, rosak atau diperlukan."
+          ]
+        },
+        {
+          "title": "Buat pilihan",
+          "steps": [
+            "Murid menggunakan semula bahan yang selamat, menangguhkan belian yang tidak perlu atau memilih penggantian apabila perlu."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid melaksanakan pilihan dalam tiga situasi stesen dan menunjukkan keputusan kepada guru."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa berhemat bukan mengabaikan keperluan.",
+      "remedial": "Gunakan dua pilihan dengan contoh guru.",
+      "enrichment": "Cadangkan cara menjaga barang supaya tahan lama.",
+      "materials": "Kad barang, alat tulis selamat, token",
+      "assessment": "Rekod dua tindakan berhemat yang sesuai dalam simulasi.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, disiplin dan kesederhanaan",
+      "pak21": "Pembelajaran berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan mengikut aktiviti pemulihan.",
+      "duration_minutes": null
+    }
+  ]
+}
