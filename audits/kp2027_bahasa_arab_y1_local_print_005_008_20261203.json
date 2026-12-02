@@ -1,0 +1,46 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "count": 4,
+  "source_blob": "9db9535e5acac2eafe6128b19a11769e9999133a",
+  "method": "Local template reuse from corrected 001–004 Arabic Word masters; manually transcribed source record fields; independent linguistic and exact-source parity review pending.",
+  "archive_sha256": "499902db49dc123f7cf95461e708ecd6c8378ec050a0ea3eb1a59983def280cd",
+  "records": [
+    {
+      "id": "BA-KP2027-Y1-CAND-005",
+      "word_sha256": "49c59b14ca21748a22e2e2239c4a0ea2c9159233339738b2fbeb85b163f4b6db",
+      "pdf_sha256": "817f9ffd46d0178819ea8961fb2477e56047ccf74388246219eb72e17ea32797",
+      "single_a4": true,
+      "pdf_from_word": true,
+      "status": "QA_HOLD",
+      "ready": false
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-006",
+      "word_sha256": "3260a16537c5d1208a46f61b623886611bb0b39e85e793cf8dbbf611266a35f8",
+      "pdf_sha256": "78923e8a208fb50448391eb9beef65b362784e7c5d1a855c21986b77f217c85d",
+      "single_a4": true,
+      "pdf_from_word": true,
+      "status": "QA_HOLD",
+      "ready": false
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-007",
+      "word_sha256": "ab0c57f11a18b2407e8b6ac0e15a8a495423938151042355f1b5bed210cd9242",
+      "pdf_sha256": "4cfdd18ca1f19dbd439db74895614fe92de25a83517bb72da2ce1922b0771156",
+      "single_a4": true,
+      "pdf_from_word": true,
+      "status": "QA_HOLD",
+      "ready": false
+    },
+    {
+      "id": "BA-KP2027-Y1-CAND-008",
+      "word_sha256": "fec0ae1c369c1a30135b9089e4970b42f02c4852421c4b3c0e70c1cd06ac841a",
+      "pdf_sha256": "4295d804a449d773d640212c1764ff9dcb21dd4890e2774447a575022c96becf",
+      "single_a4": true,
+      "pdf_from_word": true,
+      "status": "QA_HOLD",
+      "ready": false
+    }
+  ]
+}
