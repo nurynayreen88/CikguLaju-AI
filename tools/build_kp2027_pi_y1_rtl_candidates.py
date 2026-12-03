@@ -20,14 +20,14 @@ def digits(s):
 def load():
     mapping=json.loads((AUDITS/"kp2027_rpt_t1_pendidikan_islam_20261130.json").read_text())
     rows=[]
-    for batch in range(1,2):
+    for batch in range(1,16):
         date="20261202" if batch<=3 else "20261203"
         src=json.loads((AUDITS/f"kp2027_pendidikan_islam_y1_rph_rtl_batch{batch:02d}_{date}.json").read_text())
         if src["ready"] is not False or len(src["records"])!=4:raise ValueError("Invalid private scope")
         rows.extend(src["records"])
     for i,row in enumerate(rows):
         sp=row["learning_standard"]["code"]
-        if row["ready"] is not False or row["status"]!="QA_HOLD" or row["id"]!=f"PI-KP2027-Y1-CAND-{i+1:03d}" or any(mapping["calendar"][g][i//3]["standards"][i%3]!=sp for g in ("A","B")) or row["learning_standard"]["text"]!=mapping["standards"][sp]["statement"]:
+        if row["ready"] is not False or row["status"]!="QA_HOLD" or row["id"]!=f"PI-KP2027-Y1-CAND-{i+1:03d}" or any([code for week in mapping["calendar"][g] for code in week["standards"]][i]!=sp for g in ("A","B")) or row["learning_standard"]["text"]!=mapping["standards"][sp]["statement"]:
             raise ValueError("Source mismatch")
     return rows
 
@@ -92,8 +92,8 @@ def render(row,path,teacher=None):
 
 def main():
     import argparse,fitz
-    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=4);a=p.parse_args()
-    if not 1<=a.start<=a.end<=4:raise ValueError("Invalid range")
+    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=60);a=p.parse_args()
+    if not 1<=a.start<=a.end<=60:raise ValueError("Invalid range")
     out=a.output.resolve();word=out/"Word";pdf=out/"PDF";preview=out/"Previews"
     for folder in (word,pdf,preview):folder.mkdir(parents=True,exist_ok=True)
     rows=load()[a.start-1:a.end]
