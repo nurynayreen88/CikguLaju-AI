@@ -13,6 +13,13 @@ jobs:
   print:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 5, end: 12}
+          - {start: 13, end: 24}
+          - {start: 25, end: 36}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,10 +28,10 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-hosny-amiri
       - run: fc-match Amiri && python -m pip install python-docx pymupdf
       - run: python -m unittest discover -s tests -p test_kp2027_arabic_y1_teacher_print.py
-      - run: python tools/build_kp2027_arabic_y1_rtl_candidates.py --start 1 --end 4 --output candidate-output
+      - run: python tools/build_kp2027_arabic_y1_rtl_candidates.py --start ${{ matrix.start }} --end ${{ matrix.end }} --output candidate-output
       - uses: actions/upload-artifact@v4
         with:
-          name: arabic-y1-rtl-teacher-pilot-001-004
+          name: arabic-y1-rtl-teacher-${{ matrix.start }}-${{ matrix.end }}
           path: candidate-output
           retention-days: 14
           if-no-files-found: error
