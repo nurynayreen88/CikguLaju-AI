@@ -89,6 +89,12 @@ def inventory():
                 or row["content_standard"]["code"] != s["content_topic_code"]
                 or any(sequences[g][n-1] != sp for g in ("A","B"))):
             raise ValueError("Pilot source mismatch")
+        # Official DK Bahasa Arab Tahun 1, PDF pages 43 and 47 (printed 31 and 35).
+        # Normalize only these verified SK headings, leaving the locked source and SP intact.
+        sk = row["content_standard"]
+        official = {"3.1": "قراءة الحروف", "4.1": "نسخ الحروف"}
+        if sk["code"] in official:
+            row = {**row, "content_standard": {**sk, "text": official[sk["code"]]}}
         records[n] = row
     return records
 
