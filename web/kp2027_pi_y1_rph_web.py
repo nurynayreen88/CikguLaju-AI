@@ -23,7 +23,7 @@ def released(number):
         number <= 4 or os.getenv(BATCH_FLAGS[(number-1)//4+1]) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "61560ba3e17192600ac3bd310af20bb4a19a9dcb"
+SOURCE_BLOB = "e976ea4ebb83e369c0f04689e7cd6ebb0b4537e8"
 MAPPING_BLOB = "2e261ec547423b3cca94b5417c82ba40b4a3928e"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
