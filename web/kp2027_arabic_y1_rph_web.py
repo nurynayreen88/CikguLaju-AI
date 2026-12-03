@@ -17,8 +17,8 @@ from web import rpt_word_master_remote
 FLAG = "CIKGULAJU_KP2027_ARABIC_Y1_RPH_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_ARABIC_Y1_RPH_BATCH02_ENABLED"
 BATCH03_FLAG = "CIKGULAJU_KP2027_ARABIC_Y1_RPH_BATCH03_ENABLED"
-APPROVED = frozenset(range(1, 61))
-BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_ARABIC_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,16)}
+APPROVED = frozenset(range(1, 114))
+BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_ARABIC_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,30)}
 
 def released(number):
     return type(number) is int and number in APPROVED and (
@@ -56,9 +56,28 @@ def inventory():
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch14_20261203.json", "b04e6dcbdbb69de45f65d66345817ab3edeebb0c"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch15_20261203.json", "b3ce918c02fbd498940edec3af8ffdec34ac52f8"),
     ])
-    if any(b["ready"] is not False or len(b["records"]) != 4 for b in batches):
+    batches.extend([
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch16_20261203.json", "1d1a3baedca13269ea0271ad78e013d4ee3594c2"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch17_20261203.json", "3af7e3779a051c343f5e9340fae931f23b34e42c"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch18_20261203.json", "0f78b06a6e59216856284373c3157bf2e1b8d1f1"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch19_20261203.json", "53d491fc484398279d7d2dd7004136524e74b4bd"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch20_20261203.json", "b34cf8964f2297d20eaf96dc9b2521fd63737bcb"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch21_20261203.json", "bfc79fc486f593f476f391afcdaee1a4970760da"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch22_20261203.json", "becfbf89da24c83f08f7e5cc9e490b9c1c6a0fe9"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch23_20261203.json", "1c00e77466a1320405e21ba712d65d18ccf11c06"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch24_20261203.json", "9bdcf4ec08040350d0ffb970d0c5d7fda9d967ba"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch25_20261203.json", "f6c251eb9a56abb77a5079565297293b85519b4f"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch26_20261203.json", "5f8d2e8ad75e3fdb4defa3028684e120f8a295d5"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch27_20261203.json", "c64c3a73d5eaa1c569f4b1bb34da78b8f85e1381"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch28_20261203.json", "067ee31d03feb6b21bca93e00b566e9ed217e8c6"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch29_20261203.json", "865a8c803bab44091a4bb63b3cf7ccc6eef3611e"),
+    ])
+    if len(batches) != 29 or any(b["ready"] is not False or len(b["records"]) != (1 if i==28 else 4) for i,b in enumerate(batches)):
         raise ValueError("Candidate source changed")
     candidates = [r for b in batches for r in b["records"]]
+    sequences = {g:[sp for week in mapping["calendar"][g] for sp in week["standards"]] for g in ("A","B")}
+    if any(len(seq)!=113 for seq in sequences.values()) or sequences["A"]!=sequences["B"]:
+        raise ValueError("RPT sequence mismatch")
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -68,7 +87,7 @@ def inventory():
                 or row["status"] != "QA_HOLD" or len(row["main_activities"]) != 3
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(mapping["calendar"][g][(n-1)//3]["standards"][(n-1)%3] != sp for g in ("A","B"))):
+                or any(sequences[g][n-1] != sp for g in ("A","B"))):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
@@ -105,7 +124,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"١ أمانة","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"يحتاج بعض التلاميذ إلى مزيد من التدريب."})
             log.info("KP2027_ARABIC_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_ARABIC_Y1_PILOT_VERIFIED 60 samples; synthetic only")
+        log.info("KP2027_ARABIC_Y1_PILOT_VERIFIED 113 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_ARABIC_Y1_PILOT_PENDING %s",type(exc).__name__)
 
