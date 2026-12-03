@@ -51,6 +51,16 @@ class PJSourceTest(unittest.TestCase):
         row['archive_sha256']='0'*64
         with self.assertRaises(pj.PrivateRphUnavailable):pj.approved_inventory(self.config,opener=opening)
 
+    def test_archived_bank_not_selectable_on_web(self):
+        from flask import Flask
+        app=Flask(__name__)
+        app.register_blueprint(pj.create_blueprint())
+        client=app.test_client()
+        with patch.dict('os.environ',{pj.FEATURE_FLAG:'1'}):
+            for variant in (None,'V2_DARAT'):
+                result=client.post('/api/kp2027/sk/tahun-1/pendidikan-jasmani/download',json={'group':'B','lesson':50,'format':'pdf','rph_variant':variant},headers={'Origin':pj.ORIGIN})
+                self.assertEqual(result.status_code,404)
+
     def test_archive_checksum_and_manifest_gate(self):
         # Synthetic private ZIP: tests actual guard, not paid source bytes.
         filenames={}
