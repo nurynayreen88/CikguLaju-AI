@@ -24,6 +24,9 @@ jobs:
           - {start: 49, end: 52}
           - {start: 53, end: 56}
           - {start: 57, end: 60}
+          - {start: 61, end: 64}
+          - {start: 65, end: 68}
+          - {start: 69, end: 72}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
