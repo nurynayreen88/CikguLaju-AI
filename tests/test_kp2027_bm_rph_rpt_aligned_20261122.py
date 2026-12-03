@@ -208,13 +208,17 @@ class TestBmKp2027Rph(TestCase):
             self.assertEqual(r.status_code,200)
             data=r.get_json()
             self.assertEqual(len(data["groups"]["A"]),178)
-            self.assertEqual(len(data["groups"]["B"]),175)
+            self.assertEqual(data["groups"]["B"],[])
             self.assertEqual(len(data["items"]["A"]),178)
-            self.assertEqual(len(data["items"]["B"]),175)
+            self.assertEqual(data["items"]["B"],[])
+            self.assertEqual(data["five_p_groups"]["B"],[])
             self.assertEqual(data["academic_status"],"SEMAKAN PELAKSANAAN")
             url="/api/kp2027/sk/tahun-1/bahasa-melayu-sk/download"
             body={"group":"A","lesson":1,"format":"pdf"}
             self.assertEqual(c.post(url,json=body).status_code,403)
+            for variant in ("lengkap","5p"):
+                old=c.post(url,json={**body,"group":"B","rph_variant":variant},headers={"Origin":"https://cikgulaju-web.onrender.com"})
+                self.assertEqual(old.status_code,404)
             valid=c.post(url,json=body,headers={"Origin":"https://cikgulaju-web.onrender.com"})
             self.assertEqual(valid.status_code,200)
             self.assertIn("application/pdf",valid.headers["Content-Type"])
