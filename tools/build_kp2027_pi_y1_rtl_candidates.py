@@ -58,20 +58,20 @@ def render(row,path,teacher=None):
     sec=d.sections[0];sec.page_width=Mm(210);sec.page_height=Mm(297);sec.left_margin=sec.right_margin=Mm(14);sec.top_margin=sec.bottom_margin=Mm(12)
     rtl_paragraph(d.add_paragraph(),"رانچڠن ڤڠاجرن هارين",True,17,True).font.color.rgb=RGBColor.from_string("365126")
     t=d.add_table(rows=1,cols=3);t.style="Table Grid";t.autofit=False;t.alignment=WD_TABLE_ALIGNMENT.CENTER;t.table_direction=WD_TABLE_DIRECTION.RTL
-    widths=(38,58,86)
+    widths=(42,84,56)
     for c,w in zip(t.columns,widths):c.width=Mm(w)
     for c,w in zip(t.rows[0].cells,widths):c.width=Mm(w)
     right=t.cell(0,0).merge(t.cell(0,1));left=t.cell(0,2)
-    for c in (right,left):shade(c)
+    shade(right)
+    node=OxmlElement("w:shd");node.set(qn("w:fill"),"F4F7FA");left._tc.get_or_add_tcPr().append(node)
     def fill(c,lines):
         for i,(v,b) in enumerate(lines):rtl_paragraph(c.paragraphs[0] if i==0 else c.add_paragraph(),v,b)
-    fill(right,[(label+": "+(teacher.get(key) or "______________"),False) for label,key in (("کلس","Kelas:"),("تاريخ","Tarikh:"),("ماس","Masa:"),("بيلڠن موريد","Bil. Murid:"))])
-    fill(left,[("مات ڤلاجرن: ڤنديديقن اسلام",False),("تاهون: ١",False),("کوريکولوم: ٢٠٢٧",False)])
+    fill(right,[("ڤنديديقن اسلام",True),("تاهون ١",False),("تاجوق: "+row["title"],False),("کندوڠن: "+row["content_standard"]["text"],False)])
+    fill(left,[("معلومت ڤدڤ",True)]+[(label+": "+(teacher.get(key) or "______________"),False) for label,key in (("کلس","Kelas:"),("تاريخ","Tarikh:"),("ماس","Masa:"),("بيلڠن موريد","Bil. Murid:"))])
     def add(label,lines):
         cells=t.add_row().cells
         for c,w in zip(cells,widths):c.width=Mm(w)
         content=cells[1].merge(cells[2]);shade(cells[0]);fill(cells[0],[(label,True)]);fill(content,lines)
-    add("تاجوق",[(row["title"],True)])
     for label,k in (("ستندرد کندوڠن","content_standard"),("ستندرد ڤمبلاجرن","learning_standard")):
         v=row[k];add(label,[(v["code"]+" "+v["text"],False)])
     add("اوبجيکتيف ڤمبلاجرن",[(row["objective"],False)])
