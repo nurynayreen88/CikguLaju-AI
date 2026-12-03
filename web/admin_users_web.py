@@ -216,7 +216,7 @@ def admin_manual_rakan_grant(user_id):
         "already_active": ("Pengguna sudah menjadi Rakan Pembangun", 409),
         "previously_revoked": ("Akses pernah dibatalkan. Semak sejarah akaun sebelum memulihkan akses.", 409),
         "pending_payment": ("Bayaran pengguna masih Pending. Semak bayaran dahulu, jangan aktifkan secara manual.", 409),
-        "quota_full": ("Kuota 500 Rakan Pembangun telah penuh", 409),
+        "quota_full": ("Kuota 1,000 Rakan Pembangun telah penuh", 409),
     }
     message, status = errors[result["error"]]
     return jsonify({"error": message}), status
