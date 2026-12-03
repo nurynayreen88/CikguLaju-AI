@@ -17,9 +17,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {start: 37, end: 40}
-          - {start: 41, end: 44}
-          - {start: 45, end: 48}
+          - {start: 49, end: 52}
+          - {start: 53, end: 56}
+          - {start: 57, end: 60}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
