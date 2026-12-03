@@ -432,6 +432,16 @@ _converter_probes = [("pi", check_kp2027_pi_rph),
                      ("math", check_math_y2_5p_conversion)]
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
     _converter_probes.append(("rpt", _rpt_synthetic_probe))
+# A release probe shares the same converter as the other startup checks.
+# Run it first when explicitly requested; retain mutually exclusive admin modes.
+_upper_pilot_requested = bool(os.environ.get("CIKGULAJU_UPPER_5P_PILOT_RELEASE_SHA"))
+if (_upper_pilot_requested
+        and not (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_STAGE") == "1"
+                 and os.environ.get("CIKGULAJU_UNIVERSAL_MATH_STAGE_APPROVED") == "YES")
+        and not (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_RELEASE_APPROVED") == "YES"
+                 and os.environ.get("CIKGULAJU_UNIVERSAL_MATH_RELEASES"))):
+    from tools.release_upper_math_5p_pilot import release_only_when_approved as _upper_5p_release
+    _converter_probes.insert(0, ("upper-5p-pilot-release", _upper_5p_release))
 Thread(target=run_serial_preflights, args=(_converter_probes,),
        name="serial-converter-preflights", daemon=True).start()
 
@@ -457,16 +467,8 @@ elif (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_RELEASE_APPROVED") == "YES"
     Thread(target=_universal_release, name="universal-math-release", daemon=True).start()
 
 # Upper primary 5P import only; independent, explicit, bounded plan.
-elif os.environ.get("CIKGULAJU_UPPER_5P_PILOT_RELEASE_SHA"):
-    from tools.release_upper_math_5p_pilot import release_only_when_approved as _upper_5p_release
-    def _upper_5p_publish():
-        try:
-            _upper_5p_release()
-        except Exception as exc:
-            print("UPPER_5P_PILOT_RELEASE_HELD", type(exc).__name__, flush=True)
-    Thread(target=_upper_5p_publish, name="upper-math-5p-pilot-release", daemon=True).start()
-
-elif (os.environ.get("CIKGULAJU_UPPER_5P_STAGE_APPROVED") == "YES"
+elif (not _upper_pilot_requested
+      and os.environ.get("CIKGULAJU_UPPER_5P_STAGE_APPROVED") == "YES"
       and os.environ.get("CIKGULAJU_UPPER_5P_STAGE_PLAN")):
     from tools.stage_upper_math_5p_drive import stage_only_when_approved as _upper_5p_stage
     def _upper_5p_import():
