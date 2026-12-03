@@ -66,11 +66,11 @@ def inventory():
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch22_20261203.json", "38cb96dca1b778f9faae7909c314ce7c4cb7c034"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch23_20261203.json", "a762316dad35c895caa7534d215580091500dfb1"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch24_20261203.json", "85ff4d9824070499493928fcdcbf06e983a9a57e"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch25_20261203.json", "f6c251eb9a56abb77a5079565297293b85519b4f"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch26_20261203.json", "5f8d2e8ad75e3fdb4defa3028684e120f8a295d5"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch27_20261203.json", "c64c3a73d5eaa1c569f4b1bb34da78b8f85e1381"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch28_20261203.json", "067ee31d03feb6b21bca93e00b566e9ed217e8c6"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch29_20261203.json", "865a8c803bab44091a4bb63b3cf7ccc6eef3611e"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch25_20261203.json", "f17f8af18acb1de8b139ecc7f3ec68a0c48e6efc"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch26_20261203.json", "4a22e15aada138e78cdba3524677ef4f166f081c"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch27_20261203.json", "8264e5ffb034e1cf1b85b33b5e501f60060f820a"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch28_20261203.json", "ef5647d382f6ee80ee549382907f9bb39dfe26bd"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch29_20261203.json", "828bf102f61bdbe47a844cb82d7bcd4a4014e2ba"),
     ])
     if len(batches) != 29 or any(b["ready"] is not False or len(b["records"]) != (1 if i==28 else 4) for i,b in enumerate(batches)):
         raise ValueError("Candidate source changed")
