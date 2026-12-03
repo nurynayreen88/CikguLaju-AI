@@ -198,6 +198,7 @@ def personalize_pj(original, fmt, data):
     from web.kp2027_pilot_teacher_fields import (
         parse_teacher_fields, TeacherFieldError, _reflection_candidates,
         _word_success_criterion, _pdf_success_criterion, _pdf_safe_reflection,
+        remove_kp2027_word_subtitle, mark_kp2027_pdf_subtitle,
     )
     fields=parse_teacher_fields(data)
     labels=('Kelas:','Tarikh:','Masa:','Bil. Murid:')
@@ -227,6 +228,7 @@ def personalize_pj(original, fmt, data):
         _replace_word_cell(reflection,refl,reference=nearby,bold=False)
         table.rows[14].height=None
         table.rows[14].height_rule=WD_ROW_HEIGHT_RULE.AUTO
+        remove_kp2027_word_subtitle(d)
         out=BytesIO();d.save(out);return out.getvalue()
     if fmt!='pdf':raise TeacherFieldError('Format RPH tidak sah')
     import fitz
@@ -290,6 +292,7 @@ def personalize_pj(original, fmt, data):
                 if box.x0+width<=limit:
                     page.add_redact_annot(box,fill=None,cross_out=False)
                     heading.append((s['origin'],text,head_bold,fs))
+        mark_kp2027_pdf_subtitle(page)
         page.apply_redactions(images=0,graphics=0,text=0)
         for origin,text,face,fs in heading:
             page.insert_text(origin,text,fontname=face,fontsize=fs)
