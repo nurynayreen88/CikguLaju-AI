@@ -1,0 +1,1096 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "Reuse exact registered DK mapping; new content and print review pending."
+  },
+  "scope": "091–113; shared A/B, diversity of communities, languages, culture and religion or beliefs; voluntary, non-stereotyped examples",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-091",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kenali Masyarakat Malaysia",
+      "content_standard": {
+        "code": "5.1",
+        "text": "Mengenali Kepelbagaian Bangsa"
+      },
+      "learning_standard": {
+        "code": "5.1.1",
+        "text": "Menyatakan kepelbagaian bangsa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menyatakan contoh kepelbagaian bangsa di Malaysia.",
+      "success_criteria": "Nyatakan tiga contoh bangsa atau komuniti di Malaysia.",
+      "set_induction": "Guru tunjuk peta Malaysia dan kad nama komuniti.",
+      "main_activities": [
+        {
+          "title": "Kenali nama",
+          "steps": [
+            "Murid membaca atau mendengar nama Melayu, Cina, India, Iban dan Kadazan-Dusun daripada kad guru."
+          ]
+        },
+        {
+          "title": "Peta komuniti",
+          "steps": [
+            "Murid meletakkan kad nama di sekeliling peta tanpa mengehadkan komuniti kepada satu negeri."
+          ]
+        },
+        {
+          "title": "Semakan lisan",
+          "steps": [
+            "Murid menyatakan tiga contoh komuniti yang dipelajari."
+          ]
+        }
+      ],
+      "closure": "Rumus Malaysia mempunyai pelbagai komuniti.",
+      "remedial": "Sediakan kad nama bergambar.",
+      "enrichment": "Cari contoh komuniti lain melalui bahan guru.",
+      "materials": "Peta Malaysia, kad nama",
+      "assessment": "Rekod tiga contoh sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-092",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kita Rakyat Malaysia",
+      "content_standard": {
+        "code": "5.1",
+        "text": "Mengenali Kepelbagaian Bangsa"
+      },
+      "learning_standard": {
+        "code": "5.1.1",
+        "text": "Menyatakan kepelbagaian bangsa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menyatakan kepelbagaian bangsa di Malaysia tanpa menganggap rupa menentukan bangsa.",
+      "success_criteria": "Nyatakan empat contoh bangsa atau komuniti daripada bahan yang dipelajari.",
+      "set_induction": "Guru membaca cerita watak rekaan pelbagai latar.",
+      "main_activities": [
+        {
+          "title": "Kenali watak",
+          "steps": [
+            "Murid mengenal nama komuniti berdasarkan penerangan cerita, bukan rupa."
+          ]
+        },
+        {
+          "title": "Kad nama",
+          "steps": [
+            "Kumpulan menyusun kad nama komuniti dalam carta Malaysia yang dikongsi."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyebut empat contoh komuniti daripada kad yang diacak."
+          ]
+        }
+      ],
+      "closure": "Rumus setiap komuniti sebahagian masyarakat Malaysia.",
+      "remedial": "Beri pilihan kad nama.",
+      "enrichment": "Nyatakan bahawa terdapat banyak komuniti lain.",
+      "materials": "Cerita, carta, kad nama",
+      "assessment": "Rekod empat contoh.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-093",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Bermain Bersama",
+      "content_standard": {
+        "code": "5.1",
+        "text": "Mengenali Kepelbagaian Bangsa"
+      },
+      "learning_standard": {
+        "code": "5.1.2",
+        "text": "Mengekspresikan perasaan apabila berinteraksi dengan pelbagai bangsa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Mengekspresikan perasaan apabila berinteraksi dengan pelbagai bangsa.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri berkaitan aktiviti bermain bersama.",
+      "set_induction": "Guru cerita tentang watak rekaan berbeza latar bermain bola.",
+      "main_activities": [
+        {
+          "title": "Kenali cerita",
+          "steps": [
+            "Murid mengenal tindakan mengajak semua watak bermain."
+          ]
+        },
+        {
+          "title": "Permainan bersama",
+          "steps": [
+            "Kumpulan bermain permainan kad yang memberi giliran kepada semua."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid melukis atau menyatakan perasaan sendiri selepas permainan."
+          ]
+        }
+      ],
+      "closure": "Terima semua ekspresi berkaitan.",
+      "remedial": "Kad emosi.",
+      "enrichment": "Kaitkan perasaan dengan tindakan mengajak rakan.",
+      "materials": "Cerita, kad permainan, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan, bukan jenis emosi.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-094",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Bekerjasama",
+      "content_standard": {
+        "code": "5.1",
+        "text": "Mengenali Kepelbagaian Bangsa"
+      },
+      "learning_standard": {
+        "code": "5.1.2",
+        "text": "Mengekspresikan perasaan apabila berinteraksi dengan pelbagai bangsa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Mengekspresikan perasaan apabila bekerjasama dengan rakan pelbagai bangsa.",
+      "success_criteria": "Tunjukkan satu ekspresi dan kaitkan dengan kerjasama dalam situasi rekaan.",
+      "set_induction": "Guru tunjuk ilustrasi watak pelbagai latar menyusun teka-teki.",
+      "main_activities": [
+        {
+          "title": "Kenal kerjasama",
+          "steps": [
+            "Murid mengenal cara watak membantu satu sama lain."
+          ]
+        },
+        {
+          "title": "Teka-teki kumpulan",
+          "steps": [
+            "Murid bergilir menyambung gambar yang sama."
+          ]
+        },
+        {
+          "title": "Ekspresi sendiri",
+          "steps": [
+            "Murid menyatakan atau melukis perasaan berkaitan kerjasama."
+          ]
+        }
+      ],
+      "closure": "Rumus semua rakan boleh bekerjasama.",
+      "remedial": "Sediakan kad muka.",
+      "enrichment": "Jelaskan sebab ekspresi secara sukarela.",
+      "materials": "Teka-teki, kad emosi",
+      "assessment": "Rekod satu ekspresi dan kaitannya.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-095",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Mengajak Semua Rakan",
+      "content_standard": {
+        "code": "5.1",
+        "text": "Mengenali Kepelbagaian Bangsa"
+      },
+      "learning_standard": {
+        "code": "5.1.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian bangsa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menunjukkan hormat kepada kepelbagaian bangsa melalui ajakan bermain.",
+      "success_criteria": "Demonstrasikan dua tindakan: mengajak rakan dan memberi giliran tanpa membezakan bangsa.",
+      "set_induction": "Guru memodelkan ajakan kepada watak rekaan.",
+      "main_activities": [
+        {
+          "title": "Model ajakan",
+          "steps": [
+            "Murid memerhati cara mengajak semua watak secara sopan."
+          ]
+        },
+        {
+          "title": "Lakon permainan",
+          "steps": [
+            "Murid bergilir mengajak watak pelbagai latar dan memberi giliran."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan kedua-dua tindakan dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus semua rakan layak dilibatkan.",
+      "remedial": "Beri ayat contoh.",
+      "enrichment": "Cadangkan cara menyertakan rakan baharu.",
+      "materials": "Boneka, kad watak",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-096",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Hormat Perbezaan",
+      "content_standard": {
+        "code": "5.1",
+        "text": "Mengenali Kepelbagaian Bangsa"
+      },
+      "learning_standard": {
+        "code": "5.1.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian bangsa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menunjukkan sikap hormat terhadap kepelbagaian bangsa dalam pergaulan.",
+      "success_criteria": "Demonstrasikan dua tindakan hormat apabila watak mempunyai latar berbeza.",
+      "set_induction": "Guru membaca kisah rakan baharu.",
+      "main_activities": [
+        {
+          "title": "Model hormat",
+          "steps": [
+            "Guru memodelkan sapaan sopan dan mendengar tanpa mengejek."
+          ]
+        },
+        {
+          "title": "Lakon peranan",
+          "steps": [
+            "Pasangan menyambut watak rekaan dan mendengar penerangannya."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menunjukkan sapaan serta respons hormat."
+          ]
+        }
+      ],
+      "closure": "Rumus hormat tanpa andaian tentang latar.",
+      "remedial": "Kad skrip ringkas.",
+      "enrichment": "Cadangkan bantuan kepada rakan baharu.",
+      "materials": "Kad watak, cerita",
+      "assessment": "Rekod dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-097",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Bahasa di Malaysia",
+      "content_standard": {
+        "code": "5.2",
+        "text": "Mengenali Kepelbagaian Bahasa"
+      },
+      "learning_standard": {
+        "code": "5.2.1",
+        "text": "Menyatakan kepelbagaian bahasa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menyatakan contoh kepelbagaian bahasa di Malaysia.",
+      "success_criteria": "Nyatakan tiga contoh bahasa yang digunakan di Malaysia.",
+      "set_induction": "Guru memaparkan kad nama bahasa Melayu, Mandarin, Tamil dan Iban.",
+      "main_activities": [
+        {
+          "title": "Kenal bahasa",
+          "steps": [
+            "Murid mendengar contoh sapaan yang telah disemak guru."
+          ]
+        },
+        {
+          "title": "Padan label",
+          "steps": [
+            "Pasangan memadankan klip atau sapaan dengan label bahasa yang disediakan."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyebut tiga nama bahasa."
+          ]
+        }
+      ],
+      "closure": "Rumus pelbagai bahasa digunakan di Malaysia.",
+      "remedial": "Beri kad pilihan nama.",
+      "enrichment": "Kenali bahasa tambahan daripada sumber guru.",
+      "materials": "Kad bahasa, audio disemak guru",
+      "assessment": "Rekod tiga nama bahasa.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-098",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Bahasa dan Sapaan",
+      "content_standard": {
+        "code": "5.2",
+        "text": "Mengenali Kepelbagaian Bahasa"
+      },
+      "learning_standard": {
+        "code": "5.2.1",
+        "text": "Menyatakan kepelbagaian bahasa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menyatakan kepelbagaian bahasa melalui contoh sapaan.",
+      "success_criteria": "Nyatakan empat contoh nama bahasa daripada bahan yang dipelajari.",
+      "set_induction": "Guru memperdengarkan sapaan ringkas daripada bahan yang disahkan.",
+      "main_activities": [
+        {
+          "title": "Stesen bahasa",
+          "steps": [
+            "Murid mengenal label bahasa Melayu, Tamil, Mandarin, Iban dan Kadazan-Dusun."
+          ]
+        },
+        {
+          "title": "Cari padanan",
+          "steps": [
+            "Pasangan memadankan label dengan sumber sapaan berlabel tanpa meneka bangsa penutur."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan empat nama bahasa yang dipelajari."
+          ]
+        }
+      ],
+      "closure": "Rumus seseorang boleh menggunakan beberapa bahasa.",
+      "remedial": "Kad nama dan simbol.",
+      "enrichment": "Cadangkan cara mempelajari sapaan baharu dengan hormat.",
+      "materials": "Kad, rakaman disahkan guru",
+      "assessment": "Rekod empat nama bahasa.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-099",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Mendengar Bahasa Baharu",
+      "content_standard": {
+        "code": "5.2",
+        "text": "Mengenali Kepelbagaian Bahasa"
+      },
+      "learning_standard": {
+        "code": "5.2.2",
+        "text": "Mengekspresikan perasaan apabila mengetahui kepelbagaian bahasa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Mengekspresikan perasaan apabila mengetahui kepelbagaian bahasa.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri selepas mendengar contoh bahasa baharu.",
+      "set_induction": "Guru memainkan rakaman sapaan pendek yang disahkan.",
+      "main_activities": [
+        {
+          "title": "Kenali bunyi",
+          "steps": [
+            "Murid mendengar dengan hormat tanpa meniru secara mengejek."
+          ]
+        },
+        {
+          "title": "Pilihan ekspresi",
+          "steps": [
+            "Murid memilih atau melukis ekspresi sendiri selepas mendengar."
+          ]
+        },
+        {
+          "title": "Perkongsian individu",
+          "steps": [
+            "Murid mengaitkan perasaan dengan pengalaman mendengar bahasa."
+          ]
+        }
+      ],
+      "closure": "Terima ekspresi berbeza.",
+      "remedial": "Kad emosi.",
+      "enrichment": "Kongsi sebab pilihan secara sukarela.",
+      "materials": "Rakaman, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-100",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Belajar Sapaan",
+      "content_standard": {
+        "code": "5.2",
+        "text": "Mengenali Kepelbagaian Bahasa"
+      },
+      "learning_standard": {
+        "code": "5.2.2",
+        "text": "Mengekspresikan perasaan apabila mengetahui kepelbagaian bahasa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Mengekspresikan perasaan apabila mengetahui sapaan pelbagai bahasa.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan berkaitan pembelajaran sapaan.",
+      "set_induction": "Guru memperkenalkan dua sapaan yang telah disahkan.",
+      "main_activities": [
+        {
+          "title": "Kenali makna",
+          "steps": [
+            "Murid mendengar penerangan guru tentang makna sapaan."
+          ]
+        },
+        {
+          "title": "Latihan sukarela",
+          "steps": [
+            "Murid mencuba sapaan atau menunjukkan kad makna mengikut keselesaan."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menyatakan atau melukis perasaan sendiri tentang pengalaman itu."
+          ]
+        }
+      ],
+      "closure": "Rumus bahasa boleh dipelajari dengan hormat.",
+      "remedial": "Beri kad muka.",
+      "enrichment": "Jelaskan perasaan apabila mendapat bantuan sebutan.",
+      "materials": "Kad sapaan disahkan, kad emosi",
+      "assessment": "Rekod ekspresi relevan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-101",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Mendengar Bahasa Rakan",
+      "content_standard": {
+        "code": "5.2",
+        "text": "Mengenali Kepelbagaian Bahasa"
+      },
+      "learning_standard": {
+        "code": "5.2.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian bahasa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menunjukkan hormat terhadap kepelbagaian bahasa.",
+      "success_criteria": "Demonstrasikan dua tindakan hormat: mendengar dan tidak mengejek.",
+      "set_induction": "Guru melakon watak menggunakan bahasa yang belum difahami.",
+      "main_activities": [
+        {
+          "title": "Model tindakan",
+          "steps": [
+            "Murid memerhati cara mendengar dan meminta penjelasan secara sopan."
+          ]
+        },
+        {
+          "title": "Lakon pilihan",
+          "steps": [
+            "Pasangan menggunakan kad sapaan dan bertanya makna secara sopan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan hormat."
+          ]
+        }
+      ],
+      "closure": "Rumus jangan mengejek loghat atau bahasa.",
+      "remedial": "Kad dialog.",
+      "enrichment": "Cadangkan cara meminta terjemahan.",
+      "materials": "Kad sapaan, boneka",
+      "assessment": "Rekod dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-102",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Membalas Sapaan",
+      "content_standard": {
+        "code": "5.2",
+        "text": "Mengenali Kepelbagaian Bahasa"
+      },
+      "learning_standard": {
+        "code": "5.2.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian bahasa di Malaysia.",
+        "pdf_page": 56
+      },
+      "objective": "Menunjukkan sikap hormat terhadap bahasa yang pelbagai.",
+      "success_criteria": "Demonstrasikan membalas sapaan secara sopan dan meminta bantuan jika tidak memahami.",
+      "set_induction": "Guru memodelkan sapaan berlabel.",
+      "main_activities": [
+        {
+          "title": "Model respons",
+          "steps": [
+            "Guru menunjukkan balasan yang sopan tanpa memaksa penggunaan bahasa tertentu."
+          ]
+        },
+        {
+          "title": "Lakon pasangan",
+          "steps": [
+            "Murid bergilir menyapa dan meminta penjelasan menggunakan kad."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan kedua-dua tindakan dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus hormati pilihan bahasa rakan.",
+      "remedial": "Ayat contoh.",
+      "enrichment": "Cadangkan cara membantu komunikasi bersama.",
+      "materials": "Kad dialog, label bahasa",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-103",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Pakaian dan Makanan Budaya",
+      "content_standard": {
+        "code": "5.3",
+        "text": "Mengenali Kepelbagaian Budaya"
+      },
+      "learning_standard": {
+        "code": "5.3.1",
+        "text": "Menyenaraikan kepelbagaian budaya di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menyenaraikan contoh kepelbagaian budaya di Malaysia.",
+      "success_criteria": "Senaraikan tiga contoh budaya daripada gambar yang disahkan guru.",
+      "set_induction": "Guru tunjuk gambar baju kurung, cheongsam dan sari bersama makanan pelbagai komuniti.",
+      "main_activities": [
+        {
+          "title": "Kenal contoh",
+          "steps": [
+            "Murid mengenal nama contoh pakaian dan makanan berdasarkan label."
+          ]
+        },
+        {
+          "title": "Kelaskan gambar",
+          "steps": [
+            "Kumpulan mengasingkan kad kepada pakaian dan makanan tanpa mengaitkan pilihan kepada setiap individu."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyenaraikan tiga contoh budaya yang dipelajari."
+          ]
+        }
+      ],
+      "closure": "Rumus budaya Malaysia pelbagai.",
+      "remedial": "Kad bergambar dengan label.",
+      "enrichment": "Tambah contoh budaya daripada bahan guru.",
+      "materials": "Kad gambar budaya",
+      "assessment": "Rekod tiga contoh sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-104",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kesenian dan Warisan",
+      "content_standard": {
+        "code": "5.3",
+        "text": "Mengenali Kepelbagaian Budaya"
+      },
+      "learning_standard": {
+        "code": "5.3.1",
+        "text": "Menyenaraikan kepelbagaian budaya di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menyenaraikan contoh kepelbagaian budaya termasuk kesenian Malaysia.",
+      "success_criteria": "Senaraikan empat contoh budaya daripada stesen bahan.",
+      "set_induction": "Guru tunjuk gambar wau, kompang, tarian singa dan alat muzik sape.",
+      "main_activities": [
+        {
+          "title": "Stesen warisan",
+          "steps": [
+            "Murid mengenal nama kesenian melalui label dan penerangan guru."
+          ]
+        },
+        {
+          "title": "Carta budaya",
+          "steps": [
+            "Pasangan memilih kad untuk carta kesenian dan warisan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyenaraikan empat contoh yang dipelajari."
+          ]
+        }
+      ],
+      "closure": "Rumus warisan pelbagai perlu dihormati.",
+      "remedial": "Beri kad pilihan.",
+      "enrichment": "Terangkan satu contoh berdasarkan bahan.",
+      "materials": "Gambar, carta",
+      "assessment": "Rekod empat contoh budaya.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-105",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Melihat Warisan",
+      "content_standard": {
+        "code": "5.3",
+        "text": "Mengenali Kepelbagaian Budaya"
+      },
+      "learning_standard": {
+        "code": "5.3.2",
+        "text": "Mengekspresikan perasaan apabila menghormati kepelbagaian budaya di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Mengekspresikan perasaan apabila menghormati kepelbagaian budaya.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri selepas melihat contoh kesenian dengan hormat.",
+      "set_induction": "Guru menunjukkan rakaman pendek kesenian yang sesuai.",
+      "main_activities": [
+        {
+          "title": "Pemerhatian",
+          "steps": [
+            "Murid mengenal cara menonton dan mendengar tanpa mengejek."
+          ]
+        },
+        {
+          "title": "Ekspresi seni",
+          "steps": [
+            "Murid melukis perasaan atau memilih kad emosi selepas pemerhatian."
+          ]
+        },
+        {
+          "title": "Kongsi individu",
+          "steps": [
+            "Murid mengaitkan ekspresi dengan tindakan menghormati budaya."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan berbeza tanpa menilai minat.",
+      "remedial": "Kad emosi.",
+      "enrichment": "Nyatakan sebab ekspresi secara sukarela.",
+      "materials": "Rakaman, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-106",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Menghormati Adat",
+      "content_standard": {
+        "code": "5.3",
+        "text": "Mengenali Kepelbagaian Budaya"
+      },
+      "learning_standard": {
+        "code": "5.3.2",
+        "text": "Mengekspresikan perasaan apabila menghormati kepelbagaian budaya di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Mengekspresikan perasaan apabila menghormati kepelbagaian budaya.",
+      "success_criteria": "Tunjukkan satu ekspresi yang berkaitan dengan tindakan menghormati budaya.",
+      "set_induction": "Guru cerita watak rekaan melihat pameran pakaian.",
+      "main_activities": [
+        {
+          "title": "Kenal tindakan",
+          "steps": [
+            "Murid mengenal tindakan bertanya dengan sopan dan tidak mentertawakan pakaian."
+          ]
+        },
+        {
+          "title": "Lakon pameran",
+          "steps": [
+            "Pasangan melakon pengunjung dan penerang pameran dengan kad."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menyatakan atau melukis perasaan selepas lakonan."
+          ]
+        }
+      ],
+      "closure": "Rumus hormati budaya walaupun tidak biasa.",
+      "remedial": "Beri kad muka.",
+      "enrichment": "Kaitkan perasaan dengan tindakan sopan.",
+      "materials": "Kad gambar pakaian, emosi",
+      "assessment": "Rekod satu ekspresi relevan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-107",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Menghormati Kesenian",
+      "content_standard": {
+        "code": "5.3",
+        "text": "Mengenali Kepelbagaian Budaya"
+      },
+      "learning_standard": {
+        "code": "5.3.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian budaya di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menunjukkan sikap hormat terhadap kepelbagaian budaya.",
+      "success_criteria": "Demonstrasikan dua tindakan hormat semasa melihat persembahan budaya.",
+      "set_induction": "Guru tunjuk gambar penonton persembahan.",
+      "main_activities": [
+        {
+          "title": "Model penonton",
+          "steps": [
+            "Murid memerhati cara menonton dengan tertib dan memberi penghargaan yang sesuai."
+          ]
+        },
+        {
+          "title": "Simulasi persembahan",
+          "steps": [
+            "Murid bergilir menjadi penonton menggunakan bahan budaya yang disahkan guru."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan hormat dalam simulasi."
+          ]
+        }
+      ],
+      "closure": "Rumus penghargaan boleh ditunjukkan secara sopan.",
+      "remedial": "Beri kad tindakan.",
+      "enrichment": "Cadangkan soalan sopan kepada penerang.",
+      "materials": "Gambar, kad watak",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-108",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Pameran Budaya",
+      "content_standard": {
+        "code": "5.3",
+        "text": "Mengenali Kepelbagaian Budaya"
+      },
+      "learning_standard": {
+        "code": "5.3.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian budaya di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menunjukkan hormat terhadap budaya yang pelbagai.",
+      "success_criteria": "Demonstrasikan bertanya dengan sopan dan meminta izin sebelum menyentuh bahan pameran.",
+      "set_induction": "Guru menyediakan kad gambar bahan pameran.",
+      "main_activities": [
+        {
+          "title": "Model lawatan",
+          "steps": [
+            "Guru menunjukkan cara bertanya dan meminta izin."
+          ]
+        },
+        {
+          "title": "Lakon pameran",
+          "steps": [
+            "Pasangan menjadi pengunjung dan penjaga bahan contoh."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan tanpa menyentuh bahan sebenar yang sensitif."
+          ]
+        }
+      ],
+      "closure": "Rumus hormati bahan dan pemiliknya.",
+      "remedial": "Beri skrip mudah.",
+      "enrichment": "Lakon respons apabila izin ditolak.",
+      "materials": "Kad pameran, kad dialog",
+      "assessment": "Rekod dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-109",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Agama dan Kepercayaan di Malaysia",
+      "content_standard": {
+        "code": "5.4",
+        "text": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+      },
+      "learning_standard": {
+        "code": "5.4.1",
+        "text": "Menyatakan kepelbagaian agama atau kepercayaan di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menyatakan contoh kepelbagaian agama atau kepercayaan di Malaysia.",
+      "success_criteria": "Nyatakan tiga contoh daripada kad nama yang disahkan guru.",
+      "set_induction": "Guru memaparkan kad nama Islam, Buddha, Kristian, Hindu dan Sikh secara neutral.",
+      "main_activities": [
+        {
+          "title": "Kenal nama",
+          "steps": [
+            "Murid mendengar penerangan bahawa masyarakat mempunyai agama dan kepercayaan yang pelbagai."
+          ]
+        },
+        {
+          "title": "Kad komuniti",
+          "steps": [
+            "Murid mengenal nama yang tertera tanpa mengaitkan agama dengan rupa atau bangsa."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyatakan tiga contoh daripada kad."
+          ]
+        }
+      ],
+      "closure": "Rumus hormat semua orang tanpa mengira kepercayaan.",
+      "remedial": "Beri kad pilihan.",
+      "enrichment": "Kenali contoh kepercayaan lain melalui bahan guru.",
+      "materials": "Kad nama disahkan guru",
+      "assessment": "Rekod tiga contoh; tiada pendedahan agama murid.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-110",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kepelbagaian Kepercayaan",
+      "content_standard": {
+        "code": "5.4",
+        "text": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+      },
+      "learning_standard": {
+        "code": "5.4.1",
+        "text": "Menyatakan kepelbagaian agama atau kepercayaan di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menyatakan kepelbagaian agama atau kepercayaan dalam masyarakat Malaysia.",
+      "success_criteria": "Nyatakan empat contoh agama atau kepercayaan daripada bahan guru.",
+      "set_induction": "Guru membaca cerita watak rekaan dengan latar kepercayaan berbeza.",
+      "main_activities": [
+        {
+          "title": "Kenali maklumat",
+          "steps": [
+            "Murid mengenal nama agama dan kepercayaan yang diterangkan secara neutral."
+          ]
+        },
+        {
+          "title": "Carta nama",
+          "steps": [
+            "Pasangan menyusun label contoh agama dan kepercayaan tanpa menentukan pegangan murid."
+          ]
+        },
+        {
+          "title": "Jawapan sendiri",
+          "steps": [
+            "Murid menyatakan empat contoh daripada bahan yang disahkan."
+          ]
+        }
+      ],
+      "closure": "Rumus setiap orang wajar dihormati.",
+      "remedial": "Beri kad nama.",
+      "enrichment": "Terangkan bahawa seseorang tidak perlu berkongsi pegangan peribadi.",
+      "materials": "Cerita rekaan, kad nama",
+      "assessment": "Rekod empat contoh yang sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-111",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Mengetahui Perbezaan Kepercayaan",
+      "content_standard": {
+        "code": "5.4",
+        "text": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+      },
+      "learning_standard": {
+        "code": "5.4.2",
+        "text": "Mengekspresikan perasaan apabila mengetahui kepelbagaian agama atau kepercayaan di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Mengekspresikan perasaan apabila mengetahui kepelbagaian agama atau kepercayaan.",
+      "success_criteria": "Ekspresikan satu perasaan berkaitan cerita rekaan tentang kepelbagaian.",
+      "set_induction": "Guru membaca cerita tentang watak pelbagai kepercayaan yang bekerjasama.",
+      "main_activities": [
+        {
+          "title": "Kenal cerita",
+          "steps": [
+            "Murid mendengar penerangan neutral dan mengenal tindakan saling menghormati."
+          ]
+        },
+        {
+          "title": "Pilihan ekspresi",
+          "steps": [
+            "Murid memilih atau melukis perasaan sendiri selepas mendengar cerita."
+          ]
+        },
+        {
+          "title": "Kongsi individu",
+          "steps": [
+            "Murid mengaitkan ekspresi dengan cerita tanpa menyatakan agama sendiri."
+          ]
+        }
+      ],
+      "closure": "Hormati ekspresi yang berbeza.",
+      "remedial": "Kad emosi.",
+      "enrichment": "Kongsi sebab pilihan secara sukarela.",
+      "materials": "Cerita, kad emosi",
+      "assessment": "Rekod ekspresi relevan, bukan pegangan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-112",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Mendengar Cerita Rakan",
+      "content_standard": {
+        "code": "5.4",
+        "text": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+      },
+      "learning_standard": {
+        "code": "5.4.2",
+        "text": "Mengekspresikan perasaan apabila mengetahui kepelbagaian agama atau kepercayaan di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Mengekspresikan perasaan apabila mengetahui kepelbagaian agama atau kepercayaan.",
+      "success_criteria": "Tunjukkan satu ekspresi berkaitan pengalaman mendengar cerita rekaan secara hormat.",
+      "set_induction": "Guru menggunakan dua cerita rekaan yang telah disemak.",
+      "main_activities": [
+        {
+          "title": "Dengar dengan hormat",
+          "steps": [
+            "Murid mengenal tindakan mendengar tanpa mengejek perbezaan kepercayaan."
+          ]
+        },
+        {
+          "title": "Ekspresi pilihan",
+          "steps": [
+            "Murid melukis atau memilih kad perasaan selepas mendengar."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan kaitan ekspresi dengan cerita pilihan tanpa pendedahan peribadi."
+          ]
+        }
+      ],
+      "closure": "Rumus hormat tidak memerlukan persetujuan kepercayaan.",
+      "remedial": "Beri kad muka.",
+      "enrichment": "Terangkan cara menghormati pilihan orang lain.",
+      "materials": "Cerita rekaan, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-113",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Hormat Agama dan Kepercayaan",
+      "content_standard": {
+        "code": "5.4",
+        "text": "Mengenali Kepelbagaian Agama atau Kepercayaan"
+      },
+      "learning_standard": {
+        "code": "5.4.3",
+        "text": "Menunjukkan sikap hormat terhadap kepelbagaian agama atau kepercayaan di Malaysia.",
+        "pdf_page": 57
+      },
+      "objective": "Menunjukkan sikap hormat terhadap kepelbagaian agama atau kepercayaan di Malaysia.",
+      "success_criteria": "Demonstrasikan dua tindakan hormat dalam dua situasi rekaan.",
+      "set_induction": "Guru menunjukkan kad watak dengan amalan yang berbeza.",
+      "main_activities": [
+        {
+          "title": "Model hormat",
+          "steps": [
+            "Guru memodelkan tidak mengejek dan menghormati keputusan watak untuk tidak menyertai sesuatu amalan."
+          ]
+        },
+        {
+          "title": "Lakon situasi",
+          "steps": [
+            "Pasangan melakon respons sopan terhadap pilihan watak tanpa melakukan ritual atau mendedahkan pegangan."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan hormat dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus setiap orang berhak dilayan dengan hormat.",
+      "remedial": "Beri dua pilihan respons.",
+      "enrichment": "Cadangkan cara memastikan semua rakan disertakan dalam aktiviti umum.",
+      "materials": "Kad watak rekaan, kad tindakan",
+      "assessment": "Senarai semak dua tindakan; tiada penilaian pegangan.",
+      "cross_curricular_element": "Nilai murni: hormat, toleransi dan kerjasama",
+      "pak21": "Komunikasi, pembelajaran koperatif dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    }
+  ]
+}
