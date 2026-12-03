@@ -19,15 +19,18 @@ def digits(s):
 
 def load():
     mapping=json.loads((AUDITS/"kp2027_rpt_t1_bahasa_arab_20261130.json").read_text())
+    sequences={g:[sp for week in mapping['calendar'][g] for sp in week['standards']] for g in ('A','B')}
+    if len(sequences['A'])!=113 or sequences['A']!=sequences['B']:raise ValueError('RPT sequence mismatch')
     rows=[]
-    for batch in range(1,25):
+    for batch in range(1,30):
         date="20261202" if batch<=3 else "20261203"
         src=json.loads((AUDITS/f"kp2027_bahasa_arab_y1_rph_rtl_batch{batch:02d}_{date}.json").read_text())
-        if src["ready"] is not False or len(src["records"])!=4:raise ValueError("Invalid private scope")
+        if src["ready"] is not False or len(src["records"])!=(1 if batch==29 else 4):raise ValueError("Invalid private scope")
         rows.extend(src["records"])
+    if len(rows)!=113:raise ValueError('Incomplete source bank')
     for i,row in enumerate(rows):
         sp=row["learning_standard"]["code"]
-        if row["ready"] is not False or row["status"]!="QA_HOLD" or row["id"]!=f"BA-KP2027-Y1-CAND-{i+1:03d}" or any(mapping["calendar"][g][i//3]["standards"][i%3]!=sp for g in ("A","B")) or row["learning_standard"]["text"]!=mapping["standards"][sp]["statement"]:
+        if row["ready"] is not False or row["status"]!="QA_HOLD" or row["id"]!=f"BA-KP2027-Y1-CAND-{i+1:03d}" or any(sequences[g][i]!=sp for g in ("A","B")) or row["learning_standard"]["text"]!=mapping["standards"][sp]["statement"]:
             raise ValueError("Source mismatch")
     return rows
 
@@ -92,8 +95,8 @@ def render(row,path,teacher=None):
 
 def main():
     import argparse,fitz
-    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=96);a=p.parse_args()
-    if not 1<=a.start<=a.end<=96:raise ValueError("Invalid range")
+    p=argparse.ArgumentParser();p.add_argument("--output",type=Path,required=True);p.add_argument("--start",type=int,default=1);p.add_argument("--end",type=int,default=113);a=p.parse_args()
+    if not 1<=a.start<=a.end<=113:raise ValueError("Invalid range")
     out=a.output.resolve();word=out/"Word";pdf=out/"PDF";preview=out/"Previews"
     for folder in (word,pdf,preview):folder.mkdir(parents=True,exist_ok=True)
     rows=load()[a.start-1:a.end]
