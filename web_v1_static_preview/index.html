@@ -1917,13 +1917,8 @@ webViewButtons.forEach(button=>button.addEventListener("click",()=>{
  if(button.dataset.webView!=="admin")heading.focus();
  if(button.dataset.webView==="rph"){
   void loadTeacherClasses();
-  if(curriculum.value==="kp2027"&&subject.value==="MATH_KP2027"){
+  if(curriculum.value==="kp2027"&&["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)){
    if(!kp2027PilotInventory)subject.dispatchEvent(new Event("change"));
-  }else if(curriculum.value==="kp2027"&&["BM_SK_KP2027","PJ_KP2027"].includes(subject.value)){
-   let savedGroup="";
-   try{if(teacherProfileState.loaded)savedGroup=kp2027GroupForState(JSON.parse(teacherProfileState.savedProfile||"{}").state_name);}catch(_error){}
-   if(!kp2027PilotInventory||(teacherProfileState.loaded&&(savedGroup?(!kp2027PilotGroup.hidden||savedGroup!==kp2027PilotGroup.value):kp2027PilotGroup.hidden)))
-    subject.dispatchEvent(new Event("change"));
   }
  }
  if(button.dataset.webView==="calendar")void refreshCalendar2027();
@@ -2660,17 +2655,8 @@ subject.addEventListener("change",async()=>{
     inventory={lessons:data.lessons,items:data.items,catalogMode:data.catalog_mode||"source64",fivePTemplates:data.five_p_templates===true};
    }
    if(revision!==kp2027PilotEpoch||curriculum.value!=="kp2027"||subject.value!==code||year.value!=="1")return;
-   if(code==="MATH_KP2027"){
-    kp2027ApplySchoolGroup("A"); // Common bank, independent of school calendar.
-   }else if(["BM_SK_KP2027","PJ_KP2027"].includes(code)){
-    const group=await kp2027SavedSchoolGroup();
-    if(revision!==kp2027PilotEpoch||curriculum.value!=="kp2027"||subject.value!==code||year.value!=="1")return;
-    if(!kp2027ApplySchoolGroup(group)){
-     kp2027PilotInventory=inventory;
-     catalogStatus.textContent="Pilih Kumpulan A atau B.";
-     updateSelectionHelp("Pilih kumpulan sekolah untuk melihat Unit dan PdP. Jika negeri sekolah disimpan dalam Profil & Akses, kumpulan dipilih secara automatik.");
-     return;
-    }
+   if(["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)){
+    kp2027ApplySchoolGroup("A"); // Largest source bank, independent of school calendar.
    }
    kp2027PilotInventory=inventory;
    kp2027DisplayUnits();
@@ -2855,7 +2841,7 @@ async function kp2027DownloadVariant(format,variant){
    offerErphDownloadedWord(documentBlob,{teaching_date:teacherPayload.teacher_date,class_name:teacherPayload.teacher_class,subject_name:labels[code],start_time:teacherPayload.teacher_start,end_time:teacherPayload.teacher_end,rph_format:variant==="5p"?"5p":"biasa"},status);
   }
   const ext=format==="pdf"?"pdf":"docx";
-  const stem=code==="MATH_KP2027"?"MATH_T1":code==="BM_SK_KP2027"?"BM_SK_T1_"+group:code==="PJ_KP2027"?"PJ_T1_"+group:code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="MORAL_KP2027"?"MORAL_T1":code==="ARABIC_KP2027"?"ARABIC_T1":code==="PI_KP2027"?"PI_T1":"ALAM_T1";
+  const stem=code==="MATH_KP2027"?"MATH_T1":code==="BM_SK_KP2027"?"BM_SK_T1":code==="PJ_KP2027"?"PJ_T1":code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="MORAL_KP2027"?"MORAL_T1":code==="ARABIC_KP2027"?"ARABIC_T1":code==="PI_KP2027"?"PI_T1":"ALAM_T1";
   const fileName="CIKGULAJU_KP2027_"+stem+"_PDP"+String(value).padStart(3,"0")+(alam5p||payload.rph_variant==="5p"?"_5P":payload.rph_variant==="V2_DARAT"?"_AKUATIK_V2":"")+"."+ext;
   const fileUrl=URL.createObjectURL(documentBlob),anchor=document.createElement("a");
   anchor.href=fileUrl;anchor.download=fileName;anchor.click();

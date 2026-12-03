@@ -160,7 +160,14 @@ const ctx={
     B:[]
    }
   })};
-  if(url.endsWith("/alam-dan-manusia/available"))return {ok:true,json:async()=>({
+  if(url.endsWith("/bahasa-melayu-sk/available")||url.endsWith("/pendidikan-jasmani/available")){
+    const last=url.endsWith("/bahasa-melayu-sk/available")?178:64;
+    return {ok:true,json:async()=>({groups:{A:[1,last],B:[]},items:{
+     A:[{no:1,unit:"Unit bersama",tajuk:"Permulaan",sp:"1.1.1"},
+        {no:last,unit:"Unit bersama",tajuk:"PdP terakhir",sp:"1.1.2"}],B:[]
+    },five_p_groups:{A:[last],B:[]}})};
+   }
+   if(url.endsWith("/alam-dan-manusia/available"))return {ok:true,json:async()=>({
    lessons:[1,2,38],
    items:[
     {no:1,unit:"Diri Saya dan Keluarga",tajuk:"Anggota Badan Saya",sp:"1.1.1"},
@@ -254,7 +261,21 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.equal(lesson.hidden,false);
  assert.equal(lesson.value,"1");
  assert.deepEqual(lesson.options.map(x=>x.value),["","1","2"]);
- subject.value="ALAM_KP2027";
+ for(const [code,last] of [["BM_SK_KP2027",178],["PJ_KP2027",64]]){
+   subject.value=code;
+   await listeners["subject.change"]();
+   assert.equal(kpPilotGroup.hidden,true);
+   assert.equal(kpPilotGroup.disabled,true);
+   assert.equal(kpPilotGroup.value,"A");
+   assert.equal(kpPilotRequests.some(item=>item.url==="/api/web/teacher/profile"),false);
+   unit.value="Unit bersama";
+   await listeners["unit.change"]();
+   assert.deepEqual(lesson.options.map(x=>x.value),["","1",String(last)]);
+   lesson.value=String(last);
+   listeners["lesson.change"]();
+   assert.equal(materials.hidden,false);
+  }
+  subject.value="ALAM_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sk/tahun-1/alam-dan-manusia/available");
  assert.deepEqual(unit.options.map(x=>x.value),["","Diri Saya dan Keluarga","Inspirasi Alam"]);

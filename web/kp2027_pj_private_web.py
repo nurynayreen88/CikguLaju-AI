@@ -347,7 +347,7 @@ def create_blueprint():
         if error is not None:return error
         try:groups,items=approved_inventory(config)
         except PrivateRphUnavailable:return denied('Senarai PJ belum dapat disahkan.',503,'PJ_INVENTORY_UNAVAILABLE')
-        return jsonify({'groups':groups,'items':items,'source':'kp2027-pj-v12-sha-pinned'})
+        return jsonify({'groups':{'A':groups['A'],'B':[]},'items':{'A':items['A'],'B':[]},'source':'kp2027-pj-v12-sha-pinned'})
 
     @bp.post('/api/kp2027/sk/tahun-1/pendidikan-jasmani/download')
     def download():
@@ -359,6 +359,8 @@ def create_blueprint():
         if (not isinstance(data,dict) or not {'group','lesson','format'}.issubset(data) or
             set(data)-{'group','lesson','format','rph_variant'}-EXTRA_FIELDS):
             return denied('Maklumat RPH tidak lengkap.',400,'INVALID_SELECTION')
+        # Archived B IDs are not interchangeable with the common A bank.
+        if data['group']!='A':return denied('Sila pilih semula PdP daripada bank tunggal.',404,'LESSON_NOT_AVAILABLE')
         try:group,lesson,fmt,_=select_group(data['group'],data['lesson'],data['format'])
         except ValueError:return denied('PdP PJ belum tersedia.',404,'LESSON_NOT_AVAILABLE')
         from web.akuatik_v2_web_client import KP2027, request_document, NativeRPHUnavailable
