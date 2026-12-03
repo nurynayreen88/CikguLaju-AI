@@ -1,0 +1,38 @@
+name: KP2027 Arabic Y1 final17 RTL print QA
+on:
+  pull_request:
+    paths:
+      - 'audits/kp2027_bahasa_arab_y1_rph_rtl_batch*_202612*.json'
+      - 'tools/build_kp2027_arabic_y1_private36_candidates.py'
+      - 'tests/test_kp2027_arabic_y1_private36_teacher_print.py'
+      - '.github/workflows/kp2027-arabic-y1-private36-print.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {start: 97, end: 100}
+          - {start: 101, end: 104}
+          - {start: 105, end: 108}
+          - {start: 109, end: 113}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-hosny-amiri
+      - run: fc-match Amiri && python -m pip install python-docx pymupdf
+      - run: python -m unittest discover -s tests -p test_kp2027_arabic_y1_private36_teacher_print.py
+      - run: python tools/build_kp2027_arabic_y1_private36_candidates.py --start ${{ matrix.start }} --end ${{ matrix.end }} --output candidate-output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arabic-y1-rtl-teacher-${{ matrix.start }}-${{ matrix.end }}
+          path: candidate-output
+          retention-days: 14
+          if-no-files-found: error

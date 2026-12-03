@@ -1,0 +1,63 @@
+{
+  "schema": "kp2027-arab-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Bahasa Arab",
+  "year": 1,
+  "source": {
+    "mapping_blob": "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4",
+    "dk_drive_id": "1xlGhXJmorAOKLiZU20F9o24BLaYLWxJX",
+    "text_crosscheck": "Existing RPT A/B flattened SP exact; number range 1–10 is proposed instructional scope pending original DK details and Arabic linguistic review"
+  },
+  "scope": "Arabic-only PdP 113–113; previous 001–096 unchanged",
+  "records": [
+    {
+      "id": "BA-KP2027-Y1-CAND-113",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "مُرَاجَعَةُ نِهَايَةِ التَّعَلُّمِ: نَسْخُ الأَرْقَامِ",
+      "learning_field": "الكتابة",
+      "content_standard": {
+        "code": "4.3",
+        "text": "نسخ الأرقام"
+      },
+      "learning_standard": {
+        "code": "4.3.1",
+        "text": "القدرة على نسخ الأرقام نسخا صحيحا.",
+        "pdf_page": 47
+      },
+      "objective": "أن ينسخ التلميذ الأرقام العربية من واحد إلى عشرة من نموذج مكتوب.",
+      "success_criteria": "ينسخ ثمانية أرقام من عشرة نسخا صحيحا.",
+      "set_induction": "يعرض المعلم نماذج الأرقام التي تعلمها التلاميذ.",
+      "main_activities": [
+        {
+          "title": "مراجعة الشكل",
+          "steps": [
+            "يراجع المعلم أشكال الأرقام وترتيب الرمزين في ١٠ ويبين طريقة المقارنة بالنموذج."
+          ]
+        },
+        {
+          "title": "بطاقة الإنجاز",
+          "steps": [
+            "ينسخ التلميذ الأرقام من نماذج واضحة في مربعات بطاقة الإنجاز ويقارنها."
+          ]
+        },
+        {
+          "title": "تقويم ختامي",
+          "steps": [
+            "ينسخ التلميذ عشرة أرقام من نماذج مرتبة عشوائيا في ورقة مستقلة."
+          ]
+        }
+      ],
+      "closure": "يحدد التلميذ رقما يحتاج إلى تحسين ويعيد نسخه.",
+      "remedial": "يقدم المعلم نماذج مكبرة للأرقام غير المتقنة.",
+      "enrichment": "ينسخ التلميذ مجموعة أرقام جديدة الترتيب دون إرشاد.",
+      "materials": "نماذج أرقام وبطاقة إنجاز وأوراق مربعات",
+      "assessment": "يفحص المعلم صحة الشكل وترتيب الرمزين في عشرة أرقام ويسجل الدعم اللازم.",
+      "cross_curricular_element": "القيم: الأدب والمثابرة والتعاون",
+      "pak21": "التعلم الثنائي والتقويم الفردي",
+      "reflection": "____ من التلاميذ حققوا معيار النجاح، و____ يحتاجون إلى دعم إضافي وفق النشاط العلاجي.",
+      "duration_minutes": null
+    }
+  ]
+}
