@@ -19,6 +19,9 @@ SPECS = (
     {"year":4,"start":55,"end":60,"id":"1axPyl4hmjqQn82y2uKFrJHgAYSpksYFl","size":400257,"sha256":"01b8ecfe60d612f53a2188748800bec26629b9807854217502f2a4ff0cd49fd0"},
     {"year":4,"start":61,"end":66,"id":"10Rgkz8gcSqf9ksKOdpn_H9xpXO4oERjI","size":397891,"sha256":"03ed8c42a1138978d698e0442dbe2b1bc20edee7505f324adc98005412488d74"},
     {"year":4,"start":67,"end":72,"id":"19N3NJbXjLnDPiw84g-6YXVU4fVpSDg4v","size":398641,"sha256":"baa069b655f3997c9a1c230b81936147adea3b74640b797224293e4b1b0a613b"},
+    {"year":4,"start":73,"end":78,"id":"1Y-OjRldUrS6jAieFfsI6VcswCx-E_Dt5","size":395460,"sha256":"4b1d70b4491cdcf8addf48d89908e962824818b80b0405cf53a05e464cf5c0c1"},
+    {"year":4,"start":79,"end":99,"id":"1IK0ESpHRCpttHeiP9k425nDmDTJCkdyy","size":1396666,"sha256":"2a1db9a296f173c537bdd2bdbc6056745fc6fd2be93c49c638746471c6e89826"},
+    {"year":4,"start":100,"end":117,"id":"1I5aIRFY1Xo-djJV5jM6Uidhp4kq3hgvK","size":1198246,"sha256":"048b39e26cf999c0afed8aead06ab20bd64afdf463da5e46573ab1fcdc830c67"},
 )
 SPEC=SPECS[0]
 BY_SHA={s["sha256"]:s for s in SPECS}
