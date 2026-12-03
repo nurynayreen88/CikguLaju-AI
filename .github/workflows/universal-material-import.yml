@@ -12,6 +12,10 @@ on:
       - 'web/unified_rph_web.py'
       - 'tools/release_universal_math_year.py'
       - 'tools/stage_upper_math_5p_drive.py'
+      - 'tools/release_upper_math_5p_pilot.py'
+      - 'web/universal_upper_math_5p.py'
+      - 'web/math_sk_5p_candidate_web.py'
+      - 'tests/test_universal_upper_math_5p.py'
       - 'tests/test_stage_upper_math_5p_drive.py'
       - 'config/universal_material_registry_seed.json'
       - '.github/workflows/universal-material-import.yml'
@@ -33,3 +37,5 @@ jobs:
       - run: python -m unittest discover -s tests -p test_universal_math_rph.py -v
 
       - run: python -m unittest discover -s tests -p test_stage_upper_math_5p_drive.py -v
+
+      - run: python -m unittest discover -s tests -p test_universal_upper_math_5p.py -v

@@ -17,7 +17,7 @@ import fitz
 def digest(raw):
     return hashlib.sha256(raw).hexdigest()
 
-def stage_batch(spec, storage, root):
+def stage_batch(spec, storage, root, *, release_store=None):
     if set(spec) != {"year","start","end","id","size","sha256"}:
         raise ValueError("Invalid batch fields")
     y,a,b=spec["year"],spec["start"],spec["end"]
@@ -48,6 +48,12 @@ def stage_batch(spec, storage, root):
             if not re.fullmatch(r"[a-f0-9]{64}",srcsha):
                 raise ValueError("Invalid original SHA")
             key=f"kssr/sk/{y}/matematik/{lesson}"
+            if release_store is not None:
+                from web.universal_material_catalog import is_visible
+                catalog=release_store.load()
+                ordinary=key+"/rph/word"
+                if not is_visible(catalog,ordinary) or catalog["items"][ordinary]["active"]["sha256"]!=srcsha:
+                    raise ValueError("Ordinary active source mismatch")
             original=storage.request(f"/storage/v1/object/authenticated/cikgulaju-materials/materials-universal/v1/{key}/rph/word/{srcsha}",limit=5*1024*1024)
             if digest(original)!=srcsha:
                 raise ValueError("Original source mismatch")
@@ -77,7 +83,12 @@ def stage_batch(spec, storage, root):
                 entries.append({"key":f"{key}/rph_5p/{fmt}","file":name,"sha256":digest(item),"size":len(item),"approved":False,"release_id":spec["sha256"]})
     manifest=root/"manifest.json"
     manifest.write_text(json.dumps({"items":entries}),encoding="utf-8")
-    return len(entries)-run(manifest,storage)
+    if release_store is None:
+        return len(entries)-run(manifest,storage)
+    # A distinct explicit release entry point pins the exact reviewed archive;
+    # never convert a generic staging request into publication.
+    from tools.release_upper_math_5p_pilot import verify_release_and_publish
+    return verify_release_and_publish(spec,manifest,storage,release_store)
 
 def stage_only_when_approved():
     if os.getenv("CIKGULAJU_UPPER_5P_STAGE_APPROVED")!="YES":

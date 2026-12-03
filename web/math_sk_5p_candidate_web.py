@@ -80,6 +80,10 @@ def create_blueprint(*,published=False):
                 row=select_candidate(int(y),"MATH",request.args["unit"],request.args["lesson"])
                 from web.math_sk_5p_candidate_render import locked_source
                 locked_source(row)
+                if published:
+                    from web import universal_upper_math_5p as upper
+                    if upper.migrated(int(y),request.args["lesson"]) and not upper.available(int(y),request.args["lesson"]):
+                        return error(404,"MATH_SK_5P_UNAVAILABLE")
             else:
                 from web.math_sk_5p_y56_private_selection import select_private
                 select_private(int(y),"MATH",request.args["unit"],request.args["lesson"])
@@ -124,7 +128,13 @@ def create_blueprint(*,published=False):
             elif year==4:
                 row=select_candidate(year,"MATH",payload["unit"],payload["lesson"])
                 from web.math_sk_5p_candidate_render import render_selected
-                output=render_selected(row,fmt,teacher,published=published)
+                from web import universal_upper_math_5p as upper
+                if published and upper.migrated(year,payload["lesson"]):
+                    output=upper.render(year,payload["lesson"],fmt,teacher,
+                        authorize=lambda key: key in {upper.prefix(year,payload["lesson"])+"word",
+                                                       upper.prefix(year,payload["lesson"])+"pdf"})
+                else:
+                    output=render_selected(row,fmt,teacher,published=published)
             else:
                 from web.math_sk_5p_y56_private_selection import select_private
                 from web.math_sk_5p_y56_private import render_published

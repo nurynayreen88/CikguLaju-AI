@@ -457,6 +457,15 @@ elif (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_RELEASE_APPROVED") == "YES"
     Thread(target=_universal_release, name="universal-math-release", daemon=True).start()
 
 # Upper primary 5P import only; independent, explicit, bounded plan.
+elif os.environ.get("CIKGULAJU_UPPER_5P_PILOT_RELEASE_SHA"):
+    from tools.release_upper_math_5p_pilot import release_only_when_approved as _upper_5p_release
+    def _upper_5p_publish():
+        try:
+            _upper_5p_release()
+        except Exception as exc:
+            print("UPPER_5P_PILOT_RELEASE_HELD", type(exc).__name__, flush=True)
+    Thread(target=_upper_5p_publish, name="upper-math-5p-pilot-release", daemon=True).start()
+
 elif (os.environ.get("CIKGULAJU_UPPER_5P_STAGE_APPROVED") == "YES"
       and os.environ.get("CIKGULAJU_UPPER_5P_STAGE_PLAN")):
     from tools.stage_upper_math_5p_drive import stage_only_when_approved as _upper_5p_stage
