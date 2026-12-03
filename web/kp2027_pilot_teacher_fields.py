@@ -208,7 +208,7 @@ def _pdf_safe_reflection(value):
 # Owner-approved format: remove ONLY the standalone redundant lesson banner.
 # Never match a subject name, year field, DK reference, footer or activity.
 _KP2027_SUBTITLE = re.compile(
-    r"KP2027\s*[•·.]\s*TAHUN\s+1\s*[•·.]\s*PdP\s+[0-9]+\s*", re.I
+    r"KP2027\s*[•·.]\s*TAHUN\s+1\s*[•·.]\s*PdP\s+[0-9]+(?:\s*\(RPT A/B\))?\s*", re.I
 )
 
 def remove_kp2027_word_subtitle(document):
