@@ -19,14 +19,14 @@ AUDITS = ROOT / "audits"
 def load_records():
     mapping = json.loads((AUDITS / "kp2027_rpt_t1_pendidikan_moral_20261130.json").read_text())
     records = []
-    for batch in range(1, 5):
+    for batch in range(1, 9):
         date = "20261202" if batch <= 3 else "20261203"
         data = json.loads((AUDITS / f"kp2027_pendidikan_moral_y1_rph_batch{batch:02d}_{date}.json").read_text())
         if data["ready"] is not False:
             raise ValueError("Unexpected release status")
         records.extend(data["records"])
     calendars = {g: [sp for row in mapping["calendar"][g] for sp in row["standards"]] for g in ("A","B")}
-    if len(records) != 48:
+    if len(records) != 113:
         raise ValueError("Wrong batch size")
     for i, row in enumerate(records, 1):
         if row["id"] != f"PM-KP2027-Y1-CAND-{i:03d}" or row["ready"] is not False or row["status"] != "QA_HOLD":
@@ -147,10 +147,10 @@ def check_pdf(path,row):
 def main():
     p=argparse.ArgumentParser()
     p.add_argument("--start",type=int,default=1)
-    p.add_argument("--end",type=int,default=48)
+    p.add_argument("--end",type=int,default=113)
     p.add_argument("--output",type=Path,required=True)
     args=p.parse_args()
-    if not 1<=args.start<=args.end<=48:
+    if not 1<=args.start<=args.end<=113:
         raise ValueError("Invalid range")
     selected=load_records()[args.start-1:args.end]
     out=args.output.resolve()

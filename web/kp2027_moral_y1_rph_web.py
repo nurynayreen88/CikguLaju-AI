@@ -18,10 +18,16 @@ FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH02_ENABLED"
 BATCH03_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH03_ENABLED"
 BATCH04_FLAG = "CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH04_ENABLED"
-APPROVED = frozenset(range(1, 49))
+APPROVED = frozenset(range(1, 114))
+EXTRA_RANGES = ((49,60),(61,72),(73,90),(91,113))
+EXTRA_FLAGS = {span:f"CIKGULAJU_KP2027_MORAL_Y1_RPH_BATCH{i:02d}_ENABLED" for i,span in enumerate(EXTRA_RANGES,5)}
 
 def released(number):
-    return number in APPROVED and (number <= 12 or (13 <= number <= 24 and os.getenv(BATCH02_FLAG) == "1") or (25 <= number <= 36 and os.getenv(BATCH03_FLAG) == "1") or (37 <= number <= 48 and os.getenv(BATCH04_FLAG) == "1"))
+    return type(number) is int and number in APPROVED and (
+        number <= 12 or (13 <= number <= 24 and os.getenv(BATCH02_FLAG) == "1")
+        or (25 <= number <= 36 and os.getenv(BATCH03_FLAG) == "1")
+        or (37 <= number <= 48 and os.getenv(BATCH04_FLAG) == "1")
+        or any(lo<=number<=hi and os.getenv(flag)=="1" for (lo,hi),flag in EXTRA_FLAGS.items()))
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
 SOURCE_BLOB = "2addb3bb9b28dc2250c4d3ea5e5a4af2c576ce9a"
@@ -41,9 +47,18 @@ def inventory():
                read_locked("kp2027_pendidikan_moral_y1_rph_batch03_20261202.json", "457c6869318f0bb82974e0bdbc600586d244a184"),
                read_locked("kp2027_pendidikan_moral_y1_rph_batch04_20261203.json", "ce71aa918295c8f71f08a6cefffe71cb38ec0e98")]
     mapping = read_locked("kp2027_rpt_t1_pendidikan_moral_20261130.json", MAPPING_BLOB)
-    if any(data["ready"] is not False or len(data["records"]) != 12 for data in batches):
+    batches.extend([
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch05_20261203.json", "9ec1b531d56bf9c66658687d14f1c62d14f9d98f"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch06_20261203.json", "db1eb3fdc853cb91c626e4976ddbdbbf26615f75"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch07_20261203.json", "92df52a0dff8d2848842acb05f439f2c0ed5dab3"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch08_20261203.json", "ee544d36a4961addf21b79d2fa8b6db225b366be"),
+    ])
+    if any(data["ready"] is not False or len(data["records"])!=count for data,count in zip(batches,(12,12,12,12,12,12,18,23))):
         raise ValueError("Candidate source changed")
     candidates = [row for data in batches for row in data["records"]]
+    sequences = {g:[sp for row in mapping["calendar"][g] for sp in row["standards"]] for g in ("A","B")}
+    if len(candidates)!=113 or len(sequences["A"])!=113 or sequences["A"]!=sequences["B"]:
+        raise ValueError("RPT sequence mismatch")
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -54,12 +69,12 @@ def inventory():
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["text"] != s["content_topic"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(mapping["calendar"][g][(n-1)//3]["standards"][(n-1)%3] != sp for g in ("A","B"))):
+                or any(sequences[g][n-1] != sp for g in ("A","B"))):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
 
-def render_pair(number, fields):
+def render_pair(number, fields, *, converter_timeout=22):
     from tools.build_kp2027_moral_y1_rph_candidates import render_word, normalized
     import fitz
     if type(number) is not int or number not in APPROVED:
@@ -71,7 +86,7 @@ def render_pair(number, fields):
     target = BytesIO()
     render_word(row, target, teacher)
     word = target.getvalue()
-    pdf = rpt_word_master_remote.convert(word,1)
+    pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
         if len(d)!=1 or abs(page.rect.width-595.28)>2 or abs(page.rect.height-841.89)>2:
@@ -92,9 +107,9 @@ def check_production():
     try:
         rpt_word_master_remote.warmup()
         for n in sorted(APPROVED):
-            render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
+            render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."}, converter_timeout=60)
             log.info("KP2027_MORAL_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_MORAL_Y1_PILOT_VERIFIED 48 samples; synthetic only")
+        log.info("KP2027_MORAL_Y1_PILOT_VERIFIED 113 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_MORAL_Y1_PILOT_PENDING %s",type(exc).__name__)
 

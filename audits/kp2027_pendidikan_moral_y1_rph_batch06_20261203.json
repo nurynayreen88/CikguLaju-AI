@@ -1,0 +1,579 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "Reuse exact previously registered DK mapping; new activity and print review pending."
+  },
+  "scope": "061–072; A/B shared, respect school community and school rules",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-061",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Sapaan kepada Warga Sekolah",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Hormati Warga Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.3.1",
+        "text": "Menyatakan cara menghormati warga sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menyatakan cara menghormati warga sekolah melalui sapaan.",
+      "success_criteria": "Nyatakan dua sapaan atau tindakan sopan dalam dua situasi.",
+      "set_induction": "Guru memperkenalkan gambar guru dan petugas sekolah.",
+      "main_activities": [
+        {
+          "title": "Kenal warga",
+          "steps": [
+            "Murid mengenal tugas guru, pengawal dan petugas kebersihan melalui gambar."
+          ]
+        },
+        {
+          "title": "Pilih sapaan",
+          "steps": [
+            "Pasangan memilih sapaan sesuai ketika bertemu warga sekolah."
+          ]
+        },
+        {
+          "title": "Respons individu",
+          "steps": [
+            "Murid menyatakan dua cara menyapa dengan sopan daripada kad situasi."
+          ]
+        }
+      ],
+      "closure": "Rumus hormati semua warga sekolah.",
+      "remedial": "Beri dua pilihan sapaan.",
+      "enrichment": "Terangkan sebab sapaan sopan penting.",
+      "materials": "Kad gambar warga sekolah",
+      "assessment": "Rekod dua tindakan sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-062",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Mendengar Arahan dengan Hormat",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Hormati Warga Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.3.1",
+        "text": "Menyatakan cara menghormati warga sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menyatakan cara menghormati warga sekolah ketika berkomunikasi.",
+      "success_criteria": "Nyatakan tiga tindakan hormat daripada empat situasi.",
+      "set_induction": "Guru lakonkan dua cara mendengar arahan.",
+      "main_activities": [
+        {
+          "title": "Banding lakonan",
+          "steps": [
+            "Murid mengenal tindakan menunggu giliran dan mendengar arahan."
+          ]
+        },
+        {
+          "title": "Kad respons",
+          "steps": [
+            "Pasangan memilih respons sopan ketika guru atau petugas memberi arahan."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyatakan tiga cara menghormati warga sekolah."
+          ]
+        }
+      ],
+      "closure": "Rumus dengar dan bertanya secara sopan.",
+      "remedial": "Kad tindakan bergambar.",
+      "enrichment": "Cadangkan respons apabila arahan tidak difahami.",
+      "materials": "Boneka, kad situasi",
+      "assessment": "Rekod tiga cara sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-063",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Ketika Menyapa",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Hormati Warga Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.3.2",
+        "text": "Mengekspresikan perasaan apabila menghormati warga sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Mengekspresikan perasaan apabila menghormati warga sekolah melalui sapaan.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri dan kaitkan dengan sapaan sopan.",
+      "set_induction": "Guru bercerita tentang murid yang menyapa pengawal.",
+      "main_activities": [
+        {
+          "title": "Kenal tindakan",
+          "steps": [
+            "Murid mengenal sapaan hormat dalam cerita."
+          ]
+        },
+        {
+          "title": "Lakon dan pilih",
+          "steps": [
+            "Murid berlakon menyapa warga sekolah lalu memilih ekspresi perasaan sendiri."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid melukis atau menyatakan perasaan berkaitan tindakan tersebut."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan yang berbeza.",
+      "remedial": "Kad emosi bergambar.",
+      "enrichment": "Jelaskan sebab pilihan ekspresi secara sukarela.",
+      "materials": "Boneka, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan, bukan jenis emosi.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-064",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Selepas Mendengar",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Hormati Warga Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.3.2",
+        "text": "Mengekspresikan perasaan apabila menghormati warga sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Mengekspresikan perasaan selepas menghormati warga sekolah ketika menerima arahan.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan berkaitan tindakan mendengar secara hormat.",
+      "set_induction": "Guru tunjuk gambar murid mendengar penerangan.",
+      "main_activities": [
+        {
+          "title": "Cerita gambar",
+          "steps": [
+            "Murid mengenal tindakan menghormati penutur dalam gambar."
+          ]
+        },
+        {
+          "title": "Simulasi",
+          "steps": [
+            "Pasangan bergilir memberi arahan mudah dan mendengar tanpa mencelah."
+          ]
+        },
+        {
+          "title": "Kongsi individu",
+          "steps": [
+            "Murid menyatakan atau melukis perasaan sendiri selepas simulasi."
+          ]
+        }
+      ],
+      "closure": "Rumus hormat ketika berkomunikasi.",
+      "remedial": "Sediakan pilihan ekspresi.",
+      "enrichment": "Kaitkan ekspresi dengan pengalaman rekaan lain.",
+      "materials": "Kad situasi, kad muka",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-065",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Sapaan Sopan",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Hormati Warga Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.3.3",
+        "text": "Menghormati warga sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menunjukkan cara menghormati warga sekolah melalui sapaan dan ucapan terima kasih.",
+      "success_criteria": "Demonstrasikan dua tindakan hormat dalam lakonan.",
+      "set_induction": "Guru memodelkan sapaan dan ucapan terima kasih.",
+      "main_activities": [
+        {
+          "title": "Model sapaan",
+          "steps": [
+            "Murid memerhati cara menyapa tanpa mengganggu tugas seseorang."
+          ]
+        },
+        {
+          "title": "Lakon peranan",
+          "steps": [
+            "Murid bergilir menyapa guru dan mengucapkan terima kasih kepada petugas dalam simulasi."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan kedua-dua tindakan dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus gunakan sapaan yang sesuai.",
+      "remedial": "Gunakan kad dialog.",
+      "enrichment": "Pilih sapaan sesuai untuk situasi berlainan.",
+      "materials": "Kad watak, kad dialog",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-066",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Hormat Ketika Berbual",
+      "content_standard": {
+        "code": "3.3",
+        "text": "Hormati Warga Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.3.3",
+        "text": "Menghormati warga sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menunjukkan cara menghormati warga sekolah dalam komunikasi harian.",
+      "success_criteria": "Demonstrasikan dua tindakan: mendengar dan bercakap mengikut giliran.",
+      "set_induction": "Guru menunjukkan perbualan dua boneka.",
+      "main_activities": [
+        {
+          "title": "Model perbualan",
+          "steps": [
+            "Murid memerhati cara mendengar dan menunggu giliran."
+          ]
+        },
+        {
+          "title": "Latihan pasangan",
+          "steps": [
+            "Murid bergilir bertanya soalan mudah dan mendengar jawapan rakan yang memainkan watak warga sekolah."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan kedua-dua tindakan dalam perbualan ringkas dengan guru."
+          ]
+        }
+      ],
+      "closure": "Rumus hormati penutur dan pendengar.",
+      "remedial": "Beri tanda giliran bergambar.",
+      "enrichment": "Lakon cara bertanya semula dengan sopan.",
+      "materials": "Boneka, kad giliran",
+      "assessment": "Rekod dua tindakan ditunjukkan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-067",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Peraturan Semasa Beratur",
+      "content_standard": {
+        "code": "3.4",
+        "text": "Patuhi Peraturan Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.4.1",
+        "text": "Menyatakan cara mematuhi peraturan sekolah.",
+        "pdf_page": 45
+      },
+      "objective": "Menyatakan cara mematuhi peraturan sekolah ketika beratur.",
+      "success_criteria": "Nyatakan dua cara beratur yang sesuai.",
+      "set_induction": "Guru menunjukkan dua gambar barisan.",
+      "main_activities": [
+        {
+          "title": "Banding gambar",
+          "steps": [
+            "Murid mengenal barisan teratur dan barisan yang bersesak."
+          ]
+        },
+        {
+          "title": "Susun kad",
+          "steps": [
+            "Pasangan memilih kad menunggu giliran dan menjaga ruang."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyatakan dua cara mematuhi peraturan beratur."
+          ]
+        }
+      ],
+      "closure": "Rumus beratur dengan tertib.",
+      "remedial": "Beri pilihan dua gambar.",
+      "enrichment": "Terangkan sebab tidak memotong barisan.",
+      "materials": "Kad gambar barisan",
+      "assessment": "Rekod dua cara tepat.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-068",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Peraturan di Dalam Kelas",
+      "content_standard": {
+        "code": "3.4",
+        "text": "Patuhi Peraturan Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.4.1",
+        "text": "Menyatakan cara mematuhi peraturan sekolah.",
+        "pdf_page": 45
+      },
+      "objective": "Menyatakan cara mematuhi peraturan sekolah semasa belajar.",
+      "success_criteria": "Nyatakan tiga tindakan sesuai daripada empat situasi kelas.",
+      "set_induction": "Guru menunjukkan gambar murid mengangkat tangan.",
+      "main_activities": [
+        {
+          "title": "Kenal peraturan",
+          "steps": [
+            "Murid mengenal peraturan kelas yang disahkan guru."
+          ]
+        },
+        {
+          "title": "Padanan situasi",
+          "steps": [
+            "Pasangan memadankan kad peraturan dengan gambar tindakan."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyatakan tiga cara mematuhi peraturan dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus ikut peraturan kelas bersama.",
+      "remedial": "Kad pilihan bergambar.",
+      "enrichment": "Cadangkan tindakan apabila terlupa peraturan.",
+      "materials": "Kad peraturan kelas",
+      "assessment": "Rekod tiga respons sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-069",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Beratur",
+      "content_standard": {
+        "code": "3.4",
+        "text": "Patuhi Peraturan Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.4.2",
+        "text": "Mengekspresikan perasaan apabila mematuhi peraturan sekolah.",
+        "pdf_page": 45
+      },
+      "objective": "Mengekspresikan perasaan apabila mematuhi peraturan beratur.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri berkaitan amalan menunggu giliran.",
+      "set_induction": "Guru bercerita tentang barisan kantin.",
+      "main_activities": [
+        {
+          "title": "Kenali situasi",
+          "steps": [
+            "Murid mengenal tindakan menunggu giliran dalam cerita."
+          ]
+        },
+        {
+          "title": "Simulasi giliran",
+          "steps": [
+            "Murid beratur mengambil kad secara tertib lalu memilih ekspresi."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menunjukkan ekspresi dan mengaitkannya dengan tindakan beratur."
+          ]
+        }
+      ],
+      "closure": "Hormati perasaan setiap murid.",
+      "remedial": "Beri pilihan kad emosi.",
+      "enrichment": "Kongsi sebab ekspresi secara sukarela.",
+      "materials": "Kad giliran, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-070",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Mematuhi Peraturan Kelas",
+      "content_standard": {
+        "code": "3.4",
+        "text": "Patuhi Peraturan Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.4.2",
+        "text": "Mengekspresikan perasaan apabila mematuhi peraturan sekolah.",
+        "pdf_page": 45
+      },
+      "objective": "Mengekspresikan perasaan selepas mematuhi peraturan kelas.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan yang dikaitkan dengan peraturan yang dipatuhi.",
+      "set_induction": "Guru memaparkan kad peraturan mengangkat tangan.",
+      "main_activities": [
+        {
+          "title": "Kenal tindakan",
+          "steps": [
+            "Murid mengenal tindakan mematuhi peraturan dalam gambar."
+          ]
+        },
+        {
+          "title": "Lakon kelas",
+          "steps": [
+            "Murid bergilir meminta izin bercakap dan mendengar respons."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menyatakan atau melukis perasaan sendiri selepas lakonan."
+          ]
+        }
+      ],
+      "closure": "Rumus peraturan membantu pembelajaran bersama.",
+      "remedial": "Kad muka atau isyarat.",
+      "enrichment": "Kaitkan ekspresi dengan peraturan lain.",
+      "materials": "Kad peraturan, kad emosi",
+      "assessment": "Rekod ekspresi dan kaitan tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-071",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Beratur Tertib",
+      "content_standard": {
+        "code": "3.4",
+        "text": "Patuhi Peraturan Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.4.3",
+        "text": "Mematuhi peraturan sekolah.",
+        "pdf_page": 45
+      },
+      "objective": "Menunjukkan amalan mematuhi peraturan sekolah ketika beratur.",
+      "success_criteria": "Demonstrasikan tiga langkah: masuk barisan, tunggu giliran dan bergerak apabila dibenarkan.",
+      "set_induction": "Guru menandakan tempat mula dan akhir barisan.",
+      "main_activities": [
+        {
+          "title": "Model barisan",
+          "steps": [
+            "Guru menunjukkan tiga langkah beratur dengan ruang yang selamat."
+          ]
+        },
+        {
+          "title": "Latihan kumpulan",
+          "steps": [
+            "Murid berlatih beratur mengambil kad tanpa memotong giliran."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Guru memerhati tiga tindakan setiap murid semasa simulasi."
+          ]
+        }
+      ],
+      "closure": "Rumus beratur secara tertib.",
+      "remedial": "Bimbing satu langkah pada satu masa.",
+      "enrichment": "Bantu menjelaskan peraturan kepada watak baharu.",
+      "materials": "Penanda lantai, kad",
+      "assessment": "Senarai semak tiga tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-072",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Peraturan Kelas",
+      "content_standard": {
+        "code": "3.4",
+        "text": "Patuhi Peraturan Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.4.3",
+        "text": "Mematuhi peraturan sekolah.",
+        "pdf_page": 45
+      },
+      "objective": "Menunjukkan cara mematuhi peraturan sekolah semasa aktiviti kelas.",
+      "success_criteria": "Demonstrasikan dua amalan peraturan kelas dalam simulasi pembelajaran.",
+      "set_induction": "Guru menunjukkan kad mengangkat tangan dan mengemas alat.",
+      "main_activities": [
+        {
+          "title": "Model tindakan",
+          "steps": [
+            "Guru memodelkan cara meminta giliran bercakap dan mengemas alat selepas digunakan."
+          ]
+        },
+        {
+          "title": "Simulasi kelas",
+          "steps": [
+            "Murid bergilir menyertai aktiviti ringkas dan mengikut kedua-dua peraturan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan kedua-dua tindakan tanpa peringatan tambahan jika mampu."
+          ]
+        }
+      ],
+      "closure": "Rumus patuhi peraturan yang telah dipersetujui.",
+      "remedial": "Beri isyarat atau contoh langkah.",
+      "enrichment": "Cadangkan cara mengingatkan rakan dengan sopan.",
+      "materials": "Kad peraturan, alat tulis",
+      "assessment": "Rekod dua tindakan sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan kerjasama",
+      "pak21": "Lakonan, komunikasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    }
+  ]
+}
