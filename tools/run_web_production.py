@@ -422,13 +422,16 @@ from web.math_sk_y23_5p_archive import check_pilot_conversion as check_math_y2_5
 
 
 # Only synthetic converter preflights are serialized; live customer request
-# handling and private archive verification are unchanged. Prioritize the
-# pending Moral pilot, then recheck the already-published subjects.
+# handling and private archive verification are unchanged. Full document QA is
+# still required for release. Routine deploy smoke checks are bounded, not
+# evidence of full production verification. Explicit full mode is opt-in.
+from functools import partial as _preflight_partial
 from web.production_converter_preflight import run_serial_preflights
-_converter_probes = [("pi", check_kp2027_pi_rph),
-                     ("arabic", check_kp2027_arabic_rph),
-                     ("moral", check_kp2027_moral_rph),
-                     ("english", check_kp2027_english_rph),
+_kp2027_full_preflight = os.environ.get("CIKGULAJU_KP2027_FULL_PREFLIGHT") == "1"
+_converter_probes = [("pi", _preflight_partial(check_kp2027_pi_rph, full=_kp2027_full_preflight)),
+                     ("arabic", _preflight_partial(check_kp2027_arabic_rph, full=_kp2027_full_preflight)),
+                     ("moral", _preflight_partial(check_kp2027_moral_rph, full=_kp2027_full_preflight)),
+                     ("english", _preflight_partial(check_kp2027_english_rph, full=_kp2027_full_preflight)),
                      ("math", check_math_y2_5p_conversion)]
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
     _converter_probes.append(("rpt", _rpt_synthetic_probe))
