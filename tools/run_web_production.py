@@ -424,12 +424,14 @@ from web.math_sk_y23_5p_archive import check_pilot_conversion as check_math_y2_5
 # Only synthetic converter preflights are serialized; live customer request
 # handling and private archive verification are unchanged. Prioritize the
 # pending Moral pilot, then recheck the already-published subjects.
-from web.production_converter_preflight import run_serial_preflights
-_converter_probes = [("pi", check_kp2027_pi_rph),
-                     ("arabic", check_kp2027_arabic_rph),
-                     ("moral", check_kp2027_moral_rph),
-                     ("english", check_kp2027_english_rph),
-                     ("math", check_math_y2_5p_conversion)]
+from web.production_converter_preflight import run_serial_preflights, make_kp2027_probes
+from web import (kp2027_pi_y1_rph_web, kp2027_arabic_y1_rph_web,
+                 kp2027_moral_y1_rph_web, kp2027_english_y1_rph_web)
+_converter_probes = make_kp2027_probes(
+    {"pi":kp2027_pi_y1_rph_web,"arabic":kp2027_arabic_y1_rph_web,
+     "moral":kp2027_moral_y1_rph_web,"english":kp2027_english_y1_rph_web},
+    os.environ.get("CIKGULAJU_KP2027_PREFLIGHT_PLAN",""))
+_converter_probes.append(("math",check_math_y2_5p_conversion))
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
     _converter_probes.append(("rpt", _rpt_synthetic_probe))
 # A release probe shares the same converter as the other startup checks.

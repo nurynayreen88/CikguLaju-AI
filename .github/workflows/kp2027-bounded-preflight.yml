@@ -1,0 +1,21 @@
+name: KP2027 bounded production preflight guard
+on:
+  pull_request:
+    paths:
+      - 'web/production_converter_preflight.py'
+      - 'tools/run_web_production.py'
+      - 'tests/test_production_converter_preflight.py'
+      - '.github/workflows/kp2027-bounded-preflight.yml'
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests -p test_production_converter_preflight.py
+      - run: python -m py_compile web/production_converter_preflight.py tools/run_web_production.py
