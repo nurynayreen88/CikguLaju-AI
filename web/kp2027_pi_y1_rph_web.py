@@ -15,8 +15,8 @@ from web_v1_sessions import verify_session_ticket
 from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_PI_Y1_RPH_ENABLED"
-APPROVED = frozenset(range(1, 37))
-BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_PI_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,10)}
+APPROVED = frozenset(range(1, 61))
+BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_PI_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,16)}
 
 def released(number):
     return type(number) is int and number in APPROVED and (
@@ -38,18 +38,27 @@ def inventory():
     data = read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_pendidikan_islam_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch02_20261202.json", "80e16e6c7a4575126db8a33c822d1b69c8dbded4"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch03_20261202.json", "3255de5c2feb63d40e7dc1e2e427f5d4c87d7c1c"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch02_20261202.json", "2046261f382f1d87eb74e3c19b2277f155699cc9"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch03_20261202.json", "c46fc3b3a3ceed0c786025a2cedd7ef409e79653"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch04_20261203.json", "1a2f73c992103ce414a2f38c08bffad48a762bb1"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch05_20261203.json", "f48899ee430319a3b1c1a0568138efc539235cfd"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch06_20261203.json", "932a62b319b16f36396de8d79ed15919f23fa1e9"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch07_20261203.json", "c954ba063a6cf201bb83291abd6d8ba96cef3b18"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch08_20261203.json", "d23cf52031788d71268065dd8cf43306b952ac2e"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch09_20261203.json", "82c60a649efec6c02350129e3e0f1708a879e2ff"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch10_20261203.json", "b92c4ff2af77bd838f8b0447d2c4c07a11088969"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch11_20261203.json", "4c2c5cf1b4936ba1df31487e1d57391f2cf4a475"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch12_20261203.json", "05d3413ab73bce5857603ab6fc69fe06777a16e7"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch13_20261203.json", "8175197e595bb03bd90331100461e8b34019c689"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch14_20261203.json", "46b815d88c22a6a3ee17585f2bfb05a8037036eb"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch15_20261203.json", "2e1b11a16d71661b3dc865dd6258a1374097f817"),
     ]
     if any(b["ready"] is not False or len(b["records"]) != 4 for b in batches):
         raise ValueError("Candidate source changed")
     candidates = [r for b in batches for r in b["records"]]
+    sequences = {g:[sp for row in mapping["calendar"][g] for sp in row["standards"]] for g in ("A","B")}
+    if len(candidates)!=60 or len(sequences["A"])!=113 or sequences["A"]!=sequences["B"]:
+        raise ValueError("RPT sequence mismatch")
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -59,7 +68,7 @@ def inventory():
                 or row["status"] != "QA_HOLD" or len(row["main_activities"]) != 3
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(mapping["calendar"][g][(n-1)//3]["standards"][(n-1)%3] != sp for g in ("A","B"))):
+                or any(sequences[g][n-1] != sp for g in ("A","B"))):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
@@ -96,7 +105,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"١ امانه","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"ببراڤ موريد ممرلوکن بيمبيڠن سوسولن."}, converter_timeout=60)
             log.info("KP2027_PI_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_PI_Y1_PILOT_VERIFIED 36 samples; synthetic only")
+        log.info("KP2027_PI_Y1_PILOT_VERIFIED 60 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_PI_Y1_PILOT_PENDING %s",type(exc).__name__)
 
