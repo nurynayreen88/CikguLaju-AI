@@ -16,10 +16,11 @@ from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH02_ENABLED"
-APPROVED = frozenset(range(1, 9))
+BATCH03_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH03_ENABLED"
+APPROVED = frozenset(range(1, 21))
 
 def released(number):
-    return number in APPROVED and (number <= 4 or os.getenv(BATCH02_FLAG) == "1")
+    return number in APPROVED and (number <= 4 or (5 <= number <= 8 and os.getenv(BATCH02_FLAG) == "1") or (9 <= number <= 20 and os.getenv(BATCH03_FLAG) == "1"))
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
 SOURCE_BLOB = "3bb4605ba20150aafd5f920d9b5c7534ac685454"
 MAPPING_BLOB = "d1f249afcbea90febbbf17fe398bac27e115e111"
@@ -34,12 +35,14 @@ def read_locked(name, digest):
 @lru_cache(maxsize=1)
 def inventory():
     data = read_locked("kp2027_english_sk_y1_rph_batch01_20261202.json", SOURCE_BLOB)
+    extra = read_locked("kp2027_english_sk_y1_rph_batch02_20261202.json", "f5d945349721b1f9d6d1d91c632031f71fec8adb")
     mapping = read_locked("kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json", MAPPING_BLOB)
-    if data["ready"] is not False or len(data["records"]) != 8:
+    if data["ready"] is not False or len(data["records"]) != 8 or extra["ready"] is not False or len(extra["records"]) != 12:
         raise ValueError("Candidate source changed")
+    candidates = data["records"] + extra["records"]
     records = {}
     for n in sorted(APPROVED):
-        row = data["records"][n-1]
+        row = candidates[n-1]
         sp = row["learning_standard"]["code"]
         s = mapping["standards"][sp]
         if (row["id"] != f"EN-KP2027-Y1-CAND-{n:03d}" or row["ready"] is not False
@@ -87,7 +90,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
             log.info("KP2027_ENGLISH_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 8 samples; synthetic only")
+        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 20 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_ENGLISH_Y1_PILOT_PENDING %s",type(exc).__name__)
 
