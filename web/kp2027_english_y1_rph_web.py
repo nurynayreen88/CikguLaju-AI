@@ -74,7 +74,7 @@ def inventory():
         records[n] = row
     return records
 
-def render_pair(number, fields):
+def render_pair(number, fields, *, converter_timeout=22):
     from tools.build_kp2027_english_y1_rph_candidates import render_word, normalized
     import fitz
     if type(number) is not int or number not in APPROVED:
@@ -86,7 +86,7 @@ def render_pair(number, fields):
     target = BytesIO()
     render_word(row, target, teacher)
     word = target.getvalue()
-    pdf = rpt_word_master_remote.convert(word,1)
+    pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
         if len(d)!=1 or abs(page.rect.width-595.28)>2 or abs(page.rect.height-841.89)>2:
@@ -105,9 +105,9 @@ def check_production():
     import logging
     log=logging.getLogger("gunicorn.error")
     try:
-        rpt_word_master_remote.warmup()
+        rpt_word_master_remote.warmup(timeout=90)
         for n in sorted(APPROVED):
-            render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
+            render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."}, converter_timeout=60)
             log.info("KP2027_ENGLISH_Y1_PILOT_PASS %03d",n)
         log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 146 samples; synthetic only")
     except Exception as exc:
