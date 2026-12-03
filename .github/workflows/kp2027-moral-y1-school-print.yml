@@ -2,7 +2,7 @@ name: KP2027 Moral Year 1 school batch print QA
 on:
   pull_request:
     paths:
-      - 'audits/kp2027_pendidikan_moral_y1_rph_batch0[56]_20261203.json'
+      - 'audits/kp2027_pendidikan_moral_y1_rph_batch0[5678]_20261203.json'
       - 'tools/build_kp2027_moral_y1_rph_candidates.py'
       - '.github/workflows/kp2027-moral-y1-school-print.yml'
   workflow_dispatch:
@@ -18,6 +18,9 @@ jobs:
         include:
           - {start: 49, end: 60}
           - {start: 61, end: 72}
+          - {start: 73, end: 84}
+          - {start: 85, end: 96}
+          - {start: 97, end: 113}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
