@@ -434,3 +434,12 @@ if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
     _converter_probes.append(("rpt", _rpt_synthetic_probe))
 Thread(target=run_serial_preflights, args=(_converter_probes,),
        name="serial-converter-preflights", daemon=True).start()
+
+
+# Explicit one-time universal Mathematics private staging. OFF by default.
+# No catalog activation and no user download changes. Run once per worker only
+# when operator flags are present; immutable object verification makes retries safe.
+if (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_STAGE") == "1"
+        and os.environ.get("CIKGULAJU_UNIVERSAL_MATH_STAGE_APPROVED") == "YES"):
+    from tools.stage_universal_math_once import stage_only_when_approved
+    Thread(target=stage_only_when_approved, name="universal-math-private-stage", daemon=True).start()

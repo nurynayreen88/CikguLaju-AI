@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "status": "registry_seed_not_release",
+  "source": "production/cikgulaju-web-20261105:web_v1_static_preview/index.html",
+  "curricula": {
+    "kssr": [
+      "sk",
+      "sjkc",
+      "sjkt",
+      "dlp"
+    ],
+    "dpk_edisi_3": [
+      "sk",
+      "sjkc",
+      "sjkt",
+      "dlp",
+      "sjk"
+    ],
+    "kp2027": [
+      "sk",
+      "sjkc",
+      "sjkt",
+      "dlp"
+    ],
+    "pendidikan_khas": [
+      "masalah_pembelajaran",
+      "pendengaran",
+      "penglihatan"
+    ]
+  },
+  "kssr_reference_labels": [
+    "Matematik SK",
+    "Sains SK",
+    "Matematik SJKC",
+    "Matematik SJKT",
+    "Matematik DLP",
+    "Sains SJKC",
+    "Sains SJKT",
+    "Sains DLP",
+    "Bahasa Arab",
+    "Bahasa Cina SJKC",
+    "Bahasa Cina SK",
+    "Bahasa Iban",
+    "Bahasa Melayu SK",
+    "Bahasa Tamil SJKT",
+    "Bahasa Tamil SK",
+    "Bahasa Melayu SJK",
+    "Pendidikan Islam",
+    "Pendidikan Moral",
+    "Pendidikan Jasmani dan Pendidikan Kesihatan",
+    "Pendidikan Seni Visual",
+    "Pendidikan Muzik",
+    "Sejarah",
+    "Reka Bentuk dan Teknologi",
+    "Bahasa Inggeris SK",
+    "Bahasa Inggeris SJK",
+    "Bahasa Kadazandusun",
+    "Bahasa Semai"
+  ],
+  "dpk_reference_labels": [
+    "Bahasa Melayu SK",
+    "Bahasa Melayu SJK",
+    "Bahasa Inggeris",
+    "Matematik SK",
+    "Matematik DLP",
+    "Matematik SJKC",
+    "Matematik SJKT",
+    "Sains SK",
+    "Sains DLP",
+    "Sains SJKC",
+    "Sains SJKT"
+  ],
+  "kp2027_reference_labels": [
+    "Bahasa Melayu SK",
+    "Bahasa Melayu SJK",
+    "Matematik",
+    "Alam dan Manusia",
+    "Pendidikan Jasmani",
+    "Bahasa Inggeris SK",
+    "Pendidikan Moral",
+    "Bahasa Arab",
+    "Pendidikan Islam"
+  ],
+  "pendidikan_khas_known_menu_codes": [
+    "PENGURUSAN_KEHIDUPAN_PPKI",
+    "BAHASA_INGGERIS_PPKI",
+    "BAHASA_MELAYU_PPKI"
+  ],
+  "material_types": [
+    "rph",
+    "rph_5p",
+    "rpt",
+    "worksheet",
+    "answer_key",
+    "textbook",
+    "activity_book",
+    "bbm",
+    "audio",
+    "curriculum_document",
+    "pbd",
+    "uasa"
+  ],
+  "formats": [
+    "word",
+    "pdf",
+    "zip",
+    "json",
+    "mp3",
+    "png",
+    "jpg"
+  ],
+  "visibility": {
+    "default_enabled": false,
+    "require_active_verified_material": true,
+    "inherit_legacy_visibility_until_migrated": true
+  },
+  "rules": [
+    "No inferred subject-year curriculum combinations",
+    "Keep original curriculum identities distinct",
+    "Register additional source-backed subjects and years without changing existing materials",
+    "Never disable existing delivery during migration",
+    "RPH ordinary and 5P are separate types",
+    "No change to quotas or entitlements"
+  ],
+  "completeness": "Seed from existing references only. Full canonical subject/year inventory and aliases must be imported from verified curriculum catalogue before migration."
+}
