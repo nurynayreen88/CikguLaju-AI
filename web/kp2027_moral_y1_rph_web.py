@@ -50,8 +50,8 @@ def inventory():
     batches.extend([
         read_locked("kp2027_pendidikan_moral_y1_rph_batch05_20261203.json", "a5a7badadcbbef80140ca507904e51fb54a9a7d9"),
         read_locked("kp2027_pendidikan_moral_y1_rph_batch06_20261203.json", "f41e19234f7fbda486e6dadbf3307aae95d064c9"),
-        read_locked("kp2027_pendidikan_moral_y1_rph_batch07_20261203.json", "92df52a0dff8d2848842acb05f439f2c0ed5dab3"),
-        read_locked("kp2027_pendidikan_moral_y1_rph_batch08_20261203.json", "ee544d36a4961addf21b79d2fa8b6db225b366be"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch07_20261203.json", "05172deebff7d32157f80729a3d3ab4be814b92f"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch08_20261203.json", "54dc48ef194ab904a9923566b76d803ce383db94"),
     ])
     if any(data["ready"] is not False or len(data["records"])!=count for data,count in zip(batches,(12,12,12,12,12,12,18,23))):
         raise ValueError("Candidate source changed")
