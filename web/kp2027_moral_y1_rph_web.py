@@ -44,8 +44,8 @@ def read_locked(name, digest):
 def inventory():
     batches = [read_locked("kp2027_pendidikan_moral_y1_rph_batch01_20261202.json", SOURCE_BLOB),
                read_locked("kp2027_pendidikan_moral_y1_rph_batch02_20261202.json", "ef772532219b4716998757a266cd791e08e2d745"),
-               read_locked("kp2027_pendidikan_moral_y1_rph_batch03_20261202.json", "457c6869318f0bb82974e0bdbc600586d244a184"),
-               read_locked("kp2027_pendidikan_moral_y1_rph_batch04_20261203.json", "ce71aa918295c8f71f08a6cefffe71cb38ec0e98")]
+               read_locked("kp2027_pendidikan_moral_y1_rph_batch03_20261202.json", "19dea5f06ad41a11c361dea522308e9914b3b768"),
+               read_locked("kp2027_pendidikan_moral_y1_rph_batch04_20261203.json", "49900a1cbfbb25541956e1a1f67a1287ddc769bc")]
     mapping = read_locked("kp2027_rpt_t1_pendidikan_moral_20261130.json", MAPPING_BLOB)
     batches.extend([
         read_locked("kp2027_pendidikan_moral_y1_rph_batch05_20261203.json", "9ec1b531d56bf9c66658687d14f1c62d14f9d98f"),
