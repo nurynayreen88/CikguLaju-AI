@@ -40,6 +40,34 @@ def release_year(year, approved_sha, storage, store):
         path.write_text(json.dumps(manifest), encoding="utf-8")
         return publish(path, storage, store)
 
+def release_only_when_approved():
+    """Optional startup release, never inferred from staging success."""
+    if os.getenv("CIKGULAJU_UNIVERSAL_MATH_RELEASE_APPROVED") != "YES":
+        return
+    # Explicit year:archive_digest pairs supplied by the operator.
+    requested = os.getenv("CIKGULAJU_UNIVERSAL_MATH_RELEASES", "")
+    if not requested:
+        return
+    plan = []
+    for token in requested.split(","):
+        year, sep, digest = token.partition(":")
+        if sep != ":" or year not in ("2", "3", "4", "5", "6"):
+            raise ValueError("Invalid release plan")
+        plan.append((int(year), digest))
+    if len({year for year, _ in plan}) != len(plan):
+        raise ValueError("Duplicate release year")
+    specs = json.loads((ROOT / "config/universal_math_drive_sources_20261203.json").read_text())["sources"]
+    if any(digest != specs[year - 2]["sha256"] for year, digest in plan):
+        raise ValueError("Invalid archive lock")
+    secret = os.environ.get("SUPABASE_SECRET_KEY") or os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
+    storage, store = PrivateStorage(secret), CatalogStore(secret)
+    for year, digest in plan:
+        try:
+            held = release_year(year, digest, storage, store)
+            print(f"UNIVERSAL_MATH_RELEASE year={year} held={held}", flush=True)
+        except Exception as exc:
+            print(f"UNIVERSAL_MATH_RELEASE_FAILED year={year} type={type(exc).__name__}", flush=True)
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--year", type=int, choices=range(2, 7), required=True)
