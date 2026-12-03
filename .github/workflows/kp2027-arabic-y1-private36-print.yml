@@ -1,4 +1,4 @@
-name: KP2027 Arabic Y1 private36 RTL print QA
+name: KP2027 Arabic Y1 next12 RTL print QA
 on:
   pull_request:
     paths:
@@ -17,9 +17,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {start: 5, end: 12}
-          - {start: 13, end: 24}
-          - {start: 25, end: 36}
+          - {start: 37, end: 40}
+          - {start: 41, end: 44}
+          - {start: 45, end: 48}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
