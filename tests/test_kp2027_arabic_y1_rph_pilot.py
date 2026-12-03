@@ -16,9 +16,9 @@ class ArabicPilot(unittest.TestCase):
         self.account={"authenticated":True,"telegram_user_id":42,"free_remaining":2}
 
     def test_locked_scope(self):
-        self.assertEqual(set(en.inventory()),set(range(1,13)))
+        self.assertEqual(set(en.inventory()),set(range(1,61)))
         self.assertEqual([en.inventory()[i]["learning_standard"]["code"] for i in range(1,5)],["1.1.1","2.1.1","3.1.1","4.1.1"])
-        with self.assertRaises(ValueError):en.render_pair(13,{})
+        with self.assertRaises(ValueError):en.render_pair(61,{})
 
     def test_default_off(self):
         with patch.dict(os.environ,{en.FLAG:"0"}),patch.object(en,"render_pair") as render,patch.object(en,"authorize_rendered_document") as debit:
@@ -61,4 +61,11 @@ class ArabicPilot(unittest.TestCase):
             with patch.dict(os.environ,{en.BATCH02_FLAG:"0",en.BATCH03_FLAG:"0",flag:"1"}):
                 self.assertEqual([n for n in sorted(en.APPROVED) if en.released(n)],expected)
                 self.assertFalse(en.released(True))
-                self.assertFalse(en.released(13))
+                self.assertFalse(en.released(61))
+
+    def test_all_new_batch_gates_are_independent(self):
+        for batch,flag in en.BATCH_FLAGS.items():
+            with patch.dict(os.environ,{**{f:"0" for f in en.BATCH_FLAGS.values()},flag:"1"}):
+                self.assertEqual([n for n in sorted(en.APPROVED) if en.released(n)],list(range(1,5))+list(range((batch-1)*4+1,batch*4+1)))
+                self.assertFalse(en.released(True))
+                self.assertFalse(en.released(61))
