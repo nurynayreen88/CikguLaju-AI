@@ -15,8 +15,8 @@ from web_v1_sessions import verify_session_ticket
 from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_PI_Y1_RPH_ENABLED"
-APPROVED = frozenset(range(1, 97))
-BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_PI_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,25)}
+APPROVED = frozenset(range(1, 114))
+BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_PI_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,30)}
 
 def released(number):
     return type(number) is int and number in APPROVED and (
@@ -61,12 +61,17 @@ def inventory():
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch22_20261203.json", "b4a956648fd819f24b3bbd1002b7488d9baf6525"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch23_20261203.json", "7368a45e756f6169b2fe49e0856c8b45417aea04"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch24_20261203.json", "4372da8d51d6160a3ed2964b7daa38ede3f9f4fe"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch25_20261203.json", "cb5ff06351d1cd82b7035cfa8b5bd226ccc2f0a0"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch26_20261203.json", "2a010c523c26e40829b1e2364425bbf4b4812422"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch27_20261203.json", "bb3b96c03cf578299b6f5b8a06408701cfe252cc"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch28_20261203.json", "4ea56624ab9357e96ee2ac89d003610697a2ea9e"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch29_20261203.json", "f36687f03e8e5ba924121b5e51ef0b750f31d50d"),
     ]
-    if any(b["ready"] is not False or len(b["records"]) != 4 for b in batches):
+    if len(batches)!=29 or any(b["ready"] is not False or len(b["records"]) != (1 if i==29 else 4) for i,b in enumerate(batches,1)):
         raise ValueError("Candidate source changed")
     candidates = [r for b in batches for r in b["records"]]
     sequences = {g:[sp for row in mapping["calendar"][g] for sp in row["standards"]] for g in ("A","B")}
-    if len(candidates)!=96 or len(sequences["A"])!=113 or sequences["A"]!=sequences["B"]:
+    if len(candidates)!=113 or len(sequences["A"])!=113 or sequences["A"]!=sequences["B"]:
         raise ValueError("RPT sequence mismatch")
     records = {}
     for n in sorted(APPROVED):
@@ -114,7 +119,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"١ امانه","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"ببراڤ موريد ممرلوکن بيمبيڠن سوسولن."}, converter_timeout=60)
             log.info("KP2027_PI_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_PI_Y1_PILOT_VERIFIED 96 samples; synthetic only")
+        log.info("KP2027_PI_Y1_PILOT_VERIFIED 113 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_PI_Y1_PILOT_PENDING %s",type(exc).__name__)
 
