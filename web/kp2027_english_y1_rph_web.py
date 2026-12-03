@@ -17,8 +17,8 @@ from web import rpt_word_master_remote
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH02_ENABLED"
 BATCH03_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH03_ENABLED"
-APPROVED = frozenset(range(1, 147))
-EXTRA_RANGES = ((21,32),(33,48),(49,64),(65,84),(85,104),(105,128),(129,146))
+APPROVED = frozenset(range(1, 152))
+EXTRA_RANGES = ((21,32),(33,48),(49,64),(65,84),(85,104),(105,128),(129,146),(147,151))
 EXTRA_FLAGS = {span:f"CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH{i:02d}_ENABLED" for i,span in enumerate(EXTRA_RANGES,4)}
 
 def released(number):
@@ -59,6 +59,7 @@ def inventory():
     sequences = {g:[sp for week in mapping["calendar"][g] for sp in week["standards"]] for g in ("A","B")}
     if len(sequences["A"])!=151 or len(sequences["B"])!=150 or sequences["A"][:146]!=sequences["B"][:146]:
         raise ValueError("Common RPT sequence mismatch")
+    # Owner-approved single largest bank for all school calendars; preserve B source for audit.
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -69,7 +70,7 @@ def inventory():
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["text"] != s["content_topic"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(sequences[g][n-1] != sp for g in ("A","B"))):
+                or sequences["A"][n-1] != sp):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
@@ -109,7 +110,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."}, converter_timeout=60)
             log.info("KP2027_ENGLISH_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 146 samples; synthetic only")
+        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 151 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_ENGLISH_Y1_PILOT_PENDING %s",type(exc).__name__)
 
