@@ -27,7 +27,7 @@ def released(number):
         or (9 <= number <= 20 and os.getenv(BATCH03_FLAG) == "1")
         or any(lo<=number<=hi and os.getenv(flag)=="1" for (lo,hi),flag in EXTRA_FLAGS.items()))
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "3bb4605ba20150aafd5f920d9b5c7534ac685454"
+SOURCE_BLOB = "a26f9fe3b16e0485fb11f5cd81fa1b43276ed742"
 MAPPING_BLOB = "d1f249afcbea90febbbf17fe398bac27e115e111"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -40,7 +40,7 @@ def read_locked(name, digest):
 @lru_cache(maxsize=1)
 def inventory():
     data = read_locked("kp2027_english_sk_y1_rph_batch01_20261202.json", SOURCE_BLOB)
-    extra = read_locked("kp2027_english_sk_y1_rph_batch02_20261202.json", "f5d945349721b1f9d6d1d91c632031f71fec8adb")
+    extra = read_locked("kp2027_english_sk_y1_rph_batch02_20261202.json", "979302b3f703db8f5924375f03cf00cf17211e98")
     mapping = read_locked("kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json", MAPPING_BLOB)
     if data["ready"] is not False or len(data["records"]) != 8 or extra["ready"] is not False or len(extra["records"]) != 12:
         raise ValueError("Candidate source changed")
