@@ -15,10 +15,14 @@ from web_v1_sessions import verify_session_ticket
 from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_ARABIC_Y1_RPH_ENABLED"
-APPROVED = frozenset(range(1, 5))
+BATCH02_FLAG = "CIKGULAJU_KP2027_ARABIC_Y1_RPH_BATCH02_ENABLED"
+BATCH03_FLAG = "CIKGULAJU_KP2027_ARABIC_Y1_RPH_BATCH03_ENABLED"
+APPROVED = frozenset(range(1, 13))
 
 def released(number):
-    return number in APPROVED
+    return type(number) is int and number in APPROVED and (
+        number <= 4 or (5 <= number <= 8 and os.getenv(BATCH02_FLAG) == "1")
+        or (9 <= number <= 12 and os.getenv(BATCH03_FLAG) == "1"))
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
 SOURCE_BLOB = "5715a2b49ab7172c2b5eca4abed29ffce891d79b"
@@ -35,9 +39,12 @@ def read_locked(name, digest):
 def inventory():
     data = read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_bahasa_arab_20261130.json", MAPPING_BLOB)
-    if data["ready"] is not False or len(data["records"]) != 4:
+    batches = [data,
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","9db9535e5acac2eafe6128b19a11769e9999133a"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","bf5efbabdec03a7a5c9a3839e6341c2575b9eef7")]
+    if any(b["ready"] is not False or len(b["records"]) != 4 for b in batches):
         raise ValueError("Candidate source changed")
-    candidates = data["records"]
+    candidates = [r for b in batches for r in b["records"]]
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -84,7 +91,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"١ أمانة","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"يحتاج بعض التلاميذ إلى مزيد من التدريب."})
             log.info("KP2027_ARABIC_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_ARABIC_Y1_PILOT_VERIFIED 4 samples; synthetic only")
+        log.info("KP2027_ARABIC_Y1_PILOT_VERIFIED 12 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_ARABIC_Y1_PILOT_PENDING %s",type(exc).__name__)
 
