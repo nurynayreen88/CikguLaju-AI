@@ -20,6 +20,16 @@ class ArabicPilot(unittest.TestCase):
         self.assertEqual([en.inventory()[i]["learning_standard"]["code"] for i in range(1,5)],["1.1.1","2.1.1","3.1.1","4.1.1"])
         with self.assertRaises(ValueError):en.render_pair(114,{})
 
+    def test_official_sk_headings(self):
+        expected = {"3.1": "قراءة الحروف", "4.1": "نسخ الحروف"}
+        seen = set()
+        for row in en.inventory().values():
+            sk = row["content_standard"]
+            if sk["code"] in expected:
+                seen.add(sk["code"])
+                self.assertEqual(sk["text"], expected[sk["code"]])
+        self.assertEqual(seen, set(expected))
+
     def test_default_off(self):
         with patch.dict(os.environ,{en.FLAG:"0"}),patch.object(en,"render_pair") as render,patch.object(en,"authorize_rendered_document") as debit:
             self.assertEqual(self.client.get(self.prefix+"/available").status_code,503)
