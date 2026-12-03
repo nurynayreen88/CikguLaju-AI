@@ -47,7 +47,7 @@ def inventory():
     sources = [
         read_locked("kp2027_english_sk_y1_rph_batch03_20261202.json", "a518f145117e0b945821863b2439e6c927062cb8"),
         read_locked("kp2027_english_sk_y1_rph_batch04_20261202.json", "be589562471d71788273b34e4fb48050e0f96b8f"),
-        read_locked("kp2027_english_sk_y1_rph_batch05_20261202.json", "8c08300485bd030af3b43b7474a7b15c98adcee1"),
+        read_locked("kp2027_english_sk_y1_rph_batch05_20261202.json", "1c6804ee1d68ffc5b75d56b4b13a54ea877c87cd"),
         read_locked("kp2027_english_sk_y1_rph_batch06_20261202.json", "f9807df19bdf8d2e750582c9e4ac95b09aaba8d6"),
         read_locked("kp2027_english_sk_y1_rph_batch07_20261202.json", "dc8619bd6a28a22acf9b12f45f78272e2a637d09"),
         read_locked("kp2027_english_sk_y1_rph_batch08_20261202.json", "7d51fbee5730e707d4f0210a67ba12fb076a02eb"),
