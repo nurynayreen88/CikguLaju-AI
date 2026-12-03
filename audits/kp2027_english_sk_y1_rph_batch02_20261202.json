@@ -18,7 +18,7 @@
       "id": "EN-KP2027-Y1-CAND-009",
       "status": "QA_HOLD",
       "ready": false,
-      "title": "Sound Baskets",
+      "title": "Sound Baskets: /p/",
       "content_standard": {
         "code": "1.1",
         "text": "Recognise target language sounds"
@@ -28,34 +28,34 @@
         "text": "Recognise a limited range of high-frequency target language phonemes.",
         "pdf_page": 37
       },
-      "objective": "Recognise a selected high-frequency phoneme in familiar spoken words.",
-      "success_criteria": "Select 4 of 5 pictures containing the target sound.",
-      "set_induction": "Show two baskets and model the selected sound with a picture.",
+      "objective": "Recognise initial /p/ in familiar spoken words and distinguish it from /t/.",
+      "success_criteria": "Correctly classify at least four of five spoken words by whether they begin with /p/.",
+      "set_induction": "Model /p/ in pen and /t/ in tap using pictures, without showing letters.",
       "main_activities": [
         {
           "title": "Hear and choose",
           "steps": [
-            "Model the target and a contrasting phoneme using words verified against Appendix A."
+            "Say pen, pig, pan and tap, ten in mixed order. Pupils listen to the first sound and point to the picture."
           ]
         },
         {
           "title": "Basket sort",
           "steps": [
-            "Say words without showing text; pupils place corresponding pictures in the matching basket."
+            "Pairs sort the five named pictures into /p/ and not /p/ baskets as the teacher says each word."
           ]
         },
         {
           "title": "Listening ticket",
           "steps": [
-            "Say five words individually; pupils indicate the target-sound pictures without copying peers."
+            "Say all five words again in a new order; pupils independently mark target or not-target for each picture."
           ]
         }
       ],
-      "closure": "Replay one model and contrast it with the other sound.",
-      "remedial": "Use two pictures at a time and repeat slowly.",
-      "enrichment": "Find a new picture containing the same sound.",
-      "materials": "Picture cards, baskets, counters",
-      "assessment": "Individual five-item listening record.",
+      "closure": "Review the two initial sounds using pen and tap.",
+      "remedial": "Present pictures of pen and tap; repeat each initial sound slowly and ask pupils to point.",
+      "enrichment": "Identify another familiar spoken word beginning with /p/.",
+      "materials": "Picture cards for pen, pig, pan, tap, ten; two baskets and sorting mats",
+      "assessment": "Record five independent classifications of initial /p/ versus /t/, without assessing reading or pronunciation.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -81,34 +81,34 @@
         "text": "Describe themselves using simple words and short phrases provided they can prepare in advance.",
         "pdf_page": 43
       },
-      "objective": "Describe their family using short prepared phrases.",
-      "success_criteria": "Say two of three prepared family-related phrases intelligibly.",
-      "set_induction": "Show an imaginary family picture and model two phrases.",
+      "objective": "Describe themselves using prepared simple words and short phrases about familiar activities with people they trust.",
+      "success_criteria": "Say two of three prepared self-description phrases intelligibly.",
+      "set_induction": "Model ‘I like drawing.’ and ‘I like playing.’ using illustrations of shared activities.",
       "main_activities": [
         {
           "title": "Choose picture prompts",
           "steps": [
-            "Choose family or trusted-caregiver illustrations and rehearse ‘This is…’ with a teacher model."
+            "Choose activity pictures such as drawing, reading and playing; rehearse ‘I like…’ with a teacher model."
           ]
         },
         {
           "title": "Picture talk",
           "steps": [
-            "Pupils practise two short descriptions with a partner, using their own or an imaginary picture."
+            "Partners use their chosen pictures to rehearse short phrases about their own preferences."
           ]
         },
         {
           "title": "Small-group sharing",
           "steps": [
-            "Each pupil presents two prepared phrases; teacher records evidence."
+            "Each pupil presents two prepared phrases about themselves; imaginary picture prompts may be used."
           ]
         }
       ],
-      "closure": "Revisit one phrase using an illustration.",
+      "closure": "Review ‘I like…’ with a chosen activity picture.",
       "remedial": "Offer picture labels and a two-phrase frame.",
-      "enrichment": "Add a prepared phrase describing one person.",
+      "enrichment": "Add a third prepared phrase about another activity they enjoy.",
       "materials": "Illustrations, phrase strips",
-      "assessment": "Record intelligible phrases; no disclosure of private family details required.",
+      "assessment": "Record two intelligible self-description phrases; no personal family details required.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -134,34 +134,34 @@
         "text": "Recognise the shapes of the letters in the alphabet.",
         "pdf_page": 47
       },
-      "objective": "Recognise four selected alphabet letter shapes.",
-      "success_criteria": "Match 4 of 5 letter-shape items.",
-      "set_induction": "Reveal a large letter silhouette and match it to a letter card.",
+      "objective": "Recognise the visual shapes of S/s, A/a, T/t and P/p.",
+      "success_criteria": "Match or identify at least four of five requested letter shapes.",
+      "set_induction": "Show S/s, A/a, T/t and P/p cards and compare their distinctive curves, lines and stems.",
       "main_activities": [
         {
           "title": "Shape comparison",
           "steps": [
-            "Compare selected upper- and lowercase letters from the planned alphabet sequence."
+            "Compare the four uppercase and lowercase pairs; match each cut-out silhouette to its printed shape."
           ]
         },
         {
           "title": "Puzzle partners",
           "steps": [
-            "Match cut-out silhouettes with letter cards; explain the visual match by pointing."
+            "Pairs assemble the letter-shape puzzles for S/s, A/a, T/t and P/p using a model card."
           ]
         },
         {
           "title": "Individual shape check",
           "steps": [
-            "Select requested letters from five mixed sets of shapes."
+            "Independently match or point to the requested letter shape in five mixed arrays from the four pairs."
           ]
         }
       ],
       "closure": "Reassemble one letter puzzle together.",
       "remedial": "Offer two contrasting shapes and tactile cards.",
       "enrichment": "Find matching letters on classroom print.",
-      "materials": "Letter silhouettes, cards, tactile strips",
-      "assessment": "Five individual shape matches.",
+      "materials": "Letter silhouettes, cards, tactile strips; S/s, A/a, T/t and P/p cards",
+      "assessment": "Record five visual letter-shape responses; do not assess sound production.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -206,7 +206,7 @@
         {
           "title": "Independent loops",
           "steps": [
-            "Complete five loop paths on practice paper without rushing."
+            "Preliterate pupils complete five loop paths with suitable posture and grip. Pupils already writing letters practise familiar letter strokes separately with early-writing feedback."
           ]
         }
       ],
@@ -214,7 +214,7 @@
       "remedial": "Use enlarged loops and wider paths.",
       "enrichment": "Combine loops in a continuous decorative pattern.",
       "materials": "Pencils, large loop cards, practice sheets",
-      "assessment": "Observe control, posture, grip and five paths.",
+      "assessment": "Observe posture, grip and five loop paths for preliterate pupils; assess early-writing practice separately.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -230,7 +230,7 @@
       "id": "EN-KP2027-Y1-CAND-013",
       "status": "QA_HOLD",
       "ready": false,
-      "title": "Sound Train",
+      "title": "Sound Train: /æ/",
       "content_standard": {
         "code": "1.1",
         "text": "Recognise target language sounds"
@@ -240,34 +240,34 @@
         "text": "Recognise a limited range of high-frequency target language phonemes.",
         "pdf_page": 37
       },
-      "objective": "Recognise the chosen target phoneme in a short series of spoken words.",
-      "success_criteria": "Correctly identify the target sound in 4 of 5 individual choices.",
-      "set_induction": "Show a toy train and model the target sound with a verified familiar word.",
+      "objective": "Recognise initial /æ/ in familiar spoken words and distinguish it from /p/.",
+      "success_criteria": "Correctly classify at least four of five spoken words by whether they begin with /æ/.",
+      "set_induction": "Model /æ/ in apple and /p/ in pen using pictures, without showing letters.",
       "main_activities": [
         {
           "title": "Listen to the sound train",
           "steps": [
-            "Say short sets of familiar words containing target and contrasting phonemes from Appendix A."
+            "Say apple, ant, axe and pen, pan in mixed order. Pupils listen to the first sound and point to the picture."
           ]
         },
         {
           "title": "Board the right train",
           "steps": [
-            "Pupils listen and move a picture card onto the target-sound train only when appropriate."
+            "Pupils place the named picture onto the train only if its first sound is /æ/; other pictures stay at the station."
           ]
         },
         {
           "title": "Listen alone",
           "steps": [
-            "Read five mixed words slowly and record individual picture responses."
+            "Say all five words again in a new order; pupils independently mark target or not-target for each picture."
           ]
         }
       ],
-      "closure": "Repeat one contrast and recall the target sound.",
-      "remedial": "Reduce the set to two pictures and model again.",
-      "enrichment": "Suggest another target-sound word with picture support.",
-      "materials": "Toy train or paper train, picture cards",
-      "assessment": "Record independent recognition, not pronunciation.",
+      "closure": "Review the two initial sounds using apple and pen.",
+      "remedial": "Present pictures of apple and pen; repeat each initial sound slowly and ask pupils to point.",
+      "enrichment": "Identify another familiar spoken word beginning with /æ/.",
+      "materials": "Picture cards for apple, ant, axe, pen, pan; paper train and sorting mat",
+      "assessment": "Record five independent classifications of initial /æ/ versus /p/, without assessing reading or pronunciation.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -346,34 +346,34 @@
         "text": "Recognise the shapes of the letters in the alphabet.",
         "pdf_page": 47
       },
-      "objective": "Recognise the shapes of selected alphabet letters in varied print sizes.",
-      "success_criteria": "Identify 4 of 5 requested letter shapes.",
-      "set_induction": "Place two familiar letters in large paper frames.",
+      "objective": "Recognise the visual shapes of S/s, A/a, T/t and P/p.",
+      "success_criteria": "Match or identify at least four of five requested letter shapes.",
+      "set_induction": "Show S/s, A/a, T/t and P/p cards and compare their distinctive curves, lines and stems.",
       "main_activities": [
         {
           "title": "Look across sizes",
           "steps": [
-            "Compare the same letter in two sizes using clear, consistent print."
+            "Compare S/s, A/a, T/t and P/p at two sizes; preserve clear, consistent letter shapes."
           ]
         },
         {
           "title": "Frame matching",
           "steps": [
-            "Match small and large versions of selected letters on a sorting mat."
+            "Pairs place large and small examples of the four letter pairs in matching frames."
           ]
         },
         {
           "title": "Individual letter finder",
           "steps": [
-            "Point to requested letters in five mixed arrays, without requiring sound production."
+            "Independently match or point to the requested letter shape in five mixed arrays from the four pairs."
           ]
         }
       ],
       "closure": "Show one letter at two sizes.",
       "remedial": "Use larger print and reduce distractors.",
       "enrichment": "Spot a matching letter in a classroom sign.",
-      "materials": "Letter frames, sorting mats, printed cards",
-      "assessment": "Five shape-recognition responses.",
+      "materials": "Letter frames, sorting mats, printed cards; S/s, A/a, T/t and P/p cards",
+      "assessment": "Record five visual letter-shape responses; do not assess sound production.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -418,7 +418,7 @@
         {
           "title": "Independent pattern",
           "steps": [
-            "Draw five zigzag paths between start and finish marks."
+            "Preliterate pupils complete five zigzag paths with suitable posture and grip. Pupils already writing letters practise familiar letter strokes separately with early-writing feedback."
           ]
         }
       ],
@@ -426,7 +426,7 @@
       "remedial": "Provide larger, shorter zigzag tracks.",
       "enrichment": "Make a patterned border with two zigzag widths.",
       "materials": "Pencils, zigzag cards, ruled strips",
-      "assessment": "Observe control, posture and grip during five paths.",
+      "assessment": "Observe posture, grip and five zigzag paths for preliterate pupils; assess early-writing practice separately.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -442,7 +442,7 @@
       "id": "EN-KP2027-Y1-CAND-017",
       "status": "QA_HOLD",
       "ready": false,
-      "title": "Sound Bingo",
+      "title": "Sound Bingo: /s/",
       "content_standard": {
         "code": "1.1",
         "text": "Recognise target language sounds"
@@ -452,34 +452,34 @@
         "text": "Recognise a limited range of high-frequency target language phonemes.",
         "pdf_page": 37
       },
-      "objective": "Recognise a selected high-frequency target phoneme in familiar words.",
-      "success_criteria": "Recognise 4 of 5 target-sound choices independently.",
-      "set_induction": "Model a target sound with a verified word and picture.",
+      "objective": "Recognise initial /s/ in familiar spoken words and distinguish it from /t/.",
+      "success_criteria": "Correctly classify at least four of five spoken words by whether they begin with /s/.",
+      "set_induction": "Model /s/ in sun and /t/ in tap using pictures, without showing letters.",
       "main_activities": [
         {
           "title": "Practise the contrasts",
           "steps": [
-            "Say target and non-target words from the approved phoneme range; pupils listen."
+            "Say sun, sock, sand and tap, toy in mixed order. Pupils listen to the first sound and point to the picture."
           ]
         },
         {
           "title": "Picture bingo",
           "steps": [
-            "Pupils cover matching pictures after hearing a target-sound word; mix in contrasting sounds."
+            "Pupils cover the named picture only if the word starts with /s/; leave contrasting pictures uncovered."
           ]
         },
         {
           "title": "Individual exit cards",
           "steps": [
-            "Give five listening choices on small picture cards; collect each response."
+            "Say all five words again in a new order; pupils independently mark target or not-target for each picture."
           ]
         }
       ],
-      "closure": "Model one missed contrast again.",
-      "remedial": "Repeat words with two picture choices and no background noise.",
-      "enrichment": "Name another familiar word containing the target sound.",
-      "materials": "Picture bingo mats, counters",
-      "assessment": "Five-item independent recognition checklist.",
+      "closure": "Review the two initial sounds using sun and tap.",
+      "remedial": "Present pictures of sun and tap; repeat each initial sound slowly and ask pupils to point.",
+      "enrichment": "Identify another familiar spoken word beginning with /s/.",
+      "materials": "Picture cards for sun, sock, sand, tap, toy; picture bingo cards and counters",
+      "assessment": "Record five independent classifications of initial /s/ versus /t/, without assessing reading or pronunciation.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -558,34 +558,34 @@
         "text": "Recognise the shapes of the letters in the alphabet.",
         "pdf_page": 47
       },
-      "objective": "Recognise selected upper- and lowercase alphabet letter shapes.",
-      "success_criteria": "Match 4 of 5 requested letter pairs correctly.",
-      "set_induction": "Show two matching letter cards and two visual distractors.",
+      "objective": "Recognise the visual shapes of S/s, A/a, T/t and P/p.",
+      "success_criteria": "Match or identify at least four of five requested letter shapes.",
+      "set_induction": "Show S/s, A/a, T/t and P/p cards and compare their distinctive curves, lines and stems.",
       "main_activities": [
         {
           "title": "Visual review",
           "steps": [
-            "Compare selected letter pairs from the approved alphabet sequence."
+            "Review S/s, A/a, T/t and P/p by matching identical shapes and then uppercase/lowercase pairs."
           ]
         },
         {
           "title": "Memory match",
           "steps": [
-            "Turn over cards and find matching letter shapes; use visible cards first if needed."
+            "Pairs turn over mixed cards to find matching S/s, A/a, T/t and P/p; keep cards visible for pupils needing support."
           ]
         },
         {
           "title": "Independent matching check",
           "steps": [
-            "Pupils match five pairs from a mixed set of letter shapes."
+            "Independently match or point to the requested letter shape in five mixed arrays from the four pairs."
           ]
         }
       ],
       "closure": "Review one letter pair that was difficult.",
       "remedial": "Keep matching cards face up and use two choices.",
       "enrichment": "Find the same letter in another printed word.",
-      "materials": "Letter cards, matching strips",
-      "assessment": "Record five individual matches.",
+      "materials": "Letter cards, matching strips; S/s, A/a, T/t and P/p cards",
+      "assessment": "Record five visual letter-shape responses; do not assess sound production.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
@@ -630,7 +630,7 @@
         {
           "title": "Independent pattern card",
           "steps": [
-            "Complete five mixed paths between clearly marked endpoints."
+            "Preliterate pupils complete five mixed-pattern paths with suitable posture and grip. Pupils already writing letters practise familiar letter strokes separately with early-writing feedback."
           ]
         }
       ],
@@ -638,7 +638,7 @@
       "remedial": "Use wider paths and separate the component strokes.",
       "enrichment": "Design a short mixed-pattern border independently.",
       "materials": "Pattern cards, pencils, practice strips",
-      "assessment": "Observe completion and fine motor control across five paths.",
+      "assessment": "Observe posture, grip and five mixed-pattern paths for preliterate pupils; assess early-writing practice separately.",
       "cross_curricular_element": "Language; values: confidence, cooperation and care for materials",
       "pak21": "Pair practice and individual formative assessment",
       "reflection": "____ pupils achieved the stated success criterion. ____ pupils require follow-up support; use the remedial activity and reassess.",
