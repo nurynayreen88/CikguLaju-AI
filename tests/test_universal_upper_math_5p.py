@@ -51,5 +51,24 @@ class UpperPilot(unittest.TestCase):
             with self.assertRaises(PermissionError):
                 upper.render(4,self.lesson,"word",{},authorize=lambda k:False,store=self.store,storage=self.storage)
 
+    def test_multi_batch_approval_is_explicit_and_exact(self):
+        a,b=release.SPECS[:2]
+        with patch.dict(os.environ,{release.FLAG:a["sha256"]+","+b["sha256"]}):
+            self.assertEqual(release.approved_specs(),[a,b])
+        for invalid in (a["sha256"]+","+a["sha256"],a["sha256"]+",invalid"):
+            with patch.dict(os.environ,{release.FLAG:invalid}):
+                self.assertEqual(release.approved_specs(),[])
+
+    def test_new_identity_migrates_only_after_catalog_activation(self):
+        lesson="SK27-MATH-Y4-L007"
+        p=upper.prefix(4,lesson)
+        with patch.dict(os.environ,{upper.FLAG:"1",upper.CATALOG_FLAG:"1"}):
+            self.assertFalse(upper.migrated(4,lesson,self.store))
+            cat,_=activate(self.catalog,[{"key":p+"word","sha256":sha256(self.word).hexdigest(),"size":len(self.word),"approved":True,"storage_verified":True}],self.catalog["revision"])
+            self.store.load.return_value=cat
+            self.assertTrue(upper.migrated(4,lesson,self.store))
+            self.assertFalse(upper.available(4,lesson,self.store))
+            self.assertFalse(upper.migrated(5,lesson,self.store))
+
 if __name__=="__main__":
     unittest.main()
