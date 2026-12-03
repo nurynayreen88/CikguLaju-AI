@@ -46,7 +46,7 @@ def inventory():
         raise ValueError("Candidate source changed")
     sources = [
         read_locked("kp2027_english_sk_y1_rph_batch03_20261202.json", "a518f145117e0b945821863b2439e6c927062cb8"),
-        read_locked("kp2027_english_sk_y1_rph_batch04_20261202.json", "2a4da466dae608981962b2406e2809cec4ca4e94"),
+        read_locked("kp2027_english_sk_y1_rph_batch04_20261202.json", "be589562471d71788273b34e4fb48050e0f96b8f"),
         read_locked("kp2027_english_sk_y1_rph_batch05_20261202.json", "8c08300485bd030af3b43b7474a7b15c98adcee1"),
         read_locked("kp2027_english_sk_y1_rph_batch06_20261202.json", "f9807df19bdf8d2e750582c9e4ac95b09aaba8d6"),
         read_locked("kp2027_english_sk_y1_rph_batch07_20261202.json", "dc8619bd6a28a22acf9b12f45f78272e2a637d09"),
