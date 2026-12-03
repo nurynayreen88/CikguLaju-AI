@@ -23,7 +23,7 @@ def released(number):
         number <= 4 or os.getenv(BATCH_FLAGS[(number-1)//4+1]) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "98fd7ed26d1491728ed6c5f454829889eafa3f2b"
+SOURCE_BLOB = "61560ba3e17192600ac3bd310af20bb4a19a9dcb"
 MAPPING_BLOB = "2e261ec547423b3cca94b5417c82ba40b4a3928e"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -38,8 +38,8 @@ def inventory():
     data = read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_pendidikan_islam_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch02_20261202.json", "2046261f382f1d87eb74e3c19b2277f155699cc9"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch03_20261202.json", "c46fc3b3a3ceed0c786025a2cedd7ef409e79653"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch02_20261202.json", "3af6c655faf2a77389780ecf7515f8ddee07f97e"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch03_20261202.json", "58b97c5cf4ee3fe609200aba3e1cc2a9c15901a6"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch04_20261203.json", "1a2f73c992103ce414a2f38c08bffad48a762bb1"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch05_20261203.json", "f48899ee430319a3b1c1a0568138efc539235cfd"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch06_20261203.json", "932a62b319b16f36396de8d79ed15919f23fa1e9"),
