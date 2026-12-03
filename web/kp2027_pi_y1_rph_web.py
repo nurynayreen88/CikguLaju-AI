@@ -58,14 +58,14 @@ def inventory():
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch19_20261203.json", "dbf3f59847685dabc3fb9e1365bd8714c0b06fee"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch20_20261203.json", "e072ed6d4bf71aa6c231247e040f0365c060af80"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch21_20261203.json", "1c6d32ad07b52bf229c25269d82b552e2fc1cda2"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch22_20261203.json", "b4a956648fd819f24b3bbd1002b7488d9baf6525"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch23_20261203.json", "7368a45e756f6169b2fe49e0856c8b45417aea04"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch24_20261203.json", "4372da8d51d6160a3ed2964b7daa38ede3f9f4fe"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch25_20261203.json", "cb5ff06351d1cd82b7035cfa8b5bd226ccc2f0a0"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch26_20261203.json", "2a010c523c26e40829b1e2364425bbf4b4812422"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch27_20261203.json", "bb3b96c03cf578299b6f5b8a06408701cfe252cc"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch28_20261203.json", "4ea56624ab9357e96ee2ac89d003610697a2ea9e"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch29_20261203.json", "f36687f03e8e5ba924121b5e51ef0b750f31d50d"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch22_20261203.json", "328242614a85701f7eb984413c9138299c3ecff7"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch23_20261203.json", "a35f7cde7584e092526fbc69c6c3f637c00ff873"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch24_20261203.json", "03add488ca7682f1e4484d2cdccdb1fc087926b1"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch25_20261203.json", "922c38a741bf0ee03a5272f1675ec3a00490b0dc"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch26_20261203.json", "6b87a286483160f68ab7374a135104b68a919c29"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch27_20261203.json", "eae58bb8c04a27682621db44936f8a513767a576"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch28_20261203.json", "f612b94890f8e94dd76ff0e2ddd33940be98da90"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch29_20261203.json", "d5efd151d23e052a7493d4767ff8ae8d920a741d"),
     ]
     if len(batches)!=29 or any(b["ready"] is not False or len(b["records"]) != (1 if i==29 else 4) for i,b in enumerate(batches,1)):
         raise ValueError("Candidate source changed")
