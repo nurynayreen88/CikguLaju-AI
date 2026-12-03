@@ -1176,8 +1176,26 @@ def create_blueprint():
                     }),503), None
                 document = request_draft_rph(selected, fmt)
             elif selected.get("source") == "telegram-native-pdp-sequence":
-                from web.native_telegram_sequence_rph_client import request_native_sequence_rph
-                document = request_native_sequence_rph(selected, fmt)
+                from web.native_telegram_sequence_rph_client import request_native_sequence_rph, _selection as native_selection
+                from web import universal_math_rph
+                year, subject, lesson = selected["year"], selected["subject"], selected["lesson"]
+                route, _ = native_selection(year, subject, selected["unit"], lesson)
+                if universal_math_rph.enabled(year) and universal_math_rph.eligible(year, subject, lesson, route):
+                    # selected_rph authenticated the teacher and verified the exact native PdP.
+                    # Keep all existing quality checks and atomic quota handling below.
+                    def allowed(key):
+                        return (g.get("cikgulaju_rph_account") is not None
+                                and generation_access_error(g.cikgulaju_rph_account,
+                                                            g.cikgulaju_rph_paid) is None
+                                and key in (f"kssr/sk/{year}/matematik/{lesson}/rph/word",
+                                            f"kssr/sk/{year}/matematik/{lesson}/rph/pdf"))
+                    try:
+                        document = universal_math_rph.render(year, lesson, fmt, selected["teacher"],
+                                                             authorize=allowed)
+                    except Exception as exc:
+                        raise NativeRPHUnavailable("Universal Mathematics master unavailable") from exc
+                else:
+                    document = request_native_sequence_rph(selected, fmt)
             elif selected.get("source") == "telegram-integrated-english-2027":
                 from web.native_telegram_integrated_english_client import request_integrated
                 document = request_integrated(selected, fmt)

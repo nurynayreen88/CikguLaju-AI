@@ -443,3 +443,15 @@ if (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_STAGE") == "1"
         and os.environ.get("CIKGULAJU_UNIVERSAL_MATH_STAGE_APPROVED") == "YES"):
     from tools.stage_universal_math_once import stage_only_when_approved
     Thread(target=stage_only_when_approved, name="universal-math-private-stage", daemon=True).start()
+
+# Separate opt-in catalog release, mutually exclusive with staging.
+# No customer route or quota is invoked by this administrative job.
+elif (os.environ.get("CIKGULAJU_UNIVERSAL_MATH_RELEASE_APPROVED") == "YES"
+      and os.environ.get("CIKGULAJU_UNIVERSAL_MATH_RELEASES")):
+    from tools.release_universal_math_year import release_only_when_approved
+    def _universal_release():
+        try:
+            release_only_when_approved()
+        except Exception as exc:
+            print("UNIVERSAL_MATH_RELEASE_UNAVAILABLE", type(exc).__name__, flush=True)
+    Thread(target=_universal_release, name="universal-math-release", daemon=True).start()
