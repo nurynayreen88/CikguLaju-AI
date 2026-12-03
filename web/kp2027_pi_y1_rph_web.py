@@ -110,16 +110,21 @@ def render_pair(number, fields, *, converter_timeout=22):
                 raise ValueError("Text outside safe bounds")
     return word,pdf
 
-def check_production():
-    """Read-only synthetic probe, independent of access flag and user quota."""
+def check_production(*, full=True):
+    """Read-only synthetic probe; bounded smoke is not full release evidence."""
     import logging
     log=logging.getLogger("gunicorn.error")
+    from web.production_converter_preflight import select_kp2027_probe_lessons
     try:
+        numbers = select_kp2027_probe_lessons(APPROVED, full=full)
         rpt_word_master_remote.warmup(timeout=90)
-        for n in sorted(APPROVED):
+        for n in numbers:
             render_pair(n,{"teacher_class":"١ امانه","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"ببراڤ موريد ممرلوکن بيمبيڠن سوسولن."}, converter_timeout=60)
-            log.info("KP2027_PI_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_PI_Y1_PILOT_VERIFIED 113 samples; synthetic only")
+            log.info("KP2027_PI_Y1_PILOT_PASS %03d" if full else "KP2027_PI_Y1_SMOKE_PASS %03d",n)
+        if full:
+            log.info("KP2027_PI_Y1_PILOT_VERIFIED %d samples; synthetic only",len(numbers))
+        else:
+            log.info("KP2027_PI_Y1_SMOKE_VERIFIED %d samples; full production QA not established",len(numbers))
     except Exception as exc:
         log.warning("KP2027_PI_Y1_PILOT_PENDING %s",type(exc).__name__)
 
