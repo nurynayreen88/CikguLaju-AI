@@ -1,0 +1,861 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "Reuse exact registered DK mapping; new content and print review pending."
+  },
+  "scope": "073–090; A/B shared, polite interaction, animal care and digital manners",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-073",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kata-kata Sopan",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Interaksi dalam Pergaulan"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "Menyatakan cara berinteraksi dengan sopan.",
+        "pdf_page": 50
+      },
+      "objective": "Menyatakan dua cara bercakap dengan sopan.",
+      "success_criteria": "Nyatakan dua ungkapan sesuai untuk meminta bantuan dan berterima kasih.",
+      "set_induction": "Guru lakon dua cara meminta pensel.",
+      "main_activities": [
+        {
+          "title": "Banding dialog",
+          "steps": [
+            "Murid mengenal nada dan perkataan sopan daripada dialog boneka."
+          ]
+        },
+        {
+          "title": "Padan ungkapan",
+          "steps": [
+            "Pasangan memilih ungkapan sesuai untuk meminta bantuan dan menerima bantuan."
+          ]
+        },
+        {
+          "title": "Respons sendiri",
+          "steps": [
+            "Murid menyatakan dua ungkapan dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Gunakan kata-kata yang menghormati orang lain.",
+      "remedial": "Pilih kad dialog.",
+      "enrichment": "Bina dialog meminta bantuan.",
+      "materials": "Boneka, kad dialog",
+      "assessment": "Rekod dua ungkapan sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-074",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Giliran Bercakap",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Interaksi dalam Pergaulan"
+      },
+      "learning_standard": {
+        "code": "4.1.1",
+        "text": "Menyatakan cara berinteraksi dengan sopan.",
+        "pdf_page": 50
+      },
+      "objective": "Menyatakan cara berinteraksi dengan sopan semasa perbualan.",
+      "success_criteria": "Nyatakan tiga tindakan sesuai daripada empat gambar.",
+      "set_induction": "Guru tunjuk gambar dua murid bercakap serentak.",
+      "main_activities": [
+        {
+          "title": "Kenal tindakan",
+          "steps": [
+            "Murid membandingkan tindakan mendengar dengan mencelah."
+          ]
+        },
+        {
+          "title": "Kad perbualan",
+          "steps": [
+            "Pasangan memilih tindakan menunggu, mendengar dan bertanya secara sopan."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan tiga cara berinteraksi daripada gambar baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus kepentingan giliran.",
+      "remedial": "Beri dua pilihan gambar.",
+      "enrichment": "Jelaskan cara meminta giliran.",
+      "materials": "Kad situasi",
+      "assessment": "Rekod tiga cara betul.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-075",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Didengar",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Interaksi dalam Pergaulan"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Mengekspresikan perasaan apabila berinteraksi dengan sopan.",
+        "pdf_page": 50
+      },
+      "objective": "Mengekspresikan perasaan apabila berinteraksi dengan sopan.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri berkaitan pengalaman didengar.",
+      "set_induction": "Guru cerita tentang watak yang diberi giliran bercakap.",
+      "main_activities": [
+        {
+          "title": "Kenal situasi",
+          "steps": [
+            "Murid mengenal cara watak menghormati penutur."
+          ]
+        },
+        {
+          "title": "Perbualan pasangan",
+          "steps": [
+            "Murid bergilir bercerita tentang gambar dan mendengar rakan."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid melukis atau menyatakan perasaan sendiri selepas aktiviti."
+          ]
+        }
+      ],
+      "closure": "Hormati semua ekspresi yang berkaitan.",
+      "remedial": "Beri kad emosi.",
+      "enrichment": "Kaitkan perasaan dengan tindakan mendengar.",
+      "materials": "Kad gambar, kad emosi",
+      "assessment": "Rekod ekspresi dan kaitannya, bukan jenis emosi.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-076",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Selepas Meminta Maaf",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Interaksi dalam Pergaulan"
+      },
+      "learning_standard": {
+        "code": "4.1.2",
+        "text": "Mengekspresikan perasaan apabila berinteraksi dengan sopan.",
+        "pdf_page": 50
+      },
+      "objective": "Mengekspresikan perasaan apabila berinteraksi secara sopan selepas kesilapan.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan yang berkaitan dengan permohonan maaf.",
+      "set_induction": "Guru lakon boneka terlanggar buku rakan.",
+      "main_activities": [
+        {
+          "title": "Cerita situasi",
+          "steps": [
+            "Murid mengenal cara watak memohon maaf tanpa dipaksa memaafkan."
+          ]
+        },
+        {
+          "title": "Lakon pilihan",
+          "steps": [
+            "Pasangan melakon permohonan maaf yang sopan menggunakan watak rekaan."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid memilih atau melukis perasaan sendiri berkaitan lakonan."
+          ]
+        }
+      ],
+      "closure": "Rumus permohonan maaf ialah tindakan hormat.",
+      "remedial": "Beri pilihan kad emosi.",
+      "enrichment": "Terangkan kaitan perasaan dengan tindakan.",
+      "materials": "Boneka, kad emosi",
+      "assessment": "Rekod satu ekspresi relevan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-077",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Meminta Bantuan",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Interaksi dalam Pergaulan"
+      },
+      "learning_standard": {
+        "code": "4.1.3",
+        "text": "Menunjukkan cara berinteraksi dengan sopan.",
+        "pdf_page": 50
+      },
+      "objective": "Menunjukkan cara berinteraksi dengan sopan ketika memerlukan bantuan.",
+      "success_criteria": "Demonstrasikan meminta bantuan dan mengucapkan terima kasih.",
+      "set_induction": "Guru memodelkan dialog meminjam pemadam.",
+      "main_activities": [
+        {
+          "title": "Model dialog",
+          "steps": [
+            "Murid memerhati ungkapan dan nada sopan."
+          ]
+        },
+        {
+          "title": "Lakon pasangan",
+          "steps": [
+            "Murid bergilir meminta bantuan dalam situasi alat tulis."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan sopan dalam simulasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus amalan meminta dan berterima kasih.",
+      "remedial": "Gunakan kad skrip.",
+      "enrichment": "Tunjukkan respons apabila bantuan tidak tersedia.",
+      "materials": "Pemadam, kad dialog",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-078",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Perbualan Harmoni",
+      "content_standard": {
+        "code": "4.1",
+        "text": "Interaksi dalam Pergaulan"
+      },
+      "learning_standard": {
+        "code": "4.1.3",
+        "text": "Menunjukkan cara berinteraksi dengan sopan.",
+        "pdf_page": 50
+      },
+      "objective": "Menunjukkan cara berinteraksi sopan ketika berlaku perbezaan pendapat.",
+      "success_criteria": "Demonstrasikan dua tindakan: mendengar dan menyatakan pilihan secara sopan.",
+      "set_induction": "Guru tunjuk dua boneka memilih permainan berlainan.",
+      "main_activities": [
+        {
+          "title": "Model perbincangan",
+          "steps": [
+            "Murid memerhati cara mendengar dan menjelaskan pilihan tanpa mengejek."
+          ]
+        },
+        {
+          "title": "Lakon peranan",
+          "steps": [
+            "Pasangan berbincang pilihan permainan menggunakan kad."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menunjukkan kedua-dua tindakan dalam situasi rekaan."
+          ]
+        }
+      ],
+      "closure": "Rumus perbezaan pilihan boleh dihormati.",
+      "remedial": "Beri ayat contoh.",
+      "enrichment": "Cadangkan penyelesaian yang dipersetujui bersama.",
+      "materials": "Boneka, kad permainan",
+      "assessment": "Rekod dua tindakan ditunjukkan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-079",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Keperluan Haiwan",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Keprihatinan terhadap Haiwan"
+      },
+      "learning_standard": {
+        "code": "4.2.1",
+        "text": "Menyatakan cara menyayangi haiwan.",
+        "pdf_page": 50
+      },
+      "objective": "Menyatakan cara menyayangi haiwan dengan memenuhi keperluan asas.",
+      "success_criteria": "Nyatakan tiga cara menjaga haiwan daripada gambar makanan, air dan tempat perlindungan.",
+      "set_induction": "Guru tunjuk gambar kucing dan bekas air.",
+      "main_activities": [
+        {
+          "title": "Kenal keperluan",
+          "steps": [
+            "Murid mengenal keperluan asas haiwan melalui gambar."
+          ]
+        },
+        {
+          "title": "Padan penjagaan",
+          "steps": [
+            "Pasangan memadankan gambar haiwan peliharaan dengan keperluan yang sesuai."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyatakan tiga tindakan menjaga haiwan dengan bantuan orang dewasa."
+          ]
+        }
+      ],
+      "closure": "Rumus haiwan memerlukan penjagaan sesuai.",
+      "remedial": "Kad dua pilihan.",
+      "enrichment": "Terangkan sebab air bersih penting.",
+      "materials": "Gambar haiwan dan keperluan",
+      "assessment": "Rekod tiga cara sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-080",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Haiwan Terbiar",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Keprihatinan terhadap Haiwan"
+      },
+      "learning_standard": {
+        "code": "4.2.1",
+        "text": "Menyatakan cara menyayangi haiwan.",
+        "pdf_page": 50
+      },
+      "objective": "Menyatakan cara menyayangi haiwan secara selamat.",
+      "success_criteria": "Nyatakan dua tindakan selamat apabila melihat haiwan terbiar.",
+      "set_induction": "Guru tunjuk gambar haiwan di tepi jalan.",
+      "main_activities": [
+        {
+          "title": "Kenali situasi",
+          "steps": [
+            "Murid mengenal situasi haiwan memerlukan bantuan tanpa menghampiri haiwan asing."
+          ]
+        },
+        {
+          "title": "Pilih tindakan",
+          "steps": [
+            "Pasangan memilih memaklumkan orang dewasa dan menjaga jarak selamat."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan dua cara membantu melalui kad situasi."
+          ]
+        }
+      ],
+      "closure": "Rumus jangan menyentuh haiwan asing.",
+      "remedial": "Beri kad pilihan.",
+      "enrichment": "Cadangkan orang dewasa yang boleh dimaklumkan.",
+      "materials": "Kad situasi haiwan",
+      "assessment": "Rekod dua tindakan selamat.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-081",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Terhadap Haiwan",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Keprihatinan terhadap Haiwan"
+      },
+      "learning_standard": {
+        "code": "4.2.2",
+        "text": "Mengekspresikan perasaan apabila menyayangi haiwan.",
+        "pdf_page": 50
+      },
+      "objective": "Mengekspresikan perasaan apabila menyayangi haiwan.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri berkaitan tindakan menjaga haiwan.",
+      "set_induction": "Guru cerita tentang watak mengisi air untuk haiwan peliharaan bersama penjaga.",
+      "main_activities": [
+        {
+          "title": "Kenal tindakan",
+          "steps": [
+            "Murid mengenal tindakan penjagaan dalam cerita."
+          ]
+        },
+        {
+          "title": "Pilihan ekspresi",
+          "steps": [
+            "Murid memadankan situasi penjagaan dengan ekspresi pilihan sendiri."
+          ]
+        },
+        {
+          "title": "Kongsi individu",
+          "steps": [
+            "Murid melukis atau menyatakan perasaan berkaitan situasi."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan yang berbeza.",
+      "remedial": "Sediakan kad emosi.",
+      "enrichment": "Jelaskan sebab pilihan secara sukarela.",
+      "materials": "Cerita bergambar, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-082",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Haiwan Dibantu",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Keprihatinan terhadap Haiwan"
+      },
+      "learning_standard": {
+        "code": "4.2.2",
+        "text": "Mengekspresikan perasaan apabila menyayangi haiwan.",
+        "pdf_page": 50
+      },
+      "objective": "Mengekspresikan perasaan apabila melihat tindakan menyayangi haiwan.",
+      "success_criteria": "Nyatakan atau lukis satu perasaan berkaitan bantuan selamat kepada haiwan.",
+      "set_induction": "Guru tunjuk kisah ilustrasi haiwan mendapat perlindungan.",
+      "main_activities": [
+        {
+          "title": "Cerita bergambar",
+          "steps": [
+            "Murid mengenal bantuan orang dewasa dalam cerita."
+          ]
+        },
+        {
+          "title": "Bina urutan",
+          "steps": [
+            "Murid menyusun gambar sebelum dan selepas bantuan serta memilih ekspresi."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid mengaitkan perasaan dengan tindakan bantuan."
+          ]
+        }
+      ],
+      "closure": "Rumus keprihatinan kepada haiwan.",
+      "remedial": "Beri gambar emosi.",
+      "enrichment": "Ceritakan situasi rekaan lain.",
+      "materials": "Kad urutan, kad emosi",
+      "assessment": "Rekod kaitan ekspresi dan tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-083",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Menjaga Haiwan Model",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Keprihatinan terhadap Haiwan"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Menunjukkan cara menyayangi haiwan.",
+        "pdf_page": 50
+      },
+      "objective": "Menunjukkan cara menyayangi haiwan melalui simulasi penjagaan.",
+      "success_criteria": "Demonstrasikan dua tindakan penjagaan menggunakan model.",
+      "set_induction": "Guru tunjuk model haiwan dan bekas kosong.",
+      "main_activities": [
+        {
+          "title": "Model penjagaan",
+          "steps": [
+            "Guru menunjukkan cara menyediakan air dan ruang rehat menggunakan model."
+          ]
+        },
+        {
+          "title": "Stesen penjagaan",
+          "steps": [
+            "Murid berlatih menyediakan bekas dan alas tanpa haiwan hidup."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan dengan bahan simulasi."
+          ]
+        }
+      ],
+      "closure": "Rumus penjagaan sebenar bersama orang dewasa.",
+      "remedial": "Bimbing satu tindakan.",
+      "enrichment": "Susun jadual penjagaan bergambar.",
+      "materials": "Model haiwan, bekas kosong, alas",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-084",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Membantu Haiwan dengan Selamat",
+      "content_standard": {
+        "code": "4.2",
+        "text": "Keprihatinan terhadap Haiwan"
+      },
+      "learning_standard": {
+        "code": "4.2.3",
+        "text": "Menunjukkan cara menyayangi haiwan.",
+        "pdf_page": 50
+      },
+      "objective": "Menunjukkan keprihatinan terhadap haiwan terbiar melalui lakonan.",
+      "success_criteria": "Demonstrasikan menjaga jarak dan memaklumkan orang dewasa.",
+      "set_induction": "Guru tunjuk gambar haiwan asing.",
+      "main_activities": [
+        {
+          "title": "Model bantuan",
+          "steps": [
+            "Guru melakon tindakan berhenti pada jarak selamat dan memaklumkan penjaga."
+          ]
+        },
+        {
+          "title": "Lakon situasi",
+          "steps": [
+            "Murid bergilir melakon peranan murid dan orang dewasa dengan gambar haiwan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan dua langkah selamat dalam situasi baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus bantu tanpa membahayakan diri atau haiwan.",
+      "remedial": "Kad urutan dua langkah.",
+      "enrichment": "Terangkan sebab tidak mengejar haiwan.",
+      "materials": "Kad watak, gambar haiwan",
+      "assessment": "Rekod dua tindakan selamat.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-085",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Izin Menggunakan Peranti",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Adab Penggunaan Peranti Digital"
+      },
+      "learning_standard": {
+        "code": "4.3.1",
+        "text": "Menyatakan cara menggunakan peranti digital secara beradab.",
+        "pdf_page": 51
+      },
+      "objective": "Menyatakan cara menggunakan peranti digital secara beradab.",
+      "success_criteria": "Nyatakan dua cara meminta izin dan menjaga peranti.",
+      "set_induction": "Guru tunjuk model tablet milik orang lain.",
+      "main_activities": [
+        {
+          "title": "Kenali pemilikan",
+          "steps": [
+            "Murid membezakan menggunakan dengan izin dan mengambil tanpa izin."
+          ]
+        },
+        {
+          "title": "Padan situasi",
+          "steps": [
+            "Pasangan memilih ungkapan meminta izin dan cara memulangkan peranti."
+          ]
+        },
+        {
+          "title": "Respons individu",
+          "steps": [
+            "Murid menyatakan dua amalan beradab."
+          ]
+        }
+      ],
+      "closure": "Rumus izin dan tanggungjawab.",
+      "remedial": "Beri kad dialog.",
+      "enrichment": "Terangkan tindakan jika izin tidak diberi.",
+      "materials": "Model tablet kertas, kad",
+      "assessment": "Rekod dua amalan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-086",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Adab Gambar Digital",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Adab Penggunaan Peranti Digital"
+      },
+      "learning_standard": {
+        "code": "4.3.1",
+        "text": "Menyatakan cara menggunakan peranti digital secara beradab.",
+        "pdf_page": 51
+      },
+      "objective": "Menyatakan cara menggunakan peranti dengan menghormati privasi.",
+      "success_criteria": "Nyatakan dua tindakan sesuai sebelum mengambil atau berkongsi gambar.",
+      "set_induction": "Guru tunjuk ilustrasi kamera dan gambar rekaan.",
+      "main_activities": [
+        {
+          "title": "Kenal privasi",
+          "steps": [
+            "Murid membandingkan gambar yang diambil dengan izin dan tanpa izin."
+          ]
+        },
+        {
+          "title": "Kad tindakan",
+          "steps": [
+            "Pasangan memilih meminta izin serta mendapatkan bantuan orang dewasa sebelum berkongsi."
+          ]
+        },
+        {
+          "title": "Semak individu",
+          "steps": [
+            "Murid menyatakan dua tindakan beradab dalam situasi rekaan."
+          ]
+        }
+      ],
+      "closure": "Rumus jangan berkongsi gambar tanpa izin.",
+      "remedial": "Beri pilihan bergambar.",
+      "enrichment": "Jelaskan cara menghormati jawapan tidak.",
+      "materials": "Kad gambar rekaan",
+      "assessment": "Rekod dua cara sesuai.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-087",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Izin Dihormati",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Adab Penggunaan Peranti Digital"
+      },
+      "learning_standard": {
+        "code": "4.3.2",
+        "text": "Mengekspresikan perasaan apabila menggunakan peranti digital secara beradab.",
+        "pdf_page": 51
+      },
+      "objective": "Mengekspresikan perasaan apabila menggunakan peranti dengan izin.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri berkaitan penggunaan peranti secara beradab.",
+      "set_induction": "Guru bercerita tentang watak meminta izin menggunakan tablet.",
+      "main_activities": [
+        {
+          "title": "Kenali tindakan",
+          "steps": [
+            "Murid mengenal cara watak menghormati pemilik."
+          ]
+        },
+        {
+          "title": "Lakon dengan model",
+          "steps": [
+            "Pasangan melakon permintaan izin menggunakan peranti kertas."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menunjukkan perasaan sendiri selepas lakonan."
+          ]
+        }
+      ],
+      "closure": "Hormati semua ekspresi relevan.",
+      "remedial": "Kad muka bergambar.",
+      "enrichment": "Kaitkan perasaan dengan tindakan meminta izin.",
+      "materials": "Model peranti, kad emosi",
+      "assessment": "Rekod ekspresi dan kaitannya.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-088",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Apabila Gambar Dihormati",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Adab Penggunaan Peranti Digital"
+      },
+      "learning_standard": {
+        "code": "4.3.2",
+        "text": "Mengekspresikan perasaan apabila menggunakan peranti digital secara beradab.",
+        "pdf_page": 51
+      },
+      "objective": "Mengekspresikan perasaan berkaitan adab penggunaan gambar digital.",
+      "success_criteria": "Tunjukkan satu perasaan sendiri terhadap situasi menghormati izin gambar.",
+      "set_induction": "Guru tunjuk watak rekaan yang menolak permintaan gambar.",
+      "main_activities": [
+        {
+          "title": "Kenal situasi",
+          "steps": [
+            "Murid mengenal tindakan menghormati keputusan watak."
+          ]
+        },
+        {
+          "title": "Pilihan ekspresi",
+          "steps": [
+            "Murid memilih atau melukis ekspresi berkaitan situasi tanpa berkongsi gambar sebenar."
+          ]
+        },
+        {
+          "title": "Kongsi individu",
+          "steps": [
+            "Murid mengaitkan perasaan dengan tindakan menghormati izin."
+          ]
+        }
+      ],
+      "closure": "Rumus hormati privasi orang lain.",
+      "remedial": "Kad emosi.",
+      "enrichment": "Nyatakan tindakan apabila izin ditolak.",
+      "materials": "Ilustrasi, kad emosi",
+      "assessment": "Rekod ekspresi relevan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-089",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Izin dan Giliran Peranti",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Adab Penggunaan Peranti Digital"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Menggunakan peranti digital secara beradab.",
+        "pdf_page": 51
+      },
+      "objective": "Menunjukkan cara menggunakan peranti secara beradab.",
+      "success_criteria": "Demonstrasikan meminta izin dan memulangkan peranti mengikut giliran.",
+      "set_induction": "Guru tunjuk model telefon daripada kadbod.",
+      "main_activities": [
+        {
+          "title": "Model tindakan",
+          "steps": [
+            "Guru menunjukkan dialog meminta izin dan memulangkan peranti."
+          ]
+        },
+        {
+          "title": "Simulasi giliran",
+          "steps": [
+            "Murid bergilir menggunakan model peranti tanpa aplikasi atau akaun sebenar."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan dua tindakan dalam simulasi."
+          ]
+        }
+      ],
+      "closure": "Rumus guna peranti mengikut aturan orang dewasa.",
+      "remedial": "Beri kad skrip.",
+      "enrichment": "Lakon respons sopan apabila tidak dibenarkan.",
+      "materials": "Model kadbod, kad giliran",
+      "assessment": "Senarai semak dua tindakan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-090",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Jaga Privasi Digital",
+      "content_standard": {
+        "code": "4.3",
+        "text": "Adab Penggunaan Peranti Digital"
+      },
+      "learning_standard": {
+        "code": "4.3.3",
+        "text": "Menggunakan peranti digital secara beradab.",
+        "pdf_page": 51
+      },
+      "objective": "Menunjukkan adab penggunaan peranti melalui simulasi gambar.",
+      "success_criteria": "Demonstrasikan meminta izin dan tidak meneruskan apabila izin ditolak.",
+      "set_induction": "Guru tunjuk model kamera dan watak rekaan.",
+      "main_activities": [
+        {
+          "title": "Model privasi",
+          "steps": [
+            "Guru memodelkan permintaan izin serta menerima jawapan tidak."
+          ]
+        },
+        {
+          "title": "Lakon pasangan",
+          "steps": [
+            "Murid melakon dua situasi gambar menggunakan kad tanpa merakam sesiapa."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan tindakan meminta izin dan menghormati penolakan."
+          ]
+        }
+      ],
+      "closure": "Rumus tiada gambar dikongsi tanpa izin.",
+      "remedial": "Bimbing dengan kad dialog.",
+      "enrichment": "Cadangkan tindakan meminta bantuan orang dewasa.",
+      "materials": "Model kamera, kad watak",
+      "assessment": "Rekod dua tindakan ditunjukkan.",
+      "cross_curricular_element": "Nilai murni: hormat, tanggungjawab dan keprihatinan",
+      "pak21": "Komunikasi, simulasi berpasangan dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    }
+  ]
+}
