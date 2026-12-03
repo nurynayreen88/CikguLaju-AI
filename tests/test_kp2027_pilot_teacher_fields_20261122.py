@@ -358,8 +358,9 @@ class TeacherFields(unittest.TestCase):
             self.assertNotIn("CATATAN ASAL",text)
             self.assertNotIn("BARIS ASAL KEDUA",text)
             self.assertNotIn("gambar makanan",text)
-            self.assertNotIn("KP2027 • TAHUN 1",text)
-            self.assertNotIn("KP2027 TAHUN 1",text)
+            self.assertNotIn("PdP 002 (RPT A/B)",text)
+            self.assertIn("CIKGULAJU · KP2027 TAHUN 1 · Footer lama",text)
+            self.assertIn("Rujukan: DK Alam dan Manusia",text)
             spans=[span for block in page.get_text("dict")["blocks"]
                    for line in block.get("lines",())
                    for span in line["spans"]
@@ -381,7 +382,8 @@ class TeacherFields(unittest.TestCase):
         output=personalize_approved_rph(tmp.getvalue(),"word",{"reflection_mode":"auto"})
         result=Document(BytesIO(output))
         self.assertNotIn("KP2027 • TAHUN 1"," ".join(p.text for p in result.paragraphs))
-        self.assertNotIn("KP2027 TAHUN 1",result.sections[0].footer.paragraphs[0].text)
+        self.assertEqual(result.sections[0].footer.paragraphs[0].text,
+                         "CIKGULAJU • KP2027 TAHUN 1 • Footer lama")
         runs=result.tables[1].cell(1,1).paragraphs[0].runs
         self.assertTrue(runs)
         self.assertEqual(runs[0].font.name,"Liberation Serif")

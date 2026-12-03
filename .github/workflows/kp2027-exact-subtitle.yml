@@ -1,0 +1,18 @@
+name: KP2027 exact subtitle only guard
+on:
+  pull_request:
+    paths:
+      - 'web/kp2027_pilot_teacher_fields.py'
+      - 'web/kp2027_pj_private_web.py'
+      - 'tests/test_kp2027_exact_subtitle.py'
+      - '.github/workflows/kp2027-exact-subtitle.yml'
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pytest python-docx 'PyMuPDF>=1.24.2,<2'
+      - run: python -m pytest -q tests/test_kp2027_exact_subtitle.py

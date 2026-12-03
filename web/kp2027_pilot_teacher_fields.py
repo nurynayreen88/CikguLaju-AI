@@ -205,6 +205,33 @@ def _pdf_safe_reflection(value):
     return value
 
 
+# Owner-approved format: remove ONLY the standalone redundant lesson banner.
+# Never match a subject name, year field, DK reference, footer or activity.
+_KP2027_SUBTITLE = re.compile(
+    r"KP2027\s*[•·.]\s*TAHUN\s+1\s*[•·.]\s*PdP\s+[0-9]+(?:\s*\(RPT A/B\))?\s*", re.I
+)
+
+def remove_kp2027_word_subtitle(document):
+    for paragraph in document.paragraphs:
+        if _KP2027_SUBTITLE.fullmatch(paragraph.text.strip()):
+            # Keep the existing paragraph and run formatting, including its
+            # vertical space. The approved PDF retained the original geometry.
+            for run in paragraph.runs:
+                run.text = ""
+
+def mark_kp2027_pdf_subtitle(page):
+    import fitz
+    for block in page.get_text("dict")["blocks"]:
+        for line in block.get("lines", ()):
+            spans = line["spans"]
+            if not spans:
+                continue
+            text = "".join(span["text"] for span in spans).strip()
+            box = fitz.Rect(line["bbox"])
+            if box.y0 < 80 and _KP2027_SUBTITLE.fullmatch(text):
+                # Text only; do not obscure the original lines, colors or bold.
+                page.add_redact_annot(box, fill=None, cross_out=False)
+
 def _word_personalize(original, fields):
     from docx import Document
     from docx.shared import Pt
@@ -257,15 +284,7 @@ def _word_personalize(original, fields):
                 run.font.name = source_font
             if source_size:
                 run.font.size = source_size
-    # Keep the subject, title, curriculum standard and lesson number inside
-    # the RPH table, but remove the duplicate KP2027 banner line and footer.
-    for paragraph in list(document.paragraphs):
-        if paragraph.text.strip().startswith("KP2027 • TAHUN 1 •"):
-            paragraph._element.getparent().remove(paragraph._element)
-    for section in document.sections:
-        for paragraph in section.footer.paragraphs:
-            if "KP2027 TAHUN 1" in paragraph.text:
-                paragraph.text = ""
+    remove_kp2027_word_subtitle(document)
     result = BytesIO()
     document.save(result)
     return result.getvalue()
@@ -404,17 +423,7 @@ def _pdf_personalize(original, fields):
                     scratch.close()
         page.add_redact_annot(label_region, fill=None, cross_out=False)
         page.add_redact_annot(region, fill=None, cross_out=False)
-        # Remove only the redundant KP2027 subtitle and footer (where present).
-        # Do not touch the actual subject title, PdP content or DK citation.
-        for block in page.get_text("dict")["blocks"]:
-            for line in block.get("lines", ()):
-                for span in line["spans"]:
-                    y0, y1 = span["bbox"][1], span["bbox"][3]
-                    if "KP2027" in span["text"] and (y0 < 80 or y0 > 750):
-                        page.add_redact_annot(
-                            fitz.Rect(25, y0 - 1, page.rect.width - 25, y1 + 1),
-                            fill=(1, 1, 1), cross_out=False,
-                        )
+        mark_kp2027_pdf_subtitle(page)
         page.apply_redactions(images=0, graphics=0, text=0)
         if native_stream is not None:
             try:
