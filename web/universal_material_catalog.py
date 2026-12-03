@@ -78,3 +78,54 @@ def rollback(catalog, key, digest, expected_revision):
     target["active"] = selected
     result["revision"] += 1
     return result
+
+
+def set_visibility(catalog, scope, enabled, expected_revision):
+    """Set an exact hierarchical visibility override without touching stored versions.
+    Disabled ancestor always wins. Newly staged material is invisible until released.
+    Scope is a canonical identity prefix of one to seven segments.
+    """
+    if catalog["schema"] != 1 or catalog["revision"] != expected_revision:
+        raise ValueError("Stale catalog revision")
+    parts = scope.split("/")
+    if not 1 <= len(parts) <= 7 or not all(TOKEN.fullmatch(p) for p in parts):
+        raise ValueError("Invalid scope")
+    if len(parts) == 7:
+        identity(scope)
+    if type(enabled) is not bool:
+        raise ValueError("Boolean visibility required")
+    result = deepcopy(catalog)
+    flags = result.setdefault("visibility", {})
+    if flags.get(scope) is not enabled:
+        flags[scope] = enabled
+        result["revision"] += 1
+    return result
+
+def is_visible(catalog, key):
+    """Only released objects appear; an OFF ancestor cannot be bypassed."""
+    identity(key)
+    item = catalog["items"].get(key)
+    if not item or not item.get("active"):
+        return False
+    flags = catalog.get("visibility", {})
+    parts = key.split("/")
+    return not any(flags.get("/".join(parts[:n])) is False
+                   for n in range(1, len(parts)+1))
+
+def visible_materials(catalog):
+    """Return public selection identities only, never storage paths or credentials."""
+    return sorted(key for key in catalog["items"] if is_visible(catalog, key))
+
+def visible_subjects(catalog):
+    """Subjects appear only with at least one active, visible material."""
+    return sorted({"/".join(key.split("/")[:4]) for key in visible_materials(catalog)})
+
+def visible_types(catalog, subject_scope, lesson=None):
+    parts = subject_scope.split("/")
+    if len(parts) != 4 or not all(TOKEN.fullmatch(p) for p in parts):
+        raise ValueError("Invalid subject scope")
+    if lesson is not None and not TOKEN.fullmatch(lesson):
+        raise ValueError("Invalid lesson")
+    return sorted({(p[5], p[6]) for key in visible_materials(catalog)
+                   for p in [key.split("/")] if p[:4] == parts
+                   and (lesson is None or p[4] == lesson)})
