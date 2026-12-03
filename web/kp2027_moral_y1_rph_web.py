@@ -48,8 +48,8 @@ def inventory():
                read_locked("kp2027_pendidikan_moral_y1_rph_batch04_20261203.json", "49900a1cbfbb25541956e1a1f67a1287ddc769bc")]
     mapping = read_locked("kp2027_rpt_t1_pendidikan_moral_20261130.json", MAPPING_BLOB)
     batches.extend([
-        read_locked("kp2027_pendidikan_moral_y1_rph_batch05_20261203.json", "9ec1b531d56bf9c66658687d14f1c62d14f9d98f"),
-        read_locked("kp2027_pendidikan_moral_y1_rph_batch06_20261203.json", "db1eb3fdc853cb91c626e4976ddbdbbf26615f75"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch05_20261203.json", "a5a7badadcbbef80140ca507904e51fb54a9a7d9"),
+        read_locked("kp2027_pendidikan_moral_y1_rph_batch06_20261203.json", "f41e19234f7fbda486e6dadbf3307aae95d064c9"),
         read_locked("kp2027_pendidikan_moral_y1_rph_batch07_20261203.json", "92df52a0dff8d2848842acb05f439f2c0ed5dab3"),
         read_locked("kp2027_pendidikan_moral_y1_rph_batch08_20261203.json", "ee544d36a4961addf21b79d2fa8b6db225b366be"),
     ])
