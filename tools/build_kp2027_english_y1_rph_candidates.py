@@ -95,7 +95,7 @@ def render_word(row, path, teacher=None):
     paragraph(left,"Content: "+row["content_standard"]["text"],size=10)
     paragraph(right,"Lesson Information",bold=True,first=True,size=10)
     for label in ("Class","Date","Time","Number of pupils"):
-        paragraph(right, f"{label}: {teacher.get(label, '') or '________________'}",size=10)
+        paragraph(right, f"{label}: {teacher.get(label, '') or '________'}",size=10)
     def add(label, values):
         cells = table.add_row().cells
         for cell, width in zip(cells,(42,84,56)):
