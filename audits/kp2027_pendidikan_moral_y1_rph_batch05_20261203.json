@@ -1,0 +1,579 @@
+{
+  "schema": "kp2027-moral-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Moral",
+  "year": 1,
+  "source": {
+    "mapping_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb",
+    "dk_drive_id": "1kaiLYgK-zn7r4XidjjQsR0pd969ABgB5",
+    "text_crosscheck": "Reuse exact previously registered DK mapping; new activity and print review pending."
+  },
+  "scope": "049–060; A/B shared, school facilities and cleanliness",
+  "records": [
+    {
+      "id": "PM-KP2027-Y1-CAND-049",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Jaga Buku Perpustakaan",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Kenali Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "Menyatakan cara menjaga kemudahan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menyatakan dua cara menjaga buku perpustakaan.",
+      "success_criteria": "Dua cara menjaga buku dinyatakan dengan tepat.",
+      "set_induction": "Guru tunjuk buku berlipat dan buku terjaga.",
+      "main_activities": [
+        {
+          "title": "Banding buku",
+          "steps": [
+            "Murid memerhati keadaan buku dan mengenal tindakan yang merosakkannya."
+          ]
+        },
+        {
+          "title": "Pilih tindakan",
+          "steps": [
+            "Pasangan memadankan gambar tangan bersih, penanda buku dan tempat simpan dengan cara menjaga buku."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menyatakan dua cara menjaga buku menggunakan kad gambar baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus guna buku dengan cermat dan pulangkan ke tempatnya.",
+      "remedial": "Pilih antara dua gambar tindakan.",
+      "enrichment": "Terangkan kesan apabila halaman buku dikoyak.",
+      "materials": "Buku, kad tindakan",
+      "assessment": "Senarai semak dua cara tepat.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-050",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Jaga Meja dan Kerusi",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Kenali Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.1.1",
+        "text": "Menyatakan cara menjaga kemudahan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menyatakan cara menjaga meja dan kerusi sekolah.",
+      "success_criteria": "Nyatakan dua cara sesuai bagi dua situasi.",
+      "set_induction": "Guru tunjuk gambar meja diconteng dan meja bersih.",
+      "main_activities": [
+        {
+          "title": "Kenali kemudahan",
+          "steps": [
+            "Murid mengenal kegunaan meja dan kerusi serta membandingkan keadaan kedua-duanya."
+          ]
+        },
+        {
+          "title": "Kad pilihan",
+          "steps": [
+            "Pasangan memilih cara menjaga meja dan kerusi seperti tidak menconteng dan mengangkat dengan bantuan."
+          ]
+        },
+        {
+          "title": "Jawapan sendiri",
+          "steps": [
+            "Murid menyatakan dua cara menjaga kemudahan daripada gambar berlainan."
+          ]
+        }
+      ],
+      "closure": "Rumus bahawa kemudahan digunakan bersama.",
+      "remedial": "Berikan kad pilihan bergambar.",
+      "enrichment": "Cadangkan tindakan apabila kerusi rosak.",
+      "materials": "Gambar, kad situasi",
+      "assessment": "Rekod dua cara yang sesuai.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-051",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Menjaga Buku",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Kenali Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "Mengekspresikan perasaan apabila menjaga kemudahan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Mengekspresikan perasaan selepas menjaga buku sekolah.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri dan kaitkan dengan tindakan menjaga buku.",
+      "set_induction": "Guru bercerita tentang murid yang memulangkan buku dalam keadaan baik.",
+      "main_activities": [
+        {
+          "title": "Kenali situasi",
+          "steps": [
+            "Murid mendengar dua situasi buku dijaga dan mengenal tindakan yang berlaku."
+          ]
+        },
+        {
+          "title": "Ekspresi pilihan",
+          "steps": [
+            "Murid menyusun buku contoh dan memilih atau melukis ekspresi perasaan sendiri."
+          ]
+        },
+        {
+          "title": "Kongsi individu",
+          "steps": [
+            "Murid menunjukkan ekspresi dan mengaitkannya dengan tindakan menjaga buku."
+          ]
+        }
+      ],
+      "closure": "Terima perasaan yang berbeza secara hormat.",
+      "remedial": "Gunakan kad muka atau isyarat.",
+      "enrichment": "Terangkan sebab perasaan boleh berbeza.",
+      "materials": "Buku, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan, bukan jenis emosi tertentu.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-052",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan di Ruang Kelas Terjaga",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Kenali Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.1.2",
+        "text": "Mengekspresikan perasaan apabila menjaga kemudahan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Mengekspresikan perasaan selepas menjaga kemudahan kelas.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan yang berkaitan dengan tindakan menjaga kemudahan.",
+      "set_induction": "Guru tunjuk dua gambar sudut kelas.",
+      "main_activities": [
+        {
+          "title": "Cerita bergambar",
+          "steps": [
+            "Murid mengenal tindakan menyusun kerusi dan menyimpan alat pada gambar."
+          ]
+        },
+        {
+          "title": "Lakon ringkas",
+          "steps": [
+            "Murid mengemas ruang contoh dengan selamat lalu memilih ekspresi perasaan sendiri."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid menyatakan atau melukis perasaan selepas aktiviti dan mengaitkan dengan tindakan."
+          ]
+        }
+      ],
+      "closure": "Rumus kepentingan menjaga ruang bersama.",
+      "remedial": "Sediakan pilihan emoji tanpa jawapan wajib.",
+      "enrichment": "Kongsi sebab perasaan sendiri secara sukarela.",
+      "materials": "Kad gambar, kad emosi",
+      "assessment": "Rekod ekspresi dan kaitan tindakan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-053",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Menjaga Buku",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Kenali Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "Menjaga kemudahan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menunjukkan amalan menjaga buku sekolah.",
+      "success_criteria": "Demonstrasikan tiga langkah: guna tangan bersih, selak cermat dan simpan buku.",
+      "set_induction": "Guru memodelkan cara memegang buku.",
+      "main_activities": [
+        {
+          "title": "Model tindakan",
+          "steps": [
+            "Murid memerhati cara membuka dan menyelak buku dengan cermat."
+          ]
+        },
+        {
+          "title": "Stesen buku",
+          "steps": [
+            "Murid berlatih menggunakan buku dan penanda, kemudian meletakkan buku di rak rendah."
+          ]
+        },
+        {
+          "title": "Amali individu",
+          "steps": [
+            "Murid menunjukkan ketiga-tiga langkah dengan buku contoh."
+          ]
+        }
+      ],
+      "closure": "Rumus cara menjaga buku.",
+      "remedial": "Bimbing satu langkah pada satu masa.",
+      "enrichment": "Tunjukkan cara membetulkan buku tersusun senget tanpa merosakkannya.",
+      "materials": "Buku, penanda, rak rendah",
+      "assessment": "Senarai semak tiga tindakan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-054",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kemudahan Kelas Dijaga",
+      "content_standard": {
+        "code": "3.1",
+        "text": "Kenali Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.1.3",
+        "text": "Menjaga kemudahan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menunjukkan cara menjaga kemudahan kelas.",
+      "success_criteria": "Demonstrasikan dua amalan menjaga meja atau kerusi dengan selamat.",
+      "set_induction": "Guru tunjuk susunan kerusi yang kemas.",
+      "main_activities": [
+        {
+          "title": "Tunjuk cara",
+          "steps": [
+            "Guru menunjukkan cara meletakkan kerusi dan mengelap meja menggunakan kain bersih."
+          ]
+        },
+        {
+          "title": "Amali berpasangan",
+          "steps": [
+            "Murid bergilir mengemas tempat sendiri tanpa mengangkat perabot berat."
+          ]
+        },
+        {
+          "title": "Semakan tindakan",
+          "steps": [
+            "Murid menunjukkan dua amalan yang dipilih dan melaporkan kerosakan kepada guru jika ada."
+          ]
+        }
+      ],
+      "closure": "Ingatkan tidak membaiki perabot sendiri.",
+      "remedial": "Gunakan contoh meja kecil.",
+      "enrichment": "Bantu merancang susunan sudut alat kelas.",
+      "materials": "Kain bersih, meja, kerusi",
+      "assessment": "Rekod dua tindakan selamat.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-055",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kelas Bersih dan Selesa",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Sayangi Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.2.1",
+        "text": "Menyatakan cara menjaga kebersihan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menyatakan cara menjaga kebersihan kelas.",
+      "success_criteria": "Nyatakan tiga cara menjaga kebersihan daripada empat gambar.",
+      "set_induction": "Guru tunjuk gambar cebisan kertas di lantai.",
+      "main_activities": [
+        {
+          "title": "Kesan keadaan",
+          "steps": [
+            "Murid mengenal bahagian kelas yang perlu dibersihkan."
+          ]
+        },
+        {
+          "title": "Pilih langkah",
+          "steps": [
+            "Pasangan memadankan gambar sampah, tong dan meja dengan tindakan bersesuaian."
+          ]
+        },
+        {
+          "title": "Jawapan individu",
+          "steps": [
+            "Murid menyatakan tiga cara menjaga kebersihan kelas berdasarkan gambar baharu."
+          ]
+        }
+      ],
+      "closure": "Rumus buang sampah dan kemas ruang sendiri.",
+      "remedial": "Beri dua pilihan tindakan.",
+      "enrichment": "Cadangkan cara mengurangkan cebisan kertas.",
+      "materials": "Kad gambar, tong bersih",
+      "assessment": "Rekod tiga cara betul.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-056",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Kebersihan Kantin",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Sayangi Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.2.1",
+        "text": "Menyatakan cara menjaga kebersihan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menyatakan cara menjaga kebersihan kantin sekolah.",
+      "success_criteria": "Nyatakan dua tindakan sesuai selepas makan.",
+      "set_induction": "Guru tunjuk gambar meja kantin selepas makan.",
+      "main_activities": [
+        {
+          "title": "Kenali masalah",
+          "steps": [
+            "Murid mengenal sisa makanan dan bekas yang tertinggal."
+          ]
+        },
+        {
+          "title": "Urutan gambar",
+          "steps": [
+            "Pasangan menyusun kad tindakan mengurus bekas mengikut peraturan kantin dan membuang sisa."
+          ]
+        },
+        {
+          "title": "Semakan lisan",
+          "steps": [
+            "Murid menyatakan dua tindakan yang boleh dibuat selepas makan."
+          ]
+        }
+      ],
+      "closure": "Rumus ikut peraturan kantin.",
+      "remedial": "Gunakan kad dua langkah.",
+      "enrichment": "Cadangkan cara mengelakkan tumpahan.",
+      "materials": "Kad gambar, bekas kosong",
+      "assessment": "Rekod dua tindakan sesuai.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-057",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Selepas Mengemas",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Sayangi Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.2.2",
+        "text": "Mengekspresikan perasaan apabila menjaga kebersihan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Mengekspresikan perasaan selepas menjaga kebersihan kelas.",
+      "success_criteria": "Ekspresikan satu perasaan sendiri selepas mengemas dan kaitkan dengan aktiviti.",
+      "set_induction": "Guru tunjuk sudut kertas berselerak.",
+      "main_activities": [
+        {
+          "title": "Kenali tugas",
+          "steps": [
+            "Murid memilih tugas mudah dan selamat untuk mengemas kertas bersih."
+          ]
+        },
+        {
+          "title": "Amali dan emosi",
+          "steps": [
+            "Murid mengemas kertas contoh lalu memilih kad emosi atau melukis perasaan."
+          ]
+        },
+        {
+          "title": "Perkongsian individu",
+          "steps": [
+            "Murid mengaitkan ekspresi dengan tindakan kebersihan yang dilakukan."
+          ]
+        }
+      ],
+      "closure": "Hormati semua ekspresi sesuai.",
+      "remedial": "Sediakan kad pilihan.",
+      "enrichment": "Terangkan bagaimana kerja bersama mempengaruhi perasaan.",
+      "materials": "Kertas bersih, kad emosi",
+      "assessment": "Rekod ekspresi berkaitan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-058",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Perasaan Menjaga Kantin",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Sayangi Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.2.2",
+        "text": "Mengekspresikan perasaan apabila menjaga kebersihan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Mengekspresikan perasaan apabila menjaga kebersihan kantin.",
+      "success_criteria": "Tunjukkan satu ekspresi perasaan berkaitan tindakan menjaga kebersihan selepas makan.",
+      "set_induction": "Guru cerita dua watak selepas waktu rehat.",
+      "main_activities": [
+        {
+          "title": "Kisah pilihan",
+          "steps": [
+            "Murid kenal tindakan watak yang mengemas tempat makan."
+          ]
+        },
+        {
+          "title": "Simulasi",
+          "steps": [
+            "Murid meletakkan bekas kosong di tempat contoh, kemudian memilih ekspresi perasaan."
+          ]
+        },
+        {
+          "title": "Ekspresi individu",
+          "steps": [
+            "Murid melukis atau menyatakan perasaan sendiri dalam situasi tersebut."
+          ]
+        }
+      ],
+      "closure": "Rumus tindakan bersih tanpa menetapkan emosi tertentu.",
+      "remedial": "Beri kad muka.",
+      "enrichment": "Kongsi sebab ekspresi secara sukarela.",
+      "materials": "Bekas kosong, kad emosi",
+      "assessment": "Rekod ekspresi yang relevan.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-059",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Kelas Bersih",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Sayangi Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.2.3",
+        "text": "Menjaga kebersihan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menjaga kebersihan kelas melalui tugas mudah.",
+      "success_criteria": "Laksanakan dua tugas: kutip kertas bersih dan susun alat sendiri.",
+      "set_induction": "Guru memodelkan cara mengemas ruang sendiri.",
+      "main_activities": [
+        {
+          "title": "Kenali alatan",
+          "steps": [
+            "Murid membezakan alat selamat untuk digunakan dan bahan yang mesti dilaporkan kepada guru."
+          ]
+        },
+        {
+          "title": "Tugas kecil",
+          "steps": [
+            "Kumpulan mengutip kertas bersih dan menyusun alat tulis di ruang ditetapkan."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan dua tugas yang telah dilakukan."
+          ]
+        }
+      ],
+      "closure": "Rumus cuci tangan dan lapor benda tajam kepada guru.",
+      "remedial": "Bimbing satu tugas mudah.",
+      "enrichment": "Rancang giliran tugas kelas.",
+      "materials": "Kertas bersih, bekas alat",
+      "assessment": "Senarai semak dua tugas.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    },
+    {
+      "id": "PM-KP2027-Y1-CAND-060",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "Amali Ruang Makan Bersih",
+      "content_standard": {
+        "code": "3.2",
+        "text": "Sayangi Sekolah"
+      },
+      "learning_standard": {
+        "code": "3.2.3",
+        "text": "Menjaga kebersihan sekolah.",
+        "pdf_page": 44
+      },
+      "objective": "Menunjukkan amalan kebersihan selepas makan.",
+      "success_criteria": "Demonstrasikan dua langkah mengemas ruang makan dalam simulasi.",
+      "set_induction": "Guru tunjuk bekas makanan kosong dan meja.",
+      "main_activities": [
+        {
+          "title": "Model amalan",
+          "steps": [
+            "Guru memodelkan meletakkan bekas di tempat betul dan membuang sisa pada tong sesuai."
+          ]
+        },
+        {
+          "title": "Simulasi kantin",
+          "steps": [
+            "Murid bergilir mengemas bekas kosong dan mengelap kawasan contoh dengan kain bersih."
+          ]
+        },
+        {
+          "title": "Semakan individu",
+          "steps": [
+            "Murid menunjukkan dua langkah mengemas mengikut arahan sekolah."
+          ]
+        }
+      ],
+      "closure": "Rumus jaga ruang makan bersama.",
+      "remedial": "Gunakan kad langkah bergambar.",
+      "enrichment": "Buat poster amalan kantin bersih.",
+      "materials": "Bekas kosong, kain, kad",
+      "assessment": "Rekod dua amalan sesuai.",
+      "cross_curricular_element": "Nilai murni: tanggungjawab, hormat dan kerjasama",
+      "pak21": "Aktiviti berpasangan, pemerhatian dan pentaksiran individu",
+      "reflection": "____ murid mencapai kriteria kejayaan. ____ murid memerlukan bimbingan susulan.",
+      "duration_minutes": null
+    }
+  ]
+}
