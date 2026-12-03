@@ -25,7 +25,7 @@ def released(number):
         number <= 4 or os.getenv(BATCH_FLAGS[(number-1)//4+1]) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "1fdd5e0ad206409e94d4507e6f8cc450016dbd13"
+SOURCE_BLOB = "7c62789bbb82a9a330a62bd6010fffe8b510f868"
 MAPPING_BLOB = "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -40,8 +40,8 @@ def inventory():
     data = read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_bahasa_arab_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","2bab87079e5b107cb272a94caf948f3cb9447c25"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","eba248c8dcbe886cff243ac6936ccb64331bc83a")]
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","dab6d8f2c150dfd38522b64dffb5b4f3221c4f93"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","6175d7a9272075b3f78982c2a030268d6848bf9b")]
     batches.extend([
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "8df13941315489f88fa661bc368c2683e76c6319"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "a85b7d30d1d08b9b340429deeed1352469acd71e"),
