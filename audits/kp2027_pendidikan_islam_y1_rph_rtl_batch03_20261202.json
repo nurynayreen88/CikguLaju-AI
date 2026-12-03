@@ -10,7 +10,7 @@
     "text_crosscheck": "Jawi PDF text extraction does not permit exact substring verification; original page visual comparison required",
     "visual_review": "DK PDF p31,39,43,67 (printed pp19,27,31,55): mapped six relevant SP checked by visual reading; Jawi note introduces all 37 letters before focusing on Malay spelling. Remaining full-Jawi wording and print QA pending."
   },
-  "scope": "Full RTL language working draft 009–012; same source IDs, not additional lessons; final linguistic and print QA pending.",
+  "scope": "Full RTL language working draft 009–012; same source IDs, not additional lessons; final linguistic and print QA pending.; revised speaking/writing and letter-name assessment for precise SP alignment; Jawi review and reprint pending.",
   "records": [
     {
       "id": "PI-KP2027-Y1-CAND-009",
@@ -27,26 +27,26 @@
         "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
         "pdf_page": 67
       },
-      "objective": "مڠنل انم بنتوق حروف جاوي توڠڬل.",
-      "success_criteria": "ممادنکن ليما درڤد انم حروف دڠن موديل.",
+      "objective": "مڽبوت دان منوليس انم حروف جاوي توڠڬل.",
+      "success_criteria": "مڽبوت دان منيالين ليما درڤد انم حروف دڠن تڤت.",
       "set_induction": "ڬورو منونجوقکن س دان ش سرتا تيتيقڽ.",
       "main_activities": [
         {
           "title": "کنل بنتوق",
           "steps": [
-            "ڬورو منونجوقکن س ش ص ض ط ظ. موريد ممرهاتي بنتوق دان کدودوقن تيتيق."
+            "ڬورو منونجوقکن س ش ص ض ط ظ، ممبري موديل سبوتن نام حروف دان بنتوق توليسن."
           ]
         },
         {
-          "title": "تک بنتوق",
+          "title": "سبوت دان توليس",
           "steps": [
-            "موريد ممادنکن کد بنتوق دان مڠلسکن ڤاسڠن حروف يڠ همڤير سام."
+            "موريد ممادنکن کد، مڽبوت نام حروف دان منيالين بنتوق توڠڬل."
           ]
         },
         {
           "title": "سماکن اينديۏيدو",
           "steps": [
-            "موريد مميليه بنتوق سڤادن باڬي انم کد يڠ دتونجوقکن سچارا راوق."
+            "موريد مڽبوت دان منيالين انم حروف درڤد کد يڠ دسوسون سچارا راوق."
           ]
         }
       ],
@@ -54,7 +54,7 @@
       "remedial": "ڬوناکن کد بسر دڠن تيتيق يڠ جلس.",
       "enrichment": "چمڤورکن دوا حروف تردهولو اونتوق ڤڠوکوهـن.",
       "materials": "کد حروف، کد ڤاسڠن",
-      "assessment": "ريکود ليما ڤادنن تڤت.",
+      "assessment": "ريکود سبوتن دان توليسن ليما درڤد انم حروف.",
       "cross_curricular_element": "نيلاي مورني: ادب، هورمت دان کتونن",
       "pak21": "لاتيهن برڤاسڠن دان ڤنتکسيرن اينديۏيدو",
       "reflection": "____ موريد منچاڤاي کريتيريا کجاياءن. ____ موريد ممرلوکن بيمبيڠن سوسولن مڠيکوت اکتيۏيتي ڤموليهن.",
@@ -171,26 +171,26 @@
         "text": "مڽبوت دان منوليس حروف جاوي توڠڬل",
         "pdf_page": 67
       },
-      "objective": "مڠنل بنتوق حروف جاوي توڠڬل ڤيليهن ترماسوق حروف تمبهن جاوي.",
-      "success_criteria": "ممادنکن انم درڤد لاڤن بنتوق دڠن موديل.",
+      "objective": "مڽبوت دان منوليس لاڤن حروف جاوي توڠڬل ڤيليهن ترماسوق حروف تمبهن جاوي.",
+      "success_criteria": "مڽبوت دان منيالين انم درڤد لاڤن حروف دڠن تڤت.",
       "set_induction": "ڬورو منونجوقکن ع دان ڠ سرتا ڤربيذاءن تيتيق.",
       "main_activities": [
         {
           "title": "کنل بنتوق دان تيتيق",
           "steps": [
-            "ڬورو منونجوقکن ع غ ڠ ف ڤ ق ك ݢ سرتا چونتوه بنتوق توڠڬل دان سبوتن مڠيکوت چارتا جاوي."
+            "ڬورو منونجوقکن ع غ ڠ ف ڤ ق ك ݢ سرتا موديل سبوتن نام حروف دان توليسن."
           ]
         },
         {
-          "title": "ڤادنن کومڤولن",
+          "title": "ڤادنن دان توليس",
           "steps": [
-            "موريد مڠاسيڠکن بنتوق يڠ همڤير سام دان ممادنکن ستياڤ کد دڠن موديل."
+            "موريد ممادنکن کد، مڽبوت نام حروف دان منيالين بنتوق توڠڬل مڠيکوت موديل."
           ]
         },
         {
           "title": "سماکن اينديۏيدو",
           "steps": [
-            "موريد مميليه بنتوق يڠ سام باڬي لاڤن کد راوق."
+            "موريد مڽبوت نام دان منوليس لاڤن حروف ڤد کد دان لمبرن اينديۏيدو."
           ]
         }
       ],
@@ -198,7 +198,7 @@
       "remedial": "بري دوا ڤيليهن بنتوق يڠ جلس.",
       "enrichment": "چاري حروف تمبهن جاوي دالم کد چمڤورن.",
       "materials": "کد جاوي، ڤاڤن بنتوق",
-      "assessment": "ريکود انم ڤادنن تڤت؛ سماق بنتوق حروف ݢ دالم چتاقن.",
+      "assessment": "ريکود سبوتن دان توليسن انم درڤد لاڤن حروف.",
       "cross_curricular_element": "نيلاي مورني: ادب، هورمت دان کتونن",
       "pak21": "لاتيهن برڤاسڠن دان ڤنتکسيرن اينديۏيدو",
       "reflection": "____ موريد منچاڤاي کريتيريا کجاياءن. ____ موريد ممرلوکن بيمبيڠن سوسولن مڠيکوت اکتيۏيتي ڤموليهن.",
