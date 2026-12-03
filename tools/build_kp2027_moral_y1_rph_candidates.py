@@ -78,28 +78,31 @@ def render_word(row, path, teacher=None):
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
     table.autofit = False
     table.style = "Table Grid"
-    for col, width in zip(table.columns, (38, 58, 86)):
+    for col, width in zip(table.columns, (42, 84, 56)):
         col.width = Mm(width)
-    for cell, width in zip(table.rows[0].cells, (38, 58, 86)):
+    for cell, width in zip(table.rows[0].cells, (42, 84, 56)):
         cell.width = Mm(width)
     left = table.cell(0,0).merge(table.cell(0,1))
     right = table.cell(0,2)
-    for cell in (left,right):
-        shade(cell,"EDE5F5")
-    for i, label in enumerate(("Kelas","Tarikh","Masa","Bil. Murid")):
-        paragraph(left, f"{label}: {teacher.get(label, '') or '________________'}", first=i==0)
-    for i, val in enumerate(("Subjek: Pendidikan Moral","Tahun: 1","Kurikulum: KP2027")):
-        paragraph(right,val,first=i==0)
+    shade(left,"EDE5F5")
+    shade(right,"F4F7FA")
+    # Same hierarchy as the approved BM/Math/Alam/PJ sample.
+    paragraph(left,"PENDIDIKAN MORAL",bold=True,first=True,size=11)
+    paragraph(left,"Tahun 1",size=10)
+    paragraph(left,"Tajuk: "+row["title"],size=10)
+    paragraph(left,"Kandungan: "+row["content_standard"]["text"],size=10)
+    paragraph(right,"Maklumat PdP",bold=True,first=True,size=10)
+    for label in ("Kelas","Tarikh","Masa","Bil. Murid"):
+        paragraph(right, f"{label}: {teacher.get(label, '') or '________________'}",size=10)
     def add(label, values):
         cells = table.add_row().cells
-        for cell, width in zip(cells,(38,58,86)):
+        for cell, width in zip(cells,(42,84,56)):
             cell.width = Mm(width)
         content = cells[1].merge(cells[2])
         shade(cells[0],"EDE5F5")
         paragraph(cells[0],label,True,True)
         for j, (value, bold) in enumerate(values):
             paragraph(content,value,bold,j==0)
-    add("Tajuk", [(row["title"],True)])
     for label, key in (("Standard Kandungan","content_standard"),("Standard Pembelajaran","learning_standard")):
         value = row[key]
         add(label,[(value["code"]+" "+value["text"],False)])
