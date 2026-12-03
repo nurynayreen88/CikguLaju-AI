@@ -50,7 +50,7 @@ def inventory():
         read_locked("kp2027_english_sk_y1_rph_batch05_20261202.json", "1c6804ee1d68ffc5b75d56b4b13a54ea877c87cd"),
         read_locked("kp2027_english_sk_y1_rph_batch06_20261202.json", "b3f438075f0a517e4b54f10faffa1188a530c6bc"),
         read_locked("kp2027_english_sk_y1_rph_batch07_20261202.json", "0d67fb4b78243d0df894e3733d3bde1e6599eef5"),
-        read_locked("kp2027_english_sk_y1_rph_batch08_20261202.json", "7d51fbee5730e707d4f0210a67ba12fb076a02eb"),
+        read_locked("kp2027_english_sk_y1_rph_batch08_20261202.json", "38032f656db41789d0724e4eaf95f1392276f6e5"),
         read_locked("kp2027_english_sk_y1_rph_batch09_20261202.json", "b72163d32e5d4de13000938d282d37c36249798f"),
     ]
     if any(b["ready"] is not False or len(b["records"])!=expected for b,expected in zip(sources,(12,16,16,20,20,24,23))):
