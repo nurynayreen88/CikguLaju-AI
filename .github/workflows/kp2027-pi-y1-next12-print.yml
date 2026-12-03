@@ -2,7 +2,7 @@ name: KP2027 PI Jawi Year 1 next 12 private print QA
 on:
   pull_request:
     paths:
-      - 'audits/kp2027_pendidikan_islam_y1_rph_rtl_batch1*_20261203.json'
+      - 'audits/kp2027_pendidikan_islam_y1_rph_rtl_batch*_20261203.json'
       - 'tools/build_kp2027_pi_y1_rtl_candidates.py'
       - '.github/workflows/kp2027-pi-y1-next12-print.yml'
   workflow_dispatch:
@@ -27,6 +27,9 @@ jobs:
           - {start: 61, end: 64}
           - {start: 65, end: 68}
           - {start: 69, end: 72}
+          - {start: 73, end: 76}
+          - {start: 77, end: 80}
+          - {start: 81, end: 84}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
