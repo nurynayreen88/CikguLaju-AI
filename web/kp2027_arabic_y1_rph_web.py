@@ -75,6 +75,9 @@ def inventory():
     if len(batches) != 29 or any(b["ready"] is not False or len(b["records"]) != (1 if i==28 else 4) for i,b in enumerate(batches)):
         raise ValueError("Candidate source changed")
     candidates = [r for b in batches for r in b["records"]]
+    sequences = {g:[sp for week in mapping["calendar"][g] for sp in week["standards"]] for g in ("A","B")}
+    if any(len(seq)!=113 for seq in sequences.values()) or sequences["A"]!=sequences["B"]:
+        raise ValueError("RPT sequence mismatch")
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -84,7 +87,7 @@ def inventory():
                 or row["status"] != "QA_HOLD" or len(row["main_activities"]) != 3
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(mapping["calendar"][g][(n-1)//3]["standards"][(n-1)%3] != sp for g in ("A","B"))):
+                or any(sequences[g][n-1] != sp for g in ("A","B"))):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
