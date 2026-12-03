@@ -1,0 +1,63 @@
+{
+  "schema": "kp2027-pi-y1-rph-candidates-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "subject": "Pendidikan Islam",
+  "year": 1,
+  "source": {
+    "mapping_blob": "2e261ec547423b3cca94b5417c82ba40b4a3928e",
+    "dk_drive_id": "1yg9-rpiePVdNP4N5McTSSA9HuywDkdPe",
+    "text_crosscheck": "Exact registered SP; new Jawi wording, examples and print review pending."
+  },
+  "scope": "113–113; shared A/B full Jawi draft",
+  "records": [
+    {
+      "id": "PI-KP2027-Y1-CAND-113",
+      "status": "QA_HOLD",
+      "ready": false,
+      "title": "ڤنتکسيرن باچ دان توليس دوا سوکو کات تربوک",
+      "learning_field": "بيدڠ جاوي",
+      "content_standard": {
+        "code": "7.1",
+        "text": "اساس ممباچ دان منوليس جاوي"
+      },
+      "learning_standard": {
+        "code": "7.1.4",
+        "text": "ممباچ دان منوليس ڤرکاتاءن يڠ ترديري درڤد ݢابوڠن دوا سوکو کات تربوک",
+        "pdf_page": 69
+      },
+      "objective": "ممباچ دان منوليس ڤرکاتاءن دوا سوکو کات تربوک دڠن بتول.",
+      "success_criteria": "ممباچ دان منوليس ليما درڤد انم ڤرکاتاءن دڠن تڤت.",
+      "set_induction": "ڬورو مڠيمبس حروف ۏوکل دان کونسونن.",
+      "main_activities": [
+        {
+          "title": "ايمبس سوکو کات",
+          "steps": [
+            "موريد ممباچ کد سوکو کات يڠ تله دڤلاجري."
+          ]
+        },
+        {
+          "title": "ݢابوڠ دان باچ",
+          "steps": [
+            "موريد مڠݢابوڠ کد باڬي باجو، بوکو، کاکي، ݢيݢي، سوسو دان توڤي."
+          ]
+        },
+        {
+          "title": "ڤنتکسيرن اينديۏيدو",
+          "steps": [
+            "موريد ممباچ دان منوليس انم ڤرکاتاءن برڬمبر تنڤا منيالين موديل."
+          ]
+        }
+      ],
+      "closure": "روموسکن ڤڠواساءن دان ڤموليهن يڠ دڤرلوکن.",
+      "remedial": "لاتيه دوا ڤرکاتاءن يڠ بلوم دکواساءي.",
+      "enrichment": "بينا ڤرکاتاءن دوا سوکو کات لاٴين يڠ دصحکن ڬورو.",
+      "materials": "کد سوکو کات، ڬمبر، لمبرن",
+      "assessment": "ريکود ليما باچاءن دان توليسن تڤت.",
+      "cross_curricular_element": "نيلاي مورني: ادب، تڠڬوڠجواب دان کتونن",
+      "pak21": "لاتيهن برڤاسڠن دان ڤنتکسيرن اينديۏيدو",
+      "reflection": "____ موريد منچاڤاي کريتيريا کجاياءن. ____ موريد ممرلوکن بيمبيڠن سوسولن.",
+      "duration_minutes": null
+    }
+  ]
+}
