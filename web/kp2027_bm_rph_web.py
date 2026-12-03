@@ -57,14 +57,15 @@ def create_blueprint():
         if not bm.ready():
             return error("Sumber RPH Bahasa Melayu SK masih dalam semakan.",503,"BM_SOURCE_UNAVAILABLE")
         records=bm.approved_source()
-        five_p_groups=release.released_groups()
+        released_groups=release.released_groups()
+        five_p_groups={"A":released_groups.get("A",[]),"B":[]}
         return jsonify({
-            "groups":{g:list(range(1,bm.COUNTS[g]+1)) for g in ("A","B")},
+            "groups":{"A":list(range(1,bm.COUNTS["A"]+1)),"B":[]},
             "items":{g:[
                 {"no":n,"unit":records[g][str(n)]["unit"],
                  "tajuk":records[g][str(n)]["title"],
                  "sp":records[g][str(n)]["sp_code"]}
-                for n in range(1,bm.COUNTS[g]+1)
+                for n in range(1,bm.COUNTS[g]+1) if g=="A"
             ] for g in ("A","B")},
             "source":"kp2027-bm-sk-rpt2027-353-verified",
             "academic_status":"SEMAKAN PELAKSANAAN",
@@ -83,6 +84,9 @@ def create_blueprint():
                 or set(payload)-{"group","lesson","format","rph_variant"}-EXTRA_FIELDS):
             return error("Pilihan PdP atau maklumat RPH tidak lengkap.",400,"INVALID_SELECTION")
         group,number,fmt=payload["group"],payload["lesson"],payload["format"]
+        # Archived B IDs may refer to different lesson content; refresh the common bank.
+        if group!="A":
+            return error("Sila pilih semula PdP daripada bank tunggal.",404,"LESSON_NOT_AVAILABLE")
         variant=payload.get("rph_variant","lengkap")
         if variant not in ("lengkap","5p") or (variant=="5p" and not release.is_released(group,number)):
             return error("Pilihan format RPH belum tersedia.",404,"RPH_VARIANT_UNAVAILABLE")
