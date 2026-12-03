@@ -25,7 +25,7 @@ def released(number):
         number <= 4 or os.getenv(BATCH_FLAGS[(number-1)//4+1]) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "5715a2b49ab7172c2b5eca4abed29ffce891d79b"
+SOURCE_BLOB = "1fdd5e0ad206409e94d4507e6f8cc450016dbd13"
 MAPPING_BLOB = "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -40,12 +40,12 @@ def inventory():
     data = read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_bahasa_arab_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","9db9535e5acac2eafe6128b19a11769e9999133a"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","bf5efbabdec03a7a5c9a3839e6341c2575b9eef7")]
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","2bab87079e5b107cb272a94caf948f3cb9447c25"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","eba248c8dcbe886cff243ac6936ccb64331bc83a")]
     batches.extend([
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "abdb1d2fea3658b7a1a49b104a313e3c0d435c1b"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "b7200af193d43281e4778f5b5ae6b84cd4c74b79"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch06_20261203.json", "8df9ca4216678361a2106b40beea0580b33d4f04"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "8df13941315489f88fa661bc368c2683e76c6319"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "a85b7d30d1d08b9b340429deeed1352469acd71e"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch06_20261203.json", "dbdf8019e0d7702fd7fd5da2682a5619d9463d9a"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch07_20261203.json", "11bca8d2f0ad394d3074ec5fcef533e9c922b34d"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch08_20261203.json", "d1a80a2c107e99d41c981ad1300439a88e227c9a"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch09_20261203.json", "6a80182af4f77096e982121b3b438ae3f724a1e4"),
