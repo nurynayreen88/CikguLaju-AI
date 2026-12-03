@@ -21,6 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - {start: 1, end: 8}
           - {start: 9, end: 20}
           - {start: 21, end: 32}
           - {start: 33, end: 48}
