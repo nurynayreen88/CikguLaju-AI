@@ -15,8 +15,8 @@ from web_v1_sessions import verify_session_ticket
 from web import rpt_word_master_remote
 
 FLAG = "CIKGULAJU_KP2027_PI_Y1_RPH_ENABLED"
-APPROVED = frozenset(range(1, 85))
-BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_PI_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,22)}
+APPROVED = frozenset(range(1, 97))
+BATCH_FLAGS = {b:f"CIKGULAJU_KP2027_PI_Y1_RPH_BATCH{b:02d}_ENABLED" for b in range(2,25)}
 
 def released(number):
     return type(number) is int and number in APPROVED and (
@@ -58,12 +58,15 @@ def inventory():
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch19_20261203.json", "d96d66a3fabb12295ea5e294fe9aa7736df3a8e2"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch20_20261203.json", "8513d5d1b3c5b734d71efcfee4748a76869e0040"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch21_20261203.json", "4e89866ebc7a9a69925848c79dd983779583056f"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch22_20261203.json", "b4a956648fd819f24b3bbd1002b7488d9baf6525"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch23_20261203.json", "7368a45e756f6169b2fe49e0856c8b45417aea04"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch24_20261203.json", "4372da8d51d6160a3ed2964b7daa38ede3f9f4fe"),
     ]
     if any(b["ready"] is not False or len(b["records"]) != 4 for b in batches):
         raise ValueError("Candidate source changed")
     candidates = [r for b in batches for r in b["records"]]
     sequences = {g:[sp for row in mapping["calendar"][g] for sp in row["standards"]] for g in ("A","B")}
-    if len(candidates)!=84 or len(sequences["A"])!=113 or sequences["A"]!=sequences["B"]:
+    if len(candidates)!=96 or len(sequences["A"])!=113 or sequences["A"]!=sequences["B"]:
         raise ValueError("RPT sequence mismatch")
     records = {}
     for n in sorted(APPROVED):
@@ -111,7 +114,7 @@ def check_production():
         for n in sorted(APPROVED):
             render_pair(n,{"teacher_class":"١ امانه","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"ببراڤ موريد ممرلوکن بيمبيڠن سوسولن."}, converter_timeout=60)
             log.info("KP2027_PI_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_PI_Y1_PILOT_VERIFIED 84 samples; synthetic only")
+        log.info("KP2027_PI_Y1_PILOT_VERIFIED 96 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_PI_Y1_PILOT_PENDING %s",type(exc).__name__)
 
