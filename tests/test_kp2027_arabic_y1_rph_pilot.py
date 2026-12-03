@@ -69,3 +69,11 @@ class ArabicPilot(unittest.TestCase):
                 self.assertEqual([n for n in sorted(en.APPROVED) if en.released(n)],list(range(1,5))+list(range((batch-1)*4+1,min(batch*4,113)+1)))
                 self.assertFalse(en.released(True))
                 self.assertFalse(en.released(114))
+
+    def test_short_calendar_row_and_last_lesson(self):
+        mapping=en.read_locked("kp2027_rpt_t1_bahasa_arab_20261130.json",en.MAPPING_BLOB)
+        for group in ("A","B"):
+            seq=[sp for row in mapping["calendar"][group] for sp in row["standards"]]
+            self.assertEqual(len(seq),113)
+            for n in range(107,114):
+                self.assertEqual(en.inventory()[n]["learning_standard"]["code"],seq[n-1])
