@@ -14,7 +14,7 @@ def verify_release_and_publish(spec,manifest,storage,store):
         raise ValueError("Exact pilot release approval required")
     from web.math_sk_5p_release import is_released
     from web.math_sk_y23_5p_archive import personalized_word
-    from web.rpt_word_master_remote import convert
+    from web.rpt_word_master_remote import convert, warmup
     from tools.publish_materials_universal import publish
     import fitz
     data=json.loads(manifest.read_text())
@@ -23,19 +23,23 @@ def verify_release_and_publish(spec,manifest,storage,store):
     if len(items)!=12 or {e["key"] for e in items}!=expected:
         raise ValueError("Wrong pilot identities")
     teacher={"teacher_class":"4 QA","teacher_date":"2027-02-01","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"29","reflection_mode":"manual","reflection":"Semakan sintetik RPH 5P."}
+    warmup(timeout=90)
     for e in items:
         if not is_released(4,e["key"].split("/")[4]) or e["release_id"]!=SPEC["sha256"]:
             raise ValueError("Legacy academic release gate unavailable")
         if e["key"].endswith("/word"):
             word=personalized_word((manifest.parent/e["file"]).read_bytes(),teacher)
             # Same converter as teacher download. No quota or customer request.
-            pdf=convert(word,1)
+            lesson=e['key'].split('/')[4]
+            print(f"UPPER_5P_PILOT_CONVERSION_START {lesson}",flush=True)
+            pdf=convert(word,1,timeout=60)
             with fitz.open(stream=pdf,filetype="pdf") as p:
                 if len(p)!=1:
                     raise ValueError("Personalized pagination")
                 text=" ".join(p[0].get_text().split())
                 if not all(v in text for v in ("4 QA","01/02/2027","08:00","09:00","29",teacher["reflection"])):
                     raise ValueError("Personalized field missing")
+            print(f"UPPER_5P_PILOT_CONVERSION_OK {lesson}",flush=True)
         e["approved"]=True
         e["expected_active_sha256"]=None
     manifest.write_text(json.dumps(data),encoding="utf-8")
