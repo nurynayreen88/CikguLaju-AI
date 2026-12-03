@@ -16,6 +16,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - {start: 5, end: 8}
+          - {start: 9, end: 12}
           - {start: 37, end: 40}
           - {start: 41, end: 44}
           - {start: 45, end: 48}
