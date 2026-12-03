@@ -30,7 +30,7 @@ def released(number):
         or any(lo<=number<=hi and os.getenv(flag)=="1" for (lo,hi),flag in EXTRA_FLAGS.items()))
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "2addb3bb9b28dc2250c4d3ea5e5a4af2c576ce9a"
+SOURCE_BLOB = "1b4a8b0d93c0b15b3dd783ca4294baa8e231faf6"
 MAPPING_BLOB = "f0fdd0cbec90ee8ce90750e447946037c78eedeb"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -43,7 +43,7 @@ def read_locked(name, digest):
 @lru_cache(maxsize=1)
 def inventory():
     batches = [read_locked("kp2027_pendidikan_moral_y1_rph_batch01_20261202.json", SOURCE_BLOB),
-               read_locked("kp2027_pendidikan_moral_y1_rph_batch02_20261202.json", "d12df3fa47ebedb2217e2f19edc2e952892f23c8"),
+               read_locked("kp2027_pendidikan_moral_y1_rph_batch02_20261202.json", "ef772532219b4716998757a266cd791e08e2d745"),
                read_locked("kp2027_pendidikan_moral_y1_rph_batch03_20261202.json", "457c6869318f0bb82974e0bdbc600586d244a184"),
                read_locked("kp2027_pendidikan_moral_y1_rph_batch04_20261203.json", "ce71aa918295c8f71f08a6cefffe71cb38ec0e98")]
     mapping = read_locked("kp2027_rpt_t1_pendidikan_moral_20261130.json", MAPPING_BLOB)
