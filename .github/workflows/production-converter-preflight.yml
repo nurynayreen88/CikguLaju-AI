@@ -9,6 +9,7 @@ on:
       - 'tools/run_web_production.py'
       - 'web/production_converter_preflight.py'
       - 'tests/test_production_converter_preflight.py'
+      - 'web/kp2027_*_y1_rph_web.py'
       - '.github/workflows/production-converter-preflight.yml'
 permissions:
   contents: read
@@ -20,5 +21,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m py_compile tools/run_web_production.py web/production_converter_preflight.py
+      - run: python -m py_compile tools/run_web_production.py web/production_converter_preflight.py web/kp2027_{pi,arabic,moral,english}_y1_rph_web.py
       - run: python -m unittest discover -s tests -p test_production_converter_preflight.py
