@@ -11,6 +11,8 @@ on:
       - 'web/universal_math_rph.py'
       - 'web/unified_rph_web.py'
       - 'tools/release_universal_math_year.py'
+      - 'tools/stage_upper_math_5p_drive.py'
+      - 'tests/test_stage_upper_math_5p_drive.py'
       - 'config/universal_material_registry_seed.json'
       - '.github/workflows/universal-material-import.yml'
   push:
@@ -27,5 +29,7 @@ jobs:
           python-version: '3.11'
       - run: python -m unittest discover -s tests -p test_universal_material_import.py -v
 
-      - run: pip install python-docx
+      - run: pip install python-docx pymupdf
       - run: python -m unittest discover -s tests -p test_universal_math_rph.py -v
+
+      - run: python -m unittest discover -s tests -p test_stage_upper_math_5p_drive.py -v
