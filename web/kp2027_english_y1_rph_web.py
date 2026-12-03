@@ -17,10 +17,15 @@ from web import rpt_word_master_remote
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_ENABLED"
 BATCH02_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH02_ENABLED"
 BATCH03_FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH03_ENABLED"
-APPROVED = frozenset(range(1, 21))
+APPROVED = frozenset(range(1, 152))
+EXTRA_RANGES = ((21,32),(33,48),(49,64),(65,84),(85,104),(105,128),(129,146),(147,151))
+EXTRA_FLAGS = {span:f"CIKGULAJU_KP2027_ENGLISH_Y1_RPH_BATCH{i:02d}_ENABLED" for i,span in enumerate(EXTRA_RANGES,4)}
 
 def released(number):
-    return number in APPROVED and (number <= 4 or (5 <= number <= 8 and os.getenv(BATCH02_FLAG) == "1") or (9 <= number <= 20 and os.getenv(BATCH03_FLAG) == "1"))
+    return type(number) is int and number in APPROVED and (
+        number <= 4 or (5 <= number <= 8 and os.getenv(BATCH02_FLAG) == "1")
+        or (9 <= number <= 20 and os.getenv(BATCH03_FLAG) == "1")
+        or any(lo<=number<=hi and os.getenv(flag)=="1" for (lo,hi),flag in EXTRA_FLAGS.items()))
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
 SOURCE_BLOB = "3bb4605ba20150aafd5f920d9b5c7534ac685454"
 MAPPING_BLOB = "d1f249afcbea90febbbf17fe398bac27e115e111"
@@ -39,7 +44,22 @@ def inventory():
     mapping = read_locked("kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json", MAPPING_BLOB)
     if data["ready"] is not False or len(data["records"]) != 8 or extra["ready"] is not False or len(extra["records"]) != 12:
         raise ValueError("Candidate source changed")
-    candidates = data["records"] + extra["records"]
+    sources = [
+        read_locked("kp2027_english_sk_y1_rph_batch03_20261202.json", "a6d45508c048bc0ac54bd340a5e19547b0ff1c91"),
+        read_locked("kp2027_english_sk_y1_rph_batch04_20261202.json", "2a4da466dae608981962b2406e2809cec4ca4e94"),
+        read_locked("kp2027_english_sk_y1_rph_batch05_20261202.json", "8c08300485bd030af3b43b7474a7b15c98adcee1"),
+        read_locked("kp2027_english_sk_y1_rph_batch06_20261202.json", "f9807df19bdf8d2e750582c9e4ac95b09aaba8d6"),
+        read_locked("kp2027_english_sk_y1_rph_batch07_20261202.json", "dc8619bd6a28a22acf9b12f45f78272e2a637d09"),
+        read_locked("kp2027_english_sk_y1_rph_batch08_20261202.json", "7d51fbee5730e707d4f0210a67ba12fb076a02eb"),
+        read_locked("kp2027_english_sk_y1_rph_batch09_20261202.json", "b72163d32e5d4de13000938d282d37c36249798f"),
+    ]
+    if any(b["ready"] is not False or len(b["records"])!=expected for b,expected in zip(sources,(12,16,16,20,20,24,23))):
+        raise ValueError("Candidate source changed")
+    candidates = data["records"] + extra["records"] + [r for b in sources for r in b["records"]]
+    sequences = {g:[sp for week in mapping["calendar"][g] for sp in week["standards"]] for g in ("A","B")}
+    if len(sequences["A"])!=151 or len(sequences["B"])!=150 or sequences["A"][:146]!=sequences["B"][:146]:
+        raise ValueError("Common RPT sequence mismatch")
+    # Owner-approved single largest bank for all school calendars; preserve B source for audit.
     records = {}
     for n in sorted(APPROVED):
         row = candidates[n-1]
@@ -50,12 +70,12 @@ def inventory():
                 or row["learning_standard"]["text"] != s["statement"]
                 or row["content_standard"]["text"] != s["content_topic"]
                 or row["content_standard"]["code"] != s["content_topic_code"]
-                or any(mapping["calendar"][g][(n-1)//4]["standards"][(n-1)%4] != sp for g in ("A","B"))):
+                or sequences["A"][n-1] != sp):
             raise ValueError("Pilot source mismatch")
         records[n] = row
     return records
 
-def render_pair(number, fields):
+def render_pair(number, fields, *, converter_timeout=22):
     from tools.build_kp2027_english_y1_rph_candidates import render_word, normalized
     import fitz
     if type(number) is not int or number not in APPROVED:
@@ -67,7 +87,7 @@ def render_pair(number, fields):
     target = BytesIO()
     render_word(row, target, teacher)
     word = target.getvalue()
-    pdf = rpt_word_master_remote.convert(word,1)
+    pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
         if len(d)!=1 or abs(page.rect.width-595.28)>2 or abs(page.rect.height-841.89)>2:
@@ -86,11 +106,11 @@ def check_production():
     import logging
     log=logging.getLogger("gunicorn.error")
     try:
-        rpt_word_master_remote.warmup()
+        rpt_word_master_remote.warmup(timeout=90)
         for n in sorted(APPROVED):
-            render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."})
+            render_pair(n,{"teacher_class":"1 QA","teacher_date":"2027-01-04","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"25","reflection_mode":"manual","reflection":"Synthetic QA reflection."}, converter_timeout=60)
             log.info("KP2027_ENGLISH_Y1_PILOT_PASS %03d",n)
-        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 20 samples; synthetic only")
+        log.info("KP2027_ENGLISH_Y1_PILOT_VERIFIED 151 samples; synthetic only")
     except Exception as exc:
         log.warning("KP2027_ENGLISH_Y1_PILOT_PENDING %s",type(exc).__name__)
 
