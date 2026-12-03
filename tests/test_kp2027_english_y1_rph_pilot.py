@@ -16,9 +16,9 @@ class EnglishPilot(unittest.TestCase):
         self.account={"authenticated":True,"telegram_user_id":42,"free_remaining":2}
 
     def test_locked_scope(self):
-        self.assertEqual(set(en.inventory()),set(range(1,147)))
+        self.assertEqual(set(en.inventory()),set(range(1,152)))
         self.assertEqual([en.inventory()[i]["learning_standard"]["code"] for i in range(1,5)],["1.1.1","2.1.1","3.1.1","4.1.1"])
-        with self.assertRaises(ValueError):en.render_pair(147,{})
+        with self.assertRaises(ValueError):en.render_pair(152,{})
 
     def test_default_off(self):
         with patch.dict(os.environ,{en.FLAG:"0"}),patch.object(en,"render_pair") as render,patch.object(en,"authorize_rendered_document") as debit:
@@ -69,12 +69,18 @@ class EnglishPilot(unittest.TestCase):
         for (lo,hi),flag in en.EXTRA_FLAGS.items():
             with patch.dict(os.environ,{**{f:"0" for f in en.EXTRA_FLAGS.values()},en.BATCH02_FLAG:"0",en.BATCH03_FLAG:"0",flag:"1"}):
                 self.assertEqual([n for n in sorted(en.APPROVED) if en.released(n)],list(range(1,5))+list(range(lo,hi+1)))
-                self.assertFalse(en.released(147))
+                self.assertFalse(en.released(152))
                 self.assertFalse(en.released(True))
 
-    def test_shared_sequence_only(self):
+    def test_largest_common_sequence_and_tail_gate(self):
         mapping=en.read_locked("kp2027_rpt_t1_bahasa_inggeris_sk_20261130.json",en.MAPPING_BLOB)
         for group in ("A","B"):
             seq=[sp for row in mapping["calendar"][group] for sp in row["standards"]]
             self.assertEqual([en.inventory()[n]["learning_standard"]["code"] for n in range(1,147)],seq[:146])
-        self.assertFalse(en.released(151))
+        seq=[sp for row in mapping["calendar"]["A"] for sp in row["standards"]]
+        self.assertEqual([en.inventory()[n]["learning_standard"]["code"] for n in range(1,152)],seq)
+        with patch.dict(os.environ,{**{f:"0" for f in en.EXTRA_FLAGS.values()},en.BATCH02_FLAG:"0",en.BATCH03_FLAG:"0"}):
+            self.assertFalse(en.released(151))
+            with patch.dict(os.environ,{en.EXTRA_FLAGS[(147,151)]:"1"}):
+                self.assertTrue(en.released(151))
+                self.assertFalse(en.released(146))
