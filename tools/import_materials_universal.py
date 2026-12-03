@@ -56,7 +56,7 @@ class PrivateStorage:
             self.headers["Authorization"] = "Bearer " + secret
         self.opener = build_opener(NoRedirect())
         bucket = json.loads(self.request("/storage/v1/bucket/" + BUCKET))
-        if bucket.get("public") is not False:
+        if bucket.get("id") != BUCKET or bucket.get("public") is not False:
             raise ValueError("Private bucket required")
 
     def request(self, path, method="GET", data=None, mime=None, limit=MAX_SIZE):
@@ -75,8 +75,10 @@ class PrivateStorage:
         try:
             existing = self.request(read_path, limit=len(raw))
         except HTTPError as exc:
-            if exc.code != 404:
+            if exc.code not in (400, 404):
                 raise
+            # Storage may report missing objects as 400; POST is create-only,
+            # and exact authenticated readback remains mandatory.
         else:
             if existing != raw:
                 raise ValueError("Existing immutable object mismatch")
