@@ -60,7 +60,7 @@ def inventory():
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch21_20261203.json", "1c6d32ad07b52bf229c25269d82b552e2fc1cda2"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch22_20261203.json", "328242614a85701f7eb984413c9138299c3ecff7"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch23_20261203.json", "a35f7cde7584e092526fbc69c6c3f637c00ff873"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch24_20261203.json", "03add488ca7682f1e4484d2cdccdb1fc087926b1"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch24_20261203.json", "afa934fdac40e6b35e8848a568b917da76b7cec8"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch25_20261203.json", "922c38a741bf0ee03a5272f1675ec3a00490b0dc"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch26_20261203.json", "6b87a286483160f68ab7374a135104b68a919c29"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch27_20261203.json", "eae58bb8c04a27682621db44936f8a513767a576"),
