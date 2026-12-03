@@ -7,10 +7,14 @@ on:
       - 'tools/import_materials_zip.py'
       - 'web/universal_material_catalog*.py'
       - 'tests/test_universal_material_import.py'
+      - 'tests/test_universal_math_rph.py'
+      - 'web/universal_math_rph.py'
+      - 'web/unified_rph_web.py'
+      - 'tools/release_universal_math_year.py'
       - 'config/universal_material_registry_seed.json'
       - '.github/workflows/universal-material-import.yml'
   push:
-    branches: [feature/universal-material-import-20261203]
+    branches: [feature/universal-material-import-20261203, feature/universal-math-delivery-20261203]
 permissions:
   contents: read
 jobs:
@@ -22,3 +26,6 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m unittest discover -s tests -p test_universal_material_import.py -v
+
+      - run: pip install python-docx
+      - run: python -m unittest discover -s tests -p test_universal_math_rph.py -v
