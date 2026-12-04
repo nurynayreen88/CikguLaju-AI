@@ -12,6 +12,13 @@ from flask import Blueprint, jsonify, request, send_file
 from web import kp2027_bm_rpt_aligned as bm
 from web import kp2027_bm_5p_release as release
 
+# Ordinary thematic bank is a separately reviewed opt-in; legacy and 5P stay intact.
+THEME_FLAG = "CIKGULAJU_KP2027_BM_THEME_V1_ENABLED"
+THEME_BANK = "bm-theme-v1"
+
+def thematic_enabled():
+    return os.environ.get(THEME_FLAG) == "1"
+
 
 def five_p_enabled():
     return any(release.released_groups().values())
@@ -56,6 +63,17 @@ def create_blueprint():
         if denied is not None:return denied
         if not bm.ready():
             return error("Sumber RPH Bahasa Melayu SK masih dalam semakan.",503,"BM_SOURCE_UNAVAILABLE")
+        if thematic_enabled() and request.args.get("bank") != "legacy":
+            try:
+                from web import kp2027_bm_theme_candidate_20261204 as candidate
+                items=candidate.candidate_catalogue()
+            except (bm.Unavailable,OSError,ValueError,TypeError,KeyError,ImportError):
+                return error("Katalog tema Bahasa Melayu belum tersedia.",503,"BM_THEME_UNAVAILABLE")
+            return jsonify({"groups":{"A":[x["no"] for x in items],"B":[]},"items":{"A":items,"B":[]},
+                            "source":"kp2027-bm-theme-v1","catalog_mode":THEME_BANK,
+                            "academic_status":"SEMAKAN PELAKSANAAN","rph_variants":["lengkap"],
+                            "legacy_five_p_available":bool(release.released_groups().get("A",[])),
+                            "five_p_groups":{"A":[],"B":[]}})
         records=bm.approved_source()
         released_groups=release.released_groups()
         five_p_groups={"A":released_groups.get("A",[]),"B":[]}
@@ -81,18 +99,25 @@ def create_blueprint():
             return error("Maklumat RPH tidak sah.",400,"INVALID_REQUEST")
         payload=request.get_json(silent=True)
         if (not isinstance(payload,dict) or not {"group","lesson","format"}.issubset(payload)
-                or set(payload)-{"group","lesson","format","rph_variant"}-EXTRA_FIELDS):
+                or set(payload)-{"group","lesson","format","rph_variant","bank"}-EXTRA_FIELDS):
             return error("Pilihan PdP atau maklumat RPH tidak lengkap.",400,"INVALID_SELECTION")
         group,number,fmt=payload["group"],payload["lesson"],payload["format"]
         # Archived B IDs may refer to different lesson content; refresh the common bank.
         if group!="A":
             return error("Sila pilih semula PdP daripada bank tunggal.",404,"LESSON_NOT_AVAILABLE")
         variant=payload.get("rph_variant","lengkap")
+        bank=payload.get("bank","legacy")
+        if bank not in ("legacy",THEME_BANK) or (bank==THEME_BANK and (not thematic_enabled() or variant!="lengkap")):
+            return error("Bank RPH ini belum tersedia.",404,"RPH_BANK_UNAVAILABLE")
         if variant not in ("lengkap","5p") or (variant=="5p" and not release.is_released(group,number)):
             return error("Pilihan format RPH belum tersedia.",404,"RPH_VARIANT_UNAVAILABLE")
         try:
             if fmt not in bm.FMTS:raise bm.Unavailable("Format tidak sah")
-            bm.lesson(group,number)
+            if bank==THEME_BANK:
+                from web import kp2027_bm_theme_candidate_20261204 as candidate
+                thematic_record=candidate.candidate_lesson(number)
+            else:
+                bm.lesson(group,number)
         except (bm.Unavailable,TypeError,ValueError):
             return error("PdP yang dipilih belum tersedia.",404,"LESSON_NOT_AVAILABLE")
         config,account,denied=account_for_request()
@@ -109,6 +134,11 @@ def create_blueprint():
             if variant=="5p":
                 from web import kp2027_bm_5p
                 output=kp2027_bm_5p.render(group,number,fmt,fields,reviewed=True)
+            elif bank==THEME_BANK:
+                from web.kp2027_pilot_teacher_fields import parse_teacher_fields
+                valid=parse_teacher_fields(fields)
+                output=bm._docx(thematic_record,valid) if fmt=="word" else bm._pdf(thematic_record,valid)
+                if not 2000<=len(output)<=200000:raise bm.Unavailable("Saiz RPH tidak sah")
             else:
                 output=bm.render(group,number,fmt,fields)
         except TeacherFieldError as exc:
@@ -133,6 +163,7 @@ def create_blueprint():
         resp.headers["X-RPH-Curriculum"]="KP2027-Year1-BM-SK"
         resp.headers["X-RPH-QA-Status"]="SEMAKAN-PELAKSANAAN"
         resp.headers["X-RPH-Variant"]=variant
+        resp.headers["X-RPH-Bank"]=bank
         if trial_remaining is not None:
             resp.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
         return resp

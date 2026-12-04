@@ -1,0 +1,994 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_blob": "da4baead5f0e2f95f62b9e65e931a6d7baefba22",
+  "source_path": "web/kp2027_bm_rph_rpt_aligned_20261122.json",
+  "scope": "Common bank A PdP 34–67; original record unchanged. Theme context authored; not textbook quotations. Academic, RPT and print checks outstanding.",
+  "records": [
+    {
+      "pdp": 34,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "sk_code": "1.2",
+      "sk": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+      "sp_code": "1.2.1",
+      "sp": "Mendengar untuk memberikan respons terhadap ujaran yang disampaikan secara sopan.",
+      "week": "M12",
+      "stage": "Bimbingan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Jiran membantu",
+        "objective": "Pada akhir PdP, murid memberi sekurang-kurangnya dua respons sesuai dan sopan daripada tiga ujaran.",
+        "induction": "Guru memberikan satu ujaran sopan dan murid memilih respons.",
+        "activities": [
+          "Guru memperdengarkan tiga ujaran: Tolong angkat buku. / Mari susun kerusi. / Terima kasih kerana membantu. Guru memodelkan respons yang sesuai.",
+          "Murid berlatih mendengar dan memberi respons lisan atau bukan lisan dalam pasangan.",
+          "Murid mendengar tiga ujaran dalam urutan baharu dan memberi respons sesuai secara individu."
+        ],
+        "criteria": "Murid memberi sekurang-kurangnya dua respons sesuai dan sopan daripada tiga ujaran.",
+        "pbd": "Guru: Catat ketepatan tiga respons individu sebelum maklum balas.",
+        "material": "Kad tiga situasi, rakaman atau ujaran guru.",
+        "remedial": "Sediakan dua pilihan respons bagi setiap ujaran.",
+        "extension": "Jelaskan sebab satu respons lebih sesuai.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 35,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.2",
+      "sk": "Bertutur dan memberikan respons terhadap maklumat yang disaring secara berhemah.",
+      "sp_code": "2.2.1",
+      "sp": "Menyebut dan menggunakan ujaran secara sopan mengikut situasi di rumah dan di sekolah.",
+      "week": "M12",
+      "stage": "Respon & sebutan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Salam di rumah dan sekolah",
+        "objective": "Pada akhir PdP, murid menggunakan ujaran sopan yang sesuai dalam kedua-dua situasi.",
+        "induction": "Guru menunjukkan dua gambar situasi rumah dan sekolah.",
+        "activities": [
+          "Guru memodelkan ujaran sopan: Boleh saya bantu, ibu? / Cikgu, boleh saya masuk? / Terima kasih.",
+          "Murid berlatih dialog rumah dan sekolah secara berpasangan.",
+          "Murid menggunakan ujaran sopan dalam dua lakonan individu, satu situasi rumah dan satu sekolah."
+        ],
+        "criteria": "Murid menggunakan ujaran sopan yang sesuai dalam kedua-dua situasi.",
+        "pbd": "Guru: Tandakan kesesuaian ujaran dalam dua situasi individu.",
+        "material": "Kad gambar rumah dan sekolah, dialog pendek.",
+        "remedial": "Gunakan kad ayat permulaan.",
+        "extension": "Tambah satu sebab atau penghargaan pada dialog.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 36,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.1",
+      "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
+      "week": "M12",
+      "stage": "Bacaan berpandu",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Di perpustakaan",
+        "objective": "Pada akhir PdP, murid membaca tiga ayat dengan intonasi sesuai dan menyatakan satu konteks tepat.",
+        "induction": "Guru membaca satu ayat tanya dan satu ayat penyata.",
+        "activities": [
+          "Guru memodelkan sebutan dan intonasi dialog: Di mana buku ini? / Buku itu di rak. / Mari baca bersama.",
+          "Murid membaca ayat secara berpasangan mengikut tanda baca serta membincangkan konteks.",
+          "Murid membaca tiga ayat secara individu dan menyatakan maksud satu ujaran."
+        ],
+        "criteria": "Murid membaca tiga ayat dengan intonasi sesuai dan menyatakan satu konteks tepat.",
+        "pbd": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
+        "material": "Kad tiga ayat dialog bertanda baca.",
+        "remedial": "Tandakan tempat berhenti dan contoh intonasi.",
+        "extension": "Baca dialog tambahan dengan intonasi watak yang sesuai.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 37,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "sk_code": "4.2",
+      "sk": "Membina dan menulis ayat yang bermakna.",
+      "sp_code": "4.2.1",
+      "sp": "Menggabungkan dan membentuk suku kata, perkataan dan frasa.",
+      "week": "M12",
+      "stage": "Latihan menulis",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Barang komuniti",
+        "objective": "Pada akhir PdP, murid dapat membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna.",
+        "induction": "Guru menunjukkan dua kad suku kata dan murid cuba membentuk perkataan.",
+        "activities": [
+          "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: b+u=bu, k+u=ku; bu+ku, me+ja, bo+la; buku jiran, meja kelas, bola rakan",
+          "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+          "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
+        ],
+        "criteria": "Murid membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna.",
+        "pbd": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
+        "material": "Kad suku kata, kad gambar, kad frasa dan buku tulis.",
+        "remedial": "Berikan dua pilihan kad untuk setiap gabungan.",
+        "extension": "Bina satu frasa tambahan menggunakan perkataan yang dibentuk.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 38,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.2",
+      "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
+      "week": "M12",
+      "stage": "Aplikasi membaca",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Gotong-royong",
+        "objective": "Pada akhir PdP, murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat.",
+        "induction": "Guru menunjukkan ilustrasi dan murid menjangka isi petikan.",
+        "activities": [
+          "Guru membimbing murid membaca petikan: Ali menyapu halaman. Mei menyusun kerusi. Ravi mengutip kertas.",
+          "Murid mencari kata kunci dan menjawab soalan berpandu tentang siapa melakukan sesuatu.",
+          "Murid membaca petikan secara individu dan menjawab dua soalan maklumat tanpa jawapan awal."
+        ],
+        "criteria": "Murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat.",
+        "pbd": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
+        "material": "Petikan pendek bergambar, dua kad soalan.",
+        "remedial": "Gunakan dua ayat pendek dan bimbing kata kunci.",
+        "extension": "Ringkaskan petikan dengan satu ayat sendiri.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 39,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.2",
+      "sk": "Bertutur dan memberikan respons terhadap maklumat yang disaring secara berhemah.",
+      "sp_code": "2.2.2",
+      "sp": "Menyebut dan menggunakan ujaran secara sopan berdasarkan konteks.",
+      "week": "M12",
+      "stage": "Komunikasi & PBD",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Berbual dengan jiran",
+        "objective": "Pada akhir PdP, murid menggunakan dua ujaran sopan yang sesuai dengan konteks.",
+        "induction": "Guru menunjukkan satu situasi dan meminta murid memilih ujaran sopan.",
+        "activities": [
+          "Guru memodelkan ujaran sopan bagi konteks berikut: meminta izin masuk; meminta bantuan membawa buku; mengucapkan terima kasih.",
+          "Murid berlatih memilih dan menggunakan ujaran yang sesuai dengan pendengar dan situasi.",
+          "Murid melakonkan dua daripada tiga situasi secara individu bersama guru atau rakan."
+        ],
+        "criteria": "Murid menggunakan dua ujaran sopan yang sesuai dengan konteks.",
+        "pbd": "Guru: Tandakan dua ujaran individu mengikut kesopanan dan kesesuaian.",
+        "material": "Kad tiga situasi, kad dialog.",
+        "remedial": "Sediakan dua pilihan ayat setiap konteks.",
+        "extension": "Ubah ujaran apabila pendengar atau situasi berubah.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 40,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "sk_code": "1.2",
+      "sk": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+      "sp_code": "1.2.2",
+      "sp": "Mendengar untuk memberikan respons terhadap ucapan yang sopan mengikut situasi; i. ucapan selamat ii. ucapan penghargaan iii. permohonan maaf",
+      "week": "M13",
+      "stage": "Bimbingan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Ucapan kepada jiran",
+        "objective": "Pada akhir PdP, murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan.",
+        "induction": "Guru memberi satu ucapan dan murid memilih respons sesuai.",
+        "activities": [
+          "Guru memperdengarkan tiga jenis ucapan: Selamat pagi. / Terima kasih atas bantuan. / Maaf kerana terlanggar. Guru menunjukkan respons yang sopan.",
+          "Murid mendengar ucapan dan melatih respons bagi selamat, penghargaan dan permohonan maaf.",
+          "Murid mendengar ketiga-tiga ucapan dalam urutan baharu serta memberi respons secara individu."
+        ],
+        "criteria": "Murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan.",
+        "pbd": "Guru: Tandakan tiga respons individu sebelum pembetulan.",
+        "material": "Kad situasi ucapan, kad pilihan respons.",
+        "remedial": "Ulang ucapan dan beri dua pilihan respons.",
+        "extension": "Cipta respons lain yang sama sopan bagi satu situasi.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 41,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.2",
+      "sk": "Bertutur dan memberikan respons terhadap maklumat yang disaring secara berhemah.",
+      "sp_code": "2.2.2",
+      "sp": "Menyebut dan menggunakan ujaran secara sopan berdasarkan konteks.",
+      "week": "M13",
+      "stage": "Respon & sebutan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Di pusat komuniti",
+        "objective": "Pada akhir PdP, murid menggunakan dua ujaran sopan yang sesuai dengan konteks.",
+        "induction": "Guru menunjukkan satu situasi dan meminta murid memilih ujaran sopan.",
+        "activities": [
+          "Guru memodelkan ujaran sopan bagi konteks berikut: meminta izin menggunakan meja; meminta bantuan mencari buku; berterima kasih.",
+          "Murid berlatih memilih dan menggunakan ujaran yang sesuai dengan pendengar dan situasi.",
+          "Murid melakonkan dua daripada tiga situasi secara individu bersama guru atau rakan."
+        ],
+        "criteria": "Murid menggunakan dua ujaran sopan yang sesuai dengan konteks.",
+        "pbd": "Guru: Tandakan dua ujaran individu mengikut kesopanan dan kesesuaian.",
+        "material": "Kad tiga situasi, kad dialog.",
+        "remedial": "Sediakan dua pilihan ayat setiap konteks.",
+        "extension": "Ubah ujaran apabila pendengar atau situasi berubah.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 42,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.2",
+      "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
+      "week": "M13",
+      "stage": "Bacaan berpandu",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Perpustakaan komuniti",
+        "objective": "Pada akhir PdP, murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat.",
+        "induction": "Guru menunjukkan ilustrasi dan murid menjangka isi petikan.",
+        "activities": [
+          "Guru membimbing murid membaca petikan: Pustakawan menyusun buku. Siti membaca cerita. Amin memulangkan buku.",
+          "Murid mencari kata kunci dan menjawab soalan berpandu tentang siapa melakukan sesuatu.",
+          "Murid membaca petikan secara individu dan menjawab dua soalan maklumat tanpa jawapan awal."
+        ],
+        "criteria": "Murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat.",
+        "pbd": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
+        "material": "Petikan pendek bergambar, dua kad soalan.",
+        "remedial": "Gunakan dua ayat pendek dan bimbing kata kunci.",
+        "extension": "Ringkaskan petikan dengan satu ayat sendiri.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 43,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "sk_code": "4.2",
+      "sk": "Membina dan menulis ayat yang bermakna.",
+      "sp_code": "4.2.2",
+      "sp": "Membina dan menulis ayat dengan binaan ayat yang betul.",
+      "week": "M13",
+      "stage": "Latihan menulis",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Menolong rakan",
+        "objective": "Pada akhir PdP, murid menulis sekurang-kurangnya dua ayat mudah dengan binaan yang betul.",
+        "induction": "Guru menunjukkan gambar dan satu ayat mudah.",
+        "activities": [
+          "Guru memodelkan binaan ayat yang betul menggunakan contoh Ali membantu Mei. / Ravi menyusun kerusi.",
+          "Murid menyusun kad perkataan menjadi dua ayat yang lengkap serta menyemak huruf besar dan tanda noktah.",
+          "Murid membina dan menulis dua ayat mudah secara individu berdasarkan gambar atau kata kunci."
+        ],
+        "criteria": "Murid menulis sekurang-kurangnya dua ayat mudah dengan binaan yang betul.",
+        "pbd": "Guru: Semak dua ayat individu dari segi binaan ayat.",
+        "material": "Kad gambar, kad perkataan dan buku tulis.",
+        "remedial": "Sediakan rangka ayat dengan satu ruang kosong.",
+        "extension": "Bina satu ayat baharu berdasarkan gambar lain.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 44,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.3",
+      "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
+      "week": "M13",
+      "stage": "Aplikasi membaca",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Nota jiran",
+        "objective": "Pada akhir PdP, murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "induction": "Guru menunjukkan satu pesanan bertulis dan bertanya maksudnya.",
+        "activities": [
+          "Guru membimbing bacaan tiga pesanan: Tolong tutup pagar. / Mari kita kemas halaman. / Terima kasih atas bantuan.",
+          "Murid membaca pesanan secara berpasangan dan memilih respons yang relevan serta sopan.",
+          "Murid membaca tiga kad secara individu dan memberi respons kepada setiap pesanan tanpa jawapan awal."
+        ],
+        "criteria": "Murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
+        "material": "Tiga kad pesanan bertulis dan kad respons.",
+        "remedial": "Pendekkan pesanan dan beri dua pilihan respons.",
+        "extension": "Bina satu respons sopan lain berdasarkan pesanan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 45,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.3",
+      "sk": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+      "sp_code": "2.3.1",
+      "sp": "Bertutur tentang perihal diri dan keluarga dengan menggunakan perkataan, frasa dan ayat secara spontan dan sopan berdasarkan konteks.",
+      "week": "M13",
+      "stage": "Komunikasi & PBD",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Keluarga saya dan jiran",
+        "objective": "Pada akhir PdP, murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "induction": "Guru berkongsi contoh ringkas tentang diri dan keluarga.",
+        "activities": [
+          "Guru memodelkan perkataan, frasa dan ayat tentang nama panggilan diri, seorang ahli keluarga, kegiatan keluarga bersama jiran. Elakkan meminta butiran peribadi sensitif.",
+          "Murid memilih gambar atau kad pencetus dan berlatih bercerita secara sopan tentang diri serta keluarga.",
+          "Murid bertutur secara spontan daripada kad pencetus tanpa skrip penuh, menyampaikan tiga maklumat tentang diri dan keluarga."
+        ],
+        "criteria": "Murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "pbd": "Guru: Catat tiga maklumat dan kesopanan ujaran setiap murid.",
+        "material": "Kad pencetus bergambar, kad kata kunci.",
+        "remedial": "Beri kata kunci atau soalan pencetus pendek.",
+        "extension": "Tambah satu maklumat tentang kegiatan keluarga.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 46,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "sk_code": "1.2",
+      "sk": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+      "sp_code": "1.2.2",
+      "sp": "Mendengar untuk memberikan respons terhadap ucapan yang sopan mengikut situasi; i. ucapan selamat ii. ucapan penghargaan iii. permohonan maaf",
+      "week": "M14",
+      "stage": "Bimbingan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Ucapan semasa gotong-royong",
+        "objective": "Pada akhir PdP, murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan.",
+        "induction": "Guru memberi satu ucapan dan murid memilih respons sesuai.",
+        "activities": [
+          "Guru memperdengarkan tiga jenis ucapan: Selamat datang. / Terima kasih kerana menyapu. / Maaf kerana lewat. Guru menunjukkan respons yang sopan.",
+          "Murid mendengar ucapan dan melatih respons bagi selamat, penghargaan dan permohonan maaf.",
+          "Murid mendengar ketiga-tiga ucapan dalam urutan baharu serta memberi respons secara individu."
+        ],
+        "criteria": "Murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan.",
+        "pbd": "Guru: Tandakan tiga respons individu sebelum pembetulan.",
+        "material": "Kad situasi ucapan, kad pilihan respons.",
+        "remedial": "Ulang ucapan dan beri dua pilihan respons.",
+        "extension": "Cipta respons lain yang sama sopan bagi satu situasi.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 47,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.2",
+      "sk": "Bertutur dan memberikan respons terhadap maklumat yang disaring secara berhemah.",
+      "sp_code": "2.2.2",
+      "sp": "Menyebut dan menggunakan ujaran secara sopan berdasarkan konteks.",
+      "week": "M14",
+      "stage": "Respon & sebutan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Di taman permainan",
+        "objective": "Pada akhir PdP, murid menggunakan dua ujaran sopan yang sesuai dengan konteks.",
+        "induction": "Guru menunjukkan satu situasi dan meminta murid memilih ujaran sopan.",
+        "activities": [
+          "Guru memodelkan ujaran sopan bagi konteks berikut: meminta giliran; meminta izin meminjam bola; mengucapkan terima kasih.",
+          "Murid berlatih memilih dan menggunakan ujaran yang sesuai dengan pendengar dan situasi.",
+          "Murid melakonkan dua daripada tiga situasi secara individu bersama guru atau rakan."
+        ],
+        "criteria": "Murid menggunakan dua ujaran sopan yang sesuai dengan konteks.",
+        "pbd": "Guru: Tandakan dua ujaran individu mengikut kesopanan dan kesesuaian.",
+        "material": "Kad tiga situasi, kad dialog.",
+        "remedial": "Sediakan dua pilihan ayat setiap konteks.",
+        "extension": "Ubah ujaran apabila pendengar atau situasi berubah.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 48,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.2",
+      "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
+      "week": "M14",
+      "stage": "Bacaan berpandu",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Taman kejiranan",
+        "objective": "Pada akhir PdP, murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat.",
+        "induction": "Guru menunjukkan ilustrasi dan murid menjangka isi petikan.",
+        "activities": [
+          "Guru membimbing murid membaca petikan: Aina bermain buaian. Kumar mengutip sampah. Jia menyiram pokok.",
+          "Murid mencari kata kunci dan menjawab soalan berpandu tentang siapa melakukan sesuatu.",
+          "Murid membaca petikan secara individu dan menjawab dua soalan maklumat tanpa jawapan awal."
+        ],
+        "criteria": "Murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat.",
+        "pbd": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
+        "material": "Petikan pendek bergambar, dua kad soalan.",
+        "remedial": "Gunakan dua ayat pendek dan bimbing kata kunci.",
+        "extension": "Ringkaskan petikan dengan satu ayat sendiri.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 49,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "sk_code": "4.2",
+      "sk": "Membina dan menulis ayat yang bermakna.",
+      "sp_code": "4.2.2",
+      "sp": "Membina dan menulis ayat dengan binaan ayat yang betul.",
+      "week": "M14",
+      "stage": "Latihan menulis",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Aktiviti di taman",
+        "objective": "Pada akhir PdP, murid menulis sekurang-kurangnya dua ayat mudah dengan binaan yang betul.",
+        "induction": "Guru menunjukkan gambar dan satu ayat mudah.",
+        "activities": [
+          "Guru memodelkan binaan ayat yang betul menggunakan contoh Mei menyiram pokok. / Ali mengutip kertas.",
+          "Murid menyusun kad perkataan menjadi dua ayat yang lengkap serta menyemak huruf besar dan tanda noktah.",
+          "Murid membina dan menulis dua ayat mudah secara individu berdasarkan gambar atau kata kunci."
+        ],
+        "criteria": "Murid menulis sekurang-kurangnya dua ayat mudah dengan binaan yang betul.",
+        "pbd": "Guru: Semak dua ayat individu dari segi binaan ayat.",
+        "material": "Kad gambar, kad perkataan dan buku tulis.",
+        "remedial": "Sediakan rangka ayat dengan satu ruang kosong.",
+        "extension": "Bina satu ayat baharu berdasarkan gambar lain.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 50,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.3",
+      "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
+      "week": "M14",
+      "stage": "Aplikasi membaca",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Pesanan di taman",
+        "objective": "Pada akhir PdP, murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "induction": "Guru menunjukkan satu pesanan bertulis dan bertanya maksudnya.",
+        "activities": [
+          "Guru membimbing bacaan tiga pesanan: Sila tunggu giliran. / Tolong simpan bola. / Terima kasih.",
+          "Murid membaca pesanan secara berpasangan dan memilih respons yang relevan serta sopan.",
+          "Murid membaca tiga kad secara individu dan memberi respons kepada setiap pesanan tanpa jawapan awal."
+        ],
+        "criteria": "Murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
+        "material": "Tiga kad pesanan bertulis dan kad respons.",
+        "remedial": "Pendekkan pesanan dan beri dua pilihan respons.",
+        "extension": "Bina satu respons sopan lain berdasarkan pesanan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 51,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.3",
+      "sk": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+      "sp_code": "2.3.1",
+      "sp": "Bertutur tentang perihal diri dan keluarga dengan menggunakan perkataan, frasa dan ayat secara spontan dan sopan berdasarkan konteks.",
+      "week": "M14",
+      "stage": "Komunikasi & PBD",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Keluarga saya di taman",
+        "objective": "Pada akhir PdP, murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "induction": "Guru berkongsi contoh ringkas tentang diri dan keluarga.",
+        "activities": [
+          "Guru memodelkan perkataan, frasa dan ayat tentang nama panggilan diri, ahli keluarga, kegiatan bersama di taman. Elakkan meminta butiran peribadi sensitif.",
+          "Murid memilih gambar atau kad pencetus dan berlatih bercerita secara sopan tentang diri serta keluarga.",
+          "Murid bertutur secara spontan daripada kad pencetus tanpa skrip penuh, menyampaikan tiga maklumat tentang diri dan keluarga."
+        ],
+        "criteria": "Murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "pbd": "Guru: Catat tiga maklumat dan kesopanan ujaran setiap murid.",
+        "material": "Kad pencetus bergambar, kad kata kunci.",
+        "remedial": "Beri kata kunci atau soalan pencetus pendek.",
+        "extension": "Tambah satu maklumat tentang kegiatan keluarga.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 52,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "sk_code": "1.2",
+      "sk": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+      "sp_code": "1.2.3",
+      "sp": "Mendengar untuk memberikan respons terhadap arahan secara sopan mengikut situasi di rumah dan di sekolah.",
+      "week": "M15",
+      "stage": "Bimbingan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Arahan mengemas",
+        "objective": "Pada akhir PdP, murid memberi respons sopan dan melaksanakan sekurang-kurangnya dua daripada tiga arahan dengan tepat.",
+        "induction": "Guru memberi satu arahan mudah dan murid menunjukkan respons.",
+        "activities": [
+          "Guru memperdengarkan arahan: Simpan buku. / Susun kerusi. / Letak pensel di bekas. Guru menunjukkan cara memberi respons sopan.",
+          "Murid mendengar arahan rumah atau sekolah dan melaksanakannya melalui simulasi terkawal.",
+          "Murid mendengar tiga arahan secara individu dan memberi respons sopan serta melaksanakan arahan yang sesuai."
+        ],
+        "criteria": "Murid memberi respons sopan dan melaksanakan sekurang-kurangnya dua daripada tiga arahan dengan tepat.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan respons terhadap tiga arahan.",
+        "material": "Kad situasi rumah dan sekolah, objek kelas yang selamat.",
+        "remedial": "Ulang arahan pendek satu demi satu.",
+        "extension": "Dengar dan respons kepada satu arahan tambahan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 53,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.3",
+      "sk": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+      "sp_code": "2.3.1",
+      "sp": "Bertutur tentang perihal diri dan keluarga dengan menggunakan perkataan, frasa dan ayat secara spontan dan sopan berdasarkan konteks.",
+      "week": "M15",
+      "stage": "Respon & sebutan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Keluarga saya membantu komuniti",
+        "objective": "Pada akhir PdP, murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "induction": "Guru berkongsi contoh ringkas tentang diri dan keluarga.",
+        "activities": [
+          "Guru memodelkan perkataan, frasa dan ayat tentang nama panggilan, seorang ahli keluarga, cara keluarga membantu. Elakkan meminta butiran peribadi sensitif.",
+          "Murid memilih gambar atau kad pencetus dan berlatih bercerita secara sopan tentang diri serta keluarga.",
+          "Murid bertutur secara spontan daripada kad pencetus tanpa skrip penuh, menyampaikan tiga maklumat tentang diri dan keluarga."
+        ],
+        "criteria": "Murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "pbd": "Guru: Catat tiga maklumat dan kesopanan ujaran setiap murid.",
+        "material": "Kad pencetus bergambar, kad kata kunci.",
+        "remedial": "Beri kata kunci atau soalan pencetus pendek.",
+        "extension": "Tambah satu maklumat tentang kegiatan keluarga.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 54,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.3",
+      "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
+      "week": "M15",
+      "stage": "Bacaan berpandu",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Notis perpustakaan",
+        "objective": "Pada akhir PdP, murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "induction": "Guru menunjukkan satu pesanan bertulis dan bertanya maksudnya.",
+        "activities": [
+          "Guru membimbing bacaan tiga pesanan: Sila bercakap perlahan. / Pulangkan buku di kaunter. / Terima kasih.",
+          "Murid membaca pesanan secara berpasangan dan memilih respons yang relevan serta sopan.",
+          "Murid membaca tiga kad secara individu dan memberi respons kepada setiap pesanan tanpa jawapan awal."
+        ],
+        "criteria": "Murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
+        "material": "Tiga kad pesanan bertulis dan kad respons.",
+        "remedial": "Pendekkan pesanan dan beri dua pilihan respons.",
+        "extension": "Bina satu respons sopan lain berdasarkan pesanan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 55,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "sk_code": "4.1",
+      "sk": "Menulis ayat secara mekanis.",
+      "sp_code": "4.1.1",
+      "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
+      "week": "M15",
+      "stage": "Latihan menulis",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Corak hiasan dewan",
+        "objective": "Pada akhir PdP, murid menghasilkan sekurang-kurangnya dua bentuk atau corak yang jelas.",
+        "induction": "Guru menunjukkan contoh garis lurus, lengkung, bulatan dan segi empat dan murid menyebut bentuk yang dilihat.",
+        "activities": [
+          "Guru memodelkan cara melakar garis lurus, lengkung, bulatan dan segi empat mengikut arah yang sesuai.",
+          "Murid meniru garisan dan melengkapkan corak berpandu.",
+          "Murid melakar dua bentuk atau corak sendiri secara individu; guru memeriksa hasil."
+        ],
+        "criteria": "Murid menghasilkan sekurang-kurangnya dua bentuk atau corak yang jelas.",
+        "pbd": "Guru: Semak dua lakaran individu.",
+        "material": "Kertas, pensel, kad contoh bentuk dan corak.",
+        "remedial": "Sediakan garis titik-titik sebagai panduan.",
+        "extension": "Gabungkan bentuk bagi menghasilkan corak berulang.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 56,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.1",
+      "sk": "Membaca pelbagai bahan dan mendapatkan maklumat penting.",
+      "sp_code": "3.1.1",
+      "sp": "Membaca untuk mengenal, mengecam simbol dan abjad melalui lagu dan permainan bahasa.",
+      "week": "M15",
+      "stage": "Aplikasi membaca",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Simbol kemudahan awam",
+        "objective": "Pada akhir PdP, murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+        "induction": "Guru menunjukkan satu simbol dan satu abjad daripada A, B, K, simbol tandas dan simbol telefon.",
+        "activities": [
+          "Guru membimbing murid mengenal dan mengecam A, B, K, simbol tandas dan simbol telefon melalui lagu abjad dan permainan kad.",
+          "Murid mengelaskan simbol dan abjad serta memadankan kad dengan nama yang dibaca.",
+          "Murid mengenal pasti lima kad dalam urutan rawak secara individu."
+        ],
+        "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+        "pbd": "Guru: Catat respons tepat daripada lima sebelum maklum balas.",
+        "material": "Lima kad simbol dan abjad, carta lagu.",
+        "remedial": "Gunakan dua kad besar dengan perbezaan jelas.",
+        "extension": "Kelaskan simbol dan abjad serta jelaskan sebab.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 57,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.3",
+      "sk": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+      "sp_code": "2.3.2",
+      "sp": "Bercerita tentang cerita yang mengandungi nilai-nilai murni berdasarkan bahan.",
+      "week": "M15",
+      "stage": "Komunikasi & PBD",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Kisah membantu jiran",
+        "objective": "Pada akhir PdP, murid menceritakan tiga peristiwa mengikut turutan dan menyatakan satu nilai murni.",
+        "induction": "Guru menunjukkan ilustrasi cerita dan murid menjangka peristiwa.",
+        "activities": [
+          "Guru membacakan atau memaparkan cerita pendek: Aina melihat buku jatuh. Aina mengutip buku. Aina menyerahkannya kepada jiran. Nilai: tolong-menolong.",
+          "Murid menyusun tiga kad peristiwa dan mengenal pasti nilai murni bersama rakan.",
+          "Murid menceritakan tiga peristiwa mengikut urutan secara individu serta menyatakan satu nilai murni."
+        ],
+        "criteria": "Murid menceritakan tiga peristiwa mengikut turutan dan menyatakan satu nilai murni.",
+        "pbd": "Guru: Catat urutan tiga peristiwa dan nilai yang disebut oleh setiap murid.",
+        "material": "Tiga kad peristiwa cerita bergambar.",
+        "remedial": "Beri kad pertama, kedua dan terakhir sebagai panduan.",
+        "extension": "Ceritakan satu tindakan lain yang menunjukkan nilai sama.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 58,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "sk_code": "1.2",
+      "sk": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+      "sp_code": "1.2.3",
+      "sp": "Mendengar untuk memberikan respons terhadap arahan secara sopan mengikut situasi di rumah dan di sekolah.",
+      "week": "M16",
+      "stage": "Bimbingan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Arahan menjaga ruang bersama",
+        "objective": "Pada akhir PdP, murid memberi respons sopan dan melaksanakan sekurang-kurangnya dua daripada tiga arahan dengan tepat.",
+        "induction": "Guru memberi satu arahan mudah dan murid menunjukkan respons.",
+        "activities": [
+          "Guru memperdengarkan arahan: Tutup pintu. / Letak buku di rak. / Susun kerusi. Guru menunjukkan cara memberi respons sopan.",
+          "Murid mendengar arahan rumah atau sekolah dan melaksanakannya melalui simulasi terkawal.",
+          "Murid mendengar tiga arahan secara individu dan memberi respons sopan serta melaksanakan arahan yang sesuai."
+        ],
+        "criteria": "Murid memberi respons sopan dan melaksanakan sekurang-kurangnya dua daripada tiga arahan dengan tepat.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan respons terhadap tiga arahan.",
+        "material": "Kad situasi rumah dan sekolah, objek kelas yang selamat.",
+        "remedial": "Ulang arahan pendek satu demi satu.",
+        "extension": "Dengar dan respons kepada satu arahan tambahan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 59,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.3",
+      "sk": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+      "sp_code": "2.3.1",
+      "sp": "Bertutur tentang perihal diri dan keluarga dengan menggunakan perkataan, frasa dan ayat secara spontan dan sopan berdasarkan konteks.",
+      "week": "M16",
+      "stage": "Respon & sebutan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Keluarga saya berkongsi",
+        "objective": "Pada akhir PdP, murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "induction": "Guru berkongsi contoh ringkas tentang diri dan keluarga.",
+        "activities": [
+          "Guru memodelkan perkataan, frasa dan ayat tentang nama panggilan diri, seorang ahli keluarga, barang atau masa yang dikongsi dengan jiran. Elakkan meminta butiran peribadi sensitif.",
+          "Murid memilih gambar atau kad pencetus dan berlatih bercerita secara sopan tentang diri serta keluarga.",
+          "Murid bertutur secara spontan daripada kad pencetus tanpa skrip penuh, menyampaikan tiga maklumat tentang diri dan keluarga."
+        ],
+        "criteria": "Murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan.",
+        "pbd": "Guru: Catat tiga maklumat dan kesopanan ujaran setiap murid.",
+        "material": "Kad pencetus bergambar, kad kata kunci.",
+        "remedial": "Beri kata kunci atau soalan pencetus pendek.",
+        "extension": "Tambah satu maklumat tentang kegiatan keluarga.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 60,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.2",
+      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sp_code": "3.2.3",
+      "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
+      "week": "M16",
+      "stage": "Bacaan berpandu",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Pesanan kepada rakan",
+        "objective": "Pada akhir PdP, murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "induction": "Guru menunjukkan satu pesanan bertulis dan bertanya maksudnya.",
+        "activities": [
+          "Guru membimbing bacaan tiga pesanan: Tolong pinjamkan pensel. / Sila tunggu sekejap. / Terima kasih.",
+          "Murid membaca pesanan secara berpasangan dan memilih respons yang relevan serta sopan.",
+          "Murid membaca tiga kad secara individu dan memberi respons kepada setiap pesanan tanpa jawapan awal."
+        ],
+        "criteria": "Murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
+        "material": "Tiga kad pesanan bertulis dan kad respons.",
+        "remedial": "Pendekkan pesanan dan beri dua pilihan respons.",
+        "extension": "Bina satu respons sopan lain berdasarkan pesanan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 61,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "sk_code": "4.1",
+      "sk": "Menulis ayat secara mekanis.",
+      "sp_code": "4.1.1",
+      "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
+      "week": "M16",
+      "stage": "Latihan menulis",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Corak poster komuniti",
+        "objective": "Pada akhir PdP, murid menghasilkan sekurang-kurangnya dua bentuk atau corak yang jelas.",
+        "induction": "Guru menunjukkan contoh garis zigzag, segi tiga dan bulatan berulang dan murid menyebut bentuk yang dilihat.",
+        "activities": [
+          "Guru memodelkan cara melakar garis zigzag, segi tiga dan bulatan berulang mengikut arah yang sesuai.",
+          "Murid meniru garisan dan melengkapkan corak berpandu.",
+          "Murid melakar dua bentuk atau corak sendiri secara individu; guru memeriksa hasil."
+        ],
+        "criteria": "Murid menghasilkan sekurang-kurangnya dua bentuk atau corak yang jelas.",
+        "pbd": "Guru: Semak dua lakaran individu.",
+        "material": "Kertas, pensel, kad contoh bentuk dan corak.",
+        "remedial": "Sediakan garis titik-titik sebagai panduan.",
+        "extension": "Gabungkan bentuk bagi menghasilkan corak berulang.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 62,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.1",
+      "sk": "Membaca pelbagai bahan dan mendapatkan maklumat penting.",
+      "sp_code": "3.1.1",
+      "sp": "Membaca untuk mengenal, mengecam simbol dan abjad melalui lagu dan permainan bahasa.",
+      "week": "M16",
+      "stage": "Aplikasi membaca",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Simbol pusat komuniti",
+        "objective": "Pada akhir PdP, murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+        "induction": "Guru menunjukkan satu simbol dan satu abjad daripada M, R, S, simbol buku dan simbol tandas.",
+        "activities": [
+          "Guru membimbing murid mengenal dan mengecam M, R, S, simbol buku dan simbol tandas melalui lagu abjad dan permainan kad.",
+          "Murid mengelaskan simbol dan abjad serta memadankan kad dengan nama yang dibaca.",
+          "Murid mengenal pasti lima kad dalam urutan rawak secara individu."
+        ],
+        "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+        "pbd": "Guru: Catat respons tepat daripada lima sebelum maklum balas.",
+        "material": "Lima kad simbol dan abjad, carta lagu.",
+        "remedial": "Gunakan dua kad besar dengan perbezaan jelas.",
+        "extension": "Kelaskan simbol dan abjad serta jelaskan sebab.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 63,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "sk_code": "1.2",
+      "sk": "Mendengar dan memberikan respons terhadap maklumat yang disaring secara sopan.",
+      "sp_code": "1.2.4",
+      "sp": "Mendengar untuk memberikan respons terhadap pertanyaan secara sopan mengikut situasi di rumah dan di sekolah.",
+      "week": "M17",
+      "stage": "Bimbingan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Pertanyaan di rumah dan sekolah",
+        "objective": "Pada akhir PdP, murid menjawab sekurang-kurangnya dua daripada tiga pertanyaan secara relevan dan sopan.",
+        "induction": "Guru bertanya satu soalan mudah dan murid memilih respons.",
+        "activities": [
+          "Guru memperdengarkan tiga pertanyaan rumah atau sekolah: Di mana buku kamu? / Sudahkah kamu mengemas meja? / Bolehkah kamu membantu?",
+          "Murid berlatih mendengar dan menjawab pertanyaan secara relevan dan sopan dengan pasangan.",
+          "Murid mendengar tiga pertanyaan secara individu dan memberi jawapan tanpa petunjuk awal."
+        ],
+        "criteria": "Murid menjawab sekurang-kurangnya dua daripada tiga pertanyaan secara relevan dan sopan.",
+        "pbd": "Guru: Catat ketepatan dan kesopanan tiga jawapan individu.",
+        "material": "Kad situasi rumah dan sekolah, kad soalan guru.",
+        "remedial": "Ulang soalan perlahan dan beri dua pilihan kata kunci.",
+        "extension": "Jawab satu pertanyaan tambahan dengan sopan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 64,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "sk_code": "2.3",
+      "sk": "Bertutur dan menyampaikan pelbagai maklumat secara berhemah.",
+      "sp_code": "2.3.2",
+      "sp": "Bercerita tentang cerita yang mengandungi nilai-nilai murni berdasarkan bahan.",
+      "week": "M17",
+      "stage": "Respon & sebutan",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Kisah berkongsi buku",
+        "objective": "Pada akhir PdP, murid menceritakan tiga peristiwa mengikut turutan dan menyatakan satu nilai murni.",
+        "induction": "Guru menunjukkan ilustrasi cerita dan murid menjangka peristiwa.",
+        "activities": [
+          "Guru membacakan atau memaparkan cerita pendek: Ravi membawa dua buku. Mei tidak membawa buku. Ravi berkongsi buku dengan Mei. Nilai: baik hati.",
+          "Murid menyusun tiga kad peristiwa dan mengenal pasti nilai murni bersama rakan.",
+          "Murid menceritakan tiga peristiwa mengikut urutan secara individu serta menyatakan satu nilai murni."
+        ],
+        "criteria": "Murid menceritakan tiga peristiwa mengikut turutan dan menyatakan satu nilai murni.",
+        "pbd": "Guru: Catat urutan tiga peristiwa dan nilai yang disebut oleh setiap murid.",
+        "material": "Tiga kad peristiwa cerita bergambar.",
+        "remedial": "Beri kad pertama, kedua dan terakhir sebagai panduan.",
+        "extension": "Ceritakan satu tindakan lain yang menunjukkan nilai sama.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 65,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.1",
+      "sk": "Membaca pelbagai bahan dan mendapatkan maklumat penting.",
+      "sp_code": "3.1.1",
+      "sp": "Membaca untuk mengenal, mengecam simbol dan abjad melalui lagu dan permainan bahasa.",
+      "week": "M17",
+      "stage": "Bacaan berpandu",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Abjad pada papan tanda",
+        "objective": "Pada akhir PdP, murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+        "induction": "Guru menunjukkan satu simbol dan satu abjad daripada P, T, B, simbol telefon dan simbol buku.",
+        "activities": [
+          "Guru membimbing murid mengenal dan mengecam P, T, B, simbol telefon dan simbol buku melalui lagu abjad dan permainan kad.",
+          "Murid mengelaskan simbol dan abjad serta memadankan kad dengan nama yang dibaca.",
+          "Murid mengenal pasti lima kad dalam urutan rawak secara individu."
+        ],
+        "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+        "pbd": "Guru: Catat respons tepat daripada lima sebelum maklum balas.",
+        "material": "Lima kad simbol dan abjad, carta lagu.",
+        "remedial": "Gunakan dua kad besar dengan perbezaan jelas.",
+        "extension": "Kelaskan simbol dan abjad serta jelaskan sebab.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 66,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "sk_code": "4.1",
+      "sk": "Menulis ayat secara mekanis.",
+      "sp_code": "4.1.2",
+      "sp": "Membentuk dan menekap abjad dengan betulnya.",
+      "week": "M17",
+      "stage": "Latihan menulis",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Tekap abjad kemudahan awam",
+        "objective": "Pada akhir PdP, murid membentuk dan menekap tiga abjad dengan betul.",
+        "induction": "Guru membentuk satu abjad daripada P, B, T dan murid mengenali bentuknya.",
+        "activities": [
+          "Guru menunjukkan bentuk dan arah menekap abjad P, B, T dengan betul.",
+          "Murid membentuk huruf menggunakan plastisin dan menekap contoh berpandu.",
+          "Murid membentuk dan menekap ketiga-tiga abjad secara individu."
+        ],
+        "criteria": "Murid membentuk dan menekap tiga abjad dengan betul.",
+        "pbd": "Guru: Periksa tiga hasil pembentukan dan tekapan individu.",
+        "material": "Kad abjad besar, plastisin dan lembar menekap.",
+        "remedial": "Gunakan titik mula dan anak panah arah tulisan.",
+        "extension": "Tekap satu abjad tambahan tanpa garis panduan.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    },
+    {
+      "pdp": 67,
+      "theme_no": 2,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "sk_code": "3.1",
+      "sk": "Membaca pelbagai bahan dan mendapatkan maklumat penting.",
+      "sp_code": "3.1.2",
+      "sp": "Membaca suku kata dan perkataan melalui lagu dan permainan bahasa.",
+      "week": "M17",
+      "stage": "Aplikasi membaca",
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "replacement": {
+        "title": "Perkataan komuniti",
+        "objective": "Pada akhir PdP, murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat.",
+        "induction": "Guru menunjukkan dua kad gambar daripada kosa kata ji-ran, bu-ku, me-ja, ke-ru-si.",
+        "activities": [
+          "Guru membimbing bacaan ji-ran, bu-ku, me-ja, ke-ru-si melalui lagu dan permainan padanan suku kata.",
+          "Murid menyusun kad suku kata dan membaca perkataan bersama pasangan.",
+          "Murid membaca empat kad suku kata atau perkataan dalam urutan baharu secara individu."
+        ],
+        "criteria": "Murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat.",
+        "pbd": "Guru: Rekod bilangan bacaan tepat daripada empat sebelum pembetulan.",
+        "material": "Kad suku kata, gambar perkataan, carta lagu.",
+        "remedial": "Bimbing bacaan satu suku kata pada satu masa.",
+        "extension": "Baca dua perkataan tambahan daripada kad yang sesuai.",
+        "closure": "Murid menunjukkan satu hasil atau respons daripada tugasan hari ini; guru merumuskan pembelajaran dan memberikan maklum balas."
+      }
+    }
+  ]
+}
