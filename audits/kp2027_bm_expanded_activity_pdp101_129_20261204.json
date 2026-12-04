@@ -1,0 +1,907 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_path": "audits/kp2027_bm_theme04_context_a101_129_20261204.json",
+  "source_blob": "807eee912d57f72c2f3533d66b8d1ce59868512b",
+  "scope": "29 lesson-specific expanded activity drafts. Retain SK/SP, objectives, assessment and source. QA and renderer integration pending.",
+  "records": [
+    {
+      "pdp": 101,
+      "sp_code": "1.2.1",
+      "title": "Respons sopan semasa bergerak",
+      "activities": [
+        {
+          "title": "Dengar Ujaran Pergerakan Selamat",
+          "steps": [
+            "Guru memperdengarkan Sila berjalan perlahan. dan Tolong tunggu giliran.",
+            "Guru memperdengarkan Mari ikut guru.",
+            "Murid memerhati contoh respons sopan bagi setiap ujaran."
+          ]
+        },
+        {
+          "title": "Latihan Respons Pergerakan",
+          "steps": [
+            "Murid menyampaikan ujaran kepada pasangan secara bergilir.",
+            "Pasangan memberi respons lisan atau menunjukkan tindakan yang sesuai secara terkawal.",
+            "Guru membimbing murid memadankan respons dengan ujaran."
+          ]
+        },
+        {
+          "title": "Respons Tiga Ujaran",
+          "steps": [
+            "Guru memperdengarkan tiga ujaran dalam susunan baharu.",
+            "Murid memberikan respons secara individu.",
+            "Guru merekodkan bilangan respons sesuai dan sopan daripada tiga."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 102,
+      "sp_code": "2.1.3",
+      "title": "Sebut ujaran keselamatan",
+      "activities": [
+        {
+          "title": "Model Sebutan Keselamatan",
+          "steps": [
+            "Guru memperdengarkan perkataan pintu.",
+            "Guru memodelkan sebutan frasa pintu kelas.",
+            "Murid mendengar ujaran Sila tutup pintu. dengan intonasi sesuai."
+          ]
+        },
+        {
+          "title": "Ulang Ujaran Berpasangan",
+          "steps": [
+            "Murid menyebut perkataan pintu kepada pasangan.",
+            "Murid mengulang frasa dan ujaran secara bergilir.",
+            "Guru membimbing ketepatan sebutan dan intonasi."
+          ]
+        },
+        {
+          "title": "Sebutan Tiga Contoh",
+          "steps": [
+            "Guru memperdengarkan semula tiga contoh.",
+            "Murid menyebut setiap contoh secara individu.",
+            "Guru menyemak sebutan dan intonasi ketiga-tiga ujaran."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 103,
+      "sp_code": "3.2.2",
+      "title": "Baca maklumat keselamatan kelas",
+      "activities": [
+        {
+          "title": "Baca Petikan Keselamatan Kelas",
+          "steps": [
+            "Guru membimbing bacaan Aina berjalan perlahan.",
+            "Murid membaca Ravi menyusun beg. dan Mei memberitahu guru tentang lantai basah.",
+            "Guru membimbing murid mengenal pasti pelaku dan tindakan."
+          ]
+        },
+        {
+          "title": "Cari Maklumat Keselamatan",
+          "steps": [
+            "Murid mencari kata kunci bagi setiap tindakan dalam petikan.",
+            "Murid menjawab soalan berpandu tentang siapa melakukan sesuatu.",
+            "Murid menunjukkan ayat yang mengandungi jawapan."
+          ]
+        },
+        {
+          "title": "Kefahaman Bacaan Individu",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Murid menjawab dua soalan maklumat tanpa jawapan awal.",
+            "Guru menyemak ketepatan kedua-dua jawapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 104,
+      "sp_code": "4.1.1",
+      "title": "Corak kad keselamatan",
+      "activities": [
+        {
+          "title": "Model Lakaran Kad Keselamatan",
+          "steps": [
+            "Guru menunjukkan kad rekaan keselamatan.",
+            "Guru memodelkan cara melakar garis lurus dan segi tiga.",
+            "Guru menunjukkan cara melakar bulatan mengikut arah yang sesuai."
+          ]
+        },
+        {
+          "title": "Latihan Corak Kad",
+          "steps": [
+            "Murid meniru garisan dan bentuk yang ditunjukkan.",
+            "Murid melengkapkan corak berpandu pada kad.",
+            "Guru membimbing pembetulan bentuk dan arah lakaran."
+          ]
+        },
+        {
+          "title": "Lakaran Dua Bentuk Individu",
+          "steps": [
+            "Murid memilih dua bentuk atau corak.",
+            "Murid melakar kedua-duanya secara individu pada kad.",
+            "Guru menyemak kejelasan kedua-dua hasil."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 105,
+      "sp_code": "3.2.3",
+      "title": "Respons kepada pesanan keselamatan",
+      "activities": [
+        {
+          "title": "Baca Pesanan Keselamatan",
+          "steps": [
+            "Guru membimbing bacaan Sila tunggu guru.",
+            "Murid membaca Jangan berlari di koridor. dan Terima kasih.",
+            "Guru membimbing murid memahami tujuan setiap pesanan."
+          ]
+        },
+        {
+          "title": "Padanan Pesanan dan Respons",
+          "steps": [
+            "Murid membaca tiga kad secara berpasangan.",
+            "Murid memilih respons relevan dan sopan bagi setiap pesanan.",
+            "Guru membimbing semakan kesesuaian respons."
+          ]
+        },
+        {
+          "title": "Respons Bacaan Individu",
+          "steps": [
+            "Murid membaca ketiga-tiga kad secara individu.",
+            "Murid memberikan respons tanpa jawapan awal.",
+            "Guru mencatat bilangan respons relevan dan sopan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 106,
+      "sp_code": "2.2.1",
+      "title": "Ujaran sopan di rumah dan sekolah",
+      "activities": [
+        {
+          "title": "Model Ujaran Sopan Rumah dan Sekolah",
+          "steps": [
+            "Guru memodelkan Ibu, boleh saya minta bantuan?",
+            "Guru memodelkan Cikgu, lantai basah.",
+            "Murid berlatih menyebut kedua-dua ujaran dan Terima kasih."
+          ]
+        },
+        {
+          "title": "Dialog Meminta Bantuan",
+          "steps": [
+            "Murid melakonkan situasi meminta bantuan di rumah.",
+            "Murid bertukar peranan untuk situasi memaklumkan lantai basah kepada guru.",
+            "Guru membimbing penggunaan bahasa sopan mengikut pendengar."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Tempat",
+          "steps": [
+            "Murid menggunakan ujaran sopan dalam situasi rumah.",
+            "Murid menggunakan ujaran sopan dalam situasi sekolah.",
+            "Guru menyemak kesesuaian ujaran bagi kedua-dua situasi."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 107,
+      "sp_code": "1.2.2",
+      "title": "Ucapan semasa menunggu giliran",
+      "activities": [
+        {
+          "title": "Dengar Ucapan Menunggu Giliran",
+          "steps": [
+            "Guru memperdengarkan Selamat pagi. dan Terima kasih kerana menunggu.",
+            "Guru memperdengarkan Maaf kerana tersenggol.",
+            "Murid mendengar contoh balasan sopan bagi setiap ucapan."
+          ]
+        },
+        {
+          "title": "Latihan Membalas Ucapan",
+          "steps": [
+            "Murid bergilir memberikan ucapan kepada pasangan.",
+            "Pasangan membalas salam, penghargaan dan permohonan maaf.",
+            "Guru membimbing pilihan respons mengikut jenis ucapan."
+          ]
+        },
+        {
+          "title": "Respons Tiga Ucapan Individu",
+          "steps": [
+            "Guru memperdengarkan ketiga-tiga ucapan dalam susunan baharu.",
+            "Murid memberikan respons secara individu.",
+            "Guru merekodkan jumlah respons sesuai dan sopan daripada tiga."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 108,
+      "sp_code": "2.2.1",
+      "title": "Ujaran sopan meminta bantuan",
+      "activities": [
+        {
+          "title": "Model Ujaran Meminta Bantuan",
+          "steps": [
+            "Guru memodelkan Ayah, boleh bantu saya?",
+            "Guru memodelkan Cikgu, boleh saya minta bantuan?",
+            "Murid mengulang ujaran dan ucapan Terima kasih dengan sopan."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Bantuan",
+          "steps": [
+            "Murid melakonkan situasi meminta bantuan ayah di rumah.",
+            "Murid bertukar peranan untuk situasi meminta bantuan guru.",
+            "Guru membimbing intonasi dan kesopanan ujaran."
+          ]
+        },
+        {
+          "title": "Lakonan Individu Rumah dan Sekolah",
+          "steps": [
+            "Murid menggunakan ujaran sopan dalam situasi rumah.",
+            "Murid menggunakan ujaran sopan dalam situasi sekolah.",
+            "Guru menyemak kesesuaian ujaran bagi kedua-dua situasi."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 109,
+      "sp_code": "3.2.3",
+      "title": "Baca respons di koridor",
+      "activities": [
+        {
+          "title": "Baca Pesanan di Koridor",
+          "steps": [
+            "Guru membimbing bacaan Sila berjalan perlahan.",
+            "Murid membaca Tolong beri laluan. dan Terima kasih.",
+            "Guru menerangkan tujuan setiap pesanan dalam situasi koridor."
+          ]
+        },
+        {
+          "title": "Baca dan Pilih Respons",
+          "steps": [
+            "Murid membaca tiga kad bersama pasangan.",
+            "Murid memilih respons relevan dan sopan bagi setiap pesanan.",
+            "Guru membimbing murid menyemak hubungan antara pesanan dan respons."
+          ]
+        },
+        {
+          "title": "Respons Individu kepada Pesanan",
+          "steps": [
+            "Murid membaca tiga kad secara individu.",
+            "Murid memberikan respons tanpa jawapan awal.",
+            "Guru mencatat bilangan respons relevan dan sopan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 110,
+      "sp_code": "4.1.2",
+      "title": "Tekap abjad kad keselamatan",
+      "activities": [
+        {
+          "title": "Bentuk dan Arah Abjad Keselamatan",
+          "steps": [
+            "Guru menunjukkan bentuk A, B dan S.",
+            "Guru memodelkan arah menekap setiap abjad.",
+            "Murid meneliti titik mula dan arah pergerakan pensel."
+          ]
+        },
+        {
+          "title": "Latihan Bentuk dan Tekapan",
+          "steps": [
+            "Murid membentuk A, B dan S menggunakan plastisin.",
+            "Murid menekap tiga contoh abjad secara berpandu.",
+            "Guru membimbing pembetulan bentuk dan arah tekapan."
+          ]
+        },
+        {
+          "title": "Hasil Tiga Abjad Individu",
+          "steps": [
+            "Murid membentuk ketiga-tiga abjad secara individu.",
+            "Murid menekap A, B dan S mengikut arah yang betul.",
+            "Guru menyemak bentuk dan tekapan bagi setiap abjad."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 111,
+      "sp_code": "3.1.1",
+      "title": "Abjad dan simbol keselamatan",
+      "activities": [
+        {
+          "title": "Kenali Abjad dan Simbol Keselamatan",
+          "steps": [
+            "Guru memperkenalkan A, B dan S melalui lagu abjad.",
+            "Guru menunjukkan simbol telefon dan keluar melalui permainan kad.",
+            "Murid mengenal pasti kelima-lima kad."
+          ]
+        },
+        {
+          "title": "Kelaskan Kad Keselamatan",
+          "steps": [
+            "Murid mengasingkan kad abjad daripada kad simbol.",
+            "Murid memadankan setiap kad dengan nama yang dibaca.",
+            "Guru membimbing murid membezakan simbol dan abjad."
+          ]
+        },
+        {
+          "title": "Pengecaman Lima Kad Individu",
+          "steps": [
+            "Guru menunjukkan lima kad dalam susunan rawak.",
+            "Murid mengenal pasti setiap kad secara individu.",
+            "Guru merekodkan bilangan pengecaman tepat daripada lima."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 112,
+      "sp_code": "2.2.2",
+      "title": "Ujaran sopan semasa menggunakan ruang bersama",
+      "activities": [
+        {
+          "title": "Ujaran Sopan di Ruang Bersama",
+          "steps": [
+            "Guru memodelkan ujaran meminta laluan.",
+            "Guru menunjukkan cara meminta izin membuka pintu.",
+            "Murid berlatih mengucapkan terima kasih selepas diberi laluan."
+          ]
+        },
+        {
+          "title": "Dialog Menggunakan Ruang Bersama",
+          "steps": [
+            "Murid memilih satu daripada tiga konteks.",
+            "Murid berlatih dialog bersama pasangan dan bertukar peranan.",
+            "Guru membimbing pemilihan ujaran yang sesuai dengan pendengar."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Konteks",
+          "steps": [
+            "Murid memilih dua daripada tiga situasi.",
+            "Murid melakonkan kedua-duanya bersama guru atau rakan.",
+            "Guru menyemak penggunaan dua ujaran sopan yang sesuai."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 113,
+      "sp_code": "1.2.2",
+      "title": "Ucapan sopan di pintu kelas",
+      "activities": [
+        {
+          "title": "Dengar Ucapan di Pintu Kelas",
+          "steps": [
+            "Guru memperdengarkan Selamat pagi. dan Terima kasih kerana memberi laluan.",
+            "Guru memperdengarkan Maaf kerana terlanggar.",
+            "Murid mendengar contoh balasan yang sopan."
+          ]
+        },
+        {
+          "title": "Latihan Balasan Ucapan",
+          "steps": [
+            "Murid memberikan ucapan kepada pasangan secara bergilir.",
+            "Pasangan membalas salam, penghargaan atau permohonan maaf.",
+            "Guru membimbing kesesuaian respons mengikut konteks pintu kelas."
+          ]
+        },
+        {
+          "title": "Respons Tiga Ucapan Individu",
+          "steps": [
+            "Guru memperdengarkan tiga ucapan dalam urutan baharu.",
+            "Murid memberikan respons bagi setiap ucapan.",
+            "Guru merekodkan jumlah respons sesuai dan sopan daripada tiga."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 114,
+      "sp_code": "2.2.1",
+      "title": "Ujaran sopan ketika nampak bahaya",
+      "activities": [
+        {
+          "title": "Ujaran Sopan Memaklumkan Bahaya",
+          "steps": [
+            "Guru memodelkan Ibu, lantai basah.",
+            "Guru memodelkan Cikgu, boleh bantu saya?",
+            "Murid berlatih mengucapkan Terima kasih selepas menerima bantuan."
+          ]
+        },
+        {
+          "title": "Simulasi Meminta Bantuan",
+          "steps": [
+            "Murid melakonkan situasi memaklumkan lantai basah di rumah.",
+            "Murid bertukar peranan untuk meminta bantuan guru di sekolah.",
+            "Guru membimbing ujaran yang jelas dan sopan tanpa mendekati bahaya sebenar."
+          ]
+        },
+        {
+          "title": "Lakonan Individu Dua Situasi",
+          "steps": [
+            "Murid menggunakan ujaran sopan dalam situasi rumah.",
+            "Murid menggunakan ujaran sopan dalam situasi sekolah.",
+            "Guru menyemak kesesuaian ujaran dalam kedua-dua lakonan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 115,
+      "sp_code": "3.2.3",
+      "title": "Respons kepada notis kelas",
+      "activities": [
+        {
+          "title": "Baca Notis Kelas",
+          "steps": [
+            "Guru membimbing bacaan Sila susun beg.",
+            "Murid membaca Jangan tolak rakan. dan Terima kasih.",
+            "Guru membimbing murid memahami tujuan setiap notis."
+          ]
+        },
+        {
+          "title": "Padanan Notis dengan Respons",
+          "steps": [
+            "Murid membaca tiga kad notis secara berpasangan.",
+            "Murid memilih respons yang relevan dan sopan bagi setiap notis.",
+            "Guru menyemak kesesuaian respons dengan situasi kelas."
+          ]
+        },
+        {
+          "title": "Respons Bacaan Individu",
+          "steps": [
+            "Murid membaca ketiga-tiga kad secara individu.",
+            "Murid memberikan respons tanpa jawapan awal.",
+            "Guru merekodkan bilangan respons relevan dan sopan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 116,
+      "sp_code": "4.1.2",
+      "title": "Tekap abjad pada label amaran rekaan",
+      "activities": [
+        {
+          "title": "Model Tekapan Abjad Label Amaran",
+          "steps": [
+            "Guru menunjukkan bentuk K, P dan T pada kad rekaan.",
+            "Guru memodelkan arah menekap setiap abjad.",
+            "Murid meneliti titik mula dan arah tekapan."
+          ]
+        },
+        {
+          "title": "Bentuk dan Tekap Abjad",
+          "steps": [
+            "Murid membentuk K, P dan T menggunakan plastisin.",
+            "Murid menekap tiga contoh abjad secara berpandu.",
+            "Guru membimbing pembetulan bentuk serta arah tekapan."
+          ]
+        },
+        {
+          "title": "Tekapan Tiga Abjad Individu",
+          "steps": [
+            "Murid membentuk ketiga-tiga abjad secara individu.",
+            "Murid menekap K, P dan T mengikut arah yang betul.",
+            "Guru menyemak tiga hasil bentuk dan tekapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 117,
+      "sp_code": "3.1.1",
+      "title": "Abjad dan simbol di sekolah",
+      "activities": [
+        {
+          "title": "Kenali Abjad dan Simbol Sekolah",
+          "steps": [
+            "Guru memperkenalkan K, P dan T melalui lagu abjad.",
+            "Guru menunjukkan simbol pintu keluar dan telefon melalui permainan kad.",
+            "Murid mengenal pasti kelima-lima kad."
+          ]
+        },
+        {
+          "title": "Padanan Simbol dan Abjad",
+          "steps": [
+            "Murid mengelaskan kad abjad dan kad simbol.",
+            "Murid memadankan setiap kad dengan nama yang dibaca.",
+            "Guru membimbing pengecaman simbol dan abjad yang kurang tepat."
+          ]
+        },
+        {
+          "title": "Kenal Pasti Lima Kad",
+          "steps": [
+            "Guru menunjukkan kad dalam urutan rawak.",
+            "Murid mengenal pasti setiap kad secara individu.",
+            "Guru mencatat bilangan pengecaman tepat daripada lima."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 118,
+      "sp_code": "2.2.2",
+      "title": "Ujaran sopan dalam situasi selamat",
+      "activities": [
+        {
+          "title": "Model Ujaran dalam Situasi Selamat",
+          "steps": [
+            "Guru memodelkan cara meminta bantuan orang dewasa.",
+            "Guru menunjukkan ujaran meminta rakan memberikan laluan.",
+            "Murid berlatih mengucapkan terima kasih selepas dibantu."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Situasi Selamat",
+          "steps": [
+            "Murid memilih kad situasi yang disediakan.",
+            "Murid melakonkan ujaran bersama pasangan secara bergilir.",
+            "Guru membimbing pilihan ujaran mengikut pendengar dan tujuan."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Konteks Individu",
+          "steps": [
+            "Murid memilih dua daripada tiga situasi.",
+            "Murid melakonkan kedua-duanya bersama guru atau rakan.",
+            "Guru menyemak penggunaan dua ujaran sopan mengikut konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 119,
+      "sp_code": "1.2.3",
+      "title": "Arahan selamat di rumah dan sekolah",
+      "activities": [
+        {
+          "title": "Dengar Arahan Selamat",
+          "steps": [
+            "Guru memperdengarkan Simpan beg di tempatnya. dan Berjalan perlahan.",
+            "Guru memperdengarkan Tunggu guru.",
+            "Murid memerhati model respons sopan serta tindakan yang sesuai."
+          ]
+        },
+        {
+          "title": "Simulasi Arahan Rumah dan Sekolah",
+          "steps": [
+            "Murid mendengar satu arahan pada satu masa.",
+            "Murid memberikan respons sopan dan melaksanakan tindakan dalam simulasi terkawal.",
+            "Guru membimbing ketepatan tindakan."
+          ]
+        },
+        {
+          "title": "Laksanakan Tiga Arahan Individu",
+          "steps": [
+            "Guru memperdengarkan tiga arahan dalam susunan baharu.",
+            "Murid memberikan respons dan melaksanakan arahan secara individu.",
+            "Guru mencatat bilangan arahan yang dilaksanakan dengan tepat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 120,
+      "sp_code": "2.2.2",
+      "title": "Ujaran sopan menunggu bantuan",
+      "activities": [
+        {
+          "title": "Ujaran Sopan Menunggu Bantuan",
+          "steps": [
+            "Guru memodelkan ujaran meminta rakan menunggu.",
+            "Guru menunjukkan cara memanggil guru untuk mendapatkan bantuan.",
+            "Murid berlatih mengucapkan terima kasih selepas dibantu."
+          ]
+        },
+        {
+          "title": "Dialog Menunggu dan Meminta Bantuan",
+          "steps": [
+            "Murid memilih kad situasi yang bersesuaian.",
+            "Murid berlatih menggunakan ujaran bersama pasangan secara bergilir.",
+            "Guru membimbing kesesuaian ujaran mengikut pendengar."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Situasi Individu",
+          "steps": [
+            "Murid memilih dua daripada tiga situasi.",
+            "Murid melakonkan situasi bersama guru atau rakan.",
+            "Guru menyemak penggunaan dua ujaran sopan yang sesuai."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 121,
+      "sp_code": "3.1.1",
+      "title": "Simbol dan abjad laluan selamat",
+      "activities": [
+        {
+          "title": "Kenali Kad Laluan Selamat",
+          "steps": [
+            "Guru memperkenalkan J, K dan P melalui lagu abjad.",
+            "Guru menunjukkan simbol anak panah dan pintu keluar.",
+            "Murid mengecam kelima-lima kad melalui permainan bahasa."
+          ]
+        },
+        {
+          "title": "Kelaskan Kad Laluan",
+          "steps": [
+            "Murid mengasingkan abjad daripada simbol.",
+            "Murid memadankan kad dengan nama yang dibaca.",
+            "Guru membimbing murid membetulkan pengecaman simbol atau abjad."
+          ]
+        },
+        {
+          "title": "Pengecaman Lima Kad Individu",
+          "steps": [
+            "Guru menunjukkan lima kad dalam susunan rawak.",
+            "Murid mengenal pasti setiap kad secara individu.",
+            "Guru merekodkan bilangan pengecaman tepat daripada lima."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 122,
+      "sp_code": "4.1.3",
+      "title": "Salin pesanan keselamatan",
+      "activities": [
+        {
+          "title": "Model Salinan Pesanan Keselamatan",
+          "steps": [
+            "Guru memodelkan penyalinan S dan se.",
+            "Guru menunjukkan cara menyalin selamat dan laluan selamat.",
+            "Guru memodelkan ayat Saya ikut guru. dengan bentuk dan jarak sesuai."
+          ]
+        },
+        {
+          "title": "Latihan Menyalin Berpandu",
+          "steps": [
+            "Murid menyalin abjad dan suku kata.",
+            "Murid menyalin perkataan serta frasa sebelum latihan ayat.",
+            "Guru membimbing bentuk huruf, ejaan dan jarak tulisan."
+          ]
+        },
+        {
+          "title": "Salinan Lima Jenis Item",
+          "steps": [
+            "Murid menyalin kelima-lima jenis item termasuk ayat secara individu.",
+            "Murid menyemak bentuk huruf, ejaan dan jarak tulisan.",
+            "Guru menyemak kebolehbacaan setiap hasil salinan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 123,
+      "sp_code": "3.1.2",
+      "title": "Baca perkataan keselamatan",
+      "activities": [
+        {
+          "title": "Bacaan Suku Kata Keselamatan",
+          "steps": [
+            "Guru menunjukkan kad pin-tu, pa-gar, la-lu-an dan se-la-mat.",
+            "Murid membaca suku kata mengikut irama lagu.",
+            "Murid menggabungkan sebutan suku kata untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Susun Kad Perkataan Keselamatan",
+          "steps": [
+            "Murid menyusun kad suku kata menjadi perkataan.",
+            "Murid membaca perkataan kepada pasangan secara bergilir.",
+            "Guru membimbing pembetulan susunan dan sebutan."
+          ]
+        },
+        {
+          "title": "Bacaan Empat Kad Individu",
+          "steps": [
+            "Guru menyusun empat kad bacaan dalam urutan baharu.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru merekodkan bilangan bacaan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 124,
+      "sp_code": "2.3.1",
+      "title": "Keluarga saya dan keselamatan",
+      "activities": [
+        {
+          "title": "Model Cerita Keluarga dan Keselamatan",
+          "steps": [
+            "Guru memberikan contoh nama panggilan diri dan ahli keluarga yang membantu.",
+            "Guru memodelkan ayat tentang amalan selamat bersama keluarga.",
+            "Murid mengenal pasti tiga maklumat contoh tanpa memberikan butiran sensitif."
+          ]
+        },
+        {
+          "title": "Latihan Bercerita dengan Gambar",
+          "steps": [
+            "Murid memilih gambar atau kad pencetus berkaitan amalan selamat.",
+            "Murid berlatih bercerita tentang diri dan keluarga kepada pasangan secara sopan.",
+            "Guru membimbing penggunaan perkataan, frasa dan ayat yang jelas."
+          ]
+        },
+        {
+          "title": "Cerita Spontan Individu",
+          "steps": [
+            "Murid memilih kad pencetus tanpa skrip penuh.",
+            "Murid menyampaikan tiga maklumat diri dan keluarga secara spontan.",
+            "Guru menyemak bilangan maklumat dan kesopanan pertuturan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 125,
+      "sp_code": "1.2.3",
+      "title": "Arahan menjaga keselamatan",
+      "activities": [
+        {
+          "title": "Dengar Arahan Menjaga Keselamatan",
+          "steps": [
+            "Guru memperdengarkan Letak beg di rak. dan Tutup pintu perlahan.",
+            "Guru memperdengarkan Beritahu guru.",
+            "Murid memerhati contoh respons sopan dan tindakan yang sesuai."
+          ]
+        },
+        {
+          "title": "Simulasi Melaksanakan Arahan",
+          "steps": [
+            "Murid mendengar arahan secara bergilir.",
+            "Murid memberikan respons sopan dan melaksanakan tindakan dalam simulasi terkawal.",
+            "Guru membimbing ketepatan tindakan berdasarkan arahan."
+          ]
+        },
+        {
+          "title": "Semakan Tiga Arahan Individu",
+          "steps": [
+            "Guru memperdengarkan tiga arahan dalam urutan baharu.",
+            "Murid memberi respons sopan dan melaksanakan tindakan yang sesuai.",
+            "Guru merekodkan bilangan arahan yang dilaksanakan dengan tepat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 126,
+      "sp_code": "2.2.2",
+      "title": "Ujaran sopan kepada orang dewasa dipercayai",
+      "activities": [
+        {
+          "title": "Ujaran kepada Orang Dewasa Dipercayai",
+          "steps": [
+            "Guru memodelkan cara meminta bantuan guru.",
+            "Guru menunjukkan ujaran meminta izin menghubungi penjaga.",
+            "Murid berlatih mengucapkan terima kasih selepas menerima bantuan."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Meminta Bantuan",
+          "steps": [
+            "Murid memilih kad konteks yang disediakan.",
+            "Murid berlatih dialog bersama pasangan secara bergilir.",
+            "Guru membimbing penggunaan ujaran yang jelas dan sopan."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Konteks Individu",
+          "steps": [
+            "Murid memilih dua daripada tiga situasi.",
+            "Murid melakonkan situasi bersama guru atau rakan.",
+            "Guru menyemak penggunaan dua ujaran sopan yang sesuai."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 127,
+      "sp_code": "3.1.1",
+      "title": "Abjad dan simbol di laluan",
+      "activities": [
+        {
+          "title": "Kenal Abjad dan Simbol di Laluan",
+          "steps": [
+            "Guru memperkenalkan P, A dan J melalui lagu abjad.",
+            "Guru menunjukkan simbol anak panah dan pintu keluar melalui permainan kad.",
+            "Murid mengenal pasti kelima-lima kad."
+          ]
+        },
+        {
+          "title": "Pengelasan Kad Laluan",
+          "steps": [
+            "Murid mengasingkan kad abjad daripada kad simbol.",
+            "Murid memadankan setiap kad dengan nama yang dibaca.",
+            "Guru membimbing pembetulan pengecaman."
+          ]
+        },
+        {
+          "title": "Kenal Pasti Lima Kad Individu",
+          "steps": [
+            "Guru menunjukkan lima kad dalam urutan rawak.",
+            "Murid mengenal pasti setiap kad secara individu.",
+            "Guru merekodkan bilangan pengecaman tepat daripada lima."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 128,
+      "sp_code": "4.1.3",
+      "title": "Salin ayat keselamatan di rumah",
+      "activities": [
+        {
+          "title": "Model Salinan Ayat Keselamatan Rumah",
+          "steps": [
+            "Guru memodelkan penyalinan P dan pa.",
+            "Guru menunjukkan cara menyalin pagar dan pagar rumah.",
+            "Guru memodelkan ayat Pagar rumah ditutup. dengan bentuk dan jarak yang sesuai."
+          ]
+        },
+        {
+          "title": "Latihan Salinan Berpandu",
+          "steps": [
+            "Murid menyalin abjad dan suku kata.",
+            "Murid menyalin perkataan serta frasa sebelum latihan ayat.",
+            "Guru membimbing bentuk huruf, ejaan dan jarak tulisan."
+          ]
+        },
+        {
+          "title": "Salin Lima Jenis Item Individu",
+          "steps": [
+            "Murid menyalin kelima-lima jenis item termasuk ayat.",
+            "Murid menyemak bentuk huruf, ejaan dan jarak tulisan sendiri.",
+            "Guru memeriksa kebolehbacaan setiap hasil salinan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 129,
+      "sp_code": "3.1.2",
+      "title": "Baca perkataan laluan selamat",
+      "activities": [
+        {
+          "title": "Baca Suku Kata Laluan Selamat",
+          "steps": [
+            "Guru membimbing bacaan pa-gar, pin-tu, ja-lan dan to-long melalui lagu.",
+            "Murid membaca setiap suku kata mengikut contoh guru.",
+            "Murid menggabungkan sebutan untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Permainan Susun Kad Perkataan",
+          "steps": [
+            "Murid menyusun kad suku kata menjadi perkataan.",
+            "Murid membaca perkataan kepada pasangan secara bergilir.",
+            "Guru membimbing pembetulan bacaan dan susunan suku kata."
+          ]
+        },
+        {
+          "title": "Bacaan Empat Kad Individu",
+          "steps": [
+            "Guru menyusun empat kad bacaan dalam urutan baharu.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru mencatat bilangan bacaan tepat daripada empat."
+          ]
+        }
+      ]
+    }
+  ]
+}
