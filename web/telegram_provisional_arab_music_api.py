@@ -283,6 +283,37 @@ def _arab_translations():
     return result
 
 
+# Full standards remain a separate, default-off provisional option per year.
+# Candidate text is never interpreted as academic approval.
+ARAB_FULL_STANDARDS_FLAGS = {y: f"CIKGULAJU_ARAB_SK_Y{y}_FULL_STANDARDS_ENABLED" for y in (4, 5, 6)}
+
+@lru_cache(maxsize=1)
+def _arab_full_standards_bank():
+    def locked(relative, expected):
+        data = (ROOT / relative).read_bytes()
+        digest = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\x00" + data).hexdigest()
+        if digest != expected:
+            raise ValueError("Arabic standards source lock mismatch")
+        return data
+    locked("rpt_2027/bahasa_arab/rpt_2027_KUMPULAN_A_INDEKS_PDP_DRAF.csv", "9ab0a3643dbb05ac468a7c33c8a742880860dba3")
+    bank = json.loads(locked("audits/arabic_draft_y4_y6_sp_candidate_bank_20261124.json", "45d3a46f439a8131ee9792cd7f2fbd3c270ce7b0"))["years"]
+    y4 = json.loads(locked("audits/arabic_draft_y4_sk_visual_candidates_20261125.json", "aaab48279e20dbf6fa3855c71c7e0a4c5e40a83b"))
+    y56 = json.loads(locked("audits/arabic_draft_y5_y6_sk_text_candidates_20261125.json", "d6420321d4ef758e29941362f4ba4986540313c6"))
+    entries = {"4": y4["entries"], **{y: v["entries"] for y,v in y56["years"].items()}}
+    for (year, _), row in _arab_index().items():
+        if year not in ARAB_FULL_STANDARDS_FLAGS:
+            continue
+        y, sk, sp = str(year), row["sk"], row["sp"]
+        candidate = entries[y][sk]
+        statement = bank[y]["entries"][sp]
+        if (sp.rsplit(".", 1)[0] != sk
+                or candidate.get("pdf_page", candidate.get("page")) != statement["page"]
+                or candidate["academic_panel_signed_off"] is not False
+                or not candidate["text"].strip() or not statement["text"].strip()):
+            raise ValueError("Arabic candidate standards identity mismatch")
+    return bank, entries
+
+
 def _arab_word(selected,teacher,dest):
     from scripts.render_bahasa_arab_staging import render_one
     from docx import Document
@@ -297,7 +328,14 @@ def _arab_word(selected,teacher,dest):
         from tools.arabic_178_draft_shared_layout_20261124 import render
         row = _arab_index()[(selected["year"], selected["lesson"])]
         translation = _arab_translations()[(selected["year"], selected["lesson"])]
-        render(row, {}, dest, teacher=metadata, manual_reflection=reflection, include_candidate=False, arabic_translation=translation)
+        flag = ARAB_FULL_STANDARDS_FLAGS[selected["year"]]
+        if os.environ.get(flag) == "1":
+            bank, entries = _arab_full_standards_bank()
+            render(row, bank, dest, teacher=metadata, manual_reflection=reflection,
+                   include_candidate=True, sk_candidate=entries[str(selected["year"])][row["sk"]]["text"],
+                   arabic_translation=translation)
+        else:
+            render(row, {}, dest, teacher=metadata, manual_reflection=reflection, include_candidate=False, arabic_translation=translation)
         return dest
     cls,dt,tm,pupils,day = metadata
     generated=render_one(selected["source"],dest)
