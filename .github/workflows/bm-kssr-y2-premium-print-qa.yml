@@ -32,6 +32,22 @@ jobs:
           assert len(rpt_rows())==164
           assert len(early_records())==47
           assert render_numbers()==list(range(1,165))
+          from web.kp2027_pilot_teacher_fields import TeacherFieldError
+          teacher={"teacher_class":"2 Bestari","teacher_date":"2027-01-11","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"28"}
+          manual=dict(teacher,reflection_mode="manual",reflection="Murid memerlukan latihan susulan berdasarkan hasil pemerhatian.")
+          for n in (1,23,47,48,94,164):
+              for payload in (teacher,manual):
+                  d=Document(BytesIO(draft_word(n,payload)))
+                  header=d.tables[0].cell(0,1).text
+                  for value in ("2 Bestari","11/01/2027","08:00 - 09:00","28"):
+                      assert value in header,(n,value)
+                  expected=payload.get("reflection",reflection_text(print_record(n)["criteria"]))
+                  assert d.tables[3].cell(1,1).text==expected
+          for invalid in ({"teacher_students":"201"},{"teacher_start":"08:00"},{"reflection_mode":"manual"},{"reflection":"not manual"},{"unexpected":"x"}):
+              try:draft_word(1,invalid)
+              except TeacherFieldError:pass
+              else:raise AssertionError("Invalid teacher fields accepted")
+          Path("/tmp/bm-print-qa/word/PERSONALIZED.docx").write_bytes(draft_word(1,manual))
           for n in render_numbers():
               r=print_record(n)
               target=r['criteria'].strip().rstrip('.')
@@ -58,7 +74,12 @@ jobs:
           import fitz
           from pathlib import Path
           from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text, FOLLOWUP_DRAFTS, print_record, last_six_overlay, render_numbers, early_records
-          paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
+          with fitz.open("/tmp/bm-print-qa/pdf/PERSONALIZED.pdf") as personalized:
+              assert len(personalized)==1
+              text=norm(personalized[0].get_text())
+              for value in ("2 Bestari","11/01/2027","08:00 - 09:00","28","Murid memerlukan latihan susulan berdasarkan hasil pemerhatian."):
+                  assert value in text,value
+          paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("PdP*.pdf"))
           assert len(paths)==len(render_numbers())==164
           for n,path in zip(render_numbers(),paths):
               assert path.stem==f"PdP{n:03d}"
