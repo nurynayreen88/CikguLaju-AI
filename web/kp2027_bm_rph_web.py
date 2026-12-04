@@ -72,6 +72,7 @@ def create_blueprint():
             return jsonify({"groups":{"A":[x["no"] for x in items],"B":[]},"items":{"A":items,"B":[]},
                             "source":"kp2027-bm-theme-v1","catalog_mode":THEME_BANK,
                             "academic_status":"SEMAKAN PELAKSANAAN","rph_variants":["lengkap"],
+                            "legacy_five_p_available":bool(release.released_groups().get("A",[])),
                             "five_p_groups":{"A":[],"B":[]}})
         records=bm.approved_source()
         released_groups=release.released_groups()
