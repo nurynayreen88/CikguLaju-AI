@@ -27,9 +27,12 @@ jobs:
           from pathlib import Path
           from io import BytesIO
           from docx import Document
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL, reflection_text
           assert len(sources())==117
           assert len(rpt_rows())==164
+          for n,r in sources().items():
+              target=r['criteria'].strip().rstrip('.')
+              assert reflection_text(target)==f'____ daripada ____ murid dapat {target[0].lower()+target[1:]}. ____ murid memerlukan bimbingan lanjut.',n
           for n in sorted(DETAIL):
               raw=draft_word(n); d=Document(BytesIO(raw))
               assert len(d.tables)==4
@@ -38,6 +41,8 @@ jobs:
               assert all(abs(sum(c.width.cm for c in t.columns)-18.5)<.03 for t in d.tables)
               p=d.tables[2].cell(1,1).paragraphs
               assert len(p)==12
+              assert d.tables[3].cell(1,0).text=='Refleksi'
+              assert d.tables[3].cell(1,1).text==reflection_text(sources()[n]['criteria'])
               for i,a in enumerate(sources()[n]["activities"]):
                   assert p[4*i].runs[0].bold
                   assert p[4*i].text.startswith(f"Aktiviti {i+1}")
@@ -49,7 +54,7 @@ jobs:
           python - <<'PY'
           import fitz
           from pathlib import Path
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm, DETAIL
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm, DETAIL, reflection_text
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
           assert len(paths)==len(DETAIL)==46
           for n,path in zip(sorted(DETAIL),paths):
@@ -63,6 +68,8 @@ jobs:
                       assert norm(v) in t,(n,v)
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
+                  assert norm(reflection_text(r["criteria"])) in t,(n,"reflection")
+                  assert "murid mencapai kriteria kejayaan" not in t
                   if "+ PKJR" in r["title"]:assert "PKJR belum disahkan" in t
                   if n in (75,103,107):assert "Melodi belum disahkan" in t
                   print("PASS",n,"one A4; content and header")
