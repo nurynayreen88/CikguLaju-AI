@@ -141,12 +141,14 @@ def _docx(r,fields):
     info.width=Twips(left);hero.width=Twips(right)
     sh(hero,'DBE8F5');sh(info,'F4F7FA');grid(hero);grid(info)
     for j,(value,bold,size) in enumerate((
-        ('Subjek: Bahasa Melayu SK',False,9),
-        ('Tahun: 1',False,9),
+        ('BAHASA MELAYU SK',True,11),
+        ('Tahun 1',False,9),
+        ('Tajuk: '+r['title'],False,9),
+        ('Kandungan: '+r['unit'],False,9),
     )):
         p=hero.paragraphs[0] if j==0 else hero.add_paragraph()
         q=p.add_run(value);q.bold=bold;q.font.size=Pt(size)
-    info.paragraphs[0].add_run('Maklumat Kelas').bold=True
+    info.paragraphs[0].add_run('Maklumat PdP').bold=True
     for label in ('Kelas:','Tarikh:','Masa:','Bil. Murid:'):
         p=info.add_paragraph()
         p.add_run(label+' ')
@@ -156,8 +158,8 @@ def _docx(r,fields):
     gap.paragraph_format.line_spacing=Pt(1)
     gap.add_run(' ').font.size=Pt(1)
     rows=[('Kandungan / Tajuk',r['unit']+' • '+r['title']),
-      ('Standard Kandungan',r['sk_code']+' '+r['sk']),
-      ('Standard Pembelajaran',r['sp_code']+' '+r['sp']),
+      ('Standard Kandungan (SK)',r['sk_code']+' '+r['sk']),
+      ('Standard Pembelajaran (SP)',r['sp_code']+' '+r['sp']),
       ('Objektif Pembelajaran',r['objective']),('Kriteria Kejayaan',r['criteria']),
       ('EMK / Nilai','Bahasa; komunikasi berhemah; kerjasama; hormat-menghormati; tanggungjawab.'),
       ('PAK21 / KBAT','Kolaborasi, komunikasi, pemikiran kritis; menerangkan sebab dan membuat pilihan yang bersesuaian.'),
@@ -177,7 +179,7 @@ def _docx(r,fields):
             c1.text=''
             for i,(title,body) in enumerate(zip(_activity_titles(r),r['activities'])):
                 p=c1.paragraphs[0] if i==0 else c1.add_paragraph();q=p.add_run(title);q.bold=True
-                p2=c1.add_paragraph('1. '+body);p2.paragraph_format.space_after=Pt(2)
+                p2=c1.add_paragraph(body);p2.paragraph_format.space_after=Pt(2)
             c1.add_paragraph(r['hint'])
     buffer=BytesIO();d.save(buffer)
     return buffer.getvalue()
@@ -213,8 +215,9 @@ def _pdf(r,fields):
         place(page,fitz.Rect(left,23,left+total,23+h),title,title_css)
         return page,max(75,23+h+5)
     page,y=new_page()
-    identity=raw('Subjek: Bahasa Melayu SK')+'<br/>'+raw('Tahun: 1')
-    info='<b>Maklumat Kelas</b><br/>'+'<br/>'.join(raw(k)+' '+raw(_safe_value(fields,k))
+    identity=('<b class="subject">BAHASA MELAYU SK</b><br/>Tahun 1<br/>'
+        +raw('Tajuk: '+r['title'])+'<br/>'+raw('Kandungan: '+r['unit']))
+    info='<b>Maklumat PdP</b><br/>'+'<br/>'.join(raw(k)+' '+raw(_safe_value(fields,k))
         for k in ('Kelas:','Tarikh:','Masa:','Bil. Murid:'))
     def row_height(cells,widths,styles):
         return max(measure(value,w-14,css) for value,w,css in zip(cells,widths,styles))+8
@@ -229,12 +232,12 @@ def _pdf(r,fields):
             x+=w
         return y+h
     y=draw_row(page,y,[info,identity],[166,355],[hero_css,hero_css],[(244/255,247/255,250/255),strong])
-    steps='<br/>'.join('<b>'+raw(heading)+'</b><br/>'+raw('1. '+body)
+    steps='<br/>'.join('<b>'+raw(heading)+'</b><br/>'+raw(body)
         for heading,body in zip(_activity_titles(r),r['activities']))
     steps+='<br/>'+raw(r['hint'])
     rows=[('Kandungan / Tajuk',r['unit']+' • '+r['title']),
-      ('Standard Kandungan',r['sk_code']+' '+r['sk']),
-      ('Standard Pembelajaran',r['sp_code']+' '+r['sp']),
+      ('Standard Kandungan (SK)',r['sk_code']+' '+r['sk']),
+      ('Standard Pembelajaran (SP)',r['sp_code']+' '+r['sp']),
       ('Objektif Pembelajaran',r['objective']),('Kriteria Kejayaan',r['criteria']),
       ('EMK / Nilai','Bahasa; komunikasi berhemah; kerjasama; hormat-menghormati; tanggungjawab.'),
       ('PAK21 / KBAT','Kolaborasi, komunikasi, pemikiran kritis; menerangkan sebab dan membuat pilihan yang bersesuaian.'),
