@@ -54,9 +54,9 @@ jobs:
           python - <<'PY'
           import fitz
           from pathlib import Path
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text, FOLLOWUP_DRAFTS
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==len(DETAIL)==91
+          assert len(paths)==len(DETAIL)==101
           for n,path in zip(sorted(DETAIL),paths):
               assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
@@ -68,6 +68,7 @@ jobs:
                       assert "".join(v.replace("\u00ad","").split()) in "".join(t.replace("\u00ad","").split()),(n,v,repr(t))
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
+                  if n in FOLLOWUP_DRAFTS:assert "Sesi susulan belum disahkan" in t
                   # PDF line wrapping can split words and blank-count underscores.
                   def compact(v):return "".join(v.replace("\u00ad","").split())
                   expected=reflection_text(r["criteria"])
