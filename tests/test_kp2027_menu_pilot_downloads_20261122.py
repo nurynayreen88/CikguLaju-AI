@@ -28,6 +28,18 @@ class TestPilotNavigation(unittest.TestCase):
         self.assertLess(selector.index('d.version==="V2 (Text Book Based)"'), selector.index('new Option("Bahasa Inggeris SK — V2 (Text Book Based)"'))
         self.assertIn('revision===subjectLoadRevision&&curriculum.value==="kp2027"&&year.value==="1"', selector)
 
+    def test_async_v2_option_refreshes_searchable_picker(self):
+        start = PAGE.index('const option=new Option("Bahasa Inggeris SK — V2 (Text Book Based)"')
+        section = PAGE[start:PAGE.index('}catch(_error)', start)]
+        self.assertIn('rphSubjectPicker.update([...subject.options].slice(1).map(option=>({label:option.text,value:option.value})),{preserveOpen:true})', section)
+        self.assertNotIn('rphSubjectPicker.sync()', section)
+        start = PAGE.index('update(rows,{preserveOpen=false}={})')
+        picker = PAGE[start:PAGE.index('const rptCurriculum=', start)]
+        self.assertIn('items=rows;', picker)
+        self.assertIn('if(preserveOpen&&!menu.hidden&&!control.disabled&&items.length)', picker)
+        self.assertIn('filter();', picker)
+        self.assertIn('else sync();', picker)
+
     def test_subject_stays_on_same_page_with_private_lessons_and_download(self):
         start = PAGE.index('async function loadRphSubject(_event,legacyBank=false){')
         end = PAGE.index('component.addEventListener("change",async()=>{', start)
