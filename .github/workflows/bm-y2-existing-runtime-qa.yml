@@ -1,0 +1,60 @@
+name: BM Y2 existing Render runtime QA
+on:
+  push:
+    branches: [fix/web-bm-premium-runtime-dependencies-20261204]
+  pull_request:
+    paths:
+      - 'tools/bm_kssr_y2_premium_print_candidate_20261204.py'
+      - 'requirements-web-premium.txt'
+      - '.github/workflows/bm-y2-existing-runtime-qa.yml'
+permissions:
+  contents: read
+jobs:
+  runtime:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install flask==3.1.3 -r requirements-web-premium.txt
+      - name: Render all 164 with existing production package versions, without BeautifulSoup
+        run: |
+          python - <<'PY'
+          from importlib.util import find_spec
+          from io import BytesIO
+          from docx import Document
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import render_numbers, draft_word, print_reference, rpt_rows
+          assert find_spec("bs4") is None
+          assert render_numbers()==list(range(1,165))
+          for n in render_numbers():
+              d=Document(BytesIO(draft_word(n)))
+              assert len(d.tables)==4
+              assert d.tables[0].cell(0,1).text.startswith("Maklumat Kelas")
+              assert d.tables[1].cell(1,1).text==print_reference(n)["sp"]
+          PY
+      - run: python -m unittest discover -s tests -p test_bm_kssr_y2_admin_review_20261204.py
+      - run: pip install beautifulsoup4==4.15.0
+      - name: Compare all 164 parser rows against prior BeautifulSoup implementation
+        run: |
+          python - <<'PY'
+          from bs4 import BeautifulSoup
+          import re
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import pinned,RPT,norm,rpt_rows
+          soup=BeautifulSoup(pinned(RPT,"3615041db52985fad6e388b08774598321ec836c"),"html.parser")
+          original={}
+          for tr in soup.find_all("tr"):
+              number=tr.select_one(".pd")
+              if not number:continue
+              m=re.fullmatch(r"PdP\s+(\d+)",number.get_text(strip=True))
+              if not m:continue
+              n=int(m[1]);td=tr.find_all("td",recursive=False)
+              title=tr.select_one(".ref-title")
+              for tag in title.select(".pd,.code"):tag.decompose()
+              original[n]={"title":norm(title.get_text(" ",strip=True)).lstrip("· ").strip(),"theme_unit":norm(tr.select_one("td.theme").get_text(" ",strip=True)),"sk":norm(td[-3].get_text(" ",strip=True)),"sp":norm(td[-2].get_text(" ",strip=True)),"refs":norm(tr.select_one(".refs").get_text(" ",strip=True)) if tr.select_one(".refs") else ""}
+          assert len(original)==164
+          assert original==rpt_rows()
+          PY
