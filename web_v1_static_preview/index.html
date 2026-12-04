@@ -2655,7 +2655,7 @@ year.addEventListener("change",async()=>{
       const option=new Option("Bahasa Inggeris SK — V2 (Text Book Based)","ENGLISH_SK_KP2027_V2");
       const v1=[...subject.options].find(o=>o.value==="ENGLISH_SK_KP2027");
       if(v1)v1.after(option);else subject.add(option);
-      rphSubjectPicker.sync();
+      rphSubjectPicker.update([...subject.options].slice(1).map(option=>({label:option.text,value:option.value})));
      }
     }
    }
