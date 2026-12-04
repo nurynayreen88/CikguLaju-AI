@@ -1,0 +1,4 @@
+# Minimal additional Web document runtime; no Telegram OCR or ML dependencies.
+python-docx==1.2.0
+PyMuPDF==1.26.7
+beautifulsoup4==4.15.0
