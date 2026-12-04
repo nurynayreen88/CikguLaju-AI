@@ -1,0 +1,486 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "rpt_source": {
+    "ref": "production/cikgulaju-web-20261105",
+    "path": "rpt_2027/bahasa_melayu/RPT_BM_Tahun_2_2027_Format_2026_DRAF.html",
+    "blob": "3615041db52985fad6e388b08774598321ec836c",
+    "matched_held_ids": 26,
+    "academic_approval": false
+  },
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "All 26 previous holds appear in production-branch draft RPT HTML; this establishes row identity only, not academic approval, availability or verified source materials. Ten expanded reinforcement candidates remain release-held, sixteen without expansion remain held. Supersedes content-gap status only, not any previous release hold.",
+  "records": [
+    {
+      "pdp": 58,
+      "source_blob": "b28a8e776bfe9fcd9d7b004791b20938ed80d3d6",
+      "title": "Menu Seimbang",
+      "sp": "2.2.1 (iv)",
+      "volume": 1,
+      "page": "50",
+      "unit": "Unit 8: Jadikan Amalan",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Menulis satu ayat idea utama dan empat butiran sokongan berdasarkan poster.",
+      "activities": [
+        {
+          "title": "Bezakan idea dan contoh",
+          "steps": [
+            "Guru mengimbas poster yang digunakan dalam PdP 054.",
+            "Murid membaca semula tajuk dan maklumat poster serta membezakan idea utama daripada contoh makanan.",
+            "Murid menyusun kad maklumat mengikut idea dan butiran sokongan."
+          ]
+        },
+        {
+          "title": "Bina peta pokok",
+          "steps": [
+            "Guru memodelkan hubungan satu idea utama dengan butiran yang menyokongnya.",
+            "Murid menulis satu ayat idea utama dan mengisi empat cabang sokongan berdasarkan poster.",
+            "Murid menerangkan satu butiran dengan ayat sendiri kepada pasangan."
+          ]
+        },
+        {
+          "title": "Semak lima komponen",
+          "steps": [
+            "Murid menunjukkan bukti poster bagi setiap catatan.",
+            "Pasangan menyemak hubungan empat butiran dengan idea utama.",
+            "Guru menilai lima komponen dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan idea utama berpandu dan dua kad butiran untuk dipadankan.",
+      "extension": "Murid membandingkan dua cadangan idea utama dan menerangkan pilihan yang lebih menyeluruh.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 59,
+      "source_blob": "6742b3879252da410a2de14d782ecb42326d090f",
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "sp": "3.2.2 (ii)",
+      "volume": 1,
+      "page": "51",
+      "unit": "Unit 8: Jadikan Amalan",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Menulis empat jawapan pemahaman lengkap dengan alasan yang relevan apabila diperlukan.",
+      "activities": [
+        {
+          "title": "Semak jawapan pendek",
+          "steps": [
+            "Guru mengimbas petikan tentang air dan menunjukkan contoh jawapan satu perkataan yang belum lengkap.",
+            "Murid menandakan kata tanya dan bahagian soalan yang memerlukan sebab.",
+            "Murid membandingkan jawapan pendek dengan jawapan lengkap berpandukan petikan."
+          ]
+        },
+        {
+          "title": "Tulis jawapan baharu",
+          "steps": [
+            "Guru mengemukakan empat soalan baharu yang dibina berdasarkan petikan, bukan latihan BA yang belum diperiksa.",
+            "Murid mencari maklumat yang relevan dan menulis empat jawapan dalam ayat lengkap.",
+            "Murid menyemak sama ada alasan menjawab kehendak soalan."
+          ]
+        },
+        {
+          "title": "Murnikan empat jawapan",
+          "steps": [
+            "Murid bertukar jawapan dengan pasangan untuk menyemak bukti dan makna.",
+            "Murid membetulkan jawapan yang kurang lengkap atau tidak disokong petikan.",
+            "Guru menilai empat jawapan berdasarkan kejelasan, bukti dan ketepatan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kata kunci daripada petikan dan rangka jawapan lengkap.",
+      "extension": "Murid membina soalan bercapah tambahan serta jawapan beralasan berpandukan petikan.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "review_note": "SP 3.2.2(ii) perlu semakan penuh; soalan baharu mesti menepati subkemahiran."
+    },
+    {
+      "pdp": 60,
+      "source_blob": "071379d72b32e69b3182b011289c57a4824f6dd9",
+      "title": "Jagalah Kesihatan Diri",
+      "sp": "4.2.1 (iii)",
+      "volume": 1,
+      "page": "52",
+      "unit": "Unit 8: Jadikan Amalan",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Melafazkan dua rangkap pantun dengan intonasi sesuai serta menerangkan dua nilai.",
+      "activities": [
+        {
+          "title": "Teliti bentuk dan maksud",
+          "steps": [
+            "Guru memaparkan dua rangkap pantun daripada bahan.",
+            "Murid menunjukkan empat baris bagi setiap rangkap dan membezakan pembayang dengan maksud.",
+            "Murid menandakan dua mesej penjagaan kesihatan berdasarkan baris maksud."
+          ]
+        },
+        {
+          "title": "Latihan persembahan susulan",
+          "steps": [
+            "Guru memodelkan jeda dan sebutan yang jelas.",
+            "Murid berlatih dua rangkap secara berkumpulan dengan giliran melafaz.",
+            "Murid menerangkan dua amalan yang disebut dalam pantun kepada pasangan."
+          ]
+        },
+        {
+          "title": "Persembahan dan maklum balas",
+          "steps": [
+            "Murid mempersembahkan dua rangkap kepada kumpulan kecil.",
+            "Rakan menyemak intonasi, jeda dan dua huraian nilai berdasarkan bahan.",
+            "Guru menilai persembahan serta membimbing pembetulan lafaz."
+          ]
+        }
+      ],
+      "remedial": "Gunakan tanda jeda pada rangkap pendek dan latihan gema.",
+      "extension": "Murid menerangkan satu contoh situasi yang sesuai dengan mesej pantun.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 66,
+      "source_blob": "4ce5bb410e5f399a52667960baa3dd9971fbacd3",
+      "title": "Berkemas sambil Bersenam",
+      "sp": "5.1.4 (ii)",
+      "volume": 1,
+      "page": "58",
+      "unit": "Unit 9: Aktifkan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Membina empat ayat baharu yang menggunakan kata sendi nama dengan tepat.",
+      "activities": [
+        {
+          "title": "Terokai pelan bilik",
+          "steps": [
+            "Guru menyediakan pelan bilik baharu dan mengimbas kata sendi nama dalam kisah Hana.",
+            "Murid mendengar arahan dan menyusun kad objek mengikut pelan.",
+            "Murid mengenal pasti kata sendi nama yang menghubungkan objek dengan maklumat lokasi atau arah."
+          ]
+        },
+        {
+          "title": "Bina arahan dan ayat",
+          "steps": [
+            "Murid bergilir memberikan arahan kepada pasangan menggunakan kata sendi nama.",
+            "Pasangan menyusun objek dan menyemak sama ada arahan dapat difahami.",
+            "Murid menulis empat ayat baharu berdasarkan susunan objek yang berbeza daripada PdP 065."
+          ]
+        },
+        {
+          "title": "Semak penggunaan kata sendi",
+          "steps": [
+            "Murid membaca empat ayat dan menunjukkan lokasi objek pada pelan.",
+            "Pasangan menyemak kesesuaian kata sendi nama dengan konteks.",
+            "Guru menilai empat ayat dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan pelan dua objek dan pilihan kata sendi nama terhad.",
+      "extension": "Murid mereka susunan pelan lain dan menulis dua arahan tambahan.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 68,
+      "source_blob": "bd67d209708f74160ba621a3d3d362ed91fd55ce",
+      "title": "Menjaga Kebersihan Almari Baju",
+      "sp": "5.1.4 (iii)",
+      "volume": 1,
+      "page": "59",
+      "unit": "Unit 9: Aktifkan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Memberikan empat arahan lokasi menggunakan kata arah yang gramatis dan tepat.",
+      "activities": [
+        {
+          "title": "Kenali kedudukan baharu",
+          "steps": [
+            "Guru mengimbas teks Yahya dan menggunakan model almari mini.",
+            "Murid mengenal kedudukan objek selepas guru memindahkannya.",
+            "Murid memadankan kata arah dengan kedudukan yang ditunjukkan."
+          ]
+        },
+        {
+          "title": "Laksanakan arahan pasangan",
+          "steps": [
+            "Murid bergilir memberikan arahan meletakkan kad pakaian pada model almari.",
+            "Pasangan melaksanakan arahan dan meminta penjelasan jika lokasi tidak tepat.",
+            "Murid memberikan empat arahan menggunakan kata arah yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak arahan lokasi",
+          "steps": [
+            "Murid membaca semula empat arahan kepada pasangan.",
+            "Pasangan menyemak kata arah serta kedudukan akhir objek.",
+            "Guru menilai empat arahan berdasarkan ketepatan lokasi dan struktur bahasa."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua ruang almari bergambar dan arahan satu langkah.",
+      "extension": "Murid membina arahan dua langkah dengan kata arah yang berbeza.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 77,
+      "source_blob": "8731ec65d6285d57d37d41e9d484f23c78ad9f41",
+      "title": "Menariknya Tarian Dabus",
+      "sp": "1.2.1",
+      "volume": 1,
+      "page": "63–64",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Membentangkan empat fakta tambahan yang benar-benar disokong bahan dengan bahasa santun.",
+      "activities": [
+        {
+          "title": "Kumpulkan maklumat tambahan",
+          "steps": [
+            "Guru mengimbas penerangan PdP 072 dan memaparkan semula bahan rujukan.",
+            "Murid mencari empat fakta tambahan daripada gambar, rajah atau teks yang tersedia.",
+            "Guru menyemak setiap catatan dengan sumber sebelum digunakan dalam pembentangan."
+          ]
+        },
+        {
+          "title": "Sediakan peta maklumat",
+          "steps": [
+            "Murid mengatur empat fakta yang telah disahkan dalam peta visual.",
+            "Guru membimbing penggunaan ayat sendiri dan nada sopan.",
+            "Murid berlatih pembentangan mini selama kira-kira tiga puluh saat."
+          ]
+        },
+        {
+          "title": "Pembentangan dan bukti",
+          "steps": [
+            "Murid membentangkan empat fakta kepada kumpulan kecil.",
+            "Rakan mengemukakan soalan dan murid merujuk bukti yang sesuai.",
+            "Guru menilai ketepatan fakta, kejelasan dan kesantunan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan peta visual separa lengkap dan rangka ayat berpandu.",
+      "extension": "Murid menjawab satu soalan tambahan yang dapat disokong sumber.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "review_note": "Empat fakta tambahan mesti disahkan pada bahan sebenar; tidak mereka fakta."
+    },
+    {
+      "pdp": 78,
+      "source_blob": "54971f5f9c91440271de513261fc3fe66296d2cf",
+      "title": "Nasi Ambeng",
+      "sp": "2.2.1 (vi)",
+      "volume": 1,
+      "page": "65",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyatakan satu idea utama, satu idea keseluruhan dan tiga isi sokongan daripada petikan.",
+      "activities": [
+        {
+          "title": "Baca semula petikan",
+          "steps": [
+            "Guru meminta murid membaca petikan Nasi Ambeng tanpa memberikan rumusan awal.",
+            "Murid menandakan maklumat utama dan fakta sampingan.",
+            "Murid membandingkan pernyataan idea utama dengan fakta tertentu."
+          ]
+        },
+        {
+          "title": "Susun bukti dan rumuskan",
+          "steps": [
+            "Murid menyusun kad fakta mengikut kepentingan dan kaitannya dengan petikan.",
+            "Guru membimbing perbezaan idea utama dan rumusan keseluruhan.",
+            "Murid menulis satu idea utama, satu idea keseluruhan dan tiga isi sokongan."
+          ]
+        },
+        {
+          "title": "Semak hubungan rumusan",
+          "steps": [
+            "Murid menerangkan hasil kepada pasangan dan menunjukkan bukti petikan.",
+            "Pasangan menyemak sama ada rumusan merangkumi bahan secara keseluruhan.",
+            "Guru menilai kedua-dua idea serta tiga sokongan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad fakta dan pilihan rumusan berpandu.",
+      "extension": "Murid membandingkan dua rumusan serta memberikan alasan bagi pilihan yang lebih tepat.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 91,
+      "source_blob": "18353884512aa05e32b639cfbc522860ab61549d",
+      "title": "Berbudi Bahasa Budaya Kita",
+      "sp": "1.1.1",
+      "volume": 1,
+      "page": "75",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Mengecam ujaran berbudi bahasa dan menyebut empat ayat sopan dengan tepat mengikut situasi.",
+      "activities": [
+        {
+          "title": "Dengar frasa kesantunan",
+          "steps": [
+            "Guru memperdengarkan frasa daripada petikan BT m/s 75.",
+            "Murid mengecam frasa yang didengar dan memadankannya dengan empat gambar situasi.",
+            "Guru mengulang empat ayat contoh dengan sebutan yang jelas."
+          ]
+        },
+        {
+          "title": "Latihan ujaran situasi",
+          "steps": [
+            "Guru menyediakan simulasi bertemu jiran, guru dan orang tua.",
+            "Murid memilih ujaran yang sesuai dan menyebutnya dengan nada sopan.",
+            "Murid berpasangan melatih empat ayat dalam situasi yang berbeza daripada PdP 086."
+          ]
+        },
+        {
+          "title": "Pentaksiran sebutan",
+          "steps": [
+            "Guru menunjukkan gambar situasi secara rawak dan memperdengarkan ujaran sasaran.",
+            "Murid mengecam serta menyebut empat ayat dengan tepat.",
+            "Guru merekod sebutan dan kesesuaian ujaran serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Ulang frasa pendek dan gunakan kad situasi bergambar.",
+      "extension": "Murid memadankan satu situasi baharu dengan ujaran sopan yang sesuai.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 113,
+      "source_blob": "ee8353dcf213fcd2bbe60bf80ce95800363e4415",
+      "title": "Malam Kemerdekaan",
+      "sp": "5.2.1 (i)–(iv)",
+      "volume": 2,
+      "page": "18",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Membina empat ayat menggunakan contoh kata dasar, kata tunggal, kata berimbuhan awalan dan akhiran mengikut konteks.",
+      "activities": [
+        {
+          "title": "Kenali bentuk kata",
+          "steps": [
+            "Guru mengimbas bentuk kata dalam bahan Malam Kemerdekaan.",
+            "Murid mengenal pasti contoh kata dasar, kata tunggal serta kata berimbuhan awalan dan akhiran.",
+            "Guru menerangkan bahawa kata dasar dan kata tunggal boleh bertindih mengikut contoh."
+          ]
+        },
+        {
+          "title": "Bina ayat pengukuhan",
+          "steps": [
+            "Guru menunjukkan ilustrasi bendera dan perhimpunan sebagai rangsangan.",
+            "Murid memilih contoh kata yang sesuai untuk empat ayat berlainan.",
+            "Murid menulis ayat dan menandakan bentuk kata yang menjadi fokus."
+          ]
+        },
+        {
+          "title": "Semak konteks dan bentuk",
+          "steps": [
+            "Murid membaca empat ayat kepada pasangan.",
+            "Pasangan menyemak bentuk kata dan kesesuaian makna tanpa memaksa kategori eksklusif.",
+            "Guru menilai empat ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan contoh kata dengan ayat separa lengkap.",
+      "extension": "Murid mengenal kata dasar bagi dua kata berimbuhan yang digunakan.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    },
+    {
+      "pdp": 149,
+      "source_blob": "12503800abaff77ace7d3753a8f092c756912328",
+      "title": "Pengayaan",
+      "sp": "5.3.2 (ii), (iii)",
+      "volume": 2,
+      "page": "62",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Membina enam ayat mengikut urutan gambar dengan sekurang-kurangnya dua ayat majmuk.",
+      "activities": [
+        {
+          "title": "Susun gambar ternakan itik",
+          "steps": [
+            "Guru membimbing murid meneliti bahan pengayaan tentang ternakan itik.",
+            "Murid menyusun gambar kegiatan daripada menternak itik hingga menjual hasil telur berdasarkan bahan.",
+            "Murid menerangkan urutan dengan ayat mudah."
+          ]
+        },
+        {
+          "title": "Tulis ayat pengayaan",
+          "steps": [
+            "Guru menunjukkan cara menggabungkan dua klausa dengan kata hubung sesuai.",
+            "Murid menulis enam ayat mengikut urutan gambar.",
+            "Murid memastikan sekurang-kurangnya dua ayat ialah ayat majmuk yang gramatis."
+          ]
+        },
+        {
+          "title": "Semak hasil pengayaan",
+          "steps": [
+            "Murid membaca enam ayat kepada pasangan.",
+            "Pasangan menyemak urutan, struktur ayat dan dua ayat majmuk.",
+            "Guru menilai penulisan dan membimbing pembetulan berdasarkan gambar."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad urutan dan contoh penggabungan dua ayat.",
+      "extension": "Murid menulis satu cadangan penggunaan hasil pendapatan secara bijak dengan ayat majmuk.",
+      "release_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa."
+    }
+  ],
+  "unresolved": [
+    {
+      "pdp": 70,
+      "reason": "PKJR dan pengukuhan"
+    },
+    {
+      "pdp": 71,
+      "reason": "Konflik halaman BT dan SP"
+    },
+    {
+      "pdp": 79,
+      "reason": "PKJR dan pengukuhan imlak"
+    },
+    {
+      "pdp": 80,
+      "reason": "Melodi serta pengukuhan"
+    },
+    {
+      "pdp": 92,
+      "reason": "Subkod SP berbeza daripada PdP087"
+    },
+    {
+      "pdp": 93,
+      "reason": "PKJR dan pengukuhan naratif"
+    },
+    {
+      "pdp": 94,
+      "reason": "PBD tanpa SP baharu"
+    },
+    {
+      "pdp": 98,
+      "reason": "Bahan BA sahaja belum diperoleh"
+    },
+    {
+      "pdp": 112,
+      "reason": "PKJR, melodi dan pengukuhan"
+    },
+    {
+      "pdp": 116,
+      "reason": "PKJR dan sumber penyuntingan"
+    },
+    {
+      "pdp": 121,
+      "reason": "PKJR dan padanan SP"
+    },
+    {
+      "pdp": 127,
+      "reason": "PKJR dan padanan SP"
+    },
+    {
+      "pdp": 130,
+      "reason": "SK/SP hanya meliputi sebahagian tugasan pengayaan"
+    },
+    {
+      "pdp": 131,
+      "reason": "Objektif kefahaman tidak sepadan dengan SP persembahan"
+    },
+    {
+      "pdp": 139,
+      "reason": "PKJR dan padanan SP imlak"
+    },
+    {
+      "pdp": 144,
+      "reason": "PKJR dan padanan SP"
+    }
+  ]
+}
