@@ -68,7 +68,16 @@ jobs:
                       assert norm(v) in t,(n,v)
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
-                  assert norm(reflection_text(r["criteria"])) in t,(n,"reflection")
+                  # PDF line wrapping can split words and blank-count underscores.
+                  def compact(v):return "".join(v.replace("\u00ad","").split())
+                  expected=reflection_text(r["criteria"])
+                  label=p.search_for("Refleksi")
+                  assert len(label)==1,(n,"reflection label")
+                  # Check the lower-right content area independently of the
+                  # criterion printed above; retain exact non-space characters.
+                  area=fitz.Rect(167,max(0,label[0].y0-28),p.rect.width-20,p.rect.height-12)
+                  actual=p.get_text(clip=area,sort=True)
+                  assert compact(expected) in compact(actual),(n,"reflection",repr(expected),repr(actual))
                   assert "murid mencapai kriteria kejayaan" not in t
                   if "+ PKJR" in r["title"]:assert "PKJR belum disahkan" in t
                   if n in (75,103,107):assert "Melodi belum disahkan" in t
