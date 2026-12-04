@@ -284,7 +284,7 @@ def verify_rph(path, row):
 
 def verify_rpt(path, rows):
     import fitz
-    with fitz.open(path) as pdf:
+    with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as pdf:
         joined = " ".join(pdf_layout_text(p.get_text()) for p in pdf)
         seen = []
         for p in pdf:
@@ -323,6 +323,8 @@ def build(out):
     for row in rows:
         verify_rph(pdf/(row["id"]+".pdf"), row)
     pages = verify_rpt(pdf/(rpt.stem+".pdf"), rows)
+    if verify_rpt((pdf/(rpt.stem+".pdf")).read_bytes(), rows) != pages:
+        raise ValueError("RPT byte-stream verification mismatch")
     files = [{"name": str(p.relative_to(out)), "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
              for p in sorted(list(word.glob("*.docx"))+list(pdf.glob("*.pdf")))]
     manifest = {"status":"QA_HOLD","ready":False,"rph":113,"rpt":1,"rpt_pages":pages,
