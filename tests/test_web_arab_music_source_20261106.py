@@ -134,6 +134,54 @@ class DraftWebQA(unittest.TestCase):
         self.assertEqual(native.call_args.args[0]["source"],"telegram-provisional-subjects-2027")
         self.assertEqual(native.call_args.args[0]["lesson"],"001")
 
+    @patch("web.native_telegram_other_draft_client.arabic_pdf_enabled", return_value=True)
+    @patch("web.native_telegram_other_draft_client._read")
+    def test_arab_pdf_gate_preserves_word_source(self, read, enabled):
+        read.return_value = {"available": True, "generator": "telegram-native",
+                             "status": "READY", "formats": ["word"]}
+        self.assertEqual(draft_available(2,"ARAB","u01","001"), (("word","pdf"),"READY"))
+        read.return_value["formats"] = ["word","pdf"]
+        with self.assertRaises(NativeRPHUnavailable):
+            draft_available(2,"ARAB","u01","001")
+        enabled.return_value = False
+        read.return_value["formats"] = ["word"]
+        self.assertEqual(draft_available(2,"ARAB","u01","001"), (("word",),"READY"))
+
+    @patch("web.native_telegram_other_draft_client.arabic_pdf_enabled", return_value=True)
+    @patch("web.native_telegram_other_draft_client.draft_available", return_value=(("word","pdf"),"READY"))
+    @patch("web.unified_rph_web._has_paid_access", return_value=True)
+    @patch("web.unified_rph_web._account", return_value=({"telegram_user_id":55},None))
+    def test_arab_pdf_uses_word_master(self,*_):
+        from docx import Document
+        master = io.BytesIO()
+        d = Document()
+        d.add_paragraph("خطة التدريس اليومية")
+        d.save(master)
+        master.seek(0)
+        pdf = io.BytesIO(b"%PDF-1.7\n" + b"sample"*2000)
+        with patch("web.native_telegram_other_draft_client.request_draft_rph",return_value=master) as native, patch("web.arabic_kssr_word_pdf.convert_verified_word",return_value=pdf) as convert:
+            response = self.client.get("/api/web/rph/pdf", query_string=self.query)
+            self.assertEqual(response.status_code,200,response.json if response.is_json else "")
+            self.assertTrue(response.data.startswith(b"%PDF-"))
+            self.assertEqual(native.call_args.args[1],"word")
+            convert.assert_called_once()
+            self.assertTrue(convert.call_args.args[0].getvalue().startswith(b"PK"))
+
+    @patch("web.native_telegram_other_draft_client.arabic_pdf_enabled", return_value=True)
+    @patch("web.native_telegram_other_draft_client.draft_available", return_value=(("word","pdf"),"READY"))
+    @patch("web.unified_rph_web._has_paid_access", return_value=False)
+    @patch("web.unified_rph_web._account", return_value=({"telegram_user_id":55,"free_remaining":1},None))
+    def test_arab_pdf_failed_conversion_no_quota(self,*_):
+        from docx import Document
+        master=io.BytesIO()
+        Document().save(master)
+        master.seek(0)
+        with patch("web.native_telegram_other_draft_client.request_draft_rph",return_value=master), patch("web.arabic_kssr_word_pdf.convert_verified_word",side_effect=ValueError("invalid PDF")), patch("web.rph_delivery_quota.authorize_rendered_document") as debit:
+            response=self.client.get("/api/web/rph/pdf",query_string=self.query)
+            self.assertEqual(response.status_code,503,response.json)
+            self.assertEqual(response.json["code"],"ARABIC_PDF_CONVERSION_UNAVAILABLE")
+            debit.assert_not_called()
+
     def test_browser_labels_and_format_gates(self):
         from pathlib import Path
         page=(Path(__file__).resolve().parents[1]/"web_v1_static_preview"/"index.html").read_text("utf8")
