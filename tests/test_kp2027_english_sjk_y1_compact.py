@@ -1,0 +1,72 @@
+import io
+import unittest
+from unittest.mock import patch
+
+from docx import Document
+from web import kp2027_english_sjk_y1_compact as sjk
+
+class CompactSjkTest(unittest.TestCase):
+    def test_complete_overlay(self):
+        rows=sjk.activities()
+        self.assertEqual(list(rows),list(range(1,151)))
+        self.assertTrue(all(len(r["model"])<=180 for r in rows.values()))
+        self.assertEqual(len({r["model"] for r in rows.values()}),150)
+
+    def sample(self):
+        doc=Document()
+        doc.add_paragraph("Daily Lesson Plan")
+        h=doc.add_table(1,2)
+        h.cell(0,0).text="Subject\tEnglish\nYear\tYear 1\nTopic\tUnit 1: Hello, Friends! — Hello and good morning"
+        h.cell(0,1).text="Class\t1 A\nDate\t04/01/2027\nTime\t08:00\nNumber of Pupils\t25"
+        t=doc.add_table(9,2)
+        labels=["Content Standard","Learning Standard","Learning Objectives","Success Criteria",
+                "Prior Knowledge","Teaching and Learning Materials","Cross-Curricular Elements / Values",
+                "HOTS / 21st Century Learning","Assessment"]
+        values=["2.2 Engage in conversation and informal discussion",
+                "2.2.1 Understand and use basic, formulaic expressions to greet, express thanks, apologise and take leave.",
+                "By the end of the lesson, pupils can use two greetings and one farewell.",
+                "Use two greetings and one farewell. Teacher records achievement.",
+                "Familiar greetings","Bright Minds Student Book p. 1; cards",
+                "Respect","Pair practice","Observe individual task evidence."]
+        for i,(label,val) in enumerate(zip(labels,values)):
+            t.cell(i,0).text=label
+            t.cell(i,1).text=val
+        p=doc.add_table(4,3)
+        for n,(label,val) in enumerate([("Phase","Teaching and Learning Activities"),("Set Induction","1. Introduce the topic.\n2. Explain."),("Main Activities","Activity 1 — Explore\n1. Model.\n2. Practise.\nActivity 2 — Textbook task\n1. Listen.\n2. Correct.\nActivity 3 — Assessment\n1. Respond."),("Closure","1. Share.\n2. Review.")]):
+            p.cell(n,0).text=label
+            p.cell(n,1).text=val
+        ref=doc.add_table(2,2)
+        ref.cell(0,0).text="Remedial / Enrichment"
+        ref.cell(0,1).text="Remedial: phrase frame.\nEnrichment: new prompt."
+        ref.cell(1,0).text="Reflection"
+        ref.cell(1,1).text="Manual reflection."
+        b=io.BytesIO()
+        doc.save(b)
+        return b.getvalue()
+
+    def test_compact_retains_standards_materials_and_teacher(self):
+        original=self.sample()
+        row={"lesson":1,"title":"Hello and good morning"}
+        with patch.object(sjk.source,"personalize",return_value=(original,[])):
+            word,expected=sjk.compact_word(original,row)
+        d=Document(io.BytesIO(word))
+        old=Document(io.BytesIO(original))
+        self.assertEqual(d.tables[0].cell(0,0).paragraphs[0].text,"Subject\tEnglish SJK")
+        self.assertEqual(d.tables[0].cell(0,1).text,old.tables[0].cell(0,1).text)
+        for i in (0,1,2,5):
+            self.assertEqual(d.tables[1].cell(i,1).text,old.tables[1].cell(i,1).text)
+        self.assertEqual(d.tables[-1].cell(1,1).text,"Manual reflection.")
+        main=d.tables[2].cell(2,1).paragraphs
+        self.assertEqual(len(main),6)
+        for i in (0,2,4):
+            self.assertTrue(main[i].runs[0].bold)
+            self.assertTrue(main[i+1].text.startswith("1. "))
+        self.assertIn(sjk.activities()[1]["criterion"],expected)
+        self.assertNotIn("V2",d.tables[0].cell(0,0).text)
+
+    def test_unknown_lesson_rejected(self):
+        with self.assertRaises(ValueError):
+            sjk.rph_word(b"",{},151)
+
+if __name__=="__main__":
+    unittest.main()
