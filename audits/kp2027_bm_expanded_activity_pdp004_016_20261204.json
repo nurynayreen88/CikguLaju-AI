@@ -1,0 +1,411 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_path": "audits/kp2027_bm_theme01_context_a001_033_20261204.json",
+  "source_blob": "55abffa13aad19496103e2b0c519f0dd2fb7cbb0",
+  "scope": "13 lesson-specific expanded activity drafts. Preserve original SK/SP, objective, assessment and source; QA and renderer integration pending.",
+  "records": [
+    {
+      "pdp": 4,
+      "sp_code": "4.1.1",
+      "title": "Corak Hiasan Bingkai Keluarga",
+      "activities": [
+        {
+          "title": "Mengenal Bentuk Bingkai",
+          "steps": [
+            "Guru menunjukkan corak bingkai dan cara memegang pensel.",
+            "Murid memerhati cara guru melakar garisan lurus dan lengkung.",
+            "Murid meneliti cara melakar bulatan dan segi empat."
+          ]
+        },
+        {
+          "title": "Melengkapkan Corak Bingkai",
+          "steps": [
+            "Murid meniru garisan yang ditunjukkan pada lembar corak.",
+            "Murid melengkapkan corak berpandu menggunakan pensel.",
+            "Guru membetulkan pegangan pensel dan bentuk lakaran."
+          ]
+        },
+        {
+          "title": "Menghasilkan Lakaran Sendiri",
+          "steps": [
+            "Murid memilih sekurang-kurangnya dua bentuk atau corak.",
+            "Murid melakar bentuk pilihan pada bingkai rekaan secara individu.",
+            "Guru menyemak dua hasil lakaran berdasarkan kejelasan bentuk."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 5,
+      "sp_code": "3.1.2",
+      "title": "Baca Suku Kata Nama Keluarga",
+      "activities": [
+        {
+          "title": "Bacaan Nama Ahli Keluarga",
+          "steps": [
+            "Guru memperkenalkan kad i-bu, ba-pa, a-bang dan a-dik melalui lagu.",
+            "Murid membaca suku kata mengikut tunjuk cara guru.",
+            "Murid mencantumkan sebutan suku kata untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Padanan Suku Kata",
+          "steps": [
+            "Murid memilih kad suku kata untuk membentuk nama ahli keluarga.",
+            "Murid memadankan perkataan dengan ilustrasi yang sesuai.",
+            "Pasangan membaca perkataan secara bergilir dan membetulkan bacaan bersama guru."
+          ]
+        },
+        {
+          "title": "Bacaan Empat Kad",
+          "steps": [
+            "Guru mengocok empat kad bacaan.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru merekodkan bilangan bacaan tepat sebelum membetulkan kesilapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 6,
+      "sp_code": "2.1.2",
+      "title": "Sebut Abjad dan Suku Kata Keluarga",
+      "activities": [
+        {
+          "title": "Irama Abjad dan Suku Kata",
+          "steps": [
+            "Guru menyebut nama abjad A dan B secara jelas.",
+            "Guru memodelkan bunyi ba dan bu melalui lagu.",
+            "Murid mengulang keempat-empat contoh dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Sebut Kad Bersama Rakan",
+          "steps": [
+            "Murid memilih kad A, B, ba atau bu.",
+            "Murid menyebut kad kepada pasangan secara bergilir.",
+            "Pasangan mendengar dan mengulang sebutan yang dibimbing guru."
+          ]
+        },
+        {
+          "title": "Semakan Sebutan Individu",
+          "steps": [
+            "Guru menunjukkan empat kad dalam urutan berbeza.",
+            "Murid menyebut setiap kad tanpa bantuan rakan.",
+            "Guru mencatat bilangan sebutan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 7,
+      "sp_code": "1.1.1",
+      "title": "Teka Bunyi Kegiatan Keluarga",
+      "activities": [
+        {
+          "title": "Mengecam Bunyi Kegiatan Harian",
+          "steps": [
+            "Guru memperdengarkan bunyi sapu, ketukan pintu, zip beg, air dituang dan tepukan tangan.",
+            "Murid meneka sumber bunyi melalui permainan teka bunyi.",
+            "Guru membimbing murid menamakan sumber yang betul."
+          ]
+        },
+        {
+          "title": "Padankan Bunyi dengan Kegiatan",
+          "steps": [
+            "Guru menyediakan kad gambar bagi lima kegiatan.",
+            "Murid mendengar satu bunyi dan memilih gambar secara bergilir.",
+            "Guru menyemak padanan dan mengulang bunyi yang mengelirukan."
+          ]
+        },
+        {
+          "title": "Teka Lima Bunyi",
+          "steps": [
+            "Guru memperdengarkan lima bunyi dalam urutan baharu.",
+            "Murid menamakan sumber setiap bunyi secara individu.",
+            "Guru merekodkan bilangan nama sumber yang tepat sebelum memberi maklum balas."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 8,
+      "sp_code": "2.1.1",
+      "title": "Permainan Bunyi Keluarga",
+      "activities": [
+        {
+          "title": "Mengajuk Bunyi Kegiatan Keluarga",
+          "steps": [
+            "Guru memodelkan bunyi tepukan tangan, ketukan meja dan air dituang.",
+            "Murid mengajuk setiap bunyi secara berpandu.",
+            "Murid mengulang bunyi mengikut irama permainan bahasa."
+          ]
+        },
+        {
+          "title": "Teka Bunyi Kad Tindakan",
+          "steps": [
+            "Murid memilih kad tindakan harian keluarga.",
+            "Murid mengajuk bunyi tindakan kepada pasangan tanpa menunjukkan kad.",
+            "Pasangan meneka sumber bunyi dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Persembahan Tiga Bunyi",
+          "steps": [
+            "Murid mengajuk tiga bunyi secara individu.",
+            "Rakan meneka bunyi yang diajuk.",
+            "Guru menanda bilangan bunyi yang dapat dikenal pasti daripada tiga."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 9,
+      "sp_code": "3.1.1",
+      "title": "Kenal Abjad dan Simbol Barang Keluarga",
+      "activities": [
+        {
+          "title": "Kenali Huruf dan Simbol Barang",
+          "steps": [
+            "Guru memperkenalkan M, K dan S melalui lagu abjad.",
+            "Guru menunjukkan simbol jam dan telefon dalam permainan kad.",
+            "Murid menyebut atau mengenal pasti kelima-lima kad."
+          ]
+        },
+        {
+          "title": "Asingkan dan Padankan Kad",
+          "steps": [
+            "Murid mengasingkan tiga kad huruf daripada dua kad simbol.",
+            "Murid memadankan kad dengan nama yang dibaca.",
+            "Guru membimbing murid membezakan abjad daripada simbol."
+          ]
+        },
+        {
+          "title": "Pengenalpastian Kad Rawak",
+          "steps": [
+            "Guru menunjukkan lima kad secara rawak.",
+            "Murid membaca nama atau mengenal pasti setiap kad secara individu.",
+            "Guru menanda lima respons sebelum memberikan pembetulan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 10,
+      "sp_code": "4.1.1",
+      "title": "Lakaran Corak Alas Meja",
+      "activities": [
+        {
+          "title": "Tunjuk Cara Corak Alas Meja",
+          "steps": [
+            "Guru menunjukkan gambar alas meja rekaan.",
+            "Guru memodelkan garisan zigzag, bulatan dan bentuk berulang.",
+            "Murid memerhati cara memegang pensel dan menghasilkan corak."
+          ]
+        },
+        {
+          "title": "Latihan Melengkapkan Corak",
+          "steps": [
+            "Murid meniru garisan zigzag dan bulatan pada kertas.",
+            "Murid menyambung bentuk untuk melengkapkan corak berpandu.",
+            "Guru membimbing murid yang memerlukan bantuan melakar."
+          ]
+        },
+        {
+          "title": "Lakaran Alas Meja Sendiri",
+          "steps": [
+            "Murid memilih dua bentuk atau corak.",
+            "Murid menghasilkan dua lakaran secara individu.",
+            "Guru menyemak kejelasan bentuk pada kedua-dua hasil."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 11,
+      "sp_code": "3.1.2",
+      "title": "Baca Perkataan di Rumah",
+      "activities": [
+        {
+          "title": "Baca Suku Kata Barang Rumah",
+          "steps": [
+            "Guru menunjukkan kad me-ja, bu-ku, bo-la dan su-su.",
+            "Murid membaca suku kata mengikut irama lagu.",
+            "Murid mencantumkan suku kata untuk membaca nama objek."
+          ]
+        },
+        {
+          "title": "Bina Perkataan daripada Kad",
+          "steps": [
+            "Murid menggabungkan kad suku kata yang sesuai.",
+            "Murid memadankan perkataan dengan gambar objek rumah.",
+            "Murid membaca perkataan kepada pasangan secara bergilir."
+          ]
+        },
+        {
+          "title": "Bacaan Kad Secara Individu",
+          "steps": [
+            "Guru menyusun semula empat kad bacaan.",
+            "Murid membaca keempat-empat kad secara individu.",
+            "Guru merekodkan jumlah bacaan tepat sebelum membetulkan sebutan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 12,
+      "sp_code": "2.1.2",
+      "title": "Nyanyi dan Sebut Suku Kata Barang Rumah",
+      "activities": [
+        {
+          "title": "Nyanyian Abjad dan Bunyi Suku Kata",
+          "steps": [
+            "Guru memodelkan sebutan nama abjad M dan S.",
+            "Guru memperkenalkan bunyi me dan su melalui lagu.",
+            "Murid mengulang empat contoh dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Permainan Kad Sebutan",
+          "steps": [
+            "Murid memilih satu daripada kad M, S, me dan su.",
+            "Murid menyebut kad kepada pasangan.",
+            "Pasangan mengulang sebutan dan guru memberi maklum balas."
+          ]
+        },
+        {
+          "title": "Sebut Empat Kad",
+          "steps": [
+            "Guru menunjukkan keempat-empat kad secara bergilir.",
+            "Murid menyebut setiap abjad atau suku kata secara individu.",
+            "Guru mencatat jumlah sebutan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 13,
+      "sp_code": "1.1.2",
+      "title": "Dengar Bunyi Abjad dan Suku Kata di Rumah",
+      "activities": [
+        {
+          "title": "Dengar Nama Abjad dan Bunyi",
+          "steps": [
+            "Guru memperdengarkan nama A dan I dalam lagu berirama.",
+            "Guru memperdengarkan bunyi suku kata ba dan bu.",
+            "Murid mengecam contoh yang didengar melalui permainan bahasa."
+          ]
+        },
+        {
+          "title": "Pilih Kad Berdasarkan Bunyi",
+          "steps": [
+            "Guru menyediakan kad A, I, ba dan bu.",
+            "Murid memilih kad selepas mendengar satu contoh tanpa petunjuk visual guru.",
+            "Rakan menyemak padanan bersama guru."
+          ]
+        },
+        {
+          "title": "Semakan Empat Padanan",
+          "steps": [
+            "Guru memperdengarkan empat contoh dalam susunan baharu.",
+            "Murid menunjukkan kad sepadan bagi setiap contoh secara individu.",
+            "Guru menanda empat respons sebelum memberikan pembetulan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 14,
+      "sp_code": "2.1.2",
+      "title": "Sebut Suku Kata Barang Keluarga",
+      "activities": [
+        {
+          "title": "Sebut Kad Abjad dan Suku Kata",
+          "steps": [
+            "Guru menunjukkan B dan M serta memodelkan nama abjad.",
+            "Guru memperkenalkan sebutan bo dan me melalui lagu.",
+            "Murid menyebut semula keempat-empat contoh."
+          ]
+        },
+        {
+          "title": "Latihan Sebutan Berpasangan",
+          "steps": [
+            "Murid mengambil satu kad B, M, bo atau me.",
+            "Murid menyebut kad pilihan kepada pasangan.",
+            "Pasangan mengulang dan bertukar kad dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Semakan Empat Sebutan",
+          "steps": [
+            "Guru menunjukkan empat kad dalam susunan rawak.",
+            "Murid menyebut setiap contoh secara individu.",
+            "Guru merekodkan bilangan sebutan betul daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 15,
+      "sp_code": "3.1.2",
+      "title": "Baca Perkataan Main Bersama",
+      "activities": [
+        {
+          "title": "Bacaan Perkataan Main Bersama",
+          "steps": [
+            "Guru menunjukkan gambar baju, kaki, bola dan meja.",
+            "Guru membimbing bacaan ba-ju, ka-ki, bo-la dan me-ja melalui lagu.",
+            "Murid menggabungkan suku kata untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Padanan Suku Kata dan Gambar",
+          "steps": [
+            "Murid memilih dua kad suku kata untuk membina perkataan.",
+            "Murid memadankan perkataan dengan gambar yang sesuai.",
+            "Murid membaca perkataan bersama pasangan secara bergilir."
+          ]
+        },
+        {
+          "title": "Baca Empat Perkataan",
+          "steps": [
+            "Guru mengubah susunan empat kad bacaan.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru merekodkan bilangan bacaan tepat sebelum pembetulan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 16,
+      "sp_code": "4.1.2",
+      "title": "Bentuk Abjad pada Kad Keluarga",
+      "activities": [
+        {
+          "title": "Kenal Bentuk dan Arah Tekapan",
+          "steps": [
+            "Guru menunjukkan kad huruf besar A, I dan B.",
+            "Guru memodelkan bentuk dan arah menekap setiap huruf.",
+            "Murid mengenal pasti titik mula dan arah yang ditunjukkan."
+          ]
+        },
+        {
+          "title": "Bentuk dan Tekap Abjad",
+          "steps": [
+            "Murid membentuk A, I dan B menggunakan plastisin.",
+            "Murid menekap contoh huruf pada lembar tekap berpandu.",
+            "Guru membetulkan bentuk serta arah tekapan murid."
+          ]
+        },
+        {
+          "title": "Hasil Abjad Individu",
+          "steps": [
+            "Murid membentuk ketiga-tiga abjad secara individu.",
+            "Murid menekap A, I dan B mengikut arah yang betul.",
+            "Guru menyemak tiga hasil bentuk dan tekapan individu."
+          ]
+        }
+      ]
+    }
+  ]
+}
