@@ -144,9 +144,11 @@ def personalize(word,row,fields):
     header=d.tables[0].cell(0,1).paragraphs
     for paragraph,label,value in zip(header,("Class","Date","Time","Number of Pupils"),
             (parsed["Kelas:"],parsed["Tarikh:"],parsed["Masa:"],parsed["Bil. Murid:"])):
-        if len(paragraph.runs)!=3 or paragraph.runs[1].text!=label+"\t":
+        runs=paragraph.runs
+        matches=[i for i,run in enumerate(runs) if run.text==label+"\t"]
+        if len(matches)!=1 or matches[0]!=len(runs)-2 or not all(not run.text for run in runs[:matches[0]]) or set(runs[-1].text)-{"_"}:
             raise ValueError("Unexpected teacher field")
-        paragraph.runs[2].text=value
+        runs[-1].text=value
     topic=d.tables[0].cell(0,0).paragraphs[2]
     if not topic.text.startswith("Topic\t"):
         raise ValueError("Unexpected topic")
