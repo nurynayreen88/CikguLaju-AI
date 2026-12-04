@@ -30,8 +30,8 @@ jobs:
           from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL, reflection_text, print_record, render_numbers, early_records
           assert len(sources())==117
           assert len(rpt_rows())==164
-          assert len(early_records())==22
-          assert len(render_numbers())==139
+          assert len(early_records())==47
+          assert render_numbers()==list(range(1,165))
           for n in render_numbers():
               r=print_record(n)
               target=r['criteria'].strip().rstrip('.')
@@ -59,7 +59,7 @@ jobs:
           from pathlib import Path
           from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text, FOLLOWUP_DRAFTS, print_record, last_six_overlay, render_numbers, early_records
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==len(render_numbers())==139
+          assert len(paths)==len(render_numbers())==164
           for n,path in zip(render_numbers(),paths):
               assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
@@ -72,7 +72,7 @@ jobs:
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
                   if n in last_six_overlay() or n in early_records():assert "Padanan akhir belum diluluskan" in t
-                  if n in FOLLOWUP_DRAFTS or n in (17,22,43,44):assert "Sesi susulan belum disahkan" in t
+                  if n in FOLLOWUP_DRAFTS or n in (2,7,13,17,22,34,35,36,43,44):assert "Sesi susulan belum disahkan" in t
                   # PDF line wrapping can split words and blank-count underscores.
                   def compact(v):return "".join(v.replace("\u00ad","").split())
                   expected=reflection_text(r["criteria"])
