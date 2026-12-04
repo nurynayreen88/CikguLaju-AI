@@ -12,7 +12,7 @@
         "Membaca",
         "Menulis"
       ],
-      "sha": "3d78b810e6f33912ecc395d8176d390342c87a4e"
+      "sha": "55abffa13aad19496103e2b0c519f0dd2fb7cbb0"
     },
     {
       "n": 2,
@@ -23,7 +23,7 @@
         "Membaca",
         "Menulis"
       ],
-      "sha": "ec24248c525c152165e87d19bba77fc409a6640b"
+      "sha": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2"
     },
     {
       "n": 3,
@@ -34,7 +34,7 @@
         "Membaca",
         "Menulis"
       ],
-      "sha": "c9976aafcb4a5a713c95181f30d151080aeee0ed"
+      "sha": "678d4a448ef360434ddeab24d0459ce0fcfd442e"
     },
     {
       "n": 4,
@@ -56,7 +56,7 @@
         "Membaca",
         "Menulis"
       ],
-      "sha": "1a12447ea36f36718b193c9efa9f1d1a9c5c3012"
+      "sha": "8ac24d67f5702e014f0d198c9f7b008da4357994"
     },
     {
       "n": 6,
@@ -471,7 +471,7 @@
       "source_week": "M08",
       "stage": "Aplikasi membaca",
       "activity_summary": [
-        "Guru memodelkan bacaan perkataan, frasa dan ayat: ibu, bapa, buku ibu; Ibu baca buku. Bapa baca buku.",
+        "Guru memodelkan bacaan perkataan, frasa dan ayat: ibu, bapa, buku ibu; Ibu membaca buku. Bapa membaca buku.",
         "Murid membaca kad perkataan dan frasa sebelum membaca ayat berpasangan.",
         "Murid membaca dua ayat secara individu dengan sebutan yang betul."
       ],
@@ -663,7 +663,7 @@
       "source_week": "M10",
       "stage": "Bacaan berpandu",
       "activity_summary": [
-        "Guru memodelkan bacaan perkataan, frasa dan ayat: bola, buku, bola adik; Adik main bola. Kakak baca buku.",
+        "Guru memodelkan bacaan perkataan, frasa dan ayat: bola, buku, bola adik; Adik bermain bola. Kakak membaca buku.",
         "Murid membaca kad perkataan dan frasa sebelum membaca ayat berpasangan.",
         "Murid membaca dua ayat secara individu dengan sebutan yang betul."
       ],
@@ -687,7 +687,7 @@
       "source_week": "M10",
       "stage": "Latihan menulis",
       "activity_summary": [
-        "Guru memodelkan penyalinan B; ba; bapa; buku bapa; Bapa baca buku. dengan bentuk dan jarak yang tepat.",
+        "Guru memodelkan penyalinan B; ba; bapa; buku bapa; Bapa membaca buku; semuanya dengan bentuk dan jarak yang tepat.",
         "Murid berlatih menyalin huruf, suku kata, perkataan dan frasa berpandu.",
         "Murid menyalin kelima-lima item termasuk ayat secara individu dan menyemak tulisan."
       ],
@@ -807,11 +807,11 @@
       "source_week": "M11",
       "stage": "Latihan menulis",
       "activity_summary": [
-        "Guru membimbing pembentukan suku kata, perkataan dan frasa menggunakan ba+ju, bu+ku, bo+la; baju ibu, buku bapa, bola adik",
-        "Murid menyusun kad suku kata dan memadankan perkataan dengan gambar sebelum membina frasa.",
-        "Murid menulis tiga perkataan dan satu frasa yang dibina secara individu."
+        "Guru membimbing pembentukan suku kata, perkataan dan frasa menggunakan b+a=ba, j+u=ju; ba+ju, bu+ku, bo+la; baju ibu, buku bapa, bola adik",
+        "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+        "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
       ],
-      "assessment": "Guru menyemak tiga perkataan dan satu frasa individu.",
+      "assessment": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
       "source_page": "56",
       "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
     },
@@ -951,11 +951,11 @@
       "source_week": "M12",
       "stage": "Latihan menulis",
       "activity_summary": [
-        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: bu+ku, me+ja, bo+la; buku jiran, meja kelas, bola rakan",
-        "Murid menyusun kad suku kata, membaca perkataan dan menggabungkan kad untuk membentuk frasa.",
-        "Murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna secara individu."
+        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: b+u=bu, k+u=ku; bu+ku, me+ja, bo+la; buku jiran, meja kelas, bola rakan",
+        "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+        "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
       ],
-      "assessment": "Guru: Semak tiga perkataan dan satu frasa individu.",
+      "assessment": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
       "source_page": "56",
       "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
     },
@@ -1839,7 +1839,7 @@
       "source_week": "M21",
       "stage": "Bacaan berpandu",
       "activity_summary": [
-        "Guru memodelkan bacaan perkataan, frasa dan ayat: sabun, tangan, sabun tangan; Saya cuci tangan. Ibu guna sabun.",
+        "Guru memodelkan bacaan perkataan, frasa dan ayat: sabun, tangan, sabun tangan; Saya mencuci tangan. Ibu menggunakan sabun.",
         "Murid membaca perkataan dan frasa dahulu, kemudian berlatih membaca ayat berpasangan.",
         "Murid membaca dua ayat secara individu dengan sebutan yang betul."
       ],
@@ -1863,11 +1863,11 @@
       "source_week": "M21",
       "stage": "Latihan menulis",
       "activity_summary": [
-        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: sa+bun, ti+su, ka+in; sabun tangan, tisu bersih, kain bersih",
-        "Murid menyusun kad suku kata, membaca perkataan dan menggabungkan kad untuk membentuk frasa.",
-        "Murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna secara individu."
+        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: s+a=sa, b+u+n=bun; sa+bun, ti+su, ka+in; sabun tangan, tisu bersih, kain bersih",
+        "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+        "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
       ],
-      "assessment": "Guru: Semak tiga perkataan dan satu frasa individu.",
+      "assessment": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
       "source_page": "56",
       "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
     },
@@ -1983,7 +1983,7 @@
       "source_week": "M22",
       "stage": "Bacaan berpandu",
       "activity_summary": [
-        "Guru memodelkan bacaan perkataan, frasa dan ayat: kain, meja, kain bersih; Ali lap meja. Mei susun buku.",
+        "Guru memodelkan bacaan perkataan, frasa dan ayat: kain, meja, kain bersih; Ali mengelap meja. Mei menyusun buku.",
         "Murid membaca perkataan dan frasa dahulu, kemudian berlatih membaca ayat berpasangan.",
         "Murid membaca dua ayat secara individu dengan sebutan yang betul."
       ],
@@ -2007,11 +2007,11 @@
       "source_week": "M22",
       "stage": "Latihan menulis",
       "activity_summary": [
-        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: me+ja, ka+in, bu+ku; meja bersih, kain bersih, buku bersih",
-        "Murid menyusun kad suku kata, membaca perkataan dan menggabungkan kad untuk membentuk frasa.",
-        "Murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna secara individu."
+        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: m+e=me, j+a=ja; me+ja, ka+in, bu+ku; meja bersih, kain bersih, buku bersih",
+        "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+        "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
       ],
-      "assessment": "Guru: Semak tiga perkataan dan satu frasa individu.",
+      "assessment": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
       "source_page": "56",
       "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
     },
@@ -3255,11 +3255,11 @@
       "source_week": "M31",
       "stage": "Latihan menulis",
       "activity_summary": [
-        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: ra+kan, ka+wan, sa+ma; rakan baik, kawan saya, main bersama",
-        "Murid menyusun kad suku kata, membaca perkataan dan menggabungkan kad untuk membentuk frasa.",
-        "Murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna secara individu."
+        "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: r+a=ra, k+a+n=kan; ra+kan, ka+wan, sa+ma; rakan baik, kawan saya, main bersama",
+        "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+        "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
       ],
-      "assessment": "Guru: Semak tiga perkataan dan satu frasa individu.",
+      "assessment": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
       "source_page": "56",
       "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
     },
@@ -3375,7 +3375,7 @@
       "source_week": "M32",
       "stage": "Bacaan berpandu",
       "activity_summary": [
-        "Guru memodelkan bacaan perkataan, frasa dan ayat: meja, buku, buku rakan; Ravi susun meja. Aina susun buku.",
+        "Guru memodelkan bacaan perkataan, frasa dan ayat: meja, buku, buku rakan; Ravi menyusun meja. Aina menyusun buku.",
         "Murid membaca perkataan dan frasa dahulu, kemudian berlatih membaca ayat berpasangan.",
         "Murid membaca dua ayat secara individu dengan sebutan yang betul."
       ],
