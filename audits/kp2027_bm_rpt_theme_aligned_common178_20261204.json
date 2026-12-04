@@ -1,7 +1,7 @@
 {
   "status": "DRAFT_RPT_ALIGNMENT_NOT_FOR_PUBLICATION",
   "source_blob": "da4baead5f0e2f95f62b9e65e931a6d7baefba22",
-  "notes": "One common 178-PdP content sequence for both groups. Dates in this draft are source A reference only; school-group calendar dates must be aligned separately before RPT publication. Theme distribution editorial; no official KPM unit numbering asserted. RPT and RPH candidate titles, SK/SP and evidence paired. Existing published RPT untouched.",
+  "notes": "One common 178-PdP content sequence for both groups. Dates in this draft are source A reference only; school-group calendar dates must be aligned separately before RPT publication. Theme distribution editorial; no official KPM unit numbering asserted. RPT and RPH candidate titles, SK/SP and evidence paired. Existing published RPT untouched. Printed SK text matches the existing production DK correction in bm.lesson(); source_sk retains the original raw wording when corrected.",
   "theme_batches": [
     {
       "n": 1,
@@ -150,7 +150,7 @@
       "skill": "Menulis",
       "title": "Corak Hiasan Bingkai Keluarga",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -165,7 +165,8 @@
       ],
       "assessment": "Guru menyemak hasil dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 5,
@@ -294,7 +295,7 @@
       "skill": "Menulis",
       "title": "Lakaran Corak Alas Meja",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -309,7 +310,8 @@
       ],
       "assessment": "Guru menyemak hasil dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 11,
@@ -438,7 +440,7 @@
       "skill": "Menulis",
       "title": "Bentuk Abjad pada Kad Keluarga",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -453,7 +455,8 @@
       ],
       "assessment": "Guru memeriksa tiga hasil bentuk dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 17,
@@ -558,7 +561,7 @@
       "skill": "Menulis",
       "title": "Tekap Abjad pada Label Barang",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -573,7 +576,8 @@
       ],
       "assessment": "Guru memeriksa tiga hasil bentuk dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 22,
@@ -678,7 +682,7 @@
       "skill": "Menulis",
       "title": "Salin Perkataan dan Ayat Keluarga",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.3",
       "sp": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
       "duration": 60,
@@ -693,7 +697,8 @@
       ],
       "assessment": "Guru menanda lima hasil penyalinan individu mengikut bentuk, ejaan dan jarak.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 27,
@@ -702,7 +707,7 @@
       "skill": "Membaca",
       "title": "Baca Dialog Keluarga dengan Intonasi",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -717,7 +722,8 @@
       ],
       "assessment": "Guru menanda bacaan tiga ayat serta satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 28,
@@ -774,7 +780,7 @@
       "skill": "Membaca",
       "title": "Baca Dialog Meminta Izin",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -789,7 +795,8 @@
       ],
       "assessment": "Guru menanda bacaan tiga ayat serta satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 31,
@@ -822,7 +829,7 @@
       "skill": "Membaca",
       "title": "Baca Maklumat Kegiatan Keluarga",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -837,7 +844,8 @@
       ],
       "assessment": "Guru merekod dua jawapan individu berdasarkan maklumat dalam petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 33,
@@ -918,7 +926,7 @@
       "skill": "Membaca",
       "title": "Di perpustakaan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -933,7 +941,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 37,
@@ -966,7 +975,7 @@
       "skill": "Membaca",
       "title": "Gotong-royong",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -981,7 +990,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 39,
@@ -1062,7 +1072,7 @@
       "skill": "Membaca",
       "title": "Perpustakaan komuniti",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -1077,7 +1087,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 43,
@@ -1110,7 +1121,7 @@
       "skill": "Membaca",
       "title": "Nota jiran",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -1125,7 +1136,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 45,
@@ -1206,7 +1218,7 @@
       "skill": "Membaca",
       "title": "Taman kejiranan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -1221,7 +1233,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 49,
@@ -1254,7 +1267,7 @@
       "skill": "Membaca",
       "title": "Pesanan di taman",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -1269,7 +1282,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 51,
@@ -1350,7 +1364,7 @@
       "skill": "Membaca",
       "title": "Notis perpustakaan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -1365,7 +1379,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 55,
@@ -1374,7 +1389,7 @@
       "skill": "Menulis",
       "title": "Corak hiasan dewan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -1389,7 +1404,8 @@
       ],
       "assessment": "Guru: Semak dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 56,
@@ -1494,7 +1510,7 @@
       "skill": "Membaca",
       "title": "Pesanan kepada rakan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -1509,7 +1525,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 61,
@@ -1518,7 +1535,7 @@
       "skill": "Menulis",
       "title": "Corak poster komuniti",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -1533,7 +1550,8 @@
       ],
       "assessment": "Guru: Semak dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 62,
@@ -1638,7 +1656,7 @@
       "skill": "Menulis",
       "title": "Tekap abjad kemudahan awam",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -1653,7 +1671,8 @@
       ],
       "assessment": "Guru: Periksa tiga hasil pembentukan dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 67,
@@ -1758,7 +1777,7 @@
       "skill": "Menulis",
       "title": "Salin amalan bersih",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.3",
       "sp": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
       "duration": 60,
@@ -1773,7 +1792,8 @@
       ],
       "assessment": "Guru: Semak lima hasil penyalinan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 72,
@@ -1878,7 +1898,7 @@
       "skill": "Membaca",
       "title": "Baca dialog mencuci tangan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -1893,7 +1913,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 77,
@@ -2022,7 +2043,7 @@
       "skill": "Membaca",
       "title": "Baca dialog bilik bersih",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -2037,7 +2058,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 83,
@@ -2094,7 +2116,7 @@
       "skill": "Membaca",
       "title": "Baca dialog makanan sihat",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -2109,7 +2131,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 86,
@@ -2142,7 +2165,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat sarapan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -2157,7 +2180,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 88,
@@ -2238,7 +2262,7 @@
       "skill": "Membaca",
       "title": "Baca dialog aktiviti fizikal",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -2253,7 +2277,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 92,
@@ -2286,7 +2311,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat rutin sihat",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -2301,7 +2326,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 94,
@@ -2382,7 +2408,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat bilik bersih",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -2397,7 +2423,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 98,
@@ -2406,7 +2433,7 @@
       "skill": "Menulis",
       "title": "Corak label kebersihan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -2421,7 +2448,8 @@
       ],
       "assessment": "Guru: Semak dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 99,
@@ -2430,7 +2458,7 @@
       "skill": "Membaca",
       "title": "Respons terhadap pesanan kebersihan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -2445,7 +2473,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 100,
@@ -2526,7 +2555,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat keselamatan kelas",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -2541,7 +2570,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 104,
@@ -2550,7 +2580,7 @@
       "skill": "Menulis",
       "title": "Corak kad keselamatan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -2565,7 +2595,8 @@
       ],
       "assessment": "Guru: Semak dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 105,
@@ -2574,7 +2605,7 @@
       "skill": "Membaca",
       "title": "Respons kepada pesanan keselamatan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -2589,7 +2620,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 106,
@@ -2670,7 +2702,7 @@
       "skill": "Membaca",
       "title": "Baca respons di koridor",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -2685,7 +2717,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 110,
@@ -2694,7 +2727,7 @@
       "skill": "Menulis",
       "title": "Tekap abjad kad keselamatan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -2709,7 +2742,8 @@
       ],
       "assessment": "Guru: Periksa tiga hasil pembentukan dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 111,
@@ -2814,7 +2848,7 @@
       "skill": "Membaca",
       "title": "Respons kepada notis kelas",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -2829,7 +2863,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 116,
@@ -2838,7 +2873,7 @@
       "skill": "Menulis",
       "title": "Tekap abjad pada label amaran rekaan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -2853,7 +2888,8 @@
       ],
       "assessment": "Guru: Periksa tiga hasil pembentukan dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 117,
@@ -2982,7 +3018,7 @@
       "skill": "Menulis",
       "title": "Salin pesanan keselamatan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.3",
       "sp": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
       "duration": 60,
@@ -2997,7 +3033,8 @@
       ],
       "assessment": "Guru: Semak lima hasil penyalinan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 123,
@@ -3126,7 +3163,7 @@
       "skill": "Menulis",
       "title": "Salin ayat keselamatan di rumah",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.3",
       "sp": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
       "duration": 60,
@@ -3141,7 +3178,8 @@
       ],
       "assessment": "Guru: Semak lima hasil penyalinan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 129,
@@ -3414,7 +3452,7 @@
       "skill": "Membaca",
       "title": "Baca dialog persahabatan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -3429,7 +3467,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 141,
@@ -3558,7 +3597,7 @@
       "skill": "Membaca",
       "title": "Baca dialog sambutan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -3573,7 +3612,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 147,
@@ -3630,7 +3670,7 @@
       "skill": "Membaca",
       "title": "Baca dialog membantu rakan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -3645,7 +3685,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 150,
@@ -3654,7 +3695,7 @@
       "skill": "Menulis",
       "title": "Corak poster perpaduan",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -3669,7 +3710,8 @@
       ],
       "assessment": "Guru: Semak dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 151,
@@ -3678,7 +3720,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat aktiviti bersama",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -3693,7 +3735,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 152,
@@ -3774,7 +3817,7 @@
       "skill": "Membaca",
       "title": "Baca dialog pameran seni",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.1",
       "sp": "Membaca ayat dengan sebutan yang betul dan intonasi yang sesuai untuk memahami konteks.",
       "duration": 60,
@@ -3789,7 +3832,8 @@
       ],
       "assessment": "Guru: Tandakan tiga bacaan dan satu jawapan konteks.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 156,
@@ -3798,7 +3842,7 @@
       "skill": "Menulis",
       "title": "Lakaran corak kraf",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.1",
       "sp": "Melakar pelbagai bentuk atau corak yang sesuai.",
       "duration": 60,
@@ -3813,7 +3857,8 @@
       ],
       "assessment": "Guru: Semak dua lakaran individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 157,
@@ -3870,7 +3915,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat pameran",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -3885,7 +3930,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 160,
@@ -3894,7 +3940,7 @@
       "skill": "Menulis",
       "title": "Tekap abjad kad seni",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -3909,7 +3955,8 @@
       ],
       "assessment": "Guru: Periksa tiga hasil pembentukan dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 161,
@@ -3918,7 +3965,7 @@
       "skill": "Membaca",
       "title": "Respons sopan tentang karya",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -3933,7 +3980,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 162,
@@ -4014,7 +4062,7 @@
       "skill": "Membaca",
       "title": "Baca maklumat muzik",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.2",
       "sp": "Membaca untuk memahami maklumat daripada bahan berdasarkan konteks.",
       "duration": 60,
@@ -4029,7 +4077,8 @@
       ],
       "assessment": "Guru: Catat dua jawapan individu dan semak berdasarkan petikan.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 166,
@@ -4038,7 +4087,7 @@
       "skill": "Menulis",
       "title": "Bentuk abjad pada kad irama",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.2",
       "sp": "Membentuk dan menekap abjad dengan betulnya.",
       "duration": 60,
@@ -4053,7 +4102,8 @@
       ],
       "assessment": "Guru: Periksa tiga hasil pembentukan dan tekapan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 167,
@@ -4062,7 +4112,7 @@
       "skill": "Membaca",
       "title": "Respons sopan kepada persembahan",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -4077,7 +4127,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 168,
@@ -4158,7 +4209,7 @@
       "skill": "Membaca",
       "title": "Respons sopan kepada kad pameran",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -4173,7 +4224,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 172,
@@ -4182,7 +4234,7 @@
       "skill": "Menulis",
       "title": "Salin perkataan seni",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.3",
       "sp": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
       "duration": 60,
@@ -4197,7 +4249,8 @@
       ],
       "assessment": "Guru: Semak lima hasil penyalinan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     },
     {
       "pdp": 173,
@@ -4302,7 +4355,7 @@
       "skill": "Membaca",
       "title": "Respons sopan pada nota seni",
       "sk_code": "3.2",
-      "sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat.",
+      "sk": "Membaca dan memahami pelbagai maklumat penting secara jelas dan tepat.",
       "sp_code": "3.2.3",
       "sp": "Membaca untuk memberikan respons berdasarkan konteks secara sopan.",
       "duration": 60,
@@ -4317,7 +4370,8 @@
       ],
       "assessment": "Guru: Catat ketepatan dan kesopanan tiga respons individu.",
       "source_page": "51",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Membaca dan memahami pelbagai maklumat penting dengan jelas dan tepat."
     },
     {
       "pdp": 178,
@@ -4326,7 +4380,7 @@
       "skill": "Menulis",
       "title": "Salin ayat karya seni",
       "sk_code": "4.1",
-      "sk": "Menulis ayat secara mekanis.",
+      "sk": "Menulis ayat secara mekanis dengan betulnya dan kemasnya.",
       "sp_code": "4.1.3",
       "sp": "Menyalin abjad, suku kata, perkataan, frasa dan ayat.",
       "duration": 60,
@@ -4341,7 +4395,8 @@
       ],
       "assessment": "Guru: Semak lima hasil penyalinan individu.",
       "source_page": "56",
-      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1"
+      "source_status": "SEMAKAN PELAKSANAAN • berpandukan RPT agihan dan SP penataran BM SK Tahun 1",
+      "source_sk": "Menulis ayat secara mekanis."
     }
   ]
 }
