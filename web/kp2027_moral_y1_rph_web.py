@@ -118,11 +118,22 @@ def check_production(*, full=True):
     except Exception as exc:
         log.warning("KP2027_MORAL_Y1_PILOT_PENDING %s",type(exc).__name__)
 
-def create_blueprint(*, sjkc=False):
-    from web import kp2027_moral_sjkc_y1 as textbook
-    bp=Blueprint("kp2027_moral_sjkc_y1_rph" if sjkc else "kp2027_moral_y1_rph",__name__)
-    prefix="/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc" if sjkc else "/api/kp2027/sk/tahun-1/pendidikan-moral"
-    flag=textbook.FLAG if sjkc else FLAG
+def create_blueprint(*, sjkc=False, pj_sjkc=False):
+    if sjkc and pj_sjkc:
+        raise ValueError("Choose only one SJKC edition")
+    if pj_sjkc:
+        from web import kp2027_pj_sjkc_y1 as textbook
+        bp=Blueprint("kp2027_pj_sjkc_y1_rph",__name__)
+        prefix="/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc"
+        stem="CIKGULAJU_KP2027_PJ_SJKC_T1"
+    else:
+        from web import kp2027_moral_sjkc_y1 as textbook
+        bp=Blueprint("kp2027_moral_sjkc_y1_rph" if sjkc else "kp2027_moral_y1_rph",__name__)
+        prefix="/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc" if sjkc else "/api/kp2027/sk/tahun-1/pendidikan-moral"
+        stem="CIKGULAJU_KP2027_MORAL_SJKC_T1" if sjkc else "CIKGULAJU_KP2027_MORAL_Y1"
+    textbook_edition=sjkc or pj_sjkc
+    flag=textbook.FLAG if textbook_edition else FLAG
+    subject_label=textbook.LABEL if textbook_edition else "Pendidikan Moral KP2027"
 
     @bp.after_request
     def private_headers(resp):
@@ -151,14 +162,14 @@ def create_blueprint(*, sjkc=False):
     @bp.get(prefix+"/available")
     def available():
         if os.getenv(flag)!="1":
-            return error("RPH Pendidikan Moral KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
+            return error(f"RPH {subject_label} belum diaktifkan.",503,"PILOT_DISABLED")
         _,_,denied=account_for_request()
         if denied is not None:return denied
         try:
-            if sjkc:
+            if textbook_edition:
                 rows=textbook.inventory()
                 return jsonify({"lessons":sorted(rows),"items":textbook.public_items(rows),
-                    "source":"kp2027-moral-sjkc-y1-textbook","label":textbook.LABEL,
+                    "source":"kp2027-pj-sjkc-y1-textbook" if pj_sjkc else "kp2027-moral-sjkc-y1-textbook","label":textbook.LABEL,
                     "academic_status":"SEMAKAN PELAKSANAAN"})
             rows={n:row for n,row in inventory().items() if released(n)}
         except (ValueError,KeyError,OSError):
@@ -170,7 +181,7 @@ def create_blueprint(*, sjkc=False):
     @bp.post(prefix+"/download")
     def download():
         if os.getenv(flag)!="1":
-            return error("RPH Pendidikan Moral KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
+            return error(f"RPH {subject_label} belum diaktifkan.",503,"PILOT_DISABLED")
         if request.headers.get("Origin")!=ORIGIN:
             return error("Permintaan mesti daripada Web CikguLaju.",403,"ORIGIN_REQUIRED")
         if not request.is_json or not 0<(request.content_length or 0)<=1024:
@@ -180,7 +191,7 @@ def create_blueprint(*, sjkc=False):
                 or set(payload)-{"lesson","format"}-EXTRA_FIELDS):
             return error("Pilihan RPH tidak sah.",400,"INVALID_SELECTION")
         number,fmt=payload["lesson"],payload["format"]
-        if type(number) is not int or not (number in textbook.APPROVED if sjkc else released(number)) or not isinstance(fmt,str) or fmt not in FMTS:
+        if type(number) is not int or not (number in textbook.APPROVED if textbook_edition else released(number)) or not isinstance(fmt,str) or fmt not in FMTS:
             return error("PdP belum tersedia.",404,"LESSON_NOT_AVAILABLE")
         config,account,denied=account_for_request()
         if denied is not None:return denied
@@ -191,7 +202,7 @@ def create_blueprint(*, sjkc=False):
                 return error("Baki janaan tidak dapat disahkan.",503,"TRIAL_UNVERIFIED")
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
-            word,pdf=(textbook.render_pair if sjkc else render_pair)(number,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
+            word,pdf=(textbook.render_pair if textbook_edition else render_pair)(number,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
             output=word if fmt=="word" else pdf
         except TeacherFieldError as exc:
             return error(str(exc),400,"INVALID_TEACHER_FIELDS")
@@ -208,7 +219,7 @@ def create_blueprint(*, sjkc=False):
             trial_remaining=result["remaining"]
         ext,mime=FMTS[fmt]
         resp=send_file(BytesIO(output),mimetype=mime,as_attachment=True,
-            download_name=(f"CIKGULAJU_KP2027_MORAL_SJKC_T1_PDP{number:03d}.{ext}" if sjkc else f"CIKGULAJU_KP2027_MORAL_Y1_PDP{number:03d}.{ext}"),conditional=False)
+            download_name=f"{stem}_PDP{number:03d}.{ext}",conditional=False)
         resp.headers["X-RPH-QA-Status"]="SEMAKAN-PELAKSANAAN"
         if trial_remaining is not None:resp.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
         return resp
