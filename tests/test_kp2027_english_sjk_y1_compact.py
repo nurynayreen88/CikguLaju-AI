@@ -52,7 +52,7 @@ class CompactSjkTest(unittest.TestCase):
 
     def test_compact_retains_standards_materials_and_teacher(self):
         original=self.sample()
-        row={"lesson":1,"title":"Hello and good morning"}
+        row={"lesson":1,"title":"Hello and good morning","learning_standard":"2.2.1"}
         with patch.object(sjk.source,"personalize",return_value=(original,[])):
             word,expected=sjk.compact_word(original,row)
         d=Document(io.BytesIO(word))
@@ -63,10 +63,12 @@ class CompactSjkTest(unittest.TestCase):
             self.assertEqual(d.tables[1].cell(i,1).text,old.tables[1].cell(i,1).text)
         self.assertEqual(d.tables[-1].cell(1,1).text,"Manual reflection.")
         main=d.tables[2].cell(2,1).paragraphs
-        self.assertEqual(len(main),6)
-        for i in (0,2,4):
+        self.assertEqual(len(main),9)
+        for i in (0,3,6):
             self.assertTrue(main[i].runs[0].bold)
             self.assertTrue(main[i+1].text.startswith("1. "))
+            self.assertTrue(main[i+2].text.startswith("2. "))
+            self.assertGreater(len(main[i+2].text.split()),12)
         self.assertIn(sjk.activities()[1]["criterion"],expected)
         self.assertNotIn("V2",d.tables[0].cell(0,0).text)
 
