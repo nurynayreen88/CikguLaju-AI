@@ -1,0 +1,254 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Six final draft plans only. All prior source/academic holds retained. Null pages/standards are intentional and must not be filled with guessed data. PdP094 must use a separate PBD adapter.",
+  "records": [
+    {
+      "pdp": 71,
+      "source_blob": "993a3fc941d1ffbf644a6a96429bc1c59f66b0a8",
+      "title": "Permainan Gaya Hidup Sihat",
+      "sp": "5.1.4 (ii), (iii)",
+      "volume": 1,
+      "page": null,
+      "unit": "Unit 9: Aktifkan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Memberikan empat respons yang tepat menggunakan kata sendi nama dan kata arah dalam permainan bahasa rekaan guru.",
+      "activities": [
+        {
+          "title": "Kenali kad arahan",
+          "steps": [
+            "Guru menyediakan empat kad arahan rekaan guru menggunakan frasa dari kiri, ke hadapan, di belakang dan di sebelah.",
+            "Murid mengenal pasti kata sendi nama dan kata arah yang terdapat pada kad.",
+            "Murid memadankan setiap arahan dengan gambar kedudukan yang sesuai."
+          ]
+        },
+        {
+          "title": "Permainan bahasa berpandu",
+          "steps": [
+            "Guru menyediakan permainan kad di atas meja dengan giliran yang jelas.",
+            "Murid bergilir membaca arahan dan menggerakkan penanda mengikut kedudukan yang dinyatakan.",
+            "Murid memberikan empat respons menggunakan kata sendi nama dan kata arah yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak respons individu",
+          "steps": [
+            "Guru menunjukkan empat kad situasi dalam urutan berbeza.",
+            "Murid memberikan respons sendiri dan menyatakan kedudukan penanda.",
+            "Guru menilai ketepatan empat respons serta membimbing pembetulan kata tugas."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua kad arahan bergambar dan pilihan kata yang terhad.",
+      "extension": "Murid membina dua kad arahan tambahan dan menguji kefahaman pasangan.",
+      "release_hold": "Konflik BT m/s 60 berbanding 62 dan padanan SP; permainan ini cadangan guru sahaja, bukan arahan asal BT."
+    },
+    {
+      "pdp": 92,
+      "source_blob": "1293f9bc4ea3e4bb3c3ad5a935e1995c7eb5459f",
+      "title": "Asal Usul Nama Baling, Kedah",
+      "sp": "2.3.1 (iii)",
+      "volume": 1,
+      "page": "76",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyatakan tiga nilai dengan satu bukti peristiwa bagi setiap nilai daripada petikan.",
+      "activities": [
+        {
+          "title": "Baca semula cerita",
+          "steps": [
+            "Guru membimbing murid membaca semula cerita asal usul nama Baling berdasarkan bahan.",
+            "Murid memilih tiga tindakan petani daripada bahagian yang belum diteliti sekiranya tersedia.",
+            "Murid mencatat peristiwa yang dipilih tanpa menambah fakta sejarah luar petikan."
+          ]
+        },
+        {
+          "title": "Tafsir tindakan dan nilai",
+          "steps": [
+            "Guru memodelkan hubungan satu tindakan dengan nilai yang disokong teks.",
+            "Murid berpasangan membandingkan tiga tindakan dan memilih nilai yang sesuai.",
+            "Murid menulis tiga nilai berserta bukti peristiwa bagi setiap nilai."
+          ]
+        },
+        {
+          "title": "Semak bukti nilai",
+          "steps": [
+            "Murid menunjukkan petikan yang menyokong setiap nilai kepada pasangan.",
+            "Pasangan menyemak kesesuaian bukti dan alasan yang diberikan.",
+            "Guru menilai tiga padanan nilai dengan bukti dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan satu peristiwa yang ditandakan dan dua pilihan nilai.",
+      "extension": "Murid menerangkan cara mengamalkan salah satu nilai dalam kehidupan.",
+      "release_hold": "SP 2.3.1 (iii) dalam RPT berbeza daripada 2.3.1 (ii) bagi PdP087; padanan subkemahiran belum disahkan."
+    },
+    {
+      "pdp": 94,
+      "source_blob": "966e46f4a39d618e4e90445fd1315588c6afe081",
+      "title": "Penilaian Tema 4",
+      "sp": null,
+      "sk": null,
+      "volume": 1,
+      "page": "81",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "kind": "PBD_THEME",
+      "criteria": "Mengemukakan empat bukti pentaksiran yang meliputi seni bahasa, bacaan, tatabahasa dan penulisan.",
+      "activities": [
+        {
+          "title": "Persediaan empat stesen PBD",
+          "steps": [
+            "Guru menyediakan empat stesen cadangan menggunakan bahan dan kemahiran Tema Kebudayaan yang telah dipelajari.",
+            "Guru menerangkan tugasan dan bukti yang perlu diserahkan pada setiap stesen.",
+            "Murid meneliti arahan dan bergerak secara bergilir dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Kumpulkan bukti kemahiran",
+          "steps": [
+            "Murid mempersembahkan bahan seni bahasa yang telah dipelajari di stesen pertama.",
+            "Murid menunjukkan kefahaman petikan budaya di stesen bacaan dan membina ayat tanya di stesen tatabahasa.",
+            "Murid menghasilkan penulisan ringkas di stesen penulisan serta menyerahkan empat bukti."
+          ]
+        },
+        {
+          "title": "Maklum balas pentaksiran",
+          "steps": [
+            "Guru menyemak setiap bukti mengikut kemahiran yang telah diajar.",
+            "Murid menerima maklum balas dan membaiki respons yang memerlukan bimbingan.",
+            "Guru merekod bukti PBD sebenar tanpa menetapkan tahap penguasaan secara automatik."
+          ]
+        }
+      ],
+      "remedial": "Ulang tugasan yang belum dikuasai dengan kad panduan dan bimbingan individu.",
+      "extension": "Murid menerangkan hubungan satu amalan budaya dengan nilai yang dipelajari.",
+      "release_hold": "Cadangan pentaksiran tema, bukan SP baharu atau ujian rasmi. Pemetaan SP terdahulu dan instrumen PBD perlu disahkan; penjana biasa tidak boleh mereka SK/SP."
+    },
+    {
+      "pdp": 98,
+      "source_blob": "8902dc8398d034e183ce0c25ed790e2cad58533d",
+      "title": "Kampung Pering",
+      "sp": "5.2.1 (i)",
+      "volume": null,
+      "page": null,
+      "ba_reference": "BA m/s 4–5 (rujukan RPT sahaja, belum diperiksa)",
+      "unit": "Unit 13: Bersikap Mulia",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Mengenal pasti lima kata dasar dalam bahan tambahan rekaan guru bertema kampung.",
+      "activities": [
+        {
+          "title": "Kenali kata dasar",
+          "steps": [
+            "Guru menyediakan kad contoh rekaan guru seperti rumah, jalan, sekolah, kampung dan kawan.",
+            "Murid membaca lima contoh dan memadankannya dengan gambar atau makna.",
+            "Guru membimbing murid mengenal bentuk kata dasar melalui perbandingan dengan contoh kata berimbuhan yang sesuai."
+          ]
+        },
+        {
+          "title": "Cari kata dasar dalam frasa",
+          "steps": [
+            "Guru menyediakan frasa bertema kampung yang dilabel bahan tambahan guru, bukan latihan BA.",
+            "Murid mengenal pasti lima kata dasar yang terdapat dalam frasa.",
+            "Murid mencatat lima kata dasar dan menerangkan bentuknya dengan bimbingan."
+          ]
+        },
+        {
+          "title": "Semak lima kata dasar",
+          "steps": [
+            "Murid menunjukkan lima jawapan kepada pasangan.",
+            "Pasangan memeriksa bentuk kata dan membandingkannya dengan contoh yang diberikan.",
+            "Guru menilai lima pengenalpastian dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua kad kata dasar bergambar sebelum menambah contoh lain.",
+      "extension": "Murid mengenal pasti kata dasar bagi dua kata berimbuhan yang sesuai.",
+      "release_hold": "BA Kampung Pering belum diperoleh. Tiada BT khusus. Aktiviti tambahan guru sahaja; tidak mendakwa kandungan BA asal."
+    },
+    {
+      "pdp": 130,
+      "source_blob": "ba9163f538ec3d11ec45a0e5bb04bdf4568567b4",
+      "title": "Pokok dalam Kehidupan / Pengayaan",
+      "sp": "5.3.1 (ii)",
+      "volume": 2,
+      "page": "39",
+      "unit": "Unit 18: Mesrai Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Membina tiga ayat penyata gramatis tentang peranan pokok; pembetulan lima perkataan dijadikan latihan sokongan berasingan.",
+      "activities": [
+        {
+          "title": "Teliti konteks peranan pokok",
+          "steps": [
+            "Guru membimbing bacaan bahan tentang peranan pokok berdasarkan rujukan yang perlu disahkan.",
+            "Murid mengenal maklumat berkaitan habitat, teduhan dan penjagaan pokok dalam bahan.",
+            "Murid memadankan kata yang sesuai dengan konteks ayat penyata."
+          ]
+        },
+        {
+          "title": "Bina ayat penyata",
+          "steps": [
+            "Guru membimbing latihan sokongan memilih pengganti bagi lima perkataan yang kurang sesuai dalam bahan suntingan.",
+            "Murid menggunakan kata yang sesuai untuk membina tiga ayat penyata tentang peranan pokok.",
+            "Murid membaca ayat dan memastikan setiap ayat menyatakan fakta atau keadaan dengan jelas."
+          ]
+        },
+        {
+          "title": "Semak hasil pengayaan",
+          "steps": [
+            "Murid membaca tiga ayat penyata kepada pasangan.",
+            "Pasangan menyemak kelengkapan ayat, penggunaan kata dan noktah.",
+            "Guru menilai tiga ayat penyata berdasarkan SP calon dan mencatat pembetulan kata secara berasingan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan rangka subjek dan predikat serta pilihan kata yang sesuai.",
+      "extension": "Murid menulis dua ayat penyata tambahan tentang penjagaan pokok.",
+      "release_hold": "RPT hanya menyenaraikan SP ayat penyata, bukan penyuntingan kata. Sasaran utama dipisahkan daripada latihan sokongan; perubahan objektif dan padanan penuh perlu kelulusan."
+    },
+    {
+      "pdp": 131,
+      "source_blob": "303b7fdc00e920817de136ccac255ef165d44988",
+      "title": "Budaya Sekolah Elis / Pengukuhan",
+      "sp": "2.3.2 (iv)",
+      "volume": 2,
+      "page": "41",
+      "unit": "Unit 18: Mesrai Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Mempersembahkan petikan dengan sebutan dan intonasi sesuai serta menjawab tiga soalan tersurat dan dua soalan bercapah sebagai bukti sokongan.",
+      "activities": [
+        {
+          "title": "Baca dan fahami petikan",
+          "steps": [
+            "Guru membimbing bacaan petikan tentang budaya mengutip sampah selepas rehat.",
+            "Murid mengenal kegiatan murid dan tiga maklumat yang dinyatakan dalam petikan.",
+            "Murid menandakan bahagian bacaan yang memerlukan jeda atau penekanan."
+          ]
+        },
+        {
+          "title": "Latihan persembahan dan kefahaman",
+          "steps": [
+            "Guru memodelkan bacaan petikan dengan sebutan dan intonasi yang sesuai.",
+            "Murid berpasangan berlatih membaca petikan dan membaiki kelancaran.",
+            "Murid menjawab tiga soalan tersurat serta dua soalan bercapah berdasarkan bahan."
+          ]
+        },
+        {
+          "title": "Persembahan dan maklum balas",
+          "steps": [
+            "Murid mempersembahkan petikan pilihan secara individu atau kumpulan kecil.",
+            "Guru menilai sebutan dan intonasi secara berasingan daripada lima jawapan kefahaman.",
+            "Murid membetulkan bacaan dan jawapan selepas menerima maklum balas."
+          ]
+        }
+      ],
+      "remedial": "Gunakan petikan pendek bertanda jeda dan kata kunci bagi soalan kefahaman.",
+      "extension": "Murid menyampaikan cadangan menjaga kebersihan sekolah selepas persembahan bacaan.",
+      "release_hold": "RPT menyenaraikan SP persembahan tetapi objektif asal kefahaman. Penambahan persembahan ialah cadangan, bukan pengesahan padanan rasmi."
+    }
+  ]
+}
