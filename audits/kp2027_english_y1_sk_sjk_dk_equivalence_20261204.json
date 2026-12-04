@@ -1,0 +1,86 @@
+{
+  "schema": "kp2027-english-y1-dk-equivalence-1",
+  "date": "2026-12-04",
+  "year": 1,
+  "status": "CURRICULUM_MATCH_TIME_ALLOCATION_UNVERIFIED",
+  "source": {
+    "sk": {
+      "isbn": "978-967-420-799-1",
+      "sha256": "c15b2c62ed1d4c1f8767acc61c8ba0580432ce4fbe013a76fae3597c930c2986",
+      "pdf_pages": 72
+    },
+    "sjk": {
+      "isbn": "978-967-420-800-4",
+      "sha256": "fcf412353c272cdd0506e6c8a08a985ad3600ba7bdc140dd39bfaab445f47844",
+      "pdf_pages": 73
+    }
+  },
+  "method": "Compared source PDF text by page and by learning-standard column bounds, geometric reading order, Unicode NFKC and whitespace normalization. Removed page headers and page numbers by clipping, not substantive text.",
+  "standards": {
+    "pdf_pages": [
+      37,
+      38,
+      43,
+      47,
+      48,
+      53,
+      54
+    ],
+    "exact_match": true,
+    "active": {
+      "listening": 5,
+      "speaking": 4,
+      "reading": 9,
+      "writing": 6,
+      "total": 24
+    },
+    "no_learning_standard": [
+      "2.3.1",
+      "4.3.1",
+      "4.3.2"
+    ]
+  },
+  "other_exact_body_pages": {
+    "learning_content": [
+      36,
+      42,
+      46,
+      52
+    ],
+    "performance_standards": [
+      39,
+      44,
+      49,
+      55
+    ],
+    "language_arts": [
+      58
+    ],
+    "language_awareness": [
+      60,
+      61
+    ],
+    "phonics": [
+      66,
+      67
+    ]
+  },
+  "textbook": {
+    "title": "Bright Minds",
+    "isbn": "978-983-49-6114-5",
+    "same_edition": true
+  },
+  "decision": {
+    "label": "Bahasa Inggeris SJK",
+    "school_types": [
+      "SJKC",
+      "SJKT"
+    ],
+    "version_label": null,
+    "reuse_existing_textbook_based_bank": true,
+    "existing_bank_lesson_count": 150,
+    "official_sjk_time_allocation_verified": false,
+    "release_ready": false,
+    "notes": "Reuse content where suitable; verify SJK annual hours before deciding RPT lesson count and duration. Adapt header and reference to SJK DK; no duplicate storage, no V1/V2 label for SJK. Do not change current SK production or activate SJK on curriculum match alone. Glossary examples and document metadata not certified identical."
+  }
+}
