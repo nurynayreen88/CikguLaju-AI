@@ -8,6 +8,7 @@ import re
 from bs4 import BeautifulSoup
 from docx import Document
 from docx.shared import Cm, Pt
+from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web.kp2027_bm_premium_candidate_20261204 import _table, _xml, _p, _gap, _body_row, COLOR
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -274,8 +275,10 @@ def print_reference(n):
 
 FOLLOWUP_DRAFTS = (58,59,60,66,68,70,77,78,79,80,91,93,112,113,149)
 
-def draft_word(n):
-    if n not in render_numbers():raise ValueError("Only reviewed draft metadata may be rendered")
+def draft_word(n, teacher_payload=None):
+    # Accept only the existing validated Web form fields. Blank by default.
+    fields=parse_teacher_fields({} if teacher_payload is None else teacher_payload)
+    if type(n) is not int or n not in render_numbers():raise ValueError("Only reviewed draft metadata may be rendered")
     r=print_record(n); ref=print_reference(n)
     if norm(r["title"])!=ref["title"]:raise ValueError("RPT title mismatch")
     if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
@@ -298,7 +301,9 @@ def draft_word(n):
         p.paragraph_format.tab_stops.add_tab_stop(Pt(75.1))
         run=p.add_run("\t: "+value);run.bold=False;run.font.size=Pt(11)
     _p(right,"Maklumat Kelas",bold=True,before=0,after=1,first=True)
-    for label in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"):_p(right,label,before=0,after=1)
+    for label in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"):
+        value=fields[label]
+        _p(right,label+(" "+value if value else ""),before=0,after=1)
     _gap(d)
     values=[("Standard Kandungan",ref["sk"]),("Standard Pembelajaran",ref["sp"]),("Objektif Pembelajaran",obj),("Kriteria Kejayaan",r["criteria"]),("EMK / Nilai",emk),("PAK21 / KBAT",pak),("BBM",bbm),("Pentaksiran / PBD",r["criteria"])]
     t=_table(d,len(values),(4.65,13.85))
@@ -314,5 +319,6 @@ def draft_word(n):
     for i,label in enumerate(("Pemulihan / Pengayaan","Refleksi")):_p(footer.cell(i,0),label,bold=True,first=True)
     for i,(label,key) in enumerate((("Pemulihan: ","remedial"),("Pengayaan: ","extension"))):
         p=_p(footer.cell(0,1),label,bold=True,before=0,after=1,first=i==0);p.add_run(r[key])
-    _p(footer.cell(1,1),reflection_text(r["criteria"]),first=True)
+    reflection=fields["_reflection"] if fields["_reflection_mode"]=="manual" else reflection_text(r["criteria"])
+    _p(footer.cell(1,1),reflection,first=True)
     b=BytesIO();d.save(b);return b.getvalue()
