@@ -16,6 +16,7 @@ SOURCES = (
     ("004_016", "ddcfff2fe2ce5051e9b9284fa995e2261c8d6c62"),
     ("017_033", "31fa7add3df5fd974ba88a3d50c6c813701e1173"),
     ("034_067", "54dcafba4ab10424942746731e04094edc74009c"),
+    ("068_100", "b81f6389c60c02a4d6219b36a4e9347edb3c2a20"),
 )
 COLOR = "E7EFF7"
 BORDER = "A7B5C4"
@@ -39,7 +40,7 @@ def expanded():
                 a["title"].strip() and 3<=len(a["steps"])<=5 and all(s.strip() for s in a["steps"])
                 for a in row["activities"]), "Incomplete activities")
             result[n]=row["activities"]
-    thematic.require(list(result)==list(range(1,68)), "Incomplete Themes 1–2")
+    thematic.require(list(result)==list(range(1,101)), "Incomplete Themes 1–3")
     return result
 
 def _xml(parent,tag,attrs):
