@@ -53,8 +53,10 @@ def identity_status(ref,theme,unit,topic,row):
     label=re.sub(r"^PdP\s+0*\d+\s*[:.·–—-]?\s*","",label,flags=re.I)
     if label:title.add(normalized(label))
     topic_titles=labels(topic,("label","title","name","tajuk"))
-    # Topic title is a fallback only where lesson title is not provided.
-    if not title or title=={""}:title=topic_titles
+    # The authoritative API groups lessons under their actual topic label.
+    # Lesson label may be a skill or SP label, not a title. Keep both exact
+    # title candidates, but retain the independent theme and unit checks.
+    title |= topic_titles
     theme_names=labels(theme,("label","name","title","theme","tema"))
     unit_names=labels(unit,("label","name","title","unit"))
     t=normalized(ref["title"]);th=normalized(ref["theme"]);u=normalized(ref["unit"])
@@ -103,7 +105,12 @@ def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1,reference=
                         if reference is not None:
                             if n in reference:
                                 status,flags=identity_status(reference[n],theme,unit,topic,row)
-                                identity_rows.append({'pdp':n,'status':status,'fields':flags})
+                                matches=[ref_no for ref_no,ref in reference.items()
+                                         if identity_status(ref,theme,unit,topic,row)[0]=="MATCH_METADATA"]
+                                identity_rows.append({'pdp':n,'status':status,'fields':flags,
+                                                      'candidate_reference_pdps':matches,
+                                                      'cross_number_status':("UNIQUE" if len(matches)==1 else
+                                                                             "AMBIGUOUS" if matches else "UNRESOLVED")})
                             else:identity_rows.append({'pdp':n,'status':'OUTSIDE_REFERENCE'})
                     if not any(str(row.get(field) or "").strip() for field in ("skill_focus","skill","kemahiran")):
                         missing_skill+=1
@@ -118,6 +125,8 @@ def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1,reference=
             "numbers_outside_reference":sorted(set(numbers)-expected),
             "identity_comparison":identity_rows if reference is not None else None,
             "identity_matches":sum(x["status"]=="MATCH_METADATA" for x in identity_rows) if reference is not None else None,
+            "unique_cross_number_candidates":sum(x.get("cross_number_status")=="UNIQUE" for x in identity_rows) if reference is not None else None,
+            "ambiguous_cross_number_candidates":sum(x.get("cross_number_status")=="AMBIGUOUS" for x in identity_rows) if reference is not None else None,
             "download_verified":False}
 
 def main():
