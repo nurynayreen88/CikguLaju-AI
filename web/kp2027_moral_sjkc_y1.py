@@ -62,3 +62,22 @@ def render_rpt(identity=None,converter=None):
     if builder.verify_rpt(pdf,rows)!=RPT_PAGES:
         raise ValueError("RPT pagination changed")
     return word,pdf
+
+
+def check_production():
+    """Opt-in synthetic production check, no session or quota mutation."""
+    import logging
+    log=logging.getLogger("gunicorn.error")
+    try:
+        rows=inventory()
+        rpt_word_master_remote.warmup(timeout=90)
+        fields={"teacher_class":"1 QA","teacher_date":"2027-01-04",
+            "teacher_start":"08:00","teacher_end":"08:30","teacher_students":"25",
+            "reflection_mode":"manual","reflection":"Refleksi ujian."}
+        for n in (1,18,42,76,113):
+            word,pdf=render_pair(n,fields)
+            log.info("KP2027_MORAL_SJKC_RPH_PASS lesson=%03d",n)
+        word,pdf=render_rpt()
+        log.info("KP2027_MORAL_SJKC_REAL_QA_OK lessons=%d samples=5 rpt_pages=%d",len(rows),RPT_PAGES)
+    except Exception as exc:
+        log.warning("KP2027_MORAL_SJKC_REAL_QA_FAILED type=%s",type(exc).__name__)

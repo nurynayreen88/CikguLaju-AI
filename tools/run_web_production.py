@@ -444,6 +444,9 @@ if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_RPT_PROBE") == "1":
 if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_QA_PROBE") == "1":
     from web.kp2027_english_sjk_y1_compact import check_production as _english_sjk_probe
     _converter_probes.insert(0, ("english-sjk-real-qa", _english_sjk_probe))
+if os.environ.get("CIKGULAJU_KP2027_MORAL_SJKC_Y1_QA_PROBE") == "1":
+    from web.kp2027_moral_sjkc_y1 import check_production as _moral_sjkc_probe
+    _converter_probes.insert(0, ("moral-sjkc-real-qa", _moral_sjkc_probe))
 # A release probe shares the same converter as the other startup checks.
 # Run it first when explicitly requested; retain mutually exclusive admin modes.
 _upper_pilot_requested = bool(os.environ.get("CIKGULAJU_UPPER_5P_PILOT_RELEASE_SHA"))
