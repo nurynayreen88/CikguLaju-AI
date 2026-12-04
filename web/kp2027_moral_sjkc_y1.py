@@ -3,18 +3,23 @@ from functools import lru_cache
 from io import BytesIO
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web import rpt_word_master_remote
-from tools import build_kp2027_moral_sjkc_y1_v2 as builder
 
 FLAG="CIKGULAJU_KP2027_MORAL_SJKC_Y1_ENABLED"
 RPT_FLAG="CIKGULAJU_KP2027_MORAL_SJKC_Y1_RPT_ENABLED"
 CODE="moral_sjkc"
 LABEL="Pendidikan Moral SJKC"
-FILENAME=builder.PREFIX+"_RPT"
+FILENAME="CIKGULAJU_KP2027_MORAL_SJKC_T1_RPT"
 APPROVED=tuple(range(1,114))
 RPT_PAGES=13
 
+def word_builder():
+    # Import document dependencies only when this edition is actually used.
+    from tools import build_kp2027_moral_sjkc_y1_v2
+    return build_kp2027_moral_sjkc_y1_v2
+
 @lru_cache(maxsize=1)
 def inventory():
+    builder=word_builder()
     rows=builder.inventory()
     if tuple(row["number"] for row in rows)!=APPROVED:
         raise ValueError("Unexpected Moral SJKC inventory")
@@ -26,6 +31,7 @@ def public_items(rows):
             for n,row in sorted(rows.items())]
 
 def render_pair(number,fields,converter=None):
+    builder=word_builder()
     if type(number) is not int or number not in APPROVED:
         raise ValueError("Invalid lesson")
     row=inventory()[number]
@@ -47,6 +53,7 @@ def render_pair(number,fields,converter=None):
     return word,pdf
 
 def render_rpt(identity=None,converter=None):
+    builder=word_builder()
     rows=list(inventory().values())
     out=BytesIO()
     builder.rpt_word(rows,out,identity)
