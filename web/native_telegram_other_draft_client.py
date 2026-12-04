@@ -5,6 +5,7 @@ lessons. It checks every item against source-specific unit, year and PdP
 identity before asking Telegram to render files.
 """
 import io
+import os
 import json
 import re
 from urllib.parse import urlencode
@@ -33,6 +34,13 @@ REVIEWED_ARABIC = {
     (3, "u03"): {f"{lesson:03d}" for lesson in range(29, 45)},
     (3, "u04"): {f"{lesson:03d}" for lesson in range(45, 61)},
 }
+
+
+def arabic_pdf_enabled(year):
+    from web import rpt_word_master_remote
+    return (type(year) is int and 2 <= year <= 6
+            and os.environ.get(f"CIKGULAJU_ARAB_SK_Y{year}_PDF_ENABLED") == "1"
+            and rpt_word_master_remote.configured())
 
 
 def _reviewed_arabic_selection(year, subject, unit, lesson):
@@ -113,6 +121,8 @@ def list_draft_lessons(year,subject,unit,*,opener=None):
             raise NativeRPHUnavailable("Invalid draft RPH formats")
         if subject=="ARAB" and fmts!=["word"]:
             raise NativeRPHUnavailable("Unverified Arabic PDF")
+        if subject=="ARAB" and arabic_pdf_enabled(year):
+            item["formats"] = ["word", "pdf"]
     return out
 
 
@@ -131,6 +141,8 @@ def draft_available(year,subject,unit,lesson,*,opener=None):
         raise NativeRPHUnavailable("No validated formats")
     if subject=="ARAB" and fmts!=["word"]:
         raise NativeRPHUnavailable("Arabic PDF not certified")
+    if subject=="ARAB" and arabic_pdf_enabled(year):
+        fmts = ["word", "pdf"]
     return tuple(fmts), status
 
 
