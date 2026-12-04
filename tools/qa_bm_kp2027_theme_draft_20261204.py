@@ -55,6 +55,7 @@ def main():
             assert len(r["activities"])==3
             aligned=rpt["records"][n-1]
             assert aligned["title"]==r["title"] and aligned["activity_summary"]==r["activities"] and aligned["assessment"]==r["pbd"]
+            assert all(aligned[k]==r[k] for k in ("sk_code","sk","sp_code","sp")), "RPT/RPH standard mismatch"
             doc=out/f"PdP{n:03d}.docx"
             doc.write_bytes(bm._docx(r,FIELDS))
             d=Document(BytesIO(doc.read_bytes()))
