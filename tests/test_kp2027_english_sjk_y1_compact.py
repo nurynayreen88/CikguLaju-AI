@@ -136,6 +136,13 @@ class CompactSjkTest(unittest.TestCase):
         self.assertNotEqual(sjk.FLAG,sjk.source.FLAG)
         self.assertNotEqual(sjk.RPT_FLAG,sjk.rpt_source.FLAG)
 
+    def test_pdf_compound_wrap_is_not_a_content_loss(self):
+        self.assertEqual(sjk.pdf_layout_text("Read four teacher-\nprovided words from cards."),
+                         "Read four teacher-provided words from cards.")
+        self.assertEqual(sjk.pdf_layout_text("teacher-\nprovided"), "teacher-provided")
+        self.assertNotEqual(sjk.pdf_layout_text("Read four words from cards."),
+                            "Read four teacher-provided words from cards.")
+
     def test_unknown_lesson_rejected(self):
         with self.assertRaises(ValueError):
             sjk.rph_word(b"",{},151)
