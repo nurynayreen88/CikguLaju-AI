@@ -15,6 +15,7 @@ SOURCES = (
     ("001_003", "06bd6245bccd5a9a586865c2f3056509fbcd4bcb"),
     ("004_016", "ddcfff2fe2ce5051e9b9284fa995e2261c8d6c62"),
     ("017_033", "31fa7add3df5fd974ba88a3d50c6c813701e1173"),
+    ("034_067", "54dcafba4ab10424942746731e04094edc74009c"),
 )
 COLOR = "E7EFF7"
 BORDER = "A7B5C4"
@@ -26,8 +27,9 @@ def expanded():
         data = thematic.read_pinned(
             "audits/kp2027_bm_expanded_activity_pdp"+span+"_20261204.json", pin)
         thematic.require(data["status"] == "DRAFT_NOT_FOR_PUBLICATION", "Draft required")
-        thematic.require(data["source_blob"] == thematic.SPECS[0][3], "Theme source mismatch")
         first,last=map(int,span.split("_"))
+        pin_theme=next((item[3] for item in thematic.SPECS if item[1]<=first<=last<=item[2]),None)
+        thematic.require(pin_theme is not None and data["source_blob"]==pin_theme, "Theme source mismatch")
         thematic.require([x["pdp"] for x in data["records"]]==list(range(first,last+1)), "PdP sequence")
         for row in data["records"]:
             n=row["pdp"]
@@ -37,7 +39,7 @@ def expanded():
                 a["title"].strip() and 3<=len(a["steps"])<=5 and all(s.strip() for s in a["steps"])
                 for a in row["activities"]), "Incomplete activities")
             result[n]=row["activities"]
-    thematic.require(list(result)==list(range(1,34)), "Incomplete Theme 1")
+    thematic.require(list(result)==list(range(1,68)), "Incomplete Themes 1–2")
     return result
 
 def _xml(parent,tag,attrs):
