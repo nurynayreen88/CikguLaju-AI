@@ -572,8 +572,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
             return error
         if subject in (english_v2_rpt.CODE,english_sjk.CODE):
             sjk=subject==english_sjk.CODE
-            flag=english_sjk.RPT_FLAG if sjk else english_v2_rpt.FLAG
-            if os.environ.get(flag)!="1" or fmt not in kp_ab.FORMATS:
+            if ((sjk and os.environ.get(english_sjk.RPT_FLAG)!="1") or
+                (not sjk and os.environ.get(english_v2_rpt.FLAG)!="1") or fmt not in kp_ab.FORMATS):
                 return jsonify({"error":"RPT Bahasa Inggeris masih dalam semakan."}),404
             paid_cover=_has_paid_access(account)
             if fmt=="docx" and not paid_cover:
