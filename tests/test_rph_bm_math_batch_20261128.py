@@ -20,10 +20,10 @@ class BatchRPH(unittest.TestCase):
             w=Document(BytesIO(bm.render(g,n,'word')))
             cells=w.tables[0].rows[0].cells
             self.assertIn('Kelas:',cells[0].text)
-            self.assertIn('Subjek: Bahasa Melayu SK',cells[1].text)
+            self.assertIn('BAHASA MELAYU SK',cells[1].text)
             with fitz.open(stream=bm.render(g,n,'pdf'),filetype='pdf') as d:
                 teacher=d[0].search_for('Kelas:')
-                subject=d[0].search_for('Subjek: Bahasa Melayu SK')
+                subject=d[0].search_for('BAHASA MELAYU SK')
                 self.assertTrue(teacher and subject)
                 self.assertLess(teacher[0].x0,subject[0].x0)
 
