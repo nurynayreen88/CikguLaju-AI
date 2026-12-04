@@ -87,6 +87,12 @@ class BMHierarchyTests(unittest.TestCase):
             2, "Kekeluargaan", "1", "Keluargaku Sayang", "Ceria Pagi"))
         self.assertEqual(pdp[0]["textbook_ref"], "BT m/s 2–3")
         self.assertEqual(pdp[0]["pdp_no"], 1)
+        self.assertEqual(pdp[0]["skill"], "Mendengar dan Bertutur")
+        self.assertTrue(pdp[0]["label"].endswith(" • Mendengar dan Bertutur"))
+        reading = bm_pdp_options(self.db, 2, "Kekeluargaan",
+                                 "Keluargaku Sayang", "Baca bersama")
+        self.assertEqual(reading[0]["skill"], "Membaca")
+        self.assertTrue(reading[0]["label"].endswith(" • Membaca"))
         self.assertFalse(bm_pdp_options(
             self.db, 2, "Kekeluargaan", "Kemahiran Membaca", "Membaca"))
         self.assertFalse(bm_pdp_options(
