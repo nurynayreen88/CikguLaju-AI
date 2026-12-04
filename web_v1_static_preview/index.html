@@ -3526,7 +3526,7 @@ async function loadRptCatalog(){
   // 56-source KSSR RPT catalog and its counters remain unchanged.
   if(Array.isArray(data.kp2027_rpt_available)){
    for(const item of data.kp2027_rpt_available){
-    if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","bahasa_arab","pendidikan_islam","pendidikan_moral"].includes(item.code)||
+    if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","bahasa_arab","pendidikan_islam","pendidikan_moral"].includes(item.code)||
        item.kp2027_combined!==true||
        item.year!==1||item.pdf_ready!==true||item.docx_ready!==true)continue;
     const entry={item:{code:item.code,label:item.label},year:item,curriculum:"kp2027"};
@@ -3553,7 +3553,7 @@ function rptChoice(){
 }
 function rptKP2027Choice(entry){
  return Boolean(entry?.year?.year===1&&entry.curriculum==="kp2027"&&
-  ["matematik","bahasa_melayu","alam_dan_manusia","english","bahasa_arab","pendidikan_islam","pendidikan_moral"].includes(entry.item.code)&&
+  ["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","bahasa_arab","pendidikan_islam","pendidikan_moral"].includes(entry.item.code)&&
   entry.year.kp2027_combined===true&&entry.year.pdf_ready===true);
 }
 function rptKP2027Url(entry,fmt){
@@ -3564,6 +3564,7 @@ function rptKP2027DownloadName(entry,fmt){
  if(!rptKP2027Choice(entry)||!["pdf","docx"].includes(fmt))return null;
  // Keep the one-tap browser download name identical to the SHA-checked
  // server attachment. An empty <a download> chooses a short URL basename.
+ if(entry.item.code==="english_v2")return "CIKGULAJU_RPT_KP2027_ENGLISH_SK_YEAR1_V2_TEXT_BOOK_BASED."+fmt;
  const revised={english:"bahasa_inggeris_sk",bahasa_arab:"bahasa_arab",pendidikan_islam:"pendidikan_islam",pendidikan_moral:"pendidikan_moral"}[entry.item.code];
  if(revised)return "RPT_KP2027_T1_"+revised+"_AB_GABUNGAN_SEMAKAN."+fmt;
  const code={matematik:"MATH",bahasa_melayu:"BM_SK",
