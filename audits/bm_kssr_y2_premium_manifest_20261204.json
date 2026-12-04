@@ -1,0 +1,1271 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "reference_count": 164,
+  "previous_production_catalogue_count": 47,
+  "previous_production_catalogue_note": "Observed at earlier production audit; not rechecked here, not premium QA or publication proof.",
+  "candidate_count": 117,
+  "activities": 351,
+  "steps": 1053,
+  "original_held_count": 26,
+  "source_batches": [
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp048_052_20261204.json",
+      "blob": "14508c2b93e811dc8d00438e3ff7d5f6cf33d56d",
+      "count": 5
+    },
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "blob": "aa9e5f3167ad4c3c94b7bb886fe02bff0c47ace5",
+      "count": 10
+    },
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "blob": "2ce06a644ead8f5c4f0a2d1576ecd03a07dc0e1c",
+      "count": 12
+    },
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "blob": "86694e7ba8c936cc690d594a234857599ba03157",
+      "count": 21
+    },
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "blob": "d1d0d492598b475b05e46f9fc2adcbe53c9750cb",
+      "count": 13
+    },
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "blob": "205794a3b9aed77a0610dbd6f883bf050306f053",
+      "count": 15
+    },
+    {
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "blob": "2be3df9102668e64cf489389311ef943d7857e96",
+      "count": 15
+    },
+    {
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "blob": "f20a3467bee404ba2bf8864334acbd9a4c28009d",
+      "count": 10
+    },
+    {
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "blob": "147727d2574dce7bfd6b4742b76c3cdee9b82ea4",
+      "count": 10
+    },
+    {
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "blob": "bcf149e24ad634b01d7e9d31f6353dc3008478a2",
+      "count": 6
+    }
+  ],
+  "records": [
+    {
+      "pdp": 48,
+      "path": "audits/bm_kssr_y2_premium_pdp048_052_20261204.json",
+      "source_blob": "06d42a80fc6ad422757a3fa4a1c50be3635d782c",
+      "title": "Bersih dan Kemas",
+      "sp": "1.1.2 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 49,
+      "path": "audits/bm_kssr_y2_premium_pdp048_052_20261204.json",
+      "source_blob": "c01f24a9c4c7c9d6945ac421cc29c342ba14c1ff",
+      "title": "Kebersihan Milik Bersama",
+      "sp": "2.2.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 50,
+      "path": "audits/bm_kssr_y2_premium_pdp048_052_20261204.json",
+      "source_blob": "ccfa87b25b6216ec2f587fdaa4c7f4226d31ccda",
+      "title": "Basuh Sebelum Makan",
+      "sp": "3.2.2 (i), (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 51,
+      "path": "audits/bm_kssr_y2_premium_pdp048_052_20261204.json",
+      "source_blob": "56cd1caada591b74219f1521dff602e13e41e712",
+      "title": "Utamakan Kebersihan Diri",
+      "sp": "4.2.1 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 52,
+      "path": "audits/bm_kssr_y2_premium_pdp048_052_20261204.json",
+      "source_blob": "05b10ac51212280bedeb1144334532a83046099e",
+      "title": "Kemas di Dapur",
+      "sp": "5.1.3 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 53,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "907c1b4b58fd42205d96763fc7a22880895b0642",
+      "title": "Kesihatan Mata",
+      "sp": "1.1.3 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 54,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "190a1ca67b5a74fa4ec7d1557cdf61ff8ea69ccc",
+      "title": "Menu Seimbang + PKJR",
+      "sp": "2.2.1 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "PKJR belum disahkan; hanya komponen BM berdasarkan bukti teks."
+    },
+    {
+      "pdp": 55,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "105babd67d71fc7bbeeb5b456377dd1fa35a6af5",
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "sp": "3.2.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 56,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "d3bf10fa38dfe8db3f82edc5a99c27c5eea46b25",
+      "title": "Jagalah Kesihatan Diri",
+      "sp": "4.2.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 57,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "2a19bdf8626266047ac7758f1ad0db0d49e98ae6",
+      "title": "Program Sihat dan Cergas",
+      "sp": "5.1.3 (v)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 58,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "b28a8e776bfe9fcd9d7b004791b20938ed80d3d6",
+      "title": "Menu Seimbang",
+      "sp": "2.2.1 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Sesi pengukuhan 054; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 59,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "6742b3879252da410a2de14d782ecb42326d090f",
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "sp": "3.2.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Sesi pengukuhan 055; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 60,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "071379d72b32e69b3182b011289c57a4824f6dd9",
+      "title": "Jagalah Kesihatan Diri",
+      "sp": "4.2.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Sesi pengukuhan 056; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 61,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "50257f6db581dd15250e5ec45221f4007241cb62",
+      "title": "Cantik dan Sihat",
+      "sp": "5.1.4 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 62,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "072468c94b5ca3cb013436cd4605cd511e4d8fa6",
+      "title": "Langkah yang Sihat",
+      "sp": "1.1.3 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 63,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "625f69f245110a0384f6a83d099409b67e85b21c",
+      "title": "Mari Naik Tangga",
+      "sp": "2.2.1 (v)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 64,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "033bdc70f4b478f3fe091a0850501f2ef2dbad0d",
+      "title": "Rutin Mingguan Yahya",
+      "sp": "3.2.3",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 65,
+      "path": "audits/bm_kssr_y2_premium_pdp053_065_20261204.json",
+      "source_blob": "042412e32ee81beda9a26a7e12c2d8be5959711c",
+      "title": "Berkemas sambil Bersenam",
+      "sp": "5.1.4 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 66,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "4ce5bb410e5f399a52667960baa3dd9971fbacd3",
+      "title": "Berkemas sambil Bersenam",
+      "sp": "5.1.4 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengukuhan 065 belum disahkan"
+    },
+    {
+      "pdp": 67,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "faed8c97ac89ade15b348464abeecfe68dd739b3",
+      "title": "Menjaga Kebersihan Almari Baju",
+      "sp": "5.1.4 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 68,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "bd67d209708f74160ba621a3d3d362ed91fd55ce",
+      "title": "Menjaga Kebersihan Almari Baju",
+      "sp": "5.1.4 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengukuhan 067 belum disahkan"
+    },
+    {
+      "pdp": 69,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "b0247da26f5da41f3bf13124ecacf42c3bb3fb7a",
+      "title": "Mari Ikut Arahan",
+      "sp": "5.1.4 (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 70,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "50febe53a8313527d681b20ac024faeaa0585015",
+      "title": "Mari Naik Tangga + PKJR",
+      "sp": "2.2.1 (v)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "Pengukuhan 063 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 71,
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "source_blob": "993a3fc941d1ffbf644a6a96429bc1c59f66b0a8",
+      "title": "Permainan Gaya Hidup Sihat",
+      "sp": "5.1.4 (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Konflik BT m/s 60 berbanding 62 dan padanan SP; permainan ini cadangan guru sahaja, bukan arahan asal BT.",
+      "original_hold": "Konflik halaman dan SP dalam audit lama"
+    },
+    {
+      "pdp": 72,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "4c588b8ca4629fc7f0b09e66e9c9a3215cac9ec4",
+      "title": "Menariknya Tarian Dabus",
+      "sp": "1.2.1",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 73,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "9972fc584584c17a5ee2619b3c10c4d9d1b02319",
+      "title": "Nasi Ambeng",
+      "sp": "2.2.1 (vi)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 74,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "b5ccd0d4d5932c77c8874c2a56a38a4056497b02",
+      "title": "Sedapnya Amplang + PKJR",
+      "sp": "3.2.4 (i), (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "PKJR belum disahkan; hanya komponen BM draf."
+    },
+    {
+      "pdp": 75,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "bd9aba9789ef0e7ff96da27ffb3074ad4d5b9b26",
+      "title": "Indahnya Budaya Sabah",
+      "sp": "4.2.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Melodi/audio sah perlu disahkan sebelum pelaksanaan nyanyian; tidak menggantikan SP dengan bacaan sahaja."
+    },
+    {
+      "pdp": 76,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "4f92092a21916f7a8da13752d098ca35e2afe62c",
+      "title": "Baju Kurung Kedah",
+      "sp": "5.1.4 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 77,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "8731ec65d6285d57d37d41e9d484f23c78ad9f41",
+      "title": "Menariknya Tarian Dabus",
+      "sp": "1.2.1",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengukuhan 072 belum disahkan"
+    },
+    {
+      "pdp": 78,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "54971f5f9c91440271de513261fc3fe66296d2cf",
+      "title": "Nasi Ambeng",
+      "sp": "2.2.1 (vi)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengukuhan 073 belum disahkan"
+    },
+    {
+      "pdp": 79,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "0f54ae2be7f79525eac7df6985756799696826fa",
+      "title": "Sedapnya Amplang + PKJR",
+      "sp": "3.2.4 (i), (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "Pengukuhan 074 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 80,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "39b0bc658d1f2eea4a2344c9e3be05c46341f357",
+      "title": "Indahnya Budaya Sabah",
+      "sp": "4.2.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan dan melodi belum disahkan.",
+      "original_hold": "Pengukuhan 075 dan melodi belum disahkan"
+    },
+    {
+      "pdp": 81,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "c842271805f6e59bb03a55c68cedd7f2214255ae",
+      "title": "Uniknya Rumah Kutai",
+      "sp": "1.2.2",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 82,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "fae0e25370a29359a5d0d2aee487a174722c8092",
+      "title": "Lompat Si Katak Lompat",
+      "sp": "2.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 83,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "20c247b799a7aa74785391626ca54bff78d75047",
+      "title": "Tokoh Seni",
+      "sp": "3.2.4 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 84,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "9628aafea55080ee25b55122be19eb1c680bdffe",
+      "title": "Wah, Mudahnya!",
+      "sp": "5.1.4 (v)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 85,
+      "path": "audits/bm_kssr_y2_premium_pdp066_085_20261204.json",
+      "source_blob": "a3f3af7f65f974ac7f56b1e9ca823a3b3de2474c",
+      "title": "Cantiknya Bidai",
+      "sp": "5.1.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 86,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "47da11f344ab260499ab7fcee7cb1f3d953df792",
+      "title": "Berbudi Bahasa Budaya Kita",
+      "sp": "1.1.1",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 87,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "1d97257d293f5b3f5a4ed8479fdb9d3b861905a3",
+      "title": "Asal Usul Nama Baling, Kedah",
+      "sp": "2.3.1 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 88,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "fe79bbaaf108c6a551410754bf0bf510b5b8f3a3",
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "sp": "3.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "PKJR belum disahkan; komponen BM draf sahaja."
+    },
+    {
+      "pdp": 89,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "be1063f1a1fc1f05b36a9af275eb7918aaf34985",
+      "title": "Sehari di Muzium Kaca (i-Box Glass Museum)",
+      "sp": "5.1.4 (vi)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 90,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "83b8c55b13949ab86bd77b58b97ad81938bb04ca",
+      "title": "Lawatan ke Muzium Padi",
+      "sp": "5.1.4 (v), (vi)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 91,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "18353884512aa05e32b639cfbc522860ab61549d",
+      "title": "Berbudi Bahasa Budaya Kita",
+      "sp": "1.1.1",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengukuhan 086 belum disahkan"
+    },
+    {
+      "pdp": 92,
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "source_blob": "1293f9bc4ea3e4bb3c3ad5a935e1995c7eb5459f",
+      "title": "Asal Usul Nama Baling, Kedah",
+      "sp": "2.3.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "SP 2.3.1 (iii) dalam RPT berbeza daripada 2.3.1 (ii) bagi PdP087; padanan subkemahiran belum disahkan.",
+      "original_hold": "Pengukuhan 087; SP (iii) berbeza daripada (ii), perlu padanan sumber"
+    },
+    {
+      "pdp": 93,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "eb45eb3b41eb30a6cd98e5210acd3aa1a823fd63",
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "sp": "3.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "Pengukuhan 088 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 94,
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "source_blob": "966e46f4a39d618e4e90445fd1315588c6afe081",
+      "title": "Penilaian Tema 4",
+      "sp": null,
+      "kind": "PBD_THEME",
+      "release_status": "HOLD",
+      "explicit_hold": "Cadangan pentaksiran tema, bukan SP baharu atau ujian rasmi. Pemetaan SP terdahulu dan instrumen PBD perlu disahkan; penjana biasa tidak boleh mereka SK/SP.",
+      "original_hold": "PBD Tema 4 tanpa SP baharu; perlukan reka bentuk pentaksiran yang disahkan"
+    },
+    {
+      "pdp": 95,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "b070fb65aa781db8266d775dcddf5cdea6002433",
+      "title": "Amalan yang Baik",
+      "sp": "1.1.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 96,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "05edb71844773a3a18bdea4719294d1f309ef9df",
+      "title": "Aku Bangga Berbahasa Melayu",
+      "sp": "2.3.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 97,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "325c5c7c6b40808719745eb99b103fcf3e3aa75c",
+      "title": "Sekolah Kebanggaanku",
+      "sp": "3.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 98,
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "source_blob": "8902dc8398d034e183ce0c25ed790e2cad58533d",
+      "title": "Kampung Pering",
+      "sp": "5.2.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "BA Kampung Pering belum diperoleh. Tiada BT khusus. Aktiviti tambahan guru sahaja; tidak mendakwa kandungan BA asal.",
+      "original_hold": "Bahan Buku Aktiviti Kampung Pering belum diperoleh"
+    },
+    {
+      "pdp": 99,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "0c504cf0c78fefbbb69a643e7537d1c141008855",
+      "title": "Sehari di Sekolah",
+      "sp": "5.2.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 100,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "bf1dff95ed079df7705d20d0b75a5f02a9d05cf5",
+      "title": "Ayahku Guru",
+      "sp": "1.1.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 101,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "e218bc41991c3bca9b47bada52b71bc84c1247c9",
+      "title": "Berbakti demi Anak Bangsa",
+      "sp": "2.3.1 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 102,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "2000b5944ef791b59bf23cf39da487f4c445d441",
+      "title": "Galeri Keluarga",
+      "sp": "3.3.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 103,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "3ec343b0916b297c5ec899110439a4e716f417dc",
+      "title": "Setianya Tentera Negaraku",
+      "sp": "4.2.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Melodi/panduan irama perlu disahkan; bacaan sahaja tidak memenuhi SP persembahan."
+    },
+    {
+      "pdp": 104,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "f02a4a5263fb8947439c1c6a3024469c9f55a541",
+      "title": "Jasa Nenekku terhadap Negara",
+      "sp": "5.2.1 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 105,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "4c6bc68fcbbed03b517d6336f65fad99a3706225",
+      "title": "Tok Batin yang Dihormati",
+      "sp": "5.2.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 106,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "9755d06b65e9a8f14a4cf280ed95aa27bf74865f",
+      "title": "Menjaga Keselamatan Penduduk",
+      "sp": "1.1.2 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 107,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "692bae32caa3be4a79b500c530e4f9dce610ade0",
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "sp": "2.3.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "PKJR belum disahkan; komponen BM draf sahaja."
+    },
+    {
+      "pdp": 108,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "00746672c286cf26d2adf7e719b8e0705c9f9d31",
+      "title": "Aku Warganegara Malaysia",
+      "sp": "3.3.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 109,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "1031cbb0c3e17174519ec82afb915ba2dcdab3cb",
+      "title": "Kad Pengenalan dan Sijil Kelahiran",
+      "sp": "4.2.3 (i), (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 110,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "ec685a9e34e18b8536bb885610c57f9e50f2f9fd",
+      "title": "Jiwa Patriotik",
+      "sp": "5.2.1 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 111,
+      "path": "audits/bm_kssr_y2_premium_pdp086_111_20261204.json",
+      "source_blob": "7733dcebbd14d2abeb2178f373f050e9f0cc3cb2",
+      "title": "Malam Kemerdekaan",
+      "sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 112,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "ae2f861878c770f251b2089dab2cd75e7797af0a",
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "sp": "2.3.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "Pengukuhan 107, audio dan PKJR"
+    },
+    {
+      "pdp": 113,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "ee8353dcf213fcd2bbe60bf80ce95800363e4415",
+      "title": "Malam Kemerdekaan",
+      "sp": "5.2.1 (i)–(iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengukuhan 111 belum disahkan"
+    },
+    {
+      "pdp": 114,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "b001b61c320819e6995d442913d02e9e831305cd",
+      "title": "Pokok Pembersih Udara",
+      "sp": "1.1.2 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 115,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "15afb818bb6e3d46dcf7979d4a7ac4d1122c1c81",
+      "title": "Sena Terselamat",
+      "sp": "2.3.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 116,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "6114d6a0b2ef041bb555bb120b3711abeebf5c5f",
+      "title": "Gembira di Tasik Biru, Sarawak + PKJR",
+      "sp": "3.3.2 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "PKJR dan sumber penyuntingan"
+    },
+    {
+      "pdp": 117,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "0c81e76d94c1976f630c1041718b7709e1062ca3",
+      "title": "Indahnya Alam",
+      "sp": "4.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 118,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "b915c6e35aaf2a4cd49e5daf6da509e9cf67d0e4",
+      "title": "Sayangi Air Terjun Kita",
+      "sp": "5.2.2",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 119,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "51650c97f3d6a816d038ab8bca725b5f44c259a5",
+      "title": "Parkir di Hutan Lipur Bukit Wang, Jitra, Kedah",
+      "sp": "5.2.3",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 120,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "9773a65f8ef6aeec9022bf3620553b82f77662c5",
+      "title": "Menjaga Alam",
+      "sp": "1.1.3 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 121,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "b3d6a505124b7fb283ba6995c6a94e360d84d5bd",
+      "title": "Jadikan Amalan + PKJR",
+      "sp": "2.3.2 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "PKJR atau padanan SK/SP belum disahkan"
+    },
+    {
+      "pdp": 122,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "9e9dd76d890e972d35f88257ffc3a6a1a7908782",
+      "title": "Amalan Bijak",
+      "sp": "3.2.1 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 123,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "1b4a0419dd01d7715abe527414f6b96a620448e8",
+      "title": "Sayangku pada Alam",
+      "sp": "4.3.1 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 124,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "92b32a38e541a2f69dd2bbd6bf75fd49cc0d1ab4",
+      "title": "Mural Penutup Botol",
+      "sp": "5.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 125,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "44fdef97195bbfee054b1151295910872a72944c",
+      "title": "Bilik Darjah Mesra Alam",
+      "sp": "5.3.1 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 126,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "2e2c627fb9ef9791c3d1989a9c9aee8b6f8849ed",
+      "title": "Jimatkan Petrol",
+      "sp": "1.1.3 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 127,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "a4cb31c0513d68944371511d3f616206ac1fbe72",
+      "title": "Gunakan Air Secara Berhemat + PKJR",
+      "sp": "2.3.2 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "PKJR atau padanan SK/SP belum disahkan"
+    },
+    {
+      "pdp": 128,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "cc314203da9bae5063c25e57ba2d4d79423fd713",
+      "title": "Amalan Hijau dalam Kehidupan",
+      "sp": "3.2.2 (i), (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 129,
+      "path": "audits/bm_kssr_y2_premium_pdp112_131_20261204.json",
+      "source_blob": "97aec65992519fd7b0d280b849d49d90a1093dea",
+      "title": "Jimatkan Elektrik",
+      "sp": "5.3.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 130,
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "source_blob": "ba9163f538ec3d11ec45a0e5bb04bdf4568567b4",
+      "title": "Pokok dalam Kehidupan / Pengayaan",
+      "sp": "5.3.1 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "RPT hanya menyenaraikan SP ayat penyata, bukan penyuntingan kata. Sasaran utama dipisahkan daripada latihan sokongan; perubahan objektif dan padanan penuh perlu kelulusan.",
+      "original_hold": "Pengayaan; padanan SK/SP penyuntingan dan ayat penyata belum disahkan"
+    },
+    {
+      "pdp": 131,
+      "path": "audits/bm_kssr_y2_final_six_20261204.json",
+      "source_blob": "303b7fdc00e920817de136ccac255ef165d44988",
+      "title": "Budaya Sekolah Elis / Pengukuhan",
+      "sp": "2.3.2 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "RPT menyenaraikan SP persembahan tetapi objektif asal kefahaman. Penambahan persembahan ialah cadangan, bukan pengesahan padanan rasmi.",
+      "original_hold": "Pengukuhan; objektif kefahaman tidak sepadan jelas dengan SP persembahan"
+    },
+    {
+      "pdp": 132,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "2d3dc49cbeca6abc3b20b464669568ff5afe98f2",
+      "title": "Amboi, Cantiknya!",
+      "sp": "1.2.1",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 133,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "33d055f4ecbd97ee3cc19415b7f6882e0ce4b655",
+      "title": "Mudahnya Halau Serangga",
+      "sp": "2.2.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 134,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "5127a20c0ede722dda6e42ecd6e316768bd1bda6",
+      "title": "Bucida yang Cantik",
+      "sp": "3.2.3",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 135,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "589d57c88809b0fa34d5e03447dc75cec7e91f56",
+      "title": "Sang Pokok Kembali Ceria",
+      "sp": "4.3.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 136,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "e53fa46bcf8d3a021edb13a5630ea7a35b525c60",
+      "title": "Harumnya Daun Kesum",
+      "sp": "5.3.1 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 137,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "44698f96d39f8e4e24773ecb780f4d70621ac5fc",
+      "title": "Ternakan Ayam Hutan",
+      "sp": "1.2.2",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 138,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "424e03fb035e9e8706700f9d515743a29b6752d1",
+      "title": "Kolam Ikan dan Hasilnya",
+      "sp": "2.2.1 (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 139,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "ffa15b7acc8a527744eff396a3855313702d3f97",
+      "title": "Pelet Kambing + PKJR",
+      "sp": "3.2.4 (i), (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "PKJR dan padanan SK/SP imlak belum disahkan."
+    },
+    {
+      "pdp": 140,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "3744f3890b8ef354e21abac476242addfe562d24",
+      "title": "Sang Lembu dan Sang Kerbau",
+      "sp": "4.3.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 141,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "43c2a0b2bc0718bcfccc5675f6b23a8e92c16beb",
+      "title": "Pak Cik Isa Penternak Ayam",
+      "sp": "5.3.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 142,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "de73a86b8650c8c2120274d173372b7ef8bb24f2",
+      "title": "Ternakan Puyuh",
+      "sp": "5.3.2 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 143,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "5e6604c8ecf0b2cd3b24a376032b3e6faf39ebc1",
+      "title": "Tokoh Penternakan",
+      "sp": "1.1.3 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 144,
+      "path": "audits/bm_kssr_y2_pkjr_bm_components_20261204.json",
+      "source_blob": "2a64d4cb6aa1721cd98fa94755edadd5dc18fd98",
+      "title": "Rumput Napier + PKJR",
+      "sp": "2.2.1 (iv), (v)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "original_hold": "PKJR atau padanan SK/SP belum disahkan."
+    },
+    {
+      "pdp": 145,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "7267cff8e5b97304e891886bccdf825cc1293765",
+      "title": "Bahan Buangan yang Berharga",
+      "sp": "3.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 146,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "6ebebc5b18f43d77a5e29744dca8310d550479fb",
+      "title": "Menternak Kerbau",
+      "sp": "5.3.2 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 147,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "2669f965944a1acb9d3751c6b48ef19cad27ec34",
+      "title": "Tapak Semaian Pak Long",
+      "sp": "5.1.2 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 148,
+      "path": "audits/bm_kssr_y2_premium_pdp132_149_20261204.json",
+      "source_blob": "f45e193716e77e947241dc13dcf818edcd47dd71",
+      "title": "Kolam Ikan Sepat",
+      "sp": "5.3.2 (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 149,
+      "path": "audits/bm_kssr_y2_held_reconciliation_20261204.json",
+      "source_blob": "12503800abaff77ace7d3753a8f092c756912328",
+      "title": "Pengayaan",
+      "sp": "5.3.2 (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Sesi susulan/pengayaan belum disahkan secara akademik; BA dan dokumen asal belum diperiksa.",
+      "original_hold": "Pengayaan; sesi RPT berasingan belum disahkan."
+    },
+    {
+      "pdp": 150,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "5a73e38f6447d1b4f43f140b7a5b7a49191231aa",
+      "title": "Cerita Dino",
+      "sp": "1.1.1 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 151,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "dd5ae5e781d0bf21f9f1d930fc826c396e77a674",
+      "title": "Gigih demi Kejayaan",
+      "sp": "2.2.1 (vi)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 152,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "b92f644b290aab741a63868a20ff9e75ffb5aca0",
+      "title": "Elis yang Jujur",
+      "sp": "3.2.3",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 153,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "a731528164d8ae5a545f1e9c1b6847ddcd430f52",
+      "title": "Pesan Ibu Ayah",
+      "sp": "4.3.3 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Panduan melodi sah perlu disahkan sebelum pelaksanaan; audio asal tidak disahkan."
+    },
+    {
+      "pdp": 154,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "e6317797ab49f274de66b37ae32f2d7fa09e76f1",
+      "title": "Sehari dalam Kehidupan Elis",
+      "sp": "5.2.2",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 155,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "d4fb514ceaabdd347ff679161a59e0539305b1a2",
+      "title": "Minta Maaf, Cikgu",
+      "sp": "1.2.1",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 156,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "1df24ec000e57505cbeb24ea5e90580614cb8f03",
+      "title": "Marilah Kawan-kawanku",
+      "sp": "2.3.1 (i)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 157,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "332d66a08e67e8606c75b5d2e1c4429a008ca9d0",
+      "title": "Menghargai Masa",
+      "sp": "3.3.2 (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 158,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "bad994216e89265df9a4c3e788bcb1d091240fb1",
+      "title": "Amal Sikap Terpuji",
+      "sp": "4.3.3 (ii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": "Panduan melodi sah perlu disahkan sebelum pelaksanaan; audio asal tidak disahkan."
+    },
+    {
+      "pdp": 159,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "4018b80526ebb7a32f2d3b71dcd8a823890a896b",
+      "title": "Menjaga Adab di Perpustakaan",
+      "sp": "5.2.3",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 160,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "6f3a43d04d6d4d1ae95951a05662a71ebc44e69d",
+      "title": "Hargailah Kemudahan",
+      "sp": "1.2.2",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 161,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "deb4ed05ebf9754e1d8f17ffc0c5dcbe74987bab",
+      "title": "Anugerah Murid Contoh",
+      "sp": "2.3.2 (iv)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 162,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "ff014421e4fa6c8bb1e837880c18a9defd93194a",
+      "title": "Bas Kita",
+      "sp": "3.3.2 (i), (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 163,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "a7eed87681ff1372a088704bfa804aca161ae4c2",
+      "title": "Elis yang Baik Hati",
+      "sp": "5.3.2 (ii), (iii)",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    },
+    {
+      "pdp": 164,
+      "path": "audits/bm_kssr_y2_premium_pdp150_164_20261204.json",
+      "source_blob": "e0daf934dd0437a53933102b3f1b5f5a5452f8f2",
+      "title": "Si Tompok",
+      "sp": "5.2.3",
+      "kind": "RPH_ORDINARY",
+      "release_status": "HOLD",
+      "explicit_hold": null
+    }
+  ],
+  "release_requirements": [
+    "Verify original DSKP full SK/SP and current RPT row identity",
+    "Resolve BT/BA, PKJR, audio and PBD source holds",
+    "Normalize metadata and validate teacher fields",
+    "Generate Word and convert same bytes to PDF; inspect one-page A4 and content",
+    "Verify authorized delivery and non-destructive production mapping"
+  ],
+  "notes": "All 117 missing-reference IDs have candidate activity drafts. No item approved for publication, and no file generated. PBD 094 has no new SK/SP; use dedicated adapter. No fabricated reference for 071 or 098."
+}
