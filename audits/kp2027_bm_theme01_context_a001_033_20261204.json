@@ -485,7 +485,7 @@
         "objective": "Pada akhir PdP, murid membaca dua ayat mudah dengan sebutan yang betul.",
         "induction": "Guru menunjukkan ilustrasi kegiatan keluarga dan membaca satu perkataan.",
         "activities": [
-          "Guru memodelkan bacaan perkataan, frasa dan ayat: ibu, bapa, buku ibu; Ibu baca buku. Bapa baca buku.",
+          "Guru memodelkan bacaan perkataan, frasa dan ayat: ibu, bapa, buku ibu; Ibu membaca buku. Bapa membaca buku.",
           "Murid membaca kad perkataan dan frasa sebelum membaca ayat berpasangan.",
           "Murid membaca dua ayat secara individu dengan sebutan yang betul."
         ],
@@ -717,7 +717,7 @@
         "objective": "Pada akhir PdP, murid membaca dua ayat mudah dengan sebutan yang betul.",
         "induction": "Guru menunjukkan ilustrasi kegiatan keluarga dan membaca satu perkataan.",
         "activities": [
-          "Guru memodelkan bacaan perkataan, frasa dan ayat: bola, buku, bola adik; Adik main bola. Kakak baca buku.",
+          "Guru memodelkan bacaan perkataan, frasa dan ayat: bola, buku, bola adik; Adik bermain bola. Kakak membaca buku.",
           "Murid membaca kad perkataan dan frasa sebelum membaca ayat berpasangan.",
           "Murid membaca dua ayat secara individu dengan sebutan yang betul."
         ],
@@ -746,7 +746,7 @@
         "objective": "Pada akhir PdP, murid menyalin kelima-lima jenis item dengan bentuk, ejaan dan jarak yang dapat dibaca.",
         "induction": "Guru menunjukkan satu kad huruf dan ayat pendek.",
         "activities": [
-          "Guru memodelkan penyalinan B; ba; bapa; buku bapa; Bapa baca buku. dengan bentuk dan jarak yang tepat.",
+          "Guru memodelkan penyalinan B; ba; bapa; buku bapa; Bapa membaca buku; semuanya dengan bentuk dan jarak yang tepat.",
           "Murid berlatih menyalin huruf, suku kata, perkataan dan frasa berpandu.",
           "Murid menyalin kelima-lima item termasuk ayat secara individu dan menyemak tulisan."
         ],
@@ -888,15 +888,15 @@
       "status": "DRAFT_CONTEXT_REVIEW",
       "replacement": {
         "title": "Bina Suku Kata, Perkataan dan Frasa Keluarga",
-        "objective": "Pada akhir PdP, murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna.",
+        "objective": "Pada akhir PdP, murid dapat membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna.",
         "induction": "Guru menunjukkan dua kad suku kata dan murid meneka perkataan.",
         "activities": [
-          "Guru membimbing pembentukan suku kata, perkataan dan frasa menggunakan ba+ju, bu+ku, bo+la; baju ibu, buku bapa, bola adik",
-          "Murid menyusun kad suku kata dan memadankan perkataan dengan gambar sebelum membina frasa.",
-          "Murid menulis tiga perkataan dan satu frasa yang dibina secara individu."
+          "Guru membimbing pembentukan suku kata, perkataan dan frasa menggunakan b+a=ba, j+u=ju; ba+ju, bu+ku, bo+la; baju ibu, buku bapa, bola adik",
+          "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+          "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
         ],
-        "criteria": "Murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna.",
-        "pbd": "Guru menyemak tiga perkataan dan satu frasa individu.",
+        "criteria": "Murid membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna.",
+        "pbd": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
         "material": "kad suku kata, gambar objek dan kad frasa",
         "remedial": "Sediakan dua kad suku kata dan kad gambar pilihan.",
         "extension": "Bina satu frasa tambahan menggunakan perkataan sendiri.",
