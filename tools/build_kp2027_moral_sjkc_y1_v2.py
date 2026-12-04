@@ -193,7 +193,7 @@ def rpt_word(rows, target, identity=None):
     text_paragraph(doc, "NAMA GURU", 10, True, c, 2)
     text_paragraph(doc, "____________________________________________", 12, False, c, 10)
     text_paragraph(doc, "113 PdP · 19 topik · 57 Standard Pembelajaran", 11, False, c, 4)
-    text_paragraph(doc, "SEMAKAN PELAKSANAAN – BELUM DITERBITKAN", 9, True, c)
+    text_paragraph(doc, "SEMAKAN PELAKSANAAN", 9, True, c)
     doc.add_page_break()
     text_paragraph(doc, "RANCANGAN PENGAJARAN TAHUNAN 2027", 14, True, c, 5)
     table = doc.add_table(rows=1, cols=5)
