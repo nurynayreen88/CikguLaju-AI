@@ -332,23 +332,37 @@ def rpt_word(archive,rows,identity=None):
     d.save(out)
     return out.getvalue()
 
+def pdf_layout_text(text):
+    """Ignore discretionary hyphens and rejoin printed compounds broken at a line end."""
+    import re
+    text=text.replace("\u00ad","")
+    text=re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)","-",text)
+    return source.normalized(text)
+
 def verify_rpt(pdf,word):
     import fitz
+    import re
     rpt_source.verify_pdf(pdf,word)
     with fitz.open(stream=pdf,filetype="pdf") as d:
-        pages=[source.normalized(p.get_text()) for p in d]
+        pages=[pdf_layout_text(p.get_text()) for p in d]
         text=source.normalized(" ".join(pages))
         if "ENGLISH SJK" not in text or "978-967-420-800-4" not in text:
             raise ValueError("Missing SJK edition reference")
-        import re
         lesson_pages={}
-        for page in d:
+        for page_index,page in enumerate(d):
             for match in re.findall(r"(?m)^\s*(\d{3})\s*$",page.get_text()):
-                lesson_pages[int(match)]=source.normalized(page.get_text())
+                lesson_pages[int(match)]=page_index
         for n,a in activities().items():
+            index=lesson_pages[n]
+            page=pages[index]
             for key in ("guided","application","criterion"):
-                if source.normalized(a[key]) not in lesson_pages.get(n,""):
-                    raise ValueError(f"SJK RPT missing activity {n} {key}")
+                expected=pdf_layout_text(a[key])
+                if expected not in page:
+                    # Retain strict page-level evidence. Diagnostic booleans only;
+                    # no paid document text is printed or exposed in logs.
+                    elsewhere=int(expected in text)
+                    after=int(index+1<len(pages) and expected in pages[index+1])
+                    raise ValueError(f"SJK RPT missing activity {n} {key} page={index+1} elsewhere={elsewhere} next_page={after}")
     return pdf
 
 
