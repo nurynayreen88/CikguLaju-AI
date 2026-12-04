@@ -1,5 +1,5 @@
 import unittest
-from tools.audit_bm_kssr_live_catalogue_20261204 import inspect_year, number
+from tools.audit_bm_kssr_live_catalogue_20261204 import inspect_year, number, identity_status, reference_identities
 
 class Source:
     def list_bm_themes(self,y):return [{"value":"t"}]
@@ -29,6 +29,23 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(r["missing_reference_numbers"],list(range(3,165)))
         self.assertEqual(r["api_calls"],6)
         self.assertFalse(r["download_verified"])
+
+    def test_reference_identity_and_mismatch(self):
+        refs=reference_identities()
+        self.assertEqual(len(refs),164)
+        ref=refs[1]
+        theme={"label":"Tema 1: Kekeluargaan"}
+        unit={"label":"Unit 1: Hari Minggu dengan Keluarga"}
+        row={"label":"PdP 001 — Ceria Pagi"}
+        self.assertEqual(identity_status(ref,theme,unit,{},row)[0],"MATCH_METADATA")
+        self.assertEqual(identity_status(ref,theme,unit,{},{"label":"PdP 001 — Tajuk lain"})[0],"REVIEW_REQUIRED")
+        self.assertEqual(identity_status(ref,theme,{"label":"Unit 2: Tajuk lain"},{},row)[0],"REVIEW_REQUIRED")
+        self.assertEqual(identity_status(ref,{},unit,{},row)[0],"REVIEW_REQUIRED")
+        result=inspect_year(Source(),2,pace=0,reference=refs)
+        self.assertEqual(result["identity_matches"],0)
+        self.assertEqual(len(result["identity_comparison"]),4)
+        self.assertEqual(result["identity_comparison"][-1]["status"],"OUTSIDE_REFERENCE")
+        self.assertFalse(result["download_verified"])
 
     def test_limits_and_numbering(self):
         with self.assertRaises(RuntimeError):
