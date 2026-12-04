@@ -96,6 +96,28 @@ const scripts=[...source.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length,1,"Keep one native inline JS script");
 new vm.Script(scripts[0][1],"web JS must parse");
 const code=scripts[0][1];
+const unitLabelCode=code.slice(code.indexOf("function kp2027UnitDisplayLabel("),code.indexOf("function kp2027DisplayUnits("));
+const navLabelCode=code.slice(code.indexOf("function sourceNavigationLabel("),code.indexOf("function numberedPdpLabel("));
+const labels=vm.runInNewContext(unitLabelCode+"\n"+navLabelCode+"\n({kp2027UnitDisplayLabel,sourceNavigationLabel})");
+assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Diri Saya dan Keluarga","1.1.1"),"Unit 1: Diri Saya dan Keluarga");
+assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Inspirasi Alam","4.1.7"),"Unit 4: Inspirasi Alam");
+assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Mercu Tanda","5.2.1"),"Unit 6: Mercu Tanda");
+assert.equal(labels.kp2027UnitDisplayLabel("MATH_KP2027","Wang — Nilai Wang","3.1.2"),"Unit 3: Wang — Nilai Wang");
+assert.equal(labels.kp2027UnitDisplayLabel("PJ_KP2027","Kecergasan fizikal","P4.1.1"),"Unit 4: Kecergasan fizikal");
+assert.equal(labels.kp2027UnitDisplayLabel("BM_SK_KP2027","Membaca","3.1.1"),"Membaca");
+assert.equal(labels.kp2027UnitDisplayLabel("PI_KP2027","Asas bacaan","1.1.4"),"Kandungan 1.1: Asas bacaan");
+assert.equal(labels.sourceNavigationLabel("Unit 7: Wang","Unit",1),"Unit 7: Wang");
+assert.equal(labels.sourceNavigationLabel("Kandungan 1.1: Asas bacaan","Unit",2),"Kandungan 1.1: Asas bacaan");
+assert.equal(labels.sourceNavigationLabel("3 · Tumbuhan","Unit",1),"Unit 3: Tumbuhan");
+assert.equal(labels.sourceNavigationLabel("Kekeluargaan","Tema",2),"Tema 2: Kekeluargaan");
+assert.equal(labels.sourceNavigationLabel("Kesihatan","Tajuk",1),"Tajuk 1: Kesihatan");
+assert.equal(labels.sourceNavigationLabel("Tema 4 : Alam","Tema",1),"Tema 4 : Alam");
+
+const bmMergeCode=code.slice(code.indexOf("function bmUnitPdpItems("),code.indexOf("async function loadBmUnitPdps("));
+const mergeBm=vm.runInNewContext(bmMergeCode+"\n bmUnitPdpItems");
+const bmMerged=mergeBm([{topic:"Baca bersama",items:[{value:"b2",label:"PdP 002 — Baca bersama",pdp_no:2,skill:"Membaca"}]},{topic:"Ceria Pagi",items:[{value:"b1",label:"PdP 001 — Ceria Pagi",pdp_no:1,skill:"Mendengar dan Bertutur"}]}]);
+assert.equal(JSON.stringify(bmMerged.map(x=>[x.value,x.origin_topic,x.label])),JSON.stringify([["b1","Ceria Pagi","PdP 001 — Ceria Pagi • Mendengar dan Bertutur"],["b2","Baca bersama","PdP 002 — Baca bersama • Membaca"]]));
+assert.throws(()=>mergeBm([{topic:"A",items:[{value:"same",label:"PdP 001 — A",pdp_no:1}]},{topic:"B",items:[{value:"same",label:"PdP 002 — B",pdp_no:2}]}]),/bertindih/);
 const rptRouting=code.slice(code.indexOf("const rptCurricula="),code.indexOf("function rptYearLabel("));
 const rptContext=vm.runInNewContext(rptRouting+"\n({rptCurricula,rptCurriculumFor})");
 assert.ok(rptContext.rptCurricula.every(([key])=>key!=="dlp"));
@@ -161,10 +183,10 @@ const ctx={
    }
   })};
   if(url.endsWith("/bahasa-melayu-sk/available")||url.endsWith("/pendidikan-jasmani/available")){
-    const last=url.endsWith("/bahasa-melayu-sk/available")?178:64;
+    const bm=url.endsWith("/bahasa-melayu-sk/available"),last=bm?178:64;
     return {ok:true,json:async()=>({groups:{A:[1,last],B:[]},items:{
-     A:[{no:1,unit:"Unit bersama",tajuk:"Permulaan",sp:"1.1.1"},
-        {no:last,unit:"Unit bersama",tajuk:"PdP terakhir",sp:"1.1.2"}],B:[]
+     A:[{no:1,unit:bm?"Mendengar":"Unit bersama",tajuk:"Permulaan",sp:"1.1.1"},
+        {no:last,unit:bm?"Menulis":"Unit bersama",tajuk:"PdP terakhir",sp:bm?"4.1.2":"1.1.2"}],B:[]
     },five_p_groups:{A:[last],B:[]}})};
    }
    if(url.endsWith("/alam-dan-manusia/available"))return {ok:true,json:async()=>({
@@ -268,8 +290,15 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
    assert.equal(kpPilotGroup.disabled,true);
    assert.equal(kpPilotGroup.value,"A");
    assert.equal(kpPilotRequests.some(item=>item.url==="/api/web/teacher/profile"),false);
-   unit.value="Unit bersama";
-   await listeners["unit.change"]();
+   if(code==="BM_SK_KP2027"){
+    assert.equal(unit.hidden,true);
+    assert.equal(lesson.hidden,false);
+    assert.match(lesson.options[1].label,/PdP 001.*Mendengar/);
+    assert.match(lesson.options[2].label,/PdP 178.*Menulis/);
+   }else{
+    unit.value="Unit bersama";
+    await listeners["unit.change"]();
+   }
    assert.deepEqual(lesson.options.map(x=>x.value),["","1",String(last)]);
    lesson.value=String(last);
    listeners["lesson.change"]();
