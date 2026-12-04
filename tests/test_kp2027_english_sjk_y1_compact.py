@@ -70,6 +70,54 @@ class CompactSjkTest(unittest.TestCase):
         self.assertIn(sjk.activities()[1]["criterion"],expected)
         self.assertNotIn("V2",d.tables[0].cell(0,0).text)
 
+
+    def test_rpt_all_150_match_compact_tasks_and_keep_source_fields(self):
+        doc=Document()
+        for text in ("ENGLISH  •  YEAR 1",
+                     "KURIKULUM PERSEKOLAHAN 2027  |  V2 (Text Book Based)",
+                     "English SK  •  Year 1  •  2027",
+                     "ANNUAL TEACHING PLAN — ENGLISH YEAR 1",
+                     "One common lesson sequence for SK. Old timing.",
+                     "Term breaks (2027 V1 reference; subject to official calendar).",
+                     "Dates and actual lesson allocation must be confirmed.",
+                     "Ministry of Education Malaysia. Dokumen Kurikulum Bahasa Inggeris SK Tahun 1.",
+                     "CikguLaju English SK Year 1 RPT V1 (150 lessons).",
+                     "The SJK curriculum and allocation must be confirmed independently."):
+            doc.add_paragraph(text)
+        doc.sections[0].header.paragraphs[0].text="ANNUAL TEACHING PLAN  •  ENGLISH YEAR 1  •  KP2027"
+        doc.add_table(1,1).cell(0,0).text="SCHOOL CREST"
+        for start in range(1,151,12):
+            t=doc.add_table(1,6)
+            for n in range(start,min(start+12,151)):
+                c=t.add_row().cells
+                for i,value in enumerate((str((n-1)//4+1),f"{n:03d}",f"Unit / topic {n}","Original full CS / LS","Old task",f"p. {n}")):
+                    c[i].text=value
+                c[4].add_paragraph("Evidence: original.")
+        buf=io.BytesIO()
+        doc.save(buf)
+        with patch.object(sjk.rpt_source,"repair_word",return_value=buf.getvalue()):
+            word=sjk.rpt_word(b"",{})
+        result=Document(io.BytesIO(word))
+        body="\n".join(p.text for p in result.paragraphs)
+        self.assertNotIn("V2",body)
+        self.assertNotIn("V1",body)
+        self.assertIn("978-967-420-800-4",body)
+        self.assertIn("ENGLISH SJK",body)
+        self.assertIn("ENGLISH SJK",result.sections[0].header.paragraphs[0].text)
+        seen=[]
+        for t in result.tables[1:]:
+            for row in t.rows[1:]:
+                c=row.cells
+                n=int(c[1].text)
+                seen.append(n)
+                a=sjk.activities()[n]
+                self.assertEqual(c[2].text,f"Unit / topic {n}")
+                self.assertEqual(c[3].text,"Original full CS / LS")
+                self.assertEqual(c[5].text,f"p. {n}")
+                self.assertEqual(c[4].paragraphs[0].text,a["guided"]+" "+a["application"])
+                self.assertEqual(c[4].paragraphs[1].text,"Evidence: "+a["criterion"])
+        self.assertEqual(seen,list(range(1,151)))
+
     def test_unknown_lesson_rejected(self):
         with self.assertRaises(ValueError):
             sjk.rph_word(b"",{},151)
