@@ -253,7 +253,13 @@ def print_reference(n):
     ref=dict(rpt_rows()[n])
     if n in early_records():
         r=early_records()[n]
-        if n not in (23,47) and not ref["sp"].startswith(r["sp"].split(" — ")[0]+" "):raise ValueError("Early RPT SP mismatch")
+        if n==28:
+            # Original RPT gives parent code only; BT1 printed p26 explicitly
+            # gives 5.1.2(i), kata kerja aktif transitif. Narrow this one
+            # draft record, never weaken the identity guard for other lessons.
+            if not ref["sp"].startswith("5.1.2 — ") or not r["sp"].startswith("5.1.2 (i) — ") or r["title"]!="Rakanku Tanggungjawabku" or r["page"]!=26:
+                raise ValueError("PdP028 textbook refinement mismatch")
+        elif n not in (23,47) and not ref["sp"].startswith(r["sp"].split(" — ")[0]+" "):raise ValueError("Early RPT SP mismatch: "+str(n))
         ref.update(sk=r["sk"],sp=r["sp"])
         return ref
     r=sources()[n]
