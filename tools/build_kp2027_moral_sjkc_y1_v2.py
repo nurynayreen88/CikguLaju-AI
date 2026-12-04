@@ -102,9 +102,9 @@ def inventory():
         out.append(row)
     return out
 
-def rph_word(row, target):
+def rph_word(row, target, teacher=None):
     tmp = io.BytesIO()
-    render_word(row, tmp)
+    render_word(row, tmp, teacher)
     tmp.seek(0)
     doc = Document(tmp)
     doc.core_properties.subject = "Pendidikan Moral SJKC Tahun 1 KP2027 – Semakan"
@@ -154,7 +154,7 @@ def fill(cell, lines, size=9, header=False):
         r.bold = bold
     cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
 
-def rpt_word(rows, target):
+def rpt_word(rows, target, identity=None):
     doc = Document()
     doc.core_properties.title = "RPT Pendidikan Moral SJKC Tahun 1 KP2027"
     doc.core_properties.author = "CikguLaju"
@@ -234,6 +234,23 @@ def rpt_word(rows, target):
     text_paragraph(doc, "Kementerian Pendidikan Malaysia. Dokumen Kurikulum Pendidikan Moral Tahun 1, Kurikulum Persekolahan 2027, terbitan 2026. ISBN 978-967-420-803-5.", 11)
     text_paragraph(doc, "Pendidikan Moral Tahun 1, Sekolah Jenis Kebangsaan Cina (He Le Tong Xing), edisi KP2027. Rujukan nombor halaman cetakan 1–83.", 11)
     text_paragraph(doc, "CikguLaju: RPT dan RPH Pendidikan Moral Tahun 1, bank 113 PdP yang dipadankan dengan 57 SP.", 11)
+    if identity:
+        from web.kp2027_year1_rpt_personalize import _identity_fields
+        school,teacher,state,logo=_identity_fields(identity)
+        for label,value in (("NAMA SEKOLAH",school),("NAMA GURU",teacher)):
+            paragraphs=doc.paragraphs
+            hits=[i for i,p in enumerate(paragraphs) if p.text==label]
+            if len(hits)!=1:
+                raise ValueError("Unexpected RPT cover")
+            p=paragraphs[hits[0]+1]
+            if value:
+                p.runs[0].text=value
+        if logo:
+            cell=crest.cell(0,0)
+            p=cell.paragraphs[0]
+            p.clear()
+            p.alignment=c
+            p.add_run().add_picture(io.BytesIO(logo),height=Mm(24))
     doc.save(target)
 
 def convert_batch(paths, output, profile):
@@ -248,7 +265,7 @@ def pdf_layout_text(text):
 
 def verify_rph(path, row):
     import fitz
-    with fitz.open(path) as pdf:
+    with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as pdf:
         if len(pdf) != 1:
             raise ValueError(f"RPH {row['number']:03d}: {len(pdf)} pages")
         p = pdf[0]
