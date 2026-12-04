@@ -111,34 +111,39 @@ def repair_word(archive, inventory, identity=None):
     doc.save(out)
     return out.getvalue()
 
+class PdfQAError(ValueError):
+    """Controlled diagnostics: only QA codes and numeric positions, never document contents."""
+
+
 def verify_pdf(pdf, word=None):
     import fitz
     with fitz.open(stream=pdf,filetype="pdf") as d:
         if len(d)!=EXPECTED_PAGES:
-            raise ValueError("RPT Word conversion page count")
+            raise PdfQAError(f"page_count={len(d)} expected={EXPECTED_PAGES}")
         seen=[]
         page_text=[]
-        for page in d:
+        for page_number,page in enumerate(d,1):
             text=page.get_text()
             page_text.append(norm(text))
             if not text.strip() or abs(page.rect.width-841.89)>2 or abs(page.rect.height-595.28)>2:
-                raise ValueError("Blank or non-A4-landscape page")
+                raise PdfQAError(f"page_geometry page={page_number} width={page.rect.width:.1f} height={page.rect.height:.1f} blank={int(not text.strip())}")
             seen.extend(int(n) for n in re.findall(r"(?m)^\\s*(\\d{3})\\s*$",text))
             for block in page.get_text("blocks"):
                 if block[0]<3 or block[1]<3 or block[2]>page.rect.width-3 or block[3]>page.rect.height-3:
-                    raise ValueError("RPT content outside page")
+                    raise PdfQAError(f"block_bounds page={page_number} x0={block[0]:.1f} y0={block[1]:.1f} x1={block[2]:.1f} y1={block[3]:.1f}")
         if seen!=list(source.EXPECTED):
-            raise ValueError("PDF lost or reordered lesson numbers")
+            first=next((i for i,(a,b) in enumerate(zip(seen,source.EXPECTED),1) if a!=b),0)
+            raise PdfQAError(f"lesson_sequence count={len(seen)} first_mismatch={first}")
         if word is not None:
             from docx import Document
             doc=Document(io.BytesIO(word))
             rows=[row.cells for table in doc.tables[1:] for row in table.rows[1:]]
             if len(rows)!=150:
-                raise ValueError("Invalid Word row count")
+                raise PdfQAError(f"word_rows count={len(rows)}")
             for cells in rows:
                 topic=norm(cells[2].text)
                 if not any(topic in t for t in page_text):
-                    raise ValueError("PDF title not retained: lesson "+cells[1].text.strip())
+                    raise PdfQAError(f"title_missing lesson={int(cells[1].text.strip())}")
     return pdf
 
 def render(config,identity=None,converter=None):
@@ -171,5 +176,7 @@ def check_production():
             page_count=len(document)
         log.info("KP2027_ENGLISH_V2_RPT_REAL_QA_OK lessons=%d pages=%d word_sha=%s pdf_sha=%s",
                  len(inventory),page_count,hashlib.sha256(word).hexdigest(),hashlib.sha256(pdf).hexdigest())
+    except PdfQAError as exc:
+        log.warning("KP2027_ENGLISH_V2_RPT_REAL_QA_FAILED stage=%s detail=%s",stage,str(exc))
     except Exception as exc:
         log.warning("KP2027_ENGLISH_V2_RPT_REAL_QA_FAILED stage=%s type=%s",stage,type(exc).__name__)
