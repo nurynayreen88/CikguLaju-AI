@@ -111,14 +111,16 @@ def repair_word(archive, inventory, identity=None):
     doc.save(out)
     return out.getvalue()
 
-def verify_pdf(pdf):
+def verify_pdf(pdf, word=None):
     import fitz
     with fitz.open(stream=pdf,filetype="pdf") as d:
         if len(d)!=EXPECTED_PAGES:
             raise ValueError("RPT Word conversion page count")
         seen=[]
+        page_text=[]
         for page in d:
             text=page.get_text()
+            page_text.append(norm(text))
             if not text.strip() or abs(page.rect.width-841.89)>2 or abs(page.rect.height-595.28)>2:
                 raise ValueError("Blank or non-A4-landscape page")
             seen.extend(int(n) for n in re.findall(r"(?m)^\\s*(\\d{3})\\s*$",text))
@@ -127,6 +129,16 @@ def verify_pdf(pdf):
                     raise ValueError("RPT content outside page")
         if seen!=list(source.EXPECTED):
             raise ValueError("PDF lost or reordered lesson numbers")
+        if word is not None:
+            from docx import Document
+            doc=Document(io.BytesIO(word))
+            rows=[row.cells for table in doc.tables[1:] for row in table.rows[1:]]
+            if len(rows)!=150:
+                raise ValueError("Invalid Word row count")
+            for cells in rows:
+                topic=norm(cells[2].text)
+                if not any(topic in t for t in page_text):
+                    raise ValueError("PDF title not retained: lesson "+cells[1].text.strip())
     return pdf
 
 def render(config,identity=None,converter=None):
@@ -134,4 +146,30 @@ def render(config,identity=None,converter=None):
     archive,inventory=source.load_private(config["supabase_url"],config["supabase_key"])
     word=repair_word(archive,inventory,identity)
     pdf=(converter or rpt_word_master_remote.convert)(word,EXPECTED_PAGES,timeout=28)
-    return word,verify_pdf(pdf)
+    return word,verify_pdf(pdf,word)
+
+def check_production():
+    """Operator-only read-only real archive conversion. No profile, quota or storage mutation."""
+    import logging
+    import fitz
+    from web_v1_telegram_auth_routes import _config
+    log=logging.getLogger("gunicorn.error")
+    stage="config"
+    try:
+        config=_config()
+        if not config or config.get("account_backend")!="supabase":
+            raise ValueError("Private config unavailable")
+        stage="real_archive_and_word"
+        archive,inventory=source.load_private(config["supabase_url"],config["supabase_key"])
+        word=repair_word(archive,inventory)
+        stage="word_master_converter"
+        from web import rpt_word_master_remote
+        pdf=rpt_word_master_remote.convert(word,EXPECTED_PAGES,timeout=28)
+        stage="pdf_geometry_and_titles"
+        verify_pdf(pdf,word)
+        with fitz.open(stream=pdf,filetype="pdf") as document:
+            page_count=len(document)
+        log.info("KP2027_ENGLISH_V2_RPT_REAL_QA_OK lessons=%d pages=%d word_sha=%s pdf_sha=%s",
+                 len(inventory),page_count,hashlib.sha256(word).hexdigest(),hashlib.sha256(pdf).hexdigest())
+    except Exception as exc:
+        log.warning("KP2027_ENGLISH_V2_RPT_REAL_QA_FAILED stage=%s type=%s",stage,type(exc).__name__)
