@@ -2894,6 +2894,7 @@ async function kp2027DownloadVariant(format,variant){
  let teacherPayload;
  try{teacherPayload=kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
  const payload=["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)?{group,lesson:value,format,...teacherPayload}:{lesson:value,format,...teacherPayload};
+ if(kp2027BmThematic())payload.bank="bm-theme-v1";
  const alam5p=variant==="5p"&&code==="ALAM_KP2027";
  if(alam5p){
   if(!kp2027PilotInventory?.fivePTemplates||kp2027PilotInventory?.catalogMode!=="rpt93")return;
