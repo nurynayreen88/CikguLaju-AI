@@ -73,6 +73,34 @@ class EnglishV2RptTest(unittest.TestCase):
             self.assertEqual([p.text for p in doc.paragraphs].count("SK Contoh"),1)
             items[1]["title"]="wrong title"
             with self.assertRaises(ValueError):rpt.repair_word(raw,items)
+    def test_pdf_lesson_extraction_and_negative_controls(self):
+        import fitz
+        raw,items=self.fixture()
+        with patch.multiple(rpt.source,ARCHIVE_BYTES=len(raw),DIGEST=hashlib.sha256(raw).hexdigest()):
+            word=rpt.repair_word(raw,items)
+        doc=Document(io.BytesIO(word))
+        rows=[row.cells for table in doc.tables[1:] for row in table.rows[1:]]
+        def pdf_fixture(omit=None,swap=False,bad_title=None):
+            with fitz.open() as pdf:
+                for page_no in range(16):
+                    page=pdf.new_page(width=841.89,height=595.28)
+                    page.insert_text((35,30),"Synthetic QA page")
+                    if page_no not in range(1,14):
+                        continue
+                    for j,cells in enumerate(rows[(page_no-1)*12:page_no*12]):
+                        n=int(cells[1].text)
+                        if n==omit:
+                            continue
+                        display=3-n if swap and n in (1,2) else n
+                        page.insert_text((40,60+j*40),f"{display:03d}",fontsize=9)
+                        title=cells[2].text if n!=bad_title else "Wrong title"
+                        page.insert_text((100,60+j*40),title,fontsize=9)
+                return pdf.tobytes()
+        rpt.verify_pdf(pdf_fixture(),word)
+        for broken in (pdf_fixture(omit=73),pdf_fixture(swap=True),pdf_fixture(bad_title=82)):
+            with self.assertRaises(rpt.PdfQAError):
+                rpt.verify_pdf(broken,word)
+
     def test_separate_default_closed_gate(self):
         self.assertNotEqual(rpt.FLAG,rpt.source.FLAG)
         s=(ROOT/"web/rpt_2027_all_http.py").read_text()
