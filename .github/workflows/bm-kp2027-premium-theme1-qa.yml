@@ -1,4 +1,4 @@
-name: BM KP2027 premium Theme 1 print QA
+name: BM KP2027 premium Themes 1–2 print QA
 on:
   pull_request:
     branches: [production/cikgulaju-web-20261105]
@@ -19,7 +19,7 @@ jobs:
           python-version: '3.11'
       - run: pip install python-docx pymupdf
       - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
-      - name: Verify 33 Word files and PDF conversions
+      - name: Verify 67 Word files and PDF conversions
         run: |
           mkdir -p qa-premium/word qa-premium/pdf
           python - <<'PY'
@@ -27,7 +27,7 @@ jobs:
           from io import BytesIO
           from docx import Document
           from web.kp2027_bm_premium_candidate_20261204 import draft_word, expanded
-          for n in range(1,34):
+          for n in range(1,68):
               raw=draft_word(n)
               d=Document(BytesIO(raw))
               assert len(d.tables)==4
@@ -51,7 +51,7 @@ jobs:
           from web.kp2027_bm_premium_candidate_20261204 import expanded
           def norm(t):return " ".join(t.split())
           paths=sorted(Path("qa-premium/pdf").glob("*.pdf"))
-          assert len(paths)==33
+          assert len(paths)==67
           for n,path in enumerate(paths,1):
               with fitz.open(path) as d:
                   assert len(d)==1,(path,len(d))
@@ -67,6 +67,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: bm-premium-theme1-word-pdf
+          name: bm-premium-themes1-2-word-pdf
           path: qa-premium/
           retention-days: 7
