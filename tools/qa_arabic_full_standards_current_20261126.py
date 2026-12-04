@@ -1,10 +1,12 @@
 """Offline SK/SP candidate QA. Never promotes or calls production endpoints."""
 import csv
+import os
+from unittest.mock import patch
 import json
 from pathlib import Path
 from docx import Document
 from tools.arabic_178_draft_shared_layout_20261124 import ROOT, BANK, INDEX, COUNTS, render
-from web.telegram_provisional_arab_music_api import _arab_translations
+from web.telegram_provisional_arab_music_api import _arab_translations, _arab_word, _arab_full_standards_bank, ARAB_FULL_STANDARDS_FLAGS
 import re
 
 def main():
@@ -18,6 +20,7 @@ def main():
         rows = [r for r in csv.DictReader(f) if int(r["tahun"]) in COUNTS]
     assert len(rows)==178
     results=[]
+    _arab_full_standards_bank()
     translations = _arab_translations()
     assert len(translations) == 178
     for row in rows:
@@ -29,7 +32,21 @@ def main():
         assert candidate["academic_panel_signed_off"] is False
         dest=out/f"BA_T{y}_{n:03d}.docx"
         record=render(row,bank,dest,sk_candidate=candidate["text"],teacher=("", "", "", "", ""), arabic_translation=translations[(int(y),n)])
+        # Exercise the actual existing provisional Word generator, not only the preview.
+        runtime_dest=out/f"runtime_BA_T{y}_{n:03d}.docx"
+        with patch.dict(os.environ, {ARAB_FULL_STANDARDS_FLAGS[int(y)]: "1"}):
+            _arab_word({"year":int(y),"lesson":n,"status":"DRAF"}, {}, runtime_dest)
+        runtime_doc=Document(runtime_dest)
         doc=Document(dest)
+        assert [c.text for table in runtime_doc.tables for r in table.rows for c in r.cells] == [c.text for table in doc.tables for r in table.rows for c in r.cells]
+        runtime_dest.unlink()
+        if n==1:
+            with patch.dict(os.environ, {ARAB_FULL_STANDARDS_FLAGS[int(y)]: "0"}):
+                _arab_word({"year":int(y),"lesson":n,"status":"DRAF"}, {}, runtime_dest)
+            fallback=Document(runtime_dest)
+            assert fallback.tables[1].cell(0,1).text==sk
+            assert fallback.tables[1].cell(1,1).text==sp
+            runtime_dest.unlink()
         assert doc.tables[1].cell(0,1).text==sk+" "+candidate["text"]
         assert doc.tables[1].cell(1,1).text==sp+" "+bank[y]["entries"][sp]["text"]
         assert record["ready"] is False
