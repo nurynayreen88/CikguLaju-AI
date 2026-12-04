@@ -2464,6 +2464,7 @@ function fillSelect(el,items,label){
   opt.dataset.bookReference=el===lesson?book:"";
   opt.dataset.activityBookReference=el===lesson?String(item.activitybook_ref||"").trim():"";
    opt.dataset.originUnit=el===lesson?String(item.origin_unit||""):"";
+  opt.dataset.originTopic=el===lesson?String(item.origin_topic||""):"";
   opt.dataset.approved=item.approved===true&&item.download_enabled===true&&item.standalone_rph_verified===true?"1":"0";
   if(Number.isInteger(item.lesson_no)&&item.lesson_no>0&&item.lesson_no<=160)opt.dataset.lessonNo=String(item.lesson_no);
   el.add(opt);
@@ -2489,6 +2490,44 @@ function resetCurriculumChoices(){
   resetSelect(el,label);
  for(const el of [component,theme,unit,topic,lesson])showStep(el,false);
  resetMaterials();resetRphPreview();displayBookReference();
+}
+// Keep every native BM topic token, but present all its PdP in one unit.
+function bmUnitPdpItems(topicLists){
+ const unique=new Map();
+ for(const {topic:sourceTopic,items} of topicLists){
+  for(const item of items){
+   if(item.value==null||!item.label)continue;
+   const key=String(item.value);
+   const n=item.pdp_no??item.lesson_no??item.sequence_no;
+   const match=/^PdP\s+0*(\d+)\b/i.exec(String(item.label));
+   const number=Number.isInteger(n)&&n>0?n:(match?Number(match[1]):0);
+   if(!number)continue;
+   const skill=String(item.skill_focus||item.skill||item.kemahiran||"").trim();
+   const label=String(item.label);
+   const next={...item,pdp_no:number,origin_topic:sourceTopic,label:skill&&!label.includes(skill)?label+" • "+skill:label};
+   if(unique.has(key)&&unique.get(key).origin_topic!==sourceTopic)throw Error("Padanan Tajuk dan PdP BM bertindih.");
+   unique.set(key,next);
+  }
+ }
+ return [...unique.values()].sort((a,b)=>a.pdp_no-b.pdp_no);
+}
+async function loadBmUnitPdps(targetYear,targetTheme,targetUnit,unchanged){
+ const topics=await loadOptions("bm-topics",{subject:"BM",theme:targetTheme,unit:targetUnit});
+ if(!unchanged())return;
+ const lists=[];
+ // Fetch in small batches; retain original verified topic and PdP tokens.
+ for(let offset=0;offset<topics.length;offset+=4){
+  const chunk=topics.slice(offset,offset+4).filter(t=>t.value!=null&&t.label);
+  const results=await Promise.all(chunk.map(async t=>({topic:String(t.value),items:await loadOptions("bm-pdp",{subject:"BM",theme:targetTheme,unit:targetUnit,topic:String(t.value)})})));
+  if(!unchanged())return;
+  lists.push(...results);
+ }
+ fillSelect(topic,topics,"Pilih Tajuk");showStep(topic,false);
+ const items=bmUnitPdpItems(lists);
+ fillSelect(lesson,items,"Pilih PdP");showStep(lesson,true);
+ lesson.size=1;
+ catalogStatus.textContent=items.length+" PdP dalam unit ini, mengikut nombor PdP sumber.";
+ if(!items.length)updateSelectionHelp("Tiada PdP bernombor yang disahkan bagi unit ini.");
 }
 async function loadFinalLesson(kind,extra,unchanged){
  const items=await loadOptions(kind,extra);
@@ -2780,14 +2819,14 @@ unit.addEventListener("change",async()=>{
  if(curriculum.value==="kp2027"){kp2027DisplayPdps();return;}
  const selected=unit.value,code=subject.value,targetTheme=theme.value,targetYear=year.value,targetComponent=component.value;
  resetSelect(topic,"Pilih Tajuk");resetSelect(lesson,"Pilih Lesson/PdP");
- showStep(topic,code==="BM"&&!!selected);showStep(lesson,code!=="BM"&&!!selected);
+ showStep(topic,false);showStep(lesson,!!selected);
  resetMaterials();resetRphPreview();displayBookReference();
  if(!canSelectRph())return;
  if(!selected)return;
  try{
   if(code==="BM"){
-   await fillForSelection(topic,"bm-topics",{subject:"BM",theme:targetTheme,unit:selected},"Pilih Tajuk",
-    ()=>year.value===targetYear&&subject.value===code&&theme.value===targetTheme&&unit.value===selected);
+   await loadBmUnitPdps(targetYear,targetTheme,selected,
+    ()=>curriculum.value==="kssr"&&year.value===targetYear&&subject.value===code&&theme.value===targetTheme&&unit.value===selected);
   }else{
    const extra={subject:code,unit:selected};
    if(code==="PJPK"){if(!component.value)return;extra.component=component.value;}
@@ -2904,6 +2943,7 @@ function aquaticV2Eligible(){
 function aquaticV2Selected(){return aquaticV2Eligible()&&document.getElementById("akuatik-v2-version").value==="V2_DARAT";}
 document.getElementById("akuatik-v2-version")?.addEventListener?.("change",()=>{resetMaterials();});
 lesson.addEventListener("change",()=>{
+ if(curriculum.value==="kssr"&&subject.value==="BM")topic.value=lesson.selectedOptions[0]?.dataset.originTopic||"";
  document.getElementById("akuatik-v2-version").value="V1";
  document.getElementById("akuatik-v2-choice").hidden=!aquaticV2Eligible();
  resetMaterials();resetRphPreview();showRphAction();displayBookReference();
