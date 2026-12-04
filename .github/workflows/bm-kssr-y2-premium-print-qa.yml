@@ -65,7 +65,7 @@ jobs:
                   assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
                   t=norm(p.get_text()); r=sources()[n]; ref=rpt_rows()[n]
                   for v in (r["title"],ref["sk"],ref["sp"],r["criteria"],r["remedial"],r["extension"],*(s for a in r["activities"] for s in a["steps"])):
-                      assert norm(v) in t,(n,v)
+                      assert "".join(v.replace("\u00ad","").split()) in "".join(t.replace("\u00ad","").split()),(n,v,repr(t))
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
                   # PDF line wrapping can split words and blank-count underscores.
