@@ -27,7 +27,7 @@ from tools.build_kp2027_moral_y1_rph_candidates import load_records, render_word
 ROOT = Path(__file__).resolve().parents[1]
 MAP = ROOT / "audits/kp2027_moral_sjkc_y1_v2_textbook_20261204.json"
 DK = ROOT / "audits/kp2027_rpt_t1_pendidikan_moral_20261130.json"
-PREFIX = "CIKGULAJU_KP2027_MORAL_SJKC_T1_V2"
+PREFIX = "CIKGULAJU_KP2027_MORAL_SJKC_T1"
 ACCENT = "573D70"
 LIGHT = "EDE5F5"
 
@@ -107,7 +107,7 @@ def rph_word(row, target):
     render_word(row, tmp)
     tmp.seek(0)
     doc = Document(tmp)
-    doc.core_properties.subject = "Pendidikan Moral SJKC Tahun 1 KP2027 V2 – Semakan"
+    doc.core_properties.subject = "Pendidikan Moral SJKC Tahun 1 KP2027 – Semakan"
     left = doc.tables[0].cell(0, 0)
     pp = left.paragraphs
     if len(pp) < 4:
@@ -116,7 +116,7 @@ def rph_word(row, target):
         "Pendidikan Moral SJKC · Tahun 1",
         row["theme"] + " · " + row["topic"],
         row["title"],
-        "V2 (Text Book Based)",
+        "Berpandukan Buku Teks",
     ]
     for i, (p, t) in enumerate(zip(pp, texts)):
         p.clear()
@@ -156,7 +156,7 @@ def fill(cell, lines, size=9, header=False):
 
 def rpt_word(rows, target):
     doc = Document()
-    doc.core_properties.title = "RPT Pendidikan Moral SJKC Tahun 1 KP2027 V2"
+    doc.core_properties.title = "RPT Pendidikan Moral SJKC Tahun 1 KP2027"
     doc.core_properties.author = "CikguLaju"
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Mm(297), Mm(210)
@@ -170,7 +170,7 @@ def rpt_word(rows, target):
     c = WD_ALIGN_PARAGRAPH.CENTER
     header = sec.header.paragraphs[0]
     header.alignment = c
-    r = header.add_run("RANCANGAN PENGAJARAN TAHUNAN · PENDIDIKAN MORAL SJKC · TAHUN 1 · V2")
+    r = header.add_run("RANCANGAN PENGAJARAN TAHUNAN · PENDIDIKAN MORAL SJKC · TAHUN 1")
     r.bold = True
     r.font.name = "Calibri"
     r.font.size = Pt(9)
@@ -179,7 +179,7 @@ def rpt_word(rows, target):
     text_paragraph(doc, "RANCANGAN PENGAJARAN TAHUNAN", 23, True, c, 5)
     text_paragraph(doc, "PENDIDIKAN MORAL SJKC · TAHUN 1", 19, True, c, 4)
     text_paragraph(doc, "KURIKULUM PERSEKOLAHAN 2027", 13, True, c, 4)
-    text_paragraph(doc, "V2 (Text Book Based)", 13, False, c, 10)
+    text_paragraph(doc, "Berpandukan Buku Teks", 13, False, c, 10)
     crest = doc.add_table(rows=1, cols=1)
     crest.alignment = WD_TABLE_ALIGNMENT.CENTER
     crest.autofit = False
