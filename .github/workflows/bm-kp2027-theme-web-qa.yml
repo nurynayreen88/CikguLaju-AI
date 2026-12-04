@@ -7,6 +7,7 @@ on:
       - 'web/kp2027_bm_rph_web.py'
       - 'web_v1_static_preview/index.html'
       - 'tests/test_kp2027_bm_theme_web_20261204.py'
+      - 'tests/test_web_upcoming_materials_menu_20261112.cjs'
       - '.github/workflows/bm-kp2027-theme-web-qa.yml'
 permissions:
   contents: read
@@ -20,3 +21,11 @@ jobs:
           python-version: '3.11'
       - run: pip install flask python-docx pymupdf requests
       - run: python -m unittest discover -s tests -p test_kp2027_bm_theme_web_20261204.py
+  navigation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
