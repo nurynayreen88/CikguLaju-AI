@@ -54,16 +54,16 @@ jobs:
           python - <<'PY'
           import fitz
           from pathlib import Path
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm, DETAIL, reflection_text
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==len(DETAIL)==89
+          assert len(paths)==len(DETAIL)==91
           for n,path in zip(sorted(DETAIL),paths):
               assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
                   assert len(d)==1,(n,len(d))
                   p=d[0]
                   assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
-                  t=norm(p.get_text()); r=sources()[n]; ref=rpt_rows()[n]
+                  t=norm(p.get_text()); r=sources()[n]; ref=print_reference(n)
                   for v in (r["title"],ref["sk"],ref["sp"],r["criteria"],r["remedial"],r["extension"],*(s for a in r["activities"] for s in a["steps"])):
                       assert "".join(v.replace("\u00ad","").split()) in "".join(t.replace("\u00ad","").split()),(n,v,repr(t))
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
