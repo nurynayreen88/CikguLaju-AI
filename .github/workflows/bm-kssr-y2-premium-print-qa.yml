@@ -1,4 +1,4 @@
-name: BM KSSR T2 private five-lesson print QA
+name: BM KSSR T2 private staged print QA
 on:
   push:
     branches: [draft/bm-kssr-y2-premium-048-052-20261204]
@@ -27,10 +27,10 @@ jobs:
           from pathlib import Path
           from io import BytesIO
           from docx import Document
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL
           assert len(sources())==117
           assert len(rpt_rows())==164
-          for n in range(48,53):
+          for n in sorted(DETAIL):
               raw=draft_word(n); d=Document(BytesIO(raw))
               assert len(d.tables)==4
               assert d.tables[0].cell(0,0).text.startswith("Subjek")
@@ -49,10 +49,11 @@ jobs:
           python - <<'PY'
           import fitz
           from pathlib import Path
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm, DETAIL
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==5
-          for n,path in enumerate(paths,48):
+          assert len(paths)==len(DETAIL)==15
+          for n,path in zip(sorted(DETAIL),paths):
+              assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
                   assert len(d)==1,(n,len(d))
                   p=d[0]
@@ -62,6 +63,7 @@ jobs:
                       assert norm(v) in t,(n,v)
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
+                  if "+ PKJR" in r["title"]:assert "PKJR belum disahkan" in t
                   print("PASS",n,"one A4; content and header")
           PY
       - name: Remove temporary print files
