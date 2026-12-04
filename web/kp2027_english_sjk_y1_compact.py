@@ -201,11 +201,53 @@ def verify_rpt(pdf,word):
     import fitz
     rpt_source.verify_pdf(pdf,word)
     with fitz.open(stream=pdf,filetype="pdf") as d:
-        text=source.normalized(" ".join(p.get_text() for p in d))
+        pages=[source.normalized(p.get_text()) for p in d]
+        text=source.normalized(" ".join(pages))
         if "ENGLISH SJK" not in text or "978-967-420-800-4" not in text:
             raise ValueError("Missing SJK edition reference")
+        import re
+        lesson_pages={}
+        for page in d:
+            for match in re.findall(r"(?m)^\s*(\d{3})\s*$",page.get_text()):
+                lesson_pages[int(match)]=source.normalized(page.get_text())
         for n,a in activities().items():
             for key in ("guided","application","criterion"):
-                if source.normalized(a[key]) not in text:
+                if source.normalized(a[key]) not in lesson_pages.get(n,""):
                     raise ValueError(f"SJK RPT missing activity {n} {key}")
     return pdf
+
+
+def check_real_documents(config, converter, numbers=(1,15,40,81,103,150)):
+    """Read-only real archive validation; all Word masters and bounded PDF samples.
+
+    Explicitly report partial PDF coverage. No route, account lookup, quota debit,
+    DB writes, archive copies, user data, or production enablement.
+    """
+    import logging
+    from hashlib import sha256
+    log=logging.getLogger("gunicorn.error")
+    if not isinstance(numbers,tuple) or len(set(numbers))!=len(numbers):
+        raise ValueError("Invalid sample selection")
+    raw,rows=source.load_private(config["supabase_url"],config["supabase_key"])
+    all_words=0
+    pdf_count=0
+    for n in source.EXPECTED:
+        try:
+            word,expected=rph_word(raw,rows,n)
+            all_words+=1
+            if n in numbers:
+                pdf=converter(word,1,timeout=28)
+                verify_rph(pdf,expected)
+                pdf_count+=1
+                log.info("KP2027_ENGLISH_SJK_RPH_SAMPLE_PASS lesson=%03d",n)
+        except Exception as exc:
+            raise ValueError(f"SJK RPH QA failed lesson={n:03d} type={type(exc).__name__}: {str(exc) if type(exc) is ValueError and str(exc).startswith('SJK RPH') else 'controlled failure'}") from None
+    rpt=rpt_word(raw,rows)
+    pdf=converter(rpt,rpt_source.EXPECTED_PAGES,timeout=45)
+    verify_rpt(pdf,rpt)
+    result={"word_count":all_words,"pdf_sample_count":pdf_count,
+            "rpt_pages":rpt_source.EXPECTED_PAGES,
+            "rpt_word_sha":sha256(rpt).hexdigest(),"rpt_pdf_sha":sha256(pdf).hexdigest()}
+    log.info("KP2027_ENGLISH_SJK_REAL_QA words=%d pdf_samples=%d rpt_pages=%d",
+             all_words,pdf_count,result["rpt_pages"])
+    return result
