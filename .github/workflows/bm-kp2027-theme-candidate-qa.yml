@@ -1,0 +1,23 @@
+name: BM KP2027 thematic candidate catalogue QA
+on:
+  push:
+    branches:
+      - draft/bm-kp2027-theme-rpt-release-prep-20261204
+    paths:
+      - 'web/kp2027_bm_theme_candidate_20261204.py'
+      - 'tests/test_kp2027_bm_theme_candidate_20261204.py'
+      - '.github/workflows/bm-kp2027-theme-candidate-qa.yml'
+      - 'audits/kp2027_bm_theme*_context_*.json'
+      - 'audits/kp2027_bm_contextual_closure_candidates_178_20261204.json'
+      - 'audits/kp2027_bm_rpt_theme_aligned_common178_20261204.json'
+permissions:
+  contents: read
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -s tests -p test_kp2027_bm_theme_candidate_20261204.py
