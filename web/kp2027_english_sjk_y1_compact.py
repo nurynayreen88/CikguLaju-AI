@@ -37,6 +37,138 @@ def activities():
         raise ValueError("Duplicate lesson model")
     return {r["lesson"]:r for r in rows}
 
+
+# Each standard has its own instructional scaffolding. These steps explain how
+# to perform the existing compact task, not a new exercise or a second round.
+# The lesson-specific core (model, guided, application) remains unchanged.
+METHODS = {
+    "1.1.1": ("Recognising the Target Sounds","Sound-card Practice","Listening Check",
+        "The teacher articulates each phoneme clearly without adding an unnecessary vowel; pupils listen to the contrast between the model sounds.",
+        "The teacher points out any confusing sound contrast using the same cards and gives immediate corrective feedback.",
+        "The teacher checks pupils' choices against the spoken sounds without showing the correct card first."),
+    "1.2.1": ("Listening to Familiar Words","Matching Spoken Words","Recognition Check",
+        "The teacher uses the pictured context to clarify the listening target without revealing the answers to the recording.",
+        "Pupils indicate their choices as the words are played slowly and clearly; the teacher observes whether they recognise the spoken labels.",
+        "The teacher records correct choices against the success criterion, avoiding written-word clues during the listening check."),
+    "1.2.2": ("Demonstrating the Instructions","Following the Instructions","Action Check",
+        "The teacher demonstrates the meaning of each short instruction using the relevant object, picture or gesture.",
+        "The teacher delivers one instruction at a time and repeats it slowly if needed, allowing pupils to respond through actions.",
+        "The teacher observes whether each pupil completes the correct action rather than simply copying a classmate."),
+    "1.2.3": ("Understanding Short Prompts","Listening and Responding","Response Check",
+        "The teacher points to the relevant visual and models how to respond to one short question or statement.",
+        "The teacher allows thinking time, repeating the same prompt slowly when necessary rather than adding unrelated questions.",
+        "The teacher records whether the pupil's choice or response shows understanding of the spoken meaning."),
+    "1.3.1": ("Introducing Picture Clues","Inferring Spoken Meaning","Meaning Check",
+        "The teacher directs pupils' attention to the visual clue while saying the target word, without translating it immediately.",
+        "Pupils use the picture or icon to make a choice; the teacher redirects attention to the relevant clue when they are unsure.",
+        "The teacher checks whether pupils link the spoken word to its meaning without being given the answer."),
+    "2.1.1": ("Modelling Personal Phrases","Preparing a Short Description","Sharing Personal Information",
+        "The teacher models the pronunciation and simple sentence pattern, then allows pupils to prepare their own information using a visual prompt.",
+        "The teacher supports pupils with a short phrase frame and gives feedback on intelligibility while they prepare.",
+        "The teacher listens for the required personal details and accepts simple words or short phrases that convey the intended meaning."),
+    "2.2.1": ("Modelling Social Expressions","Practising a Short Dialogue","Using Polite Expressions",
+        "Pupils listen to the model and repeat the useful expressions with appropriate tone and gestures.",
+        "The teacher monitors the paired exchange, prompting pupils to respond appropriately and correcting pronunciation when needed.",
+        "The teacher observes each pupil's use of the expressions in the existing exchange and records achievement against the stated criterion."),
+    "2.2.2": ("Modelling Questions and Answers","Partner Question Practice","Personal Exchange Check",
+        "Pupils listen to the model question and short answer, noticing how pictures or gestures support the meaning.",
+        "The teacher monitors the exchange and provides a brief question or answer frame to pupils who need support.",
+        "The teacher listens for meaningful questions and answers from both partners and records the completed exchanges."),
+    "2.4.1": ("Modelling a Request for Help","Practising Clarification","Clarification Check",
+        "Pupils observe how a simple phrase or gesture can indicate that they have not understood the speaker.",
+        "The teacher supports the pair with a short model if a pupil cannot find an appropriate word or gesture.",
+        "The teacher checks whether pupils independently signal misunderstanding in the planned exchange rather than guessing the instruction."),
+    "3.1.1": ("Recognising Letter Shapes","Matching Letters","Letter Recognition Check",
+        "The teacher draws attention to the distinctive shapes of the selected letters, including any easily confused forms.",
+        "The teacher checks pupils' choices and points to the distinguishing shape when a letter is confused with another.",
+        "The teacher records each pupil's correct recognition of the target letter forms; handwriting is not required for this reading check."),
+    "3.1.2": ("Locating Sounds in Words","Supported Sounding Out","Sound-position Check",
+        "The teacher demonstrates how the spoken sounds correspond to the beginning, middle or end of the example word.",
+        "The teacher provides the counters or sound cards as prompts and models a difficult sound only when support is needed.",
+        "The teacher listens to the target sounds in each word and records correct responses with the permitted support."),
+    "3.1.3": ("Modelling Phoneme Blending","Guided Blending","Blending Check",
+        "The teacher says the separate sounds and joins them smoothly to demonstrate how they form the whole word.",
+        "Pupils use the same sound tiles to join phonemes in order; the teacher corrects any extra vowel sound or incorrect sequence.",
+        "The teacher listens to pupils blend the words from the existing set and records the number blended accurately."),
+    "3.1.4": ("Modelling Phoneme Segmentation","Guided Segmentation","Segmentation Check",
+        "The teacher separates the word into spoken phonemes, using one counter for each sound rather than each written letter.",
+        "The teacher checks the sequence of counters and gives brief corrective modelling when a pupil misses or combines a sound.",
+        "The teacher records whether the counters or spoken phonemes represent the complete sound sequence of the target words."),
+    "3.2.1": ("Introducing the Information Text","Locating Key Details","Information Check",
+        "The teacher points out how headings, numbers or illustrations help pupils locate information in the cited text.",
+        "Pupils refer to the same poster, flyer or notice; the teacher prompts them to scan the relevant section without supplying the answer.",
+        "The teacher checks the selected information against the text and records whether the requested details are located accurately."),
+    "3.2.2": ("Reading Illustrated Information","Matching Text and Pictures","Understanding Check",
+        "The teacher reads one short example with the class and demonstrates how its illustration supports the meaning.",
+        "The teacher directs pupils to the relevant words and pictures when they are unsure, keeping the response focused on the stated information.",
+        "The teacher checks pupils' selections or answers against the cited text rather than relying on picture recognition alone."),
+    "3.2.3": ("Introducing the Invitation","Locating Invitation Details","Invitation Check",
+        "The teacher shows where the event and schedule details appear in the invitation and models locating one example.",
+        "Pupils refer back to the invitation while the teacher uses simple prompts to guide attention to the relevant information.",
+        "The teacher checks the event, day, time and place responses against the invitation and records achievement."),
+    "3.3.1": ("Introducing Written Picture Clues","Matching Words to Meanings","Word Meaning Check",
+        "The teacher demonstrates how a picture or icon gives a clue to the meaning of the written word.",
+        "Pupils use the accompanying visual to infer the word's meaning; the teacher redirects them to the clue if necessary.",
+        "The teacher checks pupils' choices against the printed words and pictures without giving a translation before the response."),
+    "3.3.2": ("Introducing the Picture Dictionary","Finding and Grouping Words","Dictionary Check",
+        "The teacher shows how to locate an entry and use its picture to confirm the meaning of the word.",
+        "Pupils use the same dictionary to find the target entries; the teacher clarifies the grouping labels without selecting the entries for them.",
+        "The teacher checks both the words pupils have located and the categories assigned to those words."),
+    "4.1.1": ("Demonstrating Pencil Control","Guided Line Practice","Pencil-control Check",
+        "The teacher demonstrates a comfortable sitting position and pencil grip, drawing one pattern slowly so pupils can observe the movement.",
+        "The teacher monitors grip, posture and control while pupils complete the stated paths, offering brief guidance without adding extra patterns.",
+        "The teacher observes the remaining pattern and checks control of the pencil, posture and grip against the success criterion."),
+    "4.1.2": ("Demonstrating Letter Formation","Guided Handwriting","Handwriting Check",
+        "The teacher demonstrates the starting point, stroke direction, shape and size of the target letters.",
+        "The teacher checks the selected letter or word forms while pupils write, prompting corrections to shape, alignment or spacing where relevant.",
+        "The teacher checks the completed writing for correct formation and legibility using only the stated letter and word set."),
+    "4.2.1": ("Modelling Capital Letters","Correcting Names","Capital-letter Check",
+        "The teacher contrasts the uppercase and lowercase first letters in the example name and explains why the capital is needed.",
+        "The teacher prompts pupils to locate the first letter of each name and checks their corrections without adding unrelated punctuation work.",
+        "The teacher examines the completed names and records correct use of capital letters against the criterion."),
+    "4.2.2": ("Introducing Familiar Spellings","Guided Spelling Practice","Spelling Check",
+        "The teacher uses the picture cues to establish the familiar word meanings and demonstrates how to attend to the correct letter sequence.",
+        "The teacher supports pupils with the planned word or letter bank where provided and gives feedback on misplaced or missing letters.",
+        "The teacher checks the final spellings against the target words and records the number spelled correctly."),
+    "4.2.3": ("Modelling a Simple Message","Preparing Message Content","Message Writing Check",
+        "The teacher highlights the basic vocabulary and one-clause sentence pattern in the model message.",
+        "The teacher supports pupils in choosing relevant words from the picture or model, checking that each planned message conveys a clear meaning.",
+        "The teacher checks the completed messages for meaningful basic vocabulary and structure without requiring a longer composition."),
+    "4.3.3": ("Introducing the Personal Information Model","Preparing Personal Details","Personal Writing Check",
+        "The teacher shows how the model conveys basic personal information using a short phrase or sentence.",
+        "Pupils select the details they wish to share; the teacher provides the existing visual or phrase support as needed.",
+        "The teacher checks whether the written phrases or sentences convey the required personal details, without demanding unnecessary extra writing."),
+}
+
+def explained_activities(row):
+    a=activities()[row["lesson"]]
+    code=row["learning_standard"]
+    if code not in METHODS:
+        raise ValueError("Unknown SJK instructional standard")
+    m=METHODS[code]
+    result=[]
+    for i,key in enumerate(("model","guided","application")):
+        task=a[key]
+        # The source overlay uses short imperatives. Make the actor clear
+        # without changing the target action, quantity, material or outcome.
+        if task.startswith("Pupils ") or task.startswith("Pairs "):
+            first=task
+        else:
+            first=("The teacher " if i==0 else "Pupils ")+task[0].lower()+task[1:]
+            # Some check-phase imperatives specify a teacher action.
+            if i==2 and task.startswith(("Replay ","Give ","Ask ","Read ","Say ")):
+                first="The teacher "+task[0].lower()+task[1:]
+        # Imperative-to-prose conversion is explicit; preserve grammatical
+        # agreement via a small verb map rather than changing task substance.
+        if first.startswith("The teacher "):
+            verbs={"model":"models","show":"shows","play":"plays","point":"points","demonstrate":"demonstrates","read":"reads","introduce":"introduces","use":"uses","say":"says","give":"gives","replay":"replays","ask":"asks"}
+            prefix="The teacher "
+            tail=first[len(prefix):]
+            verb,sep,rest=tail.partition(" ")
+            first=prefix+verbs.get(verb,verb)+sep+rest
+        result.append((m[i],first,m[i+3]))
+    return result
+
 def replace(p,text):
     rpt_source.replace_paragraph(p,text)
 
@@ -108,9 +240,12 @@ def compact_word(original,row,fields=None):
     if len(headings)!=3 or len(steps)<3:
         raise ValueError("Unexpected activity styles")
     lines=[]
-    for n,(title,key) in enumerate((("Model and notice","model"),("Guided practice","guided"),("Apply and check","application")),1):
-        lines.extend([(f"Activity {n} — {title}",True),("1. "+a[key],False)])
-    replace_cell(main,lines,[p for pair in zip(headings,steps) for p in pair])
+    explained=explained_activities(row)
+    prototypes=[]
+    for n,(title,first,detail) in enumerate(explained,1):
+        lines.extend([(f"Activity {n}: {title}",True),("1. "+first,False),("2. "+detail,False)])
+        prototypes.extend((headings[n-1],steps[n-1],steps[n-1]))
+    replace_cell(main,lines,prototypes)
     replace_cell(phase.cell(3,1),[("1. Review one response and identify pupils needing support.",False)])
     # Keep the existing remedial/enrichment content and manual/auto reflection.
     ref=d.tables[-1].cell(1,1).paragraphs[0]
@@ -127,7 +262,7 @@ def compact_word(original,row,fields=None):
         raise ValueError("Standards changed")
     expected=[cs,ls,standard.cell(2,1).text,standard.cell(5,1).text,
               row["title"],"English SJK",a["criterion"],
-              *(a[k] for k in ("model","guided","application")),ref.text]
+              *(v for _,first,detail in explained for v in (first,detail)),ref.text]
     for p in d.tables[0].cell(0,1).paragraphs:
         if "\t" in p.text:
             expected.append(p.text.split("\t",1)[1])
