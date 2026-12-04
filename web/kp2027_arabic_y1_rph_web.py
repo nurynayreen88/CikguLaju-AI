@@ -25,7 +25,7 @@ def released(number):
         number <= 4 or os.getenv(BATCH_FLAGS[(number-1)//4+1]) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "7c62789bbb82a9a330a62bd6010fffe8b510f868"
+SOURCE_BLOB = "fd4e4046e5fa397b84739554e5fa43ff6b4c365b"
 MAPPING_BLOB = "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -40,37 +40,37 @@ def inventory():
     data = read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_bahasa_arab_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","dab6d8f2c150dfd38522b64dffb5b4f3221c4f93"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","6175d7a9272075b3f78982c2a030268d6848bf9b")]
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","552de7ea97c02495b84eb7beb4a678194b4a6a94"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","545e1f8e8f910bd2125c5dec9625e6f898ccb1d4")]
     batches.extend([
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "8df13941315489f88fa661bc368c2683e76c6319"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "a85b7d30d1d08b9b340429deeed1352469acd71e"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch06_20261203.json", "dbdf8019e0d7702fd7fd5da2682a5619d9463d9a"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch07_20261203.json", "e738bc0ff0f3c6548fd3b0be1149ab195ed5f693"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch08_20261203.json", "ee977fd42ce51b7be5c67c187fe99ded1b98eb8a"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch09_20261203.json", "e5bde7f0946dfc4480f5c9697d0217a7ec63cb06"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch10_20261203.json", "b5521e6c5e88da54bc19f75e8ae11eb2c65c15c0"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch11_20261203.json", "23c5373d2bffb32f33cebbccb42d02a1ceb84270"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch12_20261203.json", "f634bd2eeb18043cce7665195aabf6185f7067ee"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch13_20261203.json", "587feb8ab7f35ac46c7ca664afebdbca579985f9"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch14_20261203.json", "10c76aab070292fa3305853c6bcd98173b858b72"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch15_20261203.json", "73c6c75c6709f72db01a5023a6501f4d4d00fef6"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "fcdb19d68278179ee9233ccf5e8e40686b859fa4"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "dd661b40b78e75d33bd0f1aaa999a3b8527492df"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch06_20261203.json", "4ad892b5f9823bf22283ffe848e3335d43ab7e63"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch07_20261203.json", "1fe071b35962187ce0956d7e25166b52e774aaee"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch08_20261203.json", "386bd9155218d0789477e951b061f3431a2bb117"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch09_20261203.json", "b58b36ee7ab707e37892bae8e6bd62655cf87e95"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch10_20261203.json", "7616563ee52b8c746620d8713436826ac26f7ed7"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch11_20261203.json", "f2cad98d28583957a8abedb1cd32faa67a24b121"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch12_20261203.json", "9ef402252dac2ab630ec68c549e3ca771d20eb9c"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch13_20261203.json", "ffb216dac503cbedd779769b227aa5f3c02b3455"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch14_20261203.json", "6693f2c67e981202bd01094e4399638e69c251e3"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch15_20261203.json", "f12f4166215490c70aa83596efd443cd45089fea"),
     ])
     batches.extend([
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch16_20261203.json", "eb6eda48f8558c55ebf0d98f967e6c5a93c4dbfb"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch17_20261203.json", "c906526f401408d6bcd8458b3853a68508d84e68"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch18_20261203.json", "975ff3ad54a3999730d90b43c9189452e91cdd78"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch19_20261203.json", "3f0722cd47a8a5da85f5a376ad19184fc676a092"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch20_20261203.json", "d68e082c4481577ede5628ad041bb197b488357b"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch21_20261203.json", "7632c9dc878b6c5222a59d109c7f130ca7ab39fb"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch22_20261203.json", "38cb96dca1b778f9faae7909c314ce7c4cb7c034"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch23_20261203.json", "a762316dad35c895caa7534d215580091500dfb1"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch24_20261203.json", "85ff4d9824070499493928fcdcbf06e983a9a57e"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch25_20261203.json", "f17f8af18acb1de8b139ecc7f3ec68a0c48e6efc"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch26_20261203.json", "4a22e15aada138e78cdba3524677ef4f166f081c"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch27_20261203.json", "8264e5ffb034e1cf1b85b33b5e501f60060f820a"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch28_20261203.json", "ef5647d382f6ee80ee549382907f9bb39dfe26bd"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch29_20261203.json", "828bf102f61bdbe47a844cb82d7bcd4a4014e2ba"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch16_20261203.json", "1a1c73ec45f5f15d7f7a8ea2d59cdc7c0fad9c40"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch17_20261203.json", "0c1deb61795fc2750a53b85fd36be568062a8f96"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch18_20261203.json", "dcb749333d0512318f800680b1ebc3745fa4ce37"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch19_20261203.json", "91c66e2b8419d63e4963a7694b58b76626b549dd"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch20_20261203.json", "6967cea42b72bd796a209c7403489cda48780958"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch21_20261203.json", "ed5ddb0862e7d3c9a67e2ccf7fac417e549680cf"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch22_20261203.json", "f9e959f608df14f2e36ffc3f1732bb97bc1df62a"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch23_20261203.json", "1b21d57c0713bff353c050ef70b442880748d719"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch24_20261203.json", "12300ab79080e13db84606b01521c2407b6f15f0"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch25_20261203.json", "aaf504c3cb835b372b83d8c40a4aade4808b0e59"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch26_20261203.json", "be6a8b19a6cd7e60769baefb19b06187803ffd20"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch27_20261203.json", "962d85629efed9ede0ee18a9bb0dcae09e6fb2eb"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch28_20261203.json", "eeea625d200084d9f6f3a9f02cfc62882623dd55"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch29_20261203.json", "571a19f7e2977c513d73cd015697059554fdbac0"),
     ])
     if len(batches) != 29 or any(b["ready"] is not False or len(b["records"]) != (1 if i==28 else 4) for i,b in enumerate(batches)):
         raise ValueError("Candidate source changed")
