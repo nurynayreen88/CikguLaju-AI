@@ -171,6 +171,12 @@ DETAIL={
 127:("Pada akhir PdP, murid dapat mempersembahkan petikan syarahan dengan sebutan dan intonasi sesuai serta menekankan dua isi.","Guru menunjukkan gambar penggunaan air dan meminta murid menyebut satu cara berjimat.","Murid menyatakan satu mesej penjimatan daripada syarahan dengan sebutan jelas.","Berjimat cermat, tanggungjawab","Latihan syarahan; maklum balas rakan","Buku teks Jilid 2 m/s 36, petikan syarahan dan kad isi."),
 139:("Pada akhir PdP, murid dapat menulis lima perkataan, tiga frasa dan dua ayat yang diimlakkan dengan ejaan serta tanda baca sesuai.","Guru menunjukkan gambar ternakan kambing dan mengimbas sebutan istilah dalam bahan.","Murid menunjukkan satu pembetulan ejaan atau tanda baca daripada hasil imlak.","Ketelitian, kerajinan","Imlak berpandu; semakan kendiri","Buku teks Jilid 2 m/s 51, petikan dan buku latihan."),
 144:("Pada akhir PdP, murid dapat mencatat satu idea utama dan empat idea sampingan yang berkaitan dengan petikan.","Guru menunjukkan gambar tanaman Napier dan meminta murid menyatakan satu pemerhatian.","Murid menunjukkan satu isi sampingan serta menerangkan kaitannya dengan idea utama.","Kerajinan, ketelitian","Peta isi; semakan bukti","Buku teks Jilid 2 m/s 56, petikan dan peta isi."),
+71:("Pada akhir PdP, murid dapat membaca dua ayat amalan sihat dan menjawab tiga soalan penjagaan kesihatan dengan alasan sesuai.","Guru menunjukkan papan permainan kesihatan dan meminta murid menyebut satu amalan sihat.","Murid merumuskan satu amalan sihat serta sebab kepentingannya.","Kesihatan, kerjasama","Permainan berpandu; respons lisan","Buku teks Jilid 1 m/s 62, dadu, penanda, token dan panduan jawapan."),
+92:("Pada akhir PdP, murid dapat menyatakan tiga nilai dengan satu bukti peristiwa bagi setiap nilai daripada petikan.","Guru mengimbas kisah asal usul Baling dan meminta murid menyatakan satu tindakan petani.","Murid menjelaskan satu nilai dan bukti peristiwa yang menyokongnya.","Kerajinan, kerjasama","Peta nilai; semakan bukti","Buku teks Jilid 1 m/s 76, jadual peristiwa dan nilai."),
+94:("Pada akhir PdP, murid dapat menjelaskan tiga maklumat tentang sundatang secara santun dan menyatakan satu idea keseluruhan petikan lepa.","Guru menunjukkan bahan alat muzik dan perahu tradisional serta menerangkan dua tugasan pentaksiran.","Murid menyatakan satu pengetahuan tentang warisan budaya daripada bahan yang dinilai.","Menghargai budaya, kesantunan","Pentaksiran individu; rumusan bacaan","Buku teks Jilid 1 m/s 81, senarai semak bertutur dan membaca."),
+98:("Pada akhir PdP, murid dapat mengenal pasti lima kata dasar dalam bahan tambahan rekaan guru bertema kampung.","Guru menunjukkan kad gambar kampung rekaan guru dan meminta murid menyebut satu kata dasar.","Murid menyebut satu kata dasar dan menerangkan bentuknya.","Ketelitian, menghargai masyarakat","Padanan kata dan gambar; semakan rakan","Kad kata dan gambar rekaan guru; BA m/s 4–5 menurut RPT, belum diperiksa."),
+130:("Pada akhir PdP, murid dapat membetulkan lima penggunaan kata pilihan dan membina tiga ayat penyata menggunakan kata yang dibetulkan.","Guru menunjukkan gambar pokok dan satu contoh penggunaan kata yang kurang sesuai.","Murid membaca satu ayat penyata dan menerangkan satu pembetulan kata.","Kelestarian alam, ketelitian","Penyuntingan; semakan ayat berpasangan","Buku teks Jilid 2 m/s 39, petikan dan buku latihan."),
+131:("Pada akhir PdP, murid dapat menjawab tiga soalan fakta dan dua soalan bercapah dengan tepat dan alasan yang sesuai.","Guru menunjukkan gambar kawasan sekolah dan meminta murid menyebut satu kegiatan menjaga kebersihan.","Murid menyatakan satu jawapan beralasan tentang kebersihan sekolah.","Kebersihan, tanggungjawab","Semakan bukti; soal jawab","Buku teks Jilid 2 m/s 41, petikan dan lima soalan kefahaman."),
 }
 SKILLS={"1":"Mendengar dan Bertutur","2":"Membaca","3":"Menulis","4":"Seni Bahasa","5":"Tatabahasa"}
 def reflection_text(criteria):
@@ -180,6 +186,22 @@ def reflection_text(criteria):
     target=norm(criteria).rstrip(".")
     target=target[0].lower()+target[1:]
     return "____ daripada ____ murid dapat "+target+". ____ murid memerlukan bimbingan lanjut."
+
+@lru_cache(maxsize=1)
+def last_six_overlay():
+    data=json.loads(pinned("audits/bm_kssr_y2_last_six_source_aligned_overlay_20261204.json","953b4bb86269f8a6b07c2a6b1f2cba415de79033"))
+    if data["status"]!="DRAFT_NOT_FOR_PUBLICATION":raise ValueError("Draft hold required")
+    result={r["pdp"]:r for r in data["records"]}
+    if set(result)!={71,92,94,98,130,131}:raise ValueError("Overlay coverage mismatch")
+    return result
+
+def print_record(n):
+    r=dict(sources()[n])
+    fix=last_six_overlay().get(n)
+    if fix:
+        for key in ("page","criteria","activities","remedial","extension"):
+            if key in fix:r[key]=fix[key]
+    return r
 
 def print_reference(n):
     """Only two explicit, source-evidenced SP corrections; original RPT remains intact."""
@@ -191,14 +213,16 @@ def print_reference(n):
         fix=next(item for item in audit["findings"] if item["pdp"]==n)
         if fix["verified_sp"]!=r["sp"] or not ref["sp"].startswith(fix["rpt_sp"]+" "):raise ValueError("Source correction mismatch")
         ref["sp"]=fix["sp"]
+    fix=last_six_overlay().get(n)
+    if fix:ref.update(sk=fix["sk"],sp=fix["sp"])
     return ref
 
 FOLLOWUP_DRAFTS = (58,59,60,66,68,70,77,78,79,80,91,93,112,113,149)
 
 def draft_word(n):
     if n not in DETAIL:raise ValueError("Only reviewed draft metadata may be rendered")
-    r=sources()[n]; ref=print_reference(n)
-    if norm(r["title"])!=ref["title"] or not ref["sp"].startswith(r["sp"]+" "):raise ValueError("RPT mismatch")
+    r=print_record(n); ref=print_reference(n)
+    if norm(r["title"])!=ref["title"] or (n not in last_six_overlay() and not ref["sp"].startswith(r["sp"]+" ")):raise ValueError("RPT mismatch")
     if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
     obj,induction,closure,emk,pak,bbm=DETAIL[n]
     d=Document();sec=d.sections[0]
@@ -207,14 +231,14 @@ def draft_word(n):
     sec.top_margin=Cm(1.2);sec.bottom_margin=Cm(1.15)
     sec.footer_distance=Cm(.45)
     ft=sec.footer.paragraphs[0];ft.alignment=1
-    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,80,103,107,112,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS else ""));run.font.size=Pt(8)
+    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,80,103,107,112,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS else "")+(" | Padanan akhir belum diluluskan" if n in last_six_overlay() else ""));run.font.size=Pt(8)
     normal=d.styles["Normal"];normal.font.name="Arial";normal.font.size=Pt(9)
     normal.paragraph_format.space_after=Pt(0)
     title=d.add_paragraph();title.alignment=1;title.paragraph_format.space_after=Pt(8)
     run=title.add_run("RANCANGAN PENGAJARAN HARIAN");run.bold=True;run.font.size=Pt(14)
     head=_table(d,1,(11.6,6.9));left,right=head.rows[0].cells
     _xml(right._tc.get_or_add_tcPr(),"shd",{"fill":COLOR})
-    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun","2"),("Tema",r["theme"]),("Unit",r["unit"]),("Tajuk",r["title"]),("Kemahiran",SKILLS[r["sp"][0]]))):
+    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun","2"),("Tema",r["theme"]),("Unit",r["unit"]),("Tajuk",r["title"]),("Kemahiran",last_six_overlay()[n]["skill"] if n in last_six_overlay() else SKILLS[r["sp"][0]]))):
         p=_p(left,label,bold=True,size=11,before=0,after=1,line=1,first=i==0)
         p.paragraph_format.tab_stops.add_tab_stop(Pt(75.1))
         run=p.add_run("\t: "+value);run.bold=False;run.font.size=Pt(11)
