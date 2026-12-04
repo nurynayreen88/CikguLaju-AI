@@ -25,7 +25,7 @@ def released(number):
         number <= 4 or os.getenv(BATCH_FLAGS[(number-1)//4+1]) == "1")
 
 AUDITS = Path(__file__).resolve().parents[1] / "audits"
-SOURCE_BLOB = "7c62789bbb82a9a330a62bd6010fffe8b510f868"
+SOURCE_BLOB = "fd4e4046e5fa397b84739554e5fa43ff6b4c365b"
 MAPPING_BLOB = "267c0ad3177cac7a51a7ee9c6bfd28f92e0970e4"
 FMTS = {"word": ("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"), "pdf": ("pdf","application/pdf")}
 
@@ -40,11 +40,11 @@ def inventory():
     data = read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_bahasa_arab_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","dab6d8f2c150dfd38522b64dffb5b4f3221c4f93"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","6175d7a9272075b3f78982c2a030268d6848bf9b")]
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch02_20261202.json","552de7ea97c02495b84eb7beb4a678194b4a6a94"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch03_20261202.json","545e1f8e8f910bd2125c5dec9625e6f898ccb1d4")]
     batches.extend([
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "8df13941315489f88fa661bc368c2683e76c6319"),
-        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "a85b7d30d1d08b9b340429deeed1352469acd71e"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch04_20261203.json", "fcdb19d68278179ee9233ccf5e8e40686b859fa4"),
+        read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch05_20261203.json", "dd661b40b78e75d33bd0f1aaa999a3b8527492df"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch06_20261203.json", "dbdf8019e0d7702fd7fd5da2682a5619d9463d9a"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch07_20261203.json", "e738bc0ff0f3c6548fd3b0be1149ab195ed5f693"),
         read_locked("kp2027_bahasa_arab_y1_rph_rtl_batch08_20261203.json", "ee977fd42ce51b7be5c67c187fe99ded1b98eb8a"),
