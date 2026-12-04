@@ -241,6 +241,11 @@ def convert_batch(paths, output, profile):
                     "--convert-to", "pdf", "--outdir", str(output), *map(str, paths)],
                    check=True, timeout=180, capture_output=True)
 
+def pdf_layout_text(text):
+    text = text.replace("\u00ad", "")
+    text = re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", text)
+    return normalized(text)
+
 def verify_rph(path, row):
     import fitz
     with fitz.open(path) as pdf:
@@ -249,11 +254,13 @@ def verify_rph(path, row):
         p = pdf[0]
         if abs(p.rect.width-595.28)>2 or abs(p.rect.height-841.89)>2:
             raise ValueError("RPH not A4")
-        text = normalized(p.get_text())
-        for expected in (row["title"], row["learning_standard"]["text"], row["textbook_task"], 
-                         "Aktiviti 1:", "Aktiviti 2:", "Aktiviti 3:", "Refleksi", "hlm. "+row["textbook_pages"]):
-            if normalized(expected) not in text:
-                raise ValueError(f"RPH {row['number']:03d}: missing expected text")
+        text = pdf_layout_text(p.get_text())
+        for key, expected in (("title",row["title"]),("sp",row["learning_standard"]["text"]),
+                ("textbook_task",row["textbook_task"]),("activity1","Aktiviti 1:"),
+                ("activity2","Aktiviti 2:"),("activity3","Aktiviti 3:"),
+                ("reflection","Refleksi"),("pages","hlm. "+row["textbook_pages"])):
+            if pdf_layout_text(expected) not in text:
+                raise ValueError(f"RPH {row['number']:03d}: missing {key}")
         for b in p.get_text("blocks"):
             if b[0]<4 or b[1]<4 or b[2]>p.rect.width-4 or b[3]>p.rect.height-4:
                 raise ValueError("RPH bounds")
@@ -261,7 +268,7 @@ def verify_rph(path, row):
 def verify_rpt(path, rows):
     import fitz
     with fitz.open(path) as pdf:
-        joined = normalized(" ".join(p.get_text() for p in pdf))
+        joined = " ".join(pdf_layout_text(p.get_text()) for p in pdf)
         seen = []
         for p in pdf:
             text = p.get_text()
@@ -274,9 +281,9 @@ def verify_rpt(path, rows):
         if seen != list(range(1,114)):
             raise ValueError(f"RPT lesson sequence {len(seen)}/113")
         for row in rows:
-            for value in (row["title"], row["learning_standard"]["text"], row["textbook_task"]):
-                if normalized(value) not in joined:
-                    raise ValueError(f"RPT {row['number']:03d}: missing expected text")
+            for key,value in (("title",row["title"]),("sp",row["learning_standard"]["text"]),("textbook_task",row["textbook_task"])):
+                if pdf_layout_text(value) not in joined:
+                    raise ValueError(f"RPT {row['number']:03d}: missing {key}")
         return len(pdf)
 
 def build(out):
