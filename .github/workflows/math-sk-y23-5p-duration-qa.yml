@@ -1,0 +1,25 @@
+name: Math SK Y2 Y3 5P exact duration source QA
+on:
+  pull_request:
+    paths:
+      - 'tools/extract_math_sk_y23_5p_duration_20261202.py'
+      - '.github/workflows/math-sk-y23-5p-duration-qa.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          bash build_jawi.sh
+          pip install -r requirements.txt
+      - run: PYTHONPATH=. python tools/extract_math_sk_y23_5p_duration_20261202.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: math-y23-duration-source
+          path: math-y23-duration-source.json
+          if-no-files-found: error
