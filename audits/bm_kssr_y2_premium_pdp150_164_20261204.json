@@ -1,0 +1,601 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Expanded from staging proposals. Original BT/BA pages, full DSKP and audio not independently verified here; no publication or print approval.",
+  "held": [],
+  "records": [
+    {
+      "pdp": 150,
+      "source_blob": "5a73e38f6447d1b4f43f140b7a5b7a49191231aa",
+      "title": "Cerita Dino",
+      "sp": "1.1.1 (iii)",
+      "volume": 2,
+      "page": "64",
+      "unit": "Unit 22: Anak yang Baik",
+      "theme": "Integriti",
+      "criteria": "Mengecam empat ayat majmuk yang didengar dan menyebut semula tiga ayat dengan tepat.",
+      "activities": [
+        {
+          "title": "Dengar dialog Dino",
+          "steps": [
+            "Guru membacakan dialog Dino kepada murid tanpa memaparkan tulisan.",
+            "Murid mendengar dan mengenal ujaran yang mengandungi gabungan maklumat.",
+            "Guru mengulang empat ayat majmuk daripada bahan untuk pengecaman."
+          ]
+        },
+        {
+          "title": "Latih sebutan ayat",
+          "steps": [
+            "Guru memodelkan sebutan dan jeda tiga ayat majmuk.",
+            "Murid menyebut semula tiga ayat secara bergilir dengan pasangan.",
+            "Pasangan mendengar dan membantu membetulkan sebutan berdasarkan model guru."
+          ]
+        },
+        {
+          "title": "Pentaksiran pendengaran",
+          "steps": [
+            "Guru membacakan empat ayat sasaran dalam urutan berbeza.",
+            "Murid mengecam empat ayat dan menyebut semula tiga ayat secara individu.",
+            "Guru merekod ketepatan pengecaman serta sebutan."
+          ]
+        }
+      ],
+      "remedial": "Ulang satu ayat pendek secara berperingkat mengikut model guru.",
+      "extension": "Murid menyebut semula satu ayat majmuk tambahan daripada dialog."
+    },
+    {
+      "pdp": 151,
+      "source_blob": "dd5ae5e781d0bf21f9f1d930fc826c396e77a674",
+      "title": "Gigih demi Kejayaan",
+      "sp": "2.2.1 (vi)",
+      "volume": 2,
+      "page": "65",
+      "unit": "Unit 22: Anak yang Baik",
+      "theme": "Integriti",
+      "criteria": "Menyatakan satu idea keseluruhan diari berserta tiga bukti daripada catatan.",
+      "activities": [
+        {
+          "title": "Baca catatan diari",
+          "steps": [
+            "Guru membimbing murid membaca catatan murid yang berlatih gigih.",
+            "Murid mengesan tiga peristiwa penting daripada kegagalan hingga kejayaan.",
+            "Murid menyusun tiga peristiwa mengikut catatan."
+          ]
+        },
+        {
+          "title": "Rumuskan idea keseluruhan",
+          "steps": [
+            "Guru memodelkan cara menggabungkan peristiwa untuk membentuk rumusan.",
+            "Murid melengkapkan peta idea keseluruhan dan tiga isi sokongan.",
+            "Murid menulis satu ayat rumusan berdasarkan keseluruhan diari."
+          ]
+        },
+        {
+          "title": "Semak rumusan bacaan",
+          "steps": [
+            "Murid menjelaskan rumusan dan menunjukkan tiga bukti kepada pasangan.",
+            "Pasangan menyemak hubungan rumusan dengan peristiwa dalam diari.",
+            "Guru menilai satu idea keseluruhan dan tiga bukti serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan tiga kad peristiwa dan dua pilihan rumusan untuk dipadankan.",
+      "extension": "Murid menjelaskan cara peristiwa awal dan akhir menyokong idea keseluruhan."
+    },
+    {
+      "pdp": 152,
+      "source_blob": "b92f644b290aab741a63868a20ff9e75ffb5aca0",
+      "title": "Elis yang Jujur",
+      "sp": "3.2.3",
+      "volume": 2,
+      "page": "66",
+      "unit": "Unit 22: Anak yang Baik",
+      "theme": "Integriti",
+      "criteria": "Melengkapkan jadual barang, harga, jumlah dan baki dengan maklumat yang tepat daripada petikan.",
+      "activities": [
+        {
+          "title": "Cari butiran pembelian",
+          "steps": [
+            "Guru membimbing bacaan kisah Elis membeli alat tulis dan makanan.",
+            "Murid menggariskan jenis barang serta harga yang dinyatakan.",
+            "Murid mengenal pasti jumlah dan baki wang berdasarkan petikan."
+          ]
+        },
+        {
+          "title": "Susun catatan perbelanjaan",
+          "steps": [
+            "Guru memodelkan satu catatan barang dan harga dalam jadual.",
+            "Murid melengkapkan jadual pembelian, jumlah dan baki menggunakan angka sumber.",
+            "Murid menerangkan tindakan Elis memulangkan baki kepada ibunya."
+          ]
+        },
+        {
+          "title": "Semak catatan dan makna",
+          "steps": [
+            "Murid membandingkan setiap butiran jadual dengan petikan.",
+            "Pasangan menyemak angka tanpa mengubah maklumat sumber.",
+            "Guru menilai ketepatan catatan dan alasan tindakan jujur."
+          ]
+        }
+      ],
+      "remedial": "Gunakan jadual dengan satu baris siap dan butiran pembelian yang ditandakan.",
+      "extension": "Murid meringkaskan catatan dalam dua ayat dan menerangkan amalan amanah."
+    },
+    {
+      "pdp": 153,
+      "source_blob": "a731528164d8ae5a545f1e9c1b6847ddcd430f52",
+      "title": "Pesan Ibu Ayah",
+      "sp": "4.3.3 (i)",
+      "volume": 2,
+      "page": "67",
+      "unit": "Unit 22: Anak yang Baik",
+      "theme": "Integriti",
+      "criteria": "Mempersembahkan dua rangkap lagu dengan sebutan sesuai dan menghuraikan dua nilai daripada seni kata.",
+      "activities": [
+        {
+          "title": "Fahami pesanan ibu ayah",
+          "steps": [
+            "Guru membimbing bacaan seni kata daripada bahan buku.",
+            "Murid menandakan ungkapan yang menunjukkan nasihat ibu bapa.",
+            "Murid mengenal pasti dua nilai berdasarkan rangkap yang dipilih."
+          ]
+        },
+        {
+          "title": "Latihan persembahan lagu",
+          "steps": [
+            "Guru membimbing nyanyian menggunakan melodi yang sah setelah disahkan.",
+            "Murid berlatih mempersembahkan dua rangkap dengan sebutan sesuai.",
+            "Murid berpasangan menerangkan kaitan dua nilai dengan kehidupan harian."
+          ]
+        },
+        {
+          "title": "Persembahan seni bahasa",
+          "steps": [
+            "Murid mempersembahkan dua rangkap secara berkumpulan.",
+            "Murid menghuraikan dua nilai dengan merujuk seni kata.",
+            "Guru menilai sebutan, penyampaian dan ketepatan kedua-dua nilai."
+          ]
+        }
+      ],
+      "remedial": "Latih satu baris demi satu baris dengan melodi yang telah disahkan.",
+      "extension": "Murid menerangkan satu situasi lain yang menepati nasihat dalam seni kata.",
+      "audio_hold": "Panduan melodi sah perlu disahkan sebelum pelaksanaan; audio asal tidak disahkan."
+    },
+    {
+      "pdp": 154,
+      "source_blob": "e6317797ab49f274de66b37ae32f2d7fa09e76f1",
+      "title": "Sehari dalam Kehidupan Elis",
+      "sp": "5.2.2",
+      "volume": 2,
+      "page": "68",
+      "unit": "Unit 22: Anak yang Baik",
+      "theme": "Integriti",
+      "criteria": "Mengenal pasti lima kata majmuk dan membina satu perenggan empat ayat yang sesuai.",
+      "activities": [
+        {
+          "title": "Cari kata majmuk",
+          "steps": [
+            "Guru membimbing murid meneliti jadual harian Elis.",
+            "Murid mengenal pasti lima kata majmuk berdasarkan petikan.",
+            "Guru membimbing perbezaan kata majmuk dengan kata tunggal dan frasa biasa."
+          ]
+        },
+        {
+          "title": "Bina perenggan disiplin",
+          "steps": [
+            "Murid menyusun kad kegiatan harian mengikut urutan yang sesuai.",
+            "Murid memilih kata majmuk yang sesuai untuk menerangkan kegiatan tersebut.",
+            "Murid menulis perenggan empat ayat tentang jadual harian berdisiplin."
+          ]
+        },
+        {
+          "title": "Semak kata dan perenggan",
+          "steps": [
+            "Murid menunjukkan lima kata majmuk dan membaca perenggan kepada pasangan.",
+            "Pasangan menyemak bentuk kata, urutan dan empat ayat.",
+            "Guru menilai ketepatan lima kata dan kelengkapan perenggan."
+          ]
+        }
+      ],
+      "remedial": "Padankan dua pasangan kata majmuk dan gunakan rangka ayat harian.",
+      "extension": "Murid menambah ayat menggunakan kata majmuk lain yang telah disahkan."
+    },
+    {
+      "pdp": 155,
+      "source_blob": "d4fb514ceaabdd347ff679161a59e0539305b1a2",
+      "title": "Minta Maaf, Cikgu",
+      "sp": "1.2.1",
+      "volume": 2,
+      "page": "69",
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "theme": "Integriti",
+      "criteria": "Melakonkan dialog enam baris dengan bahasa santun dan menjelaskan dua sebab mengakui kesalahan.",
+      "activities": [
+        {
+          "title": "Kenali ungkapan permohonan maaf",
+          "steps": [
+            "Guru membimbing murid meneliti dialog Kok Bun dengan guru.",
+            "Murid mengenal pasti frasa meminta maaf, menjelaskan kesalahan dan berjanji membaiki tindakan.",
+            "Guru memodelkan intonasi sopan berdasarkan contoh dialog."
+          ]
+        },
+        {
+          "title": "Lakonkan situasi sekolah",
+          "steps": [
+            "Guru memberikan situasi murid terlewat masuk kelas.",
+            "Murid berpasangan membina dialog enam baris yang mengandungi penjelasan santun.",
+            "Murid bertukar peranan dan berlatih menyampaikan dua sebab mengakui kesalahan."
+          ]
+        },
+        {
+          "title": "Pentaksiran komunikasi",
+          "steps": [
+            "Pasangan melakonkan dialog enam baris di hadapan kumpulan kecil.",
+            "Murid menerangkan dua sebab kejujuran penting dalam situasi tersebut.",
+            "Guru menilai kesantunan, kejelasan dan dua alasan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan rangka permohonan maaf dan penerangan ringkas secara berpandu.",
+      "extension": "Murid melakonkan permohonan maaf dalam satu situasi sekolah yang lain."
+    },
+    {
+      "pdp": 156,
+      "source_blob": "1df24ec000e57505cbeb24ea5e90580614cb8f03",
+      "title": "Marilah Kawan-kawanku",
+      "sp": "2.3.1 (i)",
+      "volume": 2,
+      "page": "70",
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "theme": "Integriti",
+      "criteria": "Menyatakan empat nilai berdasarkan seni kata dan memberikan contoh tindakan yang sepadan.",
+      "activities": [
+        {
+          "title": "Baca seni kata",
+          "steps": [
+            "Guru membimbing bacaan seni kata mengenai peraturan sekolah dan masa.",
+            "Murid menggariskan empat pesanan yang terdapat dalam teks.",
+            "Murid menerangkan maksud setiap pesanan dengan merujuk bahan."
+          ]
+        },
+        {
+          "title": "Hubungkan pesanan dengan nilai",
+          "steps": [
+            "Guru memodelkan satu padanan pesanan, nilai dan tindakan.",
+            "Murid mengenal pasti empat nilai daripada seni kata.",
+            "Murid memadankan setiap nilai dengan satu tindakan di sekolah."
+          ]
+        },
+        {
+          "title": "Semak bukti nilai",
+          "steps": [
+            "Murid menerangkan empat padanan kepada pasangan.",
+            "Pasangan menyemak nilai dengan ungkapan sumber dan contoh tindakan.",
+            "Guru menilai empat padanan serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Berikan satu pesanan dan dua pilihan nilai untuk dipadankan.",
+      "extension": "Murid menerangkan contoh tindakan lain bagi salah satu nilai yang dibincangkan."
+    },
+    {
+      "pdp": 157,
+      "source_blob": "332d66a08e67e8606c75b5d2e1c4429a008ca9d0",
+      "title": "Menghargai Masa",
+      "sp": "3.3.2 (iii)",
+      "volume": 2,
+      "page": "71",
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "theme": "Integriti",
+      "criteria": "Mengenal pasti dan menggantikan enam perkataan kurang sesuai mengikut konteks ayat.",
+      "activities": [
+        {
+          "title": "Kesan penggunaan kata",
+          "steps": [
+            "Guru memaparkan teks disiplin masa yang mengandungi kata kurang tepat.",
+            "Murid membaca ayat dan menandakan enam perkataan yang perlu disunting.",
+            "Murid menerangkan konteks yang menyebabkan sesuatu kata kurang sesuai."
+          ]
+        },
+        {
+          "title": "Sunting perkataan",
+          "steps": [
+            "Guru memodelkan satu penggantian kata tanpa mengubah maksud ayat.",
+            "Murid memilih pengganti yang sesuai bagi enam perkataan.",
+            "Murid menulis semula ayat yang telah dimurnikan."
+          ]
+        },
+        {
+          "title": "Semak hasil penyuntingan",
+          "steps": [
+            "Murid membaca enam pembetulan kepada pasangan.",
+            "Pasangan menyemak kesesuaian kata dengan konteks dan alasan pilihan.",
+            "Guru menilai enam penggantian kata serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua ayat dengan dua pilihan kata bagi setiap ayat.",
+      "extension": "Murid menyunting satu ayat tambahan dan menjelaskan alasan pemilihan kata."
+    },
+    {
+      "pdp": 158,
+      "source_blob": "bad994216e89265df9a4c3e788bcb1d091240fb1",
+      "title": "Amal Sikap Terpuji",
+      "sp": "4.3.3 (ii)",
+      "volume": 2,
+      "page": "72",
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "theme": "Integriti",
+      "criteria": "Menyanyikan dua rangkap dengan sebutan tepat dan mempersembahkan dua gerakan berirama yang sesuai.",
+      "activities": [
+        {
+          "title": "Fahami seni kata",
+          "steps": [
+            "Guru membimbing bacaan seni kata bertema sikap terpuji.",
+            "Murid mengenal pasti dua amalan baik yang dinyatakan dalam teks.",
+            "Murid menghubungkan maksud rangkap dengan gerakan yang sesuai."
+          ]
+        },
+        {
+          "title": "Latihan lagu dan aksi",
+          "steps": [
+            "Guru memodelkan nyanyian menggunakan melodi sah yang telah disahkan.",
+            "Murid berlatih dua rangkap dengan sebutan yang jelas.",
+            "Murid menyelaraskan dua gerakan bertepuk tangan mengikut panduan irama."
+          ]
+        },
+        {
+          "title": "Persembahan berkumpulan",
+          "steps": [
+            "Murid mempersembahkan dua rangkap bersama dua aksi yang selamat.",
+            "Murid menjelaskan dua amalan baik berdasarkan seni kata.",
+            "Guru menilai sebutan, keselarasan gerakan dan kefahaman mesej."
+          ]
+        }
+      ],
+      "remedial": "Latih satu baris dan satu gerakan perlahan dengan melodi yang disahkan.",
+      "extension": "Murid mencadangkan aksi tambahan yang sesuai dengan maksud rangkap.",
+      "audio_hold": "Panduan melodi sah perlu disahkan sebelum pelaksanaan; audio asal tidak disahkan."
+    },
+    {
+      "pdp": 159,
+      "source_blob": "4018b80526ebb7a32f2d3b71dcd8a823890a896b",
+      "title": "Menjaga Adab di Perpustakaan",
+      "sp": "5.2.3",
+      "volume": 2,
+      "page": "73",
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "theme": "Integriti",
+      "criteria": "Mengenal pasti enam kata ganda yang sah dan membina empat ayat berkaitan adab perpustakaan.",
+      "activities": [
+        {
+          "title": "Cari kata ganda dalam bahan",
+          "steps": [
+            "Guru membimbing bacaan petikan Elis dan rakan di perpustakaan.",
+            "Murid menggariskan kata ganda yang benar-benar terdapat dalam petikan.",
+            "Guru menyediakan contoh tambahan yang jelas dilabel sebagai bahan guru jika petikan tidak mempunyai enam contoh."
+          ]
+        },
+        {
+          "title": "Gunakan kata ganda",
+          "steps": [
+            "Murid mengelaskan enam contoh yang telah disahkan.",
+            "Guru memberikan empat situasi menjaga kemudahan dan disiplin perpustakaan.",
+            "Murid membina empat ayat menggunakan kata ganda yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak bentuk kata",
+          "steps": [
+            "Murid membaca enam contoh dan empat ayat kepada pasangan.",
+            "Pasangan menyemak ejaan, jenis kata ganda dan kesesuaian makna.",
+            "Guru menilai enam pengenalpastian serta empat ayat."
+          ]
+        }
+      ],
+      "remedial": "Padankan dua kata ganda yang sah dengan gambar atau makna.",
+      "extension": "Murid membina dua ayat tambahan berkaitan adab perpustakaan.",
+      "review_note": "Bilangan contoh dalam BT belum disahkan; contoh tambahan guru mesti dilabel."
+    },
+    {
+      "pdp": 160,
+      "source_blob": "6f3a43d04d6d4d1ae95951a05662a71ebc44e69d",
+      "title": "Hargailah Kemudahan",
+      "sp": "1.2.2",
+      "volume": 2,
+      "page": "75",
+      "unit": "Unit 24: Berbuat Baik Selalu",
+      "theme": "Integriti",
+      "criteria": "Menerangkan tiga maklumat tersurat dan dua inferens secara lisan dengan sokongan dialog.",
+      "activities": [
+        {
+          "title": "Teliti dialog kemudahan hotel",
+          "steps": [
+            "Guru membimbing bacaan dialog keluarga Elis di Kota Kinabalu.",
+            "Murid menggariskan tiga fakta yang dinyatakan tentang penggunaan kemudahan.",
+            "Murid membezakan fakta yang jelas daripada maklumat yang perlu ditafsir."
+          ]
+        },
+        {
+          "title": "Tafsir tanggungjawab pengguna",
+          "steps": [
+            "Guru mengemukakan soalan tentang sebab menjaga barang dan kesan kerosakan.",
+            "Murid berbincang mengenai dua inferens yang munasabah.",
+            "Murid menerangkan inferens dengan menunjukkan petunjuk daripada dialog."
+          ]
+        },
+        {
+          "title": "Penerangan lisan",
+          "steps": [
+            "Murid menyampaikan tiga fakta dan dua inferens kepada pasangan.",
+            "Pasangan meminta penjelasan tentang bukti bagi setiap inferens.",
+            "Guru menilai lima maklumat dan alasan yang menyokongnya."
+          ]
+        }
+      ],
+      "remedial": "Gunakan jadual tersurat dan tersirat dengan contoh berpandu.",
+      "extension": "Murid menerangkan satu lagi inferens tentang tanggungjawab menjaga kemudahan."
+    },
+    {
+      "pdp": 161,
+      "source_blob": "deb4ed05ebf9754e1d8f17ffc0c5dcbe74987bab",
+      "title": "Anugerah Murid Contoh",
+      "sp": "2.3.2 (iv)",
+      "volume": 2,
+      "page": "76",
+      "unit": "Unit 24: Berbuat Baik Selalu",
+      "theme": "Integriti",
+      "criteria": "Mempersembahkan satu petikan buletin dengan sebutan dan intonasi sesuai serta menyatakan tiga tindakan terpuji.",
+      "activities": [
+        {
+          "title": "Fahami buletin sekolah",
+          "steps": [
+            "Guru memperkenalkan petikan Anugerah Murid Contoh.",
+            "Murid membaca senyap dan menandakan tiga tindakan membantu rakan atau guru.",
+            "Murid mengenal pasti bahagian petikan yang perlu diberi penekanan semasa membaca."
+          ]
+        },
+        {
+          "title": "Latihan bacaan buletin",
+          "steps": [
+            "Guru memodelkan bacaan dengan gaya pembaca buletin sekolah.",
+            "Murid berlatih membaca petikan dengan sebutan, jeda dan intonasi sesuai.",
+            "Pasangan memberi maklum balas terhadap kelancaran bacaan."
+          ]
+        },
+        {
+          "title": "Persembahan petikan",
+          "steps": [
+            "Murid mempersembahkan petikan kepada kumpulan kecil.",
+            "Murid menyatakan tiga tindakan terpuji berdasarkan teks.",
+            "Guru menilai persembahan bacaan dan ketepatan tiga bukti."
+          ]
+        }
+      ],
+      "remedial": "Latih bacaan dua ayat dengan tanda jeda yang disediakan guru.",
+      "extension": "Murid menyampaikan ringkasan lisan tentang tindakan terpuji selepas bacaan."
+    },
+    {
+      "pdp": 162,
+      "source_blob": "ff014421e4fa6c8bb1e837880c18a9defd93194a",
+      "title": "Bas Kita",
+      "sp": "3.3.2 (i), (ii), (iii)",
+      "volume": 2,
+      "page": "77",
+      "unit": "Unit 24: Berbuat Baik Selalu",
+      "theme": "Integriti",
+      "criteria": "Membetulkan dua kesalahan ejaan, dua tanda baca dan dua penggunaan kata mengikut konteks.",
+      "activities": [
+        {
+          "title": "Kenal pasti kategori kesalahan",
+          "steps": [
+            "Guru membimbing bacaan petikan Elis dan rakan menaiki bas Pak Salim.",
+            "Murid menandakan enam kesalahan daripada teks suntingan.",
+            "Murid mengelaskan kesalahan kepada ejaan, tanda baca dan penggunaan kata."
+          ]
+        },
+        {
+          "title": "Sunting teks mengikut kategori",
+          "steps": [
+            "Guru memodelkan pembetulan satu contoh bagi setiap kategori.",
+            "Murid membetulkan dua kesalahan bagi setiap kategori.",
+            "Murid menulis semula ayat yang telah dimurnikan tanpa mengubah makna asal."
+          ]
+        },
+        {
+          "title": "Semak enam pembetulan",
+          "steps": [
+            "Murid bertukar hasil suntingan dengan pasangan.",
+            "Pasangan menyemak enam pembetulan berdasarkan kategori dan konteks.",
+            "Guru menilai dua pembetulan setiap kategori serta membimbing pembetulan yang berbaki."
+          ]
+        }
+      ],
+      "remedial": "Gunakan satu ayat pendek untuk setiap kategori dengan pilihan pembetulan.",
+      "extension": "Murid menyunting satu ayat baharu dan menerangkan jenis kesalahannya."
+    },
+    {
+      "pdp": 163,
+      "source_blob": "a7eed87681ff1372a088704bfa804aca161ae4c2",
+      "title": "Elis yang Baik Hati",
+      "sp": "5.3.2 (ii), (iii)",
+      "volume": 2,
+      "page": "78–79",
+      "unit": "Unit 24: Berbuat Baik Selalu",
+      "theme": "Integriti",
+      "criteria": "Membina satu perenggan enam ayat yang mengandungi sekurang-kurangnya dua ayat majmuk.",
+      "activities": [
+        {
+          "title": "Susun tindakan Elis",
+          "steps": [
+            "Guru membimbing bacaan kisah Elis membantu Puan Siti di restoran.",
+            "Murid menyusun peristiwa meminta izin, membantu dan berterima kasih berdasarkan bahan.",
+            "Murid mengenal pasti contoh ayat tunggal dan ayat majmuk."
+          ]
+        },
+        {
+          "title": "Tulis perenggan berpandu",
+          "steps": [
+            "Guru memodelkan penggabungan klausa dengan kata hubung yang sesuai.",
+            "Murid membina enam ayat berdasarkan urutan peristiwa.",
+            "Murid menggabungkan ayat yang sesuai supaya perenggan mengandungi sekurang-kurangnya dua ayat majmuk."
+          ]
+        },
+        {
+          "title": "Semak struktur ayat",
+          "steps": [
+            "Murid membaca perenggan kepada pasangan dan menandakan ayat majmuk.",
+            "Pasangan menyemak enam ayat, urutan serta penggunaan kata hubung.",
+            "Guru menilai perenggan dan sekurang-kurangnya dua ayat majmuk."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad urutan dan satu pasangan klausa untuk digabungkan.",
+      "extension": "Murid menulis dua ayat majmuk tambahan yang menggambarkan amalan membantu secara santun."
+    },
+    {
+      "pdp": 164,
+      "source_blob": "e0daf934dd0437a53933102b3f1b5f5a5452f8f2",
+      "title": "Si Tompok",
+      "sp": "5.2.3",
+      "volume": 2,
+      "page": "80",
+      "unit": "Unit 24: Berbuat Baik Selalu",
+      "theme": "Integriti",
+      "criteria": "Mengenal pasti enam kata ganda yang sah dan membina empat ayat tentang peristiwa Si Tompok.",
+      "activities": [
+        {
+          "title": "Teliti cerita Si Tompok",
+          "steps": [
+            "Guru membimbing bacaan kisah kucing yang keluar dari sangkar dan ditemui di rumah Elis.",
+            "Murid menggariskan kata ganda yang terdapat dalam cerita.",
+            "Guru melengkapkan enam contoh dengan bahan guru yang dilabel jelas jika petikan tidak mencukupi."
+          ]
+        },
+        {
+          "title": "Bina ayat berkaitan haiwan",
+          "steps": [
+            "Murid memadankan kata ganda yang telah disahkan dengan konteks cerita.",
+            "Guru memaparkan empat situasi penjagaan atau pencarian haiwan peliharaan.",
+            "Murid membina empat ayat menggunakan kata ganda yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak bentuk dan penggunaan",
+          "steps": [
+            "Murid menyebut enam kata ganda dan membaca empat ayat kepada pasangan.",
+            "Pasangan menyemak ejaan dan kesesuaian kata mengikut konteks.",
+            "Guru menilai enam contoh dan empat ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua kata ganda bergambar dan rangka ayat pendek.",
+      "extension": "Murid membina dua ayat tambahan tentang penjagaan haiwan peliharaan.",
+      "review_note": "Bilangan contoh dalam BT belum disahkan; contoh tambahan guru mesti dilabel."
+    }
+  ]
+}
