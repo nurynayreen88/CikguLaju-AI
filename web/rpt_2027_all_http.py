@@ -22,6 +22,7 @@ from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
 from web import kp2027_year1_rpt_revised_combined as kp_new
 from web import kp2027_english_y1_v2_rpt as english_v2_rpt
+from web import kp2027_english_sjk_y1_compact as english_sjk
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -517,6 +518,15 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "Satu urutan 150 Lesson Bright Minds untuk kedua-dua kumpulan; jadual sekolah perlu disahkan.",
                 "is_draft": True,
             })
+        if os.environ.get(english_sjk.RPT_FLAG)=="1":
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": english_sjk.CODE, "label": english_sjk.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "RPT SEMAKAN PELAKSANAAN",
+                "note": "150 Lesson Bright Minds untuk SJKC dan SJKT; ikut jadual sekolah.",
+                "is_draft": True,
+            })
         ppki_years = []
         manipulative_years = []
         for ppki_year in ppki.YEARS:
@@ -560,9 +570,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject==english_v2_rpt.CODE:
-            if os.environ.get(english_v2_rpt.FLAG)!="1" or fmt not in kp_ab.FORMATS:
-                return jsonify({"error":"RPT English V2 masih dalam semakan."}),404
+        if subject in (english_v2_rpt.CODE,english_sjk.CODE):
+            sjk=subject==english_sjk.CODE
+            if ((sjk and os.environ.get(english_sjk.RPT_FLAG)!="1") or
+                (not sjk and os.environ.get(english_v2_rpt.FLAG)!="1") or fmt not in kp_ab.FORMATS):
+                return jsonify({"error":"RPT Bahasa Inggeris masih dalam semakan."}),404
             paid_cover=_has_paid_access(account)
             if fmt=="docx" and not paid_cover:
                 return jsonify({"error":"RPT Word hanya untuk pengguna berbayar aktif."}),403
@@ -576,18 +588,18 @@ def create_all_rpt_blueprint(*,root=ROOT):
                     if type(uid) is not int or uid<1:
                         raise ValueError("Invalid account")
                     identity=school_identity(config,uid,allow_teacher_only=True)
-                word,pdf=english_v2_rpt.render(config,identity)
+                word,pdf=(english_sjk.render_rpt(config,identity) if sjk else english_v2_rpt.render(config,identity))
                 content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
-                    download_name=english_v2_rpt.FILENAME+"."+fmt,conditional=False)
+                    download_name=(english_sjk.FILENAME if sjk else english_v2_rpt.FILENAME)+"."+fmt,conditional=False)
                 response.headers["Cache-Control"]="private, no-store"
                 response.headers["X-RPT-QA-Status"]="SEMAKAN-PELAKSANAAN"
                 response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(content).hexdigest()
                 response.headers["X-RPT-Personalization-Allowed"]="1" if paid_cover else "0"
                 return response
             except Exception:
-                return jsonify({"error":"RPT English V2 belum dapat disediakan."}),503
+                return jsonify({"error":"RPT Bahasa Inggeris belum dapat disediakan."}),503
         source_key = KP2027_REVISED_CODES.get(subject)
         if fmt not in kp_ab.FORMATS or (subject not in kp_ab.SUBJECTS and source_key is None):
             return jsonify({"error":"Pilihan RPT KP2027 tidak sah."}),404

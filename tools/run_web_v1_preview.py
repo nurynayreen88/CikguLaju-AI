@@ -37,13 +37,19 @@ app.register_blueprint(create_unified_rph_blueprint())
 
 @app.get("/")
 def preview():
+    page = None
     if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED") == "1":
         page = PREVIEW.read_text(encoding="utf-8").replace(
             '<meta name="cikgulaju-english-v2-enabled" content="0">',
             '<meta name="cikgulaju-english-v2-enabled" content="1">', 1)
-        response = app.response_class(page, mimetype="text/html")
+    if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_ENABLED") == "1":
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-english-sjk-enabled" content="0">',
+            '<meta name="cikgulaju-english-sjk-enabled" content="1">', 1)
+    if page is not None:
+        response = app.response_class(page,mimetype="text/html")
     else:
-        response = send_file(PREVIEW, mimetype="text/html", conditional=True)
+        response = send_file(PREVIEW,mimetype="text/html",conditional=True)
     response.headers["Cache-Control"] = "no-store, private"
     return response
 
