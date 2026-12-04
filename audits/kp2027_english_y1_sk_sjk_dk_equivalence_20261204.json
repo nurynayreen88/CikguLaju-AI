@@ -81,6 +81,29 @@
     "existing_bank_lesson_count": 150,
     "official_sjk_time_allocation_verified": false,
     "release_ready": false,
-    "notes": "Reuse content where suitable; verify SJK annual hours before deciding RPT lesson count and duration. Adapt header and reference to SJK DK; no duplicate storage, no V1/V2 label for SJK. Do not change current SK production or activate SJK on curriculum match alone. Glossary examples and document metadata not certified identical."
+    "notes": "Reuse content where appropriate, adapt all 150 RPH for 30-minute slots on provisional reported SJKC schedule; verify SJKT and final official timetable before release. No duplicate source storage and no version label. Keep SK unchanged."
+  },
+  "time_allocation": {
+    "status": "PROVISIONAL_REPORTED_NOT_FINAL",
+    "statement_date": "2026-11-08",
+    "sources": [
+      "https://www.orientaldaily.com.my/news/nation/2026/11/08/861319",
+      "https://mediaselangor.com/zh/2026/11/405723"
+    ],
+    "reported": {
+      "sk_periods_week": 8,
+      "sjkc_periods_week": 4
+    },
+    "period_minutes_assumption": 30,
+    "official_sjkt_confirmation": false,
+    "review_pending": true,
+    "proposal": {
+      "lessons": 150,
+      "minutes_per_lesson": 30,
+      "weekly_lessons": 4,
+      "annual_planned_minutes": 4500,
+      "full_week_equivalent": 37.5,
+      "method": "Retain textbook sequence and standards, adapt each objective, activity, assessment and timing to a feasible 30-minute slot; not a wholesale duration relabel. One RPT for both groups. Use school timetable for combined slots."
+    }
   }
 }
