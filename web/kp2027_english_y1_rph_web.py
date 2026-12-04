@@ -119,9 +119,11 @@ def check_production(*, full=True):
     except Exception as exc:
         log.warning("KP2027_ENGLISH_Y1_PILOT_PENDING %s",type(exc).__name__)
 
-def create_blueprint():
-    bp=Blueprint("kp2027_english_y1_rph",__name__)
-    prefix="/api/kp2027/sk/tahun-1/bahasa-inggeris-sk"
+def create_blueprint(*, v2=False):
+    from web import kp2027_english_y1_v2_private as text_book
+    bp=Blueprint("kp2027_english_y1_rph_v2" if v2 else "kp2027_english_y1_rph",__name__)
+    prefix="/api/kp2027/sk/tahun-1/bahasa-inggeris-sk" + ("-v2" if v2 else "")
+    flag = text_book.FLAG if v2 else FLAG
 
     @bp.after_request
     def private_headers(resp):
@@ -149,10 +151,18 @@ def create_blueprint():
 
     @bp.get(prefix+"/available")
     def available():
-        if os.getenv(FLAG)!="1":
+        if os.getenv(flag)!="1":
             return error("RPH Bahasa Inggeris KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
-        _,_,denied=account_for_request()
+        config,_,denied=account_for_request()
         if denied is not None:return denied
+        if v2:
+            try:
+                rows=text_book.inventory(config)
+                return jsonify({"lessons":sorted(rows),"items":text_book.public_items(rows),
+                                "source":"kp2027-english-y1-text-book-v2","version":text_book.LABEL,
+                                "academic_status":"SEMAKAN PELAKSANAAN"})
+            except Exception:
+                return error("Sumber RPH V2 belum tersedia.",503,"INVENTORY_UNAVAILABLE")
         try: rows={n:row for n,row in inventory().items() if released(n)}
         except (ValueError,KeyError,OSError):
             return error("Sumber RPH belum tersedia.",503,"INVENTORY_UNAVAILABLE")
@@ -162,7 +172,7 @@ def create_blueprint():
 
     @bp.post(prefix+"/download")
     def download():
-        if os.getenv(FLAG)!="1":
+        if os.getenv(flag)!="1":
             return error("RPH Bahasa Inggeris KP2027 belum diaktifkan.",503,"PILOT_DISABLED")
         if request.headers.get("Origin")!=ORIGIN:
             return error("Permintaan mesti daripada Web CikguLaju.",403,"ORIGIN_REQUIRED")
@@ -173,7 +183,7 @@ def create_blueprint():
                 or set(payload)-{"lesson","format"}-EXTRA_FIELDS):
             return error("Pilihan RPH tidak sah.",400,"INVALID_SELECTION")
         number,fmt=payload["lesson"],payload["format"]
-        if type(number) is not int or not released(number) or not isinstance(fmt,str) or fmt not in FMTS:
+        if type(number) is not int or not (number in text_book.EXPECTED if v2 else released(number)) or not isinstance(fmt,str) or fmt not in FMTS:
             return error("PdP belum tersedia.",404,"LESSON_NOT_AVAILABLE")
         config,account,denied=account_for_request()
         if denied is not None:return denied
@@ -184,7 +194,8 @@ def create_blueprint():
                 return error("Baki janaan tidak dapat disahkan.",503,"TRIAL_UNVERIFIED")
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
-            word,pdf=render_pair(number,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
+            fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
+            word,pdf=(text_book.render_pair(number,fields,config) if v2 else render_pair(number,fields))
             output=word if fmt=="word" else pdf
         except TeacherFieldError as exc:
             return error(str(exc),400,"INVALID_TEACHER_FIELDS")
@@ -201,7 +212,7 @@ def create_blueprint():
             trial_remaining=result["remaining"]
         ext,mime=FMTS[fmt]
         resp=send_file(BytesIO(output),mimetype=mime,as_attachment=True,
-            download_name=f"CIKGULAJU_KP2027_ENGLISH_SK_Y1_PDP{number:03d}.{ext}",conditional=False)
+            download_name=f"CIKGULAJU_KP2027_ENGLISH_SK_Y1_{'V2_TEXT_BOOK_' if v2 else ''}PDP{number:03d}.{ext}",conditional=False)
         resp.headers["X-RPH-QA-Status"]="SEMAKAN-PELAKSANAAN"
         if trial_remaining is not None:resp.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
         return resp

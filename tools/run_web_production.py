@@ -88,6 +88,7 @@ app.register_blueprint(create_kp2027_bm_rph())
 # English SK KP2027: four reviewed candidates; default closed.
 from web.kp2027_english_y1_rph_web import create_blueprint as create_kp2027_english_rph, check_production as check_kp2027_english_rph
 app.register_blueprint(create_kp2027_english_rph())
+app.register_blueprint(create_kp2027_english_rph(v2=True))
 import threading as _english_rph_threading
 # Converter probes are scheduled by the serial coordinator below.
 

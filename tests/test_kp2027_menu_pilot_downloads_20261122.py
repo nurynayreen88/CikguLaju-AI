@@ -15,11 +15,21 @@ class TestPilotNavigation(unittest.TestCase):
         self.assertIn('value:"ALAM_KP2027"', selector)
         self.assertIn('showStep(subject,true)', selector)
         self.assertNotIn('akan datang.', selector)
-        self.assertIn('RPH KP2027 V1 • Tahun 1', selector)
+        self.assertIn('RPH KP2027 • Tahun 1', selector)
         self.assertIn('PdP dipaparkan mengikut status semakan', selector)
+        self.assertIn('subject.addEventListener("change",loadRphSubject)', PAGE)
+        self.assertIn('ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk"', PAGE)
+        self.assertIn('ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2"', PAGE)
+        self.assertIn('fetch(kp2027PilotRoutes.ENGLISH_SK_KP2027_V2+"/available"', selector)
+        self.assertIn('credentials:"same-origin"', selector)
+        self.assertIn('d.version==="V2 (Text Book Based)"&&d.lessons?.length===150', selector)
+        self.assertIn('kp2027ValidList(d.lessons,150)&&kp2027ValidEntries(d.items,d.lessons,150)', selector)
+        self.assertLess(selector.index('if(v2.ok)'), selector.index('new Option("Bahasa Inggeris SK — V2 (Text Book Based)"'))
+        self.assertLess(selector.index('d.version==="V2 (Text Book Based)"'), selector.index('new Option("Bahasa Inggeris SK — V2 (Text Book Based)"'))
+        self.assertIn('revision===subjectLoadRevision&&curriculum.value==="kp2027"&&year.value==="1"', selector)
 
     def test_subject_stays_on_same_page_with_private_lessons_and_download(self):
-        start = PAGE.index('subject.addEventListener("change",async()=>{')
+        start = PAGE.index('async function loadRphSubject(_event,legacyBank=false){')
         end = PAGE.index('component.addEventListener("change",async()=>{', start)
         section = PAGE[start:end]
         self.assertIn('if(curriculum.value==="kp2027")', section)
@@ -29,7 +39,7 @@ class TestPilotNavigation(unittest.TestCase):
         self.assertIn('nombor bukan turutan RPT', PAGE)
         self.assertIn('Nombor RPH belum diselaraskan', PAGE)
         self.assertIn('if(curriculum.value==="kp2027"){kp2027DisplayPdps();return;}', PAGE)
-        self.assertIn('label:(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(e.no).padStart(3,"0")+" — "+e.tajuk+" • SP "+e.sp+(bm?" • "+e.unit:"")', PAGE)
+        self.assertIn('label:(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(e.no).padStart(3,"0")+" — "+e.tajuk+" • SP "+e.sp+(bm?" • "+(kp2027BmThematic()?e.skill:e.unit):"")', PAGE)
         self.assertIn('Pilih Unit / Kandungan', PAGE)
         self.assertIn('kp2027ValidEntries(data.items.A,data.groups.A,125)', PAGE)
         self.assertIn('kp2027ValidEntries(data.items,data.lessons,data.catalog_mode==="rpt93"?93:64)', PAGE)
@@ -60,7 +70,7 @@ class TestPilotNavigation(unittest.TestCase):
         self.assertIn('personalize_approved_rph', MATH)
 
     def test_rph_uses_common_bank_independent_of_school_group(self):
-        start = PAGE.index('subject.addEventListener("change",async()=>{')
+        start = PAGE.index('async function loadRphSubject(_event,legacyBank=false){')
         end = PAGE.index('component.addEventListener("change",async()=>{', start)
         section = PAGE[start:end]
         self.assertIn('if(["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code))', section)

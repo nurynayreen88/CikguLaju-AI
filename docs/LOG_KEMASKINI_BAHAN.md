@@ -147,3 +147,9 @@ Kelulusan ini meliputi kadar minggu penuh. Jumlah tahunan perlu dikira mengikut 
 #### Semakan agihan tahunan mengikut negeri
 
 Semakan berdasarkan `web/school_days_2027.py` daripada produksi `7a8c8c1f57da`, dengan andaian maksimum satu sesi subjek yang sama sehari. Bahasa Arab, Pendidikan Moral dan Pendidikan Islam masing-masing memuatkan 113 PdP untuk A dan B bagi semua negeri dalam model ini. Bahasa Inggeris SK memerlukan penjadualan dua Lesson tambahan di luar model tersebut dalam Kumpulan A dan satu hingga dua dalam Kumpulan B. Jadual sebenar sekolah menentukan cara mengagihkan semula slot. Semakan mengekalkan tarikh akhir 5 November dan ruang pentaksiran 16–21 Mei. Butiran negeri dan julat tarikh dalam `audits/kp2027_rpt_t1_four_subject_state_calendar_20261130.json`. Status penerbitan kekal HOLD sehingga padanan akademik dan aliran muat turun lulus.
+
+
+## 2026-12-04 — KP2027 English SK Year 1 V2 (Text Book Based)
+- DALAM SEMAKAN: 150 Word/PDF pairs with criterion-specific Reflection. Private archive staged as 11 immutable Supabase parts; byte count 10,578,885 and SHA-256 verified. RLS enabled; anon/authenticated denied; server read only.
+- Separate V2 route and flag; no V1 replacement or changes to entitlements, quotas or other subjects. UI only exposes V2 after authenticated inventory verifies all 150 records. RPT not released in this change.
+- Offline audit: all 150 source hashes, Word table layouts, CS/LS prefixes, reflections and source PDF one-A4 page parity passed. Pending full DK comparison in runtime, CI, authenticated production download and remaining academic review. Do not call LIVE before user route verified.
