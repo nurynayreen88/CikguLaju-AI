@@ -1,0 +1,1065 @@
+{
+  "schema": "english-sjk-y1-compact-overlay-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "label": "Bahasa Inggeris SJK",
+  "school_types": [
+    "SJKC",
+    "SJKT"
+  ],
+  "source_archive_sha256": "7551991cee13bcbcb3e8b8f91412d9bc293f36355e5094af6182bf6e6854a053",
+  "duration_minutes": null,
+  "notes": "Teacher-authored compact activity overlays only. Source standards, textbook pages, topic names and objectives must be cross-checked at build. No fixed minutes in document. Unreleased.",
+  "records": [
+    {
+      "lesson": 1,
+      "model": "Model hello and goodbye with two puppets.",
+      "guided": "Pairs greet, reply and say goodbye.",
+      "application": "Each pupil greets a partner and takes leave.",
+      "criterion": "Use two greetings and one farewell."
+    },
+    {
+      "lesson": 2,
+      "model": "Model a name question with a name card.",
+      "guided": "Pairs ask and answer, then swap.",
+      "application": "Ask and answer once without the model.",
+      "criterion": "Complete two name exchanges."
+    },
+    {
+      "lesson": 3,
+      "model": "Show a fictional name with a small first letter.",
+      "guided": "Pupils correct three name cards.",
+      "application": "Write one corrected name independently.",
+      "criterion": "Capitalise three of four names."
+    },
+    {
+      "lesson": 4,
+      "model": "Play five slowly recorded familiar number words.",
+      "guided": "Pupils point to numbered cats.",
+      "application": "Replay the words in a different order for individual responses.",
+      "criterion": "Identify four of five spoken numbers."
+    },
+    {
+      "lesson": 5,
+      "model": "Model an age question using the playground picture.",
+      "guided": "Pairs ask and reply using age cards.",
+      "application": "Swap partners for one further exchange.",
+      "criterion": "Complete two age exchanges."
+    },
+    {
+      "lesson": 6,
+      "model": "Show the four colour words beside colour pictures.",
+      "guided": "Pupils match word cards to coloured objects.",
+      "application": "Choose the correct word for four pictured objects.",
+      "criterion": "Infer three of four colour words."
+    },
+    {
+      "lesson": 7,
+      "model": "Point out two uppercase letters on the alphabet grid.",
+      "guided": "Pupils find the letters on shuffled cards.",
+      "application": "Each pupil identifies ten selected capitals.",
+      "criterion": "Recognise eight of ten capitals."
+    },
+    {
+      "lesson": 8,
+      "model": "Model pencil grip and one short path.",
+      "guided": "Pupils trace straight and curved paths.",
+      "application": "Trace a zigzag pattern independently.",
+      "criterion": "Complete three controlled patterns."
+    },
+    {
+      "lesson": 9,
+      "model": "Model one capital and lowercase pair.",
+      "guided": "Pairs match ten letter cards.",
+      "application": "Check the matches individually.",
+      "criterion": "Match eight of ten letter pairs."
+    },
+    {
+      "lesson": 10,
+      "model": "Show a mini profile with three labelled spaces.",
+      "guided": "Pupils fill their own card using a word bank.",
+      "application": "Check each card for name, age and favourite colour.",
+      "criterion": "Write three basic personal details."
+    },
+    {
+      "lesson": 11,
+      "model": "Model three short personal phrases from a card.",
+      "guided": "Pupils rehearse their own mini profile.",
+      "application": "Tell a partner the three details.",
+      "criterion": "Say three personal details."
+    },
+    {
+      "lesson": 12,
+      "model": "Model the four target phonemes without adding vowel sounds.",
+      "guided": "Pupils choose sound cards when heard.",
+      "application": "Say the four sounds in mixed order for individual selection.",
+      "criterion": "Identify three of four phonemes."
+    },
+    {
+      "lesson": 13,
+      "model": "Model stretching a simple word into sounds.",
+      "guided": "Pupils point to sound positions with counters.",
+      "application": "Sound out three supported words aloud.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 14,
+      "model": "Model sliding three sound tiles together.",
+      "guided": "Pupils blend sat, pat and tap with tiles.",
+      "application": "Read the three words in a new order.",
+      "criterion": "Blend three CVC words."
+    },
+    {
+      "lesson": 15,
+      "model": "Demonstrate letter strokes and word spacing.",
+      "guided": "Pupils form upper- and lowercase target letters.",
+      "application": "Copy two familiar words and check formation.",
+      "criterion": "Form six of eight letters and copy two words."
+    },
+    {
+      "lesson": 16,
+      "model": "Play five slowly recorded familiar classroom labels.",
+      "guided": "Pupils point to objects in the opening picture.",
+      "application": "Replay and ask each pupil to select the matching object.",
+      "criterion": "Recognise four of five objects."
+    },
+    {
+      "lesson": 17,
+      "model": "Point to a classroom picture and say a target word.",
+      "guided": "Pupils infer the meaning from four picture clues.",
+      "application": "Choose the matching pictures without a spoken translation.",
+      "criterion": "Infer three of four words."
+    },
+    {
+      "lesson": 18,
+      "model": "Model a short yes/no question with an object.",
+      "guided": "Pupils listen and select the matching object.",
+      "application": "Respond to five slow questions individually.",
+      "criterion": "Respond to four of five questions."
+    },
+    {
+      "lesson": 19,
+      "model": "Model i, n, m and d sounds.",
+      "guided": "Pupils select the matching sound cards.",
+      "application": "Listen and choose from mixed cards.",
+      "criterion": "Recognise three of four sounds."
+    },
+    {
+      "lesson": 20,
+      "model": "Model sound positions using a word and counters.",
+      "guided": "Pupils sound out bin, zip, ten and pen with support.",
+      "application": "Sound out three words individually.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 21,
+      "model": "Model the strokes for the target letter forms.",
+      "guided": "Pupils write the eight upper- and lowercase forms.",
+      "application": "Check letter formation on their own mini-board.",
+      "criterion": "Write six of eight forms legibly."
+    },
+    {
+      "lesson": 22,
+      "model": "Show the illustrated classroom labels.",
+      "guided": "Pairs match labels to close-up object pictures.",
+      "application": "Pupils select labels for five pictures individually.",
+      "criterion": "Infer four of five labels."
+    },
+    {
+      "lesson": 23,
+      "model": "Model a polite classroom instruction with a gesture.",
+      "guided": "Pupils listen and act out the commands.",
+      "application": "Give five short instructions in mixed order.",
+      "criterion": "Follow four of five commands."
+    },
+    {
+      "lesson": 24,
+      "model": "Model blending one CVC word using tiles.",
+      "guided": "Pupils blend sit, pin, tin and met.",
+      "application": "Read four teacher-provided words from cards.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 25,
+      "model": "Model one counter for each sound in sit.",
+      "guided": "Pupils segment pin, tin and met with counters.",
+      "application": "Segment four teacher-provided words individually.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 26,
+      "model": "Model a polite request for repetition.",
+      "guided": "Pairs give an unclear classroom instruction and request help.",
+      "application": "Swap roles and practise a second request.",
+      "criterion": "Use two appropriate help signals or phrases."
+    },
+    {
+      "lesson": 27,
+      "model": "Model on, in and under with a pencil and box.",
+      "guided": "Pupils move objects in response to instructions.",
+      "application": "Give five position instructions in mixed order.",
+      "criterion": "Follow four of five instructions."
+    },
+    {
+      "lesson": 28,
+      "model": "Read one illustrated object-location statement together.",
+      "guided": "Pupils match statements to classroom pictures.",
+      "application": "Match four statements independently.",
+      "criterion": "Match three of four statements."
+    },
+    {
+      "lesson": 29,
+      "model": "Model a short location sentence from the picture.",
+      "guided": "Pupils choose a location word and object.",
+      "application": "Write two complete location sentences.",
+      "criterion": "Write two meaningful location sentences."
+    },
+    {
+      "lesson": 30,
+      "model": "Show classroom objects and a letter bank.",
+      "guided": "Pupils spell familiar object words with the bank.",
+      "application": "Write four picture labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 31,
+      "model": "Play five slowly recorded familiar toy names.",
+      "guided": "Pupils select the corresponding toy cards.",
+      "application": "Replay the names in a different order for individual answers.",
+      "criterion": "Recognise four of five toys."
+    },
+    {
+      "lesson": 32,
+      "model": "Model two short phrases about a pictured toy.",
+      "guided": "Pupils prepare two phrases about a favourite toy.",
+      "application": "Say the phrases to a partner.",
+      "criterion": "Say two descriptive phrases."
+    },
+    {
+      "lesson": 33,
+      "model": "Model a favourite-toy question and answer.",
+      "guided": "Pairs ask and reply using toy pictures.",
+      "application": "Swap roles and complete a second exchange.",
+      "criterion": "Ask and answer two personal questions."
+    },
+    {
+      "lesson": 34,
+      "model": "Model g, o, c, k and ck using sample words.",
+      "guided": "Pupils match the spoken examples to cards.",
+      "application": "Select the graphemes for five spoken examples.",
+      "criterion": "Recognise four of five grapheme-sound examples."
+    },
+    {
+      "lesson": 35,
+      "model": "Model a sound position in a short toy-related word.",
+      "guided": "Pupils use counters to sound out illustrated words.",
+      "application": "Sound out three words with teacher support.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 36,
+      "model": "Model blending dog with sound tiles.",
+      "guided": "Pupils blend cot, got and sock.",
+      "application": "Read the four words in mixed order.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 37,
+      "model": "Model phoneme boxes using dog.",
+      "guided": "Pupils segment cot, got and sock.",
+      "application": "Place counters for four spoken words.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 38,
+      "model": "Show contrasting toy pictures and adjective cards.",
+      "guided": "Pupils match adjectives using picture clues.",
+      "application": "Choose four words for pictured toys.",
+      "criterion": "Infer three of four adjectives."
+    },
+    {
+      "lesson": 39,
+      "model": "Model reading one short toy description.",
+      "guided": "Pupils match illustrated descriptions to toys.",
+      "application": "Match four descriptions independently.",
+      "criterion": "Match three of four descriptions."
+    },
+    {
+      "lesson": 40,
+      "model": "Show a toy-sharing situation from the story.",
+      "guided": "Model thanking a friend and replying politely.",
+      "application": "Pairs repeat the exchange in a second sharing situation.",
+      "criterion": "Use a thanks expression and response twice."
+    },
+    {
+      "lesson": 41,
+      "model": "Introduce a teacher-made toy flyer linked to the saving story.",
+      "guided": "Pupils locate prices by scanning the flyer.",
+      "application": "Find four requested prices independently.",
+      "criterion": "Find three of four prices."
+    },
+    {
+      "lesson": 42,
+      "model": "Show toy and colour picture cues.",
+      "guided": "Pupils practise the familiar spellings with a word bank.",
+      "application": "Write four labels independently.",
+      "criterion": "Spell three of four familiar words."
+    },
+    {
+      "lesson": 43,
+      "model": "Model one short toy-sharing message.",
+      "guided": "Pupils choose words for two message prompts.",
+      "application": "Write two completed messages.",
+      "criterion": "Write two simple messages."
+    },
+    {
+      "lesson": 44,
+      "model": "Read short favourite-toy and colour clues slowly.",
+      "guided": "Pupils select the matching toy picture.",
+      "application": "Respond to five teacher-read clues.",
+      "criterion": "Identify four of five clues."
+    },
+    {
+      "lesson": 45,
+      "model": "Model reading one routine caption.",
+      "guided": "Pupils match captions to routine pictures.",
+      "application": "Match five captions individually.",
+      "criterion": "Match four of five captions."
+    },
+    {
+      "lesson": 46,
+      "model": "Play a slow recording of the days of the week.",
+      "guided": "Pupils choose day cards as they hear them.",
+      "application": "Replay seven names in mixed order.",
+      "criterion": "Recognise five of seven days."
+    },
+    {
+      "lesson": 47,
+      "model": "Show a teacher-made club notice linked to the weekly plan.",
+      "guided": "Pupils scan for requested days and times.",
+      "application": "Locate four details independently.",
+      "criterion": "Locate three of four details."
+    },
+    {
+      "lesson": 48,
+      "model": "Model reading an illustrated teacher-prepared invitation.",
+      "guided": "Pupils identify its event and schedule details.",
+      "application": "Answer four questions about event, day, time and place.",
+      "criterion": "Identify three of four invitation details."
+    },
+    {
+      "lesson": 49,
+      "model": "Model a personal routine phrase for one day.",
+      "guided": "Pupils choose two days and prepare phrases.",
+      "application": "Tell a partner about both routines.",
+      "criterion": "Describe two personal routines."
+    },
+    {
+      "lesson": 50,
+      "model": "Model a one-clause schedule message.",
+      "guided": "Pupils choose activities for two days.",
+      "application": "Write two short schedule messages.",
+      "criterion": "Write two meaningful messages."
+    },
+    {
+      "lesson": 51,
+      "model": "Show a routine card with two personal details.",
+      "guided": "Pupils select their own routine pictures.",
+      "application": "Write two personal routine details.",
+      "criterion": "Convey two personal routine details."
+    },
+    {
+      "lesson": 52,
+      "model": "Model a familiar routine question with pictures.",
+      "guided": "Pupils listen and choose yes or no.",
+      "application": "Respond to five slow questions individually.",
+      "criterion": "Respond to four of five questions."
+    },
+    {
+      "lesson": 53,
+      "model": "Model a schedule question using a weekly chart.",
+      "guided": "Pairs ask and reply about daily routines.",
+      "application": "Swap roles for a second exchange.",
+      "criterion": "Complete two question-answer exchanges."
+    },
+    {
+      "lesson": 54,
+      "model": "Model a phrase or gesture requesting clarification.",
+      "guided": "Pairs practise an unclear schedule question.",
+      "application": "Swap roles and signal for help again.",
+      "criterion": "Signal lack of understanding twice."
+    },
+    {
+      "lesson": 55,
+      "model": "Model ck, e, u and r using familiar words.",
+      "guided": "Pupils select matching sound cards.",
+      "application": "Choose the matching cards for four spoken examples.",
+      "criterion": "Recognise three of four sounds."
+    },
+    {
+      "lesson": 56,
+      "model": "Model the sounds in get with counters.",
+      "guided": "Pupils sound out bed, up and run.",
+      "application": "Sound out three printed words with support.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 57,
+      "model": "Model blending get with sound tiles.",
+      "guided": "Pupils blend bed, run and lock.",
+      "application": "Read the four words in mixed order.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 58,
+      "model": "Model separating the sounds in get.",
+      "guided": "Pupils use counters for bed, run and lock.",
+      "application": "Segment four spoken words independently.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 59,
+      "model": "Model finding a word in an illustrated dictionary.",
+      "guided": "Pupils locate four toy and colour entries.",
+      "application": "Sort the four entries into two groups.",
+      "criterion": "Find and categorise four words."
+    },
+    {
+      "lesson": 60,
+      "model": "Show familiar routine pictures and a word bank.",
+      "guided": "Pupils practise four spellings.",
+      "application": "Write four familiar labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 61,
+      "model": "Play five slowly recorded familiar animal names.",
+      "guided": "Pupils select matching zoo or pet cards.",
+      "application": "Replay the five names in mixed order.",
+      "criterion": "Recognise four of five animals."
+    },
+    {
+      "lesson": 62,
+      "model": "Show an animal picture while saying a new word.",
+      "guided": "Pupils infer four spoken animal names from pictures.",
+      "application": "Choose matching pictures for the spoken words.",
+      "criterion": "Infer three of four words."
+    },
+    {
+      "lesson": 63,
+      "model": "Model using a picture fragment to infer a label.",
+      "guided": "Pupils match animal fragments and labels.",
+      "application": "Choose words for four animal clues.",
+      "criterion": "Infer three of four animal words."
+    },
+    {
+      "lesson": 64,
+      "model": "Model h, b, f and l with example words.",
+      "guided": "Pupils select sound cards during the chant.",
+      "application": "Choose the cards for four target sounds.",
+      "criterion": "Recognise three of four phonemes."
+    },
+    {
+      "lesson": 65,
+      "model": "Model the shared sound represented by double letters.",
+      "guided": "Pupils sound out examples with ff, ll and ss.",
+      "application": "Sound out three supported words.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 66,
+      "model": "Model blending hen using sound cards.",
+      "guided": "Pupils blend bat, fin and hill.",
+      "application": "Read the four words in mixed order.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 67,
+      "model": "Model the sound counters for hen.",
+      "guided": "Pupils segment bat, fin and hill.",
+      "application": "Segment four spoken words individually.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 68,
+      "model": "Show familiar animal pictures with a word bank.",
+      "guided": "Pupils practise spelling four labels.",
+      "application": "Write the labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 69,
+      "model": "Model two short personal animal-preference phrases.",
+      "guided": "Pupils prepare phrases using picture prompts.",
+      "application": "Say both phrases to a partner.",
+      "criterion": "Say two preference phrases."
+    },
+    {
+      "lesson": 70,
+      "model": "Model a short question about a zoo picture.",
+      "guided": "Pupils listen and indicate the matching animals.",
+      "application": "Respond to five questions or statements.",
+      "criterion": "Respond to four of five prompts."
+    },
+    {
+      "lesson": 71,
+      "model": "Model reading one animal statement.",
+      "guided": "Pupils locate pictured animals from short statements.",
+      "application": "Match four statements to pictures.",
+      "criterion": "Match three of four statements."
+    },
+    {
+      "lesson": 72,
+      "model": "Read an illustrated zoo sign together.",
+      "guided": "Pupils choose the behaviour matching each sign.",
+      "application": "Interpret four signs independently.",
+      "criterion": "Interpret three of four signs."
+    },
+    {
+      "lesson": 73,
+      "model": "Show the Animal Show poster.",
+      "guided": "Pupils scan for the venue, time and fee.",
+      "application": "Locate and point to all three details.",
+      "criterion": "Find three poster details."
+    },
+    {
+      "lesson": 74,
+      "model": "Model an invitation detail using the poster.",
+      "guided": "Pupils choose two relevant details.",
+      "application": "Write a short invitation message with both details.",
+      "criterion": "Write two meaningful message details."
+    },
+    {
+      "lesson": 75,
+      "model": "Play five slowly recorded familiar food names.",
+      "guided": "Pupils select fruit and vegetable pictures.",
+      "application": "Replay the five names for individual selection.",
+      "criterion": "Identify four of five foods."
+    },
+    {
+      "lesson": 76,
+      "model": "Say a food word while showing picture clues.",
+      "guided": "Pupils infer four spoken names.",
+      "application": "Select the matching food pictures.",
+      "criterion": "Infer three of four food words."
+    },
+    {
+      "lesson": 77,
+      "model": "Show the canteen notice and a teacher-made price list.",
+      "guided": "Pupils scan for day, time and snack price.",
+      "application": "Find the three requested details.",
+      "criterion": "Find day, time and one price."
+    },
+    {
+      "lesson": 78,
+      "model": "Model two personal food-preference statements.",
+      "guided": "Pupils prepare statements using food pictures.",
+      "application": "Say both statements to a partner.",
+      "criterion": "Say two preference statements."
+    },
+    {
+      "lesson": 79,
+      "model": "Model a question about food preferences.",
+      "guided": "Pairs ask and answer using picture cards.",
+      "application": "Swap roles for a second exchange.",
+      "criterion": "Complete two question-answer exchanges."
+    },
+    {
+      "lesson": 80,
+      "model": "Model finding an entry in the illustrated food dictionary.",
+      "guided": "Pupils locate four fruit or vegetable words.",
+      "application": "Sort all four entries into the correct groups.",
+      "criterion": "Find and categorise four words."
+    },
+    {
+      "lesson": 81,
+      "model": "Model j, v and w; model x in box as /k/ then /s/.",
+      "guided": "Pupils match spoken examples to grapheme cards.",
+      "application": "Choose cards for four spoken examples.",
+      "criterion": "Match three of four examples."
+    },
+    {
+      "lesson": 82,
+      "model": "Model sound positions in jam.",
+      "guided": "Pupils sound out jam, vet and wet with counters.",
+      "application": "Say the three supported words aloud.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 83,
+      "model": "Model blending jam using sound tiles.",
+      "guided": "Pupils blend jet, vet and wet.",
+      "application": "Read the four words independently.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 84,
+      "model": "Model one counter per sound in jam.",
+      "guided": "Pupils segment jet, vet and wet.",
+      "application": "Segment four spoken words with counters.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 85,
+      "model": "Use the food story to introduce a short illustrated information card.",
+      "guided": "Pupils read the card and locate food facts.",
+      "application": "Answer four factual questions about the card.",
+      "criterion": "Answer three of four questions."
+    },
+    {
+      "lesson": 86,
+      "model": "Model a food-basket question with a picture.",
+      "guided": "Pupils listen to short questions and statements.",
+      "application": "Respond to five prompts independently.",
+      "criterion": "Respond to four of five prompts."
+    },
+    {
+      "lesson": 87,
+      "model": "Show four food pictures and a letter bank.",
+      "guided": "Pupils practise spelling the names.",
+      "application": "Write four picture labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 88,
+      "model": "Model a short sandwich message.",
+      "guided": "Pupils choose pictured ingredients.",
+      "application": "Write two short messages about their choices.",
+      "criterion": "Write two meaningful messages."
+    },
+    {
+      "lesson": 89,
+      "model": "Model locating an animal in the picture dictionary.",
+      "guided": "Pupils find four animal words.",
+      "application": "Sort the words as pets or zoo animals.",
+      "criterion": "Find and categorise four words."
+    },
+    {
+      "lesson": 90,
+      "model": "Model a greeting and polite thanks at a pretend stall.",
+      "guided": "Pairs practise one short stall exchange.",
+      "application": "Repeat with changed roles and a polite farewell.",
+      "criterion": "Use two polite expressions."
+    },
+    {
+      "lesson": 91,
+      "model": "Play five slowly recorded familiar body-part words.",
+      "guided": "Pupils point to corresponding illustrations.",
+      "application": "Replay the five words in mixed order.",
+      "criterion": "Identify four of five body parts."
+    },
+    {
+      "lesson": 92,
+      "model": "Model a safe movement instruction with a gesture.",
+      "guided": "Pupils listen and carry out the movements.",
+      "application": "Give five short movement instructions individually.",
+      "criterion": "Follow four of five instructions."
+    },
+    {
+      "lesson": 93,
+      "model": "Show familiar body-part and shape pictures.",
+      "guided": "Pupils practise spelling using picture cues.",
+      "application": "Write four selected labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 94,
+      "model": "Model y, z, zz as /z/ and qu as /k/ plus /w/.",
+      "guided": "Pupils select matching grapheme cards.",
+      "application": "Choose cards for four spoken examples.",
+      "criterion": "Match three of four examples."
+    },
+    {
+      "lesson": 95,
+      "model": "Model the initial or final sound in a short word.",
+      "guided": "Pupils sound out words with y or z using counters.",
+      "application": "Sound out three words with teacher support.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 96,
+      "model": "Model blending yes using sound tiles.",
+      "guided": "Pupils blend zip, quiz and quit.",
+      "application": "Read the four words in mixed order.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 97,
+      "model": "Model one counter per sound in yes.",
+      "guided": "Pupils segment zip, quiz and quit.",
+      "application": "Segment four spoken words independently.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 98,
+      "model": "Model Y/y and Z/z strokes and spacing.",
+      "guided": "Pupils form the four letter forms.",
+      "application": "Copy two familiar words legibly.",
+      "criterion": "Form four letters and copy two words."
+    },
+    {
+      "lesson": 99,
+      "model": "Model two short personal ability statements.",
+      "guided": "Pupils prepare their own statements using pictures.",
+      "application": "Say both statements to a partner.",
+      "criterion": "Say two ability statements."
+    },
+    {
+      "lesson": 100,
+      "model": "Show a card with two personal ability details.",
+      "guided": "Pupils choose two abilities from picture cues.",
+      "application": "Write two personal ability details.",
+      "criterion": "Write two personal details."
+    },
+    {
+      "lesson": 101,
+      "model": "Model a question and answer about an ability.",
+      "guided": "Pairs ask and reply with action pictures.",
+      "application": "Swap roles for a second exchange.",
+      "criterion": "Complete two question-answer exchanges."
+    },
+    {
+      "lesson": 102,
+      "model": "Model a short can/cannot statement with a picture.",
+      "guided": "Pupils listen and select matching pictures.",
+      "application": "Respond to five short statements.",
+      "criterion": "Respond to four of five prompts."
+    },
+    {
+      "lesson": 103,
+      "model": "Introduce a teacher-made illustrated robot fact card after the story.",
+      "guided": "Pupils read and match body-part or shape facts.",
+      "application": "Match four facts independently.",
+      "criterion": "Match three of four facts."
+    },
+    {
+      "lesson": 104,
+      "model": "Model using a picture clue to infer a label.",
+      "guided": "Pupils match body-part and shape labels.",
+      "application": "Choose words for five pictures independently.",
+      "criterion": "Infer four of five words."
+    },
+    {
+      "lesson": 105,
+      "model": "Model a phrase or gesture for an unclear action instruction.",
+      "guided": "Pairs give a short action prompt and request help.",
+      "application": "Swap roles and signal lack of understanding again.",
+      "criterion": "Signal lack of understanding twice."
+    },
+    {
+      "lesson": 106,
+      "model": "Play five slowly recorded familiar clothing names.",
+      "guided": "Pupils select corresponding pictures.",
+      "application": "Replay the five names in mixed order.",
+      "criterion": "Identify four of five items."
+    },
+    {
+      "lesson": 107,
+      "model": "Show a clothing picture and its word clue.",
+      "guided": "Pupils infer clothing and material words from pictures.",
+      "application": "Match four words independently.",
+      "criterion": "Infer three of four words."
+    },
+    {
+      "lesson": 108,
+      "model": "Model two short phrases describing a pictured outfit.",
+      "guided": "Pupils prepare their own outfit phrases.",
+      "application": "Describe the outfit to a partner.",
+      "criterion": "Say two descriptive phrases."
+    },
+    {
+      "lesson": 109,
+      "model": "Read one short outfit description based on the story.",
+      "guided": "Pupils listen and select matching characters.",
+      "application": "Respond to five outfit descriptions.",
+      "criterion": "Choose four of five outfits."
+    },
+    {
+      "lesson": 110,
+      "model": "Model reading a short clothing description.",
+      "guided": "Pupils match descriptions to character pictures.",
+      "application": "Match four descriptions independently.",
+      "criterion": "Match three of four descriptions."
+    },
+    {
+      "lesson": 111,
+      "model": "Show four familiar clothing pictures with a word bank.",
+      "guided": "Pupils practise the spellings.",
+      "application": "Write four labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 112,
+      "model": "Model ch, sh, th and ng in sample words.",
+      "guided": "Pupils select the matching sound cards.",
+      "application": "Choose the cards for four spoken examples.",
+      "criterion": "Recognise three of four target sounds."
+    },
+    {
+      "lesson": 113,
+      "model": "Model locating the sound represented by sh in ship.",
+      "guided": "Pupils sound out ship, chin and ring.",
+      "application": "Say the three supported words aloud.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 114,
+      "model": "Model blending ship with sound cards.",
+      "guided": "Pupils blend chin, ring and thin.",
+      "application": "Read the four words in mixed order.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 115,
+      "model": "Model counters for the sounds in ship.",
+      "guided": "Pupils segment chin, ring and thin.",
+      "application": "Segment four spoken words independently.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 116,
+      "model": "Show pictured festival clothes and model one statement.",
+      "guided": "Pupils choose familiar words for two prompts.",
+      "application": "Write two simple clothing messages.",
+      "criterion": "Write two meaningful messages."
+    },
+    {
+      "lesson": 117,
+      "model": "Show a teacher-made illustrated clothing flyer.",
+      "guided": "Pupils scan for prices and location information.",
+      "application": "Locate four requested details.",
+      "criterion": "Locate three of four details."
+    },
+    {
+      "lesson": 118,
+      "model": "Model a personal outfit card with two details.",
+      "guided": "Pupils choose clothing and colour preferences.",
+      "application": "Write two personal details.",
+      "criterion": "Write two personal details."
+    },
+    {
+      "lesson": 119,
+      "model": "Use the colour story and experiment pictures as prompts.",
+      "guided": "Pairs ask and answer about favourite colours.",
+      "application": "Swap roles for a second exchange.",
+      "criterion": "Complete two preference exchanges."
+    },
+    {
+      "lesson": 120,
+      "model": "Model finding a clothing word in the picture dictionary.",
+      "guided": "Pupils locate four clothing entries.",
+      "application": "Sort the words by body part or use.",
+      "criterion": "Find and categorise four words."
+    },
+    {
+      "lesson": 121,
+      "model": "Play five slowly recorded familiar transport names.",
+      "guided": "Pupils choose the matching pictures.",
+      "application": "Replay the five names in mixed order.",
+      "criterion": "Identify four of five transport words."
+    },
+    {
+      "lesson": 122,
+      "model": "Model a safe crossing with a classroom model.",
+      "guided": "Pupils listen and act out short safety instructions.",
+      "application": "Give five instructions using the model crossing.",
+      "criterion": "Follow four of five instructions."
+    },
+    {
+      "lesson": 123,
+      "model": "Read one illustrated road-safety sign together.",
+      "guided": "Pupils match safety messages to safe actions.",
+      "application": "Interpret four messages individually.",
+      "criterion": "Interpret three of four messages."
+    },
+    {
+      "lesson": 124,
+      "model": "Model ai, ee, igh, oa and oo using example words.",
+      "guided": "Pupils choose matching sound-pattern cards.",
+      "application": "Identify the cards for five spoken examples.",
+      "criterion": "Recognise four of five examples."
+    },
+    {
+      "lesson": 125,
+      "model": "Model locating a supported vowel sound in a word.",
+      "guided": "Pupils use counters to sound out three words.",
+      "application": "Say the three supported words aloud.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 126,
+      "model": "Model blending rain using sound cards.",
+      "guided": "Pupils blend feet, boat and light.",
+      "application": "Read four words in mixed order.",
+      "criterion": "Blend three of four words."
+    },
+    {
+      "lesson": 127,
+      "model": "Model counters for the sounds in rain.",
+      "guided": "Pupils segment feet, boat and light.",
+      "application": "Segment four spoken words independently.",
+      "criterion": "Segment three of four words."
+    },
+    {
+      "lesson": 128,
+      "model": "Model two personal travel-to-school phrases.",
+      "guided": "Pupils prepare their own travel details.",
+      "application": "Tell a partner the two details.",
+      "criterion": "Say two personal details."
+    },
+    {
+      "lesson": 129,
+      "model": "Model a question about travel routines.",
+      "guided": "Pairs ask and reply with transport pictures.",
+      "application": "Swap roles for a second exchange.",
+      "criterion": "Complete two question-answer exchanges."
+    },
+    {
+      "lesson": 130,
+      "model": "Show a teacher-made illustrated transport notice.",
+      "guided": "Pupils scan for the requested place and time details.",
+      "application": "Locate four details independently.",
+      "criterion": "Find three of four details."
+    },
+    {
+      "lesson": 131,
+      "model": "Model two polite expressions in a safe classroom situation.",
+      "guided": "Pairs practise a greeting, thanks or apology.",
+      "application": "Act out one short supportive exchange.",
+      "criterion": "Use two suitable social expressions."
+    },
+    {
+      "lesson": 132,
+      "model": "Say an emotion word while showing a face card.",
+      "guided": "Pupils infer four spoken emotions from pictures.",
+      "application": "Choose matching face cards independently.",
+      "criterion": "Infer three of four emotions."
+    },
+    {
+      "lesson": 133,
+      "model": "Model two simple personal feeling phrases.",
+      "guided": "Pupils prepare phrases using optional face cards.",
+      "application": "Say two personal feeling phrases.",
+      "criterion": "Say two personal feeling phrases."
+    },
+    {
+      "lesson": 134,
+      "model": "Model a short safety or feelings message.",
+      "guided": "Pupils choose words using picture prompts.",
+      "application": "Write two short meaningful messages.",
+      "criterion": "Write two meaningful messages."
+    },
+    {
+      "lesson": 135,
+      "model": "Play five slowly recorded familiar beach words.",
+      "guided": "Pupils select matching items or actions.",
+      "application": "Replay the five words in mixed order.",
+      "criterion": "Identify four of five words."
+    },
+    {
+      "lesson": 136,
+      "model": "Model using a beach picture clue to infer a word.",
+      "guided": "Pupils match beach and recycling labels to pictures.",
+      "application": "Choose four matching words independently.",
+      "criterion": "Infer three of four words."
+    },
+    {
+      "lesson": 137,
+      "model": "Model asking about a beach activity with pictures.",
+      "guided": "Pairs ask and reply using illustrated choices.",
+      "application": "Swap roles for a second exchange.",
+      "criterion": "Complete two question-answer exchanges."
+    },
+    {
+      "lesson": 138,
+      "model": "Model on, in and under using a small beach scene.",
+      "guided": "Pupils place objects as instructed.",
+      "application": "Give five location instructions individually.",
+      "criterion": "Follow four of five instructions."
+    },
+    {
+      "lesson": 139,
+      "model": "Model ar, or, ur, ow and oi in example words.",
+      "guided": "Pupils select matching sound-pattern cards.",
+      "application": "Choose cards for five spoken examples.",
+      "criterion": "Recognise four of five examples."
+    },
+    {
+      "lesson": 140,
+      "model": "Model locating the target sound in an illustrated sea word.",
+      "guided": "Pupils sound out three words with support.",
+      "application": "Say the three words aloud.",
+      "criterion": "Sound out three supported words."
+    },
+    {
+      "lesson": 141,
+      "model": "Model blending cart with one tile per spoken phoneme.",
+      "guided": "Pupils blend fork, turn, town and coin.",
+      "application": "Read five words in mixed order.",
+      "criterion": "Blend four of five words."
+    },
+    {
+      "lesson": 142,
+      "model": "Model one counter per phoneme in cart.",
+      "guided": "Pupils segment fork, turn, town and coin.",
+      "application": "Segment five spoken words with counters.",
+      "criterion": "Segment four of five words."
+    },
+    {
+      "lesson": 143,
+      "model": "Read a short clean-beach suggestion slowly.",
+      "guided": "Pupils select pictures matching spoken suggestions.",
+      "application": "Respond to five teacher-read prompts.",
+      "criterion": "Respond to four of five prompts."
+    },
+    {
+      "lesson": 144,
+      "model": "Model one short environmental message.",
+      "guided": "Pupils choose words using clean-beach picture prompts.",
+      "application": "Write two messages for a small poster.",
+      "criterion": "Write two meaningful messages."
+    },
+    {
+      "lesson": 145,
+      "model": "Show familiar beach and recycling pictures.",
+      "guided": "Pupils practise spelling four familiar words.",
+      "application": "Write four labels independently.",
+      "criterion": "Spell three of four words."
+    },
+    {
+      "lesson": 146,
+      "model": "Model reading one recycling category.",
+      "guided": "Pupils match illustrated items to the correct bins.",
+      "application": "Choose bins for four items independently.",
+      "criterion": "Interpret three of four choices."
+    },
+    {
+      "lesson": 147,
+      "model": "Show the turtle poster and model scanning for a detail.",
+      "guided": "Pupils locate the place, date and time.",
+      "application": "Find all three requested details.",
+      "criterion": "Find three poster details."
+    },
+    {
+      "lesson": 148,
+      "model": "Show a teacher-prepared invitation linked to the turtle poster.",
+      "guided": "Pupils locate event, day, time and place.",
+      "application": "Answer four invitation-detail questions.",
+      "criterion": "Identify three of four details."
+    },
+    {
+      "lesson": 149,
+      "model": "Show familiar safety-word pictures.",
+      "guided": "Pupils practise selected spellings such as stop and bus.",
+      "application": "Write four picture labels independently.",
+      "criterion": "Spell three of four familiar words."
+    },
+    {
+      "lesson": 150,
+      "model": "Show a short personal beach-day card.",
+      "guided": "Pupils choose a beach activity and preference.",
+      "application": "Write two basic personal details on the card.",
+      "criterion": "Write two basic personal details."
+    }
+  ]
+}
