@@ -4,6 +4,8 @@ on:
     paths:
       - 'staging/sains/ordinary_missing_sp_y2_y3_20261204.json'
       - 'tools/check_science_missing_sp_ordinary_20261204.py'
+      - 'tools/print_science_missing_sp_ordinary_20261204.py'
+      - 'tools/science_ordinary_single_table_qa.py'
       - '.github/workflows/science-missing-sp-ordinary-20261204.yml'
 permissions:
   contents: read
@@ -16,3 +18,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/check_science_missing_sp_ordinary_20261204.py
+      - run: pip install python-docx==1.2.0 pymupdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - run: python -m tools.print_science_missing_sp_ordinary_20261204
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: science-five-ordinary-drafts
+          path: qa_science_missing/
+          retention-days: 7
