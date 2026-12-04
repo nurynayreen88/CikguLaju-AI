@@ -2,6 +2,7 @@
 from __future__ import annotations
 import argparse
 import hashlib
+import io
 import json
 import re
 import subprocess
@@ -90,7 +91,8 @@ def row_setup(row,widths):
         c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
     row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
 
-def rph_word(r,target):
+def rph_word(r,target,teacher=None):
+    teacher=teacher or {}
     doc=Document()
     setup(doc)
     doc.core_properties.title=r["title"]
@@ -108,7 +110,7 @@ def rph_word(r,target):
     para(l,r["title"],True,10)
     para(right,"Maklumat Kelas",True,10,first=True)
     for label in ("Kelas","Tarikh","Masa","Bil. Murid"):
-        para(right,label+": ________________",False,9)
+        para(right,label+": "+(teacher.get(label) or "________________"),False,9)
     def add(label,values):
         row=t.add_row();row_setup(row,widths)
         c=row.cells[0];v=row.cells[1].merge(row.cells[2]);shade(c,LIGHT)
@@ -131,10 +133,10 @@ def rph_word(r,target):
     for label,key in (("BBM","bbm"),("Keselamatan","safety"),("EMK","emk"),("PAK21","pak21")):
         add(label,[(r[key],False)])
     add("Pentaksiran",[("Rekod evidens berdasarkan kriteria kejayaan serta pemerhatian dalam Aktiviti 3.",False)])
-    add("Refleksi",[(r["reflection"],False)])
+    add("Refleksi",[(teacher.get("Refleksi") or r["reflection"],False)])
     doc.save(target)
 
-def rpt_word(rows,target):
+def rpt_word(rows,target,identity=None):
     doc=Document()
     sec=setup(doc,True)
     sec.different_first_page_header_footer=True
@@ -183,6 +185,20 @@ def rpt_word(rows,target):
     para(doc,"Kementerian Pendidikan Malaysia. Dokumen Kurikulum Pendidikan Jasmani Tahun 1, KP2027, ISBN 978-967-420-807-3.",False,11,after=4)
     para(doc,"Dunia Aktif / Pendidikan Jasmani Tahun 1 SJKC, ISBN 978-629-476-274-9. Halaman cetakan 1–81.",False,11,after=4)
     para(doc,"CikguLaju: bank 64 PdP, 167 SP; aktiviti adaptasi guru berpandukan buku teks.",False,11)
+    if identity:
+        from web.kp2027_year1_rpt_personalize import _identity_fields
+        school,teacher,state,logo=_identity_fields(identity)
+        for label,value in (("NAMA SEKOLAH",school),("NAMA GURU",teacher)):
+            hits=[i for i,p in enumerate(doc.paragraphs) if p.text==label]
+            if len(hits)!=1:
+                raise ValueError("Unexpected cover placeholder")
+            if value:
+                doc.paragraphs[hits[0]+1].runs[0].text=value
+        if logo:
+            p=crest.cell(0,0).paragraphs[0]
+            p.clear()
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER
+            p.add_run().add_picture(io.BytesIO(logo),height=Mm(22))
     doc.save(target)
 
 def norm(s):
@@ -192,8 +208,8 @@ def norm(s):
 
 def check_pdf(path,rows,rpt=False):
     import fitz
-    with fitz.open(path) as d:
-        if not rpt and len(d)!=1:raise ValueError(f"{path.name}: {len(d)} pages")
+    with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as d:
+        if not rpt and len(d)!=1:raise ValueError(f"RPH {rows[0]['number']:03d}: {len(d)} pages")
         width,height=(841.89,595.28) if rpt else (595.28,841.89)
         seen=[];texts=[]
         for p in d:
