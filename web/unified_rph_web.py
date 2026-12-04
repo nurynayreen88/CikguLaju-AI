@@ -1142,6 +1142,12 @@ def create_blueprint():
         paid user never spends credits. No browser may choose a quota reference.
         """
         from web.native_telegram_rph_client import request_native_rph, NativeRPHUnavailable
+        arabic_word_pdf = (fmt == "pdf" and selected.get("subject") == "ARAB"
+                           and selected.get("source") == "telegram-provisional-subjects-2027")
+        if arabic_word_pdf:
+            from web.native_telegram_other_draft_client import arabic_pdf_enabled
+            arabic_word_pdf = arabic_pdf_enabled(selected["year"])
+        effective_fmt = "word" if arabic_word_pdf else fmt
         try:
             school = {sjkc.SOURCE: sjkc, sjkt.SOURCE: sjkt}.get(selected.get("source"))
             if selected.get("aquatics_v2_id"):
@@ -1174,7 +1180,7 @@ def create_blueprint():
                         "error":"Format yang dipilih belum tersedia untuk PdP ini.",
                         "code":"DRAFT_RPH_FORMAT_NOT_VERIFIED",
                     }),503), None
-                document = request_draft_rph(selected, fmt)
+                document = request_draft_rph(selected, effective_fmt)
             elif selected.get("source") == "telegram-native-pdp-sequence":
                 from web.native_telegram_sequence_rph_client import request_native_sequence_rph, _selection as native_selection
                 from web import universal_math_rph
@@ -1230,7 +1236,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if fmt == "word" and not selected.get("aquatics_v2_id"):
+        if effective_fmt == "word" and not selected.get("aquatics_v2_id"):
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1244,7 +1250,16 @@ def create_blueprint():
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
         if not selected.get("aquatics_v2_id"):
-            document = personalize_verified_document(document, fmt, selected)
+            document = personalize_verified_document(document, effective_fmt, selected)
+        if arabic_word_pdf:
+            try:
+                from web.arabic_kssr_word_pdf import convert_verified_word
+                document = convert_verified_word(document)
+            except Exception:
+                return None, (jsonify({
+                    "error": "PDF Bahasa Arab belum dapat disahkan. Kredit percubaan tidak digunakan.",
+                    "code": "ARABIC_PDF_CONVERSION_UNAVAILABLE",
+                }), 503), None
         if g.cikgulaju_rph_paid:
             return document, None, None
         from web.rph_delivery_quota import authorize_rendered_document
