@@ -108,6 +108,14 @@ DETAIL={
 110:("Pada akhir PdP, murid dapat melengkapkan lima kata berimbuhan akhiran dalam dialog dan membina dua ayat.","Guru menunjukkan bahan buku skrap tokoh guru dan meminta murid mengenal satu contoh kata berimbuhan.","Murid menyatakan satu kata berimbuhan akhiran dan penggunaannya dalam ayat.","Menghargai jasa, ketelitian","Padanan kata dasar dan akhiran; semakan ayat","Buku teks Jilid 2 m/s 17, kad akhiran dan buku latihan."),
 }
 SKILLS={"1":"Mendengar dan Bertutur","2":"Membaca","3":"Menulis","4":"Seni Bahasa","5":"Tatabahasa"}
+def reflection_text(criteria):
+    """Retain the actual measurable criterion, with no invented attainment."""
+    if not isinstance(criteria,str) or not criteria.strip():
+        raise ValueError("Specific success criterion required")
+    target=norm(criteria).rstrip(".")
+    target=target[0].lower()+target[1:]
+    return "____ daripada ____ murid dapat "+target+". ____ murid memerlukan bimbingan lanjut."
+
 def draft_word(n):
     if n not in DETAIL:raise ValueError("Only reviewed draft metadata may be rendered")
     r=sources()[n]; ref=rpt_rows()[n]
@@ -148,5 +156,5 @@ def draft_word(n):
     for i,label in enumerate(("Pemulihan / Pengayaan","Refleksi")):_p(footer.cell(i,0),label,bold=True,first=True)
     for i,(label,key) in enumerate((("Pemulihan: ","remedial"),("Pengayaan: ","extension"))):
         p=_p(footer.cell(0,1),label,bold=True,before=0,after=1,first=i==0);p.add_run(r[key])
-    _p(footer.cell(1,1),"____ / ____ murid mencapai kriteria kejayaan. Tindakan susulan: ____________________",first=True)
+    _p(footer.cell(1,1),reflection_text(r["criteria"]),first=True)
     b=BytesIO();d.save(b);return b.getvalue()
