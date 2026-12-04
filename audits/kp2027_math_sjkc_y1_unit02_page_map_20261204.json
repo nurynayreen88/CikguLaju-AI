@@ -1,0 +1,608 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "unit": 2,
+  "unit_label": "Tambah dan Tolak",
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "excluded_pdf_pages": [
+      43
+    ],
+    "dk_pdf_pages": [
+      53,
+      55,
+      61,
+      64,
+      67,
+      73
+    ]
+  },
+  "records": [
+    {
+      "unit": 2,
+      "printed_page": 23,
+      "pdf_page": 33,
+      "title": "Pengenalan tambah dan tolak",
+      "standards": [
+        {
+          "code": "2.1.1",
+          "text": "Memahami operasi tambah.",
+          "dk_pdf_page": 53
+        }
+      ],
+      "textbook_visual_evidence": "Ilustrasi mengutip kelapa.",
+      "teacher_adapted_task": "Murid mengumpulkan dua kumpulan pembilang dan membanding jumlah sebelum dan selepas digabungkan.",
+      "criterion": "Menyebut perubahan kuantiti dengan betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 24,
+      "pdf_page": 34,
+      "title": "Menggabungkan dua kumpulan",
+      "standards": [
+        {
+          "code": "2.1.1",
+          "text": "Memahami operasi tambah.",
+          "dk_pdf_page": 53
+        }
+      ],
+      "textbook_visual_evidence": "Tong biru dan kelabu; simbol tambah dan sama dengan.",
+      "teacher_adapted_task": "Murid menggabung kumpulan 3 dan 5 pembilang berlainan warna dan menulis 3 + 5 = 8.",
+      "criterion": "Tiga ayat matematik sepadan dengan model.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 25,
+      "pdf_page": 35,
+      "title": "Membina ayat tambah",
+      "standards": [
+        {
+          "code": "2.1.1",
+          "text": "Memahami operasi tambah.",
+          "dk_pdf_page": 53
+        }
+      ],
+      "textbook_visual_evidence": "Dua kumpulan jagung dan ikatan nombor.",
+      "teacher_adapted_task": "Murid membina tiga gabungan objek dalam lingkungan 10 dan menerangkan simbol + serta =.",
+      "criterion": "Tiga ayat tambah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 26,
+      "pdf_page": 36,
+      "title": "Tambah secara mental",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Katak pada dua daun dan bingkai sepuluh.",
+      "teacher_adapted_task": "Murid memvisualkan 5 + 3 dengan bingkai sepuluh, kemudian membilang ke hadapan daripada 5.",
+      "criterion": "Empat daripada lima hasil tambah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 27,
+      "pdf_page": 37,
+      "title": "Tambah dalam lingkungan 10",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Lobak merah dalam dua kumpulan.",
+      "teacher_adapted_task": "Murid memilih nombor lebih besar sebagai titik mula dan membilang ke hadapan bagi lima pasangan nombor.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 28,
+      "pdf_page": 38,
+      "title": "Tambah dengan sifar",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Satu dulang buah dan satu dulang kosong.",
+      "teacher_adapted_task": "Murid menambah sifar kepada beberapa kuantiti dan menjelaskan bahawa jumlah tidak berubah.",
+      "criterion": "Empat daripada lima jawapan dan alasan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 29,
+      "pdf_page": 39,
+      "title": "Tambah melebihi 10",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Anak ayam dan bingkai sepuluh.",
+      "teacher_adapted_task": "Murid menggunakan dua bingkai sepuluh untuk menunjukkan 8 + 5 dan tiga contoh lain.",
+      "criterion": "Tiga daripada empat jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 30,
+      "pdf_page": 40,
+      "title": "Tambah nombor dua digit dan satu digit",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Pasu tomato dan blok puluh-sa.",
+      "teacher_adapted_task": "Murid membina 13 + 4 dengan blok, menulis bentuk lazim mengikut nilai tempat.",
+      "criterion": "Empat daripada lima pengiraan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 31,
+      "pdf_page": 41,
+      "title": "Tambah tanpa pengumpulan semula",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Buah-buahan di gerai; bentuk lazim.",
+      "teacher_adapted_task": "Murid menyusun sa di bawah sa dan puluh di bawah puluh sebelum menambah.",
+      "criterion": "Empat daripada lima bentuk lazim tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 32,
+      "pdf_page": 42,
+      "title": "Tambah dua nombor dua digit",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Dua timbunan pasu dan blok asas sepuluh.",
+      "teacher_adapted_task": "Murid menambah pasangan nombor dua digit dengan hasil hingga 30 tanpa pengumpulan semula.",
+      "criterion": "Empat daripada lima hasil dan susunan digit tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 33,
+      "pdf_page": 44,
+      "title": "Sepuluh sa menjadi satu puluh",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Botol susu dimasukkan ke dalam bekas sepuluh.",
+      "teacher_adapted_task": "Murid menukarkan sepuluh pembilang sa dengan satu berkas puluh dan menerangkan kesetaraan.",
+      "criterion": "Tiga model pertukaran tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 34,
+      "pdf_page": 45,
+      "title": "Tambah membentuk puluh",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Dua bakul buah dan model pertukaran sa kepada puluh.",
+      "teacher_adapted_task": "Murid membina 16 + 4, menunjukkan pertukaran sepuluh sa, dan menyemak hasil.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 35,
+      "pdf_page": 46,
+      "title": "Tambah dengan pengumpulan semula",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Dulang telur; bentuk lazim dengan pengumpulan semula.",
+      "teacher_adapted_task": "Murid mengira 15 + 7 dengan blok puluh-sa dan merekod pertukaran dalam bentuk lazim.",
+      "criterion": "Tiga daripada empat pengiraan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 36,
+      "pdf_page": 47,
+      "title": "Strategi tambah hingga 30",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        }
+      ],
+      "textbook_visual_evidence": "Garis nombor serta bentuk lazim.",
+      "teacher_adapted_task": "Murid memilih strategi membilang ke hadapan atau pengumpulan semula dan menyemak menggunakan kaedah kedua.",
+      "criterion": "Empat daripada lima hasil tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 37,
+      "pdf_page": 48,
+      "title": "Masalah tambah: jumlah keseluruhan",
+      "standards": [
+        {
+          "code": "2.1.3",
+          "text": "Menyelesaikan masalah operasi tambah hingga 30.",
+          "dk_pdf_page": 61
+        }
+      ],
+      "textbook_visual_evidence": "Belon dua warna dan garis nombor.",
+      "teacher_adapted_task": "Murid melakonkan situasi dua kumpulan belon menggunakan kad, membina ayat matematik dan jawapan lengkap.",
+      "criterion": "Tiga daripada empat masalah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 38,
+      "pdf_page": 49,
+      "title": "Masalah tambah dua kumpulan",
+      "standards": [
+        {
+          "code": "2.1.3",
+          "text": "Menyelesaikan masalah operasi tambah hingga 30.",
+          "dk_pdf_page": 61
+        }
+      ],
+      "textbook_visual_evidence": "Dua koleksi pelekat.",
+      "teacher_adapted_task": "Murid melukis model bar untuk dua koleksi simulasi pelekat, mencari jumlah hingga 30.",
+      "criterion": "Tiga daripada empat masalah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 39,
+      "pdf_page": 50,
+      "title": "Masalah tambah: lebih daripada",
+      "standards": [
+        {
+          "code": "2.1.3",
+          "text": "Menyelesaikan masalah operasi tambah hingga 30.",
+          "dk_pdf_page": 61
+        }
+      ],
+      "textbook_visual_evidence": "Rak buku dan model bar perbandingan.",
+      "teacher_adapted_task": "Murid mengenal kuantiti asal dan tambahan dalam cerita baharu, melukis model bar dan mengira.",
+      "criterion": "Tiga daripada empat penyelesaian tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 40,
+      "pdf_page": 51,
+      "title": "Konsep tolak sebagai pengurangan",
+      "standards": [
+        {
+          "code": "2.2.1",
+          "text": "Memahami operasi tolak.",
+          "dk_pdf_page": 64
+        }
+      ],
+      "textbook_visual_evidence": "Gelembung sabun sebelum dan selepas berkurang.",
+      "teacher_adapted_task": "Murid mengeluarkan pembilang daripada kumpulan asal dan menulis ayat tolak menggunakan − dan =.",
+      "criterion": "Tiga ayat tolak sepadan dengan model.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 41,
+      "pdf_page": 52,
+      "title": "Tolak sebagai pengasingan",
+      "standards": [
+        {
+          "code": "2.2.1",
+          "text": "Memahami operasi tolak.",
+          "dk_pdf_page": 64
+        }
+      ],
+      "textbook_visual_evidence": "Blok hijau dipisah dan ikatan nombor.",
+      "teacher_adapted_task": "Murid membahagikan kumpulan 9 objek kepada dua bahagian dan membina dua ayat tolak berkaitan.",
+      "criterion": "Tiga set ayat tolak tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 42,
+      "pdf_page": 53,
+      "title": "Tolak secara mental",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Durian dan bingkai sepuluh.",
+      "teacher_adapted_task": "Murid menggunakan pembilang untuk menunjukkan 8 − 3 kemudian mengira secara mental.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 43,
+      "pdf_page": 54,
+      "title": "Tolak dalam lingkungan 10",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Monyet di atas dahan; sebahagian turun.",
+      "teacher_adapted_task": "Murid menggunakan token dan membilang ke belakang daripada kuantiti asal.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 44,
+      "pdf_page": 55,
+      "title": "Tolak merentasi sepuluh",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Agihan susu kepada murid dan bingkai sepuluh.",
+      "teacher_adapted_task": "Murid menggunakan dua bingkai untuk menyelesaikan 14 − 6 dan contoh lain.",
+      "criterion": "Tiga daripada empat hasil tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 45,
+      "pdf_page": 56,
+      "title": "Strategi tolak secara mental",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Sayur di kebun; ikatan nombor.",
+      "teacher_adapted_task": "Murid menggunakan ikatan nombor untuk menolak daripada nombor antara 11 dan 20.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 46,
+      "pdf_page": 57,
+      "title": "Tolak dua nombor tanpa pengumpulan semula",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Dulang bola dan blok puluh-sa.",
+      "teacher_adapted_task": "Murid menyusun digit mengikut nilai tempat dan mengira 18 − 13 dengan blok.",
+      "criterion": "Empat daripada lima pengiraan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 47,
+      "pdf_page": 58,
+      "title": "Tolak dua digit daripada dua digit",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Bola berwarna dalam bekas.",
+      "teacher_adapted_task": "Murid mengira baki bagi empat pasangan nombor hingga 30, menunjukkan puluh dan sa yang tinggal.",
+      "criterion": "Tiga daripada empat jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 48,
+      "pdf_page": 59,
+      "title": "Bentuk lazim tolak",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Buah oren di pasar.",
+      "teacher_adapted_task": "Murid memilih jumlah asal dan kuantiti dikeluarkan, menyusun bentuk lazim dan menerangkan baki.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 49,
+      "pdf_page": 60,
+      "title": "Satu puluh menjadi sepuluh sa",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Sepuluh botol minuman; pertukaran blok puluh kepada sa.",
+      "teacher_adapted_task": "Murid menukar satu berkas puluh kepada sepuluh pembilang sa dan menerangkan mengapa nilai kekal.",
+      "criterion": "Tiga pertukaran dan penjelasan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 50,
+      "pdf_page": 61,
+      "title": "Tolak daripada nombor puluh",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Dulang biskut dan bentuk lazim 20 − 12.",
+      "teacher_adapted_task": "Murid menggunakan blok untuk menunjukkan 20 − 14 dan merekod pertukaran.",
+      "criterion": "Tiga daripada empat jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 51,
+      "pdf_page": 62,
+      "title": "Tolak daripada 30",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Epal serta model pertukaran puluh-sa.",
+      "teacher_adapted_task": "Murid menyelesaikan empat pengiraan daripada 30 dengan pengumpulan semula.",
+      "criterion": "Tiga daripada empat jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 52,
+      "pdf_page": 63,
+      "title": "Tolak dengan pengumpulan semula",
+      "standards": [
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Kotak gula-gula dan bentuk lazim.",
+      "teacher_adapted_task": "Murid mengira 23 − 8 melalui pertukaran satu puluh kepada sepuluh sa dan menyemak baki.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 53,
+      "pdf_page": 64,
+      "title": "Masalah tolak: baki",
+      "standards": [
+        {
+          "code": "2.2.3",
+          "text": "Menyelesaikan masalah operasi tolak dalam lingkungan 30.",
+          "dk_pdf_page": 73
+        }
+      ],
+      "textbook_visual_evidence": "Kukus pau sebelum dan selepas diambil; garis nombor.",
+      "teacher_adapted_task": "Murid melukis situasi makanan simulasi, menulis ayat tolak dan jawapan lengkap.",
+      "criterion": "Tiga daripada empat masalah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 54,
+      "pdf_page": 65,
+      "title": "Masalah tolak: bahagian yang belum diketahui",
+      "standards": [
+        {
+          "code": "2.2.3",
+          "text": "Menyelesaikan masalah operasi tolak dalam lingkungan 30.",
+          "dk_pdf_page": 73
+        }
+      ],
+      "textbook_visual_evidence": "Manik dua warna dan model bar.",
+      "teacher_adapted_task": "Murid menentukan bilangan bahagian kedua apabila jumlah dan bahagian pertama diberi.",
+      "criterion": "Tiga daripada empat model dan jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 55,
+      "pdf_page": 66,
+      "title": "Masalah tolak: kurang daripada",
+      "standards": [
+        {
+          "code": "2.2.3",
+          "text": "Menyelesaikan masalah operasi tolak dalam lingkungan 30.",
+          "dk_pdf_page": 73
+        }
+      ],
+      "textbook_visual_evidence": "Perbandingan kuantiti buah manggis dengan model bar.",
+      "teacher_adapted_task": "Murid mengenal kuantiti rujukan dan beza dalam situasi baharu, melengkapkan model bar serta jawapan.",
+      "criterion": "Tiga daripada empat penyelesaian tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 2,
+      "printed_page": 56,
+      "pdf_page": 67,
+      "title": "Pengukuhan tambah dan tolak",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menambah dua nombor dan hasil tambah hingga 30.",
+          "dk_pdf_page": 55
+        },
+        {
+          "code": "2.2.2",
+          "text": "Menolak dua nombor dalam lingkungan 30.",
+          "dk_pdf_page": 67
+        }
+      ],
+      "textbook_visual_evidence": "Permainan laluan dengan operasi tambah dan tolak berturutan.",
+      "teacher_adapted_task": "Murid bergerak token atas laluan rekaan guru, mengira setiap langkah hingga 30 dan menyemak catatan bersama rakan.",
+      "criterion": "Sekurang-kurangnya lapan daripada sepuluh hasil perantaraan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "PDF p43 advertisement, not printed page 33; printed 33–56 correspond to PDF 44–67. All actual teaching pages reviewed. Original teacher tasks, no final lesson allocation."
+}
