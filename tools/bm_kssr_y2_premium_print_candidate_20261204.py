@@ -208,6 +208,8 @@ def early_records():
     batches=(
         ("audits/bm_kssr_y2_early_gap_premium_batch01_20261204.json","15cb37c7eb4b69a9b842231ebe08e44d5a36156f"),
         ("audits/bm_kssr_y2_early_gap_premium_batch02_20261204.json","3447d5d01a746b2ed25466aa67bb4df0a85fe2a8"),
+        ("audits/bm_kssr_y2_matched_early_premium_batch01_20261204.json","998193bce2df9255cf1ed41fdb97e0d1106f5d15"),
+        ("audits/bm_kssr_y2_matched_early_premium_batch02_20261204.json","d86119eb6fcfefe2c2a5eb645cc7db1936c81ee5"),
     )
     result={}
     for path,blob in batches:
@@ -219,7 +221,7 @@ def early_records():
             if len(r["activities"])!=3 or any(len(a["steps"])!=3 for a in r["activities"]):raise ValueError("Activity coverage")
             if not all(r.get(k) for k in ("objective","criteria","induction","closure","emk","pak21","bbm","sk","sp","hold_reason","source_blob")):raise ValueError("Incomplete record")
             result[n]=r
-    if set(result)!={5,10,14,15,16,17,18,19,20,21,22,23,38,39,40,41,42,43,44,45,46,47}:raise ValueError("Early coverage mismatch")
+    if set(result)!=set(range(1,48)):raise ValueError("Early coverage mismatch")
     return result
 
 def render_numbers():
@@ -284,7 +286,7 @@ def draft_word(n):
     sec.top_margin=Cm(1.2);sec.bottom_margin=Cm(1.15)
     sec.footer_distance=Cm(.45)
     ft=sec.footer.paragraphs[0];ft.alignment=1
-    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,80,103,107,112,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS or n in (17,22,43,44) else "")+(" | Padanan akhir belum diluluskan" if n in last_six_overlay() or n in early_records() else ""));run.font.size=Pt(8)
+    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,80,103,107,112,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS or n in (2,7,13,17,22,34,35,36,43,44) else "")+(" | Padanan akhir belum diluluskan" if n in last_six_overlay() or n in early_records() else ""));run.font.size=Pt(8)
     normal=d.styles["Normal"];normal.font.name="Arial";normal.font.size=Pt(9)
     normal.paragraph_format.space_after=Pt(0)
     title=d.add_paragraph();title.alignment=1;title.paragraph_format.space_after=Pt(8)
