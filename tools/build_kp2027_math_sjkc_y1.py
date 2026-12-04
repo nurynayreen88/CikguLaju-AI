@@ -17,13 +17,13 @@ from docx.shared import Mm, Pt, RGBColor
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/"audits/kp2027_math_sjkc_y1_structured_20261204.json"
-LOCK="f986d9c0bfd04e6a81230d42a94f45156554eb8d"
+LOCK="d81df258e6d365ef31ddff7966a6b8d1e27e513b"
 PREFIX="CIKGULAJU_KP2027_MATH_SJKC_T1"
 ACCENT="244B76"
 LIGHT="E5EFFA"
 
 DK_CONTENT={
-    "1.1":"1.1 Nombor bulat hingga 100",
+    "1.1":"1.1 Nilai Nombor",
     "1.2":"1.2 Ikatan nombor",
     "2.1":"2.1 Tambah hingga 30",
     "2.2":"2.2 Tolak dalam lingkungan 30",
