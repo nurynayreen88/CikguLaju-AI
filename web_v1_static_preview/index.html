@@ -2206,10 +2206,7 @@ function kp2027UnitDisplayLabel(code,value,sp){
   const n=order.indexOf(name)+1;
   if(n)return "Unit "+n+": "+name;
  }
- if(code==="BM_SK_KP2027"){
-  const n=["Mendengar","Bertutur","Membaca","Menulis"].indexOf(name)+1;
-  if(n)return "Unit "+n+": "+name;
- }
+
  if(first&&["MATH_KP2027","PJ_KP2027"].includes(code))return "Unit "+first[1]+": "+name;
  if(first&&["ENGLISH_SK_KP2027","MORAL_KP2027","ARABIC_KP2027","PI_KP2027"].includes(code))
   return "Kandungan "+first[1]+"."+first[2]+": "+name;
@@ -2217,6 +2214,11 @@ function kp2027UnitDisplayLabel(code,value,sp){
 }
 function kp2027DisplayUnits(){
  const entries=kp2027CurrentEntries();
+ // BM RPT interleaves four skills; it has no numbered thematic unit.
+ if(subject.value==="BM_SK_KP2027"){
+  resetSelect(unit,"Pilih Unit / Kandungan");showStep(unit,false);
+  kp2027DisplayPdps();return;
+ }
  const units=[...new Set(entries.map(e=>e.unit))];
  fillSelect(unit,units.map(v=>({value:v,label:kp2027UnitDisplayLabel(subject.value,v,entries.find(e=>e.unit===v)?.sp)})),"Pilih Unit / Kandungan");
  showStep(unit,true);
@@ -2232,13 +2234,15 @@ function kp2027DisplayUnits(){
  updateSelectionHelp(units.length?(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"Pilih RPH sumber berdasarkan tajuk dan SP. Nombor RPH belum diselaraskan dengan turutan PdP RPT.":"Pilih Unit / Kandungan terlebih dahulu, kemudian PdP."):"Tiada PdP yang diluluskan untuk pilihan ini.");
 }
 function kp2027DisplayPdps(){
- const entries=kp2027CurrentEntries().filter(e=>e.unit===unit.value);
+ const bm=subject.value==="BM_SK_KP2027";
+ const entries=kp2027CurrentEntries().filter(e=>bm||e.unit===unit.value).sort((a,b)=>a.no-b.no);
  fillSelect(lesson,entries.map(e=>({value:String(e.no),
-   label:(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(e.no).padStart(3,"0")+" — "+e.tajuk+" • SP "+e.sp})),"Pilih PdP");
- showStep(lesson,!!unit.value);
+   label:(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(e.no).padStart(3,"0")+" — "+e.tajuk+" • SP "+e.sp+(bm?" • "+e.unit:"")})),"Pilih PdP");
+ showStep(lesson,bm||!!unit.value);
+ document.getElementById("lesson-label").textContent=bm?"Pilih PdP (ikut RPT)":"Pilih PdP";
  resetMaterials();resetRphPreview();
- catalogStatus.textContent=entries.length+" PdP disahkan untuk "+unit.value+".";
- updateSelectionHelp(entries.length?"Pilih PdP berdasarkan tajuk dan SP, kemudian lengkapkan Maklumat RPH.":"Pilih Unit / Kandungan untuk melihat PdP.");
+ catalogStatus.textContent=bm?entries.length+" PdP mengikut turutan RPT Bahasa Melayu.":entries.length+" PdP disahkan untuk "+unit.value+".";
+ updateSelectionHelp(entries.length?(bm?"Pilih PdP mengikut nombor, tajuk dan kemahiran.":"Pilih PdP berdasarkan tajuk dan SP, kemudian lengkapkan Maklumat RPH."):(bm?"Tiada PdP yang tersedia.":"Pilih Unit / Kandungan untuk melihat PdP."));
 }
 
 const kp2027ScienceNotice="Komponen Sains Tahun 1 KP2027 berada dalam Alam dan Manusia.";
@@ -2836,7 +2840,7 @@ async function kp2027DownloadVariant(format,variant){
  const code=subject.value,route=kp2027PilotRoutes[code],value=Number(lesson.value);
  if(kp2027PilotBusy||curriculum.value!=="kp2027"||year.value!=="1"||!route||
     !["word","pdf"].includes(format)||!lesson.value||!kp2027CurrentLessons().includes(value)||
-    !kp2027CurrentEntries().some(e=>e.no===value&&e.unit===unit.value))return;
+    !kp2027CurrentEntries().some(e=>e.no===value&&(subject.value==="BM_SK_KP2027"||e.unit===unit.value)))return;
  const revision=kp2027PilotEpoch,group=kp2027PilotGroup.value;
  const status=document.getElementById("materials-status");
  let teacherPayload;
@@ -2906,12 +2910,12 @@ lesson.addEventListener("change",()=>{
  if(curriculum.value==="kp2027"){
   const ready=!!lesson.value&&kp2027CurrentLessons().includes(Number(lesson.value))&&!kp2027PilotBusy;
   kp2027PilotActions.hidden=true;
-  if(ready&&kp2027CurrentEntries().some(e=>e.no===Number(lesson.value)&&e.unit===unit.value)){
+  if(ready&&kp2027CurrentEntries().some(e=>e.no===Number(lesson.value)&&(subject.value==="BM_SK_KP2027"||e.unit===unit.value))){
    document.getElementById("show-materials").hidden=false;
    syncRphMaterialsAccess();
    updateSelectionHelp("PdP dipilih. Isi kelas, tarikh, masa dan bilangan murid jika perlu, kemudian tekan Jana Bahan.");
    const selectedEntry=kp2027CurrentEntries().find(e=>e.no===Number(lesson.value));
-   catalogStatus.textContent=(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(selectedEntry.no).padStart(3,"0")+" — "+selectedEntry.tajuk+" • SP "+selectedEntry.sp;
+   catalogStatus.textContent=(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(selectedEntry.no).padStart(3,"0")+" — "+selectedEntry.tajuk+" • SP "+selectedEntry.sp+(subject.value==="BM_SK_KP2027"?" • "+selectedEntry.unit:"");
   }
   return;
  }
