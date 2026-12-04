@@ -15,6 +15,8 @@ class TestPilotNavigation(unittest.TestCase):
         self.assertIn('value:"ALAM_KP2027"', selector)
         self.assertIn('showStep(subject,true)', selector)
         self.assertNotIn('akan datang.', selector)
+        self.assertIn('RPH KP2027 V1 • Tahun 1', selector)
+        self.assertIn('PdP dipaparkan mengikut status semakan', selector)
 
     def test_subject_stays_on_same_page_with_private_lessons_and_download(self):
         start = PAGE.index('subject.addEventListener("change",async()=>{')
