@@ -45,7 +45,7 @@ def inventory():
     if data["ready"] is not False or len(data["records"]) != 8 or extra["ready"] is not False or len(extra["records"]) != 12:
         raise ValueError("Candidate source changed")
     sources = [
-        read_locked("kp2027_english_sk_y1_rph_batch03_20261202.json", "a518f145117e0b945821863b2439e6c927062cb8"),
+        read_locked("kp2027_english_sk_y1_rph_batch03_20261202.json", "08a12657a2b52b30d96a56e7041dfd442412efde"),
         read_locked("kp2027_english_sk_y1_rph_batch04_20261202.json", "be589562471d71788273b34e4fb48050e0f96b8f"),
         read_locked("kp2027_english_sk_y1_rph_batch05_20261202.json", "1c6804ee1d68ffc5b75d56b4b13a54ea877c87cd"),
         read_locked("kp2027_english_sk_y1_rph_batch06_20261202.json", "b3f438075f0a517e4b54f10faffa1188a530c6bc"),
