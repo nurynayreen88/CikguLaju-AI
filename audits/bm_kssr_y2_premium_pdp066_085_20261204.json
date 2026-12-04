@@ -1,0 +1,511 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Draft based on previously source-reviewed staging markdown; full DSKP, BA, current RPT identity and print QA pending. Explicit PKJR and audio holds retained.",
+  "held": [
+    {
+      "pdp": 66,
+      "source_blob": "4ce5bb410e5f399a52667960baa3dd9971fbacd3",
+      "reason": "Pengukuhan 065 belum disahkan"
+    },
+    {
+      "pdp": 68,
+      "source_blob": "bd67d209708f74160ba621a3d3d362ed91fd55ce",
+      "reason": "Pengukuhan 067 belum disahkan"
+    },
+    {
+      "pdp": 70,
+      "source_blob": "50febe53a8313527d681b20ac024faeaa0585015",
+      "reason": "Pengukuhan 063 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 71,
+      "source_blob": "993a3fc941d1ffbf644a6a96429bc1c59f66b0a8",
+      "reason": "Konflik halaman dan SP dalam audit lama"
+    },
+    {
+      "pdp": 77,
+      "source_blob": "8731ec65d6285d57d37d41e9d484f23c78ad9f41",
+      "reason": "Pengukuhan 072 belum disahkan"
+    },
+    {
+      "pdp": 78,
+      "source_blob": "54971f5f9c91440271de513261fc3fe66296d2cf",
+      "reason": "Pengukuhan 073 belum disahkan"
+    },
+    {
+      "pdp": 79,
+      "source_blob": "0f54ae2be7f79525eac7df6985756799696826fa",
+      "reason": "Pengukuhan 074 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 80,
+      "source_blob": "39b0bc658d1f2eea4a2344c9e3be05c46341f357",
+      "reason": "Pengukuhan 075 dan melodi belum disahkan"
+    }
+  ],
+  "records": [
+    {
+      "pdp": 67,
+      "source_blob": "faed8c97ac89ade15b348464abeecfe68dd739b3",
+      "title": "Menjaga Kebersihan Almari Baju",
+      "sp": "5.1.4 (iii)",
+      "page": "59",
+      "unit": "Unit 9: Aktifkan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Melengkapkan lima kata arah mengikut kedudukan objek dengan tepat.",
+      "activities": [
+        {
+          "title": "Kenal pasti kedudukan",
+          "steps": [
+            "Guru membimbing bacaan petikan Yahya mengemas almari.",
+            "Murid menggariskan kata arah atas, bawah, belakang, dalam dan tepi.",
+            "Murid memadankan kata arah dengan kedudukan objek dalam gambar."
+          ]
+        },
+        {
+          "title": "Gunakan kata arah",
+          "steps": [
+            "Guru menunjukkan perbezaan kata arah dengan kata sendi nama di dan ke.",
+            "Murid melengkapkan lima ruang kosong berdasarkan gambar sumber.",
+            "Murid menerangkan satu pilihan kata arah dengan menunjukkan kedudukan objek."
+          ]
+        },
+        {
+          "title": "Semakan kata arah",
+          "steps": [
+            "Murid membaca lima jawapan kepada pasangan.",
+            "Pasangan menyemak padanan kata arah dengan kedudukan sebenar pada gambar.",
+            "Guru menilai lima jawapan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua objek dan kad atas serta bawah sebelum menambah kata arah lain.",
+      "extension": "Murid membina dua ayat baharu untuk menerangkan kedudukan pakaian di almari."
+    },
+    {
+      "pdp": 69,
+      "source_blob": "b0247da26f5da41f3bf13124ecacf42c3bb3fb7a",
+      "title": "Mari Ikut Arahan",
+      "sp": "5.1.4 (ii), (iii)",
+      "page": "60",
+      "unit": "Unit 9: Aktifkan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Mengelaskan tiga kata sendi nama dan tiga kata arah serta mengikuti arahan dengan selamat.",
+      "activities": [
+        {
+          "title": "Baca kad arahan",
+          "steps": [
+            "Guru membimbing murid membaca arahan ke belakang, di hadapan dan ke arah guru.",
+            "Murid menandakan kata sendi nama dan kata arah pada kad.",
+            "Murid menerangkan perbezaan fungsi enam perkataan yang dikenal pasti."
+          ]
+        },
+        {
+          "title": "Simulasi arahan selamat",
+          "steps": [
+            "Guru menunjukkan pergerakan mudah di ruang yang selamat.",
+            "Murid mengikuti enam arahan secara bergilir tanpa berebut.",
+            "Murid memadankan arahan dengan kata sendi nama dan kata arah yang digunakan."
+          ]
+        },
+        {
+          "title": "Kelaskan kata tugas",
+          "steps": [
+            "Murid mengisi dua lajur pengelasan dengan tiga contoh bagi setiap kategori.",
+            "Pasangan membaca semula kad dan menyemak pengelasan.",
+            "Guru menilai enam jawapan serta ketepatan murid mengikuti arahan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad bergambar dan arahan satu langkah dengan bimbingan.",
+      "extension": "Murid membina dua kad arahan sendiri yang mengandungi kata sendi nama dan kata arah."
+    },
+    {
+      "pdp": 72,
+      "source_blob": "4c588b8ca4629fc7f0b09e66e9c9a3215cac9ec4",
+      "title": "Menariknya Tarian Dabus",
+      "sp": "1.2.1",
+      "page": "64",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menerangkan tiga fakta tentang Tarian Dabus dengan bahasa santun.",
+      "activities": [
+        {
+          "title": "Kumpulkan fakta tarian",
+          "steps": [
+            "Guru membimbing murid meneliti gambar dan fakta Tarian Dabus.",
+            "Murid mengenal pasti tempat asal, alat muzik dan konteks persembahan berdasarkan bahan.",
+            "Murid menyusun tiga fakta dalam peta maklumat."
+          ]
+        },
+        {
+          "title": "Penerangan berpasangan",
+          "steps": [
+            "Guru memodelkan penerangan ringkas menggunakan ayat lengkap dan bahasa santun.",
+            "Murid bergilir menerangkan tiga fakta kepada pasangan.",
+            "Pasangan mengemukakan satu soalan dan murid menjawab berpandukan bahan."
+          ]
+        },
+        {
+          "title": "Perkongsian fakta budaya",
+          "steps": [
+            "Murid menerangkan tiga fakta kepada kumpulan kecil tanpa membaca semua ayat contoh.",
+            "Rakan menyemak maklumat yang dinyatakan dengan bahan asal.",
+            "Guru menilai ketepatan tiga fakta, sebutan dan kesantunan bertutur."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar dan tiga kata kunci untuk membina ayat penerangan secara berpandu.",
+      "extension": "Murid membina satu soalan tentang tarian dan menerangkan jawapan berdasarkan bahan."
+    },
+    {
+      "pdp": 73,
+      "source_blob": "9972fc584584c17a5ee2619b3c10c4d9d1b02319",
+      "title": "Nasi Ambeng",
+      "sp": "2.2.1 (vi)",
+      "page": "65",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menulis satu idea keseluruhan berdasarkan sekurang-kurangnya dua idea sampingan.",
+      "activities": [
+        {
+          "title": "Baca dialog makanan tradisional",
+          "steps": [
+            "Guru membimbing bacaan dialog Soo Mei dan ibu Hana.",
+            "Murid menggariskan maklumat asal usul, cara hidangan dan makan beramai-ramai.",
+            "Murid mencatat maklumat penting dalam peta tiga isi."
+          ]
+        },
+        {
+          "title": "Gabungkan maklumat bacaan",
+          "steps": [
+            "Guru menunjukkan cara menggabungkan isi utama dan sampingan menjadi rumusan.",
+            "Murid memilih dua atau lebih isi yang menerangkan keseluruhan dialog.",
+            "Murid menulis satu ayat idea keseluruhan tentang makanan tradisional dan kebersamaan."
+          ]
+        },
+        {
+          "title": "Semak rumusan keseluruhan",
+          "steps": [
+            "Murid membaca rumusan kepada pasangan dan menunjukkan bukti dalam dialog.",
+            "Pasangan menyemak bahawa rumusan merangkumi keseluruhan bahan, bukan satu contoh sahaja.",
+            "Guru menilai rumusan dan membimbing pembetulan berdasarkan isi petikan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan dua isi sampingan dan pilihan rumusan untuk dipadankan.",
+      "extension": "Murid menulis rumusan alternatif dengan perkataan sendiri dan menjelaskan dua bukti."
+    },
+    {
+      "pdp": 74,
+      "source_blob": "b5ccd0d4d5932c77c8874c2a56a38a4056497b02",
+      "title": "Sedapnya Amplang + PKJR",
+      "sp": "3.2.4 (i), (ii)",
+      "page": "66",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menulis lima perkataan dan tiga frasa imlak dengan sekurang-kurangnya enam daripada lapan unsur tepat.",
+      "activities": [
+        {
+          "title": "Kenali kosa kata amplang",
+          "steps": [
+            "Guru membimbing bacaan petikan bahan dan proses menyediakan amplang.",
+            "Murid mengenal pasti lima perkataan berkaitan proses serta menyebutnya dengan jelas.",
+            "Guru membimbing murid membaca tiga frasa yang dipilih daripada bahan."
+          ]
+        },
+        {
+          "title": "Imlak perkataan dan frasa",
+          "steps": [
+            "Guru menyembunyikan teks dan mengimlakkan lima perkataan satu demi satu.",
+            "Murid menulis perkataan yang didengar tanpa melihat teks.",
+            "Guru mengimlakkan tiga frasa berkaitan proses dan murid menulisnya."
+          ]
+        },
+        {
+          "title": "Semak ejaan imlak",
+          "steps": [
+            "Guru memaparkan semula teks selepas imlak selesai.",
+            "Murid menyemak lapan unsur serta membetulkan ejaan yang salah.",
+            "Guru merekod bilangan unsur tepat daripada lapan dan membimbing murid yang memerlukan ulangan."
+          ]
+        }
+      ],
+      "remedial": "Ulang imlak dua perkataan dan satu frasa secara berperingkat dengan bimbingan suku kata.",
+      "extension": "Murid menjalankan imlak berpasangan menggunakan perkataan dan frasa lain daripada petikan.",
+      "hold_reason": "PKJR belum disahkan; hanya komponen BM draf."
+    },
+    {
+      "pdp": 75,
+      "source_blob": "bd9aba9789ef0e7ff96da27ffb3074ad4d5b9b26",
+      "title": "Indahnya Budaya Sabah",
+      "sp": "4.2.2 (i)",
+      "page": "67",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyanyikan satu rangkap dengan sebutan dan intonasi sesuai serta aksi mengikut lirik; menyatakan dua mesej.",
+      "activities": [
+        {
+          "title": "Fahami mesej lirik",
+          "steps": [
+            "Guru membimbing bacaan seni kata daripada buku teks.",
+            "Murid mengenal pasti dua mesej berkaitan perpaduan dan warisan budaya.",
+            "Murid menyatakan maksud ungkapan dalam rangkap yang dipilih."
+          ]
+        },
+        {
+          "title": "Nyanyian dan aksi berpandu",
+          "steps": [
+            "Guru menggunakan melodi daripada bahan audio atau panduan lagu yang sah dan telah disahkan.",
+            "Murid berlatih menyanyikan satu rangkap dengan sebutan dan intonasi yang sesuai.",
+            "Murid memilih aksi mudah yang selaras dengan maksud lirik."
+          ]
+        },
+        {
+          "title": "Persembahan dan penilaian",
+          "steps": [
+            "Murid menyanyikan satu rangkap secara berkumpulan dengan aksi ringkas.",
+            "Murid menjelaskan dua mesej yang terkandung dalam rangkap.",
+            "Guru menilai sebutan, intonasi dan kesesuaian aksi berdasarkan persembahan."
+          ]
+        }
+      ],
+      "remedial": "Latih sebutan dan satu baris lagu menggunakan panduan melodi yang telah disahkan.",
+      "extension": "Murid menerangkan hubungan aksi dengan maksud lirik dan mempersembahkan rangkap lain apabila sumber sah tersedia.",
+      "hold_reason": "Melodi/audio sah perlu disahkan sebelum pelaksanaan nyanyian; tidak menggantikan SP dengan bacaan sahaja."
+    },
+    {
+      "pdp": 76,
+      "source_blob": "4f92092a21916f7a8da13752d098ca35e2afe62c",
+      "title": "Baju Kurung Kedah",
+      "sp": "5.1.4 (iv)",
+      "page": "68",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Melengkapkan tiga kata tanya dan membina dua soalan berkaitan bahan dengan tepat.",
+      "activities": [
+        {
+          "title": "Cari maklumat pakaian",
+          "steps": [
+            "Guru membimbing bacaan teks Baju Kurung Kedah.",
+            "Murid mengenal pasti nama pakaian, pemakai dan masa pemakaian berdasarkan teks.",
+            "Murid memadankan maklumat dengan kata tanya apa, siapa dan bila."
+          ]
+        },
+        {
+          "title": "Bina soalan berdasarkan bahan",
+          "steps": [
+            "Guru menunjukkan pembentukan soalan menggunakan kata tanya dan tanda soal.",
+            "Murid melengkapkan tiga kata tanya dalam ayat yang diberikan.",
+            "Murid membina dua soalan baharu yang boleh dijawab daripada teks."
+          ]
+        },
+        {
+          "title": "Semak kata tanya",
+          "steps": [
+            "Murid bertukar dua soalan dengan pasangan dan mencari jawapan dalam bahan.",
+            "Pasangan menyemak kesesuaian kata tanya serta tanda soal.",
+            "Guru menilai tiga jawapan dan dua soalan, kemudian membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Padankan tiga kad jawapan dengan kata tanya sebelum membina soalan.",
+      "extension": "Murid membina satu soalan tambahan menggunakan kata tanya yang sesuai dengan fakta lain."
+    },
+    {
+      "pdp": 81,
+      "source_blob": "c842271805f6e59bb03a55c68cedd7f2214255ae",
+      "title": "Uniknya Rumah Kutai",
+      "sp": "1.2.2",
+      "page": "69",
+      "unit": "Unit 11: Kesenian Dihargai",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menjelaskan tiga fakta tersurat dan dua maklumat tersirat yang munasabah secara lisan.",
+      "activities": [
+        {
+          "title": "Kenal pasti ciri Rumah Kutai",
+          "steps": [
+            "Guru membimbing murid meneliti gambar dan dialog tentang Rumah Kutai.",
+            "Murid mengenal pasti bahan binaan dan struktur yang dinyatakan dalam sumber.",
+            "Murid menyampaikan tiga fakta tersurat menggunakan ayat lengkap."
+          ]
+        },
+        {
+          "title": "Tafsir ciri binaan",
+          "steps": [
+            "Guru memodelkan jawapan mengapa dengan mengaitkan ciri binaan dan bukti sumber.",
+            "Murid berpasangan membincangkan dua inferens munasabah tentang bahan dan tiang rumah.",
+            "Murid menjelaskan dua inferens secara lisan sambil membezakan fakta dan andaian."
+          ]
+        },
+        {
+          "title": "Penerangan tersurat dan tersirat",
+          "steps": [
+            "Murid menerangkan tiga fakta dan dua inferens kepada kumpulan kecil.",
+            "Rakan meminta penjelasan bukti bagi satu inferens.",
+            "Guru menilai ketepatan fakta dan kemunasabahan inferens serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan jadual fakta dan inferens dengan satu contoh berpandu.",
+      "extension": "Murid mencadangkan satu lagi inferens yang munasabah dan menerangkan bukti yang digunakan."
+    },
+    {
+      "pdp": 82,
+      "source_blob": "fae0e25370a29359a5d0d2aee487a174722c8092",
+      "title": "Lompat Si Katak Lompat",
+      "sp": "2.3.1 (i)",
+      "page": "70",
+      "unit": "Unit 11: Kesenian Dihargai",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyatakan tiga nilai daripada seni kata dan menunjukkan bukti bagi setiap nilai.",
+      "activities": [
+        {
+          "title": "Baca seni kata",
+          "steps": [
+            "Guru membimbing bacaan seni kata yang dicetak tanpa bergantung pada audio.",
+            "Murid mengenal pasti peristiwa bangun awal, mengaji dan pergi belajar berdasarkan bahan.",
+            "Murid menggariskan ungkapan yang menunjukkan amalan baik."
+          ]
+        },
+        {
+          "title": "Padankan nilai dengan bukti",
+          "steps": [
+            "Guru menunjukkan cara menghubungkan satu ungkapan dengan nilai yang sesuai.",
+            "Murid memilih tiga nilai daripada seni kata dan mencari bukti rangkap.",
+            "Murid melengkapkan jadual tiga pasangan nilai dengan bukti."
+          ]
+        },
+        {
+          "title": "Terangkan nilai",
+          "steps": [
+            "Murid membaca tiga pasangan nilai dan bukti kepada pasangan.",
+            "Pasangan merujuk bahan untuk menyemak hubungan nilai dengan ungkapan.",
+            "Guru menilai tiga padanan dan membimbing murid membetulkan tafsiran."
+          ]
+        }
+      ],
+      "remedial": "Sediakan dua pilihan nilai dan satu ungkapan untuk dipadankan.",
+      "extension": "Murid memilih satu nilai daripada seni kata dan menerangkan contoh amalannya."
+    },
+    {
+      "pdp": 83,
+      "source_blob": "20c247b799a7aa74785391626ca54bff78d75047",
+      "title": "Tokoh Seni",
+      "sp": "3.2.4 (iii)",
+      "page": "71",
+      "unit": "Unit 11: Kesenian Dihargai",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menulis satu perenggan imlak dengan ejaan, huruf besar nama khas dan tanda baca yang tepat.",
+      "activities": [
+        {
+          "title": "Kenali istilah tokoh seni",
+          "steps": [
+            "Guru membimbing bacaan teks tokoh seni dan mengenal pasti nama khas.",
+            "Murid menyebut istilah dan nama khas daripada petikan dengan bimbingan.",
+            "Guru membacakan satu perenggan model sementara murid mendengar sebutan."
+          ]
+        },
+        {
+          "title": "Imlak satu perenggan",
+          "steps": [
+            "Guru menutup paparan teks dan mengimlakkan perenggan pilihan secara berperingkat.",
+            "Murid menulis ayat yang didengar menggunakan huruf besar dan tanda baca sesuai.",
+            "Guru membaca semula perenggan untuk membolehkan murid menyemak tulisan sendiri."
+          ]
+        },
+        {
+          "title": "Semak perenggan imlak",
+          "steps": [
+            "Guru memaparkan semula perenggan sumber selepas imlak selesai.",
+            "Murid menyemak ejaan, nama khas, huruf besar dan tanda baca dengan warna berbeza.",
+            "Guru menilai satu perenggan serta membimbing pembetulan kesalahan."
+          ]
+        }
+      ],
+      "remedial": "Imlakkan satu ayat pendek dan bimbing penggunaan huruf besar sebelum menambah ayat.",
+      "extension": "Murid mengimlakkan satu ayat lain daripada petikan kepada pasangan dan menyemak tanda baca."
+    },
+    {
+      "pdp": 84,
+      "source_blob": "9628aafea55080ee25b55122be19eb1c680bdffe",
+      "title": "Wah, Mudahnya!",
+      "sp": "5.1.4 (v)",
+      "page": "72–73",
+      "unit": "Unit 11: Kesenian Dihargai",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Melengkapkan lima kata perintah mengikut fungsi serta melafazkan dialog dengan santun.",
+      "activities": [
+        {
+          "title": "Kenali arahan membuat ketupat",
+          "steps": [
+            "Guru membimbing bacaan dialog membuat kelongsong ketupat palas bersama nenek.",
+            "Murid mengenal pasti kata perintah seperti sila, tolong, minta dan jangan.",
+            "Murid memadankan lima arahan dengan fungsi silaan, permintaan atau larangan."
+          ]
+        },
+        {
+          "title": "Lengkapkan dialog sopan",
+          "steps": [
+            "Guru menunjukkan penggunaan kata perintah mengikut tujuan ayat.",
+            "Murid melengkapkan lima ruang kosong dalam dialog berdasarkan konteks.",
+            "Murid berpasangan melakonkan dialog tanpa menjalankan kerja menggunakan alat tajam."
+          ]
+        },
+        {
+          "title": "Semak fungsi kata perintah",
+          "steps": [
+            "Murid membaca lima jawapan dan menerangkan satu fungsi kata perintah.",
+            "Pasangan menyemak pilihan berdasarkan konteks dialog.",
+            "Guru menilai lima jawapan serta kesantunan semasa lakonan."
+          ]
+        }
+      ],
+      "remedial": "Padankan kad arahan ringkas dengan dua pilihan kata perintah.",
+      "extension": "Murid membina dialog baharu menggunakan tiga jenis kata perintah yang berbeza."
+    },
+    {
+      "pdp": 85,
+      "source_blob": "a3f3af7f65f974ac7f56b1e9ca823a3b3de2474c",
+      "title": "Cantiknya Bidai",
+      "sp": "5.1.2 (i)",
+      "page": "74",
+      "unit": "Unit 11: Kesenian Dihargai",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Melengkapkan lima kata kerja aktif transitif bersama objek yang tepat.",
+      "activities": [
+        {
+          "title": "Kenal pasti kata kerja berobjek",
+          "steps": [
+            "Guru membimbing bacaan petikan proses membuat bidai.",
+            "Murid menggariskan kata kerja seperti menebang, membelah dan memasang dalam ayat sumber.",
+            "Murid mengenal pasti objek yang menerima tindakan setiap kata kerja."
+          ]
+        },
+        {
+          "title": "Lengkapkan ayat proses",
+          "steps": [
+            "Guru memodelkan ayat kata kerja aktif transitif bersama objek rotan atau bidai.",
+            "Murid melengkapkan lima ruang kosong menggunakan kata kerja yang sesuai.",
+            "Murid membina dua ayat tentang proses membuat bidai dengan objek yang jelas."
+          ]
+        },
+        {
+          "title": "Semak kata kerja dan objek",
+          "steps": [
+            "Murid membaca lima jawapan dan dua ayat kepada pasangan.",
+            "Pasangan menandakan objek dalam setiap ayat dan memeriksa kesesuaian tindakan.",
+            "Guru menilai lima padanan kata kerja dengan objek dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad kata kerja dan objek bergambar untuk membina ayat mudah.",
+      "extension": "Murid membina dua ayat transitif tentang kraf lain menggunakan objek yang sesuai."
+    }
+  ]
+}
