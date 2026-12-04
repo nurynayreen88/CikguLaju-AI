@@ -151,6 +151,16 @@ DETAIL={
 164:("Pada akhir PdP, murid dapat mengenal enam kata ganda dan membina empat ayat mengikut konteks kucing hilang.","Guru menunjukkan gambar kucing dan meminta murid menyebut satu perbuatan mencari haiwan peliharaan.","Murid menyebut satu kata ganda yang sah dan membina ayat berkaitan peristiwa.","Kasih sayang, prihatin","Pengelasan kata ganda; pembinaan ayat","Buku teks Jilid 2 m/s 80, kad kata ganda tambahan guru yang dilabel dan buku latihan."),
 87:("Pada akhir pembelajaran murid dapat menentukan tiga nilai beserta satu bukti peristiwa bagi setiap nilai.","Guru menunjukkan gambar dalam cerita asal usul Baling dan meminta murid menyatakan satu pemerhatian.","Murid menyatakan satu nilai serta bukti daripada cerita.","Kerajinan, kerjasama","Peta nilai dan bukti; perbincangan berpasangan","Buku teks Jilid 1 m/s 76, jadual peristiwa dan nilai."),
 111:("Pada akhir pembelajaran murid dapat mengelaskan empat jenis kata dan melengkapkan enam ruang kosong petikan.","Guru menunjukkan gambar sambutan kemerdekaan dalam bahan dan meminta murid menyebut satu tindakan.","Murid menyatakan satu contoh kata bagi kategori yang dipilih dan menerangkan penggunaannya.","Patriotisme, ketelitian","Pengelasan kata; semakan berpasangan","Buku teks Jilid 2 m/s 18, kad kata dan imbuhan, buku latihan."),
+58:("Pada akhir PdP, murid dapat menulis satu ayat idea utama dan empat butiran sokongan berdasarkan poster.","Guru menunjukkan semula poster pemakanan dan meminta murid membezakan tajuk dengan contoh makanan.","Murid menyatakan idea utama poster dan menunjukkan satu butiran sokongan.","Kesihatan, ketelitian","Peta pokok; semakan bukti","Buku teks Jilid 1 m/s 50, poster pemakanan dan kad maklumat."),
+59:("Pada akhir PdP, murid dapat menulis empat jawapan pemahaman lengkap dengan alasan yang relevan apabila diperlukan.","Guru mengimbas petikan tentang air dan meminta murid mengenal kehendak satu soalan.","Murid membaca satu jawapan lengkap dan menjelaskan alasan yang menyokongnya.","Kesihatan, tanggungjawab","Semakan rakan; penulisan jawapan","Buku teks Jilid 1 m/s 51, kad soalan tambahan guru, buku latihan."),
+60:("Pada akhir PdP, murid dapat melafazkan dua rangkap pantun dengan intonasi sesuai serta menerangkan dua nilai.","Guru mengimbas bentuk pantun empat kerat dan meminta murid mengenal pembayang.","Murid melafazkan satu baris pantun serta menyatakan satu nilai penjagaan kesihatan.","Disiplin, kebersihan","Persembahan berkumpulan; tafsiran nilai","Buku teks Jilid 1 m/s 52, kad pantun dan senarai semak lafaz."),
+66:("Pada akhir PdP, murid dapat membina empat ayat baharu menggunakan kata sendi nama dengan tepat.","Guru menunjukkan pelan bilik rekaan guru dan meminta murid menerangkan lokasi satu objek.","Murid membaca satu ayat baharu serta menunjukkan lokasi objek pada pelan.","Ketelitian, kebersihan","Simulasi arahan; semakan ayat","Buku teks Jilid 1 m/s 58, pelan bilik tambahan guru dan kad objek."),
+68:("Pada akhir PdP, murid dapat memberikan empat arahan lokasi menggunakan kata arah yang gramatis dan tepat.","Guru menunjukkan model almari dan mengubah kedudukan satu kad pakaian.","Murid menyebut satu arahan menggunakan kata arah dan menunjukkan kedudukan yang dimaksudkan.","Ketelitian, disiplin","Simulasi berpasangan; padanan kedudukan","Buku teks Jilid 1 m/s 59, model almari dan kad pakaian."),
+77:("Pada akhir PdP, murid dapat membentangkan empat fakta tambahan yang disokong bahan dengan bahasa santun.","Guru mengimbas gambar persembahan Tarian Dabus dan meminta murid menyebut satu fakta terdahulu.","Murid menyatakan satu fakta tambahan dan menunjukkan sumber yang menyokongnya.","Menghargai budaya, kesantunan","Peta maklumat; pembentangan","Buku teks Jilid 1 m/s 63–64, peta fakta dan gambar rujukan."),
+78:("Pada akhir PdP, murid dapat menyatakan satu idea utama, satu idea keseluruhan dan tiga isi sokongan daripada petikan.","Guru mengimbas gambar nasi ambeng dan meminta murid menyebut satu maklumat daripada bacaan.","Murid membaca rumusan keseluruhan dan mengaitkannya dengan satu isi sokongan.","Menghargai budaya, kerjasama","Rumusan; semakan bukti","Buku teks Jilid 1 m/s 65, kad isi dan jadual rumusan."),
+91:("Pada akhir PdP, murid dapat mengecam ujaran berbudi bahasa dan menyebut empat ayat sopan dengan tepat mengikut situasi.","Guru menunjukkan gambar situasi bertegur sapa dan memperdengarkan satu ujaran santun.","Murid menyebut satu ujaran sopan berdasarkan situasi pilihan.","Kesantunan, hormat-menghormati","Simulasi ujaran; komunikasi","Buku teks Jilid 1 m/s 75, gambar situasi dan senarai semak sebutan."),
+113:("Pada akhir PdP, murid dapat membina empat ayat menggunakan contoh kata dasar, kata tunggal, kata berimbuhan awalan dan akhiran mengikut konteks.","Guru mengimbas ilustrasi sambutan kemerdekaan dan memaparkan satu contoh kata berimbuhan.","Murid membaca satu ayat pengukuhan dan menerangkan bentuk kata yang digunakan.","Patriotisme, ketelitian","Padanan bentuk kata; semakan ayat","Buku teks Jilid 2 m/s 18, kad bentuk kata tambahan guru."),
+149:("Pada akhir PdP, murid dapat membina enam ayat mengikut urutan gambar dengan sekurang-kurangnya dua ayat majmuk.","Guru menunjukkan gambar kegiatan ternakan itik dan meminta murid menyusun satu urutan ringkas.","Murid membaca satu ayat majmuk daripada hasil penulisan dan menerangkan urutan kegiatan.","Kerajinan, ketelitian","Susunan gambar; gabungan klausa","Buku teks Jilid 2 m/s 62, kad urutan gambar dan rangka ayat."),
 }
 SKILLS={"1":"Mendengar dan Bertutur","2":"Membaca","3":"Menulis","4":"Seni Bahasa","5":"Tatabahasa"}
 def reflection_text(criteria):
@@ -173,6 +183,8 @@ def print_reference(n):
         ref["sp"]=fix["sp"]
     return ref
 
+FOLLOWUP_DRAFTS = (58,59,60,66,68,77,78,91,113,149)
+
 def draft_word(n):
     if n not in DETAIL:raise ValueError("Only reviewed draft metadata may be rendered")
     r=sources()[n]; ref=print_reference(n)
@@ -185,7 +197,7 @@ def draft_word(n):
     sec.top_margin=Cm(1.2);sec.bottom_margin=Cm(1.15)
     sec.footer_distance=Cm(.45)
     ft=sec.footer.paragraphs[0];ft.alignment=1
-    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,103,107,153,158) else ""));run.font.size=Pt(8)
+    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,103,107,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS else ""));run.font.size=Pt(8)
     normal=d.styles["Normal"];normal.font.name="Arial";normal.font.size=Pt(9)
     normal.paragraph_format.space_after=Pt(0)
     title=d.add_paragraph();title.alignment=1;title.paragraph_format.space_after=Pt(8)
