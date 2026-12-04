@@ -1,0 +1,18 @@
+name: Science five ordinary missing scope proposals QA
+on:
+  pull_request:
+    paths:
+      - 'staging/sains/ordinary_missing_sp_y2_y3_20261204.json'
+      - 'tools/check_science_missing_sp_ordinary_20261204.py'
+      - '.github/workflows/science-missing-sp-ordinary-20261204.yml'
+permissions:
+  contents: read
+jobs:
+  source-check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/check_science_missing_sp_ordinary_20261204.py
