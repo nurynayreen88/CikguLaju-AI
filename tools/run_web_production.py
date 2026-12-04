@@ -53,6 +53,9 @@ from web.admin_users_web import bp as admin_users_bp
 app.register_blueprint(admin_users_bp)
 from web.admin_rpt_review_export import bp as admin_rpt_review_bp
 app.register_blueprint(admin_rpt_review_bp)
+# Draft BM Year 2: closed by default, explicit verified admin access only.
+from web.bm_kssr_y2_admin_review_20261204 import create_blueprint as create_bm_y2_review
+app.register_blueprint(create_bm_y2_review())
 from web.matematik_sjkt_t2_review_web import bp as matematik_sjkt_t2_review_bp
 app.register_blueprint(matematik_sjkt_t2_review_bp)
 from web.web_feedback_routes import bp as web_feedback_bp

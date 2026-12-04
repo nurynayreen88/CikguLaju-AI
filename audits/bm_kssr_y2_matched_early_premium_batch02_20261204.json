@@ -1,0 +1,678 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "basis": "Original pinned staging blobs and directly inspected BT1 pp22–32. Correct PdP026 to word/phrase writing (not sentence target); PdP032/036 explicitly assess pembayang and maksud; PdP037 follows five actual adjective blanks. No automatic replacement.",
+  "records": [
+    {
+      "pdp": 24,
+      "source_blob": "091b58dcdb0ba81f5aef13189e0c68c950b59cef",
+      "title": "Kenali Rakan",
+      "theme": "Perpaduan",
+      "unit": "Unit 4: Sahabat Karib",
+      "page": 22,
+      "volume": 1,
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (i) — Mendengar, memahami, dan memberikan respons terhadap; soalan.",
+      "objective": "Pada akhir PdP, murid dapat menjawab tiga soalan lisan tentang rakan baik dengan respons tepat dan santun.",
+      "criteria": "Menjawab tiga soalan lisan tentang rakan baik dengan respons tepat dan santun.",
+      "induction": "Guru memperkenalkan aktiviti Kerusi Panas berdasarkan situasi buku teks.",
+      "activities": [
+        {
+          "title": "Dengar soalan",
+          "steps": [
+            "Guru mengemukakan tiga soalan tentang nama, sebab dan keistimewaan rakan.",
+            "Murid mendengar dan mengenal pasti maklumat yang diminta.",
+            "Guru memodelkan respons lengkap kepada satu soalan."
+          ]
+        },
+        {
+          "title": "Kerusi Panas",
+          "steps": [
+            "Murid bergilir sebagai penanya dan penjawab.",
+            "Murid memberikan tiga respons tentang rakan baik.",
+            "Pasangan menyemak kesesuaian respons dengan soalan."
+          ]
+        },
+        {
+          "title": "Semak respons",
+          "steps": [
+            "Guru mengemukakan tiga soalan dalam urutan berbeza.",
+            "Murid menjawab secara individu dengan bahasa santun.",
+            "Guru merekod ketepatan respons dan memberi bimbingan."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu sifat baik rakan.",
+      "emk": "Hormat-menghormati, kesantunan",
+      "pak21": "Kerusi Panas; komunikasi",
+      "bbm": "BT1 m/s 22, Kad soalan dan senarai semak.",
+      "remedial": "Gunakan satu soalan dan rangka jawapan mudah.",
+      "extension": "Jawab dua soalan baharu tentang rakan.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 25,
+      "source_blob": "de895b2e9f68b1ec611554fe2faa95e4c1414d06",
+      "title": "Kawan Baikku",
+      "theme": "Perpaduan",
+      "unit": "Unit 4: Sahabat Karib",
+      "page": 23,
+      "volume": 1,
+      "sk": "2.1 Asas membaca dan memahami",
+      "sp": "2.1.2 (iii), (iv) — Membaca dan memahami; perenggan; petikan.",
+      "objective": "Pada akhir PdP, murid dapat membaca perenggan dan petikan serta menjawab dua soalan pemahaman dan mengenal pasti tiga sifat Rahisin.",
+      "criteria": "Membaca perenggan dan petikan serta menjawab dua soalan pemahaman dan mengenal pasti tiga sifat Rahisin.",
+      "induction": "Guru meminta murid berkongsi satu ciri rakan baik.",
+      "activities": [
+        {
+          "title": "Baca perenggan",
+          "steps": [
+            "Guru membimbing bacaan petikan Rahisin dan Yahya.",
+            "Murid membaca setiap perenggan dan mencari maklumat watak.",
+            "Murid menandakan ayat yang menggambarkan sifat Rahisin."
+          ]
+        },
+        {
+          "title": "Fahami petikan",
+          "steps": [
+            "Murid membaca semula petikan secara berpasangan.",
+            "Murid menjawab dua soalan asal buku teks.",
+            "Murid menyenaraikan tiga sifat Rahisin berdasarkan bukti."
+          ]
+        },
+        {
+          "title": "Semak kefahaman",
+          "steps": [
+            "Murid menunjukkan ayat bukti bagi jawapan.",
+            "Guru menyemak dua jawapan dan tiga sifat.",
+            "Murid membaca semula bahagian yang belum difahami."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu sifat Rahisin dan contoh tindakannya.",
+      "emk": "Hormat-menghormati, prihatin",
+      "pak21": "Bacaan pasangan; peta sifat",
+      "bbm": "BT1 m/s 23, Petikan dan jadual sifat.",
+      "remedial": "Baca satu perenggan dengan kata kunci ditandakan.",
+      "extension": "Jelaskan satu sifat tambahan berdasarkan petikan.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 26,
+      "source_blob": "2d9fec94be44abe23d8ced70e2cbba36336b7585",
+      "title": "Bantu – membantu",
+      "theme": "Perpaduan",
+      "unit": "Unit 4: Sahabat Karib",
+      "page": 24,
+      "volume": 1,
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.1 (i), (ii) — Membina dan menulis; perkataan; frasa.",
+      "objective": "Pada akhir PdP, murid dapat membina dan menulis dua perkataan dan dua frasa yang sesuai untuk melengkapkan empat ruang dalam bahan.",
+      "criteria": "Membina dan menulis dua perkataan dan dua frasa yang sesuai untuk melengkapkan empat ruang dalam bahan.",
+      "induction": "Guru memaparkan situasi tugas bilik darjah dan bertanya tentang kerjasama.",
+      "activities": [
+        {
+          "title": "Bina perkataan",
+          "steps": [
+            "Murid meneliti gambar serta suku kata dalam buku teks.",
+            "Guru membimbing pembentukan perkataan tugas dan tulis.",
+            "Murid menulis kedua-dua perkataan dengan ejaan tepat."
+          ]
+        },
+        {
+          "title": "Bina frasa",
+          "steps": [
+            "Murid meneliti tindakan membuang sampah dan mengumpul buku.",
+            "Guru membimbing penyusunan perkataan menjadi dua frasa sesuai.",
+            "Murid menulis dua frasa untuk melengkapkan bahan."
+          ]
+        },
+        {
+          "title": "Semak empat ruang",
+          "steps": [
+            "Murid membaca perkataan dan frasa yang ditulis.",
+            "Pasangan memeriksa padanan dengan konteks gambar.",
+            "Guru menilai dua perkataan serta dua frasa dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu frasa tentang tugas kelas.",
+      "emk": "Kerjasama, tanggungjawab",
+      "pak21": "Susun suku kata; semakan pasangan",
+      "bbm": "BT1 m/s 24, Kad suku kata dan gambar tugas.",
+      "remedial": "Padankan satu perkataan dan satu frasa dengan gambar.",
+      "extension": "Bina dua frasa baharu tentang kerja kelas.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 27,
+      "source_blob": "8db97667356d38a04530d22aa7b7a0c35d69009b",
+      "title": "Berbakti Kepada Kawan",
+      "theme": "Perpaduan",
+      "unit": "Unit 4: Sahabat Karib",
+      "page": 25,
+      "volume": 1,
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.1.1 (iii) — Bercerita, dan menuturkan dialog yang mengandungi gaya bahasa yang indah; perumpamaan.",
+      "objective": "Pada akhir PdP, murid dapat menerangkan maksud tiga perumpamaan dan menuturkan cerita atau dialog menggunakan ketiga-tiganya dengan sesuai.",
+      "criteria": "Menerangkan maksud tiga perumpamaan dan menuturkan cerita atau dialog menggunakan ketiga-tiganya dengan sesuai.",
+      "induction": "Guru mengaitkan situasi membantu rakan dengan perumpamaan.",
+      "activities": [
+        {
+          "title": "Fahami perumpamaan",
+          "steps": [
+            "Murid membaca cerita Yahya dan Yong Han.",
+            "Guru membimbing maksud bagai isi dengan kuku, seperti aur dengan tebing dan kacang lupakan kulit.",
+            "Murid memadankan tiga ungkapan dengan maksudnya."
+          ]
+        },
+        {
+          "title": "Tutur cerita dan dialog",
+          "steps": [
+            "Guru memodelkan ungkapan dalam naratif dan perbualan.",
+            "Murid berlatih menceritakan pertolongan Yahya serta dialog ringkas.",
+            "Murid menggunakan ketiga-tiga perumpamaan dengan konteks sesuai."
+          ]
+        },
+        {
+          "title": "Semak persembahan",
+          "steps": [
+            "Murid mempersembahkan cerita dan dialog secara bergilir.",
+            "Guru menilai sebutan dan kesesuaian tiga ungkapan.",
+            "Murid menerangkan maksud ungkapan dan membetulkan kesilapan."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu perumpamaan yang menggambarkan kerjasama.",
+      "emk": "Baik hati, menghargai jasa",
+      "pak21": "Lakonan; padanan maksud",
+      "bbm": "BT1 m/s 25, Kad perumpamaan dan petikan.",
+      "remedial": "Padankan dua ungkapan dengan maksud dan dialog berpandu.",
+      "extension": "Tuturkan cerita baharu menggunakan perumpamaan sesuai.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 28,
+      "source_blob": "29bd9709293b20b6c047c73356249ab7c1a944f5",
+      "title": "Rakanku Tanggungjawabku",
+      "theme": "Perpaduan",
+      "unit": "Unit 4: Sahabat Karib",
+      "page": 26,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.2 (i) — Memahami, mengenal pasti dan menggunakan kata kerja mengikut konteks; kata kerja aktif transitif.",
+      "objective": "Pada akhir PdP, murid dapat membina empat frasa kata kerja aktif transitif dengan objek dan dua ayat lengkap.",
+      "criteria": "Membina empat frasa kata kerja aktif transitif dengan objek dan dua ayat lengkap.",
+      "induction": "Guru memaparkan situasi Yahya terlupa membawa wang.",
+      "activities": [
+        {
+          "title": "Kenali kata kerja transitif",
+          "steps": [
+            "Murid membaca situasi Yahya dan contoh dalam buku teks.",
+            "Guru menerangkan keperluan objek selepas kata kerja aktif transitif.",
+            "Murid melengkapkan dua frasa berdasarkan petunjuk mengumpulkan dan memberikan."
+          ]
+        },
+        {
+          "title": "Bina frasa dan ayat",
+          "steps": [
+            "Guru menyediakan dua gambar tindakan tambahan sebagai bahan guru.",
+            "Murid membina dua lagi frasa yang mempunyai objek.",
+            "Murid menulis dua ayat lengkap menggunakan frasa pilihan."
+          ]
+        },
+        {
+          "title": "Semak objek",
+          "steps": [
+            "Murid menunjukkan empat frasa dan dua ayat.",
+            "Pasangan menyemak kehadiran objek dalam setiap frasa.",
+            "Guru menilai ketepatan kata kerja dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu frasa kerja transitif yang mempunyai objek.",
+      "emk": "Prihatin, baik hati",
+      "pak21": "Padanan kata dan objek; semakan pasangan",
+      "bbm": "BT1 m/s 26, Kad gambar bantuan dan buku latihan.",
+      "remedial": "Gunakan dua kata kerja dengan pilihan objek.",
+      "extension": "Bina dua ayat transitif tentang bantuan lain.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 29,
+      "source_blob": "e094a48be253a43fb025107dd81273f6dc553d02",
+      "title": "Bantu Jiran",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 27,
+      "volume": 1,
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (ii) — Mendengar, memahami, dan memberikan respons terhadap; suruhan.",
+      "objective": "Pada akhir PdP, murid dapat memberikan tiga respons lisan yang sesuai dan sopan terhadap suruhan berdasarkan dialog.",
+      "criteria": "Memberikan tiga respons lisan yang sesuai dan sopan terhadap suruhan berdasarkan dialog.",
+      "induction": "Guru menunjukkan situasi membantu jiran sebelum hujan.",
+      "activities": [
+        {
+          "title": "Dengar suruhan",
+          "steps": [
+            "Guru membacakan dialog mengalihkan ampaian dan menyimpan pakaian.",
+            "Murid mengenal tindakan yang diminta dalam tiga suruhan.",
+            "Guru mengulang suruhan supaya murid memahami butiran."
+          ]
+        },
+        {
+          "title": "Simulasi bantuan jiran",
+          "steps": [
+            "Guru memodelkan cara menjawab satu suruhan secara sopan.",
+            "Murid bergilir melakonkan watak dalam dialog.",
+            "Murid memberi tiga respons yang menepati tindakan diminta."
+          ]
+        },
+        {
+          "title": "Respons individu",
+          "steps": [
+            "Guru menyampaikan tiga suruhan dalam urutan berbeza.",
+            "Murid menjawab tanpa membaca skrip.",
+            "Guru menilai ketepatan tindakan dan kesantunan respons."
+          ]
+        }
+      ],
+      "closure": "Murid mengulang satu respons sopan terhadap suruhan.",
+      "emk": "Semangat bermasyarakat, tolong-menolong",
+      "pak21": "Simulasi; komunikasi",
+      "bbm": "BT1 m/s 27, Kad watak dan gambar.",
+      "remedial": "Jawab satu suruhan pendek dengan bantuan gambar.",
+      "extension": "Respons kepada dua suruhan tambahan guru.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 30,
+      "source_blob": "f0b63101f0792a0b888aeafcdc2b8bf17379e398",
+      "title": "Majlis Pengikat Kemesraan",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 28,
+      "volume": 1,
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (i) — Membaca, memahami dan mengenal pasti; kosa kata.",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti empat kosa kata daripada petikan dan menjelaskan dua maksud mengikut konteks.",
+      "criteria": "Mengenal pasti empat kosa kata daripada petikan dan menjelaskan dua maksud mengikut konteks.",
+      "induction": "Guru menunjukkan gambar jamuan kejiranan dan meminta murid menamakan makanan.",
+      "activities": [
+        {
+          "title": "Baca petikan",
+          "steps": [
+            "Murid membaca cerita jamuan Puan Jeya.",
+            "Guru membimbing pengecaman kosa kata juadah, menara gading, bergotong-royong dan terharu.",
+            "Murid menggariskan empat kosa kata dalam petikan."
+          ]
+        },
+        {
+          "title": "Tafsir makna",
+          "steps": [
+            "Guru menunjukkan cara menggunakan petunjuk ayat dan konteks.",
+            "Murid memilih maksud sesuai bagi dua kosa kata.",
+            "Murid menunjukkan bukti ayat yang membantu pemahaman."
+          ]
+        },
+        {
+          "title": "Semak makna",
+          "steps": [
+            "Murid menyenaraikan empat kosa kata.",
+            "Guru menilai dua penjelasan maksud berdasarkan petikan.",
+            "Murid membetulkan maksud yang tidak sepadan dengan konteks."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu kosa kata dan maksudnya.",
+      "emk": "Kerjasama, perpaduan",
+      "pak21": "Bacaan imbasan; padanan makna",
+      "bbm": "BT1 m/s 28, Petikan dan kad kosa kata.",
+      "remedial": "Pilih maksud satu perkataan daripada dua pilihan.",
+      "extension": "Jelaskan dua kosa kata tambahan daripada petikan.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 31,
+      "source_blob": "cf77c4861c33933ca782fcd289c27ae1f09316b8",
+      "title": "Orang Berbudi, Kita Berbahasa",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 29,
+      "volume": 1,
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.1 (iii) — Membina dan menulis; ayat.",
+      "objective": "Pada akhir PdP, murid dapat membina dan menulis empat ayat lengkap berdasarkan urutan gambar bersiri.",
+      "criteria": "Membina dan menulis empat ayat lengkap berdasarkan urutan gambar bersiri.",
+      "induction": "Guru menunjukkan gambar Sang Kura-kura dan Sang Landak.",
+      "activities": [
+        {
+          "title": "Susun gambar",
+          "steps": [
+            "Murid meneliti lapan gambar bersiri dalam buku teks.",
+            "Guru membimbing murid memahami watak serta tindakan.",
+            "Murid menyatakan urutan peristiwa berdasarkan gambar."
+          ]
+        },
+        {
+          "title": "Bina ayat",
+          "steps": [
+            "Guru memodelkan satu ayat yang mempunyai pelaku dan tindakan.",
+            "Murid melengkapkan ayat berpandukan gambar yang mempunyai ruang kosong.",
+            "Murid memilih empat ayat hasil kerja untuk disemak."
+          ]
+        },
+        {
+          "title": "Semak penulisan",
+          "steps": [
+            "Murid membaca empat ayat mengikut urutan.",
+            "Pasangan menyemak pelaku, tindakan dan tanda baca.",
+            "Guru menilai ketepatan empat ayat berdasarkan gambar."
+          ]
+        }
+      ],
+      "closure": "Murid membaca satu ayat tentang tindakan membantu jiran.",
+      "emk": "Bertimbang rasa, prihatin",
+      "pak21": "Urutan gambar; semakan pasangan",
+      "bbm": "BT1 m/s 29, Gambar bersiri dan buku latihan.",
+      "remedial": "Gunakan rangka pelaku dan tindakan bagi dua gambar.",
+      "extension": "Bina dua ayat tambahan daripada gambar susulan guru.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 32,
+      "source_blob": "8eb9fbf15605180857030dc9b51132302d502434",
+      "title": "Seia Sekata",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 30,
+      "volume": 1,
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.1 (i) — Melafazkan dan mengenal pasti ciri-ciri pantun; pembayang maksud dan maksud.",
+      "objective": "Pada akhir PdP, murid dapat melafazkan dua rangkap pantun dengan intonasi sesuai serta mengenal pasti pembayang maksud dan maksud bagi kedua-duanya.",
+      "criteria": "Melafazkan dua rangkap pantun dengan intonasi sesuai serta mengenal pasti pembayang maksud dan maksud bagi kedua-duanya.",
+      "induction": "Guru memperkenalkan pantun bertema hubungan kejiranan.",
+      "activities": [
+        {
+          "title": "Kenali struktur pantun",
+          "steps": [
+            "Murid membaca dua rangkap pantun pilihan.",
+            "Guru membimbing pengecaman dua baris pembayang dan dua baris maksud.",
+            "Murid menandakan kedua-dua bahagian bagi setiap rangkap."
+          ]
+        },
+        {
+          "title": "Latihan lafaz",
+          "steps": [
+            "Guru memodelkan sebutan dan intonasi pantun.",
+            "Murid melafazkan dua rangkap secara berpasangan.",
+            "Pasangan membetulkan sebutan dan menunjukkan bahagian maksud."
+          ]
+        },
+        {
+          "title": "Semak persembahan",
+          "steps": [
+            "Murid melafazkan dua rangkap secara individu.",
+            "Guru meminta murid menunjukkan pembayang dan maksud bagi kedua-duanya.",
+            "Guru merekod ketepatan pengecaman dan lafaz."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu maksud pantun tentang jiran.",
+      "emk": "Hemah tinggi, muafakat",
+      "pak21": "Persembahan; pengecaman ciri",
+      "bbm": "BT1 m/s 30, BT dan kad pembayang/maksud.",
+      "remedial": "Lafaz satu rangkap dengan tanda bahagian berwarna.",
+      "extension": "Lafaz rangkap tambahan dan kenal pasti pembayang serta maksud.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 33,
+      "source_blob": "30f7ab716a4f201c23942c797768152425b4747f",
+      "title": "Terima Kasih, Jiranku",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 31,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.2 (ii) — Memahami, mengenal pasti dan menggunakan kata kerja mengikut konteks; kata kerja pasif.",
+      "objective": "Pada akhir PdP, murid dapat menggunakan empat kata kerja pasif yang tepat dalam tugasan dan membina dua ayat pasif lengkap.",
+      "criteria": "Menggunakan empat kata kerja pasif yang tepat dalam tugasan dan membina dua ayat pasif lengkap.",
+      "induction": "Guru menunjukkan gambar Lageswari di dalam bas ketika hujan.",
+      "activities": [
+        {
+          "title": "Kenali kata kerja pasif",
+          "steps": [
+            "Murid membaca cerita bantuan payung.",
+            "Guru membimbing pengecaman kata kerja diambil, dibawa dan diberikan.",
+            "Murid mengenal kata kerja pasif daripada ayat dan petunjuk buku."
+          ]
+        },
+        {
+          "title": "Lengkapkan dan bina ayat",
+          "steps": [
+            "Guru membimbing sambungan cerita berdasarkan ilustrasi.",
+            "Murid menggunakan empat kata kerja pasif daripada bahan dan kad tambahan guru.",
+            "Murid membina dua ayat pasif tentang bantuan kepada jiran."
+          ]
+        },
+        {
+          "title": "Semak penggunaan",
+          "steps": [
+            "Murid membaca dua ayat dan menunjukkan empat kata sasaran.",
+            "Guru menyemak bentuk kata kerja serta konteks ayat.",
+            "Murid membetulkan penggunaan kata kerja pasif."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu ayat pasif tentang payung.",
+      "emk": "Keprihatinan, tolong-menolong",
+      "pak21": "Padanan kata; semakan pasangan",
+      "bbm": "BT1 m/s 31, Kad kata pasif dan ilustrasi.",
+      "remedial": "Lengkapkan dua ayat pasif dengan pilihan kata.",
+      "extension": "Bina dua ayat pasif baharu berkaitan bantuan.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    },
+    {
+      "pdp": 34,
+      "source_blob": "de45f11af79370015d985b853b43b61195b7e356",
+      "title": "Majlis Pengikat Kemesraan",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 28,
+      "volume": 1,
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (i) — Membaca, memahami dan mengenal pasti; kosa kata.",
+      "objective": "Pada akhir PdP, murid dapat menjelaskan maksud empat kosa kata daripada petikan dan memberikan dua jawapan beralasan berdasarkan penggunaannya.",
+      "criteria": "Menjelaskan maksud empat kosa kata daripada petikan dan memberikan dua jawapan beralasan berdasarkan penggunaannya.",
+      "induction": "Guru mengimbas kosa kata sesi awal melalui kad makna.",
+      "activities": [
+        {
+          "title": "Baca semula konteks",
+          "steps": [
+            "Murid membaca petikan jamuan dan memilih empat kosa kata.",
+            "Guru membimbing pencarian petunjuk makna dalam ayat.",
+            "Murid memadankan empat kata dengan maksud sesuai."
+          ]
+        },
+        {
+          "title": "Terapkan pemahaman",
+          "steps": [
+            "Guru mengemukakan dua soalan tambahan tentang tindakan dan perasaan watak.",
+            "Murid menjawab dengan alasan berdasarkan kosa kata dan petikan.",
+            "Murid menunjukkan ayat yang menyokong jawapan."
+          ]
+        },
+        {
+          "title": "Semak makna dalam konteks",
+          "steps": [
+            "Murid menerangkan empat maksud secara individu.",
+            "Guru menyemak dua jawapan beralasan.",
+            "Murid memperbaiki maksud atau bukti yang kurang tepat."
+          ]
+        }
+      ],
+      "closure": "Murid menerangkan satu kosa kata yang dikuasai.",
+      "emk": "Perpaduan, penghargaan",
+      "pak21": "Peta makna; semakan bukti",
+      "bbm": "BT1 m/s 28, Petikan dan kad soalan tambahan guru.",
+      "remedial": "Padankan dua kosa kata dengan pilihan makna.",
+      "extension": "Jelaskan maksud dua kosa kata lain dengan bukti konteks.",
+      "release_status": "HOLD",
+      "hold_reason": "Sesi pengukuhan cadangan guru, belum diluluskan dalam RPT."
+    },
+    {
+      "pdp": 35,
+      "source_blob": "f3d69f86c1c24f792000aa7b4b562189af4f5d27",
+      "title": "Orang Berbudi, Kita Berbahasa",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 29,
+      "volume": 1,
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.1 (iii) — Membina dan menulis; ayat.",
+      "objective": "Pada akhir PdP, murid dapat membina empat ayat baharu yang gramatis mengikut urutan gambar tambahan tentang membantu jiran.",
+      "criteria": "Membina empat ayat baharu yang gramatis mengikut urutan gambar tambahan tentang membantu jiran.",
+      "induction": "Guru mengimbas cerita Sang Landak dan memaparkan gambar baharu rekaan guru.",
+      "activities": [
+        {
+          "title": "Rancang tindakan",
+          "steps": [
+            "Murid meneliti empat gambar tambahan tentang membantu jiran sakit.",
+            "Guru membimbing pemilihan kata kerja dan pelaku.",
+            "Murid menyusun tindakan mengikut urutan gambar."
+          ]
+        },
+        {
+          "title": "Bina ayat baharu",
+          "steps": [
+            "Guru memodelkan satu ayat lengkap sebagai contoh.",
+            "Murid menulis empat ayat berdasarkan gambar baharu.",
+            "Murid menyemak tanda baca dan urutan bersama pasangan."
+          ]
+        },
+        {
+          "title": "Semak empat ayat",
+          "steps": [
+            "Murid membaca hasil sendiri mengikut urutan.",
+            "Guru menilai empat ayat dari segi maksud dan tatabahasa.",
+            "Murid membetulkan ayat berdasarkan maklum balas."
+          ]
+        }
+      ],
+      "closure": "Murid membaca satu ayat tentang amalan berbudi bahasa.",
+      "emk": "Bertimbang rasa, kesantunan",
+      "pak21": "Urutan gambar; semakan rakan",
+      "bbm": "BT1 m/s 29, Empat gambar tambahan guru dan rangka ayat.",
+      "remedial": "Bina dua ayat berpandukan kata kerja pilihan.",
+      "extension": "Bina dua ayat daripada situasi bantuan lain.",
+      "release_status": "HOLD",
+      "hold_reason": "Sesi pengukuhan cadangan guru, belum diluluskan dalam RPT."
+    },
+    {
+      "pdp": 36,
+      "source_blob": "a7eebaecc91616eea836bf0f96524b24b981f7a6",
+      "title": "Seia Sekata",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 30,
+      "volume": 1,
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.1 (i) — Melafazkan dan mengenal pasti ciri-ciri pantun; pembayang maksud dan maksud.",
+      "objective": "Pada akhir PdP, murid dapat melafazkan dua rangkap pantun dan mengenal pasti pembayang serta maksud kedua-duanya, dengan dua contoh amalan muafakat.",
+      "criteria": "Melafazkan dua rangkap pantun dan mengenal pasti pembayang serta maksud kedua-duanya, dengan dua contoh amalan muafakat.",
+      "induction": "Guru mengimbas pembayang dan maksud melalui dua rangkap pilihan berbeza.",
+      "activities": [
+        {
+          "title": "Kenal pasti bahagian",
+          "steps": [
+            "Murid membaca dua rangkap pantun pilihan daripada buku teks.",
+            "Guru membimbing murid membezakan pembayang dan maksud.",
+            "Murid menandakan kedua-dua bahagian dalam setiap rangkap."
+          ]
+        },
+        {
+          "title": "Persembahan susulan",
+          "steps": [
+            "Murid berlatih melafazkan dua rangkap secara berpasangan.",
+            "Murid menyatakan dua contoh amalan muafakat berdasarkan maksud.",
+            "Pasangan menyemak lafaz dan kesesuaian contoh."
+          ]
+        },
+        {
+          "title": "Semak penguasaan",
+          "steps": [
+            "Murid melafazkan dua rangkap secara individu.",
+            "Guru menilai pembayang dan maksud yang dikenal pasti.",
+            "Guru menyemak dua contoh amalan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu contoh amalan muafakat.",
+      "emk": "Muafakat, bertimbang rasa",
+      "pak21": "Persembahan pasangan; perbincangan",
+      "bbm": "BT1 m/s 30, BT dan kad contoh amalan.",
+      "remedial": "Lafaz satu rangkap dengan tanda pembayang dan maksud.",
+      "extension": "Terangkan maksud satu rangkap lain selepas melafazkannya.",
+      "release_status": "HOLD",
+      "hold_reason": "Sesi pengukuhan cadangan guru, belum diluluskan dalam RPT."
+    },
+    {
+      "pdp": 37,
+      "source_blob": "242bdc26dcddbba0b9fd39468a02388370de13d8",
+      "title": "Saling Melengkapi",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 32,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.3 (i) — Memahami, mengenal pasti dan menggunakan kata adjektif mengikut konteks; sifat.",
+      "objective": "Pada akhir PdP, murid dapat memilih lima kata adjektif sifat yang sesuai untuk melengkapkan cerita dan membina dua ayat lengkap.",
+      "criteria": "Memilih lima kata adjektif sifat yang sesuai untuk melengkapkan cerita dan membina dua ayat lengkap.",
+      "induction": "Guru menunjukkan gambar kereta dan meminta murid menggambarkan sifat bahagiannya.",
+      "activities": [
+        {
+          "title": "Kenali sifat objek",
+          "steps": [
+            "Murid membaca cerita kereta dalam buku teks.",
+            "Guru membimbing pemahaman empuk, sejuk, lembut, jernih dan ligat.",
+            "Murid memadankan lima kata sifat dengan bahagian kereta."
+          ]
+        },
+        {
+          "title": "Lengkapkan cerita",
+          "steps": [
+            "Murid meneliti lima ruang kosong dalam cerita.",
+            "Murid memilih kata adjektif sifat yang sepadan dengan konteks.",
+            "Murid membina dua ayat baharu menggunakan kata sifat pilihan."
+          ]
+        },
+        {
+          "title": "Semak kata sifat",
+          "steps": [
+            "Murid membaca cerita yang dilengkapkan.",
+            "Guru menyemak lima pilihan berdasarkan konteks dan dua ayat.",
+            "Murid membetulkan kata adjektif yang kurang sesuai."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu kata adjektif sifat dan objek yang diterangkan.",
+      "emk": "Kerjasama, ketelitian",
+      "pak21": "Padanan; semakan pasangan",
+      "bbm": "BT1 m/s 32, Kad sifat dan gambar kereta.",
+      "remedial": "Padankan dua kata sifat dengan gambar jelas.",
+      "extension": "Bina dua ayat sifat tentang objek lain.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan katalog asal; BA, identiti akademik dan ujian cetakan belum disahkan."
+    }
+  ]
+}

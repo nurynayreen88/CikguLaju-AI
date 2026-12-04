@@ -1,0 +1,59 @@
+{
+  "status": "DRAFT_SOURCE_RECONCILIATION_NOT_RELEASE",
+  "sources": {
+    "dskp": "https://drive.google.com/file/d/1uxmBLWILcferhst8FSsZLn8WCIrr1Nx1/view",
+    "bt1": "https://drive.google.com/file/d/1f6CJ87NbI7uNS_GKIh483-8DsiOr0Lr0/view",
+    "bt2": "https://drive.google.com/file/d/1X8cbfZE5aF3ll2frei2IuzWo8FKJ0vGz/view"
+  },
+  "findings": [
+    {
+      "pdp": 87,
+      "source": "BT1 p76; DSKP p32",
+      "rpt_sp": "2.3.1 (iii)",
+      "verified_sp": "2.3.1 (ii)",
+      "sp": "2.3.1 (ii) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; cerita.",
+      "decision": "Use original BT code and DSKP subskill in candidate renderer. Preserve original RPT."
+    },
+    {
+      "pdp": 92,
+      "source": "BT1 p76; DSKP p32",
+      "verified_sp": "2.3.1 (ii)",
+      "decision": "If repeated story, use (ii), not pantun (iii); separate session and BA remain unverified."
+    },
+    {
+      "pdp": 111,
+      "source": "BT2 p18; DSKP pp40–41",
+      "rpt_sp": "5.2.1",
+      "verified_sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "sp": "5.2.1 (i), (ii), (iii), (iv) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata dasar, kata tunggal, kata berimbuhan awalan dan kata berimbuhan akhiran.",
+      "decision": "Use explicit textbook subcodes in candidate renderer; verify criteria against actual task count."
+    },
+    {
+      "pdp": 113,
+      "source": "BT2 p18; DSKP pp40–41",
+      "verified_sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "decision": "Separate follow-up session not established."
+    },
+    {
+      "pdp": 71,
+      "source": "BT1 p62",
+      "verified_page": 62,
+      "decision": "Pengayaan board game with dice, reading aloud and three health comprehension questions; not direction exercise p60. Replace activities, not just page; no explicit SP printed."
+    },
+    {
+      "pdp": 130,
+      "source": "BT2 p39; DSKP pp36,40–41",
+      "candidate_sp": [
+        "3.3.2 (iii)",
+        "5.3.1 (ii)"
+      ],
+      "decision": "Separate editing word use and constructing declarative sentences; combined mapping requires academic approval."
+    },
+    {
+      "pdp": 131,
+      "source": "BT2 p41; DSKP pp31–32,35",
+      "decision": "Five comprehension questions; no performance required. Select appropriate previously taught SP rather than invent new official code."
+    }
+  ],
+  "notes": "Directly inspected extracted text of Drive DSKP KPM 2016 SK and two textbook PDFs. No visual review, BA check, release approval or production change."
+}

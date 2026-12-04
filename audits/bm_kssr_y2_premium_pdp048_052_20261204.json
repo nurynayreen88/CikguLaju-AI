@@ -1,0 +1,193 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "theme": "Kebersihan dan Kesihatan",
+  "unit": "Unit 7: Kebersihan Bermula dari Rumah",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Source markdown claims earlier textbook review, not independent DSKP or current catalogue identity verification. SK/SP full statements, BA, mapping and print QA pending. No release or overwrite.",
+  "records": [
+    {
+      "pdp": 48,
+      "source_blob": "06d42a80fc6ad422757a3fa4a1c50be3635d782c",
+      "title": "Bersih dan Kemas",
+      "sp": "1.1.2 (iv)",
+      "page": 44,
+      "criteria": "Memberikan tiga respons sopan yang menepati permintaan ibu.",
+      "activities": [
+        {
+          "title": "Dengar permintaan ibu",
+          "steps": [
+            "Guru membacakan dialog Hana dan ibu daripada buku teks tanpa meminta murid membaca dahulu.",
+            "Murid mendengar dan menyatakan permintaan tentang kepala katil, cadar dan langsir.",
+            "Guru membacakan semula dialog dan murid memadankan setiap permintaan dengan gambar tindakan."
+          ]
+        },
+        {
+          "title": "Lakonan respons sopan",
+          "steps": [
+            "Guru menunjukkan cara menjawab permintaan secara sopan dan menyebut tindakan yang akan dibuat.",
+            "Murid berpasangan sebagai Hana dan ibu, bergilir mengemukakan tiga permintaan daripada dialog.",
+            "Pasangan bertukar peranan dan membetulkan respons yang tidak menepati permintaan."
+          ]
+        },
+        {
+          "title": "Respons individu",
+          "steps": [
+            "Guru menyebut tiga permintaan dalam urutan berbeza tanpa menunjukkan jawapan.",
+            "Setiap murid memberikan respons yang sesuai secara lisan.",
+            "Guru merekod tiga respons, memberi maklum balas tentang kesantunan serta ketepatan tindakan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad gambar tindakan dan rangka respons sopan; ulang satu permintaan pada satu masa.",
+      "extension": "Murid membina satu permintaan mengemas bilik dan memberi respons sopan dalam dialog baharu."
+    },
+    {
+      "pdp": 49,
+      "source_blob": "c01f24a9c4c7c9d6945ac421cc29c342ba14c1ff",
+      "title": "Kebersihan Milik Bersama",
+      "sp": "2.2.1 (iii)",
+      "page": 45,
+      "criteria": "Menulis tiga isi tersirat dengan bukti yang sesuai daripada petikan.",
+      "activities": [
+        {
+          "title": "Baca dan jejak tindakan watak",
+          "steps": [
+            "Guru membimbing murid membaca petikan keluarga Hana mengemas rumah dan longkang.",
+            "Murid menggariskan tindakan Hana, ibu dan kakak di dalam rumah serta abang dan ayah di luar.",
+            "Murid memadankan tindakan dengan watak dalam jadual ringkas."
+          ]
+        },
+        {
+          "title": "Tafsir isi tersirat",
+          "steps": [
+            "Guru memodelkan hubungan satu tindakan dalam petikan dengan sifat bekerjasama.",
+            "Murid berbincang secara berpasangan untuk mencari tiga isi tersirat daripada tindakan watak.",
+            "Murid menulis isi tersirat bersama perkataan atau ayat bukti yang berkaitan."
+          ]
+        },
+        {
+          "title": "Semak bukti bacaan",
+          "steps": [
+            "Murid membaca semula petikan dan memeriksa hubungan isi tersirat dengan bukti yang dicatat.",
+            "Guru meminta murid menerangkan alasan bagi setiap satu daripada tiga isi tersirat.",
+            "Guru merekod ketepatan tiga padanan dan membimbing murid membetulkan isi tanpa bukti."
+          ]
+        }
+      ],
+      "remedial": "Sediakan satu tindakan yang telah digaris dan dua pilihan tafsiran; murid memilih serta menunjukkan bukti.",
+      "extension": "Murid menjelaskan satu lagi sifat keluarga yang boleh disimpulkan dengan bukti berbeza daripada petikan."
+    },
+    {
+      "pdp": 50,
+      "source_blob": "ccfa87b25b6216ec2f587fdaa4c7f4226d31ccda",
+      "title": "Basuh Sebelum Makan",
+      "sp": "3.2.2 (i), (ii)",
+      "page": 46,
+      "criteria": "Menulis empat jawapan pemahaman yang sesuai, termasuk dua jawapan beralasan.",
+      "activities": [
+        {
+          "title": "Cari maklumat dialog",
+          "steps": [
+            "Guru membimbing bacaan dialog Hana dengan ibu tentang tangan dan buah jambu.",
+            "Murid menggariskan maklumat yang menjawab soalan siapa dan apa.",
+            "Murid menyatakan jawapan fakta sebelum menuliskannya dalam ayat lengkap."
+          ]
+        },
+        {
+          "title": "Tulis jawapan beralasan",
+          "steps": [
+            "Guru memodelkan cara menggunakan maklumat dialog untuk menjawab soalan mengapa.",
+            "Murid mengenal pasti sebab dan kesan yang sesuai dengan amalan membasuh tangan dan buah.",
+            "Murid menulis empat jawapan, termasuk dua jawapan yang mengandungi alasan."
+          ]
+        },
+        {
+          "title": "Semak empat jawapan",
+          "steps": [
+            "Murid membaca semula soalan dan memadankan setiap jawapan dengan kehendaknya.",
+            "Pasangan menyemak sama ada dua jawapan fakta dan dua jawapan beralasan jelas serta berkaitan.",
+            "Guru menilai empat jawapan dan membimbing murid membetulkan jawapan yang kurang lengkap."
+          ]
+        }
+      ],
+      "remedial": "Gunakan rangka jawapan siapa, apa dan kerana serta petikan yang ditandakan.",
+      "extension": "Murid membina satu soalan mengapa berdasarkan dialog dan menulis jawapan lengkap."
+    },
+    {
+      "pdp": 51,
+      "source_blob": "56cd1caada591b74219f1521dff602e13e41e712",
+      "title": "Utamakan Kebersihan Diri",
+      "sp": "4.2.1 (ii)",
+      "page": 47,
+      "criteria": "Melafazkan dua rangkap pantun dengan sebutan dan jeda sesuai serta mengenal pasti rima akhir.",
+      "activities": [
+        {
+          "title": "Kenali ciri pantun",
+          "steps": [
+            "Guru membimbing bacaan pantun kebersihan diri daripada buku teks.",
+            "Murid menandakan perkataan akhir setiap baris bagi dua rangkap.",
+            "Murid menyebut pasangan rima akhir dan menandakan tempat jeda mengikut contoh guru."
+          ]
+        },
+        {
+          "title": "Lafaz pantun berpasangan",
+          "steps": [
+            "Guru memperdengarkan contoh lafaz satu rangkap dengan sebutan, intonasi dan jeda yang sesuai.",
+            "Murid berpasangan melafazkan dua rangkap secara bergilir sambil merujuk tanda jeda.",
+            "Pasangan memberi maklum balas terhadap kelancaran dan menyatakan satu maksud kebersihan."
+          ]
+        },
+        {
+          "title": "Persembahan dan ciri pantun",
+          "steps": [
+            "Murid melafazkan dua rangkap secara individu atau di hadapan kumpulan kecil.",
+            "Guru meminta murid menunjukkan rima akhir dan tempat jeda pada pantun.",
+            "Guru merekod lafaz dan pengecaman ciri pantun, kemudian membimbing ulangan baris yang kurang lancar."
+          ]
+        }
+      ],
+      "remedial": "Ulang satu rangkap baris demi baris dengan tanda jeda dan rima berwarna.",
+      "extension": "Murid menerangkan maksud satu rangkap lain dan melafazkannya dengan jeda yang sesuai."
+    },
+    {
+      "pdp": 52,
+      "source_blob": "05b10ac51212280bedeb1144334532a83046099e",
+      "title": "Kemas di Dapur",
+      "sp": "5.1.3 (iv)",
+      "page": 48,
+      "criteria": "Melengkapkan empat kata adjektif bentuk yang sesuai dan membina dua ayat lengkap.",
+      "activities": [
+        {
+          "title": "Padanan bentuk objek dapur",
+          "steps": [
+            "Guru membimbing murid memerhatikan jam, tong sampah, penutup dan rak dalam bahan buku teks.",
+            "Murid menyebut bentuk objek yang ditunjukkan dan memadankan kad kata dengan gambar.",
+            "Guru memeriksa empat padanan serta membetulkan penggunaan kata bentuk mengikut bahan."
+          ]
+        },
+        {
+          "title": "Gunakan kata adjektif bentuk",
+          "steps": [
+            "Guru menunjukkan cara membina ayat lengkap yang menerangkan bentuk objek.",
+            "Murid melengkapkan empat ruang kosong dalam tugasan bentuk berdasarkan bahan.",
+            "Murid membina dua ayat tentang objek dapur menggunakan kata adjektif bentuk yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak padanan dan ayat",
+          "steps": [
+            "Murid membaca empat padanan dan dua ayat kepada pasangan.",
+            "Pasangan memeriksa kesesuaian kata bentuk dengan gambar serta kelengkapan ayat.",
+            "Guru merekod empat padanan dan dua ayat, kemudian membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Padankan dua gambar dengan kad kata bentuk dahulu, kemudian lengkapkan rangka ayat.",
+      "extension": "Murid mengenal pasti bentuk dua objek lain di kelas dan membina ayat sendiri."
+    }
+  ]
+}

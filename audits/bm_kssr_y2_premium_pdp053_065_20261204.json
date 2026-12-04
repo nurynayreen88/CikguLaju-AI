@@ -1,0 +1,401 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "theme": "Kebersihan dan Kesihatan",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Source markdown claims earlier textbook review. Full DSKP, BA, PKJR, current RPT identity, print and release gates remain pending.",
+  "held": [
+    {
+      "pdp": 58,
+      "source_blob": "b28a8e776bfe9fcd9d7b004791b20938ed80d3d6",
+      "reason": "Sesi pengukuhan 054; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 59,
+      "source_blob": "6742b3879252da410a2de14d782ecb42326d090f",
+      "reason": "Sesi pengukuhan 055; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 60,
+      "source_blob": "071379d72b32e69b3182b011289c57a4824f6dd9",
+      "reason": "Sesi pengukuhan 056; RPT kedua belum disahkan."
+    }
+  ],
+  "records": [
+    {
+      "pdp": 53,
+      "source_blob": "907c1b4b58fd42205d96763fc7a22880895b0642",
+      "title": "Kesihatan Mata",
+      "sp": "1.1.3 (i)",
+      "page": 49,
+      "unit": "Unit 8: Jadikan Amalan",
+      "criteria": "Memberikan tiga respons beralasan kepada soalan bercapah berdasarkan dialog.",
+      "activities": [
+        {
+          "title": "Dengar panduan ayah",
+          "steps": [
+            "Guru membacakan dialog Hana dan ayah tentang tabiat menonton televisyen.",
+            "Murid menyebut tiga panduan yang didengar.",
+            "Guru membaca semula bahagian berkaitan; murid memadankan panduan dengan situasinya."
+          ]
+        },
+        {
+          "title": "Tafsir soalan bercapah",
+          "steps": [
+            "Guru mengemukakan soalan mengapa lampu perlu dinyalakan dan mengapa tempoh menonton perlu dijaga, mengikut dialog.",
+            "Murid berbincang secara berpasangan untuk mengaitkan soalan dengan panduan dalam bahan.",
+            "Murid memberikan tiga respons dengan sebab yang sesuai."
+          ]
+        },
+        {
+          "title": "Respons lisan individu",
+          "steps": [
+            "Guru mengemukakan semula tiga soalan dalam urutan berbeza.",
+            "Murid menjawab secara lisan dengan alasan berdasarkan dialog.",
+            "Guru merekod tiga respons serta membimbing pembetulan alasan dan bahasa santun."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar situasi dan rangka jawapan kerana; ulang dialog pendek.",
+      "extension": "Murid membina soalan bercapah baharu berdasarkan dialog dan memberikan respons beralasan."
+    },
+    {
+      "pdp": 54,
+      "source_blob": "190a1ca67b5a74fa4ec7d1557cdf61ff8ea69ccc",
+      "title": "Menu Seimbang + PKJR",
+      "sp": "2.2.1 (iv)",
+      "page": 50,
+      "unit": "Unit 8: Jadikan Amalan",
+      "criteria": "Menyatakan dua idea utama yang menepati kedua-dua grafik.",
+      "activities": [
+        {
+          "title": "Baca dua bahan grafik",
+          "steps": [
+            "Guru memaparkan grafik Piramid Makanan Malaysia dan Pinggan Sihat Malaysia daripada buku teks.",
+            "Murid membaca label dan membezakan tajuk dengan contoh pada setiap grafik.",
+            "Murid menandakan maklumat yang paling penting bagi setiap bahan."
+          ]
+        },
+        {
+          "title": "Kenal pasti idea utama",
+          "steps": [
+            "Guru memodelkan cara merumuskan satu idea utama tanpa menyalin semua butiran.",
+            "Murid berpasangan membincangkan maksud keseluruhan kedua-dua grafik.",
+            "Murid menulis satu idea utama bagi setiap grafik."
+          ]
+        },
+        {
+          "title": "Semak hubungan idea dengan bukti",
+          "steps": [
+            "Murid menunjukkan label atau bahagian grafik yang menyokong dua idea utama.",
+            "Pasangan menyemak sama ada rumusan tidak sekadar menyenaraikan contoh makanan.",
+            "Guru menilai dua idea utama dan membimbing pembetulan berdasarkan bahan asal."
+          ]
+        }
+      ],
+      "remedial": "Gunakan satu grafik dan dua pilihan idea utama dengan bimbingan.",
+      "extension": "Murid membandingkan dua idea utama dan menerangkan perbezaan maklumat yang disampaikan.",
+      "hold_reason": "PKJR belum disahkan; hanya komponen BM berdasarkan bukti teks."
+    },
+    {
+      "pdp": 55,
+      "source_blob": "105babd67d71fc7bbeeb5b456377dd1fa35a6af5",
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "sp": "3.2.2 (ii)",
+      "page": 51,
+      "unit": "Unit 8: Jadikan Amalan",
+      "criteria": "Menulis empat jawapan bercapah lengkap dengan alasan yang berpandukan petikan.",
+      "activities": [
+        {
+          "title": "Jejak sebab dan langkah",
+          "steps": [
+            "Guru membimbing murid membaca petikan serta soalan mengapakah dan bagaimanakah.",
+            "Murid menggariskan sebab dan langkah yang dinyatakan oleh penulis.",
+            "Murid memadankan kata kunci soalan dengan maklumat dalam petikan."
+          ]
+        },
+        {
+          "title": "Bina jawapan pemahaman",
+          "steps": [
+            "Guru memodelkan satu jawapan lengkap yang menggabungkan fakta dan alasan.",
+            "Murid menulis jawapan bagi empat soalan bercapah berdasarkan petikan.",
+            "Murid menyemak setiap jawapan agar menepati kata tanya yang digunakan."
+          ]
+        },
+        {
+          "title": "Nilai jawapan bertulis",
+          "steps": [
+            "Pasangan bertukar jawapan dan menunjukkan bukti daripada petikan.",
+            "Murid membetulkan ayat tidak lengkap atau alasan yang tidak disokong bahan.",
+            "Guru menilai empat jawapan mengikut ketepatan maklumat, alasan dan binaan ayat."
+          ]
+        }
+      ],
+      "remedial": "Sediakan kata kunci petikan dan rangka jawapan untuk dua soalan sebelum menambah soalan lain.",
+      "extension": "Murid membina satu soalan bercapah berdasarkan petikan dan menulis jawapan beralasan."
+    },
+    {
+      "pdp": 56,
+      "source_blob": "d3bf10fa38dfe8db3f82edc5a99c27c5eea46b25",
+      "title": "Jagalah Kesihatan Diri",
+      "sp": "4.2.1 (iii)",
+      "page": 52,
+      "unit": "Unit 8: Jadikan Amalan",
+      "criteria": "Mengenal pasti format pantun empat kerat dan melafazkan dua rangkap dengan sesuai.",
+      "activities": [
+        {
+          "title": "Kenali format empat kerat",
+          "steps": [
+            "Guru membimbing bacaan pantun kesihatan daripada buku teks.",
+            "Murid mengira baris setiap rangkap dan menandakan pembayang serta maksud.",
+            "Murid memadankan baris maksud dengan mesej tentang tidur, rawatan dan pemakanan."
+          ]
+        },
+        {
+          "title": "Lafaz pantun berpandu",
+          "steps": [
+            "Guru memperdengarkan contoh jeda dan intonasi pada dua rangkap.",
+            "Murid berpasangan melafazkan dua rangkap secara bergilir.",
+            "Pasangan membimbing ulangan baris yang kurang jelas dan menyatakan dua pengajaran."
+          ]
+        },
+        {
+          "title": "Persembahan pantun",
+          "steps": [
+            "Murid melafazkan dua rangkap di hadapan kumpulan kecil.",
+            "Guru meminta murid menunjukkan format empat kerat dan menerangkan dua pengajaran.",
+            "Guru merekod ketepatan format serta kelancaran lafaz dan memberi maklum balas."
+          ]
+        }
+      ],
+      "remedial": "Tandakan pembayang dan maksud dengan warna, kemudian lafaz satu rangkap baris demi baris.",
+      "extension": "Murid memilih satu rangkap lain daripada bahan dan menjelaskan mesejnya sebelum melafazkan."
+    },
+    {
+      "pdp": 57,
+      "source_blob": "2a19bdf8626266047ac7758f1ad0db0d49e98ae6",
+      "title": "Program Sihat dan Cergas",
+      "sp": "5.1.3 (v)",
+      "page": 53,
+      "unit": "Unit 8: Jadikan Amalan",
+      "criteria": "Mengenal pasti lima kata adjektif waktu mengikut konteks dan membina dua ayat.",
+      "activities": [
+        {
+          "title": "Teliti catatan blog",
+          "steps": [
+            "Guru membimbing bacaan catatan program senamrobik di sekolah.",
+            "Murid menggariskan perkataan berkaitan waktu dalam empat perenggan bahan.",
+            "Guru membimbing murid membezakan kata adjektif waktu daripada perkataan masa yang bukan adjektif mengikut konteks."
+          ]
+        },
+        {
+          "title": "Pilih kata adjektif waktu",
+          "steps": [
+            "Murid meneliti fungsi perkataan seperti awal, lewat dan singkat dalam ayat sumber.",
+            "Guru membimbing pemilihan lima kata yang benar-benar berfungsi sebagai kata adjektif waktu.",
+            "Murid membina dua ayat baharu tentang program sekolah menggunakan kata yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak fungsi dan ayat",
+          "steps": [
+            "Murid membacakan lima pilihan dan dua ayat kepada pasangan.",
+            "Pasangan menyemak fungsi perkataan berdasarkan ayat, bukan semata-mata label masa.",
+            "Guru menilai pilihan serta ayat dan membetulkan penggunaan yang kurang tepat."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua ayat sumber dan pilihan kata yang terhad untuk mengenal pasti fungsi waktu.",
+      "extension": "Murid membina ayat tambahan tentang masa ketibaan atau tempoh aktiviti dan menerangkan pilihan kata.",
+      "review_note": "Sahkan lima kata adjektif waktu dalam konteks ayat sebenar; jangan menganggap pagi/petang sebagai adjektif tanpa konteks."
+    },
+    {
+      "pdp": 61,
+      "source_blob": "50257f6db581dd15250e5ec45221f4007241cb62",
+      "title": "Cantik dan Sihat",
+      "sp": "5.1.4 (i)",
+      "page": 54,
+      "unit": "Unit 8: Jadikan Amalan",
+      "criteria": "Melengkapkan empat kata hubung dan membina dua ayat majmuk yang sesuai.",
+      "activities": [
+        {
+          "title": "Kenal pasti hubungan idea",
+          "steps": [
+            "Guru membimbing bacaan kisah Hana di klinik pergigian.",
+            "Murid mengenal pasti dua idea yang digabungkan dalam ayat contoh.",
+            "Guru menunjukkan fungsi kata hubung dan, sambil, kerana dan atau mengikut makna ayat."
+          ]
+        },
+        {
+          "title": "Gabungkan idea dengan kata hubung",
+          "steps": [
+            "Murid memadankan empat pasangan idea dengan kata hubung yang sesuai.",
+            "Murid melengkapkan empat ayat berdasarkan konteks bahan.",
+            "Murid membina dua ayat majmuk berkaitan situasi pergigian."
+          ]
+        },
+        {
+          "title": "Semak makna ayat",
+          "steps": [
+            "Murid membaca ayat kepada pasangan dan menerangkan hubungan idea.",
+            "Pasangan menyemak empat pilihan kata hubung dan dua ayat majmuk.",
+            "Guru merekod ketepatan pilihan serta membimbing pembetulan ayat."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua kad klausa dan dua pilihan kata hubung sebelum membina ayat lengkap.",
+      "extension": "Murid menulis dua ayat majmuk menggunakan kata hubung yang berbeza dalam situasi baharu."
+    },
+    {
+      "pdp": 62,
+      "source_blob": "072468c94b5ca3cb013436cd4605cd511e4d8fa6",
+      "title": "Langkah yang Sihat",
+      "sp": "1.1.3 (ii)",
+      "page": 55,
+      "unit": "Unit 9: Aktifkan Diri",
+      "criteria": "Memberikan dua tafsiran pesanan dan respons yang sesuai serta sopan.",
+      "activities": [
+        {
+          "title": "Dengar pesanan rakan",
+          "steps": [
+            "Guru membacakan dialog Lageswari, Soo Mei dan Hana tentang berjalan kaki ke sekolah.",
+            "Murid mengenal pasti penerima serta maklumat masa dan tempat berdasarkan dialog.",
+            "Guru mengulang pesanan dan murid menyatakan tindakan yang diminta."
+          ]
+        },
+        {
+          "title": "Tafsir maksud pesanan",
+          "steps": [
+            "Guru membimbing murid mengaitkan pesanan dengan tindakan berjanji dan menunggu.",
+            "Murid berpasangan melakonkan pesanan dengan bertukar peranan.",
+            "Murid memberikan dua tafsiran dan respons sopan mengikut maksud pesanan."
+          ]
+        },
+        {
+          "title": "Respons pesanan secara individu",
+          "steps": [
+            "Guru mengulang bahagian pesanan yang perlu ditafsirkan.",
+            "Murid menyatakan dua maksud dan tindakan susulan tanpa membaca jawapan rakan.",
+            "Guru menilai ketepatan tafsiran serta kesantunan respons."
+          ]
+        }
+      ],
+      "remedial": "Pecahkan pesanan kepada maklumat penerima, masa dan tindakan menggunakan kad panduan.",
+      "extension": "Murid membina pesanan baharu tentang pertemuan rakan dan memberikan respons yang sepadan."
+    },
+    {
+      "pdp": 63,
+      "source_blob": "625f69f245110a0384f6a83d099409b67e85b21c",
+      "title": "Mari Naik Tangga",
+      "sp": "2.2.1 (v)",
+      "page": 56,
+      "unit": "Unit 9: Aktifkan Diri",
+      "criteria": "Mencatat tiga idea sampingan yang menyokong idea utama dalam petikan.",
+      "activities": [
+        {
+          "title": "Baca dan cari idea utama",
+          "steps": [
+            "Guru membimbing bacaan petikan tentang faedah menaiki tangga.",
+            "Murid menggariskan idea utama dan kata kunci faedah daripada bahan.",
+            "Murid membezakan faedah yang dinyatakan dengan panduan keselamatan."
+          ]
+        },
+        {
+          "title": "Petakan idea sampingan",
+          "steps": [
+            "Guru menunjukkan contoh jadual idea utama dan idea sampingan.",
+            "Murid berpasangan memilih tiga isi sampingan berdasarkan petikan.",
+            "Murid mencatat tiga isi serta menerangkan kaitannya dengan idea utama."
+          ]
+        },
+        {
+          "title": "Semak isi sokongan",
+          "steps": [
+            "Murid merujuk semula ayat sumber bagi setiap isi sampingan.",
+            "Pasangan menyemak tiga isi dan murid menyebut satu panduan keselamatan dalam bahan.",
+            "Guru menilai hubungan ketiga-tiga isi dengan idea utama serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Berikan idea utama siap dan kad isi untuk dipadankan dengan petikan.",
+      "extension": "Murid membina peta pemikiran yang menghubungkan isi sampingan dengan ayat bukti."
+    },
+    {
+      "pdp": 64,
+      "source_blob": "033bdc70f4b478f3fe091a0850501f2ef2dbad0d",
+      "title": "Rutin Mingguan Yahya",
+      "sp": "3.2.3",
+      "page": 57,
+      "unit": "Unit 9: Aktifkan Diri",
+      "criteria": "Melengkapkan peta alir sebelum, semasa dan selepas dengan enam langkah yang tepat.",
+      "activities": [
+        {
+          "title": "Kumpulkan maklumat rutin",
+          "steps": [
+            "Guru membimbing bacaan bahan Yahya mencuci basikal.",
+            "Murid menggariskan tindakan menyediakan alat, mencuci jejari atau tayar dan mengelap basikal.",
+            "Murid mengelaskan tindakan mengikut sebelum, semasa dan selepas."
+          ]
+        },
+        {
+          "title": "Bina peta alir tiga fasa",
+          "steps": [
+            "Guru memodelkan pemadanan satu tindakan dengan fasa yang sesuai.",
+            "Murid menyusun kad tindakan berdasarkan urutan yang dinyatakan dalam bahan.",
+            "Murid mencatat dua kegiatan bagi setiap fasa dalam peta alir."
+          ]
+        },
+        {
+          "title": "Semak urutan dan maklumat",
+          "steps": [
+            "Murid menerangkan enam tindakan kepada pasangan mengikut urutan.",
+            "Pasangan merujuk bahan dan menyemak padanan tindakan dengan tiga fasa.",
+            "Guru menilai enam catatan serta membimbing pembetulan urutan atau maklumat."
+          ]
+        }
+      ],
+      "remedial": "Gunakan tiga kad fasa dan tindakan bergambar sebelum menulis catatan ringkas.",
+      "extension": "Murid menulis satu perenggan ringkas menggunakan enam catatan dalam peta alir."
+    },
+    {
+      "pdp": 65,
+      "source_blob": "042412e32ee81beda9a26a7e12c2d8be5959711c",
+      "title": "Berkemas sambil Bersenam",
+      "sp": "5.1.4 (ii)",
+      "page": 58,
+      "unit": "Unit 9: Aktifkan Diri",
+      "criteria": "Melengkapkan empat kata sendi nama dengan tepat dan membina dua ayat lengkap.",
+      "activities": [
+        {
+          "title": "Kenali kata sendi dalam teks",
+          "steps": [
+            "Guru membimbing bacaan bahan Hana mengemas meja belajar.",
+            "Murid menandakan kata sendi nama dan frasa yang mengikutinya.",
+            "Guru membimbing perbezaan fungsi di, ke, dari, daripada dan kepada mengikut konteks."
+          ]
+        },
+        {
+          "title": "Lengkapkan ayat mengemas",
+          "steps": [
+            "Murid memadankan frasa tempat atau arah dengan kata sendi nama yang sesuai.",
+            "Murid melengkapkan empat ayat berdasarkan situasi dalam bahan.",
+            "Murid membina dua ayat baharu tentang mengemas bilik menggunakan kata sendi nama."
+          ]
+        },
+        {
+          "title": "Semak ketepatan fungsi",
+          "steps": [
+            "Murid membaca empat jawapan dan dua ayat kepada pasangan.",
+            "Pasangan menyemak kesesuaian kata sendi dengan frasa serta maksud ayat.",
+            "Guru menilai empat padanan dan dua ayat, kemudian membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar lokasi dan anak panah arah bersama pilihan di, ke dan dari.",
+      "extension": "Murid membina ayat baharu yang membezakan penggunaan dari dan daripada dalam konteks yang sesuai."
+    }
+  ]
+}

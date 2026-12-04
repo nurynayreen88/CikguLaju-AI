@@ -1,0 +1,534 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "basis": "Original staging blobs and directly inspected BT1 text pp2–11; existing bank retained, not automatic replacement.",
+  "records": [
+    {
+      "pdp": 1,
+      "source_blob": "c8cf0c9ee7167396ad30b8d947f4658e707bac11",
+      "title": "Ceria Pagi",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": "2–3",
+      "volume": 1,
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (i) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; frasa.",
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menyebut enam frasa berkaitan gambar kegiatan pagi dengan tepat.",
+      "criteria": "Mengecam dan menyebut enam frasa berkaitan gambar kegiatan pagi dengan tepat.",
+      "induction": "Guru memaparkan ilustrasi keluarga pada waktu pagi.",
+      "activities": [
+        {
+          "title": "Dengar frasa",
+          "steps": [
+            "Guru menyebut frasa daripada ilustrasi tanpa menunjukkan tulisan.",
+            "Murid mendengar dan menunjuk objek atau tindakan yang sepadan.",
+            "Guru mengulang enam frasa sasaran berdasarkan gambar."
+          ]
+        },
+        {
+          "title": "Latihan sebutan",
+          "steps": [
+            "Guru memodelkan sebutan frasa seperti pagar batu, atap genting dan pokok bunga.",
+            "Murid menyebut enam frasa secara bergilir.",
+            "Pasangan memadankan frasa yang didengar dengan gambar."
+          ]
+        },
+        {
+          "title": "Semak kefahaman",
+          "steps": [
+            "Guru menyebut frasa dalam urutan berbeza.",
+            "Murid menunjukkan gambar dan mengulang enam frasa secara individu.",
+            "Guru merekod ketepatan pengecaman dan sebutan."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu frasa berkaitan kegiatan pagi.",
+      "emk": "Kasih sayang, kerjasama",
+      "pak21": "Padanan gambar; dengar dan sebut",
+      "bbm": "BT1 m/s 2–3, Ilustrasi BT dan kad gambar.",
+      "remedial": "Gunakan dua gambar dengan frasa pendek secara berulang.",
+      "extension": "Sebut dua frasa tambahan berdasarkan gambar guru.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 2,
+      "source_blob": "dee109375c8edd016b1fbff7df3ba8da4dae598e",
+      "title": "Ceria Pagi",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": "2–3",
+      "volume": 1,
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (i) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; frasa.",
+      "objective": "Pada akhir PdP, murid dapat menyebut empat frasa kegiatan pagi daripada gambar baharu dan mengecam tiga frasa yang didengar tanpa teks.",
+      "criteria": "Menyebut empat frasa kegiatan pagi daripada gambar baharu dan mengecam tiga frasa yang didengar tanpa teks.",
+      "induction": "Guru mengimbas frasa sesi awal dan menunjukkan gambar tambahan rekaan guru.",
+      "activities": [
+        {
+          "title": "Kenali gambar baharu",
+          "steps": [
+            "Guru menunjukkan gambar kegiatan pagi tambahan.",
+            "Murid menamakan tindakan atau objek dengan frasa sesuai.",
+            "Guru memodelkan empat frasa sasaran."
+          ]
+        },
+        {
+          "title": "Dengar dan pilih",
+          "steps": [
+            "Guru menyebut tiga frasa tanpa menunjukkan tulisan.",
+            "Murid memilih kad gambar sepadan.",
+            "Pasangan bergilir menyebut frasa dan memilih gambar."
+          ]
+        },
+        {
+          "title": "Semak sebutan",
+          "steps": [
+            "Murid menyebut empat frasa berdasarkan gambar secara individu.",
+            "Guru menguji pengecaman tiga frasa dalam susunan rawak.",
+            "Murid membetulkan sebutan berdasarkan maklum balas."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu frasa baharu tentang kegiatan keluarga.",
+      "emk": "Kasih sayang, kerjasama",
+      "pak21": "Padanan; latihan pasangan",
+      "bbm": "BT1 m/s 2–3, Kad gambar tambahan guru dan BT.",
+      "remedial": "Pilih antara dua gambar dengan bimbingan sebutan.",
+      "extension": "Cipta dua frasa daripada gambar tambahan.",
+      "release_status": "HOLD",
+      "hold_reason": "Sesi pengukuhan cadangan guru; identiti dan pemisahan sesi perlu disahkan."
+    },
+    {
+      "pdp": 3,
+      "source_blob": "0f0dab177a58ee8176879755e098447759367211",
+      "title": "Membeli Bahan Kek",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": 4,
+      "volume": 1,
+      "sk": "2.1 Asas membaca dan memahami",
+      "sp": "2.1.1 (i), (ii) — Membaca dengan sebutan yang betul dan intonasi yang sesuai; perkataan; ayat.",
+      "objective": "Pada akhir PdP, murid dapat membaca enam perkataan dan tiga ayat daripada petikan dengan sebutan dan intonasi sesuai.",
+      "criteria": "Membaca enam perkataan dan tiga ayat daripada petikan dengan sebutan dan intonasi sesuai.",
+      "induction": "Guru menunjukkan gambar bahan membuat kek dan meminta murid menamakan bahan.",
+      "activities": [
+        {
+          "title": "Baca perkataan",
+          "steps": [
+            "Murid meneliti label gambar dan perkataan dalam petikan.",
+            "Guru membimbing bacaan enam perkataan pilihan.",
+            "Murid membaca enam perkataan sambil menunjukkan objek sepadan."
+          ]
+        },
+        {
+          "title": "Baca ayat",
+          "steps": [
+            "Guru memodelkan bacaan tiga ayat tentang pembelian bahan kek.",
+            "Murid membaca ayat tentang bahan, troli dan pembayaran.",
+            "Pasangan menyemak sebutan dan intonasi."
+          ]
+        },
+        {
+          "title": "Bacaan individu",
+          "steps": [
+            "Murid membaca enam perkataan dan tiga ayat pilihan.",
+            "Guru merekod ketepatan bacaan dan intonasi.",
+            "Murid mengulang perkataan atau ayat yang memerlukan bimbingan."
+          ]
+        }
+      ],
+      "closure": "Murid membaca satu perkataan bahan kek dan satu ayat berkaitan.",
+      "emk": "Kerjasama, ketelitian",
+      "pak21": "Bacaan pasangan; latih tubi",
+      "bbm": "BT1 m/s 4, BT dan kad perkataan.",
+      "remedial": "Baca dua perkataan dan satu ayat pendek secara berpandu.",
+      "extension": "Baca ayat tambahan daripada petikan dengan lancar.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 4,
+      "source_blob": "0fc19fcea5003dc66903df4d811b482317e9c2f2",
+      "title": "Kek Hari Lahir",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": 5,
+      "volume": 1,
+      "sk": "3.1 Asas menulis",
+      "sp": "3.1.1 (i), (ii) — Menulis secara mekanis; perkataan; ayat.",
+      "objective": "Pada akhir PdP, murid dapat menyalin lima perkataan dan tiga ayat pendek dengan ejaan tepat serta tulisan kemas.",
+      "criteria": "Menyalin lima perkataan dan tiga ayat pendek dengan ejaan tepat serta tulisan kemas.",
+      "induction": "Guru memaparkan gambar keluarga menyediakan kek hari lahir.",
+      "activities": [
+        {
+          "title": "Perhatikan perkataan",
+          "steps": [
+            "Guru membimbing murid meneliti bahan kek dalam buku teks.",
+            "Murid mengenal lima perkataan sasaran daripada bahan dan konteks.",
+            "Guru memodelkan bentuk huruf yang jelas."
+          ]
+        },
+        {
+          "title": "Salin perkataan dan ayat",
+          "steps": [
+            "Murid menyalin lima perkataan menggunakan garisan buku latihan.",
+            "Guru menyediakan tiga ayat pendek berpandukan bahan.",
+            "Murid menyalin ayat dengan jarak, huruf besar dan noktah sesuai."
+          ]
+        },
+        {
+          "title": "Semak tulisan",
+          "steps": [
+            "Murid membandingkan tulisan dengan contoh guru.",
+            "Guru memeriksa lima perkataan dan tiga ayat.",
+            "Murid membetulkan ejaan atau bentuk huruf yang kurang tepat."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu cara menulis dengan kemas.",
+      "emk": "Kerajinan, kasih sayang",
+      "pak21": "Latihan mekanis; semakan kendiri",
+      "bbm": "BT1 m/s 5, BT, contoh tulisan guru dan buku bergaris.",
+      "remedial": "Salin dua perkataan dan satu ayat dengan garisan panduan.",
+      "extension": "Salin satu ayat tambahan dengan tulisan konsisten.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 6,
+      "source_blob": "81bc1d4112b80b37d0fd45a9603a1e35499d3971",
+      "title": "Kejutan untuk Ibu",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": 6,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.1 (i) — Memahami, mengenal pasti dan menggunakan golongan kata mengikut konteks; kata nama am.",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti lima kata nama am dan membina tiga ayat berdasarkan gambar dengan tepat.",
+      "criteria": "Mengenal pasti lima kata nama am dan membina tiga ayat berdasarkan gambar dengan tepat.",
+      "induction": "Guru menunjukkan gambar sambutan hari lahir dan meminta murid menamakan objek.",
+      "activities": [
+        {
+          "title": "Kenali kata nama am",
+          "steps": [
+            "Murid membaca cerita kejutan hari lahir ibu.",
+            "Guru membimbing pengecaman kata nama am seperti kek, bunga dan hadiah.",
+            "Murid mengenal lima kata nama am daripada bahan."
+          ]
+        },
+        {
+          "title": "Bina ayat",
+          "steps": [
+            "Guru memodelkan ayat menggunakan kata nama am dalam situasi sambutan.",
+            "Murid memilih tiga kata nama am yang sesuai.",
+            "Murid membina tiga ayat lengkap berdasarkan gambar."
+          ]
+        },
+        {
+          "title": "Semak penggunaan",
+          "steps": [
+            "Murid menunjukkan lima kata nama am dan membaca tiga ayat.",
+            "Pasangan menyemak kesesuaian kata dengan konteks.",
+            "Guru menilai hasil dan membetulkan kekeliruan kata nama am dan khas."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu kata nama am dan menggunakannya dalam ayat.",
+      "emk": "Kasih sayang, penghargaan",
+      "pak21": "Pengelasan; komunikasi",
+      "bbm": "BT1 m/s 6, BT, kad kata dan gambar.",
+      "remedial": "Padankan dua objek dengan kata nama am.",
+      "extension": "Bina dua ayat menggunakan kata nama am lain.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 7,
+      "source_blob": "eac26470538246e9500a2c963288fe0c6ce26c48",
+      "title": "Kejutan untuk Ibu",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": 6,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.1 (i) — Memahami, mengenal pasti dan menggunakan golongan kata mengikut konteks; kata nama am.",
+      "objective": "Pada akhir PdP, murid dapat membina empat ayat berlainan menggunakan kata nama am bagi kategori manusia, haiwan, tempat dan benda.",
+      "criteria": "Membina empat ayat berlainan menggunakan kata nama am bagi kategori manusia, haiwan, tempat dan benda.",
+      "induction": "Guru mengimbas empat kategori kata nama am melalui kad tambahan.",
+      "activities": [
+        {
+          "title": "Kelaskan kata",
+          "steps": [
+            "Guru menyediakan empat kategori kata nama am.",
+            "Murid memilih kata daripada kad bertema keluarga.",
+            "Murid mengelaskan kata kepada manusia, haiwan, tempat dan benda."
+          ]
+        },
+        {
+          "title": "Kembangkan frasa",
+          "steps": [
+            "Guru menunjukkan gambar sambutan rekaan guru.",
+            "Murid membentuk empat frasa menggunakan kata pilihan.",
+            "Murid mengembangkan frasa menjadi empat ayat lengkap."
+          ]
+        },
+        {
+          "title": "Semak ayat baharu",
+          "steps": [
+            "Murid membaca empat ayat kepada pasangan.",
+            "Pasangan menyemak kategori dan makna ayat.",
+            "Guru merekod penggunaan empat kata nama am dengan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid membacakan satu ayat hasil sendiri.",
+      "emk": "Kasih sayang, kerjasama",
+      "pak21": "Pengelasan; semakan pasangan",
+      "bbm": "BT1 m/s 6, Kad kategori dan gambar tambahan guru.",
+      "remedial": "Gunakan satu kata setiap kategori dengan rangka ayat.",
+      "extension": "Bina dua ayat baharu tanpa rangka.",
+      "release_status": "HOLD",
+      "hold_reason": "Sesi pengukuhan cadangan guru; identiti dan pemisahan sesi perlu disahkan."
+    },
+    {
+      "pdp": 8,
+      "source_blob": "6f46dd1a3c5546bb01c8492b5f844d10a8156cda",
+      "title": "Hobi Keluarga",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 7,
+      "volume": 1,
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (ii) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; ayat tunggal.",
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menyebut semula empat ayat tunggal berkaitan hobi keluarga dengan tepat.",
+      "criteria": "Mengecam dan menyebut semula empat ayat tunggal berkaitan hobi keluarga dengan tepat.",
+      "induction": "Guru memaparkan ilustrasi hobi dan meminta murid menamakan kegiatan.",
+      "activities": [
+        {
+          "title": "Dengar ayat",
+          "steps": [
+            "Guru membacakan empat ayat tunggal berpandukan gambar hobi.",
+            "Murid mendengar tanpa membaca teks.",
+            "Murid memadankan ayat dengan gambar ahli keluarga dan hobinya."
+          ]
+        },
+        {
+          "title": "Ulang sebutan",
+          "steps": [
+            "Guru memodelkan ayat tunggal dengan sebutan jelas.",
+            "Murid menyebut semula empat ayat secara berkumpulan.",
+            "Pasangan bergilir mengulang ayat dengan gambar sepadan."
+          ]
+        },
+        {
+          "title": "Pentaksiran individu",
+          "steps": [
+            "Guru membacakan empat ayat dalam susunan baharu.",
+            "Murid mengecam dan menyebut semula setiap ayat.",
+            "Guru membimbing pembetulan sebutan dan kelengkapan ayat."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu ayat tunggal tentang hobinya.",
+      "emk": "Menghargai keluarga, kebebasan",
+      "pak21": "Dengar dan ulang; padanan",
+      "bbm": "BT1 m/s 7, BT dan kad gambar hobi.",
+      "remedial": "Ulang dua ayat pendek dengan gambar petunjuk.",
+      "extension": "Sebut satu ayat tunggal baharu berkaitan hobi.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 9,
+      "source_blob": "93ad47d91f7e6805f182a405c4ca8b588b5f6edc",
+      "title": "Kenangan Sukaneka",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 8,
+      "volume": 1,
+      "sk": "2.1 Asas membaca dan memahami",
+      "sp": "2.1.1 (iii), (iv) — Membaca dengan sebutan yang betul dan intonasi yang sesuai; perenggan; petikan.",
+      "objective": "Pada akhir PdP, murid dapat membaca petikan sukaneka dengan sebutan dan intonasi sesuai serta menyatakan tiga fakta sokongan.",
+      "criteria": "Membaca petikan sukaneka dengan sebutan dan intonasi sesuai serta menyatakan tiga fakta sokongan.",
+      "induction": "Guru mengaitkan gambar sukaneka dengan pengalaman murid.",
+      "activities": [
+        {
+          "title": "Baca perenggan",
+          "steps": [
+            "Guru memodelkan bacaan perenggan pertama tentang sukaneka.",
+            "Murid membaca secara bergilir dengan jeda sesuai.",
+            "Murid menandakan perkataan yang memerlukan bimbingan."
+          ]
+        },
+        {
+          "title": "Baca petikan dan dialog",
+          "steps": [
+            "Guru membimbing intonasi ucapan tahniah dan terima kasih.",
+            "Murid membaca petikan lengkap secara berpasangan.",
+            "Murid mengenal tiga fakta berdasarkan petikan."
+          ]
+        },
+        {
+          "title": "Semak kelancaran",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Guru menyemak sebutan, jeda dan intonasi serta tiga fakta sokongan.",
+            "Murid mengulang bahagian yang belum lancar."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu fakta dan membaca ayat buktinya.",
+      "emk": "Sokongan keluarga, kesihatan",
+      "pak21": "Bacaan mekanis; bacaan pasangan",
+      "bbm": "BT1 m/s 8, BT dan senarai semak bacaan.",
+      "remedial": "Baca satu perenggan pendek dengan bimbingan.",
+      "extension": "Baca petikan tambahan dengan intonasi dialog sesuai.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 11,
+      "source_blob": "cc808aafff10340de66b96798908749cd31163fa",
+      "title": "Adikku Sayang",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 10,
+      "volume": 1,
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.1.1 (i) — Bercerita, dan menuturkan dialog yang mengandungi gaya bahasa yang indah; simpulan bahasa.",
+      "objective": "Pada akhir PdP, murid dapat menuturkan dialog yang mengandungi empat simpulan bahasa serta menerangkan dua maksud dengan tepat.",
+      "criteria": "Menuturkan dialog yang mengandungi empat simpulan bahasa serta menerangkan dua maksud dengan tepat.",
+      "induction": "Guru memperkenalkan dua ungkapan daripada dialog tentang Amar.",
+      "activities": [
+        {
+          "title": "Tafsir simpulan bahasa",
+          "steps": [
+            "Murid membaca dialog Hana dan Soo Mei.",
+            "Guru membimbing maksud otak cair, panjang akal, ringan tulang dan buah hati.",
+            "Murid memadankan empat ungkapan dengan maksud sesuai."
+          ]
+        },
+        {
+          "title": "Lakonkan dialog",
+          "steps": [
+            "Guru memodelkan penggunaan ungkapan dalam perbualan santun.",
+            "Murid berlatih dialog mengandungi empat simpulan bahasa.",
+            "Pasangan bertukar peranan dan membetulkan sebutan."
+          ]
+        },
+        {
+          "title": "Semak ungkapan",
+          "steps": [
+            "Murid menuturkan dialog pilihan.",
+            "Murid menerangkan dua maksud simpulan bahasa yang digunakan.",
+            "Guru menilai penggunaan ungkapan dan ketepatan maksud."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu simpulan bahasa dan maksudnya.",
+      "emk": "Kasih sayang, kesyukuran",
+      "pak21": "Lakonan; padanan maksud",
+      "bbm": "BT1 m/s 10, BT dan kad ungkapan.",
+      "remedial": "Padankan dua simpulan bahasa dengan maksud sebelum berlakon.",
+      "extension": "Bina dialog baharu menggunakan dua simpulan bahasa.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 12,
+      "source_blob": "aef7923b2519b025479745be087e11403ab4e266",
+      "title": "Hamster Kesayangan Hani",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 11,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.1 (ii) — Memahami, mengenal pasti dan menggunakan golongan kata mengikut konteks; kata nama khas.",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti lima kata nama khas dan melengkapkan tiga ayat cerita dengan penggunaan huruf besar yang tepat.",
+      "criteria": "Mengenal pasti lima kata nama khas dan melengkapkan tiga ayat cerita dengan penggunaan huruf besar yang tepat.",
+      "induction": "Guru memaparkan gambar hamster dan meminta murid membezakan nama haiwan daripada nama khusus.",
+      "activities": [
+        {
+          "title": "Kenali kata nama khas",
+          "steps": [
+            "Murid membaca cerita hamster Cici.",
+            "Guru membimbing pengecaman nama watak, haiwan, tempat dan klinik.",
+            "Murid mengenal lima kata nama khas daripada bahan."
+          ]
+        },
+        {
+          "title": "Lengkapkan cerita",
+          "steps": [
+            "Guru memodelkan penggunaan huruf besar pada nama khas.",
+            "Murid melengkapkan tiga ayat tambahan guru berdasarkan konteks cerita.",
+            "Murid membaca ayat yang dilengkapkan kepada pasangan."
+          ]
+        },
+        {
+          "title": "Semak kata dan ayat",
+          "steps": [
+            "Murid menunjukkan lima kata nama khas.",
+            "Guru menyemak tiga ayat dan huruf besar.",
+            "Murid membetulkan nama khas yang kurang tepat."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu kata nama khas daripada cerita.",
+      "emk": "Menyayangi haiwan, prihatin",
+      "pak21": "Pengelasan; semakan pasangan",
+      "bbm": "BT1 m/s 11, BT dan kad nama khas.",
+      "remedial": "Padankan dua nama khas dengan gambar atau watak.",
+      "extension": "Bina dua ayat baharu menggunakan kata nama khas.",
+      "release_status": "HOLD",
+      "hold_reason": "Calon padanan bank asal; BA dan semakan produksi belum disahkan."
+    },
+    {
+      "pdp": 13,
+      "source_blob": "41432ea056a7bcafe2f553599ad41e9520442bd2",
+      "title": "Hamster Kesayangan Hani",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 11,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.1 (ii) — Memahami, mengenal pasti dan menggunakan golongan kata mengikut konteks; kata nama khas.",
+      "objective": "Pada akhir PdP, murid dapat membina empat ayat baharu menggunakan kata nama khas orang, haiwan, tempat dan premis dengan huruf besar yang tepat.",
+      "criteria": "Membina empat ayat baharu menggunakan kata nama khas orang, haiwan, tempat dan premis dengan huruf besar yang tepat.",
+      "induction": "Guru mengimbas nama khas dalam cerita dan menunjukkan gambar susulan rekaan guru.",
+      "activities": [
+        {
+          "title": "Pilih nama khas",
+          "steps": [
+            "Guru memaparkan empat kategori kata nama khas.",
+            "Murid memilih contoh orang, haiwan, tempat dan premis.",
+            "Murid mengelaskan empat kad nama dengan tepat."
+          ]
+        },
+        {
+          "title": "Bina ayat susulan",
+          "steps": [
+            "Guru memberikan situasi tambahan Cici pulang dari klinik.",
+            "Murid membina empat ayat baharu dengan nama khas pilihan.",
+            "Murid menyemak penggunaan huruf besar bersama pasangan."
+          ]
+        },
+        {
+          "title": "Semak ayat sendiri",
+          "steps": [
+            "Murid membaca empat ayat hasil sendiri.",
+            "Guru menilai ketepatan nama khas dan makna ayat.",
+            "Murid membetulkan ejaan serta huruf besar jika perlu."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu nama khas dan kategorinya.",
+      "emk": "Prihatin, menyayangi haiwan",
+      "pak21": "Pengelasan; semakan rakan",
+      "bbm": "BT1 m/s 11, Kad nama dan gambar tambahan guru.",
+      "remedial": "Gunakan rangka dua ayat dengan pilihan nama khas.",
+      "extension": "Bina cerita ringkas menggunakan empat nama khas.",
+      "release_status": "HOLD",
+      "hold_reason": "Sesi pengukuhan cadangan guru; identiti dan pemisahan sesi perlu disahkan."
+    }
+  ]
+}

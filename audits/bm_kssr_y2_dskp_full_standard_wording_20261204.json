@@ -1,0 +1,911 @@
+{
+  "status": "DRAFT_STANDARD_WORDING_ONLY",
+  "source": "DSKP Bahasa Melayu SK Tahun 2, KPM 2016, printed pp29–41",
+  "source_url": "https://drive.google.com/file/d/1uxmBLWILcferhst8FSsZLn8WCIrr1Nx1/view",
+  "note": "Transcribed SK/SP phrases from directly extracted text, punctuation normalized for print. 1.1.1 extracted sub-number sequence ambiguous; BT1 p75 and BT2 p64 support code/skill sequence. This is not a release or validation of every lesson-to-code mapping. Five special cases handled separately by final-six overlay.",
+  "excluded": [
+    71,
+    94,
+    98,
+    130,
+    131
+  ],
+  "records": [
+    {
+      "pdp": 48,
+      "original_sp": "1.1.2 (iv)",
+      "code": "1.1.2 (iv)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (iv) — Mendengar, memahami, dan memberikan respons terhadap; permintaan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 49,
+      "original_sp": "2.2.1 (iii)",
+      "code": "2.2.1 (iii)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (iii) — Membaca, memahami dan mengenal pasti; isi tersirat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 50,
+      "original_sp": "3.2.2 (i), (ii)",
+      "code": "3.2.2 (i), (ii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.2 (i), (ii) — Membina dan menulis jawapan pemahaman dengan berdasarkan soalan; bertumpu; bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 51,
+      "original_sp": "4.2.1 (ii)",
+      "code": "4.2.1 (ii)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.1 (ii) — Melafazkan dan mengenal pasti ciri-ciri pantun; rima akhir dan jeda.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 52,
+      "original_sp": "5.1.3 (iv)",
+      "code": "5.1.3 (iv)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.3 (iv) — Memahami, mengenal pasti dan menggunakan kata adjektif mengikut konteks; bentuk.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 53,
+      "original_sp": "1.1.3 (i)",
+      "code": "1.1.3 (i)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.3 (i) — Mendengar, dan memberikan respons dengan membuat tafsiran terhadap; soalan bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 54,
+      "original_sp": "2.2.1 (iv)",
+      "code": "2.2.1 (iv)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (iv) — Membaca, memahami dan mengenal pasti; idea utama.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 55,
+      "original_sp": "3.2.2 (ii)",
+      "code": "3.2.2 (ii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.2 (ii) — Membina dan menulis jawapan pemahaman dengan berdasarkan soalan; bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 56,
+      "original_sp": "4.2.1 (iii)",
+      "code": "4.2.1 (iii)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.1 (iii) — Melafazkan dan mengenal pasti ciri-ciri pantun; format penulisan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 57,
+      "original_sp": "5.1.3 (v)",
+      "code": "5.1.3 (v)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.3 (v) — Memahami, mengenal pasti dan menggunakan kata adjektif mengikut konteks; waktu.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 58,
+      "original_sp": "2.2.1 (iv)",
+      "code": "2.2.1 (iv)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (iv) — Membaca, memahami dan mengenal pasti; idea utama.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 59,
+      "original_sp": "3.2.2 (ii)",
+      "code": "3.2.2 (ii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.2 (ii) — Membina dan menulis jawapan pemahaman dengan berdasarkan soalan; bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 60,
+      "original_sp": "4.2.1 (iii)",
+      "code": "4.2.1 (iii)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.1 (iii) — Melafazkan dan mengenal pasti ciri-ciri pantun; format penulisan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 61,
+      "original_sp": "5.1.4 (i)",
+      "code": "5.1.4 (i)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (i) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata hubung.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 62,
+      "original_sp": "1.1.3 (ii)",
+      "code": "1.1.3 (ii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.3 (ii) — Mendengar, dan memberikan respons dengan membuat tafsiran terhadap; pesanan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 63,
+      "original_sp": "2.2.1 (v)",
+      "code": "2.2.1 (v)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (v) — Membaca, memahami dan mengenal pasti; idea sampingan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 64,
+      "original_sp": "3.2.3",
+      "code": "3.2.3",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.3 — Menyusun dan mencatat maklumat yang bermakna tentang sesuatu perkara.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 65,
+      "original_sp": "5.1.4 (ii)",
+      "code": "5.1.4 (ii)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (ii) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata sendi nama.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 66,
+      "original_sp": "5.1.4 (ii)",
+      "code": "5.1.4 (ii)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (ii) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata sendi nama.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 67,
+      "original_sp": "5.1.4 (iii)",
+      "code": "5.1.4 (iii)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (iii) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata arah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 68,
+      "original_sp": "5.1.4 (iii)",
+      "code": "5.1.4 (iii)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (iii) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata arah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 69,
+      "original_sp": "5.1.4 (ii), (iii)",
+      "code": "5.1.4 (ii), (iii)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (ii), (iii) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata sendi nama; kata arah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 70,
+      "original_sp": "2.2.1 (v)",
+      "code": "2.2.1 (v)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (v) — Membaca, memahami dan mengenal pasti; idea sampingan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 72,
+      "original_sp": "1.2.1",
+      "code": "1.2.1",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.1 — Bertutur untuk menjelaskan sesuatu perkara secara bertatasusila mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 73,
+      "original_sp": "2.2.1 (vi)",
+      "code": "2.2.1 (vi)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (vi) — Membaca, memahami dan mengenal pasti; idea keseluruhan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 74,
+      "original_sp": "3.2.4 (i), (ii)",
+      "code": "3.2.4 (i), (ii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.4 (i), (ii) — Menulis sesuatu yang diimlakkan; perkataan; frasa.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 75,
+      "original_sp": "4.2.2 (i)",
+      "code": "4.2.2 (i)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.2 (i) — Menyanyikan lagu dengan sebutan yang betul dan intonasi yang sesuai serta melakukan aksi mengikut lirik; lagu kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 76,
+      "original_sp": "5.1.4 (iv)",
+      "code": "5.1.4 (iv)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (iv) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata tanya.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 77,
+      "original_sp": "1.2.1",
+      "code": "1.2.1",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.1 — Bertutur untuk menjelaskan sesuatu perkara secara bertatasusila mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 78,
+      "original_sp": "2.2.1 (vi)",
+      "code": "2.2.1 (vi)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (vi) — Membaca, memahami dan mengenal pasti; idea keseluruhan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 79,
+      "original_sp": "3.2.4 (i), (ii)",
+      "code": "3.2.4 (i), (ii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.4 (i), (ii) — Menulis sesuatu yang diimlakkan; perkataan; frasa.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 80,
+      "original_sp": "4.2.2 (i)",
+      "code": "4.2.2 (i)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.2 (i) — Menyanyikan lagu dengan sebutan yang betul dan intonasi yang sesuai serta melakukan aksi mengikut lirik; lagu kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 81,
+      "original_sp": "1.2.2",
+      "code": "1.2.2",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.2 — Bertutur dan menjelaskan maklumat yang tersurat dan tersirat dengan menggunakan idea yang kritis dan kreatif.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 82,
+      "original_sp": "2.3.1 (i)",
+      "code": "2.3.1 (i)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (i) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; lagu kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 83,
+      "original_sp": "3.2.4 (iii)",
+      "code": "3.2.4 (iii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.4 (iii) — Menulis sesuatu yang diimlakkan; ayat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 84,
+      "original_sp": "5.1.4 (v)",
+      "code": "5.1.4 (v)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (v) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata perintah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 85,
+      "original_sp": "5.1.2 (i)",
+      "code": "5.1.2 (i)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.2 (i) — Memahami, mengenal pasti dan menggunakan kata kerja mengikut konteks; kata kerja aktif transitif.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 86,
+      "original_sp": "1.1.1",
+      "code": "1.1.1 (i), (ii), (iii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (i), (ii), (iii) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; frasa; ayat tunggal; ayat majmuk.",
+      "source_note": "BT1 p75 / BT2 p64 confirms subcode sequence; DSKP extracted numbering ambiguous."
+    },
+    {
+      "pdp": 87,
+      "original_sp": "2.3.1 (ii)",
+      "code": "2.3.1 (ii)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (ii) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; cerita.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 88,
+      "original_sp": "3.3.1 (i)",
+      "code": "3.3.1 (i)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.1 (i) — Menghasilkan penulisan naratif dan bukan naratif secara; separa terkawal.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 89,
+      "original_sp": "5.1.4 (vi)",
+      "code": "5.1.4 (vi)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (vi) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata seru.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 90,
+      "original_sp": "5.1.4 (v), (vi)",
+      "code": "5.1.4 (v), (vi)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.4 (v), (vi) — Memahami, mengenal pasti dan menggunakan kata tugas mengikut konteks; kata perintah; kata seru.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 91,
+      "original_sp": "1.1.1",
+      "code": "1.1.1 (i), (ii), (iii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (i), (ii), (iii) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; frasa; ayat tunggal; ayat majmuk.",
+      "source_note": "BT1 p75 / BT2 p64 confirms subcode sequence; DSKP extracted numbering ambiguous."
+    },
+    {
+      "pdp": 92,
+      "original_sp": "2.3.1 (iii)",
+      "code": "2.3.1 (ii)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (ii) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; cerita.",
+      "source_note": "BT1 p76; story (ii), separate repeat session remains held."
+    },
+    {
+      "pdp": 93,
+      "original_sp": "3.3.1 (i)",
+      "code": "3.3.1 (i)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.1 (i) — Menghasilkan penulisan naratif dan bukan naratif secara; separa terkawal.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 95,
+      "original_sp": "1.1.2 (i)",
+      "code": "1.1.2 (i)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (i) — Mendengar, memahami, dan memberikan respons terhadap; soalan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 96,
+      "original_sp": "2.3.1 (iii)",
+      "code": "2.3.1 (iii)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (iii) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; pantun.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 97,
+      "original_sp": "3.3.1 (i)",
+      "code": "3.3.1 (i)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.1 (i) — Menghasilkan penulisan naratif dan bukan naratif secara; separa terkawal.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 99,
+      "original_sp": "5.2.1 (i)",
+      "code": "5.2.1 (i)",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (i) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata dasar.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 100,
+      "original_sp": "1.1.2 (ii)",
+      "code": "1.1.2 (ii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (ii) — Mendengar, memahami, dan memberikan respons terhadap; suruhan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 101,
+      "original_sp": "2.3.1 (iv)",
+      "code": "2.3.1 (iv)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (iv) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; petikan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 102,
+      "original_sp": "3.3.2 (i)",
+      "code": "3.3.2 (i)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.2 (i) — Mengedit dan memurnikan hasil penulisan daripada aspek; ejaan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 103,
+      "original_sp": "4.2.2 (ii)",
+      "code": "4.2.2 (ii)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.2 (ii) — Menyanyikan lagu dengan sebutan yang betul dan intonasi yang sesuai serta melakukan aksi mengikut lirik; lagu rakyat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 104,
+      "original_sp": "5.2.1 (ii)",
+      "code": "5.2.1 (ii)",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (ii) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata tunggal.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 105,
+      "original_sp": "5.2.1 (iii)",
+      "code": "5.2.1 (iii)",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (iii) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata berimbuhan awalan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 106,
+      "original_sp": "1.1.2 (iii)",
+      "code": "1.1.2 (iii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (iii) — Mendengar, memahami, dan memberikan respons terhadap; pesanan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 107,
+      "original_sp": "2.3.2 (i)",
+      "code": "2.3.2 (i)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.2 (i) — Membaca dan mempersembahkan karya sastera dan bukan sastera dengan sebutan yang betul dan intonasi yang sesuai; lagu kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 108,
+      "original_sp": "3.3.2 (ii)",
+      "code": "3.3.2 (ii)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.2 (ii) — Mengedit dan memurnikan hasil penulisan daripada aspek; tanda baca.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 109,
+      "original_sp": "4.2.3 (i), (ii)",
+      "code": "4.2.3 (i), (ii)",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.2.3 (i), (ii) — Mendeklamasikan dan mengenal pasti ciri-ciri sajak; bentuk bebas; rangkap.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 110,
+      "original_sp": "5.2.1 (iv)",
+      "code": "5.2.1 (iv)",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (iv) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata berimbuhan akhiran.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 111,
+      "original_sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "code": "5.2.1 (i), (ii), (iii), (iv)",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (i), (ii), (iii), (iv) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata dasar; kata tunggal; kata berimbuhan awalan; kata berimbuhan akhiran.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 112,
+      "original_sp": "2.3.2 (i)",
+      "code": "2.3.2 (i)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.2 (i) — Membaca dan mempersembahkan karya sastera dan bukan sastera dengan sebutan yang betul dan intonasi yang sesuai; lagu kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 113,
+      "original_sp": "5.2.1 (i)–(iv)",
+      "code": "5.2.1 (i), (ii), (iii), (iv)",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (i), (ii), (iii), (iv) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata dasar; kata tunggal; kata berimbuhan awalan; kata berimbuhan akhiran.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 114,
+      "original_sp": "1.1.2 (iv)",
+      "code": "1.1.2 (iv)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.2 (iv) — Mendengar, memahami, dan memberikan respons terhadap; permintaan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 115,
+      "original_sp": "2.3.2 (ii)",
+      "code": "2.3.2 (ii)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.2 (ii) — Membaca dan mempersembahkan karya sastera dan bukan sastera dengan sebutan yang betul dan intonasi yang sesuai; cerita.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 116,
+      "original_sp": "3.3.2 (iii)",
+      "code": "3.3.2 (iii)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.2 (iii) — Mengedit dan memurnikan hasil penulisan daripada aspek; penggunaan kata.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 117,
+      "original_sp": "4.3.1 (i)",
+      "code": "4.3.1 (i)",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif",
+      "sp": "4.3.1 (i) — Mencipta secara separa terkawal dan mempersembahkan; pantun empat kerat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 118,
+      "original_sp": "5.2.2",
+      "code": "5.2.2",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.2 — Memahami, mengenal pasti dan menggunakan kata majmuk mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 119,
+      "original_sp": "5.2.3",
+      "code": "5.2.3",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.3 — Memahami, mengenal pasti dan menggunakan kata ganda mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 120,
+      "original_sp": "1.1.3 (i)",
+      "code": "1.1.3 (i)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.3 (i) — Mendengar, dan memberikan respons dengan membuat tafsiran terhadap; soalan bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 121,
+      "original_sp": "2.3.2 (iii)",
+      "code": "2.3.2 (iii)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.2 (iii) — Membaca dan mempersembahkan karya sastera dan bukan sastera dengan sebutan yang betul dan intonasi yang sesuai; pantun.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 122,
+      "original_sp": "3.2.1 (iv)",
+      "code": "3.2.1 (iv)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.1 (iv) — Membina dan menulis; perenggan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 123,
+      "original_sp": "4.3.1 (ii)",
+      "code": "4.3.1 (ii)",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif",
+      "sp": "4.3.1 (ii) — Mencipta secara separa terkawal dan mempersembahkan; sajak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 124,
+      "original_sp": "5.3.1 (i)",
+      "code": "5.3.1 (i)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.1 (i) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; pola ayat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 125,
+      "original_sp": "5.3.1 (ii)",
+      "code": "5.3.1 (ii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.1 (ii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat penyata.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 126,
+      "original_sp": "1.1.3 (ii)",
+      "code": "1.1.3 (ii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.3 (ii) — Mendengar, dan memberikan respons dengan membuat tafsiran terhadap; pesanan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 127,
+      "original_sp": "2.3.2 (iv)",
+      "code": "2.3.2 (iv)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.2 (iv) — Membaca dan mempersembahkan karya sastera dan bukan sastera dengan sebutan yang betul dan intonasi yang sesuai; petikan bukan sastera.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 128,
+      "original_sp": "3.2.2 (i), (ii)",
+      "code": "3.2.2 (i), (ii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.2 (i), (ii) — Membina dan menulis jawapan pemahaman dengan berdasarkan soalan; bertumpu; bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 129,
+      "original_sp": "5.3.1 (iii)",
+      "code": "5.3.1 (iii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.1 (iii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat tanya dengan kata tanya.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 132,
+      "original_sp": "1.2.1",
+      "code": "1.2.1",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.1 — Bertutur untuk menjelaskan sesuatu perkara secara bertatasusila mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 133,
+      "original_sp": "2.2.1 (i)",
+      "code": "2.2.1 (i)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (i) — Membaca, memahami dan mengenal pasti; kosa kata.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 134,
+      "original_sp": "3.2.3",
+      "code": "3.2.3",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.3 — Menyusun dan mencatat maklumat yang bermakna tentang sesuatu perkara.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 135,
+      "original_sp": "4.3.2 (i)",
+      "code": "4.3.2 (i)",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif",
+      "sp": "4.3.2 (i) — Mempersembahkan cerita; cerita haiwan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 136,
+      "original_sp": "5.3.1 (iv)",
+      "code": "5.3.1 (iv)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.1 (iv) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat perintah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 137,
+      "original_sp": "1.2.2",
+      "code": "1.2.2",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.2 — Bertutur dan menjelaskan maklumat yang tersurat dan tersirat dengan menggunakan idea yang kritis dan kreatif.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 138,
+      "original_sp": "2.2.1 (ii), (iii)",
+      "code": "2.2.1 (ii), (iii)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (ii), (iii) — Membaca, memahami dan mengenal pasti; isi tersurat; isi tersirat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 139,
+      "original_sp": "3.2.4 (i), (ii), (iii)",
+      "code": "3.2.4 (i), (ii), (iii)",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.4 (i), (ii), (iii) — Menulis sesuatu yang diimlakkan; perkataan; frasa; ayat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 140,
+      "original_sp": "4.3.2 (ii)",
+      "code": "4.3.2 (ii)",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif",
+      "sp": "4.3.2 (ii) — Mempersembahkan cerita; cerita jenaka.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 141,
+      "original_sp": "5.3.2 (i)",
+      "code": "5.3.2 (i)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.2 (i) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat dasar.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 142,
+      "original_sp": "5.3.2 (ii)",
+      "code": "5.3.2 (ii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.2 (ii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat tunggal.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 143,
+      "original_sp": "1.1.3 (i)",
+      "code": "1.1.3 (i)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.3 (i) — Mendengar, dan memberikan respons dengan membuat tafsiran terhadap; soalan bercapah.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 144,
+      "original_sp": "2.2.1 (iv), (v)",
+      "code": "2.2.1 (iv), (v)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (iv), (v) — Membaca, memahami dan mengenal pasti; idea utama; idea sampingan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 145,
+      "original_sp": "3.3.1 (i)",
+      "code": "3.3.1 (i)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.1 (i) — Menghasilkan penulisan naratif dan bukan naratif secara; separa terkawal.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 146,
+      "original_sp": "5.3.2 (iii)",
+      "code": "5.3.2 (iii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.2 (iii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat majmuk.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 147,
+      "original_sp": "5.1.2 (i)",
+      "code": "5.1.2 (i)",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.2 (i) — Memahami, mengenal pasti dan menggunakan kata kerja mengikut konteks; kata kerja aktif transitif.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 148,
+      "original_sp": "5.3.2 (ii), (iii)",
+      "code": "5.3.2 (ii), (iii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.2 (ii), (iii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat tunggal; ayat majmuk.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 149,
+      "original_sp": "5.3.2 (ii), (iii)",
+      "code": "5.3.2 (ii), (iii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.2 (ii), (iii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat tunggal; ayat majmuk.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 150,
+      "original_sp": "1.1.1 (iii)",
+      "code": "1.1.1 (iii)",
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (iii) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; ayat majmuk.",
+      "source_note": "BT1 p75 / BT2 p64 confirms subcode sequence; DSKP extracted numbering ambiguous."
+    },
+    {
+      "pdp": 151,
+      "original_sp": "2.2.1 (vi)",
+      "code": "2.2.1 (vi)",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan grafik dan bukan grafik",
+      "sp": "2.2.1 (vi) — Membaca, memahami dan mengenal pasti; idea keseluruhan.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 152,
+      "original_sp": "3.2.3",
+      "code": "3.2.3",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna",
+      "sp": "3.2.3 — Menyusun dan mencatat maklumat yang bermakna tentang sesuatu perkara.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 153,
+      "original_sp": "4.3.3 (i)",
+      "code": "4.3.3 (i)",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif",
+      "sp": "4.3.3 (i) — Mempersembahkan lagu; kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 154,
+      "original_sp": "5.2.2",
+      "code": "5.2.2",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.2 — Memahami, mengenal pasti dan menggunakan kata majmuk mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 155,
+      "original_sp": "1.2.1",
+      "code": "1.2.1",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.1 — Bertutur untuk menjelaskan sesuatu perkara secara bertatasusila mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 156,
+      "original_sp": "2.3.1 (i)",
+      "code": "2.3.1 (i)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (i) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; lagu kanak-kanak.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 157,
+      "original_sp": "3.3.2 (iii)",
+      "code": "3.3.2 (iii)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.2 (iii) — Mengedit dan memurnikan hasil penulisan daripada aspek; penggunaan kata.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 158,
+      "original_sp": "4.3.3 (ii)",
+      "code": "4.3.3 (ii)",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif",
+      "sp": "4.3.3 (ii) — Mempersembahkan lagu; rakyat.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 159,
+      "original_sp": "5.2.3",
+      "code": "5.2.3",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.3 — Memahami, mengenal pasti dan menggunakan kata ganda mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 160,
+      "original_sp": "1.2.2",
+      "code": "1.2.2",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan",
+      "sp": "1.2.2 — Bertutur dan menjelaskan maklumat yang tersurat dan tersirat dengan menggunakan idea yang kritis dan kreatif.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 161,
+      "original_sp": "2.3.2 (iv)",
+      "code": "2.3.2 (iv)",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.2 (iv) — Membaca dan mempersembahkan karya sastera dan bukan sastera dengan sebutan yang betul dan intonasi yang sesuai; petikan bukan sastera.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 162,
+      "original_sp": "3.3.2 (i), (ii), (iii)",
+      "code": "3.3.2 (i), (ii), (iii)",
+      "sk": "3.3 Menghasilkan penulisan",
+      "sp": "3.3.2 (i), (ii), (iii) — Mengedit dan memurnikan hasil penulisan daripada aspek; ejaan; tanda baca; penggunaan kata.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 163,
+      "original_sp": "5.3.2 (ii), (iii)",
+      "code": "5.3.2 (ii), (iii)",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.2 (ii), (iii) — Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; ayat tunggal; ayat majmuk.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    },
+    {
+      "pdp": 164,
+      "original_sp": "5.2.3",
+      "code": "5.2.3",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.3 — Memahami, mengenal pasti dan menggunakan kata ganda mengikut konteks.",
+      "source_note": "DSKP standard wording matched to draft code; textbook lesson mapping not automatically approved."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+name: BM KSSR T2 private staged print QA
+on:
+  push:
+    branches: [draft/bm-kssr-y2-premium-048-052-20261204]
+    paths:
+      - 'tools/bm_kssr_y2_premium_print_candidate_20261204.py'
+      - '.github/workflows/bm-kssr-y2-premium-print-qa.yml'
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install python-docx pymupdf beautifulsoup4
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - name: Validate manifest, render Word and compare PDF
+        run: |
+          mkdir -p /tmp/bm-print-qa/word /tmp/bm-print-qa/pdf
+          python - <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          from docx import Document
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL, reflection_text, print_record, render_numbers, early_records
+          assert len(sources())==117
+          assert len(rpt_rows())==164
+          assert len(early_records())==47
+          assert render_numbers()==list(range(1,165))
+          from web.kp2027_pilot_teacher_fields import TeacherFieldError
+          teacher={"teacher_class":"2 Bestari","teacher_date":"2027-01-11","teacher_start":"08:00","teacher_end":"09:00","teacher_students":"28"}
+          manual=dict(teacher,reflection_mode="manual",reflection="Murid memerlukan latihan susulan berdasarkan hasil pemerhatian.")
+          for n in (1,23,47,48,94,164):
+              for payload in (teacher,manual):
+                  d=Document(BytesIO(draft_word(n,payload)))
+                  header=d.tables[0].cell(0,1).text
+                  for value in ("2 Bestari","11/01/2027","08:00 - 09:00","28"):
+                      assert value in header,(n,value)
+                  expected=payload.get("reflection",reflection_text(print_record(n)["criteria"]))
+                  assert d.tables[3].cell(1,1).text==expected
+          for invalid in ({"teacher_students":"201"},{"teacher_start":"08:00"},{"reflection_mode":"manual"},{"reflection":"not manual"},{"unexpected":"x"}):
+              try:draft_word(1,invalid)
+              except TeacherFieldError:pass
+              else:raise AssertionError("Invalid teacher fields accepted")
+          Path("/tmp/bm-print-qa/word/PERSONALIZED.docx").write_bytes(draft_word(1,manual))
+          for n in render_numbers():
+              r=print_record(n)
+              target=r['criteria'].strip().rstrip('.')
+              assert reflection_text(target)==f'____ daripada ____ murid dapat {target[0].lower()+target[1:]}. ____ murid memerlukan bimbingan lanjut.',n
+          for n in render_numbers():
+              raw=draft_word(n); d=Document(BytesIO(raw))
+              assert len(d.tables)==4
+              assert d.tables[0].cell(0,0).text.startswith("Subjek")
+              assert d.tables[0].cell(0,1).text.startswith("Maklumat Kelas")
+              assert all(abs(sum(c.width.cm for c in t.columns)-18.5)<.03 for t in d.tables)
+              p=d.tables[2].cell(1,1).paragraphs
+              assert len(p)==12
+              assert d.tables[3].cell(1,0).text=='Refleksi'
+              assert d.tables[3].cell(1,1).text==reflection_text(print_record(n)['criteria'])
+              for i,a in enumerate(print_record(n)["activities"]):
+                  assert p[4*i].runs[0].bold
+                  assert p[4*i].text.startswith(f"Aktiviti {i+1}")
+                  for j,s in enumerate(a["steps"],1):
+                      assert p[4*i+j].text==f"{j}.\t{s}"
+              Path(f"/tmp/bm-print-qa/word/PdP{n:03d}.docx").write_bytes(raw)
+          PY
+          libreoffice -env:UserInstallation=file:///tmp/bm-kssr-lo --headless --convert-to pdf --outdir /tmp/bm-print-qa/pdf /tmp/bm-print-qa/word/*.docx
+          python - <<'PY'
+          import fitz
+          from pathlib import Path
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text, FOLLOWUP_DRAFTS, print_record, last_six_overlay, render_numbers, early_records
+          with fitz.open("/tmp/bm-print-qa/pdf/PERSONALIZED.pdf") as personalized:
+              assert len(personalized)==1
+              text=norm(personalized[0].get_text())
+              for value in ("2 Bestari","11/01/2027","08:00 - 09:00","28","Murid memerlukan latihan susulan berdasarkan hasil pemerhatian."):
+                  assert value in text,value
+          paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("PdP*.pdf"))
+          assert len(paths)==len(render_numbers())==164
+          for n,path in zip(render_numbers(),paths):
+              assert path.stem==f"PdP{n:03d}"
+              with fitz.open(path) as d:
+                  assert len(d)==1,(n,len(d))
+                  p=d[0]
+                  assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
+                  t=norm(p.get_text()); r=print_record(n); ref=print_reference(n)
+                  for v in (r["title"],ref["sk"],ref["sp"],r["criteria"],r["remedial"],r["extension"],*(s for a in r["activities"] for s in a["steps"])):
+                      assert "".join(v.replace("\u00ad","").split()) in "".join(t.replace("\u00ad","").split()),(n,v,repr(t))
+                  assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
+                  assert "DRAF SEMAKAN" in t
+                  if n in last_six_overlay() or n in early_records():assert "Padanan akhir belum diluluskan" in t
+                  if n in FOLLOWUP_DRAFTS or n in (2,7,13,17,22,34,35,36,43,44):assert "Sesi susulan belum disahkan" in t
+                  # PDF line wrapping can split words and blank-count underscores.
+                  def compact(v):return "".join(v.replace("\u00ad","").split())
+                  expected=reflection_text(r["criteria"])
+                  label=p.search_for("Refleksi")
+                  assert len(label)==1,(n,"reflection label")
+                  # Check the lower-right content area independently of the
+                  # criterion printed above; retain exact non-space characters.
+                  area=fitz.Rect(167,max(0,label[0].y0-28),p.rect.width-20,p.rect.height-12)
+                  actual=p.get_text(clip=area,sort=True)
+                  assert compact(expected) in compact(actual),(n,"reflection",repr(expected),repr(actual))
+                  assert "murid mencapai kriteria kejayaan" not in t
+                  if "+ PKJR" in r["title"]:assert "PKJR belum disahkan" in t
+                  if n in (75,80,103,107,112,153,158):assert "Melodi belum disahkan" in t
+                  print("PASS",n,"one A4; content and header")
+          PY
+      - name: Remove temporary print files
+        if: always()
+        run: rm -rf /tmp/bm-print-qa
