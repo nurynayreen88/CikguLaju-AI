@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0c7669">
+<meta name="cikgulaju-english-v2-enabled" content="0">
 <title>CikguLaju AI — Web</title>
 <link rel="icon" type="image/svg+xml" href="/assets/cikgulaju-logo.svg">
 <style>
@@ -2637,6 +2638,7 @@ year.addEventListener("change",async()=>{
    {value:"BM_SK_KP2027",label:"Bahasa Melayu SK (KP2027)"},
    {value:"PJ_KP2027",label:"Pendidikan Jasmani (KP2027)"},
    {value:"ENGLISH_SK_KP2027",label:"Bahasa Inggeris SK — V1 (KP2027)"},
+   ...(document.querySelector('meta[name="cikgulaju-english-v2-enabled"]')?.content==="1"?[{value:"ENGLISH_SK_KP2027_V2",label:"Bahasa Inggeris SK — V2 (Text Book Based)"}]:[]),
    {value:"MORAL_KP2027",label:"Pendidikan Moral (KP2027)"},
    {value:"ARABIC_KP2027",label:"Bahasa Arab (KP2027)"},
    {value:"PI_KP2027",label:"Pendidikan Islam (KP2027)"}
@@ -2644,22 +2646,6 @@ year.addEventListener("change",async()=>{
   showStep(subject,true);
   updateSelectionHelp("Pilih subjek. Download Word/PDF hanya untuk Lesson yang telah diluluskan.");
   catalogStatus.textContent="RPH KP2027 • Tahun 1 — pilih subjek; PdP dipaparkan mengikut status semakan. "+kp2027ScienceNotice;
-  // Only show V2 after an authenticated, complete, checksum-verified inventory.
-  try{
-   const v2=await fetch(kp2027PilotRoutes.ENGLISH_SK_KP2027_V2+"/available",{credentials:"same-origin",cache:"no-store",headers:{Accept:"application/json"}});
-   if(v2.ok){
-    const d=await v2.json();
-    if(revision===subjectLoadRevision&&curriculum.value==="kp2027"&&year.value==="1"&&
-       d.version==="V2 (Text Book Based)"&&d.lessons?.length===150&&kp2027ValidList(d.lessons,150)&&kp2027ValidEntries(d.items,d.lessons,150)){
-     if(![...subject.options].some(o=>o.value==="ENGLISH_SK_KP2027_V2")){
-      const option=new Option("Bahasa Inggeris SK — V2 (Text Book Based)","ENGLISH_SK_KP2027_V2");
-      const v1=[...subject.options].find(o=>o.value==="ENGLISH_SK_KP2027");
-      if(v1)v1.after(option);else subject.add(option);
-      rphSubjectPicker.update([...subject.options].slice(1).map(option=>({label:option.text,value:option.value})));
-     }
-    }
-   }
-  }catch(_error){/* V1 remains usable if the optional V2 is unavailable. */}
   return;
  }
  if(choice==="ppki"){
