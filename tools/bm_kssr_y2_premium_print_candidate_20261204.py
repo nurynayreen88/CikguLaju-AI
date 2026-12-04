@@ -63,8 +63,8 @@ DETAIL={
 48:("Pada akhir PdP, murid dapat memberikan tiga respons sesuai terhadap permintaan ibu.","Guru menunjukkan gambar bilik dan meminta murid menyebut satu tugas mengemas.","Murid menyebut satu respons sopan terhadap permintaan ibu; guru merumuskan pembelajaran.","Kesantunan, tanggungjawab","Komunikasi; lakonan berpasangan","Buku teks Jilid 1 m/s 44, kad gambar tindakan, senarai semak PBD."),
 49:("Pada akhir PdP, murid dapat menulis tiga isi tersirat disokong fakta daripada petikan.","Guru menunjukkan gambar keluarga mengemas rumah dan meminta murid menyebut tindakan yang dilihat.","Murid menyatakan satu isi tersirat dan buktinya; guru merumuskan pembelajaran.","Kerjasama, kebersihan","Kolaborasi; pemikiran kritis melalui bukti teks","Buku teks Jilid 1 m/s 45, jadual tindakan dan nilai, buku latihan."),
 50:("Pada akhir PdP, murid dapat menjawab empat soalan termasuk dua soalan yang memerlukan alasan.","Guru menunjukkan gambar buah jambu dan bertanya tentang persediaan sebelum makan.","Murid menyatakan satu amalan kebersihan dan sebabnya; guru merumuskan pembelajaran.","Kebersihan, tanggungjawab","Semakan rakan; penjelasan sebab","Buku teks Jilid 1 m/s 46, kad soalan, buku latihan."),
-51:("Pada akhir PdP, murid dapat melafazkan dua rangkap dan mengenal pasti rima serta jeda.","Guru menunjukkan gambar amalan kebersihan diri dan mengaitkannya dengan pantun.","Murid menyatakan satu ciri pantun dan satu amalan kebersihan; guru merumuskan pembelajaran.","Kebersihan, disiplin","Persembahan berpasangan; pengecaman ciri pantun","Buku teks Jilid 1 m/s 47, kad rima dan jeda, senarai semak lafaz."),
-52:("Pada akhir PdP, murid dapat melengkapkan empat kata adjektif bentuk dan dua ayat berdasarkan teks.","Guru menunjukkan gambar objek dapur dan meminta murid menyebut bentuk yang dilihat.","Murid menyatakan satu kata adjektif bentuk dan contoh objek; guru merumuskan pembelajaran.","Kebersihan, ketelitian","Padanan gambar; komunikasi berpasangan","Buku teks Jilid 1 m/s 48, kad kata adjektif bentuk, buku latihan."),
+51:("Pada akhir PdP, murid dapat melafazkan dua rangkap pantun serta mengenal pasti rima akhir dan tempat jeda pada kedua-dua rangkap.","Guru menunjukkan gambar amalan kebersihan diri dan mengaitkannya dengan pantun.","Murid menyatakan satu ciri pantun dan satu amalan kebersihan; guru merumuskan pembelajaran.","Kebersihan, disiplin","Persembahan berpasangan; pengecaman ciri pantun","Buku teks Jilid 1 m/s 47, kad rima dan jeda, senarai semak lafaz."),
+52:("Pada akhir PdP, murid dapat memadankan empat kata adjektif bentuk dengan gambar tambahan guru dan membina serta menyebut dua ayat lengkap.","Guru menunjukkan gambar objek dapur dan meminta murid menyebut bentuk yang kelihatan.","Murid menyebut satu ayat tentang bentuk objek dapur; guru merumuskan penggunaan kata adjektif bentuk.","Kerajinan, ketelitian","Padanan gambar; bercerita berpasangan","Buku teks Jilid 1 m/s 48, empat kad gambar tambahan guru dan buku latihan."),
 53:("Pada akhir PdP, murid dapat memberi tiga respons beralasan kepada soalan bercapah tentang penjagaan mata.","Guru menunjukkan gambar situasi menonton televisyen dan meminta murid menyatakan satu pemerhatian.","Murid menyatakan satu panduan penjagaan mata daripada dialog dan menerangkan sebabnya.","Kesihatan, tanggungjawab","Komunikasi berpasangan; tafsiran soalan bercapah","Buku teks Jilid 1 m/s 49, kad situasi, senarai semak respons lisan."),
 54:("Pada akhir PdP, murid dapat mengenal pasti dua idea utama daripada dua bahan grafik pemakanan.","Guru menunjukkan dua grafik pemakanan dan meminta murid meneliti tajuk setiap grafik.","Murid menyatakan satu idea utama daripada grafik pilihan dan menunjukkan bukti dalam bahan.","Kesihatan, ketelitian","Kolaborasi; rumusan maklumat grafik","Buku teks Jilid 1 m/s 50, dua grafik pemakanan, buku latihan."),
 55:("Pada akhir PdP, murid dapat menjawab empat soalan tentang amalan meminum air dengan alasan berdasarkan petikan.","Guru menunjukkan gambar air minuman dan menghubungkan pemerhatian murid dengan tajuk petikan.","Murid membaca satu jawapan beralasan daripada tugasan; guru mengukuhkan cara menjawab soalan.","Kesihatan, tanggungjawab","Semakan rakan; penjelasan sebab","Buku teks Jilid 1 m/s 51, kad soalan, buku latihan."),
@@ -195,9 +195,17 @@ def last_six_overlay():
     if set(result)!={71,92,94,98,130,131}:raise ValueError("Overlay coverage mismatch")
     return result
 
+@lru_cache(maxsize=1)
+def first_batch_overlay():
+    data=json.loads(pinned("audits/bm_kssr_y2_first_batch_content_overlay_20261204.json","c8c9f31f51e7c026de8f06b123809d18dcec4501"))
+    if data["status"]!="DRAFT_NOT_FOR_PUBLICATION":raise ValueError("Draft status required")
+    result={r["pdp"]:r for r in data["records"]}
+    if set(result)!={51,52}:raise ValueError("First batch overlay mismatch")
+    return result
+
 def print_record(n):
     r=dict(sources()[n])
-    fix=last_six_overlay().get(n)
+    fix=last_six_overlay().get(n) or first_batch_overlay().get(n)
     if fix:
         for key in ("page","criteria","activities","remedial","extension"):
             if key in fix:r[key]=fix[key]
