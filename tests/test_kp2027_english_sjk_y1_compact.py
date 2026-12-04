@@ -120,6 +120,22 @@ class CompactSjkTest(unittest.TestCase):
                 self.assertEqual(c[4].paragraphs[1].text,"Evidence: "+a["criterion"])
         self.assertEqual(seen,list(range(1,151)))
 
+    def test_independent_release_switches_and_protected_routes(self):
+        import os
+        from flask import Flask
+        from web.kp2027_english_y1_rph_web import create_blueprint
+        app=Flask(__name__)
+        app.register_blueprint(create_blueprint(sjk=True))
+        client=app.test_client()
+        base="/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk"
+        with patch.dict(os.environ,{sjk.FLAG:"0",sjk.source.FLAG:"1"}):
+            self.assertEqual(client.get(base+"/available").status_code,503)
+            self.assertEqual(client.post(base+"/download").status_code,503)
+        with patch.dict(os.environ,{sjk.FLAG:"1",sjk.source.FLAG:"0"}):
+            self.assertEqual(client.post(base+"/download",json={"lesson":1,"format":"word"}).status_code,403)
+        self.assertNotEqual(sjk.FLAG,sjk.source.FLAG)
+        self.assertNotEqual(sjk.RPT_FLAG,sjk.rpt_source.FLAG)
+
     def test_unknown_lesson_rejected(self):
         with self.assertRaises(ValueError):
             sjk.rph_word(b"",{},151)
