@@ -12,12 +12,18 @@ class CompactSjkTest(unittest.TestCase):
         self.assertTrue(all(len(r["model"])<=180 for r in rows.values()))
         self.assertEqual(len({r["model"] for r in rows.values()}),150)
 
+    @staticmethod
+    def set_paragraphs(cell, value):
+        for i,line in enumerate(value.splitlines()):
+            p=cell.paragraphs[0] if i==0 else cell.add_paragraph()
+            p.add_run(line)
+
     def sample(self):
         doc=Document()
         doc.add_paragraph("Daily Lesson Plan")
         h=doc.add_table(1,2)
-        h.cell(0,0).text="Subject\tEnglish\nYear\tYear 1\nTopic\tUnit 1: Hello, Friends! — Hello and good morning"
-        h.cell(0,1).text="Class\t1 A\nDate\t04/01/2027\nTime\t08:00\nNumber of Pupils\t25"
+        self.set_paragraphs(h.cell(0,0),"Subject\tEnglish\nYear\tYear 1\nTopic\tUnit 1: Hello, Friends! — Hello and good morning")
+        self.set_paragraphs(h.cell(0,1),"Class\t1 A\nDate\t04/01/2027\nTime\t08:00\nNumber of Pupils\t25")
         t=doc.add_table(9,2)
         labels=["Content Standard","Learning Standard","Learning Objectives","Success Criteria",
                 "Prior Knowledge","Teaching and Learning Materials","Cross-Curricular Elements / Values",
@@ -34,7 +40,7 @@ class CompactSjkTest(unittest.TestCase):
         p=doc.add_table(4,3)
         for n,(label,val) in enumerate([("Phase","Teaching and Learning Activities"),("Set Induction","1. Introduce the topic.\n2. Explain."),("Main Activities","Activity 1 — Explore\n1. Model.\n2. Practise.\nActivity 2 — Textbook task\n1. Listen.\n2. Correct.\nActivity 3 — Assessment\n1. Respond."),("Closure","1. Share.\n2. Review.")]):
             p.cell(n,0).text=label
-            p.cell(n,1).text=val
+            self.set_paragraphs(p.cell(n,1),val)
         ref=doc.add_table(2,2)
         ref.cell(0,0).text="Remedial / Enrichment"
         ref.cell(0,1).text="Remedial: phrase frame.\nEnrichment: new prompt."
