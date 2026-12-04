@@ -9,6 +9,14 @@ on:
       - 'tests/test_kp2027_bm_theme_web_20261204.py'
       - 'tests/test_web_upcoming_materials_menu_20261112.cjs'
       - '.github/workflows/bm-kp2027-theme-web-qa.yml'
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/kp2027_bm_rph_web.py'
+      - 'web/kp2027_bm_premium_candidate_20261204.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_kp2027_bm_theme_web_20261204.py'
+      - '.github/workflows/bm-kp2027-theme-web-qa.yml'
 permissions:
   contents: read
 jobs:
