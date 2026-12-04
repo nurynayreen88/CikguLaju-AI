@@ -35,14 +35,14 @@ def main():
         # Exercise the actual existing provisional Word generator, not only the preview.
         runtime_dest=out/f"runtime_BA_T{y}_{n:03d}.docx"
         with patch.dict(os.environ, {ARAB_FULL_STANDARDS_FLAGS[int(y)]: "1"}):
-            _arab_word({"year":int(y),"lesson":n,"status":"DRAF"}, {}, runtime_dest)
+            _arab_word({"year":int(y),"lesson":n,"status":"DRAF"}, {"class":"","date":"","time":"","students":""}, runtime_dest)
         runtime_doc=Document(runtime_dest)
         doc=Document(dest)
         assert [c.text for table in runtime_doc.tables for r in table.rows for c in r.cells] == [c.text for table in doc.tables for r in table.rows for c in r.cells]
         runtime_dest.unlink()
         if n==1:
             with patch.dict(os.environ, {ARAB_FULL_STANDARDS_FLAGS[int(y)]: "0"}):
-                _arab_word({"year":int(y),"lesson":n,"status":"DRAF"}, {}, runtime_dest)
+                _arab_word({"year":int(y),"lesson":n,"status":"DRAF"}, {"class":"","date":"","time":"","students":""}, runtime_dest)
             fallback=Document(runtime_dest)
             assert fallback.tables[1].cell(0,1).text==sk
             assert fallback.tables[1].cell(1,1).text==sp
