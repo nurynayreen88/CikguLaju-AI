@@ -51,7 +51,7 @@ jobs:
           from pathlib import Path
           from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm, DETAIL
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==len(DETAIL)==15
+          assert len(paths)==len(DETAIL)==27
           for n,path in zip(sorted(DETAIL),paths):
               assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
@@ -64,6 +64,7 @@ jobs:
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
                   if "+ PKJR" in r["title"]:assert "PKJR belum disahkan" in t
+                  if n==75:assert "Melodi belum disahkan" in t
                   print("PASS",n,"one A4; content and header")
           PY
       - name: Remove temporary print files
