@@ -28,6 +28,11 @@ class PSVBridgeTests(unittest.TestCase):
                     self.assertGreater(len(p["objective"]), 20)
                     self.assertGreater(len(p["evidence"]), 18)
                     self.assertTrue(p["materials"])
+                    for kind, regex in (("sk", psv.SK), ("sp", psv.SP)):
+                        expected = psv._codes(p[kind], regex)
+                        entries = p["standard_descriptions"][kind].split(" · ")
+                        self.assertEqual([v.split(" ", 1)[0] for v in entries], expected)
+                        self.assertTrue(all(len(v.split(" ", 1)[1]) > 3 for v in entries))
                     self.assertEqual(set(p["stages"]), {
                         "set induksi", "aktiviti 1", "aktiviti 2", "pbd", "penutup"
                     })
@@ -35,6 +40,56 @@ class PSVBridgeTests(unittest.TestCase):
                     self.assertTrue(p["safety"])
                     count += 1
         self.assertEqual(count, 210)
+
+    def test_four_visually_reviewed_year5_project_page_anchors(self):
+        import csv
+        audit = ROOT / "rph_standalone/psv/audits/psv_individual_210_review_20261105.csv"
+        with audit.open(encoding="utf-8-sig", newline="") as stream:
+            records = {(int(r["Tahun"]), int(r["PdP"])): r for r in csv.DictReader(stream)}
+        self.assertEqual(len(records), 210)
+        for pdp, page in ((20, "4–5"), (21, "4–5"), (41, "46–49"), (42, "46–49")):
+            rec = records[5, pdp]
+            self.assertIn("BUKU_TEKS_VISUAL_SAH", rec["Pemeriksaan_RPH_individu"].split(";"))
+            self.assertIn("ms " + page, rec["Bukti_buku"])
+            plan = psv.load_candidate(5, pdp, preview=True)
+            source = (ROOT / rec["Fail_RPH"]).read_text(encoding="utf-8")
+            meta = {k.casefold(): v.strip() for k, v in psv.FIELD.findall(source)}
+            self.assertEqual(plan["materials"], psv._clean(meta["bbm"]).rstrip(" .;") + "; Buku Teks Tahun 5 ms " + page + ".")
+            out = psv.adapt_rows({"subject": "PSV", "year": "Tahun 5", "lesson_no": pdp}, {}, preview=True)
+            self.assertEqual(out["BAHAN BANTU MENGAJAR"], plan["materials"])
+            self.assertIsNone(psv.load_candidate(5, pdp))
+
+    def test_all_210_print_titles_omit_internal_lesson_and_group_labels(self):
+        import re
+        internal_label = re.compile(r"\b(?:PdP|Lesson)\s*[:#.-]?\s*\d+\b|\bKumpulan\s+[AB]\b", re.I)
+        for year in range(2, 7):
+            for pdp in range(1, 43):
+                with self.subTest(year=year, pdp=pdp):
+                    state = {"subject": "PSV", "year": f"Tahun {year}", "lesson_no": pdp}
+                    plan = psv.load_candidate(year, pdp, preview=True)
+                    self.assertIsNotNone(plan)
+                    rows = psv.adapt_rows(state, {}, preview=True)
+                    self.assertEqual(rows["TAJUK"], plan["title"])
+                    self.assertIsNone(internal_label.search(rows["TAJUK"]))
+                    self.assertEqual(plan["pdp"], pdp)
+
+    def test_all_210_source_rows_print_without_numbered_cross_references(self):
+        import re
+        pattern = re.compile(r"\b(?:PdP|Lesson)\s*[:#.-]?\s*\d+\b", re.I)
+        for year in range(2, 7):
+            for pdp in range(1, 43):
+                with self.subTest(year=year, pdp=pdp):
+                    state = {"subject": "PSV", "year": year, "lesson_no": pdp}
+                    row = psv.adapt_rows(state, {}, preview=True)
+                    self.assertTrue(row["AKTIVITI UTAMA"].startswith("Aktiviti 1\n"))
+                    self.assertIn("\n\nAktiviti 2\n", row["AKTIVITI UTAMA"])
+                    for field in ("SET INDUKSI", "AKTIVITI UTAMA", "PENTAKSIRAN",
+                                  "PENUTUP", "BAHAN BANTU MENGAJAR", "PEMULIHAN / PENGAYAAN"):
+                        self.assertIsNone(pattern.search(row[field]), field)
+                    self.assertEqual(psv.adapt_rows(dict(state, rph_reflection_mode="manual"),
+                                                    {}, preview=True)["REFLEKSI"], "")
+                    self.assertEqual(psv.adapt_rows(dict(state, rph_teacher_reflection="Catatan guru sendiri"),
+                                                    {}, preview=True)["REFLEKSI"], "Catatan guru sendiri")
 
     def test_release_status_match_is_exact_and_never_accepts_draft(self):
         self.assertTrue(psv._has_ready_status("**Status:** READY\n"))
@@ -115,7 +170,7 @@ class PSVBridgeTests(unittest.TestCase):
                 row = runtime._rph_rows(state)
                 self.assertEqual(row["MATA PELAJARAN"], psv.SUBJECT)
                 self.assertEqual(row["STANDARD PEMBELAJARAN"],
-                                 psv.load_candidate(y, n, preview=True)["sp"])
+                                 psv.load_candidate(y, n, preview=True)["standard_descriptions"]["sp"].replace(" · ", "\n"))
                 self.assertEqual(row["REFLEKSI"], base["REFLEKSI"])
                 self.assertEqual(row["TARIKH"], base["TARIKH"])
                 self.assertTrue(row["AKTIVITI UTAMA"])
@@ -151,6 +206,7 @@ class PSVBridgeTests(unittest.TestCase):
             source = ROOT / "rph_standalone" / "psv" / "year5" / "lesson_039.md"
             path = root / "rph_standalone" / "psv" / "year5" / "lesson_039.md"
             path.parent.mkdir(parents=True)
+            shutil.copy(ROOT / psv.STANDARD_DESCRIPTIONS, root / psv.STANDARD_DESCRIPTIONS)
             value = source.read_text(encoding="utf-8")
             path.write_text(value, encoding="utf-8")
             self.assertIsNotNone(psv.load_candidate(5, 39, preview=True, root=root))
