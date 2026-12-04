@@ -1,0 +1,390 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "basis": "Eight unmatched RPT identities from actual crosswalk; staged source blobs and directly read BT1 pp5,9,12–16. Not proof of missing live content. Additional teacher tasks labelled; no BA/PKJR claims.",
+  "records": [
+    {
+      "pdp": 5,
+      "source_blob": "aff420bb9a62f46cd72c7c0f4602c2a466e2b9c9",
+      "title": "Kek Hari Lahir + PKJR",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": 5,
+      "volume": 1,
+      "sk": "3.1 Asas menulis",
+      "sp": "3.1.1 (i), (ii) — Menulis secara mekanis; perkataan; ayat.",
+      "objective": "Pada akhir PdP, murid dapat menyalin empat perkataan dan dua ayat bertema persiapan hari lahir dengan tulisan kemas serta ejaan dan jarak tepat.",
+      "criteria": "Menyalin empat perkataan dan dua ayat bertema persiapan hari lahir dengan tulisan kemas serta ejaan dan jarak tepat.",
+      "induction": "Guru menunjukkan gambar persiapan kek dan memaparkan satu contoh tulisan yang kurang kemas.",
+      "activities": [
+        {
+          "title": "Salin perkataan bahan kek",
+          "steps": [
+            "Murid meneliti empat kad perkataan bahan kek yang disediakan guru.",
+            "Guru memodelkan bentuk huruf dan jarak yang tepat.",
+            "Murid menyalin empat perkataan ke dalam buku latihan."
+          ]
+        },
+        {
+          "title": "Salin dua ayat",
+          "steps": [
+            "Guru memilih dua ayat pendek daripada bahan buku teks.",
+            "Murid menyalin kedua-dua ayat tanpa mengubah perkataan asal.",
+            "Pasangan menyemak huruf besar, ejaan, jarak dan noktah."
+          ]
+        },
+        {
+          "title": "Semak tulisan individu",
+          "steps": [
+            "Murid menunjukkan empat perkataan dan dua ayat kepada guru.",
+            "Guru menilai kemasan dan ketepatan salinan menggunakan senarai semak.",
+            "Murid membetulkan tulisan berdasarkan maklum balas."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu cara memastikan tulisan kemas.",
+      "emk": "Kerajinan, kerjasama",
+      "pak21": "Semakan pasangan; latihan mekanis",
+      "bbm": "Kad perkataan bahan kek, BT1 m/s 5, buku latihan bergaris.",
+      "remedial": "Salin dua perkataan dengan garisan panduan sebelum menyalin ayat pendek.",
+      "extension": "Salin satu ayat tambahan dengan kemasan yang konsisten.",
+      "hold_reason": "Komponen BM sahaja; PKJR belum disahkan.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 10,
+      "source_blob": "6ec635c45c60c76e3eaaaf29cd01d0e640e50100",
+      "title": "Bercuti di Bukit Larut + PKJR",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 9,
+      "volume": 1,
+      "sk": "3.1 Asas menulis",
+      "sp": "3.1.1 (iii) — Menulis secara mekanis; perenggan.",
+      "objective": "Pada akhir PdP, murid dapat menyalin satu perenggan daripada bahan percutian dengan ejaan, jarak dan tanda baca tepat serta tulisan kemas.",
+      "criteria": "Menyalin satu perenggan daripada bahan percutian dengan ejaan, jarak dan tanda baca tepat serta tulisan kemas.",
+      "induction": "Guru menunjukkan gambar Bukit Larut dan mengaitkannya dengan pengalaman percutian murid.",
+      "activities": [
+        {
+          "title": "Teliti perenggan",
+          "steps": [
+            "Guru membimbing murid meneliti satu perenggan lengkap daripada buku teks.",
+            "Murid menunjukkan permulaan dan akhir ayat dalam perenggan.",
+            "Murid mengenal huruf besar, noktah dan jarak antara perkataan."
+          ]
+        },
+        {
+          "title": "Latihan menyalin perenggan",
+          "steps": [
+            "Guru memodelkan salinan satu ayat tanpa mengubah teks.",
+            "Murid menyalin seluruh perenggan pilihan dengan tulisan kemas.",
+            "Murid menyemak setiap ayat dengan sumber sebelum meneruskan."
+          ]
+        },
+        {
+          "title": "Semak salinan",
+          "steps": [
+            "Murid membandingkan salinan dengan perenggan asal.",
+            "Guru menilai bentuk huruf, ejaan, jarak dan tanda baca.",
+            "Murid membetulkan kesalahan yang ditemukan tanpa menukar kandungan asal."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu amalan menulis perenggan dengan kemas.",
+      "emk": "Ketelitian, menghargai alam",
+      "pak21": "Semakan kendiri; latihan mekanis",
+      "bbm": "BT1 m/s 9, buku bergaris, senarai semak tulisan.",
+      "remedial": "Salin perenggan secara berperingkat dengan penanda ayat.",
+      "extension": "Salin satu perenggan tambahan daripada bahan asal.",
+      "hold_reason": "Komponen BM sahaja; PKJR belum disahkan. Pemilihan perenggan sebenar, bukan memaksa lima ayat jika jumlah asal berbeza.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 14,
+      "source_blob": "48bc3a21930f1733a1a3023277e370c0ea3ced71",
+      "title": "Pertandingan Fotografi",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 12,
+      "volume": 1,
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks",
+      "sp": "5.1.1 (iii) — Memahami, mengenal pasti dan menggunakan golongan kata mengikut konteks; kata ganti nama.",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan enam kata ganti nama diri dan menggunakan sekurang-kurangnya tiga dengan tepat dalam lakonan dialog.",
+      "criteria": "Mengelaskan enam kata ganti nama diri dan menggunakan sekurang-kurangnya tiga dengan tepat dalam lakonan dialog.",
+      "induction": "Guru memaparkan gambar penyampaian hadiah dan meminta murid mengenal siapa yang bercakap.",
+      "activities": [
+        {
+          "title": "Kenali kata ganti nama",
+          "steps": [
+            "Murid membaca dialog Hana dan Soo Mei daripada buku teks.",
+            "Guru membimbing pengelasan kata ganti nama orang pertama, kedua dan ketiga.",
+            "Murid mengelaskan enam contoh daripada dialog dan Info Bahasa."
+          ]
+        },
+        {
+          "title": "Lengkapkan dan lakonkan dialog",
+          "steps": [
+            "Guru menunjukkan situasi penyampaian hadiah fotografi.",
+            "Murid melengkapkan dialog dengan tiga kata ganti nama yang sesuai.",
+            "Murid melakonkan dialog secara berpasangan dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Semak penggunaan dalam konteks",
+          "steps": [
+            "Murid menunjukkan enam padanan kelas kata kepada guru.",
+            "Guru menilai tiga kata ganti nama yang digunakan dalam dialog.",
+            "Murid membetulkan pilihan kata yang tidak sesuai dengan penutur."
+          ]
+        }
+      ],
+      "closure": "Murid memberikan satu contoh kata ganti nama mengikut watak.",
+      "emk": "Hemah tinggi, penghargaan",
+      "pak21": "Lakonan; pengelasan kata",
+      "bbm": "BT1 m/s 12, kad kata ganti nama dan kad watak.",
+      "remedial": "Gunakan dua watak dan tiga pilihan kata ganti nama.",
+      "extension": "Bina dialog ringkas baharu menggunakan kata ganti nama ketiga.",
+      "hold_reason": "BA1 m/s 16 belum diperiksa.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 15,
+      "source_blob": "0875b46466b2936ff527d0febc30fcbf07cafa3c",
+      "title": "Mengemas Dapur",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 13,
+      "volume": 1,
+      "sk": "1.1 Mendengar dan memberikan respons",
+      "sp": "1.1.1 (iii) — Mendengar, mengecam, memahami dan menyebut dengan betul dan tepat; ayat majmuk.",
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menyebut semula tiga ayat majmuk yang didengar dengan sebutan tepat.",
+      "criteria": "Mengecam dan menyebut semula tiga ayat majmuk yang didengar dengan sebutan tepat.",
+      "induction": "Guru menunjukkan gambar dapur bersih dan meminta murid menyebut satu tugas di dapur.",
+      "activities": [
+        {
+          "title": "Dengar ayat majmuk",
+          "steps": [
+            "Guru membacakan contoh ayat tentang Hana dan Hani daripada BT m/s 13.",
+            "Murid mendengar dan mengecam ayat yang menggabungkan maklumat.",
+            "Guru melengkapkan tiga contoh termasuk ayat tambahan berlabel bahan guru."
+          ]
+        },
+        {
+          "title": "Latihan sebutan",
+          "steps": [
+            "Guru membacakan tiga ayat majmuk satu demi satu tanpa memaparkan teks.",
+            "Murid menyebut semula setiap ayat secara berkumpulan.",
+            "Murid berpasangan mengulang ketiga-tiga ayat dengan sebutan dan jeda sesuai."
+          ]
+        },
+        {
+          "title": "Pentaksiran pendengaran",
+          "steps": [
+            "Guru memperdengarkan tiga ayat dalam urutan berbeza.",
+            "Murid mengecam serta menyebut semula ayat secara individu.",
+            "Guru merekod ketepatan sebutan dan membimbing murid mengulang bahagian yang tertinggal."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu ayat majmuk tentang tugas di rumah.",
+      "emk": "Kerjasama, kebersihan",
+      "pak21": "Dengar dan ulang; latihan berpasangan",
+      "bbm": "BT1 m/s 13, kad gambar dan contoh ayat tambahan guru.",
+      "remedial": "Ulang ayat pendek secara bersegmen dengan bantuan gambar.",
+      "extension": "Murid mengecam dan menyebut satu ayat majmuk tambahan.",
+      "hold_reason": "BA1 m/s 17 belum diperiksa.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 16,
+      "source_blob": "bd3f45fd2339cb7e0b0c67094447661742617ff8",
+      "title": "Agihan Tugas Kami",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 14,
+      "volume": 1,
+      "sk": "2.1 Asas membaca dan memahami",
+      "sp": "2.1.2 (i), (ii) — Membaca dan memahami; perkataan; ayat.",
+      "objective": "Pada akhir PdP, murid dapat membaca empat perkataan tugas dan memadankan empat ayat dengan ahli keluarga yang betul.",
+      "criteria": "Membaca empat perkataan tugas dan memadankan empat ayat dengan ahli keluarga yang betul.",
+      "induction": "Guru memaparkan kad gambar tugas rumah dan meminta murid menamakan tindakan.",
+      "activities": [
+        {
+          "title": "Baca perkataan tugas",
+          "steps": [
+            "Guru membimbing bacaan menyidai, menyapu, mengelap dan menyusun.",
+            "Murid memadankan perkataan dengan gambar tindakan.",
+            "Murid menunjukkan aksi bagi setiap perkataan yang dibaca."
+          ]
+        },
+        {
+          "title": "Fahami ayat tentang watak",
+          "steps": [
+            "Murid membaca ayat tentang Hana, Hani, Amin dan Amar.",
+            "Murid melengkapkan jadual empat padanan nama dengan tugas.",
+            "Pasangan menunjukkan bukti ayat bagi setiap padanan."
+          ]
+        },
+        {
+          "title": "Semak bacaan dan makna",
+          "steps": [
+            "Murid membaca empat perkataan dan ayat berkaitan secara individu.",
+            "Guru menyemak empat padanan berdasarkan buku teks.",
+            "Murid membetulkan padanan yang tersilap dengan membaca semula ayat."
+          ]
+        }
+      ],
+      "closure": "Murid membaca satu ayat dan menunjukkan aksi yang sesuai.",
+      "emk": "Tanggungjawab, kerjasama",
+      "pak21": "Padanan; aksi berdasarkan bacaan",
+      "bbm": "BT1 m/s 14, kad kata, kad gambar dan jadual nama-tugas.",
+      "remedial": "Padankan dua kad tugas dengan gambar sebelum membaca ayat pendek.",
+      "extension": "Murid membaca satu ayat tambahan guru dan menunjukkan aksinya.",
+      "hold_reason": "BA1 m/s 18–20 belum diperiksa.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 17,
+      "source_blob": "5885199a7fe76b9cb1245a1d06f0f16ddfe6e15a",
+      "title": "Agihan Tugas Kami + PKJR",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 14,
+      "volume": 1,
+      "sk": "2.1 Asas membaca dan memahami",
+      "sp": "2.1.2 (i), (ii) — Membaca dan memahami; perkataan; ayat.",
+      "objective": "Pada akhir PdP, murid dapat membaca tiga ayat dengan betul dan memadankan empat kegiatan dengan watak berdasarkan bahan.",
+      "criteria": "Membaca tiga ayat dengan betul dan memadankan empat kegiatan dengan watak berdasarkan bahan.",
+      "induction": "Guru mengimbas empat tugas keluarga daripada PdP 016 tanpa menunjukkan padanan jawapan.",
+      "activities": [
+        {
+          "title": "Baca semula bahan",
+          "steps": [
+            "Murid membaca tiga ayat pilihan secara bergilir.",
+            "Guru meminta murid menunjukkan kata kerja dalam ayat.",
+            "Murid menerangkan tindakan dengan menunjukkan aksi."
+          ]
+        },
+        {
+          "title": "Pengukuhan padanan baharu",
+          "steps": [
+            "Guru mengedarkan empat kad tugas dalam susunan rawak.",
+            "Murid memadankan kad dengan nama watak berdasarkan bacaan.",
+            "Murid menerangkan alasan bagi setiap padanan kepada pasangan."
+          ]
+        },
+        {
+          "title": "Pentaksiran susulan",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Guru menyemak empat padanan dan ketepatan bacaan secara berasingan.",
+            "Murid membaca semula ayat yang masih belum difahami."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu tugas harian berdasarkan ayat yang dibaca.",
+      "emk": "Tanggungjawab, kerjasama",
+      "pak21": "Bacaan berpasangan; padanan bukti",
+      "bbm": "BT1 m/s 14, kad tugas tambahan guru, jadual padanan.",
+      "remedial": "Baca satu ayat berpandukan gambar dan dua pilihan watak.",
+      "extension": "Baca ayat tambahan bertema tugas rumah dan lakukan aksi.",
+      "hold_reason": "Komponen BM sahaja; PKJR dan sesi susulan belum disahkan.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 18,
+      "source_blob": "4d746c9ad78946f8867b30884947ce6218ee4fff",
+      "title": "Adab Ketika Makan",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 15,
+      "volume": 1,
+      "sk": "3.1 Asas menulis",
+      "sp": "3.1.1 (iv) — Menulis secara mekanis; petikan.",
+      "objective": "Pada akhir PdP, murid dapat menyalin petikan Adab Ketika Makan dengan ejaan, jarak, bentuk huruf dan tanda baca tepat serta kemas.",
+      "criteria": "Menyalin petikan Adab Ketika Makan dengan ejaan, jarak, bentuk huruf dan tanda baca tepat serta kemas.",
+      "induction": "Guru memaparkan gambar keluarga makan bersama dan meminta murid menyebut satu adab makan.",
+      "activities": [
+        {
+          "title": "Teliti petikan asal",
+          "steps": [
+            "Guru membimbing murid meneliti petikan buku teks tentang adab makan.",
+            "Murid menandakan huruf besar, tanda baca dan pembahagian perenggan.",
+            "Guru memodelkan salinan satu ayat dengan kemas."
+          ]
+        },
+        {
+          "title": "Salin petikan secara mekanis",
+          "steps": [
+            "Murid menyalin petikan mengikut urutan asal secara berperingkat.",
+            "Guru membimbing jarak perkataan dan bentuk huruf yang konsisten.",
+            "Murid menyemak setiap bahagian salinan dengan buku teks."
+          ]
+        },
+        {
+          "title": "Semak dan baiki tulisan",
+          "steps": [
+            "Murid memeriksa ejaan serta tanda baca berdasarkan bahan asal.",
+            "Guru menilai salinan petikan dengan senarai semak kemasan.",
+            "Murid membetulkan kesalahan mekanis yang dikenal pasti."
+          ]
+        }
+      ],
+      "closure": "Murid menyatakan satu adab ketika makan dan satu cara menjaga kemasan tulisan.",
+      "emk": "Hemah tinggi, kesyukuran",
+      "pak21": "Semakan kendiri; latihan mekanis",
+      "bbm": "BT1 m/s 15, buku latihan bergaris dan senarai semak.",
+      "remedial": "Salin satu bahagian pendek dengan garisan panduan sebelum menyambung petikan.",
+      "extension": "Murid menyalin petikan tambahan yang sesuai secara mekanis.",
+      "hold_reason": "Sasaran petikan penuh diselaraskan dengan SP (iv), bukan sekadar satu perenggan; BA belum diperiksa.",
+      "release_status": "HOLD"
+    },
+    {
+      "pdp": 19,
+      "source_blob": "f48dd60d372a202ce2b385112de62abff6a12de1",
+      "title": "Menziarahi Pak Cik Zamri",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 16,
+      "volume": 1,
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera",
+      "sp": "4.1.1 (ii) — Bercerita, dan menuturkan dialog yang mengandungi gaya bahasa yang indah; bandingan semacam.",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti empat bandingan semacam dan melakonkan satu dialog menggunakan sekurang-kurangnya dua bandingan semacam dengan tepat.",
+      "criteria": "Mengenal pasti empat bandingan semacam dan melakonkan satu dialog menggunakan sekurang-kurangnya dua bandingan semacam dengan tepat.",
+      "induction": "Guru mengimbas pengalaman menziarahi keluarga dan memperkenalkan dua ungkapan perbandingan.",
+      "activities": [
+        {
+          "title": "Kenali bandingan semacam",
+          "steps": [
+            "Guru membimbing bacaan dialog ziarah daripada buku teks.",
+            "Murid mengenal empat ungkapan bandingan semacam dalam bahan.",
+            "Murid memadankan setiap ungkapan dengan sifat yang digambarkan."
+          ]
+        },
+        {
+          "title": "Lakonkan dialog ziarah",
+          "steps": [
+            "Guru memodelkan ujaran santun dengan bandingan semacam.",
+            "Murid memilih sekurang-kurangnya dua ungkapan daripada bahan untuk dialog ringkas.",
+            "Murid melakonkan dialog secara berpasangan dengan sebutan dan intonasi jelas."
+          ]
+        },
+        {
+          "title": "Semak ungkapan dan dialog",
+          "steps": [
+            "Murid menerangkan maksud empat ungkapan yang dikenal pasti.",
+            "Guru menilai ketepatan dua bandingan semacam dalam lakonan.",
+            "Murid membaiki ungkapan yang tidak sepadan dengan sifat atau situasi."
+          ]
+        }
+      ],
+      "closure": "Murid menyebut satu bandingan semacam dan menerangkan maksudnya.",
+      "emk": "Kesantunan, menghormati tetamu",
+      "pak21": "Lakonan; padanan ungkapan",
+      "bbm": "BT1 m/s 16, kad ungkapan dan kad watak.",
+      "remedial": "Padankan dua bandingan dengan gambar dan rangka dialog.",
+      "extension": "Murid menuturkan dialog baharu menggunakan bandingan semacam sesuai.",
+      "hold_reason": "BA1 m/s 22 belum diperiksa.",
+      "release_status": "HOLD"
+    }
+  ]
+}
