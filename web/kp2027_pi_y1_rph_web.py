@@ -38,8 +38,8 @@ def inventory():
     data = read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch01_20261202.json", SOURCE_BLOB)
     mapping = read_locked("kp2027_rpt_t1_pendidikan_islam_20261130.json", MAPPING_BLOB)
     batches = [data,
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch02_20261202.json", "3af6c655faf2a77389780ecf7515f8ddee07f97e"),
-        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch03_20261202.json", "58b97c5cf4ee3fe609200aba3e1cc2a9c15901a6"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch02_20261202.json", "dedc0bf913cb777dff7093de26c0c980e18aaa67"),
+        read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch03_20261202.json", "2329611f7f580af3343e57fac19737f4006dcec8"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch04_20261203.json", "b2948a6882c0b8700e3f846094fddfaceec1ef9a"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch05_20261203.json", "d5563b4fffbab4cd63fb6af9868881b7872e90a1"),
         read_locked("kp2027_pendidikan_islam_y1_rph_rtl_batch06_20261203.json", "76a65f1e554a61972ae19e9d169284624422d8f5"),
