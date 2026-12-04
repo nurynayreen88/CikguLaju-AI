@@ -146,6 +146,11 @@ const kpPilotWord={disabled:true,dataset:{kp2027Format:"word"},addEventListener(
 const kpPilotPdf={disabled:true,dataset:{kp2027Format:"pdf"},addEventListener(event,fn){listeners["kppdf."+event]=fn;}};
 const kpPilotRequests=[];
 let checkedRph=0;
+let useThemeBank=false;
+const bmLegacySwitch={hidden:true,textContent:"",addEventListener(event,fn){listeners["bmLegacy."+event]=fn;}};
+const thematicItems=[
+ [1,1,"Kekeluargaan","Mendengar"],[2,1,"Kekeluargaan","Bertutur"],[34,2,"Kemasyarakatan","Mendengar"],[68,3,"Kesihatan dan Kebersihan","Mendengar"],[101,4,"Keselamatan","Mendengar"],[130,5,"Perpaduan","Mendengar"],[153,6,"Kebudayaan, Kesenian dan Estetika","Mendengar"]
+].map(([no,theme_no,name,skill])=>({no,theme_no,unit:`Tema ${theme_no}: ${name}`,tajuk:`Tajuk ${no}`,skill,sp:skill==="Bertutur"?"2.1.1":"1.1.1"}));
 const variants=[
  {code:"science_dlp",label:"Science SK (DLP)",rph_code:"SCIENCE_DLP",curriculum:"dlp",rpt_years:[2,3,4,5,6]},
  {code:"mathematics_dlp",label:"Mathematics SK (DLP)",rph_code:"MATH_DLP",curriculum:"dlp",rpt_years:[2,3,4,5,6]},
@@ -167,7 +172,7 @@ const ctx={
  document:{createElement:makeNode,createTextNode:text=>({textContent:text}),
   getElementById:id=>({
    "show-materials":materials,"materials-access-status":materialAccessNotice,
-   "kp2027-pilot-group":kpPilotGroup,"kp2027-pilot-group-label":kpPilotGroupLabel,
+   "kp2027-bm-legacy-switch":bmLegacySwitch,"kp2027-pilot-group":kpPilotGroup,"kp2027-pilot-group-label":kpPilotGroupLabel,
    "kp2027-pilot-downloads":kpPilotActions,"kp2027-pilot-status":kpPilotStatus,
    "kp2027-pilot-word":kpPilotWord,"kp2027-pilot-pdf":kpPilotPdf
   })[id]??variantRpt},
@@ -182,8 +187,9 @@ const ctx={
     B:[]
    }
   })};
-  if(url.endsWith("/bahasa-melayu-sk/available")||url.endsWith("/pendidikan-jasmani/available")){
-    const bm=url.endsWith("/bahasa-melayu-sk/available"),last=bm?178:64;
+  if(useThemeBank&&url.endsWith("/bahasa-melayu-sk/available"))return {ok:true,json:async()=>({catalog_mode:"bm-theme-v1",groups:{A:thematicItems.map(e=>e.no),B:[]},items:{A:thematicItems,B:[]},legacy_five_p_available:true,rph_variants:["lengkap"],five_p_groups:{A:[],B:[]}})};
+  if(url.includes("/bahasa-melayu-sk/available")||url.endsWith("/pendidikan-jasmani/available")){
+    const bm=url.includes("/bahasa-melayu-sk/available"),last=bm?178:64;
     return {ok:true,json:async()=>({groups:{A:[1,last],B:[]},items:{
      A:[{no:1,unit:bm?"Mendengar":"Unit bersama",tajuk:"Permulaan",sp:"1.1.1"},
         {no:last,unit:bm?"Menulis":"Unit bersama",tajuk:"PdP terakhir",sp:bm?"4.1.2":"1.1.2"}],B:[]
@@ -304,6 +310,33 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
    listeners["lesson.change"]();
    assert.equal(materials.hidden,false);
   }
+  useThemeBank=true;
+  subject.value="BM_SK_KP2027";
+  await listeners["subject.change"]();
+  assert.equal(unit.hidden,false);
+  assert.equal(lesson.hidden,true);
+  assert.equal(unit.options.length,7);
+  assert.equal(unit.options[1].label,"Tema 1: Kekeluargaan");
+  assert.equal(unit.options[6].label,"Tema 6: Kebudayaan, Kesenian dan Estetika");
+  unit.value="Tema 1: Kekeluargaan";
+  await listeners["unit.change"]();
+  assert.deepEqual(lesson.options.map(x=>x.value),["","1","2"]);
+  assert.match(lesson.options[1].label,/PdP 001.*Mendengar/);
+  assert.match(lesson.options[2].label,/PdP 002.*Bertutur/);
+  unit.value="Tema 6: Kebudayaan, Kesenian dan Estetika";
+  await listeners["unit.change"]();
+  assert.deepEqual(lesson.options.map(x=>x.value),["","153"]);
+  assert.equal(bmLegacySwitch.hidden,false);
+  listeners["bmLegacy.click"]();
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sk/tahun-1/bahasa-melayu-sk/available?bank=legacy");
+  assert.equal(unit.hidden,true);
+  assert.match(bmLegacySwitch.textContent,/Kembali/);
+  listeners["bmLegacy.click"]();
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(unit.hidden,false);
+  assert.equal(lesson.hidden,true);
+  useThemeBank=false;
   subject.value="ALAM_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sk/tahun-1/alam-dan-manusia/available");
