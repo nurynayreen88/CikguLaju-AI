@@ -1,0 +1,111 @@
+"""Internal print QA for BM KSSR Year 2. No runtime route or publishing."""
+from pathlib import Path
+from hashlib import sha1
+from functools import lru_cache
+from io import BytesIO
+import json
+import re
+from bs4 import BeautifulSoup
+from docx import Document
+from docx.shared import Cm, Pt
+from web.kp2027_bm_premium_candidate_20261204 import _table, _xml, _p, _gap, _body_row, COLOR
+
+ROOT = Path(__file__).resolve().parents[1]
+MANIFEST = "audits/bm_kssr_y2_premium_manifest_20261204.json"
+RPT = "rpt_2027/bahasa_melayu/RPT_BM_Tahun_2_2027_Format_2026_DRAF.html"
+def pinned(path, expected):
+    raw=(ROOT/path).read_bytes()
+    actual=sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()
+    if actual!=expected:raise ValueError("Source blob mismatch: "+path)
+    return raw
+def norm(s):return " ".join(s.split())
+@lru_cache(maxsize=1)
+def sources():
+    manifest=json.loads(pinned(MANIFEST,"f94ed4ec7607088f67d61df8ed6790b5c1855107"))
+    if manifest["status"]!="DRAFT_NOT_FOR_PUBLICATION":raise ValueError("Draft only")
+    rows={}
+    for batch in manifest["source_batches"]:
+        data=json.loads(pinned(batch["path"],batch["blob"]))
+        if data["status"]!="DRAFT_NOT_FOR_PUBLICATION" or len(data["records"])!=batch["count"]:raise ValueError("Batch mismatch")
+        for r in data["records"]:
+            n=r["pdp"]
+            if n in rows or len(r["activities"])!=3 or any(len(a["steps"])!=3 for a in r["activities"]):raise ValueError("Invalid activity coverage")
+            rows[n]=dict(r,theme=r.get("theme",data.get("theme")),unit=r.get("unit",data.get("unit")))
+    if sorted(rows)!=list(range(48,165)):raise ValueError("Coverage mismatch")
+    for item in manifest["records"]:
+        r=rows[item["pdp"]]
+        if any(r.get(k)!=item.get(k) for k in ("title","sp","source_blob")) or item["release_status"]!="HOLD":raise ValueError("Identity or release mismatch")
+    return rows
+@lru_cache(maxsize=1)
+def rpt_rows():
+    soup=BeautifulSoup(pinned(RPT,"3615041db52985fad6e388b08774598321ec836c"),"html.parser")
+    result={}
+    for tr in soup.find_all("tr"):
+        number=tr.select_one(".pd")
+        if not number:continue
+        m=re.fullmatch(r"PdP\s+(\d+)",number.get_text(strip=True))
+        if not m:continue
+        n=int(m[1]);td=tr.find_all("td",recursive=False)
+        theme=tr.select_one("td.theme")
+        if theme is None or len(td)<4 or n in result:raise ValueError("Invalid RPT row")
+        title=tr.select_one(".ref-title")
+        for tag in title.select(".pd,.code"):tag.decompose()
+        result[n]={"title":norm(title.get_text(" ",strip=True)).lstrip("· ").strip(),
+                   "theme_unit":norm(theme.get_text(" ",strip=True)),
+                   "sk":norm(td[-3].get_text(" ",strip=True)),
+                   "sp":norm(td[-2].get_text(" ",strip=True)),
+                   "refs":norm(tr.select_one(".refs").get_text(" ",strip=True)) if tr.select_one(".refs") else ""}
+    if sorted(result)!=list(range(1,165)):raise ValueError("RPT coverage")
+    return result
+# Original objectives from source markdown 048–052. Other metadata below is
+# editorial draft content, not a claim of verified official SK/SP wording.
+DETAIL={
+48:("Pada akhir PdP, murid dapat memberikan tiga respons sesuai terhadap permintaan ibu.","Guru menunjukkan gambar bilik dan meminta murid menyebut satu tugas mengemas.","Murid menyebut satu respons sopan terhadap permintaan ibu; guru merumuskan pembelajaran.","Kesantunan, tanggungjawab","Komunikasi; lakonan berpasangan","Buku teks Jilid 1 m/s 44, kad gambar tindakan, senarai semak PBD."),
+49:("Pada akhir PdP, murid dapat menulis tiga isi tersirat disokong fakta daripada petikan.","Guru menunjukkan gambar keluarga mengemas rumah dan meminta murid menyebut tindakan yang dilihat.","Murid menyatakan satu isi tersirat dan buktinya; guru merumuskan pembelajaran.","Kerjasama, kebersihan","Kolaborasi; pemikiran kritis melalui bukti teks","Buku teks Jilid 1 m/s 45, jadual tindakan dan nilai, buku latihan."),
+50:("Pada akhir PdP, murid dapat menjawab empat soalan termasuk dua soalan yang memerlukan alasan.","Guru menunjukkan gambar buah jambu dan bertanya tentang persediaan sebelum makan.","Murid menyatakan satu amalan kebersihan dan sebabnya; guru merumuskan pembelajaran.","Kebersihan, tanggungjawab","Semakan rakan; penjelasan sebab","Buku teks Jilid 1 m/s 46, kad soalan, buku latihan."),
+51:("Pada akhir PdP, murid dapat melafazkan dua rangkap dan mengenal pasti rima serta jeda.","Guru menunjukkan gambar amalan kebersihan diri dan mengaitkannya dengan pantun.","Murid menyatakan satu ciri pantun dan satu amalan kebersihan; guru merumuskan pembelajaran.","Kebersihan, disiplin","Persembahan berpasangan; pengecaman ciri pantun","Buku teks Jilid 1 m/s 47, kad rima dan jeda, senarai semak lafaz."),
+52:("Pada akhir PdP, murid dapat melengkapkan empat kata adjektif bentuk dan dua ayat berdasarkan teks.","Guru menunjukkan gambar objek dapur dan meminta murid menyebut bentuk yang dilihat.","Murid menyatakan satu kata adjektif bentuk dan contoh objek; guru merumuskan pembelajaran.","Kebersihan, ketelitian","Padanan gambar; komunikasi berpasangan","Buku teks Jilid 1 m/s 48, kad kata adjektif bentuk, buku latihan."),
+}
+SKILLS={"1":"Mendengar dan Bertutur","2":"Membaca","3":"Menulis","4":"Seni Bahasa","5":"Tatabahasa"}
+def draft_word(n):
+    if n not in DETAIL:raise ValueError("Batch 048–052 only; other metadata requires review")
+    r=sources()[n]; ref=rpt_rows()[n]
+    if norm(r["title"])!=ref["title"] or not ref["sp"].startswith(r["sp"]+" "):raise ValueError("RPT mismatch")
+    if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
+    obj,induction,closure,emk,pak,bbm=DETAIL[n]
+    d=Document();sec=d.sections[0]
+    sec.page_width=Cm(21);sec.page_height=Cm(29.7)
+    sec.left_margin=sec.right_margin=Cm(1.25)
+    sec.top_margin=Cm(1.2);sec.bottom_margin=Cm(1.15)
+    sec.footer_distance=Cm(.45)
+    ft=sec.footer.paragraphs[0];ft.alignment=1
+    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN");run.font.size=Pt(8)
+    normal=d.styles["Normal"];normal.font.name="Arial";normal.font.size=Pt(9)
+    normal.paragraph_format.space_after=Pt(0)
+    title=d.add_paragraph();title.alignment=1;title.paragraph_format.space_after=Pt(8)
+    run=title.add_run("RANCANGAN PENGAJARAN HARIAN");run.bold=True;run.font.size=Pt(14)
+    head=_table(d,1,(11.6,6.9));left,right=head.rows[0].cells
+    _xml(right._tc.get_or_add_tcPr(),"shd",{"fill":COLOR})
+    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun","2"),("Tema",r["theme"]),("Unit",r["unit"]),("Tajuk",r["title"]),("Kemahiran",SKILLS[r["sp"][0]]))):
+        p=_p(left,label,bold=True,size=11,before=0,after=1,line=1,first=i==0)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(75.1))
+        run=p.add_run("\t: "+value);run.bold=False;run.font.size=Pt(11)
+    _p(right,"Maklumat Kelas",bold=True,before=0,after=1,first=True)
+    for label in ("Kelas:","Tarikh:","Masa:","Bil. Murid:"):_p(right,label,before=0,after=1)
+    _gap(d)
+    values=[("Standard Kandungan",ref["sk"]),("Standard Pembelajaran",ref["sp"]),("Objektif Pembelajaran",obj),("Kriteria Kejayaan",r["criteria"]),("EMK / Nilai",emk),("PAK21 / KBAT",pak),("BBM",bbm),("Pentaksiran / PBD",r["criteria"])]
+    t=_table(d,len(values),(4.65,13.85))
+    for row,(label,value) in zip(t.rows,values):_body_row(row,label,value)
+    _gap(d);act=_table(d,3,(4.65,13.85))
+    for row,label in zip(act.rows,("Set Induksi","Aktiviti Utama","Penutup")):_p(row.cells[0],label,bold=True,first=True)
+    _p(act.cell(0,1),"1.\t"+induction,before=0,after=1,indent=True,first=True)
+    _p(act.cell(2,1),"1.\t"+closure,before=0,after=1,indent=True,first=True)
+    for i,a in enumerate(r["activities"],1):
+        _p(act.cell(1,1),f"Aktiviti {i} – "+a["title"],bold=True,before=4 if i>1 else 0,after=1,first=i==1)
+        for j,step in enumerate(a["steps"],1):_p(act.cell(1,1),f"{j}.\t{step}",before=0,after=1,indent=True)
+    _gap(d);footer=_table(d,2,(4.65,13.85))
+    for i,label in enumerate(("Pemulihan / Pengayaan","Refleksi")):_p(footer.cell(i,0),label,bold=True,first=True)
+    for i,(label,key) in enumerate((("Pemulihan: ","remedial"),("Pengayaan: ","extension"))):
+        p=_p(footer.cell(0,1),label,bold=True,before=0,after=1,first=i==0);p.add_run(r[key])
+    _p(footer.cell(1,1),"____ / ____ murid mencapai kriteria kejayaan. Tindakan susulan: ____________________",first=True)
+    b=BytesIO();d.save(b);return b.getvalue()
