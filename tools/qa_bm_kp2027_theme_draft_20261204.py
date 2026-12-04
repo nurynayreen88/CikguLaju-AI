@@ -14,11 +14,20 @@ FIELDS = {"Kelas:":"1 Bestari","Tarikh:":"02/03/2027","Masa:":"08:00 - 09:00","B
 REPLACE = {"title","objective","induction","activities","criteria","pbd","material","remedial","extension","closure"}
 
 def norm(t):
-    return re.sub(r"\s+", " ", normalize("NFKC", t)).strip()
+    # PDF extraction can insert a newline immediately after a printed
+    # lexical hyphen. Rejoin only that boundary, never remove any word.
+    t = normalize("NFKC", t)
+    t = re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)", "-", t)
+    return re.sub(r"\s+", " ", t).strip()
 
 def verify_text(t, rec):
     for required in [rec["title"], rec["unit"],rec["sk"],rec["sp"],rec["criteria"],*rec["activities"],"Refleksi","Pemulihan","Pengayaan"]:
-        assert norm(required) in norm(t), f"Missing {required[:90]}"
+        if norm(required) not in norm(t):
+            # Show nearby actual text for diagnosis; exact content remains required.
+            key = norm(required).split()[:4]
+            start = norm(t).find(" ".join(key))
+            excerpt = norm(t)[max(0,start):max(0,start)+len(norm(required))+100]
+            raise AssertionError(f"Missing {required!r}; extracted {excerpt!r}")
 
 def verify_pdf(path, rec):
     with fitz.open(path) as pdf:
@@ -44,8 +53,12 @@ def main():
     out=Path("qa-output")/f"theme-{num}"
     out.mkdir(parents=True,exist_ok=True)
     errors=[]
-    for row in draft["records"]:
+    requested = {int(n) for n in sys.argv[2:]}
+    assert requested <= set(range(first,last+1)), "Invalid selected PdP"
+    selected = [r for r in draft["records"] if not requested or r["pdp"] in requested]
+    for row in selected:
         n=row["pdp"]
+        stage="source"
         try:
             original=bm.approved_source()["A"][str(n)]
             for k in ("sk_code","sk","sp_code","sp","week","stage"):
@@ -56,21 +69,24 @@ def main():
             aligned=rpt["records"][n-1]
             assert aligned["title"]==r["title"] and aligned["activity_summary"]==r["activities"] and aligned["assessment"]==r["pbd"]
             assert all(aligned[k]==r[k] for k in ("sk_code","sk","sp_code","sp")), "RPT/RPH standard mismatch"
+            stage="Word"
             doc=out/f"PdP{n:03d}.docx"
             doc.write_bytes(bm._docx(r,FIELDS))
             d=Document(BytesIO(doc.read_bytes()))
             verify_text(" ".join([p.text for p in d.paragraphs]+[c.text for t in d.tables for rr in t.rows for c in rr.cells]),r)
+            stage="native PDF"
             direct=out/f"PdP{n:03d}_native.pdf"
             direct.write_bytes(bm._pdf(r,FIELDS))
             verify_pdf(direct,r)
+            stage="Word-to-PDF"
             with tempfile.TemporaryDirectory() as temp:
                 subprocess.run(["libreoffice","-env:UserInstallation="+Path(temp).resolve().as_uri(),"--headless","--convert-to","pdf","--outdir",str(out.resolve()),str(doc.resolve())],check=True,timeout=120,capture_output=True)
             verify_pdf(out/f"PdP{n:03d}.pdf",r)
             print(f"PASS PdP {n:03d}",flush=True)
         except Exception as exc:
-            errors.append({"pdp":n,"error":repr(exc)})
-            print(f"FAIL PdP {n:03d}: {exc}",flush=True)
-    (out/"report.json").write_text(json.dumps({"theme":num,"total":last-first+1,"failures":errors},ensure_ascii=False,indent=2))
+            errors.append({"pdp":n,"stage":stage,"error":repr(exc)})
+            print(f"FAIL PdP {n:03d} [{stage}]: {exc}",flush=True)
+    (out/"report.json").write_text(json.dumps({"theme":num,"total":len(selected),"failures":errors},ensure_ascii=False,indent=2))
     if errors: raise SystemExit(1)
 
 if __name__=="__main__":
