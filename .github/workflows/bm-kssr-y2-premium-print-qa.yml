@@ -27,14 +27,16 @@ jobs:
           from pathlib import Path
           from io import BytesIO
           from docx import Document
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL, reflection_text, print_record
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, draft_word, DETAIL, reflection_text, print_record, render_numbers, early_records
           assert len(sources())==117
           assert len(rpt_rows())==164
-          for n in sorted(sources()):
+          assert len(early_records())==22
+          assert len(render_numbers())==139
+          for n in render_numbers():
               r=print_record(n)
               target=r['criteria'].strip().rstrip('.')
               assert reflection_text(target)==f'____ daripada ____ murid dapat {target[0].lower()+target[1:]}. ____ murid memerlukan bimbingan lanjut.',n
-          for n in sorted(DETAIL):
+          for n in render_numbers():
               raw=draft_word(n); d=Document(BytesIO(raw))
               assert len(d.tables)==4
               assert d.tables[0].cell(0,0).text.startswith("Subjek")
@@ -55,10 +57,10 @@ jobs:
           python - <<'PY'
           import fitz
           from pathlib import Path
-          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text, FOLLOWUP_DRAFTS, print_record, last_six_overlay
+          from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, print_reference, norm, DETAIL, reflection_text, FOLLOWUP_DRAFTS, print_record, last_six_overlay, render_numbers, early_records
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==len(DETAIL)==117
-          for n,path in zip(sorted(DETAIL),paths):
+          assert len(paths)==len(render_numbers())==139
+          for n,path in zip(render_numbers(),paths):
               assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
                   assert len(d)==1,(n,len(d))
@@ -69,8 +71,8 @@ jobs:
                       assert "".join(v.replace("\u00ad","").split()) in "".join(t.replace("\u00ad","").split()),(n,v,repr(t))
                   assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
                   assert "DRAF SEMAKAN" in t
-                  if n in last_six_overlay():assert "Padanan akhir belum diluluskan" in t
-                  if n in FOLLOWUP_DRAFTS:assert "Sesi susulan belum disahkan" in t
+                  if n in last_six_overlay() or n in early_records():assert "Padanan akhir belum diluluskan" in t
+                  if n in FOLLOWUP_DRAFTS or n in (17,22,43,44):assert "Sesi susulan belum disahkan" in t
                   # PDF line wrapping can split words and blank-count underscores.
                   def compact(v):return "".join(v.replace("\u00ad","").split())
                   expected=reflection_text(r["criteria"])
