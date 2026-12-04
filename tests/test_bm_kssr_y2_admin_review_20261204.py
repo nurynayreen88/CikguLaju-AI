@@ -30,4 +30,17 @@ class AdminReviewTests(unittest.TestCase):
             self.assertEqual(r.headers["X-RPH-QA-Status"],"DRAFT-HOLD")
             self.assertTrue(r.data.startswith(b"PK"))
             self.assertEqual(self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":165,"format":"word"}).status_code,400)
+            with patch("web.rpt_word_master_remote.convert",return_value=b"%PDF-"+b"x"*9000) as converter:
+                r=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":164,"format":"pdf"})
+                self.assertEqual(r.status_code,200)
+                self.assertEqual(r.mimetype,"application/pdf")
+                self.assertEqual(converter.call_args.args[1],1)
+                self.assertTrue(converter.call_args.args[0].startswith(b"PK"))
+                self.assertNotIn("X-RPH-Trial-Remaining",r.headers)
+            with patch("web.rpt_word_master_remote.convert",side_effect=RuntimeError("Unavailable")):
+                r=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":164,"format":"pdf"})
+                self.assertEqual(r.status_code,503)
+                self.assertNotIn("X-RPH-Trial-Remaining",r.headers)
+            self.assertEqual(self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":1,"format":"word","teacher_students":"201"}).status_code,400)
+
 if __name__=="__main__":unittest.main()
