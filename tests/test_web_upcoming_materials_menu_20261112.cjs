@@ -149,6 +149,7 @@ let checkedRph=0;
 let useThemeBank=false;
 let englishV2Enabled=false;
 let englishSjkEnabled=false;
+let moralSjkcEnabled=false;
 const bmLegacySwitch={hidden:true,textContent:"",addEventListener(event,fn){listeners["bmLegacy."+event]=fn;}};
 const thematicItems=[
  [1,1,"Kekeluargaan","Mendengar"],[2,1,"Kekeluargaan","Bertutur"],[34,2,"Kemasyarakatan","Mendengar"],[68,3,"Kesihatan dan Kebersihan","Mendengar"],[101,4,"Keselamatan","Mendengar"],[130,5,"Perpaduan","Mendengar"],[153,6,"Kebudayaan, Kesenian dan Estetika","Mendengar"]
@@ -174,8 +175,9 @@ const ctx={
  document:{createElement:makeNode,createTextNode:text=>({textContent:text}),
   querySelector(selector){
     if(selector==='meta[name="cikgulaju-english-v2-enabled"]')return {content:englishV2Enabled?"1":"0"};
-    assert.equal(selector,'meta[name="cikgulaju-english-sjk-enabled"]');
-    return {content:englishSjkEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-english-sjk-enabled"]')return {content:englishSjkEnabled?"1":"0"};
+    assert.equal(selector,'meta[name="cikgulaju-moral-sjkc-enabled"]');
+    return {content:moralSjkcEnabled?"1":"0"};
   },
   getElementById:id=>({
    "show-materials":materials,"materials-access-status":materialAccessNotice,
@@ -289,6 +291,14 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  englishV2Enabled=false;
  await listeners["year.change"]();
  assert.ok(!subject.options.some(x=>x.value==="ENGLISH_SJK_KP2027"));
+ assert.ok(!subject.options.some(x=>x.value==="MORAL_SJKC_KP2027"));
+ moralSjkcEnabled=true;
+ await listeners["year.change"]();
+ assert.equal(subject.options.find(x=>x.value==="MORAL_SJKC_KP2027")?.label,"Pendidikan Moral SJKC");
+ assert.ok(subject.options.some(x=>x.value==="MORAL_KP2027"),"SK remains available");
+ moralSjkcEnabled=false;
+ await listeners["year.change"]();
+ assert.ok(!subject.options.some(x=>x.value==="MORAL_SJKC_KP2027"));
  subject.value="MATH_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.filter(item=>item.url!=="/api/web/teacher/profile").at(-1).url,"/api/kp2027/sk/tahun-1/matematik/available");

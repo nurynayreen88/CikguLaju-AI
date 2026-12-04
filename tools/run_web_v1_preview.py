@@ -46,6 +46,10 @@ def preview():
         page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
             '<meta name="cikgulaju-english-sjk-enabled" content="0">',
             '<meta name="cikgulaju-english-sjk-enabled" content="1">', 1)
+    if os.environ.get("CIKGULAJU_KP2027_MORAL_SJKC_Y1_ENABLED") == "1":
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-moral-sjkc-enabled" content="0">',
+            '<meta name="cikgulaju-moral-sjkc-enabled" content="1">', 1)
     if page is not None:
         response = app.response_class(page,mimetype="text/html")
     else:

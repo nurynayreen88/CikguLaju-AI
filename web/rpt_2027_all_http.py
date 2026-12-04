@@ -23,6 +23,7 @@ from web import kp2027_year1_rpt_combined as kp_ab
 from web import kp2027_year1_rpt_revised_combined as kp_new
 from web import kp2027_english_y1_v2_rpt as english_v2_rpt
 from web import kp2027_english_sjk_y1_compact as english_sjk
+from web import kp2027_moral_sjkc_y1 as moral_sjkc
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -527,6 +528,15 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "150 Lesson Bright Minds untuk SJKC dan SJKT; ikut jadual sekolah.",
                 "is_draft": True,
             })
+        if os.environ.get(moral_sjkc.RPT_FLAG)=="1":
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": moral_sjkc.CODE, "label": moral_sjkc.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "RPT SEMAKAN PELAKSANAAN",
+                "note": "113 PdP berpandukan buku teks SJKC; ikut jadual sekolah.",
+                "is_draft": True,
+            })
         ppki_years = []
         manipulative_years = []
         for ppki_year in ppki.YEARS:
@@ -570,6 +580,33 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        if subject==moral_sjkc.CODE:
+            if os.environ.get(moral_sjkc.RPT_FLAG)!="1" or fmt not in kp_ab.FORMATS:
+                return jsonify({"error":"RPT Pendidikan Moral SJKC masih dalam semakan."}),404
+            paid_cover=_has_paid_access(account)
+            if fmt=="docx" and not paid_cover:
+                return jsonify({"error":"RPT Word hanya untuk pengguna berbayar aktif."}),403
+            try:
+                from web_v1_telegram_auth_routes import _config
+                from web.rpt_school_cover import school_identity
+                identity=None
+                if paid_cover:
+                    uid=account.get("telegram_user_id")
+                    if type(uid) is not int or uid<1:
+                        raise ValueError("Invalid account")
+                    identity=school_identity(_config(),uid,allow_teacher_only=True)
+                word,pdf=moral_sjkc.render_rpt(identity)
+                content=word if fmt=="docx" else pdf
+                mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
+                    download_name=moral_sjkc.FILENAME+"."+fmt,conditional=False)
+                response.headers["Cache-Control"]="private, no-store"
+                response.headers["X-RPT-QA-Status"]="SEMAKAN-PELAKSANAAN"
+                response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(content).hexdigest()
+                response.headers["X-RPT-Personalization-Allowed"]="1" if paid_cover else "0"
+                return response
+            except Exception:
+                return jsonify({"error":"RPT Pendidikan Moral SJKC belum dapat disediakan."}),503
         if subject in (english_v2_rpt.CODE,english_sjk.CODE):
             sjk=subject==english_sjk.CODE
             if ((sjk and os.environ.get(english_sjk.RPT_FLAG)!="1") or

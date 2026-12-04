@@ -1,0 +1,49 @@
+name: KP2027 Moral SJKC textbook Word-first and protected delivery QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/kp2027_moral_sjkc_y1_v2_textbook_20261204.json'
+      - 'tools/build_kp2027_moral_sjkc_y1_v2.py'
+      - 'web/kp2027_moral_sjkc_y1.py'
+      - 'web/kp2027_moral_y1_rph_web.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'tests/test_kp2027_moral_sjkc_delivery.py'
+      - '.github/workflows/kp2027-moral-sjkc-v2-textbook-qa.yml'
+  push:
+    branches: [staging/kp2027-moral-sjkc-delivery-20261204]
+permissions:
+  contents: read
+jobs:
+  textbook-word-first:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_kp2027_moral_sjkc_delivery.py
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
+      - name: Check full inventory and DK sequence
+        run: python -m tools.build_kp2027_moral_sjkc_y1_v2 --inventory-only --output /tmp/moral-v2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-writer fonts-crosextra-carlito fonts-dejavu-core
+      - name: Render 113 RPH and one shared RPT; verify actual PDFs
+        run: python -m tools.build_kp2027_moral_sjkc_y1_v2 --output /tmp/moral-v2
+      - name: Verify release remains closed
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path("/tmp/moral-v2")
+          m=json.loads((root/"manifest.json").read_text())
+          assert m["ready"] is False and m["status"]=="QA_HOLD"
+          assert m["rph"]==113 and m["rpt"]==1 and m["pdf_from_word"]
+          assert len(m["files"])==228
+          assert len(list((root/"Word").glob("*.docx")))==114
+          assert len(list((root/"PDF").glob("*.pdf")))==114
+          print({k:v for k,v in m.items() if k!="files"})
+          PY
+      # Intentionally do not upload commercial document content or textbook scans
+      # as public workflow artifacts. Publication remains a separate private step.
