@@ -113,6 +113,11 @@ assert.equal(labels.sourceNavigationLabel("Kekeluargaan","Tema",2),"Tema 2: Keke
 assert.equal(labels.sourceNavigationLabel("Kesihatan","Tajuk",1),"Tajuk 1: Kesihatan");
 assert.equal(labels.sourceNavigationLabel("Tema 4 : Alam","Tema",1),"Tema 4 : Alam");
 
+const bmMergeCode=code.slice(code.indexOf("function bmUnitPdpItems("),code.indexOf("async function loadBmUnitPdps("));
+const mergeBm=vm.runInNewContext(bmMergeCode+"\n bmUnitPdpItems");
+const bmMerged=mergeBm([{topic:"Baca bersama",items:[{value:"b2",label:"PdP 002 — Baca bersama",pdp_no:2,skill:"Membaca"}]},{topic:"Ceria Pagi",items:[{value:"b1",label:"PdP 001 — Ceria Pagi",pdp_no:1,skill:"Mendengar dan Bertutur"}]}]);
+assert.equal(JSON.stringify(bmMerged.map(x=>[x.value,x.origin_topic,x.label])),JSON.stringify([["b1","Ceria Pagi","PdP 001 — Ceria Pagi • Mendengar dan Bertutur"],["b2","Baca bersama","PdP 002 — Baca bersama • Membaca"]]));
+assert.throws(()=>mergeBm([{topic:"A",items:[{value:"same",label:"PdP 001 — A",pdp_no:1}]},{topic:"B",items:[{value:"same",label:"PdP 002 — B",pdp_no:2}]}]),/bertindih/);
 const rptRouting=code.slice(code.indexOf("const rptCurricula="),code.indexOf("function rptYearLabel("));
 const rptContext=vm.runInNewContext(rptRouting+"\n({rptCurricula,rptCurriculumFor})");
 assert.ok(rptContext.rptCurricula.every(([key])=>key!=="dlp"));
