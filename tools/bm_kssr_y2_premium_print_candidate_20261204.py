@@ -5,7 +5,7 @@ from functools import lru_cache
 from io import BytesIO
 import json
 import re
-from bs4 import BeautifulSoup
+from html import unescape
 from docx import Document
 from docx.shared import Cm, Pt
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
@@ -39,25 +39,30 @@ def sources():
     return rows
 @lru_cache(maxsize=1)
 def rpt_rows():
-    soup=BeautifulSoup(pinned(RPT,"3615041db52985fad6e388b08774598321ec836c"),"html.parser")
+    # This is a strictly SHA-pinned generated HTML file, not arbitrary HTML.
+    # Parse the exact known row grammar with the standard library, fail closed.
+    html=pinned(RPT,"3615041db52985fad6e388b08774598321ec836c").decode("utf-8")
+    def cleaned(value):
+        return norm(unescape(re.sub(r"<[^>]*>"," ",value)))
     result={}
-    for tr in soup.find_all("tr"):
-        number=tr.select_one(".pd")
+    for tr in re.findall(r"<tr\b[^>]*>[\s\S]*?</tr>",html):
+        number=re.search(r'<span class="pd">PdP\s+(\d+)</span>',tr)
         if not number:continue
-        m=re.fullmatch(r"PdP\s+(\d+)",number.get_text(strip=True))
-        if not m:continue
-        n=int(m[1]);td=tr.find_all("td",recursive=False)
-        theme=tr.select_one("td.theme")
-        if theme is None or len(td)<4 or n in result:raise ValueError("Invalid RPT row")
-        title=tr.select_one(".ref-title")
-        for tag in title.select(".pd,.code"):tag.decompose()
-        result[n]={"title":norm(title.get_text(" ",strip=True)).lstrip("· ").strip(),
-                   "theme_unit":norm(theme.get_text(" ",strip=True)),
-                   "sk":norm(td[-3].get_text(" ",strip=True)),
-                   "sp":norm(td[-2].get_text(" ",strip=True)),
-                   "refs":norm(tr.select_one(".refs").get_text(" ",strip=True)) if tr.select_one(".refs") else ""}
+        n=int(number[1])
+        td=re.findall(r"<td\b([^>]*)>([\s\S]*?)</td>",tr)
+        theme=[value for attrs,value in td if 'class="theme"' in attrs]
+        title=re.search(r'<div class="ref-title">([\s\S]*?)</div>',tr)
+        refs=re.search(r'<span class="refs">([\s\S]*?)</span>',tr)
+        if len(theme)!=1 or len(td)<4 or n in result or title is None:raise ValueError("Invalid RPT row")
+        title_text=re.sub(r'<span class="(?:pd|code)">[\s\S]*?</span>',"",title[1])
+        result[n]={"title":cleaned(title_text).lstrip("· ").strip(),
+                   "theme_unit":cleaned(theme[0]),
+                   "sk":cleaned(td[-3][1]),
+                   "sp":cleaned(td[-2][1]),
+                   "refs":cleaned(refs[1]) if refs else ""}
     if sorted(result)!=list(range(1,165)):raise ValueError("RPT coverage")
     return result
+
 # Original objectives from source markdown 048–052. Other metadata below is
 # editorial draft content, not a claim of verified official SK/SP wording.
 DETAIL={
