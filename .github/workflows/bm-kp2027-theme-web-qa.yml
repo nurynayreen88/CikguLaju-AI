@@ -1,0 +1,22 @@
+name: BM KP2027 thematic ordinary Web QA
+on:
+  push:
+    branches:
+      - draft/bm-kp2027-theme-rpt-release-prep-20261204
+    paths:
+      - 'web/kp2027_bm_rph_web.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_kp2027_bm_theme_web_20261204.py'
+      - '.github/workflows/bm-kp2027-theme-web-qa.yml'
+permissions:
+  contents: read
+jobs:
+  route:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install flask python-docx pymupdf requests
+      - run: python -m unittest discover -s tests -p test_kp2027_bm_theme_web_20261204.py
