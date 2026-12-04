@@ -203,6 +203,17 @@ def print_record(n):
             if key in fix:r[key]=fix[key]
     return r
 
+@lru_cache(maxsize=1)
+def full_standard_wording():
+    data=json.loads(pinned("audits/bm_kssr_y2_dskp_full_standard_wording_20261204.json","d8a4c4986c57dab9234069d3c397bcbbd9f1a90e"))
+    if data["status"]!="DRAFT_STANDARD_WORDING_ONLY":raise ValueError("Unexpected standard evidence status")
+    result={r["pdp"]:r for r in data["records"]}
+    if set(result)!=set(sources())-set(data["excluded"]) or len(result)!=112:
+        raise ValueError("Standard wording coverage mismatch")
+    for n,item in result.items():
+        if item["original_sp"]!=sources()[n]["sp"]:raise ValueError("Original SP identity mismatch")
+    return result
+
 def print_reference(n):
     """Only two explicit, source-evidenced SP corrections; original RPT remains intact."""
     ref=dict(rpt_rows()[n])
@@ -214,7 +225,13 @@ def print_reference(n):
         if fix["verified_sp"]!=r["sp"] or not ref["sp"].startswith(fix["rpt_sp"]+" "):raise ValueError("Source correction mismatch")
         ref["sp"]=fix["sp"]
     fix=last_six_overlay().get(n)
-    if fix:ref.update(sk=fix["sk"],sp=fix["sp"])
+    if fix:
+        ref.update(sk=fix["sk"],sp=fix["sp"])
+    elif not ref["sp"].startswith(r["sp"]+" "):
+        raise ValueError("RPT SP identity mismatch before wording expansion")
+    wording=full_standard_wording().get(n)
+    if wording:
+        ref.update(sk=wording["sk"],sp=wording["sp"])
     return ref
 
 FOLLOWUP_DRAFTS = (58,59,60,66,68,70,77,78,79,80,91,93,112,113,149)
@@ -222,7 +239,7 @@ FOLLOWUP_DRAFTS = (58,59,60,66,68,70,77,78,79,80,91,93,112,113,149)
 def draft_word(n):
     if n not in DETAIL:raise ValueError("Only reviewed draft metadata may be rendered")
     r=print_record(n); ref=print_reference(n)
-    if norm(r["title"])!=ref["title"] or (n not in last_six_overlay() and not ref["sp"].startswith(r["sp"]+" ")):raise ValueError("RPT mismatch")
+    if norm(r["title"])!=ref["title"]:raise ValueError("RPT title mismatch")
     if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
     obj,induction,closure,emk,pak,bbm=DETAIL[n]
     d=Document();sec=d.sections[0]
