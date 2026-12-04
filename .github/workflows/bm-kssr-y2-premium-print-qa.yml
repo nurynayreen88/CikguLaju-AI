@@ -56,7 +56,7 @@ jobs:
           from pathlib import Path
           from tools.bm_kssr_y2_premium_print_candidate_20261204 import sources, rpt_rows, norm, DETAIL, reflection_text
           paths=sorted(Path("/tmp/bm-print-qa/pdf").glob("*.pdf"))
-          assert len(paths)==len(DETAIL)==74
+          assert len(paths)==len(DETAIL)==89
           for n,path in zip(sorted(DETAIL),paths):
               assert path.stem==f"PdP{n:03d}"
               with fitz.open(path) as d:
@@ -80,7 +80,7 @@ jobs:
                   assert compact(expected) in compact(actual),(n,"reflection",repr(expected),repr(actual))
                   assert "murid mencapai kriteria kejayaan" not in t
                   if "+ PKJR" in r["title"]:assert "PKJR belum disahkan" in t
-                  if n in (75,103,107):assert "Melodi belum disahkan" in t
+                  if n in (75,103,107,153,158):assert "Melodi belum disahkan" in t
                   print("PASS",n,"one A4; content and header")
           PY
       - name: Remove temporary print files
