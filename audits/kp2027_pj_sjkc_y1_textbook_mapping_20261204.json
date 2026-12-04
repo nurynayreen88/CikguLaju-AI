@@ -16,7 +16,13 @@
     ],
     "dk": "Dokumen Kurikulum Pendidikan Jasmani Tahun 1 ISBN",
     "dk_sha256": "d19312f8d4ea7d11fcd5fe38b676dffb283ff95a7eac8836b05618b49d7f54d6",
-    "existing_catalog_blob": "41c1416cacd91da3b37d82c3335320f9a1b1d1a1"
+    "existing_catalog_blob": "41c1416cacd91da3b37d82c3335320f9a1b1d1a1",
+    "visual_review": {
+      "pdf_pages_reviewed": "5–46; PDF 16 is an inserted advertisement, not a textbook page",
+      "printed_pages_reviewed": "1–81",
+      "method": "Visual review of page spreads with printed page numbers; exact source SHA256 verified",
+      "notes": "Teacher adaptations rather than verbatim translation. Full standards need to be retained in rendered document; no claim of final academic approval."
+    }
   },
   "school_group_policy": "One 64-lesson candidate sequence; existing Group A numbering used, no duplicate bank",
   "units": [
@@ -84,7 +90,7 @@
       "pages": "2",
       "title": "Kesedaran bentuk badan",
       "teacher_adapted_task": "Tunjuk bentuk badan lurus, bengkok dan mengembang; murid meniru bentuk secara terkawal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.1"
       ],
@@ -96,7 +102,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Bentuk tubuh dalam ilustrasi gerak badan.",
+      "teacher_guidance_and_assessment": "Murid menyatakan dua bentuk badan yang ditunjukkan; guru menyemak persediaan diri dan pematuhan arahan."
     },
     {
       "number": 2,
@@ -105,7 +113,7 @@
       "pages": "2",
       "title": "Imbangan dan pemindahan berat",
       "teacher_adapted_task": "Gunakan gelung dan garisan lantai; murid memindahkan berat badan secara perlahan di ruang sendiri.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.2",
         "K1.1.3",
@@ -119,7 +127,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Imbangan badan, gelung dan contoh layangan.",
+      "teacher_guidance_and_assessment": "Murid menunjukkan anggota dan tapak sokongan, menerangkan pemindahan berat serta menyatakan contoh layangan; lakukan di ruang sendiri."
     },
     {
       "number": 3,
@@ -128,7 +138,7 @@
       "pages": "3",
       "title": "Ruang diri dan ruang am",
       "teacher_adapted_task": "Gunakan permainan lampu isyarat dengan kon; murid berhenti dan bergerak tanpa bertembung.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.6"
       ],
@@ -139,7 +149,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Permainan lampu isyarat dan sempadan ruang.",
+      "teacher_guidance_and_assessment": "Murid membezakan ruang diri dengan ruang am; guru memerhati pematuhan sempadan selamat."
     },
     {
       "number": 4,
@@ -148,7 +160,7 @@
       "pages": "4",
       "title": "Arah pergerakan",
       "teacher_adapted_task": "Guru memberi isyarat depan, belakang, kiri dan kanan; murid bergerak mengikut isyarat serta arah atas dan bawah.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.7"
       ],
@@ -159,7 +171,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Arah dan aras gerakan berdasarkan muzik.",
+      "teacher_guidance_and_assessment": "Murid menunjukkan arah serta aras mengikut isyarat berirama guru."
     },
     {
       "number": 5,
@@ -168,7 +182,7 @@
       "pages": "5",
       "title": "Laluan lurus dan berlengkok",
       "teacher_adapted_task": "Murid berjalan pada dua laluan bertanda dengan jarak yang selamat.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.8"
       ],
@@ -179,7 +193,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Laluan lurus dan lengkung pada gambar.",
+      "teacher_guidance_and_assessment": "Murid melakar laluan yang dilalui menggunakan dua garisan pendek."
     },
     {
       "number": 6,
@@ -188,7 +204,7 @@
       "pages": "5",
       "title": "Laluan berlingkar dan zig-zag",
       "teacher_adapted_task": "Murid mengikuti laluan kon yang pendek tanpa memotong giliran.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.8"
       ],
@@ -199,7 +215,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Laluan lingkaran dan zig-zag pada gambar.",
+      "teacher_guidance_and_assessment": "Murid melakar dua laluan, menunjukkan keyakinan tanpa dipaksa."
     },
     {
       "number": 7,
@@ -208,7 +226,7 @@
       "pages": "5",
       "title": "Kelajuan pergerakan",
       "teacher_adapted_task": "Guru memberikan isyarat perlahan dan pantas; murid menukar kelajuan tanpa bertembung.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.9"
       ],
@@ -219,7 +237,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Gambar trek dengan isyarat laju dan perlahan.",
+      "teacher_guidance_and_assessment": "Murid menerangkan perbezaan bergerak laju dan perlahan dalam ruang bertanda."
     },
     {
       "number": 8,
@@ -228,7 +248,7 @@
       "pages": "6–7",
       "title": "Penggunaan daya",
       "teacher_adapted_task": "Murid meneroka daya ringan dan berat serta daya lembut dan kuat menggunakan peralatan lembut dan sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.10"
       ],
@@ -239,7 +259,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi tarik, angkat dan gerakan menggunakan daya berbeza.",
+      "teacher_guidance_and_assessment": "Murid memberi contoh enam jenis daya secara lisan dan menunjukkan gerakan terkawal dengan bahan selamat."
     },
     {
       "number": 9,
@@ -248,7 +270,7 @@
       "pages": "8–9",
       "title": "Hubungan dengan rakan",
       "teacher_adapted_task": "Murid menghantar belon kepada pasangan dalam ruang bertanda pada arah yang berbeza.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.11"
       ],
@@ -260,7 +282,9 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Permainan menghantar belon berpasangan.",
+      "teacher_guidance_and_assessment": "Murid menamakan aktiviti hubungan rakan dan berkomunikasi semasa menyerahkan belon."
     },
     {
       "number": 10,
@@ -269,7 +293,7 @@
       "pages": "8–10",
       "title": "Hubungan dengan alatan",
       "teacher_adapted_task": "Murid mengawal belon pada aras dan jarak yang berbeza dengan giliran yang jelas.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.1.11"
       ],
@@ -280,16 +304,18 @@
         36,
         37,
         38
-      ]
+      ],
+      "textbook_visual_context": "Litar belon dengan kon, gelung dan perubahan aras.",
+      "teacher_guidance_and_assessment": "Murid menyatakan hubungan dengan alatan dan rakan ketika menyelesaikan satu laluan pendek."
     },
     {
       "number": 11,
       "psychomotor": "P1.2.1",
       "field": "Asas pergerakan",
-      "pages": "12–14",
+      "pages": "12–14, 22",
       "title": "Kemahiran lokomotor",
       "teacher_adapted_task": "Guru menunjukkan teknik berjalan, berlari, berskip dan melompat; murid berlatih secara bergilir serta meneroka pola lokomotor lain.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.2.1",
         "K1.2.2"
@@ -302,7 +328,9 @@
         41,
         42,
         43
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi pelbagai lokomotor dan pola langkah.",
+      "teacher_guidance_and_assessment": "Guru tunjuk contoh harian melalui sumber teknologi terpilih; murid menamakan cara gerak dan kaitannya dengan kehidupan."
     },
     {
       "number": 12,
@@ -311,7 +339,7 @@
       "pages": "15",
       "title": "Melompat tali",
       "teacher_adapted_task": "Dua rakan mengayun tali dengan perlahan di bawah pengawasan guru; murid memilih masa lompatan yang sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.2.3"
       ],
@@ -323,7 +351,9 @@
         41,
         42,
         43
-      ]
+      ],
+      "textbook_visual_context": "Lompatan tali berayun dan permainan tali.",
+      "teacher_guidance_and_assessment": "Murid menunjukkan masa masuk atau melompat yang sesuai, mematuhi zon tali dan giliran."
     },
     {
       "number": 13,
@@ -332,7 +362,7 @@
       "pages": "15–16",
       "title": "Lokomotor mengikut tempo",
       "teacher_adapted_task": "Murid bergerak mengikut isyarat tempo guru pada laluan pendek.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.2.4"
       ],
@@ -344,7 +374,9 @@
         41,
         42,
         43
-      ]
+      ],
+      "textbook_visual_context": "Aktiviti tali berirama dan litar lokomotor.",
+      "teacher_guidance_and_assessment": "Murid membezakan tempo melalui dua isyarat; jika bermain secara berkumpulan, murid menerima keputusan secara positif."
     },
     {
       "number": 14,
@@ -353,7 +385,7 @@
       "pages": "17–19",
       "title": "Pergerakan bukan lokomotor",
       "teacher_adapted_task": "Guru menunjukkan membongkok, memusing, mengayun dan meregang; murid mengikut pergerakan dengan imbangan terkawal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.2.5"
       ],
@@ -364,16 +396,18 @@
         41,
         42,
         43
-      ]
+      ],
+      "textbook_visual_context": "Gerakan menolak, menarik, meregang dan memusing.",
+      "teacher_guidance_and_assessment": "Murid menyatakan cara melakukan gerakan bukan lokomotor; guru menilai imbangan dan penglibatan."
     },
     {
       "number": 15,
       "psychomotor": "P1.2.4",
       "field": "Asas pergerakan",
-      "pages": "17–19",
+      "pages": "17–19, 22",
       "title": "Daya dan imbangan bukan lokomotor",
       "teacher_adapted_task": "Murid melakukan tindakan menolak, menarik dan mengilas secara terkawal tanpa daya berlebihan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.2.6",
         "K1.2.8"
@@ -385,7 +419,9 @@
         41,
         42,
         43
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi gerakan daya dan imbangan pasangan.",
+      "teacher_guidance_and_assessment": "Murid menjelaskan kedudukan badan yang stabil dan kaitan gerakan harian menggunakan contoh sumber teknologi yang dipilih guru."
     },
     {
       "number": 16,
@@ -394,7 +430,7 @@
       "pages": "20–22",
       "title": "Bukan lokomotor mengikut tempo",
       "teacher_adapted_task": "Murid meniru satu rangkaian bukan lokomotor berdasarkan rentak guru.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.2.7"
       ],
@@ -405,7 +441,9 @@
         41,
         42,
         43
-      ]
+      ],
+      "textbook_visual_context": "Gambar tiru aksi dan variasi tempo.",
+      "teacher_guidance_and_assessment": "Murid melakukan bukan lokomotor mengikut tempo, membezakan tempo serta bergilir dengan rakan."
     },
     {
       "number": 17,
@@ -414,7 +452,7 @@
       "pages": "24",
       "title": "Konsep cermin",
       "teacher_adapted_task": "Pasangan meniru gerakan mudah guru seperti imej cermin mengikut muzik.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.3.1"
       ],
@@ -424,7 +462,9 @@
       "dk_pdf_pages": [
         45,
         46
-      ]
+      ],
+      "textbook_visual_context": "Guru dan murid bergerak seperti imej cermin.",
+      "teacher_guidance_and_assessment": "Murid mengenal kanan dan kiri semasa meniru guru dengan muzik."
     },
     {
       "number": 18,
@@ -433,7 +473,7 @@
       "pages": "25",
       "title": "Pergerakan watak",
       "teacher_adapted_task": "Murid meniru gerakan watak berdasarkan lirik dan muzik yang sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.3.2"
       ],
@@ -443,7 +483,9 @@
       "dk_pdf_pages": [
         45,
         46
-      ]
+      ],
+      "textbook_visual_context": "Aksi pekerjaan berdasarkan lirik.",
+      "teacher_guidance_and_assessment": "Murid menamakan watak yang ditiru selepas satu urutan ringkas."
     },
     {
       "number": 19,
@@ -452,7 +494,7 @@
       "pages": "26",
       "title": "Pergerakan watak di ladang",
       "teacher_adapted_task": "Murid meniru aksi watak dalam satu urutan mudah mengikut muzik.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.3.2"
       ],
@@ -462,7 +504,9 @@
       "dk_pdf_pages": [
         45,
         46
-      ]
+      ],
+      "textbook_visual_context": "Aksi petani dan urutan gerak.",
+      "teacher_guidance_and_assessment": "Murid menamakan watak, menunjukkan penglibatan dan keyakinan mengikut kemampuan."
     },
     {
       "number": 20,
@@ -471,7 +515,7 @@
       "pages": "27",
       "title": "Gerakan empat kiraan",
       "teacher_adapted_task": "Guru memodelkan urutan lokomotor empat kiraan; murid mengulang mengikut tempo.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.3.3"
       ],
@@ -481,16 +525,18 @@
       "dk_pdf_pages": [
         45,
         46
-      ]
+      ],
+      "textbook_visual_context": "Contoh tempo pantas dan perlahan.",
+      "teacher_guidance_and_assessment": "Murid menyatakan gerakan lokomotor dalam urutan empat kiraan, berkomunikasi dengan pasangan."
     },
     {
       "number": 21,
       "psychomotor": "P1.3.4",
       "field": "Asas pergerakan",
-      "pages": "27–28",
+      "pages": "26–28",
       "title": "Gerakan berirama digital",
       "teacher_adapted_task": "Guru menggunakan bahan digital yang sesuai; murid meniru empat kiraan dan rakaman dibuat mengikut kebenaran sekolah.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.3.3"
       ],
@@ -500,7 +546,9 @@
       "dk_pdf_pages": [
         45,
         46
-      ]
+      ],
+      "textbook_visual_context": "Aktiviti koreografi petani, tempo dan rakaman.",
+      "teacher_guidance_and_assessment": "Guru sediakan carian digital terkawal; murid menamakan lokomotor empat kiraan, rakam hanya dengan kebenaran sekolah."
     },
     {
       "number": 22,
@@ -509,7 +557,7 @@
       "pages": "30",
       "title": "Aksi pergerakan haiwan",
       "teacher_adapted_task": "Murid mencuba gerakan haiwan menggunakan bilangan tapak sokongan berbeza di atas permukaan sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.1",
         "K1.4.2"
@@ -522,7 +570,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Aksi haiwan menggunakan tapak sokongan berbeza.",
+      "teacher_guidance_and_assessment": "Murid menamakan haiwan dan bilangan anggota sokongan, memakai pakaian sesuai dan menjaga ruang."
     },
     {
       "number": 23,
@@ -531,7 +581,7 @@
       "pages": "31",
       "title": "Imbangan sebelah kaki",
       "teacher_adapted_task": "Murid mengimbang sebelah kaki secara bertahap dengan kaki bebas di sisi dan depan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.3"
       ],
@@ -542,7 +592,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Gambar imbangan satu kaki pelbagai arah.",
+      "teacher_guidance_and_assessment": "Murid mengenal anggota yang membantu kestabilan dan menjaga jarak."
     },
     {
       "number": 24,
@@ -551,7 +603,7 @@
       "pages": "31",
       "title": "Imbangan sebelah kaki pelbagai arah",
       "teacher_adapted_task": "Murid mengimbang dengan kaki bebas di belakang; guru menyediakan sokongan sesuai jika diperlukan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.3"
       ],
@@ -562,7 +614,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Gambar imbangan kaki bebas ke belakang.",
+      "teacher_guidance_and_assessment": "Murid menerangkan kedudukan lengan dan kaki yang membantu kestabilan; guru menghormati tahap kemampuan."
     },
     {
       "number": 25,
@@ -571,7 +625,7 @@
       "pages": "32–33",
       "title": "Imbangan pelbagai tapak",
       "teacher_adapted_task": "Murid meneroka empat, tiga, dua dan satu tapak sokongan pada aras rendah menggunakan alas sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.4"
       ],
@@ -583,7 +637,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Imbangan dengan satu hingga empat tapak sokongan.",
+      "teacher_guidance_and_assessment": "Murid membandingkan bilangan tapak dengan kestabilan; alatan diperiksa dan kemampuan rakan dihormati."
     },
     {
       "number": 26,
@@ -592,7 +648,7 @@
       "pages": "34",
       "title": "Imbangan songsang lejang",
       "teacher_adapted_task": "Guru terlatih menunjukkan kemahiran secara berperingkat dengan alas dan bantuan fizikal yang selamat; murid hanya mencuba apabila bersedia.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.3"
       ],
@@ -604,7 +660,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi imbangan songsang lejang.",
+      "teacher_guidance_and_assessment": "Guru terlatih menilai kesediaan, peralatan dan ruang terlebih dahulu; murid mengenal anggota sokongan melalui demonstrasi. Tiada percubaan jika syarat keselamatan tidak dipenuhi."
     },
     {
       "number": 27,
@@ -613,7 +671,7 @@
       "pages": "35",
       "title": "Putaran 90 darjah",
       "teacher_adapted_task": "Gunakan trampolin sesuai hanya jika tersedia, diperiksa dan diawasi guru terlatih; murid melakukan kemajuan kemahiran secara berperingkat.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.5"
       ],
@@ -625,7 +683,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi putaran 90 darjah di trampolin.",
+      "teacher_guidance_and_assessment": "Murid mengenal peranan anggota badan dalam putaran. Guru terlatih mengawal penggunaan peralatan; tanpa trampolin yang sesuai, rekod demonstrasi sahaja, bukan penguasaan P."
     },
     {
       "number": 28,
@@ -634,7 +694,7 @@
       "pages": "35",
       "title": "Putaran 180 darjah",
       "teacher_adapted_task": "Latihan putaran berperingkat di bawah pengawasan guru terlatih; tiada percubaan bebas atau jika peralatan tidak sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.5"
       ],
@@ -646,7 +706,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi putaran 180 darjah di trampolin.",
+      "teacher_guidance_and_assessment": "Murid mengenal cara anggota membantu putaran. Guru terlatih menilai kemampuan dan memantau satu demi satu; jangan ganti dengan tugasan yang dikira sebagai penguasaan standard."
     },
     {
       "number": 29,
@@ -655,7 +717,7 @@
       "pages": "36",
       "title": "Guling balak",
       "teacher_adapted_task": "Guru menunjukkan guling balak atas tilam gimnastik; murid berlatih secara bergilir.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.6"
       ],
@@ -666,7 +728,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi guling balak.",
+      "teacher_guidance_and_assessment": "Guru menunjukkan sumber teknologi terpilih tentang guling balak, sisi dan depan; murid mengenal cara guling balak dan menggunakan bahasa galakan dengan rakan."
     },
     {
       "number": 30,
@@ -675,7 +739,7 @@
       "pages": "36",
       "title": "Guling sisi",
       "teacher_adapted_task": "Murid melakukan guling sisi berperingkat atas tilam dengan pengawasan guru.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.6"
       ],
@@ -686,7 +750,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi guling sisi.",
+      "teacher_guidance_and_assessment": "Guru tunjuk sumber teknologi sesuai; murid mengenal cara guling sisi dan bekerjasama ketika giliran."
     },
     {
       "number": 31,
@@ -695,7 +761,7 @@
       "pages": "37–38",
       "title": "Guling depan posisi tuck",
       "teacher_adapted_task": "Guru terlatih membimbing guling depan berperingkat di atas tilam dengan ruang selamat.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K1.4.6"
       ],
@@ -707,7 +773,9 @@
         48,
         49,
         50
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi guling depan posisi tuck.",
+      "teacher_guidance_and_assessment": "Guru tunjuk sumber teknologi, pastikan tilam dan bimbingan sesuai; murid mengenal cara guling depan dan menerima kemampuan rakan."
     },
     {
       "number": 32,
@@ -716,7 +784,7 @@
       "pages": "40",
       "title": "Baling objek ke sasaran",
       "teacher_adapted_task": "Murid membaling objek lembut pelbagai saiz ke sasaran dekat pada aras rendah.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.1"
       ],
@@ -728,7 +796,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Gambar balingan ke sasaran menggunakan objek lembut.",
+      "teacher_guidance_and_assessment": "Murid menyatakan satu cara membaling tepat serta menunjukkan kasut dan ruang sesuai."
     },
     {
       "number": 33,
@@ -737,7 +807,7 @@
       "pages": "40",
       "title": "Baling pada arah dan aras berbeza",
       "teacher_adapted_task": "Murid membaling objek lembut ke sasaran berlainan arah dan aras dengan kawasan balingan terkawal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.1"
       ],
@@ -749,7 +819,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Gambar sasaran pada arah dan aras berlainan.",
+      "teacher_guidance_and_assessment": "Murid menerangkan cara membaling, mematuhi zon dan menggunakan alatan selamat."
     },
     {
       "number": 34,
@@ -758,7 +830,7 @@
       "pages": "41",
       "title": "Lambung dan tangkap sendiri",
       "teacher_adapted_task": "Murid melambung objek lembut rendah dan menangkapnya dengan dua tangan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.2"
       ],
@@ -769,7 +841,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi melambung dan menangkap sendiri.",
+      "teacher_guidance_and_assessment": "Murid menerangkan kedudukan tangan semasa menangkap; guru memerhati penyertaan."
     },
     {
       "number": 35,
@@ -778,7 +852,7 @@
       "pages": "41",
       "title": "Menangkap bola besar",
       "teacher_adapted_task": "Guru menunjukkan kedudukan tangan; pasangan menghantar bola besar lembut pada jarak dekat.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.2"
       ],
@@ -790,7 +864,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi tangkap bola besar dengan dua tangan.",
+      "teacher_guidance_and_assessment": "Murid menerangkan bentuk tangan, berkomunikasi dengan pasangan dan bergilir."
     },
     {
       "number": 36,
@@ -799,7 +875,7 @@
       "pages": "42",
       "title": "Melantun bola setempat",
       "teacher_adapted_task": "Murid melantun bola menggunakan sebelah tangan dalam petak sendiri.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.3"
       ],
@@ -810,7 +886,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Gambar lantunan bola setempat menggunakan jari.",
+      "teacher_guidance_and_assessment": "Murid menyatakan cara lantunan betul sambil melakukan satu set pendek."
     },
     {
       "number": 37,
@@ -819,7 +897,7 @@
       "pages": "42",
       "title": "Melantun sambil berjalan",
       "teacher_adapted_task": "Murid melantun bola sepanjang laluan kon pendek dan terkawal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.3"
       ],
@@ -830,7 +908,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Gambar lantunan sambil berjalan.",
+      "teacher_guidance_and_assessment": "Murid menerangkan kawalan lantunan menggunakan sebelah tangan, mengikut kemampuan."
     },
     {
       "number": 38,
@@ -839,7 +919,7 @@
       "pages": "43",
       "title": "Mengelecek dengan bahagian dalam kaki",
       "teacher_adapted_task": "Murid menolak bola perlahan menggunakan bahagian dalam kaki sambil berjalan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.4"
       ],
@@ -850,7 +930,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi mengelecek menggunakan bahagian dalam kaki.",
+      "teacher_guidance_and_assessment": "Murid menerangkan cara mengawal bola rapat ke kaki dan menjaga ruang."
     },
     {
       "number": 39,
@@ -859,7 +941,7 @@
       "pages": "44",
       "title": "Menendang bola pegun",
       "teacher_adapted_task": "Murid bergerak ke arah bola pegun dan menendang ke sasaran selamat menggunakan bahagian kaki yang sesuai.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.5"
       ],
@@ -870,7 +952,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi tendangan menggunakan pelbagai bahagian kaki.",
+      "teacher_guidance_and_assessment": "Murid menyatakan cara menendang dan mematuhi garis keselamatan."
     },
     {
       "number": 40,
@@ -879,7 +963,7 @@
       "pages": "45",
       "title": "Memukul bola dengan anggota badan",
       "teacher_adapted_task": "Murid menepuk bola lembut menggunakan tangan ke arah dan aras terkawal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.6",
         "K2.1.7"
@@ -891,16 +975,18 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi pukulan bola menggunakan anggota badan.",
+      "teacher_guidance_and_assessment": "Murid menunjuk tempat kontak dan menyatakan cara memukul bola dengan tangan."
     },
     {
       "number": 41,
       "psychomotor": "P2.1.7",
       "field": "Kemahiran manipulasi",
-      "pages": "45–46",
+      "pages": "45",
       "title": "Memukul dengan raket pendek",
       "teacher_adapted_task": "Murid menggunakan raket lengan pendek dan bola lembut di petak individu.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.6",
         "K2.1.7"
@@ -913,16 +999,18 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi pukulan raket pada halaman 45.",
+      "teacher_guidance_and_assessment": "Murid mengenal tempat kontak dan menyatakan teknik pukulan raket pendek; alatan dan zon pukulan diperiksa."
     },
     {
       "number": 42,
       "psychomotor": "P2.1.8",
       "field": "Kemahiran manipulasi",
-      "pages": "46–47",
+      "pages": "46",
       "title": "Memukul bola leret",
       "teacher_adapted_task": "Murid memukul bola leret dengan alat sesuai dalam kawasan pukulan yang dipisahkan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.6",
         "K2.1.7"
@@ -934,16 +1022,18 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi memukul bola leret pada halaman 46.",
+      "teacher_guidance_and_assessment": "Murid mengenal tempat kontak dan teknik memukul menggunakan alat; guru mengawal jarak selamat."
     },
     {
       "number": 43,
       "psychomotor": "P2.1.9",
       "field": "Kemahiran manipulasi",
-      "pages": "47–48",
+      "pages": "47",
       "title": "Memukul bola di atas tee",
       "teacher_adapted_task": "Murid menggunakan bet berbentuk silinder yang sesuai untuk memukul bola di atas tee; semua rakan berada di luar zon pukulan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K2.1.8"
       ],
@@ -956,7 +1046,9 @@
         56,
         57,
         58
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi bet dan bola di atas tee pada halaman 47.",
+      "teacher_guidance_and_assessment": "Guru menunjukkan sumber teknologi terpilih; murid mengenal teknik pukulan tee dan menerima keputusan permainan secara positif jika aktiviti berskor."
     },
     {
       "number": 44,
@@ -965,7 +1057,7 @@
       "pages": "50",
       "title": "Permainan Datuk Harimau",
       "teacher_adapted_task": "Guru menerangkan peraturan dan sempadan permainan; murid bermain dalam kumpulan kecil.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.2"
       ],
@@ -978,7 +1070,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Komik permainan Datuk Harimau.",
+      "teacher_guidance_and_assessment": "Murid menyatakan peraturan ringkas; guru menyemak pakaian, kasut dan sempadan permainan."
     },
     {
       "number": 45,
@@ -987,7 +1081,7 @@
       "pages": "50–52",
       "title": "Datuk Harimau dan lokomotor",
       "teacher_adapted_task": "Murid menggunakan gerakan lokomotor sesuai dalam satu pusingan permainan yang terkawal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.1"
       ],
@@ -999,7 +1093,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Permainan Datuk Harimau dan ulang kaji permainan tradisional.",
+      "teacher_guidance_and_assessment": "Murid menamakan lokomotor yang digunakan, menerima keputusan tanpa mengejek."
     },
     {
       "number": 46,
@@ -1008,7 +1104,7 @@
       "pages": "51",
       "title": "Permainan congkak",
       "teacher_adapted_task": "Guru menunjukkan cara bermain congkak; murid bergilir dengan pasangan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.2"
       ],
@@ -1020,7 +1116,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi congkak.",
+      "teacher_guidance_and_assessment": "Murid menyatakan cara bermain, bergilir dan menerima keputusan secara positif."
     },
     {
       "number": 47,
@@ -1029,7 +1127,7 @@
       "pages": "54–56",
       "title": "Membina objek",
       "teacher_adapted_task": "Murid membentuk objek mengikut tema alam sekitar menggunakan doh atau blok yang selamat.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.3",
         "K3.1.4"
@@ -1041,7 +1139,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi membentuk objek menggunakan doh dan membina model alam sekitar.",
+      "teacher_guidance_and_assessment": "Murid menamakan reka bentuk dan kemahiran motor halus yang digunakan; rakan berbincang secara sopan."
     },
     {
       "number": 48,
@@ -1050,7 +1150,7 @@
       "pages": "58–59",
       "title": "Arah muka jam analog",
       "teacher_adapted_task": "Murid menggunakan muka jam analog di lantai untuk mengenal arah pergerakan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.5"
       ],
@@ -1061,7 +1161,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi muka jam analog dan arah.",
+      "teacher_guidance_and_assessment": "Murid menunjukkan arah 3, 6, 9 dan 12 pada muka jam lantai dengan ruang selamat."
     },
     {
       "number": 49,
@@ -1070,7 +1172,7 @@
       "pages": "58–59",
       "title": "Arah pergerakan mengikut jam",
       "teacher_adapted_task": "Murid memilih arah pada muka jam dan bergerak ke penanda yang sepadan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.5"
       ],
@@ -1081,7 +1183,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi laluan berdasarkan arah jam.",
+      "teacher_guidance_and_assessment": "Murid menyatakan arah empat kedudukan jam; guru menilai keyakinan semasa memilih laluan."
     },
     {
       "number": 50,
@@ -1090,7 +1194,7 @@
       "pages": "60",
       "title": "Mencari harta karun",
       "teacher_adapted_task": "Murid mengikuti petunjuk arah jam analog dalam ruang yang ditetapkan guru.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.6"
       ],
@@ -1102,7 +1206,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Komik pencarian harta karun menggunakan petunjuk arah.",
+      "teacher_guidance_and_assessment": "Murid menyatakan petunjuk dan bekerjasama mencari satu penanda."
     },
     {
       "number": 51,
@@ -1111,7 +1217,7 @@
       "pages": "62–66",
       "title": "Keyakinan dalam air",
       "teacher_adapted_task": "Aktiviti air berperingkat hanya di kemudahan sesuai dengan pengawasan guru terlatih dan alat apungan; tiada latihan dalam air tanpa pengawasan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K3.1.7",
         "K3.1.8",
@@ -1126,7 +1232,9 @@
         64,
         65,
         66
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi masuk air, berdiri, berjalan, bobbing, apungan dan luncur.",
+      "teacher_guidance_and_assessment": "Guru terlatih mengendalikan kemudahan air yang sesuai dengan pengawasan rapat; murid mengenal empat aspek K dan hanya melakukan P apabila selamat. Aktiviti darat tidak dikira penguasaan akuatik."
     },
     {
       "number": 52,
@@ -1135,7 +1243,7 @@
       "pages": "68–69",
       "title": "Memanaskan badan",
       "teacher_adapted_task": "Murid melakukan pemanasan ringan dan memerhatikan perubahan pernafasan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.1.1",
         "K4.1.4"
@@ -1146,7 +1254,9 @@
       "dk_pdf_pages": [
         71,
         72
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi pemanasan dan peningkatan pernafasan.",
+      "teacher_guidance_and_assessment": "Murid menamakan aktiviti pemanasan/penyejukan dan menyatakan perubahan degupan jantung dan pernafasan selepas contoh pemanasan."
     },
     {
       "number": 53,
@@ -1155,7 +1265,7 @@
       "pages": "68–70",
       "title": "Degupan jantung selepas pemanasan",
       "teacher_adapted_task": "Murid melakukan satu urutan pemanasan dan membandingkan keadaan sebelum serta selepas aktiviti.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.1.1"
       ],
@@ -1165,16 +1275,18 @@
       "dk_pdf_pages": [
         71,
         72
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi perubahan sebelum dan selepas aktiviti.",
+      "teacher_guidance_and_assessment": "Murid menyatakan perubahan degupan dan pernafasan; guru memantau penyertaan tanpa memaksa."
     },
     {
       "number": 54,
       "psychomotor": "P4.1.2",
       "field": "Kecergasan fizikal",
-      "pages": "68–70",
+      "pages": "68–69",
       "title": "Menyejukkan badan",
       "teacher_adapted_task": "Murid memperlahankan gerakan dan melakukan penyejukan terkawal; guru membimbing pemerhatian pernafasan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.1.2",
         "K4.1.3",
@@ -1187,16 +1299,18 @@
       "dk_pdf_pages": [
         71,
         72
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi penyejukan selepas aktiviti.",
+      "teacher_guidance_and_assessment": "Murid membandingkan degupan semasa pemanasan dan penyejukan serta menamakan contoh kedua-duanya."
     },
     {
       "number": 55,
       "psychomotor": "P4.1.3",
       "field": "Kecergasan fizikal",
-      "pages": "70",
+      "pages": "69–70",
       "title": "Minum air",
       "teacher_adapted_task": "Guru membimbing murid mengamalkan minum air sebelum, semasa dan selepas aktiviti fizikal.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.1.5"
       ],
@@ -1206,7 +1320,9 @@
       "dk_pdf_pages": [
         71,
         72
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi minum air sebelum, semasa dan selepas aktiviti.",
+      "teacher_guidance_and_assessment": "Murid menyatakan sebab minum air dan mengamalkannya pada waktu yang sesuai."
     },
     {
       "number": 56,
@@ -1215,7 +1331,7 @@
       "pages": "72–73",
       "title": "Kapasiti aerobik",
       "teacher_adapted_task": "Murid menjalankan aktiviti aerobik ringan mengikut kemampuan dan tempoh yang ditetapkan guru.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.1"
       ],
@@ -1227,7 +1343,9 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi aktiviti aerobik dan jantung.",
+      "teacher_guidance_and_assessment": "Murid menamakan jantung dan paru-paru; guru memastikan pakaian serta kasut sesuai."
     },
     {
       "number": 57,
@@ -1236,7 +1354,7 @@
       "pages": "72–73",
       "title": "Aktiviti untuk jantung",
       "teacher_adapted_task": "Murid melakukan satu urutan berjalan dan bergerak aktif; guru memantau tanda keletihan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.2"
       ],
@@ -1248,7 +1366,9 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi aktiviti yang menguatkan jantung.",
+      "teacher_guidance_and_assessment": "Murid menyenaraikan contoh aktiviti fizikal yang menguatkan jantung; guru menilai penglibatan selamat."
     },
     {
       "number": 58,
@@ -1257,7 +1377,7 @@
       "pages": "74–75",
       "title": "Regangan dinamik dan statik",
       "teacher_adapted_task": "Guru memodelkan regangan sendi utama secara perlahan; murid mengikut tanpa memaksa julat pergerakan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.3",
         "K4.2.4"
@@ -1270,16 +1390,18 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi regangan dinamik dan statik.",
+      "teacher_guidance_and_assessment": "Guru menunjukkan sumber teknologi terpilih; murid membezakan kedua-dua jenis dan menyatakan tujuan regangan."
     },
     {
       "number": 59,
       "psychomotor": "P4.2.3",
       "field": "Kecergasan fizikal",
-      "pages": "76–77",
+      "pages": "76–77, 81",
       "title": "Kekuatan dan daya tahan otot",
       "teacher_adapted_task": "Murid melakukan posisi sedia tekan tubi, separa cangkung dan ringkuk tubi separa secara berperingkat dengan pengawasan guru.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.5"
       ],
@@ -1290,16 +1412,18 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi otot utama, posisi sedia tekan tubi, separa cangkung dan ringkuk tubi separa.",
+      "teacher_guidance_and_assessment": "Murid mengenal otot utama; guru membimbing posisi 10 saat dengan ulangan mengikut kemampuan seperti DK."
     },
     {
       "number": 60,
       "psychomotor": "P4.2.4",
       "field": "Kecergasan fizikal",
-      "pages": "78",
+      "pages": "77–78",
       "title": "Duduk ke berdiri",
       "teacher_adapted_task": "Murid berlatih beralih daripada posisi duduk ke berdiri tanpa sokongan jika berupaya.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.6"
       ],
@@ -1310,16 +1434,18 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi duduk ke berdiri tanpa sokongan.",
+      "teacher_guidance_and_assessment": "Murid memberi contoh aktiviti harian yang memerlukan otot kuat; guru memantau komunikasi dan pergerakan selamat."
     },
     {
       "number": 61,
       "psychomotor": "P4.2.4",
       "field": "Kecergasan fizikal",
-      "pages": "78",
+      "pages": "76–78",
       "title": "Baring ke duduk dan berdiri",
       "teacher_adapted_task": "Murid beralih daripada baring ke duduk dan berdiri dalam ruang beralas serta tanpa paksaan.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.6"
       ],
@@ -1331,7 +1457,9 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi baring ke duduk dan berdiri serta aktiviti harian.",
+      "teacher_guidance_and_assessment": "Murid menamakan kegunaan kekuatan otot dalam kehidupan; pasangan memberi galakan, bukan memaksa atau menarik tubuh."
     },
     {
       "number": 62,
@@ -1340,7 +1468,7 @@
       "pages": "79–80",
       "title": "Mengukur tinggi dan berat",
       "teacher_adapted_task": "Guru membimbing penggunaan alat ukuran yang sesuai secara individu dan menjaga privasi murid.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.7"
       ],
@@ -1351,16 +1479,18 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi komponen badan dan alat ukur.",
+      "teacher_guidance_and_assessment": "Murid mengenal tulang, otot, organ dan lemak; ukuran dilakukan secara individu dan peribadi."
     },
     {
       "number": 63,
       "psychomotor": "P4.2.6",
       "field": "Kecergasan fizikal",
-      "pages": "79–80",
+      "pages": "80",
       "title": "Merekod pertumbuhan diri",
       "teacher_adapted_task": "Murid merekod ukuran tinggi dan berat sendiri secara peribadi dengan bantuan guru.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.9",
         "K4.2.8"
@@ -1372,16 +1502,18 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi rekod tinggi, berat dan bentuk badan.",
+      "teacher_guidance_and_assessment": "Guru menggunakan carta rekaan neutral tanpa melabel atau membandingkan murid; murid merekod pertumbuhan sendiri secara peribadi dengan bantuan."
     },
     {
       "number": 64,
       "psychomotor": "P4.2.7",
       "field": "Kecergasan fizikal",
-      "pages": "80–81",
+      "pages": "80",
       "title": "Pentaksiran BMI 5–9T",
       "teacher_adapted_task": "Guru menjalankan ukuran dan rekod mengikut tatacara rasmi BMI 5–9T, menjaga privasi dan mengelakkan perbandingan tubuh murid.",
-      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "verification": "VISUAL_PAGE_CONTEXT_CHECKED_DK_CODES_CHECKED_ACADEMIC_APPROVAL_PENDING",
       "cognitive": [
         "K4.2.10"
       ],
@@ -1392,15 +1524,16 @@
         75,
         76,
         77
-      ]
+      ],
+      "textbook_visual_context": "Ilustrasi carta BMI pada halaman 80; halaman 81 ialah ulang kaji kecergasan.",
+      "teacher_guidance_and_assessment": "Guru menggunakan tatacara rasmi BMI 5–9T dan menerangkan status secara peribadi. Tiada pengumuman ukuran, penilaian rupa atau sasaran penurunan berat."
     }
   ],
   "remaining": [
-    "Inspect all cited printed textbook pages, especially pages spanning multiple standards",
-    "Match every cognitive and affective SP to corresponding psychomotor SP from official DK and preserve source text",
-    "Verify language, timing and detailed teacher/pupil instructions",
-    "Validate all Word/PDF outputs and visual layout",
-    "Keep existing SK RPH intact; no public menu until approved"
+    "Author full RPH steps and one matching RPT with all selected standards written in full",
+    "Academic review of teacher-adapted tasks and lesson scope; consider subdivision of aquatics where facilities permit",
+    "Word-first PDF conversion, full visual and academic review",
+    "Private publication and authenticated download"
   ],
   "curriculum_alignment": {
     "status": "CANDIDATE_NOT_ACADEMIC_APPROVAL",
