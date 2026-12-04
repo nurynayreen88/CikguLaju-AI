@@ -105,15 +105,15 @@
       "status": "DRAFT_CONTEXT_REVIEW",
       "replacement": {
         "title": "Bina frasa persahabatan",
-        "objective": "Pada akhir PdP, murid membentuk tiga perkataan serta satu frasa yang bermakna.",
+        "objective": "Pada akhir PdP, murid dapat membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna.",
         "induction": "Guru menunjukkan dua kad suku kata dan murid cuba membentuk perkataan.",
         "activities": [
-          "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: ra+kan, ka+wan, sa+ma; rakan baik, kawan saya, main bersama",
-          "Murid menyusun kad suku kata, membaca perkataan dan menggabungkan kad untuk membentuk frasa.",
-          "Murid membentuk dan menulis tiga perkataan serta satu frasa yang bermakna secara individu."
+          "Guru membimbing penggabungan suku kata dan pembentukan perkataan serta frasa: r+a=ra, k+a+n=kan; ra+kan, ka+wan, sa+ma; rakan baik, kawan saya, main bersama",
+          "Murid membentuk dua suku kata daripada kad huruf, menggabungkannya menjadi perkataan dan membina frasa berpandukan gambar.",
+          "Murid membentuk dua suku kata, tiga perkataan dan satu frasa bermakna secara individu."
         ],
-        "criteria": "Murid membentuk tiga perkataan serta satu frasa yang bermakna.",
-        "pbd": "Guru: Semak tiga perkataan dan satu frasa individu.",
+        "criteria": "Murid membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna.",
+        "pbd": "Guru menyemak dua suku kata, tiga perkataan dan satu frasa yang dibentuk oleh setiap murid.",
         "material": "Kad suku kata, kad gambar, kad frasa dan buku tulis.",
         "remedial": "Berikan dua pilihan kad untuk setiap gabungan.",
         "extension": "Bina satu frasa tambahan menggunakan perkataan yang dibentuk.",
@@ -253,7 +253,7 @@
         "objective": "Pada akhir PdP, murid membaca dua ayat mudah dengan sebutan yang betul.",
         "induction": "Guru menunjukkan ilustrasi dan membaca satu perkataan daripada bahan hari ini.",
         "activities": [
-          "Guru memodelkan bacaan perkataan, frasa dan ayat: meja, buku, buku rakan; Ravi susun meja. Aina susun buku.",
+          "Guru memodelkan bacaan perkataan, frasa dan ayat: meja, buku, buku rakan; Ravi menyusun meja. Aina menyusun buku.",
           "Murid membaca perkataan dan frasa dahulu, kemudian berlatih membaca ayat berpasangan.",
           "Murid membaca dua ayat secara individu dengan sebutan yang betul."
         ],
