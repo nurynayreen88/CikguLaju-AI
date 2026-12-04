@@ -552,7 +552,7 @@
       ],
       "kind": "PENGUKUHAN",
       "objective": "Pada akhir PdP, murid dapat melaksanakan tugasan pengukuhan nilai tempat hingga 100 berdasarkan kriteria kejayaan yang ditetapkan.",
-      "success_criteria": "Empat daripada lima nombor dibina, disebut dan ditulis dengan tepat.",
+      "success_criteria": "Empat daripada lima nombor dibina, disebut dan ditulis dalam angka dengan tepat.",
       "induction": "Guru merujuk ilustrasi buku teks hlm. 10 (Contoh 24 dan 25 melalui blok puluh-sa.). Murid menyatakan perkara yang diperhatikan dan mengaitkannya dengan tajuk.",
       "activities": [
         {
@@ -565,7 +565,7 @@
         {
           "title": "Latihan berpandu",
           "steps": [
-            "Murid mencabut kad 24, 36, 58, 70 dan 92, membina puluh dan sa menggunakan blok asas sepuluh, kemudian menulis angka dan perkataan. Guru meminta murid menukar satu perwakilan konkrit kepada lukisan.",
+            "Murid mencabut kad 24, 36, 58, 70 dan 92, membina puluh dan sa menggunakan blok asas sepuluh, kemudian menyebut dan menulis angka. Guru meminta murid menukar satu perwakilan konkrit kepada lukisan. Penulisan perkataan hanya untuk nombor 0 hingga 20.",
             "Murid menerangkan hubungan antara bahan konkrit, angka atau kedudukan nombor."
           ]
         },
@@ -573,7 +573,7 @@
           "title": "Aplikasi dan pentaksiran",
           "steps": [
             "Guru menyediakan contoh setara tetapi menggunakan nombor, objek atau situasi berbeza daripada latihan berpandu. Murid menyelesaikannya secara individu mengikut kemampuan.",
-            "Guru menyemak hasil berdasarkan kriteria: Empat daripada lima nombor dibina, disebut dan ditulis dengan tepat. Murid menjelaskan satu jawapan dan membetulkan kesilapan dengan bimbingan."
+            "Guru menyemak hasil berdasarkan kriteria: Empat daripada lima nombor dibina, disebut dan ditulis dalam angka dengan tepat. Murid menjelaskan satu jawapan dan membetulkan kesilapan dengan bimbingan."
           ]
         }
       ],
@@ -6438,5 +6438,29 @@
       "reflection": "___ / ___ murid mencapai kriteria; ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
       "status": "QA_HOLD"
     }
-  ]
+  ],
+  "scope_check": {
+    "source_dk_pdf_pages": [
+      32,
+      44,
+      52,
+      63,
+      78,
+      81,
+      98,
+      106,
+      112,
+      118,
+      123,
+      134
+    ],
+    "notes": [
+      "Subtajuk 1.1 ialah Nilai Nombor; penulisan nombor dalam perkataan hanya 0–20.",
+      "Ikatan nombor dua nombor satu digit dengan hasil hingga 18.",
+      "Masalah tambah/tolak satu langkah sahaja; mencongak dalam lingkungan 18.",
+      "Pengenalan bentuk 2D tanpa melukis bentuk.",
+      "Masa dalam jam sahaja tanpa melibatkan minit.",
+      "Piktograf: satu simbol satu atau sepuluh unit; penyelesaian melalui kiraan simbol tanpa tambah/tolak."
+    ]
+  }
 }
