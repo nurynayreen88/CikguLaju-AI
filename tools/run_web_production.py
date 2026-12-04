@@ -436,6 +436,9 @@ _converter_probes = [("pi", _preflight_partial(check_kp2027_pi_rph, full=_kp2027
                      ("math", check_math_y2_5p_conversion)]
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
     _converter_probes.append(("rpt", _rpt_synthetic_probe))
+if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_RPT_PROBE") == "1":
+    from web.kp2027_english_y1_v2_rpt import check_production as _english_v2_rpt_probe
+    _converter_probes.insert(0, ("english-v2-rpt-real-qa", _english_v2_rpt_probe))
 # A release probe shares the same converter as the other startup checks.
 # Run it first when explicitly requested; retain mutually exclusive admin modes.
 _upper_pilot_requested = bool(os.environ.get("CIKGULAJU_UPPER_5P_PILOT_RELEASE_SHA"))
