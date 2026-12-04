@@ -113,6 +113,13 @@ def row_setup(row,widths):
         c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
     row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
 
+def reflection_text(r):
+    return (
+        f"___ / ___ murid mencapai kriteria bagi {r['title']}. "
+        f"{r['success_criteria']} "
+        "___ murid memerlukan bimbingan. Tindakan susulan: ____________________."
+    )
+
 def rph_word(r,target,teacher=None):
     teacher=teacher or {}
     doc=Document()
@@ -121,18 +128,18 @@ def rph_word(r,target,teacher=None):
     doc.core_properties.subject="Matematik SJKC Tahun 1 KP2027"
     p=para(doc,"Rancangan Pengajaran Harian",True,15,center=True,after=4)
     p.runs[0].font.color.rgb=RGBColor.from_string(ACCENT)
-    widths=(37,91,60)
+    widths=(42,52,94)
     t=doc.add_table(1,3)
     table_setup(t,widths);row_setup(t.rows[0],widths)
     l=t.cell(0,0).merge(t.cell(0,1));right=t.cell(0,2)
     shade(l,LIGHT);shade(right,"F2F6FB")
-    para(l,"Matematik SJKC",False,11,first=True)
-    para(l,"Tahun 1",False,10)
-    para(l,f"Unit {r['unit']}: {r['unit_label']}",False,9)
-    para(l,r["title"],True,10)
-    para(right,"Maklumat Kelas",True,10,first=True)
+    para(l,"Maklumat Kelas",True,10,first=True)
     for label in ("Kelas","Tarikh","Masa","Bil. Murid"):
-        para(right,label+": "+(teacher.get(label) or "________________"),False,9)
+        para(l,label+": "+(teacher.get(label) or "________________"),False,9)
+    para(right,"Matematik SJKC",False,11,first=True)
+    para(right,"Tahun 1",False,10)
+    para(right,f"Unit {r['unit']}: {r['unit_label']}",False,9)
+    para(right,r["title"],True,10)
     def add(label,values):
         row=t.add_row();row_setup(row,widths)
         c=row.cells[0];v=row.cells[1].merge(row.cells[2]);shade(c,LIGHT)
@@ -155,7 +162,7 @@ def rph_word(r,target,teacher=None):
     for label,key in (("BBM","bbm"),("EMK","emk"),("PAK21","pak21")):
         add(label,[(r[key],False)])
     add("Pentaksiran",[("Rekod evidens berdasarkan kriteria kejayaan serta pemerhatian dalam Aktiviti 3.",False)])
-    add("Refleksi",[(teacher.get("Refleksi") or r["reflection"],False)])
+    add("Refleksi",[(teacher.get("Refleksi") or reflection_text(r),False)])
     doc.save(target)
 
 def rpt_word(rows,target,identity=None):
@@ -182,7 +189,7 @@ def rpt_word(rows,target,identity=None):
     widths=(12,45,103,93,22)
     table=doc.add_table(1,5);table_setup(table,widths)
     row_setup(table.rows[0],widths)
-    for cell,label in zip(table.rows[0].cells,("PdP","Unit / Tajuk","Standard Pembelajaran","Aktiviti / Kriteria Kejayaan","Buku Teks")):
+    for cell,label in zip(table.rows[0].cells,("PdP","Unit / Tajuk","Kandungan & Standard Pembelajaran","Aktiviti / Kriteria Kejayaan","Buku Teks")):
         shade(cell,LIGHT);para(cell,label,True,9,first=True,center=True)
     table.rows[0]._tr.get_or_add_trPr().append(OxmlElement("w:tblHeader"))
     for r in rows:
@@ -190,8 +197,9 @@ def rpt_word(rows,target,identity=None):
         para(c[0],f"{r['number']:03d}",True,9,first=True,center=True)
         para(c[1],f"Unit {r['unit']}: {r['unit_label']}",False,9,first=True)
         para(c[1],r["title"],True,9)
-        for i,s in enumerate(r["standards"]):
-            para(c[2],s["code"]+" "+s["text"],False,9,first=i==0,after=0)
+        para(c[2],dk_content(r),True,9,first=True,after=0)
+        for s in r["standards"]:
+            para(c[2],s["code"]+" "+s["text"],False,9,after=0)
         para(c[3],r["activities"][1]["steps"][0],False,9,first=True)
         para(c[3],"Kriteria: "+r["success_criteria"],False,9)
         para(c[4],"hlm. "+r["textbook_pages"],False,9,first=True,center=True)
@@ -253,6 +261,9 @@ def check_pdf(path,rows,rpt=False):
             checks.append(("criteria",r["success_criteria"]))
             if not rpt:
                 checks.extend((x,x) for x in ("Aktiviti 1:","Aktiviti 2:","Aktiviti 3:","Pemulihan","Pengayaan","Refleksi"))
+                checks.append(("refleksi ikut kriteria",reflection_text(r)))
+            if rpt:
+                checks.append(("kandungan pembelajaran",dk_content(r)))
             for k,v in checks:
                 if norm(v) not in joined:
                     raise ValueError(f"PdP {r['number']:03d} missing {k}")
