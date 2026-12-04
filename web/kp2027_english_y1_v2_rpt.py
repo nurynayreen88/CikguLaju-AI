@@ -127,7 +127,7 @@ def verify_pdf(pdf, word=None):
             page_text.append(norm(text))
             if not text.strip() or abs(page.rect.width-841.89)>2 or abs(page.rect.height-595.28)>2:
                 raise PdfQAError(f"page_geometry page={page_number} width={page.rect.width:.1f} height={page.rect.height:.1f} blank={int(not text.strip())}")
-            seen.extend(int(n) for n in re.findall(r"(?m)^\\s*(\\d{3})\\s*$",text))
+            seen.extend(int(n) for n in re.findall(r"(?m)^\s*(\d{3})\s*$",text))
             for block in page.get_text("blocks"):
                 if block[0]<3 or block[1]<3 or block[2]>page.rect.width-3 or block[3]>page.rect.height-3:
                     raise PdfQAError(f"block_bounds page={page_number} x0={block[0]:.1f} y0={block[1]:.1f} x1={block[2]:.1f} y1={block[3]:.1f}")
