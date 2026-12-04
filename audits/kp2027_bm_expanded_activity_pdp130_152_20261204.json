@@ -1,0 +1,721 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_path": "audits/kp2027_bm_theme05_context_a130_152_20261204.json",
+  "source_blob": "8ac24d67f5702e014f0d198c9f7b008da4357994",
+  "scope": "23 lesson-specific expanded activity drafts. Preserve SK/SP, objectives, assessments and source. QA pending.",
+  "records": [
+    {
+      "pdp": 130,
+      "sp_code": "1.2.4",
+      "title": "Pertanyaan sopan bersama rakan",
+      "activities": [
+        {
+          "title": "Dengar Pertanyaan Rakan",
+          "steps": [
+            "Guru memperdengarkan Siapa rakan kamu? dan Boleh kita bermain bersama?",
+            "Guru memperdengarkan Apakah yang kamu bawa?",
+            "Murid mengenal pasti maklumat yang diminta setiap pertanyaan."
+          ]
+        },
+        {
+          "title": "Soal Jawab Berpasangan",
+          "steps": [
+            "Murid bertanya tiga soalan secara bergilir.",
+            "Pasangan menjawab secara relevan dan sopan.",
+            "Guru membimbing pembetulan respons yang kurang sesuai."
+          ]
+        },
+        {
+          "title": "Jawapan Individu",
+          "steps": [
+            "Guru memperdengarkan tiga pertanyaan tanpa petunjuk awal.",
+            "Murid menjawab setiap pertanyaan secara individu.",
+            "Guru merekodkan bilangan jawapan relevan dan sopan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 131,
+      "sp_code": "2.3.1",
+      "title": "Keluarga saya menghormati semua",
+      "activities": [
+        {
+          "title": "Model Cerita Keluarga",
+          "steps": [
+            "Guru memberikan contoh nama panggilan diri dan seorang ahli keluarga.",
+            "Guru memodelkan ayat tentang menghormati jiran berbeza budaya.",
+            "Murid mengenal pasti tiga maklumat tanpa mendedahkan butiran sensitif."
+          ]
+        },
+        {
+          "title": "Cerita Menggunakan Kad Gambar",
+          "steps": [
+            "Murid memilih kad pencetus berkaitan sikap menghormati.",
+            "Murid berlatih bercerita kepada pasangan secara sopan.",
+            "Guru membimbing penggunaan perkataan dan ayat yang jelas."
+          ]
+        },
+        {
+          "title": "Pertuturan Spontan Individu",
+          "steps": [
+            "Murid memilih kad tanpa menyediakan skrip penuh.",
+            "Murid menyampaikan tiga maklumat diri dan keluarga secara spontan.",
+            "Guru menyemak bilangan maklumat dan kesopanan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 132,
+      "sp_code": "3.1.2",
+      "title": "Baca perkataan persahabatan",
+      "activities": [
+        {
+          "title": "Baca Suku Kata Persahabatan",
+          "steps": [
+            "Guru memperkenalkan ra-kan, ka-wan, sa-ma dan ki-ta melalui lagu.",
+            "Murid membaca setiap suku kata mengikut contoh guru.",
+            "Murid menggabungkan sebutan untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Susun Kad Perkataan",
+          "steps": [
+            "Murid menyusun kad suku kata untuk membentuk perkataan.",
+            "Murid membaca perkataan kepada pasangan secara bergilir.",
+            "Guru membimbing pembetulan padanan dan bacaan."
+          ]
+        },
+        {
+          "title": "Baca Empat Kad Individu",
+          "steps": [
+            "Guru menyusun empat kad dalam urutan baharu.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru merekodkan bilangan bacaan tepat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 133,
+      "sp_code": "4.2.1",
+      "title": "Bina frasa persahabatan",
+      "activities": [
+        {
+          "title": "Bina Suku Kata dan Frasa",
+          "steps": [
+            "Guru menunjukkan r dan a menjadi ra serta k, a dan n menjadi kan.",
+            "Guru membimbing binaan rakan, kawan dan sama.",
+            "Murid membaca rakan baik, kawan saya dan main bersama."
+          ]
+        },
+        {
+          "title": "Bina Perkataan Berpandukan Gambar",
+          "steps": [
+            "Murid membentuk dua suku kata daripada kad huruf.",
+            "Murid menggabungkan suku kata menjadi perkataan.",
+            "Murid membina frasa berpandukan gambar."
+          ]
+        },
+        {
+          "title": "Binaan Individu",
+          "steps": [
+            "Murid membentuk dua suku kata dan tiga perkataan.",
+            "Murid membina satu frasa bermakna secara individu.",
+            "Guru menyemak ketepatan dan makna binaan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 134,
+      "sp_code": "3.1.3",
+      "title": "Baca ayat persahabatan",
+      "activities": [
+        {
+          "title": "Baca Perkataan dan Frasa",
+          "steps": [
+            "Guru memperkenalkan rakan, bola dan rakan baik.",
+            "Murid membaca perkataan dan frasa secara berpandu.",
+            "Guru memodelkan Ali bermain bola. dan Mei dan Ravi bermain bersama."
+          ]
+        },
+        {
+          "title": "Bacaan Ayat Berpasangan",
+          "steps": [
+            "Murid membaca kad perkataan dan frasa secara bergilir.",
+            "Murid membaca kedua-dua ayat kepada pasangan.",
+            "Guru membimbing sebutan yang belum tepat."
+          ]
+        },
+        {
+          "title": "Baca Dua Ayat Individu",
+          "steps": [
+            "Guru menunjukkan dua ayat tanpa bacaan awal.",
+            "Murid membaca kedua-dua ayat secara individu.",
+            "Guru menyemak ketepatan sebutan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 135,
+      "sp_code": "2.3.2",
+      "title": "Kisah bekerjasama",
+      "activities": [
+        {
+          "title": "Dengar Kisah Kerjasama",
+          "steps": [
+            "Guru membaca cerita Mei membawa kad dan Ravi membawa pensel.",
+            "Guru meneruskan cerita mereka membuat poster bersama.",
+            "Murid menyatakan tindakan yang menunjukkan kerjasama."
+          ]
+        },
+        {
+          "title": "Susun Kad Peristiwa",
+          "steps": [
+            "Murid menyusun tiga kad peristiwa bersama pasangan.",
+            "Murid menceritakan urutan berdasarkan kad.",
+            "Murid mengenal pasti nilai kerjasama dalam cerita."
+          ]
+        },
+        {
+          "title": "Cerita Semula Individu",
+          "steps": [
+            "Murid menceritakan tiga peristiwa mengikut turutan.",
+            "Murid menyatakan satu nilai murni.",
+            "Guru menyemak urutan dan ketepatan nilai."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 136,
+      "sp_code": "1.1.1",
+      "title": "Bunyi aktiviti bersama",
+      "activities": [
+        {
+          "title": "Kenal Bunyi Aktiviti Bersama",
+          "steps": [
+            "Guru memperdengarkan tepukan tangan, loceng dan ketukan meja.",
+            "Guru menambah bunyi zip beg dan kertas diselak.",
+            "Murid meneka dan menamakan lima sumber melalui permainan berirama."
+          ]
+        },
+        {
+          "title": "Padanan Bunyi dengan Gambar",
+          "steps": [
+            "Guru menyediakan gambar lima sumber bunyi.",
+            "Murid mendengar bunyi dan memilih gambar secara berpasangan.",
+            "Pasangan menyemak pilihan dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Teka Lima Bunyi Individu",
+          "steps": [
+            "Guru memperdengarkan lima bunyi dalam susunan baharu tanpa gambar.",
+            "Murid menamakan setiap sumber secara individu.",
+            "Guru merekodkan bilangan sumber yang dinamakan dengan tepat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 137,
+      "sp_code": "2.3.2",
+      "title": "Kisah adil kepada rakan",
+      "activities": [
+        {
+          "title": "Dengar Kisah Bermain Adil",
+          "steps": [
+            "Guru membaca Ali menunggu giliran dan Mei meminjamkan bola.",
+            "Guru meneruskan cerita mereka bermain secara bergilir.",
+            "Murid mengenal pasti sikap adil dalam cerita."
+          ]
+        },
+        {
+          "title": "Susun Peristiwa Bermain",
+          "steps": [
+            "Murid menyusun tiga kad peristiwa bersama pasangan.",
+            "Murid menyampaikan semula urutan cerita.",
+            "Murid membincangkan nilai adil dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Cerita Individu",
+          "steps": [
+            "Murid menceritakan tiga peristiwa mengikut turutan.",
+            "Murid menyatakan satu nilai murni daripada cerita.",
+            "Guru menyemak ketepatan urutan dan nilai."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 138,
+      "sp_code": "3.1.3",
+      "title": "Baca ayat bekerjasama",
+      "activities": [
+        {
+          "title": "Bacaan Ayat Kerjasama",
+          "steps": [
+            "Guru memperkenalkan meja, buku dan buku rakan.",
+            "Murid membaca perkataan dan frasa secara berpandu.",
+            "Guru memodelkan Ravi menyusun meja. dan Aina menyusun buku."
+          ]
+        },
+        {
+          "title": "Baca dengan Pasangan",
+          "steps": [
+            "Murid membaca perkataan dan frasa secara bergilir.",
+            "Murid membaca kedua-dua ayat bersama pasangan.",
+            "Guru membimbing pembetulan sebutan."
+          ]
+        },
+        {
+          "title": "Bacaan Individu Dua Ayat",
+          "steps": [
+            "Murid membaca Ravi menyusun meja. secara individu.",
+            "Murid membaca Aina menyusun buku. tanpa bantuan pasangan.",
+            "Guru menyemak ketepatan sebutan kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 139,
+      "sp_code": "4.2.2",
+      "title": "Tulis ayat menghormati rakan",
+      "activities": [
+        {
+          "title": "Model Ayat Menghormati Rakan",
+          "steps": [
+            "Guru menunjukkan Saya menyapa rakan.",
+            "Guru menunjukkan Mei membantu Ali.",
+            "Murid mengenal pasti susunan perkataan, huruf besar dan noktah."
+          ]
+        },
+        {
+          "title": "Susun Kad Ayat",
+          "steps": [
+            "Murid menyusun kad perkataan untuk membina dua ayat lengkap.",
+            "Murid membaca ayat dan menyemak tanda baca.",
+            "Guru membimbing pembetulan susunan perkataan."
+          ]
+        },
+        {
+          "title": "Tulis Dua Ayat Individu",
+          "steps": [
+            "Murid memilih gambar atau kata kunci menghormati rakan.",
+            "Murid membina dan menulis dua ayat mudah.",
+            "Guru menyemak ketepatan binaan kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 140,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog persahabatan",
+      "activities": [
+        {
+          "title": "Model Dialog Persahabatan",
+          "steps": [
+            "Guru memodelkan Boleh saya bermain? dengan intonasi pertanyaan.",
+            "Guru membaca Ya, mari bermain bersama. dan Terima kasih.",
+            "Murid mengulang tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Dialog Bermain Bersama",
+          "steps": [
+            "Murid membaca dialog mengikut peranan secara berpasangan.",
+            "Murid menyesuaikan intonasi pertanyaan, ajakan dan penghargaan.",
+            "Pasangan membincangkan konteks meminta izin bermain."
+          ]
+        },
+        {
+          "title": "Bacaan dan Maksud Individu",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 141,
+      "sp_code": "2.3.3",
+      "title": "Lakonan berkongsi bahan",
+      "activities": [
+        {
+          "title": "Fahami Cerita Berkongsi Pensel",
+          "steps": [
+            "Guru membaca cerita Mei tiada pensel dan Ravi menawarkan pensel.",
+            "Guru meneruskan cerita Mei mengucapkan terima kasih.",
+            "Murid mendengar model dua ujaran watak yang menunjukkan baik hati."
+          ]
+        },
+        {
+          "title": "Latihan Lakonan Mei dan Ravi",
+          "steps": [
+            "Murid memilih watak bersama pasangan.",
+            "Murid melakonkan urutan cerita dengan dialog sesuai.",
+            "Guru membimbing intonasi dan kesopanan."
+          ]
+        },
+        {
+          "title": "Persembahan Watak Individu",
+          "steps": [
+            "Murid memainkan satu watak dalam lakonan pendek.",
+            "Murid menyampaikan sekurang-kurangnya dua ujaran watak.",
+            "Guru menyemak intonasi dan kesopanan ujaran."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 142,
+      "sp_code": "1.1.1",
+      "title": "Bunyi sambutan bersama",
+      "activities": [
+        {
+          "title": "Kenal Bunyi Sambutan",
+          "steps": [
+            "Guru memperdengarkan tepukan, gendang dan loceng.",
+            "Guru menambah ketukan meja dan bunyi kertas digunting.",
+            "Murid meneka dan menamakan sumber lima bunyi melalui permainan berirama."
+          ]
+        },
+        {
+          "title": "Padanan Bunyi Sambutan",
+          "steps": [
+            "Guru menyediakan gambar bagi kelima-lima sumber.",
+            "Murid mendengar bunyi dan memilih gambar secara berpasangan.",
+            "Guru membimbing pasangan membetulkan padanan."
+          ]
+        },
+        {
+          "title": "Teka Bunyi Individu",
+          "steps": [
+            "Guru memperdengarkan lima bunyi secara rawak tanpa petunjuk gambar.",
+            "Murid menamakan setiap sumber secara individu.",
+            "Guru merekodkan bilangan nama sumber yang tepat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 143,
+      "sp_code": "2.3.2",
+      "title": "Kisah sambutan mesra",
+      "activities": [
+        {
+          "title": "Dengar Kisah Sambutan Mesra",
+          "steps": [
+            "Guru membaca Aina menyambut jiran dan jiran membawa buah.",
+            "Guru meneruskan cerita mereka berbual dengan sopan.",
+            "Murid mengenal pasti tindakan yang menunjukkan hormat."
+          ]
+        },
+        {
+          "title": "Susun Kad Cerita Sambutan",
+          "steps": [
+            "Murid menyusun tiga peristiwa bersama pasangan.",
+            "Murid menceritakan urutan berdasarkan kad.",
+            "Murid mengenal pasti nilai hormat dalam cerita."
+          ]
+        },
+        {
+          "title": "Cerita Semula Individu",
+          "steps": [
+            "Murid menceritakan tiga peristiwa mengikut turutan.",
+            "Murid menyatakan satu nilai murni.",
+            "Guru menyemak ketepatan urutan dan nilai."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 144,
+      "sp_code": "3.1.3",
+      "title": "Baca ayat sambutan",
+      "activities": [
+        {
+          "title": "Bacaan Perkataan Sambutan",
+          "steps": [
+            "Guru memperkenalkan buah, jiran dan buah jiran.",
+            "Murid membaca perkataan serta frasa secara berpandu.",
+            "Guru memodelkan Ibu menyambut jiran. dan Kami makan buah bersama."
+          ]
+        },
+        {
+          "title": "Latihan Ayat Bersama Rakan",
+          "steps": [
+            "Murid membaca perkataan dan frasa secara bergilir.",
+            "Murid membaca kedua-dua ayat bersama pasangan.",
+            "Guru membimbing ketepatan sebutan."
+          ]
+        },
+        {
+          "title": "Bacaan Dua Ayat Individu",
+          "steps": [
+            "Guru menunjukkan kedua-dua ayat tanpa bacaan awal.",
+            "Murid membaca setiap ayat secara individu.",
+            "Guru menyemak ketepatan sebutan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 145,
+      "sp_code": "4.2.2",
+      "title": "Tulis ayat sambutan bersama",
+      "activities": [
+        {
+          "title": "Binaan Ayat Sambutan",
+          "steps": [
+            "Guru memodelkan Ravi menyapa jiran.",
+            "Guru memodelkan Aina berkongsi buah.",
+            "Murid mengenal pasti susunan perkataan, huruf besar dan noktah."
+          ]
+        },
+        {
+          "title": "Susun Kad Ayat Sambutan",
+          "steps": [
+            "Murid menyusun kad perkataan menjadi dua ayat lengkap.",
+            "Murid membaca ayat dan menyemak tanda baca.",
+            "Guru membimbing pembetulan binaan ayat."
+          ]
+        },
+        {
+          "title": "Penulisan Individu",
+          "steps": [
+            "Murid memilih gambar atau kata kunci sambutan bersama.",
+            "Murid menulis dua ayat mudah secara individu.",
+            "Guru menyemak binaan kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 146,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog sambutan",
+      "activities": [
+        {
+          "title": "Baca Dialog Sambutan",
+          "steps": [
+            "Guru memodelkan Selamat datang! dengan intonasi sesuai.",
+            "Guru membaca Terima kasih. dan Mari duduk bersama.",
+            "Murid membaca tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Dialog Tuan Rumah dan Tetamu",
+          "steps": [
+            "Murid membaca dialog berpasangan mengikut peranan.",
+            "Murid menyesuaikan intonasi ucapan dan ajakan.",
+            "Pasangan membincangkan konteks menyambut tetamu."
+          ]
+        },
+        {
+          "title": "Bacaan Individu dan Kefahaman",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 147,
+      "sp_code": "1.1.2",
+      "title": "Dengar abjad dan suku kata persahabatan",
+      "activities": [
+        {
+          "title": "Dengar Abjad Persahabatan",
+          "steps": [
+            "Guru memperdengarkan nama R dan K melalui lagu.",
+            "Guru memperdengarkan bunyi ra dan ka.",
+            "Murid mengecam keempat-empat contoh melalui permainan bahasa."
+          ]
+        },
+        {
+          "title": "Padanan Kad Bunyi",
+          "steps": [
+            "Guru menyediakan kad R, K, ra dan ka.",
+            "Murid memilih kad selepas mendengar setiap contoh.",
+            "Rakan menyemak padanan dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Empat Padanan Individu",
+          "steps": [
+            "Guru memperdengarkan empat contoh dalam urutan baharu.",
+            "Murid menunjukkan kad sepadan secara individu.",
+            "Guru mencatat bilangan pengecaman tepat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 148,
+      "sp_code": "2.3.3",
+      "title": "Lakonan membantu rakan",
+      "activities": [
+        {
+          "title": "Fahami Kisah Membantu Rakan",
+          "steps": [
+            "Guru membaca cerita Ali menjatuhkan buku dan Jia membantu mengutip buku.",
+            "Guru meneruskan cerita Ali berterima kasih.",
+            "Murid mendengar model dua ujaran watak yang menunjukkan tolong-menolong."
+          ]
+        },
+        {
+          "title": "Latihan Lakonan Ali dan Jia",
+          "steps": [
+            "Murid memilih watak bersama pasangan.",
+            "Murid melakonkan urutan cerita dengan ujaran sesuai.",
+            "Guru membimbing intonasi dan kesopanan dialog."
+          ]
+        },
+        {
+          "title": "Persembahan Lakonan Individu",
+          "steps": [
+            "Murid memainkan satu watak dalam lakonan pendek.",
+            "Murid menyampaikan sekurang-kurangnya dua ujaran watak.",
+            "Guru menyemak intonasi dan kesopanan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 149,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog membantu rakan",
+      "activities": [
+        {
+          "title": "Model Dialog Membantu Rakan",
+          "steps": [
+            "Guru memodelkan Boleh saya bantu? dengan intonasi pertanyaan.",
+            "Guru membaca Ya, tolong ambil buku. dan Terima kasih.",
+            "Murid mengulang tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Dialog Bantuan Berpasangan",
+          "steps": [
+            "Murid membaca dialog mengikut peranan.",
+            "Murid menyesuaikan intonasi pertanyaan, permintaan dan penghargaan.",
+            "Pasangan membincangkan konteks membantu rakan."
+          ]
+        },
+        {
+          "title": "Bacaan dan Maksud Individu",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 150,
+      "sp_code": "4.1.1",
+      "title": "Corak poster perpaduan",
+      "activities": [
+        {
+          "title": "Model Corak Poster Perpaduan",
+          "steps": [
+            "Guru menunjukkan cara melakar garisan dan bulatan.",
+            "Guru memodelkan segi tiga dan corak berulang.",
+            "Murid meneliti arah lakaran pada poster rekaan."
+          ]
+        },
+        {
+          "title": "Latihan Corak Berpandu",
+          "steps": [
+            "Murid meniru garisan dan bentuk yang ditunjukkan.",
+            "Murid melengkapkan corak berpandu pada bahan poster.",
+            "Guru membimbing pembetulan bentuk lakaran."
+          ]
+        },
+        {
+          "title": "Lakaran Dua Corak Individu",
+          "steps": [
+            "Murid memilih dua bentuk atau corak untuk poster.",
+            "Murid melakar kedua-duanya secara individu.",
+            "Guru menyemak kejelasan kedua-dua hasil."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 151,
+      "sp_code": "3.2.2",
+      "title": "Baca maklumat aktiviti bersama",
+      "activities": [
+        {
+          "title": "Baca Petikan Aktiviti Bersama",
+          "steps": [
+            "Guru membimbing bacaan Mei melukis.",
+            "Murid membaca Ali mewarna. dan Ravi menampal kad pada poster.",
+            "Guru membimbing pengecaman nama dan kegiatan."
+          ]
+        },
+        {
+          "title": "Cari Maklumat Poster",
+          "steps": [
+            "Murid mencari kata kunci kegiatan setiap watak.",
+            "Murid menjawab soalan berpandu berdasarkan petikan.",
+            "Murid menunjukkan ayat yang menyokong jawapan."
+          ]
+        },
+        {
+          "title": "Kefahaman Bacaan Individu",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Murid menjawab dua soalan maklumat tanpa jawapan awal.",
+            "Guru menyemak ketepatan kedua-dua jawapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 152,
+      "sp_code": "2.1.1",
+      "title": "Ajuk bunyi permainan bersama",
+      "activities": [
+        {
+          "title": "Ajuk Bunyi Permainan",
+          "steps": [
+            "Guru memodelkan bunyi tepukan tangan, ketukan meja dan loceng.",
+            "Murid mendengar serta mengajuk setiap bunyi.",
+            "Murid mengulang tiga bunyi melalui permainan bahasa berirama."
+          ]
+        },
+        {
+          "title": "Permainan Teka Bunyi",
+          "steps": [
+            "Murid memilih gambar sumber bunyi.",
+            "Murid mengajuk bunyi kepada pasangan tanpa menunjukkan gambar.",
+            "Pasangan meneka sumber bunyi dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Persembahan Tiga Bunyi",
+          "steps": [
+            "Murid mengajuk tiga bunyi secara individu.",
+            "Guru dan rakan mengenal pasti setiap sumber.",
+            "Guru merekodkan bilangan bunyi yang dapat dikenal pasti."
+          ]
+        }
+      ]
+    }
+  ]
+}
