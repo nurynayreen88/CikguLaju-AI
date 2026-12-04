@@ -149,6 +149,8 @@ DETAIL={
 162:("Pada akhir PdP, murid dapat membetulkan dua kesalahan bagi setiap kategori: ejaan, tanda baca dan penggunaan kata.","Guru menunjukkan contoh ayat yang mengandungi satu kesalahan bahasa dan meminta murid mengenal kategorinya.","Murid menerangkan satu pembetulan dan sebabnya.","Ketelitian, tanggungjawab","Penyuntingan berpasangan; pengelasan kesalahan","Buku teks Jilid 2 m/s 77, petikan suntingan dan jadual tiga kategori."),
 163:("Pada akhir PdP, murid dapat membina perenggan enam ayat mengandungi sekurang-kurangnya dua ayat majmuk.","Guru menunjukkan gambar situasi membantu jiran dan meminta murid membina satu ayat mudah.","Murid membaca satu ayat majmuk daripada perenggan dan menyatakan nilai baik hati.","Baik hati, prihatin","Gabungan ayat; semakan perenggan","Buku teks Jilid 2 m/s 78–79, kad peristiwa dan rangka perenggan."),
 164:("Pada akhir PdP, murid dapat mengenal enam kata ganda dan membina empat ayat mengikut konteks kucing hilang.","Guru menunjukkan gambar kucing dan meminta murid menyebut satu perbuatan mencari haiwan peliharaan.","Murid menyebut satu kata ganda yang sah dan membina ayat berkaitan peristiwa.","Kasih sayang, prihatin","Pengelasan kata ganda; pembinaan ayat","Buku teks Jilid 2 m/s 80, kad kata ganda tambahan guru yang dilabel dan buku latihan."),
+87:("Pada akhir pembelajaran murid dapat menentukan tiga nilai beserta satu bukti peristiwa bagi setiap nilai.","Guru menunjukkan gambar dalam cerita asal usul Baling dan meminta murid menyatakan satu pemerhatian.","Murid menyatakan satu nilai serta bukti daripada cerita.","Kerajinan, kerjasama","Peta nilai dan bukti; perbincangan berpasangan","Buku teks Jilid 1 m/s 76, jadual peristiwa dan nilai."),
+111:("Pada akhir pembelajaran murid dapat mengelaskan empat jenis kata dan melengkapkan enam ruang kosong petikan.","Guru menunjukkan gambar sambutan kemerdekaan dalam bahan dan meminta murid menyebut satu tindakan.","Murid menyatakan satu contoh kata bagi kategori yang dipilih dan menerangkan penggunaannya.","Patriotisme, ketelitian","Pengelasan kata; semakan berpasangan","Buku teks Jilid 2 m/s 18, kad kata dan imbuhan, buku latihan."),
 }
 SKILLS={"1":"Mendengar dan Bertutur","2":"Membaca","3":"Menulis","4":"Seni Bahasa","5":"Tatabahasa"}
 def reflection_text(criteria):
@@ -159,9 +161,21 @@ def reflection_text(criteria):
     target=target[0].lower()+target[1:]
     return "____ daripada ____ murid dapat "+target+". ____ murid memerlukan bimbingan lanjut."
 
+def print_reference(n):
+    """Only two explicit, source-evidenced SP corrections; original RPT remains intact."""
+    ref=dict(rpt_rows()[n])
+    r=sources()[n]
+    if n in (87,111):
+        audit=json.loads(pinned("audits/bm_kssr_y2_primary_source_reconciliation_20261204.json","5e6eba3c9f8ecff129d57a379f0e6342e6704e0e"))
+        if audit["status"]!="DRAFT_SOURCE_RECONCILIATION_NOT_RELEASE":raise ValueError("Unexpected source status")
+        fix=next(item for item in audit["findings"] if item["pdp"]==n)
+        if fix["verified_sp"]!=r["sp"] or not ref["sp"].startswith(fix["rpt_sp"]+" "):raise ValueError("Source correction mismatch")
+        ref["sp"]=fix["sp"]
+    return ref
+
 def draft_word(n):
     if n not in DETAIL:raise ValueError("Only reviewed draft metadata may be rendered")
-    r=sources()[n]; ref=rpt_rows()[n]
+    r=sources()[n]; ref=print_reference(n)
     if norm(r["title"])!=ref["title"] or not ref["sp"].startswith(r["sp"]+" "):raise ValueError("RPT mismatch")
     if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
     obj,induction,closure,emk,pak,bbm=DETAIL[n]
