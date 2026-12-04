@@ -1,0 +1,863 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Draft based on previously source-reviewed staging markdown, not independent review of original pages in this turn. Full DSKP, BA, current RPT identity, print QA and release gates pending. PKJR/audio holds retained.",
+  "held": [
+    {
+      "pdp": 91,
+      "source_blob": "18353884512aa05e32b639cfbc522860ab61549d",
+      "reason": "Pengukuhan 086 belum disahkan"
+    },
+    {
+      "pdp": 92,
+      "source_blob": "1293f9bc4ea3e4bb3c3ad5a935e1995c7eb5459f",
+      "reason": "Pengukuhan 087; SP (iii) berbeza daripada (ii), perlu padanan sumber"
+    },
+    {
+      "pdp": 93,
+      "source_blob": "eb45eb3b41eb30a6cd98e5210acd3aa1a823fd63",
+      "reason": "Pengukuhan 088 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 94,
+      "source_blob": "966e46f4a39d618e4e90445fd1315588c6afe081",
+      "reason": "PBD Tema 4 tanpa SP baharu; perlukan reka bentuk pentaksiran yang disahkan"
+    },
+    {
+      "pdp": 98,
+      "source_blob": "8902dc8398d034e183ce0c25ed790e2cad58533d",
+      "reason": "Bahan Buku Aktiviti Kampung Pering belum diperoleh"
+    }
+  ],
+  "records": [
+    {
+      "pdp": 86,
+      "source_blob": "47da11f344ab260499ab7fcee7cb1f3d953df792",
+      "title": "Berbudi Bahasa Budaya Kita",
+      "sp": "1.1.1",
+      "volume": 1,
+      "page": "75",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyebut semula empat frasa dan dua ayat dengan sebutan tepat.",
+      "activities": [
+        {
+          "title": "Dengar dialog berbudi bahasa",
+          "steps": [
+            "Guru membacakan dialog salam, bertanya khabar dan membantu orang yang memerlukan.",
+            "Murid mendengar tanpa melihat teks dan mengecam empat frasa kesantunan.",
+            "Guru mengulang frasa mengikut dialog; murid menyebutnya semula."
+          ]
+        },
+        {
+          "title": "Latihan sebutan dan lakonan",
+          "steps": [
+            "Guru memodelkan sebutan dua ayat penuh dengan intonasi hormat.",
+            "Murid berpasangan melatih dua ayat serta empat frasa yang didengar.",
+            "Murid melakonkan situasi salam dan permintaan bantuan menggunakan ujaran tersebut."
+          ]
+        },
+        {
+          "title": "Pentaksiran sebutan",
+          "steps": [
+            "Murid menyebut empat frasa dan dua ayat secara individu.",
+            "Rakan mendengar dan membandingkan sebutan dengan model guru.",
+            "Guru merekod ketepatan sebutan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Ulang dua frasa pendek mengikut sebutan guru sebelum membina ayat penuh.",
+      "extension": "Murid menggunakan frasa kesantunan yang sama dalam situasi bantuan yang baharu."
+    },
+    {
+      "pdp": 87,
+      "source_blob": "1d97257d293f5b3f5a4ed8479fdb9d3b861905a3",
+      "title": "Asal Usul Nama Baling, Kedah",
+      "sp": "2.3.1 (ii)",
+      "volume": 1,
+      "page": "76",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyatakan tiga nilai berserta satu bukti peristiwa bagi setiap nilai.",
+      "activities": [
+        {
+          "title": "Baca peristiwa dalam cerita",
+          "steps": [
+            "Guru membimbing bacaan kisah petani dan ladang buah berdasarkan petikan.",
+            "Murid menggariskan tiga tindakan petani ketika mengusahakan ladang dan menghadapi kera.",
+            "Murid menceritakan semula tindakan tersebut berdasarkan urutan bahan."
+          ]
+        },
+        {
+          "title": "Padankan nilai dan peristiwa",
+          "steps": [
+            "Guru memodelkan satu padanan tindakan dengan nilai kerajinan.",
+            "Murid memilih tiga nilai yang sesuai dan mencari bukti peristiwa bagi setiap nilai.",
+            "Murid melengkapkan jadual peristiwa dan nilai secara berpasangan."
+          ]
+        },
+        {
+          "title": "Semak tafsiran nilai",
+          "steps": [
+            "Murid membaca tiga padanan dan menerangkan sebab pilihan.",
+            "Rakan menyemak bukti dengan petikan asal.",
+            "Guru menilai ketiga-tiga padanan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan dua pilihan nilai bagi satu peristiwa yang telah ditandakan.",
+      "extension": "Murid menerangkan cara mengamalkan satu nilai daripada cerita dalam kehidupan harian."
+    },
+    {
+      "pdp": 88,
+      "source_blob": "fe79bbaaf108c6a551410754bf0bf510b5b8f3a3",
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "sp": "3.3.1 (i)",
+      "volume": 1,
+      "page": "77",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Melengkapkan enam ruang kosong dan menghasilkan karangan pendek berurutan.",
+      "activities": [
+        {
+          "title": "Susun peristiwa teater",
+          "steps": [
+            "Guru membimbing bacaan bahan Pemuda yang Jujur.",
+            "Murid menyusun peristiwa memasuki hutan, menemui selendang, memulangkannya dan menerima hadiah.",
+            "Murid menyebut urutan cerita berdasarkan gambar dan petunjuk sumber."
+          ]
+        },
+        {
+          "title": "Tulis karangan berpandu",
+          "steps": [
+            "Guru memodelkan pemilihan perkataan yang sesuai dengan konteks cerita.",
+            "Murid melengkapkan enam ruang kosong menggunakan maklumat bahan.",
+            "Murid menulis karangan dua perenggan mengikut urutan peristiwa."
+          ]
+        },
+        {
+          "title": "Semak penulisan naratif",
+          "steps": [
+            "Murid membaca semula karangan dan menyemak kesinambungan peristiwa.",
+            "Pasangan menyemak enam isian, fakta dan tanda baca berdasarkan bahan.",
+            "Guru menilai karangan dan membimbing pembetulan tanpa menambah peristiwa rekaan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan empat kad peristiwa dan pilihan perkataan untuk melengkapkan ayat.",
+      "extension": "Murid menulis ayat penutup yang menekankan nilai kejujuran tanpa mengubah jalan cerita.",
+      "hold_reason": "PKJR belum disahkan; komponen BM draf sahaja."
+    },
+    {
+      "pdp": 89,
+      "source_blob": "be1063f1a1fc1f05b36a9af275eb7918aaf34985",
+      "title": "Sehari di Muzium Kaca (i-Box Glass Museum)",
+      "sp": "5.1.4 (vi)",
+      "volume": 1,
+      "page": "78",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Melengkapkan lima kata seru yang sesuai dengan situasi dan tanda baca.",
+      "activities": [
+        {
+          "title": "Kenali ujaran seruan",
+          "steps": [
+            "Guru membimbing bacaan dialog lawatan Yahya dan keluarga dalam buku teks.",
+            "Murid menggariskan ujaran yang menunjukkan rasa kagum atau terkejut.",
+            "Murid memadankan wah, amboi, oh dan eh dengan konteks ujaran."
+          ]
+        },
+        {
+          "title": "Lengkapkan dialog muzium",
+          "steps": [
+            "Guru memodelkan intonasi dan tanda baca kata seru dalam dialog.",
+            "Murid melengkapkan lima ruang kosong berdasarkan situasi yang diberikan.",
+            "Murid berpasangan membaca dialog dengan intonasi sesuai."
+          ]
+        },
+        {
+          "title": "Semak penggunaan kata seru",
+          "steps": [
+            "Murid menerangkan pilihan kata seru bagi lima jawapan.",
+            "Pasangan menyemak kesesuaian emosi dan tanda baca.",
+            "Guru menilai lima pilihan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad gambar emosi dan dua pilihan kata seru.",
+      "extension": "Murid membina dialog pendek tentang pameran dengan dua kata seru yang sesuai."
+    },
+    {
+      "pdp": 90,
+      "source_blob": "83b8c55b13949ab86bd77b58b97ad81938bb04ca",
+      "title": "Lawatan ke Muzium Padi",
+      "sp": "5.1.4 (v), (vi)",
+      "volume": 1,
+      "page": "79",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Membezakan empat kata perintah dan empat kata seru mengikut konteks.",
+      "activities": [
+        {
+          "title": "Kenal pasti dua jenis kata tugas",
+          "steps": [
+            "Guru membimbing bacaan dialog lawatan dalam bahan.",
+            "Murid mengenal pasti ujaran larangan, permintaan, silaan dan kagum.",
+            "Guru membezakan kata perintah daripada kata seru menggunakan contoh bahan."
+          ]
+        },
+        {
+          "title": "Lengkapkan ujaran lawatan",
+          "steps": [
+            "Murid memilih kata tugas yang sesuai untuk enam ruang kosong dalam gambar.",
+            "Murid membaca dialog dan mengelaskan kata yang digunakan.",
+            "Guru menyediakan contoh tambahan berpandukan situasi sehingga murid dapat mengelaskan empat kata perintah dan empat kata seru."
+          ]
+        },
+        {
+          "title": "Pentaksiran pengelasan",
+          "steps": [
+            "Murid mengisi dua lajur dengan empat contoh bagi setiap jenis.",
+            "Pasangan menyemak fungsi dan tanda baca berdasarkan konteks.",
+            "Guru menilai lapan pengelasan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Padankan dua kad ujaran dengan label perintah atau seruan.",
+      "extension": "Murid membina dialog lawatan sendiri yang mengandungi kedua-dua jenis kata tugas.",
+      "review_note": "Draf asal menyebut enam isian tetapi objektif lapan pengelasan; aktiviti tambahan guru dinyatakan secara jelas, bukan dakwaan kandungan BT."
+    },
+    {
+      "pdp": 95,
+      "source_blob": "b070fb65aa781db8266d775dcddf5cdea6002433",
+      "title": "Amalan yang Baik",
+      "sp": "1.1.2 (i)",
+      "volume": 2,
+      "page": "2",
+      "unit": "Unit 13: Bersikap Mulia",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Memberikan tiga respons lisan yang sesuai dan sopan berdasarkan soalan.",
+      "activities": [
+        {
+          "title": "Dengar soalan tentang amalan mulia",
+          "steps": [
+            "Guru membacakan dialog Hasan, Elis dan Komala.",
+            "Murid mengenal pasti tiga soalan serta gambar yang berkaitan.",
+            "Guru mengulang soalan dan murid menyatakan kata kunci yang didengar."
+          ]
+        },
+        {
+          "title": "Respons berpandukan dialog",
+          "steps": [
+            "Guru memodelkan cara memberikan respons lengkap dan santun.",
+            "Murid menjawab tiga soalan berkaitan menghormati ibu bapa, membawa bendera dan bermaaf-maafan mengikut bahan.",
+            "Murid bergilir melakonkan dialog dalam kumpulan bertiga."
+          ]
+        },
+        {
+          "title": "Semak respons lisan",
+          "steps": [
+            "Guru mengemukakan tiga soalan dalam urutan berbeza.",
+            "Murid menjawab secara individu tanpa menyalin jawapan pasangan.",
+            "Guru merekod ketepatan tiga respons dan kesantunan bahasa."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar dan pilihan frasa jawapan sebelum menjawab secara lisan.",
+      "extension": "Murid mengemukakan satu soalan tentang amalan mulia dan memberikan respons yang sesuai."
+    },
+    {
+      "pdp": 96,
+      "source_blob": "05edb71844773a3a18bdea4719294d1f309ef9df",
+      "title": "Aku Bangga Berbahasa Melayu",
+      "sp": "2.3.1 (iii)",
+      "volume": 2,
+      "page": "3",
+      "unit": "Unit 13: Bersikap Mulia",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Menjelaskan tiga nilai patriotik berdasarkan bukti dalam pantun.",
+      "activities": [
+        {
+          "title": "Baca rangkap pantun",
+          "steps": [
+            "Guru membimbing murid membaca pantun tentang bahasa kebangsaan.",
+            "Murid menggariskan ungkapan yang menunjukkan rasa bangga dan menghargai bahasa.",
+            "Murid menyatakan maksud rangkap berdasarkan bahan."
+          ]
+        },
+        {
+          "title": "Tafsir nilai patriotik",
+          "steps": [
+            "Guru memodelkan jadual rangkap, maksud dan nilai.",
+            "Murid memilih tiga rangkap dan mencatat nilai yang sesuai.",
+            "Murid menunjukkan satu bukti daripada setiap rangkap untuk menyokong nilai."
+          ]
+        },
+        {
+          "title": "Semak bukti nilai",
+          "steps": [
+            "Murid menerangkan tiga nilai kepada pasangan.",
+            "Pasangan merujuk pantun untuk memeriksa ketepatan tafsiran.",
+            "Guru menilai tiga padanan nilai dan bukti serta memberi maklum balas."
+          ]
+        }
+      ],
+      "remedial": "Padankan satu rangkap dengan dua pilihan nilai dan kata kunci.",
+      "extension": "Murid menerangkan satu cara menghargai bahasa kebangsaan berdasarkan nilai pantun."
+    },
+    {
+      "pdp": 97,
+      "source_blob": "325c5c7c6b40808719745eb99b103fcf3e3aa75c",
+      "title": "Sekolah Kebanggaanku",
+      "sp": "3.3.1 (i)",
+      "volume": 2,
+      "page": "4–5",
+      "unit": "Unit 13: Bersikap Mulia",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Melengkapkan lima ayat dan menghasilkan satu perenggan bukan naratif berdasarkan grafik.",
+      "activities": [
+        {
+          "title": "Baca grafik sekolah",
+          "steps": [
+            "Guru membimbing murid meneliti grafik SK Lanai.",
+            "Murid mengenal pasti tarikh penubuhan, lokasi dan maklumat kejayaan daripada bahan.",
+            "Murid memadankan lima butiran grafik dengan petunjuk karangan."
+          ]
+        },
+        {
+          "title": "Tulis perenggan separa terkawal",
+          "steps": [
+            "Guru memodelkan satu ayat penubuhan sekolah berdasarkan fakta grafik.",
+            "Murid melengkapkan lima ayat menggunakan butiran sumber.",
+            "Murid menyusun ayat sebagai satu perenggan bukan naratif yang lengkap."
+          ]
+        },
+        {
+          "title": "Semak fakta dan penulisan",
+          "steps": [
+            "Murid membaca perenggan kepada pasangan.",
+            "Pasangan menyemak lima fakta, nama khas dan kesinambungan ayat dengan grafik.",
+            "Guru menilai perenggan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan rangka ayat dan tiga kad fakta yang boleh dipadankan.",
+      "extension": "Murid menulis satu ayat tambahan tentang maklumat lain yang benar-benar terdapat dalam grafik."
+    },
+    {
+      "pdp": 99,
+      "source_blob": "0c504cf0c78fefbbb69a643e7537d1c141008855",
+      "title": "Sehari di Sekolah",
+      "sp": "5.2.1 (i)",
+      "volume": 2,
+      "page": "6",
+      "unit": "Unit 13: Bersikap Mulia",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Mengenal pasti lima kata dasar dan membina tiga ayat yang sesuai.",
+      "activities": [
+        {
+          "title": "Cari kata dasar",
+          "steps": [
+            "Guru membimbing murid meneliti gambar perlakuan Hasan di sekolah.",
+            "Murid membaca contoh bawa, beri dan buka serta mengenal pasti bentuk kata dasar.",
+            "Murid memadankan lima kata dasar dengan perkataan atau situasi dalam bahan."
+          ]
+        },
+        {
+          "title": "Gunakan kata dasar dalam konteks",
+          "steps": [
+            "Guru memodelkan pembinaan ayat mudah yang sesuai dengan kata dasar.",
+            "Murid melengkapkan lima tempat kosong berdasarkan bahan.",
+            "Murid membina tiga ayat tentang kegiatan di sekolah dengan penggunaan kata yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak bentuk dan makna",
+          "steps": [
+            "Murid membaca lima jawapan dan tiga ayat kepada pasangan.",
+            "Pasangan menyemak kata dasar yang dikenal pasti serta makna setiap ayat.",
+            "Guru menilai lima jawapan dan tiga ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad kata dasar dan gambar perbuatan sebelum melengkapkan ayat.",
+      "extension": "Murid mengenal pasti kata dasar daripada dua perkataan tambahan dan membina ayat yang gramatis."
+    },
+    {
+      "pdp": 100,
+      "source_blob": "bf1dff95ed079df7705d20d0b75a5f02a9d05cf5",
+      "title": "Ayahku Guru",
+      "sp": "1.1.2 (ii)",
+      "volume": 2,
+      "page": "7",
+      "unit": "Unit 14: Hidup Berbakti",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Memberikan tiga respons yang menepati suruhan dan menggunakan bahasa sopan.",
+      "activities": [
+        {
+          "title": "Dengar suruhan dalam dialog",
+          "steps": [
+            "Guru membacakan dialog Hasan dan Elis tentang slaid ayah Hasan.",
+            "Murid mengecam suruhan melihat slaid dan menceritakan gambar mengikut bahan.",
+            "Guru mengulang ujaran dan murid menyatakan tindakan yang diminta."
+          ]
+        },
+        {
+          "title": "Respons terhadap suruhan",
+          "steps": [
+            "Guru menunjukkan cara menerima suruhan dengan sopan serta melaksanakan tindakan.",
+            "Murid berpasangan melakonkan dialog dan memberikan tiga respons.",
+            "Murid bertukar peranan sambil memastikan respons menepati suruhan."
+          ]
+        },
+        {
+          "title": "Pentaksiran respons",
+          "steps": [
+            "Guru membacakan tiga suruhan tanpa menunjukkan jawapan.",
+            "Murid memberikan respons lengkap dan menunjukkan pemahaman tindakan yang diminta.",
+            "Guru merekod tiga respons serta membimbing sebutan dan kesantunan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar tindakan dan satu suruhan pendek pada satu masa.",
+      "extension": "Murid membina suruhan berkaitan gambar lain dalam bahan dan memberikan respons yang sepadan."
+    },
+    {
+      "pdp": 101,
+      "source_blob": "e218bc41991c3bca9b47bada52b71bc84c1247c9",
+      "title": "Berbakti demi Anak Bangsa",
+      "sp": "2.3.1 (iv)",
+      "volume": 2,
+      "page": "8",
+      "unit": "Unit 14: Hidup Berbakti",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Memadankan tiga nilai dengan tindakan watak guru yang dinyatakan dalam cerita.",
+      "activities": [
+        {
+          "title": "Baca kisah guru",
+          "steps": [
+            "Guru membimbing bacaan petikan Cikgu Muzalfah bertugas di Sarawak.",
+            "Murid mengenal pasti tindakan watak ketika berjauhan daripada keluarga dan mengajar murid.",
+            "Murid menandakan tiga peristiwa yang menunjukkan amalan baik."
+          ]
+        },
+        {
+          "title": "Hubungkan tindakan dengan nilai",
+          "steps": [
+            "Guru memodelkan satu padanan peristiwa dengan nilai tanggungjawab.",
+            "Murid mengenal pasti tiga nilai yang disokong oleh peristiwa dalam cerita.",
+            "Murid melengkapkan jadual tindakan dan nilai serta menjelaskan satu padanan."
+          ]
+        },
+        {
+          "title": "Semak bukti peristiwa",
+          "steps": [
+            "Murid membaca tiga padanan kepada pasangan dan menunjukkan ayat sumber.",
+            "Pasangan menyemak sama ada nilai berpadanan dengan tindakan watak.",
+            "Guru menilai ketiga-tiga padanan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Berikan satu peristiwa dengan dua pilihan nilai untuk dipadankan.",
+      "extension": "Murid menerangkan satu contoh amalan nilai yang sama dalam kehidupan di sekolah."
+    },
+    {
+      "pdp": 102,
+      "source_blob": "2000b5944ef791b59bf23cf39da487f4c445d441",
+      "title": "Galeri Keluarga",
+      "sp": "3.3.2 (i)",
+      "volume": 2,
+      "page": "9",
+      "unit": "Unit 14: Hidup Berbakti",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Membetulkan sekurang-kurangnya enam kesalahan ejaan dan menulis semula satu perenggan.",
+      "activities": [
+        {
+          "title": "Kesan kesalahan ejaan",
+          "steps": [
+            "Guru membimbing bacaan petikan Galeri Keluarga yang mengandungi kesalahan sengaja.",
+            "Murid menandakan sekurang-kurangnya enam perkataan yang perlu disunting.",
+            "Murid membandingkan bentuk salah dengan pilihan ejaan yang betul."
+          ]
+        },
+        {
+          "title": "Sunting petikan",
+          "steps": [
+            "Guru memodelkan pembetulan ejaan tanpa mengubah fakta cerita.",
+            "Murid membetulkan enam kesalahan berdasarkan bentuk kata yang sesuai.",
+            "Murid menulis semula satu perenggan dengan ejaan yang telah dimurnikan."
+          ]
+        },
+        {
+          "title": "Semak hasil suntingan",
+          "steps": [
+            "Murid menyemak semula enam perkataan serta penggunaan huruf besar yang berkaitan.",
+            "Pasangan membandingkan perenggan dengan petikan asal supaya makna dikekalkan.",
+            "Guru menilai enam pembetulan dan membimbing murid membaiki kesalahan yang berbaki."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua perkataan salah dengan pilihan ejaan betul dan bimbingan suku kata.",
+      "extension": "Murid menyunting satu lagi ayat daripada bahan yang disediakan guru tanpa mengubah maknanya."
+    },
+    {
+      "pdp": 103,
+      "source_blob": "3ec343b0916b297c5ec899110439a4e716f417dc",
+      "title": "Setianya Tentera Negaraku",
+      "sp": "4.2.2 (ii)",
+      "volume": 2,
+      "page": "10",
+      "unit": "Unit 14: Hidup Berbakti",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Menyanyikan satu rangkap dengan sebutan, intonasi dan aksi sesuai serta menyatakan tiga peranan daripada lirik.",
+      "activities": [
+        {
+          "title": "Fahami seni kata lagu",
+          "steps": [
+            "Guru membimbing bacaan seni kata yang dicetak dalam buku teks.",
+            "Murid mengenal pasti tiga cabang perkhidmatan dan peranan yang dinyatakan.",
+            "Murid menghubungkan tindakan dalam lirik dengan peranan yang berkaitan."
+          ]
+        },
+        {
+          "title": "Nyanyian berpandu",
+          "steps": [
+            "Guru menggunakan panduan melodi yang sah setelah disahkan.",
+            "Murid berlatih menyanyikan satu rangkap dengan sebutan dan intonasi yang sesuai.",
+            "Murid memilih aksi mudah yang menggambarkan maksud lirik."
+          ]
+        },
+        {
+          "title": "Persembahan dan penilaian",
+          "steps": [
+            "Murid menyanyikan satu rangkap dalam kumpulan kecil dengan aksi sesuai.",
+            "Murid menyatakan tiga peranan berdasarkan seni kata.",
+            "Guru menilai sebutan, intonasi, aksi dan ketepatan maklumat."
+          ]
+        }
+      ],
+      "remedial": "Latih sebutan satu baris dan nyanyian berpandu menggunakan melodi yang telah disahkan.",
+      "extension": "Murid menerangkan kaitan aksi dengan maksud rangkap dan melatih rangkap lain apabila sumber sah tersedia.",
+      "audio_hold": "Melodi/panduan irama perlu disahkan; bacaan sahaja tidak memenuhi SP persembahan."
+    },
+    {
+      "pdp": 104,
+      "source_blob": "f02a4a5263fb8947439c1c6a3024469c9f55a541",
+      "title": "Jasa Nenekku terhadap Negara",
+      "sp": "5.2.1 (ii)",
+      "volume": 2,
+      "page": "11",
+      "unit": "Unit 14: Hidup Berbakti",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Menggunakan enam kata tunggal dengan tepat dalam ayat.",
+      "activities": [
+        {
+          "title": "Kenali kata tunggal",
+          "steps": [
+            "Guru membimbing bacaan kisah nenek Elis yang pernah bertugas sebagai anggota polis.",
+            "Murid mengenal pasti enam kata tunggal daripada bank kata bahan.",
+            "Murid menerangkan maksud kata berdasarkan ayat atau konteks yang diberikan."
+          ]
+        },
+        {
+          "title": "Bina ayat menggunakan kata tunggal",
+          "steps": [
+            "Guru memodelkan satu ayat gramatis dengan kata tunggal tanpa imbuhan.",
+            "Murid membina enam ayat menggunakan kata yang dipilih.",
+            "Murid mengaitkan sekurang-kurangnya dua ayat dengan kisah nenek Elis."
+          ]
+        },
+        {
+          "title": "Semak bentuk dan makna",
+          "steps": [
+            "Murid membaca enam ayat kepada pasangan.",
+            "Pasangan menandakan kata tunggal serta menyemak kesesuaian makna.",
+            "Guru menilai penggunaan enam kata dan membimbing pembetulan ayat."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar, dua kata tunggal dan rangka ayat mudah.",
+      "extension": "Murid membina dua ayat tambahan dengan kata tunggal lain yang sesuai."
+    },
+    {
+      "pdp": 105,
+      "source_blob": "4c6bc68fcbbed03b517d6336f65fad99a3706225",
+      "title": "Tok Batin yang Dihormati",
+      "sp": "5.2.1 (iii)",
+      "volume": 2,
+      "page": "12",
+      "unit": "Unit 14: Hidup Berbakti",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Melengkapkan enam kata berimbuhan awalan mengikut konteks dengan ejaan tepat.",
+      "activities": [
+        {
+          "title": "Kenal pasti kata dasar",
+          "steps": [
+            "Guru membimbing bacaan petikan Tok Batin Saidin bin Bujang.",
+            "Murid mengenal pasti enam kata dasar yang berkaitan dengan ruang kosong.",
+            "Guru menerangkan fungsi awalan berdasarkan contoh dalam ayat sumber."
+          ]
+        },
+        {
+          "title": "Lengkapkan imbuhan awalan",
+          "steps": [
+            "Guru memodelkan pembentukan satu kata berimbuhan awalan mengikut makna ayat.",
+            "Murid melengkapkan enam perkataan berimbuhan berdasarkan petikan.",
+            "Murid membaca semula ayat dan menyemak perubahan bentuk kata serta maknanya."
+          ]
+        },
+        {
+          "title": "Semak penggunaan awalan",
+          "steps": [
+            "Murid bertukar jawapan dengan pasangan dan menandakan kata dasar serta awalan.",
+            "Pasangan menyemak enam pilihan dan ejaan berdasarkan konteks.",
+            "Guru menilai enam perkataan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Padankan dua kata dasar dengan pilihan awalan berpandukan ayat.",
+      "extension": "Murid membina dua ayat baharu menggunakan kata berimbuhan awalan yang sesuai."
+    },
+    {
+      "pdp": 106,
+      "source_blob": "9755d06b65e9a8f14a4cf280ed95aa27bf74865f",
+      "title": "Menjaga Keselamatan Penduduk",
+      "sp": "1.1.2 (iii)",
+      "volume": 2,
+      "page": "13",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Menyampaikan semula tiga butiran pesanan dengan jelas dan santun.",
+      "activities": [
+        {
+          "title": "Dengar pesanan Pak Cik Hairi",
+          "steps": [
+            "Guru membacakan pesanan dua kali tanpa memaparkan teks.",
+            "Murid mengecam penerima, waktu dan alat yang disebut dalam pesanan.",
+            "Murid menyatakan semula tiga maklumat berdasarkan apa yang didengar."
+          ]
+        },
+        {
+          "title": "Respons dan sampaikan pesanan",
+          "steps": [
+            "Guru memodelkan cara menerima dan menyampaikan pesanan dengan tepat.",
+            "Murid berpasangan melakonkan Hasan dan Pak Cik Hairi.",
+            "Murid memberikan respons sopan serta mengulang tiga butiran pesanan."
+          ]
+        },
+        {
+          "title": "Pentaksiran penyampaian",
+          "steps": [
+            "Guru membacakan semula pesanan mengikut bahan.",
+            "Murid menyampaikan tiga butiran secara individu tanpa melihat teks.",
+            "Guru menilai ketepatan maklumat dan kesantunan respons."
+          ]
+        }
+      ],
+      "remedial": "Gunakan tiga kad penerima, waktu dan alat dengan bacaan pesanan secara berperingkat.",
+      "extension": "Murid menyampaikan pesanan baharu yang mengandungi tiga butiran kepada pasangan."
+    },
+    {
+      "pdp": 107,
+      "source_blob": "692bae32caa3be4a79b500c530e4f9dce610ade0",
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "sp": "2.3.2 (i)",
+      "volume": 2,
+      "page": "14",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Mempersembahkan satu rangkap secara berirama dengan sebutan dan intonasi sesuai serta menyatakan dua mesej.",
+      "activities": [
+        {
+          "title": "Baca seni kata",
+          "steps": [
+            "Guru membimbing bacaan seni kata lagu berdasarkan buku teks.",
+            "Murid mengenal pasti dua mesej tentang kemudahan dan semangat Rukun Negara.",
+            "Murid menandakan ungkapan yang menyokong kedua-dua mesej."
+          ]
+        },
+        {
+          "title": "Latihan persembahan berirama",
+          "steps": [
+            "Guru memodelkan penyampaian menggunakan panduan irama yang sah setelah disahkan.",
+            "Murid berlatih satu rangkap dengan sebutan, intonasi dan kelancaran yang sesuai.",
+            "Murid berpasangan memberi maklum balas terhadap penyampaian."
+          ]
+        },
+        {
+          "title": "Persembahan dan kefahaman",
+          "steps": [
+            "Murid mempersembahkan satu rangkap secara berkumpulan.",
+            "Murid menerangkan dua mesej dengan merujuk seni kata.",
+            "Guru menilai persembahan serta ketepatan kedua-dua mesej."
+          ]
+        }
+      ],
+      "remedial": "Bimbing sebutan baris demi baris menggunakan panduan irama yang sah.",
+      "extension": "Murid menerangkan satu amalan patriotik yang berkaitan dengan mesej dalam seni kata.",
+      "hold_reason": "PKJR belum disahkan; komponen BM draf sahaja.",
+      "audio_hold": "Melodi/panduan irama perlu disahkan; bacaan sahaja tidak memenuhi SP persembahan."
+    },
+    {
+      "pdp": 108,
+      "source_blob": "00746672c286cf26d2adf7e719b8e0705c9f9d31",
+      "title": "Aku Warganegara Malaysia",
+      "sp": "3.3.2 (ii)",
+      "volume": 2,
+      "page": "15",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Membetulkan enam kesalahan tanda baca dalam dialog dan membaca semula dengan intonasi sesuai.",
+      "activities": [
+        {
+          "title": "Kesan tanda baca",
+          "steps": [
+            "Guru membimbing bacaan dialog Hasan, ayah dan Cikgu Ramlan.",
+            "Murid mengenal pasti soalan, seruan dan ujaran langsung dalam bahan.",
+            "Murid menandakan enam tempat yang memerlukan pembetulan tanda baca."
+          ]
+        },
+        {
+          "title": "Sunting dialog",
+          "steps": [
+            "Guru memodelkan pembetulan satu soalan dan satu seruan tanpa mengubah perkataan asal.",
+            "Murid membetulkan enam tempat menggunakan tanda baca yang sesuai.",
+            "Murid menulis semula satu perenggan dialog yang telah dimurnikan."
+          ]
+        },
+        {
+          "title": "Semak melalui bacaan",
+          "steps": [
+            "Murid membaca dialog dengan intonasi berdasarkan tanda baca.",
+            "Pasangan menyemak enam pembetulan dengan konteks ujaran asal.",
+            "Guru menilai tanda baca dan membimbing pembetulan yang diperlukan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua ayat pendek dan pilihan tanda soal atau tanda seru.",
+      "extension": "Murid menyunting dialog pendek tambahan yang disediakan guru dan menerangkan pilihan tanda baca."
+    },
+    {
+      "pdp": 109,
+      "source_blob": "1031cbb0c3e17174519ec82afb915ba2dcdab3cb",
+      "title": "Kad Pengenalan dan Sijil Kelahiran",
+      "sp": "4.2.3 (i), (ii)",
+      "volume": 2,
+      "page": "16",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Menyatakan dua ciri bagi setiap sajak dan mendeklamasikan satu rangkap dengan sesuai.",
+      "activities": [
+        {
+          "title": "Bandingkan bentuk dua sajak",
+          "steps": [
+            "Guru membimbing murid melihat susunan baris dan rangkap kedua-dua sajak.",
+            "Murid mencatat dua ciri sajak berangkap dan dua ciri sajak bebas berdasarkan bahan.",
+            "Murid membezakan bentuk kedua-dua sajak dalam jadual."
+          ]
+        },
+        {
+          "title": "Latihan deklamasi",
+          "steps": [
+            "Guru memodelkan deklamasi satu rangkap dengan sebutan, jeda dan intonasi yang sesuai.",
+            "Murid memilih rangkap daripada sajak berangkap dan berlatih secara berpasangan.",
+            "Murid menyampaikan rangkap sambil mengekalkan makna bahan."
+          ]
+        },
+        {
+          "title": "Persembahan dan ciri sajak",
+          "steps": [
+            "Murid mendeklamasikan satu rangkap kepada kumpulan kecil.",
+            "Murid menjelaskan empat ciri yang dikenal pasti daripada kedua-dua sajak.",
+            "Guru menilai deklamasi dan ketepatan perbandingan ciri."
+          ]
+        }
+      ],
+      "remedial": "Gunakan tanda jeda pada satu rangkap pendek dan contoh perbandingan bentuk.",
+      "extension": "Murid menerangkan bagaimana susunan baris mempengaruhi cara penyampaian sajak."
+    },
+    {
+      "pdp": 110,
+      "source_blob": "ec685a9e34e18b8536bb885610c57f9e50f2f9fd",
+      "title": "Jiwa Patriotik",
+      "sp": "5.2.1 (iv)",
+      "volume": 2,
+      "page": "17",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Melengkapkan lima kata berimbuhan akhiran dan membina dua ayat yang sesuai.",
+      "activities": [
+        {
+          "title": "Kenali imbuhan akhiran",
+          "steps": [
+            "Guru membimbing bacaan dialog buku skrap tokoh guru.",
+            "Murid mengenal pasti kata dasar yang berkaitan dengan lima ruang kosong.",
+            "Guru menunjukkan fungsi akhiran -an, -kan dan -i melalui contoh dalam bahan."
+          ]
+        },
+        {
+          "title": "Lengkapkan kata berimbuhan",
+          "steps": [
+            "Guru memodelkan cara memilih akhiran berdasarkan makna ayat.",
+            "Murid melengkapkan lima perkataan berimbuhan akhiran dalam dialog.",
+            "Murid membina dua ayat tentang tokoh guru dengan kata berimbuhan yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak bentuk kata",
+          "steps": [
+            "Murid membaca lima jawapan dan dua ayat kepada pasangan.",
+            "Pasangan mengenal pasti kata dasar, akhiran dan makna dalam konteks.",
+            "Guru menilai lima pilihan serta dua ayat dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan dua kata dasar dengan pilihan akhiran dan ayat berpandu.",
+      "extension": "Murid membina dua ayat menggunakan akhiran yang berbeza mengikut konteks."
+    },
+    {
+      "pdp": 111,
+      "source_blob": "7733dcebbd14d2abeb2178f373f050e9f0cc3cb2",
+      "title": "Malam Kemerdekaan",
+      "sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "volume": 2,
+      "page": "18",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Melengkapkan enam ruang kosong dan mengelaskan empat jenis kata berdasarkan contoh yang sesuai.",
+      "activities": [
+        {
+          "title": "Kenali bentuk kata dalam petikan",
+          "steps": [
+            "Guru membimbing bacaan petikan Malam Kemerdekaan dan bank kata yang disediakan.",
+            "Murid mengenal pasti kata dasar, kata tunggal serta kata berimbuhan awalan dan akhiran daripada contoh.",
+            "Guru membimbing murid membezakan kategori mengikut bentuk kata dalam konteks."
+          ]
+        },
+        {
+          "title": "Lengkapkan petikan",
+          "steps": [
+            "Guru memodelkan satu pilihan perkataan berdasarkan makna ayat.",
+            "Murid melengkapkan enam ruang kosong dalam petikan.",
+            "Murid memilih empat contoh perkataan dan mengelaskan mengikut kategori yang diminta."
+          ]
+        },
+        {
+          "title": "Semak pilihan dan pengelasan",
+          "steps": [
+            "Murid membaca petikan lengkap kepada pasangan.",
+            "Pasangan menyemak enam isian serta empat pengelasan berdasarkan bentuk kata sebenar.",
+            "Guru menilai jawapan dan membimbing pembetulan, termasuk menjelaskan kategori yang boleh bertindih."
+          ]
+        }
+      ],
+      "remedial": "Gunakan empat contoh berpandu sebelum murid melengkapkan dua ruang kosong.",
+      "extension": "Murid membina dua ayat menggunakan kata berimbuhan dan mengenal pasti kata dasar masing-masing.",
+      "review_note": "Sahkan pengelasan kata dasar dan kata tunggal yang boleh bertindih; jangan paksa kategori eksklusif tanpa konteks."
+    }
+  ]
+}
