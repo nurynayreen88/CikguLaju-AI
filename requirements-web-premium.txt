@@ -1,4 +1,4 @@
-# Minimal additional Web document runtime; no Telegram OCR or ML dependencies.
-python-docx==1.2.0
+# Existing production document dependencies, verified in Render build log 2026-12-04.
+# Reference for isolated runtime QA only; do not replace existing Render PIP_REQUIREMENT.
+python-docx==1.1.2
 PyMuPDF==1.26.7
-beautifulsoup4==4.15.0
