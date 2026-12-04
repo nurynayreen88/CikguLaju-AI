@@ -79,6 +79,17 @@ class EnglishV2RptTest(unittest.TestCase):
         with patch.multiple(rpt.source,ARCHIVE_BYTES=len(raw),DIGEST=hashlib.sha256(raw).hexdigest()):
             word=rpt.repair_word(raw,items)
         doc=Document(io.BytesIO(word))
+        # Built-in PDF Helvetica does not encode em dashes consistently.
+        # Use ASCII in this isolated extraction fixture; actual production
+        # conversion must still validate the original Unicode title.
+        for table in doc.tables[1:]:
+            for row in table.rows[1:]:
+                p=row.cells[2].paragraphs[0]
+                for run in p.runs:
+                    run.text=run.text.replace("—","-")
+        word_buffer=io.BytesIO()
+        doc.save(word_buffer)
+        word=word_buffer.getvalue()
         rows=[row.cells for table in doc.tables[1:] for row in table.rows[1:]]
         def pdf_fixture(omit=None,swap=False,bad_title=None):
             with fitz.open() as pdf:
