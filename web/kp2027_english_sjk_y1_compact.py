@@ -386,3 +386,29 @@ def check_real_documents(config, converter, numbers=(1,15,40,81,103,150)):
     log.info("KP2027_ENGLISH_SJK_REAL_QA words=%d pdf_samples=%d rpt_pages=%d",
              all_words,pdf_count,result["rpt_pages"])
     return result
+
+
+PROBE_FLAG = "CIKGULAJU_KP2027_ENGLISH_SJK_Y1_QA_PROBE"
+
+def check_production():
+    """Opt-in bounded QA only. No public SJK menu or download route."""
+    import logging
+    import os
+    from web_v1_telegram_auth_routes import _config
+    from web import rpt_word_master_remote
+    log=logging.getLogger("gunicorn.error")
+    if os.environ.get(PROBE_FLAG)!="1":
+        return
+    try:
+        config=_config()
+        if not config or config.get("account_backend")!="supabase":
+            raise ValueError("Private config unavailable")
+        rpt_word_master_remote.warmup(timeout=90)
+        check_real_documents(config,rpt_word_master_remote.convert)
+    except (ValueError,rpt_source.PdfQAError) as exc:
+        # Only explicitly generated non-sensitive diagnostics.
+        msg=str(exc)
+        safe=msg if msg.startswith(("SJK RPH QA failed lesson=","SJK RPT missing activity ","page_count=","page_geometry ","block_bounds ","lesson_sequence ","title_missing ","Missing SJK edition reference")) else type(exc).__name__
+        log.warning("KP2027_ENGLISH_SJK_REAL_QA_FAILED reason=%s",safe[:240])
+    except Exception as exc:
+        log.warning("KP2027_ENGLISH_SJK_REAL_QA_FAILED type=%s",type(exc).__name__)
