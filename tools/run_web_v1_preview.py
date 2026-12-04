@@ -41,6 +41,9 @@ def preview():
         page = PREVIEW.read_text(encoding="utf-8").replace(
             '<meta name="cikgulaju-english-v2-enabled" content="0">',
             '<meta name="cikgulaju-english-v2-enabled" content="1">', 1)
+    if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_ENABLED") == "1":
+        page = page.replace('<meta name="cikgulaju-english-sjk-enabled" content="0">',
+            '<meta name="cikgulaju-english-sjk-enabled" content="1">', 1)
         response = app.response_class(page, mimetype="text/html")
     else:
         response = send_file(PREVIEW, mimetype="text/html", conditional=True)
