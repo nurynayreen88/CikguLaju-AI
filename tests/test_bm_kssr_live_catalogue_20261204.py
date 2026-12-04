@@ -41,6 +41,17 @@ class AuditTests(unittest.TestCase):
         self.assertEqual(identity_status(ref,theme,unit,{},{"label":"PdP 001 — Tajuk lain"})[0],"REVIEW_REQUIRED")
         self.assertEqual(identity_status(ref,theme,{"label":"Unit 2: Tajuk lain"},{},row)[0],"REVIEW_REQUIRED")
         self.assertEqual(identity_status(ref,{},unit,{},row)[0],"REVIEW_REQUIRED")
+        self.assertEqual(identity_status(ref,theme,unit,{"label":"Ceria Pagi"},{"label":"PdP 010 — Mendengar"})[0],"MATCH_METADATA")
+        class Reordered:
+            def list_bm_themes(self,y):return [dict(theme,value="t")]
+            def list_bm_units(self,y,t):return [dict(unit,value="u")]
+            def list_bm_topics(self,y,t,u):return [{"label":"Ceria Pagi","value":"p"}]
+            def list_bm_pdps(self,y,t,u,p):return [{"label":"PdP 010 — Mendengar","value":"k","skill":"Mendengar"}]
+        cross=inspect_year(Reordered(),2,pace=0,reference=refs)
+        self.assertEqual(cross["identity_matches"],0)
+        self.assertEqual(cross["identity_comparison"][0]["candidate_reference_pdps"],[1,2])
+        self.assertEqual(cross["identity_comparison"][0]["cross_number_status"],"AMBIGUOUS")
+        self.assertFalse(cross["download_verified"])
         result=inspect_year(Source(),2,pace=0,reference=refs)
         self.assertEqual(result["identity_matches"],0)
         self.assertEqual(len(result["identity_comparison"]),4)
