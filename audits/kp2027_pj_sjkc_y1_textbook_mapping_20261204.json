@@ -84,7 +84,19 @@
       "pages": "2",
       "title": "Kesedaran bentuk badan",
       "teacher_adapted_task": "Tunjuk bentuk badan lurus, bengkok dan mengembang; murid meniru bentuk secara terkawal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.1"
+      ],
+      "affective": [
+        "A1.1.1",
+        "A1.1.2"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 2,
@@ -93,7 +105,21 @@
       "pages": "2",
       "title": "Imbangan dan pemindahan berat",
       "teacher_adapted_task": "Gunakan gelung dan garisan lantai; murid memindahkan berat badan secara perlahan di ruang sendiri.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.2",
+        "K1.1.3",
+        "K1.1.4",
+        "K1.1.5"
+      ],
+      "affective": [
+        "A1.1.3"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 3,
@@ -102,7 +128,18 @@
       "pages": "3",
       "title": "Ruang diri dan ruang am",
       "teacher_adapted_task": "Gunakan permainan lampu isyarat dengan kon; murid berhenti dan bergerak tanpa bertembung.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.6"
+      ],
+      "affective": [
+        "A1.1.3"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 4,
@@ -111,7 +148,18 @@
       "pages": "4",
       "title": "Arah pergerakan",
       "teacher_adapted_task": "Guru memberi isyarat depan, belakang, kiri dan kanan; murid bergerak mengikut isyarat serta arah atas dan bawah.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.7"
+      ],
+      "affective": [
+        "A1.1.2"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 5,
@@ -120,7 +168,18 @@
       "pages": "5",
       "title": "Laluan lurus dan berlengkok",
       "teacher_adapted_task": "Murid berjalan pada dua laluan bertanda dengan jarak yang selamat.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.8"
+      ],
+      "affective": [
+        "A1.1.4"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 6,
@@ -129,7 +188,18 @@
       "pages": "5",
       "title": "Laluan berlingkar dan zig-zag",
       "teacher_adapted_task": "Murid mengikuti laluan kon yang pendek tanpa memotong giliran.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.8"
+      ],
+      "affective": [
+        "A1.1.5"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 7,
@@ -138,7 +208,18 @@
       "pages": "5",
       "title": "Kelajuan pergerakan",
       "teacher_adapted_task": "Guru memberikan isyarat perlahan dan pantas; murid menukar kelajuan tanpa bertembung.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.9"
+      ],
+      "affective": [
+        "A1.1.3"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 8,
@@ -147,7 +228,18 @@
       "pages": "6–7",
       "title": "Penggunaan daya",
       "teacher_adapted_task": "Murid meneroka daya ringan dan berat serta daya lembut dan kuat menggunakan peralatan lembut dan sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.10"
+      ],
+      "affective": [
+        "A1.1.2"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 9,
@@ -156,7 +248,19 @@
       "pages": "8–9",
       "title": "Hubungan dengan rakan",
       "teacher_adapted_task": "Murid menghantar belon kepada pasangan dalam ruang bertanda pada arah yang berbeza.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.11"
+      ],
+      "affective": [
+        "A1.1.6",
+        "A1.1.7"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 10,
@@ -165,7 +269,18 @@
       "pages": "8–10",
       "title": "Hubungan dengan alatan",
       "teacher_adapted_task": "Murid mengawal belon pada aras dan jarak yang berbeza dengan giliran yang jelas.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.1.11"
+      ],
+      "affective": [
+        "A1.1.7"
+      ],
+      "dk_pdf_pages": [
+        36,
+        37,
+        38
+      ]
     },
     {
       "number": 11,
@@ -174,7 +289,20 @@
       "pages": "12–14",
       "title": "Kemahiran lokomotor",
       "teacher_adapted_task": "Guru menunjukkan teknik berjalan, berlari, berskip dan melompat; murid berlatih secara bergilir serta meneroka pola lokomotor lain.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.2.1",
+        "K1.2.2"
+      ],
+      "affective": [
+        "A1.2.1",
+        "A1.2.3"
+      ],
+      "dk_pdf_pages": [
+        41,
+        42,
+        43
+      ]
     },
     {
       "number": 12,
@@ -183,7 +311,19 @@
       "pages": "15",
       "title": "Melompat tali",
       "teacher_adapted_task": "Dua rakan mengayun tali dengan perlahan di bawah pengawasan guru; murid memilih masa lompatan yang sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.2.3"
+      ],
+      "affective": [
+        "A1.2.2",
+        "A1.2.7"
+      ],
+      "dk_pdf_pages": [
+        41,
+        42,
+        43
+      ]
     },
     {
       "number": 13,
@@ -192,7 +332,19 @@
       "pages": "15–16",
       "title": "Lokomotor mengikut tempo",
       "teacher_adapted_task": "Murid bergerak mengikut isyarat tempo guru pada laluan pendek.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.2.4"
+      ],
+      "affective": [
+        "A1.2.4",
+        "A1.2.5"
+      ],
+      "dk_pdf_pages": [
+        41,
+        42,
+        43
+      ]
     },
     {
       "number": 14,
@@ -201,7 +353,18 @@
       "pages": "17–19",
       "title": "Pergerakan bukan lokomotor",
       "teacher_adapted_task": "Guru menunjukkan membongkok, memusing, mengayun dan meregang; murid mengikut pergerakan dengan imbangan terkawal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.2.5"
+      ],
+      "affective": [
+        "A1.2.3"
+      ],
+      "dk_pdf_pages": [
+        41,
+        42,
+        43
+      ]
     },
     {
       "number": 15,
@@ -210,7 +373,19 @@
       "pages": "17–19",
       "title": "Daya dan imbangan bukan lokomotor",
       "teacher_adapted_task": "Murid melakukan tindakan menolak, menarik dan mengilas secara terkawal tanpa daya berlebihan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.2.6",
+        "K1.2.8"
+      ],
+      "affective": [
+        "A1.2.6"
+      ],
+      "dk_pdf_pages": [
+        41,
+        42,
+        43
+      ]
     },
     {
       "number": 16,
@@ -219,7 +394,18 @@
       "pages": "20–22",
       "title": "Bukan lokomotor mengikut tempo",
       "teacher_adapted_task": "Murid meniru satu rangkaian bukan lokomotor berdasarkan rentak guru.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.2.7"
+      ],
+      "affective": [
+        "A1.2.7"
+      ],
+      "dk_pdf_pages": [
+        41,
+        42,
+        43
+      ]
     },
     {
       "number": 17,
@@ -228,7 +414,17 @@
       "pages": "24",
       "title": "Konsep cermin",
       "teacher_adapted_task": "Pasangan meniru gerakan mudah guru seperti imej cermin mengikut muzik.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.3.1"
+      ],
+      "affective": [
+        "A1.3.1"
+      ],
+      "dk_pdf_pages": [
+        45,
+        46
+      ]
     },
     {
       "number": 18,
@@ -237,7 +433,17 @@
       "pages": "25",
       "title": "Pergerakan watak",
       "teacher_adapted_task": "Murid meniru gerakan watak berdasarkan lirik dan muzik yang sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.3.2"
+      ],
+      "affective": [
+        "A1.3.2"
+      ],
+      "dk_pdf_pages": [
+        45,
+        46
+      ]
     },
     {
       "number": 19,
@@ -246,7 +452,17 @@
       "pages": "26",
       "title": "Pergerakan watak di ladang",
       "teacher_adapted_task": "Murid meniru aksi watak dalam satu urutan mudah mengikut muzik.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.3.2"
+      ],
+      "affective": [
+        "A1.3.3"
+      ],
+      "dk_pdf_pages": [
+        45,
+        46
+      ]
     },
     {
       "number": 20,
@@ -255,7 +471,17 @@
       "pages": "27",
       "title": "Gerakan empat kiraan",
       "teacher_adapted_task": "Guru memodelkan urutan lokomotor empat kiraan; murid mengulang mengikut tempo.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.3.3"
+      ],
+      "affective": [
+        "A1.3.4"
+      ],
+      "dk_pdf_pages": [
+        45,
+        46
+      ]
     },
     {
       "number": 21,
@@ -264,7 +490,17 @@
       "pages": "27–28",
       "title": "Gerakan berirama digital",
       "teacher_adapted_task": "Guru menggunakan bahan digital yang sesuai; murid meniru empat kiraan dan rakaman dibuat mengikut kebenaran sekolah.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.3.3"
+      ],
+      "affective": [
+        "A1.3.5"
+      ],
+      "dk_pdf_pages": [
+        45,
+        46
+      ]
     },
     {
       "number": 22,
@@ -273,7 +509,20 @@
       "pages": "30",
       "title": "Aksi pergerakan haiwan",
       "teacher_adapted_task": "Murid mencuba gerakan haiwan menggunakan bilangan tapak sokongan berbeza di atas permukaan sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.1",
+        "K1.4.2"
+      ],
+      "affective": [
+        "A1.4.1",
+        "A1.4.3"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 23,
@@ -282,7 +531,18 @@
       "pages": "31",
       "title": "Imbangan sebelah kaki",
       "teacher_adapted_task": "Murid mengimbang sebelah kaki secara bertahap dengan kaki bebas di sisi dan depan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.3"
+      ],
+      "affective": [
+        "A1.4.3"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 24,
@@ -291,7 +551,18 @@
       "pages": "31",
       "title": "Imbangan sebelah kaki pelbagai arah",
       "teacher_adapted_task": "Murid mengimbang dengan kaki bebas di belakang; guru menyediakan sokongan sesuai jika diperlukan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.3"
+      ],
+      "affective": [
+        "A1.4.4"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 25,
@@ -300,7 +571,19 @@
       "pages": "32–33",
       "title": "Imbangan pelbagai tapak",
       "teacher_adapted_task": "Murid meneroka empat, tiga, dua dan satu tapak sokongan pada aras rendah menggunakan alas sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.4"
+      ],
+      "affective": [
+        "A1.4.2",
+        "A1.4.7"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 26,
@@ -309,7 +592,19 @@
       "pages": "34",
       "title": "Imbangan songsang lejang",
       "teacher_adapted_task": "Guru terlatih menunjukkan kemahiran secara berperingkat dengan alas dan bantuan fizikal yang selamat; murid hanya mencuba apabila bersedia.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.3"
+      ],
+      "affective": [
+        "A1.4.2",
+        "A1.4.3"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 27,
@@ -318,7 +613,19 @@
       "pages": "35",
       "title": "Putaran 90 darjah",
       "teacher_adapted_task": "Gunakan trampolin sesuai hanya jika tersedia, diperiksa dan diawasi guru terlatih; murid melakukan kemajuan kemahiran secara berperingkat.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.5"
+      ],
+      "affective": [
+        "A1.4.2",
+        "A1.4.3"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 28,
@@ -327,7 +634,19 @@
       "pages": "35",
       "title": "Putaran 180 darjah",
       "teacher_adapted_task": "Latihan putaran berperingkat di bawah pengawasan guru terlatih; tiada percubaan bebas atau jika peralatan tidak sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.5"
+      ],
+      "affective": [
+        "A1.4.2",
+        "A1.4.3"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 29,
@@ -336,7 +655,18 @@
       "pages": "36",
       "title": "Guling balak",
       "teacher_adapted_task": "Guru menunjukkan guling balak atas tilam gimnastik; murid berlatih secara bergilir.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.6"
+      ],
+      "affective": [
+        "A1.4.5"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 30,
@@ -345,7 +675,18 @@
       "pages": "36",
       "title": "Guling sisi",
       "teacher_adapted_task": "Murid melakukan guling sisi berperingkat atas tilam dengan pengawasan guru.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.6"
+      ],
+      "affective": [
+        "A1.4.6"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 31,
@@ -354,7 +695,19 @@
       "pages": "37–38",
       "title": "Guling depan posisi tuck",
       "teacher_adapted_task": "Guru terlatih membimbing guling depan berperingkat di atas tilam dengan ruang selamat.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K1.4.6"
+      ],
+      "affective": [
+        "A1.4.2",
+        "A1.4.7"
+      ],
+      "dk_pdf_pages": [
+        48,
+        49,
+        50
+      ]
     },
     {
       "number": 32,
@@ -363,7 +716,19 @@
       "pages": "40",
       "title": "Baling objek ke sasaran",
       "teacher_adapted_task": "Murid membaling objek lembut pelbagai saiz ke sasaran dekat pada aras rendah.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.1"
+      ],
+      "affective": [
+        "A2.1.1",
+        "A2.1.2"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 33,
@@ -372,7 +737,19 @@
       "pages": "40",
       "title": "Baling pada arah dan aras berbeza",
       "teacher_adapted_task": "Murid membaling objek lembut ke sasaran berlainan arah dan aras dengan kawasan balingan terkawal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.1"
+      ],
+      "affective": [
+        "A2.1.3",
+        "A2.1.4"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 34,
@@ -381,7 +758,18 @@
       "pages": "41",
       "title": "Lambung dan tangkap sendiri",
       "teacher_adapted_task": "Murid melambung objek lembut rendah dan menangkapnya dengan dua tangan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.2"
+      ],
+      "affective": [
+        "A2.1.5"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 35,
@@ -390,7 +778,19 @@
       "pages": "41",
       "title": "Menangkap bola besar",
       "teacher_adapted_task": "Guru menunjukkan kedudukan tangan; pasangan menghantar bola besar lembut pada jarak dekat.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.2"
+      ],
+      "affective": [
+        "A2.1.8",
+        "A2.1.9"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 36,
@@ -399,7 +799,18 @@
       "pages": "42",
       "title": "Melantun bola setempat",
       "teacher_adapted_task": "Murid melantun bola menggunakan sebelah tangan dalam petak sendiri.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.3"
+      ],
+      "affective": [
+        "A2.1.5"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 37,
@@ -408,7 +819,18 @@
       "pages": "42",
       "title": "Melantun sambil berjalan",
       "teacher_adapted_task": "Murid melantun bola sepanjang laluan kon pendek dan terkawal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.3"
+      ],
+      "affective": [
+        "A2.1.6"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 38,
@@ -417,7 +839,18 @@
       "pages": "43",
       "title": "Mengelecek dengan bahagian dalam kaki",
       "teacher_adapted_task": "Murid menolak bola perlahan menggunakan bahagian dalam kaki sambil berjalan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.4"
+      ],
+      "affective": [
+        "A2.1.2"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 39,
@@ -426,7 +859,18 @@
       "pages": "44",
       "title": "Menendang bola pegun",
       "teacher_adapted_task": "Murid bergerak ke arah bola pegun dan menendang ke sasaran selamat menggunakan bahagian kaki yang sesuai.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.5"
+      ],
+      "affective": [
+        "A2.1.4"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 40,
@@ -435,7 +879,19 @@
       "pages": "45",
       "title": "Memukul bola dengan anggota badan",
       "teacher_adapted_task": "Murid menepuk bola lembut menggunakan tangan ke arah dan aras terkawal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.6",
+        "K2.1.7"
+      ],
+      "affective": [
+        "A2.1.3"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 41,
@@ -444,7 +900,20 @@
       "pages": "45–46",
       "title": "Memukul dengan raket pendek",
       "teacher_adapted_task": "Murid menggunakan raket lengan pendek dan bola lembut di petak individu.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.6",
+        "K2.1.7"
+      ],
+      "affective": [
+        "A2.1.3",
+        "A2.1.4"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 42,
@@ -453,7 +922,19 @@
       "pages": "46–47",
       "title": "Memukul bola leret",
       "teacher_adapted_task": "Murid memukul bola leret dengan alat sesuai dalam kawasan pukulan yang dipisahkan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.6",
+        "K2.1.7"
+      ],
+      "affective": [
+        "A2.1.4"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 43,
@@ -462,7 +943,20 @@
       "pages": "47–48",
       "title": "Memukul bola di atas tee",
       "teacher_adapted_task": "Murid menggunakan bet berbentuk silinder yang sesuai untuk memukul bola di atas tee; semua rakan berada di luar zon pukulan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K2.1.8"
+      ],
+      "affective": [
+        "A2.1.3",
+        "A2.1.4",
+        "A2.1.7"
+      ],
+      "dk_pdf_pages": [
+        56,
+        57,
+        58
+      ]
     },
     {
       "number": 44,
@@ -471,7 +965,20 @@
       "pages": "50",
       "title": "Permainan Datuk Harimau",
       "teacher_adapted_task": "Guru menerangkan peraturan dan sempadan permainan; murid bermain dalam kumpulan kecil.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.2"
+      ],
+      "affective": [
+        "A3.1.1",
+        "A3.1.2",
+        "A3.1.4"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 45,
@@ -480,7 +987,19 @@
       "pages": "50–52",
       "title": "Datuk Harimau dan lokomotor",
       "teacher_adapted_task": "Murid menggunakan gerakan lokomotor sesuai dalam satu pusingan permainan yang terkawal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.1"
+      ],
+      "affective": [
+        "A3.1.3",
+        "A3.1.6"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 46,
@@ -489,7 +1008,19 @@
       "pages": "51",
       "title": "Permainan congkak",
       "teacher_adapted_task": "Guru menunjukkan cara bermain congkak; murid bergilir dengan pasangan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.2"
+      ],
+      "affective": [
+        "A3.1.6",
+        "A3.1.8"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 47,
@@ -498,7 +1029,19 @@
       "pages": "54–56",
       "title": "Membina objek",
       "teacher_adapted_task": "Murid membentuk objek mengikut tema alam sekitar menggunakan doh atau blok yang selamat.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.3",
+        "K3.1.4"
+      ],
+      "affective": [
+        "A3.1.7"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 48,
@@ -507,7 +1050,18 @@
       "pages": "58–59",
       "title": "Arah muka jam analog",
       "teacher_adapted_task": "Murid menggunakan muka jam analog di lantai untuk mengenal arah pergerakan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.5"
+      ],
+      "affective": [
+        "A3.1.3"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 49,
@@ -516,7 +1070,18 @@
       "pages": "58–59",
       "title": "Arah pergerakan mengikut jam",
       "teacher_adapted_task": "Murid memilih arah pada muka jam dan bergerak ke penanda yang sepadan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.5"
+      ],
+      "affective": [
+        "A3.1.5"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 50,
@@ -525,7 +1090,19 @@
       "pages": "60",
       "title": "Mencari harta karun",
       "teacher_adapted_task": "Murid mengikuti petunjuk arah jam analog dalam ruang yang ditetapkan guru.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.6"
+      ],
+      "affective": [
+        "A3.1.7",
+        "A3.1.8"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 51,
@@ -534,7 +1111,22 @@
       "pages": "62–66",
       "title": "Keyakinan dalam air",
       "teacher_adapted_task": "Aktiviti air berperingkat hanya di kemudahan sesuai dengan pengawasan guru terlatih dan alat apungan; tiada latihan dalam air tanpa pengawasan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K3.1.7",
+        "K3.1.8",
+        "K3.1.9",
+        "K3.1.10"
+      ],
+      "affective": [
+        "A3.1.3",
+        "A3.1.4"
+      ],
+      "dk_pdf_pages": [
+        64,
+        65,
+        66
+      ]
     },
     {
       "number": 52,
@@ -543,7 +1135,18 @@
       "pages": "68–69",
       "title": "Memanaskan badan",
       "teacher_adapted_task": "Murid melakukan pemanasan ringan dan memerhatikan perubahan pernafasan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.1.1",
+        "K4.1.4"
+      ],
+      "affective": [
+        "A4.1.1"
+      ],
+      "dk_pdf_pages": [
+        71,
+        72
+      ]
     },
     {
       "number": 53,
@@ -552,7 +1155,17 @@
       "pages": "68–70",
       "title": "Degupan jantung selepas pemanasan",
       "teacher_adapted_task": "Murid melakukan satu urutan pemanasan dan membandingkan keadaan sebelum serta selepas aktiviti.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.1.1"
+      ],
+      "affective": [
+        "A4.1.2"
+      ],
+      "dk_pdf_pages": [
+        71,
+        72
+      ]
     },
     {
       "number": 54,
@@ -561,7 +1174,20 @@
       "pages": "68–70",
       "title": "Menyejukkan badan",
       "teacher_adapted_task": "Murid memperlahankan gerakan dan melakukan penyejukan terkawal; guru membimbing pemerhatian pernafasan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.1.2",
+        "K4.1.3",
+        "K4.1.4"
+      ],
+      "affective": [
+        "A4.1.3",
+        "A4.1.4"
+      ],
+      "dk_pdf_pages": [
+        71,
+        72
+      ]
     },
     {
       "number": 55,
@@ -570,7 +1196,17 @@
       "pages": "70",
       "title": "Minum air",
       "teacher_adapted_task": "Guru membimbing murid mengamalkan minum air sebelum, semasa dan selepas aktiviti fizikal.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.1.5"
+      ],
+      "affective": [
+        "A4.1.5"
+      ],
+      "dk_pdf_pages": [
+        71,
+        72
+      ]
     },
     {
       "number": 56,
@@ -579,7 +1215,19 @@
       "pages": "72–73",
       "title": "Kapasiti aerobik",
       "teacher_adapted_task": "Murid menjalankan aktiviti aerobik ringan mengikut kemampuan dan tempoh yang ditetapkan guru.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.1"
+      ],
+      "affective": [
+        "A4.2.1",
+        "A4.2.2"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 57,
@@ -588,7 +1236,19 @@
       "pages": "72–73",
       "title": "Aktiviti untuk jantung",
       "teacher_adapted_task": "Murid melakukan satu urutan berjalan dan bergerak aktif; guru memantau tanda keletihan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.2"
+      ],
+      "affective": [
+        "A4.2.3",
+        "A4.2.5"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 58,
@@ -597,7 +1257,20 @@
       "pages": "74–75",
       "title": "Regangan dinamik dan statik",
       "teacher_adapted_task": "Guru memodelkan regangan sendi utama secara perlahan; murid mengikut tanpa memaksa julat pergerakan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.3",
+        "K4.2.4"
+      ],
+      "affective": [
+        "A4.2.4",
+        "A4.2.6"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 59,
@@ -606,7 +1279,18 @@
       "pages": "76–77",
       "title": "Kekuatan dan daya tahan otot",
       "teacher_adapted_task": "Murid melakukan posisi sedia tekan tubi, separa cangkung dan ringkuk tubi separa secara berperingkat dengan pengawasan guru.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.5"
+      ],
+      "affective": [
+        "A4.2.5"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 60,
@@ -615,7 +1299,18 @@
       "pages": "78",
       "title": "Duduk ke berdiri",
       "teacher_adapted_task": "Murid berlatih beralih daripada posisi duduk ke berdiri tanpa sokongan jika berupaya.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.6"
+      ],
+      "affective": [
+        "A4.2.7"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 61,
@@ -624,7 +1319,19 @@
       "pages": "78",
       "title": "Baring ke duduk dan berdiri",
       "teacher_adapted_task": "Murid beralih daripada baring ke duduk dan berdiri dalam ruang beralas serta tanpa paksaan.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.6"
+      ],
+      "affective": [
+        "A4.2.8",
+        "A4.2.9"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 62,
@@ -633,7 +1340,18 @@
       "pages": "79–80",
       "title": "Mengukur tinggi dan berat",
       "teacher_adapted_task": "Guru membimbing penggunaan alat ukuran yang sesuai secara individu dan menjaga privasi murid.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.7"
+      ],
+      "affective": [
+        "A4.2.7"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 63,
@@ -642,7 +1360,19 @@
       "pages": "79–80",
       "title": "Merekod pertumbuhan diri",
       "teacher_adapted_task": "Murid merekod ukuran tinggi dan berat sendiri secara peribadi dengan bantuan guru.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.9",
+        "K4.2.8"
+      ],
+      "affective": [
+        "A4.2.8"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     },
     {
       "number": 64,
@@ -651,7 +1381,18 @@
       "pages": "80–81",
       "title": "Pentaksiran BMI 5–9T",
       "teacher_adapted_task": "Guru menjalankan ukuran dan rekod mengikut tatacara rasmi BMI 5–9T, menjaga privasi dan mengelakkan perbandingan tubuh murid.",
-      "verification": "TOC_BASED_CANDIDATE"
+      "verification": "DK_CODE_RANGE_CHECKED_TEXTBOOK_PAGE_AND_TASK_ALIGNMENT_PENDING",
+      "cognitive": [
+        "K4.2.10"
+      ],
+      "affective": [
+        "A4.2.4"
+      ],
+      "dk_pdf_pages": [
+        75,
+        76,
+        77
+      ]
     }
   ],
   "remaining": [
@@ -660,5 +1401,20 @@
     "Verify language, timing and detailed teacher/pupil instructions",
     "Validate all Word/PDF outputs and visual layout",
     "Keep existing SK RPH intact; no public menu until approved"
-  ]
+  ],
+  "curriculum_alignment": {
+    "status": "CANDIDATE_NOT_ACADEMIC_APPROVAL",
+    "dk_isbn": "978-967-420-807-3",
+    "pdf_to_printed_page_offset": 12,
+    "counts": {
+      "P": 49,
+      "K": 61,
+      "A": 57
+    },
+    "notes": [
+      "K/A code selection is a teacher-designed alignment to DK domains, not a prescribed one-to-one KPM pairing.",
+      "Add explicit teacher guidance and evidence for every chosen standard; do not assert mastery from participation alone.",
+      "Lessons 2, 13, 43 and 63 require targeted task expansion to cover flight, positive win/loss response and body-shape terminology; use neutral, private and non-stigmatizing instruction."
+    ]
+  }
 }
