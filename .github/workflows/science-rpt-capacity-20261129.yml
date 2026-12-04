@@ -1,0 +1,22 @@
+name: Science RPT proposed capacity structure QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/rpt_science_y2_y4_capacity_scenario_20261129.json'
+      - 'tools/audit_science_rpt_capacity_20261129.py'
+      - '.github/workflows/science-rpt-capacity-20261129.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capacity:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/audit_science_rpt_capacity_20261129.py
