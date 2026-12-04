@@ -96,6 +96,7 @@ import threading as _english_rph_threading
 from web.kp2027_moral_y1_rph_web import create_blueprint as create_kp2027_moral_rph, check_production as check_kp2027_moral_rph
 app.register_blueprint(create_kp2027_moral_rph())
 app.register_blueprint(create_kp2027_moral_rph(sjkc=True))
+app.register_blueprint(create_kp2027_moral_rph(pj_sjkc=True))
 from web.kp2027_arabic_y1_rph_web import create_blueprint as create_kp2027_arabic_rph, check_production as check_kp2027_arabic_rph
 app.register_blueprint(create_kp2027_arabic_rph())
 from web.kp2027_pi_y1_rph_web import create_blueprint as create_kp2027_pi_rph, check_production as check_kp2027_pi_rph
