@@ -1,0 +1,555 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Expanded from staging proposals only. Original BT/BA pages and complete DSKP statements not independently verified here; no publication, live mapping or print approval. Holds preserved.",
+  "held": [
+    {
+      "pdp": 112,
+      "source_blob": "ae2f861878c770f251b2089dab2cd75e7797af0a",
+      "reason": "Pengukuhan 107, audio dan PKJR"
+    },
+    {
+      "pdp": 113,
+      "source_blob": "ee8353dcf213fcd2bbe60bf80ce95800363e4415",
+      "reason": "Pengukuhan 111 belum disahkan"
+    },
+    {
+      "pdp": 116,
+      "source_blob": "6114d6a0b2ef041bb555bb120b3711abeebf5c5f",
+      "reason": "PKJR dan sumber penyuntingan"
+    },
+    {
+      "pdp": 121,
+      "source_blob": "b3d6a505124b7fb283ba6995c6a94e360d84d5bd",
+      "reason": "PKJR atau padanan SK/SP belum disahkan"
+    },
+    {
+      "pdp": 127,
+      "source_blob": "a4cb31c0513d68944371511d3f616206ac1fbe72",
+      "reason": "PKJR atau padanan SK/SP belum disahkan"
+    },
+    {
+      "pdp": 130,
+      "source_blob": "ba9163f538ec3d11ec45a0e5bb04bdf4568567b4",
+      "reason": "Pengayaan; padanan SK/SP penyuntingan dan ayat penyata belum disahkan"
+    },
+    {
+      "pdp": 131,
+      "source_blob": "303b7fdc00e920817de136ccac255ef165d44988",
+      "reason": "Pengukuhan; objektif kefahaman tidak sepadan jelas dengan SP persembahan"
+    }
+  ],
+  "records": [
+    {
+      "pdp": 114,
+      "source_blob": "b001b61c320819e6995d442913d02e9e831305cd",
+      "title": "Pokok Pembersih Udara",
+      "sp": "1.1.2 (iv)",
+      "volume": 2,
+      "page": "22–23",
+      "unit": "Unit 16: Alamku Sayang",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Memberikan empat respons sopan dan tepat terhadap permintaan.",
+      "activities": [
+        {
+          "title": "Dengar permintaan ibu Elis",
+          "steps": [
+            "Guru memperdengarkan dialog tentang kereta sorong dan pemindahan pokok.",
+            "Murid mengecam permintaan dan tindakan yang disebut dalam dialog.",
+            "Guru mengulang ujaran; murid memadankan permintaan dengan gambar tindakan."
+          ]
+        },
+        {
+          "title": "Lakonan respons",
+          "steps": [
+            "Guru memodelkan respons sopan terhadap permintaan menjaga halaman.",
+            "Murid berpasangan memberikan empat respons terhadap permintaan yang diberikan.",
+            "Murid menunjukkan tindakan melalui simulasi tanpa mengangkat barang berat."
+          ]
+        },
+        {
+          "title": "Pentaksiran respons",
+          "steps": [
+            "Guru menyebut empat permintaan dalam urutan berbeza.",
+            "Murid memberikan respons lisan secara individu.",
+            "Guru merekod ketepatan tindakan dan kesantunan respons."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad gambar tindakan dan rangka respons sopan.",
+      "extension": "Murid membina satu permintaan baharu mengenai penjagaan pokok dan respons pasangannya."
+    },
+    {
+      "pdp": 115,
+      "source_blob": "15afb818bb6e3d46dcf7979d4a7ac4d1122c1c81",
+      "title": "Sena Terselamat",
+      "sp": "2.3.2 (ii)",
+      "volume": 2,
+      "page": "24",
+      "unit": "Unit 16: Alamku Sayang",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Membaca cerita dengan sebutan betul dan melakonkan dua watak dengan intonasi sesuai.",
+      "activities": [
+        {
+          "title": "Baca cerita Sena",
+          "steps": [
+            "Guru membimbing bacaan kisah pokok Sena yang terancam.",
+            "Murid mengenal watak Sena, haiwan dan penebang daripada bahan.",
+            "Murid menandakan dialog dan sebab haiwan mahu melindungi pokok."
+          ]
+        },
+        {
+          "title": "Latihan bacaan berwatak",
+          "steps": [
+            "Guru memodelkan sebutan serta intonasi dua watak berdasarkan dialog.",
+            "Murid berpasangan membaca dialog mengikut peranan.",
+            "Murid bertukar watak dan berlatih perubahan intonasi."
+          ]
+        },
+        {
+          "title": "Persembahan cerita",
+          "steps": [
+            "Murid mempersembahkan dua watak kepada kumpulan kecil.",
+            "Murid menyatakan satu pengajaran berdasarkan cerita.",
+            "Guru menilai sebutan, intonasi dan kesesuaian persembahan."
+          ]
+        }
+      ],
+      "remedial": "Baca satu ujaran pendek secara gema dengan guru.",
+      "extension": "Murid menjelaskan sebab menggunakan intonasi tertentu bagi watak yang dilakonkan."
+    },
+    {
+      "pdp": 117,
+      "source_blob": "0c81e76d94c1976f630c1041718b7709e1062ca3",
+      "title": "Indahnya Alam",
+      "sp": "4.3.1 (i)",
+      "volume": 2,
+      "page": "26",
+      "unit": "Unit 16: Alamku Sayang",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Melengkapkan dan mempersembahkan dua rangkap pantun empat kerat dengan pembayang dan maksud yang sesuai.",
+      "activities": [
+        {
+          "title": "Kenali struktur pantun",
+          "steps": [
+            "Guru menunjukkan pantun bertema alam daripada bahan.",
+            "Murid membezakan dua baris pembayang dengan dua baris maksud.",
+            "Murid mengumpulkan kosa kata flora, fauna dan penjagaan alam."
+          ]
+        },
+        {
+          "title": "Cipta pantun berpandu",
+          "steps": [
+            "Guru menyediakan rangka dua rangkap pantun separa terkawal.",
+            "Murid memilih perkataan yang sesuai dengan maksud dan rima.",
+            "Murid melengkapkan dua rangkap serta menyemak empat baris setiap rangkap."
+          ]
+        },
+        {
+          "title": "Persembahan pantun",
+          "steps": [
+            "Murid melafazkan dua rangkap kepada pasangan.",
+            "Pasangan menyemak pembayang, maksud dan bentuk pantun.",
+            "Guru menilai hasil ciptaan dan persembahan serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Lengkapkan satu baris pantun daripada pilihan kata berpandu.",
+      "extension": "Murid melengkapkan rangkap tambahan tentang amalan menjaga alam."
+    },
+    {
+      "pdp": 118,
+      "source_blob": "b915c6e35aaf2a4cd49e5daf6da509e9cf67d0e4",
+      "title": "Sayangi Air Terjun Kita",
+      "sp": "5.2.2",
+      "volume": 2,
+      "page": "27",
+      "unit": "Unit 16: Alamku Sayang",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Mengenal pasti enam kata majmuk yang sah dan membina tiga ayat yang sesuai.",
+      "activities": [
+        {
+          "title": "Teliti kosa kata rekreasi",
+          "steps": [
+            "Guru membimbing bacaan kisah keluarga Hasan membersihkan kawasan air terjun.",
+            "Murid menandakan contoh kata majmuk seperti air terjun dan hujung minggu.",
+            "Guru membimbing murid membezakan kata majmuk daripada gabungan frasa biasa."
+          ]
+        },
+        {
+          "title": "Padankan dan bina ayat",
+          "steps": [
+            "Murid memadankan pasangan kata yang membentuk kata majmuk.",
+            "Murid memilih enam contoh yang tepat daripada bahan dan kad guru.",
+            "Murid membina tiga ayat bertema kebersihan kawasan rekreasi."
+          ]
+        },
+        {
+          "title": "Semak penggunaan kata",
+          "steps": [
+            "Murid membaca enam pilihan dan tiga ayat kepada pasangan.",
+            "Pasangan menyemak bentuk dan kesesuaian kata dalam ayat.",
+            "Guru menilai enam kata majmuk dan tiga ayat serta membetulkan kesalahan."
+          ]
+        }
+      ],
+      "remedial": "Padankan dua pasangan kata majmuk bergambar.",
+      "extension": "Murid membina dua ayat tambahan menggunakan kata majmuk lain yang telah disahkan."
+    },
+    {
+      "pdp": 119,
+      "source_blob": "51650c97f3d6a816d038ab8bca725b5f44c259a5",
+      "title": "Parkir di Hutan Lipur Bukit Wang, Jitra, Kedah",
+      "sp": "5.2.3",
+      "volume": 2,
+      "page": "28",
+      "unit": "Unit 16: Alamku Sayang",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Mengelaskan enam kata ganda dan membina empat ayat mengikut konteks.",
+      "activities": [
+        {
+          "title": "Kenali bentuk kata ganda",
+          "steps": [
+            "Guru membimbing bacaan bahan Hutan Lipur Bukit Wang.",
+            "Murid mengenal pasti contoh ikan-ikan, pepohon dan mandi-manda.",
+            "Guru menunjukkan perbezaan kata ganda penuh, separa dan berentak."
+          ]
+        },
+        {
+          "title": "Kelaskan dan gunakan",
+          "steps": [
+            "Murid mengelaskan enam contoh daripada bahan dan kad guru.",
+            "Guru membimbing pembinaan ayat berkaitan pengunjung yang menjaga kebersihan.",
+            "Murid menulis empat ayat menggunakan kata ganda yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak bentuk kata ganda",
+          "steps": [
+            "Murid membaca empat ayat dan menerangkan pilihan kata.",
+            "Pasangan menyemak enam pengelasan dan ejaan termasuk tanda sempang apabila perlu.",
+            "Guru menilai enam pengelasan serta empat ayat dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua contoh kata ganda dan kad kategori sebelum menambah jenis lain.",
+      "extension": "Murid membina ayat tambahan dengan kata ganda berlainan jenis."
+    },
+    {
+      "pdp": 120,
+      "source_blob": "9773a65f8ef6aeec9022bf3620553b82f77662c5",
+      "title": "Menjaga Alam",
+      "sp": "1.1.3 (i)",
+      "volume": 2,
+      "page": "29",
+      "unit": "Unit 17: Kebersihan Alam Tanggungjawab Bersama",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Menjawab tiga soalan bercapah secara lisan dengan alasan relevan berdasarkan bahan.",
+      "activities": [
+        {
+          "title": "Dengar perbualan penjagaan alam",
+          "steps": [
+            "Guru membacakan perbualan ayah dan Elis selepas nasihat Cikgu Fazli.",
+            "Murid mengenal pasti maklumat yang berkaitan dengan penjagaan alam.",
+            "Guru mengulang ujaran dan murid menyatakan kata kunci yang didengar."
+          ]
+        },
+        {
+          "title": "Tafsir soalan bercapah",
+          "steps": [
+            "Guru mengemukakan tiga soalan mengapa atau bagaimana berkaitan pencemaran dan sumber alam.",
+            "Murid berbincang tentang hubungan soalan dengan maklumat yang didengar.",
+            "Murid memberikan respons lisan dengan alasan yang munasabah."
+          ]
+        },
+        {
+          "title": "Pentaksiran tafsiran",
+          "steps": [
+            "Guru mengulang tiga soalan dalam urutan berbeza.",
+            "Murid menjawab secara individu dan menerangkan alasan.",
+            "Guru merekod ketepatan tiga tafsiran serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar situasi dan rangka jawapan kerana.",
+      "extension": "Murid membina satu soalan bercapah baharu dan menjawab berdasarkan perbualan."
+    },
+    {
+      "pdp": 122,
+      "source_blob": "9e9dd76d890e972d35f88257ffc3a6a1a7908782",
+      "title": "Amalan Bijak",
+      "sp": "3.2.1 (iv)",
+      "volume": 2,
+      "page": "31",
+      "unit": "Unit 17: Kebersihan Alam Tanggungjawab Bersama",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Menulis satu perenggan lima ayat mengikut urutan kegiatan kitar semula dalam bahan.",
+      "activities": [
+        {
+          "title": "Susun maklumat kitar semula",
+          "steps": [
+            "Guru membimbing bacaan pengalaman Elis dan ibu di pusat kitar semula.",
+            "Murid memadankan kad surat khabar, botol kaca dan tin dengan tong berdasarkan bahan.",
+            "Murid menyusun peristiwa perjalanan dan penggunaan beg mesra alam."
+          ]
+        },
+        {
+          "title": "Bina perenggan berurutan",
+          "steps": [
+            "Guru memodelkan satu ayat pembuka dan penggunaan penanda urutan.",
+            "Murid membina lima ayat berdasarkan peristiwa yang disusun.",
+            "Murid menggabungkan lima ayat menjadi satu perenggan."
+          ]
+        },
+        {
+          "title": "Semak urutan penulisan",
+          "steps": [
+            "Murid membaca perenggan kepada pasangan.",
+            "Pasangan menyemak urutan, lima ayat lengkap dan pengelasan bahan mengikut sumber.",
+            "Guru menilai perenggan serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad urutan dan rangka tiga ayat sebelum melengkapkan lima ayat.",
+      "extension": "Murid menulis satu ayat tambahan tentang amalan mengurangkan sisa yang sesuai."
+    },
+    {
+      "pdp": 123,
+      "source_blob": "1b4a0419dd01d7715abe527414f6b96a620448e8",
+      "title": "Sayangku pada Alam",
+      "sp": "4.3.1 (ii)",
+      "volume": 2,
+      "page": "32",
+      "unit": "Unit 17: Kebersihan Alam Tanggungjawab Bersama",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Melengkapkan empat baris sajak bertema alam dan mempersembahkannya dengan sebutan jelas.",
+      "activities": [
+        {
+          "title": "Terokai bahasa sajak",
+          "steps": [
+            "Guru membacakan sajak daripada bahan.",
+            "Murid mengenal pasti frasa berulang dan mesej menjaga alam.",
+            "Murid mengumpulkan kosa kata yang sesuai untuk rangka sajak."
+          ]
+        },
+        {
+          "title": "Cipta sajak berpandu",
+          "steps": [
+            "Guru memberikan rangka sajak pendek dengan empat ruang.",
+            "Murid memilih perkataan bermakna berkaitan amalan menjaga alam.",
+            "Murid melengkapkan empat baris dan berlatih membaca secara berpasangan."
+          ]
+        },
+        {
+          "title": "Persembahan sajak",
+          "steps": [
+            "Murid mempersembahkan sajak yang telah dilengkapkan.",
+            "Rakan menyemak kesesuaian empat pelengkapan dan kejelasan sebutan.",
+            "Guru menilai ciptaan dan persembahan serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Pilih kosa kata daripada bank kata bergambar untuk melengkapkan dua baris.",
+      "extension": "Murid menambah satu baris yang sesuai dengan mesej sajak ciptaannya."
+    },
+    {
+      "pdp": 124,
+      "source_blob": "92b32a38e541a2f69dd2bbd6bf75fd49cc0d1ab4",
+      "title": "Mural Penutup Botol",
+      "sp": "5.3.1 (i)",
+      "volume": 2,
+      "page": "33",
+      "unit": "Unit 17: Kebersihan Alam Tanggungjawab Bersama",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Membina empat ayat yang menepati empat pola FN+FN, FN+FK, FN+FA dan FN+FS.",
+      "activities": [
+        {
+          "title": "Kenali empat pola ayat",
+          "steps": [
+            "Guru membimbing bacaan kisah Cikgu Munirah dan mural penutup botol.",
+            "Murid mengenal subjek serta frasa nama, kerja, adjektif dan sendi nama pada contoh.",
+            "Guru memadankan contoh ayat dengan empat pola asas."
+          ]
+        },
+        {
+          "title": "Bina ayat bertema mural",
+          "steps": [
+            "Murid memadankan kad subjek dan predikat mengikut pola yang diberikan.",
+            "Murid membina satu ayat bagi setiap pola bertemakan mural.",
+            "Murid melabel empat ayat dengan pola yang sepadan."
+          ]
+        },
+        {
+          "title": "Semak pola ayat",
+          "steps": [
+            "Murid membaca empat ayat kepada pasangan.",
+            "Pasangan menyemak subjek, predikat dan label pola.",
+            "Guru menilai empat ayat dan membimbing pembetulan struktur."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad subjek dan dua pilihan predikat untuk membina ayat mudah.",
+      "extension": "Murid membina ayat tambahan bagi dua pola yang berbeza."
+    },
+    {
+      "pdp": 125,
+      "source_blob": "44fdef97195bbfee054b1151295910872a72944c",
+      "title": "Bilik Darjah Mesra Alam",
+      "sp": "5.3.1 (ii)",
+      "volume": 2,
+      "page": "34",
+      "unit": "Unit 17: Kebersihan Alam Tanggungjawab Bersama",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Menulis lima ayat penyata yang lengkap berdasarkan projek tanaman kelas.",
+      "activities": [
+        {
+          "title": "Kenali ayat penyata",
+          "steps": [
+            "Guru membimbing bacaan petikan Elis dan rakan menceriakan bilik darjah.",
+            "Murid mengenal pasti pernyataan fakta dalam cerita.",
+            "Guru membandingkan ayat penyata dengan ayat perintah daripada contoh."
+          ]
+        },
+        {
+          "title": "Tulis ayat tentang kelas",
+          "steps": [
+            "Guru menunjukkan gambar tumbuhan dan bahan kitar semula.",
+            "Murid membina lima ayat penyata berdasarkan maklumat bahan.",
+            "Murid menyemak kelengkapan ayat dan meletakkan noktah."
+          ]
+        },
+        {
+          "title": "Semak pernyataan fakta",
+          "steps": [
+            "Murid membaca lima ayat kepada pasangan.",
+            "Pasangan memeriksa sama ada ayat menyatakan fakta atau keadaan, bukan arahan.",
+            "Guru menilai lima ayat dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Lengkapkan rangka subjek dan predikat berdasarkan dua gambar.",
+      "extension": "Murid membina dua ayat penyata tambahan tentang kelas mesra alam."
+    },
+    {
+      "pdp": 126,
+      "source_blob": "2e2c627fb9ef9791c3d1989a9c9aee8b6f8849ed",
+      "title": "Jimatkan Petrol",
+      "sp": "1.1.3 (ii)",
+      "volume": 2,
+      "page": "35",
+      "unit": "Unit 18: Mesrai Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Memberikan tiga respons lisan yang menepati maksud pesanan serta alasan munasabah.",
+      "activities": [
+        {
+          "title": "Dengar pesanan ayah",
+          "steps": [
+            "Guru memperdengarkan perbualan ayah Elis tentang barang berlebihan dalam kereta.",
+            "Murid mengecam tindakan yang diminta dan sebab yang disebut.",
+            "Guru mengulang pesanan dan murid menyatakan maksudnya."
+          ]
+        },
+        {
+          "title": "Tafsir dan sampaikan pesanan",
+          "steps": [
+            "Guru memodelkan cara menyampaikan pesanan kepada abang Elis.",
+            "Murid berpasangan menjalankan lakonan penyampaian pesanan.",
+            "Murid memberikan tiga respons, termasuk alasan yang berkaitan dengan penggunaan petrol."
+          ]
+        },
+        {
+          "title": "Semak kefahaman lisan",
+          "steps": [
+            "Guru mengemukakan tiga soalan tentang maksud pesanan.",
+            "Murid menjawab dengan alasan berdasarkan perbualan.",
+            "Guru merekod ketepatan tiga respons dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar barang dan rangka pesanan untuk membantu murid menyatakan maksud.",
+      "extension": "Murid membina pesanan penjimatan sumber lain dan menerangkan alasannya."
+    },
+    {
+      "pdp": 128,
+      "source_blob": "cc314203da9bae5063c25e57ba2d4d79423fd713",
+      "title": "Amalan Hijau dalam Kehidupan",
+      "sp": "3.2.2 (i), (ii)",
+      "volume": 2,
+      "page": "37",
+      "unit": "Unit 18: Mesrai Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Menulis dua jawapan fakta dan dua jawapan beralasan berdasarkan petikan.",
+      "activities": [
+        {
+          "title": "Baca petikan amalan hijau",
+          "steps": [
+            "Guru membimbing bacaan petikan keluarga Elis tentang amalan hijau.",
+            "Murid menggariskan maklumat jelas berkaitan air, elektrik dan peralatan.",
+            "Murid membezakan soalan bertumpu daripada soalan bercapah."
+          ]
+        },
+        {
+          "title": "Bina empat jawapan",
+          "steps": [
+            "Guru memodelkan satu jawapan fakta dan satu jawapan yang menyertakan sebab.",
+            "Murid menulis dua jawapan fakta berdasarkan maklumat petikan.",
+            "Murid menulis dua jawapan beralasan yang sesuai dengan soalan."
+          ]
+        },
+        {
+          "title": "Semak jawapan pemahaman",
+          "steps": [
+            "Murid memadankan empat jawapan dengan kehendak soalan.",
+            "Pasangan menyemak bukti fakta dan kemunasabahan alasan.",
+            "Guru menilai empat jawapan serta membimbing pembetulan ayat."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kata kunci yang ditandakan dan rangka jawapan kerana.",
+      "extension": "Murid membina satu soalan bercapah baharu berdasarkan petikan dan menulis jawapannya."
+    },
+    {
+      "pdp": 129,
+      "source_blob": "97aec65992519fd7b0d280b849d49d90a1093dea",
+      "title": "Jimatkan Elektrik",
+      "sp": "5.3.1 (iii)",
+      "volume": 2,
+      "page": "38",
+      "unit": "Unit 18: Mesrai Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Membina empat ayat tanya dengan kata tanya dan tanda baca yang tepat.",
+      "activities": [
+        {
+          "title": "Kenali kata tanya",
+          "steps": [
+            "Guru membimbing bacaan kisah peti sejuk yang menasihati pengguna.",
+            "Murid mengenal pasti fungsi mengapa, bagaimana, bila dan berapa.",
+            "Murid memadankan kata tanya dengan jenis maklumat yang diperlukan."
+          ]
+        },
+        {
+          "title": "Bina ayat tanya",
+          "steps": [
+            "Guru memaparkan empat situasi penggunaan peti sejuk berdasarkan bahan.",
+            "Murid menulis empat ayat tanya dengan kata tanya yang sesuai.",
+            "Murid membubuh tanda soal dan bertukar soalan dengan pasangan."
+          ]
+        },
+        {
+          "title": "Semak soalan dan jawapan",
+          "steps": [
+            "Murid menjawab soalan pasangan secara lisan.",
+            "Pasangan menyemak sama ada kata tanya sesuai dengan maklumat yang dicari.",
+            "Guru menilai empat ayat tanya termasuk struktur dan tanda baca."
+          ]
+        }
+      ],
+      "remedial": "Padankan kata tanya dengan kad jawapan sebelum membina ayat.",
+      "extension": "Murid membina dua soalan tambahan tentang penjimatan elektrik di rumah."
+    }
+  ]
+}
