@@ -8,6 +8,9 @@ import os
 import re
 import time
 from collections import Counter
+from pathlib import Path
+from hashlib import sha1
+import unicodedata
 from web.authoritative_http_source import AuthoritativeHttpCurriculumSource
 
 REFERENCE = {2:164, 3:165, 4:165, 5:166, 6:165}
@@ -26,7 +29,42 @@ def token(item):
         raise ValueError("Missing source token")
     return value
 
-def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1):
+def reference_identities():
+    path=Path(__file__).resolve().parents[1]/"audits/bm_kssr_y2_reference_identities_20261204.json"
+    raw=path.read_bytes()
+    if sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()!="5f762753026f9b12ef8e27f88cabb6fd508f0057":
+        raise ValueError("Unverified reference")
+    data=json.loads(raw)
+    if data["status"]!="DRAFT_REFERENCE_NOT_RELEASE":raise ValueError("Unexpected reference status")
+    rows={r["pdp"]:r for r in data["records"]}
+    if set(rows)!=set(range(1,165)):raise ValueError("Incomplete reference")
+    return rows
+
+def normalized(value):
+    return " ".join(re.findall(r"\w+",unicodedata.normalize("NFKC",str(value or "")).casefold()))
+
+def labels(item,keys):
+    return {normalized(item.get(k)) for k in keys if isinstance(item.get(k),str) and item[k].strip()}
+
+def identity_status(ref,theme,unit,topic,row):
+    # Compare only public curriculum metadata, never source tokens or account data.
+    title=labels(row,("title","tajuk","topic_title","lesson_title"))
+    label=str(row.get("label") or "")
+    label=re.sub(r"^PdP\s+0*\d+\s*[:.·–—-]?\s*","",label,flags=re.I)
+    if label:title.add(normalized(label))
+    topic_titles=labels(topic,("label","title","name","tajuk"))
+    # Topic title is a fallback only where lesson title is not provided.
+    if not title or title=={""}:title=topic_titles
+    theme_names=labels(theme,("label","name","title","theme","tema"))
+    unit_names=labels(unit,("label","name","title","unit"))
+    t=normalized(ref["title"]);th=normalized(ref["theme"]);u=normalized(ref["unit"])
+    unit_variants={u,normalized("Unit "+str(ref["unit_no"])+" "+ref["unit"]),normalized("U"+str(ref["unit_no"])+" "+ref["unit"])}
+    theme_variants={th,normalized("Tema "+str((ref["unit_no"]-1)//3+1)+" "+ref["theme"])}
+    # Exact normalized labels; no fuzzy matches or assumptions of equivalence.
+    flags={"title":t in title,"theme":bool(theme_variants&theme_names),"unit":bool(unit_variants&unit_names)}
+    return "MATCH_METADATA" if all(flags.values()) else "REVIEW_REQUIRED",flags
+
+def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1,reference=None):
     start=time.monotonic()
     calls=0
     def read(method,*args):
@@ -40,6 +78,7 @@ def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1):
     units=topics=0
     seen={}
     numbers=Counter()
+    identity_rows=[]
     unnumbered=missing_skill=duplicate_tokens=empty_topics=0
     for theme in themes:
         t=token(theme)
@@ -59,7 +98,13 @@ def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1):
                     seen[k]=(t,u,p)
                     n=number(row)
                     if n is None:unnumbered+=1
-                    else:numbers[n]+=1
+                    else:
+                        numbers[n]+=1
+                        if reference is not None:
+                            if n in reference:
+                                status,flags=identity_status(reference[n],theme,unit,topic,row)
+                                identity_rows.append({'pdp':n,'status':status,'fields':flags})
+                            else:identity_rows.append({'pdp':n,'status':'OUTSIDE_REFERENCE'})
                     if not any(str(row.get(field) or "").strip() for field in ("skill_focus","skill","kemahiran")):
                         missing_skill+=1
     expected=set(range(1,REFERENCE[year]+1))
@@ -71,6 +116,8 @@ def inspect_year(source,year,*,max_calls=240,max_seconds=150,pace=0.1):
             "reference_rpt_count":REFERENCE[year],
             "missing_reference_numbers":sorted(expected-set(numbers)),
             "numbers_outside_reference":sorted(set(numbers)-expected),
+            "identity_comparison":identity_rows if reference is not None else None,
+            "identity_matches":sum(x["status"]=="MATCH_METADATA" for x in identity_rows) if reference is not None else None,
             "download_verified":False}
 
 def main():
@@ -82,7 +129,7 @@ def main():
     if years not in {str(y) for y in REFERENCE}:
         raise ValueError("Explicit single audit year required")
     for year in (int(years),):
-        try:result.append(inspect_year(source,year))
+        try:result.append(inspect_year(source,year,reference=reference_identities() if year==2 else None))
         except Exception as exc:
             result.append({"year":year,"failed":True,"error_type":type(exc).__name__})
     print("BM_KSSR_LIVE_CATALOGUE "+json.dumps({"audit":"BM_KSSR_live_catalogue","years":result,
