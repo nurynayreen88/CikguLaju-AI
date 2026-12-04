@@ -412,3 +412,23 @@ def check_production():
         log.warning("KP2027_ENGLISH_SJK_REAL_QA_FAILED reason=%s",safe[:240])
     except Exception as exc:
         log.warning("KP2027_ENGLISH_SJK_REAL_QA_FAILED type=%s",type(exc).__name__)
+
+
+FLAG = "CIKGULAJU_KP2027_ENGLISH_SJK_Y1_ENABLED"
+RPT_FLAG = "CIKGULAJU_KP2027_ENGLISH_SJK_Y1_RPT_ENABLED"
+CODE = "english_sjk"
+FILENAME = "CIKGULAJU_RPT_KP2027_ENGLISH_SJK_YEAR1"
+
+def render_pair(number, fields, config, converter=None):
+    from web import rpt_word_master_remote
+    raw,rows=source.load_private(config["supabase_url"],config["supabase_key"])
+    word,expected=rph_word(raw,rows,number,fields)
+    pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
+    return word,verify_rph(pdf,expected)
+
+def render_rpt(config, identity=None, converter=None):
+    from web import rpt_word_master_remote
+    raw,rows=source.load_private(config["supabase_url"],config["supabase_key"])
+    word=rpt_word(raw,rows,identity)
+    pdf=(converter or rpt_word_master_remote.convert)(word,rpt_source.EXPECTED_PAGES,timeout=45)
+    return word,verify_rpt(pdf,word)
