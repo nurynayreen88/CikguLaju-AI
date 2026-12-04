@@ -1,0 +1,25 @@
+name: KP2027 English V2 private delivery checks
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/kp2027_english_y1_v2_private.py'
+      - 'web/kp2027_english_y1_rph_web.py'
+      - 'tests/test_kp2027_english_y1_v2_private.py'
+      - 'web_v1_static_preview/index.html'
+      - '.github/workflows/kp2027-english-v2-private-checks.yml'
+  push:
+    branches: [staging/kp2027-english-v2-private-release-20261204]
+permissions:
+  contents: read
+jobs:
+  isolated-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install flask==3.1.3 python-docx pymupdf
+      - run: python -m py_compile web/kp2027_english_y1_v2_private.py web/kp2027_english_y1_rph_web.py tools/run_web_production.py
+      - run: python -m unittest discover -s tests -p test_kp2027_english_y1_v2_private.py -v
