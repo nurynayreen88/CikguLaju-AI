@@ -1,0 +1,292 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "unit": 3,
+  "unit_label": "Wang",
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "dk_pdf_pages": [
+      79,
+      82,
+      89,
+      92
+    ]
+  },
+  "records": [
+    {
+      "unit": 3,
+      "printed_page": 57,
+      "pdf_page": 68,
+      "title": "Wang di persekitaran",
+      "standards": [
+        {
+          "code": "3.1.1",
+          "text": "Mengenal wang kertas dan duit syiling.",
+          "dk_pdf_page": 79
+        }
+      ],
+      "textbook_visual_evidence": "Jualan pokok sempena Hari Bumi dengan label harga RM1 dan RM5.",
+      "teacher_adapted_task": "Murid memerhatikan label harga dan memilih wang contoh yang sepadan, kemudian menyebut nilai yang dikenali.",
+      "criterion": "Murid mengenal dua nilai wang kertas.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 58,
+      "pdf_page": 69,
+      "title": "Wang kertas RM1 dan RM5",
+      "standards": [
+        {
+          "code": "3.1.1",
+          "text": "Mengenal wang kertas dan duit syiling.",
+          "dk_pdf_page": 79
+        }
+      ],
+      "textbook_visual_evidence": "Wang kertas biru RM1 dan hijau RM5, muka depan dan belakang.",
+      "teacher_adapted_task": "Guru menunjukkan wang contoh bersaiz sebenar. Murid mengasingkan RM1 dan RM5 mengikut warna dan nilai, kemudian menyebut nilainya.",
+      "criterion": "Empat daripada lima pengecaman tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 59,
+      "pdf_page": 70,
+      "title": "RM10 dan duit syiling",
+      "standards": [
+        {
+          "code": "3.1.1",
+          "text": "Mengenal wang kertas dan duit syiling.",
+          "dk_pdf_page": 79
+        }
+      ],
+      "textbook_visual_evidence": "Wang kertas merah RM10; duit syiling 5,10,20,50 sen.",
+      "teacher_adapted_task": "Murid menyusun wang contoh mengikut jenis dan memadankan warna serta nilai dengan kad label.",
+      "criterion": "Sekurang-kurangnya lima daripada enam padanan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 60,
+      "pdf_page": 71,
+      "title": "Membilang nilai wang kertas",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Gabungan tiga RM1 dan gabungan RM5 dengan RM1.",
+      "teacher_adapted_task": "Murid membilang beberapa gabungan RM1 dan RM5 hingga RM10, menyebut jumlah dalam ringgit dan menulis simbol RM.",
+      "criterion": "Empat daripada lima jumlah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 61,
+      "pdf_page": 72,
+      "title": "Membilang nilai duit syiling",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Gabungan 10, 50, 5 dan 20 sen; sebut dan tulis jumlah.",
+      "teacher_adapted_task": "Murid membilang set duit syiling contoh hingga 100 sen bermula dengan nilai terbesar, menyebut serta menulis jumlah dalam sen.",
+      "criterion": "Empat daripada lima jumlah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 62,
+      "pdf_page": 73,
+      "title": "Menyusun nilai wang",
+      "standards": [
+        {
+          "code": "3.2.3",
+          "text": "Membandingkan nilai wang melibatkan: (i) wang kertas dengan wang kertas; dan (ii) duit syiling dengan duit syiling.",
+          "dk_pdf_page": 92
+        }
+      ],
+      "textbook_visual_evidence": "Susunan menaik duit syiling dan menurun wang kertas; perbandingan pengenalan wang kertas dengan syiling.",
+      "teacher_adapted_task": "Murid menyusun syiling 5,10,20,50 sen secara menaik dan wang kertas RM1,RM5,RM10 secara menurun. Perbandingan dinilai dalam jenis wang yang sama.",
+      "criterion": "Kedua-dua susunan tepat; murid menyebut satu hubungan nilai.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 63,
+      "pdf_page": 74,
+      "title": "Gabungan duit syiling bernilai RM1",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Beberapa kumpulan syiling berjumlah 100 sen dan sekeping RM1.",
+      "teacher_adapted_task": "Murid membentuk beberapa set syiling berjumlah 100 sen menggunakan wang contoh, membilang dan menerangkan hubungan RM1 dengan 100 sen sebagai pengenalan.",
+      "criterion": "Tiga gabungan syiling berjumlah tepat 100 sen.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 64,
+      "pdf_page": 75,
+      "title": "Gabungan wang kertas",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Jualan tanaman dan penyiram berharga RM5 dan RM8; gabungan wang kertas.",
+      "teacher_adapted_task": "Murid memilih wang kertas contoh untuk memenuhi label harga RM4, RM7 dan RM9 serta membilang jumlah setiap set.",
+      "criterion": "Tiga jumlah wang kertas tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 65,
+      "pdf_page": 76,
+      "title": "Gabungan duit syiling",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Barang berharga 35,50,70 sen dengan syiling lengkap atau ruang kosong.",
+      "teacher_adapted_task": "Murid melengkapkan set syiling bagi harga simulasi 30,45,75 sen menggunakan nilai yang dibenarkan.",
+      "criterion": "Tiga gabungan bernilai tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 66,
+      "pdf_page": 77,
+      "title": "Pelbagai gabungan nilai yang sama",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Latihan beberapa gabungan RM6 dan 25 sen.",
+      "teacher_adapted_task": "Murid menunjukkan dua gabungan wang kertas RM7 dan tiga gabungan syiling 30 sen. Rekod jumlah tanpa mencampurkan jenis wang.",
+      "criterion": "Sekurang-kurangnya empat daripada lima gabungan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 67,
+      "pdf_page": 78,
+      "title": "Menukar wang kertas",
+      "standards": [
+        {
+          "code": "3.2.2",
+          "text": "Menukar: (i) wang kertas hingga RM10; dan (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 89
+        }
+      ],
+      "textbook_visual_evidence": "RM5 ditukar kepada lima RM1; RM10 kepada RM5 dan RM1.",
+      "teacher_adapted_task": "Murid bermain kaunter pertukaran menggunakan wang contoh RM1,RM5,RM10, membilang sebelum dan selepas pertukaran.",
+      "criterion": "Tiga pertukaran mengekalkan nilai asal.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 68,
+      "pdf_page": 79,
+      "title": "Menukar duit syiling",
+      "standards": [
+        {
+          "code": "3.2.2",
+          "text": "Menukar: (i) wang kertas hingga RM10; dan (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 89
+        }
+      ],
+      "textbook_visual_evidence": "20 sen kepada empat 5 sen; 50 sen kepada syiling lebih kecil.",
+      "teacher_adapted_task": "Murid menukar syiling 20 dan 50 sen kepada gabungan syiling lain, membuktikan kedua-dua jumlah sama.",
+      "criterion": "Tiga daripada empat pertukaran tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 69,
+      "pdf_page": 80,
+      "title": "Membandingkan nilai wang",
+      "standards": [
+        {
+          "code": "3.2.3",
+          "text": "Membandingkan nilai wang melibatkan: (i) wang kertas dengan wang kertas; dan (ii) duit syiling dengan duit syiling.",
+          "dk_pdf_page": 92
+        }
+      ],
+      "textbook_visual_evidence": "RM10 berbanding RM3; 40 sen berbanding 60 sen.",
+      "teacher_adapted_task": "Murid membilang dua set wang kertas dan dua set syiling secara berasingan, memilih frasa lebih daripada atau kurang daripada.",
+      "criterion": "Empat daripada lima perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 70,
+      "pdf_page": 81,
+      "title": "Nilai yang sama dan perbandingan harga",
+      "standards": [
+        {
+          "code": "3.2.3",
+          "text": "Membandingkan nilai wang melibatkan: (i) wang kertas dengan wang kertas; dan (ii) duit syiling dengan duit syiling.",
+          "dk_pdf_page": 92
+        }
+      ],
+      "textbook_visual_evidence": "Dua kumpulan syiling 30 sen; dua harga baja RM10 dan RM7.",
+      "teacher_adapted_task": "Murid membina dua gabungan syiling dengan nilai sama, kemudian membanding dua harga dalam ringgit.",
+      "criterion": "Tiga daripada empat perbandingan tepat termasuk satu sama nilai.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 71,
+      "pdf_page": 82,
+      "title": "Perbandingan harga dan pilihan simpanan",
+      "standards": [
+        {
+          "code": "3.2.3",
+          "text": "Membandingkan nilai wang melibatkan: (i) wang kertas dengan wang kertas; dan (ii) duit syiling dengan duit syiling.",
+          "dk_pdf_page": 92
+        }
+      ],
+      "textbook_visual_evidence": "Hiasan 50 dan 100 sen; situasi wang saku 80 sen.",
+      "teacher_adapted_task": "Murid membanding dua harga dalam sen, kemudian menerangkan pilihan membahagi wang saku simulasi kepada simpanan dan perbelanjaan tanpa melebihi jumlah.",
+      "criterion": "Dua perbandingan tepat dan satu cadangan pembahagian yang jumlahnya betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 3,
+      "printed_page": 72,
+      "pdf_page": 83,
+      "title": "Pengukuhan nilai duit syiling",
+      "standards": [
+        {
+          "code": "3.2.1",
+          "text": "Menentukan nilai: (i) wang kertas hingga RM10, (ii) duit syiling hingga RM1.",
+          "dk_pdf_page": 82
+        }
+      ],
+      "textbook_visual_evidence": "Teka-teki grid syiling dengan petunjuk jumlah baris dan lajur.",
+      "teacher_adapted_task": "Murid menggunakan grid ciptaan guru dengan jumlah hingga 100 sen, memilih syiling bagi ruang kosong dan menyemak setiap jumlah.",
+      "criterion": "Sekurang-kurangnya tiga daripada empat petunjuk jumlah dipenuhi.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "All 16 printed pages 57–72 (PDF 68–83) visually inspected; exact DK standard text extracted from source. Teacher adaptations respect separate note/coin limits and comparison categories. Not final lesson allocation."
+}
