@@ -1,0 +1,4087 @@
+{
+  "status": "DRAFT_CALENDAR_ALIGNMENT",
+  "common_sequence": "A 178",
+  "notes": "Existing A/B calendar slots used in ordinal sequence only; no school dates invented. B has three fewer 60-minute slots; 176–178 require explicit verified scheduling before a common 178-PdP RPT can be final. Do not change original RPT or hide missing slots.",
+  "counts": {
+    "A": 178,
+    "B": 175
+  },
+  "rows": [
+    {
+      "pdp": 1,
+      "theme": "Kekeluargaan",
+      "skill": "Mendengar",
+      "title": "Bunyi di Rumah",
+      "sk_code": "1.1",
+      "sp_code": "1.1.1",
+      "calendar_a": {
+        "slot": 1,
+        "start": "2027-01-31",
+        "end": "2027-02-04",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 1,
+        "start": "2027-02-01",
+        "end": "2027-02-05",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 2,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Tiru Bunyi di Rumah",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 2,
+        "start": "2027-01-31",
+        "end": "2027-02-04",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 2,
+        "start": "2027-02-01",
+        "end": "2027-02-05",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 3,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Simbol dan Abjad di Rumah",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 3,
+        "start": "2027-01-31",
+        "end": "2027-02-04",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 3,
+        "start": "2027-02-01",
+        "end": "2027-02-05",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 4,
+      "theme": "Kekeluargaan",
+      "skill": "Menulis",
+      "title": "Corak Hiasan Bingkai Keluarga",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 4,
+        "start": "2027-01-31",
+        "end": "2027-02-04",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 4,
+        "start": "2027-02-01",
+        "end": "2027-02-05",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 5,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Suku Kata Nama Keluarga",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 5,
+        "start": "2027-01-31",
+        "end": "2027-02-04",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 5,
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 6,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Sebut Abjad dan Suku Kata Keluarga",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 6,
+        "start": "2027-01-31",
+        "end": "2027-02-04",
+        "week": "M05",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 6,
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 7,
+      "theme": "Kekeluargaan",
+      "skill": "Mendengar",
+      "title": "Teka Bunyi Kegiatan Keluarga",
+      "sk_code": "1.1",
+      "sp_code": "1.1.1",
+      "calendar_a": {
+        "slot": 7,
+        "start": "2027-02-14",
+        "end": "2027-02-18",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 7,
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 8,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Permainan Bunyi Keluarga",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 8,
+        "start": "2027-02-14",
+        "end": "2027-02-18",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 8,
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 9,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Kenal Abjad dan Simbol Barang Keluarga",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 9,
+        "start": "2027-02-14",
+        "end": "2027-02-18",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 9,
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 10,
+      "theme": "Kekeluargaan",
+      "skill": "Menulis",
+      "title": "Lakaran Corak Alas Meja",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 10,
+        "start": "2027-02-14",
+        "end": "2027-02-18",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 10,
+        "start": "2027-02-15",
+        "end": "2027-02-19",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 11,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Perkataan di Rumah",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 11,
+        "start": "2027-02-14",
+        "end": "2027-02-18",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 11,
+        "start": "2027-02-22",
+        "end": "2027-02-26",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 12,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Nyanyi dan Sebut Suku Kata Barang Rumah",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 12,
+        "start": "2027-02-14",
+        "end": "2027-02-18",
+        "week": "M07",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 12,
+        "start": "2027-02-22",
+        "end": "2027-02-26",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 13,
+      "theme": "Kekeluargaan",
+      "skill": "Mendengar",
+      "title": "Dengar Bunyi Abjad dan Suku Kata di Rumah",
+      "sk_code": "1.1",
+      "sp_code": "1.1.2",
+      "calendar_a": {
+        "slot": 13,
+        "start": "2027-02-21",
+        "end": "2027-02-25",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 13,
+        "start": "2027-02-22",
+        "end": "2027-02-26",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 14,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Sebut Suku Kata Barang Keluarga",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 14,
+        "start": "2027-02-21",
+        "end": "2027-02-25",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 14,
+        "start": "2027-02-22",
+        "end": "2027-02-26",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 15,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Perkataan Main Bersama",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 15,
+        "start": "2027-02-21",
+        "end": "2027-02-25",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 15,
+        "start": "2027-02-22",
+        "end": "2027-02-26",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 16,
+      "theme": "Kekeluargaan",
+      "skill": "Menulis",
+      "title": "Bentuk Abjad pada Kad Keluarga",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 16,
+        "start": "2027-02-21",
+        "end": "2027-02-25",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 16,
+        "start": "2027-03-01",
+        "end": "2027-03-05",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 17,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Ayat tentang Keluarga",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 17,
+        "start": "2027-02-21",
+        "end": "2027-02-25",
+        "week": "M08",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 17,
+        "start": "2027-03-01",
+        "end": "2027-03-05",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 18,
+      "theme": "Kekeluargaan",
+      "skill": "Mendengar",
+      "title": "Dengar Bunyi Suku Kata Barang Rumah",
+      "sk_code": "1.1",
+      "sp_code": "1.1.2",
+      "calendar_a": {
+        "slot": 18,
+        "start": "2027-02-28",
+        "end": "2027-03-04",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 18,
+        "start": "2027-03-01",
+        "end": "2027-03-05",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 19,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Sebut Abjad dan Suku Kata Aktiviti Rumah",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 19,
+        "start": "2027-02-28",
+        "end": "2027-03-04",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 19,
+        "start": "2027-03-01",
+        "end": "2027-03-05",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 20,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Perkataan Makanan Keluarga",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 20,
+        "start": "2027-02-28",
+        "end": "2027-03-04",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 20,
+        "start": "2027-03-01",
+        "end": "2027-03-05",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 21,
+      "theme": "Kekeluargaan",
+      "skill": "Menulis",
+      "title": "Tekap Abjad pada Label Barang",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 21,
+        "start": "2027-02-28",
+        "end": "2027-03-04",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 21,
+        "start": "2027-03-01",
+        "end": "2027-03-05",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 22,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Ayat Makan Bersama",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 22,
+        "start": "2027-02-28",
+        "end": "2027-03-04",
+        "week": "M09",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 22,
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 23,
+      "theme": "Kekeluargaan",
+      "skill": "Mendengar",
+      "title": "Dengar Ujaran di Rumah",
+      "sk_code": "1.1",
+      "sp_code": "1.1.3",
+      "calendar_a": {
+        "slot": 23,
+        "start": "2027-03-14",
+        "end": "2027-03-18",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 23,
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 24,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Sebut Ujaran Keluarga",
+      "sk_code": "2.1",
+      "sp_code": "2.1.3",
+      "calendar_a": {
+        "slot": 24,
+        "start": "2027-03-14",
+        "end": "2027-03-18",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 24,
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 25,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Ayat Aktiviti Bersama",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 25,
+        "start": "2027-03-14",
+        "end": "2027-03-18",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 25,
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 26,
+      "theme": "Kekeluargaan",
+      "skill": "Menulis",
+      "title": "Salin Perkataan dan Ayat Keluarga",
+      "sk_code": "4.1",
+      "sp_code": "4.1.3",
+      "calendar_a": {
+        "slot": 26,
+        "start": "2027-03-14",
+        "end": "2027-03-18",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 26,
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 27,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Dialog Keluarga dengan Intonasi",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 27,
+        "start": "2027-03-14",
+        "end": "2027-03-18",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 27,
+        "start": "2027-03-15",
+        "end": "2027-03-19",
+        "week": "M10",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 28,
+      "theme": "Kekeluargaan",
+      "skill": "Mendengar",
+      "title": "Dengar dan Beri Respons Sopan di Rumah",
+      "sk_code": "1.2",
+      "sp_code": "1.2.1",
+      "calendar_a": {
+        "slot": 28,
+        "start": "2027-03-21",
+        "end": "2027-03-25",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 28,
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 29,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Ujaran Sopan di Rumah dan Sekolah",
+      "sk_code": "2.2",
+      "sp_code": "2.2.1",
+      "calendar_a": {
+        "slot": 29,
+        "start": "2027-03-21",
+        "end": "2027-03-25",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 29,
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 30,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Dialog Meminta Izin",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 30,
+        "start": "2027-03-21",
+        "end": "2027-03-25",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 30,
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 31,
+      "theme": "Kekeluargaan",
+      "skill": "Menulis",
+      "title": "Bina Suku Kata, Perkataan dan Frasa Keluarga",
+      "sk_code": "4.2",
+      "sp_code": "4.2.1",
+      "calendar_a": {
+        "slot": 31,
+        "start": "2027-03-21",
+        "end": "2027-03-25",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 31,
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 32,
+      "theme": "Kekeluargaan",
+      "skill": "Membaca",
+      "title": "Baca Maklumat Kegiatan Keluarga",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 32,
+        "start": "2027-03-21",
+        "end": "2027-03-25",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 32,
+        "start": "2027-03-22",
+        "end": "2027-03-26",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 33,
+      "theme": "Kekeluargaan",
+      "skill": "Bertutur",
+      "title": "Ujaran Sopan kepada Ahli Keluarga",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 33,
+        "start": "2027-03-21",
+        "end": "2027-03-25",
+        "week": "M11",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 33,
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 34,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "title": "Jiran membantu",
+      "sk_code": "1.2",
+      "sp_code": "1.2.1",
+      "calendar_a": {
+        "slot": 34,
+        "start": "2027-03-28",
+        "end": "2027-04-01",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 34,
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 35,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Salam di rumah dan sekolah",
+      "sk_code": "2.2",
+      "sp_code": "2.2.1",
+      "calendar_a": {
+        "slot": 35,
+        "start": "2027-03-28",
+        "end": "2027-04-01",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 35,
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 36,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Di perpustakaan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 36,
+        "start": "2027-03-28",
+        "end": "2027-04-01",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 36,
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 37,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "title": "Barang komuniti",
+      "sk_code": "4.2",
+      "sp_code": "4.2.1",
+      "calendar_a": {
+        "slot": 37,
+        "start": "2027-03-28",
+        "end": "2027-04-01",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 37,
+        "start": "2027-03-29",
+        "end": "2027-04-02",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 38,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Gotong-royong",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 38,
+        "start": "2027-03-28",
+        "end": "2027-04-01",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 38,
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 39,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Berbual dengan jiran",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 39,
+        "start": "2027-03-28",
+        "end": "2027-04-01",
+        "week": "M12",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 39,
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 40,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "title": "Ucapan kepada jiran",
+      "sk_code": "1.2",
+      "sp_code": "1.2.2",
+      "calendar_a": {
+        "slot": 40,
+        "start": "2027-04-04",
+        "end": "2027-04-08",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 40,
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 41,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Di pusat komuniti",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 41,
+        "start": "2027-04-04",
+        "end": "2027-04-08",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 41,
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 42,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Perpustakaan komuniti",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 42,
+        "start": "2027-04-04",
+        "end": "2027-04-08",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 42,
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 43,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "title": "Menolong rakan",
+      "sk_code": "4.2",
+      "sp_code": "4.2.2",
+      "calendar_a": {
+        "slot": 43,
+        "start": "2027-04-04",
+        "end": "2027-04-08",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 43,
+        "start": "2027-04-05",
+        "end": "2027-04-09",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 44,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Nota jiran",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 44,
+        "start": "2027-04-04",
+        "end": "2027-04-08",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 44,
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 45,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Keluarga saya dan jiran",
+      "sk_code": "2.3",
+      "sp_code": "2.3.1",
+      "calendar_a": {
+        "slot": 45,
+        "start": "2027-04-04",
+        "end": "2027-04-08",
+        "week": "M13",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 45,
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 46,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "title": "Ucapan semasa gotong-royong",
+      "sk_code": "1.2",
+      "sp_code": "1.2.2",
+      "calendar_a": {
+        "slot": 46,
+        "start": "2027-04-11",
+        "end": "2027-04-15",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 46,
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 47,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Di taman permainan",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 47,
+        "start": "2027-04-11",
+        "end": "2027-04-15",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 47,
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 48,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Taman kejiranan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 48,
+        "start": "2027-04-11",
+        "end": "2027-04-15",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 48,
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 49,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "title": "Aktiviti di taman",
+      "sk_code": "4.2",
+      "sp_code": "4.2.2",
+      "calendar_a": {
+        "slot": 49,
+        "start": "2027-04-11",
+        "end": "2027-04-15",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 49,
+        "start": "2027-04-12",
+        "end": "2027-04-16",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 50,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Pesanan di taman",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 50,
+        "start": "2027-04-11",
+        "end": "2027-04-15",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 50,
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 51,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Keluarga saya di taman",
+      "sk_code": "2.3",
+      "sp_code": "2.3.1",
+      "calendar_a": {
+        "slot": 51,
+        "start": "2027-04-11",
+        "end": "2027-04-15",
+        "week": "M14",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 51,
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 52,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "title": "Arahan mengemas",
+      "sk_code": "1.2",
+      "sp_code": "1.2.3",
+      "calendar_a": {
+        "slot": 52,
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 52,
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 53,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Keluarga saya membantu komuniti",
+      "sk_code": "2.3",
+      "sp_code": "2.3.1",
+      "calendar_a": {
+        "slot": 53,
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 53,
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 54,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Notis perpustakaan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 54,
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 54,
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 55,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "title": "Corak hiasan dewan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 55,
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 55,
+        "start": "2027-04-19",
+        "end": "2027-04-23",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 56,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Simbol kemudahan awam",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 56,
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 56,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 57,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Kisah membantu jiran",
+      "sk_code": "2.3",
+      "sp_code": "2.3.2",
+      "calendar_a": {
+        "slot": 57,
+        "start": "2027-04-18",
+        "end": "2027-04-22",
+        "week": "M15",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 57,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 58,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "title": "Arahan menjaga ruang bersama",
+      "sk_code": "1.2",
+      "sp_code": "1.2.3",
+      "calendar_a": {
+        "slot": 58,
+        "start": "2027-04-25",
+        "end": "2027-04-29",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 58,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 59,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Keluarga saya berkongsi",
+      "sk_code": "2.3",
+      "sp_code": "2.3.1",
+      "calendar_a": {
+        "slot": 59,
+        "start": "2027-04-25",
+        "end": "2027-04-29",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 59,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 60,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Pesanan kepada rakan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 60,
+        "start": "2027-04-25",
+        "end": "2027-04-29",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 60,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 61,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "title": "Corak poster komuniti",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 61,
+        "start": "2027-04-25",
+        "end": "2027-04-29",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 61,
+        "start": "2027-04-26",
+        "end": "2027-04-30",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 62,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Simbol pusat komuniti",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 62,
+        "start": "2027-04-25",
+        "end": "2027-04-29",
+        "week": "M16",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 62,
+        "start": "2027-05-03",
+        "end": "2027-05-07",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 63,
+      "theme": "Kemasyarakatan",
+      "skill": "Mendengar",
+      "title": "Pertanyaan di rumah dan sekolah",
+      "sk_code": "1.2",
+      "sp_code": "1.2.4",
+      "calendar_a": {
+        "slot": 63,
+        "start": "2027-05-02",
+        "end": "2027-05-06",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 63,
+        "start": "2027-05-03",
+        "end": "2027-05-07",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 64,
+      "theme": "Kemasyarakatan",
+      "skill": "Bertutur",
+      "title": "Kisah berkongsi buku",
+      "sk_code": "2.3",
+      "sp_code": "2.3.2",
+      "calendar_a": {
+        "slot": 64,
+        "start": "2027-05-02",
+        "end": "2027-05-06",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 64,
+        "start": "2027-05-03",
+        "end": "2027-05-07",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 65,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Abjad pada papan tanda",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 65,
+        "start": "2027-05-02",
+        "end": "2027-05-06",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 65,
+        "start": "2027-05-03",
+        "end": "2027-05-07",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 66,
+      "theme": "Kemasyarakatan",
+      "skill": "Menulis",
+      "title": "Tekap abjad kemudahan awam",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 66,
+        "start": "2027-05-02",
+        "end": "2027-05-06",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 66,
+        "start": "2027-05-03",
+        "end": "2027-05-07",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 67,
+      "theme": "Kemasyarakatan",
+      "skill": "Membaca",
+      "title": "Perkataan komuniti",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 67,
+        "start": "2027-05-02",
+        "end": "2027-05-06",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 67,
+        "start": "2027-05-03",
+        "end": "2027-05-07",
+        "week": "M17",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 68,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Mendengar",
+      "title": "Bunyi ketika menjaga kebersihan",
+      "sk_code": "1.1",
+      "sp_code": "1.1.1",
+      "calendar_a": {
+        "slot": 68,
+        "start": "2027-06-06",
+        "end": "2027-06-10",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 68,
+        "start": "2027-06-07",
+        "end": "2027-06-11",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 69,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Lakonan tangan bersih",
+      "sk_code": "2.3",
+      "sp_code": "2.3.3",
+      "calendar_a": {
+        "slot": 69,
+        "start": "2027-06-06",
+        "end": "2027-06-10",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 69,
+        "start": "2027-06-07",
+        "end": "2027-06-11",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 70,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca barang kebersihan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 70,
+        "start": "2027-06-06",
+        "end": "2027-06-10",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 70,
+        "start": "2027-06-07",
+        "end": "2027-06-11",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 71,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Menulis",
+      "title": "Salin amalan bersih",
+      "sk_code": "4.1",
+      "sp_code": "4.1.3",
+      "calendar_a": {
+        "slot": 71,
+        "start": "2027-06-06",
+        "end": "2027-06-10",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 71,
+        "start": "2027-06-07",
+        "end": "2027-06-11",
+        "week": "M20",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 72,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Mendengar",
+      "title": "Dengar abjad dan suku kata kebersihan",
+      "sk_code": "1.1",
+      "sp_code": "1.1.2",
+      "calendar_a": {
+        "slot": 72,
+        "start": "2027-06-13",
+        "end": "2027-06-17",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 72,
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 73,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Ajuk bunyi kebersihan",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 73,
+        "start": "2027-06-13",
+        "end": "2027-06-17",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 73,
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 74,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca ayat tangan bersih",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 74,
+        "start": "2027-06-13",
+        "end": "2027-06-17",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 74,
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 75,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Menulis",
+      "title": "Bina perkataan kebersihan",
+      "sk_code": "4.2",
+      "sp_code": "4.2.1",
+      "calendar_a": {
+        "slot": 75,
+        "start": "2027-06-13",
+        "end": "2027-06-17",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 75,
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 76,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca dialog mencuci tangan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 76,
+        "start": "2027-06-13",
+        "end": "2027-06-17",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 76,
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 77,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata kebersihan",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 77,
+        "start": "2027-06-13",
+        "end": "2027-06-17",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 77,
+        "start": "2027-06-14",
+        "end": "2027-06-18",
+        "week": "M21",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 78,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Mendengar",
+      "title": "Dengar nama abjad barang bersih",
+      "sk_code": "1.1",
+      "sp_code": "1.1.2",
+      "calendar_a": {
+        "slot": 78,
+        "start": "2027-06-20",
+        "end": "2027-06-24",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 78,
+        "start": "2027-06-21",
+        "end": "2027-06-25",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 79,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Tiru bunyi mengemas",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 79,
+        "start": "2027-06-20",
+        "end": "2027-06-24",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 79,
+        "start": "2027-06-21",
+        "end": "2027-06-25",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 80,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca ayat mengemas",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 80,
+        "start": "2027-06-20",
+        "end": "2027-06-24",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 80,
+        "start": "2027-06-21",
+        "end": "2027-06-25",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 81,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Menulis",
+      "title": "Bina frasa barang bersih",
+      "sk_code": "4.2",
+      "sp_code": "4.2.1",
+      "calendar_a": {
+        "slot": 81,
+        "start": "2027-06-20",
+        "end": "2027-06-24",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 81,
+        "start": "2027-06-21",
+        "end": "2027-06-25",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 82,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca dialog bilik bersih",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 82,
+        "start": "2027-06-20",
+        "end": "2027-06-24",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 82,
+        "start": "2027-06-21",
+        "end": "2027-06-25",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 83,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Mendengar",
+      "title": "Dengar ujaran menjaga kesihatan",
+      "sk_code": "1.1",
+      "sp_code": "1.1.3",
+      "calendar_a": {
+        "slot": 83,
+        "start": "2027-06-27",
+        "end": "2027-07-01",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 83,
+        "start": "2027-06-21",
+        "end": "2027-06-25",
+        "week": "M22",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 84,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata makanan",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 84,
+        "start": "2027-06-27",
+        "end": "2027-07-01",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 84,
+        "start": "2027-06-28",
+        "end": "2027-07-02",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 85,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca dialog makanan sihat",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 85,
+        "start": "2027-06-27",
+        "end": "2027-07-01",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 85,
+        "start": "2027-06-28",
+        "end": "2027-07-02",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 86,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Menulis",
+      "title": "Tulis ayat amalan sihat",
+      "sk_code": "4.2",
+      "sp_code": "4.2.2",
+      "calendar_a": {
+        "slot": 86,
+        "start": "2027-06-27",
+        "end": "2027-07-01",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 86,
+        "start": "2027-06-28",
+        "end": "2027-07-02",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 87,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca maklumat sarapan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 87,
+        "start": "2027-06-27",
+        "end": "2027-07-01",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 87,
+        "start": "2027-06-28",
+        "end": "2027-07-02",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 88,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Sebut ujaran sarapan",
+      "sk_code": "2.1",
+      "sp_code": "2.1.3",
+      "calendar_a": {
+        "slot": 88,
+        "start": "2027-06-27",
+        "end": "2027-07-01",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 88,
+        "start": "2027-06-28",
+        "end": "2027-07-02",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 89,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Mendengar",
+      "title": "Dengar ujaran senaman",
+      "sk_code": "1.1",
+      "sp_code": "1.1.3",
+      "calendar_a": {
+        "slot": 89,
+        "start": "2027-07-04",
+        "end": "2027-07-08",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 89,
+        "start": "2027-06-28",
+        "end": "2027-07-02",
+        "week": "M23",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 90,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata senaman",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 90,
+        "start": "2027-07-04",
+        "end": "2027-07-08",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 90,
+        "start": "2027-07-05",
+        "end": "2027-07-09",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 91,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca dialog aktiviti fizikal",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 91,
+        "start": "2027-07-04",
+        "end": "2027-07-08",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 91,
+        "start": "2027-07-05",
+        "end": "2027-07-09",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 92,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Menulis",
+      "title": "Tulis ayat aktiviti sihat",
+      "sk_code": "4.2",
+      "sp_code": "4.2.2",
+      "calendar_a": {
+        "slot": 92,
+        "start": "2027-07-04",
+        "end": "2027-07-08",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 92,
+        "start": "2027-07-05",
+        "end": "2027-07-09",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 93,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca maklumat rutin sihat",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 93,
+        "start": "2027-07-04",
+        "end": "2027-07-08",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 93,
+        "start": "2027-07-05",
+        "end": "2027-07-09",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 94,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Sebut ujaran kebersihan gigi",
+      "sk_code": "2.1",
+      "sp_code": "2.1.3",
+      "calendar_a": {
+        "slot": 94,
+        "start": "2027-07-04",
+        "end": "2027-07-08",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 94,
+        "start": "2027-07-05",
+        "end": "2027-07-09",
+        "week": "M24",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 95,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Mendengar",
+      "title": "Respons sopan menjaga kebersihan",
+      "sk_code": "1.2",
+      "sp_code": "1.2.1",
+      "calendar_a": {
+        "slot": 95,
+        "start": "2027-07-11",
+        "end": "2027-07-15",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 95,
+        "start": "2027-07-12",
+        "end": "2027-07-16",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 96,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Sebut ujaran bilik bersih",
+      "sk_code": "2.1",
+      "sp_code": "2.1.3",
+      "calendar_a": {
+        "slot": 96,
+        "start": "2027-07-11",
+        "end": "2027-07-15",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 96,
+        "start": "2027-07-12",
+        "end": "2027-07-16",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 97,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Baca maklumat bilik bersih",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 97,
+        "start": "2027-07-11",
+        "end": "2027-07-15",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 97,
+        "start": "2027-07-12",
+        "end": "2027-07-16",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 98,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Menulis",
+      "title": "Corak label kebersihan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 98,
+        "start": "2027-07-11",
+        "end": "2027-07-15",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 98,
+        "start": "2027-07-12",
+        "end": "2027-07-16",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 99,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Membaca",
+      "title": "Respons terhadap pesanan kebersihan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 99,
+        "start": "2027-07-11",
+        "end": "2027-07-15",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 99,
+        "start": "2027-07-12",
+        "end": "2027-07-16",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 100,
+      "theme": "Kesihatan dan Kebersihan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan menjaga kebersihan di rumah dan sekolah",
+      "sk_code": "2.2",
+      "sp_code": "2.2.1",
+      "calendar_a": {
+        "slot": 100,
+        "start": "2027-07-11",
+        "end": "2027-07-15",
+        "week": "M25",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 100,
+        "start": "2027-07-19",
+        "end": "2027-07-23",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 101,
+      "theme": "Keselamatan",
+      "skill": "Mendengar",
+      "title": "Respons sopan semasa bergerak",
+      "sk_code": "1.2",
+      "sp_code": "1.2.1",
+      "calendar_a": {
+        "slot": 101,
+        "start": "2027-07-18",
+        "end": "2027-07-22",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 101,
+        "start": "2027-07-19",
+        "end": "2027-07-23",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 102,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Sebut ujaran keselamatan",
+      "sk_code": "2.1",
+      "sp_code": "2.1.3",
+      "calendar_a": {
+        "slot": 102,
+        "start": "2027-07-18",
+        "end": "2027-07-22",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 102,
+        "start": "2027-07-19",
+        "end": "2027-07-23",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 103,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Baca maklumat keselamatan kelas",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 103,
+        "start": "2027-07-18",
+        "end": "2027-07-22",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 103,
+        "start": "2027-07-19",
+        "end": "2027-07-23",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 104,
+      "theme": "Keselamatan",
+      "skill": "Menulis",
+      "title": "Corak kad keselamatan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 104,
+        "start": "2027-07-18",
+        "end": "2027-07-22",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 104,
+        "start": "2027-07-19",
+        "end": "2027-07-23",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 105,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Respons kepada pesanan keselamatan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 105,
+        "start": "2027-07-18",
+        "end": "2027-07-22",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 105,
+        "start": "2027-07-26",
+        "end": "2027-07-30",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 106,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan di rumah dan sekolah",
+      "sk_code": "2.2",
+      "sp_code": "2.2.1",
+      "calendar_a": {
+        "slot": 106,
+        "start": "2027-07-18",
+        "end": "2027-07-22",
+        "week": "M26",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 106,
+        "start": "2027-07-26",
+        "end": "2027-07-30",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 107,
+      "theme": "Keselamatan",
+      "skill": "Mendengar",
+      "title": "Ucapan semasa menunggu giliran",
+      "sk_code": "1.2",
+      "sp_code": "1.2.2",
+      "calendar_a": {
+        "slot": 107,
+        "start": "2027-07-25",
+        "end": "2027-07-29",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 107,
+        "start": "2027-07-26",
+        "end": "2027-07-30",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 108,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan meminta bantuan",
+      "sk_code": "2.2",
+      "sp_code": "2.2.1",
+      "calendar_a": {
+        "slot": 108,
+        "start": "2027-07-25",
+        "end": "2027-07-29",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 108,
+        "start": "2027-07-26",
+        "end": "2027-07-30",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 109,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Baca respons di koridor",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 109,
+        "start": "2027-07-25",
+        "end": "2027-07-29",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 109,
+        "start": "2027-07-26",
+        "end": "2027-07-30",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 110,
+      "theme": "Keselamatan",
+      "skill": "Menulis",
+      "title": "Tekap abjad kad keselamatan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 110,
+        "start": "2027-07-25",
+        "end": "2027-07-29",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 110,
+        "start": "2027-08-02",
+        "end": "2027-08-06",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 111,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Abjad dan simbol keselamatan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 111,
+        "start": "2027-07-25",
+        "end": "2027-07-29",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 111,
+        "start": "2027-08-02",
+        "end": "2027-08-06",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 112,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan semasa menggunakan ruang bersama",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 112,
+        "start": "2027-07-25",
+        "end": "2027-07-29",
+        "week": "M27",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 112,
+        "start": "2027-08-02",
+        "end": "2027-08-06",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 113,
+      "theme": "Keselamatan",
+      "skill": "Mendengar",
+      "title": "Ucapan sopan di pintu kelas",
+      "sk_code": "1.2",
+      "sp_code": "1.2.2",
+      "calendar_a": {
+        "slot": 113,
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 113,
+        "start": "2027-08-02",
+        "end": "2027-08-06",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 114,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan ketika nampak bahaya",
+      "sk_code": "2.2",
+      "sp_code": "2.2.1",
+      "calendar_a": {
+        "slot": 114,
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 114,
+        "start": "2027-08-02",
+        "end": "2027-08-06",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 115,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Respons kepada notis kelas",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 115,
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 115,
+        "start": "2027-08-02",
+        "end": "2027-08-06",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 116,
+      "theme": "Keselamatan",
+      "skill": "Menulis",
+      "title": "Tekap abjad pada label amaran rekaan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 116,
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 116,
+        "start": "2027-08-09",
+        "end": "2027-08-13",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 117,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Abjad dan simbol di sekolah",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 117,
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 117,
+        "start": "2027-08-09",
+        "end": "2027-08-13",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 118,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan dalam situasi selamat",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 118,
+        "start": "2027-08-01",
+        "end": "2027-08-05",
+        "week": "M28",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 118,
+        "start": "2027-08-09",
+        "end": "2027-08-13",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 119,
+      "theme": "Keselamatan",
+      "skill": "Mendengar",
+      "title": "Arahan selamat di rumah dan sekolah",
+      "sk_code": "1.2",
+      "sp_code": "1.2.3",
+      "calendar_a": {
+        "slot": 119,
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 119,
+        "start": "2027-08-09",
+        "end": "2027-08-13",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 120,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan menunggu bantuan",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 120,
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 120,
+        "start": "2027-08-09",
+        "end": "2027-08-13",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 121,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Simbol dan abjad laluan selamat",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 121,
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 121,
+        "start": "2027-08-09",
+        "end": "2027-08-13",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 122,
+      "theme": "Keselamatan",
+      "skill": "Menulis",
+      "title": "Salin pesanan keselamatan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.3",
+      "calendar_a": {
+        "slot": 122,
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 122,
+        "start": "2027-08-16",
+        "end": "2027-08-20",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 123,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Baca perkataan keselamatan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 123,
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 123,
+        "start": "2027-08-16",
+        "end": "2027-08-20",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 124,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Keluarga saya dan keselamatan",
+      "sk_code": "2.3",
+      "sp_code": "2.3.1",
+      "calendar_a": {
+        "slot": 124,
+        "start": "2027-08-08",
+        "end": "2027-08-12",
+        "week": "M29",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 124,
+        "start": "2027-08-16",
+        "end": "2027-08-20",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 125,
+      "theme": "Keselamatan",
+      "skill": "Mendengar",
+      "title": "Arahan menjaga keselamatan",
+      "sk_code": "1.2",
+      "sp_code": "1.2.3",
+      "calendar_a": {
+        "slot": 125,
+        "start": "2027-08-15",
+        "end": "2027-08-19",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 125,
+        "start": "2027-08-16",
+        "end": "2027-08-20",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 126,
+      "theme": "Keselamatan",
+      "skill": "Bertutur",
+      "title": "Ujaran sopan kepada orang dewasa dipercayai",
+      "sk_code": "2.2",
+      "sp_code": "2.2.2",
+      "calendar_a": {
+        "slot": 126,
+        "start": "2027-08-15",
+        "end": "2027-08-19",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 126,
+        "start": "2027-08-16",
+        "end": "2027-08-20",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 127,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Abjad dan simbol di laluan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 127,
+        "start": "2027-08-15",
+        "end": "2027-08-19",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 127,
+        "start": "2027-08-23",
+        "end": "2027-08-27",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 128,
+      "theme": "Keselamatan",
+      "skill": "Menulis",
+      "title": "Salin ayat keselamatan di rumah",
+      "sk_code": "4.1",
+      "sp_code": "4.1.3",
+      "calendar_a": {
+        "slot": 128,
+        "start": "2027-08-15",
+        "end": "2027-08-19",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 128,
+        "start": "2027-08-23",
+        "end": "2027-08-27",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 129,
+      "theme": "Keselamatan",
+      "skill": "Membaca",
+      "title": "Baca perkataan laluan selamat",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 129,
+        "start": "2027-08-15",
+        "end": "2027-08-19",
+        "week": "M30",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 129,
+        "start": "2027-08-23",
+        "end": "2027-08-27",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 130,
+      "theme": "Perpaduan",
+      "skill": "Mendengar",
+      "title": "Pertanyaan sopan bersama rakan",
+      "sk_code": "1.2",
+      "sp_code": "1.2.4",
+      "calendar_a": {
+        "slot": 130,
+        "start": "2027-08-22",
+        "end": "2027-08-26",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 130,
+        "start": "2027-08-23",
+        "end": "2027-08-27",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 131,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Keluarga saya menghormati semua",
+      "sk_code": "2.3",
+      "sp_code": "2.3.1",
+      "calendar_a": {
+        "slot": 131,
+        "start": "2027-08-22",
+        "end": "2027-08-26",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 131,
+        "start": "2027-08-23",
+        "end": "2027-08-27",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 132,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca perkataan persahabatan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.2",
+      "calendar_a": {
+        "slot": 132,
+        "start": "2027-08-22",
+        "end": "2027-08-26",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 132,
+        "start": "2027-09-06",
+        "end": "2027-09-10",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 133,
+      "theme": "Perpaduan",
+      "skill": "Menulis",
+      "title": "Bina frasa persahabatan",
+      "sk_code": "4.2",
+      "sp_code": "4.2.1",
+      "calendar_a": {
+        "slot": 133,
+        "start": "2027-08-22",
+        "end": "2027-08-26",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 133,
+        "start": "2027-09-06",
+        "end": "2027-09-10",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 134,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca ayat persahabatan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 134,
+        "start": "2027-08-22",
+        "end": "2027-08-26",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 134,
+        "start": "2027-09-06",
+        "end": "2027-09-10",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 135,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Kisah bekerjasama",
+      "sk_code": "2.3",
+      "sp_code": "2.3.2",
+      "calendar_a": {
+        "slot": 135,
+        "start": "2027-08-22",
+        "end": "2027-08-26",
+        "week": "M31",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 135,
+        "start": "2027-09-06",
+        "end": "2027-09-10",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 136,
+      "theme": "Perpaduan",
+      "skill": "Mendengar",
+      "title": "Bunyi aktiviti bersama",
+      "sk_code": "1.1",
+      "sp_code": "1.1.1",
+      "calendar_a": {
+        "slot": 136,
+        "start": "2027-09-05",
+        "end": "2027-09-09",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 136,
+        "start": "2027-09-06",
+        "end": "2027-09-10",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 137,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Kisah adil kepada rakan",
+      "sk_code": "2.3",
+      "sp_code": "2.3.2",
+      "calendar_a": {
+        "slot": 137,
+        "start": "2027-09-05",
+        "end": "2027-09-09",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 137,
+        "start": "2027-09-06",
+        "end": "2027-09-10",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 138,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca ayat bekerjasama",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 138,
+        "start": "2027-09-05",
+        "end": "2027-09-09",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 138,
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 139,
+      "theme": "Perpaduan",
+      "skill": "Menulis",
+      "title": "Tulis ayat menghormati rakan",
+      "sk_code": "4.2",
+      "sp_code": "4.2.2",
+      "calendar_a": {
+        "slot": 139,
+        "start": "2027-09-05",
+        "end": "2027-09-09",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 139,
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 140,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca dialog persahabatan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 140,
+        "start": "2027-09-05",
+        "end": "2027-09-09",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 140,
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 141,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Lakonan berkongsi bahan",
+      "sk_code": "2.3",
+      "sp_code": "2.3.3",
+      "calendar_a": {
+        "slot": 141,
+        "start": "2027-09-05",
+        "end": "2027-09-09",
+        "week": "M32",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 141,
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 142,
+      "theme": "Perpaduan",
+      "skill": "Mendengar",
+      "title": "Bunyi sambutan bersama",
+      "sk_code": "1.1",
+      "sp_code": "1.1.1",
+      "calendar_a": {
+        "slot": 142,
+        "start": "2027-09-12",
+        "end": "2027-09-16",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 142,
+        "start": "2027-09-13",
+        "end": "2027-09-17",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 143,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Kisah sambutan mesra",
+      "sk_code": "2.3",
+      "sp_code": "2.3.2",
+      "calendar_a": {
+        "slot": 143,
+        "start": "2027-09-12",
+        "end": "2027-09-16",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 143,
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 144,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca ayat sambutan",
+      "sk_code": "3.1",
+      "sp_code": "3.1.3",
+      "calendar_a": {
+        "slot": 144,
+        "start": "2027-09-12",
+        "end": "2027-09-16",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 144,
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 145,
+      "theme": "Perpaduan",
+      "skill": "Menulis",
+      "title": "Tulis ayat sambutan bersama",
+      "sk_code": "4.2",
+      "sp_code": "4.2.2",
+      "calendar_a": {
+        "slot": 145,
+        "start": "2027-09-12",
+        "end": "2027-09-16",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 145,
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 146,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca dialog sambutan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 146,
+        "start": "2027-09-12",
+        "end": "2027-09-16",
+        "week": "M33",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 146,
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 147,
+      "theme": "Perpaduan",
+      "skill": "Mendengar",
+      "title": "Dengar abjad dan suku kata persahabatan",
+      "sk_code": "1.1",
+      "sp_code": "1.1.2",
+      "calendar_a": {
+        "slot": 147,
+        "start": "2027-09-19",
+        "end": "2027-09-23",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 147,
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 148,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Lakonan membantu rakan",
+      "sk_code": "2.3",
+      "sp_code": "2.3.3",
+      "calendar_a": {
+        "slot": 148,
+        "start": "2027-09-19",
+        "end": "2027-09-23",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 148,
+        "start": "2027-09-20",
+        "end": "2027-09-24",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 149,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca dialog membantu rakan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 149,
+        "start": "2027-09-19",
+        "end": "2027-09-23",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 149,
+        "start": "2027-09-27",
+        "end": "2027-10-01",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 150,
+      "theme": "Perpaduan",
+      "skill": "Menulis",
+      "title": "Corak poster perpaduan",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 150,
+        "start": "2027-09-19",
+        "end": "2027-09-23",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 150,
+        "start": "2027-09-27",
+        "end": "2027-10-01",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 151,
+      "theme": "Perpaduan",
+      "skill": "Membaca",
+      "title": "Baca maklumat aktiviti bersama",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 151,
+        "start": "2027-09-19",
+        "end": "2027-09-23",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 151,
+        "start": "2027-09-27",
+        "end": "2027-10-01",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 152,
+      "theme": "Perpaduan",
+      "skill": "Bertutur",
+      "title": "Ajuk bunyi permainan bersama",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 152,
+        "start": "2027-09-19",
+        "end": "2027-09-23",
+        "week": "M34",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 152,
+        "start": "2027-09-27",
+        "end": "2027-10-01",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 153,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Mendengar",
+      "title": "Dengar abjad dan suku kata seni",
+      "sk_code": "1.1",
+      "sp_code": "1.1.2",
+      "calendar_a": {
+        "slot": 153,
+        "start": "2027-09-26",
+        "end": "2027-09-30",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 153,
+        "start": "2027-09-27",
+        "end": "2027-10-01",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 154,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Lakonan menjaga hasil seni",
+      "sk_code": "2.3",
+      "sp_code": "2.3.3",
+      "calendar_a": {
+        "slot": 154,
+        "start": "2027-09-26",
+        "end": "2027-09-30",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 154,
+        "start": "2027-09-27",
+        "end": "2027-10-01",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 155,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Baca dialog pameran seni",
+      "sk_code": "3.2",
+      "sp_code": "3.2.1",
+      "calendar_a": {
+        "slot": 155,
+        "start": "2027-09-26",
+        "end": "2027-09-30",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 155,
+        "start": "2027-10-04",
+        "end": "2027-10-08",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 156,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Menulis",
+      "title": "Lakaran corak kraf",
+      "sk_code": "4.1",
+      "sp_code": "4.1.1",
+      "calendar_a": {
+        "slot": 156,
+        "start": "2027-09-26",
+        "end": "2027-09-30",
+        "week": "M35",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 156,
+        "start": "2027-10-04",
+        "end": "2027-10-08",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 157,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Mendengar",
+      "title": "Dengar ujaran pameran",
+      "sk_code": "1.1",
+      "sp_code": "1.1.3",
+      "calendar_a": {
+        "slot": 157,
+        "start": "2027-10-03",
+        "end": "2027-10-07",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 157,
+        "start": "2027-10-04",
+        "end": "2027-10-08",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 158,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Ajuk bunyi muzik",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 158,
+        "start": "2027-10-03",
+        "end": "2027-10-07",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 158,
+        "start": "2027-10-04",
+        "end": "2027-10-08",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 159,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Baca maklumat pameran",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 159,
+        "start": "2027-10-03",
+        "end": "2027-10-07",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 159,
+        "start": "2027-10-04",
+        "end": "2027-10-08",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 160,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Menulis",
+      "title": "Tekap abjad kad seni",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 160,
+        "start": "2027-10-03",
+        "end": "2027-10-07",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 160,
+        "start": "2027-10-04",
+        "end": "2027-10-08",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 161,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Respons sopan tentang karya",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 161,
+        "start": "2027-10-03",
+        "end": "2027-10-07",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 161,
+        "start": "2027-10-11",
+        "end": "2027-10-15",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 162,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata seni",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 162,
+        "start": "2027-10-03",
+        "end": "2027-10-07",
+        "week": "M36",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 162,
+        "start": "2027-10-11",
+        "end": "2027-10-15",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 163,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Mendengar",
+      "title": "Dengar ujaran persembahan",
+      "sk_code": "1.1",
+      "sp_code": "1.1.3",
+      "calendar_a": {
+        "slot": 163,
+        "start": "2027-10-10",
+        "end": "2027-10-14",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 163,
+        "start": "2027-10-11",
+        "end": "2027-10-15",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 164,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Ajuk bunyi irama",
+      "sk_code": "2.1",
+      "sp_code": "2.1.1",
+      "calendar_a": {
+        "slot": 164,
+        "start": "2027-10-10",
+        "end": "2027-10-14",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 164,
+        "start": "2027-10-11",
+        "end": "2027-10-15",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 165,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Baca maklumat muzik",
+      "sk_code": "3.2",
+      "sp_code": "3.2.2",
+      "calendar_a": {
+        "slot": 165,
+        "start": "2027-10-10",
+        "end": "2027-10-14",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 165,
+        "start": "2027-10-11",
+        "end": "2027-10-15",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 166,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Menulis",
+      "title": "Bentuk abjad pada kad irama",
+      "sk_code": "4.1",
+      "sp_code": "4.1.2",
+      "calendar_a": {
+        "slot": 166,
+        "start": "2027-10-10",
+        "end": "2027-10-14",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 166,
+        "start": "2027-10-11",
+        "end": "2027-10-15",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 167,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Respons sopan kepada persembahan",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 167,
+        "start": "2027-10-10",
+        "end": "2027-10-14",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 167,
+        "start": "2027-10-18",
+        "end": "2027-10-22",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 168,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata muzik",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 168,
+        "start": "2027-10-10",
+        "end": "2027-10-14",
+        "week": "M37",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 168,
+        "start": "2027-10-18",
+        "end": "2027-10-22",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 169,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Mendengar",
+      "title": "Respons sopan di pameran",
+      "sk_code": "1.2",
+      "sp_code": "1.2.1",
+      "calendar_a": {
+        "slot": 169,
+        "start": "2027-10-17",
+        "end": "2027-10-21",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 169,
+        "start": "2027-10-18",
+        "end": "2027-10-22",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 170,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata kraf",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 170,
+        "start": "2027-10-17",
+        "end": "2027-10-21",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 170,
+        "start": "2027-10-18",
+        "end": "2027-10-22",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 171,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Respons sopan kepada kad pameran",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 171,
+        "start": "2027-10-17",
+        "end": "2027-10-21",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 171,
+        "start": "2027-10-18",
+        "end": "2027-10-22",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 172,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Menulis",
+      "title": "Salin perkataan seni",
+      "sk_code": "4.1",
+      "sp_code": "4.1.3",
+      "calendar_a": {
+        "slot": 172,
+        "start": "2027-10-17",
+        "end": "2027-10-21",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 172,
+        "start": "2027-10-18",
+        "end": "2027-10-22",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 173,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Simbol dan abjad pameran",
+      "sk_code": "3.1",
+      "sp_code": "3.1.1",
+      "calendar_a": {
+        "slot": 173,
+        "start": "2027-10-17",
+        "end": "2027-10-21",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 173,
+        "start": "2027-10-25",
+        "end": "2027-10-29",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 174,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Sebut ujaran tentang karya",
+      "sk_code": "2.1",
+      "sp_code": "2.1.3",
+      "calendar_a": {
+        "slot": 174,
+        "start": "2027-10-17",
+        "end": "2027-10-21",
+        "week": "M38",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 174,
+        "start": "2027-10-25",
+        "end": "2027-10-29",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 175,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Mendengar",
+      "title": "Respons sopan semasa persembahan",
+      "sk_code": "1.2",
+      "sp_code": "1.2.1",
+      "calendar_a": {
+        "slot": 175,
+        "start": "2027-10-24",
+        "end": "2027-10-28",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b": {
+        "slot": 175,
+        "start": "2027-10-25",
+        "end": "2027-10-29",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b_status": "SOURCE_SLOT"
+    },
+    {
+      "pdp": 176,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Bertutur",
+      "title": "Sebut abjad dan suku kata hiasan",
+      "sk_code": "2.1",
+      "sp_code": "2.1.2",
+      "calendar_a": {
+        "slot": 176,
+        "start": "2027-10-24",
+        "end": "2027-10-28",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b": null,
+      "calendar_b_status": "UNASSIGNED_VERIFICATION_REQUIRED"
+    },
+    {
+      "pdp": 177,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Membaca",
+      "title": "Respons sopan pada nota seni",
+      "sk_code": "3.2",
+      "sp_code": "3.2.3",
+      "calendar_a": {
+        "slot": 177,
+        "start": "2027-10-24",
+        "end": "2027-10-28",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b": null,
+      "calendar_b_status": "UNASSIGNED_VERIFICATION_REQUIRED"
+    },
+    {
+      "pdp": 178,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "skill": "Menulis",
+      "title": "Salin ayat karya seni",
+      "sk_code": "4.1",
+      "sp_code": "4.1.3",
+      "calendar_a": {
+        "slot": 178,
+        "start": "2027-10-24",
+        "end": "2027-10-28",
+        "week": "M39",
+        "duration": 60
+      },
+      "calendar_b": null,
+      "calendar_b_status": "UNASSIGNED_VERIFICATION_REQUIRED"
+    }
+  ]
+}
