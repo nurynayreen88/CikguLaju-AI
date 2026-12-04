@@ -66,7 +66,10 @@ def create_blueprint():
         if thematic_enabled() and request.args.get("bank") != "legacy":
             try:
                 from web import kp2027_bm_theme_candidate_20261204 as candidate
+                from web import kp2027_bm_premium_candidate_20261204 as premium
                 items=candidate.candidate_catalogue()
+                if [x["no"] for x in items]!=list(premium.expanded()):
+                    raise bm.Unavailable("Bank premium tidak lengkap")
             except (bm.Unavailable,OSError,ValueError,TypeError,KeyError,ImportError):
                 return error("Katalog tema Bahasa Melayu belum tersedia.",503,"BM_THEME_UNAVAILABLE")
             return jsonify({"groups":{"A":[x["no"] for x in items],"B":[]},"items":{"A":items,"B":[]},
@@ -115,7 +118,7 @@ def create_blueprint():
             if fmt not in bm.FMTS:raise bm.Unavailable("Format tidak sah")
             if bank==THEME_BANK:
                 from web import kp2027_bm_theme_candidate_20261204 as candidate
-                thematic_record=candidate.candidate_lesson(number)
+                candidate.candidate_lesson(number)
             else:
                 bm.lesson(group,number)
         except (bm.Unavailable,TypeError,ValueError):
@@ -137,8 +140,14 @@ def create_blueprint():
             elif bank==THEME_BANK:
                 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
                 valid=parse_teacher_fields(fields)
-                output=bm._docx(thematic_record,valid) if fmt=="word" else bm._pdf(thematic_record,valid)
-                if not 2000<=len(output)<=200000:raise bm.Unavailable("Saiz RPH tidak sah")
+                from web import kp2027_bm_premium_candidate_20261204 as premium
+                word=premium.draft_word(number,valid)
+                if fmt=="word":
+                    output=word
+                else:
+                    from web import rpt_word_master_remote
+                    output=rpt_word_master_remote.convert(word,1,timeout=90)
+                if not 2000<=len(output)<=2000000:raise bm.Unavailable("Saiz RPH tidak sah")
             else:
                 output=bm.render(group,number,fmt,fields)
         except TeacherFieldError as exc:

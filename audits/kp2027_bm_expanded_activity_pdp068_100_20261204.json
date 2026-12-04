@@ -1,0 +1,1031 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_path": "audits/kp2027_bm_theme03_context_a068_100_20261204.json",
+  "source_blob": "678d4a448ef360434ddeab24d0459ce0fcfd442e",
+  "scope": "33 lesson-specific expanded activity drafts. Retain SK/SP, objectives, assessment and source. QA and renderer integration pending.",
+  "records": [
+    {
+      "pdp": 68,
+      "sp_code": "1.1.1",
+      "title": "Bunyi ketika menjaga kebersihan",
+      "activities": [
+        {
+          "title": "Kenal Bunyi Alatan Kebersihan",
+          "steps": [
+            "Guru memperdengarkan air mengalir, berus digosok dan pam sabun ditekan.",
+            "Guru menambah bunyi baldi diketuk dan kain diperah.",
+            "Murid meneka serta menamakan sumber kelima-lima bunyi melalui permainan berirama."
+          ]
+        },
+        {
+          "title": "Padanan Bunyi dan Gambar",
+          "steps": [
+            "Guru menyediakan gambar lima sumber bunyi.",
+            "Murid mendengar rakaman atau demonstrasi dan memilih gambar secara berpasangan.",
+            "Pasangan menyemak pilihan dengan guru dan mengulang padanan yang salah."
+          ]
+        },
+        {
+          "title": "Teka Lima Bunyi Individu",
+          "steps": [
+            "Guru memperdengarkan lima bunyi dalam urutan baharu tanpa gambar.",
+            "Murid menamakan setiap sumber secara individu.",
+            "Guru merekodkan bilangan nama sumber yang tepat daripada lima."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 69,
+      "sp_code": "2.3.3",
+      "title": "Lakonan tangan bersih",
+      "activities": [
+        {
+          "title": "Memahami Cerita Tangan Bersih",
+          "steps": [
+            "Guru membacakan cerita Aina mahu makan dan Ravi mengingatkannya mencuci tangan.",
+            "Guru meneruskan cerita Aina mencuci tangan dan berterima kasih.",
+            "Murid mendengar contoh dua ujaran watak yang menunjukkan sikap prihatin."
+          ]
+        },
+        {
+          "title": "Latihan Lakonan Aina dan Ravi",
+          "steps": [
+            "Murid memilih watak Aina atau Ravi bersama pasangan.",
+            "Murid berlatih melakonkan urutan cerita dan mengucapkan dialog yang sesuai.",
+            "Guru membimbing intonasi, kesopanan serta penghayatan nilai prihatin."
+          ]
+        },
+        {
+          "title": "Persembahan Watak",
+          "steps": [
+            "Murid memainkan satu watak dalam lakonan pendek.",
+            "Murid menyampaikan sekurang-kurangnya dua ujaran sesuai dengan cerita.",
+            "Guru menyemak intonasi dan kesopanan ujaran."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 70,
+      "sp_code": "3.1.2",
+      "title": "Baca barang kebersihan",
+      "activities": [
+        {
+          "title": "Bacaan Suku Kata Barang Kebersihan",
+          "steps": [
+            "Guru menunjukkan kad sa-bun, ti-su, ka-in dan be-rus.",
+            "Murid membaca suku kata mengikut irama lagu.",
+            "Murid menggabungkan sebutan untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Permainan Kad Barang Bersih",
+          "steps": [
+            "Murid menyusun kad suku kata untuk membentuk perkataan.",
+            "Murid membaca perkataan bersama pasangan secara bergilir.",
+            "Guru membimbing pembetulan bacaan dan padanan suku kata."
+          ]
+        },
+        {
+          "title": "Bacaan Empat Kad",
+          "steps": [
+            "Guru menyusun semula empat kad bacaan.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru merekodkan bilangan bacaan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 71,
+      "sp_code": "4.1.3",
+      "title": "Salin amalan bersih",
+      "activities": [
+        {
+          "title": "Tunjuk Cara Salinan Tulisan",
+          "steps": [
+            "Guru memodelkan penyalinan S dan sa.",
+            "Guru menunjukkan cara menyalin sabun dan sabun tangan.",
+            "Guru memodelkan ayat Saya cuci tangan. dengan bentuk dan jarak yang sesuai."
+          ]
+        },
+        {
+          "title": "Latihan Salinan Berpandu",
+          "steps": [
+            "Murid menyalin abjad S dan suku kata sa.",
+            "Murid menyalin perkataan sabun serta frasa sabun tangan.",
+            "Guru membimbing bentuk huruf, ejaan dan jarak sebelum latihan ayat."
+          ]
+        },
+        {
+          "title": "Salin Lima Jenis Item",
+          "steps": [
+            "Murid menyalin kelima-lima jenis item termasuk ayat secara individu.",
+            "Murid menyemak bentuk huruf, ejaan dan jarak tulisan.",
+            "Guru memeriksa kebolehbacaan setiap hasil salinan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 72,
+      "sp_code": "1.1.2",
+      "title": "Dengar abjad dan suku kata kebersihan",
+      "activities": [
+        {
+          "title": "Dengar Abjad dan Suku Kata",
+          "steps": [
+            "Guru memperdengarkan nama abjad S dan T melalui lagu.",
+            "Guru memperdengarkan bunyi suku kata sa dan ti.",
+            "Murid mengecam empat contoh dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Pilih Kad Berdasarkan Bunyi",
+          "steps": [
+            "Guru menyediakan kad S, T, sa dan ti.",
+            "Murid memilih kad selepas mendengar setiap contoh.",
+            "Rakan menyemak padanan bersama guru."
+          ]
+        },
+        {
+          "title": "Empat Padanan Individu",
+          "steps": [
+            "Guru memperdengarkan empat contoh dalam susunan baharu.",
+            "Murid menunjukkan kad yang sepadan secara individu.",
+            "Guru mencatat jumlah pengecaman tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 73,
+      "sp_code": "2.1.1",
+      "title": "Ajuk bunyi kebersihan",
+      "activities": [
+        {
+          "title": "Mengajuk Bunyi Kebersihan",
+          "steps": [
+            "Guru memodelkan bunyi air mengalir, pam sabun dan berus digosok.",
+            "Murid mendengar dan mengajuk setiap bunyi mengikut contoh.",
+            "Murid mengulang tiga bunyi dalam permainan bahasa berirama."
+          ]
+        },
+        {
+          "title": "Teka Bunyi Bersama Rakan",
+          "steps": [
+            "Murid memilih gambar sumber bunyi.",
+            "Murid mengajuk bunyi kepada pasangan tanpa menunjukkan gambar.",
+            "Pasangan meneka sumber bunyi dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Persembahan Tiga Bunyi",
+          "steps": [
+            "Murid mengajuk ketiga-tiga bunyi secara individu.",
+            "Guru dan rakan mengenal pasti sumber setiap bunyi.",
+            "Guru merekodkan bilangan bunyi yang dapat dikenal pasti."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 74,
+      "sp_code": "3.1.3",
+      "title": "Baca ayat tangan bersih",
+      "activities": [
+        {
+          "title": "Bacaan Perkataan dan Frasa",
+          "steps": [
+            "Guru memperkenalkan sabun, tangan dan frasa sabun tangan.",
+            "Murid membaca perkataan serta frasa secara berpandu.",
+            "Guru memodelkan Saya mencuci tangan. dan Ibu menggunakan sabun."
+          ]
+        },
+        {
+          "title": "Baca Ayat Berpasangan",
+          "steps": [
+            "Murid membaca kad perkataan dan frasa secara bergilir.",
+            "Murid membaca kedua-dua ayat bersama pasangan.",
+            "Guru membimbing sebutan perkataan yang kurang tepat."
+          ]
+        },
+        {
+          "title": "Bacaan Dua Ayat Individu",
+          "steps": [
+            "Guru menunjukkan dua ayat tanpa bacaan awal.",
+            "Murid membaca kedua-dua ayat secara individu.",
+            "Guru menyemak ketepatan sebutan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 75,
+      "sp_code": "4.2.1",
+      "title": "Bina perkataan kebersihan",
+      "activities": [
+        {
+          "title": "Bina Suku Kata Kebersihan",
+          "steps": [
+            "Guru menunjukkan gabungan s dan a menjadi sa serta b, u dan n menjadi bun.",
+            "Guru membimbing binaan sabun, tisu dan kain.",
+            "Murid membaca frasa sabun tangan, tisu bersih dan kain bersih."
+          ]
+        },
+        {
+          "title": "Latihan Kad Huruf dan Gambar",
+          "steps": [
+            "Murid membentuk dua suku kata daripada kad huruf.",
+            "Murid menggabungkan suku kata untuk membina perkataan.",
+            "Murid membina frasa berpandukan gambar dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Binaan Individu",
+          "steps": [
+            "Murid membentuk dua suku kata dan tiga perkataan secara individu.",
+            "Murid membina satu frasa bermakna.",
+            "Guru menyemak ketepatan binaan dan makna frasa."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 76,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog mencuci tangan",
+      "activities": [
+        {
+          "title": "Model Bacaan Dialog",
+          "steps": [
+            "Guru memodelkan Sudah cuci tangan? dengan intonasi pertanyaan.",
+            "Guru membaca Ya, saya sudah cuci tangan. dan Bagus.",
+            "Murid membaca tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Dialog Mencuci Tangan",
+          "steps": [
+            "Murid membaca dialog mengikut peranan secara berpasangan.",
+            "Murid membezakan intonasi pertanyaan dan jawapan.",
+            "Pasangan membincangkan situasi sebelum makan yang sesuai dengan dialog."
+          ]
+        },
+        {
+          "title": "Bacaan dan Maksud Individu",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 77,
+      "sp_code": "2.1.2",
+      "title": "Sebut abjad dan suku kata kebersihan",
+      "activities": [
+        {
+          "title": "Sebut Abjad dan Suku Kata Kebersihan",
+          "steps": [
+            "Guru memodelkan nama abjad S dan K.",
+            "Guru memperkenalkan bunyi sa dan ka melalui lagu.",
+            "Murid mengulang keempat-empat contoh dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Permainan Sebutan Kad",
+          "steps": [
+            "Murid memilih satu kad S, K, sa atau ka.",
+            "Murid menyebut kad kepada pasangan secara bergilir.",
+            "Guru memberi maklum balas terhadap sebutan yang kurang tepat."
+          ]
+        },
+        {
+          "title": "Semakan Empat Sebutan",
+          "steps": [
+            "Guru menunjukkan empat kad secara rawak.",
+            "Murid menyebut setiap contoh secara individu.",
+            "Guru merekodkan jumlah sebutan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 78,
+      "sp_code": "1.1.2",
+      "title": "Dengar nama abjad barang bersih",
+      "activities": [
+        {
+          "title": "Dengar Nama Abjad Barang Bersih",
+          "steps": [
+            "Guru memperdengarkan nama B dan T melalui lagu berirama.",
+            "Guru memperdengarkan bunyi be dan ti.",
+            "Murid mengecam contoh yang didengar dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Padanan Kad Bunyi",
+          "steps": [
+            "Guru menyediakan kad B, T, be dan ti.",
+            "Murid memilih kad selepas mendengar setiap contoh.",
+            "Rakan menyemak padanan dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Dengar Empat Contoh Individu",
+          "steps": [
+            "Guru memperdengarkan empat contoh dalam susunan baharu.",
+            "Murid menunjukkan kad yang sepadan secara individu.",
+            "Guru merekodkan bilangan pengecaman tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 79,
+      "sp_code": "2.1.1",
+      "title": "Tiru bunyi mengemas",
+      "activities": [
+        {
+          "title": "Tiru Bunyi Kegiatan Mengemas",
+          "steps": [
+            "Guru memodelkan bunyi kain diperah, air dituang dan penyapu digesek.",
+            "Murid mendengar serta mengajuk setiap bunyi.",
+            "Murid mengulang tiga bunyi mengikut irama permainan bahasa."
+          ]
+        },
+        {
+          "title": "Permainan Teka Kegiatan",
+          "steps": [
+            "Murid memilih gambar sumber bunyi.",
+            "Murid mengajuk bunyi pilihan kepada pasangan.",
+            "Pasangan meneka kegiatan dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Ajukan Tiga Bunyi Individu",
+          "steps": [
+            "Murid mengajuk tiga bunyi tanpa menunjukkan gambar.",
+            "Guru dan rakan mengenal pasti sumbernya.",
+            "Guru merekodkan jumlah bunyi yang dapat dikenal pasti."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 80,
+      "sp_code": "3.1.3",
+      "title": "Baca ayat mengemas",
+      "activities": [
+        {
+          "title": "Baca Perkataan dan Ayat Mengemas",
+          "steps": [
+            "Guru memperkenalkan kain, meja dan frasa kain bersih.",
+            "Murid membaca perkataan dan frasa berpandu.",
+            "Guru memodelkan Ali mengelap meja. dan Mei menyusun buku."
+          ]
+        },
+        {
+          "title": "Latihan Bacaan dengan Rakan",
+          "steps": [
+            "Murid membaca perkataan serta frasa secara bergilir.",
+            "Murid membaca dua ayat bersama pasangan.",
+            "Guru membimbing sebutan yang belum dikuasai."
+          ]
+        },
+        {
+          "title": "Bacaan Ayat Secara Individu",
+          "steps": [
+            "Guru menunjukkan kedua-dua ayat dalam susunan baharu.",
+            "Murid membaca kedua-dua ayat secara individu.",
+            "Guru menyemak ketepatan sebutan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 81,
+      "sp_code": "4.2.1",
+      "title": "Bina frasa barang bersih",
+      "activities": [
+        {
+          "title": "Binaan Suku Kata dan Frasa",
+          "steps": [
+            "Guru menunjukkan gabungan m dan e menjadi me serta j dan a menjadi ja.",
+            "Guru membimbing pembentukan meja, kain dan buku.",
+            "Murid membaca meja bersih, kain bersih dan buku bersih."
+          ]
+        },
+        {
+          "title": "Bina Frasa Berpandukan Gambar",
+          "steps": [
+            "Murid membentuk dua suku kata menggunakan kad huruf.",
+            "Murid menggabungkan suku kata menjadi perkataan.",
+            "Murid membina frasa berkaitan gambar barang bersih."
+          ]
+        },
+        {
+          "title": "Hasil Binaan Individu",
+          "steps": [
+            "Murid membentuk dua suku kata dan tiga perkataan.",
+            "Murid membina satu frasa bermakna secara individu.",
+            "Guru menyemak ketepatan binaan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 82,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog bilik bersih",
+      "activities": [
+        {
+          "title": "Baca Dialog Bilik Bersih",
+          "steps": [
+            "Guru memodelkan Bilik kamu bersih? dengan intonasi pertanyaan.",
+            "Guru membaca Ya, bilik saya bersih. dan Mari kemas bersama.",
+            "Murid membaca ketiga-tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Dialog Berpasangan",
+          "steps": [
+            "Murid membaca peranan secara bergilir.",
+            "Murid menyesuaikan intonasi pertanyaan, jawapan dan ajakan.",
+            "Pasangan membincangkan konteks mengemas bilik."
+          ]
+        },
+        {
+          "title": "Baca dan Fahami Dialog",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran dalam dialog.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 83,
+      "sp_code": "1.1.3",
+      "title": "Dengar ujaran menjaga kesihatan",
+      "activities": [
+        {
+          "title": "Dengar Ujaran Kesihatan",
+          "steps": [
+            "Guru memperdengarkan Minum air. dan Mana botol kamu?",
+            "Guru memperdengarkan Saya sudah makan. dan Mari berehat.",
+            "Murid mendengar perbezaan sebutan dan intonasi keempat-empat ujaran."
+          ]
+        },
+        {
+          "title": "Padanan Ujaran dan Intonasi",
+          "steps": [
+            "Murid mendengar semula satu ujaran pada satu masa.",
+            "Murid memilih kad ujaran atau jenis intonasi yang sepadan.",
+            "Guru menyemak padanan dan memperdengarkan semula contoh yang sukar."
+          ]
+        },
+        {
+          "title": "Pengecaman Empat Ujaran",
+          "steps": [
+            "Guru memperdengarkan empat ujaran tanpa petunjuk awal.",
+            "Murid mengecam sebutan atau intonasi setiap ujaran secara individu.",
+            "Guru mencatat bilangan pengecaman tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 84,
+      "sp_code": "2.1.2",
+      "title": "Sebut abjad dan suku kata makanan",
+      "activities": [
+        {
+          "title": "Sebut Abjad dan Suku Kata Makanan",
+          "steps": [
+            "Guru memodelkan nama N dan S.",
+            "Guru memperkenalkan sebutan na dan su melalui lagu.",
+            "Murid mengulang keempat-empat contoh dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Latihan Sebutan Berpasangan",
+          "steps": [
+            "Murid memilih kad N, S, na atau su.",
+            "Murid menyebut kad kepada pasangan secara bergilir.",
+            "Guru memberikan maklum balas untuk membetulkan sebutan."
+          ]
+        },
+        {
+          "title": "Sebut Empat Kad Individu",
+          "steps": [
+            "Guru menunjukkan empat kad dalam susunan rawak.",
+            "Murid menyebut setiap contoh secara individu.",
+            "Guru mencatat bilangan sebutan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 85,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog makanan sihat",
+      "activities": [
+        {
+          "title": "Baca Dialog Makanan Sihat",
+          "steps": [
+            "Guru memodelkan Apa kamu makan? dengan intonasi pertanyaan.",
+            "Guru membaca Saya makan nasi. dan Mari minum air.",
+            "Murid membaca ketiga-tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Makanan",
+          "steps": [
+            "Murid membaca dialog bersama pasangan mengikut peranan.",
+            "Murid menyesuaikan intonasi soalan, jawapan dan ajakan.",
+            "Pasangan membincangkan konteks makan dan minum."
+          ]
+        },
+        {
+          "title": "Baca dan Nyatakan Maksud",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran dalam dialog.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 86,
+      "sp_code": "4.2.2",
+      "title": "Tulis ayat amalan sihat",
+      "activities": [
+        {
+          "title": "Model Binaan Ayat Amalan Sihat",
+          "steps": [
+            "Guru menunjukkan ayat Saya minum air.",
+            "Guru menunjukkan ayat Ibu mencuci buah.",
+            "Murid mengenal pasti susunan perkataan, huruf besar dan noktah."
+          ]
+        },
+        {
+          "title": "Susun Kad Perkataan",
+          "steps": [
+            "Murid menyusun kad untuk membentuk dua ayat lengkap.",
+            "Murid membaca ayat yang dibina dan menyemak tanda baca.",
+            "Guru membimbing pembetulan susunan perkataan."
+          ]
+        },
+        {
+          "title": "Penulisan Dua Ayat Individu",
+          "steps": [
+            "Murid memilih gambar atau kata kunci amalan sihat.",
+            "Murid membina dan menulis dua ayat mudah.",
+            "Guru menyemak ketepatan binaan kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 87,
+      "sp_code": "3.2.2",
+      "title": "Baca maklumat sarapan",
+      "activities": [
+        {
+          "title": "Baca Petikan Sarapan",
+          "steps": [
+            "Guru membimbing bacaan Aina makan roti.",
+            "Murid membaca Ravi minum air. dan Mei makan buah.",
+            "Guru membimbing pengecaman nama dan makanan atau minuman."
+          ]
+        },
+        {
+          "title": "Cari Maklumat Sarapan",
+          "steps": [
+            "Murid mencari kata kunci bagi setiap watak.",
+            "Murid menjawab soalan berpandu tentang siapa makan atau minum sesuatu.",
+            "Murid menunjukkan ayat yang menyokong jawapan."
+          ]
+        },
+        {
+          "title": "Kefahaman Individu",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Murid menjawab dua soalan maklumat tanpa jawapan awal.",
+            "Guru menyemak ketepatan kedua-dua jawapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 88,
+      "sp_code": "2.1.3",
+      "title": "Sebut ujaran sarapan",
+      "activities": [
+        {
+          "title": "Model Ujaran Sarapan",
+          "steps": [
+            "Guru memperdengarkan perkataan nasi.",
+            "Guru memodelkan sebutan frasa nasi ibu.",
+            "Murid mendengar ayat Ibu makan nasi. dengan intonasi yang sesuai."
+          ]
+        },
+        {
+          "title": "Ulang Ujaran Bersama Rakan",
+          "steps": [
+            "Murid menyebut semula perkataan nasi kepada pasangan.",
+            "Murid mengulang frasa dan ayat secara bergilir.",
+            "Guru membimbing ketepatan sebutan dan intonasi."
+          ]
+        },
+        {
+          "title": "Sebutan Tiga Contoh Individu",
+          "steps": [
+            "Guru memperdengarkan semula tiga contoh.",
+            "Murid menyebut setiap contoh secara individu.",
+            "Guru menyemak sebutan dan intonasi ketiga-tiga contoh."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 89,
+      "sp_code": "1.1.3",
+      "title": "Dengar ujaran senaman",
+      "activities": [
+        {
+          "title": "Dengar Ujaran Senaman",
+          "steps": [
+            "Guru memperdengarkan Mari berjalan. dan Kamu sudah minum?",
+            "Guru memperdengarkan Saya mahu berehat. dan Bagus!",
+            "Murid mendengar perbezaan sebutan dan intonasi ujaran."
+          ]
+        },
+        {
+          "title": "Padankan Ujaran dengan Kad",
+          "steps": [
+            "Murid mendengar semula setiap ujaran.",
+            "Murid memilih kad ujaran atau jenis intonasi yang sepadan.",
+            "Guru membimbing pembetulan padanan."
+          ]
+        },
+        {
+          "title": "Pengecaman Individu",
+          "steps": [
+            "Guru memperdengarkan empat ujaran tanpa petunjuk awal.",
+            "Murid mengecam sebutan atau intonasi secara individu.",
+            "Guru merekodkan bilangan pengecaman tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 90,
+      "sp_code": "2.1.2",
+      "title": "Sebut abjad dan suku kata senaman",
+      "activities": [
+        {
+          "title": "Sebut Kad Abjad dan Suku Kata",
+          "steps": [
+            "Guru memodelkan nama abjad B dan K.",
+            "Guru memperkenalkan bunyi bo dan ka melalui lagu.",
+            "Murid menyebut semula empat contoh dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Latihan Sebutan Kad Senaman",
+          "steps": [
+            "Murid memilih kad B, K, bo atau ka.",
+            "Murid menyebut kad kepada pasangan secara bergilir.",
+            "Guru memberikan maklum balas terhadap sebutan."
+          ]
+        },
+        {
+          "title": "Empat Sebutan Individu",
+          "steps": [
+            "Guru menunjukkan empat kad dalam urutan rawak.",
+            "Murid menyebut setiap kad secara individu.",
+            "Guru mencatat bilangan sebutan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 91,
+      "sp_code": "3.2.1",
+      "title": "Baca dialog aktiviti fizikal",
+      "activities": [
+        {
+          "title": "Model Bacaan Dialog Aktiviti Fizikal",
+          "steps": [
+            "Guru memodelkan Kamu mahu bermain? dengan intonasi pertanyaan.",
+            "Guru membaca Ya, mari bermain bola. dan Kita berehat dahulu.",
+            "Murid membaca tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Permainan",
+          "steps": [
+            "Murid membaca peranan secara berpasangan.",
+            "Murid menyesuaikan intonasi pertanyaan, ajakan dan pernyataan.",
+            "Pasangan membincangkan situasi bermain dan berehat."
+          ]
+        },
+        {
+          "title": "Bacaan Individu dan Kefahaman",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 92,
+      "sp_code": "4.2.2",
+      "title": "Tulis ayat aktiviti sihat",
+      "activities": [
+        {
+          "title": "Binaan Ayat Aktiviti Sihat",
+          "steps": [
+            "Guru memodelkan Ali bermain bola.",
+            "Guru memodelkan Mei berjalan di taman.",
+            "Murid mengenal pasti susunan perkataan, huruf besar dan noktah."
+          ]
+        },
+        {
+          "title": "Susun Ayat daripada Kad",
+          "steps": [
+            "Murid menyusun kad perkataan menjadi dua ayat lengkap.",
+            "Murid membaca ayat dan menyemak tanda baca.",
+            "Guru membimbing pembetulan binaan ayat."
+          ]
+        },
+        {
+          "title": "Tulis Ayat Aktiviti Sihat",
+          "steps": [
+            "Murid memilih gambar atau kata kunci aktiviti sihat.",
+            "Murid menulis dua ayat mudah secara individu.",
+            "Guru menyemak ketepatan binaan kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 93,
+      "sp_code": "3.2.2",
+      "title": "Baca maklumat rutin sihat",
+      "activities": [
+        {
+          "title": "Baca Petikan Rutin Sihat",
+          "steps": [
+            "Guru membimbing bacaan Ravi berjalan di taman.",
+            "Murid membaca Mei minum air. dan Aina tidur awal.",
+            "Guru membimbing murid mengenal pasti pelaku dan kegiatan."
+          ]
+        },
+        {
+          "title": "Cari Maklumat Rutin",
+          "steps": [
+            "Murid mencari kata kunci tentang kegiatan setiap watak.",
+            "Murid menjawab soalan berpandu berdasarkan petikan.",
+            "Murid menunjukkan bahagian petikan yang mengandungi jawapan."
+          ]
+        },
+        {
+          "title": "Soalan Kefahaman Individu",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Murid menjawab dua soalan maklumat tanpa jawapan awal.",
+            "Guru menyemak ketepatan kedua-dua jawapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 94,
+      "sp_code": "2.1.3",
+      "title": "Sebut ujaran kebersihan gigi",
+      "activities": [
+        {
+          "title": "Model Ujaran Kebersihan Gigi",
+          "steps": [
+            "Guru memperdengarkan perkataan gigi.",
+            "Guru memodelkan sebutan frasa berus gigi.",
+            "Murid mendengar ayat Saya berus gigi. dengan intonasi sesuai."
+          ]
+        },
+        {
+          "title": "Latihan Ujaran Berpasangan",
+          "steps": [
+            "Murid menyebut perkataan gigi kepada pasangan.",
+            "Murid mengulang frasa dan ayat secara bergilir.",
+            "Guru membimbing sebutan serta intonasi yang tepat."
+          ]
+        },
+        {
+          "title": "Sebutan Tiga Ujaran Individu",
+          "steps": [
+            "Guru memperdengarkan tiga contoh secara bergilir.",
+            "Murid menyebut semula setiap contoh secara individu.",
+            "Guru menyemak sebutan dan intonasi."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 95,
+      "sp_code": "1.2.1",
+      "title": "Respons sopan menjaga kebersihan",
+      "activities": [
+        {
+          "title": "Dengar Ujaran Menjaga Kebersihan",
+          "steps": [
+            "Guru memperdengarkan Tolong simpan tisu. dan Mari cuci tangan.",
+            "Guru memperdengarkan Terima kasih kerana mengemas.",
+            "Murid mendengar contoh respons yang sesuai dan sopan."
+          ]
+        },
+        {
+          "title": "Latihan Respons Berpasangan",
+          "steps": [
+            "Murid mendengar ujaran daripada pasangan.",
+            "Murid memberikan respons lisan atau bukan lisan yang sesuai.",
+            "Guru membimbing murid memilih respons mengikut situasi."
+          ]
+        },
+        {
+          "title": "Respons Tiga Ujaran Individu",
+          "steps": [
+            "Guru memperdengarkan tiga ujaran dalam susunan baharu.",
+            "Murid memberikan respons secara individu.",
+            "Guru merekodkan bilangan respons sesuai dan sopan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 96,
+      "sp_code": "2.1.3",
+      "title": "Sebut ujaran bilik bersih",
+      "activities": [
+        {
+          "title": "Model Ujaran Bilik Bersih",
+          "steps": [
+            "Guru memperdengarkan perkataan bilik.",
+            "Guru memodelkan sebutan frasa bilik bersih.",
+            "Murid mendengar ayat Bilik saya bersih. dengan intonasi sesuai."
+          ]
+        },
+        {
+          "title": "Ulang Ujaran dengan Pasangan",
+          "steps": [
+            "Murid menyebut perkataan bilik secara bergilir.",
+            "Murid mengulang frasa dan ayat yang didengar kepada pasangan.",
+            "Guru membimbing pembetulan sebutan serta intonasi."
+          ]
+        },
+        {
+          "title": "Tiga Sebutan Individu",
+          "steps": [
+            "Guru memperdengarkan tiga contoh.",
+            "Murid menyebut semula setiap contoh secara individu.",
+            "Guru menyemak ketepatan sebutan dan intonasi."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 97,
+      "sp_code": "3.2.2",
+      "title": "Baca maklumat bilik bersih",
+      "activities": [
+        {
+          "title": "Bacaan Petikan Bilik Bersih",
+          "steps": [
+            "Guru membimbing bacaan Mei menyapu lantai.",
+            "Murid membaca Ali mengelap meja. dan Ravi menyusun buku.",
+            "Guru membimbing pengecaman pelaku serta kegiatan."
+          ]
+        },
+        {
+          "title": "Cari Kata Kunci Kegiatan Mengemas",
+          "steps": [
+            "Murid mengenal pasti nama watak dan kegiatan dalam petikan.",
+            "Murid menjawab soalan berpandu tentang siapa melakukan sesuatu.",
+            "Murid menunjukkan ayat yang menyokong jawapan."
+          ]
+        },
+        {
+          "title": "Kefahaman Bacaan Individu",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Murid menjawab dua soalan maklumat tanpa jawapan awal.",
+            "Guru menyemak ketepatan kedua-dua jawapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 98,
+      "sp_code": "4.1.1",
+      "title": "Corak label kebersihan",
+      "activities": [
+        {
+          "title": "Model Lakaran Label Kebersihan",
+          "steps": [
+            "Guru menunjukkan kad rekaan label kebersihan.",
+            "Guru memodelkan cara melakar garisan dan bulatan.",
+            "Guru menunjukkan arah melakar segi empat dengan betul."
+          ]
+        },
+        {
+          "title": "Latihan Corak Label",
+          "steps": [
+            "Murid meniru garisan dan bentuk yang ditunjukkan.",
+            "Murid melengkapkan corak berpandu pada kad.",
+            "Guru membimbing pembetulan bentuk lakaran."
+          ]
+        },
+        {
+          "title": "Hasil Dua Corak Individu",
+          "steps": [
+            "Murid memilih dua bentuk atau corak untuk label.",
+            "Murid melakar kedua-duanya secara individu.",
+            "Guru menyemak kejelasan kedua-dua lakaran."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 99,
+      "sp_code": "3.2.3",
+      "title": "Respons terhadap pesanan kebersihan",
+      "activities": [
+        {
+          "title": "Baca Pesanan Kebersihan",
+          "steps": [
+            "Guru membimbing bacaan Sila cuci tangan.",
+            "Murid membaca Tolong buang sampah ke tong. dan Terima kasih.",
+            "Guru membimbing murid memahami maksud setiap pesanan."
+          ]
+        },
+        {
+          "title": "Padanan Pesanan dan Respons",
+          "steps": [
+            "Murid membaca tiga kad bersama pasangan.",
+            "Murid memilih respons relevan dan sopan bagi setiap pesanan.",
+            "Guru menyemak hubungan antara pesanan dan respons."
+          ]
+        },
+        {
+          "title": "Respons Bacaan Individu",
+          "steps": [
+            "Murid membaca tiga kad secara individu.",
+            "Murid memberikan respons tanpa jawapan awal.",
+            "Guru mencatat jumlah respons relevan dan sopan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 100,
+      "sp_code": "2.2.1",
+      "title": "Ujaran sopan menjaga kebersihan di rumah dan sekolah",
+      "activities": [
+        {
+          "title": "Model Ujaran Sopan tentang Kebersihan",
+          "steps": [
+            "Guru memodelkan Ibu, boleh saya ambil sabun?",
+            "Guru memodelkan Cikgu, boleh saya buang sampah?",
+            "Murid berlatih menyebut kedua-dua ujaran serta Terima kasih."
+          ]
+        },
+        {
+          "title": "Dialog Rumah dan Sekolah",
+          "steps": [
+            "Murid melakonkan situasi meminta izin mengambil sabun di rumah.",
+            "Murid bertukar peranan untuk situasi meminta izin membuang sampah di sekolah.",
+            "Guru membimbing kesopanan ujaran mengikut pendengar."
+          ]
+        },
+        {
+          "title": "Lakonan Individu Dua Situasi",
+          "steps": [
+            "Murid menggunakan ujaran sopan dalam situasi rumah.",
+            "Murid menggunakan ujaran sopan dalam situasi sekolah.",
+            "Guru menyemak kesesuaian ujaran bagi kedua-dua situasi."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,14 @@ on:
       - 'audits/kp2027_bm_contextual_closure_candidates_178_20261204.json'
       - 'tools/qa_bm_kp2027_theme_draft_20261204.py'
       - '.github/workflows/bm-kp2027-theme-draft-qa-20261204.yml'
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/kp2027_bm_rpt_aligned.py'
+      - 'web/kp2027_bm_rph_web.py'
+      - 'web/kp2027_bm_theme_candidate_20261204.py'
+      - 'tools/qa_bm_kp2027_theme_draft_20261204.py'
+      - '.github/workflows/bm-kp2027-theme-draft-qa-20261204.yml'
   workflow_dispatch:
 permissions:
   contents: read

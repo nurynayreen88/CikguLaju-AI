@@ -1,0 +1,101 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_path": "audits/kp2027_bm_theme01_context_a001_033_20261204.json",
+  "source_blob": "55abffa13aad19496103e2b0c519f0dd2fb7cbb0",
+  "scope": "Expanded lesson-specific activities; preserve SK/SP, objectives, PBD and original files; numbering restarts per heading. Draft only; renderer integration and QA pending.",
+  "records": [
+    {
+      "pdp": 1,
+      "sp_code": "1.1.1",
+      "title": "Bunyi di Rumah",
+      "activities": [
+        {
+          "title": "Mengenal Bunyi di Rumah",
+          "steps": [
+            "Guru memperdengarkan bunyi ketukan pintu, air paip, sudu diketuk, loceng pintu dan jam secara bergilir.",
+            "Murid meneka sumber setiap bunyi sebelum guru menunjukkan kad gambar.",
+            "Guru membimbing murid menyebut nama sumber bunyi dengan tepat."
+          ]
+        },
+        {
+          "title": "Permainan Padanan Bunyi",
+          "steps": [
+            "Guru menyusun kad gambar lima sumber bunyi di hadapan murid.",
+            "Murid mendengar bunyi secara rawak dan memilih kad yang sepadan secara bergilir.",
+            "Guru membetulkan padanan dan memperdengarkan semula bunyi yang belum dikenal pasti."
+          ]
+        },
+        {
+          "title": "Mengenal Pasti Bunyi Secara Individu",
+          "steps": [
+            "Guru memperdengarkan lima bunyi dalam urutan baharu tanpa menunjukkan kad.",
+            "Murid menamakan sumber setiap bunyi secara individu.",
+            "Guru mencatat bilangan jawapan tepat daripada lima sebelum memberikan maklum balas."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 2,
+      "sp_code": "2.1.1",
+      "title": "Tiru Bunyi di Rumah",
+      "activities": [
+        {
+          "title": "Mengajuk Bunyi Berirama",
+          "steps": [
+            "Guru memodelkan bunyi ketukan pintu, jam dan air paip satu demi satu.",
+            "Murid mendengar dan mengajuk setiap bunyi mengikut contoh guru.",
+            "Guru membimbing murid mengajuk ketiga-tiga bunyi dalam permainan bahasa berirama."
+          ]
+        },
+        {
+          "title": "Latihan Bunyi Bersama Rakan",
+          "steps": [
+            "Murid memilih satu kad gambar pintu, jam atau paip.",
+            "Murid mengajuk bunyi berdasarkan kad yang dipilih kepada pasangan.",
+            "Pasangan meneka sumber bunyi dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Teka Tiga Bunyi",
+          "steps": [
+            "Murid mengajuk tiga bunyi secara individu tanpa menunjukkan kad.",
+            "Rakan meneka bunyi yang diajuk.",
+            "Guru merekodkan bilangan bunyi yang dapat dikenal pasti daripada tiga."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 3,
+      "sp_code": "3.1.1",
+      "title": "Simbol dan Abjad di Rumah",
+      "activities": [
+        {
+          "title": "Mengenal Simbol dan Abjad",
+          "steps": [
+            "Guru menunjukkan kad huruf A, I dan B melalui lagu abjad.",
+            "Guru menunjukkan simbol telefon dan suis serta menamakan setiap simbol.",
+            "Murid mengenal pasti kelima-lima kad dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Membezakan dan Memadankan Kad",
+          "steps": [
+            "Guru mencampurkan kad simbol dan abjad.",
+            "Murid mengasingkan simbol daripada abjad.",
+            "Murid memadankan kad dengan nama yang dibaca bersama guru."
+          ]
+        },
+        {
+          "title": "Kenal Pasti Lima Kad",
+          "steps": [
+            "Guru menunjukkan lima kad dalam susunan rawak.",
+            "Murid membaca nama atau mengenal pasti setiap kad secara individu.",
+            "Guru merekodkan bilangan respons betul daripada lima sebelum pembetulan."
+          ]
+        }
+      ]
+    }
+  ]
+}

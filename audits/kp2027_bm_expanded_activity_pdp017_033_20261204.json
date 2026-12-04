@@ -1,0 +1,535 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_path": "audits/kp2027_bm_theme01_context_a001_033_20261204.json",
+  "source_blob": "55abffa13aad19496103e2b0c519f0dd2fb7cbb0",
+  "scope": "17 lesson-specific expanded activity drafts; retain SK/SP, objectives, assessment and source. Renderer and QA pending.",
+  "records": [
+    {
+      "pdp": 17,
+      "sp_code": "3.1.3",
+      "title": "Baca Ayat tentang Keluarga",
+      "activities": [
+        {
+          "title": "Bacaan Perkataan dan Frasa",
+          "steps": [
+            "Guru menunjukkan kad ibu, bapa dan buku ibu.",
+            "Murid membaca perkataan sebelum membaca frasa buku ibu.",
+            "Guru memodelkan bacaan Ibu membaca buku. dan Bapa membaca buku."
+          ]
+        },
+        {
+          "title": "Baca Ayat Bersama Pasangan",
+          "steps": [
+            "Murid membaca kad perkataan dan frasa secara bergilir.",
+            "Murid menyusun kad mengikut contoh dua ayat.",
+            "Pasangan membaca ayat lengkap dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Bacaan Individu",
+          "steps": [
+            "Guru menunjukkan dua ayat dalam susunan baharu.",
+            "Murid membaca kedua-dua ayat secara individu.",
+            "Guru menyemak sebutan murid dan membimbing pembetulan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 18,
+      "sp_code": "1.1.2",
+      "title": "Dengar Bunyi Suku Kata Barang Rumah",
+      "activities": [
+        {
+          "title": "Dengar Abjad dan Bunyi Suku Kata",
+          "steps": [
+            "Guru memperdengarkan nama abjad M dan S.",
+            "Guru memperdengarkan bunyi me dan su melalui lagu berirama.",
+            "Murid mengecam empat contoh melalui permainan bahasa."
+          ]
+        },
+        {
+          "title": "Padanan Bunyi dengan Kad",
+          "steps": [
+            "Guru menyediakan kad M, S, me dan su.",
+            "Murid memilih kad sepadan selepas mendengar satu contoh.",
+            "Rakan menyemak pilihan bersama guru."
+          ]
+        },
+        {
+          "title": "Dengar Empat Contoh",
+          "steps": [
+            "Guru memperdengarkan empat contoh dalam susunan baharu.",
+            "Murid menunjukkan kad sepadan secara individu.",
+            "Guru merekodkan bilangan respons tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 19,
+      "sp_code": "2.1.2",
+      "title": "Sebut Abjad dan Suku Kata Aktiviti Rumah",
+      "activities": [
+        {
+          "title": "Sebut Abjad dan Suku Kata",
+          "steps": [
+            "Guru memodelkan nama abjad K dan B.",
+            "Guru menunjukkan cara menyebut ka dan ba melalui lagu.",
+            "Murid mengulang empat sebutan dalam permainan bahasa."
+          ]
+        },
+        {
+          "title": "Latihan Sebutan dengan Rakan",
+          "steps": [
+            "Murid memilih kad K, B, ka atau ba.",
+            "Murid menyebut kad kepada pasangan secara bergilir.",
+            "Guru memberi maklum balas terhadap sebutan yang kurang tepat."
+          ]
+        },
+        {
+          "title": "Semakan Sebutan Individu",
+          "steps": [
+            "Guru menunjukkan empat kad dalam susunan rawak.",
+            "Murid menyebut setiap kad secara individu.",
+            "Guru mencatat bilangan sebutan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 20,
+      "sp_code": "3.1.2",
+      "title": "Baca Perkataan Makanan Keluarga",
+      "activities": [
+        {
+          "title": "Baca Suku Kata Makanan",
+          "steps": [
+            "Guru membimbing bacaan na-si, su-su, ro-ti dan sa-yur melalui lagu.",
+            "Murid membaca setiap suku kata mengikut contoh guru.",
+            "Murid mencantumkan sebutan untuk membaca perkataan."
+          ]
+        },
+        {
+          "title": "Padankan Kad Makanan",
+          "steps": [
+            "Murid memilih dua kad suku kata untuk membentuk perkataan.",
+            "Murid membaca perkataan kepada pasangan.",
+            "Pasangan menyemak padanan suku kata dan bertukar peranan."
+          ]
+        },
+        {
+          "title": "Baca Empat Kad Makanan",
+          "steps": [
+            "Guru menunjukkan empat kad dalam urutan baharu.",
+            "Murid membaca setiap kad secara individu.",
+            "Guru merekodkan jumlah bacaan tepat sebelum pembetulan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 21,
+      "sp_code": "4.1.2",
+      "title": "Tekap Abjad pada Label Barang",
+      "activities": [
+        {
+          "title": "Tunjuk Cara Menekap Abjad",
+          "steps": [
+            "Guru menunjukkan bentuk abjad M, S dan K.",
+            "Guru memodelkan titik mula dan arah menekap setiap abjad.",
+            "Murid meneliti bentuk serta arah pergerakan pensel."
+          ]
+        },
+        {
+          "title": "Bentuk dan Tekap Label",
+          "steps": [
+            "Murid membentuk M, S dan K menggunakan plastisin.",
+            "Murid menekap contoh huruf berpandu.",
+            "Guru membimbing murid membetulkan bentuk dan arah tekapan."
+          ]
+        },
+        {
+          "title": "Hasil Tiga Abjad",
+          "steps": [
+            "Murid membentuk tiga abjad secara individu.",
+            "Murid menekap ketiga-tiga abjad pada contoh label.",
+            "Guru menyemak bentuk dan arah tekapan bagi setiap abjad."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 22,
+      "sp_code": "3.1.3",
+      "title": "Baca Ayat Makan Bersama",
+      "activities": [
+        {
+          "title": "Bacaan tentang Makanan",
+          "steps": [
+            "Guru memperkenalkan perkataan nasi dan susu serta frasa nasi ibu.",
+            "Murid membaca kad secara berpandu.",
+            "Guru memodelkan bacaan Ibu makan nasi. dan Adik minum susu."
+          ]
+        },
+        {
+          "title": "Latihan Bacaan Ayat",
+          "steps": [
+            "Murid membaca kad perkataan dan frasa secara bergilir.",
+            "Murid membaca dua ayat bersama pasangan.",
+            "Guru membimbing sebutan perkataan yang belum dikuasai."
+          ]
+        },
+        {
+          "title": "Baca Dua Ayat",
+          "steps": [
+            "Guru menunjukkan kedua-dua ayat tanpa bantuan bacaan awal.",
+            "Murid membaca ayat secara individu.",
+            "Guru menyemak ketepatan sebutan bagi kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 23,
+      "sp_code": "1.1.3",
+      "title": "Dengar Ujaran di Rumah",
+      "activities": [
+        {
+          "title": "Mengecam Ujaran di Rumah",
+          "steps": [
+            "Guru memperdengarkan Ibu baca buku. dan Adik, mari makan.",
+            "Guru memperdengarkan Mana buku? dan Ayah sudah pulang.",
+            "Murid mendengar perbezaan sebutan dan intonasi setiap ujaran."
+          ]
+        },
+        {
+          "title": "Padanan Maksud Ujaran",
+          "steps": [
+            "Murid mendengar semula satu ujaran pada satu masa.",
+            "Murid memilih kad perkataan, frasa atau maksud yang sepadan.",
+            "Guru menyemak pilihan dan memperdengarkan semula ujaran yang sukar."
+          ]
+        },
+        {
+          "title": "Dengar dan Kenal Pasti",
+          "steps": [
+            "Guru memperdengarkan empat ujaran tanpa petunjuk awal.",
+            "Murid memilih padanan bagi setiap ujaran secara individu.",
+            "Guru merekodkan jumlah padanan tepat daripada empat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 24,
+      "sp_code": "2.1.3",
+      "title": "Sebut Ujaran Keluarga",
+      "activities": [
+        {
+          "title": "Model Sebutan Ujaran",
+          "steps": [
+            "Guru memperdengarkan perkataan buku.",
+            "Guru memodelkan sebutan frasa buku ibu.",
+            "Murid mendengar dan meniru ayat Ibu baca buku. dengan intonasi sesuai."
+          ]
+        },
+        {
+          "title": "Ulang Ujaran Berpasangan",
+          "steps": [
+            "Murid menyebut perkataan buku kepada pasangan.",
+            "Murid mengulang frasa dan ayat secara bergilir.",
+            "Guru membimbing ketepatan sebutan dan intonasi."
+          ]
+        },
+        {
+          "title": "Sebutan Tiga Contoh",
+          "steps": [
+            "Guru memperdengarkan semula tiga contoh.",
+            "Murid menyebut setiap contoh secara individu.",
+            "Guru menyemak sebutan dan intonasi ketiga-tiga ujaran."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 25,
+      "sp_code": "3.1.3",
+      "title": "Baca Ayat Aktiviti Bersama",
+      "activities": [
+        {
+          "title": "Bacaan Aktiviti Bersama",
+          "steps": [
+            "Guru menunjukkan perkataan bola dan buku serta frasa bola adik.",
+            "Murid membaca kad perkataan dan frasa secara berpandu.",
+            "Guru memodelkan Adik bermain bola. dan Kakak membaca buku."
+          ]
+        },
+        {
+          "title": "Baca Ayat dengan Pasangan",
+          "steps": [
+            "Murid membaca kad perkataan dan frasa secara bergilir.",
+            "Murid membaca kedua-dua ayat bersama pasangan.",
+            "Guru membimbing sebutan yang belum tepat."
+          ]
+        },
+        {
+          "title": "Bacaan Dua Ayat Individu",
+          "steps": [
+            "Guru menunjukkan dua ayat dalam susunan baharu.",
+            "Murid membaca ayat tanpa bantuan pasangan.",
+            "Guru menyemak ketepatan sebutan bagi kedua-dua ayat."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 26,
+      "sp_code": "4.1.3",
+      "title": "Salin Perkataan dan Ayat Keluarga",
+      "activities": [
+        {
+          "title": "Tunjuk Cara Menyalin",
+          "steps": [
+            "Guru memodelkan penyalinan B dan ba.",
+            "Guru menunjukkan cara menyalin bapa dan buku bapa.",
+            "Guru memodelkan penyalinan Bapa membaca buku dengan bentuk dan jarak yang tepat."
+          ]
+        },
+        {
+          "title": "Latihan Salinan Berpandu",
+          "steps": [
+            "Murid menyalin huruf B dan suku kata ba.",
+            "Murid menyalin perkataan bapa dan frasa buku bapa.",
+            "Guru membimbing bentuk huruf, ejaan dan jarak tulisan."
+          ]
+        },
+        {
+          "title": "Salinan Lima Jenis Item",
+          "steps": [
+            "Murid menyalin huruf, suku kata, perkataan, frasa dan ayat secara individu.",
+            "Murid menyemak bentuk huruf, ejaan dan jarak tulisan sendiri.",
+            "Guru memeriksa kelima-lima item berdasarkan kebolehbacaan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 27,
+      "sp_code": "3.2.1",
+      "title": "Baca Dialog Keluarga dengan Intonasi",
+      "activities": [
+        {
+          "title": "Bacaan Dialog Keluarga",
+          "steps": [
+            "Guru memodelkan Mana buku adik? dengan intonasi pertanyaan.",
+            "Guru membaca Buku di meja. dan Mari baca buku.",
+            "Murid mengulang ketiga-tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Berpasangan",
+          "steps": [
+            "Murid membaca dialog secara bergilir mengikut peranan.",
+            "Murid membezakan intonasi pertanyaan, pernyataan dan ajakan.",
+            "Pasangan membincangkan situasi yang sesuai bagi dialog tersebut."
+          ]
+        },
+        {
+          "title": "Bacaan dan Kefahaman Dialog",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menyatakan maksud satu ujaran dalam dialog.",
+            "Guru menyemak intonasi dan ketepatan konteks yang dinyatakan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 28,
+      "sp_code": "1.2.1",
+      "title": "Dengar dan Beri Respons Sopan di Rumah",
+      "activities": [
+        {
+          "title": "Dengar Ujaran Sopan",
+          "steps": [
+            "Guru memperdengarkan Tolong ambil buku. dan Mari makan bersama.",
+            "Guru memperdengarkan Terima kasih kerana membantu.",
+            "Murid mendengar dan meneliti contoh respons yang dimodelkan guru."
+          ]
+        },
+        {
+          "title": "Pilih Respons yang Sesuai",
+          "steps": [
+            "Murid mendengar satu ujaran pada satu masa.",
+            "Murid berlatih memberikan respons lisan atau tindakan bukan lisan.",
+            "Guru membimbing murid memilih respons sopan mengikut situasi."
+          ]
+        },
+        {
+          "title": "Respons Individu",
+          "steps": [
+            "Guru memperdengarkan tiga ujaran tanpa memberikan jawapan awal.",
+            "Murid memberikan respons sesuai bagi setiap ujaran.",
+            "Guru merekodkan jumlah respons sesuai daripada tiga."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 29,
+      "sp_code": "2.2.1",
+      "title": "Ujaran Sopan di Rumah dan Sekolah",
+      "activities": [
+        {
+          "title": "Ujaran Meminta Izin dan Berterima Kasih",
+          "steps": [
+            "Guru memodelkan Boleh saya pinjam buku, ibu?",
+            "Guru memodelkan Cikgu, boleh saya masuk?",
+            "Murid berlatih menyebut Terima kasih dengan sopan."
+          ]
+        },
+        {
+          "title": "Latihan Dialog Rumah dan Sekolah",
+          "steps": [
+            "Murid berpasangan untuk melakonkan situasi meminjam buku di rumah.",
+            "Murid bertukar peranan untuk situasi meminta izin masuk kelas.",
+            "Guru memberi maklum balas tentang kesesuaian ujaran."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Situasi",
+          "steps": [
+            "Murid menggunakan ujaran sopan dalam satu situasi rumah.",
+            "Murid menggunakan ujaran sopan dalam satu situasi sekolah.",
+            "Guru menyemak kesesuaian ujaran dalam kedua-dua lakonan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 30,
+      "sp_code": "3.2.1",
+      "title": "Baca Dialog Meminta Izin",
+      "activities": [
+        {
+          "title": "Bacaan Dialog Meminta Izin",
+          "steps": [
+            "Guru memodelkan Boleh saya bermain? dengan intonasi pertanyaan.",
+            "Guru membaca Boleh, selepas makan. dan Terima kasih, ibu.",
+            "Murid mengulang tiga ayat mengikut tanda baca."
+          ]
+        },
+        {
+          "title": "Dialog Berpasangan",
+          "steps": [
+            "Murid membaca peranan anak dan ibu secara bergilir.",
+            "Murid menyesuaikan intonasi pertanyaan serta jawapan.",
+            "Pasangan membincangkan konteks meminta izin bermain."
+          ]
+        },
+        {
+          "title": "Baca Dialog Individu",
+          "steps": [
+            "Murid membaca tiga ayat secara individu.",
+            "Murid menerangkan maksud satu ujaran dalam dialog.",
+            "Guru menyemak intonasi dan ketepatan konteks."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 31,
+      "sp_code": "4.2.1",
+      "title": "Bina Suku Kata, Perkataan dan Frasa Keluarga",
+      "activities": [
+        {
+          "title": "Bina Suku Kata dan Perkataan",
+          "steps": [
+            "Guru menunjukkan pembentukan ba daripada b dan a serta ju daripada j dan u.",
+            "Guru menggabungkan suku kata untuk membina baju, buku dan bola.",
+            "Murid membaca contoh frasa baju ibu, buku bapa dan bola adik."
+          ]
+        },
+        {
+          "title": "Latihan Binaan Berpandu",
+          "steps": [
+            "Murid membentuk dua suku kata menggunakan kad huruf.",
+            "Murid menggabungkan suku kata untuk membina perkataan.",
+            "Murid membina frasa berdasarkan gambar dengan bimbingan guru."
+          ]
+        },
+        {
+          "title": "Hasil Binaan Individu",
+          "steps": [
+            "Murid membentuk dua suku kata dan tiga perkataan secara individu.",
+            "Murid membina satu frasa yang bermakna.",
+            "Guru menyemak ketepatan binaan dan makna frasa."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 32,
+      "sp_code": "3.2.2",
+      "title": "Baca Maklumat Kegiatan Keluarga",
+      "activities": [
+        {
+          "title": "Baca Petikan Kegiatan Keluarga",
+          "steps": [
+            "Guru membimbing bacaan Ibu membaca buku.",
+            "Murid membaca Bapa menyusun kasut. dan Adik menyimpan bola.",
+            "Guru membimbing murid mengenal pasti pelaku dan kegiatan."
+          ]
+        },
+        {
+          "title": "Cari Maklumat dalam Petikan",
+          "steps": [
+            "Murid mencari kata kunci bagi kegiatan setiap ahli keluarga.",
+            "Murid menjawab soalan berpandu tentang maklumat yang dibaca.",
+            "Guru meminta murid menunjukkan bahagian petikan yang menyokong jawapan."
+          ]
+        },
+        {
+          "title": "Kefahaman Bacaan Individu",
+          "steps": [
+            "Murid membaca petikan secara individu.",
+            "Murid menjawab dua soalan berdasarkan maklumat petikan tanpa jawapan awal.",
+            "Guru menyemak ketepatan kedua-dua jawapan."
+          ]
+        }
+      ]
+    },
+    {
+      "pdp": 33,
+      "sp_code": "2.2.2",
+      "title": "Ujaran Sopan kepada Ahli Keluarga",
+      "activities": [
+        {
+          "title": "Ungkapan Sopan Mengikut Situasi",
+          "steps": [
+            "Guru memodelkan ungkapan meminta izin bermain.",
+            "Guru menunjukkan ungkapan meminta bantuan mengambil buku.",
+            "Murid meniru ungkapan berterima kasih selepas dibantu."
+          ]
+        },
+        {
+          "title": "Latihan Ungkapan Bersama Rakan",
+          "steps": [
+            "Murid berlatih ungkapan mengikut tiga situasi keluarga.",
+            "Murid menyesuaikan ungkapan dengan pendengar dan tujuan ujaran.",
+            "Guru memberi maklum balas tentang kesopanan dan kesesuaian ungkapan."
+          ]
+        },
+        {
+          "title": "Lakonan Dua Konteks",
+          "steps": [
+            "Murid memilih dua daripada tiga konteks yang dipelajari.",
+            "Murid melakonkan setiap situasi bersama guru atau rakan.",
+            "Guru menyemak penggunaan dua ungkapan sopan yang sesuai."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+name: BM KP2027 premium Themes 1–6 print QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/kp2027_bm_premium_candidate_20261204.py'
+      - 'audits/kp2027_bm_expanded_activity_*.json'
+      - '.github/workflows/bm-kp2027-premium-theme1-qa.yml'
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install python-docx pymupdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - name: Verify 178 Word files and PDF conversions
+        run: |
+          mkdir -p qa-premium/word qa-premium/pdf
+          python - <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          from docx import Document
+          from web.kp2027_bm_premium_candidate_20261204 import draft_word, expanded
+          for n in range(1,179):
+              raw=draft_word(n)
+              d=Document(BytesIO(raw))
+              assert len(d.tables)==4
+              assert d.tables[0].cell(0,0).text.startswith("Subjek")
+              assert d.tables[0].cell(0,1).text.startswith("Maklumat Kelas")
+              assert all(abs(sum(c.width.cm for c in t.columns)-18.5)<0.03 for t in d.tables)
+              p=d.tables[2].cell(1,1).paragraphs
+              assert len(p)==12
+              for i,a in enumerate(expanded()[n]):
+                  assert p[4*i].runs[0].bold
+                  assert p[4*i].text.startswith(f"Aktiviti {i+1}")
+                  for j,step in enumerate(a["steps"],1):
+                      assert p[4*i+j].text==f"{j}.\t{step}"
+              Path(f"qa-premium/word/PdP{n:03d}.docx").write_bytes(raw)
+          PY
+          libreoffice -env:UserInstallation=file:///tmp/bm-premium-qa --headless --convert-to pdf --outdir qa-premium/pdf qa-premium/word/*.docx
+          python - <<'PY'
+          import fitz
+          from pathlib import Path
+          from web.kp2027_bm_theme_candidate_20261204 import candidate_lesson
+          from web.kp2027_bm_premium_candidate_20261204 import expanded
+          def norm(t):return " ".join(t.split())
+          paths=sorted(Path("qa-premium/pdf").glob("*.pdf"))
+          assert len(paths)==178
+          for n,path in enumerate(paths,1):
+              with fitz.open(path) as d:
+                  assert len(d)==1,(path,len(d))
+                  p=d[0]
+                  assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
+                  text=norm(p.get_text())
+                  r=candidate_lesson(n)
+                  for value in (r["title"],r["sk"],r["sp"],r["criteria"],*([s for a in expanded()[n] for s in a["steps"]])):
+                      assert norm(value) in text,(n,value)
+                  assert p.search_for("Subjek")[0].x0 < p.search_for("Maklumat Kelas")[0].x0
+                  print("PASS",path)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bm-premium-themes1-6-word-pdf
+          path: qa-premium/
+          retention-days: 7

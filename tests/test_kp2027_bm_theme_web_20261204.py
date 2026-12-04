@@ -5,6 +5,10 @@ from flask import Flask
 from web import kp2027_bm_rph_web as web
 from web import kp2027_bm_rpt_aligned as bm
 from web import kp2027_bm_theme_candidate_20261204 as candidate
+from web import kp2027_bm_premium_candidate_20261204 as premium
+from web import rpt_word_master_remote as converter
+from docx import Document
+from io import BytesIO
 
 class TestThemeBank(unittest.TestCase):
     def test_opt_in_catalogue_and_download_identity(self):
@@ -40,11 +44,24 @@ class TestThemeBank(unittest.TestCase):
                 self.assertEqual(client.get(base+"/available?bank=legacy").get_json(),legacy)
                 self.assertEqual(client.post(base+"/download",json={**payload,"rph_variant":"5p"},headers=headers).status_code,404)
                 self.assertEqual(client.post(base+"/download",json={**payload,"group":"B"},headers=headers).status_code,404)
-                with patch.object(bm,"_docx",return_value=b"PK"+b"x"*3000) as renderer:
-                    res=client.post(base+"/download",json=payload,headers=headers)
-                    self.assertEqual(res.status_code,200)
-                    self.assertEqual(res.headers["X-RPH-Bank"],web.THEME_BANK)
-                    self.assertEqual(renderer.call_args.args[0],candidate.candidate_lesson(1))
+                res=client.post(base+"/download",json=payload,headers=headers)
+                self.assertEqual(res.status_code,200)
+                self.assertEqual(res.headers["X-RPH-Bank"],web.THEME_BANK)
+                doc=Document(BytesIO(res.data))
+                self.assertIn("Subjek",doc.tables[0].cell(0,0).text)
+                self.assertIn("Maklumat Kelas",doc.tables[0].cell(0,1).text)
+                self.assertIn("Aktiviti 1",doc.tables[2].cell(1,1).text)
+                self.assertIn("3.\t",doc.tables[2].cell(1,1).text)
+                with patch.object(converter,"convert",return_value=b"%PDF-"+b"x"*9000) as convert:
+                    pdf=client.post(base+"/download",json={**payload,"format":"pdf"},headers=headers)
+                    self.assertEqual(pdf.status_code,200)
+                    source=Document(BytesIO(convert.call_args.args[0]))
+                    self.assertEqual(source.tables[2].cell(1,1).text,doc.tables[2].cell(1,1).text)
+                    self.assertEqual(convert.call_args.args[1],1)
+                with patch.object(converter,"convert",side_effect=RuntimeError("unavailable")):
+                    failed=client.post(base+"/download",json={**payload,"format":"pdf"},headers=headers)
+                    self.assertEqual(failed.status_code,503)
+                    self.assertEqual(failed.get_json()["code"],"RPH_RENDER_UNAVAILABLE")
                 with patch.object(bm,"render",return_value=b"PK"+b"x"*3000) as old:
                     res=client.post(base+"/download",json={"group":"A","lesson":1,"format":"word"},headers=headers)
                     self.assertEqual(res.status_code,200)
