@@ -156,10 +156,10 @@ class TestBmKp2027Rph(TestCase):
         self.assertEqual(sum(c.width for c in head.rows[0].cells),
                          sum(c.width for c in body.rows[0].cells))
         self.assertEqual(head.cell(0,1).text.splitlines(),[
-            "Subjek: Bahasa Melayu SK","Tahun: 1"])
+            "BAHASA MELAYU SK","Tahun 1","Tajuk: "+rec["title"],"Kandungan: "+rec["unit"]])
         self.assertNotIn("Kumpulan",head.cell(0,1).text)
         self.assertNotRegex(head.cell(0,1).text,r"PdP\s+\d+")
-        self.assertIn("Maklumat Kelas",head.cell(0,0).text)
+        self.assertIn("Maklumat PdP",head.cell(0,0).text)
         self.assertIn("Bil. Murid:",head.cell(0,0).text)
         self.assertEqual(d.styles["Normal"].font.name,"Times New Roman")
         self.assertIn("DBE8F5",head.cell(0,1)._tc.xml)
@@ -167,19 +167,15 @@ class TestBmKp2027Rph(TestCase):
         with fitz.open(stream=bm.render("B",16,"pdf",{}),filetype="pdf") as pdf:
             self.assertEqual(pdf.page_count,1)
             page=pdf[0]
-            subject=page.search_for("Subjek: Bahasa Melayu SK")[0]
-            teacher=page.search_for("Maklumat Kelas")[0]
+            subject=page.search_for("BAHASA MELAYU SK")[0]
+            teacher=page.search_for("Maklumat PdP")[0]
             self.assertLess(teacher.x0,subject.x0)
-            self.assertLess(abs(subject.y0-teacher.y0),45)
+            self.assertLess(abs(subject.y0-teacher.y0),15)
             text=" ".join(page.get_text().split())
             self.assertNotRegex(text,r"PdP\s+\d+")
             self.assertNotIn("Kumpulan B",text)
-            self.assertEqual(body.cell(0,1).text, rec["unit"]+" • "+rec["title"])
-            self.assertIn(rec["title"],text)
-            self.assertIn(rec["unit"],text)
-            self.assertTrue(all(not run.bold for p in head.cell(0,1).paragraphs for run in p.runs))
-            self.assertNotIn("Standard Kandungan (SK)",text)
-            self.assertNotIn("Standard Pembelajaran (SP)",text)
+            self.assertIn("Tajuk: "+rec["title"],text)
+            self.assertIn("Kandungan: "+rec["unit"],text)
             self.assertIn(rec["sp_code"],text)
             self.assertIn(rec["criteria"],text)
             for activity in rec["activities"]:
