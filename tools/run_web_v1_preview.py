@@ -37,16 +37,16 @@ app.register_blueprint(create_unified_rph_blueprint())
 
 @app.get("/")
 def preview():
-    switches = (
-        ("CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED","cikgulaju-english-v2-enabled"),
-        ("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_ENABLED","cikgulaju-english-sjk-enabled"),
-    )
-    active = [name for flag,name in switches if os.environ.get(flag) == "1"]
-    if active:
-        page = PREVIEW.read_text(encoding="utf-8")
-        for name in active:
-            page = page.replace(f'<meta name="{name}" content="0">',
-                f'<meta name="{name}" content="1">',1)
+    page = None
+    if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED") == "1":
+        page = PREVIEW.read_text(encoding="utf-8").replace(
+            '<meta name="cikgulaju-english-v2-enabled" content="0">',
+            '<meta name="cikgulaju-english-v2-enabled" content="1">', 1)
+    if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_ENABLED") == "1":
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-english-sjk-enabled" content="0">',
+            '<meta name="cikgulaju-english-sjk-enabled" content="1">', 1)
+    if page is not None:
         response = app.response_class(page,mimetype="text/html")
     else:
         response = send_file(PREVIEW,mimetype="text/html",conditional=True)
