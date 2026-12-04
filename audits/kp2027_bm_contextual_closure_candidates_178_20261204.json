@@ -395,7 +395,7 @@
       "skill": "Membaca",
       "sp_code": "3.2.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca satu maklumat daripada bahan perpustakaan. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid membaca satu ayat tentang perpustakaan dengan intonasi sesuai. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid membaca tiga ayat dengan intonasi sesuai dan menyatakan satu konteks tepat."
     },
@@ -406,7 +406,7 @@
       "skill": "Menulis",
       "sp_code": "4.2.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menunjukkan hasil tulisan berkaitan barang komuniti. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid menunjukkan frasa barang komuniti yang dibina. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid membentuk dua suku kata, tiga perkataan dan satu frasa yang bermakna."
     },
@@ -417,7 +417,7 @@
       "skill": "Membaca",
       "sp_code": "3.2.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menyatakan respons berdasarkan bahan gotong-royong. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid menjawab satu soalan daripada petikan gotong-royong. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat."
     },
@@ -439,8 +439,8 @@
       "skill": "Mendengar",
       "sp_code": "1.2.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid mengucapkan satu ungkapan sesuai kepada jiran. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid memberi respons sopan kepada ucapan jiran yang didengar. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan."
     },
     {
@@ -450,8 +450,8 @@
       "skill": "Bertutur",
       "sp_code": "2.2.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca satu maklumat berkaitan pusat komuniti. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid menyebut satu ujaran sopan dalam situasi di pusat komuniti. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menggunakan dua ujaran sopan yang sesuai dengan konteks."
     },
     {
@@ -461,7 +461,7 @@
       "skill": "Membaca",
       "sp_code": "3.2.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menunjukkan respons bacaan berkaitan perpustakaan komuniti. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid menjawab satu soalan daripada petikan perpustakaan komuniti. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat."
     },
@@ -527,7 +527,7 @@
       "skill": "Membaca",
       "sp_code": "3.2.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca satu maklumat daripada bahan taman kejiranan. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid menjawab satu soalan daripada petikan taman kejiranan. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menjawab dua soalan maklumat berdasarkan petikan dengan tepat."
     },
@@ -571,7 +571,7 @@
       "skill": "Mendengar",
       "sp_code": "1.2.3",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid memberi respons kepada arahan mengemas yang didengar. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid memberi respons sopan dan melaksanakan satu arahan mengemas. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid memberi respons sopan dan melaksanakan sekurang-kurangnya dua daripada tiga arahan dengan tepat."
     },
@@ -593,7 +593,7 @@
       "skill": "Membaca",
       "sp_code": "3.2.3",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca satu maklumat daripada notis perpustakaan. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid membaca notis perpustakaan dan memberi respons sopan. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid memberikan sekurang-kurangnya dua respons relevan dan sopan daripada tiga bahan bacaan."
     },
@@ -615,7 +615,7 @@
       "skill": "Membaca",
       "sp_code": "3.1.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid memberi respons kepada ujaran berkaitan kemudahan awam. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid menunjukkan satu simbol atau abjad kemudahan awam pada kad bacaan. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad."
     },
@@ -626,7 +626,7 @@
       "skill": "Bertutur",
       "sp_code": "2.3.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menyampaikan satu ujaran tentang membantu jiran. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid menceritakan semula satu peristiwa daripada kisah membantu jiran. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menceritakan tiga peristiwa mengikut turutan dan menyatakan satu nilai murni."
     },
@@ -637,8 +637,8 @@
       "skill": "Mendengar",
       "sp_code": "1.2.3",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca arahan menjaga ruang bersama dan memberi respons. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid memberi respons sopan dan melaksanakan satu arahan menjaga ruang bersama yang didengar. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid memberi respons sopan dan melaksanakan sekurang-kurangnya dua daripada tiga arahan dengan tepat."
     },
     {
@@ -648,8 +648,8 @@
       "skill": "Bertutur",
       "sp_code": "2.3.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menunjukkan hasil tulisan tentang keluarga berkongsi. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid menyampaikan satu maklumat tentang keluarga berkongsi secara sopan. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menyampaikan sekurang-kurangnya tiga maklumat diri dan keluarga secara spontan dan sopan."
     },
     {
@@ -670,8 +670,8 @@
       "skill": "Menulis",
       "sp_code": "4.1.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menyampaikan respons tentang corak poster komuniti. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid menunjukkan satu corak poster komuniti yang dilakar. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menghasilkan sekurang-kurangnya dua bentuk atau corak yang jelas."
     },
     {
@@ -681,7 +681,7 @@
       "skill": "Membaca",
       "sp_code": "3.1.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid memilih simbol pusat komuniti daripada rangsangan yang didengar. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid mengenal pasti satu simbol pusat komuniti pada kad bacaan. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad."
     },
@@ -692,8 +692,8 @@
       "skill": "Mendengar",
       "sp_code": "1.2.4",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menyampaikan satu pertanyaan sopan di rumah atau sekolah. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid menjawab satu pertanyaan di rumah atau sekolah yang didengar secara sopan. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menjawab sekurang-kurangnya dua daripada tiga pertanyaan secara relevan dan sopan."
     },
     {
@@ -703,8 +703,8 @@
       "skill": "Bertutur",
       "sp_code": "2.3.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca satu maklumat daripada kisah berkongsi buku. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid menceritakan semula satu peristiwa daripada kisah berkongsi buku. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menceritakan tiga peristiwa mengikut turutan dan menyatakan satu nilai murni."
     },
     {
@@ -714,7 +714,7 @@
       "skill": "Membaca",
       "sp_code": "3.1.1",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menunjukkan abjad pada papan tanda yang telah ditulis. Guru mengukuhkan jawapan atau hasil murid.",
+      "closure": "Murid mengenal pasti satu abjad pada papan tanda. Guru mengukuhkan jawapan atau hasil murid.",
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad."
     },
@@ -725,8 +725,8 @@
       "skill": "Menulis",
       "sp_code": "4.1.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid membaca satu abjad pada kad kemudahan awam. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid menunjukkan abjad yang ditekap pada kad kemudahan awam. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid membentuk dan menekap tiga abjad dengan betul."
     },
     {
@@ -736,8 +736,8 @@
       "skill": "Membaca",
       "sp_code": "3.1.2",
       "source_candidate_blob": "07cd847d4602409d263c1a17a1ac3b1b891cbfa2",
-      "closure": "Murid menyebut satu perkataan komuniti dengan jelas. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid membaca satu perkataan komuniti pada kad pilihan. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat."
     },
     {
@@ -1176,8 +1176,8 @@
       "skill": "Mendengar",
       "sp_code": "1.2.2",
       "source_candidate_blob": "807eee912d57f72c2f3533d66b8d1ce59868512b",
-      "closure": "Murid mengucapkan satu ungkapan sopan semasa menunggu giliran. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid memberi respons sopan kepada satu ucapan yang didengar semasa menunggu giliran. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan."
     },
     {
@@ -1242,8 +1242,8 @@
       "skill": "Mendengar",
       "sp_code": "1.2.2",
       "source_candidate_blob": "807eee912d57f72c2f3533d66b8d1ce59868512b",
-      "closure": "Murid mengucapkan satu ungkapan sopan di pintu kelas. Guru mengukuhkan jawapan atau hasil murid.",
-      "review_status": "REVIEW_SKILL_ALIGNMENT",
+      "closure": "Murid memberi respons sopan kepada satu ucapan yang didengar di pintu kelas. Guru mengukuhkan jawapan atau hasil murid.",
+      "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid memberi respons sesuai dan sopan kepada sekurang-kurangnya dua daripada tiga jenis ucapan."
     },
     {
@@ -1961,5 +1961,6 @@
       "review_status": "DRAFT_CONTEXT_REVIEW",
       "criteria": "Murid menyalin kelima-lima jenis item dengan bentuk, ejaan dan jarak yang boleh dibaca."
     }
-  ]
+  ],
+  "notes": "22 closure prompts refined after initial skill/criterion review. All 178 remain proposed text; verify the complete SP and activity evidence before integration. No publication permission."
 }
