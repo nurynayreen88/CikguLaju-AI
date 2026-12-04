@@ -21,7 +21,9 @@ def main():
                 r=bm.lesson(group,n)
                 w=Document(BytesIO(bm.render(group,n,"word")))
                 head=w.tables[0].rows[0].cells
-                assert "Kelas:" in head[0].text and "BAHASA MELAYU SK" in head[1].text
+                assert "Maklumat Kelas" in head[0].text and "Kelas:" in head[0].text, "class heading/placement"
+                assert head[1].text.splitlines()==["Subjek: Bahasa Melayu SK","Tahun: 1"], "subject/year only"
+                assert all(not run.bold for p in head[1].paragraphs for run in p.runs), "subject/year weight"
                 # Read XML once, so merged cells are not repeated.
                 from docx.oxml.ns import qn
                 word=norm(" ".join(node.text or "" for node in w.element.iter(qn("w:t"))))
@@ -30,7 +32,7 @@ def main():
                     for p in d:
                         assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
                     teacher=d[0].search_for("Kelas:")
-                    subject=d[0].search_for("BAHASA MELAYU SK")
+                    subject=d[0].search_for("Subjek: Bahasa Melayu SK")
                     assert teacher and subject and teacher[0].x0<subject[0].x0
                     flags=fitz.TEXTFLAGS_TEXT & ~fitz.TEXT_PRESERVE_LIGATURES
                     pdf=norm(" ".join(p.get_text(flags=flags) for p in d))
@@ -39,6 +41,7 @@ def main():
                         assert norm(value) in txt, fmt+": missing "+value
                     assert not re.search(r"\b(?:Kumpulan [AB]|(?:Lesson|PdP)\s*[:#]?\s*\d+)\b",txt,re.I),fmt+": printed internal ID"
                     assert "Refleksi (Auto" not in txt
+                    assert "Standard Kandungan (SK)" not in txt and "Standard Pembelajaran (SP)" not in txt, fmt+": old standard labels"
                 checked+=1
             except Exception as exc:
                 issues.append({"group":group,"lesson":n,"error":str(exc)})
