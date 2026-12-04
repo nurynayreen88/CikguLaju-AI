@@ -203,7 +203,30 @@ def first_batch_overlay():
     if set(result)!={51,52}:raise ValueError("First batch overlay mismatch")
     return result
 
+@lru_cache(maxsize=1)
+def early_records():
+    batches=(
+        ("audits/bm_kssr_y2_early_gap_premium_batch01_20261204.json","15cb37c7eb4b69a9b842231ebe08e44d5a36156f"),
+        ("audits/bm_kssr_y2_early_gap_premium_batch02_20261204.json","3447d5d01a746b2ed25466aa67bb4df0a85fe2a8"),
+    )
+    result={}
+    for path,blob in batches:
+        data=json.loads(pinned(path,blob))
+        if data["status"]!="DRAFT_NOT_FOR_PUBLICATION":raise ValueError("Draft hold required")
+        for r in data["records"]:
+            n=r["pdp"]
+            if n in result or n in sources() or r["release_status"]!="HOLD":raise ValueError("Early identity or hold mismatch")
+            if len(r["activities"])!=3 or any(len(a["steps"])!=3 for a in r["activities"]):raise ValueError("Activity coverage")
+            if not all(r.get(k) for k in ("objective","criteria","induction","closure","emk","pak21","bbm","sk","sp","hold_reason","source_blob")):raise ValueError("Incomplete record")
+            result[n]=r
+    if set(result)!={5,10,14,15,16,17,18,19,20,21,22,23,38,39,40,41,42,43,44,45,46,47}:raise ValueError("Early coverage mismatch")
+    return result
+
+def render_numbers():
+    return sorted(set(DETAIL)|set(early_records()))
+
 def print_record(n):
+    if n in early_records():return dict(early_records()[n])
     r=dict(sources()[n])
     fix=last_six_overlay().get(n) or first_batch_overlay().get(n)
     if fix:
@@ -225,6 +248,11 @@ def full_standard_wording():
 def print_reference(n):
     """Only two explicit, source-evidenced SP corrections; original RPT remains intact."""
     ref=dict(rpt_rows()[n])
+    if n in early_records():
+        r=early_records()[n]
+        if n not in (23,47) and not ref["sp"].startswith(r["sp"].split(" — ")[0]+" "):raise ValueError("Early RPT SP mismatch")
+        ref.update(sk=r["sk"],sp=r["sp"])
+        return ref
     r=sources()[n]
     if n in (87,111):
         audit=json.loads(pinned("audits/bm_kssr_y2_primary_source_reconciliation_20261204.json","5e6eba3c9f8ecff129d57a379f0e6342e6704e0e"))
@@ -245,25 +273,25 @@ def print_reference(n):
 FOLLOWUP_DRAFTS = (58,59,60,66,68,70,77,78,79,80,91,93,112,113,149)
 
 def draft_word(n):
-    if n not in DETAIL:raise ValueError("Only reviewed draft metadata may be rendered")
+    if n not in render_numbers():raise ValueError("Only reviewed draft metadata may be rendered")
     r=print_record(n); ref=print_reference(n)
     if norm(r["title"])!=ref["title"]:raise ValueError("RPT title mismatch")
     if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
-    obj,induction,closure,emk,pak,bbm=DETAIL[n]
+    obj,induction,closure,emk,pak,bbm=(tuple(r[k] for k in ("objective","induction","closure","emk","pak21","bbm")) if n in early_records() else DETAIL[n])
     d=Document();sec=d.sections[0]
     sec.page_width=Cm(21);sec.page_height=Cm(29.7)
     sec.left_margin=sec.right_margin=Cm(1.25)
     sec.top_margin=Cm(1.2);sec.bottom_margin=Cm(1.15)
     sec.footer_distance=Cm(.45)
     ft=sec.footer.paragraphs[0];ft.alignment=1
-    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,80,103,107,112,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS else "")+(" | Padanan akhir belum diluluskan" if n in last_six_overlay() else ""));run.font.size=Pt(8)
+    run=ft.add_run("DRAF SEMAKAN — BUKAN UNTUK EDARAN"+(" | Komponen BM sahaja; PKJR belum disahkan" if "+ PKJR" in r["title"] else "")+(" | Melodi belum disahkan" if n in (75,80,103,107,112,153,158) else "")+(" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS or n in (17,22,43,44) else "")+(" | Padanan akhir belum diluluskan" if n in last_six_overlay() or n in early_records() else ""));run.font.size=Pt(8)
     normal=d.styles["Normal"];normal.font.name="Arial";normal.font.size=Pt(9)
     normal.paragraph_format.space_after=Pt(0)
     title=d.add_paragraph();title.alignment=1;title.paragraph_format.space_after=Pt(8)
     run=title.add_run("RANCANGAN PENGAJARAN HARIAN");run.bold=True;run.font.size=Pt(14)
     head=_table(d,1,(11.6,6.9));left,right=head.rows[0].cells
     _xml(right._tc.get_or_add_tcPr(),"shd",{"fill":COLOR})
-    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun","2"),("Tema",r["theme"]),("Unit",r["unit"]),("Tajuk",r["title"]),("Kemahiran",last_six_overlay()[n]["skill"] if n in last_six_overlay() else SKILLS[r["sp"][0]]))):
+    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun","2"),("Tema",r["theme"]),("Unit",r["unit"]),("Tajuk",r["title"]),("Kemahiran",("Pentaksiran / Pengukuhan" if n in (23,47) else last_six_overlay()[n]["skill"] if n in last_six_overlay() else SKILLS[r["sp"][0]])))):
         p=_p(left,label,bold=True,size=11,before=0,after=1,line=1,first=i==0)
         p.paragraph_format.tab_stops.add_tab_stop(Pt(75.1))
         run=p.add_run("\t: "+value);run.bold=False;run.font.size=Pt(11)
