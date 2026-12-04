@@ -1,0 +1,261 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "scope": "Re-author the first 12 previously approved common-bank 5P lessons for the new thematic titles and criteria. All new records remain ready=false; preserve legacy production approvals. No runtime wiring.",
+  "source_candidate_blob": "55abffa13aad19496103e2b0c519f0dd2fb7cbb0",
+  "closure_blob": "aa27ab724ef5a49b868547f602b5f16d0f030b3d",
+  "legacy_review_blob": "d77ad8de8bb65fd654c3b33104e4aefb386c7e61",
+  "records": [
+    {
+      "group": "A",
+      "pdp": 1,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Bunyi di Rumah",
+      "sp_code": "1.1.1",
+      "criteria": "Murid menamakan sekurang-kurangnya empat daripada lima sumber bunyi dengan betul.",
+      "objective": "Pada akhir PdP, murid menamakan sekurang-kurangnya empat daripada lima sumber bunyi dengan betul.",
+      "material": "rakaman atau tiruan lima bunyi rumah",
+      "closure": "Murid menamakan satu bunyi di rumah daripada rakaman akhir. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru memainkan ketukan pintu tanpa gambar; murid meneka sumber.",
+        "exploration": "Murid mendengar lima bunyi rumah dan mencari kad gambar yang sepadan.",
+        "explanation": "Murid menamakan sumber; guru mengesahkan padanan dan menerangkan petunjuk bunyi.",
+        "elaboration": "Murid bermain teka bunyi rumah secara bergilir dengan susunan rakaman baharu.",
+        "evaluation": "Murid menamakan lima sumber bunyi secara individu; sekurang-kurangnya empat betul."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 2,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Tiru Bunyi di Rumah",
+      "sp_code": "2.1.1",
+      "criteria": "Murid mengajuk tiga bunyi yang dapat dikenal pasti.",
+      "objective": "Pada akhir PdP, murid mengajuk tiga bunyi yang dapat dikenal pasti.",
+      "material": "kad gambar pintu, jam dan paip",
+      "closure": "Murid mengajuk satu bunyi rumah untuk diteka rakan. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru mengajuk bunyi jam; murid meneka sumber.",
+        "exploration": "Murid memilih kad pintu, jam atau paip dan mencuba ajukan bersama pasangan.",
+        "explanation": "Guru menunjukkan ajukan yang jelas dan kelantangan selamat; murid membetulkan ajukan.",
+        "elaboration": "Murid bermain ajuk bunyi rumah mengikut irama; rakan meneka kad rahsia.",
+        "evaluation": "Murid mengajuk tiga bunyi rumah secara individu yang dapat dikenal pasti."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 3,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Simbol dan Abjad di Rumah",
+      "sp_code": "3.1.1",
+      "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+      "objective": "Pada akhir PdP, murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+      "material": "kad simbol telefon, suis dan abjad A, I, B",
+      "closure": "Murid menunjukkan kad abjad dan simbol rumah yang disebut guru. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru menunjukkan simbol telefon dan huruf A; murid menyatakan yang dikenali.",
+        "exploration": "Murid mengasingkan kad A, I, B, telefon dan suis sambil mengikuti lagu abjad.",
+        "explanation": "Murid menyebut nama kad; guru menjelaskan perbezaan simbol dan abjad.",
+        "elaboration": "Murid bermain mencari kad yang sepadan dengan nama yang dibaca.",
+        "evaluation": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad secara individu."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 4,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Corak Hiasan Bingkai Keluarga",
+      "sp_code": "4.1.1",
+      "criteria": "Murid menghasilkan sekurang-kurangnya dua lakaran bentuk atau corak yang jelas.",
+      "objective": "Pada akhir PdP, murid menghasilkan sekurang-kurangnya dua lakaran bentuk atau corak yang jelas.",
+      "material": "contoh bingkai gambar rekaan, lembar corak",
+      "closure": "Murid menunjukkan corak bingkai keluarga yang telah dilakar. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru menunjukkan bingkai rekaan; murid mengenal bentuk hiasannya.",
+        "exploration": "Murid mencuba garisan lurus, lengkung dan bulatan di udara dan pada kertas.",
+        "explanation": "Guru menunjukkan cara memegang pensel dan membentuk garisan serta segi empat.",
+        "elaboration": "Murid melengkapkan corak bingkai berpandu dan mencuba susunan sendiri.",
+        "evaluation": "Murid melakar sekurang-kurangnya dua bentuk atau corak yang jelas secara individu."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 5,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Baca Suku Kata Nama Keluarga",
+      "sp_code": "3.1.2",
+      "criteria": "Murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat.",
+      "objective": "Pada akhir PdP, murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat.",
+      "material": "kad suku kata dan ilustrasi ahli keluarga",
+      "closure": "Murid membaca satu kad suku kata nama ahli keluarga. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru menunjukkan ilustrasi keluarga dan kad i-bu; murid cuba membaca.",
+        "exploration": "Murid menyusun kad i-bu, ba-pa, a-bang dan a-dik bersama pasangan.",
+        "explanation": "Guru membimbing gabungan bunyi dan sebutan perkataan; murid membetulkan bacaan.",
+        "elaboration": "Murid bertukar kad dalam permainan suku kata dan membaca mengikut irama lagu.",
+        "evaluation": "Murid membaca empat kad suku kata atau perkataan keluarga secara individu; sekurang-kurangnya tiga tepat."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 6,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Sebut Abjad dan Suku Kata Keluarga",
+      "sp_code": "2.1.2",
+      "criteria": "Murid menyebut sekurang-kurangnya tiga daripada empat contoh dengan betul.",
+      "objective": "Pada akhir PdP, murid menyebut sekurang-kurangnya tiga daripada empat contoh dengan betul.",
+      "material": "kad A, B, ba, bu dan lagu abjad",
+      "closure": "Murid menyebut semula abjad dan suku kata pada kad keluarga. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Murid mengikuti irama lagu abjad; guru menunjukkan kad A dan B.",
+        "exploration": "Murid memilih kad A, B, ba dan bu serta mencuba sebutan dengan pasangan.",
+        "explanation": "Guru menunjukkan sebutan nama abjad dan bunyi suku kata; murid mengulang.",
+        "elaboration": "Murid bermain giliran berirama menyebut kad rawak tanpa bantuan awal.",
+        "evaluation": "Murid menyebut empat kad abjad atau suku kata secara individu; sekurang-kurangnya tiga betul."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 7,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Teka Bunyi Kegiatan Keluarga",
+      "sp_code": "1.1.1",
+      "criteria": "Murid menamakan sekurang-kurangnya empat daripada lima sumber bunyi dengan betul.",
+      "objective": "Pada akhir PdP, murid menamakan sekurang-kurangnya empat daripada lima sumber bunyi dengan betul.",
+      "material": "rakaman atau demonstrasi lima bunyi harian",
+      "closure": "Murid menamakan sumber satu bunyi kegiatan keluarga. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru memperdengarkan bunyi zip beg; murid meneka sumber.",
+        "exploration": "Murid mendengar lima bunyi kegiatan keluarga dan mencari kad sumber.",
+        "explanation": "Murid menerangkan petunjuk bunyi; guru membimbing nama sumber yang tepat.",
+        "elaboration": "Murid bermain bingo bunyi sapu, ketukan pintu, zip beg, air dituang dan tepukan tangan.",
+        "evaluation": "Murid menamakan lima sumber bunyi secara individu dalam susunan baharu; sekurang-kurangnya empat betul."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 8,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Permainan Bunyi Keluarga",
+      "sp_code": "2.1.1",
+      "criteria": "Murid mengajuk tiga bunyi yang dapat dikenal pasti.",
+      "objective": "Pada akhir PdP, murid mengajuk tiga bunyi yang dapat dikenal pasti.",
+      "material": "kad tindakan harian keluarga",
+      "closure": "Murid mengajuk bunyi kegiatan keluarga pilihan rakan. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru mengajuk tepukan tangan; murid meneka tindakan.",
+        "exploration": "Murid memilih kad tepukan, ketukan meja atau air dituang dan mencuba ajukan.",
+        "explanation": "Guru membimbing kejelasan dan kawalan suara; murid membetulkan ajukan.",
+        "elaboration": "Murid mengajuk bunyi kegiatan keluarga mengikut irama, kemudian rakan meneka.",
+        "evaluation": "Murid mengajuk tiga bunyi kegiatan keluarga secara individu yang dapat dikenal pasti."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 9,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Kenal Abjad dan Simbol Barang Keluarga",
+      "sp_code": "3.1.1",
+      "criteria": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+      "objective": "Pada akhir PdP, murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad.",
+      "material": "kad huruf M, K, S dan dua simbol",
+      "closure": "Murid memilih dan menyebut satu abjad atau simbol pada barang keluarga. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Murid menyanyi lagu abjad; guru memaparkan huruf M dan simbol jam.",
+        "exploration": "Murid mengasingkan M, K, S, simbol jam dan telefon pada dua ruang permainan.",
+        "explanation": "Murid menyebut nama kad; guru membetulkan padanan huruf dan simbol.",
+        "elaboration": "Murid bermain cari kad berdasarkan nama yang dibaca guru atau rakan.",
+        "evaluation": "Murid mengenal pasti sekurang-kurangnya empat daripada lima simbol atau abjad secara individu."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 10,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Lakaran Corak Alas Meja",
+      "sp_code": "4.1.1",
+      "criteria": "Murid menghasilkan sekurang-kurangnya dua lakaran bentuk atau corak yang jelas.",
+      "objective": "Pada akhir PdP, murid menghasilkan sekurang-kurangnya dua lakaran bentuk atau corak yang jelas.",
+      "material": "gambar alas meja rekaan, kertas, pensel",
+      "closure": "Murid menunjukkan satu corak alas meja yang telah dilakar. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru mempamerkan corak alas meja; murid meneka bentuk berikutnya.",
+        "exploration": "Murid mencuba garisan zigzag dan bulatan pada kertas.",
+        "explanation": "Guru menunjukkan kawalan pensel dan cara menyambung bentuk berulang.",
+        "elaboration": "Murid melengkapkan corak alas meja berpandu dan membina corak pilihan.",
+        "evaluation": "Murid melakar sekurang-kurangnya dua bentuk atau corak yang jelas secara individu."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 11,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Baca Perkataan di Rumah",
+      "sp_code": "3.1.2",
+      "criteria": "Murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat.",
+      "objective": "Pada akhir PdP, murid membaca sekurang-kurangnya tiga daripada empat kad dengan tepat.",
+      "material": "kad suku kata dan gambar objek rumah",
+      "closure": "Murid membaca satu perkataan pada kad barang rumah. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Guru menunjukkan gambar meja dan kad me-ja; murid cuba membaca.",
+        "exploration": "Murid mencari pasangan kad me-ja, bu-ku, bo-la dan su-su.",
+        "explanation": "Guru membimbing gabungan suku kata dan membetulkan sebutan.",
+        "elaboration": "Murid bertukar kad barang rumah dan membaca perkataan mengikut lagu serta permainan padanan.",
+        "evaluation": "Murid membaca empat kad secara individu dalam urutan baharu; sekurang-kurangnya tiga tepat."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    },
+    {
+      "group": "A",
+      "pdp": 12,
+      "theme_no": 1,
+      "theme": "Kekeluargaan",
+      "title": "Nyanyi dan Sebut Suku Kata Barang Rumah",
+      "sp_code": "2.1.2",
+      "criteria": "Murid menyebut sekurang-kurangnya tiga daripada empat contoh dengan betul.",
+      "objective": "Pada akhir PdP, murid menyebut sekurang-kurangnya tiga daripada empat contoh dengan betul.",
+      "material": "kad M, S, me, su",
+      "closure": "Murid menyebut satu suku kata barang rumah mengikut irama. Guru mengukuhkan jawapan atau hasil murid.",
+      "phases": {
+        "engagement": "Murid menyambung irama lagu abjad apabila guru menunjukkan M atau S.",
+        "exploration": "Murid memilih kad M, S, me dan su serta mencuba sebutan dengan pasangan.",
+        "explanation": "Guru membimbing nama abjad dan bunyi suku kata; murid membetulkan sebutan.",
+        "elaboration": "Murid bermain giliran menyebut kad rawak mengikut irama lagu.",
+        "evaluation": "Murid menyebut empat kad abjad atau suku kata secara individu; sekurang-kurangnya tiga betul."
+      },
+      "status": "DRAFT_CONTEXT_REVIEW",
+      "ready": false
+    }
+  ]
+}
