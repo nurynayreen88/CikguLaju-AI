@@ -89,6 +89,7 @@ app.register_blueprint(create_kp2027_bm_rph())
 from web.kp2027_english_y1_rph_web import create_blueprint as create_kp2027_english_rph, check_production as check_kp2027_english_rph
 app.register_blueprint(create_kp2027_english_rph())
 app.register_blueprint(create_kp2027_english_rph(v2=True))
+app.register_blueprint(create_kp2027_english_rph(sjk=True))
 import threading as _english_rph_threading
 # Converter probes are scheduled by the serial coordinator below.
 
