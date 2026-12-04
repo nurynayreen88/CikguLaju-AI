@@ -1,0 +1,1275 @@
+{
+  "schema": "kp2027-textbook-v2-moral-sjkc-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "school": "SJKC",
+  "language": "ms",
+  "year": 1,
+  "subject": "Pendidikan Moral",
+  "version": "V2 (Text Book Based)",
+  "source": {
+    "filename": "KP2027 Std 1 Moral textbook.pdf",
+    "title": "Pendidikan Moral Tahun 1 — SJKC (和乐同行)",
+    "sha256": "828f811d30b06db113a8e5921cc11d87945ea5b8bb7fa4e9cab06e0952cee10d",
+    "scan_pdf_pages": 88,
+    "printed_teaching_pages": [
+      1,
+      83
+    ],
+    "excluded_pdf_pages": [
+      32
+    ],
+    "page_note": "Use printed page labels; PDF 32 is a third-party advertisement; printed p29 begins at PDF 33. Do not reproduce textbook scans. Topic labels and pupil tasks below are original Malay teaching adaptations.",
+    "curriculum": "17.-DK-PENDIDIKAN-MORAL-TAHUN-1_ISBN.pdf",
+    "curriculum_sha256": "1109d648734bdc4655baab8e61dbd11ef3f64f71d5c1899f6ec4fa5d28dee76f",
+    "curriculum_git_blob": "f0fdd0cbec90ee8ce90750e447946037c78eedeb"
+  },
+  "topics": [
+    {
+      "sk": "1.1",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "count": 6
+    },
+    {
+      "sk": "1.2",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "count": 6
+    },
+    {
+      "sk": "1.3",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "count": 6
+    },
+    {
+      "sk": "1.4",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "count": 6
+    },
+    {
+      "sk": "2.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "count": 6
+    },
+    {
+      "sk": "2.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "count": 6
+    },
+    {
+      "sk": "2.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "count": 6
+    },
+    {
+      "sk": "2.4",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "count": 6
+    },
+    {
+      "sk": "3.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "count": 6
+    },
+    {
+      "sk": "3.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "count": 6
+    },
+    {
+      "sk": "3.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "count": 6
+    },
+    {
+      "sk": "3.4",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "count": 6
+    },
+    {
+      "sk": "4.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "count": 6
+    },
+    {
+      "sk": "4.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "count": 6
+    },
+    {
+      "sk": "4.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "count": 6
+    },
+    {
+      "sk": "5.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "count": 6
+    },
+    {
+      "sk": "5.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "count": 6
+    },
+    {
+      "sk": "5.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "count": 6
+    },
+    {
+      "sk": "5.4",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Agama dan Kepercayaan",
+      "count": 5
+    }
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "sp": "1.1.1",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "pages": "2",
+      "context": "Tiga murid memperkenalkan diri",
+      "task": "Kenal pasti nama panggilan dan hobi pada contoh, kemudian bina profil sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 2,
+      "sp": "1.1.1",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "pages": "2, 4",
+      "context": "Contoh kad profil dan persembahan minat",
+      "task": "Pilih dua minat sendiri dan beritahu pasangan menggunakan kad gambar.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 3,
+      "sp": "1.1.2",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "pages": "3, 4",
+      "context": "Cerita nama watak dan murid memperkenalkan diri",
+      "task": "Selepas menyebut nama sendiri, pilih kad emosi dan jelaskan sebabnya jika selesa.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 4,
+      "sp": "1.1.2",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "pages": "4",
+      "context": "Murid berkongsi diri di hadapan rakan",
+      "task": "Tunjukkan kad emosi sebelum dan selepas percubaan memperkenalkan diri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 5,
+      "sp": "1.1.3",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "pages": "2, 4",
+      "context": "Model perkenalan diri dan hobi",
+      "task": "Berlatih menyebut dua maklumat diri dengan pasangan penyokong.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 6,
+      "sp": "1.1.3",
+      "theme": "Sayangi Diri",
+      "topic": "Kenali Diri",
+      "pages": "4",
+      "context": "Persembahan minat di hadapan kelas",
+      "task": "Perkenalkan diri kepada kumpulan kecil menggunakan gambar atau frasa mudah.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 7,
+      "sp": "1.2.1",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "pages": "5",
+      "context": "Gambar rutin penjagaan badan",
+      "task": "Namakan tiga cara menjaga badan berdasarkan aksi yang ditunjukkan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 8,
+      "sp": "1.2.1",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "pages": "6, 8",
+      "context": "Stesen barangan peribadi dan pakaian bersih",
+      "task": "Padankan pakaian serta alat kebersihan kepada kegunaan yang betul.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 9,
+      "sp": "1.2.2",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "pages": "7",
+      "context": "Amali mencuci tangan dan ruang perasaan",
+      "task": "Pilih satu kad perasaan selepas simulasi mencuci tangan dan nyatakan sebab.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 10,
+      "sp": "1.2.2",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "pages": "5, 8",
+      "context": "Gambar rutin bersih sebelum dan selepas aktiviti",
+      "task": "Ekspresikan perasaan selepas dua contoh rutin menjaga diri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 11,
+      "sp": "1.2.3",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "pages": "7",
+      "context": "Stesen cuci tangan",
+      "task": "Lakukan langkah sabun, gosok, bilas dan kering dengan air bersih.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 12,
+      "sp": "1.2.3",
+      "theme": "Sayangi Diri",
+      "topic": "Kebersihan Diri",
+      "pages": "6, 8",
+      "context": "Penjagaan gigi, rambut dan pakaian",
+      "task": "Demonstrasikan dua rutin menggunakan alat peribadi atau model selamat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 13,
+      "sp": "1.3.1",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "pages": "9",
+      "context": "Rutin mengikut waktu pagi, petang dan malam",
+      "task": "Susun tiga kad tindakan sebelum ke sekolah dan jelaskan turutan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 14,
+      "sp": "1.3.1",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "pages": "10, 11",
+      "context": "Cerita watak menangguhkan tugasan untuk bermain",
+      "task": "Cadangkan cara mendahulukan kerja dan menentukan masa rehat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 15,
+      "sp": "1.3.2",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "pages": "9, 12",
+      "context": "Rutin terancang dan perkongsian pengalaman",
+      "task": "Nyatakan perasaan dalam dua situasi bersedia lebih awal.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 16,
+      "sp": "1.3.2",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "pages": "10, 11",
+      "context": "Watak lewat menyiapkan tugas dan akhirnya siap",
+      "task": "Bandingkan perasaan sendiri sebelum dan selepas menyelesaikan tugasan mengikut pelan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 17,
+      "sp": "1.3.3",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "pages": "12",
+      "context": "Gambar aktiviti keluarga, belajar dan mengemas",
+      "task": "Ikuti tiga kad jadual mini untuk menyiapkan tugasan kelas.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 18,
+      "sp": "1.3.3",
+      "theme": "Sayangi Diri",
+      "topic": "Disiplin Diri",
+      "pages": "9, 12",
+      "context": "Susunan rutin harian",
+      "task": "Bina pelan empat langkah dan laksanakan sekurang-kurangnya tiga langkah.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 19,
+      "sp": "1.4.1",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "pages": "13",
+      "context": "Situasi memilih barangan yang diperlukan",
+      "task": "Bezakan tiga cara mengutamakan keperluan daripada kehendak.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 20,
+      "sp": "1.4.1",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "pages": "14",
+      "context": "Pilihan hadiah dalam had wang",
+      "task": "Sediakan senarai ringkas, bandingkan pilihan dan semak bajet token.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 21,
+      "sp": "1.4.2",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "pages": "14, 15",
+      "context": "Baki wang selepas pilihan pembelian",
+      "task": "Nyatakan perasaan apabila memilih untuk menyimpan baki dalam dua situasi.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 22,
+      "sp": "1.4.2",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "pages": "16",
+      "context": "Watak menilai keperluan membeli barangan",
+      "task": "Ekspresikan perasaan apabila memilih menunggu atau menggunakan barang sedia ada.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 23,
+      "sp": "1.4.3",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "pages": "15",
+      "context": "Simulasi gerai kantin dengan wang terhad",
+      "task": "Buat dua pilihan pembelian yang menepati senarai dan had token.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 24,
+      "sp": "1.4.3",
+      "theme": "Sayangi Diri",
+      "topic": "Hemat Berbelanja",
+      "pages": "16",
+      "context": "Situasi bekas pensel dan wang simpanan",
+      "task": "Tentukan dua keputusan berhemat melalui simulasi guna semula atau menabung.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 25,
+      "sp": "2.1.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "pages": "18",
+      "context": "Watak keluarga melaksanakan peranan masing-masing",
+      "task": "Nyatakan tiga peranan yang boleh dilakukan dalam keluarga rekaan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 26,
+      "sp": "2.1.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "pages": "19",
+      "context": "Teka-teki gambar tugasan ahli keluarga",
+      "task": "Padankan tiga peranan dengan tugasan yang sesuai tanpa stereotaip jantina.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 27,
+      "sp": "2.1.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "pages": "19, 20",
+      "context": "Keluarga bekerjasama dan perkongsian pengalaman",
+      "task": "Ekspresikan perasaan sendiri dalam dua situasi saling membantu.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 28,
+      "sp": "2.1.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "pages": "20",
+      "context": "Gambar murid menerangkan tanggungjawab di rumah",
+      "task": "Pilih dua kad emosi bagi situasi pembahagian kerja yang adil.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 29,
+      "sp": "2.1.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "pages": "20",
+      "context": "Contoh tanggungjawab harian dalam keluarga",
+      "task": "Demonstrasikan tiga langkah mengemas alat sendiri selepas aktiviti.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 30,
+      "sp": "2.1.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Peranan Ahli Keluarga",
+      "pages": "18, 19",
+      "context": "Peranan ahli keluarga dalam tugasan harian",
+      "task": "Lakonkan dua tugasan ringan yang sesuai usia dan kemampuan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 31,
+      "sp": "2.2.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "pages": "21",
+      "context": "Cerita adik mengambil berat tentang abang",
+      "task": "Nyatakan tiga cara menunjukkan kasih sayang melalui kata dan tindakan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 32,
+      "sp": "2.2.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "pages": "22, 23",
+      "context": "Gambar ahli keluarga memerlukan bantuan",
+      "task": "Pilih tiga respons prihatin daripada empat situasi rekaan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 33,
+      "sp": "2.2.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "pages": "21, 24",
+      "context": "Watak membantu dan menyatakan perasaan",
+      "task": "Lakonkan dua tindakan penyayang dan nyatakan perasaan sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 34,
+      "sp": "2.2.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "pages": "24",
+      "context": "Model lakonan membantu ahli keluarga",
+      "task": "Pilih emosi selepas dua tindakan menghargai ahli keluarga.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 35,
+      "sp": "2.2.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "pages": "21, 24",
+      "context": "Contoh penghargaan dan bantuan kepada keluarga",
+      "task": "Hasilkan ucapan atau kad ringkas yang menghargai satu tindakan keluarga.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 36,
+      "sp": "2.2.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Kasih Sayang Keluarga",
+      "pages": "22–24",
+      "context": "Situasi membantu keluarga di rumah",
+      "task": "Demonstrasikan dua tindakan prihatin secara selamat dalam lakonan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 37,
+      "sp": "2.3.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "pages": "25",
+      "context": "Situasi mengetuk pintu dan meminta izin",
+      "task": "Jelaskan dua cara meminta izin sebelum masuk atau menggunakan barang.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 38,
+      "sp": "2.3.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "pages": "26, 27",
+      "context": "Situasi tidak mengganggu, mendengar dan menunggu",
+      "task": "Jelaskan tiga tindakan hormat daripada empat kad situasi.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 39,
+      "sp": "2.3.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "pages": "25, 28",
+      "context": "Contoh meminta izin sebelum meminjam",
+      "task": "Lakonkan dua dialog meminta izin dan ekspresikan perasaan selepas mendengar jawapan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 40,
+      "sp": "2.3.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "pages": "26, 27",
+      "context": "Perbualan dan penghargaan terhadap ahli keluarga",
+      "task": "Nyatakan perasaan selepas dua tindakan mendengar atau menunggu dengan sopan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 41,
+      "sp": "2.3.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "pages": "25, 28",
+      "context": "Model meminta izin menggunakan barang",
+      "task": "Demonstrasikan meminta izin, mendengar jawapan dan memulangkan barang.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 42,
+      "sp": "2.3.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Hormati Keluarga",
+      "pages": "26–28",
+      "context": "Contoh komunikasi hormat di rumah",
+      "task": "Lakonkan dua tindakan: mendengar hingga selesai dan menggunakan kata sopan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 43,
+      "sp": "2.4.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "pages": "29",
+      "context": "Album keluarga dengan contoh amalan berbeza",
+      "task": "Nyatakan satu amalan pilihan melalui watak rekaan atau perkongsian sukarela.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 44,
+      "sp": "2.4.1",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "pages": "29, 32",
+      "context": "Contoh rutin dan perayaan keluarga",
+      "task": "Kenal pasti dua contoh amalan dalam gambar tanpa meminta murid mendedahkan kepercayaan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 45,
+      "sp": "2.4.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "pages": "30",
+      "context": "Murid berkongsi pengalaman dan perasaan",
+      "task": "Ekspresikan satu perasaan terhadap amalan pilihan secara sukarela atau melalui watak.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 46,
+      "sp": "2.4.2",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "pages": "30, 31",
+      "context": "Perkongsian amalan dengan pendengar yang hormat",
+      "task": "Tunjukkan satu kad emosi berkaitan contoh amalan harian yang dipilih.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 47,
+      "sp": "2.4.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "pages": "29, 32",
+      "context": "Gambar amalan keluarga",
+      "task": "Tunjukkan melalui gambar atau penerangan satu contoh yang sesuai; tiada kewajipan melakukan ibadat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 48,
+      "sp": "2.4.3",
+      "theme": "Keluarga Bahagia",
+      "topic": "Agama dan Kepercayaan Keluarga",
+      "pages": "31, 32",
+      "context": "Perkongsian pengalaman keluarga",
+      "task": "Bentangkan satu contoh rutin melalui cerita rekaan atau demonstrasi sukarela yang sesuai.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 49,
+      "sp": "3.1.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "pages": "34, 35",
+      "context": "Gambar perpustakaan dan buku sekolah",
+      "task": "Nyatakan dua cara menggunakan dan menyimpan buku dengan cermat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 50,
+      "sp": "3.1.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "pages": "34, 36",
+      "context": "Gambar meja, kerusi dan cara penjagaan",
+      "task": "Nyatakan dua cara menjaga meja dan kerusi berdasarkan situasi.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 51,
+      "sp": "3.1.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "pages": "34, 36",
+      "context": "Contoh kemudahan dijaga dengan baik",
+      "task": "Selepas menyusun buku, ekspresikan satu perasaan yang berkaitan dengan tindakan itu.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 52,
+      "sp": "3.1.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "pages": "35, 36",
+      "context": "Peta kemudahan sekolah dan peraturan penjagaan",
+      "task": "Tunjukkan perasaan selepas menjaga ruang kelas sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 53,
+      "sp": "3.1.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "pages": "34",
+      "context": "Model membaca dan memulangkan buku",
+      "task": "Lakukan tiga langkah penjagaan buku menggunakan buku latihan sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 54,
+      "sp": "3.1.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Jaga Kemudahan Sekolah",
+      "pages": "36",
+      "context": "Contoh penjagaan meja dan kerusi",
+      "task": "Demonstrasikan dua tindakan menjaga perabot tanpa mengalihkan perabot berat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 55,
+      "sp": "3.2.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "pages": "37, 38",
+      "context": "Gambar mengemas kelas dan bekas sisa kertas",
+      "task": "Nyatakan tiga cara menjaga kelas bersih.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 56,
+      "sp": "3.2.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "pages": "39",
+      "context": "Gambar peralatan makan dan tong sampah",
+      "task": "Nyatakan dua tindakan sesuai selepas makan di kantin.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 57,
+      "sp": "3.2.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "pages": "37, 40",
+      "context": "Gambar murid bekerjasama mengemas",
+      "task": "Selepas tugasan mini, pilih satu emosi dan kaitkan dengan hasil kebersihan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 58,
+      "sp": "3.2.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "pages": "39, 40",
+      "context": "Rutin menjaga ruang makan dan perbincangan",
+      "task": "Ekspresikan perasaan selepas simulasi mengemas ruang makan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 59,
+      "sp": "3.2.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "pages": "38, 41",
+      "context": "Bekas kertas dan stesen kebersihan",
+      "task": "Kutip kertas bersih dan susun peralatan sendiri mengikut arahan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 60,
+      "sp": "3.2.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Kebersihan Sekolah",
+      "pages": "39, 41",
+      "context": "Rutin kebersihan selepas makan",
+      "task": "Demonstrasikan dua langkah mengemas tempat makan menggunakan bahan simulasi.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 61,
+      "sp": "3.3.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "pages": "42, 43",
+      "context": "Cerita menyapa pemimpin sekolah dan berterima kasih",
+      "task": "Nyatakan dua sapaan atau tindakan sopan kepada warga sekolah.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 62,
+      "sp": "3.3.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "pages": "44, 45",
+      "context": "Gambar situasi di pejabat dan ruang sekolah",
+      "task": "Pilih tiga tindakan menghormati arahan dan warga sekolah.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 63,
+      "sp": "3.3.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "pages": "42, 43",
+      "context": "Watak memberi sapaan dan ucapan baik",
+      "task": "Ekspresikan satu perasaan selepas menyapa secara sopan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 64,
+      "sp": "3.3.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "pages": "44, 45",
+      "context": "Gambar interaksi di sekolah",
+      "task": "Selepas simulasi mendengar arahan, pilih satu emosi berkaitan rasa hormat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 65,
+      "sp": "3.3.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "pages": "43, 44",
+      "context": "Contoh menyapa dan menghargai pekerja sekolah",
+      "task": "Lakonkan sapaan dan ucapan terima kasih dalam dua situasi.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 66,
+      "sp": "3.3.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Hormati Warga Sekolah",
+      "pages": "46",
+      "context": "Lakonan komunikasi sopan antara warga sekolah",
+      "task": "Demonstrasikan mendengar dan bercakap mengikut giliran.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 67,
+      "sp": "3.4.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "pages": "47",
+      "context": "Gambar murid mematuhi peraturan dan beratur",
+      "task": "Nyatakan dua cara menunggu giliran secara tertib.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 68,
+      "sp": "3.4.1",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "pages": "47, 48",
+      "context": "Gambar peraturan bilik darjah dan perpustakaan",
+      "task": "Nyatakan tiga tindakan yang sesuai dalam empat situasi kelas.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 69,
+      "sp": "3.4.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "pages": "47, 50",
+      "context": "Situasi mematuhi aturan sekolah",
+      "task": "Selepas simulasi beratur, ekspresikan satu perasaan sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 70,
+      "sp": "3.4.2",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "pages": "48, 50",
+      "context": "Peraturan ruang sekolah dan perbincangan perasaan",
+      "task": "Pilih satu emosi selepas mematuhi satu peraturan kelas.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 71,
+      "sp": "3.4.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "pages": "47",
+      "context": "Gambar barisan murid yang tertib",
+      "task": "Laksanakan masuk barisan, tunggu giliran dan bergerak apabila dibenarkan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 72,
+      "sp": "3.4.3",
+      "theme": "Sayangi Sekolah",
+      "topic": "Patuhi Peraturan Sekolah",
+      "pages": "48–50",
+      "context": "Peraturan ruang sekolah dan perbincangan tindakan",
+      "task": "Demonstrasikan dua peraturan yang dipilih dalam simulasi kelas.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 73,
+      "sp": "4.1.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "pages": "52, 53",
+      "context": "Gambar adab makan dan mengucapkan terima kasih",
+      "task": "Nyatakan dua ungkapan sopan untuk meminta bantuan dan berterima kasih.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 74,
+      "sp": "4.1.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "pages": "53, 54",
+      "context": "Situasi interaksi harian dan permainan adab",
+      "task": "Pilih tiga tindakan yang menghormati giliran serta pendengar.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 75,
+      "sp": "4.1.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "pages": "53",
+      "context": "Lakonan situasi sopan",
+      "task": "Selepas pasangan mendengar dengan baik, nyatakan satu perasaan sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 76,
+      "sp": "4.1.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "pages": "54, 55",
+      "context": "Permainan situasi meminta maaf dan menerima maaf",
+      "task": "Lakonkan permohonan maaf dan ekspresikan perasaan selepas itu.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 77,
+      "sp": "4.1.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "pages": "53, 55",
+      "context": "Contoh bantuan dan penghargaan",
+      "task": "Lakonkan meminta bantuan dan mengucapkan terima kasih dengan sesuai.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 78,
+      "sp": "4.1.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Interaksi Sopan",
+      "pages": "54, 55",
+      "context": "Permainan memilih ungkapan sopan",
+      "task": "Demonstrasikan mendengar dan menyatakan pilihan secara harmoni.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 79,
+      "sp": "4.2.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "pages": "56, 59",
+      "context": "Gambar alam bersih dan tempat perlindungan haiwan",
+      "task": "Nyatakan cara menyediakan makanan, air dan tempat perlindungan yang sesuai.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 80,
+      "sp": "4.2.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "pages": "57",
+      "context": "Gambar tindakan membantu haiwan",
+      "task": "Nyatakan dua tindakan selamat: kekalkan jarak dan maklumkan orang dewasa.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 81,
+      "sp": "4.2.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "pages": "56, 58",
+      "context": "Gambar murid menjaga persekitaran haiwan",
+      "task": "Ekspresikan satu perasaan sendiri selepas memilih tindakan penyayang.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 82,
+      "sp": "4.2.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "pages": "57, 59",
+      "context": "Situasi bantuan kepada haiwan dan tempat berlindung",
+      "task": "Lukis atau nyatakan satu perasaan berkaitan bantuan yang selamat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 83,
+      "sp": "4.2.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "pages": "59",
+      "context": "Aktiviti padanan haiwan dengan tempat tinggal",
+      "task": "Demonstrasikan dua tindakan penjagaan menggunakan model haiwan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 84,
+      "sp": "4.2.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Sayangi Haiwan",
+      "pages": "57, 58",
+      "context": "Gambar murid mengambil berat tentang haiwan",
+      "task": "Lakonkan menjaga jarak dan memaklumkan orang dewasa; jangan sentuh haiwan liar.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 85,
+      "sp": "4.3.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "pages": "60, 61",
+      "context": "Contoh meminta izin dan menjaga tetapan peranti",
+      "task": "Nyatakan dua cara meminta izin dan menjaga peranti yang dipinjam.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 86,
+      "sp": "4.3.1",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "pages": "62",
+      "context": "Gambar penggunaan peranti yang menghormati privasi",
+      "task": "Nyatakan dua tindakan meminta izin sebelum mengambil atau berkongsi gambar.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 87,
+      "sp": "4.3.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "pages": "60, 63",
+      "context": "Contoh penggunaan peranti dengan kebenaran",
+      "task": "Selepas lakonan meminta izin, ekspresikan satu perasaan sendiri.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 88,
+      "sp": "4.3.2",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "pages": "62, 63",
+      "context": "Situasi penggunaan peranti bersama rakan",
+      "task": "Pilih satu emosi apabila izin berkaitan gambar dihormati.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 89,
+      "sp": "4.3.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "pages": "60, 64",
+      "context": "Contoh kebenaran dan jadual penggunaan peranti",
+      "task": "Lakonkan meminta izin dan memulangkan model peranti mengikut giliran.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 90,
+      "sp": "4.3.3",
+      "theme": "Pergaulan Beradab",
+      "topic": "Adab Peranti Digital",
+      "pages": "62",
+      "context": "Situasi tidak mengambil gambar rakan tanpa izin",
+      "task": "Demonstrasikan meminta izin dan menghentikan tindakan apabila izin ditolak.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 91,
+      "sp": "5.1.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "pages": "66, 67",
+      "context": "Gambar komuniti Malaysia dengan label nama",
+      "task": "Sebut tiga contoh komuniti berdasarkan label yang disahkan guru.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 92,
+      "sp": "5.1.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "pages": "66–69",
+      "context": "Contoh masyarakat Malaysia dan temu bual",
+      "task": "Nyatakan empat komuniti daripada sumber, bukan berdasarkan rupa seseorang.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 93,
+      "sp": "5.1.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "pages": "65, 68",
+      "context": "Gambar permainan dan aktiviti bersama",
+      "task": "Ekspresikan satu perasaan apabila mengajak semua rakan bermain.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 94,
+      "sp": "5.1.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "pages": "68, 69",
+      "context": "Contoh kerjasama dan temu bual murid",
+      "task": "Nyatakan perasaan sendiri selepas aktiviti kerjasama dengan rakan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 95,
+      "sp": "5.1.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "pages": "65, 68",
+      "context": "Gambar permainan bersama pelbagai komuniti",
+      "task": "Demonstrasikan mengajak rakan dan memberi giliran tanpa membezakan bangsa.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 96,
+      "sp": "5.1.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bangsa",
+      "pages": "68, 69",
+      "context": "Contoh interaksi hormat antara rakan",
+      "task": "Lakonkan dua tindakan hormat dalam situasi watak rekaan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 97,
+      "sp": "5.2.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "pages": "70, 71",
+      "context": "Cerita pelbagai bahasa dan contoh sapaan",
+      "task": "Nyatakan tiga nama bahasa yang digunakan di Malaysia dengan bimbingan guru.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 98,
+      "sp": "5.2.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "pages": "71, 72",
+      "context": "Sapaan dan ucapan terima kasih dalam beberapa bahasa",
+      "task": "Padankan empat contoh nama bahasa dengan contoh yang disahkan guru.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 99,
+      "sp": "5.2.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "pages": "70, 71",
+      "context": "Watak mendengar dan mempelajari bahasa berbeza",
+      "task": "Ekspresikan satu perasaan selepas mendengar contoh bahasa baharu.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 100,
+      "sp": "5.2.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "pages": "71, 72",
+      "context": "Aktiviti sapaan dan permainan ucapan",
+      "task": "Nyatakan satu perasaan sendiri selepas belajar sapaan pilihan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 101,
+      "sp": "5.2.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "pages": "70, 73",
+      "context": "Contoh komunikasi pelbagai bahasa dan papan tanda",
+      "task": "Demonstrasikan mendengar dengan hormat dan tidak mengejek sebutan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 102,
+      "sp": "5.2.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Bahasa",
+      "pages": "71, 72",
+      "context": "Contoh sapaan dan ucapan terima kasih",
+      "task": "Lakonkan membalas sapaan atau meminta bantuan dengan sopan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 103,
+      "sp": "5.3.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "pages": "74–76",
+      "context": "Gambar pameran pakaian dan makanan budaya",
+      "task": "Senaraikan tiga contoh budaya daripada gambar yang diterangkan guru.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 104,
+      "sp": "5.3.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "pages": "74, 76, 77",
+      "context": "Pameran kesenian, warisan dan permainan budaya",
+      "task": "Senaraikan empat contoh budaya daripada stesen bergambar.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 105,
+      "sp": "5.3.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "pages": "74, 75",
+      "context": "Murid melawat pameran budaya",
+      "task": "Ekspresikan satu perasaan sendiri selepas melihat warisan dengan hormat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 106,
+      "sp": "5.3.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "pages": "76, 78",
+      "context": "Gambar budaya dan buku catatan budaya",
+      "task": "Pilih satu emosi yang berkaitan tindakan menghormati adat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 107,
+      "sp": "5.3.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "pages": "74, 77",
+      "context": "Contoh warisan dan kesenian Malaysia",
+      "task": "Demonstrasikan mendengar penerangan dan memberi perhatian dengan sopan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 108,
+      "sp": "5.3.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Kepelbagaian Budaya",
+      "pages": "75, 78",
+      "context": "Pameran budaya dan catatan pengalaman",
+      "task": "Lakonkan bertanya dengan sopan dan meminta izin sebelum menyentuh bahan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 109,
+      "sp": "5.4.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Agama dan Kepercayaan",
+      "pages": "80, 81",
+      "context": "Gambar tempat ibadat dan contoh kepercayaan yang berlabel",
+      "task": "Nyatakan tiga contoh agama atau kepercayaan daripada kad yang disahkan guru.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 110,
+      "sp": "5.4.1",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Agama dan Kepercayaan",
+      "pages": "79–81",
+      "context": "Gambar lawatan dan kepelbagaian agama atau kepercayaan",
+      "task": "Nyatakan empat contoh daripada bahan tanpa membuat andaian tentang rakan.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 111,
+      "sp": "5.4.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Agama dan Kepercayaan",
+      "pages": "81, 82",
+      "context": "Situasi menghormati amalan agama dan kepercayaan",
+      "task": "Ekspresikan satu perasaan terhadap cerita rekaan tentang kepelbagaian.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 112,
+      "sp": "5.4.2",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Agama dan Kepercayaan",
+      "pages": "82, 83",
+      "context": "Gambar murid memahami adab di tempat ibadat",
+      "task": "Tunjukkan perasaan selepas mendengar cerita rekaan secara hormat.",
+      "source_type": "teacher-adapted textbook activity"
+    },
+    {
+      "number": 113,
+      "sp": "5.4.3",
+      "theme": "Kita Rakyat Malaysia",
+      "topic": "Agama dan Kepercayaan",
+      "pages": "79, 82, 83",
+      "context": "Contoh adab di tempat ibadat dan acara masyarakat",
+      "task": "Demonstrasikan dua tindakan hormat dalam lakonan tanpa meniru ibadat.",
+      "source_type": "teacher-adapted textbook activity"
+    }
+  ]
+}
