@@ -1,0 +1,160 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "unit": 4,
+  "unit_label": "Bentuk",
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "dk_pdf_pages": [
+      99,
+      101,
+      102
+    ]
+  },
+  "records": [
+    {
+      "unit": 4,
+      "printed_page": 73,
+      "pdf_page": 84,
+      "title": "Bentuk di persekitaran",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+          "dk_pdf_page": 99
+        }
+      ],
+      "textbook_visual_evidence": "Bilik dengan jam, bingkai gambar dan hiasan berbentuk.",
+      "teacher_adapted_task": "Murid mencari empat bentuk pada ilustrasi dan memadankan objek sebenar dengan kad bentuk.",
+      "criterion": "Empat padanan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 74,
+      "pdf_page": 85,
+      "title": "Empat bentuk asas",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+          "dk_pdf_page": 99
+        }
+      ],
+      "textbook_visual_evidence": "Kad empat jenis bentuk dalam pelbagai saiz dan orientasi.",
+      "teacher_adapted_task": "Murid menamakan bentuk, memutar kad dan menunjukkan bahawa nama bentuk kekal.",
+      "criterion": "Empat daripada lima pengecaman tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 75,
+      "pdf_page": 86,
+      "title": "Bentuk di taman permainan",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+          "dk_pdf_page": 99
+        }
+      ],
+      "textbook_visual_evidence": "Layangan, roda, gelongsor dan papan permainan.",
+      "teacher_adapted_task": "Murid menandakan bentuk pada kad gambar taman permainan, menamakan dan menerangkan contoh.",
+      "criterion": "Empat bentuk dikenal pasti tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 76,
+      "pdf_page": 87,
+      "title": "Sisi dan bucu",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+          "dk_pdf_page": 99
+        }
+      ],
+      "textbook_visual_evidence": "Jadual ciri empat bentuk: sisi lurus, sisi melengkung dan bucu.",
+      "teacher_adapted_task": "Murid menjejak sempadan kad bentuk, membilang sisi dan bucu; merekod dalam jadual.",
+      "criterion": "Keempat-empat bentuk dicirikan dengan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 77,
+      "pdf_page": 88,
+      "title": "Pengelasan bentuk",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+          "dk_pdf_page": 99
+        }
+      ],
+      "textbook_visual_evidence": "Kad dikelaskan mengikut bentuk, saiz dan warna.",
+      "teacher_adapted_task": "Murid mengelaskan set kad mengikut bentuk dahulu, kemudian saiz atau warna, sambil menyebut ciri bentuk.",
+      "criterion": "Lapan daripada sepuluh kad dikelaskan mengikut bentuk dengan betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 78,
+      "pdf_page": 89,
+      "title": "Pola bentuk dua dimensi",
+      "standards": [
+        {
+          "code": "4.1.2",
+          "text": "Menyusun bentuk dua dimensi mengikut pola.",
+          "dk_pdf_page": 101
+        }
+      ],
+      "textbook_visual_evidence": "Pola dua, tiga dan empat bentuk berulang.",
+      "teacher_adapted_task": "Murid membina unit pola dengan kad bentuk, mengulang dan melengkapkan ruang kosong.",
+      "criterion": "Tiga daripada empat pola lengkap tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 79,
+      "pdf_page": 90,
+      "title": "Gabungan bentuk asas",
+      "standards": [
+        {
+          "code": "4.1.3",
+          "text": "Mengenal pasti bentuk asas daripada gabungan bentuk.",
+          "dk_pdf_page": 102
+        }
+      ],
+      "textbook_visual_evidence": "Gambar tingkap, sofa dan lampu daripada gabungan bentuk.",
+      "teacher_adapted_task": "Murid mengasingkan dan membilang bentuk asas pada gambar ciptaan guru, kemudian membina gambar baharu.",
+      "criterion": "Bilangan setiap jenis bentuk dikenal pasti dengan tepat bagi satu gambar.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 4,
+      "printed_page": 80,
+      "pdf_page": 91,
+      "title": "Teka-teki susunan bentuk",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal bentuk segi empat sama, segi empat tepat, segi tiga dan bulatan serta ciri-cirinya.",
+          "dk_pdf_page": 99
+        },
+        {
+          "code": "4.1.2",
+          "text": "Menyusun bentuk dua dimensi mengikut pola.",
+          "dk_pdf_page": 101
+        }
+      ],
+      "textbook_visual_evidence": "Grid 4×4 tanpa bentuk sama dalam satu baris atau lajur.",
+      "teacher_adapted_task": "Murid menggunakan grid 4×4 dan empat jenis kad bentuk; menyemak setiap baris dan lajur. Guru menambah pola berulang ringkas secara berasingan.",
+      "criterion": "Grid memenuhi syarat dan murid melengkapkan satu pola berulang.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "Actual printed pages visually inspected against PDF. Exact DK SP wording. Original teacher adaptations; lesson allocation and academic review pending."
+}
