@@ -2196,10 +2196,29 @@ function kp2027CurrentEntries(){
  if(!kp2027PilotInventory)return [];
  return ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)?(kp2027PilotInventory.items[kp2027PilotGroup.value]||[]):kp2027PilotInventory.items;
 }
+// Stable KP2027 source labels, independent of which PdP batches are enabled.
+function kp2027UnitDisplayLabel(code,value,sp){
+ const name=String(value||"").trim();
+ if(/^(?:Unit|Tema|Tajuk|Topik|Bidang|Kandungan)\s+\d/i.test(name))return name;
+ const first=/^[PKA]?([1-9]\d*)\.(\d+)\.\d+$/.exec(String(sp||""));
+ if(code==="ALAM_KP2027"){
+  const order=["Diri Saya dan Keluarga","Segar dan Ceria","Jaga Diri, Jaga Kita","Inspirasi Alam","Kraf Cahaya","Mercu Tanda","Pemikir Adiwira","Pentas Adiwira"];
+  const n=order.indexOf(name)+1;
+  if(n)return "Unit "+n+": "+name;
+ }
+ if(code==="BM_SK_KP2027"){
+  const n=["Mendengar","Bertutur","Membaca","Menulis"].indexOf(name)+1;
+  if(n)return "Unit "+n+": "+name;
+ }
+ if(first&&["MATH_KP2027","PJ_KP2027"].includes(code))return "Unit "+first[1]+": "+name;
+ if(first&&["ENGLISH_SK_KP2027","MORAL_KP2027","ARABIC_KP2027","PI_KP2027"].includes(code))
+  return "Kandungan "+first[1]+"."+first[2]+": "+name;
+ return name;
+}
 function kp2027DisplayUnits(){
  const entries=kp2027CurrentEntries();
  const units=[...new Set(entries.map(e=>e.unit))];
- fillSelect(unit,units.map(v=>({value:v,label:v})),"Pilih Unit / Kandungan");
+ fillSelect(unit,units.map(v=>({value:v,label:kp2027UnitDisplayLabel(subject.value,v,entries.find(e=>e.unit===v)?.sp)})),"Pilih Unit / Kandungan");
  showStep(unit,true);
  document.getElementById("unit-label").textContent="Pilih Unit / Kandungan";
  resetSelect(lesson,"Pilih PdP");showStep(lesson,false);
@@ -2394,6 +2413,15 @@ function sourceUnitLabel(value){
   return "Unit "+Number(native[1])+": "+native[2].trim();
  return label;
 }
+// Only the visible label changes. Prefer source numbering, otherwise
+// use the position in the returned catalogue (not a new curriculum ID).
+function sourceNavigationLabel(value,kind,position){
+ const label=String(value||"").trim();
+ if(/^(?:Unit|Tema|Tajuk|Topik|Bidang|Kandungan|Komponen)\s+\d+(?:\.\d+)*(?:\b|\s|[:：.\-–—•·])/i.test(label))return label;
+ const native=/^0*([1-9]\d{0,2})\s*[.:：•·\-–—]\s*(.+)$/.exec(label);
+ if(native)return kind+" "+Number(native[1])+": "+native[2].trim();
+ return position>0?kind+" "+position+": "+label:label;
+}
 function numberedPdpLabel(item){
  const label=String(item.label||"").trim();
  if(/^(PdP|Lesson)\s*0*[1-9][0-9]*/i.test(label))return label;
@@ -2417,7 +2445,9 @@ function fillSelect(el,items,label){
   let text=String(item.label);
   // Clean the visible subject name without changing approval or download eligibility.
   if(el===subject)text=text.replace(/\s*(?:[—–:-]\s*)?(?:[([{]\s*)?(?:DRAF|DRAFT)(?:\s*[)\]}])?\s*$/i,"").trim()||text;
-  if(el===unit)text=sourceUnitLabel(text);
+  if(el===unit)text=sourceNavigationLabel(sourceUnitLabel(text),"Unit",el.options.length);
+  if(el===theme)text=sourceNavigationLabel(text,subject.value===ppkiSubject?"Komponen":"Tema",el.options.length);
+  if(el===topic)text=sourceNavigationLabel(text,"Tajuk",el.options.length);
   if(el===lesson){
    text=numberedPdpLabel(item).replace(/\s*\(DRAF\)\s*$/i," (Dalam semakan)");
    // No invented lesson numbers and no selectable anonymous lesson rows.
