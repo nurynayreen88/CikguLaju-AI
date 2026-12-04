@@ -326,8 +326,23 @@ def bm_pdp_options(database_path, year, theme, unit, topic):
                 if str(r.get("source_sequence_no") or "").isdigit()
                 and 0 < int(r["source_sequence_no"]) < 10000}
         number = next(iter(seqs)) if len(seqs) == 1 else idx
+        # KSSR BM domain codes are curriculum skills, not unit numbers.
+        # Derive only from an actual structured SK/SP pair; preserve grouped
+        # PdP with several skills and the original opaque source identity.
+        domain_labels = {"1": "Mendengar dan Bertutur", "2": "Membaca",
+                         "3": "Menulis", "4": "Seni Bahasa", "5": "Tatabahasa"}
+        domains = set()
+        for member in members:
+            sk = re.fullmatch(r"([1-5])\.\d+", str(member.get("sk_code") or "").strip())
+            sp = re.fullmatch(r"([1-5])\.\d+\.\d+(?:\s*\([ivx]+\))?", str(member.get("sp_code") or "").strip(), re.I)
+            if sk and sp and sk.group(1) == sp.group(1):
+                domains.add(sk.group(1))
+        skill = " / ".join(domain_labels[domain] for domain in sorted(domains))
         item = {"value": token, "label": f"PdP {number:03d} — {name}",
                 "pdp_no": number, "standalone_rph_verified": False}
+        if skill:
+            item["skill"] = skill
+            item["label"] += " • " + skill
         if title != unit:
             item["origin_unit"] = title
         refs = {str(r.get("textbook_ref") or "").strip() for r in members
