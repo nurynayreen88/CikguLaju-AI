@@ -151,12 +151,12 @@ def explained_activities(row):
         task=a[key]
         # The source overlay uses short imperatives. Make the actor clear
         # without changing the target action, quantity, material or outcome.
-        if task.startswith("Pupils ") or task.startswith("Pairs "):
+        if task.startswith(("Pupils ","Pairs ","Each pupil ")):
             first=task
         else:
             first=("The teacher " if i==0 else "Pupils ")+task[0].lower()+task[1:]
             # Some check-phase imperatives specify a teacher action.
-            if i==2 and task.startswith(("Replay ","Give ","Ask ","Read ","Say ")):
+            if (i==2 and (task.startswith(("Replay ","Give ")) or row["lesson"]==12)) or (i==1 and task.startswith("Model ")):
                 first="The teacher "+task[0].lower()+task[1:]
         # Imperative-to-prose conversion is explicit; preserve grammatical
         # agreement via a small verb map rather than changing task substance.
