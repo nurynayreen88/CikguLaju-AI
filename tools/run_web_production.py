@@ -452,6 +452,11 @@ if (_upper_pilot_requested
 Thread(target=run_serial_preflights, args=(_converter_probes,),
        name="serial-converter-preflights", daemon=True).start()
 
+# Opt-in bounded read-only BM catalogue audit. No teacher session or quota.
+if os.environ.get("CIKGULAJU_BM_KSSR_AUDIT_YEAR", "") in {"2","3","4","5","6"}:
+    from tools.audit_bm_kssr_live_catalogue_20261204 import run_if_requested as _bm_catalogue_audit
+    Thread(target=_bm_catalogue_audit, name="bm-kssr-readonly-inventory", daemon=True).start()
+
 
 # Explicit one-time universal Mathematics private staging. OFF by default.
 # No catalog activation and no user download changes. Run once per worker only
