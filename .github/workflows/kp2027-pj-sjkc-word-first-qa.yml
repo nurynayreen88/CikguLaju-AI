@@ -1,0 +1,45 @@
+name: KP2027 PJ SJKC textbook RPH and RPT Word-first QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/kp2027_pj_sjkc_y1_structured_20261204.json'
+      - 'tools/build_kp2027_pj_sjkc_y1.py'
+      - 'web/kp2027_pj_sjkc_y1.py'
+      - 'web/kp2027_moral_y1_rph_web.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'tests/test_kp2027_pj_sjkc_delivery.py'
+      - '.github/workflows/kp2027-pj-sjkc-word-first-qa.yml'
+  push:
+    branches: [staging/kp2027-pj-sjkc-delivery-20261204]
+permissions:
+  contents: read
+jobs:
+  pj-sjkc-word-first:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_kp2027_pj_sjkc_delivery.py
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
+      - run: python -m tools.build_kp2027_pj_sjkc_y1 --inventory-only --output /tmp/pj-sjkc
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-writer fonts-liberation fonts-dejavu-core
+      - run: python -m tools.build_kp2027_pj_sjkc_y1 --output /tmp/pj-sjkc
+      - name: Verify full candidate output without publishing commercial documents
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("/tmp/pj-sjkc")
+          m=json.loads((p/"manifest.json").read_text())
+          assert m["ready"] is False and m["status"]=="QA_HOLD"
+          assert m["rph"]==64 and m["rpt"]==1 and m["pdf_from_word"]
+          assert len(m["files"])==130
+          assert len(list((p/"Word").glob("*.docx")))==65
+          assert len(list((p/"PDF").glob("*.pdf")))==65
+          print({k:v for k,v in m.items() if k!="files"})
+          PY
