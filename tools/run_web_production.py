@@ -9,6 +9,8 @@ from tools.run_web_v1_preview import app
 from web_v1_telegram_auth_routes import _config
 from web.teacher_profile_routes import bp as teacher_profile_bp
 app.register_blueprint(teacher_profile_bp)
+from web.teacher_workspace import install as install_teacher_workspace
+install_teacher_workspace(app)
 
 # Read-only capability probe; does not enable Word-master downloads.
 import shutil as _rpt_shutil
