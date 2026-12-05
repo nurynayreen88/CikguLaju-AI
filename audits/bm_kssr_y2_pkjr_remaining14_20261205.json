@@ -1,0 +1,370 @@
+{
+  "status": "PROPOSED_17_SLOT_COVERAGE_NOT_APPROVED",
+  "source": {
+    "name": "Buku Aktiviti Murid PKJR Tahun 2",
+    "edition": 2018,
+    "url": "https://anyflip.com/pbapn/izac/basic/",
+    "activity_count": 24
+  },
+  "source_locator": "Printed BAM pages; HP as printed. Activity 18/19 order based on BAM, guide crosscheck outstanding.",
+  "prior_three": "audits/bm_kssr_y2_pkjr_source_reconciliation_20261205.json",
+  "coverage": {
+    "slots": 17,
+    "activities_referenced": 24,
+    "activities_verified_delivered": 0
+  },
+  "records": [
+    {
+      "pdp": 46,
+      "bam_activities": [
+        4
+      ],
+      "bam_pages": [
+        5
+      ],
+      "hp": [
+        "2.2.2"
+      ],
+      "topic": "Prasarana dan kegunaannya",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid memberikan respons kepada tiga pesanan keselamatan tentang penggunaan prasarana.",
+      "criterion": "Murid memberikan respons kepada tiga pesanan keselamatan tentang penggunaan prasarana.",
+      "steps": [
+        "Guru menunjukkan kad gambar laluan, jejantas dan lintasan.",
+        "Murid mendengar tiga pesanan baharu yang dibaca guru, kemudian menyatakan tindakan yang sesuai.",
+        "Murid memilih gambar yang berkaitan dan menyebut sebab tindakan itu selamat."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid memberikan respons kepada tiga pesanan keselamatan tentang penggunaan prasarana. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 54,
+      "bam_activities": [
+        5,
+        6
+      ],
+      "bam_pages": [
+        6,
+        7
+      ],
+      "hp": [
+        "2.3.2"
+      ],
+      "topic": "Fungsi lampu isyarat",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid mengenal pasti satu idea utama petikan ringkas dan menjelaskan tiga fungsi warna isyarat.",
+      "criterion": "Murid mengenal pasti satu idea utama petikan ringkas dan menjelaskan tiga fungsi warna isyarat.",
+      "steps": [
+        "Guru menyediakan petikan ringkas sendiri tentang kepentingan lampu isyarat.",
+        "Murid membaca dan memilih idea utama daripada tiga pilihan.",
+        "Murid menerangkan maksud setiap warna dalam konteks pemandu; bezakan daripada isyarat pejalan kaki."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid mengenal pasti satu idea utama petikan ringkas dan menjelaskan tiga fungsi warna isyarat. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 70,
+      "bam_activities": [
+        7,
+        8
+      ],
+      "bam_pages": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "hp": [
+        "2.3.3",
+        "2.4.1"
+      ],
+      "topic": "Tanda dan arah trafik",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid menyatakan dua isi sampingan serta menerangkan dua tindakan keselamatan berdasarkan bahan.",
+      "criterion": "Murid menyatakan dua isi sampingan serta menerangkan dua tindakan keselamatan berdasarkan bahan.",
+      "steps": [
+        "Guru menyediakan bahan grafik dan petikan pendek tentang perjalanan ke sekolah.",
+        "Murid mengenal pasti dua butiran sokongan berkenaan tanda dan arah trafik.",
+        "Dalam simulasi atas meja, murid menjelaskan tindakan pejalan kaki bersama orang dewasa: berhenti, periksa trafik dan lintas hanya apabila selamat."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid menyatakan dua isi sampingan serta menerangkan dua tindakan keselamatan berdasarkan bahan. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 74,
+      "bam_activities": [
+        9
+      ],
+      "bam_pages": [
+        12
+      ],
+      "hp": [
+        "2.4.2"
+      ],
+      "topic": "Maksud isyarat keselamatan",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid menulis empat perkataan dan dua frasa yang diimlakkan dengan tepat serta memadankan dua isyarat dengan maksudnya.",
+      "criterion": "Murid menulis empat perkataan dan dua frasa yang diimlakkan dengan tepat serta memadankan dua isyarat dengan maksudnya.",
+      "steps": [
+        "Guru menunjukkan dua kad tanda yang sudah diperkenalkan.",
+        "Murid mendengar empat perkataan dan dua frasa pilihan guru berkaitan tanda jalan, kemudian menulisnya.",
+        "Murid menyemak ejaan dan menerangkan dua maksud tanda secara lisan."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid menulis empat perkataan dan dua frasa yang diimlakkan dengan tepat serta memadankan dua isyarat dengan maksudnya. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 79,
+      "bam_activities": [
+        10
+      ],
+      "bam_pages": [
+        13
+      ],
+      "hp": [
+        "2.4.2"
+      ],
+      "topic": "Isyarat lintasan pejalan kaki",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid menulis empat perkataan dan empat frasa yang diimlakkan serta menyatakan satu syarat lintasan selamat.",
+      "criterion": "Murid menulis empat perkataan dan empat frasa yang diimlakkan serta menyatakan satu syarat lintasan selamat.",
+      "steps": [
+        "Guru menunjukkan model isyarat merah dan hijau pejalan kaki.",
+        "Murid menulis imlak empat perkataan dan empat frasa ciptaan guru berkaitan lintasan.",
+        "Murid menyemak tulisan dan menerangkan bahawa lampu hijau sahaja tidak mencukupi; trafik mesti berhenti dan keadaan selamat, bersama orang dewasa."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid menulis empat perkataan dan empat frasa yang diimlakkan serta menyatakan satu syarat lintasan selamat. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 88,
+      "bam_activities": [
+        11,
+        12
+      ],
+      "bam_pages": [
+        14,
+        15
+      ],
+      "hp": [
+        "3.1.2"
+      ],
+      "topic": "Perjalanan selamat ke sekolah",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid menghasilkan satu perenggan naratif separa terkawal yang mengandungi tiga tindakan keselamatan.",
+      "criterion": "Murid menghasilkan satu perenggan naratif separa terkawal yang mengandungi tiga tindakan keselamatan.",
+      "steps": [
+        "Guru menggunakan gambar situasi perjalanan ke sekolah dan perbincangan perlindungan penumpang.",
+        "Murid menyusun tiga kad peristiwa dan melengkapkan rangka cerita baharu.",
+        "Murid menulis perenggan dan menyemak sama ada tiga tindakan keselamatan dinyatakan."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid menghasilkan satu perenggan naratif separa terkawal yang mengandungi tiga tindakan keselamatan. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 93,
+      "bam_activities": [
+        13,
+        14
+      ],
+      "bam_pages": [
+        16,
+        17,
+        18
+      ],
+      "hp": [
+        "3.1.2"
+      ],
+      "topic": "Peraturan semasa perjalanan",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid menghasilkan satu perenggan separa terkawal dengan tiga peraturan yang tepat.",
+      "criterion": "Murid menghasilkan satu perenggan separa terkawal dengan tiga peraturan yang tepat.",
+      "steps": [
+        "Guru menyediakan tiga situasi rekaan tentang perjalanan keluarga.",
+        "Murid memilih tindakan selamat dan membina ayat dengan bantuan rangka.",
+        "Murid mengembangkan ayat menjadi perenggan dan berkongsi hasil; tiada tugasan foto keluarga diwajibkan."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid menghasilkan satu perenggan separa terkawal dengan tiga peraturan yang tepat. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 107,
+      "bam_activities": [
+        15
+      ],
+      "bam_pages": [
+        19
+      ],
+      "hp": [
+        "4.1.1"
+      ],
+      "topic": "Melintas dengan orang dewasa",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid mempersembahkan rangkap lagu dengan sebutan sesuai dan menyebut dua amalan lintasan selamat.",
+      "criterion": "Murid mempersembahkan rangkap lagu dengan sebutan sesuai dan menyebut dua amalan lintasan selamat.",
+      "steps": [
+        "Guru mengimbas lagu dalam pelajaran BM asal; gunakan melodi hanya jika sumbernya disahkan.",
+        "Murid berbincang tentang tindakan selamat berdasarkan gambar lintasan.",
+        "Murid mengulang rangkap BM asal dan menerangkan dua langkah keselamatan selepas persembahan; jangan mendakwa audio PKJR tersedia."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid mempersembahkan rangkap lagu dengan sebutan sesuai dan menyebut dua amalan lintasan selamat. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 112,
+      "bam_activities": [
+        16
+      ],
+      "bam_pages": [
+        20
+      ],
+      "hp": [
+        "4.1.1"
+      ],
+      "topic": "Langkah sebelum melintas",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid mempersembahkan lagu BM asal dan melengkapkan tiga pernyataan keselamatan secara lisan.",
+      "criterion": "Murid mempersembahkan lagu BM asal dan melengkapkan tiga pernyataan keselamatan secara lisan.",
+      "steps": [
+        "Guru mengulang latihan persembahan BM dan memperkenalkan kad situasi lintasan.",
+        "Murid menyelesaikan persembahan menggunakan melodi yang telah disahkan oleh guru.",
+        "Sebagai pengukuhan berasingan, murid membaca kad dan melengkapkan tiga pernyataan tentang melintas bersama orang dewasa."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid mempersembahkan lagu BM asal dan melengkapkan tiga pernyataan keselamatan secara lisan. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 116,
+      "bam_activities": [
+        17
+      ],
+      "bam_pages": [
+        21
+      ],
+      "hp": [
+        "4.3.1"
+      ],
+      "topic": "Kebolehlihatan pejalan kaki",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid mengedit tiga penggunaan kata yang tidak tepat dalam ayat rekaan tentang kebolehlihatan.",
+      "criterion": "Murid mengedit tiga penggunaan kata yang tidak tepat dalam ayat rekaan tentang kebolehlihatan.",
+      "steps": [
+        "Guru membandingkan gambar pakaian cerah dengan pakaian sukar dilihat.",
+        "Murid membetulkan tiga pilihan kata dalam ayat baharu ciptaan guru.",
+        "Murid membaca ayat yang telah dimurnikan dan menerangkan sebab pakaian mudah dilihat penting."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid mengedit tiga penggunaan kata yang tidak tepat dalam ayat rekaan tentang kebolehlihatan. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 121,
+      "bam_activities": [
+        18,
+        19
+      ],
+      "bam_pages": [
+        22,
+        23
+      ],
+      "hp": [
+        "4.4.1"
+      ],
+      "topic": "Kemudahan lintasan selamat",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid melafazkan pantun BM asal dan memadankan tiga kemudahan dengan kegunaannya.",
+      "criterion": "Murid melafazkan pantun BM asal dan memadankan tiga kemudahan dengan kegunaannya.",
+      "steps": [
+        "Guru mengulang pantun BM asal dan menyediakan kad kemudahan lintasan.",
+        "Murid melafazkan pantun dengan sebutan dan intonasi sesuai.",
+        "Murid memadankan tiga kad prasarana dengan situasi penggunaan; aktiviti PKJR tambahan, bukan pengganti pantun."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid melafazkan pantun BM asal dan memadankan tiga kemudahan dengan kegunaannya. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 127,
+      "bam_activities": [
+        20,
+        21
+      ],
+      "bam_pages": [
+        24,
+        25,
+        26
+      ],
+      "hp": [
+        "5.1.2"
+      ],
+      "topic": "Peralatan berbasikal",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid membaca dan mempersembahkan petikan bukan sastera dengan jelas serta mengelaskan empat peralatan keselamatan.",
+      "criterion": "Murid membaca dan mempersembahkan petikan bukan sastera dengan jelas serta mengelaskan empat peralatan keselamatan.",
+      "steps": [
+        "Guru menyediakan petikan baharu ringkas dan kad peralatan; video atau audio asal tidak dianggap tersedia.",
+        "Murid membaca petikan secara berpasangan dan membentangkan maklumat.",
+        "Murid mengelaskan empat kad peralatan berdasarkan kegunaan, tanpa latihan berbasikal di jalan raya."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid membaca dan mempersembahkan petikan bukan sastera dengan jelas serta mengelaskan empat peralatan keselamatan. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 139,
+      "bam_activities": [
+        22,
+        23
+      ],
+      "bam_pages": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "hp": [
+        "5.1.2",
+        "5.2.1",
+        "6.2.1"
+      ],
+      "topic": "Perlindungan penunggang dan penumpang",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid menulis empat perkataan, dua frasa dan satu ayat yang diimlakkan dengan tepat serta menyatakan dua fungsi alat perlindungan.",
+      "criterion": "Murid menulis empat perkataan, dua frasa dan satu ayat yang diimlakkan dengan tepat serta menyatakan dua fungsi alat perlindungan.",
+      "steps": [
+        "Guru membandingkan gambar perlindungan berbasikal dan kerusi keselamatan kanak-kanak.",
+        "Murid menulis perkataan, frasa dan ayat imlak yang disediakan guru.",
+        "Murid menyemak ejaan dan menerangkan dua fungsi perlindungan berdasarkan gambar; gunakan kerusi sesuai saiz kanak-kanak."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid menulis empat perkataan, dua frasa dan satu ayat yang diimlakkan dengan tepat serta menyatakan dua fungsi alat perlindungan. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    },
+    {
+      "pdp": 144,
+      "bam_activities": [
+        24
+      ],
+      "bam_pages": [
+        31
+      ],
+      "hp": [
+        "6.6.2"
+      ],
+      "topic": "Alat penahan dalam kenderaan",
+      "objective": "Pada akhir aktiviti PKJR, murid dapat murid mengenal pasti satu idea utama dan dua isi sampingan tentang perlindungan penumpang.",
+      "criterion": "Murid mengenal pasti satu idea utama dan dua isi sampingan tentang perlindungan penumpang.",
+      "steps": [
+        "Guru menyediakan petikan ringkas sendiri tentang penggunaan alat penahan sesuai umur dan saiz.",
+        "Murid membaca petikan, menanda satu idea utama dan dua butiran sokongan.",
+        "Murid membentangkan jawapan serta menerangkan tujuan perlindungan penumpang; tidak menganggap semua kereta mempunyai susun atur tali pinggang yang sama."
+      ],
+      "reflection": "____ daripada ____ murid dapat murid mengenal pasti satu idea utama dan dua isi sampingan tentang perlindungan penumpang. ____ murid memerlukan bimbingan lanjut.",
+      "status": "PROPOSED_NOT_APPROVED",
+      "integration": "Supplementary; preserve original BM objective, source content and SK/SP. Confirm available teaching time; no claim of full BAM completion."
+    }
+  ],
+  "limitations": [
+    "17 RPT slots cannot be presumed sufficient for 24 activities.",
+    "Combined references are proposed supplementary adaptations, not proof of completion.",
+    "Keep original BM objectives and preserve source lesson. Assess timetable fit and official PKJR allocation before release.",
+    "No source media rehosted; teacher-created materials only."
+  ],
+  "release": "HOLD"
+}

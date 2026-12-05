@@ -1,0 +1,73 @@
+name: BM Y2 PKJR integrated draft print prototype
+on:
+  push:
+    branches: [audit/bm-y2-pkjr-source-reconciliation-20261205]
+    paths:
+      - 'tools/bm_kssr_y2_pkjr_print_candidate_20261205.py'
+      - '.github/workflows/bm-y2-pkjr-print-prototype.yml'
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-web-premium.txt
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - name: Generate 17 integrated drafts and preserve original BM
+        run: |
+          mkdir -p /tmp/pkjr/word /tmp/pkjr/pdf
+          python - <<'PY'
+          from pathlib import Path
+          from io import BytesIO
+          from docx import Document
+          from tools.bm_kssr_y2_pkjr_print_candidate_20261205 import proposals,draft_integrated_word,bm
+          for n,r in proposals().items():
+              original=Document(BytesIO(bm.draft_word(n)))
+              raw=draft_integrated_word(n)
+              d=Document(BytesIO(raw))
+              assert len(d.tables)==4
+              assert d.tables[0].cell(0,0).text==original.tables[0].cell(0,0).text
+              for i,row in enumerate(original.tables[1].rows):
+                  assert [c.text for c in row.cells]==[c.text for c in d.tables[1].rows[i].cells]
+              assert d.tables[2].cell(1,1).text==original.tables[2].cell(1,1).text
+              assert d.tables[2].cell(3,1).text==original.tables[2].cell(2,1).text
+              assert d.tables[3].cell(1,1).text.startswith(original.tables[3].cell(1,1).text)
+              assert bm.reflection_text(r["criterion"]) in d.tables[3].cell(1,1).text
+              Path(f"/tmp/pkjr/word/PdP{n:03d}_DRAF.docx").write_bytes(raw)
+          PY
+          libreoffice -env:UserInstallation=file:///tmp/pkjr-lo --headless --convert-to pdf --outdir /tmp/pkjr/pdf /tmp/pkjr/word/*.docx
+      - name: Check complete PDF content and report page count
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import fitz
+          from tools.bm_kssr_y2_pkjr_print_candidate_20261205 import proposals,bm
+          def compact(s): return "".join(s.replace("\u00ad","").split())
+          overflow=[]
+          for n,r in proposals().items():
+              with fitz.open(f"/tmp/pkjr/pdf/PdP{n:03d}_DRAF.pdf") as d:
+                  txt=compact(" ".join(p.get_text() for p in d))
+                  for v in [r["criterion"],*r["steps"],bm.reflection_text(r["criterion"]),bm.reflection_text(bm.print_record(n)["criteria"]),bm.print_reference(n)["sp"],"DRAF SEMAKAN"]:
+                      assert compact(v) in txt,(n,v)
+                  for p in d:
+                      assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
+                  print(f"PdP {n:03d}: {len(d)} A4 page(s), complete text")
+                  if len(d)!=1:overflow.append(n)
+          print("ONE_PAGE_OVERFLOW",overflow)
+          assert not overflow,"Review layout; do not publish overflowing drafts"
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: BM-T2-PKJR-17-DRAF-REVIEW
+          path: /tmp/pkjr/
+          retention-days: 7
+      - if: always()
+        run: rm -rf /tmp/pkjr
