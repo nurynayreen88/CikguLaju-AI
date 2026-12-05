@@ -91,6 +91,10 @@ def row_setup(row,widths):
         c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
     row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
 
+def default_reflection(r):
+    return ("___ / ___ murid mencapai kriteria (" + r["success_criteria"].rstrip(".") +
+            "). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.")
+
 def rph_word(r,target,teacher=None):
     teacher=teacher or {}
     doc=Document()
@@ -99,18 +103,16 @@ def rph_word(r,target,teacher=None):
     doc.core_properties.subject="Pendidikan Jasmani SJKC Tahun 1 KP2027"
     p=para(doc,"Rancangan Pengajaran Harian",True,15,center=True,after=4)
     p.runs[0].font.color.rgb=RGBColor.from_string(ACCENT)
-    widths=(37,91,60)
+    widths=(42,86,60)
     t=doc.add_table(1,3)
     table_setup(t,widths);row_setup(t.rows[0],widths)
-    l=t.cell(0,0).merge(t.cell(0,1));right=t.cell(0,2)
-    shade(l,LIGHT);shade(right,"F3F6F4")
-    para(l,"Pendidikan Jasmani SJKC",False,11,first=True)
-    para(l,"Tahun 1",False,10)
-    para(l,r["field"],False,9)
-    para(l,r["title"],True,10)
-    para(right,"Maklumat Kelas",True,10,first=True)
-    for label in ("Kelas","Tarikh","Masa","Bil. Murid"):
-        para(right,label+": "+(teacher.get(label) or "________________"),False,9)
+    l=t.cell(0,0);right=t.cell(0,1).merge(t.cell(0,2))
+    shade(l,LIGHT);shade(right,LIGHT)
+    for i,label in enumerate(("Kelas","Tarikh","Masa","Bil. Murid")):
+        para(l,label+": "+(teacher.get(label) or "________"),False,9,first=i==0,after=0)
+    para(right,"Pendidikan Jasmani SJKC · Tahun 1",False,10,first=True)
+    para(right,r["field"],False,9)
+    para(right,r["title"],True,10)
     def add(label,values):
         row=t.add_row();row_setup(row,widths)
         c=row.cells[0];v=row.cells[1].merge(row.cells[2]);shade(c,LIGHT)
@@ -133,7 +135,7 @@ def rph_word(r,target,teacher=None):
     for label,key in (("BBM","bbm"),("Keselamatan","safety"),("EMK","emk"),("PAK21","pak21")):
         add(label,[(r[key],False)])
     add("Pentaksiran",[("Rekod evidens berdasarkan kriteria kejayaan serta pemerhatian dalam Aktiviti 3.",False)])
-    add("Refleksi",[(teacher.get("Refleksi") or r["reflection"],False)])
+    add("Refleksi",[(teacher.get("Refleksi") or default_reflection(r),False)])
     doc.save(target)
 
 def rpt_word(rows,target,identity=None):
@@ -249,8 +251,13 @@ def build(out):
         for start in range(0,len(paths),12):
             profile=(Path(tmp)/str(start)).as_uri()
             subprocess.run(["libreoffice","-env:UserInstallation="+profile,"--headless","--convert-to","pdf","--outdir",str(pdf),*map(str,paths[start:start+12])],check=True,timeout=180,capture_output=True)
+    import fitz
     for r,p in zip(rows,paths):
-        check_pdf(pdf/(p.stem+".pdf"),[r])
+        target=pdf/(p.stem+".pdf")
+        check_pdf(target,[r])
+        with fitz.open(target) as document:
+            if norm(default_reflection(r)) not in norm(document[0].get_text()):
+                raise ValueError(f"PdP {r['number']:03d} missing criterion-specific reflection")
     pages=check_pdf(pdf/(rpt.stem+".pdf"),rows,rpt=True)
     files=[{"name":str(p.relative_to(out)),"sha256":hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(list(word.glob("*.docx"))+list(pdf.glob("*.pdf")))]
     if len(files)!=130:raise ValueError("Incomplete outputs")
