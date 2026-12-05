@@ -1,0 +1,103 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source_bt": "https://drive.google.com/file/d/1X8cbfZE5aF3ll2frei2IuzWo8FKJ0vGz/view",
+  "source_dskp": "https://drive.google.com/file/d/1uxmBLWILcferhst8FSsZLn8WCIrr1Nx1/view",
+  "allocation": "Two proposed additional slots. Preserve existing PdP identifiers; RPT has unallocated October dates, but actual school calendar and assessment allocation must be confirmed before assigning. No public catalogue changes.",
+  "records": [
+    {
+      "theme": "Integriti",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.1 (ii) Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; (ii) ayat penyata.",
+      "skill": "Tatabahasa",
+      "release_status": "HOLD",
+      "emk": "Nilai murni: berdisiplin dan bertanggungjawab",
+      "id": "U23-S01",
+      "after_pdp": 159,
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "title": "Sifat Murid yang Baik",
+      "page": 74,
+      "ba": "BA2 m/s 83–84 (rujukan BT; fail BA belum disahkan)",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti dua ayat penyata dan membina empat ayat penyata berdasarkan gambar serta frasa.",
+      "criteria": "Mengenal pasti dua ayat penyata dan membina empat ayat penyata yang gramatis berdasarkan gambar serta frasa.",
+      "induction": "Guru meminta murid menyatakan satu peraturan sekolah yang diamalkan setiap hari.",
+      "activities": [
+        {
+          "title": "Kenal pasti ayat penyata",
+          "steps": [
+            "Guru membimbing murid membaca contoh ayat tentang pematuhan peraturan sekolah.",
+            "Murid mengenal pasti dua ayat yang menyampaikan maklumat atau keterangan.",
+            "Guru membezakan ayat penyata daripada ayat tanya menggunakan contoh tambahan."
+          ]
+        },
+        {
+          "title": "Bina ayat berdasarkan gambar",
+          "steps": [
+            "Murid meneliti frasa mematuhi peraturan, tidak meniru dan mengutip sampah pada bahan.",
+            "Murid membina ayat penyata bagi gambar dan frasa sumber.",
+            "Murid menambah satu ayat tentang amalan baik di sekolah."
+          ]
+        },
+        {
+          "title": "Pentaksiran ayat penyata",
+          "steps": [
+            "Murid mengenal pasti dua ayat penyata dan menulis empat ayat secara individu.",
+            "Pasangan menyemak kelengkapan makna, huruf besar dan noktah.",
+            "Guru menilai hasil kerja serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "closure": "Murid membaca satu ayat penyata dan menyatakan amalan baik yang diterangkan.",
+      "pak21": "Fikir-Pasang-Kongsi; mencirikan",
+      "bbm": "BT2 m/s 74, kad frasa, buku latihan.",
+      "remedial": "Murid melengkapkan dua ayat penyata berpandukan gambar dan kata kunci.",
+      "extension": "Murid membina dua ayat penyata baharu tentang tanggungjawab di sekolah."
+    },
+    {
+      "theme": "Integriti",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks",
+      "sp": "5.3.1 (ii) Memahami, mengenal pasti dan menggunakan ayat mengikut konteks; (ii) ayat penyata.",
+      "skill": "Tatabahasa",
+      "release_status": "HOLD",
+      "emk": "Nilai murni: berdisiplin dan bertanggungjawab",
+      "id": "U24-S01",
+      "after_pdp": 164,
+      "unit": "Unit 24: Berbuat Baik Selalu",
+      "title": "Saya Anak yang Terpuji",
+      "page": 81,
+      "objective": "Pada akhir PdP, murid dapat menghasilkan karangan pendek enam ayat penyata tentang diri dan amalan baik di rumah.",
+      "criteria": "Menghasilkan karangan pendek enam ayat penyata yang gramatis dan berurutan tentang diri serta amalan baik di rumah.",
+      "induction": "Guru meminta murid berkongsi satu tugas yang dilakukan untuk membantu keluarga.",
+      "activities": [
+        {
+          "title": "Teliti contoh karangan",
+          "steps": [
+            "Guru membimbing murid membaca karangan contoh pada BT2 m/s 81.",
+            "Murid mengenal pasti ayat pengenalan diri, amalan baik dan penutup.",
+            "Murid mengelaskan ayat penyata mengikut tiga bahagian karangan."
+          ]
+        },
+        {
+          "title": "Rancang karangan diri",
+          "steps": [
+            "Murid mencatat kata kunci tentang diri, keluarga dan dua amalan baik.",
+            "Guru membimbing murid membina ayat penyata menggunakan kata kunci.",
+            "Murid menyusun enam ayat menjadi karangan pendek yang berurutan."
+          ]
+        },
+        {
+          "title": "Semak karangan individu",
+          "steps": [
+            "Murid menulis karangan sendiri dengan enam ayat penyata.",
+            "Pasangan menyemak makna, susunan, huruf besar dan noktah.",
+            "Guru menilai enam ayat dan membimbing murid memurnikan karangan."
+          ]
+        }
+      ],
+      "closure": "Murid membaca satu ayat tentang amalan baik dan menyatakan manfaatnya kepada keluarga.",
+      "pak21": "Peta idea; penulisan berpandu; semakan rakan",
+      "bbm": "BT2 m/s 81, peta idea, buku latihan.",
+      "remedial": "Murid melengkapkan rangka empat ayat penyata dengan kata kunci.",
+      "extension": "Murid menambah dua ayat penyata yang menjelaskan manfaat amalan baik."
+    }
+  ]
+}
