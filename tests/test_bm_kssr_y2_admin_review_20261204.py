@@ -53,7 +53,7 @@ class AdminReviewTests(unittest.TestCase):
             self.assertEqual(self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":1,"format":"word","teacher_students":"201"}).status_code,400)
 
 
-    def test_pkjr_explicit_opt_in_and_preservation(self):
+    def test_pkjr_automatic_integration_and_preservation(self):
         from io import BytesIO
         from docx import Document
         from tools.bm_kssr_y2_pkjr_print_candidate_20261205 import proposals
@@ -76,13 +76,28 @@ class AdminReviewTests(unittest.TestCase):
             self.assertNotIn("X-RPH-Trial-Remaining",result.headers)
             d=Document(BytesIO(result.data))
             self.assertIn(proposals()[5]["criterion"],d.tables[1].rows[-1].cells[1].text)
-            original=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":5,"format":"word"})
+            page=self.client.get(review.BASE).get_data(as_text=True)
+            self.assertNotIn('id="variant"',page)
+            self.assertIn('fetch(base+"/download"',page)
+            for n in sorted(proposals()):
+                auto=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":n,"format":"word","teacher_class":"2 Bestari"})
+                self.assertEqual(auto.status_code,200)
+                self.assertIn("_PKJR_DRAF.docx",auto.headers["Content-Disposition"])
+                doc=Document(BytesIO(auto.data))
+                self.assertIn("2 Bestari",doc.tables[0].cell(0,1).text)
+                self.assertIn(proposals()[n]["criterion"],doc.tables[1].rows[-1].cells[1].text)
+                self.assertEqual(auto.headers["X-RPH-QA-Status"],"DRAFT-HOLD")
+            plain=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":1,"format":"word"})
+            self.assertEqual(plain.status_code,200)
+            self.assertNotIn("_PKJR_",plain.headers["Content-Disposition"])
+            with patch.dict(os.environ,{review.PKJR_FLAG:"0"}):
+                original=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":5,"format":"word"})
             self.assertEqual(original.status_code,200)
             old=Document(BytesIO(original.data))
             self.assertEqual(d.tables[2].cell(1,1).text,old.tables[2].cell(1,1).text)
             self.assertNotIn("Aktiviti PKJR (cadangan)",old.tables[2].cell(2,0).text)
             with patch("web.rpt_word_master_remote.convert",return_value=b"%PDF-"+b"x"*9000) as converter:
-                pdf=post(5,"pdf")
+                pdf=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":5,"format":"pdf"})
                 self.assertEqual(pdf.status_code,200)
                 self.assertEqual(converter.call_args.args[1],1)
                 self.assertIn("_PKJR_DRAF.pdf",pdf.headers["Content-Disposition"])
