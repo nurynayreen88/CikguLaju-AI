@@ -238,7 +238,7 @@ def norm(s):
     s=re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)","-",s)
     return " ".join(s.split())
 
-def check_pdf(path,rows,rpt=False):
+def check_pdf(path,rows,rpt=False,teacher=None):
     import fitz
     with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as d:
         if not rpt and len(d)!=1:raise ValueError(f"RPH {rows[0]['number']:03d}: {len(d)} pages")
@@ -264,7 +264,7 @@ def check_pdf(path,rows,rpt=False):
             if not rpt:
                 checks.extend((x,x) for x in ("Aktiviti 1:","Aktiviti 2:","Aktiviti 3:","Pemulihan","Pengayaan","Refleksi"))
                 checks.append(("objektif khusus",r["objective"]))
-                checks.append(("refleksi ikut kriteria",reflection_text(r)))
+                checks.append(("refleksi", (teacher or {}).get("Refleksi") or reflection_text(r)))
             if rpt:
                 checks.append(("kandungan pembelajaran",dk_content(r)))
             for k,v in checks:
