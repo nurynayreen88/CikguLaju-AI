@@ -25,7 +25,7 @@ def inventory():
 
 def public_items(rows):
     return [{"no":n,"unit":r["unit_label"],"tajuk":r["title"],
-             "sp":"; ".join(s["code"] for s in r["standards"])} for n,r in sorted(rows.items())]
+             "sp":r["standards"][0]["code"]} for n,r in sorted(rows.items())]
 
 def render_pair(number,fields,converter=None):
     if type(number) is not int or number not in APPROVED:
