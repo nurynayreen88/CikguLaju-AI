@@ -1,0 +1,971 @@
+{
+  "status": "draft_pending_academic_review",
+  "subject": "Alam dan Manusia: Pembelajaran Bersepadu Tahun 1 SJKC",
+  "themes": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "dk_standard_count": 68,
+  "checked_print_ranges": [
+    [
+      22,
+      36
+    ],
+    [
+      38,
+      52
+    ],
+    [
+      54,
+      88
+    ],
+    [
+      90,
+      110
+    ],
+    [
+      112,
+      121
+    ]
+  ],
+  "mapping": [
+    {
+      "sp": "2.1.1",
+      "dk_print_page": 26,
+      "bt_print_pages": [
+        22
+      ],
+      "bt_pdf_pages": [
+        30
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Cara penjagaan kesihatan melalui senaman, pemakanan dan kebersihan."
+    },
+    {
+      "sp": "2.1.2",
+      "dk_print_page": 26,
+      "bt_print_pages": [
+        23,
+        24,
+        25
+      ],
+      "bt_pdf_pages": [
+        31,
+        32,
+        33
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Hubungan penjagaan gigi, tubuh, kuku dan tangan dengan kebersihan."
+    },
+    {
+      "sp": "2.1.3",
+      "dk_print_page": 26,
+      "bt_print_pages": [
+        24,
+        25
+      ],
+      "bt_pdf_pages": [
+        32,
+        33
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Simulasi memberus gigi dan mencuci tangan."
+    },
+    {
+      "sp": "2.1.4",
+      "dk_print_page": 26,
+      "bt_print_pages": [
+        26
+      ],
+      "bt_pdf_pages": [
+        34
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu kebersihan dan amalan harian."
+    },
+    {
+      "sp": "2.1.5",
+      "dk_print_page": 27,
+      "bt_print_pages": [
+        26
+      ],
+      "bt_pdf_pages": [
+        34
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gerakan berdasarkan arahan lagu kebersihan."
+    },
+    {
+      "sp": "2.1.6",
+      "dk_print_page": 27,
+      "bt_print_pages": [
+        27
+      ],
+      "bt_pdf_pages": [
+        35
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Poster bunga amalan kebersihan untuk diwarnakan."
+    },
+    {
+      "sp": "2.1.7",
+      "dk_print_page": 27,
+      "bt_print_pages": [
+        28,
+        29
+      ],
+      "bt_pdf_pages": [
+        36,
+        37
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Mengenal tiga waktu makan utama berdasarkan ilustrasi jam dan hidangan."
+    },
+    {
+      "sp": "2.1.8",
+      "dk_print_page": 27,
+      "bt_print_pages": [
+        28,
+        29
+      ],
+      "bt_pdf_pages": [
+        36,
+        37
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Banding keadaan murid mengikut amalan makan, bincang kepentingan tenaga."
+    },
+    {
+      "sp": "2.1.9",
+      "dk_print_page": 27,
+      "bt_print_pages": [
+        30
+      ],
+      "bt_pdf_pages": [
+        38
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Susun menu harian menggunakan gambar makanan."
+    },
+    {
+      "sp": "2.1.10",
+      "dk_print_page": 28,
+      "bt_print_pages": [
+        32,
+        33
+      ],
+      "bt_pdf_pages": [
+        40,
+        41
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Model sayur dan hidangan daripada bahan membentuk."
+    },
+    {
+      "sp": "2.1.11",
+      "dk_print_page": 28,
+      "bt_print_pages": [
+        31
+      ],
+      "bt_pdf_pages": [
+        39
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu mengenai pemakanan dan penjagaan kesihatan."
+    },
+    {
+      "sp": "2.1.12",
+      "dk_print_page": 28,
+      "bt_print_pages": [
+        31
+      ],
+      "bt_pdf_pages": [
+        39
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Ilustrasi detik muzik dan alat perkusi; bimbing permainan detik."
+    },
+    {
+      "sp": "2.1.13",
+      "dk_print_page": 28,
+      "bt_print_pages": [
+        34,
+        35
+      ],
+      "bt_pdf_pages": [
+        42,
+        43
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Demonstrasi berdiri, mengambil barang, duduk dan menulis dengan postur betul."
+    },
+    {
+      "sp": "2.1.14",
+      "dk_print_page": 29,
+      "bt_print_pages": [
+        36
+      ],
+      "bt_pdf_pages": [
+        44
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Banding murid cukup tidur dengan murid letih; bincang rehat."
+    },
+    {
+      "sp": "3.1.1",
+      "dk_print_page": 34,
+      "bt_print_pages": [
+        38,
+        39
+      ],
+      "bt_pdf_pages": [
+        47,
+        48
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal pasti situasi selamat dan tidak selamat dalam gambar."
+    },
+    {
+      "sp": "3.1.2",
+      "dk_print_page": 34,
+      "bt_print_pages": [
+        38,
+        39,
+        52
+      ],
+      "bt_pdf_pages": [
+        47,
+        48,
+        61
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kelaskan situasi mengikut lokasi rumah, sekolah dan luar rumah."
+    },
+    {
+      "sp": "3.1.3",
+      "dk_print_page": 35,
+      "bt_print_pages": [
+        40,
+        41
+      ],
+      "bt_pdf_pages": [
+        49,
+        50
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gambar maklumat peribadi, risiko pendedahan dalam talian dan kepada orang asing."
+    },
+    {
+      "sp": "3.1.4",
+      "dk_print_page": 35,
+      "bt_print_pages": [
+        42,
+        43
+      ],
+      "bt_pdf_pages": [
+        51,
+        52
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Beza sentuhan yang tidak selamat dan tidak disenangi melalui ilustrasi."
+    },
+    {
+      "sp": "3.1.5",
+      "dk_print_page": 35,
+      "bt_print_pages": [
+        42,
+        43
+      ],
+      "bt_pdf_pages": [
+        51,
+        52
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Bincang contoh situasi sentuhan dengan ilustrasi; tanpa lakonan sentuhan sebenar."
+    },
+    {
+      "sp": "3.1.6",
+      "dk_print_page": 36,
+      "bt_print_pages": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "bt_pdf_pages": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Latih suara tegas, menjauh dan memberitahu orang dewasa dipercayai; lakonan jarak selamat."
+    },
+    {
+      "sp": "3.1.7",
+      "dk_print_page": 36,
+      "bt_print_pages": [
+        46,
+        47,
+        52
+      ],
+      "bt_pdf_pages": [
+        55,
+        56,
+        61
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Pilih tindakan meminta pertolongan, menjauh dan melapor."
+    },
+    {
+      "sp": "3.1.8",
+      "dk_print_page": 36,
+      "bt_print_pages": [
+        45
+      ],
+      "bt_pdf_pages": [
+        54
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu keselamatan dan perlindungan diri."
+    },
+    {
+      "sp": "3.1.9",
+      "dk_print_page": 36,
+      "bt_print_pages": [
+        48
+      ],
+      "bt_pdf_pages": [
+        57
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Reka poster amaran keselamatan melalui contoh digital atau kertas."
+    },
+    {
+      "sp": "3.1.10",
+      "dk_print_page": 37,
+      "bt_print_pages": [
+        49,
+        50
+      ],
+      "bt_pdf_pages": [
+        58,
+        59
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenali polis, tentera dan bomba; kaitkan gambar tugas."
+    },
+    {
+      "sp": "3.1.11",
+      "dk_print_page": 37,
+      "bt_print_pages": [
+        51
+      ],
+      "bt_pdf_pages": [
+        60
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Hasilkan poster pasukan keselamatan menggunakan gambar dan label."
+    },
+    {
+      "sp": "3.1.12",
+      "dk_print_page": 37,
+      "bt_print_pages": [
+        51
+      ],
+      "bt_pdf_pages": [
+        60
+      ],
+      "evidence_status": "direct_with_teacher_extension",
+      "evidence_summary": "Perkongsian poster; tambah soalan penerangan kepada rakan."
+    },
+    {
+      "sp": "4.1.1",
+      "dk_print_page": 42,
+      "bt_print_pages": [
+        54,
+        55,
+        56,
+        57
+      ],
+      "bt_pdf_pages": [
+        63,
+        64,
+        65,
+        66
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal benda hidup dan bukan hidup di taman; aktiviti kad klasifikasi."
+    },
+    {
+      "sp": "4.1.2",
+      "dk_print_page": 42,
+      "bt_print_pages": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "bt_pdf_pages": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Banding ciri umum benda hidup dan bukan hidup; contoh pernafasan, pertumbuhan dan pembiakan."
+    },
+    {
+      "sp": "4.1.3",
+      "dk_print_page": 42,
+      "bt_print_pages": [
+        61,
+        62,
+        63
+      ],
+      "bt_pdf_pages": [
+        70,
+        71,
+        72
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Keperluan asas manusia, haiwan dan tumbuhan dalam ilustrasi."
+    },
+    {
+      "sp": "4.1.4",
+      "dk_print_page": 43,
+      "bt_print_pages": [
+        66
+      ],
+      "bt_pdf_pages": [
+        75
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu kehidupan tentang manusia, haiwan dan tumbuhan."
+    },
+    {
+      "sp": "4.1.5",
+      "dk_print_page": 43,
+      "bt_print_pages": [
+        64,
+        65,
+        70
+      ],
+      "bt_pdf_pages": [
+        73,
+        74,
+        79
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Jadual fungsi keperluan asas; pemerhatian pertumbuhan sayuran sebagai pengukuhan."
+    },
+    {
+      "sp": "4.1.6",
+      "dk_print_page": 43,
+      "bt_print_pages": [
+        67
+      ],
+      "bt_pdf_pages": [
+        76
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gambar persekitaran tercemar; bincang kepentingan udara, air dan makanan bersih."
+    },
+    {
+      "sp": "4.1.7",
+      "dk_print_page": 44,
+      "bt_print_pages": [
+        68,
+        69
+      ],
+      "bt_pdf_pages": [
+        77,
+        78
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal pasti kehendak melalui kad benda dalam kelas."
+    },
+    {
+      "sp": "4.1.8",
+      "dk_print_page": 44,
+      "bt_print_pages": [
+        68,
+        69
+      ],
+      "bt_pdf_pages": [
+        77,
+        78
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kelaskan kad kepada keperluan asas dan kehendak serta beri sebab."
+    },
+    {
+      "sp": "4.1.9",
+      "dk_print_page": 44,
+      "bt_print_pages": [
+        71,
+        74
+      ],
+      "bt_pdf_pages": [
+        80,
+        83
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Penerokaan jenis dan arah bunyi."
+    },
+    {
+      "sp": "4.1.10",
+      "dk_print_page": 44,
+      "bt_print_pages": [
+        72,
+        73
+      ],
+      "bt_pdf_pages": [
+        81,
+        82
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Cara menghasilkan bunyi melalui alat muzik dan perkusi badan."
+    },
+    {
+      "sp": "4.1.11",
+      "dk_print_page": 44,
+      "bt_print_pages": [
+        75
+      ],
+      "bt_pdf_pages": [
+        84
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Ajuk bunyi haiwan dan kenderaan."
+    },
+    {
+      "sp": "4.1.12",
+      "dk_print_page": 45,
+      "bt_print_pages": [
+        76,
+        77,
+        80
+      ],
+      "bt_pdf_pages": [
+        85,
+        86,
+        89
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gabungkan bunyi daripada objek sekeliling; telefon cawan sebagai pengukuhan."
+    },
+    {
+      "sp": "4.1.13",
+      "dk_print_page": 45,
+      "bt_print_pages": [
+        78,
+        79
+      ],
+      "bt_pdf_pages": [
+        87,
+        88
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal bunyi bermanfaat atau mengganggu berdasarkan situasi rumah dan masyarakat."
+    },
+    {
+      "sp": "4.1.14",
+      "dk_print_page": 45,
+      "bt_print_pages": [
+        81,
+        82
+      ],
+      "bt_pdf_pages": [
+        90,
+        91
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal emosi sendiri melalui gambar wajah dan situasi."
+    },
+    {
+      "sp": "4.1.15",
+      "dk_print_page": 45,
+      "bt_print_pages": [
+        82,
+        83
+      ],
+      "bt_pdf_pages": [
+        91,
+        92
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Padankan emosi dengan situasi; hargai perbezaan respons individu."
+    },
+    {
+      "sp": "4.1.16",
+      "dk_print_page": 46,
+      "bt_print_pages": [
+        84,
+        85,
+        86
+      ],
+      "bt_pdf_pages": [
+        93,
+        94,
+        95
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Cadangkan respons yang sesuai, tarik nafas dan berbincang."
+    },
+    {
+      "sp": "4.1.17",
+      "dk_print_page": 46,
+      "bt_print_pages": [
+        87
+      ],
+      "bt_pdf_pages": [
+        96
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lukis ekspresi emosi pada hasil seni topeng kertas."
+    },
+    {
+      "sp": "4.1.18",
+      "dk_print_page": 46,
+      "bt_print_pages": [
+        88
+      ],
+      "bt_pdf_pages": [
+        97
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu bertema pengurusan emosi."
+    },
+    {
+      "sp": "5.1.1",
+      "dk_print_page": 52,
+      "bt_print_pages": [
+        90,
+        91
+      ],
+      "bt_pdf_pages": [
+        99,
+        100
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal sumber cahaya dalam eksperimen dan gambar."
+    },
+    {
+      "sp": "5.1.2",
+      "dk_print_page": 52,
+      "bt_print_pages": [
+        92
+      ],
+      "bt_pdf_pages": [
+        101
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Terangkan fungsi cahaya untuk melihat."
+    },
+    {
+      "sp": "5.1.3",
+      "dk_print_page": 52,
+      "bt_print_pages": [
+        92
+      ],
+      "bt_pdf_pages": [
+        101
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Banding aktiviti dalam terang dan gelap melalui gambar; demonstrasi selamat."
+    },
+    {
+      "sp": "5.1.4",
+      "dk_print_page": 52,
+      "bt_print_pages": [
+        93
+      ],
+      "bt_pdf_pages": [
+        102
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gambar kesan penggunaan peranti dalam gelap atau berlebihan."
+    },
+    {
+      "sp": "5.1.5",
+      "dk_print_page": 53,
+      "bt_print_pages": [
+        97
+      ],
+      "bt_pdf_pages": [
+        106
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu tentang cahaya pada waktu malam."
+    },
+    {
+      "sp": "5.1.6",
+      "dk_print_page": 53,
+      "bt_print_pages": [
+        97
+      ],
+      "bt_pdf_pages": [
+        106
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Arahan menyanyi dan bergerak; guru pilih gerakan berdasarkan muzik."
+    },
+    {
+      "sp": "5.1.7",
+      "dk_print_page": 53,
+      "bt_print_pages": [
+        94,
+        95
+      ],
+      "bt_pdf_pages": [
+        103,
+        104
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal kraf dan seni berasaskan cahaya, termasuk tanglung dan wayang kulit."
+    },
+    {
+      "sp": "5.1.8",
+      "dk_print_page": 53,
+      "bt_print_pages": [
+        96,
+        98
+      ],
+      "bt_pdf_pages": [
+        105,
+        107
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Hasilkan lampu LED atau teater bayang-bayang; elak api."
+    },
+    {
+      "sp": "5.2.1",
+      "dk_print_page": 54,
+      "bt_print_pages": [
+        100,
+        101,
+        110
+      ],
+      "bt_pdf_pages": [
+        109,
+        110,
+        119
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal mercu tanda pada peta setempat; aplikasi pandu arah."
+    },
+    {
+      "sp": "5.2.2",
+      "dk_print_page": 54,
+      "bt_print_pages": [
+        102,
+        103
+      ],
+      "bt_pdf_pages": [
+        111,
+        112
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gambar mercu tanda Malaysia pada peta."
+    },
+    {
+      "sp": "5.2.3",
+      "dk_print_page": 54,
+      "bt_print_pages": [
+        104,
+        105
+      ],
+      "bt_pdf_pages": [
+        113,
+        114
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gambar mercu tanda antarabangsa pada glob."
+    },
+    {
+      "sp": "5.2.4",
+      "dk_print_page": 54,
+      "bt_print_pages": [
+        106
+      ],
+      "bt_pdf_pages": [
+        115
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu Malaysia dengan rujukan mercu tanda."
+    },
+    {
+      "sp": "5.2.5",
+      "dk_print_page": 55,
+      "bt_print_pages": [
+        107
+      ],
+      "bt_pdf_pages": [
+        116
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Menekap dan melakar mercu tanda Malaysia."
+    },
+    {
+      "sp": "5.2.6",
+      "dk_print_page": 55,
+      "bt_print_pages": [
+        108,
+        109
+      ],
+      "bt_pdf_pages": [
+        117,
+        118
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Bina model mercu tanda daripada bahan kitar semula."
+    },
+    {
+      "sp": "5.2.7",
+      "dk_print_page": 55,
+      "bt_print_pages": [
+        108,
+        109
+      ],
+      "bt_pdf_pages": [
+        117,
+        118
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Langkah pembinaan ditunjukkan; murid menyusun dan menyatakan semula proses."
+    },
+    {
+      "sp": "5.2.8",
+      "dk_print_page": 55,
+      "bt_print_pages": [
+        109
+      ],
+      "bt_pdf_pages": [
+        118
+      ],
+      "evidence_status": "teacher_extension_not_explicit",
+      "evidence_summary": "Model siap sebagai bahan pameran; langkah menghuraikan hasil perlu dibimbing guru."
+    },
+    {
+      "sp": "6.1.1",
+      "dk_print_page": 61,
+      "bt_print_pages": [
+        112,
+        113,
+        114,
+        115
+      ],
+      "bt_pdf_pages": [
+        121,
+        122,
+        123,
+        124
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Kenal isu di sekolah, keluarga dan tanaman berdasarkan contoh serta perbincangan."
+    },
+    {
+      "sp": "6.1.2",
+      "dk_print_page": 61,
+      "bt_print_pages": [
+        115
+      ],
+      "bt_pdf_pages": [
+        124
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Perbincangan kumpulan mengenai cadangan penyelesaian."
+    },
+    {
+      "sp": "6.1.3",
+      "dk_print_page": 61,
+      "bt_print_pages": [
+        116,
+        117
+      ],
+      "bt_pdf_pages": [
+        125,
+        126
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lakar reka bentuk, semak dan senaraikan bahan."
+    },
+    {
+      "sp": "6.1.4",
+      "dk_print_page": 61,
+      "bt_print_pages": [
+        117,
+        118
+      ],
+      "bt_pdf_pages": [
+        126,
+        127
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Penghasilan, ujian, penambahbaikan dan demonstrasi produk."
+    },
+    {
+      "sp": "6.2.1",
+      "dk_print_page": 62,
+      "bt_print_pages": [
+        119,
+        120,
+        121
+      ],
+      "bt_pdf_pages": [
+        128,
+        129,
+        130
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Contoh pameran dan sesi perkongsian produk; pertimbangkan demonstrasi atau persembahan lain."
+    },
+    {
+      "sp": "6.2.2",
+      "dk_print_page": 62,
+      "bt_print_pages": [
+        119,
+        120
+      ],
+      "bt_pdf_pages": [
+        128,
+        129
+      ],
+      "evidence_status": "direct_with_teacher_extension",
+      "evidence_summary": "Pilih kaedah persembahan berdasarkan produk dan sumber; guru sediakan pilihan."
+    },
+    {
+      "sp": "6.2.3",
+      "dk_print_page": 62,
+      "bt_print_pages": [
+        119
+      ],
+      "bt_pdf_pages": [
+        128
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Agihan tugasan dan persiapan pembentangan."
+    },
+    {
+      "sp": "6.2.4",
+      "dk_print_page": 62,
+      "bt_print_pages": [
+        120,
+        121
+      ],
+      "bt_pdf_pages": [
+        129,
+        130
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Pamerkan produk dan berkongsi hasil serta maklum balas."
+    }
+  ],
+  "note": "Evidence summarized from textbook pages. Activities and detailed DK conditions may require original teacher adaptation; no publication authorization or lesson counts implied."
+}
