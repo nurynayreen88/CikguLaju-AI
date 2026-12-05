@@ -102,29 +102,37 @@ def inventory():
         out.append(row)
     return out
 
+def default_reflection(row):
+    return ("___ / ___ murid mencapai kriteria (" + row["success_criteria"].rstrip(".") +
+            "). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.")
+
 def rph_word(row, target, teacher=None):
+    # Use a copy so SJKC formatting never changes the shared V1 SK source.
+    teacher = teacher or {}
+    row = copy.deepcopy(row)
+    row["reflection"] = default_reflection(row)
     tmp = io.BytesIO()
     render_word(row, tmp, teacher)
     tmp.seek(0)
     doc = Document(tmp)
     doc.core_properties.subject = "Pendidikan Moral SJKC Tahun 1 KP2027 – Semakan"
-    left = doc.tables[0].cell(0, 0)
-    pp = left.paragraphs
-    if len(pp) < 4:
-        raise ValueError("Unexpected RPH template")
-    texts = [
-        "Pendidikan Moral SJKC · Tahun 1",
-        row["theme"] + " · " + row["topic"],
-        row["title"],
-        "Berpandukan Buku Teks",
-    ]
-    for i, (p, t) in enumerate(zip(pp, texts)):
-        p.clear()
-        r = p.add_run(t)
-        r.font.name = "Calibri"
-        r.font.size = Pt(10)
-        r.bold = i == 2
-        p.paragraph_format.space_after = Pt(2)
+    table = doc.tables[0]
+    old = table.rows[0]._tr
+    header = table.add_row()
+    for cell, width in zip(header.cells, (42,84,56)):
+        cell.width = Mm(width)
+    left = header.cells[0]
+    right = header.cells[1].merge(header.cells[2])
+    shade(left, LIGHT)
+    shade(right, LIGHT)
+    fill(left, [(label + ": " + (teacher.get(label) or "________"), False)
+                for label in ("Kelas", "Tarikh", "Masa", "Bil. Murid")], size=10)
+    fill(right, [("Pendidikan Moral SJKC · Tahun 1", False),
+                 (row["theme"] + " · " + row["topic"], False),
+                 (row["title"], True)], size=10)
+    old.addprevious(header._tr)
+    table._tbl.remove(old)
+    header._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
     doc.save(target)
 
 def text_paragraph(parent, value, size=10, bold=False, align=None, after=3):
@@ -320,8 +328,13 @@ def build(out):
     with tempfile.TemporaryDirectory(prefix="moral-v2-") as tmp:
         for start in range(0,len(paths),12):
             convert_batch(paths[start:start+12], pdf, Path(tmp)/str(start))
+    import fitz
     for row in rows:
-        verify_rph(pdf/(row["id"]+".pdf"), row)
+        target=pdf/(row["id"]+".pdf")
+        verify_rph(target, row)
+        with fitz.open(target) as document:
+            if pdf_layout_text(default_reflection(row)) not in pdf_layout_text(document[0].get_text()):
+                raise ValueError(f"RPH {row['number']:03d}: missing criterion-specific reflection")
     pages = verify_rpt(pdf/(rpt.stem+".pdf"), rows)
     files = [{"name": str(p.relative_to(out)), "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
              for p in sorted(list(word.glob("*.docx"))+list(pdf.glob("*.pdf")))]
