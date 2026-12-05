@@ -1,7 +1,8 @@
 """Private BM Year 2 draft review only. Never register as a teacher release."""
 import os
 from io import BytesIO
-from flask import Blueprint, jsonify, request, send_file
+from flask import Blueprint, jsonify, request, send_file, Response
+from secrets import token_urlsafe
 from web.admin_usage_web import allowed_admin_ids
 from web_v1_sessions import verify_session_ticket
 from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
@@ -30,6 +31,32 @@ def create_blueprint():
         if not isinstance(account,dict) or account.get("authenticated") is not True or account.get("telegram_user_id")!=uid:
             return jsonify(error="Akaun tidak disahkan"),403
         return None
+    @bp.get(BASE)
+    def review_page():
+        error=denied()
+        if error is not None:return error
+        nonce=token_urlsafe(24)
+        html="""<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semakan RPH BM Tahun 2 | CikguLaju</title>
+<style nonce="__NONCE__">body{font:16px system-ui,sans-serif;max-width:760px;margin:36px auto;padding:0 18px;color:#182b42;background:#f6f8fb}main{background:white;padding:24px;border:1px solid #ccd7e3;border-radius:12px}h1{font-size:23px}label{display:block;margin-top:16px;font-weight:600}select,button{font:inherit;padding:10px;max-width:100%;border:1px solid #a7b5c4;border-radius:6px}select{width:100%;background:white}button{margin:12px 8px 0 0;background:#163d69;color:white}button:disabled{opacity:.5}#detail{white-space:pre-wrap}small{color:#526477}#status{min-height:24px}</style>
+<main><a href="/">Kembali ke CikguLaju</a><h1>Semakan admin · BM KSSR SK Tahun 2</h1><p>Draf semakan akademik, bukan bahan edaran guru. Muat turun semakan tidak menolak kuota.</p><label for="theme">Tema</label><select id="theme" disabled></select><label for="unit">Unit</label><select id="unit" disabled></select><label for="lesson">PdP</label><select id="lesson" disabled></select><p id="detail"></p><button id="word" disabled>Muat turun Word</button><button id="pdf" disabled>Muat turun PDF</button><p id="status" role="status" aria-live="polite">Memuatkan katalog...</p><small>Bank guru sedia ada tidak berubah.</small></main>
+<script nonce="__NONCE__">
+const base="/api/web/admin/bm-y2-premium-review", el=id=>document.getElementById(id);
+let rows=[],busy=false;
+function options(id,values){const s=el(id);s.replaceChildren();for(const v of values){const o=document.createElement("option");o.value=String(v.value);o.textContent=v.label;s.append(o)}s.disabled=!values.length}
+function unique(values){return [...new Set(values)].map(v=>({value:v,label:v}))}
+function selected(){return rows.find(r=>String(r.pdp)===el("lesson").value)}
+function show(){const r=selected();el("detail").textContent=r?r.sp:"";el("word").disabled=busy||!r;el("pdf").disabled=busy||!r}
+function lessons(){options("lesson",rows.filter(r=>r.theme===el("theme").value&&r.unit===el("unit").value).map(r=>({value:r.pdp,label:"PdP "+String(r.pdp).padStart(3,"0")+" — "+r.title})));show()}
+function units(){options("unit",unique(rows.filter(r=>r.theme===el("theme").value).map(r=>r.unit)));lessons()}
+el("theme").addEventListener("change",units);el("unit").addEventListener("change",lessons);el("lesson").addEventListener("change",show);
+async function download(format){const r=selected();if(!r||busy)return;busy=true;show();el("status").textContent="Menyediakan "+format.toUpperCase()+"...";try{const response=await fetch(base+"/download",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({lesson:r.pdp,format})});if(!response.ok)throw Error("Muat turun gagal ("+response.status+").");const url=URL.createObjectURL(await response.blob());const a=document.createElement("a");a.href=url;a.download="CIKGULAJU_BM_T2_PDP"+String(r.pdp).padStart(3,"0")+"_DRAF."+(format==="word"?"docx":"pdf");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);el("status").textContent="Fail semakan disediakan."}catch(e){el("status").textContent=e.message}finally{busy=false;show()}}
+el("word").addEventListener("click",()=>download("word"));el("pdf").addEventListener("click",()=>download("pdf"));
+(async()=>{try{const response=await fetch(base+"/catalogue",{credentials:"same-origin"});if(!response.ok)throw Error("Katalog tidak tersedia ("+response.status+").");const data=await response.json();if(data.public_release!==false||!Array.isArray(data.items)||data.items.length!==164)throw Error("Katalog tidak lengkap.");rows=data.items;options("theme",unique(rows.map(r=>r.theme)));units();el("status").textContent="164 PdP tersedia untuk semakan."}catch(e){el("status").textContent=e.message}})();
+</script></html>"""
+        response=Response(html.replace("__NONCE__",nonce),mimetype="text/html")
+        response.headers["Content-Security-Policy"]="default-src 'none'; script-src 'nonce-"+nonce+"'; style-src 'nonce-"+nonce+"'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+        return response
     @bp.get(BASE+"/catalogue")
     def catalogue():
         error=denied()
