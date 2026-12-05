@@ -9,7 +9,7 @@
       "theme": "Sayangi Keluarga",
       "subtopic": "Keluarga Ceria",
       "title": "Kasih Sayang",
-      "focus": "Mengecam suku kata",
+      "focus": "Mengecam nama abjad dan bunyi suku kata",
       "skill": "mendengar",
       "standard_code": "1.1.2",
       "textbook_pages": [
@@ -18,32 +18,32 @@
       "activity_book_pages": [
         20
       ],
-      "objective": "Pada akhir PdP, murid dapat mengenal pasti empat daripada lima suku kata yang didengar.",
-      "success_criteria": "4 daripada 5 kad suku kata dipilih dengan tepat",
+      "objective": "Pada akhir PdP, murid dapat mengecam sekurang-kurangnya empat daripada lima nama abjad vokal dan empat daripada lima bunyi suku kata melalui lagu serta permainan bahasa.",
+      "success_criteria": "4/5 nama abjad dan 4/5 bunyi suku kata dipilih tepat",
       "induction": "Guru menyebut dua suku kata daripada panggilan ahli keluarga.",
       "activities": [
         {
           "title": "Dengar suku kata",
-          "step": "Guru menyebut suku kata secara rawak, murid memilih kad selepas mendengar."
+          "step": "Guru merujuk label vokal dan perkataan pada laluan kasih sayang BT hlm. 20 sambil membunyikan abjad dan suku kata dalam rentak lagu."
         },
         {
           "title": "Jejak kasih sayang",
-          "step": "Murid bermain padanan suku kata secara berpasangan dan mengukuhkan melalui BA."
+          "step": "Murid bermain jejak laluan kad: dengar nama abjad atau bunyi suku kata, pilih padanan sebelum bergerak."
         },
         {
           "title": "Pilih kad",
-          "step": "Murid memilih lima kad berdasarkan sebutan guru tanpa melihat bibir guru."
+          "step": "Murid mendengar lima nama abjad dan lima bunyi suku kata pilihan, memilih kad tanpa bantuan."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti pilih kad dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 20; BA hlm. 20; Kad suku kata dan gambar keluarga",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
-      "remedial": "Gunakan dua pilihan kad sahaja.",
-      "enrichment": "Bezakan dua suku kata dengan vokal berbeza.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 kad suku kata dipilih dengan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Dengar suku kata dalam permainan."
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Ulang dua nama vokal dengan dua pilihan kad, diikuti satu bunyi suku kata.",
+      "enrichment": "Pilih dan sebut suku kata tambahan daripada perkataan keluarga.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 nama abjad dan 4/5 bunyi suku kata dipilih tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 20 memaparkan vokal dengan perkataan; bahan boleh dieja secara berpandu."
     },
     {
       "record_id": "BM-SJK-FASIH-BT21",
@@ -51,7 +51,7 @@
       "theme": "Sayangi Keluarga",
       "subtopic": "Keluarga Ceria",
       "title": "Belon Kishen",
-      "focus": "Menyebut suku kata",
+      "focus": "Menyebut dan membunyikan suku kata",
       "skill": "bertutur",
       "standard_code": "2.1.2",
       "textbook_pages": [
@@ -60,40 +60,40 @@
       "activity_book_pages": [
         21
       ],
-      "objective": "Pada akhir PdP, murid dapat menyebut empat daripada lima suku kata dengan jelas.",
-      "success_criteria": "4 daripada 5 sebutan suku kata tepat",
+      "objective": "Pada akhir PdP, murid dapat membunyikan sekurang-kurangnya empat daripada lima suku kata dengan sebutan tepat melalui lagu dan permainan bahasa.",
+      "success_criteria": "4/5 suku kata dibunyikan dengan tepat",
       "induction": "Guru menunjukkan belon berlabel suku kata dan menyebut satu contoh.",
       "activities": [
         {
           "title": "Belon bunyi",
-          "step": "Guru membimbing murid menyebut suku kata pada bahan BT dengan pembetulan segera."
+          "step": "Guru memodelkan suku kata pada belon BT hlm. 21 dalam rentak lagu pendek."
         },
         {
           "title": "Pilih dan sebut",
-          "step": "Murid mengambil kad belon, menyebut suku kata dan menggunakan BA sebagai latihan bersepadu."
+          "step": "Murid memilih kad belon, menyebut suku kata dan menggabung pasangan yang sesuai melalui permainan."
         },
         {
           "title": "Giliran individu",
-          "step": "Murid menyebut lima suku kata daripada kad rawak."
+          "step": "Setiap murid membunyikan lima kad suku kata pilihan secara rawak."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti giliran individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 21; BA hlm. 21; Kad belon, kad suku kata",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Ulang sebutan bersama guru.",
       "enrichment": "Gabungkan dua suku kata menjadi perkataan.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 sebutan suku kata tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Sebut suku kata; BA latihan bersepadu sebut dan sambung titik."
+      "reflection": "___ / ___ murid mencapai objektif (4/5 suku kata dibunyikan dengan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 21 menunjukkan suku kata pada belon."
     },
     {
       "record_id": "BM-SJK-FASIH-BT22",
       "status": "DRAF_SEMAKAN_AKADEMIK",
       "theme": "Sayangi Keluarga",
       "subtopic": "Keluarga Ceria",
-      "title": "Jaga Adik Saya",
-      "focus": "Membaca suku kata dan perkataan",
+      "title": "Jega Adik Saya",
+      "focus": "Membaca suku kata dan perkataan melalui lagu",
       "skill": "membaca",
       "standard_code": "3.1.2",
       "textbook_pages": [
@@ -102,32 +102,32 @@
       "activity_book_pages": [
         22
       ],
-      "objective": "Pada akhir PdP, murid dapat membaca empat daripada lima suku kata atau perkataan berkaitan keluarga.",
-      "success_criteria": "4 daripada 5 bacaan tepat",
+      "objective": "Pada akhir PdP, murid dapat membaca sekurang-kurangnya empat daripada lima suku kata atau perkataan melalui lagu dan permainan bahasa.",
+      "success_criteria": "4/5 suku kata atau perkataan dibaca dengan sebutan betul",
       "induction": "Guru menunjukkan gambar adik dan meminta murid menyebut kata yang berkaitan.",
       "activities": [
         {
           "title": "Baca dan gabung",
-          "step": "Guru membimbing bacaan suku kata serta gabungan perkataan daripada BT."
+          "step": "Guru membimbing murid membaca suku kata dalam label nama dan perkataan BT hlm. 22 melalui lagu buku."
         },
         {
           "title": "Kad keluarga",
-          "step": "Murid memadankan gambar dengan kad perkataan dan membaca bersama rakan; BA untuk pengukuhan."
+          "step": "Murid bermain padan kad suku kata untuk membentuk perkataan, kemudian membaca kepada pasangan."
         },
         {
           "title": "Baca sendiri",
-          "step": "Murid membaca lima kad tanpa bantuan gambar."
+          "step": "Murid membaca lima kad suku kata atau perkataan pilihan secara individu."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti baca sendiri dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 22; BA hlm. 22; Kad perkataan, gambar keluarga",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Bezakan suku kata terbuka dengan warna.",
       "enrichment": "Baca perkataan baharu daripada dua suku kata.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 bacaan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Baca suku kata dan perkataan."
+      "reflection": "___ / ___ murid mencapai objektif (4/5 suku kata atau perkataan dibaca dengan sebutan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 22 memaparkan lagu dan suku kata nama/keluarga."
     },
     {
       "record_id": "BM-SJK-FASIH-BT23",
@@ -135,7 +135,7 @@
       "theme": "Sayangi Keluarga",
       "subtopic": "Keluarga Ceria",
       "title": "Keluarga Mala",
-      "focus": "Membentuk abjad",
+      "focus": "Membentuk dan menekap abjad besar",
       "skill": "menulis",
       "standard_code": "4.1.2",
       "textbook_pages": [
@@ -144,32 +144,32 @@
       "activity_book_pages": [
         23
       ],
-      "objective": "Pada akhir PdP, murid dapat membentuk atau menekap empat daripada lima abjad dengan bentuk betul.",
-      "success_criteria": "4 daripada 5 abjad mengikut bentuk contoh",
+      "objective": "Pada akhir PdP, murid dapat membentuk dan menekap sekurang-kurangnya empat daripada lima abjad besar mengikut bentuk dan arah yang betul.",
+      "success_criteria": "4/5 abjad A hingga E dibentuk serta ditekap dengan betul",
       "induction": "Guru menunjukkan huruf awal nama ahli keluarga.",
       "activities": [
         {
           "title": "Gerak dan bentuk",
-          "step": "Guru memperagakan urutan strok huruf; murid mengikut gerak jari."
+          "step": "Guru memperagakan arah strok lima abjad besar pada BT hlm. 23."
         },
         {
           "title": "Tekap nama",
-          "step": "Murid menekap huruf pada BA dan menyebut nama huruf yang dibentuk."
+          "step": "Murid membentuk setiap abjad dengan pergerakan jari dan menekap pada BA."
         },
         {
           "title": "Semak bentuk",
-          "step": "Murid membentuk lima huruf pada kertas dengan bantuan minimum."
+          "step": "Murid membentuk semula lima abjad; guru menyemak pembentukan dan tekapan setiap huruf."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti semak bentuk dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 23; BA hlm. 23; Kad abjad, pensel",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
-      "remedial": "Huruf bertitik besar dan panduan arah.",
-      "enrichment": "Bentuk huruf sama tanpa titik.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 abjad mengikut bentuk contoh). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Bentuk dan tekap abjad."
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Tekap satu abjad besar dengan panduan arah strok.",
+      "enrichment": "Bentuk abjad besar lain dengan arah yang tepat.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 abjad A hingga E dibentuk serta ditekap dengan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 23 memaparkan A hingga E dan arah strok."
     },
     {
       "record_id": "BM-SJK-FASIH-BT24",
@@ -186,32 +186,32 @@
       "activity_book_pages": [
         24
       ],
-      "objective": "Pada akhir PdP, murid dapat mengecam empat daripada lima perkataan atau frasa berkaitan membantu ibu.",
-      "success_criteria": "4 daripada 5 gambar atau kad frasa dipilih betul",
+      "objective": "Pada akhir PdP, murid dapat mengecam sekurang-kurangnya empat daripada lima sebutan perkataan atau frasa dengan intonasi yang sesuai.",
+      "success_criteria": "4/5 perkataan atau frasa yang didengar dipilih tepat",
       "induction": "Murid memerhati gambar tugasan di rumah.",
       "activities": [
         {
           "title": "Dengar frasa",
-          "step": "Guru menyebut perkataan dan frasa tindakan, murid menunjuk gambar dalam BT."
+          "step": "Guru memodelkan sebutan dan intonasi perkataan atau frasa tugasan rumah dalam BT hlm. 24; murid menunjuk padanan."
         },
         {
           "title": "Pilih tindakan",
-          "step": "Murid mendengar frasa, memilih kad gambar dan berlatih dengan BA."
+          "step": "Murid mendengar frasa yang dibaca dengan jelas dan memilih gambar/kad berkaitan melalui permainan bahasa."
         },
         {
           "title": "Dengar dan padan",
-          "step": "Murid memadankan lima sebutan dengan gambar yang tepat."
+          "step": "Murid mendengar lima perkataan atau frasa dalam urutan rawak, memilih gambar atau kad tanpa melihat model tulisan guru."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti dengar dan padan dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 24; BA hlm. 24; Kad gambar tugasan rumah, kad frasa",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
-      "remedial": "Gunakan dua gambar yang jelas berbeza.",
-      "enrichment": "Cam frasa dalam situasi rumah yang baharu.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 gambar atau kad frasa dipilih betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Cam sebutan perkataan dan frasa."
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Guru mengulang satu sebutan secara jelas dengan dua pilihan gambar.",
+      "enrichment": "Pilih dua frasa tambahan yang sepadan dengan tindakan.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 perkataan atau frasa yang didengar dipilih tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 24 arah tunjuk perkataan/frasa, dengar dan sebut betul."
     },
     {
       "record_id": "BM-SJK-FASIH-BT25",
@@ -219,7 +219,7 @@
       "theme": "Sayangi Keluarga",
       "subtopic": "Kami Gembira",
       "title": "Bantu Ayah",
-      "focus": "Menyebut perkataan dan frasa",
+      "focus": "Menyebut perkataan dan frasa yang didengar",
       "skill": "bertutur",
       "standard_code": "2.1.3",
       "textbook_pages": [
@@ -228,32 +228,32 @@
       "activity_book_pages": [
         25
       ],
-      "objective": "Pada akhir PdP, murid dapat menyebut empat daripada lima perkataan atau frasa yang didengar.",
-      "success_criteria": "4 daripada 5 sebutan frasa tepat dan jelas",
+      "objective": "Pada akhir PdP, murid dapat menyebut semula sekurang-kurangnya empat daripada lima perkataan atau frasa yang didengar dengan sebutan betul dan intonasi sesuai.",
+      "success_criteria": "4/5 perkataan atau frasa disebut dengan sebutan dan intonasi tepat",
       "induction": "Guru menunjukkan gambar membantu ayah dan mengajak murid menyebut tindakan.",
       "activities": [
         {
           "title": "Dengar dan ulang",
-          "step": "Guru menyebut perkataan dan frasa; murid mengulang dengan artikulasi jelas."
+          "step": "Guru memodelkan lima perkataan atau frasa berkaitan membersihkan kereta berpandukan BT hlm. 25."
         },
         {
           "title": "Rakan penyebut",
-          "step": "Murid memilih kad tindakan, mendengar sebutan rakan dan mengulang; BA untuk pengukuhan."
+          "step": "Murid mendengar dan mengulang frasa mengikut model sebutan serta intonasi, kemudian berlatih berpasangan."
         },
         {
           "title": "Sebut sendiri",
-          "step": "Murid mengulang lima frasa yang disebut guru."
+          "step": "Murid mendengar dan menyebut semula lima item secara individu; guru menilai sebutan dan intonasi."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti sebut sendiri dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 25; BA hlm. 25; Kad tindakan, kad frasa",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
-      "remedial": "Pecahkan sebutan kepada suku kata.",
-      "enrichment": "Sebut frasa dalam ayat lisan ringkas.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 sebutan frasa tepat dan jelas). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Sebut perkataan dan frasa yang didengar."
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Guru memodelkan satu frasa pendek; murid meniru sebutan dan intonasi.",
+      "enrichment": "Sebut frasa tambahan daripada situasi membantu keluarga.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 perkataan atau frasa disebut dengan sebutan dan intonasi tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 25 arahan sebut perkataan dan frasa yang didengar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT26",
@@ -270,32 +270,32 @@
       "activity_book_pages": [
         26
       ],
-      "objective": "Pada akhir PdP, murid dapat membaca empat daripada lima perkataan atau frasa berkaitan kasih sayang.",
-      "success_criteria": "4 daripada 5 bacaan frasa tepat",
+      "objective": "Pada akhir PdP, murid dapat membaca sekurang-kurangnya empat daripada lima perkataan atau frasa berkaitan hadiah hari lahir dengan sebutan betul.",
+      "success_criteria": "4/5 perkataan atau frasa dibaca dengan sebutan betul",
       "induction": "Guru meminta murid memilih gambar tindakan baik terhadap adik.",
       "activities": [
         {
           "title": "Baca berpandu",
-          "step": "Guru menunjukkan perkataan dan frasa pada BT, murid membaca secara berulang."
+          "step": "Guru membimbing bacaan perkataan dan frasa pilihan pada BT hlm. 26 berpandukan konteks hadiah hari lahir."
         },
         {
           "title": "Padan kasih sayang",
-          "step": "Murid memadankan frasa dengan gambar dan membaca kepada pasangan; BA untuk pengukuhan."
+          "step": "Murid bermain padan kad perkataan/frasa dengan gambar dan membaca kepada pasangan."
         },
         {
           "title": "Baca individu",
-          "step": "Murid membaca lima perkataan atau frasa tanpa bergantung pada gambar."
+          "step": "Murid membaca lima kad perkataan atau frasa secara individu tanpa bergantung pada gambar."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti baca individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 26; BA hlm. 26; Kad frasa, gambar tindakan",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Baca suku kata sebelum frasa.",
       "enrichment": "Baca dua frasa yang belum dilatih.",
-      "reflection": "___ / ___ murid mencapai objektif (4 daripada 5 bacaan frasa tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Baca perkataan dan frasa."
+      "reflection": "___ / ___ murid mencapai objektif (4/5 perkataan atau frasa dibaca dengan sebutan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 26 mengandungi perkataan/frasa dan ayat berkaitan hadiah."
     },
     {
       "record_id": "BM-SJK-FASIH-BT27",
@@ -312,32 +312,32 @@
       "activity_book_pages": [
         26
       ],
-      "objective": "Pada akhir PdP, murid dapat membaca tiga daripada empat ayat mudah dengan sebutan jelas.",
-      "success_criteria": "3 daripada 4 ayat dibaca tepat",
+      "objective": "Pada akhir PdP, murid dapat membaca sekurang-kurangnya tiga daripada empat ayat mudah berkaitan keluarga dengan sebutan betul.",
+      "success_criteria": "3/4 ayat dibaca dengan sebutan betul",
       "induction": "Guru menunjukkan situasi keluarga gembira dan bertanya apa yang berlaku.",
       "activities": [
         {
           "title": "Baca bersama",
-          "step": "Guru memodelkan bacaan ayat pada BT dengan jeda sesuai."
+          "step": "Guru memodelkan bacaan empat ayat bergambar pada BT hlm. 27 dengan jeda yang sesuai."
         },
         {
           "title": "Bacaan berpasangan",
-          "step": "Murid membaca ayat kepada pasangan secara bergilir, kemudian menggunakan BA berkaitan tema."
+          "step": "Murid membaca empat ayat secara bergilir kepada pasangan dengan pembetulan guru."
         },
         {
           "title": "Baca pilihan",
-          "step": "Murid membaca empat ayat baharu ringkas secara individu."
+          "step": "Murid membaca empat ayat pilihan secara individu; guru menilai sebutan dan bacaan tepat."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti baca pilihan dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 27; BA hlm. 26; Kad ayat, gambar keluarga",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Bimbing bacaan frasa demi frasa.",
       "enrichment": "Baca dua ayat tambahan dengan lancar.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 ayat dibaca tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Baca ayat; latihan BA berkaitan tema dan membaca, tidak satu lawan satu."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 ayat dibaca dengan sebutan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 27 menyediakan empat ayat bergambar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT30",
