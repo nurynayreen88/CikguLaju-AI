@@ -1,0 +1,235 @@
+{
+  "status": "draft_pending_academic_review",
+  "theme": "1.0 Saya Unik dan Istimewa",
+  "textbook_theme": "我是独特的",
+  "subject": "Alam dan Manusia: Pembelajaran Bersepadu Tahun 1 SJKC",
+  "dk_standard_count": 15,
+  "checked_print_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "mapping": [
+    {
+      "sp": "1.1.1",
+      "dk_print_page": 18,
+      "bt_print_pages": [
+        2
+      ],
+      "bt_pdf_pages": [
+        10
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Ilustrasi bahagian tubuh; kenal pasti dan sebut bahagian. DK turut menetapkan bahagian sulit melalui model/ilustrasi; tambah pengajaran sensitif yang sesuai umur, bukan demonstrasi fizikal."
+    },
+    {
+      "sp": "1.1.2",
+      "dk_print_page": 18,
+      "bt_print_pages": [
+        3
+      ],
+      "bt_pdf_pages": [
+        11
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Aktiviti lagu tentang bahagian badan; latihan sebutan dan tempo."
+    },
+    {
+      "sp": "1.1.3",
+      "dk_print_page": 18,
+      "bt_print_pages": [
+        3
+      ],
+      "bt_pdf_pages": [
+        11
+      ],
+      "evidence_status": "direct_with_teacher_extension",
+      "evidence_summary": "Lagu dengan gerak tangan/kaki; tambah latihan dengar dan ulang corak perkusi badan mengikut DK."
+    },
+    {
+      "sp": "1.1.4",
+      "dk_print_page": 19,
+      "bt_print_pages": [
+        4,
+        5
+      ],
+      "bt_pdf_pages": [
+        12,
+        13
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Ilustrasi situasi penggunaan deria dan lima deria."
+    },
+    {
+      "sp": "1.1.5",
+      "dk_print_page": 19,
+      "bt_print_pages": [
+        4,
+        5
+      ],
+      "bt_pdf_pages": [
+        12,
+        13
+      ],
+      "evidence_status": "teacher_extension_not_explicit",
+      "evidence_summary": "Gambar rujukan organ deria; aktiviti melukis/menekap perlu disediakan guru kerana arahan melukis tidak jelas pada halaman ini."
+    },
+    {
+      "sp": "1.1.6",
+      "dk_print_page": 19,
+      "bt_print_pages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "bt_pdf_pages": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Pemerhatian bunyi, warna, permukaan, bau dan rasa; pilih bahan selamat dan semak alahan."
+    },
+    {
+      "sp": "1.1.7",
+      "dk_print_page": 19,
+      "bt_print_pages": [
+        10
+      ],
+      "bt_pdf_pages": [
+        18
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Banding pakaian ketika usia dahulu dan sekarang untuk mengenali pertumbuhan."
+    },
+    {
+      "sp": "1.1.8",
+      "dk_print_page": 19,
+      "bt_print_pages": [
+        11
+      ],
+      "bt_pdf_pages": [
+        19
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Aktiviti membanding tinggi serta saiz tubuh secara hormat."
+    },
+    {
+      "sp": "1.1.9",
+      "dk_print_page": 20,
+      "bt_print_pages": [
+        12,
+        13
+      ],
+      "bt_pdf_pages": [
+        20,
+        21
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Lagu keluarga; guru membimbing sebutan, pic dan tempo."
+    },
+    {
+      "sp": "1.1.10",
+      "dk_print_page": 20,
+      "bt_print_pages": [
+        12,
+        13
+      ],
+      "bt_pdf_pages": [
+        20,
+        21
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Gerak isyarat mengikut lirik lagu keluarga."
+    },
+    {
+      "sp": "1.1.11",
+      "dk_print_page": 20,
+      "bt_print_pages": [
+        14
+      ],
+      "bt_pdf_pages": [
+        22
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Foto keluarga dan nama hubungan."
+    },
+    {
+      "sp": "1.1.12",
+      "dk_print_page": 20,
+      "bt_print_pages": [
+        15,
+        16,
+        17
+      ],
+      "bt_pdf_pages": [
+        23,
+        24,
+        25
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Contoh visual persamaan ciri keluarga; jangan mewajibkan perkongsian data murid."
+    },
+    {
+      "sp": "1.1.13",
+      "dk_print_page": 20,
+      "bt_print_pages": [
+        15,
+        16,
+        17
+      ],
+      "bt_pdf_pages": [
+        23,
+        24,
+        25
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Contoh mata, kulit dan rambut daripada ilustrasi keluarga; jaga sensitiviti anak angkat/yatim."
+    },
+    {
+      "sp": "1.1.14",
+      "dk_print_page": 21,
+      "bt_print_pages": [
+        18
+      ],
+      "bt_pdf_pages": [
+        26
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Ilustrasi beberapa cara menunjukkan kasih sayang."
+    },
+    {
+      "sp": "1.1.15",
+      "dk_print_page": 21,
+      "bt_print_pages": [
+        19,
+        20
+      ],
+      "bt_pdf_pages": [
+        27,
+        28
+      ],
+      "evidence_status": "direct",
+      "evidence_summary": "Aktiviti menghasilkan kad dan pokok keluarga; pilih karya yang sesuai dengan konteks keluarga."
+    }
+  ],
+  "note": "Page evidence is a direct thematic/activity association, not a claim that every DK detail is printed. Distinct teacher extensions are marked; draft RPH and criteria still to be built."
+}

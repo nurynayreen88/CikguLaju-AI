@@ -1,0 +1,311 @@
+{
+  "status": "source_index_only_not_academic_approval",
+  "subject": "Alam dan Manusia: Pembelajaran Bersepadu (SJKC) Tahun 1",
+  "source": {
+    "filename": "KP2027 Std 1 Sains textbook.pdf",
+    "sha256": "089497a7f383004c5a9021a25da3f20c2ff9694a2e1e982b2823ec591d6bf815",
+    "pdf_pages": 132,
+    "cover_pdf_page": 1,
+    "printed_toc_pages": [
+      "iv",
+      "v"
+    ],
+    "toc_pdf_pages": [
+      6,
+      7
+    ],
+    "non_textbook_insert_pdf_page": 45,
+    "verified_anchors": [
+      {
+        "print": 1,
+        "pdf": 9
+      },
+      {
+        "print": 120,
+        "pdf": 129
+      }
+    ],
+    "pdf_offset_note": "PDF page 45 is an unrelated advertisement scan insert. Offset +8 before it and +9 after it. All 38 indexed topic starts visually checked against the actual PDF page heading and printed numbering.",
+    "verified_topic_starts": 38
+  },
+  "dk": {
+    "title": "DK Alam dan Manusia: Pembelajaran Bersepadu Tahun 1",
+    "isbn": "978-967-420-806-6",
+    "unique_sp_codes": 83,
+    "subtheme_counts": {
+      "1.1": 15,
+      "2.1": 14,
+      "3.1": 12,
+      "4.1": 18,
+      "5.1": 8,
+      "5.2": 8,
+      "6.1": 4,
+      "6.2": 4
+    }
+  },
+  "themes": [
+    {
+      "no": 1,
+      "dk": "Saya Unik dan Istimewa",
+      "zh": "我是独特的",
+      "dkPages": [
+        17
+      ],
+      "sp": 15,
+      "topics": [
+        {
+          "printed_page_start": 2,
+          "title_zh": "我爱我的身体",
+          "pdf_page_verified": 10
+        },
+        {
+          "printed_page_start": 4,
+          "title_zh": "我们的感觉器官",
+          "pdf_page_verified": 12
+        },
+        {
+          "printed_page_start": 5,
+          "title_zh": "感觉器官和官能",
+          "pdf_page_verified": 13
+        },
+        {
+          "printed_page_start": 10,
+          "title_zh": "我的成长变化",
+          "pdf_page_verified": 18
+        },
+        {
+          "printed_page_start": 14,
+          "title_zh": "我的家人",
+          "pdf_page_verified": 22
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "dk": "Saya Sihat, Saya Gembira",
+      "zh": "我健康，我快乐",
+      "dkPages": [
+        25
+      ],
+      "sp": 14,
+      "topics": [
+        {
+          "printed_page_start": 22,
+          "title_zh": "照顾健康有方法",
+          "pdf_page_verified": 30
+        },
+        {
+          "printed_page_start": 23,
+          "title_zh": "爱干净的拉维",
+          "pdf_page_verified": 31
+        },
+        {
+          "printed_page_start": 28,
+          "title_zh": "一日三餐要定时",
+          "pdf_page_verified": 36
+        },
+        {
+          "printed_page_start": 34,
+          "title_zh": "好姿势，好习惯",
+          "pdf_page_verified": 42
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "dk": "Kekal Selamat",
+      "zh": "处处小心，安全第一",
+      "dkPages": [
+        33
+      ],
+      "sp": 12,
+      "topics": [
+        {
+          "printed_page_start": 38,
+          "title_zh": "安全小卫士",
+          "pdf_page_verified": 47
+        },
+        {
+          "printed_page_start": 40,
+          "title_zh": "个人资料要保密",
+          "pdf_page_verified": 49
+        },
+        {
+          "printed_page_start": 42,
+          "title_zh": "我的身体，我保护",
+          "pdf_page_verified": 51
+        },
+        {
+          "printed_page_start": 44,
+          "title_zh": "不是你的错，别害怕！",
+          "pdf_page_verified": 53
+        },
+        {
+          "printed_page_start": 49,
+          "title_zh": "我们的英雄",
+          "pdf_page_verified": 58
+        },
+        {
+          "printed_page_start": 50,
+          "title_zh": "安全部队",
+          "pdf_page_verified": 59
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "dk": "Indahnya Alam",
+      "zh": "美丽的大自然",
+      "dkPages": [
+        41
+      ],
+      "sp": 18,
+      "topics": [
+        {
+          "printed_page_start": 54,
+          "title_zh": "生物与非生物",
+          "pdf_page_verified": 63
+        },
+        {
+          "printed_page_start": 56,
+          "title_zh": "生物与非生物的特征",
+          "pdf_page_verified": 65
+        },
+        {
+          "printed_page_start": 60,
+          "title_zh": "生物的特征",
+          "pdf_page_verified": 69
+        },
+        {
+          "printed_page_start": 61,
+          "title_zh": "生物的基本需求",
+          "pdf_page_verified": 70
+        },
+        {
+          "printed_page_start": 64,
+          "title_zh": "基本需求的重要性",
+          "pdf_page_verified": 73
+        },
+        {
+          "printed_page_start": 67,
+          "title_zh": "干净的食物、水和空气的重要性",
+          "pdf_page_verified": 76
+        },
+        {
+          "printed_page_start": 68,
+          "title_zh": "生活中的基本需求与要求",
+          "pdf_page_verified": 77
+        },
+        {
+          "printed_page_start": 72,
+          "title_zh": "声音是如何产生的？",
+          "pdf_page_verified": 81
+        },
+        {
+          "printed_page_start": 74,
+          "title_zh": "声音从哪里传来？",
+          "pdf_page_verified": 83
+        },
+        {
+          "printed_page_start": 78,
+          "title_zh": "有益的声音和有害的声音",
+          "pdf_page_verified": 87
+        },
+        {
+          "printed_page_start": 81,
+          "title_zh": "认识我们的情绪",
+          "pdf_page_verified": 90
+        },
+        {
+          "printed_page_start": 85,
+          "title_zh": "情绪休息站",
+          "pdf_page_verified": 94
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "dk": "Jendela Dunia",
+      "zh": "奇妙的世界",
+      "dkPages": [
+        52,
+        54
+      ],
+      "sp": 16,
+      "topics": [
+        {
+          "printed_page_start": 90,
+          "title_zh": "光源",
+          "pdf_page_verified": 99
+        },
+        {
+          "printed_page_start": 92,
+          "title_zh": "光对人类的重要性",
+          "pdf_page_verified": 101
+        },
+        {
+          "printed_page_start": 93,
+          "title_zh": "数字设备的影响",
+          "pdf_page_verified": 102
+        },
+        {
+          "printed_page_start": 94,
+          "title_zh": "光与艺术",
+          "pdf_page_verified": 103
+        },
+        {
+          "printed_page_start": 100,
+          "title_zh": "地标",
+          "pdf_page_verified": 109
+        },
+        {
+          "printed_page_start": 102,
+          "title_zh": "马来西亚的地标",
+          "pdf_page_verified": 111
+        },
+        {
+          "printed_page_start": 104,
+          "title_zh": "世界各地的地标",
+          "pdf_page_verified": 113
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "dk": "Adiwira Cilik",
+      "zh": "我们都是小英雄",
+      "dkPages": [
+        61,
+        62
+      ],
+      "sp": 8,
+      "topics": [
+        {
+          "printed_page_start": 112,
+          "title_zh": "讨论问题和解决方法",
+          "pdf_page_verified": 121
+        },
+        {
+          "printed_page_start": 119,
+          "title_zh": "分享会准备中",
+          "pdf_page_verified": 128
+        },
+        {
+          "printed_page_start": 120,
+          "title_zh": "展示中",
+          "pdf_page_verified": 129
+        },
+        {
+          "printed_page_start": 121,
+          "title_zh": "分享会",
+          "pdf_page_verified": 130
+        }
+      ]
+    }
+  ],
+  "next_steps": [
+    "Inspect all intervening pages and textbook activities, using confirmed starting pages and printed page references.",
+    "Match exact DK SP to activities and original textbook evidence; thematic grouping is not an SP mapping.",
+    "Keep existing SK packs untouched. Do not activate catalog until academic review and authenticated teacher download."
+  ]
+}

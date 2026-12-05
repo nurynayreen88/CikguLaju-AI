@@ -1,0 +1,1384 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "records": [
+    {
+      "number": 68,
+      "id": "KP2027-ALAM-SJKC-T1-068",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Sumber cahaya",
+      "standards": [
+        {
+          "code": "5.1.1",
+          "text": "Menyatakan sumber cahaya yang terdapat di sekeliling."
+        }
+      ],
+      "textbook_pages": "90, 91",
+      "dk_print_page": 52,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 4 sumber cahaya yang terdapat di sekeliling.",
+      "success_criteria": "Murid dapat menyatakan 4 sumber cahaya yang terdapat di sekeliling.",
+      "induction": "Guru tunjuk gambar matahari dan lampu.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid meneliti contoh sumber cahaya pada halaman 90–91; beza benda bercahaya dan yang memantulkan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan mengelaskan kad benda berdasarkan sama ada menghasilkan cahaya."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan empat sumber cahaya."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan dua contoh sumber nyata.",
+      "enrichment": "Jelaskan mengapa cermin bukan sumber cahaya.",
+      "bbm": "Kad gambar, lampu suluh LED",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan empat sumber cahaya.",
+      "calendar": {
+        "start_a": "2027-08-15",
+        "end_a": "2027-08-19",
+        "start_b": "2027-08-23",
+        "end_b": "2027-08-27"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 69,
+      "id": "KP2027-ALAM-SJKC-T1-069",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Cahaya membantu kita melihat",
+      "standards": [
+        {
+          "code": "5.1.2",
+          "text": "Menyatakan kepentingan cahaya."
+        }
+      ],
+      "textbook_pages": "92",
+      "dk_print_page": 52,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 2 contoh kepentingan cahaya untuk melihat.",
+      "success_criteria": "Murid dapat menyatakan 2 contoh kepentingan cahaya untuk melihat.",
+      "induction": "Guru tunjuk objek dalam kotak pemerhatian.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi kotak berisi objek dengan penutup terbuka dan tertutup, tanpa menggelapkan bilik."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid memerhati dan membanding objek kelihatan dengan atau tanpa cahaya."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan dua contoh kepentingan cahaya."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Beri dua pilihan gambar aktiviti.",
+      "enrichment": "Ramalkan keadaan objek jika sumber cahaya terlindung.",
+      "bbm": "Kotak pemerhatian, lampu LED, objek",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan dua contoh kepentingan cahaya.",
+      "calendar": {
+        "start_a": "2027-08-22",
+        "end_a": "2027-08-26",
+        "start_b": "2027-08-23",
+        "end_b": "2027-08-27"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 70,
+      "id": "KP2027-ALAM-SJKC-T1-070",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Aktiviti terang dan gelap",
+      "standards": [
+        {
+          "code": "5.1.3",
+          "text": "Membanding beza aktiviti yang dijalankan dalam keadaan terang dan gelap."
+        }
+      ],
+      "textbook_pages": "92",
+      "dk_print_page": 52,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat membandingkan 3 aktiviti dalam keadaan terang dan gelap.",
+      "success_criteria": "Murid dapat membandingkan 3 aktiviti dalam keadaan terang dan gelap.",
+      "induction": "Guru tunjuk pasangan gambar halaman 92.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang bagaimana cahaya membantu membaca, berjalan dan mencari objek."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid padankan kad aktiviti dengan keadaan terang atau gelap; simulasi hanya melalui gambar."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan tiga perbandingan berdasarkan gambar."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bantu dengan satu pasangan gambar.",
+      "enrichment": "Cadangkan langkah selamat untuk mendapat cahaya.",
+      "bbm": "Kad situasi, buku teks",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan tiga perbandingan berdasarkan gambar.",
+      "calendar": {
+        "start_a": "2027-08-22",
+        "end_a": "2027-08-26",
+        "start_b": "2027-08-23",
+        "end_b": "2027-08-27"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 71,
+      "id": "KP2027-ALAM-SJKC-T1-071",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Cahaya peranti digital",
+      "standards": [
+        {
+          "code": "5.1.4",
+          "text": "Menyatakan kesan cahaya peranti digital kepada kesihatan mata."
+        }
+      ],
+      "textbook_pages": "93",
+      "dk_print_page": 52,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 2 kesan penggunaan peranti berpanjangan dan 2 amalan menjaga keselesaan mata.",
+      "success_criteria": "Murid dapat menyatakan 2 kesan penggunaan peranti berpanjangan dan 2 amalan menjaga keselesaan mata.",
+      "induction": "Guru tunjuk gambar penggunaan peranti dalam gelap.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang mata letih atau tidak selesa dan pentingnya rehat, pencahayaan sesuai serta bantuan orang dewasa."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan pilih amalan penggunaan yang sesuai daripada kad situasi."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan dua kesan dan dua amalan menjaga mata."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad pilihan amalan.",
+      "enrichment": "Bina pesanan penggunaan peranti yang seimbang.",
+      "bbm": "Gambar halaman 93, kad amalan",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan dua kesan dan dua amalan menjaga mata.",
+      "calendar": {
+        "start_a": "2027-08-22",
+        "end_a": "2027-08-26",
+        "start_b": "2027-09-06",
+        "end_b": "2027-09-10"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 72,
+      "id": "KP2027-ALAM-SJKC-T1-072",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Lagu cahaya",
+      "standards": [
+        {
+          "code": "5.1.5",
+          "text": "Menyanyikan lagu berkaitan cahaya dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "97",
+      "dk_print_page": 53,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu cahaya dengan sebutan dan pic mengikut tempo.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu cahaya dengan sebutan dan pic mengikut tempo.",
+      "induction": "Guru perdengarkan melodi lagu halaman 97.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih sebutan vokal dan pic melalui kaedah dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyanyi dalam kumpulan kecil sambil mengikuti tempo."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai sebutan, pic dan tempo empat frasa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang satu frasa dengan tempo perlahan.",
+      "enrichment": "Nyanyi rangkap penuh dengan ekspresi.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai sebutan, pic dan tempo empat frasa.",
+      "calendar": {
+        "start_a": "2027-09-05",
+        "end_a": "2027-09-09",
+        "start_b": "2027-09-06",
+        "end_b": "2027-09-10"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 73,
+      "id": "KP2027-ALAM-SJKC-T1-073",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Gerakan mengikut muzik",
+      "standards": [
+        {
+          "code": "5.1.6",
+          "text": "Melakukan pergerakan berdasarkan muzik yang didengar."
+        }
+      ],
+      "textbook_pages": "97",
+      "dk_print_page": 53,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat melakukan 4 gerakan sesuai dengan detik atau perubahan muzik.",
+      "success_criteria": "Murid dapat melakukan 4 gerakan sesuai dengan detik atau perubahan muzik.",
+      "induction": "Guru perdengarkan petikan melodi dan murid tepuk detik.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru memperagakan gerak tangan dan langkah setempat mengikut muzik."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid mencipta empat gerakan mudah dan berlatih dalam ruang selamat."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid melakukan empat gerakan seiring muzik."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ikut dua gerak mudah berpandu.",
+      "enrichment": "Cipta gerak berbeza bagi dua bahagian muzik.",
+      "bbm": "Audio guru, ruang lapang",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid melakukan empat gerakan seiring muzik.",
+      "calendar": {
+        "start_a": "2027-09-05",
+        "end_a": "2027-09-09",
+        "start_b": "2027-09-06",
+        "end_b": "2027-09-10"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 74,
+      "id": "KP2027-ALAM-SJKC-T1-074",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Seni menggunakan cahaya",
+      "standards": [
+        {
+          "code": "5.1.7",
+          "text": "Meneroka pelbagai kraf yang menggunakan sumber cahaya di Malaysia dan luar negara."
+        }
+      ],
+      "textbook_pages": "94, 95",
+      "dk_print_page": 53,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 3 kraf atau karya seni berasaskan cahaya dan menerangkan satu kegunaan.",
+      "success_criteria": "Murid dapat mengenal pasti 3 kraf atau karya seni berasaskan cahaya dan menerangkan satu kegunaan.",
+      "induction": "Guru tunjuk gambar tanglung, wayang kulit dan pelita.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid meneliti gambar karya seni di Malaysia dan luar negara pada halaman 94–95."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memadankan gambar kraf dengan cara cahaya menghasilkan kesan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan tiga contoh dan menerangkan satu kegunaan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan dua gambar berlabel.",
+      "enrichment": "Banding dua karya daripada budaya berbeza secara hormat.",
+      "bbm": "Gambar kraf, kad label",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan tiga contoh dan menerangkan satu kegunaan.",
+      "calendar": {
+        "start_a": "2027-09-05",
+        "end_a": "2027-09-09",
+        "start_b": "2027-09-13",
+        "end_b": "2027-09-17"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 75,
+      "id": "KP2027-ALAM-SJKC-T1-075",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Membina lampu hiasan LED",
+      "standards": [
+        {
+          "code": "5.1.8",
+          "text": "Menghasilkan kraf berkaitan sumber cahaya."
+        }
+      ],
+      "textbook_pages": "96, 98",
+      "dk_print_page": 53,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 kraf lampu hiasan dengan hiasan dan sumber LED yang berfungsi.",
+      "success_criteria": "Murid dapat menghasilkan 1 kraf lampu hiasan dengan hiasan dan sumber LED yang berfungsi.",
+      "induction": "Guru tunjuk contoh lampu halaman 96.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi menampal hiasan dan meletakkan lampu LED bateri tanpa api."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menghasilkan kraf menggunakan bahan siap dipotong; guru mengurus sumber cahaya."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak kraf dengan hiasan yang kemas dan sumber LED berfungsi."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan bekas separa siap dan motif mudah.",
+      "enrichment": "Tambah motif yang menghasilkan kesan cahaya berbeza.",
+      "bbm": "Bekas lutsinar, kertas warna, LED bateri",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak kraf dengan hiasan yang kemas dan sumber LED berfungsi.",
+      "calendar": {
+        "start_a": "2027-09-12",
+        "end_a": "2027-09-16",
+        "start_b": "2027-09-13",
+        "end_b": "2027-09-17"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 76,
+      "id": "KP2027-ALAM-SJKC-T1-076",
+      "theme": "Jendela Dunia",
+      "topic": "Kraf Cahaya",
+      "title": "Teater bayang-bayang",
+      "standards": [
+        {
+          "code": "5.1.8",
+          "text": "Menghasilkan kraf berkaitan sumber cahaya."
+        }
+      ],
+      "textbook_pages": "96, 98",
+      "dk_print_page": 53,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 kraf bayang-bayang yang memperlihatkan sekurang-kurangnya 2 bentuk.",
+      "success_criteria": "Murid dapat menghasilkan 1 kraf bayang-bayang yang memperlihatkan sekurang-kurangnya 2 bentuk.",
+      "induction": "Guru tunjuk contoh teater bayang-bayang halaman 98.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi penggunaan cahaya LED, skrin dan bentuk kad."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid membina dua bentuk daripada kad siap potong dan menguji bayang-bayang."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak satu kraf yang membentuk dua bayang jelas."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan bentuk kad siap dan bimbing kedudukan.",
+      "enrichment": "Banding saiz bayang pada dua jarak secara selamat.",
+      "bbm": "Skrin kertas, kad bentuk, lampu LED",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak satu kraf yang membentuk dua bayang jelas.",
+      "calendar": {
+        "start_a": "2027-09-12",
+        "end_a": "2027-09-16",
+        "start_b": "2027-09-13",
+        "end_b": "2027-09-17"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 77,
+      "id": "KP2027-ALAM-SJKC-T1-077",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Mercu tanda setempat",
+      "standards": [
+        {
+          "code": "5.2.1",
+          "text": "Mengenal pasti mercu tanda setempat."
+        }
+      ],
+      "textbook_pages": "100, 101, 110",
+      "dk_print_page": 54,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 3 mercu tanda pada peta atau gambar setempat.",
+      "success_criteria": "Murid dapat mengenal pasti 3 mercu tanda pada peta atau gambar setempat.",
+      "induction": "Guru tunjuk peta ilustrasi halaman 100–101.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang mercu tanda sebagai tempat atau objek yang memudahkan pengecaman lokasi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan menanda tiga mercu tanda pada peta contoh dan memilih petunjuk arah."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyebut tiga mercu tanda dengan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan peta berlabel.",
+      "enrichment": "Terangkan cara satu mercu tanda membantu mencari sekolah.",
+      "bbm": "Peta contoh, gambar setempat",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyebut tiga mercu tanda dengan tepat.",
+      "calendar": {
+        "start_a": "2027-09-12",
+        "end_a": "2027-09-16",
+        "start_b": "2027-09-20",
+        "end_b": "2027-09-24"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 78,
+      "id": "KP2027-ALAM-SJKC-T1-078",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Mercu tanda Malaysia",
+      "standards": [
+        {
+          "code": "5.2.2",
+          "text": "Mengenal pasti mercu tanda Malaysia."
+        }
+      ],
+      "textbook_pages": "102, 103",
+      "dk_print_page": 54,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 4 mercu tanda Malaysia daripada gambar.",
+      "success_criteria": "Murid dapat mengenal pasti 4 mercu tanda Malaysia daripada gambar.",
+      "induction": "Guru tunjuk peta Malaysia dan satu gambar mercu tanda.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang gambar halaman 102–103 dan nama mercu tanda."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid memadankan gambar dengan kad nama dalam kumpulan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengenal pasti empat mercu tanda secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua gambar berlabel.",
+      "enrichment": "Nyatakan negeri bagi satu mercu tanda berdasarkan peta.",
+      "bbm": "Peta, gambar, kad nama",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengenal pasti empat mercu tanda secara individu.",
+      "calendar": {
+        "start_a": "2027-09-19",
+        "end_a": "2027-09-23",
+        "start_b": "2027-09-20",
+        "end_b": "2027-09-24"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 79,
+      "id": "KP2027-ALAM-SJKC-T1-079",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Mercu tanda dunia",
+      "standards": [
+        {
+          "code": "5.2.3",
+          "text": "Mengenal pasti mercu tanda di luar negara."
+        }
+      ],
+      "textbook_pages": "104, 105",
+      "dk_print_page": 54,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 4 mercu tanda luar negara berdasarkan gambar.",
+      "success_criteria": "Murid dapat mengenal pasti 4 mercu tanda luar negara berdasarkan gambar.",
+      "induction": "Guru tunjuk glob dan gambar satu mercu tanda.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid memerhati mercu tanda antarabangsa halaman 104–105."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memadankan kad gambar dengan nama mercu tanda."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan empat mercu tanda secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna dua pilihan bagi gambar sukar.",
+      "enrichment": "Pasang satu kad mercu tanda pada peta dunia berpandu.",
+      "bbm": "Glob, kad gambar dan nama",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan empat mercu tanda secara individu.",
+      "calendar": {
+        "start_a": "2027-09-19",
+        "end_a": "2027-09-23",
+        "start_b": "2027-09-20",
+        "end_b": "2027-09-24"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 80,
+      "id": "KP2027-ALAM-SJKC-T1-080",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Lagu mercu tanda Malaysia",
+      "standards": [
+        {
+          "code": "5.2.4",
+          "text": "Menyanyikan lagu berkaitan mercu tanda di Malaysia dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "106",
+      "dk_print_page": 54,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu mercu tanda Malaysia dengan sebutan, pic dan tempo sesuai.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu mercu tanda Malaysia dengan sebutan, pic dan tempo sesuai.",
+      "induction": "Guru perdengarkan lagu halaman 106.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih vokal dan empat frasa lagu dengan pic tepat secara dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan menyanyi mengikut tempo sambil menghargai kepelbagaian negara."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai sebutan, pic dan tempo empat frasa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Latih satu frasa pendek secara perlahan.",
+      "enrichment": "Pimpin kumpulan menyanyikan satu rangkap.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai sebutan, pic dan tempo empat frasa.",
+      "calendar": {
+        "start_a": "2027-09-19",
+        "end_a": "2027-09-23",
+        "start_b": "2027-09-27",
+        "end_b": "2027-10-01"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 81,
+      "id": "KP2027-ALAM-SJKC-T1-081",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Lakaran mercu tanda",
+      "standards": [
+        {
+          "code": "5.2.5",
+          "text": "Melukis rupa mercu tanda di Malaysia."
+        }
+      ],
+      "textbook_pages": "107",
+      "dk_print_page": 55,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat melukis 1 mercu tanda Malaysia dengan sekurang-kurangnya 2 ciri bentuk yang tepat.",
+      "success_criteria": "Murid dapat melukis 1 mercu tanda Malaysia dengan sekurang-kurangnya 2 ciri bentuk yang tepat.",
+      "induction": "Guru tunjuk gambar mercu tanda halaman 107.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi lakaran berpandu menggunakan bentuk asas atau menekap."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid melukis mercu tanda pilihan dan meneliti ciri rupa."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak lakaran satu mercu tanda dengan dua ciri yang sepadan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan templat titik dan gambar contoh.",
+      "enrichment": "Tambah latar persekitaran yang sesuai.",
+      "bbm": "Kertas, pensel, gambar contoh",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak lakaran satu mercu tanda dengan dua ciri yang sepadan.",
+      "calendar": {
+        "start_a": "2027-09-26",
+        "end_a": "2027-09-30",
+        "start_b": "2027-09-27",
+        "end_b": "2027-10-01"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 82,
+      "id": "KP2027-ALAM-SJKC-T1-082",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Model mercu tanda Malaysia",
+      "standards": [
+        {
+          "code": "5.2.6",
+          "text": "Membina model mercu tanda Malaysia."
+        }
+      ],
+      "textbook_pages": "108, 109",
+      "dk_print_page": 55,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat membina 1 model mercu tanda Malaysia dengan sekurang-kurangnya 2 ciri yang boleh dikenal pasti.",
+      "success_criteria": "Murid dapat membina 1 model mercu tanda Malaysia dengan sekurang-kurangnya 2 ciri yang boleh dikenal pasti.",
+      "induction": "Guru tunjuk model contoh halaman 108–109.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid pilih mercu tanda dan kenal bentuk serta bahan kitar semula yang selamat."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid membina model dengan bantuan guru bagi pemotongan dan sambungan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak kestabilan model dan dua ciri rupa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan komponen siap dan panduan susun.",
+      "enrichment": "Tambah satu ciri seni bina daripada gambar rujukan.",
+      "bbm": "Kotak kitar semula, kertas, gam",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak kestabilan model dan dua ciri rupa.",
+      "calendar": {
+        "start_a": "2027-09-26",
+        "end_a": "2027-09-30",
+        "start_b": "2027-09-27",
+        "end_b": "2027-10-01"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 83,
+      "id": "KP2027-ALAM-SJKC-T1-083",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Langkah membina model",
+      "standards": [
+        {
+          "code": "5.2.7",
+          "text": "Menyatakan langkah penghasilan model mercu tanda yang dibina."
+        }
+      ],
+      "textbook_pages": "108, 109",
+      "dk_print_page": 55,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan sekurang-kurangnya 3 langkah pembinaan model mengikut urutan.",
+      "success_criteria": "Murid dapat menyatakan sekurang-kurangnya 3 langkah pembinaan model mengikut urutan.",
+      "induction": "Murid melihat model dari sesi sebelumnya.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru imbas langkah menyediakan bahan, membentuk dan memasang komponen."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan menyusun tiga atau empat kad langkah dan berlatih menerangkan proses."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan tiga langkah secara individu mengikut urutan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad langkah bergambar.",
+      "enrichment": "Cadangkan penambahbaikan salah satu langkah.",
+      "bbm": "Model murid, kad langkah",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan tiga langkah secara individu mengikut urutan.",
+      "calendar": {
+        "start_a": "2027-10-03",
+        "end_a": "2027-10-07",
+        "start_b": "2027-10-04",
+        "end_b": "2027-10-08"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 84,
+      "id": "KP2027-ALAM-SJKC-T1-084",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Pameran model mercu tanda",
+      "standards": [
+        {
+          "code": "5.2.8",
+          "text": "Mempamerkan dan menerangkan model mercu tanda yang dibina."
+        }
+      ],
+      "textbook_pages": "109",
+      "dk_print_page": 55,
+      "evidence_status": "teacher_extension_not_explicit",
+      "objective": "Pada akhir PdP, murid dapat mempamerkan 1 model dan menerangkan 2 ciri model kepada rakan.",
+      "success_criteria": "Murid dapat mempamerkan 1 model dan menerangkan 2 ciri model kepada rakan.",
+      "induction": "Guru modelkan penerangan ringkas objek pameran.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid menyiapkan label nama dan dua ciri model."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan mengadakan pameran berputar di meja kelas; rakan bertanya soalan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru semak model dipamerkan dan dua ciri diterangkan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Beri kad ayat berpandu.",
+      "enrichment": "Jawab satu soalan tentang proses membina model.",
+      "bbm": "Model murid, kad label",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru semak model dipamerkan dan dua ciri diterangkan.",
+      "calendar": {
+        "start_a": "2027-10-03",
+        "end_a": "2027-10-07",
+        "start_b": "2027-10-04",
+        "end_b": "2027-10-08"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 85,
+      "id": "KP2027-ALAM-SJKC-T1-085",
+      "theme": "Jendela Dunia",
+      "topic": "Mercu Tanda",
+      "title": "Penerangan model dan maklum balas",
+      "standards": [
+        {
+          "code": "5.2.8",
+          "text": "Mempamerkan dan menerangkan model mercu tanda yang dibina."
+        }
+      ],
+      "textbook_pages": "109",
+      "dk_print_page": 55,
+      "evidence_status": "teacher_extension_not_explicit",
+      "objective": "Pada akhir PdP, murid dapat menerangkan 2 langkah pembinaan dan menjawab 1 soalan tentang model yang dipamerkan.",
+      "success_criteria": "Murid dapat menerangkan 2 langkah pembinaan dan menjawab 1 soalan tentang model yang dipamerkan.",
+      "induction": "Guru mengimbas maklum balas daripada pameran awal.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid memilih dua langkah penting daripada kad proses."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid melatih penerangan kepada pasangan dan menambah baik label model."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan dua langkah dan menjawab satu soalan rakan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad ayat dan soalan pilihan.",
+      "enrichment": "Cadangkan satu penambahbaikan model.",
+      "bbm": "Model, kad proses, kad soalan",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan dua langkah dan menjawab satu soalan rakan.",
+      "calendar": {
+        "start_a": "2027-10-03",
+        "end_a": "2027-10-07",
+        "start_b": "2027-10-04",
+        "end_b": "2027-10-08"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 86,
+      "id": "KP2027-ALAM-SJKC-T1-086",
+      "theme": "Adiwira Cilik",
+      "topic": "Pemikir Adiwira",
+      "title": "Kenal pasti masalah",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengenal pasti masalah berkaitan diri, keluarga, persekitaran atau alam sekitar."
+        }
+      ],
+      "textbook_pages": "112, 113, 114, 115",
+      "dk_print_page": 61,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 1 masalah berkaitan diri, keluarga, sekolah atau alam dengan 1 bukti daripada situasi.",
+      "success_criteria": "Murid dapat mengenal pasti 1 masalah berkaitan diri, keluarga, sekolah atau alam dengan 1 bukti daripada situasi.",
+      "induction": "Guru tunjuk contoh masalah halaman 112–115.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid membincangkan isu seperti tumbuhan tidak disiram atau barang berselerak tanpa menyalahkan sesiapa."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memilih satu masalah selamat dan mencatat bukti daripada gambar."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Setiap murid menyatakan satu masalah dan bukti."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Beri pilihan dua masalah bergambar.",
+      "enrichment": "Nyatakan pihak atau benda yang terkesan.",
+      "bbm": "Gambar masalah, kad catatan",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Setiap murid menyatakan satu masalah dan bukti.",
+      "calendar": {
+        "start_a": "2027-10-10",
+        "end_a": "2027-10-14",
+        "start_b": "2027-10-11",
+        "end_b": "2027-10-15"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 87,
+      "id": "KP2027-ALAM-SJKC-T1-087",
+      "theme": "Adiwira Cilik",
+      "topic": "Pemikir Adiwira",
+      "title": "Cara menyelesaikan masalah",
+      "standards": [
+        {
+          "code": "6.1.2",
+          "text": "Menyatakan cara penyelesaian masalah yang dikenal pasti."
+        }
+      ],
+      "textbook_pages": "115",
+      "dk_print_page": 61,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 2 cadangan penyelesaian yang berkaitan dengan masalah yang dipilih.",
+      "success_criteria": "Murid dapat menyatakan 2 cadangan penyelesaian yang berkaitan dengan masalah yang dipilih.",
+      "induction": "Guru imbas masalah yang dikenal pasti.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid meneliti contoh perbincangan penyelesaian halaman 115."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan menjana dua idea dan memilih berdasarkan keselamatan dan kebolehlaksanaan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan dua cadangan dan kesesuaiannya."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Beri dua idea contoh untuk dipilih.",
+      "enrichment": "Banding kebaikan dan batas dua cadangan.",
+      "bbm": "Kad masalah, kertas idea",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan dua cadangan dan kesesuaiannya.",
+      "calendar": {
+        "start_a": "2027-10-10",
+        "end_a": "2027-10-14",
+        "start_b": "2027-10-11",
+        "end_b": "2027-10-15"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 88,
+      "id": "KP2027-ALAM-SJKC-T1-088",
+      "theme": "Adiwira Cilik",
+      "topic": "Pemikir Adiwira",
+      "title": "Rancang penyelesaian",
+      "standards": [
+        {
+          "code": "6.1.3",
+          "text": "Merancang penyelesaian kepada masalah yang dikenal pasti."
+        }
+      ],
+      "textbook_pages": "116, 117",
+      "dk_print_page": 61,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan pelan penyelesaian dengan 3 langkah dan senarai bahan yang sesuai.",
+      "success_criteria": "Murid dapat menghasilkan pelan penyelesaian dengan 3 langkah dan senarai bahan yang sesuai.",
+      "induction": "Guru tunjuk reka bentuk contoh halaman 116–117.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru membimbing cara melakar produk dan memecahkan tugas kepada langkah kecil."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyediakan lakaran, menyenaraikan bahan dan menyusun tiga langkah secara berkumpulan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak pelan tiga langkah dan bahan yang diperlukan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan templat pelan separa lengkap.",
+      "enrichment": "Cadangkan alternatif jika bahan tiada.",
+      "bbm": "Kertas pelan, pensel, kad bahan",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak pelan tiga langkah dan bahan yang diperlukan.",
+      "calendar": {
+        "start_a": "2027-10-10",
+        "end_a": "2027-10-14",
+        "start_b": "2027-10-11",
+        "end_b": "2027-10-15"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 89,
+      "id": "KP2027-ALAM-SJKC-T1-089",
+      "theme": "Adiwira Cilik",
+      "topic": "Pemikir Adiwira",
+      "title": "Hasilkan produk penyelesaian",
+      "standards": [
+        {
+          "code": "6.1.4",
+          "text": "Menghasilkan produk untuk masalah yang dikenal pasti."
+        }
+      ],
+      "textbook_pages": "117, 118",
+      "dk_print_page": 61,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 prototaip selamat dan menunjukkan 1 fungsi berkaitan masalah dipilih.",
+      "success_criteria": "Murid dapat menghasilkan 1 prototaip selamat dan menunjukkan 1 fungsi berkaitan masalah dipilih.",
+      "induction": "Guru imbas lakaran dan peraturan keselamatan bahan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru menyediakan bahan selamat dan menyemak pelan sebelum pembinaan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid membina prototaip, menguji fungsi mudah dan membuat satu pembetulan jika perlu."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menunjukkan prototaip dan menerangkan satu fungsi penyelesaian."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan komponen siap dan bantuan langkah demi langkah.",
+      "enrichment": "Uji dua cara penambahbaikan yang selamat.",
+      "bbm": "Bahan kitar semula selamat, pelan, gam",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menunjukkan prototaip dan menerangkan satu fungsi penyelesaian.",
+      "calendar": {
+        "start_a": "2027-10-17",
+        "end_a": "2027-10-21",
+        "start_b": "2027-10-18",
+        "end_b": "2027-10-22"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 90,
+      "id": "KP2027-ALAM-SJKC-T1-090",
+      "theme": "Adiwira Cilik",
+      "topic": "Pentas Adiwira",
+      "title": "Pilihan aktiviti pembentangan",
+      "standards": [
+        {
+          "code": "6.2.1",
+          "text": "Mengenal pasti aktiviti untuk pembentangan produk yang dihasilkan."
+        }
+      ],
+      "textbook_pages": "119, 120, 121",
+      "dk_print_page": 62,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 2 bentuk pembentangan yang sesuai dengan produk.",
+      "success_criteria": "Murid dapat mengenal pasti 2 bentuk pembentangan yang sesuai dengan produk.",
+      "induction": "Guru tunjuk contoh pameran halaman 119–121.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang bentuk pameran, demonstrasi dan persembahan berdasarkan produk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memadankan produk contoh dengan dua kaedah pembentangan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan dua bentuk pembentangan yang munasabah."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Beri gambar dua bentuk pembentangan.",
+      "enrichment": "Terangkan perbezaan keperluan dua bentuk.",
+      "bbm": "Kad produk, gambar pameran",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan dua bentuk pembentangan yang munasabah.",
+      "calendar": {
+        "start_a": "2027-10-17",
+        "end_a": "2027-10-21",
+        "start_b": "2027-10-18",
+        "end_b": "2027-10-22"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 91,
+      "id": "KP2027-ALAM-SJKC-T1-091",
+      "theme": "Adiwira Cilik",
+      "topic": "Pentas Adiwira",
+      "title": "Pilih cara pembentangan",
+      "standards": [
+        {
+          "code": "6.2.2",
+          "text": "Memilih aktiviti yang akan dilaksanakan untuk pembentangan produk yang dihasilkan."
+        }
+      ],
+      "textbook_pages": "119, 120",
+      "dk_print_page": 62,
+      "evidence_status": "direct_with_teacher_extension",
+      "objective": "Pada akhir PdP, murid dapat memilih 1 cara pembentangan dan memberikan 1 alasan berdasarkan produk atau sumber.",
+      "success_criteria": "Murid dapat memilih 1 cara pembentangan dan memberikan 1 alasan berdasarkan produk atau sumber.",
+      "induction": "Guru meminta murid mengingat pilihan pembentangan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Kumpulan menilai pilihan pameran atau demonstrasi mengikut produk, masa dan bahan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyatakan pilihan dan berbincang hingga mencapai persetujuan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Setiap murid menyebut satu pilihan dan satu alasan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad pilihan bergambar.",
+      "enrichment": "Cadangkan kaedah alternatif jika sumber terhad.",
+      "bbm": "Kad pilihan, prototaip",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Setiap murid menyebut satu pilihan dan satu alasan.",
+      "calendar": {
+        "start_a": "2027-10-17",
+        "end_a": "2027-10-21",
+        "start_b": "2027-10-18",
+        "end_b": "2027-10-22"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 92,
+      "id": "KP2027-ALAM-SJKC-T1-092",
+      "theme": "Adiwira Cilik",
+      "topic": "Pentas Adiwira",
+      "title": "Persediaan pembentangan",
+      "standards": [
+        {
+          "code": "6.2.3",
+          "text": "Merancang aktiviti untuk persiapan pembentangan produk yang dihasilkan."
+        }
+      ],
+      "textbook_pages": "119",
+      "dk_print_page": 62,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyediakan pelan pembentangan yang mencatat 2 tugasan dan 1 bahan diperlukan.",
+      "success_criteria": "Murid dapat menyediakan pelan pembentangan yang mencatat 2 tugasan dan 1 bahan diperlukan.",
+      "induction": "Guru tunjuk carta agihan tugasan halaman 119.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bimbing murid memilih peranan seperti penerang, penyusun bahan atau demonstrator."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan mengagihkan sekurang-kurangnya dua tugas dan membuat latihan ringkas."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menunjukkan pelan yang menyenaraikan dua tugas dan satu bahan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan templat peranan bergambar.",
+      "enrichment": "Sediakan urutan latihan dan pelan gantian.",
+      "bbm": "Kad tugasan, produk, bahan pameran",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menunjukkan pelan yang menyenaraikan dua tugas dan satu bahan.",
+      "calendar": {
+        "start_a": "2027-10-24",
+        "end_a": "2027-10-28",
+        "start_b": "2027-10-25",
+        "end_b": "2027-10-29"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 93,
+      "id": "KP2027-ALAM-SJKC-T1-093",
+      "theme": "Adiwira Cilik",
+      "topic": "Pentas Adiwira",
+      "title": "Pentas adiwira",
+      "standards": [
+        {
+          "code": "6.2.4",
+          "text": "Melaksanakan pembentangan yang telah dirancang."
+        }
+      ],
+      "textbook_pages": "120, 121",
+      "dk_print_page": 62,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat membentangkan 1 produk dengan menerangkan masalah dan cara penyelesaian serta menjawab satu soalan.",
+      "success_criteria": "Murid dapat membentangkan 1 produk dengan menerangkan masalah dan cara penyelesaian serta menjawab satu soalan.",
+      "induction": "Guru mengingatkan etika pameran dan mendengar.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid menyusun produk dan berlatih menjelaskan masalah serta fungsi produk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan melaksanakan pembentangan pilihan dan mendengar maklum balas rakan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menyemak penerangan masalah, penyelesaian serta jawapan satu soalan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing dengan kad ayat dan rakan penyokong.",
+      "enrichment": "Cadangkan satu penambahbaikan selepas maklum balas.",
+      "bbm": "Produk, label, kad soalan",
+      "emk": "Nilai murni; kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menyemak penerangan masalah, penyelesaian serta jawapan satu soalan.",
+      "calendar": {
+        "start_a": "2027-10-24",
+        "end_a": "2027-10-28",
+        "start_b": "2027-10-25",
+        "end_b": "2027-10-29"
+      },
+      "status": "QA_HOLD"
+    }
+  ]
+}
