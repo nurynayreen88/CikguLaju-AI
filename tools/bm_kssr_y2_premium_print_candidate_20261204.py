@@ -234,7 +234,26 @@ def render_numbers():
     return sorted(set(DETAIL)|set(early_records()))
 
 def print_record(n):
-    if n in early_records():return dict(early_records()[n])
+    if n in early_records():
+        r=dict(early_records()[n])
+        if n in (32,36):
+            # DSKP p37: exact official term is pembayang dan maksud.
+            if "pembayang maksud dan maksud" not in r["sp"]:raise ValueError("Pantun source wording mismatch")
+            r["sp"]=r["sp"].replace("pembayang maksud dan maksud","pembayang dan maksud")
+            for key in ("criteria","objective"):
+                r[key]=r[key].replace("pembayang maksud dan maksud","pembayang dan maksud")
+        if n==17:
+            # BT1 p14 identifies four explicit action words; assess words
+            # AND sentences, without inventing the unverified PKJR component.
+            if r["title"]!="Agihan Tugas Kami + PKJR" or r["page"]!=14:raise ValueError("PdP017 identity mismatch")
+            import copy
+            r=copy.deepcopy(r)
+            r["criteria"]="Membaca empat perkataan tugas dan tiga ayat dengan betul serta memadankan empat kegiatan dengan watak berdasarkan bahan."
+            r["objective"]="Pada akhir PdP, murid dapat "+r["criteria"][0].lower()+r["criteria"][1:]
+            r["activities"][0]["steps"][1]="Murid mengecam dan membaca perkataan menyapu, mengelap, menyusun dan menyidai."
+            r["activities"][2]["steps"][0]="Murid membaca empat perkataan tugas dan tiga ayat secara individu."
+            r["activities"][2]["steps"][1]="Guru menyemak bacaan perkataan, ayat dan empat padanan watak."
+        return r
     r=dict(sources()[n])
     fix=last_six_overlay().get(n) or first_batch_overlay().get(n)
     if fix:
@@ -257,7 +276,7 @@ def print_reference(n):
     """Only two explicit, source-evidenced SP corrections; original RPT remains intact."""
     ref=dict(rpt_rows()[n])
     if n in early_records():
-        r=early_records()[n]
+        r=print_record(n)
         if n==28:
             # Original RPT gives parent code only; BT1 printed p26 explicitly
             # gives 5.1.2(i), kata kerja aktif transitif. Narrow this one
