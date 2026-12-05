@@ -1,0 +1,43 @@
+{
+  "status": "HOLD_REVIEW_REQUIRED",
+  "date": "2026-12-05",
+  "reference_rpt": "rpt_2027/bahasa_melayu/RPT_BM_Tahun_2_2027_Format_2026_DRAF.html",
+  "source": "https://drive.google.com/file/d/1X8cbfZE5aF3ll2frei2IuzWo8FKJ0vGz/view",
+  "review_scope": "164 existing RPT draft slots; not proof of full textbook coverage",
+  "findings": [
+    {
+      "page": 74,
+      "title": "Sifat Murid yang Baik",
+      "sp": "5.3.1 (ii)",
+      "ba": "BA2 83–84",
+      "rpt": "No separate slot between PdP159 (p73) and PdP160 (p75)",
+      "proposal": "Allocate separate short practice on declarative sentences or revise RPT slot allocation; do not replace kata ganda SP in PdP159."
+    },
+    {
+      "page": 81,
+      "title": "Saya Anak yang Terpuji",
+      "sp": "5.3.1 (ii)",
+      "rpt": "RPT ends at PdP164 (p80)",
+      "proposal": "Plan a separate guided composition using declarative sentences, subject to approved time allocation."
+    },
+    {
+      "pages": [
+        82,
+        83,
+        84
+      ],
+      "titles": [
+        "Pengukuhan",
+        "Penilaian",
+        "Bacaan Luas"
+      ],
+      "rpt": "No numbered slots after PdP164",
+      "proposal": "Confirm whether these are intended as unnumbered assessment and enrichment, not automatically omitted or assigned new SP codes."
+    }
+  ],
+  "limitations": [
+    "BA2 actual file not verified.",
+    "No final academic approval.",
+    "Keep existing 164 slots and public bank unchanged until RPT coverage and timetable confirmed."
+  ]
+}
