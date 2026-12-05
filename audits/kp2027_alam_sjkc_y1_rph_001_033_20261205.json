@@ -1,0 +1,1755 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "records": [
+    {
+      "number": 1,
+      "id": "KP2027-ALAM-SJKC-T1-001",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Bahagian tubuh saya",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menyatakan bahagian tubuh manusia."
+        }
+      ],
+      "textbook_pages": "2",
+      "dk_print_page": 18,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menamakan sekurang-kurangnya 6 bahagian tubuh pada ilustrasi.",
+      "success_criteria": "Murid dapat menamakan sekurang-kurangnya 6 bahagian tubuh pada ilustrasi.",
+      "induction": "Guru tunjuk gambar tubuh dan murid menunjuk anggota yang disebut.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Padankan kad nama pada gambar tubuh; istilah anggota sulit dijelaskan pada ilustrasi dengan bahasa sesuai umur dan privasi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan bergilir memilih tiga label dan menyebut nama bahagian pada gambar."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid melabel 6 anggota secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Padankan 3 gambar dengan label berpandukan guru.",
+      "enrichment": "Nyatakan fungsi 2 anggota.",
+      "bbm": "Kad anggota, ilustrasi tubuh, label",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid melabel 6 anggota secara individu.",
+      "calendar": {
+        "start_a": "2027-01-31",
+        "end_a": "2027-02-04",
+        "start_b": "2027-02-01",
+        "end_b": "2027-02-05"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 2,
+      "id": "KP2027-ALAM-SJKC-T1-002",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Kenali anggota melalui permainan",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menyatakan bahagian tubuh manusia."
+        }
+      ],
+      "textbook_pages": "2",
+      "dk_print_page": 18,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 8 bahagian tubuh daripada petunjuk gambar atau fungsi.",
+      "success_criteria": "Murid dapat mengenal pasti 8 bahagian tubuh daripada petunjuk gambar atau fungsi.",
+      "induction": "Teka anggota yang digunakan untuk menulis atau berjalan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru imbas semula 8 label anggota melalui kad teka-teki."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid memilih label dan meletakkannya pada gambar besar mengikut petunjuk."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid jawab 8 padanan secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bantu dengan pilihan dua label.",
+      "enrichment": "Bina dua petunjuk fungsi untuk rakan.",
+      "bbm": "Carta anggota, kad petunjuk",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid jawab 8 padanan secara individu.",
+      "calendar": {
+        "start_a": "2027-01-31",
+        "end_a": "2027-02-04",
+        "start_b": "2027-02-01",
+        "end_b": "2027-02-05"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 3,
+      "id": "KP2027-ALAM-SJKC-T1-003",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Lagu anggota badan",
+      "standards": [
+        {
+          "code": "1.1.2",
+          "text": "Menyanyikan lagu berkaitan bahagian tubuh manusia dengan sebutan yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "3",
+      "dk_print_page": 18,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan sekurang-kurangnya 4 frasa lagu anggota dengan sebutan jelas mengikut tempo.",
+      "success_criteria": "Murid dapat menyanyikan sekurang-kurangnya 4 frasa lagu anggota dengan sebutan jelas mengikut tempo.",
+      "induction": "Murid dengar contoh lagu halaman 3.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru membimbing sebutan vokal dan empat frasa lagu secara berulang."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan menyanyi ikut isyarat mula dan berhenti serta tempo tetap."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru dengar empat frasa setiap murid dalam kumpulan kecil."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Nyanyi satu frasa perlahan dengan guru.",
+      "enrichment": "Nyanyi frasa lain tanpa petunjuk guru.",
+      "bbm": "Buku teks, audio lagu guru",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru dengar empat frasa setiap murid dalam kumpulan kecil.",
+      "calendar": {
+        "start_a": "2027-01-31",
+        "end_a": "2027-02-04",
+        "start_b": "2027-02-15",
+        "end_b": "2027-02-19"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 4,
+      "id": "KP2027-ALAM-SJKC-T1-004",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Perkusi badan",
+      "standards": [
+        {
+          "code": "1.1.3",
+          "text": "Memainkan corak irama melodi lagu berkaitan bahagian tubuh manusia menggunakan perkusi badan."
+        }
+      ],
+      "textbook_pages": "3",
+      "dk_print_page": 18,
+      "evidence_status": "direct_with_teacher_extension",
+      "objective": "Pada akhir PdP, murid dapat mengulang 2 corak irama dengan tepat menggunakan tepukan dan hentakan kaki.",
+      "success_criteria": "Murid dapat mengulang 2 corak irama dengan tepat menggunakan tepukan dan hentakan kaki.",
+      "induction": "Guru ketuk dua pola mudah dan murid meneka caranya.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru modelkan pola tepuk-tepuk-henti dan tepuk-hentak-tepuk secara perlahan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid berlatih dalam kumpulan kecil mengikut detik lagu tubuh."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid ulang dua pola tanpa contoh kali kedua."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Latih satu pola berulang pada tempo perlahan.",
+      "enrichment": "Cipta satu pola empat detik.",
+      "bbm": "Buku teks, kad corak irama",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid ulang dua pola tanpa contoh kali kedua.",
+      "calendar": {
+        "start_a": "2027-02-14",
+        "end_a": "2027-02-18",
+        "start_b": "2027-02-15",
+        "end_b": "2027-02-19"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 5,
+      "id": "KP2027-ALAM-SJKC-T1-005",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Lima deria",
+      "standards": [
+        {
+          "code": "1.1.4",
+          "text": "Mengenal pasti bahagian tubuh manusia yang berkaitan dengan deria."
+        }
+      ],
+      "textbook_pages": "4, 5",
+      "dk_print_page": 19,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memadankan 5 organ deria dengan deria yang betul.",
+      "success_criteria": "Murid dapat memadankan 5 organ deria dengan deria yang betul.",
+      "induction": "Tunjukkan gambar murid membaca, menghidu dan mendengar.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang lima organ: mata, telinga, hidung, lidah dan kulit."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memadankan kad organ dengan kad lihat, dengar, bau, rasa dan sentuh."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid lengkapkan 5 padanan individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan pilihan dua kad bagi setiap organ.",
+      "enrichment": "Berikan satu contoh penggunaan setiap deria.",
+      "bbm": "Kad deria, gambar halaman 4–5",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid lengkapkan 5 padanan individu.",
+      "calendar": {
+        "start_a": "2027-02-14",
+        "end_a": "2027-02-18",
+        "start_b": "2027-02-15",
+        "end_b": "2027-02-19"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 6,
+      "id": "KP2027-ALAM-SJKC-T1-006",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Lukisan organ deria",
+      "standards": [
+        {
+          "code": "1.1.5",
+          "text": "Melukis bahagian tubuh yang berkaitan dengan deria."
+        }
+      ],
+      "textbook_pages": "4, 5",
+      "dk_print_page": 19,
+      "evidence_status": "teacher_extension_not_explicit",
+      "objective": "Pada akhir PdP, murid dapat melukis dan melabel sekurang-kurangnya 3 organ deria dengan tepat.",
+      "success_criteria": "Murid dapat melukis dan melabel sekurang-kurangnya 3 organ deria dengan tepat.",
+      "induction": "Tunjukkan gambar mata, telinga dan hidung.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid memerhati bentuk organ daripada ilustrasi buku; guru demonstrasi lakaran."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menekap atau menyambung titik dan melabel gambar sendiri."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak 3 lakaran serta label secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan templat titik dan label pilihan.",
+      "enrichment": "Tambah dua organ deria dan nyatakan derianya.",
+      "bbm": "Kertas, pensel, templat organ",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak 3 lakaran serta label secara individu.",
+      "calendar": {
+        "start_a": "2027-02-14",
+        "end_a": "2027-02-18",
+        "start_b": "2027-02-22",
+        "end_b": "2027-02-26"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 7,
+      "id": "KP2027-ALAM-SJKC-T1-007",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Meneroka objek dengan deria",
+      "standards": [
+        {
+          "code": "1.1.6",
+          "text": "Menggunakan pelbagai deria untuk membezakan objek berdasarkan ciri-ciri tertentu."
+        }
+      ],
+      "textbook_pages": "6, 7, 8, 9",
+      "dk_print_page": 19,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat membezakan 4 pasangan objek berdasarkan sekurang-kurangnya 3 deria.",
+      "success_criteria": "Murid dapat membezakan 4 pasangan objek berdasarkan sekurang-kurangnya 3 deria.",
+      "induction": "Guru tunjuk dua objek berpermukaan berbeza.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bina stesen pemerhatian warna, sentuhan, bunyi dan bau selamat; elak merasa bahan tanpa semakan alergi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid meneroka objek dan menanda ciri pada jadual pasangan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan 4 perbezaan dan deria digunakan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan dua objek dan kad ciri.",
+      "enrichment": "Cipta petunjuk deria bagi satu objek.",
+      "bbm": "Kad ciri, fabrik, bekas bunyi, bahan selamat",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan 4 perbezaan dan deria digunakan.",
+      "calendar": {
+        "start_a": "2027-02-21",
+        "end_a": "2027-02-25",
+        "start_b": "2027-02-22",
+        "end_b": "2027-02-26"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 8,
+      "id": "KP2027-ALAM-SJKC-T1-008",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Saya semakin membesar",
+      "standards": [
+        {
+          "code": "1.1.7",
+          "text": "Mengenal pasti perubahan yang berlaku pada diri sejak dilahirkan."
+        }
+      ],
+      "textbook_pages": "10",
+      "dk_print_page": 19,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 2 perubahan dari kecil hingga kini berdasarkan ilustrasi.",
+      "success_criteria": "Murid dapat menyatakan 2 perubahan dari kecil hingga kini berdasarkan ilustrasi.",
+      "induction": "Tunjukkan gambar pakaian bayi dan kanak-kanak.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang pertambahan saiz dan tinggi melalui gambar."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyusun tiga gambar mengikut urutan pertumbuhan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan 2 perubahan dengan merujuk gambar."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan dua gambar dan ayat berpandu.",
+      "enrichment": "Terangkan sebab pakaian lama tidak muat.",
+      "bbm": "Kad urutan, ilustrasi pertumbuhan",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan 2 perubahan dengan merujuk gambar.",
+      "calendar": {
+        "start_a": "2027-02-21",
+        "end_a": "2027-02-25",
+        "start_b": "2027-02-22",
+        "end_b": "2027-02-26"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 9,
+      "id": "KP2027-ALAM-SJKC-T1-009",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Banding saiz dan tinggi",
+      "standards": [
+        {
+          "code": "1.1.8",
+          "text": "Membandingkan dan membezakan tumbesaran dengan rakan dari segi saiz dan tinggi."
+        }
+      ],
+      "textbook_pages": "11",
+      "dk_print_page": 19,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat merekod 2 perbandingan saiz atau tinggi secara tepat dan hormat.",
+      "success_criteria": "Murid dapat merekod 2 perbandingan saiz atau tinggi secara tepat dan hormat.",
+      "induction": "Lihat ilustrasi murid berbeza tinggi.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru tunjuk kaedah membanding tapak tangan daripada model kertas dan tinggi pada jalur ukuran."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan mengukur secara sukarela tanpa mengejek; catat lebih tinggi/rendah atau sama."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan 2 perbandingan berdasarkan rekod."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Banding dua jalur kertas sahaja.",
+      "enrichment": "Terangkan cara memastikan ukuran adil.",
+      "bbm": "Jalur ukuran, kertas, pensel",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan 2 perbandingan berdasarkan rekod.",
+      "calendar": {
+        "start_a": "2027-02-21",
+        "end_a": "2027-02-25",
+        "start_b": "2027-03-01",
+        "end_b": "2027-03-05"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 10,
+      "id": "KP2027-ALAM-SJKC-T1-010",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Lagu keluarga",
+      "standards": [
+        {
+          "code": "1.1.9",
+          "text": "Menyanyikan lagu berkaitan keluarga dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "12, 13",
+      "dk_print_page": 20,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu keluarga dengan sebutan dan pic sesuai mengikut tempo.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu keluarga dengan sebutan dan pic sesuai mengikut tempo.",
+      "induction": "Guru perdengarkan melodi lagu keluarga.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih vokal, sebutan frasa dan pic melalui kaedah dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid nyanyi secara bergilir dalam kumpulan kecil dengan tempo tetap."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru mencatat ketepatan 4 frasa setiap murid."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang satu frasa pendek berpic rendah.",
+      "enrichment": "Nyanyi keseluruhan rangkap dengan tempo tetap.",
+      "bbm": "Lagu halaman 12–13, audio guru",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru mencatat ketepatan 4 frasa setiap murid.",
+      "calendar": {
+        "start_a": "2027-02-28",
+        "end_a": "2027-03-04",
+        "start_b": "2027-03-01",
+        "end_b": "2027-03-05"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 11,
+      "id": "KP2027-ALAM-SJKC-T1-011",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Pengukuhan nyanyian keluarga",
+      "standards": [
+        {
+          "code": "1.1.9",
+          "text": "Menyanyikan lagu berkaitan keluarga dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "12, 13",
+      "dk_print_page": 20,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan satu rangkap lagu keluarga dengan sebutan, pic dan tempo sesuai.",
+      "success_criteria": "Murid dapat menyanyikan satu rangkap lagu keluarga dengan sebutan, pic dan tempo sesuai.",
+      "induction": "Imbas kembali melodi rangkap semalam.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru pisahkan frasa yang sukar dan latih sebutan dengan bunyi awal."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan menyanyi rangkap tanpa bantuan lirik penuh; rakan memberi isyarat tempo."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Setiap murid menyanyi satu rangkap atau empat frasa secara individu/berpasangan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna kad suku kata dan tempo perlahan.",
+      "enrichment": "Pimpin kumpulan memulakan rangkap.",
+      "bbm": "Kad frasa, audio guru",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Setiap murid menyanyi satu rangkap atau empat frasa secara individu/berpasangan.",
+      "calendar": {
+        "start_a": "2027-02-28",
+        "end_a": "2027-03-04",
+        "start_b": "2027-03-01",
+        "end_b": "2027-03-05"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 12,
+      "id": "KP2027-ALAM-SJKC-T1-012",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Gerakan lagu keluarga",
+      "standards": [
+        {
+          "code": "1.1.10",
+          "text": "Melakukan pergerakan berdasarkan lirik lagu."
+        }
+      ],
+      "textbook_pages": "12, 13",
+      "dk_print_page": 20,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat melakukan 4 gerakan yang sepadan dengan frasa lagu keluarga.",
+      "success_criteria": "Murid dapat melakukan 4 gerakan yang sepadan dengan frasa lagu keluarga.",
+      "induction": "Guru tunjuk satu isyarat tangan dan murid teka maksud.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid menonton contoh gerak isyarat yang mengiringi frasa lagu."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan mereka empat gerakan mudah dan berlatih tanpa sentuhan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid memperagakan 4 gerakan mengikut frasa sebenar."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ikut dua gerakan berpandu guru.",
+      "enrichment": "Cipta gerak baharu untuk dua frasa.",
+      "bbm": "Buku teks, audio lagu, ruang lapang",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid memperagakan 4 gerakan mengikut frasa sebenar.",
+      "calendar": {
+        "start_a": "2027-02-28",
+        "end_a": "2027-03-04",
+        "start_b": "2027-03-15",
+        "end_b": "2027-03-19"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 13,
+      "id": "KP2027-ALAM-SJKC-T1-013",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Ahli keluarga terdekat",
+      "standards": [
+        {
+          "code": "1.1.11",
+          "text": "Menyenaraikan ahli keluarga terdekat."
+        }
+      ],
+      "textbook_pages": "14",
+      "dk_print_page": 20,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyenaraikan sekurang-kurangnya 5 ahli keluarga pada carta contoh.",
+      "success_criteria": "Murid dapat menyenaraikan sekurang-kurangnya 5 ahli keluarga pada carta contoh.",
+      "induction": "Tunjukkan gambar keluarga rekaan dalam buku.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru jelaskan hubungan ibu, bapa, adik, abang, kakak, datuk dan nenek."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid susun kad hubungan pada carta keluarga rekaan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Setiap murid menulis atau menyebut 5 ahli keluarga."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Padankan tiga kad dengan gambar.",
+      "enrichment": "Bina carta keluarga rekaan dengan 7 label.",
+      "bbm": "Gambar keluarga rekaan, kad nama hubungan",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Setiap murid menulis atau menyebut 5 ahli keluarga.",
+      "calendar": {
+        "start_a": "2027-03-14",
+        "end_a": "2027-03-18",
+        "start_b": "2027-03-15",
+        "end_b": "2027-03-19"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 14,
+      "id": "KP2027-ALAM-SJKC-T1-014",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Ciri yang diwarisi",
+      "standards": [
+        {
+          "code": "1.1.12",
+          "text": "Mengenal pasti ciri-ciri yang diwarisi oleh anak daripada ibu, bapa, nenek dan datuk."
+        }
+      ],
+      "textbook_pages": "15, 16, 17",
+      "dk_print_page": 20,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 3 ciri fizikal yang boleh diwarisi berdasarkan ilustrasi keluarga.",
+      "success_criteria": "Murid dapat mengenal pasti 3 ciri fizikal yang boleh diwarisi berdasarkan ilustrasi keluarga.",
+      "induction": "Banding gambar dua individu dalam buku.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru terangkan persamaan warna mata, kulit dan jenis rambut; perbezaan juga normal."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyusun kad ciri pada gambar keluarga rekaan tanpa membuat andaian tentang rakan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyebut 3 ciri yang boleh diwarisi."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan dua gambar dengan ciri bertanda.",
+      "enrichment": "Bezakan ciri diwarisi daripada tabiat dipelajari.",
+      "bbm": "Gambar keluarga rekaan, kad ciri",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyebut 3 ciri yang boleh diwarisi.",
+      "calendar": {
+        "start_a": "2027-03-14",
+        "end_a": "2027-03-18",
+        "start_b": "2027-03-15",
+        "end_b": "2027-03-19"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 15,
+      "id": "KP2027-ALAM-SJKC-T1-015",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Contoh pewarisan ciri",
+      "standards": [
+        {
+          "code": "1.1.13",
+          "text": "Menjelas melalui contoh ciri-ciri yang diwarisi oleh anak daripada ibu, bapa, nenek dan datuk."
+        }
+      ],
+      "textbook_pages": "15, 16, 17",
+      "dk_print_page": 20,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menerangkan 2 contoh ciri yang diwarisi berdasarkan ilustrasi keluarga rekaan.",
+      "success_criteria": "Murid dapat menerangkan 2 contoh ciri yang diwarisi berdasarkan ilustrasi keluarga rekaan.",
+      "induction": "Guru menunjukkan gambar rambut dan mata daripada buku.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid membanding gambar ibu/bapa/anak dan menyebut persamaan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan berlatih ayat contoh: anak mempunyai ciri serupa dengan ahli keluarga dalam gambar."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan 2 contoh secara lisan tanpa berkongsi data diri."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan rangka ayat dan kad ciri.",
+      "enrichment": "Jelaskan mengapa adik-beradik boleh berbeza ciri.",
+      "bbm": "Ilustrasi keluarga rekaan, kad ayat",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan 2 contoh secara lisan tanpa berkongsi data diri.",
+      "calendar": {
+        "start_a": "2027-03-14",
+        "end_a": "2027-03-18",
+        "start_b": "2027-03-22",
+        "end_b": "2027-03-26"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 16,
+      "id": "KP2027-ALAM-SJKC-T1-016",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Kasih sayang keluarga",
+      "standards": [
+        {
+          "code": "1.1.14",
+          "text": "Menyatakan cara menzahirkan perasaan kasih sayang kepada ahli keluarga."
+        }
+      ],
+      "textbook_pages": "18",
+      "dk_print_page": 21,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 3 cara menunjukkan kasih sayang yang sesuai dan menghormati batasan.",
+      "success_criteria": "Murid dapat menyatakan 3 cara menunjukkan kasih sayang yang sesuai dan menghormati batasan.",
+      "induction": "Murid memerhati gambar perlakuan kasih sayang.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang ucapan, bantuan dan tanda perhatian yang menghormati pilihan individu."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memilih respons sesuai bagi tiga situasi keluarga rekaan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan 3 cara kepada guru."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna pilihan dua respons setiap situasi.",
+      "enrichment": "Cadangkan satu cara membantu ahli keluarga yang sibuk.",
+      "bbm": "Kad situasi, gambar halaman 18",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan 3 cara kepada guru.",
+      "calendar": {
+        "start_a": "2027-03-21",
+        "end_a": "2027-03-25",
+        "start_b": "2027-03-22",
+        "end_b": "2027-03-26"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 17,
+      "id": "KP2027-ALAM-SJKC-T1-017",
+      "theme": "Saya Unik dan Istimewa",
+      "topic": "Diri Saya dan Keluarga",
+      "title": "Karya penghargaan",
+      "standards": [
+        {
+          "code": "1.1.15",
+          "text": "Menghasilkan karya sebagai tanda penghargaan kepada ahli keluarga."
+        }
+      ],
+      "textbook_pages": "19, 20",
+      "dk_print_page": 21,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 kad penghargaan dengan mesej dan hiasan yang sesuai.",
+      "success_criteria": "Murid dapat menghasilkan 1 kad penghargaan dengan mesej dan hiasan yang sesuai.",
+      "induction": "Guru tunjuk contoh kad daripada halaman 19.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid merancang penerima secara bebas dan lakar hiasan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menghasilkan kad sendiri menggunakan cap atau lukisan; guru bimbing bahan selamat."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak kad siap, mesej dan hiasan; murid menerangkan pilihan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad separa siap dan rangka ucapan.",
+      "enrichment": "Tambah motif atau mesej peribadi pilihan.",
+      "bbm": "Kertas, pensel warna, cat selamat",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak kad siap, mesej dan hiasan; murid menerangkan pilihan.",
+      "calendar": {
+        "start_a": "2027-03-21",
+        "end_a": "2027-03-25",
+        "start_b": "2027-03-22",
+        "end_b": "2027-03-26"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 18,
+      "id": "KP2027-ALAM-SJKC-T1-018",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Amalan kesihatan",
+      "standards": [
+        {
+          "code": "2.1.1",
+          "text": "Menyatakan cara menjaga kesihatan diri."
+        }
+      ],
+      "textbook_pages": "22",
+      "dk_print_page": 26,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 3 cara menjaga kesihatan diri.",
+      "success_criteria": "Murid dapat menyatakan 3 cara menjaga kesihatan diri.",
+      "induction": "Guru tunjuk tiga gambar aktiviti harian.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid teliti gambar senaman, makan seimbang dan kebersihan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih gambar amalan sihat dan menjelaskan cara melakukannya."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyebut 3 amalan secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna gambar pilihan dua.",
+      "enrichment": "Cipta jadual satu hari dengan tiga amalan sihat.",
+      "bbm": "Kad amalan, buku teks",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyebut 3 amalan secara individu.",
+      "calendar": {
+        "start_a": "2027-03-21",
+        "end_a": "2027-03-25",
+        "start_b": "2027-03-29",
+        "end_b": "2027-04-02"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 19,
+      "id": "KP2027-ALAM-SJKC-T1-019",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Kebersihan dan kepentingannya",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menghubung kait cara menjaga kebersihan diri dan kepentingannya."
+        }
+      ],
+      "textbook_pages": "23, 24, 25",
+      "dk_print_page": 26,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memadankan 3 amalan kebersihan dengan kepentingannya secara tepat.",
+      "success_criteria": "Murid dapat memadankan 3 amalan kebersihan dengan kepentingannya secara tepat.",
+      "induction": "Guru tunjuk gambar berus gigi, kuku dan sabun.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang kaitan gosok gigi, potong kuku dan mandi dengan kebersihan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan menyusun kad amalan dan kesan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid lengkapi 3 padanan sebab-akibat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua padanan dengan gambar.",
+      "enrichment": "Jelaskan satu kesan jika amalan diabaikan.",
+      "bbm": "Kad amalan/kesan, gambar",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid lengkapi 3 padanan sebab-akibat.",
+      "calendar": {
+        "start_a": "2027-03-28",
+        "end_a": "2027-04-01",
+        "start_b": "2027-03-29",
+        "end_b": "2027-04-02"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 20,
+      "id": "KP2027-ALAM-SJKC-T1-020",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Kebersihan tangan dan gigi",
+      "standards": [
+        {
+          "code": "2.1.2",
+          "text": "Menghubung kait cara menjaga kebersihan diri dan kepentingannya."
+        }
+      ],
+      "textbook_pages": "23, 24, 25",
+      "dk_print_page": 26,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menjelaskan 2 hubungan antara amalan kebersihan dengan pencegahan masalah.",
+      "success_criteria": "Murid dapat menjelaskan 2 hubungan antara amalan kebersihan dengan pencegahan masalah.",
+      "induction": "Tunjukkan gambar gigi dan tangan sebelum dibersihkan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid meneliti model gigi dan gambar tangan pada halaman 24–25."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memilih amalan sesuai bagi situasi selepas bermain dan selepas makan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan 2 hubungan amalan dan manfaat secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan rangka ayat sebab-akibat.",
+      "enrichment": "Sediakan pesanan kebersihan untuk rakan.",
+      "bbm": "Model gigi, kad situasi, carta tangan",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan 2 hubungan amalan dan manfaat secara individu.",
+      "calendar": {
+        "start_a": "2027-03-28",
+        "end_a": "2027-04-01",
+        "start_b": "2027-03-29",
+        "end_b": "2027-04-02"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 21,
+      "id": "KP2027-ALAM-SJKC-T1-021",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Demonstrasi mencuci tangan dan memberus gigi",
+      "standards": [
+        {
+          "code": "2.1.3",
+          "text": "Menunjuk cara menjaga kebersihan diri."
+        }
+      ],
+      "textbook_pages": "24, 25",
+      "dk_print_page": 26,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menunjukkan urutan mencuci tangan dan memberus model gigi dengan sekurang-kurangnya 4 langkah betul.",
+      "success_criteria": "Murid dapat menunjukkan urutan mencuci tangan dan memberus model gigi dengan sekurang-kurangnya 4 langkah betul.",
+      "induction": "Guru mempamer sabun dan berus gigi model.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi langkah kebersihan secara teratur tanpa berkongsi berus peribadi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid berlatih cuci tangan dan memberus model gigi dengan pengawasan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak sekurang-kurangnya 4 langkah betul bagi kedua-dua amali."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan kad urutan dan tunjuk cara perlahan.",
+      "enrichment": "Murid membimbing rakan menggunakan kad semak.",
+      "bbm": "Air, sabun, model gigi, berus demonstrasi",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak sekurang-kurangnya 4 langkah betul bagi kedua-dua amali.",
+      "calendar": {
+        "start_a": "2027-03-28",
+        "end_a": "2027-04-01",
+        "start_b": "2027-04-05",
+        "end_b": "2027-04-09"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 22,
+      "id": "KP2027-ALAM-SJKC-T1-022",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Lagu kebersihan",
+      "standards": [
+        {
+          "code": "2.1.4",
+          "text": "Menyanyikan lagu berkaitan penjagaan dan kebersihan diri dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "26",
+      "dk_print_page": 26,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu kebersihan dengan sebutan dan pic mengikut tempo.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu kebersihan dengan sebutan dan pic mengikut tempo.",
+      "induction": "Guru perdengarkan lagu halaman 26.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih sebutan vokal dan pic setiap frasa secara dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan menyanyi empat frasa mengikut tempo."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai sebutan, pic dan tempo empat frasa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang frasa pendek dengan guru.",
+      "enrichment": "Pimpin permulaan lagu dalam kumpulan.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai sebutan, pic dan tempo empat frasa.",
+      "calendar": {
+        "start_a": "2027-04-04",
+        "end_a": "2027-04-08",
+        "start_b": "2027-04-05",
+        "end_b": "2027-04-09"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 23,
+      "id": "KP2027-ALAM-SJKC-T1-023",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Gerakan lagu bersih",
+      "standards": [
+        {
+          "code": "2.1.5",
+          "text": "Melakukan pergerakan berdasarkan lirik lagu."
+        }
+      ],
+      "textbook_pages": "26",
+      "dk_print_page": 27,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat melakukan 4 gerakan sepadan dengan frasa lagu kebersihan.",
+      "success_criteria": "Murid dapat melakukan 4 gerakan sepadan dengan frasa lagu kebersihan.",
+      "induction": "Murid teka gerakan mencuci tangan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru tunjuk contoh gerak isyarat berkaitan kebersihan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan berlatih gerak kreatif bagi empat frasa lagu tanpa sentuhan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid melakukan 4 gerakan mengikut frasa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua gerak mudah dan contoh.",
+      "enrichment": "Cipta gerakan tambahan yang selamat.",
+      "bbm": "Audio lagu, ruang gerak",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid melakukan 4 gerakan mengikut frasa.",
+      "calendar": {
+        "start_a": "2027-04-04",
+        "end_a": "2027-04-08",
+        "start_b": "2027-04-05",
+        "end_b": "2027-04-09"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 24,
+      "id": "KP2027-ALAM-SJKC-T1-024",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Poster amalan bersih",
+      "standards": [
+        {
+          "code": "2.1.6",
+          "text": "Menghasilkan karya tentang kebersihan diri."
+        }
+      ],
+      "textbook_pages": "27",
+      "dk_print_page": 27,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 poster yang memaparkan 3 amalan kebersihan.",
+      "success_criteria": "Murid dapat menghasilkan 1 poster yang memaparkan 3 amalan kebersihan.",
+      "induction": "Guru tunjuk contoh poster halaman 27.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid memilih tiga amalan dan merancang simbol atau lukisan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid melukis atau mewarna poster serta menambah label ringkas."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak tiga amalan pada poster dan ketepatan mesej."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan templat gambar untuk diwarna.",
+      "enrichment": "Tambah slogan kebersihan sendiri.",
+      "bbm": "Kertas, pensel warna, templat",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak tiga amalan pada poster dan ketepatan mesej.",
+      "calendar": {
+        "start_a": "2027-04-04",
+        "end_a": "2027-04-08",
+        "start_b": "2027-04-12",
+        "end_b": "2027-04-16"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 25,
+      "id": "KP2027-ALAM-SJKC-T1-025",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Tiga hidangan utama",
+      "standards": [
+        {
+          "code": "2.1.7",
+          "text": "Menyatakan hidangan makan utama dalam kehidupan harian."
+        }
+      ],
+      "textbook_pages": "28, 29",
+      "dk_print_page": 27,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan sarapan, makan tengah hari dan makan malam mengikut urutan.",
+      "success_criteria": "Murid dapat menyatakan sarapan, makan tengah hari dan makan malam mengikut urutan.",
+      "induction": "Tunjukkan tiga gambar jam dan hidangan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru membincangkan nama hidangan dan waktu harian lazim."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyusun kad hidangan dan gambar waktu."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan ketiga-tiga hidangan secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Beri kad gambar berlabel.",
+      "enrichment": "Ceritakan contoh makanan daripada setiap waktu.",
+      "bbm": "Kad jam, kad hidangan",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan ketiga-tiga hidangan secara individu.",
+      "calendar": {
+        "start_a": "2027-04-11",
+        "end_a": "2027-04-15",
+        "start_b": "2027-04-12",
+        "end_b": "2027-04-16"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 26,
+      "id": "KP2027-ALAM-SJKC-T1-026",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Kepentingan makan teratur",
+      "standards": [
+        {
+          "code": "2.1.8",
+          "text": "Menyatakan kepentingan mengambil hidangan makan utama dalam kehidupan harian."
+        }
+      ],
+      "textbook_pages": "28, 29",
+      "dk_print_page": 27,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 2 kepentingan mengambil hidangan utama setiap hari.",
+      "success_criteria": "Murid dapat menyatakan 2 kepentingan mengambil hidangan utama setiap hari.",
+      "induction": "Banding gambar murid cergas dan murid letih.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang hidangan utama membekalkan tenaga dan menyokong kesihatan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih sebab yang sesuai bagi situasi sebelum belajar dan bermain."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan dua kepentingan secara lisan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua kad manfaat dan contoh.",
+      "enrichment": "Cadangkan tindakan jika terlupa membawa bekal.",
+      "bbm": "Gambar situasi, kad manfaat",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan dua kepentingan secara lisan.",
+      "calendar": {
+        "start_a": "2027-04-11",
+        "end_a": "2027-04-15",
+        "start_b": "2027-04-12",
+        "end_b": "2027-04-16"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 27,
+      "id": "KP2027-ALAM-SJKC-T1-027",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Merancang menu harian",
+      "standards": [
+        {
+          "code": "2.1.9",
+          "text": "Merancang menu harian berdasarkan hidangan makan utama."
+        }
+      ],
+      "textbook_pages": "30",
+      "dk_print_page": 27,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat merancang tiga hidangan utama dengan pilihan makanan pelbagai.",
+      "success_criteria": "Murid dapat merancang tiga hidangan utama dengan pilihan makanan pelbagai.",
+      "induction": "Lihat gambar pelbagai makanan halaman 30.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincangkan menu sarapan, tengah hari dan malam yang sesuai setempat."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyusun tiga menu menggunakan kad makanan; tiada had kalori atau fokus berat badan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menunjukkan tiga hidangan dan menerangkan pilihan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad menu contoh untuk dilengkapkan.",
+      "enrichment": "Cadangkan satu pertukaran makanan mengikut ketersediaan.",
+      "bbm": "Kad makanan, jadual menu",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menunjukkan tiga hidangan dan menerangkan pilihan.",
+      "calendar": {
+        "start_a": "2027-04-11",
+        "end_a": "2027-04-15",
+        "start_b": "2027-04-19",
+        "end_b": "2027-04-23"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 28,
+      "id": "KP2027-ALAM-SJKC-T1-028",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Model makanan sihat",
+      "standards": [
+        {
+          "code": "2.1.10",
+          "text": "Membentuk dan membina model makanan."
+        }
+      ],
+      "textbook_pages": "32, 33",
+      "dk_print_page": 28,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat membentuk sekurang-kurangnya 2 model makanan menggunakan bahan mudah.",
+      "success_criteria": "Murid dapat membentuk sekurang-kurangnya 2 model makanan menggunakan bahan mudah.",
+      "induction": "Guru tunjuk contoh model sayur halaman 32–33.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Demonstrasi menggulung dan membentuk doh untuk dua bentuk makanan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid membentuk dua model dan meletakkan pada pinggan kertas."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak bentuk dua model yang boleh dikenal pasti."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan bentuk asas dan bimbing teknik.",
+      "enrichment": "Tambah satu model makanan lain.",
+      "bbm": "Doh selamat, alas, pinggan kertas",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak bentuk dua model yang boleh dikenal pasti.",
+      "calendar": {
+        "start_a": "2027-04-18",
+        "end_a": "2027-04-22",
+        "start_b": "2027-04-19",
+        "end_b": "2027-04-23"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 29,
+      "id": "KP2027-ALAM-SJKC-T1-029",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Susun model hidangan",
+      "standards": [
+        {
+          "code": "2.1.10",
+          "text": "Membentuk dan membina model makanan."
+        }
+      ],
+      "textbook_pages": "32, 33",
+      "dk_print_page": 28,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 model hidangan yang mengandungi sekurang-kurangnya 3 jenis makanan.",
+      "success_criteria": "Murid dapat menghasilkan 1 model hidangan yang mengandungi sekurang-kurangnya 3 jenis makanan.",
+      "induction": "Guru imbas bentuk model sesi lalu.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid memilih tiga makanan daripada gambar menu dan melakar susunan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid membina atau memperbaik model dan menyusun satu hidangan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak model lengkap dengan tiga jenis makanan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua model dan bantu tambah satu.",
+      "enrichment": "Label makanan dan jelaskan susunannya.",
+      "bbm": "Doh, model makanan, pinggan kertas",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak model lengkap dengan tiga jenis makanan.",
+      "calendar": {
+        "start_a": "2027-04-18",
+        "end_a": "2027-04-22",
+        "start_b": "2027-04-19",
+        "end_b": "2027-04-23"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 30,
+      "id": "KP2027-ALAM-SJKC-T1-030",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Lagu pemakanan",
+      "standards": [
+        {
+          "code": "2.1.11",
+          "text": "Menyanyikan lagu berkaitan kepentingan makanan dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "31",
+      "dk_print_page": 28,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu pemakanan dengan sebutan dan pic betul mengikut tempo.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu pemakanan dengan sebutan dan pic betul mengikut tempo.",
+      "induction": "Guru perdengarkan lagu halaman 31.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih empat frasa melalui dengar-ajuk dan sebutan vokal."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menyanyi dalam kumpulan kecil mengikut detik."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai sebutan, pic dan tempo empat frasa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang frasa secara perlahan.",
+      "enrichment": "Pimpin rakan menyanyi frasa tambahan.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai sebutan, pic dan tempo empat frasa.",
+      "calendar": {
+        "start_a": "2027-04-18",
+        "end_a": "2027-04-22",
+        "start_b": "2027-04-26",
+        "end_b": "2027-04-30"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 31,
+      "id": "KP2027-ALAM-SJKC-T1-031",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Detik lagu pemakanan",
+      "standards": [
+        {
+          "code": "2.1.12",
+          "text": "Memainkan detik lagu berkaitan kepentingan makanan menggunakan alat perkusi."
+        }
+      ],
+      "textbook_pages": "31",
+      "dk_print_page": 28,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memainkan detik tetap sekurang-kurangnya 8 kiraan pada dua ulangan lagu.",
+      "success_criteria": "Murid dapat memainkan detik tetap sekurang-kurangnya 8 kiraan pada dua ulangan lagu.",
+      "induction": "Guru ketuk detik mudah dan murid mengikut.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi cara memegang dan memainkan alat perkusi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid berlatih detik 8 kiraan bersama lagu kemudian dalam pasangan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menunjukkan dua ulangan 8 detik tetap."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan tepukan perlahan sebelum alat perkusi.",
+      "enrichment": "Pimpin detik mula dan berhenti.",
+      "bbm": "Kayu ritma, alat perkusi selamat, audio",
+      "emk": "Nilai murni; Kreativiti dan inovasi",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menunjukkan dua ulangan 8 detik tetap.",
+      "calendar": {
+        "start_a": "2027-04-25",
+        "end_a": "2027-04-29",
+        "start_b": "2027-04-26",
+        "end_b": "2027-04-30"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 32,
+      "id": "KP2027-ALAM-SJKC-T1-032",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Postur betul",
+      "standards": [
+        {
+          "code": "2.1.13",
+          "text": "Menunjuk cara postur yang betul dalam melakukan aktiviti harian."
+        }
+      ],
+      "textbook_pages": "34, 35",
+      "dk_print_page": 28,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menunjukkan 3 postur betul semasa berdiri, duduk dan mengambil barang.",
+      "success_criteria": "Murid dapat menunjukkan 3 postur betul semasa berdiri, duduk dan mengambil barang.",
+      "induction": "Guru tunjuk pasangan gambar postur halaman 34–35.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid membanding gambar dan guru memperagakan teknik betul."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid berlatih berdiri tegak, duduk menulis dan membengkok lutut mengambil objek ringan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai 3 postur secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing satu postur pada satu masa.",
+      "enrichment": "Terangkan sebab postur selesa ketika belajar.",
+      "bbm": "Kerusi, meja, objek ringan",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai 3 postur secara individu.",
+      "calendar": {
+        "start_a": "2027-04-25",
+        "end_a": "2027-04-29",
+        "start_b": "2027-04-26",
+        "end_b": "2027-04-30"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 33,
+      "id": "KP2027-ALAM-SJKC-T1-033",
+      "theme": "Saya Sihat, Saya Gembira",
+      "topic": "Segar dan Ceria",
+      "title": "Tidur dan rehat",
+      "standards": [
+        {
+          "code": "2.1.14",
+          "text": "Menyatakan kepentingan amalan tidur dan rehat yang cukup untuk kesihatan diri."
+        }
+      ],
+      "textbook_pages": "36",
+      "dk_print_page": 29,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 2 kepentingan tidur dan rehat yang mencukupi.",
+      "success_criteria": "Murid dapat menyatakan 2 kepentingan tidur dan rehat yang mencukupi.",
+      "induction": "Guru tunjuk gambar murid letih dan segar.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid bincang kesan tidur dan rehat terhadap tenaga dan tumpuan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih amalan membantu rehat berdasarkan kad situasi."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan 2 kepentingan rehat secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua kad manfaat bergambar.",
+      "enrichment": "Cadangkan rutin sebelum tidur yang tenang.",
+      "bbm": "Gambar halaman 36, kad situasi",
+      "emk": "Nilai murni; Bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan 2 kepentingan rehat secara individu.",
+      "calendar": {
+        "start_a": "2027-04-25",
+        "end_a": "2027-04-29",
+        "start_b": "2027-05-03",
+        "end_b": "2027-05-07"
+      },
+      "status": "QA_HOLD"
+    }
+  ]
+}
