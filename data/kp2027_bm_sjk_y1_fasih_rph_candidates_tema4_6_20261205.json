@@ -9,7 +9,7 @@
       "theme": "Kami Selamat",
       "subtopic": "Selamat Sentiasa",
       "title": "Ikut Arahan",
-      "focus": "respons kepada ucapan keselamatan",
+      "focus": "Respons sopan terhadap ucapan dalam konteks lintasan sekolah",
       "skill": "mendengar",
       "standard_code": "1.2.2",
       "textbook_pages": [
@@ -19,32 +19,32 @@
         48,
         49
       ],
-      "objective": "Pada akhir PdP, murid dapat memberikan respons sesuai kepada tiga daripada empat ucapan dalam situasi keselamatan.",
-      "success_criteria": "3 daripada 4 respons menepati konteks ucapan",
-      "induction": "Pamer gambar murid di tempat awam.",
+      "objective": "Pada akhir PdP, murid dapat memberikan sekurang-kurangnya tiga daripada empat respons sopan terhadap ucapan selamat, penghargaan atau permohonan maaf dalam situasi lintasan sekolah.",
+      "success_criteria": "3/4 respons sopan menepati jenis ucapan",
+      "induction": "Guru mempamerkan gambar pengawal lalu lintas sekolah dalam BT hlm. 52.",
       "activities": [
         {
           "title": "Dengar ucapan",
-          "step": "Guru menyampaikan empat ucapan berkaitan keselamatan; murid padankan dengan situasi."
+          "step": "Guru memberikan ucapan selamat serta contoh penghargaan dan permohonan maaf yang berkaitan bantuan melintas; murid memilih situasi."
         },
         {
           "title": "Main peranan",
-          "step": "Murid bergilir menyampaikan ucapan dan memberi respons berpandukan BT serta BA."
+          "step": "Murid bergilir sebagai murid dan pengawal, memberi respons sopan terhadap ucapan. Bezakan ucapan daripada arahan keselamatan."
         },
         {
-          "title": "Uji respons",
-          "step": "Murid memberi respons kepada empat ucapan baharu."
+          "title": "Respons individu",
+          "step": "Murid memberi respons kepada empat ucapan baharu daripada ketiga-tiga jenis; guru menilai respons dan kesopanan."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti uji respons dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 52; BA hlm. 48, 49; Kad ucapan dan gambar",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Sediakan dua pilihan respons.",
       "enrichment": "Bezakan respons untuk dua konteks.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 respons menepati konteks ucapan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Respons terhadap ucapan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons sopan menepati jenis ucapan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 52 arahan dengar ucapan dan beri respons, contoh ucapan selamat; penghargaan/maaf ialah adaptasi guru dalam konteks, bukan salinan BT."
     },
     {
       "record_id": "BM-SJK-FASIH-BT53",
@@ -221,7 +221,7 @@
       "theme": "Kami Selamat",
       "subtopic": "Berjaga-jaga",
       "title": "Bahaya",
-      "focus": "bercerita tentang bahaya",
+      "focus": "Bercerita melalui situasi menasihati tentang bahaya",
       "skill": "bertutur",
       "standard_code": "2.3.2",
       "textbook_pages": [
@@ -230,32 +230,32 @@
       "activity_book_pages": [
         54
       ],
-      "objective": "Pada akhir PdP, murid dapat menceritakan sekurang-kurangnya tiga daripada empat pernyataan berkaitan situasi bahaya.",
-      "success_criteria": "3 daripada 4 pernyataan berpandukan bahan dan tersusun",
-      "induction": "Pamer gambar situasi berisiko.",
+      "objective": "Pada akhir PdP, murid dapat menceritakan cerita ringkas berdasarkan bahan dengan sekurang-kurangnya tiga daripada empat unsur cerita serta menyatakan satu nilai murni.",
+      "success_criteria": "3/4 unsur cerita (watak, bahaya, nasihat, tindakan) dan 1 nilai murni",
+      "induction": "Guru menunjukkan ilustrasi keluarga menonton cerita tentang keselamatan di dapur BT hlm. 58.",
       "activities": [
         {
-          "title": "Kenal situasi",
-          "step": "Murid mengenal watak, tempat dan tindakan dalam bahan BT."
+          "title": "Kenal cerita",
+          "step": "Murid mengenal watak dan peristiwa berdasarkan bahan, membincangkan nilai kasih sayang melalui nasihat."
         },
         {
-          "title": "Susun cerita",
-          "step": "Murid menyusun kad gambar dan menceritakan situasi kepada pasangan; BA latihan berkaitan."
+          "title": "Susun dan cerita",
+          "step": "Murid menyusun kad watak, bahaya, nasihat dan tindakan, lalu bercerita secara berpasangan."
         },
         {
           "title": "Cerita individu",
-          "step": "Murid menceritakan empat pernyataan tentang situasi dan langkah selamat."
+          "step": "Murid menceritakan kembali cerita menggunakan kad gambar dan menyatakan satu nilai murni daripada peristiwa."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti cerita individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 58; BA hlm. 54; Kad gambar urutan",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Sediakan soalan siapa, apa dan di mana.",
       "enrichment": "Tambahkan cadangan tindakan selamat.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 pernyataan berpandukan bahan dan tersusun). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Cerita situasi bahaya berdasarkan bahan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 unsur cerita (watak, bahaya, nasihat, tindakan) dan 1 nilai murni). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 58: arahan ceritakan, bahan berkaitan nasihat tentang bahaya; unsur cerita dan nilai dimodelkan, tiada demonstrasi alat tajam."
     },
     {
       "record_id": "BM-SJK-FASIH-BT59",
@@ -391,7 +391,7 @@
       "theme": "Hidup Harmoni",
       "subtopic": "Sehati Sejiwa",
       "title": "Serasi Bersama",
-      "focus": "melakonkan situasi kerjasama",
+      "focus": "Melakonkan cerita nilai kerjasama",
       "skill": "bertutur",
       "standard_code": "2.3.3",
       "textbook_pages": [
@@ -400,32 +400,32 @@
       "activity_book_pages": [
         59
       ],
-      "objective": "Pada akhir PdP, murid dapat melakonkan tiga daripada empat giliran ujaran yang sesuai dalam situasi kerjasama.",
-      "success_criteria": "3 daripada 4 ujaran dan tindakan sesuai dengan watak",
-      "induction": "Peragakan cara meminta bantuan rakan.",
+      "objective": "Pada akhir PdP, murid dapat melakonkan satu cerita ringkas tentang kerjasama dengan sekurang-kurangnya tiga daripada empat giliran aksi atau ujaran sesuai serta menunjukkan satu nilai murni.",
+      "success_criteria": "3/4 giliran aksi atau ujaran sesuai dan 1 perlakuan nilai kerjasama",
+      "induction": "Guru menunjukkan gambar persediaan aktiviti keluarga BT hlm. 64.",
       "activities": [
         {
-          "title": "Kenal peranan",
-          "step": "Murid meneliti situasi BT dan memilih watak."
+          "title": "Kenal watak",
+          "step": "Murid mengenal watak dan tugas dalam gambar serta membincangkan perlakuan saling membantu."
         },
         {
-          "title": "Lakon bersama",
-          "step": "Murid melakonkan situasi kerjasama berpasangan berpandukan BA."
+          "title": "Rangka lakonan",
+          "step": "Kumpulan membina permulaan, situasi perlu bantuan dan penyelesaian bersama menggunakan ujaran sendiri."
         },
         {
-          "title": "Lakon semula",
-          "step": "Murid melakonkan empat giliran ujaran dalam situasi setara."
+          "title": "Lakonkan cerita",
+          "step": "Murid melakonkan empat giliran aksi atau ujaran; guru merekod setiap murid dan perlakuan bekerjasama."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti lakon semula dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 64; BA hlm. 59; Kad watak dan situasi",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Berikan dua ujaran contoh.",
       "enrichment": "Cipta dialog baharu.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 ujaran dan tindakan sesuai dengan watak). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Lakonkan situasi."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 giliran aksi atau ujaran sesuai dan 1 perlakuan nilai kerjasama). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 64: arahan lakonkan, watak bekerjasama membentang tikar/menyusun barang; cerita adaptasi nilai murni."
     },
     {
       "record_id": "BM-SJK-FASIH-BT65",
@@ -685,7 +685,7 @@
       "theme": "Budaya Kita",
       "subtopic": "Indah Budaya",
       "title": "Berkongsi Makanan",
-      "focus": "bercerita tentang berkongsi makanan",
+      "focus": "Bercerita tentang nilai berkongsi makanan",
       "skill": "bertutur",
       "standard_code": "2.3.2",
       "textbook_pages": [
@@ -694,32 +694,32 @@
       "activity_book_pages": [
         68
       ],
-      "objective": "Pada akhir PdP, murid dapat menceritakan tiga daripada empat pernyataan berdasarkan situasi berkongsi makanan.",
-      "success_criteria": "3 daripada 4 pernyataan berkaitan bahan dan tersusun",
-      "induction": "Pamer gambar jamuan pelbagai makanan.",
+      "objective": "Pada akhir PdP, murid dapat menceritakan cerita ringkas berdasarkan bahan dengan sekurang-kurangnya tiga daripada empat unsur cerita dan menyatakan satu nilai murni.",
+      "success_criteria": "3/4 unsur cerita (watak, tempat, perbuatan, kesan) dan 1 nilai murni",
+      "induction": "Guru menunjukkan gambar rakan dengan bekal berlainan dalam BT hlm. 74.",
       "activities": [
         {
-          "title": "Kenal situasi",
-          "step": "Murid mengenal watak, tindakan dan suasana dalam BT."
+          "title": "Kenal peristiwa",
+          "step": "Murid mengamati watak, tempat dan perbuatan berkongsi dalam bahan, kemudian membincangkan perasaan watak."
         },
         {
-          "title": "Cerita berpandu",
-          "step": "Murid menyusun kad gambar dan bercerita kepada pasangan; BA pengukuhan."
+          "title": "Bina cerita",
+          "step": "Murid menyusun empat kad petunjuk watak, tempat, perbuatan dan kesan; bercerita kepada pasangan."
         },
         {
           "title": "Cerita individu",
-          "step": "Murid bercerita menggunakan empat pernyataan pendek berpandukan gambar."
+          "step": "Murid menceritakan kisah dengan perkataan sendiri dan menyatakan satu nilai murni yang ditunjukkan."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti cerita individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 74; BA hlm. 68; Kad gambar dan urutan",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Soalan siapa, apa dan di mana.",
       "enrichment": "Tambah pernyataan menghargai rakan.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 pernyataan berkaitan bahan dan tersusun). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Cerita berdasarkan bahan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 unsur cerita (watak, tempat, perbuatan, kesan) dan 1 nilai murni). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 74: arahan ceritakan, gambar rakan berkongsi makanan; padanan 2.3.2 disokong."
     },
     {
       "record_id": "BM-SJK-FASIH-BT75",
@@ -811,7 +811,7 @@
       "theme": "Budaya Kita",
       "subtopic": "Warisan Kita",
       "title": "Bungkau",
-      "focus": "respons arahan dan pertanyaan di rumah",
+      "focus": "Respons sopan kepada arahan dan pertanyaan di rumah",
       "skill": "mendengar",
       "standard_code": "1.2.4",
       "textbook_pages": [
@@ -820,32 +820,32 @@
       "activity_book_pages": [
         71
       ],
-      "objective": "Pada akhir PdP, murid dapat memberikan respons sesuai kepada tiga daripada empat arahan atau pertanyaan berkaitan permainan warisan di rumah.",
-      "success_criteria": "3 daripada 4 respons menepati arahan atau pertanyaan",
-      "induction": "Pamer gambar permainan warisan.",
+      "objective": "Pada akhir PdP, murid dapat memberikan sekurang-kurangnya tiga daripada empat respons sopan terhadap arahan atau pertanyaan tentang permainan warisan dalam situasi di rumah.",
+      "success_criteria": "3/4 respons tepat dan sopan terhadap arahan atau pertanyaan di rumah",
+      "induction": "Guru menunjukkan gambar ahli keluarga berbual tentang alat muzik tradisional BT hlm. 77.",
       "activities": [
         {
-          "title": "Dengar situasi",
-          "step": "Murid mendengar arahan dan pertanyaan berkaitan situasi permainan di rumah."
+          "title": "Dengar dan fahami",
+          "step": "Guru membacakan contoh arahan serta pertanyaan baharu mengenai alat muzik dan cara mengendalikannya; murid mendengar."
         },
         {
-          "title": "Simulasi selamat",
-          "step": "Murid bergilir mendengar arahan dan memberi respons tanpa peralatan berbahaya; BA latihan."
+          "title": "Gilir respons",
+          "step": "Murid berpasangan menjadi ahli keluarga, memberi respons lisan atau tindakan sesuai secara sopan."
         },
         {
-          "title": "Respons sendiri",
-          "step": "Murid memberi respons kepada empat arahan atau pertanyaan ringkas."
+          "title": "Respons individu",
+          "step": "Guru menyampaikan dua arahan dan dua pertanyaan dalam konteks rumah; murid memberi respons tepat dan sopan."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti respons sendiri dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 77; BA hlm. 71; Kad gambar dan arahan",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Arahan satu langkah.",
       "enrichment": "Respons arahan berturutan dengan sopan.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 respons menepati arahan atau pertanyaan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Respons kepada arahan dan pertanyaan; semak konteks sebelum lulus."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons tepat dan sopan terhadap arahan atau pertanyaan di rumah). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 77 mempunyai arahan dengar arahan/pertanyaan dan beri respons; konteks ruang kediaman keluarga disokong gambar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT78",
@@ -853,7 +853,7 @@
       "theme": "Budaya Kita",
       "subtopic": "Warisan Kita",
       "title": "Penyepit",
-      "focus": "ujaran sopan dalam situasi rumah",
+      "focus": "Menggunakan ujaran sopan di rumah ketika belajar menggunakan penyepit",
       "skill": "bertutur",
       "standard_code": "2.2.2",
       "textbook_pages": [
@@ -862,32 +862,32 @@
       "activity_book_pages": [
         72
       ],
-      "objective": "Pada akhir PdP, murid dapat menuturkan tiga daripada empat ujaran sopan berkaitan aktiviti bersama keluarga di rumah.",
-      "success_criteria": "3 daripada 4 ujaran sesuai dengan situasi",
-      "induction": "Pamer gambar aktiviti ahli keluarga.",
+      "objective": "Pada akhir PdP, murid dapat menyebut dan menggunakan sekurang-kurangnya tiga daripada empat ujaran sopan dalam situasi belajar menggunakan penyepit bersama keluarga di rumah.",
+      "success_criteria": "3/4 ujaran disebut dan digunakan secara sopan dalam konteks rumah",
+      "induction": "Guru menunjukkan gambar murid belajar menggunakan penyepit di rumah BT hlm. 78.",
       "activities": [
         {
-          "title": "Perhati dan dengar",
-          "step": "Murid mengenal tindakan dan peranan daripada BT dan mendengar contoh ujaran."
+          "title": "Model ujaran",
+          "step": "Guru menuturkan contoh meminta bantuan, menerima tunjuk ajar dan menyatakan penghargaan dengan sopan."
         },
         {
-          "title": "Lakon keluarga",
-          "step": "Murid berpasangan mempraktikkan ujaran meminta izin atau bantuan; BA pengukuhan."
+          "title": "Main peranan",
+          "step": "Murid berpasangan memainkan peranan ahli keluarga belajar menggunakan penyepit; gunakan alat peraga yang sesuai."
         },
         {
           "title": "Ujaran individu",
-          "step": "Murid menuturkan ujaran sesuai bagi empat kad situasi."
+          "step": "Murid menggunakan empat ujaran dalam konteks pembelajaran di rumah; guru menilai kesopanan dan kesesuaian."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti ujaran individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 78; BA hlm. 72; Kad watak dan gambar",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Sediakan awal ujaran.",
       "enrichment": "Bina dialog ringkas dua ahli keluarga.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 ujaran sesuai dengan situasi). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Ujaran sopan; semak konteks rumah."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 ujaran disebut dan digunakan secara sopan dalam konteks rumah). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 78: arahan sebut dan ujar secara sopan, gambar rumah dan makan bersama."
     },
     {
       "record_id": "BM-SJK-FASIH-BT79",
@@ -895,7 +895,7 @@
       "theme": "Budaya Kita",
       "subtopic": "Warisan Kita",
       "title": "Batik Sabah",
-      "focus": "melakonkan situasi warisan batik",
+      "focus": "Melakonkan cerita nilai saling membantu ketika menghasilkan batik",
       "skill": "bertutur",
       "standard_code": "2.3.3",
       "textbook_pages": [
@@ -904,32 +904,32 @@
       "activity_book_pages": [
         73
       ],
-      "objective": "Pada akhir PdP, murid dapat melakonkan tiga daripada empat giliran ujaran dalam situasi menghargai batik.",
-      "success_criteria": "3 daripada 4 giliran ujaran sesuai dengan watak",
-      "induction": "Pamer gambar corak batik.",
+      "objective": "Pada akhir PdP, murid dapat melakonkan cerita ringkas tentang menghasilkan batik dengan sekurang-kurangnya tiga daripada empat giliran ujaran atau aksi sesuai serta menunjukkan satu perlakuan nilai murni.",
+      "success_criteria": "3/4 giliran ujaran atau aksi sesuai dan 1 perlakuan saling membantu",
+      "induction": "Guru menunjukkan gambar corak dan murid menghasilkan batik BT hlm. 79.",
       "activities": [
         {
           "title": "Kenal watak",
-          "step": "Murid meneliti situasi BT dan memilih watak serta ujaran."
+          "step": "Murid mengenal watak, tugas dan usaha meminta panduan dalam gambar."
         },
         {
-          "title": "Lakon bersama",
-          "step": "Murid berpasangan melakonkan situasi batik dan berlatih dengan BA."
+          "title": "Rangka lakonan",
+          "step": "Murid membina cerita ringkas tentang belajar menghasilkan corak, meminta tunjuk ajar dan membantu rakan."
         },
         {
-          "title": "Lakon semula",
-          "step": "Murid melakonkan empat giliran ujaran tentang menghargai warisan."
+          "title": "Lakonkan cerita",
+          "step": "Kumpulan melakonkan empat giliran ujaran atau aksi; guru menilai sumbangan setiap murid serta satu perlakuan nilai murni."
         }
       ],
-      "closure": "Murid menunjukkan satu hasil daripada aktiviti lakon semula dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
+      "closure": "Murid menyatakan satu perkara yang dipelajari, guru memberikan maklum balas berdasarkan kriteria kejayaan.",
       "bbm": "BT hlm. 79; BA hlm. 73; Kad watak dan gambar batik",
       "emk": "Bahasa; nilai murni",
       "pak21": "Komunikasi dan kolaborasi",
-      "assessment": "Pemerhatian atau semakan hasil individu mengikut kriteria kejayaan.",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Berikan dua ujaran contoh.",
       "enrichment": "Cipta dialog baharu tentang corak pilihan.",
-      "reflection": "___ / ___ murid mencapai objektif (3 daripada 4 giliran ujaran sesuai dengan watak). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Lakonkan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 giliran ujaran atau aksi sesuai dan 1 perlakuan saling membantu). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "BT 79: arahan lakonkan, gambar murid belajar membuat batik; nilai saling membantu ditunjukkan melalui adaptasi."
     },
     {
       "record_id": "BM-SJK-FASIH-BT80",
