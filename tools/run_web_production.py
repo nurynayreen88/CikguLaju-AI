@@ -446,6 +446,9 @@ if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_RPT_PROBE") == "1":
 if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_QA_PROBE") == "1":
     from web.kp2027_english_sjk_y1_compact import check_production as _english_sjk_probe
     _converter_probes.insert(0, ("english-sjk-real-qa", _english_sjk_probe))
+if os.environ.get("CIKGULAJU_KP2027_MATH_SJKC_Y1_QA_PROBE") == "1":
+    from web.kp2027_math_sjkc_y1 import check_production as _math_sjkc_probe
+    _converter_probes.insert(0, ("math-sjkc-real-qa", _math_sjkc_probe))
 if os.environ.get("CIKGULAJU_KP2027_MORAL_SJKC_Y1_QA_PROBE") == "1":
     from web.kp2027_moral_sjkc_y1 import check_production as _moral_sjkc_probe
     _converter_probes.insert(0, ("moral-sjkc-real-qa", _moral_sjkc_probe))
