@@ -1,0 +1,723 @@
+{
+  "schema": "kp2027-bm-sjk-fasih-rph-candidate-1",
+  "status": "DRAFT_NOT_RELEASEABLE",
+  "notes": "17 draf RPH original untuk 4 subtopik Bermain Sambil Belajar; ID sumber halaman, bukan nombor PdP rasmi. SP cadangan disemak dengan DK dan sumber buku yang tersedia. Tiada salinan bahan/ayat buku. Belum diluluskan akademik, diuji Word/PDF atau diterbitkan.",
+  "records": [
+    {
+      "record_id": "BM-SJK-FASIH-BT02",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Saya dan Keluarga",
+      "title": "Saya Bernyanyi",
+      "focus": "Mengecam dan menamakan bunyi persekitaran",
+      "skill": "mendengar",
+      "standard_code": "1.1.1",
+      "textbook_pages": [
+        2
+      ],
+      "activity_book_pages": [
+        1
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menamakan sekurang-kurangnya dua daripada tiga bunyi persekitaran melalui permainan bahasa dan lagu.",
+      "success_criteria": "2/3 bunyi dikenal, dinamakan dan dipadankan dengan gambar",
+      "induction": "Guru memperdengarkan bunyi hujan atau kenderaan tanpa menunjukkan gambar dan meminta murid meneka.",
+      "activities": [
+        {
+          "title": "Dengar bunyi",
+          "step": "Guru memperdengarkan bunyi hujan, angin dan motosikal melalui audio atau tiruan, murid menunjuk gambar BT hlm. 2."
+        },
+        {
+          "title": "Permainan padanan",
+          "step": "Murid menyanyi motif pendek ciptaan guru, kemudian bermain teka nama bunyi menggunakan tiga kad gambar."
+        },
+        {
+          "title": "Uji telinga",
+          "step": "Murid mendengar tiga bunyi secara rawak, memilih gambar dan menyatakan nama sumber bunyi."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengecam bunyi persekitaran; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 2; BA hlm. 1; Kad gambar dan rakaman bunyi",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Ulang dua bunyi dengan dua pilihan gambar; bantu sebut nama bunyi.",
+      "enrichment": "Kenal pasti satu bunyi tambahan daripada persekitaran.",
+      "reflection": "___ / ___ murid mencapai objektif (2/3 bunyi dikenal, dinamakan dan dipadankan dengan gambar). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 2 memaparkan tiga bunyi; ambang disesuaikan kepada 2/3."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT03",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Saya dan Keluarga",
+      "title": "Ajuk Bersama",
+      "focus": "Mengajuk bunyi persekitaran",
+      "skill": "bertutur",
+      "standard_code": "2.1.1",
+      "textbook_pages": [
+        3
+      ],
+      "activity_book_pages": [
+        2
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengajuk sekurang-kurangnya empat daripada lima bunyi berdasarkan gambar melalui lagu ringkas dan permainan bahasa.",
+      "success_criteria": "4/5 ajukan bunyi sepadan dengan gambar",
+      "induction": "Guru menghasilkan satu bunyi kenderaan dan murid meniru secara santai.",
+      "activities": [
+        {
+          "title": "Ajuk bersama",
+          "step": "Guru menggunakan lima gambar pilihan daripada susunan kereta api BT hlm. 3, termasuk haiwan dan bunyi buatan; murid meniru."
+        },
+        {
+          "title": "Giliran kumpulan",
+          "step": "Murid bermain kereta api bunyi: setiap kad gambar disusuli ajukan bunyi dalam rentak lagu pendek."
+        },
+        {
+          "title": "Ajukan bunyi",
+          "step": "Murid mengajuk lima bunyi secara bergilir berdasarkan kad gambar rawak."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengajuk bunyi persekitaran; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 3; BA hlm. 2; Kad bunyi bergambar",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Tiru guru satu bunyi pada satu masa.",
+      "enrichment": "Ajuk urutan dua bunyi.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 ajukan bunyi sepadan dengan gambar). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 3 menyediakan tujuh gambar bunyi; pilih lima secara eksplisit."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT04",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Saya dan Keluarga",
+      "title": "Saya Kenal",
+      "focus": "Mengenal dan membaca simbol serta abjad",
+      "skill": "membaca",
+      "standard_code": "3.1.1",
+      "textbook_pages": [
+        4
+      ],
+      "activity_book_pages": [
+        3
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti sekurang-kurangnya tiga daripada empat item simbol atau abjad melalui lagu dan permainan padanan, termasuk menyebut kedua-dua abjad L dan P dengan betul.",
+      "success_criteria": "3/4 simbol atau abjad dikenal tepat, termasuk abjad L dan P",
+      "induction": "Guru menunjukkan tanda atau huruf yang biasa dilihat murid pada papan tanda atau label.",
+      "activities": [
+        {
+          "title": "Jejak simbol",
+          "step": "Guru memperkenalkan dua simbol dan abjad L serta P pada BT hlm. 4 sambil membimbing aktiviti lagu."
+        },
+        {
+          "title": "Padan kad",
+          "step": "Murid bermain padankan kad simbol dengan abjad dan makna, kemudian membaca abjad mengikut giliran."
+        },
+        {
+          "title": "Baca kad",
+          "step": "Murid mengenal empat kad rawak; dua kad abjad mesti disebut dengan tepat."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengenal simbol dan abjad; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 4; BA hlm. 3; Kad simbol, kad abjad",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Padan satu simbol dengan abjad menggunakan bimbingan.",
+      "enrichment": "Kenal dua simbol lain di sekolah.",
+      "reflection": "___ / ___ murid mencapai objektif (3/4 simbol atau abjad dikenal tepat, termasuk abjad L dan P). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 4 memaparkan dua tanda dan dua abjad; konteks tandas awam."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT05",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Saya dan Keluarga",
+      "title": "Ikut Corak",
+      "focus": "Melakar corak asas",
+      "skill": "menulis",
+      "standard_code": "4.1.1",
+      "textbook_pages": [
+        5
+      ],
+      "activity_book_pages": [
+        4
+      ],
+      "objective": "Pada akhir PdP, murid dapat melakar sekurang-kurangnya tiga daripada empat corak asas mengikut bentuk dan arah yang ditunjukkan.",
+      "success_criteria": "3/4 corak dilakar dengan bentuk dan arah tepat",
+      "induction": "Murid menjejak garis lurus dan lengkung di udara menggunakan jari.",
+      "activities": [
+        {
+          "title": "Gerak tangan",
+          "step": "Guru memperagakan corak melengkung, zigzag, garis dan gelung pada BT hlm. 5 melalui gerakan tangan."
+        },
+        {
+          "title": "Lakar berpandu",
+          "step": "Murid melakar empat jenis corak berpandu titik pada kertas dan BA."
+        },
+        {
+          "title": "Corak kendiri",
+          "step": "Murid menghasilkan empat corak pilihan secara kendiri; semak bentuk dan arah."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus melakar corak asas; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 5; BA hlm. 4; Pensel, kertas corak",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Gunakan corak bertitik yang lebih besar.",
+      "enrichment": "Gabungkan dua corak menjadi rekaan ringkas.",
+      "reflection": "___ / ___ murid mencapai objektif (3/4 corak dilakar dengan bentuk dan arah tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 5 menyediakan 12 contoh corak; pilih empat jenis."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT06",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Tubuh Saya",
+      "title": "Teka Bunyi",
+      "focus": "Mengecam nama bunyi anggota badan",
+      "skill": "mendengar",
+      "standard_code": "1.1.1",
+      "textbook_pages": [
+        6
+      ],
+      "activity_book_pages": [
+        5
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menamakan sekurang-kurangnya dua daripada tiga bunyi anggota badan dalam lagu ringkas dan permainan bahasa.",
+      "success_criteria": "2/3 bunyi anggota badan dinamakan dan dipadankan tepat",
+      "induction": "Guru membuat bunyi tepukan dan mengajak murid meneka sumber bunyi.",
+      "activities": [
+        {
+          "title": "Dengar dan cari",
+          "step": "Guru memperdengarkan batuk, petikan jari dan hentakan kaki; murid menunjuk sumber pada BT hlm. 6."
+        },
+        {
+          "title": "Permainan teka bunyi",
+          "step": "Murid menyanyi motif ringkas yang diselangi tiga bunyi, kemudian bermain teka nama sumbernya."
+        },
+        {
+          "title": "Semakan individu",
+          "step": "Murid mendengar tiga bunyi tanpa melihat sumber, menyebut nama bunyi dan menunjuk gambar."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengecam bunyi anggota dan persekitaran; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 6; BA hlm. 5; Kad gambar, audio pendek",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Dengar satu bunyi berulang, pilih antara dua gambar dan namakannya.",
+      "enrichment": "Bezakan dua bunyi anggota badan mengikut kekuatan.",
+      "reflection": "___ / ___ murid mencapai objektif (2/3 bunyi anggota badan dinamakan dan dipadankan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 6 menyediakan tiga bunyi anggota badan."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT07",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Tubuh Saya",
+      "title": "Mulut Saya",
+      "focus": "Mengecam nama bunyi melalui lagu",
+      "skill": "mendengar",
+      "standard_code": "1.1.1",
+      "textbook_pages": [
+        7
+      ],
+      "activity_book_pages": [
+        6
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menamakan sekurang-kurangnya dua daripada tiga bunyi mulut melalui lagu dan permainan bahasa.",
+      "success_criteria": "2/3 bunyi mulut dikenal dan dinamakan dengan tepat",
+      "induction": "Guru memainkan atau menyanyikan melodi mudah tanpa menyalin lirik buku; murid mengetuk rentak.",
+      "activities": [
+        {
+          "title": "Dengar secara aktif",
+          "step": "Guru membimbing murid menyanyi berpandukan aktiviti BT hlm. 7 dan menumpukan bunyi mengunyah, minum dan ketawa."
+        },
+        {
+          "title": "Teka bersama",
+          "step": "Murid bermain padanan audio kepada gambar aktiviti mulut tanpa menyebut jawapan sebelum giliran."
+        },
+        {
+          "title": "Teka bunyi sendiri",
+          "step": "Murid mendengar tiga bunyi rawak dan menamakan kegiatan yang menghasilkan bunyi tersebut."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengecam bunyi melalui lagu; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 7; BA hlm. 6; Audio/nyanyian, kad gambar",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Dengar satu bunyi mulut dan pilih dua gambar.",
+      "enrichment": "Namakan satu lagi bunyi daripada mulut.",
+      "reflection": "___ / ___ murid mencapai objektif (2/3 bunyi mulut dikenal dan dinamakan dengan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 7 menunjukkan tiga bunyi dalam lagu."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT08",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Tubuh Saya",
+      "title": "Cicik, Dam",
+      "focus": "Mengajuk bunyi dalam lagu dan permainan bahasa",
+      "skill": "bertutur",
+      "standard_code": "2.1.1",
+      "textbook_pages": [
+        8
+      ],
+      "activity_book_pages": [
+        7
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengajuk kedua-dua bunyi cicak dan mercun berdasarkan bahan melalui lagu serta permainan bahasa.",
+      "success_criteria": "2/2 bunyi diajuk dengan sepadan",
+      "induction": "Guru membuat satu bunyi ringkas dan meminta murid memberi respons secara ajukan.",
+      "activities": [
+        {
+          "title": "Dengar dan tiru",
+          "step": "Guru memodelkan dua bunyi berpandukan BT hlm. 8 menggunakan suara sahaja; murid meniru."
+        },
+        {
+          "title": "Giliran bunyi",
+          "step": "Murid menyanyi mengikut melodi bahan dan bermain teka kad cicak atau mercun dengan suara."
+        },
+        {
+          "title": "Persembahan kecil",
+          "step": "Murid mengajuk dua bunyi daripada kad pilihan secara individu; guru menilai padanan bunyi."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengajuk bunyi dalam permainan bahasa; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 8; BA hlm. 7; Kad bunyi, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Guru mengajuk satu bunyi dahulu, murid meniru secara perlahan.",
+      "enrichment": "Bina rentak dua bunyi menggunakan suara.",
+      "reflection": "___ / ___ murid mencapai objektif (2/2 bunyi diajuk dengan sepadan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 8 mengandungi dua bunyi; tiada penggunaan mercun sebenar."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT09",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Tubuh Saya",
+      "title": "Gigi Saya",
+      "focus": "Mengenal abjad melalui permainan bahasa",
+      "skill": "membaca",
+      "standard_code": "3.1.1",
+      "textbook_pages": [
+        9
+      ],
+      "activity_book_pages": [
+        8,
+        9
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengenal dan membaca sekurang-kurangnya tiga daripada empat abjad pada bahan bergambar melalui lagu dan permainan bahasa.",
+      "success_criteria": "3/4 abjad r, b, k, p dikenal dan disebut dengan betul",
+      "induction": "Guru menunjukkan satu kad huruf besar dan kecil serta mengajak murid menyebutnya.",
+      "activities": [
+        {
+          "title": "Penerokaan huruf",
+          "step": "Guru memimpin murid mencari empat abjad pada laluan gambar penjagaan gigi BT hlm. 9 sambil menyebut nama huruf."
+        },
+        {
+          "title": "Baca dan padan",
+          "step": "Murid menyanyi motif huruf ringkas, bermain padanan abjad dengan gambar/label yang sesuai."
+        },
+        {
+          "title": "Baca rawak",
+          "step": "Murid mengenal dan menyebut empat kad abjad dalam urutan rawak."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengenal abjad melalui gambar; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 9; BA hlm. 8, 9; Kad abjad, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Padankan huruf dengan bentuk yang sama dan sebut bersama guru.",
+      "enrichment": "Temukan huruf sasaran dalam perkataan lain.",
+      "reflection": "___ / ___ murid mencapai objektif (3/4 abjad r, b, k, p dikenal dan disebut dengan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 9 menunjukkan r, b, k dan p."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT10",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Tubuh Saya",
+      "title": "Rambut Kami",
+      "focus": "Melakar corak rambut",
+      "skill": "menulis",
+      "standard_code": "4.1.1",
+      "textbook_pages": [
+        10
+      ],
+      "activity_book_pages": [
+        10
+      ],
+      "objective": "Pada akhir PdP, murid dapat melakar sekurang-kurangnya dua daripada tiga corak rambut berdasarkan contoh dengan bentuk dan arah sesuai.",
+      "success_criteria": "2/3 corak rambut dilakar mengikut bentuk dan arah",
+      "induction": "Guru menunjukkan tiga corak rambut dan meminta murid mengenal perbezaan bentuk.",
+      "activities": [
+        {
+          "title": "Tunjuk arah",
+          "step": "Guru menunjuk tiga corak rambut pada BT hlm. 10: kerinting, lurus dan beralun."
+        },
+        {
+          "title": "Lakar berpandu",
+          "step": "Murid menjejak corak pada kad berpalang titik dan melakar setiap jenis pada BA."
+        },
+        {
+          "title": "Corak pilihan",
+          "step": "Murid melakar tiga corak rambut tanpa garis panduan penuh; guru menyemak jenis dan arah."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus melakar corak lengkung; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 10; BA hlm. 10; Pensel, kertas corak",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Jejak corak lurus, beralun dan kerinting pada titik panduan.",
+      "enrichment": "Cipta corak rambut gabungan dua jenis.",
+      "reflection": "___ / ___ murid mencapai objektif (2/3 corak rambut dilakar mengikut bentuk dan arah). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 10 memaparkan tiga corak termasuk garis lurus."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT11",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Sekolah Saya",
+      "title": "Kelas Saya",
+      "focus": "Mengecam dan menamakan bunyi kelas",
+      "skill": "mendengar",
+      "standard_code": "1.1.1",
+      "textbook_pages": [
+        11
+      ],
+      "activity_book_pages": [
+        11
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengecam dan menamakan sekurang-kurangnya empat daripada lima bunyi kelas melalui lagu dan permainan bahasa.",
+      "success_criteria": "4/5 bunyi kelas dikenal, dinamakan dan dipadankan tepat",
+      "induction": "Guru meminta murid diam seketika dan menyatakan bunyi yang didengar di kelas.",
+      "activities": [
+        {
+          "title": "Dengar persekitaran",
+          "step": "Guru memperdengarkan lima bunyi kelas berpandukan situasi BT hlm. 11; murid menunjuk gambar."
+        },
+        {
+          "title": "Teka bunyi sekolah",
+          "step": "Murid menyanyi motif bunyi ciptaan guru dan bermain padan kad bunyi dengan sumber."
+        },
+        {
+          "title": "Uji kefahaman",
+          "step": "Murid mendengar lima rakaman/tiruan rawak lalu menamakan sumber dan memilih gambar."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengecam bunyi di sekolah; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 11; BA hlm. 11; Kad gambar, audio pendek",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Ulang bunyi sambil menunjuk gambar sumber.",
+      "enrichment": "Bezakan dua bunyi kelas yang hampir sama.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 bunyi kelas dikenal, dinamakan dan dipadankan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 11 menyediakan lima bunyi kelas."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT12",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Sekolah Saya",
+      "title": "Ajuk Pantas",
+      "focus": "Mengajuk bunyi kantin",
+      "skill": "bertutur",
+      "standard_code": "2.1.1",
+      "textbook_pages": [
+        12
+      ],
+      "activity_book_pages": [
+        12
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengajuk sekurang-kurangnya tiga daripada empat bunyi kantin melalui lagu dan permainan bahasa.",
+      "success_criteria": "3/4 bunyi kantin diajuk sepadan",
+      "induction": "Guru menunjukkan gambar kantin dan meminta murid meneka sumber bunyi yang mungkin didengar.",
+      "activities": [
+        {
+          "title": "Contoh ajukan",
+          "step": "Guru memodelkan bunyi ketawa, syiling, alatan memasak dan susunan pinggan melalui suara atau audio BT hlm. 12."
+        },
+        {
+          "title": "Main peranan",
+          "step": "Murid bermain giliran kantin: pilih kad dan ajuk bunyi dalam rentak lagu pendek tanpa menggunakan alatan berbahaya."
+        },
+        {
+          "title": "Kad kejutan",
+          "step": "Murid mengajuk empat bunyi berdasarkan kad rawak."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengajuk bunyi melalui gambar; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 12; BA hlm. 12; Kad gambar, kad gambar kantin",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Dengar satu model bunyi kantin dan tiru bersama guru.",
+      "enrichment": "Susun dua bunyi kantin dalam rentak pendek.",
+      "reflection": "___ / ___ murid mencapai objektif (3/4 bunyi kantin diajuk sepadan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 12 ialah kantin, bukan kelas; empat bunyi."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT13",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Sekolah Saya",
+      "title": "Seronoknya",
+      "focus": "Mengenal dan membaca abjad vokal",
+      "skill": "membaca",
+      "standard_code": "3.1.1",
+      "textbook_pages": [
+        13
+      ],
+      "activity_book_pages": [
+        13
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengenal dan membaca sekurang-kurangnya empat daripada lima abjad vokal melalui lagu dan permainan bahasa.",
+      "success_criteria": "4/5 abjad vokal dikenal serta disebut dengan tepat",
+      "induction": "Guru memperlihatkan beberapa kad huruf dan mengajak murid mencari huruf nama sendiri.",
+      "activities": [
+        {
+          "title": "Kenal abjad",
+          "step": "Guru membimbing murid mencari abjad vokal pada gambar taman dalam BT hlm. 13."
+        },
+        {
+          "title": "Permainan huruf",
+          "step": "Murid menyanyi aktiviti lagu buku dan bermain laluan kad vokal menggunakan lima kad a, e, i, o, u."
+        },
+        {
+          "title": "Bacaan individu",
+          "step": "Murid mengenal dan membaca lima kad vokal dalam urutan rawak."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mengenal abjad melalui permainan; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 13; BA hlm. 13; Kad abjad, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Kurangkan bilangan huruf dan guna saiz besar.",
+      "enrichment": "Cari huruf awal bagi tiga perkataan mudah.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 abjad vokal dikenal serta disebut dengan tepat). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 13 memaparkan lima abjad vokal, dua contoh e."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT14",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Sekolah Saya",
+      "title": "Tandas Bersih",
+      "focus": "Membentuk dan menekap abjad besar",
+      "skill": "menulis",
+      "standard_code": "4.1.2",
+      "textbook_pages": [
+        14
+      ],
+      "activity_book_pages": [
+        14,
+        15
+      ],
+      "objective": "Pada akhir PdP, murid dapat membentuk dan menekap sekurang-kurangnya empat daripada lima abjad besar mengikut bentuk dan arah strok yang betul.",
+      "success_criteria": "4/5 abjad besar dibentuk serta ditekap dengan bentuk dan arah betul",
+      "induction": "Guru menunjukkan posisi tangan yang selesa ketika menulis.",
+      "activities": [
+        {
+          "title": "Tunjuk bentuk",
+          "step": "Guru menunjukkan titik mula dan arah strok lima abjad besar pilihan pada BT hlm. 14."
+        },
+        {
+          "title": "Tekap abjad",
+          "step": "Murid membentuk abjad dengan jari dan menekap lima huruf berpandu titik pada BA."
+        },
+        {
+          "title": "Tulis semula",
+          "step": "Murid membentuk semula lima abjad pada kertas; guru menyemak tekapan dan pembentukan bagi setiap huruf."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus membentuk dan menekap abjad; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 14; BA hlm. 14, 15; Kad abjad, pensel, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Tekap abjad besar satu demi satu mengikut titik mula.",
+      "enrichment": "Bentuk abjad besar tambahan mengikut arah strok.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 abjad besar dibentuk serta ditekap dengan bentuk dan arah betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 14: huruf besar dan arah strok."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT15",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Rakan Saya",
+      "title": "Kawan Sebelah",
+      "focus": "Mengecam bunyi suku kata",
+      "skill": "mendengar",
+      "standard_code": "1.1.2",
+      "textbook_pages": [
+        15
+      ],
+      "activity_book_pages": [
+        16
+      ],
+      "objective": "Pada akhir PdP, murid dapat mengecam sekurang-kurangnya empat daripada lima bunyi suku kata daripada label kawan dan nama melalui lagu serta permainan bahasa.",
+      "success_criteria": "4/5 bunyi suku kata dipilih tepat selepas didengar",
+      "induction": "Guru menyebut nama murid dan memecahkan satu nama kepada suku kata secara perlahan.",
+      "activities": [
+        {
+          "title": "Dengar suku kata",
+          "step": "Guru membunyikan suku kata pilihan daripada label BT hlm. 15 dalam rentak pendek; murid memilih kad."
+        },
+        {
+          "title": "Permainan dengar",
+          "step": "Murid bermain padanan suku kata melalui sebutan berirama; rakan mengangkat kad yang didengar."
+        },
+        {
+          "title": "Semakan kendiri",
+          "step": "Murid mendengar lima bunyi suku kata rawak tanpa melihat kad guru, kemudian memilih kad yang tepat."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus mendengar dan mengecam suku kata; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 15; BA hlm. 16; Kad suku kata, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Dua pilihan kad dengan sebutan perlahan.",
+      "enrichment": "Bezakan suku kata yang mempunyai bunyi awal sama.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 bunyi suku kata dipilih tepat selepas didengar). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 15 menunjukkan nama dan kata berkaitan rakan."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT16",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Rakan Saya",
+      "title": "Bantu Dani",
+      "focus": "Menyebut abjad dan membunyikan suku kata",
+      "skill": "bertutur",
+      "standard_code": "2.1.2",
+      "textbook_pages": [
+        16
+      ],
+      "activity_book_pages": [
+        17
+      ],
+      "objective": "Pada akhir PdP, murid dapat menyebut sekurang-kurangnya dua daripada tiga abjad sasaran serta empat daripada lima suku kata dengan tepat melalui lagu dan permainan bahasa.",
+      "success_criteria": "2/3 abjad disebut dan 4/5 suku kata dibunyikan dengan betul",
+      "induction": "Guru menyebut suku kata mudah dan murid mengikuti rentak tepukan.",
+      "activities": [
+        {
+          "title": "Sebut bersama",
+          "step": "Guru menunjuk abjad t, p, k dan suku kata pada gambar BT hlm. 16, memodelkan bunyi dalam lagu."
+        },
+        {
+          "title": "Giliran sebut",
+          "step": "Murid bermain cari kad abjad dan suku kata sambil menyebut dalam rentak lagu."
+        },
+        {
+          "title": "Bacaan lisan",
+          "step": "Murid menyebut tiga abjad dan lima suku kata pilihan secara rawak; guru merekod kedua-dua kriteria."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus menyebut suku kata; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 16; BA hlm. 17; Kad suku kata, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Sebut satu abjad dan satu suku kata bersama guru secara perlahan.",
+      "enrichment": "Gabungkan dua suku kata menjadi perkataan.",
+      "reflection": "___ / ___ murid mencapai objektif (2/3 abjad disebut dan 4/5 suku kata dibunyikan dengan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 16 menyediakan abjad t, p, k dan suku kata berkaitan taman."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT17",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Rakan Saya",
+      "title": "Kawan Sekelas Dani",
+      "focus": "Membaca suku kata melalui lagu dan permainan bahasa",
+      "skill": "membaca",
+      "standard_code": "3.1.2",
+      "textbook_pages": [
+        17
+      ],
+      "activity_book_pages": [
+        18
+      ],
+      "objective": "Pada akhir PdP, murid dapat membaca keempat-empat suku kata sasaran dalam lagu dan permainan bahasa dengan sebutan betul.",
+      "success_criteria": "4/4 suku kata ba, ca, bu, ku dibaca dengan betul",
+      "induction": "Guru menunjukkan gambar kawan dan meminta murid menyebut perkataan mudah.",
+      "activities": [
+        {
+          "title": "Baca berpandu",
+          "step": "Guru membimbing bacaan suku kata pada lagu BT hlm. 17 dan murid mengikuti rentak."
+        },
+        {
+          "title": "Padan dan baca",
+          "step": "Murid bermain padan kad suku kata dengan rakan dan membaca gabungan dua suku kata."
+        },
+        {
+          "title": "Bacaan individu",
+          "step": "Murid membaca empat kad sasaran secara individu dalam urutan rawak."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus membaca suku kata dan perkataan; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 17; BA hlm. 18; Kad suku kata, kad gambar, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Baca dua kad suku kata pilihan dengan isyarat guru.",
+      "enrichment": "Gabung dua suku kata menjadi perkataan.",
+      "reflection": "___ / ___ murid mencapai objektif (4/4 suku kata ba, ca, bu, ku dibaca dengan betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 17 memaparkan empat suku kata sasaran."
+    },
+    {
+      "record_id": "BM-SJK-FASIH-BT18",
+      "status": "DRAF_SEMAKAN_AKADEMIK",
+      "theme": "Bermain Sambil Belajar",
+      "subtopic": "Rakan Saya",
+      "title": "Mari ke Taman",
+      "focus": "Membentuk dan menekap abjad kecil",
+      "skill": "menulis",
+      "standard_code": "4.1.2",
+      "textbook_pages": [
+        18
+      ],
+      "activity_book_pages": [
+        19
+      ],
+      "objective": "Pada akhir PdP, murid dapat membentuk dan menekap sekurang-kurangnya empat daripada lima abjad kecil mengikut bentuk dan arah yang betul.",
+      "success_criteria": "4/5 abjad kecil dibentuk serta ditekap dengan bentuk dan arah betul",
+      "induction": "Guru meminta murid melakar bentuk huruf menggunakan jari sebelum menulis.",
+      "activities": [
+        {
+          "title": "Peragaan bentuk",
+          "step": "Guru memperagakan lima abjad kecil pilihan daripada BT hlm. 18, dengan titik mula dan arah strok."
+        },
+        {
+          "title": "Tekap dan bentuk",
+          "step": "Murid menekap lima abjad berpandu titik pada BA selepas membentuk gerakan dengan jari."
+        },
+        {
+          "title": "Penulisan kendiri",
+          "step": "Murid membentuk semula lima abjad pada kertas; guru menyemak tekapan dan bentuk bagi setiap huruf."
+        }
+      ],
+      "closure": "Murid menyatakan atau menunjukkan satu perkara daripada fokus membentuk dan menekap abjad; guru mengukuhkan pembelajaran dan merekod keperluan bimbingan.",
+      "bbm": "BT hlm. 18; BA hlm. 19; Pensel, kad huruf, BA",
+      "emk": "Bahasa; nilai murni",
+      "pak21": "Komunikasi dan kolaborasi",
+      "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
+      "remedial": "Tekap abjad kecil dengan titik mula yang ditandakan.",
+      "enrichment": "Bentuk abjad kecil tambahan secara kendiri.",
+      "reflection": "___ / ___ murid mencapai objektif (4/5 abjad kecil dibentuk serta ditekap dengan bentuk dan arah betul). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 18 memaparkan abjad kecil f, g, h, j, k, l, m, n."
+    }
+  ]
+}

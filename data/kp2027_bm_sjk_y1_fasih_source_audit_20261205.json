@@ -1,0 +1,2312 @@
+{
+  "schema_version": 1,
+  "status": "SOURCE_AUDIT_INCOMPLETE_NOT_RELEASEABLE",
+  "subject": "Bahasa Melayu SJK",
+  "year": 1,
+  "curriculum": "KP2027",
+  "book": "FASIH",
+  "publisher": "Dewan Bahasa dan Pustaka",
+  "edition": 2026,
+  "dk": {
+    "drive_id": "19eJeNYAx5osXc2rvNjeE_pihg9euJS0S",
+    "sha256": "2d70e9fcbf84bc13d9f544eee0cee072e585eb82d9c02b916e519537c5b53efe",
+    "printed_sp_pages": [
+      22,
+      23,
+      24,
+      30,
+      31,
+      32,
+      38,
+      39,
+      44
+    ],
+    "sp_by_skill": {
+      "mendengar": [
+        "1.1.1",
+        "1.1.2",
+        "1.1.3",
+        "1.2.1",
+        "1.2.2",
+        "1.2.3",
+        "1.2.4"
+      ],
+      "bertutur": [
+        "2.1.1",
+        "2.1.2",
+        "2.1.3",
+        "2.2.1",
+        "2.2.2",
+        "2.3.1",
+        "2.3.2",
+        "2.3.3"
+      ],
+      "membaca": [
+        "3.1.1",
+        "3.1.2",
+        "3.1.3",
+        "3.2.1",
+        "3.2.2",
+        "3.2.3"
+      ],
+      "menulis": [
+        "4.1.1",
+        "4.1.2",
+        "4.1.3",
+        "4.2.1",
+        "4.2.2"
+      ]
+    }
+  },
+  "textbook": {
+    "drive_id": "1rgZIqFeiXb6ygQOwIASg4vUNfTUP56-Q",
+    "sha256": "3d0f501d08b43d23ed83a5c69826dfc19325fe09235329ce0243a3cb00d0d64c",
+    "pdf_pages": 45,
+    "printed_expected": 82,
+    "printed_present": 78,
+    "missing_printed": [
+      28,
+      29,
+      66,
+      67
+    ],
+    "excluded_pdf_ad": [
+      21
+    ]
+  },
+  "activity_book": {
+    "drive_id": "1jx2Dpkdwg26FlWZpYfynAc4dIUhm8CeR",
+    "sha256": "ac8718afc387eb7dabd5f461c8fd8901f2138294592fd3dbefe705e3133a9e28",
+    "pdf_pages": 43,
+    "printed_expected": 76,
+    "printed_present": 76,
+    "missing_printed": [],
+    "excluded_pdf_ad": [
+      19
+    ]
+  },
+  "chapters": [
+    {
+      "theme": "Bermain Sambil Belajar",
+      "title": "Saya dan Keluarga",
+      "bt_printed": [
+        2,
+        5
+      ],
+      "ba_printed": [
+        1,
+        4
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Bermain Sambil Belajar",
+      "title": "Tubuh Saya",
+      "bt_printed": [
+        6,
+        10
+      ],
+      "ba_printed": [
+        5,
+        10
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Bermain Sambil Belajar",
+      "title": "Sekolah Saya",
+      "bt_printed": [
+        11,
+        14
+      ],
+      "ba_printed": [
+        11,
+        15
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Bermain Sambil Belajar",
+      "title": "Rakan Saya",
+      "bt_printed": [
+        15,
+        18
+      ],
+      "ba_printed": [
+        16,
+        19
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Sayangi Keluarga",
+      "title": "Keluarga Ceria",
+      "bt_printed": [
+        20,
+        23
+      ],
+      "ba_printed": [
+        20,
+        23
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Sayangi Keluarga",
+      "title": "Kami Gembira",
+      "bt_printed": [
+        24,
+        28
+      ],
+      "ba_printed": [
+        24,
+        27
+      ],
+      "missing_bt": [
+        28
+      ]
+    },
+    {
+      "theme": "Hidup Selesa",
+      "title": "Suka Berkawan",
+      "bt_printed": [
+        30,
+        33
+      ],
+      "ba_printed": [
+        28,
+        32
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Hidup Selesa",
+      "title": "Sentiasa Bersama",
+      "bt_printed": [
+        34,
+        38
+      ],
+      "ba_printed": [
+        33,
+        37
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Bersih dan Sihat",
+      "title": "Sayangi Diri",
+      "bt_printed": [
+        40,
+        45
+      ],
+      "ba_printed": [
+        38,
+        42
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Bersih dan Sihat",
+      "title": "Saya Bersih",
+      "bt_printed": [
+        46,
+        50
+      ],
+      "ba_printed": [
+        43,
+        47
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Kami Selamat",
+      "title": "Selamat Sentiasa",
+      "bt_printed": [
+        52,
+        56
+      ],
+      "ba_printed": [
+        48,
+        52
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Kami Selamat",
+      "title": "Berjaga-jaga",
+      "bt_printed": [
+        57,
+        60
+      ],
+      "ba_printed": [
+        53,
+        57
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Hidup Harmoni",
+      "title": "Sehati Sejiwa",
+      "bt_printed": [
+        62,
+        66
+      ],
+      "ba_printed": [
+        58,
+        61
+      ],
+      "missing_bt": [
+        66
+      ]
+    },
+    {
+      "theme": "Hidup Harmoni",
+      "title": "Berbeza tetapi Mesra",
+      "bt_printed": [
+        67,
+        70
+      ],
+      "ba_printed": [
+        62,
+        65
+      ],
+      "missing_bt": [
+        67
+      ]
+    },
+    {
+      "theme": "Budaya Kita",
+      "title": "Indah Budaya",
+      "bt_printed": [
+        72,
+        76
+      ],
+      "ba_printed": [
+        66,
+        70
+      ],
+      "missing_bt": []
+    },
+    {
+      "theme": "Budaya Kita",
+      "title": "Warisan Kita",
+      "bt_printed": [
+        77,
+        81
+      ],
+      "ba_printed": [
+        71,
+        75
+      ],
+      "missing_bt": []
+    }
+  ],
+  "textbook_pages": [
+    {
+      "printed": 1,
+      "pdf": 5,
+      "title": "Bermain Sambil Belajar",
+      "classification": "divider",
+      "chapter": null
+    },
+    {
+      "printed": 2,
+      "pdf": 6,
+      "title": "Saya Bernyanyi",
+      "classification": "mendengar",
+      "chapter": "Saya dan Keluarga"
+    },
+    {
+      "printed": 3,
+      "pdf": 6,
+      "title": "Ajuk Bersama",
+      "classification": "bertutur",
+      "chapter": "Saya dan Keluarga"
+    },
+    {
+      "printed": 4,
+      "pdf": 7,
+      "title": "Saya Kenal",
+      "classification": "membaca",
+      "chapter": "Saya dan Keluarga"
+    },
+    {
+      "printed": 5,
+      "pdf": 7,
+      "title": "Ikut Corak",
+      "classification": "menulis",
+      "chapter": "Saya dan Keluarga"
+    },
+    {
+      "printed": 6,
+      "pdf": 8,
+      "title": "Teka Bunyi",
+      "classification": "mendengar",
+      "chapter": "Tubuh Saya"
+    },
+    {
+      "printed": 7,
+      "pdf": 8,
+      "title": "Mulut Saya",
+      "classification": "mendengar",
+      "chapter": "Tubuh Saya"
+    },
+    {
+      "printed": 8,
+      "pdf": 9,
+      "title": "Cicik, Dam",
+      "classification": "bertutur",
+      "chapter": "Tubuh Saya"
+    },
+    {
+      "printed": 9,
+      "pdf": 9,
+      "title": "Gigi Saya",
+      "classification": "membaca",
+      "chapter": "Tubuh Saya"
+    },
+    {
+      "printed": 10,
+      "pdf": 10,
+      "title": "Rambut Kami",
+      "classification": "menulis",
+      "chapter": "Tubuh Saya"
+    },
+    {
+      "printed": 11,
+      "pdf": 10,
+      "title": "Kelas Saya",
+      "classification": "mendengar",
+      "chapter": "Sekolah Saya"
+    },
+    {
+      "printed": 12,
+      "pdf": 11,
+      "title": "Ajuk Pantas",
+      "classification": "bertutur",
+      "chapter": "Sekolah Saya"
+    },
+    {
+      "printed": 13,
+      "pdf": 11,
+      "title": "Seronoknya",
+      "classification": "membaca",
+      "chapter": "Sekolah Saya"
+    },
+    {
+      "printed": 14,
+      "pdf": 12,
+      "title": "Tandas Bersih",
+      "classification": "menulis",
+      "chapter": "Sekolah Saya"
+    },
+    {
+      "printed": 15,
+      "pdf": 12,
+      "title": "Kawan Sebelah",
+      "classification": "mendengar",
+      "chapter": "Rakan Saya"
+    },
+    {
+      "printed": 16,
+      "pdf": 13,
+      "title": "Bantu Dani",
+      "classification": "bertutur",
+      "chapter": "Rakan Saya"
+    },
+    {
+      "printed": 17,
+      "pdf": 13,
+      "title": "Kawan Sekelas Dani",
+      "classification": "membaca",
+      "chapter": "Rakan Saya"
+    },
+    {
+      "printed": 18,
+      "pdf": 14,
+      "title": "Mari ke Taman",
+      "classification": "menulis",
+      "chapter": "Rakan Saya"
+    },
+    {
+      "printed": 19,
+      "pdf": 14,
+      "title": "Sayangi Keluarga",
+      "classification": "divider",
+      "chapter": null
+    },
+    {
+      "printed": 20,
+      "pdf": 15,
+      "title": "Kasih Sayang",
+      "classification": "mendengar",
+      "chapter": "Keluarga Ceria"
+    },
+    {
+      "printed": 21,
+      "pdf": 15,
+      "title": "Belon Kishen",
+      "classification": "bertutur",
+      "chapter": "Keluarga Ceria"
+    },
+    {
+      "printed": 22,
+      "pdf": 16,
+      "title": "Jega Adik Saya",
+      "classification": "membaca",
+      "chapter": "Keluarga Ceria"
+    },
+    {
+      "printed": 23,
+      "pdf": 16,
+      "title": "Keluarga Mala",
+      "classification": "menulis",
+      "chapter": "Keluarga Ceria"
+    },
+    {
+      "printed": 24,
+      "pdf": 17,
+      "title": "Bantu Ibu",
+      "classification": "mendengar",
+      "chapter": "Kami Gembira"
+    },
+    {
+      "printed": 25,
+      "pdf": 17,
+      "title": "Bantu Ayah",
+      "classification": "bertutur",
+      "chapter": "Kami Gembira"
+    },
+    {
+      "printed": 26,
+      "pdf": 18,
+      "title": "Sayang Adik",
+      "classification": "membaca",
+      "chapter": "Kami Gembira"
+    },
+    {
+      "printed": 27,
+      "pdf": 18,
+      "title": "Gembira Hati",
+      "classification": "membaca",
+      "chapter": "Kami Gembira"
+    },
+    {
+      "printed": 28,
+      "pdf": null,
+      "title": null,
+      "classification": "missing",
+      "chapter": "Kami Gembira"
+    },
+    {
+      "printed": 29,
+      "pdf": null,
+      "title": "Hidup Selesa",
+      "classification": "missing_divider",
+      "chapter": null
+    },
+    {
+      "printed": 30,
+      "pdf": 19,
+      "title": "Kami Mesra",
+      "classification": "mendengar",
+      "chapter": "Suka Berkawan"
+    },
+    {
+      "printed": 31,
+      "pdf": 19,
+      "title": "Kawan Sejati",
+      "classification": "bertutur",
+      "chapter": "Suka Berkawan"
+    },
+    {
+      "printed": 32,
+      "pdf": 20,
+      "title": "Baiknya Kawan",
+      "classification": "membaca",
+      "chapter": "Suka Berkawan"
+    },
+    {
+      "printed": 33,
+      "pdf": 20,
+      "title": "Selesa Berkawan",
+      "classification": "menulis",
+      "chapter": "Suka Berkawan"
+    },
+    {
+      "printed": 34,
+      "pdf": 22,
+      "title": "Jiran Hebat",
+      "classification": "mendengar",
+      "chapter": "Sentiasa Bersama"
+    },
+    {
+      "printed": 35,
+      "pdf": 22,
+      "title": "Sudut Bacaan",
+      "classification": "bertutur",
+      "chapter": "Sentiasa Bersama"
+    },
+    {
+      "printed": 36,
+      "pdf": 23,
+      "title": "Terima Kasih",
+      "classification": "membaca",
+      "chapter": "Sentiasa Bersama"
+    },
+    {
+      "printed": 37,
+      "pdf": 23,
+      "title": "Terima Kasih",
+      "classification": "continuation",
+      "chapter": "Sentiasa Bersama"
+    },
+    {
+      "printed": 38,
+      "pdf": 24,
+      "title": "Aktiviti Kami",
+      "classification": "menulis",
+      "chapter": "Sentiasa Bersama"
+    },
+    {
+      "printed": 39,
+      "pdf": 24,
+      "title": "Bersih dan Sihat",
+      "classification": "divider",
+      "chapter": null
+    },
+    {
+      "printed": 40,
+      "pdf": 25,
+      "title": "Wah, Sedapnya!",
+      "classification": "mendengar",
+      "chapter": "Sayangi Diri"
+    },
+    {
+      "printed": 41,
+      "pdf": 25,
+      "title": "Lalita Sihat",
+      "classification": "bertutur",
+      "chapter": "Sayangi Diri"
+    },
+    {
+      "printed": 42,
+      "pdf": 26,
+      "title": "Amalan Baik Su Ying",
+      "classification": "membaca",
+      "chapter": "Sayangi Diri"
+    },
+    {
+      "printed": 43,
+      "pdf": 26,
+      "title": "Amalan Baik Su Ying",
+      "classification": "continuation",
+      "chapter": "Sayangi Diri"
+    },
+    {
+      "printed": 44,
+      "pdf": 27,
+      "title": "Selesa Sentiasa",
+      "classification": "menulis",
+      "chapter": "Sayangi Diri"
+    },
+    {
+      "printed": 45,
+      "pdf": 27,
+      "title": "Pilih Buah Segar",
+      "classification": "menulis",
+      "chapter": "Sayangi Diri"
+    },
+    {
+      "printed": 46,
+      "pdf": 28,
+      "title": "Selesa dan Kemas",
+      "classification": "mendengar",
+      "chapter": "Saya Bersih"
+    },
+    {
+      "printed": 47,
+      "pdf": 28,
+      "title": "Bersihkan Diri",
+      "classification": "bertutur",
+      "chapter": "Saya Bersih"
+    },
+    {
+      "printed": 48,
+      "pdf": 29,
+      "title": "Bersihkan Diri",
+      "classification": "support_flashlight",
+      "chapter": "Saya Bersih"
+    },
+    {
+      "printed": 49,
+      "pdf": 29,
+      "title": "Stoking Delisha",
+      "classification": "membaca",
+      "chapter": "Saya Bersih"
+    },
+    {
+      "printed": 50,
+      "pdf": 30,
+      "title": "Kantin Bersih",
+      "classification": "menulis",
+      "chapter": "Saya Bersih"
+    },
+    {
+      "printed": 51,
+      "pdf": 30,
+      "title": "Kami Selamat",
+      "classification": "divider",
+      "chapter": null
+    },
+    {
+      "printed": 52,
+      "pdf": 31,
+      "title": "Ikut Arahan",
+      "classification": "mendengar",
+      "chapter": "Selamat Sentiasa"
+    },
+    {
+      "printed": 53,
+      "pdf": 31,
+      "title": "Lintasan Selamat",
+      "classification": "bertutur",
+      "chapter": "Selamat Sentiasa"
+    },
+    {
+      "printed": 54,
+      "pdf": 32,
+      "title": "Belang Kuning",
+      "classification": "support_flashlight",
+      "chapter": "Selamat Sentiasa"
+    },
+    {
+      "printed": 55,
+      "pdf": 32,
+      "title": "Berhati-hati",
+      "classification": "membaca",
+      "chapter": "Selamat Sentiasa"
+    },
+    {
+      "printed": 56,
+      "pdf": 33,
+      "title": "Waspada",
+      "classification": "menulis",
+      "chapter": "Selamat Sentiasa"
+    },
+    {
+      "printed": 57,
+      "pdf": 33,
+      "title": "Nasihat Ibu",
+      "classification": "mendengar",
+      "chapter": "Berjaga-jaga"
+    },
+    {
+      "printed": 58,
+      "pdf": 34,
+      "title": "Bahaya",
+      "classification": "bertutur",
+      "chapter": "Berjaga-jaga"
+    },
+    {
+      "printed": 59,
+      "pdf": 34,
+      "title": "Aduh, Sakitnya!",
+      "classification": "membaca",
+      "chapter": "Berjaga-jaga"
+    },
+    {
+      "printed": 60,
+      "pdf": 35,
+      "title": "Jangan Ganggu",
+      "classification": "menulis",
+      "chapter": "Berjaga-jaga"
+    },
+    {
+      "printed": 61,
+      "pdf": 35,
+      "title": "Hidup Harmoni",
+      "classification": "divider",
+      "chapter": null
+    },
+    {
+      "printed": 62,
+      "pdf": 36,
+      "title": "Satu Hati",
+      "classification": "mendengar",
+      "chapter": "Sehati Sejiwa"
+    },
+    {
+      "printed": 63,
+      "pdf": 36,
+      "title": "Satu Hati",
+      "classification": "continuation",
+      "chapter": "Sehati Sejiwa"
+    },
+    {
+      "printed": 64,
+      "pdf": 37,
+      "title": "Serasi Bersama",
+      "classification": "bertutur",
+      "chapter": "Sehati Sejiwa"
+    },
+    {
+      "printed": 65,
+      "pdf": 37,
+      "title": "Sayangi Rakan",
+      "classification": "membaca",
+      "chapter": "Sehati Sejiwa"
+    },
+    {
+      "printed": 66,
+      "pdf": null,
+      "title": null,
+      "classification": "missing",
+      "chapter": "Sehati Sejiwa"
+    },
+    {
+      "printed": 67,
+      "pdf": null,
+      "title": null,
+      "classification": "missing",
+      "chapter": "Berbeza tetapi Mesra"
+    },
+    {
+      "printed": 68,
+      "pdf": 38,
+      "title": "Satu Suara",
+      "classification": "bertutur",
+      "chapter": "Berbeza tetapi Mesra"
+    },
+    {
+      "printed": 69,
+      "pdf": 38,
+      "title": "Sepakat dan Mesra",
+      "classification": "membaca",
+      "chapter": "Berbeza tetapi Mesra"
+    },
+    {
+      "printed": 70,
+      "pdf": 39,
+      "title": "Saling Menghormati",
+      "classification": "menulis",
+      "chapter": "Berbeza tetapi Mesra"
+    },
+    {
+      "printed": 71,
+      "pdf": 39,
+      "title": "Budaya Kita",
+      "classification": "divider",
+      "chapter": null
+    },
+    {
+      "printed": 72,
+      "pdf": 40,
+      "title": "Bersedia Bersama",
+      "classification": "mendengar",
+      "chapter": "Indah Budaya"
+    },
+    {
+      "printed": 73,
+      "pdf": 40,
+      "title": "Cantiknya Pakaian",
+      "classification": "bertutur",
+      "chapter": "Indah Budaya"
+    },
+    {
+      "printed": 74,
+      "pdf": 41,
+      "title": "Berkongsi Makanan",
+      "classification": "bertutur",
+      "chapter": "Indah Budaya"
+    },
+    {
+      "printed": 75,
+      "pdf": 41,
+      "title": "Kabadi, Kabadi",
+      "classification": "membaca",
+      "chapter": "Indah Budaya"
+    },
+    {
+      "printed": 76,
+      "pdf": 42,
+      "title": "Tarian Singa",
+      "classification": "menulis",
+      "chapter": "Indah Budaya"
+    },
+    {
+      "printed": 77,
+      "pdf": 42,
+      "title": "Bungkau",
+      "classification": "mendengar",
+      "chapter": "Warisan Kita"
+    },
+    {
+      "printed": 78,
+      "pdf": 43,
+      "title": "Penyepit",
+      "classification": "bertutur",
+      "chapter": "Warisan Kita"
+    },
+    {
+      "printed": 79,
+      "pdf": 43,
+      "title": "Batik Sabah",
+      "classification": "bertutur",
+      "chapter": "Warisan Kita"
+    },
+    {
+      "printed": 80,
+      "pdf": 44,
+      "title": "Kaligrafi",
+      "classification": "membaca",
+      "chapter": "Warisan Kita"
+    },
+    {
+      "printed": 81,
+      "pdf": 44,
+      "title": "Kita Juara",
+      "classification": "menulis",
+      "chapter": "Warisan Kita"
+    },
+    {
+      "printed": 82,
+      "pdf": 45,
+      "title": "Penghargaan",
+      "classification": "credits",
+      "chapter": null
+    }
+  ],
+  "activity_book_pages": [
+    {
+      "printed": 1,
+      "pdf": 4,
+      "chapter": "Saya dan Keluarga",
+      "title": "Mari Bernyanyi",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 2,
+      "pdf": 5,
+      "chapter": "Saya dan Keluarga",
+      "title": "Ikuti Saya",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 3,
+      "pdf": 5,
+      "chapter": "Saya dan Keluarga",
+      "title": "Saya Cam",
+      "classification": "membaca"
+    },
+    {
+      "printed": 4,
+      "pdf": 6,
+      "chapter": "Saya dan Keluarga",
+      "title": "Cantiknya Corak",
+      "classification": "menulis"
+    },
+    {
+      "printed": 5,
+      "pdf": 6,
+      "chapter": "Tubuh Saya",
+      "title": "Telinga Saya",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 6,
+      "pdf": 7,
+      "chapter": "Tubuh Saya",
+      "title": "Tangan Saya",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 7,
+      "pdf": 7,
+      "chapter": "Tubuh Saya",
+      "title": "Kaki Saya",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 8,
+      "pdf": 8,
+      "chapter": "Tubuh Saya",
+      "title": "Lidah Saya",
+      "classification": "membaca"
+    },
+    {
+      "printed": 9,
+      "pdf": 8,
+      "chapter": "Tubuh Saya",
+      "title": "Lidah Saya",
+      "classification": "continuation"
+    },
+    {
+      "printed": 10,
+      "pdf": 9,
+      "chapter": "Tubuh Saya",
+      "title": "Hati Saya",
+      "classification": "menulis"
+    },
+    {
+      "printed": 11,
+      "pdf": 9,
+      "chapter": "Sekolah Saya",
+      "title": "Mari Teka",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 12,
+      "pdf": 10,
+      "chapter": "Sekolah Saya",
+      "title": "Mari Bermain",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 13,
+      "pdf": 10,
+      "chapter": "Sekolah Saya",
+      "title": "Wakaf",
+      "classification": "membaca"
+    },
+    {
+      "printed": 14,
+      "pdf": 11,
+      "chapter": "Sekolah Saya",
+      "title": "Sambung Titik",
+      "classification": "menulis"
+    },
+    {
+      "printed": 15,
+      "pdf": 11,
+      "chapter": "Sekolah Saya",
+      "title": "Sambung Titik",
+      "classification": "continuation"
+    },
+    {
+      "printed": 16,
+      "pdf": 12,
+      "chapter": "Rakan Saya",
+      "title": "Bilik Rawatan",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 17,
+      "pdf": 12,
+      "chapter": "Rakan Saya",
+      "title": "Bernyanyi Bersama",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 18,
+      "pdf": 13,
+      "chapter": "Rakan Saya",
+      "title": "Kawan Baik Arjun",
+      "classification": "membaca"
+    },
+    {
+      "printed": 19,
+      "pdf": 13,
+      "chapter": "Rakan Saya",
+      "title": "Belajar Bersama",
+      "classification": "menulis"
+    },
+    {
+      "printed": 20,
+      "pdf": 14,
+      "chapter": "Keluarga Ceria",
+      "title": "Mari Berkelah",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 21,
+      "pdf": 14,
+      "chapter": "Keluarga Ceria",
+      "title": "Keluarga Kishen",
+      "classification": "menulis"
+    },
+    {
+      "printed": 22,
+      "pdf": 15,
+      "chapter": "Keluarga Ceria",
+      "title": "Adik Saya Pandai",
+      "classification": "membaca"
+    },
+    {
+      "printed": 23,
+      "pdf": 15,
+      "chapter": "Keluarga Ceria",
+      "title": "Zahin Hebat",
+      "classification": "menulis"
+    },
+    {
+      "printed": 24,
+      "pdf": 16,
+      "chapter": "Kami Gembira",
+      "title": "Bersama dengan Ibu",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 25,
+      "pdf": 16,
+      "chapter": "Kami Gembira",
+      "title": "Sarapan Sedap",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 26,
+      "pdf": 17,
+      "chapter": "Kami Gembira",
+      "title": "Gembiranya",
+      "classification": "membaca"
+    },
+    {
+      "printed": 27,
+      "pdf": 17,
+      "chapter": "Kami Gembira",
+      "title": "Ringan Tulang",
+      "classification": "menulis"
+    },
+    {
+      "printed": 28,
+      "pdf": 18,
+      "chapter": "Suka Berkawan",
+      "title": "Kawan Baharu",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 29,
+      "pdf": 18,
+      "chapter": "Suka Berkawan",
+      "title": "Murninya Tugas",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 30,
+      "pdf": 20,
+      "chapter": "Suka Berkawan",
+      "title": "Gotong-royong",
+      "classification": "membaca"
+    },
+    {
+      "printed": 31,
+      "pdf": 20,
+      "chapter": "Suka Berkawan",
+      "title": "Sukan Sekolah",
+      "classification": "menulis"
+    },
+    {
+      "printed": 32,
+      "pdf": 21,
+      "chapter": "Suka Berkawan",
+      "title": "Murid Mesra",
+      "classification": "menulis"
+    },
+    {
+      "printed": 33,
+      "pdf": 21,
+      "chapter": "Sentiasa Bersama",
+      "title": "Tumpang Jiran",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 34,
+      "pdf": 22,
+      "chapter": "Sentiasa Bersama",
+      "title": "Bantu Guru",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 35,
+      "pdf": 22,
+      "chapter": "Sentiasa Bersama",
+      "title": "Baca Bersama",
+      "classification": "membaca"
+    },
+    {
+      "printed": 36,
+      "pdf": 23,
+      "chapter": "Sentiasa Bersama",
+      "title": "Tunjuk Ajar",
+      "classification": "menulis"
+    },
+    {
+      "printed": 37,
+      "pdf": 23,
+      "chapter": "Sentiasa Bersama",
+      "title": "Tunjuk Ajar",
+      "classification": "continuation"
+    },
+    {
+      "printed": 38,
+      "pdf": 24,
+      "chapter": "Sayangi Diri",
+      "title": "Saya Sopan",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 39,
+      "pdf": 24,
+      "chapter": "Sayangi Diri",
+      "title": "Berkebun Bersama",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 40,
+      "pdf": 25,
+      "chapter": "Sayangi Diri",
+      "title": "Hilang Dahaga",
+      "classification": "membaca"
+    },
+    {
+      "printed": 41,
+      "pdf": 25,
+      "chapter": "Sayangi Diri",
+      "title": "Rehat Bersama",
+      "classification": "menulis"
+    },
+    {
+      "printed": 42,
+      "pdf": 26,
+      "chapter": "Sayangi Diri",
+      "title": "Badan Sihat",
+      "classification": "menulis"
+    },
+    {
+      "printed": 43,
+      "pdf": 26,
+      "chapter": "Saya Bersih",
+      "title": "Bersihnya Tandas",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 44,
+      "pdf": 27,
+      "chapter": "Saya Bersih",
+      "title": "Jaga Kebersihan",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 45,
+      "pdf": 27,
+      "chapter": "Saya Bersih",
+      "title": "Jaga Kebersihan",
+      "classification": "continuation"
+    },
+    {
+      "printed": 46,
+      "pdf": 28,
+      "chapter": "Saya Bersih",
+      "title": "Rajinnya",
+      "classification": "membaca"
+    },
+    {
+      "printed": 47,
+      "pdf": 28,
+      "chapter": "Saya Bersih",
+      "title": "Kami Cergas",
+      "classification": "menulis"
+    },
+    {
+      "printed": 48,
+      "pdf": 29,
+      "chapter": "Selamat Sentiasa",
+      "title": "Berwaspada",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 49,
+      "pdf": 29,
+      "chapter": "Selamat Sentiasa",
+      "title": "Berwaspada",
+      "classification": "continuation"
+    },
+    {
+      "printed": 50,
+      "pdf": 30,
+      "chapter": "Selamat Sentiasa",
+      "title": "Sentiasa Beringat",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 51,
+      "pdf": 30,
+      "chapter": "Selamat Sentiasa",
+      "title": "Kasut Dani",
+      "classification": "membaca"
+    },
+    {
+      "printed": 52,
+      "pdf": 31,
+      "chapter": "Selamat Sentiasa",
+      "title": "Tandas Selamat",
+      "classification": "menulis"
+    },
+    {
+      "printed": 53,
+      "pdf": 31,
+      "chapter": "Berjaga-jaga",
+      "title": "Awas!",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 54,
+      "pdf": 32,
+      "chapter": "Berjaga-jaga",
+      "title": "Jangan Tertipu",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 55,
+      "pdf": 32,
+      "chapter": "Berjaga-jaga",
+      "title": "Lihat Dulu",
+      "classification": "membaca"
+    },
+    {
+      "printed": 56,
+      "pdf": 33,
+      "chapter": "Berjaga-jaga",
+      "title": "Rumah Selamat",
+      "classification": "menulis"
+    },
+    {
+      "printed": 57,
+      "pdf": 33,
+      "chapter": "Berjaga-jaga",
+      "title": "Rumah Selamat",
+      "classification": "continuation"
+    },
+    {
+      "printed": 58,
+      "pdf": 34,
+      "chapter": "Sehati Sejiwa",
+      "title": "Baik Hati",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 59,
+      "pdf": 34,
+      "chapter": "Sehati Sejiwa",
+      "title": "Belalang dan Kawan-kawan",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 60,
+      "pdf": 35,
+      "chapter": "Sehati Sejiwa",
+      "title": "Projek Tanam Sayur",
+      "classification": "membaca"
+    },
+    {
+      "printed": 61,
+      "pdf": 35,
+      "chapter": "Sehati Sejiwa",
+      "title": "Kita Bersatu",
+      "classification": "menulis"
+    },
+    {
+      "printed": 62,
+      "pdf": 36,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Sepakat Menolong",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 63,
+      "pdf": 36,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Baiknya Kawan",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 64,
+      "pdf": 37,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Berkawan Semua",
+      "classification": "membaca"
+    },
+    {
+      "printed": 65,
+      "pdf": 37,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Rakan Harmoni",
+      "classification": "menulis"
+    },
+    {
+      "printed": 66,
+      "pdf": 38,
+      "chapter": "Indah Budaya",
+      "title": "Cantiknya Hiasan",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 67,
+      "pdf": 38,
+      "chapter": "Indah Budaya",
+      "title": "Rumah Siapa?",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 68,
+      "pdf": 39,
+      "chapter": "Indah Budaya",
+      "title": "Hari Gawai",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 69,
+      "pdf": 39,
+      "chapter": "Indah Budaya",
+      "title": "Tating Lawi",
+      "classification": "membaca"
+    },
+    {
+      "printed": 70,
+      "pdf": 40,
+      "chapter": "Indah Budaya",
+      "title": "Kraf Tangan",
+      "classification": "menulis"
+    },
+    {
+      "printed": 71,
+      "pdf": 40,
+      "chapter": "Warisan Kita",
+      "title": "Tudung Saji",
+      "classification": "mendengar"
+    },
+    {
+      "printed": 72,
+      "pdf": 41,
+      "chapter": "Warisan Kita",
+      "title": "Adab Baik",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 73,
+      "pdf": 41,
+      "chapter": "Warisan Kita",
+      "title": "Toranam",
+      "classification": "bertutur"
+    },
+    {
+      "printed": 74,
+      "pdf": 42,
+      "chapter": "Warisan Kita",
+      "title": "Tarian Kipas",
+      "classification": "membaca"
+    },
+    {
+      "printed": 75,
+      "pdf": 42,
+      "chapter": "Warisan Kita",
+      "title": "Kolam",
+      "classification": "menulis"
+    },
+    {
+      "printed": 76,
+      "pdf": 43,
+      "chapter": null,
+      "title": "Penghargaan",
+      "classification": "credits"
+    }
+  ],
+  "notes": [
+    "Page numbers are printed numbers, not the PDF page indices; manually checked footer images. Titles/skill icons verified using rendered scan; no copyrighted lesson text or images copied.",
+    "Missing p29 is a theme divider known from TOC only. Do not infer missing activity titles or substitute SK. Activity book is complete by printed page sequence, but chapter range pairing is not proof of page-level equivalence.",
+    "DK has 26 unique SP: skill lists are not final lesson-level alignment. No official annual PdP total established. PPPBT not available; reconcile each lesson and official scheduling before release.",
+    "Existing 52 candidate PdP from PR #1282 are preliminary DK-only and must not be treated as textbook-based or ready.",
+    "BA titles and primary skill icons manually inspected; continuation pages explicitly identified. Candidate anchor codes and BA pairings are instructional proposals based on visible activity, not official PPPBT or approved RPH lessons.",
+    "BA 27, 61, 62 are not paired to an existing BT anchor because BT p28,66,67 are missing; do not infer the corresponding printed BT content."
+  ],
+  "lesson_anchor_candidates": [
+    {
+      "bt_page": 2,
+      "chapter": "Saya dan Keluarga",
+      "title": "Saya Bernyanyi",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.1",
+      "ba_pages": [
+        1
+      ],
+      "evidence": "Cam bunyi persekitaran daripada bahan bergambar.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 3,
+      "chapter": "Saya dan Keluarga",
+      "title": "Ajuk Bersama",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.1",
+      "ba_pages": [
+        2
+      ],
+      "evidence": "Ajuk bunyi pada gambar.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 4,
+      "chapter": "Saya dan Keluarga",
+      "title": "Saya Kenal",
+      "skill": "membaca",
+      "candidate_sp": "3.1.1",
+      "ba_pages": [
+        3
+      ],
+      "evidence": "Kenal simbol dan abjad.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 5,
+      "chapter": "Saya dan Keluarga",
+      "title": "Ikut Corak",
+      "skill": "menulis",
+      "candidate_sp": "4.1.1",
+      "ba_pages": [
+        4
+      ],
+      "evidence": "Lakar corak.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 6,
+      "chapter": "Tubuh Saya",
+      "title": "Teka Bunyi",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.1",
+      "ba_pages": [
+        5
+      ],
+      "evidence": "Cam bunyi dan tunjuk gambar.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 7,
+      "chapter": "Tubuh Saya",
+      "title": "Mulut Saya",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.1",
+      "ba_pages": [
+        6
+      ],
+      "evidence": "Teka bunyi dalam lagu.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 8,
+      "chapter": "Tubuh Saya",
+      "title": "Cicik, Dam",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.1",
+      "ba_pages": [
+        7
+      ],
+      "evidence": "Ajuk bunyi.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 9,
+      "chapter": "Tubuh Saya",
+      "title": "Gigi Saya",
+      "skill": "membaca",
+      "candidate_sp": "3.1.1",
+      "ba_pages": [
+        8,
+        9
+      ],
+      "evidence": "Kenal abjad.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 10,
+      "chapter": "Tubuh Saya",
+      "title": "Rambut Kami",
+      "skill": "menulis",
+      "candidate_sp": "4.1.1",
+      "ba_pages": [
+        10
+      ],
+      "evidence": "Lakar corak.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 11,
+      "chapter": "Sekolah Saya",
+      "title": "Kelas Saya",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.1",
+      "ba_pages": [
+        11
+      ],
+      "evidence": "Bunyi persekitaran kelas.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 12,
+      "chapter": "Sekolah Saya",
+      "title": "Ajuk Pantas",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.1",
+      "ba_pages": [
+        12
+      ],
+      "evidence": "Ajuk bunyi.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 13,
+      "chapter": "Sekolah Saya",
+      "title": "Seronoknya",
+      "skill": "membaca",
+      "candidate_sp": "3.1.1",
+      "ba_pages": [
+        13
+      ],
+      "evidence": "Cam abjad melalui permainan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 14,
+      "chapter": "Sekolah Saya",
+      "title": "Tandas Bersih",
+      "skill": "menulis",
+      "candidate_sp": "4.1.2",
+      "ba_pages": [
+        14,
+        15
+      ],
+      "evidence": "Bentuk dan tekap.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 15,
+      "chapter": "Rakan Saya",
+      "title": "Kawan Sebelah",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.2",
+      "ba_pages": [
+        16
+      ],
+      "evidence": "Dengar suku kata.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 16,
+      "chapter": "Rakan Saya",
+      "title": "Bantu Dani",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.2",
+      "ba_pages": [
+        17
+      ],
+      "evidence": "Sebut suku kata.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 17,
+      "chapter": "Rakan Saya",
+      "title": "Kawan Sekelas Dani",
+      "skill": "membaca",
+      "candidate_sp": "3.1.2",
+      "ba_pages": [
+        18
+      ],
+      "evidence": "Baca suku kata dan perkataan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 18,
+      "chapter": "Rakan Saya",
+      "title": "Mari ke Taman",
+      "skill": "menulis",
+      "candidate_sp": "4.1.2",
+      "ba_pages": [
+        19
+      ],
+      "evidence": "Bentuk dan tekap abjad.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 20,
+      "chapter": "Keluarga Ceria",
+      "title": "Kasih Sayang",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.2",
+      "ba_pages": [
+        20
+      ],
+      "evidence": "Dengar suku kata dalam permainan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 21,
+      "chapter": "Keluarga Ceria",
+      "title": "Belon Kishen",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.2",
+      "ba_pages": [
+        21
+      ],
+      "evidence": "Sebut suku kata; BA latihan bersepadu sebut dan sambung titik.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 22,
+      "chapter": "Keluarga Ceria",
+      "title": "Jega Adik Saya",
+      "skill": "membaca",
+      "candidate_sp": "3.1.2",
+      "ba_pages": [
+        22
+      ],
+      "evidence": "Baca suku kata dan perkataan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 23,
+      "chapter": "Keluarga Ceria",
+      "title": "Keluarga Mala",
+      "skill": "menulis",
+      "candidate_sp": "4.1.2",
+      "ba_pages": [
+        23
+      ],
+      "evidence": "Bentuk dan tekap abjad.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 24,
+      "chapter": "Kami Gembira",
+      "title": "Bantu Ibu",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.3",
+      "ba_pages": [
+        24
+      ],
+      "evidence": "Cam sebutan perkataan dan frasa.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 25,
+      "chapter": "Kami Gembira",
+      "title": "Bantu Ayah",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.3",
+      "ba_pages": [
+        25
+      ],
+      "evidence": "Sebut perkataan dan frasa yang didengar.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 26,
+      "chapter": "Kami Gembira",
+      "title": "Sayang Adik",
+      "skill": "membaca",
+      "candidate_sp": "3.1.3",
+      "ba_pages": [
+        26
+      ],
+      "evidence": "Baca perkataan dan frasa.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 27,
+      "chapter": "Kami Gembira",
+      "title": "Gembira Hati",
+      "skill": "membaca",
+      "candidate_sp": "3.1.3",
+      "ba_pages": [
+        26
+      ],
+      "evidence": "Baca ayat; latihan BA berkaitan tema dan membaca, tidak satu lawan satu.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 30,
+      "chapter": "Suka Berkawan",
+      "title": "Kami Mesra",
+      "skill": "mendengar",
+      "candidate_sp": "1.1.3",
+      "ba_pages": [
+        28
+      ],
+      "evidence": "Dengar dan sebut dialog; perlu semak intonasi sebenar.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 31,
+      "chapter": "Suka Berkawan",
+      "title": "Kawan Sejati",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.3",
+      "ba_pages": [
+        29
+      ],
+      "evidence": "Sebut/baca; BA menggunakan ujaran sopan. Semak beza 2.2.1.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 32,
+      "chapter": "Suka Berkawan",
+      "title": "Baiknya Kawan",
+      "skill": "membaca",
+      "candidate_sp": "3.1.3",
+      "ba_pages": [
+        30
+      ],
+      "evidence": "Baca dialog dan ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 33,
+      "chapter": "Suka Berkawan",
+      "title": "Selesa Berkawan",
+      "skill": "menulis",
+      "candidate_sp": "4.1.3",
+      "ba_pages": [
+        31,
+        32
+      ],
+      "evidence": "Salin perkataan; BA tulis perkataan dan ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 34,
+      "chapter": "Sentiasa Bersama",
+      "title": "Jiran Hebat",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.1",
+      "ba_pages": [
+        33
+      ],
+      "evidence": "Dengar ujaran, beri respons.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 35,
+      "chapter": "Sentiasa Bersama",
+      "title": "Sudut Bacaan",
+      "skill": "bertutur",
+      "candidate_sp": "2.2.1",
+      "ba_pages": [
+        34
+      ],
+      "evidence": "Ujaran sopan dan dialog di sekolah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 36,
+      "chapter": "Sentiasa Bersama",
+      "title": "Terima Kasih",
+      "skill": "membaca",
+      "candidate_sp": "3.2.1",
+      "ba_pages": [
+        35
+      ],
+      "evidence": "Baca dialog untuk konteks; p37 sambungan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": [
+        37
+      ]
+    },
+    {
+      "bt_page": 38,
+      "chapter": "Sentiasa Bersama",
+      "title": "Aktiviti Kami",
+      "skill": "menulis",
+      "candidate_sp": "4.2.1",
+      "ba_pages": [
+        36,
+        37
+      ],
+      "evidence": "Gabung suku kata menjadi perkataan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 40,
+      "chapter": "Sayangi Diri",
+      "title": "Wah, Sedapnya!",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.2",
+      "ba_pages": [
+        38
+      ],
+      "evidence": "Respons terhadap ucapan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 41,
+      "chapter": "Sayangi Diri",
+      "title": "Lalita Sihat",
+      "skill": "bertutur",
+      "candidate_sp": "2.2.2",
+      "ba_pages": [
+        39
+      ],
+      "evidence": "Ujaran sopan; semak konteks rumah atau sekolah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 42,
+      "chapter": "Sayangi Diri",
+      "title": "Amalan Baik Su Ying",
+      "skill": "membaca",
+      "candidate_sp": "3.2.3",
+      "ba_pages": [
+        40
+      ],
+      "evidence": "Baca dan beri respons; p43 sambungan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": [
+        43
+      ]
+    },
+    {
+      "bt_page": 44,
+      "chapter": "Sayangi Diri",
+      "title": "Selesa Sentiasa",
+      "skill": "menulis",
+      "candidate_sp": "4.2.1",
+      "ba_pages": [
+        41
+      ],
+      "evidence": "Tulis perkataan/frasa.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 45,
+      "chapter": "Sayangi Diri",
+      "title": "Pilih Buah Segar",
+      "skill": "menulis",
+      "candidate_sp": "4.2.2",
+      "ba_pages": [
+        42
+      ],
+      "evidence": "Bina dan tulis ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 46,
+      "chapter": "Saya Bersih",
+      "title": "Selesa dan Kemas",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.3",
+      "ba_pages": [
+        43
+      ],
+      "evidence": "Respons terhadap arahan/pertanyaan sekolah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 47,
+      "chapter": "Saya Bersih",
+      "title": "Bersihkan Diri",
+      "skill": "bertutur",
+      "candidate_sp": "2.3.1",
+      "ba_pages": [
+        44,
+        45
+      ],
+      "evidence": "Tutur perihal amalan diri; p48 bahan sokongan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": [
+        48
+      ]
+    },
+    {
+      "bt_page": 49,
+      "chapter": "Saya Bersih",
+      "title": "Stoking Delisha",
+      "skill": "membaca",
+      "candidate_sp": "3.2.2",
+      "ba_pages": [
+        46
+      ],
+      "evidence": "Baca urutan amalan bersih.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 50,
+      "chapter": "Saya Bersih",
+      "title": "Kantin Bersih",
+      "skill": "menulis",
+      "candidate_sp": "4.2.2",
+      "ba_pages": [
+        47
+      ],
+      "evidence": "Bina dan tulis ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 52,
+      "chapter": "Selamat Sentiasa",
+      "title": "Ikut Arahan",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.2",
+      "ba_pages": [
+        48,
+        49
+      ],
+      "evidence": "Respons terhadap ucapan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 53,
+      "chapter": "Selamat Sentiasa",
+      "title": "Lintasan Selamat",
+      "skill": "bertutur",
+      "candidate_sp": "2.3.1",
+      "ba_pages": [
+        50
+      ],
+      "evidence": "Tutur amalan lintasan; semak sama ada perihal diri. p54 bahan sokongan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": [
+        54
+      ]
+    },
+    {
+      "bt_page": 55,
+      "chapter": "Selamat Sentiasa",
+      "title": "Berhati-hati",
+      "skill": "membaca",
+      "candidate_sp": "3.2.2",
+      "ba_pages": [
+        51
+      ],
+      "evidence": "Baca dan fahami ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 56,
+      "chapter": "Selamat Sentiasa",
+      "title": "Waspada",
+      "skill": "menulis",
+      "candidate_sp": "4.2.2",
+      "ba_pages": [
+        52
+      ],
+      "evidence": "Bina dan tulis ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 57,
+      "chapter": "Berjaga-jaga",
+      "title": "Nasihat Ibu",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.4",
+      "ba_pages": [
+        53
+      ],
+      "evidence": "Respons arahan dan pertanyaan di rumah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 58,
+      "chapter": "Berjaga-jaga",
+      "title": "Bahaya",
+      "skill": "bertutur",
+      "candidate_sp": "2.3.2",
+      "ba_pages": [
+        54
+      ],
+      "evidence": "Cerita situasi bahaya berdasarkan bahan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 59,
+      "chapter": "Berjaga-jaga",
+      "title": "Aduh, Sakitnya!",
+      "skill": "membaca",
+      "candidate_sp": "3.2.2",
+      "ba_pages": [
+        55
+      ],
+      "evidence": "Baca bahan berkaitan keselamatan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 60,
+      "chapter": "Berjaga-jaga",
+      "title": "Jangan Ganggu",
+      "skill": "menulis",
+      "candidate_sp": "4.2.2",
+      "ba_pages": [
+        56,
+        57
+      ],
+      "evidence": "Bina dan tulis ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 62,
+      "chapter": "Sehati Sejiwa",
+      "title": "Satu Hati",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.3",
+      "ba_pages": [
+        58
+      ],
+      "evidence": "Respons arahan/pertanyaan di sekolah; p63 sambungan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": [
+        63
+      ]
+    },
+    {
+      "bt_page": 64,
+      "chapter": "Sehati Sejiwa",
+      "title": "Serasi Bersama",
+      "skill": "bertutur",
+      "candidate_sp": "2.3.3",
+      "ba_pages": [
+        59
+      ],
+      "evidence": "Lakonkan situasi.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 65,
+      "chapter": "Sehati Sejiwa",
+      "title": "Sayangi Rakan",
+      "skill": "membaca",
+      "candidate_sp": "3.2.2",
+      "ba_pages": [
+        60
+      ],
+      "evidence": "Baca bahan nilai murni.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 68,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Satu Suara",
+      "skill": "bertutur",
+      "candidate_sp": "2.1.3",
+      "ba_pages": [
+        63
+      ],
+      "evidence": "Sebut ujaran didengar.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 69,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Sepakat dan Mesra",
+      "skill": "membaca",
+      "candidate_sp": "3.2.3",
+      "ba_pages": [
+        64
+      ],
+      "evidence": "Baca dan beri respons.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 70,
+      "chapter": "Berbeza tetapi Mesra",
+      "title": "Saling Menghormati",
+      "skill": "menulis",
+      "candidate_sp": "4.2.2",
+      "ba_pages": [
+        65
+      ],
+      "evidence": "Bina dan tulis ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 72,
+      "chapter": "Indah Budaya",
+      "title": "Bersedia Bersama",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.3",
+      "ba_pages": [
+        66
+      ],
+      "evidence": "Respons kepada arahan/pertanyaan di sekolah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 73,
+      "chapter": "Indah Budaya",
+      "title": "Cantiknya Pakaian",
+      "skill": "bertutur",
+      "candidate_sp": "2.2.1",
+      "ba_pages": [
+        67
+      ],
+      "evidence": "Ujaran sopan di sekolah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 74,
+      "chapter": "Indah Budaya",
+      "title": "Berkongsi Makanan",
+      "skill": "bertutur",
+      "candidate_sp": "2.3.2",
+      "ba_pages": [
+        68
+      ],
+      "evidence": "Cerita berdasarkan bahan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 75,
+      "chapter": "Indah Budaya",
+      "title": "Kabadi, Kabadi",
+      "skill": "membaca",
+      "candidate_sp": "3.2.2",
+      "ba_pages": [
+        69
+      ],
+      "evidence": "Baca bahan budaya.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 76,
+      "chapter": "Indah Budaya",
+      "title": "Tarian Singa",
+      "skill": "menulis",
+      "candidate_sp": "4.1.3",
+      "ba_pages": [
+        70
+      ],
+      "evidence": "Salin.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 77,
+      "chapter": "Warisan Kita",
+      "title": "Bungkau",
+      "skill": "mendengar",
+      "candidate_sp": "1.2.4",
+      "ba_pages": [
+        71
+      ],
+      "evidence": "Respons kepada arahan dan pertanyaan; semak konteks sebelum lulus.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 78,
+      "chapter": "Warisan Kita",
+      "title": "Penyepit",
+      "skill": "bertutur",
+      "candidate_sp": "2.2.2",
+      "ba_pages": [
+        72
+      ],
+      "evidence": "Ujaran sopan; semak konteks rumah.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 79,
+      "chapter": "Warisan Kita",
+      "title": "Batik Sabah",
+      "skill": "bertutur",
+      "candidate_sp": "2.3.3",
+      "ba_pages": [
+        73
+      ],
+      "evidence": "Lakonkan.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 80,
+      "chapter": "Warisan Kita",
+      "title": "Kaligrafi",
+      "skill": "membaca",
+      "candidate_sp": "3.2.3",
+      "ba_pages": [
+        74
+      ],
+      "evidence": "Baca dan beri respons.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    },
+    {
+      "bt_page": 81,
+      "chapter": "Warisan Kita",
+      "title": "Kita Juara",
+      "skill": "menulis",
+      "candidate_sp": "4.2.2",
+      "ba_pages": [
+        75
+      ],
+      "evidence": "Bina dan tulis ayat.",
+      "status": "CANDIDATE_NOT_APPROVED",
+      "additional_bt_pages": []
+    }
+  ],
+  "audit_counts": {
+    "bt_skill_anchors": 66,
+    "ba_printed_pages": 76,
+    "ba_instruction_pages": 75,
+    "candidate_sp_unique": 26,
+    "dk_sp_total": 26,
+    "unpaired_ba_pages": [
+      27,
+      61,
+      62
+    ]
+  }
+}
+
