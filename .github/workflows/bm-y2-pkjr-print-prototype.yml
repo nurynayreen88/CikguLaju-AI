@@ -1,7 +1,7 @@
 name: BM Y2 PKJR integrated draft print prototype
 on:
   push:
-    branches: [audit/bm-y2-pkjr-source-reconciliation-20261205]
+    branches: [audit/bm-y2-pkjr-source-reconciliation-20261205, fix/bm-y2-single-pkjr-rph-20261205]
     paths:
       - 'tools/bm_kssr_y2_pkjr_print_candidate_20261205.py'
       - '.github/workflows/bm-y2-pkjr-print-prototype.yml'
