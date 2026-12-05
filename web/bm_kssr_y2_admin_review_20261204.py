@@ -40,19 +40,18 @@ def create_blueprint():
         html="""<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semakan RPH BM Tahun 2 | CikguLaju</title>
 <style nonce="__NONCE__">body{font:16px system-ui,sans-serif;max-width:760px;margin:36px auto;padding:0 18px;color:#182b42;background:#f6f8fb}main{background:white;padding:24px;border:1px solid #ccd7e3;border-radius:12px}h1{font-size:23px}label{display:block;margin-top:16px;font-weight:600}select,button{font:inherit;padding:10px;max-width:100%;border:1px solid #a7b5c4;border-radius:6px}select{width:100%;background:white}button{margin:12px 8px 0 0;background:#163d69;color:white}button:disabled{opacity:.5}#detail{white-space:pre-wrap}small{color:#526477}#status{min-height:24px}</style>
-<main><a href="/">Kembali ke CikguLaju</a><h1>Semakan admin · BM KSSR SK Tahun 2</h1><p>Draf semakan akademik, bukan bahan edaran guru. Muat turun semakan tidak menolak kuota.</p><label for="theme">Tema</label><select id="theme" disabled></select><label for="unit">Unit</label><select id="unit" disabled></select><label for="lesson">PdP</label><select id="lesson" disabled></select><p id="detail"></p><label for="variant">Versi semakan</label><select id="variant" disabled><option value="bm">BM asal (draf)</option></select><p id="pkjr-note" hidden>Cadangan PKJR sahaja; agihan dan tempoh belum diluluskan.</p><button id="word" disabled>Muat turun Word</button><button id="pdf" disabled>Muat turun PDF</button><p id="status" role="status" aria-live="polite">Memuatkan katalog...</p><small>Bank guru sedia ada tidak berubah.</small></main>
+<main><a href="/">Kembali ke CikguLaju</a><h1>Semakan admin · BM KSSR SK Tahun 2</h1><p>Draf semakan akademik, bukan bahan edaran guru. Muat turun semakan tidak menolak kuota.</p><label for="theme">Tema</label><select id="theme" disabled></select><label for="unit">Unit</label><select id="unit" disabled></select><label for="lesson">PdP</label><select id="lesson" disabled></select><p id="detail"></p><p id="pkjr-note" hidden>Elemen PKJR dimasukkan secara automatik dalam RPH ini. Agihan dan tempoh masih cadangan semakan.</p><button id="word" disabled>Muat turun Word</button><button id="pdf" disabled>Muat turun PDF</button><p id="status" role="status" aria-live="polite">Memuatkan katalog...</p><small>Bank guru sedia ada tidak berubah.</small></main>
 <script nonce="__NONCE__">
 const base="/api/web/admin/bm-y2-premium-review", el=id=>document.getElementById(id);
 let rows=[],busy=false;
 function options(id,values){const s=el(id);s.replaceChildren();for(const v of values){const o=document.createElement("option");o.value=String(v.value);o.textContent=v.label;s.append(o)}s.disabled=!values.length}
 function unique(values){return [...new Set(values)].map(v=>({value:v,label:v}))}
 function selected(){return rows.find(r=>String(r.pdp)===el("lesson").value)}
-function show(){const r=selected();const pkjr=el("variant").value==="pkjr"&&r?.pkjr_proposed===true;el("detail").textContent=r?r.sp:"";el("pkjr-note").hidden=!pkjr;el("word").disabled=busy||!r;el("pdf").disabled=busy||!r;el("variant").disabled=busy||!r?.pkjr_proposed}
-function lessons(){options("lesson",rows.filter(r=>r.theme===el("theme").value&&r.unit===el("unit").value).map(r=>({value:r.pdp,label:"PdP "+String(r.pdp).padStart(3,"0")+" — "+r.title})));variants()}
-function variants(){const r=selected();const choices=[{value:"bm",label:"BM asal (draf)"}];if(r?.pkjr_proposed===true)choices.push({value:"pkjr",label:"BM + PKJR (cadangan draf)"});options("variant",choices);show()}
+function show(){const r=selected();const pkjr=r?.pkjr_proposed===true;el("detail").textContent=r?r.sp:"";el("pkjr-note").hidden=!pkjr;el("word").disabled=busy||!r;el("pdf").disabled=busy||!r}
+function lessons(){options("lesson",rows.filter(r=>r.theme===el("theme").value&&r.unit===el("unit").value).map(r=>({value:r.pdp,label:"PdP "+String(r.pdp).padStart(3,"0")+" — "+r.title})));show()}
 function units(){options("unit",unique(rows.filter(r=>r.theme===el("theme").value).map(r=>r.unit)));lessons()}
-el("theme").addEventListener("change",units);el("unit").addEventListener("change",lessons);el("lesson").addEventListener("change",variants);el("variant").addEventListener("change",show);
-async function download(format){const r=selected();if(!r||busy)return;busy=true;show();el("status").textContent="Menyediakan "+format.toUpperCase()+"...";try{const pkjr=el("variant").value==="pkjr";const response=await fetch(base+(pkjr?"/pkjr-download":"/download"),{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({lesson:r.pdp,format})});if(!response.ok)throw Error("Muat turun gagal ("+response.status+").");const url=URL.createObjectURL(await response.blob());const a=document.createElement("a");a.href=url;a.download="CIKGULAJU_BM_T2_PDP"+String(r.pdp).padStart(3,"0")+(pkjr?"_PKJR_DRAF.":"_DRAF.")+(format==="word"?"docx":"pdf");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);el("status").textContent="Fail semakan disediakan."}catch(e){el("status").textContent=e.message}finally{busy=false;show()}}
+el("theme").addEventListener("change",units);el("unit").addEventListener("change",lessons);el("lesson").addEventListener("change",show);
+async function download(format){const r=selected();if(!r||busy)return;busy=true;show();el("status").textContent="Menyediakan "+format.toUpperCase()+"...";try{const pkjr=r.pkjr_proposed===true;const response=await fetch(base+"/download",{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json"},body:JSON.stringify({lesson:r.pdp,format})});if(!response.ok)throw Error("Muat turun gagal ("+response.status+").");const url=URL.createObjectURL(await response.blob());const a=document.createElement("a");a.href=url;a.download="CIKGULAJU_BM_T2_PDP"+String(r.pdp).padStart(3,"0")+(pkjr?"_PKJR_DRAF.":"_DRAF.")+(format==="word"?"docx":"pdf");document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);el("status").textContent="Fail semakan disediakan."}catch(e){el("status").textContent=e.message}finally{busy=false;show()}}
 el("word").addEventListener("click",()=>download("word"));el("pdf").addEventListener("click",()=>download("pdf"));
 (async()=>{try{const response=await fetch(base+"/catalogue",{credentials:"same-origin"});if(!response.ok)throw Error("Katalog tidak tersedia ("+response.status+").");const data=await response.json();if(data.public_release!==false||!Array.isArray(data.items)||data.items.length!==164)throw Error("Katalog tidak lengkap.");rows=data.items;options("theme",unique(rows.map(r=>r.theme)));units();el("status").textContent="164 PdP tersedia untuk semakan."}catch(e){el("status").textContent=e.message}})();
 </script></html>"""
@@ -89,7 +88,12 @@ el("word").addEventListener("click",()=>download("word"));el("pdf").addEventList
         if type(n) is not int or not 1<=n<=164 or fmt not in ("word","pdf"):return jsonify(error="PdP atau format tidak sah"),400
         try:
             from tools import bm_kssr_y2_premium_print_candidate_20261204 as master
-            raw=master.draft_word(n,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
+            fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
+            integrated=False
+            if os.environ.get(PKJR_FLAG)=="1":
+                from tools.bm_kssr_y2_pkjr_print_candidate_20261205 import proposals,draft_integrated_word
+                integrated=n in proposals()
+            raw=draft_integrated_word(n,fields) if integrated else master.draft_word(n,fields)
             if fmt=="pdf":
                 from web.rpt_word_master_remote import convert
                 raw=convert(raw,1,timeout=90)
@@ -97,7 +101,7 @@ el("word").addEventListener("click",()=>download("word"));el("pdf").addEventList
         except TeacherFieldError as exc:return jsonify(error=str(exc)),400
         except Exception:return jsonify(error="Dokumen semakan tidak tersedia; tiada kuota ditolak"),503
         ext,mime=("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document") if fmt=="word" else ("pdf","application/pdf")
-        response=send_file(BytesIO(raw),mimetype=mime,as_attachment=True,download_name=f"CIKGULAJU_BM_T2_PDP{n:03d}_DRAF.{ext}",conditional=False)
+        response=send_file(BytesIO(raw),mimetype=mime,as_attachment=True,download_name=f"CIKGULAJU_BM_T2_PDP{n:03d}{'_PKJR' if integrated else ''}_DRAF.{ext}",conditional=False)
         response.headers["X-RPH-QA-Status"]="DRAFT-HOLD"
         return response
     @bp.post(BASE+"/pkjr-download")
