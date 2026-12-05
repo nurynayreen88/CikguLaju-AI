@@ -24,7 +24,7 @@ def inventory():
     return {r["number"]:r for r in rows}
 
 def public_items(rows):
-    return [{"no":n,"unit":r["theme"],"tajuk":r["title"],
+    return [{"no":n,"unit":"Tema "+r["standards"][0]["code"].split(".")[0]+": "+r["theme"],"tajuk":r["title"],
              "sp":r["standards"][0]["code"]} for n,r in sorted(rows.items())]
 
 def render_pair(number,fields,converter=None):
