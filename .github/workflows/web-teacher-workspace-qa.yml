@@ -1,0 +1,30 @@
+name: Web teacher workspace QA
+on:
+  pull_request:
+    paths:
+      - 'web/teacher_workspace.py'
+      - 'web_v1_static_preview/teacher-workspace*'
+      - 'tools/run_web_production.py'
+      - 'tests/test_teacher_workspace_20261205.py'
+      - '.github/workflows/web-teacher-workspace-qa.yml'
+  push:
+    branches: [feature/teacher-workspace-20261205]
+permissions:
+  contents: read
+jobs:
+  teacher-workspace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install flask==3.1.3
+      - run: python -m unittest discover -s tests -p 'test_teacher_workspace_20261205.py' -v
+      - run: node --check web_v1_static_preview/teacher-workspace.js

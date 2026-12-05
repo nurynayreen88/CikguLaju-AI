@@ -1,0 +1,55 @@
+<section id="view-daily-dashboard" class="app-view" aria-labelledby="daily-dashboard-heading" hidden>
+  <h2 id="daily-dashboard-heading">Dashboard Harian</h2>
+  <p>Jadual mengajar, rekod PdP dan tugas cikgu dalam satu paparan.</p>
+  <label for="teacher-dashboard-date">Tarikh</label><input type="date" id="teacher-dashboard-date">
+  <button type="button" class="secondary" id="teacher-dashboard-refresh">Muat semula</button>
+  <div class="tw-metrics">
+    <div><strong id="tw-slots">—</strong><span>Slot PdP</span></div>
+    <div><strong id="tw-complete">—</strong><span>Slot selesai direkod</span></div>
+    <div><strong id="tw-erph">—</strong><span>Rekod e-RPH disimpan</span></div>
+    <div><strong id="tw-pbd">—</strong><span>Rekod PBD pada tarikh ini</span></div>
+    <div><strong id="tw-tasks">—</strong><span>Tugas belum selesai</span></div>
+  </div>
+  <p id="tw-dashboard-status" aria-live="polite"></p>
+  <h3>Jadual mengajar</h3>
+  <div id="tw-slots-list" class="tw-list"></div>
+  <h3>Tugas dan program pada tarikh ini</h3>
+  <div id="tw-dashboard-tasks" class="tw-list"></div>
+  <h3>Akses pantas</h3>
+  <div class="tw-shortcuts">
+    <button type="button" data-guide-view="today">⚡ RPH Pantas</button>
+    <button type="button" data-guide-view="rph">📘 Sediakan RPH</button>
+    <button type="button" id="tw-erph-link" hidden>🗂️ e-RPH Saya</button>
+    <button type="button" data-guide-view="rpt">📅 RPT 2027</button>
+    <button type="button" data-guide-view="pbd">📊 Rekod PBD</button>
+    <button type="button" data-guide-view="teacher-tasks">📋 Tugas Guru</button>
+    <button type="button" data-guide-view="account">👤 Profil &amp; Jadual</button>
+    <button type="button" data-guide-view="calendar">🗓️ Kalendar Akademik</button>
+  </div>
+</section>
+<section id="view-teacher-tasks" class="app-view" aria-labelledby="teacher-tasks-heading" hidden>
+  <h2 id="teacher-tasks-heading">Pengurusan Tugas Guru</h2>
+  <p>Rekod peribadi cikgu. Isi maklumat sebenar, simpan dan muat turun dokumen Word. Rekod murid sebaiknya menggunakan kod ringkas.</p>
+  <div class="tw-shortcuts">
+    <button type="button" id="tw-open-erph" hidden>e-RPH Saya</button>
+    <button type="button" data-guide-view="pbd">Rekod PBD</button>
+    <button type="button" data-guide-view="calendar">Kalendar Akademik</button>
+  </div>
+  <div class="tw-editor">
+    <form id="tw-form">
+      <label for="tw-kind">Jenis dokumen / rekod</label><select id="tw-kind" required></select>
+      <label for="tw-title">Tajuk</label><input id="tw-title" required maxlength="200">
+      <div class="tw-form-row"><div><label for="tw-date">Tarikh</label><input type="date" id="tw-date" required></div>
+      <div><label for="tw-status">Status</label><select id="tw-status"><option value="draft">Draf</option><option value="pending">Belum selesai</option><option value="done">Selesai</option></select></div></div>
+      <div id="tw-details"></div>
+      <div class="tw-shortcuts"><button type="submit" id="tw-save">Simpan rekod</button><button type="button" id="tw-new" class="secondary">Rekod baharu</button></div>
+      <p id="tw-save-note" role="status"></p>
+    </form>
+  </div>
+  <h3>Rekod saya</h3>
+  <label for="tw-filter">Tapis jenis rekod</label><select id="tw-filter"><option value="">Semua</option></select>
+  <label for="tw-filter-date">Tarikh (pilihan)</label><input type="date" id="tw-filter-date">
+  <div class="tw-shortcuts"><button type="button" id="tw-filter-go">Cari</button><button type="button" id="tw-filter-clear" class="secondary">Kosongkan tarikh</button></div>
+  <p id="tw-list-note" role="status"></p><div id="tw-records" class="tw-list"></div>
+  <div class="tw-shortcuts"><button type="button" id="tw-prev" disabled>Sebelumnya</button><span id="tw-page">Halaman 1</span><button type="button" id="tw-next" disabled>Seterusnya</button></div>
+</section>
