@@ -13,7 +13,7 @@ class TeacherWorkspace(unittest.TestCase):
         self.client=app.test_client()
         self.base="/api/web/teacher-workspace/records"
         self.host="https://cikgulaju-web.onrender.com"
-        self.auth=patch.object(tw,"_auth",return_value=({"supabase_url":"mock"},123,None))
+        self.auth=patch.object(tw,"_auth",side_effect=lambda **kw: ({"supabase_url":"mock"},{"telegram_user_id":123,"authenticated":True,"rakan_pembangun":True} if kw.get("return_account") else 123,None))
         self.auth.start()
         self.addCleanup(self.auth.stop)
     def payload(self,kind="report"):
@@ -39,6 +39,13 @@ class TeacherWorkspace(unittest.TestCase):
             payload["teacher_id"]=456
             res=self.client.post(self.base,base_url=self.host,json=payload,headers={"Origin":self.host})
             self.assertEqual(res.status_code,400)
+            store.assert_not_called()
+    def test_free_account_cannot_create_or_export(self):
+        with patch.object(tw,"_auth",side_effect=lambda **kw: ({},{"telegram_user_id":123,"authenticated":True,"rakan_pembangun":False} if kw.get("return_account") else 123,None)),patch.object(tw,"store") as store,patch.dict("os.environ",{"CIKGULAJU_TEACHER_TASK_ACCESS":"paid"}):
+            res=self.client.post(self.base,base_url=self.host,json=self.payload(),headers={"Origin":self.host})
+            self.assertEqual(res.status_code,403)
+            res=self.client.get(self.base+"/a/word",base_url=self.host)
+            self.assertEqual(res.status_code,403)
             store.assert_not_called()
     def test_save_scope_and_version(self):
         from uuid import uuid4

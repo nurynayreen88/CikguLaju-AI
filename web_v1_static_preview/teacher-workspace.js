@@ -65,7 +65,7 @@ async function dashboard(){
 $("teacher-dashboard-date").addEventListener("change",dashboard);
 $("teacher-dashboard-refresh").addEventListener("click",dashboard);
 window.teacherDashboardLoad=dashboard;
-let types=null,editing=null,page=1,listToken=0,loaded=false,saving=false;
+let types=null,editing=null,page=1,listToken=0,loaded=false,saving=false,canManage=false;
 function fields(values=[]){
  $("tw-details").replaceChildren();
  if(!types||!types[$("tw-kind").value])return;
@@ -76,7 +76,7 @@ function fields(values=[]){
  });
 }
 function reset(){
- editing=null;$("tw-form").reset();$("tw-date").value=today();fields();$("tw-save-note").textContent="";
+ editing=null;$("tw-form").reset();$("tw-date").value=today();fields();$("tw-save-note").textContent=canManage?"":"Modul ini memerlukan akses Rakan Pembangun atau langganan aktif.";
 }
 function edit(r){
  editing=r;$("tw-kind").value=r.kind;$("tw-title").value=r.title;$("tw-date").value=r.event_date;$("tw-status").value=r.status;fields(r.details);
@@ -97,8 +97,8 @@ async function loadList(){
   data.items.forEach(r=>{
     const item=el("div",undefined,"tw-item"), actions=el("div",undefined,"tw-shortcuts");
     item.append(el("strong",r.title),el("small",(types[r.kind]?.[0]||r.kind)+" · "+r.event_date+" · "+statusLabels[r.status]));
-    const b=el("button","Edit");b.type="button";b.onclick=()=>edit(r);
-    const w=el("button","Muat turun Word");w.type="button";w.onclick=async()=>{
+    const b=el("button","Edit");b.type="button";b.disabled=!canManage;b.onclick=()=>edit(r);
+    const w=el("button","Muat turun Word");w.type="button";w.disabled=!canManage;w.onclick=async()=>{
        w.disabled=true;try{
         const response=await fetch(endpoint+"records/"+encodeURIComponent(r.id)+"/word",{credentials:"same-origin",cache:"no-store"});
         if(!response.ok)throw Error((await response.json()).error||"Muat turun gagal.");
@@ -111,12 +111,12 @@ async function loadList(){
 async function init(){
  if(!loaded){
    try{
-    types=(await api(endpoint+"templates")).types;
+    const metadata=await api(endpoint+"templates");types=metadata.types;canManage=metadata.can_manage===true;
     Object.entries(types).forEach(([value,[label]])=>{
      const option=el("option",label);option.value=value;$("tw-kind").append(option);
      $("tw-filter").append(option.cloneNode(true));
     });
-    loaded=true;reset();
+    loaded=true;reset();$("tw-save").disabled=!canManage;if(!canManage)$("tw-save-note").textContent="Modul ini memerlukan akses Rakan Pembangun atau langganan aktif.";
    }catch(e){$("tw-save-note").textContent=e.message;return;}
  }
  api("/api/erph/availability").then(d=>links(d.enabled===true)).catch(()=>links(false));
@@ -130,7 +130,7 @@ $("tw-filter-clear").onclick=()=>{$("tw-filter-date").value="";page=1;loadList()
 $("tw-prev").onclick=()=>{if(page>1){page--;loadList();}};
 $("tw-next").onclick=()=>{page++;loadList();};
 $("tw-form").onsubmit=async e=>{
- e.preventDefault();if(saving||!types)return;
+ e.preventDefault();if(saving||!types||!canManage)return;
  saving=true;$("tw-save").disabled=true;
  const payload={kind:$("tw-kind").value,title:$("tw-title").value,event_date:$("tw-date").value,status:$("tw-status").value,details:Array.from($("tw-details").querySelectorAll("textarea"),n=>n.value)};
  $("tw-save-note").textContent="Menyimpan…";

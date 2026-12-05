@@ -2,6 +2,7 @@
 Existing RPH, e-RPH, and PBD remain on their existing entitlement paths.
 """
 import json
+import os
 from datetime import date
 from io import BytesIO
 from pathlib import Path
@@ -41,6 +42,22 @@ def private(response):
 
 def invalid(message, code=400):
     return jsonify(error=message), code
+
+def can_manage(account):
+    # Default is paid; never silently allocate a new free-generation allowance.
+    if not isinstance(account,dict) or account.get("authenticated") is not True:
+        return False
+    if os.environ.get("CIKGULAJU_TEACHER_TASK_ACCESS","paid")=="free":
+        return True
+    from web.teacher_profile_routes import _can_read_timetable
+    return _can_read_timetable(account)
+
+def management_auth():
+    conf,account,err=_auth(return_account=True)
+    if err is not None:return conf,None,err
+    if not can_manage(account):
+        return conf,None,invalid("Pengurusan Tugas Guru memerlukan akses Rakan Pembangun atau langganan aktif.",403)
+    return conf,account["telegram_user_id"],None
 
 def uid(value):
     return str(UUID(value))
@@ -94,9 +111,9 @@ def store(conf, owner, method, query, payload=None):
 
 @bp.get("/api/web/teacher-workspace/templates")
 def templates():
-    _,_,err=_auth()
+    _,account,err=_auth(return_account=True)
     if err is not None:return err
-    return jsonify(types=TYPES)
+    return jsonify(types=TYPES,can_manage=can_manage(account))
 
 @bp.get("/api/web/teacher-workspace/pbd-count")
 def pbd_count():
@@ -139,7 +156,7 @@ def records():
 @bp.post("/api/web/teacher-workspace/records")
 @bp.put("/api/web/teacher-workspace/records/<record_id>")
 def save(record_id=None):
-    conf,owner,err=_auth()
+    conf,owner,err=management_auth()
     if err is not None:return err
     try:
         payload=clean(_body(limit=130000))
@@ -190,7 +207,7 @@ def word_document(record):
 
 @bp.get("/api/web/teacher-workspace/records/<record_id>/word")
 def export(record_id):
-    conf,owner,err=_auth()
+    conf,owner,err=management_auth()
     if err is not None:return err
     try:
         record_id=uid(record_id)

@@ -23,7 +23,7 @@ class WorkspaceBrowser(unittest.TestCase):
             elif path=="/api/erph/availability":data={"enabled":True}
             elif path=="/api/erph/records":data={"items":[{"status":"saved"}]}
             elif path=="/api/web/teacher-workspace/pbd-count":data={"count":2,"more":False}
-            elif path=="/api/web/teacher-workspace/templates":data={"types":TYPES}
+            elif path=="/api/web/teacher-workspace/templates":data={"types":TYPES,"can_manage":True}
             elif path.startswith("/api/web/teacher-workspace/records"):
                 if path.endswith("/word"):
                     route.fulfill(status=200,body=word_document(records[0]).read(),content_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document")
