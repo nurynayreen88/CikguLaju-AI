@@ -452,7 +452,7 @@
     {
       "printed": 22,
       "pdf": 16,
-      "title": "Jaga Adik Saya",
+      "title": "Jega Adik Saya",
       "classification": "membaca",
       "chapter": "Keluarga Ceria"
     },
@@ -1672,7 +1672,7 @@
     {
       "bt_page": 22,
       "chapter": "Keluarga Ceria",
-      "title": "Jaga Adik Saya",
+      "title": "Jega Adik Saya",
       "skill": "membaca",
       "candidate_sp": "3.1.2",
       "ba_pages": [
@@ -2309,3 +2309,4 @@
     ]
   }
 }
+
