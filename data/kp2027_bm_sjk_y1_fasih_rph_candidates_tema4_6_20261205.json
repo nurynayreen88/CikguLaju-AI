@@ -62,8 +62,8 @@
       "activity_book_pages": [
         50
       ],
-      "objective": "Pada akhir PdP, murid dapat menuturkan sekurang-kurangnya tiga daripada empat pernyataan tentang amalan diri semasa menggunakan lintasan pejalan kaki.",
-      "success_criteria": "3/4 pernyataan diri sesuai dan dapat difahami",
+      "objective": "Pada akhir PdP, murid dapat menuturkan sekurang-kurangnya tiga daripada empat pernyataan tentang amalan diri semasa menggunakan lintasan pejalan kaki secara spontan dan sopan.",
+      "success_criteria": "3/4 pernyataan diri sesuai dan dapat difahami serta dituturkan secara spontan dan sopan",
       "induction": "Guru mempamerkan gambar lintasan sekolah dan meminta murid menyatakan satu amalan diri.",
       "activities": [
         {
@@ -76,7 +76,7 @@
         },
         {
           "title": "Semakan individu",
-          "step": "Murid menyampaikan empat pernyataan diri tentang amalan semasa menggunakan lintasan secara individu."
+          "step": "Murid memilih empat gambar secara rawak dan bertutur tentang diri tanpa skrip atau hafalan; guru menyemak kesesuaian, kejelasan, spontan dan kesopanan."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti tutur sendiri dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
@@ -86,8 +86,8 @@
       "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Gunakan rangka 'Saya ...'.",
       "enrichment": "Susun pernyataan mengikut urutan.",
-      "reflection": "___ / ___ murid mencapai objektif (3/4 pernyataan diri sesuai dan dapat difahami). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Semakan langsung sumber BT cetak: BT 53 menampilkan lintasan sekolah; BT 54 menambah konteks lampu pejalan kaki."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 pernyataan diri sesuai dan dapat difahami serta dituturkan secara spontan dan sopan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 53 menampilkan lintasan sekolah; BT 54 menambah konteks lampu pejalan kaki. Kriteria diperjelas mengikut istilah SP DK sebenar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT55",
@@ -188,8 +188,8 @@
       "activity_book_pages": [
         53
       ],
-      "objective": "Pada akhir PdP, murid dapat memberikan respons tepat kepada sekurang-kurangnya tiga daripada empat arahan atau pertanyaan ibu tentang keselamatan semasa bermain.",
-      "success_criteria": "3/4 respons menepati arahan atau pertanyaan",
+      "objective": "Pada akhir PdP, murid dapat memberikan respons tepat kepada sekurang-kurangnya tiga daripada empat arahan atau pertanyaan ibu tentang keselamatan semasa bermain secara sopan.",
+      "success_criteria": "3/4 respons menepati arahan atau pertanyaan dan sopan",
       "induction": "Guru memberi arahan ringkas tentang menjaga keselamatan di rumah.",
       "activities": [
         {
@@ -202,7 +202,7 @@
         },
         {
           "title": "Semakan individu",
-          "step": "Murid mendengar empat arahan atau pertanyaan dalam giliran rawak dan memberikan respons individu."
+          "step": "Murid mendengar empat arahan atau pertanyaan dalam giliran rawak dan memberikan respons individu; guru turut menilai kesopanan setiap respons."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti respons kendiri dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
@@ -212,8 +212,8 @@
       "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Arahan satu langkah dengan isyarat.",
       "enrichment": "Respons dua arahan berturutan.",
-      "reflection": "___ / ___ murid mencapai objektif (3/4 respons menepati arahan atau pertanyaan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Semakan langsung sumber BT cetak: BT 57 menunjukkan satu soalan dan kata bantu; soalan serta arahan tambahan ialah binaan guru, bukan transkripsi audio."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons menepati arahan atau pertanyaan dan sopan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 57 menunjukkan satu soalan dan kata bantu; soalan serta arahan tambahan ialah binaan guru, bukan transkripsi audio. Kriteria diperjelas mengikut istilah SP DK sebenar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT58",
@@ -358,8 +358,8 @@
       "activity_book_pages": [
         58
       ],
-      "objective": "Pada akhir PdP, murid dapat memberikan respons tepat kepada sekurang-kurangnya tiga daripada empat arahan atau pertanyaan berkaitan aktiviti kolaj di sekolah.",
-      "success_criteria": "3/4 respons menepati arahan atau pertanyaan",
+      "objective": "Pada akhir PdP, murid dapat memberikan respons tepat kepada sekurang-kurangnya tiga daripada empat arahan atau pertanyaan berkaitan aktiviti kolaj di sekolah secara sopan.",
+      "success_criteria": "3/4 respons menepati arahan atau pertanyaan dan sopan",
       "induction": "Guru memberi satu arahan kerja kumpulan.",
       "activities": [
         {
@@ -372,7 +372,7 @@
         },
         {
           "title": "Semakan individu",
-          "step": "Murid mendengar empat arahan atau pertanyaan berkaitan gambar dan memberi respons lisan atau tindakan yang sesuai secara individu."
+          "step": "Murid mendengar empat arahan atau pertanyaan berkaitan gambar dan memberi respons lisan atau tindakan yang sesuai secara individu; guru turut menilai kesopanan setiap respons."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti respons individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
@@ -382,8 +382,8 @@
       "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Arahan satu langkah dahulu.",
       "enrichment": "Respons arahan dua langkah.",
-      "reflection": "___ / ___ murid mencapai objektif (3/4 respons menepati arahan atau pertanyaan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Semakan langsung sumber BT cetak: BT 62–63 menunjukkan murid membuat kolaj bersama dan kata bantu arahan/pertanyaan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons menepati arahan atau pertanyaan dan sopan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 62–63 menunjukkan murid membuat kolaj bersama dan kata bantu arahan/pertanyaan. Kriteria diperjelas mengikut istilah SP DK sebenar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT64",
@@ -526,8 +526,8 @@
       "activity_book_pages": [
         64
       ],
-      "objective": "Pada akhir PdP, murid dapat membaca bahan dan memberikan sekurang-kurangnya tiga daripada empat respons yang sesuai berkaitan kunjungan perayaan.",
-      "success_criteria": "3/4 respons sesuai berdasarkan konteks bacaan",
+      "objective": "Pada akhir PdP, murid dapat membaca bahan dan memberikan sekurang-kurangnya tiga daripada empat respons yang sesuai berkaitan kunjungan perayaan secara sopan.",
+      "success_criteria": "3/4 respons sesuai berdasarkan konteks bacaan dan sopan",
       "induction": "Guru menunjukkan gambar keluarga menerima tetamu semasa perayaan.",
       "activities": [
         {
@@ -540,7 +540,7 @@
         },
         {
           "title": "Semakan individu",
-          "step": "Murid membaca bahan dan menjawab empat soalan respons konteks secara individu, termasuk satu tentang sambutan perayaan di rumah."
+          "step": "Murid membaca bahan dan menjawab empat soalan respons konteks secara individu, termasuk satu tentang sambutan perayaan di rumah; guru turut menilai kesopanan setiap respons."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti respons individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
@@ -550,8 +550,8 @@
       "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Dua pilihan respons.",
       "enrichment": "Jelaskan sebab respons tersebut sesuai.",
-      "reflection": "___ / ___ murid mencapai objektif (3/4 respons sesuai berdasarkan konteks bacaan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Semakan langsung sumber BT cetak: BT 69 memaparkan empat ayat dan satu soalan respons pengalaman perayaan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons sesuai berdasarkan konteks bacaan dan sopan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 69 memaparkan empat ayat dan satu soalan respons pengalaman perayaan. Kriteria diperjelas mengikut istilah SP DK sebenar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT70",
@@ -610,8 +610,8 @@
       "activity_book_pages": [
         66
       ],
-      "objective": "Pada akhir PdP, murid dapat memberikan respons tepat kepada sekurang-kurangnya tiga daripada empat arahan atau pertanyaan guru dalam persediaan persembahan sekolah.",
-      "success_criteria": "3/4 respons menepati arahan atau pertanyaan",
+      "objective": "Pada akhir PdP, murid dapat memberikan respons tepat kepada sekurang-kurangnya tiga daripada empat arahan atau pertanyaan guru dalam persediaan persembahan sekolah secara sopan.",
+      "success_criteria": "3/4 respons menepati arahan atau pertanyaan dan sopan",
       "induction": "Pamer gambar persediaan aktiviti sekolah.",
       "activities": [
         {
@@ -624,7 +624,7 @@
         },
         {
           "title": "Semakan individu",
-          "step": "Murid mendengar empat arahan atau pertanyaan binaan guru dan memberi respons individu yang sesuai."
+          "step": "Murid mendengar empat arahan atau pertanyaan binaan guru dan memberi respons individu yang sesuai; guru turut menilai kesopanan setiap respons."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti respons sendiri dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
@@ -634,8 +634,8 @@
       "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Mulakan dengan satu soalan mudah.",
       "enrichment": "Gabung dua arahan berturutan.",
-      "reflection": "___ / ___ murid mencapai objektif (3/4 respons menepati arahan atau pertanyaan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Semakan langsung sumber BT cetak: BT 72 memaparkan satu arahan, jawapan contoh dan kata bantu pertanyaan."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons menepati arahan atau pertanyaan dan sopan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 72 memaparkan satu arahan, jawapan contoh dan kata bantu pertanyaan. Kriteria diperjelas mengikut istilah SP DK sebenar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT73",
@@ -946,8 +946,8 @@
       "activity_book_pages": [
         74
       ],
-      "objective": "Pada akhir PdP, murid dapat membaca dialog dan memberikan sekurang-kurangnya tiga daripada empat respons yang sesuai berdasarkan konteks pameran kaligrafi.",
-      "success_criteria": "3/4 respons sesuai berdasarkan konteks bacaan",
+      "objective": "Pada akhir PdP, murid dapat membaca dialog dan memberikan sekurang-kurangnya tiga daripada empat respons yang sesuai berdasarkan konteks pameran kaligrafi secara sopan.",
+      "success_criteria": "3/4 respons sesuai berdasarkan konteks bacaan dan sopan",
       "induction": "Pamer contoh tulisan hiasan.",
       "activities": [
         {
@@ -960,7 +960,7 @@
         },
         {
           "title": "Semakan individu",
-          "step": "Murid membaca dialog lalu memberikan respons kepada empat situasi atau soalan berdasarkan konteks secara individu."
+          "step": "Murid membaca dialog lalu memberikan respons kepada empat situasi atau soalan berdasarkan konteks secara individu; guru turut menilai kesopanan setiap respons."
         }
       ],
       "closure": "Murid menunjukkan satu hasil daripada aktiviti respons individu dan guru membimbing pembetulan berdasarkan kriteria kejayaan.",
@@ -970,8 +970,8 @@
       "assessment": "Semakan prestasi individu berdasarkan setiap unsur kriteria kejayaan.",
       "remedial": "Sediakan pilihan respons.",
       "enrichment": "Nyatakan sebab menghargai seni tulisan.",
-      "reflection": "___ / ___ murid mencapai objektif (3/4 respons sesuai berdasarkan konteks bacaan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
-      "source_review_note": "Semakan langsung sumber BT cetak: BT 80 menyediakan dialog dalam enam gelembung ujaran."
+      "reflection": "___ / ___ murid mencapai objektif (3/4 respons sesuai berdasarkan konteks bacaan dan sopan). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.",
+      "source_review_note": "Semakan langsung sumber BT cetak: BT 80 menyediakan dialog dalam enam gelembung ujaran. Kriteria diperjelas mengikut istilah SP DK sebenar."
     },
     {
       "record_id": "BM-SJK-FASIH-BT81",
