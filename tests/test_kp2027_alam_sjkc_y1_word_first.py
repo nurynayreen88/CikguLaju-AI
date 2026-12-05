@@ -38,4 +38,13 @@ class AlamSJKCQA(unittest.TestCase):
         rph_word(inventory()[0],file,{"Refleksi":"Refleksi manual guru."})
         file.seek(0)
         self.assertEqual(Document(file).tables[0].rows[-1].cells[1].text,"Refleksi manual guru.")
+    def test_adapter_inventory_and_invalid_request(self):
+        from web import kp2027_alam_sjkc_y1 as a
+        self.assertEqual(a.CODE,"alam_sjkc")
+        self.assertEqual(len(a.public_items(a.inventory())),93)
+        for n in (0,94,"1",True):
+            with self.assertRaises(ValueError):
+                a.render_pair(n,{})
+
 if __name__=="__main__": unittest.main()
+
