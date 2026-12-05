@@ -7,7 +7,7 @@ from pathlib import Path
 
 from docx import Document
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.shared import Inches, Pt, Mm
+from docx.shared import Pt, Mm, RGBColor
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 
@@ -85,12 +85,15 @@ def build_word(record, target):
     s.left_margin = s.right_margin = Mm(13)
     s.footer_distance = Mm(5)
     normal = d.styles["Normal"]
-    normal.font.name, normal.font.size = "Liberation Sans", Pt(10)
+    normal.font.name, normal.font.size = "Liberation Sans", Pt(11)
     normal.paragraph_format.space_after = Pt(2)
     normal.paragraph_format.line_spacing = 1.0
     h = d.add_paragraph()
     h.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    h.add_run("RANCANGAN PENGAJARAN HARIAN").bold = True
+    title = h.add_run("Rancangan Pengajaran Harian")
+    title.bold = True
+    title.font.size = Pt(15)
+    title.font.color.rgb = RGBColor.from_string("254C6C")
     h.paragraph_format.space_after = Pt(4)
     table = d.add_table(rows=1, cols=2)
     table.style = "Table Grid"
@@ -98,11 +101,12 @@ def build_word(record, target):
     table.columns[0].width, table.columns[1].width = Mm(43), Mm(141)
     header = table.rows[0]
     a, b = header.cells
-    text_cell(a, "Kelas: __________\nTarikh/Hari: __________\nMasa: __________")
+    text_cell(a, "Kelas: __________\nTarikh/Hari: __________\nMasa: __________\nBil. Murid: __________")
     p = text_cell(b, "Bahasa Melayu SJK — Tahun 1")
     p.add_run("\nTema: " + record["theme"])
     p.add_run("\nSubtopik: " + record["subtopic"])
-    p.add_run("\nTajuk: " + record["title"])
+    p.add_run("\nTajuk: " + record["title"]).bold = True
+    shade(b, "F2F6FB")
     shade(a, "E8F0F6")
     def simple(label, value):
         add_row(table, label, [("", value)])
@@ -110,12 +114,16 @@ def build_word(record, target):
     simple("Standard Pembelajaran", record["standard_code"] + " " + SP[record["standard_code"]])
     simple("Objektif Pembelajaran", record["objective"])
     simple("Kriteria Kejayaan", record["success_criteria"])
-    simple("Set Induksi", record["induction"])
-    add_row(table, "Aktiviti PdP", [(str(i) + ". " + a["title"] + ": ", a["step"])
-                                   for i, a in enumerate(record["activities"], 1)])
-    simple("Penutup", record["closure"])
-    add_row(table, "Pemulihan / Pengayaan", [("Pemulihan: ", record["remedial"]), ("Pengayaan: ", record["enrichment"])])
-    add_row(table, "BBM / EMK / PAK21", [(k.upper()+": ",record[k]) for k in ("bbm","emk","pak21")])
+    simple("Set Induksi", "1. " + record["induction"])
+    activity_lines = []
+    for i, a in enumerate(record["activities"], 1):
+        activity_lines.extend([(f"Aktiviti {i}: " + a["title"], ""), ("", "1. " + a["step"])])
+    add_row(table, "Aktiviti Utama", activity_lines)
+    simple("Penutup", "1. " + record["closure"])
+    simple("Pemulihan", record["remedial"])
+    simple("Pengayaan", record["enrichment"])
+    for k in ("bbm", "emk", "pak21"):
+        simple(k.upper(), record[k])
     simple("Pentaksiran", record["assessment"])
     simple("Refleksi", record["reflection"])
     for row in table.rows:
