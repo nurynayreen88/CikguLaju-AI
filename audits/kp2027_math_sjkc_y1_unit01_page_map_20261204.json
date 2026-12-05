@@ -1,0 +1,389 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "dk_pdf_pages": [
+      34,
+      38,
+      40,
+      43,
+      45
+    ]
+  },
+  "unit": 1,
+  "unit_label": "Nombor",
+  "records": [
+    {
+      "unit": 1,
+      "printed_page": 1,
+      "pdf_page": 11,
+      "title": "Nombor di persekitaran",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Pemandangan jalan dengan nombor pada bangunan, papan tanda dan lampu isyarat.",
+      "teacher_adapted_task": "Murid mencari angka pada kad situasi persekitaran dan menyebutnya.",
+      "criterion": "Murid mengenal dan menyebut sekurang-kurangnya tiga nombor yang ditunjukkan.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 2,
+      "pdf_page": 12,
+      "title": "Nombor 1 hingga 5",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Kuantiti objek dalam taman permainan dipadankan dengan angka dan perkataan Cina.",
+      "teacher_adapted_task": "Murid membilang satu demi satu lima kumpulan pembilang, memadankan kad angka dan sebutan serta menulis angka.",
+      "criterion": "Empat daripada lima padanan kuantiti dan angka tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 3,
+      "pdf_page": 13,
+      "title": "Nombor 6 hingga 9",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Kumpulan pin, objek permainan, bola dan gelung.",
+      "teacher_adapted_task": "Murid menyusun objek dalam kumpulan 6 hingga 9, menunjuk setiap objek sekali ketika membilang, kemudian menulis angka.",
+      "criterion": "Tiga daripada empat kumpulan dibilang dan dilabel dengan betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 4,
+      "pdf_page": 14,
+      "title": "Sifar menunjukkan tiada",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Tiga bakul balingan pundi kacang; salah satu bakul kosong.",
+      "teacher_adapted_task": "Murid membanding bakul berisi dan kosong, menyebut kuantiti serta memadankan bakul kosong dengan angka 0.",
+      "criterion": "Murid menerangkan maksud sifar dan membuat tiga padanan betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 5,
+      "pdf_page": 15,
+      "title": "Sepuluh sa membentuk satu puluh",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Sepuluh batang dan blok asas sepuluh.",
+      "teacher_adapted_task": "Murid membilang sepuluh batang, mengikatnya menjadi satu berkas dan memadankan satu puluh dengan 10.",
+      "criterion": "Murid membina dua perwakilan 10 yang setara.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 6,
+      "pdf_page": 16,
+      "title": "Nombor 11 dan 12",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Bingkai sepuluh dan blok puluh-sa bagi 11 dan 12.",
+      "teacher_adapted_task": "Murid membina 11 dan 12 menggunakan satu puluh dan bilangan sa yang sesuai; menyebut dan menulis angka.",
+      "criterion": "Kedua-dua nombor diwakili dengan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 7,
+      "pdf_page": 17,
+      "title": "Nombor 13 hingga 20",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Model puluh dan sa bagi 13–20.",
+      "teacher_adapted_task": "Murid memilih kad angka dan membina nombor dengan berkas puluh dan pembilang sa; menerangkan 20 sebagai dua puluh.",
+      "criterion": "Empat daripada lima model nombor tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 8,
+      "pdf_page": 18,
+      "title": "Membilang sepuluh-sepuluh",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Dulang telur dan berkas puluh bagi 10,20,50,60.",
+      "teacher_adapted_task": "Murid membilang kumpulan sepuluh, mengisi angka pada kad dan menerangkan nilai setiap berkas.",
+      "criterion": "Empat kuantiti puluh dipadankan dengan angka betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 9,
+      "pdf_page": 19,
+      "title": "Nombor puluh hingga 100",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Gambar dulang telur dan berkas puluh; nilai yang belum dilabel hingga 100.",
+      "teacher_adapted_task": "Murid membina laluan puluh dengan kad 10–100, mengisi tempat kosong dan menyebut nilai 100.",
+      "criterion": "Lapan daripada sepuluh kad disusun dan disebut tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 10,
+      "pdf_page": 20,
+      "title": "Puluh dan sa",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Contoh 24 dan 25 melalui blok puluh-sa.",
+      "teacher_adapted_task": "Murid membina nombor dua digit lain menggunakan berkas dan pembilang, menyebut nilai puluh dan sa serta menulis nombor.",
+      "criterion": "Empat daripada lima nombor diwakili dengan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 11,
+      "pdf_page": 21,
+      "title": "Membilang menurun",
+      "standards": [
+        {
+          "code": "1.1.3",
+          "text": "Mengenal susunan nombor."
+        }
+      ],
+      "textbook_visual_evidence": "Ilustrasi tangga membilang menurun satu-satu dari 10 dan sepuluh-sepuluh dari 100.",
+      "teacher_adapted_task": "Murid menggerakkan token pada jalur nombor meja dan melengkapkan dua urutan menurun tanpa berlari di tangga.",
+      "criterion": "Murid melengkapkan dua urutan menurun dengan maksimum satu kesilapan.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 12,
+      "pdf_page": 22,
+      "title": "Banding kuantiti satu digit",
+      "standards": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Model blok bagi kuantiti sama, lebih dan kurang.",
+      "teacher_adapted_task": "Murid membentuk pasangan kumpulan objek, memadankan satu dengan satu dan menyatakan sama banyak, lebih atau kurang.",
+      "criterion": "Empat daripada lima perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 13,
+      "pdf_page": 23,
+      "title": "Banding nombor dua digit",
+      "standards": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Contoh dua nombor dengan puluh sama dan sa berbeza.",
+      "teacher_adapted_task": "Murid membina pasangan nombor dua digit berpandukan puluh dan sa; jika puluh sama, banding sa.",
+      "criterion": "Empat daripada lima pasangan dibanding dengan tepat dan satu alasan dinyatakan.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 14,
+      "pdf_page": 24,
+      "title": "Nilai terbesar dan terkecil",
+      "standards": [
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai nombor hingga 100."
+        }
+      ],
+      "textbook_visual_evidence": "Rekod bilangan lompatan tali murid untuk membanding tiga nombor.",
+      "teacher_adapted_task": "Murid menggunakan kad data simulasi lompatan, membanding puluh dahulu dan mengenal terbesar serta terkecil.",
+      "criterion": "Murid menentukan terbesar dan terkecil bagi dua set data dengan betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 15,
+      "pdf_page": 25,
+      "title": "Tertib menaik dan menurun",
+      "standards": [
+        {
+          "code": "1.1.3",
+          "text": "Mengenal susunan nombor."
+        }
+      ],
+      "textbook_visual_evidence": "Susunan lima kad nombor dua digit dalam dua arah.",
+      "teacher_adapted_task": "Murid menyusun satu set kad baharu menggunakan garis nombor dan membaca tertib menaik serta menurun.",
+      "criterion": "Kedua-dua susunan lima nombor tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 16,
+      "pdf_page": 26,
+      "title": "Susunan kad nombor",
+      "standards": [
+        {
+          "code": "1.1.3",
+          "text": "Mengenal susunan nombor."
+        }
+      ],
+      "textbook_visual_evidence": "Garis nombor, kad nombor dan gambar yang disusun mengikut angka.",
+      "teacher_adapted_task": "Murid menyusun kad bercampur, memeriksa kedudukan dengan garis nombor dan menjelaskan pembetulan.",
+      "criterion": "Empat daripada lima kad ditempatkan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 17,
+      "pdf_page": 27,
+      "title": "Melengkapkan urutan nombor",
+      "standards": [
+        {
+          "code": "1.1.3",
+          "text": "Mengenal susunan nombor."
+        }
+      ],
+      "textbook_visual_evidence": "Siri nombor satu-satu dan sepuluh-sepuluh dalam kedua-dua arah.",
+      "teacher_adapted_task": "Murid mengenal perubahan antara dua nombor bersebelahan dan mengisi tempat kosong dalam urutan baharu.",
+      "criterion": "Sekurang-kurangnya empat daripada lima tempat kosong tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 18,
+      "pdf_page": 28,
+      "title": "Kedudukan dalam barisan",
+      "standards": [
+        {
+          "code": "1.1.4",
+          "text": "Mengenal pasti kedudukan nombor."
+        }
+      ],
+      "textbook_visual_evidence": "Barisan murid dan kedudukan kenderaan berdasarkan warna.",
+      "teacher_adapted_task": "Murid menyusun sepuluh kad objek, menetapkan arah rujukan dan menyatakan kedudukan pertama hingga kesepuluh.",
+      "criterion": "Empat daripada lima kedudukan disebut tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 19,
+      "pdf_page": 29,
+      "title": "Ikatan nombor bagi jumlah kecil",
+      "standards": [
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan ikatan nombor satu digit."
+        }
+      ],
+      "textbook_visual_evidence": "Blok dua warna membentuk 4.",
+      "teacher_adapted_task": "Murid membina beberapa pasangan dua bahagian bagi jumlah 5 menggunakan pembilang dua warna, termasuk sifar.",
+      "criterion": "Murid menghasilkan tiga ikatan sah bagi jumlah 5.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 20,
+      "pdf_page": 30,
+      "title": "Bahagian dan keseluruhan",
+      "standards": [
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan ikatan nombor satu digit."
+        }
+      ],
+      "textbook_visual_evidence": "Domino dan rajah bahagian-keseluruhan bagi 6.",
+      "teacher_adapted_task": "Murid menggunakan dua kumpulan pembilang untuk membina ikatan 6 dan merekod setiap pasangan dalam rajah.",
+      "criterion": "Murid menghasilkan empat pasangan sah bagi 6.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 21,
+      "pdf_page": 31,
+      "title": "Ikatan nombor melebihi 10",
+      "standards": [
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan ikatan nombor satu digit."
+        }
+      ],
+      "textbook_visual_evidence": "Bingkai sepuluh untuk dua nombor satu digit yang membentuk 12 dan 15; latihan ikatan 7.",
+      "teacher_adapted_task": "Murid menggunakan dua bingkai sepuluh untuk membina pasangan satu digit bagi jumlah 11–18; melengkapkan satu rajah ikatan kecil.",
+      "criterion": "Tiga daripada empat ikatan nombor sah.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 1,
+      "printed_page": 22,
+      "pdf_page": 32,
+      "title": "Pengukuhan nombor",
+      "standards": [
+        {
+          "code": "1.1.1",
+          "text": "Menamakan nombor hingga 100."
+        },
+        {
+          "code": "1.1.2",
+          "text": "Membandingkan nilai nombor hingga 100."
+        },
+        {
+          "code": "1.1.3",
+          "text": "Mengenal susunan nombor."
+        },
+        {
+          "code": "1.1.4",
+          "text": "Mengenal pasti kedudukan nombor."
+        },
+        {
+          "code": "1.2.1",
+          "text": "Menyatakan ikatan nombor satu digit."
+        }
+      ],
+      "textbook_visual_evidence": "Permainan papan dengan tugasan membilang, membanding, menyusun, kedudukan dan ikatan.",
+      "teacher_adapted_task": "Murid menggunakan papan permainan ciptaan guru dan menyelesaikan satu tugasan bagi setiap lima kemahiran; rakan menyemak dengan bahan maujud.",
+      "criterion": "Murid menjawab empat daripada lima tugasan dengan tepat; guru merekod kemahiran yang memerlukan bimbingan.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "22 page-level teaching anchors, not final lesson allocation; teacher activities are original adaptations. Printed page 1 is unit introduction. All five DK SP confirmed from actual source."
+}

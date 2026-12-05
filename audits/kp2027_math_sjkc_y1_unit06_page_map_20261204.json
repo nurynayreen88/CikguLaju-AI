@@ -1,0 +1,274 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "unit": 6,
+  "unit_label": "Ukuran Panjang",
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "dk_pdf_pages": [
+      119,
+      122,
+      124,
+      126,
+      129
+    ]
+  },
+  "records": [
+    {
+      "unit": 6,
+      "printed_page": 93,
+      "pdf_page": 104,
+      "title": "Panjang dan tinggi objek",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+          "dk_pdf_page": 119
+        }
+      ],
+      "textbook_visual_evidence": "Murid menyusun cawan dengan ketinggian berlainan di meja.",
+      "teacher_adapted_task": "Murid mengenal titik mula dan akhir bagi panjang atau tinggi objek serta mengukur dengan blok seragam.",
+      "criterion": "Tiga objek diukur dari hujung ke hujung dengan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 94,
+      "pdf_page": 105,
+      "title": "Tapak kaki dan jengkal",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+          "dk_pdf_page": 119
+        }
+      ],
+      "textbook_visual_evidence": "Ukuran jarak menggunakan tapak dan jengkal.",
+      "teacher_adapted_task": "Murid mengukur laluan pendek yang selamat dan permukaan meja dengan tapak atau jengkal tanpa jurang.",
+      "criterion": "Dua ukuran dilakukan mengikut tatacara.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 95,
+      "pdf_page": 106,
+      "title": "Langkah, depa dan hasta",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+          "dk_pdf_page": 119
+        }
+      ],
+      "textbook_visual_evidence": "Murid mengukur jarak berjalan, depa dan hasta.",
+      "teacher_adapted_task": "Murid menggunakan unit badan pada objek sesuai, merekod unit dan bilangan dari hujung ke hujung.",
+      "criterion": "Tiga ukuran bersama unit tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 96,
+      "pdf_page": 107,
+      "title": "Ukuran berbeza bagi objek sama",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+          "dk_pdf_page": 119
+        }
+      ],
+      "textbook_visual_evidence": "Dua murid mendapat bilangan hasta atau jengkal berbeza.",
+      "teacher_adapted_task": "Murid mengukur meja menggunakan jengkal sendiri dan rakan, menerangkan sebab bilangan berbeza.",
+      "criterion": "Murid menerangkan perbezaan saiz unit sebagai sebab bacaan berlainan.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 97,
+      "pdf_page": 108,
+      "title": "Objek bukan piawai",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+          "dk_pdf_page": 119
+        }
+      ],
+      "textbook_visual_evidence": "Papan diukur menggunakan klip kertas dan pemadam.",
+      "teacher_adapted_task": "Murid mengukur panjang buku dengan klip seragam dan pemadam seragam secara berasingan tanpa bertindih.",
+      "criterion": "Dua ukuran direkod tepat beserta unit.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 98,
+      "pdf_page": 109,
+      "title": "Banding dua panjang",
+      "standards": [
+        {
+          "code": "6.1.2",
+          "text": "Membanding ukuran panjang menggunakan objek bukan piawai.",
+          "dk_pdf_page": 122
+        }
+      ],
+      "textbook_visual_evidence": "Pen dan pensel dibanding menggunakan blok seragam.",
+      "teacher_adapted_task": "Murid mengukur dua alat tulis dengan blok sama, menyatakan lebih panjang atau pendek.",
+      "criterion": "Tiga daripada empat perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 99,
+      "pdf_page": 110,
+      "title": "Banding tiga objek",
+      "standards": [
+        {
+          "code": "6.1.2",
+          "text": "Membanding ukuran panjang menggunakan objek bukan piawai.",
+          "dk_pdf_page": 122
+        }
+      ],
+      "textbook_visual_evidence": "Tangram, teka-teki dan papan permainan diukur menggunakan klip.",
+      "teacher_adapted_task": "Murid mengukur tiga kad dengan klip sama dan mengenal yang paling panjang serta paling pendek.",
+      "criterion": "Ketiga-tiga ukuran serta pilihan terbesar dan terkecil tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 100,
+      "pdf_page": 111,
+      "title": "Banding tinggi objek",
+      "standards": [
+        {
+          "code": "6.1.2",
+          "text": "Membanding ukuran panjang menggunakan objek bukan piawai.",
+          "dk_pdf_page": 122
+        }
+      ],
+      "textbook_visual_evidence": "Mangkuk, cawan dan jag dibanding menggunakan blok.",
+      "teacher_adapted_task": "Murid menyusun tiga bekas selamat atas permukaan rata, mengukur tinggi dengan blok sama dan membanding.",
+      "criterion": "Tiga daripada empat pernyataan perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 101,
+      "pdf_page": 112,
+      "title": "Mengenal sentimeter",
+      "standards": [
+        {
+          "code": "6.2.1",
+          "text": "Mengenal unit panjang.",
+          "dk_pdf_page": 124
+        }
+      ],
+      "textbook_visual_evidence": "Senggatan pembaris; jarak satu senggatan besar ialah 1 cm.",
+      "teacher_adapted_task": "Murid menunjuk jarak antara nombor berturutan pada pembaris dan menyebut sentimeter; memadankan kad ukuran.",
+      "criterion": "Empat daripada lima bacaan senggatan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 102,
+      "pdf_page": 113,
+      "title": "Mengukur bermula dari sifar",
+      "standards": [
+        {
+          "code": "6.2.2",
+          "text": "Mengukur unit panjang.",
+          "dk_pdf_page": 126
+        }
+      ],
+      "textbook_visual_evidence": "Pengasah dan pensel disejajarkan dengan tanda 0.",
+      "teacher_adapted_task": "Murid meletakkan hujung objek pada sifar pembaris, membaca hujung satu lagi dan menulis cm.",
+      "criterion": "Empat daripada lima ukuran tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 103,
+      "pdf_page": 114,
+      "title": "Mengukur jarak antara senggatan",
+      "standards": [
+        {
+          "code": "6.2.2",
+          "text": "Mengukur unit panjang.",
+          "dk_pdf_page": 126
+        }
+      ],
+      "textbook_visual_evidence": "Buku nota bermula pada 2 dan berakhir pada 10.",
+      "teacher_adapted_task": "Murid membilang selang sentimeter antara dua hujung pada pembaris; membanding dengan ukuran bermula sifar tanpa memerlukan operasi tolak.",
+      "criterion": "Tiga daripada empat panjang tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 104,
+      "pdf_page": 115,
+      "title": "Banding panjang dalam cm",
+      "standards": [
+        {
+          "code": "6.2.3",
+          "text": "Membandingkan ukuran panjang hingga tiga objek.",
+          "dk_pdf_page": 129
+        }
+      ],
+      "textbook_visual_evidence": "Sudu, pisau meja dan garpu diukur menggunakan pembaris.",
+      "teacher_adapted_task": "Murid menggunakan tiga alat tulis selamat, mengukur dalam cm dan menyatakan lebih panjang, pendek atau sama.",
+      "criterion": "Empat daripada lima perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 105,
+      "pdf_page": 116,
+      "title": "Banding tinggi dalam cm",
+      "standards": [
+        {
+          "code": "6.2.3",
+          "text": "Membandingkan ukuran panjang hingga tiga objek.",
+          "dk_pdf_page": 129
+        }
+      ],
+      "textbook_visual_evidence": "Lampu, kipas dan televisyen dengan garis tinggi dalam cm.",
+      "teacher_adapted_task": "Murid menggunakan gambar berskala dan tiga objek kecil, menentukan tinggi paling tinggi dan paling rendah.",
+      "criterion": "Empat daripada lima perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 6,
+      "printed_page": 106,
+      "pdf_page": 117,
+      "title": "Pengukuhan ukuran",
+      "standards": [
+        {
+          "code": "6.1.1",
+          "text": "Mengukur panjang menggunakan unit bukan piawai dan objek bukan piawai.",
+          "dk_pdf_page": 119
+        },
+        {
+          "code": "6.1.2",
+          "text": "Membanding ukuran panjang menggunakan objek bukan piawai.",
+          "dk_pdf_page": 122
+        },
+        {
+          "code": "6.2.2",
+          "text": "Mengukur unit panjang.",
+          "dk_pdf_page": 126
+        },
+        {
+          "code": "6.2.3",
+          "text": "Membandingkan ukuran panjang hingga tiga objek.",
+          "dk_pdf_page": 129
+        }
+      ],
+      "textbook_visual_evidence": "Cabaran mencari objek sama panjang, lebih pendek atau lebih tinggi serta mengukur meja.",
+      "teacher_adapted_task": "Murid menyelesaikan empat stesen ukuran menggunakan unit bukan piawai dan pembaris, menyatakan perbandingan.",
+      "criterion": "Tiga daripada empat tugasan lengkap dengan unit dan perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "Actual printed pages visually inspected against PDF. Exact DK SP wording. Original teacher adaptations; lesson allocation and academic review pending."
+}

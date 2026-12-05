@@ -1,0 +1,245 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "unit": 7,
+  "unit_label": "Data",
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "dk_pdf_pages": [
+      135,
+      137,
+      141
+    ]
+  },
+  "records": [
+    {
+      "unit": 7,
+      "printed_page": 107,
+      "pdf_page": 118,
+      "title": "Mengumpul dan mengasing objek",
+      "standards": [
+        {
+          "code": "7.1.1",
+          "text": "Mengumpul maklumat berdasarkan situasi harian.",
+          "dk_pdf_page": 135
+        }
+      ],
+      "textbook_visual_evidence": "Murid mengasingkan bola, alat tulis, pakaian dan buku.",
+      "teacher_adapted_task": "Murid mengelaskan set objek simulasi mengikut kategori dan membilang setiap kategori.",
+      "criterion": "Empat kategori direkod tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 108,
+      "pdf_page": 119,
+      "title": "Rekod maklumat dengan gundal",
+      "standards": [
+        {
+          "code": "7.1.1",
+          "text": "Mengumpul maklumat berdasarkan situasi harian.",
+          "dk_pdf_page": 135
+        }
+      ],
+      "textbook_visual_evidence": "Jadual kategori objek, gundal dan bilangan.",
+      "teacher_adapted_task": "Murid menggunakan satu tanda bagi setiap objek dan mengumpulkan gundal dalam lima, menulis jumlah.",
+      "criterion": "Empat baris jadual tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 109,
+      "pdf_page": 120,
+      "title": "Mengumpul data dalam laluan",
+      "standards": [
+        {
+          "code": "7.1.1",
+          "text": "Mengumpul maklumat berdasarkan situasi harian.",
+          "dk_pdf_page": 135
+        }
+      ],
+      "textbook_visual_evidence": "Permainan labirin buah dan jadual rekod.",
+      "teacher_adapted_task": "Murid menelusuri laluan rekaan guru, merekod setiap simbol buah sekali dan melengkapkan jadual.",
+      "criterion": "Empat kategori direkod tanpa kiraan berganda.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 110,
+      "pdf_page": 121,
+      "title": "Jadual kepada piktograf",
+      "standards": [
+        {
+          "code": "7.1.2",
+          "text": "Memahami piktograf.",
+          "dk_pdf_page": 135
+        }
+      ],
+      "textbook_visual_evidence": "Jadual objek dipindahkan kepada piktograf satu simbol satu objek.",
+      "teacher_adapted_task": "Murid memindahkan jadual ringkas kepada piktograf menggunakan pelekat dan petunjuk satu simbol satu unit.",
+      "criterion": "Semua empat baris sepadan dengan jadual.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 111,
+      "pdf_page": 122,
+      "title": "Petunjuk satu dan sepuluh",
+      "standards": [
+        {
+          "code": "7.1.2",
+          "text": "Memahami piktograf.",
+          "dk_pdf_page": 135
+        },
+        {
+          "code": "7.1.3",
+          "text": "Membaca dan mendapatkan maklumat daripada piktograf.",
+          "dk_pdf_page": 137
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf jualan pensel dengan satu simbol mewakili sepuluh.",
+      "teacher_adapted_task": "Murid membanding dua piktograf dengan bilangan simbol sama tetapi petunjuk berlainan, membilang satu-satu atau sepuluh-sepuluh.",
+      "criterion": "Empat daripada lima tafsiran petunjuk tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 112,
+      "pdf_page": 123,
+      "title": "Membaca piktograf satu unit",
+      "standards": [
+        {
+          "code": "7.1.3",
+          "text": "Membaca dan mendapatkan maklumat daripada piktograf.",
+          "dk_pdf_page": 137
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf hasil ciptaan murid; satu simbol mewakili seorang.",
+      "teacher_adapted_task": "Murid membaca tajuk dan petunjuk, membilang simbol serta mengenal kategori paling sedikit.",
+      "criterion": "Empat daripada lima maklumat tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 113,
+      "pdf_page": 124,
+      "title": "Membaca piktograf sepuluh unit",
+      "standards": [
+        {
+          "code": "7.1.3",
+          "text": "Membaca dan mendapatkan maklumat daripada piktograf.",
+          "dk_pdf_page": 137
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf simpanan dengan satu simbol mewakili 10 sen.",
+      "teacher_adapted_task": "Murid membilang sepuluh-sepuluh bagi setiap baris dan semua simbol bersama; mengenal hari paling banyak.",
+      "criterion": "Empat daripada lima tafsiran tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 114,
+      "pdf_page": 125,
+      "title": "Mentafsir data kitar semula",
+      "standards": [
+        {
+          "code": "7.1.3",
+          "text": "Membaca dan mendapatkan maklumat daripada piktograf.",
+          "dk_pdf_page": 137
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf bahan kitar semula dengan satu simbol mewakili sepuluh objek.",
+      "teacher_adapted_task": "Murid membaca petunjuk, mencari kategori paling banyak dan sedikit, membilang semua simbol sepuluh-sepuluh.",
+      "criterion": "Empat daripada lima maklumat tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 115,
+      "pdf_page": 126,
+      "title": "Banding maklumat piktograf",
+      "standards": [
+        {
+          "code": "7.1.3",
+          "text": "Membaca dan mendapatkan maklumat daripada piktograf.",
+          "dk_pdf_page": 137
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf pingat empat pasukan, petunjuk satu pingat.",
+      "teacher_adapted_task": "Murid memadankan simbol antara dua baris, membilang baki simbol dan mengenal nilai sama tanpa operasi tolak.",
+      "criterion": "Empat daripada lima perbandingan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 116,
+      "pdf_page": 127,
+      "title": "Masalah piktograf: jumlah satu unit",
+      "standards": [
+        {
+          "code": "7.1.4",
+          "text": "Menyelesaikan masalah yang melibatkan situasi harian.",
+          "dk_pdf_page": 141
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf jenis buku dan jumlah dua kategori melalui hitungan simbol.",
+      "teacher_adapted_task": "Murid menghimpunkan simbol dua kategori dan membilang semuanya satu-satu mengikut petunjuk, tanpa ayat operasi tambah.",
+      "criterion": "Tiga daripada empat jumlah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 117,
+      "pdf_page": 128,
+      "title": "Masalah piktograf: beza sepuluh unit",
+      "standards": [
+        {
+          "code": "7.1.4",
+          "text": "Menyelesaikan masalah yang melibatkan situasi harian.",
+          "dk_pdf_page": 141
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf kerja rumah; satu simbol mewakili sepuluh murid.",
+      "teacher_adapted_task": "Murid memadankan simbol dua kategori satu dengan satu lalu membilang simbol tidak berpasangan sepuluh-sepuluh, tanpa operasi tolak.",
+      "criterion": "Tiga daripada empat beza tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 118,
+      "pdf_page": 129,
+      "title": "Masalah piktograf: beza satu unit",
+      "standards": [
+        {
+          "code": "7.1.4",
+          "text": "Menyelesaikan masalah yang melibatkan situasi harian.",
+          "dk_pdf_page": 141
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf anak pokok ditanam pada tiga hari.",
+      "teacher_adapted_task": "Murid memadankan simbol bagi dua hari dan membilang simbol yang berbaki satu-satu.",
+      "criterion": "Tiga daripada empat penyelesaian tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 7,
+      "printed_page": 119,
+      "pdf_page": 130,
+      "title": "Masalah piktograf: jumlah sepuluh unit",
+      "standards": [
+        {
+          "code": "7.1.4",
+          "text": "Menyelesaikan masalah yang melibatkan situasi harian.",
+          "dk_pdf_page": 141
+        }
+      ],
+      "textbook_visual_evidence": "Piktograf cita-cita murid dengan satu simbol mewakili sepuluh murid.",
+      "teacher_adapted_task": "Murid membilang semua simbol dalam piktograf baharu sepuluh-sepuluh dan menerangkan petunjuk, tanpa operasi tambah.",
+      "criterion": "Tiga daripada empat jumlah tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "Actual printed pages visually inspected against PDF. Exact DK SP wording. Original teacher adaptations; lesson allocation and academic review pending."
+}

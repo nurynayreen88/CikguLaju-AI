@@ -7,6 +7,7 @@
 <meta name="cikgulaju-english-sjk-enabled" content="0">
 <meta name="cikgulaju-moral-sjkc-enabled" content="0">
 <meta name="cikgulaju-pj-sjkc-enabled" content="0">
+<meta name="cikgulaju-math-sjkc-enabled" content="0">
 <title>CikguLaju AI — Web</title>
 <link rel="icon" type="image/svg+xml" href="/assets/cikgulaju-logo.svg">
 <style>
@@ -2144,7 +2145,7 @@ const kp2027PilotGroup=document.getElementById("kp2027-pilot-group");
 const kp2027PilotActions=document.getElementById("kp2027-pilot-downloads");
 const kp2027PilotStatus=document.getElementById("kp2027-pilot-status");
 const kp2027PilotButtons=[document.getElementById("kp2027-pilot-word"),document.getElementById("kp2027-pilot-pdf")];
-const kp2027PilotRoutes={MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",PJ_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2",ENGLISH_SJK_KP2027:"/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",MORAL_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab",PI_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-islam"};
+const kp2027PilotRoutes={MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",MATH_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/matematik-sjkc",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",PJ_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2",ENGLISH_SJK_KP2027:"/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",MORAL_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab",PI_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-islam"};
 let kp2027PilotEpoch=0,kp2027PilotInventory=null,kp2027PilotBusy=false;
 // Match the 2027 school calendar: Kedah, Kelantan and Terengganu are A.
 function kp2027GroupForState(value){
@@ -2641,6 +2642,7 @@ year.addEventListener("change",async()=>{
    {value:"BM_SK_KP2027",label:"Bahasa Melayu SK (KP2027)"},
    {value:"PJ_KP2027",label:"Pendidikan Jasmani (KP2027)"},
    ...(document.querySelector('meta[name="cikgulaju-pj-sjkc-enabled"]')?.content==="1"?[{value:"PJ_SJKC_KP2027",label:"Pendidikan Jasmani SJKC"}]:[]),
+   ...(document.querySelector('meta[name="cikgulaju-math-sjkc-enabled"]')?.content==="1"?[{value:"MATH_SJKC_KP2027",label:"Matematik SJKC"}]:[]),
    {value:"ENGLISH_SK_KP2027",label:"Bahasa Inggeris SK — V1 (KP2027)"},
    ...(document.querySelector('meta[name="cikgulaju-english-v2-enabled"]')?.content==="1"?[{value:"ENGLISH_SK_KP2027_V2",label:"Bahasa Inggeris SK — V2 (Text Book Based)"}]:[]),
    ...(document.querySelector('meta[name="cikgulaju-english-sjk-enabled"]')?.content==="1"?[{value:"ENGLISH_SJK_KP2027",label:"Bahasa Inggeris SJK"}]:[]),
@@ -2726,6 +2728,9 @@ async function loadRphSubject(_event,legacyBank=false){
     inventory={groups:data.groups,items:data.items};
    }else if(code==="PJ_SJKC_KP2027"){
     if(data.label!=="Pendidikan Jasmani SJKC"||data.lessons?.length!==64||!kp2027ValidList(data.lessons,64)||!kp2027ValidEntries(data.items,data.lessons,64))throw Error("Padanan Pendidikan Jasmani SJKC belum lengkap.");
+    inventory={lessons:data.lessons,items:data.items};
+   }else if(code==="MATH_SJKC_KP2027"){
+    if(data.label!=="Matematik SJKC"||data.lessons?.length!==125||!kp2027ValidList(data.lessons,125)||!kp2027ValidEntries(data.items,data.lessons,125))throw Error("Padanan Matematik SJKC belum lengkap.");
     inventory={lessons:data.lessons,items:data.items};
    }else if(code==="PI_KP2027"){
     if(!kp2027ValidList(data.lessons,113)||!kp2027ValidEntries(data.items,data.lessons,113))
@@ -2942,11 +2947,11 @@ async function kp2027DownloadVariant(format,variant){
   }
   const documentBlob=await response.blob();
   if(format==="word"&&revision===kp2027PilotEpoch){
-   const labels={MATH_KP2027:"Matematik SK",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",PJ_SJKC_KP2027:"Pendidikan Jasmani SJKC",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",ENGLISH_SK_KP2027_V2:"Bahasa Inggeris SK",ENGLISH_SJK_KP2027:"Bahasa Inggeris SJK",MORAL_KP2027:"Pendidikan Moral",MORAL_SJKC_KP2027:"Pendidikan Moral SJKC",ARABIC_KP2027:"Bahasa Arab",PI_KP2027:"Pendidikan Islam"};
+   const labels={MATH_KP2027:"Matematik SK",MATH_SJKC_KP2027:"Matematik SJKC",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",PJ_SJKC_KP2027:"Pendidikan Jasmani SJKC",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",ENGLISH_SK_KP2027_V2:"Bahasa Inggeris SK",ENGLISH_SJK_KP2027:"Bahasa Inggeris SJK",MORAL_KP2027:"Pendidikan Moral",MORAL_SJKC_KP2027:"Pendidikan Moral SJKC",ARABIC_KP2027:"Bahasa Arab",PI_KP2027:"Pendidikan Islam"};
    offerErphDownloadedWord(documentBlob,{teaching_date:teacherPayload.teacher_date,class_name:teacherPayload.teacher_class,subject_name:labels[code],start_time:teacherPayload.teacher_start,end_time:teacherPayload.teacher_end,rph_format:variant==="5p"?"5p":"biasa"},status);
   }
   const ext=format==="pdf"?"pdf":"docx";
-  const stem=code==="MATH_KP2027"?"MATH_T1":code==="BM_SK_KP2027"?"BM_SK_T1":code==="PJ_KP2027"?"PJ_T1":code==="PJ_SJKC_KP2027"?"PJ_SJKC_T1":code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="ENGLISH_SK_KP2027_V2"?"ENGLISH_SK_T1_V2_TEXT_BOOK":code==="ENGLISH_SJK_KP2027"?"ENGLISH_SJK_T1":code==="MORAL_KP2027"?"MORAL_T1":code==="MORAL_SJKC_KP2027"?"MORAL_SJKC_T1":code==="ARABIC_KP2027"?"ARABIC_T1":code==="PI_KP2027"?"PI_T1":"ALAM_T1";
+  const stem=code==="MATH_KP2027"?"MATH_T1":code==="MATH_SJKC_KP2027"?"MATH_SJKC_T1":code==="BM_SK_KP2027"?"BM_SK_T1":code==="PJ_KP2027"?"PJ_T1":code==="PJ_SJKC_KP2027"?"PJ_SJKC_T1":code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="ENGLISH_SK_KP2027_V2"?"ENGLISH_SK_T1_V2_TEXT_BOOK":code==="ENGLISH_SJK_KP2027"?"ENGLISH_SJK_T1":code==="MORAL_KP2027"?"MORAL_T1":code==="MORAL_SJKC_KP2027"?"MORAL_SJKC_T1":code==="ARABIC_KP2027"?"ARABIC_T1":code==="PI_KP2027"?"PI_T1":"ALAM_T1";
   const fileName="CIKGULAJU_KP2027_"+stem+"_PDP"+String(value).padStart(3,"0")+(alam5p||payload.rph_variant==="5p"?"_5P":payload.rph_variant==="V2_DARAT"?"_AKUATIK_V2":"")+"."+ext;
   const fileUrl=URL.createObjectURL(documentBlob),anchor=document.createElement("a");
   anchor.href=fileUrl;anchor.download=fileName;anchor.click();
@@ -3536,7 +3541,7 @@ async function loadRptCatalog(){
   // 56-source KSSR RPT catalog and its counters remain unchanged.
   if(Array.isArray(data.kp2027_rpt_available)){
    for(const item of data.kp2027_rpt_available){
-    if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc"].includes(item.code)||
+    if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","math_sjkc"].includes(item.code)||
        item.kp2027_combined!==true||
        item.year!==1||item.pdf_ready!==true||item.docx_ready!==true)continue;
     const entry={item:{code:item.code,label:item.label},year:item,curriculum:"kp2027"};
@@ -3563,7 +3568,7 @@ function rptChoice(){
 }
 function rptKP2027Choice(entry){
  return Boolean(entry?.year?.year===1&&entry.curriculum==="kp2027"&&
-  ["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc"].includes(entry.item.code)&&
+  ["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","math_sjkc"].includes(entry.item.code)&&
   entry.year.kp2027_combined===true&&entry.year.pdf_ready===true);
 }
 function rptKP2027Url(entry,fmt){
@@ -3574,6 +3579,7 @@ function rptKP2027DownloadName(entry,fmt){
  if(!rptKP2027Choice(entry)||!["pdf","docx"].includes(fmt))return null;
  // Keep the one-tap browser download name identical to the SHA-checked
  // server attachment. An empty <a download> chooses a short URL basename.
+ if(entry.item.code==="math_sjkc")return "CIKGULAJU_KP2027_MATH_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="pj_sjkc")return "CIKGULAJU_KP2027_PJ_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="moral_sjkc")return "CIKGULAJU_KP2027_MORAL_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="english_sjk")return "CIKGULAJU_RPT_KP2027_ENGLISH_SJK_YEAR1."+fmt;

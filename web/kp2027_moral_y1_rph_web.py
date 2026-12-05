@@ -118,10 +118,15 @@ def check_production(*, full=True):
     except Exception as exc:
         log.warning("KP2027_MORAL_Y1_PILOT_PENDING %s",type(exc).__name__)
 
-def create_blueprint(*, sjkc=False, pj_sjkc=False):
-    if sjkc and pj_sjkc:
+def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False):
+    if sum((sjkc,pj_sjkc,math_sjkc))>1:
         raise ValueError("Choose only one SJKC edition")
-    if pj_sjkc:
+    if math_sjkc:
+        from web import kp2027_math_sjkc_y1 as textbook
+        bp=Blueprint("kp2027_math_sjkc_y1_rph",__name__)
+        prefix="/api/kp2027/sjkc/tahun-1/matematik-sjkc"
+        stem="CIKGULAJU_KP2027_MATH_SJKC_T1"
+    elif pj_sjkc:
         from web import kp2027_pj_sjkc_y1 as textbook
         bp=Blueprint("kp2027_pj_sjkc_y1_rph",__name__)
         prefix="/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc"
@@ -131,7 +136,7 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False):
         bp=Blueprint("kp2027_moral_sjkc_y1_rph" if sjkc else "kp2027_moral_y1_rph",__name__)
         prefix="/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc" if sjkc else "/api/kp2027/sk/tahun-1/pendidikan-moral"
         stem="CIKGULAJU_KP2027_MORAL_SJKC_T1" if sjkc else "CIKGULAJU_KP2027_MORAL_Y1"
-    textbook_edition=sjkc or pj_sjkc
+    textbook_edition=sjkc or pj_sjkc or math_sjkc
     flag=textbook.FLAG if textbook_edition else FLAG
     subject_label=textbook.LABEL if textbook_edition else "Pendidikan Moral KP2027"
 
@@ -169,7 +174,7 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False):
             if textbook_edition:
                 rows=textbook.inventory()
                 return jsonify({"lessons":sorted(rows),"items":textbook.public_items(rows),
-                    "source":"kp2027-pj-sjkc-y1-textbook" if pj_sjkc else "kp2027-moral-sjkc-y1-textbook","label":textbook.LABEL,
+                    "source":"kp2027-math-sjkc-y1-textbook" if math_sjkc else "kp2027-pj-sjkc-y1-textbook" if pj_sjkc else "kp2027-moral-sjkc-y1-textbook","label":textbook.LABEL,
                     "academic_status":"SEMAKAN PELAKSANAAN"})
             rows={n:row for n,row in inventory().items() if released(n)}
         except (ValueError,KeyError,OSError):

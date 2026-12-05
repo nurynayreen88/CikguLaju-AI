@@ -151,6 +151,7 @@ let englishV2Enabled=false;
 let englishSjkEnabled=false;
 let moralSjkcEnabled=false;
 let pjSjkcEnabled=false;
+let mathSjkcEnabled=false;
 const bmLegacySwitch={hidden:true,textContent:"",addEventListener(event,fn){listeners["bmLegacy."+event]=fn;}};
 const thematicItems=[
  [1,1,"Kekeluargaan","Mendengar"],[2,1,"Kekeluargaan","Bertutur"],[34,2,"Kemasyarakatan","Mendengar"],[68,3,"Kesihatan dan Kebersihan","Mendengar"],[101,4,"Keselamatan","Mendengar"],[130,5,"Perpaduan","Mendengar"],[153,6,"Kebudayaan, Kesenian dan Estetika","Mendengar"]
@@ -178,6 +179,7 @@ const ctx={
     if(selector==='meta[name="cikgulaju-english-v2-enabled"]')return {content:englishV2Enabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-english-sjk-enabled"]')return {content:englishSjkEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-moral-sjkc-enabled"]')return {content:moralSjkcEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-math-sjkc-enabled"]')return {content:mathSjkcEnabled?"1":"0"};
     assert.equal(selector,'meta[name="cikgulaju-pj-sjkc-enabled"]');
     return {content:pjSjkcEnabled?"1":"0"};
   },
@@ -190,6 +192,10 @@ const ctx={
  async fetch(url,options){
   kpPilotRequests.push({url,options});
   if(url==="/api/web/teacher/profile")return {ok:true,json:async()=>({})};
+  if(url.endsWith("/matematik-sjkc/available")){
+   const lessons=Array.from({length:125},(_,i)=>i+1);
+   return {ok:true,json:async()=>({label:"Matematik SJKC",lessons,items:lessons.map(no=>({no,unit:no<=24?"Unit 1: Nombor":"Unit 2: Operasi",tajuk:`Tajuk ${no}`,sp:no<=24?"1.1.1":"2.1.1"}))})};
+  }
   if(url.endsWith("/matematik/available"))return {ok:true,json:async()=>({
    groups:{A:[1,2],B:[]},
    items:{
@@ -310,6 +316,24 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  pjSjkcEnabled=false;
  await listeners["year.change"]();
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
+ assert.ok(!subject.options.some(x=>x.value==="MATH_SJKC_KP2027"));
+ mathSjkcEnabled=true;
+ await listeners["year.change"]();
+ assert.equal(subject.options.find(x=>x.value==="MATH_SJKC_KP2027")?.label,"Matematik SJKC");
+ assert.ok(subject.options.some(x=>x.value==="MATH_KP2027"));
+ assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
+ subject.value="MATH_SJKC_KP2027";
+ await listeners["subject.change"]();
+ assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sjkc/tahun-1/matematik-sjkc/available");
+ assert.equal(kpPilotGroup.hidden,true);
+ assert.deepEqual(unit.options.map(x=>x.value),["","Unit 1: Nombor","Unit 2: Operasi"]);
+ unit.value="Unit 1: Nombor";
+ await listeners["unit.change"]();
+ assert.equal(lesson.options.length,25);
+ assert.equal(lesson.options[24].value,"24");
+ mathSjkcEnabled=false;
+ await listeners["year.change"]();
+ assert.ok(!subject.options.some(x=>x.value==="MATH_SJKC_KP2027"));
  subject.value="MATH_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.filter(item=>item.url!=="/api/web/teacher/profile").at(-1).url,"/api/kp2027/sk/tahun-1/matematik/available");

@@ -25,6 +25,7 @@ from web import kp2027_english_y1_v2_rpt as english_v2_rpt
 from web import kp2027_english_sjk_y1_compact as english_sjk
 from web import kp2027_moral_sjkc_y1 as moral_sjkc
 from web import kp2027_pj_sjkc_y1 as pj_sjkc
+from web import kp2027_math_sjkc_y1 as math_sjkc
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -547,6 +548,15 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "64 PdP berpandukan buku teks SJKC; ikut jadual sekolah.",
                 "is_draft": True,
             })
+        if os.environ.get(math_sjkc.RPT_FLAG)=="1":
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": math_sjkc.CODE, "label": math_sjkc.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "RPT SEMAKAN PELAKSANAAN",
+                "note": "125 PdP berpandukan buku teks SJKC; ikut jadual sekolah.",
+                "is_draft": True,
+            })
         ppki_years = []
         manipulative_years = []
         for ppki_year in ppki.YEARS:
@@ -590,8 +600,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject in (moral_sjkc.CODE,pj_sjkc.CODE):
-            edition=pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
+        if subject in (moral_sjkc.CODE,pj_sjkc.CODE,math_sjkc.CODE):
+            edition=math_sjkc if subject==math_sjkc.CODE else pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
             if os.environ.get(edition.RPT_FLAG)!="1" or fmt not in kp_ab.FORMATS:
                 return jsonify({"error":f"RPT {edition.LABEL} masih dalam semakan."}),404
             paid_cover=_has_paid_access(account)

@@ -1,0 +1,54 @@
+name: KP2027 Matematik SJKC textbook RPH and RPT Word-first QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/kp2027_math_sjkc_y1_*20261204.json'
+      - 'tools/build_kp2027_math_sjkc_y1.py'
+      - 'tools/qa_kp2027_math_sjkc_runtime.py'
+      - 'web/kp2027_math_sjkc_y1.py'
+      - 'web/kp2027_moral_y1_rph_web.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_kp2027_math_sjkc_delivery.py'
+      - '.github/workflows/kp2027-math-sjkc-word-first-qa.yml'
+  push:
+    branches: [staging/kp2027-math-sjkc-textbook-map-20261204]
+permissions:
+  contents: read
+jobs:
+  word-first:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p 'test_kp2027_*sjkc_delivery.py'
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
+      - run: python -m tools.build_kp2027_math_sjkc_y1 --inventory-only --output /tmp/math-sjkc
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-writer fonts-liberation fonts-dejavu-core fonts-noto-cjk
+      - run: python -m tools.build_kp2027_math_sjkc_y1 --output /tmp/math-sjkc
+      - run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("/tmp/math-sjkc")
+          m=json.loads((p/"manifest.json").read_text())
+          assert m["ready"] is False and m["status"]=="QA_HOLD"
+          assert m["rph"]==125 and m["rpt"]==1 and m["pdf_from_word"]
+          assert len(m["files"])==252
+          assert len(list((p/"Word").glob("*.docx")))==126
+          assert len(list((p/"PDF").glob("*.pdf")))==126
+          print({k:v for k,v in m.items() if k!="files"})
+          PY
+      - run: python -m tools.qa_kp2027_math_sjkc_runtime /tmp/math-sjkc-runtime
+      - uses: actions/upload-artifact@v4
+        with:
+          name: math-sjkc-qa-preview
+          path: |
+            /tmp/math-sjkc-runtime/
+            /tmp/math-sjkc/manifest.json
+          retention-days: 7

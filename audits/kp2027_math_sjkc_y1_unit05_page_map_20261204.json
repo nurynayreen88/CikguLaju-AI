@@ -1,0 +1,228 @@
+{
+  "schema": "kp2027-math-sjkc-y1-page-map-1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "unit": 5,
+  "unit_label": "Masa",
+  "source": {
+    "textbook_sha256": "91ae5496f5881d1db91a3d832be4237d0c6b3edc865e8cfc62c81039ae036f41",
+    "dk_sha256": "b8c16beb34f408005030b700a1174e620bf7fea794221589e520a7a8149a150b",
+    "dk_pdf_pages": [
+      110,
+      107,
+      113
+    ]
+  },
+  "records": [
+    {
+      "unit": 5,
+      "printed_page": 81,
+      "pdf_page": 92,
+      "title": "Aktiviti mengikut masa",
+      "standards": [
+        {
+          "code": "5.1.2",
+          "text": "Mengenal pasti urutan masa dalam sehari.",
+          "dk_pdf_page": 110
+        }
+      ],
+      "textbook_visual_evidence": "Jam dan kalendar dengan ruang gambar aktiviti harian.",
+      "teacher_adapted_task": "Murid memadankan gambar rutin dengan pagi, tengah hari, petang atau malam.",
+      "criterion": "Empat daripada lima padanan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 82,
+      "pdf_page": 93,
+      "title": "Rutin harian",
+      "standards": [
+        {
+          "code": "5.1.2",
+          "text": "Mengenal pasti urutan masa dalam sehari.",
+          "dk_pdf_page": 110
+        }
+      ],
+      "textbook_visual_evidence": "Ilustrasi belajar, memberus gigi dan tidur.",
+      "teacher_adapted_task": "Murid menyusun kad rutin mengikut urutan hari dan menerangkan bila dilakukan.",
+      "criterion": "Tiga aktiviti disusun secara munasabah.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 83,
+      "pdf_page": 94,
+      "title": "Muka jam analog",
+      "standards": [
+        {
+          "code": "5.1.1",
+          "text": "Menyatakan masa dalam jam.",
+          "dk_pdf_page": 107
+        }
+      ],
+      "textbook_visual_evidence": "Nombor, senggatan, jarum jam, minit dan saat.",
+      "teacher_adapted_task": "Murid melabel model jam, membezakan jarum dan menunjukkan arah gerakan jarum.",
+      "criterion": "Empat komponen dikenal pasti dengan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 84,
+      "pdf_page": 95,
+      "title": "Masa sebelum dan selepas",
+      "standards": [
+        {
+          "code": "5.1.1",
+          "text": "Menyatakan masa dalam jam.",
+          "dk_pdf_page": 107
+        }
+      ],
+      "textbook_visual_evidence": "Jam pukul 3 dan 4; contoh jam sebelum dan selepas.",
+      "teacher_adapted_task": "Murid memutar jarum minit satu pusingan penuh dan menyebut masa sebelum serta selepas dalam jam bulat.",
+      "criterion": "Empat daripada lima bacaan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 85,
+      "pdf_page": 96,
+      "title": "Membaca dan melukis jarum jam",
+      "standards": [
+        {
+          "code": "5.1.1",
+          "text": "Menyatakan masa dalam jam.",
+          "dk_pdf_page": 107
+        }
+      ],
+      "textbook_visual_evidence": "Pukul 5 dan 11 dalam angka dan perkataan; melukis pukul 7.",
+      "teacher_adapted_task": "Murid membaca model jam dan melukis jarum pendek serta panjang bagi masa jam bulat yang diberikan.",
+      "criterion": "Empat daripada lima model atau bacaan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 86,
+      "pdf_page": 97,
+      "title": "Pagi hingga malam",
+      "standards": [
+        {
+          "code": "5.1.2",
+          "text": "Mengenal pasti urutan masa dalam sehari.",
+          "dk_pdf_page": 110
+        }
+      ],
+      "textbook_visual_evidence": "Gambar sarapan, belajar, mengemas, berbasikal dan makan bersama jam.",
+      "teacher_adapted_task": "Murid menyusun kad aktiviti dan menyebut masa menggunakan pagi, tengah hari, petang serta malam.",
+      "criterion": "Empat daripada lima aktiviti dipadankan dengan bahagian hari yang sesuai.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 87,
+      "pdf_page": 98,
+      "title": "Jadual aktiviti Sabtu",
+      "standards": [
+        {
+          "code": "5.1.2",
+          "text": "Mengenal pasti urutan masa dalam sehari.",
+          "dk_pdf_page": 110
+        }
+      ],
+      "textbook_visual_evidence": "Jadual enam aktiviti Sabtu dengan masa dalam jam.",
+      "teacher_adapted_task": "Murid membina jadual empat aktiviti hari sendiri, menulis masa dan bahagian hari, kemudian berkongsi.",
+      "criterion": "Empat masa ditulis dan disusun dengan betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 88,
+      "pdf_page": 99,
+      "title": "Mengenal kalendar Masihi",
+      "standards": [
+        {
+          "code": "5.2.1",
+          "text": "Membaca dan memahami maklumat dalam kalendar Masihi.",
+          "dk_pdf_page": 113
+        }
+      ],
+      "textbook_visual_evidence": "Kalendar September 2027.",
+      "teacher_adapted_task": "Murid menunjukkan bulan, tahun, tarikh dan nama hari pada kalendar guru yang disahkan.",
+      "criterion": "Empat maklumat kalendar tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 89,
+      "pdf_page": 100,
+      "title": "Hari dalam seminggu",
+      "standards": [
+        {
+          "code": "5.2.1",
+          "text": "Membaca dan memahami maklumat dalam kalendar Masihi.",
+          "dk_pdf_page": 113
+        }
+      ],
+      "textbook_visual_evidence": "Tujuh nama hari dan contoh tarikh September 2027.",
+      "teacher_adapted_task": "Murid menyusun tujuh kad hari dan mencari tiga tarikh tertentu dalam kalendar.",
+      "criterion": "Susunan tujuh hari serta tiga tarikh tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 90,
+      "pdf_page": 101,
+      "title": "Bulan dalam setahun",
+      "standards": [
+        {
+          "code": "5.2.1",
+          "text": "Membaca dan memahami maklumat dalam kalendar Masihi.",
+          "dk_pdf_page": 113
+        }
+      ],
+      "textbook_visual_evidence": "Kalendar dua belas bulan.",
+      "teacher_adapted_task": "Murid menyusun kad Januari hingga Disember dan mengenal bulan sesuatu peristiwa daripada kalendar.",
+      "criterion": "Sekurang-kurangnya sepuluh bulan pada kedudukan tepat dan dua maklumat peristiwa betul.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 91,
+      "pdf_page": 102,
+      "title": "Bilangan hari dalam bulan",
+      "standards": [
+        {
+          "code": "5.2.1",
+          "text": "Membaca dan memahami maklumat dalam kalendar Masihi.",
+          "dk_pdf_page": 113
+        }
+      ],
+      "textbook_visual_evidence": "Bulan 30 dan 31 hari serta Februari 28 atau 29 hari.",
+      "teacher_adapted_task": "Murid menyemak kalendar sebenar, mengelaskan bulan mengikut bilangan hari dan mencari tarikh pilihan.",
+      "criterion": "Empat daripada lima jawapan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    },
+    {
+      "unit": 5,
+      "printed_page": 92,
+      "pdf_page": 103,
+      "title": "Pengukuhan jam dan kalendar",
+      "standards": [
+        {
+          "code": "5.1.1",
+          "text": "Menyatakan masa dalam jam.",
+          "dk_pdf_page": 107
+        },
+        {
+          "code": "5.2.1",
+          "text": "Membaca dan memahami maklumat dalam kalendar Masihi.",
+          "dk_pdf_page": 113
+        }
+      ],
+      "textbook_visual_evidence": "Kad permainan soal jawab jam dan kalendar.",
+      "teacher_adapted_task": "Murid mencabut kad rekaan guru, membaca model jam atau mendapatkan maklumat kalendar dan menerangkan jawapan.",
+      "criterion": "Empat daripada lima tugasan tepat.",
+      "verification": "PAGE_VISUAL_AND_DK_TEXT_CHECKED_QA_HOLD"
+    }
+  ],
+  "note": "Actual printed pages visually inspected against PDF. Exact DK SP wording. Original teacher adaptations; lesson allocation and academic review pending."
+}
