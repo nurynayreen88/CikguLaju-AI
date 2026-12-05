@@ -47,7 +47,7 @@ async function dashboard(){
    for(const slot of slots){
      const item=el("div",undefined,"tw-item");
      item.append(el("strong",slot.subject+" • "+slot.class_name),el("small",slot.start+" – "+slot.end),el("span",complete(slot)?"PdP selesai direkod":slot.progress?"PdP belum ditanda selesai":slot.reason||"Status PdP belum tersedia"));
-     const b=el("button","Buka RPH Pantas");b.type="button";b.onclick=()=>navigate("today");item.append(b);$("tw-slots-list").append(item);
+     const b=el("button","Buka RPH Pantas");b.type="button";b.onclick=()=>{const field=$("today-date");if(field)field.value=date;$("rph-day-mode")?.click();navigate("today");};item.append(b);$("tw-slots-list").append(item);
    }
  }else notes.push("Jadual mengajar belum dapat dibaca.");
  if(rph.status==="fulfilled")$("tw-erph").textContent=String(rph.value.items.filter(r=>r.status==="saved"||r.status==="completed").length);

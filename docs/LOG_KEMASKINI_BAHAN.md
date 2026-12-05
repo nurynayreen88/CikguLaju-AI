@@ -153,3 +153,9 @@ Semakan berdasarkan `web/school_days_2027.py` daripada produksi `7a8c8c1f57da`, 
 - DALAM SEMAKAN: 150 Word/PDF pairs with criterion-specific Reflection. Private archive staged as 11 immutable Supabase parts; byte count 10,578,885 and SHA-256 verified. RLS enabled; anon/authenticated denied; server read only.
 - Separate V2 route and flag; no V1 replacement or changes to entitlements, quotas or other subjects. UI only exposes V2 after authenticated inventory verifies all 150 records. RPT not released in this change.
 - Offline audit: all 150 source hashes, Word table layouts, CS/LS prefixes, reflections and source PDF one-A4 page parity passed. Pending full DK comparison in runtime, CI, authenticated production download and remaining academic review. Do not call LIVE before user route verified.
+
+
+## 5 Disember 2026 — Dashboard Harian dan Pengurusan Tugas Guru
+- **DALAM SEMAKAN.** [PR #1788](https://github.com/nurynayreen88/CikguLaju-AI/pull/1788). Sembilan templat tugasan berstruktur dan eksport Word; e-RPH, PBD, RPH Pantas dan Kalendar Akademik guna aliran asal.
+- Ujian unit 8/8 dan JavaScript lulus; aplikasi Web setempat menghidangkan dashboard (HTTP 200). Jadual baharu Supabase telah diwujudkan secara terasing: RLS aktif, tiada akses anon/authenticated, service_role sahaja; 0 rekod pada pemeriksaan awal. Tiada data lama disentuh.
+- Ujian pelayar simulasi dalam CI; Web guru sebenar belum disahkan. Rujuk `docs/TEACHER_WORKSPACE_20261205.md`.

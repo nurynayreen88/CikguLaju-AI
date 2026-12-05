@@ -8,3 +8,5 @@ Status: DALAM SEMAKAN / HOLD untuk produksi sehingga CI, migrasi dan ujian akaun
 - Dashboard menggantikan Panduan sebagai tab pertama selepas log masuk; Panduan masih boleh dipilih. Menu sedia ada dan kaedah kelayakan RPH/RPT kekal.
 - Ujian unit: sembilan jenis Word, pengasingan pemilik, akses tanpa login, konflik versi, penolakan Origin, validasi, injeksi shell serta penapis. JavaScript: node --check.
 - Belum disahkan: visual dokumen Word, pengujian UI menggunakan pelayar berlogin, penyimpanan produksi. Jangan tandakan LIVE sehingga bukti tersedia.
+
+- Migrasi Supabase produksi disahkan: RLS aktif; anon/authenticated tiada SELECT; service_role SELECT/INSERT/UPDATE; jadual kosong. CI commit pertama lulus, ujian browser simulasi ditambah.

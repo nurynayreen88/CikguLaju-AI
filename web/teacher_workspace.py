@@ -49,7 +49,7 @@ def clean_text(value, limit, required=False):
     if not isinstance(value,str):
         raise ValueError()
     value=value.strip()
-    if len(value)>limit or (required and not value) or any(ord(c)<32 and c not in "\n\t\r" for c in value):
+    if len(value)>limit or (required and not value) or any((ord(c)<32 and c not in "\n\t\r") or 0xD800<=ord(c)<=0xDFFF or ord(c) in (0xFFFE,0xFFFF) for c in value):
         raise ValueError()
     return value
 
