@@ -44,6 +44,9 @@ def account():
         return None, None, failure('Semakan akaun belum tersedia.', 503)
     if not isinstance(a, dict) or a.get('authenticated') is not True or a.get('telegram_user_id') != uid:
         return None, None, failure('Akaun belum disahkan.', 403)
+    from web.teacher_workspace import can_manage
+    if not can_manage(a):
+        return None, None, failure('e-RPH memerlukan akses Rakan Pembangun atau langganan aktif.', 403)
     return c, uid, None
 
 def validate(data):

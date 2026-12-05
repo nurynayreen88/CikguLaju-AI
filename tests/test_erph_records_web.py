@@ -15,6 +15,15 @@ class ErphTests(unittest.TestCase):
     def test_flag_off(self):
         with patch.dict(os.environ,{m.FLAG:'0'}):
             self.assertEqual(self.client.get('/api/erph/records?date=2027-01-11').status_code,404)
+    def test_erph_requires_paid_access(self):
+        conf={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"secret"}
+        account={"authenticated":True,"telegram_user_id":42,"rakan_pembangun":False}
+        with patch.dict(os.environ,{m.FLAG:'1',"CIKGULAJU_TEACHER_TASK_ACCESS":"paid"}),patch.object(m,"_config",return_value=conf),patch.object(m,"verify_session_ticket",return_value=42),patch.object(m,"_lookup",return_value=account),patch.object(m,"store") as store:
+            self.assertEqual(self.client.get('/api/erph/availability').status_code,403)
+            self.assertEqual(self.client.get('/api/erph/records?date=2027-01-11').status_code,403)
+            store.assert_not_called()
+            account["rakan_pembangun"]=True
+            self.assertEqual(self.client.get('/api/erph/availability').status_code,200)
     def test_owner_spoof_and_wrong_origin(self):
         with patch.object(m,'account',return_value=({},42,None)),patch.object(m,'store') as store:
             self.assertEqual(self.client.post('/api/erph/records',json=PAYLOAD).status_code,403)

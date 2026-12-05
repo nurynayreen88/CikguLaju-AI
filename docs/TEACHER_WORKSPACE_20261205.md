@@ -10,3 +10,5 @@ Status: DALAM SEMAKAN / HOLD untuk produksi sehingga CI, migrasi dan ujian akaun
 - Belum disahkan: visual dokumen Word, pengujian UI menggunakan pelayar berlogin, penyimpanan produksi. Jangan tandakan LIVE sehingga bukti tersedia.
 
 - Migrasi Supabase produksi disahkan: RLS aktif; anon/authenticated tiada SELECT; service_role SELECT/INSERT/UPDATE; jadual kosong. CI commit pertama lulus, ujian browser simulasi ditambah.
+
+- Pemilik mengesahkan Dashboard untuk semua akaun dan modul tugas (termasuk e-RPH) untuk Rakan Pembangun/pelanggan aktif sahaja. Server menggunakan kelayakan sedia ada tanpa mendebit kuota RPH. Ujian pelayar simulasi commit terdahulu lulus; ujian akhir dikemas kini bagi akses berbayar. e-RPH produksi masih OFF, jadualnya kosong dan RLS/grant pelayan disahkan. Aktifkan flag hanya selepas kod semakan akses diterbitkan.
