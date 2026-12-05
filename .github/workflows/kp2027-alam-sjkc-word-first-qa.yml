@@ -1,0 +1,37 @@
+name: KP2027 Alam dan Manusia SJKC Word-first QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/kp2027_alam_sjkc_y1_*'
+      - 'tools/build_kp2027_alam_sjkc_y1.py'
+      - 'tests/test_kp2027_alam_sjkc_y1_word_first.py'
+      - '.github/workflows/kp2027-alam-sjkc-word-first-qa.yml'
+  push:
+    branches: [audit/kp2027-alam-sjkc-y1-source-20261205]
+permissions:
+  contents: read
+jobs:
+  alam-sjkc-word-first:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -p test_kp2027_alam_sjkc_y1_word_first.py
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-writer fonts-liberation fonts-dejavu-core
+      - run: python -m tools.build_kp2027_alam_sjkc_y1 --output /tmp/alam-sjkc
+      - name: Verify 93 RPH and shared RPT candidate files without publication
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          out=Path('/tmp/alam-sjkc')
+          m=json.loads((out/'manifest.json').read_text())
+          assert m['rph']==93 and m['rpt']==1 and m['ready'] is False and m['status']=='QA_HOLD'
+          assert m['word']==m['pdf']==94 and m['pdf_from_word'] is True
+          assert len(m['files'])==188
+          PY
