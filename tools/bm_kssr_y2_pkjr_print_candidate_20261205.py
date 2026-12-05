@@ -1,4 +1,4 @@
-"""Opt-in review prototype only. Never used by production teacher/admin routes.
+"""Private admin review candidate only. Never used by public teacher routes.
 Preserve the complete original BM draft and append clearly marked proposed PKJR.
 No assertion of official scheduling, approval or completed module coverage.
 """
@@ -39,14 +39,14 @@ def proposals():
         assert "+ PKJR" in bm.print_record(n)["title"] and len(r["steps"])==3
     return out
 
-def draft_integrated_word(n):
+def draft_integrated_word(n, teacher_payload=None):
     """One-page candidate: no shrinking text or deleting original BM.
     If overflow occurs, keep on HOLD and review duration/layout separately.
     """
     if type(n) is not int or n not in proposals():
         raise ValueError("Only 17 proposed PKJR slots")
     r=proposals()[n]
-    d=Document(BytesIO(bm.draft_word(n)))
+    d=Document(BytesIO(bm.draft_word(n, teacher_payload)))
     t=d.tables[1]
     bm._body_row(t.add_row(),"PKJR (cadangan)","HP "+", ".join(r["hp"])+"; BAM m/s "+", ".join(map(str,r["pages"]))+". "+r["criterion"])
     act=d.tables[2]
