@@ -101,7 +101,7 @@ def build_word(record, target):
     table.columns[0].width, table.columns[1].width = Mm(43), Mm(141)
     header = table.rows[0]
     a, b = header.cells
-    text_cell(a, "Kelas: __________\nTarikh/Hari: __________\nMasa: __________\nBil. Murid: __________")
+    text_cell(a, "Kelas: __________\nTarikh/Hari: ______\nMasa: __________\nBil. Murid: ______")
     p = text_cell(b, "Bahasa Melayu SJK — Tahun 1")
     p.add_run("\nTema: " + record["theme"])
     p.add_run("\nSubtopik: " + record["subtopic"])
