@@ -5,6 +5,8 @@ on:
     paths:
       - 'audits/kp2027_math_sjkc_y1_*20261204.json'
       - 'tools/build_kp2027_math_sjkc_y1.py'
+      - 'tools/qa_kp2027_math_sjkc_runtime.py'
+      - 'web/kp2027_math_sjkc_y1.py'
       - '.github/workflows/kp2027-math-sjkc-word-first-qa.yml'
   push:
     branches: [staging/kp2027-math-sjkc-textbook-map-20261204]
@@ -36,3 +38,11 @@ jobs:
           assert len(list((p/"PDF").glob("*.pdf")))==126
           print({k:v for k,v in m.items() if k!="files"})
           PY
+      - run: python -m tools.qa_kp2027_math_sjkc_runtime /tmp/math-sjkc-runtime
+      - uses: actions/upload-artifact@v4
+        with:
+          name: math-sjkc-qa-preview
+          path: |
+            /tmp/math-sjkc-runtime/
+            /tmp/math-sjkc/manifest.json
+          retention-days: 7
