@@ -1,0 +1,121 @@
+{
+  "status": "TEXT_SOURCE_REVIEW_NOT_RELEASE_APPROVAL",
+  "sources": [
+    {
+      "name": "DSKP KSSR BM SK Tahun 2",
+      "drive_id": "1uxmBLWILcferhst8FSsZLn8WCIrr1Nx1",
+      "pages": [
+        29,
+        31,
+        34,
+        37,
+        39
+      ]
+    },
+    {
+      "name": "BT1 BM SK Tahun 2",
+      "drive_id": "1f6CJ87NbI7uNS_GKIh483-8DsiOr0Lr0",
+      "pages": [
+        8,
+        13,
+        14,
+        26,
+        30
+      ]
+    }
+  ],
+  "scope": {
+    "pdp_first": 1,
+    "pdp_last": 47
+  },
+  "standard_meaning_consistent": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "pbd_no_new_standard": [
+    23,
+    47
+  ],
+  "text_extraction_numbering_conflict": [
+    {
+      "pdp": 8,
+      "bt_page": 8,
+      "verified_code": "1.1.1 (ii)",
+      "focus": "ayat tunggal"
+    },
+    {
+      "pdp": 15,
+      "bt_page": 13,
+      "verified_code": "1.1.1 (iii)",
+      "focus": "ayat majmuk"
+    }
+  ],
+  "wording_refinements": [
+    {
+      "pdp": [
+        32,
+        36
+      ],
+      "official": "pembayang dan maksud",
+      "current": "pembayang maksud dan maksud",
+      "note": "same intended skill; prefer exact DSKP wording"
+    }
+  ],
+  "criterion_review": [
+    {
+      "pdp": 17,
+      "note": "SP includes words and sentences; existing criterion explicitly assesses sentence reading and activity matching. Check direct word reading evidence during PKJR reconciliation."
+    }
+  ],
+  "remaining": [
+    "Independent academic approval",
+    "BA actual pages not checked",
+    "PKJR component not verified",
+    "Follow-up lesson allocation not approved",
+    "PBD evidence mapping and source visual verification"
+  ],
+  "release": "HOLD; no changes to live bank"
+}
