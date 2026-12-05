@@ -159,3 +159,8 @@ Semakan berdasarkan `web/school_days_2027.py` daripada produksi `7a8c8c1f57da`, 
 - **DALAM SEMAKAN.** [PR #1788](https://github.com/nurynayreen88/CikguLaju-AI/pull/1788). Sembilan templat tugasan berstruktur dan eksport Word; e-RPH, PBD, RPH Pantas dan Kalendar Akademik guna aliran asal.
 - Ujian unit 8/8 dan JavaScript lulus; aplikasi Web setempat menghidangkan dashboard (HTTP 200). Jadual baharu Supabase telah diwujudkan secara terasing: RLS aktif, tiada akses anon/authenticated, service_role sahaja; 0 rekod pada pemeriksaan awal. Tiada data lama disentuh.
 - Ujian pelayar simulasi dalam CI; Web guru sebenar belum disahkan. Rujuk `docs/TEACHER_WORKSPACE_20261205.md`.
+
+## 5 Disember 2026 — Integrasi e-RPH dengan RPH Pantas
+- DALAM SEMAKAN: simpan draf setiap slot dan semua slot dipilih dalam minggu melalui Word biasa yang diterima daripada penjana sedia ada. Akses disemak oleh endpoint e-RPH berbayar. Rekod sedia ada bertindih dilangkau; tiada operasi kemas kini automatik, dan kekangan unik DB kekal.
+- Refleksi draf kosong sehingga guru mengisi pencapaian sebenar; pembantu refleksi mengikut objektif/kriteria menggunakan angka yang diberi guru. Ujian simulasi JavaScript dan regresi e-RPH diperlukan; jangan anggap muat turun/penyimpanan akaun produksi disahkan tanpa ujian sebenar.
+- Tiada perubahan kuota, rekod bahan, katalog, RPT, PBD atau struktur DB.
