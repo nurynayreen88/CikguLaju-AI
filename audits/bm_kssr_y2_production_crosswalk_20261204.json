@@ -1,0 +1,2173 @@
+{
+  "status": "PRODUCTION_READBACK_RECONCILIATION_HOLD",
+  "timestamp": "2026-12-04T13:44:52.173282418Z",
+  "production_commit": "d63e40a0d2af0583a68bda4ee7967f004a6090d3",
+  "deployment": "dep-dc9c68lg1s2s73aglh70",
+  "reference_blob": "5f762753026f9b12ef8e27f88cabb6fd508f0057",
+  "counts": {
+    "reference_with_candidate": 43,
+    "reference_without_candidate": 121,
+    "early_001_047_without_candidate": 22,
+    "additional_048_164_with_candidate": 18,
+    "additional_048_164_without_candidate": 99
+  },
+  "live_rows": [
+    {
+      "pdp": 1,
+      "status": "MATCH_METADATA",
+      "fields": {
+        "title": true,
+        "theme": true,
+        "unit": true
+      },
+      "candidate_reference_pdps": [
+        1,
+        2
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 2,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": true
+      },
+      "candidate_reference_pdps": [
+        3
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 3,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": true
+      },
+      "candidate_reference_pdps": [
+        4
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 4,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": true
+      },
+      "candidate_reference_pdps": [
+        6,
+        7
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 5,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        8
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 6,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        9
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 7,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 8,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": true
+      },
+      "candidate_reference_pdps": [
+        11
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 9,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": true
+      },
+      "candidate_reference_pdps": [
+        12,
+        13
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 10,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        24
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 11,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        25
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 12,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        26
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 13,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        27
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 14,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        28
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 15,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        29
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 16,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        30,
+        34
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 17,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        31,
+        35
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 18,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        32,
+        36
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 19,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        33
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 20,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        37
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 21,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 22,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 23,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 24,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 25,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 26,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": true,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 27,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        48
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 28,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        49
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 29,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        58
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 30,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        55,
+        59
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 31,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        56,
+        60
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 32,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        57
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 33,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        61
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 34,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        62
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 35,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        63
+      ],
+      "cross_number_status": "UNIQUE"
+    },
+    {
+      "pdp": 36,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 37,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 38,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 39,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 40,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 41,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 42,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 43,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        72,
+        77
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 44,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        73,
+        78
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 45,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [],
+      "cross_number_status": "UNRESOLVED"
+    },
+    {
+      "pdp": 46,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        75,
+        80
+      ],
+      "cross_number_status": "AMBIGUOUS"
+    },
+    {
+      "pdp": 47,
+      "status": "REVIEW_REQUIRED",
+      "fields": {
+        "title": false,
+        "theme": false,
+        "unit": false
+      },
+      "candidate_reference_pdps": [
+        76
+      ],
+      "cross_number_status": "UNIQUE"
+    }
+  ],
+  "reference_rows": [
+    {
+      "pdp": 1,
+      "title": "Ceria Pagi",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [
+        1
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 2,
+      "title": "Ceria Pagi",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [
+        1
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 3,
+      "title": "Membeli Bahan Kek",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [
+        2
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 4,
+      "title": "Kek Hari Lahir",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [
+        3
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 5,
+      "title": "Kek Hari Lahir + PKJR",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 6,
+      "title": "Kejutan untuk Ibu",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [
+        4
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 7,
+      "title": "Kejutan untuk Ibu",
+      "theme": "Kekeluargaan",
+      "unit_no": 1,
+      "unit": "Hari Minggu dengan Keluarga",
+      "live_candidate_numbers": [
+        4
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 8,
+      "title": "Hobi Keluarga",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [
+        5
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 9,
+      "title": "Kenangan Sukaneka",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [
+        6
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 10,
+      "title": "Bercuti di Bukit Larut + PKJR",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 11,
+      "title": "Adikku Sayang",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [
+        8
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 12,
+      "title": "Hamster Kesayangan Hani",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [
+        9
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 13,
+      "title": "Hamster Kesayangan Hani",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [
+        9
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 14,
+      "title": "Pertandingan Fotografi",
+      "theme": "Kekeluargaan",
+      "unit_no": 2,
+      "unit": "Cerita Keluarga",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 15,
+      "title": "Mengemas Dapur",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 16,
+      "title": "Agihan Tugas Kami",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 17,
+      "title": "Agihan Tugas Kami + PKJR",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 18,
+      "title": "Adab Ketika Makan",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 19,
+      "title": "Menziarahi Pak Cik Zamri",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 20,
+      "title": "Tahniah, Kak Mastura!",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 21,
+      "title": "Dr. Norini, Nenek Hana",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 22,
+      "title": "Dr. Norini, Nenek Hana",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 23,
+      "title": "Penilaian Tema 1",
+      "theme": "Kekeluargaan",
+      "unit_no": 3,
+      "unit": "Keluarga Berhemah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 24,
+      "title": "Kenali Rakan",
+      "theme": "Perpaduan",
+      "unit_no": 4,
+      "unit": "Sahabat Karib",
+      "live_candidate_numbers": [
+        10
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 25,
+      "title": "Kawan Baikku",
+      "theme": "Perpaduan",
+      "unit_no": 4,
+      "unit": "Sahabat Karib",
+      "live_candidate_numbers": [
+        11
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 26,
+      "title": "Bantu – membantu",
+      "theme": "Perpaduan",
+      "unit_no": 4,
+      "unit": "Sahabat Karib",
+      "live_candidate_numbers": [
+        12
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 27,
+      "title": "Berbakti Kepada Kawan",
+      "theme": "Perpaduan",
+      "unit_no": 4,
+      "unit": "Sahabat Karib",
+      "live_candidate_numbers": [
+        13
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 28,
+      "title": "Rakanku Tanggungjawabku",
+      "theme": "Perpaduan",
+      "unit_no": 4,
+      "unit": "Sahabat Karib",
+      "live_candidate_numbers": [
+        14
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 29,
+      "title": "Bantu Jiran",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        15
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 30,
+      "title": "Majlis Pengikat Kemesraan",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        16
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 31,
+      "title": "Orang Berbudi, Kita Berbahasa",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        17
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 32,
+      "title": "Seia Sekata",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        18
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 33,
+      "title": "Terima Kasih, Jiranku",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        19
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 34,
+      "title": "Majlis Pengikat Kemesraan",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        16
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 35,
+      "title": "Orang Berbudi, Kita Berbahasa",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        17
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 36,
+      "title": "Seia Sekata",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        18
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 37,
+      "title": "Saling Melengkapi",
+      "theme": "Perpaduan",
+      "unit_no": 5,
+      "unit": "Hidup Berjiran",
+      "live_candidate_numbers": [
+        20
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 38,
+      "title": "Berbincang dalam Ceria",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 39,
+      "title": "Jiran Sepakat",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 40,
+      "title": "Berkat Kerjasama",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 41,
+      "title": "Kamar Ilmu",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 42,
+      "title": "Berat Menjadi Ringan",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 43,
+      "title": "Berkat Kerjasama",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 44,
+      "title": "Kamar Ilmu",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 45,
+      "title": "Berbakti kepada Jiran",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 46,
+      "title": "Pengukuhan + PKJR",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 47,
+      "title": "Penilaian Tema 2 — Indahkan Taman",
+      "theme": "Perpaduan",
+      "unit_no": 6,
+      "unit": "Sepakat Membawa Berkat",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 48,
+      "title": "Bersih dan Kemas",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 7,
+      "unit": "Kebersihan Bermula dari Rumah",
+      "live_candidate_numbers": [
+        27
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 49,
+      "title": "Kebersihan Milik Bersama",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 7,
+      "unit": "Kebersihan Bermula dari Rumah",
+      "live_candidate_numbers": [
+        28
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 50,
+      "title": "Basuh Sebelum Makan",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 7,
+      "unit": "Kebersihan Bermula dari Rumah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 51,
+      "title": "Utamakan Kebersihan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 7,
+      "unit": "Kebersihan Bermula dari Rumah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 52,
+      "title": "Kemas di Dapur",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 7,
+      "unit": "Kebersihan Bermula dari Rumah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 53,
+      "title": "Kesihatan Mata",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 54,
+      "title": "Menu Seimbang + PKJR",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 55,
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        30
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 56,
+      "title": "Jagalah Kesihatan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        31
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 57,
+      "title": "Program Sihat dan Cergas",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        32
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 58,
+      "title": "Menu Seimbang",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        29
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 59,
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        30
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 60,
+      "title": "Jagalah Kesihatan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        31
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 61,
+      "title": "Cantik dan Sihat",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 8,
+      "unit": "Jadikan Amalan",
+      "live_candidate_numbers": [
+        33
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 62,
+      "title": "Langkah yang Sihat",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [
+        34
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 63,
+      "title": "Mari Naik Tangga",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [
+        35
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 64,
+      "title": "Rutin Mingguan Yahya",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 65,
+      "title": "Berkemas sambil Bersenam",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 66,
+      "title": "Berkemas sambil Bersenam",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 67,
+      "title": "Menjaga Kebersihan Almari Baju",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 68,
+      "title": "Menjaga Kebersihan Almari Baju",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 69,
+      "title": "Mari Ikut Arahan",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 70,
+      "title": "Mari Naik Tangga + PKJR",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 71,
+      "title": "Permainan Gaya Hidup Sihat",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit_no": 9,
+      "unit": "Aktifkan Diri",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 72,
+      "title": "Menariknya Tarian Dabus",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        43
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 73,
+      "title": "Nasi Ambeng",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        44
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 74,
+      "title": "Sedapnya Amplang + PKJR",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 75,
+      "title": "Indahnya Budaya Sabah",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        46
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 76,
+      "title": "Baju Kurung Kedah",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        47
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 77,
+      "title": "Menariknya Tarian Dabus",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        43
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 78,
+      "title": "Nasi Ambeng",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        44
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 79,
+      "title": "Sedapnya Amplang + PKJR",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 80,
+      "title": "Indahnya Budaya Sabah",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 10,
+      "unit": "Uniknya Budaya Kita",
+      "live_candidate_numbers": [
+        46
+      ],
+      "status": "POTENTIAL_OVERLAP_HOLD"
+    },
+    {
+      "pdp": 81,
+      "title": "Uniknya Rumah Kutai",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 11,
+      "unit": "Kesenian Dihargai",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 82,
+      "title": "Lompat Si Katak Lompat",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 11,
+      "unit": "Kesenian Dihargai",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 83,
+      "title": "Tokoh Seni",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 11,
+      "unit": "Kesenian Dihargai",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 84,
+      "title": "Wah, Mudahnya!",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 11,
+      "unit": "Kesenian Dihargai",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 85,
+      "title": "Cantiknya Bidai",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 11,
+      "unit": "Kesenian Dihargai",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 86,
+      "title": "Berbudi Bahasa Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 87,
+      "title": "Asal Usul Nama Baling, Kedah",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 88,
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 89,
+      "title": "Sehari di Muzium Kaca (i-Box Glass Museum)",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 90,
+      "title": "Lawatan ke Muzium Padi",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 91,
+      "title": "Berbudi Bahasa Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 92,
+      "title": "Asal Usul Nama Baling, Kedah",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 93,
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 94,
+      "title": "Penilaian Tema 4",
+      "theme": "Kebudayaan Kita",
+      "unit_no": 12,
+      "unit": "Amalan Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 95,
+      "title": "Amalan yang Baik",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 13,
+      "unit": "Bersikap Mulia",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 96,
+      "title": "Aku Bangga Berbahasa Melayu",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 13,
+      "unit": "Bersikap Mulia",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 97,
+      "title": "Sekolah Kebanggaanku",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 13,
+      "unit": "Bersikap Mulia",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 98,
+      "title": "Kampung Pering",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 13,
+      "unit": "Bersikap Mulia",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 99,
+      "title": "Sehari di Sekolah",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 13,
+      "unit": "Bersikap Mulia",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 100,
+      "title": "Ayahku Guru",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 14,
+      "unit": "Hidup Berbakti",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 101,
+      "title": "Berbakti demi Anak Bangsa",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 14,
+      "unit": "Hidup Berbakti",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 102,
+      "title": "Galeri Keluarga",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 14,
+      "unit": "Hidup Berbakti",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 103,
+      "title": "Setianya Tentera Negaraku",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 14,
+      "unit": "Hidup Berbakti",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 104,
+      "title": "Jasa Nenekku terhadap Negara",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 14,
+      "unit": "Hidup Berbakti",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 105,
+      "title": "Tok Batin yang Dihormati",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 14,
+      "unit": "Hidup Berbakti",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 106,
+      "title": "Menjaga Keselamatan Penduduk",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 107,
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 108,
+      "title": "Aku Warganegara Malaysia",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 109,
+      "title": "Kad Pengenalan dan Sijil Kelahiran",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 110,
+      "title": "Jiwa Patriotik",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 111,
+      "title": "Malam Kemerdekaan",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 112,
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 113,
+      "title": "Malam Kemerdekaan",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit_no": 15,
+      "unit": "Oh, Malaysiaku!",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 114,
+      "title": "Pokok Pembersih Udara",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 16,
+      "unit": "Alamku Sayang",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 115,
+      "title": "Sena Terselamat",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 16,
+      "unit": "Alamku Sayang",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 116,
+      "title": "Gembira di Tasik Biru, Sarawak + PKJR",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 16,
+      "unit": "Alamku Sayang",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 117,
+      "title": "Indahnya Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 16,
+      "unit": "Alamku Sayang",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 118,
+      "title": "Sayangi Air Terjun Kita",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 16,
+      "unit": "Alamku Sayang",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 119,
+      "title": "Parkir di Hutan Lipur Bukit Wang, Jitra, Kedah",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 16,
+      "unit": "Alamku Sayang",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 120,
+      "title": "Menjaga Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 17,
+      "unit": "Kebersihan Alam Tanggungjawab Bersama",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 121,
+      "title": "Jadikan Amalan + PKJR",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 17,
+      "unit": "Kebersihan Alam Tanggungjawab Bersama",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 122,
+      "title": "Amalan Bijak",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 17,
+      "unit": "Kebersihan Alam Tanggungjawab Bersama",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 123,
+      "title": "Sayangku pada Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 17,
+      "unit": "Kebersihan Alam Tanggungjawab Bersama",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 124,
+      "title": "Mural Penutup Botol",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 17,
+      "unit": "Kebersihan Alam Tanggungjawab Bersama",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 125,
+      "title": "Bilik Darjah Mesra Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 17,
+      "unit": "Kebersihan Alam Tanggungjawab Bersama",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 126,
+      "title": "Jimatkan Petrol",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 18,
+      "unit": "Mesrai Alam",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 127,
+      "title": "Gunakan Air Secara Berhemat + PKJR",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 18,
+      "unit": "Mesrai Alam",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 128,
+      "title": "Amalan Hijau dalam Kehidupan",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 18,
+      "unit": "Mesrai Alam",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 129,
+      "title": "Jimatkan Elektrik",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 18,
+      "unit": "Mesrai Alam",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 130,
+      "title": "Pokok dalam Kehidupan / Pengayaan",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 18,
+      "unit": "Mesrai Alam",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 131,
+      "title": "Budaya Sekolah Elis / Pengukuhan",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit_no": 18,
+      "unit": "Mesrai Alam",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 132,
+      "title": "Amboi, Cantiknya!",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 19,
+      "unit": "Hargailah Pokok",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 133,
+      "title": "Mudahnya Halau Serangga",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 19,
+      "unit": "Hargailah Pokok",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 134,
+      "title": "Bucida yang Cantik",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 19,
+      "unit": "Hargailah Pokok",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 135,
+      "title": "Sang Pokok Kembali Ceria",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 19,
+      "unit": "Hargailah Pokok",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 136,
+      "title": "Harumnya Daun Kesum",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 19,
+      "unit": "Hargailah Pokok",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 137,
+      "title": "Ternakan Ayam Hutan",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 20,
+      "unit": "Ternakan yang Berfaedah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 138,
+      "title": "Kolam Ikan dan Hasilnya",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 20,
+      "unit": "Ternakan yang Berfaedah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 139,
+      "title": "Pelet Kambing + PKJR",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 20,
+      "unit": "Ternakan yang Berfaedah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 140,
+      "title": "Sang Lembu dan Sang Kerbau",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 20,
+      "unit": "Ternakan yang Berfaedah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 141,
+      "title": "Pak Cik Isa Penternak Ayam",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 20,
+      "unit": "Ternakan yang Berfaedah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 142,
+      "title": "Ternakan Puyuh",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 20,
+      "unit": "Ternakan yang Berfaedah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 143,
+      "title": "Tokoh Penternakan",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 144,
+      "title": "Rumput Napier + PKJR",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 145,
+      "title": "Bahan Buangan yang Berharga",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 146,
+      "title": "Menternak Kerbau",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 147,
+      "title": "Tapak Semaian Pak Long",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 148,
+      "title": "Kolam Ikan Sepat",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 149,
+      "title": "Pengayaan",
+      "theme": "Pertanian dan Penternakan",
+      "unit_no": 21,
+      "unit": "Rajin dan Usaha Tangga Kejayaan",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 150,
+      "title": "Cerita Dino",
+      "theme": "Integriti",
+      "unit_no": 22,
+      "unit": "Anak yang Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 151,
+      "title": "Gigih demi Kejayaan",
+      "theme": "Integriti",
+      "unit_no": 22,
+      "unit": "Anak yang Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 152,
+      "title": "Elis yang Jujur",
+      "theme": "Integriti",
+      "unit_no": 22,
+      "unit": "Anak yang Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 153,
+      "title": "Pesan Ibu Ayah",
+      "theme": "Integriti",
+      "unit_no": 22,
+      "unit": "Anak yang Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 154,
+      "title": "Sehari dalam Kehidupan Elis",
+      "theme": "Integriti",
+      "unit_no": 22,
+      "unit": "Anak yang Baik",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 155,
+      "title": "Minta Maaf, Cikgu",
+      "theme": "Integriti",
+      "unit_no": 23,
+      "unit": "Amalan Baik di Sekolah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 156,
+      "title": "Marilah Kawan-kawanku",
+      "theme": "Integriti",
+      "unit_no": 23,
+      "unit": "Amalan Baik di Sekolah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 157,
+      "title": "Menghargai Masa",
+      "theme": "Integriti",
+      "unit_no": 23,
+      "unit": "Amalan Baik di Sekolah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 158,
+      "title": "Amal Sikap Terpuji",
+      "theme": "Integriti",
+      "unit_no": 23,
+      "unit": "Amalan Baik di Sekolah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 159,
+      "title": "Menjaga Adab di Perpustakaan",
+      "theme": "Integriti",
+      "unit_no": 23,
+      "unit": "Amalan Baik di Sekolah",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 160,
+      "title": "Hargailah Kemudahan",
+      "theme": "Integriti",
+      "unit_no": 24,
+      "unit": "Berbuat Baik Selalu",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 161,
+      "title": "Anugerah Murid Contoh",
+      "theme": "Integriti",
+      "unit_no": 24,
+      "unit": "Berbuat Baik Selalu",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 162,
+      "title": "Bas Kita",
+      "theme": "Integriti",
+      "unit_no": 24,
+      "unit": "Berbuat Baik Selalu",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 163,
+      "title": "Elis yang Baik Hati",
+      "theme": "Integriti",
+      "unit_no": 24,
+      "unit": "Berbuat Baik Selalu",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    },
+    {
+      "pdp": 164,
+      "title": "Si Tompok",
+      "theme": "Integriti",
+      "unit_no": 24,
+      "unit": "Berbuat Baik Selalu",
+      "live_candidate_numbers": [],
+      "status": "NO_METADATA_MATCH_NOT_PROOF_OF_ABSENCE"
+    }
+  ],
+  "policy": "Never overwrite by number. Unique candidate is metadata match only, not SK/SP/lesson-content identity. Ambiguous and unresolved rows remain intact. No-match is not proof of absence; no automatic release."
+}

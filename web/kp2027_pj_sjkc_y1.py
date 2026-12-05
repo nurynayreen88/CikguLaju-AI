@@ -59,3 +59,27 @@ def render_rpt(identity=None,converter=None):
     if b.check_pdf(pdf,rows,rpt=True)!=RPT_PAGES:
         raise ValueError("RPT pagination changed")
     return word,pdf
+
+
+def check_production():
+    """Opt-in synthetic converter checks, never access accounts or debit quota."""
+    import logging
+    log=logging.getLogger("gunicorn.error")
+    try:
+        rows=inventory()
+        rpt_word_master_remote.warmup(timeout=90)
+        fields={"teacher_class":"1 QA","teacher_date":"2027-01-04",
+            "teacher_start":"08:00","teacher_end":"08:30","teacher_students":"25",
+            "reflection_mode":"manual","reflection":"Refleksi ujian."}
+        for n in (1,15,32,51,64):
+            word,pdf=render_pair(n,fields)
+            log.info("KP2027_PJ_SJKC_RPH_PASS lesson=%03d",n)
+        word,pdf=render_rpt({"school":"SJKC Ujian","teacher":"Guru Ujian"})
+        import fitz
+        with fitz.open(stream=pdf,filetype="pdf") as doc:
+            cover=word_builder().norm(doc[0].get_text())
+            if not all(v in cover for v in ("SJKC Ujian","Guru Ujian")):
+                raise ValueError("Personalized cover missing")
+        log.info("KP2027_PJ_SJKC_REAL_QA_OK lessons=%d samples=5 rpt_pages=%d",len(rows),RPT_PAGES)
+    except Exception as exc:
+        log.warning("KP2027_PJ_SJKC_REAL_QA_FAILED type=%s",type(exc).__name__)

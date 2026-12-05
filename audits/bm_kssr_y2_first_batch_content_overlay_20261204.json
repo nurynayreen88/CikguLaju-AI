@@ -1,0 +1,40 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "source": "BT1 printed pp47–48; DSKP SK Tahun 2",
+  "records": [
+    {
+      "pdp": 51,
+      "criteria": "Melafazkan dua rangkap pantun dengan sebutan dan jeda sesuai serta mengenal pasti rima akhir dan tempat jeda pada kedua-dua rangkap."
+    },
+    {
+      "pdp": 52,
+      "criteria": "Memadankan empat kata adjektif bentuk dengan gambar tambahan guru dan membina serta menyebut dua ayat lengkap tentang objek dapur.",
+      "activities": [
+        {
+          "title": "Padanan bentuk objek dapur",
+          "steps": [
+            "Guru membimbing murid memerhatikan bentuk jam, tong sampah, penutup dan rak dalam buku teks m/s 48.",
+            "Murid memadankan empat kad kata bentuk dengan kad gambar tambahan yang disediakan guru.",
+            "Guru memeriksa empat padanan dan membimbing pembetulan berdasarkan contoh buku teks."
+          ]
+        },
+        {
+          "title": "Gunakan kata adjektif bentuk",
+          "steps": [
+            "Guru membimbing murid melengkapkan dua tempat kosong dalam petikan buku teks.",
+            "Murid membina dua ayat lengkap tentang bentuk objek dapur berdasarkan gambar.",
+            "Murid menyebut kedua-dua ayat kepada pasangan sebagai latihan bercerita ringkas."
+          ]
+        },
+        {
+          "title": "Semak padanan dan ayat",
+          "steps": [
+            "Murid menunjukkan empat padanan kepada guru dan menyebut dua ayat yang dibina.",
+            "Pasangan menyemak penggunaan kata bentuk serta kelengkapan ayat.",
+            "Guru merekod ketepatan padanan dan penggunaan kata adjektif bentuk dalam pertuturan."
+          ]
+        }
+      ]
+    }
+  ]
+}

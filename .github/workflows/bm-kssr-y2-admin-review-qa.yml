@@ -1,0 +1,25 @@
+name: BM Year 2 admin review route QA
+on:
+  push:
+    branches: [draft/bm-kssr-y2-premium-048-052-20261204]
+    paths:
+      - 'web/bm_kssr_y2_admin_review_20261204.py'
+      - 'tests/test_bm_kssr_y2_admin_review_20261204.py'
+      - 'tools/bm_kssr_y2_premium_print_candidate_20261204.py'
+      - '.github/workflows/bm-kssr-y2-admin-review-qa.yml'
+permissions:
+  contents: read
+jobs:
+  admin-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install flask==3.1.3 python-docx pymupdf beautifulsoup4
+      - run: python -m unittest discover -s tests -p test_bm_kssr_y2_admin_review_20261204.py
+      - run: python -m py_compile web/bm_kssr_y2_admin_review_20261204.py

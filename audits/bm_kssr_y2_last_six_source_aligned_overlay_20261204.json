@@ -1,0 +1,164 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "note": "Preserve pinned original records. Overlay from direct BT1 pp62,76,81 and BT2 pp39,41 text, DSKP; 98 BA missing. All draft holds remain; numerical targets editorial, not official task counts except five BT2 p41 questions and three BT1 p62 questions.",
+  "records": [
+    {
+      "pdp": 71,
+      "skill": "Pengayaan – Bacaan dan respons",
+      "sk": "Pengayaan kemahiran terdahulu; padanan SK belum disahkan.",
+      "sp": "Tiada kod SP khusus dicetak pada halaman pengayaan; pemetaan belum disahkan.",
+      "page": "62",
+      "criteria": "Membaca dua ayat tentang amalan sihat dengan jelas dan menjawab tiga soalan penjagaan kesihatan dengan alasan yang sesuai.",
+      "activities": [
+        {
+          "title": "Persediaan permainan",
+          "steps": [
+            "Guru menyediakan papan permainan BT m/s 62, dadu, penanda dan token.",
+            "Murid mendengar peraturan permainan serta mengenal petak bacaan dan soalan.",
+            "Murid membentuk kumpulan dua atau tiga orang dan menetapkan giliran."
+          ]
+        },
+        {
+          "title": "Bermain dan memberikan respons",
+          "steps": [
+            "Murid membaling dadu dan menggerakkan penanda mengikut peraturan papan.",
+            "Murid membaca ayat atau menjawab soalan kesihatan apabila tiba di petak berkaitan.",
+            "Guru membimbing murid memberikan alasan yang munasabah bagi jawapan."
+          ]
+        },
+        {
+          "title": "Pentaksiran selepas permainan",
+          "steps": [
+            "Guru meminta setiap murid membaca dua ayat amalan sihat daripada permainan.",
+            "Murid menjawab tiga soalan kesihatan daripada bahan secara individu.",
+            "Guru merekod ketepatan bacaan dan respons; murid mengira token permainan."
+          ]
+        }
+      ],
+      "remedial": "Bimbing bacaan ayat pendek dan gunakan gambar amalan sihat sebagai petunjuk jawapan.",
+      "extension": "Murid mencadangkan satu amalan sihat tambahan dan menerangkan sebabnya."
+    },
+    {
+      "pdp": 92,
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera",
+      "sp": "2.3.1 (ii) — Membaca, mengenal pasti dan menyatakan nilai daripada bahan sastera dan bahan bukan sastera; cerita.",
+      "page": "76"
+    },
+    {
+      "pdp": 94,
+      "skill": "Pentaksiran tema – Bertutur dan Membaca",
+      "sk": "Pentaksiran kemahiran Tema 4; tiada SK baharu.",
+      "sp": "Tiada SP baharu; cadangan pemetaan kemahiran terdahulu 1.2.1 dan 2.2.1 (vi), belum diluluskan.",
+      "page": "81",
+      "criteria": "Menjelaskan tiga maklumat tentang alat muzik sundatang secara santun dan menyatakan satu idea keseluruhan petikan lepa.",
+      "activities": [
+        {
+          "title": "Pentaksiran bertutur",
+          "steps": [
+            "Guru memaparkan bahan alat muzik sundatang pada BT m/s 81.",
+            "Murid meneliti maklumat nama alat, tempat dan bahan pembuatannya.",
+            "Murid menjelaskan tiga maklumat dengan bahasa santun secara individu."
+          ]
+        },
+        {
+          "title": "Pentaksiran membaca",
+          "steps": [
+            "Murid membaca petikan tentang perahu tradisional lepa.",
+            "Murid mengenal kata kunci dan butiran yang menyokong idea keseluruhan.",
+            "Murid menyatakan satu idea keseluruhan berdasarkan keseluruhan petikan."
+          ]
+        },
+        {
+          "title": "Maklum balas PBD",
+          "steps": [
+            "Guru merekod bukti bertutur dan membaca secara berasingan.",
+            "Murid meneliti maklum balas serta menyemak jawapan dengan bahan.",
+            "Guru membimbing semula kemahiran yang belum dikuasai tanpa menetapkan tahap penguasaan secara automatik."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad kata kunci bagi penerangan sundatang dan rumusan petikan lepa.",
+      "extension": "Murid menerangkan satu nilai menghargai warisan berdasarkan salah satu bahan."
+    },
+    {
+      "pdp": 98,
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks",
+      "sp": "5.2.1 (i) — Memahami, mengenal pasti dan menggunakan kata mengikut konteks; kata dasar.",
+      "page": null
+    },
+    {
+      "pdp": 130,
+      "skill": "Pengayaan – Menulis dan Tatabahasa",
+      "sk": "3.3 Menghasilkan penulisan; 5.3 Memahami dan membina ayat mengikut konteks (pemetaan cadangan).",
+      "sp": "Cadangan: 3.3.2 (iii) — penggunaan kata; 5.3.1 (ii) — ayat penyata. Pemetaan belum diluluskan.",
+      "page": "39",
+      "criteria": "Membetulkan lima penggunaan kata yang dipilih daripada petikan dan membina tiga ayat penyata menggunakan kata yang telah dibetulkan.",
+      "activities": [
+        {
+          "title": "Teliti penggunaan kata",
+          "steps": [
+            "Guru membimbing murid membaca petikan Pokok dalam Kehidupan pada BT m/s 39.",
+            "Murid mengenal lima kata sasaran yang ditandakan guru berdasarkan bahan asal.",
+            "Murid menerangkan konteks ayat sebelum memilih kata pengganti."
+          ]
+        },
+        {
+          "title": "Sunting dan bina ayat penyata",
+          "steps": [
+            "Murid membetulkan lima penggunaan kata mengikut konteks petikan.",
+            "Guru menunjukkan hubungan kata yang dibetulkan dengan ayat penyata lengkap.",
+            "Murid membina tiga ayat penyata menggunakan kata yang telah dibetulkan."
+          ]
+        },
+        {
+          "title": "Semak dua hasil pengayaan",
+          "steps": [
+            "Murid membandingkan pembetulan dengan petikan dan menyemak makna.",
+            "Pasangan menyemak tiga ayat penyata, struktur dan noktah.",
+            "Guru merekod pembetulan kata dan pembinaan ayat secara berasingan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan pilihan kata terhad dan rangka ayat penyata.",
+      "extension": "Murid membina dua ayat penyata tambahan menggunakan kata yang telah dibetulkan."
+    },
+    {
+      "pdp": 131,
+      "skill": "Pengukuhan – Kefahaman bacaan",
+      "sk": "Pengukuhan kemahiran membaca dan menjawab soalan; padanan SK belum disahkan.",
+      "sp": "Tiada kod SP khusus pada halaman pengukuhan; padanan kemahiran terdahulu belum diluluskan.",
+      "page": "41",
+      "criteria": "Menjawab tiga soalan fakta dan dua soalan bercapah berdasarkan petikan Budaya Sekolah Elis dengan tepat dan alasan yang sesuai.",
+      "activities": [
+        {
+          "title": "Baca dan kenali maklumat",
+          "steps": [
+            "Guru membimbing murid membaca petikan BT m/s 41.",
+            "Murid mengenal siapa yang mengutip sampah, waktu dan kegiatan mereka.",
+            "Murid menandakan maklumat yang menyokong jawapan dalam petikan."
+          ]
+        },
+        {
+          "title": "Jawab soalan kefahaman",
+          "steps": [
+            "Murid menjawab tiga soalan fakta berdasarkan petikan.",
+            "Guru membimbing murid meneliti dua soalan yang memerlukan alasan atau cadangan.",
+            "Murid menjawab kedua-dua soalan dengan alasan yang munasabah."
+          ]
+        },
+        {
+          "title": "Semak jawapan pengukuhan",
+          "steps": [
+            "Murid membandingkan jawapan dengan pasangan dan menunjukkan bukti teks.",
+            "Murid membaiki jawapan yang kurang lengkap atau tidak relevan.",
+            "Guru menilai lima jawapan dan merekod kemahiran yang perlu diperkukuh."
+          ]
+        }
+      ],
+      "remedial": "Bimbing murid mencari kata kunci dalam petikan dan berikan rangka jawapan.",
+      "extension": "Murid mencadangkan satu tindakan menjaga kebersihan sekolah serta alasannya."
+    }
+  ]
+}

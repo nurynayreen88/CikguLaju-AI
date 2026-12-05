@@ -1,0 +1,613 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "Expanded from staging proposals. Original BT/BA pages and complete DSKP statements not independently verified here; no publication, live mapping or print approval.",
+  "held": [
+    {
+      "pdp": 139,
+      "source_blob": "ffa15b7acc8a527744eff396a3855313702d3f97",
+      "reason": "PKJR dan padanan SK/SP imlak belum disahkan."
+    },
+    {
+      "pdp": 144,
+      "source_blob": "2a64d4cb6aa1721cd98fa94755edadd5dc18fd98",
+      "reason": "PKJR atau padanan SK/SP belum disahkan."
+    },
+    {
+      "pdp": 149,
+      "source_blob": "12503800abaff77ace7d3753a8f092c756912328",
+      "reason": "Pengayaan; sesi RPT berasingan belum disahkan."
+    }
+  ],
+  "records": [
+    {
+      "pdp": 132,
+      "source_blob": "2d3dc49cbeca6abc3b20b464669568ff5afe98f2",
+      "title": "Amboi, Cantiknya!",
+      "sp": "1.2.1",
+      "volume": 2,
+      "page": "43–44",
+      "unit": "Unit 19: Hargailah Pokok",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Menerangkan empat maklumat tentang pokok dengan ayat lengkap dan bahasa santun.",
+      "activities": [
+        {
+          "title": "Perhatikan gambar pokok",
+          "steps": [
+            "Guru menunjukkan gambar dan dialog Hasan dengan Seok Ling.",
+            "Murid menyebut maklumat tentang rupa, lokasi dan kegunaan pokok berdasarkan bahan.",
+            "Murid mencatat empat kata kunci sebagai panduan bertutur."
+          ]
+        },
+        {
+          "title": "Penerangan berpasangan",
+          "steps": [
+            "Guru memodelkan ayat penerangan yang santun.",
+            "Murid bergilir menerangkan empat maklumat berpandukan gambar.",
+            "Pasangan mengemukakan soalan untuk mendapatkan penjelasan."
+          ]
+        },
+        {
+          "title": "Perkongsian lisan",
+          "steps": [
+            "Murid menyampaikan empat ayat kepada kumpulan kecil.",
+            "Rakan menyemak ketepatan maklumat dengan bahan.",
+            "Guru menilai empat maklumat, kejelasan dan kesantunan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar dan rangka ayat penerangan.",
+      "extension": "Murid menerangkan satu lagi pokok dalam gambar menggunakan maklumat yang tersedia."
+    },
+    {
+      "pdp": 133,
+      "source_blob": "33d055f4ecbd97ee3cc19415b7f6882e0ce4b655",
+      "title": "Mudahnya Halau Serangga",
+      "sp": "2.2.1 (i)",
+      "volume": 2,
+      "page": "45",
+      "unit": "Unit 19: Hargailah Pokok",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Menjelaskan lima makna perkataan berdasarkan konteks dan menggunakan tiga perkataan dalam ayat.",
+      "activities": [
+        {
+          "title": "Baca petikan penjagaan pokok",
+          "steps": [
+            "Guru membimbing bacaan petikan penjagaan pokok paku gunung.",
+            "Murid menggariskan lima perkataan sasaran dalam petikan.",
+            "Murid meneliti ayat sekeliling bagi mencari petunjuk makna."
+          ]
+        },
+        {
+          "title": "Padankan perkataan dengan maksud",
+          "steps": [
+            "Guru memodelkan cara menentukan makna daripada konteks.",
+            "Murid memadankan lima kad perkataan dengan maksud berpandukan petikan.",
+            "Murid membina tiga ayat menggunakan perkataan yang dipilih."
+          ]
+        },
+        {
+          "title": "Semak kefahaman kosa kata",
+          "steps": [
+            "Murid menerangkan lima maksud kepada pasangan.",
+            "Pasangan menyemak tiga ayat dan kesesuaian makna.",
+            "Guru menilai padanan dan ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan gambar dan dua pilihan maksud bagi perkataan sasaran.",
+      "extension": "Murid mencari satu lagi perkataan daripada petikan dan menerangkan petunjuk konteksnya."
+    },
+    {
+      "pdp": 134,
+      "source_blob": "5127a20c0ede722dda6e42ecd6e316768bd1bda6",
+      "title": "Bucida yang Cantik",
+      "sp": "3.2.3",
+      "volume": 2,
+      "page": "46",
+      "unit": "Unit 19: Hargailah Pokok",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Mencatat lima maklumat tepat tentang Bucida dalam peta nota.",
+      "activities": [
+        {
+          "title": "Cari fakta Bucida",
+          "steps": [
+            "Guru membimbing bacaan petikan Aidil tentang pokok Bucida.",
+            "Murid menggariskan lima maklumat yang dinyatakan dalam bahan.",
+            "Murid membezakan fakta ringkas daripada ayat penerangan panjang."
+          ]
+        },
+        {
+          "title": "Susun peta nota",
+          "steps": [
+            "Guru memodelkan pengelasan fakta kepada ciri, penjagaan dan kegunaan.",
+            "Murid mengagihkan lima fakta kepada kategori yang sesuai.",
+            "Murid mencatat fakta dalam peta menggunakan frasa ringkas."
+          ]
+        },
+        {
+          "title": "Semak catatan fakta",
+          "steps": [
+            "Murid menerangkan lima catatan kepada pasangan.",
+            "Pasangan menunjukkan ayat sumber yang menyokong setiap catatan.",
+            "Guru menilai ketepatan lima maklumat dan susunannya."
+          ]
+        }
+      ],
+      "remedial": "Sediakan kategori siap dan kad fakta untuk dipadankan.",
+      "extension": "Murid menambah satu fakta lain jika terdapat dalam petikan dan menerangkan kategorinya."
+    },
+    {
+      "pdp": 135,
+      "source_blob": "589d57c88809b0fa34d5e03447dc75cec7e91f56",
+      "title": "Sang Pokok Kembali Ceria",
+      "sp": "4.3.2 (i)",
+      "volume": 2,
+      "page": "47",
+      "unit": "Unit 19: Hargailah Pokok",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Melakonkan dialog tiga watak dengan intonasi sesuai dan menyatakan satu pengajaran.",
+      "activities": [
+        {
+          "title": "Kenali watak dan peristiwa",
+          "steps": [
+            "Guru membimbing bacaan kisah Sang Pokok yang sedih.",
+            "Murid mengenal pasti tiga watak dan masalah dalam cerita.",
+            "Murid menyusun peristiwa hingga penyelesaian berdasarkan bahan."
+          ]
+        },
+        {
+          "title": "Latihan lakonan",
+          "steps": [
+            "Guru membimbing pembahagian tiga peranan serta sebutan dialog.",
+            "Murid berlatih menyampaikan ujaran dengan intonasi mengikut watak.",
+            "Murid berlatih giliran dialog mengikut urutan cerita."
+          ]
+        },
+        {
+          "title": "Persembahan cerita",
+          "steps": [
+            "Kumpulan melakonkan dialog tiga watak di hadapan rakan.",
+            "Murid menyatakan satu pengajaran daripada penyelesaian cerita.",
+            "Guru menilai persembahan, intonasi dan ketepatan pengajaran."
+          ]
+        }
+      ],
+      "remedial": "Gunakan satu dialog pendek dengan panduan sebutan guru.",
+      "extension": "Murid mencadangkan aksi mudah yang menggambarkan perasaan watak tanpa mengubah cerita."
+    },
+    {
+      "pdp": 136,
+      "source_blob": "e53fa46bcf8d3a021edb13a5630ea7a35b525c60",
+      "title": "Harumnya Daun Kesum",
+      "sp": "5.3.1 (iv)",
+      "volume": 2,
+      "page": "48",
+      "unit": "Unit 19: Hargailah Pokok",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Membina empat ayat perintah yang sesuai dengan langkah menanam kesum.",
+      "activities": [
+        {
+          "title": "Kenali ayat perintah",
+          "steps": [
+            "Guru membimbing bacaan dialog ayah dengan Hasan semasa menanam kesum.",
+            "Murid mengenal pasti ujaran berbentuk suruhan dan permintaan.",
+            "Guru menunjukkan fungsi ayat perintah mengikut konteks dialog."
+          ]
+        },
+        {
+          "title": "Bina arahan menanam",
+          "steps": [
+            "Murid menyusun kad langkah berdasarkan bahan.",
+            "Murid membina empat ayat perintah yang sesuai dengan langkah tersebut.",
+            "Murid membaca ayat dengan intonasi sopan semasa simulasi."
+          ]
+        },
+        {
+          "title": "Semak arahan",
+          "steps": [
+            "Murid bertukar empat ayat dengan pasangan.",
+            "Pasangan menyemak sama ada setiap ayat menyatakan arahan yang jelas.",
+            "Guru menilai empat ayat perintah serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan kad gambar langkah dan rangka ayat perintah.",
+      "extension": "Murid membina dua arahan tambahan berkaitan penjagaan tanaman."
+    },
+    {
+      "pdp": 137,
+      "source_blob": "44698f96d39f8e4e24773ecb780f4d70621ac5fc",
+      "title": "Ternakan Ayam Hutan",
+      "sp": "1.2.2",
+      "volume": 2,
+      "page": "49",
+      "unit": "Unit 20: Ternakan yang Berfaedah",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Menyampaikan tiga fakta tersurat dan dua inferens beralasan secara lisan.",
+      "activities": [
+        {
+          "title": "Teliti dialog penternakan",
+          "steps": [
+            "Guru membimbing murid meneliti dialog Idris dan Hasan.",
+            "Murid mengenal pasti tiga fakta yang dinyatakan secara jelas.",
+            "Murid menandakan maklumat yang boleh menjadi petunjuk inferens."
+          ]
+        },
+        {
+          "title": "Bezakan fakta dan inferens",
+          "steps": [
+            "Guru memodelkan inferens munasabah berdasarkan petunjuk dalam dialog.",
+            "Murid berbincang tentang dua soalan berkaitan habitat dan harga berdasarkan bahan.",
+            "Murid menerangkan dua inferens dengan alasan tanpa menganggap andaian sebagai fakta."
+          ]
+        },
+        {
+          "title": "Penerangan lisan",
+          "steps": [
+            "Murid menyampaikan tiga fakta dan dua inferens kepada pasangan.",
+            "Pasangan meminta bukti bagi setiap inferens.",
+            "Guru menilai lima respons dan kaitannya dengan sumber."
+          ]
+        }
+      ],
+      "remedial": "Gunakan jadual fakta dan inferens dengan satu contoh berpandu.",
+      "extension": "Murid mencadangkan satu lagi inferens dan menjelaskan bukti atau batasannya."
+    },
+    {
+      "pdp": 138,
+      "source_blob": "424e03fb035e9e8706700f9d515743a29b6752d1",
+      "title": "Kolam Ikan dan Hasilnya",
+      "sp": "2.2.1 (ii), (iii)",
+      "volume": 2,
+      "page": "50",
+      "unit": "Unit 20: Ternakan yang Berfaedah",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Mencatat empat isi tersurat dan tiga isi tersirat yang disokong petikan.",
+      "activities": [
+        {
+          "title": "Baca petikan ternakan ikan",
+          "steps": [
+            "Guru membimbing bacaan petikan penyediaan kolam atau sangkar ikan.",
+            "Murid menggariskan fakta tentang keadaan dan cara ternakan yang dinyatakan.",
+            "Murid mencatat empat isi tersurat dalam jadual."
+          ]
+        },
+        {
+          "title": "Tafsir maklumat tersirat",
+          "steps": [
+            "Guru memodelkan hubungan satu fakta dengan maksud tersirat.",
+            "Murid berpasangan mencari tiga inferens yang disokong petikan.",
+            "Murid mengisi lajur tersirat dan mencatat petunjuk bagi setiap isi."
+          ]
+        },
+        {
+          "title": "Semak bukti bacaan",
+          "steps": [
+            "Murid membaca tujuh isi kepada pasangan.",
+            "Pasangan menyemak fakta dan alasan inferens dengan sumber.",
+            "Guru menilai empat isi tersurat serta tiga isi tersirat."
+          ]
+        }
+      ],
+      "remedial": "Sediakan satu fakta dan pilihan inferens yang disokong petikan.",
+      "extension": "Murid menerangkan satu lagi hubungan antara fakta dan inferens."
+    },
+    {
+      "pdp": 140,
+      "source_blob": "3744f3890b8ef354e21abac476242addfe562d24",
+      "title": "Sang Lembu dan Sang Kerbau",
+      "sp": "4.3.2 (ii)",
+      "volume": 2,
+      "page": "52",
+      "unit": "Unit 20: Ternakan yang Berfaedah",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Mempersembahkan dialog dua watak dan sambungan cerita empat ayat yang sesuai.",
+      "activities": [
+        {
+          "title": "Susun cerita jenaka",
+          "steps": [
+            "Guru membimbing bacaan kisah Sang Lembu dan Sang Kerbau.",
+            "Murid menyusun peristiwa yang membawa kepada perubahan sikap Sang Lembu.",
+            "Murid mengenal pasti sifat kedua-dua watak melalui tindakan mereka."
+          ]
+        },
+        {
+          "title": "Cipta sambungan cerita",
+          "steps": [
+            "Guru membimbing murid merancang sambungan yang konsisten dengan cerita.",
+            "Murid menulis empat ayat sambungan yang menggambarkan sikap tidak sombong.",
+            "Murid berpasangan berlatih dialog bagi dua watak."
+          ]
+        },
+        {
+          "title": "Persembahan cerita",
+          "steps": [
+            "Pasangan melakonkan dialog dan menyampaikan sambungan empat ayat.",
+            "Murid menyatakan satu pengajaran daripada persembahan.",
+            "Guru menilai kesinambungan cerita, penyampaian dan pengajaran."
+          ]
+        }
+      ],
+      "remedial": "Sediakan kad urutan dan rangka dua ayat sambungan.",
+      "extension": "Murid menghasilkan sambungan alternatif yang mengekalkan sifat watak selepas perubahan."
+    },
+    {
+      "pdp": 141,
+      "source_blob": "43c2a0b2bc0718bcfccc5675f6b23a8e92c16beb",
+      "title": "Pak Cik Isa Penternak Ayam",
+      "sp": "5.3.2 (i)",
+      "volume": 2,
+      "page": "53",
+      "unit": "Unit 20: Ternakan yang Berfaedah",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Membina empat ayat dasar yang menepati pola asas.",
+      "activities": [
+        {
+          "title": "Kenal pasti pola ayat dasar",
+          "steps": [
+            "Guru membimbing bacaan kisah Pak Cik Isa membina reban.",
+            "Murid memisahkan subjek dan predikat dalam contoh ayat.",
+            "Guru menerangkan empat pola ayat dasar melalui contoh berpandu."
+          ]
+        },
+        {
+          "title": "Bina ayat berdasarkan gambar",
+          "steps": [
+            "Murid memilih kad subjek dan predikat berkaitan ayam, reban serta makanan ternakan.",
+            "Murid membina empat ayat dasar mengikut pola yang diberikan.",
+            "Murid melabel pola bagi setiap ayat."
+          ]
+        },
+        {
+          "title": "Semak pola dan makna",
+          "steps": [
+            "Murid membaca empat ayat kepada pasangan.",
+            "Pasangan menyemak susunan subjek, predikat dan pola.",
+            "Guru menilai empat ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan padanan kad subjek dan predikat bagi dua pola dahulu.",
+      "extension": "Murid membina ayat tambahan bagi dua pola berlainan."
+    },
+    {
+      "pdp": 142,
+      "source_blob": "de73a86b8650c8c2120274d173372b7ef8bb24f2",
+      "title": "Ternakan Puyuh",
+      "sp": "5.3.2 (ii)",
+      "volume": 2,
+      "page": "54",
+      "unit": "Unit 20: Ternakan yang Berfaedah",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Menulis lima ayat tunggal yang gramatis berdasarkan bahan.",
+      "activities": [
+        {
+          "title": "Kenali ayat tunggal",
+          "steps": [
+            "Guru menunjukkan contoh ayat daripada cerita Encik Johari mendirikan reban.",
+            "Murid mengenal pasti subjek dan predikat setiap contoh.",
+            "Guru membimbing murid membezakan ayat tunggal daripada ayat yang mempunyai lebih daripada satu klausa."
+          ]
+        },
+        {
+          "title": "Bina ayat ternakan",
+          "steps": [
+            "Murid meneliti gambar proses ternakan dalam bahan.",
+            "Murid menulis lima ayat tunggal yang sesuai dengan gambar.",
+            "Murid menggariskan predikat setiap ayat."
+          ]
+        },
+        {
+          "title": "Semak binaan ayat",
+          "steps": [
+            "Murid membaca lima ayat kepada pasangan.",
+            "Pasangan menyemak kelengkapan satu subjek dan satu predikat.",
+            "Guru menilai lima ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Sediakan rangka subjek dan predikat berdasarkan satu gambar.",
+      "extension": "Murid menulis dua ayat tunggal lain dengan predikat berlainan."
+    },
+    {
+      "pdp": 143,
+      "source_blob": "5e6604c8ecf0b2cd3b24a376032b3e6faf39ebc1",
+      "title": "Tokoh Penternakan",
+      "sp": "1.1.3 (i)",
+      "volume": 2,
+      "page": "55",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Memberikan tiga respons beralasan terhadap soalan bercapah berdasarkan bahan.",
+      "activities": [
+        {
+          "title": "Dengar kisah penternak",
+          "steps": [
+            "Guru membacakan bahan Tokoh Penternakan.",
+            "Murid menyebut dua fakta tentang penternakan ayam organik berdasarkan apa yang didengar.",
+            "Guru mengulang bahagian yang berkaitan untuk mengenal pasti kata kunci."
+          ]
+        },
+        {
+          "title": "Tafsir soalan bercapah",
+          "steps": [
+            "Guru mengemukakan tiga soalan mengapa atau bagaimana tentang kejayaan penternak.",
+            "Murid berbincang untuk mengaitkan soalan dengan maklumat yang didengar.",
+            "Murid memberikan tiga respons lisan berserta alasan."
+          ]
+        },
+        {
+          "title": "Pentaksiran tafsiran",
+          "steps": [
+            "Guru mengemukakan semula tiga soalan dalam urutan berbeza.",
+            "Murid menjawab secara individu menggunakan alasan yang relevan.",
+            "Guru merekod tiga respons serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan soalan pendek dengan rangka jawapan kerana.",
+      "extension": "Murid membina soalan bercapah sendiri berdasarkan kisah penternak."
+    },
+    {
+      "pdp": 145,
+      "source_blob": "7267cff8e5b97304e891886bccdf825cc1293765",
+      "title": "Bahan Buangan yang Berharga",
+      "sp": "3.3.1 (i)",
+      "volume": 2,
+      "page": "57",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Melengkapkan enam ayat karangan separa terkawal mengikut urutan dan kosa kata yang sesuai.",
+      "activities": [
+        {
+          "title": "Susun proses dalam bahan",
+          "steps": [
+            "Guru membimbing bacaan cerita Julaihi dan ayah memanfaatkan bulu ayam.",
+            "Murid menyusun gambar mengumpul, mengeringkan dan memilih bulu ayam berdasarkan bahan.",
+            "Murid memadankan kata kerja dengan langkah yang berkaitan."
+          ]
+        },
+        {
+          "title": "Tulis karangan berpandu",
+          "steps": [
+            "Guru menunjukkan cara melengkapkan rangka ayat menggunakan kata kerja sesuai.",
+            "Murid melengkapkan enam ayat mengikut urutan proses.",
+            "Murid membaca karangan dan mengenal bahagian yang menerangkan manfaat bahan buangan."
+          ]
+        },
+        {
+          "title": "Semak urutan karangan",
+          "steps": [
+            "Murid bertukar karangan dengan pasangan.",
+            "Pasangan menyemak enam ayat, urutan dan penggunaan kata.",
+            "Guru menilai hasil penulisan serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan tiga gambar proses dan bank kata untuk melengkapkan ayat.",
+      "extension": "Murid menambah satu ayat penutup yang berkaitan dengan manfaat guna semula."
+    },
+    {
+      "pdp": 146,
+      "source_blob": "6ebebc5b18f43d77a5e29744dca8310d550479fb",
+      "title": "Menternak Kerbau",
+      "sp": "5.3.2 (iii)",
+      "volume": 2,
+      "page": "58",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Membina empat ayat majmuk dengan kata hubung yang sesuai.",
+      "activities": [
+        {
+          "title": "Kenal pasti ayat majmuk",
+          "steps": [
+            "Guru membimbing murid meneliti contoh ayat tentang kerja di kandang.",
+            "Murid mengenal pasti dua klausa yang digabungkan.",
+            "Guru menerangkan fungsi kata hubung berdasarkan hubungan makna."
+          ]
+        },
+        {
+          "title": "Gabungkan ayat tunggal",
+          "steps": [
+            "Murid menerima empat pasangan ayat berkaitan ternakan kerbau.",
+            "Murid memilih kata hubung yang sesuai bagi setiap pasangan.",
+            "Murid menulis empat ayat majmuk dan menerangkan pilihan kata hubung."
+          ]
+        },
+        {
+          "title": "Semak hubungan klausa",
+          "steps": [
+            "Murid membaca empat ayat kepada pasangan.",
+            "Pasangan menyemak hubungan makna, kata hubung dan struktur ayat.",
+            "Guru menilai empat ayat serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gabungkan dua ayat mudah menggunakan pilihan kata hubung terhad.",
+      "extension": "Murid membina dua ayat majmuk lain dengan fungsi kata hubung berbeza."
+    },
+    {
+      "pdp": 147,
+      "source_blob": "2669f965944a1acb9d3751c6b48ef19cad27ec34",
+      "title": "Tapak Semaian Pak Long",
+      "sp": "5.1.2 (i)",
+      "volume": 2,
+      "page": "59",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Menggunakan lima kata kerja aktif transitif bersama objek yang tepat dalam lima ayat.",
+      "activities": [
+        {
+          "title": "Kenali tindakan dan objek",
+          "steps": [
+            "Guru membimbing bacaan kisah Hasan membantu Pak Long di tapak semaian.",
+            "Murid menandakan kata kerja aktif transitif seperti memasukkan dan menyemai dalam bahan.",
+            "Murid memadankan lima kata kerja dengan objek yang menerima tindakan."
+          ]
+        },
+        {
+          "title": "Bina ayat kerja semaian",
+          "steps": [
+            "Guru memodelkan ayat yang mempunyai kata kerja transitif dan objek.",
+            "Murid meneliti lima kad gambar urutan kerja.",
+            "Murid menulis lima ayat dan menggariskan kata kerja serta objek."
+          ]
+        },
+        {
+          "title": "Semak penggunaan objek",
+          "steps": [
+            "Murid membaca lima ayat kepada pasangan.",
+            "Pasangan menyemak kesesuaian setiap objek dan makna tindakan.",
+            "Guru menilai lima pasangan kata kerja dengan objek serta membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Padankan kad tindakan dengan objek bergambar sebelum membina ayat.",
+      "extension": "Murid membina dua ayat aktif transitif tambahan tentang kerja di tapak semaian."
+    },
+    {
+      "pdp": 148,
+      "source_blob": "f45e193716e77e947241dc13dcf818edcd47dd71",
+      "title": "Kolam Ikan Sepat",
+      "sp": "5.3.2 (ii), (iii)",
+      "volume": 2,
+      "page": "60",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Membina tiga ayat tunggal dan tiga ayat majmuk yang gramatis berdasarkan gambar.",
+      "activities": [
+        {
+          "title": "Bandingkan jenis ayat",
+          "steps": [
+            "Guru memaparkan contoh ayat berkaitan Kok Bun menjaga ikan sepat.",
+            "Murid mengenal subjek, predikat dan klausa yang terdapat dalam contoh.",
+            "Murid mengelaskan empat contoh sebagai ayat tunggal atau majmuk."
+          ]
+        },
+        {
+          "title": "Bina enam ayat",
+          "steps": [
+            "Guru menunjukkan gambar kegiatan kolam ikan dan membimbing pemilihan kata hubung.",
+            "Murid membina tiga ayat tunggal berdasarkan gambar.",
+            "Murid membina tiga ayat majmuk dengan menggabungkan klausa yang sesuai."
+          ]
+        },
+        {
+          "title": "Semak pengelasan dan binaan",
+          "steps": [
+            "Murid membaca enam ayat kepada pasangan.",
+            "Pasangan menyemak jenis ayat dan hubungan makna kata hubung.",
+            "Guru menilai tiga ayat tunggal serta tiga ayat majmuk dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan satu ayat tunggal dan satu contoh gabungan berpandu.",
+      "extension": "Murid menukar dua pasangan ayat tunggal kepada ayat majmuk."
+    }
+  ]
+}

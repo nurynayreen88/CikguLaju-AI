@@ -1,0 +1,1061 @@
+{
+  "status": "SCREENING_NOT_ACADEMIC_RELEASE",
+  "source": {
+    "bt1": "https://drive.google.com/file/d/1f6CJ87NbI7uNS_GKIh483-8DsiOr0Lr0/view?usp=drivesdk",
+    "bt2": "https://drive.google.com/file/d/1X8cbfZE5aF3ll2frei2IuzWo8FKJ0vGz/view?usp=drivesdk"
+  },
+  "method": "Search normalized extracted original textbook text for each exact title and matching code within 1500 characters before/1800 after any occurrence. Multiple occurrences evaluated; proximity alone is not exact same-page or task verification. No automatic release. Repeated RPT sessions and PKJR require separate validation.",
+  "stats": {
+    "TITLE_CODE_NEARBY": 111,
+    "SPECIAL_HOLD": 6
+  },
+  "records": [
+    {
+      "pdp": 48,
+      "title": "Bersih dan Kemas",
+      "book": 1,
+      "code": "1.1.2 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 49,
+      "title": "Kebersihan Milik Bersama",
+      "book": 1,
+      "code": "2.2.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 50,
+      "title": "Basuh Sebelum Makan",
+      "book": 1,
+      "code": "3.2.2 (i), (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 51,
+      "title": "Utamakan Kebersihan Diri",
+      "book": 1,
+      "code": "4.2.1 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 52,
+      "title": "Kemas di Dapur",
+      "book": 1,
+      "code": "5.1.3 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 53,
+      "title": "Kesihatan Mata",
+      "book": 1,
+      "code": "1.1.3 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 4,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 54,
+      "title": "Menu Seimbang + PKJR",
+      "book": 1,
+      "code": "2.2.1 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR belum disahkan; hanya komponen BM berdasarkan bukti teks."
+    },
+    {
+      "pdp": 55,
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "book": 1,
+      "code": "3.2.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 56,
+      "title": "Jagalah Kesihatan Diri",
+      "book": 1,
+      "code": "4.2.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 57,
+      "title": "Program Sihat dan Cergas",
+      "book": 1,
+      "code": "5.1.3 (v)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 58,
+      "title": "Menu Seimbang",
+      "book": 1,
+      "code": "2.2.1 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Sesi pengukuhan 054; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 59,
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "book": 1,
+      "code": "3.2.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Sesi pengukuhan 055; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 60,
+      "title": "Jagalah Kesihatan Diri",
+      "book": 1,
+      "code": "4.2.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Sesi pengukuhan 056; RPT kedua belum disahkan."
+    },
+    {
+      "pdp": 61,
+      "title": "Cantik dan Sihat",
+      "book": 1,
+      "code": "5.1.4 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 62,
+      "title": "Langkah yang Sihat",
+      "book": 1,
+      "code": "1.1.3 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 63,
+      "title": "Mari Naik Tangga",
+      "book": 1,
+      "code": "2.2.1 (v)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 64,
+      "title": "Rutin Mingguan Yahya",
+      "book": 1,
+      "code": "3.2.3",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 65,
+      "title": "Berkemas sambil Bersenam",
+      "book": 1,
+      "code": "5.1.4 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 66,
+      "title": "Berkemas sambil Bersenam",
+      "book": 1,
+      "code": "5.1.4 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 065 belum disahkan"
+    },
+    {
+      "pdp": 67,
+      "title": "Menjaga Kebersihan Almari Baju",
+      "book": 1,
+      "code": "5.1.4 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 68,
+      "title": "Menjaga Kebersihan Almari Baju",
+      "book": 1,
+      "code": "5.1.4 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 067 belum disahkan"
+    },
+    {
+      "pdp": 69,
+      "title": "Mari Ikut Arahan",
+      "book": 1,
+      "code": "5.1.4 (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 70,
+      "title": "Mari Naik Tangga + PKJR",
+      "book": 1,
+      "code": "2.2.1 (v)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 063 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 71,
+      "title": "Permainan Gaya Hidup Sihat",
+      "book": 1,
+      "code": "5.1.4 (ii), (iii)",
+      "status": "SPECIAL_HOLD",
+      "note": "BT1 p62 enrichment game; no explicit code."
+    },
+    {
+      "pdp": 72,
+      "title": "Menariknya Tarian Dabus",
+      "book": 1,
+      "code": "1.2.1",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 73,
+      "title": "Nasi Ambeng",
+      "book": 1,
+      "code": "2.2.1 (vi)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 5,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 74,
+      "title": "Sedapnya Amplang + PKJR",
+      "book": 1,
+      "code": "3.2.4 (i), (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR belum disahkan; hanya komponen BM draf."
+    },
+    {
+      "pdp": 75,
+      "title": "Indahnya Budaya Sabah",
+      "book": 1,
+      "code": "4.2.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Melodi/audio sah perlu disahkan sebelum pelaksanaan nyanyian; tidak menggantikan SP dengan bacaan sahaja."
+    },
+    {
+      "pdp": 76,
+      "title": "Baju Kurung Kedah",
+      "book": 1,
+      "code": "5.1.4 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 5,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 77,
+      "title": "Menariknya Tarian Dabus",
+      "book": 1,
+      "code": "1.2.1",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 072 belum disahkan"
+    },
+    {
+      "pdp": 78,
+      "title": "Nasi Ambeng",
+      "book": 1,
+      "code": "2.2.1 (vi)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 5,
+      "followup_or_other_hold": "Pengukuhan 073 belum disahkan"
+    },
+    {
+      "pdp": 79,
+      "title": "Sedapnya Amplang + PKJR",
+      "book": 1,
+      "code": "3.2.4 (i), (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 074 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 80,
+      "title": "Indahnya Budaya Sabah",
+      "book": 1,
+      "code": "4.2.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 075 dan melodi belum disahkan"
+    },
+    {
+      "pdp": 81,
+      "title": "Uniknya Rumah Kutai",
+      "book": 1,
+      "code": "1.2.2",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 82,
+      "title": "Lompat Si Katak Lompat",
+      "book": 1,
+      "code": "2.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 5,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 83,
+      "title": "Tokoh Seni",
+      "book": 1,
+      "code": "3.2.4 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 84,
+      "title": "Wah, Mudahnya!",
+      "book": 1,
+      "code": "5.1.4 (v)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 85,
+      "title": "Cantiknya Bidai",
+      "book": 1,
+      "code": "5.1.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 86,
+      "title": "Berbudi Bahasa Budaya Kita",
+      "book": 1,
+      "code": "1.1.1 (i), (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 87,
+      "title": "Asal Usul Nama Baling, Kedah",
+      "book": 1,
+      "code": "2.3.1 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 88,
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "book": 1,
+      "code": "3.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR belum disahkan; komponen BM draf sahaja."
+    },
+    {
+      "pdp": 89,
+      "title": "Sehari di Muzium Kaca (i-Box Glass Museum)",
+      "book": 1,
+      "code": "5.1.4 (vi)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 90,
+      "title": "Lawatan ke Muzium Padi",
+      "book": 1,
+      "code": "5.1.4 (v), (vi)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 91,
+      "title": "Berbudi Bahasa Budaya Kita",
+      "book": 1,
+      "code": "1.1.1 (i), (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 086 belum disahkan"
+    },
+    {
+      "pdp": 92,
+      "title": "Asal Usul Nama Baling, Kedah",
+      "book": 1,
+      "code": "2.3.1 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 087; SP (iii) berbeza daripada (ii), perlu padanan sumber"
+    },
+    {
+      "pdp": 93,
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "book": 1,
+      "code": "3.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 088 dan PKJR belum disahkan"
+    },
+    {
+      "pdp": 94,
+      "title": "Penilaian Tema 4",
+      "book": 1,
+      "code": null,
+      "status": "SPECIAL_HOLD",
+      "note": "BT1 p81 assessment: sundatang oral explanation and lepa overall idea; no new code."
+    },
+    {
+      "pdp": 95,
+      "title": "Amalan yang Baik",
+      "book": 2,
+      "code": "1.1.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 96,
+      "title": "Aku Bangga Berbahasa Melayu",
+      "book": 2,
+      "code": "2.3.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 97,
+      "title": "Sekolah Kebanggaanku",
+      "book": 2,
+      "code": "3.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 98,
+      "title": "Kampung Pering",
+      "book": 2,
+      "code": "5.2.1 (i)",
+      "status": "SPECIAL_HOLD",
+      "note": "BA-only reference; primary BA not available."
+    },
+    {
+      "pdp": 99,
+      "title": "Sehari di Sekolah",
+      "book": 2,
+      "code": "5.2.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 100,
+      "title": "Ayahku Guru",
+      "book": 2,
+      "code": "1.1.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 101,
+      "title": "Berbakti demi Anak Bangsa",
+      "book": 2,
+      "code": "2.3.1 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 102,
+      "title": "Galeri Keluarga",
+      "book": 2,
+      "code": "3.3.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 103,
+      "title": "Setianya Tentera Negaraku",
+      "book": 2,
+      "code": "4.2.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Melodi/panduan irama perlu disahkan; bacaan sahaja tidak memenuhi SP persembahan."
+    },
+    {
+      "pdp": 104,
+      "title": "Jasa Nenekku terhadap Negara",
+      "book": 2,
+      "code": "5.2.1 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 105,
+      "title": "Tok Batin yang Dihormati",
+      "book": 2,
+      "code": "5.2.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 106,
+      "title": "Menjaga Keselamatan Penduduk",
+      "book": 2,
+      "code": "1.1.2 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 107,
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "book": 2,
+      "code": "2.3.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR belum disahkan; komponen BM draf sahaja."
+    },
+    {
+      "pdp": 108,
+      "title": "Aku Warganegara Malaysia",
+      "book": 2,
+      "code": "3.3.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 109,
+      "title": "Kad Pengenalan dan Sijil Kelahiran",
+      "book": 2,
+      "code": "4.2.3 (i), (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 110,
+      "title": "Jiwa Patriotik",
+      "book": 2,
+      "code": "5.2.1 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 111,
+      "title": "Malam Kemerdekaan",
+      "book": 2,
+      "code": "5.2.1 (i), (ii), (iii), (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 112,
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "book": 2,
+      "code": "2.3.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 107, audio dan PKJR"
+    },
+    {
+      "pdp": 113,
+      "title": "Malam Kemerdekaan",
+      "book": 2,
+      "code": "5.2.1 (i), (ii), (iii), (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Pengukuhan 111 belum disahkan"
+    },
+    {
+      "pdp": 114,
+      "title": "Pokok Pembersih Udara",
+      "book": 2,
+      "code": "1.1.2 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 115,
+      "title": "Sena Terselamat",
+      "book": 2,
+      "code": "2.3.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 116,
+      "title": "Gembira di Tasik Biru, Sarawak + PKJR",
+      "book": 2,
+      "code": "3.3.2 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR dan sumber penyuntingan"
+    },
+    {
+      "pdp": 117,
+      "title": "Indahnya Alam",
+      "book": 2,
+      "code": "4.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 118,
+      "title": "Sayangi Air Terjun Kita",
+      "book": 2,
+      "code": "5.2.2",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 119,
+      "title": "Parkir di Hutan Lipur Bukit Wang, Jitra, Kedah",
+      "book": 2,
+      "code": "5.2.3",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 120,
+      "title": "Menjaga Alam",
+      "book": 2,
+      "code": "1.1.3 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 3,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 121,
+      "title": "Jadikan Amalan + PKJR",
+      "book": 2,
+      "code": "2.3.2 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR atau padanan SK/SP belum disahkan"
+    },
+    {
+      "pdp": 122,
+      "title": "Amalan Bijak",
+      "book": 2,
+      "code": "3.2.1 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 123,
+      "title": "Sayangku pada Alam",
+      "book": 2,
+      "code": "4.3.1 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 5,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 124,
+      "title": "Mural Penutup Botol",
+      "book": 2,
+      "code": "5.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 125,
+      "title": "Bilik Darjah Mesra Alam",
+      "book": 2,
+      "code": "5.3.1 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 126,
+      "title": "Jimatkan Petrol",
+      "book": 2,
+      "code": "1.1.3 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 127,
+      "title": "Gunakan Air Secara Berhemat + PKJR",
+      "book": 2,
+      "code": "2.3.2 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": "PKJR atau padanan SK/SP belum disahkan"
+    },
+    {
+      "pdp": 128,
+      "title": "Amalan Hijau dalam Kehidupan",
+      "book": 2,
+      "code": "3.2.2 (i), (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 129,
+      "title": "Jimatkan Elektrik",
+      "book": 2,
+      "code": "5.3.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 130,
+      "title": "Pokok dalam Kehidupan / Pengayaan",
+      "book": 2,
+      "code": "5.3.1 (ii)",
+      "status": "SPECIAL_HOLD",
+      "note": "BT2 p39 enrichment editing and declarative sentences; proposed combined mapping."
+    },
+    {
+      "pdp": 131,
+      "title": "Budaya Sekolah Elis / Pengukuhan",
+      "book": 2,
+      "code": "2.3.2 (iv)",
+      "status": "SPECIAL_HOLD",
+      "note": "BT2 p41 comprehension questions; proposed mapping pending."
+    },
+    {
+      "pdp": 132,
+      "title": "Amboi, Cantiknya!",
+      "book": 2,
+      "code": "1.2.1",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 133,
+      "title": "Mudahnya Halau Serangga",
+      "book": 2,
+      "code": "2.2.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 134,
+      "title": "Bucida yang Cantik",
+      "book": 2,
+      "code": "3.2.3",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 135,
+      "title": "Sang Pokok Kembali Ceria",
+      "book": 2,
+      "code": "4.3.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 136,
+      "title": "Harumnya Daun Kesum",
+      "book": 2,
+      "code": "5.3.1 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 137,
+      "title": "Ternakan Ayam Hutan",
+      "book": 2,
+      "code": "1.2.2",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 138,
+      "title": "Kolam Ikan dan Hasilnya",
+      "book": 2,
+      "code": "2.2.1 (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 139,
+      "title": "Pelet Kambing + PKJR",
+      "book": 2,
+      "code": "3.2.4 (i), (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "PKJR dan padanan SK/SP imlak belum disahkan."
+    },
+    {
+      "pdp": 140,
+      "title": "Sang Lembu dan Sang Kerbau",
+      "book": 2,
+      "code": "4.3.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 141,
+      "title": "Pak Cik Isa Penternak Ayam",
+      "book": 2,
+      "code": "5.3.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 142,
+      "title": "Ternakan Puyuh",
+      "book": 2,
+      "code": "5.3.2 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 143,
+      "title": "Tokoh Penternakan",
+      "book": 2,
+      "code": "1.1.3 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 144,
+      "title": "Rumput Napier + PKJR",
+      "book": 2,
+      "code": "2.2.1 (iv), (v)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 6,
+      "followup_or_other_hold": "PKJR atau padanan SK/SP belum disahkan."
+    },
+    {
+      "pdp": 145,
+      "title": "Bahan Buangan yang Berharga",
+      "book": 2,
+      "code": "3.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 146,
+      "title": "Menternak Kerbau",
+      "book": 2,
+      "code": "5.3.2 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 147,
+      "title": "Tapak Semaian Pak Long",
+      "book": 2,
+      "code": "5.1.2 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 148,
+      "title": "Kolam Ikan Sepat",
+      "book": 2,
+      "code": "5.3.2 (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 149,
+      "title": "Pengayaan",
+      "book": 2,
+      "code": "5.3.2 (ii), (iii)",
+      "status": "SPECIAL_HOLD",
+      "note": "BT2 p62 enrichment duck farming; page read directly, no printed code; follow-up held."
+    },
+    {
+      "pdp": 150,
+      "title": "Cerita Dino",
+      "book": 2,
+      "code": "1.1.1 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 151,
+      "title": "Gigih demi Kejayaan",
+      "book": 2,
+      "code": "2.2.1 (vi)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 152,
+      "title": "Elis yang Jujur",
+      "book": 2,
+      "code": "3.2.3",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 153,
+      "title": "Pesan Ibu Ayah",
+      "book": 2,
+      "code": "4.3.3 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": "Panduan melodi sah perlu disahkan sebelum pelaksanaan; audio asal tidak disahkan."
+    },
+    {
+      "pdp": 154,
+      "title": "Sehari dalam Kehidupan Elis",
+      "book": 2,
+      "code": "5.2.2",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 155,
+      "title": "Minta Maaf, Cikgu",
+      "book": 2,
+      "code": "1.2.1",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 156,
+      "title": "Marilah Kawan-kawanku",
+      "book": 2,
+      "code": "2.3.1 (i)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 5,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 157,
+      "title": "Menghargai Masa",
+      "book": 2,
+      "code": "3.3.2 (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 2,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 158,
+      "title": "Amal Sikap Terpuji",
+      "book": 2,
+      "code": "4.3.3 (ii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": "Panduan melodi sah perlu disahkan sebelum pelaksanaan; audio asal tidak disahkan."
+    },
+    {
+      "pdp": 159,
+      "title": "Menjaga Adab di Perpustakaan",
+      "book": 2,
+      "code": "5.2.3",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 160,
+      "title": "Hargailah Kemudahan",
+      "book": 2,
+      "code": "1.2.2",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 161,
+      "title": "Anugerah Murid Contoh",
+      "book": 2,
+      "code": "2.3.2 (iv)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 162,
+      "title": "Bas Kita",
+      "book": 2,
+      "code": "3.3.2 (i), (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 163,
+      "title": "Elis yang Baik Hati",
+      "book": 2,
+      "code": "5.3.2 (ii), (iii)",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 1,
+      "followup_or_other_hold": null
+    },
+    {
+      "pdp": 164,
+      "title": "Si Tompok",
+      "book": 2,
+      "code": "5.2.3",
+      "status": "TITLE_CODE_NEARBY",
+      "matching_occurrences": 7,
+      "followup_or_other_hold": null
+    }
+  ]
+}

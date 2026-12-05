@@ -1,0 +1,423 @@
+{
+  "status": "DRAFT_NOT_FOR_PUBLICATION",
+  "year": 2,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR",
+  "source_ref": "staging/bm-rpt-2027-20261103",
+  "source_paths": "rph_standalone/bahasa_melayu/year2/lesson_{pdp:03d}.md",
+  "notes": "BM components only, not an approved PKJR integrated RPH. No invented PKJR codes or audio. Original BA/BT and DSKP full statements remain unverified; all release holds remain.",
+  "records": [
+    {
+      "pdp": 70,
+      "source_blob": "50febe53a8313527d681b20ac024faeaa0585015",
+      "title": "Mari Naik Tangga + PKJR",
+      "sp": "2.2.1 (v)",
+      "volume": 1,
+      "page": "56",
+      "unit": "Unit 9: Aktifkan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "criteria": "Mengenal pasti tiga isi sampingan daripada petikan dan menyatakan dua ayat rumusan.",
+      "activities": [
+        {
+          "title": "Baca semula faedah tangga",
+          "steps": [
+            "Guru membimbing bacaan petikan dan mengenal pasti isi utama.",
+            "Murid menandakan arahan keselamatan dan faedah yang dinyatakan dalam bahan.",
+            "Murid membandingkan catatan bacaan dengan hasil PdP 063."
+          ]
+        },
+        {
+          "title": "Petakan isi sampingan",
+          "steps": [
+            "Guru membimbing pemilihan tiga isi yang disokong oleh petikan, mengutamakan butiran yang belum dibincangkan jika tersedia.",
+            "Murid melengkapkan peta tiga isi sampingan dengan petunjuk teks.",
+            "Murid membina dua ayat rumusan berpandukan peta."
+          ]
+        },
+        {
+          "title": "Semak isi bacaan",
+          "steps": [
+            "Murid menjelaskan tiga isi dan dua rumusan kepada pasangan.",
+            "Pasangan menyemak hubungan isi dengan bahan asal.",
+            "Guru menilai kemahiran membaca sahaja dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan idea utama yang disediakan dan dua kad isi untuk dipadankan.",
+      "extension": "Murid menjelaskan kaitan satu isi sampingan dengan idea utama.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "review_note": "Tiga isi baharu hanya jika sumber benar-benar mengandungi butiran tambahan; jangan mereka."
+    },
+    {
+      "pdp": 79,
+      "source_blob": "0f54ae2be7f79525eac7df6985756799696826fa",
+      "title": "Sedapnya Amplang + PKJR",
+      "sp": "3.2.4 (i), (ii)",
+      "volume": 1,
+      "page": "66",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menulis empat perkataan dan empat frasa daripada imlak dengan ejaan yang tepat.",
+      "activities": [
+        {
+          "title": "Kenali perkataan dan frasa",
+          "steps": [
+            "Guru mengimbas urutan penyediaan amplang daripada bahan PdP 074.",
+            "Murid mengenal pasti perkataan bahan serta frasa tindakan daripada petikan.",
+            "Guru membimbing sebutan empat perkataan dan empat frasa pilihan."
+          ]
+        },
+        {
+          "title": "Imlak susulan",
+          "steps": [
+            "Guru menutup teks dan mengimlak empat perkataan satu demi satu.",
+            "Murid menulis perkataan tanpa melihat jawapan.",
+            "Guru mengimlak empat frasa berkaitan proses dan murid menulisnya."
+          ]
+        },
+        {
+          "title": "Semak lapan hasil imlak",
+          "steps": [
+            "Guru memaparkan semula bahan selepas imlak selesai.",
+            "Murid membandingkan lapan hasil dengan rujukan dan membetulkan ejaan.",
+            "Guru menilai perkataan dan frasa secara berasingan serta membimbing murid."
+          ]
+        }
+      ],
+      "remedial": "Imlakkan dua perkataan dan satu frasa secara berperingkat.",
+      "extension": "Murid mengimlakkan frasa tambahan daripada petikan kepada pasangan.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "review_note": "Draf lama mengimlak ayat walaupun SP (i),(ii) hanya perkataan/frasa. Cadangan mengehadkan sasaran kepada perkataan/frasa; perubahan objektif mesti disahkan akademik."
+    },
+    {
+      "pdp": 80,
+      "source_blob": "39b0bc658d1f2eea4a2344c9e3be05c46341f357",
+      "title": "Indahnya Budaya Sabah",
+      "sp": "4.2.2 (i)",
+      "volume": 1,
+      "page": "67",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menyanyikan rangkap pilihan dengan empat ungkapan jelas serta tiga aksi sesuai dengan lirik.",
+      "activities": [
+        {
+          "title": "Kenali ungkapan lagu",
+          "steps": [
+            "Guru mengimbas seni kata daripada PdP 075.",
+            "Murid mengenal maksud empat ungkapan dalam rangkap pilihan.",
+            "Murid menghubungkan ungkapan dengan mesej muafakat dan warisan yang dinyatakan."
+          ]
+        },
+        {
+          "title": "Latihan nyanyian dan aksi",
+          "steps": [
+            "Guru menggunakan panduan melodi sah selepas disahkan.",
+            "Murid berlatih menyanyikan rangkap dengan sebutan dan intonasi sesuai.",
+            "Murid memilih tiga aksi mudah yang berkaitan dengan maksud seni kata."
+          ]
+        },
+        {
+          "title": "Persembahan susulan",
+          "steps": [
+            "Kumpulan menyanyikan rangkap pilihan dengan tiga aksi yang selamat.",
+            "Murid menunjukkan empat ungkapan melalui sebutan yang jelas.",
+            "Guru menilai nyanyian, intonasi serta kesesuaian aksi dan memberi maklum balas."
+          ]
+        }
+      ],
+      "remedial": "Latih satu baris dan satu aksi menggunakan melodi disahkan.",
+      "extension": "Murid menerangkan hubungan satu aksi dengan maksud ungkapan dalam lagu.",
+      "release_hold": "Sesi susulan dan melodi belum disahkan.",
+      "audio_hold": "Melodi/panduan irama sah belum disahkan."
+    },
+    {
+      "pdp": 93,
+      "source_blob": "eb45eb3b41eb30a6cd98e5210acd3aa1a823fd63",
+      "title": "Seronoknya Menonton Teater + PKJR",
+      "sp": "3.3.1 (i)",
+      "volume": 1,
+      "page": "77",
+      "unit": "Unit 12: Amalan Baik",
+      "theme": "Kebudayaan Kita",
+      "criteria": "Menghasilkan satu perenggan enam ayat secara separa terkawal dengan urutan sebab dan akibat yang jelas.",
+      "activities": [
+        {
+          "title": "Susun tiga peristiwa teater",
+          "steps": [
+            "Guru mengimbas sinopsis Pemuda yang Jujur berdasarkan bahan.",
+            "Murid menyusun tiga kad peristiwa kepada permulaan, masalah dan penyelesaian.",
+            "Murid menerangkan hubungan sebab dan akibat berdasarkan petunjuk cerita."
+          ]
+        },
+        {
+          "title": "Kembangkan rangka naratif",
+          "steps": [
+            "Guru memberikan rangka enam ayat dengan bahagian untuk dilengkapkan.",
+            "Murid memilih perkataan yang menepati watak dan peristiwa sumber.",
+            "Murid menulis satu perenggan enam ayat dengan kesinambungan cerita."
+          ]
+        },
+        {
+          "title": "Semak perenggan",
+          "steps": [
+            "Murid membaca perenggan kepada pasangan dan menandakan urutan peristiwa.",
+            "Pasangan menyemak enam ayat, tanda baca dan ketepatan cerita.",
+            "Guru menilai penulisan dan membimbing pembetulan tanpa menambah fakta rekaan."
+          ]
+        }
+      ],
+      "remedial": "Gunakan tiga kad peristiwa serta rangka ayat separa lengkap.",
+      "extension": "Murid menambah ayat rumusan tentang nilai amanah berdasarkan cerita.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan."
+    },
+    {
+      "pdp": 112,
+      "source_blob": "ae2f861878c770f251b2089dab2cd75e7797af0a",
+      "title": "Bertuahnya Rakyat Malaysia + PKJR",
+      "sp": "2.3.2 (i)",
+      "volume": 2,
+      "page": "14",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "criteria": "Mempersembahkan satu rangkap mengikut irama dengan jelas dan menulis dua ayat ulasan nilai.",
+      "activities": [
+        {
+          "title": "Baca seni kata susulan",
+          "steps": [
+            "Guru mengimbas bahan lagu daripada PdP 107.",
+            "Murid membaca seni kata dan mengenal dua nilai dengan petunjuk teks.",
+            "Murid mencatat kata kunci untuk dua ulasan nilai."
+          ]
+        },
+        {
+          "title": "Latihan persembahan berirama",
+          "steps": [
+            "Guru memodelkan penyampaian menggunakan panduan irama yang sah setelah disahkan.",
+            "Murid berlatih satu rangkap dengan sebutan serta intonasi sesuai.",
+            "Murid menulis dua ayat ulasan tentang nilai yang dipilih."
+          ]
+        },
+        {
+          "title": "Persembahan dan ulasan",
+          "steps": [
+            "Murid mempersembahkan rangkap kepada kumpulan kecil.",
+            "Murid membaca dua ulasan dan menunjukkan bukti seni kata.",
+            "Guru menilai persembahan dan ketepatan ulasan BM sahaja."
+          ]
+        }
+      ],
+      "remedial": "Latih satu baris menggunakan panduan irama disahkan dan rangka ulasan mudah.",
+      "extension": "Murid menjelaskan cara mengamalkan salah satu nilai daripada seni kata.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan.",
+      "audio_hold": "Melodi/panduan irama sah belum disahkan."
+    },
+    {
+      "pdp": 116,
+      "source_blob": "6114d6a0b2ef041bb555bb120b3711abeebf5c5f",
+      "title": "Gembira di Tasik Biru, Sarawak + PKJR",
+      "sp": "3.3.2 (iii)",
+      "volume": 2,
+      "page": "25",
+      "unit": "Unit 16: Alamku Sayang",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Membetulkan lima penggunaan kata kurang sesuai dan menjelaskan alasan pembetulan.",
+      "activities": [
+        {
+          "title": "Teliti konteks rekreasi",
+          "steps": [
+            "Guru membimbing bacaan petikan Elis di Tasik Biru.",
+            "Murid mengenal maklumat tentang aktiviti dan keadaan dalam bahan.",
+            "Guru menunjukkan teks suntingan rekaan guru yang dilabel jelas sebagai bahan tambahan."
+          ]
+        },
+        {
+          "title": "Sunting lima penggunaan kata",
+          "steps": [
+            "Murid mengesan lima perkataan yang tidak sesuai dengan konteks teks suntingan.",
+            "Guru memodelkan pemilihan pengganti berdasarkan makna ayat.",
+            "Murid membetulkan lima perkataan dan menulis semula ayat."
+          ]
+        },
+        {
+          "title": "Semak alasan pembetulan",
+          "steps": [
+            "Murid membaca hasil suntingan kepada pasangan dan menerangkan pilihan kata.",
+            "Pasangan menyemak makna dan kaitannya dengan konteks asal.",
+            "Guru menilai lima pembetulan serta alasan dan membimbing murid."
+          ]
+        }
+      ],
+      "remedial": "Gunakan dua ayat dengan pilihan kata yang terhad.",
+      "extension": "Murid menyunting satu ayat tambahan dan menerangkan alasan pemilihan kata.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan."
+    },
+    {
+      "pdp": 121,
+      "source_blob": "b3d6a505124b7fb283ba6995c6a94e360d84d5bd",
+      "title": "Jadikan Amalan + PKJR",
+      "sp": "2.3.2 (iii)",
+      "volume": 2,
+      "page": "30",
+      "unit": "Unit 17: Kebersihan Alam Tanggungjawab Bersama",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Melafazkan dua rangkap pantun dengan sebutan dan intonasi sesuai serta menerangkan dua amalan penjimatan.",
+      "activities": [
+        {
+          "title": "Baca pantun penjimatan",
+          "steps": [
+            "Guru memaparkan pantun Jadikan Amalan daripada bahan.",
+            "Murid membaca dua rangkap dan menandakan nasihat penjagaan alam.",
+            "Murid mengenal dua amalan penjimatan daripada baris maksud."
+          ]
+        },
+        {
+          "title": "Latihan persembahan pantun",
+          "steps": [
+            "Guru memodelkan lafaz dengan sebutan, jeda dan intonasi sesuai.",
+            "Murid berpasangan melafazkan dua rangkap secara bergilir.",
+            "Murid menerangkan dua amalan berdasarkan nasihat dalam pantun."
+          ]
+        },
+        {
+          "title": "Persembahan dan kefahaman",
+          "steps": [
+            "Murid melafazkan dua rangkap di hadapan kumpulan kecil.",
+            "Rakan memberi maklum balas terhadap kelancaran serta dua huraian.",
+            "Guru menilai persembahan bacaan dan membimbing pembetulan."
+          ]
+        }
+      ],
+      "remedial": "Tandakan jeda dan latih satu rangkap secara gema.",
+      "extension": "Murid menerangkan satu contoh amalan yang berkaitan dengan mesej pantun.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan."
+    },
+    {
+      "pdp": 127,
+      "source_blob": "a4cb31c0513d68944371511d3f616206ac1fbe72",
+      "title": "Gunakan Air Secara Berhemat + PKJR",
+      "sp": "2.3.2 (iv)",
+      "volume": 2,
+      "page": "36",
+      "unit": "Unit 18: Mesrai Alam",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "criteria": "Mempersembahkan petikan syarahan dengan sebutan dan intonasi sesuai serta menekankan dua isi.",
+      "activities": [
+        {
+          "title": "Kenali struktur syarahan",
+          "steps": [
+            "Guru membimbing bacaan petikan syarahan tentang penjimatan air.",
+            "Murid menandakan pembukaan, isi dan penutup berdasarkan bahan.",
+            "Murid memilih dua mesej yang perlu diberi penekanan."
+          ]
+        },
+        {
+          "title": "Latihan bacaan syarahan",
+          "steps": [
+            "Guru memodelkan gaya penyampaian dengan jeda dan penekanan yang sesuai.",
+            "Murid berlatih membaca petikan pilihan kepada pasangan.",
+            "Murid membaiki sebutan dan intonasi berdasarkan maklum balas."
+          ]
+        },
+        {
+          "title": "Persembahan syarahan",
+          "steps": [
+            "Murid mempersembahkan petikan ringkas dengan dua penekanan isi.",
+            "Murid menyatakan dua mesej penjimatan yang disampaikan.",
+            "Guru menilai kelancaran, sebutan, intonasi dan kefahaman BM."
+          ]
+        }
+      ],
+      "remedial": "Gunakan petikan lebih pendek dengan tanda jeda dan latihan sebutan.",
+      "extension": "Murid menerangkan satu cara penjimatan air berdasarkan mesej syarahan.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan."
+    },
+    {
+      "pdp": 139,
+      "source_blob": "ffa15b7acc8a527744eff396a3855313702d3f97",
+      "title": "Pelet Kambing + PKJR",
+      "sp": "3.2.4 (i), (ii), (iii)",
+      "volume": 2,
+      "page": "51",
+      "unit": "Unit 20: Ternakan yang Berfaedah",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Menulis lima perkataan, tiga frasa dan dua ayat yang diimlakkan dengan ejaan serta tanda baca sesuai.",
+      "activities": [
+        {
+          "title": "Kenali kosa kata ternakan",
+          "steps": [
+            "Guru membimbing bacaan petikan penternakan kambing datuk Komala.",
+            "Murid mendengar sebutan kosa kata dan menjelaskan maksud istilah sasaran.",
+            "Guru memilih lima perkataan, tiga frasa dan dua ayat daripada bahan yang telah disemak."
+          ]
+        },
+        {
+          "title": "Imlak sepuluh unsur",
+          "steps": [
+            "Guru menutup paparan tulisan dan mengimlak lima perkataan.",
+            "Murid menulis perkataan dan tiga frasa yang dibacakan seterusnya.",
+            "Guru mengimlak dua ayat pendek dan murid menulisnya dengan tanda baca."
+          ]
+        },
+        {
+          "title": "Semak hasil imlak",
+          "steps": [
+            "Guru memaparkan bahan rujukan selepas imlak selesai.",
+            "Murid menyemak sepuluh unsur serta membetulkan ejaan dan tanda baca.",
+            "Guru merekod pencapaian perkataan, frasa dan ayat secara berasingan."
+          ]
+        }
+      ],
+      "remedial": "Mulakan dengan dua perkataan dan satu frasa sebelum beralih kepada ayat pendek.",
+      "extension": "Murid menjalankan imlak berpasangan menggunakan unsur tambahan daripada petikan.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan."
+    },
+    {
+      "pdp": 144,
+      "source_blob": "2a64d4cb6aa1721cd98fa94755edadd5dc18fd98",
+      "title": "Rumput Napier + PKJR",
+      "sp": "2.2.1 (iv), (v)",
+      "volume": 2,
+      "page": "56",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "theme": "Pertanian dan Penternakan",
+      "criteria": "Mencatat satu idea utama dan empat idea sampingan yang berkaitan dengan petikan.",
+      "activities": [
+        {
+          "title": "Baca petikan tanaman Napier",
+          "steps": [
+            "Guru membimbing bacaan kisah ayah Kok Bun mengusahakan tanah terbiar.",
+            "Murid mengenal maklumat tentang projek pertanian dalam petikan.",
+            "Murid menggariskan kata kunci yang menyokong idea utama."
+          ]
+        },
+        {
+          "title": "Bina peta isi bacaan",
+          "steps": [
+            "Guru memodelkan cara membezakan idea utama daripada sebab, tindakan, faedah dan hasil.",
+            "Murid memilih satu idea utama yang merangkumi petikan.",
+            "Murid mencatat empat isi sampingan dalam peta berdasarkan maklumat sebenar bahan."
+          ]
+        },
+        {
+          "title": "Semak hubungan isi",
+          "steps": [
+            "Murid menunjukkan bukti petikan bagi setiap isi kepada pasangan.",
+            "Pasangan menyemak hubungan empat isi sampingan dengan idea utama.",
+            "Guru menilai lima catatan dan membimbing pembetulan kemahiran membaca."
+          ]
+        }
+      ],
+      "remedial": "Sediakan idea utama dan kad isi untuk dipadankan.",
+      "extension": "Murid menulis rumusan ringkas yang menghubungkan idea utama dengan dua isi sokongan.",
+      "release_hold": "Komponen PKJR tidak dibina; modul, SK/SP penuh dan status sesi belum disahkan."
+    }
+  ],
+  "unresolved": [
+    71,
+    92,
+    94,
+    98,
+    130,
+    131
+  ]
+}

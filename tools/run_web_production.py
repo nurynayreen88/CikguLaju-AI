@@ -53,6 +53,9 @@ from web.admin_users_web import bp as admin_users_bp
 app.register_blueprint(admin_users_bp)
 from web.admin_rpt_review_export import bp as admin_rpt_review_bp
 app.register_blueprint(admin_rpt_review_bp)
+# Draft BM Year 2: closed by default, explicit verified admin access only.
+from web.bm_kssr_y2_admin_review_20261204 import create_blueprint as create_bm_y2_review
+app.register_blueprint(create_bm_y2_review())
 from web.matematik_sjkt_t2_review_web import bp as matematik_sjkt_t2_review_bp
 app.register_blueprint(matematik_sjkt_t2_review_bp)
 from web.web_feedback_routes import bp as web_feedback_bp
@@ -440,6 +443,29 @@ _converter_probes = [("pi", _preflight_partial(check_kp2027_pi_rph, full=_kp2027
                      ("math", check_math_y2_5p_conversion)]
 if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE") == "1":
     _converter_probes.append(("rpt", _rpt_synthetic_probe))
+if os.environ.get("CIKGULAJU_BM_Y2_RUNTIME_PROBE") == "1":
+    def _bm_y2_runtime_probe():
+        # Draft-only real runtime smoke. Synthetic/blank teacher fields,
+        # no account lookup, no quota, no storage writes.
+        try:
+            from tools.bm_kssr_y2_premium_print_candidate_20261204 import render_numbers, draft_word
+            from web.rpt_word_master_remote import warmup, convert
+            import fitz
+            if render_numbers()!=list(range(1,165)):
+                raise ValueError("Coverage")
+            word=draft_word(28)
+            if not word.startswith(b"PK"):raise ValueError("Word")
+            _rpt_logging.getLogger("gunicorn.error").info("BM_Y2_PREMIUM_RUNTIME_WORD_OK count=164 sample=28")
+            warmup(timeout=90)
+            pdf=convert(word,1,timeout=90)
+            with fitz.open(stream=pdf,filetype="pdf") as doc:
+                if len(doc)!=1 or "Rakanku Tanggungjawabku" not in doc[0].get_text():
+                    raise ValueError("PDF")
+            _rpt_logging.getLogger("gunicorn.error").info("BM_Y2_PREMIUM_RUNTIME_PDF_OK sample=28")
+        except Exception as exc:
+            _rpt_logging.getLogger("gunicorn.error").warning("BM_Y2_PREMIUM_RUNTIME_FAILED %s",type(exc).__name__)
+    _converter_probes.insert(0,("bm-y2-premium-draft",_bm_y2_runtime_probe))
+
 if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_RPT_PROBE") == "1":
     from web.kp2027_english_y1_v2_rpt import check_production as _english_v2_rpt_probe
     _converter_probes.insert(0, ("english-v2-rpt-real-qa", _english_v2_rpt_probe))
@@ -452,6 +478,9 @@ if os.environ.get("CIKGULAJU_KP2027_MATH_SJKC_Y1_QA_PROBE") == "1":
 if os.environ.get("CIKGULAJU_KP2027_MORAL_SJKC_Y1_QA_PROBE") == "1":
     from web.kp2027_moral_sjkc_y1 import check_production as _moral_sjkc_probe
     _converter_probes.insert(0, ("moral-sjkc-real-qa", _moral_sjkc_probe))
+if os.environ.get("CIKGULAJU_KP2027_PJ_SJKC_Y1_QA_PROBE") == "1":
+    from web.kp2027_pj_sjkc_y1 import check_production as _pj_sjkc_probe
+    _converter_probes.insert(0, ("pj-sjkc-real-qa", _pj_sjkc_probe))
 # A release probe shares the same converter as the other startup checks.
 # Run it first when explicitly requested; retain mutually exclusive admin modes.
 _upper_pilot_requested = bool(os.environ.get("CIKGULAJU_UPPER_5P_PILOT_RELEASE_SHA"))

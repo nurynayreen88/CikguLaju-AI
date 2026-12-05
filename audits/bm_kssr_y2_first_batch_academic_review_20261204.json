@@ -1,0 +1,41 @@
+{
+  "status": "CONTENT_REVIEWED_DRAFT_NOT_RELEASED",
+  "source": {
+    "textbook": "BT1 m/s 44–48, verified from original Drive PDF text",
+    "url": "https://drive.google.com/file/d/1f6CJ87NbI7uNS_GKIh483-8DsiOr0Lr0/view",
+    "dskp": "https://drive.google.com/file/d/1uxmBLWILcferhst8FSsZLn8WCIrr1Nx1/view"
+  },
+  "records": [
+    {
+      "pdp": 48,
+      "sp": "1.1.2 (iv)",
+      "review": "Three requests and roleplay fit textbook listening/responding activity; criterion and assessment aligned.",
+      "status": "CONTENT_PASS"
+    },
+    {
+      "pdp": 49,
+      "sp": "2.2.1 (iii)",
+      "review": "Three inferences based on actual family cleaning actions match textbook three remaining inference spaces; written evidence is support for reading.",
+      "status": "CONTENT_PASS"
+    },
+    {
+      "pdp": 50,
+      "sp": "3.2.2 (i), (ii)",
+      "review": "Four questions correspond exactly to two factual and two divergent questions in source. Independent writing and reasons assessed.",
+      "status": "CONTENT_PASS"
+    },
+    {
+      "pdp": 51,
+      "sp": "4.2.1 (ii)",
+      "review": "Source has four pantun stanzas and examples of rhyme and pauses. Criterion must explicitly assess identification of both rima akhir and jeda, not just appropriate pauses.",
+      "status": "FIX_REQUIRED"
+    },
+    {
+      "pdp": 52,
+      "sp": "5.1.3 (iv)",
+      "review": "Source identifies actual shapes, but only two fill-in prompts, not four. Four-item teacher-prepared task must be explicitly labeled; source activity is oral storytelling, so include oral application.",
+      "status": "FIX_REQUIRED"
+    }
+  ],
+  "remaining": "BA pages 49–56 referenced by BT but not directly inspected; current catalogue identity and publication checks pending. CONTENT_PASS is internal content review, not independent academic approval or live-ready status."
+}
