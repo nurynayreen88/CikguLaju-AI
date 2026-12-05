@@ -1,10 +1,13 @@
 name: BM Y2 existing Render runtime QA
 on:
   push:
-    branches: [fix/web-bm-premium-runtime-dependencies-20261204]
+    branches: [fix/web-bm-premium-runtime-dependencies-20261204, audit/bm-y2-pkjr-source-reconciliation-20261205]
   pull_request:
     paths:
       - 'tools/bm_kssr_y2_premium_print_candidate_20261204.py'
+      - 'web/bm_kssr_y2_admin_review_20261204.py'
+      - 'tests/test_bm_kssr_y2_admin_review_20261204.py'
+      - 'tools/bm_kssr_y2_pkjr_print_candidate_20261205.py'
       - 'requirements-web-premium.txt'
       - '.github/workflows/bm-y2-existing-runtime-qa.yml'
 permissions:
