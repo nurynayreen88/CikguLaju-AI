@@ -12,13 +12,22 @@ class AdminReviewTests(unittest.TestCase):
     def test_default_closed(self):
         with patch.dict(os.environ,{review.FLAG:"0"}):
             self.assertEqual(self.client.get(review.BASE+"/catalogue").status_code,404)
+            self.assertEqual(self.client.get(review.BASE).status_code,404)
     def test_verified_admin_only(self):
         with patch.dict(os.environ,{review.FLAG:"1"}), patch.object(review,"_config",return_value={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"test"}), patch.object(review,"verify_session_ticket",return_value=None):
             self.assertEqual(self.client.get(review.BASE+"/catalogue").status_code,401)
+            self.assertEqual(self.client.get(review.BASE).status_code,401)
         with patch.dict(os.environ,{review.FLAG:"1"}), patch.object(review,"_config",return_value={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"test"}), patch.object(review,"verify_session_ticket",return_value=123), patch.object(review,"allowed_admin_ids",return_value={456}):
             self.assertEqual(self.client.get(review.BASE+"/catalogue").status_code,403)
+            self.assertEqual(self.client.get(review.BASE).status_code,403)
     def test_admin_draft_catalogue_and_word(self):
         with patch.dict(os.environ,{review.FLAG:"1"}), patch.object(review,"_config",return_value={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"test"}), patch.object(review,"verify_session_ticket",return_value=123), patch.object(review,"allowed_admin_ids",return_value={123}), patch.object(review,"_lookup",return_value={"authenticated":True,"telegram_user_id":123}):
+            page=self.client.get(review.BASE)
+            self.assertEqual(page.status_code,200)
+            self.assertIn("frame-ancestors 'none'",page.headers["Content-Security-Policy"])
+            self.assertIn("no-store",page.headers["Cache-Control"])
+            self.assertIn("Muat turun Word",page.get_data(as_text=True))
+            self.assertIn("Muat turun PDF",page.get_data(as_text=True))
             r=self.client.get(review.BASE+"/catalogue")
             self.assertEqual(r.status_code,200)
             self.assertEqual([x["pdp"] for x in r.json["items"]],list(range(1,165)))
