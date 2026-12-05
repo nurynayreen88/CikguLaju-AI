@@ -17,7 +17,7 @@ from docx.shared import Mm, Pt, RGBColor
 
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/"audits/kp2027_math_sjkc_y1_structured_20261204.json"
-LOCK="d81df258e6d365ef31ddff7966a6b8d1e27e513b"
+LOCK="b64f4cb82a8eb371ea4be1e0502bd11245859294"
 PREFIX="CIKGULAJU_KP2027_MATH_SJKC_T1"
 ACCENT="244B76"
 LIGHT="E5EFFA"
@@ -63,6 +63,12 @@ def inventory():
             m=re.fullmatch(r"\s*(\d+)(?:[–-](\d+))?\s*",part)
             if not m or not 1<=int(m[1])<=int(m[2] or m[1])<=119:
                 raise ValueError("Invalid textbook page")
+    if len({r["objective"] for r in rows})!=125 or any("melaksanakan tugasan" in r["objective"] for r in rows):
+        raise ValueError("Objectives must be lesson-specific")
+    for n in (28,45,48):
+        r=rows[n-1]
+        if "18" not in r["objective"] or "18" not in r["success_criteria"] or "18" not in r["activities"][2]["steps"][0]:
+            raise ValueError("Mental calculation scope")
     return rows
 
 def shade(cell,color):
@@ -114,11 +120,7 @@ def row_setup(row,widths):
     row._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
 
 def reflection_text(r):
-    return (
-        f"___ / ___ murid mencapai kriteria bagi {r['title']}. "
-        f"{r['success_criteria']} "
-        "___ murid memerlukan bimbingan. Tindakan susulan: ____________________."
-    )
+    return r["reflection"]
 
 def rph_word(r,target,teacher=None):
     teacher=teacher or {}
@@ -261,6 +263,7 @@ def check_pdf(path,rows,rpt=False):
             checks.append(("criteria",r["success_criteria"]))
             if not rpt:
                 checks.extend((x,x) for x in ("Aktiviti 1:","Aktiviti 2:","Aktiviti 3:","Pemulihan","Pengayaan","Refleksi"))
+                checks.append(("objektif khusus",r["objective"]))
                 checks.append(("refleksi ikut kriteria",reflection_text(r)))
             if rpt:
                 checks.append(("kandungan pembelajaran",dk_content(r)))
