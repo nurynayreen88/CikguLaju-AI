@@ -24,6 +24,7 @@
  const bundleDownload=document.getElementById("week-bundle-download");
  const bundleStatus=document.getElementById("week-bundle-status");
  const bundleQuota=document.getElementById("week-bundle-quota");
+ const erphBatch=document.getElementById("week-erph-save");
  if(!dateInput||!refresh||!state||!list||!confirm||!generateAll||
     !allStatus||!resultsHost||!resultsList)return;
  let requestId=0,loadedDate="",loading=false,reviewing=false,savingProgress=false,choices=[],batchEpoch=0;
@@ -825,6 +826,13 @@
     c.resultList.append(pbd.li);found++;
     const formats=Array.isArray(data.formats)?data.formats.filter(f=>["pdf","word"].includes(f)):["pdf","word"];
     c.downloadFormats=formats;
+    if(formats.includes("word")&&data.download_allowed!==false&&await erphAccess()){
+     if(epoch!==batchEpoch||key!==selectedKey(c))return;
+     const row=actionRow("Rekod e-RPH","Simpan draf e-RPH");
+     row.button.type="button";
+     row.button.addEventListener("click",()=>{void saveErphSlots([c],row.button,c.downloadStatus,epoch);});
+     c.resultList.append(row.li);found++;
+    }
     for(const format of ["pdf","word"]){
      if(!formats.includes(format))continue;
      const label=(format==="pdf"?"RPH PDF":"RPH Word")+(pair?" · Lesson "+pair:"");
@@ -933,6 +941,85 @@
   }catch(error){c.downloadStatus.textContent=error.message;}
   finally{button.disabled=false;singleDownloads--;updateAll();updateBundle();}
  }
+ // e-RPH is an explicit opt-in to a private draft. Use the same authorised
+ // Word generation endpoint and the fail-closed DOCX parser; no client quota bypass.
+ async function erphAccess(){
+  try{
+   const r=await fetch("/api/erph/availability",{credentials:"same-origin",cache:"no-store",redirect:"error"});
+   return r.ok&&(await r.json()).enabled===true;
+  }catch(_){return false;}
+ }
+ function erphDraft(c,content){
+  const draft={teaching_date:c.date,class_name:c.slot.class_name,subject_name:c.slot.subject,
+   start_time:c.slot.start,end_time:c.slot.end,rph_format:"biasa",status:"draft",reflection:""};
+  for(const k of ["title","standard_content","standard_learning","objectives","activities"])
+   draft[k]=typeof content[k]==="string"?content[k]:"";
+  if(!draft.title||!draft.standard_learning||!draft.objectives||!draft.activities)
+   throw Error("Kandungan Word belum lengkap untuk import.");
+  return draft;
+ }
+ function erphConflict(c,records){
+  return records.some(r=>r.teaching_date===c.date&&
+   String(r.start_time).slice(0,5)<c.slot.end&&String(r.end_time).slice(0,5)>c.slot.start);
+ }
+ async function erphJson(path,options={}){
+  const r=await fetch(path,{credentials:"same-origin",cache:"no-store",redirect:"error",...options});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok)throw Error(j.error||"Semakan e-RPH gagal.");
+  return j;
+ }
+ async function saveErphSlots(slots,button,status,epoch=batchEpoch){
+  if(button.disabled||bundleBusy||singleDownloads||reviewing||!confirm.checked||epoch!==batchEpoch||
+    !slots.length||slots.length>80)return;
+  const plans=slots.map(c=>({c,key:selectedKey(c)}));
+  const valid=()=>epoch===batchEpoch&&confirm.checked&&plans.every(({c,key})=>
+   c.ticket===requestId&&selectedKey(c)===key&&!noPdpDates.has(c.date));
+  if(!valid())return;
+  if(slots.length>1&&!window.confirm("Simpan "+slots.length+" slot yang dipilih sebagai draf e-RPH? Rekod sedia ada tidak akan ditindih. Semak kandungan dan isi refleksi sebenar selepas PdP."))return;
+  bundleBusy=true;button.disabled=true;updateAll();updateBundle();
+  const lock=[dateInput,weekSelect,refresh,confirm,dayMode,weekMode,generateAll,manual,
+   ...choices.flatMap(c=>c.editor?[...c.editor.querySelectorAll("select,input,textarea")]:[])]
+   .filter(control=>control&&!control.disabled);
+  for(const control of lock)control.disabled=true;
+  let saved=0,skipped=0,failed=[];
+  try{
+   if(!await erphAccess())throw Error("e-RPH untuk Rakan Pembangun dan pelanggan aktif sahaja.");
+   const records=[];
+   // Read all affected days before any write; abort if existing records cannot be checked.
+   for(const date of new Set(slots.map(c=>c.date))){
+    const j=await erphJson("/api/erph/records?"+new URLSearchParams({date,scope:"day"}));
+    if(!Array.isArray(j.items))throw Error("Rekod sedia ada tidak dapat disahkan.");
+    records.push(...j.items);
+   }
+   for(const {c,key} of plans){
+    if(!valid())throw Error("Pilihan PdP berubah. Baki slot tidak disimpan.");
+    if(erphConflict(c,records)){skipped++;continue;}
+    if(!c.downloadFormats?.includes("word")){failed.push(c.slot.class_name+" ("+c.slot.subject+"): Word belum tersedia");continue;}
+    status.textContent="Menyimpan draf e-RPH "+(saved+skipped+failed.length+1)+"/"+plans.length+"…";
+    try{
+     const plan=rphFileRequest(c,"word");
+     const part=bundleParts.get(plan.key)||await fetchRphPart(plan);
+     bundleParts.set(plan.key,part);
+     if(!valid())throw Error("Pilihan PdP berubah.");
+     const imported=await erphJson("/api/erph/import-word",{method:"POST",headers:{"Content-Type":WORD_MIME},body:part.blob});
+     if(!valid()||!await erphAccess())throw Error("Pilihan PdP atau akses berubah.");
+     if(!valid())throw Error("Pilihan PdP berubah.");
+     const draft=erphDraft(c,imported.fields||{});
+     const result=await erphJson("/api/erph/records",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(draft)});
+     if(!result.item?.id)throw Error("Simpanan belum dapat disahkan; semak e-RPH sebelum cuba lagi.");
+     records.push(draft);saved++;
+    }catch(e){failed.push(c.slot.class_name+" ("+c.slot.subject+"): "+e.message);}
+   }
+  }catch(e){failed.push(e.message);}
+  finally{
+   bundleBusy=false;button.disabled=false;
+   for(const control of lock)control.disabled=false;
+   updateAll();updateBundle();
+   status.textContent=saved+" draf disimpan · "+skipped+" slot bertindih dilangkau · "+failed.length+" isu."+
+    (failed.length?" "+failed.join(" | "):"")+" Semak e-RPH Saya untuk melengkapkan rekod.";
+   void window.refreshSharedRphBalance?.();
+  }
+ }
  function updateBundle(){
   if(!bundlePanel)return;
   bundlePanel.hidden=!weekly||resultsHost.hidden||!bundleSlots.length;
@@ -945,6 +1032,8 @@
    if(available)bundleFormat.value=available.value;
   }
   const supported=Boolean(bundleFormat.selectedOptions[0]&&!bundleFormat.selectedOptions[0].disabled);
+  if(erphBatch)erphBatch.disabled=bundleBusy||Boolean(singleDownloads)||reviewing||!confirm.checked||
+   bundleSlots.length>80||!bundleSlots.some(c=>c.downloadFormats?.includes("word"));
   bundleFormat.disabled=bundleBusy||!supported;
   bundleDownload.disabled=bundleBusy||Boolean(singleDownloads)||reviewing||!confirm.checked||!supported;
   if(!supported)
@@ -1098,6 +1187,12 @@
     bundleSlots=weekly?selected:[];
     if(bundleStatus)bundleStatus.textContent="";
     updateBundle();
+    if(erphBatch){
+     erphBatch.hidden=true;
+     const allowed=weekly&&await erphAccess();
+     if(epoch!==batchEpoch)return;
+     erphBatch.hidden=!allowed;
+    }
     allStatus.textContent="Semakan bahan selesai. Semua bahan dipaparkan di bawah mengikut kelas dan subjek.";
     updateAll();
     resultsHost.scrollIntoView({behavior:"smooth",block:"start"});
@@ -1135,6 +1230,7 @@
  weekMode?.addEventListener("click",()=>setWeekMode(true));
  bundleFormat?.addEventListener("change",()=>{bundleStatus.textContent="";updateBundle();});
  bundleDownload?.addEventListener("click",()=>{void downloadBundle();});
+ erphBatch?.addEventListener("click",()=>{void saveErphSlots(bundleSlots.slice(),erphBatch,bundleStatus);});
  refresh.addEventListener("click",()=>{void load(dateInput.value);});
  dateInput.addEventListener("change",()=>{void load(dateInput.value);});
  weekSelect?.addEventListener("change",()=>{void load(weekSelect.value);});
