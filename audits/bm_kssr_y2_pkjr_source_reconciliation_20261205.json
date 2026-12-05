@@ -1,0 +1,97 @@
+{
+  "status": "DRAFT_SOURCE_RECONCILIATION_NOT_RELEASE",
+  "retrieved": "2026-12-05",
+  "sources": [
+    {
+      "name": "Buku Aktiviti Murid PKJR Tahun 2",
+      "edition": 2018,
+      "url": "https://anyflip.com/pbapn/izac/basic/",
+      "activity_count": 24
+    },
+    {
+      "name": "Buku Panduan Guru PKJR Tahun 2",
+      "url": "https://fliphtml5.com/zwnvd/vxlv/PKJR_BPG_Tahun_2/",
+      "note": "Extracted guide and pupil book content; printed page and activity ordering require comparison, especially activities 18–19."
+    },
+    {
+      "name": "SK Koris PSS Tahun 2",
+      "url": "https://sites.google.com/moe-dl.edu.my/lamanrasmiskkoris/pusat-sumber-sekolah-pss/tahun-2",
+      "note": "Lists BA1 and BA2; actual file contents not accessible from index."
+    }
+  ],
+  "rpt_pkjr_slots": [
+    5,
+    10,
+    17,
+    46,
+    54,
+    70,
+    74,
+    79,
+    88,
+    93,
+    107,
+    112,
+    116,
+    121,
+    127,
+    139,
+    144
+  ],
+  "gap": "17 RPT slots vs 24 numbered BAM activities. No verified approved 2027 mapping. Do not force one-to-one or mark missing activities delivered.",
+  "proposed_first_three": [
+    {
+      "pdp": 5,
+      "bm_sp": "3.1.1(i),(ii)",
+      "bam_activity": 1,
+      "bam_pages": [
+        1,
+        2
+      ],
+      "candidate_hp": "1.1.2",
+      "reason": "Mechanical writing practice can use original short teacher-created phrases and sentences about safety components.",
+      "steps": [
+        "Name safety equipment using BAM illustrations.",
+        "Copy four teacher-prepared component names and two short sentences about their purposes.",
+        "Check spelling and explain one safety purpose orally."
+      ],
+      "criterion": "Copy four component names and two sentences accurately and explain one function.",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "pdp": 10,
+      "bm_sp": "3.1.1(iii)",
+      "bam_activity": 2,
+      "bam_pages": [
+        3
+      ],
+      "candidate_hp": "1.1.2",
+      "reason": "Use a teacher-created short paragraph on vehicle safety; distinguish it from original BT task.",
+      "steps": [
+        "Discuss two examples of safe vehicle equipment.",
+        "Copy a teacher-prepared paragraph about checking safety equipment before travel.",
+        "Compare with model and correct punctuation and spelling."
+      ],
+      "criterion": "Copy a short paragraph with accurate spelling, punctuation and spacing; identify two safety features.",
+      "status": "PROPOSED_NOT_APPROVED"
+    },
+    {
+      "pdp": 17,
+      "bm_sp": "2.1.2(i),(ii)",
+      "bam_activity": 3,
+      "bam_pages": [
+        4
+      ],
+      "candidate_hp": "2.2.1",
+      "reason": "Read and understand words and sentences about road facilities, separately from family chores.",
+      "steps": [
+        "Read four road-facility labels with teacher support.",
+        "Read three teacher-written safety sentences and match them to relevant facilities.",
+        "Explain one way a facility helps protect a pedestrian."
+      ],
+      "criterion": "Read four labels and three sentences accurately and match three facilities to their purposes.",
+      "status": "PROPOSED_NOT_APPROVED"
+    }
+  ],
+  "release": "HOLD; no live changes, no copying or rehosting third-party files."
+}
