@@ -1,7 +1,7 @@
 name: BM KSSR T2 private staged print QA
 on:
   push:
-    branches: [draft/bm-kssr-y2-premium-048-052-20261204]
+    branches: [draft/bm-kssr-y2-premium-048-052-20261204, audit/bm-y2-pdp53-65-content-20261205]
     paths:
       - 'tools/bm_kssr_y2_premium_print_candidate_20261204.py'
       - '.github/workflows/bm-kssr-y2-premium-print-qa.yml'
