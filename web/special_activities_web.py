@@ -286,3 +286,8 @@ def document(fmt):
     if trial_remaining is not None:
         result.headers["X-RPH-Trial-Remaining"]=str(trial_remaining)
     return result
+
+
+from web.transisi_t1_2027_bundle import register as register_transisi_bundle
+
+register_transisi_bundle(bp)
