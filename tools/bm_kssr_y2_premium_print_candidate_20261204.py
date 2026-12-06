@@ -180,7 +180,7 @@ DETAIL={
 71:("Pada akhir PdP, murid dapat membaca dua ayat amalan sihat dan menjawab tiga soalan penjagaan kesihatan dengan alasan sesuai.","Guru menunjukkan papan permainan kesihatan dan meminta murid menyebut satu amalan sihat.","Murid merumuskan satu amalan sihat serta sebab kepentingannya.","Kesihatan, kerjasama","Permainan berpandu; respons lisan","Buku teks Jilid 1 m/s 62, dadu, penanda, token dan panduan jawapan."),
 92:("Pada akhir PdP, murid dapat menyatakan tiga nilai dengan satu bukti peristiwa bagi setiap nilai daripada petikan.","Guru mengimbas kisah asal usul Baling dan meminta murid menyatakan satu tindakan petani.","Murid menjelaskan satu nilai dan bukti peristiwa yang menyokongnya.","Kerajinan, kerjasama","Peta nilai; semakan bukti","Buku teks Jilid 1 m/s 76, jadual peristiwa dan nilai."),
 94:("Pada akhir PdP, murid dapat menjelaskan tiga maklumat tentang sundatang secara santun dan menyatakan satu idea keseluruhan petikan lepa.","Guru menunjukkan bahan alat muzik dan perahu tradisional serta menerangkan dua tugasan pentaksiran.","Murid menyatakan satu pengetahuan tentang warisan budaya daripada bahan yang dinilai.","Menghargai budaya, kesantunan","Pentaksiran individu; rumusan bacaan","Buku teks Jilid 1 m/s 81, senarai semak bertutur dan membaca."),
-98:("Pada akhir PdP, murid dapat mengenal pasti lima kata dasar dalam bahan tambahan rekaan guru bertema kampung.","Guru menunjukkan kad gambar kampung rekaan guru dan meminta murid menyebut satu kata dasar.","Murid menyebut satu kata dasar dan menerangkan bentuknya.","Ketelitian, menghargai masyarakat","Padanan kata dan gambar; semakan rakan","Kad kata dan gambar rekaan guru; BA m/s 4–5 menurut RPT, belum diperiksa."),
+98:("Pada akhir PdP, murid dapat melengkapkan sekurang-kurangnya enam ruang karangan berpandukan maklumat dengan tepat dan menulis semula satu perenggan secara separa terkawal.","Guru menunjukkan gambar kampung dan meminta murid menyatakan satu maklumat sebelum meneliti BA2.","Murid menyatakan satu maklumat yang digunakan dalam penulisan; guru merumuskan cara melengkapkan karangan.","Kerjasama, menghargai masyarakat","Padanan maklumat; semakan rakan","BA2 m/s 4–5, Aktiviti 3; jadual maklumat dan buku latihan."),
 130:("Pada akhir PdP, murid dapat membetulkan lima penggunaan kata pilihan dan membina tiga ayat penyata menggunakan kata yang dibetulkan.","Guru menunjukkan gambar pokok dan satu contoh penggunaan kata yang kurang sesuai.","Murid membaca satu ayat penyata dan menerangkan satu pembetulan kata.","Kelestarian alam, ketelitian","Penyuntingan; semakan ayat berpasangan","Buku teks Jilid 2 m/s 39, petikan dan buku latihan."),
 131:("Pada akhir PdP, murid dapat menjawab tiga soalan fakta dan dua soalan bercapah dengan tepat dan alasan yang sesuai.","Guru menunjukkan gambar kawasan sekolah dan meminta murid menyebut satu kegiatan menjaga kebersihan.","Murid menyatakan satu jawapan beralasan tentang kebersihan sekolah.","Kebersihan, tanggungjawab","Semakan bukti; soal jawab","Buku teks Jilid 2 m/s 41, petikan dan lima soalan kefahaman."),
 }
@@ -199,6 +199,21 @@ def last_six_overlay():
     if data["status"]!="DRAFT_NOT_FOR_PUBLICATION":raise ValueError("Draft hold required")
     result={r["pdp"]:r for r in data["records"]}
     if set(result)!={71,92,94,98,130,131}:raise ValueError("Overlay coverage mismatch")
+    # Preserve the historical, SHA-pinned RPT and prior draft. BA2 provides
+    # the actual teacher-note SP for Kampung Pering, a BA-only lesson.
+    correction=json.loads(pinned("audits/bm_y2_pdp098_ba_source_correction_20261206.json","fb9d43f7a9663b1d0c6a78342e364c808fbf6fc4"))
+    original=correction["original"]
+    fix=correction["record"]
+    if (correction["status"]!="DRAFT_SOURCE_CORRECTION_NOT_RELEASE" or
+        correction["pdp"]!=98 or fix["pdp"]!=98 or
+        original["title"]!=sources()[98]["title"] or
+        original["sp"]!=sources()[98]["sp"] or
+        not rpt_rows()[98]["sp"].startswith(original["sp"]+" ") or
+        fix["sp"].split(" — ")[0]!=correction["source"]["source_sp"] or
+        fix["skill"]!="Menulis" or len(fix["activities"])!=3 or
+        any(len(a["steps"])!=3 for a in fix["activities"])):
+        raise ValueError("PdP098 source correction identity mismatch")
+    result[98]=fix
     return result
 
 @lru_cache(maxsize=1)
@@ -411,6 +426,8 @@ def print_record(n):
     if fix:
         for key in ("page","criteria","activities","remedial","extension"):
             if key in fix:r[key]=fix[key]
+        if n==98:
+            r.update(sp=fix["sp"].split(" — ")[0],ba_reference=fix["ba_reference"],release_hold=fix["release_hold"])
     return r
 
 @lru_cache(maxsize=1)
@@ -425,7 +442,7 @@ def full_standard_wording():
     return result
 
 def print_reference(n):
-    """Only two explicit, source-evidenced SP corrections; original RPT remains intact."""
+    """Use source-evidenced draft SP corrections; original RPT remains intact."""
     ref=dict(rpt_rows()[n])
     if n in early_records():
         r=print_record(n)
@@ -448,6 +465,7 @@ def print_reference(n):
     fix=last_six_overlay().get(n)
     if fix:
         ref.update(sk=fix["sk"],sp=fix["sp"])
+        if n==98:ref["refs"]=fix["ba_reference"]
     elif not ref["sp"].startswith(r["sp"]+" "):
         raise ValueError("RPT SP identity mismatch before wording expansion")
     wording=full_standard_wording().get(n)
