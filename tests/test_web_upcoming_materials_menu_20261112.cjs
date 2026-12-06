@@ -152,6 +152,7 @@ let englishSjkEnabled=false;
 let moralSjkcEnabled=false;
 let pjSjkcEnabled=false;
 let mathSjkcEnabled=false;
+let alamSjkcEnabled=false;
 const bmLegacySwitch={hidden:true,textContent:"",addEventListener(event,fn){listeners["bmLegacy."+event]=fn;}};
 const thematicItems=[
  [1,1,"Kekeluargaan","Mendengar"],[2,1,"Kekeluargaan","Bertutur"],[34,2,"Kemasyarakatan","Mendengar"],[68,3,"Kesihatan dan Kebersihan","Mendengar"],[101,4,"Keselamatan","Mendengar"],[130,5,"Perpaduan","Mendengar"],[153,6,"Kebudayaan, Kesenian dan Estetika","Mendengar"]
@@ -180,6 +181,7 @@ const ctx={
     if(selector==='meta[name="cikgulaju-english-sjk-enabled"]')return {content:englishSjkEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-moral-sjkc-enabled"]')return {content:moralSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-math-sjkc-enabled"]')return {content:mathSjkcEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-alam-sjkc-enabled"]')return {content:alamSjkcEnabled?"1":"0"};
     assert.equal(selector,'meta[name="cikgulaju-pj-sjkc-enabled"]');
     return {content:pjSjkcEnabled?"1":"0"};
   },
@@ -195,6 +197,10 @@ const ctx={
   if(url.endsWith("/matematik-sjkc/available")){
    const lessons=Array.from({length:125},(_,i)=>i+1);
    return {ok:true,json:async()=>({label:"Matematik SJKC",lessons,items:lessons.map(no=>({no,unit:no<=24?"Unit 1: Nombor":"Unit 2: Operasi",tajuk:`Tajuk ${no}`,sp:no<=24?"1.1.1":"2.1.1"}))})};
+  }
+  if(url.endsWith("/alam-dan-manusia-sjkc/available")){
+   const lessons=Array.from({length:93},(_,i)=>i+1);
+   return {ok:true,json:async()=>({label:"Alam dan Manusia SJKC",lessons,items:lessons.map(no=>({no,unit:no<=24?"Tema 1: Diri Saya":"Tema 2: Alam",tajuk:`Tajuk ${no}`,sp:no<=24?"1.1.1":"2.1.1"}))})};
   }
   if(url.endsWith("/matematik/available"))return {ok:true,json:async()=>({
    groups:{A:[1,2],B:[]},
@@ -334,6 +340,24 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  mathSjkcEnabled=false;
  await listeners["year.change"]();
  assert.ok(!subject.options.some(x=>x.value==="MATH_SJKC_KP2027"));
+ assert.ok(!subject.options.some(x=>x.value==="ALAM_SJKC_KP2027"));
+ alamSjkcEnabled=true;
+ await listeners["year.change"]();
+ assert.equal(subject.options.find(x=>x.value==="ALAM_SJKC_KP2027")?.label,"Alam dan Manusia SJKC");
+ assert.ok(subject.options.some(x=>x.value==="ALAM_KP2027"));
+ assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
+ subject.value="ALAM_SJKC_KP2027";
+ await listeners["subject.change"]();
+ assert.equal(kpPilotRequests.at(-1).url,"/api/kp2027/sjkc/tahun-1/alam-dan-manusia-sjkc/available");
+ assert.equal(kpPilotGroup.hidden,true);
+ assert.deepEqual(unit.options.map(x=>x.value),["","Tema 1: Diri Saya","Tema 2: Alam"]);
+ unit.value="Tema 1: Diri Saya";
+ await listeners["unit.change"]();
+ assert.equal(lesson.options.length,25);
+ assert.equal(lesson.options[24].value,"24");
+ alamSjkcEnabled=false;
+ await listeners["year.change"]();
+ assert.ok(!subject.options.some(x=>x.value==="ALAM_SJKC_KP2027"));
  subject.value="MATH_KP2027";
  await listeners["subject.change"]();
  assert.equal(kpPilotRequests.filter(item=>item.url!=="/api/web/teacher/profile").at(-1).url,"/api/kp2027/sk/tahun-1/matematik/available");
