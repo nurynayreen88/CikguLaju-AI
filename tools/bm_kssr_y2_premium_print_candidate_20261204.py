@@ -475,14 +475,74 @@ def print_reference(n):
 
 FOLLOWUP_DRAFTS = (58,59,60,66,68,70,77,78,79,80,91,93,112,113,149)
 
-def draft_word(n, teacher_payload=None):
+# Only the explicitly reviewed supplement uses these changes. The historical
+# draft/admin output is unchanged, and original RPT/BA provenance is preserved.
+ORDINARY_SUPPLEMENT = {2,7,13,16,22,23,26,34,35,36,43,44,47,58,59,60,66,68,71,75,77,78,80,86,87,91,92,94,98,103,111,113,130,131,149,153,158}
+
+def ordinary_adjustments(n, r, ref, detail):
+    import copy
+    r, ref = copy.deepcopy(r), dict(ref)
+    obj, induction, closure, emk, pak, bbm = detail
+    # PBD, pengukuhan and pengayaan have no newly printed SP. Cite
+    # relevant existing DSKP focus explicitly as a teacher planning mapping.
+    earlier = early_records()
+    full = full_standard_wording()
+    mapping = {
+        23: ((earlier[16]["sk"], earlier[16]["sp"]), (earlier[31]["sk"], earlier[31]["sp"])),
+        47: ((earlier[40]["sk"], earlier[40]["sp"]), (full[72]["sk"], full[72]["sp"])),
+        71: (("2.1 Asas membaca dan memahami", "2.1.2 (ii) — Membaca dan memahami; ayat."), (earlier[24]["sk"], earlier[24]["sp"])),
+        94: ((full[72]["sk"], full[72]["sp"]), (full[73]["sk"], full[73]["sp"])),
+        130: ((full[116]["sk"], full[116]["sp"]), (full[125]["sk"], full[125]["sp"])),
+        131: ((full[138]["sk"], full[138]["sp"]),),
+    }
+    if n in mapping:
+        pairs = mapping[n]
+        ref["sk"] = "; ".join(dict.fromkeys(x[0] for x in pairs))
+        ref["sp"] = "; ".join(x[1].rstrip(".") for x in pairs) + ". (Pengukuhan/penilaian: pemetaan kemahiran terdahulu, tiada SP baharu.)"
+    if n == 16:
+        r["criteria"] = "Membaca empat perkataan tugas dan empat ayat dengan betul serta memadankan empat ahli keluarga dengan tugas masing-masing."
+        obj = "Pada akhir PdP, murid dapat " + r["criteria"][0].lower() + r["criteria"][1:]
+        r["activities"][2]["steps"][0] = "Murid membaca empat perkataan dan empat ayat berkaitan secara individu."
+        r["activities"][2]["steps"][1] = "Guru menyemak bacaan serta empat padanan nama-tugas."
+    if n == 58:
+        r["activities"][0]["steps"][0] = "Guru mengimbas poster pemakanan BT1 m/s 50."
+    if n in (75,80,103,153,158):
+        tune = {75:"Kenek-kenek Udang",80:"Kenek-kenek Udang",103:"Can Mali Can",153:"Tanya Sama Pokok",158:"Jong Jong Inai"}[n]
+        r["activities"][1]["steps"][0] = "Guru merujuk irama "+tune+" dalam buku teks dan memodelkan nyanyian mengikut rentak."
+        bbm = bbm.split(", seni kata")[0] + ", seni kata dan bimbingan irama oleh guru."
+        if n in (75,103):
+            obj = "Pada akhir PdP, murid dapat menyanyikan satu rangkap dengan sebutan dan intonasi sesuai serta aksi mengikut lirik."
+    if n == 92:
+        # Distinct follow-up: apply the same story's values to new situations.
+        r["criteria"]="Menyatakan dua nilai daripada cerita berserta bukti serta memberikan dua contoh amalan nilai dalam situasi baharu."
+        obj="Pada akhir PdP, murid dapat menyatakan dua nilai dan bukti daripada cerita serta dua contoh amalan nilai."
+        r["activities"]=[
+          {"title":"Imbas nilai cerita","steps":["Murid membaca semula cerita BT1 m/s 76.","Murid memilih dua nilai berdasarkan tindakan watak.","Murid menandakan satu bukti bagi setiap nilai."]},
+          {"title":"Aplikasi nilai","steps":["Guru memberikan dua kad situasi rekaan guru.","Murid memadankan nilai dengan situasi yang sesuai.","Murid menjelaskan satu amalan bagi setiap situasi."]},
+          {"title":"Semak pemahaman","steps":["Murid menyatakan dua nilai berserta dua bukti daripada cerita.","Murid menerangkan dua amalan dalam situasi tambahan.","Guru menilai padanan nilai, bukti dan amalan serta membimbing pembetulan."]}]
+        r["remedial"]="Padankan kad nilai dengan dua tindakan watak menggunakan bimbingan guru."
+        r["extension"]="Murid mencadangkan satu amalan nilai lain di rumah."
+    if n == 111:
+        r["criteria"]="Melengkapkan enam ruang pilihan daripada petikan dan mengelaskan empat contoh bentuk kata dengan tepat."
+        r["activities"][1]["steps"][1]="Murid melengkapkan enam ruang pilihan daripada petikan."
+    if n == 149:
+        r["criteria"]="Membina enam ayat mengikut urutan gambar, termasuk sekurang-kurangnya dua ayat tunggal dan dua ayat majmuk."
+        obj="Pada akhir PdP, murid dapat " + r["criteria"][0].lower() + r["criteria"][1:]
+        r["activities"][1]["steps"][2]="Murid memastikan sekurang-kurangnya dua ayat tunggal dan dua ayat majmuk."
+        r["activities"][2]["steps"][1]="Pasangan menyemak urutan serta kedua-dua jenis ayat."
+    return r, ref, (obj, induction, closure, emk, pak, bbm)
+
+def draft_word(n, teacher_payload=None, ordinary_release=False):
     # Accept only the existing validated Web form fields. Blank by default.
     fields=parse_teacher_fields({} if teacher_payload is None else teacher_payload)
     if type(n) is not int or n not in render_numbers():raise ValueError("Only reviewed draft metadata may be rendered")
     r=print_record(n); ref=print_reference(n)
     if norm(r["title"])!=ref["title"]:raise ValueError("RPT title mismatch")
     if r["unit"].replace("Unit ","U",1) not in ref["theme_unit"]:raise ValueError("Unit mismatch")
-    obj,induction,closure,emk,pak,bbm=(tuple(r[k] for k in ("objective","induction","closure","emk","pak21","bbm")) if n in early_records() else DETAIL[n])
+    detail=(tuple(r[k] for k in ("objective","induction","closure","emk","pak21","bbm")) if n in early_records() else DETAIL[n])
+    if ordinary_release and n in ORDINARY_SUPPLEMENT:
+        r, ref, detail = ordinary_adjustments(n, r, ref, detail)
+    obj,induction,closure,emk,pak,bbm=detail
     d=Document();sec=d.sections[0]
     sec.page_width=Cm(21);sec.page_height=Cm(29.7)
     sec.left_margin=sec.right_margin=Cm(1.25)
