@@ -93,7 +93,7 @@ def rph_word(r,target,sk=None,sp=None,teacher=None):
     add('达标证据 / Kriteria Kejayaan',[(r['success_criteria']+'。',False)])
     first,second,third,close=[x['text'].rstrip('。') for x in r['activity']]
     p=r['sp'][0];rem,enr,bbm,emk=SUPPORT[p]
-    if r['pdp']==36:
+    if r.get('core_id',r['pdp'])==36 and r.get('kind','core')=='core':
         second='教师自制四页图画书：同学抢文具；孩子说“不”；孩子走向老师；老师协助解决。逐页观察并配相应句子'
     add('导入 / Set Induksi',[('1. '+first+'，学生说出已知内容或示范所见。',False)])
     add('主要活动 / Aktiviti Utama',[
