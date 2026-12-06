@@ -363,16 +363,14 @@ def options():
                     if kind.startswith("bm-"):
                         if subject != "BM" or component not in (None, ""):
                             return jsonify({"error": "invalid BM selection"}), 400
-                        if kind == "bm-themes":
-                            return jsonify(source.list_bm_themes(year))
-                        if kind == "bm-units":
-                            return jsonify(source.list_bm_units(
-                                year, request.args.get("theme", "")))
                         from web import bm_y2_ordinary_release_20261206 as bm_release
                         theme, unit, topic = (request.args.get(key, "") for key in ("theme", "unit", "topic"))
+                        if kind == "bm-themes":
+                            return jsonify(bm_release.add_themes(source, year))
+                        if kind == "bm-units":
+                            return jsonify(bm_release.add_units(source, year, theme))
                         if kind == "bm-topics":
-                            return jsonify(bm_release.add_topics(year, theme, unit,
-                                source.list_bm_topics(year, theme, unit)))
+                            return jsonify(bm_release.topics(source, year, theme, unit))
                         released = bm_release.new_pdps(source, year, theme, unit, topic)
                         if released is not None:
                             return jsonify(released)
