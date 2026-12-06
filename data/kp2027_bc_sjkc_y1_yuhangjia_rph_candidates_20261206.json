@@ -1,0 +1,3962 @@
+{
+  "status": "DRAFT_ACADEMIC_HOLD",
+  "duration_note": "60-minute lesson-design assumption only; no official annual allocation implied",
+  "lessons": [
+    {
+      "pdp": 1,
+      "unit_index": 1,
+      "unit": "新的开始",
+      "title": "新同学，您好",
+      "printed_pages": [
+        1,
+        1
+      ],
+      "pdf_pages": [
+        5
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.1"
+      ],
+      "objective": "向同伴用合适的称呼和问候语完成两轮对话",
+      "success_criteria": "向同伴用合适的称呼和问候语完成两轮对话",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察校园封面"
+        },
+        {
+          "stage": "发展",
+          "text": "教师示范师生及同伴问候"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "交换姓名问候并轮换伙伴"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "向同伴用合适的称呼和问候语完成两轮对话"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 2,
+      "unit_index": 1,
+      "unit": "新的开始",
+      "title": "校园在哪里",
+      "printed_pages": [
+        2,
+        3
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听校园介绍后指出三个地点",
+      "success_criteria": "听校园介绍后指出三个地点",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看校园地图"
+        },
+        {
+          "stage": "发展",
+          "text": "听教师按地点描述"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "配对地点图片并复述一个信息"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听校园介绍后指出三个地点"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 3,
+      "unit_index": 1,
+      "unit": "新的开始",
+      "title": "我的校园",
+      "printed_pages": [
+        2,
+        3
+      ],
+      "pdf_pages": [
+        6
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.2"
+      ],
+      "objective": "就校园图与伙伴一问一答至少两次",
+      "success_criteria": "就校园图与伙伴一问一答至少两次",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看图选择地点"
+        },
+        {
+          "stage": "发展",
+          "text": "问对方在哪里和做什么"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "换角色继续交谈"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "就校园图与伙伴一问一答至少两次"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 4,
+      "unit_index": 2,
+      "unit": "生活中的韵母",
+      "title": "生活里的声音",
+      "printed_pages": [
+        4,
+        6
+      ],
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.1"
+      ],
+      "objective": "听辨六个单韵母中的至少四个",
+      "success_criteria": "听辨六个单韵母中的至少四个",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "模仿图中生活声音"
+        },
+        {
+          "stage": "发展",
+          "text": "听音选卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "与同桌互读互辨"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听辨六个单韵母中的至少四个"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 5,
+      "unit_index": 2,
+      "unit": "生活中的韵母",
+      "title": "单韵母和四声",
+      "printed_pages": [
+        6,
+        7
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确认读六个单韵母中的五个及辨读四声",
+      "success_criteria": "正确认读六个单韵母中的五个及辨读四声",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "参照图示口形发音"
+        },
+        {
+          "stage": "发展",
+          "text": "用手势表示四声"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "抽韵母声调卡拼读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确认读六个单韵母中的五个及辨读四声"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 6,
+      "unit_index": 2,
+      "unit": "生活中的韵母",
+      "title": "奇妙的声音练习",
+      "printed_pages": [
+        6,
+        7
+      ],
+      "pdf_pages": [
+        8
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确读出六张带调单韵母卡中的五张",
+      "success_criteria": "正确读出六张带调单韵母卡中的五张",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "复习口形"
+        },
+        {
+          "stage": "发展",
+          "text": "听辨并举卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "结对随机读卡"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确读出六张带调单韵母卡中的五张"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 7,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "走进声母小镇",
+      "printed_pages": [
+        8,
+        9
+      ],
+      "pdf_pages": [
+        9
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.1"
+      ],
+      "objective": "听辨四组示范音节中的三组",
+      "success_criteria": "听辨四组示范音节中的三组",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "从小镇图找入口"
+        },
+        {
+          "stage": "发展",
+          "text": "听教师示范音"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用卡片指出听到的音节"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听辨四组示范音节中的三组"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 8,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "声母音乐广场：b p m f",
+      "printed_pages": [
+        10,
+        10
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确拼读五个指定音节",
+      "success_criteria": "正确拼读五个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察拼合示例"
+        },
+        {
+          "stage": "发展",
+          "text": "拼声母韵母卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "个人读音节并配对图片"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确拼读五个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 9,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "声母音乐广场：d t n l",
+      "printed_pages": [
+        11,
+        11
+      ],
+      "pdf_pages": [
+        10
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确拼读五个指定音节",
+      "success_criteria": "正确拼读五个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "复习单韵母"
+        },
+        {
+          "stage": "发展",
+          "text": "对照声母表逐组拼读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "伙伴抽卡读音"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确拼读五个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 10,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "声母奇幻剧场：g k h",
+      "printed_pages": [
+        12,
+        12
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确拼读四个指定音节",
+      "success_criteria": "正确拼读四个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看剧场图"
+        },
+        {
+          "stage": "发展",
+          "text": "教师示范声韵拼合"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "同桌读卡并纠正"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确拼读四个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 11,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "声母奇幻剧场：j q x",
+      "printed_pages": [
+        13,
+        13
+      ],
+      "pdf_pages": [
+        11
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确读出含j、q、x的五个指定音节",
+      "success_criteria": "正确读出含j、q、x的五个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "查看ü与j q x的拼写示例"
+        },
+        {
+          "stage": "发展",
+          "text": "拼合卡片"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "读对比音节"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确读出含j、q、x的五个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 12,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "声母快乐学校：zh ch sh r",
+      "printed_pages": [
+        14,
+        14
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确读出四组指定音节",
+      "success_criteria": "正确读出四组指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察学校图"
+        },
+        {
+          "stage": "发展",
+          "text": "示范舌位和拼读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "分组抽卡并个人读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确读出四组指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 13,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "声母快乐学校：z c s",
+      "printed_pages": [
+        15,
+        15
+      ],
+      "pdf_pages": [
+        12
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "区分并正确读出五个指定音节",
+      "success_criteria": "区分并正确读出五个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "对比声母"
+        },
+        {
+          "stage": "发展",
+          "text": "小组拼读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "听音判断并读出所选卡片"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "区分并正确读出五个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 14,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "再见，声母小镇",
+      "printed_pages": [
+        16,
+        17
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确拼读含y、w的五个音节",
+      "success_criteria": "正确拼读含y、w的五个音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "依据拼写表练习y w"
+        },
+        {
+          "stage": "发展",
+          "text": "拼合带调卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "个人读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确拼读含y、w的五个音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 15,
+      "unit_index": 3,
+      "unit": "声母小镇",
+      "title": "四和十",
+      "printed_pages": [
+        17,
+        17
+      ],
+      "pdf_pages": [
+        13
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "按节奏读短韵文并区分四、十",
+      "success_criteria": "按节奏读短韵文并区分四、十",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听教师范读"
+        },
+        {
+          "stage": "发展",
+          "text": "分句拍手练读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "结对读并互听发音"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按节奏读短韵文并区分四、十"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 16,
+      "unit_index": 4,
+      "unit": "数字王国",
+      "title": "笔画森林：握笔和坐姿",
+      "printed_pages": [
+        18,
+        20
+      ],
+      "pdf_pages": [
+        14,
+        15
+      ],
+      "sk": [
+        "4.1"
+      ],
+      "sp": [
+        "4.1.1"
+      ],
+      "objective": "独立示范正确坐姿和握笔姿势",
+      "success_criteria": "独立示范正确坐姿和握笔姿势",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看笔画入口图"
+        },
+        {
+          "stage": "发展",
+          "text": "教师示范坐姿握笔"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用检查表互相提醒"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "独立示范正确坐姿和握笔姿势"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 17,
+      "unit_index": 4,
+      "unit": "数字王国",
+      "title": "笔画森林和笔顺桥",
+      "printed_pages": [
+        20,
+        21
+      ],
+      "pdf_pages": [
+        15
+      ],
+      "sk": [
+        "4.1"
+      ],
+      "sp": [
+        "4.1.2"
+      ],
+      "objective": "按正确顺序写出四种基本笔画",
+      "success_criteria": "按正确顺序写出四种基本笔画",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看笔画符号"
+        },
+        {
+          "stage": "发展",
+          "text": "空中书写"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用田字格练习并比对示范"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按正确顺序写出四种基本笔画"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 18,
+      "unit_index": 4,
+      "unit": "数字王国",
+      "title": "跟着数字星星走",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "认读并配对至少八个数字汉字与数量",
+      "success_criteria": "认读并配对至少八个数字汉字与数量",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "数星星"
+        },
+        {
+          "stage": "发展",
+          "text": "连数字汉字卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "抽卡说出数量"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "认读并配对至少八个数字汉字与数量"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 19,
+      "unit_index": 4,
+      "unit": "数字王国",
+      "title": "数字汉字习写",
+      "printed_pages": [
+        22,
+        22
+      ],
+      "pdf_pages": [
+        16
+      ],
+      "sk": [
+        "4.1"
+      ],
+      "sp": [
+        "4.1.3"
+      ],
+      "objective": "在田字格规范写出三个指定数字汉字",
+      "success_criteria": "在田字格规范写出三个指定数字汉字",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察范字位置"
+        },
+        {
+          "stage": "发展",
+          "text": "逐笔跟写"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "独立写并检查比例"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "在田字格规范写出三个指定数字汉字"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 20,
+      "unit_index": 4,
+      "unit": "数字王国",
+      "title": "数数与山村",
+      "printed_pages": [
+        23,
+        24
+      ],
+      "pdf_pages": [
+        16,
+        17
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "以适当节奏完整诵读一首韵文",
+      "success_criteria": "以适当节奏完整诵读一首韵文",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听范读"
+        },
+        {
+          "stage": "发展",
+          "text": "拍手跟读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "小组轮读并指出出现的数词"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "以适当节奏完整诵读一首韵文"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 21,
+      "unit_index": 5,
+      "unit": "图文王国",
+      "title": "大自然的符号",
+      "printed_pages": [
+        25,
+        27
+      ],
+      "pdf_pages": [
+        17,
+        18
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "把五个象形字与对应图形正确配对并认读",
+      "success_criteria": "把五个象形字与对应图形正确配对并认读",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察自然图形与字形"
+        },
+        {
+          "stage": "发展",
+          "text": "进行字图配对"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "抽卡认读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "把五个象形字与对应图形正确配对并认读"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 22,
+      "unit_index": 5,
+      "unit": "图文王国",
+      "title": "人的五件宝",
+      "printed_pages": [
+        28,
+        28
+      ],
+      "pdf_pages": [
+        19
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "认读四个身体部位相关汉字并指认",
+      "success_criteria": "认读四个身体部位相关汉字并指认",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看人物图"
+        },
+        {
+          "stage": "发展",
+          "text": "指出对应部位"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "小组字卡配图"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "认读四个身体部位相关汉字并指认"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 23,
+      "unit_index": 5,
+      "unit": "图文王国",
+      "title": "汉字加加乐",
+      "printed_pages": [
+        29,
+        30
+      ],
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "用两个部件正确组合出三个所学汉字并说字义",
+      "success_criteria": "用两个部件正确组合出三个所学汉字并说字义",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看图文组合例"
+        },
+        {
+          "stage": "发展",
+          "text": "操作部件卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "向伙伴解释合成字"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用两个部件正确组合出三个所学汉字并说字义"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 24,
+      "unit_index": 5,
+      "unit": "图文王国",
+      "title": "图文字的书写与自评",
+      "printed_pages": [
+        28,
+        30
+      ],
+      "pdf_pages": [
+        19,
+        20
+      ],
+      "sk": [
+        "4.1"
+      ],
+      "sp": [
+        "4.1.3",
+        "4.1.4"
+      ],
+      "objective": "规范写三个已学汉字并修改一处不足",
+      "success_criteria": "规范写三个已学汉字并修改一处不足",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察范字"
+        },
+        {
+          "stage": "发展",
+          "text": "田字格独立写"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "对照部件位置做自评"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "规范写三个已学汉字并修改一处不足"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 25,
+      "unit_index": 6,
+      "unit": "部件王国",
+      "title": "神奇的部首——口和手",
+      "printed_pages": [
+        31,
+        33
+      ],
+      "pdf_pages": [
+        20,
+        22
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "根据口或手的部件归类六个字中的四个",
+      "success_criteria": "根据口或手的部件归类六个字中的四个",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看口手动作图"
+        },
+        {
+          "stage": "发展",
+          "text": "认读字卡并按部件分类"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用动作示意字义"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "根据口或手的部件归类六个字中的四个"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 26,
+      "unit_index": 6,
+      "unit": "部件王国",
+      "title": "王国宝箱的秘密",
+      "printed_pages": [
+        34,
+        34
+      ],
+      "pdf_pages": [
+        23
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "读准三个含相同部件的字并区分其字义",
+      "success_criteria": "读准三个含相同部件的字并区分其字义",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看宝箱图"
+        },
+        {
+          "stage": "发展",
+          "text": "寻找共有部件"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "关联图像解释字义"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "读准三个含相同部件的字并区分其字义"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 27,
+      "unit_index": 6,
+      "unit": "部件王国",
+      "title": "小青蛙",
+      "printed_pages": [
+        35,
+        35
+      ],
+      "pdf_pages": [
+        23
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "完整诵读韵文并读准三个重点词",
+      "success_criteria": "完整诵读韵文并读准三个重点词",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听读"
+        },
+        {
+          "stage": "发展",
+          "text": "按句拍节奏"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "角色式朗读并读重点词"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "完整诵读韵文并读准三个重点词"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 28,
+      "unit_index": 6,
+      "unit": "部件王国",
+      "title": "部首变形和书写",
+      "printed_pages": [
+        36,
+        36
+      ],
+      "pdf_pages": [
+        24
+      ],
+      "sk": [
+        "4.1"
+      ],
+      "sp": [
+        "4.1.3",
+        "4.1.4"
+      ],
+      "objective": "写出三个指定部件字并比对范字修改",
+      "success_criteria": "写出三个指定部件字并比对范字修改",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察变形表"
+        },
+        {
+          "stage": "发展",
+          "text": "田字格写字"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "圈出部件位置并修正"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "写出三个指定部件字并比对范字修改"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 29,
+      "unit_index": 7,
+      "unit": "生活王国",
+      "title": "会说话的地图",
+      "printed_pages": [
+        37,
+        39
+      ],
+      "pdf_pages": [
+        24,
+        25
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "认读四个场所词并配对地图地点",
+      "success_criteria": "认读四个场所词并配对地图地点",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "找超市、医院、学校、公园、银行"
+        },
+        {
+          "stage": "发展",
+          "text": "图词配对"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "说出地点"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "认读四个场所词并配对地图地点"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 30,
+      "unit_index": 7,
+      "unit": "生活王国",
+      "title": "问路到哪里",
+      "printed_pages": [
+        38,
+        39
+      ],
+      "pdf_pages": [
+        25
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.2"
+      ],
+      "objective": "完成至少两轮问路与应答",
+      "success_criteria": "完成至少两轮问路与应答",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "结合地图设置起点终点"
+        },
+        {
+          "stage": "发展",
+          "text": "角色扮演问路"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "轮换角色"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "完成至少两轮问路与应答"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 31,
+      "unit_index": 7,
+      "unit": "生活王国",
+      "title": "超市里的秘密",
+      "printed_pages": [
+        40,
+        41
+      ],
+      "pdf_pages": [
+        26
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "认读四个超市商品词并指出相应物品",
+      "success_criteria": "认读四个超市商品词并指出相应物品",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "查看商品标签"
+        },
+        {
+          "stage": "发展",
+          "text": "分类字卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "模拟挑选并认读商品"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "认读四个超市商品词并指出相应物品"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 32,
+      "unit_index": 7,
+      "unit": "生活王国",
+      "title": "听一听，说一说地点",
+      "printed_pages": [
+        42,
+        42
+      ],
+      "pdf_pages": [
+        21
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听描述正确指出三个地点并说出关键词",
+      "success_criteria": "听描述正确指出三个地点并说出关键词",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察地点图片"
+        },
+        {
+          "stage": "发展",
+          "text": "听教师给出的关键词"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "举图卡并复述"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听描述正确指出三个地点并说出关键词"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 33,
+      "unit_index": 8,
+      "unit": "我是安全小超人",
+      "title": "小猫不见了",
+      "printed_pages": [
+        43,
+        46
+      ],
+      "pdf_pages": [
+        21,
+        28,
+        29
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "说出故事人物、事件及女孩的安全选择",
+      "success_criteria": "说出故事人物、事件及女孩的安全选择",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看图预测"
+        },
+        {
+          "stage": "发展",
+          "text": "轮读事件"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "排列故事图并回答为何不跟陌生人走"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "说出故事人物、事件及女孩的安全选择"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 34,
+      "unit_index": 8,
+      "unit": "我是安全小超人",
+      "title": "复述小猫的故事",
+      "printed_pages": [
+        44,
+        46
+      ],
+      "pdf_pages": [
+        28,
+        29
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.2"
+      ],
+      "objective": "用完整句子依次复述三个事件并表达感受",
+      "success_criteria": "用完整句子依次复述三个事件并表达感受",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "回顾故事图"
+        },
+        {
+          "stage": "发展",
+          "text": "借顺序卡练说"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "向伙伴复述并描述感受"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句子依次复述三个事件并表达感受"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 35,
+      "unit_index": 8,
+      "unit": "我是安全小超人",
+      "title": "拒绝陌生人",
+      "printed_pages": [
+        47,
+        47
+      ],
+      "pdf_pages": [
+        29
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.1"
+      ],
+      "objective": "用合适而明确的话语完成两次求助或拒绝对话",
+      "success_criteria": "用合适而明确的话语完成两次求助或拒绝对话",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看情境"
+        },
+        {
+          "stage": "发展",
+          "text": "教师示范拒绝和求助语"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "两人模拟不同安全情境"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用合适而明确的话语完成两次求助或拒绝对话"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 36,
+      "unit_index": 8,
+      "unit": "我是安全小超人",
+      "title": "向霸凌说不：阅读补充图画书",
+      "printed_pages": [
+        48,
+        48
+      ],
+      "pdf_pages": [
+        30
+      ],
+      "sk": [
+        "3.2"
+      ],
+      "sp": [
+        "3.2.1"
+      ],
+      "objective": "借图文线索指出两项安全应对并说明故事大意",
+      "success_criteria": "借图文线索指出两项安全应对并说明故事大意",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "阅读课本拓展图"
+        },
+        {
+          "stage": "发展",
+          "text": "另用教师原创四页安全图画书"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "图句匹配并复述大意"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "借图文线索指出两项安全应对并说明故事大意"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official",
+      "materials_note": "教师原创或合法授权的适龄补充图画书；课本图文为主题引入，并不将其误标为独立图画书。"
+    },
+    {
+      "pdp": 37,
+      "unit_index": 9,
+      "unit": "健康守卫站",
+      "title": "身体广播台",
+      "printed_pages": [
+        49,
+        51
+      ],
+      "pdf_pages": [
+        30,
+        31
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.2"
+      ],
+      "objective": "以适当语音语调朗读三个身体保健句段",
+      "success_criteria": "以适当语音语调朗读三个身体保健句段",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听广播式范读"
+        },
+        {
+          "stage": "发展",
+          "text": "跟读身体角色"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "自选角色朗读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "以适当语音语调朗读三个身体保健句段"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 38,
+      "unit_index": 9,
+      "unit": "健康守卫站",
+      "title": "我是小广播员",
+      "printed_pages": [
+        52,
+        52
+      ],
+      "pdf_pages": [
+        32
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句子说出两项保护身体的方法",
+      "success_criteria": "用完整句子说出两项保护身体的方法",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看身体图"
+        },
+        {
+          "stage": "发展",
+          "text": "准备两条广播提醒"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "轮流广播并倾听回应"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句子说出两项保护身体的方法"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 39,
+      "unit_index": 9,
+      "unit": "健康守卫站",
+      "title": "饭前要洗手",
+      "printed_pages": [
+        53,
+        54
+      ],
+      "pdf_pages": [
+        32,
+        33
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "有节奏地诵读洗手韵文",
+      "success_criteria": "有节奏地诵读洗手韵文",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听读"
+        },
+        {
+          "stage": "发展",
+          "text": "按节奏配动作"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "小组与个人诵读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "有节奏地诵读洗手韵文"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 40,
+      "unit_index": 9,
+      "unit": "健康守卫站",
+      "title": "听懂洗手步骤",
+      "printed_pages": [
+        54,
+        54
+      ],
+      "pdf_pages": [
+        33
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "按所听内容排列至少三个洗手步骤",
+      "success_criteria": "按所听内容排列至少三个洗手步骤",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "教师口述洗手步骤"
+        },
+        {
+          "stage": "发展",
+          "text": "学生排图"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用简单句复述步骤"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按所听内容排列至少三个洗手步骤"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 41,
+      "unit_index": 10,
+      "unit": "温暖的爱",
+      "title": "家",
+      "printed_pages": [
+        55,
+        57
+      ],
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "按节奏诵读童诗并表现温暖的语气",
+      "success_criteria": "按节奏诵读童诗并表现温暖的语气",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察家的插图"
+        },
+        {
+          "stage": "发展",
+          "text": "听范读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "分角色诵读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按节奏诵读童诗并表现温暖的语气"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 42,
+      "unit_index": 10,
+      "unit": "温暖的爱",
+      "title": "我温暖的家",
+      "printed_pages": [
+        58,
+        58
+      ],
+      "pdf_pages": [
+        35
+      ],
+      "sk": [
+        "4.2"
+      ],
+      "sp": [
+        "4.2.1"
+      ],
+      "objective": "用图画及至少两个已学词记录一个温暖时刻",
+      "success_criteria": "用图画及至少两个已学词记录一个温暖时刻",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听同伴分享"
+        },
+        {
+          "stage": "发展",
+          "text": "画家庭时刻"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "加词并口头分享"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用图画及至少两个已学词记录一个温暖时刻"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 43,
+      "unit_index": 10,
+      "unit": "温暖的爱",
+      "title": "我的大英雄",
+      "printed_pages": [
+        59,
+        60
+      ],
+      "pdf_pages": [
+        35,
+        36
+      ],
+      "sk": [
+        "3.4",
+        "1.1"
+      ],
+      "sp": [
+        "3.4.2",
+        "1.1.3"
+      ],
+      "objective": "朗读指定句段并通过语调辨别两种感情",
+      "success_criteria": "朗读指定句段并通过语调辨别两种感情",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听教师范读不同语气"
+        },
+        {
+          "stage": "发展",
+          "text": "根据插图判断人物感受"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "角色朗读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "朗读指定句段并通过语调辨别两种感情"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 44,
+      "unit_index": 10,
+      "unit": "温暖的爱",
+      "title": "汉字笔顺复习",
+      "printed_pages": [
+        60,
+        60
+      ],
+      "pdf_pages": [
+        36
+      ],
+      "sk": [
+        "4.1"
+      ],
+      "sp": [
+        "4.1.4"
+      ],
+      "objective": "对照范字说出并改正两处笔顺问题",
+      "success_criteria": "对照范字说出并改正两处笔顺问题",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "查看课本笔顺配对"
+        },
+        {
+          "stage": "发展",
+          "text": "演示笔顺"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "检查自己的田字格作品"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "对照范字说出并改正两处笔顺问题"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 45,
+      "unit_index": 11,
+      "unit": "让友情开花",
+      "title": "交换友情",
+      "printed_pages": [
+        61,
+        63
+      ],
+      "pdf_pages": [
+        36,
+        37
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "说明小兔子做牌子的原因及交朋友的方法",
+      "success_criteria": "说明小兔子做牌子的原因及交朋友的方法",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察标题预测"
+        },
+        {
+          "stage": "发展",
+          "text": "阅读小兔和小猫对话"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "按情节回答并说明感受"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "说明小兔子做牌子的原因及交朋友的方法"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 46,
+      "unit_index": 11,
+      "unit": "让友情开花",
+      "title": "听一听友情故事",
+      "printed_pages": [
+        64,
+        64
+      ],
+      "pdf_pages": [
+        38
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听故事后回答两项具体信息",
+      "success_criteria": "听故事后回答两项具体信息",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "教师讲述围绕友情的短情境"
+        },
+        {
+          "stage": "发展",
+          "text": "学生记录图卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "同桌核对"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听故事后回答两项具体信息"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 47,
+      "unit_index": 11,
+      "unit": "让友情开花",
+      "title": "好朋友",
+      "printed_pages": [
+        65,
+        66
+      ],
+      "pdf_pages": [
+        38,
+        39
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "有节奏地诵读童诗并配对三个朋友组合",
+      "success_criteria": "有节奏地诵读童诗并配对三个朋友组合",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听读"
+        },
+        {
+          "stage": "发展",
+          "text": "图词配对"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "集体和个人诵读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "有节奏地诵读童诗并配对三个朋友组合"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 48,
+      "unit_index": 11,
+      "unit": "让友情开花",
+      "title": "我怎样交朋友",
+      "printed_pages": [
+        66,
+        66
+      ],
+      "pdf_pages": [
+        39
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.2"
+      ],
+      "objective": "围绕交友话题连续完成两轮问答",
+      "success_criteria": "围绕交友话题连续完成两轮问答",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "选择友情图"
+        },
+        {
+          "stage": "发展",
+          "text": "说想邀请朋友做什么"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "伙伴回应并追问"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "围绕交友话题连续完成两轮问答"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 49,
+      "unit_index": 12,
+      "unit": "和情绪做朋友",
+      "title": "快乐是什么颜色",
+      "printed_pages": [
+        67,
+        69
+      ],
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "朗读童诗并表现快乐语气",
+      "success_criteria": "朗读童诗并表现快乐语气",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察色彩图"
+        },
+        {
+          "stage": "发展",
+          "text": "听读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用颜色卡配对诗句并分组读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "朗读童诗并表现快乐语气"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 50,
+      "unit_index": 12,
+      "unit": "和情绪做朋友",
+      "title": "快乐的颜色",
+      "printed_pages": [
+        70,
+        70
+      ],
+      "pdf_pages": [
+        41
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句子说明一种颜色与自己的快乐经历",
+      "success_criteria": "用完整句子说明一种颜色与自己的快乐经历",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看三种颜色图"
+        },
+        {
+          "stage": "发展",
+          "text": "说个人经历"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "在同桌面前表达理由"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句子说明一种颜色与自己的快乐经历"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 51,
+      "unit_index": 12,
+      "unit": "和情绪做朋友",
+      "title": "消消气",
+      "printed_pages": [
+        71,
+        72
+      ],
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.3"
+      ],
+      "objective": "根据语调及表情辨认三种情绪",
+      "success_criteria": "根据语调及表情辨认三种情绪",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看角色表情"
+        },
+        {
+          "stage": "发展",
+          "text": "听不同语气"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "指出情绪及推测理由"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "根据语调及表情辨认三种情绪"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 52,
+      "unit_index": 12,
+      "unit": "和情绪做朋友",
+      "title": "我的情绪记录",
+      "printed_pages": [
+        72,
+        72
+      ],
+      "pdf_pages": [
+        42
+      ],
+      "sk": [
+        "4.2"
+      ],
+      "sp": [
+        "4.2.1"
+      ],
+      "objective": "用图画、词语记录一种感受和调节方法",
+      "success_criteria": "用图画、词语记录一种感受和调节方法",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "回顾图示方法"
+        },
+        {
+          "stage": "发展",
+          "text": "画出感受"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "写下关键词并分享"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用图画、词语记录一种感受和调节方法"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 53,
+      "unit_index": 13,
+      "unit": "最重要的东西",
+      "title": "想要和需要",
+      "printed_pages": [
+        73,
+        75
+      ],
+      "pdf_pages": [
+        42,
+        43
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "根据日记叙述说出想买与实际购买的物品",
+      "success_criteria": "根据日记叙述说出想买与实际购买的物品",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察购物插图"
+        },
+        {
+          "stage": "发展",
+          "text": "阅读日记"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "分别列出物品并说明原因"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "根据日记叙述说出想买与实际购买的物品"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 54,
+      "unit_index": 13,
+      "unit": "最重要的东西",
+      "title": "听辨想要和需要",
+      "printed_pages": [
+        76,
+        77
+      ],
+      "pdf_pages": [
+        44
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听描述后将四件物品正确归类",
+      "success_criteria": "听描述后将四件物品正确归类",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听教师短句"
+        },
+        {
+          "stage": "发展",
+          "text": "把图卡分为想要与需要"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "核对理由"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听描述后将四件物品正确归类"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 55,
+      "unit_index": 13,
+      "unit": "最重要的东西",
+      "title": "存钱买想要的东西",
+      "printed_pages": [
+        78,
+        78
+      ],
+      "pdf_pages": [
+        45
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.2"
+      ],
+      "objective": "就存钱办法完成两轮有回应的讨论",
+      "success_criteria": "就存钱办法完成两轮有回应的讨论",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察储蓄图"
+        },
+        {
+          "stage": "发展",
+          "text": "说出选择"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "伙伴提问并回应"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "就存钱办法完成两轮有回应的讨论"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 56,
+      "unit_index": 14,
+      "unit": "平安回家",
+      "title": "交通安全歌",
+      "printed_pages": [
+        79,
+        81
+      ],
+      "pdf_pages": [
+        45,
+        46
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "按节奏诵读并说出两条交通规则",
+      "success_criteria": "按节奏诵读并说出两条交通规则",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看校门交通图"
+        },
+        {
+          "stage": "发展",
+          "text": "听读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "拍手读并解释规则"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按节奏诵读并说出两条交通规则"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 57,
+      "unit_index": 14,
+      "unit": "平安回家",
+      "title": "交通标志",
+      "printed_pages": [
+        81,
+        81
+      ],
+      "pdf_pages": [
+        46
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听三条标志说明并正确选择图片",
+      "success_criteria": "听三条标志说明并正确选择图片",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察标志"
+        },
+        {
+          "stage": "发展",
+          "text": "听口述含义"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "举卡并核对"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听三条标志说明并正确选择图片"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 58,
+      "unit_index": 14,
+      "unit": "平安回家",
+      "title": "车的发展史",
+      "printed_pages": [
+        82,
+        83
+      ],
+      "pdf_pages": [
+        47
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "认读三个交通工具词并与图片配对",
+      "success_criteria": "认读三个交通工具词并与图片配对",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "比较过去和现在的车辆"
+        },
+        {
+          "stage": "发展",
+          "text": "配对词卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "依图认读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "认读三个交通工具词并与图片配对"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 59,
+      "unit_index": 14,
+      "unit": "平安回家",
+      "title": "我今天怎样回家",
+      "printed_pages": [
+        84,
+        84
+      ],
+      "pdf_pages": [
+        48
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句子讲述一次安全回家的经过",
+      "success_criteria": "用完整句子讲述一次安全回家的经过",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听课本提示"
+        },
+        {
+          "stage": "发展",
+          "text": "整理经历的先后"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "向伙伴讲述"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句子讲述一次安全回家的经过"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 60,
+      "unit_index": 15,
+      "unit": "走进绿色天地",
+      "title": "走进红树林",
+      "printed_pages": [
+        85,
+        87
+      ],
+      "pdf_pages": [
+        48,
+        49
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "说出同行人物、所见动物与感受各一项",
+      "success_criteria": "说出同行人物、所见动物与感受各一项",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察红树林图片"
+        },
+        {
+          "stage": "发展",
+          "text": "阅读课文"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "按问题回找文本信息"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "说出同行人物、所见动物与感受各一项"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 61,
+      "unit_index": 15,
+      "unit": "走进绿色天地",
+      "title": "红树林听辨",
+      "printed_pages": [
+        88,
+        89
+      ],
+      "pdf_pages": [
+        50
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "根据口述选择三幅符合的信息图",
+      "success_criteria": "根据口述选择三幅符合的信息图",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看动物和环境图片"
+        },
+        {
+          "stage": "发展",
+          "text": "听教师描述"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "选择图片并复述"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "根据口述选择三幅符合的信息图"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 62,
+      "unit_index": 15,
+      "unit": "走进绿色天地",
+      "title": "红树林生态体验",
+      "printed_pages": [
+        90,
+        91
+      ],
+      "pdf_pages": [
+        51
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句子介绍一个景点及一项活动",
+      "success_criteria": "用完整句子介绍一个景点及一项活动",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看拓展景点介绍"
+        },
+        {
+          "stage": "发展",
+          "text": "准备导览句"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "模拟导览员"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句子介绍一个景点及一项活动"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 63,
+      "unit_index": 15,
+      "unit": "走进绿色天地",
+      "title": "小小生态守护者",
+      "printed_pages": [
+        92,
+        92
+      ],
+      "pdf_pages": [
+        52
+      ],
+      "sk": [
+        "4.3"
+      ],
+      "sp": [
+        "4.3.1"
+      ],
+      "objective": "写一个完整句子描述保护自然的方法并使用句号",
+      "success_criteria": "写一个完整句子描述保护自然的方法并使用句号",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察生态守护图"
+        },
+        {
+          "stage": "发展",
+          "text": "口头练习句子"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "独立写句并检查标点"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "写一个完整句子描述保护自然的方法并使用句号"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official",
+      "schedule_constraint": "second_half_only"
+    },
+    {
+      "pdp": 64,
+      "unit_index": 16,
+      "unit": "大自然的旅客",
+      "title": "风的小旅行",
+      "printed_pages": [
+        93,
+        95
+      ],
+      "pdf_pages": [
+        52,
+        53
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.2"
+      ],
+      "objective": "用恰当语调朗读三句描述风的句子",
+      "success_criteria": "用恰当语调朗读三句描述风的句子",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看树叶与小草"
+        },
+        {
+          "stage": "发展",
+          "text": "听教师范读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "分角色读并配动作"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用恰当语调朗读三句描述风的句子"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 65,
+      "unit_index": 16,
+      "unit": "大自然的旅客",
+      "title": "风来了",
+      "printed_pages": [
+        96,
+        96
+      ],
+      "pdf_pages": [
+        54
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句说出两种风经过的现象",
+      "success_criteria": "用完整句说出两种风经过的现象",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看课文图"
+        },
+        {
+          "stage": "发展",
+          "text": "小组角色扮演风与植物"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "按所见说句"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句说出两种风经过的现象"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 66,
+      "unit_index": 16,
+      "unit": "大自然的旅客",
+      "title": "雨点",
+      "printed_pages": [
+        97,
+        98
+      ],
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "按节奏读童诗并说出雨点的两个变化",
+      "success_criteria": "按节奏读童诗并说出雨点的两个变化",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听读"
+        },
+        {
+          "stage": "发展",
+          "text": "配相应插图"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "分组诵读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按节奏读童诗并说出雨点的两个变化"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 67,
+      "unit_index": 16,
+      "unit": "大自然的旅客",
+      "title": "雨是怎么形成的",
+      "printed_pages": [
+        99,
+        100
+      ],
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听简短说明排列三个过程图片",
+      "success_criteria": "听简短说明排列三个过程图片",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察雨与云图"
+        },
+        {
+          "stage": "发展",
+          "text": "听说明"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "排图后口述关键内容"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听简短说明排列三个过程图片"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 68,
+      "unit_index": 16,
+      "unit": "大自然的旅客",
+      "title": "天空的观察记录",
+      "printed_pages": [
+        100,
+        100
+      ],
+      "pdf_pages": [
+        56
+      ],
+      "sk": [
+        "4.3"
+      ],
+      "sp": [
+        "4.3.1"
+      ],
+      "objective": "用所学词写两个完整句子并检查标点",
+      "success_criteria": "用所学词写两个完整句子并检查标点",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "阅读天空拓展图文"
+        },
+        {
+          "stage": "发展",
+          "text": "观察真实天空"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "先口说后独立记录"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用所学词写两个完整句子并检查标点"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official",
+      "schedule_constraint": "second_half_only"
+    },
+    {
+      "pdp": 69,
+      "unit_index": 17,
+      "unit": "屏幕内外的生活",
+      "title": "看见梦想",
+      "printed_pages": [
+        101,
+        103
+      ],
+      "pdf_pages": [
+        56,
+        57
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "指出故事中的两个职业及人物感受变化",
+      "success_criteria": "指出故事中的两个职业及人物感受变化",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看职业插图预测"
+        },
+        {
+          "stage": "发展",
+          "text": "读课文"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "按信息卡找人物与志愿"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "指出故事中的两个职业及人物感受变化"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 70,
+      "unit_index": 17,
+      "unit": "屏幕内外的生活",
+      "title": "我想用人工智能做什么",
+      "printed_pages": [
+        104,
+        105
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.2"
+      ],
+      "objective": "围绕一个合理使用科技的情境完成两轮对话",
+      "success_criteria": "围绕一个合理使用科技的情境完成两轮对话",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看课文句式提示"
+        },
+        {
+          "stage": "发展",
+          "text": "选择用途"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "同桌询问并回应"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "围绕一个合理使用科技的情境完成两轮对话"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 71,
+      "unit_index": 17,
+      "unit": "屏幕内外的生活",
+      "title": "复习韵母 an in un ian",
+      "printed_pages": [
+        105,
+        105
+      ],
+      "pdf_pages": [
+        58
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确拼读五个指定音节",
+      "success_criteria": "正确拼读五个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察课本韵母图"
+        },
+        {
+          "stage": "发展",
+          "text": "拼读卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "个人抽卡检测"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确拼读五个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 72,
+      "unit_index": 17,
+      "unit": "屏幕内外的生活",
+      "title": "月光与我的想念",
+      "printed_pages": [
+        106,
+        106
+      ],
+      "pdf_pages": [
+        59
+      ],
+      "sk": [
+        "4.3"
+      ],
+      "sp": [
+        "4.3.1"
+      ],
+      "objective": "写一个完整句记录想念的人或事并用正确句号",
+      "success_criteria": "写一个完整句记录想念的人或事并用正确句号",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听读月光拓展内容"
+        },
+        {
+          "stage": "发展",
+          "text": "说个人经历"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "独立成句并互查"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "写一个完整句记录想念的人或事并用正确句号"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official",
+      "schedule_constraint": "second_half_only"
+    },
+    {
+      "pdp": 73,
+      "unit_index": 18,
+      "unit": "餐桌上的故事",
+      "title": "谁的本领最大？",
+      "printed_pages": [
+        107,
+        109
+      ],
+      "pdf_pages": [
+        59,
+        60
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "指出三种食材及其各自特点，并说出故事大意",
+      "success_criteria": "指出三种食材及其各自特点，并说出故事大意",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看食物插图"
+        },
+        {
+          "stage": "发展",
+          "text": "阅读角色对话"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "填写食材与特点对应图"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "指出三种食材及其各自特点，并说出故事大意"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 74,
+      "unit_index": 18,
+      "unit": "餐桌上的故事",
+      "title": "听描述猜食物",
+      "printed_pages": [
+        110,
+        110
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听四条食物描述并辨认至少三种",
+      "success_criteria": "听四条食物描述并辨认至少三种",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察食物图"
+        },
+        {
+          "stage": "发展",
+          "text": "听同伴描述"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "选图并核对"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听四条食物描述并辨认至少三种"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 75,
+      "unit_index": 18,
+      "unit": "餐桌上的故事",
+      "title": "复习韵母 ei ie en",
+      "printed_pages": [
+        111,
+        111
+      ],
+      "pdf_pages": [
+        61
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.1"
+      ],
+      "objective": "正确拼读五个指定音节",
+      "success_criteria": "正确拼读五个指定音节",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "读课本拼音图"
+        },
+        {
+          "stage": "发展",
+          "text": "分组拼音卡"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "个人读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "正确拼读五个指定音节"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 76,
+      "unit_index": 18,
+      "unit": "餐桌上的故事",
+      "title": "猫山王",
+      "printed_pages": [
+        112,
+        112
+      ],
+      "pdf_pages": [
+        62
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "用合适节奏朗读拓展韵文",
+      "success_criteria": "用合适节奏朗读拓展韵文",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看水果图"
+        },
+        {
+          "stage": "发展",
+          "text": "听范读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "按语句停顿分组朗读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用合适节奏朗读拓展韵文"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 77,
+      "unit_index": 19,
+      "unit": "我是谁？",
+      "title": "动物身份证",
+      "printed_pages": [
+        113,
+        115
+      ],
+      "pdf_pages": [
+        62,
+        63
+      ],
+      "sk": [
+        "3.1"
+      ],
+      "sp": [
+        "3.1.2"
+      ],
+      "objective": "认读四个动物名称并指出相应插图",
+      "success_criteria": "认读四个动物名称并指出相应插图",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看动物图卡"
+        },
+        {
+          "stage": "发展",
+          "text": "图词配对"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "读出动物名称"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "认读四个动物名称并指出相应插图"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 78,
+      "unit_index": 19,
+      "unit": "我是谁？",
+      "title": "猜动物",
+      "printed_pages": [
+        114,
+        116
+      ],
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "sk": [
+        "2.1"
+      ],
+      "sp": [
+        "2.1.2"
+      ],
+      "objective": "提出两个有关动物特征的问题并适当回应",
+      "success_criteria": "提出两个有关动物特征的问题并适当回应",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看动物身份证"
+        },
+        {
+          "stage": "发展",
+          "text": "教师示范问答"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "同桌轮流猜动物"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "提出两个有关动物特征的问题并适当回应"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 79,
+      "unit_index": 19,
+      "unit": "我是谁？",
+      "title": "我喜欢的动物",
+      "printed_pages": [
+        116,
+        116
+      ],
+      "pdf_pages": [
+        64
+      ],
+      "sk": [
+        "4.3"
+      ],
+      "sp": [
+        "4.3.1"
+      ],
+      "objective": "用完整句子写出一种动物及喜欢的理由",
+      "success_criteria": "用完整句子写出一种动物及喜欢的理由",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "选动物"
+        },
+        {
+          "stage": "发展",
+          "text": "口头说明原因"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "独立写句与互查标点"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句子写出一种动物及喜欢的理由"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official",
+      "schedule_constraint": "second_half_only"
+    },
+    {
+      "pdp": 80,
+      "unit_index": 20,
+      "unit": "纸上的春天",
+      "title": "小剪刀",
+      "printed_pages": [
+        117,
+        118
+      ],
+      "pdf_pages": [
+        64,
+        65
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.1"
+      ],
+      "objective": "按节奏诵读韵文并说出图中三种形象",
+      "success_criteria": "按节奏诵读韵文并说出图中三种形象",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看剪纸图"
+        },
+        {
+          "stage": "发展",
+          "text": "听范读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "配动作诵读并指出图形"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "按节奏诵读韵文并说出图中三种形象"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 81,
+      "unit_index": 20,
+      "unit": "纸上的春天",
+      "title": "我想剪什么",
+      "printed_pages": [
+        119,
+        119
+      ],
+      "pdf_pages": [
+        65
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句描述自己的剪纸构想",
+      "success_criteria": "用完整句描述自己的剪纸构想",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察折纸图"
+        },
+        {
+          "stage": "发展",
+          "text": "画构想"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "对伙伴说明想剪的形象"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句描述自己的剪纸构想"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 82,
+      "unit_index": 20,
+      "unit": "纸上的春天",
+      "title": "一滴墨的春天",
+      "printed_pages": [
+        120,
+        121
+      ],
+      "pdf_pages": [
+        66
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "说明画面如何由墨滴变成春天的景象",
+      "success_criteria": "说明画面如何由墨滴变成春天的景象",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看图猜变化"
+        },
+        {
+          "stage": "发展",
+          "text": "读拓展内容"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "按顺序排列图并说原因"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "说明画面如何由墨滴变成春天的景象"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 83,
+      "unit_index": 20,
+      "unit": "纸上的春天",
+      "title": "听指令做动作",
+      "printed_pages": [
+        122,
+        122
+      ],
+      "pdf_pages": [
+        67
+      ],
+      "sk": [
+        "1.1"
+      ],
+      "sp": [
+        "1.1.2"
+      ],
+      "objective": "听四个方向指令并正确做至少三个动作",
+      "success_criteria": "听四个方向指令并正确做至少三个动作",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "看方向图"
+        },
+        {
+          "stage": "发展",
+          "text": "教师发指令"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "伙伴轮流扮演指挥者"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "听四个方向指令并正确做至少三个动作"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 84,
+      "unit_index": 21,
+      "unit": "好多的为什么？",
+      "title": "蚂蚁的“气味小路”",
+      "printed_pages": [
+        123,
+        125
+      ],
+      "pdf_pages": [
+        67,
+        68
+      ],
+      "sk": [
+        "3.3"
+      ],
+      "sp": [
+        "3.3.1"
+      ],
+      "objective": "说出蚂蚁留下气味的原因及故事主要信息",
+      "success_criteria": "说出蚂蚁留下气味的原因及故事主要信息",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "观察蚂蚁行列"
+        },
+        {
+          "stage": "发展",
+          "text": "读课文"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "用图示解释气味路线"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "说出蚂蚁留下气味的原因及故事主要信息"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 85,
+      "unit_index": 21,
+      "unit": "好多的为什么？",
+      "title": "蚂蚁为什么不迷路",
+      "printed_pages": [
+        126,
+        126
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "sk": [
+        "2.2"
+      ],
+      "sp": [
+        "2.2.1"
+      ],
+      "objective": "用完整句说明蚂蚁找路的过程",
+      "success_criteria": "用完整句说明蚂蚁找路的过程",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "根据课文问答寻找要点"
+        },
+        {
+          "stage": "发展",
+          "text": "依图讲述过程"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "同伴提问"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "用完整句说明蚂蚁找路的过程"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 86,
+      "unit_index": 21,
+      "unit": "好多的为什么？",
+      "title": "用“就像”朗读与仿说",
+      "printed_pages": [
+        127,
+        127
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "sk": [
+        "3.4"
+      ],
+      "sp": [
+        "3.4.2"
+      ],
+      "objective": "以适当语调朗读课本例句并口头仿说一句",
+      "success_criteria": "以适当语调朗读课本例句并口头仿说一句",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "听范读"
+        },
+        {
+          "stage": "发展",
+          "text": "分角色朗读"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "根据图片仿说并朗读"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "以适当语调朗读课本例句并口头仿说一句"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official"
+    },
+    {
+      "pdp": 87,
+      "unit_index": 21,
+      "unit": "好多的为什么？",
+      "title": "我的为什么",
+      "printed_pages": [
+        127,
+        127
+      ],
+      "pdf_pages": [
+        69
+      ],
+      "sk": [
+        "4.3"
+      ],
+      "sp": [
+        "4.3.1"
+      ],
+      "objective": "写一个完整的疑问句并正确使用问号",
+      "success_criteria": "写一个完整的疑问句并正确使用问号",
+      "activity": [
+        {
+          "stage": "导入",
+          "text": "回顾蚂蚁问题"
+        },
+        {
+          "stage": "发展",
+          "text": "选择一个观察对象"
+        },
+        {
+          "stage": "实践与评价",
+          "text": "写问题并检查问号"
+        },
+        {
+          "stage": "总结",
+          "text": "学生展示本节任务结果，教师根据学习目标即时反馈；未掌握者在下次课前进行短练习。"
+        }
+      ],
+      "assessment": {
+        "method": "课堂观察、口头或学习作品（按目标选择）",
+        "evidence": "写一个完整的疑问句并正确使用问号"
+      },
+      "duration_minutes": 60,
+      "duration_status": "candidate_not_official",
+      "schedule_constraint": "second_half_only"
+    }
+  ]
+}
