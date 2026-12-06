@@ -1,20 +1,25 @@
-"""Explicit, narrow teacher release; the 164-item draft bank stays private."""
+"""Textbook-reviewed ordinary BM Year 2 teacher release; preserve all native rows."""
 import os
 import re
+import json
 from io import BytesIO
+from pathlib import Path
+from functools import lru_cache
 
 SOURCE = "bm-y2-ordinary-reviewed"
 FLAG = "CIKGULAJU_BM_Y2_ORDINARY_RELEASE_ENABLED"
 PREFIX = "bm2rph-"
 THEME = "Kebersihan dan Kesihatan"
 UNIT = "Kebersihan Bermula dari Rumah"
-# 50 content pass; 51/52 textbook-checked corrections in first-batch overlay.
-# No PKJR, follow-up, unresolved source or duplicate legacy PdP is admitted.
-APPROVED = {
-    50: ("Basuh Sebelum Makan", "3.2.2 (i), (ii)", 46, "Menulis"),
-    51: ("Utamakan Kebersihan Diri", "4.2.1 (ii)", 47, "Seni Bahasa"),
-    52: ("Kemas di Dapur", "5.1.3 (iv)", 48, "Tatabahasa"),
-}
+ROOT = Path(__file__).resolve().parents[1]
+_data = json.loads((ROOT / "audits/bm_y2_ordinary_release_allowlist_20261206.json").read_text(encoding="utf-8"))
+if _data["status"] != "EDITORIAL_CONTENT_PASS_ORDINARY":
+    raise ValueError("Ordinary release approval missing")
+APPROVED = {r["pdp"]: r for r in _data["records"]}
+# Independent guard: never open unresolved PKJR, audio, follow-up or assessment.
+HELD = {2,5,7,10,13,17,22,23,34,35,36,43,44,46,47,54,58,59,60,66,68,70,71,74,75,77,78,79,80,87,88,91,92,93,94,98,103,107,111,112,113,116,121,127,130,131,139,144,149,153,158}
+if len(APPROVED) != len(_data["records"]) or set(APPROVED) & HELD or any("PKJR" in r["title"] for r in APPROVED.values()):
+    raise ValueError("Unreleased record in ordinary catalogue")
 
 def enabled():
     return os.environ.get(FLAG, "1") == "1"
@@ -22,47 +27,100 @@ def enabled():
 def normalized(value):
     return " ".join(re.sub(r"^(?:tema|unit)\s+\d+\s*[:.\-–]?\s*", "", str(value).strip(), flags=re.I).casefold().split())
 
-def scope(year, theme, unit):
-    return (enabled() and year == 2 and normalized(theme) == normalized(THEME)
-            and normalized(unit) == normalized(UNIT))
-
 def matches(row, title):
     return any(normalized(row.get(key, "")) == normalized(title) for key in ("value", "label"))
 
 def missing(rows, title):
     return not any(matches(row, title) for row in rows)
 
-def add_topics(year, theme, unit, rows):
-    if not scope(year, theme, unit):
-        return rows
-    return list(rows) + [{"value": title, "label": title}
-                         for title, _, _, _ in APPROVED.values() if missing(rows, title)]
+def distinct(values):
+    return list(dict.fromkeys(values))
 
-def new_pdps(source, year, theme, unit, topic):
-    if not scope(year, theme, unit):
-        return None
-    for n, (title, sp, page, skill) in APPROVED.items():
-        if topic == title and missing(source.list_bm_topics(year, theme, unit), title):
-            return [{"value": f"{PREFIX}{n:03d}", "label": f"PdP {n:03d} — {title} • {skill}",
-                     "pdp_no": n, "skill": skill, "textbook_ref": f"BT1 m/s {page}", "activitybook_ref": ""}]
+def candidates(theme=None, unit=None):
+    return [r for r in APPROVED.values()
+            if (theme is None or normalized(r["theme"]) == normalized(theme))
+            and (unit is None or normalized(r["unit"]) == normalized(unit))]
+
+def add_themes(source, year):
+    old = source.list_bm_themes(year)
+    if not enabled() or year != 2:
+        return old
+    return list(old) + [{"value":t,"label":t} for t in distinct(r["theme"] for r in APPROVED.values()) if missing(old,t)]
+
+def _theme(source, theme):
+    """A synthetic theme is valid solely when no authoritative equivalent exists."""
+    matching = [r for r in source.list_bm_themes(2) if matches(r,theme)]
+    if len(matching) > 1:
+        raise ValueError("Ambiguous native theme")
+    if matching:
+        if matching[0]["value"] != theme:
+            raise ValueError("Native theme key mismatch")
+        return theme
+    if theme not in distinct(r["theme"] for r in APPROVED.values()):
+        raise ValueError("Unknown review theme")
     return None
 
+def add_units(source, year, theme):
+    if not enabled() or year != 2 or not candidates(theme):
+        return source.list_bm_units(year,theme)
+    native_theme = _theme(source,theme)
+    old = source.list_bm_units(year,native_theme) if native_theme is not None else []
+    return list(old) + [{"value":u,"label":u} for u in distinct(r["unit"] for r in candidates(theme)) if missing(old,u)]
+
+def _native_topics(source, theme, unit):
+    native_theme = _theme(source,theme)
+    units = source.list_bm_units(2,native_theme) if native_theme is not None else []
+    matching = [r for r in units if matches(r,unit)]
+    if len(matching) > 1:
+        raise ValueError("Ambiguous native unit")
+    if matching:
+        if matching[0]["value"] != unit:
+            raise ValueError("Native unit key mismatch")
+        return source.list_bm_topics(2,native_theme,unit), True
+    if unit not in distinct(r["unit"] for r in candidates(theme)):
+        raise ValueError("Unknown review unit")
+    return [], False
+
+def add_topics(year, theme, unit, rows):
+    if not enabled() or year != 2:
+        return rows
+    return list(rows) + [{"value":r["title"],"label":r["title"]} for r in candidates(theme,unit)
+                         if missing(rows,r["title"])]
+
+def topics(source, year, theme, unit):
+    if not enabled() or year != 2 or not candidates(theme,unit):
+        return source.list_bm_topics(year,theme,unit)
+    old, _ = _native_topics(source,theme,unit)
+    return add_topics(year,theme,unit,old)
+
+def new_pdps(source, year, theme, unit, topic):
+    if not enabled() or year != 2 or not candidates(theme,unit):
+        return None
+    old, native = _native_topics(source,theme,unit)
+    matched = [r for r in candidates(theme,unit) if r["title"] == topic]
+    if matched and missing(old,topic):
+        return [{"value":f"{PREFIX}{r['pdp']:03d}", "label":f"PdP {r['pdp']:03d} — {r['title']} • {r['skill']}",
+                 "pdp_no":r["pdp"],"skill":r["skill"],"textbook_ref":f"BT{1 if r['pdp']<95 else 2} m/s {r['page']}",
+                 "activitybook_ref":""} for r in matched]
+    return None if native else []
+
 def resolve(year, unit, token, source=None):
-    if not enabled() or year != 2 or not isinstance(token, str) or not re.fullmatch(r"bm2rph-\d{3}", token):
+    if not enabled() or year != 2 or not isinstance(token,str) or not re.fullmatch(r"bm2rph-\d{3}",token):
         raise ValueError("Invalid release selection")
     n = int(token[len(PREFIX):])
-    if n not in APPROVED or normalized(unit) != normalized(UNIT):
+    if n not in APPROVED or normalized(unit) != normalized(APPROVED[n]["unit"]):
         raise ValueError("Unreleased PdP")
     if source is None:
         from web.authoritative_http_source import AuthoritativeHttpCurriculumSource
-        source = AuthoritativeHttpCurriculumSource(
-            os.environ.get("CIKGULAJU_AUTHORITATIVE_API_URL", "").strip(),
-            os.environ.get("CIKGULAJU_AUTHORITATIVE_API_TOKEN", ""))
-    themes = [r["value"] for r in source.list_bm_themes(2) if matches(r, THEME)]
-    if len(themes) != 1:
-        raise ValueError("Native theme not uniquely established")
-    units = [r["value"] for r in source.list_bm_units(2, themes[0]) if matches(r, UNIT)]
-    if units != [unit] or not missing(source.list_bm_topics(2, themes[0], unit), APPROVED[n][0]):
+        source = AuthoritativeHttpCurriculumSource(os.environ.get("CIKGULAJU_AUTHORITATIVE_API_URL","").strip(),
+                                                   os.environ.get("CIKGULAJU_AUTHORITATIVE_API_TOKEN",""))
+    item = APPROVED[n]
+    themes = [r["value"] for r in source.list_bm_themes(2) if matches(r,item["theme"])]
+    if len(themes)>1:
+        raise ValueError("Ambiguous source theme")
+    theme = themes[0] if themes else item["theme"]
+    old,_ = _native_topics(source,theme,unit)
+    if not missing(old,item["title"]):
         raise ValueError("Native identity conflict")
     return n
 
@@ -71,10 +129,11 @@ def word(n, teacher):
         raise ValueError("Unreleased PdP")
     from docx import Document
     from tools.bm_kssr_y2_premium_print_candidate_20261204 import print_record, print_reference, draft_word
-    title, sp, page, _ = APPROVED[n]
+    item = APPROVED[n]
+    title, sp, page = item["title"], item["sp"], item["page"]
     row, ref = print_record(n), print_reference(n)
-    if (row["title"] != title or row["page"] != page or row["theme"] != THEME
-            or normalized(row["unit"]) != normalized(UNIT) or "PKJR" in row["title"]
+    if (row["title"] != title or row["page"] != page or row["theme"] != item["theme"]
+            or normalized(row["unit"]) != normalized(item["unit"]) or "PKJR" in row["title"]
             or not ref["sp"].startswith(sp + " ")):
         raise ValueError("Released content identity changed")
     fields = {"teacher_class": teacher.get("class", ""), "teacher_date": teacher.get("date", ""),
@@ -89,7 +148,8 @@ def word(n, teacher):
         fields.update(reflection_mode="manual", reflection=teacher["reflection"])
     doc = Document(BytesIO(draft_word(n, fields)))
     footer = doc.sections[0].footer.paragraphs[0]
-    if footer.text != "DRAF SEMAKAN — BUKAN UNTUK EDARAN":
+    expected = "DRAF SEMAKAN — BUKAN UNTUK EDARAN" + (" | Padanan akhir belum diluluskan" if n < 48 else "")
+    if footer.text != expected:
         raise ValueError("Unresolved draft warning")
     # Remove only the exact approved draft stamp. Keep layout and source content.
     for run in footer.runs:
