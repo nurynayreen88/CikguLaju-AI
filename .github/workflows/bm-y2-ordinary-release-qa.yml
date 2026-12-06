@@ -1,13 +1,13 @@
 name: BM Year 2 ordinary release QA
 on:
   push:
-    branches: [release/bm-y2-ordinary-bulk-20261206]
+    branches: [release/bm-y2-complete-ordinary-20261206]
 permissions:
   contents: read
 jobs:
   release-qa:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 16
     steps:
       - uses: actions/checkout@v4
         with:
