@@ -16,9 +16,9 @@ _data = json.loads((ROOT / "audits/bm_y2_ordinary_release_allowlist_20261206.jso
 if _data["status"] != "EDITORIAL_CONTENT_PASS_ORDINARY":
     raise ValueError("Ordinary release approval missing")
 APPROVED = {r["pdp"]: r for r in _data["records"]}
-# Independent guard: never open unresolved PKJR, audio, follow-up or assessment.
-HELD = {2,5,7,10,13,17,22,23,34,35,36,43,44,46,47,54,58,59,60,66,68,70,71,74,75,77,78,79,80,87,88,91,92,93,94,98,103,107,111,112,113,116,121,127,130,131,139,144,149,153,158}
-if len(APPROVED) != len(_data["records"]) or set(APPROVED) & HELD or any("PKJR" in r["title"] for r in APPROVED.values()):
+# Independent guard: never open any of the 17 PKJR slots.
+HELD = {5,10,17,46,54,70,74,79,88,93,107,112,116,121,127,139,144}
+if len(APPROVED) != len(_data["records"]) or set(APPROVED) != set(range(1,165))-HELD or any("PKJR" in r["title"] for r in APPROVED.values()):
     raise ValueError("Unreleased record in ordinary catalogue")
 
 def enabled():
@@ -81,11 +81,20 @@ def _native_topics(source, theme, unit):
         raise ValueError("Unknown review unit")
     return [], False
 
+TOPIC_PREFIX = "bm2premium-topic:"
+
 def add_topics(year, theme, unit, rows):
     if not enabled() or year != 2:
         return rows
-    return list(rows) + [{"value":r["title"],"label":r["title"]} for r in candidates(theme,unit)
-                         if missing(rows,r["title"])]
+    extra = []
+    for title in distinct(r["title"] for r in candidates(theme,unit)):
+        if missing(rows,title):
+            extra.append({"value":title,"label":title})
+        else:
+            # Keep the existing native topic exactly as-is; distinguish reviewed
+            # premium selection so no legacy PdP or file is overwritten.
+            extra.append({"value":TOPIC_PREFIX+title,"label":title+" — RPH Premium"})
+    return list(rows) + extra
 
 def topics(source, year, theme, unit):
     if not enabled() or year != 2 or not candidates(theme,unit):
@@ -97,11 +106,13 @@ def new_pdps(source, year, theme, unit, topic):
     if not enabled() or year != 2 or not candidates(theme,unit):
         return None
     old, native = _native_topics(source,theme,unit)
-    matched = [r for r in candidates(theme,unit) if r["title"] == topic]
-    if matched and missing(old,topic):
+    premium = topic.startswith(TOPIC_PREFIX)
+    selected = topic[len(TOPIC_PREFIX):] if premium else topic
+    matched = [r for r in candidates(theme,unit) if r["title"] == selected]
+    if matched and (missing(old,selected) if not premium else not missing(old,selected)):
         return [{"value":f"{PREFIX}{r['pdp']:03d}", "label":f"PdP {r['pdp']:03d} — {r['title']} • {r['skill']}",
-                 "pdp_no":r["pdp"],"skill":r["skill"],"textbook_ref":f"BT{1 if r['pdp']<95 else 2} m/s {r['page']}",
-                 "activitybook_ref":""} for r in matched]
+                 "pdp_no":r["pdp"],"skill":r["skill"],"textbook_ref":f"BT{1 if r['pdp']<95 else 2} m/s {r['page']}" if r["page"] is not None else "",
+                 "activitybook_ref":r.get("activitybook_ref","")} for r in matched]
     return None if native else []
 
 def resolve(year, unit, token, source=None):
@@ -120,18 +131,20 @@ def resolve(year, unit, token, source=None):
         raise ValueError("Ambiguous source theme")
     theme = themes[0] if themes else item["theme"]
     old,_ = _native_topics(source,theme,unit)
-    if not missing(old,item["title"]):
-        raise ValueError("Native identity conflict")
+    # Premium token is an isolated namespace; native choices are not replaced.
     return n
 
 def word(n, teacher):
     if not enabled() or type(n) is not int or n not in APPROVED:
         raise ValueError("Unreleased PdP")
     from docx import Document
-    from tools.bm_kssr_y2_premium_print_candidate_20261204 import print_record, print_reference, draft_word
+    from tools.bm_kssr_y2_premium_print_candidate_20261204 import (print_record, print_reference, draft_word, ordinary_adjustments, ORDINARY_SUPPLEMENT, DETAIL, early_records, FOLLOWUP_DRAFTS, last_six_overlay)
     item = APPROVED[n]
     title, sp, page = item["title"], item["sp"], item["page"]
     row, ref = print_record(n), print_reference(n)
+    if n in ORDINARY_SUPPLEMENT:
+        detail = tuple(row[k] for k in ("objective","induction","closure","emk","pak21","bbm")) if n in early_records() else DETAIL[n]
+        row, ref, _ = ordinary_adjustments(n,row,ref,detail)
     if (row["title"] != title or row["page"] != page or row["theme"] != item["theme"]
             or normalized(row["unit"]) != normalized(item["unit"]) or "PKJR" in row["title"]
             or not ref["sp"].startswith(sp + " ")):
@@ -146,9 +159,12 @@ def word(n, teacher):
         fields.update(teacher_start=parts[0], teacher_end=parts[1])
     if teacher.get("reflection"):
         fields.update(reflection_mode="manual", reflection=teacher["reflection"])
-    doc = Document(BytesIO(draft_word(n, fields)))
+    doc = Document(BytesIO(draft_word(n, fields, ordinary_release=True)))
     footer = doc.sections[0].footer.paragraphs[0]
-    expected = "DRAF SEMAKAN — BUKAN UNTUK EDARAN" + (" | Padanan akhir belum diluluskan" if n < 48 else "")
+    expected = ("DRAF SEMAKAN — BUKAN UNTUK EDARAN"
+                + (" | Melodi belum disahkan" if n in (75,80,103,153,158) else "")
+                + (" | Sesi susulan belum disahkan" if n in FOLLOWUP_DRAFTS or n in (2,7,13,22,34,35,36,43,44) else "")
+                + (" | Padanan akhir belum diluluskan" if n in last_six_overlay() or n in early_records() else ""))
     if footer.text != expected:
         raise ValueError("Unresolved draft warning")
     # Remove only the exact approved draft stamp. Keep layout and source content.
