@@ -28,8 +28,8 @@ def make_rpt():
  h=sec.header.paragraphs[0];h.text='RPT KP2027 • Bahasa Cina SJKC Tahun 1 • DRAF SEMAKAN AKADEMIK'
  h.runs[0].font.name=FONT;h.runs[0].font.size=Pt(9)
  widths=(25,55,17,83,97)
- for i in range(0,len(rows),8):
-  chunk=rows[i:i+8]
+ for i in range(0,len(rows),7):
+  chunk=rows[i:i+7]
   para(d,f'PdP {chunk[0]["pdp"]:03d}–{chunk[-1]["pdp"]:03d} • 教学进度',True,12)
   t=d.add_table(1,5);t.style='Table Grid';t.autofit=False;t.alignment=WD_TABLE_ALIGNMENT.CENTER
   for col,w in zip(t.columns,widths):col.width=Mm(w)
@@ -76,7 +76,7 @@ def main():
  with fitz.open(pdf) as d:
   t='\n'.join(page.get_text() for page in d)
   assert all(f'{r["pdp"]:03d}' in t for r in rows)
-  assert all(len(page.get_text().strip())>20 for page in d)
+  assert all(len(page.get_text().strip())>200 for page in d)
   print('RPT_PAGES',len(d),flush=True)
  print('216_WORD_AND_PDF_OK',flush=True)
  data={'status':'DRAFT_ACADEMIC_HOLD','count':216,'files':[{'file':str(x.relative_to(p)),'sha256':hashlib.sha256(x.read_bytes()).hexdigest()} for x in sorted([*files,*f.glob('*.pdf'),rpt,pdf,p/'annual_bank.json'])]}
