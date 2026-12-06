@@ -1,0 +1,701 @@
+{
+  "status": "DRAFT_NOT_FOR_TEACHER_RELEASE",
+  "year": 3,
+  "subject": "Bahasa Melayu SK",
+  "curriculum": "KSSR Semakan",
+  "source_inventory": "audits/bm_y3_rph_source_inventory_20261206.json",
+  "note": "Aktiviti guru baharu, bukan salinan buku teks. Semak BA asal dan DSKP penuh, kemudian format premium A4 dan uji hasil cetak. Tempoh 60 minit ialah cadangan boleh laras jadual sekolah. PKJR tidak dimasukkan.",
+  "count": 15,
+  "records": [
+    {
+      "pdp": 1,
+      "title": "Suria Pagi",
+      "rpt_reference": "BT1 m/s 2; BA m/s 1 Mendengar ayat tunggal; BA1 m/s 1 Keluarga Imran — dengar, sebut dan susun ayat; tajuk BT Suria Pagi tidak disamakan dengan tajuk BA",
+      "theme_unit": "Kekeluargaan; U1: Keluarga Cergas",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.1 (i) — Mendengar, mengecam sebutan, memahami, dan menyebut dengan betul dan tepat ayat tunggal.",
+      "week": "02",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Dialog keluarga beriadah di taman; cam dan sebut ayat tunggal.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/8/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Menyebut sekurang-kurangnya 4 daripada 5 ayat tunggal yang didengar dengan sebutan tepat.",
+      "criteria": "Kenal pasti 4/5 ayat tunggal dan ulang secara jelas.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Guru tunjuk gambar aktiviti pagi; murid sebut aktiviti masing-masing."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Dengar dialog BT secara bacaan guru; angkat kad apabila mendengar ayat tunggal."
+        },
+        {
+          "minutes": 20,
+          "activity": "Secara pasangan, seorang menyebut ayat daripada dialog dan seorang mengulang; tukar peranan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Guru sebut lima ayat bertema riadah; murid kenal pasti dan sebut semula secara individu."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid rumus manfaat bekerjasama untuk kekal cergas."
+      },
+      "emk": "Kasih sayang",
+      "pak21": "Dengar dan ulang berpasangan",
+      "bbm": "Kad ayat, gambar riadah",
+      "pbd": "Senarai semak sebutan dan pengecaman",
+      "pemulihan": "Gunakan ayat pendek dengan gambar.",
+      "pengayaan": "Bina dan sebut dua ayat tunggal baharu.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 2,
+      "title": "Bantu-membantu di Dapur",
+      "rpt_reference": "BT1 m/s 3; BA m/s 2 Bacaan ayat tunggal/majmuk; BA1 m/s 2 Sarapan Berkhasiat — asingkan ayat; tajuk BT dan BA berbeza",
+      "theme_unit": "Kekeluargaan; U1: Keluarga Cergas",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 (i) — Membaca dengan sebutan yang betul dan intonasi yang sesuai ayat tunggal dan ayat majmuk.",
+      "week": "02",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Petikan urusan dapur keluarga; membaca dua jenis ayat.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/9/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Membaca 6 ayat (3 tunggal, 3 majmuk) dengan sebutan jelas dan intonasi sesuai.",
+      "criteria": "Sekurang-kurangnya 5/6 bacaan menepati sebutan dan intonasi.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Tunjuk bakul bahan makanan; bincang cara menyimpan barang."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Guru membaca contoh ayat daripada petikan, murid menandakan jeda."
+        },
+        {
+          "minutes": 20,
+          "activity": "Murid bergilir membaca ayat tentang membantu keluarga; pasangan menyemak kad jeda."
+        },
+        {
+          "minutes": 15,
+          "activity": "Baca enam ayat pilihan guru secara individu dan asingkan mengikut jenis."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid nyatakan satu cara membantu di dapur."
+      },
+      "emk": "Kerjasama",
+      "pak21": "Bacaan berpasangan",
+      "bbm": "BT, kad jeda, gambar dapur",
+      "pbd": "Rubrik sebutan dan intonasi",
+      "pemulihan": "Baca mengikut frasa dengan bimbingan.",
+      "pengayaan": "Baca satu ayat majmuk baharu dan jelaskan jeda.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 4,
+      "title": "Siapa Pantas?",
+      "rpt_reference": "BT1 m/s 5; BA m/s 4 Seni Bahasa; BA1 m/s 4 Pemain Badminton yang Hebat — lengkapkan simpulan bahasa dan bercerita; BT Siapa Pantas? disemak berasingan",
+      "theme_unit": "Kekeluargaan; U1: Keluarga Cergas",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 (i) — Bercerita dengan menggunakan gaya bahasa yang indah dan santun melalui simpulan bahasa.",
+      "week": "02",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Kisah pertandingan blok binaan dan dorongan keluarga; bercerita menggunakan simpulan bahasa.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/11/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Bercerita semula dengan sekurang-kurangnya 3 simpulan bahasa sesuai secara santun.",
+      "criteria": "3/3 simpulan tepat konteks, cerita tersusun.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Pamer blok binaan; tanya perasaan apabila binaan belum siap."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Murid padankan simpulan bahasa dalam BT dengan maksudnya melalui situasi."
+        },
+        {
+          "minutes": 20,
+          "activity": "Kumpulan susun urutan pertandingan dan latihan cerita ringkas."
+        },
+        {
+          "minutes": 15,
+          "activity": "Ceritakan semula kisah secara individu menggunakan tiga simpulan bahasa, dengan giliran sopan."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Rakan berkongsi satu ungkapan dorongan."
+      },
+      "emk": "Kerjasama",
+      "pak21": "Cerita berpandu",
+      "bbm": "BT, kad maksud, blok",
+      "pbd": "Rubrik cerita dan konteks simpulan",
+      "pemulihan": "Sediakan kad maksud dan rangka cerita.",
+      "pengayaan": "Cipta penutup cerita menggunakan simpulan tambahan.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 5,
+      "title": "Kenangan Indah semasa Bercuti",
+      "rpt_reference": "BT1 m/s 6; BA1 m/s 5–6 Tatabahasa; BA1 m/s 5 Kebun Sayur Keluarga (kata nama am) dan m/s 6 Bersiar-siar di Melaka (kata nama khas); subkod 5.1.1(i),(ii) disahkan",
+      "theme_unit": "Kekeluargaan; U1: Keluarga Cergas",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (i), (ii) — Memahami dan menggunakan golongan kata nama mengikut konteks: kata nama am dan kata nama khas.",
+      "week": "02",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Tugasan kenangan percutian keluarga; kata nama am dan khas.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/12/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Mengelaskan lapan kata nama dan membina empat ayat menggunakan kedua-dua jenis.",
+      "criteria": "Sekurang-kurangnya 6/8 pengelasan tepat dan 3/4 ayat dengan ejaan huruf besar betul.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Papar gambar tempat lawatan; murid namakan objek dan tempat."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Cari kata nama dalam bahan percutian BT; asingkan umum dan khusus."
+        },
+        {
+          "minutes": 20,
+          "activity": "Kad pasangan: padankan sejenis objek/tempat dengan nama khusus yang sesuai."
+        },
+        {
+          "minutes": 15,
+          "activity": "Bina empat ayat (dua setiap jenis) daripada pilihan kata; semak huruf besar."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid beri satu contoh umum dan khusus."
+      },
+      "emk": "Kerjasama",
+      "pak21": "Pengelasan kad",
+      "bbm": "BT, kad kata, peta dua lajur",
+      "pbd": "Semakan pengelasan dan ayat",
+      "pemulihan": "Gunakan pasangan gambar dan nama.",
+      "pengayaan": "Bina dua ayat mengandungi kedua-dua jenis.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 6,
+      "title": "Pemain Badminton Yang Hebat",
+      "rpt_reference": "BA1 m/s 4 Pemain Badminton yang Hebat; tiada BT khusus dalam RPT sumber Seni Bahasa menggunakan BA1 m/s 4 — lengkapkan simpulan bahasa dalam petikan badminton dan bercerita; bukan tajuk BT rasmi",
+      "theme_unit": "Kekeluargaan; U1: Keluarga Cergas",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 (i) — Bercerita dengan menggunakan gaya bahasa yang indah dan santun melalui simpulan bahasa.",
+      "week": "03",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "BA sahaja",
+      "source_evidence": "BA1 ms4: aktiviti simpulan bahasa dan cerita badminton; tajuk BA, bukan BT.",
+      "bt_review": "Tidak berkenaan — BA sahaja",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Melengkapkan empat simpulan bahasa dan menceritakan semula pengalaman sukan dengan tiga ungkapan yang sesuai.",
+      "criteria": "3/4 pengisian tepat; 3 simpulan tepat konteks dalam cerita.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Lakon gerakan badminton; bincang sifat pemain."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Guru bantu murid meneliti pilihan simpulan dalam BA1 ms4."
+        },
+        {
+          "minutes": 20,
+          "activity": "Murid mengisi tempat kosong, semak maksud dengan pasangan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Ceritakan pengalaman latihan atau pertandingan secara santun menggunakan tiga simpulan pilihan."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Berikan pujian santun kepada rakan."
+      },
+      "emk": "Kerajinan",
+      "pak21": "Bercerita berpasangan",
+      "bbm": "BA1, kad simpulan",
+      "pbd": "Semakan jawapan dan rubrik cerita",
+      "pemulihan": "Pilih simpulan daripada dua pilihan.",
+      "pengayaan": "Ubah watak dan hasil pertandingan dalam cerita.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 7,
+      "title": "Kenangan Indah semasa Bercuti",
+      "rpt_reference": "BT1 m/s 6; BA m/s 6 Pengukuhan kata nama am/khas; BA1 m/s 6 Bersiar-siar di Melaka melengkapkan kata nama khas; sesi pengulangan BT1 m/s 6 belum diputuskan • DRAF — BT1/BA1/DSKP disemak, belum READY; sesi susulan/pemulihan/penilaian dilabel",
+      "theme_unit": "Kekeluargaan; U1: Keluarga Cergas",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (i), (ii) — Memahami dan menggunakan golongan kata nama mengikut konteks: kata nama am dan kata nama khas.",
+      "week": "03",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Pengukuhan",
+      "source_evidence": "Pengukuhan berasingan kata nama am/khas; bahan baharu bertema lawatan.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/12/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Menyunting lima penggunaan kata nama dan membina tiga ayat baharu.",
+      "criteria": "4/5 pembetulan dan 3 ayat bermakna dengan huruf besar tepat.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Murid bezakan label jenis tempat daripada nama tempat."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Imbas semula bahan percutian BT; bincang kesalahan huruf besar pada kad rekaan guru."
+        },
+        {
+          "minutes": 20,
+          "activity": "Pasangan menyunting kad pos percutian rekaan guru, jelaskan pembetulan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Tulis tiga ayat pada kad pos sendiri dengan kata nama am dan khas."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid sebut sebab nama khas perlu huruf besar."
+      },
+      "emk": "Ketelitian",
+      "pak21": "Semakan rakan",
+      "bbm": "BT, kad pos rekaan guru",
+      "pbd": "Semakan penyuntingan dan ayat",
+      "pemulihan": "Sediakan rangka ayat dan petunjuk huruf besar.",
+      "pengayaan": "Tulis kapsyen tempat lawatan dengan dua jenis kata nama.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 8,
+      "title": "Kejayaan Kita Bersama",
+      "rpt_reference": "BT1 m/s 7; BA m/s 7 Subkod 1.1.1(ii) disokong DSKP dan BA1 m/s 7 Tahniah, Abang Irfan (dengar/sebut/tulis ayat majmuk); padanan BT Kejayaan Kita Bersama masih memerlukan semakan",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.1 (ii) — Mendengar, mengecam sebutan, memahami, dan menyebut dengan betul dan tepat ayat majmuk.",
+      "week": "03",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Dialog bantuan keluarga di kedai borong beras; ayat majmuk.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/13/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Mengecam dan menyebut 4 daripada 5 ayat majmuk yang didengar.",
+      "criteria": "4/5 pengecaman dan sebutan tepat; jeda sesuai.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Papar gambar kedai beras; murid sebut peranan ahli keluarga."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Guru baca dialog BT dan murid dengar kata hubung serta maksud."
+        },
+        {
+          "minutes": 20,
+          "activity": "Lengkapkan dialog secara lisan dengan ayat majmuk ciptaan murid dalam pasangan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Guru baca lima ayat majmuk berbeza; murid ulang dan nyatakan dua idea yang dihubungkan."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid nyatakan kepentingan membantu keluarga."
+      },
+      "emk": "Kerjasama",
+      "pak21": "Main peranan",
+      "bbm": "BT, kad kata hubung",
+      "pbd": "Senarai semak lisan",
+      "pemulihan": "Bimbing melalui dua ayat tunggal dan kata hubung.",
+      "pengayaan": "Sebut dua ayat majmuk tentang perniagaan keluarga.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 11,
+      "title": "Mari Bersepakat",
+      "rpt_reference": "BT1 m/s 10; BA1 m/s 10 Seni Bahasa; BA1 m/s 10 Pesanan Ibu mengandungi simpulan bahasa, sambung cerita; padanan aktiviti BA kepada BT Mari Bersepakat bukan salinan teks sama",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 (i) — Bercerita dengan menggunakan gaya bahasa yang indah dan santun melalui simpulan bahasa.",
+      "week": "04",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Cerita kebun lobak dan masalah kereta sorong; sambung cerita melalui simpulan bahasa.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/16/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Menyambung cerita dengan sekurang-kurangnya 3 simpulan bahasa yang tepat.",
+      "criteria": "Tiga ungkapan sesuai dan penutup cerita munasabah.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Tunjuk ilustrasi kereta sorong tersangkut; murid cadangkan tindakan."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Teliti urutan ilustrasi dan maksud simpulan dalam BT."
+        },
+        {
+          "minutes": 20,
+          "activity": "Kumpulan pilih tindakan menyelesaikan masalah, susun cerita dengan tiga ungkapan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Murid menyampaikan penamat cerita secara individu dengan bahasa santun."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid rumus nilai bekerjasama."
+      },
+      "emk": "Kerjasama",
+      "pak21": "Cerita bergilir",
+      "bbm": "BT, kad urutan",
+      "pbd": "Rubrik kelancaran, konteks dan kesantunan",
+      "pemulihan": "Gunakan gambar urutan dan dua pilihan ungkapan.",
+      "pengayaan": "Cipta penyelesaian alternatif.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 12,
+      "title": "Kita Boleh!",
+      "rpt_reference": "BT1 m/s 11; BA1 m/s 11–12 Tatabahasa; BA1 m/s 11–12 Datukku Berwawasan / Restoran Haji Abdul Latif — kata ganti nama diri dan kata tunjuk",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (iii) — Memahami dan menggunakan golongan kata nama mengikut konteks: kata ganti nama.",
+      "week": "04",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Dialog pertandingan model bangunan; kata ganti nama diri dan tunjuk.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/17/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Melengkapkan enam ruang dialog dengan kata ganti nama diri dan tunjuk.",
+      "criteria": "5/6 jawapan tepat mengikut orang atau kedudukan benda.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Tunjuk model binaan dan dua objek dekat/jauh."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Kenal pasti kata ganti nama dalam situasi rumah dan pertandingan BT."
+        },
+        {
+          "minutes": 20,
+          "activity": "Secara pasangan, lengkapkan dialog dan lakonkan dengan rujukan tepat."
+        },
+        {
+          "minutes": 15,
+          "activity": "Isi enam dialog pendek rekaan guru; murid gariskan rujukan setiap kata ganti."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Rumus perbezaan kata ganti diri dan tunjuk."
+      },
+      "emk": "Kerajinan",
+      "pak21": "Lakon dialog",
+      "bbm": "BT, model, kad dialog",
+      "pbd": "Semakan enam jawapan",
+      "pemulihan": "Gunakan label watak dan isyarat jarak.",
+      "pengayaan": "Cipta dialog empat baris dengan kedua-dua jenis.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 13,
+      "title": "Kita Boleh!",
+      "rpt_reference": "BT1 m/s 11; BA m/s 11-12 Pengukuhan kata ganti nama; BA1 m/s 11–12 (isi tempat kosong dan bina ayat); sesi susulan BT Kita Boleh! perlu diputuskan • DRAF — BT1/BA1/DSKP disemak, belum READY; sesi susulan/pemulihan/penilaian dilabel",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (iii) — Memahami dan menggunakan golongan kata nama mengikut konteks: kata ganti nama.",
+      "week": "04",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Pengukuhan",
+      "source_evidence": "Pengukuhan kata ganti nama dengan pameran model ciptaan kelas.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/17/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Menghasilkan dialog enam baris menggunakan sekurang-kurangnya empat kata ganti nama tepat.",
+      "criteria": "Empat penggunaan tepat: dua diri dan dua tunjuk.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Letakkan model di meja berbeza jarak; murid pilih kata tunjuk."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Semak contoh BT; baiki kata ganti nama salah dalam dialog rekaan guru."
+        },
+        {
+          "minutes": 20,
+          "activity": "Pasangan reka dialog pameran model dengan watak pemberi dan penerima penerangan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Lakon dan serahkan dialog; rakan tandakan empat kata ganti."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid nyatakan satu kata ganti yang berubah apabila penutur bertukar."
+      },
+      "emk": "Kreativiti",
+      "pak21": "Main peranan",
+      "bbm": "BT, model, kad watak",
+      "pbd": "Rubrik dialog dan ketepatan rujukan",
+      "pemulihan": "Rangka dialog dengan pilihan kata.",
+      "pengayaan": "Ubah dialog supaya sesuai dengan penutur ketiga.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 14,
+      "title": "Mari Cuba",
+      "rpt_reference": "BT1 m/s 12; BA m/s 13-14 Tatabahasa; BA1 m/s 13–14 Hasil Kami / Tokoh Ibu Misali — pilih penjodoh bilangan dan bina lima ayat",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (iv) — Memahami dan menggunakan golongan kata nama mengikut konteks melalui penjodoh bilangan.",
+      "week": "04",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Penyediaan album kejayaan keluarga; pilih penjodoh bilangan berdasarkan bentuk benda.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/18/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Memadankan sekurang-kurangnya 5/6 penjodoh bilangan dan menggunakan empat dalam ayat.",
+      "criteria": "5/6 padanan dan 3/4 ayat tepat.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Papar bahan membuat album seperti kertas, pensel dan gambar."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Teliti contoh bahan dan penjodoh bilangan pada BT; jelaskan bentuk benda."
+        },
+        {
+          "minutes": 20,
+          "activity": "Kumpulan pilih kad penjodoh bagi enam bahan album, terangkan pilihan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Tulis empat ayat tentang bahan album menggunakan penjodoh yang sesuai."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid sebut satu padanan daripada kelas."
+      },
+      "emk": "Rajin",
+      "pak21": "Padan dan jelaskan",
+      "bbm": "BT, bahan album, kad",
+      "pbd": "Semakan padanan dan ayat",
+      "pemulihan": "Gunakan objek maujud dan pilihan bergambar.",
+      "pengayaan": "Cipta senarai bahan album tambahan.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 15,
+      "title": "Usaha Gigih Datuk",
+      "rpt_reference": "BT1 m/s 9; BA m/s 9 Menulis ayat; BA1 m/s 9 Sangkar Arnab Keluarga Aliya — aktiviti susulan berlainan daripada PdP 010; keputusan ulangan belum dibuat • DRAF — BT1/BA1/DSKP disemak, belum READY; sesi susulan/pemulihan/penilaian dilabel",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.1 (i) — Membina dan menulis ayat",
+      "week": "05",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Pengukuhan",
+      "source_evidence": "Pengukuhan menulis ayat berdasarkan gambar kerja keluarga di perniagaan beras.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/15/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Menulis empat ayat lengkap berdasarkan situasi bantuan perniagaan.",
+      "criteria": "Sekurang-kurangnya 3/4 ayat lengkap dengan tanda baca, subjek dan predikat.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Murid lihat gambar tugasan perniagaan; sebut perbuatan pekerja."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Imbas gambar BT; murid mengembangkan frasa kerja dengan siapa dan apa."
+        },
+        {
+          "minutes": 20,
+          "activity": "Pasangan pilih empat gambar kerja dan bina ayat lisan yang berbeza."
+        },
+        {
+          "minutes": 15,
+          "activity": "Tulis empat ayat secara individu dalam bentuk catatan tugas; semak tanda baca."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid baca satu ayat dan rakan beri maklum balas."
+      },
+      "emk": "Kerjasama",
+      "pak21": "Semak rakan",
+      "bbm": "BT, kad gambar, lembaran guru",
+      "pbd": "Semakan empat ayat",
+      "pemulihan": "Sediakan rangka subjek-predikat.",
+      "pengayaan": "Tambah keterangan tempat atau waktu.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 16,
+      "title": "Pesanan Ibu",
+      "rpt_reference": "BA1 m/s 10 (tajuk Pesanan Ibu; SP 4.1.1 (i)); BT1 m/s 10 topik berkaitan Seni Bahasa; BA1 m/s 10 Pesanan Ibu — latihan simpulan bahasa dan cerita; status BA sahaja dipertahankan",
+      "theme_unit": "Kekeluargaan; U2: Kejayaan Keluarga",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 (i) — Bercerita dengan menggunakan gaya bahasa yang indah dan santun melalui simpulan bahasa.",
+      "week": "05",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "BA sahaja",
+      "source_evidence": "BA1 ms10: cerita Pesanan Ibu dan simpulan bahasa; BA sahaja, bukan tajuk BT.",
+      "bt_review": "Tidak berkenaan — BA sahaja",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Melengkapkan empat simpulan bahasa dan menceritakan sambungan cerita menggunakan sekurang-kurangnya tiga simpulan.",
+      "criteria": "3/4 pilihan tepat dan tiga simpulan sesuai dalam cerita.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Bincang pesanan yang biasa diterima sebelum keluar rumah."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Guru bimbing semakan konteks dan maksud ungkapan pada BA1 ms10."
+        },
+        {
+          "minutes": 20,
+          "activity": "Murid melengkapkan latihan, kemudian susun idea sambungan dalam pasangan."
+        },
+        {
+          "minutes": 15,
+          "activity": "Ceritakan sambungan sendiri dengan tiga simpulan dan adab yang baik."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid nyatakan satu cara menghargai pesanan keluarga."
+      },
+      "emk": "Hormat",
+      "pak21": "Cerita pasangan",
+      "bbm": "BA1, kad maksud",
+      "pbd": "Semakan BA dan rubrik penceritaan",
+      "pemulihan": "Gunakan rangka awal, tengah, akhir.",
+      "pengayaan": "Cipta cerita lain dengan simpulan serupa.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 17,
+      "title": "Penghubung Kasih",
+      "rpt_reference": "BT1 m/s 13; BA m/s 15 Mendengar; BA1 m/s 15–16 Menganyam Tikar / Bermain Sepak Takraw — cam ayat tunggal/majmuk",
+      "theme_unit": "Kekeluargaan; U3: Kenangan Manis",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.1 (i), (ii) — Mendengar, mengecam sebutan, memahami, dan menyebut dengan betul dan tepat ayat tunggal dan ayat majmuk.",
+      "week": "05",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Dialog singgah di gerai buah untuk ziarah; kedua-dua jenis ayat.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/19/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Mengecam dan menyebut enam ayat didengar (tiga tunggal dan tiga majmuk).",
+      "criteria": "5/6 ayat dikelaskan dan disebut tepat.",
+      "induction": {
+        "minutes": 5,
+        "activity": "Papar gambar buah; murid pilih buah untuk dibawa menziarah."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Dengar bacaan dialog gerai buah; kenal pasti satu atau gabungan idea."
+        },
+        {
+          "minutes": 20,
+          "activity": "Pasangan pilih buah dan lakonkan dialog menggunakan kedua-dua jenis ayat."
+        },
+        {
+          "minutes": 15,
+          "activity": "Guru sebut enam ayat; murid angkat kad jenis dan ulang sebutan."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid nyatakan cara menunjukkan baik hati ketika menziarah."
+      },
+      "emk": "Baik hati",
+      "pak21": "Lakon jual beli",
+      "bbm": "BT, kad jenis ayat, gambar buah",
+      "pbd": "Senarai semak lisan",
+      "pemulihan": "Gunakan ayat pendek dengan gambar.",
+      "pengayaan": "Gabungkan dua ayat tunggal menjadi ayat majmuk secara lisan.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    },
+    {
+      "pdp": 18,
+      "title": "Kem Bestari",
+      "rpt_reference": "BT1 m/s 14; BA m/s 17 Bacaan petikan; BA1 m/s 17 lawatan Muzium Samudera — baca berpasangan dan nilai bacaan rakan; BT Kem Bestari berbeza tajuk",
+      "theme_unit": "Kekeluargaan; U3: Kenangan Manis",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 (iii) — Membaca dengan sebutan yang betul dan intonasi yang sesuai petikan.",
+      "week": "05",
+      "status": "DRAFT_RPH_CONTENT",
+      "type": "Sesi utama",
+      "source_evidence": "Petikan berita kem untuk anak yatim; bacaan laras berita.",
+      "bt_review": "https://fliphtml5.com/xrkzd/qwsx/BUKU_TEKS_BM_THN_3_JILID_1/20/",
+      "ba_review": "Rujukan inventori RPT; semakan halaman BA asal belum disahkan dalam kelompok ini",
+      "duration_minutes": 60,
+      "objective": "Membaca sekurang-kurangnya satu perenggan berita dengan sebutan tepat, intonasi sesuai dan jeda jelas.",
+      "criteria": "Bacaan mencapai 3 daripada 4 aspek rubrik (sebutan, intonasi, jeda, kelancaran).",
+      "induction": {
+        "minutes": 5,
+        "activity": "Murid dengar contoh gaya pembaca berita oleh guru."
+      },
+      "steps": [
+        {
+          "minutes": 15,
+          "activity": "Guru modelkan pembacaan perenggan berita BT dan tandakan jeda."
+        },
+        {
+          "minutes": 20,
+          "activity": "Pasangan baca bergilir; rakan memberi maklum balas berdasarkan rubrik."
+        },
+        {
+          "minutes": 15,
+          "activity": "Murid menyampaikan satu perenggan sebagai pembaca berita secara individu."
+        }
+      ],
+      "closure": {
+        "minutes": 5,
+        "activity": "Murid rumus nilai membantu masyarakat."
+      },
+      "emk": "Semangat bermasyarakat",
+      "pak21": "Pembaca berita",
+      "bbm": "BT, kad jeda, rubrik",
+      "pbd": "Rubrik bacaan 4 aspek",
+      "pemulihan": "Latihan bacaan frasa berulang.",
+      "pengayaan": "Baca perenggan berikutnya dengan laras berita.",
+      "reflection": "___ / ___ murid mencapai kriteria kejayaan. Tindakan susulan: __________."
+    }
+  ]
+}
