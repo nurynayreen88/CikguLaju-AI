@@ -1,6 +1,6 @@
 {
   "status": "EDITORIAL_CONTENT_PASS_ORDINARY",
-  "basis": "Original Buku Teks SK Tahun 2 Jilid 1 and Jilid 2, reviewed title, SP, activity, criteria and corrected candidate overlays; DSKP wording in pinned print master; excludes PKJR, unresolved mappings, follow-up sessions and unverified melody. Legacy topics are not overwritten.",
+  "basis": "Original Buku Teks SK Tahun 2 Jilid 1 and Jilid 2, reviewed title, SP, activity, criteria and corrected candidate overlays; DSKP wording in pinned print master; excludes PKJR, unresolved mappings, follow-up sessions and unverified melody. Legacy topics are not overwritten.; Baki 37: semakan tajuk BT/BA dan SP DSKP, sesi susulan sebagai pengukuhan tambahan guru, pentaksiran/pengayaan bagi kemahiran terdahulu tanpa kod baharu.",
   "source_textbook_ids": [
     "1f6CJ87NbI7uNS_GKIh483-8DsiOr0Lr0",
     "1X8cbfZE5aF3ll2frei2IuzWo8FKJ0vGz"
@@ -14,6 +14,16 @@
       "page": "2–3",
       "sp": "1.1.1 (i)",
       "skill": "Mendengar dan Bertutur"
+    },
+    {
+      "pdp": 2,
+      "title": "Ceria Pagi",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": "2–3",
+      "sp": "1.1.1 (i)",
+      "skill": "Mendengar dan Bertutur",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
     },
     {
       "pdp": 3,
@@ -41,6 +51,16 @@
       "page": 6,
       "sp": "5.1.1 (i)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 7,
+      "title": "Kejutan untuk Ibu",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 1: Hari Minggu dengan Keluarga",
+      "page": 6,
+      "sp": "5.1.1 (i)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
     },
     {
       "pdp": 8,
@@ -79,6 +99,16 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 13,
+      "title": "Hamster Kesayangan Hani",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Cerita Keluarga",
+      "page": 11,
+      "sp": "5.1.1 (ii)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 14,
       "title": "Pertandingan Fotografi",
       "theme": "Kekeluargaan",
@@ -95,6 +125,16 @@
       "page": 13,
       "sp": "1.1.1 (iii)",
       "skill": "Mendengar dan Bertutur"
+    },
+    {
+      "pdp": 16,
+      "title": "Agihan Tugas Kami",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 14,
+      "sp": "2.1.2 (i), (ii)",
+      "skill": "Membaca",
+      "editorial_note": "Padanan tajuk, halaman, aktiviti dan SP BT-DSKP disemak."
     },
     {
       "pdp": 18,
@@ -133,6 +173,26 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 22,
+      "title": "Dr. Norini, Nenek Hana",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": 18,
+      "sp": "5.1.1 (i), (ii), (iii)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 23,
+      "title": "Penilaian Tema 1",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Keluarga Berhemah",
+      "page": "19–20",
+      "sp": "2.1.2 (i), (ii)",
+      "skill": "Pentaksiran / Pengukuhan",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian."
+    },
+    {
       "pdp": 24,
       "title": "Kenali Rakan",
       "theme": "Perpaduan",
@@ -149,6 +209,16 @@
       "page": 23,
       "sp": "2.1.2 (iii), (iv)",
       "skill": "Membaca"
+    },
+    {
+      "pdp": 26,
+      "title": "Bantu – membantu",
+      "theme": "Perpaduan",
+      "unit": "Unit 4: Sahabat Karib",
+      "page": 24,
+      "sp": "3.2.1 (i), (ii)",
+      "skill": "Menulis",
+      "editorial_note": "Padanan tajuk, halaman, aktiviti dan SP BT-DSKP disemak."
     },
     {
       "pdp": 27,
@@ -214,6 +284,36 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 34,
+      "title": "Majlis Pengikat Kemesraan",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 28,
+      "sp": "2.2.1 (i)",
+      "skill": "Membaca",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 35,
+      "title": "Orang Berbudi, Kita Berbahasa",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 29,
+      "sp": "3.2.1 (iii)",
+      "skill": "Menulis",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 36,
+      "title": "Seia Sekata",
+      "theme": "Perpaduan",
+      "unit": "Unit 5: Hidup Berjiran",
+      "page": 30,
+      "sp": "4.2.1 (i)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 37,
       "title": "Saling Melengkapi",
       "theme": "Perpaduan",
@@ -268,6 +368,26 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 43,
+      "title": "Berkat Kerjasama",
+      "theme": "Perpaduan",
+      "unit": "Unit 6: Sepakat Membawa Berkat",
+      "page": 36,
+      "sp": "3.2.1 (iv)",
+      "skill": "Menulis",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 44,
+      "title": "Kamar Ilmu",
+      "theme": "Perpaduan",
+      "unit": "Unit 6: Sepakat Membawa Berkat",
+      "page": 37,
+      "sp": "5.1.3 (ii)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 45,
       "title": "Berbakti kepada Jiran",
       "theme": "Perpaduan",
@@ -275,6 +395,16 @@
       "page": 39,
       "sp": "5.1.2 (i), (ii)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 47,
+      "title": "Penilaian Tema 2 — Indahkan Taman",
+      "theme": "Perpaduan",
+      "unit": "Unit 6: Sepakat Membawa Berkat",
+      "page": 41,
+      "sp": "3.2.1 (iv)",
+      "skill": "Pentaksiran / Pengukuhan",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian."
     },
     {
       "pdp": 48,
@@ -358,6 +488,36 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 58,
+      "title": "Menu Seimbang",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit": "Unit 8: Jadikan Amalan",
+      "page": "50",
+      "sp": "2.2.1 (iv)",
+      "skill": "Membaca",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 59,
+      "title": "Minumlah Air untuk Cergas dan Cerdas",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit": "Unit 8: Jadikan Amalan",
+      "page": "51",
+      "sp": "3.2.2 (ii)",
+      "skill": "Menulis",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 60,
+      "title": "Jagalah Kesihatan Diri",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit": "Unit 8: Jadikan Amalan",
+      "page": "52",
+      "sp": "4.2.1 (iii)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 61,
       "title": "Cantik dan Sihat",
       "theme": "Kebersihan dan Kesihatan",
@@ -403,6 +563,16 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 66,
+      "title": "Berkemas sambil Bersenam",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit": "Unit 9: Aktifkan Diri",
+      "page": "58",
+      "sp": "5.1.4 (ii)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 67,
       "title": "Menjaga Kebersihan Almari Baju",
       "theme": "Kebersihan dan Kesihatan",
@@ -412,6 +582,16 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 68,
+      "title": "Menjaga Kebersihan Almari Baju",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit": "Unit 9: Aktifkan Diri",
+      "page": "59",
+      "sp": "5.1.4 (iii)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 69,
       "title": "Mari Ikut Arahan",
       "theme": "Kebersihan dan Kesihatan",
@@ -419,6 +599,16 @@
       "page": "60",
       "sp": "5.1.4 (ii), (iii)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 71,
+      "title": "Permainan Gaya Hidup Sihat",
+      "theme": "Kebersihan dan Kesihatan",
+      "unit": "Unit 9: Aktifkan Diri",
+      "page": "62",
+      "sp": "2.1.2 (ii)",
+      "skill": "Pengayaan – Bacaan dan respons",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian."
     },
     {
       "pdp": 72,
@@ -439,6 +629,16 @@
       "skill": "Membaca"
     },
     {
+      "pdp": 75,
+      "title": "Indahnya Budaya Sabah",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "page": "67",
+      "sp": "4.2.2 (i)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Guru membimbing nyanyian menggunakan irama yang dicetak; tiada tuntutan audio tersedia."
+    },
+    {
       "pdp": 76,
       "title": "Baju Kurung Kedah",
       "theme": "Kebudayaan Kita",
@@ -446,6 +646,36 @@
       "page": "68",
       "sp": "5.1.4 (iv)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 77,
+      "title": "Menariknya Tarian Dabus",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "page": "63–64",
+      "sp": "1.2.1",
+      "skill": "Mendengar dan Bertutur",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 78,
+      "title": "Nasi Ambeng",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "page": "65",
+      "sp": "2.2.1 (vi)",
+      "skill": "Membaca",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 80,
+      "title": "Indahnya Budaya Sabah",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 10: Uniknya Budaya Kita",
+      "page": "67",
+      "sp": "4.2.2 (i)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
     },
     {
       "pdp": 81,
@@ -493,6 +723,26 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 86,
+      "title": "Berbudi Bahasa Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 12: Amalan Baik",
+      "page": "75",
+      "sp": "1.1.1 (i), (ii), (iii)",
+      "skill": "Mendengar dan Bertutur",
+      "editorial_note": "Padanan tajuk, halaman, aktiviti dan SP BT-DSKP disemak."
+    },
+    {
+      "pdp": 87,
+      "title": "Asal Usul Nama Baling, Kedah",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 12: Amalan Baik",
+      "page": "76",
+      "sp": "2.3.1 (ii)",
+      "skill": "Membaca",
+      "editorial_note": "Padanan tajuk, halaman, aktiviti dan SP BT-DSKP disemak."
+    },
+    {
       "pdp": 89,
       "title": "Sehari di Muzium Kaca (i-Box Glass Museum)",
       "theme": "Kebudayaan Kita",
@@ -509,6 +759,36 @@
       "page": "79",
       "sp": "5.1.4 (v), (vi)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 91,
+      "title": "Berbudi Bahasa Budaya Kita",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 12: Amalan Baik",
+      "page": "75",
+      "sp": "1.1.1 (i), (ii), (iii)",
+      "skill": "Mendengar dan Bertutur",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 92,
+      "title": "Asal Usul Nama Baling, Kedah",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 12: Amalan Baik",
+      "page": "76",
+      "sp": "2.3.1 (ii)",
+      "skill": "Membaca",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
+      "pdp": 94,
+      "title": "Penilaian Tema 4",
+      "theme": "Kebudayaan Kita",
+      "unit": "Unit 12: Amalan Baik",
+      "page": "81",
+      "sp": "1.2.1",
+      "skill": "Pentaksiran tema – Bertutur dan Membaca",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian."
     },
     {
       "pdp": 95,
@@ -536,6 +816,17 @@
       "page": "4–5",
       "sp": "3.3.1 (i)",
       "skill": "Menulis"
+    },
+    {
+      "pdp": 98,
+      "title": "Kampung Pering",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 13: Bersikap Mulia",
+      "page": null,
+      "sp": "3.3.1 (i)",
+      "skill": "Menulis",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian.",
+      "activitybook_ref": "BA2 m/s 4–5, Aktiviti 3"
     },
     {
       "pdp": 99,
@@ -572,6 +863,16 @@
       "page": "9",
       "sp": "3.3.2 (i)",
       "skill": "Menulis"
+    },
+    {
+      "pdp": 103,
+      "title": "Setianya Tentera Negaraku",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 14: Hidup Berbakti",
+      "page": "10",
+      "sp": "4.2.2 (ii)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Guru membimbing nyanyian menggunakan irama yang dicetak; tiada tuntutan audio tersedia."
     },
     {
       "pdp": 104,
@@ -626,6 +927,26 @@
       "page": "17",
       "sp": "5.2.1 (iv)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 111,
+      "title": "Malam Kemerdekaan",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "page": "18",
+      "sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Padanan tajuk, halaman, aktiviti dan SP BT-DSKP disemak."
+    },
+    {
+      "pdp": 113,
+      "title": "Malam Kemerdekaan",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Oh, Malaysiaku!",
+      "page": "18",
+      "sp": "5.2.1 (i), (ii), (iii), (iv)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
     },
     {
       "pdp": 114,
@@ -743,6 +1064,26 @@
       "page": "38",
       "sp": "5.3.1 (iii)",
       "skill": "Tatabahasa"
+    },
+    {
+      "pdp": 130,
+      "title": "Pokok dalam Kehidupan / Pengayaan",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit": "Unit 18: Mesrai Alam",
+      "page": "39",
+      "sp": "3.3.2 (iii)",
+      "skill": "Pengayaan – Menulis dan Tatabahasa",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian."
+    },
+    {
+      "pdp": 131,
+      "title": "Budaya Sekolah Elis / Pengukuhan",
+      "theme": "Alam Sekitar dan Teknologi Hijau",
+      "unit": "Unit 18: Mesrai Alam",
+      "page": "41",
+      "sp": "2.2.1 (ii), (iii)",
+      "skill": "Pengukuhan – Kefahaman bacaan",
+      "editorial_note": "Pemetaan atau pembetulan berdasarkan sumber; tiada SP baharu bagi pengukuhan/penilaian."
     },
     {
       "pdp": 132,
@@ -880,6 +1221,16 @@
       "skill": "Tatabahasa"
     },
     {
+      "pdp": 149,
+      "title": "Pengayaan",
+      "theme": "Pertanian dan Penternakan",
+      "unit": "Unit 21: Rajin dan Usaha Tangga Kejayaan",
+      "page": "62",
+      "sp": "5.3.2 (ii), (iii)",
+      "skill": "Tatabahasa",
+      "editorial_note": "Pengukuhan bernombor berasingan menurut draf RPT; aktiviti tambahan guru, bukan tugasan BT/BA baharu."
+    },
+    {
       "pdp": 150,
       "title": "Cerita Dino",
       "theme": "Integriti",
@@ -905,6 +1256,16 @@
       "page": "66",
       "sp": "3.2.3",
       "skill": "Menulis"
+    },
+    {
+      "pdp": 153,
+      "title": "Pesan Ibu Ayah",
+      "theme": "Integriti",
+      "unit": "Unit 22: Anak yang Baik",
+      "page": "67",
+      "sp": "4.3.3 (i)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Guru membimbing nyanyian menggunakan irama yang dicetak; tiada tuntutan audio tersedia."
     },
     {
       "pdp": 154,
@@ -941,6 +1302,16 @@
       "page": "71",
       "sp": "3.3.2 (iii)",
       "skill": "Menulis"
+    },
+    {
+      "pdp": 158,
+      "title": "Amal Sikap Terpuji",
+      "theme": "Integriti",
+      "unit": "Unit 23: Amalan Baik di Sekolah",
+      "page": "72",
+      "sp": "4.3.3 (ii)",
+      "skill": "Seni Bahasa",
+      "editorial_note": "Guru membimbing nyanyian menggunakan irama yang dicetak; tiada tuntutan audio tersedia."
     },
     {
       "pdp": 159,
