@@ -164,3 +164,7 @@ Semakan berdasarkan `web/school_days_2027.py` daripada produksi `7a8c8c1f57da`, 
 - DALAM SEMAKAN: simpan draf setiap slot dan semua slot dipilih dalam minggu melalui Word biasa yang diterima daripada penjana sedia ada. Akses disemak oleh endpoint e-RPH berbayar. Rekod sedia ada bertindih dilangkau; tiada operasi kemas kini automatik, dan kekangan unik DB kekal.
 - Refleksi draf kosong sehingga guru mengisi pencapaian sebenar; pembantu refleksi mengikut objektif/kriteria menggunakan angka yang diberi guru. Ujian simulasi JavaScript dan regresi e-RPH diperlukan; jangan anggap muat turun/penyimpanan akaun produksi disahkan tanpa ujian sebenar.
 - Tiada perubahan kuota, rekod bahan, katalog, RPT, PBD atau struktur DB.
+
+## 6 Disember 2026 — Pembantu penghantaran e-RPH
+- Pilihan Classroom, Drive DELIMa, e-RPH KPM/Google Sheets, CIDS melalui Classroom dan portal sekolah lain untuk rekod tersimpan harian/mingguan sahaja. Guna eksport Word/PDF sedia ada atau salin medan mengikut templat sekolah. Tiada OAuth, akses akaun Google, akses pentadbir, pautan awam atau penghantaran automatik. Semak draf sebelum eksport; pindaan belum disimpan tidak dieksport melalui pembantu.
+- DALAM SEMAKAN: ujian JavaScript pilihan platform, pautan rasmi, rekod/medan, salinan teks dan guard eksport. Penghantaran akhir tetap dibuat oleh guru mengikut arahan sekolah.

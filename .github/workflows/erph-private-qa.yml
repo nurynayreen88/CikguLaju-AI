@@ -7,6 +7,7 @@ on:
       - 'web/erph_export.py'
       - 'web_v1_static_preview/erph_records.html'
       - 'tests/test_erph_records_web.py'
+      - 'tests/test_erph_submission_20261206.cjs'
       - 'sql/erph_teacher_records_staging.sql'
       - 'tools/run_web_production.py'
       - '.github/workflows/erph-private-qa.yml'
@@ -21,3 +22,9 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m py_compile web/erph_records_web.py web/erph_word_import.py web/erph_export.py
       - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_erph_records_web.py' -v
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tests/test_erph_submission_20261206.cjs
+      - run: node tests/test_erph_rph_pantas_20261205.cjs
