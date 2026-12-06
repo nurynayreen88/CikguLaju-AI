@@ -1,0 +1,24 @@
+name: Transisi Tahun 1 private downloads
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/transisi_t1_2027_bundle.py'
+      - 'config/transisi_t1_2027_release.json'
+      - 'web/special_activities_web.py'
+      - 'web_v1_static_preview/special-activities.js'
+      - 'tests/test_transisi_t1_2027_bundle.py'
+      - '.github/workflows/transisi-t1-2027-web.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install flask==3.1.3
+      - run: python -m unittest discover -s tests -p test_transisi_t1_2027_bundle.py -v
+      - run: node --check web_v1_static_preview/special-activities.js

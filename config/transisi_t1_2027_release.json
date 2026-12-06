@@ -1,0 +1,61 @@
+{
+  "archive_size": 7896239,
+  "archive_sha256": "a6cca2622500d8ee73501452db6c94f604deb3eb86cfdf10a8595a6d29f13ccb",
+  "items": [
+    {
+      "key": "transisi/sr/1/program-transisi/2027/latihan/word",
+      "member": "CikguLaju_Modul_Latihan_Transisi_T1_2027.docx",
+      "size": 2860365,
+      "sha256": "e78d0d515a32d73a6a1db644b78e4d8f91aa425f45d29fdb9b197efe27839799",
+      "approved": true,
+      "release_id": "transisi-t1-2027-20261206",
+      "expected_active_sha256": null
+    },
+    {
+      "key": "transisi/sr/1/program-transisi/2027/latihan/pdf",
+      "member": "CikguLaju_Modul_Latihan_Transisi_T1_2027.pdf",
+      "size": 2495799,
+      "sha256": "e79463a3265472b7d9f0edcac883fc5c0f1158dae4036e45933609d1c5c96a81",
+      "approved": true,
+      "release_id": "transisi-t1-2027-20261206",
+      "expected_active_sha256": null
+    },
+    {
+      "key": "transisi/sr/1/program-transisi/2027/rph/word",
+      "member": "CikguLaju_100_RPH_Transisi_T1_2027.docx",
+      "size": 267777,
+      "sha256": "c33a6a37d4c1a18615499283ca0379b191e1a50ac37f15c5b6cf08cb3c025592",
+      "approved": true,
+      "release_id": "transisi-t1-2027-20261206",
+      "expected_active_sha256": null
+    },
+    {
+      "key": "transisi/sr/1/program-transisi/2027/rph/pdf",
+      "member": "CikguLaju_100_RPH_Transisi_T1_2027.pdf",
+      "size": 1699287,
+      "sha256": "e96518c6501890a665fac8db0d299e06859e7b0060dbc4e9ee52dc1efc77376f",
+      "approved": true,
+      "release_id": "transisi-t1-2027-20261206",
+      "expected_active_sha256": null
+    },
+    {
+      "key": "transisi/sr/1/program-transisi/2027/jawapan/word",
+      "member": "CikguLaju_Panduan_Jawapan_Transisi_T1_2027.docx",
+      "size": 233861,
+      "sha256": "9a1034393b3fb9beec234c7adc42edafe4caa611857917708f471ed69425f695",
+      "approved": true,
+      "release_id": "transisi-t1-2027-20261206",
+      "expected_active_sha256": null
+    },
+    {
+      "key": "transisi/sr/1/program-transisi/2027/jawapan/pdf",
+      "member": "CikguLaju_Panduan_Jawapan_Transisi_T1_2027.pdf",
+      "size": 338154,
+      "sha256": "2e05b281cbf86881dd107fa68c5e393c748540d8bb1e6f424307baeb7b0b8ab0",
+      "approved": true,
+      "release_id": "transisi-t1-2027-20261206",
+      "expected_active_sha256": null
+    }
+  ],
+  "drive_file_id": "19Ngs9b3IgHftvhn2edLuOBElUuIQpdIP"
+}

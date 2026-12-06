@@ -194,6 +194,41 @@
   materials.hidden=false;downloadable=true;
   note.textContent="RPH Aktiviti Khas ialah DRAF tanpa SK/SP rasmi. Muat turun menggunakan akses Rakan Pembangun/langganan atau baki 10 janaan yang sama seperti Telegram.";
  }
+ const bundle = document.createElement("section");
+ bundle.hidden = true;
+ status.after(bundle);
+ let bundleRequest = 0;
+
+ async function refreshBundle(){
+  const version = ++bundleRequest;
+  bundle.hidden = true;
+  bundle.replaceChildren();
+  if(kind.value !== "TRANSISI_TAHUN_1" || year.value !== "1") return;
+  const url = "/api/web/aktiviti-khas/transisi-2027";
+  try {
+   const inventory = await apiGet(url);
+   if(version !== bundleRequest || !inventory.available) return;
+   const heading = document.createElement("h3");
+   heading.textContent = "Modul Transisi Tahun 1";
+   bundle.append(heading);
+   const resources = [["latihan","120 lembaran latihan"],["rph","100 RPH transisi"],["jawapan","Panduan jawapan"]];
+   for(const [key,label] of resources){
+    const row = document.createElement("p");
+    row.append(label + "  ");
+    for(const [format,name] of [["pdf","PDF"],["word","Word"]]){
+     const link = document.createElement("a");
+     link.href = url + "/" + key + "/" + format;
+     link.textContent = name;
+     link.setAttribute("aria-label",label + " " + name);
+     row.append(link,"  ");
+    }
+    bundle.append(row);
+   }
+   bundle.hidden = false;
+  } catch { bundle.hidden = true; }
+ }
+ year.addEventListener("change", refreshBundle);
+ kind.addEventListener("change", refreshBundle);
  kind.addEventListener("change",()=>{resetBelow("kind");});
  year.addEventListener("change",()=>{
   resetBelow("year");
@@ -220,3 +255,4 @@
  document.querySelector('[data-web-view="special"]')?.addEventListener("click",populateClassHints);
  resetBelow("kind");
 })();
+
