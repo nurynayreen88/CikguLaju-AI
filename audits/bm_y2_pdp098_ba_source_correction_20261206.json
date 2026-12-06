@@ -1,0 +1,65 @@
+{
+  "status": "DRAFT_SOURCE_CORRECTION_NOT_RELEASE",
+  "date": "2026-12-06",
+  "pdp": 98,
+  "source": {
+    "book": "Buku Aktiviti Bahasa Melayu SK Tahun 2 Jilid 2",
+    "isbn": "978-983-49-1585-8",
+    "pages": [
+      4,
+      5
+    ],
+    "activity": 3,
+    "source_title": "Kampung Pering",
+    "source_sp": "3.3.1 (i)",
+    "reference_bt": "BT2 m/s 4–5 (Nota Guru BA; PdP 098 ialah latihan BA, bukan tajuk BT berasingan)",
+    "urls": [
+      "https://www.scribd.com/document/857802085/BAHASA-MELAYU-T2-SK-BA-JLD-2",
+      "https://anyflip.com/slrpb/zjxt/basic"
+    ]
+  },
+  "original": {
+    "title": "Kampung Pering",
+    "sp": "5.2.1 (i)",
+    "rpt_ref": "BA sahaja dalam RPT sumber (tiada BT khusus); BA m/s 4-5"
+  },
+  "decision": "BA asal ditemui dan mengesahkan tajuk serta halaman RPT, namun nota guru menetapkan penulisan separa terkawal, bukan kata dasar. Kekalkan ID/tajuk dan susunan 164; betulkan calon RPH, tidak mengubah RPT sumber berpin. PdP097 dan 098 dua bahan berlainan dalam SP sama; jangan menggantikan slot tatabahasa PdP099.",
+  "record": {
+    "pdp": 98,
+    "skill": "Menulis",
+    "sk": "3.3 Menghasilkan penulisan",
+    "sp": "3.3.1 (i) — Menghasilkan penulisan naratif dan bukan naratif secara; separa terkawal.",
+    "page": null,
+    "ba_reference": "BA2 m/s 4–5, Aktiviti 3; rujukan BT2 m/s 4–5 pada Nota Guru.",
+    "criteria": "Melengkapkan sekurang-kurangnya enam ruang karangan berpandukan maklumat dengan tepat dan menulis semula satu perenggan secara separa terkawal.",
+    "activities": [
+      {
+        "title": "Teliti maklumat kampung",
+        "steps": [
+          "Guru membimbing murid meneliti maklumat dan gambar pada BA2 m/s 4.",
+          "Murid mengelaskan maklumat penduduk, amalan masyarakat dan kejayaan kampung.",
+          "Murid menerangkan dua maklumat kepada pasangan sebelum menulis."
+        ]
+      },
+      {
+        "title": "Lengkapkan karangan berpandu",
+        "steps": [
+          "Guru memodelkan satu cara memadankan maklumat dengan ruang karangan pada BA2 m/s 5.",
+          "Murid memilih maklumat yang sesuai dan mengisi sekurang-kurangnya enam ruang.",
+          "Murid menulis semula satu perenggan lengkap dengan susunan ayat yang jelas."
+        ]
+      },
+      {
+        "title": "Semak hasil penulisan",
+        "steps": [
+          "Murid membaca perenggan yang telah dilengkapkan kepada pasangan.",
+          "Pasangan menyemak ketepatan enam isian berdasarkan maklumat sumber.",
+          "Guru menilai enam isian, kelengkapan perenggan dan tanda baca serta membimbing pembetulan."
+        ]
+      }
+    ],
+    "remedial": "Bimbing murid memadankan tiga maklumat dengan ruang pilihan sebelum menambah isian.",
+    "extension": "Murid membina satu ayat tambahan tentang semangat kerjasama berdasarkan maklumat bahan.",
+    "release_hold": "Sumber BA ditemui dan SK/SP dicadangkan untuk pembetulan. Semakan dan kelulusan akademik masih diperlukan."
+  }
+}
