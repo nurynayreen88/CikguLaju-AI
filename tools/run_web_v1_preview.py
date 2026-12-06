@@ -368,14 +368,15 @@ def options():
                         if kind == "bm-units":
                             return jsonify(source.list_bm_units(
                                 year, request.args.get("theme", "")))
+                        from web import bm_y2_ordinary_release_20261206 as bm_release
+                        theme, unit, topic = (request.args.get(key, "") for key in ("theme", "unit", "topic"))
                         if kind == "bm-topics":
-                            return jsonify(source.list_bm_topics(
-                                year, request.args.get("theme", ""),
-                                request.args.get("unit", "")))
-                        return jsonify(source.list_bm_pdps(
-                            year, request.args.get("theme", ""),
-                            request.args.get("unit", ""),
-                            request.args.get("topic", "")))
+                            return jsonify(bm_release.add_topics(year, theme, unit,
+                                source.list_bm_topics(year, theme, unit)))
+                        released = bm_release.new_pdps(source, year, theme, unit, topic)
+                        if released is not None:
+                            return jsonify(released)
+                        return jsonify(source.list_bm_pdps(year, theme, unit, topic))
                     # BM cannot fall back to synthetic language skill domains.
                     if subject == "BM" and kind in ("units", "pdp"):
                         return jsonify({"error": "Use BM Tema / Unit / Tajuk",
