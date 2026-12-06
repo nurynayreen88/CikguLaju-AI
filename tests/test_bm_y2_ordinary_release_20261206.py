@@ -23,11 +23,12 @@ class ReleaseTests(unittest.TestCase):
         native = Native(["Bersih dan Kemas", "Basuh Sebelum Makan"])
         rows = release.topics(native,2,release.THEME,release.UNIT)
         self.assertEqual(rows[:2],native.topics)
-        self.assertEqual(len(rows),5)
+        self.assertEqual(len(rows),7)
         self.assertIsNone(release.new_pdps(native,2,release.THEME,release.UNIT,"Basuh Sebelum Makan"))
         self.assertEqual(release.resolve(2,release.UNIT,"bm2rph-052",native),52)
-        with self.assertRaises(ValueError):
-            release.resolve(2,release.UNIT,"bm2rph-050",native)
+        self.assertEqual(release.resolve(2,release.UNIT,"bm2rph-050",native),50)
+        premium=release.new_pdps(native,2,release.THEME,release.UNIT,release.TOPIC_PREFIX+"Basuh Sebelum Makan")
+        self.assertEqual([r["pdp_no"] for r in premium],[50])
         self.assertEqual(release.add_themes(native,3),native.themes)
         with patch.dict(os.environ,{release.FLAG:"0"}):
             self.assertEqual(release.topics(native,2,release.THEME,release.UNIT),native.topics)
@@ -45,7 +46,9 @@ class ReleaseTests(unittest.TestCase):
                         self.assertNotIn(n,seen)
                         seen.add(n)
         self.assertEqual(seen,set(release.APPROVED))
-        self.assertEqual(len(seen),110)
+        self.assertEqual(len(seen),147)
+        self.assertEqual(set(range(1,165))-seen,release.HELD)
+        self.assertEqual(len(release.HELD),17)
         for n in range(1,165):
             if n not in seen:
                 with self.assertRaises(ValueError):
@@ -67,7 +70,7 @@ class ReleaseTests(unittest.TestCase):
                     path.write_bytes(raw)
                     sample[path]=item["title"]
             subprocess.run(["libreoffice","-env:UserInstallation=file://"+tmp+"/profile","--headless",
-                            "--convert-to","pdf","--outdir",tmp,*map(str,sample)],check=True,timeout=360,capture_output=True)
+                            "--convert-to","pdf","--outdir",tmp,*map(str,sample)],check=True,timeout=480,capture_output=True)
             for path,title in sample.items():
                 with self.subTest(pdf=path.name),fitz.open(path.with_suffix(".pdf")) as pdf:
                     self.assertEqual(len(pdf),1)
