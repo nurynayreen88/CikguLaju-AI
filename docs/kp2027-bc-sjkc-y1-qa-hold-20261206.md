@@ -25,3 +25,9 @@ SHA256: 808f1be7bc1a95cc9c3e4323bf642516acb059eb1fa7aef0bec63144a0509fcf
 - [ ] Isolated staging integration and authenticated teacher export test.
 - [ ] Explicit release readiness.
 No production registration, feature flag, route or LIVE change.
+
+## Annual proposal update
+216 proposed sessions: 96 first half, 120 second half, plus 12 reserve slots. 87 core, 87 specific reinforcement, 39 second-half applications, 3 consolidation. Unit order, 21 units and 19 SP preserved. 4.3.1 starts in second half.
+216 DOCX and 216 Word-derived single-page A4 PDFs validated locally; common draft RPT 33 pages, all 216 titles and objectives checked and no blank page. Visual samples inspected. Actual school timetable and academic approval pending.
+[Annual proposed ZIP](https://drive.google.com/file/d/1cwEa0WItOFTFLpkoSYQWwtruTiEPDpEy/view), SHA256 dc34c6a1eb3659951d7811d4953190d45ad2157d29d6aa509a7de0f342aa9b60.
+Build: `python tools/annual_bc.py --output annual_draft && python tools/render_annual_bc.py`. Draft-only CI configured; not LIVE.
