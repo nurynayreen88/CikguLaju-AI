@@ -1,0 +1,1808 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "records": [
+    {
+      "number": 34,
+      "id": "KP2027-ALAM-SJKC-T1-034",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Selamat atau tidak selamat",
+      "standards": [
+        {
+          "code": "3.1.1",
+          "text": "Menyatakan situasi selamat dan situasi tidak selamat di persekitaran murid."
+        }
+      ],
+      "textbook_pages": "38, 39",
+      "dk_print_page": 34,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 4 situasi selamat atau tidak selamat dengan tepat.",
+      "success_criteria": "Murid dapat menyatakan 4 situasi selamat atau tidak selamat dengan tepat.",
+      "induction": "Guru tayangkan dua gambar situasi bertentangan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang perbezaan risiko dan keselamatan berdasarkan gambar halaman 38–39."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan mengelaskan kad gambar kepada dua kumpulan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan status 4 situasi secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan dua gambar yang jelas.",
+      "enrichment": "Berikan sebab bagi dua situasi.",
+      "bbm": "Kad situasi, buku teks",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan status 4 situasi secara individu.",
+      "calendar": {
+        "start_a": "2027-05-02",
+        "end_a": "2027-05-06",
+        "start_b": "2027-05-03",
+        "end_b": "2027-05-07"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 35,
+      "id": "KP2027-ALAM-SJKC-T1-035",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Keselamatan di pelbagai tempat",
+      "standards": [
+        {
+          "code": "3.1.2",
+          "text": "Mengenal pasti situasi selamat dan tidak selamat yang boleh berlaku di pelbagai tempat."
+        }
+      ],
+      "textbook_pages": "38, 39, 52",
+      "dk_print_page": 34,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 6 situasi selamat atau berbahaya di rumah, sekolah dan luar rumah.",
+      "success_criteria": "Murid dapat mengenal pasti 6 situasi selamat atau berbahaya di rumah, sekolah dan luar rumah.",
+      "induction": "Lihat tiga gambar lokasi harian.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang contoh situasi selamat dan bahaya di setiap lokasi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan susun enam kad gambar pada peta tiga lokasi."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid tentukan status enam situasi."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing satu lokasi pada satu masa.",
+      "enrichment": "Cadangkan satu langkah mengurangkan risiko.",
+      "bbm": "Peta lokasi, kad situasi",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid tentukan status enam situasi.",
+      "calendar": {
+        "start_a": "2027-05-02",
+        "end_a": "2027-05-06",
+        "start_b": "2027-05-03",
+        "end_b": "2027-05-07"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 36,
+      "id": "KP2027-ALAM-SJKC-T1-036",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Maklumat peribadi",
+      "standards": [
+        {
+          "code": "3.1.3",
+          "text": "Mengenal pasti maklumat diri yang tidak boleh didedahkan kepada orang yang tidak dikenali."
+        }
+      ],
+      "textbook_pages": "40, 41",
+      "dk_print_page": 35,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 3 maklumat peribadi yang tidak patut dikongsi dengan orang asing.",
+      "success_criteria": "Murid dapat mengenal pasti 3 maklumat peribadi yang tidak patut dikongsi dengan orang asing.",
+      "induction": "Guru tunjuk kad maklumat rekaan, bukan maklumat murid.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang risiko berkongsi alamat, nombor telefon dan kata laluan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid mengasingkan kad data rekaan kepada boleh dikongsi atau perlu dirahsiakan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengenal pasti 3 maklumat yang mesti dirahsiakan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua kad kontras.",
+      "enrichment": "Terangkan tindakan jika orang asing meminta kata laluan.",
+      "bbm": "Kad data rekaan, gambar halaman 40–41",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengenal pasti 3 maklumat yang mesti dirahsiakan.",
+      "calendar": {
+        "start_a": "2027-05-02",
+        "end_a": "2027-05-06",
+        "start_b": "2027-06-07",
+        "end_b": "2027-06-11"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 37,
+      "id": "KP2027-ALAM-SJKC-T1-037",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Jenis sentuhan dan batas tubuh",
+      "standards": [
+        {
+          "code": "3.1.4",
+          "text": "Menyatakan sentuhan tidak selamat dan sentuhan tidak selesa."
+        }
+      ],
+      "textbook_pages": "42, 43",
+      "dk_print_page": 35,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan perbezaan sentuhan tidak selamat dan tidak selesa dengan 2 contoh rekaan.",
+      "success_criteria": "Murid dapat menyatakan perbezaan sentuhan tidak selamat dan tidak selesa dengan 2 contoh rekaan.",
+      "induction": "Guru tunjuk ilustrasi batas tubuh secara sesuai umur.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Terangkan bahawa sentuhan berbahaya memudaratkan dan sentuhan tidak disenangi juga boleh ditolak."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid memilih kad contoh rekaan tanpa lakonan atau sentuhan sebenar."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid memberi 2 contoh dan menyatakan hak menolak."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing dengan ilustrasi dan ayat pilihan.",
+      "enrichment": "Jelaskan bahawa meminta bantuan bukan salah murid.",
+      "bbm": "Kad ilustrasi, carta batas tubuh",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid memberi 2 contoh dan menyatakan hak menolak.",
+      "calendar": {
+        "start_a": "2027-06-06",
+        "end_a": "2027-06-10",
+        "start_b": "2027-06-07",
+        "end_b": "2027-06-11"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 38,
+      "id": "KP2027-ALAM-SJKC-T1-038",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Situasi sentuhan tidak selamat",
+      "standards": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan situasi sentuhan tidak selamat dan sentuhan tidak selesa."
+        }
+      ],
+      "textbook_pages": "42, 43",
+      "dk_print_page": 35,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan 4 situasi rekaan sebagai sentuhan tidak selamat atau tidak selesa.",
+      "success_criteria": "Murid dapat mengelaskan 4 situasi rekaan sebagai sentuhan tidak selamat atau tidak selesa.",
+      "induction": "Imbas semula maksud kedua-dua jenis sentuhan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru membincangkan situasi halaman 42–43 menggunakan gambar sahaja dan bahasa sesuai umur."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid mengelaskan kad ilustrasi; tiada perkongsian pengalaman peribadi diwajibkan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menunjukkan kategori tepat bagi 4 situasi."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bantu dengan dua situasi mudah.",
+      "enrichment": "Cadangkan respons melindungi diri tanpa menyalahkan mangsa.",
+      "bbm": "Ilustrasi buku, kad kategori",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menunjukkan kategori tepat bagi 4 situasi.",
+      "calendar": {
+        "start_a": "2027-06-06",
+        "end_a": "2027-06-10",
+        "start_b": "2027-06-14",
+        "end_b": "2027-06-18"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 39,
+      "id": "KP2027-ALAM-SJKC-T1-039",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Kenali isyarat tidak selesa",
+      "standards": [
+        {
+          "code": "3.1.5",
+          "text": "Menyatakan situasi sentuhan tidak selamat dan sentuhan tidak selesa."
+        }
+      ],
+      "textbook_pages": "42, 43",
+      "dk_print_page": 35,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 3 situasi rekaan yang memerlukan murid menetapkan batas atau mendapatkan bantuan.",
+      "success_criteria": "Murid dapat menyatakan 3 situasi rekaan yang memerlukan murid menetapkan batas atau mendapatkan bantuan.",
+      "induction": "Guru tunjuk gambar watak yang berasa tidak selesa.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang tanda perasaan tidak selesa dan hak murid untuk berkata tidak."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid pilih kad situasi dan nyatakan tindakan; gunakan boneka atau ilustrasi sahaja."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menjelaskan tiga situasi yang perlu bantuan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna rangka ayat dan gambar.",
+      "enrichment": "Nyatakan dua orang dewasa dipercayai secara umum.",
+      "bbm": "Boneka, kad situasi rekaan",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menjelaskan tiga situasi yang perlu bantuan.",
+      "calendar": {
+        "start_a": "2027-06-13",
+        "end_a": "2027-06-17",
+        "start_b": "2027-06-14",
+        "end_b": "2027-06-18"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 40,
+      "id": "KP2027-ALAM-SJKC-T1-040",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Berani berkata tidak",
+      "standards": [
+        {
+          "code": "3.1.6",
+          "text": "Menunjuk cara kemahiran berkata TIDAK kepada sentuhan tidak selamat dan sentuhan tidak selesa."
+        }
+      ],
+      "textbook_pages": "44, 45, 46, 47",
+      "dk_print_page": 36,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menunjukkan tiga tindakan berkata TIDAK, menjauh dan melapor dalam simulasi tanpa sentuhan.",
+      "success_criteria": "Murid dapat menunjukkan tiga tindakan berkata TIDAK, menjauh dan melapor dalam simulasi tanpa sentuhan.",
+      "induction": "Guru memperagakan suara tegas dari jarak selamat.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru tunjuk urutan berkata TIDAK, menjauh ke tempat selamat dan lapor kepada orang dipercayai."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid berlatih melalui kad situasi rekaan, tanpa sentuhan atau paksaan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak tiga tindakan menggunakan senarai semak amali."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Latih satu langkah pada satu masa.",
+      "enrichment": "Pilih tindakan tambahan jika orang pertama tidak membantu.",
+      "bbm": "Kad situasi, ruang selamat",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak tiga tindakan menggunakan senarai semak amali.",
+      "calendar": {
+        "start_a": "2027-06-13",
+        "end_a": "2027-06-17",
+        "start_b": "2027-06-14",
+        "end_b": "2027-06-18"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 41,
+      "id": "KP2027-ALAM-SJKC-T1-041",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Tindakan apabila terancam",
+      "standards": [
+        {
+          "code": "3.1.7",
+          "text": "Menyatakan tindakan yang boleh diambil ketika menghadapi situasi tidak selamat."
+        }
+      ],
+      "textbook_pages": "46, 47, 52",
+      "dk_print_page": 36,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 3 tindakan selamat ketika menghadapi bahaya.",
+      "success_criteria": "Murid dapat menyatakan 3 tindakan selamat ketika menghadapi bahaya.",
+      "induction": "Guru tunjuk gambar seorang murid menghadapi bahaya.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang menjauh jika mampu, meminta pertolongan dan melaporkan kepada orang dipercayai."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memilih tindakan sesuai bagi situasi halaman 46–47 dan 52."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan tiga langkah yang boleh diambil."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan kad urutan bergambar.",
+      "enrichment": "Terangkan cara mendapatkan bantuan jika tiada guru berhampiran.",
+      "bbm": "Kad situasi, carta tindakan",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan tiga langkah yang boleh diambil.",
+      "calendar": {
+        "start_a": "2027-06-13",
+        "end_a": "2027-06-17",
+        "start_b": "2027-06-21",
+        "end_b": "2027-06-25"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 42,
+      "id": "KP2027-ALAM-SJKC-T1-042",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Lagu keselamatan",
+      "standards": [
+        {
+          "code": "3.1.8",
+          "text": "Menyanyikan lagu berkaitan keselamatan dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "45",
+      "dk_print_page": 36,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu keselamatan dengan sebutan, pic dan tempo sesuai.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu keselamatan dengan sebutan, pic dan tempo sesuai.",
+      "induction": "Guru perdengarkan lagu halaman 45.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih vokal, frasa dan pic dengan dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan menyanyi empat frasa sambil menjaga detik."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru nilai empat frasa secara individu atau kumpulan kecil."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang satu frasa pada tempo perlahan.",
+      "enrichment": "Pimpin kumpulan untuk satu rangkap.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru nilai empat frasa secara individu atau kumpulan kecil.",
+      "calendar": {
+        "start_a": "2027-06-20",
+        "end_a": "2027-06-24",
+        "start_b": "2027-06-21",
+        "end_b": "2027-06-25"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 43,
+      "id": "KP2027-ALAM-SJKC-T1-043",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Poster amaran bahaya",
+      "standards": [
+        {
+          "code": "3.1.9",
+          "text": "Menghasilkan karya berkaitan dengan situasi tidak selamat."
+        }
+      ],
+      "textbook_pages": "48",
+      "dk_print_page": 36,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 poster dengan gambar bahaya dan 2 pesanan keselamatan.",
+      "success_criteria": "Murid dapat menghasilkan 1 poster dengan gambar bahaya dan 2 pesanan keselamatan.",
+      "induction": "Guru tunjuk contoh poster halaman 48.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang simbol amaran dan pilih satu situasi bahaya."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menghasilkan poster menggunakan gambar dan dua pesanan tindakan selamat."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak gambar bahaya dan dua pesanan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan simbol dan rangka pesanan.",
+      "enrichment": "Bentangkan sebab memilih simbol amaran.",
+      "bbm": "Kertas, pensel warna, kad simbol",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak gambar bahaya dan dua pesanan tepat.",
+      "calendar": {
+        "start_a": "2027-06-20",
+        "end_a": "2027-06-24",
+        "start_b": "2027-06-21",
+        "end_b": "2027-06-25"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 44,
+      "id": "KP2027-ALAM-SJKC-T1-044",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Pasukan keselamatan",
+      "standards": [
+        {
+          "code": "3.1.10",
+          "text": "Mengenal pasti pasukan keselamatan dan tugas mereka."
+        }
+      ],
+      "textbook_pages": "49, 50",
+      "dk_print_page": 37,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memadankan polis, bomba dan tentera dengan tiga tugas yang betul.",
+      "success_criteria": "Murid dapat memadankan polis, bomba dan tentera dengan tiga tugas yang betul.",
+      "induction": "Guru tunjuk tiga gambar seragam pasukan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid mengenali tugas setiap pasukan melalui gambar halaman 49–50."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memadankan kad pasukan dengan kad tugas."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid melengkapkan tiga padanan individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna gambar besar dua pilihan.",
+      "enrichment": "Berikan contoh bila memerlukan bantuan polis atau bomba.",
+      "bbm": "Gambar pasukan, kad tugas",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid melengkapkan tiga padanan individu.",
+      "calendar": {
+        "start_a": "2027-06-20",
+        "end_a": "2027-06-24",
+        "start_b": "2027-06-28",
+        "end_b": "2027-07-02"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 45,
+      "id": "KP2027-ALAM-SJKC-T1-045",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Karya pasukan keselamatan",
+      "standards": [
+        {
+          "code": "3.1.11",
+          "text": "Menghasilkan karya berdasarkan gambar pasukan keselamatan."
+        }
+      ],
+      "textbook_pages": "51",
+      "dk_print_page": 37,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 1 poster dengan gambar 2 pasukan keselamatan dan label tugas tepat.",
+      "success_criteria": "Murid dapat menghasilkan 1 poster dengan gambar 2 pasukan keselamatan dan label tugas tepat.",
+      "induction": "Guru tunjuk poster contoh halaman 51.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid memilih gambar pasukan dan merancang susunan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid menghasilkan poster kertas atau digital dengan dua label tugas."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak dua gambar dan label tugas."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan gambar siap dan label pilihan.",
+      "enrichment": "Tambah pasukan ketiga dengan tugasnya.",
+      "bbm": "Gambar pasukan, kertas, gam",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak dua gambar dan label tugas.",
+      "calendar": {
+        "start_a": "2027-06-27",
+        "end_a": "2027-07-01",
+        "start_b": "2027-06-28",
+        "end_b": "2027-07-02"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 46,
+      "id": "KP2027-ALAM-SJKC-T1-046",
+      "theme": "Kekal Selamat",
+      "topic": "Jaga Diri, Jaga Kita",
+      "title": "Pameran poster keselamatan",
+      "standards": [
+        {
+          "code": "3.1.12",
+          "text": "Mempamerkan dan menerangkan hasil karya."
+        }
+      ],
+      "textbook_pages": "51",
+      "dk_print_page": 37,
+      "evidence_status": "direct_with_teacher_extension",
+      "objective": "Pada akhir PdP, murid dapat mempamerkan poster dan menerangkan 2 tugas pasukan keselamatan.",
+      "success_criteria": "Murid dapat mempamerkan poster dan menerangkan 2 tugas pasukan keselamatan.",
+      "induction": "Imbas hasil poster sesi lalu.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru modelkan penerangan ringkas poster menggunakan gambar dan label."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid membuat galeri kecil; pasangan memberi satu soalan kepada pembentang."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Setiap murid menerangkan dua tugas dengan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan kad ayat semasa pembentangan.",
+      "enrichment": "Jawab satu soalan tentang situasi bantuan.",
+      "bbm": "Poster murid, kad soalan",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Setiap murid menerangkan dua tugas dengan tepat.",
+      "calendar": {
+        "start_a": "2027-06-27",
+        "end_a": "2027-07-01",
+        "start_b": "2027-06-28",
+        "end_b": "2027-07-02"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 47,
+      "id": "KP2027-ALAM-SJKC-T1-047",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Benda hidup dan bukan hidup",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal pasti benda hidup dan benda bukan hidup."
+        }
+      ],
+      "textbook_pages": "54, 55, 56, 57",
+      "dk_print_page": 42,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan 6 gambar benda hidup dan bukan hidup dengan tepat.",
+      "success_criteria": "Murid dapat mengelaskan 6 gambar benda hidup dan bukan hidup dengan tepat.",
+      "induction": "Guru tunjuk gambar taman halaman 54–55.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang contoh manusia, haiwan, tumbuhan dan objek tidak hidup."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan menyusun kad gambar kepada dua kategori."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengelaskan enam gambar individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bantu dengan dua contoh dahulu.",
+      "enrichment": "Jelaskan sebab satu objek tergolong dalam kategori.",
+      "bbm": "Kad gambar taman, buku teks",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengelaskan enam gambar individu.",
+      "calendar": {
+        "start_a": "2027-06-27",
+        "end_a": "2027-07-01",
+        "start_b": "2027-07-05",
+        "end_b": "2027-07-09"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 48,
+      "id": "KP2027-ALAM-SJKC-T1-048",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Pengukuhan klasifikasi benda",
+      "standards": [
+        {
+          "code": "4.1.1",
+          "text": "Mengenal pasti benda hidup dan benda bukan hidup."
+        }
+      ],
+      "textbook_pages": "54, 55, 56, 57",
+      "dk_print_page": 42,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 8 benda hidup atau bukan hidup di persekitaran sekolah.",
+      "success_criteria": "Murid dapat mengenal pasti 8 benda hidup atau bukan hidup di persekitaran sekolah.",
+      "induction": "Guru imbas klasifikasi daripada sesi lalu.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru pimpin pemerhatian gambar sekolah atau ruang yang selamat."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid mencatat lapan objek pada carta dua lajur tanpa memetik tumbuhan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengelaskan lapan contoh dengan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan empat gambar mudah.",
+      "enrichment": "Nyatakan sebab bagi dua contoh sukar.",
+      "bbm": "Carta dua lajur, kad objek",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengelaskan lapan contoh dengan tepat.",
+      "calendar": {
+        "start_a": "2027-07-04",
+        "end_a": "2027-07-08",
+        "start_b": "2027-07-05",
+        "end_b": "2027-07-09"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 49,
+      "id": "KP2027-ALAM-SJKC-T1-049",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Ciri benda hidup",
+      "standards": [
+        {
+          "code": "4.1.2",
+          "text": "Membandingkan dan membezakan ciri benda hidup dan benda bukan hidup."
+        }
+      ],
+      "textbook_pages": "56, 57, 58, 59, 60",
+      "dk_print_page": 42,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyatakan 3 perbezaan ciri benda hidup dan bukan hidup.",
+      "success_criteria": "Murid dapat menyatakan 3 perbezaan ciri benda hidup dan bukan hidup.",
+      "induction": "Guru tunjuk gambar tumbuhan dan kereta mainan.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang pernafasan, membesar dan pembiakan melalui gambar halaman 56–60."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid memadankan kad ciri dengan kategori dan memberikan bukti."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyatakan tiga perbezaan secara individu."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing dengan jadual gambar.",
+      "enrichment": "Terangkan mengapa kereta mainan bergerak tetapi bukan hidup.",
+      "bbm": "Kad ciri, ilustrasi",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyatakan tiga perbezaan secara individu.",
+      "calendar": {
+        "start_a": "2027-07-04",
+        "end_a": "2027-07-08",
+        "start_b": "2027-07-05",
+        "end_b": "2027-07-09"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 50,
+      "id": "KP2027-ALAM-SJKC-T1-050",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Keperluan asas hidupan",
+      "standards": [
+        {
+          "code": "4.1.3",
+          "text": "Mengenal pasti keperluan asas manusia, haiwan dan tumbuhan."
+        }
+      ],
+      "textbook_pages": "61, 62, 63",
+      "dk_print_page": 42,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memadankan sekurang-kurangnya 9 keperluan asas kepada manusia, haiwan dan tumbuhan.",
+      "success_criteria": "Murid dapat memadankan sekurang-kurangnya 9 keperluan asas kepada manusia, haiwan dan tumbuhan.",
+      "induction": "Lihat gambar manusia, haiwan dan tanaman.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru membincangkan air, udara, makanan, perlindungan dan cahaya mengikut hidupan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan melengkapkan tiga carta keperluan asas."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid membuat sekurang-kurangnya sembilan padanan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan carta separa lengkap.",
+      "enrichment": "Jelaskan keperluan yang dikongsi oleh ketiga-tiga hidupan.",
+      "bbm": "Kad hidupan, carta keperluan",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid membuat sekurang-kurangnya sembilan padanan tepat.",
+      "calendar": {
+        "start_a": "2027-07-04",
+        "end_a": "2027-07-08",
+        "start_b": "2027-07-12",
+        "end_b": "2027-07-16"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 51,
+      "id": "KP2027-ALAM-SJKC-T1-051",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Lagu kehidupan",
+      "standards": [
+        {
+          "code": "4.1.4",
+          "text": "Menyanyikan lagu berkaitan manusia, tumbuhan dan haiwan dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "66",
+      "dk_print_page": 43,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu hidupan dengan sebutan dan pic sesuai mengikut tempo.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu hidupan dengan sebutan dan pic sesuai mengikut tempo.",
+      "induction": "Guru perdengarkan lagu halaman 66.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih empat frasa tentang manusia, haiwan dan tumbuhan secara dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid nyanyi dalam kumpulan mengikut detik tetap."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai ketepatan sebutan, pic dan tempo empat frasa."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang frasa pada tempo perlahan.",
+      "enrichment": "Pimpin rakan menyanyikan rangkap lain.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai ketepatan sebutan, pic dan tempo empat frasa.",
+      "calendar": {
+        "start_a": "2027-07-11",
+        "end_a": "2027-07-15",
+        "start_b": "2027-07-12",
+        "end_b": "2027-07-16"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 52,
+      "id": "KP2027-ALAM-SJKC-T1-052",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Fungsi keperluan asas",
+      "standards": [
+        {
+          "code": "4.1.5",
+          "text": "Menghubung kait keperluan asas manusia, haiwan dan tumbuhan dengan kepentingannya."
+        }
+      ],
+      "textbook_pages": "64, 65, 70",
+      "dk_print_page": 43,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memadankan 5 keperluan asas hidupan dengan fungsi yang tepat.",
+      "success_criteria": "Murid dapat memadankan 5 keperluan asas hidupan dengan fungsi yang tepat.",
+      "induction": "Tunjukkan gambar tumbuhan disiram dan haiwan minum.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang fungsi air, udara, makanan, perlindungan dan cahaya mengikut jenis hidupan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan menyusun kad keperluan-fungsi dan semak carta halaman 65."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid membuat lima padanan dengan tepat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan dua padanan bergambar.",
+      "enrichment": "Terangkan ramalan jika tumbuhan kekurangan air.",
+      "bbm": "Carta fungsi, kad padanan",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid membuat lima padanan dengan tepat.",
+      "calendar": {
+        "start_a": "2027-07-11",
+        "end_a": "2027-07-15",
+        "start_b": "2027-07-12",
+        "end_b": "2027-07-16"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 53,
+      "id": "KP2027-ALAM-SJKC-T1-053",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Makanan, air dan udara bersih",
+      "standards": [
+        {
+          "code": "4.1.6",
+          "text": "Menerangkan keperluan makanan, air dan udara yang bersih kepada manusia."
+        }
+      ],
+      "textbook_pages": "67",
+      "dk_print_page": 43,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menerangkan 3 sebab manusia memerlukan makanan, air dan udara bersih.",
+      "success_criteria": "Murid dapat menerangkan 3 sebab manusia memerlukan makanan, air dan udara bersih.",
+      "induction": "Murid perhatikan gambar pencemaran halaman 67.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bincang situasi makanan kotor, air tercemar dan udara berasap tanpa eksperimen berbahaya."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih tindakan menjaga kebersihan bagi tiga situasi."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menerangkan sebab untuk ketiga-tiga sumber."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan gambar dan rangka sebab.",
+      "enrichment": "Cadangkan tiga amalan menjaga persekitaran.",
+      "bbm": "Gambar situasi, kad sebab",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menerangkan sebab untuk ketiga-tiga sumber.",
+      "calendar": {
+        "start_a": "2027-07-11",
+        "end_a": "2027-07-15",
+        "start_b": "2027-07-19",
+        "end_b": "2027-07-23"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 54,
+      "id": "KP2027-ALAM-SJKC-T1-054",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Kehendak dalam kehidupan",
+      "standards": [
+        {
+          "code": "4.1.7",
+          "text": "Mengenal pasti kehendak dalam kehidupan."
+        }
+      ],
+      "textbook_pages": "68, 69",
+      "dk_print_page": 44,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 4 contoh kehendak daripada gambar harian.",
+      "success_criteria": "Murid dapat mengenal pasti 4 contoh kehendak daripada gambar harian.",
+      "induction": "Guru tunjuk gambar mainan dan air minuman.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang perkara yang diingini tetapi tidak diperlukan untuk kelangsungan hidup."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih contoh kehendak daripada kad barangan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan empat contoh kehendak."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing dengan dua pilihan gambar.",
+      "enrichment": "Terangkan satu pilihan menangguhkan kehendak.",
+      "bbm": "Kad barangan, buku teks",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan empat contoh kehendak.",
+      "calendar": {
+        "start_a": "2027-07-18",
+        "end_a": "2027-07-22",
+        "start_b": "2027-07-19",
+        "end_b": "2027-07-23"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 55,
+      "id": "KP2027-ALAM-SJKC-T1-055",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Keperluan atau kehendak",
+      "standards": [
+        {
+          "code": "4.1.8",
+          "text": "Menyatakan perbezaan antara keperluan asas dan kehendak."
+        }
+      ],
+      "textbook_pages": "68, 69",
+      "dk_print_page": 44,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan 6 barangan dan menyatakan 1 perbezaan keperluan asas dengan kehendak.",
+      "success_criteria": "Murid dapat mengelaskan 6 barangan dan menyatakan 1 perbezaan keperluan asas dengan kehendak.",
+      "induction": "Imbas kembali kad barangan daripada sesi lalu.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru menerangkan beza perlu untuk hidup dengan perkara yang diingini."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan mengelaskan enam kad dan memberi alasan satu pilihan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengelaskan enam barangan dan menyatakan satu perbezaan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan dua kategori bergambar.",
+      "enrichment": "Bincang contoh barangan yang bergantung konteks.",
+      "bbm": "Kad barangan, carta",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengelaskan enam barangan dan menyatakan satu perbezaan.",
+      "calendar": {
+        "start_a": "2027-07-18",
+        "end_a": "2027-07-22",
+        "start_b": "2027-07-19",
+        "end_b": "2027-07-23"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 56,
+      "id": "KP2027-ALAM-SJKC-T1-056",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Bunyi di sekeliling",
+      "standards": [
+        {
+          "code": "4.1.9",
+          "text": "Menerangkan bunyi yang didengar di sekeliling."
+        }
+      ],
+      "textbook_pages": "71, 74",
+      "dk_print_page": 44,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menerangkan 4 bunyi berdasarkan sumbernya.",
+      "success_criteria": "Murid dapat menerangkan 4 bunyi berdasarkan sumbernya.",
+      "induction": "Murid mendengar empat bunyi pendek pada aras selesa.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru kenalkan sumber bunyi manusia, haiwan dan persekitaran."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan padankan bunyi dengan gambar sumber."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengenal pasti dan menerangkan empat bunyi."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan dua bunyi yang berbeza jelas.",
+      "enrichment": "Cipta petunjuk bagi bunyi lain.",
+      "bbm": "Rakaman bunyi pada aras rendah, kad sumber",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengenal pasti dan menerangkan empat bunyi.",
+      "calendar": {
+        "start_a": "2027-07-18",
+        "end_a": "2027-07-22",
+        "start_b": "2027-07-26",
+        "end_b": "2027-07-30"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 57,
+      "id": "KP2027-ALAM-SJKC-T1-057",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Arah datangnya bunyi",
+      "standards": [
+        {
+          "code": "4.1.9",
+          "text": "Menerangkan bunyi yang didengar di sekeliling."
+        }
+      ],
+      "textbook_pages": "71, 74",
+      "dk_print_page": 44,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menentukan 3 arah bunyi dengan tepat dalam aktiviti duduk selamat.",
+      "success_criteria": "Murid dapat menentukan 3 arah bunyi dengan tepat dalam aktiviti duduk selamat.",
+      "induction": "Guru hasilkan bunyi perlahan dari satu arah.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru terangkan bunyi boleh datang dari kiri, kanan atau hadapan."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid duduk dan menunjuk arah bunyi daripada tiga kedudukan; tiada mata ditutup jika tidak selesa."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Semak tiga arah yang dikenal pasti oleh setiap murid."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan dua kedudukan jelas dahulu.",
+      "enrichment": "Tambah arah belakang dengan posisi selamat.",
+      "bbm": "Alat bunyi lembut, kad arah",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Semak tiga arah yang dikenal pasti oleh setiap murid.",
+      "calendar": {
+        "start_a": "2027-07-25",
+        "end_a": "2027-07-29",
+        "start_b": "2027-07-26",
+        "end_b": "2027-07-30"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 58,
+      "id": "KP2027-ALAM-SJKC-T1-058",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Cara bunyi dihasilkan",
+      "standards": [
+        {
+          "code": "4.1.10",
+          "text": "Mengenal pasti cara bunyi dihasilkan."
+        }
+      ],
+      "textbook_pages": "72, 73",
+      "dk_print_page": 44,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengenal pasti 4 cara menghasilkan bunyi daripada demonstrasi.",
+      "success_criteria": "Murid dapat mengenal pasti 4 cara menghasilkan bunyi daripada demonstrasi.",
+      "induction": "Guru tunjuk alat muzik dalam gambar halaman 72–73.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru demonstrasi ketuk, petik, gesek, tiup atau tepuk pada aras selamat."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid cuba beberapa cara menggunakan bahan selamat dan memadankan kad."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan empat cara bunyi dihasilkan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bimbing dengan dua cara berbeza.",
+      "enrichment": "Terangkan cara berbeza menghasilkan bunyi daripada objek sama.",
+      "bbm": "Bahan perkusi selamat, kad cara",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan empat cara bunyi dihasilkan.",
+      "calendar": {
+        "start_a": "2027-07-25",
+        "end_a": "2027-07-29",
+        "start_b": "2027-07-26",
+        "end_b": "2027-07-30"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 59,
+      "id": "KP2027-ALAM-SJKC-T1-059",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Bunyi menggunakan suara",
+      "standards": [
+        {
+          "code": "4.1.11",
+          "text": "Menghasilkan pelbagai bunyi menggunakan suara."
+        }
+      ],
+      "textbook_pages": "75",
+      "dk_print_page": 44,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 3 bunyi suara meniru haiwan atau kenderaan pada aras selesa.",
+      "success_criteria": "Murid dapat menghasilkan 3 bunyi suara meniru haiwan atau kenderaan pada aras selesa.",
+      "induction": "Murid meneka bunyi lembut guru.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru memperagakan ajuk bunyi secara sederhana tanpa menjerit."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid memilih tiga kad dan berlatih meniru bunyi dalam kumpulan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menghasilkan tiga bunyi yang dapat dikenal pasti."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna dua bunyi mudah bersama guru.",
+      "enrichment": "Bina urutan bunyi situasi tepi pantai.",
+      "bbm": "Kad haiwan dan kenderaan",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menghasilkan tiga bunyi yang dapat dikenal pasti.",
+      "calendar": {
+        "start_a": "2027-07-25",
+        "end_a": "2027-07-29",
+        "start_b": "2027-08-02",
+        "end_b": "2027-08-06"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 60,
+      "id": "KP2027-ALAM-SJKC-T1-060",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Gabungan bunyi bahan",
+      "standards": [
+        {
+          "code": "4.1.12",
+          "text": "Meneroka gabungan bunyi daripada bahan bukan alat muzik."
+        }
+      ],
+      "textbook_pages": "76, 77, 80",
+      "dk_print_page": 45,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan satu urutan bunyi menggunakan 3 bahan bukan alat muzik.",
+      "success_criteria": "Murid dapat menghasilkan satu urutan bunyi menggunakan 3 bahan bukan alat muzik.",
+      "induction": "Guru tunjuk gambar objek penghasil bunyi halaman 76–77.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Murid meneroka bunyi daripada kotak, cawan dan bekas tertutup secara terkawal."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Kumpulan memilih tiga bahan dan menyusun urutan bunyi empat detik."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mempersembahkan satu urutan menggunakan tiga bahan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan dua bahan dengan isyarat guru.",
+      "enrichment": "Cipta urutan kontras perlahan dan sederhana.",
+      "bbm": "Kotak, cawan, bekas tertutup",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mempersembahkan satu urutan menggunakan tiga bahan.",
+      "calendar": {
+        "start_a": "2027-08-01",
+        "end_a": "2027-08-05",
+        "start_b": "2027-08-02",
+        "end_b": "2027-08-06"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 61,
+      "id": "KP2027-ALAM-SJKC-T1-061",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Bunyi bermanfaat dan memudaratkan",
+      "standards": [
+        {
+          "code": "4.1.13",
+          "text": "Menyatakan bunyi yang berfaedah dan bunyi yang memudaratkan dalam pelbagai situasi."
+        }
+      ],
+      "textbook_pages": "78, 79",
+      "dk_print_page": 45,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat mengelaskan 6 bunyi dan menyatakan satu sebab bunyi kuat perlu dielakkan.",
+      "success_criteria": "Murid dapat mengelaskan 6 bunyi dan menyatakan satu sebab bunyi kuat perlu dielakkan.",
+      "induction": "Guru tunjuk gambar loceng sekolah dan bunyi bising.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang bunyi amaran yang membantu serta bunyi terlalu kuat yang menjejaskan pendengaran."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid mengelaskan kad situasi berdasarkan manfaat atau mudarat."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid mengelaskan enam contoh dan memberi satu sebab."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Guna dua contoh kontras.",
+      "enrichment": "Cadangkan cara mengurangkan gangguan bunyi.",
+      "bbm": "Kad bunyi, gambar halaman 78–79",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid mengelaskan enam contoh dan memberi satu sebab.",
+      "calendar": {
+        "start_a": "2027-08-01",
+        "end_a": "2027-08-05",
+        "start_b": "2027-08-02",
+        "end_b": "2027-08-06"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 62,
+      "id": "KP2027-ALAM-SJKC-T1-062",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Emosi saya",
+      "standards": [
+        {
+          "code": "4.1.14",
+          "text": "Memerihalkan emosi kendiri yang dialami dalam kehidupan harian."
+        }
+      ],
+      "textbook_pages": "81, 82",
+      "dk_print_page": 45,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memerihalkan 3 emosi kendiri menggunakan watak atau situasi pilihan.",
+      "success_criteria": "Murid dapat memerihalkan 3 emosi kendiri menggunakan watak atau situasi pilihan.",
+      "induction": "Guru tunjuk kad wajah emosi halaman 81.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang makna gembira, sedih, takut, marah dan emosi lain tanpa memaksa perkongsian pengalaman."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid pilih watak rekaan dan padankan perasaan dengan situasi."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid memerihalkan tiga emosi melalui gambar atau ayat."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Berikan kad wajah dan pilihan jawapan.",
+      "enrichment": "Terangkan bahawa emosi setiap orang boleh berbeza.",
+      "bbm": "Kad wajah, gambar situasi",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid memerihalkan tiga emosi melalui gambar atau ayat.",
+      "calendar": {
+        "start_a": "2027-08-01",
+        "end_a": "2027-08-05",
+        "start_b": "2027-08-09",
+        "end_b": "2027-08-13"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 63,
+      "id": "KP2027-ALAM-SJKC-T1-063",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Emosi berdasarkan situasi",
+      "standards": [
+        {
+          "code": "4.1.15",
+          "text": "Mengenal pasti emosi yang dialami berdasarkan situasi."
+        }
+      ],
+      "textbook_pages": "82, 83",
+      "dk_print_page": 45,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat memadankan 4 situasi dengan perasaan yang munasabah dan memberi 1 sebab.",
+      "success_criteria": "Murid dapat memadankan 4 situasi dengan perasaan yang munasabah dan memberi 1 sebab.",
+      "induction": "Guru tunjuk gambar murid menerima hadiah.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Bincang pelbagai kemungkinan emosi dalam situasi yang sama."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih kad emosi bagi empat situasi rekaan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid memberi empat padanan munasabah dan satu sebab."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Bantu dengan kad pilihan.",
+      "enrichment": "Cadangkan dua perasaan berbeza dalam situasi sama.",
+      "bbm": "Kad situasi dan emosi",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid memberi empat padanan munasabah dan satu sebab.",
+      "calendar": {
+        "start_a": "2027-08-08",
+        "end_a": "2027-08-12",
+        "start_b": "2027-08-09",
+        "end_b": "2027-08-13"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 64,
+      "id": "KP2027-ALAM-SJKC-T1-064",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Mengurus emosi",
+      "standards": [
+        {
+          "code": "4.1.16",
+          "text": "Menjelaskan cara mengurus emosi dalam pelbagai situasi."
+        }
+      ],
+      "textbook_pages": "84, 85, 86",
+      "dk_print_page": 46,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menjelaskan 3 cara sesuai mengurus emosi dalam tiga situasi.",
+      "success_criteria": "Murid dapat menjelaskan 3 cara sesuai mengurus emosi dalam tiga situasi.",
+      "induction": "Guru tunjuk gambar watak menghadapi masalah.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru bimbing cara bernafas dengan tenang, bercakap dengan orang dipercayai dan memilih tindakan selamat."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan memilih strategi untuk tiga watak rekaan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menjelaskan tiga cara yang sesuai."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan satu contoh dan kad tindakan.",
+      "enrichment": "Cadangkan pilihan kedua jika cara pertama tidak membantu.",
+      "bbm": "Kad strategi, gambar halaman 84–86",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menjelaskan tiga cara yang sesuai.",
+      "calendar": {
+        "start_a": "2027-08-08",
+        "end_a": "2027-08-12",
+        "start_b": "2027-08-09",
+        "end_b": "2027-08-13"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 65,
+      "id": "KP2027-ALAM-SJKC-T1-065",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Lakaran wajah emosi",
+      "standards": [
+        {
+          "code": "4.1.17",
+          "text": "Menghasilkan lakaran bagi menunjukkan emosi yang dialami."
+        }
+      ],
+      "textbook_pages": "87",
+      "dk_print_page": 46,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menghasilkan 3 lakaran ekspresi emosi yang dapat dikenal pasti.",
+      "success_criteria": "Murid dapat menghasilkan 3 lakaran ekspresi emosi yang dapat dikenal pasti.",
+      "induction": "Guru tunjuk contoh bentuk wajah dalam buku.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru modelkan perubahan mulut dan kening bagi beberapa ekspresi."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid melakar atau membuat topeng kertas dengan tiga ekspresi."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menamakan ketiga-tiga ekspresi pada hasil sendiri."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Sediakan templat wajah dan contoh mata/mulut.",
+      "enrichment": "Tambah satu ekspresi berserta situasi rekaan.",
+      "bbm": "Kertas, pensel warna, templat",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menamakan ketiga-tiga ekspresi pada hasil sendiri.",
+      "calendar": {
+        "start_a": "2027-08-08",
+        "end_a": "2027-08-12",
+        "start_b": "2027-08-16",
+        "end_b": "2027-08-20"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 66,
+      "id": "KP2027-ALAM-SJKC-T1-066",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Lagu emosi",
+      "standards": [
+        {
+          "code": "4.1.18",
+          "text": "Menyanyikan lagu berkaitan emosi dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "88",
+      "dk_print_page": 46,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan 4 frasa lagu emosi dengan sebutan, pic dan tempo sesuai.",
+      "success_criteria": "Murid dapat menyanyikan 4 frasa lagu emosi dengan sebutan, pic dan tempo sesuai.",
+      "induction": "Guru perdengarkan melodi lagu halaman 88.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Latih sebutan dan pic setiap frasa dengan dengar-ajuk."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Murid nyanyi bersama dan bergilir dalam kumpulan kecil."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Guru menilai empat frasa individu atau pasangan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Ulang satu frasa dengan tempo perlahan.",
+      "enrichment": "Nyanyi rangkap penuh dengan ekspresi.",
+      "bbm": "Buku teks, audio guru",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Guru menilai empat frasa individu atau pasangan.",
+      "calendar": {
+        "start_a": "2027-08-15",
+        "end_a": "2027-08-19",
+        "start_b": "2027-08-16",
+        "end_b": "2027-08-20"
+      },
+      "status": "QA_HOLD"
+    },
+    {
+      "number": 67,
+      "id": "KP2027-ALAM-SJKC-T1-067",
+      "theme": "Indahnya Alam",
+      "topic": "Inspirasi Alam",
+      "title": "Pengukuhan lagu emosi",
+      "standards": [
+        {
+          "code": "4.1.18",
+          "text": "Menyanyikan lagu berkaitan emosi dengan sebutan dan pic yang betul mengikut tempo."
+        }
+      ],
+      "textbook_pages": "88",
+      "dk_print_page": 46,
+      "evidence_status": "direct",
+      "objective": "Pada akhir PdP, murid dapat menyanyikan satu rangkap lagu emosi dengan sebutan, pic dan tempo sesuai.",
+      "success_criteria": "Murid dapat menyanyikan satu rangkap lagu emosi dengan sebutan, pic dan tempo sesuai.",
+      "induction": "Imbas frasa lagu sesi lalu.",
+      "activities": [
+        {
+          "title": "Penerokaan",
+          "steps": [
+            "Guru membimbing frasa yang mencabar dan tempo tetap."
+          ]
+        },
+        {
+          "title": "Latihan berpandu",
+          "steps": [
+            "Pasangan berlatih seluruh rangkap dengan ekspresi sesuai tanpa melabel emosi rakan."
+          ]
+        },
+        {
+          "title": "Aplikasi dan pentaksiran",
+          "steps": [
+            "Murid menyanyikan satu rangkap secara individu atau pasangan."
+          ]
+        }
+      ],
+      "closure": "Murid merumus perkara utama melalui satu jawapan atau demonstrasi ringkas.",
+      "remedial": "Gunakan kad frasa dan nyanyi perlahan.",
+      "enrichment": "Pimpin kumpulan memulakan rangkap.",
+      "bbm": "Kad frasa, audio guru",
+      "emk": "Nilai murni; bahasa",
+      "pak21": "Pembelajaran berpusatkan murid, komunikasi dan kolaborasi",
+      "assessment": "Murid menyanyikan satu rangkap secara individu atau pasangan.",
+      "calendar": {
+        "start_a": "2027-08-15",
+        "end_a": "2027-08-19",
+        "start_b": "2027-08-16",
+        "end_b": "2027-08-20"
+      },
+      "status": "QA_HOLD"
+    }
+  ]
+}
