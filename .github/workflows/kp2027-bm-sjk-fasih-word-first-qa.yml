@@ -4,6 +4,7 @@ on:
     paths:
       - 'data/kp2027_bm_sjk_y1_fasih_*'
       - 'scripts/build_kp2027_bm_sjk_fasih_drafts.py'
+      - 'scripts/build_kp2027_bm_sjk_fasih_rpt_draft.py'
       - '.github/workflows/kp2027-bm-sjk-fasih-word-first-qa.yml'
   workflow_dispatch:
 permissions:
@@ -24,11 +25,15 @@ jobs:
           sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation
       - name: Generate and verify all draft Word and PDF files
         run: python scripts/build_kp2027_bm_sjk_fasih_drafts.py --output review-output --pdf
+      - name: Generate and verify shared RPT draft
+        run: python scripts/build_kp2027_bm_sjk_fasih_rpt_draft.py --output review-output/rpt --pdf
       - uses: actions/upload-artifact@v4
         with:
           name: FASIH-66-DRAF-SEMAKAN-AKADEMIK
           path: |
             review-output/word/*.docx
             review-output/pdf/*.pdf
+            review-output/rpt/*.docx
+            review-output/rpt/*.pdf
           retention-days: 14
           if-no-files-found: error
