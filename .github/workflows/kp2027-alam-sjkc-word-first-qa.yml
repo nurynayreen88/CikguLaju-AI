@@ -6,6 +6,13 @@ on:
       - 'audits/kp2027_alam_sjkc_y1_*'
       - 'tools/build_kp2027_alam_sjkc_y1.py'
       - 'tests/test_kp2027_alam_sjkc_y1_word_first.py'
+      - 'tests/test_kp2027_alam_sjkc_delivery.py'
+      - 'web/kp2027_*.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'tools/run_web_production.py'
+      - 'tools/run_web_v1_preview.py'
+      - 'web_v1_static_preview/index.html'
+      - 'tests/test_web_upcoming_materials_menu_20261112.cjs'
       - '.github/workflows/kp2027-alam-sjkc-word-first-qa.yml'
   push:
     branches: [audit/kp2027-alam-sjkc-y1-source-20261205]
@@ -22,6 +29,8 @@ jobs:
           python-version: '3.11'
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -p test_kp2027_alam_sjkc_y1_word_first.py
+      - run: python -m unittest discover -s tests -p test_kp2027_alam_sjkc_delivery.py
+      - run: node tests/test_web_upcoming_materials_menu_20261112.cjs
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-writer fonts-liberation fonts-dejavu-core
       - run: python -m tools.build_kp2027_alam_sjkc_y1 --output /tmp/alam-sjkc
       - name: Verify 93 RPH and shared RPT candidate files without publication
