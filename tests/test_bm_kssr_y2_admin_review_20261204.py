@@ -102,4 +102,42 @@ class AdminReviewTests(unittest.TestCase):
                 self.assertEqual(converter.call_args.args[1],1)
                 self.assertIn("_PKJR_DRAF.pdf",pdf.headers["Content-Disposition"])
 
+
+    def test_pdp098_source_correction_preserves_rpt_and_draft_gate(self):
+        from io import BytesIO
+        from docx import Document
+        from tools import bm_kssr_y2_premium_print_candidate_20261204 as master
+        from tools.bm_kssr_y2_pkjr_print_candidate_20261205 import proposals
+        self.assertTrue(master.rpt_rows()[98]["sp"].startswith("5.2.1 (i) "))
+        self.assertEqual(master.sources()[98]["sp"],"5.2.1 (i)")
+        row=master.print_record(98)
+        ref=master.print_reference(98)
+        self.assertEqual(row["title"],"Kampung Pering")
+        self.assertEqual(row["sp"],"3.3.1 (i)")
+        self.assertTrue(ref["sp"].startswith("3.3.1 (i)"))
+        self.assertEqual(ref["sk"],"3.3 Menghasilkan penulisan")
+        self.assertIn("BA2 m/s 4–5",ref["refs"])
+        self.assertNotIn(98,proposals())
+        self.assertEqual(len(proposals()),17)
+        self.assertEqual(master.render_numbers(),list(range(1,165)))
+        doc=Document(BytesIO(master.draft_word(98)))
+        body="\n".join(cell.text for table in doc.tables for line in table.rows for cell in line.cells)
+        for expected in ("Kampung Pering","Menulis","3.3.1 (i)","BA2 m/s 4–5","enam ruang karangan","separa terkawal"):
+            self.assertIn(expected,body)
+        self.assertNotIn("kata dasar",body.lower())
+        self.assertNotIn("belum diperiksa",body)
+        self.assertIn("BUKAN UNTUK EDARAN",doc.sections[0].footer.paragraphs[0].text)
+        with patch.dict(os.environ,{review.FLAG:"1",review.PKJR_FLAG:"1"}), patch.object(review,"_config",return_value={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"test"}), patch.object(review,"verify_session_ticket",return_value=123), patch.object(review,"allowed_admin_ids",return_value={123}), patch.object(review,"_lookup",return_value={"authenticated":True,"telegram_user_id":123}):
+            catalogue=self.client.get(review.BASE+"/catalogue").json
+            self.assertFalse(catalogue["public_release"])
+            item=catalogue["items"][97]
+            self.assertEqual(item["pdp"],98)
+            self.assertEqual(item["sp"],ref["sp"])
+            self.assertEqual(item["status"],"DRAFT_HOLD")
+            self.assertFalse(item["pkjr_proposed"])
+            response=self.client.post(review.BASE+"/download",headers={"Origin":review.ORIGIN},json={"lesson":98,"format":"word"})
+            self.assertEqual(response.status_code,200)
+            self.assertEqual(response.headers["X-RPH-QA-Status"],"DRAFT-HOLD")
+            self.assertNotIn("_PKJR_",response.headers["Content-Disposition"])
+
 if __name__=="__main__":unittest.main()
