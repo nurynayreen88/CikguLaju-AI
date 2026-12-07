@@ -1,6 +1,7 @@
 import io, os, unittest
 from unittest.mock import patch
 from docx import Document
+from docx.oxml.ns import qn
 from web import bm_y3_ordinary_review_pilot_20261207 as y3
 from web import bm_y2_ordinary_release_20261206 as y2
 
@@ -54,5 +55,25 @@ class TestPilot(unittest.TestCase):
                 for value in (r["title"], "3 Bijak","11/01/2027","08:00 - 09:00","20 murid mencapai kriteria.",r["sp"]):
                     self.assertIn(value,content)
                 self.assertIn("Bukan untuk edaran".upper(),d.sections[0].footer.paragraphs[0].text)
+
+    def test_shared_year2_layout_signature(self):
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            for n in y3.APPROVED:
+                doc=Document(io.BytesIO(y3.word(n,{"day":"Isnin"})))
+                self.assertEqual([len(t.rows) for t in doc.tables],[1,8,3,2])
+                self.assertEqual([[round(c.width.cm,2) for c in t.columns] for t in doc.tables],
+                                 [[11.6,6.9],[4.65,13.85],[4.65,13.85],[4.65,13.85]])
+                self.assertEqual(doc.styles["Normal"].font.name,"Arial")
+                self.assertEqual(doc.styles["Normal"].font.size.pt,9)
+                self.assertEqual(doc.paragraphs[0].runs[0].font.size.pt,14)
+                for t in doc.tables:
+                    self.assertEqual(t._tbl.tblPr.find(qn("w:tblW")).get(qn("w:w")),"10488")
+                    self.assertEqual(t.cell(0,0)._tc.tcPr.find(qn("w:shd")).get(qn("w:fill")),"E7EFF7")
+                    self.assertTrue(all(edge.get(qn("w:color"))=="A7B5C4" and edge.get(qn("w:sz"))=="4" for edge in t._tbl.tblPr.find(qn("w:tblBorders"))))
+                self.assertEqual(doc.tables[1].cell(0,1).paragraphs[0].paragraph_format.space_before.pt,2)
+                self.assertIn("Isnin",doc.tables[0].cell(0,1).text)
+                activity=[p for p in doc.tables[2].cell(1,1).paragraphs if p.text.startswith("Aktiviti ")]
+                self.assertEqual(len(activity),3)
+                self.assertTrue(all(p.runs[0].bold for p in activity))
 
 if __name__=="__main__":unittest.main()

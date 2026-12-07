@@ -69,6 +69,11 @@
       "emk": "Kasih sayang keluarga",
       "pak": "Komunikasi berpasangan",
       "reviewed_source": true,
+      "act_titles": [
+        "Mengecam ayat riadah",
+        "Padankan ayat dengan gambar",
+        "Pentaksiran dengar dan sebut"
+      ],
       "pdp": 1,
       "skill": "Mendengar dan Bertutur",
       "page": 2,
@@ -112,6 +117,11 @@
       "emk": "Kerjasama dan kebersihan",
       "pak": "Bacaan berpasangan",
       "reviewed_source": true,
+      "act_titles": [
+        "Meneliti jeda bacaan",
+        "Bacaan berpasangan",
+        "Bacaan individu"
+      ],
       "pdp": 2,
       "skill": "Membaca",
       "page": 3,
@@ -155,6 +165,11 @@
       "emk": "Kerjasama dan kesantunan",
       "pak": "Bercerita secara berpasangan",
       "reviewed_source": true,
+      "act_titles": [
+        "Menafsir simpulan bahasa",
+        "Menyusun peristiwa",
+        "Bercerita secara santun"
+      ],
       "pdp": 4,
       "skill": "Seni Bahasa",
       "page": 5,
@@ -198,9 +213,254 @@
       "emk": "Ketelitian dan kerjasama",
       "pak": "Padanan dan semakan rakan",
       "reviewed_source": true,
+      "act_titles": [
+        "Mengenal pasti kata nama",
+        "Mengelaskan kata nama",
+        "Membina ayat"
+      ],
       "pdp": 5,
       "skill": "Tatabahasa",
       "page": 6,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 8,
+      "title": "Kejayaan Kita Bersama",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Kejayaan Keluarga",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.1 (ii) — Mendengar, mengecam sebutan, memahami, dan menyebut dengan betul dan tepat ayat majmuk.",
+      "refs": "BT1 m/s 7. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "mengecam sekurang-kurangnya empat daripada lima ayat majmuk yang didengar dan menyebut semula tiga ayat dengan sebutan yang tepat",
+      "acts": [
+        [
+          "Tunjukkan suasana kedai borong beras dan minta murid jangka tugas ahli keluarga.",
+          "Murid sebut satu cara membantu pelanggan."
+        ],
+        [
+          "Perdengarkan lima ayat majmuk dan dua ayat tunggal rekaan guru tentang kedai datuk.",
+          "Murid angkat kad M bagi ayat majmuk selepas mendengar hingga habis."
+        ],
+        [
+          "Pasangan dengar rakannya mengulang lima ayat majmuk dalam susunan lain.",
+          "Murid ulang tiga ayat dan kekalkan penghubung antara klausa."
+        ],
+        [
+          "Secara individu, murid tandakan sekurang-kurangnya empat daripada lima ayat majmuk yang didengar.",
+          "Guru semak ketepatan sebutan bagi tiga ayat yang diulang."
+        ],
+        [
+          "Murid sebut satu ayat majmuk tentang kerjasama di kedai.",
+          "Guru rumuskan gabungan dua klausa mudah."
+        ]
+      ],
+      "materials": "BT1 m/s 7, kad M dan kad ayat rekaan guru.",
+      "assess": "Pemerhatian lisan",
+      "rem": "Bacakan dua klausa secara berasingan sebelum menggabungkannya.",
+      "enr": "Gabungkan dua idea tentang pelanggan menggunakan kata hubung yang sesuai dan sebut ayat itu.",
+      "emk": "Kerjasama keluarga",
+      "pak": "Dengar dan respons berpasangan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mengecam ayat majmuk",
+        "Latihan dengar dan ulang",
+        "Pentaksiran sebutan"
+      ],
+      "pdp": 8,
+      "skill": "Mendengar dan Bertutur",
+      "page": 7,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 11,
+      "title": "Mari Bersepakat",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Kejayaan Keluarga",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 (i) — Bercerita dengan menggunakan gaya bahasa yang indah dan santun melalui simpulan bahasa.",
+      "refs": "BT1 m/s 10. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "menceritakan semula sekurang-kurangnya empat peristiwa yang tersusun secara santun dengan dua simpulan bahasa yang tepat",
+      "acts": [
+        [
+          "Pamer ilustrasi Amin dan Arif di kebun lobak.",
+          "Murid jangka masalah yang mungkin dihadapi ketika menolak kereta sorong."
+        ],
+        [
+          "Bimbing murid mentafsir cari jalan, bulat hati, mandi peluh dan titik peluh dalam cerita.",
+          "Murid padankan dua simpulan bahasa dengan situasinya."
+        ],
+        [
+          "Murid susun kad peristiwa kereta sorong, usaha bersama dan hasil tanaman.",
+          "Murid bercerita berpasangan menggunakan sekurang-kurangnya dua simpulan bahasa."
+        ],
+        [
+          "Murid menceritakan empat peristiwa secara individu dalam urutan yang munasabah.",
+          "Guru semak kesantunan dan ketepatan dua simpulan bahasa."
+        ],
+        [
+          "Murid sebut satu pengajaran daripada usaha Amin dan Arif.",
+          "Guru kaitkan peristiwa dengan makna simpulan bahasa pilihan murid."
+        ]
+      ],
+      "materials": "BT1 m/s 10, kad peristiwa dan kad simpulan bahasa.",
+      "assess": "Persembahan atau karya",
+      "rem": "Sediakan gambar bersiri, dua ungkapan pilihan dan frasa permulaan.",
+      "enr": "Cipta penutup lain yang menggunakan satu simpulan bahasa tambahan.",
+      "emk": "Muafakat dan rajin",
+      "pak": "Bercerita secara berpasangan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mentafsir maksud ungkapan",
+        "Menyusun cerita",
+        "Persembahan individu"
+      ],
+      "pdp": 11,
+      "skill": "Seni Bahasa",
+      "page": 10,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 12,
+      "title": "Kita Boleh!",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Kejayaan Keluarga",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (iii) — Memahami dan menggunakan golongan kata nama mengikut konteks",
+      "refs": "BT1 m/s 11. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "melengkapkan sekurang-kurangnya lima daripada enam tempat kosong dengan kata ganti nama diri dan kata ganti nama tunjuk yang sesuai",
+      "acts": [
+        [
+          "Paparkan ilustrasi model bangunan Nasri. Murid namakan watak dan benda dalam gambar.",
+          "Tanya cara merujuk semula kepada watak tanpa mengulang namanya."
+        ],
+        [
+          "Tunjukkan perbezaan kata ganti diri, seperti saya dan mereka, dengan kata ganti tunjuk, seperti ini dan situ.",
+          "Murid menunjukkan orang, benda atau tempat yang dirujuk oleh setiap kata."
+        ],
+        [
+          "Pasangan membaca dialog ringkas rekaan guru tentang pertandingan model.",
+          "Murid pilih kata ganti mengikut penutur, pendengar dan kedudukan benda atau tempat."
+        ],
+        [
+          "Murid lengkapkan enam ruang: tiga kata ganti nama diri dan tiga kata ganti nama tunjuk.",
+          "Guru semak sekurang-kurangnya lima jawapan dan minta murid nyatakan rujukan bagi satu kata."
+        ],
+        [
+          "Murid sebut satu kata ganti diri dan satu kata ganti tunjuk dalam dua ayat.",
+          "Guru rumuskan fungsi kata ganti nama."
+        ]
+      ],
+      "materials": "BT1 m/s 11, kad peranan dan dialog tambahan guru.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Sediakan dua pilihan kata bagi setiap ruang dan tunjuk benda yang dirujuk.",
+      "enr": "Tulis dialog empat baris dengan dua jenis kata ganti nama.",
+      "emk": "Kreativiti dan keyakinan",
+      "pak": "Lakonan ringkas dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Membezakan kata ganti nama",
+        "Melengkapkan dialog",
+        "Pemilihan kata secara individu"
+      ],
+      "pdp": 12,
+      "skill": "Tatabahasa",
+      "page": 11,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 14,
+      "title": "Mari Cuba",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 2: Kejayaan Keluarga",
+      "sk": "5.1 Memahami fungsi dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.1 (iv) — Memahami dan menggunakan golongan kata nama mengikut konteks melalui penjodoh bilangan.",
+      "refs": "BT1 m/s 12. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "memadankan sekurang-kurangnya lima daripada enam penjodoh bilangan dan membina dua ayat dengan penggunaan yang tepat",
+      "acts": [
+        [
+          "Tunjukkan bahan membuat album pada BT1 m/s 12.",
+          "Murid nyatakan cara menyebut bilangan kertas dan pembaris."
+        ],
+        [
+          "Guru modelkan penjodoh bilangan berdasarkan bentuk atau bekas: helai, batang, biji dan botol.",
+          "Murid bandingkan penjodoh bilangan bagi dua objek yang berlainan."
+        ],
+        [
+          "Pasangan padankan enam kad objek dengan penjodoh bilangan yang sesuai.",
+          "Murid bina dua ayat tentang bahan membuat album dan baca kepada rakan."
+        ],
+        [
+          "Murid pilih penjodoh bilangan untuk enam objek dan tulis dua ayat secara individu.",
+          "Guru semak sekurang-kurangnya lima padanan serta ketepatan kedua-dua ayat."
+        ],
+        [
+          "Murid berikan satu contoh objek di dalam kelas berserta penjodoh bilangannya.",
+          "Guru rumuskan hubungan bentuk objek dengan pilihan penjodoh bilangan."
+        ]
+      ],
+      "materials": "BT1 m/s 12, kad objek, kad penjodoh bilangan dan buku latihan.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Beri pilihan dua penjodoh bilangan dan tunjukkan gambar objek sebenar.",
+      "enr": "Bina senarai empat bahan untuk projek kelas beserta penjodoh bilangan.",
+      "emk": "Ketelitian dan kreativiti",
+      "pak": "Padanan bahan dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mengenal penjodoh bilangan",
+        "Padanan objek dan kata",
+        "Membina ayat individu"
+      ],
+      "pdp": 14,
+      "skill": "Tatabahasa",
+      "page": 12,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 17,
+      "title": "Penghubung Kasih",
+      "theme": "Kekeluargaan",
+      "unit": "Unit 3: Kenangan Manis",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.1 (i), (ii) — Mendengar, mengecam sebutan, memahami, dan menyebut dengan betul dan tepat ayat tunggal dan ayat majmuk.",
+      "refs": "BT1 m/s 13. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "mengelaskan sekurang-kurangnya lima daripada enam ayat yang didengar dan menyebut semula satu ayat tunggal serta satu ayat majmuk dengan tepat",
+      "acts": [
+        [
+          "Tunjukkan gambar gerai buah-buahan dan bincang maksud buah tangan ketika berziarah.",
+          "Murid cadangkan buah tangan untuk tuan rumah."
+        ],
+        [
+          "Guru bacakan satu ayat tunggal dan satu ayat majmuk rekaan guru tentang gerai buah.",
+          "Murid gunakan kad T atau M dan jelaskan perbezaan contoh itu dengan bantuan guru."
+        ],
+        [
+          "Guru bacakan enam ayat rekaan guru dalam urutan bercampur.",
+          "Pasangan bandingkan kad T dan M, kemudian ulang satu contoh setiap jenis."
+        ],
+        [
+          "Setiap murid mengelaskan enam ayat yang dibacakan semula dalam susunan baharu.",
+          "Guru semak lima padanan serta sebutan satu ayat tunggal dan satu ayat majmuk."
+        ],
+        [
+          "Murid sebut dua ayat berbeza tentang pilihan buah tangan.",
+          "Guru imbas kembali satu klausa berbanding dua klausa yang digabungkan."
+        ]
+      ],
+      "materials": "BT1 m/s 13, kad T dan M serta enam ayat rekaan guru.",
+      "assess": "Pemerhatian lisan",
+      "rem": "Ulang bacaan perlahan dan asingkan dua klausa sebelum murid memilih kad.",
+      "enr": "Gabungkan dua ayat tunggal tentang buah pilihan menjadi satu ayat majmuk.",
+      "emk": "Baik hati dan kesantunan",
+      "pak": "Dengar, kelas dan semak bersama pasangan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Membezakan jenis ayat",
+        "Mengelaskan ayat yang didengar",
+        "Pentaksiran dua jenis ayat"
+      ],
+      "pdp": 17,
+      "skill": "Mendengar dan Bertutur",
+      "page": 13,
       "activitybook_ref": ""
     },
     {
@@ -241,6 +501,11 @@
       "emk": "Ketelitian dan bahasa",
       "pak": "Kerja berpasangan; semakan hasil.",
       "reviewed_source": true,
+      "act_titles": [
+        "Mencari petunjuk konteks",
+        "Memadankan kosa kata",
+        "Pentaksiran makna individu"
+      ],
       "pdp": 49,
       "skill": "Membaca",
       "page": 43,
