@@ -1,11 +1,13 @@
 """Default-disabled Moral SJKC delivery adapter; uses the same QA-tested Word masters."""
 from functools import lru_cache
 from io import BytesIO
+import os
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web import rpt_word_master_remote
 
 FLAG="CIKGULAJU_KP2027_MORAL_SJKC_Y1_ENABLED"
 RPT_FLAG="CIKGULAJU_KP2027_MORAL_SJKC_Y1_RPT_ENABLED"
+ORDER_FLAG="CIKGULAJU_RPH_ORDER_KP2027_MORAL_SJKC"
 CODE="moral_sjkc"
 LABEL="Pendidikan Moral SJKC"
 FILENAME="CIKGULAJU_KP2027_MORAL_SJKC_T1_RPT"
@@ -30,6 +32,20 @@ def public_items(rows):
              "tajuk":row["title"],"sp":row["learning_standard"]["code"]}
             for n,row in sorted(rows.items())]
 
+def house_word_master(source):
+    from docx import Document
+    from tools.build_kp2027_moral_y1_rph_candidates import _split_house_order
+    from web.rph_black_type import apply
+    doc=Document(BytesIO(source))
+    if len(doc.tables)!=1 or [row.cells[0].text for row in doc.tables[0].rows[-1:]]!=["Refleksi"]:
+        raise ValueError("Unexpected Moral SJKC RPH structure")
+    _split_house_order(doc,doc.tables[0])
+    apply(doc)
+    result=BytesIO()
+    doc.save(result)
+    return result.getvalue()
+
+
 def render_pair(number,fields,converter=None):
     builder=word_builder()
     if type(number) is not int or number not in APPROVED:
@@ -42,6 +58,8 @@ def render_pair(number,fields,converter=None):
     out=BytesIO()
     builder.rph_word(row,out,teacher)
     word=out.getvalue()
+    if os.getenv(ORDER_FLAG)=="1":
+        word=house_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
     builder.verify_rph(pdf,row)
     import fitz
