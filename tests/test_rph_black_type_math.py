@@ -32,3 +32,17 @@ class MathematicsType(unittest.TestCase):
         self.assertIn("4 Bestari",revised.tables[0].cell(0,1).text)
         self.assertEqual(revised.element.xpath(".//w:shd")[0].get(qn("w:fill")),"DFEBF3")
         self.assertEqual({x.get(qn("w:val")) for x in revised.element.xpath(".//w:r[w:t]/w:rPr/w:color")},{"000000"})
+
+class BmTahun2Type(unittest.TestCase):
+    def test_ordinary_approved_bm2_preserves_text(self):
+        from web import bm_y2_ordinary_release_20261206 as bm
+        n=next(iter(sorted(bm.APPROVED)))
+        teacher={"class":"","date":"","time":"","students":""}
+        with patch.dict(os.environ,{"CIKGULAJU_RPH_BLACK_TYPE_BM2":"0",house.FLAG:"1"}):
+            baseline=Document(BytesIO(bm.word(n,teacher)))
+        with patch.dict(os.environ,{"CIKGULAJU_RPH_BLACK_TYPE_BM2":"1",house.FLAG:"1"}):
+            revised=Document(BytesIO(bm.word(n,teacher)))
+        self.assertEqual(revised.element.xpath(".//w:t/text()"),baseline.element.xpath(".//w:t/text()"))
+        self.assertEqual([v.get(qn("w:fill")) for v in revised.element.xpath(".//w:shd")],
+                         [v.get(qn("w:fill")) for v in baseline.element.xpath(".//w:shd")])
+        self.assertEqual(set(revised.element.xpath(".//w:r[w:t[normalize-space(.)!='']]/w:rPr/w:color/@w:val")),{"000000"})
