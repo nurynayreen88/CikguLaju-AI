@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from docx import Document
+from docx.oxml.ns import qn
 from flask import Flask, jsonify
 from pypdf import PdfReader
 from web import unified_rph_web as api
@@ -80,6 +81,9 @@ class TestPSVRelease(unittest.TestCase):
                     d=Document(io.BytesIO(res.data))
                     self.assertIn("Maklumat Kelas",d.tables[0].cell(0,1).text)
                     self.assertNotIn("Maklumat Kelas",d.tables[0].cell(0,0).text)
+                    for col in (0,1):
+                        shade=d.tables[0].cell(0,col)._tc.tcPr.find(qn("w:shd"))
+                        self.assertEqual(shade.get(qn("w:fill")),"F2EAF6")
                     content=" ".join(cell.text for t in d.tables for row in t.rows for cell in row.cells)
                 else:
                     pdf=PdfReader(io.BytesIO(res.data))

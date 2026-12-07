@@ -181,8 +181,7 @@ def render_word(r, target, teacher=None):
             fill.set(qn("w:fill"),palette)
     head = _table(d,1,(11.6,6.9))
     left,right = head.rows[0].cells
-    pr=left._tc.get_or_add_tcPr()
-    pr.remove(pr.find(qn("w:shd")))
+    shade(left)
     shade(right)
     for i,(label,value) in enumerate((("Subjek","Pendidikan Seni Visual SK"),
                                       ("Tahun",str(r["year"])),("Unit",r["unit"]),
