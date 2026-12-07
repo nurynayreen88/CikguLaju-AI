@@ -45,3 +45,18 @@ def test_source_and_candidate_coverage():
     assert covered == set(range(1,128))
     for u in s["units"]:
         assert u["lesson_count"] == sum(l["unit_index"] == u["index"] for l in lessons)
+
+
+def test_annual_common_sequence_and_criterion_reflection():
+    import sys
+    sys.path.insert(0,str(ROOT / "tools"))
+    from annual_bc import annual
+    from build_kp2027_bc_sjkc_y1 import default_reflection
+    rows,sk,sp=annual()
+    assert len(rows)==216
+    assert sum(x["half"]==1 for x in rows)==96
+    assert {p for row in rows for p in row["sp"]}==set(sp)
+    assert all("date_anchor_start" not in r and "nominal_block" not in r for r in rows)
+    assert all(r["half"]==2 for r in rows if "4.3.1" in r["sp"])
+    for row in rows:
+        assert row["success_criteria"].rstrip("。") in default_reflection(row)

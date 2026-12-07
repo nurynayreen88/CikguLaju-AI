@@ -176,24 +176,13 @@ def annual():
     assert {s for c in out for s in c['sp']}==set(sp)
     for c in out:
         assert c['printed_pages']==rows[c['core_id']-1]['printed_pages']
-        c['nominal_block']=(c['pdp']-1)//6+1 if c['half']==1 else (c['pdp']-97)//6+18
-        c['nominal_slot']=(c['pdp']-1)%6+1
-    # Calendar date anchors are common nominal Monday-Friday ranges, not an exact
-    # state-school timetable. Group A's Sunday-Thursday may differ.
-    start=datetime.date(2027,1,4)
-    blocks1=[start+datetime.timedelta(weeks=i) for i in range(19) if i not in (5,9)]
-    start=datetime.date(2027,6,7)
-    blocks2=[start+datetime.timedelta(weeks=i) for i in range(22) if i!=12]
-    assert len(blocks1)==17 and len(blocks2)==21
-    blocks=blocks1+blocks2
-    for c in out:
-        d=blocks[c['nominal_block']-1]
-        c['date_anchor_start']=str(d);c['date_anchor_end']=str(d+datetime.timedelta(days=4))
+    # A/B share the approved source order; do not assign dates or class periods
+    # from nominal calendar blocks. Local timetable and closures govern timing.
     return out,sk,sp
 if __name__=='__main__':
     import argparse
     a=argparse.ArgumentParser();a.add_argument('--output',type=Path,required=True);args=a.parse_args();p=args.output.resolve();p.mkdir(parents=True,exist_ok=True)
     rows,sk,sp=annual()
-    d={'status':'DRAFT_ACADEMIC_HOLD','official_annual_allocation_verified':False,'weekly_periods':12,'session_duration_assumption_minutes':60,'nominal_ceiling':228,'proposed_sessions':216,'reserve_slots':12,'first_half':96,'second_half':120,'lessons':rows}
+    d={'status':'DRAFT_ACADEMIC_HOLD','official_annual_allocation_verified':False,'weekly_periods':12,'session_duration_assumption_minutes':60,'calendar_policy':'sequence_only_common_A_B','proposed_sessions':216,'reserve_slots':12,'first_half':96,'second_half':120,'lessons':rows}
     (p/'annual_bank.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
     print('ANNUAL_DRAFT_OK',len(rows),Counter(r['kind'] for r in rows))

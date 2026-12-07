@@ -65,7 +65,8 @@ def setup(doc):
     st.paragraph_format.space_after=Pt(0)
     return s
 def default_reflection(r):
-    return '___/___ 人达到学习目标；___ 人需进一步指导。后续行动：________________。'
+    criteria = r['success_criteria'].rstrip('。')
+    return f'___/___ 人达标（{criteria}）。\n___ 人需进一步指导。后续行动：____________。'
 def rph_word(r,target,sk=None,sp=None,teacher=None):
     if sk is None or sp is None:_,_,sk,sp=load()
     teacher=teacher or {};doc=Document();setup(doc);doc.core_properties.title=r['title'];doc.core_properties.subject='KP2027 Bahasa Cina SJKC Tahun 1'
@@ -81,7 +82,7 @@ def rph_word(r,target,sk=None,sp=None,teacher=None):
     row_setup(t.rows[0]);l,v=t.rows[0].cells;shade(l);shade(v)
     for i,k in enumerate(('Kelas','Tarikh','Masa','Bil. Murid')):para(l,k+': '+str(teacher.get(k) or '________'),first=i==0)
     para(v,'Bahasa Cina SJKC Tahun 1 / 一年级华文',False,10,True)
-    para(v,r['unit'],False,10);para(v,r['title'],True,12)
+    para(v,f"第{r['unit_index']}单元：{r['unit']}",False,10);para(v,r['title'],True,12)
     def add(label,entries):
         row=t.add_row();row_setup(row);l,v=row.cells;shade(l);para(l,label,True,10,True)
         for i,(s,b) in enumerate(entries):para(v,s,b,10,i==0)
@@ -120,6 +121,7 @@ def validate_pdf(path,r,sk,sp):
         assert abs(p.rect.width-595.28)<2 and abs(p.rect.height-841.89)<2
         for val in [r['title'],r['objective'],r['success_criteria'],*map(sk.get,r['sk']),*map(sp.get,r['sp']),'Aktiviti 1','Aktiviti 2','Aktiviti 3','Pemulihan','Pengayaan','Refleksi','审核稿']:
             assert norm(val) in t,(r['pdp'],val)
+        assert norm(default_reflection(r)) in t,(r['pdp'],'criterion-linked reflection')
         assert '�' not in t
         assert all(4<=b[0] and 4<=b[1] and b[2]<=p.rect.width-4 and b[3]<=p.rect.height-4 for b in p.get_text('blocks'))
 def build(out):

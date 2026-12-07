@@ -31,3 +31,11 @@ No production registration, feature flag, route or LIVE change.
 216 DOCX and 216 Word-derived single-page A4 PDFs validated locally; common draft RPT 33 pages, all 216 titles and objectives checked and no blank page. Visual samples inspected. Actual school timetable and academic approval pending.
 [Annual proposed ZIP](https://drive.google.com/file/d/1cwEa0WItOFTFLpkoSYQWwtruTiEPDpEy/view), SHA256 dc34c6a1eb3659951d7811d4953190d45ad2157d29d6aa509a7de0f342aa9b60.
 Build: `python tools/annual_bc.py --output annual_draft && python tools/render_annual_bc.py`. Draft-only CI configured; not LIVE.
+
+
+## 7 December teacher-review revision — still on hold
+
+- All 216 RPH contain the actual measurable success criterion in the reflection field, not a generic goal count. Unit numbers appear with the official Chinese unit titles. Word→PDF local verification passed all 216 one-page plans.
+- Common A/B RPT preserves the verified textbook order, 21 units, 19 standards and second-half-only constraint for 4.3.1. Its 33 pages no longer include nominal lesson dates or weeks that could be mistaken for a school-specific timetable. The appendix uses the current KPM official circular, [Surat Siaran KPM Bil. 1 Tahun 2026: Kalendar Akademik 2027](https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik), and distinguishes product cutoffs from official school breaks.
+- The Deputy Minister's 26 November Hansard confirms the weekly 12-period reference, not 216 annual lessons or paired sessions. Await school timetable, teacher guide/PPPBT or academic unit allocation confirmation before public release.
+- Local archive QA: 216 RPH Word/PDF pairs, shared RPT Word/PDF, data and evidence. No routing, access/quota, web flag or production changes.

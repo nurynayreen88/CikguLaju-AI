@@ -8,7 +8,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from pathlib import Path
 from collections import Counter
-import tempfile,shutil,subprocess,hashlib,json,datetime
+import tempfile,shutil,subprocess,hashlib,json
 import fitz
 p=Path(__file__).resolve().parents[1]/'annual_draft'
 rows,sk,sp=annual()
@@ -22,8 +22,8 @@ def make_rpt():
  para(d,'Nama Sekolah: __________________________',False,13,center=True)
  para(d,'Nama Guru: __________________________',False,13,center=True)
  para(d,'Cadangan 216 sesi • 21 unit • 19 Standard Pembelajaran',False,12,center=True)
- para(d,'216课次为建议教学规划，并非官方课时分配；6课次／每个半年度为缓冲。',False,11,center=True)
- para(d,'Rujukan 12 waktu seminggu; cadangan sesi 2 × 30 minit. Urutan bersama; tarikh sebenar disesuaikan berdasarkan jadual waktu dan cuti sekolah.',False,11,center=True)
+ para(d,'216课次为建议教学顺序，并非官方全年课时分配；另备12个缓冲课次。',False,11,center=True)
+ para(d,'Satu urutan RPT bersama A/B. Sesi dua waktu ialah cadangan. Guru memadankan urutan ini dengan jadual waktu sebenar dan cuti sekolah.',False,11,center=True)
  d.add_page_break()
  h=sec.header.paragraphs[0];h.text='RPT KP2027 • Bahasa Cina SJKC Tahun 1 • DRAF SEMAKAN AKADEMIK'
  h.runs[0].font.name=FONT;h.runs[0].font.size=Pt(9)
@@ -39,21 +39,24 @@ def make_rpt():
     if head:shade(c)
     para(c,v,head,8.5,True)
    r._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
-  fill(t.rows[0],['PdP / Tarikh*','单元与课题','课本页','Standard Kandungan / Standard Pembelajaran','学习目标／达标证据'],True)
+  fill(t.rows[0],['PdP','单元与课题','课本页','Standard Kandungan / Standard Pembelajaran','学习目标／达标证据'],True)
   for r in chunk:
-   a,b=r['printed_pages'];dt=datetime.date.fromisoformat(r['date_anchor_start']);de=datetime.date.fromisoformat(r['date_anchor_end'])
-   dtstr=f'{dt:%d/%m}–{de:%d/%m}'
+   a,b=r['printed_pages']
    standards='\n'.join(x+' '+sk[x] for x in r['sk'])+'\n'+'\n'.join(x+' '+sp[x] for x in r['sp'])
-   fill(t.add_row(),[f'{r["pdp"]:03d}\n{dtstr}',f'{r["unit_index"]}. {r["unit"]}\n{r["title"]}',str(a) if a==b else f'{a}–{b}',standards,r['objective']])
+   fill(t.add_row(),[f'{r["pdp"]:03d}',f'{r["unit_index"]}. {r["unit"]}\n{r["title"]}',str(a) if a==b else f'{a}–{b}',standards,r['objective']])
   d.add_page_break()
  para(d,'Teaching references & sources / 教学参考资料',True,16)
  for s in [
  'Dokumen Kurikulum Bahasa Cina SJK Tahun 1, BPK, ISBN 978-967-420-804-2.',
  'Buku teks 语航家, ISBN 978-629-476-272-5, The Malaya Press Sdn. Bhd. Halaman pengajaran 1–127.',
- 'Takwim rasmi akademik 2027: https://www.kabinet.gov.my/storage/2026/12/Kalendar-Akademik-Tahun-2027.pdf',
- 'Hansard Dewan Rakyat 26 November 2026: 12 waktu Bahasa Cina seminggu.',
- '*Tarikh sebagai penanda blok cadangan Isnin–Jumaat, bukan hari/tarikh mengajar rasmi. Kumpulan A perlu laras Ahad–Khamis; cuti negeri dan hari kelepasan am mesti disesuaikan.',
- 'Penampan: 10–14 Mei dan 1–5 November (6 sesi setiap blok). Rekod kemajuan, pemulihan dan anjakan jika cuti berlaku, bukan sukatan baharu. Pentaksiran 17–21 Mei tidak diperuntukkan PdP.',
+ 'Takwim rasmi: Surat Siaran KPM Bil. 1 Tahun 2026 mengenai Kalendar Akademik 2027, Lampiran A–C.',
+ 'https://www.moe.gov.my/surat-siaran-kpm-bil1-tahun-2027-kalendar-akademik',
+ 'Hansard Dewan Rakyat, 26 November 2026: 12 waktu Bahasa Cina seminggu bagi SJKC Tahap 1.',
+ 'Mula persekolahan 4 Januari bagi A dan B. Urutan RPT dikongsi, tanpa tarikh PdP yang diandaikan.',
+ 'Cuti Penggal 1: A 5–13 Mac; B 6–14 Mac. Cuti pertengahan: A 21 Mei–5 Jun; B 22 Mei–6 Jun.',
+ 'Cuti Penggal 2: A 27 Ogos–4 September; B 28 Ogos–5 September. Cuti perayaan rujuk Lampiran C mengikut negeri.',
+ 'CikguLaju: sasaran pengajaran hingga 14 Mei dan 5 November. 17–21 Mei tidak diperuntukkan PdP. Ini sasaran perancangan, bukan akhir penggal rasmi.',
+ '12 sesi penampan (enam setiap separuh tahun) untuk pemulihan atau pelarasan jadual; bukan sukatan baharu.',
  '87 RPH teras, 87 latihan pengukuhan, 39 aplikasi lanjutan, 3 ulang kaji. 4.3.1 hanya separuh tahun kedua.',
  'Agihan unit cadangan, bukan jadual rasmi penerbit. Guru perlu mendapatkan pengesahan akademik sebelum penggunaan rasmi.']:
   para(d,s,False,11)
