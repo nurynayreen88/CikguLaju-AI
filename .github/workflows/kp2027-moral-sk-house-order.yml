@@ -1,0 +1,20 @@
+name: KP2027 Moral SK three-box structure
+on:
+  pull_request:
+    paths:
+      - 'tools/build_kp2027_moral_y1_rph_candidates.py'
+      - 'web/kp2027_moral_y1_rph_web.py'
+      - 'tests/test_kp2027_moral_sk_house_order.py'
+      - '.github/workflows/kp2027-moral-sk-house-order.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-web-premium.txt 'Flask>=3,<4' requests pypdf
+      - run: python -m unittest discover -s tests -p test_kp2027_moral_sk_house_order.py
