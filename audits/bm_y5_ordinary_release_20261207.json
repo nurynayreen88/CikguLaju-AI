@@ -28,20 +28,6 @@
   ],
   "pending": [
     36,
-    77,
-    78,
-    80,
-    81,
-    82,
-    83,
-    85,
-    86,
-    87,
-    88,
-    90,
-    91,
-    92,
-    94,
     95,
     96,
     98,
@@ -3417,6 +3403,678 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Kurangkan panjang petikan untuk latihan awal.",
       "enr": "Sampaikan petikan sebagai pembaca berita dan bandingkan gayanya.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 77,
+      "pdp": 77,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 13: Sikap Bertanggungjawab",
+      "title": "Kem Jati Diri",
+      "page": "98",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+      "sp": "1.1.3 — Mendengar, mentafsir dan memberikan respons terhadap soalan secara kritis dan kreatif",
+      "objective": "memberikan tiga respons lisan beralasan kepada soalan tentang pembentukan jati diri",
+      "act_titles": [
+        "Dengar soalan kem",
+        "Timbang pilihan program",
+        "Respons lisan beralasan"
+      ],
+      "acts": [
+        [
+          "Rujuk ilustrasi program jati diri dalam buku.",
+          "Murid nyatakan satu tanggungjawab yang dipegang peserta."
+        ],
+        [
+          "Guru kemukakan soalan tentang perkara yang berkesan membina disiplin.",
+          "Murid jelaskan maksud satu soalan sebelum memberi jawapan."
+        ],
+        [
+          "Pasangan bandingkan dua cadangan aktiviti kem rekaan.",
+          "Murid gunakan butiran bahan untuk menyokong atau membaiki cadangan."
+        ],
+        [
+          "Murid beri tiga respons beralasan terhadap ujaran guru.",
+          "Guru nilai tafsiran, sebab dan bahasa yang jelas."
+        ],
+        [
+          "Murid menerangkan satu idea yang berubah selepas mendengar rakan.",
+          "Guru rumus cara menilai cadangan."
+        ]
+      ],
+      "materials": "Kad situasi kem dan kad soalan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 98",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Ulang soalan dan beri rangka sebab.",
+      "enr": "Cadangkan satu program alternatif serta dua alasannya.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 78,
+      "pdp": 78,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 13: Sikap Bertanggungjawab",
+      "title": "Warisan Pantun",
+      "page": "99",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.2 — Membaca dan merujuk kamus serta media elektronik untuk mencari makna perkataan dan meneliti ejaan yang tepat mengikut susunan perkataan",
+      "objective": "menyemak makna serta ejaan empat perkataan dalam e-mel tentang warisan bermukun dengan rujukan yang sesuai",
+      "act_titles": [
+        "Kenal kata dalam e-mel",
+        "Cari dan pilih makna",
+        "Semak empat entri"
+      ],
+      "acts": [
+        [
+          "Rujuk e-mel Jimi dan paparkan tajuk Pantun Melayu Sarawak.",
+          "Murid meneka makna satu perkataan yang belum biasa."
+        ],
+        [
+          "Guru tunjuk langkah menggunakan susunan abjad atau kata dasar.",
+          "Murid bezakan istilah budaya daripada kata umum dalam e-mel."
+        ],
+        [
+          "Pasangan cari makna empat kata dan pilih takrif yang sesuai dalam konteks.",
+          "Murid catat sumber dan ejaan yang disemak."
+        ],
+        [
+          "Murid beri empat padanan bersama sumber rujukan.",
+          "Guru semak pilihan makna, sumber dan ejaan."
+        ],
+        [
+          "Murid jelaskan mengapa rujukan budaya kadangkala diperlukan selain kamus.",
+          "Guru rumus penggunaan bukti bahasa."
+        ]
+      ],
+      "materials": "Petikan e-mel, kamus atau rujukan bahasa dan budaya",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 99",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri huruf awal dan senarai dua takrif pilihan.",
+      "enr": "Bandingkan satu penggunaan dialek dengan padanan umum.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 80,
+      "pdp": 80,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 13: Sikap Bertanggungjawab",
+      "title": "Murid Misali",
+      "page": "101",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.1 — Mengubah suai puisi dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengubah suai dua pasang baris gurindam dengan pesanan yang santun dan mempersembahkannya secara kreatif",
+      "act_titles": [
+        "Kenal hubungan dua baris",
+        "Gubah pasangan nasihat",
+        "Persembah gurindam"
+      ],
+      "acts": [
+        [
+          "Paparkan model gurindam tema murid bertanggungjawab.",
+          "Murid kenal pola dua baris yang saling berkait."
+        ],
+        [
+          "Guru modelkan perubahan perkataan yang mengekalkan pesanan.",
+          "Murid memilih kata yang tidak menyindir rakan."
+        ],
+        [
+          "Pasangan rangka dua pasang baris berdasarkan situasi tugas kelas.",
+          "Murid semak perkaitan antara persoalan dengan nasihat."
+        ],
+        [
+          "Murid persembahkan dua pasang baris dan jelaskan satu pilihan diksi.",
+          "Guru semak makna, gaya dan kesantunan."
+        ],
+        [
+          "Murid kenal satu bahagian yang masih dapat diperhalus.",
+          "Guru rumus hubungan pola dan isi gurindam."
+        ]
+      ],
+      "materials": "Model gurindam buku dan kad diksi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 101",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua bahagian awal baris sebagai rangka.",
+      "enr": "Tukar pesanan kepada tema tanggungjawab di rumah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 81,
+      "pdp": 81,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 13: Sikap Bertanggungjawab",
+      "title": "Anak Watan Berjaya",
+      "page": "102",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.2 (ii) — Memahami dan menggunakan kata majmuk mengikut konteks",
+      "objective": "menerangkan makna empat kata majmuk kiasan dan menggunakan tiga daripadanya dalam ayat yang sesuai",
+      "act_titles": [
+        "Kenal makna literal dan kiasan",
+        "Tafsir menurut peristiwa",
+        "Bina tiga ayat konteks baharu"
+      ],
+      "acts": [
+        [
+          "Rujuk cerita Budiman bekerja dan membuka restoran.",
+          "Murid sebut satu tindakan yang menunjukkan usaha."
+        ],
+        [
+          "Guru bandingkan makna harfiah dengan makna kiasan seperti batu loncatan.",
+          "Murid pilih tafsiran yang sepadan dengan konteks."
+        ],
+        [
+          "Pasangan padan empat ungkapan dengan peristiwa dalam cerita.",
+          "Murid menerangkan satu kiasan tanpa mengulang ungkapannya."
+        ],
+        [
+          "Murid nyatakan empat makna dan tulis tiga ayat baharu.",
+          "Guru semak ejaan dan ketepatan konteks penggunaan."
+        ],
+        [
+          "Murid betulkan satu contoh yang maknanya terlalu harfiah.",
+          "Guru rumus cara memperoleh makna melalui situasi."
+        ]
+      ],
+      "materials": "Petikan buku dan kad maksud",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 102",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pilihan makna bagi dua ungkapan awal.",
+      "enr": "Betulkan penggunaan satu kata majmuk kiasan dalam dialog rekaan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 82,
+      "pdp": 82,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 14: Sayangi Malaysia",
+      "title": "Lawatan Patriotik",
+      "page": "103",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 — Bertutur untuk menyatakan pertimbangan dan keputusan tentang bahan multimedia secara bertatasusila mengikut konteks",
+      "objective": "menyatakan pilihan lawatan patriotik dan memberikan sekurang-kurangnya dua alasan yang berasaskan bahan multimedia",
+      "act_titles": [
+        "Baca kad lokasi",
+        "Bincang keutamaan lawatan",
+        "Keputusan lisan"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan digital tentang lokasi lawatan bersejarah.",
+          "Murid beri satu kriteria memilih tempat."
+        ],
+        [
+          "Guru modelkan cara membandingkan tujuan lawatan dengan kandungan paparan.",
+          "Murid ambil dua butiran daripada kad lokasi."
+        ],
+        [
+          "Pasangan menilai dua lokasi dan memutuskan yang lebih sesuai mengikut situasi keluarga rekaan.",
+          "Murid menghormati cadangan lain."
+        ],
+        [
+          "Murid menyatakan satu keputusan serta dua alasan berdasarkan paparan.",
+          "Guru semak pertimbangan dan bahasa yang santun."
+        ],
+        [
+          "Murid terangkan keadaan yang mungkin mengubah pilihan.",
+          "Guru rumus keputusan boleh berubah apabila tujuan berubah."
+        ]
+      ],
+      "materials": "Kad lokasi digital dan jadual perbandingan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 103",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri kriteria pilihan berupa ikon.",
+      "enr": "Cadangkan laluan yang menggabungkan dua lokasi dengan tujuan berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 83,
+      "pdp": 83,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 14: Sayangi Malaysia",
+      "title": "Pertandingan Video Patriotik",
+      "page": "104",
+      "skill": "Membaca",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan multimedia.",
+      "sp": "2.2.1 — Membaca dan memahami maklumat berdasarkan bahan multimedia untuk membuat pertimbangan dan keputusan",
+      "objective": "membandingkan tiga butiran bahan multimedia dan memilih idea video patriotik dengan dua justifikasi",
+      "act_titles": [
+        "Teliti syarat paparan",
+        "Banding cadangan tema",
+        "Pemilihan berdasarkan bukti"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan pertandingan video dalam buku.",
+          "Murid sebut perkara yang perlu diketahui sebelum mengambil bahagian."
+        ],
+        [
+          "Guru modelkan cara membaca tajuk, syarat dan maklumat penting daripada paparan.",
+          "Murid membezakan syarat dengan pilihan kreatif."
+        ],
+        [
+          "Pasangan bandingkan dua cadangan video menggunakan tiga kriteria.",
+          "Murid tunjuk butiran yang menyokong keputusan."
+        ],
+        [
+          "Murid nyatakan tiga butiran dan pilih satu idea video dengan dua justifikasi.",
+          "Guru semak ketepatan rujukan kepada paparan."
+        ],
+        [
+          "Murid kongsi satu cadangan yang perlu dibaiki supaya memenuhi syarat.",
+          "Guru rumus cara menilai pilihan berasaskan bahan."
+        ]
+      ],
+      "materials": "Paparan pertandingan dan carta kriteria",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 104",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gariskan satu syarat utama sebagai contoh.",
+      "enr": "Ubah satu cadangan supaya menepati dua syarat serentak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 85,
+      "pdp": 85,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 14: Sayangi Malaysia",
+      "title": "Wira Cilik",
+      "page": "106",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.2 — Mengubah suai cerita dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengubah dua unsur cerita Wira Cilik dan menyampaikan versi baharu dengan urutan yang jelas serta bahasa santun",
+      "act_titles": [
+        "Kenal watak dan masalah",
+        "Ubah cara watak membantu",
+        "Persembahkan cerita olahan"
+      ],
+      "acts": [
+        [
+          "Rujuk pengenalan Awang dalam cerita fiksyen.",
+          "Murid kenal pasti sifat watak yang berguna kepada masyarakat."
+        ],
+        [
+          "Guru modelkan perubahan tempat dan tindakan watak sambil mengekalkan semangat berbakti.",
+          "Murid membezakan olahan daripada menyalin cerita."
+        ],
+        [
+          "Pasangan bina aliran ringkas tentang watak melaporkan masalah alam sekitar kepada orang dewasa atau pihak berkuasa.",
+          "Murid pilih dua unsur yang mahu diubah."
+        ],
+        [
+          "Murid bercerita dengan dua perubahan yang jelas, tanpa lakonan berisiko.",
+          "Guru semak urutan dan penggunaan bahasa santun."
+        ],
+        [
+          "Murid jelaskan satu sebab perubahan itu menyokong tema tanggungjawab.",
+          "Guru rumus bahawa fiksyen boleh diolah tanpa meniru tindakan berbahaya."
+        ]
+      ],
+      "materials": "Peta cerita dan kad pilihan watak",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 106",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pilihan watak dan dua pilihan tempat.",
+      "enr": "Tambahkan satu penyelesaian lain melalui bantuan komuniti.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 86,
+      "pdp": 86,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 14: Sayangi Malaysia",
+      "title": "Uniknya Muzium Mini",
+      "page": "107",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 (i) — Memahami dan menggunakan kata ganda mengikut konteks",
+      "objective": "memilih lima daripada enam kata ganda penuh yang tepat dan menggunakan tiga daripadanya dalam tiga ayat tentang muzium",
+      "act_titles": [
+        "Kenal dasar dan pengulangan",
+        "Isi label pameran",
+        "Ayat individu"
+      ],
+      "acts": [
+        [
+          "Pamer gambar sudut muzium mini daripada buku.",
+          "Murid sebut benda yang boleh ditunjukkan dalam pameran."
+        ],
+        [
+          "Guru tunjuk cara mengulang seluruh kata dasar dan menggunakan sempang.",
+          "Murid bezakan kata dasar tunggal dengan kata ganda penuh."
+        ],
+        [
+          "Pasangan memilih kata ganda bagi enam kapsyen pameran.",
+          "Murid jelaskan kaitan kata dengan makna setiap kapsyen."
+        ],
+        [
+          "Murid pilih enam contoh dan tulis tiga ayat menggunakan kata ganda sesuai.",
+          "Guru semak lima pilihan dan tiga ayat."
+        ],
+        [
+          "Murid betulkan satu contoh yang hilang sempang.",
+          "Guru rumus ejaan kata ganda penuh."
+        ]
+      ],
+      "materials": "Gambar pameran dan kad kata",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 107",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan dua pilihan bagi setiap kapsyen.",
+      "enr": "Bandingkan makna satu ayat sebelum dan selepas penggandaan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 87,
+      "pdp": 87,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 14: Sayangi Malaysia",
+      "title": "Mari Kita Ceriakan",
+      "page": "108",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 (ii) — Memahami dan menggunakan kata ganda mengikut konteks",
+      "objective": "mengelaskan enam kata ganda separa dan membina tiga ayat menggunakan bentuk yang sesuai dalam konteks hiasan sekolah",
+      "act_titles": [
+        "Kenal bahagian yang diulang",
+        "Pilih kata untuk sudut patriotik",
+        "Ayat kategori individu"
+      ],
+      "acts": [
+        [
+          "Paparkan gambaran menghias pepondok dan sudut patriotik.",
+          "Murid menyenaraikan dua benda yang boleh digunakan."
+        ],
+        [
+          "Guru bandingkan gegantung dan kata ganda penuh contoh.",
+          "Murid tandakan bahagian kata yang mengalami penggandaan."
+        ],
+        [
+          "Pasangan mengelaskan enam kad tunggal dan berimbuhan berdasarkan bahan.",
+          "Murid sebut satu sebab bagi pengelasan yang dipilih."
+        ],
+        [
+          "Murid kelaskan enam kata dan guna tiga dalam tiga ayat yang tepat.",
+          "Guru semak bentuk dan konteks penggunaan."
+        ],
+        [
+          "Murid jelaskan satu perbezaan antara dua bentuk kata ganda.",
+          "Guru rumus bahawa bukan semua kata ganda mengulang seluruh dasar."
+        ]
+      ],
+      "materials": "Jalur kata dan gambar hiasan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 108",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan bahagian yang berulang dengan warna berlainan.",
+      "enr": "Tulis perenggan pendek yang mengandungi tiga bentuk ganda separa.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 88,
+      "pdp": 88,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Keranamu Malaysia",
+      "title": "Bahasa Asas Kewarganegaraan",
+      "page": "109",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.2 — Bertutur dan menghuraikan maklumat tersurat dan tersirat yang dikenal pasti dengan menggunakan idea yang kritis dan kreatif",
+      "objective": "menghuraikan dua maklumat tersurat dan dua inferens tentang peranan bahasa dengan satu bukti bagi setiap inferens",
+      "act_titles": [
+        "Bezakan fakta dan inferens",
+        "Huraikan peranan bahasa",
+        "Penjelasan lisan individu"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan buku tentang Bahasa Melayu sebagai bahasa kebangsaan.",
+          "Murid kenal satu fakta yang dinyatakan dalam bahan."
+        ],
+        [
+          "Guru modelkan beza menyatakan fakta daripada membuat kesimpulan tentang kegunaannya.",
+          "Murid pilih butiran yang menyokong inferens."
+        ],
+        [
+          "Pasangan bincang fungsi bahasa dalam perbualan masyarakat pelbagai latar.",
+          "Murid menyambungkan dua tafsiran dengan ayat bukti."
+        ],
+        [
+          "Murid huraikan dua fakta dan dua inferens dengan bukti masing-masing.",
+          "Guru semak ketepatan dan kejelasan."
+        ],
+        [
+          "Murid berikan satu contoh penggunaan bahasa yang mendekatkan rakan.",
+          "Guru rumus hubungan fakta dengan huraian."
+        ]
+      ],
+      "materials": "Paparan buku dan jadual fakta–inferens",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 109",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan satu inferens contoh dan dua bukti pilihan.",
+      "enr": "Bandingkan peranan bahasa dalam urusan rasmi dan aktiviti kejiranan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 90,
+      "pdp": 90,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Keranamu Malaysia",
+      "title": "Duta Kecil Malaysia",
+      "page": "112",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.4 — Menulis teks prosa yang diimlakkan",
+      "objective": "menulis satu perenggan prosa lima ayat yang diimlak dengan sekurang-kurangnya empat ayat tepat dari segi ejaan dan tanda baca",
+      "act_titles": [
+        "Kenal frasa prosanya",
+        "Latihan mendengar tanpa menyalin",
+        "Imlak perseorangan"
+      ],
+      "acts": [
+        [
+          "Baca tajuk tentang penuntut menjaga nama baik negara.",
+          "Murid nyatakan satu idea utama daripada rencana."
+        ],
+        [
+          "Guru modelkan jeda ketika mengimlakkan ayat pendek yang tidak dinilai.",
+          "Murid kenal sempadan ayat berdasarkan jeda serta makna."
+        ],
+        [
+          "Pasangan berlatih imlak dua ayat rekaan bertema perantauan.",
+          "Murid semak ejaan selepas selesai, bukan ketika mendengar."
+        ],
+        [
+          "Guru mengimlak satu perenggan lima ayat tanpa memaparkan teks.",
+          "Murid menulis sendiri dan guru semak empat ayat yang tepat."
+        ],
+        [
+          "Murid kenal satu jenis kesalahan yang perlu dilatih semula.",
+          "Guru memodelkan ejaan dan tanda baca selepas pentaksiran."
+        ]
+      ],
+      "materials": "Perenggan ciptaan guru dan buku latihan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 112",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Imlakkan satu ayat pendek dalam pecahan frasa sebelum cubaan individu.",
+      "enr": "Baiki perenggan dengan semakan akhir secara senyap.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 91,
+      "pdp": 91,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Keranamu Malaysia",
+      "title": "Warganegara Sejahtera",
+      "page": "113",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.3 — Mengubah suai seni kata lagu dengan menggunakan diksi yang sesuai dan mempersembahkannya dengan gaya yang kreatif",
+      "objective": "mengubah suai satu rangkap lagu bertema kewarganegaraan dan mempersembahkannya dengan diksi serta irama yang sesuai",
+      "act_titles": [
+        "Pilih tema dan irama",
+        "Ubah diksi rangkap",
+        "Persembahan ringkas"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi pertandingan nyanyian patriotik dalam buku.",
+          "Murid sebut satu mesej yang boleh disampaikan."
+        ],
+        [
+          "Guru modelkan cara menukar diksi tanpa mengganggu rentak.",
+          "Murid tandakan suku kata dan kata penekanan."
+        ],
+        [
+          "Pasangan menggubah rangkap asli mengikut irama yang dimodelkan.",
+          "Murid menyemak sebutan sebelum persembahan."
+        ],
+        [
+          "Murid menyanyikan satu rangkap yang diubah suai.",
+          "Guru semak pilihan diksi, rentak dan kaitan dengan tema."
+        ],
+        [
+          "Murid jelaskan satu pilihan kata yang memudahkan nyanyian.",
+          "Guru rumus kaitan makna dan irama."
+        ]
+      ],
+      "materials": "Rujukan melodi buku serta kad kata rekaan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 113",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan rangka dua baris dengan pilihan suku kata sepadan.",
+      "enr": "Tambah gerak isyarat yang menyampaikan idea rangkap.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 92,
+      "pdp": 92,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Keranamu Malaysia",
+      "title": "Kejuaraan Warga Malaysia",
+      "page": "114",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 (iii) — Memahami dan menggunakan kata ganda mengikut konteks",
+      "objective": "mengenal pasti sekurang-kurangnya lima kata ganda berentak dan menggunakan tiga daripadanya dalam tiga ayat",
+      "act_titles": [
+        "Dengar corak bunyi",
+        "Cari kata dalam berita sukan",
+        "Ayat penerapan individu"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk berita kejayaan pelumba basikal negara.",
+          "Murid sebut satu contoh perkara yang mungkin berlaku dalam perlumbaan."
+        ],
+        [
+          "Guru banding gopoh-gapah dengan ulang-alik daripada petikan.",
+          "Murid menandakan perubahan bunyi yang didengar."
+        ],
+        [
+          "Pasangan mencari lima kata ganda berentak daripada berita dan kad tambahan.",
+          "Murid padankan kata dengan makna dalam ayat asal."
+        ],
+        [
+          "Murid senaraikan lima kata dan bina tiga ayat baharu.",
+          "Guru semak pola, tanda sempang dan kesesuaian kata."
+        ],
+        [
+          "Murid sebut beza bentuk berentak dengan ganda penuh.",
+          "Guru rumus cara menyemak kata ganda dalam teks."
+        ]
+      ],
+      "materials": "Petikan berita buku dan kad kata",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 114",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan contoh bunyi dengan dua pilihan pasangan.",
+      "enr": "Cipta dialog sukan dengan dua kata daripada pola bunyi berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 94,
+      "pdp": 94,
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Keranamu Malaysia",
+      "title": "Penilaian - Bertuahnya Aku",
+      "page": "117",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.2 (ii) — Memahami dan menggunakan kata majmuk mengikut konteks",
+      "objective": "menggunakan empat kata majmuk kiasan tepat dalam empat ayat dan menjelaskan maksud dua daripadanya",
+      "act_titles": [
+        "Kenal kiasan dan petunjuk",
+        "Pilih konteks yang sepadan",
+        "Penilaian empat ayat"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk halaman penilaian Bertuahnya Aku.",
+          "Murid pilih ungkapan yang tidak membawa makna harfiah."
+        ],
+        [
+          "Guru imbas cara menemukan maksud kiasan daripada petunjuk peristiwa.",
+          "Murid membezakan tafsiran literal daripada maksud sebenar."
+        ],
+        [
+          "Pasangan padankan empat kiasan dengan empat situasi rekaan.",
+          "Murid uji penggunaan dengan membacakan contoh ayat."
+        ],
+        [
+          "Murid tulis empat ayat dan jelaskan maksud dua kiasan.",
+          "Guru semak penggunaan dan makna berdasarkan konteks."
+        ],
+        [
+          "Murid membaiki satu ayat akibat pemilihan kata yang tersasar.",
+          "Guru rekod ungkapan yang perlu dibimbing semula."
+        ]
+      ],
+      "materials": "Petikan penilaian buku dan kad situasi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 117",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan bank makna untuk empat ungkapan.",
+      "enr": "Karang dialog menggunakan dua kiasan daripada situasi berbeza.",
       "reviewed_source": true
     }
   ]
