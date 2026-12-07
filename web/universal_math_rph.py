@@ -16,6 +16,7 @@ from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 
 FLAG = "CIKGULAJU_UNIVERSAL_MATH_DELIVERY_YEARS"
 TYPE_FLAG = "CIKGULAJU_RPH_BLACK_TYPE_MATH_UNIVERSAL"
+ORDER_FLAG = "CIKGULAJU_RPH_ORDER_MATH_UNIVERSAL"
 LABELS = ("Kelas", "Tarikh", "Hari", "Masa", "Bilangan Murid")
 
 def eligible(year, subject, lesson, route):
@@ -45,6 +46,22 @@ def _compact_reviewed_math_tables(doc):
         if s.get(qn("w:lineRule")) == "auto" and s.get(qn("w:line")) == "264":
             s.set(qn("w:line"), "240")
 
+def _order_reviewed_math_fields(doc):
+    """Reorder only exact approved masters; unknown structures stay unchanged."""
+    shape = [len(t.rows) for t in doc.tables]
+    if shape not in ([1, 8, 4, 2], [1, 9, 4, 2]):
+        return
+    body = doc.tables[1]
+    labels = tuple(r.cells[0].text.strip() for r in body.rows)
+    common = ("Standard Kandungan", "Standard Pembelajaran", "Objektif Pembelajaran", "Kriteria Kejayaan")
+    if shape[1] == 9:
+        common += ("Pengetahuan Sedia Ada",)
+    if labels != common + ("Bahan Bantu Mengajar", "EMK / NILAI", "KBAT / PAK21", "Pentaksiran"):
+        return
+    rows = {r.cells[0].text.strip(): r for r in body.rows}
+    rows["Pentaksiran"]._tr.addprevious(rows["Bahan Bantu Mengajar"]._tr)
+
+
 def personalize(raw, teacher):
     from docx import Document
     if not valid_teacher_fields(teacher):
@@ -54,7 +71,8 @@ def personalize(raw, teacher):
     values = tuple(str(x or "") for x in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
     style = os.getenv(TYPE_FLAG, "1") == "1"
-    if not any(values) and not reflection and not style:
+    reorder = os.getenv(ORDER_FLAG, "0") == "1"
+    if not any(values) and not reflection and not style and not reorder:
         return raw
     doc = Document(BytesIO(raw))
     fields = doc.tables[0].cell(0, 1).paragraphs
@@ -68,6 +86,8 @@ def personalize(raw, teacher):
         if row.cells[0].text.strip() != "Refleksi" or len(paragraphs) != 1 or len(paragraphs[0].runs) != 1:
             raise ValueError("Unexpected reflection panel")
         paragraphs[0].runs[0].text = reflection
+    if reorder:
+        _order_reviewed_math_fields(doc)
     if style:
         from web.rph_black_type import apply as apply_house_type
         apply_house_type(doc)
@@ -102,3 +122,4 @@ def render(year, lesson, fmt, teacher, *, authorize, storage=None, store=None, c
     if not isinstance(pdf, bytes) or not pdf.startswith(b"%PDF-"):
         raise MaterialUnavailable("Conversion failed")
     return BytesIO(pdf)
+
