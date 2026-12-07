@@ -16,7 +16,11 @@ FLAG = "CIKGULAJU_PSV_WEB_REVIEWED_ENABLED"
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = Path("audits/psv_web_reviewed_release_20261207.json")
 AUDIT = Path("rph_standalone/psv/audits/psv_individual_210_review_20261105.csv")
-YEARS = (2, 4, 5)
+FIRST_YEARS = (2, 4, 5)
+SECOND_YEARS = (3, 6)
+YEARS = tuple(sorted(FIRST_YEARS + SECOND_YEARS))
+SECOND_MANIFEST = Path("audits/psv_web_second_editorial_20261207.json")
+SECOND_FLAG = "CIKGULAJU_PSV_WEB_SECOND_COHORT_ENABLED"
 _TIMES = (5, 15, 25, 10, 5)
 _STAGE_NAMES = ("set induksi", "aktiviti 1", "aktiviti 2", "pbd", "penutup")
 _DAY_NAMES = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
@@ -48,7 +52,7 @@ def _reviewed(root):
     records = {}
     for a in audit:
         y, n = int(a["Tahun"]), int(a["PdP"])
-        if y not in YEARS or a["Kelulusan_terbit"] != "PASSED":
+        if y not in FIRST_YEARS or a["Kelulusan_terbit"] != "PASSED":
             continue
         evidence = a["Bukti_buku"]
         if (a["Fail_RPH"] != _file(y,n).as_posix() or a["Nota_semakan_terbuka"].strip()
@@ -61,7 +65,51 @@ def _reviewed(root):
     wanted = {f"{y}/{n:03d}" for y,n in records}
     if len(wanted) != 126 or set(data["rph_sha256"]) != wanted:
         return {}
-    if set(data["rpt_sha256"]) != {str(y) for y in YEARS}:
+    if set(data["rpt_sha256"]) != {str(y) for y in FIRST_YEARS}:
+        return {}
+    return data, records
+
+@lru_cache(maxsize=4)
+def _second_reviewed(root):
+    """Separate Web-only editorial review; never reinterpret historical DRAF as PASSED."""
+    root = Path(root)
+    data = json.loads((root / SECOND_MANIFEST).read_text(encoding="utf-8"))
+    if data["audited_input_sha256"] != _digest(root / AUDIT):
+        return {}
+    if data["standards_sha256"] != _digest(root / psv.STANDARD_DESCRIPTIONS):
+        return {}
+    if set(data["rpt_sha256"]) != {"3", "6"}:
+        return {}
+    if len(data["source_pdf_sha256"]) != 6 or not all(
+        re.fullmatch(r"[a-f0-9]{64}", h) for h in data["source_pdf_sha256"].values()
+    ):
+        return {}
+    with (root / AUDIT).open(encoding="utf-8-sig", newline="") as f:
+        audit = list(csv.DictReader(f))
+    expected = {f"{y}/{n:03d}" for y in SECOND_YEARS for n in range(1,43)}
+    if set(data["records"]) != expected:
+        return {}
+    records = {}
+    for a in audit:
+        y,n = int(a["Tahun"]),int(a["PdP"])
+        if y not in SECOND_YEARS:
+            continue
+        r = data["records"][f"{y}/{n:03d}"]
+        if (a["Kelulusan_terbit"] != "BELUM_READY"
+                or a["Fail_RPH"] != _file(y,n).as_posix()
+                or r["review"] != "WEB_EDITORIAL_VISUAL_AND_DSKP"
+                or not r["notes"].strip()
+                or not r["book_pages"]
+                or not all(b["file_id"] in data["source_pdf_sha256"] and
+                           type(b["printed_page"]) is int and type(b["pdf_page"]) is int
+                           and 1 <= b["printed_page"] <= 96 and 1 <= b["pdf_page"] <= 100
+                           for b in r["book_pages"])
+                or set(r["dskp_sp_pdf_pages"]) != set(psv._codes(a["SP"],psv.SP))
+                or not all(type(i) is int and 31 <= i <= 48
+                           for i in r["dskp_sp_pdf_pages"].values())):
+            return {}
+        records[y,n] = a
+    if len(records) != 84:
         return {}
     return data, records
 
@@ -71,13 +119,20 @@ def enabled():
 def _print(value):
     return psv._print_source_text(psv._clean(value)).strip()
 
-@lru_cache(maxsize=256)
 def plan(year, n, root=ROOT):
     if type(year) is not int or year not in YEARS or type(n) is not int or n not in range(1,43):
         return None
     root = Path(root).resolve()
+    second = year in SECOND_YEARS
+    if second and os.environ.get(SECOND_FLAG, "1") != "1":
+        return None
+    return _plan(year,n,root)
+
+@lru_cache(maxsize=256)
+def _plan(year,n,root):
+    second = year in SECOND_YEARS
     try:
-        verified = _reviewed(root)
+        verified = _second_reviewed(root) if second else _reviewed(root)
         if not verified:
             return None
         data, audit = verified
@@ -85,7 +140,9 @@ def plan(year, n, root=ROOT):
         path = root / _file(year,n)
         if not evidence or data["rpt_sha256"][str(year)] != _digest(root / _rpt(year)):
             return None
-        if data["rph_sha256"][f"{year}/{n:03d}"] != _digest(path):
+        key=f"{year}/{n:03d}"
+        wanted = data["records"][key]["sha256"] if second else data["rph_sha256"][key]
+        if wanted != _digest(path):
             return None
         candidate = psv.load_candidate(year,n,preview=True,root=root)
         if not candidate or (candidate["sk"],candidate["sp"]) != (evidence["SK"],evidence["SP"]):
@@ -93,7 +150,7 @@ def plan(year, n, root=ROOT):
         raw = path.read_text(encoding="utf-8")
         row = psv._rpt(year,str(root))[n-1]
         meta = {key.casefold(): value for key,value in psv.FIELD.findall(raw)}
-        focus = str(row.get("Fokus") or evidence["Fokus_atau_aktiviti"]).strip()
+        focus = str(row.get("Fokus") or row.get("Tajuk/aktiviti PdP") or evidence["Fokus_atau_aktiviti"]).strip()
         title = str(row.get("Tajuk karya cadangan") or row.get("Tajuk unit") or "").strip()
         book = str(evidence["Rujukan_BT_dalam_RPT"]).strip()
         steps = re.findall(r"(?m)^\*\*(?:Set induksi|Aktiviti [12]|Pengukuhan/Pentaksiran(?: PBD)?|Penutup)\s*"
@@ -102,8 +159,8 @@ def plan(year, n, root=ROOT):
             return None
         candidate.update(
             title=_print(title), focus=_print(focus),
-            unit=_print(meta.get("unit") or title),
-            technique=_print(row.get("Teknik") or evidence["Teknik_atau_modul"]),
+            unit=_print(meta.get("unit") or meta.get("unit rpt 2026") or title),
+            technique=_print(row.get("Teknik") or ("" if year==6 else evidence["Teknik_atau_modul"])) ,
             book=book,
             stage_titles=(steps[1][1].strip(" –—:-") or "Bimbingan teknik",
                           steps[2][1].strip(" –—:-") or "Amali seni",
@@ -127,6 +184,28 @@ def plan(year, n, root=ROOT):
                     "pbd":"Guru semak peralihan warna dan dua unsur ruang melalui pemerhatian karya. Murid tunjuk bahagian yang menggunakan teknik basah atas basah.",
                     "penutup":"Murid sebut satu cara mengawal air semasa mencatan. Murid susun karya di ruang pengeringan dan kemas alatan.",
                 })
+        if second and year == 3 and n in (20,21,41,42):
+            ms = "4–5" if n in (20,21) else "48–49"
+            candidate["stages"]["aktiviti 1"] = (
+                f"Guru terangkan bahawa BT ms {ms} menunjukkan projek persembahan gabungan. "
+                "Untuk galeri Seni Visual ini, guru merujuk DSKP PSV ms 35–36 dan menunjukkan "
+                + ("cara memilih karya, menyediakan kapsyen dan melakar pelan galeri."
+                   if n in (20,41) else
+                   "cara menerangkan karya, memberi ulasan membina dan menjaga ruang pameran.")
+            )
+            if n in (20,41):
+                candidate["evidence"] = "Satu pelan galeri dan dua kapsyen yang sepadan dengan karya."
+                candidate["stages"]["pbd"] = "Guru menyemak lokasi yang selamat, susunan karya pada pelan serta dua kapsyen yang tepat."
+            else:
+                candidate["evidence"] = "Satu penerangan karya sendiri, satu ulasan untuk rakan dan ruang pameran dikemaskan."
+                candidate["stages"]["pbd"] = "Guru memerhati penerangan dan ulasan murid, kemudian menanda semakan kebersihan dan keselamatan."
+        if (year,n) == (6,18):
+            candidate["stages"]["aktiviti 1"] = candidate["stages"]["aktiviti 1"].replace("berancar", "berpancar")
+        if (year,n) == (6,16):
+            candidate["safety"] = (
+                "Guru uji kelancaran model demonstrasi sebelum kelas dan sediakan paksi licin prasiap. "
+                "Gunakan gam tidak panas; hentikan putaran jika komponen longgar."
+            )
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None

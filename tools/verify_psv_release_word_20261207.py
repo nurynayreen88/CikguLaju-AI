@@ -45,7 +45,7 @@ def verify(root=psv.ROOT):
                 if not all(key in text for key in ("Maklumat Kelas","Cemerlang","18/01/2027","Refleksi","Murid menerangkan","Keselamatan","Aktiviti 3","Penutup","Rujukan Buku Teks")):
                     issues.append((name,"kandungan cetak hilang"))
         assert not issues, issues
-        print(f"{len(files)} RPH PSV Word → PDF satu halaman A4; 84 RPH T3/T6 kekal ditahan.")
+        print(f"{len(files)} RPH PSV Word → PDF satu halaman A4.")
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()

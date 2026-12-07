@@ -482,7 +482,7 @@ def _psv_records(year):
             candidate = ROOT / "rph_standalone" / "psv" / f"year{year}" / f"lesson_{n:03d}.md"
             release_path = candidate if approved and candidate.is_file() and not candidate.is_symlink() else None
             reviewed = psv_reviewed.plan(year, n, ROOT) if psv_reviewed.enabled() else None
-            if reviewed:
+            if reviewed and reviewed['focus'].casefold() != title.casefold():
                 # Retain existing Unit/token identity and keep later sessions
                 # within the same unit distinguishable by their actual focus.
                 title = f"{title} • {reviewed['focus']}"
