@@ -1,0 +1,68 @@
+"""Single-table Word master for the seven source-checked ordinary Science RPH."""
+from io import BytesIO
+import re
+from docx import Document
+from docx.shared import Cm,Pt
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.table import WD_TABLE_ALIGNMENT,WD_CELL_VERTICAL_ALIGNMENT
+from dataclasses import dataclass
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+@dataclass(frozen=True)
+class Palette:
+    title: str
+    header: str
+    label: str
+    border: str
+
+def _element(tag, **attrs):
+    e = OxmlElement("w:" + tag)
+    for key, value in attrs.items():
+        e.set(qn("w:" + key), str(value))
+    return e
+
+TITLE="RANCANGAN PENGAJARAN HARIAN"
+FIELDS=("topic","sk","sp","objective","criteria","induction","activities","assessment","closure","bbm","pak21","emk","remedial_enrichment","reflection")
+LABELS=("Bidang / Tajuk","Standard Kandungan","Standard Pembelajaran","Objektif","Kriteria Kejayaan","Set Induksi","Aktiviti Utama","Pentaksiran","Penutup","BBM","PAK21 / KBAT","EMK / Nilai","Pemulihan / Pengayaan","Refleksi")
+def activity_lines(v):
+    return [(x,bool(re.fullmatch(r"Aktiviti\s+\d+\s*[:\-–—]\s*.+",x,re.I))) for x in v.splitlines()]
+def render_word(record, fields, profile):
+    palette = Palette("E4F1E5", "E4F1E5", "E4F1E5", "9AB2B7")
+    doc=Document();sec=doc.sections[0]
+    sec.page_width,sec.page_height=Cm(21),Cm(29.7)
+    sec.left_margin=sec.right_margin=Cm(1.5);sec.top_margin=sec.bottom_margin=Cm(1.25)
+    style=doc.styles["Normal"];style.font.name="Arial";style.font.size=Pt(9)
+    style.paragraph_format.space_before=style.paragraph_format.space_after=Pt(0)
+    style.paragraph_format.line_spacing=1.0
+    t=doc.add_table(rows=2+len(FIELDS),cols=3);t.style="Table Grid";t.autofit=False;t.alignment=WD_TABLE_ALIGNMENT.CENTER
+    for j,w in enumerate((4.2,7.8,6.0)):
+        t.columns[j].width=Cm(w)
+        for row in t.rows:row.cells[j].width=Cm(w)
+    pr=t._tbl.tblPr;borders=_element("tblBorders")
+    for side in ("top","left","bottom","right","insideH","insideV"):borders.append(_element(side,val="single",sz=5,color=palette.border))
+    pr.append(borders);mar=_element("tblCellMar")
+    for side,w in (("top",55),("bottom",55),("left",100),("right",100)):mar.append(_element(side,w=w,type="dxa"))
+    pr.append(mar)
+    for row in t.rows:row._tr.get_or_add_trPr().append(_element("cantSplit"))
+    def put(cell,value,*,bold=False,fill=None,size=9,center=False,activity=False):
+        cell.paragraphs[0].clear();cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+        if fill:cell._tc.get_or_add_tcPr().append(_element("shd",fill=fill,val="clear"))
+        lines=activity_lines(value) if activity else [(x,bold) for x in value.split("\n")]
+        for i,(line,strong) in enumerate(lines):
+            p=cell.paragraphs[0] if i==0 else cell.add_paragraph()
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT
+            r=p.add_run(line);r.bold=strong;r.font.name="Arial";r.font.size=Pt(size)
+    put(t.cell(0,0).merge(t.cell(0,2)),TITLE,bold=True,fill=palette.title,size=14,center=True)
+    put(t.cell(1,0).merge(t.cell(1,1)),f"SAINS SK\nTAHUN {record['year']}\n{record['title']}",bold=False,fill=palette.header,size=10)
+    labels=zip(("Kelas", "Tarikh", "Hari", "Masa", "Bil. Murid"), ("class", "date", "day", "time", "students"))
+    class_cell = t.cell(1,2)
+    put(class_cell,"Maklumat Kelas\n"+"\n".join(
+        f"{label}\t: {profile.get(key) or chr(95) * 18}" for label, key in labels),
+        bold=True,fill=palette.header)
+    for p in class_cell.paragraphs[1:]:
+        p.paragraph_format.tab_stops.add_tab_stop(Cm(1.6))
+        p.runs[0].bold=False
+    for i,(key,label) in enumerate(zip(FIELDS,LABELS),2):
+        put(t.cell(i,0),label,bold=True,fill=palette.label)
+        put(t.cell(i,1).merge(t.cell(i,2)),fields[key] if key!="reflection" else fields[key] or "\n\n",activity=key=="activities")
+    out=BytesIO();doc.save(out);return out.getvalue()

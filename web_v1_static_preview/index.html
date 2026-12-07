@@ -3279,7 +3279,7 @@ async function populateMaterialList(){
    const data=await result.json().catch(()=>({}));
    if(!isCurrent())return;
    if(updateRphTrialFromDenial(data))return;
-   if(result.ok&&data.available===true&&["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed","psv-sk-ordinary-reviewed","english-y5-teacher-reviewed-web"].includes(data.generator)){
+   if(result.ok&&data.available===true&&["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed","psv-sk-ordinary-reviewed","english-y5-teacher-reviewed-web","sains-sk-y23-ordinary-reviewed"].includes(data.generator)){
     verifiedRphKey=key;
     verifiedRphFormats=Array.isArray(data.formats)?
       data.formats.filter(f=>["word","pdf"].includes(f)):["word","pdf"];
@@ -3878,7 +3878,7 @@ async function checkRphAvailability(){
      body.error||"RPH bagi Lesson/PdP ini belum tersedia.");
   }
   const body=await response.json();
-  if(body.available!==true||!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed","psv-sk-ordinary-reviewed","english-y5-teacher-reviewed-web"].includes(body.generator))
+  if(body.available!==true||!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed","psv-sk-ordinary-reviewed","english-y5-teacher-reviewed-web","sains-sk-y23-ordinary-reviewed"].includes(body.generator))
    throw Error("Sumber RPH belum tersedia.");
   const formats=Array.isArray(body.formats)?body.formats.filter(f=>["word","pdf"].includes(f)):["word","pdf"];
   if(!formats.length)throw Error("Tiada format RPH disahkan untuk PdP ini.");
@@ -3933,7 +3933,7 @@ async function generateRphFile(format){
   const mime=response.headers.get("content-type")||"";
   if(!mime.includes(isPdf?"application/pdf":"wordprocessingml"))
     throw Error("Format dokumen RPH tidak sah.");
-  if(!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed","psv-sk-ordinary-reviewed","english-y5-teacher-reviewed-web"].includes(response.headers.get("X-RPH-Generator")))
+  if(!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed","psv-sk-ordinary-reviewed","english-y5-teacher-reviewed-web","sains-sk-y23-ordinary-reviewed"].includes(response.headers.get("X-RPH-Generator")))
     throw Error("Dokumen bukan daripada penjana RPH yang disahkan.");
   const blob=await response.blob();
   if(blob.size<1000||blob.size>15*1024*1024)
