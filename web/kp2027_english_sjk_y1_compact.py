@@ -7,6 +7,7 @@ from copy import deepcopy
 from functools import lru_cache
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -437,6 +438,9 @@ def render_pair(number, fields, config, converter=None):
     from web import rpt_word_master_remote
     raw,rows=source.load_private(config["supabase_url"],config["supabase_key"])
     word,expected=rph_word(raw,rows,number,fields)
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_SJK") == "1":
+        from web.rph_black_type import normalize_word_master
+        word = normalize_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
     return word,verify_rph(pdf,expected)
 

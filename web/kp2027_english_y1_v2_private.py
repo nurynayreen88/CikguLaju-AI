@@ -6,6 +6,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from zipfile import ZipFile
 import json
+import os
 
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED"
 LABEL = "V2 (Text Book Based)"
@@ -177,6 +178,9 @@ def render_pair(number,fields,config,converter=None):
     row=rows[number]
     with ZipFile(BytesIO(raw)) as z:
         word,expected=personalize(verify_member(z,row,"word"),row,fields)
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_BOOK") == "1":
+        from web.rph_black_type import normalize_word_master
+        word = normalize_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=22)
     with fitz.open(stream=pdf,filetype="pdf") as doc:
         if len(doc)!=1 or abs(doc[0].rect.width-595.28)>2 or abs(doc[0].rect.height-841.89)>2:
