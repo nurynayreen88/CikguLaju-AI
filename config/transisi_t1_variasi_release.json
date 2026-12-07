@@ -1,0 +1,1840 @@
+{
+  "release": "variasi-20261207",
+  "lessons": [
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kenali Saya",
+      "title": "Nama dan tempat beg",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B01",
+        "B03"
+      ],
+      "file": "pdp/kenali-saya/nama-dan-tempat-beg.zip",
+      "bytes": 512741,
+      "sha256": "87ea6b95c2f1ce192ea1435e6f6f67e1af9cb4bf094d31f998a452a95ae848d6"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kenali Saya",
+      "title": "Jom kenal nama",
+      "minutes": 30,
+      "worksheets": [
+        8
+      ],
+      "templates": [
+        "B01",
+        "B16"
+      ],
+      "file": "pdp/kenali-saya/jom-kenal-nama.zip",
+      "bytes": 1150397,
+      "sha256": "f68be781e8762a13b98519a94f355a5c3882ab0a3b786f2f11ff274eaefc7180"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kenali Saya",
+      "title": "Gerak dan berhenti",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05"
+      ],
+      "file": "pdp/kenali-saya/gerak-dan-berhenti.zip",
+      "bytes": 154344,
+      "sha256": "31062297714a641c0f163be3c8d33c0fa28585c88f513e5ed645bb15fb9a69b6"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kenali Saya",
+      "title": "Kad nama dan sapaan",
+      "minutes": 60,
+      "worksheets": [],
+      "templates": [
+        "B01",
+        "B03",
+        "B04"
+      ],
+      "file": "pdp/kenali-saya/kad-nama-dan-sapaan.zip",
+      "bytes": 633838,
+      "sha256": "8e3382c9c33a8b755d24328f27de33b451af16329327b0768620a4234912878b"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kenali Saya",
+      "title": "Jejak tempat di kelas",
+      "minutes": 60,
+      "worksheets": [],
+      "templates": [
+        "B01",
+        "B03",
+        "B08"
+      ],
+      "file": "pdp/kenali-saya/jejak-tempat-di-kelas.zip",
+      "bytes": 699117,
+      "sha256": "d640d6248dd6c4c012c20a39b811a2ff2064645533e66bcfeebfcb79766eff76"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kenali Saya",
+      "title": "Kenali Saya",
+      "minutes": 60,
+      "worksheets": [
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "templates": [
+        "B01",
+        "B10",
+        "B36"
+      ],
+      "file": "pdp/kenali-saya/kenali-saya.zip",
+      "bytes": 2135073,
+      "sha256": "5ad7dd0018b0728b10a4a4d2ae147178332310db99c25459b9a4197d5cfe766b"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Keluarga Saya",
+      "title": "Kemas selepas guna",
+      "minutes": 30,
+      "worksheets": [
+        11
+      ],
+      "templates": [
+        "B03",
+        "B07"
+      ],
+      "file": "pdp/keluarga-saya/kemas-selepas-guna.zip",
+      "bytes": 3390002,
+      "sha256": "0105a582d82932bbc3bd414f244dfe6d98201629eeecc954f5b9e867ea183308"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Keluarga Saya",
+      "title": "Cara membantu",
+      "minutes": 30,
+      "worksheets": [
+        14
+      ],
+      "templates": [
+        "B07",
+        "B16",
+        "B35"
+      ],
+      "file": "pdp/keluarga-saya/cara-membantu.zip",
+      "bytes": 1196666,
+      "sha256": "8b9b03ff185880e2f8f65e6bedaef12a1a57fff00006a235921c5b18f4faa175"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Keluarga Saya",
+      "title": "Hantar ke bekas",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05",
+        "B07"
+      ],
+      "file": "pdp/keluarga-saya/hantar-ke-bekas.zip",
+      "bytes": 483979,
+      "sha256": "493d836b9d8961d62e6d637c04f49217319806742794e5b1dd4c7aa785d5a9e1"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Keluarga Saya",
+      "title": "Padankan barang dengan bekas",
+      "minutes": 60,
+      "worksheets": [],
+      "templates": [
+        "B03",
+        "B07",
+        "B37"
+      ],
+      "file": "pdp/keluarga-saya/padankan-barang-dengan-bekas.zip",
+      "bytes": 743932,
+      "sha256": "a3d7bbaf20b10cc17397c72262244d5ae95e9e15d9915f5a2eabdcc4a7ba5126"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Keluarga Saya",
+      "title": "Bantu kawan mengemas",
+      "minutes": 60,
+      "worksheets": [],
+      "templates": [
+        "B03",
+        "B06",
+        "B37"
+      ],
+      "file": "pdp/keluarga-saya/bantu-kawan-mengemas.zip",
+      "bytes": 606973,
+      "sha256": "33cb96068b28112a884997a84ea59a38cc655d70a7aac5ec66937ed7f13e3be4"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Keluarga Saya",
+      "title": "Keluarga Saya",
+      "minutes": 60,
+      "worksheets": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "templates": [
+        "B07",
+        "B37"
+      ],
+      "file": "pdp/keluarga-saya/keluarga-saya.zip",
+      "bytes": 3759043,
+      "sha256": "4eaf3166313834ea84547fc95ab381372405636049efe7add2a5effdd7b80675"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Sekolah Saya",
+      "title": "Sebelum belajar",
+      "minutes": 30,
+      "worksheets": [
+        15
+      ],
+      "templates": [
+        "B04",
+        "B37"
+      ],
+      "file": "pdp/sekolah-saya/sebelum-belajar.zip",
+      "bytes": 1202287,
+      "sha256": "8f2c845754211b8e3802cbffd94a6ea68efeffb0b7bb6f24fd2c877a49525fd9"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Sekolah Saya",
+      "title": "Tanya dengan sopan",
+      "minutes": 30,
+      "worksheets": [
+        18
+      ],
+      "templates": [
+        "B05",
+        "B16",
+        "B35"
+      ],
+      "file": "pdp/sekolah-saya/tanya-dengan-sopan.zip",
+      "bytes": 1095091,
+      "sha256": "1155bca6308d1095d632f1d0a394ec7db5d963dea729d0ba31a9c868ca00eae2"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Sekolah Saya",
+      "title": "Laluan berpandu",
+      "minutes": 30,
+      "worksheets": [
+        16
+      ],
+      "templates": [
+        "B05"
+      ],
+      "file": "pdp/sekolah-saya/laluan-berpandu.zip",
+      "bytes": 553355,
+      "sha256": "d2bd6011d47e3c7bd44aa8391f8ce3959f3a923185e4c9cf848a1788134924cd"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Sekolah Saya",
+      "title": "Lawatan kenal tempat sekolah",
+      "minutes": 60,
+      "worksheets": [],
+      "templates": [
+        "B02",
+        "B08"
+      ],
+      "file": "pdp/sekolah-saya/lawatan-kenal-tempat-sekolah.zip",
+      "bytes": 433171,
+      "sha256": "133208c5f5fc26f8378e11db01849aaa62efb92a37e0dfee88ed3a3d03bdad61"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Sekolah Saya",
+      "title": "Laluan dan tempat minta bantuan",
+      "minutes": 60,
+      "worksheets": [],
+      "templates": [
+        "B02",
+        "B08"
+      ],
+      "file": "pdp/sekolah-saya/laluan-dan-tempat-minta-bantuan.zip",
+      "bytes": 433329,
+      "sha256": "ce68fda0c10da11e5ffb08adb101d500ee76b2b0a79fbc9a23e484e9057e953f"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Sekolah Saya",
+      "title": "Sekolah Saya",
+      "minutes": 60,
+      "worksheets": [
+        15,
+        17,
+        18,
+        19
+      ],
+      "templates": [
+        "B04",
+        "B10",
+        "B37"
+      ],
+      "file": "pdp/sekolah-saya/sekolah-saya.zip",
+      "bytes": 1904305,
+      "sha256": "f7816f7818d1485e0e3e06855ca5aea6ab7232dfb316fa615b6d72ab623a5a9b"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kawan Baharu",
+      "title": "Giliran bahan kelas",
+      "minutes": 30,
+      "worksheets": [
+        22
+      ],
+      "templates": [
+        "B06",
+        "B10"
+      ],
+      "file": "pdp/kawan-baharu/giliran-bahan-kelas.zip",
+      "bytes": 631131,
+      "sha256": "b46dc473ab9fc1b9bd19e40b9970b653cc3c7a1849ed7c7ad7a1446548b8f9cf"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kawan Baharu",
+      "title": "Boleh saya pinjam?",
+      "minutes": 30,
+      "worksheets": [
+        23
+      ],
+      "templates": [
+        "B09",
+        "B35"
+      ],
+      "file": "pdp/kawan-baharu/boleh-saya-pinjam.zip",
+      "bytes": 891598,
+      "sha256": "8bb330d15911baeeba2129db27e6e148744a8d0863d2f65d109e5927ff002b37"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kawan Baharu",
+      "title": "Guling dan tunggu",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05",
+        "B06"
+      ],
+      "file": "pdp/kawan-baharu/guling-dan-tunggu.zip",
+      "bytes": 266888,
+      "sha256": "68b1499b3c2015ad3c7fc8599245d8381161c50670e8dba99dd6d907590c8037"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kawan Baharu",
+      "title": "Bina menara bergilir",
+      "minutes": 60,
+      "worksheets": [
+        25
+      ],
+      "templates": [
+        "B06",
+        "B10",
+        "B22"
+      ],
+      "file": "pdp/kawan-baharu/bina-menara-bergilir.zip",
+      "bytes": 1231924,
+      "sha256": "f5bb25657061d115d7584a03359f133bf021967677409511bdeb28a787497d83"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kawan Baharu",
+      "title": "Kongsi blok dan bina bersama",
+      "minutes": 60,
+      "worksheets": [
+        25
+      ],
+      "templates": [
+        "B06",
+        "B09",
+        "B22"
+      ],
+      "file": "pdp/kawan-baharu/kongsi-blok-dan-bina-bersama.zip",
+      "bytes": 1114519,
+      "sha256": "11431e23ab1461cf8b011e47936dd59a90be84143afe75eb8fa549f1ff0098d7"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Kawan Baharu",
+      "title": "Kawan Baharu",
+      "minutes": 60,
+      "worksheets": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "templates": [
+        "B06",
+        "B22",
+        "B35"
+      ],
+      "file": "pdp/kawan-baharu/kawan-baharu.zip",
+      "bytes": 2392856,
+      "sha256": "cbcbb9742e17d2c869b19162b8cdc9ed19dcb05c71e94b8f35bf9833554cbf31"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jari Pintar",
+      "title": "Stesen alat selamat",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B03",
+        "B10"
+      ],
+      "file": "pdp/jari-pintar/stesen-alat-selamat.zip",
+      "bytes": 585452,
+      "sha256": "e5f194e28ab65b329f1ef9273055855577869b9e9aa68a1bdc32c9eadde67590"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jari Pintar",
+      "title": "Garis dalam gambar",
+      "minutes": 30,
+      "worksheets": [
+        27
+      ],
+      "templates": [
+        "B11",
+        "B16"
+      ],
+      "file": "pdp/jari-pintar/garis-dalam-gambar.zip",
+      "bytes": 943810,
+      "sha256": "f0fecfeffd36e57c061b57cc367e69477dac005b25e9043d1cac68f44bf03089"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jari Pintar",
+      "title": "Jari bergerak",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B11"
+      ],
+      "file": "pdp/jari-pintar/jari-bergerak.zip",
+      "bytes": 133698,
+      "sha256": "b538ce3d6265d105b6ab4f28932bbdf77409998096c86381736e8a28132719f7"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jari Pintar",
+      "title": "Cap dan jejak jari",
+      "minutes": 60,
+      "worksheets": [
+        29
+      ],
+      "templates": [
+        "B11",
+        "B19"
+      ],
+      "file": "pdp/jari-pintar/cap-dan-jejak-jari.zip",
+      "bytes": 573659,
+      "sha256": "c172b262d36254473ab9144e0565d72e058c76cd5d261c7cad4d889f47578948"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jari Pintar",
+      "title": "Padankan jalur dan kemas bahan",
+      "minutes": 60,
+      "worksheets": [
+        29
+      ],
+      "templates": [
+        "B11",
+        "B22"
+      ],
+      "file": "pdp/jari-pintar/padankan-jalur-dan-kemas-bahan.zip",
+      "bytes": 593751,
+      "sha256": "d8418032c521a08e9099dfef7c0eb9b3b525a0c368d3d46cbb3bf1895c877486"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jari Pintar",
+      "title": "Jari Pintar",
+      "minutes": 60,
+      "worksheets": [
+        27,
+        29,
+        31,
+        32
+      ],
+      "templates": [
+        "B11",
+        "B22"
+      ],
+      "file": "pdp/jari-pintar/jari-pintar.zip",
+      "bytes": 780935,
+      "sha256": "d226f4268cf87900e5c90b7133bd6c5753af8c20b1eaaec0a0db7e577e0bc75d"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Huruf",
+      "title": "Label bunyi di kelas",
+      "minutes": 30,
+      "worksheets": [
+        34
+      ],
+      "templates": [
+        "B12",
+        "B13"
+      ],
+      "file": "pdp/dunia-huruf/label-bunyi-di-kelas.zip",
+      "bytes": 1350083,
+      "sha256": "a5e989c93e9a40a53d9a2a0e4f8b3b4afa9e2b47549b95a543d3605ee8d74fad"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Huruf",
+      "title": "Jom Baca bunyi awal",
+      "minutes": 30,
+      "worksheets": [
+        33
+      ],
+      "templates": [
+        "B13",
+        "B16"
+      ],
+      "file": "pdp/dunia-huruf/jom-baca-bunyi-awal.zip",
+      "bytes": 1881491,
+      "sha256": "52c8ff206007eb1ca34628a7536318070cf500d94b1f3da1a87bfe6bdd022e4d"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Huruf",
+      "title": "Tangkap isyarat bunyi",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05",
+        "B13"
+      ],
+      "file": "pdp/dunia-huruf/tangkap-isyarat-bunyi.zip",
+      "bytes": 888713,
+      "sha256": "ef4e8fc311bc4b68ae520177b6498d24967e6d10d1b95fc3869ee60aedd47865"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Huruf",
+      "title": "Asingkan objek mengikut bunyi",
+      "minutes": 60,
+      "worksheets": [
+        34
+      ],
+      "templates": [
+        "B13",
+        "B21"
+      ],
+      "file": "pdp/dunia-huruf/asingkan-objek-mengikut-bunyi.zip",
+      "bytes": 1328839,
+      "sha256": "e32d50b10be1c485329be4c80fb25d3620e185e02dd7af6d12fbe8d52261c06d"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Huruf",
+      "title": "Semak objek berbunyi sama",
+      "minutes": 60,
+      "worksheets": [
+        34
+      ],
+      "templates": [
+        "B13",
+        "B21"
+      ],
+      "file": "pdp/dunia-huruf/semak-objek-berbunyi-sama.zip",
+      "bytes": 1328964,
+      "sha256": "d947232d1ba817790bc48eb87e101f821babe6637c2bd68f7a58dc40961ae5f5"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Huruf",
+      "title": "Dunia Huruf",
+      "minutes": 60,
+      "worksheets": [
+        33,
+        34,
+        37,
+        38
+      ],
+      "templates": [
+        "B12",
+        "B13"
+      ],
+      "file": "pdp/dunia-huruf/dunia-huruf.zip",
+      "bytes": 2830929,
+      "sha256": "c1862e6ad6846100465acbd22073fcb2793b3bc51971b9aada1a7f792f561244"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Bunyi dan Suku Kata",
+      "title": "Dengar dan sedia",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05",
+        "B14"
+      ],
+      "file": "pdp/bunyi-dan-suku-kata/dengar-dan-sedia.zip",
+      "bytes": 836362,
+      "sha256": "de8063afb05a9d4908ab57efbfc21488467065b1380ad622adb040be0ac34182"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Bunyi dan Suku Kata",
+      "title": "Suku kata haiwan",
+      "minutes": 30,
+      "worksheets": [
+        44
+      ],
+      "templates": [
+        "B14",
+        "B15",
+        "B19"
+      ],
+      "file": "pdp/bunyi-dan-suku-kata/suku-kata-haiwan.zip",
+      "bytes": 1264855,
+      "sha256": "a2b9e65b411a66fdb60d08b8917319a9ee6937a67cdd9ea371700973d3f1dc2b"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Bunyi dan Suku Kata",
+      "title": "Rentak tubuh",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B15",
+        "B34"
+      ],
+      "file": "pdp/bunyi-dan-suku-kata/rentak-tubuh.zip",
+      "bytes": 359036,
+      "sha256": "2aab5ee9b6ba251ac71ac70c9e6e161ce6a14976579d6f60009a819b484416c8"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Bunyi dan Suku Kata",
+      "title": "Teka haiwan melalui gerak",
+      "minutes": 60,
+      "worksheets": [
+        39
+      ],
+      "templates": [
+        "B14",
+        "B34"
+      ],
+      "file": "pdp/bunyi-dan-suku-kata/teka-haiwan-melalui-gerak.zip",
+      "bytes": 1558523,
+      "sha256": "b8a2bf5cb545626e1a263e9b32e4946978de2d184e3f79f193b57817ea3a8661"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Bunyi dan Suku Kata",
+      "title": "Tepuk nama haiwan",
+      "minutes": 60,
+      "worksheets": [
+        39
+      ],
+      "templates": [
+        "B14",
+        "B15",
+        "B19"
+      ],
+      "file": "pdp/bunyi-dan-suku-kata/tepuk-nama-haiwan.zip",
+      "bytes": 1560643,
+      "sha256": "352ac87154e6c45937b5b40caac5fa11558c9e6734836583ec26f5e61e844146"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Bunyi dan Suku Kata",
+      "title": "Bunyi dan Suku Kata",
+      "minutes": 60,
+      "worksheets": [
+        39,
+        40,
+        41,
+        42,
+        44
+      ],
+      "templates": [
+        "B14",
+        "B15",
+        "B19",
+        "B38"
+      ],
+      "file": "pdp/bunyi-dan-suku-kata/bunyi-dan-suku-kata.zip",
+      "bytes": 4223163,
+      "sha256": "7d65e2e1a529773e6a262048fe0b5a574a938945e8e72278a592719af9e45800"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Mari Membaca",
+      "title": "Bahan Jom Baca",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B03",
+        "B16"
+      ],
+      "file": "pdp/mari-membaca/bahan-jom-baca.zip",
+      "bytes": 631407,
+      "sha256": "3552bb6890c2f32b478242cdf516c7c4a52cb0f8c5e179ad2aac1c8db6cba50b"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Mari Membaca",
+      "title": "Gambar bagi ayat",
+      "minutes": 30,
+      "worksheets": [
+        47
+      ],
+      "templates": [
+        "B10",
+        "B16",
+        "B17"
+      ],
+      "file": "pdp/mari-membaca/gambar-bagi-ayat.zip",
+      "bytes": 1351953,
+      "sha256": "e2cd328f92d80cf7ae60341f38162dcc46e3c8e56919c523c3f1d5beb19c4911"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Mari Membaca",
+      "title": "Ikut posisi",
+      "minutes": 30,
+      "worksheets": [
+        50
+      ],
+      "templates": [
+        "B05",
+        "B17"
+      ],
+      "file": "pdp/mari-membaca/ikut-posisi.zip",
+      "bytes": 602128,
+      "sha256": "5a29a99fa204741db86284faffe4cbc29dd462283f8e0ebe238bd67c9e3eb50c"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Mari Membaca",
+      "title": "Dengar ujaran, padan gambar",
+      "minutes": 60,
+      "worksheets": [
+        48
+      ],
+      "templates": [
+        "B02",
+        "B10",
+        "B16"
+      ],
+      "file": "pdp/mari-membaca/dengar-ujaran-padan-gambar.zip",
+      "bytes": 971779,
+      "sha256": "b1c7ca69ab37433a16791e9271d80b6ddd7d10d82b1dd4643371e4c5da191d77"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Mari Membaca",
+      "title": "Beri petunjuk melalui gambar",
+      "minutes": 60,
+      "worksheets": [
+        48
+      ],
+      "templates": [
+        "B10",
+        "B16",
+        "B17"
+      ],
+      "file": "pdp/mari-membaca/beri-petunjuk-melalui-gambar.zip",
+      "bytes": 931521,
+      "sha256": "6752fbf80f726efe463662f27bdcd401052c45ab41daf0522a5b8f1e85b6b69a"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Mari Membaca",
+      "title": "Mari Membaca",
+      "minutes": 60,
+      "worksheets": [
+        45,
+        46,
+        47,
+        48,
+        50
+      ],
+      "templates": [
+        "B10",
+        "B16",
+        "B17"
+      ],
+      "file": "pdp/mari-membaca/mari-membaca.zip",
+      "bytes": 5015680,
+      "sha256": "dc87f519fc36b1920435fbba5377e5622180e83429ac4ee07c1607addc5bf9fa"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Nombor",
+      "title": "Kira barang masuk",
+      "minutes": 30,
+      "worksheets": [
+        53
+      ],
+      "templates": [
+        "B19",
+        "B20"
+      ],
+      "file": "pdp/dunia-nombor/kira-barang-masuk.zip",
+      "bytes": 1206274,
+      "sha256": "c8d62014b3f9a55807240df9e830cbdfa083defbf0ae16715639c8db5991d8d7"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Nombor",
+      "title": "Nombor yang saya nampak",
+      "minutes": 30,
+      "worksheets": [
+        51
+      ],
+      "templates": [
+        "B18",
+        "B19"
+      ],
+      "file": "pdp/dunia-nombor/nombor-yang-saya-nampak.zip",
+      "bytes": 208036,
+      "sha256": "ebb3999f09d0d551ba6131ecbd6055ec1cf70524391d371443bd260c5bc86496"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Nombor",
+      "title": "Langkah dan kira",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05",
+        "B18"
+      ],
+      "file": "pdp/dunia-nombor/langkah-dan-kira.zip",
+      "bytes": 155112,
+      "sha256": "0427251457d2c4cc0d22421dcdb8a2ac4a9d58cefc91826ca36827d9769226ed"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Nombor",
+      "title": "Bina kumpulan objek",
+      "minutes": 60,
+      "worksheets": [
+        55
+      ],
+      "templates": [
+        "B18",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/dunia-nombor/bina-kumpulan-objek.zip",
+      "bytes": 209402,
+      "sha256": "da56d4ccefc5dda5b2f980d6785d132303227528ff82d05a203fac2a3ee11ba6"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Nombor",
+      "title": "Ubah susunan, kekalkan bilangan",
+      "minutes": 60,
+      "worksheets": [
+        55
+      ],
+      "templates": [
+        "B18",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/dunia-nombor/ubah-susunan-kekalkan-bilangan.zip",
+      "bytes": 209508,
+      "sha256": "7cec75cafb4b4a44bfd49a33762bb1543d378b24e54bd5bca2aa607b623f8706"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Dunia Nombor",
+      "title": "Dunia Nombor",
+      "minutes": 60,
+      "worksheets": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "templates": [
+        "B18",
+        "B19",
+        "B20"
+      ],
+      "file": "pdp/dunia-nombor/dunia-nombor.zip",
+      "bytes": 1874019,
+      "sha256": "d1d7311dd15c75dbbeb3d2a4b0a3a22ffd845c7213bfb8f6e9f4e95cee1480b8"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jom Mengira",
+      "title": "Agih dan pulang sama rata",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B02",
+        "B06",
+        "B19"
+      ],
+      "file": "pdp/jom-mengira/agih-dan-pulang-sama-rata.zip",
+      "bytes": 309376,
+      "sha256": "8b1451c29120e7898823ddda4462d4557a849e17f4c83724e35c5b748f650542"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jom Mengira",
+      "title": "Sama atau lebih",
+      "minutes": 30,
+      "worksheets": [
+        58
+      ],
+      "templates": [
+        "B16",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/jom-mengira/sama-atau-lebih.zip",
+      "bytes": 1121040,
+      "sha256": "74cd1d832b16da1782adeac8a5713fa91652f2eb3e9ce6843be12b292df4e5b6"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jom Mengira",
+      "title": "Rakan sepadan",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B05",
+        "B22"
+      ],
+      "file": "pdp/jom-mengira/rakan-sepadan.zip",
+      "bytes": 155355,
+      "sha256": "e0d500bdb631338966d0a97f959bd41f2db7d26e8ca766d11eddff9fd1da68dd"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jom Mengira",
+      "title": "Agih empat sama rata",
+      "minutes": 60,
+      "worksheets": [
+        62
+      ],
+      "templates": [
+        "B06",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/jom-mengira/agih-empat-sama-rata.zip",
+      "bytes": 914365,
+      "sha256": "c96874dd46ef53aee52877b01d7d9f34101abe796be32cba58fbcb7d45daea66"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jom Mengira",
+      "title": "Agih enam dan semak semula",
+      "minutes": 60,
+      "worksheets": [
+        62
+      ],
+      "templates": [
+        "B06",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/jom-mengira/agih-enam-dan-semak-semula.zip",
+      "bytes": 914601,
+      "sha256": "d58d176e69f53c3628f6e864c788b4c93f0a4b1d312aa2987e7714c8b3a72161"
+    },
+    {
+      "phase": "Fasa Penyesuaian",
+      "theme": "Jom Mengira",
+      "title": "Jom Mengira",
+      "minutes": 60,
+      "worksheets": [
+        58,
+        60,
+        61,
+        62
+      ],
+      "templates": [
+        "B19",
+        "B20",
+        "B21"
+      ],
+      "file": "pdp/jom-mengira/jom-mengira.zip",
+      "bytes": 1426182,
+      "sha256": "b278e632789176cfa635cb4a623818c1a52c1da8edf0b931680cdcb0844aca45"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Bentuk di Sekeliling",
+      "title": "Bentuk di tangan",
+      "minutes": 30,
+      "worksheets": [
+        68
+      ],
+      "templates": [
+        "B22"
+      ],
+      "file": "pdp/bentuk-di-sekeliling/bentuk-di-tangan.zip",
+      "bytes": 1166115,
+      "sha256": "9a161f1688bf1162e316a41d989e43d0a84c6d80af328c6e74a8a0bd3816c0ba"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Bentuk di Sekeliling",
+      "title": "Pasangan bentuk sebenar",
+      "minutes": 30,
+      "worksheets": [
+        65
+      ],
+      "templates": [
+        "B22"
+      ],
+      "file": "pdp/bentuk-di-sekeliling/pasangan-bentuk-sebenar.zip",
+      "bytes": 466208,
+      "sha256": "a21ba533d0749b643a2f2a4a3165c642c91e8de328e7f0f19a2a7502dc0d2676"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Bentuk di Sekeliling",
+      "title": "Rumah daripada kad",
+      "minutes": 30,
+      "worksheets": [
+        66
+      ],
+      "templates": [
+        "B22",
+        "B23"
+      ],
+      "file": "pdp/bentuk-di-sekeliling/rumah-daripada-kad.zip",
+      "bytes": 205464,
+      "sha256": "bd8acef0b9c589d7fac081cc340867ecd96727e1dd2e84b6ec42eec3519a62c2"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Bentuk di Sekeliling",
+      "title": "Jejak dan kira sisi",
+      "minutes": 30,
+      "worksheets": [
+        68
+      ],
+      "templates": [
+        "B22"
+      ],
+      "file": "pdp/bentuk-di-sekeliling/jejak-dan-kira-sisi.zip",
+      "bytes": 1166123,
+      "sha256": "791093e21fe7642760bef287231339408c3fa662d5bc2247613da5f0c579a08c"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Bentuk di Sekeliling",
+      "title": "Bentuk di Sekeliling",
+      "minutes": 60,
+      "worksheets": [
+        63,
+        65,
+        66,
+        68
+      ],
+      "templates": [
+        "B22",
+        "B23"
+      ],
+      "file": "pdp/bentuk-di-sekeliling/bentuk-di-sekeliling.zip",
+      "bytes": 1934464,
+      "sha256": "6fa7aca609787baae2bb47b2f0b2c2b28e2b8c307e3c6427ce14dbb161e16407"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Corak Menarik",
+      "title": "Cerita pola ringkas",
+      "minutes": 30,
+      "worksheets": [],
+      "templates": [
+        "B16",
+        "B22"
+      ],
+      "file": "pdp/corak-menarik/cerita-pola-ringkas.zip",
+      "bytes": 483159,
+      "sha256": "3da71e5049372761a4bd8bf8b15afde5c822088cd014a49be3c317943cb9b6bb"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Corak Menarik",
+      "title": "Baiki petak hilang",
+      "minutes": 30,
+      "worksheets": [
+        71
+      ],
+      "templates": [
+        "B19",
+        "B22",
+        "B23"
+      ],
+      "file": "pdp/corak-menarik/baiki-petak-hilang.zip",
+      "bytes": 425692,
+      "sha256": "45ef488d7b1685a33a18942b1e7f047a71b8e2186b18259fd3d56920eaea1fff"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Corak Menarik",
+      "title": "Tukar pola jadi gerak",
+      "minutes": 30,
+      "worksheets": [
+        72
+      ],
+      "templates": [
+        "B22",
+        "B34"
+      ],
+      "file": "pdp/corak-menarik/tukar-pola-jadi-gerak.zip",
+      "bytes": 784943,
+      "sha256": "b9b542b4d0fdb34f5e5ab7eb56e8a1ef0ab637ff8187ac2ad170c49390d4560b"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Corak Menarik",
+      "title": "Pola warna kawan",
+      "minutes": 30,
+      "worksheets": [
+        74
+      ],
+      "templates": [
+        "B22",
+        "B23"
+      ],
+      "file": "pdp/corak-menarik/pola-warna-kawan.zip",
+      "bytes": 206041,
+      "sha256": "4cc0195542d8593a3cf238ea50bbf4cb7758a77b353f3fceb3fc63f70ec26e5c"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Corak Menarik",
+      "title": "Corak Menarik",
+      "minutes": 60,
+      "worksheets": [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "templates": [
+        "B19",
+        "B22",
+        "B23",
+        "B34"
+      ],
+      "file": "pdp/corak-menarik/corak-menarik.zip",
+      "bytes": 4771281,
+      "sha256": "54b667e178fe2dc5f66ddd0ac74e17061aaab87e531763272b27110d76773979"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Haiwan Comel",
+      "title": "Cerita gerakan haiwan",
+      "minutes": 30,
+      "worksheets": [
+        76
+      ],
+      "templates": [
+        "B14",
+        "B34"
+      ],
+      "file": "pdp/haiwan-comel/cerita-gerakan-haiwan.zip",
+      "bytes": 1330682,
+      "sha256": "161ff39f2422377c1ed6e5ffd14e2d9367df8458e60c35bc613f14b46794cad1"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Haiwan Comel",
+      "title": "Dua atau empat kaki",
+      "minutes": 30,
+      "worksheets": [
+        77
+      ],
+      "templates": [
+        "B14",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/haiwan-comel/dua-atau-empat-kaki.zip",
+      "bytes": 1075576,
+      "sha256": "89c34a8d2146150fe30046d29b42abecc9fc4088a2d0625aa115e0c8e2900e50"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Haiwan Comel",
+      "title": "Pergerakan di tempat sendiri",
+      "minutes": 30,
+      "worksheets": [
+        76
+      ],
+      "templates": [
+        "B05",
+        "B34"
+      ],
+      "file": "pdp/haiwan-comel/pergerakan-di-tempat-sendiri.zip",
+      "bytes": 853265,
+      "sha256": "5d6ab54bc689fd341ee5a0336f0366e9485a15c6351db0703b23896b6acf454a"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Haiwan Comel",
+      "title": "Jarak selamat daripada haiwan",
+      "minutes": 30,
+      "worksheets": [
+        79
+      ],
+      "templates": [
+        "B14",
+        "B29",
+        "B39"
+      ],
+      "file": "pdp/haiwan-comel/jarak-selamat-daripada-haiwan.zip",
+      "bytes": 1586504,
+      "sha256": "5acb6ac68f4fe04a5c8b910254ea5a4537d75f346c1fb6209cfb619a871c49d7"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Haiwan Comel",
+      "title": "Haiwan Comel",
+      "minutes": 60,
+      "worksheets": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "templates": [
+        "B14",
+        "B19",
+        "B21"
+      ],
+      "file": "pdp/haiwan-comel/haiwan-comel.zip",
+      "bytes": 6359845,
+      "sha256": "e10b6f8d41e22f9fe99afd7d6fea5b17f5de97569f39eedcb50ab3fb3fab4be1"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Buah dan Sayur",
+      "title": "Pesanan di pasar",
+      "minutes": 30,
+      "worksheets": [
+        86
+      ],
+      "templates": [
+        "B24",
+        "B25"
+      ],
+      "file": "pdp/buah-dan-sayur/pesanan-di-pasar.zip",
+      "bytes": 1141250,
+      "sha256": "2c3281f164ad39e718bb8a86f72eba913eab1fefed35a46ead7fcfc86685d9da"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Buah dan Sayur",
+      "title": "Kira pesanan",
+      "minutes": 30,
+      "worksheets": [
+        85
+      ],
+      "templates": [
+        "B19",
+        "B24",
+        "B25"
+      ],
+      "file": "pdp/buah-dan-sayur/kira-pesanan.zip",
+      "bytes": 862108,
+      "sha256": "aa2bdc0c7b9e1a3188496830ed0b4c9708372ddc60deb157b46dbe5fbc633854"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Buah dan Sayur",
+      "title": "Asing buah dan barang lain",
+      "minutes": 30,
+      "worksheets": [
+        84
+      ],
+      "templates": [
+        "B21",
+        "B24"
+      ],
+      "file": "pdp/buah-dan-sayur/asing-buah-dan-barang-lain.zip",
+      "bytes": 977546,
+      "sha256": "7c3dcdc45bda31f7f717d302e6af88198b9e650ea4482147d451c0f481217f72"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Buah dan Sayur",
+      "title": "Semak pesanan rakan",
+      "minutes": 30,
+      "worksheets": [
+        81
+      ],
+      "templates": [
+        "B19",
+        "B24",
+        "B25"
+      ],
+      "file": "pdp/buah-dan-sayur/semak-pesanan-rakan.zip",
+      "bytes": 2175710,
+      "sha256": "cca43dd976c07f4992a3c5dde6483e2f1a6ae722572a520fb8e8aaeebc27a2f7"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Buah dan Sayur",
+      "title": "Buah dan Sayur",
+      "minutes": 60,
+      "worksheets": [
+        81,
+        84,
+        85,
+        86
+      ],
+      "templates": [
+        "B19",
+        "B24",
+        "B25"
+      ],
+      "file": "pdp/buah-dan-sayur/buah-dan-sayur.zip",
+      "bytes": 3001924,
+      "sha256": "39cd30febe0f3580b9e9b3da8b8f280c579d76e6c2c68a5dc004d569626cd3f3"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Tubuh Saya",
+      "title": "Anggota dan fungsi",
+      "minutes": 30,
+      "worksheets": [
+        87
+      ],
+      "templates": [
+        "B26"
+      ],
+      "file": "pdp/tubuh-saya/anggota-dan-fungsi.zip",
+      "bytes": 871854,
+      "sha256": "9c29e089b372f55374bdbe37e4c3b3749f64fc4aa3b76800fd2f469b5c2faa64"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Tubuh Saya",
+      "title": "Kira anggota pada model",
+      "minutes": 30,
+      "worksheets": [
+        89
+      ],
+      "templates": [
+        "B18",
+        "B19",
+        "B26"
+      ],
+      "file": "pdp/tubuh-saya/kira-anggota-pada-model.zip",
+      "bytes": 2069482,
+      "sha256": "dc32e1d4fa9a36741d66a7a556dfd78b73c63211cbc31063b03fa04d383bba0b"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Tubuh Saya",
+      "title": "Lihat, dengar, pegang",
+      "minutes": 30,
+      "worksheets": [
+        91
+      ],
+      "templates": [
+        "B26",
+        "B27"
+      ],
+      "file": "pdp/tubuh-saya/lihat-dengar-pegang.zip",
+      "bytes": 709789,
+      "sha256": "5229cc270d31678741a2d37746a40444c5941f2772881d7b88b655270178ff1c"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Tubuh Saya",
+      "title": "Petunjuk deria",
+      "minutes": 30,
+      "worksheets": [
+        92
+      ],
+      "templates": [
+        "B26",
+        "B27"
+      ],
+      "file": "pdp/tubuh-saya/petunjuk-deria.zip",
+      "bytes": 783911,
+      "sha256": "93891a7eccaf64dcce725f3112d1120b2daaa2a172593e5293e94929d8f36f77"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Tubuh Saya",
+      "title": "Tubuh Saya",
+      "minutes": 60,
+      "worksheets": [
+        87,
+        88,
+        89,
+        91,
+        92
+      ],
+      "templates": [
+        "B26",
+        "B27"
+      ],
+      "file": "pdp/tubuh-saya/tubuh-saya.zip",
+      "bytes": 2660522,
+      "sha256": "4908dd44c5c21d8e0d3f13dd7271bf630a702abe52d98fafed0e5780dab25c59"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersih",
+      "title": "Bila basuh tangan",
+      "minutes": 30,
+      "worksheets": [
+        95
+      ],
+      "templates": [
+        "B28"
+      ],
+      "file": "pdp/saya-bersih/bila-basuh-tangan.zip",
+      "bytes": 756789,
+      "sha256": "1c23e0004a969471943d005d706e1bee663dc45a4dc59599c349538cdce4417a"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersih",
+      "title": "Susun tiga langkah",
+      "minutes": 30,
+      "worksheets": [
+        98
+      ],
+      "templates": [
+        "B28"
+      ],
+      "file": "pdp/saya-bersih/susun-tiga-langkah.zip",
+      "bytes": 381145,
+      "sha256": "fc940b947b1bd02831c9491f56476e22d8f2a66ff309a7d0a1b38f0926ff35ab"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersih",
+      "title": "Cuci tangan dengan selamat",
+      "minutes": 30,
+      "worksheets": [
+        93
+      ],
+      "templates": [
+        "B28"
+      ],
+      "file": "pdp/saya-bersih/cuci-tangan-dengan-selamat.zip",
+      "bytes": 726299,
+      "sha256": "b36e6bbd5d8ccbb7b095ed6143698332d83c6588ff7a58073a66acbcb675dc9c"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersih",
+      "title": "Kenal alat sesuai",
+      "minutes": 30,
+      "worksheets": [
+        96
+      ],
+      "templates": [
+        "B24",
+        "B28"
+      ],
+      "file": "pdp/saya-bersih/kenal-alat-sesuai.zip",
+      "bytes": 792458,
+      "sha256": "922f8a164d3504ad9cfa40468617c3262fc82998ac1683d7b7ff6aac7d3ebaba"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersih",
+      "title": "Saya Bersih",
+      "minutes": 60,
+      "worksheets": [
+        93,
+        94,
+        95,
+        96,
+        98
+      ],
+      "templates": [
+        "B28"
+      ],
+      "file": "pdp/saya-bersih/saya-bersih.zip",
+      "bytes": 1203784,
+      "sha256": "26bad8d74994c83a1c33564f43c776e074a0b071610a34874c916de15de34a4d"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Keselamatan Saya",
+      "title": "Ujaran minta tolong",
+      "minutes": 30,
+      "worksheets": [
+        104
+      ],
+      "templates": [
+        "B29",
+        "B35",
+        "B39"
+      ],
+      "file": "pdp/keselamatan-saya/ujaran-minta-tolong.zip",
+      "bytes": 1116333,
+      "sha256": "c1bbe05e1e8a16ac02cc9170ce10a240a38e3d7cd89731666391ed9c460fbe94"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Keselamatan Saya",
+      "title": "Kenal simbol berhenti",
+      "minutes": 30,
+      "worksheets": [
+        99
+      ],
+      "templates": [
+        "B05",
+        "B29",
+        "B39"
+      ],
+      "file": "pdp/keselamatan-saya/kenal-simbol-berhenti.zip",
+      "bytes": 850945,
+      "sha256": "6ac8644701d74683a9b6011f82977c9ece4b6ca422e512e8df7272a483bb264a"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Keselamatan Saya",
+      "title": "Peta bantuan kelas",
+      "minutes": 30,
+      "worksheets": [
+        101
+      ],
+      "templates": [
+        "B02",
+        "B08",
+        "B29"
+      ],
+      "file": "pdp/keselamatan-saya/peta-bantuan-kelas.zip",
+      "bytes": 832387,
+      "sha256": "4f67317c0426be07a909cc7ccc71b5d5d9931511ae245fc73e300eb3a0d2dfc0"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Keselamatan Saya",
+      "title": "Apa saya buat dahulu?",
+      "minutes": 30,
+      "worksheets": [
+        102
+      ],
+      "templates": [
+        "B29",
+        "B39"
+      ],
+      "file": "pdp/keselamatan-saya/apa-saya-buat-dahulu.zip",
+      "bytes": 1181483,
+      "sha256": "dd7f7ea74319ddf270b2de8cb1706f4f05ee9ae7862c4701d712d96b909ef69d"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Keselamatan Saya",
+      "title": "Keselamatan Saya",
+      "minutes": 60,
+      "worksheets": [
+        99,
+        100,
+        101,
+        102,
+        104
+      ],
+      "templates": [
+        "B05",
+        "B29",
+        "B39"
+      ],
+      "file": "pdp/keselamatan-saya/keselamatan-saya.zip",
+      "bytes": 1998510,
+      "sha256": "e24a5d97ad6a1004dbc63c8e86dfc95013e2b1a3b6c09c0bdca2cbe9bb4cd47c"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Emosi Saya",
+      "title": "Cerita perasaan rekaan",
+      "minutes": 30,
+      "worksheets": [
+        105
+      ],
+      "templates": [
+        "B30",
+        "B31"
+      ],
+      "file": "pdp/emosi-saya/cerita-perasaan-rekaan.zip",
+      "bytes": 845388,
+      "sha256": "4ae2b24766cbfb8802dff65353b808500e94a99ce821b3bb2cf9189910f66a04"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Emosi Saya",
+      "title": "Teman atau beri ruang",
+      "minutes": 30,
+      "worksheets": [
+        107
+      ],
+      "templates": [
+        "B30",
+        "B31",
+        "B39"
+      ],
+      "file": "pdp/emosi-saya/teman-atau-beri-ruang.zip",
+      "bytes": 796286,
+      "sha256": "0364d2eaf45239c148f04c3f68548fe19fa63b151e4d575a5248da49bdb37b8d"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Emosi Saya",
+      "title": "Sudut bertenang",
+      "minutes": 30,
+      "worksheets": [
+        108
+      ],
+      "templates": [
+        "B30"
+      ],
+      "file": "pdp/emosi-saya/sudut-bertenang.zip",
+      "bytes": 206861,
+      "sha256": "7ca4f27fc735a7b422e726b8c912452f91d44f9d8b9f118eb6376ab668313228"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Emosi Saya",
+      "title": "Kata yang membantu",
+      "minutes": 30,
+      "worksheets": [
+        110
+      ],
+      "templates": [
+        "B30",
+        "B31",
+        "B35"
+      ],
+      "file": "pdp/emosi-saya/kata-yang-membantu.zip",
+      "bytes": 969211,
+      "sha256": "3b285a3b86963ba254f7e0112d4877788e1ff38095ffd2d63a9b18ee1679a4bb"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Emosi Saya",
+      "title": "Emosi Saya",
+      "minutes": 60,
+      "worksheets": [
+        105,
+        107,
+        108,
+        109,
+        110
+      ],
+      "templates": [
+        "B30",
+        "B31"
+      ],
+      "file": "pdp/emosi-saya/emosi-saya.zip",
+      "bytes": 1281003,
+      "sha256": "823b1affa8123bac240292a9808d693cee93f1fcea6cbbd0eb18e0926264fd71"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Minda Cerdas",
+      "title": "Beri satu petunjuk",
+      "minutes": 30,
+      "worksheets": [
+        115
+      ],
+      "templates": [
+        "B10",
+        "B23",
+        "B32"
+      ],
+      "file": "pdp/minda-cerdas/beri-satu-petunjuk.zip",
+      "bytes": 1431423,
+      "sha256": "7ecf034de0c3c70397f0e0d31c89ebf7d3010a37916ae1c74399a2537a1720d2"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Minda Cerdas",
+      "title": "Detektif empat petak",
+      "minutes": 30,
+      "worksheets": [
+        111
+      ],
+      "templates": [
+        "B23",
+        "B32"
+      ],
+      "file": "pdp/minda-cerdas/detektif-empat-petak.zip",
+      "bytes": 812888,
+      "sha256": "ef784cc905e2379f085cfb86103b4fa67e602b86ce50ae8b71c3be59965dc090"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Minda Cerdas",
+      "title": "Bina peraturan pengelasan",
+      "minutes": 30,
+      "worksheets": [
+        112
+      ],
+      "templates": [
+        "B21",
+        "B32"
+      ],
+      "file": "pdp/minda-cerdas/bina-peraturan-pengelasan.zip",
+      "bytes": 2096809,
+      "sha256": "defca22d4be1da971f9232073bd2a8d768b077f8b25c1cfbe31086c9a3361296"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Minda Cerdas",
+      "title": "Dua cara berkongsi",
+      "minutes": 30,
+      "worksheets": [
+        116
+      ],
+      "templates": [
+        "B06",
+        "B09",
+        "B35"
+      ],
+      "file": "pdp/minda-cerdas/dua-cara-berkongsi.zip",
+      "bytes": 888650,
+      "sha256": "bcd84ddbe89764e9d0461acdd615ab7b001ef081e54f096f0a5ba79ef3128c76"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Minda Cerdas",
+      "title": "Minda Cerdas",
+      "minutes": 60,
+      "worksheets": [
+        111,
+        112,
+        114,
+        115,
+        116
+      ],
+      "templates": [
+        "B10",
+        "B23",
+        "B32"
+      ],
+      "file": "pdp/minda-cerdas/minda-cerdas.zip",
+      "bytes": 6490187,
+      "sha256": "64398c1c3f2c9dafcf87f4ad2d658be0306646df2f4362e64d8495eb0c921011"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersedia",
+      "title": "Berkongsi kejayaan",
+      "minutes": 30,
+      "worksheets": [
+        122
+      ],
+      "templates": [
+        "B16",
+        "B33"
+      ],
+      "file": "pdp/saya-bersedia/berkongsi-kejayaan.zip",
+      "bytes": 1180521,
+      "sha256": "af6aee01d2e2bd9f5d1c5fdc9b6769d3733e05117d689da792ccf7f215d44355"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersedia",
+      "title": "Kemas beg dan semak",
+      "minutes": 30,
+      "worksheets": [
+        117
+      ],
+      "templates": [
+        "B10",
+        "B33"
+      ],
+      "file": "pdp/saya-bersedia/kemas-beg-dan-semak.zip",
+      "bytes": 2629548,
+      "sha256": "8159c17bcaf5a099d0501d0c1483a24b5eebf5fb425fe8cef479ba1667a2d959"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersedia",
+      "title": "Pasport rutin",
+      "minutes": 30,
+      "worksheets": [
+        120
+      ],
+      "templates": [
+        "B33",
+        "B36"
+      ],
+      "file": "pdp/saya-bersedia/pasport-rutin.zip",
+      "bytes": 885315,
+      "sha256": "7cad84764c44fdb1ac8466dc5f479f0873de12879d938ec6bdfb66bf82a672b3"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersedia",
+      "title": "Sasaran esok",
+      "minutes": 30,
+      "worksheets": [
+        121
+      ],
+      "templates": [
+        "B33"
+      ],
+      "file": "pdp/saya-bersedia/sasaran-esok.zip",
+      "bytes": 878640,
+      "sha256": "504a7c8499db9086ec677f682390ef56bc00aaf9d9c9fda1da69d52dc54aa354"
+    },
+    {
+      "phase": "Fasa Kesediaan",
+      "theme": "Saya Bersedia",
+      "title": "Saya Bersedia",
+      "minutes": 60,
+      "worksheets": [
+        117,
+        120,
+        121,
+        122
+      ],
+      "templates": [
+        "B33",
+        "B36"
+      ],
+      "file": "pdp/saya-bersedia/saya-bersedia.zip",
+      "bytes": 3135219,
+      "sha256": "bbdd5db42f18de65cbff724d10ba55f18dd68139729434d7e0a89035f2cbebe5"
+    }
+  ],
+  "files": {
+    "Pakej_Modul_Transisi_dengan_RPH_dan_Templat_Guru.zip": {
+      "bytes": 25217150,
+      "sha256": "ba4dbbe34d744ccd268b3e2c2921181e831e3a92cbb02594dc4658c06f3ca385"
+    },
+    "Bank_Templat_Guru_Transisi_Klik_dan_Cetak.pdf": {
+      "bytes": 3029805,
+      "sha256": "18b24d357488beeb3720254c8aca66ef20bfd638fff1eb1d5327e12f942e4346"
+    }
+  }
+}
