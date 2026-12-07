@@ -38,8 +38,12 @@ class ProductionSourceInventory(unittest.TestCase):
     def test_psv_release_is_independently_approval_gated(self):
         from unittest.mock import patch
         from web.unified_rph_web import source_records
-        # Even a mistakenly enabled approval switch cannot publish DRAF rows.
-        with patch("web.unified_rph_web._psv_release_approved", return_value=True):
+        from web.psv_ordinary_release_20261207 import FLAG
+        # Exercise the legacy whole-bank switch separately from the hash-pinned
+        # reviewed Web cohort, which has its own exact 126/84 boundary tests.
+        with patch.dict(os.environ, {FLAG: "0"}), patch(
+            "web.unified_rph_web._psv_release_approved", return_value=True
+        ):
             for year in range(2,7):
                 records=source_records(year,"PSV")
                 self.assertEqual(len(records),42)
