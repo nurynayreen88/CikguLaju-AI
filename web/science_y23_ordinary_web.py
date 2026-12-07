@@ -1,4 +1,4 @@
-"""Isolated Web staging adapter for ordinary Sains SK Years 2 and 3."""
+"""Isolated Web release adapter for ordinary Sains SK Years 2 and 3."""
 import json
 import os
 import re
@@ -9,7 +9,7 @@ from pathlib import Path
 
 SOURCE = "sains-sk-y23-ordinary-reviewed"
 FLAG = "CIKGULAJU_SCIENCE_Y23_ORDINARY_WEB_ENABLED"
-MANIFEST = Path(__file__).resolve().parents[1] / "staging/sains/ordinary_science_y23_placement_20261207.json"
+MANIFEST = Path(__file__).resolve().parents[1] / "audits/science_y23_ordinary_web_approved_20261207.json"
 PREFIX = "sci-ordinary-y"
 DAYS = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
 LABEL = re.compile(r"^(PdP(?: \d+)? • )(.+?)( · (?:30|60) minit)?$")
@@ -18,19 +18,19 @@ UNIT = re.compile(r"^u[a-f0-9]{24}$")
 
 def enabled(year, subject):
     return (type(year) is int and year in (2, 3) and subject == "SCIENCE"
-            and os.getenv(FLAG) == "1")
+            and os.getenv(FLAG, "1") == "1")
 
 
 @lru_cache(maxsize=1)
 def records():
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
     old, new = data["existing_repairs"], data["new_candidates"]
-    result = {r["existing_id"]: r for r in old} | {r["staging_id"]: r for r in new}
-    if (data["status"] != "STAGING_ONLY" or data["variant"] != "ordinary"
+    result = {r["existing_id"]: r for r in old} | {r["release_id"]: r for r in new}
+    if (data["status"] != "APPROVED_WEB_ORDINARY" or data["variant"] != "ordinary"
             or len(old) != 2 or len(new) != 5 or len(result) != 7
-            or any(r.get("ready") is not False or r.get("year") not in (2, 3)
+            or any(r.get("ready") is not True or r.get("year") not in (2, 3)
                    for r in result.values())):
-        raise ValueError("Unexpected Science ordinary staging manifest")
+        raise ValueError("Unexpected Science ordinary approved release manifest")
     return result
 
 
@@ -77,7 +77,7 @@ def options(year, subject, source_units, tagged):
             row.update(label=prefix + repair["title"], textbook_ref="Buku Teks m/s " + repair["book"])
         output.append(row)
         for key, pending in candidates.items():
-            if (key in seen or "staging_id" not in pending or pending["after"] != token
+            if (key in seen or "release_id" not in pending or pending["after"] != token
                     or not _matches_anchor(pending, label, group)):
                 continue
             if any(_title(old["label"]) == pending["title"] for old in group):
@@ -102,7 +102,7 @@ def resolve(year, subject, unit, token):
     units = list_native_units(year, subject)
     chosen = [row for row in units if row["value"] == unit]
     if len(chosen) != 1 or _unit_title(chosen[0]["label"]) != _anchor(target)["unit_title"]:
-        if "staging_id" in target:
+        if "release_id" in target:
             raise ValueError("Unknown Science unit for added PdP")
         return None
     tagged = tagged_math_lessons([(unit, list_native_lessons(year, subject, unit))])
@@ -110,7 +110,7 @@ def resolve(year, subject, unit, token):
                row["value"] == token and _title(row["label"]) == target["title"]]
     if len(matches) == 1:
         return target
-    if "staging_id" in target:
+    if "release_id" in target:
         raise ValueError("Science addition not available")
     return None
 

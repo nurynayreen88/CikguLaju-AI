@@ -39,7 +39,7 @@ class ScienceHTTP(unittest.TestCase):
         units, lessons = catalogue(2)
         self.route = "/api/web/rph/"
         self.args = dict(year="2", subject="SCIENCE", unit=units[0]["value"],
-                         lesson="sci-ordinary-y2-qa-01", teacher_class="2 Contoh",
+                         lesson="sci-ordinary-y2-01", teacher_class="2 Contoh",
                          teacher_date="2027-01-12", teacher_students="28")
         for p in (patch.dict(os.environ,{bank.FLAG:"1"}),
                   patch.object(native,"list_native_units", return_value=units),
