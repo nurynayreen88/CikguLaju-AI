@@ -60,3 +60,17 @@ def test_annual_common_sequence_and_criterion_reflection():
     assert all(r["half"]==2 for r in rows if "4.3.1" in r["sp"])
     for row in rows:
         assert row["success_criteria"].rstrip("。") in default_reflection(row)
+
+
+def test_contextual_listening_assesses_word_meaning():
+    import sys
+    sys.path.insert(0,str(ROOT / "tools"))
+    from annual_bc import annual
+    rows,_,_=annual()
+    heard=[row for row in rows if "1.1.1" in row["sp"]]
+    assert [r["pdp"] for r in heard]==[7,8,13,14]
+    for row in heard:
+        assert "情境" in row["success_criteria"]
+        assert "三" in row["success_criteria"]
+        assert "图" in row["assessment"]["evidence"]
+        assert "听" in row["activity"][2]["text"]

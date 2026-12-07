@@ -12,10 +12,10 @@ from docx.oxml.ns import qn
 PRACTICE="""根据抽到的老师、同学角色卡，独立完成两轮不同称呼的问候
 听三条校园地点线索后，在空白校园示意图中贴对三个地点
 轮流担任校园小导游并就两处地点各完成一次问答
-听六个单韵母打乱顺序的录音，正确选出至少四张对应卡
+听四句含葡萄、菠菜、米饭或沙发的情境句，至少三次选对词义图
 抽取带调单韵母卡，正确读出至少五张并区分声调
 用声调转盘选六张音卡，读出至少五个带调音
-根据教师发音，在四对声母卡中正确找出三对
+听四句小镇新情境，辨清词语并将至少三幅图放到对应场景
 用b p m f和已学韵母组成音节，正确拼读五个
 用d t n l和已学韵母组成音节，正确拼读五个
 从g k h音节卡中抽四张并正确拼读
@@ -144,7 +144,10 @@ def new_activity(base,task,kind):
     c['title']=base['title']+'：'+kind
     c['objective']=task;c['success_criteria']=task
     intro='回顾课本对应内容与上节学习成果，学生指出一个已掌握的线索'
-    if sp.startswith('1.'): demo='教师用不同顺序或语调呈现与本课题有关的听辨材料；先示范一次听后回应'
+    if sp == '1.1.1':
+        demo=('教师用找东西的短句示范，如“请把葡萄放进篮子”，学生听词后选图，说明词义'
+              if base['pdp']==4 else '教师用小镇短句示范，如“商店门口有风车”，学生听词后把风车图放到商店')
+    elif sp.startswith('1.'): demo='教师用不同顺序或语调呈现与本课题有关的听辨材料；先示范一次听后回应'
     elif sp.startswith('2.'): demo='教师示范本课题的完整表达或应答，师生比较适当的称呼、句式或语气'
     elif sp.startswith('3.1.1'):demo='教师以本课题的拼音卡示范一个易混音节，学生比较声母、韵母或声调'
     elif sp.startswith('3.1.2'):demo='教师示范按图形、部件或意义进行本课的字词配对，学生读出对应字词'
@@ -154,6 +157,10 @@ def new_activity(base,task,kind):
     else:demo='教师根据本课情境示范图文记录或完整句，学生口述自己的构想'
     c['activity']=[{'stage':'导入','text':intro},{'stage':'发展','text':demo},{'stage':'实践与评价','text':'利用本课相关材料完成任务：'+task+'；同伴核对达标证据'},{'stage':'总结','text':'学生展示一项任务成果；教师记录达标情况并针对一个困难安排补练'}]
     c['assessment']={'method':'课堂'+prefix+'表现或作品检查','evidence':task}
+    if sp=='1.1.1':
+        c['activity'][2]['text']=('独立听四句，按句意选葡萄、菠菜、米饭或沙发图；同伴逐项核对'
+                                if base['pdp']==4 else '听含书包、跑步、米饭或风车的新短句，把图贴到正确场景；同伴逐项核对')
+        c['assessment']['method']='课堂听辨：记录学生选图或场景配对'
     c['duration_status']='cikgulaju_proposed_not_official'
     return c
 def annual():
