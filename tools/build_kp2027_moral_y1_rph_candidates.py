@@ -1,4 +1,5 @@
 """Private KP2027 Pendidikan Moral Year 1 candidate print builder. Never grants access."""
+from copy import deepcopy
 import argparse
 import hashlib
 import json
@@ -53,7 +54,29 @@ def paragraph(cell, text, bold=False, first=False, size=11):
     r.font.size = Pt(size)
     return p
 
-def render_word(row, path, teacher=None):
+def _split_house_order(doc, table):
+    """Keep original Moral rows and existing table settings in the three house boxes."""
+    rows = tuple(table._tbl.findall(qn("w:tr")))
+    groups = ((0,1,2,3,4,10,11,12,13), (5,6,7), (8,9,14))
+    if len(rows) != 15:
+        raise ValueError("Unexpected Moral RPH layout")
+    for n, group in enumerate(groups):
+        if n:
+            gap = doc.add_paragraph()
+            fmt = gap.paragraph_format
+            fmt.space_before = fmt.space_after = Pt(0)
+            fmt.line_spacing = Pt(5)
+            table._tbl.addprevious(gap._p)
+        section = deepcopy(table._tbl)
+        for item in list(section.findall(qn("w:tr"))):
+            section.remove(item)
+        for index in group:
+            section.append(deepcopy(rows[index]))
+        table._tbl.addprevious(section)
+    table._tbl.getparent().remove(table._tbl)
+
+
+def render_word(row, path, teacher=None, *, house_order=False):
     teacher = teacher or {}
     doc = Document()
     doc.core_properties.title = row["title"]
@@ -119,12 +142,21 @@ def render_word(row, path, teacher=None):
     add("Pengayaan",[(row["enrichment"],False)])
     for label,key in (("EMK","cross_curricular_element"),("PAK21","pak21"),("BBM","materials"),("Pentaksiran","assessment")):
         add(label,[(row[key],False)])
-    add("Refleksi",[(teacher.get("Refleksi") or row["reflection"],False)])
+    manual = teacher.get("Refleksi")
+    reflection = manual or row["reflection"]
+    criterion = " ".join(row["success_criteria"].split())
+    if house_order and not manual and criterion and criterion not in " ".join(reflection.split()):
+        reflection += "\nKriteria kejayaan: " + criterion
+    add("Refleksi",[(reflection,False)])
     for tr in table.rows:
         pr = tr._tr.get_or_add_trPr()
         pr.append(OxmlElement("w:cantSplit"))
         for cell in tr.cells:
             cell.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.CENTER
+    if house_order:
+        _split_house_order(doc, table)
+        from web.rph_black_type import apply
+        apply(doc)
     doc.save(path)
 
 def normalized(text):
