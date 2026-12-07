@@ -7,8 +7,9 @@ import json
 import os
 import re
 from secrets import token_urlsafe
+from zipfile import ZipFile, BadZipFile
 
-from flask import Blueprint, Response, abort, make_response, render_template_string, request, send_file, url_for
+from flask import Blueprint, Response, abort, make_response, redirect, render_template_string, request, send_file, url_for
 
 FLAG = "CIKGULAJU_TRANSISI_REVIEW_ENABLED"
 LIVE_FLAG = "CIKGULAJU_TRANSISI_VARIASI_ENABLED"
@@ -22,6 +23,39 @@ FULL = "Pakej_Modul_Transisi_dengan_RPH_dan_Templat_Guru.zip"
 BANK = "Bank_Templat_Guru_Transisi_Klik_dan_Cetak.pdf"
 NAV_ANCHOR = '<button type="button" class="sidebar-tab" data-web-view="rpt"'
 NAV_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-entry" href="/transisi-tahun-1" style="text-decoration:none"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    '
+
+PDF = "application/pdf"
+WORD = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+PARTS = {
+    "rph-word": ("RPH Word", "RPH.docx", WORD, "rph.docx"),
+    "rph-pdf": ("RPH PDF", "RPH.pdf", PDF, "rph.pdf"),
+    "lembaran": ("Lembaran Murid", "Lembaran_Murid.pdf", PDF, "lembaran.pdf"),
+    "bbm": ("Templat BBM", "Templat_Cetak_BBM.pdf", PDF, "bbm.pdf"),
+    "kad-nama": ("Kad Nama Murid (boleh isi)", "B01_Kad_Nama_Murid_Isi_Sekali.pdf", PDF, "kad-nama.pdf"),
+    "kad-tersuai": ("Kad Tersuai dan Pelan (boleh isi)", "B02_Kad_Tersuai_dan_Pelan_Kelas.pdf", PDF, "kad-tersuai.pdf"),
+}
+MAX_PART = 32_000_000
+
+def _parts(row):
+    names = ["rph-word","rph-pdf"]
+    if row["worksheets"]:
+        names.append("lembaran")
+    if any(c not in ("B01","B02") for c in row["templates"]):
+        names.append("bbm")
+    if "B01" in row["templates"]: names.append("kad-nama")
+    if "B02" in row["templates"]: names.append("kad-tersuai")
+    return [(n, PARTS[n][0]) for n in names]
+
+def _member(raw, filename):
+    with ZipFile(BytesIO(raw)) as z:
+        matches = [x for x in z.infolist() if x.filename == filename]
+        if len(matches) != 1 or not 0 < matches[0].file_size <= MAX_PART:
+            raise ValueError("Invalid material in verified bundle")
+        with z.open(matches[0]) as member:
+            data = member.read(MAX_PART+1)
+            if len(data) != matches[0].file_size:
+                raise ValueError("Invalid material size")
+            return data
 
 def _admin_status():
     from web.teacher_profile_routes import _auth
@@ -125,11 +159,11 @@ h2{margin:0 0 4px}.eyebrow{font-size:.8rem;font-weight:750;letter-spacing:.09em;
 section{padding:20px;background:white;border:1px solid #d4e5df;border-radius:16px}
 label{display:block;margin:16px 0 5px;font-weight:700}select{width:100%;padding:11px;background:#fff;font:inherit;color:inherit;border:1px solid #a9c4bc;border-radius:8px}
 a,.link{color:#076b5f}button,.cta{background:#087568;color:#fff;font:inherit;font-weight:700;border:0;border-radius:9px;padding:12px 16px;display:inline-block;text-decoration:none;cursor:pointer}
-button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef6f3;padding:10px 13px;border-radius:8px}.quiet{font-size:.85rem}
+button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef6f3;padding:10px 13px;border-radius:8px}.quiet{font-size:.85rem}.downloads{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.secondary{background:white;border:1px solid #accac0;color:#076b5f}.download-label{font-size:.9rem;margin:12px 0 5px}
 @media(max-width:650px){.cards{grid-template-columns:1fr}.cta{width:100%;text-align:center}}
 </style>
 <body><header><a href="/">Kembali ke CikguLaju</a><p class="eyebrow">{% if live %}RUANG GURU{% else %}RUANG SEMAKAN ADMIN{% endif %}</p><h1>Transisi Tahun 1</h1>
-<p>Satu muat turun untuk tajuk PdP pilihan, atau simpan satu pakej lengkap.</p></header>
+<p>Muat turun RPH dan bahan secara berasingan, atau simpan satu pakej lengkap.</p></header>
 <main class="cards"><section aria-labelledby="pdp"><h2 id="pdp">Ikut PdP</h2>
 <form method="get" id="pick">
 <label for="phase">Fasa</label><select name="fasa" id="phase">{% for p in phases %}<option{% if p==phase %} selected{% endif %}>{{p}}</option>{% endfor %}</select>
@@ -139,7 +173,16 @@ button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef
 </form>
 {% if selected %}<div class="note"><p><strong>{{selected.title}}</strong> · {{selected.minutes}} minit{% if selected.minutes==60 %} (dua waktu){% endif %}</p>
 <p class="msg">RPH Word dan PDF · {% if selected.worksheets %}Lembaran hlm. {{selected.worksheets|join(', ')}} · {% else %}Amali/lisan: tiada lembaran diwajibkan · {% endif %}Templat BBM {{selected.templates|join(', ')}}</p>
-{% if selected_ready %}<a class="cta" href="{{url_for('transisi_review.single', fasa=phase,tema=theme,tajuk=selected.file)}}">Muat Turun PdP (ZIP)</a>{% else %}<p class="msg">Fail tajuk belum tersedia untuk semakan.</p>{% endif %}</div>{% endif %}
+{% if selected_ready %}
+<h3 class="download-label">Rancangan Pengajaran Harian</h3><div class="downloads">
+{% for code,label in parts if code.startswith('rph-') %}
+<a class="cta" href="{{url_for('transisi_review.single', fasa=phase,tema=theme,tajuk=selected.file,bahan=code)}}">{{label}}</a>
+{% endfor %}</div>
+<h3 class="download-label">Bahan PdP</h3><div class="downloads">
+{% for code,label in parts if not code.startswith('rph-') %}
+<a class="cta secondary" href="{{url_for('transisi_review.single', fasa=phase,tema=theme,tajuk=selected.file,bahan=code)}}">{{label}}</a>
+{% endfor %}</div>
+{% else %}<p class="msg">Fail tajuk belum tersedia.</p>{% endif %}</div>{% endif %}
 </section><section aria-labelledby="all"><h2 id="all">Simpan semua bahan</h2>
 <p>Modul murid, semua RPH, panduan guru dan templat BBM.</p>
 {% if full_ready %}<a class="cta" href="{{url_for('transisi_review.full')}}">Muat Turun Semua (ZIP)</a>{% else %}<p class="msg">Pakej lengkap belum tersedia untuk semakan.</p>{% endif %}
@@ -203,6 +246,7 @@ def install(app, check_admin=None, check_paid=None):
         nonce = token_urlsafe(24)
         body = render_template_string(PAGE, nonce=nonce, phases=PHASES, phase=phase, themes=themes,
             theme=theme, items=items, selected=selected, live=live(),
+            parts=_parts(selected) if selected else [],
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
             full_ready=ready(root,FULL),bank_ready=ready(root,BANK))
         ans=Response(body,mimetype="text/html")
@@ -226,12 +270,28 @@ def install(app, check_admin=None, check_paid=None):
     @bp.get(BASE+"/muat-turun-pdp")
     def single():
         root, rows = context()
-        if set(request.args)!={"fasa","tema","tajuk"} or any(len(request.args.getlist(k))!=1 for k in request.args):
+        keys = {"fasa","tema","tajuk"}
+        if set(request.args) not in (keys, keys|{"bahan"}) or any(len(request.args.getlist(k))!=1 for k in request.args):
             abort(400)
         x = rows.get(request.args["tajuk"])
         if not x or (x["phase"],x["theme"]) != (request.args["fasa"],request.args["tema"]):
             abort(404)
-        return serve(root,x["file"],x["bytes"])
+        part = request.args.get("bahan")
+        if part is None:
+            return redirect(url_for("transisi_review.menu", fasa=x["phase"], tema=x["theme"], tajuk=x["file"]))
+        if part not in {name for name,_ in _parts(x)}:
+            abort(404)
+        _, name, mime, suffix = PARTS[part]
+        try:
+            raw = (_verified_blob(x["file"]) if root is None
+                   else _asset(root,x["file"],x["bytes"]).read_bytes())
+            body = _member(raw,name)
+        except FileNotFoundError:
+            abort(404)
+        except (OSError,ValueError,KeyError,BadZipFile,RuntimeError):
+            abort(503, "Bahan Transisi belum dapat dimuat turun. Sila cuba semula.")
+        return send_file(BytesIO(body), mimetype=mime, as_attachment=True,
+                         download_name=f"{Path(x['file']).stem}-{suffix}", conditional=False)
     @bp.get(BASE+"/muat-turun-semua")
     def full():
         root, _ = context()
@@ -247,7 +307,7 @@ def install(app, check_admin=None, check_paid=None):
             rows,_ = _release_manifest()
         except (ValueError,OSError,KeyError,TypeError):
             abort(503)
-        return {"release":RELEASE,"eligible_downloads":len(rows),"access":"verified-paid"}
+        return {"release":RELEASE,"eligible_downloads":len(rows),"access":"verified-paid","download_mode":"separate"}
     app.register_blueprint(bp)
     source = app.view_functions.get("preview")
     if source is None:
