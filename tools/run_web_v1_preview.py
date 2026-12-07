@@ -492,6 +492,9 @@ def options():
                                     ])
                                     from web.science_y23_ordinary_web import options as science_options
                                     choices = science_options(year, subject, source_units, choices)
+                                    if year == 4:
+                                        from web.science_y4_textbook_refs import add_references
+                                        choices = add_references(year, subject, 'ordinary', choices)
                         except (NativeRPHUnavailable, ValueError):
                             return jsonify({
                                 "error": "Telegram native PdP sequence unavailable",
