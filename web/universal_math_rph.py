@@ -15,6 +15,7 @@ from tools.import_materials_universal import PrivateStorage
 from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 
 FLAG = "CIKGULAJU_UNIVERSAL_MATH_DELIVERY_YEARS"
+TYPE_FLAG = "CIKGULAJU_RPH_BLACK_TYPE_MATH_UNIVERSAL"
 LABELS = ("Kelas", "Tarikh", "Hari", "Masa", "Bilangan Murid")
 
 def eligible(year, subject, lesson, route):
@@ -33,6 +34,17 @@ def eligible(year, subject, lesson, route):
 def enabled(year):
     return str(year) in os.getenv(FLAG, "").split(",")
 
+def _compact_reviewed_math_tables(doc):
+    """Keep the 9.5 pt house font without splitting the known one-A4 master."""
+    from docx.oxml.ns import qn
+    if [len(t.rows) for t in doc.tables] != [1, 9, 4, 2]:
+        return
+    # Only the verified original 1.10 line spacing is tightened to 1.00.
+    # Table widths, padding, styles, text and reflections remain unchanged.
+    for s in doc.element.xpath(".//w:tbl//w:pPr/w:spacing"):
+        if s.get(qn("w:lineRule")) == "auto" and s.get(qn("w:line")) == "264":
+            s.set(qn("w:line"), "240")
+
 def personalize(raw, teacher):
     from docx import Document
     if not valid_teacher_fields(teacher):
@@ -41,7 +53,8 @@ def personalize(raw, teacher):
     day = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")[date.fromisoformat(when).weekday()] if when else ""
     values = tuple(str(x or "") for x in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
-    if not any(values) and not reflection:
+    style = os.getenv(TYPE_FLAG) == "1"
+    if not any(values) and not reflection and not style:
         return raw
     doc = Document(BytesIO(raw))
     fields = doc.tables[0].cell(0, 1).paragraphs
@@ -55,6 +68,10 @@ def personalize(raw, teacher):
         if row.cells[0].text.strip() != "Refleksi" or len(paragraphs) != 1 or len(paragraphs[0].runs) != 1:
             raise ValueError("Unexpected reflection panel")
         paragraphs[0].runs[0].text = reflection
+    if style:
+        from web.rph_black_type import apply as apply_house_type
+        apply_house_type(doc)
+        _compact_reviewed_math_tables(doc)
     out = BytesIO()
     doc.save(out)
     return out.getvalue()
