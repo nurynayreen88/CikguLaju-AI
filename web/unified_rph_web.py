@@ -31,6 +31,7 @@ from web import bm_y5_ordinary_release_20261207 as bm_y5
 from web import bm_y6_ordinary_release_20261207 as bm_y6
 from web import psv_ordinary_release_20261207 as psv_reviewed
 from web import english_y5_reviewed_web_20261207 as english_y5_web
+from web import english_native_relayout_20261207 as english_native_relayout
 from web import native_telegram_sjkc_math_client as sjkc
 from web import native_telegram_sjkt_math_client as sjkt
 from web.english_rpt_2027_http import _account, _has_paid_access
@@ -1255,6 +1256,7 @@ def create_blueprint():
             from web.native_telegram_other_draft_client import arabic_pdf_enabled
             arabic_word_pdf = arabic_pdf_enabled(selected["year"])
         effective_fmt = "word" if arabic_word_pdf else fmt
+        relaid_english = False
         try:
             school = {sjkc.SOURCE: sjkc, sjkt.SOURCE: sjkt}.get(selected.get("source"))
             if selected.get("aquatics_v2_id"):
@@ -1332,6 +1334,22 @@ def create_blueprint():
             elif selected.get("source") == "telegram-integrated-english-2027":
                 from web.native_telegram_integrated_english_client import request_integrated
                 document = request_integrated(selected, fmt)
+            elif english_native_relayout.applicable(selected):
+                native_word = request_native_rph(selected, "word")
+                try:
+                    document = english_native_relayout.reformat(native_word.getvalue(), selected)
+                except (ValueError, KeyError, TypeError):
+                    # No syllabus/credit change and no guessing if the native
+                    # provider has changed shape. Preserve existing documents.
+                    document = native_word if fmt == "word" else request_native_rph(selected, fmt)
+                else:
+                    if fmt == "pdf":
+                        try:
+                            from web.rpt_word_master_remote import convert
+                            document = BytesIO(convert(document.getvalue(), 1, timeout=90))
+                        except Exception as exc:
+                            raise NativeRPHUnavailable("English Word-to-PDF conversion unavailable") from exc
+                    relaid_english = True
             else:
                 document = request_native_rph(selected, fmt)
         except (NativeRPHUnavailable, PrivatePIRPHUnavailable, ValueError):
@@ -1363,7 +1381,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE}:
+        if effective_fmt == "word" and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1376,7 +1394,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE}:
+        if not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
