@@ -1,3 +1,4 @@
+import os
 """Source-specific Web RPH preview tests with no production imports or mutations."""
 from io import BytesIO
 import tempfile
@@ -139,6 +140,7 @@ class UnifiedWebRPHTests(unittest.TestCase):
 
     @patch("web.unified_rph_web._has_paid_access", return_value=True)
     @patch("web.unified_rph_web._account", return_value=({"telegram_user_id": 123}, None))
+    @patch.dict(os.environ,{"CIKGULAJU_ENGLISH_Y5_REVIEWED_WEB_ENABLED":"0"})
     def test_english_year_4_and_5_real_source_files_and_teacher_details(self, *_):
         for year in (4, 5):
             records = source_records(year, "ENGLISH")

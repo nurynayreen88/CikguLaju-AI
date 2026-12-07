@@ -30,6 +30,7 @@ from web import bm_y4_ordinary_release_20261207 as bm_y4
 from web import bm_y5_ordinary_release_20261207 as bm_y5
 from web import bm_y6_ordinary_release_20261207 as bm_y6
 from web import psv_ordinary_release_20261207 as psv_reviewed
+from web import english_y5_reviewed_web_20261207 as english_y5_web
 from web import native_telegram_sjkc_math_client as sjkc
 from web import native_telegram_sjkt_math_client as sjkt
 from web.english_rpt_2027_http import _account, _has_paid_access
@@ -1096,6 +1097,16 @@ def create_blueprint():
                 {"Standard Kandungan", "Standard Pembelajaran", "Pentaksiran"}
             ]}
             return result, None
+        if year == 5 and subject == "ENGLISH" and result["lesson"] not in CHOICE_LESSONS:
+            try:
+                reviewed = english_y5_web.descriptor(result["lesson"], unit, teacher)
+            except (ValueError, TypeError, KeyError):
+                return None, (jsonify({"error": "Format sumber English Year 5 perlu disemak.",
+                                       "code": "ENGLISH_Y5_REVIEWED_LAYOUT_UNAVAILABLE"}), 503)
+            if reviewed is not None:
+                reviewed["selection"] = token
+                reviewed["textbook_ref"] = result.get("textbook_ref")
+                return reviewed, None
         from web.rph_shared_source_identity import source_fingerprint
         # Verify exact source/mapping bytes again at request time; the native
         # Telegram endpoint checks this same fingerprint against its own tree.
@@ -1127,6 +1138,14 @@ def create_blueprint():
         try:
             from web.telegram_rph_parity import build_layout
             result["telegram_layout"] = build_layout(result, SUBJECT_LABELS)
+            # Reuse the verified teacher-choice content and its DRAF state.
+            # Only the individual Web Word/PDF design changes.
+            if (subject == "ENGLISH" and year == 5 and english_y5_web.enabled()
+                    and result["lesson"] in CHOICE_LESSONS):
+                result["source"] = english_y5_web.SOURCE
+                result["formats"] = ["word", "pdf"]
+                main = result["telegram_layout"]["phases"][1]
+                main["activity"] = main["activity"].removeprefix("AKTIVITI UTAMA:\n")
         except (ValueError, TypeError, KeyError):
             return None, (jsonify({
                 "error": "Format RPH bagi Lesson/PdP ini belum lengkap. Sila pilih Lesson/PdP lain.",
@@ -1164,12 +1183,15 @@ def create_blueprint():
                     else bm_y6.SOURCE if selected.get("source") == bm_y6.SOURCE
                     else bm_y5.SOURCE if selected.get("source") == bm_y5.SOURCE
                     else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
+                    else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else "telegram-native"),
                 "download_allowed": allowed, "access_status": access}
         # Preserve the existing JSON contract for English/BM/PI/other users.
         # Publish DRAF and format restrictions only for the new subjects.
         if selected.get("source")=="telegram-native-rbt-2027":
             result.update({"status":selected["status"],"formats":["word","pdf"]})
+        if selected.get("source") == english_y5_web.SOURCE:
+            result.update({"status": selected["status"], "formats": ["word", "pdf"]})
         if selected.get("source") in ("telegram-provisional-subjects-2027", ppki.SOURCE):
             result.update({"status": selected["status"],
                            "formats": selected["formats"]})
@@ -1255,6 +1277,11 @@ def create_blueprint():
                                                      selected["teacher"], root=ROOT)
                 except Exception as exc:
                     raise NativeRPHUnavailable("Reviewed PSV document unavailable") from exc
+            elif selected.get("source") == english_y5_web.SOURCE:
+                try:
+                    document = english_y5_web.document(selected, fmt)
+                except Exception as exc:
+                    raise NativeRPHUnavailable("Reviewed English Year 5 document unavailable") from exc
             elif selected.get("source") == "telegram-native-bm-pdp":
                 from web.native_telegram_bm_rph_client import request_native_bm_rph
                 document = request_native_bm_rph(selected, fmt)
@@ -1336,7 +1363,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE}:
+        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1349,7 +1376,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE}:
+        if not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
@@ -1413,6 +1440,7 @@ def create_blueprint():
                     else bm_y6.SOURCE if selected.get("source") == bm_y6.SOURCE
                     else bm_y5.SOURCE if selected.get("source") == bm_y5.SOURCE
                     else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
+                    else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1557,6 +1585,7 @@ def create_blueprint():
                     else bm_y6.SOURCE if selected.get("source") == bm_y6.SOURCE
                     else bm_y5.SOURCE if selected.get("source") == bm_y5.SOURCE
                     else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
+                    else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")

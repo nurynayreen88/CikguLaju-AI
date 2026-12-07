@@ -1,5 +1,6 @@
 """RPH readiness is checked before showing native Word/PDF buttons."""
 from pathlib import Path
+import os
 import unittest
 from unittest.mock import patch
 
@@ -74,6 +75,7 @@ class ReadinessTests(unittest.TestCase):
     @patch("web.unified_rph_web._has_paid_access", return_value=True)
     @patch("web.unified_rph_web._account", return_value=({"telegram_user_id":123}, None))
     @patch("web.english_y5_standalone_runtime.approved_for_telegram", return_value=False)
+    @patch.dict(os.environ,{"CIKGULAJU_ENGLISH_Y5_REVIEWED_WEB_ENABLED":"0"})
     def test_year5_availability_distinguishes_audited_draft_from_held_lessons(self, *_):
         row, held = source_records(5, "ENGLISH")[:2]
         query = {"year":5, "subject":"ENGLISH", "unit":row["unit"], "lesson":row["token"]}
@@ -100,6 +102,9 @@ class ReadinessTests(unittest.TestCase):
                 self.assertEqual(response.status_code, 200, response.get_json())
                 self.assertTrue(response.get_json()["download_allowed"])
                 self.assertEqual(response.get_json()["formats"], ["word", "pdf"])
+                from web.english_y5_standalone_runtime import CHOICE_LESSONS
+                self.assertEqual(response.get_json()["status"],
+                                 "DRAF UNTUK SEMAKAN GURU" if row["lesson"] in CHOICE_LESSONS else "READY")
 
     def test_browser_hides_download_until_verified_and_shows_failures(self):
         page=(ROOT/"web_v1_static_preview"/"index.html").read_text("utf8")
