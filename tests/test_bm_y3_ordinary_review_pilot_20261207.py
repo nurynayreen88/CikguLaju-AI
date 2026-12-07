@@ -76,4 +76,30 @@ class TestPilot(unittest.TestCase):
                 self.assertEqual(len(activity),3)
                 self.assertTrue(all(p.runs[0].bold for p in activity))
 
+    def test_all_reviewed_items_resolve_and_keep_native_pdp(self):
+        class Empty(Native):
+            def list_bm_themes(self,year):return []
+            def list_bm_units(self,year,theme):return []
+            def list_bm_topics(self,year,theme,unit):return []
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            source=Empty();seen=[]
+            for theme in y3.add_themes(source,3):
+                t=theme["value"]
+                for unit in y3.add_units(source,3,t):
+                    u=unit["value"]
+                    for topic in y3.topics(source,3,t,u):
+                        for row in y3.new_pdps(source,3,t,u,topic["value"]):
+                            seen.append(y3.resolve(3,u,row["value"],source))
+            self.assertEqual(len(seen),25)
+            self.assertEqual(set(seen),set(y3.APPROVED))
+            self.assertTrue(y3.HELD.isdisjoint(seen))
+
+    def test_iso_date_matches_malay_day_and_print_format(self):
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            d=Document(io.BytesIO(y3.word(18,{"date":"2027-01-12"})))
+            actual=d.tables[0].cell(0,1).text
+            self.assertIn("12/01/2027",actual)
+            self.assertIn("Selasa",actual)
+            self.assertNotIn("2027-01-12",actual)
+
 if __name__=="__main__":unittest.main()

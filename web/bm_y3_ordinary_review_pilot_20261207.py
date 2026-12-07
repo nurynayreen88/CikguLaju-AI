@@ -1,5 +1,6 @@
-"""Opt-in staging only: ten BM SK Year 3 editorially checked pilot lessons."""
+"""Opt-in staging only: 25 BM SK Year 3 editorially checked pilot lessons."""
 import os,re,json
+from datetime import date
 from io import BytesIO
 from pathlib import Path
 from web.bm_y3_format_20261207 import render_word
@@ -11,7 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/"audits/bm_y3_ordinary_review_pilot_20261207.json").read_text())
 APPROVED={r["pdp"]:r for r in d["records"]}
 HELD=set(d["held"])
-if (d["status"]!="EDITORIAL_REVIEW_PILOT_ONLY" or len(d["records"])!=10 or set(APPROVED)!={1,2,4,5,8,11,12,14,17,49}
+if (d["status"]!="EDITORIAL_REVIEW_PILOT_ONLY" or len(d["records"])!=25 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 49}
         or len(HELD)!=28 or not HELD.isdisjoint(APPROVED)
         or any("pkjr" in r["title"].casefold() for r in APPROVED.values())):
     raise ValueError("BM Year 3 staging allowlist changed")
@@ -138,6 +139,12 @@ def resolve(year, unit, token, source=None):
 def word(n,teacher):
     if not enabled() or type(n) is not int or n not in APPROVED:
         raise ValueError("BM Year 3 pilot held")
+    teacher=dict(teacher)
+    src=teacher.get("date")
+    if src and re.fullmatch(r"\d{4}-\d{2}-\d{2}",src):
+        actual=date.fromisoformat(src)
+        teacher["date"]=actual.strftime("%d/%m/%Y")
+        teacher["day"]=("Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu","Ahad")[actual.weekday()]
     output=BytesIO()
     render_word(APPROVED[n],output,teacher,pilot=True)
     return output.getvalue()
