@@ -77,3 +77,18 @@ class BmTahun2Type(unittest.TestCase):
                     colors={s["color"] for b in page.get_text("dict")["blocks"] for l in b.get("lines",[])
                             for s in l["spans"] if s["text"].strip()}
                     self.assertEqual(colors,{0})
+
+class MathCompactLayout(unittest.TestCase):
+    def test_spacing_is_tightened_only_in_known_table_shape(self):
+        from docx.shared import Pt
+        d=Document()
+        for n in (1,9,4,2):
+            table=d.add_table(rows=n,cols=2)
+            p=table.cell(0,0).paragraphs[0]
+            p.add_run("Standard Pembelajaran").font.size=Pt(9.5)
+            p.paragraph_format.line_spacing=1.1
+        original=[n.text for n in d.element.xpath(".//w:t")]
+        math._compact_reviewed_math_tables(d)
+        self.assertEqual([n.text for n in d.element.xpath(".//w:t")],original)
+        self.assertEqual([int(n.get(qn("w:line"))) for n in d.element.xpath(".//w:spacing")],[240]*4)
+        self.assertEqual([int(n.get(qn("w:val"))) for n in d.element.xpath(".//w:sz")],[19]*4)

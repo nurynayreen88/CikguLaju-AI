@@ -34,6 +34,17 @@ def eligible(year, subject, lesson, route):
 def enabled(year):
     return str(year) in os.getenv(FLAG, "").split(",")
 
+def _compact_reviewed_math_tables(doc):
+    """Keep the 9.5 pt house font without splitting the known one-A4 master."""
+    from docx.oxml.ns import qn
+    if [len(t.rows) for t in doc.tables] != [1, 9, 4, 2]:
+        return
+    # Only the verified original 1.10 line spacing is tightened to 1.00.
+    # Table widths, padding, styles, text and reflections remain unchanged.
+    for s in doc.element.xpath(".//w:tbl//w:pPr/w:spacing"):
+        if s.get(qn("w:lineRule")) == "auto" and s.get(qn("w:line")) == "264":
+            s.set(qn("w:line"), "240")
+
 def personalize(raw, teacher):
     from docx import Document
     if not valid_teacher_fields(teacher):
@@ -60,6 +71,7 @@ def personalize(raw, teacher):
     if style:
         from web.rph_black_type import apply as apply_house_type
         apply_house_type(doc)
+        _compact_reviewed_math_tables(doc)
     out = BytesIO()
     doc.save(out)
     return out.getvalue()
