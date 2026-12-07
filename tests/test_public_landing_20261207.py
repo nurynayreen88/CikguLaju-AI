@@ -18,7 +18,8 @@ class LandingTests(TestCase):
         for role in ("Bahan PdP", "Transisi Tahun 1", "pengurusan tugas", "RPH Pantas", "rekod PBD"):
             self.assertIn(role, public)
         self.assertIn('href="#pilihan-log-masuk"', public)
-        self.assertIn('href="/contoh-rph-semua"', public)
+        self.assertIn('href="#landing-features-heading"', public)
+        self.assertNotIn('href="/contoh-rph-semua"', public)
         self.assertIn('id="pilihan-log-masuk"', public)
         self.assertIn('id="telegram-widget"', public)
         self.assertIn('id="workspace" class="panel" hidden', signed_in)
