@@ -1,7 +1,7 @@
 name: Shared black typography Mathematics staged QA
 on:
   push:
-    branches: [qa/rph-black-type-matematik-20261208]
+    branches: [qa/rph-black-type-math-universal-launch-20261208]
 permissions:
   contents: read
 jobs:
