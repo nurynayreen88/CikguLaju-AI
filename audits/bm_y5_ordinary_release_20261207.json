@@ -28,26 +28,6 @@
   ],
   "pending": [
     36,
-    38,
-    39,
-    40,
-    41,
-    42,
-    43,
-    44,
-    45,
-    46,
-    47,
-    48,
-    49,
-    50,
-    51,
-    52,
-    53,
-    54,
-    55,
-    56,
-    57,
     58,
     59,
     61,
@@ -1725,6 +1705,966 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Beri pasangan contoh kata dan jenisnya.",
       "enr": "Tulis perenggan yang mengandungi ketiga-tiga jenis kata adjektif.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 38,
+      "pdp": 38,
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Bijak Bertindak",
+      "title": "Cakna akan Warga Emas",
+      "page": "47–48",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.2 — Bertutur dan menghuraikan maklumat tersurat dan tersirat yang dikenal pasti dengan menggunakan idea yang kritis dan kreatif",
+      "objective": "menghuraikan dua maklumat tersurat dan dua maklumat tersirat tentang persediaan untuk datuk, dengan bukti bagi kedua-dua inferens",
+      "act_titles": [
+        "Kenal petunjuk gambar",
+        "Bina inferens berbukti",
+        "Huraian lisan individu"
+      ],
+      "acts": [
+        [
+          "Tunjuk gambar persediaan rumah untuk datuk.",
+          "Murid nyatakan satu perubahan yang kelihatan."
+        ],
+        [
+          "Guru modelkan beza butiran yang kelihatan dengan tujuan yang disimpulkan.",
+          "Murid padankan inferens dengan bukti visual."
+        ],
+        [
+          "Pasangan banding dua cadangan tentang susunan ruang rumah.",
+          "Murid periksa bukti sebelum menghuraikan tujuan."
+        ],
+        [
+          "Murid huraikan dua fakta dan dua inferens berserta bukti.",
+          "Guru semak bahawa inferens bersesuaian dengan situasi."
+        ],
+        [
+          "Murid sebut satu alasan memilih susunan lebih selamat.",
+          "Guru rumus perbezaan memerhati dengan mentafsir."
+        ]
+      ],
+      "materials": "Gambar dan carta bukti",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 47–48",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu petunjuk visual bagi setiap tafsiran.",
+      "enr": "Bandingkan dua inferens yang sama-sama disokong gambar.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 39,
+      "pdp": 39,
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Bijak Bertindak",
+      "title": "Keselamatan Makanan ketika Banjir",
+      "page": "49",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.1 — Membaca dan meneliti kandungan teks karya sastera dan karya bukan sastera untuk membuat rumusan",
+      "objective": "menulis rumusan tiga ayat yang merangkumi satu idea utama dan dua isi sokongan daripada notis",
+      "act_titles": [
+        "Baca notis berstruktur",
+        "Susun isi utama dan sokongan",
+        "Rumusan ringkas"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk notis tentang makanan ketika banjir.",
+          "Murid nyatakan tujuan notis itu ditulis."
+        ],
+        [
+          "Guru modelkan cara menggabungkan beberapa butiran menjadi satu tema.",
+          "Murid tandakan peringatan utama tanpa menyalin seluruh notis."
+        ],
+        [
+          "Pasangan pilih dua butiran untuk menyokong idea utama.",
+          "Murid buang ulangan dan bandingkan dua rumusan."
+        ],
+        [
+          "Murid tulis rumusan tiga ayat.",
+          "Guru semak satu idea utama, dua sokongan serta kesetiaan kepada teks."
+        ],
+        [
+          "Murid nyatakan maklumat yang sengaja ditinggalkan dan sebabnya.",
+          "Guru rumus ciri ringkasan yang tepat."
+        ]
+      ],
+      "materials": "Notis buku dan peta isi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 49",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan pilihan satu daripada dua idea utama.",
+      "enr": "Ringkaskan rumusan kepada dua ayat tanpa kehilangan dua isi penting.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 40,
+      "pdp": 40,
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Bijak Bertindak",
+      "title": "Siap Siaga sebelum Tidur",
+      "page": "50–51",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Mendraf dan menghasilkan penulisan berformat, dan tidak berformat",
+      "objective": "menyediakan draf dan menghasilkan karangan keperihalan tiga perenggan dengan tiga tindakan dalam urutan yang munasabah",
+      "act_titles": [
+        "Kenal rangka keperihalan",
+        "Kembangkan urutan peristiwa",
+        "Tulis tiga perenggan"
+      ],
+      "acts": [
+        [
+          "Tunjukkan gambar watak membuat persediaan sebelum tidur.",
+          "Murid nyatakan tiga tindakan watak daripada gambar."
+        ],
+        [
+          "Guru bezakan karangan keperihalan daripada senarai arahan.",
+          "Murid padankan kata penanda masa dengan urutan peristiwa."
+        ],
+        [
+          "Pasangan susun isi tentang menutup ruang rumah dan menjaga privasi dalam talian.",
+          "Murid pilih butiran yang membantu pembaca membayangkan peristiwa."
+        ],
+        [
+          "Murid tulis draf dan hasilkan tiga perenggan dengan tiga tindakan yang tersusun.",
+          "Guru semak pembukaan, urutan dan penutup."
+        ],
+        [
+          "Murid baik pulih satu sambungan antara ayat.",
+          "Guru rumus cara mengekalkan aliran cerita."
+        ]
+      ],
+      "materials": "Rangka tiga perenggan dan ilustrasi buku",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 50–51",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tiga kata kunci dan dua penanda urutan.",
+      "enr": "Tambah dialog ringkas yang sesuai dengan aliran cerita.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 41,
+      "pdp": 41,
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Bijak Bertindak",
+      "title": "Mudah tetapi Bahaya",
+      "page": "52",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.1 — Mengenal, mengecam dan menyebut huruf tunggal yang ditulis mengikut tulisan Jawi dalam perumpamaan dan mempersembahkannya",
+      "objective": "mengecam dan menyebut empat daripada lima huruf Jawi tunggal dalam perumpamaan, lalu mempamerkan empat huruf yang disalin daripada model",
+      "act_titles": [
+        "Kenal model perumpamaan",
+        "Sebut dan surih huruf tunggal",
+        "Pamer bentuk yang tepat"
+      ],
+      "acts": [
+        [
+          "Guru rujuk pantun dan model perumpamaan pada halaman asal.",
+          "Murid menyebut perumpamaan dalam Rumi dengan bimbingan."
+        ],
+        [
+          "Guru tunjuk lima huruf tunggal yang dilabel pada model.",
+          "Murid membandingkan bentuk dan titik tanpa meneka ejaan."
+        ],
+        [
+          "Pasangan memilih kad huruf semakan guru.",
+          "Murid sebut nama huruf lalu meniru urutan lakar daripada model."
+        ],
+        [
+          "Murid kenal lima huruf dan pamer empat bentuk bertulis.",
+          "Guru semak empat sebutan serta bentuk yang dibaca dengan betul."
+        ],
+        [
+          "Murid tunjuk satu bentuk yang telah dibetulkan.",
+          "Guru membandingkannya dengan model buku teks."
+        ]
+      ],
+      "materials": "Model Jawi pada halaman buku dan kad huruf yang disemak guru",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 52",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Surih dua contoh bentuk sebelum mencuba tanpa acuan.",
+      "enr": "Cari satu lagi kemunculan huruf yang sama dalam model.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 42,
+      "pdp": 42,
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Bijak Bertindak",
+      "title": "Peka Persekitaran",
+      "page": "53",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.3 — Memahami dan menggunakan pelbagai kata adjektif mengikut konteks",
+      "objective": "membina tiga ayat dengan kata adjektif bentuk, cara dan pancaindera yang tepat mengikut konteks",
+      "act_titles": [
+        "Kenal tiga jenis kata adjektif",
+        "Semak catatan jelajah",
+        "Tulis tiga ayat"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar denai dan tajuk catatan jelajah.",
+          "Murid sebut satu perkara yang dapat diperhatikan."
+        ],
+        [
+          "Guru bezakan binaan bentuk, cara dan pancaindera.",
+          "Murid mencari kata yang menerangkan tiga aspek berbeza dalam catatan."
+        ],
+        [
+          "Pasangan padan tiga situasi dalam jelajah dengan frasa kata adjektif.",
+          "Murid jelaskan pilihan berpandukan konteks."
+        ],
+        [
+          "Murid tulis tiga ayat menggunakan tiga jenis yang ditetapkan.",
+          "Guru semak golongan dan kepadanan dengan makna."
+        ],
+        [
+          "Murid baca satu ayat dan jelaskan perkara yang diterangkannya.",
+          "Guru rumus bahawa sesuatu kata dipilih mengikut fungsi."
+        ]
+      ],
+      "materials": "Catatan jelajah dan kad tiga lajur",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 53",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sertakan satu contoh untuk setiap golongan.",
+      "enr": "Gabungkan tiga ayat menjadi catatan pendek yang padu.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 43,
+      "pdp": 43,
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Bijak Bertindak",
+      "title": "Keluar dengan Tenangnya",
+      "page": "54",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 (i) — Memahami dan menggunakan kata tugas mengikut konteks",
+      "objective": "melengkapkan sekurang-kurangnya lima daripada enam ayat menggunakan ialah atau adalah dan menjelaskan satu pilihan",
+      "act_titles": [
+        "Kenal kategori selepas kata pemeri",
+        "Uji pilihan kad frasa",
+        "Semak enam ayat"
+      ],
+      "acts": [
+        [
+          "Perhatikan tajuk panduan keluarga sebelum keluar rumah.",
+          "Murid menyebut situasi yang tergambar."
+        ],
+        [
+          "Guru padankan ialah dengan frasa nama dan adalah dengan frasa adjektif atau sendi nama.",
+          "Murid garis frasa yang mengikuti kata pemeri."
+        ],
+        [
+          "Pasangan padan enam frasa dengan kata pemeri yang sesuai.",
+          "Murid jelaskan satu pasangan kepada rakan."
+        ],
+        [
+          "Murid lengkapkan enam ayat rekaan dan jelaskan satu pilihan.",
+          "Guru semak sekurang-kurangnya lima ayat tepat."
+        ],
+        [
+          "Murid membaiki satu ayat yang tidak gramatis.",
+          "Guru rumus pentingnya melihat jenis frasa."
+        ]
+      ],
+      "materials": "Jalur frasa dan jadual kata pemeri",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 54",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tuliskan nama kategori frasa pada dua contoh.",
+      "enr": "Tulis peringatan tiga ayat dengan kedua-dua kata pemeri.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 44,
+      "pdp": 44,
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Awasi Langkahmu",
+      "title": "Peka Sentiasa",
+      "page": "55",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.3 — Bersoal jawab untuk menjana idea tentang sesuatu perkara",
+      "objective": "mengajukan dua soalan susulan dan menjana dua idea berdasarkan poster penyenggaraan basikal",
+      "act_titles": [
+        "Teliti butiran poster",
+        "Temu bual mini",
+        "Jana dua idea"
+      ],
+      "acts": [
+        [
+          "Tunjuk poster kempen penunggang selamat.",
+          "Murid namakan satu peralatan yang digambarkan."
+        ],
+        [
+          "Guru tunjuk cara menukar pemerhatian kepada soalan terbuka.",
+          "Murid bezakan soalan ya atau tidak daripada soalan yang meminta cadangan."
+        ],
+        [
+          "Pasangan bergilir menyoal dan menambah baik jawapan tentang pemeriksaan basikal.",
+          "Murid mencatat dua idea berkaitan situasi poster."
+        ],
+        [
+          "Murid ajukan dua soalan susulan dan huraikan dua idea.",
+          "Guru semak relevansi dan galakkan mendapatkan bantuan dewasa jika perlu."
+        ],
+        [
+          "Murid sebut soalan yang paling banyak menjana idea.",
+          "Guru rumus fungsi soalan susulan."
+        ]
+      ],
+      "materials": "Poster dan kad soal jawab rekaan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 55",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pangkal soalan Bagaimanakah kita boleh ___?",
+      "enr": "Gabungkan dua idea menjadi satu cadangan kempen.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 45,
+      "pdp": 45,
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Awasi Langkahmu",
+      "title": "Waspada Gerakmu",
+      "page": "56–57",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.1 — Membaca dan meneliti kandungan teks karya sastera dan karya bukan sastera untuk membuat rumusan",
+      "objective": "merumuskan satu idea utama dan tiga isi pencegahan yang dinyatakan dalam bahan serta menyampaikan rumusan secara jelas",
+      "act_titles": [
+        "Banding slaid dan petikan",
+        "Pilih isi untuk rumusan",
+        "Rumusan individu"
+      ],
+      "acts": [
+        [
+          "Teliti tajuk ceramah pencegahan jenayah dalam buku.",
+          "Murid teka tujuan penyampaian."
+        ],
+        [
+          "Guru modelkan beza idea utama daripada contoh dalam ceramah.",
+          "Murid memilih tiga butiran bertema menjaga diri."
+        ],
+        [
+          "Pasangan banding catatan daripada slaid dengan isi dialog susulan.",
+          "Murid buang isi berulang dan semak sumber fakta."
+        ],
+        [
+          "Murid tulis atau sampaikan ringkasan mengandungi satu idea utama dan tiga isi.",
+          "Guru semak ketepatan dan hubungan isi."
+        ],
+        [
+          "Murid nyatakan satu nasihat yang wajar diingati.",
+          "Guru rumus cara menyatukan dua bahan."
+        ]
+      ],
+      "materials": "Slaid dan petikan buku sebagai bacaan defensif",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 56–57",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri peta empat petak untuk idea dan isi.",
+      "enr": "Banding cara teks dialog dengan bahan slaid menyampaikan nasihat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 46,
+      "pdp": 46,
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Awasi Langkahmu",
+      "title": "Utamakan Keselamatan - Aku Sebuah Eskalator",
+      "page": "58–59",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Mendraf dan menghasilkan penulisan berformat, dan tidak berformat",
+      "objective": "menulis draf dan satu karangan imaginatif enam ayat yang konsisten menggunakan sudut pandang aku",
+      "act_titles": [
+        "Kenal suara pencerita",
+        "Susun urutan dari sudut eskalator",
+        "Tulis dan baiki draf"
+      ],
+      "acts": [
+        [
+          "Tunjuk gambar eskalator dalam buku.",
+          "Murid bayangkan apakah yang hendak diceritakannya."
+        ],
+        [
+          "Guru bezakan ayat laporan berita dengan ayat autobiografi.",
+          "Murid tandakan kata ganti penutur yang sesuai."
+        ],
+        [
+          "Pasangan rangka isi tentang fungsi, pengalaman dan pesanan kepada pengguna.",
+          "Murid susun isi dalam tiga bahagian."
+        ],
+        [
+          "Murid tulis karangan enam ayat atau lebih selepas mendraf.",
+          "Guru semak suara aku dan aliran antara bahagian."
+        ],
+        [
+          "Murid baca ayat paling berkesan kepada pasangan.",
+          "Guru rumus peranan sudut pandang dalam imaginasi."
+        ]
+      ],
+      "materials": "Rangka tiga bahagian dan ilustrasi buku",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 58–59",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pangkal ayat Aku berkhidmat untuk ___.",
+      "enr": "Tukar isi yang sama kepada perenggan berita ringkas.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 47,
+      "pdp": 47,
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Awasi Langkahmu",
+      "title": "Awasi Gerak-gerimu",
+      "page": "60",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.2 — Mempersembahkan keindahan seni tulisan jawi melalui perumpamaan",
+      "objective": "menyalin dan mempersembahkan dua perumpamaan Jawi dengan bentuk dan sambungan mengikuti model buku",
+      "act_titles": [
+        "Kenal makna perumpamaan",
+        "Latih sambungan berpandukan model",
+        "Pamer tulisan dan huraian"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi keluarga Afifi di pesta buku.",
+          "Murid sebut satu perumpamaan dalam bahan bersama guru."
+        ],
+        [
+          "Guru paparkan model Jawi asal dan tunjuk bentuk sasaran.",
+          "Murid bandingkan kedudukan sambungan yang ditunjukkan."
+        ],
+        [
+          "Pasangan berlatih menyalin bahagian sasaran sebelum perkataan penuh.",
+          "Murid semak rupa sambungan dengan model, bukan memilih ejaan sendiri."
+        ],
+        [
+          "Murid mempamerkan dua tulisan serta menyatakan maksud satu perumpamaan.",
+          "Guru semak bentuk dan sambungan kedua-duanya."
+        ],
+        [
+          "Murid nyatakan pembetulan utama selepas semakan.",
+          "Guru rujuk semula model bagi bentuk yang sukar."
+        ]
+      ],
+      "materials": "Model Jawi dalam buku dan kertas bergaris",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 60",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu model huruf bersaiz besar untuk disurih.",
+      "enr": "Gunakan perumpamaan pilihan dalam satu situasi baharu secara lisan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 48,
+      "pdp": 48,
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Awasi Langkahmu",
+      "title": "Waspada Memandu",
+      "page": "61",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 (ii) Memahami dan menggunakan kata penguat mengikut konteks",
+      "objective": "mengelaskan enam kata penguat dan membina tiga ayat menggunakan kata penguat hadapan, belakang dan bebas",
+      "act_titles": [
+        "Kenal tempat kata penguat",
+        "Sunting petikan cuaca hujan",
+        "Klasifikasi dan bina ayat"
+      ],
+      "acts": [
+        [
+          "Tunjuk gambar suasana hujan dalam kisah keluarga Afifi.",
+          "Murid sebut satu frasa yang menerangkan cuaca."
+        ],
+        [
+          "Guru bandingkan agak perlahan, cermat sekali dan penggunaan sangat.",
+          "Murid kenal kedudukan kata penguat berbanding adjektif."
+        ],
+        [
+          "Pasangan pindahkan kata penguat dalam enam jalur dan uji kegramatisannya.",
+          "Murid jelaskan contoh yang tidak sesuai dipindah."
+        ],
+        [
+          "Murid kelaskan enam contoh dan bina tiga ayat merangkumi tiga jenis.",
+          "Guru semak kedudukan dan kegramatisan."
+        ],
+        [
+          "Murid baiki satu ayat yang tersalah susun.",
+          "Guru rumus aturan hadapan, belakang dan bebas."
+        ]
+      ],
+      "materials": "Petikan buku dan jalur kata",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 61",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Label kelompok hadapan dan belakang dahulu.",
+      "enr": "Tunjukkan dua kedudukan kata penguat bebas menggunakan dua ayat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 49,
+      "pdp": 49,
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Awasi Langkahmu",
+      "title": "Waspada Arus Karau",
+      "page": "62",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 (iii) — Memahami dan menggunakan kata tugas mengikut konteks",
+      "objective": "mengelaskan sekurang-kurangnya lima daripada enam kata bantu dan membina empat ayat yang meliputi aspek dan ragam",
+      "act_titles": [
+        "Bezakan masa dan ragam",
+        "Lengkapkan dialog pantai",
+        "Empat ayat sendiri"
+      ],
+      "acts": [
+        [
+          "Rujuk dialog tentang amaran di tepi pantai.",
+          "Murid mengenal pasti satu pesanan dalam bahan."
+        ],
+        [
+          "Guru membezakan kata bantu masa seperti masih dengan kata bantu ragam seperti mesti.",
+          "Murid pilih fungsi bagi satu contoh daripada dialog."
+        ],
+        [
+          "Pasangan melengkapkan dialog rekaan dan melabel jenis kata bantu.",
+          "Murid menerangkan perbezaan makna apabila kata bantu ditukar."
+        ],
+        [
+          "Murid kelaskan enam kata dan bina dua ayat aspek serta dua ayat ragam.",
+          "Guru semak sekurang-kurangnya lima label dan empat penggunaan."
+        ],
+        [
+          "Murid sebut perubahan makna bagi satu ayat selepas pertukaran.",
+          "Guru rumus dua peranan kata bantu."
+        ]
+      ],
+      "materials": "Dialog buku dan kad aspek–ragam",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 62",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan contoh setiap golongan sebelum pengelasan.",
+      "enr": "Gabungkan kata bantu yang sesuai dalam satu ayat dan jelaskan maknanya.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 50,
+      "pdp": 50,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Usah Panik",
+      "page": "63",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.1 — Bercerita dengan sebutan yang betul, intonasi dan gaya yang sesuai",
+      "objective": "menceritakan sekurang-kurangnya empat peristiwa mengikut urutan dengan sebutan, intonasi dan gaya yang sesuai",
+      "act_titles": [
+        "Kenal latar dan urutan",
+        "Latih penceritaan berpandu",
+        "Cerita lisan individu"
+      ],
+      "acts": [
+        [
+          "Rujuk ilustrasi watak di Wisma Kencana.",
+          "Murid nyatakan dua maklumat latar yang dapat diperhatikan."
+        ],
+        [
+          "Guru modelkan satu peristiwa menggunakan penanda masa dan intonasi.",
+          "Murid memilih petunjuk gambar yang menyokong urutan."
+        ],
+        [
+          "Pasangan susun empat peristiwa dan berlatih bertukar pencerita.",
+          "Murid beri maklum balas tentang kelancaran dan perubahan nada."
+        ],
+        [
+          "Murid bercerita sekurang-kurangnya empat peristiwa tanpa membaca karangan.",
+          "Guru semak urutan, sebutan dan gaya."
+        ],
+        [
+          "Murid nyatakan satu perubahan nada yang membantu pendengar.",
+          "Guru rumus cara mengekalkan kejelasan cerita."
+        ]
+      ],
+      "materials": "Empat petunjuk ilustrasi dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 63",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri permulaan ayat bagi setiap peristiwa.",
+      "enr": "Ceritakan situasi yang sama dari sudut seorang watak lain.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 51,
+      "pdp": 51,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Jangan Pandang Ringan",
+      "page": "64–65",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.2 — Membaca dan mempersembahkan karya sastera dan karya bukan sastera dengan pelbagai bentuk penyampaian",
+      "objective": "mempersembahkan satu petikan cerpen dan satu rangkap gurindam dengan gaya yang membezakan kedua-dua bentuk",
+      "act_titles": [
+        "Bezakan ciri teks",
+        "Latih bacaan dua bentuk",
+        "Persembahan dan maklum balas"
+      ],
+      "acts": [
+        [
+          "Pamer satu halaman cerpen dan satu halaman gurindam.",
+          "Murid sebut beza rupa kedua-dua teks."
+        ],
+        [
+          "Guru modelkan dialog cerpen serta cara melafaz gurindam.",
+          "Murid kenal tempat jeda dan bentuk nada."
+        ],
+        [
+          "Pasangan berlatih bacaan bagi dua bentuk dan bertukar peranan pendengar.",
+          "Murid beri maklum balas tentang kejelasan dan gaya."
+        ],
+        [
+          "Murid mempersembahkan kedua-dua bacaan dan menyebut satu idea daripada setiap bahan.",
+          "Guru semak kelancaran dan kesesuaian gaya."
+        ],
+        [
+          "Murid jelaskan bagaimana cara bacaan berubah antara bentuk.",
+          "Guru rumus perbezaan dua penyampaian."
+        ]
+      ],
+      "materials": "Teks cerpen dan gurindam buku",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 64–65",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan petikan lebih pendek dan tanda jeda.",
+      "enr": "Tambah beserta ulasan satu perbezaan antara dua cara penyampaian.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 52,
+      "pdp": 52,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Keselamatan Siber dalam Percutian",
+      "page": "66",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.2 — Mengedit dan memurnikan perenggan dari aspek ejaan, tanda baca, penggunaan imbuhan, penggunaan kata, dan struktur ayat",
+      "objective": "membetulkan sekurang-kurangnya enam daripada lapan kesalahan ejaan, imbuhan dan tanda baca dalam satu perenggan",
+      "act_titles": [
+        "Kenal tanda semakan",
+        "Sunting teks pasangan",
+        "Pemurnian individu"
+      ],
+      "acts": [
+        [
+          "Baca contoh ayat rekaan mengenai menjaga maklumat peribadi ketika bercuti.",
+          "Murid kesan satu kesalahan bahasa."
+        ],
+        [
+          "Guru modelkan pembetulan bagi tiga kategori kesalahan.",
+          "Murid memilih tanda semakan yang sepadan."
+        ],
+        [
+          "Pasangan menyunting perenggan pendek dan menerangkan dua perubahan.",
+          "Murid membandingkan versi asal dan disunting."
+        ],
+        [
+          "Murid sunting lapan kesalahan dan tulis semula perenggan.",
+          "Guru semak sekurang-kurangnya enam pembetulan tanpa mengubah mesej."
+        ],
+        [
+          "Murid kongsi kesalahan yang sukar disedari pada bacaan pertama.",
+          "Guru rumus langkah baca, tanda, betulkan dan semak."
+        ]
+      ],
+      "materials": "Teks suntingan rekaan dan isi e-majalah sebagai rangsangan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 66",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan baris yang mengandungi kesalahan.",
+      "enr": "Betulkan dua ayat dengan bahasa yang lebih jelas tanpa menambah isi.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 53,
+      "pdp": 53,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Buli Siber",
+      "page": "67",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.1 (i), (ii) — Memahami dan menggunakan kata berimbuhan mengikut konteks",
+      "objective": "mengelaskan enam kata berimbuhan dan membina satu ayat berawalan serta satu ayat berakhiran yang sesuai",
+      "act_titles": [
+        "Cari kata dasar dalam wawancara",
+        "Kelaskan kedudukan imbuhan",
+        "Dua ayat keselamatan digital"
+      ],
+      "acts": [
+        [
+          "Rujuk konteks wawancara tentang layanan baik dalam talian.",
+          "Murid sebut satu tindakan positif."
+        ],
+        [
+          "Guru bezakan kedudukan imbuhan sebelum dan selepas kata dasar.",
+          "Murid tandakan imbuhan pada dua contoh bahasa."
+        ],
+        [
+          "Pasangan kelaskan enam kad daripada petikan atau contoh guru.",
+          "Murid terangkan pilihan bagi satu kata."
+        ],
+        [
+          "Murid kelaskan enam kata dan tulis dua ayat, satu setiap jenis.",
+          "Guru semak bentuk kata dan ayat yang relevan."
+        ],
+        [
+          "Murid sebut satu kata dasar yang menghasilkan bentuk berbeza.",
+          "Guru rumus cara mengasingkan imbuhan."
+        ]
+      ],
+      "materials": "Kad kata dasar dan imbuhan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 67",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan warna berlainan bagi kata dasar dan imbuhan.",
+      "enr": "Murnikan satu nasihat dalam talian menggunakan kedua-dua jenis imbuhan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 54,
+      "pdp": 54,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Pandangan Ayah Kabur",
+      "page": "68",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Mendraf dan menghasilkan penulisan berformat, dan tidak berformat",
+      "objective": "menyediakan draf pendek dan menulis karangan yang mempunyai permulaan, dua peristiwa utama dan penutup",
+      "act_titles": [
+        "Tinjau situasi cerita",
+        "Lengkapkan rangka",
+        "Tulis karangan pemulihan"
+      ],
+      "acts": [
+        [
+          "Paparkan ilustrasi perjalanan ketika jarak penglihatan kurang jelas.",
+          "Murid kenal masalah dalam cerita."
+        ],
+        [
+          "Guru modelkan susunan cerita daripada gambar dan frasa.",
+          "Murid pilih butiran yang menerangkan keadaan dan tindakan watak."
+        ],
+        [
+          "Pasangan bina rangka peristiwa dalam tiga bahagian.",
+          "Murid menyemak bahawa akibat berpunca daripada situasi yang betul."
+        ],
+        [
+          "Murid tulis draf dan karangan ringkas dengan dua peristiwa utama.",
+          "Guru semak susunan dan aliran ayat."
+        ],
+        [
+          "Murid baik pulih satu frasa yang kurang jelas.",
+          "Guru rumus fungsi rangka sebelum menulis."
+        ]
+      ],
+      "materials": "Rangka pemulihan buku dan gambar",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 68",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan permulaan ayat untuk setiap bahagian.",
+      "enr": "Tulis penutup baharu yang masih sesuai dengan peristiwa.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 55,
+      "pdp": 55,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Simpan dengan Selamatnya",
+      "page": "69",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.3 — Bersoal jawab untuk menjana idea tentang sesuatu perkara",
+      "objective": "mengemukakan dua soalan terbuka dan menjana dua cadangan berkaitan penyimpanan makanan daripada situasi bergambar",
+      "act_titles": [
+        "Fahami situasi gambar",
+        "Temu bual penjanaan idea",
+        "Soal jawab dua hala"
+      ],
+      "acts": [
+        [
+          "Tunjukkan ilustrasi keluarga Puan Maznah dan bahan kering.",
+          "Murid sebut dua benda yang dapat dilihat."
+        ],
+        [
+          "Guru modelkan soalan terbuka tentang pengasingan, label dan bekas simpanan.",
+          "Murid bezakan soalan yang hanya meminta ya atau tidak."
+        ],
+        [
+          "Pasangan menanya dua soalan dan cadangkan dua idea yang boleh difahami.",
+          "Murid minta contoh apabila jawapan terlalu umum."
+        ],
+        [
+          "Murid ajukan dua soalan dan huraikan dua idea daripada perbincangan.",
+          "Guru semak kejelasan dan kaitan dengan situasi."
+        ],
+        [
+          "Murid kongsi satu contoh soalan yang menambah baik jawapan.",
+          "Guru rumus tujuan bersoal jawab."
+        ]
+      ],
+      "materials": "Gambar buku dan kad soalan terbuka",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 69",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan pangkal soalan Mengapakah atau Bagaimanakah.",
+      "enr": "Tambah soalan susulan untuk membandingkan dua cadangan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 56,
+      "pdp": 56,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Keselamatan Semua",
+      "page": "70",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.1 — Membaca dan meneliti kandungan teks karya sastera dan karya bukan sastera untuk membuat rumusan",
+      "objective": "merumuskan satu idea utama dan tiga tanggungjawab yang dikenal pasti dalam teks e-panggilan",
+      "act_titles": [
+        "Kenal peranan dalam bahan",
+        "Pilih idea untuk rumusan",
+        "Rumusan empat komponen"
+      ],
+      "acts": [
+        [
+          "Baca tajuk pengukuhan tentang keselamatan e-panggilan.",
+          "Murid namakan dua peranan dalam bahan."
+        ],
+        [
+          "Guru tunjuk cara mengelompokkan beberapa butiran di bawah satu idea utama.",
+          "Murid membezakan butiran pemandu dan penumpang."
+        ],
+        [
+          "Pasangan banding kad isi untuk memilih tiga butiran penting.",
+          "Murid semak semula isi dengan petikan."
+        ],
+        [
+          "Murid hasilkan rumusan ringkas yang merangkumi satu idea utama dan tiga tanggungjawab.",
+          "Guru semak kesetiaan kepada bahan."
+        ],
+        [
+          "Murid jelaskan sebab satu contoh sampingan tidak dimasukkan.",
+          "Guru rumus cara memilih butiran yang paling mewakili teks."
+        ]
+      ],
+      "materials": "Petikan buku dan carta peranan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 70",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua tajuk kecil, pemandu dan penumpang.",
+      "enr": "Bandingkan peranan dua pihak dalam satu ayat rumusan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 57,
+      "pdp": 57,
+      "theme": "Keselamatan",
+      "unit": "Unit 9: Beringat sebelum Terkena",
+      "title": "Penilaian - Jangan Ambil Ringan",
+      "page": "71",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.2 — Membaca dan mempersembahkan karya sastera dan karya bukan sastera dengan pelbagai bentuk penyampaian",
+      "objective": "membaca dan mempersembahkan satu petikan dialog dengan sebutan, intonasi dan gaya yang sesuai serta memberi satu maklum balas kepada rakan",
+      "act_titles": [
+        "Kenal watak dan nada",
+        "Latih penyampaian dialog",
+        "Penilaian bacaan kreatif"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk Jangan Ambil Ringan pada halaman penilaian.",
+          "Murid kenal pasti dua watak dalam perbualan."
+        ],
+        [
+          "Guru modelkan perubahan nada antara pertanyaan dan jawapan.",
+          "Murid tandakan jeda yang membantu menyampaikan maksud."
+        ],
+        [
+          "Pasangan berlatih bacaan dialog sebagai persembahan ringkas.",
+          "Murid menyemak sebutan dan memberi satu cadangan pembetulan."
+        ],
+        [
+          "Murid persembah petikan daripada buku dan menilai satu aspek rakan.",
+          "Guru semak sebutan, intonasi serta gaya."
+        ],
+        [
+          "Murid nyatakan penambahbaikan bagi bacaan sendiri.",
+          "Guru rumus penilaian bacaan berasingan daripada tatabahasa."
+        ]
+      ],
+      "materials": "Dialog penilaian buku dan tiga kriteria bacaan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 71",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Latih bahagian pendek secara gema dahulu.",
+      "enr": "Tukar bentuk persembahan daripada bacaan pasangan kepada bacaan berkumpulan.",
       "reviewed_source": true
     }
   ]
