@@ -90,7 +90,7 @@ class TestPilot(unittest.TestCase):
                     for topic in y3.topics(source,3,t,u):
                         for row in y3.new_pdps(source,3,t,u,topic["value"]):
                             seen.append(y3.resolve(3,u,row["value"],source))
-            self.assertEqual(len(seen),56)
+            self.assertEqual(len(seen),68)
             self.assertEqual(set(seen),set(y3.APPROVED))
             self.assertTrue(y3.HELD.isdisjoint(seen))
 
@@ -101,5 +101,17 @@ class TestPilot(unittest.TestCase):
             self.assertIn("12/01/2027",actual)
             self.assertIn("Selasa",actual)
             self.assertNotIn("2027-01-12",actual)
+
+    def test_catalogue_distinguishes_textbook_volumes(self):
+        class Empty(Native):
+            def list_bm_themes(self,year):return []
+            def list_bm_units(self,year,theme):return []
+            def list_bm_topics(self,year,theme,unit):return []
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            for n in (1,95):
+                x=y3.APPROVED[n]
+                rows=y3.new_pdps(Empty(),3,x["theme"],x["unit"],x["title"])
+                r=next(z for z in rows if z["pdp_no"]==n)
+                self.assertEqual(r["textbook_ref"],f"BT{1 if n<95 else 2} m/s {x['page']}")
 
 if __name__=="__main__":unittest.main()

@@ -77,6 +77,7 @@
       "pdp": 1,
       "skill": "Mendengar dan Bertutur",
       "page": 2,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -125,6 +126,7 @@
       "pdp": 2,
       "skill": "Membaca",
       "page": 3,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -173,6 +175,7 @@
       "pdp": 4,
       "skill": "Seni Bahasa",
       "page": 5,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -221,6 +224,7 @@
       "pdp": 5,
       "skill": "Tatabahasa",
       "page": 6,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -269,6 +273,7 @@
       "pdp": 8,
       "skill": "Mendengar dan Bertutur",
       "page": 7,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -317,6 +322,7 @@
       "pdp": 11,
       "skill": "Seni Bahasa",
       "page": 10,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -365,6 +371,7 @@
       "pdp": 12,
       "skill": "Tatabahasa",
       "page": 11,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -413,6 +420,7 @@
       "pdp": 14,
       "skill": "Tatabahasa",
       "page": 12,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -461,6 +469,7 @@
       "pdp": 17,
       "skill": "Mendengar dan Bertutur",
       "page": 13,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -509,6 +518,7 @@
       "pdp": 18,
       "skill": "Membaca",
       "page": "14",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -557,6 +567,7 @@
       "pdp": 20,
       "skill": "Tatabahasa",
       "page": "16–17",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -605,6 +616,7 @@
       "pdp": 21,
       "skill": "Tatabahasa",
       "page": "18",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -653,6 +665,7 @@
       "pdp": 22,
       "skill": "Membaca",
       "page": "19",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -701,6 +714,7 @@
       "pdp": 23,
       "skill": "Tatabahasa",
       "page": "20",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -749,6 +763,7 @@
       "pdp": 24,
       "skill": "Mendengar dan Bertutur",
       "page": "22",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -797,6 +812,7 @@
       "pdp": 25,
       "skill": "Membaca",
       "page": "23",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -845,6 +861,7 @@
       "pdp": 26,
       "skill": "Menulis",
       "page": "24",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -893,6 +910,7 @@
       "pdp": 27,
       "skill": "Tatabahasa",
       "page": "25",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -941,6 +959,7 @@
       "pdp": 28,
       "skill": "Tatabahasa",
       "page": "26",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -989,6 +1008,7 @@
       "pdp": 29,
       "skill": "Mendengar dan Bertutur",
       "page": "27",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1037,6 +1057,7 @@
       "pdp": 31,
       "skill": "Menulis",
       "page": "29",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1085,6 +1106,7 @@
       "pdp": 32,
       "skill": "Seni Bahasa",
       "page": "30",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1133,6 +1155,7 @@
       "pdp": 33,
       "skill": "Tatabahasa",
       "page": "31",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1181,6 +1204,7 @@
       "pdp": 34,
       "skill": "Tatabahasa",
       "page": "32",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1229,6 +1253,7 @@
       "pdp": 37,
       "skill": "Tatabahasa",
       "page": "31",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1277,6 +1302,7 @@
       "pdp": 38,
       "skill": "Mendengar dan Bertutur",
       "page": "33",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1325,6 +1351,7 @@
       "pdp": 39,
       "skill": "Membaca",
       "page": "34",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1373,6 +1400,7 @@
       "pdp": 42,
       "skill": "Tatabahasa",
       "page": "36",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1421,6 +1449,7 @@
       "pdp": 43,
       "skill": "Tatabahasa",
       "page": "37",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1469,6 +1498,7 @@
       "pdp": 45,
       "skill": "Tatabahasa",
       "page": "36",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1517,6 +1547,7 @@
       "pdp": 48,
       "skill": "Mendengar dan Bertutur",
       "page": "42",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1565,6 +1596,7 @@
       "pdp": 49,
       "skill": "Membaca",
       "page": 43,
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1613,6 +1645,7 @@
       "pdp": 51,
       "skill": "Seni Bahasa",
       "page": "45",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1661,6 +1694,7 @@
       "pdp": 52,
       "skill": "Tatabahasa",
       "page": "46",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1709,6 +1743,7 @@
       "pdp": 59,
       "skill": "Membaca",
       "page": "48–49",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1757,6 +1792,7 @@
       "pdp": 60,
       "skill": "Menulis",
       "page": "50",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1805,6 +1841,7 @@
       "pdp": 61,
       "skill": "Tatabahasa",
       "page": "51",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1853,6 +1890,7 @@
       "pdp": 62,
       "skill": "Tatabahasa",
       "page": "52",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1901,6 +1939,7 @@
       "pdp": 63,
       "skill": "Mendengar dan Bertutur",
       "page": "53",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1949,6 +1988,7 @@
       "pdp": 64,
       "skill": "Membaca",
       "page": "54",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -1997,6 +2037,7 @@
       "pdp": 65,
       "skill": "Menulis",
       "page": "55",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2045,6 +2086,7 @@
       "pdp": 71,
       "skill": "Tatabahasa",
       "page": "58",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2093,6 +2135,7 @@
       "pdp": 73,
       "skill": "Mendengar dan Bertutur",
       "page": "62",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2141,6 +2184,7 @@
       "pdp": 74,
       "skill": "Membaca",
       "page": "63",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2189,6 +2233,7 @@
       "pdp": 76,
       "skill": "Tatabahasa",
       "page": "66",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2237,6 +2282,7 @@
       "pdp": 78,
       "skill": "Tatabahasa",
       "page": "67",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2285,6 +2331,7 @@
       "pdp": 81,
       "skill": "Tatabahasa",
       "page": "68",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2333,6 +2380,7 @@
       "pdp": 82,
       "skill": "Mendengar dan Bertutur",
       "page": "69",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2381,6 +2429,7 @@
       "pdp": 83,
       "skill": "Membaca",
       "page": "70",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2429,6 +2478,7 @@
       "pdp": 86,
       "skill": "Tatabahasa",
       "page": "73",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2477,6 +2527,7 @@
       "pdp": 87,
       "skill": "Tatabahasa",
       "page": "74",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2525,6 +2576,7 @@
       "pdp": 88,
       "skill": "Mendengar dan Bertutur",
       "page": "75",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2573,6 +2625,7 @@
       "pdp": 90,
       "skill": "Menulis",
       "page": "77",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2621,6 +2674,7 @@
       "pdp": 91,
       "skill": "Tatabahasa",
       "page": "78",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2669,6 +2723,7 @@
       "pdp": 92,
       "skill": "Tatabahasa",
       "page": "79",
+      "volume": 1,
       "activitybook_ref": ""
     },
     {
@@ -2717,12 +2772,602 @@
       "pdp": 93,
       "skill": "Membaca",
       "page": "80",
+      "volume": 1,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 95,
+      "title": "Keluarga Diraja",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Kekalkan Warisan Kita",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.3 (i) — Mendengar, mentafsir, dan memberikan respons terhadap soalan bertumpu.",
+      "refs": "BT2 m/s 2–3. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "memberikan sekurang-kurangnya empat daripada lima jawapan tepat kepada soalan bertumpu selepas mendengar maklumat tentang keluarga diraja",
+      "acts": [
+        [
+          "Paparkan ilustrasi tajuk tanpa menunjukkan teks.",
+          "Murid beri satu maklumat yang ingin diketahui tentang gelaran dalam bahan."
+        ],
+        [
+          "Guru perdengarkan bahan ringkas berpandukan buku.",
+          "Murid mengelaskan butiran yang didengar kepada siapa, gelaran dan peranan."
+        ],
+        [
+          "Pasangan bergilir menanyakan soalan yang mempunyai satu jawapan daripada bahan.",
+          "Murid meneliti sama ada jawapan rakan datang daripada maklumat yang dibaca guru."
+        ],
+        [
+          "Guru bacakan lima soalan bertumpu.",
+          "Murid jawab secara individu; guru semak sekurang-kurangnya empat jawapan."
+        ],
+        [
+          "Murid pilih satu jawapan dan nyatakan petunjuk yang didengar.",
+          "Guru rumus cara mendengar kata kunci sebelum memberi respons."
+        ]
+      ],
+      "materials": "BT2 m/s 2–3; ilustrasi buku, kad soalan dan senarai semak.",
+      "assess": "Pemerhatian lisan",
+      "rem": "Ulang maklumat mengikut bahagian dan beri dua kemungkinan jawapan.",
+      "enr": "Cipta dua soalan bertumpu berpandukan maklumat yang sama.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mendengar kata kunci",
+        "Soalan bersandar pada fakta",
+        "Respons lisan individu"
+      ],
+      "pdp": 95,
+      "skill": "Mendengar dan Bertutur",
+      "page": "2–3",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 97,
+      "title": "Teratak Warisan",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Kekalkan Warisan Kita",
+      "sk": "3.1 Asas menulis.",
+      "sp": "3.1.1 (iii) — Menulis secara mekanis menggunakan tulisan berangkai dalam bentuk",
+      "refs": "BT2 m/s 5. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "menulis sekurang-kurangnya lima daripada enam frasa dengan tulisan berangkai yang boleh dibaca, sambungan huruf yang betul dan ruang antara perkataan yang seragam",
+      "acts": [
+        [
+          "Pamer contoh tulisan berangkai yang dikaitkan dengan ukiran kayu.",
+          "Murid kenal pasti satu sambungan huruf dalam frasa."
+        ],
+        [
+          "Guru modelkan sambungan dan kedudukan pada garisan.",
+          "Murid meniru dua sambungan sebelum menulis frasa contoh."
+        ],
+        [
+          "Pasangan semak satu frasa pada kad latihan.",
+          "Murid baiki jarak perkataan atau satu sambungan yang kurang jelas."
+        ],
+        [
+          "Murid menulis enam frasa terpilih secara individu tanpa menekap.",
+          "Guru semak sambungan, saiz dan ruang pada sekurang-kurangnya lima frasa."
+        ],
+        [
+          "Murid pilih satu frasa terbaik dan terangkan pembaikannya.",
+          "Guru rumus bagaimana jarak yang seragam membantu kebolehbacaan."
+        ]
+      ],
+      "materials": "BT2 m/s 5; kad frasa dan buku bergaris.",
+      "assess": "Semakan hasil tulisan",
+      "rem": "Berikan contoh berjejak bagi sambungan huruf yang sukar.",
+      "enr": "Tulis satu frasa baharu bertema warisan dengan jarak perkataan yang konsisten.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Memerhatikan bentuk huruf",
+        "Latihan tulisan berpandu",
+        "Menulis enam frasa"
+      ],
+      "pdp": 97,
+      "skill": "Menulis",
+      "page": "5",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 98,
+      "title": "Bermain Galah Panjang",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Kekalkan Warisan Kita",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks.",
+      "sp": "5.2.3 (i) — Memahami dan menggunakan kata ganda mengikut konteks",
+      "refs": "BT2 m/s 6. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "mengenal pasti sekurang-kurangnya lima daripada enam kata ganda penuh serta menandakan penggunaan tanda sempang dengan tepat",
+      "acts": [
+        [
+          "Pamer permainan galah panjang dalam gambar.",
+          "Murid menamakan satu objek atau watak yang kelihatan lebih daripada satu."
+        ],
+        [
+          "Guru modelkan pengulangan seluruh kata dasar dan penggunaan tanda sempang.",
+          "Murid membezakan kata ganda penuh daripada kata lain yang hampir serupa bunyinya."
+        ],
+        [
+          "Pasangan cari enam contoh dalam kad ayat bertema permainan.",
+          "Murid garis kata dasar dan tandakan tanda sempang."
+        ],
+        [
+          "Murid mengenal pasti kata ganda dalam enam item dan menulis semula ejaan yang tepat.",
+          "Guru semak sekurang-kurangnya lima item."
+        ],
+        [
+          "Murid sebut satu contoh dengan menyatakan kata dasarnya.",
+          "Guru rumus cara pengecaman kata ganda penuh."
+        ]
+      ],
+      "materials": "BT2 m/s 6; kad kata dan ayat permainan guru.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Warnakan bahagian kata dasar dan salin sekali bentuk gandanya.",
+      "enr": "Bandingkan dua perkataan yang kelihatan serupa dan jelaskan yang benar-benar kata ganda penuh.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mengenal pola pengulangan",
+        "Mencari kata ganda dalam petikan",
+        "Pengecaman dan ejaan individu"
+      ],
+      "pdp": 98,
+      "skill": "Tatabahasa",
+      "page": "6",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 99,
+      "title": "Bermain Galah Panjang",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Kekalkan Warisan Kita",
+      "sk": "5.2 Memahami dan menggunakan pembentukan kata mengikut konteks.",
+      "sp": "5.2.3 (i) — Memahami dan menggunakan kata ganda mengikut konteks",
+      "refs": "BT2 m/s 6. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "menggunakan sekurang-kurangnya empat daripada lima kata ganda penuh dengan sesuai dan membina dua ayat baharu dengan ejaan tepat",
+      "acts": [
+        [
+          "Imbas semula dua contoh daripada sesi pengecaman.",
+          "Murid terangkan bila bentuk ganda sesuai digunakan."
+        ],
+        [
+          "Guru modelkan kata ganda dalam ayat tentang persediaan permainan.",
+          "Murid baca ayat dan semak bahawa penggunaan itu bukan pengulangan yang tidak perlu."
+        ],
+        [
+          "Pasangan lengkapkan cerita ringkas rekaan guru tentang peraturan permainan.",
+          "Murid padankan kata ganda dengan maksud yang diperlukan."
+        ],
+        [
+          "Murid pilih lima bentuk dan menulis dua ayat sendiri.",
+          "Guru semak empat pilihan serta ejaan dan konteks bagi dua ayat."
+        ],
+        [
+          "Murid berkongsi satu ayat yang berbeza daripada contoh.",
+          "Guru rumus cara menyemak penggunaan kata ganda dalam ayat."
+        ]
+      ],
+      "materials": "BT2 m/s 6; BT sebagai asas; kad cerita dan buku latihan.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Beri rangka ayat dengan dua pilihan kata.",
+      "enr": "Tulis empat baris cerita dengan tiga kata ganda penuh dan semak tanda sempangnya.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Imbas ejaan dan maksud",
+        "Menggunakan kata ganda dalam dialog",
+        "Aplikasi kendiri"
+      ],
+      "pdp": 99,
+      "skill": "Tatabahasa",
+      "page": "6",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 100,
+      "title": "Tarian Ceracap Inai",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 14: Kenali Kesenian Kita",
+      "sk": "1.1 Mendengar dan memberikan respons.",
+      "sp": "1.1.3 (ii) — Mendengar, mentafsir, dan memberikan respons terhadap soalan bercapah.",
+      "refs": "BT2 m/s 7. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "memberi tiga respons sesuai terhadap soalan bercapah selepas mendengar penerangan tarian serta menyertakan alasan bagi sekurang-kurangnya dua respons",
+      "acts": [
+        [
+          "Paparkan ilustrasi tarian ceracap inai.",
+          "Murid kenal pasti satu ciri yang dapat diperhatikan tanpa membuat persembahan."
+        ],
+        [
+          "Guru bacakan penerangan pendek tentang ciri tarian berpandukan bahan.",
+          "Murid catat dua butiran yang boleh digunakan sebagai bukti."
+        ],
+        [
+          "Pasangan bincang mengapa ciri hiasan atau bilangan penari memberikan kesan berbeza kepada penonton.",
+          "Murid bandingkan dua pandangan yang munasabah."
+        ],
+        [
+          "Murid menjawab tiga soalan bercapah secara lisan.",
+          "Guru semak ketiga-tiga respons dan alasan yang berkaitan pada sekurang-kurangnya dua jawapan."
+        ],
+        [
+          "Murid pilih satu pandangan rakan yang berbeza dan nyatakan apa yang dipelajari.",
+          "Guru rumus bahawa jawapan bercapah boleh berbeza jika ada alasan."
+        ]
+      ],
+      "materials": "BT2 m/s 7; ilustrasi tarian dan kad soalan.",
+      "assess": "Pemerhatian lisan",
+      "rem": "Beri dua petunjuk tentang hiasan atau susunan penari dan satu rangka jawapan.",
+      "enr": "Cipta satu soalan bercapah baharu serta dua jawapan munasabah.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mendengar butiran tarian",
+        "Menimbang dua pandangan",
+        "Pentaksiran soalan bercapah"
+      ],
+      "pdp": 100,
+      "skill": "Mendengar dan Bertutur",
+      "page": "7",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 102,
+      "title": "Gambus dan Kompang",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 14: Kenali Kesenian Kita",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.2 (i) — Mengedit dan memurnikan hasil penulisan daripada aspek",
+      "refs": "BT2 m/s 9. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "membetulkan sekurang-kurangnya enam daripada lapan kesalahan ejaan, tanda baca dan imbuhan dalam petikan bertema alat muzik tradisional",
+      "acts": [
+        [
+          "Guru tunjuk gambar gambus dan kompang.",
+          "Murid nyatakan satu perbezaan yang dapat dilihat sebelum membaca."
+        ],
+        [
+          "Guru modelkan cara menyunting satu contoh ejaan, satu tanda baca dan satu imbuhan.",
+          "Murid mengelaskan sebab setiap pembetulan."
+        ],
+        [
+          "Pasangan menyunting petikan pendek rekaan guru tentang alat muzik.",
+          "Murid tandakan kesalahan mengikut kategori sebelum memberi pembetulan."
+        ],
+        [
+          "Murid menyunting petikan lapan kesalahan secara individu.",
+          "Guru semak sekurang-kurangnya enam pembetulan dan pastikan maksud asal tidak berubah."
+        ],
+        [
+          "Murid jelaskan satu pembetulan yang paling membantu kefahaman.",
+          "Guru rumus cara menyunting satu kategori pada satu masa."
+        ]
+      ],
+      "materials": "BT2 m/s 9; petikan suntingan baharu guru dan kad kategori.",
+      "assess": "Semakan hasil tulisan",
+      "rem": "Beri empat kesalahan dengan garis penanda awal.",
+      "enr": "Tulis semula petikan dengan bersih dan jelaskan dua pilihan imbuhan.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Mengenal jenis kesalahan",
+        "Menyunting petikan berpandu",
+        "Semakan lapan kesalahan"
+      ],
+      "pdp": 102,
+      "skill": "Menulis",
+      "page": "9",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 106,
+      "title": "Buah Tangan dari Bumi Kenyalang",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Indahnya Seni dan Budaya Kita",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 — Bertutur untuk menjelaskan dan menilai sesuatu perkara secara bertatasusila mengikut konteks",
+      "refs": "BT2 m/s 13. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "menjelaskan tiga maklumat tepat tentang selampai manik dan memberi satu penilaian beralasan secara bertatasusila",
+      "acts": [
+        [
+          "Pamer reka corak selampai manik dalam bahan.",
+          "Murid nyatakan satu pemerhatian tanpa membuat andaian tentang budaya pemilik."
+        ],
+        [
+          "Guru tunjuk cara membezakan motif flora dan fauna menggunakan dua contoh.",
+          "Murid catat maklumat tentang bahan, corak dan kaitannya dengan alam."
+        ],
+        [
+          "Pasangan menerangkan pilihan motif dan sebab secara bergilir.",
+          "Murid menggunakan kata sapaan dan cara tidak bersetuju yang sopan."
+        ],
+        [
+          "Murid menghuraikan tiga maklumat dan memberikan satu pandangan dengan alasan.",
+          "Guru semak ketepatan fakta, kaitan alasan dan kesantunan suara."
+        ],
+        [
+          "Murid berkongsi satu sebab kraftangan wajar dihargai.",
+          "Guru kaitkan penghargaan dengan bukti daripada bahan."
+        ]
+      ],
+      "materials": "BT2 m/s 13; gambar motif dan kad petunjuk.",
+      "assess": "Pemerhatian lisan",
+      "rem": "Beri tiga kata kunci dan satu rangka ayat pendapat.",
+      "enr": "Bandingkan dua motif dengan bahasa yang menghormati perbezaan.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Memerhatikan motif",
+        "Penerangan berpasangan",
+        "Penilaian bertatasusila"
+      ],
+      "pdp": 106,
+      "skill": "Mendengar dan Bertutur",
+      "page": "13",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 108,
+      "title": "Kesenian Masyarakat Orang Asli",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Indahnya Seni dan Budaya Kita",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.2 (ii) — Mengedit dan memurnikan hasil penulisan daripada aspek",
+      "refs": "BT2 m/s 15. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "mengedit sekurang-kurangnya enam daripada lapan penggunaan kata yang tidak tepat dalam petikan tentang kesenian Mah Meri tanpa mengubah maksud asal",
+      "acts": [
+        [
+          "Pamer ilustrasi seni ukiran dan lipatan daun.",
+          "Murid nyatakan dua jenis hasil seni berdasarkan bahan."
+        ],
+        [
+          "Guru tunjuk bagaimana menilai kesesuaian kata mengikut maksud ayat.",
+          "Murid bandingkan dua pilihan bagi satu tempat kosong."
+        ],
+        [
+          "Pasangan menyunting empat ayat tambahan bertema hasil seni.",
+          "Murid menerangkan sebab pilihan kata dan membaca semula ayat."
+        ],
+        [
+          "Murid ganti kata yang tidak tepat dalam lapan konteks.",
+          "Guru semak enam pembetulan serta maksud ayat yang kekal."
+        ],
+        [
+          "Murid jelaskan satu beza makna antara dua kata yang hampir sama.",
+          "Guru rumus cara membuat pilihan kata berdasarkan konteks."
+        ]
+      ],
+      "materials": "BT2 m/s 15; petikan ringkas rekaan guru dan kamus.",
+      "assess": "Semakan hasil tulisan",
+      "rem": "Beri dua pilihan kata bagi setiap konteks dan garis petunjuk makna.",
+      "enr": "Sunting satu perenggan baharu dan terangkan sebab dua pembetulan.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Menilai maksud kata",
+        "Suntingan bersama rakan",
+        "Mengedit lapan konteks"
+      ],
+      "pdp": 108,
+      "skill": "Menulis",
+      "page": "15",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 109,
+      "title": "Naik Beca",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Indahnya Seni dan Budaya Kita",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.1 (i) — Memahami dan membina ayat mengikut konteks",
+      "refs": "BT2 m/s 16. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "membina sekurang-kurangnya tiga daripada empat ayat seruan yang gramatis dengan tanda seru yang tepat",
+      "acts": [
+        [
+          "Pamer ilustrasi beca berhias.",
+          "Murid beri reaksi spontan tentang satu ciri yang menarik perhatian."
+        ],
+        [
+          "Guru bandingkan ayat penyata dengan ayat seruan berdasarkan situasi yang sama.",
+          "Murid kenal pasti bagaimana perasaan dan tanda baca menukar fungsi ayat."
+        ],
+        [
+          "Pasangan menukar empat situasi lawatan menjadi ayat seruan.",
+          "Murid menyemak kesesuaian kata seru apabila digunakan."
+        ],
+        [
+          "Murid menulis empat ayat seruan secara individu.",
+          "Guru semak tiga ayat gramatis dengan tanda seru pada akhir."
+        ],
+        [
+          "Murid baca satu ayat dengan intonasi sepadan.",
+          "Guru mengingatkan bahawa kata seru dan tanda baca menyokong maksud, bukan menggantikannya."
+        ]
+      ],
+      "materials": "BT2 m/s 16; gambar beca dan kad situasi.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Beri satu contoh ayat lengkap dan dua kata seru pilihan.",
+      "enr": "Tulis satu ayat penyata dan satu ayat seruan tentang gambar yang sama.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Membezakan fungsi ayat",
+        "Mengungkapkan reaksi",
+        "Membina empat ayat seruan"
+      ],
+      "pdp": 109,
+      "skill": "Tatabahasa",
+      "page": "16",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 110,
+      "title": "Kampung Budaya Mari Mari",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Indahnya Seni dan Budaya Kita",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.1 (ii) — Memahami dan membina ayat mengikut konteks",
+      "refs": "BT2 m/s 17. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "membina sekurang-kurangnya tiga daripada empat ayat perintah yang sesuai bagi situasi suruhan, larangan, silaan dan permintaan",
+      "acts": [
+        [
+          "Guru pamer gambar lawatan Kampung Budaya Mari Mari.",
+          "Murid nyatakan adab yang wajar dipatuhi semasa melawat."
+        ],
+        [
+          "Guru bandingkan fungsi empat jenis ayat perintah dalam contoh baharu.",
+          "Murid padankan tujuan ujaran dengan nama jenis ayat."
+        ],
+        [
+          "Pasangan menghasilkan dialog pemandu dan pelawat yang merangkumi keempat-empat fungsi.",
+          "Murid menyemak sama ada pilihan bahasa sopan dan sesuai."
+        ],
+        [
+          "Murid tulis satu ayat bagi setiap jenis secara individu.",
+          "Guru semak sekurang-kurangnya tiga ayat tepat dari segi fungsi dan tatabahasa."
+        ],
+        [
+          "Murid bacakan satu perintah dan jelaskan jenisnya.",
+          "Guru mengukuhkan beza arahan, tegahan, pelawaan dan permohonan."
+        ]
+      ],
+      "materials": "BT2 m/s 17; kad peranan pelawat dan jenis ayat.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Beri empat kata permulaan sebagai panduan.",
+      "enr": "Ubah satu ayat suruhan menjadi permintaan dan jelaskan kesan nada.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Empat fungsi ayat perintah",
+        "Dialog lawatan",
+        "Penulisan empat ayat"
+      ],
+      "pdp": 110,
+      "skill": "Tatabahasa",
+      "page": "17",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 111,
+      "title": "Tan Sri S.M. Salim",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Indahnya Seni dan Budaya Kita",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.1 (iii) — Memahami dan membina ayat mengikut konteks",
+      "refs": "BT2 m/s 18. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "membina sekurang-kurangnya empat daripada lima ayat tanya dengan kata tanya yang sepadan dengan jenis maklumat dan tanda soal yang tepat",
+      "acts": [
+        [
+          "Pamer tajuk tokoh seni dan tanya maklumat yang ingin diketahui.",
+          "Murid cadangkan soalan tentang individu, karya atau peristiwa."
+        ],
+        [
+          "Guru padankan kata tanya siapa, apa, bila dan bagaimana dengan jenis jawapan.",
+          "Murid menjelaskan perbezaan dua contoh yang hampir sama."
+        ],
+        [
+          "Pasangan tukar lima kad maklumat kepada soalan yang dapat mengundang jawapan itu.",
+          "Murid menyemak susunan ayat dan tanda soal."
+        ],
+        [
+          "Murid bina lima ayat tanya daripada petunjuk baharu.",
+          "Guru semak empat pilihan kata tanya dan bentuk ayat yang tepat."
+        ],
+        [
+          "Murid baca satu soalan dan minta rakan memberi jawapan yang sepadan.",
+          "Guru rumus cara menguji kata tanya berdasarkan jawapan."
+        ]
+      ],
+      "materials": "BT2 m/s 18; kad maklumat tokoh dan kad kata tanya.",
+      "assess": "Semakan penggunaan tatabahasa",
+      "rem": "Beri pilihan dua kata tanya serta rangka ayat.",
+      "enr": "Bina dua soalan berlainan daripada satu perenggan ringkas.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Memilih kata tanya",
+        "Soalan berdasarkan maklumat",
+        "Lima soalan individu"
+      ],
+      "pdp": 111,
+      "skill": "Tatabahasa",
+      "page": "18",
+      "volume": 2,
+      "activitybook_ref": ""
+    },
+    {
+      "n": 113,
+      "title": "Tangga Batu Rumah Tradisional Melaka — Pengayaan",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Indahnya Seni dan Budaya Kita",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 (ii) — Menghasilkan kerangka dan penulisan karangan naratif, dan bukan naratif secara separa berpandu.",
+      "refs": "BT2 m/s 20. Bahan tambahan disediakan guru; BA tidak diwajibkan.",
+      "objective": "membina kerangka dengan tiga isi dan mengembangkan karangan ringkas yang mempunyai pendahuluan, sekurang-kurangnya tiga isi dan penutup",
+      "acts": [
+        [
+          "Pamer gambar tangga batu rumah tradisional Melaka.",
+          "Murid pilih satu ciri rupa dan satu ciri bahan daripada maklumat bergambar."
+        ],
+        [
+          "Guru modelkan cara menukar maklumat kepada kerangka pendahuluan, isi dan penutup.",
+          "Murid bezakan frasa catatan dan ayat karangan."
+        ],
+        [
+          "Pasangan menyemak tiga isi supaya tidak bertindih.",
+          "Setiap murid tambah kata kunci untuk mengembangkan setiap isi."
+        ],
+        [
+          "Murid tulis karangan berdasarkan kerangka yang telah dipersetujui secara individu.",
+          "Guru semak struktur dan tiga isi yang benar-benar disokong bahan."
+        ],
+        [
+          "Murid baca satu ayat penutup dan terangkan kaitannya dengan tajuk.",
+          "Guru rumus kepentingan susunan sebelum menulis."
+        ]
+      ],
+      "materials": "BT2 m/s 20; gambar buku, kerangka kosong dan buku latihan.",
+      "assess": "Semakan hasil tulisan",
+      "rem": "Beri kerangka dengan satu isi dan dua ruang petunjuk.",
+      "enr": "Tambah satu ayat huraian pada isi yang paling penting tanpa mengulang contoh buku.",
+      "emk": "Menghargai warisan, kesantunan dan ketelitian",
+      "pak": "Perbincangan berfokus dan semakan rakan",
+      "reviewed_source": true,
+      "act_titles": [
+        "Memilih isi daripada bahan",
+        "Membina rangka karangan",
+        "Mengembangkan karangan"
+      ],
+      "pdp": 113,
+      "skill": "Menulis",
+      "page": "20",
+      "volume": 2,
       "activitybook_ref": ""
     }
   ],
   "evidence": {
     "BT1": "https://fliphtml5.com/hkvtu/ozaa/Bahasa_Melayu_Tahun_3_SK_Jilid_1/",
     "DSKP": "https://drive.google.com/file/d/1aLm_CKIyoStBPSuulZK9TN7-ZSr4_1jw/view",
-    "DSKP_SHA256": "d8498c616447323d7e98c9940b369faeaab2e7e20ab499567943cb16baffa7a7"
+    "DSKP_SHA256": "d8498c616447323d7e98c9940b369faeaab2e7e20ab499567943cb16baffa7a7",
+    "BT2": "https://fliphtml5.com/hkvtu/gpia/Bahasa_Melayu_Tahun_3_SK_Jilid_2/"
   }
 }
