@@ -1,0 +1,34 @@
+from io import BytesIO
+import os
+import unittest
+from unittest.mock import patch
+from docx import Document
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.shared import Pt,RGBColor
+from web import universal_math_rph as math
+from web import rph_black_type as house
+
+class MathematicsType(unittest.TestCase):
+    def test_typography_preserves_rph_and_teacher_fields(self):
+        d=Document();d.add_paragraph("RANCANGAN PENGAJARAN HARIAN").runs[0].font.size=Pt(14)
+        table=d.add_table(rows=1,cols=2)
+        cell=table.cell(0,1)
+        for i,label in enumerate(math.LABELS):
+            p=cell.paragraphs[0] if i==0 else cell.add_paragraph()
+            p.add_run(label);p.add_run("\t");p.add_run("")
+        shade=OxmlElement("w:shd");shade.set(qn("w:fill"),"DFEBF3")
+        cell._tc.get_or_add_tcPr().append(shade)
+        r=table.cell(0,0).paragraphs[0].add_run("Tambah dengan mengumpul semula")
+        r.font.color.rgb=RGBColor(23,68,95)
+        file=BytesIO();d.save(file);raw=file.getvalue()
+        teacher=dict(class_="4 Bestari",date="2027-01-18",time="07:30 - 08:30",students="28")
+        teacher["class"]=teacher.pop("class_")
+        with patch.dict(os.environ,{math.TYPE_FLAG:"0",house.FLAG:"1"}):
+            baseline=Document(BytesIO(math.personalize(raw,teacher)))
+        with patch.dict(os.environ,{math.TYPE_FLAG:"1",house.FLAG:"1"}):
+            revised=Document(BytesIO(math.personalize(raw,teacher)))
+        self.assertEqual(revised.element.xpath(".//w:t/text()"),baseline.element.xpath(".//w:t/text()"))
+        self.assertIn("4 Bestari",revised.tables[0].cell(0,1).text)
+        self.assertEqual(revised.element.xpath(".//w:shd")[0].get(qn("w:fill")),"DFEBF3")
+        self.assertEqual({x.get(qn("w:val")) for x in revised.element.xpath(".//w:r[w:t]/w:rPr/w:color")},{"000000"})
