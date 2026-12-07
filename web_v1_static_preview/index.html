@@ -2526,6 +2526,11 @@ function displayBookReference(){
  ref.textContent=value?"Rujukan buku: "+value:"";
  ref.hidden=!value;
 }
+function verifiedUnnumberedScience(item,label){
+ if(subject.value!=="SCIENCE"||!/^PdP • \S/.test(label)||!/^u[a-f0-9]{24}$/.test(String(item.origin_unit||"")))return false;
+ return (year.value==="2"&&/^sci-ordinary-y2-0[12]$/.test(String(item.value)))||
+        (year.value==="3"&&/^sci-ordinary-y3-0[345]$/.test(String(item.value)));
+}
 function fillSelect(el,items,label){
  resetSelect(el,label);
  if(el===subject)items=[...items].sort((a,b)=>subjectCollator.compare(a.label,b.label));
@@ -2539,8 +2544,8 @@ function fillSelect(el,items,label){
   if(el===topic)text=sourceNavigationLabel(text,"Tajuk",el.options.length);
   if(el===lesson){
    text=numberedPdpLabel(item).replace(/\s*\(DRAF\)\s*$/i," (Dalam semakan)");
-   // No invented lesson numbers and no selectable anonymous lesson rows.
-   if(!dlpRphDownload()&&!/^(?:Lesson|PdP)\s*0*[1-9][0-9]*(?:\b|\s|[•—–:-])/i.test(text))continue;
+   // Verified supplemental Science activities have stable IDs, not official PdP numbers.
+   if(!dlpRphDownload()&&!verifiedUnnumberedScience(item,text)&&!/^(?:Lesson|PdP)\s*0*[1-9][0-9]*(?:\b|\s|[•—–:-])/i.test(text))continue;
   }
   const book=String(item.textbook_ref||item.student_book_ref||"").trim()
     .replace(/\(rujukan DRAF\)$/i,"(belum disahkan)");
