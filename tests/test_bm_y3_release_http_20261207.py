@@ -69,9 +69,21 @@ class BM3HTTP(unittest.TestCase):
             self.assertEqual(r.status_code,403)
             self.assertEqual(r.get_json()["code"],"FREE_TRIAL_EXHAUSTED")
         with patch.object(api,"_account",return_value=({"free_remaining":0,"telegram_user_id":1111},None)),patch.object(api,"_has_paid_access",return_value=True):
-            for n in [3,9,10,35,54,165]:
+            for n in sorted(bank.HELD):
                 r=self.client.get("/api/web/rph/word",query_string={**self.args,"lesson":f"bm3rph-{n:03d}"})
                 self.assertEqual(r.status_code,503)
                 self.assertEqual(r.get_json()["code"],"BM_Y3_PILOT_NOT_AVAILABLE")
+
+
+    def test_later_and_activitybook_lessons_download_from_their_units(self):
+        with patch.object(api,"_account",return_value=({"free_remaining":0,"telegram_user_id":1111},None)),patch.object(api,"_has_paid_access",return_value=True):
+            for n in (6,54,165):
+                row=bank.APPROVED[n]
+                query=dict(self.args,unit=row["unit"],lesson=f"bm3rph-{n:03d}")
+                r=self.client.get("/api/web/rph/word",query_string=query)
+                self.assertEqual(r.status_code,200,r.get_data(as_text=True) if r.status_code!=200 else "")
+                self.assertEqual(r.headers.get("X-RPH-Generator"),bank.SOURCE)
+                doc=Document(io.BytesIO(r.data))
+                self.assertIn(row["title"],doc.tables[0].cell(0,0).text)
 
 if __name__=="__main__":unittest.main()

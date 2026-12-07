@@ -90,7 +90,7 @@ class TestPilot(unittest.TestCase):
                     for topic in y3.topics(source,3,t,u):
                         for row in y3.new_pdps(source,3,t,u,topic["value"]):
                             seen.append(y3.resolve(3,u,row["value"],source))
-            self.assertEqual(len(seen),124)
+            self.assertEqual(len(seen),137)
             self.assertEqual(set(seen),set(y3.APPROVED))
             self.assertTrue(y3.HELD.isdisjoint(seen))
 
@@ -113,5 +113,16 @@ class TestPilot(unittest.TestCase):
                 rows=y3.new_pdps(Empty(),3,x["theme"],x["unit"],x["title"])
                 r=next(z for z in rows if z["pdp_no"]==n)
                 self.assertEqual(r["textbook_ref"],f"BT{1 if n<95 else 2} m/s {x['page']}")
+
+    def test_full_ordinary_year_partition_and_source_labels(self):
+        self.assertEqual(len(y3.APPROVED),137)
+        self.assertTrue(set(y3.APPROVED).isdisjoint(y3.HELD))
+        self.assertEqual(set(y3.APPROVED)|set(y3.HELD),set(range(1,166)))
+        self.assertEqual(y3.APPROVED[104]["title"],"Bermain Lelayang")
+        self.assertIn("tiga daripada empat ayat",y3.APPROVED[68]["objective"])
+        for n,p,ba in [(6,None,"BA1 m/s 4"),(54,"43","BA1 m/s 48"),(77,"66","BA1 m/s 72–73")]:
+            rec=y3.APPROVED[n]
+            self.assertEqual(rec["page"],p)
+            self.assertEqual(rec["activitybook_ref"],ba)
 
 if __name__=="__main__":unittest.main()
