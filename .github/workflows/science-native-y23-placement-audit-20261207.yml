@@ -1,0 +1,24 @@
+name: Science Year 2 and 3 deployed source placement audit
+on:
+  push:
+    branches: [qa/science-y23-native-placement-20261207]
+    paths:
+      - '.github/workflows/science-native-y23-placement-audit-20261207.yml'
+      - 'tools/verify_sains_sk_y23_native_placement_20261207.py'
+permissions:
+  contents: read
+jobs:
+  curriculum-only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 67f1423ed5dcefa53aeb1ec7c607d708671c3265
+          path: native-source
+          persist-credentials: false
+      - name: Read curriculum identifiers, no user data
+        run: python3 tools/verify_sains_sk_y23_native_placement_20261207.py native-source 67f1423ed5dcefa53aeb1ec7c607d708671c3265
