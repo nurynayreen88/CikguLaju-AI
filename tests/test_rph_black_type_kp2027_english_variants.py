@@ -34,6 +34,12 @@ def to_pdf(raw,pages,*,timeout):
         return (p/"test.pdf").read_bytes()
 
 class EnglishVariantTypeTests(unittest.TestCase):
+    def test_pdf_wrap_preserves_real_hyphen_and_words(self):
+        self.assertTrue(sk.contains_pdf_field("avoid written-\nword clues", "avoid written-word clues"))
+        self.assertTrue(sk.contains_pdf_field("avoid written-word\nclues", "avoid written-word clues"))
+        self.assertFalse(sk.contains_pdf_field("avoid written-\nword clues", "avoid written clues"))
+        self.assertFalse(sk.contains_pdf_field("avoid written-\nclues", "avoid written-word clues"))
+
     def test_identity_fills_and_formats(self):
         before=fixture(); archive=BytesIO()
         with ZipFile(archive,"w") as z:z.writestr("fixture.docx",before)
@@ -55,3 +61,4 @@ class EnglishVariantTypeTests(unittest.TestCase):
             with fitz.open(stream=pdf,filetype="pdf") as p:
                 self.assertEqual(len(p),1);self.assertIn(expected[0],p[0].get_text())
                 self.assertEqual({s["color"] for b in p[0].get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"] if s["text"].strip()},{0})
+
