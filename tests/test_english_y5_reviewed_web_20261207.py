@@ -8,6 +8,7 @@ import tempfile
 from unittest.mock import patch
 
 from docx import Document
+from docx.oxml.ns import qn
 from flask import Flask, jsonify
 from pypdf import PdfReader
 from web import english_y5_reviewed_web_20261207 as bank
@@ -79,7 +80,11 @@ class TestReviewedYear5(unittest.TestCase):
                 self.assertNotIn("X-RPH-Trial-Remaining",r.headers)
                 if fmt=="word":
                     d=Document(io.BytesIO(r.data))
-                    self.assertEqual(len(d.tables),3)
+                    self.assertEqual(len(d.tables),4)
+                    self.assertIn("Class Information",d.tables[0].cell(0,1).text)
+                    self.assertIn("Subject",d.tables[0].cell(0,0).text)
+                    for c in d.tables[0].rows[0].cells:
+                        self.assertEqual(c._tc.tcPr.find(qn("w:shd")).get(qn("w:fill")),"F2EAF6")
                     out=" ".join(c.text for t in d.tables for rr in t.rows for c in rr.cells)
                 else:
                     pdf=PdfReader(io.BytesIO(r.data))
@@ -89,6 +94,15 @@ class TestReviewedYear5(unittest.TestCase):
                 for phrase in ("5 Bestari","18/01/2027","25 pupils met the criteria","CD1.04","Exercise 6","Main Learning Standard"):
                     self.assertIn(phrase,out)
                 self.assertNotIn("CADANGAN CIKGULAJU",out)
+            row=api.source_records(5,"ENGLISH")[15]
+            proposal={**self.q,"unit":row["unit"],"lesson":row["token"]}
+            a=self.client.get("/api/web/rph/availability",query_string=proposal)
+            self.assertEqual(a.status_code,200)
+            self.assertIn("DRAF",a.json["status"])
+            w=self.client.get("/api/web/rph/word",query_string=proposal)
+            self.assertEqual(w.status_code,200)
+            d=Document(io.BytesIO(w.data))
+            self.assertIn("Teacher-choice suggestion",d.tables[0].cell(0,0).text)
             self.assertEqual(self.client.get("/api/web/rph/word",query_string={**self.q,"unit":"Tidak sah"}).status_code,503)
             with patch.dict(os.environ,{bank.FLAG:"0"}):
                 self.assertIsNone(bank.reviewed_fields(2))

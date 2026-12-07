@@ -1138,6 +1138,14 @@ def create_blueprint():
         try:
             from web.telegram_rph_parity import build_layout
             result["telegram_layout"] = build_layout(result, SUBJECT_LABELS)
+            # Reuse the verified teacher-choice content and its DRAF state.
+            # Only the individual Web Word/PDF design changes.
+            if (subject == "ENGLISH" and year == 5 and english_y5_web.enabled()
+                    and result["lesson"] in CHOICE_LESSONS):
+                result["source"] = english_y5_web.SOURCE
+                result["formats"] = ["word", "pdf"]
+                main = result["telegram_layout"]["phases"][1]
+                main["activity"] = main["activity"].removeprefix("AKTIVITI UTAMA:\n")
         except (ValueError, TypeError, KeyError):
             return None, (jsonify({
                 "error": "Format RPH bagi Lesson/PdP ini belum lengkap. Sila pilih Lesson/PdP lain.",
@@ -1183,7 +1191,7 @@ def create_blueprint():
         if selected.get("source")=="telegram-native-rbt-2027":
             result.update({"status":selected["status"],"formats":["word","pdf"]})
         if selected.get("source") == english_y5_web.SOURCE:
-            result.update({"status": "READY", "formats": ["word", "pdf"]})
+            result.update({"status": selected["status"], "formats": ["word", "pdf"]})
         if selected.get("source") in ("telegram-provisional-subjects-2027", ppki.SOURCE):
             result.update({"status": selected["status"],
                            "formats": selected["formats"]})

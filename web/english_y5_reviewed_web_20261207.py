@@ -1,7 +1,7 @@
 """Web-only English Year 5 delivery from already teacher-reviewed source files.
 
 Keep existing Telegram final-release gate (including its delivery evidence) and
-teacher-choice proposals unchanged. Use the existing three-table English layout.
+teacher-choice proposals unchanged. Use the approved CikguLaju design with English labels.
 """
 from io import BytesIO
 import os
@@ -75,13 +75,115 @@ def descriptor(number, unit, teacher, root=LESSON_ROOT):
     return data
 
 def document(data, fmt):
-    from web.rph_table_layout import build_rph_table_docx
     if not enabled() or data.get("subject")!="ENGLISH" or data.get("year")!=5 or data.get("source")!=SOURCE:
         raise ValueError("Unsupported reviewed RPH selection")
-    doc = build_rph_table_docx(data,SUBJECTS)
+    doc = BytesIO()
+    render_word(data,doc)
+    doc.seek(0)
     if fmt=="word":
         return doc
     if fmt=="pdf":
         from web.rpt_word_master_remote import convert
         return BytesIO(convert(doc.getvalue(),1,timeout=90))
     raise ValueError("Unsupported reviewed RPH format")
+
+def render_word(data, target):
+    """Approved four-box CikguLaju layout, with unchanged English lesson text."""
+    from docx import Document
+    from docx.shared import Cm, Pt
+    from docx.oxml.ns import qn
+    from web.kp2027_bm_premium_candidate_20261204 import _table,_p,_xml,_gap
+
+    layout=data["telegram_layout"]
+    hdr={field["label"]:field["value"] for field in layout["header"]}
+    doc=Document()
+    sec=doc.sections[0]
+    sec.page_width,sec.page_height=Cm(21),Cm(29.7)
+    sec.left_margin=sec.right_margin=Cm(1.25)
+    sec.top_margin,sec.bottom_margin=Cm(1.2),Cm(1.15)
+    normal=doc.styles["Normal"]
+    normal.font.name,normal.font.size="Arial",Pt(9)
+    normal.paragraph_format.space_after=Pt(0)
+    title=doc.add_paragraph()
+    title.alignment=1
+    title.paragraph_format.space_after=Pt(8)
+    run=title.add_run("DAILY LESSON PLAN")
+    run.bold,run.font.size=True,Pt(14)
+
+    def shade(cell):
+        pr=cell._tc.get_or_add_tcPr()
+        fill=pr.find(qn("w:shd"))
+        if fill is None:
+            _xml(pr,"shd",{"fill":"F2EAF6"})
+        else:
+            fill.set(qn("w:fill"),"F2EAF6")
+    def line(cell,value,*,bold=False,first=False,indent=False,before=0,after=1,size=9):
+        return _p(cell,value,bold=bold,first=first,indent=indent,before=before,after=after,size=size,line=1.02)
+
+    head=_table(doc,1,(11.6,6.9))
+    left,right=head.rows[0].cells
+    shade(left);shade(right)
+    raw_topic=hdr["Topic"]
+    proposal=data.get("status")=="DRAF UNTUK SEMAKAN GURU"
+    if proposal:
+        raw_topic=raw_topic.removeprefix("CADANGAN CIKGULAJU (DRAF) — ")
+    topic,mark,focus=raw_topic.partition(" — ")
+    left_fields=[("Subject","English Language SK"),("Year",hdr["Year / Form"].removeprefix("Year ")),
+                 ("Unit",topic)]
+    if mark:
+        left_fields.append(("Focus",focus))
+    if proposal:
+        left_fields.append(("Status","Draft · Teacher-choice suggestion"))
+    for i,(label,value) in enumerate(left_fields):
+        p=line(left,label,bold=True,first=i==0,size=10)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(52))
+        p.add_run("\t: "+value).font.size=Pt(10)
+    line(right,"Class Information",bold=True,first=True)
+    for label,key in (("Class","Class"),("Date","Date"),("Day","Day"),("Time","Time"),
+                      ("No. of Pupils","Number of Pupils")):
+        p=line(right,f"{label}\t: {hdr[key]}")
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(63))
+
+    _gap(doc)
+    keys=("Main Content Standard","Main Learning Standard","Complementary Content Standard",
+          "Complementary Learning Standard","Learning Objectives","Success Criteria","Prior Knowledge",
+          "Teaching and Learning Materials","CCE / Values","HOTS / 21st Century Skills","Assessment")
+    rows=[(k,hdr[k]) for k in keys if hdr[k].strip() not in ("","—")]
+    body=_table(doc,len(rows),(4.65,13.85))
+    for row,(label,value) in zip(body.rows,rows):
+        shade(row.cells[0])
+        line(row.cells[0],label,bold=True,first=True)
+        line(row.cells[1],value,first=True)
+
+    _gap(doc)
+    lesson=_table(doc,3,(4.65,13.85))
+    for i,phase in enumerate(layout["phases"]):
+        left,right=lesson.rows[i].cells
+        shade(left)
+        line(left,phase["label"],bold=True,first=True)
+        if phase["notes"]:
+            line(left,phase["notes"])
+        activity=phase["activity"]
+        parts=re.split(r"(?mi)^(Activity [1-3](?:[^\n]*?))\s*$",activity)
+        if i==1 and len(parts)>1:
+            written=False
+            if parts[0].strip():
+                line(right,parts[0].strip(),first=True)
+                written=True
+            for j in range(1,len(parts),2):
+                line(right,parts[j],bold=True,first=not written,before=2 if written else 0)
+                written=True
+                for k,s in enumerate(parts[j+1].strip().splitlines(),1):
+                    if s.strip():
+                        line(right,f"{k}.\t{s.strip()}",indent=True)
+        else:
+            for j,s in enumerate((v.strip() for v in activity.splitlines() if v.strip()),1):
+                line(right,f"{j}.\t{s}",first=j==1,indent=True)
+
+    _gap(doc)
+    foot=_table(doc,len(layout["footer"]),(4.65,13.85))
+    for row,section in zip(foot.rows,layout["footer"]):
+        shade(row.cells[0])
+        line(row.cells[0],section["label"],bold=True,first=True)
+        line(row.cells[1],section["value"],first=True)
+    doc.save(target)
