@@ -15,7 +15,7 @@ from web import bm_y3_ordinary_review_pilot_20261207 as bm3
 class PKJR(unittest.TestCase):
     def test_catalogue_coverage_and_strict_scope(self):
         native=[{"value":"Kekeluargaan","label":"Kekeluargaan"}]
-        for year in (2,3):
+        for year in (2,3,4):
             themes=bank.append_theme(year,native)
             self.assertEqual(themes[:-1],native)
             self.assertEqual(themes[-1]["value"],bank.THEME)
@@ -31,12 +31,12 @@ class PKJR(unittest.TestCase):
                 self.assertEqual(bank.ROWS[(year,n)]["title"],topic)
                 self.assertIn(f"T{year}",row["activitybook_ref"])
                 with self.assertRaises(ValueError):
-                    bank.resolve(5-year,unit,row["value"])
+                    bank.resolve(3 if year == 2 else 2,unit,row["value"])
                 with self.assertRaises(ValueError):
                     bank.resolve(year,"Unit bukan PKJR",row["value"])
             self.assertEqual(bank.choices(year,"bm-pdp","Tidak wujud",""),[])
-        self.assertEqual(bank.append_theme(4,native),native)
-        self.assertEqual(bank.choices(4,"bm-units","",""),[])
+        self.assertEqual(bank.append_theme(5,native),native)
+        self.assertEqual(bank.choices(5,"bm-units","",""),[])
         with patch.dict(os.environ,{bank.FLAG:"0"}):
             self.assertEqual(bank.append_theme(2,native),native)
             with self.assertRaises(ValueError):
@@ -62,7 +62,7 @@ class PKJR(unittest.TestCase):
             office=shutil.which("libreoffice") or shutil.which("soffice")
             subprocess.run([office,"-env:UserInstallation="+(root/"profile").as_uri(),"--headless","--convert-to","pdf","--outdir",str(root),*[str(p) for p in root.glob("*.docx")]],check=True,capture_output=True,timeout=120)
             pdfs=list(root.glob("*.pdf"))
-            self.assertEqual(len(pdfs),12)
+            self.assertEqual(len(pdfs),18)
             for p in pdfs:
                 with fitz.open(p) as d:
                     self.assertEqual(len(d),1)
@@ -79,7 +79,7 @@ class PKJRDownloads(unittest.TestCase):
         app=Flask(__name__)
         app.register_blueprint(routes.create_blueprint())
         client=app.test_client()
-        for y in (2,3):
+        for y in (2,3,4):
             row=bank.ROWS[(y,1)]
             q={"subject":"BM","year":y,"unit":row["unit"],"lesson":f"bmpkjr-{y}-01"}
             with patch.object(routes,"_account",side_effect=lambda:(None,(jsonify({"code":"LOGIN_REQUIRED"}),401))):

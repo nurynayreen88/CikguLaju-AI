@@ -1,4 +1,4 @@
-"""Optional BM SK Year 2/3 road-safety RPH, separate from ordinary and legacy IDs."""
+"""Optional BM SK Years 2–4 road-safety RPH, separate from ordinary and legacy IDs."""
 import json
 import os
 from datetime import date
@@ -13,7 +13,7 @@ THEME_LABEL = "PKJR — Pendidikan Keselamatan Jalan Raya"
 FLAG = "CIKGULAJU_BM_PKJR_ENABLED"
 _DATA = json.loads((Path(__file__).resolve().parents[1] / "audits/bm_pkjr_catalogue_20261207.json").read_text(encoding="utf-8"))
 ROWS = {(row["year"], row["n"]): row for row in _DATA["records"]}
-if len(ROWS) != len(_DATA["records"]) or any(y not in (2, 3) or not r["reviewed_source"] for (y, _), r in ROWS.items()):
+if len(ROWS) != len(_DATA["records"]) or any(y not in (2, 3, 4) or not r["reviewed_source"] for (y, _), r in ROWS.items()):
     raise ValueError("Unreviewed or duplicate PKJR catalogue rows")
 DAYS = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
 
@@ -44,7 +44,7 @@ def choices(year, kind, unit, topic):
 
 
 def resolve(year, unit, token):
-    m = re.fullmatch(r"bmpkjr-([23])-(\d{2})", token or "")
+    m = re.fullmatch(r"bmpkjr-([234])-(\d{2})", token or "")
     if m is None or not enabled(year) or int(m[1]) != year:
         raise ValueError("Invalid PKJR token")
     n = int(m[2])
