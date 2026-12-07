@@ -87,7 +87,7 @@ def render_pair(number, fields, *, converter_timeout=22):
     target = BytesIO()
     render_word(row, target, teacher)
     word = target.getvalue()
-    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI") == "1":
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI", "1") == "1":
         from web.rph_black_type import normalize_word_master
         word = normalize_word_master(word)
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
