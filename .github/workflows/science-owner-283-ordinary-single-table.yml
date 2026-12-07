@@ -1,0 +1,47 @@
+name: Science 283 ordinary single-table Word PDF draft QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'tools/science_ordinary_single_table_qa.py'
+      - 'tools/audit_science_283_ordinary_single_table_20261129.py'
+      - '.github/workflows/science-owner-283-ordinary-single-table.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ordinary:
+    strategy:
+      fail-fast: false
+      matrix:
+        year: [2, 3, 4]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 3787985ab714bfc3ef30aa9eb87d810f7e72173a
+          path: owner_source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 495d0b24d5ded8026f5e85cf4b39d45cbe2debb7
+          path: native_source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install flask requests reportlab pymupdf pillow openpyxl python-docx pypdf fonttools
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer
+      - run: python tools/audit_science_owner_target_283_crosswalk_20261129.py owner_source qa_owner_283
+      - run: PYTHONPATH=. python tools/audit_science_owner_283_content_index_20261129.py qa_owner_283/crosswalk.json qa_owner_index
+      - run: PYTHONPATH=. python tools/audit_science_283_ordinary_single_table_20261129.py --index qa_owner_index/index.json --native-root native_source --year "${{ matrix.year }}" --out qa_single_table
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: science-owner-283-ordinary-single-table-y${{ matrix.year }}
+          path: qa_single_table/
+          retention-days: 7

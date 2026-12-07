@@ -1,0 +1,1238 @@
+{
+  "status": "DRAFT_PRACTICE_ONLY",
+  "source_commit": "3787985ab714bfc3ef30aa9eb87d810f7e72173a",
+  "crosswalk_run": 46204838076,
+  "records": [
+    {
+      "year": 2,
+      "master_slot": "002",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "title": "Stesen pemerhatian",
+      "objective": "Memerihalkan ciri objek dengan deria sesuai.",
+      "criterion": "Catat empat ciri bagi dua objek.",
+      "phases": {
+        "engagement": "Guru tunjuk dua objek selamat.",
+        "exploration": "Murid perhatikan warna, bentuk dan permukaan.",
+        "explanation": "Bezakan pemerhatian daripada tekaan.",
+        "elaboration": "Perhatikan objek ketiga dan tambah dua ciri.",
+        "evaluation": "Semak empat catatan dengan objek sebenar."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk dua objek selamat.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan warna, bentuk dan permukaan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Bezakan pemerhatian daripada tekaan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Perhatikan objek ketiga dan tambah dua ciri."
+          }
+        ],
+        "penilaian": "Semak empat catatan dengan objek sebenar.",
+        "penutup": "Murid rumus satu ciri yang diperhatikan dan satu tekaan yang tidak disokong."
+      },
+      "closure": "Murid rumus satu ciri yang diperhatikan dan satu tekaan yang tidak disokong.",
+      "support": {
+        "bbm": "Objek kelas, kad ciri",
+        "pemulihan": "Kad pilihan ciri",
+        "pengayaan": "Banding tiga objek"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "005",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "title": "Cabaran ukuran",
+      "objective": "Mengukur panjang dan merekod bacaan.",
+      "criterion": "Tiga ukuran dalam cm bermula pada sifar.",
+      "phases": {
+        "engagement": "Guru tunjuk pembaris tersalah titik mula.",
+        "exploration": "Murid ukur tiga objek.",
+        "explanation": "Banding bacaan dan betulkan teknik sifar.",
+        "elaboration": "Semak satu ukuran rakan.",
+        "evaluation": "Semak tiga bacaan dan unit."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk pembaris tersalah titik mula.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid ukur tiga objek."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Banding bacaan dan betulkan teknik sifar."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Semak satu ukuran rakan."
+          }
+        ],
+        "penilaian": "Semak tiga bacaan dan unit.",
+        "penutup": "Murid terangkan kepentingan titik mula sifar."
+      },
+      "closure": "Murid terangkan kepentingan titik mula sifar.",
+      "support": {
+        "bbm": "Pembaris, pensel, pemadam",
+        "pemulihan": "Pembaris bertanda sifar",
+        "pengayaan": "Susun objek mengikut panjang"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "008",
+      "sp_codes": [
+        "1.2.1"
+      ],
+      "title": "Pilih alat sains",
+      "objective": "Memilih dan mengendalikan alat sains sesuai.",
+      "criterion": "Tiga padanan alat dan dua demonstrasi selamat.",
+      "phases": {
+        "engagement": "Guru beri kad situasi.",
+        "exploration": "Murid pilih pembaris, kanta atau bekas plastik.",
+        "explanation": "Tunjuk cara memegang alat dengan betul.",
+        "elaboration": "Tukar kad dan pilih alat tanpa bantuan.",
+        "evaluation": "Semak padanan dan demonstrasi."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru beri kad situasi.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pilih pembaris, kanta atau bekas plastik."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Tunjuk cara memegang alat dengan betul."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Tukar kad dan pilih alat tanpa bantuan."
+          }
+        ],
+        "penilaian": "Semak padanan dan demonstrasi.",
+        "penutup": "Murid jelaskan satu sebab pemilihan alat."
+      },
+      "closure": "Murid jelaskan satu sebab pemilihan alat.",
+      "support": {
+        "bbm": "Alat plastik, kanta, pembaris",
+        "pemulihan": "Kad fungsi bergambar",
+        "pengayaan": "Pilih alat bagi situasi baharu"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "012",
+      "sp_codes": [
+        "1.2.4"
+      ],
+      "title": "Rutin membersihkan alat",
+      "objective": "Membersihkan peralatan yang boleh dibasuh.",
+      "criterion": "Tiga langkah mencuci, membilas, mengeringkan.",
+      "phases": {
+        "engagement": "Guru tunjuk bekas dengan sisa air berwarna makanan.",
+        "exploration": "Murid cuci dan bilas bekas plastik.",
+        "explanation": "Susun kad langkah dan jelaskan tujuan mengeringkan.",
+        "elaboration": "Semak bekas rakan sebelum dipulangkan.",
+        "evaluation": "Semak tiga langkah tanpa bahan kimia."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk bekas dengan sisa air berwarna makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid cuci dan bilas bekas plastik."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Susun kad langkah dan jelaskan tujuan mengeringkan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Semak bekas rakan sebelum dipulangkan."
+          }
+        ],
+        "penilaian": "Semak tiga langkah tanpa bahan kimia.",
+        "penutup": "Murid rumus sebab alat bersih dan kering perlu disimpan."
+      },
+      "closure": "Murid rumus sebab alat bersih dan kering perlu disimpan.",
+      "support": {
+        "bbm": "Bekas plastik, air, kain, dulang",
+        "pemulihan": "Kad langkah bergambar",
+        "pengayaan": "Cadang cara menjaga meja"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "015",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "title": "Detektif peraturan",
+      "objective": "Mengaplikasikan peraturan bilik sains.",
+      "criterion": "Kenal empat perlakuan selamat dan betulkan dua kesalahan.",
+      "phases": {
+        "engagement": "Guru tunjuk ilustrasi bilik sains.",
+        "exploration": "Murid kesan perlakuan selamat dan tidak selamat.",
+        "explanation": "Terangkan sebab dua kesalahan.",
+        "elaboration": "Lakon cara meminta izin dan melaporkan tumpahan tanpa menyentuh.",
+        "evaluation": "Semak empat pilihan dan dua pembetulan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk ilustrasi bilik sains.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid kesan perlakuan selamat dan tidak selamat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan sebab dua kesalahan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Lakon cara meminta izin dan melaporkan tumpahan tanpa menyentuh."
+          }
+        ],
+        "penilaian": "Semak empat pilihan dan dua pembetulan.",
+        "penutup": "Murid sebut peraturan yang akan dipatuhi."
+      },
+      "closure": "Murid sebut peraturan yang akan dipatuhi.",
+      "support": {
+        "bbm": "Ilustrasi, kad peraturan",
+        "pemulihan": "Pilihan selamat/tidak selamat",
+        "pengayaan": "Cipta kad peringatan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "018",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "title": "Carta tumbesaran rekaan",
+      "objective": "Membandingkan perubahan saiz, tinggi dan berat.",
+      "criterion": "Nyatakan tiga perubahan daripada carta usia rekaan.",
+      "phases": {
+        "engagement": "Guru tunjuk watak rekaan pada tiga usia.",
+        "exploration": "Murid padankan carta tinggi, berat dan saiz.",
+        "explanation": "Terangkan perubahan dan perbezaan kadar tumbesaran.",
+        "elaboration": "Susun carta watak kedua.",
+        "evaluation": "Semak tiga aspek tanpa meminta data tubuh murid."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk watak rekaan pada tiga usia.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid padankan carta tinggi, berat dan saiz."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan perubahan dan perbezaan kadar tumbesaran."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Susun carta watak kedua."
+          }
+        ],
+        "penilaian": "Semak tiga aspek tanpa meminta data tubuh murid.",
+        "penutup": "Murid rumus kadar tumbesaran individu berbeza."
+      },
+      "closure": "Murid rumus kadar tumbesaran individu berbeza.",
+      "support": {
+        "bbm": "Carta rekaan, kad usia",
+        "pemulihan": "Carta anak panah",
+        "pengayaan": "Banding dua siri data rekaan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "022",
+      "sp_codes": [
+        "3.1.5"
+      ],
+      "title": "Ciri keluarga rekaan",
+      "objective": "Memberi contoh ciri yang boleh diwarisi.",
+      "criterion": "Tiga contoh ciri daripada ilustrasi rekaan.",
+      "phases": {
+        "engagement": "Guru tunjuk watak keluarga rekaan.",
+        "exploration": "Padankan warna mata, jenis rambut dan warna kulit.",
+        "explanation": "Terangkan ciri diwarisi boleh berbeza.",
+        "elaboration": "Jelaskan padanan ilustrasi kedua tanpa membuat kesimpulan pertalian.",
+        "evaluation": "Semak tiga contoh tanpa maklumat keluarga sebenar."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk watak keluarga rekaan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Padankan warna mata, jenis rambut dan warna kulit."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan ciri diwarisi boleh berbeza."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Jelaskan padanan ilustrasi kedua tanpa membuat kesimpulan pertalian."
+          }
+        ],
+        "penilaian": "Semak tiga contoh tanpa maklumat keluarga sebenar.",
+        "penutup": "Murid rumus ciri dalam keluarga boleh berbeza."
+      },
+      "closure": "Murid rumus ciri dalam keluarga boleh berbeza.",
+      "support": {
+        "bbm": "Kad watak rekaan",
+        "pemulihan": "Kad ciri berwarna",
+        "pengayaan": "Bina carta ciri watak rekaan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "025",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "title": "Kotak kad haiwan",
+      "objective": "Mengelaskan haiwan mengikut cara pembiakan.",
+      "criterion": "Enam kad dikelaskan bertelur atau melahirkan anak.",
+      "phases": {
+        "engagement": "Guru tunjuk anak ayam dan anak kucing.",
+        "exploration": "Murid pilih kumpulan pembiakan bagi kad haiwan.",
+        "explanation": "Jelaskan pilihan menggunakan fakta.",
+        "elaboration": "Tambah dua kad baharu.",
+        "evaluation": "Semak enam pengelasan individu."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk anak ayam dan anak kucing.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pilih kumpulan pembiakan bagi kad haiwan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan pilihan menggunakan fakta."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Tambah dua kad baharu."
+          }
+        ],
+        "penilaian": "Semak enam pengelasan individu.",
+        "penutup": "Murid nyatakan dua cara pembiakan dengan contoh."
+      },
+      "closure": "Murid nyatakan dua cara pembiakan dengan contoh.",
+      "support": {
+        "bbm": "Kad haiwan dan fakta",
+        "pemulihan": "Dua contoh berlabel",
+        "pengayaan": "Jelaskan haiwan kurang dikenali"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "028",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "title": "Banding bilangan telur",
+      "objective": "Membandingkan bilangan telur berdasarkan data.",
+      "criterion": "Empat pengelasan dan alasan daripada data.",
+      "phases": {
+        "engagement": "Guru tunjuk dua kad bilangan telur.",
+        "exploration": "Susun empat kad bertelur banyak/sedikit.",
+        "explanation": "Terangkan pengelasan dengan nombor.",
+        "elaboration": "Tafsir kad tambahan.",
+        "evaluation": "Semak empat pilihan dan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk dua kad bilangan telur.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Susun empat kad bertelur banyak/sedikit."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan pengelasan dengan nombor."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Tafsir kad tambahan."
+          }
+        ],
+        "penilaian": "Semak empat pilihan dan alasan.",
+        "penutup": "Murid rumus bilangan telur berbeza mengikut haiwan."
+      },
+      "closure": "Murid rumus bilangan telur berbeza mengikut haiwan.",
+      "support": {
+        "bbm": "Kad data telur",
+        "pemulihan": "Dua kad perbandingan",
+        "pengayaan": "Banding julat bilangan telur"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "032",
+      "sp_codes": [
+        "4.1.6"
+      ],
+      "title": "Padanan anak dan induk",
+      "objective": "Menjelaskan dengan contoh anak haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+      "criterion": "Murid mengelaskan empat pasangan gambar anak-induk kepada dua kumpulan dengan betul dan menerangkan satu contoh setiap kumpulan.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar anak kucing bersama induk dan berudu bersama katak dewasa.",
+        "exploration": "Murid padankan gambar anak kucing, anak ayam, berudu dan ulat beluncas dengan induk masing-masing menggunakan kad fakta.",
+        "explanation": "Guru bimbing murid membandingkan bentuk anak dengan induknya dan mengelaskan pasangan kepada menyerupai atau tidak menyerupai.",
+        "elaboration": "Murid hasilkan carta dua lajur bagi empat pasangan serta terangkan satu persamaan dan satu perbezaan yang dapat dilihat.",
+        "evaluation": "Semak empat pengelasan individu dan penerangan satu contoh setiap kumpulan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar anak kucing bersama induk dan berudu bersama katak dewasa.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid padankan gambar anak kucing, anak ayam, berudu dan ulat beluncas dengan induk masing-masing menggunakan kad fakta."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing murid membandingkan bentuk anak dengan induknya dan mengelaskan pasangan kepada menyerupai atau tidak menyerupai."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid hasilkan carta dua lajur bagi empat pasangan serta terangkan satu persamaan dan satu perbezaan yang dapat dilihat."
+          }
+        ],
+        "penilaian": "Semak empat pengelasan individu dan penerangan satu contoh setiap kumpulan.",
+        "penutup": "Murid nyatakan anak sesetengah haiwan menyerupai induk manakala rupa anak haiwan lain berbeza."
+      },
+      "closure": "Murid nyatakan anak sesetengah haiwan menyerupai induk manakala rupa anak haiwan lain berbeza.",
+      "support": {
+        "bbm": "Kad gambar kucing, ayam, katak dan rama-rama pada peringkat hidup yang sesuai",
+        "pemulihan": "Gunakan dua pasangan gambar dengan petunjuk bentuk.",
+        "pengayaan": "Kelaskan satu pasangan baharu berdasarkan gambar berlabel."
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
+    },
+    {
+      "year": 2,
+      "master_slot": "035",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "title": "Manfaat tumbuhan di taman",
+      "objective": "Menerangkan kepentingan tumbuhan dalam situasi taman.",
+      "criterion": "Dua kepentingan kepada manusia dan dua kepada haiwan.",
+      "phases": {
+        "engagement": "Guru paparkan ilustrasi taman.",
+        "exploration": "Cari makanan, teduhan dan habitat.",
+        "explanation": "Terangkan penerima manfaat dan sebab.",
+        "elaboration": "Cadang kesan jika tumbuhan berkurang.",
+        "evaluation": "Semak empat kepentingan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan ilustrasi taman.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Cari makanan, teduhan dan habitat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan penerima manfaat dan sebab."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Cadang kesan jika tumbuhan berkurang."
+          }
+        ],
+        "penilaian": "Semak empat kepentingan.",
+        "penutup": "Murid nyatakan tindakan memelihara tumbuhan."
+      },
+      "closure": "Murid nyatakan tindakan memelihara tumbuhan.",
+      "support": {
+        "bbm": "Ilustrasi taman, kad manfaat",
+        "pemulihan": "Padanan manusia/haiwan",
+        "pengayaan": "Bina rantaian manfaat"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "038",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "title": "Diari anak benih susulan",
+      "objective": "Merekod perubahan anak benih sebenar.",
+      "criterion": "Dua catatan bertarikh dengan ciri sebenar.",
+      "phases": {
+        "engagement": "Guru rujuk catatan terdahulu.",
+        "exploration": "Murid perhatikan anak benih dan lakar ciri terkini.",
+        "explanation": "Banding catatan semasa dengan rekod sebenar.",
+        "elaboration": "Tambah ukuran jika sesuai dan rancang pemerhatian berikutnya.",
+        "evaluation": "Semak dua tarikh dan ciri; teruskan pemerhatian jika belum berubah."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru rujuk catatan terdahulu.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan anak benih dan lakar ciri terkini."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Banding catatan semasa dengan rekod sebenar."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Tambah ukuran jika sesuai dan rancang pemerhatian berikutnya."
+          }
+        ],
+        "penilaian": "Semak dua tarikh dan ciri; teruskan pemerhatian jika belum berubah.",
+        "penutup": "Murid sebut dapatan tanpa mereka data."
+      },
+      "closure": "Murid sebut dapatan tanpa mereka data.",
+      "support": {
+        "bbm": "Anak benih sebenar, diari, pembaris",
+        "pemulihan": "Templat catatan",
+        "pengayaan": "Banding dua anak benih"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "042",
+      "sp_codes": [
+        "5.1.6"
+      ],
+      "title": "Pameran diari tumbuhan",
+      "objective": "Mengkomunikasikan proses hidup dan dapatan tumbuhan.",
+      "criterion": "Tiga peringkat dan satu dapatan daripada rekod.",
+      "phases": {
+        "engagement": "Guru tunjuk lakaran tanpa label.",
+        "exploration": "Susun rekod atau carta rujukan berlabel.",
+        "explanation": "Jelaskan urutan kepada pasangan.",
+        "elaboration": "Hasilkan kad pameran dengan dapatan bersumber.",
+        "evaluation": "Semak urutan dan bukti."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk lakaran tanpa label.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Susun rekod atau carta rujukan berlabel."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan urutan kepada pasangan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Hasilkan kad pameran dengan dapatan bersumber."
+          }
+        ],
+        "penilaian": "Semak urutan dan bukti.",
+        "penutup": "Murid berkongsi dapatan yang disokong rekod."
+      },
+      "closure": "Murid berkongsi dapatan yang disokong rekod.",
+      "support": {
+        "bbm": "Diari, kad pameran",
+        "pemulihan": "Kad urutan",
+        "pengayaan": "Banding rekod dua tumbuhan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "045",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "title": "Aktiviti terang dan gelap",
+      "objective": "Membanding beza aktiviti yang dilakukan dalam keadaan terang dan kurang terang secara selamat.",
+      "criterion": "Murid merekod dua perbandingan daripada tugasan padanan bentuk dan menyatakan dua alasan berdasarkan pencahayaan.",
+      "phases": {
+        "engagement": "Guru menunjukkan kad bentuk di bawah pencahayaan biasa dan dalam kotak gelap terkawal.",
+        "exploration": "Murid banding kebolehan mengenal pasti dua bentuk melalui tingkap kotak gelap dan ketika lampu suluh diarahkan ke dalam kotak; kekal di bilik terang.",
+        "explanation": "Guru bimbing murid membandingkan pemerhatian dan menjelaskan cahaya membantu mata melihat objek.",
+        "elaboration": "Murid padankan empat gambar aktiviti dengan keadaan cahaya yang sesuai dan jelaskan dua pilihan.",
+        "evaluation": "Semak dua rekod perbandingan dan dua alasan; jangan jalankan aktiviti berjalan dalam gelap."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru menunjukkan kad bentuk di bawah pencahayaan biasa dan dalam kotak gelap terkawal.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid banding kebolehan mengenal pasti dua bentuk melalui tingkap kotak gelap dan ketika lampu suluh diarahkan ke dalam kotak; kekal di bilik terang."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing murid membandingkan pemerhatian dan menjelaskan cahaya membantu mata melihat objek."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid padankan empat gambar aktiviti dengan keadaan cahaya yang sesuai dan jelaskan dua pilihan."
+          }
+        ],
+        "penilaian": "Semak dua rekod perbandingan dan dua alasan; jangan jalankan aktiviti berjalan dalam gelap.",
+        "penutup": "Murid rumus perbezaan aktiviti apabila cahaya mencukupi atau tidak mencukupi."
+      },
+      "closure": "Murid rumus perbezaan aktiviti apabila cahaya mencukupi atau tidak mencukupi.",
+      "support": {
+        "bbm": "Kotak pemerhatian bertingkap, kad bentuk, lampu suluh, jadual dua keadaan",
+        "pemulihan": "Gunakan dua bentuk kontras dan kad terang/gelap.",
+        "pengayaan": "Bandingkan keadaan cahaya bagi dua aktiviti lain menggunakan gambar."
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
+    },
+    {
+      "year": 2,
+      "master_slot": "048",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "title": "Kejelasan bayang",
+      "objective": "Membandingkan kejelasan bayang bahan berlainan.",
+      "criterion": "Tiga catatan dan urutan kejelasan.",
+      "phases": {
+        "engagement": "Guru tunjuk skrin dan tiga bahan.",
+        "exploration": "Uji plastik jernih, kertas surih dan kad tebal pada jarak sama.",
+        "explanation": "Banding cahaya yang melalui bahan dan bayang.",
+        "elaboration": "Ramal dan uji bahan keempat.",
+        "evaluation": "Semak tiga catatan; elak halakan cahaya ke mata."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk skrin dan tiga bahan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Uji plastik jernih, kertas surih dan kad tebal pada jarak sama."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Banding cahaya yang melalui bahan dan bayang."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Ramal dan uji bahan keempat."
+          }
+        ],
+        "penilaian": "Semak tiga catatan; elak halakan cahaya ke mata.",
+        "penutup": "Murid rumus bahan berlainan memberi kejelasan bayang berbeza."
+      },
+      "closure": "Murid rumus bahan berlainan memberi kejelasan bayang berbeza.",
+      "support": {
+        "bbm": "Lampu suluh, skrin, bahan",
+        "pemulihan": "Carta pilihan kejelasan",
+        "pengayaan": "Uji bahan tambahan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "052",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "title": "Label komponen litar",
+      "objective": "Mengenal pasti sel kering, mentol dan suis.",
+      "criterion": "Tiga komponen dilabel pada dua rajah.",
+      "phases": {
+        "engagement": "Guru tunjuk rajah tanpa label.",
+        "exploration": "Cari komponen kit sel kering tidak disambung.",
+        "explanation": "Padankan alat sebenar dengan gambar.",
+        "elaboration": "Label rajah kedua.",
+        "evaluation": "Semak enam label."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk rajah tanpa label.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Cari komponen kit sel kering tidak disambung."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Padankan alat sebenar dengan gambar."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Label rajah kedua."
+          }
+        ],
+        "penilaian": "Semak enam label.",
+        "penutup": "Murid tunjuk komponen sebenar sebelum disimpan."
+      },
+      "closure": "Murid tunjuk komponen sebenar sebelum disimpan.",
+      "support": {
+        "bbm": "Kit sel kering, kad rajah",
+        "pemulihan": "Label pilihan",
+        "pengayaan": "Lakar susunan ketiga"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "055",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "title": "Baiki litar lampu",
+      "objective": "Membina litar elektrik lengkap.",
+      "criterion": "Satu litar berfungsi dan satu sambungan terputus dikenal pasti.",
+      "phases": {
+        "engagement": "Guru tunjuk rajah litar tidak lengkap.",
+        "exploration": "Pasang kit sel kering voltan rendah dengan bimbingan.",
+        "explanation": "Tunjuk suis terbuka dan tertutup.",
+        "elaboration": "Baiki sambungan terputus; elak litar pintas.",
+        "evaluation": "Semak nyalaan dan teknik sambungan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk rajah litar tidak lengkap.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Pasang kit sel kering voltan rendah dengan bimbingan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Tunjuk suis terbuka dan tertutup."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Baiki sambungan terputus; elak litar pintas."
+          }
+        ],
+        "penilaian": "Semak nyalaan dan teknik sambungan.",
+        "penutup": "Murid rumus litar lengkap diperlukan dan putuskan sambungan."
+      },
+      "closure": "Murid rumus litar lengkap diperlukan dan putuskan sambungan.",
+      "support": {
+        "bbm": "Kit voltan rendah",
+        "pemulihan": "Rajah sambungan berwarna",
+        "pengayaan": "Lakar litar alternatif"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "058",
+      "sp_codes": [
+        "7.1.5"
+      ],
+      "title": "Jadual ujian bahan litar",
+      "objective": "Merekod nyalaan mentol apabila suis dalam litar sel kering digantikan dengan lima objek berlainan.",
+      "criterion": "Murid merekod sekurang-kurangnya empat daripada lima hasil nyalaan dengan tepat berdasarkan ujian sebenar.",
+      "phases": {
+        "engagement": "Guru tunjuk litar lengkap bersuis dan jadual kosong.",
+        "exploration": "Dengan bimbingan, putuskan sambungan sel kering sebelum menggantikan suis dengan setiap objek ujian; sambungkan semula untuk mencatat nyalaan. Gunakan kit voltan rendah sahaja.",
+        "explanation": "Murid banding hasil menyala atau tidak menyala; guru kaitkan hasil dengan litar lengkap tanpa membuat kesimpulan melebihi bukti.",
+        "elaboration": "Murid ulang satu ujian diragui menggunakan sambungan sama dan semak catatan.",
+        "evaluation": "Semak lima baris rekod individu dan ketepatan sekurang-kurangnya empat hasil; putuskan sambungan selepas ujian."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk litar lengkap bersuis dan jadual kosong.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Dengan bimbingan, putuskan sambungan sel kering sebelum menggantikan suis dengan setiap objek ujian; sambungkan semula untuk mencatat nyalaan. Gunakan kit voltan rendah sahaja."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Murid banding hasil menyala atau tidak menyala; guru kaitkan hasil dengan litar lengkap tanpa membuat kesimpulan melebihi bukti."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid ulang satu ujian diragui menggunakan sambungan sama dan semak catatan."
+          }
+        ],
+        "penilaian": "Semak lima baris rekod individu dan ketepatan sekurang-kurangnya empat hasil; putuskan sambungan selepas ujian.",
+        "penutup": "Murid nyatakan dua hasil sebenar yang berbeza dan pulangkan kit yang telah diputuskan."
+      },
+      "closure": "Murid nyatakan dua hasil sebenar yang berbeza dan pulangkan kit yang telah diputuskan.",
+      "support": {
+        "bbm": "Kit sel kering, mentol, pemegang suis, wayar penyambung dan lima objek kering selamat",
+        "pemulihan": "Jadual ikon menyala/tidak menyala.",
+        "pengayaan": "Ramal satu bahan tambahan kemudian uji menggunakan kit yang sama."
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
+    },
+    {
+      "year": 2,
+      "master_slot": "062",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "title": "Pilih kaedah pengasingan",
+      "objective": "Memerihalkan kaedah mengasingkan campuran.",
+      "criterion": "Tiga padanan campuran dengan kaedah sesuai.",
+      "phases": {
+        "engagement": "Guru tunjuk tiga campuran pepejal.",
+        "exploration": "Pilih ayak, magnet atau tangan mengikut bahan.",
+        "explanation": "Terangkan sifat saiz atau tarikan magnet.",
+        "elaboration": "Pilih kaedah bagi campuran baharu.",
+        "evaluation": "Semak tiga padanan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk tiga campuran pepejal.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Pilih ayak, magnet atau tangan mengikut bahan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan sifat saiz atau tarikan magnet."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Pilih kaedah bagi campuran baharu."
+          }
+        ],
+        "penilaian": "Semak tiga padanan.",
+        "penutup": "Murid rumus kaedah bergantung pada sifat bahan."
+      },
+      "closure": "Murid rumus kaedah bergantung pada sifat bahan.",
+      "support": {
+        "bbm": "Ayak, magnet, objek besar",
+        "pemulihan": "Kad kaedah",
+        "pengayaan": "Cadang dua langkah pengasingan"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "065",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "title": "Ujian kelarutan",
+      "objective": "Mengelaskan bahan larut dan tidak larut.",
+      "criterion": "Tiga catatan dengan bukti pemerhatian.",
+      "phases": {
+        "engagement": "Guru tunjuk sampel berlabel.",
+        "exploration": "Kacau sampel dalam isipadu air sama.",
+        "explanation": "Banding bahan yang masih kelihatan atau larut.",
+        "elaboration": "Ramal dan uji sampel tambahan tanpa merasa.",
+        "evaluation": "Semak tiga hasil sebenar."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk sampel berlabel.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Kacau sampel dalam isipadu air sama."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Banding bahan yang masih kelihatan atau larut."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Ramal dan uji sampel tambahan tanpa merasa."
+          }
+        ],
+        "penilaian": "Semak tiga hasil sebenar.",
+        "penutup": "Murid rumus bahan larut masih ada dalam larutan."
+      },
+      "closure": "Murid rumus bahan larut masih ada dalam larutan.",
+      "support": {
+        "bbm": "Air, garam, gula, pasir",
+        "pemulihan": "Jadual pilihan larut",
+        "pengayaan": "Ulang ujian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "068",
+      "sp_codes": [
+        "8.1.5"
+      ],
+      "title": "Kad laporan campuran",
+      "objective": "Mengkomunikasikan dapatan campuran.",
+      "criterion": "Dua dapatan dengan bukti bagi setiap satu.",
+      "phases": {
+        "engagement": "Guru tunjuk rekod tanpa tajuk.",
+        "exploration": "Pilih dua dapatan daripada rekod atau data berlabel.",
+        "explanation": "Padankan dapatan dengan kaedah dan bukti.",
+        "elaboration": "Hasilkan kad laporan bergambar.",
+        "evaluation": "Semak dua dapatan dan bukti."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk rekod tanpa tajuk.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Pilih dua dapatan daripada rekod atau data berlabel."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Padankan dapatan dengan kaedah dan bukti."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Hasilkan kad laporan bergambar."
+          }
+        ],
+        "penilaian": "Semak dua dapatan dan bukti.",
+        "penutup": "Murid bezakan pengasingan campuran dengan pelarutan."
+      },
+      "closure": "Murid bezakan pengasingan campuran dengan pelarutan.",
+      "support": {
+        "bbm": "Rekod ujian, kad",
+        "pemulihan": "Templat ayat",
+        "pengayaan": "Banding dua kaedah"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "072",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "title": "Jejak aliran air",
+      "objective": "Mengitlak arah aliran air semula jadi melalui pemerhatian aliran sungai dan air terjun.",
+      "criterion": "Murid melukis tiga anak panah arah aliran berdasarkan media dan menyatakan rumusan air mengalir dari aras tinggi ke aras rendah.",
+      "phases": {
+        "engagement": "Guru tunjuk gambar sungai dan air terjun tanpa anak panah.",
+        "exploration": "Murid perhatikan dua klip pendek atau siri foto aliran sungai dan air terjun; tandakan lokasi aras tinggi dan rendah.",
+        "explanation": "Guru bimbing murid meneliti bukti arah gerakan air dalam media dan merumuskan aliran dari aras tinggi ke aras rendah.",
+        "elaboration": "Murid lengkapkan peta aliran ketiga, kemudian semak rumusan dengan model dulang condong yang dikendalikan guru.",
+        "evaluation": "Semak tiga anak panah dan satu rumusan berdasarkan bukti media."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk gambar sungai dan air terjun tanpa anak panah.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan dua klip pendek atau siri foto aliran sungai dan air terjun; tandakan lokasi aras tinggi dan rendah."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing murid meneliti bukti arah gerakan air dalam media dan merumuskan aliran dari aras tinggi ke aras rendah."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid lengkapkan peta aliran ketiga, kemudian semak rumusan dengan model dulang condong yang dikendalikan guru."
+          }
+        ],
+        "penilaian": "Semak tiga anak panah dan satu rumusan berdasarkan bukti media.",
+        "penutup": "Murid nyatakan arah aliran semula jadi daripada aras tinggi ke aras rendah."
+      },
+      "closure": "Murid nyatakan arah aliran semula jadi daripada aras tinggi ke aras rendah.",
+      "support": {
+        "bbm": "Klip atau siri foto sungai dan air terjun, peta cerun, dulang dan sedikit air",
+        "pemulihan": "Dua gambar dengan pilihan anak panah.",
+        "pengayaan": "Tafsir gambar cerun dan aliran baharu."
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false,
+      "academic_review_note": "Refined against exact master SP wording in crosswalk run 46206457760. Academic approval, print and timing remain pending."
+    },
+    {
+      "year": 2,
+      "master_slot": "075",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "title": "Cerita kitar air",
+      "objective": "Mengkomunikasikan proses kitar air.",
+      "criterion": "Empat label dan dua hubungan.",
+      "phases": {
+        "engagement": "Guru tunjuk hujan dan wap air.",
+        "exploration": "Susun kad penyejatan, kondensasi, hujan, pengumpulan.",
+        "explanation": "Terangkan hubungan proses melalui gambar.",
+        "elaboration": "Lengkapkan rajah dan cerita titisan.",
+        "evaluation": "Semak empat label dan dua hubungan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk hujan dan wap air.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Susun kad penyejatan, kondensasi, hujan, pengumpulan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan hubungan proses melalui gambar."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Lengkapkan rajah dan cerita titisan."
+          }
+        ],
+        "penilaian": "Semak empat label dan dua hubungan.",
+        "penutup": "Murid rumus air berkitar antara bumi dengan atmosfera."
+      },
+      "closure": "Murid rumus air berkitar antara bumi dengan atmosfera.",
+      "support": {
+        "bbm": "Kad proses, rajah kosong",
+        "pemulihan": "Kad urutan",
+        "pengayaan": "Terangkan peranan haba Matahari"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "078",
+      "sp_codes": [
+        "9.2.2"
+      ],
+      "title": "Campuran gas udara",
+      "objective": "Menyatakan udara terdiri daripada beberapa gas.",
+      "criterion": "Namakan oksigen dan karbon dioksida serta rumus campuran.",
+      "phases": {
+        "engagement": "Guru tunjuk ilustrasi udara berlabel.",
+        "exploration": "Padankan nama gas dan fakta.",
+        "explanation": "Terangkan udara bukan satu gas.",
+        "elaboration": "Lengkapkan peta buih dengan gas tambahan daripada kad fakta.",
+        "evaluation": "Semak dua nama gas tanpa menghidu sampel."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk ilustrasi udara berlabel.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Padankan nama gas dan fakta."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Terangkan udara bukan satu gas."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Lengkapkan peta buih dengan gas tambahan daripada kad fakta."
+          }
+        ],
+        "penilaian": "Semak dua nama gas tanpa menghidu sampel.",
+        "penutup": "Murid rumus oksigen dan karbon dioksida sebahagian udara."
+      },
+      "closure": "Murid rumus oksigen dan karbon dioksida sebahagian udara.",
+      "support": {
+        "bbm": "Kad fakta gas",
+        "pemulihan": "Kad nama",
+        "pengayaan": "Kenal pasti nitrogen"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "082",
+      "sp_codes": [
+        "9.2.5"
+      ],
+      "title": "Uji kincir angin",
+      "objective": "Mencipta model kincir yang menggunakan udara bergerak untuk menghasilkan putaran.",
+      "criterion": "Murid memasang satu kincir berfungsi, merekod hasil ujian dan menerangkan satu pembaikan berdasarkan hasil.",
+      "phases": {
+        "engagement": "Guru tunjuk dua bentuk bilah kincir dan tanya bentuk yang mungkin berputar.",
+        "exploration": "Murid bina kincir daripada kertas menggunakan templat dan penyambung tumpul yang disediakan guru; uji dengan kipas berjaring pada jarak selamat.",
+        "explanation": "Guru bimbing murid mengaitkan udara bergerak dengan putaran kincir berdasarkan ujian.",
+        "elaboration": "Murid ubah satu ciri bilah dengan bimbingan, ulang ujian pada jarak sama dan bandingkan hasil.",
+        "evaluation": "Semak model, dua catatan ujian dan alasan pembaikan; guru mengendalikan kipas."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk dua bentuk bilah kincir dan tanya bentuk yang mungkin berputar.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid bina kincir daripada kertas menggunakan templat dan penyambung tumpul yang disediakan guru; uji dengan kipas berjaring pada jarak selamat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing murid mengaitkan udara bergerak dengan putaran kincir berdasarkan ujian."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid ubah satu ciri bilah dengan bimbingan, ulang ujian pada jarak sama dan bandingkan hasil."
+          }
+        ],
+        "penilaian": "Semak model, dua catatan ujian dan alasan pembaikan; guru mengendalikan kipas.",
+        "penutup": "Murid jelaskan satu kegunaan udara bergerak berdasarkan fungsi model."
+      },
+      "closure": "Murid jelaskan satu kegunaan udara bergerak berdasarkan fungsi model.",
+      "support": {
+        "bbm": "Templat kertas, penyambung tumpul, kipas berjaring, jadual hasil",
+        "pemulihan": "Model separa siap dan panduan gambar.",
+        "pengayaan": "Banding dua bentuk bilah menggunakan keadaan ujian yang sama."
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false,
+      "academic_review_note": "Scope refinement against full master SP text; not approved. Print and duration recheck required."
+    },
+    {
+      "year": 2,
+      "master_slot": "085",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "title": "Pemilihan model",
+      "objective": "Memilih binaan berdasarkan tujuan dan komponen.",
+      "criterion": "Satu pilihan daripada tiga dan dua alasan.",
+      "phases": {
+        "engagement": "Guru paparkan tiga model manual.",
+        "exploration": "Semak tujuan dan inventori komponen.",
+        "explanation": "Jelaskan pilihan berdasarkan manual.",
+        "elaboration": "Pilih alternatif jika komponen tiada.",
+        "evaluation": "Semak pilihan dan alasan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan tiga model manual.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Semak tujuan dan inventori komponen."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Jelaskan pilihan berdasarkan manual."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Pilih alternatif jika komponen tiada."
+          }
+        ],
+        "penilaian": "Semak pilihan dan alasan.",
+        "penutup": "Murid rumus pilihan bergantung tujuan dan bahan."
+      },
+      "closure": "Murid rumus pilihan bergantung tujuan dan bahan.",
+      "support": {
+        "bbm": "Manual, set binaan",
+        "pemulihan": "Dua pilihan model",
+        "pengayaan": "Banding komponen"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "088",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "title": "Pemasangan ikut manual",
+      "objective": "Memasang komponen mengikut manual.",
+      "criterion": "Satu model dan tiga langkah mengikut urutan.",
+      "phases": {
+        "engagement": "Guru tunjuk tiga gambar langkah bercampur.",
+        "exploration": "Susun langkah dan semak komponen.",
+        "explanation": "Pasang model sambil terangkan urutan.",
+        "elaboration": "Betulkan satu pemasangan tidak sepadan.",
+        "evaluation": "Semak tiga langkah dan binaan."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk tiga gambar langkah bercampur.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Susun langkah dan semak komponen."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Pasang model sambil terangkan urutan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Betulkan satu pemasangan tidak sepadan."
+          }
+        ],
+        "penilaian": "Semak tiga langkah dan binaan.",
+        "penutup": "Murid rumus sebab manual perlu dirujuk."
+      },
+      "closure": "Murid rumus sebab manual perlu dirujuk.",
+      "support": {
+        "bbm": "Set binaan sesuai umur, manual",
+        "pemulihan": "Kad langkah berlabel",
+        "pengayaan": "Pasang model alternatif"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    }
+  ],
+  "hold": [
+    {
+      "year": 2,
+      "master_slot": "092",
+      "sp_codes": [
+        "10.1.6"
+      ],
+      "reason": "Source SP wording about campuran under set binaan requires visual and academic confirmation.",
+      "ready": false
+    }
+  ]
+}

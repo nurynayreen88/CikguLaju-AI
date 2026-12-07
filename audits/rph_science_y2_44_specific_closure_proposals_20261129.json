@@ -1,0 +1,534 @@
+{
+  "source_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+  "policy": "Specific closure proposals for 44 pending Year 2 ordinary RPH rows. Based on each title, criterion and draft activity. Does not replace native source; review/print and release remain pending.",
+  "records": [
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-001",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "title": "Haiwan — Menyatakan cara haiwan membiak.",
+      "criterion": "Murid nyatakan kedua-dua cara pembiakan serta satu contoh setiap cara.",
+      "closure": "Murid menyebut bertelur dan melahirkan anak serta berkongsi satu contoh bagi setiap cara. Guru membetulkan padanan yang tersilap.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-003",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "title": "Haiwan — Menjelaskan dengan contoh haiwan bertelur banyak dan bertelur sedikit.",
+      "criterion": "Berikan dua contoh bagi setiap kumpulan dengan alasan.",
+      "closure": "Murid menyatakan dua contoh haiwan bertelur banyak dan dua bertelur sedikit berpandukan data; guru menegaskan bilangan telur berbeza mengikut haiwan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-004",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "title": "Haiwan — Menjelaskan dengan contoh haiwan melahirkan anak yang banyak dan anak yang sedikit.",
+      "criterion": "Empat contoh dikelaskan dengan alasan berdasarkan data.",
+      "closure": "Murid bandingkan dua kumpulan haiwan berdasarkan bilangan anak dalam data dan menyatakan alasan pengelasan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-006",
+      "sp_codes": [
+        "4.1.6"
+      ],
+      "title": "Haiwan — Menjelas dengan contoh anak haiwan yang menyerupai induknya dan yang tidak menyerupai induknya.",
+      "criterion": "Murid lengkapkan empat padanan dan nyatakan satu persamaan dan satu perbezaan.",
+      "closure": "Murid pilih satu pasangan anak dan induk yang serupa dan satu yang berbeza, kemudian nyatakan ciri pemerhatian.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-007",
+      "sp_codes": [
+        "4.1.7"
+      ],
+      "title": "Haiwan — Menjelaskan pemerhatian tentang pembiakan dan tumbesaran melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Murid terangkan satu cara membiak dan dua perubahan yang diperhatikan.",
+      "closure": "Murid tunjuk hasil komunikasi dan rumuskan satu cara pembiakan serta dua perubahan tumbesaran yang direkodkan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-008",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "title": "Tumbuhan — Menyatakan kepentingan tumbuhan kepada manusia dan haiwan.",
+      "criterion": "Berikan dua kepentingan kepada manusia dan dua kepada haiwan.",
+      "closure": "Murid berkongsi dua kepentingan tumbuhan kepada manusia dan dua kepada haiwan, kemudian nyatakan sebab tumbuhan perlu dipelihara.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-009",
+      "sp_codes": [
+        "5.1.2"
+      ],
+      "title": "Tumbuhan — Menyatakan keperluan asas untuk biji benih bercambah.",
+      "criterion": "Nyatakan tiga keperluan dan alasan daripada bukti.",
+      "closure": "Murid nyatakan air, udara dan suhu sesuai sebagai keperluan percambahan; guru mengaitkan jawapan dengan bukti penyiasatan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-010",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "title": "Tumbuhan — Merekod perubahan tumbesaran tumbuhan bermula daripada percambahan biji benih dengan memerhati biji benih sebenar.",
+      "criterion": "Catat dua pemerhatian bertarikh daripada tumbuhan sebenar.",
+      "closure": "Murid banding dua catatan bertarikh dan nyatakan perubahan yang benar-benar diperhatikan. Catatan diteruskan jika biji benih masih berkembang.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-011",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "title": "Tumbuhan — Menyusun mengikut urutan peringkat tumbesaran tumbuhan.",
+      "criterion": "Susun peringkat yang diberi dan terangkan dua perubahan.",
+      "closure": "Murid susun kad peringkat tumbesaran dan terangkan dua perubahan daripada peringkat awal hingga tumbuhan membesar.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-012",
+      "sp_codes": [
+        "5.1.5"
+      ],
+      "title": "Tumbuhan — Membuat kesimpulan keperluan asas untuk tumbesaran tumbuhan dengan menjalankan penyiasatan.",
+      "criterion": "Nyatakan kesimpulan berdasarkan data penyiasatan sebenar.",
+      "closure": "Murid nyatakan kesimpulan berpandukan perbezaan keadaan tumbuhan yang diperhatikan; guru membezakan bukti daripada jangkaan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-013",
+      "sp_codes": [
+        "5.1.6"
+      ],
+      "title": "Tumbuhan — Menjelaskan pemerhatian tentang proses hidup tumbuhan melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Terangkan satu urutan dan satu dapatan berdasarkan rekod.",
+      "closure": "Murid tunjuk lakaran atau rekod proses hidup tumbuhan, menerangkan urutan dan satu dapatan yang menyokongnya.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-014",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "title": "Terang dan Gelap — Menyatakan sumber cahaya.",
+      "criterion": "Murid namakan empat sumber cahaya daripada set gambar.",
+      "closure": "Murid menamakan empat sumber cahaya dan guru membetulkan kekeliruan antara sumber cahaya dengan objek yang memantulkan cahaya.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-016",
+      "sp_codes": [
+        "6.1.3"
+      ],
+      "title": "Terang dan Gelap — Menerangkan bagaimana bayang-bayang dihasilkan melalui aktiviti.",
+      "criterion": "Lakar susunan betul dan terangkan sebab bayang terbentuk.",
+      "closure": "Murid rumus bayang terbentuk apabila objek menghalang cahaya, sambil menunjukkan kedudukan sumber cahaya dan objek.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-018",
+      "sp_codes": [
+        "6.1.5"
+      ],
+      "title": "Terang dan Gelap — Mencipta permainan bayang-bayang.",
+      "criterion": "Murid demonstrasi permainan serta jelaskan bagaimana bayang terbentuk.",
+      "closure": "Murid tunjuk satu gerakan dalam permainan bayang dan jelaskan bagaimana kedudukan objek mempengaruhi bayang yang terhasil.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-019",
+      "sp_codes": [
+        "6.1.6"
+      ],
+      "title": "Terang dan Gelap — Menjelaskan pemerhatian tentang terang dan gelap melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Murid terangkan dua dapatan berdasarkan rekod dengan lakaran berlabel.",
+      "closure": "Murid berkongsi lakaran berlabel dan dua dapatan tentang terang dan gelap berdasarkan pemerhatian.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-020",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "title": "Elektrik — Mengenal pasti komponen dalam litar elektrik iaitu sel kering, mentol dan suis.",
+      "criterion": "Murid namakan tiga komponen dengan betul.",
+      "closure": "Murid menunjuk serta menamakan sel kering, mentol dan suis pada set litar sebenar sebelum bahan disimpan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-021",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "title": "Elektrik — Menerangkan fungsi komponen dalam litar elektrik lengkap.",
+      "criterion": "Murid lengkapkan tiga padanan fungsi yang tepat.",
+      "closure": "Murid padankan sel kering dengan bekalan tenaga, mentol dengan penghasilan cahaya dan suis dengan kawalan litar.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-022",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "title": "Elektrik — Membina litar elektrik lengkap dengan menggunakan sel kering, mentol, suis dan wayar penyambung.",
+      "criterion": "Bina litar berfungsi dan demonstrasi kedua-dua keadaan suis.",
+      "closure": "Murid demonstrasi mentol menyala apabila litar lengkap dan padam apabila suis dibuka; guru mengarahkan sambungan sel kering diputuskan selepas aktiviti.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-024",
+      "sp_codes": [
+        "7.1.5"
+      ],
+      "title": "Elektrik — Merekod nyalaan mentol dengan menggantikan suis dengan objek atau bahan dengan menjalankan penyiasatan.",
+      "criterion": "Murid rekod sekurang-kurangnya empat daripada lima hasil berdasarkan ujian sebenar.",
+      "closure": "Murid rujuk jadual ujian dan bandingkan hasil nyalaan mentol bagi dua bahan yang diuji. Guru semak catatan berdasarkan hasil sebenar.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-025",
+      "sp_codes": [
+        "7.1.6"
+      ],
+      "title": "Elektrik — Mengitlak objek yang boleh menyalakan mentol dalam litar adalah konduktor dan yang tidak menyalakan mentol adalah penebat.",
+      "criterion": "Murid kelaskan sekurang-kurangnya empat bahan dan nyatakan rumusan kedua-dua kumpulan.",
+      "closure": "Murid rumus konduktor membolehkan arus melalui litar ujian, manakala penebat tidak, dengan menyebut contoh daripada hasil ujian.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-026",
+      "sp_codes": [
+        "7.1.7"
+      ],
+      "title": "Elektrik — Menjelaskan pemerhatian tentang litar elektrik melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Lakaran berlabel serta penerangan dua dapatan.",
+      "closure": "Murid tunjuk lakaran litar dan terangkan dua dapatan berkaitan sambungan atau keadaan suis. Guru semak label komponen.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-027",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "title": "Campuran — Memerihalkan kaedah untuk mengasingkan campuran pelbagai bahan atau objek.",
+      "criterion": "Murid huraikan tiga kaedah dengan contoh campuran.",
+      "closure": "Murid nyatakan tiga kaedah pengasingan yang dipelajari dan pilih satu contoh campuran untuk setiap kaedah.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-028",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "title": "Campuran — Menaakul cara yang digunakan untuk mengasingkan campuran pelbagai bahan atau objek.",
+      "criterion": "Murid berikan tiga padanan kaedah serta sekurang-kurangnya dua alasan tepat.",
+      "closure": "Murid bandingkan dua pilihan kaedah pengasingan dan nyatakan sifat bahan yang menjadi asas pilihan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-029",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "title": "Campuran — Mengenal pasti bahan yang boleh larut dan tidak boleh larut di dalam air dengan menjalankan penyiasatan.",
+      "criterion": "Tiga pengelasan dengan bukti pemerhatian.",
+      "closure": "Murid nyatakan satu bahan larut dan satu bahan tidak larut berpandukan pemerhatian, kemudian semak pengelasan ketiga.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-030",
+      "sp_codes": [
+        "8.1.4"
+      ],
+      "title": "Campuran — Merumuskan cara bahan boleh dilarutkan dengan lebih cepat dengan menjalankan penyiasatan.",
+      "criterion": "Nyatakan dua cara dan satu bukti daripada penyiasatan.",
+      "closure": "Murid rumus dua cara mempercepat pelarutan berdasarkan ujian dan tunjuk satu bukti daripada rekod; guru membezakan kadar pelarutan dengan jumlah bahan terlarut.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-031",
+      "sp_codes": [
+        "8.1.5"
+      ],
+      "title": "Campuran — Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Terangkan dua dapatan berdasarkan rekod.",
+      "closure": "Murid terangkan dua dapatan pengasingan atau pelarutan daripada rekod dan mengaitkannya dengan bahan yang digunakan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-032",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "title": "Bumi — Menyatakan sumber air semulajadi seperti hujan, sungai, tasik, laut dan mata air.",
+      "criterion": "Namakan empat daripada lima sumber air.",
+      "closure": "Murid namakan empat sumber air semula jadi dalam gambar dan guru tegaskan bahawa air daripada sumber tersebut belum tentu selamat diminum.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-033",
+      "sp_codes": [
+        "9.1.2"
+      ],
+      "title": "Bumi — Menyatakan arah aliran air dengan menjalankan aktiviti.",
+      "criterion": "Murid lukis dua anak panah tepat dan nyatakan arah aliran.",
+      "closure": "Murid tunjuk anak panah aliran dan rumus air mengalir dari tempat tinggi ke tempat lebih rendah berdasarkan model.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-034",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "title": "Bumi — Mengitlak arah aliran air secara semulajadi seperti aliran air sungai, air terjun melalui pemerhatian menerusi pelbagai media.",
+      "criterion": "Murid nyatakan arah aliran dan beri dua contoh semula jadi.",
+      "closure": "Murid terangkan arah aliran sungai dan air terjun dengan mengaitkan pemerhatian media kepada perbezaan aras.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-035",
+      "sp_codes": [
+        "9.1.4"
+      ],
+      "title": "Bumi — Membuat urutan kitar air semulajadi.",
+      "criterion": "Murid susun empat proses dalam urutan kitaran yang betul.",
+      "closure": "Murid susun empat proses kitar air dan menerangkan bagaimana air kembali ke persekitaran untuk meneruskan kitaran.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-036",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "title": "Bumi — Menjelaskan pemerhatian tentang kitaran air melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Murid label empat proses serta terangkan sekurang-kurangnya dua hubungan.",
+      "closure": "Murid gunakan rajah berlabel untuk menerangkan dua hubungan antara proses kitar air. Guru semak arah anak panah.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-037",
+      "sp_codes": [
+        "9.2.1"
+      ],
+      "title": "Bumi — Menyatakan udara berada di sekeliling kita.",
+      "criterion": "Murid nyatakan kesimpulan dan dua bukti pemerhatian.",
+      "closure": "Murid nyatakan udara berada di sekeliling kita dan berkongsi dua bukti daripada pemerhatian aktiviti.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-038",
+      "sp_codes": [
+        "9.2.2"
+      ],
+      "title": "Bumi — Menyatakan udara terdiri daripada beberapa jenis gas seperti oksigen dan karbon dioksida.",
+      "criterion": "Murid namakan oksigen serta karbon dioksida dan nyatakan udara terdiri daripada beberapa gas.",
+      "closure": "Murid menyebut oksigen dan karbon dioksida sebagai contoh gas dalam udara; guru menegaskan udara merupakan campuran beberapa gas.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-039",
+      "sp_codes": [
+        "9.2.3"
+      ],
+      "title": "Bumi — Memerihalkan udara yang bergerak adalah angin.",
+      "criterion": "Murid nyatakan maksud angin dan satu bukti daripada aktiviti.",
+      "closure": "Murid terangkan angin ialah udara yang bergerak dan kaitkan satu gerakan bahan dalam aktiviti dengan udara tersebut.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-040",
+      "sp_codes": [
+        "9.2.4"
+      ],
+      "title": "Bumi — Menjana idea kesan udara yang bergerak dalam kehidupan manusia.",
+      "criterion": "Murid nyatakan dua manfaat dan satu kesan buruk yang munasabah.",
+      "closure": "Murid rumus dua manfaat dan satu risiko angin dalam kehidupan, kemudian nyatakan satu tindakan selamat semasa angin kuat.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-041",
+      "sp_codes": [
+        "9.2.5"
+      ],
+      "title": "Bumi — Mencipta alat atau model dengan mengaplikasikan pengetahuan yang menunjukkan kegunaan udara yang bergerak.",
+      "criterion": "Murid demonstrasi model berfungsi serta jelaskan satu kegunaan udara bergerak.",
+      "closure": "Murid demonstrasi fungsi model apabila udara bergerak dan terangkan kegunaan yang diwakili oleh model.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-042",
+      "sp_codes": [
+        "9.2.6"
+      ],
+      "title": "Bumi — Menjelaskan pemerhatian tentang udara melalui lakaran, TMK, penulisan atau lisan.",
+      "criterion": "Murid terangkan dua dapatan dengan bukti atau lakaran jelas.",
+      "closure": "Murid berkongsi dua dapatan tentang udara dan merujuk lakaran atau bukti pemerhatian yang menyokong setiap dapatan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-043",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "title": "Teknologi — Memilih binaan yang hendak dibina daripada set binaan.",
+      "criterion": "Murid tunjuk model terpilih dan beri dua sebab berpandukan manual.",
+      "closure": "Murid menunjukkan pilihan binaan dan menyatakan dua sebab berdasarkan manual serta komponen yang tersedia.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-044",
+      "sp_codes": [
+        "10.1.2"
+      ],
+      "title": "Teknologi — Mengenal pasti komponen binaan berpandukan manual bergambar.",
+      "criterion": "Murid lengkapkan senarai komponen dan kuantiti sepadan manual.",
+      "closure": "Murid semak senarai jenis dan kuantiti komponen dengan manual sebelum menyediakan bahan pemasangan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-045",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "title": "Teknologi — Memasang komponen binaan berpandukan manual bergambar.",
+      "criterion": "Binaan sepadan dengan manual dan urutan pemasangan dipatuhi.",
+      "closure": "Murid bandingkan hasil binaan dengan gambar manual dan menyemak urutan pemasangan serta kekukuhan sambungan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-046",
+      "sp_codes": [
+        "10.1.4"
+      ],
+      "title": "Teknologi — Mencipta satu binaan baru yang tidak terdapat dalam manual bergambar.",
+      "criterion": "Model berfungsi serta satu penerangan tujuan dan penambahbaikan.",
+      "closure": "Murid menerangkan fungsi binaan baharu, menunjukkan cara penggunaannya dan mencadangkan satu penambahbaikan.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-047",
+      "sp_codes": [
+        "10.1.5"
+      ],
+      "title": "Teknologi — Membuka hasil binaan mengikut urutan dan menyimpan komponen yang telah dibuka ke dalam bekas penyimpanan.",
+      "criterion": "Semua komponen dipulangkan mengikut urutan dan tempat yang betul.",
+      "closure": "Murid menyemak semua komponen telah dibuka mengikut urutan dan disimpan dalam bekas yang betul.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-049",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "title": "Manusia — Menyatakan cara manusia membiak.",
+      "criterion": "Nyatakan cara manusia membiak dan kenal gambar bayi.",
+      "closure": "Murid menyatakan manusia membiak dengan melahirkan anak dan mengenal pasti bayi sebagai peringkat awal selepas kelahiran.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    },
+    {
+      "year": 2,
+      "lesson_id": "SCI-Y2-PDP-050",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "title": "Manusia — Menerangkan perubahan yang berlaku pada diri sejak dilahirkan dari aspek saiz, tinggi dan berat.",
+      "criterion": "Huraikan tiga aspek perubahan secara tepat.",
+      "closure": "Murid rumus perubahan saiz, tinggi dan berat sejak lahir berdasarkan ilustrasi atau data; guru menegaskan kadar tumbesaran setiap individu berbeza.",
+      "ready": false,
+      "status": "CLOSURE_PROPOSAL_NOT_RELEASED"
+    }
+  ]
+}
