@@ -49,6 +49,10 @@ install_web_referral(app)
 
 from web.special_activities_web import bp as special_activities_bp
 app.register_blueprint(special_activities_bp)
+
+# Opt-in private review. Release materials stay outside source control.
+from web.transisi_review_web import install as install_transisi_review
+install_transisi_review(app)
 from web.admin_usage_web import bp as admin_usage_bp
 app.register_blueprint(admin_usage_bp)
 from web.admin_users_web import bp as admin_users_bp
