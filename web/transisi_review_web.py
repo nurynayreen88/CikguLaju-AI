@@ -1,10 +1,7 @@
-"""Private, opt-in review menu for the Year 1 transition pack.
-
-Storage is mounted from a private release directory. No Drive IDs, assets,
-credentials, or PDFs are committed with this module. This does not change the
-existing Aktiviti Khas, student quotas, payment, or subscription routes.
-"""
+"""Auth-gated Transisi Tahun 1 private downloads. Shared menus remain unchanged."""
 from functools import lru_cache, wraps
+from io import BytesIO
+import hashlib
 from pathlib import Path
 import json
 import os
@@ -14,6 +11,9 @@ from secrets import token_urlsafe
 from flask import Blueprint, Response, abort, make_response, render_template_string, request, send_file, url_for
 
 FLAG = "CIKGULAJU_TRANSISI_REVIEW_ENABLED"
+LIVE_FLAG = "CIKGULAJU_TRANSISI_VARIASI_ENABLED"
+RELEASE = "variasi-20261207"
+RELEASE_MANIFEST = Path(__file__).resolve().parents[1] / "config" / "transisi_t1_variasi_release.json"
 ROOT_ENV = "CIKGULAJU_TRANSISI_REVIEW_DIR"
 BASE = "/transisi-tahun-1"
 PHASES = ("Fasa Penyesuaian", "Fasa Kesediaan")
@@ -21,7 +21,7 @@ FILE = re.compile(r"pdp/[a-z0-9-]{1,80}/[a-z0-9-]{1,120}\.zip\Z")
 FULL = "Pakej_Modul_Transisi_dengan_RPH_dan_Templat_Guru.zip"
 BANK = "Bank_Templat_Guru_Transisi_Klik_dan_Cetak.pdf"
 NAV_ANCHOR = '<button type="button" class="sidebar-tab" data-web-view="rpt"'
-NAV_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-review" href="/transisi-tahun-1" style="text-decoration:none"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    '
+NAV_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-entry" href="/transisi-tahun-1" style="text-decoration:none"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    '
 
 def _admin_status():
     from web.teacher_profile_routes import _auth
@@ -31,6 +31,13 @@ def _admin_status():
         return err[1]
     return 200 if type(uid) is int and uid in allowed_admin_ids() else 403
 
+def _paid_status():
+    from web.english_rpt_2027_http import _account, _has_paid_access
+    account, err = _account()
+    if err is not None:
+        return err[1]
+    return 200 if _has_paid_access(account) else 403
+
 def _root():
     raw = os.environ.get(ROOT_ENV, "")
     if not raw or not Path(raw).is_absolute():
@@ -39,7 +46,9 @@ def _root():
 
 @lru_cache(maxsize=4)
 def _load(root, mtime, size):
-    data = json.loads((root / "katalog.json").read_text(encoding="utf-8"))
+    return _validate_rows(json.loads((root / "katalog.json").read_text(encoding="utf-8")))
+
+def _validate_rows(data):
     if not isinstance(data, list) or len(data) != 110:
         raise ValueError("Incomplete transition catalogue")
     result = {}
@@ -75,6 +84,36 @@ def _asset(root, relative, expected=None):
         raise FileNotFoundError(relative)
     return f
 
+@lru_cache(maxsize=1)
+def _release_manifest():
+    manifest = json.loads(RELEASE_MANIFEST.read_text(encoding="utf-8"))
+    if manifest.get("release") != RELEASE or set(manifest["files"]) != {FULL,BANK}:
+        raise ValueError("Unexpected release manifest")
+    rows = _validate_rows(manifest["lessons"])
+    records = {x["file"]: x for x in manifest["lessons"]} | manifest["files"]
+    for key,item in records.items():
+        if (not re.fullmatch(r"[0-9a-f]{64}", item["sha256"])
+            or type(item["bytes"]) is not int or not 1000<=item["bytes"]<=35_000_000):
+            raise ValueError("Invalid asset digest")
+    return rows, records
+
+@lru_cache(maxsize=2)
+def _storage(secret):
+    from tools.import_materials_universal import PrivateStorage
+    return PrivateStorage(secret)
+
+def _verified_blob(file):
+    from tools.import_materials_universal import BUCKET
+    _, records = _release_manifest()
+    item = records[file]
+    secret = os.environ.get("SUPABASE_SECRET_KEY") or os.environ.get("SUPABASE_SERVICE_ROLE_KEY","")
+    object_path = f"transisi-2027/{RELEASE}/{item['sha256']}/{Path(file).name}"
+    url = "/storage/v1/object/authenticated/" + BUCKET + "/" + object_path
+    body = _storage(secret).request(url, limit=item["bytes"])
+    if len(body) != item["bytes"] or hashlib.sha256(body).hexdigest() != item["sha256"]:
+        raise ValueError("Transition asset verification failed")
+    return body
+
 PAGE = """<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Transisi Tahun 1 · CikguLaju</title>
 <style nonce="{{nonce}}">
@@ -89,7 +128,7 @@ a,.link{color:#076b5f}button,.cta{background:#087568;color:#fff;font:inherit;fon
 button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef6f3;padding:10px 13px;border-radius:8px}.quiet{font-size:.85rem}
 @media(max-width:650px){.cards{grid-template-columns:1fr}.cta{width:100%;text-align:center}}
 </style>
-<body><header><a href="/">Kembali ke CikguLaju</a><p class="eyebrow">RUANG SEMAKAN ADMIN</p><h1>Transisi Tahun 1</h1>
+<body><header><a href="/">Kembali ke CikguLaju</a><p class="eyebrow">{% if live %}RUANG GURU{% else %}RUANG SEMAKAN ADMIN{% endif %}</p><h1>Transisi Tahun 1</h1>
 <p>Satu muat turun untuk tajuk PdP pilihan, atau simpan satu pakej lengkap.</p></header>
 <main class="cards"><section aria-labelledby="pdp"><h2 id="pdp">Ikut PdP</h2>
 <form method="get" id="pick">
@@ -105,7 +144,7 @@ button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef
 <p>Modul murid, semua RPH, panduan guru dan templat BBM.</p>
 {% if full_ready %}<a class="cta" href="{{url_for('transisi_review.full')}}">Muat Turun Semua (ZIP)</a>{% else %}<p class="msg">Pakej lengkap belum tersedia untuk semakan.</p>{% endif %}
 {% if bank_ready %}<p><a href="{{url_for('transisi_review.bank')}}">Bank templat klik &amp; cetak (PDF)</a></p>{% endif %}
-<p class="quiet">Fail semakan. Belum dibuka kepada guru.</p></section></main>
+{% if not live %}<p class="quiet">Fail semakan. Belum dibuka kepada guru.</p>{% endif %}</section></main>
 <script nonce="{{nonce}}">
 const form=document.getElementById("pick"), phase=document.getElementById("phase"), theme=document.getElementById("theme"), title=document.getElementById("title");
 phase.addEventListener("change",()=>{theme.disabled=true;title.disabled=true;form.requestSubmit();});
@@ -113,15 +152,22 @@ theme.addEventListener("change",()=>{title.disabled=true;form.requestSubmit();})
 title.addEventListener("change",()=>form.requestSubmit());
 </script></body></html>"""
 
-def install(app, check_admin=None):
+def install(app, check_admin=None, check_paid=None):
     """Register the menu against existing verified admin sessions."""
     check = check_admin or _admin_status
+    paid = check_paid or _paid_status
+    def live():
+        return os.environ.get(LIVE_FLAG) == "1"
     bp = Blueprint("transisi_review", __name__)
     def authorised():
+        if live():
+            return paid()
         if os.environ.get(FLAG) != "1":
             return 404
         return check()
     def ready(root, filename, expected=None):
+        if root is None:
+            return filename in _release_manifest()[1]
         try:
             _asset(root, filename, expected)
             return True
@@ -132,6 +178,8 @@ def install(app, check_admin=None):
         if status != 200:
             abort(status)
         try:
+            if live():
+                return None, _release_manifest()[0]
             root = _root()
             return root, _catalog(root)
         except (ValueError, OSError, KeyError, TypeError):
@@ -154,7 +202,7 @@ def install(app, check_admin=None):
         if chosen and selected not in items: abort(400)
         nonce = token_urlsafe(24)
         body = render_template_string(PAGE, nonce=nonce, phases=PHASES, phase=phase, themes=themes,
-            theme=theme, items=items, selected=selected,
+            theme=theme, items=items, selected=selected, live=live(),
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
             full_ready=ready(root,FULL),bank_ready=ready(root,BANK))
         ans=Response(body,mimetype="text/html")
@@ -163,6 +211,13 @@ def install(app, check_admin=None):
             " base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
         return ans
     def serve(root, f, size=None, mime="application/zip"):
+        if root is None:
+            try:
+                body = _verified_blob(f)
+            except (OSError,ValueError,KeyError):
+                abort(503, "Bahan Transisi belum dapat dimuat turun. Sila cuba semula.")
+            return send_file(BytesIO(body), mimetype=mime, as_attachment=True,
+                             download_name=Path(f).name, conditional=False)
         try:
             selected = _asset(root,f,size)
         except OSError:
@@ -185,6 +240,14 @@ def install(app, check_admin=None):
     def bank():
         root, _ = context()
         return serve(root,BANK,mime="application/pdf")
+    @bp.get(BASE+"/status")
+    def release_status():
+        if not live(): abort(404)
+        try:
+            rows,_ = _release_manifest()
+        except (ValueError,OSError,KeyError,TypeError):
+            abort(503)
+        return {"release":RELEASE,"eligible_downloads":len(rows),"access":"verified-paid"}
     app.register_blueprint(bp)
     source = app.view_functions.get("preview")
     if source is None:
@@ -195,7 +258,8 @@ def install(app, check_admin=None):
         if request.method != "GET" or original.status_code != 200 or authorised() != 200:
             return original
         try:
-            _catalog(_root())
+            if live(): _release_manifest()
+            else: _catalog(_root())
         except (ValueError,OSError,KeyError,TypeError):
             return original
         original.direct_passthrough=False
