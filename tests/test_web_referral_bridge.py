@@ -213,5 +213,95 @@ class WebReferralTests(unittest.TestCase):
                                     p_content_type="application/pdf", p_proof="\\x" + proof.hex())
 
 
+class AffiliateSignupTests(unittest.TestCase):
+    def setUp(self):
+        from web_v1_sessions import issue_session_ticket
+        self.app = Flask(__name__)
+        install(self.app)
+        self.secret = "z" * 48
+        self.issue = issue_session_ticket
+
+    def client(self, uid=None):
+        from web_v1_telegram_auth_routes import COOKIE
+        client = self.app.test_client()
+        if uid is not None:
+            client.set_cookie(COOKIE, self.issue(uid, self.secret))
+        return client
+
+    @patch("web.web_referral_routes._rest")
+    @patch("web_v1_telegram_auth_routes._lookup")
+    @patch("web_v1_telegram_auth_routes._config")
+    def test_signed_in_scope_and_minimal_response(self, config, lookup, rest):
+        config.return_value = {"CIKGULAJU_WEB_SESSION_SECRET": self.secret}
+        lookup.side_effect = lambda conf, uid: {"telegram_user_id": uid}
+        def backend(method, path):
+            parsed = urlsplit(path)
+            query = parse_qs(parsed.query)
+            affiliate = int(query["referrer_user_id"][0].split(".")[1])
+            self.assertEqual(method, "GET")
+            if parsed.path == "referral_members":
+                return [{"enabled": affiliate in (101, 202)}]
+            if parsed.path == "referral_signups":
+                self.assertEqual(query["select"], ["referred_user_id,captured_at"])
+                self.assertEqual(query["order"], ["captured_at.desc,referred_user_id.desc"])
+                offset = int(query["offset"][0])
+                self.assertEqual(query["limit"], ["21"])
+                count = 21 if affiliate == 101 else 1
+                return [
+                    {"referred_user_id": affiliate * 1000 + i,
+                     "captured_at": "2026-12-06T18:15:01+00:00", "email": "do-not-return",
+                     "phone": "never-return", "name": "never-return"}
+                    for i in range(offset, min(offset + 21, count))
+                ]
+            self.assertEqual(parsed.path, "referral_point_events")
+            self.assertEqual(query["select"], ["referred_user_id"])
+            self.assertNotIn(str((202 if affiliate == 101 else 101) * 1000), query["referred_user_id"][0])
+            return [{"referred_user_id": 101000}] if affiliate == 101 else []
+        rest.side_effect = backend
+        url = "/api/web/affiliate/signups"
+
+        self.assertEqual(self.client().get(url + "?referrer_user_id=101").status_code, 401)
+        rest.assert_not_called()
+        self.assertEqual(self.client(303).get(url).status_code, 403)
+        self.assertEqual(rest.call_count, 1)
+        self.assertEqual(self.client(101).get(url + "?page=0").status_code, 400)
+
+        alpha = self.client(101)
+        response = alpha.get(url + "?referrer_user_id=202")
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("no-store", response.headers["Cache-Control"])
+        self.assertEqual(response.headers["Vary"], "Cookie")
+        data = response.json
+        self.assertTrue(data["has_next"])
+        self.assertEqual(len(data["items"]), 20)
+        first = data["items"][0]
+        self.assertEqual(set(first), {"code", "registered_on", "eligible_payment"})
+        self.assertRegex(first["code"], "^[0-9A-F]{12}$")
+        self.assertEqual(first["registered_on"], "2026-12-07")
+        self.assertTrue(first["eligible_payment"])
+        self.assertFalse(data["items"][1]["eligible_payment"])
+        self.assertNotRegex(response.get_data(as_text=True), r"do-not-return|never-return|101000")
+
+        page2 = alpha.get(url + "?page=2").json
+        self.assertFalse(page2["has_next"])
+        self.assertEqual(len(page2["items"]), 1)
+        self.assertNotIn(page2["items"][0]["code"], {row["code"] for row in data["items"]})
+        beta = self.client(202).get(url + "?referrer_user_id=101").json
+        self.assertEqual(len(beta["items"]), 1)
+        self.assertFalse(beta["items"][0]["eligible_payment"])
+        self.assertNotIn(beta["items"][0]["code"], {row["code"] for row in data["items"]})
+
+    @patch("web.web_referral_routes._auth_uid", return_value=101)
+    @patch("web.web_referral_routes._rest")
+    def test_empty_and_backend_failure(self, rest, _uid):
+        url = "/api/web/affiliate/signups"
+        rest.side_effect = [[{"enabled": True}], [], RuntimeError("secret diagnostic")]
+        client = self.client()
+        self.assertEqual(client.get(url).json, {"items": [], "page": 1, "has_next": False})
+        failure = client.get(url)
+        self.assertEqual(failure.status_code, 503)
+        self.assertNotIn("secret diagnostic", failure.get_data(as_text=True))
+
+
 if __name__ == "__main__":
     unittest.main()

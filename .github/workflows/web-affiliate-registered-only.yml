@@ -1,4 +1,4 @@
-name: Web affiliate registered-only admin list QA
+name: Web affiliate privacy and list QA
 on:
   pull_request:
     branches: [production/cikgulaju-web-20261105]
@@ -6,6 +6,9 @@ on:
       - 'web_v1_static_preview/index.html'
       - 'web_v1_static_preview/web-referral.js'
       - 'tests/test_web_affiliate_registered_only.cjs'
+      - 'tests/test_affiliate_signups_view.cjs'
+      - 'tests/test_web_referral_bridge.py'
+      - 'web/web_referral_routes.py'
       - '.github/workflows/web-affiliate-registered-only.yml'
 permissions:
   contents: read
@@ -19,3 +22,9 @@ jobs:
           node-version: '22'
       - run: node --check web_v1_static_preview/web-referral.js
       - run: node tests/test_web_affiliate_registered_only.cjs
+      - run: node tests/test_affiliate_signups_view.cjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'Flask>=3,<4'
+      - run: python -m unittest discover -s tests -p test_web_referral_bridge.py
