@@ -95,7 +95,8 @@ def render_pair(number, fields, *, converter_timeout=22):
     row = inventory()[number]
     teacher = parse_teacher_fields(fields)
     target = BytesIO()
-    render(row, target, teacher)
+    house_order = os.getenv("CIKGULAJU_RPH_ORDER_KP2027_PI", "0") == "1"
+    render(row, target, teacher, house_order=house_order)
     word = target.getvalue()
     if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_PI", "1") == "1":
         from web.rph_black_type import normalize_word_master
