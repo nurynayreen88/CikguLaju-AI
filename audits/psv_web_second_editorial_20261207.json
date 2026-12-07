@@ -1,0 +1,1943 @@
+{
+  "audited_input_sha256": "fa12a058846bd7982762b71237bbad1d6e4348ff839a5238884bafd576b0148e",
+  "standards_sha256": "4257e0ff31874ad85bb4150355d6efc15d098510d9f171feae3a1b5f6776550a",
+  "source_pdf_sha256": {
+    "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL": "1ea36eb72a959b209f2befdb91b7d9b5a3ce8c3e2334dd7575eab3ef967a458e",
+    "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW": "a4a2d8c18840c9aca4cb070803a24b97297a13f514c1c2b786b14d63d19b09c5",
+    "1c17_cdd15n729Wl5RoueK9HJQY7idI0q": "955944df4dad021b3116d5a4499a1c4adea133ee6609421661ceaca009d36226",
+    "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM": "78782aa7c9227004041883e19d05fe3371ad5ea52d89fd670fcc1dfa185db4bd",
+    "1asgoqHa5EPOTzhcDz9k5G4WzdGSAg8tY": "d69377a6275363d1181a692bb77753a614d508982bc6ebbfaa011b7b79bb5013",
+    "1-EmxKXK_Fn3tK-wY42ST4TNOIO0CHBHy": "89d58fd42018b825a2a9be84dc37d849d5b894a9d1dde1ff80ea1832abf8a2fb"
+  },
+  "rpt_sha256": {
+    "3": "3af3a220db6ac1453ed967d591dc369af6beac0c94e727cc030796997aeab3ea",
+    "6": "390cf83487244ad7de5fd184e574cd734cbee7d39c8c90e10cf143e8ac8988a7"
+  },
+  "records": {
+    "3/001": {
+      "sha256": "3fa3fa090ea51766b06ec04df14914eb03be41a10b946716ee4d05a5684e2f89",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 12,
+          "printed_page": 6
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 13,
+          "printed_page": 7
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "2.1.1": 34
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Silang pangkah, kedudukan dan jarak garisan; lokomotif, roda dan asap.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/002": {
+      "sha256": "5bf5c538594129d1a334134d07f46bd3ae07462334480cc65928c5b314d8eef3",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 14,
+          "printed_page": 8
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 15,
+          "printed_page": 9
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "3.1.1": 39
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Silang pangkah, kedudukan dan jarak garisan; lokomotif, roda dan asap.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/003": {
+      "sha256": "5a73d8f0808466fb6d707b5867bcf767671884b8438d6c1623a85252604546e1",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 14,
+          "printed_page": 8
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 15,
+          "printed_page": 9
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Silang pangkah, kedudukan dan jarak garisan; lokomotif, roda dan asap.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/004": {
+      "sha256": "191cf045d2d53cabc6707bfcf9e958092a0a2364ae8c55ef02ade492c3e934a1",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 14,
+          "printed_page": 8
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 15,
+          "printed_page": 9
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Silang pangkah, kedudukan dan jarak garisan; lokomotif, roda dan asap.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/005": {
+      "sha256": "c564fa2a8cbb656e20b90507ab0965a765060a561d962752d71e97ebec9df2d3",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 20,
+          "printed_page": 14
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 21,
+          "printed_page": 15
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.2": 31,
+        "2.1.1": 34
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Montaj Poster Perayaan; susun imej, latar warna dan tajuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/006": {
+      "sha256": "033ffc130134c17317684c8986d835bc21186ef3cefc70e1dacffa623401a2a2",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 2,
+          "printed_page": 16
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 3,
+          "printed_page": 17
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "3.1.1": 39
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Montaj Poster Perayaan; susun imej, latar warna dan tajuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/007": {
+      "sha256": "d7f39395dadee7d51b11eb3ed0f4d3dd585569a77c5dafe4db5b6e0d9565dac8",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 2,
+          "printed_page": 16
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 3,
+          "printed_page": 17
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Montaj Poster Perayaan; susun imej, latar warna dan tajuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/008": {
+      "sha256": "bfc3801ce626732404a44f7c4fb7928b723329aa0a223cf059a403a718325443",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 2,
+          "printed_page": 16
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 3,
+          "printed_page": 17
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Montaj Poster Perayaan; susun imej, latar warna dan tajuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/009": {
+      "sha256": "ebe6c523a0d3757dd1a437d4ad40868148a81af4935a054477f8e6f5fa5fa297",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 8,
+          "printed_page": 22
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 9,
+          "printed_page": 23
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.5": 32,
+        "2.1.2": 35
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Capan Selempang Pancar; bendi, batang saderi dan ulangan susunan pancaran.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/010": {
+      "sha256": "bffe002b097a8fc3d6f133b8129033887d8006d0d61e0a9e07e9349cbbb3793e",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 10,
+          "printed_page": 24
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 11,
+          "printed_page": 25
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.2": 35,
+        "3.1.2": 40
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Capan Selempang Pancar; bendi, batang saderi dan ulangan susunan pancaran.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/011": {
+      "sha256": "494e3640de3514fea3e43bb83fc09c5135b0da828f9f24f96f40f2f5074ea348",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 10,
+          "printed_page": 24
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 11,
+          "printed_page": 25
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.2": 40
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Capan Selempang Pancar; bendi, batang saderi dan ulangan susunan pancaran.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/012": {
+      "sha256": "62f73f8be2c365473d05b0f8c7e5c0be48c0afcfb29d258b57f4340cff0c95a3",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 10,
+          "printed_page": 24
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 11,
+          "printed_page": 25
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.2": 40,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Capan Selempang Pancar; bendi, batang saderi dan ulangan susunan pancaran.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/013": {
+      "sha256": "66e3e2a7f4412f2c3f39a81b965578d712c19114f328a69c51853083f44da55d",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 16,
+          "printed_page": 30
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 17,
+          "printed_page": 31
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.7": 32,
+        "2.1.3": 36
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Asemblaj mobail serangga; gantungan, ikatan pada cawan kertas dan imbangan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/014": {
+      "sha256": "788d5e3e9d24f734452ee579b5d01f8c71c917fdf6f43be9dd5ad8c59b54f7ff",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 18,
+          "printed_page": 32
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 19,
+          "printed_page": 33
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.3": 36,
+        "3.1.4": 42
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Asemblaj mobail serangga; gantungan, ikatan pada cawan kertas dan imbangan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/015": {
+      "sha256": "17fd8b410ba425abdf72a402afd96aac7894d10dcca20b4307c2182abba05b09",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 20,
+          "printed_page": 34
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 21,
+          "printed_page": 35
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.4": 42
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Asemblaj mobail serangga; gantungan, ikatan pada cawan kertas dan imbangan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/016": {
+      "sha256": "28a438a096612a66347c8cf74e940a668df0cfeefbf4dc3392f8c265dca381a1",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 20,
+          "printed_page": 34
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 21,
+          "printed_page": 35
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.4": 42,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Asemblaj mobail serangga; gantungan, ikatan pada cawan kertas dan imbangan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/017": {
+      "sha256": "a1b34a81c5859349b8fde9167c02a6ba2167b28110163592e307fde34b5c7b4d",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 26,
+          "printed_page": 40
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 27,
+          "printed_page": 41
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.10": 33,
+        "2.1.4": 37
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Kraf warisan dan jalinan rafia; model kadbod hiasan tumpul, bukan alat berfungsi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/018": {
+      "sha256": "b8badd88dc6715f8147f0819f27cb13c0ce75bf5761988fddd2420f3608c00bf",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 28,
+          "printed_page": 42
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 29,
+          "printed_page": 43
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.5": 43
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Kraf warisan dan jalinan rafia; model kadbod hiasan tumpul, bukan alat berfungsi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/019": {
+      "sha256": "e4f96dd966b27bd2555c6c3fc5fbe87d67a7f93a1fd7e5a5f11a83b16f103823",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 28,
+          "printed_page": 42
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 29,
+          "printed_page": 43
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.5": 43,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Kraf warisan dan jalinan rafia; model kadbod hiasan tumpul, bukan alat berfungsi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/020": {
+      "sha256": "a37cbfee5ca9213b290f1708e55c123110a4cf4a7b974e170080915d9ed8abb1",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 10,
+          "printed_page": 4
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 11,
+          "printed_page": 5
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.3.1": 47,
+        "3.3.2": 47
+      },
+      "focus": "Persediaan",
+      "notes": "BT mengandungi persembahan gabungan; galeri Seni Visual sahaja ialah adaptasi berdasarkan DSKP hlm. 35–36.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/021": {
+      "sha256": "2dfd9471868518a2b139f135978a0f247d91574607290aea9fa69c0a706d2ca2",
+      "book_pages": [
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 10,
+          "printed_page": 4
+        },
+        {
+          "file_id": "1xk9QUhc11oSdTK4HyoL60eihKX0D85kL",
+          "pdf_page": 11,
+          "printed_page": 5
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.3.3": 48,
+        "3.3.4": 48,
+        "3.3.5": 48
+      },
+      "focus": "Pelaksanaan dan apresiasi",
+      "notes": "BT mengandungi persembahan gabungan; galeri Seni Visual sahaja ialah adaptasi berdasarkan DSKP hlm. 35–36.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/022": {
+      "sha256": "f7dbe7915e61c83699f1fcf1e401b82a54c129fe732b6eff00153f404b3c12b3",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 36,
+          "printed_page": 50
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 37,
+          "printed_page": 51
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.3": 31,
+        "2.1.1": 34
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Kolaj belon udara; koyakan dan tampalan bertindih, kontra serta jalinan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/023": {
+      "sha256": "6163be9f060f1d4c819ea635a0ba63307a515b75a3cb5807d239247ac22ae450",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 38,
+          "printed_page": 52
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 39,
+          "printed_page": 53
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "3.1.1": 39
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Kolaj belon udara; koyakan dan tampalan bertindih, kontra serta jalinan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/024": {
+      "sha256": "6a779ba67fb7af04b3b1032c0ffe0e1886cce208a69680efb494bed93f6c45c2",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 38,
+          "printed_page": 52
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 39,
+          "printed_page": 53
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Kolaj belon udara; koyakan dan tampalan bertindih, kontra serta jalinan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/025": {
+      "sha256": "3abf9cd04f2101feae60553213b42b0c2ba811b77298c8101b54510160a8f66b",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 38,
+          "printed_page": 52
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 39,
+          "printed_page": 53
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Kolaj belon udara; koyakan dan tampalan bertindih, kontra serta jalinan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/026": {
+      "sha256": "8da19c91c67f8c0212cd59bc92a2c6a4f4ccb810246e6052ba6db07cf741f382",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 44,
+          "printed_page": 58
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 45,
+          "printed_page": 59
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.4": 31,
+        "2.1.1": 34
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Gurisan Kad Untukmu; lapisan media kering dan kesan batang aiskrim tumpul.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/027": {
+      "sha256": "3bdc13903a1ea052b6c9bdb290c96ef5a2696d7581d343c63da15af69d0029ea",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 46,
+          "printed_page": 60
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 47,
+          "printed_page": 61
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "3.1.1": 39
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Gurisan Kad Untukmu; lapisan media kering dan kesan batang aiskrim tumpul.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/028": {
+      "sha256": "f27f39338cda5e32f9fd55d019a35d45bdad056a70faa0d6f4142732f418aaba",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 46,
+          "printed_page": 60
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 47,
+          "printed_page": 61
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Gurisan Kad Untukmu; lapisan media kering dan kesan batang aiskrim tumpul.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/029": {
+      "sha256": "9d8d6c859603f6947e7427dc97399363ca696528a6c9db49ddbced9e766a61ec",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 46,
+          "printed_page": 60
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 47,
+          "printed_page": 61
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 39,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Gurisan Kad Untukmu; lapisan media kering dan kesan batang aiskrim tumpul.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/030": {
+      "sha256": "53c9b52a9ef309f107449a0347399d57ac615aa7ee6919378ccfda4a9ab10d84",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 3,
+          "printed_page": 66
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 4,
+          "printed_page": 67
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.6": 32,
+        "2.1.2": 35
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Terendak Lampu Bercahaya; jalinan renjisan dan percikan, panel rangka tanpa api.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/031": {
+      "sha256": "d9a91aca3fc94e464122e462d558e0d8eb5465cc860c72dfc110b054c759ee54",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 5,
+          "printed_page": 68
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 6,
+          "printed_page": 69
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.2": 35,
+        "3.1.2": 40
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Terendak Lampu Bercahaya; jalinan renjisan dan percikan, panel rangka tanpa api.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/032": {
+      "sha256": "85f5637d31fc0ce41856762ca4f607c052cc3a5dd3607985dc200882260d7f18",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 5,
+          "printed_page": 68
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 6,
+          "printed_page": 69
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.2": 40
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Terendak Lampu Bercahaya; jalinan renjisan dan percikan, panel rangka tanpa api.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/033": {
+      "sha256": "7cbb1d95a150fb00f224c4fbb851752b61475a631437508e07b717319150823b",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 5,
+          "printed_page": 68
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 6,
+          "printed_page": 69
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.2": 40,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Terendak Lampu Bercahaya; jalinan renjisan dan percikan, panel rangka tanpa api.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/034": {
+      "sha256": "cb1269063bdc4cf5c1f9b4e47a40861cfe847164d2eecaf8df23c2e284de49e5",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 11,
+          "printed_page": 74
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 12,
+          "printed_page": 75
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.8": 32,
+        "2.1.3": 36
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Boneka tali; gulungan tisu, simpulan penggerak dan imbangan pergerakan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/035": {
+      "sha256": "767d71823b609a4778bfd18b34174f93a5357a16100df387cda7a0093273d7e8",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 13,
+          "printed_page": 76
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 14,
+          "printed_page": 77
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.3": 36,
+        "3.1.4": 42
+      },
+      "focus": "Percubaan media dan idea lakaran",
+      "notes": "Boneka tali; gulungan tisu, simpulan penggerak dan imbangan pergerakan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/036": {
+      "sha256": "3dc56c26743275c748801adcb936417aaffd19e7bc4e920c6637e59d70837a82",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 15,
+          "printed_page": 78
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 16,
+          "printed_page": 79
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.4": 42
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Boneka tali; gulungan tisu, simpulan penggerak dan imbangan pergerakan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/037": {
+      "sha256": "e7a3a54777cf084aed933964c0c43b5c911d7c7ad1e01b1944cf62a4c0c9b432",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 15,
+          "printed_page": 78
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 16,
+          "printed_page": 79
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.4": 42,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Boneka tali; gulungan tisu, simpulan penggerak dan imbangan pergerakan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/038": {
+      "sha256": "7329a070f678b4bc7cfa530365beb024f7c9864ab0d51f28743d48b0f4f4dc44",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 23,
+          "printed_page": 86
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 24,
+          "printed_page": 87
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.9": 33,
+        "2.1.4": 37
+      },
+      "focus": "Penerokaan bahasa seni dan teknik",
+      "notes": "Anyaman kelarai atas-bawah, variasi motif dan alas mangkuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/039": {
+      "sha256": "d3c8c22ad292011fc01e2f1e0b17ee4721fcd27abed127dde9887c880fea1cbe",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 25,
+          "printed_page": 88
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 26,
+          "printed_page": 89
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 27,
+          "printed_page": 90
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.5": 43
+      },
+      "focus": "Penghasilan karya seni",
+      "notes": "Anyaman kelarai atas-bawah, variasi motif dan alas mangkuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/040": {
+      "sha256": "fd7ad5f4057cfaf3a14a9d87e71f21b7f93910c9325a34e80bf5229020ae1cc3",
+      "book_pages": [
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 27,
+          "printed_page": 90
+        },
+        {
+          "file_id": "1c17_cdd15n729Wl5RoueK9HJQY7idI0q",
+          "pdf_page": 28,
+          "printed_page": 91
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.5": 43,
+        "4.1.1": 45,
+        "4.1.2": 45
+      },
+      "focus": "Apresiasi, kemasan dan refleksi",
+      "notes": "Anyaman kelarai atas-bawah, variasi motif dan alas mangkuk.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/041": {
+      "sha256": "ab13ea61c5114bbc5cb540379a74666e34ca6d1d99f034ca19554eeece12ae02",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 34,
+          "printed_page": 48
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 35,
+          "printed_page": 49
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.3.1": 47,
+        "3.3.2": 47
+      },
+      "focus": "Persediaan",
+      "notes": "BT mengandungi persembahan boneka gabungan; galeri Seni Visual sahaja ialah adaptasi berdasarkan DSKP hlm. 35–36.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "3/042": {
+      "sha256": "ab1b1967629391a2245c0eef12e3b003eeeb83e3f4c823134bbad1efb74bf5f1",
+      "book_pages": [
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 34,
+          "printed_page": 48
+        },
+        {
+          "file_id": "1_2I5eNaRe-BSxFOIrBiH-uLN4RLAjwJW",
+          "pdf_page": 35,
+          "printed_page": 49
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.3.3": 48,
+        "3.3.4": 48,
+        "3.3.5": 48
+      },
+      "focus": "Pelaksanaan dan apresiasi",
+      "notes": "BT mengandungi persembahan boneka gabungan; galeri Seni Visual sahaja ialah adaptasi berdasarkan DSKP hlm. 35–36.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/001": {
+      "sha256": "3f4888210043cea3a448b810fec5dd244b2f11f926419b6b289f879ac5d7f351",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 16,
+          "printed_page": 8
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 17,
+          "printed_page": 9
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "1.1.2": 31,
+        "1.1.3": 31
+      },
+      "focus": "Kampungku",
+      "notes": "Kampungku: jalinan tampak kaktus, garisan silang pangkah, kontra dan pertindihan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/002": {
+      "sha256": "88c81ed9f5dea6bcd97b5997507d1293a3300974d6b1f8c2ab3275d4e0a5123f",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 18,
+          "printed_page": 10
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 19,
+          "printed_page": 11
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Alat Tulis Saya",
+      "notes": "Lakaran alat tulis dan kajian pelbagai media kering.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/003": {
+      "sha256": "d1e384c4b9ed66baa33b96ae4419e25c99b8b09033350b77201f09481d59435f",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 20,
+          "printed_page": 12
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 21,
+          "printed_page": 13
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Tingkap Damai",
+      "notes": "Tingkap Damai: tetingkap fokus, garisan perspektif dan kedalaman ruang.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/004": {
+      "sha256": "c12bef1bdfa0dbac2b4dc302842ac4fe56efa3c2018125b178754b55274fb327",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 22,
+          "printed_page": 14
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 23,
+          "printed_page": 15
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "1.1.2": 31,
+        "1.1.3": 31
+      },
+      "focus": "Dunia Gemilang",
+      "notes": "Dunia Gemilang: bentuk, kontra dan keseimbangan arca tiga dimensi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/005": {
+      "sha256": "44dfd62c32b5a2c9dfa9d1f278ea8522795d8126e3216018dc9d16a8b6c3829e",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 24,
+          "printed_page": 16
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 25,
+          "printed_page": 17
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Bersatu Teguh Bercerai Roboh",
+      "notes": "Arca stabail melalui tanggam dan susunan tapak.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/006": {
+      "sha256": "70bf98c80e792043f677816dc7d089bd096a3c3632be382fdf5928ddacbb89a6",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 26,
+          "printed_page": 18
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 27,
+          "printed_page": 19
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Kotak Kejutan",
+      "notes": "Kotak Kejutan: hamparan, lipatan dan cantuman kad.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/007": {
+      "sha256": "c071b2d3d2c7aab9f26fb747f18109895b91fc73afae70f142d20997ee31653a",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 28,
+          "printed_page": 20
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 29,
+          "printed_page": 21
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "1.1.2": 31,
+        "1.1.3": 31
+      },
+      "focus": "Realiti Alam",
+      "notes": "Realiti Alam: penegasan warna, kepelbagaian dan ruang.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/008": {
+      "sha256": "d0b9d842257a9819f0854fab7a14d74c861c12ed698c1923ef1e9dc763e8a263",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 30,
+          "printed_page": 22
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 31,
+          "printed_page": 23
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Lihat dan Sentuh",
+      "notes": "Lihat dan Sentuh: jalinan capan, susunan kolaj dan montaj.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/009": {
+      "sha256": "152bde0770b6f4e7230bf9f4d17cd997ada9963a5c17b9ed8c42fb0bc8fc5aa8",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 32,
+          "printed_page": 24
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 33,
+          "printed_page": 25
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Kaktus Khatulistiwa",
+      "notes": "Kaktus Khatulistiwa: komposisi teknik gabungan dan hiasan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/010": {
+      "sha256": "b8c23e00177bb8748950f737658f5d6cc4816d6aa75750ef48c1cea4278c10ce",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 34,
+          "printed_page": 26
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 35,
+          "printed_page": 27
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.3": 34,
+        "3.2.1": 37
+      },
+      "focus": "Perkembangan idea",
+      "notes": "Kotak lebah dan madu: lakaran idea, susun corak, bina kotak, folio dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/011": {
+      "sha256": "785e6057448a56b58f2b76ac73b96b1222ac5c8e81e3af4f43b9aed676a44c50",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 36,
+          "printed_page": 28
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 37,
+          "printed_page": 29
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.1": 37
+      },
+      "focus": "Lakaran alternatif",
+      "notes": "Kotak lebah dan madu: lakaran idea, susun corak, bina kotak, folio dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/012": {
+      "sha256": "433ac40c17075bb92557a6921fe9d980b6c20d14ba593b0490355ee8e6249693",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 38,
+          "printed_page": 30
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 39,
+          "printed_page": 31
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.2": 39
+      },
+      "focus": "Penghasilan karya",
+      "notes": "Kotak lebah dan madu: lakaran idea, susun corak, bina kotak, folio dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/013": {
+      "sha256": "425cdb13049453cce79a6d37253d85ae9abc61ae59090b7026293fdd55a06091",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 40,
+          "printed_page": 32
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 41,
+          "printed_page": 33
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 37,
+        "3.2.3": 39,
+        "4.1.1": 41
+      },
+      "focus": "Gambar karya dan apresiasi",
+      "notes": "Kotak lebah dan madu: lakaran idea, susun corak, bina kotak, folio dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/014": {
+      "sha256": "b37337b3dde85aba02ec17f88d1f306d9c6452f95831c327f3e2bb791a59be95",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 42,
+          "printed_page": 34
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 43,
+          "printed_page": 35
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.3": 34,
+        "3.2.1": 37
+      },
+      "focus": "Perkembangan idea",
+      "notes": "Si Cilik Koi: lakaran tapak/ikan, bina dan cat arca, putaran dan folio. Paksi karton tumpul ialah adaptasi selamat.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/015": {
+      "sha256": "946e43c3b25a1fb5dfbcd76e1d378b67caba75e397ac900531b7e4b7a136b3e6",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 44,
+          "printed_page": 36
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 45,
+          "printed_page": 37
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.1": 37
+      },
+      "focus": "Lakaran alternatif",
+      "notes": "Si Cilik Koi: lakaran tapak/ikan, bina dan cat arca, putaran dan folio. Paksi karton tumpul ialah adaptasi selamat.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/016": {
+      "sha256": "524417eac7cc79de08670fcb51a30d87e1d4a163cec090d99b448d10774afdf3",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 46,
+          "printed_page": 38
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 47,
+          "printed_page": 39
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 48,
+          "printed_page": 40
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 49,
+          "printed_page": 41
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 50,
+          "printed_page": 42
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 51,
+          "printed_page": 43
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.2": 39
+      },
+      "focus": "Penghasilan karya",
+      "notes": "Si Cilik Koi: lakaran tapak/ikan, bina dan cat arca, putaran dan folio. Paksi karton tumpul ialah adaptasi selamat.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/017": {
+      "sha256": "83202981d100c74e30de391580a55a75d9447afecd22e9d257d11b872af70578",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 52,
+          "printed_page": 44
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 53,
+          "printed_page": 45
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 37,
+        "3.2.3": 39,
+        "4.1.1": 41
+      },
+      "focus": "Gambar karya dan apresiasi",
+      "notes": "Si Cilik Koi: lakaran tapak/ikan, bina dan cat arca, putaran dan folio. Paksi karton tumpul ialah adaptasi selamat.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/018": {
+      "sha256": "a61474885db02d56fad4d9ef985e867a3fbdfc80c8a1f4e08579a11b467811ff",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 58,
+          "printed_page": 50
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 59,
+          "printed_page": 51
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "1.1.2": 31,
+        "1.1.3": 31
+      },
+      "focus": "Susunan Kreatif",
+      "notes": "Susunan Kreatif: rupa, jalinan dan pola sisik ikan pada kulit buku nota.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/019": {
+      "sha256": "45528b16deabc2dbb2a93f64b232823459c99c1e154624196a76cfdfe2dac6af",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 60,
+          "printed_page": 52
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 61,
+          "printed_page": 53
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Gerak Beritma",
+      "notes": "Gerak Beritma: saiz dan rupa berulang, laluan beralun dan susunan berpancar.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/020": {
+      "sha256": "a1c293c7107fd892cdc7a7e65b4429bd42b0a76491bf8d6ed7fe4178879124b2",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 62,
+          "printed_page": 54
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 63,
+          "printed_page": 55
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Dompet Lemon Kesayanganku",
+      "notes": "Dompet Lemon Kesayanganku: susunan motif, resis, kad busa dan velkro.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/021": {
+      "sha256": "f97d4d173a91f8d8b4d39cac978e362b74471f178a6a7a81c3daa6cb0eee756f",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 64,
+          "printed_page": 56
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 65,
+          "printed_page": 57
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "1.1.2": 31,
+        "1.1.3": 31
+      },
+      "focus": "Variasi Rekaan",
+      "notes": "Celupan Kreatif: corak tidak terancang, ikatan, perbandingan sampel dan sarung botol.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/022": {
+      "sha256": "8f6557a398da5c074da332139a158e31a65ba30aa1fb8485efbdf0c8ef79b404",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 66,
+          "printed_page": 58
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 67,
+          "printed_page": 59
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Ikatan Seni",
+      "notes": "Celupan Kreatif: corak tidak terancang, ikatan, perbandingan sampel dan sarung botol.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/023": {
+      "sha256": "680bddee4a8997559e71653182c014e38e65dbf8922908144a0411c774b978f5",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 68,
+          "printed_page": 60
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 69,
+          "printed_page": 61
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Sarung Botol Idamanku",
+      "notes": "Celupan Kreatif: corak tidak terancang, ikatan, perbandingan sampel dan sarung botol.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/024": {
+      "sha256": "15ca57ebe5998134802e00165b8a81915ba79ff3319faa4dd8305318a21205c3",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 12,
+          "printed_page": 4
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 13,
+          "printed_page": 5
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "5.1.1": 43
+      },
+      "focus": "Perancangan pameran pertengahan tahun",
+      "notes": "Projek Penggal Satu: jawatankuasa, kapsyen dan pameran serta pengemasan. Penempatan jadual ialah adaptasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/025": {
+      "sha256": "1b5074a325e078fc65d81ae322d787f3cb53cf93994fa5ce6b671fcb4ee52380",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 12,
+          "printed_page": 4
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 13,
+          "printed_page": 5
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "5.1.2": 44,
+        "5.1.3": 44,
+        "5.1.4": 44
+      },
+      "focus": "Pameran mini pertengahan tahun",
+      "notes": "Projek Penggal Satu: jawatankuasa, kapsyen dan pameran serta pengemasan. Penempatan jadual ialah adaptasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/026": {
+      "sha256": "a400641345d456736081796f8ab36a72e300627e5c5e7a9123a1ccad9ba417db",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 12,
+          "printed_page": 4
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 13,
+          "printed_page": 5
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "5.1.5": 44
+      },
+      "focus": "Refleksi dan pengurusan selepas pameran pertengahan tahun",
+      "notes": "Projek Penggal Satu: jawatankuasa, kapsyen dan pameran serta pengemasan. Penempatan jadual ialah adaptasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/027": {
+      "sha256": "c08d9040dd859691e47e25fb188ced202feb348f6eb5e0b33e045958cf5ce45c",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 70,
+          "printed_page": 62
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 71,
+          "printed_page": 63
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "1.1.1": 31,
+        "1.1.2": 31,
+        "1.1.3": 31
+      },
+      "focus": "Aksesori Hiasan Diri",
+      "notes": "Seni Kraf Warisan: rupa motif, imbangan dan fungsi loket serta pending.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/028": {
+      "sha256": "a91e66190d4ef6bfcbca8264d00add45796227aa5c212add0eda9f138bd48557",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 72,
+          "printed_page": 64
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 73,
+          "printed_page": 65
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Cucuk Sanggul Sang Puteri",
+      "notes": "Cucuk Sanggul Sang Puteri: jalinan kelopak, susunan motif dan cekak.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/029": {
+      "sha256": "2a312ea94a3cb7dd9273e1c2643380456dccbc9a4c247e82329cf830df154770",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 74,
+          "printed_page": 66
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 75,
+          "printed_page": 67
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.1": 34,
+        "2.1.2": 34,
+        "2.1.3": 34
+      },
+      "focus": "Tanjak Seri Kencana",
+      "notes": "Tanjak Seri Kencana: origami, lipatan dan jalur pengikat.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/030": {
+      "sha256": "39bd52ad8b96bed633dc5ae75538999e52bd7deb226c3ec72c3a6cb3ab552f69",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 76,
+          "printed_page": 68
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 77,
+          "printed_page": 69
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.3": 34,
+        "3.2.1": 37
+      },
+      "focus": "Perkembangan idea",
+      "notes": "Wau Bulan Sirih Pinang: motif daun sirih, kajian warna, bahan felt, rambu, gambar akhir dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/031": {
+      "sha256": "8566ff665b57a00173572e3922c8e2383d6db8b786c5a0054572ea645ad78a88",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 78,
+          "printed_page": 70
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 79,
+          "printed_page": 71
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.1": 37
+      },
+      "focus": "Lakaran reka bentuk",
+      "notes": "Wau Bulan Sirih Pinang: motif daun sirih, kajian warna, bahan felt, rambu, gambar akhir dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/032": {
+      "sha256": "2857153f4ef399e0c95fa0d63ad83ed9b29bc5e2466d73d4f0da6bb091d76fd1",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 80,
+          "printed_page": 72
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 81,
+          "printed_page": 73
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.2": 39
+      },
+      "focus": "Penghasilan karya",
+      "notes": "Wau Bulan Sirih Pinang: motif daun sirih, kajian warna, bahan felt, rambu, gambar akhir dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/033": {
+      "sha256": "473df87c65af5f2a8d04a0a3449e2c0c130e13a650487d18625677bfabc7c4bf",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 81,
+          "printed_page": 73
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 82,
+          "printed_page": 74
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.2": 39
+      },
+      "focus": "Kemasan karya",
+      "notes": "Wau Bulan Sirih Pinang: motif daun sirih, kajian warna, bahan felt, rambu, gambar akhir dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/034": {
+      "sha256": "9f7857a7b927e88626dae3ebdedfc93d0b5a27f38e96eb9daba02a64e654fec2",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 82,
+          "printed_page": 74
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 83,
+          "printed_page": 75
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 37,
+        "3.2.3": 39,
+        "4.1.1": 41
+      },
+      "focus": "Dokumentasi dan apresiasi",
+      "notes": "Wau Bulan Sirih Pinang: motif daun sirih, kajian warna, bahan felt, rambu, gambar akhir dan apresiasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/035": {
+      "sha256": "171e8d6a3dd6bea0ccfcbdd3e02b453caab3376241cbc85da7b783b01a440898",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 84,
+          "printed_page": 76
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 85,
+          "printed_page": 77
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "2.1.3": 34,
+        "3.2.1": 37
+      },
+      "focus": "Perkembangan idea",
+      "notes": "Beg Batik Rekaanku: sumber motif bunga raya, susunan, resis, cantuman, velkro, folio dan ulasan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/036": {
+      "sha256": "f6423be5304f95d6ee267e6d45c67ac1280ea8035e30900ec65bca58843960bb",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 86,
+          "printed_page": 78
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 87,
+          "printed_page": 79
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.1": 37
+      },
+      "focus": "Lakaran reka bentuk",
+      "notes": "Beg Batik Rekaanku: sumber motif bunga raya, susunan, resis, cantuman, velkro, folio dan ulasan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/037": {
+      "sha256": "7391747185b79ceb91a06b3894092d8b40939881b24aee38267ff389069dd0aa",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 88,
+          "printed_page": 80
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 89,
+          "printed_page": 81
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 90,
+          "printed_page": 82
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 91,
+          "printed_page": 83
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.2": 39
+      },
+      "focus": "Penghasilan karya",
+      "notes": "Beg Batik Rekaanku: sumber motif bunga raya, susunan, resis, cantuman, velkro, folio dan ulasan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/038": {
+      "sha256": "3214ddd899a60bf9f1405edb219c4569d5a73393a0ec86f92b9b495d609643cf",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 92,
+          "printed_page": 84
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 93,
+          "printed_page": 85
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.2.2": 39
+      },
+      "focus": "Kemasan produk",
+      "notes": "Beg Batik Rekaanku: sumber motif bunga raya, susunan, resis, cantuman, velkro, folio dan ulasan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/039": {
+      "sha256": "2ff9fce6baf44dad0bc6051916b1c5618b3802708ba59e564030f98e014be082",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 94,
+          "printed_page": 86
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 95,
+          "printed_page": 87
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "3.1.1": 37,
+        "3.2.3": 39,
+        "4.1.1": 41
+      },
+      "focus": "Dokumentasi dan apresiasi",
+      "notes": "Beg Batik Rekaanku: sumber motif bunga raya, susunan, resis, cantuman, velkro, folio dan ulasan.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/040": {
+      "sha256": "a5a5b4aba5b79865e567728d4d0306cf1077f6e3ec36fa1e885b05389079dd9c",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 54,
+          "printed_page": 46
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 55,
+          "printed_page": 47
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 56,
+          "printed_page": 48
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 57,
+          "printed_page": 49
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "5.1.1": 43
+      },
+      "focus": "Perancangan pameran akhir tahun",
+      "notes": "Panduan projek ms 46–49; ms 88–89 buku foto seni sahaja. Penempatan jadual ialah adaptasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/041": {
+      "sha256": "5687d93329ce9f861d8ecc23b6b6bdfb88d0373d29345968275c64893aa86b77",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 54,
+          "printed_page": 46
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 55,
+          "printed_page": 47
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 56,
+          "printed_page": 48
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 57,
+          "printed_page": 49
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "5.1.2": 44,
+        "5.1.3": 44,
+        "5.1.4": 44
+      },
+      "focus": "Pameran mini akhir tahun",
+      "notes": "Panduan projek ms 46–49; ms 88–89 buku foto seni sahaja. Penempatan jadual ialah adaptasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    },
+    "6/042": {
+      "sha256": "d79cd503617063e53c11bf3e45756ecf9c9d4461f515c70713358f01daea5e61",
+      "book_pages": [
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 54,
+          "printed_page": 46
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 55,
+          "printed_page": 47
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 56,
+          "printed_page": 48
+        },
+        {
+          "file_id": "1G70EpjkbixctcAt4ZlR-bcMk-NNIW-QM",
+          "pdf_page": 57,
+          "printed_page": 49
+        }
+      ],
+      "dskp_sp_pdf_pages": {
+        "5.1.5": 44
+      },
+      "focus": "Refleksi dan pengurusan selepas pameran akhir tahun",
+      "notes": "Panduan projek ms 46–49; ms 88–89 buku foto seni sahaja. Penempatan jadual ialah adaptasi.",
+      "review": "WEB_EDITORIAL_VISUAL_AND_DSKP"
+    }
+  }
+}

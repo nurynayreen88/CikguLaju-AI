@@ -1,4 +1,4 @@
-"""Web PSV release and held cohort; exercise actual Flask and document routes."""
+"""Web PSV release through authenticated Flask and document routes."""
 import io
 import os
 from pathlib import Path
@@ -33,7 +33,7 @@ class TestPSVRelease(unittest.TestCase):
         self.query=dict(year="4",subject="PSV",unit="Senja Nan Indah",lesson="v-4-003",
                         teacher_class="4 Bestari",teacher_date="2027-01-18",teacher_start="10:00",
                         teacher_end="11:00",teacher_students="28")
-        switch=patch.dict(os.environ,{psv.FLAG:"1"})
+        switch=patch.dict(os.environ,{psv.FLAG:"1", psv.SECOND_FLAG:"1"})
         switch.start()
         self.addCleanup(switch.stop)
 
@@ -54,6 +54,9 @@ class TestPSVRelease(unittest.TestCase):
                     self.assertIsNone(r,(y,n))
             row=rows[0]
             self.assertIsNone(api.verified_preview(y,"PSV","Unit palsu",row["token"]))
+        with patch.dict(os.environ,{psv.SECOND_FLAG:"0"}):
+            self.assertIsNone(api.verified_preview(3,"PSV","Tut Tut Kereta Api","v-3-001"))
+            self.assertIsNotNone(api.verified_preview(4,"PSV","Senja Nan Indah","v-4-003"))
         with patch.dict(os.environ,{psv.FLAG:"0"}):
             self.assertIsNone(api.verified_preview(4,"PSV","Senja Nan Indah","v-4-003"))
 
@@ -92,8 +95,17 @@ class TestPSVRelease(unittest.TestCase):
                 for term in ("Senja Nan Indah","3.1.1","4 Bestari","18/01/2027","Isnin",
                              "25 murid mencapai kriteria","Refleksi","basah atas basah","8–9"):
                     self.assertIn(term,content)
-            self.assertEqual(self.client.get("/api/web/rph/word",
-                query_string={**self.query,"year":"3","unit":"Tut Tut Kereta Api","lesson":"v-3-001"}).status_code,503)
+            for y,n,expected in ((3,20,"projek persembahan gabungan"),
+                                 (6,16,"paksi licin prasiap")):
+                row=api.source_records(y,"PSV")[n-1]
+                res=self.client.get("/api/web/rph/word",query_string={
+                    **self.query,"year":str(y),"unit":row["unit"],"lesson":row["token"]})
+                self.assertEqual(res.status_code,200)
+                d=Document(io.BytesIO(res.data))
+                self.assertIn(expected," ".join(c.text for t in d.tables for row in t.rows for c in row.cells))
+            with patch.dict(os.environ,{psv.SECOND_FLAG:"0"}):
+                self.assertEqual(self.client.get("/api/web/rph/word",
+                    query_string={**self.query,"year":"3","unit":"Tut Tut Kereta Api","lesson":"v-3-001"}).status_code,503)
 
 if __name__=="__main__":
     unittest.main()
