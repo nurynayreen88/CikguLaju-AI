@@ -15,7 +15,7 @@ from web import bm_y3_ordinary_review_pilot_20261207 as bm3
 class PKJR(unittest.TestCase):
     def test_catalogue_coverage_and_strict_scope(self):
         native=[{"value":"Kekeluargaan","label":"Kekeluargaan"}]
-        for year in (2,3,4):
+        for year in (2,3,4,5):
             themes=bank.append_theme(year,native)
             self.assertEqual(themes[:-1],native)
             self.assertEqual(themes[-1]["value"],bank.THEME)
@@ -35,8 +35,8 @@ class PKJR(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     bank.resolve(year,"Unit bukan PKJR",row["value"])
             self.assertEqual(bank.choices(year,"bm-pdp","Tidak wujud",""),[])
-        self.assertEqual(bank.append_theme(5,native),native)
-        self.assertEqual(bank.choices(5,"bm-units","",""),[])
+        self.assertEqual(bank.append_theme(6,native),native)
+        self.assertEqual(bank.choices(6,"bm-units","",""),[])
         with patch.dict(os.environ,{bank.FLAG:"0"}):
             self.assertEqual(bank.append_theme(2,native),native)
             with self.assertRaises(ValueError):
@@ -62,7 +62,7 @@ class PKJR(unittest.TestCase):
             office=shutil.which("libreoffice") or shutil.which("soffice")
             subprocess.run([office,"-env:UserInstallation="+(root/"profile").as_uri(),"--headless","--convert-to","pdf","--outdir",str(root),*[str(p) for p in root.glob("*.docx")]],check=True,capture_output=True,timeout=120)
             pdfs=list(root.glob("*.pdf"))
-            self.assertEqual(len(pdfs),18)
+            self.assertEqual(len(pdfs),24)
             for p in pdfs:
                 with fitz.open(p) as d:
                     self.assertEqual(len(d),1)
@@ -79,7 +79,7 @@ class PKJRDownloads(unittest.TestCase):
         app=Flask(__name__)
         app.register_blueprint(routes.create_blueprint())
         client=app.test_client()
-        for y in (2,3,4):
+        for y in (2,3,4,5):
             row=bank.ROWS[(y,1)]
             q={"subject":"BM","year":y,"unit":row["unit"],"lesson":f"bmpkjr-{y}-01"}
             with patch.object(routes,"_account",side_effect=lambda:(None,(jsonify({"code":"LOGIN_REQUIRED"}),401))):
