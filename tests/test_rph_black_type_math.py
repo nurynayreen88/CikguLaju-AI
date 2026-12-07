@@ -1,6 +1,11 @@
 from io import BytesIO
 import os
 import unittest
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+import fitz
 from unittest.mock import patch
 from docx import Document
 from docx.oxml import OxmlElement
@@ -46,3 +51,29 @@ class BmTahun2Type(unittest.TestCase):
         self.assertEqual([v.get(qn("w:fill")) for v in revised.element.xpath(".//w:shd")],
                          [v.get(qn("w:fill")) for v in baseline.element.xpath(".//w:shd")])
         self.assertEqual(set(revised.element.xpath(".//w:r[w:t[normalize-space(.)!='']]/w:rPr/w:color/@w:val")),{"000000"})
+
+    def test_bm2_ordinary_word_master_as_pdf(self):
+        from web import bm_y2_ordinary_release_20261206 as bm
+        available=sorted(bm.APPROVED)
+        teacher={"class":"2 Bestari","date":"2027-01-18","time":"07:30 - 08:30","students":"28"}
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            with patch.dict(os.environ,{"CIKGULAJU_RPH_BLACK_TYPE_BM2":"1",house.FLAG:"1"}):
+                files=[]
+                for n in (available[0],available[len(available)//2],available[-1]):
+                    f=p/f"RPH_{n}.docx"
+                    f.write_bytes(bm.word(n,teacher))
+                    files.append(str(f))
+            subprocess.run([shutil.which("soffice"),"-env:UserInstallation="+(p/"profile").as_uri(),
+                            "--headless","--convert-to","pdf","--outdir",tmp,*files],
+                            timeout=80,check=True,capture_output=True)
+            for word in files:
+                with fitz.open(Path(word).with_suffix(".pdf")) as doc:
+                    self.assertEqual(len(doc),1)
+                    page=doc[0]
+                    self.assertAlmostEqual(page.rect.width,595.3,delta=2)
+                    self.assertAlmostEqual(page.rect.height,841.9,delta=2)
+                    self.assertIn("2 Bestari",page.get_text())
+                    colors={s["color"] for b in page.get_text("dict")["blocks"] for l in b.get("lines",[])
+                            for s in l["spans"] if s["text"].strip()}
+                    self.assertEqual(colors,{0})
