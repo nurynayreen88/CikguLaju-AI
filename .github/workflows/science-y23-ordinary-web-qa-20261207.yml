@@ -1,0 +1,26 @@
+name: Sains SK Tahun 2–3 ordinary Web staging QA
+on:
+  push:
+    branches: [qa/science-y23-native-placement-20261207]
+    paths:
+      - 'web/science_y23_ordinary_*.py'
+      - 'web/unified_rph_web.py'
+      - 'tools/run_web_v1_preview.py'
+      - 'tests/test_science_y23_ordinary_*.py'
+      - '.github/workflows/science-y23-ordinary-web-qa-20261207.yml'
+permissions:
+  contents: read
+jobs:
+  protected-catalogue-and-documents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-web-premium.txt 'Flask>=3,<4' requests pypdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_science_y23_ordinary_*.py' -v

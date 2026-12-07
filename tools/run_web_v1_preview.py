@@ -177,8 +177,8 @@ def options():
             signer = lesson_signer(config)
             component = request.args.get("component", "")
             for item in items:
-                if str(item.get("value", "")).startswith("bmpkjr-"):
-                    continue  # PKJR BAM activity numbers are not ordinary BM PdP numbers.
+                if str(item.get("value", "")).startswith(("bmpkjr-", "sci-ordinary-y")):
+                    continue  # No official sequence number for these supplemental PdP.
                 number = lesson_number(item, year, subject)
                 if number is not None:
                     item["completion_token"] = signer.dumps([uid, year, subject, component, number])
@@ -490,6 +490,8 @@ def options():
                                         (token, list_native_lessons(year, subject, token))
                                         for token in tokens
                                     ])
+                                    from web.science_y23_ordinary_web import options as science_options
+                                    choices = science_options(year, subject, source_units, choices)
                         except (NativeRPHUnavailable, ValueError):
                             return jsonify({
                                 "error": "Telegram native PdP sequence unavailable",
