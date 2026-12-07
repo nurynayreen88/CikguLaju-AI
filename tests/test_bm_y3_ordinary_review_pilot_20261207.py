@@ -1,0 +1,58 @@
+import io, os, unittest
+from unittest.mock import patch
+from docx import Document
+from web import bm_y3_ordinary_review_pilot_20261207 as y3
+from web import bm_y2_ordinary_release_20261206 as y2
+
+class Native:
+    def list_bm_themes(self,year):
+        return [{"value":"Tema 1: Kekeluargaan","label":"Tema 1: Kekeluargaan"}]
+    def list_bm_units(self,year,theme):
+        return [{"value":"Unit 1: Keluarga Cergas","label":"Unit 1: Keluarga Cergas"}]
+    def list_bm_topics(self,year,theme,unit):
+        return [{"value":"Suria Pagi","label":"Suria Pagi"}]
+
+class TestPilot(unittest.TestCase):
+    def test_off_means_unchanged(self):
+        with patch.dict(os.environ,{y3.FLAG:"0"}):
+            self.assertFalse(y3.enabled())
+            self.assertEqual(y3.add_themes(Native(),3),Native().list_bm_themes(3))
+            self.assertIsNone(y3.new_pdps(Native(),3,"Tema 1: Kekeluargaan","Unit 1: Keluarga Cergas","Suria Pagi"))
+            with self.assertRaises(ValueError):y3.word(1,{})
+            with self.assertRaises(ValueError):y3.resolve(3,"Unit 1: Keluarga Cergas","bm3rph-001",Native())
+
+    def test_year_separation(self):
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            s=Native()
+            self.assertEqual(y3.add_themes(s,2),s.list_bm_themes(2))
+            self.assertIsNone(y3.new_pdps(s,2,"Tema 1: Kekeluargaan","Unit 1: Keluarga Cergas","Suria Pagi"))
+            with self.assertRaises(ValueError):y2.resolve(3,"Unit 1: Keluarga Cergas","bm3rph-001",s)
+            with self.assertRaises(ValueError):y3.resolve(2,"Unit 1: Keluarga Cergas","bm3rph-001",s)
+
+    def test_native_choice_preserved_and_premium_differentiated(self):
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            src=Native();t="Tema 1: Kekeluargaan";u="Unit 1: Keluarga Cergas"
+            self.assertEqual(y3.topics(src,3,t,u)[0],src.list_bm_topics(3,t,u)[0])
+            self.assertIsNone(y3.new_pdps(src,3,t,u,"Suria Pagi"))
+            self.assertEqual(y3.new_pdps(src,3,t,u,y3.TOPIC_PREFIX+"Suria Pagi")[0]["value"],"bm3rph-001")
+            self.assertEqual(y3.resolve(3,u,"bm3rph-001",src),1)
+
+    def test_all_28_pkjr_and_other_unapproved_ids_denied(self):
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            self.assertEqual(len(y3.HELD),28)
+            for n in set(range(1,166))-set(y3.APPROVED):
+                with self.assertRaises(ValueError):
+                    y3.word(n,{})
+                with self.assertRaises(ValueError):
+                    y3.resolve(3,"Unit 1: Keluarga Cergas",f"bm3rph-{n:03}",Native())
+
+    def test_words_keep_teacher_data_and_footer(self):
+        with patch.dict(os.environ,{y3.FLAG:"1"}):
+            for n,r in y3.APPROVED.items():
+                d=Document(io.BytesIO(y3.word(n,{"class":"3 Bijak","date":"11/01/2027","students":"27","time":"08:00 - 09:00","reflection":"20 murid mencapai kriteria."})))
+                content="\n".join(c.text for table in d.tables for row in table.rows for c in row.cells)
+                for value in (r["title"], "3 Bijak","11/01/2027","08:00 - 09:00","20 murid mencapai kriteria.",r["sp"]):
+                    self.assertIn(value,content)
+                self.assertIn("Bukan untuk edaran".upper(),d.sections[0].footer.paragraphs[0].text)
+
+if __name__=="__main__":unittest.main()

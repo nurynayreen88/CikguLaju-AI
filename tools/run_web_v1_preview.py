@@ -364,6 +364,8 @@ def options():
                         if subject != "BM" or component not in (None, ""):
                             return jsonify({"error": "invalid BM selection"}), 400
                         from web import bm_y2_ordinary_release_20261206 as bm_release
+                        if year == 3:
+                            from web import bm_y3_ordinary_review_pilot_20261207 as bm_release
                         theme, unit, topic = (request.args.get(key, "") for key in ("theme", "unit", "topic"))
                         if kind == "bm-themes":
                             return jsonify(bm_release.add_themes(source, year))
@@ -915,3 +917,4 @@ def preview_security_headers(response):
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5055, debug=False)
+
