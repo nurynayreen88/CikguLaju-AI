@@ -9,6 +9,16 @@ FLAG = "CIKGULAJU_SCIENCE_Y4_TEXTBOOK_REF_STAGING"
 MANIFEST = Path(__file__).resolve().parents[1] / "staging/sains/y4_textbook_reference_review_20261207.json"
 
 
+def _checked_pages(row):
+    numbers = set()
+    for part in row["pages"].split(","):
+        endpoints = [int(n) for n in part.split("–")]
+        numbers.update(range(endpoints[0], endpoints[-1]+1))
+    tags = row.get("tagged_printed_pages", [])
+    return (row.get("page_review") == "CODE_PRINTED_IN_RANGE" and bool(tags)
+            and all(type(n) is int and n in numbers for n in tags))
+
+
 @lru_cache(maxsize=1)
 def _bank():
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -18,7 +28,7 @@ def _bank():
             or data["variant"] != "ordinary" or len(rows) != 79 or len(bank) != 79
             or set(bank) != {f"SCI-Y4-PDP-{n:03d}" for n in range(1,80)}
             or any(not re.fullmatch(r"u[a-f0-9]{24}", row["unit_token"]) or
-                   not re.fullmatch(r"\d{1,3}(?:–\d{1,3})?(?:,\d{1,3}(?:–\d{1,3})?)*",row["pages"])
+                   not re.fullmatch(r"\d{1,3}(?:–\d{1,3})?(?:,\d{1,3}(?:–\d{1,3})?)*",row["pages"]) or not _checked_pages(row)
                    for row in rows)):
         raise ValueError("Unverified Year 4 reference draft")
     return bank
