@@ -2,6 +2,7 @@
 import base64
 from io import BytesIO
 from pathlib import Path
+import os
 import unittest
 from unittest.mock import patch
 from xml.etree import ElementTree
@@ -97,7 +98,8 @@ class WebLogoAndTables(unittest.TestCase):
 
     @patch("web.unified_rph_web._has_paid_access",return_value=True)
     @patch("web.unified_rph_web._account",return_value=({"telegram_user_id":123},None))
-    def test_real_english_lessons_y2_to_y6_have_exact_three_word_tables(self,*_):
+    @patch.dict(os.environ,{"CIKGULAJU_ENGLISH_Y5_REVIEWED_WEB_ENABLED":"0"})
+    def test_legacy_english_y2_to_y6_preserves_exact_three_word_tables(self,*_):
         tested=0
         for year in range(2,7):
             records=source_records(year,"ENGLISH")
