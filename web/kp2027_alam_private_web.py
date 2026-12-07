@@ -24,6 +24,7 @@ from web.kp2027_math_canary_web import (
 
 SOURCE_SHA = 'b1ae8dcab0894bacc894d7fb310ff5ece27a1077e84846a64a86a61235d3a8ef'
 FEATURE_FLAG = 'CIKGULAJU_KP2027_ALAM_CANARY_ENABLED'
+ORDER_FLAG = 'CIKGULAJU_RPH_ORDER_KP2027_ALAM_SK'
 CATALOG = json.loads(Path(__file__).with_name('kp2027_alam_v10_catalog.json').read_text(encoding='utf-8'))
 if (CATALOG.get('subject') != 'ALAM' or CATALOG.get('source_archive_sha256') != SOURCE_SHA
         or CATALOG.get('lesson_count') != 64 or len(CATALOG.get('items',{})) != 64):
@@ -229,6 +230,8 @@ def create_blueprint():
             return denied('Baki janaan tidak dapat disahkan.',503,'TRIAL_UNVERIFIED')
         if not paid and account['free_remaining']==0:
             return denied('10 janaan percuma telah habis. Aktifkan langganan.',403,'FREE_TRIAL_EXHAUSTED')
+        house_order=os.getenv(ORDER_FLAG)=='1'
+        source_fmt='word' if house_order else fmt
         try:
             # Session 001–093 follows RPT only when *all* 64 original documents
             # and the private 29-document archive are approved and verified.
@@ -243,18 +246,27 @@ def create_blueprint():
             if rpt_ready:
                 mapping=valid_rpt_lesson(lesson,fmt)
                 if lesson in RPT93_MAP and mapping['mapping_reason']!='existing_source':
-                    document=fetch_supplement(config,lesson,fmt)
+                    document=fetch_supplement(config,lesson,source_fmt)
                 else:
-                    document=fetch_private_document(config,mapping['source_rph'],fmt)
+                    document=fetch_private_document(config,mapping['source_rph'],source_fmt)
             else:
                 valid_selection(lesson,fmt)
-                document=fetch_private_document(config,lesson,fmt)
+                if house_order and lesson not in source_lessons:
+                    raise PilotUnavailable('Approved Word/PDF pair missing')
+                document=fetch_private_document(config,lesson,source_fmt)
         except (PilotUnavailable,SupplementUnavailable,ValueError):
             return denied('RPH masih dalam semakan atau belum tersedia.',503,'ALAM_UNAVAILABLE')
         try:
-            document=personalize_approved_rph(document,fmt,{key:payload[key] for key in EXTRA_FIELDS if key in payload})
+            fields={key:payload[key] for key in EXTRA_FIELDS if key in payload}
+            if house_order:
+                from web.kp2027_alam_house_order import render
+                document=render(document,fmt,fields)
+            else:
+                document=personalize_approved_rph(document,fmt,fields)
         except TeacherFieldError as exc:
             return denied(str(exc),400,'INVALID_TEACHER_FIELDS')
+        except (RuntimeError,ValueError,OSError,TypeError):
+            return denied('RPH belum berjaya disediakan. Kuota tidak ditolak.',503,'ALAM_RENDER_UNAVAILABLE')
         remaining=None
         if not paid:
             try:charged=authorize_rendered_document(account,account['telegram_user_id'],document,
@@ -325,3 +337,4 @@ def create_blueprint():
         return resp
 
     return bp
+
