@@ -1,4 +1,5 @@
-"""Single-table Word master for the seven source-checked ordinary Science RPH."""
+"""Three-section Word master for the seven source-checked ordinary Science RPH."""
+from copy import deepcopy
 from io import BytesIO
 import re
 from docx import Document
@@ -68,6 +69,22 @@ def render_word(record, fields, profile):
     for i,(key,label) in enumerate(zip(FIELDS,LABELS),2):
         put(t.cell(i,0),label,bold=True,fill=palette.label)
         put(t.cell(i,1).merge(t.cell(i,2)),fields[key] if key!="reflection" else fields[key] or "\n\n",activity=key=="activities")
+    # Title remains separate, then the three established body boxes.
+    original=t._tbl
+    activities_start=2+FIELDS.index("induction")
+    followup_start=2+FIELDS.index("remedial_enrichment")
+    for group,(start,end) in enumerate(((0,1),(1,activities_start),
+            (activities_start,followup_start),(followup_start,len(t.rows)))):
+        if group:
+            p=doc.add_paragraph()
+            p.paragraph_format.space_before=p.paragraph_format.space_after=Pt(0)
+            p.paragraph_format.line_spacing=Pt(5)
+            original.addprevious(p._p)
+        box=deepcopy(original)
+        for index,row in enumerate(list(box.findall(qn("w:tr")))):
+            if not start<=index<end: box.remove(row)
+        original.addprevious(box)
+    original.getparent().remove(original)
     from web.rph_black_type import apply as apply_house_type
     apply_house_type(doc)
     out=BytesIO();doc.save(out);return out.getvalue()
