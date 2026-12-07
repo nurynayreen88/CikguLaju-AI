@@ -6,6 +6,7 @@ standards, references, quota, Telegram source records or KP2027.
 from io import BytesIO
 import os
 import re
+from zipfile import BadZipFile
 
 from web.english_y5_reviewed_web_20261207 import render_word
 
@@ -45,9 +46,17 @@ def _pairs(rows):
     return result
 
 def _parse(native, year):
-    from docx import Document
-    from docx.oxml.ns import qn
-    d=Document(BytesIO(native))
+    try:
+        from docx import Document
+        from docx.opc.exceptions import PackageNotFoundError
+        from docx.oxml.ns import qn
+        from lxml.etree import XMLSyntaxError
+    except ImportError as exc:
+        raise ValueError("Native Word layout parser unavailable") from exc
+    try:
+        d=Document(BytesIO(native))
+    except (BadZipFile, PackageNotFoundError, XMLSyntaxError) as exc:
+        raise ValueError("Unsupported native Word package") from exc
     ignored=(qn("w:tbl"),qn("w:sectPr"),qn("w:p"))
     if len(d.tables)!=3 or any(x.tag not in ignored for x in d.element.body):
         raise ValueError("Unknown native RPH table structure")

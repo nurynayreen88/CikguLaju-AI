@@ -80,6 +80,13 @@ class EnglishY2NativeRelayout(unittest.TestCase):
             self.assertTrue(relayout.applicable({"subject":"ENGLISH","year":year,
                 "source":"existing-standalone-rph","selection":f"e-{year}-001"}))
 
+    def test_unrecognised_word_keeps_original_format(self):
+        with patch.object(api,"_account",return_value=({"free_remaining":0,"telegram_user_id":42},None)),patch.object(api,"_has_paid_access",return_value=True),patch.object(native,"request_native_rph",side_effect=lambda _plan,fmt:BytesIO(("original-"+fmt).encode())):
+            for fmt in ("word","pdf"):
+                r=self.client.get("/api/web/rph/"+fmt,query_string=self.q)
+                self.assertEqual(r.status_code,200)
+                self.assertEqual(r.data,("original-"+fmt).encode())
+
     def test_failed_access_does_not_call_native(self):
         with patch.object(api,"_account",side_effect=lambda:(None,(jsonify({"code":"LOGIN_REQUIRED"}),401))),patch.object(native,"request_native_rph") as call:
             self.assertEqual(self.client.get("/api/web/rph/word",query_string=self.q).status_code,401)
