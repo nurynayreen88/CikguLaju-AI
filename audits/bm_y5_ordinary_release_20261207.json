@@ -28,20 +28,6 @@
   ],
   "pending": [
     36,
-    114,
-    115,
-    117,
-    118,
-    119,
-    120,
-    122,
-    123,
-    124,
-    125,
-    127,
-    128,
-    129,
-    130,
     132,
     133,
     135,
@@ -4780,6 +4766,678 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Kenal beza reaksi dan arahan daripada dua contoh.",
       "enr": "Tulis dua ayat perintah yang berbeza tujuan dalam situasi sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 114,
+      "pdp": 114,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 19: Ceriakan Buana Kita",
+      "title": "Pembersih Udara Semula Jadi",
+      "page": "144",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+      "sp": "1.1.1 — Mendengar, mengecam sebutan, dan menyebut semula ujaran yang terdapat dalam situasi formal",
+      "objective": "mengecam tiga sebutan kata kunci dan menyebut semula dua ujaran daripada taklimat guru tentang tanaman dengan sebutan yang jelas",
+      "act_titles": [
+        "Dengar taklimat taman",
+        "Padan bunyi dengan gambar",
+        "Sebut semula ujaran"
+      ],
+      "acts": [
+        [
+          "Tunjuk gambar tiga tanaman yang disebut dalam buku.",
+          "Murid ramal konteks taklimat di taman."
+        ],
+        [
+          "Guru bacakan taklimat ringkas secara formal berdasarkan bahan buku.",
+          "Murid kesan kata kunci tanpa membaca skrip."
+        ],
+        [
+          "Pasangan memadankan gambar dengan nama yang didengar dan berlatih menyebutnya.",
+          "Murid mengekalkan maksud apabila menyebut semula ujaran."
+        ],
+        [
+          "Murid sebut tiga kata kunci dan dua ujaran daripada taklimat.",
+          "Guru semak ketepatan sebutan dan isi yang didengar."
+        ],
+        [
+          "Murid pilih satu kata yang memerlukan latihan tambahan.",
+          "Guru ulang sebutan dan simpulkan ciri ujaran formal."
+        ]
+      ],
+      "materials": "Gambar tanaman dan skrip ringkas guru",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 144",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Baca ujaran secara bersegmen dan beri dua pilihan gambar.",
+      "enr": "Sebut semula arahan taklimat baharu tanpa mengubah maksud.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 115,
+      "pdp": 115,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 19: Ceriakan Buana Kita",
+      "title": "Terarium atau Pasu?",
+      "page": "145",
+      "skill": "Membaca",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan multimedia.",
+      "sp": "2.2.1 — Membaca dan memahami maklumat berdasarkan bahan multimedia untuk membuat pertimbangan dan keputusan",
+      "objective": "membandingkan terarium dan pasu menggunakan tiga butiran bacaan, kemudian memilih satu pilihan dengan dua alasan",
+      "act_titles": [
+        "Kenal kriteria memilih tanaman",
+        "Bandingkan bukti dua teks",
+        "Buat keputusan"
+      ],
+      "acts": [
+        [
+          "Guru kemukakan situasi kelas dengan ruang tanaman terhad.",
+          "Murid nyatakan apa yang perlu diketahui sebelum memilih."
+        ],
+        [
+          "Guru modelkan cara menemukan satu butiran tentang ruang atau penyiraman daripada bacaan.",
+          "Murid tandakan petunjuk dalam kedua-dua petikan."
+        ],
+        [
+          "Pasangan catat tiga perbandingan daripada teks Afifi dan Sofea dalam jadual.",
+          "Murid padankan setiap fakta dengan pilihan tempat."
+        ],
+        [
+          "Murid memilih terarium atau pasu dan memberi dua alasan berdasarkan teks.",
+          "Guru semak pertimbangan menepati kekangan situasi."
+        ],
+        [
+          "Guru tukar kekangan daripada ruang kepada masa penjagaan.",
+          "Murid nilai sama ada keputusan mereka berubah."
+        ]
+      ],
+      "materials": "Dua petikan buku, kad situasi dan jadual banding beza",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 145",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan satu butiran yang boleh dipadankan dahulu.",
+      "enr": "Pertahankan pilihan berbeza bagi halaman yang luas.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 117,
+      "pdp": 117,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 19: Ceriakan Buana Kita",
+      "title": "Wajah Ceria Taman Tasik Titiwangsa",
+      "page": "148",
+      "skill": "Seni Bahasa",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 — Bercerita dan mengujarkan dialog yang mengandungi peribahasa dan bahasa yang santun",
+      "objective": "melakonkan dialog empat giliran dengan dua peribahasa yang sesuai dan menerangkan maksud salah satunya",
+      "act_titles": [
+        "Tafsir peribahasa melalui situasi",
+        "Bina dialog lawatan",
+        "Persembahan empat giliran"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar keluarga bersiar-siar di Taman Tasik Titiwangsa.",
+          "Murid ceritakan satu pengalaman seumpamanya."
+        ],
+        [
+          "Guru modelkan kaitan peribahasa dengan perbuatan watak, bukan makna setiap kata secara berasingan.",
+          "Murid padankan dua peribahasa dengan situasi yang tepat."
+        ],
+        [
+          "Pasangan pilih situasi lawatan dan mereka dialog empat giliran.",
+          "Murid semak peribahasa digunakan dengan bahasa yang santun."
+        ],
+        [
+          "Murid lakon dialog dan jelaskan maksud satu peribahasa selepas persembahan.",
+          "Guru catat kesesuaian penggunaan untuk pengukuhan."
+        ],
+        [
+          "Murid menyebut satu keadaan lain yang sesuai untuk ungkapan sama.",
+          "Guru rangkum cara menggunakan peribahasa dalam ujaran."
+        ]
+      ],
+      "materials": "Ilustrasi taman dan kad peribahasa",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 148",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kerjasama dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri padanan bergambar dan pemula dialog.",
+      "enr": "Alihkan peribahasa kepada dialog tentang suasana taman yang berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 118,
+      "pdp": 118,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 19: Ceriakan Buana Kita",
+      "title": "Badak Sumbu Sumatera Terakhir",
+      "page": "149",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "mengenal pasti tiga ayat aktif dalam petikan dan membina tiga ayat aktif lengkap tentang penjagaan hidupan liar",
+      "act_titles": [
+        "Kenal pelaku dalam petikan",
+        "Susun pelaku, tindakan dan objek",
+        "Bina ayat untuk papan maklumat"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk kisah Iman dan ilustrasi habitat.",
+          "Murid nyatakan satu peranan orang yang menjaga hidupan liar."
+        ],
+        [
+          "Guru modelkan ayat aktif dengan memberi keutamaan kepada pelaku.",
+          "Murid tanda pelaku, kata kerja aktif dan objek dalam contoh."
+        ],
+        [
+          "Pasangan padankan kad pelaku dengan tindakan penjagaan, kemudian semak susunannya.",
+          "Murid mengenal pasti tiga ayat aktif daripada petikan."
+        ],
+        [
+          "Murid tulis tiga ayat aktif bagi papan maklumat pusat konservasi.",
+          "Guru semak pelaku, kata kerja dan objek yang sesuai."
+        ],
+        [
+          "Murid jelaskan perubahan makna apabila pelaku diganti.",
+          "Guru rumus sebab susunan ayat membantu pembaca mengenal tindakan."
+        ]
+      ],
+      "materials": "Petikan Iman dan kad pelaku serta tindakan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 149",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan rangka subjek–kata kerja–objek bagi dua ayat awal.",
+      "enr": "Baiki satu ayat aktif yang kabur tanpa menukar tindakan asal.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 119,
+      "pdp": 119,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 19: Ceriakan Buana Kita",
+      "title": "Hotel Hijau",
+      "page": "150",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "menulis tiga ayat pasif yang mengekalkan maksud ayat aktif dan mengenal pasti unsur yang dipentingkan dalam setiap ayat",
+      "act_titles": [
+        "Bezakan fokus dua ayat",
+        "Ubah notis kemudahan kepada ayat pasif",
+        "Padankan tiga ayat dengan gambar"
+      ],
+      "acts": [
+        [
+          "Rujuk dialog hotel hijau dalam buku.",
+          "Murid senaraikan satu kemudahan yang disebut."
+        ],
+        [
+          "Guru bandingkan ayat yang memfokuskan pihak hotel dengan ayat yang memfokuskan kemudahan.",
+          "Murid kenal unsur di hadapan ayat."
+        ],
+        [
+          "Pasangan mengubah ayat makluman tentang amalan hotel menggunakan kad pelaku dan perkara yang dikenai tindakan.",
+          "Murid semak maksud asal tidak berubah."
+        ],
+        [
+          "Murid bina tiga ayat pasif daripada gambar dan ayat asas.",
+          "Guru semak susunan, kata kerja pasif dan padanan maksud."
+        ],
+        [
+          "Murid bacakan satu ayat yang sesuai untuk papan makluman tetamu.",
+          "Guru rumus bila tumpuan kepada kemudahan membantu pembaca."
+        ]
+      ],
+      "materials": "Dialog buku, gambar kemudahan dan jalur ayat",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 150",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan objek asal dan sediakan kata kerja pasif pilihan.",
+      "enr": "Sediakan sepasang ayat aktif dan pasif untuk risalah hotel.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 120,
+      "pdp": 120,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 20: Selamatkan Alam Kita",
+      "title": "Pasar Lestari",
+      "page": "151",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+      "sp": "1.1.2 — Mendengar, memahami dan memberikan respons terhadap maklumat yang diujarkan dalam situasi formal",
+      "objective": "memberi tiga respons lisan yang sesuai terhadap maklumat dan soalan dalam taklimat formal kebersihan pasar",
+      "act_titles": [
+        "Dengar taklimat pasar",
+        "Padankan masalah dan respons",
+        "Respons sebagai peserta taklimat"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar pasar basah daripada buku.",
+          "Murid nyatakan satu isu kebersihan yang mungkin dibincangkan."
+        ],
+        [
+          "Guru bacakan taklimat ringkas dan tiga soalan susulan.",
+          "Murid catat kata kunci tanpa melihat skrip."
+        ],
+        [
+          "Pasangan memainkan watak peniaga dan pendengar taklimat untuk membanding dua respons terhadap satu isu.",
+          "Murid pilih respons yang menepati isi didengar."
+        ],
+        [
+          "Murid jawab tiga soalan secara lisan dengan bentuk ujaran yang sesuai untuk taklimat.",
+          "Guru semak kaitan respons dengan isi dan kesantunan."
+        ],
+        [
+          "Murid sebut satu penanda respons yang sesuai.",
+          "Guru rangkum cara menjawab tanpa menyimpang daripada maklumat."
+        ]
+      ],
+      "materials": "Ilustrasi pasar, skrip taklimat dan kad peranan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 151",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Bacakan semula satu maklumat bagi setiap soalan.",
+      "enr": "Kemukakan satu soalan penjelasan yang sesuai kepada pemberi taklimat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 122,
+      "pdp": 122,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 20: Selamatkan Alam Kita",
+      "title": "Buang Sampah Dapat Wang",
+      "page": "154",
+      "skill": "Menulis",
+      "sk": "3.1 Asas menulis.",
+      "sp": "3.1.1 — Menulis ayat dalam perenggan secara mekanis dalam bentuk tulisan berangkai",
+      "objective": "menyalin satu perenggan tiga ayat tentang kitar semula dalam tulisan berangkai dengan sekurang-kurangnya lima sambungan huruf yang jelas",
+      "act_titles": [
+        "Tunjuk sambungan huruf sasaran",
+        "Latihan frasa berangkai",
+        "Salin satu perenggan"
+      ],
+      "acts": [
+        [
+          "Rujuk halaman Buang Sampah Dapat Wang.",
+          "Murid nyatakan topik perenggan yang akan ditulis."
+        ],
+        [
+          "Guru tunjuk sambungan dalam dua frasa tentang kitar semula.",
+          "Murid perhatikan titik mula, sambungan dan jarak antara perkataan."
+        ],
+        [
+          "Pasangan menyalin dua frasa pendek di atas garis panduan dan menyemak kebolehbacaan.",
+          "Murid cuba membaiki satu sambungan yang belum kemas."
+        ],
+        [
+          "Murid salin satu perenggan tiga ayat dalam tulisan berangkai.",
+          "Guru semak lima sambungan, jarak dan tanda baca."
+        ],
+        [
+          "Murid gariskan satu bahagian tulisan yang bertambah kemas.",
+          "Guru berikan maklum balas tentang bentuk huruf."
+        ]
+      ],
+      "materials": "Perenggan bertema kitar semula, garis panduan dan model tulisan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 154",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Surih dua sambungan sebelum menyalin frasa.",
+      "enr": "Salin satu ayat tambahan dengan rupa tulisan yang tekal.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 123,
+      "pdp": 123,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 20: Selamatkan Alam Kita",
+      "title": "Budi Sungai",
+      "page": "155",
+      "skill": "Seni Bahasa",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.2.1 — Melafazkan dan melagukan syair dengan irama yang sesuai serta menyatakan idea keseluruhan syair",
+      "objective": "melagukan dua rangkap syair dengan irama yang sesuai dan menyatakan satu idea keseluruhan tentang kepentingan sungai",
+      "act_titles": [
+        "Kenal mesej daripada rangkap",
+        "Latih irama dan jeda",
+        "Lagu syair dan mesej utama"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Budi Sungai dan gambar dalam buku.",
+          "Murid ramalkan hubungan sungai dengan masyarakat."
+        ],
+        [
+          "Guru perdengarkan irama syair dengan satu bahagian pendek.",
+          "Murid tandakan jeda dan pengulangan bunyi."
+        ],
+        [
+          "Kumpulan kecil melagukan rangkap secara giliran kemudian menukar makna setiap rangkap kepada satu frasa mudah.",
+          "Murid gabungkan frasa menjadi idea keseluruhan."
+        ],
+        [
+          "Murid melagukan dua rangkap dan menjelaskan mesej utamanya dengan satu petunjuk daripada syair.",
+          "Guru catat irama dan kefahaman untuk bimbingan."
+        ],
+        [
+          "Murid sebut satu cara menghargai sungai yang berkaitan dengan tema syair.",
+          "Guru simpulkan mesej yang dibawa."
+        ]
+      ],
+      "materials": "Syair buku, semakan rentak guru dan kad idea",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 155",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan bacaan gema sebelum rangkap kedua.",
+      "enr": "Pilih dua rangkap lain dan bezakan fokus setiap rangkap.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 124,
+      "pdp": 124,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 20: Selamatkan Alam Kita",
+      "title": "E-Sisa Mudah Alih",
+      "page": "156",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "membina dua ayat aktif dan dua ayat pasif yang membawa maksud sepadan tentang pengurusan e-sisa",
+      "act_titles": [
+        "Kenal peranan pelaku dan objek",
+        "Pusingkan fokus notis e-sisa",
+        "Empat ayat untuk kempen"
+      ],
+      "acts": [
+        [
+          "Guru tunjuk gambar e-sisa daripada halaman buku tanpa mengendalikan bateri rosak.",
+          "Murid nyatakan satu jenis barang yang disebut dalam situasi."
+        ],
+        [
+          "Guru modelkan cara menukar fokus daripada orang yang bertindak kepada barang yang dikumpulkan.",
+          "Murid kesan perubahan bentuk kata kerja."
+        ],
+        [
+          "Pasangan menyusun jalur ayat promosi pusat pengumpulan sebagai dua versi ayat.",
+          "Murid menyemak pelaku dan maksud tidak bertukar."
+        ],
+        [
+          "Murid hasilkan dua pasangan ayat aktif dan pasif untuk kempen.",
+          "Guru semak maksud sepadan dan susunan unsur ayat."
+        ],
+        [
+          "Murid baca satu pasangan ayat kepada rakan dan nyatakan unsur fokusnya.",
+          "Guru rumus fungsi bentuk aktif dan pasif."
+        ]
+      ],
+      "materials": "Gambar buku, jalur ayat, kad pelaku dan objek",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 156",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan satu pasangan ayat siap sebagai model.",
+      "enr": "Pilih versi paling sesuai untuk notis awam dan beri satu sebab.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 125,
+      "pdp": 125,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 21: Teknologi Hijau",
+      "title": "Pilihan Terbaik",
+      "page": "157",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+      "sp": "1.1.3 — Mendengar, mentafsir dan memberikan respons terhadap soalan secara kritis dan kreatif",
+      "objective": "menjawab tiga soalan tentang pilihan kenderaan dengan alasan yang menunjukkan tafsiran terhadap maklumat didengar",
+      "act_titles": [
+        "Dengar penerangan di pameran",
+        "Susun sebab mengikut keperluan",
+        "Pertahankan pilihan"
+      ],
+      "acts": [
+        [
+          "Guru paparkan situasi pameran kenderaan daripada buku.",
+          "Murid pilih satu keperluan keluarga yang perlu dipertimbangkan."
+        ],
+        [
+          "Guru bacakan penerangan ringkas tentang pilihan kenderaan tanpa menunjukkan skrip.",
+          "Murid catat butiran manfaat dan kekangan."
+        ],
+        [
+          "Pasangan padankan keperluan rekaan dengan maklumat daripada penerangan.",
+          "Murid menilai sama ada alasan rakan disokong oleh maklumat."
+        ],
+        [
+          "Murid jawab tiga soalan tentang pilihan kenderaan dan berikan alasan berdasarkan tafsiran.",
+          "Guru semak kesesuaian alasan dan kefahaman terhadap soalan."
+        ],
+        [
+          "Murid sebut satu keadaan yang boleh mengubah pilihan mereka.",
+          "Guru rumus sebab keputusan boleh berbeza."
+        ]
+      ],
+      "materials": "Kad senario keluarga dan skrip pameran",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 157",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Ulang penerangan dan beri jadual keperluan–bukti.",
+      "enr": "Cadangkan soalan lanjut sebelum membuat pilihan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 127,
+      "pdp": 127,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 21: Teknologi Hijau",
+      "title": "Lampu Jalan Diod Pancaran Cahaya",
+      "page": "160",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.1 — Membina dan menulis ayat untuk menyatakan pendapat daripada sesuatu bahan multimedia",
+      "objective": "melengkapkan peta pemikiran dengan tiga butiran dan menulis dua ayat pendapat tentang lampu jalan LED berserta alasan",
+      "act_titles": [
+        "Cari maklumat penting",
+        "Peta manfaat dan bukti",
+        "Tulis dua pendapat"
+      ],
+      "acts": [
+        [
+          "Guru paparkan tajuk laporan lampu jalan LED dan satu imej jalan.",
+          "Murid nyatakan kegunaan lampu jalan kepada penduduk."
+        ],
+        [
+          "Guru modelkan beza butiran yang tertulis pada paparan dengan pendapat yang dibentuk daripadanya.",
+          "Murid gariskan bukti bagi satu pendapat."
+        ],
+        [
+          "Pasangan lengkapkan dahan peta bagi tenaga, penyenggaraan dan pengguna jalan.",
+          "Murid tentukan butiran yang menyokong idea masing-masing."
+        ],
+        [
+          "Murid catat tiga butiran dan tulis dua ayat pendapat beralasan.",
+          "Guru semak hubungan setiap alasan dengan bahan multimedia."
+        ],
+        [
+          "Murid kongsi satu ayat yang menunjukkan pendapat dengan jelas.",
+          "Guru rumus langkah daripada peta kepada ayat."
+        ]
+      ],
+      "materials": "Paparan laporan dalam buku dan peta pemikiran kosong",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 160",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan dahan pertama dengan satu bukti contoh.",
+      "enr": "Tulis cadangan lokasi pemasangan berserta justifikasi berasaskan laporan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 128,
+      "pdp": 128,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 21: Teknologi Hijau",
+      "title": "Tenaga Alternatif",
+      "page": "161",
+      "skill": "Seni Bahasa",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.2.2 — Mendeklamasikan sajak dengan nada yang sesuai dan menyatakan maksud sajak",
+      "objective": "mendeklamasikan dua rangkap sajak dengan nada yang sesuai dan menerangkan maksud satu rangkap dengan kata sendiri",
+      "act_titles": [
+        "Kenal gambaran sumber tenaga",
+        "Latih jeda dan nada sajak",
+        "Deklamasi serta tafsiran"
+      ],
+      "acts": [
+        [
+          "Guru tunjuk gambar air dan angin yang berkaitan dengan sajak.",
+          "Murid ramal mesej penyajak."
+        ],
+        [
+          "Guru contohkan deklamasi pendek dengan perbezaan penekanan.",
+          "Murid tandakan perkataan yang menggambarkan gerakan atau perasaan."
+        ],
+        [
+          "Pasangan latihan dua rangkap dan padankan gambaran sajak dengan maksudnya.",
+          "Murid memberi satu maklum balas tentang jeda atau nada."
+        ],
+        [
+          "Murid deklamasi dua rangkap dan terangkan maksud satu rangkap.",
+          "Guru catat kesesuaian nada dan tafsiran untuk pengukuhan."
+        ],
+        [
+          "Murid banding satu baris yang dibaca dengan dua nada berbeza.",
+          "Guru rumus kesan nada terhadap mesej."
+        ]
+      ],
+      "materials": "Sajak buku, gambar sumber tenaga dan kad nada",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 161",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan bacaan gema bagi satu rangkap sebelum persembahan.",
+      "enr": "Huraikan hubungan antara dua gambaran alam daripada sajak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 129,
+      "pdp": 129,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 21: Teknologi Hijau",
+      "title": "Tiba-tiba Cerah",
+      "page": "162",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.4 — Memahami dan membina ayat susunan biasa dan susunan songsang mengikut konteks",
+      "objective": "menukar empat ayat susunan biasa kepada susunan songsang, atau sebaliknya, dengan mengekalkan maksud",
+      "act_titles": [
+        "Kenal kedudukan unsur utama",
+        "Alih unsur pada jalur ayat",
+        "Empat pertukaran susunan"
+      ],
+      "acts": [
+        [
+          "Rujuk dialog tentang lampu automatik tanpa membuat pemasangan sebenar.",
+          "Murid sebut satu sebab ayat penerangan perlu jelas."
+        ],
+        [
+          "Guru bandingkan dua ayat yang membawa maksud sama tetapi berlainan susunan.",
+          "Murid tandakan subjek dan predikat pada jalur ayat."
+        ],
+        [
+          "Pasangan alihkan unsur ayat menggunakan jalur dan baca semula hasilnya.",
+          "Murid semak unsur penegasan dan maksud ayat."
+        ],
+        [
+          "Murid menukar empat ayat antara susunan biasa dan songsang.",
+          "Guru semak binaan dan kesetaraan makna."
+        ],
+        [
+          "Murid sebut satu maklumat yang lebih menonjol selepas diletakkan di hadapan.",
+          "Guru rumus fungsi pendepanan unsur ayat."
+        ]
+      ],
+      "materials": "Dialog buku dan jalur ayat dua warna",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 162",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan unsur yang boleh dikedepankan pada dua contoh.",
+      "enr": "Tulis sepasang ayat baharu tentang penjimatan elektrik.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 130,
+      "pdp": 130,
+      "theme": "Kelestarian Alam",
+      "unit": "Unit 21: Teknologi Hijau",
+      "title": "Tiada Lagi Tisu",
+      "page": "163",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "membina dua pasangan ayat aktif dan pasif dengan makna yang sama dalam konteks mengurangkan pembaziran tisu",
+      "act_titles": [
+        "Kenal pelaku dan hasil tindakan",
+        "Padan ayat aktif dengan ayat pasif",
+        "Tulis dua pasangan ayat"
+      ],
+      "acts": [
+        [
+          "Rujuk teks Tiada Lagi Tisu dan minta murid kenal tindakan yang diceritakan.",
+          "Murid sebut satu perubahan amalan dalam bahan."
+        ],
+        [
+          "Guru tunjuk cara mengenal pasti yang melakukan tindakan dan yang dikenai tindakan.",
+          "Murid padankan ayat contoh berdasarkan makna."
+        ],
+        [
+          "Pasangan menguji empat pasangan kad dan menjelaskan sebab ayat yang tidak sepadan perlu dibaiki.",
+          "Murid menyusun semula satu ayat yang lemah."
+        ],
+        [
+          "Murid bina dua pasangan ayat aktif dan pasif daripada dua situasi yang diberi.",
+          "Guru semak subjek, kata kerja dan maksud yang kekal."
+        ],
+        [
+          "Murid baca satu pasangan sebagai latihan membetulkan ayat rakan.",
+          "Guru rangkum langkah pertukaran."
+        ]
+      ],
+      "materials": "Petikan buku, kad situasi dan jalur ayat",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 163",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Global",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pilihan kata kerja aktif dan pasif untuk dua contoh.",
+      "enr": "Pilih satu bentuk untuk notis kelas dan berikan sebab.",
       "reviewed_source": true
     }
   ]
