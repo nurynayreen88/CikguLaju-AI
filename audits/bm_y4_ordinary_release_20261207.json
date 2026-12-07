@@ -25,20 +25,7 @@
     157,
     162
   ],
-  "pending": [
-    37,
-    41,
-    47,
-    67,
-    68,
-    76,
-    95,
-    96,
-    117,
-    118,
-    129,
-    135
-  ],
+  "pending": [],
   "evidence": {
     "BT": "https://fliphtml5.com/sypgh/vxvu",
     "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-BM-TAHUN-4-SK_LATEST.pdf",
@@ -1535,6 +1522,54 @@
     },
     {
       "year": 4,
+      "n": 37,
+      "pdp": 37,
+      "title": "Kebersihan Lima Bintang",
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 6: Pilih Gaya Hidup Sihat",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.2 (i), (ii) Memahami dan menggunakan kata kerja aktif dan pasif dalam konteks.",
+      "skill": "Tatabahasa",
+      "page": "41",
+      "objective": "membina lima ayat untuk satu cerita kebersihan, termasuk sekurang-kurangnya dua kata kerja aktif dan dua kata kerja pasif",
+      "act_titles": [
+        "Kesan tindakan dalam gambar",
+        "Tulis urutan kebersihan",
+        "Semak kata kerja dan kesinambungan"
+      ],
+      "acts": [
+        [
+          "Teliti gambar keadaan tempat makan dalam buku.",
+          "Murid sebut satu perubahan yang mereka nampak."
+        ],
+        [
+          "Guru bandingkan ayat yang menonjolkan pelaku dengan ayat yang menonjolkan objek.",
+          "Murid mengecam mengutip, disusun dan ditutup mengikut fungsinya."
+        ],
+        [
+          "Pasangan susun tiga kad tindakan supaya menjadi jalan cerita.",
+          "Murid gunakan kata kerja aktif dan pasif semasa mengembangkan ayat."
+        ],
+        [
+          "Murid tulis lima ayat sebagai satu cerita ringkas.",
+          "Guru semak urutan dan penggunaan sekurang-kurangnya dua kata kerja setiap ragam."
+        ],
+        [
+          "Murid baca satu ayat pasif dan terangkan perkara yang dikedepankan.",
+          "Guru rumus perbezaan ragam aktif dan pasif."
+        ]
+      ],
+      "materials": "Kad tindakan dan ilustrasi buku",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 41; pengayaan 5.1.2",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Padankan pelaku dengan objek sebelum membina ayat.",
+      "enr": "Tukar satu ayat aktif kepada pasif tanpa mengubah maksud.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
       "n": 38,
       "pdp": 38,
       "theme": "Keselamatan",
@@ -1627,6 +1662,54 @@
       "pak": "Semakan berpandu, kerja berpasangan dan pembuktian individu",
       "rem": "Pecahkan petikan kepada segmen pendek dan tandakan kata petunjuk.",
       "enr": "Cari bukti tambahan atau bandingkan dua maklumat dalam petikan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 41,
+      "pdp": 41,
+      "title": "Dengar Arahan",
+      "theme": "Keselamatan",
+      "unit": "Unit 7: Waspada Selalu",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan Jawi.",
+      "sp": "4.4.1 Mengenal, mengecam dan menyebut huruf tunggal Jawi dalam simpulan bahasa serta mempersembahkannya.",
+      "skill": "Seni Bahasa",
+      "page": "48",
+      "objective": "mengecam dan menyebut sekurang-kurangnya empat daripada lima huruf Jawi sasaran serta menulis empat huruf mengikut model",
+      "act_titles": [
+        "Kenal simpulan bahasa",
+        "Model huruf tunggal",
+        "Pengecaman dan tulisan individu"
+      ],
+      "acts": [
+        [
+          "Bincangkan maksud ambil berat dalam situasi menjaga rakan.",
+          "Murid sebut satu contoh amalan."
+        ],
+        [
+          "Guru tunjuk bentuk huruf dan urutan lakar daripada model rasmi halaman buku.",
+          "Murid bezakan alif, ba, mim, ta dan ra sebelum meniru."
+        ],
+        [
+          "Pasangan saling menunjukkan huruf pada kad yang disemak guru.",
+          "Murid sebut nama huruf dan ikut arah goresan daripada model."
+        ],
+        [
+          "Murid kenal lima huruf dan salin empat huruf tunggal secara individu.",
+          "Guru semak sekurang-kurangnya empat pengecaman dan empat bentuk."
+        ],
+        [
+          "Murid paparkan satu huruf dan sebut namanya.",
+          "Guru beri pembetulan berdasarkan model buku teks."
+        ]
+      ],
+      "materials": "Model Jawi buku teks, kad huruf semakan guru dan kertas bergaris",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 48; model Jawi daripada halaman asal",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri acuan surih bagi dua huruf yang mudah keliru.",
+      "enr": "Pilih dan kenal satu lagi huruf dalam simpulan bahasa pada halaman.",
       "reviewed_source": true
     },
     {
@@ -1867,6 +1950,54 @@
       "pak": "Semakan berpandu, kerja berpasangan dan pembuktian individu",
       "rem": "Modelkan satu contoh dan beri rangka atau kata kunci untuk cubaan awal.",
       "enr": "Semak dan tambah baik hasil sebelum menulis dalam konteks baharu.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 47,
+      "pdp": 47,
+      "title": "Gurindam Leka Bermain",
+      "theme": "Keselamatan",
+      "unit": "Unit 8: Hargai Diri",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan Jawi.",
+      "sp": "4.4.2 Mempersembahkan seni tulisan Jawi melalui simpulan bahasa.",
+      "skill": "Seni Bahasa",
+      "page": "54",
+      "objective": "menyalin dua simpulan bahasa daripada model Jawi dan mempersembahkan kedua-duanya dengan sambungan huruf yang sesuai",
+      "act_titles": [
+        "Kenal ungkapan dalam gurindam",
+        "Modelkan sambungan",
+        "Persembahkan dua tulisan"
+      ],
+      "acts": [
+        [
+          "Guru baca rangkap terpilih daripada gurindam buku.",
+          "Murid jelaskan satu nasihat yang didengar."
+        ],
+        [
+          "Guru pilih dua simpulan bahasa dalam bahan dan tunjuk bentuk sambungan mengikut model rasmi.",
+          "Murid kenal bahagian bentuk yang berubah pada sambungan."
+        ],
+        [
+          "Pasangan berlatih menulis bentuk ba dan ra dalam konteks model.",
+          "Murid semak bentuk dan ruang sebelum menyalin simpulan bahasa penuh."
+        ],
+        [
+          "Murid persembah dua hasil tulisan dan sebut ungkapan dalam Rumi.",
+          "Guru semak kedua-dua sambungan berdasarkan contoh asal."
+        ],
+        [
+          "Murid jelaskan satu pembetulan yang dibuat.",
+          "Guru rumus bila huruf boleh atau tidak boleh disambung."
+        ]
+      ],
+      "materials": "Model Jawi pada halaman, kad susunan huruf guru dan kertas bergaris",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 54; model sambungan Jawi daripada halaman asal",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Bimbing satu sambungan dan gunakan kertas garis panduan.",
+      "enr": "Huraikan satu nasihat gurindam yang berkait dengan ungkapan yang ditulis.",
       "reviewed_source": true
     },
     {
@@ -2735,6 +2866,102 @@
     },
     {
       "year": 4,
+      "n": 67,
+      "pdp": 67,
+      "title": "Anyaman Ribu-ribu",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 11: Indah Seni Sepanjang Zaman",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 (iii) Memahami dan menggunakan kata nafi mengikut konteks.",
+      "skill": "Tatabahasa",
+      "page": "71",
+      "objective": "menggunakan bukan atau tidak dengan betul dalam sekurang-kurangnya empat daripada lima ayat tentang anyaman",
+      "act_titles": [
+        "Kenal fungsi kata nafi",
+        "Padankan frasa yang dinafikan",
+        "Ayat individu"
+      ],
+      "acts": [
+        [
+          "Teliti gambar hasil anyaman ribu-ribu dalam buku.",
+          "Murid sebut satu bahan atau ciri hasilnya."
+        ],
+        [
+          "Guru bandingkan bukan pada frasa nama atau frasa sendi nama dengan tidak pada frasa kerja atau adjektif.",
+          "Murid kenal unsur yang dinafikan."
+        ],
+        [
+          "Pasangan pilih kata nafi untuk beberapa ayat rekaan tentang proses anyaman.",
+          "Murid beri alasan menggunakan jenis frasa selepas kata nafi."
+        ],
+        [
+          "Murid lengkapkan lima ayat dan jelaskan satu pilihan.",
+          "Guru semak sekurang-kurangnya empat kata nafi yang sesuai."
+        ],
+        [
+          "Murid tukar satu ayat menjadi bentuk nafi tanpa mengubah fokusnya.",
+          "Guru rumus petunjuk memilih bukan atau tidak."
+        ]
+      ],
+      "materials": "Kad frasa dan bahan visual buku",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 71; SP dibetulkan kepada 5.1.4 (iii)",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Label jenis frasa di sebelah setiap ruang kosong.",
+      "enr": "Bina dua ayat berlawanan maksud menggunakan pilihan kata nafi yang tepat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 68,
+      "pdp": 68,
+      "title": "Pusaka Bangsa",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 11: Indah Seni Sepanjang Zaman",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 (iv) Memahami dan menggunakan kata bilangan mengikut konteks.",
+      "skill": "Tatabahasa",
+      "page": "72",
+      "objective": "mengenal pasti empat kata bilangan dan menggunakan tiga jenis kata bilangan yang sesuai dalam tiga ayat",
+      "act_titles": [
+        "Baca maklumat persembahan dabus",
+        "Kelaskan kata bilangan",
+        "Ayat daripada fakta"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk dan ilustrasi persembahan dabus.",
+          "Murid sebut satu unsur yang boleh dihitung dalam bahan."
+        ],
+        [
+          "Guru modelkan beza bilangan tentu, tak tentu dan pisahan.",
+          "Murid mencari contoh yang sepadan dalam petikan."
+        ],
+        [
+          "Pasangan padankan kad kata bilangan dengan maklumat alat dan pemain.",
+          "Murid nyatakan sebab memilih satu kategori."
+        ],
+        [
+          "Murid kenal pasti empat kata bilangan dan tulis tiga ayat dengan jenis berbeza.",
+          "Guru semak makna jumlah dan susunan ayat."
+        ],
+        [
+          "Murid kongsi satu ayat dan terangkan fungsi kata bilangan.",
+          "Guru rumus bahawa bilangan tidak semuanya menyatakan jumlah tepat."
+        ]
+      ],
+      "materials": "Kad kata bilangan dan petikan dabus",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 72; SP dibetulkan kepada 5.1.4 (iv)",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri satu contoh untuk setiap kategori.",
+      "enr": "Bina satu lagi ayat menggunakan kata bilangan pecahan atau himpunan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
       "n": 69,
       "pdp": 69,
       "theme": "Kebudayaan, Kesenian dan Estetika",
@@ -2971,6 +3198,54 @@
       "pak": "Semakan berpandu, kerja berpasangan dan pembuktian individu",
       "rem": "Warnakan bentuk bahasa sasaran sebelum melengkapkan ayat berpandu.",
       "enr": "Gunakan bentuk yang sama dalam konteks baharu dan terangkan pilihan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 76,
+      "pdp": 76,
+      "title": "Penilaian: Menyunting Teks Dapur Tradisional",
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 12: Adat Dijunjung Budaya Disanjung",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.2 Memurnikan ayat dari segi ejaan, tanda baca dan penggunaan imbuhan.",
+      "skill": "Menulis",
+      "page": "86",
+      "objective": "membetulkan sekurang-kurangnya enam daripada lapan kesalahan ejaan, tanda baca dan imbuhan",
+      "act_titles": [
+        "Mengesan tiga jenis kesalahan",
+        "Semak perenggan contoh",
+        "Pentaksiran modul menyunting"
+      ],
+      "acts": [
+        [
+          "Pamer gambar dapur tradisional dan satu kapsyen bermasalah.",
+          "Murid cadangkan pembetulan ringkas."
+        ],
+        [
+          "Guru modelkan kod tiga tanda semakan bagi ejaan, tanda baca dan imbuhan.",
+          "Murid latihan pada dua ayat contoh."
+        ],
+        [
+          "Pasangan menyemak satu perenggan rekaan bertema peralatan dapur.",
+          "Murid menerangkan pilihan pembetulan kepada rakan."
+        ],
+        [
+          "Murid sunting perenggan individu yang mengandungi lapan kesalahan.",
+          "Guru rekod sekurang-kurangnya enam pembetulan dan jenis yang masih lemah."
+        ],
+        [
+          "Murid tandakan langkah semakan yang membantu mereka.",
+          "Guru tetapkan tugasan susulan mengikut jenis kesalahan."
+        ]
+      ],
+      "materials": "Teks pendek rekaan guru dan kod semakan",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 86; komponen 3.3.2 daripada halaman penilaian",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri petunjuk lokasi bagi dua jenis kesalahan dahulu.",
+      "enr": "Tulis semula perenggan dengan urutan ayat lebih jelas.",
       "reviewed_source": true
     },
     {
@@ -3691,6 +3966,102 @@
       "pak": "Semakan berpandu, kerja berpasangan dan pembuktian individu",
       "rem": "Pecahkan petikan kepada segmen pendek dan tandakan kata petunjuk.",
       "enr": "Cari bukti tambahan atau bandingkan dua maklumat dalam petikan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 95,
+      "pdp": 95,
+      "title": "Tisu Jalur Gemilang",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Aku Anak Watan",
+      "sk": "2.2 Membaca, memahami dan menaakul bahan multimedia.",
+      "sp": "2.2.1 Membaca dan memahami grafik daripada bahan multimedia untuk membuat gambaran.",
+      "skill": "Membaca",
+      "page": "108",
+      "objective": "menyusun empat langkah daripada grafik digital dan menerangkan gambaran proses kepada pasangan",
+      "act_titles": [
+        "Teliti grafik proses",
+        "Padankan gambar dan label",
+        "Bina gambaran urutan"
+      ],
+      "acts": [
+        [
+          "Pamer dua gambar hasil celupan pada slaid rekaan guru.",
+          "Murid ramalkan proses yang menghasilkan corak."
+        ],
+        [
+          "Guru tunjuk cara membaca ikon, anak panah dan label dalam grafik.",
+          "Murid beza gambar bahan dengan gambar langkah."
+        ],
+        [
+          "Pasangan susun empat kad daripada grafik mengikut turutan ikat, warna, buka ikatan dan keringkan.",
+          "Murid jelaskan satu petunjuk visual bagi susunan."
+        ],
+        [
+          "Murid lengkapkan urutan empat langkah dan menerangkan proses berdasarkan grafik.",
+          "Guru semak ketepatan susunan serta penerangan."
+        ],
+        [
+          "Murid sebut perbezaan antara membaca rajah dan mencuba amali.",
+          "Guru rumus bahawa hasil murid ialah gambaran proses, bukan produk celupan."
+        ]
+      ],
+      "materials": "Grafik empat langkah pada slaid pengajaran dan kad proses",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 108; aplikasi 2.2.1 melalui grafik digital rekaan guru",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri anak panah dan kedudukan langkah pertama.",
+      "enr": "Cipta kapsyen bagi dua gambar tambahan tanpa mengubah urutan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 96,
+      "pdp": 96,
+      "title": "Aku Sehelai Tisu",
+      "theme": "Jati Diri, Patriotisme dan Kewarganegaraan",
+      "unit": "Unit 15: Aku Anak Watan",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 Menulis draf dan menghasilkan penulisan imaginatif dan deskriptif.",
+      "skill": "Menulis",
+      "page": "108",
+      "objective": "menghasilkan draf autobiografi tiga bahagian dengan sekurang-kurangnya lima ayat menggunakan sudut pandang pertama",
+      "act_titles": [
+        "Kenal suara benda",
+        "Rancang perubahan watak",
+        "Tulis autobiografi pendek"
+      ],
+      "acts": [
+        [
+          "Guru menunjukkan bahan kertas biasa dan hasil berwarna.",
+          "Murid bayangkan cara bahan itu memperkenalkan dirinya."
+        ],
+        [
+          "Guru modelkan perbezaan suara aku dengan huraian orang ketiga.",
+          "Murid tandakan peristiwa awal, perubahan dan kesudahan."
+        ],
+        [
+          "Pasangan merancang tiga bahagian kisah menggunakan kad urutan buku.",
+          "Murid tambah satu perasaan yang sepadan dengan peristiwa."
+        ],
+        [
+          "Murid menulis draf lima ayat atau lebih menggunakan aku dari awal hingga akhir.",
+          "Guru semak tiga bahagian dan konsistensi sudut pandang."
+        ],
+        [
+          "Murid baca satu ayat yang menunjukkan perasaan benda.",
+          "Guru rumus beza menulis langkah dengan menulis autobiografi."
+        ]
+      ],
+      "materials": "Kad tiga bahagian dan model daripada buku teks",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 108; latihan autobiografi dipadankan dengan DSKP 3.3.1",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri tiga pangkal ayat dan bank kata perasaan.",
+      "enr": "Tambah butiran tempat pameran tanpa mengubah suara penutur.",
       "reviewed_source": true
     },
     {
@@ -4511,6 +4882,102 @@
     },
     {
       "year": 4,
+      "n": 117,
+      "pdp": 117,
+      "title": "Hasil dari Kebun",
+      "theme": "Pertanian dan Penternakan",
+      "unit": "Unit 19: Kreatifnya Petani Kita",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan Jawi.",
+      "sp": "4.4.1 Mengenal, mengecam dan menyebut huruf tunggal Jawi dalam simpulan bahasa serta mempersembahkannya.",
+      "skill": "Seni Bahasa",
+      "page": "133",
+      "objective": "mengenal dan menyebut sekurang-kurangnya empat huruf tunggal serta menulis empat bentuk yang sepadan dengan model",
+      "act_titles": [
+        "Kenal ungkapan petikan",
+        "Pilih huruf wau dan nga",
+        "Pamer tulisan huruf tunggal"
+      ],
+      "acts": [
+        [
+          "Rujuk cerita membawa buah tangan dari kebun.",
+          "Murid jelaskan satu maksud ungkapan dalam petikan."
+        ],
+        [
+          "Guru tunjuk model wau, nga, nun dan ha pada halaman buku.",
+          "Murid kenal ciri yang membezakan bentuk sebelum menyebut."
+        ],
+        [
+          "Pasangan pilih kad huruf dan cari huruf dalam model simpulan bahasa.",
+          "Murid berlatih menyalin mengikut urutan lakar yang ditunjukkan."
+        ],
+        [
+          "Murid tunjuk empat huruf, sebut namanya dan tulis keempat-empat bentuk.",
+          "Guru guna contoh asal untuk semak ciri huruf."
+        ],
+        [
+          "Murid kongsi satu huruf yang perlu dilatih semula.",
+          "Guru tunjuk semula model bentuk yang sering dikelirukan."
+        ]
+      ],
+      "materials": "Model Jawi buku teks dan kertas garis lima",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 133; model huruf tunggal daripada halaman asal",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri acuan dua huruf dan semak arah goresannya.",
+      "enr": "Cari satu lagi kemunculan huruf yang sama dalam model buku.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 118,
+      "pdp": 118,
+      "title": "Buah Tangan Petani",
+      "theme": "Pertanian dan Penternakan",
+      "unit": "Unit 19: Kreatifnya Petani Kita",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan Jawi.",
+      "sp": "4.4.2 Mempersembahkan seni tulisan Jawi melalui simpulan bahasa.",
+      "skill": "Seni Bahasa",
+      "page": "134",
+      "objective": "menulis dan mempersembahkan dua simpulan bahasa dengan sambungan huruf mengikut model buku",
+      "act_titles": [
+        "Kenal maksud dua ungkapan",
+        "Banding sambungan nun dan ra",
+        "Pamer dua ungkapan"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi membantu membawa pisang dari kebun.",
+          "Murid jelaskan kaitannya dengan sikap ringan tulang."
+        ],
+        [
+          "Guru rujuk model Jawi buah tangan dan ringan tulang.",
+          "Murid kenal bahagian sambungan yang melibatkan nun dan ra dalam contoh buku."
+        ],
+        [
+          "Pasangan salin bahagian sasaran dan menanda sambungan yang disemak.",
+          "Murid membandingkan hasil dengan model asal sebelum menyalin ungkapan penuh."
+        ],
+        [
+          "Murid tulis dua ungkapan lalu mempersembahkan hasil secara ringkas.",
+          "Guru semak sambungan dan bentuk bagi kedua-dua ungkapan."
+        ],
+        [
+          "Murid jelaskan satu perbezaan sambungan yang diperhatikan.",
+          "Guru menunjukkan pembetulan pada buku."
+        ]
+      ],
+      "materials": "Model Jawi buku teks, kad kata dan kertas bergaris",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 134; model sambungan daripada halaman asal",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Latih bentuk sasaran pada satu ungkapan dahulu.",
+      "enr": "Berikan situasi baharu yang menggunakan satu ungkapan yang dipersembahkan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
       "n": 119,
       "pdp": 119,
       "theme": "Pertanian dan Penternakan",
@@ -4943,6 +5410,54 @@
     },
     {
       "year": 4,
+      "n": 129,
+      "pdp": 129,
+      "title": "Baja Ikan",
+      "theme": "Pertanian dan Penternakan",
+      "unit": "Unit 21: Ternakan Jana Pendapatan",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan Jawi.",
+      "sp": "4.4.1 Mengenal, mengecam dan menyebut huruf tunggal Jawi dalam simpulan bahasa serta mempersembahkannya.",
+      "skill": "Seni Bahasa",
+      "page": "146",
+      "objective": "menyebut dan menulis sekurang-kurangnya empat daripada lima huruf tunggal Jawi berpandukan model",
+      "act_titles": [
+        "Kenal ungkapan baik hati",
+        "Banding qaf dan kaf",
+        "Pengecaman serta tulisan"
+      ],
+      "acts": [
+        [
+          "Baca secara ringkas situasi Aidil membantu ibunya.",
+          "Murid nyatakan satu contoh sikap baik hati."
+        ],
+        [
+          "Guru tunjuk model qaf, kaf, ha dan hamzah pada halaman asal.",
+          "Murid memerhatikan bentuk dan kedudukan titik mengikut model."
+        ],
+        [
+          "Pasangan mencari huruf dalam dua rangkai kata dan berlatih melakar.",
+          "Murid sebut nama huruf sebelum menunjukkan bentuknya."
+        ],
+        [
+          "Murid kenal lima kad yang disemak guru dan tulis lima huruf menggunakan model.",
+          "Guru semak sekurang-kurangnya empat sebutan serta bentuk yang tepat."
+        ],
+        [
+          "Murid menerangkan satu cara membezakan qaf daripada kaf.",
+          "Guru menunjukkan semula contoh rasmi."
+        ]
+      ],
+      "materials": "Model huruf dalam buku dan kad semakan guru",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 146; huruf sasaran berpandukan model halaman asal",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Latih perbandingan dua huruf menggunakan saiz besar.",
+      "enr": "Kenal pasti huruf sasaran pada kedua-dua rangkai kata dalam buku.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
       "n": 130,
       "pdp": 130,
       "theme": "Pertanian dan Penternakan",
@@ -5131,6 +5646,54 @@
       "pak": "Semakan berpandu, kerja berpasangan dan pembuktian individu",
       "rem": "Modelkan satu contoh dan beri rangka atau kata kunci untuk cubaan awal.",
       "enr": "Semak dan tambah baik hasil sebelum menulis dalam konteks baharu.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 135,
+      "pdp": 135,
+      "title": "Harum Bagai Kasturi",
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Menjana Ekonomi",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan Jawi.",
+      "sp": "4.4.2 Mempersembahkan seni tulisan Jawi melalui simpulan bahasa.",
+      "skill": "Seni Bahasa",
+      "page": "156",
+      "objective": "mempersembahkan dua rangkai kata Jawi daripada model buku dengan bentuk dan sambungan qaf serta kaf yang tepat apabila hadir",
+      "act_titles": [
+        "Pilih ungkapan dalam cerita",
+        "Semak contoh sambungan",
+        "Pamer hasil seni tulisan"
+      ],
+      "acts": [
+        [
+          "Bincang cerita Zara membeli hadiah untuk ibunya.",
+          "Murid sebut dua ungkapan yang berkait dengan watak dan peristiwa."
+        ],
+        [
+          "Guru paparkan model Jawi pada halaman dan tunjuk bahagian qaf serta kaf yang ditandakan.",
+          "Murid jelaskan perbezaan bentuk mengikut kedudukan contoh."
+        ],
+        [
+          "Pasangan salin bahagian sambungan berpandukan model tanpa mereka bentuk ejaan sendiri.",
+          "Murid memberi maklum balas tentang jarak dan bentuk."
+        ],
+        [
+          "Murid persembah dua rangkai kata pilihan yang disemak guru.",
+          "Guru menilai sambungan, bentuk dan penerangan murid tentang satu ungkapan."
+        ],
+        [
+          "Murid nyatakan satu penambahbaikan tulisan.",
+          "Guru kembali kepada model halaman apabila bentuk disalah tafsir."
+        ]
+      ],
+      "materials": "Model Jawi halaman buku dan kertas garis panduan",
+      "refs": "BT Bahasa Melayu Tahun 4 SK m/s 156; model sambungan qaf dan kaf daripada halaman asal",
+      "assess": "Semakan hasil individu dan catatan PBD",
+      "emk": "Bahasa dan ketelitian",
+      "pak": "Semak model, latihan pasangan dan aplikasi individu",
+      "rem": "Beri latihan surih qaf dan kaf secara berperingkat.",
+      "enr": "Pilih satu lagi rangkai kata daripada bahan selepas disemak guru.",
       "reviewed_source": true
     },
     {
