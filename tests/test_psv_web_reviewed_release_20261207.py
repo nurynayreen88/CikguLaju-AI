@@ -60,6 +60,21 @@ class TestPSVRelease(unittest.TestCase):
         with patch.dict(os.environ,{psv.FLAG:"0"}):
             self.assertIsNone(api.verified_preview(4,"PSV","Senja Nan Indah","v-4-003"))
 
+    def test_y2_unit_and_artwork_are_distinct(self):
+        y,n=2,39
+        row=api.source_records(y,"PSV")[n-1]
+        self.assertEqual(row["unit"],"Segarnya Air Terjun")
+        self.assertIn("Suasana Hidupan Laut",row["label"])
+        r=psv.plan(y,n)
+        self.assertIn("Suasana Hidupan Laut", r["objective"])
+        self.assertNotIn("Segarnya Air Terjun",r["objective"])
+        self.assertIn("cat poster",r["materials"])
+        self.assertNotIn("cat air",r["materials"])
+        d=Document(psv.document(y,n,"word",{}))
+        header=d.tables[0].cell(0,0).text
+        self.assertIn("Segarnya Air Terjun",header)
+        self.assertIn("Suasana Hidupan Laut",header)
+
     def test_signed_out_and_exhausted_trial(self):
         with patch.object(api,"_account",side_effect=lambda:(None,(jsonify({"code":"LOGIN_REQUIRED"}),401))):
             for x in ("availability","preview","word","pdf"):

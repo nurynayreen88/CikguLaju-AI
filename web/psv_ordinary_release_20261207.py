@@ -117,7 +117,38 @@ def enabled():
     return os.environ.get(FLAG, "1") == "1"
 
 def _print(value):
-    return psv._print_source_text(psv._clean(value)).strip()
+    text = psv._print_source_text(psv._clean(value)).strip()
+    return re.sub(r"\*([^*]+)\*",r"\1",text)
+
+def _clarify_y2_artwork(n, r):
+    """Keep official unit labels and distinguish the actual pupil artwork."""
+    groups = (
+        (1,4,"Garis di Sana, Garis di Sini"), (5,8,"Bekas Air Comel"),
+        (9,12,"Piala Saya Hebat"), (13,16,"Gasing berjalin"),
+        (17,19,"Warna-warni Buah-buahan"), (22,25,"Cetakan blok pada kain"),
+        (26,29,"Topeng serkup burung"), (30,33,"Tembikar mini"),
+        (34,37,"Taman Mini"), (38,40,"Suasana Hidupan Laut"),
+    )
+    title = next((name for lo,hi,name in groups if lo <= n <= hi),None)
+    if not title:
+        return
+    unit = r["title"]
+    r["artwork"] = title
+    r["objective"] = r["objective"].replace(unit,title)
+    r["stages"]["set induksi"] = (
+        f"Guru menunjukkan contoh {title} daripada unit {unit}. Murid menyatakan "
+        "satu pemerhatian tentang karya atau bahannya."
+    )
+    if n in (39,40):
+        r["materials"] = (
+            "Oil pastel putih dan warna cerah, cat poster cair tidak toksik, "
+            "berus, palet dan kertas lukisan"
+        )
+    if n == 39:
+        r["evidence"] = (
+            "Catan menunjukkan hidupan laut yang boleh dikenal pasti, tiga variasi garisan "
+            "resis dan kemasan warna terkawal."
+        )
 
 def plan(year, n, root=ROOT):
     if type(year) is not int or year not in YEARS or type(n) is not int or n not in range(1,43):
@@ -166,6 +197,8 @@ def _plan(year,n,root):
                           steps[2][1].strip(" –—:-") or "Amali seni",
                           "Pengukuhan dan pentaksiran"),
         )
+        if year == 2:
+            _clarify_y2_artwork(n,candidate)
         # Editorial print adaptation of the verified Senja Nan Indah source:
         # same artwork, medium, technique, printed pages, SK and SP.
         if (year,n) == (4,3):
@@ -212,6 +245,7 @@ def _plan(year,n,root):
 
 def fields(r):
     return [{"label": lab, "value": val} for lab,val in [
+        *([("Tajuk Karya", r["artwork"])] if r.get("artwork") else []),
         ("Standard Kandungan", r["standard_descriptions"]["sk"]),
         ("Standard Pembelajaran", r["standard_descriptions"]["sp"]),
         ("Objektif Pembelajaran",_print(r["objective"])),
@@ -264,6 +298,7 @@ def render_word(r, target, teacher=None):
     shade(right)
     for i,(label,value) in enumerate((("Subjek","Pendidikan Seni Visual SK"),
                                       ("Tahun",str(r["year"])),("Unit",r["unit"]),
+                                      ("Tajuk karya",r.get("artwork")),
                                       ("Fokus",r["focus"]),("Teknik",r["technique"]))):
         if not value:
             continue
