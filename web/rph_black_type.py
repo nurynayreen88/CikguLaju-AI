@@ -13,8 +13,8 @@ TITLE=26
 TOPIC=23
 NOTE=17
 FLAG="CIKGULAJU_RPH_BLACK_TYPE_ENABLED"
-_MAINS={"rancangan pengajaran harian", "daily lesson plan"}
-_NOTES={"refleksi","reflection","ڕيفليكسي"}
+_MAINS={"rancangan pengajaran harian", "daily lesson plan", "خطة الدرس اليومية", "رانچڠن ڤڠاجرن هارين"}
+_NOTES={"refleksi","reflection","ريفليکسي", "التأمل"}
 
 
 def _element(parent,name):
@@ -67,3 +67,15 @@ def apply(document):
                 for key in ('sz','szCs'):
                     _element(ppr,key).set(qn('w:val'),size)
     return document
+
+def normalize_word_master(raw):
+    """Apply type to a source Word master before it supplies either format."""
+    if os.getenv(FLAG, "1") != "1":
+        return raw
+    from io import BytesIO
+    from docx import Document
+    doc=Document(BytesIO(raw))
+    fixed=BytesIO()
+    apply(doc)
+    doc.save(fixed)
+    return fixed.getvalue()

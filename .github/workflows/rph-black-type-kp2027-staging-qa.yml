@@ -1,0 +1,20 @@
+name: KP2027 typography and RTL Word-PDF QA
+on:
+  push:
+    branches: [qa/rph-black-type-kp2027-rtl-20261208]
+permissions:
+  contents: read
+jobs:
+  word-master:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-web-premium.txt 'Flask>=3,<4' requests pypdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation fonts-hosny-amiri
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_rph_black_type_kp2027.py' -v
