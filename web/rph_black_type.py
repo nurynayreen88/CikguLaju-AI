@@ -48,7 +48,7 @@ def _half_size(p, run, footer):
 
 def apply(document):
     """Preserve all text/content and geometry; set explicit black and role sizes."""
-    if os.getenv(FLAG) != "1":
+    if os.getenv(FLAG, "1") != "1":
         return document
     parts=[(document.element,False)]
     for rel in document.part.rels.values():
