@@ -28,22 +28,6 @@
   ],
   "pending": [
     36,
-    58,
-    59,
-    61,
-    62,
-    63,
-    64,
-    66,
-    67,
-    68,
-    69,
-    71,
-    72,
-    73,
-    74,
-    75,
-    76,
     77,
     78,
     80,
@@ -2665,6 +2649,774 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Latih bahagian pendek secara gema dahulu.",
       "enr": "Tukar bentuk persembahan daripada bacaan pasangan kepada bacaan berkumpulan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 58,
+      "pdp": 58,
+      "theme": "Perpaduan",
+      "unit": "Unit 10: Memupuk Perpaduan",
+      "title": "Detik Perpaduan",
+      "page": "74–75",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton dan dibaca dengan sebutan yang betul dan intonasi serta gaya yang sesuai",
+      "objective": "menceritakan empat peristiwa daripada bahan tayangan dengan sebutan, intonasi dan urutan yang sesuai",
+      "act_titles": [
+        "Tonton dan pilih peristiwa",
+        "Susun alasan dan peristiwa",
+        "Cerita kepada rakan"
+      ],
+      "acts": [
+        [
+          "Tunjukkan paparan tema rumah terbuka dan aktiviti komuniti.",
+          "Murid meneka satu situasi perpaduan."
+        ],
+        [
+          "Guru tayangkan klip ringkas atau slaid bergerak berdasarkan situasi buku.",
+          "Murid catat petunjuk pelaku, tindakan dan hasil."
+        ],
+        [
+          "Pasangan susun empat petunjuk dan berlatih menceritakan semula.",
+          "Murid semak bahawa setiap peristiwa dikesan dalam bahan."
+        ],
+        [
+          "Murid ceritakan empat peristiwa mengikut urutan.",
+          "Guru periksa sebutan, intonasi dan isi yang dipilih."
+        ],
+        [
+          "Murid sebut satu tindakan yang menunjukkan perpaduan.",
+          "Guru rumus cara menukar tontonan kepada penceritaan."
+        ]
+      ],
+      "materials": "Klip sesuai atau slaid guru dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 74–75",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri empat visual dengan kata kunci.",
+      "enr": "Ceritakan peristiwa sama dari sudut seorang peserta.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 59,
+      "pdp": 59,
+      "theme": "Perpaduan",
+      "unit": "Unit 10: Memupuk Perpaduan",
+      "title": "Semarak Perpaduan",
+      "page": "76–77",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.2 — Membaca dan mempersembahkan karya sastera dan karya bukan sastera dengan pelbagai bentuk penyampaian",
+      "objective": "mempersembahkan perenggan daripada dua bahan bukan sastera dengan gaya yang sesuai dan menyatakan satu isi daripada setiap bahan",
+      "act_titles": [
+        "Bezakan rencana dan ucapan",
+        "Rancang dua gaya bacaan",
+        "Bacaan dan semakan rakan"
+      ],
+      "acts": [
+        [
+          "Pamer rencana perpaduan dan petikan ucapan dalam buku.",
+          "Murid kenal satu beza pendengar atau pembaca sasaran."
+        ],
+        [
+          "Guru modelkan bacaan rencana dan gaya menyampaikan ucapan.",
+          "Murid tanda jeda dan frasa penekanan dalam setiap bahan."
+        ],
+        [
+          "Pasangan bersilih ganti berlatih dua bacaan.",
+          "Murid catat satu isi yang paling jelas daripada setiap bahan."
+        ],
+        [
+          "Murid menyampaikan petikan pendek setiap bahan dengan gaya sesuai.",
+          "Guru semak sebutan, nada dan satu isi daripada setiap bahan."
+        ],
+        [
+          "Murid huraikan satu perbezaan penyampaian.",
+          "Guru rumus peranan audiens dalam gaya bacaan."
+        ]
+      ],
+      "materials": "Dua petikan buku dan kad penilaian rakan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 76–77",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan jeda pada baris yang panjang.",
+      "enr": "Tukar petikan rencana kepada penyampaian berita tanpa mengubah isi.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 61,
+      "pdp": 61,
+      "theme": "Perpaduan",
+      "unit": "Unit 10: Memupuk Perpaduan",
+      "title": "Indahnya Kemesraan",
+      "page": "79",
+      "skill": "Seni Bahasa",
+      "sk": "4.1 Mengaplikasikan unsur keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.1.1 — Bercerita dan mengujarkan dialog yang mengandungi peribahasa dan bahasa yang santun",
+      "objective": "mengujarkan dialog empat giliran dengan sekurang-kurangnya dua peribahasa tepat serta bahasa yang santun",
+      "act_titles": [
+        "Padankan peribahasa",
+        "Rangka dialog suasana kenduri",
+        "Lakon dan huraikan"
+      ],
+      "acts": [
+        [
+          "Baca bahagian sebelum tetamu pulang dari majlis.",
+          "Murid nyatakan bentuk ucapan yang santun."
+        ],
+        [
+          "Guru bandingkan dua peribahasa daripada petikan mengikut konteks.",
+          "Murid pilih ungkapan untuk mengucapkan penghargaan atau menggambarkan kesepakatan."
+        ],
+        [
+          "Pasangan reka dialog selepas majlis dan pilih dua peribahasa.",
+          "Murid semak makna sebelum melakonkan dialog."
+        ],
+        [
+          "Murid berlakon dalam empat giliran dengan dua peribahasa yang sesuai.",
+          "Guru nilai ketepatan penggunaan dan kesantunan."
+        ],
+        [
+          "Murid nyatakan maksud satu ungkapan.",
+          "Guru rumus mengapa peribahasa mesti bersesuaian dengan situasi."
+        ]
+      ],
+      "materials": "Kad situasi keluarga dan kad maksud peribahasa",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 79",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pangkal dialog dan dua pilihan peribahasa.",
+      "enr": "Gunakan satu peribahasa sama dalam situasi gotong-royong.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 62,
+      "pdp": 62,
+      "theme": "Perpaduan",
+      "unit": "Unit 10: Memupuk Perpaduan",
+      "title": "Kita Tetap Bersahabat",
+      "page": "80",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.1 (iii) — Memahami dan menggunakan kata berimbuhan mengikut konteks",
+      "objective": "membentuk lima daripada enam kata berimbuhan apitan dan menggunakan tiga daripadanya dalam ayat bertema persahabatan",
+      "act_titles": [
+        "Kenal kata dasar dan apitan",
+        "Lengkapkan e-mel kelas",
+        "Kata dan ayat individu"
+      ],
+      "acts": [
+        [
+          "Papar tajuk e-mel tentang aktiviti perpaduan.",
+          "Murid sebut satu program yang diceritakan."
+        ],
+        [
+          "Guru pecahkan contoh seperti persaudaraan kepada kata dasar dan dua bahagian imbuhan.",
+          "Murid kenal bahagian sebelum dan selepas bentuk dasar."
+        ],
+        [
+          "Pasangan lengkapkan enam ruang daripada e-mel rekaan.",
+          "Murid menyemak fungsi kata sebelum memilih imbuhan."
+        ],
+        [
+          "Murid bentuk enam kata dan bina tiga ayat.",
+          "Guru semak lima bentuk tepat dan tiga penggunaan yang sesuai."
+        ],
+        [
+          "Murid jelaskan kesan satu apitan terhadap makna.",
+          "Guru rumus cara mengecam kedua-dua bahagian imbuhan."
+        ]
+      ],
+      "materials": "Kad kata dasar dan e-mel rekaan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 80",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu bahagian imbuhan sebagai petunjuk awal.",
+      "enr": "Banding beza dua kata berapitan yang dibina daripada dasar sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 63,
+      "pdp": 63,
+      "theme": "Perpaduan",
+      "unit": "Unit 11: Meraikan Penyatuan",
+      "title": "Kalah Menang, Adat Bertanding",
+      "page": "81",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+      "sp": "1.1.1 — Mendengar, mengecam sebutan, dan menyebut semula ujaran yang terdapat dalam situasi formal",
+      "objective": "menyebut semula tiga amanat jurulatih dengan makna yang tepat dan menggunakan satu frasa sapaan formal",
+      "act_titles": [
+        "Dengar amanat sebelum pertandingan",
+        "Latihan menyebut semula",
+        "Amanat individu"
+      ],
+      "acts": [
+        [
+          "Pamer situasi telesidang sebelum perlawanan bola jaring.",
+          "Murid kenal peranan jurulatih dan ketua pasukan."
+        ],
+        [
+          "Guru bacakan tiga amanat dalam laras formal.",
+          "Murid menanda satu kata kunci daripada setiap amanat."
+        ],
+        [
+          "Pasangan menyampaikan semula pesan sebagai ketua pasukan.",
+          "Murid boleh membaiki sebutan dan mengembalikan isi yang tertinggal."
+        ],
+        [
+          "Murid sebut tiga amanat tepat serta satu sapaan formal.",
+          "Guru semak sebutan dan ketepatan makna."
+        ],
+        [
+          "Murid nyatakan amanat yang boleh diamalkan semasa perlawanan.",
+          "Guru rumus cara mendengar dan menyampaikan pesanan formal."
+        ]
+      ],
+      "materials": "Kad peranan dan jalur kata kunci",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 81",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Bacakan amanat satu per satu sebelum menggabungkannya.",
+      "enr": "Sampaikan amanat kepada pasukan lain dalam gaya mesyuarat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 64,
+      "pdp": 64,
+      "theme": "Perpaduan",
+      "unit": "Unit 11: Meraikan Penyatuan",
+      "title": "Bubur Lambuk Perpaduan",
+      "page": "82–83",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.2 — Membaca dan mempersembahkan karya sastera dan karya bukan sastera dengan pelbagai bentuk penyampaian",
+      "objective": "mempersembahkan satu petikan cerpen dan satu bahagian catatan masa dengan gaya yang sesuai serta menyebut satu isi setiap bahan",
+      "act_titles": [
+        "Banding dialog dan catatan",
+        "Semak gaya bacaan",
+        "Persembahan dua bentuk"
+      ],
+      "acts": [
+        [
+          "Pamer tajuk cerpen dan jadual aktiviti memasak serta mengagih bubur.",
+          "Murid ceritakan perkara yang dapat dijangka daripada kedua-dua paparan."
+        ],
+        [
+          "Guru tunjuk cara membaca dialog dengan ekspresi dan catatan mengikut urutan masa.",
+          "Murid menandakan tempat jeda bagi dua petikan."
+        ],
+        [
+          "Pasangan berlatih dan beri maklum balas tentang kelancaran serta nada.",
+          "Murid mendapatkan satu isi daripada bacaan rakan."
+        ],
+        [
+          "Murid mempersembahkan petikan cerpen dan catatan secara bergilir.",
+          "Guru semak gaya yang sepadan serta satu isi setiap bahan."
+        ],
+        [
+          "Murid terangkan cara memilih intonasi untuk dua jenis teks.",
+          "Guru rumus perbezaan cerita dan catatan."
+        ]
+      ],
+      "materials": "Cerpen, catatan buku dan senarai semak",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 82–83",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Pendekkan petikan kepada satu dialog dan satu catatan.",
+      "enr": "Ubah satu catatan kepada laporan lisan tanpa mengubah urutan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 66,
+      "pdp": 66,
+      "theme": "Perpaduan",
+      "unit": "Unit 11: Meraikan Penyatuan",
+      "title": "Meriahnya Perayaan",
+      "page": "85",
+      "skill": "Seni Bahasa",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.2.1 — Melafazkan dan melagukan syair dengan irama yang sesuai serta menyatakan idea keseluruhan syair",
+      "objective": "melagukan satu rangkap syair dengan irama sesuai dan menyatakan idea keseluruhan dengan dua petunjuk daripada syair",
+      "act_titles": [
+        "Kenal persoalan rangkap",
+        "Berlatih irama dan maksud",
+        "Lafazan dan rumusan"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar kemeriahan perayaan dan tajuk syair.",
+          "Murid nyatakan satu kemungkinan mesej penyair."
+        ],
+        [
+          "Guru modelkan satu rangkap dengan jeda dan irama jelas.",
+          "Murid pilih kata kunci daripada dua rangkap."
+        ],
+        [
+          "Pasangan berlatih lagu syair dan membandingkan isi rangkap.",
+          "Murid kenal idea yang hadir merentas seluruh syair."
+        ],
+        [
+          "Murid melagukan satu rangkap dan menyatakan idea keseluruhan dengan dua petunjuk.",
+          "Guru semak irama serta keselarasan penjelasan."
+        ],
+        [
+          "Murid kongsi satu amalan menghargai kepelbagaian.",
+          "Guru rumus kaitan mesej dengan rangkap yang dibaca."
+        ]
+      ],
+      "materials": "Syair buku dan kad petunjuk",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 85",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Langkah gema, satu baris pada satu masa.",
+      "enr": "Jelaskan bagaimana dua rangkap memperkukuh idea yang sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 67,
+      "pdp": 67,
+      "theme": "Perpaduan",
+      "unit": "Unit 11: Meraikan Penyatuan",
+      "title": "Kelab Rukun Negara",
+      "page": "86",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.1 (iv) Memahami dan menggunakan kata berimbuhan sisipan mengikut konteks",
+      "objective": "mengenal pasti empat kata berimbuhan sisipan dan membina tiga ayat mengikut maksud kata",
+      "act_titles": [
+        "Cari sisipan dan dasar",
+        "Padan bentuk dengan makna",
+        "Tiga ayat berkaitan mural"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar kumpulan menyediakan mural Rukun Negara.",
+          "Murid baca satu contoh kata daripada dialog."
+        ],
+        [
+          "Guru banding tapak dengan telapak dan sambung dengan sinambung.",
+          "Murid tandakan kedudukan sisipan."
+        ],
+        [
+          "Pasangan padan bentuk sisipan dengan dasar yang sesuai dalam kad contoh.",
+          "Murid menyemak makna menggunakan kamus guru."
+        ],
+        [
+          "Murid mengenal empat kata sisipan dan bina tiga ayat yang sesuai.",
+          "Guru semak ejaan dan makna dalam konteks."
+        ],
+        [
+          "Murid sebut lokasi sisipan dalam satu kata.",
+          "Guru rumus beza sisipan daripada imbuhan yang hadir di tepi kata."
+        ]
+      ],
+      "materials": "Kad contoh buku dan kamus",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 86",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Warnakan bahagian sisipan dan asas dengan warna berbeza.",
+      "enr": "Cari satu contoh sisipan tambahan dalam kamus.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 68,
+      "pdp": 68,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Info Perpaduan",
+      "page": "87",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan tidak formal.",
+      "sp": "1.1.2 — Mendengar, memahami dan memberikan respons terhadap maklumat yang diujarkan dalam situasi formal",
+      "objective": "memberikan tiga respons lisan yang tepat terhadap maklumat daripada penerangan formal tentang sukan dan perpaduan",
+      "act_titles": [
+        "Dengar sesi penerangan",
+        "Rangka respons mengikut maklumat",
+        "Respons individu"
+      ],
+      "acts": [
+        [
+          "Papar gambar lawatan untuk mendapatkan maklumat projek buku skrap.",
+          "Murid sebut satu contoh sapaan dalam urusan rasmi."
+        ],
+        [
+          "Guru bacakan penerangan formal tentang tujuan aktiviti sukan masyarakat.",
+          "Murid tandakan siapa terlibat dan tujuan program."
+        ],
+        [
+          "Pasangan bergilir bertutur sebagai pegawai dan murid pelawat.",
+          "Murid memberi respons yang merujuk perkara yang didengar."
+        ],
+        [
+          "Murid menjawab tiga pertanyaan lisan tentang penerangan.",
+          "Guru semak ketepatan tiga respons dan bahasa formal."
+        ],
+        [
+          "Murid sebut satu perbezaan cara bercakap dengan pegawai dan rakan.",
+          "Guru rumus penggunaan maklumat yang didengar."
+        ]
+      ],
+      "materials": "Kad peranan pegawai dan pelawat, dan rangka respons",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 87",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Bacakan semula bahagian kata kunci sahaja.",
+      "enr": "Berikan ringkasan lisan penerangan kepada kelas lain.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 69,
+      "pdp": 69,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Raikan Budaya Kita",
+      "page": "88–89",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 — Membaca dan memahami maklumat tersurat dan tersirat untuk memberikan respons",
+      "objective": "memadankan tiga maklumat tersurat poster dengan tiga inferens serta memberikan satu respons yang disokong bahan",
+      "act_titles": [
+        "Baca jadual acara",
+        "Sambung fakta kepada inferens",
+        "Respons berdasarkan poster"
+      ],
+      "acts": [
+        [
+          "Paparkan poster karnival dan jadual sesi petang serta malam.",
+          "Murid sebut satu butiran masa atau tempat."
+        ],
+        [
+          "Guru tunjuk cara membuat inferens daripada senarai persembahan.",
+          "Murid garis butiran yang boleh dijadikan bukti."
+        ],
+        [
+          "Pasangan isi jadual tersurat dan tersirat bagi masa, objektif dan acara.",
+          "Murid semak supaya andaian tidak dipersembah sebagai fakta."
+        ],
+        [
+          "Murid padan tiga maklumat dengan inferens dan beri satu respons tentang pilihan acara.",
+          "Guru semak setiap respons dengan poster."
+        ],
+        [
+          "Murid terangkan satu sebab bukti mereka lebih kukuh.",
+          "Guru rumus cara membaca maklumat grafik dan teks."
+        ]
+      ],
+      "materials": "Poster karnival dan carta dua lajur",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 88–89",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tunjuk satu padanan fakta–inferens sebagai model.",
+      "enr": "Bandingkan keputusan untuk dua pengunjung dengan minat berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 71,
+      "pdp": 71,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Silang Budaya",
+      "page": "91",
+      "skill": "Seni Bahasa",
+      "sk": "4.2 Menghayati keindahan dan kesantunan bahasa dalam bahan sastera.",
+      "sp": "4.2.2 — Mendeklamasikan sajak dengan nada yang sesuai dan menyatakan maksud sajak",
+      "objective": "mendeklamasikan satu rangkap dengan nada yang sesuai dan menyatakan maksud dua rangkap",
+      "act_titles": [
+        "Teliti kata kunci sajak",
+        "Uji jeda dan nada",
+        "Deklamasi dan tafsiran"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk Silang Budaya dan tanya maksudnya.",
+          "Murid berkongsi tafsiran awal."
+        ],
+        [
+          "Guru modelkan suara yang jelas pada satu rangkap.",
+          "Murid tandakan jeda serta kata seperti bahasa kebangsaan."
+        ],
+        [
+          "Pasangan bincang maksud dua rangkap dan berlatih deklamasi.",
+          "Murid beri maklum balas tentang bahagian yang kurang jelas."
+        ],
+        [
+          "Murid mendeklamasikan satu rangkap dan menyatakan dua maksud.",
+          "Guru semak nada dan tafsiran berasaskan sajak."
+        ],
+        [
+          "Murid nyatakan satu pesanan yang sesuai diamalkan di kelas.",
+          "Guru rumus cara mengaitkan nada dengan pesanan."
+        ]
+      ],
+      "materials": "Sajak buku dan kad maksud",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 91",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri kata kunci untuk dua rangkap.",
+      "enr": "Bandingkan nada dua rangkap dan jelaskan sebab perbezaannya.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 72,
+      "pdp": 72,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Panggung Perpaduan",
+      "page": "92",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.2 (i) — Memahami dan menggunakan kata majmuk mengikut konteks",
+      "objective": "mengelaskan enam kata majmuk dan menggunakan dua kata majmuk bebas serta dua kata majmuk mantap dalam ayat",
+      "act_titles": [
+        "Kenal dua bentuk ejaan",
+        "Cari contoh dalam mesyuarat drama",
+        "Ayat individu"
+      ],
+      "acts": [
+        [
+          "Rujuk perbualan kelab drama dalam buku.",
+          "Murid sebut nama satu tempat atau peranan watak."
+        ],
+        [
+          "Guru banding buku tulis dengan tanggungjawab.",
+          "Murid membezakan tulisan terpisah dan bercantum."
+        ],
+        [
+          "Pasangan padankan enam contoh mengikut jenis dan semak ejaan.",
+          "Murid menerangkan satu kes yang mudah keliru."
+        ],
+        [
+          "Murid kelompokkan enam kata dan tulis empat ayat bagi kedua-dua jenis.",
+          "Guru semak ejaan serta konteks penggunaan."
+        ],
+        [
+          "Murid membaiki satu contoh berdasarkan semakan rakan.",
+          "Guru rumus kata majmuk mantap dipelajari melalui bentuk lazim yang sah."
+        ]
+      ],
+      "materials": "Kad majmuk dan dialog buku",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 92",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan contoh jelas bagi setiap kategori.",
+      "enr": "Sunting catatan mesyuarat yang mengandungi ejaan dua jenis kata majmuk.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 73,
+      "pdp": 73,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Memupuk Perpaduan Kaum di Sekolah",
+      "page": "93",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 — Membaca dan memahami maklumat tersurat dan tersirat untuk memberikan respons",
+      "objective": "menyatakan dua fakta, satu inferens dan satu respons tentang cara memupuk perpaduan di sekolah",
+      "act_titles": [
+        "Kenal isi mengikut perenggan",
+        "Sokong inferens",
+        "Respons pemulihan"
+      ],
+      "acts": [
+        [
+          "Baca tajuk dan tanya bagaimana kelas boleh bekerjasama.",
+          "Murid beri satu contoh aktiviti sekolah."
+        ],
+        [
+          "Guru modelkan satu fakta daripada perenggan aktiviti kokurikulum.",
+          "Murid kenal satu inferens yang boleh disokong fakta."
+        ],
+        [
+          "Pasangan pilih dua fakta dan satu inferens daripada teks.",
+          "Murid menawarkan respons yang tidak sekadar menyalin teks."
+        ],
+        [
+          "Murid nyatakan dua fakta, satu inferens dan satu respons.",
+          "Guru semak bukti dan kesesuaian respons."
+        ],
+        [
+          "Murid kongsi idea yang boleh dicuba dalam aktiviti kelas.",
+          "Guru rumus peranan fakta dalam memberikan respons."
+        ]
+      ],
+      "materials": "Teks pemulihan dan peta fakta–inferens",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 93",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Pilih satu petikan pendek dahulu dan beri kata kunci.",
+      "enr": "Tulis cadangan kegiatan kelas berdasarkan dua fakta.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 74,
+      "pdp": 74,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Permainan Bahasa",
+      "page": "94",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.2 (i) Memahami dan menggunakan kata majmuk bebas dan mantap mengikut konteks",
+      "objective": "membentuk enam kata majmuk dan menulis empat ayat menggunakan kedua-dua kategori dengan ejaan betul",
+      "act_titles": [
+        "Padankan bahagian kata",
+        "Kelaskan di stesen",
+        "Bina ayat individu"
+      ],
+      "acts": [
+        [
+          "Pamer kad kata yang belum dipadankan.",
+          "Murid ramalkan dua gabungan yang lazim digunakan."
+        ],
+        [
+          "Guru modelkan penjodohan dan pengelasan kata majmuk bebas atau mantap.",
+          "Murid semak jarak tulisan dan ejaan contoh pada kad jawapan guru."
+        ],
+        [
+          "Pasangan padankan kad dan bergerak ke stesen kategori tanpa tersingkir.",
+          "Murid berikan sebab bagi satu padanan."
+        ],
+        [
+          "Murid catat enam kata dan bina empat ayat daripada kedua-dua jenis.",
+          "Guru semak gabungan dan ejaan setiap jawapan."
+        ],
+        [
+          "Murid terangkan satu perbezaan bentuk bebas dan mantap.",
+          "Guru rumus cara memastikan gabungan benar-benar kata majmuk."
+        ]
+      ],
+      "materials": "Kad kata dan tanda tiga stesen",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 94",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri tiga gabungan awal dengan petunjuk gambar.",
+      "enr": "Cipta satu lagi set kad untuk diuji oleh pasangan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 75,
+      "pdp": 75,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Laporan Pertandingan Badminton Perpaduan Rakan Taman Setia Jaya",
+      "page": "95",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.2 Mengedit dan memurnikan perenggan dari aspek penggunaan kata dan struktur ayat",
+      "objective": "memurnikan sekurang-kurangnya enam daripada lapan kesalahan penggunaan kata dan struktur ayat dalam laporan",
+      "act_titles": [
+        "Bezakan pilihan kata dan susunan",
+        "Edit laporan secara berpandu",
+        "Penyuntingan individu"
+      ],
+      "acts": [
+        [
+          "Pamer satu ayat rekaan tentang pertandingan badminton yang frasanya terbalik.",
+          "Murid sebut pembetulan yang mungkin."
+        ],
+        [
+          "Guru modelkan cara memeriksa susunan dan maksud ayat sebelum menukar kata.",
+          "Murid menanda dua jenis kesalahan dengan simbol berbeza."
+        ],
+        [
+          "Pasangan menyunting satu perenggan rekaan menggunakan butiran pertandingan dalam buku.",
+          "Murid membandingkan sama ada makna masih kekal."
+        ],
+        [
+          "Murid baiki lapan kesalahan dan tulis semula perenggan.",
+          "Guru semak sekurang-kurangnya enam pembetulan yang gramatis."
+        ],
+        [
+          "Murid menerangkan satu pilihan kata yang diperbetulkan.",
+          "Guru rumus beza kesalahan kata dan struktur."
+        ]
+      ],
+      "materials": "Petikan laporan dan simbol penyuntingan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 95",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan lokasi dua contoh awal.",
+      "enr": "Tulis kesimpulan laporan yang konsisten dengan isi.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 76,
+      "pdp": 76,
+      "theme": "Perpaduan",
+      "unit": "Unit 12: Jalinan Perpaduan",
+      "title": "Penilaian - Rumah Terbuka",
+      "page": "96",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.2 — Membaca dan mempersembahkan karya sastera dan karya bukan sastera dengan pelbagai bentuk penyampaian",
+      "objective": "mempersembahkan petikan rencana dengan sebutan, kelancaran dan intonasi yang sesuai serta memberi satu komen penilaian rakan",
+      "act_titles": [
+        "Kenal pembaca sasaran",
+        "Latih nada penyampaian rencana",
+        "Bacaan dan refleksi rakan"
+      ],
+      "acts": [
+        [
+          "Pamer tajuk penilaian Rumah Terbuka dan minta murid ramal tujuan rencana.",
+          "Murid menyatakan khalayak yang ingin dituju."
+        ],
+        [
+          "Guru tunjuk satu cara membaca perenggan dengan nada sesuai.",
+          "Murid tandakan jeda dan penekanan kata penting."
+        ],
+        [
+          "Pasangan memilih satu bahagian untuk dibacakan dan bersilih ganti sebagai penilai.",
+          "Murid menggunakan tiga kriteria daripada bahan."
+        ],
+        [
+          "Murid mempersembah bacaan dan beri satu komen yang boleh digunakan rakan.",
+          "Guru semak kelancaran, nada dan sebutan."
+        ],
+        [
+          "Murid menyebut satu cara memperbaiki gaya baca.",
+          "Guru rumus fokus penilaian bacaan, bukan tatabahasa."
+        ]
+      ],
+      "materials": "Rencana buku dan borang tiga kriteria",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 96",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Kurangkan panjang petikan untuk latihan awal.",
+      "enr": "Sampaikan petikan sebagai pembaca berita dan bandingkan gayanya.",
       "reviewed_source": true
     }
   ]
