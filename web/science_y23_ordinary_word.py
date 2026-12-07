@@ -22,8 +22,11 @@ def _element(tag, **attrs):
     return e
 
 TITLE="RANCANGAN PENGAJARAN HARIAN"
-FIELDS=("topic","sk","sp","objective","criteria","induction","activities","assessment","closure","bbm","pak21","emk","remedial_enrichment","reflection")
-LABELS=("Bidang / Tajuk","Standard Kandungan","Standard Pembelajaran","Objektif","Kriteria Kejayaan","Set Induksi","Aktiviti Utama","Pentaksiran","Penutup","BBM","PAK21 / KBAT","EMK / Nilai","Pemulihan / Pengayaan","Refleksi")
+FIELDS=("topic","sk","sp","objective","criteria","emk","pak21","bbm","assessment",
+        "induction","activities","closure","remedial_enrichment","reflection")
+LABELS=("Bidang / Tajuk","Standard Kandungan","Standard Pembelajaran","Objektif","Kriteria Kejayaan",
+        "EMK / Nilai","PAK21 / KBAT","BBM","Pentaksiran / PBD","Set Induksi","Aktiviti Utama",
+        "Penutup","Pemulihan / Pengayaan","Refleksi")
 def activity_lines(v):
     return [(x,bool(re.fullmatch(r"Aktiviti\s+\d+\s*[:\-–—]\s*.+",x,re.I))) for x in v.splitlines()]
 def render_word(record, fields, profile):
@@ -68,3 +71,4 @@ def render_word(record, fields, profile):
     from web.rph_black_type import apply as apply_house_type
     apply_house_type(doc)
     out=BytesIO();doc.save(out);return out.getvalue()
+

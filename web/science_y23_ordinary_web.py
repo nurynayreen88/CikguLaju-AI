@@ -145,7 +145,14 @@ def document(record, fmt, teacher):
         profile["date"] = day.strftime("%d/%m/%Y")
         profile["day"] = DAYS[day.weekday()]
     content = fields(record)
-    content["reflection"] = profile.get("reflection", "")
+    custom = (profile.get("reflection") or "").strip()
+    criteria = " ".join(content["criteria"].split())
+    if not criteria:
+        raise ValueError("Missing Science success criterion")
+    content["reflection"] = custom or (
+        "___ / ___ murid mencapai kriteria kejayaan: " + criteria + "\n"
+        "___ murid belum mencapai kriteria. Tindakan susulan: ____________________"
+    )
     content["bbm"] += "\nBuku Teks m/s " + record["book"]
     raw = render_word(record, content, profile)
     if fmt == "word":
@@ -154,3 +161,4 @@ def document(record, fmt, teacher):
         from web.rpt_word_master_remote import convert
         return BytesIO(convert(raw, 1, timeout=90))
     raise ValueError("Invalid Science document format")
+
