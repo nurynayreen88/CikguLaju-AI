@@ -1,0 +1,27 @@
+name: CikguLaju black typography and Word-to-PDF QA
+on:
+  push:
+    branches: [qa/rph-black-type-20261208]
+permissions:
+  contents: read
+jobs:
+  word-master:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CIKGULAJU_RPH_BLACK_TYPE_ENABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-web-premium.txt 'Flask>=3,<4' requests pypdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation fonts-crosextra-carlito
+      - run: |
+          export PYTHONPATH=.
+          for check in test_rph_black_type.py test_english_y2_native_relayout_20261207.py test_english_y5_reviewed_web_20261207.py test_psv_preview_a4.py test_bm_y3_release_http_20261207.py 'test_science_y23_ordinary_*.py'; do
+            if ! compgen -G "tests/$check" >/dev/null; then echo "Missing tests/$check"; exit 1; fi
+            python -m unittest discover -s tests -p "$check" -v || exit 1
+          done

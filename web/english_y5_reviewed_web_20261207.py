@@ -211,4 +211,6 @@ def render_word(data, target):
         shade(row.cells[0])
         line(row.cells[0],section["label"],bold=True,first=True)
         line(row.cells[1],section["value"],first=True)
+    from web.rph_black_type import apply as apply_house_type
+    apply_house_type(doc)
     doc.save(target)

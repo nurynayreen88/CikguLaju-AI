@@ -350,6 +350,8 @@ def render_word(r, target, teacher=None):
         "___ / ___ murid mencapai kriteria: "+_print(r["evidence"]).rstrip(".")+".\n"
         "___ murid memerlukan bimbingan. Tindakan susulan: ____________________")
     _p(t.cell(1,1),reflection,first=True,before=1,after=1)
+    from web.rph_black_type import apply as apply_house_type
+    apply_house_type(d)
     d.save(target)
 
 def document(year, n, fmt, teacher, root=ROOT):

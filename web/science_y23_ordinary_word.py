@@ -65,4 +65,6 @@ def render_word(record, fields, profile):
     for i,(key,label) in enumerate(zip(FIELDS,LABELS),2):
         put(t.cell(i,0),label,bold=True,fill=palette.label)
         put(t.cell(i,1).merge(t.cell(i,2)),fields[key] if key!="reflection" else fields[key] or "\n\n",activity=key=="activities")
+    from web.rph_black_type import apply as apply_house_type
+    apply_house_type(doc)
     out=BytesIO();doc.save(out);return out.getvalue()
