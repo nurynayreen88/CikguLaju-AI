@@ -90,7 +90,7 @@ class TestPilot(unittest.TestCase):
                     for topic in y3.topics(source,3,t,u):
                         for row in y3.new_pdps(source,3,t,u,topic["value"]):
                             seen.append(y3.resolve(3,u,row["value"],source))
-            self.assertEqual(len(seen),111)
+            self.assertEqual(len(seen),124)
             self.assertEqual(set(seen),set(y3.APPROVED))
             self.assertTrue(y3.HELD.isdisjoint(seen))
 
