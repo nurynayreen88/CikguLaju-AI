@@ -24,6 +24,7 @@ from flask import Blueprint, g, jsonify, request, send_file
 
 from web import native_telegram_ppki_client as ppki
 from web import bm_y2_ordinary_release_20261206 as bm_release
+from web import bm_y3_ordinary_review_pilot_20261207 as bm_y3_pilot
 from web import native_telegram_sjkc_math_client as sjkc
 from web import native_telegram_sjkt_math_client as sjkt
 from web.english_rpt_2027_http import _account, _has_paid_access
@@ -875,6 +876,14 @@ def create_blueprint():
         # BM's REAL Telegram flow uses verified_pdp_sequence, NOT rpt_entries.
         # Never reinterpret an opaque BM PdP token as an RPT row ID.
         if subject == "BM":
+            if token.startswith(bm_y3_pilot.PREFIX):
+                from web.authoritative_curriculum_source import SharedSourceUnavailable
+                try:
+                    n = bm_y3_pilot.resolve(year, unit, token)
+                except (SharedSourceUnavailable, ValueError):
+                    return None, (jsonify({"error": "PdP BM Tahun 3 ini belum tersedia.", "code": "BM_Y3_PILOT_NOT_AVAILABLE"}), 503)
+                return {"source": bm_y3_pilot.SOURCE, "year": year, "subject": subject,
+                        "unit": unit, "lesson": n, "teacher": teacher}, None
             if token.startswith(bm_release.PREFIX):
                 from web.authoritative_curriculum_source import SharedSourceUnavailable
                 try:
@@ -1090,6 +1099,7 @@ def create_blueprint():
         result={"available": True, "generator": (
                     "pi-premium-private" if selected.get("source") == "pi-696-private-bundle"
                     else "bm-y2-ordinary-reviewed" if selected.get("source") == bm_release.SOURCE
+                    else "bm-y3-ordinary-reviewed" if selected.get("source") == bm_y3_pilot.SOURCE
                     else "telegram-native"),
                 "download_allowed": allowed, "access_status": access}
         # Preserve the existing JSON contract for English/BM/PI/other users.
@@ -1166,11 +1176,12 @@ def create_blueprint():
                 document = request_document(selected["year"], selected["aquatics_v2_id"], fmt, selected["teacher"])
             elif school is not None:
                 document = school.request_document(selected, fmt)
-            elif selected.get("source") == bm_release.SOURCE:
+            elif selected.get("source") in {bm_release.SOURCE,bm_y3_pilot.SOURCE}:
                 try:
-                    document = bm_release.document(selected["lesson"], fmt, selected["teacher"])
+                    renderer = bm_release if selected.get("source") == bm_release.SOURCE else bm_y3_pilot
+                    document = renderer.document(selected["lesson"], fmt, selected["teacher"])
                 except Exception as exc:
-                    raise NativeRPHUnavailable("BM Year 2 reviewed document unavailable") from exc
+                    raise NativeRPHUnavailable("Reviewed BM document unavailable") from exc
             elif selected.get("source") == "telegram-native-bm-pdp":
                 from web.native_telegram_bm_rph_client import request_native_bm_rph
                 document = request_native_bm_rph(selected, fmt)
@@ -1252,7 +1263,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") != bm_release.SOURCE:
+        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1265,7 +1276,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not selected.get("aquatics_v2_id") and selected.get("source") != bm_release.SOURCE:
+        if not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
@@ -1321,6 +1332,7 @@ def create_blueprint():
         response.headers["X-RPH-Generator"] = (
             "pi-premium-private" if selected.get("source") == "pi-696-private-bundle"
             else "bm-y2-ordinary-reviewed" if selected.get("source") == bm_release.SOURCE
+                    else "bm-y3-ordinary-reviewed" if selected.get("source") == bm_y3_pilot.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1457,6 +1469,7 @@ def create_blueprint():
         response.headers["X-RPH-Generator"] = (
             "pi-premium-private" if selected.get("source") == "pi-696-private-bundle"
             else "bm-y2-ordinary-reviewed" if selected.get("source") == bm_release.SOURCE
+                    else "bm-y3-ordinary-reviewed" if selected.get("source") == bm_y3_pilot.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1862,3 +1875,4 @@ def create_blueprint():
                          download_name=f"CikguLaju_English_Y{year}_Lesson_{number:03d}_Track_{track}.{extension}")
 
     return bp
+
