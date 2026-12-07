@@ -47,14 +47,14 @@ class TestPilot(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     y3.resolve(3,"Unit 1: Keluarga Cergas",f"bm3rph-{n:03}",Native())
 
-    def test_words_keep_teacher_data_and_footer(self):
+    def test_words_keep_teacher_data_and_clean_release_footer(self):
         with patch.dict(os.environ,{y3.FLAG:"1"}):
             for n,r in y3.APPROVED.items():
                 d=Document(io.BytesIO(y3.word(n,{"class":"3 Bijak","date":"11/01/2027","students":"27","time":"08:00 - 09:00","reflection":"20 murid mencapai kriteria."})))
                 content="\n".join(c.text for table in d.tables for row in table.rows for c in row.cells)
                 for value in (r["title"], "3 Bijak","11/01/2027","08:00 - 09:00","20 murid mencapai kriteria.",r["sp"]):
                     self.assertIn(value,content)
-                self.assertIn("Bukan untuk edaran".upper(),d.sections[0].footer.paragraphs[0].text)
+                self.assertEqual(d.sections[0].footer.paragraphs[0].text,"")
 
     def test_shared_year2_layout_signature(self):
         with patch.dict(os.environ,{y3.FLAG:"1"}):

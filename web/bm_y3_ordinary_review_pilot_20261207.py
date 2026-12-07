@@ -1,18 +1,17 @@
-"""Opt-in staging only: 25 BM SK Year 3 editorially checked pilot lessons."""
+"""Reviewed BM SK Year 3 ordinary RPH release; native choices remain intact."""
 import os,re,json
 from datetime import date
 from io import BytesIO
 from pathlib import Path
-from web.bm_y3_format_20261207 import render_word
 
 SOURCE="bm-y3-ordinary-reviewed"
-FLAG="CIKGULAJU_BM_Y3_ORDINARY_PILOT_ENABLED"
+FLAG="CIKGULAJU_BM_Y3_ORDINARY_RELEASE_ENABLED"
 PREFIX="bm3rph-"
 ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/"audits/bm_y3_ordinary_review_pilot_20261207.json").read_text())
 APPROVED={r["pdp"]:r for r in d["records"]}
 HELD=set(d["held"])
-if (d["status"]!="EDITORIAL_REVIEW_PILOT_ONLY" or len(d["records"])!=25 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 49}
+if (d["status"]!="EDITORIAL_CONTENT_PASS_ORDINARY" or len(d["records"])!=25 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 49}
         or len(HELD)!=28 or not HELD.isdisjoint(APPROVED)
         or any("pkjr" in r["title"].casefold() for r in APPROVED.values())):
     raise ValueError("BM Year 3 staging allowlist changed")
@@ -24,7 +23,7 @@ HEADS=("Set Induksi","Aktiviti 1","Aktiviti 2","Aktiviti 3","Penutup")
 TIMES=(5,15,20,15,5)
 
 def enabled():
-    return os.environ.get(FLAG, "0") == "1"
+    return os.environ.get(FLAG, "1") == "1"
 
 def normalized(value):
     return " ".join(re.sub(r"^(?:tema|unit)\s+\d+\s*[:.\-–]?\s*", "", str(value).strip(), flags=re.I).casefold().split())
@@ -145,8 +144,9 @@ def word(n,teacher):
         actual=date.fromisoformat(src)
         teacher["date"]=actual.strftime("%d/%m/%Y")
         teacher["day"]=("Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu","Ahad")[actual.weekday()]
+    from web.bm_y3_format_20261207 import render_word
     output=BytesIO()
-    render_word(APPROVED[n],output,teacher,pilot=True)
+    render_word(APPROVED[n],output,teacher,release=True)
     return output.getvalue()
 
 def document(n,fmt,teacher):

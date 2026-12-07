@@ -3826,7 +3826,7 @@ async function checkRphAvailability(){
   }else{
    downloadStatus.textContent=body.status&&body.status.includes("DRAF")?
      "RPH tersedia. Kandungan masih dalam semakan.":
-     (body.generator==="pi-premium-private" ? "RPH Pendidikan Islam tersedia untuk dimuat turun." : body.generator==="bm-y2-ordinary-reviewed" ? "RPH BM Tahun 2 telah disemak dan tersedia." : body.generator==="bm-y3-ordinary-reviewed" ? "Pratonton semakan RPH BM Tahun 3 tersedia." : "RPH disahkan tersedia melalui Telegram.");
+     (body.generator==="pi-premium-private" ? "RPH Pendidikan Islam tersedia untuk dimuat turun." : body.generator==="bm-y2-ordinary-reviewed" ? "RPH BM Tahun 2 telah disemak dan tersedia." : body.generator==="bm-y3-ordinary-reviewed" ? "RPH BM Tahun 3 telah disemak dan tersedia." : "RPH disahkan tersedia melalui Telegram.");
    updateSelectionHelp("Selepas melengkapkan maklumat RPH jika perlu, tekan Jana Bahan.");
   }
   if(!materialPanel.hidden)void populateMaterialList();

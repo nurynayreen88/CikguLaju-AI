@@ -6,7 +6,7 @@ from web.kp2027_bm_premium_candidate_20261204 import _table, _xml, _p, _gap, _bo
 SKILL={"1":"Mendengar dan Bertutur","2":"Membaca","3":"Menulis","4":"Seni Bahasa","5":"Tatabahasa"}
 ACT_DEFAULT=("Bimbingan kemahiran","Latihan berfokus","Pentaksiran dan pengukuhan")
 
-def render_word(r,target,teacher=None,pilot=False):
+def render_word(r,target,teacher=None,pilot=False,release=False):
     teacher=teacher or {}
     d=Document();sec=d.sections[0]
     sec.page_width=Cm(21);sec.page_height=Cm(29.7)
@@ -59,5 +59,7 @@ def render_word(r,target,teacher=None,pilot=False):
     _p(foot.cell(1,1),reflection,first=True)
     f=sec.footer.paragraphs[0];f.alignment=1
     msg="PRATONTON SEMAKAN — BUKAN UNTUK EDARAN" if pilot else ("CALON SEMAKAN SUMBER DAN CETAK" if r["reviewed_source"] else "DRAF SEMAKAN CETAKAN — PADANAN SUMBER BELUM DIMUKTAMADKAN")
-    stamp=f.add_run(msg);stamp.font.size=Pt(8)
+    if release and (pilot or not r.get("reviewed_source")):raise ValueError("Unreviewed BM3 document")
+    if not release:
+        stamp=f.add_run(msg);stamp.font.size=Pt(8)
     d.save(target)
