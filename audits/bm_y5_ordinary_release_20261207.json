@@ -28,21 +28,6 @@
   ],
   "pending": [
     36,
-    132,
-    133,
-    135,
-    136,
-    137,
-    138,
-    140,
-    141,
-    142,
-    144,
-    145,
-    146,
-    147,
-    148,
-    149,
     150,
     152,
     153,
@@ -5438,6 +5423,726 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Beri pilihan kata kerja aktif dan pasif untuk dua contoh.",
       "enr": "Pilih satu bentuk untuk notis kelas dan berikan sebab.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 132,
+      "pdp": 132,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Ekonomi Dinamik",
+      "title": "Cara Kami",
+      "page": "168",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 — Bertutur untuk menyatakan pertimbangan dan keputusan tentang bahan multimedia secara bertatasusila mengikut konteks",
+      "objective": "menyatakan keputusan tentang cara membantu keluarga berjimat dengan dua pertimbangan berdasarkan perbualan digital dan bahasa santun",
+      "act_titles": [
+        "Teliti perbualan digital",
+        "Banding dua tindakan berjimat",
+        "Nyatakan pilihan secara santun"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi perbualan Farisha dengan rakan dalam buku.",
+          "Murid nyatakan tujuan perbualan tersebut."
+        ],
+        [
+          "Guru modelkan beza cadangan yang boleh dilakukan sendiri dengan cadangan yang memerlukan keluarga.",
+          "Murid ambil dua butiran daripada mesej."
+        ],
+        [
+          "Pasangan bandingkan dua cadangan dari segi keperluan dan kemudahan melaksanakannya.",
+          "Murid berlatih bahasa santun untuk menyatakan perbezaan pandangan."
+        ],
+        [
+          "Murid nyatakan keputusan dan berikan dua pertimbangan berdasarkan bahan.",
+          "Guru catat kaitan alasan dengan mesej dan kesantunan ujaran."
+        ],
+        [
+          "Murid sebut satu tindakan yang boleh dipertimbangkan semula jika keadaan berubah.",
+          "Guru rumus cara bertutur apabila membuat pilihan."
+        ]
+      ],
+      "materials": "Paparan perbualan buku dan kad kriteria",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 168",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan dua pilihan dan bank kata alasan.",
+      "enr": "Bandingkan keputusan untuk dua situasi keluarga rekaan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 133,
+      "pdp": 133,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Ekonomi Dinamik",
+      "title": "Pembelian Tanpa Tunai",
+      "page": "169",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 — Membaca dan memahami maklumat tersurat dan tersirat untuk memberikan respons",
+      "objective": "mengenal pasti dua maklumat tersurat dan dua maklumat tersirat serta memberi dua respons dengan bukti daripada teks",
+      "act_titles": [
+        "Bezakan fakta dan inferens",
+        "Banding cara pembelian",
+        "Beri respons berasaskan bukti"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar situasi pembelian tanpa tunai.",
+          "Murid sebut kaedah pembayaran yang dikenali."
+        ],
+        [
+          "Guru modelkan inferens mudah daripada situasi dalam teks.",
+          "Murid menandakan bahagian yang menyokong inferens."
+        ],
+        [
+          "Pasangan isi jadual tentang butiran jelas dan perkara yang boleh disimpulkan.",
+          "Murid membandingkan bukti tentang dua situasi pembelian."
+        ],
+        [
+          "Murid catat dua fakta, dua inferens dan dua respons yang berasas.",
+          "Guru semak rujukan setiap respons kepada teks."
+        ],
+        [
+          "Murid jelaskan bagaimana pendapatnya berubah selepas membaca.",
+          "Guru rumus beza pendapat dan bukti."
+        ]
+      ],
+      "materials": "Petikan buku dan jadual fakta–inferens",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 169",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu fakta dan dua inferens pilihan.",
+      "enr": "Pertahankan respons lain bagi situasi yang mempunyai kekangan berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 135,
+      "pdp": 135,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Ekonomi Dinamik",
+      "title": "Sediakan Payung Sebelum Hujan",
+      "page": "171",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.1 — Mengubah suai puisi dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengubah suai satu rangkap puisi bertema persediaan kewangan dengan diksi santun dan mempersembahkannya mengikut bentuk asal",
+      "act_titles": [
+        "Kenal mesej dan pola puisi",
+        "Gubah rangkap secara berpandu",
+        "Persembahkan rangkap"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk Sediakan Payung sebelum Hujan.",
+          "Murid jelaskan maksud kiasan dalam satu situasi."
+        ],
+        [
+          "Guru modelkan perubahan kata dalam satu baris sambil mengekalkan mesej dan pola puisi asal.",
+          "Murid mencadangkan kata ganti yang sesuai."
+        ],
+        [
+          "Pasangan ubah suai satu rangkap menggunakan bank diksi.",
+          "Murid semak kesantunan, kelancaran dan kaitan dengan persediaan."
+        ],
+        [
+          "Murid mempersembahkan rangkap yang digubah dan nyatakan mesejnya.",
+          "Guru catat sejauh mana pola dan maksud dipelihara."
+        ],
+        [
+          "Murid beri satu komen santun terhadap persembahan rakan.",
+          "Guru simpulkan bagaimana pilihan kata menguatkan mesej."
+        ]
+      ],
+      "materials": "Puisi buku, kad diksi dan rangka rangkap",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 171",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Isi dua ruang diksi dalam rangkap separa lengkap.",
+      "enr": "Gubah rangkap tentang persediaan bagi situasi sekolah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 136,
+      "pdp": 136,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Ekonomi Dinamik",
+      "title": "Rancang Kewangan Keluarga",
+      "page": "172",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 — Memahami dan menggunakan kata tugas mengikut konteks",
+      "objective": "menggunakan dua kata pemeri, dua kata penguat dan dua kata bantu dengan tepat dalam enam ayat",
+      "act_titles": [
+        "Kenal kategori kata tugas",
+        "Pilih kata untuk jadual perbelanjaan",
+        "Enam ayat berdasarkan situasi"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi simpanan tetap dan kecemasan dalam buku.",
+          "Murid bezakan tujuan yang dinyatakan."
+        ],
+        [
+          "Guru bandingkan contoh ialah atau adalah, penguat dan bantu dalam ayat.",
+          "Murid klasifikasikan kata tanpa menukarkan tujuan ayat."
+        ],
+        [
+          "Pasangan melengkapkan enam jalur ayat tentang keperluan rekaan menggunakan bank kata.",
+          "Murid terangkan sebab pilihan bagi setiap kategori."
+        ],
+        [
+          "Murid bina enam ayat menggunakan dua contoh setiap jenis kata tugas.",
+          "Guru semak padanan dengan konteks dan struktur ayat."
+        ],
+        [
+          "Murid baiki satu ayat yang menggunakan kata tugas salah.",
+          "Guru rumus fungsi ketiga-tiga kategori."
+        ]
+      ],
+      "materials": "Jalur ayat dan bank kata tugas",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 172",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan papan kategori dengan satu contoh bagi setiap jenis.",
+      "enr": "Tulis perenggan pendek yang menggabungkan ketiga-tiga jenis kata tugas.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 137,
+      "pdp": 137,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berwawasan",
+      "title": "Inovasi Pemasaran",
+      "page": "173",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.2 — Bertutur dan menghuraikan maklumat tersurat dan tersirat yang dikenal pasti dengan menggunakan idea yang kritis dan kreatif",
+      "objective": "menghuraikan dua maklumat tersurat dan dua tafsiran tentang promosi produk dengan alasan yang berpandukan bahan",
+      "act_titles": [
+        "Tafsir bahan promosi",
+        "Fakta, tafsiran dan cadangan",
+        "Huraikan idea kepada rakan"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar atau bahan promosi seperti dalam buku.",
+          "Murid nyatakan ciri yang dilihat dahulu."
+        ],
+        [
+          "Guru modelkan beza butiran yang tertera dengan kesimpulan tentang sasaran iklan.",
+          "Murid cari satu petunjuk visual atau teks."
+        ],
+        [
+          "Pasangan memilih dua bukti dan merancang satu cadangan penambahbaikan promosi.",
+          "Murid jelaskan mengapa cadangan itu sesuai."
+        ],
+        [
+          "Murid huraikan dua fakta dan dua tafsiran secara lisan dengan alasan.",
+          "Guru semak kaitan hujah dengan bahan."
+        ],
+        [
+          "Murid dengar cadangan berbeza dan nyatakan satu kekuatan.",
+          "Guru tekankan cara menghuraikan idea tanpa mereka fakta."
+        ]
+      ],
+      "materials": "Paparan promosi buku dan jadual bukti–inferens",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 173",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan soalan berpandu tentang sasaran dan tujuan.",
+      "enr": "Terangkan penambahbaikan bagi kumpulan pelanggan yang berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 138,
+      "pdp": 138,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berwawasan",
+      "title": "Mudahnya Ibu Berniaga",
+      "page": "174",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.2 — Membaca dan merujuk kamus serta media elektronik untuk mencari makna perkataan dan meneliti ejaan yang tepat mengikut susunan perkataan",
+      "objective": "menjelaskan maksud empat kata daripada bacaan dan menyemak empat ejaan mengikut susunan abjad",
+      "act_titles": [
+        "Teka kata daripada konteks",
+        "Semak makna dan ejaan",
+        "Kad glosari ringkas"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi ibu menjalankan perniagaan dalam buku.",
+          "Murid tekakan maksud satu kata berdasarkan ayat."
+        ],
+        [
+          "Guru tunjuk penggunaan kamus dan beza kata dasar dengan kata berimbuhan.",
+          "Murid tandakan kata yang akan disemak."
+        ],
+        [
+          "Pasangan cari empat entri dan pilih makna yang sesuai dengan ayat asal.",
+          "Murid merekod bentuk ejaan dan susunan abjad."
+        ],
+        [
+          "Murid hasilkan glosari empat kata bersama makna yang tepat.",
+          "Guru semak ejaan, turutan dan padanan makna."
+        ],
+        [
+          "Murid sebut satu sebab makna kamus perlu dipilih mengikut konteks.",
+          "Guru rangkum langkah semakan."
+        ]
+      ],
+      "materials": "Petikan buku, kamus dan templat glosari",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 174",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan huruf pertama dan dua makna pilihan.",
+      "enr": "Cari satu kata yang mempunyai dua makna dan beri contoh konteksnya.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 140,
+      "pdp": 140,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berwawasan",
+      "title": "Hobi Menjadi Wang",
+      "page": "176",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.2 — Mengubah suai cerita dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengolah dua unsur cerita tentang hobi menjadi perniagaan dengan bahasa santun dan mempersembahkan cerita dengan urutan jelas",
+      "act_titles": [
+        "Kenal masalah dan tindakan watak",
+        "Ubah dua unsur cerita",
+        "Persembahkan cerita baharu"
+      ],
+      "acts": [
+        [
+          "Rujuk dua watak yang berminat dalam kegiatan berlainan.",
+          "Murid pilih tindakan yang mendorong perkembangan cerita."
+        ],
+        [
+          "Guru modelkan cara mengubah latar dan tindakan tanpa kehilangan tema.",
+          "Murid kesan perkara yang berubah dan yang dikekalkan."
+        ],
+        [
+          "Kumpulan kecil menggunakan peta cerita untuk mengolah dua unsur.",
+          "Murid pilih ungkapan santun bagi dialog antara watak."
+        ],
+        [
+          "Murid persembahkan cerita olahan dan nyatakan dua unsur yang diubah.",
+          "Guru semak kelancaran, urutan dan bahasa untuk pengukuhan."
+        ],
+        [
+          "Murid pilih satu perubahan yang menjadikan cerita lebih meyakinkan.",
+          "Guru rumus kepentingan konsistensi jalan cerita."
+        ]
+      ],
+      "materials": "Bahan buku, peta cerita dan kad watak",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 176",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pilihan latar dan tindakan yang sesuai.",
+      "enr": "Ubah sudut pandang cerita kepada salah satu watak sampingan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 141,
+      "pdp": 141,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berwawasan",
+      "title": "Kompang Lima Beradik",
+      "page": "177",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.1 (i), (ii) Memahami dan menggunakan kata berimbuhan awalan dan akhiran mengikut konteks",
+      "objective": "mengelaskan enam kata berimbuhan awalan atau akhiran dan menggunakan empat kata dengan tepat dalam ayat",
+      "act_titles": [
+        "Cari kata dasar dalam cerita",
+        "Asingkan awalan dan akhiran",
+        "Ayat tentang kegiatan kompang"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk Kompang Lima Beradik.",
+          "Murid nyatakan contoh peranan setiap orang dalam kumpulan."
+        ],
+        [
+          "Guru tunjuk posisi imbuhan dengan mewarna kata dasar dan imbuhan.",
+          "Murid asingkan awalan daripada akhiran."
+        ],
+        [
+          "Pasangan klasifikasikan enam kata daripada bahan dan gunakan empat kata dalam konteks kegiatan kumpulan.",
+          "Murid semak kesesuaian imbuhan dengan ayat."
+        ],
+        [
+          "Murid serahkan klasifikasi serta empat ayat, dua bagi setiap kategori.",
+          "Guru semak bentuk kata dan penggunaannya."
+        ],
+        [
+          "Murid jelaskan bagaimana imbuhan mengubah fungsi satu kata.",
+          "Guru rumus cara mengenal imbuhan."
+        ]
+      ],
+      "materials": "Petikan buku, kad kata dan jalur imbuhan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 177",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua kad contoh dengan kata dasar ditandakan.",
+      "enr": "Bandingkan dua bentuk imbuhan daripada akar kata yang sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 142,
+      "pdp": 142,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berwawasan",
+      "title": "Kolam Pancing Ikan",
+      "page": "178",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.1 (iii), (iv) Memahami dan menggunakan kata berimbuhan apitan dan sisipan mengikut konteks",
+      "objective": "mengenal pasti contoh apitan dan sisipan serta menggunakan dua kata daripada setiap kategori dengan tepat",
+      "act_titles": [
+        "Bezakan apitan dan sisipan",
+        "Padankan kata dengan konteks",
+        "Empat ayat untuk kolam pancing"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi kolam pancing buku.",
+          "Murid nyatakan peranan pengunjung dan pengusaha."
+        ],
+        [
+          "Guru tunjuk beza imbuhan yang mengapit kata dasar dengan imbuhan yang masuk ke dalam bentuk kata.",
+          "Murid tanda kedudukan imbuhan pada contoh yang disahkan."
+        ],
+        [
+          "Pasangan memilih kad kata apitan atau sisipan berdasarkan ayat situasi.",
+          "Murid sebut kata dasar apabila mudah dikesan."
+        ],
+        [
+          "Murid bina empat ayat dengan dua kata bagi setiap kategori daripada bank kata sah.",
+          "Guru semak kategori dan kesesuaian penggunaan."
+        ],
+        [
+          "Murid perbetul satu contoh kata yang disalahkelaskan.",
+          "Guru tekankan semakan bentuk sisipan dalam kamus."
+        ]
+      ],
+      "materials": "Petikan buku, bank kata sah dan jalur kedudukan imbuhan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 178",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Warnakan kedudukan imbuhan dan beri pemula ayat.",
+      "enr": "Bina satu kapsyen dengan dua bentuk imbuhan berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 144,
+      "pdp": 144,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Pintar Kewangan",
+      "title": "Kenali Wang Kita",
+      "page": "180",
+      "skill": "Membaca",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan multimedia.",
+      "sp": "2.2.1 — Membaca dan memahami maklumat berdasarkan bahan multimedia untuk membuat pertimbangan dan keputusan",
+      "objective": "memilih tindakan yang sesuai berdasarkan maklumat bacaan tentang ciri wang dan memberikan dua justifikasi daripada bahan",
+      "act_titles": [
+        "Cari maklumat pada paparan",
+        "Padankan kaedah dengan petunjuk",
+        "Pilihan tindakan dengan bukti"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan pendidikan tentang ciri wang daripada buku.",
+          "Murid sebut satu perkara yang ingin disahkan apabila memeriksanya."
+        ],
+        [
+          "Guru tunjuk cara membaca tajuk, label dan petunjuk pada paparan.",
+          "Murid tandakan langkah yang sesuai dengan persoalan yang diberi."
+        ],
+        [
+          "Pasangan padankan kad situasi dengan maklumat dalam paparan.",
+          "Murid bandingkan dua tindakan yang boleh dipertimbangkan."
+        ],
+        [
+          "Murid pilih satu tindakan dan tulis dua alasan berdasarkan bahagian bacaan.",
+          "Guru semak kebolehkesanan bukti tanpa menguji wang sebenar."
+        ],
+        [
+          "Murid jelaskan bagaimana label membantu membuat keputusan.",
+          "Guru ringkaskan cara merujuk maklumat sahih."
+        ]
+      ],
+      "materials": "Infografik dalam buku dan kad situasi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 180",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Hadkan kepada dua petunjuk dalam bahagian bergambar.",
+      "enr": "Nilai satu dakwaan yang tidak disokong oleh infografik.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 145,
+      "pdp": 145,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Pintar Kewangan",
+      "title": "Jadilah Pengguna Bijak",
+      "page": "181",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.4 — Menulis teks prosa yang diimlakkan",
+      "objective": "menulis satu perenggan prosa lima ayat yang diimlak dengan sekurang-kurangnya empat ayat tepat dari segi ejaan dan tanda baca",
+      "act_titles": [
+        "Kenal kata kunci resit dan pembelian",
+        "Latih ayat latihan secara bersegmen",
+        "Imlak perenggan individu"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Jadilah Pengguna Bijak dan contoh resit rekaan.",
+          "Murid nyatakan satu semakan asas selepas membeli."
+        ],
+        [
+          "Guru modelkan imlak menggunakan ayat latihan yang berasingan daripada penilaian.",
+          "Murid mengenal jeda di akhir ayat."
+        ],
+        [
+          "Pasangan semak dua ayat latihan dari segi ejaan dan tanda baca.",
+          "Murid membaiki perkataan yang telah dikenal pasti."
+        ],
+        [
+          "Murid tulis perenggan prosa lima ayat yang dibacakan tanpa melihat teks.",
+          "Guru menyemak ketepatan sekurang-kurangnya empat ayat."
+        ],
+        [
+          "Murid baiki satu pola kesalahan yang dikenal pasti.",
+          "Guru imbas strategi mendengar sebelum menulis."
+        ]
+      ],
+      "materials": "Resit rekaan, teks imlak guru dan buku latihan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 181",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Imlakkan satu ayat berasingan dalam beberapa frasa.",
+      "enr": "Buat semakan kendiri bagi ejaan kata majmuk dalam perenggan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 146,
+      "pdp": 146,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Pintar Kewangan",
+      "title": "Hemat Berbelanja",
+      "page": "182",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.3 — Mengubah suai seni kata lagu dengan menggunakan diksi yang sesuai dan mempersembahkannya dengan gaya yang kreatif",
+      "objective": "mengubah suai satu rangkap seni kata lagu dengan diksi tentang perbelanjaan berhemat dan mempersembahkannya secara kreatif",
+      "act_titles": [
+        "Kenal mesej dan rentak lagu",
+        "Tukar kata tanpa mengganggu rentak",
+        "Persembahkan rangkap olahan"
+      ],
+      "acts": [
+        [
+          "Guru perdengarkan melodi contoh dalam buku dan paparkan tajuk.",
+          "Murid nyatakan mesej yang hendak disampaikan."
+        ],
+        [
+          "Guru modelkan cara menggantikan frasa dengan bilangan suku kata yang hampir sama.",
+          "Murid ketik rentak sambil menguji frasa pilihan."
+        ],
+        [
+          "Kumpulan olah satu rangkap tentang tabiat berbelanja berhemat.",
+          "Murid semak diksi, kesantunan dan kesesuaian dengan irama."
+        ],
+        [
+          "Murid mempersembahkan rangkap dengan satu unsur kreatif yang menyokong mesej.",
+          "Guru catat kejelasan mesej dan padanan kata dengan rentak."
+        ],
+        [
+          "Murid beri satu maklum balas yang sopan tentang persembahan rakan.",
+          "Guru rumus kesan diksi terhadap mesej lagu."
+        ]
+      ],
+      "materials": "Lagu rujukan buku, jalur suku kata dan kad nilai",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 182",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Isikan dua ruang dalam rangkap separa lengkap.",
+      "enr": "Persembahkan mesej sama menggunakan perubahan tempo yang sesuai.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 147,
+      "pdp": 147,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Pintar Kewangan",
+      "title": "Lawatan Celik Wang",
+      "page": "183",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.2 — Memahami dan menggunakan kata majmuk mengikut konteks",
+      "objective": "mengelaskan enam kata majmuk mengikut jenis yang dirujuk dan membina tiga ayat dengan kata majmuk yang sesuai",
+      "act_titles": [
+        "Kenal bentuk dan makna kata majmuk",
+        "Padankan kata dengan situasi lawatan",
+        "Bina tiga ayat"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan lawatan celik wang dalam buku.",
+          "Murid pilih satu benda atau aktiviti daripada gambar."
+        ],
+        [
+          "Guru modelkan perbezaan bentuk kata majmuk bebas, mantap atau kiasan menggunakan contoh sah.",
+          "Murid menanda cara ejaan dan maksud dalam konteks."
+        ],
+        [
+          "Pasangan mengelaskan enam kad perkataan dan padankan kad dengan konteks yang munasabah.",
+          "Murid membandingkan satu pasangan yang mudah dikelirukan."
+        ],
+        [
+          "Murid bina tiga ayat tentang lawatan menggunakan tiga kata majmuk tepat.",
+          "Guru semak ejaan dan penggunaan kata mengikut situasi."
+        ],
+        [
+          "Murid terangkan satu alasan memilih kata tersebut.",
+          "Guru rumus bagaimana konteks menentukan maksud."
+        ]
+      ],
+      "materials": "Bahan lawatan dan kad kata majmuk yang disemak",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 183",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri carta kategori dengan satu contoh setiap jenis.",
+      "enr": "Sunting kapsyen lawatan yang mempunyai satu kesalahan ejaan dan satu kesalahan makna.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 148,
+      "pdp": 148,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Pintar Kewangan",
+      "title": "Pintar Merancang",
+      "page": "184",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 — Memahami dan menggunakan kata ganda mengikut konteks",
+      "objective": "mengelaskan enam kata ganda daripada tiga jenis dan membina tiga ayat dengan satu contoh bagi setiap jenis",
+      "act_titles": [
+        "Kesan bahagian kata yang diulang",
+        "Susun tiga kumpulan kata ganda",
+        "Tiga ayat tentang perancangan"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi murid merancang perbelanjaan dalam buku.",
+          "Murid kenal satu tindakan yang dilakukan berulang kali."
+        ],
+        [
+          "Guru modelkan perbezaan kata ganda penuh, separa dan berentak.",
+          "Murid tandakan pola pengulangan pada kad contoh."
+        ],
+        [
+          "Pasangan asingkan enam contoh sah mengikut jenis dan semak ejaan pada buku atau kamus.",
+          "Murid terangkan pola satu contoh kepada rakan."
+        ],
+        [
+          "Murid bina satu ayat bagi setiap jenis kata ganda dalam konteks perancangan.",
+          "Guru semak pola, ejaan dan kesesuaian makna."
+        ],
+        [
+          "Murid perbetul satu pengelasan yang mengelirukan.",
+          "Guru ringkaskan petunjuk utama ketiga-tiga jenis."
+        ]
+      ],
+      "materials": "Petikan buku dan kad tiga kategori",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 184",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Warnakan bahagian berulang dalam dua contoh.",
+      "enr": "Tulis dialog pendek yang menggunakan ketiga-tiga jenis.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 149,
+      "pdp": 149,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Pintar Kewangan",
+      "title": "Mudahnya Menyimpan Wang",
+      "page": "186",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 — Membaca dan memahami maklumat tersurat dan tersirat untuk memberikan respons",
+      "objective": "mengemukakan dua fakta dan dua inferens daripada bahan tentang menyimpan wang dan memberi dua respons berdasarkan bukti",
+      "act_titles": [
+        "Bezakan fakta dan inferens",
+        "Cari petunjuk dalam bahan",
+        "Respons untuk situasi rekaan"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan pengayaan tentang amalan menyimpan wang.",
+          "Murid pilih satu butiran yang mudah dikesan."
+        ],
+        [
+          "Guru modelkan beza maklumat yang dinyatakan dengan kesimpulan daripada susunan maklumat.",
+          "Murid kenal petunjuk untuk satu inferens."
+        ],
+        [
+          "Pasangan catat dua fakta dan dua inferens menggunakan jadual jejak bukti.",
+          "Murid semak bahawa inferens bukan tekaan bebas."
+        ],
+        [
+          "Murid memberi dua respons tentang pilihan watak rekaan berdasarkan apa yang dibaca.",
+          "Guru semak bahawa fakta, inferens dan respons mudah dibezakan."
+        ],
+        [
+          "Murid jelaskan satu bukti yang mengubah jawapan awalnya.",
+          "Guru rumus peranan bukti dalam respons."
+        ]
+      ],
+      "materials": "Bahan pengayaan buku, jadual jejak bukti dan kad situasi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 186",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan perenggan yang memberi petunjuk bagi setiap respons.",
+      "enr": "Berikan respons kedua apabila keutamaan watak berubah.",
       "reviewed_source": true
     }
   ]
