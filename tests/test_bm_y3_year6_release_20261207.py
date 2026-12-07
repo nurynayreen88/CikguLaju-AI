@@ -26,8 +26,8 @@ class TestY6Catalogue(unittest.TestCase):
                             self.assertNotIn(n,seen)
                             seen.add(n)
             self.assertEqual(seen,set(y6.APPROVED))
-            self.assertEqual(len(seen),33)
-            self.assertEqual(len(y6.PENDING),111)
+            self.assertEqual(len(seen),67)
+            self.assertEqual(len(y6.PENDING),77)
             self.assertEqual(len(y6.HELD),21)
             for n in (y6.HELD | y6.PENDING):
                 with self.assertRaises(ValueError):
