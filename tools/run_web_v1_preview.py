@@ -372,6 +372,8 @@ def options():
                             from web import bm_y4_ordinary_release_20261207 as bm_release
                         elif year == 5:
                             from web import bm_y5_ordinary_release_20261207 as bm_release
+                        elif year == 6:
+                            from web import bm_y6_ordinary_release_20261207 as bm_release
                         theme, unit, topic = (request.args.get(key, "") for key in ("theme", "unit", "topic"))
                         from web import bm_pkjr_catalogue_20261207 as pkjr
                         if kind == "bm-themes":

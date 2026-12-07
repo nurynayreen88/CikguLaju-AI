@@ -608,7 +608,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .landing-actions a:focus-visible{outline:3px solid #a95811;outline-offset:3px}
 .landing-intro .landing-small{font-size:.83rem;line-height:1.45;margin:0}
 .landing-flow{background:#123d3b;border:1px solid #123d3b;border-radius:17px;padding:20px;color:#f4fffc}
-.landing-flow>span{color:#9fe2ce}
+.landing-flow-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.landing-flow-heading span{color:#9fe2ce;font-size:.72rem;letter-spacing:.10em;font-weight:800}.landing-flow .login-brand{margin:0;flex:0 0 auto}
 .landing-flow ol{list-style:none;counter-reset:landing-step;display:grid;gap:14px;padding:0;margin:14px 0 0}
 .landing-flow li{counter-increment:landing-step;position:relative;padding-left:35px;line-height:1.3}
 .landing-flow li:before{content:counter(landing-step);position:absolute;left:0;top:1px;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#d4f0e7;color:#164b40;font-weight:800;font-size:.8rem}
@@ -641,7 +641,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <p class="landing-small">Pengguna baharu mendapat <strong>10 janaan RPH percuma</strong>, dikongsi antara Web dan Telegram.</p>
  </div>
  <aside class="landing-flow" aria-label="Cara menggunakan CikguLaju">
-  <span>MULA DI SINI</span>
+  <div class="landing-flow-heading"><span>MULA DI SINI</span><img class="login-brand" src="/assets/cikgulaju-logo.svg" width="40" height="40" alt="" decoding="async"></div>
   <ol>
    <li><strong>Pilih kelas dan subjek</strong><small>Mulakan dengan bahan yang sepadan dengan tahap murid.</small></li>
    <li><strong>Pilih tajuk atau PdP</strong><small>Lihat RPH dan bahan yang tersedia untuk pilihan itu.</small></li>
@@ -3279,7 +3279,7 @@ async function populateMaterialList(){
    const data=await result.json().catch(()=>({}));
    if(!isCurrent())return;
    if(updateRphTrialFromDenial(data))return;
-   if(result.ok&&data.available===true&&["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed"].includes(data.generator)){
+   if(result.ok&&data.available===true&&["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed"].includes(data.generator)){
     verifiedRphKey=key;
     verifiedRphFormats=Array.isArray(data.formats)?
       data.formats.filter(f=>["word","pdf"].includes(f)):["word","pdf"];
@@ -3878,7 +3878,7 @@ async function checkRphAvailability(){
      body.error||"RPH bagi Lesson/PdP ini belum tersedia.");
   }
   const body=await response.json();
-  if(body.available!==true||!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed"].includes(body.generator))
+  if(body.available!==true||!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed"].includes(body.generator))
    throw Error("Sumber RPH belum tersedia.");
   const formats=Array.isArray(body.formats)?body.formats.filter(f=>["word","pdf"].includes(f)):["word","pdf"];
   if(!formats.length)throw Error("Tiada format RPH disahkan untuk PdP ini.");
@@ -3894,7 +3894,7 @@ async function checkRphAvailability(){
   }else{
    downloadStatus.textContent=body.status&&body.status.includes("DRAF")?
      "RPH tersedia. Kandungan masih dalam semakan.":
-     (body.generator==="pi-premium-private" ? "RPH Pendidikan Islam tersedia untuk dimuat turun." : body.generator==="bm-y2-ordinary-reviewed" ? "RPH BM Tahun 2 telah disemak dan tersedia." : body.generator==="bm-y3-ordinary-reviewed" ? "RPH BM Tahun 3 telah disemak dan tersedia." : body.generator==="bm-y5-ordinary-reviewed" ? "RPH BM Tahun 5 tersedia dalam Word dan PDF." : body.generator==="bm-y4-ordinary-reviewed" ? "RPH BM Tahun 4 tersedia dalam Word dan PDF." : body.generator==="bm-pkjr-reviewed" ? "RPH PKJR tersedia dalam Word dan PDF." : "RPH disahkan tersedia melalui Telegram.");
+     (body.generator==="pi-premium-private" ? "RPH Pendidikan Islam tersedia untuk dimuat turun." : body.generator==="bm-y2-ordinary-reviewed" ? "RPH BM Tahun 2 telah disemak dan tersedia." : body.generator==="bm-y3-ordinary-reviewed" ? "RPH BM Tahun 3 telah disemak dan tersedia." : body.generator==="bm-y6-ordinary-reviewed" ? "RPH BM Tahun 6 tersedia dalam Word dan PDF." : body.generator==="bm-y5-ordinary-reviewed" ? "RPH BM Tahun 5 tersedia dalam Word dan PDF." : body.generator==="bm-y4-ordinary-reviewed" ? "RPH BM Tahun 4 tersedia dalam Word dan PDF." : body.generator==="bm-pkjr-reviewed" ? "RPH PKJR tersedia dalam Word dan PDF." : "RPH disahkan tersedia melalui Telegram.");
    updateSelectionHelp("Selepas melengkapkan maklumat RPH jika perlu, tekan Jana Bahan.");
   }
   if(!materialPanel.hidden)void populateMaterialList();
@@ -3933,7 +3933,7 @@ async function generateRphFile(format){
   const mime=response.headers.get("content-type")||"";
   if(!mime.includes(isPdf?"application/pdf":"wordprocessingml"))
     throw Error("Format dokumen RPH tidak sah.");
-  if(!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed"].includes(response.headers.get("X-RPH-Generator")))
+  if(!["telegram-native","pi-premium-private","bm-y2-ordinary-reviewed","bm-y3-ordinary-reviewed","bm-pkjr-reviewed","bm-y4-ordinary-reviewed","bm-y5-ordinary-reviewed","bm-y6-ordinary-reviewed"].includes(response.headers.get("X-RPH-Generator")))
     throw Error("Dokumen bukan daripada penjana RPH yang disahkan.");
   const blob=await response.blob();
   if(blob.size<1000||blob.size>15*1024*1024)
