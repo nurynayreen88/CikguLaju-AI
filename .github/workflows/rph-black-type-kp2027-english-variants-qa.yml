@@ -1,0 +1,20 @@
+name: KP2027 English textbook and SJK typography staging QA
+on:
+  push:
+    branches: [qa/rph-black-type-english-variants-20261208]
+permissions:
+  contents: read
+jobs:
+  types:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-web-premium.txt 'Flask>=3,<4' requests pypdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_rph_black_type_kp2027_english_variants.py' -v

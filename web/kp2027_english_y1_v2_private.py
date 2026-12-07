@@ -6,6 +6,8 @@ from urllib.parse import urlencode
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from zipfile import ZipFile
 import json
+import os
+import re
 
 FLAG = "CIKGULAJU_KP2027_ENGLISH_Y1_V2_ENABLED"
 LABEL = "V2 (Text Book Based)"
@@ -22,6 +24,14 @@ class NoRedirect(HTTPRedirectHandler):
 
 def normalized(value):
     return " ".join(str(value).split())
+
+def contains_pdf_field(pdf_text, expected):
+    """Accept an existing hyphen when PDF layout wraps the compound word."""
+    wanted = normalized(expected)
+    return (wanted in normalized(pdf_text)
+            or ("-" in wanted and wanted in normalized(
+                re.sub(r"(?<=\w)-[^\S\r\n]*\r?\n[^\S\r\n]*(?=\w)", "-", pdf_text))))
+
 
 def assemble(parts):
     if not isinstance(parts,list) or len(parts)!=len(PART_BYTES):
@@ -177,15 +187,19 @@ def render_pair(number,fields,config,converter=None):
     row=rows[number]
     with ZipFile(BytesIO(raw)) as z:
         word,expected=personalize(verify_member(z,row,"word"),row,fields)
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_BOOK") == "1":
+        from web.rph_black_type import normalize_word_master
+        word = normalize_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=22)
     with fitz.open(stream=pdf,filetype="pdf") as doc:
         if len(doc)!=1 or abs(doc[0].rect.width-595.28)>2 or abs(doc[0].rect.height-841.89)>2:
             raise ValueError("Personalized RPH not one A4")
-        content=normalized(doc[0].get_text())
+        content=doc[0].get_text()
         for value in expected:
-            if value and normalized(value) not in content:
+            if value and not contains_pdf_field(content,value):
                 raise ValueError("Personalized PDF text parity")
         for block in doc[0].get_text("blocks"):
             if block[0]<5 or block[1]<5 or block[2]>doc[0].rect.width-5 or block[3]>doc[0].rect.height-5:
                 raise ValueError("Text outside safe bounds")
     return word,pdf
+

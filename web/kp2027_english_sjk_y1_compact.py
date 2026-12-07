@@ -7,6 +7,7 @@ from copy import deepcopy
 from functools import lru_cache
 from io import BytesIO
 import json
+import os
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -276,9 +277,9 @@ def verify_rph(pdf,expected):
         if len(doc)!=1 or abs(doc[0].rect.width-595.28)>2 or abs(doc[0].rect.height-841.89)>2:
             raise ValueError("SJK RPH page geometry")
         p=doc[0]
-        text=source.normalized(p.get_text())
+        text=p.get_text()
         for i,value in enumerate(expected):
-            if value and source.normalized(value) not in text:
+            if value and not source.contains_pdf_field(text,value):
                 raise ValueError(f"SJK RPH missing expected field {i}")
         for block in p.get_text("blocks"):
             if block[0]<5 or block[1]<5 or block[2]>p.rect.width-5 or block[3]>p.rect.height-5:
@@ -437,6 +438,9 @@ def render_pair(number, fields, config, converter=None):
     from web import rpt_word_master_remote
     raw,rows=source.load_private(config["supabase_url"],config["supabase_key"])
     word,expected=rph_word(raw,rows,number,fields)
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_SJK") == "1":
+        from web.rph_black_type import normalize_word_master
+        word = normalize_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
     return word,verify_rph(pdf,expected)
 
@@ -446,3 +450,4 @@ def render_rpt(config, identity=None, converter=None):
     word=rpt_word(raw,rows,identity)
     pdf=(converter or rpt_word_master_remote.convert)(word,rpt_source.EXPECTED_PAGES,timeout=45)
     return word,verify_rpt(pdf,word)
+
