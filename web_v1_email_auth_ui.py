@@ -123,12 +123,7 @@ def install(app):
         if LOGIN_MARKER not in page:
             return response
 
-        page = page.replace(
-            "<h1>Sediakan RPH langkah demi langkah</h1>",
-            "<h1>RPH dan RPT 2027 lebih mudah diurus</h1>", 1)
-        page = page.replace(
-            "<p>Log masuk dengan akaun Telegram CikguLaju. Pilih Tahun, Subjek, Unit/Tajuk dan Lesson/PdP, kemudian jana RPH Word atau PDF terus menggunakan penjana Telegram.</p>",
-            "<p>Daftar dengan emel untuk mula mencuba CikguLaju AI. Pilih tahun, subjek dan Lesson/PdP untuk menyediakan RPH, gunakan RPH Hari Ini, serta akses RPT 2027 mengikut pelan anda.</p>", 1)
+        # The public landing copy belongs to the shared HTML template.
         page = page.replace(
             'status.textContent="Sahkan akaun Telegram untuk meneruskan.";',
             'status.textContent="Akaun emel boleh digunakan melalui borang di atas. Log masuk Telegram ialah pilihan lain.";')

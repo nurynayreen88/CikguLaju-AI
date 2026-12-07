@@ -1,0 +1,21 @@
+name: CikguLaju public landing and sign-in QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web_v1_static_preview/index.html'
+      - 'web_v1_email_auth_ui.py'
+      - 'tests/test_public_landing_20261207.py'
+      - '.github/workflows/public-landing-20261207.yml'
+permissions:
+  contents: read
+jobs:
+  landing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Flask>=3,<4'
+      - run: python -m unittest discover -s tests -p test_public_landing_20261207.py

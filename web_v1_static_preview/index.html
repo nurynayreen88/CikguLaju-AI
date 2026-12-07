@@ -9,7 +9,8 @@
 <meta name="cikgulaju-pj-sjkc-enabled" content="0">
 <meta name="cikgulaju-math-sjkc-enabled" content="0">
 <meta name="cikgulaju-alam-sjkc-enabled" content="0">
-<title>CikguLaju AI — Web</title>
+<title>CikguLaju AI | Pusat Bahan &amp; Urusan PdP</title>
+<meta name="description" content="Sediakan bahan PdP, RPH dan RPT, terokai aktiviti Transisi Tahun 1 serta urus jadual waktu dan rekod PBD dalam CikguLaju.">
 <link rel="icon" type="image/svg+xml" href="/assets/cikgulaju-logo.svg">
 <style>
 :root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#173d37;background:#f5f8f7}*{box-sizing:border-box}body{margin:0}.wrap{max-width:920px;margin:auto;padding:24px}.header{display:flex;align-items:center;gap:12px;font-size:1.1rem;font-weight:800}.mark{background:#087568;color:#fff;padding:13px;border-radius:13px}.panel{background:white;border:1px solid #e0eae6;border-radius:24px;padding:clamp(26px,6vw,58px);margin:56px auto 18px;max-width:640px;box-shadow:0 16px 48px #174b3910}h1{font-size:clamp(1.8rem,5vw,2.6rem);letter-spacing:-.04em;line-height:1.15;margin:0 0 18px}p{line-height:1.65;color:#536c64} .pill{display:inline-block;background:#e6f5ee;color:#087568;border-radius:30px;padding:7px 12px;font-size:.78rem;font-weight:700;margin-bottom:20px}.login{background:#087568;color:#fff;border:0;border-radius:12px;padding:15px 20px;font:inherit;font-weight:700;width:100%;margin-top:14px;cursor:not-allowed;opacity:.55}.notice{font-size:.88rem;color:#65796f;margin-top:14px}.foot{text-align:center;color:#75867f;font-size:.8rem;margin-top:26px}@media(max-width:550px){.wrap{padding:16px}.panel{margin-top:35px;border-radius:18px;padding:27px}}
@@ -592,15 +593,71 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .admin-users-pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin:14px 0 2px;font-size:.87rem;color:#5d7569}
 @media(max-width:670px){.admin-users-filters{grid-template-columns:1fr}.admin-users-filters button{width:100%}.admin-users-body{padding:12px}.admin-users-list{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.landing-page{padding:clamp(18px,4.5vw,44px);text-align:left}
+.landing-hero{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,42px);padding:clamp(21px,4.5vw,44px);border:1px solid #cee4dc;border-radius:22px;background:linear-gradient(130deg,#f4faf6 0%,#e7f5ef 72%,#e4f0ed 100%)}
+.landing-eyebrow,.landing-tag,.landing-flow>span{font-size:.72rem;letter-spacing:.10em;font-weight:800;color:#246756}
+.landing-intro h1{max-width:17ch;font-size:clamp(1.95rem,4.5vw,3.04rem);line-height:1.12;margin:12px 0 14px;letter-spacing:-.041em;color:#123b33}
+.landing-intro p{max-width:47ch;margin:0 0 16px;line-height:1.58;color:#315d54}
+.landing-actions{display:flex;flex-wrap:wrap;gap:8px 11px;margin:18px 0 12px}
+.landing-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 14px;border-radius:11px;font-size:.9rem;font-weight:750;text-decoration:none}
+.landing-primary{background:#086855;color:#fff;border:1px solid #086855}
+.landing-primary:hover{background:#064c3f;color:#fff}
+.landing-secondary{background:#fff;color:#135b4f;border:1px solid #b5d4c9}
+.landing-secondary:hover{background:#eef8f3;color:#123b33}
+.landing-actions a:focus-visible{outline:3px solid #a95811;outline-offset:3px}
+.landing-intro .landing-small{font-size:.83rem;line-height:1.45;margin:0}
+.landing-flow{background:#123d3b;border:1px solid #123d3b;border-radius:17px;padding:20px;color:#f4fffc}
+.landing-flow>span{color:#9fe2ce}
+.landing-flow ol{list-style:none;counter-reset:landing-step;display:grid;gap:14px;padding:0;margin:14px 0 0}
+.landing-flow li{counter-increment:landing-step;position:relative;padding-left:35px;line-height:1.3}
+.landing-flow li:before{content:counter(landing-step);position:absolute;left:0;top:1px;display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#d4f0e7;color:#164b40;font-weight:800;font-size:.8rem}
+.landing-flow strong,.landing-flow small{display:block}
+.landing-flow small{color:#d0eae4;margin-top:4px;font-size:.82rem;line-height:1.35}
+.landing-features{margin:25px 0}
+.landing-features h2{font-size:1.28rem;margin:0 0 11px;color:#123b33}
+.landing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.landing-grid article{padding:14px 15px;border:1px solid #d5e8e0;border-radius:14px;background:#fff;min-width:0}
+.landing-grid h3{margin:5px 0;font-size:1rem;color:#173f37;line-height:1.35}
+.landing-grid p{margin:0;font-size:.89rem;color:#3b5f56;line-height:1.45}
+.landing-page #pilihan-log-masuk{scroll-margin-top:16px}
+@media(max-width:620px){.landing-hero{grid-template-columns:minmax(0,1fr);gap:18px}.landing-flow{display:none}.landing-intro h1{max-width:21ch}}
+@media(max-width:380px){.landing-hero{padding:16px;border-radius:16px}.landing-grid{grid-template-columns:minmax(0,1fr)}.landing-actions a{flex:1 0 100%}}
+</style>
 </head>
 <body>
 <div class="wrap">
-<header class="header site-header"><div class="site-header-brand"><img class="brand-icon" src="/assets/cikgulaju-logo.svg" width="62" height="62" alt="Logo CikguLaju AI" decoding="async"><div><strong>CikguLaju AI</strong><small>Portal pengajaran guru</small></div></div><span class="site-header-chip">RPH &amp; RPT 2027</span></header>
-<main class="panel">
-<img class="login-brand" src="/assets/cikgulaju-logo.svg" width="118" height="118" alt="CikguLaju AI" decoding="async">
-<span class="pill">Versi Web</span>
-<h1>Sediakan RPH langkah demi langkah</h1>
-<p>Log masuk dengan akaun Telegram CikguLaju. Pilih Tahun, Subjek, Unit/Tajuk dan Lesson/PdP, kemudian jana RPH Word atau PDF terus menggunakan penjana Telegram.</p>
+<header class="header site-header"><div class="site-header-brand"><img class="brand-icon" src="/assets/cikgulaju-logo.svg" width="62" height="62" alt="Logo CikguLaju AI" decoding="async"><div><strong>CikguLaju AI</strong><small>Pusat bahan dan urusan PdP</small></div></div><span class="site-header-chip">Portal Guru</span></header>
+<main class="panel landing-page">
+<section class="landing-hero" aria-labelledby="landing-heading">
+ <div class="landing-intro">
+  <span class="landing-eyebrow">PORTAL PdP UNTUK GURU</span>
+  <h1 id="landing-heading">Rancang PdP, cari bahan dan urus kelas di satu tempat.</h1>
+  <p>Pilih bahan ikut tahun, subjek dan tajuk. Sediakan RPH, cari rujukan untuk murid dan urus kerja kelas tanpa perlu bertukar-tukar tempat.</p>
+  <div class="landing-actions">
+   <a class="landing-primary" href="#pilihan-log-masuk">Log masuk / Daftar</a>
+   <a class="landing-secondary" href="/contoh-rph-semua">Lihat contoh RPH</a>
+  </div>
+  <p class="landing-small">Pengguna baharu mendapat <strong>10 janaan RPH percuma</strong>, dikongsi antara Web dan Telegram.</p>
+ </div>
+ <aside class="landing-flow" aria-label="Cara menggunakan CikguLaju">
+  <span>MULA DI SINI</span>
+  <ol>
+   <li><strong>Pilih kelas dan subjek</strong><small>Mulakan dengan bahan yang sepadan dengan tahap murid.</small></li>
+   <li><strong>Pilih tajuk atau PdP</strong><small>Lihat RPH dan bahan yang tersedia untuk pilihan itu.</small></li>
+   <li><strong>Muat turun bahan</strong><small>Edit RPH dalam Word atau cetak terus daripada PDF.</small></li>
+  </ol>
+ </aside>
+</section>
+<section class="landing-features" aria-labelledby="landing-features-heading">
+ <h2 id="landing-features-heading">Apa yang ada di CikguLaju?</h2>
+ <div class="landing-grid">
+  <article><span class="landing-tag">01 · PERANCANGAN</span><h3>RPH &amp; RPT</h3><p>RPH dalam Word dan PDF, RPT 2027 serta RPH Pantas berpandukan jadual waktu.</p></article>
+  <article><span class="landing-tag">02 · RUJUKAN</span><h3>Bahan PdP</h3><p>Buku teks, buku aktiviti dan audio mengikut subjek serta ketersediaan.</p></article>
+  <article><span class="landing-tag">03 · AKTIVITI</span><h3>Transisi Tahun 1</h3><p>Aktiviti dan RPH Transisi Tahun 1, serta cadangan selepas tamat sukatan.</p></article>
+  <article><span class="landing-tag">04 · PENGURUSAN</span><h3>Urus kerja guru</h3><p>Jadual waktu, rekod PBD dan pengurusan tugas mengikut akses akaun.</p></article>
+ </div>
+</section>
 
 <div id="pilihan-log-masuk" tabindex="-1">
 <div id="telegram-widget" aria-label="Log masuk Telegram"></div>
