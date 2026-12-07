@@ -27,22 +27,7 @@
     162
   ],
   "pending": [
-    20,
-    21,
-    22,
-    23,
-    24,
-    25,
-    26,
-    27,
-    29,
-    30,
-    31,
-    32,
-    34,
-    35,
     36,
-    37,
     38,
     39,
     40,
@@ -1020,6 +1005,726 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Beri dua pilihan penjodoh pada setiap stesen.",
       "enr": "Tulis dua pilihan ayat untuk satu gambar tanpa mengulang penjodoh.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 20,
+      "pdp": 20,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Imunisasi",
+      "page": "23–25",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 — Bertutur untuk menyatakan pertimbangan dan keputusan tentang bahan multimedia secara bertatasusila mengikut konteks",
+      "objective": "menyatakan satu keputusan dan sekurang-kurangnya dua alasan berdasarkan bahan multimedia secara santun",
+      "act_titles": [
+        "Kenal sumber dan tujuan",
+        "Timbang dua tindakan",
+        "Beri keputusan dan sebab"
+      ],
+      "acts": [
+        [
+          "Paparkan infografik buku tentang imunisasi sebagai bahan bahasa.",
+          "Murid nyatakan tujuan penghasilan infografik."
+        ],
+        [
+          "Guru bezakan fakta dalam bahan daripada keputusan watak tentang mendapatkan maklumat.",
+          "Murid pilih satu butiran relevan."
+        ],
+        [
+          "Pasangan menilai dua cadangan komunikasi, iaitu bertanya kepada petugas atau menyebarkan maklumat yang belum disahkan.",
+          "Murid persetujui satu pilihan dan dua sebab."
+        ],
+        [
+          "Murid nyatakan keputusan serta dua alasan berdasarkan bahan, bukan memberi nasihat peribadi.",
+          "Guru semak bukti dan kesantunan."
+        ],
+        [
+          "Murid sebut pihak yang wajar dirujuk untuk pertanyaan sebenar.",
+          "Guru rumus cara menilai maklumat kesihatan sebelum berkongsi."
+        ]
+      ],
+      "materials": "Paparan infografik buku dan kad pilihan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 23–25",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pangkal ayat Saya memilih ___ kerana ___.",
+      "enr": "Bandingkan dua mesej tentang sumber maklumat yang boleh disemak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 21,
+      "pdp": 21,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Ibarat Musuh dalam Selimut",
+      "page": "26",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.2 Membaca dan merujuk kamus serta media elektronik untuk mencari makna dan meneliti ejaan mengikut susunan perkataan",
+      "objective": "mengesan dan menyemak makna empat perkataan serta mengesahkan ejaan setiap perkataan melalui kamus",
+      "act_titles": [
+        "Cari berdasarkan kata dasar",
+        "Banding makna dan konteks",
+        "Semak makna serta ejaan"
+      ],
+      "acts": [
+        [
+          "Paparkan poster Ibarat Musuh dalam Selimut.",
+          "Murid tandakan perkataan yang tidak difahami."
+        ],
+        [
+          "Guru tunjuk cara mencari perkataan melalui kata dasar dan susunan abjad.",
+          "Murid semak makna berdasarkan kedudukan perkataan dalam ayat."
+        ],
+        [
+          "Pasangan pilih empat kata umum seperti gejala, persekitaran dan pencegahan.",
+          "Murid catat sumber carian dan semak ejaan."
+        ],
+        [
+          "Murid padankan empat perkataan dengan makna dalam konteks.",
+          "Guru semak ejaan dan rekod rujukan kamus."
+        ],
+        [
+          "Murid sebut satu keadaan apabila makna kamus perlu dipilih mengikut konteks.",
+          "Guru rumus cara menyemak ejaan melalui entri yang betul."
+        ]
+      ],
+      "materials": "Poster bahasa, kamus cetak atau PRPM",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 26",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri huruf awal dan kata dasar bagi dua contoh.",
+      "enr": "Bandingkan dua maksud kata yang sama dalam ayat berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 22,
+      "pdp": 22,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Awasi Si Comel",
+      "page": "27",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.3 — Mencatat maklumat berdasarkan bahan yang dibaca, dilihat, dan didengar",
+      "objective": "mencatat lima butiran yang relevan daripada dialog dan mengelaskannya di bawah sekurang-kurangnya tiga tajuk kecil",
+      "act_titles": [
+        "Cari maklumat dalam dialog",
+        "Susun catatan pada peta",
+        "Lima catatan individu"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk dan tangkap layar contoh dialog dalam buku.",
+          "Murid teka tujuan Farisha menghubungi Rubini."
+        ],
+        [
+          "Guru modelkan beza menyalin ayat penuh dengan mencatat kata kunci.",
+          "Murid pilih contoh sesuai daripada perbualan."
+        ],
+        [
+          "Pasangan kumpulkan fakta cerita kepada keadaan Rubini, tindakan watak, dan pesanan penjagaan.",
+          "Murid kekalkan butiran sebagai maklumat cerita, bukan diagnosis."
+        ],
+        [
+          "Murid catat lima butiran daripada bahan di bawah tiga kategori.",
+          "Guru semak ketepatan dan pengelasan."
+        ],
+        [
+          "Murid bacakan satu catatan tanpa membaca dialog penuh.",
+          "Guru rumus cara menghasilkan nota yang ringkas."
+        ]
+      ],
+      "materials": "Dialog buku dan peta pokok kosong",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 27",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tiga tajuk kecil dan model satu catatan.",
+      "enr": "Bandingkan dua cara menyusun nota daripada dialog yang sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 23,
+      "pdp": 23,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Sayangi Mata Kita",
+      "page": "28",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.1 — Mengubah suai puisi dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengubah suai satu rangkap seloka empat baris dengan diksi santun dan mempersembahkannya",
+      "act_titles": [
+        "Kenal tema dan bentuk",
+        "Gubah rangkap secara berpandu",
+        "Persembahan rangkap baharu"
+      ],
+      "acts": [
+        [
+          "Baca satu rangkap seloka tentang penjagaan pancaindera.",
+          "Murid beri satu kata kunci yang menggambarkan pesanan."
+        ],
+        [
+          "Guru tunjuk cara menukar fokus mata kepada pendengaran tanpa kehilangan bentuk empat baris.",
+          "Murid membezakan diksi santun daripada bahasa yang mengejek."
+        ],
+        [
+          "Pasangan pilih kata petunjuk dan susun empat baris baharu.",
+          "Murid baca dengan lantang untuk menyemak rentak dan makna."
+        ],
+        [
+          "Murid persembah satu rangkap yang telah diubah.",
+          "Guru semak empat baris, diksi santun dan tema yang konsisten."
+        ],
+        [
+          "Murid terangkan satu perubahan kata dan sebabnya.",
+          "Guru rumus hubungan antara pemilihan kata dan pesanan seloka."
+        ]
+      ],
+      "materials": "Seloka buku dan kad diksi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 28",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pangkal baris yang boleh diteruskan.",
+      "enr": "Persembahkan rangkap dengan intonasi berbeza untuk menonjolkan makna.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 24,
+      "pdp": 24,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Cuaca Panas",
+      "page": "29",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.2 — Memahami dan menggunakan kata kerja transitif dan kata kerja tak transitif mengikut konteks",
+      "objective": "memilih kata kerja aktif transitif tepat bagi empat daripada lima ayat dan membina dua ayat yang mempunyai objek",
+      "act_titles": [
+        "Kenal kata kerja dan objek",
+        "Padan kata kerja dengan tindakan",
+        "Bina dua ayat transitif"
+      ],
+      "acts": [
+        [
+          "Paparkan adegan murid menunggu bas ketika cuaca panas.",
+          "Murid sebut satu tindakan yang terlihat."
+        ],
+        [
+          "Guru terangkan cara mencari objek selepas kata kerja transitif.",
+          "Murid tandakan kata kerja dan objek dalam contoh."
+        ],
+        [
+          "Pasangan padankan kata kerja dengan frasa objek pada lima kad.",
+          "Murid menjelaskan mengapa padanan tertentu tidak sesuai."
+        ],
+        [
+          "Murid lengkapkan lima ayat dan bina dua ayat dengan objek.",
+          "Guru semak empat pilihan serta kedua-dua ayat baharu."
+        ],
+        [
+          "Murid sebut kata kerja dan objek daripada satu ayat sendiri.",
+          "Guru rumus ciri ayat aktif transitif."
+        ]
+      ],
+      "materials": "Kad kata kerja dan objek daripada situasi harian",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 29",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Bezakan kata kerja dan objek menggunakan dua warna.",
+      "enr": "Bina dua ayat dengan objek berbeza bagi kata kerja yang sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 25,
+      "pdp": 25,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Terowong Karpal",
+      "page": "30",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.2 — Memahami dan menggunakan kata kerja transitif dan kata kerja tak transitif mengikut konteks",
+      "objective": "mengenal pasti empat kata kerja aktif tak transitif dan membina dua ayat, satu berpelengkap dan satu tanpa pelengkap",
+      "act_titles": [
+        "Banding objek dengan pelengkap",
+        "Klasifikasi contoh dalam e-mel",
+        "Bina ayat tak transitif"
+      ],
+      "acts": [
+        [
+          "Rujuk format e-mel Farisha kepada Faris dan kenal pasti dua tindakan watak.",
+          "Murid sebut satu contoh."
+        ],
+        [
+          "Guru bezakan kata kerja tak transitif seperti berehat daripada bentuk berpelengkap seperti berada dalam contoh.",
+          "Murid semak sama ada frasa selepas kata kerja merupakan objek."
+        ],
+        [
+          "Pasangan mengasingkan enam contoh mengikut ciri kata kerja.",
+          "Murid baca satu ayat yang lengkap walaupun tiada objek."
+        ],
+        [
+          "Murid kenal pasti empat kata kerja sasaran dan bina dua ayat mengikut jenis yang ditetapkan.",
+          "Guru semak penerangan dan pelengkap yang tepat."
+        ],
+        [
+          "Murid terangkan sebab pelengkap bukan objek dalam ayat pilihannya.",
+          "Guru rumus cara mengenal kata kerja tak transitif."
+        ]
+      ],
+      "materials": "Petikan e-mel sebagai bahan bahasa dan kad pola ayat",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 30",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan satu contoh lengkap bagi setiap jenis.",
+      "enr": "Bandingkan berada dan membawa dalam dua ayat bersaudara.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 26,
+      "pdp": 26,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 5: Kebersihan Diri dan Persekitaran",
+      "title": "Kuku Bersih dan Sihat",
+      "page": "31",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.2 — Bertutur dan menghuraikan maklumat tersurat dan tersirat yang dikenal pasti dengan menggunakan idea yang kritis dan kreatif",
+      "objective": "menghuraikan secara lisan tiga maklumat tersurat daripada slaid menggunakan penjelasan yang relevan",
+      "act_titles": [
+        "Cari maklumat pada slaid",
+        "Kembangkan butiran",
+        "Huraian perseorangan"
+      ],
+      "acts": [
+        [
+          "Paparkan slaid guru tentang kebersihan kuku.",
+          "Murid nyatakan satu maklumat yang tertulis."
+        ],
+        [
+          "Guru modelkan beza menyebut butiran dengan menghuraikannya.",
+          "Murid kenal bagaimana satu contoh boleh menjelaskan maksud."
+        ],
+        [
+          "Pasangan pilih tiga butiran pada slaid dan mereka penerangan ringkas.",
+          "Murid semak supaya alasan tidak bercanggah dengan bahan."
+        ],
+        [
+          "Murid huraikan tiga maklumat menggunakan kata sendiri.",
+          "Guru semak ketepatan fakta dan kejelasan penerangan."
+        ],
+        [
+          "Murid beritahu huraian yang paling membantu mereka memahami slaid.",
+          "Guru rumus cara menggunakan butiran sebagai asas penerangan."
+        ]
+      ],
+      "materials": "Slaid buku dan kad huraian",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 31",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri kata hubung seperti kerana dan contohnya.",
+      "enr": "Cadangkan tajuk kecil yang dapat merangkum dua maklumat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 27,
+      "pdp": 27,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 5: Kebersihan Diri dan Persekitaran",
+      "title": "Pilihan yang Betul",
+      "page": "32",
+      "skill": "Membaca",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan multimedia.",
+      "sp": "2.2.1 — Membaca dan memahami maklumat berdasarkan bahan multimedia untuk membuat pertimbangan dan keputusan",
+      "objective": "membandingkan tiga maklumat dalam jadual dan membuat satu keputusan bagi watak rekaan dengan dua alasan yang bersumber",
+      "act_titles": [
+        "Baca tajuk lajur jadual",
+        "Banding bukti daripada dua pilihan",
+        "Keputusan berdasarkan bahan"
+      ],
+      "acts": [
+        [
+          "Tunjukkan jadual pilihan dalam bahan digital.",
+          "Murid namakan dua lajur utama."
+        ],
+        [
+          "Guru modelkan cara mendapatkan maklumat yang berada pada baris sama.",
+          "Murid semak satu perbandingan berdasarkan judul baris."
+        ],
+        [
+          "Pasangan pilih satu keputusan bagi watak cerita berdasarkan tiga ciri pada jadual.",
+          "Murid membezakan kriteria bahan daripada keutamaan peribadi."
+        ],
+        [
+          "Murid nyatakan tiga perbandingan dan satu keputusan dengan dua alasan daripada jadual.",
+          "Guru semak ketepatan bacaan silang lajur."
+        ],
+        [
+          "Murid jelaskan satu maklumat tambahan yang mungkin diperlukan sebelum membuat keputusan sebenar.",
+          "Guru rumus cara menggunakan jadual."
+        ]
+      ],
+      "materials": "Paparan jadual buku sebagai latihan membaca; bukan nasihat perubatan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 32",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan satu baris dan beri contoh bacaan silang dua lajur.",
+      "enr": "Banding keputusan apabila satu kriteria watak berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 29,
+      "pdp": 29,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 5: Kebersihan Diri dan Persekitaran",
+      "title": "Sang Kutu",
+      "page": "34",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.2 — Mengubah suai cerita dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengubah suai satu babak cerita dengan sekurang-kurangnya dua ungkapan santun dan mempersembahkannya",
+      "act_titles": [
+        "Kenal konflik watak",
+        "Ubah reaksi dan dialog",
+        "Lakonan babak baharu"
+      ],
+      "acts": [
+        [
+          "Baca pembukaan cerita Sang Kutu dalam buku.",
+          "Murid kenal pasti masalah yang mengganggu Syukri."
+        ],
+        [
+          "Guru tunjuk cara menukar reaksi watak tanpa mengubah konflik utama.",
+          "Murid banding dialog sopan dengan kata-kata yang menyindir."
+        ],
+        [
+          "Pasangan rangka babak baharu yang berakhir dengan watak mendapatkan bantuan.",
+          "Murid masukkan dua ungkapan santun."
+        ],
+        [
+          "Murid lakonkan babak yang diubah dan jelaskan satu perubahan yang dibuat.",
+          "Guru semak kesinambungan cerita dan dua ungkapan santun."
+        ],
+        [
+          "Murid sebut satu cara watak boleh membantu tanpa memalukan rakan.",
+          "Guru rumus peranan bahasa dalam cerita."
+        ]
+      ],
+      "materials": "Kad watak dan rangka satu babak",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 34",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pangkal dialog santun.",
+      "enr": "Ubah sudut pandang kepada rakan yang menawarkan bantuan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 30,
+      "pdp": 30,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 5: Kebersihan Diri dan Persekitaran",
+      "title": "Panduan Melawat Pesakit di Hospital",
+      "page": "35",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.2 — Memahami dan menggunakan kata kerja transitif dan kata kerja tak transitif mengikut konteks",
+      "objective": "menulis satu perenggan empat ayat yang mengandungi sekurang-kurangnya dua kata kerja transitif dan dua kata kerja tak transitif",
+      "act_titles": [
+        "Cari kata kerja dalam panduan",
+        "Susun perenggan lawatan",
+        "Semak dua golongan kata kerja"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar pelawat di hospital daripada buku.",
+          "Murid nyatakan satu perbuatan watak secara umum."
+        ],
+        [
+          "Guru bandingkan dua kata kerja dalam konteks lawatan dan tandakan tempat objek.",
+          "Murid bezakan objek dengan keterangan tempat."
+        ],
+        [
+          "Pasangan bina empat ayat mengikut urutan tiba, berjumpa dan beredar.",
+          "Murid memasukkan kedua-dua golongan kata kerja."
+        ],
+        [
+          "Murid tulis satu perenggan empat ayat dengan dua contoh bagi setiap golongan.",
+          "Guru semak kata kerja dan kesinambungan."
+        ],
+        [
+          "Murid jelaskan mengapa satu frasa selepas kata kerja bukan objek.",
+          "Guru rumus cara menyemak pola kata kerja."
+        ]
+      ],
+      "materials": "Kad frasa lawatan dan penanda kata kerja",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 35",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri jalur ayat dengan ruang objek untuk dua contoh.",
+      "enr": "Tukar urutan ayat supaya lebih padu tanpa mengubah golongan kata.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 31,
+      "pdp": 31,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 5: Kebersihan Diri dan Persekitaran",
+      "title": "Tindakan semasa Jerebu",
+      "page": "36",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.3 — Memahami dan menggunakan pelbagai kata adjektif mengikut konteks",
+      "objective": "membina tiga ayat gramatis menggunakan tiga jenis kata adjektif: sifatan, warna dan ukuran",
+      "act_titles": [
+        "Perhatikan ciri dalam bahan",
+        "Kelaskan kata adjektif",
+        "Tulis tiga ayat"
+      ],
+      "acts": [
+        [
+          "Paparkan ilustrasi keadaan persekitaran semasa jerebu.",
+          "Murid nyatakan ciri yang boleh dilihat."
+        ],
+        [
+          "Guru bandingkan perkataan yang menerangkan sifat, warna dan ukuran.",
+          "Murid menamakan jenis bagi tiga contoh."
+        ],
+        [
+          "Pasangan pilih kata adjektif untuk tiga gambaran dan bina frasa nama terlebih dahulu.",
+          "Murid semak sama ada sifat yang dipilih tepat pada gambar."
+        ],
+        [
+          "Murid bina tiga ayat menggunakan satu kata adjektif setiap jenis.",
+          "Guru semak konteks, golongan dan kebolehbacaan ayat."
+        ],
+        [
+          "Murid baca salah satu ayat dan nyatakan golongan kata sifatnya.",
+          "Guru rumus cara membezakan tiga jenis kata adjektif."
+        ]
+      ],
+      "materials": "Ilustrasi persekitaran dan carta tiga lajur",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 36",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri label jenis pada tiga kad awal.",
+      "enr": "Tulis perenggan yang menggunakan dua jenis tanpa mengulang kata.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 32,
+      "pdp": 32,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 6: Minda Sihat",
+      "title": "Terapi Ketawa",
+      "page": "37",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.2 — Bertutur dan menghuraikan maklumat tersurat dan tersirat yang dikenal pasti dengan menggunakan idea yang kritis dan kreatif",
+      "objective": "menghuraikan dua maklumat tersirat dengan bukti daripada bahan taklimat tentang Terapi Ketawa",
+      "act_titles": [
+        "Bezakan fakta dan yang disiratkan",
+        "Sokong inferens dengan petunjuk",
+        "Huraian lisan individu"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk taklimat dalam buku.",
+          "Murid ramalkan satu soalan yang boleh ditanya tentang kandungannya."
+        ],
+        [
+          "Guru gunakan laras taklimat untuk menunjukkan beza fakta dan inferens.",
+          "Murid tandakan satu frasa daripada bahan yang menyokong tafsiran."
+        ],
+        [
+          "Pasangan pilih dua inferens tentang peranan suasana sosial dalam cerita.",
+          "Murid kesan sama ada inferens disokong atau sekadar andaian."
+        ],
+        [
+          "Murid huraikan dua inferens dan satu bukti bagi setiap satu.",
+          "Guru semak kaitan hujah dengan bahan, bukan dakwaan rawatan."
+        ],
+        [
+          "Murid kongsi satu soalan untuk menguji tafsiran.",
+          "Guru tekankan latihan ialah analisis bahan, bukan panduan terapi."
+        ]
+      ],
+      "materials": "Petikan taklimat buku dan carta inferens",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 37",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu petunjuk untuk setiap inferens.",
+      "enr": "Bandingkan dua tafsiran yang berbeza tentang tujuan taklimat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 34,
+      "pdp": 34,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 6: Minda Sihat",
+      "title": "Kesihatan Mental",
+      "page": "40–41",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Mendraf dan menghasilkan penulisan berformat, dan tidak berformat",
+      "objective": "menulis draf dan menghasilkan pidato ringkas yang mempunyai pembukaan, dua isi terhurai dan penutup",
+      "act_titles": [
+        "Kenal bahagian pidato",
+        "Susun isi dengan huraian",
+        "Tulis pidato lengkap"
+      ],
+      "acts": [
+        [
+          "Guru tunjuk draf pidato Farisha dan bacakan kata penghadapan.",
+          "Murid mengenal khalayak yang disapa."
+        ],
+        [
+          "Guru modelkan rangka pembukaan, dua isi dan penutup.",
+          "Murid memisahkan isi tentang sokongan rakan daripada kesimpulan."
+        ],
+        [
+          "Pasangan pilih contoh bahasa sokongan yang tidak memalukan orang lain.",
+          "Murid rangka dua isi dan menyemak urutannya."
+        ],
+        [
+          "Murid hasilkan pidato lengkap daripada draf dan periksa kata penghadapan.",
+          "Guru semak format dan dua isi yang dihuraikan."
+        ],
+        [
+          "Murid kongsi satu ayat penutup yang menggalakkan mendapatkan sokongan.",
+          "Guru rumus hubungan bentuk pidato dengan khalayak."
+        ]
+      ],
+      "materials": "Draf buku dan peta rangka pidato",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 40–41",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tajuk kecil pembukaan, isi dan penutup.",
+      "enr": "Ubah kata penghadapan untuk khalayak yang berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 35,
+      "pdp": 35,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 6: Minda Sihat",
+      "title": "Amalkan Hidup Sihat: Gubahan Seni Kata",
+      "page": "42",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.3 — Mengubah suai seni kata lagu dengan menggunakan diksi yang sesuai dan mempersembahkannya dengan gaya yang kreatif",
+      "objective": "mengubah suai satu rangkap seni kata lagu dengan diksi sesuai dan mempersembahkannya mengikut irama contoh",
+      "act_titles": [
+        "Kenal irama dan tema",
+        "Padankan suku kata",
+        "Persembahan rangkap ciptaan"
+      ],
+      "acts": [
+        [
+          "Guru perkenal melodi Jong-jong Inai yang dirujuk buku.",
+          "Murid ikut detik secara tepukan."
+        ],
+        [
+          "Guru modelkan cara menukar satu baris tanpa menjejaskan rentak.",
+          "Murid pilih kata bertema amalan hidup sihat."
+        ],
+        [
+          "Pasangan gubah satu rangkap dan menyanyi untuk menguji panjang baris.",
+          "Murid membaiki kata yang sukar disebut mengikut detik."
+        ],
+        [
+          "Murid mempersembahkan rangkap baharu.",
+          "Guru semak kesesuaian diksi, irama dan mesej."
+        ],
+        [
+          "Murid terangkan satu pertukaran kata semasa latihan.",
+          "Guru rumus cara menyesuaikan seni kata dengan irama."
+        ]
+      ],
+      "materials": "Lagu rujukan buku, kad pilihan kata dan tepukan detik",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 42",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri rangka dua baris dengan pasangan kata sepadan suku kata.",
+      "enr": "Tambah pergerakan yang menyampaikan makna rangkap.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 37,
+      "pdp": 37,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 6: Minda Sihat",
+      "title": "Tidur Sejenak",
+      "page": "43",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.3 — Memahami dan menggunakan pelbagai kata adjektif mengikut konteks",
+      "objective": "membina tiga ayat berdasarkan situasi perjalanan dengan kata adjektif perasaan, jarak dan waktu yang tepat",
+      "act_titles": [
+        "Bezakan fungsi kata sifat",
+        "Klasifikasi melalui ilustrasi",
+        "Bina tiga ayat situasi"
+      ],
+      "acts": [
+        [
+          "Paparkan tiga situasi perjalanan dalam bahan Tidur Sejenak.",
+          "Murid sebut ciri yang diterangkan dalam gambar."
+        ],
+        [
+          "Guru bandingkan kata bimbang, dekat dan awal untuk menunjukkan tiga jenis.",
+          "Murid tentukan apakah yang diterangkan oleh setiap kata."
+        ],
+        [
+          "Pasangan klasifikasikan kata adjektif dalam beberapa kapsyen rekaan.",
+          "Murid menggantikan satu kata tanpa menukar golongannya."
+        ],
+        [
+          "Murid tulis tiga ayat dengan satu kata daripada setiap jenis.",
+          "Guru semak ketepatan jenis dan konteks."
+        ],
+        [
+          "Murid memberikan satu contoh perasaan yang tidak menerangkan waktu.",
+          "Guru rumus cara memilih kata adjektif mengikut makna."
+        ]
+      ],
+      "materials": "Kad situasi perjalanan dan peta tiga lajur",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 43",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan, kebersihan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pasangan contoh kata dan jenisnya.",
+      "enr": "Tulis perenggan yang mengandungi ketiga-tiga jenis kata adjektif.",
       "reviewed_source": true
     }
   ]
