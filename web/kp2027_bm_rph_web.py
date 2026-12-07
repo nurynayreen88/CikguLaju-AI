@@ -14,6 +14,7 @@ from web import kp2027_bm_5p_release as release
 
 # Ordinary thematic bank is a separately reviewed opt-in; legacy and 5P stay intact.
 THEME_FLAG = "CIKGULAJU_KP2027_BM_THEME_V1_ENABLED"
+LEGACY_ORDER_FLAG = "CIKGULAJU_RPH_ORDER_KP2027_BM_SK_LEGACY"
 THEME_BANK = "bm-theme-v1"
 
 def thematic_enabled():
@@ -148,6 +149,9 @@ def create_blueprint():
                     from web import rpt_word_master_remote
                     output=rpt_word_master_remote.convert(word,1,timeout=90)
                 if not 2000<=len(output)<=2000000:raise bm.Unavailable("Saiz RPH tidak sah")
+            elif os.environ.get(LEGACY_ORDER_FLAG)=="1":
+                from web.kp2027_bm_legacy_house_order import render
+                output=render(bm.render(group,number,"word",fields),fmt)
             else:
                 output=bm.render(group,number,fmt,fields)
         except TeacherFieldError as exc:
