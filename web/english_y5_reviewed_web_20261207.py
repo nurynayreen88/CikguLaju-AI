@@ -4,6 +4,7 @@ Keep existing Telegram final-release gate (including its delivery evidence) and
 teacher-choice proposals unchanged. Use the approved CikguLaju design with English labels.
 """
 from io import BytesIO
+from hashlib import sha256
 import os
 import re
 from pathlib import Path
@@ -16,6 +17,9 @@ from web.english_y5_fixed_draft_preview_runtime import preview_rows
 SOURCE = "english-y5-teacher-reviewed-web"
 FLAG = "CIKGULAJU_ENGLISH_Y5_REVIEWED_WEB_ENABLED"
 _APPROVAL = ("teacher_approved", *_CONTENT_QA_GATES)
+# Owner approved the exact Lesson 1 source in the Web release discussion.
+# Keep it separate: the original manifest participates in the Telegram digest.
+_WEB_ONLY_APPROVALS = {1: "7aabaaa29ff8445d2b6f87c3181bbeef0fdf47979d649f79da59b3162afbe7b8"}
 SUBJECTS = {"ENGLISH": "Bahasa Inggeris"}
 
 def enabled():
@@ -29,8 +33,13 @@ def reviewed_fields(number, root=LESSON_ROOT):
 @lru_cache(maxsize=160)
 def _fields(number,root):
     source=root/f"lesson_{number:03d}.md"
-    if not source.is_file() or source.is_symlink() or not _passes_qa(number,root,_APPROVAL):
+    if not source.is_file() or source.is_symlink():
         return None
+    approved = _passes_qa(number,root,_APPROVAL)
+    if not approved:
+        exact = _WEB_ONLY_APPROVALS.get(number)
+        if not exact or not _passes_qa(number,root,_CONTENT_QA_GATES) or sha256(source.read_bytes()).hexdigest()!=exact:
+            return None
     rows=preview_rows({"year":5,"subject":"ENGLISH","lesson_no":number}, {}, root=root)
     if not rows:
         return None
