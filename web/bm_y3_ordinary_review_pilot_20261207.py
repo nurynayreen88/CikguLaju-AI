@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/"audits/bm_y3_ordinary_review_pilot_20261207.json").read_text())
 APPROVED={r["pdp"]:r for r in d["records"]}
 HELD=set(d["held"])
-if (d["status"]!="EDITORIAL_CONTENT_PASS_ORDINARY" or len(d["records"])!=56 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 37, 38, 39, 42, 43, 45, 48, 49, 51, 52, 59, 60, 61, 62, 63, 64, 65, 71, 73, 74, 76, 78, 81, 82, 83, 86, 87, 88, 90, 91, 92, 93}
+if (d["status"]!="EDITORIAL_CONTENT_PASS_ORDINARY" or len(d["records"])!=68 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 37, 38, 39, 42, 43, 45, 48, 49, 51, 52, 59, 60, 61, 62, 63, 64, 65, 71, 73, 74, 76, 78, 81, 82, 83, 86, 87, 88, 90, 91, 92, 93, 95, 97, 98, 99, 100, 102, 106, 108, 109, 110, 111, 113}
         or len(HELD)!=28 or not HELD.isdisjoint(APPROVED)
         or any("pkjr" in r["title"].casefold() for r in APPROVED.values())):
     raise ValueError("BM Year 3 staging allowlist changed")
@@ -112,7 +112,7 @@ def new_pdps(source, year, theme, unit, topic):
     matched = [r for r in candidates(theme,unit) if r["title"] == selected]
     if matched and (missing(old,selected) if not premium else not missing(old,selected)):
         return [{"value":f"{PREFIX}{r['pdp']:03d}", "label":f"PdP {r['pdp']:03d} — {r['title']} • {r['skill']}",
-                 "pdp_no":r["pdp"],"skill":r["skill"],"textbook_ref":f"BT1 m/s {r['page']}" if r["page"] is not None else "",
+                 "pdp_no":r["pdp"],"skill":r["skill"],"textbook_ref":f"BT{r['volume']} m/s {r['page']}" if r["page"] is not None else "",
                  "activitybook_ref":r.get("activitybook_ref","")} for r in matched]
     return None if native else []
 
