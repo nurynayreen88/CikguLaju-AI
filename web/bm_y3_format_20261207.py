@@ -62,4 +62,6 @@ def render_word(r,target,teacher=None,pilot=False,release=False):
     if release and (pilot or not r.get("reviewed_source")):raise ValueError("Unreviewed BM3 document")
     if not release:
         stamp=f.add_run(msg);stamp.font.size=Pt(8)
+    from web.rph_black_type import apply as apply_house_type
+    apply_house_type(d)
     d.save(target)
