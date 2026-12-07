@@ -1,0 +1,31 @@
+name: PSV reviewed Web RPH and Word-to-PDF QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/unified_rph_web.py'
+      - 'web/psv_ordinary_release_20261207.py'
+      - 'web/psv_2027_rph_release_bridge.py'
+      - 'audits/psv_web_reviewed_release_20261207.json'
+      - 'tests/test_psv_web_reviewed_release_20261207.py'
+      - 'tools/verify_psv_release_word_20261207.py'
+      - 'rph_standalone/psv/**'
+      - 'rpt_2027/psv/**'
+      - '.github/workflows/psv-web-reviewed-release-20261207.yml'
+permissions:
+  contents: read
+jobs:
+  reviewed-psv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-web-premium.txt 'Flask>=3,<4' requests pypdf
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-crosextra-carlito
+      - run: PYTHONPATH=. python -m unittest discover -s tests -p 'test_psv_web_reviewed_release_20261207.py' -v
+      - run: PYTHONPATH=. python tools/verify_psv_release_word_20261207.py

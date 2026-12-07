@@ -29,6 +29,7 @@ from web import bm_pkjr_catalogue_20261207 as bm_pkjr
 from web import bm_y4_ordinary_release_20261207 as bm_y4
 from web import bm_y5_ordinary_release_20261207 as bm_y5
 from web import bm_y6_ordinary_release_20261207 as bm_y6
+from web import psv_ordinary_release_20261207 as psv_reviewed
 from web import native_telegram_sjkc_math_client as sjkc
 from web import native_telegram_sjkt_math_client as sjkt
 from web.english_rpt_2027_http import _account, _has_paid_access
@@ -480,9 +481,16 @@ def _psv_records(year):
             approved = rec.get("Status") == "READY" and _psv_release_approved()
             candidate = ROOT / "rph_standalone" / "psv" / f"year{year}" / f"lesson_{n:03d}.md"
             release_path = candidate if approved and candidate.is_file() and not candidate.is_symlink() else None
+            reviewed = psv_reviewed.plan(year, n, ROOT) if psv_reviewed.enabled() else None
+            if reviewed:
+                # Retain existing Unit/token identity and keep later sessions
+                # within the same unit distinguishable by their actual focus.
+                title = f"{title} • {reviewed['focus']}"
             rows.append({"unit": unit, "label": f"PdP {n:03d} — {title}",
                          "lesson": n, "token": f"v-{year}-{n:03d}",
-                         "path": release_path, "status": "READY" if release_path else "RPH BELUM TERSEDIA"})
+                         "path": release_path, "reviewed_psv": bool(reviewed),
+                         "textbook_ref": reviewed["book"] if reviewed else "",
+                         "status": "READY" if release_path or reviewed else "RPH BELUM TERSEDIA"})
         return rows
     except (OSError, ValueError, csv.Error, KeyError):
         return []
@@ -612,7 +620,12 @@ def verified_preview(year, subject, unit, token, component=None):
         return None
     row = matching[0]
     variant = row.get("source_variant")
-    if variant or (subject == "ENGLISH" and year == 1):
+    if subject == "PSV" and row.get("reviewed_psv"):
+        plan = psv_reviewed.plan(year, row["lesson"], ROOT)
+        if plan is None:
+            return None
+        fields = psv_reviewed.fields(plan)
+    elif variant or (subject == "ENGLISH" and year == 1):
         fields = row["fields"]
     elif row["path"] is None:
         return None
@@ -656,6 +669,8 @@ def verified_preview(year, subject, unit, token, component=None):
             "title": row["label"], "status": row["status"],
             "fields": fields, "source": "existing-standalone-rph",
             "notice": "Pratonton RPH daripada sumber CikguLaju; pastikan maklumat kelas, aktiviti dan rujukan sesuai sebelum cetak."}
+    if row.get("reviewed_psv") and subject == "PSV":
+        result["source"] = psv_reviewed.SOURCE
     if variant:
         result["source_variant"] = variant
     return result
@@ -1072,6 +1087,13 @@ def create_blueprint():
         if result is None:
             return None, (jsonify({"error": "RPH tepat untuk Lesson/PdP ini belum tersedia di Web. Tiada RPH generik atau daripada tajuk lain digunakan.",
                                    "code": "RPH_SOURCE_NOT_VERIFIED"}), 503)
+        if result.get("source") == psv_reviewed.SOURCE:
+            result["teacher"] = teacher
+            result["telegram_layout"] = {"header": [
+                item for item in result["fields"] if item["label"] in
+                {"Standard Kandungan", "Standard Pembelajaran", "Pentaksiran"}
+            ]}
+            return result, None
         from web.rph_shared_source_identity import source_fingerprint
         # Verify exact source/mapping bytes again at request time; the native
         # Telegram endpoint checks this same fingerprint against its own tree.
@@ -1139,6 +1161,7 @@ def create_blueprint():
                     else bm_y4.SOURCE if selected.get("source") == bm_y4.SOURCE
                     else bm_y6.SOURCE if selected.get("source") == bm_y6.SOURCE
                     else bm_y5.SOURCE if selected.get("source") == bm_y5.SOURCE
+                    else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
                     else "telegram-native"),
                 "download_allowed": allowed, "access_status": access}
         # Preserve the existing JSON contract for English/BM/PI/other users.
@@ -1224,6 +1247,12 @@ def create_blueprint():
                         document = renderer.document(selected["lesson"], fmt, selected["teacher"])
                 except Exception as exc:
                     raise NativeRPHUnavailable("Reviewed BM document unavailable") from exc
+            elif selected.get("source") == psv_reviewed.SOURCE:
+                try:
+                    document = psv_reviewed.document(selected["year"], selected["lesson"], fmt,
+                                                     selected["teacher"], root=ROOT)
+                except Exception as exc:
+                    raise NativeRPHUnavailable("Reviewed PSV document unavailable") from exc
             elif selected.get("source") == "telegram-native-bm-pdp":
                 from web.native_telegram_bm_rph_client import request_native_bm_rph
                 document = request_native_bm_rph(selected, fmt)
@@ -1305,7 +1334,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE}:
+        if effective_fmt == "word" and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1318,7 +1347,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE}:
+        if not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
@@ -1381,6 +1410,7 @@ def create_blueprint():
                     else bm_y4.SOURCE if selected.get("source") == bm_y4.SOURCE
                     else bm_y6.SOURCE if selected.get("source") == bm_y6.SOURCE
                     else bm_y5.SOURCE if selected.get("source") == bm_y5.SOURCE
+                    else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1524,6 +1554,7 @@ def create_blueprint():
                     else bm_y4.SOURCE if selected.get("source") == bm_y4.SOURCE
                     else bm_y6.SOURCE if selected.get("source") == bm_y6.SOURCE
                     else bm_y5.SOURCE if selected.get("source") == bm_y5.SOURCE
+                    else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
