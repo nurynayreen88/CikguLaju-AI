@@ -53,7 +53,7 @@ def personalize(raw, teacher):
     day = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")[date.fromisoformat(when).weekday()] if when else ""
     values = tuple(str(x or "") for x in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
-    style = os.getenv(TYPE_FLAG) == "1"
+    style = os.getenv(TYPE_FLAG, "1") == "1"
     if not any(values) and not reflection and not style:
         return raw
     doc = Document(BytesIO(raw))
