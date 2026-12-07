@@ -1,11 +1,13 @@
 """Independent default-off textbook Alam dan Manusia SJKC adapter, loaded only on use."""
 from functools import lru_cache
 from io import BytesIO
+import os
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 from web import rpt_word_master_remote
 
 FLAG="CIKGULAJU_KP2027_ALAM_SJKC_Y1_ENABLED"
 RPT_FLAG="CIKGULAJU_KP2027_ALAM_SJKC_Y1_RPT_ENABLED"
+ORDER_FLAG="CIKGULAJU_RPH_ORDER_KP2027_ALAM_SJKC"
 CODE="alam_sjkc"
 LABEL="Alam dan Manusia SJKC"
 FILENAME="CIKGULAJU_KP2027_ALAM_SJKC_T1_RPT"
@@ -39,6 +41,9 @@ def render_pair(number,fields,converter=None):
     out=BytesIO()
     b.rph_word(row,out,teacher)
     word=out.getvalue()
+    if os.getenv(ORDER_FLAG)=="1":
+        from web.kp2027_alam_sjkc_house_order import group_word_master
+        word=group_word_master(word)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
     b.check_pdf(pdf,[row])
     import fitz
