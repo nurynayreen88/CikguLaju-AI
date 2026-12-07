@@ -6,12 +6,15 @@ input, is used for attribution. This never grants points; existing Telegram
 payment approval continues to own reward allocation.
 """
 import os
+import hmac
 import re
 import json
+from datetime import datetime
 from decimal import Decimal
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen, HTTPSHandler, build_opener
 from uuid import UUID
+from zoneinfo import ZoneInfo
 from io import BytesIO
 from itsdangerous import URLSafeTimedSerializer, BadSignature, SignatureExpired
 from flask import Blueprint, request, jsonify, send_file
@@ -235,6 +238,64 @@ def _json_body():
     if not isinstance(data, dict):
         raise ValueError("Invalid JSON object")
     return data
+
+
+REFERRAL_PAGE_SIZE = 20
+REFERRAL_DATE_ZONE = ZoneInfo("Asia/Kuala_Lumpur")
+
+
+@bp.get("/api/web/affiliate/signups")
+def affiliate_signups():
+    """Read only the signed-in affiliate's registrations, without account identifiers."""
+    try:
+        uid, error = _affiliate_identity()
+        if error is not None:
+            return error
+        page_value = request.args.get("page", "1")
+        if not re.fullmatch(r"[1-9][0-9]{0,3}", page_value):
+            return jsonify(error="Halaman tidak sah."), 400
+        page = int(page_value)
+        scope = {"referrer_user_id": f"eq.{uid}"}
+        members = _rest("GET", "referral_members?" + urlencode({
+            **scope, "select": "enabled", "limit": 1,
+        }))
+        if not members or members[0].get("enabled") is not True:
+            return jsonify(error="Akaun affiliate ini tidak aktif."), 403
+        rows = _rest("GET", "referral_signups?" + urlencode({
+            **scope, "select": "referred_user_id,captured_at",
+            "order": "captured_at.desc,referred_user_id.desc",
+            "offset": (page - 1) * REFERRAL_PAGE_SIZE,
+            "limit": REFERRAL_PAGE_SIZE + 1,
+        }))
+        has_next = len(rows) > REFERRAL_PAGE_SIZE
+        rows = rows[:REFERRAL_PAGE_SIZE]
+        items = []
+        if rows:
+            from web_v1_telegram_auth_routes import _config
+            secret = _config()["CIKGULAJU_WEB_SESSION_SECRET"].encode()
+            ids = [row["referred_user_id"] for row in rows]
+            if any(type(value) is not int or value <= 0 for value in ids):
+                raise RuntimeError("Invalid referral data")
+            events = _rest("GET", "referral_point_events?" + urlencode({
+                **scope, "select": "referred_user_id",
+                "referred_user_id": "in.(" + ",".join(map(str, ids)) + ")",
+            }))
+            eligible = {event["referred_user_id"] for event in events}
+            for row in rows:
+                referred = row["referred_user_id"]
+                tag = hmac.digest(secret, f"affiliate-signup-v1:{uid}:{referred}".encode(), "sha256")
+                captured = datetime.fromisoformat(row["captured_at"])
+                if captured.tzinfo is None:
+                    raise RuntimeError("Invalid referral timestamp")
+                items.append({
+                    "code": tag.hex()[:12].upper(),
+                    "registered_on": captured.astimezone(REFERRAL_DATE_ZONE).date().isoformat(),
+                    "eligible_payment": referred in eligible,
+                })
+        return jsonify(items=items, page=page, has_next=has_next)
+    except Exception as exc:
+        print("WEB REFERRAL signup list unavailable:", type(exc).__name__, flush=True)
+        return jsonify(error="Senarai rujukan belum dapat dimuatkan."), 503
 
 
 @bp.get("/api/web/affiliate")

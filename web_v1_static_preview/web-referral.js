@@ -29,6 +29,12 @@
   const membersPrev = get("affiliate-members-prev");
   const membersNext = get("affiliate-members-next");
   const more = get("affiliate-admin-more");
+  const signupPanel = get("affiliate-signups");
+  const signupStatus = get("affiliate-signups-status");
+  const signupList = get("affiliate-signups-list");
+  const signupPrev = get("affiliate-signups-prev");
+  const signupNext = get("affiliate-signups-next");
+  const signupRetry = get("affiliate-signups-retry");
   if (!box || !status || !linkInput || !copy || !share || !tab || !view || !claimPanel || !admin) return;
 
   const labels = {pending:"Menunggu", processing:"Dalam Proses", paid:"Dibayar", rejected:"Ditolak"};
@@ -47,6 +53,8 @@
   let memberId = "";
   let claimRequest = 0;
   let updateRequest = 0;
+  let signupRequest = 0;
+  let signupPage = 1;
   let submitting = false;
   tab.hidden = true;
   view.hidden = true;
@@ -62,6 +70,7 @@
   }
   function revoke() {
     claimRequest += 1;
+    clearSignups();
     tab.hidden = true;
     box.hidden = true;
     claimPanel.hidden = true;
@@ -122,8 +131,54 @@
       }
     }
   }
+  function clearSignups() {
+    signupRequest += 1;
+    signupPage = 1;
+    if (!signupPanel) return;
+    signupPanel.hidden = true;
+    signupList.replaceChildren();
+    signupStatus.textContent = "";
+    signupPrev.hidden = signupNext.hidden = signupRetry.hidden = true;
+  }
+  async function showSignups(targetPage) {
+    if (!signupPanel || tab.hidden) return;
+    const revision = ++signupRequest;
+    signupPage = targetPage;
+    signupPanel.hidden = false;
+    signupList.replaceChildren();
+    signupPrev.hidden = signupNext.hidden = signupRetry.hidden = true;
+    signupStatus.textContent = "Memuatkan pendaftaran…";
+    try {
+      const data = await api("/api/web/affiliate/signups?" + new URLSearchParams({page:targetPage}));
+      if (revision !== signupRequest || tab.hidden) return;
+      if (!Array.isArray(data.items) || data.page !== targetPage) throw new Error("Invalid referral list");
+      for (const row of data.items) {
+        const li = document.createElement("li");
+        const registered = new Intl.DateTimeFormat("ms-MY", {
+          year:"numeric", month:"short", day:"numeric", timeZone:"UTC"
+        }).format(new Date(row.registered_on + "T00:00:00Z"));
+        const payment = row.eligible_payment ? "Bayaran layak disahkan" : "Belum ada bayaran layak";
+        li.textContent = `Rujukan ${row.code} · ${registered} · ${payment}`;
+        signupList.append(li);
+      }
+      signupStatus.textContent = data.items.length ? `Halaman ${targetPage}` :
+        targetPage === 1 ? "Belum ada pendaftaran melalui pautan anda." : "Tiada pendaftaran di halaman ini.";
+      signupPrev.hidden = targetPage <= 1;
+      signupNext.hidden = data.has_next !== true;
+    } catch (_) {
+      if (revision !== signupRequest || tab.hidden) return;
+      signupList.replaceChildren();
+      signupStatus.textContent = "Senarai rujukan belum dapat dimuatkan.";
+      signupRetry.hidden = false;
+      signupPrev.hidden = targetPage <= 1;
+    }
+  }
+  signupPrev?.addEventListener("click", () => showSignups(signupPage - 1));
+  signupNext?.addEventListener("click", () => showSignups(signupPage + 1));
+  signupRetry?.addEventListener("click", () => showSignups(signupPage));
   async function update() {
     const revision = ++updateRequest;
+    clearSignups();
     try {
       const data = await api("/api/web/referral");
       if (revision !== updateRequest) return;
@@ -135,6 +190,7 @@
       box.hidden = false;
       status.textContent = "Mata dikreditkan selepas bayaran pertama disahkan.";
       tab.hidden = false;
+      if (!view.hidden) void showSignups(1);
       const details = await refreshClaims();
       if (revision !== updateRequest) return;
       if (details?.open) status.textContent = `Ganjaran ${details.rate}% bagi bayaran pertama yang disahkan.`;
