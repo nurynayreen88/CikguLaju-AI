@@ -177,6 +177,8 @@ def options():
             signer = lesson_signer(config)
             component = request.args.get("component", "")
             for item in items:
+                if str(item.get("value", "")).startswith("bmpkjr-"):
+                    continue  # PKJR BAM activity numbers are not ordinary BM PdP numbers.
                 number = lesson_number(item, year, subject)
                 if number is not None:
                     item["completion_token"] = signer.dumps([uid, year, subject, component, number])
@@ -367,8 +369,11 @@ def options():
                         if year == 3:
                             from web import bm_y3_ordinary_review_pilot_20261207 as bm_release
                         theme, unit, topic = (request.args.get(key, "") for key in ("theme", "unit", "topic"))
+                        from web import bm_pkjr_catalogue_20261207 as pkjr
                         if kind == "bm-themes":
-                            return jsonify(bm_release.add_themes(source, year))
+                            return jsonify(pkjr.append_theme(year, bm_release.add_themes(source, year)))
+                        if theme == pkjr.THEME:
+                            return jsonify(pkjr.choices(year, kind, unit, topic))
                         if kind == "bm-units":
                             return jsonify(bm_release.add_units(source, year, theme))
                         if kind == "bm-topics":

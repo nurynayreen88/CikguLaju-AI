@@ -18,7 +18,7 @@ def render_word(r,target,teacher=None,pilot=False,release=False):
     run=title.add_run("RANCANGAN PENGAJARAN HARIAN");run.bold=True;run.font.size=Pt(14)
     head=_table(d,1,(11.6,6.9));left,right=head.rows[0].cells
     _xml(right._tc.get_or_add_tcPr(),"shd",{"fill":COLOR})
-    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun","3"),("Tema",r["theme"]),
+    for i,(label,value) in enumerate((("Subjek","Bahasa Melayu SK"),("Tahun",str(r.get("year",3))),("Tema",r["theme"]),
         ("Unit",r["unit"]),("Tajuk",r["title"]),("Kemahiran",SKILL[r["sp"][0]]))):
         p=_p(left,label,bold=True,size=11,before=0,after=1,line=1,first=i==0)
         p.paragraph_format.tab_stops.add_tab_stop(Pt(75.1))
