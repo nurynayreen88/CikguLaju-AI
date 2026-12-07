@@ -23,43 +23,7 @@
     134,
     140
   ],
-  "pending": [
-    128,
-    130,
-    131,
-    132,
-    133,
-    135,
-    136,
-    137,
-    138,
-    139,
-    141,
-    142,
-    143,
-    144,
-    145,
-    146,
-    147,
-    148,
-    149,
-    150,
-    151,
-    152,
-    153,
-    154,
-    155,
-    156,
-    157,
-    158,
-    159,
-    160,
-    161,
-    162,
-    163,
-    164,
-    165
-  ],
+  "pending": [],
   "evidence": {
     "BT": "https://fliphtml5.com/hkvtu/plwo/Buku_Teks_Bahasa_Melayu_Tahun_6/",
     "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/1.-DSKP-BM-TAHUN-6-SK_isbn.pdf",
@@ -5296,6 +5260,1686 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Gunakan dua pasangan awal dengan ayat pendek.",
       "enr": "Terangkan perbezaan penggunaan kata yang masih mengelirukan rakan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 128,
+      "pdp": 128,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Sumber Ekonomi",
+      "title": "Inap Desa Pilihan",
+      "page": "168",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton, dan dibaca dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "menceritakan semula tiga maklumat daripada bahan inap desa dengan urutan serta sebutan yang sesuai",
+      "act_titles": [
+        "Kenal latar dan sumber cerita",
+        "Susun tiga butiran lawatan",
+        "Ceritakan semula"
+      ],
+      "acts": [
+        [
+          "Paparkan judul Inap Desa Pilihan.",
+          "Murid kenal peristiwa yang bakal diceritakan."
+        ],
+        [
+          "Guru mainkan atau bacakan bahan dan modelkan cara mencatat kata kunci.",
+          "Murid pilih tiga butiran yang dapat disahkan."
+        ],
+        [
+          "Pasangan susun catatan dalam urutan dan berlatih sebutan.",
+          "Murid memberi maklum balas terhadap perkara yang masih kabur."
+        ],
+        [
+          "Murid ceritakan tiga maklumat dengan intonasi dan gaya jelas.",
+          "Guru semak ketepatan urutan dan isi."
+        ],
+        [
+          "Murid nyatakan satu kata yang membantu pendengar mengikuti cerita.",
+          "Guru rumus cara menceritakan semula bahan multimedia."
+        ]
+      ],
+      "materials": "Bahan buku, audio atau bacaan dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 168",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tiga gambar sebagai petunjuk.",
+      "enr": "Sesuaikan cerita untuk pendengar yang belum pernah ke inap desa.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 130,
+      "pdp": 130,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Sumber Ekonomi",
+      "title": "Pasar Pagi Unik",
+      "page": "170",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.2 — Menghasilkan jawapan dengan memberikan cadangan secara kritis dan kreatif",
+      "objective": "menulis tiga cadangan untuk pasar pagi berdasarkan bahan dengan satu alasan bagi setiap cadangan",
+      "act_titles": [
+        "Kenal isu dalam paparan pasar",
+        "Timbang kesan dua pilihan",
+        "Jawapan dengan cadangan"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Pasar Pagi Unik.",
+          "Murid kenal isu yang boleh diperbaik melalui cadangan."
+        ],
+        [
+          "Guru modelkan struktur cadangan serta sebab yang terikat dengan bukti.",
+          "Murid membezakan cadangan khusus daripada idea umum."
+        ],
+        [
+          "Pasangan membandingkan cadangan untuk tiga keperluan rekaan berkaitan paparan.",
+          "Murid memilih bukti bagi setiap cadangan."
+        ],
+        [
+          "Murid menulis tiga cadangan dan satu alasan bagi setiap satu.",
+          "Guru semak kesesuaian idea, konteks dan makna."
+        ],
+        [
+          "Murid nyatakan satu penambahbaikan berdasarkan maklum balas.",
+          "Guru rumus cara menjawab dengan cadangan praktikal."
+        ]
+      ],
+      "materials": "Paparan buku, kad keperluan dan templat jawapan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 170",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua pilihan alasan dan pemula ayat.",
+      "enr": "Cadangkan pilihan alternatif bagi keperluan yang bertembung.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 131,
+      "pdp": 131,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Sumber Ekonomi",
+      "title": "Cenderamata Bumi Kenyalang",
+      "page": "171",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.2 — Menghasilkan cerita dengan bahasa yang indah dan santun berdasarkan bahan rangsangan dan mempersembahkannya secara kreatif",
+      "objective": "menghasilkan cerita pendek daripada rangsangan Cenderamata Bumi Kenyalang dan mempersembahkan satu babak dengan bahasa santun",
+      "act_titles": [
+        "Pilih watak dan objek warisan",
+        "Gubah cerita dengan urutan",
+        "Persembahkan babak"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar cenderamata dalam buku.",
+          "Murid pilih satu objek yang boleh menjadi pusat cerita."
+        ],
+        [
+          "Guru modelkan cara mengaitkan tindakan watak dengan tujuan dan kesannya.",
+          "Murid memilih pembukaan yang sesuai."
+        ],
+        [
+          "Pasangan mengarang kisah ringkas serta memasukkan dua ujaran santun.",
+          "Murid semak urutan cerita dan bahasa yang menghormati latarnya."
+        ],
+        [
+          "Murid mempersembahkan satu babak berdasarkan cerita ciptaan.",
+          "Guru maklum balas pada struktur, diksi dan kreativiti."
+        ],
+        [
+          "Murid nyatakan satu sebab pemilihan babak.",
+          "Guru rumus cara mengolah gambar menjadi cerita."
+        ]
+      ],
+      "materials": "Gambar buku, peta cerita dan kad peranan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 171",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri pembukaan dan satu peristiwa pilihan.",
+      "enr": "Ceritakan semula daripada sudut pandang pembeli.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 132,
+      "pdp": 132,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 22: Sumber Ekonomi",
+      "title": "Tingkatkan Ekonomi Bersama",
+      "page": "172",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "menghasilkan dua pasangan ayat aktif dan pasif dengan maksud setara dalam konteks usaha ekonomi bersama",
+      "act_titles": [
+        "Kenal pelaku dan unsur dikenai tindakan",
+        "Bina dua bentuk daripada satu peristiwa",
+        "Tulis dua pasangan tepat"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar kegiatan usaha komuniti dalam buku.",
+          "Murid kenal tindakan yang dilakukan dalam situasi."
+        ],
+        [
+          "Guru modelkan cara menukar fokus daripada pelaku kepada perkara yang dikenai tindakan.",
+          "Murid menandakan perubahan kata kerja dan susunan."
+        ],
+        [
+          "Pasangan padankan jalur ayat yang membawa makna sama dan membincang fokusnya.",
+          "Murid semak tindakan serta pelaku tidak diubah."
+        ],
+        [
+          "Murid tulis dua pasangan aktif dan pasif yang gramatis.",
+          "Guru semak struktur dan kesetaraan makna."
+        ],
+        [
+          "Murid pilih bentuk yang sesuai untuk kapsyen dan jelaskan sebab.",
+          "Guru rumus fungsi perbezaan fokus."
+        ]
+      ],
+      "materials": "Paparan buku dan kad subjek–kata kerja–objek",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 172",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan objek untuk dipindahkan.",
+      "enr": "Sediakan dua versi ayat bagi laporan kempen.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 133,
+      "pdp": 133,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berjaya",
+      "title": "Usahawan Telur Asin",
+      "page": "173",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan situasi tidak formal.",
+      "sp": "1.1.1 — Mendengar, mengecam sebutan dan menyebut semula ujaran yang terdapat dalam pelbagai situasi",
+      "objective": "mengecam tiga sebutan dan menyebut semula dua ujaran daripada temu bual Usahawan Telur Asin tanpa mengubah maksud",
+      "act_titles": [
+        "Dengar bentuk ujaran temu bual",
+        "Cam tiga kata sasaran",
+        "Sebut semula dengan tepat"
+      ],
+      "acts": [
+        [
+          "Paparkan judul dan gambar usahawan dalam buku.",
+          "Murid kenal penutur dan pendengar."
+        ],
+        [
+          "Guru bacakan atau perdengarkan ujaran pendek daripada bahan dalam dua situasi.",
+          "Murid memilih tiga kata berdasarkan bunyi yang didengar."
+        ],
+        [
+          "Pasangan bertukar peranan dan menyebut semula ujaran dengan intonasi sesuai.",
+          "Murid menyemak sebutan dan maksud."
+        ],
+        [
+          "Murid cam tiga kata dan sebut semula dua ujaran tanpa skrip penuh.",
+          "Guru semak kejelasan bunyi dan makna asal."
+        ],
+        [
+          "Murid memilih satu kata untuk dilatih sekali lagi.",
+          "Guru rumus cara mendengar sebelum mengulang."
+        ]
+      ],
+      "materials": "Rakaman buku atau skrip guru dan kad sebutan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 173",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Ulang ujaran dalam frasa pendek.",
+      "enr": "Sebut semula soalan dengan penekanan yang tidak mengubah maksud.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 135,
+      "pdp": 135,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berjaya",
+      "title": "Rezeki daripada Rusa",
+      "page": "176",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.3 — Mencatat maklumat dan menjana idea berdasarkan bahan",
+      "objective": "mencatat tiga butiran daripada bahan Rezeki daripada Rusa dan menjana dua idea kandungan untuk ringkasan pameran",
+      "act_titles": [
+        "Cari butiran dalam bahan",
+        "Susun kata kunci mengikut kategori",
+        "Cadangkan dua idea daripada nota"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar dan teks buku sebagai bahan latihan mencatat.",
+          "Murid nyatakan satu perkara yang ingin diketahui daripada paparan."
+        ],
+        [
+          "Guru modelkan cara meringkaskan satu butir maklumat kepada kata kunci.",
+          "Murid membezakan butiran sumber daripada pendapat."
+        ],
+        [
+          "Pasangan mencatat tiga maklumat dan menjana dua idea kandungan pameran kelas.",
+          "Murid menguji sama ada setiap idea berasaskan sumber."
+        ],
+        [
+          "Murid serah tiga catatan dan dua idea dengan kaitan yang jelas.",
+          "Guru semak ketepatan dan kejelasan."
+        ],
+        [
+          "Murid pilih idea yang paling berguna kepada pelawat pameran.",
+          "Guru rumus cara mengolah nota."
+        ]
+      ],
+      "materials": "Paparan buku dan peta maklumat–idea",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 176",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan satu contoh catatan daripada sumber.",
+      "enr": "Susun idea menjadi dua kapsyen pameran.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 136,
+      "pdp": 136,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berjaya",
+      "title": "Pedoman untuk Berjaya: Gubahan Lagu",
+      "page": "177",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.3 — Menghasilkan seni kata lagu berdasarkan bahan rangsangan dan mempersembahkannya dengan gaya yang kreatif",
+      "objective": "menggubah satu rangkap seni kata lagu dengan empat baris berkaitan usaha dan mempersembahkannya dengan rentak yang sesuai",
+      "act_titles": [
+        "Kenal mesej usaha dan disiplin",
+        "Olah diksi ikut rentak",
+        "Persembahkan satu rangkap ciptaan"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Pedoman untuk Berjaya dalam buku.",
+          "Murid pilih nilai yang boleh dinyatakan melalui lagu."
+        ],
+        [
+          "Guru modelkan cara memilih frasa berdasarkan bilangan suku kata dan mesej.",
+          "Murid menguji dua frasa pada rentak contoh."
+        ],
+        [
+          "Pasangan menghasilkan empat baris dan menyemak kesinambungan idea.",
+          "Murid berlatih menyanyikan hasil tanpa memanjangkan kata secara janggal."
+        ],
+        [
+          "Murid mempersembahkan rangkap ciptaan.",
+          "Guru beri maklum balas terhadap diksi, mesej dan padanan melodi."
+        ],
+        [
+          "Murid nyatakan satu pindaan yang memperjelas pesanan.",
+          "Guru rumus hubungan kata dan rentak."
+        ]
+      ],
+      "materials": "Bahan rangsangan buku, melodi contoh dan kad diksi",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 177",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan rangka dua baris untuk dilengkapkan.",
+      "enr": "Gubah rangkap susulan yang melengkapkan mesej.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 137,
+      "pdp": 137,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berjaya",
+      "title": "Pedoman untuk Berjaya: Persembahan Lagu",
+      "page": "177",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.3 — Menghasilkan seni kata lagu berdasarkan bahan rangsangan dan mempersembahkannya dengan gaya yang kreatif",
+      "objective": "mempersembahkan rangkap seni kata ciptaan dengan satu unsur kreatif dan memurnikan dua pilihan kata selepas maklum balas",
+      "act_titles": [
+        "Semak tema dan bunyi",
+        "Latih persembahan dengan variasi",
+        "Persembahkan versi olahan"
+      ],
+      "acts": [
+        [
+          "Guru imbas mesej Pedoman untuk Berjaya melalui bahan buku.",
+          "Murid kenal pilihan diksi daripada satu draf rangkap."
+        ],
+        [
+          "Guru modelkan perbezaan penekanan yang menyokong dan menutup mesej.",
+          "Murid memilih satu gaya persembahan sesuai."
+        ],
+        [
+          "Kumpulan menyemak dua kata dan menguji satu unsur kreatif seperti pertukaran suara.",
+          "Murid merekod pindaan berdasarkan maklum balas."
+        ],
+        [
+          "Murid mempersembahkan rangkap yang diperkemas dengan satu unsur kreatif.",
+          "Guru semak kejelasan kata, rentak dan kaitan unsur persembahan dengan mesej."
+        ],
+        [
+          "Murid memberi satu sebab bagi perubahan persembahan.",
+          "Guru rumus faedah menyemak diksi sebelum mempersembahkan."
+        ]
+      ],
+      "materials": "Draf rangkap daripada aktiviti terdahulu, melodi dan kad maklum balas",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 177",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan rangkap contoh jika draf belum ada.",
+      "enr": "Banding dua cara persembahan tanpa menukar mesej.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 138,
+      "pdp": 138,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 23: Usahawan Berjaya",
+      "title": "Tadika Cerdas",
+      "page": "178",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.4 — Memahami dan membina ayat susunan biasa dan susunan songsang mengikut konteks",
+      "objective": "menukar empat ayat biasa kepada ayat songsang dengan kedudukan unsur yang gramatis dan makna yang masih sama",
+      "act_titles": [
+        "Kenal sempadan subjek dan predikat",
+        "Alih unsur untuk menukar penegasan",
+        "Empat ayat songsang"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi Tadika Cerdas dalam buku.",
+          "Murid pilih perkara yang boleh ditekankan dalam satu ayat."
+        ],
+        [
+          "Guru modelkan ayat susunan biasa dan songsang menggunakan unsur yang sama.",
+          "Murid tandakan bahagian yang berpindah."
+        ],
+        [
+          "Pasangan menukar susunan jalur dan menguji makna dengan membaca ayat.",
+          "Murid semak bahawa tumpuan berubah tanpa mengubah fakta."
+        ],
+        [
+          "Murid ubah empat ayat biasa kepada susunan songsang.",
+          "Guru semak kedudukan unsur dan kegramatisan."
+        ],
+        [
+          "Murid memilih satu ayat dan menjelaskan unsur yang ditekankan.",
+          "Guru rumus tujuan penggunaan susunan songsang."
+        ]
+      ],
+      "materials": "Petikan buku dan jalur ayat dua warna",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 178",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan satu unsur yang boleh dikedepankan.",
+      "enr": "Cipta sepasang kapsyen dengan penekanan berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 139,
+      "pdp": 139,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Misi Agihan Dana",
+      "page": "179",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan situasi tidak formal.",
+      "sp": "1.1.2 — Mendengar, memahami dan memberikan respons terhadap maklumat yang diujarkan dalam pelbagai situasi",
+      "objective": "memberikan tiga respons lisan yang tepat dan santun terhadap maklumat daripada dua situasi Misi Agihan Dana",
+      "act_titles": [
+        "Dengar keputusan dalam dua situasi",
+        "Banding respons mengikut peranan",
+        "Beri tiga respons tepat"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar dan judul Misi Agihan Dana sebagai bahan lakonan kelas.",
+          "Murid nyatakan siapa yang berbual dalam paparan."
+        ],
+        [
+          "Guru bacakan dua ujaran mengenai situasi agihan rekaan.",
+          "Murid catat tiga butiran seperti peserta atau tujuan."
+        ],
+        [
+          "Pasangan bertukar peranan untuk memberikan respons yang berkaitan dengan maklumat didengar.",
+          "Murid semak bahasa sesuai penerima."
+        ],
+        [
+          "Murid menjawab tiga soalan berdasar ujaran dengan respons tepat.",
+          "Guru semak fakta, kefahaman dan kesantunan."
+        ],
+        [
+          "Murid jelaskan satu kesan jika butiran tidak didengar dengan betul.",
+          "Guru rumus cara meminta penjelasan."
+        ]
+      ],
+      "materials": "Skrip buku, kad peranan dan jadual butiran",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 179",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Ulang setiap ujaran sebelum soalan diberikan.",
+      "enr": "Beri respons apabila satu butiran dalam situasi berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 141,
+      "pdp": 141,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Panduan Bijak Berbelanja",
+      "page": "182",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Menghasilkan penulisan berformat, dan tidak berformat secara koheren dan kohesi",
+      "objective": "menghasilkan teks syarahan ringkas dengan pembukaan, sekurang-kurangnya dua isi daripada bahan dan penutup",
+      "act_titles": [
+        "Kenal format syarahan",
+        "Draf susunan isi dan contoh",
+        "Tulis syarahan ringkas"
+      ],
+      "acts": [
+        [
+          "Rujuk paparan Panduan Bijak Berbelanja sebagai bahan bahasa.",
+          "Murid kenal audien dan tujuan syarahan."
+        ],
+        [
+          "Guru modelkan pembukaan, rangka isi dan penutup yang berhubung kait.",
+          "Murid memilih dua isi yang jelas daripada bahan."
+        ],
+        [
+          "Pasangan menyemak rangka dan memadankan setiap isi dengan contoh rekaan yang sesuai.",
+          "Murid menanda penanda wacana sebelum menulis."
+        ],
+        [
+          "Murid hasilkan teks syarahan lengkap dengan dua isi.",
+          "Guru semak bentuk, kesinambungan dan ketepatan rujukan."
+        ],
+        [
+          "Murid bacakan satu ayat peralihan yang membantu pendengar.",
+          "Guru rumus peranan rangka."
+        ]
+      ],
+      "materials": "Paparan buku dan templat syarahan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 182",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan rangka pembukaan dan dua kata kunci isi.",
+      "enr": "Sesuaikan syarahan untuk audien lebih muda.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 142,
+      "pdp": 142,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Jimat Cermat Amalan Mulia",
+      "page": "183",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.1 — Mengenal, mengecam, menyebut, dan menulis huruf tunggal yang ditulis mengikut tulisan jawi dalam kata-kata hikmat dan mempersembahkannya",
+      "objective": "mengenal, menyebut dan menulis empat huruf tunggal Jawi daripada bahan Jimat Cermat Amalan Mulia dengan bentuk yang dapat dibaca",
+      "act_titles": [
+        "Cari aksara sasaran dalam paparan",
+        "Padankan huruf tunggal dengan nama",
+        "Pamer empat huruf"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Jimat Cermat dalam buku.",
+          "Murid kenal mesej yang ingin dipersembahkan."
+        ],
+        [
+          "Guru menunjukkan empat aksara daripada bahan dalam bentuk tunggal yang disahkan.",
+          "Murid memerhatikan arah dan ciri bentuk masing-masing."
+        ],
+        [
+          "Pasangan memadankan bentuk, nama dan aksara dalam perkataan sebelum menulisnya.",
+          "Murid membetulkan kedudukan mengikut model."
+        ],
+        [
+          "Murid pamerkan empat huruf dan sebut namanya.",
+          "Guru catat ketepatan bentuk dan sebutan untuk pengukuhan."
+        ],
+        [
+          "Murid pilih satu aksara yang perlu latihan lanjut.",
+          "Guru rumus petunjuk untuk membezakan huruf."
+        ]
+      ],
+      "materials": "Paparan Jawi buku, kad aksara dan garis pandu",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 183",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua aksara yang berbeza bentuk dahulu.",
+      "enr": "Cari aksara sasaran pada bahagian lain bahan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 143,
+      "pdp": 143,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Misi Duit Tabungan",
+      "page": "184",
+      "skill": "Tatabahasa",
+      "sk": "5.1 Memahami dan menggunakan golongan kata mengikut konteks.",
+      "sp": "5.1.4 — Memahami dan menggunakan pelbagai kata tugas mengikut konteks",
+      "objective": "membina dua ayat menggunakan kata penekan dan dua ayat menggunakan kata pembenda dengan tepat",
+      "act_titles": [
+        "Kenal fungsi unsur dalam ayat",
+        "Pilih kata tugas untuk situasi",
+        "Empat ayat dengan fungsi jelas"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi rekaan dalam bahan Misi Duit Tabungan.",
+          "Murid kenal tujuan ujaran dalam petikan."
+        ],
+        [
+          "Guru modelkan fungsi kata penekan dan pembenda berdasarkan dua contoh sah dalam buku.",
+          "Murid tandakan perubahan pada maksud atau peranan kata."
+        ],
+        [
+          "Pasangan padankan empat contoh dengan fungsi dan bandingkan konteks penggunaannya.",
+          "Murid menilai kesan membuang unsur sasaran."
+        ],
+        [
+          "Murid bina dua ayat untuk setiap kategori.",
+          "Guru semak fungsi, binaan dan ketepatan maksud."
+        ],
+        [
+          "Murid jelaskan satu pilihan menggunakan istilah mudah.",
+          "Guru rumus beza antara penegasan dan pembendaan."
+        ]
+      ],
+      "materials": "Bahan buku, kad fungsi dan jalur ayat",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 184",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua ayat contoh dengan unsur diwarnakan.",
+      "enr": "Sunting empat ayat yang salah memilih kata sasaran.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 144,
+      "pdp": 144,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Sumber Pendapatan Sampingan",
+      "page": "185",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton, dan dibaca dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "menceritakan semula tiga butiran daripada bahan Sumber Pendapatan Sampingan dengan urutan, sebutan dan intonasi yang sesuai",
+      "act_titles": [
+        "Kenal fakta utama daripada bahan",
+        "Susun tiga butiran menjadi cerita",
+        "Penceritaan individu"
+      ],
+      "acts": [
+        [
+          "Rujuk judul dan gambar dalam buku sebagai bahan bahasa.",
+          "Murid sebut satu soalan tentang pengalaman watak."
+        ],
+        [
+          "Guru bacakan atau mainkan bahan dan modelkan cara mengambil tiga kata kunci.",
+          "Murid bezakan fakta watak daripada pendapat sendiri."
+        ],
+        [
+          "Pasangan menyusun catatan dan berlatih menyebut istilah dengan jelas.",
+          "Murid memilih intonasi yang sesuai dengan penceritaan."
+        ],
+        [
+          "Murid menceritakan tiga butiran daripada bahan tanpa menyalin teks.",
+          "Guru semak urutan, sebutan dan ketepatan fakta."
+        ],
+        [
+          "Murid kenal satu kata penghubung yang membantu menjelaskan urutan.",
+          "Guru rumus cara menceritakan isi."
+        ]
+      ],
+      "materials": "Bacaan atau audio buku dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 185",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tiga gambar sebagai petunjuk.",
+      "enr": "Ceritakan semula daripada sudut pandang ahli keluarga watak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 145,
+      "pdp": 145,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Projek Mini Multimedia",
+      "page": "186",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "membina dua pasangan ayat aktif dan pasif untuk kapsyen projek multimedia dengan makna asal yang kekal",
+      "act_titles": [
+        "Kenal pelaku dan unsur yang dikenai tindakan",
+        "Tukar penekanan dalam kapsyen",
+        "Bina dua pasangan ayat"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi Projek Mini Multimedia dalam buku.",
+          "Murid pilih satu peristiwa yang boleh dikapsyenkan."
+        ],
+        [
+          "Guru modelkan pasangan aktif dan pasif yang mengekalkan tindakan serta pelaku yang sama.",
+          "Murid menanda kata kerja dan perubahan susunan."
+        ],
+        [
+          "Pasangan menyusun kapsyen bagi dua gambar dan menukar jenis ayat.",
+          "Murid semak kelogikan padanan."
+        ],
+        [
+          "Murid tulis dua pasangan ayat aktif dan pasif dalam konteks projek.",
+          "Guru semak bentuk kata kerja dan kesetaraan maksud."
+        ],
+        [
+          "Murid pilih kapsyen yang paling sesuai dan beri sebab.",
+          "Guru rumus kesan perubahan fokus."
+        ]
+      ],
+      "materials": "Gambar projek buku dan kad binaan ayat",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 186",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kreativiti dan Inovasi",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri objek asal dan dua bentuk kata kerja pilihan.",
+      "enr": "Tukar fokus kapsyen apabila gambar yang disertakan berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 146,
+      "pdp": 146,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Lazat, Lembut, dan Gebu",
+      "page": "187",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.2 — Menghasilkan jawapan dengan memberikan cadangan secara kritis dan kreatif",
+      "objective": "menulis tiga cadangan yang sesuai dengan bahan Lazat, Lembut, dan Gebu serta satu alasan bagi setiap cadangan",
+      "act_titles": [
+        "Kenal perkara yang boleh diperbaik",
+        "Timbang pilihan berdasarkan bahan",
+        "Cadangan bertulis dengan alasan"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar dan situasi dalam buku.",
+          "Murid nyatakan isu yang dibincangkan dalam bahan."
+        ],
+        [
+          "Guru modelkan cara menulis cadangan yang khusus dan berkait dengan satu butiran.",
+          "Murid padankan contoh cadangan dengan sebab yang sesuai."
+        ],
+        [
+          "Pasangan menilai tiga idea rakan dan memeriksa sama ada setiap satu berpunca daripada maklumat.",
+          "Murid membaiki satu cadangan yang terlalu umum."
+        ],
+        [
+          "Murid tulis tiga cadangan dengan satu alasan setiap satu.",
+          "Guru semak keluasan idea serta kaitan dengan bahan."
+        ],
+        [
+          "Murid kenal satu respons yang boleh digunakan dalam situasi lain.",
+          "Guru rumus cara memberi cadangan tanpa menokok fakta."
+        ]
+      ],
+      "materials": "Paparan buku, peta cadangan dan kad alasan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 187",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Keusahawanan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan satu contoh cadangan serta pemula alasan.",
+      "enr": "Banding dua cadangan yang masing-masing mempunyai batas.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 147,
+      "pdp": 147,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Penilaian Berasaskan Projek: Cerita Buku Skrap",
+      "page": "188",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton, dan dibaca dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "menceritakan tiga maklumat daripada bahan buku skrap kelas dengan urutan, sebutan dan gaya yang sesuai",
+      "act_titles": [
+        "Pilih sumber untuk buku skrap",
+        "Susun tiga maklumat utama",
+        "Bentang cerita berasaskan bahan"
+      ],
+      "acts": [
+        [
+          "Rujuk arahan buku skrap pada halaman penilaian.",
+          "Murid kenal jenis bahan yang patut dirujuk."
+        ],
+        [
+          "Guru modelkan cara memilih tiga maklumat berbeza dan menceritakannya tanpa membaca slaid.",
+          "Murid menanda butiran yang berulang."
+        ],
+        [
+          "Pasangan susun tiga isi dalam buku skrap dan berlatih pembentangan lisan.",
+          "Murid memberi komen terhadap kejelasan urutan."
+        ],
+        [
+          "Murid menceritakan tiga isi buku skrap dengan sebutan serta intonasi sesuai.",
+          "Guru semak fakta, urutan dan gaya."
+        ],
+        [
+          "Murid nyatakan satu cara meningkatkan penyampaian.",
+          "Guru rumus peranan bahan visual."
+        ]
+      ],
+      "materials": "Arahan buku, kerangka buku skrap dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 188",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tiga pemula ayat mengikut urutan.",
+      "enr": "Ubah pembukaan bagi khalayak lain.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 148,
+      "pdp": 148,
+      "theme": "Ekonomi, Keusahawanan dan Pengurusan Kewangan",
+      "unit": "Unit 24: Bijak Mengurus Wang",
+      "title": "Penilaian Berasaskan Projek: Cerita Semula",
+      "page": "188",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton, dan dibaca dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "menceritakan semula dua maklumat daripada pembentangan rakan dan memberi satu respons berasaskan sumber dengan gaya yang sesuai",
+      "act_titles": [
+        "Dengar pembentangan dan pilih isi",
+        "Semak nota dengan sumber kumpulan",
+        "Ceritakan semula dan respons"
+      ],
+      "acts": [
+        [
+          "Guru imbas paparan buku skrap dan kriteria penerangan.",
+          "Murid nyatakan perkara yang patut didengar semasa pembentangan."
+        ],
+        [
+          "Guru modelkan cara mencatat kata kunci tanpa menyalin setiap perkataan.",
+          "Murid membezakan butiran sumber dan idea pembentang."
+        ],
+        [
+          "Pasangan menyemak nota daripada dua pembentangan dan melatih penyampaian untuk audien berbeza.",
+          "Murid memilih dua butiran yang dapat disahkan."
+        ],
+        [
+          "Murid ceritakan dua maklumat dengan satu respons yang berasaskan sumber.",
+          "Guru semak sebutan, urutan dan kaitan respons."
+        ],
+        [
+          "Murid jelaskan satu perkara yang diperoleh daripada persembahan rakan.",
+          "Guru rumus bagaimana mendengar membantu penceritaan."
+        ]
+      ],
+      "materials": "Buku skrap kelas, kad nota dan senarai semak lisan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 188",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Pendidikan Kewangan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua soalan mendengar sebelum pembentangan.",
+      "enr": "Banding cara dua kumpulan menerangkan isu yang sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 149,
+      "pdp": 149,
+      "theme": "Integriti",
+      "unit": "Unit 25: Amanah Sejagat",
+      "title": "Hargai Alam Kita",
+      "page": "190–191",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan situasi tidak formal.",
+      "sp": "1.1.3 — Mendengar, mentafsir dan memberikan respons terhadap penyataan secara kritis dan kreatif",
+      "objective": "mentafsir dua penyataan bertema alam yang didengar dan memberi satu respons beralasan bagi setiap penyataan",
+      "act_titles": [
+        "Dengar penyataan dan kenal isu",
+        "Bezakan maksud jelas dan tersirat",
+        "Dua respons daripada bahan"
+      ],
+      "acts": [
+        [
+          "Rujuk visual Hargai Alam Kita dalam buku.",
+          "Murid mengenal situasi yang ditunjukkan."
+        ],
+        [
+          "Guru bacakan dua penyataan dan modelkan cara mencari petunjuk bagi maksud tersirat.",
+          "Murid membezakan butiran yang didengar daripada andaian sendiri."
+        ],
+        [
+          "Pasangan membanding dua respons dan menyesuaikannya dengan maksud penyataan.",
+          "Murid mencadangkan satu alasan daripada bahan."
+        ],
+        [
+          "Murid memberi dua tafsiran dan dua respons beralasan.",
+          "Guru semak hubungan antara maksud dan jawapan."
+        ],
+        [
+          "Murid pilih satu kata yang membantu mengenal nada penyataan.",
+          "Guru rumus strategi mendengar secara kritis."
+        ]
+      ],
+      "materials": "Visual buku, audio atau bacaan guru dan kad tafsiran",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 190–191",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kelestarian Alam Sekitar",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Ulang penyataan dan tandakan kata kunci selepas bacaan.",
+      "enr": "Cadang respons lain apabila khalayak penyataan berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 150,
+      "pdp": 150,
+      "theme": "Integriti",
+      "unit": "Unit 25: Amanah Sejagat",
+      "title": "Integriti Peniaga",
+      "page": "192–193",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera.",
+      "sp": "2.3.1 — Membaca dan menganalisis kandungan teks karya sastera dan karya bukan sastera untuk membuat ramalan",
+      "objective": "meramalkan satu kesudahan dalam bahan Integriti Peniaga dengan dua petunjuk yang dapat disahkan daripada teks",
+      "act_titles": [
+        "Kenal keputusan watak",
+        "Banding dua ramalan berpandukan petunjuk",
+        "Jelaskan satu ramalan secara berasas"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Integriti Peniaga tanpa mendedahkan penghujung.",
+          "Murid kenal dilema watak dalam bahan."
+        ],
+        [
+          "Guru modelkan cara membaca tindakan dan petikan dialog sebagai petunjuk.",
+          "Murid memilih satu butiran yang jelas."
+        ],
+        [
+          "Pasangan mempertimbangkan dua kemungkinan dan merekod dua bukti yang menyokong pilihan.",
+          "Murid menolak kemungkinan yang bercanggah dengan teks."
+        ],
+        [
+          "Murid menyatakan satu kesudahan yang munasabah berserta dua petunjuk.",
+          "Guru semak kelogikan dan kesesuaian alasan."
+        ],
+        [
+          "Murid menerangkan satu perubahan daripada jangkaan awal.",
+          "Guru rumus cara membaca untuk meramal."
+        ]
+      ],
+      "materials": "Bahan buku dan jadual bukti–ramalan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 192–193",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Integriti",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua petunjuk untuk dibandingkan.",
+      "enr": "Cadangkan satu kesudahan lain tanpa bercanggah dengan fakta bahan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 151,
+      "pdp": 151,
+      "theme": "Integriti",
+      "unit": "Unit 25: Amanah Sejagat",
+      "title": "Tanggungjawab Pembimbing Rakan Sebaya",
+      "page": "194",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.1 — Membina dan menulis perenggan untuk menyatakan pendapat yang kritis dan kreatif daripada sesuatu bahan multimedia",
+      "objective": "menulis satu perenggan pendapat tentang peranan Pembimbing Rakan Sebaya dengan dua alasan berpandukan e-buku",
+      "act_titles": [
+        "Kenal peranan daripada e-buku",
+        "Pilih bukti untuk menyokong pendapat",
+        "Satu perenggan beralasan"
+      ],
+      "acts": [
+        [
+          "Paparkan judul e-buku Pembimbing Rakan Sebaya.",
+          "Murid pilih satu peranan yang dinyatakan."
+        ],
+        [
+          "Guru modelkan perbezaan antara menyenaraikan tugas dan menjelaskan pendapat tentang peranan tersebut.",
+          "Murid menandakan dua butiran yang boleh dijadikan bukti."
+        ],
+        [
+          "Pasangan membina carta pendapat dan alasan dari bahan.",
+          "Murid semak tuntutan tidak melebihi maklumat dalam paparan."
+        ],
+        [
+          "Murid tulis satu perenggan pendapat dengan dua alasan tepat.",
+          "Guru semak kesinambungan dan hubungan dengan e-buku."
+        ],
+        [
+          "Murid pilih ayat yang paling jelas menghubungkan idea dan bukti.",
+          "Guru rumus cara menyokong pendapat."
+        ]
+      ],
+      "materials": "E-buku dalam bahan, carta pendapat dan kad alasan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 194",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Keprihatinan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan pemula ayat serta dua bukti pilihan.",
+      "enr": "Beri pendapat lain tentang cara menjayakan satu peranan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 152,
+      "pdp": 152,
+      "theme": "Integriti",
+      "unit": "Unit 25: Amanah Sejagat",
+      "title": "Pesan Ibu",
+      "page": "195",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.2 — Mempersembahkan keindahan seni tulisan jawi melalui kata-kata hikmat",
+      "objective": "mempersembahkan satu kata hikmat dalam tulisan Jawi yang dapat dibaca serta menerangkan maksudnya melalui situasi yang sesuai",
+      "act_titles": [
+        "Tafsir pesanan dalam bahan",
+        "Susun panel tulisan Jawi",
+        "Pamer dan jelaskan kata hikmat"
+      ],
+      "acts": [
+        [
+          "Rujuk Pesan Ibu dan bahan tulisan Jawi dalam buku.",
+          "Murid sebut satu situasi yang berkaitan dengan pesanan."
+        ],
+        [
+          "Guru menunjukkan model tulisan sah dan membimbing arah serta jarak aksara.",
+          "Murid menandakan permulaan dan akhir ujaran."
+        ],
+        [
+          "Pasangan menyediakan satu panel kata hikmat dengan ilustrasi yang sepadan.",
+          "Murid menyemak bentuk tulisan dengan buku."
+        ],
+        [
+          "Murid mempersembah panel dan menghuraikan maksud melalui satu contoh.",
+          "Guru catat bentuk tulisan serta kaitan contoh dengan maksud."
+        ],
+        [
+          "Murid beri satu komen tentang kebolehbacaan panel rakan.",
+          "Guru rumus hubungan tulisan dan pesanan."
+        ]
+      ],
+      "materials": "Paparan Jawi buku, kad pamer dan garis pandu",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 195",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kasih Sayang",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri jalur kata hikmat untuk disusun dahulu.",
+      "enr": "Terangkan kata hikmat melalui dua situasi berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 153,
+      "pdp": 153,
+      "theme": "Integriti",
+      "unit": "Unit 25: Amanah Sejagat",
+      "title": "Amanah Kita",
+      "page": "196",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.2 — Memahami dan menggunakan pelbagai kata majmuk mengikut konteks",
+      "objective": "mengenal pasti enam kata majmuk daripada bahan Amanah Kita dan menggunakan tiga daripadanya dalam perenggan",
+      "act_titles": [
+        "Kesan gabungan kata dalam bahan",
+        "Semak makna dan fungsi",
+        "Perenggan dengan tiga kata majmuk"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar dan teks Amanah Kita.",
+          "Murid kenal satu situasi yang memerlukan kejujuran."
+        ],
+        [
+          "Guru modelkan cara beza kata majmuk dan gabungan kata biasa menggunakan contoh sah.",
+          "Murid tandakan bentuk serta makna dua contoh."
+        ],
+        [
+          "Pasangan kelaskan enam contoh daripada bahan dan merancang perenggan tentang amanah.",
+          "Murid menyemak tiga pilihan kata sesuai dengan maksud."
+        ],
+        [
+          "Murid menulis perenggan menggunakan tiga kata majmuk secara tepat.",
+          "Guru semak ejaan, bentuk dan penggunaan."
+        ],
+        [
+          "Murid bina satu ayat lain dengan kata majmuk terpilih.",
+          "Guru rumus hubungan makna gabungan dan konteks."
+        ]
+      ],
+      "materials": "Petikan buku, kamus dan kad kata",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 196",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Amanah",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Serlahkan dua calon awal dan tunjuk cara menyemak.",
+      "enr": "Sunting perenggan yang salah menggunakan dua kata majmuk.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 154,
+      "pdp": 154,
+      "theme": "Integriti",
+      "unit": "Unit 26: Integriti Nadi Kemakmuran Negara",
+      "title": "Tanggungjawab Awam",
+      "page": "197",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.1 — Bercerita dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "bercerita tentang empat peristiwa atau langkah tanggungjawab awam berdasarkan gambar dengan urutan dan gaya sesuai",
+      "act_titles": [
+        "Baca petunjuk visual",
+        "Susun awal, tindakan dan kesan",
+        "Penceritaan individu"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Tanggungjawab Awam dalam buku.",
+          "Murid kenal tindakan watak yang dapat dilihat."
+        ],
+        [
+          "Guru modelkan cara menceritakan tindakan dalam urutan dengan sebutan jelas.",
+          "Murid menanda kata penghubung urutan."
+        ],
+        [
+          "Pasangan menyusun empat peristiwa pada kad dan berlatih penceritaan dengan ekspresi sesuai.",
+          "Murid memberi satu ulasan terhadap kejelasan urutan."
+        ],
+        [
+          "Murid bercerita tentang empat peristiwa daripada paparan.",
+          "Guru semak sebutan, intonasi dan isi."
+        ],
+        [
+          "Murid nyatakan satu tindakan yang patut dicontohi.",
+          "Guru rumus kekuatan cerita yang berurutan."
+        ]
+      ],
+      "materials": "Gambar buku, kad peristiwa dan senarai semak",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 197",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Bertanggungjawab",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan tiga pemula ayat untuk menyambung peristiwa.",
+      "enr": "Ubah bahasa penceritaan untuk khalayak lain.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 155,
+      "pdp": 155,
+      "theme": "Integriti",
+      "unit": "Unit 26: Integriti Nadi Kemakmuran Negara",
+      "title": "Cekal, Berani, Setia",
+      "page": "198–199",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi pelbagai bahan sastera dan bahan bukan sastera.",
+      "sp": "2.3.2 Membaca dan menghargai ilmu dan nilai daripada pelbagai bahan serta mempersembahkannya dalam pelbagai bentuk",
+      "objective": "mempersembahkan isi bahan Cekal, Berani, Setia dalam dua bentuk yang sesuai dan menghuraikan dua nilai berdasarkan tindakan watak",
+      "act_titles": [
+        "Cari tindakan dan nilai dalam bacaan",
+        "Pilih dua cara menyampaikan isi",
+        "Persembah serta buktikan nilai"
+      ],
+      "acts": [
+        [
+          "Paparkan tajuk dan ilustrasi Cekal, Berani, Setia.",
+          "Murid kenal satu tindakan yang mungkin berkait dengan nilai tajuk."
+        ],
+        [
+          "Guru modelkan cara menyampaikan isi sebagai bacaan naratif dan penerangan pendek.",
+          "Murid mencari dua petunjuk daripada bahan."
+        ],
+        [
+          "Pasangan memilih dua bahagian dan berlatih menyampaikannya dalam dua bentuk.",
+          "Murid semak ketepatan contoh nilai yang dipilih."
+        ],
+        [
+          "Murid persembah isi dan huraikan dua nilai berpandukan tindakan watak.",
+          "Guru semak sebutan, gaya serta kefahaman."
+        ],
+        [
+          "Murid jelaskan bentuk penyampaian yang paling menonjolkan satu nilai.",
+          "Guru rumus sebab cara penyampaian boleh berbeza mengikut tujuan."
+        ]
+      ],
+      "materials": "Bahan buku, kad gaya dan peta bukti",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 198–199",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Ketabahan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu petikan pendek serta dua kad nilai.",
+      "enr": "Persembahkan satu bahagian sebagai temu bual ringkas.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 156,
+      "pdp": 156,
+      "theme": "Integriti",
+      "unit": "Unit 26: Integriti Nadi Kemakmuran Negara",
+      "title": "Kisah Pengganti Raja",
+      "page": "200",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.2 Menghasilkan jawapan dengan memberikan cadangan secara kritis dan kreatif",
+      "objective": "menulis tiga cadangan untuk situasi Kisah Pengganti Raja berserta satu alasan daripada bahan bagi setiap cadangan",
+      "act_titles": [
+        "Kenal keputusan yang perlu diambil",
+        "Bandingkan kemungkinan dan alasan",
+        "Tulis cadangan yang berasas"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi Kisah Pengganti Raja.",
+          "Murid memilih satu dilema watak untuk dibincangkan."
+        ],
+        [
+          "Guru modelkan formula cadangan, sebab dan petunjuk bahan.",
+          "Murid membezakan alasan khusus daripada alasan umum."
+        ],
+        [
+          "Pasangan mempertimbang tiga perubahan peristiwa dan memilih satu cadangan untuk setiap situasi.",
+          "Murid menilai kesannya kepada watak lain."
+        ],
+        [
+          "Murid tulis tiga cadangan dan satu alasan bagi setiapnya.",
+          "Guru semak kaitan cadangan dengan bacaan serta kejelasan bahasa."
+        ],
+        [
+          "Murid kongsi satu alternatif yang masih munasabah.",
+          "Guru rumus cara menjawab soalan cadangan berasaskan bukti."
+        ]
+      ],
+      "materials": "Petikan buku, jadual pilihan–kesan dan kad soalan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 200",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Rasional",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan dua pemula ayat dengan satu petunjuk.",
+      "enr": "Bandingkan dua cadangan yang mengambil kira kepentingan berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 157,
+      "pdp": 157,
+      "theme": "Integriti",
+      "unit": "Unit 26: Integriti Nadi Kemakmuran Negara",
+      "title": "Integriti Amalan Kita",
+      "page": "201",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.1 — Menghasilkan puisi dengan bahasa yang indah dan santun berdasarkan bahan rangsangan dan mempersembahkannya secara kreatif",
+      "objective": "menghasilkan satu rangkap sajak sekurang-kurangnya empat baris tentang integriti dan mempersembahkannya secara kreatif dengan diksi santun",
+      "act_titles": [
+        "Pilih gambaran tentang tindakan jujur",
+        "Cipta satu rangkap daripada bahan",
+        "Deklamasi sajak ciptaan"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Integriti Amalan Kita.",
+          "Murid senaraikan gambaran konkrit tentang kejujuran."
+        ],
+        [
+          "Guru modelkan bagaimana satu tindakan boleh digambarkan melalui frasa puitis.",
+          "Murid pilih diksi yang jelas dan santun."
+        ],
+        [
+          "Pasangan gubah sekurang-kurangnya empat baris dan membaca rangkap untuk semak mesej.",
+          "Murid menyesuaikan satu ungkapan selepas maklum balas."
+        ],
+        [
+          "Murid mendeklamasikan rangkap dengan nada atau isyarat yang sesuai.",
+          "Guru beri maklum balas terhadap bahasa, kejelasan mesej dan kreativiti."
+        ],
+        [
+          "Murid jelaskan kesan satu imej yang dipilih.",
+          "Guru rumus cara pilihan diksi membentuk sajak."
+        ]
+      ],
+      "materials": "Paparan buku dan kad gambaran",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 201",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Integriti",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan pangkal dua baris untuk dilengkapkan.",
+      "enr": "Tambah rangkap baharu yang membawa perkembangan mesej.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 158,
+      "pdp": 158,
+      "theme": "Integriti",
+      "unit": "Unit 26: Integriti Nadi Kemakmuran Negara",
+      "title": "Peluang Kedua",
+      "page": "202",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.4 — Memahami dan membina ayat susunan biasa dan susunan songsang mengikut konteks",
+      "objective": "menukar empat ayat susunan songsang kepada susunan biasa tanpa mengubah makna dan mengenal subjek serta predikat",
+      "act_titles": [
+        "Kenal unsur yang didahulukan",
+        "Alih unsur ke susunan biasa",
+        "Empat penukaran ayat"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Peluang Kedua dan dua contoh ayat.",
+          "Murid memilih perkara yang menjadi fokus dua ayat itu."
+        ],
+        [
+          "Guru modelkan cara mengesan subjek dan predikat walaupun predikat didahulukan.",
+          "Murid tandakan unsur menggunakan dua warna."
+        ],
+        [
+          "Pasangan menukar susunan pada empat jalur dan membaca semula bagi memeriksa maksud.",
+          "Murid menerangkan satu perubahan tumpuan."
+        ],
+        [
+          "Murid menukarkan empat ayat songsang kepada susunan biasa.",
+          "Guru semak kedudukan unsur serta ketepatan makna."
+        ],
+        [
+          "Murid nyatakan perbezaan penekanan dalam sepasang ayat.",
+          "Guru rumus cara membina semula susunan biasa."
+        ]
+      ],
+      "materials": "Petikan buku serta jalur dua warna",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 202",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan satu contoh yang subjeknya ditandakan.",
+      "enr": "Bina satu kapsyen dengan dua versi susunan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 159,
+      "pdp": 159,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Jujur kepada Ilmu",
+      "page": "203",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 — Bertutur untuk membuat rumusan dan ramalan tentang sesuatu perkara secara bertatasusila mengikut konteks",
+      "objective": "membuat satu rumusan lisan dengan dua isi dan satu ramalan yang disokong alasan daripada bahan Jujur kepada Ilmu",
+      "act_titles": [
+        "Pilih isi penting daripada bahan",
+        "Bina ramalan dengan petunjuk",
+        "Rumusan dan ramalan lisan"
+      ],
+      "acts": [
+        [
+          "Paparkan bahan Jujur kepada Ilmu.",
+          "Murid nyatakan topik perbincangan berdasarkan gambar atau tajuk."
+        ],
+        [
+          "Guru modelkan beza menyatakan isi dalam rumusan dengan meramal kesan pilihan watak.",
+          "Murid mencari satu petunjuk yang sesuai."
+        ],
+        [
+          "Pasangan memilih dua isi dan membanding dua ramalan berdasarkan bahan.",
+          "Murid memilih alasan yang tidak bercanggah dengan bacaan."
+        ],
+        [
+          "Murid menyampaikan rumusan serta ramalan dengan bahasa santun.",
+          "Guru semak ketepatan isi, alasan dan kejelasan ujaran."
+        ],
+        [
+          "Murid sebut satu maklumat yang boleh mengubah ramalannya.",
+          "Guru rumus cara menyemak ramalan."
+        ]
+      ],
+      "materials": "Paparan buku dan kad isi serta ramalan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 203",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kejujuran",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua kata kunci dan satu pemula ayat.",
+      "enr": "Bandingkan ramalan daripada dua pilihan watak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 160,
+      "pdp": 160,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Tokoh Wartawan Negara",
+      "page": "204",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.2 — Membaca dan merujuk kamus serta media elektronik untuk mencari makna perkataan, sebutan yang betul, ejaan dan penggunaan perkataan yang tepat",
+      "objective": "merujuk kamus untuk menyemak makna, ejaan dan sebutan empat istilah kewartawanan dan menggunakannya dalam dua ayat baharu",
+      "act_titles": [
+        "Cari istilah daripada rencana",
+        "Sahkan entri dan pilih makna",
+        "Glosari empat kata"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Tokoh Wartawan Negara dan teks buku.",
+          "Murid nyatakan satu istilah yang hendak disemak."
+        ],
+        [
+          "Guru modelkan pencarian kata dasar serta cara memilih makna berdasarkan ayat asal.",
+          "Murid tandakan petunjuk konteks."
+        ],
+        [
+          "Pasangan membaca dan menyemak empat entri dalam kamus atau rujukan digital.",
+          "Murid mencatat ejaan, sebutan dan makna tepat."
+        ],
+        [
+          "Murid serahkan glosari empat kata dan dua ayat contoh.",
+          "Guru menyemak konteks dan sebutan."
+        ],
+        [
+          "Murid jelaskan satu sebab entri tertentu dipilih.",
+          "Guru rumus cara menyemak perkataan dengan teliti."
+        ]
+      ],
+      "materials": "Rencana buku, kamus serta templat glosari",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 204",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua entri dengan pilihan makna.",
+      "enr": "Bandingkan satu istilah dalam dua konteks kewartawanan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 161,
+      "pdp": 161,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Helaian Kertas Bermakna",
+      "page": "205",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Menghasilkan penulisan berformat, dan tidak berformat secara koheren dan kohesi",
+      "objective": "mendraf dan menghasilkan cerita tiga perenggan daripada gambar Helaian Kertas Bermakna dengan urutan dan penanda wacana yang jelas",
+      "act_titles": [
+        "Kenal urutan gambar",
+        "Bina draf cerita tidak berformat",
+        "Tulis dan semak cerita"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar serta tajuk Helaian Kertas Bermakna.",
+          "Murid kenal perkara utama yang menghubungkan gambar."
+        ],
+        [
+          "Guru modelkan cara mengaitkan peristiwa melalui awal, sebab dan hasil.",
+          "Murid memilih tiga butiran daripada bahan rangsangan."
+        ],
+        [
+          "Pasangan menyemak rangka dan membaiki bahagian yang tidak bersambung.",
+          "Murid memilih penanda urutan yang tepat."
+        ],
+        [
+          "Murid menulis cerita tiga perenggan dengan urutan yang koheren.",
+          "Guru semak kesinambungan, ketepatan dan penggunaan bahasa."
+        ],
+        [
+          "Murid berkongsi satu ayat yang menghubungkan dua peristiwa.",
+          "Guru rumus tujuan semakan draf."
+        ]
+      ],
+      "materials": "Gambar buku, peta cerita dan jalur penanda",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 205",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kejujuran",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan satu pembuka bagi setiap perenggan.",
+      "enr": "Rancang penutup berbeza tanpa menukar perwatakan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 162,
+      "pdp": 162,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Kejujuran untuk Manfaat Bersama",
+      "page": "206",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.2 — Memahami dan membina pelbagai jenis ayat mengikut konteks",
+      "objective": "membina satu ayat penyata, tanya, seruan dan perintah yang sesuai dengan bahan Kejujuran untuk Manfaat Bersama",
+      "act_titles": [
+        "Kenal tujuan empat jenis ayat",
+        "Padankan situasi dan jenis ujaran",
+        "Bina empat ayat gramatis"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi Kejujuran untuk Manfaat Bersama.",
+          "Murid sebut tujuan dua ujaran yang didengar."
+        ],
+        [
+          "Guru modelkan ciri penyata, tanya, seruan dan perintah dalam konteks.",
+          "Murid menandakan petunjuk kata atau tanda baca."
+        ],
+        [
+          "Pasangan membanding empat ayat dan memilih jenis yang sesuai dengan watak serta maksud.",
+          "Murid membaiki satu contoh yang tidak sepadan."
+        ],
+        [
+          "Murid bina empat ayat baharu, satu untuk setiap jenis.",
+          "Guru semak fungsi ujaran, bentuk ayat dan kesantunan."
+        ],
+        [
+          "Murid baca dua ayat dengan intonasi yang berbeza.",
+          "Guru rumus cara konteks menentukan jenis ayat."
+        ]
+      ],
+      "materials": "Bahan buku, kad tujuan dan jalur ayat",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 206",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kejujuran",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu pemula bagi setiap jenis ayat.",
+      "enr": "Gubah dialog yang menggabungkan empat jenis ayat.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 163,
+      "pdp": 163,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Selamatkan Kucing Jalanan",
+      "page": "207",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Menghasilkan penulisan berformat, dan tidak berformat secara koheren dan kohesi",
+      "objective": "mendraf dan menghasilkan cerita tiga perenggan dengan sekurang-kurangnya tiga peristiwa daripada gambar Selamatkan Kucing Jalanan",
+      "act_titles": [
+        "Jejak peristiwa daripada gambar",
+        "Hubungkan usaha dan hasil",
+        "Cerita tiga perenggan"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar buku sebagai latihan penulisan, bukan panduan rawatan haiwan.",
+          "Murid kenal watak dan masalah dalam urutan gambar."
+        ],
+        [
+          "Guru modelkan cara menyusun respons watak dan akibatnya tanpa menokok butiran.",
+          "Murid menyenaraikan tiga peristiwa daripada bahan."
+        ],
+        [
+          "Pasangan menilai draf dan menggunakan penanda urutan untuk menghubungkan perenggan.",
+          "Murid menyemak kesinambungan tindakan watak."
+        ],
+        [
+          "Murid menghasilkan cerita tiga perenggan dengan tiga peristiwa tepat.",
+          "Guru semak rangka, perkembangan dan bahasa."
+        ],
+        [
+          "Murid jelaskan satu ayat yang membantu pembaca memahami tindakan watak.",
+          "Guru rumus cara mengolah gambar menjadi penulisan."
+        ]
+      ],
+      "materials": "Gambar buku dan peta cerita",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 207",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Bertanggungjawab",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan satu pembuka bagi masalah, usaha dan hasil.",
+      "enr": "Tulis versi ringkas daripada sudut seorang rakan watak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 164,
+      "pdp": 164,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Permainan Membuat Ramalan",
+      "page": "208",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera.",
+      "sp": "2.3.1 — Membaca dan menganalisis kandungan teks karya sastera dan karya bukan sastera untuk membuat ramalan",
+      "objective": "meramalkan dua tindakan yang munasabah dalam situasi permainan dan memberikan satu petunjuk daripada infografik atau syair bagi setiap tindakan",
+      "act_titles": [
+        "Baca dua bentuk bahan",
+        "Padan situasi dengan petunjuk",
+        "Ramalkan tindakan berserta bukti"
+      ],
+      "acts": [
+        [
+          "Rujuk Permainan Membuat Ramalan daripada halaman pengukuhan buku.",
+          "Murid kenal dua jenis bahan yang perlu dibaca."
+        ],
+        [
+          "Guru modelkan cara membina ramalan daripada satu petunjuk dalam infografik dan satu petunjuk dalam syair.",
+          "Murid mengasingkan bukti daripada tekaan."
+        ],
+        [
+          "Pasangan pilih dua situasi rekaan menggunakan kad atau dadu tanpa melibatkan kad pembayaran sebenar.",
+          "Murid banding dua tindakan yang mungkin berdasarkan teks."
+        ],
+        [
+          "Murid ramalkan tindakan untuk dua situasi dan nyatakan satu bukti bagi setiap ramalan.",
+          "Guru semak kaitan teks dan tindakan yang dinyatakan."
+        ],
+        [
+          "Murid pilih satu petunjuk yang paling berguna.",
+          "Guru rumus cara menggunakan dua bahan untuk meramal."
+        ]
+      ],
+      "materials": "Infografik dan syair buku, dadu serta kad situasi rekaan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 208",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Amanah",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan satu petunjuk ditanda sebelum permainan.",
+      "enr": "Ubah satu situasi untuk menguji sama ada ramalan berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 165,
+      "pdp": 165,
+      "theme": "Integriti",
+      "unit": "Unit 27: Kejujuran Asas Jati Diri",
+      "title": "Jiranku yang Amanah",
+      "page": "209",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.1 — Bercerita dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "bercerita dalam sekurang-kurangnya empat ayat dengan urutan jelas, sebutan dan gaya yang sesuai berdasarkan bahan Jiranku yang Amanah",
+      "act_titles": [
+        "Kenal peristiwa dan tindakan watak",
+        "Susun rangka penceritaan",
+        "Ceritakan empat peristiwa atau butiran"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan penilaian Jiranku yang Amanah.",
+          "Murid nyatakan tindakan yang menggambarkan amanah."
+        ],
+        [
+          "Guru modelkan pembukaan serta cara menekankan kata yang memandu pendengar.",
+          "Murid menandakan urutan peristiwa."
+        ],
+        [
+          "Pasangan membina rangka empat ayat dan berlatih dengan intonasi yang sesuai.",
+          "Murid memberi respons terhadap satu bahagian yang kabur."
+        ],
+        [
+          "Murid bercerita berdasarkan bahan dengan empat ayat atau lebih.",
+          "Guru semak isi, urutan, sebutan dan gaya."
+        ],
+        [
+          "Murid nyatakan satu penghubung yang membantu penceritaan.",
+          "Guru rumus cara menyesuaikan gaya dengan maksud."
+        ]
+      ],
+      "materials": "Bahan penilaian buku, jalur penceritaan dan senarai semak",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 209",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Amanah",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan carta awal, tengah dan akhir.",
+      "enr": "Ceritakan semula daripada sudut pandang jiran dalam situasi.",
       "reviewed_source": true
     }
   ]
