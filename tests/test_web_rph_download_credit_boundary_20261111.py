@@ -4,6 +4,7 @@ All network and quota calls are mocked. These tests never use real accounts,
 secrets, credits or document downloads.
 """
 from io import BytesIO
+import os
 import unittest
 from unittest.mock import patch
 
@@ -12,6 +13,8 @@ from web.native_telegram_rph_client import NativeRPHUnavailable
 from web.unified_rph_web import create_blueprint, source_records
 
 
+# Preserve the original single-render, native-byte quota regression suite.
+@patch.dict(os.environ,{"CIKGULAJU_KSSR_ENGLISH_NATIVE_RELAYOUT_ENABLED":"0"})
 class WebRphDownloadCreditBoundaryTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

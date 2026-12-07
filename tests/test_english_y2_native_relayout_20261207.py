@@ -92,6 +92,39 @@ class EnglishY2NativeRelayout(unittest.TestCase):
             self.assertEqual(self.client.get("/api/web/rph/word",query_string=self.q).status_code,401)
             call.assert_not_called()
 
+    def test_only_charge_once_after_successful_word_to_pdf(self):
+        from web import rph_delivery_quota
+        import web_v1_telegram_auth_routes as auth
+        cfg={"account_backend":"supabase","supabase_url":"https://fixture.invalid","supabase_key":"fixture-only"}
+        for fails in (False,True):
+            with self.subTest(fails=fails):
+                events=[]
+                def orig(plan,fmt):
+                    events.append(("render",fmt))
+                    return build_rph_table_docx(plan,api.SUBJECT_LABELS)
+                def converter(data,pages,timeout):
+                    events.append(("convert",pages))
+                    if fails:
+                        raise ValueError("fixture converter error")
+                    return convert(data,pages,timeout)
+                def bill(account,uid,data,url,key):
+                    self.assertEqual(uid,42)
+                    self.assertTrue(data.startswith(b"%PDF-"))
+                    events.append(("charge",1))
+                    return {"allowed":True,"remaining":4}
+                with patch.object(api,"_account",return_value=({"free_remaining":5,"telegram_user_id":42},None)),patch.object(api,"_has_paid_access",return_value=False),patch.object(native,"request_native_rph",side_effect=orig),patch.object(remote,"convert",side_effect=converter),patch.object(auth,"_config",return_value=cfg),patch.object(rph_delivery_quota,"authorize_rendered_document",side_effect=bill) as deduct:
+                    r=self.client.get("/api/web/rph/pdf",query_string=self.q)
+                    if fails:
+                        self.assertEqual(r.status_code,503)
+                        self.assertNotIn("X-RPH-Trial-Remaining",r.headers)
+                        self.assertEqual(events,[("render","word"),("convert",1)])
+                        deduct.assert_not_called()
+                    else:
+                        self.assertEqual(r.status_code,200)
+                        self.assertEqual(r.headers["X-RPH-Trial-Remaining"],"4")
+                        self.assertEqual(events,[("render","word"),("convert",1),("charge",1)])
+                        deduct.assert_called_once()
+
     def test_invalid_year_and_non_native_routes_untouched(self):
         for plan in (
             {"subject":"ENGLISH","year":5,"source":"existing-standalone-rph","selection":"e-5-003"},

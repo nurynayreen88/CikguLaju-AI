@@ -3,6 +3,7 @@
 All files, accounts, credits and payments are fake. No real user is charged.
 """
 import io
+import os
 import unittest
 from unittest.mock import patch
 
@@ -22,6 +23,8 @@ def teacher_fields():
             "lesson":row["token"],"teacher_class":"4 Bestari"}
 
 
+# Preserve the original single-render, native-byte quota regression suite.
+@patch.dict(os.environ,{"CIKGULAJU_KSSR_ENGLISH_NATIVE_RELAYOUT_ENABLED":"0"})
 class SharedWebTrialTests(unittest.TestCase):
     def setUp(self):
         app=Flask(__name__)
