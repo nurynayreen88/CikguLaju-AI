@@ -1,0 +1,543 @@
+{
+  "schema": 1,
+  "status": "STAGING_ONLY",
+  "variant": "ordinary",
+  "checked_native_commit": "67f1423ed5dcefa53aeb1ec7c607d708671c3265",
+  "checked_actions_run": 47854167858,
+  "catalogue_snapshot": [
+    {
+      "year": 2,
+      "identity_count": 51,
+      "target_present": [],
+      "target_missing": [
+        "3.1.4",
+        "3.1.5",
+        "3.1.6"
+      ],
+      "manusia": [
+        {
+          "pdp_sequence_code": "SCI-Y2-PDP-049",
+          "unit_title": "Manusia",
+          "pdp_title": "Manusia — Menyatakan cara manusia membiak.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.1"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y2-PDP-050",
+          "unit_title": "Manusia",
+          "pdp_title": "Manusia — Menerangkan perubahan yang berlaku pada diri sejak dilahirkan dari aspek saiz, tinggi dan berat.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.2"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y2-PDP-051",
+          "unit_title": "Manusia",
+          "pdp_title": "Manusia — Menyatakan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.3"
+        }
+      ]
+    },
+    {
+      "year": 3,
+      "identity_count": 45,
+      "target_present": [],
+      "target_missing": [
+        "3.2.5",
+        "3.3.3",
+        "3.3.4"
+      ],
+      "manusia": [
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-005",
+          "unit_title": "Manusia / 3.1 Gigi",
+          "pdp_title": "Menyatakan jenis gigi dan fungsinya.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.1"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-006",
+          "unit_title": "Manusia / 3.1 Gigi",
+          "pdp_title": "Melabelkan struktur gigi.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.2"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-007",
+          "unit_title": "Manusia / 3.1 Gigi",
+          "pdp_title": "Membanding dan membezakan set gigi susu dan set gigi kekal.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.3"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-008",
+          "unit_title": "Manusia / 3.1 Gigi",
+          "pdp_title": "Menghubung kait penjagaan kesihatan gigi dengan struktur gigi.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.4"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-009",
+          "unit_title": "Manusia / 3.1 Gigi",
+          "pdp_title": "Menjelaskan pemerhatian tentang gigi melalui lakaran, TMK, penulisan atau lisan secara kreatif.",
+          "sk_code": "3.1",
+          "sp_code": "3.1.5"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-010",
+          "unit_title": "Manusia / 3.2 Kelas Makanan",
+          "pdp_title": "Memberi contoh makanan bagi setiap kelas makanan.",
+          "sk_code": "3.2",
+          "sp_code": "3.2.1"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-011",
+          "unit_title": "Manusia / 3.2 Kelas Makanan",
+          "pdp_title": "Menyatakan kepentingan makanan mengikut kelasnya kepada tubuh manusia.",
+          "sk_code": "3.2",
+          "sp_code": "3.2.2"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-012",
+          "unit_title": "Manusia / 3.2 Kelas Makanan",
+          "pdp_title": "Menjelas dengan contoh makanan seimbang berdasarkan piramid makanan.",
+          "sk_code": "3.2",
+          "sp_code": "3.2.3"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-013",
+          "unit_title": "Manusia / 3.2 Kelas Makanan",
+          "pdp_title": "Menaakul kesan pengambilan makanan yang tidak seimbang.",
+          "sk_code": "3.2",
+          "sp_code": "3.2.4"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-044",
+          "unit_title": "Manusia",
+          "pdp_title": "Manusia — Menerangkan proses pencernaan.",
+          "sk_code": "3.3",
+          "sp_code": "3.3.1"
+        },
+        {
+          "pdp_sequence_code": "SCI-Y3-PDP-045",
+          "unit_title": "Manusia",
+          "pdp_title": "Manusia — Merumus tentang makanan tercerna yang tidak diperlukan oleh badan.",
+          "sk_code": "3.3",
+          "sp_code": "3.3.2"
+        }
+      ]
+    }
+  ],
+  "existing_repairs": [
+    {
+      "year": 2,
+      "existing_id": "SCI-Y2-PDP-051",
+      "expected": {
+        "pdp_sequence_code": "SCI-Y2-PDP-051",
+        "unit_title": "Manusia",
+        "pdp_title": "Manusia — Menyatakan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan.",
+        "sk_code": "3.1",
+        "sp_code": "3.1.3"
+      },
+      "title": "Tumbesaran Berbeza antara Individu",
+      "sp": [
+        "3.1.3"
+      ],
+      "book": "28–29",
+      "content": {
+        "sk": "3.1 Pembiakan dan tumbesaran manusia",
+        "sp": "3.1.3 Mengitlak tumbesaran adalah berbeza antara individu dengan menjalankan aktiviti.",
+        "objective": "Mengitlak bahawa tumbesaran berbeza antara individu berdasarkan data pada dua usia.",
+        "criteria": "Murid membanding beza dua rekod tumbesaran dan menyatakan satu rumusan yang disokong oleh data.",
+        "induction": "Guru menunjukkan gambar watak seusia yang berbeza tinggi dan bertanya sama ada mereka membesar pada kadar yang serupa.",
+        "activities": "Aktiviti 1: Memerhati data tumbesaran\n1. Murid memerhati dua carta tinggi watak fiksyen pada dua usia.\nAktiviti 2: Banding perubahan\n1. Dalam pasangan, murid menanda pertambahan tinggi dan membandingkan kedua-dua rekod dengan bahan konkrit.\nAktiviti 3: Membuat rumusan\n1. Murid terangkan satu persamaan atau perbezaan sebelum merumuskan bahawa tumbesaran berbeza antara individu.",
+        "assessment": "Guru semak dua perbandingan dan satu rumusan. Tiada ukuran peribadi murid diwajibkan.",
+        "closure": "Murid menerangkan perbezaan yang dikesan dengan satu contoh daripada carta.",
+        "bbm": "Gambar watak fiksyen, carta tinggi dua usia dan jalur pembilang.",
+        "pak21": "Perbincangan pasangan; banding beza berdasarkan bukti.",
+        "emk": "Hormati perbezaan dan privasi.",
+        "remedial_enrichment": "Pemulihan: bandingkan dua jalur tinggi.\nPengayaan: jelaskan mengapa umur yang sama tidak menjamin tinggi yang sama."
+      },
+      "ready": false
+    },
+    {
+      "year": 3,
+      "existing_id": "SCI-Y3-PDP-045",
+      "expected": {
+        "pdp_sequence_code": "SCI-Y3-PDP-045",
+        "unit_title": "Manusia",
+        "pdp_title": "Manusia — Merumus tentang makanan tercerna yang tidak diperlukan oleh badan.",
+        "sk_code": "3.3",
+        "sp_code": "3.3.2"
+      },
+      "title": "Urutan Aliran Makanan Semasa Pencernaan",
+      "sp": [
+        "3.3.2"
+      ],
+      "book": "50–51",
+      "content": {
+        "sk": "3.3 Pencernaan",
+        "sp": "3.3.2 Membuat urutan aliran makanan semasa pencernaan.",
+        "objective": "Menyusun bahagian utama yang dilalui makanan dalam urutan yang betul.",
+        "criteria": "Murid menyusun lima bahagian daripada mulut sehingga dubur dengan tepat dan menerangkan aliran secara lisan.",
+        "induction": "Guru menunjukkan gambar makanan dan meminta murid meneka laluan makanan selepas ditelan.",
+        "activities": "Aktiviti 1: Kenal pasti bahagian\n1. Murid memadankan lima kad dengan rajah buku teks.\nAktiviti 2: Bina laluan makanan\n1. Pasangan menyusun kad mulut, esofagus, perut, usus, dubur dan menambah anak panah.\nAktiviti 3: Terangkan urutan\n1. Murid menyusun kad tanpa melihat model lalu menerangkan arah aliran secara lisan.",
+        "assessment": "Guru semak urutan lengkap dan arah anak panah. Rumusan tentang sisa makanan dinilai dalam RPH SP 3.3.3 berasingan.",
+        "closure": "Murid ulang urutan menggunakan rajah tanpa label.",
+        "bbm": "Rajah buku teks, kad bahagian badan dan anak panah.",
+        "pak21": "Kerja berpasangan; urutan dan penjelasan.",
+        "emk": "Ketelitian dan penggunaan istilah sains yang betul.",
+        "remedial_enrichment": "Pemulihan: beri kad mulut dan dubur sebagai titik mula dan akhir.\nPengayaan: jelaskan kaitan urutan dengan pergerakan makanan."
+      },
+      "ready": false
+    }
+  ],
+  "new_candidates": [
+    {
+      "year": 2,
+      "staging_id": "sci-ordinary-y2-qa-01",
+      "after": "SCI-Y2-PDP-051",
+      "expected_anchor": {
+        "pdp_sequence_code": "SCI-Y2-PDP-051",
+        "unit_title": "Manusia",
+        "pdp_title": "Manusia — Menyatakan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan.",
+        "sk_code": "3.1",
+        "sp_code": "3.1.3"
+      },
+      "title": "Ciri yang diwarisi",
+      "sp": [
+        "3.1.4",
+        "3.1.5"
+      ],
+      "book": "30–33",
+      "content": {
+        "year": 2,
+        "unit": "Manusia",
+        "title": "Ciri yang diwarisi",
+        "sk": {
+          "code": "3.1",
+          "text": "Pembiakan dan tumbesaran manusia"
+        },
+        "sp": [
+          {
+            "code": "3.1.4",
+            "text": "Memerihalkan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan",
+            "dskp_printed_page": 46
+          },
+          {
+            "code": "3.1.5",
+            "text": "Memberi contoh ciri yang diwarisi oleh anak daripada ibu bapa atau keturunan seperti warna kulit, warna mata dan jenis rambut",
+            "dskp_printed_page": 46
+          }
+        ],
+        "objective": "Memerihalkan pewarisan ciri dan memberi tiga contoh ciri yang boleh diwarisi.",
+        "criterion": "Murid menyatakan bahawa ciri boleh diwarisi daripada ibu, bapa atau keturunan dan memberi tiga contoh ciri.",
+        "set_induksi": "Guru paparkan ilustrasi keluarga fiksyen dengan variasi ciri rambut dan mata.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Banding ciri keluarga fiksyen",
+            "steps": [
+              "Murid teliti kad ciri keluarga fiksyen dan cari persamaan serta perbezaan tanpa meneka pertalian keluarga sebenar."
+            ]
+          },
+          {
+            "title": "Aktiviti 2 — Terangkan pewarisan ciri",
+            "steps": [
+              "Guru jelaskan sesetengah ciri dipengaruhi pewarisan; persamaan tidak membuktikan hubungan keturunan dan ciri anak tidak semestinya sama dengan ibu bapa."
+            ]
+          },
+          {
+            "title": "Aktiviti 3 — Pilih dan jelaskan tiga contoh",
+            "steps": [
+              "Murid pilih tiga contoh ciri daripada kad dan bina ayat tentang pewarisan menggunakan watak fiksyen."
+            ]
+          }
+        ],
+        "penutup": "Guru rumus bahawa ciri boleh diwarisi dan setiap individu unik.",
+        "penilaian": "Murid nyatakan maksud pewarisan dan tiga contoh yang sesuai; guru semak penerangan.",
+        "bbm": "Ilustrasi keluarga fiksyen, kad ciri",
+        "pak21": "Padanan dan perbincangan pasangan",
+        "emk": "Hormat kepelbagaian dan privasi",
+        "pemulihan": "Padankan dua contoh kepada kad gambar.",
+        "pengayaan": "Jelaskan mengapa ciri tidak membuktikan pertalian keluarga.",
+        "refleksi": "",
+        "native_id": null,
+        "minutes": null,
+        "ready": false
+      },
+      "ready": false
+    },
+    {
+      "year": 2,
+      "staging_id": "sci-ordinary-y2-qa-02",
+      "after": "SCI-Y2-PDP-051",
+      "expected_anchor": {
+        "pdp_sequence_code": "SCI-Y2-PDP-051",
+        "unit_title": "Manusia",
+        "pdp_title": "Manusia — Menyatakan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan.",
+        "sk_code": "3.1",
+        "sp_code": "3.1.3"
+      },
+      "title": "Komunikasi tentang tumbesaran dan pewarisan",
+      "sp": [
+        "3.1.6"
+      ],
+      "book": "25–29, 33–34",
+      "content": {
+        "year": 2,
+        "unit": "Manusia",
+        "title": "Komunikasi tentang tumbesaran dan pewarisan",
+        "sk": {
+          "code": "3.1",
+          "text": "Pembiakan dan tumbesaran manusia"
+        },
+        "sp": [
+          {
+            "code": "3.1.6",
+            "text": "Menjelaskan pemerhatian tentang tumbesaran dan pewarisan melalui lakaran, TMK, penulisan atau lisan",
+            "dskp_printed_page": 47
+          }
+        ],
+        "objective": "Menjelaskan pemerhatian tentang tumbesaran dan pewarisan melalui lakaran atau penerangan lisan.",
+        "criterion": "Murid menghasilkan satu lakaran atau penerangan yang menyatakan dua perubahan tumbesaran dan satu contoh pewarisan.",
+        "set_induksi": "Guru tunjuk dua ilustrasi watak fiksyen pada usia berbeza.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Asingkan bukti tumbesaran dan pewarisan",
+            "steps": [
+              "Murid teliti siri gambar dan jadual data fiksyen; asingkan perubahan mengikut usia daripada contoh ciri diwarisi."
+            ]
+          },
+          {
+            "title": "Aktiviti 2 — Model lakaran berlabel",
+            "steps": [
+              "Guru modelkan cara melabel pemerhatian dan membezakan tumbesaran daripada pewarisan."
+            ]
+          },
+          {
+            "title": "Aktiviti 3 — Hasilkan poster atau penerangan",
+            "steps": [
+              "Murid menghasilkan poster kecil atau rakaman lisan tentang watak fiksyen menggunakan bukti yang disediakan."
+            ]
+          }
+        ],
+        "penutup": "Murid rumus perbezaan antara tumbesaran dan pewarisan.",
+        "penilaian": "Guru semak dua perubahan tumbesaran dan satu contoh pewarisan berdasarkan rubrik ringkas.",
+        "bbm": "Siri gambar, jadual data fiksyen, kertas dan pensel",
+        "pak21": "Galeri pembelajaran",
+        "emk": "Komunikasi, privasi dan ketelitian",
+        "pemulihan": "Gunakan templat tiga ruang dengan gambar berpandu.",
+        "pengayaan": "Banding dua watak menggunakan data tanpa membuat kesimpulan tentang keluarga sebenar.",
+        "refleksi": "",
+        "native_id": null,
+        "minutes": null,
+        "ready": false
+      },
+      "ready": false
+    },
+    {
+      "year": 3,
+      "staging_id": "sci-ordinary-y3-qa-03",
+      "after": "SCI-Y3-PDP-013",
+      "expected_anchor": {
+        "pdp_sequence_code": "SCI-Y3-PDP-013",
+        "unit_title": "Manusia / 3.2 Kelas Makanan",
+        "pdp_title": "Menaakul kesan pengambilan makanan yang tidak seimbang.",
+        "sk_code": "3.2",
+        "sp_code": "3.2.4"
+      },
+      "title": "Komunikasi tentang kelas makanan",
+      "sp": [
+        "3.2.5"
+      ],
+      "book": "40–41",
+      "content": {
+        "year": 3,
+        "unit": "Manusia",
+        "title": "Komunikasi tentang kelas makanan",
+        "sk": {
+          "code": "3.2",
+          "text": "Kelas Makanan"
+        },
+        "sp": [
+          {
+            "code": "3.2.5",
+            "text": "Menjelaskan pemerhatian tentang kelas makanan menerusi lakaran, TMK, penulisan atau lisan secara kreatif",
+            "dskp_printed_page": 55
+          }
+        ],
+        "objective": "Menjelaskan pemerhatian tentang kelas makanan melalui hasil komunikasi kreatif.",
+        "criterion": "Murid menghasilkan bahan komunikasi yang mengandungi sekurang-kurangnya empat padanan makanan dengan kelasnya secara beralasan.",
+        "set_induksi": "Guru paparkan dua menu rekaan dan tanya cara menyampaikan maklumat kelas makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Kelaskan contoh makanan",
+            "steps": [
+              "Murid rujuk kad kandungan makanan dan kumpulkan contoh mengikut kelas dominan; bincang bahawa satu makanan boleh mengandungi lebih daripada satu kelas."
+            ]
+          },
+          {
+            "title": "Aktiviti 2 — Bina carta kelas dan fungsi",
+            "steps": [
+              "Guru modelkan carta yang membezakan contoh makanan, kelas dan fungsi secara ringkas."
+            ]
+          },
+          {
+            "title": "Aktiviti 3 — Bentangkan empat padanan",
+            "steps": [
+              "Murid cipta infografik atau persembahan lisan yang menerangkan empat contoh berdasarkan kad data."
+            ]
+          }
+        ],
+        "penutup": "Murid berkongsi satu padanan dan sebabnya.",
+        "penilaian": "Guru nilai ketepatan empat padanan, alasan dan kejelasan komunikasi.",
+        "bbm": "Kad maklumat makanan, kertas poster, alat tulis",
+        "pak21": "Galeri pembelajaran",
+        "emk": "Kesihatan dan komunikasi",
+        "pemulihan": "Gunakan kad pilihan kelas dan carta separa lengkap.",
+        "pengayaan": "Terangkan satu contoh makanan yang mengandungi lebih daripada satu kelas.",
+        "refleksi": "",
+        "native_id": null,
+        "minutes": null,
+        "ready": false
+      },
+      "ready": false
+    },
+    {
+      "year": 3,
+      "staging_id": "sci-ordinary-y3-qa-04",
+      "after": "SCI-Y3-PDP-045",
+      "expected_anchor": {
+        "pdp_sequence_code": "SCI-Y3-PDP-045",
+        "unit_title": "Manusia",
+        "pdp_title": "Manusia — Merumus tentang makanan tercerna yang tidak diperlukan oleh badan.",
+        "sk_code": "3.3",
+        "sp_code": "3.3.2"
+      },
+      "title": "Makanan tercerna yang tidak diperlukan oleh badan",
+      "sp": [
+        "3.3.3"
+      ],
+      "book": "52–53; 58",
+      "content": {
+        "year": 3,
+        "unit": "Manusia",
+        "title": "Makanan tercerna yang tidak diperlukan oleh badan",
+        "sk": {
+          "code": "3.3",
+          "text": "Pencernaan"
+        },
+        "sp": [
+          {
+            "code": "3.3.3",
+            "text": "Merumus tentang makanan tercerna yang tidak diperlukan oleh badan",
+            "dskp_printed_page": 56
+          }
+        ],
+        "objective": "Merumuskan apa yang berlaku kepada bahan makanan yang tidak diperlukan selepas pencernaan.",
+        "criterion": "Murid membezakan penyerapan nutrien daripada penyingkiran sisa dan menyatakan bahawa sisa disingkirkan melalui dubur.",
+        "set_induksi": "Guru tunjuk rajah ringkas saluran pencernaan dan tanya apa berlaku kepada sisa yang tidak diperlukan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Padankan proses dengan rajah",
+            "steps": [
+              "Murid teliti kad proses penyerapan dan penyingkiran sisa serta padankan kepada rajah."
+            ]
+          },
+          {
+            "title": "Aktiviti 2 — Bezakan penyerapan dan penyingkiran",
+            "steps": [
+              "Guru jelaskan nutrien diserap ke dalam badan, manakala sisa tidak tercerna dan bahan yang tidak diserap membentuk najis yang disingkirkan melalui dubur."
+            ]
+          },
+          {
+            "title": "Aktiviti 3 — Bina carta dua laluan",
+            "steps": [
+              "Murid bina carta dua laluan: nutrien diserap dan sisa disingkirkan; beri penerangan berdasarkan rajah."
+            ]
+          }
+        ],
+        "penutup": "Guru tegaskan perbezaan antara penyerapan nutrien dan penyingkiran sisa.",
+        "penilaian": "Murid melabel dua laluan dengan tepat dan merumuskan proses penyingkiran sisa.",
+        "bbm": "Rajah saluran pencernaan, kad proses, carta alir",
+        "pak21": "Peta alir pasangan",
+        "emk": "Kesihatan dan ketepatan istilah",
+        "pemulihan": "Gunakan carta dengan anak panah dan label pilihan.",
+        "pengayaan": "Terangkan peranan usus besar dalam penyerapan air secara ringkas.",
+        "refleksi": "",
+        "native_id": null,
+        "minutes": null,
+        "ready": false
+      },
+      "ready": false
+    },
+    {
+      "year": 3,
+      "staging_id": "sci-ordinary-y3-qa-05",
+      "after": "SCI-Y3-PDP-045",
+      "expected_anchor": {
+        "pdp_sequence_code": "SCI-Y3-PDP-045",
+        "unit_title": "Manusia",
+        "pdp_title": "Manusia — Merumus tentang makanan tercerna yang tidak diperlukan oleh badan.",
+        "sk_code": "3.3",
+        "sp_code": "3.3.2"
+      },
+      "title": "Komunikasi tentang pencernaan",
+      "sp": [
+        "3.3.4"
+      ],
+      "book": "49–51, 54–55",
+      "content": {
+        "year": 3,
+        "unit": "Manusia",
+        "title": "Komunikasi tentang pencernaan",
+        "sk": {
+          "code": "3.3",
+          "text": "Pencernaan"
+        },
+        "sp": [
+          {
+            "code": "3.3.4",
+            "text": "Menjelaskan pemerhatian tentang pencernaan menerusi lakaran, TMK, penulisan atau lisan secara kreatif",
+            "dskp_printed_page": 56
+          }
+        ],
+        "objective": "Menjelaskan pemerhatian tentang pencernaan melalui lakaran atau penerangan kreatif.",
+        "criterion": "Murid menghasilkan satu rajah atau penerangan dengan urutan laluan makanan yang tepat dan dua penerangan proses.",
+        "set_induksi": "Guru paparkan rajah tanpa label dan minta murid memilih cara menerangkan perjalanan makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Susun kad fungsi organ",
+            "steps": [
+              "Murid teliti rajah rujukan dan kad fungsi bahagian utama saluran pencernaan."
+            ]
+          },
+          {
+            "title": "Aktiviti 2 — Lakar perjalanan makanan",
+            "steps": [
+              "Guru modelkan lakaran beranak panah serta penerangan ringkas tentang pemecahan makanan, penyerapan dan penyingkiran."
+            ]
+          },
+          {
+            "title": "Aktiviti 3 — Terangkan proses melalui komik",
+            "steps": [
+              "Murid menghasilkan komik ringkas, lakaran atau persembahan lisan tentang perjalanan makanan."
+            ]
+          }
+        ],
+        "penutup": "Murid menyatakan satu perkara yang dipelajari tentang pencernaan.",
+        "penilaian": "Guru semak urutan laluan dan dua penerangan proses menggunakan rubrik ketepatan dan kejelasan.",
+        "bbm": "Rajah berlabel, kad fungsi, templat komik",
+        "pak21": "Pembentangan kreatif",
+        "emk": "Komunikasi dan kesihatan",
+        "pemulihan": "Gunakan rajah separa lengkap dan ayat berpandu.",
+        "pengayaan": "Bezakan fungsi dua bahagian saluran pencernaan dalam penerangan.",
+        "refleksi": "",
+        "native_id": null,
+        "minutes": null,
+        "ready": false
+      },
+      "ready": false
+    }
+  ]
+}
