@@ -26,13 +26,22 @@ class TestY4Catalogue(unittest.TestCase):
                             self.assertNotIn(n,seen)
                             seen.add(n)
             self.assertEqual(seen,set(y4.APPROVED))
-            self.assertGreaterEqual(len(seen),25)
+            self.assertEqual(len(seen),142)
+            self.assertEqual(y4.PENDING,set())
             self.assertEqual(len(y4.HELD),23)
             for n in (y4.HELD | y4.PENDING):
                 with self.assertRaises(ValueError):
                     y4.word(n,{})
             with self.assertRaises(ValueError):
                 y4.resolve(3,"Unit 1: Jiran Tetangga","bm4rph-001",source)
+
+    def test_corrections_have_verified_curriculum_codes(self):
+        actual={37:"5.1.2",41:"4.4.1",47:"4.4.2",67:"5.1.4 (iii)",68:"5.1.4 (iv)",
+                76:"3.3.2",95:"2.2.1",96:"3.3.1",117:"4.4.1",118:"4.4.2",129:"4.4.1",135:"4.4.2"}
+        for n,code in actual.items():
+            self.assertTrue(y4.APPROVED[n]["sp"].startswith(code))
+            self.assertEqual(len(y4.APPROVED[n]["acts"]),5)
+            self.assertEqual(y4.APPROVED[n]["year"],4)
 
     def test_word_format_and_teacher_profile(self):
         for n in (1,15,25):
