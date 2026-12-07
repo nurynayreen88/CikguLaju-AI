@@ -24,21 +24,6 @@
     140
   ],
   "pending": [
-    76,
-    77,
-    78,
-    79,
-    80,
-    81,
-    83,
-    84,
-    85,
-    87,
-    88,
-    89,
-    90,
-    91,
-    92,
     94,
     96,
     97,
@@ -3322,6 +3307,726 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Beri satu kata awal dan dua pilihan pasangan.",
       "enr": "Cipta satu set petunjuk baharu dengan tiga kategori berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 76,
+      "pdp": 76,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Warisan Budaya Kekal Terpelihara",
+      "title": "Lemak Manis Tepung Pelita",
+      "page": "98",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton, dan dibaca dengan sebutan yang betul, intonasi, gaya dan ekspresi yang sesuai",
+      "objective": "menceritakan semula tiga maklumat tentang tepung pelita dengan urutan jelas, sebutan yang betul dan gaya yang sesuai",
+      "act_titles": [
+        "Dengar dan baca untuk mendapatkan isi",
+        "Susun tiga maklumat utama",
+        "Ceritakan semula kepada rakan"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar tepung pelita daripada buku.",
+          "Murid nyatakan satu ciri yang dapat dilihat tanpa membuat andaian."
+        ],
+        [
+          "Guru memperdengarkan atau membacakan bahan dan modelkan cara mengambil kata kunci.",
+          "Murid mencatat tiga butiran yang dikenal pasti."
+        ],
+        [
+          "Pasangan menyusun butiran kepada pembukaan dan penerangan yang berurutan.",
+          "Murid melatih sebutan istilah daripada bahan."
+        ],
+        [
+          "Murid menceritakan tiga maklumat dengan intonasi dan urutan yang sesuai.",
+          "Guru semak kejelasan, fakta dan sebutan."
+        ],
+        [
+          "Murid jelaskan satu perkara yang membuat cerita rakan mudah difahami.",
+          "Guru rumus cara mengolah bahan audio dan bacaan."
+        ]
+      ],
+      "materials": "Bahan buku, gambar dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 98",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri tiga kata kunci sebagai petunjuk.",
+      "enr": "Ceritakan semula kepada pendengar yang belum mengenali juadah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 77,
+      "pdp": 77,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Warisan Budaya Kekal Terpelihara",
+      "title": "Perkahwinan Orang Asli",
+      "page": "99",
+      "skill": "Membaca",
+      "sk": "2.3 Membaca dan mengapresiasi karya sastera dan bukan sastera.",
+      "sp": "2.3.2 — Membaca dan menghargai ilmu dan nilai daripada pelbagai bahan sastera dan bahan bukan sastera, dan dipersembahkan dalam pelbagai bentuk",
+      "objective": "mempersembahkan petikan drama dengan sebutan dan intonasi sesuai serta menjelaskan dua perwatakan dengan bukti",
+      "act_titles": [
+        "Kenal watak melalui dialog",
+        "Latih bacaan mengikut watak",
+        "Persembahan dan tafsiran"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk dan latar drama Perkahwinan Orang Asli dalam buku.",
+          "Murid kenal watak tanpa menganggap semua komuniti mempunyai adat yang sama."
+        ],
+        [
+          "Guru modelkan intonasi satu petikan dialog dan cara menyokong tafsiran watak dengan bukti.",
+          "Murid pilih satu petunjuk bahasa."
+        ],
+        [
+          "Pasangan membahagikan peranan dan mencatat dua ciri perwatakan berdasarkan teks.",
+          "Murid berlatih sebutan dan jeda."
+        ],
+        [
+          "Murid mempersembahkan petikan dan menjelaskan dua perwatakan berpandukan dialog.",
+          "Guru semak kefahaman dan penyampaian yang hormat."
+        ],
+        [
+          "Murid sebut satu perbezaan tindakan antara dua watak.",
+          "Guru rumus kaitan antara intonasi, bahasa dan watak."
+        ]
+      ],
+      "materials": "Teks drama buku dan kad watak",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 99",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Hormat-Menghormati",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan petikan ringkas dengan giliran ditandakan.",
+      "enr": "Banding dua gaya bacaan yang tetap menghormati latar cerita.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 78,
+      "pdp": 78,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Warisan Budaya Kekal Terpelihara",
+      "title": "Adab Berkunjung",
+      "page": "100",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.1 — Membina dan menulis perenggan untuk menyatakan pendapat yang kritis dan kreatif daripada sesuatu bahan multimedia",
+      "objective": "menulis satu perenggan pendapat tentang adab berkunjung dengan dua alasan berdasarkan bahan multimedia",
+      "act_titles": [
+        "Perhatikan adab dalam paparan",
+        "Padankan alasan dengan petunjuk",
+        "Tulis pendapat dan dua alasan"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar atau paparan Adab Berkunjung.",
+          "Murid nyatakan satu perbuatan yang kelihatan."
+        ],
+        [
+          "Guru modelkan hubungan antara maklumat visual, pendapat dan sebab.",
+          "Murid bezakan perkara yang dilihat daripada andaian."
+        ],
+        [
+          "Pasangan membina carta pendapat dan dua bukti, kemudian semak kesantunan bahasa.",
+          "Murid pilih rangkai kata yang tidak menyalahkan watak."
+        ],
+        [
+          "Murid tulis satu perenggan dengan dua alasan berasaskan bahan.",
+          "Guru semak kesinambungan, ketepatan rujukan dan bahasa."
+        ],
+        [
+          "Murid kongsi alasan yang dapat digunakan bagi situasi berbeza.",
+          "Guru simpulkan cara mengolah pendapat daripada paparan."
+        ]
+      ],
+      "materials": "Bahan multimedia buku dan jadual pendapat–bukti",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 100",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kesantunan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan pemula ayat serta dua situasi pilihan.",
+      "enr": "Bandingkan kesesuaian dua amalan berdasarkan situasi tayangan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 79,
+      "pdp": 79,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Warisan Budaya Kekal Terpelihara",
+      "title": "Sepak Raga Tuju",
+      "page": "101",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.2 Menghasilkan cerita berdasarkan bahan dengan bahasa indah dan santun serta mempersembahkannya secara kreatif",
+      "objective": "menghasilkan cerita ringkas daripada gambar Sepak Raga Tuju dan mempersembahkan satu babak dengan dua ujaran santun",
+      "act_titles": [
+        "Tentukan watak dan cabaran",
+        "Gubah cerita berurutan",
+        "Persembahkan satu babak"
+      ],
+      "acts": [
+        [
+          "Rujuk urutan gambar Sepak Raga Tuju.",
+          "Murid kenal situasi yang boleh dikembangkan menjadi cerita."
+        ],
+        [
+          "Guru modelkan pembukaan dan cara menunjukkan semangat berpasukan melalui tindakan watak.",
+          "Murid susun dua peristiwa yang berkait."
+        ],
+        [
+          "Pasangan gubah cerita daripada gambar dan memilih dua ujaran santun.",
+          "Murid semak urutan serta punca dan kesan dalam draf."
+        ],
+        [
+          "Murid menghasilkan cerita ringkas dan mempersembahkan satu babak.",
+          "Guru beri maklum balas tentang koheren, diksi dan penyampaian."
+        ],
+        [
+          "Murid terangkan satu sebab perubahan pada cerita.",
+          "Guru rumus cara mengolah bahan visual menjadi naratif."
+        ]
+      ],
+      "materials": "Gambar buku, peta cerita dan kad watak",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 101",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan tiga tajuk kecil untuk membimbing urutan.",
+      "enr": "Olah babak melalui sudut pandang seorang penonton.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 80,
+      "pdp": 80,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 13: Warisan Budaya Kekal Terpelihara",
+      "title": "Bidar Lukut",
+      "page": "102",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 Memahami dan menggunakan pelbagai jenis kata ganda mengikut konteks",
+      "objective": "mengenal pasti lima kata ganda penuh dan menghasilkan catatan ringkas menggunakan tiga daripadanya dengan tepat",
+      "act_titles": [
+        "Cari ulangan kata dasar",
+        "Padankan kata ganda dengan konteks",
+        "Catatan perlumbaan ringkas"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Bidar Lukut dan gambar perlumbaan dalam buku.",
+          "Murid kenal benda atau orang yang dirujuk."
+        ],
+        [
+          "Guru modelkan penggandaan penuh serta penggunaan tanda sempang pada contoh.",
+          "Murid tanda kata dasar dan ulangan."
+        ],
+        [
+          "Pasangan mencari lima contoh dalam bahan dan memilih tiga bagi catatan ringkas.",
+          "Murid menilai konteks yang membawa makna berbilang atau berulang."
+        ],
+        [
+          "Murid tulis satu catatan menggunakan tiga kata ganda penuh.",
+          "Guru semak ejaan dan kesesuaian makna."
+        ],
+        [
+          "Murid baiki satu bentuk kata yang salah eja.",
+          "Guru rumus cara menyemak kata ganda penuh."
+        ]
+      ],
+      "materials": "Bahan perlumbaan dalam buku, kad kata dan templat catatan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 102",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan kata dasar bagi dua contoh awal.",
+      "enr": "Tulis kapsyen lain yang membandingkan bentuk tunggal dan ganda.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 81,
+      "pdp": 81,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 14: Persada Seni Lambang Jati Diri",
+      "title": "Istimewanya Pak Cu",
+      "page": "103",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.1 Mendengar dan memberikan respons semasa berkomunikasi dalam situasi formal dan situasi tidak formal.",
+      "sp": "1.1.1 — Mendengar, mengecam sebutan dan menyebut semula ujaran yang terdapat dalam pelbagai situasi",
+      "objective": "mengecam tiga sebutan dan menyebut semula dua ujaran daripada temu ramah berkaitan seni wayang kulit dengan sebutan jelas",
+      "act_titles": [
+        "Dengar kata dalam temu ramah",
+        "Bezakan dua bentuk ujaran",
+        "Sebut semula dalam situasi berbeza"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar wayang kulit dan judul Istimewanya Pak Cu.",
+          "Murid tentukan peranan penemu ramah dan tetamu."
+        ],
+        [
+          "Guru mainkan atau bacakan dua ujaran daripada bahan dengan jelas.",
+          "Murid memilih tiga kata yang didengar daripada kad hampir sama."
+        ],
+        [
+          "Pasangan dengar semula dan menyebut ujaran dalam bentuk soalan serta jawapan.",
+          "Murid semak sebutan dan makna tidak berubah."
+        ],
+        [
+          "Murid cam tiga kata dan sebut semula dua ujaran tanpa skrip.",
+          "Guru semak sebutan dan ketepatan isi."
+        ],
+        [
+          "Murid kenal satu kata yang sukar disebut.",
+          "Guru memberi model sebutan semula."
+        ]
+      ],
+      "materials": "Audio atau skrip buku, gambar dan tiga kad kata",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 103",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Ulang ujaran mengikut pecahan frasa.",
+      "enr": "Sebut semula ujaran apabila penutur bertukar peranan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 83,
+      "pdp": 83,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 14: Persada Seni Lambang Jati Diri",
+      "title": "Tanglungku Cantik",
+      "page": "106",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.3 — Mencatat maklumat dan menjana idea berdasarkan bahan",
+      "objective": "mencatat tiga maklumat daripada bahan Pesta Tanglung dan menjana dua idea berdasarkan catatan",
+      "act_titles": [
+        "Cari kata kunci dalam dialog",
+        "Susun maklumat dan kaitan",
+        "Bina dua idea persembahan"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar serta dialog Tanglungku Cantik.",
+          "Murid nyatakan tujuan perbualan dalam situasi tersebut."
+        ],
+        [
+          "Guru modelkan beza catatan ringkas daripada menyalin ujaran penuh.",
+          "Murid pilih satu kata kunci daripada dialog."
+        ],
+        [
+          "Pasangan mengisi jadual maklumat dan menjana dua idea pameran yang berasaskan bahan.",
+          "Murid menyemak bahawa idea menghormati budaya yang digambarkan."
+        ],
+        [
+          "Murid kemukakan tiga catatan dan dua idea dengan kaitan yang jelas.",
+          "Guru semak ketepatan dan kebolehgunaan idea."
+        ],
+        [
+          "Murid pilih idea yang paling mudah difahami pelawat.",
+          "Guru rumus cara menggunakan catatan untuk menjana idea."
+        ]
+      ],
+      "materials": "Dialog buku, carta maklumat–idea dan kad visual",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 106",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan satu catatan contoh untuk dikembangkan.",
+      "enr": "Susun idea sebagai dua kapsyen pameran.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 84,
+      "pdp": 84,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 14: Persada Seni Lambang Jati Diri",
+      "title": "Citra Warna Malaysia",
+      "page": "107",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.3 — Menghasilkan seni kata lagu berdasarkan bahan rangsangan dan mempersembahkannya dengan gaya yang kreatif",
+      "objective": "menghasilkan satu rangkap seni kata lagu tentang kepelbagaian budaya dan mempersembahkannya dengan nada serta diksi yang sesuai",
+      "act_titles": [
+        "Tafsir rangsangan budaya",
+        "Pilih kata yang sepadan dengan rentak",
+        "Persembahkan seni kata baharu"
+      ],
+      "acts": [
+        [
+          "Rujuk bahan Citra Warna Malaysia dalam buku.",
+          "Murid nyatakan satu nilai melalui ilustrasi."
+        ],
+        [
+          "Guru modelkan cara menghasilkan frasa yang sesuai dengan melodi tanpa menggambarkan budaya secara stereotaip.",
+          "Murid menguji bilangan suku kata."
+        ],
+        [
+          "Kumpulan merancang satu rangkap dan menilai bahasa serta kelancaran lagu.",
+          "Murid memilih cara persembahan kreatif yang menyokong mesej."
+        ],
+        [
+          "Murid persembahkan rangkap ciptaan dengan rentak yang sesuai.",
+          "Guru beri maklum balas terhadap diksi, mesej dan persembahan."
+        ],
+        [
+          "Murid jelaskan satu perkataan yang dipilih secara sengaja.",
+          "Guru rumus hubungan suara, kata dan mesej."
+        ]
+      ],
+      "materials": "Paparan buku, melodi contoh dan kad diksi",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 107",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu rangka rentak serta dua frasa pilihan.",
+      "enr": "Ubah cara persembahan tanpa mengubah isi rangkap.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 85,
+      "pdp": 85,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 14: Persada Seni Lambang Jati Diri",
+      "title": "Persembahan Awang Batil",
+      "page": "108",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 — Memahami dan menggunakan pelbagai jenis kata ganda mengikut konteks",
+      "objective": "mengenal pasti lima kata ganda separa dan menulis tiga ayat dalam surat ringkas yang menggunakan kata ganda separa secara tepat",
+      "act_titles": [
+        "Cari kata ganda separa dalam bahan",
+        "Uji fungsi dalam konteks",
+        "Tulis isi surat"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi menonton persembahan Awang Batil.",
+          "Murid kenal sebab watak ingin berkongsi pengalaman."
+        ],
+        [
+          "Guru modelkan perbezaan penggandaan penuh dan penggandaan sebahagian bentuk kata.",
+          "Murid tandakan bahagian berulang pada contoh sah."
+        ],
+        [
+          "Pasangan menyemak lima kata dan memilih tiga yang sesuai untuk menggambarkan pengalaman dalam surat.",
+          "Murid memberi satu sebab untuk pilihan kata."
+        ],
+        [
+          "Murid menghasilkan tiga ayat isi surat dengan tiga kata ganda separa.",
+          "Guru semak bentuk kata serta kaitan dengan peristiwa."
+        ],
+        [
+          "Murid baiki satu bentuk yang disalahkelaskan.",
+          "Guru rumus petunjuk mengenal kata ganda separa."
+        ]
+      ],
+      "materials": "Petikan buku, kad kata dan templat isi surat",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 108",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri bentuk kata dasar dan dua padanan contoh.",
+      "enr": "Lengkapkan surat kepada rakan yang belum pernah menonton persembahan itu.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 87,
+      "pdp": 87,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Estetika Cita Rasa Malaysia",
+      "title": "Muzikal Tradisional India",
+      "page": "110",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.2 — Membaca dan merujuk kamus serta media elektronik untuk mencari makna perkataan, sebutan yang betul, ejaan dan penggunaan perkataan yang tepat",
+      "objective": "menyemak makna, sebutan dan ejaan empat istilah daripada rencana muzikal dan menggunakan dua istilah dalam ayat baharu",
+      "act_titles": [
+        "Kenal istilah budaya dalam rencana",
+        "Semak entri dan konteks",
+        "Glosari dan ayat"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Muzikal Tradisional India dan ilustrasi.",
+          "Murid nyatakan satu istilah yang belum dikenali dengan sopan."
+        ],
+        [
+          "Guru modelkan cara merujuk sumber bahasa dan memilih makna yang menepati ayat.",
+          "Murid menulis ejaan dan tanda sebutan ringkas."
+        ],
+        [
+          "Pasangan mencari empat istilah dan menyusun glosari kecil.",
+          "Murid memilih satu maksud yang boleh ditentukan daripada konteks."
+        ],
+        [
+          "Murid hasilkan empat entri dan guna dua istilah dalam ayat baharu.",
+          "Guru semak ketepatan bahasa dan penghormatan pada konteks budaya."
+        ],
+        [
+          "Murid berkongsi bagaimana sumber membantu membetulkan sebutan.",
+          "Guru rumus langkah merujuk istilah."
+        ]
+      ],
+      "materials": "Rencana buku, kamus dan templat glosari",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 110",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua kata sasaran dengan petunjuk ayat.",
+      "enr": "Banding penggunaan satu istilah dalam dua konteks.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 88,
+      "pdp": 88,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Estetika Cita Rasa Malaysia",
+      "title": "Baju Melayu",
+      "page": "111",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.4 — Menulis teks prosa, dan teks puisi yang diimlakkan",
+      "objective": "menulis petikan syair lima baris yang diimlak dengan sekurang-kurangnya empat baris tepat dari segi ejaan dan susunan",
+      "act_titles": [
+        "Kenal istilah busana dalam syair",
+        "Dengar jeda dan ejaan sasaran",
+        "Imlak lima baris syair"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Baju Melayu serta gambar busana dalam buku.",
+          "Murid kenal dua kata yang menggambarkan busana."
+        ],
+        [
+          "Guru imlakkan satu baris latihan dan modelkan jeda sebelum baris berikut.",
+          "Murid menyemak sebutan dan ejaan kata sasaran."
+        ],
+        [
+          "Pasangan membandingkan dua ejaan dan menerangkan bunyi yang mudah mengelirukan.",
+          "Murid membetulkan ejaan sebelum tugasan individu."
+        ],
+        [
+          "Murid tulis lima baris syair yang diimlak tanpa melihat teks.",
+          "Guru semak ejaan, ketepatan perkataan dan susun baris."
+        ],
+        [
+          "Murid kenal satu kata yang perlu dibaiki selepas semakan.",
+          "Guru rumus strategi mendengar dengan teliti."
+        ]
+      ],
+      "materials": "Syair buku untuk bacaan guru dan kad ejaan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 111",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Imlakkan baris latihan dalam dua segmen.",
+      "enr": "Lakukan semakan kendiri terhadap istilah busana.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 89,
+      "pdp": 89,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Estetika Cita Rasa Malaysia",
+      "title": "Indahnya Bahasaku",
+      "page": "112",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.1 — Mengenal, mengecam, menyebut, dan menulis huruf tunggal yang ditulis mengikut tulisan jawi dalam kata-kata hikmat dan mempersembahkannya",
+      "objective": "mengecam, menyebut dan menulis empat huruf tunggal Jawi yang dikenal pasti dalam bahan serta mempersembahkannya dengan jelas",
+      "act_titles": [
+        "Kenal maksud bahan Jawi",
+        "Banding bentuk tunggal dengan bentuk dalam kata",
+        "Pamer empat huruf"
+      ],
+      "acts": [
+        [
+          "Rujuk paparan Indahnya Bahasaku dalam buku.",
+          "Murid nyatakan tujuan mempersembahkan huruf berdasarkan gambar."
+        ],
+        [
+          "Guru menunjukkan empat bentuk tunggal yang sah serta contoh kedudukannya dalam perkataan.",
+          "Murid mengenal pasti bentuk yang sepadan."
+        ],
+        [
+          "Pasangan memadan dan menyalin aksara menggunakan garis panduan.",
+          "Murid menyebut nama huruf dan membetulkan bentuk berdasarkan model."
+        ],
+        [
+          "Murid mempersembahkan empat huruf yang ditulis dan menyebut namanya.",
+          "Guru catat bentuk dan sebutan yang tepat untuk bimbingan."
+        ],
+        [
+          "Murid pilih satu aksara yang perlu latihan lagi.",
+          "Guru rumus cara menyemak bentuk."
+        ]
+      ],
+      "materials": "Model Jawi buku, kad aksara dan garis panduan",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 112",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua huruf yang jelas berbeza sebagai permulaan.",
+      "enr": "Tunjukkan huruf yang sama apabila kedudukannya berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 90,
+      "pdp": 90,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Estetika Cita Rasa Malaysia",
+      "title": "Seni Kain Baraburu",
+      "page": "113",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 — Memahami dan menggunakan pelbagai jenis kata ganda mengikut konteks",
+      "objective": "mengenal pasti lima kata ganda berentak dan menulis cerita ringkas dengan tiga kata ganda berentak yang tepat",
+      "act_titles": [
+        "Dengar pola bunyi dalam kata",
+        "Padankan kata dengan gambaran",
+        "Tulis cerita ringkas tentang seni kain"
+      ],
+      "acts": [
+        [
+          "Rujuk paparan Seni Kain Baraburu.",
+          "Murid nyatakan satu butiran yang digambarkan dalam bahan."
+        ],
+        [
+          "Guru bandingkan pola bunyi kata ganda berentak dengan pengulangan penuh.",
+          "Murid tandakan bahagian kata yang berubah bunyi."
+        ],
+        [
+          "Pasangan pilih lima contoh yang sah dan uji tiga contoh dalam konteks cerita.",
+          "Murid memberi alasan mengapa kata itu sesuai."
+        ],
+        [
+          "Murid tulis cerita ringkas yang menggunakan tiga kata ganda berentak dengan tepat.",
+          "Guru semak ejaan serta pertalian dengan peristiwa."
+        ],
+        [
+          "Murid baca satu ayat untuk mendengar kesan pola bunyi.",
+          "Guru rumus cara mengenal pasti penggandaan berentak."
+        ]
+      ],
+      "materials": "Petikan buku, kad bunyi dan templat cerita",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 113",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pasangan bunyi pilihan.",
+      "enr": "Sunting cerita rakan untuk membetulkan kata ganda yang janggal.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 91,
+      "pdp": 91,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Estetika Cita Rasa Malaysia",
+      "title": "Kercang Menguji Minda",
+      "page": "114",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 — Membaca, memahami, dan mentafsir bahan sastera dan bahan bukan sastera",
+      "objective": "mentafsir dua maklumat mengenai permainan kercang daripada penerangan dan puisi serta memberikan bukti daripada kedua-dua bahan",
+      "act_titles": [
+        "Banding maklumat prosa dan puisi",
+        "Cari petunjuk kemahiran permainan",
+        "Kemukakan dua tafsiran"
+      ],
+      "acts": [
+        [
+          "Paparkan judul Kercang Menguji Minda dan ilustrasi.",
+          "Murid nyatakan satu soalan tentang permainan itu."
+        ],
+        [
+          "Guru modelkan cara beza fakta yang dijelaskan dalam prosa daripada gambaran dalam puisi.",
+          "Murid mencari petunjuk yang menunjukkan persamaan mesej."
+        ],
+        [
+          "Pasangan isi jadual dua lajur dan bertukar satu bukti daripada setiap bahan.",
+          "Murid menilai sama ada tafsiran boleh disokong."
+        ],
+        [
+          "Murid memberikan dua tafsiran dengan bukti daripada kedua-dua bahan.",
+          "Guru semak hubungan bukti dan tafsiran."
+        ],
+        [
+          "Murid jelaskan perbezaan cara setiap bahan menyampaikan idea.",
+          "Guru rumus kepentingan membaca dua bentuk teks."
+        ]
+      ],
+      "materials": "Penerangan dan puisi buku, jadual banding beza",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 114",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Warisan budaya",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan dua baris atau ayat sebagai petunjuk awal.",
+      "enr": "Tulis satu respons berdasarkan persamaan antara prosa dan puisi.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 92,
+      "pdp": 92,
+      "theme": "Kebudayaan, Kesenian dan Estetika",
+      "unit": "Unit 15: Estetika Cita Rasa Malaysia",
+      "title": "Permainan Kata Ganda",
+      "page": "115",
+      "skill": "Tatabahasa",
+      "sk": "5.2 Memahami dan menggunakan bentuk kata mengikut konteks.",
+      "sp": "5.2.3 — Memahami dan menggunakan pelbagai jenis kata ganda mengikut konteks",
+      "objective": "mengelaskan enam kata ganda yang diperoleh dalam permainan bahasa dan menggunakan tiga jenis kata ganda dalam tiga ayat",
+      "act_titles": [
+        "Imbas tiga bentuk kata ganda",
+        "Main dan kelaskan kata",
+        "Bina tiga ayat mengikut jenis"
+      ],
+      "acts": [
+        [
+          "Rujuk permainan kata pada halaman 115.",
+          "Murid kenal tujuan tugasan melalui satu contoh."
+        ],
+        [
+          "Guru modelkan penggandaan penuh, separa dan berentak dengan bentuk yang tepat.",
+          "Murid tandakan bahagian pengulangan pada kad."
+        ],
+        [
+          "Kumpulan bergilir mencari atau memadankan enam contoh dan mengelaskannya.",
+          "Murid semak cara ejaan serta pola bunyi."
+        ],
+        [
+          "Murid bina tiga ayat dengan satu contoh daripada setiap jenis.",
+          "Guru semak kategori, ejaan dan kesesuaian maksud."
+        ],
+        [
+          "Murid beri satu petunjuk baharu kepada rakan.",
+          "Guru rumus cara menguji pengelasan."
+        ]
+      ],
+      "materials": "Permainan kata buku, kad kategori dan kamus",
+      "refs": "BT Bahasa Melayu Tahun 6 SK m/s 115",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kreativiti dan Inovasi",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Tandakan satu contoh setiap jenis terlebih dahulu.",
+      "enr": "Hasilkan tiga petunjuk bagi permainan bahasa lain.",
       "reviewed_source": true
     }
   ]
