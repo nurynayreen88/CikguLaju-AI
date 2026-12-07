@@ -26,23 +26,7 @@
     157,
     162
   ],
-  "pending": [
-    36,
-    150,
-    152,
-    153,
-    154,
-    155,
-    156,
-    158,
-    159,
-    160,
-    161,
-    163,
-    164,
-    165,
-    166
-  ],
+  "pending": [],
   "evidence": {
     "BT": "https://fliphtml5.com/citxk/dyck/BAHASA_MELAYU_T5_SK_BT/",
     "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/005_DSKP_KSSR_Semakan_2017_BM_SK_Thn5-print.pdf",
@@ -1583,6 +1567,54 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Beri rangka dua baris dengan pasangan kata sepadan suku kata.",
       "enr": "Tambah pergerakan yang menyampaikan makna rangkap.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 36,
+      "pdp": 36,
+      "theme": "Kesihatan dan Kebersihan",
+      "unit": "Unit 4: Bahaya dalam Senyap",
+      "title": "Sayangi Mata Kita: Pengayaan Seloka",
+      "page": "28",
+      "skill": "Seni Bahasa",
+      "sk": "4.3 Menghasilkan bahan sastera dengan menyerapkan keindahan dan kesantunan bahasa serta mempersembahkannya secara kreatif.",
+      "sp": "4.3.1 — Mengubah suai puisi dengan bahasa yang indah dan santun secara separa berpandu dan mempersembahkannya secara kreatif",
+      "objective": "mengubah dua rangkap seloka tentang penggunaan skrin secara seimbang dan membacanya secara bersahutan dengan diksi santun",
+      "act_titles": [
+        "Banding pesanan awal dan akhir",
+        "Sunting dua rangkap untuk audiens rakan",
+        "Bacaan bersahutan"
+      ],
+      "acts": [
+        [
+          "Guru rujuk seloka Sayangi Mata Kita sebagai bahan pengayaan.",
+          "Murid bandingkan situasi dalam dua rangkap tanpa membuat dakwaan perubatan."
+        ],
+        [
+          "Guru modelkan perubahan sudut pandang daripada orang yang menasihati kepada orang yang mengambil tindakan.",
+          "Murid pilih ungkapan yang santun dan tidak menghakimi."
+        ],
+        [
+          "Pasangan ubah suai dua rangkap untuk mencadangkan kawalan masa skrin yang seimbang.",
+          "Murid semak hubungan antara pilihan kata dengan mesej teman sebaya."
+        ],
+        [
+          "Murid memperdengarkan dua rangkap secara bersahutan dan terangkan satu pilihan diksi.",
+          "Guru memberi maklum balas terhadap hubungan kedua-dua rangkap dan bahasa yang digunakan."
+        ],
+        [
+          "Murid membaiki satu baris selepas maklum balas.",
+          "Guru rumus cara mengekalkan mesej apabila mengubah gaya."
+        ]
+      ],
+      "materials": "Seloka buku dan kad sudut pandang",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 28",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kesihatan dan penggunaan bahasa",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan pangkal dua baris bagi setiap rangkap.",
+      "enr": "Ubah tempo bacaan mengikut perubahan mesej.",
       "reviewed_source": true
     },
     {
@@ -5685,7 +5717,7 @@
       "acts": [
         [
           "Paparkan situasi ibu menjalankan perniagaan dalam buku.",
-          "Murid tekakan maksud satu kata berdasarkan ayat."
+          "Murid teka maksud satu kata berdasarkan ayat."
         ],
         [
           "Guru tunjuk penggunaan kamus dan beza kata dasar dengan kata berimbuhan.",
@@ -6143,6 +6175,678 @@
       "pak": "Perbincangan pasangan dan maklum balas rakan",
       "rem": "Tandakan perenggan yang memberi petunjuk bagi setiap respons.",
       "enr": "Berikan respons kedua apabila keutamaan watak berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 150,
+      "pdp": 150,
+      "theme": "Integriti",
+      "unit": "Unit 25: Insan Berketerampilan",
+      "title": "Ketokohan dalam Pimpinan",
+      "page": "190",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.1 — Bercerita dengan sebutan yang betul, intonasi dan gaya yang sesuai",
+      "objective": "bercerita berdasarkan gambar perkhemahan dalam sekurang-kurangnya empat ayat dengan sebutan, intonasi dan urutan yang sesuai",
+      "act_titles": [
+        "Bina garis peristiwa kem",
+        "Latih sebutan dan gaya bercerita",
+        "Cerita individu"
+      ],
+      "acts": [
+        [
+          "Paparkan gambar perkhemahan TKRS daripada buku.",
+          "Murid kenal satu tingkah laku yang menunjukkan kepimpinan."
+        ],
+        [
+          "Guru modelkan pembukaan, peristiwa dan penutup cerita tentang pemimpin yang bertanggungjawab.",
+          "Murid kenal kata yang memerlukan penekanan."
+        ],
+        [
+          "Pasangan susun tiga gambar atau kad peristiwa dan latih penyampaian.",
+          "Murid semak supaya nilai ditunjukkan melalui tindakan watak."
+        ],
+        [
+          "Murid bercerita dalam empat ayat atau lebih.",
+          "Guru semak urutan, sebutan, intonasi dan gaya."
+        ],
+        [
+          "Murid pilih satu amalan kepimpinan daripada cerita rakan.",
+          "Guru kaitkan amalan itu dengan tanggungjawab di sekolah."
+        ]
+      ],
+      "materials": "Gambar buku dan kad urutan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 190",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Bertanggungjawab",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri kata penghubung mengikut urutan peristiwa.",
+      "enr": "Ceritakan peristiwa daripada sudut ahli pasukan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 152,
+      "pdp": 152,
+      "theme": "Integriti",
+      "unit": "Unit 25: Insan Berketerampilan",
+      "title": "Anugerah yang Bernilai",
+      "page": "192–193",
+      "skill": "Menulis",
+      "sk": "3.3 Menghasilkan penulisan.",
+      "sp": "3.3.1 — Mendraf dan menghasilkan penulisan berformat, dan tidak berformat",
+      "objective": "mendraf dan menghasilkan karangan cerita tiga perenggan dengan urutan jelas dan sekurang-kurangnya tiga isi daripada bahan",
+      "act_titles": [
+        "Susun tiga peringkat cerita",
+        "Draf dan semak sudut pandang",
+        "Karangan cerita lengkap"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar urutan kisah Nisa daripada buku.",
+          "Murid pilih satu tindakan yang menunjukkan kasih sayang dan daya usaha."
+        ],
+        [
+          "Guru modelkan pembukaan dan cara menghubungkan tindakan kepada akibat dalam peta cerita.",
+          "Murid isi tiga peringkat dengan peristiwa yang sesuai."
+        ],
+        [
+          "Pasangan semak draf untuk kesinambungan, bahasa hormat dan fokus pada tindakan watak.",
+          "Murid pilih satu bahagian untuk diperbaik."
+        ],
+        [
+          "Murid tulis karangan tiga perenggan menggunakan sekurang-kurangnya tiga isi daripada bahan.",
+          "Guru semak struktur, urutan dan bahasa."
+        ],
+        [
+          "Murid kongsi satu ayat yang menghubungkan dua peristiwa.",
+          "Guru rangkum teknik menyemak kesinambungan."
+        ]
+      ],
+      "materials": "Gambar urutan dan templat peta cerita",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 192–193",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kasih Sayang dan Ketabahan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri ayat pembuka bagi tiga peringkat cerita.",
+      "enr": "Gubah penutup lain tanpa mengubah nilai yang disampaikan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 153,
+      "pdp": 153,
+      "theme": "Integriti",
+      "unit": "Unit 25: Insan Berketerampilan",
+      "title": "Hormati Sesama Kita",
+      "page": "194",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.1 — Mengenal, mengecam dan menyebut huruf tunggal yang ditulis mengikut tulisan Jawi dalam perumpamaan dan mempersembahkannya",
+      "objective": "mengenal pasti dan menyebut empat huruf tunggal Jawi daripada perumpamaan dengan tepat semasa paparan ringkas",
+      "act_titles": [
+        "Tafsir nilai perumpamaan",
+        "Kenal huruf tunggal",
+        "Pamer dan sebut"
+      ],
+      "acts": [
+        [
+          "Paparkan perumpamaan daripada halaman Hormati Sesama Kita.",
+          "Murid kaitkan maksud dengan situasi menghormati rakan."
+        ],
+        [
+          "Guru modelkan perbezaan bentuk huruf tunggal dan bentuk di dalam kata.",
+          "Murid padankan empat huruf dengan petunjuk bentuk."
+        ],
+        [
+          "Pasangan bermain kad pasangan antara aksara tunggal dan kedudukannya dalam perkataan.",
+          "Murid membetulkan satu padanan atas bimbingan guru."
+        ],
+        [
+          "Murid pamer empat kad dan sebut nama huruf sasaran.",
+          "Guru catat pengecaman serta sebutan untuk bimbingan."
+        ],
+        [
+          "Murid kenal satu huruf yang sanggup dilatih lagi.",
+          "Guru ulang nama huruf yang mirip."
+        ]
+      ],
+      "materials": "Paparan Jawi buku dan kad huruf",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 194",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Hormat-Menghormati",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Bermula dengan dua huruf berbeza bentuk.",
+      "enr": "Cari semula huruf yang sama pada kedudukan lain dalam kata.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 154,
+      "pdp": 154,
+      "theme": "Integriti",
+      "unit": "Unit 25: Insan Berketerampilan",
+      "title": "Konti MACC.FM",
+      "page": "195",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.1 — Memahami dan membina ayat tunggal dan ayat majmuk dengan peluasan subjek dan predikat mengikut konteks",
+      "objective": "menghasilkan dua ayat tunggal dan dua ayat majmuk dengan peluasan subjek dan predikat dalam skrip pengumuman ringkas",
+      "act_titles": [
+        "Cari maklumat utama pengumuman",
+        "Peluasan maklumat tanpa mengubah mesej",
+        "Empat ayat untuk penyampai radio"
+      ],
+      "acts": [
+        [
+          "Rujuk situasi konti radio dalam buku.",
+          "Murid nyatakan tujuan pengumuman yang didengar."
+        ],
+        [
+          "Guru bezakan peluasan dengan frasa dan peluasan dengan klausa menggunakan dua model ayat.",
+          "Murid kenal bahagian subjek atau predikat yang diterangkan."
+        ],
+        [
+          "Pasangan tukar nota kempen kepada skrip pendek dan label jenis peluasan.",
+          "Murid menyemak bahawa mesej asal tidak berubah."
+        ],
+        [
+          "Murid tulis dua ayat tunggal dan dua ayat majmuk yang mempunyai peluasan.",
+          "Guru semak jenis ayat, peluasan dan ketepatan makna."
+        ],
+        [
+          "Murid baca skrip singkat dengan jeda sesuai.",
+          "Guru rumus kepentingan ayat jelas kepada pendengar."
+        ]
+      ],
+      "materials": "Bahan konti buku dan jalur ayat dua bahagian",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 195",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Integriti",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua ayat asas dengan unsur yang boleh diperluas.",
+      "enr": "Susun empat ayat menjadi satu pengumuman yang lancar.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 155,
+      "pdp": 155,
+      "theme": "Integriti",
+      "unit": "Unit 25: Insan Berketerampilan",
+      "title": "Tanggungjawab Warga Sekolah",
+      "page": "196",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.2 (i), (ii) Memahami dan membina ayat seruan serta ayat perintah mengikut konteks",
+      "objective": "membina dua ayat seruan dan dua ayat perintah yang sesuai semasa melakonkan situasi tanggungjawab di sekolah",
+      "act_titles": [
+        "Bezakan reaksi dan arahan",
+        "Lakon situasi sekolah",
+        "Tulis empat ayat mengikut konteks"
+      ],
+      "acts": [
+        [
+          "Guru rujuk gambar warga sekolah dan satu situasi seperti giliran menggunakan kemudahan.",
+          "Murid pilih reaksi yang sesuai."
+        ],
+        [
+          "Guru modelkan beza seruan daripada perintah yang santun.",
+          "Murid padankan contoh dengan tujuan ujaran."
+        ],
+        [
+          "Pasangan bina dialog dan bertukar peranan sebagai murid serta petugas sekolah.",
+          "Murid memilih kata seru atau kata perintah sesuai."
+        ],
+        [
+          "Murid lakonkan dialog dan tulis dua ayat daripada setiap jenis.",
+          "Guru semak maksud, kesantunan dan tanda baca."
+        ],
+        [
+          "Murid ubah satu perintah supaya lebih sopan tanpa mengubah tujuannya.",
+          "Guru rumus hubungan antara konteks dan pilihan ujaran."
+        ]
+      ],
+      "materials": "Gambar buku, kad peranan dan situasi sekolah",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 196",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Bertanggungjawab",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri rangka dialog dengan pilihan kata seru dan permintaan.",
+      "enr": "Tukar situasi dan sesuaikan jenis perintah yang digunakan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 156,
+      "pdp": 156,
+      "theme": "Integriti",
+      "unit": "Unit 26: Dahulukan yang Utama",
+      "title": "Sahabat Inspirasiku",
+      "page": "197",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.3 Bercerita, dan menceritakan perkara yang didengar, ditonton dan dibaca dengan sebutan dan intonasi yang betul.",
+      "sp": "1.3.2 — Menceritakan sesuatu perkara yang didengar, ditonton dan dibaca dengan sebutan yang betul dan intonasi serta gaya yang sesuai",
+      "objective": "menceritakan semula tiga peristiwa daripada buletin Tokoh Murid Inspirasi dengan urutan, sebutan dan gaya yang sesuai",
+      "act_titles": [
+        "Pilih tindakan daripada buletin",
+        "Susun kisah yang didengar atau dibaca",
+        "Persembahan penceritaan"
+      ],
+      "acts": [
+        [
+          "Paparkan buletin tokoh murid dalam buku.",
+          "Murid nyatakan perkara yang boleh menarik minat pendengar."
+        ],
+        [
+          "Guru bacakan sebahagian kisah sebagai contoh dan modelkan intonasi penekanan nilai.",
+          "Murid asingkan tindakan dan kesannya."
+        ],
+        [
+          "Pasangan susun tiga peristiwa dalam urutan yang sesuai dan berlatih bercerita semula tanpa membaca skrip.",
+          "Murid memberi teguran pada satu sebutan."
+        ],
+        [
+          "Murid ceritakan semula tiga peristiwa dengan gaya yang sesuai.",
+          "Guru semak urutan dan ketepatan peristiwa."
+        ],
+        [
+          "Murid nyatakan satu tindakan yang boleh dicontohi daripada cerita rakan.",
+          "Guru rumus kaitan antara tindakan dan kesan."
+        ]
+      ],
+      "materials": "Buletin buku, kad urutan dan senarai semak lisan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 197",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kerajinan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Sediakan tiga gambar peristiwa sebagai panduan.",
+      "enr": "Ceritakan semula untuk khalayak lain dengan nada berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 158,
+      "pdp": 158,
+      "theme": "Integriti",
+      "unit": "Unit 26: Dahulukan yang Utama",
+      "title": "Semangat Membara",
+      "page": "200",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.2 — Menghasilkan jawapan dengan memberikan alasan secara kritis dan kreatif",
+      "objective": "menulis tiga jawapan tentang tindakan watak dan memberikan sekurang-kurangnya satu alasan berasas bagi setiap jawapan",
+      "act_titles": [
+        "Cari petunjuk tindakan watak",
+        "Banding alasan sebelum menulis",
+        "Tiga jawapan berasas"
+      ],
+      "acts": [
+        [
+          "Rujuk tajuk Semangat Membara dan paparkan satu situasi penting dalam bahan.",
+          "Murid cadang satu tindakan yang mungkin diambil oleh watak."
+        ],
+        [
+          "Guru modelkan struktur jawapan, alasan dan petunjuk.",
+          "Murid bezakan alasan yang kukuh daripada alasan yang umum."
+        ],
+        [
+          "Pasangan banding dua pilihan tindakan dengan bukti bacaan.",
+          "Murid catat kemungkinan akibat sebelum memilih."
+        ],
+        [
+          "Murid tulis tiga jawapan dan satu alasan untuk setiap jawapan.",
+          "Guru semak alasan relevan dan pertimbangan munasabah."
+        ],
+        [
+          "Murid kongsi satu jawapan alternatif yang masih boleh diterima.",
+          "Guru rangkum cara mempertahankan pendapat dengan bukti."
+        ]
+      ],
+      "materials": "Petikan buku, jadual jawapan dan kad soalan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 200",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Ketabahan",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri satu pemula alasan dan satu petunjuk teks.",
+      "enr": "Bandingkan kekuatan dua penyelesaian yang munasabah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 159,
+      "pdp": 159,
+      "theme": "Integriti",
+      "unit": "Unit 26: Dahulukan yang Utama",
+      "title": "Pesan Bonda",
+      "page": "201",
+      "skill": "Seni Bahasa",
+      "sk": "4.4 Mengaplikasikan, menghayati dan menghasilkan unsur keindahan dalam seni tulisan jawi.",
+      "sp": "4.4.2 — Mempersembahkan keindahan seni tulisan jawi melalui perumpamaan",
+      "objective": "mempersembahkan satu perumpamaan dalam tulisan Jawi dengan bentuk yang boleh dibaca serta menerangkan maksudnya melalui satu situasi",
+      "act_titles": [
+        "Kenal nasihat dan maksud tersirat",
+        "Susun persembahan tulisan Jawi",
+        "Pamer dan jelaskan maksud"
+      ],
+      "acts": [
+        [
+          "Guru rujuk gambar atau perbualan Pesan Bonda.",
+          "Murid jelaskan nilai yang cuba disampaikan."
+        ],
+        [
+          "Guru paparkan bentuk tulisan Jawi yang sah daripada buku dan modelkan susunan aksara.",
+          "Murid kesan permulaan dan pengakhiran ujaran."
+        ],
+        [
+          "Pasangan menyediakan paparan ringkas perumpamaan lalu padankan dengan satu situasi tentang kasih sayang.",
+          "Murid semak tulisan menggunakan model."
+        ],
+        [
+          "Murid persembahkan kad dan jelaskan kaitannya dengan satu situasi.",
+          "Guru catat ketepatan bentuk serta makna untuk bimbingan."
+        ],
+        [
+          "Murid beri satu cadangan menjadikan paparan lebih jelas.",
+          "Guru rangkum keindahan tulisan dan maksud yang disampaikan."
+        ]
+      ],
+      "materials": "Paparan buku, kad pamer dan model tulisan Jawi",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 201",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kasih Sayang",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri jalur perumpamaan siap untuk disusun.",
+      "enr": "Terangkan perumpamaan melalui dialog dua watak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 160,
+      "pdp": 160,
+      "theme": "Integriti",
+      "unit": "Unit 26: Dahulukan yang Utama",
+      "title": "Peribadi yang Baik",
+      "page": "202",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "menghasilkan dua pasangan ayat aktif dan pasif yang mengekalkan maksud tentang tingkah laku bertanggungjawab",
+      "act_titles": [
+        "Kenal pelaku dan perkara dilakukan",
+        "Cari padanan ayat setara",
+        "Dua pasangan ayat"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi Peribadi yang Baik dalam buku.",
+          "Murid pilih satu tindakan yang mencerminkan tanggungjawab."
+        ],
+        [
+          "Guru modelkan satu pasangan ayat aktif dan pasif menggunakan situasi sama.",
+          "Murid tandakan perubahan bahagian yang diutamakan."
+        ],
+        [
+          "Pasangan menukar fokus beberapa ayat dan mencari ayat pasangan dalam kad contoh.",
+          "Murid semak pelaku dan tindakan tidak bertukar."
+        ],
+        [
+          "Murid membina dua pasangan ayat mengikut dua situasi.",
+          "Guru semak bentuk kata kerja dan kesetaraan makna."
+        ],
+        [
+          "Murid nyatakan sebab satu bentuk lebih sesuai apabila tindakan menjadi fokus.",
+          "Guru rumus perbezaan tujuan dua bentuk."
+        ]
+      ],
+      "materials": "Ilustrasi buku dan kad pasangan aktif–pasif",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 202",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Bertanggungjawab",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan subjek dan kata kerja pasif pilihan.",
+      "enr": "Tulis dua kapsyen tentang tindakan sama dengan penekanan berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 161,
+      "pdp": 161,
+      "theme": "Integriti",
+      "unit": "Unit 27: Hormati Hak Sesama Kita",
+      "title": "Kedai Jujur",
+      "page": "203",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.3 — Bersoal jawab untuk menjana idea tentang sesuatu perkara",
+      "objective": "mengemukakan dua soalan serta memberikan dua jawapan dengan alasan untuk menjana idea tentang amalan jujur",
+      "act_titles": [
+        "Tafsir konsep kedai jujur",
+        "Gilir peranan penyoal dan penjawab",
+        "Pilih idea yang boleh dilaksana"
+      ],
+      "acts": [
+        [
+          "Paparkan situasi Kedai Jujur daripada buku.",
+          "Murid nyatakan satu keputusan yang memerlukan kejujuran."
+        ],
+        [
+          "Guru modelkan soalan terbuka tentang pilihan pelanggan dan penjaga kedai.",
+          "Murid bezakan soalan fakta daripada soalan yang meminta alasan."
+        ],
+        [
+          "Pasangan bertukar peranan untuk bertanya dan memberi respons terhadap dua situasi rekaan.",
+          "Murid tambah satu soalan susulan selepas mendengar alasan rakan."
+        ],
+        [
+          "Murid kemukakan dua soalan dan jawab dua soalan dengan cadangan berasas.",
+          "Guru catat kejelasan dan kaitan dengan kejujuran."
+        ],
+        [
+          "Murid pilih satu idea yang boleh dilaksanakan dalam kelas.",
+          "Guru rumus cara soal jawab mencetuskan cadangan."
+        ]
+      ],
+      "materials": "Gambar buku, kad situasi dan pemula soalan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 203",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Kejujuran",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Berikan pemula soalan Bagaimana dan Mengapa.",
+      "enr": "Pertimbangkan kesan apabila keadaan kedai berubah.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 163,
+      "pdp": 163,
+      "theme": "Integriti",
+      "unit": "Unit 27: Hormati Hak Sesama Kita",
+      "title": "Penternak Berintegriti",
+      "page": "205",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa, dan ayat yang bermakna.",
+      "sp": "3.2.4 — Menulis teks prosa yang diimlakkan",
+      "objective": "menulis satu teks prosa lima ayat yang diimlak dengan sekurang-kurangnya empat ayat tepat dari segi ejaan dan tanda baca",
+      "act_titles": [
+        "Kenal kosa kata petikan",
+        "Latih imlak dan semak jeda",
+        "Tulis lima ayat prosa"
+      ],
+      "acts": [
+        [
+          "Guru tunjuk tajuk Penternak Berintegriti dan gambar latar.",
+          "Murid nyatakan satu nilai daripada situasi."
+        ],
+        [
+          "Guru imlakkan satu ayat latihan yang berasingan daripada teks penilaian.",
+          "Murid tanda jeda, kemudian semak ejaan kata berimbuhan."
+        ],
+        [
+          "Pasangan membetulkan dua bentuk ejaan yang mudah dikelirukan dalam latihan.",
+          "Murid sebut semula perkataan dengan jelas."
+        ],
+        [
+          "Murid tulis lima ayat yang diimlakkan tanpa merujuk teks.",
+          "Guru semak ketepatan sekurang-kurangnya empat ayat."
+        ],
+        [
+          "Murid baiki satu kesalahan sendiri selepas semakan.",
+          "Guru rumus strategi mengesan sempadan ayat dan ejaan."
+        ]
+      ],
+      "materials": "Ilustrasi buku, teks prosa untuk guru dan buku latihan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 205",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Integriti",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Baca ayat latihan dalam pecahan frasa sebelum penilaian.",
+      "enr": "Buat semakan kendiri kata berimbuhan dan tanda baca.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 164,
+      "pdp": 164,
+      "theme": "Integriti",
+      "unit": "Unit 27: Hormati Hak Sesama Kita",
+      "title": "Pembelajaran yang Menyeronokkan",
+      "page": "206",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.4 — Memahami dan membina ayat susunan biasa dan susunan songsang mengikut konteks",
+      "objective": "menukar empat ayat antara susunan biasa dan songsang dengan mengekalkan maksud dan binaan ayat yang gramatis",
+      "act_titles": [
+        "Kenal susunan subjek dan predikat",
+        "Pindah unsur untuk penegasan",
+        "Empat ayat untuk paparan kelas"
+      ],
+      "acts": [
+        [
+          "Rujuk gambar Pembelajaran yang Menyeronokkan.",
+          "Murid pilih satu perkara yang boleh ditekankan dalam laporan kelas."
+        ],
+        [
+          "Guru modelkan dua susunan dan menunjukkan sempadan subjek dengan predikat.",
+          "Murid menandakan unsur yang dipindahkan."
+        ],
+        [
+          "Pasangan tukar susunan menggunakan jalur ayat dan semak makna dengan membaca kuat.",
+          "Murid banding penekanan sebelum dan selepas pertukaran."
+        ],
+        [
+          "Murid ubah susunan empat ayat supaya bentuk baharu kekal gramatis.",
+          "Guru semak kedudukan unsur dan kesetaraan maksud."
+        ],
+        [
+          "Murid baca satu ayat songsang dan nyatakan unsur yang ditegaskan.",
+          "Guru rumus fungsi susunan ayat."
+        ]
+      ],
+      "materials": "Gambar buku dan jalur unsur ayat",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 206",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Kreativiti dan Inovasi",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Gunakan satu ayat dengan unsur berwarna.",
+      "enr": "Tulis kapsyen baharu dengan penekanan yang berbeza.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 165,
+      "pdp": 165,
+      "theme": "Integriti",
+      "unit": "Unit 27: Hormati Hak Sesama Kita",
+      "title": "Pemandu Teksi yang Prihatin",
+      "page": "207",
+      "skill": "Membaca",
+      "sk": "2.2 Membaca, memahami, dan menaakul bahan multimedia.",
+      "sp": "2.2.1 — Membaca dan memahami maklumat berdasarkan bahan multimedia untuk membuat pertimbangan dan keputusan",
+      "objective": "memilih satu tindakan yang menunjukkan keprihatinan dan menyatakan dua pertimbangan berdasarkan cerita dalam bahan panggilan video",
+      "act_titles": [
+        "Cari dua petunjuk tentang pilihan pemandu",
+        "Banding pertimbangan dan kesan",
+        "Nyatakan keputusan yang disokong"
+      ],
+      "acts": [
+        [
+          "Rujuk paparan panggilan video dan tajuk Pemandu Teksi yang Prihatin.",
+          "Murid nyatakan dilema yang dihadapi watak."
+        ],
+        [
+          "Guru modelkan beza tindakan watak dengan sebab tindakan itu membantu penumpang.",
+          "Murid tandakan dua petunjuk dalam bahan."
+        ],
+        [
+          "Pasangan bandingkan dua pilihan pemandu dan bincang kesannya kepada penumpang serta keluarga.",
+          "Murid rekod dua pertimbangan yang relevan."
+        ],
+        [
+          "Murid nyatakan pilihan sendiri dan beri dua alasan daripada bahan.",
+          "Guru semak keputusan serta kaitannya dengan butiran yang dibaca."
+        ],
+        [
+          "Murid banding alasan rakan secara hormat.",
+          "Guru rumus cara membuat pertimbangan apabila keperluan berbeza."
+        ]
+      ],
+      "materials": "Penceritaan dalam buku dan jadual pilihan–kesan",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 207",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Prihatin",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua petunjuk awal mengenai penumpang.",
+      "enr": "Nilai satu pilihan alternatif yang masih mengekalkan sikap prihatin.",
+      "reviewed_source": true
+    },
+    {
+      "year": 5,
+      "n": 166,
+      "pdp": 166,
+      "theme": "Integriti",
+      "unit": "Unit 27: Hormati Hak Sesama Kita",
+      "title": "Lawatan ke Parlimen",
+      "page": "208",
+      "skill": "Tatabahasa",
+      "sk": "5.3 Memahami dan membina ayat mengikut konteks.",
+      "sp": "5.3.3 — Memahami dan membina ayat aktif, dan ayat pasif mengikut konteks",
+      "objective": "melengkapkan empat ayat tentang lawatan dan membina satu pasangan ayat aktif serta pasif dengan makna yang sama",
+      "act_titles": [
+        "Jejak peranan dalam cerita lawatan",
+        "Isi ruang mengikut ragam ayat",
+        "Cipta satu pasangan setara"
+      ],
+      "acts": [
+        [
+          "Paparkan ilustrasi lawatan ke Parlimen dan tajuk buku.",
+          "Murid nyatakan satu peranan yang digambarkan."
+        ],
+        [
+          "Guru modelkan pemilihan kata kerja mengikut sama ada ayat berfokus pada pelaku atau perkara yang dilakukan.",
+          "Murid sahkan subjek dalam dua contoh."
+        ],
+        [
+          "Pasangan lengkapkan empat ayat menggunakan petunjuk dalam cerita dan menerangkan pilihan kata kerja.",
+          "Murid semak bahawa tindakan asal dikekalkan."
+        ],
+        [
+          "Murid bina satu pasangan aktif dan pasif daripada peristiwa pilihan.",
+          "Guru semak bentuk, pelaku dan makna yang sepadan."
+        ],
+        [
+          "Murid jelaskan sebab satu ayat pasif digunakan dalam kisah lawatan.",
+          "Guru rangkum kaitan fokus dengan pilihan ragam."
+        ]
+      ],
+      "materials": "Petikan buku dan kad kata kerja",
+      "refs": "BT Bahasa Melayu Tahun 5 SK m/s 208",
+      "assess": "Semak hasil individu berdasarkan kriteria",
+      "emk": "Nilai Murni: Integriti",
+      "pak": "Perbincangan pasangan dan maklum balas rakan",
+      "rem": "Beri dua pilihan kata kerja dan gariskan unsur fokus.",
+      "enr": "Tukar dua ayat dalam catatan lawatan kepada bentuk yang sesuai untuk laporan.",
       "reviewed_source": true
     }
   ]
