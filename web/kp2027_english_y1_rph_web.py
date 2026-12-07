@@ -87,6 +87,9 @@ def render_pair(number, fields, *, converter_timeout=22):
     target = BytesIO()
     render_word(row, target, teacher)
     word = target.getvalue()
+    if os.getenv("CIKGULAJU_RPH_ORDER_KP2027_EN_SK_BASIC") == "1":
+        from web.kp2027_english_sk_basic_house_order import group_word_master
+        word = group_word_master(word)
     if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI", "1") == "1":
         from web.rph_black_type import normalize_word_master
         word = normalize_word_master(word)
