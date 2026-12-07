@@ -98,7 +98,10 @@ class WebLogoAndTables(unittest.TestCase):
 
     @patch("web.unified_rph_web._has_paid_access",return_value=True)
     @patch("web.unified_rph_web._account",return_value=({"telegram_user_id":123},None))
-    @patch.dict(os.environ,{"CIKGULAJU_ENGLISH_Y5_REVIEWED_WEB_ENABLED":"0"})
+    @patch.dict(os.environ,{
+        "CIKGULAJU_ENGLISH_Y5_REVIEWED_WEB_ENABLED":"0",
+        "CIKGULAJU_KSSR_ENGLISH_NATIVE_RELAYOUT_ENABLED":"0",
+    })
     def test_legacy_english_y2_to_y6_preserves_exact_three_word_tables(self,*_):
         tested=0
         for year in range(2,7):

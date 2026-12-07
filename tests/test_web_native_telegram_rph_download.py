@@ -138,6 +138,7 @@ class WebRouteTests(unittest.TestCase):
 
     @patch("web.unified_rph_web._has_paid_access",return_value=True)
     @patch("web.unified_rph_web._account",return_value=({"telegram_user_id":123},None))
+    @patch.dict(os.environ,{"CIKGULAJU_KSSR_ENGLISH_NATIVE_RELAYOUT_ENABLED":"0"})
     def test_native_engine_only_both_formats(self,*_):
         with patch("web.native_telegram_rph_client.request_native_rph") as native, \
              patch("web.unified_rph_web._docx",side_effect=AssertionError("old writer must never be used")):

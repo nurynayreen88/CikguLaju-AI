@@ -127,6 +127,15 @@ def render_word(data, target):
         else:
             fill.set(qn("w:fill"),"F2EAF6")
     def line(cell,value,*,bold=False,first=False,indent=False,before=0,after=1,size=9):
+        if native_labels and "**" in value:
+            p=_p(cell,"",bold=bold,first=first,indent=indent,before=before,after=after,size=size,line=1.02)
+            p.clear()
+            for i,part in enumerate(re.split(r"\*\*([^*\n]+)\*\*",value)):
+                if part:
+                    run=p.add_run(part)
+                    run.bold=bold or i%2==1
+                    run.font.size=Pt(size)
+            return p
         return _p(cell,value,bold=bold,first=first,indent=indent,before=before,after=after,size=size,line=1.02)
 
     head=_table(doc,1,(11.6,6.9))
@@ -137,7 +146,9 @@ def render_word(data, target):
     if proposal:
         raw_topic=raw_topic.removeprefix("CADANGAN CIKGULAJU (DRAF) — ")
     topic,mark,focus=raw_topic.partition(" — ")
-    left_fields=[("Subject","English Language SK"),("Year",hdr["Year / Form"].removeprefix("Year ")),
+    native_labels=data.get("keep_native_labels") is True
+    subject_label=hdr["Subject"] if native_labels else "English Language SK"
+    left_fields=[("Subject",subject_label),("Year",hdr["Year / Form"].removeprefix("Year ").removeprefix("Tahun ")),
                  ("Unit",topic)]
     if mark:
         left_fields.append(("Focus",focus))
@@ -157,7 +168,7 @@ def render_word(data, target):
     keys=("Main Content Standard","Main Learning Standard","Complementary Content Standard",
           "Complementary Learning Standard","Learning Objectives","Success Criteria","Prior Knowledge",
           "Teaching and Learning Materials","CCE / Values","HOTS / 21st Century Skills","Assessment")
-    rows=[(k,hdr[k]) for k in keys if hdr[k].strip() not in ("","—")]
+    rows=[(k,hdr[k]) for k in keys if k in hdr and hdr[k].strip() not in ("","—")]
     body=_table(doc,len(rows),(4.65,13.85))
     for row,(label,value) in zip(body.rows,rows):
         shade(row.cells[0])
@@ -173,7 +184,7 @@ def render_word(data, target):
         if phase["notes"]:
             line(left,phase["notes"])
         activity=phase["activity"]
-        parts=re.split(r"(?mi)^(Activity [1-3](?:[^\n]*?))\s*$",activity)
+        parts=re.split(r"(?mi)^(Activity [1-9](?:[^\n]*?))\s*$",activity)
         if i==1 and len(parts)>1:
             written=False
             if parts[0].strip():
@@ -184,10 +195,15 @@ def render_word(data, target):
                 written=True
                 for k,s in enumerate(parts[j+1].strip().splitlines(),1):
                     if s.strip():
-                        line(right,f"{k}.\t{s.strip()}",indent=True)
+                        text=s.strip()
+                        if native_labels and re.match(r"^(?:\d+[.)]|[-•])\s",text):
+                            line(right,text,indent=True)
+                        else:
+                            line(right,f"{k}.\t{text}",indent=True)
         else:
             for j,s in enumerate((v.strip() for v in activity.splitlines() if v.strip()),1):
-                line(right,f"{j}.\t{s}",first=j==1,indent=True)
+                text=s if native_labels and re.match(r"^(?:\d+[.)]|[-•])\s",s) else f"{j}.\t{s}"
+                line(right,text,first=j==1,indent=True)
 
     _gap(doc)
     foot=_table(doc,len(layout["footer"]),(4.65,13.85))
