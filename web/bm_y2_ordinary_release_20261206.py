@@ -170,7 +170,7 @@ def word(n, teacher):
     # Remove only the exact approved draft stamp. Keep layout and source content.
     for run in footer.runs:
         run.text = ""
-    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_BM2") == "1":
+    if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_BM2", "1") == "1":
         from web.rph_black_type import apply as apply_house_type
         apply_house_type(doc)
     output = BytesIO()
