@@ -11,7 +11,7 @@ ROOT=Path(__file__).resolve().parents[1]
 d=json.loads((ROOT/"audits/bm_y3_ordinary_review_pilot_20261207.json").read_text())
 APPROVED={r["pdp"]:r for r in d["records"]}
 HELD=set(d["held"])
-if (d["status"]!="EDITORIAL_CONTENT_PASS_ORDINARY" or len(d["records"])!=80 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 37, 38, 39, 42, 43, 45, 48, 49, 51, 52, 59, 60, 61, 62, 63, 64, 65, 71, 73, 74, 76, 78, 81, 82, 83, 86, 87, 88, 90, 91, 92, 93, 95, 97, 98, 99, 100, 102, 106, 108, 109, 110, 111, 113, 114, 115, 118, 119, 121, 122, 123, 124, 126, 127, 128, 129}
+if (d["status"]!="EDITORIAL_CONTENT_PASS_ORDINARY" or len(d["records"])!=98 or set(APPROVED)!={1, 2, 4, 5, 8, 11, 12, 14, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 37, 38, 39, 42, 43, 45, 48, 49, 51, 52, 59, 60, 61, 62, 63, 64, 65, 71, 73, 74, 76, 78, 81, 82, 83, 86, 87, 88, 90, 91, 92, 93, 95, 97, 98, 99, 100, 102, 106, 108, 109, 110, 111, 113, 114, 115, 118, 119, 121, 122, 123, 124, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 140, 141, 142, 143, 144, 146, 147, 148, 149}
         or len(HELD)!=28 or not HELD.isdisjoint(APPROVED)
         or any("pkjr" in r["title"].casefold() for r in APPROVED.values())):
     raise ValueError("BM Year 3 staging allowlist changed")
