@@ -20,6 +20,11 @@
       "BAM": "https://fliphtml5.com/zwnvd/xnqd/PKJR_BAM_Tahun_5/",
       "BPG": "https://fliphtml5.com/zwnvd/gtna/PKJR_BPG_Tahun_5/",
       "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/005_DSKP_KSSR_Semakan_2017_BM_SK_Thn5-print.pdf"
+    },
+    "6": {
+      "BAM": "https://fliphtml5.com/hbtqv/lbes/PKJR_TAHUN_6/",
+      "BPG": "https://fliphtml5.com/zwnvd/njxa/PKJR_Tahun_6/",
+      "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/1.-DSKP-BM-TAHUN-6-SK_isbn.pdf"
     }
   },
   "records": [
@@ -1149,6 +1154,288 @@
       "pak": "Perbincangan pasangan dan bukti individu",
       "rem": "Berikan tajuk kecil bagi setiap perenggan.",
       "enr": "Bandingkan tanggungjawab penumpang bas dengan kereta.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 1,
+      "page": "1",
+      "title": "Had Laju dan Jarak",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Pengangkutan darat",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.3 Bersoal jawab untuk menjana idea tentang sesuatu perkara.",
+      "objective": "mengemukakan dua soalan dan memberi dua jawapan berasaskan jadual BAM tentang kelajuan dan jarak berhenti",
+      "acts": [
+        [
+          "Rujuk jadual Had Laju dan Jarak dalam BAM.",
+          "Murid sebut perbezaan antara label lajur tanpa membuat anggaran sendiri."
+        ],
+        [
+          "Guru modelkan satu soalan tentang dua baris jadual.",
+          "Murid menunjukkan bahagian yang menyokong jawapan."
+        ],
+        [
+          "Pasangan bertukar peranan untuk menyoal dan menjawab menggunakan kad situasi rekaan.",
+          "Murid membezakan jawapan yang dapat dibaca daripada tekaan."
+        ],
+        [
+          "Murid kemukakan dua soalan dan beri dua respons daripada jadual.",
+          "Guru semak kaitan jawapan dengan butiran bacaan."
+        ],
+        [
+          "Murid rumus satu perbezaan yang diperhatikan.",
+          "Guru tegaskan aktiviti simulasi kelas dan tidak menguji jarak di jalan."
+        ]
+      ],
+      "act_titles": [
+        "Kenal lajur jadual kenderaan",
+        "Bersoal jawab tentang perbandingan",
+        "Nyata satu kesimpulan berasaskan sumber"
+      ],
+      "materials": "Jadual BAM, dua kad situasi dan kad soalan",
+      "refs": "BAM PKJR T6, Aktiviti 1, m/s 1; BPG PKJR T6",
+      "assess": "Semak hasil murid berdasarkan kriteria objektif",
+      "emk": "Pendidikan Keselamatan Jalan Raya",
+      "pak": "Kerja pasangan dan respons individu",
+      "rem": "Tandakan lajur yang relevan untuk soalan pertama.",
+      "enr": "Banding dua penjelasan dan pilih yang disokong oleh jadual.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 3,
+      "page": "4",
+      "title": "Persekitaran Jalan Raya",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Persekitaran jalan raya",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 Membaca, memahami dan mentafsir bahan sastera dan bahan bukan sastera.",
+      "objective": "menyatakan dua faktor keselamatan daripada petikan dan menjelaskan satu kaitan antara faktor dan risiko dengan bukti",
+      "acts": [
+        [
+          "Rujuk petikan Persekitaran Jalan Raya dan ilustrasi dalam BAM.",
+          "Murid kenal satu unsur yang dapat diperhatikan."
+        ],
+        [
+          "Guru modelkan beza butiran tersurat daripada inferens berasaskan petikan.",
+          "Murid menandakan satu petunjuk dalam ayat."
+        ],
+        [
+          "Pasangan memadankan dua faktor dengan risiko yang diterangkan dalam situasi rekaan.",
+          "Murid menyatakan sebab hubungan itu munasabah."
+        ],
+        [
+          "Murid catat dua faktor dan jelaskan satu kaitan dengan bukti teks.",
+          "Guru semak ketepatan dan penjelasan."
+        ],
+        [
+          "Murid sebut satu perkara yang tidak boleh disimpulkan daripada bahan.",
+          "Guru rumus cara menilai petunjuk keselamatan."
+        ]
+      ],
+      "act_titles": [
+        "Kenal maklumat daripada petikan",
+        "Kaitkan gambaran persekitaran dan risiko",
+        "Jawapan dengan bukti"
+      ],
+      "materials": "Petikan BAM dan carta faktor–risiko–bukti",
+      "refs": "BAM PKJR T6, Aktiviti 3, m/s 4; BPG PKJR T6",
+      "assess": "Semak hasil murid berdasarkan kriteria objektif",
+      "emk": "Pendidikan Keselamatan Jalan Raya",
+      "pak": "Kerja pasangan dan respons individu",
+      "rem": "Tandakan ayat yang menyebut dua faktor.",
+      "enr": "Banding dua situasi dengan faktor persekitaran yang berlainan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 9,
+      "page": "12",
+      "title": "Kamu Patuh Kamu Selamat",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Peraturan dan undang-undang",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 Membaca, memahami dan mentafsir bahan sastera dan bahan bukan sastera.",
+      "objective": "mengelaskan enam pernyataan BAM sebagai selamat atau tidak selamat dan menyokong dua pilihan dengan alasan daripada bahan",
+      "acts": [
+        [
+          "Guru rujuk halaman Kamu Patuh Kamu Selamat.",
+          "Murid nyatakan jenis pengguna yang dibincangkan."
+        ],
+        [
+          "Guru modelkan cara membaca satu pernyataan bersama petunjuk situasi.",
+          "Murid bezakan petunjuk daripada andaian sendiri."
+        ],
+        [
+          "Pasangan kelaskan enam pernyataan dan membanding jawapan bagi dua situasi yang mudah mengelirukan.",
+          "Murid menilai bukti dalam bahan."
+        ],
+        [
+          "Murid catat enam pengelasan serta dua alasan.",
+          "Guru semak kaitan dengan pernyataan asal dan bukti."
+        ],
+        [
+          "Murid baiki alasan yang hanya mengulang perkataan selamat.",
+          "Guru rumus cara memberi justifikasi."
+        ]
+      ],
+      "act_titles": [
+        "Kenal konteks pernyataan",
+        "Kelaskan dan banding alasan",
+        "Enam pengelasan dan dua alasan"
+      ],
+      "materials": "Pernyataan BAM dan kad pengelasan",
+      "refs": "BAM PKJR T6, Aktiviti 9, m/s 12; BPG PKJR T6",
+      "assess": "Semak hasil murid berdasarkan kriteria objektif",
+      "emk": "Pendidikan Keselamatan Jalan Raya",
+      "pak": "Kerja pasangan dan respons individu",
+      "rem": "Tandakan kata kerja yang menerangkan tindakan.",
+      "enr": "Tulis satu pernyataan baharu dan minta rakan memberi alasan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 12,
+      "page": "16–17",
+      "title": "Tempat Selamat untuk Melintas",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Pejalan kaki",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 Membaca, memahami dan mentafsir bahan sastera dan bahan bukan sastera.",
+      "objective": "menjawab tiga soalan daripada petikan lintasan dan memilih satu lokasi dalam lakaran dengan alasan berdasarkan bahan",
+      "acts": [
+        [
+          "Rujuk petikan serta gambar lintasan dalam BAM.",
+          "Murid pilih satu label yang boleh dikaitkan dengan gambar."
+        ],
+        [
+          "Guru modelkan cara mencari butiran jelas tentang fungsi kemudahan lintasan.",
+          "Murid tandakan petunjuk daripada ayat dan visual."
+        ],
+        [
+          "Pasangan banding dua lakaran rekaan dan jelaskan maklumat yang tersedia untuk membuat pertimbangan.",
+          "Murid mencatat sebab pilihan memerlukan situasi yang jelas."
+        ],
+        [
+          "Murid jawab tiga soalan dan pilih lokasi pada lakaran dengan alasan.",
+          "Guru semak padanan jawapan dengan bacaan."
+        ],
+        [
+          "Murid nyatakan apa yang boleh dilakukan jika belum pasti tentang kemudahan lintasan.",
+          "Guru tekankan bahawa semua latihan berlaku di ruang kelas."
+        ]
+      ],
+      "act_titles": [
+        "Kenal jenis lintasan dalam bahan",
+        "Banding lakaran berdasarkan petunjuk",
+        "Jawab dan pilih lokasi"
+      ],
+      "materials": "Petikan BAM, lakaran kelas dan jadual sebab",
+      "refs": "BAM PKJR T6, Aktiviti 12, m/s 16–17; BPG PKJR T6",
+      "assess": "Semak hasil murid berdasarkan kriteria objektif",
+      "emk": "Pendidikan Keselamatan Jalan Raya",
+      "pak": "Kerja pasangan dan respons individu",
+      "rem": "Serlahkan ayat rujukan bagi dua soalan pertama.",
+      "enr": "Banding pilihan dalam lakaran sama apabila laluan ditutup.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 17,
+      "page": "22–24",
+      "title": "Risiko Menunggang Basikal di Jalan Raya",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Berbasikal",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa dan ayat yang bermakna.",
+      "sp": "3.2.3 Mencatat maklumat dan menjana idea berdasarkan bahan.",
+      "objective": "mencatat tiga tindakan daripada gambar dan menjana dua cadangan peringatan keselamatan berdasarkan petunjuk",
+      "acts": [
+        [
+          "Paparkan gambar penunggang dalam BAM tanpa aktiviti menunggang di jalan.",
+          "Murid kenal maklumat yang boleh dilihat."
+        ],
+        [
+          "Guru modelkan perbezaan tindakan yang diperhatikan dengan risiko yang diramal daripada gambar.",
+          "Murid catat satu contoh bagi setiap bahagian."
+        ],
+        [
+          "Pasangan isi tiga catatan dan jana dua peringatan yang berkaitan dengan situasi.",
+          "Murid semak peringatan jelas serta tidak berlebih-lebih."
+        ],
+        [
+          "Murid serahkan tiga catatan dan dua peringatan bertulis.",
+          "Guru semak kaitannya dengan gambar serta kejelasan bahasa."
+        ],
+        [
+          "Murid memilih satu peringatan yang paling mudah difahami.",
+          "Guru rumus cara mengubah maklumat visual kepada catatan."
+        ]
+      ],
+      "act_titles": [
+        "Tafsir tindakan penunggang dalam gambar",
+        "Catat tindakan dan risiko",
+        "Hasilkan dua peringatan bertulis"
+      ],
+      "materials": "Gambar BAM dan jadual tindakan–risiko–idea",
+      "refs": "BAM PKJR T6, Aktiviti 17, m/s 22–24; BPG PKJR T6",
+      "assess": "Semak hasil murid berdasarkan kriteria objektif",
+      "emk": "Pendidikan Keselamatan Jalan Raya",
+      "pak": "Kerja pasangan dan respons individu",
+      "rem": "Beri dua kata kunci bagi gambar awal.",
+      "enr": "Tulis kapsyen lain untuk pembaca yang lebih muda.",
+      "reviewed_source": true
+    },
+    {
+      "year": 6,
+      "n": 19,
+      "page": "26",
+      "title": "Keselamatan Tanggungjawab Bersama",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Penumpang kenderaan",
+      "skill": "Membaca",
+      "sk": "2.2 Membaca, memahami dan menaakul bahan multimedia.",
+      "sp": "2.2.1 Membaca, memahami dan menaakul bahan multimedia untuk membuat rumusan.",
+      "objective": "merumus tiga peranan penumpang yang bertanggungjawab daripada paparan BAM dalam dua ayat yang jelas",
+      "acts": [
+        [
+          "Paparkan bahan penumpang dalam BAM.",
+          "Murid kenal satu tindakan watak pada gambar."
+        ],
+        [
+          "Guru tunjuk cara membaca kapsyen bersama gambar dan memilih maklumat yang tidak berulang.",
+          "Murid cari petunjuk bagi tiga tindakan berbeza."
+        ],
+        [
+          "Pasangan padankan tindakan dengan tujuan dan merancang dua ayat rumusan.",
+          "Murid semak bahawa contoh yang dilukis memang menyokong rumusan."
+        ],
+        [
+          "Murid menulis dua ayat yang merangkum tiga peranan penumpang.",
+          "Guru semak ketepatan isi dan pemadatan."
+        ],
+        [
+          "Murid nyatakan satu tindakan yang mencerminkan tanggungjawab kepada orang lain.",
+          "Guru rumus cara menyampaikan mesej bersama."
+        ]
+      ],
+      "act_titles": [
+        "Kenal gambar dan kapsyen penumpang",
+        "Padankan tindakan dengan tujuan",
+        "Rumusan dua ayat"
+      ],
+      "materials": "Paparan BAM, kad tujuan dan peta rumusan",
+      "refs": "BAM PKJR T6, Aktiviti 19, m/s 26; BPG PKJR T6",
+      "assess": "Semak hasil murid berdasarkan kriteria objektif",
+      "emk": "Pendidikan Keselamatan Jalan Raya",
+      "pak": "Kerja pasangan dan respons individu",
+      "rem": "Tandakan tiga kapsyen yang berbeza.",
+      "enr": "Olah rumusan menjadi satu hebahan kelas yang ringkas.",
       "reviewed_source": true
     }
   ]
