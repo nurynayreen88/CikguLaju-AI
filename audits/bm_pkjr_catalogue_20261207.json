@@ -10,6 +10,11 @@
       "BAM": "https://fliphtml5.com/zwnvd/dizd/PKJR_BAM_Tahun_3/",
       "BPG": "https://fliphtml5.com/zwnvd/vdjx/PKJR_BPG_Tahun_3/",
       "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-KSSR-SEMAKAN-2017-BAHASA-MELAYU-TAHUN-3.pdf"
+    },
+    "4": {
+      "BAM": "https://fliphtml5.com/zwnvd/yvxg/PKJR_BAM_Tahun_4/",
+      "BPG": "https://fliphtml5.com/zwnvd/ilrg/PKJR_BPG_Tahun_4/",
+      "DSKP": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-BM-TAHUN-4-SK_LATEST.pdf"
     }
   },
   "records": [
@@ -575,6 +580,288 @@
       "pak": "Kerja berpasangan dan semakan bukti",
       "rem": "Sediakan dua pilihan bagi setiap kad dengan gambar jelas.",
       "enr": "Jelaskan mengapa pilihan alat penahan perlu mengambil kira saiz kanak-kanak.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 1,
+      "page": "1",
+      "title": "Ketidakbolehlihatan: Apabila Pemandu Tidak Nampak",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Pengangkutan darat",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 Menilai sesuatu perkara dan memberi alasan lisan dengan bahasa santun. Fokus PKJR: HP 1.1.4, risiko apabila pengguna jalan terlindung daripada pandangan.",
+      "objective": "menilai tiga situasi dan menerangkan dua sebab pengguna jalan mungkin tidak kelihatan kepada pemandu",
+      "act_titles": [
+        "Kenal pandangan terlindung",
+        "Banding kedudukan watak",
+        "Hujah keselamatan individu"
+      ],
+      "acts": [
+        [
+          "Letakkan figura kecil di belakang model lori.",
+          "Murid lihat bagaimana figura hilang daripada pandangan."
+        ],
+        [
+          "Guru tunjuk kedudukan terlindung di belakang dan sisi kenderaan besar.",
+          "Murid jelaskan perbezaan antara melihat kenderaan dan dilihat pemandunya."
+        ],
+        [
+          "Pasangan gunakan model untuk menilai tiga kedudukan pejalan kaki.",
+          "Murid beri alasan untuk menjauh dan memilih laluan yang sesuai."
+        ],
+        [
+          "Murid nilai tiga kad situasi baharu dan beri dua sebab secara lisan.",
+          "Guru semak penjelasan tentang halangan pandangan, bukan tekaan tentang pemandu."
+        ],
+        [
+          "Murid pilih nasihat yang boleh diberi kepada rakan dengan sopan.",
+          "Guru tekankan tidak bergerak rapat dengan kenderaan yang sedang atau mungkin bergerak."
+        ]
+      ],
+      "materials": "Model lori, figura dan kad situasi",
+      "refs": "BAM PKJR T4, Aktiviti 1, m/s 1; BPG PKJR T4",
+      "assess": "Semakan individu dan rekod PBD",
+      "emk": "Keselamatan dan tanggungjawab",
+      "pak": "Think-Pair-Share; menilai risiko",
+      "rem": "Gunakan figura dan garis pandang sebelum murid menerangkan.",
+      "enr": "Bandingkan risiko terlindung oleh lori dengan risiko terlindung di selekoh.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 8,
+      "page": "10–11",
+      "title": "Patuhi Lampu Isyarat di Persimpangan",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Persekitaran jalan raya",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa dan ayat yang bermakna.",
+      "sp": "3.2.1 Membina ayat dan perenggan bertulis daripada bahan multimedia. Fokus PKJR: membezakan fungsi isyarat kenderaan dan tindak balas yang selamat.",
+      "objective": "menulis satu perenggan empat ayat yang menerangkan tiga tindakan mengikut isyarat kenderaan dan satu sebab",
+      "act_titles": [
+        "Perhatikan simulasi",
+        "Susun tindakan dan sebab",
+        "Tulis perenggan penerangan"
+      ],
+      "acts": [
+        [
+          "Paparkan animasi ringkas tiga warna pada lampu isyarat kenderaan.",
+          "Murid beritahu lampu mana untuk kenderaan."
+        ],
+        [
+          "Guru bincang tindakan pada merah, kuning dan hijau, dengan mengambil kira trafik.",
+          "Murid bezakan bersedia berhenti ketika kuning daripada memecut."
+        ],
+        [
+          "Pasangan pilih tindakan bagi setiap babak dalam animasi dan susun fakta.",
+          "Murid pilih sebab bagi satu tindakan dan semak dengan rakan."
+        ],
+        [
+          "Murid tulis perenggan empat ayat daripada babak multimedia.",
+          "Guru semak tiga tindakan, satu sebab dan kesinambungan ayat."
+        ],
+        [
+          "Murid kongsi satu ayat yang sudah dibaiki.",
+          "Guru tegaskan isyarat kenderaan tidak digunakan untuk menentukan bila pejalan kaki boleh melintas."
+        ]
+      ],
+      "materials": "Animasi tiga slaid ciptaan guru dan kad warna",
+      "refs": "BAM PKJR T4, Aktiviti 8, m/s 10–11; BPG PKJR T4",
+      "assess": "Semakan individu dan rekod PBD",
+      "emk": "Keselamatan dan tanggungjawab",
+      "pak": "Susun maklumat berpasangan",
+      "rem": "Berikan rangka ayat mengikut urutan warna.",
+      "enr": "Tambah satu ayat yang membandingkan dua jenis lampu.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 11,
+      "page": "14–15",
+      "title": "Akibat Mengabaikan Peraturan Jalan Raya",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Peraturan dan undang-undang",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 Membaca petikan dengan sebutan dan intonasi sesuai serta memahami isinya. Fokus PKJR: menjelaskan hubungan antara pelanggaran peraturan dan akibat.",
+      "objective": "membaca petikan pendek dan mengenal pasti tiga tindakan serta dua akibat yang disokong oleh petikan",
+      "act_titles": [
+        "Peta sebab dan akibat",
+        "Baca dan kesan bukti",
+        "Bukti pemahaman individu"
+      ],
+      "acts": [
+        [
+          "Pamer dua ilustrasi penumpang dan pejalan kaki.",
+          "Murid ramalkan tindakan yang patut dielakkan."
+        ],
+        [
+          "Guru modelkan bacaan petikan asal guru dengan jeda pada kata hubung.",
+          "Murid mencari ayat yang menerangkan punca dan akibat."
+        ],
+        [
+          "Pasangan melengkapkan peta sebab-akibat menggunakan tiga tindakan dalam petikan.",
+          "Murid menunjukkan bukti sebelum menulis akibat."
+        ],
+        [
+          "Murid baca petikan terpilih dan nyatakan tiga tindakan serta dua akibat.",
+          "Guru semak sebutan, intonasi dan ketepatan bukti."
+        ],
+        [
+          "Murid pilih satu tindakan alternatif yang lebih selamat.",
+          "Guru bezakan risiko yang mungkin berlaku daripada akibat yang pasti."
+        ]
+      ],
+      "materials": "Petikan rekaan dan peta sebab-akibat",
+      "refs": "BAM PKJR T4, Aktiviti 11, m/s 14–15; BPG PKJR T4",
+      "assess": "Semakan individu dan rekod PBD",
+      "emk": "Keselamatan dan tanggungjawab",
+      "pak": "Peta alir; mencari bukti",
+      "rem": "Beri pilihan akibat dan tandakan penanda sebab.",
+      "enr": "Terangkan bagaimana dua tindakan berbeza boleh menyebabkan risiko yang sama.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 14,
+      "page": "18",
+      "title": "Lima Langkah Melintas dengan Selamat",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Pejalan kaki",
+      "skill": "Menulis",
+      "sk": "3.2 Menulis perkataan, frasa dan ayat yang bermakna.",
+      "sp": "3.2.1 Membina ayat dan perenggan bertulis daripada bahan multimedia. Fokus PKJR: HP 4.4.4, memahami langkah melintas ketika keadaan selamat.",
+      "objective": "menulis perenggan lima ayat daripada papan cerita multimedia dengan lima langkah melintas mengikut urutan",
+      "act_titles": [
+        "Tinjau papan cerita",
+        "Uji urutan di atas pelan",
+        "Tulis panduan melintas"
+      ],
+      "acts": [
+        [
+          "Tunjukkan papan cerita lintasan sekolah dalam slaid.",
+          "Murid kenal pasti tempat menunggu yang sesuai."
+        ],
+        [
+          "Guru tunjuk urutan berhenti, lihat, dengar, fikir dan melintas dengan waspada.",
+          "Murid jelaskan mengapa mereka perlu menunggu jika kenderaan masih bergerak."
+        ],
+        [
+          "Pasangan susun gambar dan semak bukti dalam papan cerita.",
+          "Murid cuba menerangkan urutan di atas pelan bilik darjah."
+        ],
+        [
+          "Murid tulis lima ayat berpaut berdasarkan slaid dan gunakan penanda urutan.",
+          "Guru semak kelima-lima langkah dan syarat trafik selamat."
+        ],
+        [
+          "Murid jawab apakah yang dibuat jika pandangan terlindung.",
+          "Guru tekankan memilih lintasan sesuai dan meminta bimbingan orang dewasa."
+        ]
+      ],
+      "materials": "Papan cerita lima slaid dan pelan lintasan kelas",
+      "refs": "BAM PKJR T4, Aktiviti 14, m/s 18; BPG PKJR T4",
+      "assess": "Semakan individu dan rekod PBD",
+      "emk": "Keselamatan dan tanggungjawab",
+      "pak": "Peta alir; menyusun langkah",
+      "rem": "Beri kad bernombor dan satu contoh penanda urutan.",
+      "enr": "Cadangkan tindakan jika lintasan biasa tidak boleh digunakan.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 16,
+      "page": "20",
+      "title": "Berbasikal Secara Selamat",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Berbasikal",
+      "skill": "Membaca",
+      "sk": "2.1 Asas membaca dan memahami.",
+      "sp": "2.1.1 Membaca petikan dengan sebutan dan intonasi sesuai serta memahami isinya. Fokus PKJR: mengenal amalan yang mengurangkan risiko berbasikal.",
+      "objective": "membaca satu petikan dan menjelaskan tiga amalan selamat serta satu sebab yang dirujuk daripada petikan",
+      "act_titles": [
+        "Baca persekitaran laluan",
+        "Kesan tindakan dan sebab",
+        "Bacaan serta huraian individu"
+      ],
+      "acts": [
+        [
+          "Pamer laluan basikal rekaan yang mempunyai bonggol dan simpang.",
+          "Murid menandakan tempat yang memerlukan perhatian."
+        ],
+        [
+          "Guru modelkan sebutan petikan tentang memperlahankan basikal, mematuhi isyarat dan memakai topi keledar.",
+          "Murid menanda kata penting."
+        ],
+        [
+          "Pasangan baca perenggan bergilir dan pilih satu amalan untuk setiap petunjuk pada pelan.",
+          "Murid semak pilihan dengan bukti teks."
+        ],
+        [
+          "Murid baca bahagian yang ditetapkan dan terangkan tiga amalan berserta satu sebab.",
+          "Guru semak isi, sebutan dan intonasi."
+        ],
+        [
+          "Murid beri contoh situasi yang memerlukan berhenti dan menilai semula laluan.",
+          "Guru rumus amalan keselamatan tanpa amali di jalan."
+        ]
+      ],
+      "materials": "Petikan rekaan, pelan laluan dan kad tindakan",
+      "refs": "BAM PKJR T4, Aktiviti 16, m/s 20; BPG PKJR T4",
+      "assess": "Semakan individu dan rekod PBD",
+      "emk": "Keselamatan dan tanggungjawab",
+      "pak": "Bacaan bergilir; menganalisis situasi",
+      "rem": "Pecahkan petikan kepada tiga bahagian pendek.",
+      "enr": "Bandingkan amalan berlainan bagi bonggol dan simpang.",
+      "reviewed_source": true
+    },
+    {
+      "year": 4,
+      "n": 18,
+      "page": "22",
+      "title": "Etika Menaiki Bas Sekolah",
+      "theme": "Pendidikan Keselamatan Jalan Raya",
+      "unit": "Penumpang kenderaan",
+      "skill": "Mendengar dan Bertutur",
+      "sk": "1.2 Bertutur untuk menyampaikan maklumat dan idea bagi pelbagai tujuan.",
+      "sp": "1.2.1 Menilai sesuatu perkara dan memberi alasan lisan dengan bahasa santun. Fokus PKJR: menilai peranan penumpang sebelum dan semasa perjalanan.",
+      "objective": "menilai empat amalan penumpang dalam dua situasi dan memberikan dua alasan secara bertatasusila",
+      "act_titles": [
+        "Bezakan waktu tindakan",
+        "Mesyuarat kecil penumpang",
+        "Cadangan lisan individu"
+      ],
+      "acts": [
+        [
+          "Pamer dua ilustrasi: murid beratur dan murid berada di dalam bas.",
+          "Murid sebut perbezaan keadaan."
+        ],
+        [
+          "Guru bandingkan menunggu bas berhenti dengan berpusu-pusu ketika bas tiba.",
+          "Murid jelaskan amalan duduk dan tidak mengganggu pemandu."
+        ],
+        [
+          "Pasangan bermain peranan ketua barisan serta penumpang dalam situasi rekaan.",
+          "Murid membetulkan amalan dengan bahasa yang santun."
+        ],
+        [
+          "Murid nilai empat amalan dan nyatakan alasan bagi dua pilihan.",
+          "Guru semak tindakan sebelum menaiki dan semasa perjalanan."
+        ],
+        [
+          "Murid rangka pesanan sopan kepada rakan yang menghalang pintu bas.",
+          "Guru rumus tanggungjawab terhadap penumpang lain."
+        ]
+      ],
+      "materials": "Kad situasi dan pelan tempat duduk bas",
+      "refs": "BAM PKJR T4, Aktiviti 18, m/s 22; BPG PKJR T4",
+      "assess": "Semakan individu dan rekod PBD",
+      "emk": "Keselamatan dan tanggungjawab",
+      "pak": "Lakonan; menilai pilihan",
+      "rem": "Berikan pilihan frasa Saya cadangkan ___ kerana ___.",
+      "enr": "Bandingkan kesan tindakan bagi penumpang dan pemandu.",
       "reviewed_source": true
     }
   ]
