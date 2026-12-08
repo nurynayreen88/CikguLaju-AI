@@ -581,6 +581,8 @@ def _reviewed_ppki_smoke():
     # Let the existing converter preflights finish before joining their queue.
     sleep(65)
     for code, year, unit, lesson, marker in (
+        ('BAHASA_MELAYU_PPKI', 2, '17', '086', 'PPKI_BM_Y2_SP324'),
+        ('BAHASA_INGGERIS_PPKI', 2, '3', '010', 'PPKI_EN_Y2_SP322'),
         ('PENDIDIKAN_MORAL_PPKI', 4, '1', '001', 'PPKI_MORAL_Y4'),
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 5, '1', '001', 'PPKI_PSSAS_Y5'),
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 6, '1', '001', 'PPKI_PSSAS_Y6'),

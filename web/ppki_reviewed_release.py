@@ -251,7 +251,9 @@ _RANGES_MUSIC6 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8), '3': (9, 10, 11, 12), '4
 _CAT_MUSIC6 = '055bb8c88aba3d2b2beda0ea3dbc379aa811e707500fef47ec271ffb24d4fe36'
 _LOCK_MUSIC6 = {'cipher': 'c28a548eb82594515331bd66d6abb7e316811c5695b66888ddf2a8a2dae8843a', 'plain': 'bb2ecfa0dc1c1e7c036be6fe074a5d786f09e58a775db89ec76e537a12ef7e59', 'size': 73904, 'files': 19}
 
-_RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
+_RELEASES = { '2en010': ('CIKGULAJU_PPKI_EN2_SP322_REVIEWED', 'CIKGULAJU_PPKI_EN2_SP322_REVIEWED_KEY', {'3': (10,)}, {'size': 38128, 'cipher': 'b0bedbb58f9d2c3aa18d1feb201bfdc3a3fef08b26c3a1a17dad232c89ddcc00', 'plain': 'a6ca91341b98ba07c85e6b1cb11c1c55c639ce286326529acfa9caa06c332b3f', 'files': 1}),
+     '2bmx086': ('CIKGULAJU_PPKI_BM2_SP324_REVIEWED', 'CIKGULAJU_PPKI_BM2_SP324_REVIEWED_KEY', {'17': (86,)}, {'size': 38032, 'cipher': '07bca81e604899342e03847aa778c666fc076084583594f2e755ffbc050fcc3b', 'plain': 'e33abd653bd73a43f9f1ea570ea9dab81907be86b59405e7e717affc1a780156', 'files': 1}),
+    2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
              "2bm": (FLAG_BM, KEY_BM, _RANGES_BM, _LOCK_BM),
@@ -413,6 +415,18 @@ def _assets(year):
     base = b64decode(a["base"], validate=True)
     return base, a["docs"], a.get("bbm", {})
 
+_SP_REVISION = {('2bmx', '086'): '2bmx086', ('2en', '010'): '2en010'}
+
+def _revision_id(release_id, lesson, unit):
+    candidate = _SP_REVISION.get((release_id, lesson))
+    if candidate:
+        flag, key, ranges, _ = _RELEASES[candidate]
+        if (release_setting(flag) == "1" and re.fullmatch(r"[0-9a-f]{64}", release_setting(key, ""))
+                and int(lesson) in ranges.get(unit, ())):
+            return candidate
+    return release_id
+
+
 def _word(selection):
     if not eligible(selection) or not valid_teacher_fields(selection.get("teacher")):
         raise ValueError("Unreviewed selection or invalid teacher fields")
@@ -423,7 +437,7 @@ def _word(selection):
     when = date.fromisoformat(meta["date"]) if meta["date"] else None
     values = {"CLASS": meta["class"], "DATE": when.strftime("%d/%m/%Y") if when else "",
               "DAY": days[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
-    base, docs, _ = _assets(release_id)
+    base, docs, _ = _assets(_revision_id(release_id, selection["lesson"], selection["unit"]))
     xml = docs[selection["lesson"]]
     for tag in values:
         if xml.count(f"__CL_{tag}__") != 1:

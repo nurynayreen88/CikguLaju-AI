@@ -651,5 +651,57 @@
         ]
       }
     }
+  ],
+  "bahasa_melayu_ppki": [
+    {
+      "year": 2,
+      "label": "Bahasa Melayu (PPKI)",
+      "count": 98,
+      "units": 6,
+      "flag": "CIKGULAJU_PPKI_BM2_SP324_REVIEWED",
+      "stem": "rpt_ppki_bahasa_melayu_ppki_t2_sp_revision",
+      "pins": {
+        "docx": [
+          83024,
+          "9995db0fad771408bee1c0071ded285b27c71c2c090b287f0dc60ff8a397de7c",
+          "dbee76aca2cde991122c603562254564af15e6bc4d27c9f6ac295d822fb9b192"
+        ],
+        "pdf": [
+          468480,
+          "04c0aa4786486357b43ba3720ba0294f2a7c432940136b5af8ee32afdb2b8a75",
+          "4b6ba40c7a381a83d3a40a6dff3c1d4fff3c37ac2e3211efa78cefbce4aaef28"
+        ]
+      },
+      "required_flags": [
+        "CIKGULAJU_RPT_PPKI_BM_Y2_98",
+        "CIKGULAJU_PPKI_REVIEWED_BM_Y2_TEMAS_3_6"
+      ]
+    }
+  ],
+  "bahasa_inggeris_ppki": [
+    {
+      "year": 2,
+      "label": "English (PPKI)",
+      "count": 57,
+      "units": 12,
+      "flag": "CIKGULAJU_PPKI_EN2_SP322_REVIEWED",
+      "stem": "rpt_ppki_bahasa_inggeris_ppki_t2_sp_revision",
+      "pins": {
+        "docx": [
+          81648,
+          "0dd7323647f405e25bd3ffe7ea6178e58523297c8789d6fae7002b20bb88209a",
+          "f2d90a6760bf7cb6f79c9af0ac303a36a6836ae65f8db2acfa8286730b27c765"
+        ],
+        "pdf": [
+          353360,
+          "319836182561828c9fa73baa09388621572407949139ef40c1c7887a93b1b9cf",
+          "7aedf6188654469ab9011614d64c3ebc74acc8acfd58044594e9414c864c7ed5"
+        ]
+      },
+      "required_flags": [
+        "CIKGULAJU_RPT_PPKI_EN_Y2_57",
+        "CIKGULAJU_PPKI_REVIEWED_ENGLISH_Y2"
+      ]
+    }
   ]
 }
