@@ -113,6 +113,11 @@ def personalized_word(original,pdf_bytes,lock,key,account,config):
         revised=word_cover(original,pdf_bytes,lock,key,identity)
         if revised is not None:
             return revised
+    else:
+        from web.rpt_sk_approved_cover_20261208 import replace_word
+        revised=replace_word(original,pdf_bytes,lock,key,identity)
+        if revised is not None:
+            return revised
     if not identity:return original
     doc=Document(BytesIO(original))
     anchors=doc.paragraphs[0]._p.xpath(".//wp:anchor")

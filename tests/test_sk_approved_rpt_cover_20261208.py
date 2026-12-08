@@ -1,0 +1,94 @@
+from hashlib import sha256
+from io import BytesIO
+import os
+from unicodedata import normalize
+from unittest import TestCase
+from unittest.mock import patch
+from zipfile import ZipFile
+import fitz
+from docx import Document
+from flask import Flask
+from PIL import Image
+from web import rpt_2027_all_http as http
+from web import rpt_sk_approved_cover_20261208 as approved
+
+ENV={"CIKGULAJU_RPT_NATIVE_WORD_BATCH":"1","CIKGULAJU_RPT_NATIVE_RTL_WORD":"1",
+     "CIKGULAJU_ENGLISH_2027_INTEGRATED_RPH_ENABLED":"1",approved.FLAG:"1"}
+
+
+class Run(TestCase):
+    def setUp(self):
+        app=Flask(__name__);app.testing=True
+        app.register_blueprint(http.create_all_rpt_blueprint())
+        self.c=app.test_client()
+        b=BytesIO();Image.new("RGB",(100,120),(22,78,98)).save(b,format="PNG")
+        self.identity={"teacher":"Nurul Ain Maisarah binti Muhammad Syafiq Ahmad",
+                       "school":"Sekolah Kebangsaan Taman Seri Permai Indah","logo":b.getvalue()}
+        self.account={}
+        for p in (patch.dict(os.environ,ENV),patch.object(http,"_account",side_effect=lambda:(self.account,None)),
+                  patch("web.rpt_school_cover.school_identity",return_value=self.identity),
+                  patch("web_v1_telegram_auth_routes._config",return_value={"account_backend":"supabase"})):
+            p.start();self.addCleanup(p.stop)
+
+    def test_data_and_pdf_for_all_verified_variants(self):
+        for key,(_,label,pins) in approved.ENTRIES.items():
+            subject,year=key.split(":")
+            url=f"/api/rpt/2027/all/{subject}/{year}.pdf"
+            for compact in ("0","1"):
+                with self.subTest(key=key,compact=compact),patch.dict(os.environ,{"CIKGULAJU_RPT_COMPACT_PDF_BATCH":compact}):
+                    self.account={}
+                    with patch.dict(os.environ,{approved.FLAG:"0"}):
+                        old=self.c.get(url)
+                    self.assertEqual(old.status_code,200)
+                    self.assertEqual(sha256(old.data).hexdigest(),pins[int(compact)])
+                    if compact=="1":
+                        self.account={"telegram_user_id":42,"rakan_pembangun":True}
+                    fresh=self.c.get(url)
+                    self.assertEqual(fresh.status_code,200)
+                    self.assertEqual(fresh.headers.get("X-RPT-Personalization-Mode"),"server-unified-v1")
+                    self.assertEqual(fresh.headers["X-RPT-Source-SHA256"],sha256(fresh.data).hexdigest())
+                    self.assertEqual(fresh.headers["Content-Disposition"],old.headers["Content-Disposition"])
+                    with fitz.open(stream=old.data,filetype="pdf") as a,fitz.open(stream=fresh.data,filetype="pdf") as b:
+                        notes=approved._notes(a,key)
+                        front=" ".join(normalize("NFKC",b[0].get_text()).split())
+                        self.assertIn(f"{label.upper()} TAHUN {year}",front)
+                        self.assertEqual(self.identity["school"] in front,compact=="1")
+                        self.assertEqual(self.identity["teacher"] in front,compact=="1")
+                        self.assertEqual(len(b),len(a)+bool(notes))
+                        if a.get_toc():
+                            self.assertEqual(b.get_toc(),[[1,"Peruntukan PdP",len(b)]])
+                        for i in range(1,len(a)):
+                            p,q=a[i],b[i]
+                            self.assertEqual(p.get_text(),q.get_text())
+                            self.assertEqual(p.get_pixmap().digest,q.get_pixmap().digest)
+                            no_id=lambda t:[{k:v for k,v in d.items() if k not in ("id","xref")} for d in t.get_links()]
+                            self.assertEqual(no_id(p),no_id(q))
+                        if notes:
+                            text=" ".join(normalize("NFKC",b[-1].get_text()).split())
+                            for n in notes:self.assertIn(" ".join(normalize("NFKC",n).split()),text)
+
+    def test_word_native_body_and_notes(self):
+        chosen=os.environ.get("SK_TEST_SUBJECT","")
+        for key,(_,label,pins) in approved.ENTRIES.items():
+            subject,year=key.split(":")
+            if chosen and subject!=chosen:
+                continue
+            url=f"/api/rpt/2027/all/{subject}/{year}.docx"
+            with self.subTest(key=key):
+                self.account={}
+                self.assertEqual(self.c.get(url).status_code,403)
+                self.account={"telegram_user_id":42,"rakan_pembangun":True}
+                with patch.dict(os.environ,{approved.FLAG:"0"}):
+                    old=self.c.get(url)
+                fresh=self.c.get(url)
+                self.assertEqual(old.status_code,200)
+                self.assertEqual(fresh.status_code,200)
+                a=Document(BytesIO(old.data));b=Document(BytesIO(fresh.data))
+                ax=list(a._element.body);bx=list(b._element.body)
+                self.assertEqual([n.xml for n in ax[:-1]],[n.xml for n in bx[:len(ax)-1]])
+                self.assertEqual([x._tbl.xml for x in a.tables],[x._tbl.xml for x in b.tables])
+                with ZipFile(BytesIO(old.data)) as original,ZipFile(BytesIO(fresh.data)) as updated:
+                    pics=[p for p in original.namelist() if p.startswith("word/media/")]
+                    self.assertEqual(len(pics),1)
+                    self.assertNotEqual(original.read(pics[0]),updated.read(pics[0]))
+                self.assertEqual(any(p.text=="Catatan dan rujukan asal" for p in b.paragraphs), subject in ("english","sains"))

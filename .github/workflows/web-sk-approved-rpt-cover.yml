@@ -1,0 +1,39 @@
+name: Web KSSR SK approved RPT cover QA
+on:
+  pull_request:
+    paths:
+      - 'web/rpt_sk_approved_cover_20261208.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'web/rpt_native_word_cover.py'
+      - 'tests/test_sk_approved_rpt_cover_20261208.py'
+      - 'rpt_2027/sk_covers/**'
+      - '.github/workflows/web-sk-approved-rpt-cover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  variants:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Flask requests python-docx reportlab PyMuPDF Pillow pypdf
+      - run: python -m unittest tests.test_sk_approved_rpt_cover_20261208.Run.test_data_and_pdf_for_all_verified_variants -v
+  editable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      matrix:
+        subject: [matematik, sains, english, pendidikan_islam, bahasa_arab]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Flask requests python-docx reportlab PyMuPDF Pillow pypdf
+      - run: python -m unittest tests.test_sk_approved_rpt_cover_20261208.Run.test_word_native_body_and_notes -v
+        env:
+          SK_TEST_SUBJECT: ${{ matrix.subject }}
