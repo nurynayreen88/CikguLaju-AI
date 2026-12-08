@@ -1,0 +1,305 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Keperluan asas manusia",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Keperluan atau kehendak?",
+        "textbook_ref": "Buku Teks hlm. 3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Apa gunanya?",
+        "textbook_ref": "Buku Teks hlm. 5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Apa berlaku jika tiada?",
+        "textbook_ref": "Buku Teks hlm. 7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Ambil secukupnya",
+        "textbook_ref": "Buku Teks hlm. 9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Kehidupan haiwan",
+    "lessons": [
+      {
+        "value": "005",
+        "label": "PdP 5 · Apakah yang haiwan perlukan?",
+        "textbook_ref": "Buku Teks hlm. 15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Bertelur atau melahirkan?",
+        "textbook_ref": "Buku Teks hlm. 17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Susun kitaran hidup ayam",
+        "textbook_ref": "Buku Teks hlm. 19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Haiwan dan kehidupan kita",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Tumbesaran tumbuhan",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Apakah yang pokok perlukan?",
+        "textbook_ref": "Buku Teks hlm. 29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Jurnal anak benih",
+        "textbook_ref": "Buku Teks hlm. 31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Pokok berguna kepada kita",
+        "textbook_ref": "Buku Teks hlm. 33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Tugas penjaga pokok",
+        "textbook_ref": "Buku Teks hlm. 33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Tenaga elektrik",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Dari mana alat menerima tenaga?",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Apa yang berubah apabila dihidupkan?",
+        "textbook_ref": "Buku Teks hlm. 41",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Jika lampu dan kipas terhenti",
+        "textbook_ref": "Buku Teks hlm. 43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Pilih tindakan jimat",
+        "textbook_ref": "Buku Teks hlm. 45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Uji litar bateri tertutup",
+        "textbook_ref": "Buku Teks hlm. 48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Petroleum",
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Kenal contoh dalam hidup harian",
+        "textbook_ref": "Buku Teks hlm. 52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Produk dan peranan",
+        "textbook_ref": "Buku Teks hlm. 55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Mengapa petroleum penting?",
+        "textbook_ref": "Buku Teks hlm. 58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Guna semula dan kurangkan pembaziran",
+        "textbook_ref": "Buku Teks hlm. 60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Masyarakat Malaysia",
+    "lessons": [
+      {
+        "value": "022",
+        "label": "PdP 22 · Kenal tanda identiti negara",
+        "textbook_ref": "Buku Teks hlm. 65",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Kenal amalan tanpa melabel rakan",
+        "textbook_ref": "Buku Teks hlm. 70",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Cerita di sebalik amalan",
+        "textbook_ref": "Buku Teks hlm. 72",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Tugas kumpulan untuk semua",
+        "textbook_ref": "Buku Teks hlm. 74",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Kemahiran berurusan di kaunter",
+    "lessons": [
+      {
+        "value": "026",
+        "label": "PdP 26 · Kaunter yang sesuai",
+        "textbook_ref": "Buku Teks hlm. 81",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Tanya dengan jelas",
+        "textbook_ref": "Buku Teks hlm. 83",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Giliran dan suara yang sesuai",
+        "textbook_ref": "Buku Teks hlm. 88",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Urus satu permintaan lengkap",
+        "textbook_ref": "Buku Teks hlm. 88",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

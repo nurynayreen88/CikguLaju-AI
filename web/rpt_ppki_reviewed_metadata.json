@@ -269,6 +269,38 @@
         ]
       },
       "bbm_lessons": []
+    },
+    {
+      "year": 4,
+      "count": 28,
+      "units": 14,
+      "flag": "CIKGULAJU_PPKI_MORAL4_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_moral_ppki_t4",
+      "label": "Pendidikan Moral (PPKI)",
+      "pins": {
+        "docx": [
+          40560,
+          "1a15e55e9389ca1b20019c6c1d2686d83df787f3877b6e83719ead7c75ef0c50",
+          "9f49e6159d95a28c36e6526812b9e835ceb12ad5e757071302578f395a253411"
+        ],
+        "pdf": [
+          168080,
+          "f5649b25f1e971b7e88bd9f5a9a19a27df38b8ea58686382eb7fd61349828093",
+          "93a5a256415dec76b93893fe20ef288a55406acc825f6e1fabf7a290933f6aba"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          39472,
+          "2ffdc1fea3a15467fd6260c7cfe6ae25f2cd3c0b14e2107bbb22c1010def8c47",
+          "710c14f22554fcb69e44a7462c05d9b4f49ee01950884299ac51a2fb90145100"
+        ],
+        "pdf": [
+          92208,
+          "a2a89092d75ad68dff499365f0d7fe9f0004cae6e919b8e6cbbdd2443e9bde19",
+          "be28b295cdfbff74bb23886a65a08b68b858a7256d1015512994316f39a591e8"
+        ]
+      }
     }
   ],
   "matematik_ppki": [
@@ -486,6 +518,72 @@
           74416,
           "ebfd02b2d4d4eecd3a07b7699f5b0985a551dcb55893f4be651412e7c57c348d",
           "df23b5b28726508890cdad733dbbc0d0a001540d137196815702ca5c37f400fb"
+        ]
+      }
+    }
+  ],
+  "pendidikan_sains_sosial_alam_sekitar_ppki": [
+    {
+      "year": 5,
+      "count": 29,
+      "units": 7,
+      "flag": "CIKGULAJU_PPKI_PSSAS5_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_sains_sosial_alam_sekitar_ppki_t5",
+      "label": "Pendidikan Sains, Sosial dan Alam Sekitar (PPKI)",
+      "pins": {
+        "docx": [
+          40064,
+          "a3f1a6bd928a363a659795bb8e190d2688bf2170abdc2530466629239c5e8b05",
+          "e7b1134ff57596c91933ba9520c2a2388bdc88f5fa72bd9ccbd05354f35ea3ed"
+        ],
+        "pdf": [
+          159088,
+          "1923f52e4f1e497186a6f2b0dbbe009b44e927110028f471ed424242746b8735",
+          "92c8d76ad5f1f3d547e166a913de15bdd99e891ee44955deb3f1ebc726849a0d"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          41200,
+          "f345debb5d77aae91bd3b0014754277242cae18e474279865363a13ee9de1637",
+          "114e66515e21b5743082aff0242fee0b1ece7cfcbc2b571a43c3d0be1033b5ac"
+        ],
+        "pdf": [
+          141872,
+          "1228d7b265d036fa562f3ab0a6fbc8c2f8f30d13e72abaa88b30b538d2b38449",
+          "6094ad38b628c0e0d96e80a538c3e48f9660d313419ca40dd20296503862c257"
+        ]
+      }
+    },
+    {
+      "year": 6,
+      "count": 25,
+      "units": 7,
+      "flag": "CIKGULAJU_PPKI_PSSAS6_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_sains_sosial_alam_sekitar_ppki_t6",
+      "label": "Pendidikan Sains, Sosial dan Alam Sekitar (PPKI)",
+      "pins": {
+        "docx": [
+          39952,
+          "52fe2466945dd38b9959510581196278d5cea4ece9693c638118e018dd8a4c50",
+          "4cefaa9d7b01c4cf2a15c8b227beba1419feefcf29242f9ac1396377272abbb4"
+        ],
+        "pdf": [
+          147232,
+          "1e5a36b7b0eadb2408a8bba50652d819afe20a0f19b18ddb16b9fbed234c0e5b",
+          "2ae61fe84a9f53cd144f62d8a885025ddf3b9e64674a0b926b85d3a1f5679115"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          41136,
+          "8e65648e2504cedbf31eacea93599bd975af6ab78291263b09091990219fb896",
+          "8f6db853b67f03ab15875a375f008d73d0e5aadb0adad495ea21568584871a44"
+        ],
+        "pdf": [
+          126656,
+          "8923591019d65f8e5d395ad5d705a5d346374f6e0b953058d39f51e726b72936",
+          "273bd4ba348718199cc87337ceb1e66fc591cef807d9246a219929186bf01f74"
         ]
       }
     }

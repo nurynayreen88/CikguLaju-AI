@@ -1,0 +1,338 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Agama atau Kepercayaan",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal kepercayaan tanpa melabel rakan",
+        "textbook_ref": "Buku Teks hlm. 1–2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Hormati ruang dan amalan rakan",
+        "textbook_ref": "Buku Teks hlm. 3–4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Membantu Jiran Amalan Terpuji",
+    "lessons": [
+      {
+        "value": "003",
+        "label": "PdP 3 · Bila bantuan jiran sesuai",
+        "textbook_ref": "Buku Teks hlm. 5–6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Tawarkan bantuan dengan izin",
+        "textbook_ref": "Buku Teks hlm. 7–10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Tanggungjawab Kewajipan Bersama",
+    "lessons": [
+      {
+        "value": "005",
+        "label": "PdP 5 · Peranan kita terhadap rakan",
+        "textbook_ref": "Buku Teks hlm. 11–12",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Penuhi giliran dan janji kumpulan",
+        "textbook_ref": "Buku Teks hlm. 13–16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Terima Kasih Keluargaku",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Ucap terima kasih mengikut situasi",
+        "textbook_ref": "Buku Teks hlm. 17–19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Sampaikan penghargaan yang khusus",
+        "textbook_ref": "Buku Teks hlm. 20–22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Beradab Sopan Amalan Terpuji",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Alih tutur kasar kepada tutur sopan",
+        "textbook_ref": "Buku Teks hlm. 23–24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Minta izin dan tetapkan nada",
+        "textbook_ref": "Buku Teks hlm. 25–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Hormatilah Orang Lain",
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Kenal warga sekolah dan pelawat",
+        "textbook_ref": "Buku Teks hlm. 29–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Sambut pelawat sekolah secara selamat",
+        "textbook_ref": "Buku Teks hlm. 31–34",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Sayangi Warga Sekolah",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Kenal tindakan yang menjaga rakan",
+        "textbook_ref": "Buku Teks hlm. 35–36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Tawarkan sokongan dengan persetujuan",
+        "textbook_ref": "Buku Teks hlm. 37–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Adil Sesama Warga Sekolah",
+    "lessons": [
+      {
+        "value": "015",
+        "label": "PdP 15 · Agihan adil dan keperluan berbeza",
+        "textbook_ref": "Buku Teks hlm. 41–43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Baiki giliran yang tidak adil",
+        "textbook_ref": "Buku Teks hlm. 44–46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Berani Berkomunikasi dengan Pelawat",
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Berani menyapa dalam keadaan selamat",
+        "textbook_ref": "Buku Teks hlm. 47–49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Bertanya dan dapatkan bantuan guru",
+        "textbook_ref": "Buku Teks hlm. 50–52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Jujur Terhadap Warga Sekolah",
+    "lessons": [
+      {
+        "value": "019",
+        "label": "PdP 19 · Bezakan apa yang diketahui dengan sangkaan",
+        "textbook_ref": "Buku Teks hlm. 53–54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Pulangkan barang dan terangkan kejadian",
+        "textbook_ref": "Buku Teks hlm. 55–58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Rajin Di Sekolah",
+    "lessons": [
+      {
+        "value": "021",
+        "label": "PdP 21 · Kenal usaha yang boleh diulang",
+        "textbook_ref": "Buku Teks hlm. 59–61",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Ulang latihan dan baiki satu langkah",
+        "textbook_ref": "Buku Teks hlm. 62–64",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Kerjasama Keluarga",
+    "lessons": [
+      {
+        "value": "023",
+        "label": "PdP 23 · Agihkan peranan dalam tugas rumah",
+        "textbook_ref": "Buku Teks hlm. 65–67",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Laksanakan tugasan berkumpulan",
+        "textbook_ref": "Buku Teks hlm. 68–70",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "13",
+    "label": "Unit 13: Kesederhanaan Di Rumah",
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Pilih keperluan yang mencukupi",
+        "textbook_ref": "Buku Teks hlm. 71–73",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Ambil ikut keperluan dan simpan baki",
+        "textbook_ref": "Buku Teks hlm. 73–76",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 14: Tolak Ansur Keluarga Sejahtera",
+    "lessons": [
+      {
+        "value": "027",
+        "label": "PdP 27 · Dengar dua kehendak dan cari giliran",
+        "textbook_ref": "Buku Teks hlm. 77–79",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Runding cara bertolak ansur",
+        "textbook_ref": "Buku Teks hlm. 79–82",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
