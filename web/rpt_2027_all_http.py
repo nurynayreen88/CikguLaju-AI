@@ -19,6 +19,7 @@ from flask import Blueprint, jsonify, send_file, request
 from primary_language_subjects import PRIMARY_LANGUAGE_SUBJECTS
 from web import native_telegram_ppki_client as ppki
 from web import rpt_ppki_bm_y2 as ppki_bm_rpt
+from web import rpt_ppki_en_y2 as ppki_en_rpt
 from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
 from web import kp2027_year1_rpt_revised_combined as kp_new
@@ -47,6 +48,8 @@ from rpt_2027.sjkc.bahasa_melayu import documents as bahasa_melayu_sjk
 from rpt_2027.sjkc.sains import documents as sains_sjkc
 from rpt_2027.sjkc.matematik import documents as matematik_sjkc
 from rpt_2027.sjkt.matematik import documents as matematik_sjkt
+
+PPKI_FIXED_RPT = {item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt)}
 
 ROOT = Path(__file__).resolve().parents[1] / "rpt_2027"
 YEARS = tuple(range(2,7))
@@ -604,10 +607,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
             })
         if ppki_years:
             data["subjects"].append({"code": ppki.RPT_CODE, "label": "Pengurusan Kehidupan", "years": ppki_years})
-        if ppki_bm_rpt.enabled():
-            data["subjects"].append(ppki_bm_rpt.catalog_entry(paid))
-            for key in ("total_rpt", "available_rpt", "total_display_choices"):
-                data[key] += 1
+        for source in PPKI_FIXED_RPT.values():
+            if source.enabled():
+                data["subjects"].append(source.catalog_entry(paid))
+                for key in ("total_rpt", "available_rpt", "total_display_choices"):
+                    data[key] += 1
         return jsonify(data)
 
     @bp.get("/api/rpt/2027/kp2027/tahun-1/gabungan/<subject>.<fmt>")
@@ -783,13 +787,13 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Personalization-Allowed"] = "1"
         return response
 
-    def download_ppki_bm_rpt(year, fmt, account):
-        if not ppki_bm_rpt.enabled(year):
+    def download_ppki_fixed_rpt(source, year, fmt, account):
+        if not source.enabled(year):
             return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
         if not _has_paid_access(account):
             return jsonify({"error": "RPT PPKI memerlukan akses berbayar aktif."}), 403
         try:
-            blob, digest, mime, name = ppki_bm_rpt.document(year, fmt)
+            blob, digest, mime, name = source.document(year, fmt)
         except Exception:
             return jsonify({"error": "RPT belum dapat disediakan. Sila cuba semula."}), 503
         response = send_file(BytesIO(blob), as_attachment=True, conditional=False,
@@ -805,8 +809,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject == ppki_bm_rpt.CODE:
-            return download_ppki_bm_rpt(year, "docx", account)
+        if subject in PPKI_FIXED_RPT:
+            return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "docx", account)
         unified=_unified_entry(subject,year,root)
         if unified is not None:
             return _unified_response(subject,year,"docx",account,root,unified)
@@ -886,8 +890,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject == ppki_bm_rpt.CODE:
-            return download_ppki_bm_rpt(year, "pdf", account)
+        if subject in PPKI_FIXED_RPT:
+            return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "pdf", account)
         if subject in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:
             if year not in ppki.YEARS:
                 return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
