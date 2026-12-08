@@ -937,6 +937,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 from web.rpt_dlp_flexible_time import pdf_without_fixed_minutes
                 content=pdf_without_fixed_minutes(content)
             paid=_has_paid_access(account)
+            if not math_dpk and (math_sk or approved_sains is not None):
+                from web.rpt_sk_approved_cover_20261208 import download_if_approved
+                response=download_if_approved(content,f"{subject}:{year}",digest,account,paid,path.name)
+                if response is not None:
+                    return response
             if subject in DLP_SUBJECTS:
                 from web.rpt_dlp_approved_cover_20261208 import pdf_cover
                 revised=pdf_cover(content,f"{subject}:{year}",digest,account,paid,flexible=flexible)
@@ -975,10 +980,15 @@ def create_all_rpt_blueprint(*,root=ROOT):
             compact=compact_pdf.read_language(subject,year,content,root=root)
             if compact is not None:
                 content,digest=compact
+            from web.rpt_sk_approved_cover_20261208 import download_if_approved
+            paid=_has_paid_access(account)
+            response=download_if_approved(content,f"{subject}:{year}",digest,account,paid,integrated.name)
+            if response is not None:
+                return response
             response = send_file(BytesIO(content), mimetype="application/pdf", as_attachment=True,
                                  download_name=integrated.name, conditional=False)
             response.headers["X-RPT-Source-SHA256"] = digest
-            response.headers["X-RPT-Personalization-Allowed"] = "1" if _has_paid_access(account) else "0"
+            response.headers["X-RPT-Personalization-Allowed"] = "1" if paid else "0"
             return response
         staged=_staged_file(subject,year,root=root)
         path=staged or _legacy_file(subject,year,root=root)
@@ -1019,6 +1029,12 @@ def create_all_rpt_blueprint(*,root=ROOT):
             compact=compact_pdf.read_rtl(subject,year,content,root=root)
         if compact is not None:
             content,digest=compact
+        if subject in ("pendidikan_islam","bahasa_arab"):
+            from web.rpt_sk_approved_cover_20261208 import download_if_approved
+            response=download_if_approved(content,f"{subject}:{year}",digest,account,paid_cover,
+                                          f"CIKGULAJU_RPT_{subject.upper()}_TAHUN_{year}_2027_DRAF.pdf")
+            if response is not None:
+                return response
         response=send_file(BytesIO(content),mimetype="application/pdf",as_attachment=True,
                            download_name=f"CIKGULAJU_RPT_{subject.upper()}_TAHUN_{year}_2027_DRAF.pdf",
                            conditional=False)
