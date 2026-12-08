@@ -13,13 +13,15 @@ assert.doesNotMatch(source,/id="view-upcoming"/,
  "The old bucket must not remain as a hidden orphan");
 
 const features=[
- ["worksheet","Lembaran Kerja"],
- ["bbm","BBM &amp; Aktiviti"],
- ["uasa","Latihan UASA"],
+ ["worksheet","Lembaran Kerja","lembaran-kerja"],
+ ["bbm","BBM &amp; Aktiviti","bbm-aktiviti"],
+ ["uasa","Latihan UASA","latihan-uasa"],
 ];
-const locations=features.map(([id,label])=>{
- const re=new RegExp('<button type="button" class="sidebar-tab sidebar-tab--planned" data-web-view="'+id+'" aria-controls="view-'+id+'">([^<]*|[\\s\\S]*?)<\\/button>');
- const match=nav.match(re);
+const locations=features.map(([id,label,path])=>{
+ const re=new RegExp('<a class="sidebar-tab sidebar-tab--planned" data-web-view="'+id+'" aria-controls="view-'+id+'" href="/menu/'+path+'"[^>]*>[\\s\\S]*?<\\/a>','g');
+ const matches=[...nav.matchAll(re)];
+ assert.equal(matches.length,1,"Expected one planned-feature link: "+id);
+ const match=matches[0];
  assert.ok(match,"Separate sidebar tab missing: "+id);
  assert.ok(match[0].includes(label), "Wrong label for "+id);
  assert.match(match[0],/<span class="sidebar-coming-status">Akan Datang<\/span>/,
@@ -91,7 +93,19 @@ for(const name of ["today","rph","special","rpt","account","payment","referral",
 assert.match(nav,/id="web-admin-tab"[^>]*hidden/);
 assert.match(nav,/id="web-referral-tab"[^>]*hidden/);
 assert.match(source,/id="show-materials"/,"Existing RPH options remain");
-assert.match(source,/function showWebView\(name\)/);
+assert.match(source,/function showWebView\(name,\{record=true\}=\{\}\)/);
+const gate=source.slice(source.indexOf("function canActivateWebView("),source.indexOf("function showWebView("));
+assert.ok(gate,"Navigation access guard must exist");
+const context={webViews:new Map([["guide",1],["admin",1],["referral",1]]),
+ webViewLinks:new Map([["guide",{hidden:false}],["admin",{hidden:true}],["referral",{hidden:true}]]),workspacePanel:{hidden:false}};
+const canActivate=vm.runInNewContext(gate+"\ncanActivateWebView",context);
+assert.equal(canActivate("guide"),true);
+assert.equal(canActivate("admin"),false);
+assert.equal(canActivate("referral"),false);
+context.workspacePanel.hidden=true;
+assert.equal(canActivate("guide"),false);
+assert.equal(canActivate("missing"),false);
+
 const scripts=[...source.matchAll(/<script>([\s\S]*?)<\/script>/g)];
 assert.equal(scripts.length,1,"Keep one native inline JS script");
 new vm.Script(scripts[0][1],"web JS must parse");
