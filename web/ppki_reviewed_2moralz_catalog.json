@@ -1,0 +1,68 @@
+[
+  {
+    "value": "11",
+    "label": "Unit 11: Mari Bersikap Rajin",
+    "lessons": [
+      {
+        "value": "031",
+        "label": "PdP 31 · Kenal sikap rajin di dalam kelas",
+        "textbook_ref": "Buku Teks hlm. 43–45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Mengapa kita perlu rajin?",
+        "textbook_ref": "Buku Teks hlm. 44–46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Amalkan rajin menyiapkan tugasan",
+        "textbook_ref": "Buku Teks hlm. 46–48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Bekerjasama dengan Guru",
+    "lessons": [
+      {
+        "value": "034",
+        "label": "PdP 34 · Kenal cara bekerjasama dengan guru",
+        "textbook_ref": "Buku Teks hlm. 49–51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Kebaikan bekerjasama dengan guru",
+        "textbook_ref": "Buku Teks hlm. 52–54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Tunjuk cara bekerjasama dengan guru",
+        "textbook_ref": "Buku Teks hlm. 49–54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
