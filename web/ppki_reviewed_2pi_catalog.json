@@ -1,0 +1,361 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1.1: Membaca Huruf Hijaiyyah Tunggal Berbaris Satu",
+    "unit_code": "1.1",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Huruf Hijaiyyah Tunggal",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Kenal huruf seterusnya hingga ya",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Bunyikan tanda baris satu",
+        "textbook_ref": "Buku Teks hlm. 4–9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Baca huruf dalam baris campuran",
+        "textbook_ref": "Buku Teks hlm. 10–14",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 1.2: Huruf Berbaris Satu di Atas",
+    "unit_code": "1.2",
+    "lessons": [
+      {
+        "value": "005",
+        "label": "PdP 5 · Kenal dan bunyikan pasangan huruf",
+        "textbook_ref": "Buku Teks hlm. 15–22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Baca kalimah berbaris atas",
+        "textbook_ref": "Buku Teks hlm. 23–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 2.1: Membaca Surah al-Nas",
+    "unit_code": "2.1",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Bacaan al-Nas ayat 1–3",
+        "textbook_ref": "Buku Teks hlm. 29–33",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Bacaan al-Nas ayat 4–6 dan keseluruhan",
+        "textbook_ref": "Buku Teks hlm. 29–36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 2.2: Menghafaz Surah al-Nas",
+    "unit_code": "2.2",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Hafazan al-Nas ayat 1–3",
+        "textbook_ref": "Buku Teks hlm. 37–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Hafazan al-Nas ayat 4–6 dan keseluruhan",
+        "textbook_ref": "Buku Teks hlm. 37–44",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 2.3: Membaca Surah al-Falaq",
+    "unit_code": "2.3",
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Bacaan al-Falaq ayat 1–3",
+        "textbook_ref": "Buku Teks hlm. 45–49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Bacaan al-Falaq ayat 4–5 dan keseluruhan",
+        "textbook_ref": "Buku Teks hlm. 45–52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 2.4: Menghafaz Surah al-Falaq",
+    "unit_code": "2.4",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Hafazan al-Falaq ayat 1–3",
+        "textbook_ref": "Buku Teks hlm. 53–56",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Hafazan al-Falaq ayat 4–5 dan keseluruhan",
+        "textbook_ref": "Buku Teks hlm. 53–60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 3.1: Memahami dan Mengamalkan Rukun Islam",
+    "unit_code": "3.1",
+    "lessons": [
+      {
+        "value": "015",
+        "label": "PdP 15 · Rukun Islam dan kepentingan beramal",
+        "textbook_ref": "Buku Teks hlm. 61–70",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Hukum dan akibat meninggalkan amalan",
+        "textbook_ref": "Buku Teks hlm. 61–70",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 3.2: Melafaz Dua Kalimah Syahadah dan Terjemahannya",
+    "unit_code": "3.2",
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Syahadah, rukun pertama",
+        "textbook_ref": "Buku Teks hlm. 71–80",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Latih lafaz syahadah dan fahami terjemahan",
+        "textbook_ref": "Buku Teks hlm. 71–80",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 4.1: Berwuduk dengan Sempurna",
+    "unit_code": "4.1",
+    "lessons": [
+      {
+        "value": "019",
+        "label": "PdP 19 · Kenal hukum, rukun, sunat dan pembatal wuduk",
+        "textbook_ref": "Buku Teks hlm. 81–88",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Tunjuk cara berwuduk",
+        "textbook_ref": "Buku Teks hlm. 81–90",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 4.2: Memahami Konsep Solat",
+    "unit_code": "4.2",
+    "lessons": [
+      {
+        "value": "021",
+        "label": "PdP 21 · Maksud solat dan hukumnya",
+        "textbook_ref": "Buku Teks hlm. 91–94",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Lima waktu dan bilangan rakaat",
+        "textbook_ref": "Buku Teks hlm. 94–100",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 4.3: Perlakuan Solat",
+    "unit_code": "4.3",
+    "lessons": [
+      {
+        "value": "023",
+        "label": "PdP 23 · Kenal perlakuan wajib dan sunat dalam solat",
+        "textbook_ref": "Buku Teks hlm. 101–109",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Simulasi urutan perlakuan solat",
+        "textbook_ref": "Buku Teks hlm. 101–110",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 5.1: Adab Sebelum Tidur dan Bangun Tidur",
+    "unit_code": "5.1",
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Rutin sebelum tidur dan selepas bangun",
+        "textbook_ref": "Buku Teks hlm. 111–120",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Kebaikan amalan adab tidur",
+        "textbook_ref": "Buku Teks hlm. 111–120",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "13",
+    "label": "Unit 5.2: Beradab dengan Ibu dan Bapa",
+    "unit_code": "5.2",
+    "lessons": [
+      {
+        "value": "027",
+        "label": "PdP 27 · Tindakan beradab dan kesannya kepada ibu bapa",
+        "textbook_ref": "Buku Teks hlm. 121–130",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Lakonkan cara beradab dengan ibu bapa",
+        "textbook_ref": "Buku Teks hlm. 121–130",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 6.1: Peristiwa Kelahiran Nabi Muhammad SAW",
+    "unit_code": "6.1",
+    "lessons": [
+      {
+        "value": "029",
+        "label": "PdP 29 · Garis masa kelahiran Nabi Muhammad SAW",
+        "textbook_ref": "Buku Teks hlm. 131–138",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

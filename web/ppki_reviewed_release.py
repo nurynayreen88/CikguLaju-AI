@@ -152,8 +152,8 @@ KEY_BM3S = FLAG_BM3S + "_KEY"
 _RANGES_BM3S = {'14': (73, 74, 75, 76, 77)}
 _CAT_BM3S = '502eb6d4dc74c2c334863338a90e207c0fd3a76c74f31c70f14e6064215a78ef'
 _LOCK_BM3S = {'cipher': 'dbcb74b2c3496a8a0834144ab9ddefccbe824ef277fe8f5af00374cebc934797', 'plain': '3d54851d0f8c2c99ee5d8138706087d919d1231c1f9619d6d5622ada3dc9105d', 'size': 345472, 'files': 5}
-LOCAL_SUBJECT_LABELS = {'PENDIDIKAN_JASMANI_PPKI': 'Pendidikan Jasmani (PPKI)', 'PENDIDIKAN_SENI_KREATIF_PPKI': 'Pendidikan Seni Kreatif (PPKI)', 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI': 'Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)'}
-_NEW_LOCAL_TWO_REFLECTION = ('3bmr', '3bmq', '3bmp', '2pj', '2psk', '4ptmk')
+LOCAL_SUBJECT_LABELS = {'PENDIDIKAN_ISLAM_PPKI': 'Pendidikan Islam (PPKI)', 'PENDIDIKAN_JASMANI_PPKI': 'Pendidikan Jasmani (PPKI)', 'PENDIDIKAN_SENI_KREATIF_PPKI': 'Pendidikan Seni Kreatif (PPKI)', 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI': 'Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)'}
+_NEW_LOCAL_TWO_REFLECTION = ('3bmr', '3bmq', '3bmp', '2pj', '2psk', '4ptmk', '2pi', '3moral', '5ptmk', '6ptmk')
 FLAG_BM3R = "CIKGULAJU_PPKI_BM3R_REVIEWED"
 KEY_BM3R = FLAG_BM3R + "_KEY"
 _RANGES_BM3R = {'15': (78, 79, 80, 81, 82)}
@@ -184,6 +184,26 @@ KEY_PTMK4 = FLAG_PTMK4 + "_KEY"
 _RANGES_PTMK4 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8), '3': (9, 10, 11), '4': (12, 13, 14, 15, 16, 17, 18), '5': (19, 20, 21), '6': (22, 23, 24)}
 _CAT_PTMK4 = 'd91ea764a4f85282c18b75348429a32785dec800798649fa7ed49fac54bdbe79'
 _LOCK_PTMK4 = {'cipher': 'c3905053b9aac0cb85cb12331b81a35e73b366b7abbf18a383343d7839a6f325', 'plain': '8c336c23a1d429255a22c891d5b6ca93239d5448ff4ba61c85dbe2244a8e1eda', 'size': 83008, 'files': 24}
+FLAG_PI2 = "CIKGULAJU_PPKI_PI2_REVIEWED"
+KEY_PI2 = FLAG_PI2 + "_KEY"
+_RANGES_PI2 = {'1': (1, 2, 3, 4), '2': (5, 6), '3': (7, 8), '4': (9, 10), '5': (11, 12), '6': (13, 14), '7': (15, 16), '8': (17, 18), '9': (19, 20), '10': (21, 22), '11': (23, 24), '12': (25, 26), '13': (27, 28), '14': (29,)}
+_CAT_PI2 = 'e9b8fc11bb5b9bf8cb68046b5db2186cfa0ba710427cbde64f8015aaba5e867c'
+_LOCK_PI2 = {'cipher': '64c32b4be9124bdd76cc62b455764260a09a1e929b74fb2740fe50c9985a588e', 'plain': '562b66296df45c35e9eb0b6b245c6ffab39ad9b2ccd21c1d880d6e17efd48ffd', 'size': 94976, 'files': 29}
+FLAG_MORAL3 = "CIKGULAJU_PPKI_MORAL3_REVIEWED"
+KEY_MORAL3 = FLAG_MORAL3 + "_KEY"
+_RANGES_MORAL3 = {'1': (1, 2, 3), '2': (4, 5, 6), '3': (7, 8, 9), '4': (10, 11, 12), '5': (13, 14, 15), '6': (16, 17, 18), '7': (19, 20, 21), '8': (22, 23, 24), '9': (25, 26, 27), '10': (28, 29, 30), '11': (31, 32, 33), '12': (34, 35, 36), '13': (37, 38, 39), '14': (40, 41, 42)}
+_CAT_MORAL3 = '496b352d0f81ea13361e32abc09ddedad3aa6f8acb1953409ea07d51fcb817b9'
+_LOCK_MORAL3 = {'cipher': 'fbc1bf2198714f79f8fa7b867468fe3607a43e45fb33313ff4e54d45e875055b', 'plain': 'b52cff24a4231b1589a3222f460550bcbcc1b954844a6b0e03295e81741ef3bc', 'size': 114784, 'files': 42}
+FLAG_PTMK5 = "CIKGULAJU_PPKI_PTMK5_REVIEWED"
+KEY_PTMK5 = FLAG_PTMK5 + "_KEY"
+_RANGES_PTMK5 = {'1': (1, 2, 3, 4), '2': (5, 6, 7, 8, 9), '3': (10, 11, 12, 13), '4': (14, 15, 16), '5': (17, 18, 19)}
+_CAT_PTMK5 = 'c61f7f5682ce5bca0a09bf38debe6acb2f251748540497c3e356700655c2a393'
+_LOCK_PTMK5 = {'cipher': 'acf69d484f0650a0a80783e7374e309a16a29188b07daccf07aa35c5a2a3b8b1', 'plain': 'afcc8d92815e00c239dc088e6144361f4cb2ff356e4139ef34bf095aeac81f92', 'size': 74048, 'files': 19}
+FLAG_PTMK6 = "CIKGULAJU_PPKI_PTMK6_REVIEWED"
+KEY_PTMK6 = FLAG_PTMK6 + "_KEY"
+_RANGES_PTMK6 = {'1': (1, 2, 3), '2': (4, 5, 6, 7), '3': (8, 9, 10, 11), '4': (12, 13, 14), '5': (15, 16, 17)}
+_CAT_PTMK6 = '62ec0d8442bc247001de612065bde17044945682b9b6a1272dd302a945486b6b'
+_LOCK_PTMK6 = {'cipher': '30fb279854b48703cf9bb8185e344c60a6096edb4316c757beba48d81aae3c77', 'plain': 'cab6b21c659e64106ab7fcec3ec04aebdb5b7b4c88082b8c8372081df53d0913', 'size': 70192, 'files': 17}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
@@ -207,10 +227,14 @@ _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              "3bmp": (FLAG_BM3P, KEY_BM3P, _RANGES_BM3P, _LOCK_BM3P),
              "2pj": (FLAG_PJ2, KEY_PJ2, _RANGES_PJ2, _LOCK_PJ2),
              "2psk": (FLAG_PSK2, KEY_PSK2, _RANGES_PSK2, _LOCK_PSK2),
-             "4ptmk": (FLAG_PTMK4, KEY_PTMK4, _RANGES_PTMK4, _LOCK_PTMK4)}
-_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms", "3bmr", "3bmq", "3bmp"), (2, 'PENDIDIKAN_JASMANI_PPKI'): ('2pj',), (2, 'PENDIDIKAN_SENI_KREATIF_PPKI'): ('2psk',), (4, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('4ptmk',)}
+             "4ptmk": (FLAG_PTMK4, KEY_PTMK4, _RANGES_PTMK4, _LOCK_PTMK4),
+             "2pi": (FLAG_PI2, KEY_PI2, _RANGES_PI2, _LOCK_PI2),
+             "3moral": (FLAG_MORAL3, KEY_MORAL3, _RANGES_MORAL3, _LOCK_MORAL3),
+             "5ptmk": (FLAG_PTMK5, KEY_PTMK5, _RANGES_PTMK5, _LOCK_PTMK5),
+             "6ptmk": (FLAG_PTMK6, KEY_PTMK6, _RANGES_PTMK6, _LOCK_PTMK6)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms", "3bmr", "3bmq", "3bmp"), (2, 'PENDIDIKAN_JASMANI_PPKI'): ('2pj',), (2, 'PENDIDIKAN_SENI_KREATIF_PPKI'): ('2psk',), (4, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('4ptmk',), (2, 'PENDIDIKAN_ISLAM_PPKI'): ('2pi',), (3, MORAL_SUBJECT): ('3moral',), (5, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('5ptmk',), (6, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('6ptmk',)}
 _LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3,
-                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W, "3bmv": _CAT_BM3V, "3bmu": _CAT_BM3U, "3bmt": _CAT_BM3T, "3bms": _CAT_BM3S, "3bmr": _CAT_BM3R, "3bmq": _CAT_BM3Q, "3bmp": _CAT_BM3P, "2pj": _CAT_PJ2, "2psk": _CAT_PSK2, "4ptmk": _CAT_PTMK4}
+                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W, "3bmv": _CAT_BM3V, "3bmu": _CAT_BM3U, "3bmt": _CAT_BM3T, "3bms": _CAT_BM3S, "3bmr": _CAT_BM3R, "3bmq": _CAT_BM3Q, "3bmp": _CAT_BM3P, "2pj": _CAT_PJ2, "2psk": _CAT_PSK2, "4ptmk": _CAT_PTMK4, "2pi": _CAT_PI2, "3moral": _CAT_MORAL3, "5ptmk": _CAT_PTMK5, "6ptmk": _CAT_PTMK6}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -284,7 +308,7 @@ def local_catalog(year, subject):
     return rows
 
 
-@lru_cache(maxsize=18)
+@lru_cache(maxsize=21)
 def _local_catalog(ident):
     raw = Path(__file__).with_name(f"ppki_reviewed_{ident}_catalog.json").read_bytes()
     if len(raw) > 30_000 or sha256(raw).hexdigest() != _LOCAL_CATALOG_SHA[ident]:
@@ -295,7 +319,7 @@ def _local_catalog(ident):
     return rows
 
 
-@lru_cache(maxsize=27)
+@lru_cache(maxsize=30)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")

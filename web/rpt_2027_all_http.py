@@ -611,9 +611,10 @@ def create_all_rpt_blueprint(*,root=ROOT):
             data["subjects"].append({"code": ppki.RPT_CODE, "label": "Pengurusan Kehidupan", "years": ppki_years})
         for source in PPKI_FIXED_RPT.values():
             if source.enabled():
-                data["subjects"].append(source.catalog_entry(paid))
+                entry = source.catalog_entry(paid)
+                data["subjects"].append(entry)
                 for key in ("total_rpt", "available_rpt", "total_display_choices"):
-                    data[key] += 1
+                    data[key] += len(entry["years"])
         return jsonify(data)
 
     @bp.get("/api/rpt/2027/kp2027/tahun-1/gabungan/<subject>.<fmt>")
