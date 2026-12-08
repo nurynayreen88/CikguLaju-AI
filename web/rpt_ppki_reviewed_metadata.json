@@ -1,0 +1,71 @@
+{
+  "pendidikan_seni_kreatif_ppki": {
+    "year": 2,
+    "label": "Pendidikan Seni Kreatif (PPKI)",
+    "count": 19,
+    "units": 8,
+    "pins": {
+      "docx": [
+        39408,
+        "85db4b265aecb3a76581ceb8936fdb7adac9c7f5453f1d1a46d72563dfcbedc4",
+        "2d65d6a73899b7393edc6c4e812c73104aa86d8fb2847be54a574dcb03f1dcfe"
+      ],
+      "pdf": [
+        126240,
+        "a72a61633528778787dda8be46868a8916d4fe1ecd524f85c809069276dcfdb2",
+        "4b813bef00c877a2ed6da2862048d0371f3a05706750f0da2edfeb689b4eb71f"
+      ]
+    },
+    "flag": "CIKGULAJU_PPKI_PSK2_REVIEWED"
+  },
+  "pendidikan_jasmani_ppki": {
+    "year": 2,
+    "label": "Pendidikan Jasmani (PPKI)",
+    "count": 19,
+    "units": 8,
+    "pins": {
+      "docx": [
+        39472,
+        "af15bcbabd8907c5388430cdeb1aa9ab90d24a074f225c2818de00b1ffef7c12",
+        "b128ac0a0d43939ae04c01d6667de76dfb468855b9146752031b5920fc16eb56"
+      ],
+      "pdf": [
+        126448,
+        "435c5829d6118eef8a485edc038b6fcdd0f7085b8fb45c3dd58289d4efcc3ee0",
+        "9b8cc0bb32d347f786bb7f595b69be7816041e5a8e5d32fe1787b4651c648d96"
+      ]
+    },
+    "flag": "CIKGULAJU_PPKI_PJ2_REVIEWED"
+  },
+  "pendidikan_teknologi_maklumat_komunikasi_ppki": {
+    "year": 4,
+    "label": "Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)",
+    "count": 24,
+    "units": 6,
+    "pins": {
+      "docx": [
+        40144,
+        "38e57e9f4b8966a5c78f6e25e6395a83c2305651b3328951be6b7ed54c4af1c3",
+        "549c0a948194526759dfb7fc70225a5d2a7733255865ac7bd83412a704861610"
+      ],
+      "pdf": [
+        150368,
+        "68f02e021c59c79859b1faf0a1efd5cbdb007fd85aa9b539bd80fcab7a201a32",
+        "3163c19f0e11d1e4cfd587fdd5e2083a497a2bf164330327e32c0576776a1d12"
+      ]
+    },
+    "bbm_pins": {
+      "pdf": [
+        64000,
+        "2c4120969c290ceb7b0245125fb037d40525bdd147051b0ae511836e145bbfed",
+        "acf8f6df62630e116a1000a9ad51ef7731d46a25837d19e7a8732cfe6b448165"
+      ],
+      "docx": [
+        38176,
+        "5fb85a2ab5bef22b1fc8511e184473522447e43be61688e964300ae49259ff62",
+        "0860c4561e816d90d646c2f3065014b27b281bf4f1def530fbd99bfef726daa0"
+      ]
+    },
+    "flag": "CIKGULAJU_PPKI_PTMK4_REVIEWED"
+  }
+}

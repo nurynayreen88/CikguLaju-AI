@@ -1,0 +1,254 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Penggunaan Teknologi",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal pasti peraturan makmal",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Terangkan amalan selamat di makmal",
+        "textbook_ref": "Buku Teks hlm. 4–8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Jenis komputer dan kegunaannya",
+        "textbook_ref": "Buku Teks hlm. 9–11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Asingkan perkakasan asas dan tambahan",
+        "textbook_ref": "Buku Teks hlm. 12–13",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Huraikan fungsi perkakasan",
+        "textbook_ref": "Buku Teks hlm. 14–16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Penggunaan Internet",
+    "lessons": [
+      {
+        "value": "006",
+        "label": "PdP 6 · Nyatakan etika Internet",
+        "textbook_ref": "Buku Teks hlm. 18–21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Jelaskan fungsi Internet",
+        "textbook_ref": "Buku Teks hlm. 22–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Kenal pasti dan lancarkan pelayar web",
+        "textbook_ref": "Buku Teks hlm. 24–27",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Komunikasi dalam Talian",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Pilih cara berkomunikasi dalam talian",
+        "textbook_ref": "Buku Teks hlm. 30–35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Lancarkan aplikasi komunikasi sekolah",
+        "textbook_ref": "Buku Teks hlm. 36–37",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Huraikan etika komunikasi selamat",
+        "textbook_ref": "Buku Teks hlm. 38–42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Mencipta dan Menerbit",
+    "lessons": [
+      {
+        "value": "012",
+        "label": "PdP 12 · Nyatakan fungsi ikon Word",
+        "textbook_ref": "Buku Teks hlm. 44–46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Hasilkan dokumen Word berpandu dan bebas",
+        "textbook_ref": "Buku Teks hlm. 47–49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Simpan dan buka semula fail Word",
+        "textbook_ref": "Buku Teks hlm. 50–52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Kenal ikon Paint dan fungsinya",
+        "textbook_ref": "Buku Teks hlm. 53–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Lukis dan warnakan bentuk dalam Paint",
+        "textbook_ref": "Buku Teks hlm. 56",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Cipta mini projek Word dan Paint",
+        "textbook_ref": "Buku Teks hlm. 57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Pratonton dan cetak satu salinan",
+        "textbook_ref": "Buku Teks hlm. 58–59",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Multimedia",
+    "lessons": [
+      {
+        "value": "019",
+        "label": "PdP 19 · Jelaskan fungsi audio dan video",
+        "textbook_ref": "Buku Teks hlm. 62–63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Muat turun audio dan video dibenarkan",
+        "textbook_ref": "Buku Teks hlm. 64–69",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Bentangkan audio dan video",
+        "textbook_ref": "Buku Teks hlm. 66, 69",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Penggunaan Data",
+    "lessons": [
+      {
+        "value": "022",
+        "label": "PdP 22 · Kenal data, kegunaan dan sumbernya",
+        "textbook_ref": "Buku Teks hlm. 72–74",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Kumpul dan rekod pemerhatian",
+        "textbook_ref": "Buku Teks hlm. 75–77",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Olah data menjadi maklumat luar talian",
+        "textbook_ref": "Buku Teks hlm. 78–80",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

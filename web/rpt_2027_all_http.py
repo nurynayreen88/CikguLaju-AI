@@ -21,6 +21,7 @@ from web import native_telegram_ppki_client as ppki
 from web import rpt_ppki_bm_y2 as ppki_bm_rpt
 from web import rpt_ppki_en_y2 as ppki_en_rpt
 from web import rpt_ppki_math_y2 as ppki_math_rpt
+from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
 from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
 from web import kp2027_year1_rpt_revised_combined as kp_new
@@ -50,7 +51,7 @@ from rpt_2027.sjkc.sains import documents as sains_sjkc
 from rpt_2027.sjkc.matematik import documents as matematik_sjkc
 from rpt_2027.sjkt.matematik import documents as matematik_sjkt
 
-PPKI_FIXED_RPT = {item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt, ppki_math_rpt)}
+PPKI_FIXED_RPT = {**{item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt, ppki_math_rpt)}, **REVIEWED_RPT_BANKS}
 
 ROOT = Path(__file__).resolve().parents[1] / "rpt_2027"
 YEARS = tuple(range(2,7))

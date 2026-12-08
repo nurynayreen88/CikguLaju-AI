@@ -152,6 +152,38 @@ KEY_BM3S = FLAG_BM3S + "_KEY"
 _RANGES_BM3S = {'14': (73, 74, 75, 76, 77)}
 _CAT_BM3S = '502eb6d4dc74c2c334863338a90e207c0fd3a76c74f31c70f14e6064215a78ef'
 _LOCK_BM3S = {'cipher': 'dbcb74b2c3496a8a0834144ab9ddefccbe824ef277fe8f5af00374cebc934797', 'plain': '3d54851d0f8c2c99ee5d8138706087d919d1231c1f9619d6d5622ada3dc9105d', 'size': 345472, 'files': 5}
+LOCAL_SUBJECT_LABELS = {'PENDIDIKAN_JASMANI_PPKI': 'Pendidikan Jasmani (PPKI)', 'PENDIDIKAN_SENI_KREATIF_PPKI': 'Pendidikan Seni Kreatif (PPKI)', 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI': 'Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)'}
+_NEW_LOCAL_TWO_REFLECTION = ('3bmr', '3bmq', '3bmp', '2pj', '2psk', '4ptmk')
+FLAG_BM3R = "CIKGULAJU_PPKI_BM3R_REVIEWED"
+KEY_BM3R = FLAG_BM3R + "_KEY"
+_RANGES_BM3R = {'15': (78, 79, 80, 81, 82)}
+_CAT_BM3R = 'bc9dcc1365a8750381f4e506b0f4f9dd24efb46e132cb6ede8096adee99dfad3'
+_LOCK_BM3R = {'cipher': 'f7a2af3626dd7f0be3aec9f4cb113d70b7688e88e4f9ba804c326d1003ed8aa6', 'plain': 'fae99ee77e3cbaee33d78bd637d43129b9cb6a29b428234cf6b37a7c72230531', 'size': 347456, 'files': 5}
+FLAG_BM3Q = "CIKGULAJU_PPKI_BM3Q_REVIEWED"
+KEY_BM3Q = FLAG_BM3Q + "_KEY"
+_RANGES_BM3Q = {'16': (83, 84, 85, 86), '17': (88, 89, 90, 91)}
+_CAT_BM3Q = 'fea793f5e0bb67701809cb1632adc11b34f8c11ce9e77179a4a8d8f5b06f6023'
+_LOCK_BM3Q = {'cipher': '7ab06469491c56404c00848bd50cd198b5f783d6b79e26f37f2ccb026eef9253', 'plain': '4c6ae1773a503a7b41f61f01812553e3d772f29531a45754c2544ab76aaa59e1', 'size': 526032, 'files': 8}
+FLAG_BM3P = "CIKGULAJU_PPKI_BM3P_REVIEWED"
+KEY_BM3P = FLAG_BM3P + "_KEY"
+_RANGES_BM3P = {'18': (93, 94, 95, 96, 97, 98, 99, 100)}
+_CAT_BM3P = '971024a8bb1b8c9b07112c2abd4e935a70b0a5285f9a33d7f3d3f4a683beec11'
+_LOCK_BM3P = {'cipher': 'dc6bc5343e5cad1ce5fd3f48859ebed80f32a51ec4e1325af3c83449764666e2', 'plain': '0096066eb806174b7d5bcdd3d7f8cea24e96067c55d790e46fafa536906d12b5', 'size': 531728, 'files': 8}
+FLAG_PJ2 = "CIKGULAJU_PPKI_PJ2_REVIEWED"
+KEY_PJ2 = FLAG_PJ2 + "_KEY"
+_RANGES_PJ2 = {'1': (1, 2, 3), '2': (4, 5), '3': (6, 7, 8, 9), '4': (10, 11), '5': (12, 13), '6': (14, 15), '7': (16, 17), '8': (18, 19)}
+_CAT_PJ2 = '8c6caa7e7f0349a477525b762049cc871c79a773e79431d1e30f9311ce3beaab'
+_LOCK_PJ2 = {'cipher': '15e0d7ac6e935ac1a7128a36d7bc3a0eb5518d6fbd922d7e573f4ef9b688e6b4', 'plain': '24c7291dd9da5a4fbdef125748aef31effa3287b1230894f6c6a6de37ed74501', 'size': 74704, 'files': 19}
+FLAG_PSK2 = "CIKGULAJU_PPKI_PSK2_REVIEWED"
+KEY_PSK2 = FLAG_PSK2 + "_KEY"
+_RANGES_PSK2 = {'1': (1, 2, 3, 4, 5, 6), '2': (7, 8, 9), '3': (10,), '4': (11,), '5': (12, 13), '6': (14, 15), '7': (16, 17), '8': (18, 19)}
+_CAT_PSK2 = 'b6cda6b59924e465c5bcf0c1ceb2cddde773779ea697da8085f19fa1c39c3228'
+_LOCK_PSK2 = {'cipher': '3feeeb8b7c317c4f507396b045e32cfe725869078dc747c01a7cd7d11ed43cc4', 'plain': '3fed6adaeb3d96ec76b2ee3bd97bfebd753b156b16cf8621d5b2e4750e25e126', 'size': 75184, 'files': 19}
+FLAG_PTMK4 = "CIKGULAJU_PPKI_PTMK4_REVIEWED"
+KEY_PTMK4 = FLAG_PTMK4 + "_KEY"
+_RANGES_PTMK4 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8), '3': (9, 10, 11), '4': (12, 13, 14, 15, 16, 17, 18), '5': (19, 20, 21), '6': (22, 23, 24)}
+_CAT_PTMK4 = 'd91ea764a4f85282c18b75348429a32785dec800798649fa7ed49fac54bdbe79'
+_LOCK_PTMK4 = {'cipher': 'c3905053b9aac0cb85cb12331b81a35e73b366b7abbf18a383343d7839a6f325', 'plain': '8c336c23a1d429255a22c891d5b6ca93239d5448ff4ba61c85dbe2244a8e1eda', 'size': 83008, 'files': 24}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
@@ -169,10 +201,16 @@ _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              "3bmv": (FLAG_BM3V, KEY_BM3V, _RANGES_BM3V, _LOCK_BM3V),
              "3bmu": (FLAG_BM3U, KEY_BM3U, _RANGES_BM3U, _LOCK_BM3U),
              "3bmt": (FLAG_BM3T, KEY_BM3T, _RANGES_BM3T, _LOCK_BM3T),
-             "3bms": (FLAG_BM3S, KEY_BM3S, _RANGES_BM3S, _LOCK_BM3S)}
-_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms")}
+             "3bms": (FLAG_BM3S, KEY_BM3S, _RANGES_BM3S, _LOCK_BM3S),
+             "3bmr": (FLAG_BM3R, KEY_BM3R, _RANGES_BM3R, _LOCK_BM3R),
+             "3bmq": (FLAG_BM3Q, KEY_BM3Q, _RANGES_BM3Q, _LOCK_BM3Q),
+             "3bmp": (FLAG_BM3P, KEY_BM3P, _RANGES_BM3P, _LOCK_BM3P),
+             "2pj": (FLAG_PJ2, KEY_PJ2, _RANGES_PJ2, _LOCK_PJ2),
+             "2psk": (FLAG_PSK2, KEY_PSK2, _RANGES_PSK2, _LOCK_PSK2),
+             "4ptmk": (FLAG_PTMK4, KEY_PTMK4, _RANGES_PTMK4, _LOCK_PTMK4)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms", "3bmr", "3bmq", "3bmp"), (2, 'PENDIDIKAN_JASMANI_PPKI'): ('2pj',), (2, 'PENDIDIKAN_SENI_KREATIF_PPKI'): ('2psk',), (4, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('4ptmk',)}
 _LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3,
-                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W, "3bmv": _CAT_BM3V, "3bmu": _CAT_BM3U, "3bmt": _CAT_BM3T, "3bms": _CAT_BM3S}
+                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W, "3bmv": _CAT_BM3V, "3bmu": _CAT_BM3U, "3bmt": _CAT_BM3T, "3bms": _CAT_BM3S, "3bmr": _CAT_BM3R, "3bmq": _CAT_BM3Q, "3bmp": _CAT_BM3P, "2pj": _CAT_PJ2, "2psk": _CAT_PSK2, "4ptmk": _CAT_PTMK4}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -246,7 +284,7 @@ def local_catalog(year, subject):
     return rows
 
 
-@lru_cache(maxsize=12)
+@lru_cache(maxsize=18)
 def _local_catalog(ident):
     raw = Path(__file__).with_name(f"ppki_reviewed_{ident}_catalog.json").read_bytes()
     if len(raw) > 30_000 or sha256(raw).hexdigest() != _LOCAL_CATALOG_SHA[ident]:
@@ -257,14 +295,14 @@ def _local_catalog(ident):
     return rows
 
 
-@lru_cache(maxsize=21)
+@lru_cache(maxsize=27)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
     if not re.fullmatch(r"[0-9a-f]{64}", key):
         raise ValueError("Missing release key")
     source = Path(__file__).with_name(f"ppki_reviewed_y{year}.b64").read_bytes()
-    if len(source) > {"3bmw": 820_000, "3bmv": 610_000, "3bmu": 650_000, "3bmt": 610_000, "3bms": 650_000}.get(year, 320_000):
+    if len(source) > {"3bmw": 820_000, "3bmv": 610_000, "3bmu": 650_000, "3bmt": 610_000, "3bms": 650_000, "3bmr": 700_000, "3bmq": 900_000, "3bmp": 900_000}.get(year, 320_000):
         raise ValueError("Source size exceeded")
     encrypted = b64decode(b"".join(source.split()), validate=True)
     if len(encrypted) != lock["size"] or sha256(encrypted).hexdigest() != lock["cipher"]:
@@ -310,7 +348,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms") + _NEW_LOCAL_TWO_REFLECTION else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
@@ -337,7 +375,7 @@ def document(selection, fmt):
         return BytesIO(word)
     # The two new cohorts use a slightly longer budget for the shared remote
     # converter. Preserve the existing budget for previously released cohorts.
-    if _release_id(selection) in {"2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms"}:
+    if _release_id(selection) in set(_NEW_LOCAL_TWO_REFLECTION) | {"2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms"}:
         return BytesIO(_pdf(word, timeout=29))
     return BytesIO(_pdf(word))
 
@@ -376,6 +414,27 @@ _BM_BBM = {
     ("14", "075"): ("3bms", "Jalur Bacaan Individu"),
     ("14", "076"): ("3bms", "Model Salinan Ayat"),
     ("14", "077"): ("3bms", "Kad Keluarga Jiran Rekaan"),
+    ('15', '078'): ('3bmr', 'BBM Guru · Baca ayat tentang petugas beruniform'),
+    ('15', '079'): ('3bmr', 'BBM Guru · Salin ayat tentang perbarisan'),
+    ('15', '080'): ('3bmr', 'BBM Guru · Lengkapkan dan tulis ayat tentang petugas'),
+    ('15', '081'): ('3bmr', 'BBM Guru · Tulis ayat daripada kata rangsangan'),
+    ('15', '082'): ('3bmr', 'BBM Guru · Uji Minda: Bina ayat daripada gambar'),
+    ('16', '083'): ('3bmq', 'BBM Guru · Ceritakan cara menjaga sungai'),
+    ('16', '084'): ('3bmq', 'BBM Guru · Baca ayat tentang taman yang bersih'),
+    ('16', '085'): ('3bmq', 'BBM Guru · Salin ayat tentang alam sekitar'),
+    ('16', '086'): ('3bmq', 'BBM Guru · Lengkapkan ayat tentang lawatan'),
+    ('17', '088'): ('3bmq', 'BBM Guru · Ceritakan langkah menanam'),
+    ('17', '089'): ('3bmq', 'BBM Guru · Baca ayat tentang anak penyu'),
+    ('17', '090'): ('3bmq', 'BBM Guru · Susun kata dan tulis ayat tentang tumbuhan'),
+    ('17', '091'): ('3bmq', 'BBM Guru · Tulis ayat daripada kata tanaman'),
+    ('18', '093'): ('3bmp', 'BBM Guru · Ikut arahan mengasingkan bahan'),
+    ('18', '094'): ('3bmp', 'BBM Guru · Baca ayat tentang hasil guna semula'),
+    ('18', '095'): ('3bmp', 'BBM Guru · Salin ayat tentang sumbangan buku'),
+    ('18', '096'): ('3bmp', 'BBM Guru · Padan kegunaan dan tulis ayat'),
+    ('18', '097'): ('3bmp', 'BBM Guru · Tulis ayat tentang tindakan kitar semula'),
+    ('18', '098'): ('3bmp', 'BBM Guru · Uji Minda: Cari kod dan tulis frasa'),
+    ('18', '099'): ('3bmp', 'BBM Guru · Uji Minda: Baca kad ayat di stesen'),
+    ('18', '100'): ('3bmp', 'BBM Guru · Uji Minda: Bina ayat tentang bilik bacaan'),
 }
 
 

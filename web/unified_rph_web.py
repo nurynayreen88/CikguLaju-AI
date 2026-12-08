@@ -66,6 +66,7 @@ SUBJECT_LABELS = {
     ppki.MALAY_SUBJECT: ppki.MALAY_LABEL,
     ppki.MATH_SUBJECT: ppki.MATH_LABEL,
     ppki.MORAL_SUBJECT: ppki.MORAL_LABEL,
+    **ppki.LOCAL_SUBJECT_LABELS,
 }
 SOURCE_SUBJECTS = frozenset(("ENGLISH", "MORAL", "PJPK", "PSV"))
 MAX_TOKEN = 40
@@ -1683,6 +1684,9 @@ def create_blueprint():
             from web.ppki_reviewed_release import bm_kesenian_bbm_available
             if bm_kesenian_bbm_available(year, sub, unit, lesson):
                 return year, sub, unit, lesson, None
+        if sub == "PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI" and year == 4 and _ptmk_bbm_bank().enabled(year):
+            ppki.validate_selection(year, sub, unit, lesson)
+            return year, sub, unit, lesson, None
         if sub == "SCIENCE":
             from web.native_textbook_references import SCIENCE_PAGES
             if year in SCIENCE_PAGES:
@@ -1742,6 +1746,14 @@ def create_blueprint():
                 params = urlencode({"year": year, "subject": sub, "unit": unit, "lesson": token})
                 return jsonify({"status": "SUMBER_DISAHKAN", "items": [
                     {"type": "ppki-bbm", "title": "BBM " + title + " (" + label + ")",
+                     "url": "/api/web/rph/ppki-bbm/" + fmt + "?" + params, "action": "Muat Turun " + label}
+                    for fmt, label in (("word", "Word"), ("pdf", "PDF"))
+                ]})
+            if sub == "PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI" and year == 4:
+                from urllib.parse import urlencode
+                params = urlencode({"year": year, "subject": sub, "unit": unit, "lesson": token})
+                return jsonify({"status": "SUMBER_DISAHKAN", "items": [
+                    {"type": "ppki-bbm", "title": "Bank BBM Guru PTMK Tahun 4 (" + label + ")",
                      "url": "/api/web/rph/ppki-bbm/" + fmt + "?" + params, "action": "Muat Turun " + label}
                     for fmt, label in (("word", "Word"), ("pdf", "PDF"))
                 ]})
@@ -1962,6 +1974,10 @@ def create_blueprint():
         return send_file(BytesIO(data), mimetype="application/pdf",
                          as_attachment=True, conditional=False, download_name=filename)
 
+    def _ptmk_bbm_bank():
+        from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
+        return REVIEWED_RPT_BANKS["pendidikan_teknologi_maklumat_komunikasi_ppki"]
+
     @bp.get("/api/web/rph/ppki-bbm/<fmt>")
     def ppki_bbm(fmt):
         error = materials_access_error()
@@ -1970,6 +1986,14 @@ def create_blueprint():
         try:
             from web.ppki_reviewed_release import bm_kesenian_bbm
             year, sub, unit, token, _ = _extra_selection()
+            if sub == "PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI" and year == 4:
+                if fmt not in {"word", "pdf"}:
+                    raise ValueError("Invalid BBM format")
+                data, _digest, mime, name = _ptmk_bbm_bank().bbm_document(year, "docx" if fmt == "word" else "pdf")
+                response = send_file(BytesIO(data), mimetype=mime, as_attachment=True,
+                                     conditional=False, download_name=name)
+                response.headers["Cache-Control"] = "private, no-store"
+                return response
             data = bm_kesenian_bbm(year, sub, unit, token, fmt)
         except (ValueError, TypeError):
             return jsonify({"error": "BBM belum tersedia untuk PdP ini"}), 404
