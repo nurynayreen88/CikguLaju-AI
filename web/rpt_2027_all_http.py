@@ -53,6 +53,28 @@ from rpt_2027.sjkt.matematik import documents as matematik_sjkt
 
 PPKI_FIXED_RPT = {**{item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt, ppki_math_rpt)}, **REVIEWED_RPT_BANKS}
 
+class _CombinedMathRPT:
+    CODE = ppki_math_rpt.CODE
+
+    def enabled(self, year=None):
+        if year is None:
+            return ppki_math_rpt.enabled() or REVIEWED_RPT_BANKS[self.CODE].enabled()
+        return ppki_math_rpt.enabled(year) or REVIEWED_RPT_BANKS[self.CODE].enabled(year)
+
+    def catalog_entry(self, paid):
+        new = REVIEWED_RPT_BANKS[self.CODE].catalog_entry(paid)
+        if ppki_math_rpt.enabled():
+            new["years"] = ppki_math_rpt.catalog_entry(paid)["years"] + new["years"]
+        return new
+
+    def document(self, year, fmt):
+        if year == ppki_math_rpt.YEAR:
+            return ppki_math_rpt.document(year, fmt)
+        return REVIEWED_RPT_BANKS[self.CODE].document(year, fmt)
+
+
+PPKI_FIXED_RPT[ppki_math_rpt.CODE] = _CombinedMathRPT()
+
 ROOT = Path(__file__).resolve().parents[1] / "rpt_2027"
 YEARS = tuple(range(2,7))
 MATH_DPK_CODE = "matematik_dpk"

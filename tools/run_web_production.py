@@ -548,9 +548,36 @@ elif (not _upper_pilot_requested
 def _reviewed_ppki_smoke():
     from time import sleep
     from web import ppki_reviewed_release as reviewed
+    from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
+    from zipfile import ZipFile
+    from io import BytesIO
+
+    # Verify exact RPT and shared BBM byte sources without logging in or charging anyone.
+    for code, bank in REVIEWED_RPT_BANKS.items():
+        for year in bank.rows:
+            if not bank.enabled(year):
+                continue
+            try:
+                content, _, _, _ = bank.document(year, "docx")
+                with ZipFile(BytesIO(content)) as doc:
+                    if "word/document.xml" not in doc.namelist():
+                        raise ValueError("Invalid RPT Word")
+                content, _, _, _ = bank.document(year, "pdf")
+                if not content.startswith(b"%PDF-"):
+                    raise ValueError("Invalid RPT PDF")
+                if bank.bbm_available(year, "001"):
+                    for fmt, magic in (("docx", b"PK"), ("pdf", b"%PDF-")):
+                        if not bank.bbm_document(year, fmt, "001")[0].startswith(magic):
+                            raise ValueError("Invalid BBM")
+                print(f"PPKI_RPT_BANK_OK {code}/{year}", flush=True)
+            except Exception as exc:
+                print(f"PPKI_RPT_BANK_FAILED {code}/{year} {type(exc).__name__}", flush=True)
+
     # Let the existing converter preflights finish before joining their queue.
     sleep(65)
     for code, year, unit, lesson, marker in (
+        ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
+        ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),
         ('PENDIDIKAN_ISLAM_PPKI', 2, '1', '001', 'PPKI_PI_Y2'),
         ('PENDIDIKAN_MORAL_PPKI', 3, '1', '001', 'PPKI_MORAL_Y3'),
         ('PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI', 5, '1', '001', 'PPKI_PTMK_Y5'),
