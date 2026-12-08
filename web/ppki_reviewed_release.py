@@ -22,6 +22,8 @@ from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 
 FLAG = "CIKGULAJU_PPKI_REVIEWED_YEAR2"
 KEY = "CIKGULAJU_PPKI_REVIEWED_YEAR2_KEY"
+FLAG3 = "CIKGULAJU_PPKI_REVIEWED_YEAR3"
+KEY3 = "CIKGULAJU_PPKI_REVIEWED_YEAR3_KEY"
 SUBJECT = "PENGURUSAN_KEHIDUPAN_PPKI"
 RANGES = {
     "u01-pengurusan-diri": range(30, 40), "u02-pengurusan-diri": range(1, 15),
@@ -29,44 +31,55 @@ RANGES = {
     "u05-pengurusan-diri": range(24, 30), "u01-kemahiran-manipulatif": range(40, 54),
     "u02-kemahiran-manipulatif": range(54, 64), "u03-kemahiran-manipulatif": range(64, 72),
 }
+RANGES3 = {
+    "u01-pengurusan-diri": range(1, 18), "u02-pengurusan-diri": range(18, 36),
+    "u03-pengurusan-diri": range(36, 40), "u04-pengurusan-diri": range(40, 44),
+    "u05-pengurusan-diri": range(44, 50), "u01-kemahiran-manipulatif": range(50, 56),
+    "u02-kemahiran-manipulatif": range(56, 62), "u03-kemahiran-manipulatif": range(62, 74),
+}
 _DAYS = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
 _LOCK = {"cipher": "6fb863076ae0807670f8f7df69ae37246b0b53d02195d91e517421d8743b1792", "plain": "865ed9b2cb7b7d1e8b3cbce125890f1ede49614e98c23d72c154066e3e321e58", "size": 165360, "files": 71}
+
+_LOCK3 = {"cipher": "876c90b9f04673e446b44e21f9ddcdacb5a468fdab6791a64647c43e8ecde3ba", "plain": "f6f2380c797f354d413777a4b5c36502b833e51ff4d39a0b6ac7d149540d4605", "size": 166528, "files": 73}
+_RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3)}
 
 def eligible(selection):
     lesson = selection.get("lesson")
     unit = selection.get("unit")
-    return (selection.get("year") == 2 and selection.get("subject") == SUBJECT
+    year = selection.get("year")
+    return (type(year) is int and year in _RELEASES and selection.get("subject") == SUBJECT
             and isinstance(lesson, str) and re.fullmatch(r"\d{3}", lesson) is not None
-            and isinstance(unit, str) and int(lesson) in RANGES.get(unit, ()))
+            and isinstance(unit, str) and int(lesson) in _RELEASES[year][2].get(unit, ()))
 
 def enabled(selection):
-    return os.getenv(FLAG) == "1" and eligible(selection)
+    return eligible(selection) and os.getenv(_RELEASES[selection["year"]][0]) == "1"
 
-@lru_cache(maxsize=1)
-def _assets():
-    key = os.environ.get(KEY, "")
+@lru_cache(maxsize=2)
+def _assets(year):
+    _, env_key, _, lock = _RELEASES[year]
+    key = os.environ.get(env_key, "")
     if not re.fullmatch(r"[0-9a-f]{64}", key):
         raise ValueError("Missing release key")
-    source = Path(__file__).with_name("ppki_reviewed_y2.b64").read_bytes()
+    source = Path(__file__).with_name(f"ppki_reviewed_y{year}.b64").read_bytes()
     if len(source) > 320000:
         raise ValueError("Source size exceeded")
     encrypted = b64decode(b"".join(source.split()), validate=True)
-    if len(encrypted) != _LOCK["size"] or sha256(encrypted).hexdigest() != _LOCK["cipher"]:
+    if len(encrypted) != lock["size"] or sha256(encrypted).hexdigest() != lock["cipher"]:
         raise ValueError("Wrong encrypted release")
     result = subprocess.run(
         ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
-         "-md", "sha256", "-pass", "env:" + KEY],
+         "-md", "sha256", "-pass", "env:" + env_key],
         input=encrypted, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=6,
-        check=True, env={KEY: key, "PATH": os.defpath},
+        check=True, env={env_key: key, "PATH": os.defpath},
     ).stdout
-    if sha256(result).hexdigest() != _LOCK["plain"]:
+    if sha256(result).hexdigest() != lock["plain"]:
         raise ValueError("Wrong source release")
     with GzipFile(fileobj=BytesIO(result)) as compressed:
         raw = compressed.read(4_000_001)
     if len(raw) > 4_000_000:
         raise ValueError("Source exceeds limit")
     a = json.loads(raw)
-    if set(a["docs"]) != {f"{n:03d}" for n in range(1, _LOCK["files"] + 1)}:
+    if set(a["docs"]) != {f"{n:03d}" for n in range(1, lock["files"] + 1)}:
         raise ValueError("Wrong release inventory")
     base = b64decode(a["base"], validate=True)
     return base, a["docs"]
@@ -78,7 +91,7 @@ def _word(selection):
     when = date.fromisoformat(meta["date"]) if meta["date"] else None
     values = {"CLASS": meta["class"], "DATE": when.strftime("%d/%m/%Y") if when else "",
               "DAY": _DAYS[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
-    base, docs = _assets()
+    base, docs = _assets(selection["year"])
     xml = docs[selection["lesson"]]
     for tag in values:
         if xml.count(f"__CL_{tag}__") != 1:
