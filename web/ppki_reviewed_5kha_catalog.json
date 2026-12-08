@@ -1,0 +1,218 @@
+[
+  {
+    "value": "1",
+    "label": "1 · Keselamatan dan Kebersihan",
+    "component": "Keselamatan dan Kebersihan",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal alat pemadam dan tindakan ketika kecemasan",
+        "textbook_ref": "Buku Teks hlm. 1–3",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Keselamatan dan Kebersihan",
+        "standard_pembelajaran": "1.1.1 1.1.2 1.1.3"
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Penjagaan diri, alat dan ruang kerja",
+        "textbook_ref": "Buku Teks hlm. 4–6",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Keselamatan dan Kebersihan",
+        "standard_pembelajaran": "2.1.1 2.1.2 2.1.3"
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "2 · Masakan",
+    "component": "Masakan",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "003",
+        "label": "PdP 3 · Alatan dapur, fungsi dan kebersihan",
+        "textbook_ref": "Buku Teks hlm. 8–10",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Masakan",
+        "standard_pembelajaran": "1.1.1 1.1.2 1.1.3"
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Bekas dan penyimpanan bahan dapur",
+        "textbook_ref": "Buku Teks hlm. 11–12",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Masakan",
+        "standard_pembelajaran": "2.1.1 2.1.2 2.1.3"
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Kaedah memasak dan kerja persediaan",
+        "textbook_ref": "Buku Teks hlm. 13–20",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Masakan",
+        "standard_pembelajaran": "3.1.1 3.1.2 3.1.3"
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Menu mudah dan berkhasiat",
+        "textbook_ref": "Buku Teks hlm. 21–29",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Masakan",
+        "standard_pembelajaran": "4.1.1 4.1.2 4.1.3"
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "3 · Jahitan",
+    "component": "Jahitan",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Alat dan bahan kerja jahitan",
+        "textbook_ref": "Buku Teks hlm. 36–37",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Jahitan",
+        "standard_pembelajaran": "1.1.1 1.1.2 1.1.3"
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Sampel mata jahitan asas",
+        "textbook_ref": "Buku Teks hlm. 38–47",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Jahitan",
+        "standard_pembelajaran": "2.1.1 2.1.2 2.1.3"
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Artikel jahitan dan hiasan",
+        "textbook_ref": "Buku Teks hlm. 48–53",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Jahitan",
+        "standard_pembelajaran": "3.1.1 3.1.2"
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "4 · Perkebunan",
+    "component": "Perkebunan",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Alatan kebun serta rutin selamat",
+        "textbook_ref": "Buku Teks hlm. 62–64",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Perkebunan",
+        "standard_pembelajaran": "1.1.1 1.1.2"
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Pilih biji benih dan susun langkah semaian",
+        "textbook_ref": "Buku Teks hlm. 65–69",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Perkebunan",
+        "standard_pembelajaran": "2.1.1 2.1.2"
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Tanam sayuran berdaun",
+        "textbook_ref": "Buku Teks hlm. 70–79",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Perkebunan",
+        "standard_pembelajaran": "3.1.1 3.1.2 3.1.3"
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Gred, timbang, rekod dan bungkus hasil",
+        "textbook_ref": "Buku Teks hlm. 80–82",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Perkebunan",
+        "standard_pembelajaran": "4.1.1 4.1.2 4.1.3"
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "5 · Penternakan",
+    "component": "Penternakan",
+    "printed_unit": 5,
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Pilih haiwan kesayangan dan keperluannya",
+        "textbook_ref": "Buku Teks hlm. 90–96",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Penternakan",
+        "standard_pembelajaran": "1.1.1 1.1.2 1.1.3"
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Keselamatan dan kebersihan ruang haiwan",
+        "textbook_ref": "Buku Teks hlm. 97–102",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Penternakan",
+        "standard_pembelajaran": "2.1.1 2.1.2"
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Kesejahteraan dan tanggungjawab menjaga haiwan",
+        "textbook_ref": "Buku Teks hlm. 103–108",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Penternakan",
+        "standard_pembelajaran": "3.1.1 3.1.2"
+      }
+    ]
+  }
+]

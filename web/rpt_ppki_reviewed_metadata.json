@@ -18,6 +18,38 @@
         ]
       },
       "flag": "CIKGULAJU_PPKI_PSK2_REVIEWED"
+    },
+    {
+      "year": 3,
+      "count": 27,
+      "units": 9,
+      "flag": "CIKGULAJU_PPKI_SK3_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_seni_kreatif_ppki_t3",
+      "label": "Pendidikan Seni Kreatif (PPKI)",
+      "pins": {
+        "docx": [
+          40480,
+          "f237fad5fffbc68ff650aa790ed01e71eec6238ae5b81e1f68e5ea6eecb45919",
+          "1f58a1178a133b0d6feecd278e9422dd8d070eb5d00c76b06ae10f64383b306e"
+        ],
+        "pdf": [
+          160672,
+          "a3931cb438fcfcbfcaa2fc6c20b24d5e53c86eb8f3efd9ee3dfff7b4980bf8a0",
+          "b57630661081b4a5de260db55f3eb4f736c16613edeb765c97b535ec9857adee"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          39424,
+          "e2a7f19209a32979ce62d094d00e4d6c63803f12bbc1e703c12b51fa1f4fb312",
+          "c3866f1ff92f35d80efc9fba4777de8cf5055a3801dbf2436a4c7a3f433e514b"
+        ],
+        "pdf": [
+          98608,
+          "2808fc2bca89af0c4af8d350191f15a9c8740cb3bfaa4458af14108d8ce69bfa",
+          "ad9d4d04bd59fdaecfebd4e383bdf10d65ba6b4e44db4039c10b8e8bddeb8d12"
+        ]
+      }
     }
   ],
   "pendidikan_jasmani_ppki": [
@@ -299,6 +331,38 @@
           92208,
           "a2a89092d75ad68dff499365f0d7fe9f0004cae6e919b8e6cbbdd2443e9bde19",
           "be28b295cdfbff74bb23886a65a08b68b858a7256d1015512994316f39a591e8"
+        ]
+      }
+    },
+    {
+      "year": 5,
+      "count": 28,
+      "units": 14,
+      "flag": "CIKGULAJU_PPKI_MORAL5_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_moral_ppki_t5",
+      "label": "Pendidikan Moral (PPKI)",
+      "pins": {
+        "docx": [
+          40544,
+          "0a20010ac0c45f76c2599bca347b04396fc12403a158632a263d50a868af3c0f",
+          "29c82afb035dca9b28d6a090aef00b4de0fd8e8afef9ae4d7eb29f69f08f0203"
+        ],
+        "pdf": [
+          166448,
+          "da221b59b2556b7efa095f0a2ca3ddd4f401d7f76689393083b1e0559bd5f4a7",
+          "9bf4b72043905a0a3984f996ff6b58bfc00f661e4c66301dc54285c876347a3a"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          40128,
+          "ef4ce6b1d2dbbe1735a11ea7ab831f0e1238cd32328c574c362da060b91d28d1",
+          "5601a051fc9d6f6fac76d767700a24669e8614df6be8b97b92c45cce58cb8888"
+        ],
+        "pdf": [
+          93296,
+          "4d8631e04204dff57ff8a7367ae18971a228eccfde8505db51a4015957d5be50",
+          "46f8fde9e8727b1715c95ff58e66ec9edc61e08d3247875b5f5fd51acba076bc"
         ]
       }
     }
@@ -766,6 +830,72 @@
           81808,
           "9fc2427bf5f1ae1c772421cfbd947dd7871d4e7cf15c98e357c5027385925117",
           "c9be1b60525a4726d2fdf91107d21cf15a4cb95035435a933f87a6f1b1732437"
+        ]
+      }
+    }
+  ],
+  "kemahiran_hidup_asas_ppki": [
+    {
+      "year": 5,
+      "count": 16,
+      "units": 5,
+      "flag": "CIKGULAJU_PPKI_KHA5_REVIEWED",
+      "stem": "rpt_ppki_kemahiran_hidup_asas_ppki_t5",
+      "label": "Kemahiran Hidup Asas (PPKI)",
+      "pins": {
+        "docx": [
+          39472,
+          "f4d0919443bdbced6f90c886500f1a23bcc34c80e80177d6fb70f8a1cadd6326",
+          "72245c22b1eb5d2036930ab328d73af7f9091a3d78b0e93ed10e5bda874463ab"
+        ],
+        "pdf": [
+          123072,
+          "e46bbcd6398390afc20b3b9d2f56093e189e3cef89b46cb266940878ea4f92aa",
+          "a754691c105dcdc2af81ccf71c6ff344a4b40bb9a2f5ab02707b9128f506ae1e"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          38464,
+          "7bd1d3687c9efe3e3428d87ce87232146d28f29e973c7f432d83844c4464bad1",
+          "29ca7820e0ee5e1608d22982e3401acf2730055090a451b21ed8b72894bf99f7"
+        ],
+        "pdf": [
+          70304,
+          "f2a061aeca9ec87fa0db53d3e6c77a243edcb42584547da497766106c3e7a5e3",
+          "80ae8e08661c5c9a6034f70fa036d0ee136ae30ee274af8a4fc45304b282c5d7"
+        ]
+      }
+    },
+    {
+      "year": 6,
+      "count": 17,
+      "units": 4,
+      "flag": "CIKGULAJU_PPKI_KHA6_REVIEWED",
+      "stem": "rpt_ppki_kemahiran_hidup_asas_ppki_t6",
+      "label": "Kemahiran Hidup Asas (PPKI)",
+      "pins": {
+        "docx": [
+          39504,
+          "9e3203b3b0a073e8e079de820d50556c9510fed86fffc4a8126d08f28ae24f06",
+          "c2215bd12590235a577f93e722996b91687e3f4a35cfc76825348924cba5eb15"
+        ],
+        "pdf": [
+          125424,
+          "82961138a54e92d654f2c9dbedcb3ef4ce8128fd543060cd92c3342d8b2a23db",
+          "c1d2f09a5422561c00cda54e94fcf292926206d19cb485477606bf6c2ae542c3"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          38560,
+          "0689754da14c78253cd37c365cb06b54e087d8a94361188662ce21a90ad36938",
+          "fd9f0f8c65d8e74d64411ec1ca10567702d38d29384bc2f023620ec37c41f863"
+        ],
+        "pdf": [
+          69712,
+          "2ca3ef7a5e23e23a3eadb23867efbac1c17daa92a6bb8e3d96f99a6fce7ed489",
+          "df46aa2c63b2e6e0c15bb2b8ed5e155e288411581134b341c94ac1566dd086b1"
         ]
       }
     }
