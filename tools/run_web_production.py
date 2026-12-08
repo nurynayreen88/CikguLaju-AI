@@ -64,6 +64,10 @@ from web.bm_kssr_y2_admin_review_20261204 import create_blueprint as create_bm_y
 app.register_blueprint(create_bm_y2_review())
 from web.matematik_sjkt_t2_review_web import bp as matematik_sjkt_t2_review_bp
 app.register_blueprint(matematik_sjkt_t2_review_bp)
+# Private review only; leave disabled outside isolated staging.
+if os.environ.get("CIKGULAJU_KP2027_BC_SJKC_REVIEW_ENABLED") == "1":
+    from web.kp2027_bc_sjkc_admin_review import create_blueprint as create_bc_sjkc_review
+    app.register_blueprint(create_bc_sjkc_review())
 from web.web_feedback_routes import bp as web_feedback_bp
 app.register_blueprint(web_feedback_bp)
 from web.web_admin_chat_routes import bp as web_admin_chat_bp
