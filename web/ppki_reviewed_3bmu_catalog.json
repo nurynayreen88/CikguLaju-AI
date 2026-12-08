@@ -1,0 +1,113 @@
+[
+  {
+    "value": "11",
+    "label": "Unit 11: Penjagaan Mata",
+    "lessons": [
+      {
+        "value": "057",
+        "label": "PdP 57 · Baca frasa bertema penjagaan mata",
+        "textbook_ref": "Buku Teks hlm. 59",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "058",
+        "label": "PdP 58 · Salin frasa daripada model bertulis",
+        "textbook_ref": "Buku Teks hlm. 60–61",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "059",
+        "label": "PdP 59 · Tulis frasa dengan kata mata",
+        "textbook_ref": "Buku Teks hlm. 62",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "060",
+        "label": "PdP 60 · Pindahkan kemahiran menulis frasa",
+        "textbook_ref": "Buku Teks hlm. 62",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "061",
+        "label": "PdP 61 · Soal jawab tentang nama jiran",
+        "textbook_ref": "Buku Teks hlm. 63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "062",
+        "label": "PdP 62 · Soal jawab tentang pekerjaan jiran",
+        "textbook_ref": "Buku Teks hlm. 64",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Pemakanan Seimbang",
+    "lessons": [
+      {
+        "value": "063",
+        "label": "PdP 63 · Baca frasa daripada senarai makanan",
+        "textbook_ref": "Buku Teks hlm. 65",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "064",
+        "label": "PdP 64 · Baca ayat tunggal tentang makanan",
+        "textbook_ref": "Buku Teks hlm. 66",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "065",
+        "label": "PdP 65 · Salin ayat tunggal dengan kemas",
+        "textbook_ref": "Buku Teks hlm. 67",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "066",
+        "label": "PdP 66 · Kukuhkan salinan ayat tunggal",
+        "textbook_ref": "Buku Teks hlm. 67",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "067",
+        "label": "PdP 67 · Cantum dan baca frasa dalam Uji Minda",
+        "textbook_ref": "Buku Teks hlm. 68",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
