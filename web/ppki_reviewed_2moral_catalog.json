@@ -1,0 +1,200 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Haiwan Kawan Kami",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Namakan haiwan di sekeliling kita",
+        "textbook_ref": "Buku Teks hlm. 1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Pilih cara menjaga ciptaan Tuhan",
+        "textbook_ref": "Buku Teks hlm. 2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Terangkan mengapa kita perlu menjaga",
+        "textbook_ref": "Buku Teks hlm. 3–4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Membantu Guru",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Apakah bantuan yang sesuai?",
+        "textbook_ref": "Buku Teks hlm. 5–6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Bantuan kecil, kesan besar",
+        "textbook_ref": "Buku Teks hlm. 5–6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Mari tunjuk cara membantu guru",
+        "textbook_ref": "Buku Teks hlm. 7–8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Saya Bertanggungjawab",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Rutin saya di sekolah",
+        "textbook_ref": "Buku Teks hlm. 9–10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Mengapa rutin sekolah penting?",
+        "textbook_ref": "Buku Teks hlm. 10–11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Saya boleh urus rutin sendiri",
+        "textbook_ref": "Buku Teks hlm. 9–12",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Berterima Kasih",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Lebih daripada satu cara",
+        "textbook_ref": "Buku Teks hlm. 13–14",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Apa yang berubah bila kita berterima kasih?",
+        "textbook_ref": "Buku Teks hlm. 14–15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Sampaikan penghargaan",
+        "textbook_ref": "Buku Teks hlm. 13–16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Tutur Kata Sopan",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Ucapan yang sesuai",
+        "textbook_ref": "Buku Teks hlm. 17–18",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Kata sopan memudahkan kita",
+        "textbook_ref": "Buku Teks hlm. 18–19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Lakonkan dialog sopan",
+        "textbook_ref": "Buku Teks hlm. 17, 19–20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Hormat pada Semua",
+    "lessons": [
+      {
+        "value": "016",
+        "label": "PdP 16 · Kenali, kemudian hormati",
+        "textbook_ref": "Buku Teks hlm. 21–22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Mengapa hormat itu penting?",
+        "textbook_ref": "Buku Teks hlm. 22–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Jejak hormat di sekolah",
+        "textbook_ref": "Buku Teks hlm. 21–24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

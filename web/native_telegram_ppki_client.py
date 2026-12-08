@@ -8,7 +8,7 @@ from zipfile import BadZipFile, ZipFile
 from web.native_telegram_rph_client import BlockRedirects, MAX_DOCUMENT, MIMES, NativeRPHUnavailable
 from web.native_verified_rpt_rph_client import _backend
 from web.rph_teacher_reflection import valid_teacher_fields
-from web.ppki_reviewed_release import MATH_SUBJECT, math_catalog, malay_extended_catalog
+from web.ppki_reviewed_release import MATH_SUBJECT, math_catalog, malay_extended_catalog, MORAL_SUBJECT, local_catalog
 
 SOURCE = "ppki-pengurusan-kehidupan-v1"
 SUBJECT = "PENGURUSAN_KEHIDUPAN_PPKI"
@@ -17,7 +17,8 @@ ENGLISH_LABEL = "Bahasa Inggeris (PPKI)"
 MALAY_SUBJECT = "BAHASA_MELAYU_PPKI"
 MALAY_LABEL = "Bahasa Melayu (PPKI)"
 MATH_LABEL = "Matematik (PPKI)"
-SUBJECTS = frozenset((SUBJECT, ENGLISH_SUBJECT, MALAY_SUBJECT, MATH_SUBJECT))
+MORAL_LABEL = "Pendidikan Moral (PPKI)"
+SUBJECTS = frozenset((SUBJECT, ENGLISH_SUBJECT, MALAY_SUBJECT, MATH_SUBJECT, MORAL_SUBJECT))
 COMPONENT = "pengurusan-diri"
 MANIPULATIVE_COMPONENT = "kemahiran-manipulatif"
 MANIPULATIVE_UNIT1 = "u01-kemahiran-manipulatif"
@@ -284,7 +285,17 @@ def get_options(kind, year, subject=None, component=None, unit=None):
                 pass
         if math_catalog(year):
             subjects.append({"value": MATH_SUBJECT, "label": MATH_LABEL})
+        for code, label in ((MORAL_SUBJECT, MORAL_LABEL), (MALAY_SUBJECT, MALAY_LABEL)):
+            if local_catalog(year, code):
+                subjects.append({"value": code, "label": label})
         return sorted(subjects, key=lambda item: item["label"].casefold())
+    if subject == MORAL_SUBJECT or (subject == MALAY_SUBJECT and year == 3):
+        if component not in (None, "") or kind not in ("units", "pdp"):
+            raise ValueError("Invalid PPKI local selection")
+        units = local_catalog(year, subject)
+        if kind == "units":
+            return [{"value": row["value"], "label": row["label"]} for row in units]
+        return next((entry["lessons"] for entry in units if entry["value"] == unit), [])
     if subject == MATH_SUBJECT:
         if year != 2 or component not in (None, "") or kind not in ("units", "pdp"):
             raise ValueError("Invalid PPKI Mathematics selection")
@@ -339,7 +350,7 @@ def accepted_unit(year, unit):
 
 
 def validate_selection(year, subject, unit, lesson):
-    if subject in (ENGLISH_SUBJECT, MALAY_SUBJECT, MATH_SUBJECT):
+    if subject in (ENGLISH_SUBJECT, MALAY_SUBJECT, MATH_SUBJECT, MORAL_SUBJECT):
         selected = next((row for row in get_options("pdp", year, subject, unit=unit) if row["value"] == lesson), None)
         if selected is None:
             raise ValueError("Invalid PPKI PdP")

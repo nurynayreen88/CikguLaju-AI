@@ -91,12 +91,27 @@ KEY_BMX = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_TEMAS_3_6_KEY"
 _RANGES_BMX = {'7': (32, 33, 34, 35, 36), '8': (37, 38, 39, 40, 41, 42), '9': (43, 44, 45, 46), '10': (47, 48, 49, 50, 51), '11': (52, 53, 54, 55, 56, 57), '12': (58, 59, 60, 61, 62, 63), '13': (64, 65, 66, 67, 68), '14': (69, 70, 71, 72, 73, 74), '15': (75, 76, 77, 78), '16': (79, 80, 81, 82, 83), '17': (84, 85, 86, 87, 88), '18': (89, 90, 91, 92, 93, 94, 95, 96, 97, 98)}
 _LOCK_BMX = {"cipher": "76f53e3321e4f9265b27febfe11e021e682df2aab3e94bc12ce8e204fd7fdd1b", "plain": "995061a2385214c847d33403f97dee6bc8ee5486069e96cd33a757489aa721dc", "size": 168512, "files": 67}
 _BMX_CATALOG_SHA256 = "adbd3c3b21b5d229d4457adef5a85fcb8f642d055590d56aa9c1b741bc9604ae"
+MORAL_SUBJECT = "PENDIDIKAN_MORAL_PPKI"
+FLAG_MORAL2 = "CIKGULAJU_PPKI_MORAL2_REVIEWED"
+KEY_MORAL2 = FLAG_MORAL2 + "_KEY"
+_RANGES_MORAL2 = {'1': (1, 2, 3), '2': (4, 5, 6), '3': (7, 8, 9), '4': (10, 11, 12), '5': (13, 14, 15), '6': (16, 17, 18)}
+_CAT_MORAL2 = 'f68b26825f7659215e241d48eec45bc3a7837b6af6aa1733e7f7b687e4358545'
+_LOCK_MORAL2 = {'cipher': 'a1881587a7833aa0b7215480945ffb61c4a9f5c80cd6207bc0b3e7045d3a70d6', 'plain': 'f54db05eaaf20220631877fa82359e2b6c65faf7515f412b38455ba733eadea1', 'size': 72096, 'files': 18}
+FLAG_BM3 = "CIKGULAJU_PPKI_BM3_REVIEWED"
+KEY_BM3 = FLAG_BM3 + "_KEY"
+_RANGES_BM3 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8, 9, 10, 11), '3': (12, 13, 14, 15, 16), '4': (17, 18, 19, 20, 21)}
+_CAT_BM3 = 'b3e99cbd3134a69633830c7d1a825536c26725579267cbe6d9ded012c47014fd'
+_LOCK_BM3 = {'cipher': 'abbe299f4a2ca3aed7dde71a58137138ac28bf3f10c3e9f931b3e347cc705750', 'plain': '2517060b450eb5db2511d4ba95fce7eb244de7ef7fc8eff2445de53152076744', 'size': 76592, 'files': 21}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
              "2bm": (FLAG_BM, KEY_BM, _RANGES_BM, _LOCK_BM),
              "2math": (FLAG_MATH, KEY_MATH, _RANGES_MATH, _LOCK_MATH),
-             "2bmx": (FLAG_BMX, KEY_BMX, _RANGES_BMX, _LOCK_BMX)}
+             "2bmx": (FLAG_BMX, KEY_BMX, _RANGES_BMX, _LOCK_BMX),
+             "2moral": (FLAG_MORAL2, KEY_MORAL2, _RANGES_MORAL2, _LOCK_MORAL2),
+             "3bm": (FLAG_BM3, KEY_BM3, _RANGES_BM3, _LOCK_BM3)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): "2moral", (3, MALAY_SUBJECT): "3bm"}
+_LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -111,7 +126,8 @@ def _release_id(selection):
         return "2bmx" if isinstance(unit, str) and unit in _RANGES_BMX else "2bm"
     if selection.get("subject") == MATH_SUBJECT and year == 2:
         return "2math"
-    return None
+    subject = selection.get("subject")
+    return _LOCAL_RELEASES.get((year, subject)) if isinstance(subject, str) else None
 
 def eligible(selection):
     lesson = selection.get("lesson")
@@ -155,7 +171,29 @@ def _malay_extended_catalog():
     return rows
 
 
-@lru_cache(maxsize=9)
+def local_catalog(year, subject):
+    if type(year) is not int:
+        return []
+    ident = _LOCAL_RELEASES.get((year, subject))
+    if ident is None or os.getenv(_RELEASES[ident][0]) != "1":
+        return []
+    if not re.fullmatch(r"[0-9a-f]{64}", os.getenv(_RELEASES[ident][1], "")):
+        return []
+    return _local_catalog(ident)
+
+
+@lru_cache(maxsize=2)
+def _local_catalog(ident):
+    raw = Path(__file__).with_name(f"ppki_reviewed_{ident}_catalog.json").read_bytes()
+    if len(raw) > 30_000 or sha256(raw).hexdigest() != _LOCAL_CATALOG_SHA[ident]:
+        raise ValueError("Wrong local PPKI catalogue")
+    rows = json.loads(raw)
+    if {u["value"]: tuple(int(r["value"]) for r in u["lessons"]) for u in rows} != _RELEASES[ident][2]:
+        raise ValueError("Wrong local PPKI lesson identities")
+    return rows
+
+
+@lru_cache(maxsize=11)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -208,7 +246,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
