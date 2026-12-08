@@ -1,0 +1,167 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Lukisan",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenali teknik lukisan",
+        "textbook_ref": "Buku Teks hlm. 7–9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Lakaran objek menjadi lukisan",
+        "textbook_ref": "Buku Teks hlm. 10–13",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Kemasan dan galeri lukisan",
+        "textbook_ref": "Buku Teks hlm. 14–17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Catan",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Kenali jenis catan",
+        "textbook_ref": "Buku Teks hlm. 20–24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Lakaran dan catan cat air",
+        "textbook_ref": "Buku Teks hlm. 25–26",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Kemasan dan galeri catan",
+        "textbook_ref": "Buku Teks hlm. 27–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Arca",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Arca estetik dan berfungsi",
+        "textbook_ref": "Buku Teks hlm. 34–39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Bina arca daripada lakaran",
+        "textbook_ref": "Buku Teks hlm. 40–42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Kemas, pusing dan pamer arca",
+        "textbook_ref": "Buku Teks hlm. 43–47",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Cetakan",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Kenali jenis cetakan",
+        "textbook_ref": "Buku Teks hlm. 54–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Lakaran dan cetakan berulang",
+        "textbook_ref": "Buku Teks hlm. 58–60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Kemasan dan galeri cetakan",
+        "textbook_ref": "Buku Teks hlm. 61–63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Portfolio",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Apakah portfolio seni?",
+        "textbook_ref": "Buku Teks hlm. 74",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Himpunkan proses dan karya",
+        "textbook_ref": "Buku Teks hlm. 75–77",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Bentang portfolio seni",
+        "textbook_ref": "Buku Teks hlm. 79–81",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

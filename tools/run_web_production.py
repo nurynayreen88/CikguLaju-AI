@@ -594,6 +594,8 @@ def _reviewed_ppki_smoke():
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 6, '1', '001', 'PPKI_PSSAS_Y6'),
         ('PENDIDIKAN_MUZIK_PPKI', 5, '1', '001', 'PPKI_MUZ_Y5'),
         ('PENDIDIKAN_MUZIK_PPKI', 6, '1', '001', 'PPKI_MUZ_Y6'),
+        ('PENDIDIKAN_SENI_VISUAL_PPKI', 5, '1', '001', 'PPKI_PSV_Y5'),
+        ('PENDIDIKAN_SENI_VISUAL_PPKI', 6, '1', '001', 'PPKI_PSV_Y6'),
         ('PENDIDIKAN_MUZIK_PPKI', 4, '1', '001', 'PPKI_MUZ_Y4'),
         ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
         ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),
@@ -629,10 +631,18 @@ def _reviewed_ppki_smoke():
         if not reviewed.enabled(selection):
             continue
         try:
-            units = reviewed.local_catalog(year, code)
-            if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
-                raise ValueError("Reviewed lesson missing from PPKI options")
-            reviewed.document(selection, "word")
+            # BM and English Year 2 predate the local-cohort catalogue.
+            # Verify the same lesson and the revised learning standard in its Word output.
+            revision_sp = {"PPKI_BM_Y2_SP324": "3.2.4", "PPKI_EN_Y2_SP322": "3.2.2"}.get(marker)
+            if revision_sp is None:
+                units = reviewed.local_catalog(year, code)
+                if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
+                    raise ValueError("Reviewed lesson missing from PPKI options")
+            word = reviewed.document(selection, "word")
+            if revision_sp is not None:
+                from docx import Document
+                if revision_sp not in Document(word).tables[1].cell(1, 1).text:
+                    raise ValueError("Wrong revised PPKI learning standard")
             print(marker + "_WORD_OK", flush=True)
             if reviewed.bm_bbm_title(year, code, unit, lesson):
                 for fmt in ("word", "pdf"):
