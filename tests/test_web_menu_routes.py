@@ -70,6 +70,14 @@ def test_menu_response_applies_installed_home_decorators(monkeypatch):
     links = MenuLinks()
     links.feed(root.get_data(as_text=True))
     assert links.links["teacher-tasks"] == "/menu/tugas-guru"
+    markup = root.get_data(as_text=True)
+    nav = markup.split('<nav class="sidebar-menu"', 1)[1].split('</nav>', 1)[0]
+    main, more = nav.split('id="sidebar-more"', 1)
+    assert main.index('data-web-view="account"') < main.index('data-web-view="guide"')
+    assert 'data-web-view="teacher-tasks"' not in main
+    assert 'data-web-view="teacher-tasks"' in more
+    assert markup.count('id="guide-payment"') == 1
+    assert 'Promosi Rakan Pembangun akan tamat' in markup
     assert links.links["daily-dashboard"] == "/menu/dashboard-harian"
     for path in links.links.values():
         assert client.get(path).data == root.data
