@@ -78,3 +78,22 @@ def test_transisi_anchor_supports_the_current_and_previous_markup():
     root = app.test_client().get("/").get_data(as_text=True)
     assert root.count(NAV_LINK_ANCHOR) == 1
     assert root.count(NAV_ANCHOR) == 0
+
+
+def test_email_ui_applies_to_main_and_direct_menu_routes(monkeypatch):
+    from flask import Flask
+    from web_v1_email_auth_ui import install, LOGIN_MARKER
+
+    service = Flask(__name__)
+    service.add_url_rule("/", "preview", lambda: f"<html><body>{LOGIN_MARKER}</body></html>")
+    service.add_url_rule("/menu/rph-pantas", "web_menu_page", lambda: f"<html><body>{LOGIN_MARKER}</body></html>")
+    service.add_url_rule("/elsewhere", "unrelated", lambda: f"<html><body>{LOGIN_MARKER}</body></html>")
+    monkeypatch.setenv("SUPABASE_PUBLISHABLE_KEY", "public-fixture")
+    install(service)
+    client = service.test_client()
+    home = client.get("/")
+    target = client.get("/menu/rph-pantas")
+    assert home.data == target.data
+    assert b'id="email-auth-login"' in target.data
+    assert b'/assets/email-auth.js' in target.data
+    assert b'id="email-auth-login"' not in client.get("/elsewhere").data
