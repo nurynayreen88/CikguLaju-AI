@@ -62,3 +62,38 @@ class EnglishVariantTypeTests(unittest.TestCase):
                 self.assertEqual(len(p),1);self.assertIn(expected[0],p[0].get_text())
                 self.assertEqual({s["color"] for b in p[0].get_text("dict")["blocks"] for l in b.get("lines",[]) for s in l["spans"] if s["text"].strip()},{0})
 
+
+    def test_textbook_line_spacing_preserves_word_and_layout(self):
+        d=Document(BytesIO(fixture()))
+        for _ in range(3):
+            p=d.add_paragraph(" ")
+            p.paragraph_format.line_spacing=Pt(5)
+            d.add_table(1,2).cell(0,1).text="Existing lesson text."
+        sink=BytesIO()
+        d.save(sink)
+        raw=sink.getvalue()
+        archive=BytesIO()
+        with ZipFile(archive,"w") as z:
+            z.writestr("fixture.docx",raw)
+        expected=["Original book reference and text."]
+        config={"supabase_url":"https://fixture.invalid","supabase_key":"not-a-key"}
+        for mod, flag, black in (
+            (sk,"CIKGULAJU_RPH_LINE_SPACING_KP2027_EN_SK_BOOK","CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_BOOK"),
+            (sjk,"CIKGULAJU_RPH_LINE_SPACING_KP2027_EN_SJK_BOOK","CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_SJK"),
+        ):
+            docs=[]
+            for enabled in ("0","1"):
+                with self.subTest(flag=flag,enabled=enabled), patch.dict(os.environ,{flag:enabled,black:"1"}):
+                    with patch.object(sk,"load_private",return_value=(archive.getvalue(),{1:{}})), patch.object(sk,"verify_member",return_value=raw), patch.object(sk,"personalize",return_value=(raw,expected)), patch.object(sjk,"rph_word",return_value=(raw,expected)), patch.object(sjk,"verify_rph",side_effect=lambda pdf,terms:pdf):
+                        word,pdf=mod.render_pair(1,{},config,converter=to_pdf)
+                    docs.append(Document(BytesIO(word)))
+                    with fitz.open(stream=pdf,filetype="pdf") as result:
+                        self.assertEqual(len(result),1)
+                        self.assertIn(expected[0],result[0].get_text())
+            before,after=docs
+            self.assertEqual(before.element.xpath(".//w:t/text()"),after.element.xpath(".//w:t/text()"))
+            self.assertEqual([p._p.xml for p in before.paragraphs],[p._p.xml for p in after.paragraphs])
+            self.assertEqual([r.xml for r in before.element.iter(qn("w:rPr"))],
+                             [r.xml for r in after.element.iter(qn("w:rPr"))])
+            for t in after.tables:
+                self.assertEqual(t.cell(0,1).paragraphs[0].paragraph_format.line_spacing,1.25)
