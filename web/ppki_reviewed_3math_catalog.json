@@ -1,0 +1,374 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Nombor",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal dan namakan nombor",
+        "textbook_ref": "Buku Teks hlm. 1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Lakarkan nombor dengan bentuk jelas",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Baca dan tulis dalam angka serta perkataan",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Bilang objek mengikut kumpulan sepuluh",
+        "textbook_ref": "Buku Teks hlm. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Kenal nilai tempat sa, puluh dan ratus",
+        "textbook_ref": "Buku Teks hlm. 6–7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Tentukan nilai digit",
+        "textbook_ref": "Buku Teks hlm. 8–9",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Susun rangkaian menaik",
+        "textbook_ref": "Buku Teks hlm. 10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Susun rangkaian menurun",
+        "textbook_ref": "Buku Teks hlm. 11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Semak kemahiran nombor di stesen",
+        "textbook_ref": "Buku Teks hlm. 12",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Tambah",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Gabung dua kumpulan tanpa pertukaran",
+        "textbook_ref": "Buku Teks hlm. 13–14",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Tukar ayat tambah dan bentuk lazim",
+        "textbook_ref": "Buku Teks hlm. 13–16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Tambah dua nombor dua digit tanpa pertukaran",
+        "textbook_ref": "Buku Teks hlm. 15–17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Tambah satu digit dengan pertukaran",
+        "textbook_ref": "Buku Teks hlm. 18",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Tambah dua nombor dua digit dengan pertukaran",
+        "textbook_ref": "Buku Teks hlm. 19–20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Jumlah tepat seratus",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Semak tambah dengan dan tanpa pertukaran",
+        "textbook_ref": "Buku Teks hlm. 22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Tolak",
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Asing dan tolak satu digit tanpa pertukaran",
+        "textbook_ref": "Buku Teks hlm. 23–24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Tukar ayat tolak dan bentuk lazim",
+        "textbook_ref": "Buku Teks hlm. 23–26",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Tolak dua digit tanpa pertukaran",
+        "textbook_ref": "Buku Teks hlm. 25–27",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Tolak satu digit dengan pertukaran",
+        "textbook_ref": "Buku Teks hlm. 28–29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Tolak dua digit dengan pertukaran",
+        "textbook_ref": "Buku Teks hlm. 30–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Semak kaedah tolak dan semak baki",
+        "textbook_ref": "Buku Teks hlm. 32",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Wang",
+    "lessons": [
+      {
+        "value": "023",
+        "label": "PdP 23 · Cam dan namakan RM20 serta RM50",
+        "textbook_ref": "Buku Teks hlm. 33–34",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Tulis nilai wang dalam dua bentuk",
+        "textbook_ref": "Buku Teks hlm. 35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Bina persamaan nilai syiling",
+        "textbook_ref": "Buku Teks hlm. 36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Bina persamaan wang kertas dan campuran",
+        "textbook_ref": "Buku Teks hlm. 37–38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Tambah nilai wang dengan unit yang sama",
+        "textbook_ref": "Buku Teks hlm. 39–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Tolak nilai wang dengan unit yang sama",
+        "textbook_ref": "Buku Teks hlm. 41–42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Pilih operasi dalam masalah wang",
+        "textbook_ref": "Buku Teks hlm. 43–45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Semak pengiraan dalam buku wang saku",
+        "textbook_ref": "Buku Teks hlm. 46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Masa dan Waktu",
+    "lessons": [
+      {
+        "value": "031",
+        "label": "PdP 31 · Kenal senggatan minit pada muka jam",
+        "textbook_ref": "Buku Teks hlm. 47–48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Padan 15, 30 dan 45 minit dengan pecahan jam",
+        "textbook_ref": "Buku Teks hlm. 48–49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Baca waktu suku, setengah dan tiga suku",
+        "textbook_ref": "Buku Teks hlm. 50–51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Tulis waktu dalam angka dan perkataan",
+        "textbook_ref": "Buku Teks hlm. 52–53",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Sebut nama bulan dalam setahun",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Susun bulan mengikut turutan",
+        "textbook_ref": "Buku Teks hlm. 55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "037",
+        "label": "PdP 37 · Lengkapkan rangkaian bulan",
+        "textbook_ref": "Buku Teks hlm. 56–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Semak jam dan bulan di dua stesen",
+        "textbook_ref": "Buku Teks hlm. 58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

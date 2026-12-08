@@ -297,7 +297,7 @@ def get_options(kind, year, subject=None, component=None, unit=None):
             return [{"value": row["value"], "label": row["label"]} for row in units]
         return next((entry["lessons"] for entry in units if entry["value"] == unit), [])
     if subject == MATH_SUBJECT:
-        if year != 2 or component not in (None, "") or kind not in ("units", "pdp"):
+        if year not in (2, 3) or component not in (None, "") or kind not in ("units", "pdp"):
             raise ValueError("Invalid PPKI Mathematics selection")
         units = math_catalog(year)
         if kind == "units":

@@ -39,6 +39,38 @@
         ]
       },
       "flag": "CIKGULAJU_PPKI_PJ2_REVIEWED"
+    },
+    {
+      "year": 3,
+      "label": "Pendidikan Jasmani (PPKI)",
+      "count": 21,
+      "units": 8,
+      "stem": "rpt_ppki_pendidikan_jasmani_ppki_t3",
+      "flag": "CIKGULAJU_PPKI_PJ3_REVIEWED",
+      "pins": {
+        "docx": [
+          39632,
+          "d1a077914c9b7220cc5fb61684b944c0959d2549f5559614c5accc6c097faf80",
+          "5ad39ac1a669edd8d716086511e5628cf4ba18d520d09793fa362d8a85fd946e"
+        ],
+        "pdf": [
+          130384,
+          "747950cb38d31713e3dc7f30adaa5f7f638def7eea087dd8cdb6f5d5f67eed21",
+          "10b1eccce948200097e2a92a7daa13c41d1c0cec824ca259576d7c70c38547b1"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          37248,
+          "46068325aaf9fcaf1259f41167c7153189243006e3d47d0140eaeaf36eccc148",
+          "c7b9a74005611b9a209baa1b46a8bc3335284a0761faf08fe08610db108be312"
+        ],
+        "pdf": [
+          35536,
+          "260b2fa4c68bca77e68976faa96c0036d82ca1ddfe8c6d25b569f559b0788461",
+          "95259d6d152498ad36ba5b6e22793aa49166f11c1606096874d842f4559dc27b"
+        ]
+      }
     }
   ],
   "pendidikan_teknologi_maklumat_komunikasi_ppki": [
@@ -237,6 +269,40 @@
         ]
       },
       "bbm_lessons": []
+    }
+  ],
+  "matematik_ppki": [
+    {
+      "year": 3,
+      "label": "Matematik (PPKI)",
+      "count": 38,
+      "units": 5,
+      "stem": "rpt_ppki_matematik_ppki_t3",
+      "flag": "CIKGULAJU_PPKI_MATH3_REVIEWED",
+      "pins": {
+        "docx": [
+          40704,
+          "f69faef0ac5e72c7c642e3cbc0d930e9c08f7561218e8cbe2ece2797689d0350",
+          "0f2ac774bd5d4a263715d8be038a091d4bbfcfc402c958fc66b5a653c81c0441"
+        ],
+        "pdf": [
+          182416,
+          "ace40c4f0f57ea8b05d1570885b31f0e7f9c59f6a8302999cf0f7e059bac9ba4",
+          "baec0364887d5067ab93ea8bdd1130fc41f23e7646683a3928783fed19f1214c"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          41744,
+          "0024dfb34db8257b1e14330f0a7b2be8fc26350a0da14287f10939e93a8ac2d8",
+          "4ebc3beaaee1ca756fe991635799faa91266ac1b37909f405d43a44f1b850a68"
+        ],
+        "pdf": [
+          266272,
+          "9a0de690254f5374b66bf121165a2a3a1c9d5155143a9741a0960cdbc841560b",
+          "39488843bdb43044ecf69a8c86adc2f5e5d12aec36460b1e7bc682abb8a1f1a3"
+        ]
+      }
     }
   ]
 }
