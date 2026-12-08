@@ -18,6 +18,7 @@ from pathlib import Path
 from flask import Blueprint, jsonify, send_file, request
 from primary_language_subjects import PRIMARY_LANGUAGE_SUBJECTS
 from web import native_telegram_ppki_client as ppki
+from web import rpt_ppki_bm_y2 as ppki_bm_rpt
 from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
 from web import kp2027_year1_rpt_revised_combined as kp_new
@@ -603,6 +604,10 @@ def create_all_rpt_blueprint(*,root=ROOT):
             })
         if ppki_years:
             data["subjects"].append({"code": ppki.RPT_CODE, "label": "Pengurusan Kehidupan", "years": ppki_years})
+        if ppki_bm_rpt.enabled():
+            data["subjects"].append(ppki_bm_rpt.catalog_entry(paid))
+            for key in ("total_rpt", "available_rpt", "total_display_choices"):
+                data[key] += 1
         return jsonify(data)
 
     @bp.get("/api/rpt/2027/kp2027/tahun-1/gabungan/<subject>.<fmt>")
@@ -778,11 +783,30 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Personalization-Allowed"] = "1"
         return response
 
+    def download_ppki_bm_rpt(year, fmt, account):
+        if not ppki_bm_rpt.enabled(year):
+            return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
+        if not _has_paid_access(account):
+            return jsonify({"error": "RPT PPKI memerlukan akses berbayar aktif."}), 403
+        try:
+            blob, digest, mime, name = ppki_bm_rpt.document(year, fmt)
+        except Exception:
+            return jsonify({"error": "RPT belum dapat disediakan. Sila cuba semula."}), 503
+        response = send_file(BytesIO(blob), as_attachment=True, conditional=False,
+                             mimetype=mime, download_name=name)
+        response.headers["X-RPT-Source-SHA256"] = digest
+        response.headers["X-RPT-Personalization-Allowed"] = "0"
+        if fmt == "docx":
+            response.headers["X-RPT-Word-Access"] = "paid-founder-only"
+        return response
+
     @bp.get("/api/rpt/2027/all/<subject>/<int:year>.docx")
     def download_kssr_word(subject,year):
         account,error=_account()
         if error is not None:
             return error
+        if subject == ppki_bm_rpt.CODE:
+            return download_ppki_bm_rpt(year, "docx", account)
         unified=_unified_entry(subject,year,root)
         if unified is not None:
             return _unified_response(subject,year,"docx",account,root,unified)
@@ -862,6 +886,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        if subject == ppki_bm_rpt.CODE:
+            return download_ppki_bm_rpt(year, "pdf", account)
         if subject in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:
             if year not in ppki.YEARS:
                 return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
