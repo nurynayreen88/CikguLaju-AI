@@ -1,4 +1,7 @@
 from io import BytesIO
+import os
+from unittest.mock import patch
+from docx.oxml.ns import qn
 import unittest
 from docx import Document
 from web.kp2027_math_sjkc_y1 import inventory, word_builder
@@ -27,6 +30,23 @@ class MathSJKCBMLayoutTest(unittest.TestCase):
             self.assertIn("hlm. "+row["textbook_pages"],txt,n)
             for sp in row["standards"]:
                 self.assertIn(clean(sp["code"]+" "+sp["text"]),txt,n)
+
+    def test_spacing_keeps_table_contents_and_spacing_between_tables(self):
+        lesson = next(iter(inventory().values()))
+        raw = BytesIO()
+        word_builder().rph_word(lesson, raw)
+        fields = parse_teacher_fields({})
+        with patch.dict(os.environ, {"CIKGULAJU_RPH_LINE_SPACING_KP2027_MATH_SJKC": "0"}):
+            before = Document(BytesIO(word_master(raw.getvalue(), lesson, fields)))
+        with patch.dict(os.environ, {"CIKGULAJU_RPH_LINE_SPACING_KP2027_MATH_SJKC": "1"}):
+            after = Document(BytesIO(word_master(raw.getvalue(), lesson, fields)))
+        self.assertEqual([p._p.xml for p in before.paragraphs], [p._p.xml for p in after.paragraphs])
+        self.assertEqual(before.element.xpath(".//w:t/text()"), after.element.xpath(".//w:t/text()"))
+        for table in after.tables:
+            for paragraph in table._tbl.iter(qn("w:p")):
+                if any((node.text or "").strip() for node in paragraph.iter(qn("w:t"))):
+                    self.assertEqual(paragraph.pPr.spacing.get(qn("w:line")), "276")
+                    self.assertEqual(paragraph.pPr.spacing.get(qn("w:lineRule")), "auto")
 
 if __name__=="__main__":
     unittest.main()

@@ -1,5 +1,6 @@
 """Compose the approved layout from the verified Mathematik SJKC Word master."""
 from io import BytesIO
+import os
 from docx import Document
 from web.kp2027_bm_sjkc_layout import compose
 
@@ -27,4 +28,8 @@ def word_master(raw, lesson, parsed):
         ("BBM","BBM"),
         ("Pentaksiran / PBD","Pentaksiran")
     ]
-    return compose(header,[(label,source[key]) for label,key in fields],source,parsed)
+    word = compose(header,[(label,source[key]) for label,key in fields],source,parsed)
+    if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_MATH_SJKC") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.15)
+    return word

@@ -1,5 +1,6 @@
 """Use the approved BM design with the locked Alam dan Manusia SJKC lesson."""
 from io import BytesIO
+import os
 from docx import Document
 from web.kp2027_bm_sjkc_layout import compose
 
@@ -19,4 +20,8 @@ def word_master(raw, lesson, parsed):
     rows=[first, *((k,source[k]) for k in ("Standard Pembelajaran","Objektif Pembelajaran","Kriteria Kejayaan")),
           ("EMK / Nilai",source["EMK"]),("PAK21 / KBAT",source["PAK21"]),
           ("BBM",bbm),("Pentaksiran / PBD",source["Pentaksiran"])]
-    return compose(header,rows,source,parsed)
+    word = compose(header,rows,source,parsed)
+    if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_ALAM_SJKC") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.5)
+    return word

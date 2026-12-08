@@ -1,4 +1,7 @@
 from io import BytesIO
+import os
+from unittest.mock import patch
+from docx.oxml.ns import qn
 import unittest
 from docx import Document
 from web.kp2027_alam_sjkc_y1 import inventory, word_builder
@@ -23,6 +26,23 @@ class SJKCBMLayoutTest(unittest.TestCase):
             self.assertIn("hlm. "+lesson["textbook_pages"],text)
             self.assertIn(lesson["objective"],text)
             self.assertIn(lesson["success_criteria"],text)
+
+    def test_spacing_changes_only_visible_cell_paragraph_baselines(self):
+        lesson = next(iter(inventory().values()))
+        raw = BytesIO()
+        word_builder().rph_word(lesson, raw)
+        fields = parse_teacher_fields({})
+        with patch.dict(os.environ, {"CIKGULAJU_RPH_LINE_SPACING_KP2027_ALAM_SJKC": "0"}):
+            before = Document(BytesIO(word_master(raw.getvalue(), lesson, fields)))
+        with patch.dict(os.environ, {"CIKGULAJU_RPH_LINE_SPACING_KP2027_ALAM_SJKC": "1"}):
+            after = Document(BytesIO(word_master(raw.getvalue(), lesson, fields)))
+        self.assertEqual([p._p.xml for p in before.paragraphs], [p._p.xml for p in after.paragraphs])
+        self.assertEqual(before.element.xpath(".//w:t/text()"), after.element.xpath(".//w:t/text()"))
+        for table in after.tables:
+            for paragraph in table._tbl.iter(qn("w:p")):
+                if any((node.text or "").strip() for node in paragraph.iter(qn("w:t"))):
+                    self.assertEqual(paragraph.pPr.spacing.get(qn("w:line")), "360")
+                    self.assertEqual(paragraph.pPr.spacing.get(qn("w:lineRule")), "auto")
 
 if __name__=="__main__":
     unittest.main()
