@@ -29,8 +29,8 @@ def test_menu_links_are_real_paths_and_use_the_logged_out_shell():
     assert root.status_code == 200
     page.feed(root.get_data(as_text=True))
     direct = {"/menu/" + path for path in _WEB_MENU_PATHS}
-    assert len(direct) == 18
-    assert set(page.links.values()) == direct - {"/menu/dashboard-harian", "/menu/tugas-guru"}
+    assert len(direct) == 19
+    assert set(page.links.values()) == direct - {"/menu/dashboard-harian", "/menu/tugas-guru", "/menu/transisi-tahun-1"}
     assert page.shortcut_paths.issubset(page.links.values())
     assert page.workspace_hidden
     for path in page.links.values():
@@ -122,3 +122,41 @@ def test_erph_is_only_in_more_menu_and_uses_existing_availability_gate():
     parser.feed(html)
     assert parser.seen == [("a", "/erph", True, ("sidebar-more",))]
     assert 'fetch("/api/erph/availability"' in html
+
+
+def test_transisi_panel_keeps_the_catalogue_and_files_behind_paid_access(monkeypatch):
+    from flask import Flask, request
+    from pathlib import Path
+    from web import transisi_review_web as transisi
+    import json
+    import re
+
+    fixture = Flask(__name__)
+    html = app.test_client().get("/").get_data(as_text=True)
+    path = Path(__file__).resolve()
+    # During preview overlay the immutable source manifest comes from the repo.
+    assert 'id="view-transisi"' in html
+    fixture.add_url_rule("/", "preview", lambda: html)
+    fixture.add_url_rule("/menu/transisi-tahun-1", "web_menu_page",
+                         lambda: fixture.view_functions["preview"]())
+    monkeypatch.setenv(transisi.LIVE_FLAG, "1")
+    transisi.install(fixture, check_paid=lambda: 200 if request.cookies.get("fixture_paid") == "1" else 401)
+    web = fixture.test_client()
+    for route in ["/", "/menu/transisi-tahun-1"]:
+        denied = web.get(route).get_data(as_text=True)
+        assert 'id="transisi-panel-data"' not in denied
+        assert 'id="transisi-tahun-1-entry"' not in denied
+    assert web.get("/transisi-tahun-1/muat-turun-semua").status_code == 401
+    web.set_cookie("fixture_paid", "1")
+    body = web.get("/menu/transisi-tahun-1").get_data(as_text=True)
+    assert 'href="/menu/transisi-tahun-1"' in body
+    assert 'data-web-view="transisi"' in body
+    assert '/assets/transisi-panel.js' in body
+    payload = re.search(r'<script type="application/json" id="transisi-panel-data">(.*?)</script>', body).group(1)
+    data = json.loads(payload)
+    assert len(data["rows"]) == 110
+    assert data["full"] == "/transisi-tahun-1/muat-turun-semua"
+    assert set(data["rows"][0]) == {"file", "phase", "theme", "title", "minutes", "worksheets", "templates", "parts"}
+    assert web.get("/transisi-tahun-1").status_code == 200  # Legacy bookmark.
+    assert "transisi_check" in web.get("/transisi-tahun-1").headers["Server-Timing"]
+    assert web.get("/transisi-tahun-1/muat-turun-pdp?fasa=invalid&tema=invalid&tajuk=missing&bahan=rph-word").status_code == 404

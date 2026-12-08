@@ -7,6 +7,8 @@ import json
 import os
 import re
 from secrets import token_urlsafe
+from time import perf_counter
+from jinja2.utils import htmlsafe_json_dumps
 from zipfile import ZipFile, BadZipFile
 
 from flask import Blueprint, Response, abort, make_response, redirect, render_template_string, request, send_file, url_for
@@ -15,6 +17,9 @@ FLAG = "CIKGULAJU_TRANSISI_REVIEW_ENABLED"
 LIVE_FLAG = "CIKGULAJU_TRANSISI_VARIASI_ENABLED"
 RELEASE = "variasi-20261207"
 RELEASE_MANIFEST = Path(__file__).resolve().parents[1] / "config" / "transisi_t1_variasi_release.json"
+PANEL_ASSET = Path(__file__).resolve().parents[1] / "web_v1_static_preview" / "transisi-panel.js"
+PANEL_PATH = "/menu/transisi-tahun-1"
+PANEL_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-entry" data-web-view="transisi" href="/menu/transisi-tahun-1" data-page-title="Transisi Tahun 1" aria-controls="view-transisi"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    ' 
 ROOT_ENV = "CIKGULAJU_TRANSISI_REVIEW_DIR"
 BASE = "/transisi-tahun-1"
 PHASES = ("Fasa Penyesuaian", "Fasa Kesediaan")
@@ -232,9 +237,15 @@ def install(app, check_admin=None, check_paid=None):
     def headers(r):
         r.headers.update({"Cache-Control":"private, no-store","Vary":"Cookie","X-Content-Type-Options":"nosniff"})
         return r
+    @bp.get("/assets/transisi-panel.js")
+    def panel_asset():
+        return send_file(PANEL_ASSET, mimetype="application/javascript", conditional=True)
+
     @bp.get(BASE)
     def menu():
+        started = perf_counter()
         root, rows = context()
+        checked = perf_counter()
         phase = request.args.get("fasa") or PHASES[0]
         if phase not in PHASES: abort(400)
         themes = list(dict.fromkeys(x["theme"] for x in rows.values() if x["phase"]==phase))
@@ -251,6 +262,10 @@ def install(app, check_admin=None, check_paid=None):
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
             full_ready=ready(root,FULL),bank_ready=ready(root,BANK))
         ans=Response(body,mimetype="text/html")
+        rendered = perf_counter()
+        ans.headers["Server-Timing"] = (
+            f"transisi_check;dur={(checked-started)*1000:.1f}, "
+            f"transisi_html;dur={(rendered-checked)*1000:.1f}")
         ans.headers["Content-Security-Policy"] = (
             f"default-src 'none'; style-src 'nonce-{nonce}'; script-src 'nonce-{nonce}';"
             " base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
@@ -319,8 +334,10 @@ def install(app, check_admin=None, check_paid=None):
         if request.method != "GET" or original.status_code != 200 or authorised() != 200:
             return original
         try:
-            if live(): _release_manifest()
-            else: _catalog(_root())
+            if live():
+                rows, assets = _release_manifest()
+            else:
+                _catalog(_root())
         except (ValueError,OSError,KeyError,TypeError):
             return original
         original.direct_passthrough=False
@@ -328,8 +345,30 @@ def install(app, check_admin=None, check_paid=None):
         anchor = next((candidate for candidate in (NAV_LINK_ANCHOR, NAV_ANCHOR)
                        if old.count(candidate) == 1), None)
         if anchor is not None:
-            original.set_data(old.replace(anchor, NAV_LINK + anchor, 1))
+            if live() and '</body>' in old and 'id="view-transisi"' in old:
+                # Labels and opaque catalogue keys only; access and storage
+                # verification stay on the existing download endpoints.
+                panel_data = {
+                    "phases": PHASES, "menu": PANEL_PATH,
+                    "download": url_for("transisi_review.single"),
+                    "full": url_for("transisi_review.full") if FULL in assets else None,
+                    "bank": url_for("transisi_review.bank") if BANK in assets else None,
+                    "rows": [{**{key: x[key] for key in (
+                        "file", "phase", "theme", "title", "minutes", "worksheets", "templates")},
+                        "parts": _parts(x)} for x in rows.values()],
+                }
+                payload = (
+                    '<script type="application/json" id="transisi-panel-data">'
+                    + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
+                    + '</script><script src="/assets/transisi-panel.js?v=20261208" defer></script>'
+                )
+                page = old.replace(anchor, PANEL_LINK + anchor, 1)
+                page = page.replace("</body>", payload + "</body>", 1)
+            else:
+                page = old.replace(anchor, NAV_LINK + anchor, 1)
+            original.set_data(page)
             original.headers.pop("ETag",None)
+            original.headers.pop("Last-Modified",None)
             original.headers["Vary"]="Cookie"
             original.headers["Cache-Control"]="private, no-store"
         return original
