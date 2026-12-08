@@ -50,5 +50,30 @@ class TableSpacingTest(unittest.TestCase):
                 self.assertEqual(p.paragraph_format.space_after.pt, 3)
                 self.assertIsNone(t.cell(0, 1).paragraphs[0].paragraph_format.line_spacing)
 
+    def test_dense_profiles_keep_text_and_capped_cell_padding(self):
+        from docx.oxml.ns import qn
+        d = Document()
+        d.add_paragraph("RANCANGAN PENGAJARAN HARIAN")
+        for _ in range(4):
+            t = d.add_table(1, 1)
+            t.cell(0, 0).text = "Kekalkan kandungan asal."
+            tc = t.cell(0, 0)._tc.get_or_add_tcPr()
+            tc.append(__import__("docx").oxml.parse_xml(
+                '<w:tcMar xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+                '<w:top w:w="75" w:type="dxa"/><w:bottom w:w="20" w:type="dxa"/>'
+                '</w:tcMar>'))
+        buf = BytesIO()
+        d.save(buf)
+        w = Document(BytesIO(apply_rph_line_spacing(
+            buf.getvalue(), line_spacing=1.15, max_body_v_padding_pt=1.75,
+            page_vertical_margins_pt=(21, 20))))
+        self.assertEqual(w.sections[0].top_margin.pt, 21)
+        self.assertEqual(w.sections[0].bottom_margin.pt, 20)
+        self.assertEqual([t.cell(0, 0).text for t in w.tables], ["Kekalkan kandungan asal."] * 4)
+        self.assertEqual([t._tbl.xpath(".//w:tcMar/w:top")[0].get(qn("w:w"))
+                          for t in w.tables], ["75", "35", "35", "35"])
+        self.assertTrue(all(t._tbl.xpath(".//w:tcMar/w:bottom")[0].get(qn("w:w")) == "20"
+                            for t in w.tables))
+
 if __name__=="__main__":
     unittest.main()
