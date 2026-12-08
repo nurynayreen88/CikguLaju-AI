@@ -550,20 +550,20 @@ def _reviewed_ppki_smoke():
     """Verify the newly admitted year without racing the initial worker boot."""
     from time import sleep
     from web import ppki_reviewed_release as reviewed
-    selection = {"year": 2, "subject": reviewed.MATH_SUBJECT, "unit": "1",
-                 "lesson": "001", "teacher": {"class": "Semakan", "date": "2027-01-12",
+    selection = {"year": 2, "subject": reviewed.MALAY_SUBJECT, "unit": "7",
+                 "lesson": "032", "teacher": {"class": "Semakan", "date": "2027-01-12",
                  "time": "08:00 - 09:00", "students": "12"}}
     if not reviewed.enabled(selection):
-        print("PPKI_REVIEWED_MATH_Y2_DISABLED", flush=True)
+        print("PPKI_REVIEWED_BM_Y2_TEMAS_3_6_DISABLED", flush=True)
         return
     sleep(15)
     try:
         from web import native_telegram_ppki_client as ppki
-        active = ppki.math_catalog(2)
-        if sum(len(unit["lessons"]) for unit in active) != 49:
-            raise ValueError("Unexpected Mathematics PPKI catalogue count")
+        active = ppki.malay_catalog(2)
+        if sum(len(unit["lessons"]) for unit in active) != 98:
+            raise ValueError("Unexpected Malay PPKI catalogue count")
         reviewed.document(selection, "word")
-        print("PPKI_REVIEWED_MATH_Y2_WORD_OK", flush=True)
+        print("PPKI_REVIEWED_BM_Y2_TEMAS_3_6_WORD_OK", flush=True)
         for attempt in range(2):
             try:
                 reviewed.document(selection, "pdf")
@@ -572,8 +572,8 @@ def _reviewed_ppki_smoke():
                 if attempt:
                     raise
                 sleep(8)
-        print("PPKI_REVIEWED_MATH_Y2_PDF_OK", flush=True)
+        print("PPKI_REVIEWED_BM_Y2_TEMAS_3_6_PDF_OK", flush=True)
     except Exception as exc:
-        print("PPKI_REVIEWED_MATH_Y2_SMOKE_FAILED", type(exc).__name__, flush=True)
+        print("PPKI_REVIEWED_BM_Y2_TEMAS_3_6_SMOKE_FAILED", type(exc).__name__, flush=True)
 
 Thread(target=_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()
