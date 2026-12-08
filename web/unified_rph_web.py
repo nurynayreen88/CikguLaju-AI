@@ -1679,6 +1679,10 @@ def create_blueprint():
                                     or (year == 6 and unit == ppki.UNIT1 and lesson in PPKI_YEAR6_AGENCY_LESSONS)
                                     or (year == 6 and unit == ppki.MANIPULATIVE_UNIT1 and lesson in PPKI_YEAR6_POETRY_LESSONS)):
             return year, sub, unit, lesson, None
+        if sub == ppki.MALAY_SUBJECT:
+            from web.ppki_reviewed_release import bm_kesenian_bbm_available
+            if bm_kesenian_bbm_available(year, sub, unit, lesson):
+                return year, sub, unit, lesson, None
         if sub == "SCIENCE":
             from web.native_textbook_references import SCIENCE_PAGES
             if year in SCIENCE_PAGES:
@@ -1729,6 +1733,14 @@ def create_blueprint():
                 return jsonify({"status": "SUMBER_DISAHKAN", "items": [{
                     "type": "worksheet", "title": "Latihan PdP — 3 aras + panduan guru",
                     "url": "/api/web/rph/worksheet-pdf?" + params, "action": "Download PDF"}]})
+            if sub == ppki.MALAY_SUBJECT:
+                from urllib.parse import urlencode
+                params = urlencode({"year": year, "subject": sub, "unit": unit, "lesson": token})
+                return jsonify({"status": "SUMBER_DISAHKAN", "items": [
+                    {"type": "ppki-bbm", "title": "BBM Dua Sumber Bacaan (" + label + ")",
+                     "url": "/api/web/rph/ppki-bbm/" + fmt + "?" + params, "action": "Muat Turun " + label}
+                    for fmt, label in (("word", "Word"), ("pdf", "PDF"))
+                ]})
             if sub == "ARAB":
                 from web.native_telegram_other_draft_client import draft_available
 
@@ -1945,6 +1957,27 @@ def create_blueprint():
         data, filename = result
         return send_file(BytesIO(data), mimetype="application/pdf",
                          as_attachment=True, conditional=False, download_name=filename)
+
+    @bp.get("/api/web/rph/ppki-bbm/<fmt>")
+    def ppki_bbm(fmt):
+        error = materials_access_error()
+        if error is not None:
+            return error
+        try:
+            from web.ppki_reviewed_release import bm_kesenian_bbm
+            year, sub, unit, token, _ = _extra_selection()
+            data = bm_kesenian_bbm(year, sub, unit, token, fmt)
+        except (ValueError, TypeError):
+            return jsonify({"error": "BBM belum tersedia untuk PdP ini"}), 404
+        except Exception:
+            return jsonify({"error": "Fail BBM belum dapat dicapai"}), 503
+        suffix = "docx" if fmt == "word" else "pdf"
+        mime = "application/vnd.openxmlformats-officedocument.wordprocessingml.document" if fmt == "word" else "application/pdf"
+        response = send_file(BytesIO(data), mimetype=mime,
+                             as_attachment=True, conditional=False,
+                             download_name="BBM-BM-PPKI-T3-PdP-037." + suffix)
+        response.headers["Cache-Control"] = "private, no-store"
+        return response
 
     @bp.get("/api/web/rph/worksheet-pdf")
     def worksheet_pdf():
