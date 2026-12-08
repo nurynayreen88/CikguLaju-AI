@@ -102,6 +102,16 @@ KEY_BM3 = FLAG_BM3 + "_KEY"
 _RANGES_BM3 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8, 9, 10, 11), '3': (12, 13, 14, 15, 16), '4': (17, 18, 19, 20, 21)}
 _CAT_BM3 = 'b3e99cbd3134a69633830c7d1a825536c26725579267cbe6d9ded012c47014fd'
 _LOCK_BM3 = {'cipher': 'abbe299f4a2ca3aed7dde71a58137138ac28bf3f10c3e9f931b3e347cc705750', 'plain': '2517060b450eb5db2511d4ba95fce7eb244de7ef7fc8eff2445de53152076744', 'size': 76592, 'files': 21}
+FLAG_MORAL2X = "CIKGULAJU_PPKI_MORAL2X_REVIEWED"
+KEY_MORAL2X = FLAG_MORAL2X + "_KEY"
+_RANGES_MORAL2X = {'7': (19, 20, 21), '9': (25, 26, 27), '10': (28, 29, 30)}
+_CAT_MORAL2X = 'f7e43758594482a4d19a4fb6f0185b74ab9df8de2011059aba75ca7561c5ac4c'
+_LOCK_MORAL2X = {'cipher': '274397a74e346d6d8d0b5d1f330486d2cb5e7281e759375c0dac0adf3c3a111f', 'plain': 'e17cfa2543dcccfa4f5f7f41f7f5b11b1a8ba5c874d9465b9b639707e4014d46', 'size': 54272, 'files': 9}
+FLAG_BM3X = "CIKGULAJU_PPKI_BM3X_REVIEWED"
+KEY_BM3X = FLAG_BM3X + "_KEY"
+_RANGES_BM3X = {'5': (22, 23, 24, 25, 26, 27), '6': (28, 29, 30, 31, 32, 33, 34)}
+_CAT_BM3X = '5315500eea6ad492b9c2493cfe464a13df3d6a8ef4e394d0bc62da4035573b96'
+_LOCK_BM3X = {'cipher': '5a5f53f8119e858d0315014e59904e604d500d4980fd756ed6929b6e03e0d1bd', 'plain': 'b17e8a116c072bfc5f80bb84f4e360e5b7c9c59ffaba10de2273a434ccb82a1b', 'size': 61616, 'files': 13}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
@@ -109,9 +119,12 @@ _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              "2math": (FLAG_MATH, KEY_MATH, _RANGES_MATH, _LOCK_MATH),
              "2bmx": (FLAG_BMX, KEY_BMX, _RANGES_BMX, _LOCK_BMX),
              "2moral": (FLAG_MORAL2, KEY_MORAL2, _RANGES_MORAL2, _LOCK_MORAL2),
-             "3bm": (FLAG_BM3, KEY_BM3, _RANGES_BM3, _LOCK_BM3)}
-_LOCAL_RELEASES = {(2, MORAL_SUBJECT): "2moral", (3, MALAY_SUBJECT): "3bm"}
-_LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3}
+             "3bm": (FLAG_BM3, KEY_BM3, _RANGES_BM3, _LOCK_BM3),
+             "2moralx": (FLAG_MORAL2X, KEY_MORAL2X, _RANGES_MORAL2X, _LOCK_MORAL2X),
+             "3bmx": (FLAG_BM3X, KEY_BM3X, _RANGES_BM3X, _LOCK_BM3X)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx"), (3, MALAY_SUBJECT): ("3bm", "3bmx")}
+_LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3,
+                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -127,7 +140,10 @@ def _release_id(selection):
     if selection.get("subject") == MATH_SUBJECT and year == 2:
         return "2math"
     subject = selection.get("subject")
-    return _LOCAL_RELEASES.get((year, subject)) if isinstance(subject, str) else None
+    if not isinstance(subject, str) or not isinstance(selection.get("unit"), str):
+        return None
+    return next((ident for ident in _LOCAL_RELEASES.get((year, subject), ())
+                 if selection["unit"] in _RELEASES[ident][2]), None)
 
 def eligible(selection):
     lesson = selection.get("lesson")
@@ -174,15 +190,15 @@ def _malay_extended_catalog():
 def local_catalog(year, subject):
     if type(year) is not int:
         return []
-    ident = _LOCAL_RELEASES.get((year, subject))
-    if ident is None or os.getenv(_RELEASES[ident][0]) != "1":
-        return []
-    if not re.fullmatch(r"[0-9a-f]{64}", os.getenv(_RELEASES[ident][1], "")):
-        return []
-    return _local_catalog(ident)
+    rows = []
+    for ident in _LOCAL_RELEASES.get((year, subject), ()):
+        flag, key, _, _ = _RELEASES[ident]
+        if os.getenv(flag) == "1" and re.fullmatch(r"[0-9a-f]{64}", os.getenv(key, "")):
+            rows.extend(_local_catalog(ident))
+    return rows
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=4)
 def _local_catalog(ident):
     raw = Path(__file__).with_name(f"ppki_reviewed_{ident}_catalog.json").read_bytes()
     if len(raw) > 30_000 or sha256(raw).hexdigest() != _LOCAL_CATALOG_SHA[ident]:
@@ -193,7 +209,7 @@ def _local_catalog(ident):
     return rows
 
 
-@lru_cache(maxsize=11)
+@lru_cache(maxsize=13)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -246,7 +262,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
@@ -273,6 +289,6 @@ def document(selection, fmt):
         return BytesIO(word)
     # The two new cohorts use a slightly longer budget for the shared remote
     # converter. Preserve the existing budget for previously released cohorts.
-    if _release_id(selection) in {"2moral", "3bm"}:
+    if _release_id(selection) in {"2moral", "3bm", "2moralx", "3bmx"}:
         return BytesIO(_pdf(word, timeout=29))
     return BytesIO(_pdf(word))
