@@ -1,0 +1,86 @@
+[
+  {
+    "value": "16",
+    "label": "Unit 16: Indah dan Nyaman",
+    "lessons": [
+      {
+        "value": "083",
+        "label": "PdP 83 · Ceritakan cara menjaga sungai",
+        "textbook_ref": "Buku Teks hlm. 88",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "084",
+        "label": "PdP 84 · Baca ayat tentang taman yang bersih",
+        "textbook_ref": "Buku Teks hlm. 89",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "085",
+        "label": "PdP 85 · Salin ayat tentang alam sekitar",
+        "textbook_ref": "Buku Teks hlm. 90",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "086",
+        "label": "PdP 86 · Lengkapkan ayat tentang lawatan",
+        "textbook_ref": "Buku Teks hlm. 91",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "17",
+    "label": "Unit 17: Sayangi Alam",
+    "lessons": [
+      {
+        "value": "088",
+        "label": "PdP 88 · Ceritakan langkah menanam",
+        "textbook_ref": "Buku Teks hlm. 93",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "089",
+        "label": "PdP 89 · Baca ayat tentang anak penyu",
+        "textbook_ref": "Buku Teks hlm. 94–95",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "090",
+        "label": "PdP 90 · Susun kata dan tulis ayat tentang tumbuhan",
+        "textbook_ref": "Buku Teks hlm. 96",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "091",
+        "label": "PdP 91 · Tulis ayat daripada kata tanaman",
+        "textbook_ref": "Buku Teks hlm. 97",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

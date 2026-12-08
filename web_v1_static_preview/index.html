@@ -2478,9 +2478,8 @@ const ppkiSubject="PENGURUSAN_KEHIDUPAN_PPKI";
 function canSelectRph(){
  if(isDlpRphSubject(subject.value))return dlpRphDownload();
  if(curriculum.value==="ppki")
-  return (["2","3","4","5","6"].includes(year.value)&&subject.value===ppkiSubject)||
-         (year.value==="2"&&["BAHASA_INGGERIS_PPKI","BAHASA_MELAYU_PPKI","MATEMATIK_PPKI","PENDIDIKAN_MORAL_PPKI"].includes(subject.value))||
-         (year.value==="3"&&subject.value==="BAHASA_MELAYU_PPKI");
+  return ["2","3","4","5","6"].includes(year.value)&&
+         subject.value.endsWith("_PPKI")&&subject.selectedIndex>0&&!subject.options[subject.selectedIndex].disabled;
  if(curriculum.value!=="kssr")return false;
  if(subject.value==="MATH_SJKC")return ["2","3"].includes(year.value);
  if(subject.value==="MATH_SJKT")return year.value==="2";
@@ -3495,7 +3494,8 @@ async function populateMaterialList(){
  const arabYear3=subject.value==="ARAB"&&year.value==="3";
  if((subject.value==="MATH"&&year.value==="2")||(subject.value==="BM"&&year.value==="2")||(subject.value==="ENGLISH"&&[2,3,4,5,6].includes(Number(year.value)))||arabYear3||
     subject.value==="MUZIK"||(subject.value===ppkiSubject&&["2","3","4","5","6"].includes(year.value))||
-    (subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&["7","8","9","10","11","12","13","14"].includes(currentLessonSourceUnit()))||
+    (subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&["7","8","9","10","11","12","13","14","15","16","17","18"].includes(currentLessonSourceUnit()))||
+    (subject.value==="PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI"&&year.value==="4")||
     (subject.value==="SCIENCE"&&[1,2,3,5,6].includes(Number(year.value)))){
   try{
    const params=new URLSearchParams({year:year.value,subject:subject.value,
@@ -3545,7 +3545,7 @@ async function populateMaterialList(){
         item.url.startsWith("/api/web/rph/science-textbook?");
     const originalEnglishBook=subject.value==="ENGLISH"&&item.action==="Buka Buku Asal"&&
         /^https:\/\/online\.anyflip\.com\/(?:rmzft\/wwgq|hykyg\/rrpd)\/mobile\/index\.html\?pageIndex=[1-9][0-9]{0,2}$/.test(item.url);
-    const ownPpkiBbm=subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&item.type==="ppki-bbm"&&
+    const ownPpkiBbm=((subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI"&&year.value==="4"))&&item.type==="ppki-bbm"&&
         /^\/api\/web\/rph\/ppki-bbm\/(word|pdf)\?/.test(item.url);
     if(!ownPpkiBbm&&!ownWorksheet&&!ownWorkbook&&!ownStudentBook&&!ownEnglishAudio&&!musicDownload&&!arabAudioDownload&&!ownScienceBook&&!originalEnglishBook&&!ppkiDownload&&!recordingPlayback&&!ppkiAudioPlayback)continue;
     list.append(materialRow(item.title,{ready:true,url:item.url,
@@ -3711,7 +3711,7 @@ let rptCatalog=null;
 let rptDownloading=false;
 
 function rptCurriculumFor(subject,year){
- if(subject==="pengurusan_kehidupan_ppki"||subject==="kemahiran_manipulatif_ppki"||subject==="bahasa_melayu_ppki"||subject==="bahasa_inggeris_ppki"||subject==="matematik_ppki")return "ppki";
+ if(subject.endsWith("_ppki"))return "ppki";
  if(year===1)return "kp2027";
  return "kssr";
 }

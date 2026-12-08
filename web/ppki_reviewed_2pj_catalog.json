@@ -1,0 +1,221 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Berjalan Sihatkan Badan",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Langkah di rumput dan pasir",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Jejak berair di bawah bimbingan",
+        "textbook_ref": "Buku Teks hlm. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Jejak berbatu yang rata",
+        "textbook_ref": "Buku Teks hlm. 6–8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Gerak Statik",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Ayun, kilas dan pusing di tempat",
+        "textbook_ref": "Buku Teks hlm. 12–14",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Rentak gerak berpasangan",
+        "textbook_ref": "Buku Teks hlm. 15–18",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Karnival Permainan",
+    "lessons": [
+      {
+        "value": "006",
+        "label": "PdP 6 · Baling objek lembut",
+        "textbook_ref": "Buku Teks hlm. 20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Golek ikut lorong",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Tendang ke pintu lebar",
+        "textbook_ref": "Buku Teks hlm. 22",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Tangkap dan serap daya",
+        "textbook_ref": "Buku Teks hlm. 23–24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Ayuh Berenang",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Yakin di ruang air selamat",
+        "textbook_ref": "Buku Teks hlm. 28–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Persediaan dan evidens bobbing",
+        "textbook_ref": "Buku Teks hlm. 32–34",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Bermain pada Waktu Senggang",
+    "lessons": [
+      {
+        "value": "012",
+        "label": "PdP 12 · Tarik upih dan peraturan selamat",
+        "textbook_ref": "Buku Teks hlm. 35–36, 38–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Ketingting dan semangat bermain",
+        "textbook_ref": "Buku Teks hlm. 37–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Malaysia Cergas",
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Badan mula panas",
+        "textbook_ref": "Buku Teks hlm. 42–47",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Badan kembali tenang",
+        "textbook_ref": "Buku Teks hlm. 48–50",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Kekal Cergas",
+    "lessons": [
+      {
+        "value": "016",
+        "label": "PdP 16 · Berjalan berterusan mengikut kemampuan",
+        "textbook_ref": "Buku Teks hlm. 52–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Litar gaya jalan dan komunikasi",
+        "textbook_ref": "Buku Teks hlm. 56–58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Membesar dengan Sihat",
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Ukur tinggi secara hormat",
+        "textbook_ref": "Buku Teks hlm. 60–61, 63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Timbang dengan betul dan jaga privasi",
+        "textbook_ref": "Buku Teks hlm. 62–65",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

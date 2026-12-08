@@ -1,0 +1,275 @@
+[
+  {
+    "value": "1",
+    "label": "Seni Visual · Unit 1: Seronoknya Melukis",
+    "component": "Seni Visual",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal media kering melalui tanda",
+        "textbook_ref": "Buku Teks hlm. 3–6",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.1.1 Mengenal dan menggunakan media kering"
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Teroka media basah",
+        "textbook_ref": "Buku Teks hlm. 7–9",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.1.2 Mengenal dan menggunakan media basah"
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Lukis bebas pada dua permukaan",
+        "textbook_ref": "Buku Teks hlm. 10–13",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.2.1 Melukis gambar pada kad manila dan kertas lukisan"
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Gambar rekaan dengan media kering",
+        "textbook_ref": "Buku Teks hlm. 14–15",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.3.1 Menghasilkan karya menggunakan media kering"
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Lukis gambar dengan media basah",
+        "textbook_ref": "Buku Teks hlm. 16–17",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.3.2 Menghasilkan karya menggunakan media basah"
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Warna utama dan campuran baharu",
+        "textbook_ref": "Buku Teks hlm. 18–25",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.4.1 Mengenal warna primer dan sekunder; 1.4.2 Mewarna gambar menggunakan warna primer dan sekunder"
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Seni Visual · Unit 2: Mari Berkreativiti",
+    "component": "Seni Visual",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Corak spontan melalui percikan",
+        "textbook_ref": "Buku Teks hlm. 27–30",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.1.1 Menamakan teknik membuat corak tidak terancang: tiupan, percikan dan renjisan; 2.1.2 Mengaplikasikan teknik untuk menghasilkan corak tidak terancang; 2.1.3 Menghasilkan corak tidak terancang dengan pelbagai teknik"
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Corak ulangan cap",
+        "textbook_ref": "Buku Teks hlm. 31–37",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.2.1 Menamakan media untuk corak terancang: jari, tapak tangan, keratan batang, tumbuh-tumbuhan semula jadi, percikan dan renjisan; 2.2.2 Mengetahui media untuk menghasilkan corak terancang; 2.2.3 Menghasilkan corak terancang menggunakan pelbagai media dengan teknik titisan dan capan"
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Projek corak sampul karya",
+        "textbook_ref": "Buku Teks hlm. 38–40",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.3.1 Mengenal pasti projek yang akan dihasilkan; 2.3.2 Menghasilkan projek"
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Seni Visual · Unit 3: Tiru Muka Saya",
+    "component": "Seni Visual",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Topeng watak yang dipegang",
+        "textbook_ref": "Buku Teks hlm. 42–47",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "3.1.1 Menyatakan teknik binaan topeng muka: mengoyak, menggunting, menebuk, menampal dan mengikat; 3.1.2 Mengaplikasikan teknik binaan mudah untuk menghasilkan topeng muka; 3.1.3 Menghasilkan topeng muka dengan pelbagai teknik"
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Seni Visual · Unit 4: Cintai Warisan Kita",
+    "component": "Seni Visual",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Batik resis krayon yang selamat",
+        "textbook_ref": "Buku Teks hlm. 49–54",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "4.1.1 Mengenali corak batik; 4.1.2 Mewarna corak batik; 4.1.3 Menghasilkan corak batik menggunakan teknik resis"
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Muzik · Unit 1: Sihat Malaysia",
+    "component": "Muzik",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "012",
+        "label": "PdP 12 · Dengar dan bergerak pada tempo lambat",
+        "textbook_ref": "Buku Teks hlm. 57–61",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "1.1.1 Memberi respons terhadap lagu yang didengar; 1.1.2 Memberi respons secara gerakan terhadap lagu yang diperdengarkan: tempo lambat"
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Gerak tempo cepat tanpa berlumba",
+        "textbook_ref": "Buku Teks hlm. 62–64",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "1.1.1 Memberi respons terhadap lagu yang didengar; 1.1.3 Memberi respons secara gerakan terhadap lagu yang diperdengarkan: tempo cepat"
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Muzik · Unit 2: Dunia Kreatifku",
+    "component": "Muzik",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Suara selesa dan kawal nafas",
+        "textbook_ref": "Buku Teks hlm. 66–71",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "2.1.1 Melakukan latihan pernafasan asas dengan pelbagai teknik; 2.1.2 Mengeluarkan suara perlahan dan kuat dalam posisi berdiri yang betul"
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Humming ikut tempo",
+        "textbook_ref": "Buku Teks hlm. 72–74",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "2.1.3 Menyanyi lagu mudah mengikut tempo secara humming"
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Muzik · Unit 3: Ikut Rentak",
+    "component": "Muzik",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "016",
+        "label": "PdP 16 · Perkusi badan dan bunyi kelas",
+        "textbook_ref": "Buku Teks hlm. 76–81",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "3.1.1 Menghasilkan bunyi dengan perkusi badan; 3.1.2 Memainkan perkusi daripada perkakasan persekitaran dalam kelas"
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Gabung dan jawab rentak",
+        "textbook_ref": "Buku Teks hlm. 82–86",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "3.1.3 Menghasilkan bunyi perkusi badan dan perkakasan dalam kelas"
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Muzik · Unit 4: Mindaku Segar",
+    "component": "Muzik",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Reaksi dan gerak bebas",
+        "textbook_ref": "Buku Teks hlm. 88–89",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "4.1.1 Menunjukkan reaksi yang sesuai terhadap lagu yang diperdengarkan; 4.2.1 Melakukan gerakan secara bebas"
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Tunjuk gerak seiring irama",
+        "textbook_ref": "Buku Teks hlm. 90–96",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "4.2.2 Melakukan gerakan mengikut irama lagu"
+      }
+    ]
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "value": "18",
+    "label": "Unit 18: Kitar dan Guna Semula",
+    "lessons": [
+      {
+        "value": "093",
+        "label": "PdP 93 · Ikut arahan mengasingkan bahan",
+        "textbook_ref": "Buku Teks hlm. 99",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "094",
+        "label": "PdP 94 · Baca ayat tentang hasil guna semula",
+        "textbook_ref": "Buku Teks hlm. 100",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "095",
+        "label": "PdP 95 · Salin ayat tentang sumbangan buku",
+        "textbook_ref": "Buku Teks hlm. 101",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "096",
+        "label": "PdP 96 · Padan kegunaan dan tulis ayat",
+        "textbook_ref": "Buku Teks hlm. 102",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "097",
+        "label": "PdP 97 · Tulis ayat tentang tindakan kitar semula",
+        "textbook_ref": "Buku Teks hlm. 103",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "098",
+        "label": "PdP 98 · Uji Minda: Cari kod dan tulis frasa",
+        "textbook_ref": "Buku Teks hlm. 104",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "099",
+        "label": "PdP 99 · Uji Minda: Baca kad ayat di stesen",
+        "textbook_ref": "Buku Teks hlm. 105",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "100",
+        "label": "PdP 100 · Uji Minda: Bina ayat tentang bilik bacaan",
+        "textbook_ref": "Buku Teks hlm. 106",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

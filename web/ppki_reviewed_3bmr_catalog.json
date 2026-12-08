@@ -1,0 +1,53 @@
+[
+  {
+    "value": "15",
+    "label": "Unit 15: Unit Beruniform",
+    "lessons": [
+      {
+        "value": "078",
+        "label": "PdP 78 · Baca ayat tentang petugas beruniform",
+        "textbook_ref": "Buku Teks hlm. 81",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "079",
+        "label": "PdP 79 · Salin ayat tentang perbarisan",
+        "textbook_ref": "Buku Teks hlm. 82–83",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "080",
+        "label": "PdP 80 · Lengkapkan dan tulis ayat tentang petugas",
+        "textbook_ref": "Buku Teks hlm. 84",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "081",
+        "label": "PdP 81 · Tulis ayat daripada kata rangsangan",
+        "textbook_ref": "Buku Teks hlm. 85",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "082",
+        "label": "PdP 82 · Uji Minda: Bina ayat daripada gambar",
+        "textbook_ref": "Buku Teks hlm. 86",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
