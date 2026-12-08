@@ -552,6 +552,11 @@ def _reviewed_ppki_smoke():
     from zipfile import ZipFile
     from io import BytesIO
 
+    from web.ppki_release_env import BUNDLE, _bundle
+    bundle_raw = os.environ.get(BUNDLE, "")
+    print(f"PPKI_REVIEW_SMOKE_START bundle_present={bool(bundle_raw)} "
+          f"bundle_entries={len(_bundle(bundle_raw))}", flush=True)
+
     # Verify exact RPT and shared BBM byte sources without logging in or charging anyone.
     for code, bank in REVIEWED_RPT_BANKS.items():
         for year in bank.rows:
@@ -579,6 +584,8 @@ def _reviewed_ppki_smoke():
         ('PENDIDIKAN_MORAL_PPKI', 4, '1', '001', 'PPKI_MORAL_Y4'),
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 5, '1', '001', 'PPKI_PSSAS_Y5'),
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 6, '1', '001', 'PPKI_PSSAS_Y6'),
+        ('PENDIDIKAN_MUZIK_PPKI', 5, '1', '001', 'PPKI_MUZ_Y5'),
+        ('PENDIDIKAN_MUZIK_PPKI', 6, '1', '001', 'PPKI_MUZ_Y6'),
         ('PENDIDIKAN_MUZIK_PPKI', 4, '1', '001', 'PPKI_MUZ_Y4'),
         ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
         ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),
@@ -636,7 +643,16 @@ def _reviewed_ppki_smoke():
             print(marker + "_SMOKE_FAILED", type(exc).__name__, flush=True)
 
 
-Thread(target=_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()
+def _trace_reviewed_ppki_smoke():
+    try:
+        _reviewed_ppki_smoke()
+        print("PPKI_REVIEW_SMOKE_DONE", flush=True)
+    except Exception as exc:
+        # Log the exception class only, never environment or document data.
+        print(f"PPKI_REVIEW_SMOKE_ABORT {type(exc).__name__}", flush=True)
+
+
+Thread(target=_trace_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()
 
 
 # Read-only smoke for this exact RPT; does not open a teacher account or issue credits.

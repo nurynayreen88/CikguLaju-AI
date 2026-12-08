@@ -520,6 +520,70 @@
           "df23b5b28726508890cdad733dbbc0d0a001540d137196815702ca5c37f400fb"
         ]
       }
+    },
+    {
+      "year": 5,
+      "count": 16,
+      "units": 6,
+      "flag": "CIKGULAJU_PPKI_MUSIC5_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_muzik_ppki_t5",
+      "label": "Pendidikan Muzik (PPKI)",
+      "pins": {
+        "docx": [
+          39200,
+          "445d35566ea41172bd88afb3818db0d66f226b7056593002683468e9df9f098a",
+          "7f3de51008274693b5ea5bc5919e7873ad3e7d09b0265e1b63fb6f0dde9fcf63"
+        ],
+        "pdf": [
+          117424,
+          "670b6be13187232e9bf517b8e2700d40a71eccff4aa48ed0f299d0a781723fc9",
+          "e06b205f07cf0d0a9e1ffa596edde77623c14e63c7092d0654d73b777f71c881"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          38896,
+          "0545c664090427db13f1235138c51218be68f8b6d7dee5a5f66ef8d7db4165df",
+          "1cbe2560afb5cbf513bc666e04fe3a5f1dab018d57838998792d04887baf04cc"
+        ],
+        "pdf": [
+          87008,
+          "01e6d4ea9438941918ba11c50c3ee14c4de20a97a6abe10154be09e568731a4c",
+          "b7edf13f5604964cc258224d62ccf6a4dd06aa90159c6869a07c517ebc29228f"
+        ]
+      }
+    },
+    {
+      "year": 6,
+      "count": 19,
+      "units": 6,
+      "flag": "CIKGULAJU_PPKI_MUSIC6_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_muzik_ppki_t6",
+      "label": "Pendidikan Muzik (PPKI)",
+      "pins": {
+        "docx": [
+          39392,
+          "f9b5849190d63aab79b355eaea8614f6230f5678d68d39995c7c3ad87aba6097",
+          "e34fa17313a85856b8cdc9d96df605f62a496905843492b0a9d70329bd7bd69a"
+        ],
+        "pdf": [
+          129104,
+          "7a45715410074237d5ccefa6348edbd4a13d0a959c3ad16da3bfadd66ccd3073",
+          "82257b180f85748343df8c978076ad9df56dd7732526b1b88deebce894583e07"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          39152,
+          "d116b73d130733806db8b35739284ef6a82eb37cfa2e6d49589e0889424c6ea6",
+          "820baf1b30278b485d70adecfe8da27a120c18f7363c9accea0e2fb83eef6024"
+        ],
+        "pdf": [
+          89632,
+          "fb3c354749df82335e15375a9d5c447111670a2948dbbf3340450d77772c486f",
+          "4bfd23004149a2d1116a6d513f46f6907e991ad8589bc64a621e50b23a7eae12"
+        ]
+      }
     }
   ],
   "pendidikan_sains_sosial_alam_sekitar_ppki": [
