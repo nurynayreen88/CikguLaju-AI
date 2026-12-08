@@ -1,6 +1,7 @@
 """Three-box layout for previously approved ordinary BM SK legacy Word masters."""
 from copy import deepcopy
 from io import BytesIO
+import os
 from docx import Document
 from docx.oxml.ns import qn
 from docx.shared import Pt
@@ -40,7 +41,11 @@ def format_word(raw):
     apply(d)
     out=BytesIO()
     d.save(out)
-    return out.getvalue()
+    word = out.getvalue()
+    if os.getenv('CIKGULAJU_RPH_LINE_SPACING_KP2027_BM_SK_LEGACY') == '1':
+        from web.rph_table_spacing import apply_rph_line_spacing, only_title_and_tables
+        word = apply_rph_line_spacing(only_title_and_tables(word))
+    return word
 
 def render(raw, fmt, converter=None):
     if fmt not in ("word", "pdf"):
