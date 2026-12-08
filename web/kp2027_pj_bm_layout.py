@@ -1,5 +1,6 @@
 """Approved CikguLaju BM layout applied to the already verified PJ SK Word."""
 from io import BytesIO
+import os
 import re
 
 from docx import Document
@@ -100,7 +101,11 @@ def word_master(raw, data):
     out.core_properties.title=f"Pendidikan Jasmani SK Tahun 1 - {title}"
     out.core_properties.author="CikguLaju"
     result=BytesIO();out.save(result)
-    return result.getvalue()
+    result_bytes=result.getvalue()
+    if os.getenv("CIKGULAJU_RPH_TITLE_TABLE_KP2027_PJ_SK")=="1":
+        from web.rph_table_spacing import apply_rph_line_spacing, only_title_and_tables
+        result_bytes=apply_rph_line_spacing(only_title_and_tables(result_bytes), line_spacing=1.2)
+    return result_bytes
 
 def render(raw,fmt,data,converter=None):
     if fmt not in ("word","pdf"):raise ValueError("Format RPH PJ tidak sah")
