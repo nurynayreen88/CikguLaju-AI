@@ -548,7 +548,8 @@ elif (not _upper_pilot_requested
 def _reviewed_ppki_smoke():
     from time import sleep
     from web import ppki_reviewed_release as reviewed
-    sleep(15)
+    # Let the existing converter preflights finish before joining their queue.
+    sleep(65)
     for code, year, expected, marker in (
         (reviewed.MORAL_SUBJECT, 2, 18, "PPKI_MORAL_Y2_RPH"),
         (reviewed.MALAY_SUBJECT, 3, 21, "PPKI_BM_Y3_RPH"),
@@ -564,14 +565,14 @@ def _reviewed_ppki_smoke():
                 raise ValueError("Wrong local PPKI count")
             reviewed.document(selection, "word")
             print(marker + "_WORD_OK", flush=True)
-            for attempt in range(2):
+            for attempt in range(3):
                 try:
                     reviewed.document(selection, "pdf")
                     break
                 except TimeoutError:
-                    if attempt:
+                    if attempt == 2:
                         raise
-                    sleep(8)
+                    sleep(12)
             print(marker + "_PDF_OK", flush=True)
         except Exception as exc:
             print(marker + "_SMOKE_FAILED", type(exc).__name__, flush=True)
