@@ -37,12 +37,20 @@ def _read(code, year, fmt, key, *, bbm=False):
     enc = b64decode(b"".join(raw.split()), validate=True)
     if len(enc) != size or sha256(enc).hexdigest() != encrypted_sha:
         raise ValueError("Wrong encrypted RPT")
-    output = subprocess.run(
-        ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
-         "-md", "sha256", "-pass", "env:PPKI_RPT_KEY"],
-        input=enc, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
-        timeout=12, check=True, env={"PPKI_RPT_KEY": key, "PATH": os.defpath},
-    ).stdout
+    # A cold Render instance may be busy with converter startup. Retry only
+    # the observed transient timeout; wrong keys or integrity failures still fail closed.
+    for attempt in range(2):
+        try:
+            output = subprocess.run(
+                ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
+                 "-md", "sha256", "-pass", "env:PPKI_RPT_KEY"],
+                input=enc, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                timeout=12, check=True, env={"PPKI_RPT_KEY": key, "PATH": os.defpath},
+            ).stdout
+            break
+        except subprocess.TimeoutExpired:
+            if attempt:
+                raise
     magic = b"%PDF-" if fmt == "pdf" else b"PK\x03\x04"
     if sha256(output).hexdigest() != plain_sha or not output.startswith(magic):
         raise ValueError("Wrong RPT content")
