@@ -168,8 +168,11 @@ def test_transisi_panel_keeps_the_catalogue_and_files_behind_paid_access(monkeyp
     payload = re.search(r'<script type="application/json" id="transisi-panel-data">(.*?)</script>', body).group(1)
     data = json.loads(payload)
     assert len(data["rows"]) == 110
+    assert [row["pdp_no"] for row in data["rows"]] == list(range(1, 111))
+    assert data["rows"][0]["title"] == "Nama dan tempat beg"
     assert data["full"] == "/transisi-tahun-1/muat-turun-semua"
-    assert set(data["rows"][0]) == {"file", "phase", "theme", "title", "minutes", "worksheets", "templates", "parts"}
+    assert set(data["rows"][0]) == {"file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no", "parts"}
     assert web.get("/transisi-tahun-1").status_code == 200  # Legacy bookmark.
+    assert "PdP 001 · Nama dan tempat beg" in web.get("/transisi-tahun-1").get_data(as_text=True)
     assert "transisi_check" in web.get("/transisi-tahun-1").headers["Server-Timing"]
     assert web.get("/transisi-tahun-1/muat-turun-pdp?fasa=invalid&tema=invalid&tajuk=missing&bahan=rph-word").status_code == 404

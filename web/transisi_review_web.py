@@ -92,7 +92,7 @@ def _validate_rows(data):
     if not isinstance(data, list) or len(data) != 110:
         raise ValueError("Incomplete transition catalogue")
     result = {}
-    for x in data:
+    for pdp_no, x in enumerate(data, start=1):
         f, phase, theme, title = (x[k] for k in ("file", "phase", "theme", "title"))
         refs, codes = x["worksheets"], x["templates"]
         if (not isinstance(f,str) or not FILE.fullmatch(f) or f in result
@@ -105,6 +105,7 @@ def _validate_rows(data):
             or type(x["bytes"]) is not int or not 1000 <= x["bytes"] <= 32_000_000):
             raise ValueError("Invalid transition catalogue entry")
         result[f] = {k:x[k] for k in ("file","phase","theme","title","minutes","worksheets","templates","bytes")}
+        result[f]["pdp_no"] = pdp_no
     if len({(x["phase"],x["theme"]) for x in result.values()}) != 20:
         raise ValueError("Incomplete thematic index")
     return result
@@ -174,7 +175,7 @@ button{margin-top:12px}.msg{font-size:.94rem;color:#414f4c}.note{background:#eef
 <form method="get" id="pick">
 <label for="phase">Fasa</label><select name="fasa" id="phase">{% for p in phases %}<option{% if p==phase %} selected{% endif %}>{{p}}</option>{% endfor %}</select>
 <label for="theme">Tema</label><select name="tema" id="theme">{% for t in themes %}<option{% if t==theme %} selected{% endif %}>{{t}}</option>{% endfor %}</select>
-<label for="title">Tajuk PdP</label><select name="tajuk" id="title"><option value="">Pilih tajuk</option>{% for row in items %}<option value="{{row.file}}"{% if selected and row.file==selected.file %} selected{% endif %}>{{row.title}}</option>{% endfor %}</select>
+<label for="title">Tajuk PdP</label><select name="tajuk" id="title"><option value="">Pilih tajuk</option>{% for row in items %}<option value="{{row.file}}"{% if selected and row.file==selected.file %} selected{% endif %}>PdP {{ "%03d"|format(row.pdp_no) }} · {{row.title}}</option>{% endfor %}</select>
 <button type="submit">Lihat bahan</button>
 </form>
 {% if selected %}<div class="note"><p><strong>{{selected.title}}</strong> · {{selected.minutes}} minit{% if selected.minutes==60 %} (dua waktu){% endif %}</p>
@@ -354,13 +355,13 @@ def install(app, check_admin=None, check_paid=None):
                     "full": url_for("transisi_review.full") if FULL in assets else None,
                     "bank": url_for("transisi_review.bank") if BANK in assets else None,
                     "rows": [{**{key: x[key] for key in (
-                        "file", "phase", "theme", "title", "minutes", "worksheets", "templates")},
+                        "file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no")},
                         "parts": _parts(x)} for x in rows.values()],
                 }
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-panel.js?v=20261208" defer></script>'
+                    + '</script><script src="/assets/transisi-panel.js?v=pdp-20261208" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)
