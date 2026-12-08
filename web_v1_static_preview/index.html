@@ -886,10 +886,10 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <button type="button" class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page"><span aria-hidden="true">📖</span> Panduan</button>
     <button type="button" class="sidebar-tab" data-web-view="account" aria-controls="view-account"><span aria-hidden="true">👤</span> Profil &amp; Akses</button>
     <button type="button" class="sidebar-tab" data-web-view="today" aria-controls="view-today"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></button>
-    <button type="button" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</button>
     <button type="button" class="sidebar-tab" data-web-view="rph" aria-controls="view-rph"><span aria-hidden="true">📘</span> Sediakan RPH</button>
+    <button type="button" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</button>
     <button type="button" class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt"><span aria-hidden="true">📅</span> RPT 2027</button>
-    <button type="button" class="sidebar-tab" data-web-view="payment" aria-controls="view-payment"><span aria-hidden="true">🏆</span> Rakan Pembangun</button>
+    <button type="button" class="sidebar-tab" data-web-view="payment" aria-controls="view-payment"><span aria-hidden="true">💳</span> Bayaran &amp; Status</button>
     <button type="button" class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs"><span aria-hidden="true">📚</span> Dokumen Kurikulum</button>
     <button type="button" class="sidebar-tab" data-web-view="calendar" aria-controls="view-calendar"><span aria-hidden="true">🗓️</span> Kalendar Akademik</button>
     <details class="sidebar-more" id="sidebar-more">
@@ -1866,8 +1866,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <p>Gunakan <strong>Rekod PBD</strong> untuk menyimpan senarai murid dan merekod pentaksiran. Buka <strong>RPH Aktiviti Khas</strong> untuk bahan Transisi Tahun 1 dan aktiviti selepas tamat sukatan.</p>
  </details>
  <details>
-  <summary>Rakan Pembangun</summary>
-  <p>Buka <strong>Rakan Pembangun</strong> untuk menyemak tawaran semasa. Jika penyertaan dibuka, buat bayaran melalui pilihan yang dipaparkan dan muat naik resit untuk semakan admin. Semak status di halaman yang sama.</p>
+  <summary>Bayaran &amp; Status</summary>
+  <p>Buka <strong>Bayaran &amp; Status</strong> untuk menyemak tawaran semasa. Jika penyertaan dibuka, buat bayaran melalui pilihan yang dipaparkan dan muat naik resit untuk semakan admin. Semak status di halaman yang sama.</p>
  </details>
 </section>
 </div>
@@ -2057,6 +2057,7 @@ document.querySelectorAll("[data-guide-view]").forEach(button=>button.addEventLi
    document.querySelector("main.panel").hidden=true;
    document.getElementById("workspace").hidden=false;
    applyRphAccount(account);
+   void revealErphMenu();
    loadTeacherProfile();
    loadRptCatalog();
    loadTeacherClasses();
@@ -4032,10 +4033,15 @@ rphPdf.addEventListener("click",()=>generateRphFile("pdf"));
 document.getElementById("logout").addEventListener("click",async()=>{await fetch("/api/auth/telegram/logout",{method:"POST",credentials:"same-origin"});location.reload();});
 
 
-(()=>{const entry=document.getElementById('erph-private-entry');if(!entry)return;
- entry.addEventListener('click',()=>location.assign('/erph'));
- fetch('/api/erph/availability',{credentials:'same-origin',cache:'no-store'}).then(async r=>{if(r.ok&&(await r.json()).enabled===true)entry.hidden=false;}).catch(()=>{});
-})();
+// The side-menu shortcut is shown only after the server confirms access.
+document.getElementById("erph-private-entry").addEventListener("click",()=>location.assign("/erph"));
+async function revealErphMenu(){
+ const entry=document.getElementById("erph-private-entry");
+ try{
+  const response=await fetch("/api/erph/availability",{credentials:"same-origin",cache:"no-store"});
+  if(response.ok&&(await response.json()).enabled===true)entry.hidden=false;
+ }catch(_error){/* Leave the shortcut hidden if access could not be verified. */}
+}
 
 </script>
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
