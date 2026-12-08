@@ -1,0 +1,68 @@
+[
+  {
+    "value": "13",
+    "label": "Unit 13: Saya Bersederhana",
+    "lessons": [
+      {
+        "value": "037",
+        "label": "PdP 37 · Ambil bahan mengikut keperluan",
+        "textbook_ref": "Buku Teks hlm. 55–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Kebaikan menggunakan bahan secukupnya",
+        "textbook_ref": "Buku Teks hlm. 57–59",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Tunjuk cara berkongsi bahan tanpa berlebihan",
+        "textbook_ref": "Buku Teks hlm. 58–60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 14: Toleransi dengan Rakan",
+    "lessons": [
+      {
+        "value": "040",
+        "label": "PdP 40 · Pilih cara bertolak ansur dengan rakan",
+        "textbook_ref": "Buku Teks hlm. 61–62",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Terangkan manfaat bertolak ansur",
+        "textbook_ref": "Buku Teks hlm. 62–64",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Lakonkan giliran secara bertolak ansur",
+        "textbook_ref": "Buku Teks hlm. 64–66",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
