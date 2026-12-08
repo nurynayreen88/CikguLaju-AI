@@ -874,6 +874,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
                                 + "_".join(str(unit) for unit in unit_numbers) + "_2027.pdf")
             except ppki.NativeRPHUnavailable:
                 return jsonify({"error": "PDF RPT PPKI belum dapat dihubungi."}), 503
+            from web.rpt_ppki_cover_20261208 import apply_approved_cover
+            document = apply_approved_cover(document, year, manipulative=subject == ppki.RPT_MANIPULATIVE_CODE)
             response = send_file(document, mimetype="application/pdf", as_attachment=True, conditional=False,
                                  download_name=filename)
             response.headers["X-RPT-Source-SHA256"] = hashlib.sha256(document.getvalue()).hexdigest()

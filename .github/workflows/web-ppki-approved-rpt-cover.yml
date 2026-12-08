@@ -1,0 +1,24 @@
+name: Web PPKI RPT cover QA
+on:
+  pull_request:
+    paths:
+      - 'web/rpt_2027_all_http.py'
+      - 'web/rpt_ppki_cover_20261208.py'
+      - 'rpt_2027/ppki_covers/**'
+      - 'tests/test_rpt_ppki_approved_cover_20261208.py'
+      - '.github/workflows/web-ppki-approved-rpt-cover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ppki-cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Flask requests python-docx reportlab PyMuPDF Pillow pypdf
+      - run: python -m unittest discover -s tests -p test_rpt_ppki_approved_cover_20261208.py -v
+      - run: python -m unittest discover -s tests -p test_ppki_web.py -v
