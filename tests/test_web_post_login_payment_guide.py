@@ -71,10 +71,19 @@ class PostLoginPaymentGuide(unittest.TestCase):
                   const a=document.querySelector('#guide-payment a').getBoundingClientRect();
                   return r.left>=0 && r.right<=innerWidth && a.height>=44;
                 }'''))
+                profile=page.get_by_role("region",name="Lengkapkan profil, mudahkan penyediaan RPH")
+                expect(profile).to_be_visible()
+                expect(profile).to_contain_text("daripada jadual")
+                profile_link=profile.get_by_role("link",name="Buka Profil & Akses")
+                expect(profile_link).to_have_attribute("href","/menu/profil")
+                profile_link.click()
+                expect(page.locator("#view-account")).to_be_visible()
+                expect(page.locator("#view-account-heading")).to_be_focused()
                 for view in ("rph", "rpt", "chat"):
                     page.locator(f'aside [data-web-view="{view}"]').click()
                     expect(page.locator(f"#view-{view}")).to_be_visible()
                     expect(card).to_be_visible()
+                    expect(profile).to_be_visible()
                 self.assertEqual(calls, [])
                 page.get_by_role("link",name="Buka Bayaran & Status").click()
                 expect(page.locator("#view-payment")).to_be_visible()
@@ -82,6 +91,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
                 expect(card).to_be_visible()
                 info=page.get_by_role("region",name="Langganan untuk pengguna baharu")
                 expect(info).to_be_visible()
+                expect(profile).to_be_visible()
                 expect(info).to_contain_text("Kod QR DuitNow kekal sama")
                 for rate in ("RM10", "RM80", "RM60"):
                     expect(info).to_contain_text(rate)
@@ -109,6 +119,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
         page,calls=self.launch(390,logged=False)
         expect(page.locator("#login-status")).to_contain_text("belum diaktifkan")
         expect(page.get_by_role("region",name="Promosi Rakan Pembangun akan tamat")).to_be_hidden()
+        expect(page.locator("#profile-banner")).to_be_hidden()
         self.assertEqual(calls,[])
 
 if __name__=="__main__":
