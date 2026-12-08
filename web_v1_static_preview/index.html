@@ -349,6 +349,16 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 #rakan-progress-fill{height:100%;width:0%;background:#168f82;border-radius:100px;transition:width .3s ease}
 .rakan-only-plan{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-weight:750;color:#174b47;padding:15px;border:1px solid #b8dad3;background:#eaf7f2;border-radius:12px;margin-bottom:12px}
 .rakan-only-plan strong{font-size:1.15rem}
+/* Post-login payment guidance; opens the existing payment/status view. */
+.guide-payment{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin:0 0 14px;padding:15px 16px;border:1px solid #b7d9d1;border-radius:14px;background:#eef8f4;color:#174b47}
+.guide-payment[hidden]{display:none!important}
+.guide-payment-copy{min-width:0;flex:1 1 300px}
+.guide-payment h2{margin:0 0 5px;font-size:1.1rem;color:#174b47}
+.guide-payment p{margin:0;line-height:1.45}
+.guide-payment p+p{margin-top:6px;font-size:.89rem}
+.guide-payment button{min-height:44px;max-width:100%;padding:8px 14px;border:1px solid #085d51;border-radius:10px;background:#0b675a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.guide-payment button:hover{background:#08574d}
+.guide-payment button:focus-visible{outline:3px solid #225d83;outline-offset:3px}
 /* Phone navigation keeps the main choices in view and expands the rest on demand. */
 @media screen and (max-width:760px){
   .wrap{width:100%;max-width:100%;padding:12px 12px 24px}
@@ -850,6 +860,14 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 </details>
 <button type="button" id="web-chat-alert" class="web-chat-alert" hidden>🔔 <span id="web-chat-alert-text">Mesej baharu daripada admin</span> · Buka Chat</button>
+<section class="guide-payment" id="guide-payment" aria-labelledby="guide-payment-heading" hidden>
+  <div class="guide-payment-copy">
+    <h2 id="guide-payment-heading">Cara Bayar</h2>
+    <p><strong>Rakan Pembangun:</strong> Semak tawaran semasa, bayar melalui QR DuitNow atau pautan Touch ’n Go yang dipaparkan, kemudian hantar resit di Web.</p>
+    <p>Dah bayar? Semak status di halaman yang sama. Jangan bayar sekali lagi.</p>
+  </div>
+  <button type="button" data-guide-view="payment" aria-controls="view-payment">Buka Bayaran &amp; Status</button>
+</section>
 <div class="app-shell">
 <aside class="app-sidebar" aria-label="Navigasi CikguLaju Web">
   <div class="sidebar-brand"><div class="sidebar-teacher"><strong id="sidebar-teacher-name">Cikgu</strong><span id="sidebar-school-name">Ruang Guru</span></div></div>
@@ -1972,6 +1990,7 @@ function showWebView(name){
  if(!webViews.has(name))return;
  const targetButton=webViewButtons.find(button=>button.dataset.webView===name);
  if(targetButton?.hidden)return;
+ document.getElementById("guide-payment").hidden=name!=="guide";
  sidebarMore.open=sidebarMore.contains(targetButton);
  if(name!=="today")restoreRphEditor();
  for(const [key,id] of webViews){
