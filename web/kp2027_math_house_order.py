@@ -88,8 +88,9 @@ def word_master(raw, fields):
     out=BytesIO();d.save(out)
     result_bytes=out.getvalue()
     if os.getenv("CIKGULAJU_RPH_TITLE_TABLE_KP2027_MATH_SK")=="1":
-        from web.rph_table_spacing import only_title_and_tables
-        result_bytes=only_title_and_tables(result_bytes)
+        from web.rph_table_spacing import apply_rph_line_spacing, only_title_and_tables
+        result_bytes=apply_rph_line_spacing(only_title_and_tables(result_bytes),
+                                           line_spacing=1.2, max_body_v_padding_pt=2.25)
     return result_bytes
 
 

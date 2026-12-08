@@ -50,7 +50,8 @@ def only_title_and_tables(raw, *, title_only=True, header_gap=True):
 RPH_LINE_SPACING = 1.5
 
 
-def apply_rph_line_spacing(raw: bytes, *, line_spacing: float = RPH_LINE_SPACING) -> bytes:
+def apply_rph_line_spacing(raw: bytes, *, line_spacing: float = RPH_LINE_SPACING,
+                           max_body_v_padding_pt=None, page_vertical_margins_pt=None) -> bytes:
     """Preserve table geometry, fonts, language, paragraphs and the section gaps."""
     doc = Document(BytesIO(raw))
     tables = doc.element.body.findall(qn("w:tbl"))
@@ -63,6 +64,17 @@ def apply_rph_line_spacing(raw: bytes, *, line_spacing: float = RPH_LINE_SPACING
             spacing = element.get_or_add_pPr().get_or_add_spacing()
             spacing.set(qn("w:line"), str(round(line_spacing * 240)))
             spacing.set(qn("w:lineRule"), "auto")
+    if max_body_v_padding_pt is not None:
+        cap = round(max_body_v_padding_pt * 20)
+        for table in tables[1:]:
+            for margin in table.xpath(".//w:tcMar/w:top | .//w:tcMar/w:bottom"):
+                if margin.get(qn("w:type")) == "dxa":
+                    margin.set(qn("w:w"), str(min(cap, int(margin.get(qn("w:w"))))))
+    if page_vertical_margins_pt is not None:
+        top, bottom = page_vertical_margins_pt
+        for section in doc.sections:
+            section.top_margin = Pt(top)
+            section.bottom_margin = Pt(bottom)
     output = BytesIO()
     doc.save(output)
     return output.getvalue()
