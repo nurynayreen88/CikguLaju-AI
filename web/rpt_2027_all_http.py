@@ -627,6 +627,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
                         raise ValueError("Invalid account")
                     identity=school_identity(_config(),uid,allow_teacher_only=True)
                 word,pdf=edition.render_rpt(identity)
+                if os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
+                    from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
+                    word,pdf=replace_textbook_pair(word,pdf,subject,identity)
                 content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
@@ -657,6 +660,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
                         raise ValueError("Invalid account")
                     identity=school_identity(config,uid,allow_teacher_only=True)
                 word,pdf=(english_sjk.render_rpt(config,identity) if sjk else english_v2_rpt.render(config,identity))
+                if os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
+                    from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
+                    word,pdf=replace_textbook_pair(word,pdf,subject,identity)
                 content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
@@ -685,7 +691,13 @@ def create_all_rpt_blueprint(*,root=ROOT):
         mimetype=("application/pdf" if fmt=="pdf" else
                   "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
         personalized=False
-        if paid_cover:
+        revised=None
+        if os.environ.get("CIKGULAJU_RPT_KP_BASIC_APPROVED_COVER")=="1":
+            from web.rpt_kp_basic_approved_cover_20261208 import replace
+            revised=replace(content,source_key or subject,fmt,account,paid_cover)
+        if revised is not None:
+            content,personalized=revised
+        elif paid_cover:
             from web.kp2027_year1_rpt_personalize import for_download as personalize_rpt
             from web.teacher_profile_store import ProfileUnavailable, ProfileValidation
             try:
@@ -745,6 +757,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
             return jsonify({"error": f"Pilihan RPT {definition.LABEL} tidak tersedia."}), 404
         mime = ("application/pdf" if fmt == "pdf" else
                 "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+        if os.environ.get("CIKGULAJU_RPT_SJK_APPROVED_COVER")=="1":
+            from web.rpt_sjk_approved_cover_20261208 import revised_download
+            revised=revised_download(path.read_bytes(),(school,slug,year),fmt,account,path.name)
+            if revised is not None:
+                return revised
         if school=="sjkc" and slug=="bahasa-melayu" and fmt=="docx" and year in (3,4,5,6) and os.environ.get("CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS")=="1":
             from web.rpt_sjk_word_header_repair import repair
             try:
