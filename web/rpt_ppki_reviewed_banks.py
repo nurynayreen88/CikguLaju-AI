@@ -8,6 +8,8 @@ from pathlib import Path
 import re
 import subprocess
 
+from web.ppki_release_env import release_setting
+
 _FORMATS = {"pdf": "application/pdf",
             "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
 _META = json.loads(Path(__file__).with_name("rpt_ppki_reviewed_metadata.json").read_bytes())
@@ -68,9 +70,9 @@ class Bank:
         if year is None:
             return any(self.enabled(candidate) for candidate in self.rows)
         spec = self.rows.get(year) if type(year) is int else None
-        return (bool(spec) and os.getenv(spec["flag"]) == "1" and
-                all(os.getenv(flag) == "1" for flag in spec.get("required_flags", ())) and
-                re.fullmatch(r"[0-9a-f]{64}", os.getenv(_key(self.CODE, year), "")) is not None)
+        return (bool(spec) and release_setting(spec["flag"]) == "1" and
+                all(release_setting(flag) == "1" for flag in spec.get("required_flags", ())) and
+                re.fullmatch(r"[0-9a-f]{64}", release_setting(_key(self.CODE, year), "")) is not None)
 
     def bbm_available(self, year, lesson):
         spec = self.rows.get(year, {})
@@ -80,14 +82,14 @@ class Bank:
     def document(self, year, fmt):
         if not self.enabled(year) or fmt not in _FORMATS:
             raise ValueError("RPT not available")
-        data, digest = _read(self.CODE, year, fmt, os.environ[_key(self.CODE, year)])
+        data, digest = _read(self.CODE, year, fmt, release_setting(_key(self.CODE, year), ""))
         name = f"CIKGULAJU_RPT_{self.CODE.upper()}_TAHUN_{year}_2027.{fmt}"
         return data, digest, _FORMATS[fmt], name
 
     def bbm_document(self, year, fmt, lesson=None):
         if not self.bbm_available(year, lesson) or fmt not in _FORMATS:
             raise ValueError("BBM not available")
-        data, digest = _read(self.CODE, year, fmt, os.environ[_key(self.CODE, year)], bbm=True)
+        data, digest = _read(self.CODE, year, fmt, release_setting(_key(self.CODE, year), ""), bbm=True)
         name = f"BBM_GURU_{self.CODE.upper()}_TAHUN_{year}.{fmt}"
         return data, digest, _FORMATS[fmt], name
 

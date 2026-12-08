@@ -1,0 +1,269 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Manusia",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Apakah tumbesaran?",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Peringkat hidup manusia",
+        "textbook_ref": "Buku Teks hlm. 4–5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Pinggan untuk membesar",
+        "textbook_ref": "Buku Teks hlm. 7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Haiwan",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Ternakan, peliharaan atau liar?",
+        "textbook_ref": "Buku Teks hlm. 12–17",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Pentingnya haiwan",
+        "textbook_ref": "Buku Teks hlm. 18–19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Haiwan perlu dihargai",
+        "textbook_ref": "Buku Teks hlm. 20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Tumbuh-tumbuhan",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Tumbuhan di persekitaran",
+        "textbook_ref": "Buku Teks hlm. 26–27",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Pokok berguna kepada kita",
+        "textbook_ref": "Buku Teks hlm. 28–29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Rumah dan makanan haiwan",
+        "textbook_ref": "Buku Teks hlm. 30–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Tenaga",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Apakah tenaga haba?",
+        "textbook_ref": "Buku Teks hlm. 38–39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Sumber tenaga haba",
+        "textbook_ref": "Buku Teks hlm. 40–41",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Guna haba dengan selamat",
+        "textbook_ref": "Buku Teks hlm. 42–43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Tanpa haba, apa berubah?",
+        "textbook_ref": "Buku Teks hlm. 44–45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Hutan",
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Kenali hutan",
+        "textbook_ref": "Buku Teks hlm. 52–53",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Mengapa hutan penting?",
+        "textbook_ref": "Buku Teks hlm. 54–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Apabila hutan musnah",
+        "textbook_ref": "Buku Teks hlm. 56–57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Jaga hutan bersama",
+        "textbook_ref": "Buku Teks hlm. 58–60",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Malaysiaku",
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Malaysia boleh!",
+        "textbook_ref": "Buku Teks hlm. 66–67",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Di pentas antarabangsa",
+        "textbook_ref": "Buku Teks hlm. 68–69",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Bagaimana kejayaan dicapai?",
+        "textbook_ref": "Buku Teks hlm. 72–73",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Kesan baik kepada negara",
+        "textbook_ref": "Buku Teks hlm. 74–75",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Perkhidmatan dalam talian",
+    "lessons": [
+      {
+        "value": "022",
+        "label": "PdP 22 · Apa itu perkhidmatan dalam talian?",
+        "textbook_ref": "Buku Teks hlm. 82–83",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Jenis perkhidmatan dalam talian",
+        "textbook_ref": "Buku Teks hlm. 84–85",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Mengapa guna perkhidmatan dalam talian?",
+        "textbook_ref": "Buku Teks hlm. 86–89",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Buat pilihan berhemah",
+        "textbook_ref": "Buku Teks hlm. 90–91",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

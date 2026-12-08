@@ -3496,7 +3496,7 @@ async function populateMaterialList(){
     subject.value==="MUZIK"||(subject.value===ppkiSubject&&["2","3","4","5","6"].includes(year.value))||
     (subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&["7","8","9","10","11","12","13","14","15","16","17","18"].includes(currentLessonSourceUnit()))||
     (subject.value==="PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI"&&["4","5","6"].includes(year.value))||
-    (subject.value==="PENDIDIKAN_ISLAM_PPKI"&&year.value==="2")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_JASMANI_PPKI"&&year.value==="3")||(subject.value==="MATEMATIK_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="4")||
+    (subject.value==="PENDIDIKAN_ISLAM_PPKI"&&year.value==="2")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_JASMANI_PPKI"&&year.value==="3")||(subject.value==="MATEMATIK_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="4")||(subject.value==="PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI"&&year.value==="6")||(subject.value==="PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI"&&year.value==="5")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="4")||
     (subject.value==="SCIENCE"&&[1,2,3,5,6].includes(Number(year.value)))){
   try{
    const params=new URLSearchParams({year:year.value,subject:subject.value,
@@ -3546,7 +3546,7 @@ async function populateMaterialList(){
         item.url.startsWith("/api/web/rph/science-textbook?");
     const originalEnglishBook=subject.value==="ENGLISH"&&item.action==="Buka Buku Asal"&&
         /^https:\/\/online\.anyflip\.com\/(?:rmzft\/wwgq|hykyg\/rrpd)\/mobile\/index\.html\?pageIndex=[1-9][0-9]{0,2}$/.test(item.url);
-    const ownPpkiBbm=((subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI"&&["4","5","6"].includes(year.value))||(subject.value==="PENDIDIKAN_ISLAM_PPKI"&&year.value==="2")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_JASMANI_PPKI"&&year.value==="3")||(subject.value==="MATEMATIK_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="4"))&&item.type==="ppki-bbm"&&
+    const ownPpkiBbm=((subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI"&&["4","5","6"].includes(year.value))||(subject.value==="PENDIDIKAN_ISLAM_PPKI"&&year.value==="2")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_JASMANI_PPKI"&&year.value==="3")||(subject.value==="MATEMATIK_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="4")||(subject.value==="PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI"&&year.value==="6")||(subject.value==="PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI"&&year.value==="5")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="4"))&&item.type==="ppki-bbm"&&
         /^\/api\/web\/rph\/ppki-bbm\/(word|pdf)\?/.test(item.url);
     if(!ownPpkiBbm&&!ownWorksheet&&!ownWorkbook&&!ownStudentBook&&!ownEnglishAudio&&!musicDownload&&!arabAudioDownload&&!ownScienceBook&&!originalEnglishBook&&!ppkiDownload&&!recordingPlayback&&!ppkiAudioPlayback)continue;
     list.append(materialRow(item.title,{ready:true,url:item.url,
@@ -3845,9 +3845,10 @@ function rptWordUrl(entry){
  }
  const url=entry?.year?.docx_url;
  if(entry?.curriculum==="ppki"){
-  return ["bahasa_melayu_ppki","bahasa_inggeris_ppki","matematik_ppki"].includes(entry.item.code)&&entry.year.year===2&&
+  return /^[a-z0-9_]{3,120}_ppki$/.test(entry.item.code)&&Number.isInteger(entry.year.year)&&
+   entry.year.year>=2&&entry.year.year<=6&&
    entry.year.docx_ready===true&&entry.year.docx_download_enabled===true&&
-   url==="/api/rpt/2027/all/"+entry.item.code+"/2.docx"?url:null;
+   url==="/api/rpt/2027/all/"+entry.item.code+"/"+entry.year.year+".docx"?url:null;
  }
  return entry?.year?.docx_ready===true&&typeof url==="string"&&
   /^\/api\/rpt\/2027\/(?:sjkc\/(?:bahasa-cina|bahasa-melayu|sains|matematik)\/[2-6]|sjkt\/matematik\/2|all\/(?:(?:bahasa_melayu|pendidikan_moral|pjpk|psv|muzik|english|science_dlp|mathematics_dlp)\/[2-6]|(?:rbt|sejarah)\/[4-6]|sains\/[2-6]|matematik\/[2-6]))\.docx$/.test(url)?url:null;
