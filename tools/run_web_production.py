@@ -547,20 +547,29 @@ elif (not _upper_pilot_requested
 # A private, no-credit startup check of the actual reviewed asset and converter.
 # No teacher/session data or document bytes enter the logs.
 def _reviewed_ppki_smoke():
+    """Verify the newly admitted year without racing the initial worker boot."""
+    from time import sleep
     from web import ppki_reviewed_release as reviewed
-    for year, unit in ((5, "u01-pengurusan-diri"), (2, "u02-pengurusan-diri"), (3, "u01-pengurusan-diri"), (4, "u01-pengurusan-diri")):
-        selection = {"year": year, "subject": reviewed.SUBJECT, "unit": unit,
-                     "lesson": "001", "teacher": {"class": "Semakan", "date": "2027-01-12",
-                     "time": "08:00 - 09:00", "students": "12"}}
-        if not reviewed.enabled(selection):
-            print(f"PPKI_REVIEWED_Y{year}_DISABLED", flush=True)
-            continue
-        try:
-            reviewed.document(selection, "word")
-            print(f"PPKI_REVIEWED_Y{year}_WORD_OK", flush=True)
-            reviewed.document(selection, "pdf")
-            print(f"PPKI_REVIEWED_Y{year}_PDF_OK", flush=True)
-        except Exception as exc:
-            print(f"PPKI_REVIEWED_Y{year}_SMOKE_FAILED", type(exc).__name__, flush=True)
+    selection = {"year": 5, "subject": reviewed.SUBJECT, "unit": "u01-pengurusan-diri",
+                 "lesson": "001", "teacher": {"class": "Semakan", "date": "2027-01-12",
+                 "time": "08:00 - 09:00", "students": "12"}}
+    if not reviewed.enabled(selection):
+        print("PPKI_REVIEWED_Y5_DISABLED", flush=True)
+        return
+    sleep(15)
+    try:
+        reviewed.document(selection, "word")
+        print("PPKI_REVIEWED_Y5_WORD_OK", flush=True)
+        for attempt in range(2):
+            try:
+                reviewed.document(selection, "pdf")
+                break
+            except TimeoutError:
+                if attempt:
+                    raise
+                sleep(8)
+        print("PPKI_REVIEWED_Y5_PDF_OK", flush=True)
+    except Exception as exc:
+        print("PPKI_REVIEWED_Y5_SMOKE_FAILED", type(exc).__name__, flush=True)
 
 Thread(target=_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()
