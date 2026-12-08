@@ -5,6 +5,7 @@ on:
       - 'web/rph_table_spacing.py'
       - 'tests/test_rph_table_spacing.py'
       - 'web/kp2027_pj_bm_layout.py'
+      - 'web/kp2027_bm_legacy_house_order.py'
       - 'web/kp2027_math_house_order.py'
       - 'web/kp2027_alam_house_order.py'
       - '.github/workflows/kp2027-title-table-spacing.yml'
