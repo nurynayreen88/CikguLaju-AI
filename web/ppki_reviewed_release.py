@@ -79,7 +79,7 @@ def _assets(year):
     result = subprocess.run(
         ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
          "-md", "sha256", "-pass", "env:" + env_key],
-        input=encrypted, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=6,
+        input=encrypted, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=12,
         check=True, env={env_key: key, "PATH": os.defpath},
     ).stdout
     if sha256(result).hexdigest() != lock["plain"]:
