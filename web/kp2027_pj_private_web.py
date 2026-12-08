@@ -21,6 +21,7 @@ import os, json, re
 ORIGIN="https://cikgulaju-web.onrender.com"
 FEATURE_FLAG="CIKGULAJU_KP2027_PJ_PRIVATE_ENABLED"
 ORDER_FLAG="CIKGULAJU_RPH_ORDER_KP2027_PJ_SK"
+BM_LAYOUT_FLAG="CIKGULAJU_RPH_BM_LAYOUT_KP2027_PJ_SK"
 FORMATS={"word":("docx","application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
          "pdf":("pdf","application/pdf")}
 CATALOG=json.loads(Path(__file__).with_name('kp2027_pj_t1_catalog.json').read_text(encoding='utf-8'))
@@ -389,8 +390,18 @@ def create_blueprint():
         if not paid and account['free_remaining']==0:
             return denied('10 janaan percuma telah habis. Aktifkan langganan.',403,'FREE_TRIAL_EXHAUSTED')
         try:
+            bm_layout=variant is None and os.environ.get(BM_LAYOUT_FLAG)=='1'
             reordered=variant is None and os.environ.get(ORDER_FLAG)=='1'
-            if reordered:
+            if bm_layout:
+                from web.kp2027_pj_bm_layout import render
+                master=private_document(config,group,lesson,'word',require_pdf_pair=True)
+                try:
+                    doc=render(master,fmt,{key:data[key] for key in EXTRA_FIELDS if key in data})
+                except TeacherFieldError:
+                    raise
+                except (RuntimeError,ValueError,OSError,TypeError) as exc:
+                    raise PrivateRphUnavailable('Cannot verify the BM layout for PJ') from exc
+            elif reordered:
                 from web.kp2027_pj_house_order import format_bytes
                 master=private_document(config,group,lesson,'word',require_pdf_pair=True)
                 master=personalize_pj(master,'word',{key:data[key] for key in EXTRA_FIELDS if key in data})
@@ -407,7 +418,7 @@ def create_blueprint():
                          'time':fields['Masa:'],'students':fields['Bil. Murid:'],
                          'reflection':fields['_reflection']}
                 doc=request_document(1,source_id,fmt,teacher).getvalue()
-            elif not reordered:
+            elif not reordered and not bm_layout:
                 doc=personalize_pj(doc,fmt,{key:data[key] for key in EXTRA_FIELDS if key in data})
         except (PrivateRphUnavailable,NativeRPHUnavailable):return denied('RPH PJ masih disemak atau belum tersedia.',503,'PJ_ASSET_UNAVAILABLE')
         except TeacherFieldError as exc:return denied(str(exc),400,'INVALID_TEACHER_FIELDS')
