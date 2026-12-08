@@ -542,3 +542,23 @@ elif (not _upper_pilot_requested
             print("UPPER_5P_STAGE_UNAVAILABLE", type(exc).__name__, flush=True)
     Thread(target=_upper_5p_import, name="upper-math-5p-private-stage", daemon=True).start()
 
+
+
+# A private, no-credit startup check of the actual reviewed asset and converter.
+# No teacher/session data or document bytes enter the logs.
+def _reviewed_ppki_smoke():
+    from web import ppki_reviewed_release as reviewed
+    selection = {"year": 2, "subject": reviewed.SUBJECT, "unit": "u02-pengurusan-diri",
+                 "lesson": "001", "teacher": {"class": "Semakan", "date": "2027-01-12",
+                 "time": "08:00 - 09:00", "students": "12"}}
+    if not reviewed.enabled(selection):
+        return
+    try:
+        reviewed.document(selection, "word")
+        print("PPKI_REVIEWED_Y2_WORD_OK", flush=True)
+        reviewed.document(selection, "pdf")
+        print("PPKI_REVIEWED_Y2_PDF_OK", flush=True)
+    except Exception as exc:
+        print("PPKI_REVIEWED_Y2_SMOKE_FAILED", type(exc).__name__, flush=True)
+
+Thread(target=_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()

@@ -1268,6 +1268,7 @@ def create_blueprint():
             arabic_word_pdf = arabic_pdf_enabled(selected["year"])
         effective_fmt = "word" if arabic_word_pdf else fmt
         relaid_english = False
+        reviewed_ppki = False
         try:
             school = {sjkc.SOURCE: sjkc, sjkt.SOURCE: sjkt}.get(selected.get("source"))
             if selected.get("aquatics_v2_id"):
@@ -1318,7 +1319,15 @@ def create_blueprint():
                 from web.native_telegram_sejarah_2027_client import request_sejarah_rph
                 document = request_sejarah_rph(selected, fmt)
             elif selected.get("source") == ppki.SOURCE:
-                document = ppki.request_rph(selected, fmt)
+                from web import ppki_reviewed_release
+                if ppki_reviewed_release.enabled(selected):
+                    try:
+                        document = ppki_reviewed_release.document(selected, fmt)
+                        reviewed_ppki = True
+                    except Exception as exc:
+                        raise NativeRPHUnavailable("Reviewed PPKI document unavailable") from exc
+                else:
+                    document = ppki.request_rph(selected, fmt)
             elif selected.get("source") == "telegram-provisional-subjects-2027":
                 from web.native_telegram_other_draft_client import request_draft_rph
                 if fmt not in selected.get("formats", ()):
@@ -1398,7 +1407,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE}:
+        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1411,7 +1420,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE}:
+        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:

@@ -1,0 +1,110 @@
+"""Exact reviewed PPKI assets, gated by the existing Web account checks.
+
+The repository is public: only ciphertext is checked in. The independently
+generated key is held in the Web service. Pin the ciphertext before any
+decryption and the plaintext before parsing. No Drive sharing or new route.
+"""
+from base64 import b64decode
+from datetime import date
+from functools import lru_cache
+from gzip import GzipFile
+from hashlib import sha256
+from io import BytesIO
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+from xml.sax.saxutils import escape
+from zipfile import ZipFile, ZIP_DEFLATED
+
+from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
+
+FLAG = "CIKGULAJU_PPKI_REVIEWED_YEAR2"
+KEY = "CIKGULAJU_PPKI_REVIEWED_YEAR2_KEY"
+SUBJECT = "PENGURUSAN_KEHIDUPAN_PPKI"
+RANGES = {
+    "u01-pengurusan-diri": range(30, 40), "u02-pengurusan-diri": range(1, 15),
+    "u03-pengurusan-diri": range(15, 19), "u04-pengurusan-diri": range(19, 24),
+    "u05-pengurusan-diri": range(24, 30), "u01-kemahiran-manipulatif": range(40, 54),
+    "u02-kemahiran-manipulatif": range(54, 64), "u03-kemahiran-manipulatif": range(64, 72),
+}
+_DAYS = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
+_LOCK = {"cipher": "6fb863076ae0807670f8f7df69ae37246b0b53d02195d91e517421d8743b1792", "plain": "865ed9b2cb7b7d1e8b3cbce125890f1ede49614e98c23d72c154066e3e321e58", "size": 165360, "files": 71}
+
+def eligible(selection):
+    lesson = selection.get("lesson")
+    unit = selection.get("unit")
+    return (selection.get("year") == 2 and selection.get("subject") == SUBJECT
+            and isinstance(lesson, str) and re.fullmatch(r"\d{3}", lesson) is not None
+            and isinstance(unit, str) and int(lesson) in RANGES.get(unit, ()))
+
+def enabled(selection):
+    return os.getenv(FLAG) == "1" and eligible(selection)
+
+@lru_cache(maxsize=1)
+def _assets():
+    key = os.environ.get(KEY, "")
+    if not re.fullmatch(r"[0-9a-f]{64}", key):
+        raise ValueError("Missing release key")
+    source = Path(__file__).with_name("ppki_reviewed_y2.b64").read_bytes()
+    if len(source) > 320000:
+        raise ValueError("Source size exceeded")
+    encrypted = b64decode(b"".join(source.split()), validate=True)
+    if len(encrypted) != _LOCK["size"] or sha256(encrypted).hexdigest() != _LOCK["cipher"]:
+        raise ValueError("Wrong encrypted release")
+    result = subprocess.run(
+        ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
+         "-md", "sha256", "-pass", "env:" + KEY],
+        input=encrypted, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=6,
+        check=True, env={KEY: key, "PATH": os.defpath},
+    ).stdout
+    if sha256(result).hexdigest() != _LOCK["plain"]:
+        raise ValueError("Wrong source release")
+    with GzipFile(fileobj=BytesIO(result)) as compressed:
+        raw = compressed.read(4_000_001)
+    if len(raw) > 4_000_000:
+        raise ValueError("Source exceeds limit")
+    a = json.loads(raw)
+    if set(a["docs"]) != {f"{n:03d}" for n in range(1, _LOCK["files"] + 1)}:
+        raise ValueError("Wrong release inventory")
+    base = b64decode(a["base"], validate=True)
+    return base, a["docs"]
+
+def _word(selection):
+    if not eligible(selection) or not valid_teacher_fields(selection.get("teacher")):
+        raise ValueError("Unreviewed selection or invalid teacher fields")
+    meta = selection["teacher"]
+    when = date.fromisoformat(meta["date"]) if meta["date"] else None
+    values = {"CLASS": meta["class"], "DATE": when.strftime("%d/%m/%Y") if when else "",
+              "DAY": _DAYS[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
+    base, docs = _assets()
+    xml = docs[selection["lesson"]]
+    for tag in values:
+        if xml.count(f"__CL_{tag}__") != 1:
+            raise ValueError("Template field mismatch")
+    reflection = clean_reflection(meta.get("reflection", ""))
+    for i in range(3):
+        pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
+        xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
+                             (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
+        if count != 1:
+            raise ValueError("Reflection panel mismatch")
+    xml = re.sub(r"__CL_(CLASS|DATE|DAY|TIME|STUDENTS)__",
+                 lambda m: escape(str(values[m[1]] or "")), xml)
+    out = BytesIO()
+    with ZipFile(BytesIO(base)) as source, ZipFile(out, "w", ZIP_DEFLATED) as result:
+        for name in source.namelist():
+            result.writestr(name, source.read(name))
+        result.writestr("word/document.xml", xml.encode("utf-8"))
+    return out.getvalue()
+
+def _pdf(word):
+    from web.rpt_word_master_remote import convert
+    return convert(word, 1, timeout=18)
+
+def document(selection, fmt):
+    if not enabled(selection) or fmt not in ("word", "pdf"):
+        raise ValueError("Reviewed release is disabled")
+    word = _word(selection)
+    return BytesIO(word if fmt == "word" else _pdf(word))
