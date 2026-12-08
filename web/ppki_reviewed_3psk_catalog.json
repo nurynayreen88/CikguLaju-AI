@@ -1,0 +1,371 @@
+[
+  {
+    "value": "1",
+    "label": "Seni Visual · Unit 1: Alam Sumber Inspirasi Seni",
+    "component": "Seni Visual",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Jejak empat unsur seni",
+        "textbook_ref": "Buku Teks hlm. 3–4",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.1.1"
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Garisan lurus dan beralun",
+        "textbook_ref": "Buku Teks hlm. 5–7",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.2.1"
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Jalinan sentuh dan tampak",
+        "textbook_ref": "Buku Teks hlm. 8–12",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.3.1"
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Rupa geometri dan organik",
+        "textbook_ref": "Buku Teks hlm. 13–16",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.4.1"
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Bentuk rata dan ilusi tiga dimensi",
+        "textbook_ref": "Buku Teks hlm. 17–21",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.5.1"
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Projek gambar alam",
+        "textbook_ref": "Buku Teks hlm. 22–23",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "1.6.1"
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Seni Visual · Unit 2: Kreativiti Bermula di Sini",
+    "component": "Seni Visual",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Banding teknik corak tidak terancang",
+        "textbook_ref": "Buku Teks hlm. 25–28",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.1.1 2.1.2"
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Gabungkan dua corak tidak terancang",
+        "textbook_ref": "Buku Teks hlm. 27–30",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.1.2 2.1.3"
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Kenal stensilan dan gurisan",
+        "textbook_ref": "Buku Teks hlm. 31–33",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.2.1 2.2.2"
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Motif terancang dua teknik",
+        "textbook_ref": "Buku Teks hlm. 34",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.2.3"
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Daripada corak kepada produk",
+        "textbook_ref": "Buku Teks hlm. 35–37",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "2.3.1 2.3.2"
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Seni Visual · Unit 3: Daripada Idea Kita Mencipta",
+    "component": "Seni Visual",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "012",
+        "label": "PdP 12 · Empat cara mengolah doh",
+        "textbook_ref": "Buku Teks hlm. 39–41",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "3.1.1 3.1.2"
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Model buah atau haiwan daripada doh",
+        "textbook_ref": "Buku Teks hlm. 42–45",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "3.1.2 3.1.3"
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Mobail seimbang",
+        "textbook_ref": "Buku Teks hlm. 46–49",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "3.2.1 3.2.2"
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Seni Visual · Unit 4: Seronoknya Bermain Gasing",
+    "component": "Seni Visual",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "015",
+        "label": "PdP 15 · Kenal dan warnakan gasing",
+        "textbook_ref": "Buku Teks hlm. 51–53",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "4.1.1 4.1.2"
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Bina gasing bahan guna semula",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Seni Visual",
+        "standard_pembelajaran": "4.1.3"
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Muzik · Unit 1: Melodi Riang Ria",
+    "component": "Muzik",
+    "printed_unit": 1,
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Nyanyian dengan sebutan jelas",
+        "textbook_ref": "Buku Teks hlm. 57–61",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "1.1.1"
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Pic tinggi dan rendah dalam lagu",
+        "textbook_ref": "Buku Teks hlm. 62–63",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "1.1.2"
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Satu frasa, dua tempo",
+        "textbook_ref": "Buku Teks hlm. 64–65",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "1.1.3"
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Muzik · Unit 2: Rentak Kreatifku",
+    "component": "Muzik",
+    "printed_unit": 2,
+    "lessons": [
+      {
+        "value": "020",
+        "label": "PdP 20 · Gerak mengikut lirik Taman Haiwan",
+        "textbook_ref": "Buku Teks hlm. 67–69",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "2.1.1"
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Gerak untuk mud muzik",
+        "textbook_ref": "Buku Teks hlm. 70–73",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "2.1.2"
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Muzik · Unit 3: Degupan Muzik",
+    "component": "Muzik",
+    "printed_unit": 3,
+    "lessons": [
+      {
+        "value": "022",
+        "label": "PdP 22 · Detik pertama dan ketiga",
+        "textbook_ref": "Buku Teks hlm. 75–76",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "3.1.1"
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Perkusi mengikut tempo",
+        "textbook_ref": "Buku Teks hlm. 77–78",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "3.1.2"
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Tepuk dan main corak irama",
+        "textbook_ref": "Buku Teks hlm. 79–80",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "3.1.3"
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Muzik · Unit 4: Apresiasi Muzik Kita",
+    "component": "Muzik",
+    "printed_unit": 4,
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Cerita ringkas tiga muzik tradisional",
+        "textbook_ref": "Buku Teks hlm. 82–87",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "4.1.1"
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Muzik · Unit 5: Minda Kreatif",
+    "component": "Muzik",
+    "printed_unit": 5,
+    "lessons": [
+      {
+        "value": "026",
+        "label": "PdP 26 · Cipta pilihan bunyi",
+        "textbook_ref": "Buku Teks hlm. 89–95",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "5.1.1"
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Persembahan bunyi berkumpulan",
+        "textbook_ref": "Buku Teks hlm. 96",
+        "formats": [
+          "word",
+          "pdf"
+        ],
+        "component": "Muzik",
+        "standard_pembelajaran": "5.1.2"
+      }
+    ]
+  }
+]
