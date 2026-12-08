@@ -261,12 +261,18 @@ def _word(selection):
         result.writestr("word/document.xml", xml.encode("utf-8"))
     return out.getvalue()
 
-def _pdf(word):
+def _pdf(word, *, timeout=18):
     from web.rpt_word_master_remote import convert
-    return convert(word, 1, timeout=18)
+    return convert(word, 1, timeout=timeout)
 
 def document(selection, fmt):
     if not enabled(selection) or fmt not in ("word", "pdf"):
         raise ValueError("Reviewed release is disabled")
     word = _word(selection)
-    return BytesIO(word if fmt == "word" else _pdf(word))
+    if fmt == "word":
+        return BytesIO(word)
+    # The two new cohorts use a slightly longer budget for the shared remote
+    # converter. Preserve the existing budget for previously released cohorts.
+    if _release_id(selection) in {"2moral", "3bm"}:
+        return BytesIO(_pdf(word, timeout=29))
+    return BytesIO(_pdf(word))
