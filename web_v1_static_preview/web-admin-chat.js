@@ -4,43 +4,33 @@ const $=id=>document.getElementById(id);
 const own=$("web-chat-messages"), admin=$("web-admin-chat-thread");
 if(!own||!admin)return;
 let activeUser="";
-const topChat=$("web-chat-top"),badge=$("web-chat-unread-badge"),
-  unreadLabel=$("web-chat-unread-label"),toast=$("web-chat-alert"),
-  toastText=$("web-chat-alert-text"),hint=$("web-chat-top-hint"),
-  workspace=$("workspace");
-const originalTitle=document.title;
-let unreadChecking=false,ownLoading=false;
+const chatPage=$("view-chat"),badge=$("web-chat-unread-badge"),workspace=$("workspace");
+let unreadChecking=false,ownLoading=false,ownSending=false,noticeRevision=0,recheckBadge=false,reloadAfterSend=false,lastRendered=null;
+const chatVisible=()=>!chatPage.hidden&&!workspace.hidden&&!document.hidden;
 function updateNotice(count){
   const unread=Number.isInteger(count)&&count>0?count:0;
   badge.hidden=unread===0;
-  unreadLabel.hidden=unread===0;
   badge.textContent=unread>=99?"99+":String(unread);
-  topChat.classList.toggle("has-unread",unread>0);
-  hint.textContent=unread>0?"Tekan untuk baca":"Buka perbualan";
-  toast.hidden=unread===0;
-  toastText.textContent=unread>=99?"99+ mesej baharu daripada admin":
-    unread+" mesej baharu daripada admin";
-  document.title=unread>0?"("+ (unread>=99?"99+":unread) +") "+originalTitle:originalTitle;
+  badge.setAttribute("aria-label",badge.textContent+" mesej belum dibaca");
 }
-async function checkUnread(){
+async function checkUnread({loadThread=true}={}){
   if(unreadChecking||!workspace||workspace.hidden||document.hidden)return;
   unreadChecking=true;
+  const revision=noticeRevision;
   try{
     const data=await api("/api/web/chat/unread");
     if(!Number.isInteger(data.unread_count)||data.unread_count<0)
       throw Error("Status notifikasi tidak sah");
+    if(revision!==noticeRevision)return;
     updateNotice(data.unread_count);
-    if(topChat.open&&data.unread_count>0&&!ownLoading)void ownLoad();
+    if(loadThread&&chatVisible()&&data.unread_count>0&&!ownLoading)void ownLoad();
   }catch(_error){/* Keep the last verified unread count visible. */}
-  finally{unreadChecking=false;}
+  finally{
+    unreadChecking=false;
+    if(recheckBadge){recheckBadge=false;void checkUnread({loadThread:false});}
+  }
 }
-function openOwnChat(){
-  topChat.open=true;
-  topChat.scrollIntoView({block:"start",behavior:"smooth"});
-  void ownLoad();
-}
-topChat.addEventListener("toggle",()=>{if(topChat.open)void ownLoad();});
-toast.addEventListener("click",openOwnChat);
+window.cikgulajuOwnChatLoad=()=>void ownLoad();
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)void checkUnread();});
 window.addEventListener("focus",()=>void checkUnread());
 window.cikgulajuChatOnLogin=()=>void checkUnread();
@@ -80,12 +70,14 @@ async function api(path,opts){
   return j;
 }
 async function ownLoad(){
-  if(ownLoading||!topChat.open)return;
+  if(ownLoading||!chatVisible())return;
   ownLoading=true;
   try{
     const data=await api("/api/web/chat");
+    if(!chatVisible())return;
     const items=Array.isArray(data.items)?data.items:[];
-    render(own,items);
+    const snapshot=JSON.stringify(items);
+    if(snapshot!==lastRendered){render(own,items);lastRendered=snapshot;}
     $("web-chat-status").textContent="";
     const latestAdmin=[...items].reverse().find(item=>item.sender_role==="admin");
     if(latestAdmin && Number.isSafeInteger(latestAdmin.id) && latestAdmin.id>0){
@@ -93,26 +85,37 @@ async function ownLoad(){
         method:"POST",headers:{"Content-Type":"application/json"},
         body:JSON.stringify({last_seen_admin_id:String(latestAdmin.id)})
       });
+      noticeRevision++;
+      if(unreadChecking)recheckBadge=true;
     }
-    void checkUnread();
   }catch(e){$("web-chat-status").textContent=e.message;}
-  finally{ownLoading=false;}
+  finally{
+    ownLoading=false;
+    if(reloadAfterSend){reloadAfterSend=false;void ownLoad();}
+    else if(chatVisible())void checkUnread({loadThread:false});
+  }
 }
 $("web-chat-refresh").addEventListener("click",ownLoad);
 $("web-chat-form").addEventListener("submit",async e=>{
   e.preventDefault();
   const box=$("web-chat-input"),message=box.value.trim();
   const file=$("web-chat-file").files[0];
-  if(!message&&!file)return;
+  if(ownSending||(!message&&!file))return;
   if(file&&file.size>4*1024*1024){$("web-chat-status").textContent="Lampiran melebihi 4 MB.";return;}
+  ownSending=true;
+  const send=e.currentTarget.querySelector("button[type=submit]");
+  send.disabled=true;
   try{
     const options=file?{method:"POST",body:(()=>{
       const data=new FormData();data.append("message",message);data.append("file",file);return data;
     })()}:{method:"POST",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({message})};
     await api("/api/web/chat",options);
-    box.value="";$("web-chat-file").value="";await ownLoad();$("web-chat-status").textContent="Mesej dihantar.";
+    box.value="";$("web-chat-file").value="";
+    if(ownLoading)reloadAfterSend=true;else await ownLoad();
+    $("web-chat-status").textContent="Mesej dihantar.";
   }catch(err){$("web-chat-status").textContent=err.message;}
+  finally{ownSending=false;send.disabled=false;}
 });
 async function adminLoad(){
   try{

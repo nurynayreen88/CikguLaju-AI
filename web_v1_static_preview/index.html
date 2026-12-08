@@ -569,18 +569,12 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .admin-user-manual-grant p[role=status]{margin:8px 0 0;color:#315b49}
 
 /* Chat shortcut deliberately sits between top CikguLaju logo and teacher name. */
-.web-chat-top{margin:0 0 18px;border:1px solid #b8dcd1;border-radius:15px;background:#f7fbf9;overflow:hidden}
-.web-chat-top>summary{display:flex;align-items:center;flex-wrap:wrap;gap:9px;padding:13px 16px;cursor:pointer;font-weight:800;color:#145445;list-style:none;min-height:56px}
-.web-chat-top>summary::-webkit-details-marker{display:none}
-.web-chat-top>summary:focus-visible{outline:3px solid #087568;outline-offset:-3px}
-.web-chat-top>summary small{margin-left:auto;color:#61786f;font-size:.76rem;font-weight:600}
-.web-chat-top>.teacher-timetable-section{margin:0 13px 14px;padding:15px;background:#fff}
-.web-chat-top.has-unread{border-color:#d29f5d;background:#fffaf1}
+#view-chat .web-chat-messages{max-height:48vh;min-height:8rem;padding:12px;border:1px solid #d7e6e5;border-radius:12px;background:#f6faf9}
+#view-chat .web-chat-bubble{align-self:flex-end;justify-self:end;max-width:92%;background:#e8f2ff;border-color:#c7def7}
+#view-chat .web-chat-bubble.admin{align-self:flex-start;justify-self:start;background:#fff;border-color:#d7e6e5}
+#view-chat input[type=file]{max-width:100%}
+#web-chat-entry .web-chat-unread-badge{margin-left:auto}
 .web-chat-unread-badge{display:inline-flex;min-width:26px;align-items:center;justify-content:center;background:#ad312b;color:#fff;border-radius:999px;padding:4px 8px;font-weight:850;font-size:.79rem}
-.web-chat-unread-label{color:#a72e27;font-size:.83rem;font-weight:850}
-.web-chat-alert{position:fixed;right:18px;bottom:18px;z-index:1100;max-width:min(90vw,350px);border:1px solid #b97f35;border-radius:13px;background:#fff4db;color:#68400d;box-shadow:0 12px 34px #0002;padding:12px 16px;font:inherit;font-weight:750;cursor:pointer;text-align:left}
-.web-chat-alert:focus-visible{outline:3px solid #087568;outline-offset:3px}
-@media(max-width:600px){.web-chat-top>summary{padding:12px}.web-chat-top>summary small{width:100%;margin-left:0}.web-chat-top>.teacher-timetable-section{margin:0 8px 10px;padding:10px}.web-chat-alert{right:10px;bottom:10px}}
 
 /* Admin-only dashboard above teacher name, parallel to Chat Admin. */
 #web-admin-tab{display:none!important}
@@ -852,23 +846,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 </details>
 <button type="button" id="web-admin-alert" class="web-admin-alert" hidden>🔔 <span id="web-admin-alert-text">Notifikasi baharu Pusat Admin</span> · Lihat Semua</button>
-<details id="web-chat-top" class="web-chat-top">
- <summary id="web-chat-top-summary"><span>💬 Chat Admin</span><span id="web-chat-unread-badge" class="web-chat-unread-badge" hidden></span><span id="web-chat-unread-label" class="web-chat-unread-label" hidden>Mesej baharu</span><small id="web-chat-top-hint">Buka perbualan</small></summary>
-<section class="teacher-timetable-section" aria-labelledby="web-chat-heading">
- <h3 id="web-chat-heading">Chat dengan Admin</h3>
- <p class="notice">Mesej anda dihantar terus kepada admin CikguLaju. ID akaun dikenal pasti secara automatik. Jika sudah bayar, jangan buat bayaran kedua.</p>
- <div id="web-chat-messages" class="web-chat-messages" aria-live="polite"></div>
- <form id="web-chat-form" class="teacher-profile-form">
-  <label for="web-chat-input">Mesej kepada admin (jika perlu)</label>
-  <textarea id="web-chat-input" maxlength="1500" rows="3" placeholder="Tulis mesej anda di sini..."></textarea>
-  <label for="web-chat-file">Lampirkan resit / gambar / PDF (maksimum 4 MB)</label>
-  <input id="web-chat-file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp">
-  <div class="profile-actions"><button type="submit">Hantar Mesej</button><button id="web-chat-refresh" type="button" class="profile-refresh">Muat Semula Chat</button></div>
- </form>
- <p id="web-chat-status" role="status" aria-live="polite"></p>
-</section>
-</details>
-<button type="button" id="web-chat-alert" class="web-chat-alert" hidden>🔔 <span id="web-chat-alert-text">Mesej baharu daripada admin</span> · Buka Chat</button>
 <section class="guide-payment" id="guide-payment" aria-labelledby="guide-payment-heading" hidden>
   <div class="guide-payment-copy">
     <h2 id="guide-payment-heading">Cara Bayar</h2>
@@ -895,6 +872,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <a class="sidebar-tab" data-web-view="payment" aria-controls="view-payment" href="/menu/bayaran" data-page-title="Bayaran &amp; Status"><span aria-hidden="true">💳</span> Bayaran &amp; Status</a>
     <a class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs" href="/menu/dokumen-kurikulum" data-page-title="Dokumen Kurikulum"><span aria-hidden="true">📚</span> Dokumen Kurikulum</a>
     <a class="sidebar-tab" data-web-view="calendar" aria-controls="view-calendar" href="/menu/kalendar-akademik" data-page-title="Kalendar Akademik"><span aria-hidden="true">🗓️</span> Kalendar Akademik</a>
+    <a id="web-chat-entry" class="sidebar-tab" data-web-view="chat" aria-controls="view-chat" href="/menu/chat-admin" data-page-title="Chat Admin"><span aria-hidden="true">💬</span> Chat Admin <span id="web-chat-unread-badge" class="web-chat-unread-badge" hidden></span></a>
     <details class="sidebar-more" id="sidebar-more">
       <summary>Menu lain</summary>
       <div class="sidebar-more-list">
@@ -914,6 +892,19 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </aside>
 <div class="app-main">
 <div class="workspace-intro"><div><span class="workspace-eyebrow">RUANG GURU</span><p>Selamat datang, <strong id="workspace-teacher-name">Cikgu</strong></p></div><span class="workspace-ready"><span aria-hidden="true">●</span> Portal Pembelajaran</span></div>
+<section id="view-chat" class="app-view" aria-labelledby="web-chat-heading" hidden>
+ <h2 id="web-chat-heading">💬 Chat Admin</h2>
+ <p class="notice">Mesej anda dihantar terus kepada admin CikguLaju. ID akaun dikenal pasti secara automatik. Jika sudah bayar, jangan buat bayaran kedua.</p>
+ <div id="web-chat-messages" class="web-chat-messages" role="log" aria-label="Perbualan dengan admin" aria-live="polite"></div>
+ <form id="web-chat-form" class="teacher-profile-form">
+  <label for="web-chat-input">Mesej kepada admin</label>
+  <textarea id="web-chat-input" maxlength="1500" rows="3" placeholder="Tulis mesej anda di sini..."></textarea>
+  <label for="web-chat-file">Lampirkan resit / gambar / PDF (maksimum 4 MB)</label>
+  <input id="web-chat-file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp">
+  <div class="profile-actions"><button type="submit">Hantar Mesej</button><button id="web-chat-refresh" type="button" class="profile-refresh">Semak Mesej</button></div>
+ </form>
+ <p id="web-chat-status" role="status" aria-live="polite"></p>
+</section>
 <section id="view-worksheet" class="app-view" aria-labelledby="view-worksheet-heading" hidden>
   <h2 id="view-worksheet-heading">📄 Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></h2>
   <p class="upcoming-intro">Lembaran Kerja Tahun 1–6 sedang disusun mengikut subjek, SK/SP dan Lesson/PdP. <strong>Enam contoh susun atur A4</strong> boleh dilihat di bawah sebagai bukti kerja yang sedang disemak. Ini <strong>bukan enam modul yang sudah siap</strong>; fail penuh belum boleh dimuat turun dan tiada tarikh pelancaran yang dijanjikan.</p>
@@ -1828,7 +1819,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <p id="payment-message" class="notice" role="status" aria-live="polite"></p>
 <div class="payment-chat-help" role="note">
  <strong>💬 Ada masalah muat naik resit?</strong>
- <p>Jika resit gagal dihantar, tekan <b>Chat Admin</b> di bahagian atas atau butang di bawah. Maklumkan masalah dan lampirkan resit jika perlu. <b>Jangan buat bayaran sekali lagi.</b> Admin akan bantu semak; resit melalui chat tidak dianggap sebagai pengesahan bayaran automatik.</p>
+ <p>Jika resit gagal dihantar, tekan <b>Chat Admin</b> dalam menu atau butang di bawah. Maklumkan masalah dan lampirkan resit jika perlu. <b>Jangan buat bayaran sekali lagi.</b> Admin akan bantu semak; resit melalui chat tidak dianggap sebagai pengesahan bayaran automatik.</p>
  <button type="button" id="payment-chat-help" class="profile-refresh">💬 Buka Chat Admin untuk bantuan resit</button>
 </div>
 <button type="button" id="payment-refresh" class="profile-refresh">🔄 Refresh Status Bayaran</button>
@@ -2011,7 +2002,7 @@ curriculumDocsType.addEventListener("change",()=>{
   document.getElementById("curriculum-docs-"+type).hidden=curriculumDocsType.value!==type;
  }
 });
-const webViews=new Map([["today","view-today"],["rph","view-rph"],["worksheet","view-worksheet"],["bbm","view-bbm"],["uasa","view-uasa"],["pbd","view-pbd"],["special","view-special"],["transisi","view-transisi"],["rpt","view-rpt"],["curriculum-docs","view-curriculum-docs"],["calendar","view-calendar"],["account","view-account"],["payment","view-payment"],["referral","view-referral"],["feedback","view-feedback"],["guide","view-guide"]]);
+const webViews=new Map([["today","view-today"],["rph","view-rph"],["worksheet","view-worksheet"],["bbm","view-bbm"],["uasa","view-uasa"],["pbd","view-pbd"],["special","view-special"],["transisi","view-transisi"],["rpt","view-rpt"],["curriculum-docs","view-curriculum-docs"],["calendar","view-calendar"],["account","view-account"],["payment","view-payment"],["referral","view-referral"],["chat","view-chat"],["feedback","view-feedback"],["guide","view-guide"]]);
 /* Only the original curriculum dropdowns and material actions are moved
  * into a timetable card. The "Sediakan RPH" page itself NEVER moves, opens
  * or renders inside RPH Hari Ini. Event listeners and native APIs are reused.
@@ -2075,6 +2066,7 @@ function showWebView(name,{record=true}={}){
   else button.removeAttribute("aria-current");
  }
  if(name==="account")window.cikgulajuProgressLoad?.();
+ if(name==="chat")window.cikgulajuOwnChatLoad?.();
  if(name==="transisi")window.cikgulajuTransisiPanelLoad?.();
  return true;
 }
@@ -4151,11 +4143,11 @@ async function revealErphMenu(){
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
 <script src="/assets/rph-today.js?v=erph-draf-20261205"></script>
 <script src="/assets/teacher-profile.js?v=pilihan-subjek-20261117"></script>
-<script src="/assets/web-payment.js?v=resit-web-utama-20261123"></script>
+<script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=affiliate-senarai-20261207"></script>
 <script src="/assets/admin-usage.js?v=profil-pengguna-rakan-20261123"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
-<script src="/assets/web-admin-chat.js?v=pusat-admin-read-20261123"></script>
+<script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
 <script src="/assets/special-activities.js?v=pilihan-subjek-20261117"></script>
 
 </body>
