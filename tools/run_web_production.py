@@ -550,16 +550,20 @@ def _reviewed_ppki_smoke():
     """Verify the newly admitted year without racing the initial worker boot."""
     from time import sleep
     from web import ppki_reviewed_release as reviewed
-    selection = {"year": 6, "subject": reviewed.SUBJECT, "unit": "u01-pengurusan-diri",
+    selection = {"year": 2, "subject": reviewed.ENGLISH_SUBJECT, "unit": "1",
                  "lesson": "001", "teacher": {"class": "Semakan", "date": "2027-01-12",
                  "time": "08:00 - 09:00", "students": "12"}}
     if not reviewed.enabled(selection):
-        print("PPKI_REVIEWED_Y6_DISABLED", flush=True)
+        print("PPKI_REVIEWED_ENGLISH_Y2_DISABLED", flush=True)
         return
     sleep(15)
     try:
+        from web import native_telegram_ppki_client as ppki
+        active = ppki.english_catalog(2)
+        if sum(len(unit["lessons"]) for unit in active) != 57:
+            raise ValueError("Unexpected English PPKI catalogue count")
         reviewed.document(selection, "word")
-        print("PPKI_REVIEWED_Y6_WORD_OK", flush=True)
+        print("PPKI_REVIEWED_ENGLISH_Y2_WORD_OK", flush=True)
         for attempt in range(2):
             try:
                 reviewed.document(selection, "pdf")
@@ -568,8 +572,8 @@ def _reviewed_ppki_smoke():
                 if attempt:
                     raise
                 sleep(8)
-        print("PPKI_REVIEWED_Y6_PDF_OK", flush=True)
+        print("PPKI_REVIEWED_ENGLISH_Y2_PDF_OK", flush=True)
     except Exception as exc:
-        print("PPKI_REVIEWED_Y6_SMOKE_FAILED", type(exc).__name__, flush=True)
+        print("PPKI_REVIEWED_ENGLISH_Y2_SMOKE_FAILED", type(exc).__name__, flush=True)
 
 Thread(target=_reviewed_ppki_smoke, name="reviewed-ppki-smoke", daemon=True).start()

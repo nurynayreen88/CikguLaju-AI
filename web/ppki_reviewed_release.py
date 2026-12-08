@@ -70,22 +70,38 @@ _LOCK3 = {"cipher": "876c90b9f04673e446b44e21f9ddcdacb5a468fdab6791a64647c43e8ec
 _LOCK4 = {"cipher": "8245b482d4faf5bed2d37e44d63060df884b61994ae129d31731b9c929093343", "plain": "1911b7b63371d1f70508f17605c56fdf4d08575beb13fabea4d45372e76bf7f7", "size": 176656, "files": 78}
 _LOCK5 = {"cipher": "fa7699cd41dc08c68b138189452feb1da89cf5a56c7908e6d168b766578454e5", "plain": "51a9afb070ab0fc4982b7c960eac68a9a6bb3c9c460cc1c9bd2a9d1786d4b874", "size": 185696, "files": 84}
 _LOCK6 = {"cipher": "a3111f38999e773f8b934e87a24fcaf79e7c8fbbded05ac8443767258fa99157", "plain": "6272a8602dca7e24e622e04075835a2c4f1a334c470e2445c176b260ca42c6be", "size": 157568, "files": 69}
+ENGLISH_SUBJECT = "BAHASA_INGGERIS_PPKI"
+FLAG_EN = "CIKGULAJU_PPKI_REVIEWED_ENGLISH_Y2"
+KEY_EN = "CIKGULAJU_PPKI_REVIEWED_ENGLISH_Y2_KEY"
+_RANGES_EN = {'1': range(1, 4), '2': range(4, 8), '3': range(8, 12), '4': range(12, 17), '5': range(17, 23), '6': range(23, 28), '7': range(28, 33), '8': range(33, 39), '9': range(39, 43), '10': range(43, 48), '11': range(48, 53), '12': range(53, 58)}
+_LOCK_EN = {'cipher': '6875346c472df92b0bea9a391976d580cabcb0b4553c0e408b75ec11da59b3b2', 'plain': 'c12af406f49f3cf202f812749b4c87deb447ab3131cdb057aa7732ae79d478ad', 'size': 139888, 'files': 57}
+_DAYS_EN = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
-             6: (FLAG6, KEY6, RANGES6, _LOCK6)}
+             6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN)}
+
+def _release_id(selection):
+    year = selection.get("year")
+    if type(year) is not int:
+        return None
+    if selection.get("subject") == SUBJECT:
+        return year
+    if selection.get("subject") == ENGLISH_SUBJECT and year == 2:
+        return "2en"
+    return None
 
 def eligible(selection):
     lesson = selection.get("lesson")
     unit = selection.get("unit")
-    year = selection.get("year")
-    return (type(year) is int and year in _RELEASES and selection.get("subject") == SUBJECT
+    year = _release_id(selection)
+    return (year in _RELEASES
             and isinstance(lesson, str) and re.fullmatch(r"\d{3}", lesson) is not None
             and isinstance(unit, str) and int(lesson) in _RELEASES[year][2].get(unit, ()))
 
 def enabled(selection):
-    return eligible(selection) and os.getenv(_RELEASES[selection["year"]][0]) == "1"
+    return eligible(selection) and os.getenv(_RELEASES[_release_id(selection)][0]) == "1"
 
-@lru_cache(maxsize=5)
+@lru_cache(maxsize=6)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -125,16 +141,19 @@ def _word(selection):
     if not eligible(selection) or not valid_teacher_fields(selection.get("teacher")):
         raise ValueError("Unreviewed selection or invalid teacher fields")
     meta = selection["teacher"]
+    release_id = _release_id(selection)
+    english = release_id == "2en"
+    days = _DAYS_EN if english else _DAYS
     when = date.fromisoformat(meta["date"]) if meta["date"] else None
     values = {"CLASS": meta["class"], "DATE": when.strftime("%d/%m/%Y") if when else "",
-              "DAY": _DAYS[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
-    base, docs = _assets(selection["year"])
+              "DAY": days[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
+    base, docs = _assets(release_id)
     xml = docs[selection["lesson"]]
     for tag in values:
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(3):
+    for i in range(2 if english else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
