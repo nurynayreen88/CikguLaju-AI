@@ -1,0 +1,143 @@
+"""Approved covers for verified full-standards and paired DLP RPT downloads."""
+from functools import lru_cache
+from hashlib import sha256
+from io import BytesIO
+import logging
+import os
+from pathlib import Path
+
+_FLAG = "CIKGULAJU_RPT_DLP_APPROVED_COVER"
+_ASSET = Path(__file__).resolve().parents[1] / "rpt_2027" / "dlp_covers" / "rbt-2027.pdf"
+_ASSET_SHA = "aa7d8f97481428cb464c21cf07d0430233d2a06f62743c93ed62e6d2e671f90c"
+_LOG = logging.getLogger(__name__)
+PINS = \
+{'mathematics_dlp:2': ('cb5abe89179c5499811192abbcd3a814cb524253de432553d40a5d232b3bfc64',),
+ 'mathematics_dlp:3': ('b2f120b6885ce0a50eac5ecb41868f7977b9840072cc7158d3b48cabd50e1065',
+                       '1a9e9cbd783699a9a7d3c3e7ed5894ff57402adba1dfe3c294c9494848f292ab'),
+ 'mathematics_dlp:4': ('2e872a46ea812bab5ec8fdab01de81d2f9cc0f6102ea11643b96f6df9da7c78c',
+                       '5009d97ca75f5b07a102341cfb0f39b2bf727f12715cdd7583499417f22c6df4'),
+ 'mathematics_dlp:5': ('59056871420492726352fd074a58a83de669d2a76d1b798941146bbd3ab7055d',
+                       '6b1f7d4b001402a5c06b2aed777cb307cbe6df01ace99a012d3bd8e922eac5fa'),
+ 'mathematics_dlp:6': ('7b05bd76a3e1560f4bf6fa15bef19c53ea2d8691cb50f28eae09add367ff473f',
+                       '5e0d02f5e845f7a22c899158ffcdff3c27ccf2d868c38a9d81d8fa554222ce80'),
+ 'science_dlp:2': ('bae5accf305dccde84eca9e7921f58fceee6e77c45ade6ddef6772e81d1e60ea',
+                   'dbdf3acf66442161015c80d695bbd3dec313edbdc6140b6d26bd67d3e458f1ff'),
+ 'science_dlp:3': ('daba772ea747f8929c7b6d1a23588e289b65baddb73d59759cf716b82f6982eb',
+                   'c3b63704492873cb12f34eb7c7d43bdcc523f41d3d748a1fd23d78a8ae53f1c4'),
+ 'science_dlp:4': ('29ee7d72eca2f6d1b4594dc2b36d8b80247a98a79c35d23e33bfcbe13ad5a33d',),
+ 'science_dlp:5': ('05838cc7317cc892cecf8b7d77316a766eda47e4b4110dcebdbd7c77e352a992',),
+ 'science_dlp:6': ('de0b82eb36bd0c75dcd54503ecbdfb2f11d8acee0b036db3499abfbc92e2fcc4',
+                   '71f11af1559be7fdf2c11f69f7cf1a224b18d83ec78c1e13c4037dca477396f6')}
+
+
+def enabled(key):
+    return key in PINS and os.environ.get(_FLAG) == "1"
+
+
+@lru_cache(maxsize=1)
+def _covers():
+    raw = _ASSET.read_bytes()
+    if sha256(raw).hexdigest() != _ASSET_SHA:
+        raise ValueError("DLP cover asset mismatch")
+    return raw
+
+
+def _old_cover(page, key):
+    subject, year = key.split(":")
+    title = "MATHEMATICS" if subject == "mathematics_dlp" else "SCIENCE"
+    line = " ".join(page.get_text().split())
+    expected = ("LOGO SEKOLAH RANCANGAN PENGAJARAN TAHUNAN 2027 NAMA SEKOLAH "
+                "__________________________________________ NAMA GURU "
+                f"__________________________________________ {title} (DLP) | YEAR {year}")
+    # Legacy covers have additional schedule notes; do not discard them.
+    return line == expected and not page.rotation and not page.first_link and not page.first_annot and not page.first_widget
+
+
+def _insert_cover(out, key, identity):
+    import fitz
+    from web.kp2027_year1_rpt_personalize import _identity_fields
+    from web.rpt_approved_cover_20261201 import _fill
+
+    subject, year = key.split(":")
+    n = int(year)-2+(5 if subject == "science_dlp" else 0)
+    label = "SAINS" if subject == "science_dlp" else "MATEMATIK"
+    school, teacher, _, logo = _identity_fields(identity or {})
+    with fitz.open(stream=_covers(), filetype="pdf") as covers:
+        if len(covers) != 10:
+            raise ValueError("DLP cover bundle incomplete")
+        out.insert_pdf(covers, from_page=n, to_page=n)
+    p = out[0]
+    if len(out) != 1 or f"{label} (DLP) TAHUN {year}" not in " ".join(p.get_text().split()):
+        raise ValueError("DLP cover selection mismatch")
+    if logo:
+        p.insert_image(fitz.Rect(p.rect.width/2-32,75,p.rect.width/2+32,143),stream=logo,keep_proportion=True)
+    _fill(p,(65,149,p.rect.width-65,181),school,20,"center")
+    _fill(p,(348,406,607,433),teacher,12,"left")
+    return bool(school),bool(teacher),bool(logo)
+
+
+def pdf_cover(raw, key, digest, account, paid, *, flexible=False):
+    if not enabled(key) or digest not in PINS[key]:
+        return None
+    if not flexible and sha256(raw).hexdigest() != digest:
+        return None
+    try:
+        import fitz
+        with fitz.open(stream=raw,filetype="pdf") as src, fitz.open() as out:
+            if len(src)<2 or src.get_toc() or src.embfile_count() or not _old_cover(src[0],key):
+                return None
+            identity = None
+            if paid:
+                from web_v1_telegram_auth_routes import _config
+                from web.rpt_school_cover import school_identity
+                cfg = _config()
+                if not cfg or cfg.get("account_backend") != "supabase":
+                    return None
+                identity = school_identity(cfg,account["telegram_user_id"],allow_teacher_only=True)
+            tags = _insert_cover(out,key,identity)
+            out.insert_pdf(src,from_page=1)
+            out.set_metadata(src.metadata)
+            if len(src)!=len(out):
+                raise ValueError("DLP body length changed")
+            return out.tobytes(garbage=4,deflate=True),tags
+    except Exception:
+        _LOG.warning("Approved DLP PDF cover unavailable; retaining existing download")
+        return None
+
+
+def word_cover(original, pdf, lock, key, identity):
+    if not enabled(key) or sha256(pdf).hexdigest() not in PINS[key]:
+        return None
+    try:
+        import fitz
+        from docx import Document
+        from docx.oxml.ns import qn
+        from zipfile import ZipFile
+        from web.rpt_native_word_cover import cover_png
+
+        doc=Document(BytesIO(original))
+        anchors=doc.paragraphs[0]._p.xpath(".//wp:anchor")
+        pics=doc._element.xpath(".//a:blip")
+        if len(anchors)!=1 or len(pics)!=1:
+            return None
+        blips=anchors[0].xpath(".//a:blip")
+        if len(blips)!=1:
+            return None
+        part=doc.part.related_parts[blips[0].get(qn("r:embed"))]
+        if part.content_type!="image/png" or part.blob!=cover_png(pdf,lock,key):
+            return None
+        with fitz.open(stream=pdf,filetype="pdf") as src, fitz.open() as result:
+            if not _old_cover(src[0],key):
+                return None
+            _insert_cover(result,key,identity)
+            png=result[0].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).tobytes("png")
+        # Change only the verified OOXML cover media member. No reflow or other writes.
+        member=str(part.partname).lstrip("/")
+        out=BytesIO()
+        with ZipFile(BytesIO(original)) as a,ZipFile(out,"w") as b:
+            for entry in a.infolist():
+                b.writestr(entry,png if entry.filename==member else a.read(entry))
+        return out.getvalue()
+    except Exception:
+        _LOG.warning("Approved DLP Word cover unavailable; retaining existing download")
+        return None

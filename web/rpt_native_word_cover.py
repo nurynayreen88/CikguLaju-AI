@@ -108,6 +108,11 @@ def personalized_word(original,pdf_bytes,lock,key,account,config):
     from docx.oxml.ns import qn
     if not _has_paid_access(account): raise PermissionError("Paid RPT Word only")
     identity=school_identity(config,account.get("telegram_user_id"),allow_teacher_only=True)
+    if key.startswith(("mathematics_dlp:", "science_dlp:")):
+        from web.rpt_dlp_approved_cover_20261208 import word_cover
+        revised=word_cover(original,pdf_bytes,lock,key,identity)
+        if revised is not None:
+            return revised
     if not identity:return original
     doc=Document(BytesIO(original))
     anchors=doc.paragraphs[0]._p.xpath(".//wp:anchor")

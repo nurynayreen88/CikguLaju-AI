@@ -936,6 +936,27 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if flexible:
                 from web.rpt_dlp_flexible_time import pdf_without_fixed_minutes
                 content=pdf_without_fixed_minutes(content)
+            if subject in DLP_SUBJECTS:
+                from web.rpt_dlp_approved_cover_20261208 import pdf_cover
+                paid=_has_paid_access(account)
+                revised=pdf_cover(content,f"{subject}:{year}",digest,account,paid,flexible=flexible)
+                if revised is not None:
+                    output,(school,teacher,logo)=revised
+                    response=send_file(BytesIO(output),mimetype="application/pdf",as_attachment=True,
+                                       conditional=False,download_name=path.name)
+                    response.headers["Cache-Control"]="private, no-store"
+                    response.headers["X-RPT-Source-SHA256"]=digest if flexible else hashlib.sha256(output).hexdigest()
+                    response.headers["X-RPT-Original-Source-SHA256"]=digest
+                    if flexible:
+                        response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(output).hexdigest()
+                        response.headers["X-RPT-Layout-Transform"]="dlp-flexible-time-v1"
+                    response.headers["X-RPT-Personalization-Allowed"]="1" if paid else "0"
+                    response.headers["X-RPT-Personalization-Mode"]="server-unified-v1"
+                    response.headers["X-RPT-Personalization-Applied"]="1" if school or teacher or logo else "0"
+                    response.headers["X-RPT-Has-School"]="1" if school else "0"
+                    response.headers["X-RPT-Has-Teacher"]="1" if teacher else "0"
+                    response.headers["X-RPT-Has-Logo"]="1" if logo else "0"
+                    return response
             response = send_file(BytesIO(content), mimetype="application/pdf", as_attachment=True,
                                  download_name=path.name, conditional=False)
             response.headers["X-RPT-Source-SHA256"] = digest
