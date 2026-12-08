@@ -898,6 +898,25 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 return jsonify({"error":"Pilihan RPT DLP tidak tersedia"}),404
             content=path.read_bytes()
             digest=hashlib.sha256(content).hexdigest()
+            if math_dpk:
+                from web.rpt_dpk_cover_20261208 import approved_pdf
+
+                paid=_has_paid_access(account)
+                revised=approved_pdf(content,year,account,paid)
+                if revised is not None:
+                    output,(school,teacher,logo)=revised
+                    response=send_file(BytesIO(output),mimetype="application/pdf",as_attachment=True,
+                                       conditional=False,download_name=path.name)
+                    response.headers["Cache-Control"]="private, no-store"
+                    response.headers["X-RPT-Source-SHA256"]=hashlib.sha256(output).hexdigest()
+                    response.headers["X-RPT-Original-Source-SHA256"]=digest
+                    response.headers["X-RPT-Personalization-Allowed"]="1" if paid else "0"
+                    response.headers["X-RPT-Personalization-Mode"]="server-unified-v1"
+                    response.headers["X-RPT-Personalization-Applied"]="1" if school or teacher or logo else "0"
+                    response.headers["X-RPT-Has-School"]="1" if school else "0"
+                    response.headers["X-RPT-Has-Teacher"]="1" if teacher else "0"
+                    response.headers["X-RPT-Has-Logo"]="1" if logo else "0"
+                    return response
             compact=compact_pdf.read_approved(subject,year,content,root=root) if math_sk or approved_sains is not None else None
             revised_dlp=None
             if subject in DLP_SUBJECTS:
