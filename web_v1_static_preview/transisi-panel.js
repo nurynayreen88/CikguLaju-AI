@@ -36,7 +36,10 @@
     phase.value = p;
     setOptions(theme, themes.map(label => [label, label]));
     theme.value = t;
-    setOptions(lesson, [["Pilih tajuk", ""], ...lessons.map(row => [row.title, row.file])]);
+    setOptions(lesson, [["Pilih tajuk", ""], ...lessons.map(row => [
+      Number.isInteger(row.pdp_no) ? "PdP " + String(row.pdp_no).padStart(3, "0") + " · " + row.title : row.title,
+      row.file
+    ])]);
     lesson.value = pick ? pick.file : "";
     const params = new URLSearchParams({fasa: p, tema: t});
     if (!pick) {
