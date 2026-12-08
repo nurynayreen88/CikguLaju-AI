@@ -86,11 +86,17 @@ FLAG_MATH = "CIKGULAJU_PPKI_REVIEWED_MATH_Y2"
 KEY_MATH = "CIKGULAJU_PPKI_REVIEWED_MATH_Y2_KEY"
 _RANGES_MATH = {'1': (1, 2, 3, 4, 5, 6, 7, 8), '2': (9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22), '3': (23, 24, 25, 26, 27, 28, 29, 30, 31), '4': (32, 33, 34, 35, 36, 37, 38, 39, 40), '5': (41, 42, 43, 44, 45), '6': (46, 47, 48, 49, 50, 51)}
 _LOCK_MATH = {"cipher": "8f9cd9287dda22536be1acee03973d0b4857c7ec1a0fc18c17351459e6139948", "plain": "7ded1c8b03025c6a1b180a7391bf9a1ade87f3c45495e5f203882ff23cd28084", "size": 134112, "files": 49}
+FLAG_BMX = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_TEMAS_3_6"
+KEY_BMX = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_TEMAS_3_6_KEY"
+_RANGES_BMX = {'7': (32, 33, 34, 35, 36), '8': (37, 38, 39, 40, 41, 42), '9': (43, 44, 45, 46), '10': (47, 48, 49, 50, 51), '11': (52, 53, 54, 55, 56, 57), '12': (58, 59, 60, 61, 62, 63), '13': (64, 65, 66, 67, 68), '14': (69, 70, 71, 72, 73, 74), '15': (75, 76, 77, 78), '16': (79, 80, 81, 82, 83), '17': (84, 85, 86, 87, 88), '18': (89, 90, 91, 92, 93, 94, 95, 96, 97, 98)}
+_LOCK_BMX = {"cipher": "76f53e3321e4f9265b27febfe11e021e682df2aab3e94bc12ce8e204fd7fdd1b", "plain": "995061a2385214c847d33403f97dee6bc8ee5486069e96cd33a757489aa721dc", "size": 168512, "files": 67}
+_BMX_CATALOG_SHA256 = "adbd3c3b21b5d229d4457adef5a85fcb8f642d055590d56aa9c1b741bc9604ae"
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
              "2bm": (FLAG_BM, KEY_BM, _RANGES_BM, _LOCK_BM),
-             "2math": (FLAG_MATH, KEY_MATH, _RANGES_MATH, _LOCK_MATH)}
+             "2math": (FLAG_MATH, KEY_MATH, _RANGES_MATH, _LOCK_MATH),
+             "2bmx": (FLAG_BMX, KEY_BMX, _RANGES_BMX, _LOCK_BMX)}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -101,7 +107,8 @@ def _release_id(selection):
     if selection.get("subject") == ENGLISH_SUBJECT and year == 2:
         return "2en"
     if selection.get("subject") == MALAY_SUBJECT and year == 2:
-        return "2bm"
+        unit = selection.get("unit")
+        return "2bmx" if isinstance(unit, str) and unit in _RANGES_BMX else "2bm"
     if selection.get("subject") == MATH_SUBJECT and year == 2:
         return "2math"
     return None
@@ -131,7 +138,24 @@ def _math_catalog():
     return rows
 
 
-@lru_cache(maxsize=8)
+def malay_extended_catalog(year):
+    if type(year) is not int or year != 2 or os.getenv(FLAG_BMX) != "1":
+        return []
+    return _malay_extended_catalog()
+
+
+@lru_cache(maxsize=1)
+def _malay_extended_catalog():
+    raw = Path(__file__).with_name("ppki_reviewed_bm_extended_catalog.json").read_bytes()
+    if sha256(raw).hexdigest() != _BMX_CATALOG_SHA256:
+        raise ValueError("Wrong extended Malay catalogue")
+    rows = json.loads(raw)
+    if {u["value"]: tuple(int(r["value"]) for r in u["lessons"]) for u in rows} != _RANGES_BMX:
+        raise ValueError("Wrong extended Malay lesson identities")
+    return rows
+
+
+@lru_cache(maxsize=9)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -184,7 +208,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm", "2math") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)

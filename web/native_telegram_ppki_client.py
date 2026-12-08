@@ -8,7 +8,7 @@ from zipfile import BadZipFile, ZipFile
 from web.native_telegram_rph_client import BlockRedirects, MAX_DOCUMENT, MIMES, NativeRPHUnavailable
 from web.native_verified_rpt_rph_client import _backend
 from web.rph_teacher_reflection import valid_teacher_fields
-from web.ppki_reviewed_release import MATH_SUBJECT, math_catalog
+from web.ppki_reviewed_release import MATH_SUBJECT, math_catalog, malay_extended_catalog
 
 SOURCE = "ppki-pengurusan-kehidupan-v1"
 SUBJECT = "PENGURUSAN_KEHIDUPAN_PPKI"
@@ -231,7 +231,7 @@ def english_catalog(year):
     return units
 
 
-def malay_catalog(year):
+def _original_malay_catalog(year):
     """Validate the independently released Malay units, not KSSR mainstream BM."""
     if year != 2:
         raise ValueError("Unknown PPKI Malay year")
@@ -259,6 +259,11 @@ def malay_catalog(year):
                not isinstance(item.get("textbook_ref"), str) for item in entry["lessons"]):
             raise NativeRPHUnavailable("Invalid PPKI Malay lesson metadata")
     return units
+
+
+def malay_catalog(year):
+    original = _original_malay_catalog(year)
+    return original + malay_extended_catalog(year)
 
 
 def get_options(kind, year, subject=None, component=None, unit=None):
@@ -290,10 +295,13 @@ def get_options(kind, year, subject=None, component=None, unit=None):
     if subject == MALAY_SUBJECT:
         if year != 2 or component not in (None, "") or kind not in ("units", "pdp"):
             raise ValueError("Invalid PPKI Malay selection")
-        units = malay_catalog(year)
         if kind == "units":
-            return [{"value": row["value"], "label": row["label"]} for row in units]
-        if unit not in tuple(str(n) for n in range(1, 7)):
+            return [{"value": row["value"], "label": row["label"]} for row in malay_catalog(year)]
+        if unit in tuple(str(n) for n in range(1, 7)):
+            units = _original_malay_catalog(year)
+        elif unit in tuple(str(n) for n in range(7, 19)):
+            units = malay_extended_catalog(year)
+        else:
             raise ValueError("Invalid PPKI Malay unit")
         return next((entry["lessons"] for entry in units if entry["value"] == unit), [])
     if subject == ENGLISH_SUBJECT:
