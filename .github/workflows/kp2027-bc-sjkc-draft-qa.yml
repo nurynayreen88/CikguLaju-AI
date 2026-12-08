@@ -1,0 +1,45 @@
+name: KP2027 BC SJKC draft document QA
+on:
+  push:
+    branches:
+      - audit/kp2027-bc-sjkc-yuhangjia-20261206
+    paths:
+      - 'tools/annual_bc.py'
+      - 'tools/render_annual_bc.py'
+      - 'tools/build_kp2027_bc_sjkc_y1.py'
+      - 'data/kp2027_bc_sjkc_y1_*'
+      - '.github/workflows/kp2027-bc-sjkc-draft-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  draft-qa:
+    if: github.ref == 'refs/heads/audit/kp2027-bc-sjkc-yuhangjia-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install document dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libreoffice-writer fonts-noto-cjk
+          python -m pip install python-docx pymupdf
+      - name: Build proposed annual bank and verify Word-first PDFs
+        run: |
+          python tools/annual_bc.py --output annual_draft
+          python tools/render_annual_bc.py
+      - name: Ensure draft is not marked production-ready
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('annual_draft/annual_bank.json').read_text())
+          assert d['status']=='DRAFT_ACADEMIC_HOLD'
+          assert not d['official_annual_allocation_verified']
+          assert len(d['lessons'])==216
+          assert len(list(Path('annual_draft/Word').glob('*.docx')))==216
+          assert len(list(Path('annual_draft/PDF').glob('*.pdf')))==216
+          PY
