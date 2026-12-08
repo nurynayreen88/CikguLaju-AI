@@ -1,0 +1,164 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Kenali Do Re Mi",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Do, Re dan Mi dengan isyarat tangan",
+        "textbook_ref": "Buku Teks hlm. 3–4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Nyanyi salam dengan sebutan, tempo dan pic",
+        "textbook_ref": "Buku Teks hlm. 5–6",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Gerak ikut melodi, kemudian ikut makna lirik",
+        "textbook_ref": "Buku Teks hlm. 7–8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Melodi Bersantun",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Ajak semula keratan solfa Wau Bulan",
+        "textbook_ref": "Buku Teks hlm. 14–15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Langkah dan tepuk ketika tempo berubah",
+        "textbook_ref": "Buku Teks hlm. 18–19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Corak kerincing dan detik pertama",
+        "textbook_ref": "Buku Teks hlm. 21–23",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Irama Teka-teki",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Ekspresi ceria dan tenang melalui gerak",
+        "textbook_ref": "Buku Teks hlm. 30–31",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Kayu tik tok: main corak dan detik 1 serta 3",
+        "textbook_ref": "Buku Teks hlm. 33–35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Sahabat Muzik",
+    "lessons": [
+      {
+        "value": "009",
+        "label": "PdP 9 · Nyanyi frasa pantun pada pic selesa",
+        "textbook_ref": "Buku Teks hlm. 39–40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Tamborin dalam dua peranan",
+        "textbook_ref": "Buku Teks hlm. 43–45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Gemersik Sang Lebah",
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Pilih gerak untuk cerita Sang Lebah",
+        "textbook_ref": "Buku Teks hlm. 50–51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Marakas: goncang ikut corak dan iringi lagu",
+        "textbook_ref": "Buku Teks hlm. 53–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Harmoni Malaysia",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Iringi nyanyian kelas tanpa mengubah detik",
+        "textbook_ref": "Buku Teks hlm. 59–61",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Ulas bunyi dan cara bermain angklung ensembel",
+        "textbook_ref": "Buku Teks hlm. 62–63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

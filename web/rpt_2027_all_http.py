@@ -51,7 +51,8 @@ from rpt_2027.sjkc.sains import documents as sains_sjkc
 from rpt_2027.sjkc.matematik import documents as matematik_sjkc
 from rpt_2027.sjkt.matematik import documents as matematik_sjkt
 
-PPKI_FIXED_RPT = {**{item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt, ppki_math_rpt)}, **REVIEWED_RPT_BANKS}
+PPKI_FIXED_RPT = {**{item.CODE: item for item in (ppki_bm_rpt, ppki_en_rpt, ppki_math_rpt)}, **{code: bank for code, bank in REVIEWED_RPT_BANKS.items()
+                    if code not in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}}}
 
 class _CombinedMathRPT:
     CODE = ppki_math_rpt.CODE
@@ -74,6 +75,20 @@ class _CombinedMathRPT:
 
 
 PPKI_FIXED_RPT[ppki_math_rpt.CODE] = _CombinedMathRPT()
+
+def _editable_pk_bank(code, year):
+    if code not in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:
+        return None
+    bank = REVIEWED_RPT_BANKS.get(code)
+    return bank if bank and bank.enabled(year) else None
+
+
+def _editable_pk_catalog_record(code, year, legacy, paid):
+    bank = _editable_pk_bank(code, year)
+    if bank is None:
+        return legacy
+    fields = next(row for row in bank.catalog_entry(paid)["years"] if row["year"] == year)
+    return {**legacy, **fields}
 
 ROOT = Path(__file__).resolve().parents[1] / "rpt_2027"
 YEARS = tuple(range(2,7))
@@ -625,6 +640,11 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 })
                 for key in ("total_rpt", "available_rpt", "total_display_choices"):
                     data[key] += 1
+        ppki_years = [_editable_pk_catalog_record(ppki.RPT_CODE, r["year"], r, paid) for r in ppki_years]
+        manipulative_years = [
+            _editable_pk_catalog_record(ppki.RPT_MANIPULATIVE_CODE, r["year"], r, paid)
+            for r in manipulative_years
+        ]
         if manipulative_years:
             data["subjects"].append({
                 "code": ppki.RPT_MANIPULATIVE_CODE, "label": "Kemahiran Manipulatif", "years": manipulative_years,
@@ -834,6 +854,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        editable = _editable_pk_bank(subject, year)
+        if editable:
+            return download_ppki_fixed_rpt(editable, year, "docx", account)
         if subject in PPKI_FIXED_RPT:
             return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "docx", account)
         unified=_unified_entry(subject,year,root)
@@ -915,6 +938,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        editable = _editable_pk_bank(subject, year)
+        if editable:
+            return download_ppki_fixed_rpt(editable, year, "pdf", account)
         if subject in PPKI_FIXED_RPT:
             return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "pdf", account)
         if subject in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:

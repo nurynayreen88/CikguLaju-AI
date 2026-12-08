@@ -304,5 +304,190 @@
         ]
       }
     }
+  ],
+  "pengurusan_kehidupan_ppki": [
+    {
+      "year": 3,
+      "label": "Pengurusan Kehidupan",
+      "stem": "rpt_ppki_pengurusan_kehidupan_ppki_t3",
+      "count": 49,
+      "units": 5,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T3",
+      "pins": {
+        "docx": [
+          40848,
+          "dbe69d1cd0357cac9b16cda6b0d675a49a4e4093e075b5d6dc6e05474036ab13",
+          "98bc1f5a53bf531755fafe4369ca594588bc4a7b4dd5bede7c6180cdedf7de76"
+        ],
+        "pdf": [
+          237616,
+          "505369d72ca23edc6790cacfa3a49325e6b8581c2d0f2cbddc18df97c91850e8",
+          "bbccb274dbd2454a4cf2f93ea817ccae6bb00e7eec0e5527775b61f17b99bd4e"
+        ]
+      },
+      "note": "Komponen Pengurusan Diri; Word boleh disunting."
+    },
+    {
+      "year": 5,
+      "label": "Pengurusan Kehidupan",
+      "stem": "rpt_ppki_pengurusan_kehidupan_ppki_t5",
+      "count": 41,
+      "units": 6,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T5",
+      "pins": {
+        "docx": [
+          40656,
+          "dd6df2abb800a3dc7ac5d2dda16988057988a0c709bcf80a9016695fa407b154",
+          "6342760f3bd4de51a4d507a3eb9c8aeac6b51591de0d06aba36c54d2bacff9ce"
+        ],
+        "pdf": [
+          213824,
+          "90588e47e24914f087f4df56bd5e5c31959606250696412d8b2528427f13053e",
+          "7d5dfa3dfa89502d5d861609051ef9ece69304c4de9fedef3db815a2441372d0"
+        ]
+      },
+      "note": "Komponen Pengurusan Diri; Word boleh disunting."
+    },
+    {
+      "year": 6,
+      "label": "Pengurusan Kehidupan",
+      "stem": "rpt_ppki_pengurusan_kehidupan_ppki_t6",
+      "count": 35,
+      "units": 6,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T6",
+      "pins": {
+        "docx": [
+          40320,
+          "bebfa7e7bab5401e8f5ade3bec000bcc16a3848f4b0ca2290503edf4341a5dba",
+          "36d7d2c74d68d586745e9b58cfd1eac5daa102919c288c79d1bfa38f4054f69e"
+        ],
+        "pdf": [
+          189152,
+          "e23563b23e95d82f53bb8aa1547eadcc788faed2585546d7d80c17389bcedd71",
+          "2b1bfbb2a5974be968caf62ae497a1994c9a26273fa0dede3582962b0d59f610"
+        ]
+      },
+      "note": "Komponen Pengurusan Diri; Word boleh disunting."
+    }
+  ],
+  "kemahiran_manipulatif_ppki": [
+    {
+      "year": 3,
+      "label": "Kemahiran Manipulatif",
+      "stem": "rpt_ppki_kemahiran_manipulatif_ppki_t3",
+      "count": 24,
+      "units": 3,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T3",
+      "pins": {
+        "docx": [
+          39680,
+          "bd1123f103f088da8385ae187cad9e8ddb5ae0470f8350e438f8ba3c8aeafb2f",
+          "c1a599aba3d8fd278009141bcaa9cc7d3532b20f6a692acfe82afd627b7d3840"
+        ],
+        "pdf": [
+          154864,
+          "62ca8187136387027a2cc2844b0a68070ac252c3228bcfd8dc0cfde422953e0b",
+          "10b7bccbba8a2892cae32a2cf12b5c7b7086446ada57a14c615a2fcc2d408e3e"
+        ]
+      },
+      "note": "Komponen Kemahiran Manipulatif; Word boleh disunting."
+    },
+    {
+      "year": 4,
+      "label": "Kemahiran Manipulatif",
+      "stem": "rpt_ppki_kemahiran_manipulatif_ppki_t4",
+      "count": 39,
+      "units": 3,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T4",
+      "pins": {
+        "docx": [
+          40400,
+          "c2b508f8a05846953dfa7eea5aa01ef818698e6ecb2ff4627251dd8e6d9d9b8d",
+          "51a5760ec86c5f726834a18ca93bf2b444b6fbfcfe7c7e5fe660e54557df3358"
+        ],
+        "pdf": [
+          201488,
+          "fb92f583bacaf2a690b60265424453789a83e6c7c499c57e93067b2c6811c167",
+          "163c0aac74214e8dd4451373092f57f82d68fc1b60e0b2bcc16c322e89cb180e"
+        ]
+      },
+      "note": "Komponen Kemahiran Manipulatif; Word boleh disunting."
+    },
+    {
+      "year": 5,
+      "label": "Kemahiran Manipulatif",
+      "stem": "rpt_ppki_kemahiran_manipulatif_ppki_t5",
+      "count": 43,
+      "units": 3,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T5",
+      "pins": {
+        "docx": [
+          40768,
+          "5540a94154b61c006184af41d5948c2b05bddb8299d848835b80f6394c74013b",
+          "9a13e54d575aa252235765822ad7ba404178a6f6c4b2fe695f2b0043c89c0f00"
+        ],
+        "pdf": [
+          217216,
+          "944a8246e3089ed5c34cb90dcf040f5feebf6408b2096217237444d31469b680",
+          "823336a451cf6709297737163fe64c0d62d514ceb1a7d1e7b0132fb187d3113f"
+        ]
+      },
+      "note": "Komponen Kemahiran Manipulatif; Word boleh disunting."
+    },
+    {
+      "year": 6,
+      "label": "Kemahiran Manipulatif",
+      "stem": "rpt_ppki_kemahiran_manipulatif_ppki_t6",
+      "count": 34,
+      "units": 3,
+      "flag": "CIKGULAJU_PPKI_RPT_EDITABLE_T6",
+      "pins": {
+        "docx": [
+          40352,
+          "244b05f8f6beb3da6cc7c44a45b74ef92ff6c3fa0db6b9b480a4c7a4a3475e44",
+          "1f857a7eed2df0aaf48e4f1646989a0f971fa1985c52ec379b63c8dfa3d5e873"
+        ],
+        "pdf": [
+          186720,
+          "6f4f517b192c24eb0e710ed198e1385587e40653192ca0b794d8186bc9c1716d",
+          "7cd84c8eb4c7cd713eed14cfd8966a63714b0ceba8b0eeee744ca351f25a67d7"
+        ]
+      },
+      "note": "Komponen Kemahiran Manipulatif; Word boleh disunting."
+    }
+  ],
+  "pendidikan_muzik_ppki": [
+    {
+      "year": 4,
+      "count": 14,
+      "units": 6,
+      "flag": "CIKGULAJU_PPKI_MUSIC4_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_muzik_ppki_t4",
+      "label": "Pendidikan Muzik (PPKI)",
+      "pins": {
+        "docx": [
+          38960,
+          "ab9fb06fe9be0deae11b89e53c698cf944a664d21456038e6ccaeb9c37c9fd15",
+          "f375d58117991c1ee34d0ba3c6d20a9188282f39def108f722059f889f9e4e6b"
+        ],
+        "pdf": [
+          112496,
+          "f5b0f89d355baa26ea82757381bfab41f08c6cc73d3df6fee46e0ec250eba65c",
+          "d0150c287fb48eee3cd18e2fad6f7d87c85992246f9c4e97aa29300ec3271921"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          38160,
+          "966cc59f3cb1bb5dd56c0abc53e3f8a9b63b9f68d937543656b32988835aedd7",
+          "5709dd365161139956e1ef8dc560797eb344e58a93edc73f692a74ad3bb2e5a8"
+        ],
+        "pdf": [
+          74416,
+          "ebfd02b2d4d4eecd3a07b7699f5b0985a551dcb55893f4be651412e7c57c348d",
+          "df23b5b28726508890cdad733dbbc0d0a001540d137196815702ca5c37f400fb"
+        ]
+      }
+    }
   ]
 }
