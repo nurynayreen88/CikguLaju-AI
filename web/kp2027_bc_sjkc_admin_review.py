@@ -11,8 +11,8 @@ from flask import Blueprint, abort, render_template_string, request, send_file, 
 
 FLAG = "CIKGULAJU_KP2027_BC_SJKC_REVIEW_ENABLED"
 ARCHIVE = "CIKGULAJU_KP2027_BC_SJKC_REVIEW_ARCHIVE"
-ARCHIVE_SHA = "74928500164ec661f15c1653d394224fbf635398650942ebade15901022f9f5c"
-ARCHIVE_SIZE = 11737784
+ARCHIVE_SHA = "5495c57a30f873845c15525d0ad81a2c63f268459857bbf4768b236e4e0f244f"
+ARCHIVE_SIZE = 11785080
 BASE = "/admin/semakan/kp2027/bahasa-cina-sjkc-tahun-1"
 MIME = {"docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "pdf":"application/pdf"}
