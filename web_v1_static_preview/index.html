@@ -1155,6 +1155,27 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <button id="show-materials" type="button" hidden disabled>Jana Bahan</button>
 <p id="materials-access-status" class="notice" role="status" hidden></p>
 <div id="rph-download-actions" hidden><button id="rph-word" type="button" disabled>Jana RPH Word</button> <button id="rph-pdf" type="button" disabled>Jana RPH PDF</button></div><p id="rph-download-status" class="notice" role="status" aria-live="polite"></p><section id="materials-panel" hidden aria-live="polite"><h3>Bahan untuk Lesson/PdP dipilih</h3><p id="materials-status" class="notice" role="status"></p><ul id="materials-list"></ul><button id="download-all" type="button" hidden disabled>Muat Turun Semua</button></section></section>
+<section id="view-transisi" class="app-view" aria-labelledby="view-transisi-heading" hidden>
+ <h2 id="view-transisi-heading">Transisi Tahun 1</h2>
+ <p class="view-lead">Pilih PdP untuk muat turun RPH dan bahan secara berasingan, atau ambil pakej lengkap.</p>
+ <div class="transisi-panel-grid">
+  <div class="transisi-panel-card">
+   <h3>Ikut PdP</h3>
+   <label for="transisi-panel-phase">Fasa</label>
+   <select id="transisi-panel-phase"></select>
+   <label for="transisi-panel-theme">Tema</label>
+   <select id="transisi-panel-theme"></select>
+   <label for="transisi-panel-lesson">Tajuk PdP</label>
+   <select id="transisi-panel-lesson"></select>
+   <div id="transisi-panel-result" aria-live="polite"></div>
+  </div>
+  <div class="transisi-panel-card">
+   <h3>Simpan semua bahan</h3>
+   <p>Modul murid, RPH, panduan guru dan templat BBM.</p>
+   <div id="transisi-panel-package" class="transisi-panel-actions"></div>
+  </div>
+ </div>
+</section>
 <section id="view-special" class="app-view" aria-labelledby="view-special-heading" hidden>
  <h2 id="view-special-heading">RPH Aktiviti Khas</h2>
  <p>Pilih <strong>Program Transisi Tahun 1</strong> atau <strong>Selepas Tamat Sukatan</strong>. Ini aktiviti tambahan; bukan Unit, Lesson/PdP atau SK/SP rasmi. Sumber Telegram dan Web adalah sama.</p>
@@ -1881,6 +1902,17 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <script src="/assets/pdf-lib.min.js?v=1.17.1"></script>
 <script src="/assets/pdp-pdf-copy.js?v=science-copy-expanded-20261113"></script>
 <script src="/assets/primary-subjects.js?v=sjkt-tahun2-20261119"></script>
+<style>
+.transisi-panel-grid{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:14px;margin-top:16px;align-items:start}
+.transisi-panel-card{padding:16px;border:1px solid #d6e6e8;border-radius:14px;background:#fff;min-width:0}
+.transisi-panel-card h3{margin:0 0 10px}.transisi-panel-card label{display:block;font-weight:700;margin:12px 0 4px}
+.transisi-panel-card select{width:100%;max-width:100%;min-height:44px}
+.transisi-panel-result-note{margin-top:13px;padding:12px;background:#eef6f3;border-radius:10px}
+.transisi-panel-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.transisi-panel-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #b8d8d0;border-radius:9px;font-weight:700;color:#0a6254;text-decoration:none;background:#fff}
+.transisi-panel-actions a:hover{background:#e7f4ef}.transisi-panel-actions a:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
+@media(max-width:760px){.transisi-panel-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 <script src="/assets/rpt-personalize.js?v=20261125-legacy-cover-safe"></script>
 <script>
 "use strict";
@@ -1979,7 +2011,7 @@ curriculumDocsType.addEventListener("change",()=>{
   document.getElementById("curriculum-docs-"+type).hidden=curriculumDocsType.value!==type;
  }
 });
-const webViews=new Map([["today","view-today"],["rph","view-rph"],["worksheet","view-worksheet"],["bbm","view-bbm"],["uasa","view-uasa"],["pbd","view-pbd"],["special","view-special"],["rpt","view-rpt"],["curriculum-docs","view-curriculum-docs"],["calendar","view-calendar"],["account","view-account"],["payment","view-payment"],["referral","view-referral"],["feedback","view-feedback"],["guide","view-guide"]]);
+const webViews=new Map([["today","view-today"],["rph","view-rph"],["worksheet","view-worksheet"],["bbm","view-bbm"],["uasa","view-uasa"],["pbd","view-pbd"],["special","view-special"],["transisi","view-transisi"],["rpt","view-rpt"],["curriculum-docs","view-curriculum-docs"],["calendar","view-calendar"],["account","view-account"],["payment","view-payment"],["referral","view-referral"],["feedback","view-feedback"],["guide","view-guide"]]);
 /* Only the original curriculum dropdowns and material actions are moved
  * into a timetable card. The "Sediakan RPH" page itself NEVER moves, opens
  * or renders inside RPH Hari Ini. Event listeners and native APIs are reused.
@@ -2043,6 +2075,7 @@ function showWebView(name,{record=true}={}){
   else button.removeAttribute("aria-current");
  }
  if(name==="account")window.cikgulajuProgressLoad?.();
+ if(name==="transisi")window.cikgulajuTransisiPanelLoad?.();
  return true;
 }
 function alternateClick(event){
