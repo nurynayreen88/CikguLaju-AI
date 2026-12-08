@@ -113,7 +113,7 @@ def install(app):
     def inject_email_auth(response):
         # The public shell is served at the home page and at exact, allowlisted
         # menu endpoints. Both must expose the same sign-in options.
-        if (request.endpoint not in {"preview", "web_menu_page"} or response.status_code != 200
+        if ((request.path != "/" and request.endpoint != "web_menu_page") or response.status_code != 200
                 or response.mimetype != "text/html"
                 or not os.environ.get("SUPABASE_PUBLISHABLE_KEY", "").strip()):
             return response
