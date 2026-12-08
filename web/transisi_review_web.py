@@ -22,6 +22,7 @@ FILE = re.compile(r"pdp/[a-z0-9-]{1,80}/[a-z0-9-]{1,120}\.zip\Z")
 FULL = "Pakej_Modul_Transisi_dengan_RPH_dan_Templat_Guru.zip"
 BANK = "Bank_Templat_Guru_Transisi_Klik_dan_Cetak.pdf"
 NAV_ANCHOR = '<button type="button" class="sidebar-tab" data-web-view="rpt"'
+NAV_LINK_ANCHOR = '<a class="sidebar-tab" data-web-view="rpt"'
 NAV_LINK = '<a class="sidebar-tab" id="transisi-tahun-1-entry" href="/transisi-tahun-1" style="text-decoration:none"><span aria-hidden="true">🌱</span> Transisi Tahun 1</a>\n    '
 
 PDF = "application/pdf"
@@ -324,8 +325,10 @@ def install(app, check_admin=None, check_paid=None):
             return original
         original.direct_passthrough=False
         old=original.get_data(as_text=True)
-        if old.count(NAV_ANCHOR)==1:
-            original.set_data(old.replace(NAV_ANCHOR,NAV_LINK+NAV_ANCHOR,1))
+        anchor = next((candidate for candidate in (NAV_LINK_ANCHOR, NAV_ANCHOR)
+                       if old.count(candidate) == 1), None)
+        if anchor is not None:
+            original.set_data(old.replace(anchor, NAV_LINK + anchor, 1))
             original.headers.pop("ETag",None)
             original.headers["Vary"]="Cookie"
             original.headers["Cache-Control"]="private, no-store"

@@ -28,8 +28,9 @@ def test_menu_links_are_real_paths_and_use_the_logged_out_shell():
     root = client.get("/")
     assert root.status_code == 200
     page.feed(root.get_data(as_text=True))
-    assert len(page.links) == len(_WEB_MENU_PATHS) == 16
-    assert set(page.links.values()) == {"/menu/" + path for path in _WEB_MENU_PATHS}
+    direct = {"/menu/" + path for path in _WEB_MENU_PATHS}
+    assert len(direct) == 18
+    assert set(page.links.values()) == direct - {"/menu/dashboard-harian", "/menu/tugas-guru"}
     assert page.shortcut_paths.issubset(page.links.values())
     assert page.workspace_hidden
     for path in page.links.values():
@@ -48,3 +49,32 @@ def test_unknown_menu_not_exposed(path):
 
 def test_menu_route_has_no_post_action():
     assert app.test_client().post("/menu/bayaran").status_code == 405
+
+
+def test_menu_response_applies_installed_home_decorators(monkeypatch):
+    from web.teacher_workspace import extend_page
+
+    # Keep the production hooks exercised without a real account.
+    original = app.view_functions["preview"]
+    def wrapped():
+        response = app.make_response(original())
+        response.direct_passthrough = False
+        response.set_data(extend_page(response.get_data(as_text=True)))
+        response.headers.pop("ETag", None)
+        return response
+    monkeypatch.setitem(app.view_functions, "preview", wrapped)
+    client = app.test_client()
+    root = client.get("/")
+    links = MenuLinks()
+    links.feed(root.get_data(as_text=True))
+    assert links.links["teacher-tasks"] == "/menu/tugas-guru"
+    assert links.links["daily-dashboard"] == "/menu/dashboard-harian"
+    for path in links.links.values():
+        assert client.get(path).data == root.data
+
+
+def test_transisi_anchor_supports_the_current_and_previous_markup():
+    from web.transisi_review_web import NAV_ANCHOR, NAV_LINK_ANCHOR
+    root = app.test_client().get("/").get_data(as_text=True)
+    assert root.count(NAV_LINK_ANCHOR) == 1
+    assert root.count(NAV_ANCHOR) == 0
