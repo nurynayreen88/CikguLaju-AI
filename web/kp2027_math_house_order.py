@@ -1,6 +1,7 @@
 """Three-box Word master for already verified KP2027 Matematik dan Manusia SK."""
 from copy import deepcopy
 from io import BytesIO
+import os
 
 from docx import Document
 from docx.oxml.ns import qn
@@ -85,7 +86,11 @@ def word_master(raw, fields):
         sec.bottom_margin=Pt(24)
     apply(d)
     out=BytesIO();d.save(out)
-    return out.getvalue()
+    result_bytes=out.getvalue()
+    if os.getenv("CIKGULAJU_RPH_TITLE_TABLE_KP2027_MATH_SK")=="1":
+        from web.rph_table_spacing import only_title_and_tables
+        result_bytes=only_title_and_tables(result_bytes)
+    return result_bytes
 
 
 def render(raw_word, fmt, fields, *, converter=None):
