@@ -93,6 +93,10 @@ def render_pair(number, fields, *, converter_timeout=22):
     if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI", "1") == "1":
         from web.rph_black_type import normalize_word_master
         word = normalize_word_master(word)
+    if (os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_EN_SK_BASIC") == "1"
+            and os.getenv("CIKGULAJU_RPH_ORDER_KP2027_EN_SK_BASIC") == "1"):
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.25)
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
