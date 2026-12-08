@@ -557,12 +557,18 @@ def _reviewed_ppki_smoke():
     print(f"PPKI_REVIEW_SMOKE_START bundle_present={bool(bundle_raw)} "
           f"bundle_entries={len(_bundle(bundle_raw))}", flush=True)
 
+    # Gunicorn boots a worker while this module initializes. Do not launch
+    # the document subprocesses before that initial fork is complete.
+    sleep(15)
+    print("PPKI_REVIEW_SMOKE_PROBES", flush=True)
+
     # Verify exact RPT and shared BBM byte sources without logging in or charging anyone.
     for code, bank in REVIEWED_RPT_BANKS.items():
         for year in bank.rows:
             if not bank.enabled(year):
                 continue
             try:
+                print(f"PPKI_RPT_BANK_CHECK {code}/{year}", flush=True)
                 content, _, _, _ = bank.document(year, "docx")
                 with ZipFile(BytesIO(content)) as doc:
                     if "word/document.xml" not in doc.namelist():
