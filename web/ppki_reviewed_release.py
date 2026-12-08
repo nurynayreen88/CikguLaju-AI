@@ -28,6 +28,8 @@ FLAG4 = "CIKGULAJU_PPKI_REVIEWED_YEAR4"
 KEY4 = "CIKGULAJU_PPKI_REVIEWED_YEAR4_KEY"
 FLAG5 = "CIKGULAJU_PPKI_REVIEWED_YEAR5"
 KEY5 = "CIKGULAJU_PPKI_REVIEWED_YEAR5_KEY"
+FLAG6 = "CIKGULAJU_PPKI_REVIEWED_YEAR6"
+KEY6 = "CIKGULAJU_PPKI_REVIEWED_YEAR6_KEY"
 SUBJECT = "PENGURUSAN_KEHIDUPAN_PPKI"
 RANGES = {
     "u01-pengurusan-diri": range(30, 40), "u02-pengurusan-diri": range(1, 15),
@@ -54,14 +56,23 @@ RANGES5 = {
     "u01-kemahiran-manipulatif": range(42, 62), "u02-kemahiran-manipulatif": range(62, 75),
     "u03-kemahiran-manipulatif": range(75, 85),
 }
+RANGES6 = {
+    "u01-pengurusan-diri": range(1, 9), "u02-pengurusan-diri": range(9, 16),
+    "u03-pengurusan-diri": range(16, 20), "u04-pengurusan-diri": range(20, 24),
+    "u05-pengurusan-diri": range(24, 28), "u06-pengurusan-diri": range(28, 36),
+    "u01-kemahiran-manipulatif": range(36, 54), "u02-kemahiran-manipulatif": range(54, 64),
+    "u03-kemahiran-manipulatif": range(64, 70),
+}
 _DAYS = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
 _LOCK = {"cipher": "6fb863076ae0807670f8f7df69ae37246b0b53d02195d91e517421d8743b1792", "plain": "865ed9b2cb7b7d1e8b3cbce125890f1ede49614e98c23d72c154066e3e321e58", "size": 165360, "files": 71}
 
 _LOCK3 = {"cipher": "876c90b9f04673e446b44e21f9ddcdacb5a468fdab6791a64647c43e8ecde3ba", "plain": "f6f2380c797f354d413777a4b5c36502b833e51ff4d39a0b6ac7d149540d4605", "size": 166528, "files": 73}
 _LOCK4 = {"cipher": "8245b482d4faf5bed2d37e44d63060df884b61994ae129d31731b9c929093343", "plain": "1911b7b63371d1f70508f17605c56fdf4d08575beb13fabea4d45372e76bf7f7", "size": 176656, "files": 78}
 _LOCK5 = {"cipher": "fa7699cd41dc08c68b138189452feb1da89cf5a56c7908e6d168b766578454e5", "plain": "51a9afb070ab0fc4982b7c960eac68a9a6bb3c9c460cc1c9bd2a9d1786d4b874", "size": 185696, "files": 84}
+_LOCK6 = {"cipher": "a3111f38999e773f8b934e87a24fcaf79e7c8fbbded05ac8443767258fa99157", "plain": "6272a8602dca7e24e622e04075835a2c4f1a334c470e2445c176b260ca42c6be", "size": 157568, "files": 69}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
-             4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5)}
+             4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
+             6: (FLAG6, KEY6, RANGES6, _LOCK6)}
 
 def eligible(selection):
     lesson = selection.get("lesson")
@@ -74,7 +85,7 @@ def eligible(selection):
 def enabled(selection):
     return eligible(selection) and os.getenv(_RELEASES[selection["year"]][0]) == "1"
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=5)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
