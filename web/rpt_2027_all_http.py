@@ -936,9 +936,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if flexible:
                 from web.rpt_dlp_flexible_time import pdf_without_fixed_minutes
                 content=pdf_without_fixed_minutes(content)
+            paid=_has_paid_access(account)
             if subject in DLP_SUBJECTS:
                 from web.rpt_dlp_approved_cover_20261208 import pdf_cover
-                paid=_has_paid_access(account)
                 revised=pdf_cover(content,f"{subject}:{year}",digest,account,paid,flexible=flexible)
                 if revised is not None:
                     output,(school,teacher,logo)=revised
@@ -963,7 +963,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if flexible:
                 response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(content).hexdigest()
                 response.headers["X-RPT-Layout-Transform"]="dlp-flexible-time-v1"
-            response.headers["X-RPT-Personalization-Allowed"] = "1" if _has_paid_access(account) else "0"
+            response.headers["X-RPT-Personalization-Allowed"] = "1" if paid else "0"
             return response
         if subject not in SUBJECTS or year not in SUBJECTS[subject][1]:
             return jsonify({"error":"Pilihan RPT tidak sah"}),404
