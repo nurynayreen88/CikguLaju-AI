@@ -359,6 +359,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .guide-payment button{min-height:44px;max-width:100%;padding:8px 14px;border:1px solid #085d51;border-radius:10px;background:#0b675a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
 .guide-payment button:hover{background:#08574d}
 .guide-payment button:focus-visible{outline:3px solid #225d83;outline-offset:3px}
+.guide-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.guide-shortcuts[hidden]{display:none!important}
+.guide-shortcuts button{min-height:44px;flex:1 1 auto;padding:8px 12px;border:1px solid #b3cddb;border-radius:10px;background:#fff;color:#18486c;font:inherit;font-weight:700;cursor:pointer}
+.guide-shortcuts button:hover{background:#eef5f9}
+.guide-shortcuts button:focus-visible{outline:3px solid #225d83;outline-offset:2px}
 /* Phone navigation keeps the main choices in view and expands the rest on demand. */
 @media screen and (max-width:760px){
   .wrap{width:100%;max-width:100%;padding:12px 12px 24px}
@@ -869,6 +874,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   </div>
   <button type="button" data-guide-view="payment" aria-controls="view-payment">Buka Bayaran &amp; Status</button>
 </section>
+<nav class="guide-shortcuts" id="guide-shortcuts" aria-label="Akses pantas PdP" hidden>
+  <button type="button" data-guide-view="today" aria-controls="view-today">RPH Pantas</button>
+  <button type="button" data-guide-view="rph" aria-controls="view-rph">Sediakan Bahan PdP</button>
+  <button type="button" data-guide-view="rpt" aria-controls="view-rpt">RPT 2027</button>
+</nav>
 <div class="app-shell">
 <aside class="app-sidebar" aria-label="Navigasi CikguLaju Web">
   <div class="sidebar-brand"><div class="sidebar-teacher"><strong id="sidebar-teacher-name">Cikgu</strong><span id="sidebar-school-name">Ruang Guru</span></div></div>
@@ -2001,6 +2011,7 @@ function showWebView(name){
  const targetButton=webViewButtons.find(button=>button.dataset.webView===name);
  if(targetButton?.hidden)return;
  document.getElementById("guide-payment").hidden=name!=="guide";
+ document.getElementById("guide-shortcuts").hidden=name!=="guide";
  sidebarMore.open=sidebarMore.contains(targetButton);
  if(name!=="today")restoreRphEditor();
  for(const [key,id] of webViews){
