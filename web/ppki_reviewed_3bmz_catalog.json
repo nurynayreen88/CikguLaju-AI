@@ -1,0 +1,53 @@
+[
+  {
+    "value": "7",
+    "label": "Unit 7: Kesenian",
+    "lessons": [
+      {
+        "value": "035",
+        "label": "PdP 35 · Ceritakan latihan sebelum persembahan",
+        "textbook_ref": "Buku Teks hlm. 36",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Batangkan suku kata tertutup dalam kata tarian",
+        "textbook_ref": "Buku Teks hlm. 37",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "037",
+        "label": "PdP 37 · Cari dan baca perkataan dalam notis serta laporan",
+        "textbook_ref": "Buku Teks hlm. 38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Salin label alat muzik",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Tulis perkataan untuk Hari Kesenian",
+        "textbook_ref": "Buku Teks hlm. 40",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

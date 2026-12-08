@@ -122,6 +122,11 @@ KEY_MORAL2W = FLAG_MORAL2W + "_KEY"
 _RANGES_MORAL2W = {'13': (37, 38, 39), '14': (40, 41, 42)}
 _CAT_MORAL2W = 'ea2dec40c1d448d7b3b43c3d4293b7f4af36098e364006af357fe4cc840d13fd'
 _LOCK_MORAL2W = {'cipher': 'b441f17e506c340ee0a4979efc71e644c8610754f5a4fee34e4f13491d3f718b', 'plain': '30eba9e0be0d434771778001032ca365d6c26681d053de9064a74b39e2338e00', 'size': 48400, 'files': 6}
+FLAG_BM3Z = "CIKGULAJU_PPKI_BM3Z_REVIEWED"
+KEY_BM3Z = FLAG_BM3Z + "_KEY"
+_RANGES_BM3Z = {'7': (35, 36, 37, 38, 39)}
+_CAT_BM3Z = '07387dea14c98ea0851f7bd8b03b64c6b7179d644f7e3543cd504758b482c032'
+_LOCK_BM3Z = {'cipher': 'c625309dcb8cb98eec9aa8e992c99b95bb3614e4c2e7b7eb267a70a79149c022', 'plain': '8c789b25487804ca4621bef3be46a0743b6b9c8e84f8b366c6330cfb9ecb2e6a', 'size': 117632, 'files': 5}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
@@ -133,10 +138,11 @@ _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              "2moralx": (FLAG_MORAL2X, KEY_MORAL2X, _RANGES_MORAL2X, _LOCK_MORAL2X),
              "3bmx": (FLAG_BM3X, KEY_BM3X, _RANGES_BM3X, _LOCK_BM3X),
              "2moralz": (FLAG_MORAL2Z, KEY_MORAL2Z, _RANGES_MORAL2Z, _LOCK_MORAL2Z),
-             "2moralw": (FLAG_MORAL2W, KEY_MORAL2W, _RANGES_MORAL2W, _LOCK_MORAL2W)}
-_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx")}
+             "2moralw": (FLAG_MORAL2W, KEY_MORAL2W, _RANGES_MORAL2W, _LOCK_MORAL2W),
+             "3bmz": (FLAG_BM3Z, KEY_BM3Z, _RANGES_BM3Z, _LOCK_BM3Z)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz")}
 _LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3,
-                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W}
+                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -210,7 +216,7 @@ def local_catalog(year, subject):
     return rows
 
 
-@lru_cache(maxsize=6)
+@lru_cache(maxsize=7)
 def _local_catalog(ident):
     raw = Path(__file__).with_name(f"ppki_reviewed_{ident}_catalog.json").read_bytes()
     if len(raw) > 30_000 or sha256(raw).hexdigest() != _LOCAL_CATALOG_SHA[ident]:
@@ -221,7 +227,7 @@ def _local_catalog(ident):
     return rows
 
 
-@lru_cache(maxsize=15)
+@lru_cache(maxsize=16)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -256,7 +262,7 @@ def _assets(year):
     if len(expected) != lock["files"] or set(a["docs"]) != expected:
         raise ValueError("Wrong release inventory")
     base = b64decode(a["base"], validate=True)
-    return base, a["docs"]
+    return base, a["docs"], a.get("bbm", {})
 
 def _word(selection):
     if not eligible(selection) or not valid_teacher_fields(selection.get("teacher")):
@@ -268,13 +274,13 @@ def _word(selection):
     when = date.fromisoformat(meta["date"]) if meta["date"] else None
     values = {"CLASS": meta["class"], "DATE": when.strftime("%d/%m/%Y") if when else "",
               "DAY": days[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
-    base, docs = _assets(release_id)
+    base, docs, _ = _assets(release_id)
     xml = docs[selection["lesson"]]
     for tag in values:
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
@@ -301,6 +307,22 @@ def document(selection, fmt):
         return BytesIO(word)
     # The two new cohorts use a slightly longer budget for the shared remote
     # converter. Preserve the existing budget for previously released cohorts.
-    if _release_id(selection) in {"2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw"}:
+    if _release_id(selection) in {"2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz"}:
         return BytesIO(_pdf(word, timeout=29))
     return BytesIO(_pdf(word))
+
+
+def bm_kesenian_bbm_available(year, subject, unit, lesson):
+    return ((year, subject, unit, lesson) == (3, MALAY_SUBJECT, "7", "037")
+            and os.getenv(FLAG_BM3Z) == "1"
+            and re.fullmatch(r"[0-9a-f]{64}", os.getenv(KEY_BM3Z, "")) is not None)
+
+
+def bm_kesenian_bbm(year, subject, unit, lesson, fmt):
+    if fmt not in {"word", "pdf"} or not bm_kesenian_bbm_available(year, subject, unit, lesson):
+        raise ValueError("No reviewed PPKI teaching aid for this selection")
+    _, _, sources = _assets("3bmz")
+    data = b64decode(sources[fmt], validate=True)
+    if not 8_000 <= len(data) <= 400_000 or not data.startswith(b"%PDF-" if fmt == "pdf" else b"PK\x03\x04"):
+        raise ValueError("Unexpected teaching aid format")
+    return data
