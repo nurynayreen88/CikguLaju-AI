@@ -76,9 +76,15 @@ KEY_EN = "CIKGULAJU_PPKI_REVIEWED_ENGLISH_Y2_KEY"
 _RANGES_EN = {'1': range(1, 4), '2': range(4, 8), '3': range(8, 12), '4': range(12, 17), '5': range(17, 23), '6': range(23, 28), '7': range(28, 33), '8': range(33, 39), '9': range(39, 43), '10': range(43, 48), '11': range(48, 53), '12': range(53, 58)}
 _LOCK_EN = {'cipher': '6875346c472df92b0bea9a391976d580cabcb0b4553c0e408b75ec11da59b3b2', 'plain': 'c12af406f49f3cf202f812749b4c87deb447ab3131cdb057aa7732ae79d478ad', 'size': 139888, 'files': 57}
 _DAYS_EN = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+MALAY_SUBJECT = "BAHASA_MELAYU_PPKI"
+FLAG_BM = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_FIRST"
+KEY_BM = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_FIRST_KEY"
+_RANGES_BM = {"1": range(1,6), "2": range(6,12), "3": range(12,16), "4": range(16,21), "5": range(21,26), "6": range(26,32)}
+_LOCK_BM = {"cipher": "e434a149263fe911b0293f8dc4201dc7d953fa1e29ab5ca068a6c128a7d170ba", "plain": "cb85aa374f724446fa6b68c6772de69d78cc690d65e5b040c9effa173133ae25", "size": 96864, "files": 31}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
-             6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN)}
+             6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
+             "2bm": (FLAG_BM, KEY_BM, _RANGES_BM, _LOCK_BM)}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -88,6 +94,8 @@ def _release_id(selection):
         return year
     if selection.get("subject") == ENGLISH_SUBJECT and year == 2:
         return "2en"
+    if selection.get("subject") == MALAY_SUBJECT and year == 2:
+        return "2bm"
     return None
 
 def eligible(selection):
@@ -101,7 +109,7 @@ def eligible(selection):
 def enabled(selection):
     return eligible(selection) and os.getenv(_RELEASES[_release_id(selection)][0]) == "1"
 
-@lru_cache(maxsize=6)
+@lru_cache(maxsize=7)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -153,7 +161,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if english else 3):
+    for i in range(2 if release_id in ("2en", "2bm") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
