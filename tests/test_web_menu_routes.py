@@ -77,6 +77,9 @@ def test_menu_response_applies_installed_home_decorators(monkeypatch):
     assert 'data-web-view="teacher-tasks"' not in main
     assert 'data-web-view="teacher-tasks"' in more
     assert markup.count('id="guide-payment"') == 1
+    assert markup.count('id="profile-banner"') == 1
+    assert 'id="profile-banner-heading">Lengkapkan profil, mudahkan penyediaan RPH' in markup
+    assert 'href="/menu/profil" aria-describedby="profile-banner-heading"' in markup
     assert 'Promosi Rakan Pembangun akan tamat' in markup
     assert links.links["daily-dashboard"] == "/menu/dashboard-harian"
     for path in links.links.values():

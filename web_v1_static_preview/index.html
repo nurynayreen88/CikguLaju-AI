@@ -359,6 +359,12 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .portal-promo h2{font-size:1rem}
 .portal-promo p{font-size:.87rem}
 .portal-promo [data-guide-view]{display:inline-flex;align-items:center;text-decoration:none}
+#profile-banner{gap:6px 12px;padding:10px 12px;margin-bottom:12px;background:#eff6ff;border-color:#cadcf1}
+#profile-banner h2{font-size:1rem;color:#163e68}
+#profile-banner p{font-size:.87rem;color:#274b71;max-width:72ch}
+#profile-banner [data-guide-view]{display:inline-flex;align-items:center;background:#fff;border-color:#6d94bf;color:#163e68;text-decoration:none}
+#profile-banner [data-guide-view]:hover{background:#e1efff}
+@media print{#profile-banner{display:none!important}}
 .guide-payment[hidden]{display:none!important}
 .guide-payment-copy{min-width:0;flex:1 1 300px}
 .guide-payment h2{margin:0 0 5px;font-size:1.1rem;color:#174b47}
@@ -893,6 +899,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <p><strong>RM20 sekali bayar.</strong> Akses Rakan Pembangun sedia ada kekal.</p>
   </div>
   <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
+</section>
+<section class="guide-payment profile-banner" id="profile-banner" aria-labelledby="profile-banner-heading">
+  <div class="guide-payment-copy">
+    <h2 id="profile-banner-heading">Lengkapkan profil, mudahkan penyediaan RPH</h2>
+    <p>Simpan nama, sekolah, kelas dan jadual waktu sekali. RPH Pantas guna kelas dan masa daripada jadual cikgu, jadi tak perlu taip semula setiap kali.</p>
+  </div>
+  <a data-guide-view="account" aria-controls="view-account" href="/menu/profil" aria-describedby="profile-banner-heading">Buka Profil &amp; Akses</a>
 </section>
 <section id="view-chat" class="app-view" aria-labelledby="web-chat-heading" hidden>
  <h2 id="web-chat-heading">💬 Chat Admin</h2>
