@@ -1,0 +1,53 @@
+[
+  {
+    "value": "10",
+    "label": "Unit 10: Kebersihan Diri",
+    "lessons": [
+      {
+        "value": "052",
+        "label": "PdP 52 · Baca frasa kebersihan diri",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "053",
+        "label": "PdP 53 · Salin frasa berkaitan kebersihan",
+        "textbook_ref": "Buku Teks hlm. 55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "054",
+        "label": "PdP 54 · Tulis frasa bagi rutin kebersihan",
+        "textbook_ref": "Buku Teks hlm. 56",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "055",
+        "label": "PdP 55 · Tanya dan jawab tentang tempat tinggal watak",
+        "textbook_ref": "Buku Teks hlm. 57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "056",
+        "label": "PdP 56 · Ceritakan rutin kebersihan rakan",
+        "textbook_ref": "Buku Teks hlm. 58",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

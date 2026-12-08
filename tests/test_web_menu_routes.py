@@ -97,3 +97,28 @@ def test_email_ui_applies_to_main_and_direct_menu_routes(monkeypatch):
     assert b'id="email-auth-login"' in target.data
     assert b'/assets/email-auth.js' in target.data
     assert b'id="email-auth-login"' not in client.get("/elsewhere").data
+
+
+def test_erph_is_only_in_more_menu_and_uses_existing_availability_gate():
+    class More(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.menu_stack = []
+            self.seen = []
+
+        def handle_starttag(self, tag, attrs):
+            values = dict(attrs)
+            if tag == "details":
+                self.menu_stack.append(values.get("id"))
+            if values.get("id") == "erph-private-entry":
+                self.seen.append((tag, values.get("href"), "hidden" in values, tuple(self.menu_stack)))
+
+        def handle_endtag(self, tag):
+            if tag == "details" and self.menu_stack:
+                self.menu_stack.pop()
+
+    parser = More()
+    html = app.test_client().get("/").get_data(as_text=True)
+    parser.feed(html)
+    assert parser.seen == [("a", "/erph", True, ("sidebar-more",))]
+    assert 'fetch("/api/erph/availability"' in html

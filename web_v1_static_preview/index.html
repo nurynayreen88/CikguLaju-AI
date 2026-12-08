@@ -891,7 +891,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <a class="sidebar-tab" data-web-view="account" aria-controls="view-account" href="/menu/profil" data-page-title="Profil &amp; Akses"><span aria-hidden="true">👤</span> Profil &amp; Akses</a>
     <a class="sidebar-tab" data-web-view="today" aria-controls="view-today" href="/menu/rph-pantas" data-page-title="RPH Pantas"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></a>
     <a class="sidebar-tab" data-web-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph" data-page-title="Sediakan RPH"><span aria-hidden="true">📘</span> Sediakan RPH</a>
-    <a href="/erph" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
     <a class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027" data-page-title="RPT 2027"><span aria-hidden="true">📅</span> RPT 2027</a>
     <a class="sidebar-tab" data-web-view="payment" aria-controls="view-payment" href="/menu/bayaran" data-page-title="Bayaran &amp; Status"><span aria-hidden="true">💳</span> Bayaran &amp; Status</a>
     <a class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs" href="/menu/dokumen-kurikulum" data-page-title="Dokumen Kurikulum"><span aria-hidden="true">📚</span> Dokumen Kurikulum</a>
@@ -899,6 +898,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <details class="sidebar-more" id="sidebar-more">
       <summary>Menu lain</summary>
       <div class="sidebar-more-list">
+        <a href="/erph" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
         <a class="sidebar-tab sidebar-tab--planned" data-web-view="worksheet" aria-controls="view-worksheet" href="/menu/lembaran-kerja" data-page-title="Lembaran Kerja"><span aria-hidden="true">📄</span> Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></a>
         <a class="sidebar-tab sidebar-tab--planned" data-web-view="bbm" aria-controls="view-bbm" href="/menu/bbm-aktiviti" data-page-title="BBM &amp; Aktiviti"><span aria-hidden="true">🧩</span> BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></a>
         <a class="sidebar-tab sidebar-tab--planned" data-web-view="uasa" aria-controls="view-uasa" href="/menu/latihan-uasa" data-page-title="Latihan UASA"><span aria-hidden="true">📝</span> Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></a>
@@ -3456,7 +3456,7 @@ async function populateMaterialList(){
  const arabYear3=subject.value==="ARAB"&&year.value==="3";
  if((subject.value==="MATH"&&year.value==="2")||(subject.value==="BM"&&year.value==="2")||(subject.value==="ENGLISH"&&[2,3,4,5,6].includes(Number(year.value)))||arabYear3||
     subject.value==="MUZIK"||(subject.value===ppkiSubject&&["2","3","4","5","6"].includes(year.value))||
-    (subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&["7","8","9"].includes(currentLessonSourceUnit()))||
+    (subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&["7","8","9","10"].includes(currentLessonSourceUnit()))||
     (subject.value==="SCIENCE"&&[1,2,3,5,6].includes(Number(year.value)))){
   try{
    const params=new URLSearchParams({year:year.value,subject:subject.value,
