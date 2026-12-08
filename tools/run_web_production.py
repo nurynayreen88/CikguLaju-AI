@@ -550,19 +550,21 @@ def _reviewed_ppki_smoke():
     from web import ppki_reviewed_release as reviewed
     # Let the existing converter preflights finish before joining their queue.
     sleep(65)
-    for code, year, expected, marker in (
-        (reviewed.MORAL_SUBJECT, 2, 18, "PPKI_MORAL_Y2_RPH"),
-        (reviewed.MALAY_SUBJECT, 3, 21, "PPKI_BM_Y3_RPH"),
+    for code, year, unit, lesson, marker in (
+        (reviewed.MORAL_SUBJECT, 2, "7", "019", "PPKI_MORAL_Y2_EXT"),
+        (reviewed.MALAY_SUBJECT, 3, "5", "022", "PPKI_BM_Y3_EXT"),
+        (reviewed.MORAL_SUBJECT, 2, "1", "001", "PPKI_MORAL_Y2_RPH"),
+        (reviewed.MALAY_SUBJECT, 3, "1", "001", "PPKI_BM_Y3_RPH"),
     ):
-        selection = {"year": year, "subject": code, "unit": "1", "lesson": "001",
+        selection = {"year": year, "subject": code, "unit": unit, "lesson": lesson,
                      "teacher": {"class": "Semakan", "date": "2027-01-12",
                                  "time": "08:00 - 09:00", "students": "12"}}
         if not reviewed.enabled(selection):
             continue
         try:
             units = reviewed.local_catalog(year, code)
-            if sum(len(unit["lessons"]) for unit in units) != expected:
-                raise ValueError("Wrong local PPKI count")
+            if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
+                raise ValueError("Reviewed lesson missing from PPKI options")
             reviewed.document(selection, "word")
             print(marker + "_WORD_OK", flush=True)
             for attempt in range(3):
