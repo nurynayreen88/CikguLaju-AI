@@ -30,6 +30,9 @@ class UnifiedWebRPHTests(unittest.TestCase):
             "ENGLISH", "BM", "MATH", "MATH_DPK3", "MATH_DLP", "MATH_SJKC", "MATH_SJKT",
             "SCIENCE", "SCIENCE_DLP", "PI",
             "PJPK", "MORAL", "PSV", "SEJARAH", "ARAB", "MUZIK", "RBT", "PENGURUSAN_KEHIDUPAN_PPKI", "BAHASA_INGGERIS_PPKI", "BAHASA_MELAYU_PPKI",
+            "MATEMATIK_PPKI", "PENDIDIKAN_MORAL_PPKI", "PENDIDIKAN_JASMANI_PPKI",
+            "PENDIDIKAN_SENI_KREATIF_PPKI", "PENDIDIKAN_ISLAM_PPKI",
+            "PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI", "PENDIDIKAN_MUZIK_PPKI",
         })
         self.assertEqual(sum(k.startswith("6/") for k in english_index()), 160)
         self.assertEqual(len(source_records(6, "ENGLISH")), 160)

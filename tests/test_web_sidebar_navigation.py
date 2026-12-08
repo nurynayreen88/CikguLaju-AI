@@ -58,12 +58,12 @@ class WebSidebarTabsTests(unittest.TestCase):
                        self.html,flags=re.S)
         self.assertIsNotNone(menu)
         choices=re.findall(r'data-web-view="([^"]+)"',menu.group(1))
-        self.assertEqual(choices[:6],["guide","account","today","rph","rpt","payment"])
+        self.assertEqual(choices[:6],["account","guide","today","rph","rpt","payment"])
         self.assertEqual(len(choices),len(set(choices)))
         self.assertIn('data-web-view="account" aria-controls="view-account"',menu.group(1))
         self.assertIn('data-web-view="guide" aria-controls="view-guide" aria-current="page"',menu.group(1))
         self.assertEqual(menu.group(1).count('aria-current="page"'),1)
-        self.assertIn('showWebView("guide");',self.html)
+        self.assertIn('showWebView("guide",{record:false});',self.html)
         self.assertIn('data-guide-view="today" aria-controls="view-today"',self.html)
         # Same markup is reused for mobile, no separate ordering is necessary.
         self.assertIn('.sidebar-menu{display:grid;grid-template-columns:',self.html)
@@ -72,7 +72,7 @@ class WebSidebarTabsTests(unittest.TestCase):
         import re
         menu=re.search(r'<nav class="sidebar-menu"[^>]*>(.*?)</nav>',self.html,flags=re.S)
         choices=re.findall(r'data-web-view="([^"]+)"',menu.group(1))
-        self.assertEqual(choices[:7],["guide","account","today","rph","rpt","payment","curriculum-docs"])
+        self.assertEqual(choices[:7],["account","guide","today","rph","rpt","payment","curriculum-docs"])
         self.assertIn('["curriculum-docs","view-curriculum-docs"]',self.html)
         self.assertIn('id="view-curriculum-docs" class="app-view" aria-labelledby="curriculum-docs-heading" hidden',self.html)
         for category in ("kp2027","kssr","dpk","pk"):
@@ -222,7 +222,7 @@ class WebSidebarTabsTests(unittest.TestCase):
 
     def test_access_control_and_navigation_remain_independent(self):
         self.assertIn('data-web-view="rpt"',self.html)
-        self.assertIn('function showWebView(name)',self.html)
+        self.assertIn('function showWebView(name,{record=true}={})',self.html)
         self.assertIn('button.classList.toggle("is-active",active)',self.html)
         self.assertIn('document.getElementById(id).hidden=key!==name;',self.html)
         self.assertIn('showWebView("rph");',self.html)

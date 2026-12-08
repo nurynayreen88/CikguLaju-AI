@@ -48,3 +48,33 @@ class ReviewedWave2Test(TestCase):
             bank = rpt.REVIEWED_RPT_BANKS[code]
             self.assertTrue(bank.bbm_available(2, "001"))
             self.assertFalse(bank.bbm_available(2, "002"))
+
+
+    def test_fixed_rpt_retries_only_a_transient_openssl_timeout(self):
+        from base64 import b64encode
+        from hashlib import sha256
+        from subprocess import CalledProcessError, TimeoutExpired
+        from types import SimpleNamespace
+        from unittest.mock import mock_open
+
+        cipher, docx = b"pinned-test-cipher", b"PK\x03\x04read-test"
+        spec = {4: {"pins": {"docx": (len(cipher), sha256(cipher).hexdigest(),
+                                     sha256(docx).hexdigest())}}}
+        key = "1" * 64
+        with patch.object(rpt, "_by_year", return_value=spec), patch.object(
+            rpt.Path, "open", mock_open(read_data=b64encode(cipher))
+        ):
+            rpt._read.cache_clear()
+            try:
+                with patch.object(rpt.subprocess, "run", side_effect=[
+                    TimeoutExpired("openssl", 12), SimpleNamespace(stdout=docx)
+                ]) as run:
+                    self.assertEqual(rpt._read("test", 4, "docx", key), (docx, sha256(docx).hexdigest()))
+                    self.assertEqual(run.call_count, 2)
+                rpt._read.cache_clear()
+                with patch.object(rpt.subprocess, "run", side_effect=CalledProcessError(1, "openssl")) as run:
+                    with self.assertRaises(CalledProcessError):
+                        rpt._read("test", 4, "docx", key)
+                    self.assertEqual(run.call_count, 1)
+            finally:
+                rpt._read.cache_clear()
