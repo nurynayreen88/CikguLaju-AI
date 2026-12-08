@@ -1735,9 +1735,13 @@ def create_blueprint():
                     "url": "/api/web/rph/worksheet-pdf?" + params, "action": "Download PDF"}]})
             if sub == ppki.MALAY_SUBJECT:
                 from urllib.parse import urlencode
+                from web.ppki_reviewed_release import bm_bbm_title
+                title = bm_bbm_title(year, sub, unit, token)
+                if not title:
+                    return jsonify({"items": [], "status": "BELUM_TERSEDIA"})
                 params = urlencode({"year": year, "subject": sub, "unit": unit, "lesson": token})
                 return jsonify({"status": "SUMBER_DISAHKAN", "items": [
-                    {"type": "ppki-bbm", "title": "BBM Dua Sumber Bacaan (" + label + ")",
+                    {"type": "ppki-bbm", "title": "BBM " + title + " (" + label + ")",
                      "url": "/api/web/rph/ppki-bbm/" + fmt + "?" + params, "action": "Muat Turun " + label}
                     for fmt, label in (("word", "Word"), ("pdf", "PDF"))
                 ]})
@@ -1975,7 +1979,7 @@ def create_blueprint():
         mime = "application/vnd.openxmlformats-officedocument.wordprocessingml.document" if fmt == "word" else "application/pdf"
         response = send_file(BytesIO(data), mimetype=mime,
                              as_attachment=True, conditional=False,
-                             download_name="BBM-BM-PPKI-T3-PdP-037." + suffix)
+                             download_name="BBM-BM-PPKI-T3-PdP-" + token + "." + suffix)
         response.headers["Cache-Control"] = "private, no-store"
         return response
 

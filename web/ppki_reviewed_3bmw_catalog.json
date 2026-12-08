@@ -1,0 +1,122 @@
+[
+  {
+    "value": "8",
+    "label": "Unit 8: Makanan di Malaysia",
+    "lessons": [
+      {
+        "value": "040",
+        "label": "PdP 40 · Ikut arahan persediaan makanan",
+        "textbook_ref": "Buku Teks hlm. 41",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Batang perkataan daripada resipi dan catatan",
+        "textbook_ref": "Buku Teks hlm. 42",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Baca perkataan dalam menu rekaan",
+        "textbook_ref": "Buku Teks hlm. 43",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "043",
+        "label": "PdP 43 · Salin label makanan mengikut kumpulan",
+        "textbook_ref": "Buku Teks hlm. 44",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "044",
+        "label": "PdP 44 · Tulis nama makanan selepas mendengar",
+        "textbook_ref": "Buku Teks hlm. 45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "045",
+        "label": "PdP 45 · Ceritakan makanan kegemaran rakan",
+        "textbook_ref": "Buku Teks hlm. 46",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Permainan",
+    "lessons": [
+      {
+        "value": "046",
+        "label": "PdP 46 · Ceritakan urutan bermain batu seremban",
+        "textbook_ref": "Buku Teks hlm. 47",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "047",
+        "label": "PdP 47 · Baca perkataan dalam aktiviti permainan",
+        "textbook_ref": "Buku Teks hlm. 48",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "048",
+        "label": "PdP 48 · Baca frasa permainan tradisional",
+        "textbook_ref": "Buku Teks hlm. 49",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "049",
+        "label": "PdP 49 · Salin label untuk sudut permainan",
+        "textbook_ref": "Buku Teks hlm. 50",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "050",
+        "label": "PdP 50 · Tulis perkataan berkaitan boling",
+        "textbook_ref": "Buku Teks hlm. 51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Uji Minda Tema Kebudayaan: baca dan padankan",
+        "textbook_ref": "Buku Teks hlm. 52",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

@@ -551,6 +551,8 @@ def _reviewed_ppki_smoke():
     # Let the existing converter preflights finish before joining their queue.
     sleep(65)
     for code, year, unit, lesson, marker in (
+        (reviewed.MALAY_SUBJECT, 3, "8", "041", "PPKI_BM_Y3_U08"),
+        (reviewed.MALAY_SUBJECT, 3, "9", "048", "PPKI_BM_Y3_U09"),
         (reviewed.MALAY_SUBJECT, 3, "7", "037", "PPKI_BM_Y3_U07"),
         (reviewed.MORAL_SUBJECT, 2, "13", "037", "PPKI_MORAL_Y2_U13_14"),
         (reviewed.MORAL_SUBJECT, 2, "11", "031", "PPKI_MORAL_Y2_U11_12"),
@@ -570,7 +572,7 @@ def _reviewed_ppki_smoke():
                 raise ValueError("Reviewed lesson missing from PPKI options")
             reviewed.document(selection, "word")
             print(marker + "_WORD_OK", flush=True)
-            if marker == "PPKI_BM_Y3_U07":
+            if reviewed.bm_bbm_title(year, code, unit, lesson):
                 for fmt in ("word", "pdf"):
                     reviewed.bm_kesenian_bbm(year, code, unit, lesson, fmt)
                 print(marker + "_BBM_OK", flush=True)
