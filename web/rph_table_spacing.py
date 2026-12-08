@@ -45,3 +45,24 @@ def only_title_and_tables(raw, *, title_only=True, header_gap=True):
     out=BytesIO()
     d.save(out)
     return out.getvalue()
+
+
+RPH_LINE_SPACING = 1.5
+
+
+def apply_rph_line_spacing(raw: bytes, *, line_spacing: float = RPH_LINE_SPACING) -> bytes:
+    """Preserve table geometry, fonts, language, paragraphs and the section gaps."""
+    doc = Document(BytesIO(raw))
+    tables = doc.element.body.findall(qn("w:tbl"))
+    if len(tables) not in (3, 4):
+        raise ValueError("Templat RPH tidak sepadan")
+    for table in tables:
+        for element in table.iter(qn("w:p")):
+            if not any((node.text or "").strip() for node in element.iter(qn("w:t"))):
+                continue
+            spacing = element.get_or_add_pPr().get_or_add_spacing()
+            spacing.set(qn("w:line"), str(round(line_spacing * 240)))
+            spacing.set(qn("w:lineRule"), "auto")
+    output = BytesIO()
+    doc.save(output)
+    return output.getvalue()
