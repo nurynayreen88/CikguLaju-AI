@@ -76,6 +76,29 @@ class _CombinedMathRPT:
 
 PPKI_FIXED_RPT[ppki_math_rpt.CODE] = _CombinedMathRPT()
 
+class _RevisionRPT:
+    def __init__(self, legacy):
+        self.CODE = legacy.CODE
+        self.legacy = legacy
+
+    def _selected(self, year=2):
+        newer = REVIEWED_RPT_BANKS[self.CODE]
+        return newer if newer.enabled(year) else self.legacy
+
+    def enabled(self, year=2):
+        return self._selected(year).enabled(year)
+
+    def catalog_entry(self, paid):
+        return self._selected().catalog_entry(paid)
+
+    def document(self, year, fmt):
+        return self._selected(year).document(year, fmt)
+
+
+for _legacy in (ppki_bm_rpt, ppki_en_rpt):
+    PPKI_FIXED_RPT[_legacy.CODE] = _RevisionRPT(_legacy)
+
+
 def _editable_pk_bank(code, year):
     if code not in {ppki.RPT_CODE, ppki.RPT_MANIPULATIVE_CODE}:
         return None

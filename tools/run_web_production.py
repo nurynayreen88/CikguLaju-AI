@@ -557,12 +557,18 @@ def _reviewed_ppki_smoke():
     print(f"PPKI_REVIEW_SMOKE_START bundle_present={bool(bundle_raw)} "
           f"bundle_entries={len(_bundle(bundle_raw))}", flush=True)
 
+    # Gunicorn boots a worker while this module initializes. Do not launch
+    # the document subprocesses before that initial fork is complete.
+    sleep(15)
+    print("PPKI_REVIEW_SMOKE_PROBES", flush=True)
+
     # Verify exact RPT and shared BBM byte sources without logging in or charging anyone.
     for code, bank in REVIEWED_RPT_BANKS.items():
         for year in bank.rows:
             if not bank.enabled(year):
                 continue
             try:
+                print(f"PPKI_RPT_BANK_CHECK {code}/{year}", flush=True)
                 content, _, _, _ = bank.document(year, "docx")
                 with ZipFile(BytesIO(content)) as doc:
                     if "word/document.xml" not in doc.namelist():
@@ -581,6 +587,8 @@ def _reviewed_ppki_smoke():
     # Let the existing converter preflights finish before joining their queue.
     sleep(65)
     for code, year, unit, lesson, marker in (
+        ('BAHASA_MELAYU_PPKI', 2, '17', '086', 'PPKI_BM_Y2_SP324'),
+        ('BAHASA_INGGERIS_PPKI', 2, '3', '010', 'PPKI_EN_Y2_SP322'),
         ('PENDIDIKAN_MORAL_PPKI', 4, '1', '001', 'PPKI_MORAL_Y4'),
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 5, '1', '001', 'PPKI_PSSAS_Y5'),
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 6, '1', '001', 'PPKI_PSSAS_Y6'),
