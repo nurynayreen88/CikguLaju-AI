@@ -24,6 +24,8 @@ FLAG = "CIKGULAJU_PPKI_REVIEWED_YEAR2"
 KEY = "CIKGULAJU_PPKI_REVIEWED_YEAR2_KEY"
 FLAG3 = "CIKGULAJU_PPKI_REVIEWED_YEAR3"
 KEY3 = "CIKGULAJU_PPKI_REVIEWED_YEAR3_KEY"
+FLAG4 = "CIKGULAJU_PPKI_REVIEWED_YEAR4"
+KEY4 = "CIKGULAJU_PPKI_REVIEWED_YEAR4_KEY"
 SUBJECT = "PENGURUSAN_KEHIDUPAN_PPKI"
 RANGES = {
     "u01-pengurusan-diri": range(30, 40), "u02-pengurusan-diri": range(1, 15),
@@ -37,11 +39,19 @@ RANGES3 = {
     "u05-pengurusan-diri": range(44, 50), "u01-kemahiran-manipulatif": range(50, 56),
     "u02-kemahiran-manipulatif": range(56, 62), "u03-kemahiran-manipulatif": range(62, 74),
 }
+RANGES4 = {
+    "u01-pengurusan-diri": range(1, 10), "u02-pengurusan-diri": range(10, 26),
+    "u03-pengurusan-diri": range(26, 34), "u04-pengurusan-diri": range(34, 40),
+    "u01-kemahiran-manipulatif": range(40, 55), "u02-kemahiran-manipulatif": range(55, 67),
+    "u03-kemahiran-manipulatif": range(67, 79),
+}
 _DAYS = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
 _LOCK = {"cipher": "6fb863076ae0807670f8f7df69ae37246b0b53d02195d91e517421d8743b1792", "plain": "865ed9b2cb7b7d1e8b3cbce125890f1ede49614e98c23d72c154066e3e321e58", "size": 165360, "files": 71}
 
 _LOCK3 = {"cipher": "876c90b9f04673e446b44e21f9ddcdacb5a468fdab6791a64647c43e8ecde3ba", "plain": "f6f2380c797f354d413777a4b5c36502b833e51ff4d39a0b6ac7d149540d4605", "size": 166528, "files": 73}
-_RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3)}
+_LOCK4 = {"cipher": "8245b482d4faf5bed2d37e44d63060df884b61994ae129d31731b9c929093343", "plain": "1911b7b63371d1f70508f17605c56fdf4d08575beb13fabea4d45372e76bf7f7", "size": 176656, "files": 78}
+_RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
+             4: (FLAG4, KEY4, RANGES4, _LOCK4)}
 
 def eligible(selection):
     lesson = selection.get("lesson")
@@ -54,7 +64,7 @@ def eligible(selection):
 def enabled(selection):
     return eligible(selection) and os.getenv(_RELEASES[selection["year"]][0]) == "1"
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=3)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")

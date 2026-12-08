@@ -548,11 +548,12 @@ elif (not _upper_pilot_requested
 # No teacher/session data or document bytes enter the logs.
 def _reviewed_ppki_smoke():
     from web import ppki_reviewed_release as reviewed
-    for year, unit in ((2, "u02-pengurusan-diri"), (3, "u01-pengurusan-diri")):
+    for year, unit in ((2, "u02-pengurusan-diri"), (3, "u01-pengurusan-diri"), (4, "u01-pengurusan-diri")):
         selection = {"year": year, "subject": reviewed.SUBJECT, "unit": unit,
                      "lesson": "001", "teacher": {"class": "Semakan", "date": "2027-01-12",
                      "time": "08:00 - 09:00", "students": "12"}}
         if not reviewed.enabled(selection):
+            print(f"PPKI_REVIEWED_Y{year}_DISABLED", flush=True)
             continue
         try:
             reviewed.document(selection, "word")
