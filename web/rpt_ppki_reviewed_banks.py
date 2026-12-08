@@ -17,10 +17,19 @@ def _key(code, year):
     return "CIKGULAJU_RPT_PPKI_" + code.upper() + f"_T{year}_KEY"
 
 
-@lru_cache(maxsize=24)
+def _by_year(code):
+    rows = _META[code]
+    return {row["year"]: row for row in (rows if isinstance(rows, list) else [rows])}
+
+
+@lru_cache(maxsize=48)
 def _read(code, year, fmt, key, *, bbm=False):
-    size, encrypted_sha, plain_sha = _META[code]["bbm_pins" if bbm else "pins"][fmt]
-    path = Path(__file__).with_name(f"rpt_ppki_{code}_{'bbm_' if bbm else ''}{fmt}.b64")
+    spec = _by_year(code)[year]
+    size, encrypted_sha, plain_sha = spec["bbm_pins" if bbm else "pins"][fmt]
+    stem = spec.get("stem", f"rpt_ppki_{code}")
+    if not re.fullmatch(r"rpt_ppki_[a-z0-9_]{3,120}", stem):
+        raise ValueError("Invalid RPT asset identity")
+    path = Path(__file__).with_name(f"{stem}_{'bbm_' if bbm else ''}{fmt}.b64")
     with path.open("rb") as asset:
         raw = asset.read(950001)
     if len(raw) > 950000:
@@ -43,14 +52,22 @@ def _read(code, year, fmt, key, *, bbm=False):
 class Bank:
     def __init__(self, code, meta):
         self.CODE = code
-        self.LABEL = meta["label"]
-        self.YEAR = meta["year"]
-        self.meta = meta
+        self.rows = _by_year(code)
+        self.YEAR = min(self.rows)
+        self.LABEL = self.rows[self.YEAR]["label"]
 
     def enabled(self, year=None):
-        return ((year is None or (type(year) is int and year == self.YEAR)) and
-                os.getenv(self.meta["flag"]) == "1" and
-                re.fullmatch(r"[0-9a-f]{64}", os.getenv(_key(self.CODE, self.YEAR), "")) is not None)
+        if year is None:
+            return any(self.enabled(candidate) for candidate in self.rows)
+        spec = self.rows.get(year) if type(year) is int else None
+        return (bool(spec) and os.getenv(spec["flag"]) == "1" and
+                all(os.getenv(flag) == "1" for flag in spec.get("required_flags", ())) and
+                re.fullmatch(r"[0-9a-f]{64}", os.getenv(_key(self.CODE, year), "")) is not None)
+
+    def bbm_available(self, year, lesson):
+        spec = self.rows.get(year, {})
+        tokens = spec.get("bbm_lessons", [])
+        return self.enabled(year) and bool(spec.get("bbm_pins")) and (not tokens or lesson in tokens)
 
     def document(self, year, fmt):
         if not self.enabled(year) or fmt not in _FORMATS:
@@ -59,22 +76,27 @@ class Bank:
         name = f"CIKGULAJU_RPT_{self.CODE.upper()}_TAHUN_{year}_2027.{fmt}"
         return data, digest, _FORMATS[fmt], name
 
-    def bbm_document(self, year, fmt):
-        if not self.enabled(year) or fmt not in _FORMATS or not self.meta.get("bbm_pins"):
+    def bbm_document(self, year, fmt, lesson=None):
+        if not self.bbm_available(year, lesson) or fmt not in _FORMATS:
             raise ValueError("BBM not available")
         data, digest = _read(self.CODE, year, fmt, os.environ[_key(self.CODE, year)], bbm=True)
         name = f"BBM_GURU_{self.CODE.upper()}_TAHUN_{year}.{fmt}"
         return data, digest, _FORMATS[fmt], name
 
     def catalog_entry(self, paid):
-        return {"code": self.CODE, "label": self.LABEL, "years": [{
-            "year": self.YEAR, "status": "AGIHAN CADANGAN IKUT KURIKULUM",
-            "pdf_ready": True, "docx_ready": True, "download_enabled": bool(paid),
-            "docx_download_enabled": bool(paid), "word_paid_only": True,
-            "docx_url": f"/api/rpt/2027/all/{self.CODE}/{self.YEAR}.docx",
-            "is_draft": False,
-            "note": f"{self.meta['count']} PdP dalam {self.meta['units']} unit. Tarikh ditentukan guru mengikut jadual sekolah.",
-        }]}
+        items = []
+        for year, meta in sorted(self.rows.items()):
+            if not self.enabled(year):
+                continue
+            items.append({
+                "year": year, "status": "AGIHAN CADANGAN IKUT KURIKULUM",
+                "pdf_ready": True, "docx_ready": True, "download_enabled": bool(paid),
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "docx_url": f"/api/rpt/2027/all/{self.CODE}/{year}.docx", "is_draft": False,
+                "note": (f"{meta['count']} PdP dalam {meta['units']} unit. Tarikh ditentukan guru mengikut jadual sekolah."
+                         + (" " + meta["note"] if meta.get("note") else "")),
+            })
+        return {"code": self.CODE, "label": self.LABEL, "years": items}
 
 
 REVIEWED_RPT_BANKS = {code: Bank(code, meta) for code, meta in _META.items()}

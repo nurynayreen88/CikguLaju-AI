@@ -1,71 +1,242 @@
 {
-  "pendidikan_seni_kreatif_ppki": {
-    "year": 2,
-    "label": "Pendidikan Seni Kreatif (PPKI)",
-    "count": 19,
-    "units": 8,
-    "pins": {
-      "docx": [
-        39408,
-        "85db4b265aecb3a76581ceb8936fdb7adac9c7f5453f1d1a46d72563dfcbedc4",
-        "2d65d6a73899b7393edc6c4e812c73104aa86d8fb2847be54a574dcb03f1dcfe"
-      ],
-      "pdf": [
-        126240,
-        "a72a61633528778787dda8be46868a8916d4fe1ecd524f85c809069276dcfdb2",
-        "4b813bef00c877a2ed6da2862048d0371f3a05706750f0da2edfeb689b4eb71f"
-      ]
+  "pendidikan_seni_kreatif_ppki": [
+    {
+      "year": 2,
+      "label": "Pendidikan Seni Kreatif (PPKI)",
+      "count": 19,
+      "units": 8,
+      "pins": {
+        "docx": [
+          39408,
+          "85db4b265aecb3a76581ceb8936fdb7adac9c7f5453f1d1a46d72563dfcbedc4",
+          "2d65d6a73899b7393edc6c4e812c73104aa86d8fb2847be54a574dcb03f1dcfe"
+        ],
+        "pdf": [
+          126240,
+          "a72a61633528778787dda8be46868a8916d4fe1ecd524f85c809069276dcfdb2",
+          "4b813bef00c877a2ed6da2862048d0371f3a05706750f0da2edfeb689b4eb71f"
+        ]
+      },
+      "flag": "CIKGULAJU_PPKI_PSK2_REVIEWED"
+    }
+  ],
+  "pendidikan_jasmani_ppki": [
+    {
+      "year": 2,
+      "label": "Pendidikan Jasmani (PPKI)",
+      "count": 19,
+      "units": 8,
+      "pins": {
+        "docx": [
+          39472,
+          "af15bcbabd8907c5388430cdeb1aa9ab90d24a074f225c2818de00b1ffef7c12",
+          "b128ac0a0d43939ae04c01d6667de76dfb468855b9146752031b5920fc16eb56"
+        ],
+        "pdf": [
+          126448,
+          "435c5829d6118eef8a485edc038b6fcdd0f7085b8fb45c3dd58289d4efcc3ee0",
+          "9b8cc0bb32d347f786bb7f595b69be7816041e5a8e5d32fe1787b4651c648d96"
+        ]
+      },
+      "flag": "CIKGULAJU_PPKI_PJ2_REVIEWED"
+    }
+  ],
+  "pendidikan_teknologi_maklumat_komunikasi_ppki": [
+    {
+      "year": 4,
+      "label": "Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)",
+      "count": 24,
+      "units": 6,
+      "pins": {
+        "docx": [
+          40144,
+          "38e57e9f4b8966a5c78f6e25e6395a83c2305651b3328951be6b7ed54c4af1c3",
+          "549c0a948194526759dfb7fc70225a5d2a7733255865ac7bd83412a704861610"
+        ],
+        "pdf": [
+          150368,
+          "68f02e021c59c79859b1faf0a1efd5cbdb007fd85aa9b539bd80fcab7a201a32",
+          "3163c19f0e11d1e4cfd587fdd5e2083a497a2bf164330327e32c0576776a1d12"
+        ]
+      },
+      "bbm_pins": {
+        "pdf": [
+          64000,
+          "2c4120969c290ceb7b0245125fb037d40525bdd147051b0ae511836e145bbfed",
+          "acf8f6df62630e116a1000a9ad51ef7731d46a25837d19e7a8732cfe6b448165"
+        ],
+        "docx": [
+          38176,
+          "5fb85a2ab5bef22b1fc8511e184473522447e43be61688e964300ae49259ff62",
+          "0860c4561e816d90d646c2f3065014b27b281bf4f1def530fbd99bfef726daa0"
+        ]
+      },
+      "flag": "CIKGULAJU_PPKI_PTMK4_REVIEWED"
     },
-    "flag": "CIKGULAJU_PPKI_PSK2_REVIEWED"
-  },
-  "pendidikan_jasmani_ppki": {
-    "year": 2,
-    "label": "Pendidikan Jasmani (PPKI)",
-    "count": 19,
-    "units": 8,
-    "pins": {
-      "docx": [
-        39472,
-        "af15bcbabd8907c5388430cdeb1aa9ab90d24a074f225c2818de00b1ffef7c12",
-        "b128ac0a0d43939ae04c01d6667de76dfb468855b9146752031b5920fc16eb56"
-      ],
-      "pdf": [
-        126448,
-        "435c5829d6118eef8a485edc038b6fcdd0f7085b8fb45c3dd58289d4efcc3ee0",
-        "9b8cc0bb32d347f786bb7f595b69be7816041e5a8e5d32fe1787b4651c648d96"
-      ]
+    {
+      "year": 5,
+      "label": "Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)",
+      "count": 19,
+      "units": 5,
+      "stem": "rpt_ppki_pendidikan_teknologi_maklumat_komunikasi_ppki_t5",
+      "flag": "CIKGULAJU_PPKI_PTMK5_REVIEWED",
+      "pins": {
+        "docx": [
+          39856,
+          "6b07b26d7c963f9720c20f9773259528589ea6f144f8ceab1a89116055f07186",
+          "dcf3ee96a2d07febfeb551e243e324de7092120c4c04734ffa1b514369a4393a"
+        ],
+        "pdf": [
+          131312,
+          "37a0cefdded9aa8c5427e0fa1ea7065634f7bd7c91d46fc165902f73c9096388",
+          "3f47024045c0ed68433531c3df3ec3386437e3c15f4a01df57ab9cb0d0a32003"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          38016,
+          "76fc80e78f51f6bf7acedc47d01e1b0669eacc0e07e34226f775c37fd2f3eb94",
+          "05f11bd87c93059162f96e3f22d4e6259eb5e5626896c6bee75220fc254f8801"
+        ],
+        "pdf": [
+          80368,
+          "c3032e0136390d961f0180dc5ae43de4e7c6779a549dd0ebd240056cd8349729",
+          "c63ce325b4249299372aadafe39681521d76190f1102a75cdbaafe9ed44f749a"
+        ]
+      },
+      "bbm_lessons": []
     },
-    "flag": "CIKGULAJU_PPKI_PJ2_REVIEWED"
-  },
-  "pendidikan_teknologi_maklumat_komunikasi_ppki": {
-    "year": 4,
-    "label": "Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)",
-    "count": 24,
-    "units": 6,
-    "pins": {
-      "docx": [
-        40144,
-        "38e57e9f4b8966a5c78f6e25e6395a83c2305651b3328951be6b7ed54c4af1c3",
-        "549c0a948194526759dfb7fc70225a5d2a7733255865ac7bd83412a704861610"
-      ],
-      "pdf": [
-        150368,
-        "68f02e021c59c79859b1faf0a1efd5cbdb007fd85aa9b539bd80fcab7a201a32",
-        "3163c19f0e11d1e4cfd587fdd5e2083a497a2bf164330327e32c0576776a1d12"
+    {
+      "year": 6,
+      "label": "Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)",
+      "count": 17,
+      "units": 5,
+      "stem": "rpt_ppki_pendidikan_teknologi_maklumat_komunikasi_ppki_t6",
+      "flag": "CIKGULAJU_PPKI_PTMK6_REVIEWED",
+      "pins": {
+        "docx": [
+          39760,
+          "517e8ce9d57059259d10da68650e37d036d906c5ad1da477567eee293509eff0",
+          "4fca0c27702a57c6e49d67404fc95c13d21f5a15f7b69e48672d1680fcdc84f5"
+        ],
+        "pdf": [
+          127872,
+          "568d1b5e749d79d4cced77935cdd0db0969c2d82e9da586d70d46f500db1656e",
+          "4f3597d4058d608bd9ac326ec472c5e3665adb7d11e20129bf3a06ddcb332f8a"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          37792,
+          "155e19afbda417cb479007d00ff0f0f6dc3f58902cc41bafceafe16792262adc",
+          "048a0b667514c765676fa5cffb61315ff26c0c919f29a6621341ca4c9b11e0ef"
+        ],
+        "pdf": [
+          63776,
+          "dbf73045ab25a25acbc6c8ea806082a9272d4250a986dd07faebb38f9dc0c535",
+          "15a3143b66865d11e954e93e473b0339575013132a63c78171d683c0b4af7082"
+        ]
+      },
+      "bbm_lessons": []
+    }
+  ],
+  "pendidikan_islam_ppki": [
+    {
+      "year": 2,
+      "label": "Pendidikan Islam (PPKI)",
+      "count": 29,
+      "units": 14,
+      "stem": "rpt_ppki_pendidikan_islam_ppki_t2",
+      "flag": "CIKGULAJU_PPKI_PI2_REVIEWED",
+      "pins": {
+        "docx": [
+          40160,
+          "b2a0222943a3b6048cba0b4dafa5ef8d71a144fb7bd8b7681ed5493020a2b149",
+          "daa27ce1d7865d1e77ebba5881d1b4f73f23c193a807cf3be926e1d4ad721784"
+        ],
+        "pdf": [
+          164480,
+          "e5cabc08be3b699b46785b4b701a1b13fd0f21d49dc5be022b137eb39db70063",
+          "86cf1b5fafcf8e8e2d9a6ecff1521cf547fe4051d3e073858f68eea749f3bd91"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          37104,
+          "30e58d587622a174c3786c4325de4f1f5c2d5abc377cd73f91ac989f1a585fba",
+          "3f051d804bd0c493ad9b73ef70bd8cd6431c354572464e31e85ef811f91698b4"
+        ],
+        "pdf": [
+          29616,
+          "b61a4ceff798e71eb7529a95d297e2a104ed1fe2f80cd7c8ea9c7d558434945a",
+          "4239187058e252f2459f712de3cdf61f4dad8369f5f9a06e0f7127434d3f342a"
+        ]
+      },
+      "bbm_lessons": [
+        "001"
       ]
-    },
-    "bbm_pins": {
-      "pdf": [
-        64000,
-        "2c4120969c290ceb7b0245125fb037d40525bdd147051b0ae511836e145bbfed",
-        "acf8f6df62630e116a1000a9ad51ef7731d46a25837d19e7a8732cfe6b448165"
+    }
+  ],
+  "bahasa_melayu_asas3m_ppki": [
+    {
+      "year": 3,
+      "label": "Bahasa Melayu Asas 3M (PPKI)",
+      "count": 98,
+      "units": 18,
+      "stem": "rpt_ppki_bahasa_melayu_asas3m_ppki_t3",
+      "flag": "CIKGULAJU_PPKI_BM3R_REVIEWED",
+      "pins": {
+        "docx": [
+          43904,
+          "1569591cbc1154295c7c4561c31413af5a95175b1f805fa2ed08c3b9297b2ec2",
+          "7fd01eb2505eb2a060d34b5183538b252d1629ca94d877822985a1ac2d757618"
+        ],
+        "pdf": [
+          413232,
+          "0a0a07808aa51aba496c0f95c866fd3042e695cc2645d7dd422fc59052bb1dd3",
+          "9fb320d8653d928758c1b5be1b75fe2771885a30476c65c5f044c30710136c9c"
+        ]
+      },
+      "required_flags": [
+        "CIKGULAJU_PPKI_BM3Q_REVIEWED",
+        "CIKGULAJU_PPKI_BM3P_REVIEWED"
       ],
-      "docx": [
-        38176,
-        "5fb85a2ab5bef22b1fc8511e184473522447e43be61688e964300ae49259ff62",
-        "0860c4561e816d90d646c2f3065014b27b281bf4f1def530fbd99bfef726daa0"
-      ]
-    },
-    "flag": "CIKGULAJU_PPKI_PTMK4_REVIEWED"
-  }
+      "note": "PdP 087 dan 092 ditahan sementara kerana perbezaan kod pada sumber."
+    }
+  ],
+  "pendidikan_moral_ppki": [
+    {
+      "year": 3,
+      "label": "Pendidikan Moral (PPKI)",
+      "count": 42,
+      "units": 14,
+      "stem": "rpt_ppki_pendidikan_moral_ppki_t3",
+      "flag": "CIKGULAJU_PPKI_MORAL3_REVIEWED",
+      "pins": {
+        "docx": [
+          39648,
+          "892771439eed0aaffae8f7df9ef6c8ddedaf5b8855d6ede8f7f215886573d517",
+          "3452635983c03a88b161822c1c22bfa61914fcd334b7ee5c5ab59c8a566141ec"
+        ],
+        "pdf": [
+          199744,
+          "55cc01a51f18a6fac139f577a1c9792f591c7ab823f72336b0171fbbbeb8628a",
+          "442693c5f0f067749e69d3b98406a4ce9dab13fd4b7d8c93fa48b6914ebd420d"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          40480,
+          "548638650c0bd94b98879da8d1ff17bb721b46fed88bd5a00a8698a3d945c0da",
+          "4895f48dedb983b940acb803b3efd058874d0b0e53b5bb702f6dfb69e0338c5a"
+        ],
+        "pdf": [
+          192736,
+          "41fbb626622832adac735c65ffd6fc1bf1dba0737b8ddd5394eb3418c4fc25de",
+          "f75a306ec6fc2ebadb913562efec6704e83c6a453de37caf226dc62bc31daeca"
+        ]
+      },
+      "bbm_lessons": []
+    }
+  ]
 }

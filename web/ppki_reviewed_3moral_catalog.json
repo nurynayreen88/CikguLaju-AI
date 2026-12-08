@@ -1,0 +1,464 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Fenomena Alam",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal fenomena alam dan faedahnya",
+        "textbook_ref": "Buku Teks hlm. 1–2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Luahkan rasa menghargai alam",
+        "textbook_ref": "Buku Teks hlm. 2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Jaga persekitaran selepas lawatan",
+        "textbook_ref": "Buku Teks hlm. 3–4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Baik Hati",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Bantuan yang sesuai di rumah",
+        "textbook_ref": "Buku Teks hlm. 5",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Perasaan selepas membantu keluarga",
+        "textbook_ref": "Buku Teks hlm. 6–7",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Tawarkan bantuan kepada ahli keluarga",
+        "textbook_ref": "Buku Teks hlm. 7–8",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Jaga Kesihatan dan Keselamatan Diri",
+    "lessons": [
+      {
+        "value": "007",
+        "label": "PdP 7 · Pilihan sihat dan selamat di sekolah",
+        "textbook_ref": "Buku Teks hlm. 9–10",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Perasaan apabila kelas lebih selamat",
+        "textbook_ref": "Buku Teks hlm. 11",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Alih halangan, maklumkan guru",
+        "textbook_ref": "Buku Teks hlm. 12",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Berterima Kasih",
+    "lessons": [
+      {
+        "value": "010",
+        "label": "PdP 10 · Kenal sebab mengucapkan terima kasih",
+        "textbook_ref": "Buku Teks hlm. 13",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "011",
+        "label": "PdP 11 · Perasaan dihargai selepas dibantu",
+        "textbook_ref": "Buku Teks hlm. 14–15",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Sampaikan penghargaan secara sopan",
+        "textbook_ref": "Buku Teks hlm. 16",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Berkomunikasi Secara Sopan",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Pilih kata dan nada sopan",
+        "textbook_ref": "Buku Teks hlm. 17–18",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Perasaan dalam perbualan sopan",
+        "textbook_ref": "Buku Teks hlm. 19",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Minta izin dan tunggu giliran",
+        "textbook_ref": "Buku Teks hlm. 19–20",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Menghormati Peraturan",
+    "lessons": [
+      {
+        "value": "016",
+        "label": "PdP 16 · Kenal peraturan dan sebabnya",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Perasaan apabila peraturan dipatuhi",
+        "textbook_ref": "Buku Teks hlm. 22–24",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Patuhi peraturan di stesen kelas",
+        "textbook_ref": "Buku Teks hlm. 25–26",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Sayangi Bilik Darjah",
+    "lessons": [
+      {
+        "value": "019",
+        "label": "PdP 19 · Kenal cara menjaga kelas",
+        "textbook_ref": "Buku Teks hlm. 27–28",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Perasaan selepas kelas dikemas",
+        "textbook_ref": "Buku Teks hlm. 29",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Jaga sudut pembelajaran bersama",
+        "textbook_ref": "Buku Teks hlm. 30–32",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Bersikap Adil",
+    "lessons": [
+      {
+        "value": "022",
+        "label": "PdP 22 · Kenal agihan dan giliran yang adil",
+        "textbook_ref": "Buku Teks hlm. 33–34",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Perasaan apabila dilayan adil",
+        "textbook_ref": "Buku Teks hlm. 35",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Berkongsi bahan secara adil",
+        "textbook_ref": "Buku Teks hlm. 36–38",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Berani Berkomunikasi",
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Sebab berani bertanya kepada guru",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Perasaan selepas menyuarakan soalan",
+        "textbook_ref": "Buku Teks hlm. 40–41",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Berani meminta bantuan yang selamat",
+        "textbook_ref": "Buku Teks hlm. 42–44",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Kejujuran",
+    "lessons": [
+      {
+        "value": "028",
+        "label": "PdP 28 · Kenal tindakan jujur dengan rakan",
+        "textbook_ref": "Buku Teks hlm. 45",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Perasaan apabila berkata benar",
+        "textbook_ref": "Buku Teks hlm. 46–47",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Selesaikan kesilapan secara jujur",
+        "textbook_ref": "Buku Teks hlm. 48–50",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Rajin Berusaha, Pasti Berjaya",
+    "lessons": [
+      {
+        "value": "031",
+        "label": "PdP 31 · Kelebihan terus mencuba",
+        "textbook_ref": "Buku Teks hlm. 51",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Perasaan selepas berusaha",
+        "textbook_ref": "Buku Teks hlm. 52–55",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Ulang latihan sambil membaiki cubaan",
+        "textbook_ref": "Buku Teks hlm. 55–56",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Mari Bekerjasama",
+    "lessons": [
+      {
+        "value": "034",
+        "label": "PdP 34 · Sebab berkongsi tugas di sekolah",
+        "textbook_ref": "Buku Teks hlm. 57",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Perasaan selepas bekerjasama",
+        "textbook_ref": "Buku Teks hlm. 58–59",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Bahagi peranan dalam tugasan kelas",
+        "textbook_ref": "Buku Teks hlm. 60–62",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "13",
+    "label": "Unit 13: Hargai Makanan, Tiada Pembaziran",
+    "lessons": [
+      {
+        "value": "037",
+        "label": "PdP 37 · Kenal pilihan yang tidak membazir",
+        "textbook_ref": "Buku Teks hlm. 63",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Perasaan apabila semua mendapat bahagian",
+        "textbook_ref": "Buku Teks hlm. 64–65",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Ambil bahan mengikut keperluan",
+        "textbook_ref": "Buku Teks hlm. 66–68",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 14: Bertoleransi",
+    "lessons": [
+      {
+        "value": "040",
+        "label": "PdP 40 · Faedah menerima pandangan rakan",
+        "textbook_ref": "Buku Teks hlm. 69",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Perasaan selepas mencapai persetujuan",
+        "textbook_ref": "Buku Teks hlm. 70–71",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Cari jalan tengah ketika berbeza pilihan",
+        "textbook_ref": "Buku Teks hlm. 72–74",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
