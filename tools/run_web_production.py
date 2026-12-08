@@ -631,10 +631,18 @@ def _reviewed_ppki_smoke():
         if not reviewed.enabled(selection):
             continue
         try:
-            units = reviewed.local_catalog(year, code)
-            if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
-                raise ValueError("Reviewed lesson missing from PPKI options")
-            reviewed.document(selection, "word")
+            # BM and English Year 2 predate the local-cohort catalogue.
+            # Verify the same lesson and the revised learning standard in its Word output.
+            revision_sp = {"PPKI_BM_Y2_SP324": "3.2.4", "PPKI_EN_Y2_SP322": "3.2.2"}.get(marker)
+            if revision_sp is None:
+                units = reviewed.local_catalog(year, code)
+                if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
+                    raise ValueError("Reviewed lesson missing from PPKI options")
+            word = reviewed.document(selection, "word")
+            if revision_sp is not None:
+                from docx import Document
+                if revision_sp not in Document(word).tables[1].cell(1, 1).text:
+                    raise ValueError("Wrong revised PPKI learning standard")
             print(marker + "_WORD_OK", flush=True)
             if reviewed.bm_bbm_title(year, code, unit, lesson):
                 for fmt in ("word", "pdf"):
