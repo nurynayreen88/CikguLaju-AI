@@ -5,7 +5,6 @@ from pathlib import Path
 import logging
 import os
 
-import fitz
 
 from rpt_2027.matematik.sk_documents import DPK_DIGESTS
 
@@ -24,6 +23,7 @@ def _covers():
 
 
 def _render(raw, year, fields):
+    import fitz
     from web.rpt_approved_cover_20261201 import _fill
 
     school, teacher, _, logo = fields
