@@ -86,12 +86,18 @@ def _assets(year):
     encrypted = b64decode(b"".join(source.split()), validate=True)
     if len(encrypted) != lock["size"] or sha256(encrypted).hexdigest() != lock["cipher"]:
         raise ValueError("Wrong encrypted release")
-    result = subprocess.run(
-        ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
-         "-md", "sha256", "-pass", "env:" + env_key],
-        input=encrypted, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=12,
-        check=True, env={env_key: key, "PATH": os.defpath},
-    ).stdout
+    for attempt in range(2):
+        try:
+            result = subprocess.run(
+                ["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-iter", "200000",
+                 "-md", "sha256", "-pass", "env:" + env_key],
+                input=encrypted, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, timeout=10,
+                check=True, env={env_key: key, "PATH": os.defpath},
+            ).stdout
+            break
+        except subprocess.TimeoutExpired:
+            if attempt:
+                raise
     if sha256(result).hexdigest() != lock["plain"]:
         raise ValueError("Wrong source release")
     with GzipFile(fileobj=BytesIO(result)) as compressed:
