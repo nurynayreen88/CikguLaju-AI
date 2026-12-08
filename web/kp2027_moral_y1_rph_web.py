@@ -87,6 +87,9 @@ def render_pair(number, fields, *, converter_timeout=22):
     house_order = os.getenv("CIKGULAJU_RPH_ORDER_KP2027_MORAL_SK", "0") == "1"
     render_word(row, target, teacher, house_order=house_order)
     word = target.getvalue()
+    if house_order and os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_MORAL_SK") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.4)
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]
