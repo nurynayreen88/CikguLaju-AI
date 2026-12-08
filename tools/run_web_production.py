@@ -632,3 +632,30 @@ def _ppki_en_rpt_smoke():
 
 
 Thread(target=_ppki_en_rpt_smoke, name="ppki-en-rpt-smoke", daemon=True).start()
+
+
+def _ppki_math_rpt_smoke():
+    from time import sleep
+    from web import rpt_ppki_math_y2 as rpt
+    if not rpt.enabled():
+        return
+    sleep(12)
+    try:
+        import fitz
+        from io import BytesIO
+        from zipfile import ZipFile
+        docx = rpt.document(2, "docx")[0]
+        with ZipFile(BytesIO(docx)) as z:
+            if z.testzip() or "word/document.xml" not in z.namelist():
+                raise ValueError("RPT Word format")
+        print("PPKI_MATH_Y2_RPT_WORD_OK", flush=True)
+        pdf = rpt.document(2, "pdf")[0]
+        with fitz.open(stream=pdf, filetype="pdf") as z:
+            if len(z) != 12 or "PdP 011 dan 012 belum dimasukkan" not in z[-1].get_text():
+                raise ValueError("RPT PDF page inventory")
+        print("PPKI_MATH_Y2_RPT_PDF_OK", flush=True)
+    except Exception as exc:
+        print("PPKI_MATH_Y2_RPT_SMOKE_FAILED", type(exc).__name__, flush=True)
+
+
+Thread(target=_ppki_math_rpt_smoke, name="ppki-math-rpt-smoke", daemon=True).start()
