@@ -1,0 +1,26 @@
+name: Web SJK and KP2027 approved RPT cover QA
+on:
+  pull_request:
+    paths:
+      - 'web/rpt_sjk_approved_cover_20261208.py'
+      - 'web/rpt_kp_basic_approved_cover_20261208.py'
+      - 'web/rpt_2027_all_http.py'
+      - 'tests/test_sjk_approved_rpt_cover_20261208.py'
+      - 'tests/test_kp_basic_approved_cover_20261208.py'
+      - 'rpt_2027/sjk_covers/**'
+      - 'rpt_2027/kp_rbt_covers/**'
+      - '.github/workflows/web-sjk-approved-rpt-cover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sjk-cover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Flask requests python-docx reportlab PyMuPDF Pillow pypdf
+      - run: python -m unittest tests.test_sjk_approved_rpt_cover_20261208 tests.test_kp_basic_approved_cover_20261208 tests.test_web_rpt2027_56_release_catalog -v
