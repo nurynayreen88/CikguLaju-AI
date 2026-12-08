@@ -121,6 +121,10 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 .sidebar-menu .sidebar-tab[hidden]{display:none!important}
 .sidebar-tab{font:inherit;font-size:.93rem;display:flex;gap:11px;align-items:center;text-align:left;width:100%;padding:13px 11px;background:transparent;border:1px solid transparent;border-radius:11px;color:#2b485d;font-weight:650;cursor:pointer}
 .sidebar-tab .sidebar-tab-label{min-width:0}
+a.sidebar-tab,a[data-guide-view]{text-decoration:none;box-sizing:border-box}
+a[data-guide-view]{display:inline-flex;align-items:center}
+a[data-guide-view]:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
+.app-view h2[tabindex="-1"]:focus{outline:none}
 .sidebar-tab-label small{display:block;margin-top:3px;color:#506c79;font-size:.73rem;font-weight:500}
 .sidebar-tab:hover{background:#eef5f9}
 .sidebar-tab.is-active,.sidebar-tab[aria-current="page"]{background:#e7f1fa;border-color:#c7deed;color:#0b4e7d}
@@ -151,8 +155,8 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 .guide-step h3,#view-guide details summary{color:#18486c;font-size:1rem;font-weight:700}
 .guide-step h3{margin:0 0 6px}
 .guide-step p{margin:0 0 12px;line-height:1.55}
-.guide-step button{margin-top:auto;min-height:44px;border:1px solid #c7deed;border-radius:9px;background:#e7f1fa;color:#0b4e7d;padding:8px 12px;font:inherit;font-weight:700;text-align:left;cursor:pointer}
-.guide-step button:hover{background:#dcecf8}
+.guide-step [data-guide-view]{margin-top:auto;min-height:44px;border:1px solid #c7deed;border-radius:9px;background:#e7f1fa;color:#0b4e7d;padding:8px 12px;font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.guide-step [data-guide-view]:hover{background:#dcecf8}
 #view-guide details{border-top:1px solid #e2eaf0;padding:12px 0}
 #view-guide details summary{cursor:pointer}
 #view-guide details p{margin:10px 0 0;line-height:1.55}
@@ -356,14 +360,14 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .guide-payment h2{margin:0 0 5px;font-size:1.1rem;color:#174b47}
 .guide-payment p{margin:0;line-height:1.45}
 .guide-payment p+p{margin-top:6px;font-size:.89rem}
-.guide-payment button{min-height:44px;max-width:100%;padding:8px 14px;border:1px solid #085d51;border-radius:10px;background:#0b675a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
-.guide-payment button:hover{background:#08574d}
-.guide-payment button:focus-visible{outline:3px solid #225d83;outline-offset:3px}
+.guide-payment [data-guide-view]{min-height:44px;max-width:100%;padding:8px 14px;border:1px solid #085d51;border-radius:10px;background:#0b675a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.guide-payment [data-guide-view]:hover{background:#08574d}
+.guide-payment [data-guide-view]:focus-visible{outline:3px solid #225d83;outline-offset:3px}
 .guide-shortcuts{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
 .guide-shortcuts[hidden]{display:none!important}
-.guide-shortcuts button{min-height:44px;flex:1 1 auto;padding:8px 12px;border:1px solid #b3cddb;border-radius:10px;background:#fff;color:#18486c;font:inherit;font-weight:700;cursor:pointer}
-.guide-shortcuts button:hover{background:#eef5f9}
-.guide-shortcuts button:focus-visible{outline:3px solid #225d83;outline-offset:2px}
+.guide-shortcuts [data-guide-view]{min-height:44px;flex:1 1 auto;padding:8px 12px;border:1px solid #b3cddb;border-radius:10px;background:#fff;color:#18486c;font:inherit;font-weight:700;cursor:pointer}
+.guide-shortcuts [data-guide-view]:hover{background:#eef5f9}
+.guide-shortcuts [data-guide-view]:focus-visible{outline:3px solid #225d83;outline-offset:2px}
 /* Phone navigation keeps the main choices in view and expands the rest on demand. */
 @media screen and (max-width:760px){
   .wrap{width:100%;max-width:100%;padding:12px 12px 24px}
@@ -872,37 +876,37 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <p>Selepas tawaran tamat, pengguna baharu boleh pilih langganan <strong>RM10 sebulan</strong> atau <strong>RM80 setahun</strong>. Tawaran awal tahunan: <strong>RM60</strong> apabila dibuka.</p>
     <p>Langganan belum dibuka untuk bayaran di Web. Dah bayar RM20? Semak status, jangan bayar sekali lagi.</p>
   </div>
-  <button type="button" data-guide-view="payment" aria-controls="view-payment">Buka Bayaran &amp; Status</button>
+  <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
 </section>
 <nav class="guide-shortcuts" id="guide-shortcuts" aria-label="Akses pantas PdP" hidden>
-  <button type="button" data-guide-view="today" aria-controls="view-today">RPH Pantas</button>
-  <button type="button" data-guide-view="rph" aria-controls="view-rph">Sediakan Bahan PdP</button>
-  <button type="button" data-guide-view="rpt" aria-controls="view-rpt">RPT 2027</button>
+  <a data-guide-view="today" aria-controls="view-today" href="/menu/rph-pantas">RPH Pantas</a>
+  <a data-guide-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph">Sediakan Bahan PdP</a>
+  <a data-guide-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027">RPT 2027</a>
 </nav>
 <div class="app-shell">
 <aside class="app-sidebar" aria-label="Navigasi CikguLaju Web">
   <div class="sidebar-brand"><div class="sidebar-teacher"><strong id="sidebar-teacher-name">Cikgu</strong><span id="sidebar-school-name">Ruang Guru</span></div></div>
   <nav class="sidebar-menu" aria-label="Menu utama">
-    <button type="button" class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page"><span aria-hidden="true">📖</span> Panduan</button>
-    <button type="button" class="sidebar-tab" data-web-view="account" aria-controls="view-account"><span aria-hidden="true">👤</span> Profil &amp; Akses</button>
-    <button type="button" class="sidebar-tab" data-web-view="today" aria-controls="view-today"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></button>
-    <button type="button" class="sidebar-tab" data-web-view="rph" aria-controls="view-rph"><span aria-hidden="true">📘</span> Sediakan RPH</button>
-    <button type="button" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</button>
-    <button type="button" class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt"><span aria-hidden="true">📅</span> RPT 2027</button>
-    <button type="button" class="sidebar-tab" data-web-view="payment" aria-controls="view-payment"><span aria-hidden="true">💳</span> Bayaran &amp; Status</button>
-    <button type="button" class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs"><span aria-hidden="true">📚</span> Dokumen Kurikulum</button>
-    <button type="button" class="sidebar-tab" data-web-view="calendar" aria-controls="view-calendar"><span aria-hidden="true">🗓️</span> Kalendar Akademik</button>
+    <a class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page" href="/menu/panduan" data-page-title="Panduan"><span aria-hidden="true">📖</span> Panduan</a>
+    <a class="sidebar-tab" data-web-view="account" aria-controls="view-account" href="/menu/profil" data-page-title="Profil &amp; Akses"><span aria-hidden="true">👤</span> Profil &amp; Akses</a>
+    <a class="sidebar-tab" data-web-view="today" aria-controls="view-today" href="/menu/rph-pantas" data-page-title="RPH Pantas"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></a>
+    <a class="sidebar-tab" data-web-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph" data-page-title="Sediakan RPH"><span aria-hidden="true">📘</span> Sediakan RPH</a>
+    <a href="/erph" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
+    <a class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027" data-page-title="RPT 2027"><span aria-hidden="true">📅</span> RPT 2027</a>
+    <a class="sidebar-tab" data-web-view="payment" aria-controls="view-payment" href="/menu/bayaran" data-page-title="Bayaran &amp; Status"><span aria-hidden="true">💳</span> Bayaran &amp; Status</a>
+    <a class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs" href="/menu/dokumen-kurikulum" data-page-title="Dokumen Kurikulum"><span aria-hidden="true">📚</span> Dokumen Kurikulum</a>
+    <a class="sidebar-tab" data-web-view="calendar" aria-controls="view-calendar" href="/menu/kalendar-akademik" data-page-title="Kalendar Akademik"><span aria-hidden="true">🗓️</span> Kalendar Akademik</a>
     <details class="sidebar-more" id="sidebar-more">
       <summary>Menu lain</summary>
       <div class="sidebar-more-list">
-        <button type="button" class="sidebar-tab sidebar-tab--planned" data-web-view="worksheet" aria-controls="view-worksheet"><span aria-hidden="true">📄</span> Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></button>
-        <button type="button" class="sidebar-tab sidebar-tab--planned" data-web-view="bbm" aria-controls="view-bbm"><span aria-hidden="true">🧩</span> BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></button>
-        <button type="button" class="sidebar-tab sidebar-tab--planned" data-web-view="uasa" aria-controls="view-uasa"><span aria-hidden="true">📝</span> Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></button>
-        <button type="button" class="sidebar-tab" data-web-view="pbd" aria-controls="view-pbd"><span aria-hidden="true">📊</span> Rekod PBD</button>
-        <button type="button" class="sidebar-tab" data-web-view="special" aria-controls="view-special"><span aria-hidden="true">🌱</span> RPH Aktiviti Khas</button>
-        <button type="button" class="sidebar-tab" data-web-view="feedback" aria-controls="view-feedback"><span aria-hidden="true">💬</span> Komen &amp; Cadangan</button>
-        <button type="button" id="web-referral-tab" class="sidebar-tab" data-web-view="referral" aria-controls="view-referral" hidden><span aria-hidden="true">🎁</span> Affiliate Saya</button>
-        <button type="button" id="web-admin-tab" class="sidebar-tab" data-web-view="admin" aria-controls="view-admin" hidden><span aria-hidden="true">🛠️</span> Pusat Admin</button>
+        <a class="sidebar-tab sidebar-tab--planned" data-web-view="worksheet" aria-controls="view-worksheet" href="/menu/lembaran-kerja" data-page-title="Lembaran Kerja"><span aria-hidden="true">📄</span> Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></a>
+        <a class="sidebar-tab sidebar-tab--planned" data-web-view="bbm" aria-controls="view-bbm" href="/menu/bbm-aktiviti" data-page-title="BBM &amp; Aktiviti"><span aria-hidden="true">🧩</span> BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></a>
+        <a class="sidebar-tab sidebar-tab--planned" data-web-view="uasa" aria-controls="view-uasa" href="/menu/latihan-uasa" data-page-title="Latihan UASA"><span aria-hidden="true">📝</span> Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></a>
+        <a class="sidebar-tab" data-web-view="pbd" aria-controls="view-pbd" href="/menu/rekod-pbd" data-page-title="Rekod PBD"><span aria-hidden="true">📊</span> Rekod PBD</a>
+        <a class="sidebar-tab" data-web-view="special" aria-controls="view-special" href="/menu/aktiviti-khas" data-page-title="RPH Aktiviti Khas"><span aria-hidden="true">🌱</span> RPH Aktiviti Khas</a>
+        <a class="sidebar-tab" data-web-view="feedback" aria-controls="view-feedback" href="/menu/komen" data-page-title="Komen &amp; Cadangan"><span aria-hidden="true">💬</span> Komen &amp; Cadangan</a>
+        <a id="web-referral-tab" class="sidebar-tab" data-web-view="referral" aria-controls="view-referral" hidden href="/menu/affiliate" data-page-title="Affiliate Saya"><span aria-hidden="true">🎁</span> Affiliate Saya</a>
+        <a id="web-admin-tab" class="sidebar-tab" data-web-view="admin" aria-controls="view-admin" hidden href="/menu/pusat-admin" data-page-title="Pusat Admin"><span aria-hidden="true">🛠️</span> Pusat Admin</a>
       </div>
     </details>
   </nav>
@@ -1839,22 +1843,22 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <section class="guide-step">
    <h3>Sediakan profil dan jadual waktu</h3>
    <p>Isi nama dan sekolah, tambah kelas serta semak logo sekolah. Simpan profil, kemudian isi hari, masa, kelas dan subjek dalam <strong>Jadual Waktu Mengajar</strong>.</p>
-   <button type="button" data-guide-view="account" aria-controls="view-account">Buka Profil &amp; Akses</button>
+   <a data-guide-view="account" aria-controls="view-account" href="/menu/profil">Buka Profil &amp; Akses</a>
   </section>
   <section class="guide-step">
    <h3>RPH Pantas</h3>
    <p>Simpan <strong>Jadual Waktu Mengajar</strong> di <strong>Profil &amp; Akses</strong> dahulu. <strong>RPH Minggu Ini</strong> memaparkan cadangan seminggu dan <strong>RPH Hari Ini</strong> menunjukkan cadangan bagi tarikh yang dipilih. Selepas semak Lesson/PdP, muat turun fail Word atau PDF pada slot berkenaan.</p>
-   <button type="button" data-guide-view="today" aria-controls="view-today">Buka RPH Pantas</button>
+   <a data-guide-view="today" aria-controls="view-today" href="/menu/rph-pantas">Buka RPH Pantas</a>
   </section>
   <section class="guide-step">
    <h3>Sediakan RPH</h3>
    <p>Pilih <strong>Kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP</strong>. Semak maklumat kelas, tarikh dan masa. Tekan <strong>Jana Bahan</strong> untuk melihat RPH Word/PDF serta bahan PdP yang tersedia.</p>
-   <button type="button" data-guide-view="rph" aria-controls="view-rph">Buka Sediakan RPH</button>
+   <a data-guide-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph">Buka Sediakan RPH</a>
   </section>
   <section class="guide-step">
    <h3>RPT 2027</h3>
    <p>Pilih <strong>Kurikulum → Tahun → Subjek</strong>. Senarai subjek disusun A–Z dan boleh ditapis dengan menaip. Muat turun PDF atau Word apabila pilihan itu tersedia.</p>
-   <button type="button" data-guide-view="rpt" aria-controls="view-rpt">Buka RPT 2027</button>
+   <a data-guide-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027">Buka RPT 2027</a>
   </section>
  </div>
  <details>
@@ -2006,10 +2010,25 @@ function restoreRphEditor(){
  setSubjectNavigationLabels();
 }
 window.closeRphFromToday=restoreRphEditor;
-function showWebView(name){
- if(!webViews.has(name))return;
- const targetButton=webViewButtons.find(button=>button.dataset.webView===name);
- if(targetButton?.hidden)return;
+const workspacePanel=document.getElementById("workspace");
+const webViewLinks=new Map(webViewButtons.map(link=>[link.dataset.webView,link]));
+const webViewPaths=new Map(webViewButtons.map(link=>[link.getAttribute("href"),link.dataset.webView]));
+let navigatingFromAddress=false;
+function menuFromAddress(){
+ const pathname=location.pathname.replace(/\/$/,"")||"/";
+ return pathname==="/"?"guide":(webViewPaths.get(pathname)||"guide");
+}
+function canActivateWebView(name){
+ const link=webViewLinks.get(name);
+ return webViews.has(name)&&!!link&&!link.hidden&&!workspacePanel.hidden;
+}
+function showWebView(name,{record=true}={}){
+ if(!canActivateWebView(name))return false;
+ const targetButton=webViewLinks.get(name);
+ if(record&&location.pathname!==targetButton.getAttribute("href")){
+  history.pushState(null,"",targetButton.getAttribute("href"));
+ }
+ document.title=targetButton.dataset.pageTitle+" | CikguLaju";
  document.getElementById("guide-payment").hidden=name!=="guide";
  document.getElementById("guide-shortcuts").hidden=name!=="guide";
  sidebarMore.open=sidebarMore.contains(targetButton);
@@ -2024,13 +2043,23 @@ function showWebView(name){
   else button.removeAttribute("aria-current");
  }
  if(name==="account")window.cikgulajuProgressLoad?.();
+ return true;
 }
-webViewButtons.forEach(button=>button.addEventListener("click",()=>{
- showWebView(button.dataset.webView);
+function alternateClick(event){
+ return event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey;
+}
+webViewButtons.forEach(button=>button.addEventListener("click",event=>{
+ if(alternateClick(event)){
+  // Let the anchor open normally without triggering tab-specific app scripts in this window.
+  event.stopImmediatePropagation();
+  return;
+ }
+ event.preventDefault();
+ if(!showWebView(button.dataset.webView,{record:!navigatingFromAddress}))return;
  const view=document.getElementById(button.getAttribute("aria-controls"));
  const heading=document.getElementById(view.getAttribute("aria-labelledby"));
  heading.tabIndex=-1;
- if(button.dataset.webView!=="admin")heading.focus();
+ if(!navigatingFromAddress&&button.dataset.webView!=="admin")heading.focus();
  if(button.dataset.webView==="rph"){
   void loadTeacherClasses();
   if(curriculum.value==="kp2027"&&["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)){
@@ -2042,10 +2071,33 @@ webViewButtons.forEach(button=>button.addEventListener("click",()=>{
  if(button.dataset.webView==="pbd")window.cikgulajuPbdLoad?.();
  if(button.dataset.webView==="feedback")window.cikgulajuFeedbackLoad?.();
  if(button.dataset.webView==="admin"){window.cikgulajuFeedbackAdminLoad?.();window.cikgulajuPaymentsAdminLoad?.();}
+},true));
+document.querySelectorAll("[data-guide-view]").forEach(link=>link.addEventListener("click",event=>{
+ if(alternateClick(event))return;
+ event.preventDefault();
+ webViewLinks.get(link.dataset.guideView)?.click();
 }));
-document.querySelectorAll("[data-guide-view]").forEach(button=>button.addEventListener("click",()=>{
- webViewButtons.find(tab=>tab.dataset.webView===button.dataset.guideView)?.click();
-}));
+function openMenuFromAddress(){
+ if(workspacePanel.hidden)return;
+ const name=menuFromAddress();
+ if(!canActivateWebView(name)){
+  const fallback=webViewLinks.get("guide");
+  if(location.pathname!=="/")history.replaceState(null,"",fallback.getAttribute("href"));
+  showWebView("guide",{record:false});
+  return;
+ }
+ if(name==="guide"){
+  showWebView("guide",{record:false});
+  return;
+ }
+ navigatingFromAddress=true;
+ try{webViewLinks.get(name).click();}finally{navigatingFromAddress=false;}
+}
+window.addEventListener("popstate",openMenuFromAddress);
+function waitForWebScripts(){
+ if(document.readyState!=="loading")return Promise.resolve();
+ return new Promise(resolve=>document.addEventListener("DOMContentLoaded",resolve,{once:true}));
+}
 
 (async()=>{
  const status=document.getElementById("login-status");
@@ -2053,17 +2105,28 @@ document.querySelectorAll("[data-guide-view]").forEach(button=>button.addEventLi
   const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),8000);let session;try{session=await fetch("/api/auth/telegram/session",{credentials:"same-origin",cache:"no-store",signal:controller.signal});}finally{clearTimeout(timeout);}
   if(session.ok){
    const account=await session.json();
-   showWebView("guide");
+   await waitForWebScripts();
    document.querySelector("main.panel").hidden=true;
-   document.getElementById("workspace").hidden=false;
+   workspacePanel.hidden=false;
+   showWebView("guide",{record:false});
    applyRphAccount(account);
    void revealErphMenu();
    loadTeacherProfile();
    loadRptCatalog();
    loadTeacherClasses();
-   window.cikgulajuReferralInit?.();
-   if(new URLSearchParams(location.search).get("admin")==="payments")window.cikgulajuOpenPaymentsAdmin?.();
-   else window.cikgulajuAdminInit?.();
+   const requestedMenu=menuFromAddress();
+   const referral=window.cikgulajuReferralInit?.();
+   if(new URLSearchParams(location.search).get("admin")==="payments"){
+    window.cikgulajuOpenPaymentsAdmin?.(); // Preserve the existing admin-payment shortcut.
+   }else{
+    const admin=window.cikgulajuAdminInit?.();
+    // Never reveal a restricted menu until the normal permission lookup has completed.
+    if(requestedMenu==="admin"||requestedMenu==="referral"){
+     const initialPath=location.pathname;
+     await Promise.allSettled([requestedMenu==="admin"?admin:referral]);
+     if(location.pathname===initialPath)openMenuFromAddress();
+    }else openMenuFromAddress();
+   }
    return;
   }
   const response=await fetch("/api/auth/capabilities",{cache:"no-store"});
@@ -4043,7 +4106,6 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 
 
 // The side-menu shortcut is shown only after the server confirms access.
-document.getElementById("erph-private-entry").addEventListener("click",()=>location.assign("/erph"));
 async function revealErphMenu(){
  const entry=document.getElementById("erph-private-entry");
  try{
