@@ -29,7 +29,9 @@ def test_menu_links_are_real_paths_and_use_the_logged_out_shell():
     assert root.status_code == 200
     page.feed(root.get_data(as_text=True))
     direct = {"/menu/" + path for path in _WEB_MENU_PATHS}
-    assert len(direct) == 19
+    assert len(direct) == 20
+    assert page.links["chat"] == "/menu/chat-admin"
+    assert b'id="web-chat-alert"' not in root.data
     assert set(page.links.values()) == direct - {"/menu/dashboard-harian", "/menu/tugas-guru", "/menu/transisi-tahun-1"}
     assert page.shortcut_paths.issubset(page.links.values())
     assert page.workspace_hidden

@@ -37,7 +37,7 @@ app.register_blueprint(create_unified_rph_blueprint())
 
 # The menu routes serve the same shell and never carry account or lesson data.
 # Native links can open or reload each menu without changing any API protections.
-_WEB_MENU_PATHS = frozenset(('panduan', 'profil', 'rph-pantas', 'sediakan-rph', 'rpt-2027', 'bayaran', 'dokumen-kurikulum', 'kalendar-akademik', 'lembaran-kerja', 'bbm-aktiviti', 'latihan-uasa', 'rekod-pbd', 'aktiviti-khas', 'komen', 'affiliate', 'pusat-admin', 'dashboard-harian', 'tugas-guru', 'transisi-tahun-1'))
+_WEB_MENU_PATHS = frozenset(('panduan', 'profil', 'rph-pantas', 'sediakan-rph', 'rpt-2027', 'bayaran', 'dokumen-kurikulum', 'kalendar-akademik', 'lembaran-kerja', 'bbm-aktiviti', 'latihan-uasa', 'rekod-pbd', 'aktiviti-khas', 'komen', 'affiliate', 'pusat-admin', 'dashboard-harian', 'tugas-guru', 'transisi-tahun-1', 'chat-admin'))
  
  
 @app.get("/menu/<menu>", strict_slashes=False)
