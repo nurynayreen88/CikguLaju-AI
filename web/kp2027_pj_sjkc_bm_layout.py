@@ -1,5 +1,6 @@
 """Adapt the verified PJ SJKC Word, keeping the book and safety material intact."""
 from io import BytesIO
+import os
 from docx import Document
 
 from web.kp2027_bm_sjkc_layout import compose
@@ -27,4 +28,8 @@ def word_master(raw, lesson, parsed):
         ("BBM",source["BBM"]+["Keselamatan: "+x for x in source["Keselamatan"]]),
         ("Pentaksiran / PBD",source["Pentaksiran"])
     ]
-    return compose(header,labels,source,parsed,compact=True)
+    word = compose(header,labels,source,parsed,compact=True)
+    if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_PJ_SJKC") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word, line_spacing=1.12, page_vertical_margins_pt=(21, 20))
+    return word
