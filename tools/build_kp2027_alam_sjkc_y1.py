@@ -211,7 +211,7 @@ def norm(s):
     s=re.sub(r"(?<=\w)-[ \t]*\r?\n[ \t]*(?=\w)","-",s)
     return " ".join(s.split())
 
-def check_pdf(path,rows,rpt=False):
+def check_pdf(path,rows,rpt=False,*,bm_layout=False):
     import fitz
     with (fitz.open(stream=path,filetype="pdf") if isinstance(path,bytes) else fitz.open(path)) as d:
         if not rpt and len(d)!=1:raise ValueError(f"RPH {rows[0]['number']:03d}: {len(d)} pages")
@@ -235,7 +235,10 @@ def check_pdf(path,rows,rpt=False):
             checks.append(("task",r["activities"][1]["steps"][0]))
             checks.append(("criteria",r["success_criteria"]))
             if not rpt:
-                checks.extend((x,x) for x in ("Aktiviti 1:","Aktiviti 2:","Aktiviti 3:","Pemulihan","Pengayaan","Refleksi"))
+                headings=tuple(f"Aktiviti {n} –" if bm_layout else f"Aktiviti {n}:" for n in (1,2,3))
+                labels=("Pemulihan","Pengayaan","Refleksi")
+                if bm_layout:labels+=("Maklumat Kelas","Pentaksiran / PBD","Pemulihan / Pengayaan")
+                checks.extend((x,x) for x in (*headings,*labels))
             for k,v in checks:
                 if norm(v) not in joined:
                     raise ValueError(f"PdP {r['number']:03d} missing {k}")
