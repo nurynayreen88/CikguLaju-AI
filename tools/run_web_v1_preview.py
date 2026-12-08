@@ -37,14 +37,16 @@ app.register_blueprint(create_unified_rph_blueprint())
 
 # The menu routes serve the same shell and never carry account or lesson data.
 # Native links can open or reload each menu without changing any API protections.
-_WEB_MENU_PATHS = frozenset(('panduan', 'profil', 'rph-pantas', 'sediakan-rph', 'rpt-2027', 'bayaran', 'dokumen-kurikulum', 'kalendar-akademik', 'lembaran-kerja', 'bbm-aktiviti', 'latihan-uasa', 'rekod-pbd', 'aktiviti-khas', 'komen', 'affiliate', 'pusat-admin'))
+_WEB_MENU_PATHS = frozenset(('panduan', 'profil', 'rph-pantas', 'sediakan-rph', 'rpt-2027', 'bayaran', 'dokumen-kurikulum', 'kalendar-akademik', 'lembaran-kerja', 'bbm-aktiviti', 'latihan-uasa', 'rekod-pbd', 'aktiviti-khas', 'komen', 'affiliate', 'pusat-admin', 'dashboard-harian', 'tugas-guru'))
  
  
 @app.get("/menu/<menu>", strict_slashes=False)
 def web_menu_page(menu):
     if menu not in _WEB_MENU_PATHS:
         return jsonify({"error": "Menu tidak dijumpai."}), 404
-    response = preview()
+    # Production adds the role-aware workspace and Transisi menu as decorators
+    # on the home endpoint. Exercise that same chain on each direct link.
+    response = app.make_response(app.view_functions["preview"]())
     response.headers["X-Robots-Tag"] = "noindex"
     return response
 
