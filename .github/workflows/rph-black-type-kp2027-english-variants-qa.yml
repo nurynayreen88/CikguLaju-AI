@@ -2,6 +2,13 @@ name: KP2027 English textbook and SJK typography staging QA
 on:
   push:
     branches: [qa/rph-black-type-english-variants-20261208]
+  pull_request:
+    paths:
+      - '.github/workflows/rph-black-type-kp2027-english-variants-qa.yml'
+      - 'tests/test_rph_black_type_kp2027_english_variants.py'
+      - 'web/kp2027_english_y1_v2_private.py'
+      - 'web/kp2027_english_sjk_y1_compact.py'
+      - 'web/rph_table_spacing.py'
 permissions:
   contents: read
 jobs:
