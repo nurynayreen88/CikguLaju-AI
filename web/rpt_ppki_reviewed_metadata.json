@@ -703,5 +703,71 @@
         "CIKGULAJU_PPKI_REVIEWED_ENGLISH_Y2"
       ]
     }
+  ],
+  "pendidikan_seni_visual_ppki": [
+    {
+      "year": 5,
+      "count": 21,
+      "units": 7,
+      "flag": "CIKGULAJU_PPKI_PSV5_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_seni_visual_ppki_t5",
+      "label": "Pendidikan Seni Visual (PPKI)",
+      "pins": {
+        "docx": [
+          39328,
+          "ba85667b8167b53823bccc5232212bf75d6a4cd73652436774eb28f2a864d9bb",
+          "c432a215bfd593aae2730d4f0b8cf9c83ed5b0c7579fbf25ca50aec27cdec07b"
+        ],
+        "pdf": [
+          133200,
+          "2572201848073fbcca082b87b4e82b6ca7076f03e51f9809410e0b5ae0984c02",
+          "8c61bd21d1ef05922c2796b78bb68cade3755e204b5d5193d43e3ad8918f02df"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          39712,
+          "0a9dd0ac831cc217f777c92586b9aaf38a48c053cc82980702958427f55f297d",
+          "c118d3d2a1fded1c9d0895951910013114d47c3e3213a27eb7978c1e45ec1608"
+        ],
+        "pdf": [
+          91040,
+          "00b8c38ef2186530cd3cc95f0558fc0e45674bd11e5dcf71be1ea36eee547bbc",
+          "0839087fc94381d2320da0acff36694c1712bcb23d8a8d6920e0e5c807adaaf8"
+        ]
+      }
+    },
+    {
+      "year": 6,
+      "count": 15,
+      "units": 5,
+      "flag": "CIKGULAJU_PPKI_PSV6_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_seni_visual_ppki_t6",
+      "label": "Pendidikan Seni Visual (PPKI)",
+      "pins": {
+        "docx": [
+          39008,
+          "52e4436a738620017bd4718ae3ceaf678d93a61b9c95f76bdcbf4829c61066e7",
+          "738792da9e53e8d352bfdf6631a334963318a037a424aede54f83a1280db1663"
+        ],
+        "pdf": [
+          110928,
+          "a6acd4385c34f497fa0c94dbf513ef9a2e94c35ab21c39c3332460a89a7e0d6f",
+          "4893ca4b983cd952542e106b58b0228c4f54980c77c7c0887214370dc06d8ff7"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          39280,
+          "90ab3a6cf5923edeeb0ee2ffed963576aa93171d354ef93a32dfab8adfacafd5",
+          "679a750468859e3dfe310bc4eee86f579009475b64246c75859bf20b96ac91ed"
+        ],
+        "pdf": [
+          81808,
+          "9fc2427bf5f1ae1c772421cfbd947dd7871d4e7cf15c98e357c5027385925117",
+          "c9be1b60525a4726d2fdf91107d21cf15a4cb95035435a933f87a6f1b1732437"
+        ]
+      }
+    }
   ]
 }

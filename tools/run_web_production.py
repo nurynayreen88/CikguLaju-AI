@@ -594,6 +594,8 @@ def _reviewed_ppki_smoke():
         ('PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI', 6, '1', '001', 'PPKI_PSSAS_Y6'),
         ('PENDIDIKAN_MUZIK_PPKI', 5, '1', '001', 'PPKI_MUZ_Y5'),
         ('PENDIDIKAN_MUZIK_PPKI', 6, '1', '001', 'PPKI_MUZ_Y6'),
+        ('PENDIDIKAN_SENI_VISUAL_PPKI', 5, '1', '001', 'PPKI_PSV_Y5'),
+        ('PENDIDIKAN_SENI_VISUAL_PPKI', 6, '1', '001', 'PPKI_PSV_Y6'),
         ('PENDIDIKAN_MUZIK_PPKI', 4, '1', '001', 'PPKI_MUZ_Y4'),
         ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
         ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),
