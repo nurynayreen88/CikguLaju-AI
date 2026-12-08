@@ -244,10 +244,9 @@ def install(app):
 
 def extend_page(page):
     replacements=[
-        ('<nav class="sidebar-menu" aria-label="Menu utama">','<nav class="sidebar-menu" aria-label="Menu utama">\n<a class="sidebar-tab" data-web-view="teacher-tasks" aria-controls="view-teacher-tasks" href="/menu/tugas-guru" data-page-title="Pengurusan Tugas Guru">📋 Pengurusan Tugas Guru</a>'),
         ('<section id="view-guide" class="app-view"',(ROOT/"teacher-workspace.html").read_text(encoding="utf-8")+'\n<section id="view-guide" class="app-view"'),
         ('const webViews=new Map([[','const webViews=new Map([["daily-dashboard","view-daily-dashboard"],["teacher-tasks","view-teacher-tasks"],['),
-        ('<div class="sidebar-more-list">','<div class="sidebar-more-list">\n<a class="sidebar-tab" data-web-view="daily-dashboard" aria-controls="view-daily-dashboard" href="/menu/dashboard-harian" data-page-title="Dashboard Harian">🏠 Dashboard Harian</a>'),
+        ('<div class="sidebar-more-list">','<div class="sidebar-more-list">\n<a class="sidebar-tab" data-web-view="daily-dashboard" aria-controls="view-daily-dashboard" href="/menu/dashboard-harian" data-page-title="Dashboard Harian">🏠 Dashboard Harian</a>\n<a class="sidebar-tab" data-web-view="teacher-tasks" aria-controls="view-teacher-tasks" href="/menu/tugas-guru" data-page-title="Pengurusan Tugas Guru">📋 Pengurusan Tugas Guru</a>'),
         ('</head>','<link rel="stylesheet" href="/assets/teacher-workspace.css?v=20261205"></head>'),
         ('</body>','<script src="/assets/teacher-workspace.js?v=20261205"></script></body>'),
         ('if(name==="account")window.cikgulajuProgressLoad?.();','if(name==="account")window.cikgulajuProgressLoad?.();\n if(name==="daily-dashboard")window.teacherDashboardLoad?.();\n if(name==="teacher-tasks")window.teacherTasksLoad?.();'),

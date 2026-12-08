@@ -61,28 +61,30 @@ class PostLoginPaymentGuide(unittest.TestCase):
         for width in (320,390,1280):
             with self.subTest(width=width):
                 page,calls=self.launch(width)
-                card=page.get_by_role("region",name="Cara Bayar")
+                card=page.get_by_role("region",name="Promosi Rakan Pembangun akan tamat")
                 expect(card).to_be_visible()
                 expect(card).to_contain_text("akan tamat")
-                expect(card).to_contain_text("RM10 sebulan")
-                expect(card).to_contain_text("RM80 setahun")
-                expect(card).to_contain_text("RM60")
-                expect(card).to_contain_text("Langganan belum dibuka")
+                expect(card).to_contain_text("RM20 sekali bayar")
                 self.assertEqual(calls,[])
                 self.assertTrue(page.evaluate('''() => {
                   const r=document.querySelector('#guide-payment').getBoundingClientRect();
-                  const m=document.querySelector('.app-sidebar').getBoundingClientRect();
-                  const a=document.querySelector('#guide-payment button').getBoundingClientRect();
-                  return r.top>=0 && r.bottom<m.top && a.bottom<window.innerHeight &&
-                         r.left>=0 && r.right<=innerWidth && a.height>=44;
+                  const a=document.querySelector('#guide-payment a').getBoundingClientRect();
+                  return r.left>=0 && r.right<=innerWidth && a.height>=44;
                 }'''))
-                page.get_by_role("button",name="Buka Bayaran & Status").click()
+                for view in ("rph", "rpt", "chat"):
+                    page.locator(f'aside [data-web-view="{view}"]').click()
+                    expect(page.locator(f"#view-{view}")).to_be_visible()
+                    expect(card).to_be_visible()
+                self.assertEqual(calls, [])
+                page.get_by_role("link",name="Buka Bayaran & Status").click()
                 expect(page.locator("#view-payment")).to_be_visible()
                 expect(page.locator("#view-payment-heading")).to_be_focused()
-                expect(card).to_be_hidden()
+                expect(card).to_be_visible()
                 info=page.get_by_role("region",name="Langganan untuk pengguna baharu")
                 expect(info).to_be_visible()
                 expect(info).to_contain_text("Kod QR DuitNow kekal sama")
+                for rate in ("RM10", "RM80", "RM60"):
+                    expect(info).to_contain_text(rate)
                 expect(info).to_contain_text("Langganan belum dibuka")
                 expect(info.get_by_role("link")).to_have_count(0)
                 expect(info.get_by_role("button")).to_have_count(0)
@@ -91,14 +93,14 @@ class PostLoginPaymentGuide(unittest.TestCase):
                 expect(page.locator("#payment-entry")).to_be_visible()
                 self.assertEqual(calls[0],("GET","/api/web/payment/catalog"))
                 self.assertTrue(all(method=="GET" for method,_ in calls))
-                page.get_by_role("button",name="Panduan",exact=True).click()
+                page.get_by_role("link",name="Panduan",exact=True).click()
                 expect(card).to_be_visible()
 
     def test_pending_or_paid_never_opens_a_new_payment_from_the_card(self):
         for pending,active,text in ((True,False,"MENUNGGU PENGESAHAN"),(False,True,"sudah AKTIF")):
             with self.subTest(pending=pending,active=active):
                 page,calls=self.launch(390,pending=pending,active=active)
-                page.get_by_role("button",name="Buka Bayaran & Status").click()
+                page.get_by_role("link",name="Buka Bayaran & Status").click()
                 expect(page.locator("#web-payment-status")).to_contain_text(text)
                 expect(page.locator("#payment-entry")).to_be_hidden()
                 self.assertEqual(calls,[("GET","/api/web/payment/catalog")])
@@ -106,7 +108,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
     def test_signed_out_does_not_see_payment_card_or_load_offer(self):
         page,calls=self.launch(390,logged=False)
         expect(page.locator("#login-status")).to_contain_text("belum diaktifkan")
-        expect(page.get_by_role("region",name="Cara Bayar")).to_be_hidden()
+        expect(page.get_by_role("region",name="Promosi Rakan Pembangun akan tamat")).to_be_hidden()
         self.assertEqual(calls,[])
 
 if __name__=="__main__":

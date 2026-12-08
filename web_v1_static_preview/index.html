@@ -355,6 +355,10 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .rakan-only-plan strong{font-size:1.15rem}
 /* Post-login payment guidance; opens the existing payment/status view. */
 .guide-payment{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin:0 0 14px;padding:15px 16px;border:1px solid #b7d9d1;border-radius:14px;background:#eef8f4;color:#174b47}
+#guide-payment.portal-promo{gap:8px 12px;padding:10px 12px;margin-bottom:12px}
+.portal-promo h2{font-size:1rem}
+.portal-promo p{font-size:.87rem}
+.portal-promo [data-guide-view]{display:inline-flex;align-items:center;text-decoration:none}
 .guide-payment[hidden]{display:none!important}
 .guide-payment-copy{min-width:0;flex:1 1 300px}
 .guide-payment h2{margin:0 0 5px;font-size:1.1rem;color:#174b47}
@@ -846,15 +850,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 </details>
 <button type="button" id="web-admin-alert" class="web-admin-alert" hidden>🔔 <span id="web-admin-alert-text">Notifikasi baharu Pusat Admin</span> · Lihat Semua</button>
-<section class="guide-payment" id="guide-payment" aria-labelledby="guide-payment-heading" hidden>
-  <div class="guide-payment-copy">
-    <h2 id="guide-payment-heading">Cara Bayar</h2>
-    <p><strong>Tawaran Rakan Pembangun RM20 sekali bayar akan tamat tidak lama lagi.</strong> Akses Rakan Pembangun sedia ada kekal.</p>
-    <p>Selepas tawaran tamat, pengguna baharu boleh pilih langganan <strong>RM10 sebulan</strong> atau <strong>RM80 setahun</strong>. Tawaran awal tahunan: <strong>RM60</strong> apabila dibuka.</p>
-    <p>Langganan belum dibuka untuk bayaran di Web. Dah bayar RM20? Semak status, jangan bayar sekali lagi.</p>
-  </div>
-  <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
-</section>
 <nav class="guide-shortcuts" id="guide-shortcuts" aria-label="Akses pantas PdP" hidden>
   <a data-guide-view="today" aria-controls="view-today" href="/menu/rph-pantas">RPH Pantas</a>
   <a data-guide-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph">Sediakan Bahan PdP</a>
@@ -864,8 +859,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <aside class="app-sidebar" aria-label="Navigasi CikguLaju Web">
   <div class="sidebar-brand"><div class="sidebar-teacher"><strong id="sidebar-teacher-name">Cikgu</strong><span id="sidebar-school-name">Ruang Guru</span></div></div>
   <nav class="sidebar-menu" aria-label="Menu utama">
-    <a class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page" href="/menu/panduan" data-page-title="Panduan"><span aria-hidden="true">📖</span> Panduan</a>
     <a class="sidebar-tab" data-web-view="account" aria-controls="view-account" href="/menu/profil" data-page-title="Profil &amp; Akses"><span aria-hidden="true">👤</span> Profil &amp; Akses</a>
+    <a class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page" href="/menu/panduan" data-page-title="Panduan"><span aria-hidden="true">📖</span> Panduan</a>
     <a class="sidebar-tab" data-web-view="today" aria-controls="view-today" href="/menu/rph-pantas" data-page-title="RPH Pantas"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></a>
     <a class="sidebar-tab" data-web-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph" data-page-title="Sediakan RPH"><span aria-hidden="true">📘</span> Sediakan RPH</a>
     <a class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027" data-page-title="RPT 2027"><span aria-hidden="true">📅</span> RPT 2027</a>
@@ -892,6 +887,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </aside>
 <div class="app-main">
 <div class="workspace-intro"><div><span class="workspace-eyebrow">RUANG GURU</span><p>Selamat datang, <strong id="workspace-teacher-name">Cikgu</strong></p></div><span class="workspace-ready"><span aria-hidden="true">●</span> Portal Pembelajaran</span></div>
+<section class="guide-payment portal-promo" id="guide-payment" aria-labelledby="guide-payment-heading">
+  <div class="guide-payment-copy">
+    <h2 id="guide-payment-heading">Promosi Rakan Pembangun akan tamat</h2>
+    <p><strong>RM20 sekali bayar.</strong> Akses Rakan Pembangun sedia ada kekal.</p>
+  </div>
+  <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
+</section>
 <section id="view-chat" class="app-view" aria-labelledby="web-chat-heading" hidden>
  <h2 id="web-chat-heading">💬 Chat Admin</h2>
  <p class="notice">Mesej anda dihantar terus kepada admin CikguLaju. ID akaun dikenal pasti secara automatik. Jika sudah bayar, jangan buat bayaran kedua.</p>
@@ -2052,7 +2054,6 @@ function showWebView(name,{record=true}={}){
   history.pushState(null,"",targetButton.getAttribute("href"));
  }
  document.title=targetButton.dataset.pageTitle+" | CikguLaju";
- document.getElementById("guide-payment").hidden=name!=="guide";
  document.getElementById("guide-shortcuts").hidden=name!=="guide";
  sidebarMore.open=sidebarMore.contains(targetButton);
  if(name!=="today")restoreRphEditor();
