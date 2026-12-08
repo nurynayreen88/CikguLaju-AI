@@ -17,6 +17,16 @@ THEME_FLAG = "CIKGULAJU_KP2027_BM_THEME_V1_ENABLED"
 LEGACY_ORDER_FLAG = "CIKGULAJU_RPH_ORDER_KP2027_BM_SK_LEGACY"
 THEME_BANK = "bm-theme-v1"
 
+def _thematic_word(number, fields):
+    from web.kp2027_pilot_teacher_fields import parse_teacher_fields
+    from web import kp2027_bm_premium_candidate_20261204 as premium
+    word = premium.draft_word(number, parse_teacher_fields(fields))
+    if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_BM_SK_THEME") == "1":
+        from web.rph_table_spacing import apply_rph_line_spacing
+        word = apply_rph_line_spacing(word)
+    return word
+
+
 def thematic_enabled():
     return os.environ.get(THEME_FLAG) == "1"
 
@@ -139,10 +149,7 @@ def create_blueprint():
                 from web import kp2027_bm_5p
                 output=kp2027_bm_5p.render(group,number,fmt,fields,reviewed=True)
             elif bank==THEME_BANK:
-                from web.kp2027_pilot_teacher_fields import parse_teacher_fields
-                valid=parse_teacher_fields(fields)
-                from web import kp2027_bm_premium_candidate_20261204 as premium
-                word=premium.draft_word(number,valid)
+                word=_thematic_word(number,fields)
                 if fmt=="word":
                     output=word
                 else:
