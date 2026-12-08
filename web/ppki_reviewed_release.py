@@ -81,10 +81,16 @@ FLAG_BM = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_FIRST"
 KEY_BM = "CIKGULAJU_PPKI_REVIEWED_BM_Y2_FIRST_KEY"
 _RANGES_BM = {"1": range(1,6), "2": range(6,12), "3": range(12,16), "4": range(16,21), "5": range(21,26), "6": range(26,32)}
 _LOCK_BM = {"cipher": "e434a149263fe911b0293f8dc4201dc7d953fa1e29ab5ca068a6c128a7d170ba", "plain": "cb85aa374f724446fa6b68c6772de69d78cc690d65e5b040c9effa173133ae25", "size": 96864, "files": 31}
+MATH_SUBJECT = "MATEMATIK_PPKI"
+FLAG_MATH = "CIKGULAJU_PPKI_REVIEWED_MATH_Y2"
+KEY_MATH = "CIKGULAJU_PPKI_REVIEWED_MATH_Y2_KEY"
+_RANGES_MATH = {'1': (1, 2, 3, 4, 5, 6, 7, 8), '2': (9, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22), '3': (23, 24, 25, 26, 27, 28, 29, 30, 31), '4': (32, 33, 34, 35, 36, 37, 38, 39, 40), '5': (41, 42, 43, 44, 45), '6': (46, 47, 48, 49, 50, 51)}
+_LOCK_MATH = {"cipher": "8f9cd9287dda22536be1acee03973d0b4857c7ec1a0fc18c17351459e6139948", "plain": "7ded1c8b03025c6a1b180a7391bf9a1ade87f3c45495e5f203882ff23cd28084", "size": 134112, "files": 49}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
-             "2bm": (FLAG_BM, KEY_BM, _RANGES_BM, _LOCK_BM)}
+             "2bm": (FLAG_BM, KEY_BM, _RANGES_BM, _LOCK_BM),
+             "2math": (FLAG_MATH, KEY_MATH, _RANGES_MATH, _LOCK_MATH)}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -96,6 +102,8 @@ def _release_id(selection):
         return "2en"
     if selection.get("subject") == MALAY_SUBJECT and year == 2:
         return "2bm"
+    if selection.get("subject") == MATH_SUBJECT and year == 2:
+        return "2math"
     return None
 
 def eligible(selection):
@@ -109,7 +117,21 @@ def eligible(selection):
 def enabled(selection):
     return eligible(selection) and os.getenv(_RELEASES[_release_id(selection)][0]) == "1"
 
-@lru_cache(maxsize=7)
+def math_catalog(year):
+    if type(year) is not int or year != 2 or os.getenv(FLAG_MATH) != "1":
+        return []
+    return _math_catalog()
+
+
+@lru_cache(maxsize=1)
+def _math_catalog():
+    rows = json.loads(Path(__file__).with_name("ppki_reviewed_math_catalog.json").read_text())
+    if {u["value"]:tuple(int(r["value"]) for r in u["lessons"]) for u in rows} != _RANGES_MATH:
+        raise ValueError("Wrong mathematics catalogue")
+    return rows
+
+
+@lru_cache(maxsize=8)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
@@ -140,7 +162,8 @@ def _assets(year):
     if len(raw) > 4_000_000:
         raise ValueError("Source exceeds limit")
     a = json.loads(raw)
-    if set(a["docs"]) != {f"{n:03d}" for n in range(1, lock["files"] + 1)}:
+    expected = {f"{n:03d}" for ns in _RELEASES[year][2].values() for n in ns}
+    if len(expected) != lock["files"] or set(a["docs"]) != expected:
         raise ValueError("Wrong release inventory")
     base = b64decode(a["base"], validate=True)
     return base, a["docs"]
@@ -161,7 +184,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
