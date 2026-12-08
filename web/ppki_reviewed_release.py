@@ -154,7 +154,7 @@ _RANGES_BM3S = {'14': (73, 74, 75, 76, 77)}
 _CAT_BM3S = '502eb6d4dc74c2c334863338a90e207c0fd3a76c74f31c70f14e6064215a78ef'
 _LOCK_BM3S = {'cipher': 'dbcb74b2c3496a8a0834144ab9ddefccbe824ef277fe8f5af00374cebc934797', 'plain': '3d54851d0f8c2c99ee5d8138706087d919d1231c1f9619d6d5622ada3dc9105d', 'size': 345472, 'files': 5}
 LOCAL_SUBJECT_LABELS = {'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI': 'Pendidikan Sains, Sosial dan Alam Sekitar (PPKI)', 'PENDIDIKAN_MUZIK_PPKI': 'Pendidikan Muzik (PPKI)', 'PENDIDIKAN_ISLAM_PPKI': 'Pendidikan Islam (PPKI)', 'PENDIDIKAN_JASMANI_PPKI': 'Pendidikan Jasmani (PPKI)', 'PENDIDIKAN_SENI_KREATIF_PPKI': 'Pendidikan Seni Kreatif (PPKI)', 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI': 'Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)'}
-_NEW_LOCAL_TWO_REFLECTION = ('6pssas', '5pssas', '4moral', '3bmr', '3bmq', '3bmp', '2pj', '2psk', '4ptmk', '2pi', '3moral', '5ptmk', '6ptmk', '3pj', '3math', '4muz')
+_NEW_LOCAL_TWO_REFLECTION = ('6muz', '5muz', '6pssas', '5pssas', '4moral', '3bmr', '3bmq', '3bmp', '2pj', '2psk', '4ptmk', '2pi', '3moral', '5ptmk', '6ptmk', '3pj', '3math', '4muz')
 FLAG_BM3R = "CIKGULAJU_PPKI_BM3R_REVIEWED"
 KEY_BM3R = FLAG_BM3R + "_KEY"
 _RANGES_BM3R = {'15': (78, 79, 80, 81, 82)}
@@ -239,6 +239,18 @@ _RANGES_PSSAS6 = {'1': (1, 2, 3), '2': (4, 5, 6), '3': (7, 8, 9), '4': (10, 11, 
 _CAT_PSSAS6 = 'd0c8a33a562f5dc779790b71bd92cecd391b5a35ddc540fcb755286d7371544a'
 _LOCK_PSSAS6 = {'cipher': 'b87798f4533ba625356007a4bb1baedc6999d3a548f2b52039c62b728d24e164', 'plain': '52b9602a1e98410e4ac54f0c80212ad83c519c230203a4b58619fa619125de05', 'size': 85664, 'files': 25}
 
+FLAG_MUSIC5 = 'CIKGULAJU_PPKI_MUSIC5_REVIEWED'
+KEY_MUSIC5 = FLAG_MUSIC5 + "_KEY"
+_RANGES_MUSIC5 = {'1': (1, 2, 3, 4), '2': (5, 6, 7), '3': (8, 9), '4': (10, 11, 12), '5': (13, 14), '6': (15, 16)}
+_CAT_MUSIC5 = 'ad3e093c008bf79f708ec31ea8260f36e550395e86da0117ee2d25acddbefbb0'
+_LOCK_MUSIC5 = {'cipher': '46c3fbe0b51961b05b12285731724d1e4dc0aad4714d3d8d5ac2899c511f9512', 'plain': '0202bf6fedc14e3736002f8d5baa10af1ef1984b74d8d65854b73513afe76027', 'size': 68032, 'files': 16}
+
+FLAG_MUSIC6 = 'CIKGULAJU_PPKI_MUSIC6_REVIEWED'
+KEY_MUSIC6 = FLAG_MUSIC6 + "_KEY"
+_RANGES_MUSIC6 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8), '3': (9, 10, 11, 12), '4': (13, 14, 15), '5': (16, 17), '6': (18, 19)}
+_CAT_MUSIC6 = '055bb8c88aba3d2b2beda0ea3dbc379aa811e707500fef47ec271ffb24d4fe36'
+_LOCK_MUSIC6 = {'cipher': 'c28a548eb82594515331bd66d6abb7e316811c5695b66888ddf2a8a2dae8843a', 'plain': 'bb2ecfa0dc1c1e7c036be6fe074a5d786f09e58a775db89ec76e537a12ef7e59', 'size': 73904, 'files': 19}
+
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
@@ -270,12 +282,14 @@ _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              "3pj": (FLAG_PJ3, KEY_PJ3, _RANGES_PJ3, _LOCK_PJ3),
              "3math": (FLAG_MATH3, KEY_MATH3, _RANGES_MATH3, _LOCK_MATH3),
              "4muz": (FLAG_MUSIC4, KEY_MUSIC4, _RANGES_MUSIC4, _LOCK_MUSIC4),
+             "6muz": (FLAG_MUSIC6, KEY_MUSIC6, _RANGES_MUSIC6, _LOCK_MUSIC6),
+             "5muz": (FLAG_MUSIC5, KEY_MUSIC5, _RANGES_MUSIC5, _LOCK_MUSIC5),
              "6pssas": (FLAG_PSSAS6, KEY_PSSAS6, _RANGES_PSSAS6, _LOCK_PSSAS6),
              "5pssas": (FLAG_PSSAS5, KEY_PSSAS5, _RANGES_PSSAS5, _LOCK_PSSAS5),
              "4moral": (FLAG_MORAL4, KEY_MORAL4, _RANGES_MORAL4, _LOCK_MORAL4)}
-_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms", "3bmr", "3bmq", "3bmp"), (2, 'PENDIDIKAN_JASMANI_PPKI'): ('2pj',), (2, 'PENDIDIKAN_SENI_KREATIF_PPKI'): ('2psk',), (4, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('4ptmk',), (2, 'PENDIDIKAN_ISLAM_PPKI'): ('2pi',), (3, MORAL_SUBJECT): ('3moral',), (5, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('5ptmk',), (6, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('6ptmk',), (3, 'PENDIDIKAN_JASMANI_PPKI'): ('3pj',), (3, MATH_SUBJECT): ('3math',), (4, 'PENDIDIKAN_MUZIK_PPKI'): ('4muz',), (6, 'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI'): ('6pssas',), (5, 'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI'): ('5pssas',), (4, 'PENDIDIKAN_MORAL_PPKI'): ('4moral',)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw", "3bmv", "3bmu", "3bmt", "3bms", "3bmr", "3bmq", "3bmp"), (2, 'PENDIDIKAN_JASMANI_PPKI'): ('2pj',), (2, 'PENDIDIKAN_SENI_KREATIF_PPKI'): ('2psk',), (4, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('4ptmk',), (2, 'PENDIDIKAN_ISLAM_PPKI'): ('2pi',), (3, MORAL_SUBJECT): ('3moral',), (5, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('5ptmk',), (6, 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI'): ('6ptmk',), (3, 'PENDIDIKAN_JASMANI_PPKI'): ('3pj',), (3, MATH_SUBJECT): ('3math',), (4, 'PENDIDIKAN_MUZIK_PPKI'): ('4muz',), (6, 'PENDIDIKAN_MUZIK_PPKI'): ('6muz',), (5, 'PENDIDIKAN_MUZIK_PPKI'): ('5muz',), (6, 'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI'): ('6pssas',), (5, 'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI'): ('5pssas',), (4, 'PENDIDIKAN_MORAL_PPKI'): ('4moral',)}
 _LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3,
-                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W, "3bmv": _CAT_BM3V, "3bmu": _CAT_BM3U, "3bmt": _CAT_BM3T, "3bms": _CAT_BM3S, "3bmr": _CAT_BM3R, "3bmq": _CAT_BM3Q, "3bmp": _CAT_BM3P, "2pj": _CAT_PJ2, "2psk": _CAT_PSK2, "4ptmk": _CAT_PTMK4, "2pi": _CAT_PI2, "3moral": _CAT_MORAL3, "5ptmk": _CAT_PTMK5, "6ptmk": _CAT_PTMK6, "3pj": _CAT_PJ3, "3math": _CAT_MATH3, "4muz": _CAT_MUSIC4, "6pssas": _CAT_PSSAS6, "5pssas": _CAT_PSSAS5, "4moral": _CAT_MORAL4}
+                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W, "3bmv": _CAT_BM3V, "3bmu": _CAT_BM3U, "3bmt": _CAT_BM3T, "3bms": _CAT_BM3S, "3bmr": _CAT_BM3R, "3bmq": _CAT_BM3Q, "3bmp": _CAT_BM3P, "2pj": _CAT_PJ2, "2psk": _CAT_PSK2, "4ptmk": _CAT_PTMK4, "2pi": _CAT_PI2, "3moral": _CAT_MORAL3, "5ptmk": _CAT_PTMK5, "6ptmk": _CAT_PTMK6, "3pj": _CAT_PJ3, "3math": _CAT_MATH3, "4muz": _CAT_MUSIC4, "6muz": _CAT_MUSIC6, "5muz": _CAT_MUSIC5, "6pssas": _CAT_PSSAS6, "5pssas": _CAT_PSSAS5, "4moral": _CAT_MORAL4}
 
 def _release_id(selection):
     year = selection.get("year")
