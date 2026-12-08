@@ -127,6 +127,11 @@ KEY_BM3Z = FLAG_BM3Z + "_KEY"
 _RANGES_BM3Z = {'7': (35, 36, 37, 38, 39)}
 _CAT_BM3Z = '07387dea14c98ea0851f7bd8b03b64c6b7179d644f7e3543cd504758b482c032'
 _LOCK_BM3Z = {'cipher': 'c625309dcb8cb98eec9aa8e992c99b95bb3614e4c2e7b7eb267a70a79149c022', 'plain': '8c789b25487804ca4621bef3be46a0743b6b9c8e84f8b366c6330cfb9ecb2e6a', 'size': 117632, 'files': 5}
+FLAG_BM3W = "CIKGULAJU_PPKI_BM3W_REVIEWED"
+KEY_BM3W = FLAG_BM3W + "_KEY"
+_RANGES_BM3W = {'8': (40, 41, 42, 43, 44, 45), '9': (46, 47, 48, 49, 50, 51)}
+_CAT_BM3W = 'd6aaefe62d5ddd002a85b0fe86eed2a08612792c2053c449acb321e1da39e8e0'
+_LOCK_BM3W = {'cipher': '9df6e9c4802f4de4c74d4e133f640a8812387481864b57293a7713bd8d4daed1', 'plain': '1e76ad2be1e347c41324f55246576254015b2a155a2318e6fce2dace2baa3bff', 'size': 508000, 'files': 12}
 _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              4: (FLAG4, KEY4, RANGES4, _LOCK4), 5: (FLAG5, KEY5, RANGES5, _LOCK5),
              6: (FLAG6, KEY6, RANGES6, _LOCK6), "2en": (FLAG_EN, KEY_EN, _RANGES_EN, _LOCK_EN),
@@ -139,10 +144,11 @@ _RELEASES = {2: (FLAG, KEY, RANGES, _LOCK), 3: (FLAG3, KEY3, RANGES3, _LOCK3),
              "3bmx": (FLAG_BM3X, KEY_BM3X, _RANGES_BM3X, _LOCK_BM3X),
              "2moralz": (FLAG_MORAL2Z, KEY_MORAL2Z, _RANGES_MORAL2Z, _LOCK_MORAL2Z),
              "2moralw": (FLAG_MORAL2W, KEY_MORAL2W, _RANGES_MORAL2W, _LOCK_MORAL2W),
-             "3bmz": (FLAG_BM3Z, KEY_BM3Z, _RANGES_BM3Z, _LOCK_BM3Z)}
-_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz")}
+             "3bmz": (FLAG_BM3Z, KEY_BM3Z, _RANGES_BM3Z, _LOCK_BM3Z),
+             "3bmw": (FLAG_BM3W, KEY_BM3W, _RANGES_BM3W, _LOCK_BM3W)}
+_LOCAL_RELEASES = {(2, MORAL_SUBJECT): ("2moral", "2moralx", "2moralz", "2moralw"), (3, MALAY_SUBJECT): ("3bm", "3bmx", "3bmz", "3bmw")}
 _LOCAL_CATALOG_SHA = {"2moral": _CAT_MORAL2, "3bm": _CAT_BM3,
-                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z}
+                      "2moralx": _CAT_MORAL2X, "3bmx": _CAT_BM3X, "2moralz": _CAT_MORAL2Z, "2moralw": _CAT_MORAL2W, "3bmz": _CAT_BM3Z, "3bmw": _CAT_BM3W}
 
 def _release_id(selection):
     year = selection.get("year")
@@ -216,7 +222,7 @@ def local_catalog(year, subject):
     return rows
 
 
-@lru_cache(maxsize=7)
+@lru_cache(maxsize=8)
 def _local_catalog(ident):
     raw = Path(__file__).with_name(f"ppki_reviewed_{ident}_catalog.json").read_bytes()
     if len(raw) > 30_000 or sha256(raw).hexdigest() != _LOCAL_CATALOG_SHA[ident]:
@@ -227,14 +233,14 @@ def _local_catalog(ident):
     return rows
 
 
-@lru_cache(maxsize=16)
+@lru_cache(maxsize=17)
 def _assets(year):
     _, env_key, _, lock = _RELEASES[year]
     key = os.environ.get(env_key, "")
     if not re.fullmatch(r"[0-9a-f]{64}", key):
         raise ValueError("Missing release key")
     source = Path(__file__).with_name(f"ppki_reviewed_y{year}.b64").read_bytes()
-    if len(source) > 320000:
+    if len(source) > (820_000 if year == "3bmw" else 320_000):
         raise ValueError("Source size exceeded")
     encrypted = b64decode(b"".join(source.split()), validate=True)
     if len(encrypted) != lock["size"] or sha256(encrypted).hexdigest() != lock["cipher"]:
@@ -280,7 +286,7 @@ def _word(selection):
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
     reflection = clean_reflection(meta.get("reflection", ""))
-    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz") else 3):
+    for i in range(2 if release_id in ("2en", "2bm", "2math", "2bmx", "2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz", "3bmw") else 3):
         pat = rf"__CL_R{i}S__(.*?)__CL_R{i}E__"
         xml, count = re.subn(pat, lambda m: m.group(1) if not reflection else
                              (escape(" ".join(reflection.split())) if i == 0 else ""), xml, flags=re.S)
@@ -307,22 +313,48 @@ def document(selection, fmt):
         return BytesIO(word)
     # The two new cohorts use a slightly longer budget for the shared remote
     # converter. Preserve the existing budget for previously released cohorts.
-    if _release_id(selection) in {"2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz"}:
+    if _release_id(selection) in {"2moral", "3bm", "2moralx", "3bmx", "2moralz", "2moralw", "3bmz", "3bmw"}:
         return BytesIO(_pdf(word, timeout=29))
     return BytesIO(_pdf(word))
 
 
+
+_BM_BBM = {
+    ("7", "037"): ("3bmz", "Dua Sumber Bacaan"),
+    ("8", "041"): ("3bmw", "Resipi dan Catatan"),
+    ("8", "042"): ("3bmw", "Menu dan Label"),
+    ("8", "043"): ("3bmw", "Menu dan Label"),
+    ("8", "045"): ("3bmw", "Profil Rakan Rekaan"),
+    ("9", "047"): ("3bmw", "Kad Perkataan Permainan"),
+    ("9", "048"): ("3bmw", "Kad Frasa Permainan"),
+    ("9", "049"): ("3bmw", "Kad Perkataan Permainan"),
+}
+
+
+def bm_bbm_title(year, subject, unit, lesson):
+    if type(year) is not int or (year, subject) != (3, MALAY_SUBJECT):
+        return None
+    item = _BM_BBM.get((unit, lesson))
+    if not item:
+        return None
+    ident, title = item
+    flag, key, _, _ = _RELEASES[ident]
+    if os.getenv(flag) == "1" and re.fullmatch(r"[0-9a-f]{64}", os.getenv(key, "")):
+        return title
+    return None
+
+
 def bm_kesenian_bbm_available(year, subject, unit, lesson):
-    return ((year, subject, unit, lesson) == (3, MALAY_SUBJECT, "7", "037")
-            and os.getenv(FLAG_BM3Z) == "1"
-            and re.fullmatch(r"[0-9a-f]{64}", os.getenv(KEY_BM3Z, "")) is not None)
+    return bm_bbm_title(year, subject, unit, lesson) is not None
 
 
 def bm_kesenian_bbm(year, subject, unit, lesson, fmt):
     if fmt not in {"word", "pdf"} or not bm_kesenian_bbm_available(year, subject, unit, lesson):
         raise ValueError("No reviewed PPKI teaching aid for this selection")
-    _, _, sources = _assets("3bmz")
-    data = b64decode(sources[fmt], validate=True)
+    ident, _ = _BM_BBM[(unit, lesson)]
+    _, _, sources = _assets(ident)
+    source = sources if ident == "3bmz" else sources[lesson]
+    data = b64decode(source[fmt], validate=True)
     if not 8_000 <= len(data) <= 400_000 or not data.startswith(b"%PDF-" if fmt == "pdf" else b"PK\x03\x04"):
         raise ValueError("Unexpected teaching aid format")
     return data
