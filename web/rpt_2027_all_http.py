@@ -32,6 +32,7 @@ from web import kp2027_pj_sjkc_y1 as pj_sjkc
 from web import kp2027_math_sjkc_y1 as math_sjkc
 from web import kp2027_alam_sjkc_y1 as alam_sjkc
 from web import kp2027_bm_sjkc_y1 as bm_sjkc
+from web import rpt_kp2027_pj_sk as pj_sk
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -634,6 +635,13 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "93 PdP berpandukan buku teks SJKC; ikut jadual sekolah.",
                 "is_draft": True,
             })
+        if pj_sk.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code":pj_sk.CODE,"label":pj_sk.LABEL,"year":1,"pdf_ready":True,"docx_ready":True,
+                "download_enabled":True,"docx_download_enabled":bool(paid),"word_paid_only":True,
+                "kp2027_combined":True,"status":"RPT SEMAKAN PELAKSANAAN","is_draft":True,
+                "note":"64 sesi pengajaran dan 32 sesi pengukuhan; tarikh ikut jadual sekolah.",
+            })
         if bm_sjkc.enabled():
             data.setdefault("kp2027_rpt_available", []).append({
                 "code":bm_sjkc.CODE,"label":bm_sjkc.LABEL,"year":1,"pdf_ready":True,"docx_ready":True,
@@ -695,6 +703,31 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        if subject==pj_sk.CODE:
+            if fmt not in pj_sk.FORMATS or not pj_sk.enabled():
+                return jsonify({"error":"RPT Pendidikan Jasmani SK masih dalam semakan."}),404
+            paid_cover=_has_paid_access(account)
+            if fmt=="docx" and not paid_cover:
+                return jsonify({"error":"RPT Word hanya untuk pengguna berbayar aktif."}),403
+            try:
+                identity=None
+                if paid_cover:
+                    from web_v1_telegram_auth_routes import _config
+                    from web.rpt_school_cover import school_identity
+                    uid=account.get("telegram_user_id")
+                    if type(uid) is not int or uid<1:raise ValueError("Invalid account")
+                    identity=school_identity(_config(),uid,allow_teacher_only=True)
+                content,personalized=pj_sk.document(fmt,identity)
+                response=send_file(BytesIO(content),mimetype=pj_sk.FORMATS[fmt],as_attachment=True,
+                    download_name=pj_sk.FILENAME+"."+fmt,conditional=False)
+                response.headers["Cache-Control"]="private, no-store"
+                response.headers["X-RPT-QA-Status"]="SEMAKAN-PELAKSANAAN"
+                response.headers["X-RPT-Personalization-Allowed"]="1" if paid_cover else "0"
+                response.headers["X-RPT-Personalization-Applied"]="1" if personalized else "0"
+                response.headers["X-RPT-Output-SHA256"]=hashlib.sha256(content).hexdigest()
+                return response
+            except Exception:
+                return jsonify({"error":"RPT Pendidikan Jasmani SK belum dapat disediakan."}),503
         if subject in (bm_sjkc.CODE,moral_sjkc.CODE,pj_sjkc.CODE,math_sjkc.CODE,alam_sjkc.CODE):
             edition=bm_sjkc if subject==bm_sjkc.CODE else alam_sjkc if subject==alam_sjkc.CODE else math_sjkc if subject==math_sjkc.CODE else pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
             if not (bm_sjkc.enabled() if edition is bm_sjkc else os.environ.get(edition.RPT_FLAG)=="1") or fmt not in kp_ab.FORMATS:

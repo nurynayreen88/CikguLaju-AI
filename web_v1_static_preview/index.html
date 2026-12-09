@@ -3773,7 +3773,7 @@ async function loadRptCatalog(){
   // 56-source KSSR RPT catalog and its counters remain unchanged.
   if(Array.isArray(data.kp2027_rpt_available)){
    for(const item of data.kp2027_rpt_available){
-    if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","math_sjkc","alam_sjkc","bm_sjkc"].includes(item.code)||
+    if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","pj_sk","math_sjkc","alam_sjkc","bm_sjkc"].includes(item.code)||
        item.kp2027_combined!==true||
        item.year!==1||item.pdf_ready!==true||item.docx_ready!==true)continue;
     const entry={item:{code:item.code,label:item.label},year:item,curriculum:"kp2027"};
@@ -3800,7 +3800,7 @@ function rptChoice(){
 }
 function rptKP2027Choice(entry){
  return Boolean(entry?.year?.year===1&&entry.curriculum==="kp2027"&&
-  ["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","math_sjkc","alam_sjkc","bm_sjkc"].includes(entry.item.code)&&
+  ["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","pj_sk","math_sjkc","alam_sjkc","bm_sjkc"].includes(entry.item.code)&&
   entry.year.kp2027_combined===true&&entry.year.pdf_ready===true);
 }
 function rptKP2027Url(entry,fmt){
@@ -3814,6 +3814,7 @@ function rptKP2027DownloadName(entry,fmt){
  if(entry.item.code==="bm_sjkc")return "CIKGULAJU_KP2027_BM_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="math_sjkc")return "CIKGULAJU_KP2027_MATH_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="alam_sjkc")return "CIKGULAJU_KP2027_ALAM_SJKC_T1_RPT."+fmt;
+ if(entry.item.code==="pj_sk")return "CIKGULAJU_KP2027_PJ_SK_T1_RPT."+fmt;
  if(entry.item.code==="pj_sjkc")return "CIKGULAJU_KP2027_PJ_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="moral_sjkc")return "CIKGULAJU_KP2027_MORAL_SJKC_T1_RPT."+fmt;
  if(entry.item.code==="english_sjk")return "CIKGULAJU_RPT_KP2027_ENGLISH_SJK_YEAR1."+fmt;
