@@ -239,6 +239,38 @@
       "bbm_lessons": [
         "001"
       ]
+    },
+    {
+      "year": 3,
+      "count": 36,
+      "units": 12,
+      "flag": "CIKGULAJU_PPKI_PI3_REVIEWED",
+      "stem": "rpt_ppki_pendidikan_islam_ppki_t3",
+      "label": "Pendidikan Islam (PPKI)",
+      "pins": {
+        "docx": [
+          41360,
+          "839bdee9e7a4097d360c8868aa467c71e6f010d9430521204ce4c4bdd6ec4ae3",
+          "920210db281cb4e0667a6f012cd0bf987a46a06c0d33f9978d02ce8773421ac8"
+        ],
+        "pdf": [
+          206400,
+          "f1f8bcbd1c7601a26b43a409d1f6db61bc488f70f8cf7bd49b4deef1cc063903",
+          "22936c18a28feab83ca28957c3c40c5cbb09211a948fbd80806955e949b3c42b"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          39360,
+          "ed9f1760d68d1c852f9110e9b2e55ef838d678bb596256d1feb7d99a77172ce8",
+          "35de691a2d15102f252fba9d509c8be364884353fbc34714712b3f7068c30752"
+        ],
+        "pdf": [
+          155904,
+          "4685f8dcfd8e865906fd17c2587f7952e221c13d34bce79da6dc8e13f740ed52",
+          "b80d151ff94e0d3960df4d85a506736b088c9b6d3ed586d8634f26fa08036c2c"
+        ]
+      }
     }
   ],
   "bahasa_melayu_asas3m_ppki": [

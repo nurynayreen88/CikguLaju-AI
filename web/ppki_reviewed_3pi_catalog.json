@@ -1,0 +1,446 @@
+[
+  {
+    "value": "1.1",
+    "label": "Unit 1.1: Huruf Hijaiyyah Tunggal",
+    "unit_code": "1.1",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Kenal huruf tunggal berbaris satu di bawah",
+        "textbook_ref": "Buku Teks hlm. 1–4",
+        "standard_pembelajaran": "1.1.1 Mengenal huruf hijaiyyah tunggal alif hingga ya berbaris satu di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Kenal huruf tunggal berbaris satu di hadapan",
+        "textbook_ref": "Buku Teks hlm. 1–4",
+        "standard_pembelajaran": "1.1.1 Mengenal huruf hijaiyyah tunggal alif hingga ya berbaris satu di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Bunyikan huruf tunggal berbaris bawah dan hadapan",
+        "textbook_ref": "Buku Teks hlm. 5–9",
+        "standard_pembelajaran": "1.1.2 Membunyikan huruf hijaiyyah tunggal alif hingga ya berbaris satu di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "1.2",
+    "label": "Unit 1.2: Kalimah Tiga Huruf",
+    "unit_code": "1.2",
+    "lessons": [
+      {
+        "value": "004",
+        "label": "PdP 4 · Bunyikan huruf tunggal tiga tanda baris",
+        "textbook_ref": "Buku Teks hlm. 15–17, 22",
+        "standard_pembelajaran": "1.2.1 Membunyikan huruf hijaiyyah tunggal alif hingga ya berbaris satu di atas, di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Bunyikan tiga huruf tidak bersambung",
+        "textbook_ref": "Buku Teks hlm. 18–19",
+        "standard_pembelajaran": "1.2.2 Membunyikan tiga huruf tidak bersambung berbaris satu di atas, di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "006",
+        "label": "PdP 6 · Bunyikan kalimah tiga huruf bersambung",
+        "textbook_ref": "Buku Teks hlm. 20–23",
+        "standard_pembelajaran": "1.2.3 Membunyikan kalimah tiga huruf bersambung berbaris satu di atas, di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Bunyi dan baca kalimah bersambung dengan lancar",
+        "textbook_ref": "Buku Teks hlm. 24–27",
+        "standard_pembelajaran": "1.2.4 Membunyikan dan membaca kalimah tiga huruf bersambung berbaris satu di atas, di bawah dan di hadapan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2.1",
+    "label": "Unit 2.1: Bacaan Surah al-Masad",
+    "unit_code": "2.1",
+    "lessons": [
+      {
+        "value": "008",
+        "label": "PdP 8 · Baca kalimah pilihan daripada Surah al-Masad",
+        "textbook_ref": "Buku Teks hlm. 29–31",
+        "standard_pembelajaran": "2.1.1 Membaca kalimah-kalimah daripada Surah al-Masad.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Baca potongan ayat daripada Surah al-Masad",
+        "textbook_ref": "Buku Teks hlm. 32–33",
+        "standard_pembelajaran": "2.1.2 Membaca potongan ayat daripada Surah al-Masad.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Baca Surah al-Masad dengan teks dibuka",
+        "textbook_ref": "Buku Teks hlm. 34–38",
+        "standard_pembelajaran": "2.1.3 Membaca keseluruhan Surah al-Masad.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2.2",
+    "label": "Unit 2.2: Hafazan Surah al-Masad",
+    "unit_code": "2.2",
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Hafaz potongan daripada Surah al-Masad",
+        "textbook_ref": "Buku Teks hlm. 40–42",
+        "standard_pembelajaran": "2.2.1 Menghafaz potongan ayat daripada Surah al-Masad.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Perdengarkan hafazan Surah al-Masad",
+        "textbook_ref": "Buku Teks hlm. 42–48",
+        "standard_pembelajaran": "2.2.2 Menghafaz keseluruhan Surah al-Masad.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2.3",
+    "label": "Unit 2.3: Hafazan Surah al-Nasr",
+    "unit_code": "2.3",
+    "lessons": [
+      {
+        "value": "013",
+        "label": "PdP 13 · Hafaz potongan Surah al-Nasr",
+        "textbook_ref": "Buku Teks hlm. 49–51",
+        "standard_pembelajaran": "2.3.1 Menghafaz potongan ayat daripada Surah al-Nasr.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Hafaz keseluruhan Surah al-Nasr",
+        "textbook_ref": "Buku Teks hlm. 52–58",
+        "standard_pembelajaran": "2.3.2 Menghafaz keseluruhan Surah al-Nasr.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3.1",
+    "label": "Unit 3.1: Beriman kepada Allah SWT",
+    "unit_code": "3.1",
+    "lessons": [
+      {
+        "value": "015",
+        "label": "PdP 15 · Maksud beriman kepada Allah SWT",
+        "textbook_ref": "Buku Teks hlm. 59–61",
+        "standard_pembelajaran": "3.1.1 Menyatakan maksud beriman kepada Allah SWT.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Bukti kewujudan dan kekuasaan Allah SWT",
+        "textbook_ref": "Buku Teks hlm. 62–64",
+        "standard_pembelajaran": "3.1.2 Menyatakan bukti kewujudan dan kekuasaan Allah SWT.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Perihalkan bukti ciptaan Allah SWT",
+        "textbook_ref": "Buku Teks hlm. 61, 65–66",
+        "standard_pembelajaran": "3.1.3 Memerihalkan bukti ciptaan Allah SWT.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3.2",
+    "label": "Unit 3.2: Beriman kepada Malaikat",
+    "unit_code": "3.2",
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Pengertian malaikat dan hukum mempercayainya",
+        "textbook_ref": "Buku Teks hlm. 71–73",
+        "standard_pembelajaran": "3.2.1 Menyatakan pengertian malaikat dan hukum mempercayainya.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Nama sepuluh malaikat yang perlu diketahui",
+        "textbook_ref": "Buku Teks hlm. 74–75",
+        "standard_pembelajaran": "3.2.2 Menyebut nama sepuluh malaikat yang perlu diketahui.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Tugas sepuluh malaikat yang perlu diketahui",
+        "textbook_ref": "Buku Teks hlm. 77–79",
+        "standard_pembelajaran": "3.2.3 Menerangkan tugas sepuluh malaikat yang perlu diketahui.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3.3",
+    "label": "Unit 3.3: Beriman kepada Kitab",
+    "unit_code": "3.3",
+    "lessons": [
+      {
+        "value": "021",
+        "label": "PdP 21 · Pengertian beriman kepada kitab",
+        "textbook_ref": "Buku Teks hlm. 83–85",
+        "standard_pembelajaran": "3.3.1 Menyatakan pengertian beriman kepada kitab.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Empat kitab suci yang diwahyukan",
+        "textbook_ref": "Buku Teks hlm. 84–86",
+        "standard_pembelajaran": "3.3.2 Menamakan empat kitab suci yang diwahyukan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Hukum beriman kepada kitab al-Quran",
+        "textbook_ref": "Buku Teks hlm. 87–88",
+        "standard_pembelajaran": "3.3.3 Menyatakan hukum beriman kepada kitab al-Quran.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Al-Quran sebagai panduan hidup",
+        "textbook_ref": "Buku Teks hlm. 87–92",
+        "standard_pembelajaran": "3.3.4 Menjelaskan al-Quran sebagai panduan hidup.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4.1",
+    "label": "Unit 4.1: Bacaan dan Perlakuan Solat",
+    "unit_code": "4.1",
+    "lessons": [
+      {
+        "value": "025",
+        "label": "PdP 25 · Hafal bacaan wajib solat mengikut sumber kelas",
+        "textbook_ref": "Buku Teks hlm. 93–102",
+        "standard_pembelajaran": "4.1.1 Menghafal bacaan yang wajib dalam solat.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Tunjuk perlakuan solat mengikut urutan",
+        "textbook_ref": "Buku Teks hlm. 95–102",
+        "standard_pembelajaran": "4.1.2 Menunjukkan perlakuan solat.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Terangkan kebaikan menunaikan solat",
+        "textbook_ref": "Buku Teks hlm. 103–106",
+        "standard_pembelajaran": "4.1.3 Menerangkan kebaikan menunaikan solat.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5.1",
+    "label": "Unit 5.1: Adab terhadap Guru",
+    "unit_code": "5.1",
+    "lessons": [
+      {
+        "value": "028",
+        "label": "PdP 28 · Maksud beradab terhadap guru",
+        "textbook_ref": "Buku Teks hlm. 107–110",
+        "standard_pembelajaran": "5.1.1 Menyatakan pengertian adab terhadap guru.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Lakonkan contoh adab terhadap guru",
+        "textbook_ref": "Buku Teks hlm. 109–112",
+        "standard_pembelajaran": "5.1.2 Menyebut contoh-contoh adab terhadap guru.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Jelaskan kelebihan beradab terhadap guru",
+        "textbook_ref": "Buku Teks hlm. 112–118",
+        "standard_pembelajaran": "5.1.3 Menjelaskan kelebihan beradab terhadap guru.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5.2",
+    "label": "Unit 5.2: Adab terhadap Rakan",
+    "unit_code": "5.2",
+    "lessons": [
+      {
+        "value": "031",
+        "label": "PdP 31 · Maksud adab terhadap rakan",
+        "textbook_ref": "Buku Teks hlm. 119–121",
+        "standard_pembelajaran": "5.2.1 Menyatakan pengertian adab terhadap rakan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Sebut dan tunjuk contoh adab terhadap rakan",
+        "textbook_ref": "Buku Teks hlm. 122–123",
+        "standard_pembelajaran": "5.2.2 Menyebut contoh-contoh adab terhadap rakan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Jelaskan kelebihan beradab terhadap rakan",
+        "textbook_ref": "Buku Teks hlm. 124–125",
+        "standard_pembelajaran": "5.2.2 Menjelaskan kelebihan adab terhadap rakan.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6.1",
+    "label": "Unit 6.1: Kisah Penyusuan Nabi Muhammad SAW",
+    "unit_code": "6.1",
+    "lessons": [
+      {
+        "value": "034",
+        "label": "PdP 34 · Nama ibu susuan Nabi Muhammad SAW",
+        "textbook_ref": "Buku Teks hlm. 129–132",
+        "standard_pembelajaran": "6.1.1 Menyebut nama ibu susuan Nabi Muhammad SAW.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Nyatakan peristiwa penyusuan Nabi Muhammad SAW",
+        "textbook_ref": "Buku Teks hlm. 132–134",
+        "standard_pembelajaran": "6.1.2 Menyatakan peristiwa penyusuan Nabi Muhammad SAW.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Pengajaran daripada kisah penyusuan Nabi Muhammad SAW",
+        "textbook_ref": "Buku Teks hlm. 134–138",
+        "standard_pembelajaran": "6.1.3 Menyatakan pengajaran daripada peristiwa penyusuan Nabi Muhammad SAW.",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
