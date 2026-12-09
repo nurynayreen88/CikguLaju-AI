@@ -22,7 +22,7 @@ class SJKApproved(TestCase):
                   32:{"telegram_user_id":32,"authenticated":True,"rakan_pembangun":True}}
         cfg={"CIKGULAJU_WEB_SESSION_SECRET":secret,"account_backend":"supabase"}
         identity={"school":"Sekolah Ujian CikguLaju","teacher":"Nurul Maisarah Ahmad"}
-        with patch.dict(os.environ,{m.FLAG:"1","CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS":"1"}), \
+        with patch.dict(os.environ,{m.FLAG:"1","CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS":"1","CIKGULAJU_RPT_SJK_BM_EXPANDED":"0"}), \
             patch("web_v1_telegram_auth_routes._config",return_value=cfg), \
             patch("web_v1_telegram_auth_routes._lookup",side_effect=lambda _,uid:profiles.get(uid)), \
             patch("web.rpt_school_cover.school_identity",return_value=identity):
@@ -65,3 +65,4 @@ class SJKApproved(TestCase):
                             self.assertTrue(y.tables)
                             self.assertEqual([t._tbl.xml for t in x.tables[-len(y.tables):]],[t._tbl.xml for t in y.tables])
                             self.assertTrue(any(p.text==NOTE for p in y.paragraphs))
+

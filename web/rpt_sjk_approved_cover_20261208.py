@@ -186,14 +186,14 @@ def _floating(d,png):
     return p._p
 
 
-def _word(raw,key,fields):
+def _word(raw,key,fields,*,expanded_bm=False):
     import fitz
     from docx import Document
     from docx.oxml.ns import qn
     from docx.shared import Pt
 
     school,slug,year=key
-    if school=="sjkc" and slug=="bahasa-melayu" and year in (3,4,5,6) and os.environ.get("CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS")=="1":
+    if not expanded_bm and school=="sjkc" and slug=="bahasa-melayu" and year in (3,4,5,6) and os.environ.get("CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS")=="1":
         from web.rpt_sjk_word_header_repair import repair
         raw=repair(year,raw)
     with fitz.open() as front:
@@ -254,9 +254,21 @@ def revised_download(raw,key,fmt,account,filename):
             return None
         identity=school_identity(cfg,account["telegram_user_id"],allow_teacher_only=True) or {}
         fields=_identity_fields(identity)
-        output=_pdf(raw,key,fields) if fmt=="pdf" else _word(raw,key,fields)
+        expanded=False
+        output=None
+        if os.environ.get("CIKGULAJU_RPT_SJK_BM_EXPANDED","1")=="1" and key[:2]==("sjkc","bahasa-melayu"):
+            try:
+                from web.rpt_sjk_bm_expanded_20261209 import revised_pair
+                source=_ASSET.parent.parent/"sjkc"/"bahasa_melayu"/f"RPT_2027_Bahasa_Melayu_SJK_Tahun_{key[-1]}.{fmt}"
+                output=revised_pair(source,key,fmt,fields)
+                expanded=True
+            except Exception:
+                _LOG.warning("Expanded SJK BM pair not verified; preserving the existing download")
+        if output is None:
+            output=_pdf(raw,key,fields) if fmt=="pdf" else _word(raw,key,fields)
         response=send_file(BytesIO(output),mimetype="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document",as_attachment=True,conditional=False,download_name=filename)
         response.headers["Cache-Control"]="private, no-store"
+        if expanded:response.headers["X-RPT-BM-SJK-Layout"]="grouped-standards-v1"
         response.headers["X-RPT-Source-SHA256"]=sha256(output).hexdigest()
         response.headers["X-RPT-Original-Source-SHA256"]=ENTRIES[key][3][fmt]
         if fmt=="pdf":
@@ -271,3 +283,4 @@ def revised_download(raw,key,fmt,account,filename):
     except Exception:
         _LOG.warning("Approved SJK cover unavailable; preserving existing download")
         return None
+
