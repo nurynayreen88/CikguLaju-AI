@@ -6,6 +6,9 @@ on:
       - 'web/rpt_kp_basic_approved_cover_20261208.py'
       - 'web/rpt_2027_all_http.py'
       - 'tests/test_sjk_approved_rpt_cover_20261208.py'
+      - 'tests/test_sjk_bm_expanded_20261209.py'
+      - 'web/rpt_sjk_bm_expanded_20261209.py'
+      - 'rpt_2027/sjk_bm_layout/**'
       - 'tests/test_kp_basic_approved_cover_20261208.py'
       - 'rpt_2027/sjk_covers/**'
       - 'rpt_2027/kp_rbt_covers/**'
@@ -23,4 +26,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install Flask requests python-docx reportlab PyMuPDF Pillow pypdf
-      - run: python -m unittest tests.test_sjk_approved_rpt_cover_20261208 tests.test_kp_basic_approved_cover_20261208 tests.test_web_rpt2027_56_release_catalog -v
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation2
+      - run: python -m unittest tests.test_sjk_bm_expanded_20261209 tests.test_sjk_approved_rpt_cover_20261208 tests.test_kp_basic_approved_cover_20261208 tests.test_web_rpt2027_56_release_catalog -v
