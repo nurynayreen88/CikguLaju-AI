@@ -1,6 +1,8 @@
+from collections import Counter
 from hashlib import sha256
 from io import BytesIO
 import os
+import re
 from unicodedata import normalize
 import unittest
 from unittest.mock import patch
@@ -73,18 +75,28 @@ class ApprovedCoverTest(unittest.TestCase):
                         self.assertEqual(self.identity["teacher"] in text,uid==12)
                         self.assertEqual(bool(fresh[0].get_image_info()),uid==12)
                         self.assertEqual(len(fresh),len(orig))
+                        removed=0
                         for i,p in enumerate(orig):
                             if not i:continue
                             q=fresh[i]
-                            self.assertEqual(p.get_text(),q.get_text())
-                            self.assertEqual(p.get_pixmap().digest,q.get_pixmap().digest)
+                            if key in approved._SEQUENCE_COUNTS and "Lesson / Unit" in p.get_text():
+                                expected,count=re.subn(r"(?m)^Lesson [0-9]{2,3} +","",p.get_text())
+                                removed+=count
+                                expected=expected.replace("Lesson / Unit","Topic / Unit")
+                                self.assertEqual(Counter(expected.split()),Counter(q.get_text().split()))
+                                self.assertEqual(p.rect,q.rect)
+                            else:
+                                self.assertEqual(p.get_text(),q.get_text())
+                                self.assertEqual(p.get_pixmap().digest,q.get_pixmap().digest)
                             def links(d):
                                 return [{k:v for k,v in l.items() if k not in ("id","xref")} for l in d.get_links()]
                             self.assertEqual(links(p),links(q))
+                        if key in approved._SEQUENCE_COUNTS:
+                            self.assertEqual(removed,approved._SEQUENCE_COUNTS[key])
                         if uid==12: total+=len(orig)-1
         self.assertGreater(total,115)
 
-    def test_word_only_replaces_first_cover_media(self):
+    def test_word_only_replaces_first_cover_media_and_eligible_labels(self):
         for key in approved.PINS:
             code,year=key.split(":")
             url=f"/api/rpt/2027/all/{code}/{year}.docx"
@@ -101,9 +113,24 @@ class ApprovedCoverTest(unittest.TestCase):
                 with ZipFile(BytesIO(before.data)) as a,ZipFile(BytesIO(after.data)) as b:
                     self.assertEqual(a.namelist(),b.namelist())
                     changed=[n for n in a.namelist() if n!="docProps/core.xml" and a.read(n)!=b.read(n)]
-                    self.assertEqual(len(changed),1,changed)
-                    self.assertTrue(changed[0].startswith("word/media/") and changed[0].endswith(".png"))
-                    self.assertEqual(a.read("word/document.xml"),b.read("word/document.xml"))
+                    cover_files=[n for n in changed if n.startswith("word/media/") and n.endswith(".png")]
+                    self.assertEqual(len(cover_files),1,changed)
+                    if key not in approved._SEQUENCE_COUNTS:
+                        self.assertEqual(changed,cover_files)
+                        continue
+                    self.assertEqual(set(changed),set(cover_files+["word/document.xml"]))
+                    from lxml import etree
+                    w={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+                    a_pars,b_pars=([ "".join(el.xpath(".//w:t/text()",namespaces=w))
+                                    for el in etree.fromstring(z.read("word/document.xml")).xpath(".//w:p",namespaces=w)]
+                                   for z in (a,b))
+                    self.assertEqual(len(a_pars),len(b_pars))
+                    changes=[(l,r) for l,r in zip(a_pars,b_pars) if l!=r]
+                    self.assertEqual(sum(bool(re.match(r"^Lesson [0-9]{2,3} ",l)) for l,_ in changes),
+                                     approved._SEQUENCE_COUNTS[key])
+                    for l,r in changes:
+                        self.assertEqual(r,"Topic / Unit" if l=="Lesson / Unit" else
+                                         re.sub(r"^Lesson [0-9]{2,3} +","",l))
 
     def test_legacy_variant_and_profile_failure_keep_original_response(self):
         self.login(12)
