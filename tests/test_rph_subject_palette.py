@@ -44,3 +44,18 @@ class TestSubjectPalette(unittest.TestCase):
         data,_=fixture()
         with patch.dict(os.environ,{colors.FLAG:""}):
             self.assertIs(data,colors.recolor_rph(data,"ENGLISH",("E9F2FB",)))
+
+    def test_rolled_out_only_for_exact_production_service_and_branch(self):
+        with patch.dict(os.environ, {
+            "RENDER_SERVICE_ID":"srv-dbm5go8u01pc738f40cg",
+            "RENDER_GIT_BRANCH":"production/cikgulaju-web-20261105",
+        }, clear=True):
+            self.assertTrue(colors.enabled())
+            with patch.dict(os.environ, {colors.FLAG:"0"}):
+                self.assertFalse(colors.enabled())
+            with patch.dict(os.environ, {"RENDER_GIT_BRANCH":"preview"}):
+                self.assertFalse(colors.enabled())
+            with patch.dict(os.environ, {"RENDER_SERVICE_ID":"srv-staging"}):
+                self.assertFalse(colors.enabled())
+        with patch.dict(os.environ, {}, clear=True):
+            self.assertFalse(colors.enabled())

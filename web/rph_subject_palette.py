@@ -64,7 +64,13 @@ _FILL = re.compile(rb"""(\bw:fill\s*=\s*)(["'])([0-9a-fA-F]{6})\2""")
 
 
 def enabled():
-    return os.getenv(FLAG) == "1"
+    override = os.getenv(FLAG)
+    if override is not None:
+        return override == "1"
+    # No new Render environment slot is required. Local/test/staging remain off.
+    # An explicit override takes priority, or revert this scope to roll back.
+    return (os.getenv("RENDER_SERVICE_ID") == "srv-dbm5go8u01pc738f40cg"
+            and os.getenv("RENDER_GIT_BRANCH") == "production/cikgulaju-web-20261105")
 
 
 def subject_color(subject):
