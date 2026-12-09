@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'web/rpt_2027_all_http.py'
+      - 'web/rpt_ppki_reviewed_metadata.json'
+      - 'tests/test_ppki_web.py'
       - 'web/rpt_ppki_cover_20261208.py'
       - 'rpt_2027/ppki_covers/**'
       - 'tests/test_rpt_ppki_approved_cover_20261208.py'
