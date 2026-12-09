@@ -153,7 +153,7 @@ KEY_BM3S = FLAG_BM3S + "_KEY"
 _RANGES_BM3S = {'14': (73, 74, 75, 76, 77)}
 _CAT_BM3S = '502eb6d4dc74c2c334863338a90e207c0fd3a76c74f31c70f14e6064215a78ef'
 _LOCK_BM3S = {'cipher': 'dbcb74b2c3496a8a0834144ab9ddefccbe824ef277fe8f5af00374cebc934797', 'plain': '3d54851d0f8c2c99ee5d8138706087d919d1231c1f9619d6d5622ada3dc9105d', 'size': 345472, 'files': 5}
-LOCAL_SUBJECT_LABELS = {'BAHASA_INGGERIS_PPKI': 'Bahasa Inggeris (PPKI)', 'KEMAHIRAN_HIDUP_ASAS_PPKI': 'Kemahiran Hidup Asas (PPKI)', 'PENDIDIKAN_SENI_VISUAL_PPKI': 'Pendidikan Seni Visual (PPKI)', 'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI': 'Pendidikan Sains, Sosial dan Alam Sekitar (PPKI)', 'PENDIDIKAN_MUZIK_PPKI': 'Pendidikan Muzik (PPKI)', 'PENDIDIKAN_ISLAM_PPKI': 'Pendidikan Islam (PPKI)', 'PENDIDIKAN_JASMANI_PPKI': 'Pendidikan Jasmani (PPKI)', 'PENDIDIKAN_SENI_KREATIF_PPKI': 'Pendidikan Seni Kreatif (PPKI)', 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI': 'Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)'}
+LOCAL_SUBJECT_LABELS = {'KEMAHIRAN_HIDUP_ASAS_PPKI': 'Kemahiran Hidup Asas (PPKI)', 'PENDIDIKAN_SENI_VISUAL_PPKI': 'Pendidikan Seni Visual (PPKI)', 'PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI': 'Pendidikan Sains, Sosial dan Alam Sekitar (PPKI)', 'PENDIDIKAN_MUZIK_PPKI': 'Pendidikan Muzik (PPKI)', 'PENDIDIKAN_ISLAM_PPKI': 'Pendidikan Islam (PPKI)', 'PENDIDIKAN_JASMANI_PPKI': 'Pendidikan Jasmani (PPKI)', 'PENDIDIKAN_SENI_KREATIF_PPKI': 'Pendidikan Seni Kreatif (PPKI)', 'PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI': 'Pendidikan Teknologi Maklumat dan Komunikasi (PPKI)'}
 _NEW_LOCAL_TWO_REFLECTION = ('3en', '5moral', '6kha', '5kha', '3psk', '6psv', '5psv', '6muz', '5muz', '6pssas', '5pssas', '4moral', '3bmr', '3bmq', '3bmp', '2pj', '2psk', '4ptmk', '2pi', '3moral', '5ptmk', '6ptmk', '3pj', '3math', '4muz')
 FLAG_BM3R = "CIKGULAJU_PPKI_BM3R_REVIEWED"
 KEY_BM3R = FLAG_BM3R + "_KEY"
@@ -291,7 +291,7 @@ FLAG_EN3 = 'CIKGULAJU_PPKI_EN3_REVIEWED'
 KEY_EN3 = FLAG_EN3 + "_KEY"
 _RANGES_EN3 = {'1': (1, 2, 3, 4, 5, 6), '2': (7, 8, 9, 10, 11), '3': (12, 13, 14, 15, 16), '4': (17, 18, 19, 20, 21, 22), '5': (23, 24, 25, 26, 27, 28), '6': (29, 30, 31, 32, 33, 34, 35), '7': (36, 37, 38, 39, 40, 41), '8': (42, 43, 44, 45, 46), '9': (47, 48, 49, 50, 51), '10': (52, 53, 54, 55, 56), '11': (57, 58, 59, 60, 61), '12': (62, 63, 64, 65, 66, 67)}
 _CAT_EN3 = '4dfbf807292e7e4d974de4e8b5e1c5e15089e2be108a4aaa1bf4b64f2b687ab8'
-_LOCK_EN3 = {'cipher': '5fb1a9ba181e7a91eacfb495fba2d34801c378ec4a35d5b5b93326c44fb3ab96', 'plain': '570a957c05790b81a3134114cdbf0696f737fa59383da3a8af1334ef532b7a35', 'size': 142992, 'files': 67}
+_LOCK_EN3 = {'cipher': 'cac41cc515559d2d5630acde0b461acd20a41c4ffd4f9efaf0020696650e5a09', 'plain': '3b2a21ec13bb07e70518980f30ab88eae20342720f7da72cd49b3d88befb462b', 'size': 142992, 'files': 67}
 
 _RELEASES = { '2en010': ('CIKGULAJU_PPKI_EN2_SP322_REVIEWED', 'CIKGULAJU_PPKI_EN2_SP322_REVIEWED_KEY', {'3': (10,)}, {'size': 38128, 'cipher': 'b0bedbb58f9d2c3aa18d1feb201bfdc3a3fef08b26c3a1a17dad232c89ddcc00', 'plain': 'a6ca91341b98ba07c85e6b1cb11c1c55c639ce286326529acfa9caa06c332b3f', 'files': 1}),
      '2bmx086': ('CIKGULAJU_PPKI_BM2_SP324_REVIEWED', 'CIKGULAJU_PPKI_BM2_SP324_REVIEWED_KEY', {'17': (86,)}, {'size': 38032, 'cipher': '07bca81e604899342e03847aa778c666fc076084583594f2e755ffbc050fcc3b', 'plain': 'e33abd653bd73a43f9f1ea570ea9dab81907be86b59405e7e717affc1a780156', 'files': 1}),

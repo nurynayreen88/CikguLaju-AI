@@ -777,25 +777,25 @@
       "pins": {
         "docx": [
           45312,
-          "52260a319110537c7b98f86fbfbf280dfead7eb69f66b2c4648c77487438437b",
-          "5623081b5ee2e73dd67ab129e4564d06fb9f0afd2bbe4521065f1f788173eb84"
+          "3c87703dc885cdeb7637cedecad193af8d56f14aae559d76f61d356c94170a3d",
+          "b2233a531fda8ff77cb02353af75686dc5e18c48686a61c74fbeb609b65ff069"
         ],
         "pdf": [
           306112,
-          "c7daedf02512ac884b31bd6b3680353f83a2e4ddc639c94b9ebfc068a466b007",
-          "f6e55efc1dbe3a0ffd76c21b35a855c5a6980c137d507870c7d9f9873de11e9d"
+          "aef5699ccb21b8701f1bbdae29c535cd4a8c7cd4204ec7c492282b68205ce46c",
+          "2e2ebd7f56152d15b6c72309352f5f93256c8e6f1e2457c85f873415a3a9a1e0"
         ]
       },
       "bbm_pins": {
         "docx": [
           41744,
-          "62fe1acf93f67f7c4655926715004e07766202581bca1326162b33e4d2c2e425",
-          "65e8b3937eecfe1b5cd830a9af48a3a45910354fa1cb67f098da7a60bf820ba0"
+          "5e3f803001d5d89d94396f199e4fb5e14d31addc9637855d3580015ff0142aa6",
+          "87b713bdc1b3c541a9bd1ab1800832c959edc6543db29d891e9490562a5005ac"
         ],
         "pdf": [
           222592,
-          "245f2b1b045fe4d751e6b377aa921fd4d6e929f1ea2955f229b127f2f4815525",
-          "b399aa3c142e3b0c9760d9000c8da26c89c2dd475cae03544f51e85abf8d11a7"
+          "0f43c1e1ea59af28c84c95a2648774eb0e1dafdea6846c560228ea09f0603d49",
+          "35d37966a2c3061279a91bf93a98f412162e08540bed767e85df0b716b8be732"
         ]
       }
     }

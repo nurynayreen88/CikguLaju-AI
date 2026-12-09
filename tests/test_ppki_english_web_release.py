@@ -40,6 +40,29 @@ class TestPPKIEnglishWebRelease(unittest.TestCase):
                 ppki, "_request", side_effect=ppki.NativeRPHUnavailable("unavailable")):
             self.assertEqual(ppki.get_options("subjects", 2), legacy["subjects"])
 
+    def test_year_three_local_english_does_not_shadow_year_two(self):
+        legacy = {"subjects": [{"value": ppki.SUBJECT, "label": "Pengurusan Kehidupan"}]}
+        local = [{"value": "1", "label": "Hello Again",
+                  "lessons": [{"value": "001", "label": "School greetings"}]}]
+
+        def local_source(year, subject):
+            return local if (year, subject) == (3, ppki.ENGLISH_SUBJECT) else []
+
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", side_effect=local_source), patch.object(
+                ppki, "_request", return_value=json.dumps(source()).encode()):
+            for year, title in ((2, "Welcome Back"), (3, "Hello Again")):
+                self.assertEqual([x["value"] for x in ppki.get_options("subjects", year)],
+                                 [ppki.ENGLISH_SUBJECT, ppki.SUBJECT])
+                self.assertEqual(ppki.get_options("units", year, ppki.ENGLISH_SUBJECT),
+                                 [{"value": "1", "label": title}])
+                self.assertEqual(ppki.validate_selection(year, ppki.ENGLISH_SUBJECT, "1", "001")["value"], "001")
+            self.assertNotIn(ppki.ENGLISH_SUBJECT, [x["value"] for x in ppki.get_options("subjects", 4)])
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", return_value=[]):
+            self.assertEqual(ppki.get_options("subjects", 3), legacy["subjects"])
+            self.assertEqual(ppki.get_options("units", 3, ppki.ENGLISH_SUBJECT), [])
+
     def test_existing_download_gate(self):
         app = Flask(__name__)
         app.register_blueprint(rph.create_blueprint())
