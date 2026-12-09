@@ -1,0 +1,27 @@
+name: RPH subject palette KSSR Word and PDF
+on:
+  pull_request:
+    paths:
+      - 'web/english_native_relayout_20261207.py'
+      - 'web/math_sk_5p_candidate_render.py'
+      - 'web/math_sk_5p_y56_private.py'
+      - 'tools/science_5p_web_integration_qa_20261128.py'
+      - 'tests/test_english_y2_native_relayout_20261207.py'
+      - '.github/workflows/rph-subject-palette-legacy-word-pdf-qa.yml'
+permissions:
+  contents: read
+jobs:
+  word-pdf-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - run: pip install Flask python-docx pypdf PyMuPDF Pillow reportlab requests
+      - run: |
+          for test in test_english_y2_native_relayout_20261207 test_science_5p_web_integration_qa_20261128 test_math_sk_5p_candidate_web test_math_sk_5p_y56_private test_math_sk_5p_y56_release_rehearsal; do
+            python -m unittest discover -s tests -p "$test.py" -v || exit 1
+          done
