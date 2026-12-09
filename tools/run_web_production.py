@@ -604,6 +604,7 @@ def _reviewed_ppki_smoke():
         ('BAHASA_INGGERIS_PPKI', 4, '1', '001', 'PPKI_EN_Y4'),
         ('BAHASA_INGGERIS_PPKI', 5, '1', '001', 'PPKI_EN_Y5'),
         ('BAHASA_INGGERIS_PPKI', 6, '1', '001', 'PPKI_EN_Y6'),
+        ('BAHASA_MELAYU_PPKI', 5, '1', '001', 'PPKI_BM_Y5'),
         ('PENDIDIKAN_MUZIK_PPKI', 4, '1', '001', 'PPKI_MUZ_Y4'),
         ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
         ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),

@@ -760,3 +760,21 @@ class PpkiWebTest(unittest.TestCase):
         self.assertEqual(selection.status_code, 503)
         response = self.client.get("/api/rpt/2027/catalog")
         self.assertNotIn(ppki.RPT_CODE, [s["code"] for s in response.json["subjects"]])
+
+    def test_year_five_malay_routes_to_reviewed_local_catalog(self):
+        sample = [{"value": "1", "label": "Sayang Semua", "lessons": [
+            {"value": "001", "label": "Dengar dan respons", "formats": ["word", "pdf"]},
+        ]}]
+
+        def local(year, subject):
+            return sample if (year, subject) == (5, ppki.MALAY_SUBJECT) else []
+
+        with patch.object(ppki, "local_catalog", side_effect=local):
+            choices = self.client.get("/api/options", query_string={
+                "kind": "pdp", "year": 5, "subject": ppki.MALAY_SUBJECT, "unit": "1",
+            })
+            self.assertEqual(choices.status_code, 200)
+            self.assertEqual([row["value"] for row in choices.json], ["001"])
+            self.assertEqual(ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "001")["value"], "001")
+            with self.assertRaises(ValueError):
+                ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "999")

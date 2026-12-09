@@ -1,0 +1,1016 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Sayang Semua",
+    "unit_code": "1",
+    "theme": "Kekeluargaan",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Dengar dan sebut frasa nama persediaan majlis",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "standard_pembelajaran": "1.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Baca frasa kerja dalam situasi majlis",
+        "textbook_ref": "Buku Teks hlm. 4",
+        "standard_pembelajaran": "2.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Fahami frasa kerja aktiviti bersama",
+        "textbook_ref": "Buku Teks hlm. 5",
+        "standard_pembelajaran": "2.1.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Tulis kemas frasa adjektif",
+        "textbook_ref": "Buku Teks hlm. 6–7",
+        "standard_pembelajaran": "3.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Tutur dialog bandingan semacam",
+        "textbook_ref": "Buku Teks hlm. 8",
+        "standard_pembelajaran": "4.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Kampung Datuk",
+    "unit_code": "2",
+    "theme": "Kekeluargaan",
+    "lessons": [
+      {
+        "value": "006",
+        "label": "PdP 6 · Dengar dan sebut frasa nama di kampung",
+        "textbook_ref": "Buku Teks hlm. 9",
+        "standard_pembelajaran": "1.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Dengar dan sebut ayat tunggal rutin",
+        "textbook_ref": "Buku Teks hlm. 10",
+        "standard_pembelajaran": "1.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Baca frasa tentang tempat dan arah",
+        "textbook_ref": "Buku Teks hlm. 11–12",
+        "standard_pembelajaran": "2.1.1(i); 2.1.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Baca pelbagai ayat daripada pengalaman di kampung",
+        "textbook_ref": "Buku Teks hlm. 13–14",
+        "standard_pembelajaran": "2.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Tulis frasa dan ayat tunggal dengan kemas",
+        "textbook_ref": "Buku Teks hlm. 15–16",
+        "standard_pembelajaran": "3.1.1(i); 3.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Mengunjungi Keluarga Pak Long",
+    "unit_code": "3",
+    "theme": "Kekeluargaan",
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Dengar ayat dan jawab soalan bercapah",
+        "textbook_ref": "Buku Teks hlm. 17–18",
+        "standard_pembelajaran": "1.1.1(ii); 1.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Baca dan fahami frasa berkaitan bot dan rekreasi",
+        "textbook_ref": "Buku Teks hlm. 19",
+        "standard_pembelajaran": "2.1.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Baca dan fahami ayat tentang perkhemahan rekaan",
+        "textbook_ref": "Buku Teks hlm. 20–21",
+        "standard_pembelajaran": "2.1.1(ii); 2.1.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "014",
+        "label": "PdP 14 · Tulis ayat tunggal tentang masa lapang",
+        "textbook_ref": "Buku Teks hlm. 22–23",
+        "standard_pembelajaran": "3.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Guna simpulan bahasa dalam dialog",
+        "textbook_ref": "Buku Teks hlm. 24",
+        "standard_pembelajaran": "4.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Kenal pasti kata nama am",
+        "textbook_ref": "Buku Teks hlm. 25",
+        "standard_pembelajaran": "5.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Kejiranan",
+    "unit_code": "4",
+    "theme": "Kemasyarakatan",
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Berikan respons kepada soalan bercapah tentang jiran",
+        "textbook_ref": "Buku Teks hlm. 28",
+        "standard_pembelajaran": "1.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Baca dan fahami frasa dalam komuniti",
+        "textbook_ref": "Buku Teks hlm. 29–30",
+        "standard_pembelajaran": "2.1.1(i); 2.1.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Baca dan fahami ayat di kedai kejiranan",
+        "textbook_ref": "Buku Teks hlm. 31–32",
+        "standard_pembelajaran": "2.1.1(ii); 2.1.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Tulis frasa dan ayat dengan ruang yang jelas",
+        "textbook_ref": "Buku Teks hlm. 33–34",
+        "standard_pembelajaran": "3.1.1(i); 3.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Semangat Kekitaan",
+    "unit_code": "5",
+    "theme": "Kemasyarakatan",
+    "lessons": [
+      {
+        "value": "021",
+        "label": "PdP 21 · Cadangkan cara meraikan jiran",
+        "textbook_ref": "Buku Teks hlm. 35",
+        "standard_pembelajaran": "1.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Kenal dan fahami jenis ayat daripada jualan simulasi",
+        "textbook_ref": "Buku Teks hlm. 36–37",
+        "standard_pembelajaran": "2.1.3(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Bina ayat lengkap tentang kemudahan dan sukaneka",
+        "textbook_ref": "Buku Teks hlm. 38–39",
+        "standard_pembelajaran": "3.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Gunakan bandingan semacam dalam cerita pendek",
+        "textbook_ref": "Buku Teks hlm. 40",
+        "standard_pembelajaran": "4.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Pilih dan gunakan kata nama khas",
+        "textbook_ref": "Buku Teks hlm. 41–42",
+        "standard_pembelajaran": "5.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Keharmonian",
+    "unit_code": "6",
+    "theme": "Kemasyarakatan",
+    "lessons": [
+      {
+        "value": "026",
+        "label": "PdP 26 · Tutur maklumat tersurat daripada jadual kegiatan",
+        "textbook_ref": "Buku Teks hlm. 43",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Baca dan fahami jenis ayat dan petikan mudah",
+        "textbook_ref": "Buku Teks hlm. 44–45",
+        "standard_pembelajaran": "2.1.3(i); 2.1.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Bina ayat tentang jiran daripada gambar",
+        "textbook_ref": "Buku Teks hlm. 46–47",
+        "standard_pembelajaran": "3.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "029",
+        "label": "PdP 29 · Tulis jawapan pemahaman bertumpu daripada undangan",
+        "textbook_ref": "Buku Teks hlm. 48",
+        "standard_pembelajaran": "3.2.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Guna kata ganti nama dan penjodoh bilangan",
+        "textbook_ref": "Buku Teks hlm. 49–51",
+        "standard_pembelajaran": "5.1.1(iii); 5.1.1(iv)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Keselamatan di Sekolah",
+    "unit_code": "7",
+    "theme": "Keselamatan",
+    "lessons": [
+      {
+        "value": "031",
+        "label": "PdP 31 · Dengar dan sebut pesanan keselamatan di kantin",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "standard_pembelajaran": "1.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Baca ayat dan petikan keselamatan sekolah",
+        "textbook_ref": "Buku Teks hlm. 55–56",
+        "standard_pembelajaran": "2.1.3(i); 2.1.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "033",
+        "label": "PdP 33 · Bina ayat menjaga kelas dan jawab soalan jadual",
+        "textbook_ref": "Buku Teks hlm. 57–58",
+        "standard_pembelajaran": "3.2.1; 3.2.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Guna simpulan bahasa dalam dialog di tangga",
+        "textbook_ref": "Buku Teks hlm. 59",
+        "standard_pembelajaran": "4.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Guna kata kerja aktif transitif dalam ayat",
+        "textbook_ref": "Buku Teks hlm. 60",
+        "standard_pembelajaran": "5.1.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Hidup Aman",
+    "unit_code": "8",
+    "theme": "Keselamatan",
+    "lessons": [
+      {
+        "value": "036",
+        "label": "PdP 36 · Tutur maklumat tersurat daripada papan panduan",
+        "textbook_ref": "Buku Teks hlm. 61",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "037",
+        "label": "PdP 37 · Fahami maklumat dalam petikan kawasan kediaman",
+        "textbook_ref": "Buku Teks hlm. 62–63",
+        "standard_pembelajaran": "2.1.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "038",
+        "label": "PdP 38 · Bina ayat untuk notis taman dan jawab soalan",
+        "textbook_ref": "Buku Teks hlm. 64–66",
+        "standard_pembelajaran": "3.2.1; 3.2.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Bezakan kata kerja tak transitif dan adjektif warna",
+        "textbook_ref": "Buku Teks hlm. 67–68",
+        "standard_pembelajaran": "5.1.2(ii); 5.1.3(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Kesejahteraan",
+    "unit_code": "9",
+    "theme": "Keselamatan",
+    "lessons": [
+      {
+        "value": "040",
+        "label": "PdP 40 · Jelaskan dan nilai amalan bermain secara santun",
+        "textbook_ref": "Buku Teks hlm. 69–70",
+        "standard_pembelajaran": "1.2.1; 1.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Dapatkan kosa kata daripada bahan kejiranan",
+        "textbook_ref": "Buku Teks hlm. 71–72",
+        "standard_pembelajaran": "2.2.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Tulis jawapan bertumpu dan bercapah",
+        "textbook_ref": "Buku Teks hlm. 73–74",
+        "standard_pembelajaran": "3.2.2(i); 3.2.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "043",
+        "label": "PdP 43 · Guna adjektif ukuran pada objek rekaan",
+        "textbook_ref": "Buku Teks hlm. 75",
+        "standard_pembelajaran": "5.1.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "044",
+        "label": "PdP 44 · Nyanyi lagu nasihat dengan melodi",
+        "textbook_ref": "Buku Teks hlm. 76–77",
+        "standard_pembelajaran": "4.1.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Pertanian",
+    "unit_code": "10",
+    "theme": "Sumber Ekonomi",
+    "lessons": [
+      {
+        "value": "045",
+        "label": "PdP 45 · Tutur butiran tersurat tentang kebun rekaan",
+        "textbook_ref": "Buku Teks hlm. 80",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "046",
+        "label": "PdP 46 · Cari makna kosa kata dalam teks tanaman",
+        "textbook_ref": "Buku Teks hlm. 81–82",
+        "standard_pembelajaran": "2.2.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "047",
+        "label": "PdP 47 · Jawab soalan bercapah tentang pilihan menanam",
+        "textbook_ref": "Buku Teks hlm. 83–84",
+        "standard_pembelajaran": "3.2.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "048",
+        "label": "PdP 48 · Gunakan adjektif waktu dan bentuk",
+        "textbook_ref": "Buku Teks hlm. 85–86",
+        "standard_pembelajaran": "5.1.3(iii); 5.1.3(iv)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Penternakan",
+    "unit_code": "11",
+    "theme": "Sumber Ekonomi",
+    "lessons": [
+      {
+        "value": "049",
+        "label": "PdP 49 · Nilai pilihan penjagaan haiwan secara santun",
+        "textbook_ref": "Buku Teks hlm. 87",
+        "standard_pembelajaran": "1.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "050",
+        "label": "PdP 50 · Temukan idea utama petikan ternakan",
+        "textbook_ref": "Buku Teks hlm. 88–89",
+        "standard_pembelajaran": "2.2.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Tulis jawapan bercapah dan catat maklumat",
+        "textbook_ref": "Buku Teks hlm. 90–91",
+        "standard_pembelajaran": "3.2.2(ii); 3.2.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "052",
+        "label": "PdP 52 · Nyanyi rangkap lagu rakyat bertema haiwan",
+        "textbook_ref": "Buku Teks hlm. 92",
+        "standard_pembelajaran": "4.1.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "053",
+        "label": "PdP 53 · Guna adjektif keadaan dan kata hubung",
+        "textbook_ref": "Buku Teks hlm. 93–94",
+        "standard_pembelajaran": "5.1.3(v); 5.1.4(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Mari Melancong",
+    "unit_code": "12",
+    "theme": "Sumber Ekonomi",
+    "lessons": [
+      {
+        "value": "054",
+        "label": "PdP 54 · Jelaskan pilihan tempat lawatan secara santun",
+        "textbook_ref": "Buku Teks hlm. 95",
+        "standard_pembelajaran": "1.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "055",
+        "label": "PdP 55 · Cari idea utama tentang sesuatu lokasi",
+        "textbook_ref": "Buku Teks hlm. 96–97",
+        "standard_pembelajaran": "2.2.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "056",
+        "label": "PdP 56 · Susun dan catat diari perjalanan",
+        "textbook_ref": "Buku Teks hlm. 98–99",
+        "standard_pembelajaran": "3.2.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "057",
+        "label": "PdP 57 · Gunakan kata sendi, kata tanya dan kata arah",
+        "textbook_ref": "Buku Teks hlm. 100–102",
+        "standard_pembelajaran": "5.1.4(ii); 5.1.4(iii); 5.1.4(iv)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "058",
+        "label": "PdP 58 · Deklamasikan sajak secara terkawal",
+        "textbook_ref": "Buku Teks hlm. 103",
+        "standard_pembelajaran": "4.1.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "13",
+    "label": "Unit 13: Hemah Tinggi",
+    "unit_code": "13",
+    "theme": "Jati Diri",
+    "lessons": [
+      {
+        "value": "059",
+        "label": "PdP 59 · Nilai tindakan berdikari dengan bertatasusila",
+        "textbook_ref": "Buku Teks hlm. 106",
+        "standard_pembelajaran": "1.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "060",
+        "label": "PdP 60 · Cari idea sampingan dalam petikan amalan baik",
+        "textbook_ref": "Buku Teks hlm. 107–108",
+        "standard_pembelajaran": "2.2.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "061",
+        "label": "PdP 61 · Catat maklumat gerai kelas dan tulis frasa imlak",
+        "textbook_ref": "Buku Teks hlm. 109–110",
+        "standard_pembelajaran": "3.2.3; 3.2.4(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "062",
+        "label": "PdP 62 · Bezakan imbuhan awalan dan akhiran",
+        "textbook_ref": "Buku Teks hlm. 111–112",
+        "standard_pembelajaran": "5.2.1(i); 5.2.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 14: Hormat-menghormati",
+    "unit_code": "14",
+    "theme": "Jati Diri",
+    "lessons": [
+      {
+        "value": "063",
+        "label": "PdP 63 · Bercerita tentang menghargai jasa",
+        "textbook_ref": "Buku Teks hlm. 113",
+        "standard_pembelajaran": "1.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "064",
+        "label": "PdP 64 · Kenal idea sampingan dalam cerita komuniti",
+        "textbook_ref": "Buku Teks hlm. 114–115",
+        "standard_pembelajaran": "2.2.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "065",
+        "label": "PdP 65 · Tulis frasa dan ayat imlak secara berasingan",
+        "textbook_ref": "Buku Teks hlm. 116–118",
+        "standard_pembelajaran": "3.2.4(i); 3.2.4(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "066",
+        "label": "PdP 66 · Ubah suai cerita dengan bimbingan",
+        "textbook_ref": "Buku Teks hlm. 119",
+        "standard_pembelajaran": "4.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "067",
+        "label": "PdP 67 · Gunakan kata majmuk rangkai kata bebas",
+        "textbook_ref": "Buku Teks hlm. 120",
+        "standard_pembelajaran": "5.2.2(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "15",
+    "label": "Unit 15: Toleransi",
+    "unit_code": "15",
+    "theme": "Jati Diri",
+    "lessons": [
+      {
+        "value": "068",
+        "label": "PdP 68 · Bercerita tentang toleransi",
+        "textbook_ref": "Buku Teks hlm. 121",
+        "standard_pembelajaran": "1.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "069",
+        "label": "PdP 69 · Baca dan fahami sajak persahabatan",
+        "textbook_ref": "Buku Teks hlm. 122",
+        "standard_pembelajaran": "2.3.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "070",
+        "label": "PdP 70 · Tulis frasa dan ayat tunggal melalui imlak",
+        "textbook_ref": "Buku Teks hlm. 123–124",
+        "standard_pembelajaran": "3.2.4(i); 3.2.4(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "071",
+        "label": "PdP 71 · Tulis naratif separa terkawal tentang pekerjaan",
+        "textbook_ref": "Buku Teks hlm. 125",
+        "standard_pembelajaran": "3.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "072",
+        "label": "PdP 72 · Gunakan kata majmuk mantap dan kata ganda",
+        "textbook_ref": "Buku Teks hlm. 126–128",
+        "standard_pembelajaran": "5.2.2(ii); 5.2.3(i); 5.2.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "073",
+        "label": "PdP 73 · Ubah suai seni kata lagu tentang sepakat",
+        "textbook_ref": "Buku Teks hlm. 129",
+        "standard_pembelajaran": "4.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "16",
+    "label": "Unit 16: Sayangi Alam",
+    "unit_code": "16",
+    "theme": "Kelestarian Alam",
+    "lessons": [
+      {
+        "value": "074",
+        "label": "PdP 74 · Bercerita tentang menjaga persekitaran",
+        "textbook_ref": "Buku Teks hlm. 132",
+        "standard_pembelajaran": "1.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "075",
+        "label": "PdP 75 · Baca sajak dan jelaskan mesej alam",
+        "textbook_ref": "Buku Teks hlm. 133",
+        "standard_pembelajaran": "2.3.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "076",
+        "label": "PdP 76 · Tulis naratif separa terkawal tentang menjaga alam",
+        "textbook_ref": "Buku Teks hlm. 134–135",
+        "standard_pembelajaran": "3.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "077",
+        "label": "PdP 77 · Tulis catatan bukan naratif mengikut masa",
+        "textbook_ref": "Buku Teks hlm. 136",
+        "standard_pembelajaran": "3.3.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "078",
+        "label": "PdP 78 · Cipta sajak terkawal dan lengkapkan ayat penyata",
+        "textbook_ref": "Buku Teks hlm. 137–138",
+        "standard_pembelajaran": "4.2.3(i); 5.3.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "17",
+    "label": "Unit 17: Mesra Alam",
+    "unit_code": "17",
+    "theme": "Kelestarian Alam",
+    "lessons": [
+      {
+        "value": "079",
+        "label": "PdP 79 · Ceritakan semula pengumuman pertandingan",
+        "textbook_ref": "Buku Teks hlm. 139",
+        "standard_pembelajaran": "1.3.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "080",
+        "label": "PdP 80 · Baca dan fahami label mesra alam",
+        "textbook_ref": "Buku Teks hlm. 140",
+        "standard_pembelajaran": "2.3.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "081",
+        "label": "PdP 81 · Tulis makluman bukan naratif dan edit ejaan",
+        "textbook_ref": "Buku Teks hlm. 141–142",
+        "standard_pembelajaran": "3.3.2; 3.3.3(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "082",
+        "label": "PdP 82 · Bina ayat tanya, perintah dan seruan",
+        "textbook_ref": "Buku Teks hlm. 143–145",
+        "standard_pembelajaran": "5.3.1(ii); 5.3.1(iii); 5.3.1(iv)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "083",
+        "label": "PdP 83 · Cipta dan persembahkan sajak separa terkawal",
+        "textbook_ref": "Buku Teks hlm. 146",
+        "standard_pembelajaran": "4.2.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "18",
+    "label": "Unit 18: Hindarkan Pencemaran",
+    "unit_code": "18",
+    "theme": "Kelestarian Alam",
+    "lessons": [
+      {
+        "value": "084",
+        "label": "PdP 84 · Ceritakan semula bahan lisan tentang amalan hijau",
+        "textbook_ref": "Buku Teks hlm. 147",
+        "standard_pembelajaran": "1.3.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "085",
+        "label": "PdP 85 · Baca label dan catat laporan bukan naratif",
+        "textbook_ref": "Buku Teks hlm. 148–149",
+        "standard_pembelajaran": "2.3.1(ii); 3.3.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "086",
+        "label": "PdP 86 · Murnikan ejaan dan tanda baca",
+        "textbook_ref": "Buku Teks hlm. 150–152",
+        "standard_pembelajaran": "3.3.3(i); 3.3.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "087",
+        "label": "PdP 87 · Bina ayat aktif dan ayat pasif",
+        "textbook_ref": "Buku Teks hlm. 153–155",
+        "standard_pembelajaran": "5.3.2(i); 5.3.2(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
