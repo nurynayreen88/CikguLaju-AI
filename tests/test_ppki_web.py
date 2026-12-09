@@ -778,7 +778,7 @@ class PpkiWebTest(unittest.TestCase):
             self.assertEqual(ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "001")["value"], "001")
             with self.assertRaises(ValueError):
                 ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "999")
-    def test_kha_year_four_only_offers_jahitan_tranche(self):
+    def test_kha_year_four_keeps_stable_jahitan_ids(self):
         subject = "KEMAHIRAN_HIDUP_ASAS_PPKI"
         sample = [{"value":"3","label":"Jahitan","lessons":[
             {"value":f"{n:03d}","label":f"Jahitan {n}","formats":["word","pdf"]} for n in range(17,25)

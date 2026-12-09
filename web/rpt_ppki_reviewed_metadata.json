@@ -1061,46 +1061,36 @@
     },
     {
       "year": 4,
-      "count": 8,
-      "units": 1,
-      "flag": "CIKGULAJU_PPKI_KHA4_JAHITAN_REVIEWED",
+      "count": 36,
+      "units": 5,
+      "flag": "CIKGULAJU_PPKI_KHA4_REVIEWED",
       "stem": "rpt_ppki_kemahiran_hidup_asas_ppki_t4",
       "label": "Kemahiran Hidup Asas (PPKI)",
       "pins": {
         "docx": [
-          38912,
-          "400fa12f16974493eafba903032a074f96a88e5467c6aed2c6d6b35b9609b186",
-          "213a7ae1faa358b3fc71046618f71fdd8a897ee9a0893c26485cca61162db347"
+          42048,
+          "d21b96194b275ac4605c03fbb2bb3871ccffd94f2a27ac690bf8a2c41ea96613",
+          "08b03bee421b0a5a2fe0070ec38fbdb73ee4dd9d7906f1d46c76b3e95db2ac2c"
         ],
         "pdf": [
-          101520,
-          "b2190f505d86e7e1bdbfc0a7c6f3da4d7b6a06c57c43ec72e5294629f9d42dff",
-          "808b2fa34d063ffb4fed589352b942fdc9997054c81bdd51ed6bb9f15a34ca41"
+          187024,
+          "fe688d11d73fc3c5dcd2407e7eed47ec0880fb7592f8fee522ba3681abcdf1e8",
+          "fd7db865a576b0e1d26caa73e2d6c979120e789f1d0c19b942adb78dd07f52b3"
         ]
       },
       "bbm_pins": {
         "docx": [
-          37360,
-          "e4587a5a0ef15fabebb714741c55178dccbc7e0583bcaaa02aa26549d7f51dce",
-          "553681a965e91a4c7ff53fd46d43114e6b5de61c75a3d32c538a3f2f4706774b"
+          38048,
+          "381ad1736707895ff0eef6144fe33f9db1708db28768a55d8554780133ad480f",
+          "9285fccadb4dcc17f6dae0bbc9a4ff7f66de2970a96a4c347f3497b8b839a5c0"
         ],
         "pdf": [
-          58704,
-          "7851826a3cbb346382e6a817a7b8d2d506035a2a6dba847dfc43e140081d69c4",
-          "374ad551d7692060e0e2adcf5b61f58fe0f82e5238cf7f9db7b092e96fa733c9"
+          102704,
+          "ef4c6c161b5af9b9fcb152592f8facd7f115c973ff79410c8feb87a51f8b032d",
+          "c2c820661a7c13dd1abe32d6f200a862b7f7f9427ec4428d53af75933cc4f566"
         ]
       },
-      "bbm_lessons": [
-        "017",
-        "018",
-        "019",
-        "020",
-        "021",
-        "022",
-        "023",
-        "024"
-      ],
-      "note": "Keluaran separa: Jahitan sahaja. Bukan agihan penuh subjek."
+      "note": "Agihan cadangan 60 minit, tanpa tarikh. Amali bersyarat mengikut kelulusan sekolah dan RPI."
     }
   ]
 }
