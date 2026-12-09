@@ -4,6 +4,7 @@ from hashlib import sha256
 from io import BytesIO
 import logging
 import os
+import re
 from pathlib import Path
 
 _FLAG = "CIKGULAJU_RPT_DLP_APPROVED_COVER"
@@ -28,6 +29,84 @@ PINS = \
  'science_dlp:5': ('05838cc7317cc892cecf8b7d77316a766eda47e4b4110dcebdbd7c77e352a992',),
  'science_dlp:6': ('de0b82eb36bd0c75dcd54503ecbdfb2f11d8acee0b036db3499abfbc92e2fcc4',
                    '71f11af1559be7fdf2c11f69f7cf1a224b18d83ec78c1e13c4037dca477396f6')}
+
+
+# These three approved sources have a single display number per teaching
+# row. Keep composite and reserve variants unchanged until checked separately.
+_SEQUENCE_COUNTS = {"mathematics_dlp:2": 78, "science_dlp:4": 59, "science_dlp:5": 60}
+_LESSON_LABEL = re.compile(r"Lesson [0-9]{2,3}")
+
+
+def _word_without_sequence(doc, key):
+    expected = _SEQUENCE_COUNTS[key]
+    labels, headings = [], []
+    for table in doc.tables:
+        if len(table.rows[0].cells) < 2:
+            continue
+        title = table.rows[0].cells[1]
+        if title.text != "Lesson / Unit":
+            continue
+        runs = [run for p in title.paragraphs for run in p.runs if run.text]
+        if len(runs) != 1 or runs[0].text != "Lesson / Unit":
+            raise ValueError("Unexpected DLP title column")
+        headings.append(runs[0])
+        for row in table.rows[1:]:
+            p = row.cells[1].paragraphs[0]
+            if not re.match(r"Lesson [0-9]{2,3}\b", p.text):
+                continue
+            runs = [run for run in p.runs if run.text]
+            if len(runs) != 2 or not _LESSON_LABEL.fullmatch(runs[0].text) or not runs[1].text.startswith(" "):
+                raise ValueError("Unexpected DLP row runs")
+            labels.append(tuple(runs))
+    if len(labels) != expected:
+        raise ValueError("Unexpected DLP row count")
+    for prefix, title in labels:
+        prefix.text = ""
+        title.text = title.text.lstrip(" ")
+    for heading in headings:
+        heading.text = "Topic / Unit"
+
+
+def _pdf_without_sequence(out, key):
+    """Retain page breaks and redraw only the first line of each marked cell."""
+    import fitz
+    expected = _SEQUENCE_COUNTS[key]
+    plans, seen = [], 0
+    for page in list(out)[1:]:
+        lines = [line for block in page.get_text("dict")["blocks"] for line in block.get("lines", ())]
+        heading = [sp for line in lines for sp in line["spans"]
+                   if sp["text"] == "Lesson / Unit" and 150 < sp["bbox"][0] < 175 and sp["bbox"][1] < 90]
+        if not heading:
+            continue
+        if len(heading) != 1:
+            raise ValueError("Unexpected PDF DLP title column")
+        title = heading[0]
+        edits = [(fitz.Rect(title["bbox"]), title, "Topic / Unit", title["origin"][0] + 1, "hebo")]
+        for line in lines:
+            if not 124.6 < line["bbox"][0] < 124.9:
+                continue
+            head, *tail = line["spans"]
+            if not _LESSON_LABEL.fullmatch(head["text"]):
+                continue
+            if len(tail) != 1 or tail[0]["font"] != "LiberationSans" or not tail[0]["text"].strip():
+                raise ValueError("Unexpected PDF DLP row")
+            first = tail[0]
+            edits.append((fitz.Rect(head["bbox"]) | fitz.Rect(first["bbox"]), first,
+                          first["text"].strip(), head["origin"][0], "helv"))
+            seen += 1
+        plans.append((page.number, edits))
+    if seen != expected or not plans:
+        raise ValueError("Unexpected DLP PDF lesson count")
+    for number, edits in plans:
+        page = out[number]
+        for box, *_ in edits:
+            page.add_redact_annot(box, fill=False, cross_out=False)
+        page.apply_redactions(images=0, graphics=0, text=0)
+        for _, span, replacement, left, font in edits:
+            c = span["color"]
+            rgb = tuple(((c >> shift) & 255) / 255 for shift in (16, 8, 0))
+            page.insert_text((left, span["origin"][1]), replacement,
+                             fontsize=span["size"], fontname=font, color=rgb)
 
 
 def enabled(key):
@@ -97,6 +176,15 @@ def pdf_cover(raw, key, digest, account, paid, *, flexible=False):
             tags = _insert_cover(out,key,identity)
             out.insert_pdf(src,from_page=1)
             out.set_metadata(src.metadata)
+            if key in _SEQUENCE_COUNTS:
+                # Work on a copy so an unknown layout keeps the approved cover
+                # and original content instead of losing formatting or access.
+                try:
+                    with fitz.open(stream=out.tobytes(), filetype="pdf") as formatted:
+                        _pdf_without_sequence(formatted, key)
+                        return formatted.tobytes(garbage=4,deflate=True),tags
+                except Exception:
+                    _LOG.warning("DLP numbering layout unknown; retaining approved original tables")
             if len(src)!=len(out):
                 raise ValueError("DLP body length changed")
             return out.tobytes(garbage=4,deflate=True),tags
@@ -131,12 +219,22 @@ def word_cover(original, pdf, lock, key, identity):
                 return None
             _insert_cover(result,key,identity)
             png=result[0].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).tobytes("png")
-        # Change only the verified OOXML cover media member. No reflow or other writes.
+        body = None
+        if key in _SEQUENCE_COUNTS:
+            try:
+                from lxml import etree
+                _word_without_sequence(doc, key)
+                body = etree.tostring(doc._element, encoding="UTF-8",
+                                      xml_declaration=True, standalone=True)
+            except Exception:
+                _LOG.warning("DLP Word numbering layout unknown; retaining approved original tables")
+        # Preserve all other package members, including fonts, styles, and relations.
         member=str(part.partname).lstrip("/")
         out=BytesIO()
         with ZipFile(BytesIO(original)) as a,ZipFile(out,"w") as b:
             for entry in a.infolist():
-                b.writestr(entry,png if entry.filename==member else a.read(entry))
+                data = png if entry.filename == member else body if body is not None and entry.filename == "word/document.xml" else a.read(entry)
+                b.writestr(entry,data)
         return out.getvalue()
     except Exception:
         _LOG.warning("Approved DLP Word cover unavailable; retaining existing download")
