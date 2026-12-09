@@ -1,0 +1,27 @@
+name: Science 5P published Word master QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web/science_5p_candidate_web.py'
+      - 'web/science_5p_published_word_master.py'
+      - 'web/rph_subject_palette.py'
+      - 'web/rpt_word_master_remote.py'
+      - 'tests/test_science_5p_published_word_master.py'
+      - 'tools/check_science_5p_published_word_master.py'
+      - '.github/workflows/science-5p-published-word-master-qa.yml'
+permissions:
+  contents: read
+jobs:
+  science-word-master:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Flask python-docx PyMuPDF Pillow
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer fonts-liberation
+      - run: python -m unittest discover -s tests -p 'test_science_5p_published_word_master.py' -v
+      - run: PYTHONPATH=. python tools/check_science_5p_published_word_master.py

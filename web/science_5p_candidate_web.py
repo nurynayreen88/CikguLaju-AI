@@ -157,8 +157,15 @@ def create_blueprint(*, published=False):
             row=verified_selection(year,payload["unit"],payload["lesson"],rows)
             # Keep exact audited renderer and QA watermark in the candidate.
             from tools.science_5p_web_integration_qa_20261128 import render_selected
-            output=render_selected(year,row,support[row["lesson_id"]],fmt,
-                                   {k:payload[k] for k in EXTRA_FIELDS if k in payload},published=published)
+            teacher={k:payload[k] for k in EXTRA_FIELDS if k in payload}
+            if published:
+                from web import science_5p_published_word_master as master
+                if master.enabled():
+                    output=master.document(render_selected,year,row,support[row["lesson_id"]],fmt,teacher)
+                else:
+                    output=render_selected(year,row,support[row["lesson_id"]],fmt,teacher,published=True)
+            else:
+                output=render_selected(year,row,support[row["lesson_id"]],fmt,teacher,published=False)
             if not isinstance(output,bytes) or not output:
                 raise ValueError("Empty document")
         except TeacherFieldError:
