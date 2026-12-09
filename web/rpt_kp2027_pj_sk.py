@@ -21,7 +21,10 @@ FORMATS={"pdf":"application/pdf","docx":"application/vnd.openxmlformats-officedo
 def _approved_rows(*,with_payload=False):
     from web_v1_telegram_auth_routes import _config
     from web.kp2027_pj_private_web import _settings,_headers,NoRedirects
-    base,key=_settings(_config())
+    config=_config()
+    if not isinstance(config,dict) or config.get("account_backend")!="supabase":
+        raise ValueError("PJ SK storage not configured")
+    base,key=_settings(config)
     fields="format,sha256,payload_b64" if with_payload else "format,sha256"
     q=urlencode({"select":fields,"edition":"eq."+EDITION,"release_state":"eq.approved","limit":"2"})
     req=Request(base+"/rest/v1/kp2027_pj_sk_rpt_release?"+q,headers=_headers(key),method="GET")

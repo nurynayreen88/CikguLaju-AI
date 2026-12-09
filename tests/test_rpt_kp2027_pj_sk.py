@@ -12,6 +12,10 @@ class PJRelease(TestCase):
     def setUp(self):
         bank._pair.cache_clear();bank._ready.cache_clear()
         self.addCleanup(bank._pair.cache_clear);self.addCleanup(bank._ready.cache_clear)
+    def test_unconfigured_storage_hides_pj_without_breaking_catalogue(self):
+        with patch("web_v1_telegram_auth_routes._config",return_value=None):
+            self.assertFalse(bank.enabled())
+            with self.assertRaises(ValueError):bank.document("pdf")
     def test_matching_registry_and_content_checks(self):
         pdf=b'%PDF-1.7 test'
         doc=b'PK fake-docx test'
