@@ -69,13 +69,13 @@ class Run(TestCase):
                                 wanted=Counter(old_text.split())
                                 wanted.subtract(heading.split())
                                 wanted.update(("Tempoh" if math else "Unit dan tajuk").split())
-                                label=r"[0-9]{3}" if math else r"PdP [0-9]{3}"
+                                ordinal_pattern=r"[0-9]{3}" if math else r"PdP [0-9]{3}"
                                 left=(137.75,147) if math else (155.95,165.15)
                                 for block in p.get_text("dict")["blocks"]:
                                     for line in block.get("lines",()):
                                         for span in line["spans"]:
                                             value=span["text"].strip()
-                                            if min(abs(span["bbox"][0]-x) for x in left)<=.3 and re.fullmatch(label,value):
+                                            if min(abs(span["bbox"][0]-x) for x in left)<=.3 and re.fullmatch(ordinal_pattern,value):
                                                 wanted.subtract(value.split())
                                                 removed+=1
                                 self.assertEqual(+wanted,Counter(q.get_text().split()))
@@ -109,13 +109,13 @@ class Run(TestCase):
                 self.assertEqual(fresh.status_code,200)
                 a=Document(BytesIO(old.data));b=Document(BytesIO(fresh.data))
                 if key in approved._SEQUENCE_COUNTS:
-                    old=[p.text for table in a.tables for row in table.rows for cell in row.cells for p in cell.paragraphs]
+                    old_lines=[p.text for table in a.tables for row in table.rows for cell in row.cells for p in cell.paragraphs]
                     approved._numberless_word(a,key)
-                    new=[p.text for table in a.tables for row in table.rows for cell in row.cells for p in cell.paragraphs]
-                    self.assertEqual(len(old),len(new))
+                    new_lines=[p.text for table in a.tables for row in table.rows for cell in row.cells for p in cell.paragraphs]
+                    self.assertEqual(len(old_lines),len(new_lines))
                     pattern=r"[0-9]{3}" if subject=="matematik" else r"PdP [0-9]{3}"
                     self.assertEqual(sum(bool(re.fullmatch(pattern,l)) and not r
-                                         for l,r in zip(old,new)),approved._SEQUENCE_COUNTS[key])
+                                         for l,r in zip(old_lines,new_lines)),approved._SEQUENCE_COUNTS[key])
                 ax=list(a._element.body);bx=list(b._element.body)
                 self.assertEqual([n.xml for n in ax[:-1]],[n.xml for n in bx[:len(ax)-1]])
                 self.assertEqual([x._tbl.xml for x in a.tables],[x._tbl.xml for x in b.tables])
