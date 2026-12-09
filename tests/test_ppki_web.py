@@ -778,3 +778,16 @@ class PpkiWebTest(unittest.TestCase):
             self.assertEqual(ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "001")["value"], "001")
             with self.assertRaises(ValueError):
                 ppki.validate_selection(5, ppki.MALAY_SUBJECT, "1", "999")
+    def test_kha_year_four_keeps_stable_jahitan_ids(self):
+        subject = "KEMAHIRAN_HIDUP_ASAS_PPKI"
+        sample = [{"value":"3","label":"Jahitan","lessons":[
+            {"value":f"{n:03d}","label":f"Jahitan {n}","formats":["word","pdf"]} for n in range(17,25)
+        ]}]
+        with patch.object(ppki, "local_catalog", side_effect=lambda y, s: sample if (y,s)==(4,subject) else []):
+            q = {"kind":"pdp","year":4,"subject":subject,"unit":"3"}
+            out = self.client.get("/api/options",query_string=q)
+            self.assertEqual(out.status_code,200)
+            self.assertEqual([z["value"] for z in out.json],[f"{n:03d}" for n in range(17,25)])
+            with self.assertRaises(ValueError):
+                ppki.validate_selection(4,subject,"3","016")
+

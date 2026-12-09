@@ -1058,6 +1058,39 @@
           "df46aa2c63b2e6e0c15bb2b8ed5e155e288411581134b341c94ac1566dd086b1"
         ]
       }
+    },
+    {
+      "year": 4,
+      "count": 36,
+      "units": 5,
+      "flag": "CIKGULAJU_PPKI_KHA4_REVIEWED",
+      "stem": "rpt_ppki_kemahiran_hidup_asas_ppki_t4",
+      "label": "Kemahiran Hidup Asas (PPKI)",
+      "pins": {
+        "docx": [
+          42048,
+          "d21b96194b275ac4605c03fbb2bb3871ccffd94f2a27ac690bf8a2c41ea96613",
+          "08b03bee421b0a5a2fe0070ec38fbdb73ee4dd9d7906f1d46c76b3e95db2ac2c"
+        ],
+        "pdf": [
+          187024,
+          "fe688d11d73fc3c5dcd2407e7eed47ec0880fb7592f8fee522ba3681abcdf1e8",
+          "fd7db865a576b0e1d26caa73e2d6c979120e789f1d0c19b942adb78dd07f52b3"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          38048,
+          "381ad1736707895ff0eef6144fe33f9db1708db28768a55d8554780133ad480f",
+          "9285fccadb4dcc17f6dae0bbc9a4ff7f66de2970a96a4c347f3497b8b839a5c0"
+        ],
+        "pdf": [
+          102704,
+          "ef4c6c161b5af9b9fcb152592f8facd7f115c973ff79410c8feb87a51f8b032d",
+          "c2c820661a7c13dd1abe32d6f200a862b7f7f9427ec4428d53af75933cc4f566"
+        ]
+      },
+      "note": "Agihan cadangan 60 minit, tanpa tarikh. Amali bersyarat mengikut kelulusan sekolah dan RPI."
     }
   ]
 }
