@@ -315,7 +315,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="ENGLISH_SJK_KP2027"),"SJK hidden by default");
  englishSjkEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="ENGLISH_SJK_KP2027")?.label,"Bahasa Inggeris SJK");
+ assert.equal(subject.options.find(x=>x.value==="ENGLISH_SJK_KP2027")?.label,"Bahasa Inggeris SJK (DK + Buku Teks)");
  assert.ok(!subject.options.some(x=>x.value==="ENGLISH_SK_KP2027_V2"),"SJK does not enable SK V2");
  englishV2Enabled=true;
  await listeners["year.change"]();
@@ -328,7 +328,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="MORAL_SJKC_KP2027"));
  moralSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="MORAL_SJKC_KP2027")?.label,"Pendidikan Moral SJKC");
+ assert.equal(subject.options.find(x=>x.value==="MORAL_SJKC_KP2027")?.label,"Pendidikan Moral SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="MORAL_KP2027"),"SK remains available");
  moralSjkcEnabled=false;
  await listeners["year.change"]();
@@ -336,7 +336,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
  pjSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="PJ_SJKC_KP2027")?.label,"Pendidikan Jasmani SJKC");
+ assert.equal(subject.options.find(x=>x.value==="PJ_SJKC_KP2027")?.label,"Pendidikan Jasmani SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="PJ_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="MORAL_SJKC_KP2027"));
  pjSjkcEnabled=false;
@@ -361,7 +361,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="MATH_SJKC_KP2027"));
  mathSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="MATH_SJKC_KP2027")?.label,"Matematik SJKC");
+ assert.equal(subject.options.find(x=>x.value==="MATH_SJKC_KP2027")?.label,"Matematik SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="MATH_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
  subject.value="MATH_SJKC_KP2027";
@@ -379,7 +379,7 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.ok(!subject.options.some(x=>x.value==="ALAM_SJKC_KP2027"));
  alamSjkcEnabled=true;
  await listeners["year.change"]();
- assert.equal(subject.options.find(x=>x.value==="ALAM_SJKC_KP2027")?.label,"Alam dan Manusia SJKC");
+ assert.equal(subject.options.find(x=>x.value==="ALAM_SJKC_KP2027")?.label,"Alam dan Manusia SJKC (DK + Buku Teks)");
  assert.ok(subject.options.some(x=>x.value==="ALAM_KP2027"));
  assert.ok(!subject.options.some(x=>x.value==="PJ_SJKC_KP2027"));
  subject.value="ALAM_SJKC_KP2027";
