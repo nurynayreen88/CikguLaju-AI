@@ -4,6 +4,7 @@ from hashlib import sha256
 from io import BytesIO
 import logging
 import os
+import re
 from pathlib import Path
 
 FLAG="CIKGULAJU_RPT_SK_APPROVED_COVER"
@@ -31,6 +32,105 @@ ENTRIES= \
  'bahasa_arab:4': (17, 'Bahasa Arab SK', ('8b979445bcf8bc1663e4fc4196da11bb9a32fd756f5c916ace6503be059ae217', '1158805d51a35dffdb3ce4bab61e79d93f5e4b48c3339d16a9d897301624c316')),
  'bahasa_arab:5': (18, 'Bahasa Arab SK', ('be92eff7fc8b1017f88641bbe2ad1227b26436b41cf3f9e327b632de1d52b0ca', '55e1e48c83cfd4ce3e92c03903c58ab9287454ef8421aae75870b5a199124ab0')),
  'bahasa_arab:6': (19, 'Bahasa Arab SK', ('279d576410b261261190e3a8cb146cbd333bea5f04d31f5bd4711130cfdc4f30', 'd65b0d9cd8d555520157828255215772773787a97b21f21e27c8312450cac40b'))}
+
+
+
+_SEQUENCE_COUNTS = {
+    "matematik:4": 117, "matematik:5": 117, "matematik:6": 117,
+    "sains:5": 116, "sains:6": 89,
+}
+_MATH_ORDINAL = re.compile(r"[0-9]{3}")
+_SCIENCE_ORDINAL = re.compile(r"PdP ([0-9]{3})")
+_MINUTES = re.compile(r"(?:30|60) min(?:it)?")
+
+
+def _validate_ordinals(key, numbers):
+    if len(numbers) != _SEQUENCE_COUNTS[key] or len(set(numbers)) != len(numbers):
+        raise ValueError("Unexpected KSSR timetable lesson count")
+    if key.startswith("matematik:") and sorted(numbers) != list(range(1, 118)):
+        raise ValueError("Unexpected KSSR Mathematics lesson sequence")
+
+
+def _numberless_word(doc, key):
+    math = key.startswith("matematik:")
+    desired_heading = "Lesson" if math else "PdP dan unit"
+    new_heading = "Tempoh" if math else "Unit dan tajuk"
+    label = _MATH_ORDINAL if math else _SCIENCE_ORDINAL
+    headings, rows, numbers = [], [], []
+    for table in doc.tables:
+        if len(table.rows[0].cells) < 2:
+            continue
+        first_cell, heading = table.rows[0].cells[:2]
+        if not first_cell.text.startswith("Minggu dan tarikh") or heading.text != desired_heading:
+            continue
+        titles = [r for p in heading.paragraphs for r in p.runs if r.text]
+        if len(titles) != 1 or titles[0].text != desired_heading:
+            raise ValueError("Unexpected KSSR heading runs")
+        headings.append(titles[0])
+        for row in table.rows[1:]:
+            cell = row.cells[1]
+            first, *rest = cell.text.split("\n")
+            match = label.fullmatch(first)
+            if not match:
+                continue
+            nearby = _MINUTES.fullmatch(rest[0]) if math and rest else rest and rest[0].startswith("Unit ")
+            if not nearby:
+                raise ValueError("Unexpected KSSR context for lesson number")
+            prefix = [r for r in cell.paragraphs[0].runs if r.text]
+            if not prefix or not (prefix[0].text == first or prefix[0].text.startswith(first + "\n")):
+                raise ValueError("Unexpected Word run for KSSR lesson number")
+            rows.append((prefix[0], first))
+            numbers.append(int(match[0] if math else match[1]))
+    _validate_ordinals(key, numbers)
+    for run, first in rows:
+        run.text = run.text[len(first):]
+    for run in headings:
+        run.text = new_heading
+
+
+def _numberless_pdf(doc, key):
+    """Redact only the exact, independently identified displayed ordinal glyphs."""
+    import fitz
+
+    math = key.startswith("matematik:")
+    desired_heading = "Lesson" if math else "PdP dan unit"
+    new_heading = "Tempoh" if math else "Unit dan tajuk"
+    label = _MATH_ORDINAL if math else _SCIENCE_ORDINAL
+    plans, numbers = [], []
+    for page in list(doc)[1:]:
+        spans = [s for block in page.get_text("dict")["blocks"]
+                 for line in block.get("lines", ()) for s in line["spans"]]
+        headings = [s for s in spans if s["text"].strip() == desired_heading
+                    and 110 <= s["bbox"][0] <= 230 and s["bbox"][1] < 150]
+        if not headings:
+            continue
+        if len(headings) != 1:
+            raise ValueError("Unexpected KSSR PDF timetable heading")
+        h = headings[0]
+        hits = []
+        for s in spans:
+            column_lefts = (137.75, 147) if math else (155.95, 165.15)
+            if min(abs(s["bbox"][0] - x) for x in column_lefts) > .3 or s["bbox"][1] <= h["bbox"][3]:
+                continue
+            match = label.fullmatch(s["text"].strip())
+            if not match or not any(
+                abs(n["bbox"][0] - s["bbox"][0]) <= .2
+                and 8 <= n["bbox"][1] - s["bbox"][1] <= 15
+                and (_MINUTES.fullmatch(n["text"].strip()) if math else n["text"].strip().startswith("Unit "))
+                for n in spans
+            ):
+                continue
+            hits.append(fitz.Rect(s["bbox"]))
+            numbers.append(int(match[0] if math else match[1]))
+        plans.append((page.number, h, hits))
+    _validate_ordinals(key, numbers)
+    for n, h, hits in plans:
+        page = doc[n]
+        for rect in hits + [fitz.Rect(h["bbox"])]:
+            page.add_redact_annot(rect, fill=False, cross_out=False)
+        page.apply_redactions(images=0, graphics=0, text=0)
+        color = tuple(((h["color"] >> i) & 255) / 255 for i in (16, 8, 0))
+        page.insert_text(h["origin"], new_heading, fontsize=h["size"], fontname="hebo", color=color)
 
 
 def enabled(key):
@@ -132,6 +232,13 @@ def replace_pdf(content,key,digest,account,paid):
                 dst.set_toc([[1,"Peruntukan PdP",len(dst)]])
             if len(dst)!=len(src)+bool(notes):raise ValueError("KSSR PDF page count mismatch")
             dst.set_metadata(src.metadata)
+            if key in _SEQUENCE_COUNTS:
+                try:
+                    with fitz.open(stream=dst.tobytes(), filetype="pdf") as formatted:
+                        _numberless_pdf(formatted, key)
+                        return formatted.tobytes(garbage=4,deflate=True),tags
+                except Exception:
+                    _LOG.warning("KSSR number column unknown; retaining approved PDF")
             return dst.tobytes(garbage=4,deflate=True),tags
     except Exception:
         _LOG.warning("Approved KSSR PDF cover unavailable; retaining existing download")
@@ -161,6 +268,15 @@ def replace_word(original,pdf,lock,key,identity):
             notes=_notes(src,key)
             _front(dst,key,identity)
             png=dst[0].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).tobytes("png")
+        body_xml = None
+        if key in _SEQUENCE_COUNTS:
+            try:
+                from lxml import etree
+                _numberless_word(doc, key)
+                body_xml = etree.tostring(doc._element, encoding="UTF-8",
+                                          xml_declaration=True, standalone=True)
+            except Exception:
+                _LOG.warning("KSSR number column unknown; retaining approved Word tables")
         o=BytesIO()
         if notes:
             body=list(doc._element.body)
@@ -182,7 +298,8 @@ def replace_word(original,pdf,lock,key,identity):
             member=str(img.partname).lstrip("/")
             with ZipFile(BytesIO(original)) as a,ZipFile(o,"w") as b:
                 for e in a.infolist():
-                    b.writestr(e,png if e.filename==member else a.read(e))
+                    data = png if e.filename == member else body_xml if body_xml is not None and e.filename == "word/document.xml" else a.read(e)
+                    b.writestr(e,data)
         return o.getvalue()
     except Exception:
         _LOG.warning("Approved KSSR Word cover unavailable; retaining existing download")
