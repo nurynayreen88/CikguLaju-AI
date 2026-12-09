@@ -11,8 +11,6 @@ import json
 import os
 import re
 import subprocess
-from docx import Document
-from docx.shared import Mm, Pt
 from web.kp2027_pilot_teacher_fields import parse_teacher_fields
 
 KEY="CIKGULAJU_KP2027_BM_SJKC_Y1_KEY"
@@ -102,6 +100,7 @@ def render_pair(number,fields,converter=None):
     parsed=parse_teacher_fields(fields)
     word=_rebuild("rph",number)
     if any(parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:","_reflection")):
+        from docx import Document
         d=Document(BytesIO(word))
         table=d.tables[0]
         if len(table.rows)!=2 or table.cell(0,1).text!="Maklumat Kelas":
@@ -129,6 +128,8 @@ def render_pair(number,fields,converter=None):
 def render_rpt(identity=None,converter=None):
     word=_rebuild("rpt",1)
     if identity:
+        from docx import Document
+        from docx.shared import Mm, Pt
         d=Document(BytesIO(word))
         for p in d.paragraphs[:8]:
             if re.fullmatch(r"_{20,}",p.text.strip()) and identity.get("school"):
