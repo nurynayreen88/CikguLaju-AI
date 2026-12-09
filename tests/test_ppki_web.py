@@ -805,3 +805,17 @@ class PpkiWebTest(unittest.TestCase):
                 self.assertEqual([x["value"] for x in response.json], ["141"])
                 with self.assertRaises(ValueError):
                     ppki.validate_selection(year, ppki.MALAY_SUBJECT, "18", "142")
+
+    def test_year_four_malay_partial_menu_excludes_disputed_slot(self):
+        sample = [{"value": "17", "label": "Produk Kita", "lessons": [
+            {"value": "078", "label": "Kerongsang", "formats": ["word", "pdf"]},
+            {"value": "080", "label": "Mari Beli", "formats": ["word", "pdf"]},
+        ]}]
+        with patch.object(ppki, "local_catalog", side_effect=lambda y, sub:
+                          sample if (y, sub) == (4, ppki.MALAY_SUBJECT) else []):
+            query = {"kind": "pdp", "year": 4, "subject": ppki.MALAY_SUBJECT, "unit": "17"}
+            response = self.client.get("/api/options", query_string=query)
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual([x["value"] for x in response.json], ["078", "080"])
+            with self.assertRaises(ValueError):
+                ppki.validate_selection(4, ppki.MALAY_SUBJECT, "17", "079")
