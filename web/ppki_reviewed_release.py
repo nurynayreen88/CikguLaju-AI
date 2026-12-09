@@ -333,7 +333,7 @@ FLAG_BM4 = 'CIKGULAJU_PPKI_BM4_REVIEWED'
 KEY_BM4 = FLAG_BM4 + '_KEY'
 _RANGES_BM4 = {'1': (1, 2, 3, 4, 5), '2': (6, 7, 8, 9, 10), '3': (11, 12, 13), '4': (14, 15, 16, 17), '5': (18, 19, 20, 21, 22, 23), '6': (24, 25, 26, 27, 28), '7': (29, 30, 31, 32), '8': (33, 34, 35, 36, 37), '9': (38, 39, 40, 41, 42), '10': (43, 44, 45, 46, 47), '11': (48, 49, 50, 51, 52, 53), '12': (54, 55, 56), '13': (57, 58, 59, 60, 61), '14': (62, 63, 64, 65, 66), '15': (67, 68, 69, 70), '16': (71, 72, 73, 74, 75), '17': (76, 77, 78, 79, 80), '18': (81, 82, 83, 84), '19': (85, 86, 87, 88), '20': (89, 90, 91, 92, 93), '21': (94, 95, 96)}
 _CAT_BM4 = '7a9fb2c02574b33faf2a2be68fc3a57ebb3e61e47ada62fdcc364be73dd5da98'
-_LOCK_BM4 = {'cipher': '2615d4f91c0b1c493ddcb86122b482baabc30e5c61d658ba04f59ecd46038cb1', 'plain': 'b11868b1fb31ae3089c426eb45ad53b4a30e22f490b9904831ee666382a1cd2e', 'size': 211936, 'files': 96}
+_LOCK_BM4 = {'cipher': 'cb8b27be9ded73aff96495b67d2b2451769062f6ec0a38301c3c8c18a7f5a5e4', 'plain': 'eb9b32861565a5fef62e50e602770ec63e4a77b1fb157862afef4e86e90702d4', 'size': 210624, 'files': 96}
 
 _RELEASES = { '2en010': ('CIKGULAJU_PPKI_EN2_SP322_REVIEWED', 'CIKGULAJU_PPKI_EN2_SP322_REVIEWED_KEY', {'3': (10,)}, {'size': 38128, 'cipher': 'b0bedbb58f9d2c3aa18d1feb201bfdc3a3fef08b26c3a1a17dad232c89ddcc00', 'plain': 'a6ca91341b98ba07c85e6b1cb11c1c55c639ce286326529acfa9caa06c332b3f', 'files': 1}),
      '2bmx086': ('CIKGULAJU_PPKI_BM2_SP324_REVIEWED', 'CIKGULAJU_PPKI_BM2_SP324_REVIEWED_KEY', {'17': (86,)}, {'size': 38032, 'cipher': '07bca81e604899342e03847aa778c666fc076084583594f2e755ffbc050fcc3b', 'plain': 'e33abd653bd73a43f9f1ea570ea9dab81907be86b59405e7e717affc1a780156', 'files': 1}),
