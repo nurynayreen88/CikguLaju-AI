@@ -79,7 +79,19 @@ class ApprovedCoverTest(unittest.TestCase):
                         for i,p in enumerate(orig):
                             if not i:continue
                             q=fresh[i]
-                            if key in approved._SEQUENCE_COUNTS and "Lesson / Unit" in p.get_text():
+                            if approved._is_paired_source(key,pins[-1]) and "Lesson / Unit" in p.get_text():
+                                def titles(page):
+                                    return [approved._paired_text(" ".join(
+                                        "".join(sp["text"] for sp in line["spans"]) for line in group))
+                                        for group in approved._paired_groups(page)]
+                                expected=[approved._paired_title(t) for t in titles(p)]
+                                self.assertEqual(expected,titles(q))
+                                self.assertEqual(p.rect,q.rect)
+                                for lower,upper in ((0,118),(248,p.rect.width)):
+                                    clip=fitz.Rect(lower,0,upper,p.rect.height)
+                                    self.assertEqual(p.get_text(clip=clip).split(),q.get_text(clip=clip).split())
+                                removed+=len(expected)
+                            elif key in approved._SEQUENCE_COUNTS and "Lesson / Unit" in p.get_text():
                                 expected,count=re.subn(r"(?m)^Lesson [0-9]{2,3} +","",p.get_text())
                                 removed+=count
                                 expected=expected.replace("Lesson / Unit","Topic / Unit")
@@ -93,6 +105,8 @@ class ApprovedCoverTest(unittest.TestCase):
                             self.assertEqual(links(p),links(q))
                         if key in approved._SEQUENCE_COUNTS:
                             self.assertEqual(removed,approved._SEQUENCE_COUNTS[key])
+                        elif approved._is_paired_source(key,pins[-1]):
+                            self.assertEqual(removed,approved._PAIRED_COUNTS[key])
                         if uid==12: total+=len(orig)-1
         self.assertGreater(total,115)
 
@@ -115,7 +129,7 @@ class ApprovedCoverTest(unittest.TestCase):
                     changed=[n for n in a.namelist() if n!="docProps/core.xml" and a.read(n)!=b.read(n)]
                     cover_files=[n for n in changed if n.startswith("word/media/") and n.endswith(".png")]
                     self.assertEqual(len(cover_files),1,changed)
-                    if key not in approved._SEQUENCE_COUNTS:
+                    if key not in approved._SEQUENCE_COUNTS and key not in approved._PAIRED_COUNTS:
                         self.assertEqual(changed,cover_files)
                         continue
                     self.assertEqual(set(changed),set(cover_files+["word/document.xml"]))
@@ -126,11 +140,27 @@ class ApprovedCoverTest(unittest.TestCase):
                                    for z in (a,b))
                     self.assertEqual(len(a_pars),len(b_pars))
                     changes=[(l,r) for l,r in zip(a_pars,b_pars) if l!=r]
+                    if key in approved._PAIRED_COUNTS:
+                        self.assertEqual(sum(l.startswith("Session ") for l,_ in changes),approved._PAIRED_COUNTS[key])
+                        for l,r in changes:
+                            self.assertEqual(r,"Topic / Unit" if l=="Lesson / Unit" else approved._paired_title(l))
+                        continue
                     self.assertEqual(sum(bool(re.match(r"^Lesson [0-9]{2,3} ",l)) for l,_ in changes),
                                      approved._SEQUENCE_COUNTS[key])
                     for l,r in changes:
                         self.assertEqual(r,"Topic / Unit" if l=="Lesson / Unit" else
                                          re.sub(r"^Lesson [0-9]{2,3} +","",l))
+
+    def test_composite_format_retains_titles_parts_and_reserve_reference(self):
+        self.assertEqual(approved._paired_title(
+            "Session 1 L01: Lesson 01 Observe Unit 1 L02 (part 2): Lesson 02 Classify Unit 1"),
+            "Observe Unit 1 Part 2: Classify Unit 1")
+        self.assertEqual(approved._paired_title("Session 2 Reserve / PBD — reference L06"),
+                         "Reserve / PBD — reference L06")
+        self.assertEqual(approved._paired_title("Session 1 R03: Review 03 Air and water"),
+                         "Review Air and water")
+        with self.assertRaises(ValueError):
+            approved._paired_title("Session 1 L01: Lesson 42 Unmatched title")
 
     def test_legacy_variant_and_profile_failure_keep_original_response(self):
         self.login(12)

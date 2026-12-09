@@ -109,6 +109,134 @@ def _pdf_without_sequence(out, key):
                              fontsize=span["size"], fontname=font, color=rgb)
 
 
+_PAIRED_COUNTS = dict.fromkeys((f"mathematics_dlp:{y}" for y in (3, 4, 5, 6)), 101)
+_PAIRED_COUNTS.update(dict.fromkeys((f"science_dlp:{y}" for y in (2, 3, 6)), 70))
+_PAIRED_TAG = re.compile(r'(?<!\w)(?:Session [0-9]+ )?([LR])([0-9]{2,3})(?: \(part ([0-9]+)\))?:\s*(?:(Lesson|Review) ([0-9]{2,3})\s+)?')
+_PAIRED_RESERVE = re.compile(r'^Session [0-9]+ (Reserve / PBD\b.*)$')
+_REMAINING_NUMBER = re.compile(r'\b(?:Lesson|Review) [0-9]{2,3}\b')
+def _paired_text(s):
+    return re.sub(r"(?<=\w)- (?=\w)", "-", " ".join(s.split()))
+def _paired_title(s):
+    if not s.startswith("Session "):
+        return s
+    reserve=_PAIRED_RESERVE.fullmatch(s)
+    if reserve:
+        return reserve[1]
+    def fix(m):
+        typ,id,part,tag,duplicate=m.groups()
+        if typ=='L' and tag != 'Lesson':
+            raise ValueError(f'Missing paired Lesson: {s}')
+        if duplicate and duplicate!=id:
+            raise ValueError(f'Mismatched display IDs: {s}')
+        return (f"Part {part}: " if part else "") + ("Review " if tag == "Review" else "")
+    clean=_PAIRED_TAG.sub(fix,s).strip()
+    if clean.startswith("Session ") or _REMAINING_NUMBER.search(clean):
+        raise ValueError(f'Unrecognized display marker: {s}')
+    return clean
+
+def _paired_groups(p):
+    if not any(heading in p.get_text() for heading in ("Lesson / Unit", "Topic / Unit")):
+        return []
+    coll=[l for bl in p.get_text('dict')['blocks'] for l in bl.get('lines',[]) if 124.6 < l['bbox'][0] < 124.9]
+    result=[]
+    for l in sorted(coll,key=lambda l:l['bbox'][1]):
+        if not result or not (9.6<=l['bbox'][1]-result[-1][-1]['bbox'][1]<=10):
+            result.append([])
+        result[-1].append(l)
+    return result
+
+
+def _is_paired_source(key, digest):
+    return key in _PAIRED_COUNTS and digest == PINS[key][-1]
+
+
+def _paired_word_without_sequence(doc, key):
+    titles, headings = [], []
+    for table in doc.tables:
+        if len(table.rows[0].cells) < 2:
+            continue
+        heading = table.rows[0].cells[1]
+        if heading.text != "Lesson / Unit":
+            continue
+        runs = [r for p in heading.paragraphs for r in p.runs if r.text]
+        if len(runs) != 1:
+            raise ValueError("Unexpected paired DLP heading")
+        headings.append(runs[0])
+        for row in table.rows[1:]:
+            cell = row.cells[1]
+            t = cell.text
+            found = [r for p in cell.paragraphs for r in p.runs if r.text]
+            if not t.startswith("Session ") or len(found) != 1 or found[0].text != t:
+                raise ValueError("Unexpected paired DLP title cell")
+            titles.append((found[0], _paired_title(t)))
+    if len(titles) != _PAIRED_COUNTS[key]:
+        raise ValueError("Unexpected paired DLP timetable size")
+    for run, t in titles:
+        run.text = t
+    for heading in headings:
+        heading.text = "Topic / Unit"
+
+
+def _wrap_title(text, font, size, width):
+    buffer, result = "", []
+    for word in text.split():
+        test = (buffer + " " + word).strip()
+        if buffer and font.text_length(test, fontsize=size) > width:
+            result.append(buffer)
+            buffer = word
+        else:
+            buffer = test
+        if font.text_length(buffer, fontsize=size) > width:
+            raise ValueError("Paired DLP title word exceeds column")
+    return result + [buffer]
+
+
+def _paired_pdf_without_sequence(out, key):
+    import fitz
+    font = fitz.Font("helv")
+    plans, total = [], 0
+    for page in list(out)[1:]:
+        groups = _paired_groups(page)
+        if not groups:
+            continue
+        heads = [sp for block in page.get_text("dict")["blocks"] for line in block.get("lines", ())
+                 for sp in line["spans"] if sp["text"] == "Lesson / Unit"
+                 and 150 < sp["bbox"][0] < 175 and sp["bbox"][1] < 90]
+        if len(heads) != 1:
+            raise ValueError("Unexpected paired DLP PDF heading")
+        title = heads[0]
+        remove = [fitz.Rect(title["bbox"])]
+        edits = [(title, "Topic / Unit", "hebo", title["origin"][0] + 1)]
+        for lines in groups:
+            current = _paired_text(" ".join("".join(sp["text"] for sp in line["spans"]) for line in lines))
+            if not current.startswith("Session "):
+                continue
+            normalized = _paired_title(current)
+            spans = [line["spans"] for line in lines]
+            if any(len(row) != 1 or row[0]["font"] != "LiberationSans" or row[0]["size"] != 8.5 for row in spans):
+                raise ValueError("Unexpected paired DLP PDF title text")
+            wrapped = _wrap_title(normalized, font, 8.5, 121)
+            if len(wrapped) > len(lines):
+                raise ValueError("Paired DLP title exceeds row height")
+            for row in spans:
+                remove.append(fitz.Rect(row[0]["bbox"]))
+            edits.extend((row[0], line, "helv", row[0]["origin"][0]) for row,line in zip(spans,wrapped))
+            total += 1
+        plans.append((page.number, remove, edits))
+    if total != _PAIRED_COUNTS[key]:
+        raise ValueError("Unexpected size of paired DLP PDF")
+    for n, remove, edits in plans:
+        page = out[n]
+        for rect in remove:
+            page.add_redact_annot(rect, fill=False, cross_out=False)
+        page.apply_redactions(images=0, graphics=0, text=0)
+        page.insert_font(fontname="DlpTitleText", fontbuffer=font.buffer)
+        for span, text, fontname, left in edits:
+            c = span["color"]
+            rgb = tuple(((c >> shift) & 255) / 255 for shift in (16, 8, 0))
+            page.insert_text((left, span["origin"][1]), text, fontsize=span["size"], fontname="DlpTitleText" if fontname == "helv" else fontname, color=rgb)
+
+
 def enabled(key):
     return key in PINS and os.environ.get(_FLAG) == "1"
 
@@ -176,12 +304,15 @@ def pdf_cover(raw, key, digest, account, paid, *, flexible=False):
             tags = _insert_cover(out,key,identity)
             out.insert_pdf(src,from_page=1)
             out.set_metadata(src.metadata)
-            if key in _SEQUENCE_COUNTS:
+            if key in _SEQUENCE_COUNTS or _is_paired_source(key, digest):
                 # Work on a copy so an unknown layout keeps the approved cover
                 # and original content instead of losing formatting or access.
                 try:
                     with fitz.open(stream=out.tobytes(), filetype="pdf") as formatted:
-                        _pdf_without_sequence(formatted, key)
+                        if key in _SEQUENCE_COUNTS:
+                            _pdf_without_sequence(formatted, key)
+                        else:
+                            _paired_pdf_without_sequence(formatted, key)
                         return formatted.tobytes(garbage=4,deflate=True),tags
                 except Exception:
                     _LOG.warning("DLP numbering layout unknown; retaining approved original tables")
@@ -220,10 +351,13 @@ def word_cover(original, pdf, lock, key, identity):
             _insert_cover(result,key,identity)
             png=result[0].get_pixmap(matrix=fitz.Matrix(2,2),alpha=False).tobytes("png")
         body = None
-        if key in _SEQUENCE_COUNTS:
+        if key in _SEQUENCE_COUNTS or _is_paired_source(key, sha256(pdf).hexdigest()):
             try:
                 from lxml import etree
-                _word_without_sequence(doc, key)
+                if key in _SEQUENCE_COUNTS:
+                    _word_without_sequence(doc, key)
+                else:
+                    _paired_word_without_sequence(doc, key)
                 body = etree.tostring(doc._element, encoding="UTF-8",
                                       xml_declaration=True, standalone=True)
             except Exception:
