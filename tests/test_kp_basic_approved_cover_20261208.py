@@ -107,3 +107,6 @@ class TestKPBasicCover(TestCase):
                             self.assertEqual(ori[j].get_pixmap().digest,out[j].get_pixmap().digest)
                     new=Document(BytesIO(word.data))
                     self.assertEqual([tab._tbl.xml],[s._tbl.xml for s in new.tables])
+
+# Run the paired calendar/source invariance check in the existing cover QA job.
+from tests.test_rpt_kp27_three_schedule import CombinedTidy

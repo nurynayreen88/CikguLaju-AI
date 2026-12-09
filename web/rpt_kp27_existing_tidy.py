@@ -3,6 +3,7 @@ from functools import lru_cache
 from hashlib import sha256
 from io import BytesIO
 from itertools import groupby
+from web import rpt_kp27_three_schedule as three
 import re
 CODES={"bahasa_inggeris_sk":(151,39),"bahasa_arab":(113,38),
        "pendidikan_islam":(113,38),"pendidikan_moral":(113,38)}
@@ -19,8 +20,12 @@ def _cell_set(c,msg):
 def _format_master(raw,subject):
     from docx import Document
     from docx.table import _Cell
-    n,w=CODES[subject]
     d=Document(BytesIO(raw))
+    if subject in three.SUBJECTS:
+        if len(d.tables)<2:raise ValueError("Unexpected combined RPT table count")
+        three.format_table(d.tables[0],_cell_set)
+        buf=BytesIO();d.save(buf);return buf.getvalue()
+    n,w=CODES[subject]
     if len(d.tables)!=1:raise ValueError("Unexpected RPT table count")
     t=d.tables[0]
     rows=[[cell.text for cell in r.cells] for r in t.rows]
@@ -41,26 +46,28 @@ def _format_master(raw,subject):
         raise ValueError("Academic material changed")
     buf=BytesIO();d.save(buf);return buf.getvalue()
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=7)
 def _master(subject):
     from web import kp2027_year1_rpt_revised_combined as r
+    from web import kp2027_year1_rpt_combined as ab
     from web import rpt_kp_basic_approved_cover_20261208 as cover
-    old,_,_=r.document(subject,"docx")
+    old,_,_=(ab if subject in three.SUBJECTS else r).document(subject,"docx")
     if sha256(old).hexdigest()!=cover.ENTRIES[subject][1]["docx"]:
         raise ValueError("Different approved RPT edition")
     generic=cover._word(old,subject,("","","",None))
     return _format_master(generic,subject)
 
 # Set from tests using the same LibreOffice line used to render production Word masters.
-PAGES={"bahasa_inggeris_sk":22,"bahasa_arab":15,"pendidikan_islam":12,"pendidikan_moral":14}
+PAGES={"bahasa_inggeris_sk":22,"bahasa_arab":15,"pendidikan_islam":12,"pendidikan_moral":14,"bahasa_melayu":40,"matematik":26,"alam_dan_manusia":34}
 
-@lru_cache(maxsize=4)
+@lru_cache(maxsize=7)
 def _generic_pdf(subject):
     from web import rpt_word_master_remote as export
     return export.convert(_master(subject),PAGES[subject],timeout=32)
 
 def document(subject,fmt,fields):
-    if subject not in CODES or fmt not in ("docx","pdf"):return None
+    if subject not in CODES and subject not in three.SUBJECTS:return None
+    if fmt not in ("docx","pdf"):return None
     from web import rpt_word_master_remote as export
     if not export.configured():return None
     school,teacher,_state,logo=fields
