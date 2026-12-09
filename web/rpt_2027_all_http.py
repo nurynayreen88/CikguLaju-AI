@@ -844,7 +844,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
         if os.environ.get("CIKGULAJU_RPT_SJK_APPROVED_COVER")=="1":
             from web.rpt_sjk_approved_cover_20261208 import revised_download
-            revised=revised_download(path.read_bytes(),(school,slug,year),fmt,account,path.name,source_path=path)
+            revised=revised_download(path.read_bytes(),(school,slug,year),fmt,account,path.name)
             if revised is not None:
                 return revised
         if school=="sjkc" and slug=="bahasa-melayu" and fmt=="docx" and year in (3,4,5,6) and os.environ.get("CIKGULAJU_RPT_SJK_BM_REPEAT_HEADERS")=="1":
@@ -1173,4 +1173,3 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Cover-Status"]="unverified"
         return response
     return bp
-
