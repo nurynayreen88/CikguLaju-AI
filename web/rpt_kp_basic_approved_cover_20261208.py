@@ -125,7 +125,14 @@ def replace(raw,key,fmt,account,paid):
             if not cfg or cfg.get("account_backend")!="supabase":return None
             identity=school_identity(cfg,account["telegram_user_id"],allow_teacher_only=True) or {}
         fields=_identity_fields(identity)
-        data=_pdf(raw,key,fields) if fmt=="pdf" else _word(raw,key,fields)
+        from web.rpt_kp27_existing_tidy import document as tidy_document
+        try:
+            data=tidy_document(key,fmt,fields)
+        except Exception:
+            _LOG.warning("KP2027 tidy RPT unavailable; retaining approved edition")
+            data=None
+        if data is None:
+            data=_pdf(raw,key,fields) if fmt=="pdf" else _word(raw,key,fields)
         return data,bool(fields[0] or fields[1] or fields[3])
     except Exception:
         _LOG.warning("Approved KP2027 cover unavailable; retaining existing download")
