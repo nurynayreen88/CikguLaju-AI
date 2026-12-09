@@ -2359,6 +2359,11 @@ const kp2027PilotGroup=document.getElementById("kp2027-pilot-group");
 const kp2027PilotActions=document.getElementById("kp2027-pilot-downloads");
 const kp2027PilotStatus=document.getElementById("kp2027-pilot-status");
 const kp2027PilotButtons=[document.getElementById("kp2027-pilot-word"),document.getElementById("kp2027-pilot-pdf")];
+// Keep the two verified BI SK Year 1 editions distinct without changing either source route.
+const kp27EnglishSkBasis=Object.freeze({
+ dk:{label:"Bahasa Inggeris SK (Dokumen Kurikulum)",note:"Aktiviti berasaskan Dokumen Kurikulum. Tidak terikat pada susunan buku teks."},
+ book:{label:"Bahasa Inggeris SK (DK + Buku Teks)",note:"Dokumen Kurikulum dipadankan dengan tajuk dan halaman buku teks Bright Minds."}
+});
 const kp2027PilotRoutes={BM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/bahasa-melayu-sjkc",MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",MATH_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/matematik-sjkc",ALAM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/alam-dan-manusia-sjkc",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",PJ_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2",ENGLISH_SJK_KP2027:"/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",MORAL_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab",PI_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-islam"};
 let kp2027PilotEpoch=0,kp2027PilotInventory=null,kp2027PilotBusy=false;
 // Match the 2027 school calendar: Kedah, Kelantan and Terengganu are A.
@@ -2864,8 +2869,8 @@ year.addEventListener("change",async()=>{
    ...(document.querySelector('meta[name="cikgulaju-pj-sjkc-enabled"]')?.content==="1"?[{value:"PJ_SJKC_KP2027",label:"Pendidikan Jasmani SJKC"}]:[]),
    ...(document.querySelector('meta[name="cikgulaju-math-sjkc-enabled"]')?.content==="1"?[{value:"MATH_SJKC_KP2027",label:"Matematik SJKC"}]:[]),
    ...(document.querySelector('meta[name="cikgulaju-alam-sjkc-enabled"]')?.content==="1"?[{value:"ALAM_SJKC_KP2027",label:"Alam dan Manusia SJKC"}]:[]),
-   {value:"ENGLISH_SK_KP2027",label:"Bahasa Inggeris SK — V1 (KP2027)"},
-   ...(document.querySelector('meta[name="cikgulaju-english-v2-enabled"]')?.content==="1"?[{value:"ENGLISH_SK_KP2027_V2",label:"Bahasa Inggeris SK — V2 (Text Book Based)"}]:[]),
+   {value:"ENGLISH_SK_KP2027",label:kp27EnglishSkBasis.dk.label},
+   ...(document.querySelector('meta[name="cikgulaju-english-v2-enabled"]')?.content==="1"?[{value:"ENGLISH_SK_KP2027_V2",label:kp27EnglishSkBasis.book.label}]:[]),
    ...(document.querySelector('meta[name="cikgulaju-english-sjk-enabled"]')?.content==="1"?[{value:"ENGLISH_SJK_KP2027",label:"Bahasa Inggeris SJK"}]:[]),
    {value:"MORAL_KP2027",label:"Pendidikan Moral SK"},
    ...(document.querySelector('meta[name="cikgulaju-moral-sjkc-enabled"]')?.content==="1"?[{value:"MORAL_SJKC_KP2027",label:"Pendidikan Moral SJKC"}]:[]),
@@ -2994,6 +2999,9 @@ async function loadRphSubject(_event,legacyBank=false){
     kp2027BmLegacySwitch.hidden=false;
    }
    kp2027DisplayUnits();
+   const basis=code==="ENGLISH_SK_KP2027"?kp27EnglishSkBasis.dk:
+    code==="ENGLISH_SK_KP2027_V2"?kp27EnglishSkBasis.book:null;
+   if(basis)catalogStatus.textContent+=" "+basis.note;
   }catch(error){
    if(revision!==kp2027PilotEpoch||subject.value!==code||curriculum.value!=="kp2027")return;
    catalogStatus.textContent=error.message;
@@ -3776,7 +3784,9 @@ async function loadRptCatalog(){
     if(!item||!["matematik","bahasa_melayu","alam_dan_manusia","english","english_v2","english_sjk","bahasa_arab","pendidikan_islam","pendidikan_moral","moral_sjkc","pj_sjkc","pj_sk","math_sjkc","alam_sjkc","bm_sjkc"].includes(item.code)||
        item.kp2027_combined!==true||
        item.year!==1||item.pdf_ready!==true||item.docx_ready!==true)continue;
-    const entry={item:{code:item.code,label:item.label},year:item,curriculum:"kp2027"};
+    const label=item.code==="english"?kp27EnglishSkBasis.dk.label:
+     item.code==="english_v2"?kp27EnglishSkBasis.book.label:item.label;
+    const entry={item:{code:item.code,label},year:item,curriculum:"kp2027"};
     const oldIndex=entries.findIndex(e=>e.item.code===item.code&&e.year.year===1);
     if(oldIndex>=0)entries[oldIndex]=entry;
     else entries.push(entry);
