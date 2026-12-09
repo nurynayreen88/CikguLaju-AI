@@ -1,0 +1,28 @@
+name: RPH subject palette regression
+on:
+  pull_request:
+    paths:
+      - 'web/rph_subject_palette.py'
+      - 'web/rph_table_layout.py'
+      - 'web/kp2027_*_bm_layout.py'
+      - 'web/kp2027_english_y1_rph_web.py'
+      - 'web/kp2027_english_y1_v2_private.py'
+      - 'web/kp2027_english_sjk_y1_compact.py'
+      - 'web/ppki_reviewed_release.py'
+      - 'web/english_y5_reviewed_web_20261207.py'
+      - 'web/science_y23_ordinary_web.py'
+      - 'tests/test_rph_subject_palette.py'
+      - '.github/workflows/rph-subject-palette-qa.yml'
+permissions:
+  contents: read
+jobs:
+  palette-invariants:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_rph_subject_palette.py -v
+      - run: python -m py_compile web/rph_subject_palette.py web/rph_table_layout.py web/ppki_reviewed_release.py web/kp2027_english_y1_rph_web.py web/kp2027_english_y1_v2_private.py web/kp2027_english_sjk_y1_compact.py web/kp2027_alam_sjkc_bm_layout.py web/kp2027_math_sjkc_bm_layout.py web/kp2027_pj_sjkc_bm_layout.py web/kp2027_moral_sjkc_bm_layout.py web/english_y5_reviewed_web_20261207.py web/science_y23_ordinary_web.py

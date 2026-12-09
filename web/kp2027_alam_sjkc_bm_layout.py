@@ -21,6 +21,8 @@ def word_master(raw, lesson, parsed):
           ("EMK / Nilai",source["EMK"]),("PAK21 / KBAT",source["PAK21"]),
           ("BBM",bbm),("Pentaksiran / PBD",source["Pentaksiran"])]
     word = compose(header,rows,source,parsed)
+    from web.rph_subject_palette import recolor_rph
+    word = recolor_rph(word, "ALAM", ("E7EFF7",))
     if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_ALAM_SJKC") == "1":
         from web.rph_table_spacing import apply_rph_line_spacing
         word = apply_rph_line_spacing(word, line_spacing=1.5)

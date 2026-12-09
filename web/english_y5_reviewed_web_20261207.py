@@ -88,7 +88,8 @@ def document(data, fmt):
         raise ValueError("Unsupported reviewed RPH selection")
     doc = BytesIO()
     render_word(data,doc)
-    doc.seek(0)
+    from web.rph_subject_palette import recolor_rph
+    doc = BytesIO(recolor_rph(doc.getvalue(), "ENGLISH", ("E7EFF7", "F2EAF6")))
     if fmt=="word":
         return doc
     if fmt=="pdf":

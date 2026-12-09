@@ -44,6 +44,10 @@ def _theme(data):
     else:
         subject = alias.get(subject, subject)
     theme = _canonical_subjects().get(subject) or {}
+    from web.rph_subject_palette import enabled, subject_color
+    color = subject_color(subject) if enabled() else None
+    if color:
+        return color, color, theme.get("direction") == "rtl"
     return (
         str(theme.get("tone") or "#EDF3FA").lstrip("#").upper(),
         str(theme.get("strong") or "#DBE8F5").lstrip("#").upper(),

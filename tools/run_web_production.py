@@ -648,6 +648,19 @@ def _reviewed_ppki_smoke():
                 if not any(row["value"] == unit and any(x["value"] == lesson for x in row["lessons"]) for row in units):
                     raise ValueError("Reviewed lesson missing from PPKI options")
             word = reviewed.document(selection, "word")
+            from web.rph_subject_palette import enabled as palette_enabled, subject_color
+            palette_color = subject_color(code) if palette_enabled() and marker in {
+                "PPKI_BM_Y5", "PPKI_EN_Y6", "PPKI_PSSAS_Y5",
+                "PPKI_PSV_Y5", "PPKI_MORAL_Y5", "PPKI_PJ_Y3",
+            } else None
+            if palette_color:
+                from lxml import etree
+                with ZipFile(BytesIO(word.getvalue())) as source:
+                    xml = etree.fromstring(source.read("word/document.xml"))
+                ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
+                fills = xml.xpath("//w:tcPr/w:shd/@w:fill", namespaces=ns)
+                if palette_color not in {val.upper() for val in fills}:
+                    raise ValueError("Unexpected reviewed RPH Word fill")
             if revision_sp is not None:
                 from docx import Document
                 if revision_sp not in Document(word).tables[1].cell(1, 1).text:
@@ -659,12 +672,23 @@ def _reviewed_ppki_smoke():
                 print(marker + "_BBM_OK", flush=True)
             for attempt in range(3):
                 try:
-                    reviewed.document(selection, "pdf")
+                    pdf = reviewed.document(selection, "pdf")
                     break
                 except TimeoutError:
                     if attempt == 2:
                         raise
                     sleep(12)
+            if palette_color:
+                import fitz
+                with fitz.open(stream=pdf.getvalue(), filetype="pdf") as pdf_doc:
+                    if len(pdf_doc) != 1:
+                        raise ValueError("Reviewed RPH PDF outside one page")
+                    fills = {"".join(f"{round(255 * c):02X}" for c in shape["fill"])
+                             for shape in pdf_doc[0].get_drawings()
+                             if shape.get("fill") and len(shape["fill"]) == 3}
+                if palette_color not in fills:
+                    raise ValueError("Unexpected reviewed RPH PDF fill")
+                print(marker + "_PALETTE_OK " + palette_color, flush=True)
             print(marker + "_PDF_OK", flush=True)
         except Exception as exc:
             print(marker + "_SMOKE_FAILED", type(exc).__name__, flush=True)

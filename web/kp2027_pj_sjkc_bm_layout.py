@@ -29,6 +29,8 @@ def word_master(raw, lesson, parsed):
         ("Pentaksiran / PBD",source["Pentaksiran"])
     ]
     word = compose(header,labels,source,parsed,compact=True)
+    from web.rph_subject_palette import recolor_rph
+    word = recolor_rph(word, "PJ", ("E7EFF7",))
     if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_PJ_SJKC") == "1":
         from web.rph_table_spacing import apply_rph_line_spacing
         word = apply_rph_line_spacing(word, line_spacing=1.12, page_vertical_margins_pt=(21, 20))

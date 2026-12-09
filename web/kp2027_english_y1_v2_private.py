@@ -193,6 +193,8 @@ def render_pair(number,fields,config,converter=None):
     if os.getenv("CIKGULAJU_RPH_LINE_SPACING_KP2027_EN_SK_BOOK") == "1":
         from web.rph_table_spacing import apply_rph_line_spacing
         word = apply_rph_line_spacing(word, line_spacing=1.25)
+    from web.rph_subject_palette import recolor_rph
+    word = recolor_rph(word, "ENGLISH", ("E8F0F8", "E4F0F6"))
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=22)
     with fitz.open(stream=pdf,filetype="pdf") as doc:
         if len(doc)!=1 or abs(doc[0].rect.width-595.28)>2 or abs(doc[0].rect.height-841.89)>2:
