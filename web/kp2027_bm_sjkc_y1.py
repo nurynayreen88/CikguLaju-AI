@@ -103,15 +103,19 @@ def render_pair(number,fields,converter=None):
     word=_rebuild("rph",number)
     if any(parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:","_reflection")):
         d=Document(BytesIO(word))
-        header=d.tables[0].cell(0,1).paragraphs
-        if len(header)!=4 or header[0].text!="Maklumat Kelas":
+        table=d.tables[0]
+        if len(table.rows)!=2 or table.cell(0,1).text!="Maklumat Kelas":
             raise ValueError("Unexpected RPH header")
-        day="__________"
+        header=table.cell(1,0).paragraphs
+        if len(header)!=1 or not header[0].text.startswith("Kelas: "):
+            raise ValueError("Unexpected RPH metadata row")
+        day="_____"
         if parsed["Tarikh:"]:
             day=("Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu","Ahad")[datetime.strptime(parsed["Tarikh:"],"%d/%m/%Y").weekday()]
-        _set(header[1],f"Kelas: {parsed['Kelas:'] or '__________'}    Tarikh: {parsed['Tarikh:'] or '__________'}")
-        _set(header[2],f"Hari: {day}    Masa: {parsed['Masa:'] or '__________'}")
-        _set(header[3],f"Bil. Murid: {parsed['Bil. Murid:'] or '______'}    Tempoh: 60 minit")
+        meta=(f"Kelas: {parsed['Kelas:'] or '_____'} | Tarikh: {parsed['Tarikh:'] or '_____'} | "
+              f"Hari: {day} | Masa: {parsed['Masa:'] or '_____'} | "
+              f"Bil. Murid: {parsed['Bil. Murid:'] or '___'} | Tempoh: 60 minit")
+        _set(header[0],meta)
         if parsed["_reflection"]:
             cell=d.tables[-1].rows[-1].cells[1]
             _set(cell.paragraphs[0],parsed["_reflection"])
