@@ -1,3 +1,4 @@
+from collections import Counter
 from unicodedata import normalize
 from hashlib import sha256
 from io import BytesIO
@@ -58,10 +59,31 @@ class DpkWebCoverTest(unittest.TestCase):
                         self.assertIn(f"MATEMATIK SK (DPK EDISI 3) TAHUN {year}",front)
                         self.assertNotIn("WRONG",front)
                         self.assertNotIn("Kumpulan",front)
+                        removed=[]
                         for i in range(1,len(src)):
-                            self.assertEqual(out[i].get_pixmap().digest,src[i].get_pixmap().digest)
-                            self.assertEqual(out[i].get_text(),src[i].get_text())
+                            self.assertEqual(out[i].rect,src[i].rect)
                             self.assertEqual(out[i].get_links(),src[i].get_links())
+                            old_words=src[i].get_text("words")
+                            new_words=out[i].get_text("words")
+
+                            def at_duration_column(w):
+                                return abs(w[0]-147)<.1
+
+                            def number(w):
+                                return at_duration_column(w) and len(w[4])==3 and w[4].isdigit()
+
+                            def key(w):
+                                return tuple(round(v,1) for v in w[:2])+(w[4],)
+
+                            removed.extend(int(w[4]) for w in old_words if number(w))
+                            old=Counter(key(w) for w in old_words if not number(w)
+                                        and not (at_duration_column(w) and w[4]=="Lesson"))
+                            new=Counter(key(w) for w in new_words
+                                        if not (at_duration_column(w) and w[4]=="Tempoh"))
+                            self.assertEqual(old,new)
+                            self.assertEqual(sum(at_duration_column(w) and w[4]=="Tempoh"
+                                                 for w in new_words),1)
+                        self.assertEqual(removed,list(range(1,118)))
                         if uid==22:
                             self.assertEqual(front.count(school),1)
                             self.assertEqual(front.count(teacher),1)
