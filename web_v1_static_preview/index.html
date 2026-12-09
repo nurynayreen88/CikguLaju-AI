@@ -2364,6 +2364,18 @@ const kp27EnglishSkBasis=Object.freeze({
  dk:{label:"Bahasa Inggeris SK (Dokumen Kurikulum)",note:"Aktiviti berasaskan Dokumen Kurikulum. Tidak terikat pada susunan buku teks."},
  book:{label:"Bahasa Inggeris SK (DK + Buku Teks)",note:"Dokumen Kurikulum dipadankan dengan tajuk dan halaman buku teks Bright Minds."}
 });
+// Only these existing Year 1 banks have edition-specific textbook page mapping.
+const kp27TextbookSources=Object.freeze({
+ ENGLISH_SJK_KP2027:{name:"Bahasa Inggeris SJK",rpt:"english_sjk"},
+ MATH_SJKC_KP2027:{name:"Matematik SJKC",rpt:"math_sjkc"},
+ ALAM_SJKC_KP2027:{name:"Alam dan Manusia SJKC",rpt:"alam_sjkc"},
+ PJ_SJKC_KP2027:{name:"Pendidikan Jasmani SJKC",rpt:"pj_sjkc"},
+ MORAL_SJKC_KP2027:{name:"Pendidikan Moral SJKC",rpt:"moral_sjkc"}
+});
+const kp27TextbookLabel=source=>source.name+" (DK + Buku Teks)";
+const kp27TextbookRpt=Object.freeze(Object.fromEntries(
+ Object.values(kp27TextbookSources).map(source=>[source.rpt,kp27TextbookLabel(source)])
+));
 const kp2027PilotRoutes={BM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/bahasa-melayu-sjkc",MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",MATH_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/matematik-sjkc",ALAM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/alam-dan-manusia-sjkc",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",PJ_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2",ENGLISH_SJK_KP2027:"/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",MORAL_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab",PI_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-islam"};
 let kp2027PilotEpoch=0,kp2027PilotInventory=null,kp2027PilotBusy=false;
 // Match the 2027 school calendar: Kedah, Kelantan and Terengganu are A.
@@ -2866,14 +2878,14 @@ year.addEventListener("change",async()=>{
    {value:"BM_SK_KP2027",label:"Bahasa Melayu SK (KP2027)"},
    ...(document.querySelector('meta[name="cikgulaju-bm-sjkc-enabled"]')?.content==="1"?[{value:"BM_SJKC_KP2027",label:"Bahasa Melayu SJKC (KP2027)"}]:[]),
    {value:"PJ_KP2027",label:"Pendidikan Jasmani (KP2027)"},
-   ...(document.querySelector('meta[name="cikgulaju-pj-sjkc-enabled"]')?.content==="1"?[{value:"PJ_SJKC_KP2027",label:"Pendidikan Jasmani SJKC"}]:[]),
-   ...(document.querySelector('meta[name="cikgulaju-math-sjkc-enabled"]')?.content==="1"?[{value:"MATH_SJKC_KP2027",label:"Matematik SJKC"}]:[]),
-   ...(document.querySelector('meta[name="cikgulaju-alam-sjkc-enabled"]')?.content==="1"?[{value:"ALAM_SJKC_KP2027",label:"Alam dan Manusia SJKC"}]:[]),
+   ...(document.querySelector('meta[name="cikgulaju-pj-sjkc-enabled"]')?.content==="1"?[{value:"PJ_SJKC_KP2027",label:kp27TextbookLabel(kp27TextbookSources.PJ_SJKC_KP2027)}]:[]),
+   ...(document.querySelector('meta[name="cikgulaju-math-sjkc-enabled"]')?.content==="1"?[{value:"MATH_SJKC_KP2027",label:kp27TextbookLabel(kp27TextbookSources.MATH_SJKC_KP2027)}]:[]),
+   ...(document.querySelector('meta[name="cikgulaju-alam-sjkc-enabled"]')?.content==="1"?[{value:"ALAM_SJKC_KP2027",label:kp27TextbookLabel(kp27TextbookSources.ALAM_SJKC_KP2027)}]:[]),
    {value:"ENGLISH_SK_KP2027",label:kp27EnglishSkBasis.dk.label},
    ...(document.querySelector('meta[name="cikgulaju-english-v2-enabled"]')?.content==="1"?[{value:"ENGLISH_SK_KP2027_V2",label:kp27EnglishSkBasis.book.label}]:[]),
-   ...(document.querySelector('meta[name="cikgulaju-english-sjk-enabled"]')?.content==="1"?[{value:"ENGLISH_SJK_KP2027",label:"Bahasa Inggeris SJK"}]:[]),
+   ...(document.querySelector('meta[name="cikgulaju-english-sjk-enabled"]')?.content==="1"?[{value:"ENGLISH_SJK_KP2027",label:kp27TextbookLabel(kp27TextbookSources.ENGLISH_SJK_KP2027)}]:[]),
    {value:"MORAL_KP2027",label:"Pendidikan Moral SK"},
-   ...(document.querySelector('meta[name="cikgulaju-moral-sjkc-enabled"]')?.content==="1"?[{value:"MORAL_SJKC_KP2027",label:"Pendidikan Moral SJKC"}]:[]),
+   ...(document.querySelector('meta[name="cikgulaju-moral-sjkc-enabled"]')?.content==="1"?[{value:"MORAL_SJKC_KP2027",label:kp27TextbookLabel(kp27TextbookSources.MORAL_SJKC_KP2027)}]:[]),
    {value:"ARABIC_KP2027",label:"Bahasa Arab (KP2027)"},
    {value:"PI_KP2027",label:"Pendidikan Islam (KP2027)"}
   ],"Pilih Subjek");
@@ -3002,6 +3014,8 @@ async function loadRphSubject(_event,legacyBank=false){
    const basis=code==="ENGLISH_SK_KP2027"?kp27EnglishSkBasis.dk:
     code==="ENGLISH_SK_KP2027_V2"?kp27EnglishSkBasis.book:null;
    if(basis)catalogStatus.textContent+=" "+basis.note;
+   else if(Object.hasOwn(kp27TextbookSources,code))
+    catalogStatus.textContent+=" Dipadankan dengan tajuk dan halaman buku teks bagi aliran ini.";
   }catch(error){
    if(revision!==kp2027PilotEpoch||subject.value!==code||curriculum.value!=="kp2027")return;
    catalogStatus.textContent=error.message;
@@ -3785,7 +3799,7 @@ async function loadRptCatalog(){
        item.kp2027_combined!==true||
        item.year!==1||item.pdf_ready!==true||item.docx_ready!==true)continue;
     const label=item.code==="english"?kp27EnglishSkBasis.dk.label:
-     item.code==="english_v2"?kp27EnglishSkBasis.book.label:item.label;
+     item.code==="english_v2"?kp27EnglishSkBasis.book.label:kp27TextbookRpt[item.code]??item.label;
     const entry={item:{code:item.code,label},year:item,curriculum:"kp2027"};
     const oldIndex=entries.findIndex(e=>e.item.code===item.code&&e.year.year===1);
     if(oldIndex>=0)entries[oldIndex]=entry;
