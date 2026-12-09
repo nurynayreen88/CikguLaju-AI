@@ -804,6 +804,39 @@
           "e79f34cdeb6c1154f6864373e2503722124408ca4b602315d24b4a2218a3c191"
         ]
       }
+    },
+    {
+      "year": 4,
+      "count": 91,
+      "units": 21,
+      "flag": "CIKGULAJU_PPKI_BM4_REVIEWED",
+      "stem": "rpt_ppki_bahasa_melayu_ppki_t4",
+      "label": "Bahasa Melayu (PPKI)",
+      "pins": {
+        "docx": [
+          45840,
+          "d76b7cec9138ec4b1d98b5ca8c122ebd745c51ead92070bd0f71e993028b1847",
+          "a8d248f35abf09b6fcebb80fd81b7d08e57ef2ebe891a573e81792b5406f5342"
+        ],
+        "pdf": [
+          465488,
+          "e0913d3110aa1c473540154ea5efcd97b1f545cb8ef8e531ea59880556f1db2f",
+          "d18834ba3b0c109f7b20559eaeed525869ffa67c2a9c256454767a4522eff541"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          46880,
+          "68a36d8631908005a3916c9886f2c5d1f81702b167755f58360aa8a534bbd982",
+          "33c1e3b2c7e9264ebc4afa60bac29086a78c02989a3f35dad20a5aaa84bab608"
+        ],
+        "pdf": [
+          426464,
+          "f1b5ea9c1e6d18450397ed2ea0a1273ee82938f4ee555128783cb12067084d6f",
+          "37e6dad5d3f7f14de09402e5edc01d88f5524a54e7d8d9d5e9d776314dcea111"
+        ]
+      },
+      "note": "Bank separa: 91 daripada 96 PdP. PdP 079, 083, 086, 090 dan 094 belum tersedia kerana semakan kod kurikulum. BBM ialah koleksi terpilih."
     }
   ],
   "bahasa_inggeris_ppki": [

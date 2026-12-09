@@ -1,0 +1,1080 @@
+[
+  {
+    "value": "1",
+    "label": "Unit 1: Hebatnya Keluargaku",
+    "unit_code": "1",
+    "theme": "Kekeluargaan",
+    "lessons": [
+      {
+        "value": "001",
+        "label": "PdP 1 · Dengar dan namakan hubungan dalam keluarga rekaan",
+        "textbook_ref": "Buku Teks hlm. 2–3",
+        "standard_pembelajaran": "1.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "002",
+        "label": "PdP 2 · Bunyikan dan batangkan suku kata Sayangi Ibu",
+        "textbook_ref": "Buku Teks hlm. 4",
+        "standard_pembelajaran": "2.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "003",
+        "label": "PdP 3 · Beri respons terhadap cerita pendek Sayangi Ibu",
+        "textbook_ref": "Buku Teks hlm. 4",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "004",
+        "label": "PdP 4 · Eja dan bunyikan suku kata Bapaku Gagah",
+        "textbook_ref": "Buku Teks hlm. 5",
+        "standard_pembelajaran": "2.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "005",
+        "label": "PdP 5 · Salin dan tulis suku kata terbuka dan tertutup",
+        "textbook_ref": "Buku Teks hlm. 6",
+        "standard_pembelajaran": "3.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "2",
+    "label": "Unit 2: Eratkan Hubungan",
+    "unit_code": "2",
+    "theme": "Kekeluargaan",
+    "lessons": [
+      {
+        "value": "006",
+        "label": "PdP 6 · Dengar dan namakan gambar aktiviti hujung minggu",
+        "textbook_ref": "Buku Teks hlm. 7",
+        "standard_pembelajaran": "1.1.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "007",
+        "label": "PdP 7 · Eja dan batangkan suku kata dalam Lakukan Bersama-sama",
+        "textbook_ref": "Buku Teks hlm. 8–9",
+        "standard_pembelajaran": "2.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "008",
+        "label": "PdP 8 · Batangkan perkataan dalam Mendaki Gunung Datuk",
+        "textbook_ref": "Buku Teks hlm. 10",
+        "standard_pembelajaran": "2.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "009",
+        "label": "PdP 9 · Eja dan batangkan perkataan tentang berkongsi makanan",
+        "textbook_ref": "Buku Teks hlm. 11",
+        "standard_pembelajaran": "2.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "010",
+        "label": "PdP 10 · Salin dan tulis suku kata melalui permainan kad",
+        "textbook_ref": "Buku Teks hlm. 12",
+        "standard_pembelajaran": "3.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "3",
+    "label": "Unit 3: Keluarga Besarku",
+    "unit_code": "3",
+    "theme": "Kekeluargaan",
+    "lessons": [
+      {
+        "value": "011",
+        "label": "PdP 11 · Dengar dan berikan respons dengan kata adjektif",
+        "textbook_ref": "Buku Teks hlm. 13",
+        "standard_pembelajaran": "1.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "012",
+        "label": "PdP 12 · Eja dan batangkan perkataan tentang kunjungan saudara",
+        "textbook_ref": "Buku Teks hlm. 14",
+        "standard_pembelajaran": "2.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "013",
+        "label": "PdP 13 · Bina dan tulis perkataan daripada suku kata Hari Keluarga",
+        "textbook_ref": "Buku Teks hlm. 15",
+        "standard_pembelajaran": "3.2.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "4",
+    "label": "Unit 4: Kerjasama Membawa Berkat",
+    "unit_code": "4",
+    "theme": "Perpaduan",
+    "lessons": [
+      {
+        "value": "014",
+        "label": "PdP 14 · Dengar dan nyatakan sifat dalam gambar Hasil Sepakat",
+        "textbook_ref": "Buku Teks hlm. 18–19",
+        "standard_pembelajaran": "1.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "015",
+        "label": "PdP 15 · Eja dan batangkan perkataan tentang membantu",
+        "textbook_ref": "Buku Teks hlm. 20",
+        "standard_pembelajaran": "2.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "016",
+        "label": "PdP 16 · Eja dan batangkan perkataan dalam Sarangku Hebat",
+        "textbook_ref": "Buku Teks hlm. 21",
+        "standard_pembelajaran": "2.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "017",
+        "label": "PdP 17 · Bina dan tulis perkataan daripada suku kata",
+        "textbook_ref": "Buku Teks hlm. 22",
+        "standard_pembelajaran": "3.2.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "5",
+    "label": "Unit 5: Hormat-menghormati",
+    "unit_code": "5",
+    "theme": "Perpaduan",
+    "lessons": [
+      {
+        "value": "018",
+        "label": "PdP 18 · Dengar dan sebut sifat daripada gambar Tarian Ngajat",
+        "textbook_ref": "Buku Teks hlm. 23",
+        "standard_pembelajaran": "1.1.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Baca perkataan dalam Keluarga Angkatku",
+        "textbook_ref": "Buku Teks hlm. 24",
+        "standard_pembelajaran": "2.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Baca perkataan berkaitan sukaneka",
+        "textbook_ref": "Buku Teks hlm. 25",
+        "standard_pembelajaran": "2.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Baca frasa pendek tentang perbincangan",
+        "textbook_ref": "Buku Teks hlm. 26",
+        "standard_pembelajaran": "2.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Baca frasa berkaitan pesta makanan",
+        "textbook_ref": "Buku Teks hlm. 27",
+        "standard_pembelajaran": "2.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Bina dan tulis frasa tentang kedai jahitan",
+        "textbook_ref": "Buku Teks hlm. 28",
+        "standard_pembelajaran": "3.2.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "6",
+    "label": "Unit 6: Keharmonian",
+    "unit_code": "6",
+    "theme": "Perpaduan",
+    "lessons": [
+      {
+        "value": "024",
+        "label": "PdP 24 · Dengar dan sebut kata kerja tentang adab menziarah",
+        "textbook_ref": "Buku Teks hlm. 29",
+        "standard_pembelajaran": "1.1.1(iii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "025",
+        "label": "PdP 25 · Baca perkataan tentang kejiranan selamat",
+        "textbook_ref": "Buku Teks hlm. 30",
+        "standard_pembelajaran": "2.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "026",
+        "label": "PdP 26 · Baca perkataan tentang sikap tolak ansur",
+        "textbook_ref": "Buku Teks hlm. 31",
+        "standard_pembelajaran": "2.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "027",
+        "label": "PdP 27 · Bina dan tulis frasa Masyarakat Penyayang",
+        "textbook_ref": "Buku Teks hlm. 32",
+        "standard_pembelajaran": "3.2.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "028",
+        "label": "PdP 28 · Susun perkataan menjadi ayat bermakna",
+        "textbook_ref": "Buku Teks hlm. 33",
+        "standard_pembelajaran": "3.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "7",
+    "label": "Unit 7: Seni Pertahanan Diri",
+    "unit_code": "7",
+    "theme": "Kesenian Malaysia",
+    "lessons": [
+      {
+        "value": "029",
+        "label": "PdP 29 · Kuatnya Saya",
+        "textbook_ref": "Buku Teks hlm. 36–37",
+        "standard_pembelajaran": "1.1.1(iii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "030",
+        "label": "PdP 30 · Pameran Wusyu",
+        "textbook_ref": "Buku Teks hlm. 38",
+        "standard_pembelajaran": "2.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "031",
+        "label": "PdP 31 · Silambam",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "standard_pembelajaran": "3.2.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "032",
+        "label": "PdP 32 · Karnival Seni",
+        "textbook_ref": "Buku Teks hlm. 40",
+        "standard_pembelajaran": "4.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "8",
+    "label": "Unit 8: Seni Persembahan",
+    "unit_code": "8",
+    "theme": "Kesenian Malaysia",
+    "lessons": [
+      {
+        "value": "033",
+        "label": "PdP 33 · Uniknya Budaya Kita",
+        "textbook_ref": "Buku Teks hlm. 41",
+        "standard_pembelajaran": "1.1.1(iii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "034",
+        "label": "PdP 34 · Membuat Kuda Kepang",
+        "textbook_ref": "Buku Teks hlm. 42",
+        "standard_pembelajaran": "2.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "035",
+        "label": "PdP 35 · Meriahnya Boria",
+        "textbook_ref": "Buku Teks hlm. 43",
+        "standard_pembelajaran": "3.2.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "036",
+        "label": "PdP 36 · Teater Kanak-kanak",
+        "textbook_ref": "Buku Teks hlm. 44–45",
+        "standard_pembelajaran": "3.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "037",
+        "label": "PdP 37 · Caklempong",
+        "textbook_ref": "Buku Teks hlm. 46",
+        "standard_pembelajaran": "3.2.3(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "9",
+    "label": "Unit 9: Seni Kraf",
+    "unit_code": "9",
+    "theme": "Kesenian Malaysia",
+    "lessons": [
+      {
+        "value": "038",
+        "label": "PdP 38 · Hasil Anyaman Rotan",
+        "textbook_ref": "Buku Teks hlm. 47",
+        "standard_pembelajaran": "1.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "039",
+        "label": "PdP 39 · Pasu Kertas",
+        "textbook_ref": "Buku Teks hlm. 48",
+        "standard_pembelajaran": "2.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "040",
+        "label": "PdP 40 · Cangkerang Laut",
+        "textbook_ref": "Buku Teks hlm. 49",
+        "standard_pembelajaran": "3.2.3(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "041",
+        "label": "PdP 41 · Diari Saya",
+        "textbook_ref": "Buku Teks hlm. 50",
+        "standard_pembelajaran": "3.2.3(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "042",
+        "label": "PdP 42 · Industri Desa",
+        "textbook_ref": "Buku Teks hlm. 51",
+        "standard_pembelajaran": "3.2.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "10",
+    "label": "Unit 10: Sains dalam Kehidupan",
+    "unit_code": "10",
+    "theme": "Sains, Teknologi dan Inovasi",
+    "lessons": [
+      {
+        "value": "043",
+        "label": "PdP 43 · Mesin Pengisar",
+        "textbook_ref": "Buku Teks hlm. 54",
+        "standard_pembelajaran": "1.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "044",
+        "label": "PdP 44 · Peti Sejuk Impian",
+        "textbook_ref": "Buku Teks hlm. 55",
+        "standard_pembelajaran": "2.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "045",
+        "label": "PdP 45 · Papan Pintar",
+        "textbook_ref": "Buku Teks hlm. 56",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "046",
+        "label": "PdP 46 · Kenali Robot Pembersih",
+        "textbook_ref": "Buku Teks hlm. 57",
+        "standard_pembelajaran": "3.2.3(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "047",
+        "label": "PdP 47 · Panggilan Video: Dialog",
+        "textbook_ref": "Buku Teks hlm. 58",
+        "standard_pembelajaran": "4.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "11",
+    "label": "Unit 11: Teknologi Komunikasi",
+    "unit_code": "11",
+    "theme": "Sains, Teknologi dan Inovasi",
+    "lessons": [
+      {
+        "value": "048",
+        "label": "PdP 48 · Mudahnya Membeli",
+        "textbook_ref": "Buku Teks hlm. 59",
+        "standard_pembelajaran": "1.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "049",
+        "label": "PdP 49 · E-Buku",
+        "textbook_ref": "Buku Teks hlm. 60",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "050",
+        "label": "PdP 50 · Bijak Menggunakan Internet",
+        "textbook_ref": "Buku Teks hlm. 61",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "051",
+        "label": "PdP 51 · Telesidang Video",
+        "textbook_ref": "Buku Teks hlm. 62",
+        "standard_pembelajaran": "3.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "052",
+        "label": "PdP 52 · Panggilan Video: Salin Ayat",
+        "textbook_ref": "Buku Teks hlm. 63",
+        "standard_pembelajaran": "3.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "053",
+        "label": "PdP 53 · Pantun Teka-teki",
+        "textbook_ref": "Buku Teks hlm. 64",
+        "standard_pembelajaran": "4.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "12",
+    "label": "Unit 12: Inovasi",
+    "unit_code": "12",
+    "theme": "Sains, Teknologi dan Inovasi",
+    "lessons": [
+      {
+        "value": "054",
+        "label": "PdP 54 · Pengetip Kuku Canggih",
+        "textbook_ref": "Buku Teks hlm. 65",
+        "standard_pembelajaran": "1.1.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "055",
+        "label": "PdP 55 · Pembaris Lut Sinar",
+        "textbook_ref": "Buku Teks hlm. 66",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "056",
+        "label": "PdP 56 · Berus Gigi Ajaib",
+        "textbook_ref": "Buku Teks hlm. 67",
+        "standard_pembelajaran": "3.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "13",
+    "label": "Unit 13: Cintailah Tanaman",
+    "unit_code": "13",
+    "theme": "Pertanian dan Penternakan",
+    "lessons": [
+      {
+        "value": "057",
+        "label": "PdP 57 · Nurseri Farhana",
+        "textbook_ref": "Buku Teks hlm. 70",
+        "standard_pembelajaran": "1.1.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "058",
+        "label": "PdP 58 · Khasiat Sayur-sayuran",
+        "textbook_ref": "Buku Teks hlm. 71",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "059",
+        "label": "PdP 59 · Untung Berbudi pada Tanah",
+        "textbook_ref": "Buku Teks hlm. 72",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "060",
+        "label": "PdP 60 · Ekspo Pertanian",
+        "textbook_ref": "Buku Teks hlm. 73",
+        "standard_pembelajaran": "3.4.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "061",
+        "label": "PdP 61 · Kelapa Sawit",
+        "textbook_ref": "Buku Teks hlm. 74",
+        "standard_pembelajaran": "3.4.1(i)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "14",
+    "label": "Unit 14: Ternakan Menjanakan Pendapatan",
+    "unit_code": "14",
+    "theme": "Pertanian dan Penternakan",
+    "lessons": [
+      {
+        "value": "062",
+        "label": "PdP 62 · Ternakan Kelulut",
+        "textbook_ref": "Buku Teks hlm. 75",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "063",
+        "label": "PdP 63 · Ladang Itik Keluarga Kim Teck",
+        "textbook_ref": "Buku Teks hlm. 76–77",
+        "standard_pembelajaran": "2.4.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "064",
+        "label": "PdP 64 · Kenali Saya",
+        "textbook_ref": "Buku Teks hlm. 78",
+        "standard_pembelajaran": "3.4.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "065",
+        "label": "PdP 65 · Sama-sama Untung",
+        "textbook_ref": "Buku Teks hlm. 79",
+        "standard_pembelajaran": "3.4.1(ii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "066",
+        "label": "PdP 66 · Kasih Pak Ali",
+        "textbook_ref": "Buku Teks hlm. 80",
+        "standard_pembelajaran": "4.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "15",
+    "label": "Unit 15: Hasil Dinikmati Bersama-sama",
+    "unit_code": "15",
+    "theme": "Pertanian dan Penternakan",
+    "lessons": [
+      {
+        "value": "067",
+        "label": "PdP 67 · Gerai Buah Encik Fadil",
+        "textbook_ref": "Buku Teks hlm. 81",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "068",
+        "label": "PdP 68 · Berkongsi Hasil",
+        "textbook_ref": "Buku Teks hlm. 82",
+        "standard_pembelajaran": "2.4.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "069",
+        "label": "PdP 69 · Hobi yang Berfaedah",
+        "textbook_ref": "Buku Teks hlm. 83",
+        "standard_pembelajaran": "3.4.1(iii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "070",
+        "label": "PdP 70 · Berbudi pada Tanah",
+        "textbook_ref": "Buku Teks hlm. 84–85",
+        "standard_pembelajaran": "4.1.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "16",
+    "label": "Unit 16: Untungnya Berniaga",
+    "unit_code": "16",
+    "theme": "Keusahawanan",
+    "lessons": [
+      {
+        "value": "071",
+        "label": "PdP 71 · Ladang Tebu Kancil",
+        "textbook_ref": "Buku Teks hlm. 88",
+        "standard_pembelajaran": "1.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "072",
+        "label": "PdP 72 · Bazar Malam",
+        "textbook_ref": "Buku Teks hlm. 89",
+        "standard_pembelajaran": "2.4.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "073",
+        "label": "PdP 73 · Kendera Saji: Tanda Noktah",
+        "textbook_ref": "Buku Teks hlm. 90",
+        "standard_pembelajaran": "3.4.1(iii)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "074",
+        "label": "PdP 74 · Kendera Saji: Tanda Koma",
+        "textbook_ref": "Buku Teks hlm. 91",
+        "standard_pembelajaran": "3.4.1(iv)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "075",
+        "label": "PdP 75 · Pantun Usahawan",
+        "textbook_ref": "Buku Teks hlm. 92",
+        "standard_pembelajaran": "4.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "17",
+    "label": "Unit 17: Produk Kita",
+    "unit_code": "17",
+    "theme": "Keusahawanan",
+    "lessons": [
+      {
+        "value": "076",
+        "label": "PdP 76 · Perkongsian Pintar",
+        "textbook_ref": "Buku Teks hlm. 93",
+        "standard_pembelajaran": "1.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "077",
+        "label": "PdP 77 · Arca Cendawan",
+        "textbook_ref": "Buku Teks hlm. 94–95",
+        "standard_pembelajaran": "2.4.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "078",
+        "label": "PdP 78 · Kerongsang",
+        "textbook_ref": "Buku Teks hlm. 96",
+        "standard_pembelajaran": "3.4.1(iv)",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "080",
+        "label": "PdP 80 · Mari Beli",
+        "textbook_ref": "Buku Teks hlm. 98",
+        "standard_pembelajaran": "4.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "18",
+    "label": "Unit 18: Pengurusan Kewangan",
+    "unit_code": "18",
+    "theme": "Keusahawanan",
+    "lessons": [
+      {
+        "value": "081",
+        "label": "PdP 81 · Amalan Menabung",
+        "textbook_ref": "Buku Teks hlm. 99",
+        "standard_pembelajaran": "1.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "082",
+        "label": "PdP 82 · Kedai Logam Pak Cik Priya",
+        "textbook_ref": "Buku Teks hlm. 100",
+        "standard_pembelajaran": "2.4.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "084",
+        "label": "PdP 84 · Riang Ria",
+        "textbook_ref": "Buku Teks hlm. 102–103",
+        "standard_pembelajaran": "4.2.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "19",
+    "label": "Unit 19: Akhlak Terpuji",
+    "unit_code": "19",
+    "theme": "Amalan Mulia",
+    "lessons": [
+      {
+        "value": "085",
+        "label": "PdP 85 · Datuk Faiz Hebat",
+        "textbook_ref": "Buku Teks hlm. 106",
+        "standard_pembelajaran": "2.4.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "087",
+        "label": "PdP 87 · Dengarlah Kawan",
+        "textbook_ref": "Buku Teks hlm. 108–109",
+        "standard_pembelajaran": "4.2.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "088",
+        "label": "PdP 88 · Pantun Nasihat: Dengar dan Respons",
+        "textbook_ref": "Buku Teks hlm. 110",
+        "standard_pembelajaran": "4.3.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "20",
+    "label": "Unit 20: Berhemah Tinggi",
+    "unit_code": "20",
+    "theme": "Amalan Mulia",
+    "lessons": [
+      {
+        "value": "089",
+        "label": "PdP 89 · Ribut di Kampung Paloh",
+        "textbook_ref": "Buku Teks hlm. 111",
+        "standard_pembelajaran": "2.4.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "091",
+        "label": "PdP 91 · Perpustakaan Mini",
+        "textbook_ref": "Buku Teks hlm. 113",
+        "standard_pembelajaran": "4.1.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "092",
+        "label": "PdP 92 · Pantun Nasihat: Lafaz",
+        "textbook_ref": "Buku Teks hlm. 114–115",
+        "standard_pembelajaran": "4.3.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "093",
+        "label": "PdP 93 · Rajinnya Farah",
+        "textbook_ref": "Buku Teks hlm. 116",
+        "standard_pembelajaran": "4.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  {
+    "value": "21",
+    "label": "Unit 21: Kejujuran",
+    "unit_code": "21",
+    "theme": "Amalan Mulia",
+    "lessons": [
+      {
+        "value": "095",
+        "label": "PdP 95 · Pantun Nasihat: Bina Maksud",
+        "textbook_ref": "Buku Teks hlm. 118",
+        "standard_pembelajaran": "4.3.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "096",
+        "label": "PdP 96 · Pantun Nasihat: Bina Pembayang",
+        "textbook_ref": "Buku Teks hlm. 119",
+        "standard_pembelajaran": "4.3.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]
