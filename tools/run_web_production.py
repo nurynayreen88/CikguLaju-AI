@@ -619,6 +619,8 @@ def _reviewed_ppki_smoke():
         ('PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI', 6, '1', '001', 'PPKI_PTMK_Y6'),
         ('BAHASA_MELAYU_PPKI', 3, '15', '078', 'PPKI_BM_Y3_U15'),
         ('BAHASA_MELAYU_PPKI', 3, '16', '083', 'PPKI_BM_Y3_U16'),
+        ('BAHASA_MELAYU_PPKI', 3, '16', '087', 'PPKI_BM_Y3_BUKU_087'),
+        ('BAHASA_MELAYU_PPKI', 3, '17', '092', 'PPKI_BM_Y3_BUKU_092'),
         ('BAHASA_MELAYU_PPKI', 3, '17', '088', 'PPKI_BM_Y3_U17'),
         ('BAHASA_MELAYU_PPKI', 3, '18', '093', 'PPKI_BM_Y3_U18'),
         ('PENDIDIKAN_JASMANI_PPKI', 2, '1', '001', 'PPKI_PJ_Y2'),
@@ -655,6 +657,7 @@ def _reviewed_ppki_smoke():
             word = reviewed.document(selection, "word")
             from web.rph_subject_palette import enabled as palette_enabled, subject_color
             palette_color = subject_color(code) if palette_enabled() and marker in {
+                "PPKI_BM_Y3_BUKU_087", "PPKI_BM_Y3_BUKU_092",
                 "PPKI_BM_Y5", "PPKI_BM_Y6", "PPKI_BM_Y6_LAST", "PPKI_EN_Y6", "PPKI_PSSAS_Y5",
                 "PPKI_PSV_Y5", "PPKI_MORAL_Y5", "PPKI_PJ_Y3", "PPKI_KHA_Y4",
             } else None
