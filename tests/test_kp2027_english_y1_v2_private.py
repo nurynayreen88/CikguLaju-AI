@@ -36,5 +36,50 @@ class PrivateArchiveTests(unittest.TestCase):
             c=app.test_client()
             self.assertEqual(c.get("/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2/available").status_code,503)
             self.assertEqual(c.post("/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2/download").status_code,503)
+
+class ReviewedOverlayReleaseTests(unittest.TestCase):
+    def test_release_data_is_private_bounded_and_pinned(self):
+        import json
+        from io import BytesIO
+        from web import kp27_review_overlay as overlay
+
+        class Response(BytesIO):
+            status = 200
+        def opener(payload):
+            def read(request, timeout):
+                self.assertIn("release_state=eq.approved", request.full_url)
+                self.assertEqual(timeout, 2)
+                return Response(payload)
+            return read
+        sample=json.dumps([{"lesson":n} for n in overlay.LESSONS], separators=(",",":"))
+        cfg={"supabase_url":v2.HOST,"supabase_key":"sb_secret_"+"a"*40}
+        with patch.object(overlay,"PAYLOAD_SHA",sha256(sample.encode()).hexdigest()):
+            self.assertEqual(overlay.approved_spec(cfg,16,"old",opener(json.dumps([{"payload":sample}]).encode())),
+                             {"lesson":16,"state":"approved","prior_reflection":"old"})
+            for response in (b"[]",b"not-json",b" " * 8193,b'[{"payload":"tampered"}]'):
+                self.assertIsNone(overlay.approved_spec(cfg,16,"old",opener(response)))
+            with patch.object(overlay,"Request",side_effect=AssertionError("unexpected request")):
+                self.assertIsNone(overlay.approved_spec(cfg,20,"old"))
+                self.assertIsNone(overlay.approved_spec({"supabase_url":v2.HOST,"supabase_key":"sb_publishable_"+"a"*40},16,"old"))
+
+    def test_download_does_not_render_for_signed_out_and_keeps_existing_paid_route(self):
+        from flask import Flask
+        from web import kp2027_english_y1_rph_web as route
+        cfg={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"synthetic-session"}
+        app=Flask(__name__)
+        app.register_blueprint(route.create_blueprint(v2=True))
+        c=app.test_client()
+        url="/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2/download"
+        req={"headers":{"Origin":route.ORIGIN}, "json":{"lesson":16,"format":"pdf"}}
+        with patch.dict("os.environ",{v2.FLAG:"1"}),patch.object(route,"_config",return_value=cfg),patch.object(route,"verify_session_ticket",return_value=None) as session,patch.object(v2,"render_pair",return_value=(b"Word",b"%PDF-mock")) as render:
+            self.assertEqual(c.post(url,**req).status_code,401)
+            render.assert_not_called()
+            session.return_value=123
+            with patch.object(route,"_lookup",return_value={"telegram_user_id":123,"authenticated":True}),patch.object(route,"has_active_paid_access",return_value=True),patch.object(route,"debit_shared_trial") as debit:
+                result=c.post(url,**req)
+                self.assertEqual(result.data,b"%PDF-mock")
+                self.assertEqual(result.headers["Cache-Control"],"no-store, private")
+                debit.assert_not_called()
+
 if __name__=="__main__":
     unittest.main()

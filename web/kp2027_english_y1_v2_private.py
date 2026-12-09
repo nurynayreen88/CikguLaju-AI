@@ -186,7 +186,17 @@ def render_pair(number,fields,config,converter=None):
     raw,rows=load_private(config["supabase_url"],config["supabase_key"])
     row=rows[number]
     with ZipFile(BytesIO(raw)) as z:
-        word,expected=personalize(verify_member(z,row,"word"),row,fields)
+        original=verify_member(z,row,"word")
+        word,expected=personalize(original,row,fields)
+    from web.kp27_review_overlay import approved_spec, apply_overlay
+    reviewed_spec=approved_spec(config,number,row["reflection"])
+    if reviewed_spec is not None:
+        from web.kp2027_pilot_teacher_fields import parse_teacher_fields
+        mode=parse_teacher_fields(fields)["_reflection_mode"]
+        word,additions=apply_overlay(word,original,number,reviewed_spec,mode)
+        if mode=="auto":
+            expected.remove(reviewed_spec["prior_reflection"])
+        expected.extend(additions)
     if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_BOOK") == "1":
         from web.rph_black_type import normalize_word_master
         word = normalize_word_master(word)
