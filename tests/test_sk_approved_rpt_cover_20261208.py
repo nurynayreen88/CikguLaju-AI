@@ -1,6 +1,8 @@
+from collections import Counter
 from hashlib import sha256
 from io import BytesIO
 import os
+import re
 from unicodedata import normalize
 from unittest import TestCase
 from unittest.mock import patch
@@ -57,12 +59,34 @@ class Run(TestCase):
                         self.assertEqual(len(b),len(a)+bool(notes))
                         if a.get_toc():
                             self.assertEqual(b.get_toc(),[[1,"Peruntukan PdP",len(b)]])
+                        removed=0
                         for i in range(1,len(a)):
                             p,q=a[i],b[i]
-                            self.assertEqual(p.get_text(),q.get_text())
-                            self.assertEqual(p.get_pixmap().digest,q.get_pixmap().digest)
+                            old_text=p.get_text()
+                            math=subject=="matematik"
+                            heading="Lesson" if math else "PdP dan unit"
+                            if key in approved._SEQUENCE_COUNTS and heading in old_text:
+                                wanted=Counter(old_text.split())
+                                wanted.subtract(heading.split())
+                                wanted.update(("Tempoh" if math else "Unit dan tajuk").split())
+                                label=r"[0-9]{3}" if math else r"PdP [0-9]{3}"
+                                left=(137.75,147) if math else (155.95,165.15)
+                                for block in p.get_text("dict")["blocks"]:
+                                    for line in block.get("lines",()):
+                                        for span in line["spans"]:
+                                            value=span["text"].strip()
+                                            if min(abs(span["bbox"][0]-x) for x in left)<=.3 and re.fullmatch(label,value):
+                                                wanted.subtract(value.split())
+                                                removed+=1
+                                self.assertEqual(+wanted,Counter(q.get_text().split()))
+                                self.assertEqual(p.rect,q.rect)
+                            else:
+                                self.assertEqual(old_text,q.get_text())
+                                self.assertEqual(p.get_pixmap().digest,q.get_pixmap().digest)
                             no_id=lambda t:[{k:v for k,v in d.items() if k not in ("id","xref")} for d in t.get_links()]
                             self.assertEqual(no_id(p),no_id(q))
+                        if key in approved._SEQUENCE_COUNTS:
+                            self.assertEqual(removed,approved._SEQUENCE_COUNTS[key])
                         if notes:
                             text=" ".join(normalize("NFKC",b[-1].get_text()).split())
                             for n in notes:self.assertIn(" ".join(normalize("NFKC",n).split()),text)
@@ -84,6 +108,14 @@ class Run(TestCase):
                 self.assertEqual(old.status_code,200)
                 self.assertEqual(fresh.status_code,200)
                 a=Document(BytesIO(old.data));b=Document(BytesIO(fresh.data))
+                if key in approved._SEQUENCE_COUNTS:
+                    old=[p.text for table in a.tables for row in table.rows for cell in row.cells for p in cell.paragraphs]
+                    approved._numberless_word(a,key)
+                    new=[p.text for table in a.tables for row in table.rows for cell in row.cells for p in cell.paragraphs]
+                    self.assertEqual(len(old),len(new))
+                    pattern=r"[0-9]{3}" if subject=="matematik" else r"PdP [0-9]{3}"
+                    self.assertEqual(sum(bool(re.fullmatch(pattern,l)) and not r
+                                         for l,r in zip(old,new)),approved._SEQUENCE_COUNTS[key])
                 ax=list(a._element.body);bx=list(b._element.body)
                 self.assertEqual([n.xml for n in ax[:-1]],[n.xml for n in bx[:len(ax)-1]])
                 self.assertEqual([x._tbl.xml for x in a.tables],[x._tbl.xml for x in b.tables])
