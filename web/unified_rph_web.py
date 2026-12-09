@@ -1737,7 +1737,7 @@ def create_blueprint():
                 return jsonify({"status": "SUMBER_DISAHKAN", "items": [{
                     "type": "worksheet", "title": "Latihan PdP — 3 aras + panduan guru",
                     "url": "/api/web/rph/worksheet-pdf?" + params, "action": "Download PDF"}]})
-            if sub == ppki.MALAY_SUBJECT:
+            if sub == ppki.MALAY_SUBJECT and year == 3:
                 from urllib.parse import urlencode
                 from web.ppki_reviewed_release import bm_bbm_title
                 title = bm_bbm_title(year, sub, unit, token)
@@ -1977,7 +1977,8 @@ def create_blueprint():
 
     def _reviewed_bbm_bank(subject, year, lesson):
         if (subject not in ppki.LOCAL_SUBJECT_LABELS and subject not in (ppki.MORAL_SUBJECT, ppki.MATH_SUBJECT)
-                and not (subject == ppki.ENGLISH_SUBJECT and year in (3, 4, 5, 6))):
+                and not (subject == ppki.ENGLISH_SUBJECT and year in (3, 4, 5, 6))
+                and not (subject == ppki.MALAY_SUBJECT and year == 5)):
             return None
         from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
         bank = REVIEWED_RPT_BANKS.get(subject.lower())

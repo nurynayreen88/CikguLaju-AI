@@ -740,6 +740,38 @@
         "CIKGULAJU_RPT_PPKI_BM_Y2_98",
         "CIKGULAJU_PPKI_REVIEWED_BM_Y2_TEMAS_3_6"
       ]
+    },
+    {
+      "year": 5,
+      "count": 87,
+      "units": 18,
+      "flag": "CIKGULAJU_PPKI_BM5_REVIEWED",
+      "stem": "rpt_ppki_bahasa_melayu_ppki_t5",
+      "label": "Bahasa Melayu (PPKI)",
+      "pins": {
+        "docx": [
+          46384,
+          "057de052cd8bf1746d385097a98750401f3031e4b7088b2a9e812e0bd6d95255",
+          "16420d41f5ecc0c72cbf6ed0db595f3e63a6a372c80704a7c3e849a90de9446e"
+        ],
+        "pdf": [
+          370192,
+          "633200a838de91ca84f79f77bcf95dc9cacf550429f2133591b87e46b9eee2f3",
+          "a13e5c41c65ff5937d6c4387832b077bf21e55ecb7ab6ad9bd713b2973d7ab21"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          41600,
+          "a72ed32252990a054c18515c793f54dc69d1c42d059a9067672731a8b79dc123",
+          "308ec8907c8e5dcc17a395b380d4a985bc1bb2d548a0b79579f55715a826af42"
+        ],
+        "pdf": [
+          241360,
+          "7c952b1a8202404e414988c2de95102ee916efe08cd10648776a1eb2f890e451",
+          "8c2529985f26b7880d16d8003df5b304dd454fafb3f1b30ea7dbfeb4dff412a5"
+        ]
+      }
     }
   ],
   "bahasa_inggeris_ppki": [
