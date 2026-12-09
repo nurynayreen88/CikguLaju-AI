@@ -177,6 +177,46 @@ def _paired_word_without_sequence(doc, key):
         heading.text = "Topic / Unit"
 
 
+def _merge_week_cells(doc, key):
+    """Make existing week/date groupings actual vertical Word cells."""
+    expected = 101 if key.startswith("mathematics_dlp:") else 70
+    week_rows, spans, dates = 0, [], []
+    for table in doc.tables:
+        if not table.rows or " ".join(table.rows[0].cells[0].text.split()) != "Week / Date (A / B)":
+            continue
+        start = None
+        for i, row in enumerate(table.rows[1:], 1):
+            physical = row._tr.tc_lst[0]
+            if physical.xpath("./w:tcPr/w:vMerge"):
+                raise ValueError("Paired DLP week cells already use an unexpected merge")
+            cell = row.cells[0]
+            value = cell.text.strip()
+            week_rows += 1
+            if not value:
+                if start is None:
+                    raise ValueError("Unanchored paired DLP week")
+                continue
+            lines = value.splitlines()
+            if (len(lines) != 3 or not re.fullmatch(r"Week [0-9]{2}", lines[0])
+                    or not lines[1].startswith("A ") or not lines[2].startswith("B ")):
+                raise ValueError("Unexpected paired DLP week/date text")
+            if start is not None:
+                spans.append((table, start, i - 1))
+            start = i
+            dates.append(lines[0])
+        if start is not None:
+            spans.append((table, start, len(table.rows) - 1))
+    if week_rows != expected or len(dates) != 35 or len(set(dates)) != 35:
+        raise ValueError("Unexpected paired DLP week or lesson count")
+    for table, start, end in spans:
+        if start == end:
+            continue
+        first = table.rows[start].cells[0]
+        original = first.text
+        if first.merge(table.rows[end].cells[0]).text != original:
+            raise ValueError("Paired DLP merge affected week text")
+
+
 def _wrap_title(text, font, size, width):
     buffer, result = "", []
     for word in text.split():
@@ -362,6 +402,13 @@ def word_cover(original, pdf, lock, key, identity):
                                       xml_declaration=True, standalone=True)
             except Exception:
                 _LOG.warning("DLP Word numbering layout unknown; retaining approved original tables")
+        if body is not None:
+            try:
+                _merge_week_cells(doc, key)
+                body = etree.tostring(doc._element, encoding="UTF-8",
+                                      xml_declaration=True, standalone=True)
+            except Exception:
+                _LOG.warning("DLP week layout unknown; retaining existing week groups")
         # Preserve all other package members, including fonts, styles, and relations.
         member=str(part.partname).lstrip("/")
         out=BytesIO()
