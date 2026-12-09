@@ -791,3 +791,17 @@ class PpkiWebTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ppki.validate_selection(4,subject,"3","016")
 
+
+    def test_year_six_malay_uses_reviewed_catalog_without_year_five_change(self):
+        sample = [{"value": "18", "label": "Mengurus Wang", "lessons": [
+            {"value": "141", "label": "Syair berjimat", "formats": ["word", "pdf"]},
+        ]}]
+        for year in (5, 6):
+            with patch.object(ppki, "local_catalog", side_effect=lambda y, s:
+                              sample if (y, s) == (year, ppki.MALAY_SUBJECT) else []):
+                query = {"kind": "pdp", "year": year, "subject": ppki.MALAY_SUBJECT, "unit": "18"}
+                response = self.client.get("/api/options", query_string=query)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual([x["value"] for x in response.json], ["141"])
+                with self.assertRaises(ValueError):
+                    ppki.validate_selection(year, ppki.MALAY_SUBJECT, "18", "142")
