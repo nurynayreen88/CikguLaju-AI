@@ -13,8 +13,8 @@ LABEL="Pendidikan Jasmani SK"
 FILENAME="CIKGULAJU_KP2027_PJ_SK_T1_RPT"
 EDITION="pj-sk-2027-02"
 PINS={
-    "pdf":"d53194cb652359208572c61dd3cc429a9ad50540202736698c66776ae8ce06cb",
-    "docx":"7aa847d19d771a08a3487bf60c5371abd31e993c726753a12da8d2ef63a7b5e2",
+    "pdf":"5062b81a696177189cc7104719339bb7c504b8ac7dbe0515a3f9aaeb45207dc9",
+    "docx":"392c47e2ab4a7775f8eabadaabb293e8c13c8fd0b458b9064644fc9ff756ec66",
 }
 FORMATS={"pdf":"application/pdf","docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
 
