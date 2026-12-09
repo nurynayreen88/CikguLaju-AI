@@ -8,6 +8,7 @@ from io import BytesIO
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import json
+import logging
 import os
 import re
 import subprocess
@@ -125,12 +126,54 @@ def render_pair(number,fields,converter=None):
         word=o.getvalue()
     return _render(word,1,28,converter)
 
-def render_rpt(identity=None,converter=None):
-    word=_rebuild("rpt",1)
+class _UnexpectedTimetable(ValueError):
+    pass
+
+
+def _hide_rpt_sequence(document):
+    """Remove display numbers only from the approved timetable cells."""
+    rows = []
+    headings = []
+    for table in document.tables:
+        heading = [cell.text for cell in table.rows[0].cells]
+        if heading[:3] != ["Minggu / tarikh", "PdP / tema dan tajuk", "Standard Pembelajaran"]:
+            continue
+        title = table.rows[0].cells[1].paragraphs[0]
+        if len(title.runs) != 1:
+            raise _UnexpectedTimetable("Unexpected BM SJKC timetable heading")
+        headings.append(title.runs[0])
+        for row in table.rows[1:]:
+            paragraph = row.cells[1].paragraphs[0]
+            if len(paragraph.runs) != 1:
+                raise _UnexpectedTimetable("Unexpected BM SJKC timetable formatting")
+            run = paragraph.runs[0]
+            match = re.fullmatch(r"([0-9]{3})\s+([0-9]+ minit)", run.text)
+            if not match:
+                raise _UnexpectedTimetable("Unexpected BM SJKC timetable row")
+            rows.append((int(match[1]), run, match[2]))
+    if tuple(number for number, _, _ in rows) != APPROVED:
+        raise _UnexpectedTimetable("Unexpected BM SJKC timetable sequence")
+    for run in headings:
+        run.text = "Tema, tajuk dan tempoh"
+    for _, run, duration in rows:
+        run.text = duration
+
+
+def render_rpt(identity=None,converter=None,*,_strict=False):
+    from docx import Document
+
+    source=_rebuild("rpt",1)
+    d=Document(BytesIO(source))
+    try:
+        _hide_rpt_sequence(d)
+    except _UnexpectedTimetable:
+        if _strict:
+            raise
+        logging.getLogger("gunicorn.error").warning("KP2027_BM_SJKC_RPT_SEQUENCE_FALLBACK")
+        if not identity:
+            return _render(source,RPT_PAGES,50,converter)
     if identity:
-        from docx import Document
         from docx.shared import Mm, Pt
-        d=Document(BytesIO(word))
         for p in d.paragraphs[:8]:
             if re.fullmatch(r"_{20,}",p.text.strip()) and identity.get("school"):
                 _set(p,identity["school"])
@@ -143,22 +186,20 @@ def render_rpt(identity=None,converter=None):
             p=d.tables[0].cell(0,0).paragraphs[0]
             _set(p,"")
             p.add_run().add_picture(BytesIO(identity["logo"]),height=Mm(22))
-        o=BytesIO()
-        d.save(o)
-        word=o.getvalue()
-    return _render(word,RPT_PAGES,50,converter)
+    o=BytesIO()
+    d.save(o)
+    return _render(o.getvalue(),RPT_PAGES,50,converter)
 
 def check_production():
     """Synthetic render check; no user account or quota use."""
     if not enabled():
         return
-    import logging
     log=logging.getLogger("gunicorn.error")
     try:
         from web import rpt_word_master_remote
         rpt_word_master_remote.warmup(timeout=90)
         render_pair(1,{"teacher_class":"1 QA","teacher_students":"25"})
-        render_rpt()
-        log.info("KP2027_BM_SJKC_READY lessons=158 rpt_pages=40 WORD_OK PDF_OK")
+        render_rpt(_strict=True)
+        log.info("KP2027_BM_SJKC_READY lessons=158 rpt_pages=40 WORD_OK PDF_OK RPT_NO_SEQUENCE")
     except Exception as exc:
         log.warning("KP2027_BM_SJKC_QA_FAILED %s",type(exc).__name__)
