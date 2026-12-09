@@ -188,8 +188,8 @@ def render_pair(number,fields,config,converter=None):
     with ZipFile(BytesIO(raw)) as z:
         original=verify_member(z,row,"word")
         word,expected=personalize(original,row,fields)
-    from web.kp27_review_overlay import approved_spec, apply_overlay
-    reviewed_spec=approved_spec(config,number,row["reflection"])
+    from web.kp27_review_overlay import LESSONS, approved_spec, apply_overlay
+    reviewed_spec=approved_spec(config,number,row["reflection"]) if number in LESSONS else None
     if reviewed_spec is not None:
         from web.kp2027_pilot_teacher_fields import parse_teacher_fields
         mode=parse_teacher_fields(fields)["_reflection_mode"]
