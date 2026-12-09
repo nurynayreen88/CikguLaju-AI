@@ -1976,7 +1976,8 @@ def create_blueprint():
                          as_attachment=True, conditional=False, download_name=filename)
 
     def _reviewed_bbm_bank(subject, year, lesson):
-        if subject not in ppki.LOCAL_SUBJECT_LABELS and subject not in (ppki.MORAL_SUBJECT, ppki.MATH_SUBJECT):
+        if (subject not in ppki.LOCAL_SUBJECT_LABELS and subject not in (ppki.MORAL_SUBJECT, ppki.MATH_SUBJECT)
+                and (subject, year) != (ppki.ENGLISH_SUBJECT, 3)):
             return None
         from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
         bank = REVIEWED_RPT_BANKS.get(subject.lower())

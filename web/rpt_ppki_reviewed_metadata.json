@@ -766,6 +766,38 @@
         "CIKGULAJU_RPT_PPKI_EN_Y2_57",
         "CIKGULAJU_PPKI_REVIEWED_ENGLISH_Y2"
       ]
+    },
+    {
+      "year": 3,
+      "count": 67,
+      "units": 12,
+      "flag": "CIKGULAJU_PPKI_EN3_REVIEWED",
+      "stem": "rpt_ppki_bahasa_inggeris_ppki_t3",
+      "label": "Bahasa Inggeris (PPKI)",
+      "pins": {
+        "docx": [
+          45312,
+          "3c87703dc885cdeb7637cedecad193af8d56f14aae559d76f61d356c94170a3d",
+          "b2233a531fda8ff77cb02353af75686dc5e18c48686a61c74fbeb609b65ff069"
+        ],
+        "pdf": [
+          306112,
+          "aef5699ccb21b8701f1bbdae29c535cd4a8c7cd4204ec7c492282b68205ce46c",
+          "2e2ebd7f56152d15b6c72309352f5f93256c8e6f1e2457c85f873415a3a9a1e0"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          41744,
+          "5e3f803001d5d89d94396f199e4fb5e14d31addc9637855d3580015ff0142aa6",
+          "87b713bdc1b3c541a9bd1ab1800832c959edc6543db29d891e9490562a5005ac"
+        ],
+        "pdf": [
+          222592,
+          "0f43c1e1ea59af28c84c95a2648774eb0e1dafdea6846c560228ea09f0603d49",
+          "35d37966a2c3061279a91bf93a98f412162e08540bed767e85df0b716b8be732"
+        ]
+      }
     }
   ],
   "pendidikan_seni_visual_ppki": [
