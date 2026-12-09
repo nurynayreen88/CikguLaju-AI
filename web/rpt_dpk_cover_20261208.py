@@ -22,6 +22,37 @@ def _covers():
     return raw
 
 
+def _without_sequence(raw):
+    """Remove only the visible Lesson IDs from a pinned DPK PDF."""
+    import fitz
+
+    with fitz.open(stream=raw, filetype="pdf") as source:
+        if len(source) != 15:
+            raise ValueError("Unexpected DPK page count")
+        ordinal = []
+        for page in list(source)[1:]:
+            words = page.get_text("words")
+            column = [w for w in words if abs(w[0] - 147) < .1]
+            headers = [w for w in column if w[4] == "Lesson" and w[1] < 135]
+            if len(headers) != 1:
+                raise ValueError("Unexpected DPK column heading")
+            heading = headers[0]
+            for word in column:
+                text = word[4]
+                if word[1] > heading[3] and len(text) == 3 and text.isascii() and text.isdigit():
+                    if not any(w[4] in ("30", "60") and abs(w[1] - word[1] - 12) < .2 for w in column):
+                        raise ValueError("Missing duration for DPK row")
+                    ordinal.append(int(text))
+                    page.add_redact_annot(fitz.Rect(*word[:4]), fill=False, cross_out=False)
+            page.add_redact_annot(fitz.Rect(*heading[:4]), fill=False, cross_out=False)
+            page.apply_redactions(images=0, graphics=0, text=0)
+            page.insert_text((heading[0], heading[1] + 6.458), "Tempoh",
+                             fontsize=8.5, fontname="hebo", color=(1, 1, 1))
+        if ordinal != list(range(1, 118)):
+            raise ValueError("Unexpected DPK lesson numbering")
+        return source.tobytes(garbage=4, deflate=True)
+
+
 def _render(raw, year, fields):
     import fitz
     from web.rpt_approved_cover_20261201 import _fill
@@ -66,6 +97,10 @@ def approved_pdf(raw, year, account, paid):
             fields = _identity_fields(school_identity(config, account["telegram_user_id"],
                                                       allow_teacher_only=True) or {})
         school, teacher, _, logo = fields
+        try:
+            raw = _without_sequence(raw)
+        except Exception:
+            _LOG.warning("DPK numbered-column layout did not match; using approved original tables")
         return _render(raw, year, fields), (bool(school), bool(teacher), bool(logo))
     except Exception:
         # An unavailable profile or unrecognized PDF must not break the old path.
