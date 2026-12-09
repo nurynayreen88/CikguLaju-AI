@@ -47,6 +47,23 @@ class PpkiWebTest(unittest.TestCase):
             substitute.start()
             self.addCleanup(substitute.stop)
 
+    def test_year_three_islam_catalog_keeps_printed_duplicate_as_two_standards(self):
+        from web import ppki_reviewed_release as banks
+        code = "PENDIDIKAN_ISLAM_PPKI"
+        bank = banks._local_catalog("3pi")
+        self.assertEqual(len(bank), 12)
+        self.assertEqual(sum(len(row["lessons"]) for row in bank), 36)
+        unit = next(row for row in bank if row["value"] == "5.2")
+        sp = [row["standard_pembelajaran"] for row in unit["lessons"]]
+        self.assertEqual(sum(x.startswith("5.2.2 ") for x in sp), 2)
+        self.assertNotEqual(sp[1], sp[2])
+        self.assertFalse(any(x.startswith("5.2.3 ") for x in sp))
+        self.assertEqual(banks.local_catalog(3, code), [])
+        with patch.object(ppki, "local_catalog", side_effect=lambda y,s: bank if (y,s)==(3,code) else []):
+            self.assertEqual(ppki.get_options("units", 3, code)[0]["value"], "1.1")
+            self.assertEqual(ppki.get_options("units", 2, code), [])
+            self.assertEqual(ppki.get_options("units", 4, code), [])
+
     def _account_lookup(self, *_):
         return {"telegram_user_id": 42, "free_remaining": self.credits}
 
