@@ -240,7 +240,7 @@ def _word(raw,key,fields,*,expanded_bm=False):
     return out.getvalue()
 
 
-def revised_download(raw,key,fmt,account,filename,*,source_path=None):
+def revised_download(raw,key,fmt,account,filename):
     if os.environ.get(FLAG)!="1" or key not in ENTRIES or sha256(raw).hexdigest()!=ENTRIES[key][3].get(fmt):
         return None
     try:
@@ -256,10 +256,11 @@ def revised_download(raw,key,fmt,account,filename,*,source_path=None):
         fields=_identity_fields(identity)
         expanded=False
         output=None
-        if source_path is not None and os.environ.get("CIKGULAJU_RPT_SJK_BM_EXPANDED","1")=="1" and key[:2]==("sjkc","bahasa-melayu"):
+        if os.environ.get("CIKGULAJU_RPT_SJK_BM_EXPANDED","1")=="1" and key[:2]==("sjkc","bahasa-melayu"):
             try:
                 from web.rpt_sjk_bm_expanded_20261209 import revised_pair
-                output=revised_pair(Path(source_path),key,fmt,fields)
+                source=_ASSET.parent.parent/"sjkc"/"bahasa_melayu"/f"RPT_2027_Bahasa_Melayu_SJK_Tahun_{key[-1]}.{fmt}"
+                output=revised_pair(source,key,fmt,fields)
                 expanded=True
             except Exception:
                 _LOG.warning("Expanded SJK BM pair not verified; preserving the existing download")
