@@ -63,6 +63,25 @@ class TestPPKIEnglishWebRelease(unittest.TestCase):
             self.assertEqual(ppki.get_options("subjects", 3), legacy["subjects"])
             self.assertEqual(ppki.get_options("units", 3, ppki.ENGLISH_SUBJECT), [])
 
+    def test_year_four_release_is_scoped_independently(self):
+        legacy = {"subjects": [{"value": ppki.SUBJECT, "label": "Pengurusan Kehidupan"}]}
+
+        def catalog_by_year(year, subject):
+            if subject == ppki.ENGLISH_SUBJECT and year == 4:
+                return [{"value": "1", "label": "Fun at the Park",
+                         "lessons": [{"value": "001", "label": "Playground clues"}]}]
+            return []
+
+        with patch.object(ppki, "catalog", return_value=legacy), patch.object(
+                ppki, "local_catalog", side_effect=catalog_by_year), patch.object(
+                ppki, "_request", return_value=json.dumps(source()).encode()):
+            self.assertEqual(ppki.get_options("units", 4, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Fun at the Park"}])
+            self.assertEqual(ppki.validate_selection(4, ppki.ENGLISH_SUBJECT, "1", "001")["value"], "001")
+            self.assertEqual(ppki.get_options("subjects", 3), legacy["subjects"])
+            self.assertEqual(ppki.get_options("units", 2, ppki.ENGLISH_SUBJECT),
+                             [{"value": "1", "label": "Welcome Back"}])
+
     def test_existing_download_gate(self):
         app = Flask(__name__)
         app.register_blueprint(rph.create_blueprint())
