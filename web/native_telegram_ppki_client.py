@@ -292,7 +292,7 @@ def get_options(kind, year, subject=None, component=None, unit=None):
                 subjects.append({"value": code, "label": label})
         return sorted(subjects, key=lambda item: item["label"].casefold())
     if (subject in LOCAL_SUBJECT_LABELS or subject == MORAL_SUBJECT
-            or (subject == MALAY_SUBJECT and year == 3)
+            or (subject == MALAY_SUBJECT and year in (3, 5))
             or (subject == ENGLISH_SUBJECT and year in (3, 4, 5, 6))):
         if component not in (None, "") or kind not in ("units", "pdp"):
             raise ValueError("Invalid PPKI local selection")
