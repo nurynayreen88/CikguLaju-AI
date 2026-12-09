@@ -804,6 +804,39 @@
           "e79f34cdeb6c1154f6864373e2503722124408ca4b602315d24b4a2218a3c191"
         ]
       }
+    },
+    {
+      "year": 4,
+      "count": 96,
+      "units": 21,
+      "flag": "CIKGULAJU_PPKI_BM4_REVIEWED",
+      "stem": "rpt_ppki_bahasa_melayu_ppki_t4",
+      "label": "Bahasa Melayu (PPKI)",
+      "pins": {
+        "docx": [
+          46176,
+          "2629eb7f4b9dfb63da96b84202a96b193cd0cf7bda6d1eb5537b8302a3e40961",
+          "6b17b46e854c5bb4ec499d516c430950ca87a50aff8e4204fe1e8514cd861d55"
+        ],
+        "pdf": [
+          480032,
+          "6128623d6c55f82cb2fa83160999b9450a1358551d61bdaa148c044bf904dc9e",
+          "677eb508d4db0866dbd85e5d4638ef4b676c6b9afc00f7fa0d4f15d5986e7446"
+        ]
+      },
+      "bbm_pins": {
+        "docx": [
+          47904,
+          "2b7afb852423a056d3dc1d09c877f453e54e8596d08f97aa1fb6606502236500",
+          "623160e8db3789c1d3d2efcfa3f6759229b07869e28a3fdd12b4e468df39bc75"
+        ],
+        "pdf": [
+          448096,
+          "c8ab3c505d1985be461e5513d18745fe49f3526160dd72b3b22cf9719d46753a",
+          "5babb46d601eb9ca1ce2b0594e0c736990ec379638da0470cd8026687a826ea3"
+        ]
+      },
+      "note": "96 PdP. PdP 079, 083, 086, 090 dan 094 menggunakan 3.5.1 mengikut buku rasmi; DSKP hlm. 32 mencetak 3.4.1. Bukan pembetulan rasmi KPM. BBM ialah koleksi terpilih."
     }
   ],
   "bahasa_inggeris_ppki": [
