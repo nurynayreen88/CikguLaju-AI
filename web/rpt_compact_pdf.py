@@ -34,13 +34,32 @@ def read(subject,year,original,*,root):
     except (OSError,ValueError,KeyError,TypeError,AttributeError):
         return None
 
+# Academic row and A/B calendar parity were checked against these exact files.
+# Keep this release scoped to the five approved sources; a global compact flag
+# continues to control all other cohorts and remains unchanged.
+_GROUPED_APPROVED = {
+    "matematik:4": ("57f3e88155422c3f34327145beaae8067b114fb01cf65f2b231d17f378b05de3",
+                    "657b4e75a6ba0ba5fcc28f753073363b5c2088643aa49c421c38d5bf500eb161"),
+    "matematik:5": ("c740fb70bfa711b8ebdd54dbaf6b13aeb9c66018bf9dda1b7b3d1153ddaf4909",
+                    "8e0532415f3ea4727fb5d5ac90f85070a45fd81153e59cf3054491e1ba34ecf0"),
+    "matematik:6": ("1eda26ae8a13fda98535ce95e62e0f94ebfe7924106127df3581c21a55720847",
+                    "10a6100bee9102cf81eb0f935a430e09ac45f394c280560defd25b21b2082715"),
+    "sains:5": ("281d25b8b37cfda50caa22ebcc9ee235767e1bfb4a8a4cfad171a5bf324a1e8b",
+                "b538d181faa44c789bad94f8e4d8e59981a1bdcfd48f82e8cedb90ef520b0227"),
+    "sains:6": ("0f168595c8c6259c455f143aeeb98489152a85cc599e5c1d60db88d19503d477",
+                "31a8c96863f6de47dae0dc996a192024c26f04edc8039e6b9616385baf8efe02"),
+}
+
+
 def read_approved(subject,year,original,*,root):
-    if os.environ.get("CIKGULAJU_RPT_COMPACT_PDF_BATCH")!="1":
+    key=f"{subject}:{year}"
+    use_scoped_grouping=os.environ.get("CIKGULAJU_RPT_COMPACT_PDF_BATCH")!="1"
+    if use_scoped_grouping and (os.environ.get("CIKGULAJU_RPT_SK_APPROVED_COVER")!="1"
+                                or key not in _GROUPED_APPROVED):
         return None
     from rpt_2027.matematik.sk_documents import DIGESTS
     from web.rpt_native_word_batch import APPROVED_SCIENCE_PINS
     pins={**{f"matematik:{y}":v for y,v in DIGESTS.items()},**{f"sains:{y}":v for y,v in APPROVED_SCIENCE_PINS.items()}}
-    key=f"{subject}:{year}"
     original_sha=pins.get(key)
     if not original_sha or hashlib.sha256(original).hexdigest()!=original_sha:
         return None
@@ -59,6 +78,8 @@ def read_approved(subject,year,original,*,root):
             return None
         raw=file.read_bytes()
         digest=hashlib.sha256(raw).hexdigest()
+        if use_scoped_grouping and _GROUPED_APPROVED[key]!=(original_sha,digest):
+            return None
         layout=json.loads((Path(root)/"web_2027_pdfs"/"original_cover_layout_verified.json").read_text("utf8"))["compact_approved_pdf_covers"][key]
         if not raw.startswith(b"%PDF-") or len(raw)!=e["bytes"] or digest!=e["sha256"] or layout["source_sha256_by_subject_year"].get(key)!=digest:
             return None

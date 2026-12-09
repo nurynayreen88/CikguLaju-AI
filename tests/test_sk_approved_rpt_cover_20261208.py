@@ -13,6 +13,7 @@ from flask import Flask
 from PIL import Image
 from web import rpt_2027_all_http as http
 from web import rpt_sk_approved_cover_20261208 as approved
+from web.rpt_compact_pdf import _GROUPED_APPROVED
 
 ENV={"CIKGULAJU_RPT_NATIVE_WORD_BATCH":"1","CIKGULAJU_RPT_NATIVE_RTL_WORD":"1",
      "CIKGULAJU_ENGLISH_2027_INTEGRATED_RPH_ENABLED":"1",approved.FLAG:"1"}
@@ -32,6 +33,46 @@ class Run(TestCase):
                   patch("web_v1_telegram_auth_routes._config",return_value={"account_backend":"supabase"})):
             p.start();self.addCleanup(p.stop)
 
+    @staticmethod
+    def _row_and_date_projection(raw,subject,compact):
+        left = (137.75 if compact else 147) if subject=="matematik" else (165.15 if compact else 155.95)
+        dates,rows={},[]
+        with fitz.open(stream=raw,filetype="pdf") as doc:
+            for page in list(doc)[1:]:
+                data=page.get_text("dict")["blocks"]
+                lines=[ln for block in data for ln in block.get("lines",())]
+                spans=[sp for ln in lines for sp in ln["spans"]]
+                marks=[]
+                for ln in lines:
+                    text="".join(sp["text"] for sp in ln["spans"] if 12<sp["bbox"][0]<left-7).strip()
+                    if re.match(r"^(?:M[0-9]{2}\b|[AB]\s*[:0-9])",text):
+                        marks.append((ln["bbox"][1],text))
+                week=None
+                for _,text in sorted(marks):
+                    if re.fullmatch(r"M[0-9]{2}",text):
+                        week=text
+                        dates.setdefault(week,{"A":set(),"B":set()})
+                    elif week:
+                        canonical="".join(c.casefold() for c in normalize("NFKC",text) if c.isalnum())
+                        dates[week][canonical[0].upper()].add(canonical[1:])
+                headings=[sp["bbox"][3] for sp in spans
+                          if "Minggu dan tarikh" in sp["text"] and sp["bbox"][0]<110]
+                if not headings:
+                    continue
+                hlines=sorted({round(item[1].y,2) for draw in page.get_drawings() for item in draw["items"]
+                               if item[0]=="l" and abs(item[1].y-item[2].y)<.1
+                               and abs(item[1].x-item[2].x)>300})
+                bottom=min(y for y in hlines if y>=max(headings)-.2)
+                ys=[y for y in hlines if y>=bottom]
+                for a,b in zip(ys,ys[1:]):
+                    text=page.get_text(clip=fitz.Rect(left-.8,a+.1,page.rect.width,b-.1))
+                    text=re.sub(r"(?<=\w)-[ \t]*\n[ \t]*(?=\w)","-",text)
+
+                    row=Counter(text.split())
+                    if row:
+                        rows.append(row)
+        return dates,rows
+
     def test_data_and_pdf_for_all_verified_variants(self):
         for key,(_,label,pins) in approved.ENTRIES.items():
             subject,year=key.split(":")
@@ -43,6 +84,21 @@ class Run(TestCase):
                         old=self.c.get(url)
                     self.assertEqual(old.status_code,200)
                     self.assertEqual(sha256(old.data).hexdigest(),pins[int(compact)])
+                    if key in _GROUPED_APPROVED and compact=="0":
+                        with patch.dict(os.environ,{approved.FLAG:"0","CIKGULAJU_RPT_COMPACT_PDF_BATCH":"1"}):
+                            display_ref=self.c.get(url)
+                        self.assertEqual(sha256(display_ref.data).hexdigest(),pins[1])
+                        raw_weeks,raw_rows=self._row_and_date_projection(old.data,subject,0)
+                        grouped_weeks,grouped_rows=self._row_and_date_projection(display_ref.data,subject,1)
+                        self.assertEqual(len(raw_weeks),44)
+                        self.assertTrue(all(d["A"] and d["B"] for d in raw_weeks.values()))
+                        self.assertEqual(raw_weeks,grouped_weeks)
+                        self.assertEqual(len(raw_rows),126 if subject=="matematik" else (125 if year=="5" else 98))
+                        self.assertEqual(raw_rows,grouped_rows)
+                        with fitz.open(stream=old.data,filetype="pdf") as x,fitz.open(stream=display_ref.data,filetype="pdf") as y:
+                            self.assertEqual(approved._notes(x,key),approved._notes(y,key))
+                    else:
+                        display_ref=old
                     if compact=="1":
                         self.account={"telegram_user_id":42,"rakan_pembangun":True}
                     fresh=self.c.get(url)
@@ -50,7 +106,9 @@ class Run(TestCase):
                     self.assertEqual(fresh.headers.get("X-RPT-Personalization-Mode"),"server-unified-v1")
                     self.assertEqual(fresh.headers["X-RPT-Source-SHA256"],sha256(fresh.data).hexdigest())
                     self.assertEqual(fresh.headers["Content-Disposition"],old.headers["Content-Disposition"])
-                    with fitz.open(stream=old.data,filetype="pdf") as a,fitz.open(stream=fresh.data,filetype="pdf") as b:
+                    self.assertEqual(fresh.headers["X-RPT-Original-Source-SHA256"],
+                                     sha256(display_ref.data).hexdigest())
+                    with fitz.open(stream=display_ref.data,filetype="pdf") as a,fitz.open(stream=fresh.data,filetype="pdf") as b:
                         notes=approved._notes(a,key)
                         front=" ".join(normalize("NFKC",b[0].get_text()).split())
                         self.assertIn(f"{label.upper()} TAHUN {year}",front)
