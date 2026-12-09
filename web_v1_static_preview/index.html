@@ -1140,6 +1140,12 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <p class="school-picker-empty" role="status" hidden>Tiada subjek sepadan.</p>
  </div>
 </div>
+<section id="rph-word-pack" hidden aria-labelledby="rph-word-pack-title">
+ <h3 id="rph-word-pack-title">Khas Rakan Pembangun</h3>
+ <button type="button" id="rph-word-pack-download">Muat Turun Semua RPH Word (ZIP)</button>
+ <p>Semua RPH biasa yang tersedia untuk tahun dan subjek ini. Setiap RPH kekal sebagai fail Word berasingan.</p>
+ <p id="rph-word-pack-status" class="notice" role="status" aria-live="polite"></p>
+</section>
 <button type="button" id="rph-variant-rpt" hidden>Buka RPT 2027</button>
 <button type="button" id="kp2027-bm-legacy-switch" hidden>Bank asal (RPH 5P)</button>
 <label for="kp2027-pilot-group" id="kp2027-pilot-group-label" hidden>Kumpulan</label><select id="kp2027-pilot-group" hidden disabled><option value="" disabled selected>Pilih Kumpulan A / B</option><option value="A">Kumpulan A</option><option value="B">Kumpulan B</option></select>
@@ -4164,6 +4170,7 @@ async function revealErphMenu(){
 
 </script>
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
+<script src="/assets/rph-word-pack.js?v=20261209"></script>
 <script src="/assets/rph-today.js?v=erph-draf-20261205"></script>
 <script src="/assets/teacher-profile.js?v=pilihan-subjek-20261117"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>

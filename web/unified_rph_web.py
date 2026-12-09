@@ -806,6 +806,31 @@ def create_blueprint():
         resp.headers["Vary"] = "Cookie"
         return resp
 
+    def partner_word_pack_error():
+        account, error = _account()
+        if error is not None:
+            return error
+        if account.get("rakan_pembangun") is not True:
+            return jsonify({"error": "ZIP Word khas untuk Rakan Pembangun.",
+                            "code": "RPH_WORD_PACK_PARTNER_REQUIRED"}), 403
+        return None
+
+    @bp.get("/api/web/rph/word-pack/access")
+    def word_pack_access():
+        error = partner_word_pack_error()
+        return error if error is not None else jsonify({"available": True})
+
+    @bp.before_app_request
+    def check_word_pack_item():
+        # Bulk requests still go through the original download route. Recheck
+        # the role before each one so an expired session cannot spend credits.
+        if request.headers.get("X-CikguLaju-RPH-Pack") != "word":
+            return None
+        if (request.path == "/api/web/rph/word" or
+                re.fullmatch(r"/api/kp2027/(?:sk|sjk|sjkc)/tahun-1/[a-z0-9-]+/download", request.path)):
+            return partner_word_pack_error()
+        return None
+
     def generation_access_error(account, paid):
         if paid:
             return None

@@ -181,6 +181,14 @@ def self_hosted_pdf_lib():
     return send_file(path,mimetype="application/javascript",max_age=86400,conditional=True)
 
 
+@app.get("/assets/rph-word-pack.js")
+def rph_word_pack_script():
+    from pathlib import Path
+    from flask import send_file
+    path = Path(__file__).resolve().parents[1] / "web_v1_static_preview" / "rph-word-pack.js"
+    return send_file(path, mimetype="application/javascript", max_age=1800, conditional=True)
+
+
 @app.get("/assets/pdp-pdf-copy.js")
 def pdp_pdf_copy_script():
     from pathlib import Path
