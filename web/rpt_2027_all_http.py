@@ -744,10 +744,21 @@ def create_all_rpt_blueprint(*,root=ROOT):
                     if type(uid) is not int or uid<1:
                         raise ValueError("Invalid account")
                     identity=school_identity(config,uid,allow_teacher_only=True)
-                word,pdf=(english_sjk.render_rpt(config,identity) if sjk else english_v2_rpt.render(config,identity))
-                if os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
-                    from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
-                    word,pdf=replace_textbook_pair(word,pdf,subject,identity)
+                use_approved_cover=(os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1")
+                formatted=None
+                if use_approved_cover and not sjk:
+                    try:
+                        from web.rpt_kp27_en_book_tidy import render as render_english_tidy
+                        formatted=render_english_tidy(config,identity)
+                    except Exception:
+                        formatted=None  # Preserve previously verified renderer.
+                if formatted is None:
+                    word,pdf=(english_sjk.render_rpt(config,identity) if sjk else english_v2_rpt.render(config,identity))
+                    if use_approved_cover:
+                        from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
+                        word,pdf=replace_textbook_pair(word,pdf,subject,identity)
+                else:
+                    word,pdf=formatted
                 content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
