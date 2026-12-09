@@ -38,6 +38,15 @@
           "word",
           "pdf"
         ]
+      },
+      {
+        "value": "087",
+        "label": "PdP 87 · Ceritakan Maklumat Jiran Rekaan",
+        "textbook_ref": "Buku Teks hlm. 92",
+        "formats": [
+          "word",
+          "pdf"
+        ]
       }
     ]
   },
@@ -76,6 +85,15 @@
         "value": "091",
         "label": "PdP 91 · Tulis ayat daripada kata tanaman",
         "textbook_ref": "Buku Teks hlm. 97",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "092",
+        "label": "PdP 92 · Ceritakan Hobi Jiran Rekaan",
+        "textbook_ref": "Buku Teks hlm. 98",
         "formats": [
           "word",
           "pdf"

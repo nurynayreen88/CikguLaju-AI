@@ -245,27 +245,27 @@
     {
       "year": 3,
       "label": "Bahasa Melayu Asas 3M (PPKI)",
-      "count": 98,
+      "count": 100,
       "units": 18,
       "stem": "rpt_ppki_bahasa_melayu_asas3m_ppki_t3",
       "flag": "CIKGULAJU_PPKI_BM3R_REVIEWED",
       "pins": {
         "docx": [
-          43904,
-          "1569591cbc1154295c7c4561c31413af5a95175b1f805fa2ed08c3b9297b2ec2",
-          "7fd01eb2505eb2a060d34b5183538b252d1629ca94d877822985a1ac2d757618"
+          44048,
+          "10d2c88874ef19fefbb08c9da39d3632496558f20ec23663c6c4ba084cbd544c",
+          "13929fe81735861caa05e5d6714a212887fba29961f5d2b76073a553a02c3115"
         ],
         "pdf": [
-          413232,
-          "0a0a07808aa51aba496c0f95c866fd3042e695cc2645d7dd422fc59052bb1dd3",
-          "9fb320d8653d928758c1b5be1b75fe2771885a30476c65c5f044c30710136c9c"
+          479376,
+          "ce410456d2ae42e10a5586cd37d6471546ffd4fc5f4fcdedd634eab85b797cbe",
+          "faba704d57dc12a4c1ea11880ab96d6a47b46a90f46455d97f93bbbe46394d83"
         ]
       },
       "required_flags": [
         "CIKGULAJU_PPKI_BM3Q_REVIEWED",
         "CIKGULAJU_PPKI_BM3P_REVIEWED"
       ],
-      "note": "PdP 087 dan 092 ditahan sementara kerana perbezaan kod pada sumber."
+      "note": "PdP 087 dan 092 menggunakan 4.2.2 mengikut buku rasmi; DSKP hlm. 34 mencetak 4.1.2. Bukan pembetulan rasmi KPM."
     }
   ],
   "pendidikan_moral_ppki": [

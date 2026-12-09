@@ -162,9 +162,9 @@ _CAT_BM3R = 'bc9dcc1365a8750381f4e506b0f4f9dd24efb46e132cb6ede8096adee99dfad3'
 _LOCK_BM3R = {'cipher': 'f7a2af3626dd7f0be3aec9f4cb113d70b7688e88e4f9ba804c326d1003ed8aa6', 'plain': 'fae99ee77e3cbaee33d78bd637d43129b9cb6a29b428234cf6b37a7c72230531', 'size': 347456, 'files': 5}
 FLAG_BM3Q = "CIKGULAJU_PPKI_BM3Q_REVIEWED"
 KEY_BM3Q = FLAG_BM3Q + "_KEY"
-_RANGES_BM3Q = {'16': (83, 84, 85, 86), '17': (88, 89, 90, 91)}
-_CAT_BM3Q = 'fea793f5e0bb67701809cb1632adc11b34f8c11ce9e77179a4a8d8f5b06f6023'
-_LOCK_BM3Q = {'cipher': '7ab06469491c56404c00848bd50cd198b5f783d6b79e26f37f2ccb026eef9253', 'plain': '4c6ae1773a503a7b41f61f01812553e3d772f29531a45754c2544ab76aaa59e1', 'size': 526032, 'files': 8}
+_RANGES_BM3Q = {'16': (83, 84, 85, 86, 87), '17': (88, 89, 90, 91, 92)}
+_CAT_BM3Q = '517581afd4d537264f8832689692f53730b244d1acf0e1be6753c6c27f2b7edc'
+_LOCK_BM3Q = {'cipher': '003a7cd6280b99a5d2c6513def4f08597d12ae441c43138c32d37f6cdf97d77a', 'plain': 'c0f5132e147187e51757e38d11e1a488ccaa05a013ef731118e318dcf35f7cb6', 'size': 630064, 'files': 10}
 FLAG_BM3P = "CIKGULAJU_PPKI_BM3P_REVIEWED"
 KEY_BM3P = FLAG_BM3P + "_KEY"
 _RANGES_BM3P = {'18': (93, 94, 95, 96, 97, 98, 99, 100)}
@@ -612,10 +612,12 @@ _BM_BBM = {
     ('16', '083'): ('3bmq', 'BBM Guru · Ceritakan cara menjaga sungai'),
     ('16', '084'): ('3bmq', 'BBM Guru · Baca ayat tentang taman yang bersih'),
     ('16', '085'): ('3bmq', 'BBM Guru · Salin ayat tentang alam sekitar'),
+    ('16', '087'): ('3bmq', 'BBM Guru · Ceritakan Maklumat Jiran Rekaan'),
     ('16', '086'): ('3bmq', 'BBM Guru · Lengkapkan ayat tentang lawatan'),
     ('17', '088'): ('3bmq', 'BBM Guru · Ceritakan langkah menanam'),
     ('17', '089'): ('3bmq', 'BBM Guru · Baca ayat tentang anak penyu'),
     ('17', '090'): ('3bmq', 'BBM Guru · Susun kata dan tulis ayat tentang tumbuhan'),
+    ('17', '092'): ('3bmq', 'BBM Guru · Ceritakan Hobi Jiran Rekaan'),
     ('17', '091'): ('3bmq', 'BBM Guru · Tulis ayat daripada kata tanaman'),
     ('18', '093'): ('3bmp', 'BBM Guru · Ikut arahan mengasingkan bahan'),
     ('18', '094'): ('3bmp', 'BBM Guru · Baca ayat tentang hasil guna semula'),
