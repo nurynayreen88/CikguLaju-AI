@@ -1,53 +1,68 @@
-"""Default-off Pendidikan Jasmani SK RPT, isolated from SK/SJKC RPH."""
+"""Server-only Pendidikan Jasmani SK RPT; approved pair stored privately."""
 from base64 import b64decode
 from functools import lru_cache
 from hashlib import sha256
 from io import BytesIO
-from pathlib import Path
-import json,os,re,subprocess
+from time import monotonic
+from urllib.parse import urlencode
+from urllib.request import Request,build_opener
+import json
+
 CODE="pj_sk"
 LABEL="Pendidikan Jasmani SK"
 FILENAME="CIKGULAJU_KP2027_PJ_SK_T1_RPT"
-FLAG="CIKGULAJU_KP2027_PJ_SK_RPT_ENABLED"
-KEY="CIKGULAJU_KP2027_PJ_SK_RPT_KEY"
-ASSETS=Path(__file__).with_name("assets-pj-sk-rpt")
+EDITION="pj-sk-2027-01"
+PINS={
+    "pdf":"4d592c1586a48f02196f40908e9aa0cf33bf9635d398903d765ca5e868548c1f",
+    "docx":"e9711bfc4ad5e26441a415513c5f7b1be8fc2deb8450de996656cc7419f84ac6",
+}
 FORMATS={"pdf":"application/pdf","docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
 
-def _digest(raw):
-    return sha256(raw).hexdigest()
+def _approved_rows(*,with_payload=False):
+    from web_v1_telegram_auth_routes import _config
+    from web.kp2027_pj_private_web import _settings,_headers,NoRedirects
+    base,key=_settings(_config())
+    fields="format,sha256,payload_b64" if with_payload else "format,sha256"
+    q=urlencode({"select":fields,"edition":"eq."+EDITION,"release_state":"eq.approved","limit":"2"})
+    req=Request(base+"/rest/v1/kp2027_pj_sk_rpt_release?"+q,headers=_headers(key),method="GET")
+    limit=850_000 if with_payload else 2048
+    with build_opener(NoRedirects()).open(req,timeout=8) as reply:
+        if reply.status!=200:raise ValueError("RPT content unavailable")
+        data=reply.read(limit+1)
+    if len(data)>limit:raise ValueError("RPT response too large")
+    rows=json.loads(data)
+    if not isinstance(rows,list) or len(rows)!=2 or any(not isinstance(row,dict) for row in rows):
+        raise ValueError("Approved RPT pair unavailable")
+    if {row.get("format"):row.get("sha256") for row in rows}!=PINS:
+        raise ValueError("RPT registry changed")
+    return rows
 
-@lru_cache(maxsize=4)
-def _pair(key):
-    if not isinstance(key,str) or not re.fullmatch(r"[a-f0-9]{64}",key):
-        raise ValueError("Missing PJ SK document key")
-    pins=json.loads((ASSETS/"manifest.json").read_text())
-    result={}
-    for fmt in FORMATS:
-        enc=b64decode((ASSETS/(fmt+".b64")).read_bytes())
-        if _digest(enc)!=pins[fmt]["cipher"]:
-            raise ValueError("PJ SK sealed asset mismatch")
-        # Key stays out of the repository, argv and subprocess output.
-        output=subprocess.run(["openssl","enc","-d","-aes-256-cbc","-pbkdf2","-iter","200000",
-                               "-md","sha256","-pass","env:CIKGULAJU_PJ_RPT_UNLOCK"],
-                               input=enc,capture_output=True,check=True,timeout=6,
-                               env={"PATH":os.defpath,"CIKGULAJU_PJ_RPT_UNLOCK":key}).stdout
-        if _digest(output)!=pins[fmt]["plain"]:
-            raise ValueError("PJ SK decoded asset mismatch")
-        result[fmt]=output
-    return result
+@lru_cache(maxsize=2)
+def _ready(_period):
+    try:
+        _approved_rows()
+        return True
+    except (OSError,ValueError,TypeError):
+        return False
 
 def enabled():
-    if os.environ.get(FLAG)!="1":return False
-    try:
-        _pair(os.environ.get(KEY))
-        return True
-    except (OSError,ValueError,subprocess.SubprocessError):
-        return False
+    return _ready(int(monotonic()//30))
+
+@lru_cache(maxsize=2)
+def _pair(_period):
+    out={}
+    for row in _approved_rows(with_payload=True):
+        fmt=row["format"]
+        raw=b64decode(row["payload_b64"],validate=True)
+        if sha256(raw).hexdigest()!=PINS[fmt]:
+            raise ValueError("Approved RPT file changed")
+        out[fmt]=raw
+    return out
 
 def document(fmt,identity=None):
     if fmt not in FORMATS or not enabled():
         raise ValueError("PJ SK RPT unavailable")
-    pair=_pair(os.environ.get(KEY)); raw=pair[fmt]
+    pair=_pair(int(monotonic()//30)); raw=pair[fmt]
     if not identity:return raw,False
     from web.kp2027_year1_rpt_personalize import _identity_fields
     school,teacher,_state,logo=_identity_fields(identity)
@@ -73,3 +88,4 @@ def document(fmt,identity=None):
     img=doc.part.related_parts[cover[0].get(qn("r:embed"))]
     img._blob=png
     out=BytesIO();doc.save(out);return out.getvalue(),True
+
