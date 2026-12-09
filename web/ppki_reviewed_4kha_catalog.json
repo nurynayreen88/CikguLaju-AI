@@ -1,0 +1,89 @@
+[
+  {
+    "value": "3",
+    "label": "Jahitan · PdP 017–024",
+    "unit_code": 3,
+    "lessons": [
+      {
+        "value": "017",
+        "label": "PdP 17 · Nama dan fungsi alatan jahitan",
+        "textbook_ref": "Buku Teks hlm. 36–38",
+        "standard_pembelajaran": "1.1.1 1.1.2 1.1.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "018",
+        "label": "PdP 18 · Manik dan simpul hujung benang",
+        "textbook_ref": "Buku Teks hlm. 39",
+        "standard_pembelajaran": "1.2.1 1.2.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "019",
+        "label": "PdP 19 · Benang pada jarum dan potong bahan",
+        "textbook_ref": "Buku Teks hlm. 40",
+        "standard_pembelajaran": "1.2.2 1.2.4",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "020",
+        "label": "PdP 20 · Bezakan jelujur kasar dan halus",
+        "textbook_ref": "Buku Teks hlm. 41–44",
+        "standard_pembelajaran": "2.1.1 2.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "021",
+        "label": "PdP 21 · Amali jelujur kasar dan halus",
+        "textbook_ref": "Buku Teks hlm. 45–46",
+        "standard_pembelajaran": "2.2.1 2.2.2 2.2.3",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "022",
+        "label": "PdP 22 · Buku skrap alatan dan sampel jahitan",
+        "textbook_ref": "Buku Teks hlm. 47",
+        "standard_pembelajaran": "3.1.1 3.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "023",
+        "label": "PdP 23 · Artikel mudah menggunakan jahitan jelujur",
+        "textbook_ref": "Buku Teks hlm. 48–52",
+        "standard_pembelajaran": "3.2.1",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      },
+      {
+        "value": "024",
+        "label": "PdP 24 · Komunikasi jual beli hasil jahitan",
+        "textbook_ref": "Buku Teks hlm. 53",
+        "standard_pembelajaran": "4.1.1 4.1.2",
+        "formats": [
+          "word",
+          "pdf"
+        ]
+      }
+    ]
+  }
+]

@@ -576,9 +576,10 @@ def _reviewed_ppki_smoke():
                 content, _, _, _ = bank.document(year, "pdf")
                 if not content.startswith(b"%PDF-"):
                     raise ValueError("Invalid RPT PDF")
-                if bank.bbm_available(year, "001"):
+                bbm_token = "017" if code == "kemahiran_hidup_asas_ppki" and year == 4 else "001"
+                if bank.bbm_available(year, bbm_token):
                     for fmt, magic in (("docx", b"PK"), ("pdf", b"%PDF-")):
-                        if not bank.bbm_document(year, fmt, "001")[0].startswith(magic):
+                        if not bank.bbm_document(year, fmt, bbm_token)[0].startswith(magic):
                             raise ValueError("Invalid BBM")
                 print(f"PPKI_RPT_BANK_OK {code}/{year}", flush=True)
             except Exception as exc:
@@ -605,6 +606,7 @@ def _reviewed_ppki_smoke():
         ('BAHASA_INGGERIS_PPKI', 5, '1', '001', 'PPKI_EN_Y5'),
         ('BAHASA_INGGERIS_PPKI', 6, '1', '001', 'PPKI_EN_Y6'),
         ('BAHASA_MELAYU_PPKI', 5, '1', '001', 'PPKI_BM_Y5'),
+        ('KEMAHIRAN_HIDUP_ASAS_PPKI', 4, '3', '017', 'PPKI_KHA_Y4_JAHITAN'),
         ('PENDIDIKAN_MUZIK_PPKI', 4, '1', '001', 'PPKI_MUZ_Y4'),
         ('PENDIDIKAN_JASMANI_PPKI', 3, '1', '001', 'PPKI_PJ_Y3'),
         ('MATEMATIK_PPKI', 3, '1', '001', 'PPKI_MATH_Y3'),
@@ -651,7 +653,7 @@ def _reviewed_ppki_smoke():
             from web.rph_subject_palette import enabled as palette_enabled, subject_color
             palette_color = subject_color(code) if palette_enabled() and marker in {
                 "PPKI_BM_Y5", "PPKI_EN_Y6", "PPKI_PSSAS_Y5",
-                "PPKI_PSV_Y5", "PPKI_MORAL_Y5", "PPKI_PJ_Y3",
+                "PPKI_PSV_Y5", "PPKI_MORAL_Y5", "PPKI_PJ_Y3", "PPKI_KHA_Y4_JAHITAN",
             } else None
             if palette_color:
                 from lxml import etree
