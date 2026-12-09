@@ -31,6 +31,7 @@ from web import kp2027_moral_sjkc_y1 as moral_sjkc
 from web import kp2027_pj_sjkc_y1 as pj_sjkc
 from web import kp2027_math_sjkc_y1 as math_sjkc
 from web import kp2027_alam_sjkc_y1 as alam_sjkc
+from web import kp2027_bm_sjkc_y1 as bm_sjkc
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -633,6 +634,13 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "93 PdP berpandukan buku teks SJKC; ikut jadual sekolah.",
                 "is_draft": True,
             })
+        if bm_sjkc.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code":bm_sjkc.CODE,"label":bm_sjkc.LABEL,"year":1,"pdf_ready":True,"docx_ready":True,
+                "download_enabled":True,"docx_download_enabled":bool(paid),"word_paid_only":True,
+                "kp2027_combined":True,"status":"RPT SEMAKAN PELAKSANAAN","is_draft":True,
+                "note":"158 PdP. Lima sesi 60 minit setiap minggu penuh; tarikh A dan B dalam satu jadual.",
+            })
         ppki_years = []
         manipulative_years = []
         for ppki_year in ppki.YEARS:
@@ -687,9 +695,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
-        if subject in (moral_sjkc.CODE,pj_sjkc.CODE,math_sjkc.CODE,alam_sjkc.CODE):
-            edition=alam_sjkc if subject==alam_sjkc.CODE else math_sjkc if subject==math_sjkc.CODE else pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
-            if os.environ.get(edition.RPT_FLAG)!="1" or fmt not in kp_ab.FORMATS:
+        if subject in (bm_sjkc.CODE,moral_sjkc.CODE,pj_sjkc.CODE,math_sjkc.CODE,alam_sjkc.CODE):
+            edition=bm_sjkc if subject==bm_sjkc.CODE else alam_sjkc if subject==alam_sjkc.CODE else math_sjkc if subject==math_sjkc.CODE else pj_sjkc if subject==pj_sjkc.CODE else moral_sjkc
+            if not (bm_sjkc.enabled() if edition is bm_sjkc else os.environ.get(edition.RPT_FLAG)=="1") or fmt not in kp_ab.FORMATS:
                 return jsonify({"error":f"RPT {edition.LABEL} masih dalam semakan."}),404
             paid_cover=_has_paid_access(account)
             if fmt=="docx" and not paid_cover:
@@ -704,7 +712,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
                         raise ValueError("Invalid account")
                     identity=school_identity(_config(),uid,allow_teacher_only=True)
                 word,pdf=edition.render_rpt(identity)
-                if os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
+                if edition is not bm_sjkc and os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
                     from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
                     word,pdf=replace_textbook_pair(word,pdf,subject,identity)
                 content=word if fmt=="docx" else pdf

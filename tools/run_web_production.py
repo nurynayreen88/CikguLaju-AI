@@ -108,6 +108,7 @@ app.register_blueprint(create_kp2027_moral_rph(sjkc=True))
 app.register_blueprint(create_kp2027_moral_rph(pj_sjkc=True))
 app.register_blueprint(create_kp2027_moral_rph(math_sjkc=True))
 app.register_blueprint(create_kp2027_moral_rph(alam_sjkc=True))
+app.register_blueprint(create_kp2027_moral_rph(bm_sjkc=True))
 from web.kp2027_arabic_y1_rph_web import create_blueprint as create_kp2027_arabic_rph, check_production as check_kp2027_arabic_rph
 app.register_blueprint(create_kp2027_arabic_rph())
 from web.kp2027_pi_y1_rph_web import create_blueprint as create_kp2027_pi_rph, check_production as check_kp2027_pi_rph
@@ -479,6 +480,9 @@ if os.environ.get("CIKGULAJU_KP2027_ENGLISH_Y1_V2_RPT_PROBE") == "1":
 if os.environ.get("CIKGULAJU_KP2027_ENGLISH_SJK_Y1_QA_PROBE") == "1":
     from web.kp2027_english_sjk_y1_compact import check_production as _english_sjk_probe
     _converter_probes.insert(0, ("english-sjk-real-qa", _english_sjk_probe))
+if os.environ.get("CIKGULAJU_KP2027_BM_SJKC_Y1_KEY"):
+    from web.kp2027_bm_sjkc_y1 import check_production as _bm_sjkc_probe
+    _converter_probes.insert(0, ("bm-sjkc-real-qa", _bm_sjkc_probe))
 if os.environ.get("CIKGULAJU_KP2027_MATH_SJKC_Y1_QA_PROBE") == "1":
     from web.kp2027_math_sjkc_y1 import check_production as _math_sjkc_probe
     _converter_probes.insert(0, ("math-sjkc-real-qa", _math_sjkc_probe))

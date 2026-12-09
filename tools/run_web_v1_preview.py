@@ -78,6 +78,11 @@ def preview():
         page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
             '<meta name="cikgulaju-alam-sjkc-enabled" content="0">',
             '<meta name="cikgulaju-alam-sjkc-enabled" content="1">', 1)
+    from web import kp2027_bm_sjkc_y1
+    if kp2027_bm_sjkc_y1.enabled():
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-bm-sjkc-enabled" content="0">',
+            '<meta name="cikgulaju-bm-sjkc-enabled" content="1">', 1)
     if page is not None:
         response = app.response_class(page,mimetype="text/html")
     else:
