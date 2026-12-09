@@ -11,10 +11,10 @@ import json
 CODE="pj_sk"
 LABEL="Pendidikan Jasmani SK"
 FILENAME="CIKGULAJU_KP2027_PJ_SK_T1_RPT"
-EDITION="pj-sk-2027-01"
+EDITION="pj-sk-2027-02"
 PINS={
-    "pdf":"4d592c1586a48f02196f40908e9aa0cf33bf9635d398903d765ca5e868548c1f",
-    "docx":"e9711bfc4ad5e26441a415513c5f7b1be8fc2deb8450de996656cc7419f84ac6",
+    "pdf":"d53194cb652359208572c61dd3cc429a9ad50540202736698c66776ae8ce06cb",
+    "docx":"7aa847d19d771a08a3487bf60c5371abd31e993c726753a12da8d2ef63a7b5e2",
 }
 FORMATS={"pdf":"application/pdf","docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
 
@@ -76,7 +76,11 @@ def document(fmt,identity=None):
         page=d[0]
         if len(d)!=19 or abs(page.rect.width-841.89)>2 or abs(page.rect.height-595.28)>2:
             raise ValueError("Unexpected PJ SK cover geometry")
-        if logo:page.insert_image(fitz.Rect(page.rect.width/2-32,75,page.rect.width/2+32,143),stream=logo,keep_proportion=True)
+        if logo:
+            mid=page.rect.width/2
+            # Hide the printed placeholder when a validated school crest is supplied.
+            page.draw_rect(fitz.Rect(mid-29,76,mid+29,140),color=None,fill=(1,1,1),overlay=True)
+            page.insert_image(fitz.Rect(mid-32,75,mid+32,143),stream=logo,keep_proportion=True)
         _fill(page,(65,149,page.rect.width-65,181),school,20,"center")
         _fill(page,(348,406,607,433),teacher,12,"left")
         if fmt=="pdf":
