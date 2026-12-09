@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Check individual dictionary use and ask for two details from the reading; note pupils who can find a word and locate evidence without prompting. **Pupils:** Find one occupation-related word in the dictionary and state two accurate facts from the text.
 
+**Workbook practice:** Pupils complete Workbook p.12, Activity 1, by using occupation clues to fill in the crossword. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Invite pupils to explain one new occupation word and correct its meaning where needed. **Pupils:** Say the new word, give its meaning and identify a text or picture clue that helped.
 

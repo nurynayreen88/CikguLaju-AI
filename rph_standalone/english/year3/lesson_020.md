@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Check two independently written routine sentences, including one third-person example, for a suitable frequency word, verb ending, capital letter and full stop. Record which pupils need support. **Pupils:** Submit two routine sentences, one using I and one using He/She, and correct one error after feedback.
 
+**Workbook practice:** Pupils complete Workbook p.10, Activity 2, using 'always', 'sometimes' and 'never' in sentences about routines. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Display a sample sentence with a missing full stop or verb ending. **Pupils:** Suggest the correction and read one accurate routine sentence aloud.
 

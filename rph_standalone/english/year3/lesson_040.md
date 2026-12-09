@@ -25,6 +25,8 @@
 **Teacher:** Give each pupil one of the short texts and ask for its main idea and two details.
 **Pupils:** State the main idea and show where the text supports their two answers.
 
+**Workbook practice:** Pupils complete Workbook p.20, Activity 2, by writing positive and negative present continuous sentences about sports. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Prompt a learning diary entry.
 **Pupils:** Write one detail from a text and the clue that helped them find it.

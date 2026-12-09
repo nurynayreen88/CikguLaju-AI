@@ -25,6 +25,8 @@
 **Teacher:** Listen during paired picture descriptions and prompt two modelled action words.
 **Pupils:** Give one intelligible description and say the two action words with recognisable -ing endings.
 
+**Workbook practice:** Pupils complete Workbook p.18, Activity 2, by matching characters to sports and writing present continuous sentences. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Replay the unit song and cue pupils to show their drawings.
 **Pupils:** Hold up the matching drawing as they hear its action.

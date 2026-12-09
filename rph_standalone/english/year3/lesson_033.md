@@ -25,6 +25,8 @@
 **Teacher:** Replay two short song cues. Say one less familiar action and show a matching mime.
 **Pupils:** Select two matching pictures and explain which visual clue helped them guess the action.
 
+**Workbook practice:** Pupils complete Workbook p.18, Activity 1, by choosing 'am', 'are' or 'is' for the pictured actions. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Lead the TPR game in Teacher’s Book p.46.
 **Pupils:** Follow the spoken commands and repeat one action word.

@@ -26,6 +26,8 @@
 **Teacher:** Compare each pupil's draft and two final labels. Listen for the same two pictured actions in their oral description.
 **Pupils:** Show one revision and use the two final sentences to describe the picture to a partner.
 
+**Workbook practice:** Pupils complete Workbook p.22, Activity 2, by writing sentences about the sports shown in the picture. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Display the pictures and invite a pupil to explain one correction.
 **Pupils:** Read a classmate's label and point to the corresponding action.

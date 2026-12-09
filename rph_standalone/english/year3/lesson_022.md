@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Check two transport or routine details taken from the listening input and observe whether pupils request repetition appropriately when information is unclear. **Pupils:** Identify two details they heard and demonstrate one suitable clarification question.
 
+**Workbook practice:** Pupils complete Workbook p.11, Activity 1, by reading and writing sentences about travelling to school and work. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Say two familiar transport phrases again and invite pupils to explain a helpful listening strategy. **Pupils:** Identify one phrase and say how they checked what they heard.
 

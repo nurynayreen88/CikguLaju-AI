@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Observe one question-and-answer exchange from each pupil, checking understandable question form, response and listening for the partner's answer. **Pupils:** Ask one complete transport question, respond appropriately and report one classmate's answer.
 
+**Workbook practice:** Pupils complete Workbook p.11, Activity 2, by matching people with transport and answering questions. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Invite two brief survey reports and correct one common question form. **Pupils:** Share one finding and repeat the corrected question aloud.
 

@@ -25,6 +25,8 @@
 **Teacher:** Listen for one clear description and check each pupil’s responses to three supported questions.
 **Pupils:** Describe one pictured action and answer three questions from a partner.
 
+**Workbook practice:** Pupils complete Workbook p.21, Activity 2, by matching questions about actions to short answers. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Lead one round of the mime game on Teacher's Book p.53.
 **Pupils:** Ask a question to guess the action and answer in role.

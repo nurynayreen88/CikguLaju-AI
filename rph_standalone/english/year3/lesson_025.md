@@ -19,6 +19,8 @@
 ## PBD (10 minutes)
 **Teacher:** Assess whether each pupil matches four job words to descriptions and writes two understandable original occupation clues with appropriate spelling; listen for one polite request for help. **Pupils:** Show their four matches, read their two written clues to a partner and use a polite help request if needed.
 
+**Workbook practice:** Pupils complete Workbook p.12, Activity 1, by filling in the occupation crossword using the written clues. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Read one pupil-generated clue and invite the class to identify the occupation. **Pupils:** Name the occupation and state one word that made the clue understandable.
 

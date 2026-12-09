@@ -25,6 +25,8 @@
 **Teacher:** Replay two dialogue cues. Say one new action phrase while showing a matching mime or picture.
 **Pupils:** Select two correct pictures and explain one visual clue that helped them guess the new phrase.
 
+**Workbook practice:** Pupils complete Workbook p.19, Activity 2, by writing answers about what the pictured people are doing. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Ask pairs to recall one new action phrase.
 **Pupils:** Mime the phrase for a partner to identify.

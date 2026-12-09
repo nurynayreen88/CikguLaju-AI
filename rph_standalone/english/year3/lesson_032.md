@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Ask two questions about the worksheet passage and check one pupil-written short description for a suitable frequency word and verb form. **Pupils:** Answer two text-based questions, write one accurate sentence describing a routine and identify one area to practise.
 
+**Workbook practice:** Pupils complete Workbook p.16, Activity 2, by writing questions and matching the answers about everyday activities. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Correct one frequent word-order or verb-ending error and invite a self-assessment. **Pupils:** Read a corrected sentence and name one language feature they can now use.
 

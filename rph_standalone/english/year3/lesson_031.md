@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Observe whether pupils respond to one story event and describe a chosen occupation in an understandable sentence; check that each response matches the story. **Pupils:** Name one character and the related job or action, then explain their drawing with one clear spoken sentence.
 
+**Workbook practice:** Pupils complete Workbook p.15, Activity 1, by matching the story characters to their jobs and actions. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Ask pupils which job interested them and invite a brief reason. **Pupils:** Name a job they would like to try and give one reason.
 

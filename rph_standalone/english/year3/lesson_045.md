@@ -26,6 +26,8 @@
 **Teacher:** Check the main event, one supporting panel and the spelling of two sports words.
 **Pupils:** Explain what happens in the story and write two sports words in their learning diary.
 
+**Workbook practice:** Pupils complete Workbook p.31, Activity 1, by matching pictures from the story to the correct answers. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Invite pupils to share an example of the value from their own lives.
 **Pupils:** Share one example or name a sport they would like to try.

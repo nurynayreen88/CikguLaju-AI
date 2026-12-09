@@ -25,6 +25,8 @@
 **Teacher:** Listen to a picture description and set up a turn where each pupil needs help with a word.
 **Pupils:** Describe one action clearly and ask a partner or teacher a suitable help question.
 
+**Workbook practice:** Pupils complete Workbook p.21, Activity 2, by matching present continuous questions with short answers. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Write one common error heard during the game.
 **Pupils:** Suggest a correction and say the improved sentence.

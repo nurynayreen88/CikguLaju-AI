@@ -25,6 +25,8 @@
 **Teacher:** Collect two sentences for new actions and listen as pupils repeat two contractions.
 **Pupils:** Write a sentence for each of two new actions and say two contractions from the chant.
 
+**Workbook practice:** Complete Workbook p.24, Activity 1, by writing negative answers and correcting the pictured actions using the present continuous. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Share one anonymised correction and ask pupils to check their own work.
 **Pupils:** Read one accurate sentence aloud and underline the verb form.

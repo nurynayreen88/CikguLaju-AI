@@ -25,6 +25,8 @@
 **Teacher:** Give three picture cues for guided spelling and ask two questions about the story.
 **Pupils:** Write three correctly spelt words and point to the panels supporting two answers.
 
+**Workbook practice:** Pupils complete Workbook p.20, Activity 1, by matching sports vocabulary to the pictures. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Revisit one spelling the class found difficult.
 **Pupils:** Correct it, then name one way they help at home.

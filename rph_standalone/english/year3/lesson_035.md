@@ -25,6 +25,8 @@
 **Teacher:** Ask what the whole story is mainly about and ask for one unfamiliar word and its clue.
 **Pupils:** State the main idea, then give one plausible word meaning and point to the clue.
 
+**Workbook practice:** Pupils complete Workbook p.23, Activity 2, by selecting correct details from the story. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Prompt a learning diary entry.
 **Pupils:** Write one word they learnt and one reading strategy that helped.

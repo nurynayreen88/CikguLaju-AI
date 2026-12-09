@@ -20,6 +20,8 @@
 ## PBD (10 minutes)
 **Teacher:** Check two individual routine sentences for correct capitals and end punctuation and examine one rewritten sentence for readable joined cursive letters; record pupils who still need guidance. **Pupils:** Submit two punctuated routine sentences and show one legible cursive rewrite with a correction made.
 
+**Workbook practice:** Pupils complete Workbook p.14, Activity 2, by adding full stops and question marks to sentences about routines. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Display a sentence with a missing question mark or full stop and invite a correction. **Pupils:** Explain the correction and read one accurate routine sentence.
 

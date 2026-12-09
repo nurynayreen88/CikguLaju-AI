@@ -24,6 +24,8 @@
 **Teacher:** Check two picture matches and two written sentences per pupil. Mark any errors in the slips for Lesson 43.
 **Pupils:** Show the two matches and hand in their own clues.
 
+**Workbook practice:** Pupils complete Workbook p.19, Activity 2, by writing present continuous descriptions of household activities. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Read one slip aloud and collect it with the others for Lesson 43.
 **Pupils:** Guess the match and name one word that helped them decide.

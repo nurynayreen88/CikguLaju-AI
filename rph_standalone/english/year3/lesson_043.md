@@ -25,6 +25,8 @@
 **Teacher:** Check the five listening answers and two final written sentences.
 **Pupils:** Submit their answers and show one change or addition to their first draft.
 
+**Workbook practice:** Pupils complete Workbook p.24, Activity 1, by correcting present continuous sentences about pictured actions. Teacher checks answers and provides guidance.
+
 ## Closure (5 minutes)
 **Teacher:** Ask how revising helped make a clue easier to understand.
 **Pupils:** Read one revised sentence and explain what they improved.
