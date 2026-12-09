@@ -171,6 +171,13 @@ def _render(lesson,fmt,teacher,*,published):
     raw=json.dumps(source,ensure_ascii=False,sort_keys=True).encode()
     c["source_sha256"]=sha(raw)
     heading=f"MATEMATIK SK\nTAHUN {item['year']}"
-    if fmt=="word": return render_word(source,c,source_bytes=raw,palette=MATH_V5,subject_heading=heading,profile=profile)
-    if fmt=="pdf": return render_pdf(source,c,raw,profile,MATH_V5,heading)
+    palette=MATH_V5
+    if published:
+        from web.rph_subject_palette import enabled, subject_color
+        if enabled():
+            from dataclasses import replace
+            fill=subject_color("MATH")
+            palette=replace(palette,title=fill,header=fill,label=fill)
+    if fmt=="word": return render_word(source,c,source_bytes=raw,palette=palette,subject_heading=heading,profile=profile)
+    if fmt=="pdf": return render_pdf(source,c,raw,profile,palette,heading)
     raise ValueError("Unsupported format")

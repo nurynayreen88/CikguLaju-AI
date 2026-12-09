@@ -75,6 +75,33 @@ class EnglishY2NativeRelayout(unittest.TestCase):
                         self.assertIn(phrase,text)
             self.assertEqual(calls,[1]*8)
 
+
+    def test_same_palette_for_ordinary_english_word_and_pdf(self):
+        import fitz
+        from web.rph_subject_palette import FLAG, subject_color
+
+        def source(plan, fmt):
+            self.assertEqual(fmt, "word")
+            return build_rph_table_docx(plan, api.SUBJECT_LABELS)
+
+        with patch.dict("os.environ", {FLAG:"1"}), patch.object(api, "_account",
+                return_value=({"free_remaining":0,"telegram_user_id":42},None)), patch.object(
+                api,"_has_paid_access",return_value=True), patch.object(native,"request_native_rph",
+                side_effect=source), patch.object(remote,"convert",side_effect=convert):
+            expected = subject_color("ENGLISH")
+            for year in (2,3,4,6):
+                row=api.source_records(year,"ENGLISH")[0]
+                query={**self.q,"year":str(year),"unit":row["unit"],"lesson":row["token"]}
+                word=self.client.get("/api/web/rph/word",query_string=query)
+                pdf=self.client.get("/api/web/rph/pdf",query_string=query)
+                self.assertEqual((word.status_code,pdf.status_code),(200,200))
+                for cell in Document(BytesIO(word.data)).tables[0].rows[0].cells:
+                    self.assertEqual(cell._tc.tcPr.find(qn("w:shd")).get(qn("w:fill")),expected)
+                with fitz.open(stream=pdf.data,filetype="pdf") as doc:
+                    self.assertEqual(len(doc),1)
+                    self.assertIn(expected, {"".join(f"{round(255*c):02X}" for c in shape["fill"])
+                        for shape in doc[0].get_drawings() if shape.get("fill") and len(shape["fill"])==3})
+
     def test_only_existing_ordinary_selected_years_enabled(self):
         for year in (2,3,4,6):
             self.assertTrue(relayout.applicable({"subject":"ENGLISH","year":year,

@@ -105,5 +105,5 @@ def reformat(native, selected):
     data={**selected,"telegram_layout":layout,"keep_native_labels":True}
     out=BytesIO()
     render_word(data,out)
-    out.seek(0)
-    return out
+    from web.rph_subject_palette import recolor_rph
+    return BytesIO(recolor_rph(out.getvalue(), "ENGLISH", ("F2EAF6", "E7EFF7")))

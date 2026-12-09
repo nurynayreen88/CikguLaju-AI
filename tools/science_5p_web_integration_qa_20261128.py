@@ -44,6 +44,11 @@ def render_selected(year, row, support, fmt, teacher, *, published=False):
         raise ValueError("Science palette unavailable")
     color=colors[0]
     palette=Palette(color["strong"].lstrip("#"),color["tone"].lstrip("#"),color["tone"].lstrip("#"),"9AB2B7")
+    if published:
+        from web.rph_subject_palette import enabled, subject_color
+        if enabled():
+            fill=subject_color("SCIENCE")
+            palette=Palette(fill,fill,fill,palette.border)
     heading=f"SAINS SK\nTAHUN {year}" if published else f"SAINS SK\nTAHUN {year}\n{DRAFT}"
     if fmt=="word":
         return render_word(s,c,source_bytes=raw,palette=palette,subject_heading=heading,profile=profile)
