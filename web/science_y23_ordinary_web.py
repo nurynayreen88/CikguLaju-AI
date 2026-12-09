@@ -155,6 +155,8 @@ def document(record, fmt, teacher):
     )
     content["bbm"] += "\nBuku Teks m/s " + record["book"]
     raw = render_word(record, content, profile)
+    from web.rph_subject_palette import recolor_rph
+    raw = recolor_rph(raw, "SCIENCE", ("E4F1E5",))
     if fmt == "word":
         return BytesIO(raw)
     if fmt == "pdf":

@@ -97,6 +97,8 @@ def render_pair(number, fields, *, converter_timeout=22):
             and os.getenv("CIKGULAJU_RPH_ORDER_KP2027_EN_SK_BASIC") == "1"):
         from web.rph_table_spacing import apply_rph_line_spacing
         word = apply_rph_line_spacing(word, line_spacing=1.25)
+    from web.rph_subject_palette import recolor_rph
+    word = recolor_rph(word, "ENGLISH", ("E8F0F8", "E4F0F6"))
     pdf = rpt_word_master_remote.convert(word,1,timeout=converter_timeout)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         page=d[0]

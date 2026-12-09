@@ -536,6 +536,8 @@ def document(selection, fmt):
     if not enabled(selection) or fmt not in ("word", "pdf"):
         raise ValueError("Reviewed release is disabled")
     word = _word(selection)
+    from web.rph_subject_palette import REVIEWED_PPKI, recolor_rph
+    word = recolor_rph(word, selection.get("subject"), REVIEWED_PPKI)
     if fmt == "word":
         return BytesIO(word)
     # The two new cohorts use a slightly longer budget for the shared remote
