@@ -10,6 +10,8 @@ from zipfile import ZipFile
 
 import fitz
 from flask import Flask
+from docx import Document
+from docx.table import _Cell
 from PIL import Image
 
 from web import rpt_2027_all_http as http
@@ -76,9 +78,23 @@ class ApprovedCoverTest(unittest.TestCase):
                         self.assertEqual(bool(fresh[0].get_image_info()),uid==12)
                         self.assertEqual(len(fresh),len(orig))
                         removed=0
+                        pdf_weeks=0
                         for i,p in enumerate(orig):
                             if not i:continue
                             q=fresh[i]
+                            y=sorted(sp["bbox"][1] for block in q.get_text("dict")["blocks"]
+                                     for line in block.get("lines",()) for sp in line["spans"]
+                                     if re.fullmatch(r"Week [0-9]{2}",sp["text"].strip())
+                                     and 34<sp["bbox"][0]<118)
+                            if y:
+                                borders=sorted({round(item[1].y,1) for draw in q.get_drawings() for item in draw["items"]
+                                                if item[0]=="l" and abs(item[1].y-item[2].y)<.1
+                                                and min(item[1].x,item[2].x)<45 and max(item[1].x,item[2].x)>120})
+                                first=max(v for v in borders if v<y[0])
+                                borders=[v for v in borders if v>=first]
+                                self.assertEqual(len(borders),len(y)+1)
+                                self.assertTrue(all(a<label<b for a,b,label in zip(borders,borders[1:],y)))
+                                pdf_weeks+=len(y)
                             if approved._is_paired_source(key,pins[-1]) and "Lesson / Unit" in p.get_text():
                                 def titles(page):
                                     return [approved._paired_text(" ".join(
@@ -103,12 +119,28 @@ class ApprovedCoverTest(unittest.TestCase):
                             def links(d):
                                 return [{k:v for k,v in l.items() if k not in ("id","xref")} for l in d.get_links()]
                             self.assertEqual(links(p),links(q))
+                        self.assertEqual(pdf_weeks,35)
                         if key in approved._SEQUENCE_COUNTS:
                             self.assertEqual(removed,approved._SEQUENCE_COUNTS[key])
                         elif approved._is_paired_source(key,pins[-1]):
                             self.assertEqual(removed,approved._PAIRED_COUNTS[key])
                         if uid==12: total+=len(orig)-1
         self.assertGreater(total,115)
+
+    @staticmethod
+    def _week_cells(document):
+        labels,kind=[],[]
+        for table in document.tables:
+            if " ".join(table.rows[0].cells[0].text.split())!="Week / Date (A / B)":
+                continue
+            for row in table.rows[1:]:
+                tc=row._tr.tc_lst[0]
+                vmerge=tc.xpath("./w:tcPr/w:vMerge")
+                kind.append(vmerge[0].val if vmerge else None)
+                value=_Cell(tc,table).text
+                if value.strip():
+                    labels.append(value)
+        return labels,kind
 
     def test_word_only_replaces_first_cover_media_and_eligible_labels(self):
         for key in approved.PINS:
@@ -124,6 +156,13 @@ class ApprovedCoverTest(unittest.TestCase):
                 after=self.c.get(url)
                 self.assertEqual(after.status_code,200,after.get_json() if after.is_json else "")
                 self.assertEqual(after.headers["X-RPT-Source-SHA256"],sha256(after.data).hexdigest())
+                old_dates,_ = self._week_cells(Document(BytesIO(before.data)))
+                new_dates,physical = self._week_cells(Document(BytesIO(after.data)))
+                self.assertEqual(old_dates,new_dates)
+                self.assertEqual(len(new_dates),35)
+                self.assertEqual(physical.count("restart"),35)
+                self.assertEqual(physical.count("continue"),66 if code=="mathematics_dlp" else 35)
+                self.assertNotIn(None,physical)
                 with ZipFile(BytesIO(before.data)) as a,ZipFile(BytesIO(after.data)) as b:
                     self.assertEqual(a.namelist(),b.namelist())
                     changed=[n for n in a.namelist() if n!="docProps/core.xml" and a.read(n)!=b.read(n)]
