@@ -283,7 +283,7 @@ def get_options(kind, year, subject=None, component=None, unit=None):
                     subjects.append({"value": MALAY_SUBJECT, "label": MALAY_LABEL})
             except NativeRPHUnavailable:
                 pass
-        if year == 3 and local_catalog(year, ENGLISH_SUBJECT):
+        if year in (3, 4) and local_catalog(year, ENGLISH_SUBJECT):
             subjects.append({"value": ENGLISH_SUBJECT, "label": ENGLISH_LABEL})
         if math_catalog(year):
             subjects.append({"value": MATH_SUBJECT, "label": MATH_LABEL})
@@ -292,7 +292,8 @@ def get_options(kind, year, subject=None, component=None, unit=None):
                 subjects.append({"value": code, "label": label})
         return sorted(subjects, key=lambda item: item["label"].casefold())
     if (subject in LOCAL_SUBJECT_LABELS or subject == MORAL_SUBJECT
-            or (subject in (MALAY_SUBJECT, ENGLISH_SUBJECT) and year == 3)):
+            or (subject == MALAY_SUBJECT and year == 3)
+            or (subject == ENGLISH_SUBJECT and year in (3, 4))):
         if component not in (None, "") or kind not in ("units", "pdp"):
             raise ValueError("Invalid PPKI local selection")
         units = local_catalog(year, subject)
