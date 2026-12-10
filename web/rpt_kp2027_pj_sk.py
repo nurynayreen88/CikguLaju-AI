@@ -27,7 +27,7 @@ def _approved_rows(*,with_payload=False):
     base,key=_settings(config)
     fields="format,sha256,payload_b64" if with_payload else "format,sha256"
     q=urlencode({"select":fields,"edition":"eq."+EDITION,"release_state":"eq.approved","limit":"2"})
-    req=Request(base+"/rest/v1/kp2027_pj_sk_rpt_release?"+q,headers=_headers(key),method="GET")
+    req=Request(base+"/rest/v1/kp2027_pj_30_private_rpt?"+q,headers=_headers(key),method="GET")
     limit=850_000 if with_payload else 2048
     with build_opener(NoRedirects()).open(req,timeout=8) as reply:
         if reply.status!=200:raise ValueError("RPT content unavailable")
