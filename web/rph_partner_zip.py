@@ -35,7 +35,12 @@ KP_MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-matematik-sk
 BM_THEME_KEY = ("kp2027", "1", "BM_SK_KP2027")
 BM_THEME_PIN = "a6b8b011aaa840e8718cd95cec9ed9402742c80d27be3d1038d79f8f7e0fd505"
 BM_THEME_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-bm-sk-tahun-1-tema-v1.zip"
+EN_DK_KEY = ("kp2027", "1", "ENGLISH_SK_KP2027")
+EN_DK_PIN = "04b3f2155a526c9cc22dc6eb4b3c0fef1a02ffb07a7751865876788a9cf35dc6"
+EN_DK_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-english-sk-tahun-1-dk-v1.zip"
 PACKS = {
+    EN_DK_KEY: (EN_DK_PATH, "CikguLaju_RPH_Bahasa_Inggeris_SK_Tahun_1_KP2027_DK_Word.zip",
+                151, 5815420, "2500ddbbc50ffdc0bf8ea9786ae49d1374eedbe409800f49a4267e54088ed5a6"),
     BM_THEME_KEY: (BM_THEME_PATH, "CikguLaju_RPH_Bahasa_Melayu_SK_Tahun_1_KP2027_Bank_Tema_Word.zip",
                    178, 6859017, "483b6822dc154d7b8fc7002e63cdcc7a8436a5b8229547c2ca89ae1d4be64a39"),
     KP_MATH_KEY: (KP_MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_1_KP2027_Word.zip",
@@ -139,6 +144,20 @@ def _bm_theme_ready(config):
                              separators=(",", ":")).encode()).hexdigest() == BM_THEME_PIN
 
 
+def _en_dk_ready(config):
+    from web import kp2027_english_y1_rph_web as english
+    if os.getenv(english.FLAG) != "1":
+        return False
+    expected = list(range(1, 152))
+    if [n for n in sorted(english.APPROVED) if english.released(n)] != expected:
+        return False
+    inventory = english.inventory()
+    if sorted(inventory) != expected:
+        return False
+    return sha256(json.dumps(sorted(inventory.items()), ensure_ascii=False,
+                             sort_keys=True, separators=(",", ":")).encode()).hexdigest() == EN_DK_PIN
+
+
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
@@ -198,7 +217,7 @@ def make_blueprint():
             if year is not None:
                 ready = _math_more_ready(config, year)
             else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready}[selection]
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready}[selection]
                 ready = check(config)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
