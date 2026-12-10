@@ -1039,7 +1039,7 @@ def create_blueprint():
             from web import kssr_rbt_t4_reviewed as rbt4
             if rbt4.ready(year):
                 try:
-                    rbt4.selection(unit, token)
+                    rbt4.selection(unit, token, year)
                 except rbt4.NativeRPHUnavailable:
                     return None, (jsonify({"error": "Pilihan RBT tidak sah"}), 400)
                 return {"source": rbt4.SOURCE, "year": year, "subject": subject,
