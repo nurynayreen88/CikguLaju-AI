@@ -44,6 +44,7 @@ from web import rpt_kssr_bm_private_storage as private_bm_word
 from web import rpt_native_word_batch as native_word
 from web import rpt_compact_pdf as compact_pdf
 from web import rpt_kssr_math_2027_release as math_weekly
+from web import rpt_math_dpk_layout_20261210 as dpk_weekly
 from web import rpt_kssr_unified_private_candidate as unified_private
 from web import rpt_word_master_release_gate as word_master_gate
 from web.english_rpt_2027_http import _account, _has_paid_access, integrated_pdf_path
@@ -514,7 +515,11 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
     dpk_entries = [
         {"year": year, "pdf_ready": True, "status": "TERSEDIA",
          "download_enabled": bool(allowed), "is_draft": False,
-         "note": "Kumpulan A dan B. 117 Lesson dalam 96 jam."}
+         "note": "Kumpulan A dan B. 117 sesi dalam 96 jam.",
+         "docx_ready": bool(allowed and personalization_allowed and dpk_weekly.enabled(year)),
+         "word_paid_only": True,
+         "docx_url": (f"/api/rpt/2027/all/{MATH_DPK_CODE}/{year}.docx"
+                      if allowed and personalization_allowed and dpk_weekly.enabled(year) else None)}
         for year in matematik_sk.DPK_DIGESTS
         if matematik_sk.document_path(year, root=Path(root) / "matematik", dpk=True)
     ]
@@ -1024,6 +1029,13 @@ def create_all_rpt_blueprint(*,root=ROOT):
         account,error=_account()
         if error is not None:
             return error
+        if subject == MATH_DPK_CODE and dpk_weekly.enabled(year):
+            if not _has_paid_access(account):
+                return jsonify({"error":"RPT Word hanya untuk Rakan Pembangun dan pengguna berbayar aktif."}),403
+            response = dpk_weekly.download_if_approved(year, "docx", account, True, root)
+            if response is None:
+                return jsonify({"error":"RPT Word belum dapat disediakan. Sila cuba semula."}),503
+            return response
         editable = _editable_pk_bank(subject, year)
         if editable:
             return download_ppki_fixed_rpt(editable, year, "docx", account)
@@ -1178,6 +1190,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 from web.rpt_dpk_cover_20261208 import approved_pdf
 
                 paid=_has_paid_access(account)
+                weekly = dpk_weekly.download_if_approved(year, "pdf", account, paid, root)
+                if weekly is not None:
+                    return weekly
                 revised=approved_pdf(content,year,account,paid)
                 if revised is not None:
                     output,(school,teacher,logo)=revised
