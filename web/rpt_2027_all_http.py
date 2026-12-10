@@ -1029,7 +1029,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
             return download_ppki_fixed_rpt(editable, year, "docx", account)
         if subject in PPKI_FIXED_RPT:
             return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "docx", account)
-        if subject == "matematik" and year in math_weekly.PINS:
+        if math_weekly.supports(subject, year):
             weekly = math_weekly.download_if_approved(subject, year, "docx", account, _has_paid_access(account), root)
             if weekly is not None:
                 return weekly
@@ -1153,7 +1153,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Source-SHA256"] = hashlib.sha256(document.getvalue()).hexdigest()
             response.headers["X-RPT-Personalization-Allowed"] = "0"
             return response
-        if subject == "matematik" and year in math_weekly.PINS:
+        if math_weekly.supports(subject, year):
             weekly = math_weekly.download_if_approved(subject, year, "pdf", account, _has_paid_access(account), root)
             if weekly is not None:
                 return weekly
