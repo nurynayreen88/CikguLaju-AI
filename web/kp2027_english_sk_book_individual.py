@@ -17,6 +17,11 @@ from web.kp2027_english_y1_v2_private import HOST, DIGEST, NoRedirect
 
 FLAG = "CIKGULAJU_KP2027_BRIGHT_MINDS_A3_PIN"
 TABLE = "kp2027_en_sk_activity3_revisions"
+# One pinned, reviewed revision. The private approval row remains the live switch
+# and can be reverted without a service redeploy. Preview and local stay off.
+PRODUCTION_PIN = "dfe723400ffd91e5371afcbf2a1192deaeec9acfe2ece98382e452b0eddda6ed"
+PRODUCTION_SERVICE_ID = "srv-dbm5go8u01pc738f40cg"
+PRODUCTION_BRANCH = "production/cikgulaju-web-20261105"
 LESSONS = tuple(n for n in range(1, 151) if n not in (16, 17, 18, 19))
 LIMIT = 420_000
 _HEX = re.compile(r"[0-9a-f]{64}")
@@ -72,10 +77,20 @@ def _approved(base, key, pin, minute):
         return {}
 
 
+def rollout_pin():
+    override = os.environ.get(FLAG)
+    if override is not None:
+        return override
+    if (os.environ.get("RENDER_SERVICE_ID") == PRODUCTION_SERVICE_ID
+            and os.environ.get("RENDER_GIT_BRANCH") == PRODUCTION_BRANCH):
+        return PRODUCTION_PIN
+    return ""
+
+
 def approved_revision(config, number):
     if type(number) is not int or number not in LESSONS:
         return None
-    pin = os.getenv(FLAG, "")
+    pin = rollout_pin()
     if not _HEX.fullmatch(pin):
         return None
     url, key = config.get("supabase_url"), config.get("supabase_key")
