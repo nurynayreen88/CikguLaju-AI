@@ -1,1 +1,583 @@
-undefined
+{
+  "edition": "rbt-sk-t5-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 283925,
+      "sha256": "ade6e82627c210cc1dd2e6ad4bbf4c8e21e0cbeb05efc0ceebb2581e68642426"
+    },
+    "02": {
+      "bytes": 284394,
+      "sha256": "2e1b6b7ef87f0c37af46fb08c5d6a0b8842e984d9eb8b0e8d16f9c3f5eb03682"
+    },
+    "03": {
+      "bytes": 285075,
+      "sha256": "b0e6836be8cc8259268ff71a405ff231585fff9a566560574ef12a105e4f7b78"
+    },
+    "04": {
+      "bytes": 285872,
+      "sha256": "5ac3aee59b7f2b94fa8f297f59cc14b858deab741d3e0105d5cb0f0a8624757e"
+    },
+    "05": {
+      "bytes": 286203,
+      "sha256": "8ebff11c584826eb0ba77742fb7afefcf591af9f7f728c8a298977341a674bfe"
+    },
+    "06": {
+      "bytes": 286210,
+      "sha256": "6e1bd94423a035992098386eca2954fe07eef10805b375cb2aeb6ff9bed57b4b"
+    },
+    "07": {
+      "bytes": 283619,
+      "sha256": "320f8a034f53576b237e69e900f2203731540b72f2e2c38b55c137d477b337c2"
+    },
+    "08": {
+      "bytes": 284669,
+      "sha256": "ee7facd8519c7f2a50ea988e25c6b3112047282315780ac6197647c226a950ba"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: Teknologi Rumah Tangga",
+      "title": "Mata jahitan dan fungsi alatan",
+      "assets": {
+        "docx": {
+          "bytes": 38104,
+          "sha256": "88bf42671c5a7c683cb466c27a71f7f9bb3344264cdfab079425ae72dc8dd4a9"
+        },
+        "pdf": {
+          "bytes": 57047,
+          "sha256": "e2c988fcc99963996e6ae6b81149254402048b950389139501c1a9d6a8263597"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: Teknologi Rumah Tangga",
+      "title": "Lakaran artikel jahitan",
+      "assets": {
+        "docx": {
+          "bytes": 38059,
+          "sha256": "ce0d035c1eda1fbf2ed558788b4af4625ec683c3e17c1cdabddfb18ea3941268"
+        },
+        "pdf": {
+          "bytes": 56651,
+          "sha256": "f4a2b3d9daac7933dedad666f22bb9b46ab3835c0304191fcb5309cc607e118a"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u01",
+      "unit_label": "Unit 1: Teknologi Rumah Tangga",
+      "title": "Menilai dan menambah baik lakaran jahitan",
+      "assets": {
+        "docx": {
+          "bytes": 38096,
+          "sha256": "4647d3f22b04ce6adaa00ebb5818e84b51a467328b806f42c07630c8cfe170b1"
+        },
+        "pdf": {
+          "bytes": 56604,
+          "sha256": "21aa404985b5e4503b6e35e4722caf1e05a2e85e9972baca10099ed929663724"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u01",
+      "unit_label": "Unit 1: Teknologi Rumah Tangga",
+      "title": "Anggaran kos artikel jahitan",
+      "assets": {
+        "docx": {
+          "bytes": 38063,
+          "sha256": "7f521bf68351de6eff7f6d8d3ab14d05c2db1011c57326af23a6ca4dd9f3bcdb"
+        },
+        "pdf": {
+          "bytes": 56730,
+          "sha256": "6f3f00c514551bae80ca05c6225bbb241cbf58162391cf3ca97fbb9caa660ecb"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u01",
+      "unit_label": "Unit 1: Teknologi Rumah Tangga",
+      "title": "Menghasilkan artikel jahitan",
+      "assets": {
+        "docx": {
+          "bytes": 38144,
+          "sha256": "e9eb2bd601600f700363ecc76598d5aa1d833fb41bf9db773c129bfba2cb7de7"
+        },
+        "pdf": {
+          "bytes": 57039,
+          "sha256": "efea5c7c117fbba8f72ac8086a32979bd3111c4f185dd58c8b2f911144bc9a9e"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u01",
+      "unit_label": "Unit 1: Teknologi Rumah Tangga",
+      "title": "Pembentangan artikel jahitan",
+      "assets": {
+        "docx": {
+          "bytes": 38107,
+          "sha256": "1bba913b857b4fdfa081ce6b551cfe8695ee2e60a3b3ac73bc9b5aaa90b4a6fb"
+        },
+        "pdf": {
+          "bytes": 56950,
+          "sha256": "f1d973aa0e670816ec1dc63ac1c5723358b001981f47e3075eaaebd6e4b2b8fb"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u02",
+      "unit_label": "Unit 2: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Sumber dan kepentingan tenaga boleh baharu",
+      "assets": {
+        "docx": {
+          "bytes": 38155,
+          "sha256": "6d47c90427444f5d2c617adb1ba3d3e4a1ce950b19b92ac6fd5a26f97e55454e"
+        },
+        "pdf": {
+          "bytes": 57100,
+          "sha256": "391577dc9fce9e22c27b503841974a82312d3d18aa17bf59ddee36f9e18b60f2"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u02",
+      "unit_label": "Unit 2: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Melakar produk tenaga boleh baharu",
+      "assets": {
+        "docx": {
+          "bytes": 38120,
+          "sha256": "501a4a3ab523a1b73beb7682a0a7e0ddcf1204a366b55c96ab3822f7ad94fe75"
+        },
+        "pdf": {
+          "bytes": 56500,
+          "sha256": "afb47af1414f2c6765fa02d2ba0a763c6e44b57447a6bbd51cb633d187cee637"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u02",
+      "unit_label": "Unit 2: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Menilai lakaran kincir angin",
+      "assets": {
+        "docx": {
+          "bytes": 38129,
+          "sha256": "49baf8d69f39f5f483979f615d8bc4820bfcbbb1cc0a1fa48ebbbf0077096215"
+        },
+        "pdf": {
+          "bytes": 56903,
+          "sha256": "2d858f02b384ad1c723e2530849d41b9424b4a60b6a97ab704ee7b0671773598"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u02",
+      "unit_label": "Unit 2: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Peralatan, bahan dan kos kincir angin",
+      "assets": {
+        "docx": {
+          "bytes": 38225,
+          "sha256": "568d3cb7178a95c2750b6427e4674e1b104a9716b035860fb75328cffac7a92d"
+        },
+        "pdf": {
+          "bytes": 57074,
+          "sha256": "5c2e41f97890d0f6a63832f95b72fee2534669c78de77709b01fd63732703833"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u02",
+      "unit_label": "Unit 2: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Membina kincir angin",
+      "assets": {
+        "docx": {
+          "bytes": 38143,
+          "sha256": "6d6a747a08198992d56dd62885d0ff1b9950b10c46a667b43de1757244985113"
+        },
+        "pdf": {
+          "bytes": 56806,
+          "sha256": "ad7e09dd118081e84db98c716027e1f5909a3a77152f9dbfa864e9bcc649ecd1"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "u02",
+      "unit_label": "Unit 2: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Pembentangan produk tenaga angin",
+      "assets": {
+        "docx": {
+          "bytes": 38151,
+          "sha256": "8c274313516c8011a96629ccf4197f5caab4d90a2449b962c72ddde6f079d312"
+        },
+        "pdf": {
+          "bytes": 57401,
+          "sha256": "b701c3eaccedcf60272c16d1bdeb662b101da4567bb9c6f860ab5ca2eed72a2a"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Struktur kawalan pilihan dan ulangan",
+      "assets": {
+        "docx": {
+          "bytes": 38132,
+          "sha256": "947acc87f1535c8739647cffc342f25e3ab341dc55dabb70cd28a6c3e8cbb1c5"
+        },
+        "pdf": {
+          "bytes": 57684,
+          "sha256": "897b6f98ad367f63daa2d1e72e7099c6e409dceb166738a19dff594f906ac22d"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Jujukan, pilihan dan ulangan dalam algoritma",
+      "assets": {
+        "docx": {
+          "bytes": 38183,
+          "sha256": "cb7b3dbe99482c98cb39822bd41123f9228dfa126fd6a6ec2da15b7996be286b"
+        },
+        "pdf": {
+          "bytes": 57510,
+          "sha256": "8768ca774da21d1b73f2c73b7e7d43cb814255c3e7b2df78ed1f723e7fc4aa14"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Mengesan ralat dalam algoritma",
+      "assets": {
+        "docx": {
+          "bytes": 38147,
+          "sha256": "1e3b4bc6aa43cae5649b6478778658532730f4e950a53d6035495d51148bf5e3"
+        },
+        "pdf": {
+          "bytes": 56986,
+          "sha256": "32f1bd2f83171a96cf452b4546328735c25ca8c564d31c137a7e5f410a5e9835"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Pembentangan algoritma yang dibaiki",
+      "assets": {
+        "docx": {
+          "bytes": 38115,
+          "sha256": "bcc900746f31112e0b9ca83c99dcb0f62df0a9888d2c637aa070fdf07cff09d8"
+        },
+        "pdf": {
+          "bytes": 57427,
+          "sha256": "c6916cd2bf9d643a2de4162f643295145dda188d15b51482bc711e8bb058ce7c"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Fitur antara muka perisian",
+      "assets": {
+        "docx": {
+          "bytes": 38112,
+          "sha256": "10ba86984fac3b4109bdd1cb4dd07134837ce448e60ac6bda57983d6d3d41903"
+        },
+        "pdf": {
+          "bytes": 57471,
+          "sha256": "76aa8ce0aae6cffad8666f0c3a9ff31900b6542ccfae403f4ee65a1931a41b64"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Perkakasan input dan output",
+      "assets": {
+        "docx": {
+          "bytes": 38177,
+          "sha256": "fab2e104a3a81a4017d3e62dcd554a8fb8192f0c51466f57ca3d41b284ad5381"
+        },
+        "pdf": {
+          "bytes": 57634,
+          "sha256": "ca06c0217cf77c4be0a56ef6e02a61c435af300f2c0b92ea58081ef6e45f58f5"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Carta alir cahaya, bunyi dan pergerakan",
+      "assets": {
+        "docx": {
+          "bytes": 38155,
+          "sha256": "19b505422fdc12ae779e576cffc26015f44d1b593fd5f3f4483fef07ebf50d1a"
+        },
+        "pdf": {
+          "bytes": 57672,
+          "sha256": "9a9c43cebf9320899a9aba7e86398dc3214e41dcc52120351aeb9cad82866f51"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Membina atur cara berpandukan carta alir",
+      "assets": {
+        "docx": {
+          "bytes": 38126,
+          "sha256": "ab8e29ab54879d95c783225bf94576b47b1cf4e81d563abcd99e88254f1f347a"
+        },
+        "pdf": {
+          "bytes": 57024,
+          "sha256": "194ab1ca75831e9d4059b7d89cdbe64487f6b34362ca3b77b9e376c79726b6ee"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Sambungan perkakasan tiga output",
+      "assets": {
+        "docx": {
+          "bytes": 38179,
+          "sha256": "f04060830ae266b42a9bc36e05731d7a93f9eb36569708cb00721ccd6a215928"
+        },
+        "pdf": {
+          "bytes": 57621,
+          "sha256": "14e2c7e05d2d4e3e4a1b259bb1541b60025ff397c90cb01bbb01210f62d449b6"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Memindahkan dan menguji atur cara",
+      "assets": {
+        "docx": {
+          "bytes": 38157,
+          "sha256": "1deb246eb2c3f24e08d93a263fd3a2fe3a7167c7855ed32e0b2dcf364e0e4500"
+        },
+        "pdf": {
+          "bytes": 57483,
+          "sha256": "a4d5e8fc7888ac7fae505a5a278a06d7a6296e5865df4a96f5900fca8fdb30b3"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Ujian semula dan semakan punca ralat",
+      "assets": {
+        "docx": {
+          "bytes": 38204,
+          "sha256": "5c32ad7a9b55798887c7020d8610fecf85cca188421f077d0a0a65ab11843b86"
+        },
+        "pdf": {
+          "bytes": 57524,
+          "sha256": "a7a2982e1150eacf8c6687f4f8833ed559a70debd677861bf52a324a562c48c9"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u03",
+      "unit_label": "Unit 3: Reka Bentuk Pengaturcaraan",
+      "title": "Pembentangan atur cara dan perkakasan",
+      "assets": {
+        "docx": {
+          "bytes": 38112,
+          "sha256": "19442759c545ba56764f7b8bd4264fa158e4b684d7b314a757cf4fefcc341733"
+        },
+        "pdf": {
+          "bytes": 57204,
+          "sha256": "eaeee2111d819af2f8d63f4934fa55faed63c5fc1049404f71711b8050089501"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Maksud pertanian bandar",
+      "assets": {
+        "docx": {
+          "bytes": 38052,
+          "sha256": "368ef6b186e0c97f45658df39a8e408d4a0dbdac132e0638ba2e768ecc918cdf"
+        },
+        "pdf": {
+          "bytes": 56444,
+          "sha256": "35982d234f0c70b859414747d9e24417583a8f73f63a00b5a44e5bb0a8b7491c"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Sistem penanaman secara takungan",
+      "assets": {
+        "docx": {
+          "bytes": 38076,
+          "sha256": "3c6e187c15c95702a05b74f80eb04cd5a2226f85faafcb8f4fc0e54579feca43"
+        },
+        "pdf": {
+          "bytes": 56897,
+          "sha256": "13c358e3666ddb315f5815bfd92888f57cae43d2c72d9fc3eb98e5fa107b11d2"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Melakar sistem penanaman takungan",
+      "assets": {
+        "docx": {
+          "bytes": 38102,
+          "sha256": "7938eddf43e9c851021554ccbf7b6fcd394822efccf45ddce4849e470c80155a"
+        },
+        "pdf": {
+          "bytes": 56788,
+          "sha256": "1f517c9031061446db91badb5ee3dbe3f6ceae7e95bea2a28aa222e8aa0bd1dc"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Menilai dan menambah baik lakaran sistem",
+      "assets": {
+        "docx": {
+          "bytes": 38106,
+          "sha256": "b53cbc1d2dcbefd3df8a3ac7dccd7a746cfeda1885c63c3852d6b147005d76e9"
+        },
+        "pdf": {
+          "bytes": 56475,
+          "sha256": "c8d0d913d106e3ba45788c88aead02fc0dc086ed7f6beff183539e6dec6d4e78"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Memilih alatan, perkakasan dan medium",
+      "assets": {
+        "docx": {
+          "bytes": 38115,
+          "sha256": "045c29ee07b78178683d8287be27cd4dd876fe3b6494f64b2a00cd8c2cfb369d"
+        },
+        "pdf": {
+          "bytes": 56747,
+          "sha256": "70bc96d97fec3752c08fb8c04ad0115b5211812d1651676c11410d9ae4b7d2a7"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Membina takungan dan memasang sumbu",
+      "assets": {
+        "docx": {
+          "bytes": 38163,
+          "sha256": "0302e1dd78d1a677a27ed2f178dfd72d4772451ab6f75f87a2de7b315cda4b0e"
+        },
+        "pdf": {
+          "bytes": 56598,
+          "sha256": "95617147cd72d298331b5154fcf82074e1083e2510b52274d7dac9d2dcb06aa7"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Menanam dan menguji aliran air",
+      "assets": {
+        "docx": {
+          "bytes": 38156,
+          "sha256": "7e27c429093b9a10eb1c6e2eade57256203b5793e6bc998e457f2448649ecaaf"
+        },
+        "pdf": {
+          "bytes": 56875,
+          "sha256": "dc53d42b9fa632799b4e18e1915096860d77fa6eaf8b49a8453327317989289e"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u04",
+      "unit_label": "Unit 4: Teknologi Pertanian",
+      "title": "Menyelenggara dan menilai takungan",
+      "assets": {
+        "docx": {
+          "bytes": 38220,
+          "sha256": "02669023b10b53c984ff9d1de13f57fcc4f34f00ad20953c96642c37395a5b4e"
+        },
+        "pdf": {
+          "bytes": 57400,
+          "sha256": "262f1086b59b44319b1b92071d3ceace60ccfdc6908437cd32cfc54c74555b4b"
+        }
+      },
+      "batch": "08"
+    }
+  ]
+}
