@@ -93,6 +93,11 @@ def preview():
         page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
             '<meta name="cikgulaju-iban-sk-enabled" content="0">',
             '<meta name="cikgulaju-iban-sk-enabled" content="1">', 1)
+    from web import kp2027_bc_sjkc_http
+    if kp2027_bc_sjkc_http.enabled():
+        page = (page if page is not None else PREVIEW.read_text(encoding="utf-8")).replace(
+            '<meta name="cikgulaju-bc-sjkc-enabled" content="0">',
+            '<meta name="cikgulaju-bc-sjkc-enabled" content="1">', 1)
     if page is not None:
         response = app.response_class(page,mimetype="text/html")
     else:
@@ -961,4 +966,3 @@ def preview_security_headers(response):
 
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5055, debug=False)
-
