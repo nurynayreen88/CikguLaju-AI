@@ -6,6 +6,7 @@
  const fields=["curriculum","year","subject"].map(k=>document.getElementById(k));
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kp2027/1/BM_SK_KP2027",[178,"kp2027-bm-sk-tahun-1-tema-v1.zip"," (Bank Tema)"]],
   ["kp2027/1/MATH_KP2027",[125,"kp2027-matematik-sk-tahun-1-v1.zip"]],
   ["kssr/3/MATH",[111,"kssr-matematik-sk-tahun-3-v1.zip"]],
   ["kssr/4/MATH",[117,"kssr-matematik-sk-tahun-4-v1.zip"]],
@@ -27,7 +28,7 @@
    if(!r.ok||now!==stroke)return;
    const d=await r.json();
    if(now!==stroke||d.available!==true||d.word_count!==pack[0])return;
-   selected=s;status.textContent=d.word_count+" RPH Word. Isi maklumat kelas selepas muat turun.";
+   selected=s;status.textContent=d.word_count+" RPH Word"+(pack[2]||"")+". Isi maklumat kelas selepas muat turun.";
    block.hidden=false;button.disabled=busy;
   }).catch(()=>{});
  }
