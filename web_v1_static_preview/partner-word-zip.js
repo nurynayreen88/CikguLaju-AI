@@ -5,6 +5,10 @@
  const button=block.querySelector("button"), status=block.querySelector("[role=status]");
  const fields=["curriculum","year","subject"].map(k=>document.getElementById(k));
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
+ const packs=new Map([
+  ["kp2027/1/PJ_KP2027",[96,"kp2027-pj-sk-tahun-1-v1.zip"]],
+  ["kp2027/1/ALAM_KP2027",[93,"kp2027-alam-sk-tahun-1-v1.zip"]]
+ ]);
  let selected=null, stroke=0, last="", busy=false;
  const pick=()=>Object.fromEntries(fields.map(x=>[x.id,x.value]));
  const key=s=>[s.curriculum,s.year,s.subject].join("/");
@@ -12,11 +16,11 @@
   const s=pick(), k=key(s);
   if(!force&&k===last)return;
   last=k;const now=++stroke;selected=null;block.hidden=true;
-  if(k!=="kp2027/1/PJ_KP2027")return;
+  const pack=packs.get(k);if(!pack)return;
   fetch(api+"?"+new URLSearchParams(s),opts).then(async r=>{
    if(!r.ok||now!==stroke)return;
    const d=await r.json();
-   if(now!==stroke||d.available!==true||d.word_count!==96)return;
+   if(now!==stroke||d.available!==true||d.word_count!==pack[0])return;
    selected=s;status.textContent=d.word_count+" RPH Word. Isi maklumat kelas selepas muat turun.";
    block.hidden=false;button.disabled=busy;
   }).catch(()=>{});
@@ -33,9 +37,9 @@
    const d=await r.json();
    if(current!==stroke)return;
    if(!r.ok)throw Error(d.error||"ZIP belum tersedia.");
-   const u=new URL(d.url);
+   const u=new URL(d.url), pack=packs.get(key(selected));
    if(u.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
-      u.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/kp2027-pj-sk-tahun-1-v1.zip"||
+      !pack||d.word_count!==pack[0]||u.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+pack[1]||
       !u.searchParams.get("token")||!u.searchParams.get("download"))throw Error("Pautan muat turun tidak sah.");
    const a=document.createElement("a");a.href=u.href;a.rel="noreferrer";a.referrerPolicy="no-referrer";
    document.body.appendChild(a);a.click();a.remove();
