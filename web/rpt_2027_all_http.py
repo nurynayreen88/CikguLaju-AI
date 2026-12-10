@@ -741,7 +741,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if fmt == "docx" and not _has_paid_access(account):
                 return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
             try:
-                content = tamil_sk.rpt_document(config, fmt)
+                from web.rpt_kp2027_language_transisi import candidate
+                content = candidate(config, tamil_sk.CODE, fmt) or tamil_sk.rpt_document(config, fmt)
             except (OSError, ValueError, TypeError):
                 return jsonify({"error": "RPT Bahasa Tamil SK belum dapat disediakan."}), 503
             response = send_file(BytesIO(content), mimetype=tamil_sk.FORMATS[fmt], as_attachment=True,
@@ -759,7 +760,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if fmt == "docx" and not _has_paid_access(account):
                 return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
             try:
-                content = iban_sk.rpt_document(config, fmt)
+                from web.rpt_kp2027_language_transisi import candidate
+                content = candidate(config, iban_sk.CODE, fmt) or iban_sk.rpt_document(config, fmt)
             except (OSError, ValueError, TypeError):
                 return jsonify({"error": "RPT Bahasa Iban SK belum dapat disediakan."}), 503
             response = send_file(BytesIO(content), mimetype=iban_sk.FORMATS[fmt], as_attachment=True,
