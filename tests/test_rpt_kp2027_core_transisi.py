@@ -77,3 +77,21 @@ def test_revised_uses_separate_private_registry(subject):
             status = 200
         return Empty(b"[]")
     assert mod.document(CONFIG, subject, "pdf", EMPTY, opener=fetch) is None
+
+@pytest.mark.parametrize("subject", tuple(mod.SJKC_PINS))
+def test_sjkc_transition_requires_exact_original(subject):
+    def never(*args, **kwargs):
+        pytest.fail("The private transition registry must not load for a changed prior RPT")
+    assert mod.sjkc_document(CONFIG, subject, "pdf", "other", opener=never) is None
+
+
+@pytest.mark.parametrize("subject", tuple(mod.SJKC_PINS))
+def test_sjkc_uses_only_the_approved_sjkc_registry(subject):
+    def fetch(req, timeout):
+        url = urlsplit(req.full_url)
+        assert url.path == "/rest/v1/" + mod.SJKC_TABLE
+        assert parse_qs(url.query)["subject"] == ["eq."+subject]
+        class Empty(io.BytesIO):
+            status = 200
+        return Empty(b"[]")
+    assert mod.sjkc_document(CONFIG, subject, "pdf", mod.SJKC_ORIGINAL_WORD[subject], opener=fetch) is None
