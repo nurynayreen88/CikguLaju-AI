@@ -44,6 +44,52 @@ PINS = {
 PAGES = {"bahasa_melayu": 56, "matematik": 42, "alam_dan_manusia": 37}
 TABLE = "kp2027_core_transisi_private_rpt"
 
+REVISED_PINS = {
+    "bahasa_inggeris_sk": {
+        "docx": [
+            "75dec31fd20bd7bc4796fd7fabfc89dfd7b623799becd2f1e7d8ca5a4ceab9f2",
+            78245
+        ],
+        "pdf": [
+            "825c847eea1de90dad37e951fbb9a0fb14592d19e2d8a2a79ed319dffbda722c",
+            455744
+        ]
+    },
+    "bahasa_arab": {
+        "docx": [
+            "c4aba84500fff2ec7076b0e5000d62df52518a22b3f3082c06a0754329890e03",
+            74326
+        ],
+        "pdf": [
+            "2618dec8cb32c6cd14c4450e233c900d9b00ff1326578547925ba9a82c60746d",
+            417962
+        ]
+    },
+    "pendidikan_islam": {
+        "docx": [
+            "b6e4392b901e18c458da754626baf5624b0a3810205b803998bf051df2bb82d8",
+            75979
+        ],
+        "pdf": [
+            "e83862862ccfd2946c129a2963f19434f0b9c2cb6c1533cf88c639f35b8bd76b",
+            405006
+        ]
+    },
+    "pendidikan_moral": {
+        "docx": [
+            "834e8bc8ea7e47a80d81f752fcdb7469cc008c822c6dd22fd50fd4f5cffc569e",
+            76540
+        ],
+        "pdf": [
+            "872249827130150fb306b50b7fe24e484c8e26286054b615eea4bfa7912a9f0c",
+            370890
+        ]
+    }
+}
+PINS.update(REVISED_PINS)
+PAGES.update({"bahasa_inggeris_sk":20,"bahasa_arab":20,"pendidikan_islam":15,"pendidikan_moral":15})
+REVISED_TABLE = "kp2027_four_transisi_private_rpt"
+
 
 def _candidate_pair(config, subject, opener=None):
     pins = PINS[subject]
@@ -52,7 +98,8 @@ def _candidate_pair(config, subject, opener=None):
                   select="format,sha256,payload_b64", limit="3")
     client = opener or build_opener(NoRedirects()).open
     limit = 2048 + sum(4 * ((n + 2) // 3) for _, n in pins.values())
-    request = Request(base + "/rest/v1/" + TABLE + "?" + urlencode(params), headers=_headers(key))
+    table = REVISED_TABLE if subject in REVISED_PINS else TABLE
+    request = Request(base + "/rest/v1/" + table + "?" + urlencode(params), headers=_headers(key))
     with client(request, timeout=8) as response:
         if response.status != 200:
             raise ValueError("Private RPT unavailable")
