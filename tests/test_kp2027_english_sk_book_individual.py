@@ -107,3 +107,31 @@ def test_update_two_steps_only_and_guard_against_wrong_source():
     assert after.tables[2].rows[1].cells[1].text.splitlines()[-2:] == steps
     assert after.tables[2].rows[1].cells[1].text.splitlines()[:-2] == before.tables[2].rows[1].cells[1].text.splitlines()[:-1]
     assert after.tables[3].rows[1].cells[1].text == "Teacher's manual reflection stays."
+
+
+def test_production_default_is_scoped_and_explicit_empty_disables(monkeypatch):
+    monkeypatch.delenv(a3.FLAG, raising=False)
+    monkeypatch.setenv("RENDER_SERVICE_ID", a3.PRODUCTION_SERVICE_ID)
+    monkeypatch.setenv("RENDER_GIT_BRANCH", "preview")
+    assert a3.rollout_pin() == ""
+    monkeypatch.setenv("RENDER_GIT_BRANCH", a3.PRODUCTION_BRANCH)
+    monkeypatch.setenv("RENDER_SERVICE_ID", "srv-preview")
+    assert a3.rollout_pin() == ""
+    monkeypatch.setenv("RENDER_SERVICE_ID", a3.PRODUCTION_SERVICE_ID)
+    assert a3.rollout_pin() == a3.PRODUCTION_PIN
+    monkeypatch.setenv(a3.FLAG, "")
+    assert a3.rollout_pin() == ""
+
+
+def test_pinned_production_still_needs_an_approved_row(monkeypatch):
+    monkeypatch.delenv(a3.FLAG, raising=False)
+    monkeypatch.setenv("RENDER_SERVICE_ID", a3.PRODUCTION_SERVICE_ID)
+    monkeypatch.setenv("RENDER_GIT_BRANCH", a3.PRODUCTION_BRANCH)
+    approved = MagicMock(return_value={})
+    monkeypatch.setattr(a3, "_approved", approved)
+    config = {"supabase_url": a3.HOST, "supabase_key": "x" * 40}
+    assert a3.approved_revision(config, 1) is None
+    assert approved.call_args.args[2] == a3.PRODUCTION_PIN
+    approved.reset_mock()
+    assert a3.approved_revision(config, 16) is None
+    approved.assert_not_called()
