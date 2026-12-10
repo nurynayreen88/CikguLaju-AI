@@ -779,7 +779,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
             if fmt == "docx" and not _has_paid_access(account):
                 return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
             try:
-                content = bc_sjkc.rpt_document(config, fmt)
+                from web.rpt_kp2027_core_transisi import sjkc_document
+                baseline = bc_sjkc.PINS["rpt-docx"]["sha256"]
+                content = sjkc_document(config, subject, fmt, baseline) or bc_sjkc.rpt_document(config, fmt)
             except (OSError, ValueError, TypeError):
                 return jsonify({"error": "RPT Bahasa Cina SJKC belum dapat disediakan."}), 503
             response = send_file(BytesIO(content), mimetype=bc_sjkc.FORMATS[fmt], as_attachment=True,
@@ -830,11 +832,17 @@ def create_all_rpt_blueprint(*,root=ROOT):
                     if type(uid) is not int or uid<1:
                         raise ValueError("Invalid account")
                     identity=school_identity(_config(),uid,allow_teacher_only=True)
-                word,pdf=edition.render_rpt(identity)
-                if edition is not bm_sjkc and os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
-                    from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
-                    word,pdf=replace_textbook_pair(word,pdf,subject,identity)
-                content=word if fmt=="docx" else pdf
+                content=None
+                if edition is bm_sjkc:
+                    from web.rpt_kp2027_core_transisi import sjkc_document
+                    baseline=hashlib.sha256(bm_sjkc._rebuild("rpt",1)).hexdigest()
+                    content=sjkc_document(_config(),subject,fmt,baseline,identity)
+                if content is None:
+                    word,pdf=edition.render_rpt(identity)
+                    if edition is not bm_sjkc and os.environ.get("CIKGULAJU_RPT_KP_TEXTBOOK_APPROVED_COVER")=="1":
+                        from web.rpt_kp_basic_approved_cover_20261208 import replace_textbook_pair
+                        word,pdf=replace_textbook_pair(word,pdf,subject,identity)
+                    content=word if fmt=="docx" else pdf
                 mime="application/pdf" if fmt=="pdf" else "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 response=send_file(BytesIO(content),mimetype=mime,as_attachment=True,
                     download_name=edition.FILENAME+"."+fmt,conditional=False)
