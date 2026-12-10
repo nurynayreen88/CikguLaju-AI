@@ -1036,6 +1036,14 @@ def create_blueprint():
         if subject == "RBT":
             if year not in (4,5,6) or component not in (None,""):
                 return None,(jsonify({"error":"RBT untuk Tahun 4–6 sahaja"}),400)
+            from web import kssr_rbt_t4_reviewed as rbt4
+            if rbt4.ready(year):
+                try:
+                    rbt4.selection(unit, token)
+                except rbt4.NativeRPHUnavailable:
+                    return None, (jsonify({"error": "Pilihan RBT tidak sah"}), 400)
+                return {"source": rbt4.SOURCE, "year": year, "subject": subject,
+                        "unit": unit, "lesson": token, "teacher": teacher, "status": "READY"}, None
             from web.native_telegram_rbt_2027_client import (
                 rbt_available,NativeRPHUnavailable,
             )
@@ -1203,7 +1211,7 @@ def create_blueprint():
                 "download_allowed": allowed, "access_status": access}
         # Preserve the existing JSON contract for English/BM/PI/other users.
         # Publish DRAF and format restrictions only for the new subjects.
-        if selected.get("source")=="telegram-native-rbt-2027":
+        if selected.get("source") in ("telegram-native-rbt-2027", "kssr-rbt-t4-reviewed-files"):
             result.update({"status":selected["status"],"formats":["word","pdf"]})
         if selected.get("source") == english_y5_web.SOURCE:
             result.update({"status": selected["status"], "formats": ["word", "pdf"]})
@@ -1315,6 +1323,9 @@ def create_blueprint():
             elif selected.get("source") == "telegram-verified-rpt-master":
                 from web.native_verified_rpt_rph_client import request_verified_rpt_rph
                 document = request_verified_rpt_rph(selected, fmt)
+            elif selected.get("source") == "kssr-rbt-t4-reviewed-files":
+                from web.kssr_rbt_t4_reviewed import document as rbt_document
+                document = rbt_document(selected, effective_fmt)
             elif selected.get("source") == "telegram-native-rbt-2027":
                 from web.native_telegram_rbt_2027_client import request_rbt_rph
                 document=request_rbt_rph(selected,fmt)
@@ -1410,7 +1421,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE}:
+        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files"}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1423,7 +1434,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE}:
+        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files"}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
