@@ -43,6 +43,7 @@ from web import rpt_2027_kssr_bm_word as bm_word
 from web import rpt_kssr_bm_private_storage as private_bm_word
 from web import rpt_native_word_batch as native_word
 from web import rpt_compact_pdf as compact_pdf
+from web import rpt_kssr_math_2027_release as math_weekly
 from web import rpt_kssr_unified_private_candidate as unified_private
 from web import rpt_word_master_release_gate as word_master_gate
 from web.english_rpt_2027_http import _account, _has_paid_access, integrated_pdf_path
@@ -426,7 +427,7 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
                                 "download_enabled": bool(ready and allowed), "is_draft": False,
                                 "docx_ready":approved_word,"word_paid_only":True,
                                 "docx_url":f"/api/rpt/2027/all/{code}/{year}.docx" if approved_word else None,
-                                "note": "Kumpulan A dan B. 117 Lesson dalam 96 jam hingga Minggu 38."})
+                                "note": "Kumpulan A dan B. 117 sesi PdP dalam 96 jam hingga Minggu 38."})
                 continue
             current=_staged_file(code,year,root=root)
             legacy=_legacy_file(code,year,root=root) if current is None else None
@@ -1028,6 +1029,10 @@ def create_all_rpt_blueprint(*,root=ROOT):
             return download_ppki_fixed_rpt(editable, year, "docx", account)
         if subject in PPKI_FIXED_RPT:
             return download_ppki_fixed_rpt(PPKI_FIXED_RPT[subject], year, "docx", account)
+        if subject == "matematik" and year in math_weekly.PINS:
+            weekly = math_weekly.download_if_approved(subject, year, "docx", account, _has_paid_access(account), root)
+            if weekly is not None:
+                return weekly
         unified=_unified_entry(subject,year,root)
         if unified is not None:
             return _unified_response(subject,year,"docx",account,root,unified)
@@ -1148,6 +1153,10 @@ def create_all_rpt_blueprint(*,root=ROOT):
             response.headers["X-RPT-Source-SHA256"] = hashlib.sha256(document.getvalue()).hexdigest()
             response.headers["X-RPT-Personalization-Allowed"] = "0"
             return response
+        if subject == "matematik" and year in math_weekly.PINS:
+            weekly = math_weekly.download_if_approved(subject, year, "pdf", account, _has_paid_access(account), root)
+            if weekly is not None:
+                return weekly
         unified=_unified_entry(subject,year,root)
         if unified is not None:
             return _unified_response(subject,year,"pdf",account,root,unified)
