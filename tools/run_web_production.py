@@ -32,6 +32,8 @@ if os.environ.get("CIKGULAJU_WORD_MASTER_REMOTE_PROBE")=="1":
 
 from web.rph_hari_ini_web import bp as rph_hari_ini_bp
 app.register_blueprint(rph_hari_ini_bp)
+from web.rph_partner_zip import make_blueprint as make_partner_word_zip
+app.register_blueprint(make_partner_word_zip())
 from web.erph_records_web import bp as erph_records_bp
 app.register_blueprint(erph_records_bp)
 from web.pbd_routes import bp as pbd_bp
