@@ -3,7 +3,7 @@ from functools import lru_cache
 from io import BytesIO
 from time import monotonic
 
-from flask import Blueprint, jsonify, request, send_file
+from flask import Blueprint, jsonify, make_response, render_template_string, request, send_file, url_for
 
 from web import kp2027_bc_sjkc_assets as assets
 from web.kp2027_math_canary_web import debit_shared_trial
@@ -165,5 +165,83 @@ def create_blueprint():
         if result is not None:
             response.headers["X-RPH-Trial-Remaining"] = str(result["remaining"])
         return response
+
+    def _preview_account():
+        from web.admin_usage_web import allowed_admin_ids
+
+        config, account, error = _account()
+        if error is not None:
+            return None, error
+        if (account["telegram_user_id"] not in allowed_admin_ids()
+                or not has_active_paid_access(account)):
+            return None, _deny("Semakan ini untuk akaun ujian yang dibenarkan.", "QA_ACCESS_DENIED", 403)
+        if enabled(config):
+            return None, _deny("Semakan draf ditutup selepas edisi diaktifkan.", "QA_CLOSED", 404)
+        return config, None
+
+    @bp.get(PATH + "/semakan")
+    def preview():
+        config, error = _preview_account()
+        if error is not None:
+            return error
+        try:
+            assets._rows(config, draft=True)
+        except assets.Unavailable:
+            return _deny("Set draf belum lengkap untuk disemak.", "QA_ASSETS_UNAVAILABLE", 503)
+        page = render_template_string("""<!doctype html>
+<html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semakan Bahasa Cina SJKC</title>
+<style>body{font:1rem/1.5 system-ui,sans-serif;max-width:42rem;margin:2rem auto;padding:0 1rem}
+select,button{font:inherit;padding:.55rem;max-width:100%}button,a{margin:.3rem}</style>
+<h1>Semakan Bahasa Cina SJKC</h1>
+<p>199 PdP Tahun 1 KP2027. A dan B berkongsi satu bank RPH. Fail belum dibuka kepada guru; semakan ini tidak menggunakan kuota.</p>
+<h2>RPH</h2>
+<form action="{{ download_url }}" method="get">
+<label>PdP <select name="lesson" required>
+{% for item in items %}<option value="{{ item.no }}">{{ '%03d'|format(item.no) }} · {{ item.title }}</option>{% endfor %}
+</select></label><br>
+<button name="format" value="docx">RPH Word</button><button name="format" value="pdf">RPH PDF</button>
+</form>
+<h2>RPT Kumpulan A dan B</h2>
+<a href="{{ rpt_word }}">RPT Word</a><a href="{{ rpt_pdf }}">RPT PDF</a>
+</html>""", items=list(assets.LESSONS.values()),
+                download_url=url_for(".preview_rph"), rpt_word=url_for(".preview_rpt", ext="docx"),
+                rpt_pdf=url_for(".preview_rpt", ext="pdf"))
+        r = make_response(page)
+        r.headers["X-Robots-Tag"] = "noindex, nofollow"
+        r.headers["Content-Security-Policy"] = "default-src 'none'; style-src 'unsafe-inline'; form-action 'self'; frame-ancestors 'none'"
+        return r
+
+    @bp.get(PATH + "/semakan/rph")
+    def preview_rph():
+        config, error = _preview_account()
+        if error is not None:
+            return error
+        if set(request.args) != {"lesson", "format"} or any(len(request.args.getlist(k)) != 1 for k in request.args):
+            return _deny("Pilih satu PdP dan satu format.", "INVALID_SELECTION", 400)
+        no = request.args.get("lesson", type=int)
+        ext = request.args.get("format")
+        if no not in assets.LESSONS or ext not in assets.FORMATS:
+            return _deny("Pilih satu PdP dan satu format.", "INVALID_SELECTION", 400)
+        try:
+            raw = assets.rph_document(config, no, ext, draft=True)
+        except assets.Unavailable:
+            return _deny("Fail draf tidak dapat disahkan.", "QA_ASSETS_UNAVAILABLE", 503)
+        return send_file(BytesIO(raw), mimetype=assets.FORMATS[ext], as_attachment=True,
+                         conditional=False, download_name=assets.LESSONS[no]["id"] + "." + ext)
+
+    @bp.get(PATH + "/semakan/rpt/<ext>")
+    def preview_rpt(ext):
+        config, error = _preview_account()
+        if error is not None:
+            return error
+        if ext not in assets.FORMATS or request.args:
+            return _deny("Pilih satu format RPT.", "INVALID_SELECTION", 400)
+        try:
+            raw = assets.rpt_document(config, ext, draft=True)
+        except assets.Unavailable:
+            return _deny("Fail draf tidak dapat disahkan.", "QA_ASSETS_UNAVAILABLE", 503)
+        return send_file(BytesIO(raw), mimetype=assets.FORMATS[ext], as_attachment=True,
+                         conditional=False, download_name="RPT-Bahasa-Cina-SJKC-T1-A-B." + ext)
 
     return bp

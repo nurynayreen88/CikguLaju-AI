@@ -31,10 +31,10 @@ class Unavailable(ValueError):
     pass
 
 
-def _rows(config, asset_id=None, opener=None):
+def _rows(config, asset_id=None, opener=None, *, draft=False):
     base, key = _settings(config)
     params = {"select": "asset_id,payload_bytes,payload_sha256",
-              "edition": "eq." + EDITION, "approval_status": "eq.approved", "limit": "28"}
+              "edition": "eq." + EDITION, "approval_status": "eq.draft" if draft else "eq.approved", "limit": "28"}
     limit = 8192
     if asset_id is not None:
         if asset_id not in PINS:
@@ -93,8 +93,8 @@ def _verified(raw, pin, magic):
     return raw
 
 
-def _get(config, name, magic, opener=None):
-    row, = _rows(config, name, opener)
+def _get(config, name, magic, opener=None, *, draft=False):
+    row, = _rows(config, name, opener, draft=draft)
     try:
         encoded = row["payload_b64"]
         if not isinstance(encoded, str) or len(encoded) != 4 * ((PINS[name]["bytes"] + 2) // 3):
@@ -109,12 +109,12 @@ def _signature(ext):
     return b"%PDF-" if ext == "pdf" else bytes.fromhex("504b0304")
 
 
-def rph_document(config, lesson, ext, opener=None):
+def rph_document(config, lesson, ext, opener=None, *, draft=False):
     if type(lesson) is not int or lesson not in LESSONS or ext not in FORMATS:
         raise Unavailable("Choose one lesson and one format")
     item = LESSONS[lesson]
     pin = item["formats"][ext]
-    blob = _get(config, f"batch-{item['batch']:02d}", bytes.fromhex("504b0304"), opener)
+    blob = _get(config, f"batch-{item['batch']:02d}", bytes.fromhex("504b0304"), opener, draft=draft)
     try:
         with ZipFile(BytesIO(blob)) as archive:
             info = archive.getinfo(pin["entry"])
@@ -126,7 +126,7 @@ def rph_document(config, lesson, ext, opener=None):
         raise Unavailable("Could not verify lesson") from exc
 
 
-def rpt_document(config, ext, opener=None):
+def rpt_document(config, ext, opener=None, *, draft=False):
     if ext not in FORMATS:
         raise Unavailable("Choose PDF or Word")
-    return _get(config, "rpt-" + ext, _signature(ext), opener)
+    return _get(config, "rpt-" + ext, _signature(ext), opener, draft=draft)
