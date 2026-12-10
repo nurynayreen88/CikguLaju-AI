@@ -118,6 +118,8 @@ app.register_blueprint(create_kp2027_pi_rph())
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.
 from web.kp2027_pj_private_web import create_blueprint as create_kp2027_pj_private
 app.register_blueprint(create_kp2027_pj_private())
+from web.kp2027_tamil_sk_http import create_blueprint as create_kp2027_tamil_sk_private
+app.register_blueprint(create_kp2027_tamil_sk_private())
 
 
 
