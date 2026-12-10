@@ -6,6 +6,10 @@
  const fields=["curriculum","year","subject"].map(k=>document.getElementById(k));
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kssr/3/MATH",[111,"kssr-matematik-sk-tahun-3-v1.zip"]],
+  ["kssr/4/MATH",[117,"kssr-matematik-sk-tahun-4-v1.zip"]],
+  ["kssr/5/MATH",[117,"kssr-matematik-sk-tahun-5-v1.zip"]],
+  ["kssr/6/MATH",[117,"kssr-matematik-sk-tahun-6-v1.zip"]],
   ["kssr/2/MATH",[111,"kssr-matematik-sk-tahun-2-v1.zip"]],
   ["kp2027/1/PJ_KP2027",[96,"kp2027-pj-sk-tahun-1-v1.zip"]],
   ["kp2027/1/ALAM_KP2027",[93,"kp2027-alam-sk-tahun-1-v1.zip"]]
