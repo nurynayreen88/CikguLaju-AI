@@ -168,6 +168,7 @@ let moralSjkcEnabled=false;
 let pjSjkcEnabled=false;
 let mathSjkcEnabled=false;
 let alamSjkcEnabled=false;
+let tamilSkEnabled=false;
 const bmLegacySwitch={hidden:true,textContent:"",addEventListener(event,fn){listeners["bmLegacy."+event]=fn;}};
 const thematicItems=[
  [1,1,"Kekeluargaan","Mendengar"],[2,1,"Kekeluargaan","Bertutur"],[34,2,"Kemasyarakatan","Mendengar"],[68,3,"Kesihatan dan Kebersihan","Mendengar"],[101,4,"Keselamatan","Mendengar"],[130,5,"Perpaduan","Mendengar"],[153,6,"Kebudayaan, Kesenian dan Estetika","Mendengar"]
@@ -198,6 +199,7 @@ const ctx={
     if(selector==='meta[name="cikgulaju-moral-sjkc-enabled"]')return {content:moralSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-math-sjkc-enabled"]')return {content:mathSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-alam-sjkc-enabled"]')return {content:alamSjkcEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-tamil-sk-enabled"]')return {content:tamilSkEnabled?"1":"0"};
     assert.equal(selector,'meta[name="cikgulaju-pj-sjkc-enabled"]');
     return {content:pjSjkcEnabled?"1":"0"};
   },
@@ -231,6 +233,7 @@ const ctx={
    }
   })};
   if(useThemeBank&&url.endsWith("/bahasa-melayu-sk/available"))return {ok:true,json:async()=>({catalog_mode:"bm-theme-v1",groups:{A:thematicItems.map(e=>e.no),B:[]},items:{A:thematicItems,B:[]},legacy_five_p_available:true,rph_variants:["lengkap"],five_p_groups:{A:[],B:[]}})};
+  if(url.endsWith("/pendidikan-jasmani/lesson-30/available"))return {ok:false,status:503,json:async()=>({code:"PJ30_NOT_READY"})};
   if(url.includes("/bahasa-melayu-sk/available")||url.endsWith("/pendidikan-jasmani/available")){
     const bm=url.includes("/bahasa-melayu-sk/available"),last=bm?178:64;
     return {ok:true,json:async()=>({groups:{A:[1,last],B:[]},items:{
@@ -306,6 +309,13 @@ vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexO
  assert.match(ctx.help,/Download Word\/PDF/i);
  assert.match(ctx.catalogStatus.textContent,/Alam dan Manusia/);
  assert.deepEqual(catalogueCalls,[]);
+ assert.ok(!subject.options.some(x=>x.value==="TAMIL_SK_KP2027"),"Tamil SK hidden with draft backing assets");
+ tamilSkEnabled=true;
+ await listeners["year.change"]();
+ assert.equal(subject.options.find(x=>x.value==="TAMIL_SK_KP2027")?.label,"Bahasa Tamil SK (Berasaskan Dokumen Kurikulum)");
+ tamilSkEnabled=false;
+ await listeners["year.change"]();
+ assert.ok(!subject.options.some(x=>x.value==="TAMIL_SK_KP2027"),"Tamil SK removed after its release switch closes");
  englishV2Enabled=true;
  await listeners["year.change"]();
  assert.ok(subject.options.some(x=>x.value==="ENGLISH_SK_KP2027_V2"),"English V2 visible when release switch is on");
