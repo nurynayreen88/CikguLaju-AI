@@ -26,7 +26,11 @@ ALAM_KEY = ("kp2027", "1", "ALAM_KP2027")
 ALAM_MAP_PIN = "9c4faa646a4eb315a5c964e582460557590a9e74c49ec5e9bc02e7f372037eed"
 ALAM_SUPP_PIN = "9ca8ef259c83b2551f62e03b019c8c72cb03d267b1f600e19eda8aa5dbf14c1f"
 ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1-v1.zip"
+MATH_KEY = ("kssr", "2", "MATH")
+MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-2-v1.zip"
 PACKS = {
+    MATH_KEY: (MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip",
+               111, 4381342, "45fd18b276855efbcfbfeb8b55e6ed6850d6c0947171648b02513f57833cfced"),
     KEY: (OBJECT_PATH, FILENAME, 96, 3699158, ARCHIVE_PIN),
     ALAM_KEY: (ALAM_PATH, "CikguLaju_RPH_Alam_dan_Manusia_SK_Tahun_1_KP2027_Word.zip",
                93, 3659577, "bc9a18fa21c2a40678999174251643814c10ef061f837362869ffd4959110d3a"),
@@ -68,6 +72,12 @@ def _alam_ready(config):
         return False
     return (alam.fetch_approved_lessons(config) == list(range(1, 65))
             and rpt.supplement_inventory_approved(config) is True)
+
+
+def _math_ready(config):
+    from web import universal_math_rph as math
+    return (math.enabled(2) and
+            _post(config, "/rest/v1/rpc/cikgulaju_partner_math_t2_current", {}) is True)
 
 
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
@@ -125,7 +135,8 @@ def make_blueprint():
         if not isinstance(config, dict) or config.get("account_backend") != "supabase":
             return jsonify(error="ZIP Word belum tersedia."), 503
         try:
-            if not (_ready(config) if selection == KEY else _alam_ready(config)):
+            check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready}[selection]
+            if not check(config):
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
             path, filename, count, size, archive_sha = pack
             if not posting:
