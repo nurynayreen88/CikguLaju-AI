@@ -28,12 +28,26 @@ ALAM_SUPP_PIN = "9ca8ef259c83b2551f62e03b019c8c72cb03d267b1f600e19eda8aa5dbf14c1
 ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1-v1.zip"
 MATH_KEY = ("kssr", "2", "MATH")
 MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-2-v1.zip"
+MATH_MORE = {("kssr", str(y), "MATH"): y for y in (3, 4, 5, 6)}
 PACKS = {
     MATH_KEY: (MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip",
                111, 4381342, "45fd18b276855efbcfbfeb8b55e6ed6850d6c0947171648b02513f57833cfced"),
     KEY: (OBJECT_PATH, FILENAME, 96, 3699158, ARCHIVE_PIN),
     ALAM_KEY: (ALAM_PATH, "CikguLaju_RPH_Alam_dan_Manusia_SK_Tahun_1_KP2027_Word.zip",
                93, 3659577, "bc9a18fa21c2a40678999174251643814c10ef061f837362869ffd4959110d3a"),
+    ("kssr", "3", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-3-v1.zip",
+                           "CikguLaju_RPH_Matematik_SK_Tahun_3_KSSR_Word.zip",
+                           111, 4388849, "0f3f96130a63a856ff744cac9bb3eed6e9f4037405fb6868659d284dbb5aa6e1"),
+    ("kssr", "4", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-4-v1.zip",
+                           "CikguLaju_RPH_Matematik_SK_Tahun_4_KSSR_Word.zip",
+                           117, 4635019, "4c8f83d9e6c812125bb7d53fccdd7165638be737aef90afd852c3b77f1853f30"),
+    ("kssr", "5", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-5-v1.zip",
+                           "CikguLaju_RPH_Matematik_SK_Tahun_5_KSSR_Word.zip",
+                           117, 4625408, "f4e40754e80b1a1470da61d4262ad7b41fb041a57d277fadbd225bf0d520e44e"),
+    ("kssr", "6", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-6-v1.zip",
+                           "CikguLaju_RPH_Matematik_SK_Tahun_6_KSSR_Word.zip",
+                           117, 4627276, "ba4c7b3a3e2702b36319d02022200a0a46795ec94f39a7048cdd090185143544"),
+
 }
 
 def _post(config, path, payload):
@@ -78,6 +92,12 @@ def _math_ready(config):
     from web import universal_math_rph as math
     return (math.enabled(2) and
             _post(config, "/rest/v1/rpc/cikgulaju_partner_math_t2_current", {}) is True)
+
+
+def _math_more_ready(config, year):
+    from web import universal_math_rph as math
+    return (math.enabled(year) and
+            _post(config, "/rest/v1/rpc/cikgulaju_partner_math_more_current", {"p_year": year}) is True)
 
 
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
@@ -135,8 +155,13 @@ def make_blueprint():
         if not isinstance(config, dict) or config.get("account_backend") != "supabase":
             return jsonify(error="ZIP Word belum tersedia."), 503
         try:
-            check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready}[selection]
-            if not check(config):
+            year = MATH_MORE.get(selection)
+            if year is not None:
+                ready = _math_more_ready(config, year)
+            else:
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready}[selection]
+                ready = check(config)
+            if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
             path, filename, count, size, archive_sha = pack
             if not posting:
