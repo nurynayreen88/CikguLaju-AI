@@ -22,6 +22,16 @@ FILENAME = "CikguLaju_RPH_PJ_SK_Tahun_1_KP2027_Word.zip"
 OBJECT_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pj-sk-tahun-1-v1.zip"
 
 
+ALAM_KEY = ("kp2027", "1", "ALAM_KP2027")
+ALAM_MAP_PIN = "9c4faa646a4eb315a5c964e582460557590a9e74c49ec5e9bc02e7f372037eed"
+ALAM_SUPP_PIN = "9ca8ef259c83b2551f62e03b019c8c72cb03d267b1f600e19eda8aa5dbf14c1f"
+ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1-v1.zip"
+PACKS = {
+    KEY: (OBJECT_PATH, FILENAME, 96, 3699158, ARCHIVE_PIN),
+    ALAM_KEY: (ALAM_PATH, "CikguLaju_RPH_Alam_dan_Manusia_SK_Tahun_1_KP2027_Word.zip",
+               93, 3659577, "bc9a18fa21c2a40678999174251643814c10ef061f837362869ffd4959110d3a"),
+}
+
 def _post(config, path, payload):
     base, key = _settings(config)
     if base != SUPABASE:
@@ -44,19 +54,35 @@ def _ready(config):
     return pj.EDITION == EDITION and len(members) == 96 and pin == MEMBER_PIN and pj.ready(config)
 
 
-def _signed(config):
-    ans = _post(config, "/storage/v1" + OBJECT_PATH, {"expiresIn": 120})
+def _alam_ready(config):
+    from web import kp2027_alam_private_web as alam
+    from web import kp2027_alam_rpt93_private as rpt
+    if os.environ.get(alam.FEATURE_FLAG) != "1" or rpt.SOURCE_SHA != ALAM_SUPP_PIN:
+        return False
+    schedule = [[n, m["source_rph"], m["sp"], m["mapping_reason"] != "existing_source"]
+                for n, m in sorted(rpt.MAP.items())]
+    members = [[n, x["sp"], x["word_bytes"], x["word"]]
+               for n, x in sorted((int(n), x) for n, x in alam.CATALOG["items"].items())]
+    pin = sha256(json.dumps([schedule, members], separators=(",", ":")).encode()).hexdigest()
+    if pin != ALAM_MAP_PIN:
+        return False
+    return (alam.fetch_approved_lessons(config) == list(range(1, 65))
+            and rpt.supplement_inventory_approved(config) is True)
+
+
+def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
+    ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
     if not isinstance(raw, str) or len(raw) > 2000:
         raise ValueError("Invalid link")
     u = urlsplit(raw)
-    if u.scheme or u.netloc or u.fragment or u.path not in (OBJECT_PATH, "/storage/v1" + OBJECT_PATH):
+    if u.scheme or u.netloc or u.fragment or u.path not in (object_path, "/storage/v1" + object_path):
         raise ValueError("Unexpected link")
     q = parse_qs(u.query, strict_parsing=True)
     if set(q) != {"token"} or len(q["token"]) != 1:
         raise ValueError("Invalid token")
-    return SUPABASE + "/storage/v1" + OBJECT_PATH + "?" + urlencode({
-        "token": q["token"][0], "download": FILENAME,
+    return SUPABASE + "/storage/v1" + object_path + "?" + urlencode({
+        "token": q["token"][0], "download": filename,
     })
 
 
@@ -91,23 +117,26 @@ def make_blueprint():
         if posting and (request.content_length is None or request.content_length > 350):
             return jsonify(error="Pilihan tidak sah."), 400
         q = request.get_json(silent=True) if posting else request.args
-        if not hasattr(q, "get") or tuple(q.get(k) for k in ("curriculum", "year", "subject")) != KEY:
+        selection = tuple(q.get(k) for k in ("curriculum", "year", "subject")) if hasattr(q, "get") else ()
+        pack = PACKS.get(selection) if all(isinstance(v, str) for v in selection) else None
+        if pack is None:
             return (jsonify(error="Pilihan ZIP belum tersedia."), 404) if posting else jsonify(available=False)
         config = _config()
         if not isinstance(config, dict) or config.get("account_backend") != "supabase":
             return jsonify(error="ZIP Word belum tersedia."), 503
         try:
-            if not _ready(config):
+            if not (_ready(config) if selection == KEY else _alam_ready(config)):
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
+            path, filename, count, size, archive_sha = pack
             if not posting:
-                return jsonify(available=True, word_count=96, archive_bytes=3699158)
-            url = _signed(config)
+                return jsonify(available=True, word_count=count, archive_bytes=size)
+            url = _signed(config, path, filename)
             ok = _post(config, "/rest/v1/rpc/cikgulaju_reserve_partner_word_zip", {"p_uid": uid})
             if ok is False:
                 return jsonify(error="Had 5 muat turun ZIP hari ini sudah dicapai."), 429
             if ok is not True:
                 raise ValueError("Unconfirmed limit")
-            return jsonify(url=url, word_count=96, sha256=ARCHIVE_PIN)
+            return jsonify(url=url, word_count=count, sha256=archive_sha)
         except (ValueError, OSError, TypeError, AttributeError, KeyError):
             return jsonify(error="ZIP Word belum dapat disediakan. Sila cuba semula."), 503
     return bp
