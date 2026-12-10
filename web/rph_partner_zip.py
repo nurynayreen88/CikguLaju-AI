@@ -38,7 +38,13 @@ BM_THEME_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-bm-sk-tahun
 EN_DK_KEY = ("kp2027", "1", "ENGLISH_SK_KP2027")
 EN_DK_PIN = "04b3f2155a526c9cc22dc6eb4b3c0fef1a02ffb07a7751865876788a9cf35dc6"
 EN_DK_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-english-sk-tahun-1-dk-v1.zip"
+EN_BOOK_KEY = ("kp2027", "1", "ENGLISH_SK_KP2027_V2")
+EN_BOOK_SOURCE = "7551991cee13bcbcb3e8b8f91412d9bc293f36355e5094af6182bf6e6854a053"
+EN_BOOK_OVERLAY = "6aad9698a2082589300a92f5e545b1e5133c28ddd07106fe001f1c19cdb8933c"
+EN_BOOK_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-english-sk-tahun-1-bright-minds-v1.zip"
 PACKS = {
+    EN_BOOK_KEY: (EN_BOOK_PATH, "CikguLaju_RPH_Bahasa_Inggeris_SK_Tahun_1_KP2027_Bright_Minds_Word.zip",
+                   150, 5859873, "6cf93d40aebb621c01bff007193577544d2dec1ed85a480bf2f555eecdbf3408"),
     EN_DK_KEY: (EN_DK_PATH, "CikguLaju_RPH_Bahasa_Inggeris_SK_Tahun_1_KP2027_DK_Word.zip",
                 151, 5815420, "2500ddbbc50ffdc0bf8ea9786ae49d1374eedbe409800f49a4267e54088ed5a6"),
     BM_THEME_KEY: (BM_THEME_PATH, "CikguLaju_RPH_Bahasa_Melayu_SK_Tahun_1_KP2027_Bank_Tema_Word.zip",
@@ -158,6 +164,29 @@ def _en_dk_ready(config):
                              sort_keys=True, separators=(",", ":")).encode()).hexdigest() == EN_DK_PIN
 
 
+def _en_book_ready(config):
+    from web import kp2027_english_y1_v2_private as book
+    from web import kp27_review_overlay as overlay
+    if (os.getenv(book.FLAG) != "1" or book.DIGEST != EN_BOOK_SOURCE
+            or book.EXPECTED != tuple(range(1, 151)) or overlay.PAYLOAD_SHA != EN_BOOK_OVERLAY):
+        return False
+    # Read just eleven part numbers. Never download or build the 10 MB source at request time.
+    base, key = _settings(config)
+    if base != SUPABASE:
+        return False
+    query = urlencode({"select": "part_no", "archive_sha256": "eq." + EN_BOOK_SOURCE,
+                       "order": "part_no.asc", "limit": "12"})
+    req = Request(base + "/rest/v1/" + book.TABLE + "?" + query, headers=_headers(key))
+    with build_opener(NoRedirects()).open(req, timeout=4) as response:
+        body = response.read(1025)
+        if response.status != 200 or len(body) > 1024:
+            return False
+    if json.loads(body) != [{"part_no": n} for n in range(1, 12)]:
+        return False
+    # Exact currently approved revision of the four previously reviewed lessons.
+    return overlay.approved_spec(config, 16, "") is not None
+
+
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
@@ -217,7 +246,7 @@ def make_blueprint():
             if year is not None:
                 ready = _math_more_ready(config, year)
             else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready}[selection]
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready}[selection]
                 ready = check(config)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
