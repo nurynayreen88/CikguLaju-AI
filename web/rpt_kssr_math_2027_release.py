@@ -31,6 +31,18 @@ SCIENCE_BASELINE = {
 }
 SCIENCE_PAGES = {5: 23, 6: 21}
 SCIENCE_TABLE = "kssr_sains_rpt_2027_release"
+SCIENCE_DRAFT_PINS = {
+    2: {"pdf": ("27ea953898cca23ce96c656451a071018617eec1bd97bd947b1a4f0df2e9a4b0", 324127), "docx": ("bea69a98fa48ae1bc89464a9f5d5b9e1336ba65dfa45ab00a4424a71d9434fdd", 79876)},
+    3: {"pdf": ("32b2d821bdf5064a1c5e720c7f16e9eaf831a7e13da4aee0e4515a4c807ebf81", 328797), "docx": ("0e81e886344518ef9ee6bf593a4e89a35b6dec21e5135a081d03643085e2b92f", 79619)},
+    4: {"pdf": ("1bd973e139bcd78190be5a9ca62fba531b5fdf96ad87ba3f4fbe04ea5e87b291", 328747), "docx": ("55c82b619373a8c1ad1023d92eeed98227ecbdacabd8ae70ed054a717379f64a", 80705)}
+}
+SCIENCE_DRAFT_BASELINE = {
+    2: "0fd06eea9867fa67d2afb898d99a397a74984b578e4f1490be7a3daec16e4386",
+    3: "06cb134948b6ae8e68fc3bc03a2ce5df425df92a9d803dcc05951471d8786fd9",
+    4: "05fb79906df3b0c27df77f0c747265980137440382b6b3c22c66c0e689115efa"
+}
+SCIENCE_DRAFT_PAGES = {2: 19, 3: 20, 4: 18}
+SCIENCE_DRAFT_TABLE = "kssr_sains_tahap2_4_takwim_2027"
 MIME = {"pdf": "application/pdf",
         "docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
 CHUNK = 72000
@@ -80,7 +92,23 @@ def _cover_output(pair, year, fmt, identity, *, subject="matematik", pages=PAGES
     with fitz.open(stream=pair["pdf"], filetype="pdf") as source, fitz.open() as dest:
         if len(source) != pages[year] or source.embfile_count():
             raise ValueError("Unexpected RPT PDF")
-        tags = _front(dest, f"{subject}:{year}", identity)
+        if subject == "sains" and year in SCIENCE_DRAFT_PINS:
+            # The pinned draft already has the approved centred cover artwork.
+            from web.kp2027_year1_rpt_personalize import _identity_fields
+            from web.rpt_approved_cover_20261201 import _fill
+            school, teacher, _, logo = _identity_fields(identity)
+            dest.insert_pdf(source, from_page=0, to_page=0)
+            p = dest[0]
+            if abs(p.rect.width - 841.89) > 2 or abs(p.rect.height - 595.28) > 2:
+                raise ValueError("Unexpected draft cover geometry")
+            if logo:
+                mid = p.rect.width / 2
+                p.insert_image(fitz.Rect(mid-32,75,mid+32,143),stream=logo,keep_proportion=True)
+            _fill(p,(65,149,p.rect.width-65,181),school,20,"center")
+            _fill(p,(348,406,607,433),teacher,12,"left")
+            tags = bool(school), bool(teacher), bool(logo)
+        else:
+            tags = _front(dest, f"{subject}:{year}", identity)
         if fmt == "pdf":
             dest.insert_pdf(source, from_page=1)
             return dest.tobytes(garbage=4, deflate=True), tags
@@ -102,7 +130,7 @@ def _cover_output(pair, year, fmt, identity, *, subject="matematik", pages=PAGES
 
 
 def supports(subject, year):
-    return (subject == "matematik" and year in PINS) or (subject == "sains" and year in SCIENCE_PINS)
+    return (subject == "matematik" and year in PINS) or (subject == "sains" and (year in SCIENCE_PINS or year in SCIENCE_DRAFT_PINS))
 
 
 def download_if_approved(subject, year, fmt, account, paid, root):
@@ -115,7 +143,14 @@ def download_if_approved(subject, year, fmt, account, paid, root):
         from pathlib import Path
         from flask import send_file
         science = subject == "sains"
-        if science:
+        draft = science and year in SCIENCE_DRAFT_PINS
+        if draft:
+            base, pins, pages, table = (SCIENCE_DRAFT_BASELINE, SCIENCE_DRAFT_PINS,
+                                        SCIENCE_DRAFT_PAGES, SCIENCE_DRAFT_TABLE)
+            original = Path(root) / "web_2027_pdfs" / "sains" / f"tahun_{year}.pdf"
+            if not original.is_file() or original.is_symlink():
+                return None
+        elif science:
             from rpt_2027.sains.sk_documents import document_path
             base, pins, pages, table = SCIENCE_BASELINE, SCIENCE_PINS, SCIENCE_PAGES, SCIENCE_TABLE
         else:
@@ -125,7 +160,8 @@ def download_if_approved(subject, year, fmt, account, paid, root):
         from web.rpt_school_cover import school_identity
         from web.kp2027_year1_rpt_personalize import _identity_fields
 
-        original = document_path(year, root=Path(root) / subject)
+        if not draft:
+            original = document_path(year, root=Path(root) / subject)
         if original is None or sha256(original.read_bytes()).hexdigest() != base[year]:
             return None
         cfg = _config()
@@ -146,8 +182,9 @@ def download_if_approved(subject, year, fmt, account, paid, root):
             "Cache-Control": "private, no-store",
             "X-RPT-Source-SHA256": sha256(output).hexdigest(),
             "X-RPT-Original-Source-SHA256": base[year],
-            "X-RPT-Academic-Status": "TERSEDIA",
-            "X-RPT-Layout-Release": "kssr-sains-2027-weekly" if science else "kssr-math-2027-weekly",
+            "X-RPT-Academic-Status": "DRAF_SEMAKAN" if draft else "TERSEDIA",
+            "X-RPT-Layout-Release": ("kssr-sains-2027-takwim-draft" if draft else
+                                     "kssr-sains-2027-weekly" if science else "kssr-math-2027-weekly"),
             "X-RPT-Personalization-Allowed": "1" if paid else "0",
             "X-RPT-Personalization-Applied": "1" if any(tags) else "0",
             "X-RPT-Has-School": "1" if tags[0] else "0",
