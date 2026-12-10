@@ -197,6 +197,11 @@ def render_pair(number,fields,config,converter=None):
         if mode=="auto":
             expected.remove(reviewed_spec["prior_reflection"])
         expected.extend(additions)
+    if number not in LESSONS:
+        from web.kp2027_english_sk_book_individual import approved_revision, apply_revision
+        latest = approved_revision(config, number)
+        word, additions = apply_revision(word, row["sha256_word"], latest)
+        expected.extend(additions)
     if os.getenv("CIKGULAJU_RPH_BLACK_TYPE_KP2027_BI_BOOK") == "1":
         from web.rph_black_type import normalize_word_master
         word = normalize_word_master(word)
