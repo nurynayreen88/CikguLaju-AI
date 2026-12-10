@@ -7,8 +7,6 @@ from web import kp2027_pj_private_web as routes
 
 BASE='/api/kp2027/sk/tahun-1/pendidikan-jasmani/lesson-30'
 class SingleCatalogue(TestCase):
-    def _rows(self):
-        return [{'edition':bank.EDITION,'batch_index':int(i),'approval_status':'approved','archive_sha256':b['sha256'],'archive_bytes':b['bytes']} for i,b in bank.CATALOG['batches'].items()]
     def test_one_list_and_narrow_fields(self):
         c=bank.catalogue()
         self.assertEqual(c['lessons'],list(range(1,97)))
@@ -17,13 +15,11 @@ class SingleCatalogue(TestCase):
         self.assertTrue(all('windows' not in x and 'formats' not in x for x in c['items']))
         for fmt in ('zip',[],None):
             with self.assertRaises(bank.Unavailable):bank.selection(c['items'][0]['id'],fmt)
-    def test_inventory_requires_every_approved_batch(self):
-        rows=self._rows()
-        bank._inventory.cache_clear()
-        with patch.object(bank,'_rows',return_value=rows):self.assertTrue(bank._inventory(1,'x','y'))
-        with patch.object(bank,'_rows',return_value=rows[:-1]):self.assertFalse(bank._inventory(2,'x','y'))
-        rows[-1]['approval_status']='draft'
-        with patch.object(bank,'_rows',return_value=rows):self.assertFalse(bank._inventory(3,'x','y'))
+    def test_inventory_requires_all_private_drive_files(self):
+        with patch.object(bank.drive,'snapshot',side_effect=bank.drive.Unavailable):
+            self.assertFalse(bank.ready({}))
+        with patch.object(bank.drive,'snapshot',return_value=(b'rph',b'word',b'pdf')):
+            self.assertTrue(bank.ready({}))
 
     def test_http_auth_single_format_and_quota_order(self):
         app=Flask(__name__)
@@ -67,3 +63,4 @@ class SingleCatalogue(TestCase):
             pair.side_effect=bank.Unavailable('fixture corrupt')
             self.assertEqual(c.post(BASE+'/download',json=data,headers=headers).status_code,503)
             debit.assert_called_once()
+
