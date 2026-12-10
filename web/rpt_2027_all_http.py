@@ -35,6 +35,7 @@ from web import kp2027_bm_sjkc_y1 as bm_sjkc
 from web import rpt_kp2027_pj_sk as pj_sk
 from web import kp2027_tamil_sk_assets as tamil_sk, kp2027_tamil_sk_http as tamil_http
 from web import kp2027_iban_sk_assets as iban_sk, kp2027_iban_sk_http as iban_http
+from web import kp2027_bc_sjkc_assets as bc_sjkc, kp2027_bc_sjkc_http as bc_sjkc_http
 
 # Public English catalog uses its existing code; the QA archive uses its own key.
 KP2027_REVISED_CODES = {'english':'bahasa_inggeris_sk', 'bahasa_arab':'bahasa_arab', 'pendidikan_islam':'pendidikan_islam', 'pendidikan_moral':'pendidikan_moral'}
@@ -655,6 +656,15 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 "note": "96 PdP × 30 minit; tarikh Kumpulan A dan B dalam satu RPT.",
                 "is_draft": False,
             })
+        if bc_sjkc_http.enabled():
+            data.setdefault("kp2027_rpt_available", []).append({
+                "code": bc_sjkc.CODE, "label": bc_sjkc.LABEL, "year": 1,
+                "pdf_ready": True, "docx_ready": True, "download_enabled": True,
+                "docx_download_enabled": bool(paid), "word_paid_only": True,
+                "kp2027_combined": True, "status": "DOKUMEN KURIKULUM + BUKU TEKS",
+                "note": "199 sesi cadangan dalam satu RPT Kumpulan A dan B.",
+                "is_draft": False,
+            })
         if pj_sk.enabled():
             data.setdefault("kp2027_rpt_available", []).append({
                 "code":pj_sk.CODE,"label":pj_sk.LABEL,"year":1,"pdf_ready":True,"docx_ready":True,
@@ -754,6 +764,24 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 return jsonify({"error": "RPT Bahasa Iban SK belum dapat disediakan."}), 503
             response = send_file(BytesIO(content), mimetype=iban_sk.FORMATS[fmt], as_attachment=True,
                                  download_name="CIKGULAJU_KP2027_IBAN_SK_T1_RPT." + fmt, conditional=False)
+            response.headers["Cache-Control"] = "private, no-store"
+            response.headers["X-Content-Type-Options"] = "nosniff"
+            response.headers["X-RPT-Personalization-Allowed"] = "0"
+            response.headers["X-RPT-Personalization-Applied"] = "0"
+            return response
+        if subject == bc_sjkc.CODE:
+            from web_v1_telegram_auth_routes import _config
+            config = _config()
+            if fmt not in bc_sjkc.FORMATS or not bc_sjkc_http.enabled(config):
+                return jsonify({"error": "RPT Bahasa Cina SJKC belum diterbitkan."}), 404
+            if fmt == "docx" and not _has_paid_access(account):
+                return jsonify({"error": "RPT Word hanya untuk pengguna berbayar aktif."}), 403
+            try:
+                content = bc_sjkc.rpt_document(config, fmt)
+            except (OSError, ValueError, TypeError):
+                return jsonify({"error": "RPT Bahasa Cina SJKC belum dapat disediakan."}), 503
+            response = send_file(BytesIO(content), mimetype=bc_sjkc.FORMATS[fmt], as_attachment=True,
+                                 download_name="CIKGULAJU_KP2027_BC_SJKC_T1_RPT." + fmt, conditional=False)
             response.headers["Cache-Control"] = "private, no-store"
             response.headers["X-Content-Type-Options"] = "nosniff"
             response.headers["X-RPT-Personalization-Allowed"] = "0"

@@ -122,6 +122,8 @@ from web.kp2027_tamil_sk_http import create_blueprint as create_kp2027_tamil_sk_
 app.register_blueprint(create_kp2027_tamil_sk_private())
 from web.kp2027_iban_sk_http import create_blueprint as create_kp2027_iban_sk_private
 app.register_blueprint(create_kp2027_iban_sk_private())
+from web.kp2027_bc_sjkc_http import create_blueprint as create_kp2027_bc_sjkc_private
+app.register_blueprint(create_kp2027_bc_sjkc_private())
 
 
 
