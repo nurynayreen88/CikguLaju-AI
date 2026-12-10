@@ -382,6 +382,10 @@ def options():
                             from web.native_telegram_other_draft_client import (
                                 list_draft_units, NativeRPHUnavailable,
                             )
+                            from web import kssr_muzik_reviewed as music
+                            if music.ready(year):
+                                items = [row for row in items if row.get("value") != "MUZIK"]
+                                items.append({"value": "MUZIK", "label": "Pendidikan Muzik"})
                             for draft_code, draft_label in (
                                 ("ARAB", "Bahasa Arab (DRAF)"),
                                 ("MUZIK", "Pendidikan Muzik (DRAF)"),
@@ -477,6 +481,11 @@ def options():
                         if year not in range(2,7) or component not in (None,""):
                             return jsonify({"error":"Invalid DRAF subject/year"}),400
                         try:
+                            if subject == "MUZIK":
+                                from web import kssr_muzik_reviewed as music
+                                if music.ready(year):
+                                    return jsonify(music.choices(
+                                        None if kind=="units" else str(request.args.get("unit") or ""), year))
                             choices=(list_draft_units(year,subject) if kind=="units"
                                      else list_draft_lessons(
                                          year,subject,request.args.get("unit","")))
