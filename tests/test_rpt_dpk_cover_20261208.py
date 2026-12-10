@@ -32,7 +32,7 @@ class DpkWebCoverTest(unittest.TestCase):
         teacher="Nurul Ain Maisarah binti Muhammad Syafiq Ahmad"
         identity={"school":school,"teacher":teacher,"logo":buf.getvalue()}
         config={"CIKGULAJU_WEB_SESSION_SECRET":secret,"account_backend":"supabase"}
-        with patch.dict(os.environ,{cover.FLAG:"1"}), \
+        with patch.dict(os.environ,{cover.FLAG:"1","CIKGULAJU_RPT_DPK_WEEKLY_20261210":"0"}), \
              patch("web_v1_telegram_auth_routes._config",return_value=config), \
              patch("web_v1_telegram_auth_routes._lookup",side_effect=lambda _,uid:people.get(uid)), \
              patch("web.rpt_school_cover.school_identity",return_value=identity) as fetch_identity:
@@ -107,7 +107,7 @@ class DpkWebCoverTest(unittest.TestCase):
                 self.assertNotIn("X-RPT-Personalization-Mode",fallback.headers)
 
     def test_unapproved_source_not_used(self):
-        with patch.dict(os.environ,{cover.FLAG:"1"}), patch("web.rpt_school_cover.school_identity") as fetch:
+        with patch.dict(os.environ,{cover.FLAG:"1","CIKGULAJU_RPT_DPK_WEEKLY_20261210":"0"}), patch("web.rpt_school_cover.school_identity") as fetch:
             self.assertIsNone(cover.approved_pdf(b"%PDF-unpinned",2,{"telegram_user_id":22},True))
             fetch.assert_not_called()
 

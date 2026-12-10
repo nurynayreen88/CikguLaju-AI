@@ -53,13 +53,13 @@ def _without_sequence(raw):
         return source.tobytes(garbage=4, deflate=True)
 
 
-def _render(raw, year, fields):
+def _render(raw, year, fields, *, expected_pages=15):
     import fitz
     from web.rpt_approved_cover_20261201 import _fill
 
     school, teacher, _, logo = fields
     with fitz.open(stream=raw, filetype="pdf") as src,          fitz.open(stream=_covers(), filetype="pdf") as covers, fitz.open() as out:
-        if len(src) != 15 or len(covers) != 2 or src.get_toc() or src.embfile_count():
+        if len(src) != expected_pages or len(covers) != 2 or src.get_toc() or src.embfile_count():
             raise ValueError("Unexpected approved DPK source or cover length")
         out.insert_pdf(covers, from_page=year-2, to_page=year-2)
         p = out[0]
