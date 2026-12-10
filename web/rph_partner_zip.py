@@ -45,7 +45,12 @@ EN_BOOK_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-english-sk-t
 MORAL_KEY = ("kp2027", "1", "MORAL_KP2027")
 MORAL_PIN = "8d7734e36ba4b4d5c5d04079d4e5abc046d93e7861bb9e22cbbe8094c6caba73"
 MORAL_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pendidikan-moral-sk-tahun-1-v1.zip"
+PI_KEY = ("kp2027", "1", "PI_KP2027")
+PI_PIN = "0c9f49288c41df26f9640e9df0e3c8b5f8479529de5dc31062d94ad4d25780b1"
+PI_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pendidikan-islam-sk-tahun-1-v1.zip"
 PACKS = {
+    PI_KEY: (PI_PATH, "CikguLaju_RPH_Pendidikan_Islam_SK_Tahun_1_KP2027_Word.zip",
+             113, 4361907, "a653080b5a27d6ee73392d15a57b70b8f731173633fad538c10e55c43e1c7554"),
     MORAL_KEY: (MORAL_PATH, "CikguLaju_RPH_Pendidikan_Moral_SK_Tahun_1_KP2027_Word.zip",
                 113, 4329750, "2e6941438d3a0b37a79a975627bac622f8baea916af090a8e3660a3248a25d79"),
     EN_BOOK_KEY: (EN_BOOK_PATH, "CikguLaju_RPH_Bahasa_Inggeris_SK_Tahun_1_KP2027_Bright_Minds_Word.zip",
@@ -206,6 +211,20 @@ def _moral_ready(config):
                              sort_keys=True, separators=(",", ":")).encode()).hexdigest() == MORAL_PIN
 
 
+def _pi_ready(config):
+    from web import kp2027_pi_y1_rph_web as pi
+    if os.getenv(pi.FLAG) != "1":
+        return False
+    expected = list(range(1, 114))
+    if [n for n in sorted(pi.APPROVED) if pi.released(n)] != expected:
+        return False
+    inventory = pi.inventory()
+    if sorted(inventory) != expected:
+        return False
+    return sha256(json.dumps(sorted(inventory.items()), ensure_ascii=False,
+                             sort_keys=True, separators=(",", ":")).encode()).hexdigest() == PI_PIN
+
+
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
@@ -265,7 +284,7 @@ def make_blueprint():
             if year is not None:
                 ready = _math_more_ready(config, year)
             else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready}[selection]
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready}[selection]
                 ready = check(config)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)

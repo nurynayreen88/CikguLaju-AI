@@ -6,6 +6,7 @@
  const fields=["curriculum","year","subject"].map(k=>document.getElementById(k));
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kp2027/1/PI_KP2027",[113,"kp2027-pendidikan-islam-sk-tahun-1-v1.zip"," (Jawi)"]],
   ["kp2027/1/MORAL_KP2027",[113,"kp2027-pendidikan-moral-sk-tahun-1-v1.zip"," (Dokumen Kurikulum)"]],
   ["kp2027/1/ENGLISH_SK_KP2027_V2",[150,"kp2027-english-sk-tahun-1-bright-minds-v1.zip"," (Bright Minds)"]],
   ["kp2027/1/ENGLISH_SK_KP2027",[151,"kp2027-english-sk-tahun-1-dk-v1.zip"," (Dokumen Kurikulum)"]],
