@@ -118,6 +118,7 @@ def replace(raw,key,fmt,account,paid):
     try:
         from web.kp2027_year1_rpt_personalize import _identity_fields
         identity={}
+        cfg=None
         if paid:
             from web_v1_telegram_auth_routes import _config
             from web.rpt_school_cover import school_identity
@@ -125,6 +126,17 @@ def replace(raw,key,fmt,account,paid):
             if not cfg or cfg.get("account_backend")!="supabase":return None
             identity=school_identity(cfg,account["telegram_user_id"],allow_teacher_only=True) or {}
         fields=_identity_fields(identity)
+        if key in ("bahasa_melayu","matematik","alam_dan_manusia"):
+            try:
+                from web.rpt_kp2027_core_transisi import document as transition_document
+                if cfg is None:
+                    from web_v1_telegram_auth_routes import _config
+                    cfg=_config()
+                updated=transition_document(cfg,key,fmt,fields)
+            except Exception:
+                updated=None
+            if updated is not None:
+                return updated,bool(fields[0] or fields[1] or fields[3])
         from web.rpt_kp27_existing_tidy import document as tidy_document
         try:
             data=tidy_document(key,fmt,fields)
