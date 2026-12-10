@@ -1,0 +1,120 @@
+
+"""Approved, private KP2027 SK transition masters for three existing RPTs."""
+from base64 import b64decode
+from hashlib import sha256
+from io import BytesIO
+import json
+from urllib.parse import urlencode
+from urllib.request import Request, build_opener
+
+from web.kp2027_pj_private_web import _settings, _headers, NoRedirects
+
+PINS = {
+    "bahasa_melayu": {
+        "docx": [
+            "03e340f0b32a02f58daf749731eaa838cd745f1e7ecb08bb20b482d2b557cea3",
+            98934
+        ],
+        "pdf": [
+            "b37d87ed2a0a65c94ed47558db442b74982f2c86de70e906e942406df6e1a65b",
+            1246930
+        ]
+    },
+    "matematik": {
+        "docx": [
+            "e5665e8ec5e774833ee06730523cd20ead4b1129d98803270ecb81a4f697ffcc",
+            87451
+        ],
+        "pdf": [
+            "d7398b858394fa8f36433ffbb138ba61b0bc89b81ea20472e564c9a0dc11e000",
+            923033
+        ]
+    },
+    "alam_dan_manusia": {
+        "docx": [
+            "bbe7710c5e57ed3392e437e5e87b6d666cd61cd9cb251a0fdf8739bc233dcbca",
+            91388
+        ],
+        "pdf": [
+            "82c631d1056724bc5c5ad1224b76f2c89ee22240ebfc5838436e7e1eddc4609a",
+            780179
+        ]
+    }
+}
+PAGES = {"bahasa_melayu": 56, "matematik": 42, "alam_dan_manusia": 37}
+TABLE = "kp2027_core_transisi_private_rpt"
+
+
+def _candidate_pair(config, subject, opener=None):
+    pins = PINS[subject]
+    base, key = _settings(config)
+    params = dict(subject="eq." + subject, release_state="eq.approved",
+                  select="format,sha256,payload_b64", limit="3")
+    client = opener or build_opener(NoRedirects()).open
+    limit = 2048 + sum(4 * ((n + 2) // 3) for _, n in pins.values())
+    request = Request(base + "/rest/v1/" + TABLE + "?" + urlencode(params), headers=_headers(key))
+    with client(request, timeout=8) as response:
+        if response.status != 200:
+            raise ValueError("Private RPT unavailable")
+        payload = response.read(limit + 1)
+    if len(payload) > limit:
+        raise ValueError("Private RPT response exceeds verified size")
+    rows = json.loads(payload)
+    if not isinstance(rows, list) or len(rows) != 2:
+        raise ValueError("Approved RPT pair unavailable")
+    pair = {}
+    for row in rows:
+        fmt = row["format"]
+        pin, size = pins[fmt]
+        data = b64decode(row["payload_b64"], validate=True)
+        signature = b"%PDF-" if fmt == "pdf" else b"PK\x03\x04"
+        if fmt in pair or row["sha256"] != pin or len(data) != size or not data.startswith(signature) or sha256(data).hexdigest() != pin:
+            raise ValueError("Unverified approved RPT file")
+        pair[fmt] = data
+    return pair
+
+
+def _personalize(pair, subject, fmt, fields):
+    school, teacher, _, logo = fields
+    if not (school or teacher or logo):
+        return pair[fmt]
+    import fitz
+    from web.rpt_approved_cover_20261201 import _fill
+    with fitz.open(stream=pair["pdf"], filetype="pdf") as doc:
+        page = doc[0]
+        if len(doc) != PAGES[subject] or abs(page.rect.width - 841.89) > 2 or abs(page.rect.height - 595.28) > 2:
+            raise ValueError("Unexpected RPT cover geometry")
+        if logo:
+            mid = page.rect.width / 2
+            page.draw_rect(fitz.Rect(mid-32, 73, mid+32, 145), color=None, fill=(1, 1, 1), overlay=True)
+            page.insert_image(fitz.Rect(mid-32, 75, mid+32, 143), stream=logo, keep_proportion=True)
+        _fill(page, (65, 149, page.rect.width-65, 181), school, 20, "center")
+        _fill(page, (348, 406, 607, 433), teacher, 12, "left")
+        if fmt == "pdf":
+            return doc.tobytes(garbage=4, deflate=True)
+        png = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False).tobytes("png")
+    from docx import Document
+    from docx.oxml.ns import qn
+    doc = Document(BytesIO(pair["docx"]))
+    cover = doc.paragraphs[0]._p.xpath(".//a:blip")
+    if len(cover) != 1:
+        raise ValueError("Unexpected RPT Word cover")
+    image = doc.part.related_parts[cover[0].get(qn("r:embed"))]
+    if image.content_type != "image/png":
+        raise ValueError("Unexpected RPT Word cover format")
+    image._blob = png
+    out = BytesIO()
+    doc.save(out)
+    return out.getvalue()
+
+
+def document(config, subject, fmt, fields, *, opener=None):
+    """Unavailable, draft or damaged candidates fall through to the old RPT."""
+    if not isinstance(config, dict) or config.get("account_backend") != "supabase":
+        return None
+    if subject not in PINS or fmt not in PINS[subject]:
+        return None
+    try:
+        return _personalize(_candidate_pair(config, subject, opener), subject, fmt, fields)
+    except Exception:
+        return None
