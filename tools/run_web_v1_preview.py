@@ -442,7 +442,7 @@ def options():
                         try:
                             from web import kssr_rbt_t4_reviewed as rbt4
                             if rbt4.ready(year):
-                                return jsonify(rbt4.choices(None if kind=="units" else str(request.args.get("unit") or "")))
+                                return jsonify(rbt4.choices(None if kind=="units" else str(request.args.get("unit") or ""), year))
                             choices=(list_rbt_units(year) if kind=="units"
                                      else list_rbt_lessons(
                                          year,request.args.get("unit","")))

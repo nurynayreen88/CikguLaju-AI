@@ -1,4 +1,4 @@
-"""Private, manifest-pinned RBT SK Year 4; legacy remains when not approved."""
+"""Private, manifest-pinned RBT SK Years 4–6; legacy remains when not approved."""
 from base64 import b64decode
 from datetime import date
 from hashlib import sha256
@@ -13,23 +13,28 @@ from web.kp2027_pj_private_web import NoRedirects, _headers, _settings
 from web.native_telegram_rph_client import NativeRPHUnavailable
 from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 
-MANIFEST=loads(Path(__file__).with_name("kssr_rbt_t4_reviewed.json").read_text(encoding="utf-8"))
-EDITION,BATCHES=MANIFEST["edition"],MANIFEST["batches"]
-ITEMS={x["no"]:x for x in MANIFEST["lessons"]}
 SOURCE="kssr-rbt-t4-reviewed-files"
 TABLE="kssr_sk_reviewed_rph_private"
-if EDITION!="rbt-sk-t4-kssr-2027-v1" or len(BATCHES)!=8 or sorted(ITEMS)!=[f"{i:03d}" for i in range(1,33)]:
-    raise RuntimeError("Invalid RBT release index")
+BANKS={}
+for year in (4,5,6):
+    data=loads(Path(__file__).with_name(f"kssr_rbt_t{year}_reviewed.json").read_text(encoding="utf-8"))
+    edition,batches=data["edition"],data["batches"]
+    items={x["no"]:x for x in data["lessons"]}
+    if (edition!=f"rbt-sk-t{year}-kssr-2027-v1" or len(batches)!=8
+            or len(data["lessons"])!=32 or sorted(items)!=[f"{i:03d}" for i in range(1,33)]):
+        raise RuntimeError("Invalid RBT release index")
+    BANKS[year]=(edition,batches,items)
 
-def _rows(name=None):
+def _rows(year,name=None):
+    edition,batches,_=BANKS[year]
     from web_v1_telegram_auth_routes import _config
     base,key=_settings(_config())
-    query={"select":"asset_id,payload_bytes,payload_sha256","edition":"eq."+EDITION,
+    query={"select":"asset_id,payload_bytes,payload_sha256","edition":"eq."+edition,
            "approval_status":"eq.approved","limit":"9"}
-    expected=BATCHES
+    expected=batches
     limit=8192
     if name is not None:
-        p=BATCHES[name]
+        p=batches[name]
         limit=4*((p["bytes"]+2)//3)+2048
         expected={name:p}
         query.update(asset_id="eq."+name,limit="2")
@@ -56,33 +61,36 @@ def _rows(name=None):
     return rows
 
 def ready(year):
-    if year!=4:return False
-    try:return len(_rows())==8
+    if type(year) is not int or year not in BANKS:return False
+    try:return len(_rows(year))==8
     except Exception:return False
 
-def selection(unit,lesson):
-    item=ITEMS.get(lesson)
+def selection(unit,lesson,year=4):
+    if type(year) is not int or year not in BANKS:
+        raise NativeRPHUnavailable("Invalid RBT year")
+    item=BANKS[year][2].get(lesson)
     if not item or item["unit"]!=unit:
-        raise NativeRPHUnavailable("Invalid RBT Year 4 selection")
+        raise NativeRPHUnavailable("Invalid RBT selection")
     return item
 
-def choices(unit=None):
+def choices(unit=None,year=4):
+    items=BANKS[year][2]
     if unit is None:
         return [{"value":u,"label":label,"status":"READY"} for u,label in
-                dict((v["unit"],v["unit_label"]) for v in ITEMS.values()).items()]
+                dict((v["unit"],v["unit_label"]) for v in items.values()).items()]
     return [{"value":n,"label":f"PdP {n}: {v['title']}","status":"READY",
              "formats":["word","pdf"],"textbook_ref":""}
-            for n,v in ITEMS.items() if v["unit"]==unit]
+            for n,v in items.items() if v["unit"]==unit]
 
 def _matched(raw,pin,magic):
     if len(raw)!=pin["bytes"] or sha256(raw).hexdigest()!=pin["sha256"] or not raw.startswith(magic):
         raise ValueError("Source pin mismatch")
     return raw
 
-def _asset(item,fmt):
+def _asset(year,item,fmt):
     k=item["batch"]
-    row,=_rows(k)
-    raw=_matched(b64decode(row["payload_b64"],validate=True),BATCHES[k],b"PK\x03\x04")
+    row,=_rows(year,k)
+    raw=_matched(b64decode(row["payload_b64"],validate=True),BANKS[year][1][k],b"PK\x03\x04")
     pin=item["assets"][fmt]
     with ZipFile(BytesIO(raw)) as z:
         info=z.getinfo(f"{item['no']}.{fmt}")
@@ -118,15 +126,16 @@ def personalize(raw,teacher):
 
 def document(selected,fmt):
     try:
-        if (selected["year"],selected["subject"],selected["source"])!=(4,"RBT",SOURCE) or fmt not in ("word","pdf"):
+        year=selected["year"]
+        if (selected["subject"],selected["source"])!=("RBT",SOURCE) or fmt not in ("word","pdf"):
             raise ValueError("Invalid RBT request")
         teacher=selected["teacher"]
-        if not valid_teacher_fields(teacher) or not ready(4):
+        if not valid_teacher_fields(teacher) or not ready(year):
             raise ValueError("Unavailable RBT bank")
-        item=selection(selected["unit"],selected["lesson"])
+        item=selection(selected["unit"],selected["lesson"],year)
         if fmt=="pdf" and not any(teacher.values()):
-            return BytesIO(_asset(item,"pdf"))
-        word=personalize(_asset(item,"docx"),teacher)
+            return BytesIO(_asset(year,item,"pdf"))
+        word=personalize(_asset(year,item,"docx"),teacher)
         if fmt=="word":return BytesIO(word)
         from web.rpt_word_master_remote import convert
         pdf=convert(word,1)
