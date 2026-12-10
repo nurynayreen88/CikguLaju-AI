@@ -103,18 +103,19 @@ SJKC_PINS = {
     },
     "bc_sjkc": {
         "docx": [
-            "cd1137f17db7d59248d44e9040268f6e2fe54eec6e56859353191a4384a20fb9",
-            125450
+            "4141051e39354b14d00e25bddd1ded742dea5c7f32c556ae0e964430fbd54799",
+            140577
         ],
         "pdf": [
-            "9e62be60552cce7267ef5fe4a9ea316cb530ef8c2cab561551a0ea2f2f32b9c8",
-            1024393
+            "8c6d7d4bb702766b927e7707c7aca83905b6046f62c0350a001fac240b7fddd0",
+            1108718
         ]
     }
 }
 PINS.update(SJKC_PINS)
 PAGES.update({"bm_sjkc":41,"bc_sjkc":37})
 SJKC_TABLE = "kp2027_sjkc_transisi_private_rpt"
+BC_BILINGUAL_TABLE = "kp2027_bc_bilingual_transisi_rpt"
 SJKC_ORIGINAL_WORD = {
     "bm_sjkc": "e27ab06ebadbee6f017a7e164214de93b5031da64b1022fc119b3b179ad8ed4b",
     "bc_sjkc": "660cc13641dc1ed65a2ca9c6e52a8965d1ab6f75dad6bf3663413608171fcbef"
@@ -129,7 +130,8 @@ def _candidate_pair(config, subject, opener=None):
                   select="format,sha256,payload_b64", limit="3")
     client = opener or build_opener(NoRedirects()).open
     limit = 2048 + sum(4 * ((n + 2) // 3) for _, n in pins.values())
-    table = (SJKC_TABLE if subject in SJKC_PINS else REVISED_TABLE if subject in REVISED_PINS else TABLE)
+    table = (BC_BILINGUAL_TABLE if subject == "bc_sjkc" else SJKC_TABLE if subject in SJKC_PINS
+             else REVISED_TABLE if subject in REVISED_PINS else TABLE)
     request = Request(base + "/rest/v1/" + table + "?" + urlencode(params), headers=_headers(key))
     with client(request, timeout=8) as response:
         if response.status != 200:
