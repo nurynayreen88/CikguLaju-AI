@@ -1143,6 +1143,10 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <p class="school-picker-empty" role="status" hidden>Tiada subjek sepadan.</p>
  </div>
 </div>
+<section id="partner-word-zip" hidden aria-label="ZIP Word untuk Rakan Pembangun">
+ <button type="button" disabled>Muat turun semua RPH Word (ZIP)</button>
+ <p class="notice" role="status" aria-live="polite"></p>
+</section>
 <button type="button" id="rph-variant-rpt" hidden>Buka RPT 2027</button>
 <button type="button" id="kp2027-bm-legacy-switch" hidden>Bank asal (RPH 5P)</button>
 <label for="kp2027-pilot-group" id="kp2027-pilot-group-label" hidden>Kumpulan</label><select id="kp2027-pilot-group" hidden disabled><option value="" disabled selected>Pilih Kumpulan A / B</option><option value="A">Kumpulan A</option><option value="B">Kumpulan B</option></select>
@@ -4257,6 +4261,7 @@ async function revealErphMenu(){
 <script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
 <script src="/assets/special-activities.js?v=pilihan-subjek-20261117"></script>
 
+<script src="/assets/partner-word-zip.js" defer></script>
 </body>
 </html>
 
