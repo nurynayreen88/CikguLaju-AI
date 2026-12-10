@@ -200,6 +200,7 @@ const ctx={
     if(selector==='meta[name="cikgulaju-math-sjkc-enabled"]')return {content:mathSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-alam-sjkc-enabled"]')return {content:alamSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-tamil-sk-enabled"]')return {content:tamilSkEnabled?"1":"0"};
+    if(selector==='meta[name="cikgulaju-iban-sk-enabled"]')return {content:"0"};
     assert.equal(selector,'meta[name="cikgulaju-pj-sjkc-enabled"]');
     return {content:pjSjkcEnabled?"1":"0"};
   },
