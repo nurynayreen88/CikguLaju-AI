@@ -361,7 +361,10 @@ def options():
                                 list_rbt_units, NativeRPHUnavailable,
                             )
                             try:
-                                if list_rbt_units(year):
+                                from web import kssr_rbt_t4_reviewed as rbt4
+                                if rbt4.ready(year):
+                                    items.append({"value":"RBT","label":"Reka Bentuk dan Teknologi"})
+                                elif list_rbt_units(year):
                                     items.append({"value":"RBT","label":"Reka Bentuk dan Teknologi (DRAF)"})
                             except (NativeRPHUnavailable, ValueError):
                                 pass
@@ -437,6 +440,9 @@ def options():
                         if year not in (4,5,6) or component not in (None,""):
                             return jsonify({"error":"Invalid RBT year/component"}), 400
                         try:
+                            from web import kssr_rbt_t4_reviewed as rbt4
+                            if rbt4.ready(year):
+                                return jsonify(rbt4.choices(None if kind=="units" else str(request.args.get("unit") or "")))
                             choices=(list_rbt_units(year) if kind=="units"
                                      else list_rbt_lessons(
                                          year,request.args.get("unit","")))
