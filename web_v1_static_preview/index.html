@@ -3939,6 +3939,11 @@ function rptWordUrl(entry){
    ?rptKP2027Url(entry,"docx"):null;
  }
  const url=entry?.year?.docx_url;
+ if(entry?.item?.code==="matematik_dpk"){
+  const schoolYear=entry.year?.year;
+  return entry.curriculum==="kssr"&&[2,3].includes(schoolYear)&&entry.year.docx_ready===true&&
+   url==="/api/rpt/2027/all/matematik_dpk/"+schoolYear+".docx"?url:null;
+ }
  if(entry?.curriculum==="ppki"){
   return /^[a-z0-9_]{3,120}_ppki$/.test(entry.item.code)&&Number.isInteger(entry.year.year)&&
    entry.year.year>=2&&entry.year.year<=6&&
