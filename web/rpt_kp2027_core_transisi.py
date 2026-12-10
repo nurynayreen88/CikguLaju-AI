@@ -90,6 +90,38 @@ PINS.update(REVISED_PINS)
 PAGES.update({"bahasa_inggeris_sk":20,"bahasa_arab":20,"pendidikan_islam":15,"pendidikan_moral":15})
 REVISED_TABLE = "kp2027_four_transisi_private_rpt"
 
+SJKC_PINS = {
+    "bm_sjkc": {
+        "docx": [
+            "1b0a912aca8e3cdbcb6ce01ef79b20f10eee0af94e8e7e96f2cba4150cb42825",
+            102058
+        ],
+        "pdf": [
+            "e8ca6721e56b1dd70988992dc940cc8ffb72ddcc9d5b7431cd304a40d7628ff8",
+            947021
+        ]
+    },
+    "bc_sjkc": {
+        "docx": [
+            "4141051e39354b14d00e25bddd1ded742dea5c7f32c556ae0e964430fbd54799",
+            140577
+        ],
+        "pdf": [
+            "8c6d7d4bb702766b927e7707c7aca83905b6046f62c0350a001fac240b7fddd0",
+            1108718
+        ]
+    }
+}
+PINS.update(SJKC_PINS)
+PAGES.update({"bm_sjkc":41,"bc_sjkc":37})
+SJKC_TABLE = "kp2027_sjkc_transisi_private_rpt"
+BC_BILINGUAL_TABLE = "kp2027_bc_bilingual_transisi_rpt"
+SJKC_ORIGINAL_WORD = {
+    "bm_sjkc": "e27ab06ebadbee6f017a7e164214de93b5031da64b1022fc119b3b179ad8ed4b",
+    "bc_sjkc": "660cc13641dc1ed65a2ca9c6e52a8965d1ab6f75dad6bf3663413608171fcbef"
+}
+
+
 
 def _candidate_pair(config, subject, opener=None):
     pins = PINS[subject]
@@ -98,7 +130,8 @@ def _candidate_pair(config, subject, opener=None):
                   select="format,sha256,payload_b64", limit="3")
     client = opener or build_opener(NoRedirects()).open
     limit = 2048 + sum(4 * ((n + 2) // 3) for _, n in pins.values())
-    table = REVISED_TABLE if subject in REVISED_PINS else TABLE
+    table = (BC_BILINGUAL_TABLE if subject == "bc_sjkc" else SJKC_TABLE if subject in SJKC_PINS
+             else REVISED_TABLE if subject in REVISED_PINS else TABLE)
     request = Request(base + "/rest/v1/" + table + "?" + urlencode(params), headers=_headers(key))
     with client(request, timeout=8) as response:
         if response.status != 200:
@@ -163,5 +196,17 @@ def document(config, subject, fmt, fields, *, opener=None):
         return None
     try:
         return _personalize(_candidate_pair(config, subject, opener), subject, fmt, fields)
+    except Exception:
+        return None
+
+
+def sjkc_document(config, subject, fmt, baseline_sha, identity=None, *, opener=None):
+    """No candidate changes a different approved SJKC curriculum body."""
+    if subject not in SJKC_ORIGINAL_WORD or baseline_sha != SJKC_ORIGINAL_WORD[subject]:
+        return None
+    try:
+        from web.kp2027_year1_rpt_personalize import _identity_fields
+        fields = _identity_fields(identity or {}) if subject == "bm_sjkc" else ("", "", "", None)
+        return document(config, subject, fmt, fields, opener=opener)
     except Exception:
         return None
