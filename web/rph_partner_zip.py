@@ -29,7 +29,12 @@ ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1
 MATH_KEY = ("kssr", "2", "MATH")
 MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-2-v1.zip"
 MATH_MORE = {("kssr", str(y), "MATH"): y for y in (3, 4, 5, 6)}
+KP_MATH_KEY = ("kp2027", "1", "MATH_KP2027")
+KP_MATH_PIN = "f9b272aef49207aedd998db942cb5546d1cf4e6143c4196eed84c44030df9efc"
+KP_MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-matematik-sk-tahun-1-v1.zip"
 PACKS = {
+    KP_MATH_KEY: (KP_MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_1_KP2027_Word.zip",
+                  125, 4887457, "57c23b9063e9c91df78ba5386d8207111c1b6d9d255b9006b12caf4a54f07fc9"),
     MATH_KEY: (MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip",
                111, 4381342, "45fd18b276855efbcfbfeb8b55e6ed6850d6c0947171648b02513f57833cfced"),
     KEY: (OBJECT_PATH, FILENAME, 96, 3699158, ARCHIVE_PIN),
@@ -100,6 +105,17 @@ def _math_more_ready(config, year):
             _post(config, "/rest/v1/rpc/cikgulaju_partner_math_more_current", {"p_year": year}) is True)
 
 
+def _kp_math_ready(config):
+    from web import kp2027_math_canary_web as math
+    if os.environ.get(math.FEATURE_FLAG) != "1":
+        return False
+    members = [[n, entry["sp"], entry["word"], entry["pdf"]]
+               for n, entry in sorted((int(n), x) for n, x in math._CATALOG["A"].items())]
+    return (len(members) == 125
+            and sha256(json.dumps(members, separators=(",", ":")).encode()).hexdigest() == KP_MATH_PIN
+            and math.fetch_approved_catalog(config).get("A") == list(range(1, 126)))
+
+
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
@@ -159,7 +175,7 @@ def make_blueprint():
             if year is not None:
                 ready = _math_more_ready(config, year)
             else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready}[selection]
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready}[selection]
                 ready = check(config)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
