@@ -16,9 +16,10 @@ PINS={
     "pdf":"ad9e4c6c135a31ef86030c400e5c21975948129024f0e8a4cdf51dbeba8f810d",
     "docx":"eb0f71c9feba37e08fec222ad20c9efe7184f5f7e8a1496bec5547c08a90edd6",
 }
+TRANSISI_PINS={"pdf":"a91c2b31649b9cb9dda495098510ed05da8ee855e7602ca4556529e99f936f40","docx":"88e06cc8463582c6bcf5e9188b93ecacba979e27773f3991d2ff8c96f223f002"}
 FORMATS={"pdf":"application/pdf","docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}
 
-def _approved_rows(*,with_payload=False):
+def _approved_rows(*,with_payload=False,transisi=False):
     from web_v1_telegram_auth_routes import _config
     from web.kp2027_pj_private_web import _settings,_headers,NoRedirects
     config=_config()
@@ -26,8 +27,12 @@ def _approved_rows(*,with_payload=False):
         raise ValueError("PJ SK storage not configured")
     base,key=_settings(config)
     fields="format,sha256,payload_b64" if with_payload else "format,sha256"
-    q=urlencode({"select":fields,"edition":"eq."+EDITION,"release_state":"eq.approved","limit":"2"})
-    req=Request(base+"/rest/v1/kp2027_pj_30_private_rpt?"+q,headers=_headers(key),method="GET")
+    table="kp2027_pj_transisi_private_rpt" if transisi else "kp2027_pj_30_private_rpt"
+    pins=TRANSISI_PINS if transisi else PINS
+    params={"select":fields,"release_state":"eq.approved","limit":"2"}
+    if not transisi:params["edition"]="eq."+EDITION
+    q=urlencode(params)
+    req=Request(base+"/rest/v1/"+table+"?"+q,headers=_headers(key),method="GET")
     limit=850_000 if with_payload else 2048
     with build_opener(NoRedirects()).open(req,timeout=8) as reply:
         if reply.status!=200:raise ValueError("RPT content unavailable")
@@ -36,7 +41,7 @@ def _approved_rows(*,with_payload=False):
     rows=json.loads(data)
     if not isinstance(rows,list) or len(rows)!=2 or any(not isinstance(row,dict) for row in rows):
         raise ValueError("Approved RPT pair unavailable")
-    if {row.get("format"):row.get("sha256") for row in rows}!=PINS:
+    if {row.get("format"):row.get("sha256") for row in rows}!=pins:
         raise ValueError("RPT registry changed")
     return rows
 
@@ -53,11 +58,18 @@ def enabled():
 
 @lru_cache(maxsize=2)
 def _pair(_period):
+    try:
+        return _verified_pair(transisi=True),20
+    except (OSError,ValueError,TypeError):
+        return _verified_pair(transisi=False),19
+
+def _verified_pair(*,transisi):
+    pins=TRANSISI_PINS if transisi else PINS
     out={}
-    for row in _approved_rows(with_payload=True):
+    for row in _approved_rows(with_payload=True,transisi=transisi):
         fmt=row["format"]
         raw=b64decode(row["payload_b64"],validate=True)
-        if sha256(raw).hexdigest()!=PINS[fmt]:
+        if sha256(raw).hexdigest()!=pins[fmt]:
             raise ValueError("Approved RPT file changed")
         out[fmt]=raw
     return out
@@ -65,7 +77,7 @@ def _pair(_period):
 def document(fmt,identity=None):
     if fmt not in FORMATS or not enabled():
         raise ValueError("PJ SK RPT unavailable")
-    pair=_pair(int(monotonic()//30)); raw=pair[fmt]
+    pair,page_count=_pair(int(monotonic()//30)); raw=pair[fmt]
     if not identity:return raw,False
     from web.kp2027_year1_rpt_personalize import _identity_fields
     school,teacher,_state,logo=_identity_fields(identity)
@@ -74,7 +86,7 @@ def document(fmt,identity=None):
     from web.rpt_approved_cover_20261201 import _fill
     with fitz.open(stream=pair["pdf"],filetype="pdf") as d:
         page=d[0]
-        if len(d)!=19 or abs(page.rect.width-841.89)>2 or abs(page.rect.height-595.28)>2:
+        if len(d)!=page_count or abs(page.rect.width-841.89)>2 or abs(page.rect.height-595.28)>2:
             raise ValueError("Unexpected PJ SK cover geometry")
         if logo:
             mid=page.rect.width/2
