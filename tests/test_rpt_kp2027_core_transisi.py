@@ -89,7 +89,8 @@ def test_sjkc_transition_requires_exact_original(subject):
 def test_sjkc_uses_only_the_approved_sjkc_registry(subject):
     def fetch(req, timeout):
         url = urlsplit(req.full_url)
-        assert url.path == "/rest/v1/" + mod.SJKC_TABLE
+        expected = mod.BC_BILINGUAL_TABLE if subject == "bc_sjkc" else mod.SJKC_TABLE
+        assert url.path == "/rest/v1/" + expected
         assert parse_qs(url.query)["subject"] == ["eq."+subject]
         class Empty(io.BytesIO):
             status = 200
