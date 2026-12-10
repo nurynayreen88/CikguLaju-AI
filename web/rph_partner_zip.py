@@ -32,7 +32,12 @@ MATH_MORE = {("kssr", str(y), "MATH"): y for y in (3, 4, 5, 6)}
 KP_MATH_KEY = ("kp2027", "1", "MATH_KP2027")
 KP_MATH_PIN = "f9b272aef49207aedd998db942cb5546d1cf4e6143c4196eed84c44030df9efc"
 KP_MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-matematik-sk-tahun-1-v1.zip"
+BM_THEME_KEY = ("kp2027", "1", "BM_SK_KP2027")
+BM_THEME_PIN = "a6b8b011aaa840e8718cd95cec9ed9402742c80d27be3d1038d79f8f7e0fd505"
+BM_THEME_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-bm-sk-tahun-1-tema-v1.zip"
 PACKS = {
+    BM_THEME_KEY: (BM_THEME_PATH, "CikguLaju_RPH_Bahasa_Melayu_SK_Tahun_1_KP2027_Bank_Tema_Word.zip",
+                   178, 6859017, "483b6822dc154d7b8fc7002e63cdcc7a8436a5b8229547c2ca89ae1d4be64a39"),
     KP_MATH_KEY: (KP_MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_1_KP2027_Word.zip",
                   125, 4887457, "57c23b9063e9c91df78ba5386d8207111c1b6d9d255b9006b12caf4a54f07fc9"),
     MATH_KEY: (MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip",
@@ -116,6 +121,24 @@ def _kp_math_ready(config):
             and math.fetch_approved_catalog(config).get("A") == list(range(1, 126)))
 
 
+def _bm_theme_ready(config):
+    # Read-only gate: never switch on or substitute an unpublished RPH bank.
+    from web import kp2027_bm_rph_web as web
+    from web import kp2027_bm_rpt_aligned as legacy
+    from web import kp2027_bm_theme_candidate_20261204 as theme
+    from web import kp2027_bm_premium_candidate_20261204 as premium
+    if not web.thematic_enabled() or not legacy.ready():
+        return False
+    inventory = theme.candidate_catalogue()
+    expanded = premium.expanded()
+    expected = list(range(1, 179))
+    if [entry["no"] for entry in inventory] != expected or list(expanded) != expected:
+        return False
+    canonical = [[n, theme.candidate_lesson(n), expanded[n]] for n in expected]
+    return sha256(json.dumps(canonical, ensure_ascii=False, sort_keys=True,
+                             separators=(",", ":")).encode()).hexdigest() == BM_THEME_PIN
+
+
 def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     ans = _post(config, "/storage/v1" + object_path, {"expiresIn": 120})
     raw = ans.get("signedURL") if isinstance(ans, dict) else None
@@ -175,7 +198,7 @@ def make_blueprint():
             if year is not None:
                 ready = _math_more_ready(config, year)
             else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready}[selection]
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready}[selection]
                 ready = check(config)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
