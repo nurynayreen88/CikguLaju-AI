@@ -6,6 +6,7 @@
  const fields=["curriculum","year","subject"].map(k=>document.getElementById(k));
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kp2027/1/ENGLISH_SK_KP2027",[151,"kp2027-english-sk-tahun-1-dk-v1.zip"," (Dokumen Kurikulum)"]],
   ["kp2027/1/BM_SK_KP2027",[178,"kp2027-bm-sk-tahun-1-tema-v1.zip"," (Bank Tema)"]],
   ["kp2027/1/MATH_KP2027",[125,"kp2027-matematik-sk-tahun-1-v1.zip"]],
   ["kssr/3/MATH",[111,"kssr-matematik-sk-tahun-3-v1.zip"]],
