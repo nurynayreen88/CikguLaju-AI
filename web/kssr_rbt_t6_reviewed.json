@@ -1,1 +1,583 @@
-undefined
+{
+  "edition": "rbt-sk-t6-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 285287,
+      "sha256": "10eef465d8c95c73ffcdb743732898716b6201742fcc61882b9cbdf0da410793"
+    },
+    "02": {
+      "bytes": 283533,
+      "sha256": "b78b13c51adaab62bbfb2482b10c7755d2a5bcb6ff949e86cfa20518d9042151"
+    },
+    "03": {
+      "bytes": 284765,
+      "sha256": "1ebb413401cf1155a82cb472e0da5d651e18801b333e340f264989c89c5d62d7"
+    },
+    "04": {
+      "bytes": 284321,
+      "sha256": "0cd0df51e98a54d9ab8618bfd7007ea11971c12475d53e5a9f848c53db866f20"
+    },
+    "05": {
+      "bytes": 285043,
+      "sha256": "de03c434be940d2d93d330dcfbd30fb1469f348b0635faf47e6c867b63e7d52a"
+    },
+    "06": {
+      "bytes": 285032,
+      "sha256": "e06e72cba1df21d3e39be0c8ba1f3a802a1a3ee3efe46333d92334bc85bafb5e"
+    },
+    "07": {
+      "bytes": 283705,
+      "sha256": "3d85217ca9d550cbf99b3b01b013d5c84c1a908a095ae80e0c21b1751a26e39b"
+    },
+    "08": {
+      "bytes": 284111,
+      "sha256": "3ac0c9061126edcda03ee0c5f1954e2a97278ca20715f209cfc631be6c15bee7"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Elemen elektromekanikal",
+      "assets": {
+        "docx": {
+          "bytes": 38113,
+          "sha256": "31697a90fabb3e5d3fbf4ed6098a0d22b2d821201f2f7a25b7bf92b984c6443b"
+        },
+        "pdf": {
+          "bytes": 57198,
+          "sha256": "736ad46bf66b5ea8bf5909dcf10dfd55ec2e62941182d2ab473af89be553f7e8"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Fungsi elemen elektromekanikal",
+      "assets": {
+        "docx": {
+          "bytes": 38104,
+          "sha256": "93728806798fc5258995e558f8416afe5aa46e5ffeacd5c4bcd88c34f28e38da"
+        },
+        "pdf": {
+          "bytes": 57162,
+          "sha256": "8b51743bcec1491451c773a18cde6ecfc2f182f2b785f2a3993dabd33360a550"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Lakaran awal produk elektromekanikal",
+      "assets": {
+        "docx": {
+          "bytes": 38069,
+          "sha256": "e9eda81bc1404ff3d1145c9384a059c714934acc05ef285218a890791cd0f88e"
+        },
+        "pdf": {
+          "bytes": 57543,
+          "sha256": "29113ab6fa9c677942ad7e4131fcf54a14e0bdc11b0d266b8ea02a9bf29eaf33"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Lakaran bermaklumat produk elektromekanikal",
+      "assets": {
+        "docx": {
+          "bytes": 38118,
+          "sha256": "9ff7eeb68db6ca1ccb0f6ea3823169bde2d7697b4d3d3cb284c73944e07fae0c"
+        },
+        "pdf": {
+          "bytes": 56938,
+          "sha256": "64b083b0ebe816c18cc94eba032504e069637a9c745c464e0cd957724d6b75ff"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Menilai kestabilan dan keselamatan lakaran",
+      "assets": {
+        "docx": {
+          "bytes": 38132,
+          "sha256": "2e5efe2922bb7d0d7075c14bf16c307d1bde7a2ce258db0c5578092abd77ffeb"
+        },
+        "pdf": {
+          "bytes": 57155,
+          "sha256": "692bdb4b623819a883f299bdd7ec995b16386092f427407a747b75af3189addc"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Mengesahkan pembaikan lakaran",
+      "assets": {
+        "docx": {
+          "bytes": 38103,
+          "sha256": "b4673f353fa8f098e379585a46cb5e8d872bdf12e591ef7231d376adfadbb85e"
+        },
+        "pdf": {
+          "bytes": 56277,
+          "sha256": "c48eac53d3220858d9004361504652ac822c182283f389aa4ee9ebe24b77be23"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Membina tapak dan pemegang motor",
+      "assets": {
+        "docx": {
+          "bytes": 38091,
+          "sha256": "98f194d3121120565a140f7ac6f199f58248bc6a7f92bc28f997ba5edd10e3e5"
+        },
+        "pdf": {
+          "bytes": 56448,
+          "sha256": "5ff2b31beb118b928a74408177d45ef72c8c381ec2c33a838dea4e810cac2fba"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Memasang modul dan pengadang",
+      "assets": {
+        "docx": {
+          "bytes": 38132,
+          "sha256": "68c87d8f3d1d7401088c70e29d7ca08e7ee90cde739f93fbff05974c3db70ef6"
+        },
+        "pdf": {
+          "bytes": 56675,
+          "sha256": "7c27c325da7663066e86557c9bc0556b684de87b4d5092371fb55524bdc0941e"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Menguji produk elektromekanikal",
+      "assets": {
+        "docx": {
+          "bytes": 38150,
+          "sha256": "0268ba9fb44d823f32f0f7bb9ca7b39d3983a8261f3825e99aec73d419239a1f"
+        },
+        "pdf": {
+          "bytes": 56806,
+          "sha256": "9b84766c0dd57c567936e6a2ccbef3752830b1aa1adf2c768d24a9c6c3668c29"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u01",
+      "unit_label": "Unit 1: Aplikasi Reka Bentuk Teknologi Kejuruteraan",
+      "title": "Pembentangan model elektromekanikal",
+      "assets": {
+        "docx": {
+          "bytes": 38093,
+          "sha256": "1320c33872849900c9caf067459b971c932305011dbebdf83591286b8f8dc74d"
+        },
+        "pdf": {
+          "bytes": 57311,
+          "sha256": "01edc105b12fecd8398379b2aaf79749d7e226d03d0cafa71f99203f0745542e"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Empat elemen sistem robotik",
+      "assets": {
+        "docx": {
+          "bytes": 38100,
+          "sha256": "37d03d69fd37e401140497e1cb09f6532c0849451ce90b4f58985d150276504b"
+        },
+        "pdf": {
+          "bytes": 56905,
+          "sha256": "99aa6539acf3f40003b20bfb61b0d04d54255cbd16d0eae7d760843880d1d008"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Fungsi elemen pada robot",
+      "assets": {
+        "docx": {
+          "bytes": 38111,
+          "sha256": "36925d04deacff718318b21b30391797656437f9179903197c4b31b79e713b29"
+        },
+        "pdf": {
+          "bytes": 56952,
+          "sha256": "437f355c261727e900cf626bef83d91bdac1ed2f1ad1a788ef3cdf4051bab472"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Pemasangan perkakasan robot",
+      "assets": {
+        "docx": {
+          "bytes": 38090,
+          "sha256": "52ff3cc9f8d46abba3676b9a497edfa5f16a799c555e5f452d4e59a023208115"
+        },
+        "pdf": {
+          "bytes": 56985,
+          "sha256": "a4d592d4b5539918fbc6cad1f91f2b2d9eeed747a89bf68706ff9b0996489add"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Lakaran robot pengesan halangan",
+      "assets": {
+        "docx": {
+          "bytes": 38131,
+          "sha256": "c55467af1bc153f38fcc462fdc439e83ee90f9af0bdbba7c04e90b5cac649383"
+        },
+        "pdf": {
+          "bytes": 56930,
+          "sha256": "8501608d7634c6b5ae079962875d22869075679eb1955e4122afb5bf84582c70"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Menilai lakaran robot",
+      "assets": {
+        "docx": {
+          "bytes": 38092,
+          "sha256": "69f98c533e38f6d12c7f3110aed254dd2ae65e329e1da07b3708d0f73afb1e6a"
+        },
+        "pdf": {
+          "bytes": 56643,
+          "sha256": "2f7e7ddc4da0ff6d242ac07bfec8c5d4839d4bf8d4b061df37fdfbd5957a19ca"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Carta alir robot pengesan halangan",
+      "assets": {
+        "docx": {
+          "bytes": 38115,
+          "sha256": "3a9a46395edbbefb5784e746559bf6ae6aff6cb3e2fee29b2926f70c015a8e21"
+        },
+        "pdf": {
+          "bytes": 56716,
+          "sha256": "d57798585c0096cba7c65d6d86248a9f93197fd1356dd687f60ee26a9f31e190"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Atur cara robot berpandukan carta alir",
+      "assets": {
+        "docx": {
+          "bytes": 38114,
+          "sha256": "ddaf5c2a4591a3aae373d17dd4569cc70cf68aa9adf480bac1336ba179679aba"
+        },
+        "pdf": {
+          "bytes": 56790,
+          "sha256": "6003bacab97f8724650bf89b78c203aefc15333ac0cea724577c83e43918ca05"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Binaan robot dan penyambungan perkakasan",
+      "assets": {
+        "docx": {
+          "bytes": 38122,
+          "sha256": "463fc60cf3e657c78ae475915e6a714e25f6a818d7f6d65b1eb113a524c54cac"
+        },
+        "pdf": {
+          "bytes": 56873,
+          "sha256": "1515740cdd0e5dad254e42ca6f87fb97fd872b1750d261128c7791fa1762356d"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Pemindahan skrip dan ujian robot",
+      "assets": {
+        "docx": {
+          "bytes": 38155,
+          "sha256": "61bf4bb7c8c2fd4195103fee23672b379c5db30803650a5884e9a4b1481487ef"
+        },
+        "pdf": {
+          "bytes": 57227,
+          "sha256": "2e4c022236011c653ad3be361044dd1e2b3a6a23967288f8c9cb02d0907f4acd"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u02",
+      "unit_label": "Unit 2: Reka Bentuk Pengaturcaraan",
+      "title": "Rumusan dan pembentangan robot",
+      "assets": {
+        "docx": {
+          "bytes": 38145,
+          "sha256": "8595925b3ceeb9ff4d6e59f04d985b65614443db9013589b131362a9b53a9903"
+        },
+        "pdf": {
+          "bytes": 57376,
+          "sha256": "9ded1188264b53d69525dc09d19be4cda96e04a7b57022503176cb8e470889d0"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Memilih produk berdasarkan situasi",
+      "assets": {
+        "docx": {
+          "bytes": 38067,
+          "sha256": "34378594ea3307ae1a514dae1ddf719170029e7dbcea75c71ccf4c559441e36c"
+        },
+        "pdf": {
+          "bytes": 57062,
+          "sha256": "4011323aadb47c4c7ed0c95cb1fe4f6a51a2640726d110fb3fa134be61355b34"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Gabungan asas teknologi untuk produk",
+      "assets": {
+        "docx": {
+          "bytes": 38149,
+          "sha256": "cf38bd9b862a1cea3c7776b4a9b8a1424baad0222af8deab9820d665265cb81e"
+        },
+        "pdf": {
+          "bytes": 57626,
+          "sha256": "7d81f82cb8d44607d4f1bbe7bbd70537f8a1e17f77e6f3ea613c40b58f229a04"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Lakaran konsep produk",
+      "assets": {
+        "docx": {
+          "bytes": 38084,
+          "sha256": "701ccb40c6d2dd65b1765ce4b31d5fd19a64496df6c76f900f03034092004792"
+        },
+        "pdf": {
+          "bytes": 56946,
+          "sha256": "222881fa5c884b924ff7d9e21ac3780dd1c4ec9b893b6427b713f55839d0081f"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Lakaran terperinci produk",
+      "assets": {
+        "docx": {
+          "bytes": 38071,
+          "sha256": "c674ccded31dc4c991d0d3d38546553cdc35b1c47965873c9af6398cbb27398b"
+        },
+        "pdf": {
+          "bytes": 56810,
+          "sha256": "60d3057f05bd3217d413626651667b4d1b16d31a0a21afe4f3c192638a57f3fa"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Menilai dan menambah baik produk pada lakaran",
+      "assets": {
+        "docx": {
+          "bytes": 38110,
+          "sha256": "8349435e544ea040ed5d8922366290b1fea9f2a7426634bdb7d5be5c600787bd"
+        },
+        "pdf": {
+          "bytes": 56726,
+          "sha256": "4cd195110ff8a446693285c5d08f685683881de7f0a6a30739b7db207e259d66"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Peralatan, bahan, kos dan jadual kerja",
+      "assets": {
+        "docx": {
+          "bytes": 38100,
+          "sha256": "339ae4e72b9a521b83bdf75727c9ebf916eeeaf3a6d174d8afef51a2c896546d"
+        },
+        "pdf": {
+          "bytes": 56832,
+          "sha256": "9bf40e0a68ff3824e98f3864ee354c49a57a9e26706375847db00764c3cb69ab"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Penyediaan kepingan produk",
+      "assets": {
+        "docx": {
+          "bytes": 38044,
+          "sha256": "dca003e1a62baf1fab6687f72f79f972e0a9b9bd30b993bee6167a97e4cdfd05"
+        },
+        "pdf": {
+          "bytes": 56867,
+          "sha256": "b4feedb878c83f7241368d9d8e7de22a5fd8fca70afc680859787a0bf264d4e8"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Pemasangan badan produk",
+      "assets": {
+        "docx": {
+          "bytes": 38079,
+          "sha256": "06f5c333786bad64490bb68c50e9d8a27722220a978868a4e3e6b56cd49f55ba"
+        },
+        "pdf": {
+          "bytes": 56363,
+          "sha256": "a52a52e2df938b808557cadd161ae2fbfae828ee2b38d227947080bcc1411582"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Memasang penutup dan menguji fungsi",
+      "assets": {
+        "docx": {
+          "bytes": 38097,
+          "sha256": "336f7e75cea304f3c19cd4741cd5d6b6ce94e282f32f252ff274ee0bfc62bba3"
+        },
+        "pdf": {
+          "bytes": 56618,
+          "sha256": "9bdba3fa7ecf592572aab4c7675e69f2b0220c9777a8295ba08b5000d9fb8be2"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Ujian akhir dan pembaikan produk",
+      "assets": {
+        "docx": {
+          "bytes": 38117,
+          "sha256": "0bfbdcd9d993b220d0180536c46ed889bc3beac10e8ffc3a7560176e25ea0424"
+        },
+        "pdf": {
+          "bytes": 57293,
+          "sha256": "89b7801873005887688de02e6e982007ee665ee346e41c3ffa403b1e50ab2e5b"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Dokumentasi proses penghasilan",
+      "assets": {
+        "docx": {
+          "bytes": 38076,
+          "sha256": "a8a2a46d793b76499beacb799581e4a09daf54e9e781b6356b910dfa30657d88"
+        },
+        "pdf": {
+          "bytes": 56387,
+          "sha256": "38bff1789444400bd947f390913721ee6d7a655f0bebc588f0cd9b70259694e3"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u03",
+      "unit_label": "Unit 3: Pembangunan Produk",
+      "title": "Pembentangan produk dan dokumentasi",
+      "assets": {
+        "docx": {
+          "bytes": 38098,
+          "sha256": "52758e705a6e10d05d79bff7d78a947ab7b5d0a3a9d44950334124d35daa5ef8"
+        },
+        "pdf": {
+          "bytes": 57148,
+          "sha256": "5d0242a9bfb65831701f0cf5f2dd6d5c27014cb581346f12b1a46f2e929e689f"
+        }
+      },
+      "batch": "08"
+    }
+  ]
+}
