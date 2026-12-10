@@ -66,3 +66,14 @@ def test_unrelated_subject_and_non_supabase_never_request_private_payload(rows):
     assert mod.document(CONFIG, "iban_sk", "pdf", EMPTY, opener=never) is None
     assert mod.document({}, SUBJECT, "pdf", EMPTY, opener=never) is None
     assert mod.document(CONFIG, SUBJECT, "zip", EMPTY, opener=never) is None
+
+@pytest.mark.parametrize("subject", tuple(mod.REVISED_PINS))
+def test_revised_uses_separate_private_registry(subject):
+    def fetch(req, timeout):
+        parsed = urlsplit(req.full_url)
+        assert parsed.path == "/rest/v1/" + mod.REVISED_TABLE
+        assert parse_qs(parsed.query)["subject"] == ["eq."+subject]
+        class Empty(io.BytesIO):
+            status = 200
+        return Empty(b"[]")
+    assert mod.document(CONFIG, subject, "pdf", EMPTY, opener=fetch) is None
