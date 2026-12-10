@@ -2415,8 +2415,10 @@ function kp2027ValidList(numbers,max){
  return Array.isArray(numbers)&&numbers.length<=max&&numbers.every(n=>Number.isInteger(n)&&n>=1&&n<=max)
   &&new Set(numbers).size===numbers.length;
 }
+function kp2027Pj30(){return subject.value==="PJ_KP2027"&&kp2027PilotInventory?.catalogMode==="pj30-single";}
 function kp2027CurrentLessons(){
  if(!kp2027PilotInventory)return [];
+ if(kp2027Pj30())return kp2027PilotInventory.lessons;
  return ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)?(kp2027PilotInventory.groups[kp2027PilotGroup.value]||[]):kp2027PilotInventory.lessons;
 }
 function kp2027ValidEntries(items,approved,max){
@@ -2433,6 +2435,7 @@ function kp2027ValidEntries(items,approved,max){
 }
 function kp2027CurrentEntries(){
  if(!kp2027PilotInventory)return [];
+ if(kp2027Pj30())return kp2027PilotInventory.items;
  return ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)?(kp2027PilotInventory.items[kp2027PilotGroup.value]||[]):kp2027PilotInventory.items;
 }
 // Stable KP2027 source labels, independent of which PdP batches are enabled.
@@ -2455,10 +2458,17 @@ function kp2027BmThematic(){
  return subject.value==="BM_SK_KP2027"&&kp2027PilotInventory?.catalogMode==="bm-theme-v1";
 }
 function kp2027MatchesUnit(entry){
+ if(kp2027Pj30())return true;
  return subject.value==="BM_SK_KP2027"&&!kp2027BmThematic()||entry.unit===unit.value;
 }
 function kp2027DisplayUnits(){
  const entries=kp2027CurrentEntries();
+ if(kp2027Pj30()){
+  resetSelect(unit,"Pilih Unit / Kandungan");showStep(unit,false);
+  showStep(kp2027PilotGroup,false);
+  document.getElementById("kp2027-pilot-group-label").hidden=true;
+  kp2027DisplayPdps();return;
+ }
  // BM RPT interleaves four skills; it has no numbered thematic unit.
  if(subject.value==="BM_SK_KP2027"&&!kp2027BmThematic()){
   resetSelect(unit,"Pilih Unit / Kandungan");showStep(unit,false);
@@ -2482,6 +2492,15 @@ function kp2027DisplayUnits(){
 function kp2027DisplayPdps(){
  const bm=subject.value==="BM_SK_KP2027";
  const entries=kp2027CurrentEntries().filter(kp2027MatchesUnit).sort((a,b)=>a.no-b.no);
+ if(kp2027Pj30()){
+  fillSelect(lesson,entries.map(e=>({value:String(e.no),label:"Minggu "+String(e.week).padStart(2,"0")+" · Lesson "+e.lesson+" — "+e.tajuk})),"Pilih Lesson");
+  showStep(lesson,true);
+  document.getElementById("lesson-label").textContent="Pilih Lesson";
+  resetMaterials();resetRphPreview();
+  catalogStatus.textContent=entries.length+" lesson · 30 minit setiap satu.";
+  updateSelectionHelp("Pilih lesson, kemudian Word atau PDF. Tarikh Kumpulan A dan B ada dalam RPT.");
+  return;
+ }
  fillSelect(lesson,entries.map(e=>({value:String(e.no),
    label:(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(e.no).padStart(3,"0")+" — "+e.tajuk+" • SP "+e.sp+(bm?" • "+(kp2027BmThematic()?e.skill:e.unit):"")})),"Pilih PdP");
  showStep(lesson,(bm&&!kp2027BmThematic())||!!unit.value);
@@ -2932,8 +2951,14 @@ async function loadRphSubject(_event,legacyBank=false){
   catalogStatus.textContent="Memuat senarai PdP yang diluluskan...";
   updateSelectionHelp("Semak Unit dan PdP yang tersedia selepas log masuk.");
   try{
-   const response=await fetch(route+"/available"+(legacyBank&&code==="BM_SK_KP2027"?"?bank=legacy":""),{credentials:"same-origin",cache:"no-store",headers:{Accept:"application/json"}});
-   const data=await response.json().catch(()=>({}));
+   const opts={credentials:"same-origin",cache:"no-store",headers:{Accept:"application/json"}};
+   const legacy=route+"/available"+(legacyBank&&code==="BM_SK_KP2027"?"?bank=legacy":"");
+   let response=await fetch(code==="PJ_KP2027"?route+"/lesson-30/available":legacy,opts);
+   let data=await response.json().catch(()=>({}));
+   if(code==="PJ_KP2027"&&(response.status===404||(response.status===503&&data.code==="PJ30_NOT_READY"))){
+    response=await fetch(legacy,opts);
+    data=await response.json().catch(()=>({}));
+   }
    if(!response.ok)throw Error(data.error||"Senarai PdP tidak tersedia (HTTP "+response.status+").");
    let inventory;
    if(code==="MATH_KP2027"){
@@ -2958,6 +2983,14 @@ async function loadRphSubject(_event,legacyBank=false){
     const thematic=data.catalog_mode==="bm-theme-v1";
     if(thematic&&(!data.items.A.every(e=>/^Tema [1-6]: .+/.test(e.unit)&&["Mendengar","Bertutur","Membaca","Menulis"].includes(e.skill))||new Set(data.items.A.map(e=>e.unit)).size!==6))throw Error("Padanan tema Bahasa Melayu tidak sah.");
     inventory={groups:data.groups,items:data.items,rphVariants:Array.isArray(data.rph_variants)?data.rph_variants:[],fivePGroups:fiveP,catalogMode:thematic?"bm-theme-v1":"legacy",legacyFivePAvailable:data.legacy_five_p_available===true};
+   }else if(code==="PJ_KP2027"&&data.catalog_mode==="pj30-single"){
+    if(data.lessons?.length!==96||!kp2027ValidList(data.lessons,96)||
+       !kp2027ValidEntries(data.items,data.lessons,96)||!data.items.every(e=>
+         Number.isInteger(e.week)&&e.week>=5&&e.week<=40&&[1,2,3].includes(e.lesson)&&
+         e.id==="PJ-SK-T1-2027-M"+String(e.week).padStart(2,"0")+"-L"+e.lesson)||
+       new Set(data.items.map(e=>e.id)).size!==96)
+     throw Error("Padanan 96 lesson Pendidikan Jasmani belum dapat disahkan.");
+    inventory={lessons:data.lessons,items:data.items,catalogMode:"pj30-single"};
    }else if(code==="PJ_KP2027"){
     if(!data.groups||!kp2027ValidList(data.groups.A,64)||!kp2027ValidList(data.groups.B,63)||
        !data.items||!kp2027ValidEntries(data.items.A,data.groups.A,64)||
@@ -3002,7 +3035,7 @@ async function loadRphSubject(_event,legacyBank=false){
     inventory={lessons:data.lessons,items:data.items,catalogMode:data.catalog_mode||"source64",fivePTemplates:data.five_p_templates===true};
    }
    if(revision!==kp2027PilotEpoch||curriculum.value!=="kp2027"||subject.value!==code||year.value!=="1")return;
-   if(["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)){
+   if(inventory.catalogMode!=="pj30-single"&&["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)){
     kp2027ApplySchoolGroup("A"); // Largest source bank, independent of school calendar.
    }
    kp2027PilotInventory=inventory;
@@ -3169,7 +3202,9 @@ async function kp2027DownloadVariant(format,variant){
  const status=document.getElementById("materials-status");
  let teacherPayload;
  try{teacherPayload=kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
- const payload=["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)?{group,lesson:value,format,...teacherPayload}:{lesson:value,format,...teacherPayload};
+ const onePJ=kp2027Pj30();
+ const payload=onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
+  ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)?{group,lesson:value,format,...teacherPayload}:{lesson:value,format,...teacherPayload};
  if(kp2027BmThematic())payload.bank="bm-theme-v1";
  const alam5p=variant==="5p"&&code==="ALAM_KP2027";
  if(alam5p){
@@ -3179,13 +3214,13 @@ async function kp2027DownloadVariant(format,variant){
   if(!kp2027FivePAllowed(code,group,value))return;
   payload.rph_variant="5p";
  }
- if(code==="PJ_KP2027"&&aquaticV2Selected())payload.rph_variant="V2_DARAT";
+ if(code==="PJ_KP2027"&&!onePJ&&aquaticV2Selected())payload.rph_variant="V2_DARAT";
  clearErphDownloadOffer();
  kp2027PilotBusy=true;
  for(const button of kp2027PilotButtons)button.disabled=true;
  status.textContent="Menyediakan fail RPH...";
  try{
-  const response=await fetch(route+(alam5p?"/5p/download":"/download"),{
+  const response=await fetch(route+(onePJ?"/lesson-30/download":alam5p?"/5p/download":"/download"),{
    method:"POST",credentials:"same-origin",cache:"no-store",
    headers:{"Content-Type":"application/json",Accept:"application/octet-stream"},
    body:JSON.stringify(payload)
@@ -3223,6 +3258,7 @@ async function kp2027DownloadVariant(format,variant){
 for(const button of kp2027PilotButtons)
  button.addEventListener("click",()=>{void kp2027DownloadApproved(button.dataset.kp2027Format);});
 function aquaticV2Eligible(){
+ if(kp2027Pj30())return false;
  if(curriculum.value==="kp2027")return year.value==="1"&&subject.value==="PJ_KP2027"&&((kp2027PilotGroup.value==="A"&&Number(lesson.value)===51)||(kp2027PilotGroup.value==="B"&&Number(lesson.value)===50));
  return curriculum.value==="kssr"&&subject.value==="PJPK"&&component.value==="PJ"&&["p-3-PJ-022","p-3-PJ-023","p-4-PJ-026"].includes(lesson.value)&&lesson.value.startsWith("p-"+year.value+"-");
 }

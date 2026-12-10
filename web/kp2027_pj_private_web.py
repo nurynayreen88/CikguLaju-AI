@@ -436,4 +436,59 @@ def create_blueprint():
         if remaining is not None:response.headers['X-RPH-Trial-Remaining']=str(remaining)
         return response
 
+
+    @bp.get('/api/kp2027/sk/tahun-1/pendidikan-jasmani/lesson-30/available')
+    def available_30():
+        from web import kp2027_pj_30_single as single
+        if os.environ.get(FEATURE_FLAG)!='1':return denied('Bahan PJ belum tersedia.',503,'PJ_DISABLED')
+        config,account,error=account_for_request()
+        if error is not None:return error
+        if not single.ready(config):
+            return denied('Senarai 30 minit belum diluluskan.',503,'PJ30_NOT_READY')
+        return jsonify(single.catalogue())
+
+    @bp.post('/api/kp2027/sk/tahun-1/pendidikan-jasmani/lesson-30/download')
+    def download_30():
+        from web import kp2027_pj_30_single as single
+        if os.environ.get(FEATURE_FLAG)!='1':return denied('Bahan PJ belum tersedia.',503,'PJ_DISABLED')
+        if request.headers.get('Origin')!=ORIGIN:return denied('Permintaan perlu dibuat dari Web CikguLaju.',403,'ORIGIN_REQUIRED')
+        if not request.is_json or not 0<(request.content_length or 0)<=1400:
+            return denied('Pilihan PdP tidak sah.',400,'INVALID_REQUEST')
+        data=request.get_json(silent=True)
+        if (not isinstance(data,dict) or not {'lesson_id','format'}.issubset(data)
+            or set(data)-{'lesson_id','format'}-EXTRA_FIELDS):
+            return denied('Pilih satu lesson dan satu format.',400,'INVALID_SELECTION')
+        try: it=single.selection(data['lesson_id'],data['format'])
+        except single.Unavailable:return denied('Lesson PJ belum tersedia.',404,'LESSON_NOT_AVAILABLE')
+        config,account,error=account_for_request()
+        if error is not None:return error
+        if not single.ready(config):
+            return denied('Senarai 30 minit belum diluluskan.',503,'PJ30_NOT_READY')
+        paid=has_active_paid_access(account)
+        if not paid:
+            free=account.get('free_remaining')
+            if type(free) is not int or not 0<=free<=10:
+                return denied('Baki janaan percuma tidak dapat disahkan.',503,'TRIAL_UNVERIFIED')
+            if free==0:return denied('10 janaan percuma telah habis.',403,'FREE_TRIAL_EXHAUSTED')
+        fmt=data['format']
+        try:
+            word,pdf=single.private_pair(config,it['id'],fmt)
+            doc=single.render_pair(word,pdf,fmt,{k:data[k] for k in EXTRA_FIELDS if k in data})
+        except TeacherFieldError as exc:return denied(str(exc),400,'INVALID_TEACHER_FIELDS')
+        except single.Unavailable:return denied('Fail PJ belum dapat disahkan.',503,'PJ_ASSET_UNAVAILABLE')
+        remaining=None
+        if not paid:
+            try:
+                result=authorize_rendered_document(account,account['telegram_user_id'],doc,
+                    config['supabase_url'],config['supabase_key'],debit=debit_shared_trial)
+            except Exception:return denied('Semakan kuota tidak dapat dipastikan; sila semak baki.',503,'TRIAL_CHARGE_UNCONFIRMED')
+            if not result['allowed']:return denied('Kuota RPH percuma telah habis.',403,'FREE_TRIAL_EXHAUSTED')
+            remaining=result['remaining']
+        ext,mime=single.FORMATS[fmt]
+        response=send_file(BytesIO(doc),mimetype=mime,as_attachment=True,
+                           download_name=it['id']+'.'+ext,conditional=False)
+        if remaining is not None:response.headers['X-RPH-Trial-Remaining']=str(remaining)
+        return response
+
     return bp
+
