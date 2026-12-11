@@ -168,7 +168,9 @@ def clean_profile(form):
     school_fields = {"school_code", "district_name"}
     accepted = (PROFILE_KEYS, PROFILE_KEYS | {"avatar_code"},
                 PROFILE_KEYS | school_fields,
-                PROFILE_KEYS | school_fields | {"avatar_code"})
+                PROFILE_KEYS | school_fields | {"avatar_code"},
+                PROFILE_KEYS | school_fields | {"manual_school"},
+                PROFILE_KEYS | school_fields | {"manual_school", "avatar_code"})
     if not isinstance(form, dict) or set(form) not in accepted:
         raise ProfileValidation("Maklumat profil tidak lengkap")
     name = _validated_name(form["display_name"], 100, "Nama guru", required=True).upper()
@@ -204,6 +206,10 @@ def clean_profile(form):
             raise ProfileValidation("Pilih negeri, PPD dan sekolah bersama-sama")
         values["school_code"] = code or None
         values["district_name"] = district or None
+    if "manual_school" in form:
+        if form["manual_school"] is not True or not school or code or district or any(c in school for c in "<>"):
+            raise ProfileValidation("Taip nama sekolah sendiri tanpa kod sekolah atau PPD")
+        values["manual_school"] = True
     if avatar_code is not None:
         values["avatar_code"] = avatar_code
     return values, _version(form["version"])
@@ -384,10 +390,14 @@ def save_profile(url, key, uid, form, *, opener=None):
     record = _profile_record(url, key, uid, opener=opener)
     if version != ((record or {}).get("updated_at") or ""):
         raise ProfileConflict("Maklumat telah dikemas kini. Muat semula")
-    # New picker submissions can never forge a full school name or attach a
-    # real school code to a different PPD/negeri. Legacy unchanged text is
-    # preserved so pre-existing teacher profiles are not destructively reset.
-    if "school_code" in values:
+    # A manual name is for this teacher's profile only, never a directory
+    # identity. The explicit opt-in leaves ordinary and legacy saves intact.
+    manual_school = values.pop("manual_school", False)
+    if manual_school:
+        values["school_name"] = values["school_name"].upper()
+        if len(values["school_name"]) > 160:
+            raise ProfileValidation("Nama sekolah terlalu panjang")
+    elif "school_code" in values:
         code = values["school_code"]
         if code:
             same_school = bool(
