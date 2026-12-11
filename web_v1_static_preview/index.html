@@ -3002,25 +3002,19 @@ year.addEventListener("change",async()=>{
   fillSelect(subject,Object.entries(kp2027PkSubjectNames).filter(([value])=>value!==piDurationCode&&value!==pmReferenceCode).map(([value,label])=>({value,label})),"Pilih Subjek");
   showStep(subject,true);updateSelectionHelp("Pilih subjek Pendidikan Khas Tahun 1.");
   void (async()=>{
+   const current=()=>revision===subjectLoadRevision&&isPkYearOne()&&year.value==="1";
    try{
-    const res=await fetch(kp2027PilotRoutes[piDurationCode]+"/available",{credentials:"same-origin",cache:"no-store",redirect:"error"});
-    if(!res.ok||revision!==subjectLoadRevision||!isPkYearOne()||year.value!=="1")return;
-    const data=await res.json();
-    if(revision!==subjectLoadRevision||!isPkYearOne()||year.value!=="1"||
-       data.subject!==kp2027PkSubjectNames[piDurationCode]||data.items?.length!==192||
-       String(data.duration_options)!=="30,60")return;
-    addAvailablePkSubject(piDurationCode,data.subject);
-   }catch(_error){}
-  })();
-  void (async()=>{
-   try{
-    const res=await fetch(kp2027PilotRoutes[pmReferenceCode]+"/available",{credentials:"same-origin",cache:"no-store",redirect:"error"});
-    if(!res.ok||revision!==subjectLoadRevision||!isPkYearOne()||year.value!=="1")return;
-    const data=await res.json();
-    if(revision!==subjectLoadRevision||!isPkYearOne()||year.value!=="1"||
-       data.stream!=="pendidikan-khas"||data.curriculum!=="kp2027"||data.year!==1||
-       data.subject!==kp2027PkSubjectNames[pmReferenceCode]||!pmValidReference(data))return;
-    addAvailablePkSubject(pmReferenceCode,data.subject);
+    const response=await fetch("/api/pendidikan-khas/kp2027/tahun-1/rujukan/optional-subjects",{credentials:"same-origin",cache:"no-store",redirect:"error"});
+    if(!response.ok||!current())return;
+    const data=await response.json();
+    if(!current()||data.stream!=="pendidikan-khas"||data.curriculum!=="kp2027"||data.year!==1||
+       !Array.isArray(data.subjects)||data.subjects.length>2)return;
+    for(const candidate of data.subjects){
+     const code=candidate?.code;
+     const count=code===piDurationCode?192:code===pmReferenceCode?19:0;
+     if(count&&candidate.count===count&&candidate.label===kp2027PkSubjectNames[code])
+      addAvailablePkSubject(code,candidate.label);
+    }
    }catch(_error){}
   })();
   return;
