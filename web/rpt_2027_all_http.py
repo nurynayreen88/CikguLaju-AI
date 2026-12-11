@@ -550,6 +550,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
     bp=Blueprint("all_rpt_2027_pdf",__name__)
     from web.calendar_2027_download import install_routes
     install_routes(bp,_account)
+    from web import rpt_adm_ppki_kp2027 as adm_ppki
+    adm_ppki.install(bp, lambda: _account(), lambda account: _has_paid_access(account))
     @bp.after_request
     def private_cache(response):
         response.headers["Cache-Control"]="no-store, private"
@@ -739,6 +741,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 data["subjects"].append(entry)
                 for key in ("total_rpt", "available_rpt", "total_display_choices"):
                     data[key] += len(entry["years"])
+        if adm_ppki.enabled():
+            data["subjects"].append(adm_ppki.catalog_entry(paid))
         return jsonify(data)
 
     @bp.get("/api/rpt/2027/kp2027/tahun-1/gabungan/<subject>.<fmt>")
