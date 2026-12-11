@@ -1,0 +1,24 @@
+name: Matematik PPKI Tahun 4 native menu
+on:
+  push:
+    branches: [codex/ppki-math-t4-native-20261212]
+  pull_request:
+    paths:
+      - 'web/ppki_math_t4*'
+      - 'tests/test_ppki_math_t4_menu.py'
+      - '.github/workflows/ppki-math-t4-menu.yml'
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile web/ppki_math_t4_release.py web/ppki_math_t4_teacher_fields.py tools/run_web_production.py
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium --only-shell
+      - run: python tests/test_ppki_math_t4_menu.py
