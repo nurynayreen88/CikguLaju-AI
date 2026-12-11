@@ -1,9 +1,9 @@
 {
-  "edition": "alam-dan-manusia-ppki-kp2027-t1-b01-b02",
+  "edition": "alam-dan-manusia-ppki-kp2027-t1-b01-b03",
   "academic_status": "Cadangan pelaksanaan; padanan dengan edisi akhir DK BPK belum disahkan berasingan.",
   "archive": {
-    "bytes": 749845,
-    "sha256": "2dc8cd2a12e9f29279bf14570c52badb1b8f86804270ee29fdb78617cfc5a97d"
+    "bytes": 1565780,
+    "sha256": "5059e9ba9b02cb6636719e731c0a191620dc8fec848d4ced44ae11bf5a3091af"
   },
   "items": [
     {
@@ -82,6 +82,90 @@
       "field": "Diri Saya dan Keluarga",
       "title": "Kad penghargaan keluarga",
       "suggested_week": 11
+    },
+    {
+      "id": 12,
+      "sp": "2.1.1",
+      "field": "Segar dan Ceria",
+      "title": "Rutin menjaga kesihatan",
+      "suggested_week": 12
+    },
+    {
+      "id": 13,
+      "sp": "2.1.2",
+      "field": "Segar dan Ceria",
+      "title": "Cara menjaga kebersihan diri",
+      "suggested_week": 12
+    },
+    {
+      "id": 14,
+      "sp": "2.1.3",
+      "field": "Segar dan Ceria",
+      "title": "Amali cuci tangan",
+      "suggested_week": 13
+    },
+    {
+      "id": 15,
+      "sp": "2.1.4",
+      "field": "Segar dan Ceria",
+      "title": "Lagu rutin cuci tangan",
+      "suggested_week": 13
+    },
+    {
+      "id": 16,
+      "sp": "2.1.5",
+      "field": "Segar dan Ceria",
+      "title": "Gerak ikut lirik rutin bersih",
+      "suggested_week": 14
+    },
+    {
+      "id": 17,
+      "sp": "2.1.6",
+      "field": "Segar dan Ceria",
+      "title": "Poster mini kebersihan diri",
+      "suggested_week": 14
+    },
+    {
+      "id": 18,
+      "sp": "2.1.7",
+      "field": "Segar dan Ceria",
+      "title": "Waktu hidangan utama",
+      "suggested_week": 15
+    },
+    {
+      "id": 19,
+      "sp": "2.1.8",
+      "field": "Segar dan Ceria",
+      "title": "Mengapa perlu hidangan utama",
+      "suggested_week": 15
+    },
+    {
+      "id": 20,
+      "sp": "2.1.9",
+      "field": "Segar dan Ceria",
+      "title": "Bina model makanan sihat",
+      "suggested_week": 16
+    },
+    {
+      "id": 21,
+      "sp": "2.1.10",
+      "field": "Segar dan Ceria",
+      "title": "Lagu makanan membekal tenaga",
+      "suggested_week": 16
+    },
+    {
+      "id": 22,
+      "sp": "2.1.11",
+      "field": "Segar dan Ceria",
+      "title": "Postur selamat dalam aktiviti harian",
+      "suggested_week": 18
+    },
+    {
+      "id": 23,
+      "sp": "2.1.12",
+      "field": "Segar dan Ceria",
+      "title": "Tidur dan rehat mencukupi",
+      "suggested_week": 18
     }
   ],
   "files": {
@@ -172,6 +256,102 @@
     "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-1.1.11.pdf": {
       "bytes": 51068,
       "sha256": "48a9245fc6e409103524b56fa276dfd577896ef8c8ae36520ba6f89d3baf6976"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.1.docx": {
+      "bytes": 38034,
+      "sha256": "5ffc1a917222989ffeb175a1164601886d0833c441d1a90d3aac4e4d3da94a88"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.1.pdf": {
+      "bytes": 50778,
+      "sha256": "f9ec8f01e7d1cab8f540d65514d57ce3be8aeedb01d4e0b22f70f53b6c17c2c6"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.2.docx": {
+      "bytes": 38086,
+      "sha256": "c9449397d4648a9110028aa756abebe25962a5c24ff4b7d93ab41874e725ef88"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.2.pdf": {
+      "bytes": 50760,
+      "sha256": "841910ad3e6ec6e13688cad32357df6203097305bcd6dc032d0fdc08bd0edfba"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.3.docx": {
+      "bytes": 38107,
+      "sha256": "06acc9b2e96c27dc21c1e6ccdbdb1f8e5dc0d606ec56d80afe3d16629c91e696"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.3.pdf": {
+      "bytes": 50745,
+      "sha256": "2e60ef20bb58c876201a96f042906a3fd410fa835af32b51a2e603b75c7794ed"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.4.docx": {
+      "bytes": 38109,
+      "sha256": "a2a290e8c8ebe90b78e3f473e6d2316346a9f8e394ba740deb76b1ce030b15b5"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.4.pdf": {
+      "bytes": 51228,
+      "sha256": "30892db7852f69c9003a59958235576acbcc986faab45c8f5019cc5aed3870cb"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.5.docx": {
+      "bytes": 38103,
+      "sha256": "7b822c9950b434ead8773ca3b4db2b640bf9e8dad5be8b95dfed5edbc3634c27"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.5.pdf": {
+      "bytes": 50894,
+      "sha256": "cc4aeae98c14bdd9dce62e88d377ada0247e0c731c2dfcf3761b63348f961443"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.6.docx": {
+      "bytes": 38085,
+      "sha256": "6a811302a687c9b79d53ea5244b8ef715761c1fd1c796e1ddc7a296fdd2b8e54"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.6.pdf": {
+      "bytes": 50896,
+      "sha256": "ce4cfdcdca827634e157a8ad322485ae67885bb4fd6f44e2eaf3ae69daa71cdf"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.7.docx": {
+      "bytes": 38056,
+      "sha256": "71b397119501e5cba18c950397fe9773bc08247a71420a03b6eb160e4e5b756a"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.7.pdf": {
+      "bytes": 51141,
+      "sha256": "50ee1355a37b0f93920907216d70fed1515e4e6313da39d871cec56d0cca7dc5"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.8.docx": {
+      "bytes": 38098,
+      "sha256": "363914d6871709af0cccaf7388d3df5214035261b70d797572be35c4810ad7c9"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.8.pdf": {
+      "bytes": 50934,
+      "sha256": "c77055ad60d8b2431d5c361cd703877d91bfde962c2ccd74832140e39f3033c2"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.9.docx": {
+      "bytes": 38087,
+      "sha256": "c1fb3ec7fe34636587f9c51ac5104bc96ee79d0c1596a3ba67d4a0b8a3167c76"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.9.pdf": {
+      "bytes": 50622,
+      "sha256": "31a65aaf5fdc35a922cede507762a54091559c79ec7d0ceadae9f5576d9fb11b"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.10.docx": {
+      "bytes": 38121,
+      "sha256": "cb057748c184279f6946ecdb708706f32b108746b334eb60c5e06cbc35bd26ab"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.10.pdf": {
+      "bytes": 51124,
+      "sha256": "3a846d25e3ff3c36157250d97ec7293901520ed10e4a31d2394f031d846a4d50"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.11.docx": {
+      "bytes": 38105,
+      "sha256": "2146c03bf68fa0097bd453eff66a94589bc7692e4263024dc64334212cadde0d"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.11.pdf": {
+      "bytes": 50601,
+      "sha256": "7fecb1531bc033455414879936794d96beb01f95bcf9b8d5eaf1271849b0736f"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.12.docx": {
+      "bytes": 38065,
+      "sha256": "4713ea0d888561796459986071d8e39d5a5f9c50233b4d7ffd8031e7d9224636"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.12.pdf": {
+      "bytes": 50775,
+      "sha256": "1ac605ad155f4973544d7a11a3d3eae14b04161186fe5d285b9b7752dde6a9a5"
     }
   }
 }

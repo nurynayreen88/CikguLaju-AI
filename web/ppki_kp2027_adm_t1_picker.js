@@ -1,8 +1,10 @@
 (() => {
   "use strict";
   const api="/api/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia";
-  const get=id=>document.getElementById(id), status=get("status"), field=get("field"), lesson=get("lesson");
-  const buttons=Array.from(document.querySelectorAll("button[data-fmt]"));
+  const root=document.getElementById("adm-picker-root");
+  if(!root)return;
+  const get=id=>root.querySelector("#adm-"+id), status=get("status"), field=get("field"), lesson=get("lesson");
+  const buttons=Array.from(root.querySelectorAll("button[data-fmt]"));
   let rows=[],working=false;
   const msg=s=>{status.textContent=s};
   function refreshWeek(){
@@ -23,8 +25,8 @@
       if(!r.ok){msg(r.status===401?"Sila log masuk di halaman utama CikguLaju.":"Bahan belum tersedia.");return;}
       const j=await r.json();
       if(j.stream!=="pendidikan-khas"||j.curriculum!=="kp2027"||j.year!==1||j.subject!=="Alam dan Manusia"||!Array.isArray(j.items))return msg("Katalog tidak tersedia.");
-      rows=j.items.filter(x=>Number.isInteger(x.id)&&x.id>0&&x.id<=11&&typeof x.field==="string"&&typeof x.title==="string"&&typeof x.sp==="string");
-      if(rows.length!==11)return msg("Katalog belum lengkap.");
+      rows=j.items.filter(x=>Number.isInteger(x.id)&&x.id>0&&x.id<=23&&typeof x.field==="string"&&typeof x.title==="string"&&typeof x.sp==="string");
+      if(rows.length!==23)return msg("Katalog belum lengkap.");
       field.replaceChildren(new Option("Pilih bidang…",""),...Array.from(new Set(rows.map(x=>x.field))).map(x=>new Option(x,x)));
       get("rpt").hidden=!j.rpt_pdf;get("pdf-rpt").href="/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.pdf";
       get("word-rpt").hidden=!j.rpt_word;get("word-rpt").href="/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.docx";
@@ -51,5 +53,8 @@
     }catch{msg("Muat turun terganggu. Semak folder muat turun dan baki janaan.");}
     finally{working=false;refreshWeek();}
   });
-  main();
+  const section=root.closest("details");
+  if(!section){void main();return;}
+  function onOpen(){if(!section.open)return;section.removeEventListener("toggle",onOpen);void main();}
+  section.addEventListener("toggle",onOpen);onOpen();
 })();
