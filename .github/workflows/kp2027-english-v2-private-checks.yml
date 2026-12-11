@@ -12,7 +12,7 @@ on:
       - 'web_v1_static_preview/index.html'
       - '.github/workflows/kp2027-english-v2-private-checks.yml'
   push:
-    branches: [staging/kp2027-english-v2-private-release-20261204]
+    branches: [staging/kp2027-english-v2-private-release-20261204, codex/bright-minds-word-without-pdf-20261212]
 permissions:
   contents: read
 jobs:

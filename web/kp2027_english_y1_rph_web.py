@@ -216,8 +216,12 @@ def create_blueprint(*, v2=False, sjk=False):
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
             fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
-            word,pdf=(compact_sjk.render_pair(number,fields,config) if sjk else text_book.render_pair(number,fields,config) if v2 else render_pair(number,fields))
-            output=word if fmt=="word" else pdf
+            if v2 and fmt=="word":
+                output=text_book.render_word(number,fields,config)
+            else:
+                word,pdf=(compact_sjk.render_pair(number,fields,config) if sjk else
+                          text_book.render_pair(number,fields,config) if v2 else render_pair(number,fields))
+                output=word if fmt=="word" else pdf
         except TeacherFieldError as exc:
             return error(str(exc),400,"INVALID_TEACHER_FIELDS")
         except Exception:

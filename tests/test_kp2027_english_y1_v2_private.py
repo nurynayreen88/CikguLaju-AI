@@ -81,5 +81,59 @@ class ReviewedOverlayReleaseTests(unittest.TestCase):
                 self.assertEqual(result.headers["Cache-Control"],"no-store, private")
                 debit.assert_not_called()
 
+class BrightMindsWordDeliveryTests(unittest.TestCase):
+    def test_word_does_not_require_pdf_and_formats_share_one_preparation(self):
+        with patch.object(v2,"_prepare_word",return_value=(b"master",["lesson"])) as prepare, \
+             patch("web.rpt_word_master_remote.convert",side_effect=TimeoutError("converter busy")) as convert:
+            self.assertEqual(v2.render_word(1,{},{}),b"master")
+            prepare.assert_called_once_with(1,{}, {})
+            convert.assert_not_called()
+            with self.assertRaises(TimeoutError):
+                v2.render_pair(1,{}, {})
+            convert.assert_called_once_with(b"master",1,timeout=22)
+
+    def test_paid_and_trial_use_word_route_only_after_authorization(self):
+        from flask import Flask
+        from web import kp2027_english_y1_rph_web as route
+        app=Flask(__name__)
+        app.register_blueprint(route.create_blueprint(v2=True))
+        c=app.test_client()
+        url="/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2/download"
+        cfg={"account_backend":"supabase","CIKGULAJU_WEB_SESSION_SECRET":"test-only",
+             "supabase_url":"https://example.invalid","supabase_key":"test-only"}
+        acct={"telegram_user_id":123,"authenticated":True,"free_remaining":2}
+        headers={"Origin":route.ORIGIN}
+        fields={"teacher_class":"1 Bestari"}
+        with patch.dict("os.environ",{v2.FLAG:"1"}), patch.object(route,"_config",return_value=cfg), \
+             patch.object(route,"verify_session_ticket",return_value=None) as auth, \
+             patch.object(route,"_lookup",return_value=acct), patch.object(route,"has_active_paid_access",return_value=True) as paid, \
+             patch.object(v2,"render_word",return_value=b"PK master") as word, \
+             patch.object(v2,"render_pair",side_effect=TimeoutError("converter busy")) as pair, \
+             patch.object(route,"authorize_rendered_document",return_value={"allowed":True,"remaining":1}) as debit:
+            self.assertEqual(c.post(url,headers=headers,json={"lesson":1,"format":"word"}).status_code,401)
+            word.assert_not_called();debit.assert_not_called()
+            auth.return_value=123
+            self.assertEqual(c.post(url,json={"lesson":1,"format":"word"}).status_code,403)
+            word.assert_not_called()
+            result=c.post(url,headers=headers,json={"lesson":1,"format":"word",**fields})
+            self.assertEqual((result.status_code,result.data),(200,b"PK master"))
+            self.assertIn(".docx",result.headers["Content-Disposition"])
+            self.assertEqual(result.headers["Cache-Control"],"no-store, private")
+            word.assert_called_once_with(1,fields,cfg)
+            pair.assert_not_called();debit.assert_not_called()
+            paid.return_value=False
+            result=c.post(url,headers=headers,json={"lesson":1,"format":"pdf"})
+            self.assertEqual(result.status_code,503)
+            debit.assert_not_called()
+            word.side_effect=ValueError("unavailable master")
+            self.assertEqual(c.post(url,headers=headers,json={"lesson":1,"format":"word"}).status_code,503)
+            debit.assert_not_called()
+            word.side_effect=None
+            result=c.post(url,headers=headers,json={"lesson":1,"format":"word"})
+            self.assertEqual(result.status_code,200)
+            self.assertEqual(result.headers["X-RPH-Trial-Remaining"],"1")
+            self.assertEqual(debit.call_args.args[:3],(acct,123,b"PK master"))
+
+
 if __name__=="__main__":
     unittest.main()
