@@ -552,6 +552,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
     install_routes(bp,_account)
     from web import rpt_adm_ppki_kp2027 as adm_ppki
     adm_ppki.install(bp, lambda: _account(), lambda account: _has_paid_access(account))
+    from web import rpt_pengurusan_kehidupan_ppki_kp2027 as pk_rpt
+    pk_rpt.install(bp, lambda: _account(), lambda account: _has_paid_access(account))
     @bp.after_request
     def private_cache(response):
         response.headers["Cache-Control"]="no-store, private"
@@ -743,6 +745,8 @@ def create_all_rpt_blueprint(*,root=ROOT):
                     data[key] += len(entry["years"])
         if adm_ppki.enabled():
             data["subjects"].append(adm_ppki.catalog_entry(paid))
+        if pk_rpt.enabled():
+            data["subjects"].append(pk_rpt.catalog_entry(paid))
         return jsonify(data)
 
     @bp.get("/api/rpt/2027/kp2027/tahun-1/gabungan/<subject>.<fmt>")

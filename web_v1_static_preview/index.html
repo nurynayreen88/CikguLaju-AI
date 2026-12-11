@@ -3966,8 +3966,8 @@ function rptKP2027DownloadName(entry,fmt){
  return code?"RPT_KP2027_T1_"+code+"_KUMPULAN_AB_GABUNGAN_2027."+fmt:null;
 }
 const admPkRptCode="alam_dan_manusia_kp2027_ppki";
-const admPkRptPath="/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.";
-function isAdmPkRpt(entry){return entry?.item.code===admPkRptCode&&entry.year.year===1&&entry.curriculum==="ppki";}
+const pkNewRptPaths=Object.freeze({[admPkRptCode]:"/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.",pengurusan_kehidupan_kp2027_ppki:"/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/pengurusan-kehidupan/rpt."});
+function isAdmPkRpt(entry){return !!entry&&Object.hasOwn(pkNewRptPaths,entry.item.code)&&entry.year.year===1&&entry.curriculum==="ppki";}
 function rptCanDownload(entry){
  if(!entry)return false;
  const {year}=entry;
@@ -3978,7 +3978,7 @@ function rptCanDownload(entry){
 }
 function rptDirectPdfUrl(entry){
  if(!rptCanDownload(entry))return null;
- if(isAdmPkRpt(entry))return admPkRptPath+"pdf";
+ if(isAdmPkRpt(entry))return pkNewRptPaths[entry.item.code]+"pdf";
  if(rptKP2027Choice(entry))return rptKP2027Url(entry,"pdf");
  // KP2027, PPKI, and free KSSR PDFs are already served as attachments.
  // Paid KSSR retains the verified client-side cover personalization.
@@ -3991,7 +3991,7 @@ function rptWordUrl(entry){
  // The visible link is supplementary: server checks the signed account as well.
  // Paid means founder / rakan pembangun or an active paid subscription.
  if(rptCatalog?.personalizationAllowed!==true)return null;
- if(isAdmPkRpt(entry))return entry.year.docx_ready===true&&entry.year.docx_download_enabled===true?admPkRptPath+"docx":null;
+ if(isAdmPkRpt(entry))return entry.year.docx_ready===true&&entry.year.docx_download_enabled===true?pkNewRptPaths[entry.item.code]+"docx":null;
  if(rptKP2027Choice(entry)){
   return entry.year.docx_ready===true&&entry.year.docx_download_enabled===true
    ?rptKP2027Url(entry,"docx"):null;
