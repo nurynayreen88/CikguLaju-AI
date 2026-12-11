@@ -23,6 +23,9 @@ with sync_playwright() as p:
    path=urlsplit(route.request.url).path
    if path.startswith('/api/auth/telegram/session'):
     route.fulfill(json=dict(rph_access_mode='paid',display_name='Guru Ujian'))
+   elif path.endswith('/rujukan/optional-subjects'):
+    rows=[dict(code='PI_PK_RUJUKAN',label=pi_label,count=192),dict(code='PM_PK_RUJUKAN',label=manifest['label'],count=19)]
+    route.fulfill(json=dict(stream='pendidikan-khas',curriculum='kp2027',year=1,subjects=rows if available else []))
    elif path.endswith('/rujukan/pendidikan-moral/available'):
     route.fulfill(status=200 if available else 404,json=inventory if available else {})
    elif path.endswith('/rujukan/pendidikan-islam-bertempoh/available'):
@@ -44,7 +47,7 @@ with sync_playwright() as p:
   page.locator('[data-web-view=rph]').click()
   page.select_option('#rph-stream','pendidikan-khas')
   page.select_option('#curriculum','ppki_kp2027')
-  with page.expect_response('**/rujukan/pendidikan-moral/available'):
+  with page.expect_response('**/rujukan/optional-subjects'):
    page.select_option('#year','1')
   expect(page.locator('#subject option[value="PI_PK_KP2027"]')).to_have_count(1)
   expect(page.locator('#subject option[value="PM_PK_RUJUKAN"]')).to_have_count(int(available))
