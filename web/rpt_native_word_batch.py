@@ -164,7 +164,7 @@ def eligible_dlp(subject,year,*,root):
     if not enabled():
         return False
     from rpt_2027.dlp.documents import document_path
-    from tools.build_rpt_dlp_native_20261126 import PINS as dlp_pins
+    from web.rpt_dlp_native_pins import PINS as dlp_pins
     try:
         expected=dlp_pins.get(f"{subject}:{year}")
         path=document_path(subject,year,root=Path(root)/"dlp")

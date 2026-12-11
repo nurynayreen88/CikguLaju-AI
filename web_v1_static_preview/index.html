@@ -2101,6 +2101,7 @@ function showWebView(name,{record=true}={}){
  if(name==="account")window.cikgulajuProgressLoad?.();
  if(name==="chat")window.cikgulajuOwnChatLoad?.();
  if(name==="transisi")window.cikgulajuTransisiPanelLoad?.();
+ if(name==="rpt")void ensureRptCatalog();
  return true;
 }
 function alternateClick(event){
@@ -2170,7 +2171,6 @@ function waitForWebScripts(){
    applyRphAccount(account);
    void revealErphMenu();
    loadTeacherProfile();
-   loadRptCatalog();
    loadTeacherClasses();
    const requestedMenu=menuFromAddress();
    const referral=window.cikgulajuReferralInit?.();
@@ -3959,7 +3959,7 @@ const rptStatus=document.getElementById("rpt-status");
 const rptCurricula=[
  ["kssr","KSSR"],["kp2027","KP2027"],["ppki","Pendidikan Khas"]
 ];
-let rptCatalog=null;
+let rptCatalog=null,rptCatalogPending=null;
 let rptDownloading=false;
 
 function rptCurriculumFor(subject,year){
@@ -3994,8 +3994,12 @@ async function refreshCalendar2027(){
   note.textContent="Muat turun terus tanpa menggunakan kuota RPH.";
  }catch(error){note.textContent="Kalendar belum dapat dimuatkan. Sila cuba semula.";}
 }
+function ensureRptCatalog(){
+ if(rptCatalog)return Promise.resolve();
+ if(!rptCatalogPending)rptCatalogPending=loadRptCatalog().finally(()=>{rptCatalogPending=null;});
+ return rptCatalogPending;
+}
 async function loadRptCatalog(){
- void refreshCalendar2027();
  rptCatalog=null;
  resetRptSelect(rptCurriculum,"Memuatkan katalog…");
  resetRptSelect(rptYear,"Pilih kurikulum dahulu");
@@ -4233,7 +4237,7 @@ rptSubject.addEventListener("change",()=>{
 });
 window.openScheduledRpt=async function(code, targetYear){
  showWebView("rpt");
- if(!rptCatalog)await loadRptCatalog();
+ await ensureRptCatalog();
  const entry=rptCatalog?.entries.find(({item,year})=>item.code===code&&year.year===targetYear);
  if(!entry){
   rptStatus.textContent="RPT untuk subjek dan tahun ini belum tersedia.";

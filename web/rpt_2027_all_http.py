@@ -463,22 +463,23 @@ def catalog_data(*,root=ROOT, allowed=True, personalization_allowed=False):
         subjects.append({"code":code,"label":label,"years":entries})
     dlp_count = 0
     for code, label in DLP_SUBJECTS.items():
-        entries = [
-            {
+        entries = []
+        for year in PUBLISHED_YEARS:
+            if document_path(code, year, root=Path(root) / "dlp") is None:
+                continue
+            editable = bool(personalization_allowed and native_word.eligible_dlp(code,year,root=root))
+            entries.append({
                 "year": year,
                 "pdf_ready": True,
                 "status": "TERSEDIA",
                 "download_enabled": bool(allowed),
                 "note": f"Year {year} SK · Group A and Group B",
-                "docx_ready":bool(personalization_allowed and native_word.eligible_dlp(code,year,root=root)),
-                "word_paid_only":True,
-                "docx_url":f"/api/rpt/2027/all/{code}/{year}.docx" if personalization_allowed and native_word.eligible_dlp(code,year,root=root) else None,
+                "docx_ready": editable,
+                "word_paid_only": True,
+                "docx_url": f"/api/rpt/2027/all/{code}/{year}.docx" if editable else None,
                 "is_draft": False,
                 "year_label": f"Year {year}",
-            }
-            for year in PUBLISHED_YEARS
-            if document_path(code, year, root=Path(root) / "dlp") is not None
-        ]
+            })
         if entries:
             subjects.append({"code": code, "label": f"{label} (DLP)", "years": entries})
             dlp_count += len(entries)
