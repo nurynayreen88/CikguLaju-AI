@@ -115,6 +115,8 @@ from web.kp2027_arabic_y1_rph_web import create_blueprint as create_kp2027_arabi
 app.register_blueprint(create_kp2027_arabic_rph())
 from web.kp2027_pi_y1_rph_web import create_blueprint as create_kp2027_pi_rph, check_production as check_kp2027_pi_rph
 app.register_blueprint(create_kp2027_pi_rph())
+from web.ppki_kp2027_pi_t1_release import create_blueprint as create_ppki_kp2027_pi_t1
+app.register_blueprint(create_ppki_kp2027_pi_t1())
 # Converter probes are scheduled by the serial coordinator below.
 
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.

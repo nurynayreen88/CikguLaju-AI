@@ -1132,7 +1132,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   </div>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
-<h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH PDF, RPH Word, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
+<h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Aliran dan kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH PDF, RPH Word, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
+<label for="rph-stream">Aliran</label><select id="rph-stream"><option value="">Pilih Aliran</option><option value="perdana">Perdana</option><option value="pendidikan-khas">Pendidikan Khas</option></select>
+<section id="ppki-kp2027-year-one" class="rph-guide" aria-label="KP2027 Pendidikan Khas Tahun 1" hidden>
+ <h3>KP2027 Pendidikan Khas · Tahun 1</h3>
+ <p>RPT dan 31 RPH Jawi Pendidikan Islam.</p>
+ <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/pendidikan-islam">Buka Pendidikan Islam Tahun 1</a></p>
+</section>
 <label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
 <label for="subject" id="subject-label" hidden>Subjek</label><select id="subject" hidden disabled><option value="">Pilih Tahun dahulu</option></select>
@@ -2618,7 +2624,7 @@ function selectCurriculum(){
  resetSelect(subject,"Pilih Tahun dahulu");
  resetCurriculumChoices();
  catalogStatus.textContent="";
- updateSelectionHelp(curriculum.value==="ppki"?"KSSR Pendidikan Khas (Masalah Pembelajaran) — pilih Tahun 2–6. KP2027 Pendidikan Khas Tahun 1 belum tersedia.":years.length?"Pilih Tahun.":"Mula dengan memilih kurikulum.");
+ updateSelectionHelp(curriculum.value==="ppki"?"KSSR Pendidikan Khas (Masalah Pembelajaran) — pilih Tahun 2–6. Untuk KP2027 Tahun 1, buka pautan Pendidikan Islam di atas.":years.length?"Pilih Tahun.":"Mula dengan memilih kurikulum.");
 }
 async function loadOptions(kind,extra={}){
  const params=new URLSearchParams({kind,year:year.value,...extra});
@@ -2887,7 +2893,30 @@ window.prepareRphFromToday=async function(slot,dateIso,inlineHost=null){
  }finally{todayPrepareBusy=false;}
 };
 
-curriculum.addEventListener("change",selectCurriculum);
+const rphStream=document.getElementById("rph-stream");
+const ppkiKp2027Card=document.getElementById("ppki-kp2027-year-one");
+function streamFor(value){return value==="ppki"?"pendidikan-khas":value==="kssr"||value==="kp2027"?"perdana":"";}
+function syncMaterialsStream(){
+ const selected=rphStream.value;
+ ppkiKp2027Card.hidden=selected!=="pendidikan-khas";
+ for(const option of curriculum.options){
+  option.hidden=Boolean(selected&&option.value&&streamFor(option.value)!==selected);
+  if(option.value==="ppki")option.textContent=selected==="pendidikan-khas"?"KSSR Pendidikan Khas":"Pendidikan Khas";
+ }
+}
+rphStream.addEventListener("change",()=>{
+ if(curriculum.value&&streamFor(curriculum.value)!==rphStream.value){
+  curriculum.value="";
+  selectCurriculum();
+ }
+ syncMaterialsStream();
+});
+curriculum.addEventListener("change",()=>{
+ const picked=streamFor(curriculum.value);
+ if(picked)rphStream.value=picked;
+ syncMaterialsStream();
+ selectCurriculum();
+});
 year.addEventListener("change",async()=>{
  resetKp2027Pilot();
  const targetYear=year.value, choice=curriculum.value;
