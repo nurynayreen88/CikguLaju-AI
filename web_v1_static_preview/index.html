@@ -2805,16 +2805,14 @@ function bmUnitPdpItems(topicLists){
  return [...unique.values()].sort((a,b)=>a.pdp_no-b.pdp_no);
 }
 async function loadBmUnitPdps(targetYear,targetTheme,targetUnit,unchanged){
- const topics=await loadOptions("bm-topics",{subject:"BM",theme:targetTheme,unit:targetUnit});
+ catalogStatus.textContent="Memuatkan senarai PdP…";
+ const params=new URLSearchParams({kind:"bm-unit-pdp",year:targetYear,subject:"BM",theme:targetTheme,unit:targetUnit});
+ const response=await fetch("/api/options?"+params.toString(),{credentials:"same-origin",cache:"no-store"});
  if(!unchanged())return;
- const lists=[];
- // Fetch in small batches; retain original verified topic and PdP tokens.
- for(let offset=0;offset<topics.length;offset+=4){
-  const chunk=topics.slice(offset,offset+4).filter(t=>t.value!=null&&t.label);
-  const results=await Promise.all(chunk.map(async t=>({topic:String(t.value),items:await loadOptions("bm-pdp",{subject:"BM",theme:targetTheme,unit:targetUnit,topic:String(t.value)})})));
-  if(!unchanged())return;
-  lists.push(...results);
- }
+ if(!response.ok)throw new Error("Senarai PdP belum tersedia (HTTP "+response.status+").");
+ const {topics,topicLists:lists}=await response.json();
+ if(!unchanged())return;
+ if(!Array.isArray(topics)||!Array.isArray(lists))throw new Error("Format katalog BM tidak sah.");
  fillSelect(topic,topics,"Pilih Tajuk");showStep(topic,false);
  const items=bmUnitPdpItems(lists);
  fillSelect(lesson,items,"Pilih PdP");showStep(lesson,true);
