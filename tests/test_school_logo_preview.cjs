@@ -42,6 +42,7 @@ const canvas = {
 let currentImage;
 const context = {
   AbortController, URLSearchParams, schoolChoiceField, schoolLogoSelectionImage,
+  manualSchoolMode: () => false, schoolManualOption: {}, schoolDirectoryOption: {},
   schoolLogoFile: {files: []}, schoolLogoAutoButton: {}, schoolLogoSelectionStatus: {hidden: true},
   profileForm, profileMessage, schoolLogoUpload: {}, profileSaveButton: {}, schoolLogoStatus:{},
   profileSaving: false, schoolLogoSaving: false, timetableSaving: false, timetableImportSaving: false,
