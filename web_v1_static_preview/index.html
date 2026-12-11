@@ -1139,7 +1139,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
  <p>RPT dan 31 RPH Jawi Pendidikan Islam.</p>
  <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/pendidikan-islam">Buka Pendidikan Islam Tahun 1</a></p>
 </section>
-<label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">KSSR Pendidikan Khas</option></select>
+<label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
 <label for="subject" id="subject-label" hidden>Subjek</label><select id="subject" hidden disabled><option value="">Pilih Tahun dahulu</option></select>
 <div id="rph-subject-search" class="school-picker-combo" hidden>
@@ -2899,8 +2899,10 @@ function streamFor(value){return value==="ppki"?"pendidikan-khas":value==="kssr"
 function syncMaterialsStream(){
  const selected=rphStream.value;
  ppkiKp2027Card.hidden=selected!=="pendidikan-khas";
- for(const option of curriculum.options)
+ for(const option of curriculum.options){
   option.hidden=Boolean(selected&&option.value&&streamFor(option.value)!==selected);
+  if(option.value==="ppki")option.textContent=selected==="pendidikan-khas"?"KSSR Pendidikan Khas":"Pendidikan Khas";
+ }
 }
 rphStream.addEventListener("change",()=>{
  if(curriculum.value&&streamFor(curriculum.value)!==rphStream.value){
