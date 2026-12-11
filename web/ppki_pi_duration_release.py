@@ -2,6 +2,10 @@
 import json,re
 from pathlib import Path
 from functools import lru_cache
+from hashlib import sha256
+from time import monotonic
+from urllib.parse import quote
+from urllib.request import build_opener, Request
 from web.ppki_pi_duration_options import InvalidSelection, Lesson, resolve, duration_from_schedule
 
 SLUG="pendidikan-islam-bertempoh"
@@ -33,6 +37,59 @@ def manifest():
              or type(a['bytes']) is not int or not 0<a['bytes']<=21_000_000):
             raise ValueError("Unsafe archive entry.")
     return obj
+
+
+CONTROL="kp27-pi-sesi/preview-publication.json"
+_control_cache=(0.0,None,None)
+
+@lru_cache(maxsize=1)
+def manifest_digest():
+    return sha256(RELEASE.read_bytes()).hexdigest()
+
+def parse_publication(raw, expected_digest):
+    if not isinstance(raw,bytes) or not 0<len(raw)<=512:
+        return None
+    try:
+        doc=json.loads(raw)
+    except (ValueError,UnicodeError):
+        return None
+    if type(doc) is not dict or doc.get("manifest_sha256")!=expected_digest:
+        return None
+    mode=doc.get("mode")
+    if mode=="live" and set(doc)=={"manifest_sha256","mode"}:
+        return ("live",None)
+    uid=doc.get("reviewer_id")
+    if (mode=="preview" and set(doc)=={"manifest_sha256","mode","reviewer_id"}
+        and type(uid) is int and 0<uid<2**63):
+        return ("preview",uid)
+    return None
+
+def publication(cfg):
+    """Read the exact edition's private release marker, or fail closed."""
+    from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
+    global _control_cache
+    if manifest() is None or not cfg or cfg.get("account_backend")!="supabase":
+        return None
+    try:
+        base,key=_server_settings(cfg)
+        digest=manifest_digest()
+        cache_key=(base,digest)
+        end,last,current=_control_cache
+        if last==cache_key and monotonic()<end:
+            return current
+        headers={"apikey":key,"Accept":"application/json","Cache-Control":"no-store"}
+        if not key.startswith("sb_secret_"):
+            headers["Authorization"]="Bearer "+key
+        obj=quote(CONTROL,safe="")
+        url=f"{base}/storage/v1/object/authenticated/cikgulaju-materials/{obj}"
+        with build_opener(NoRedirects()).open(Request(url,headers=headers),timeout=4) as res:
+            raw=res.read(513) if res.status==200 else b""
+        value=parse_publication(raw,digest)
+    except Exception:
+        value=None
+    if "cache_key" in locals():
+        _control_cache=(monotonic()+4,cache_key,value)
+    return value
 
 
 def selection(obj, payload):
