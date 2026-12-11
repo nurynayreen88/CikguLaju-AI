@@ -7,6 +7,7 @@ class _RequestBmSource:
     def __init__(self, source):
         self._source = source
         self.list_bm_themes = lru_cache(maxsize=4)(source.list_bm_themes)
+        self.list_bm_units = lru_cache(maxsize=4)(source.list_bm_units)
         self.list_bm_topics = lru_cache(maxsize=4)(source.list_bm_topics)
 
     def __getattr__(self, name):
