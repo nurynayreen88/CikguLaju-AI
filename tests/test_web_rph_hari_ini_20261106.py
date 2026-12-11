@@ -495,7 +495,7 @@ class DailyTimetableRouteTests(TestCase):
             unauthenticated=(jsonify({"error":"login"}),401)
         with patch("web.rph_hari_ini_web._auth",
                    return_value=(None,None,unauthenticated)),patch(
-                   "web.rph_hari_ini_web.get_schedule") as schedule:
+                   "web.rph_hari_ini_web.get_profile_and_schedule") as schedule:
             reply=self.client.get("/api/web/rph/hari-ini")
         self.assertEqual(reply.status_code,401)
         schedule.assert_not_called()
@@ -503,8 +503,8 @@ class DailyTimetableRouteTests(TestCase):
     def test_get_uses_authenticated_uid_shared_schedule_and_kl_date(self):
         with patch("web.rph_hari_ini_web._auth",return_value=(self.conf,123,None)),patch(
             "web.rph_hari_ini_web.malaysia_today",return_value=date(2026,11,6)),patch(
-            "web.rph_hari_ini_web.get_profile",return_value={"state_name":"Selangor"}) as profile,patch(
-            "web.rph_hari_ini_web.get_schedule",return_value=EXAMPLE) as schedule,patch(
+            "web.rph_hari_ini_web.get_profile_and_schedule",
+            return_value=({"state_name":"Selangor"}, EXAMPLE)) as snapshot,patch(
             "web.rph_hari_ini_web.read_progress",return_value=[]) as progress:
             reply=self.client.get("/api/web/rph/hari-ini")
         self.assertEqual(reply.status_code,200)
@@ -512,8 +512,7 @@ class DailyTimetableRouteTests(TestCase):
         self.assertEqual(reply.json["date"],"2026-11-06")
         self.assertTrue(reply.json["progress_editable"])
         progress.assert_called_once_with(self.conf,123,"2026-11-06")
-        profile.assert_called_once_with(self.conf["supabase_url"],self.conf["supabase_key"],123)
-        schedule.assert_called_once_with(self.conf["supabase_url"],self.conf["supabase_key"],123)
+        snapshot.assert_called_once_with(self.conf["supabase_url"],self.conf["supabase_key"],123)
         self.assertEqual(reply.headers["Cache-Control"],"no-store, private")
 
     def test_dlp_year4_day_and_week_pick_from_the_native_catalogue(self):
@@ -531,7 +530,8 @@ class DailyTimetableRouteTests(TestCase):
         ]}
         with ExitStack() as stack:
             for name, value in {"_auth": (self.conf, 123, None), "get_schedule": schedule,
-                                "get_profile": {"state_name": "Pahang"}, "read_progress": [],
+                                "get_profile": {"state_name": "Pahang"},
+                                "get_profile_and_schedule": ({"state_name": "Pahang"}, schedule), "read_progress": [],
                                 "malaysia_today": target}.items():
                 stack.enter_context(patch("web.rph_hari_ini_web." + name, return_value=value))
             save = stack.enter_context(patch("web.rph_hari_ini_web.save_completion"))
@@ -637,7 +637,8 @@ class DailyTimetableRouteTests(TestCase):
         ]}
         with ExitStack() as stack:
             for name, value in {"_auth": (self.conf, 123, None), "get_schedule": schedule,
-                                "get_profile": {"state_name": "Pahang"}, "malaysia_today": target,
+                                "get_profile": {"state_name": "Pahang"},
+                                "get_profile_and_schedule": ({"state_name": "Pahang"}, schedule), "malaysia_today": target,
                                 "read_progress": [], "read_progress_summary": {}}.items():
                 stack.enter_context(patch("web.rph_hari_ini_web." + name, return_value=value))
             save = stack.enter_context(patch("web.rph_hari_ini_web.save_completion"))
@@ -705,8 +706,8 @@ class DailyTimetableRouteTests(TestCase):
             self.assertEqual(self.client.get(path).status_code, 401)
         with ExitStack() as stack:
             mocks = {name: stack.enter_context(patch("web.rph_hari_ini_web." + name, return_value=value))
-                     for name, value in {"_auth": (self.conf, 123, None), "get_schedule": EXAMPLE,
-                                         "get_profile": {"state_name": "Selangor"}, "read_progress": [],
+                     for name, value in {"_auth": (self.conf, 123, None),
+                                         "get_profile_and_schedule": ({"state_name": "Selangor"}, EXAMPLE), "read_progress": [],
                                          "malaysia_today": date(2026, 11, 6)}.items()}
             self.assertEqual(self.client.get(path + "?uid=456").status_code, 400)
             self.assertEqual(self.client.get(path + "?date=2026-11-06&date=2026-11-07").status_code, 400)
@@ -716,8 +717,8 @@ class DailyTimetableRouteTests(TestCase):
         self.assertEqual(response.json["count"], 4)
         self.assertEqual(response.json["date"], "2026-11-06")
         self.assertEqual(response.json["start"], "2026-11-02")
-        for name in ("get_profile", "get_schedule"):
-            mocks[name].assert_called_once_with(self.conf["supabase_url"], self.conf["supabase_key"], 123)
+        mocks["get_profile_and_schedule"].assert_called_once_with(
+            self.conf["supabase_url"], self.conf["supabase_key"], 123)
         self.assertEqual({call.args[2] for call in mocks["read_progress"].call_args_list},
                          {"2026-11-05", "2026-11-06"})
 
@@ -730,7 +731,8 @@ class DailyTimetableRouteTests(TestCase):
         target = "2027-01-06"
         with ExitStack() as stack:
             for name, value in {"_auth": (self.conf, 123, None), "get_schedule": schedule,
-                                "get_profile": {"state_name": "Pahang"}, "read_progress": [],
+                                "get_profile": {"state_name": "Pahang"},
+                                "get_profile_and_schedule": ({"state_name": "Pahang"}, schedule), "read_progress": [],
                                 "malaysia_today": date(2027, 1, 6)}.items():
                 stack.enter_context(patch("web.rph_hari_ini_web." + name, return_value=value))
             stack.enter_context(patch("web.native_telegram_integrated_english_client.integrated_enabled",

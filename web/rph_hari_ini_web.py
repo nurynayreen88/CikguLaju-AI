@@ -24,7 +24,7 @@ from web.rph_today_progress import (
 )
 from web.teacher_profile_routes import _auth, _body
 from web.teacher_profile_store import (
-    ProfileUnavailable, ProfileValidation, TIME, get_profile, get_schedule,
+    ProfileUnavailable, ProfileValidation, TIME, get_profile, get_profile_and_schedule, get_schedule,
 )
 from web.unified_rph_web import SUBJECT_LABELS
 from web.school_day_calendar import calendar_available, calendar_notice, is_weekend, school_closure
@@ -449,8 +449,7 @@ def hari_ini():
         except (ValueError, TypeError):
             return jsonify({"error":"Format tarikh mestilah DD/MM/YYYY melalui pemilih tarikh"}),400
     try:
-        profile = get_profile(config["supabase_url"],config["supabase_key"],uid)
-        schedule = get_schedule(config["supabase_url"],config["supabase_key"],uid)
+        profile, schedule = get_profile_and_schedule(config["supabase_url"], config["supabase_key"], uid)
         result = day_payload(profile, schedule, target, today=today, sjkc_catalogue=sjkc.available,
                              sjkt_catalogue=sjkt.available)
     except ProfileValidation as exc:
@@ -493,8 +492,7 @@ def minggu_ini():
     except ValueError:
         return jsonify({"error": "Format tarikh tidak sah"}), 400
     try:
-        profile = get_profile(config["supabase_url"], config["supabase_key"], uid)
-        schedule = get_schedule(config["supabase_url"], config["supabase_key"], uid)
+        profile, schedule = get_profile_and_schedule(config["supabase_url"], config["supabase_key"], uid)
         result = week_payload(profile, schedule, target, today=today, sjkc_catalogue=sjkc.available,
                              sjkt_catalogue=sjkt.available)
     except ProfileValidation as exc:

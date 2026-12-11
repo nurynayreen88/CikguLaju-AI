@@ -313,7 +313,10 @@ def _flatten_timetable(rows):
 
 
 def get_profile(url, key, uid, *, opener=None):
-    record = _profile_record(url, key, uid, opener=opener)
+    return _profile_from_record(_profile_record(url, key, uid, opener=opener))
+
+
+def _profile_from_record(record):
     if record is None:
         return {"display_name": "Cikgu", "school_name": "",
                 "state_name": "", "district_name": "", "school_code": "",
@@ -337,7 +340,16 @@ def get_profile(url, key, uid, *, opener=None):
 
 
 def get_schedule(url, key, uid, *, opener=None):
+    return _schedule_from_record(url, key, uid, _profile_record(url, key, uid, opener=opener), opener=opener)
+
+
+def get_profile_and_schedule(url, key, uid, *, opener=None):
+    """Load a fresh, shared profile snapshot for one authenticated request."""
     record = _profile_record(url, key, uid, opener=opener)
+    return _profile_from_record(record), _schedule_from_record(url, key, uid, record, opener=opener)
+
+
+def _schedule_from_record(url, key, uid, record, *, opener=None):
     if record is None:
         return {"entries": [], "version": ""}
     classes = _class_records(record)
