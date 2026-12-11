@@ -2826,6 +2826,11 @@ function fillSelect(el,items,label){
   label:option.text,value:option.value
  })));
 }
+function addAvailablePkSubject(code,label){
+ if([...subject.options].some(o=>o.value===code))return;
+ subject.add(new Option(label,code));
+ rphSubjectPicker.update([...subject.options].slice(1).map(o=>({label:o.text,value:o.value})),true);
+}
 async function fillForSelection(el,kind,extra,label,unchanged){
  const items=await loadOptions(kind,extra);
  if(!unchanged())return false;
@@ -3006,8 +3011,7 @@ year.addEventListener("change",async()=>{
     if(revision!==subjectLoadRevision||!isPkYearOne()||year.value!=="1"||
        data.subject!==kp2027PkSubjectNames[piDurationCode]||data.items?.length!==192||
        String(data.duration_options)!=="30,60")return;
-    const o=document.createElement("option");o.value=piDurationCode;o.textContent=data.subject;
-    subject.append(o);rphSubjectPicker.sync();
+    addAvailablePkSubject(piDurationCode,data.subject);
    }catch(_error){}
   })();
   void (async()=>{
@@ -3018,8 +3022,7 @@ year.addEventListener("change",async()=>{
     if(revision!==subjectLoadRevision||!isPkYearOne()||year.value!=="1"||
        data.stream!=="pendidikan-khas"||data.curriculum!=="kp2027"||data.year!==1||
        data.subject!==kp2027PkSubjectNames[pmReferenceCode]||!pmValidReference(data))return;
-    const o=document.createElement("option");o.value=pmReferenceCode;o.textContent=data.subject;
-    subject.append(o);rphSubjectPicker.sync();
+    addAvailablePkSubject(pmReferenceCode,data.subject);
    }catch(_error){}
   })();
   return;
@@ -3933,8 +3936,9 @@ function initSearchableSelect(control,searchPlaceholder,optionLabel=row=>row.lab
   }
 
   return {
-    update(rows) {
+    update(rows,preserveOpen=false) {
       items=rows;
+      if(preserveOpen&&!menu.hidden&&!control.disabled){filter();return;}
       sync();
     },
     sync,
