@@ -119,6 +119,8 @@ from web.ppki_kp2027_pi_t1_release import create_blueprint as create_ppki_kp2027
 app.register_blueprint(create_ppki_kp2027_pi_t1())
 from web.ppki_kp2027_adm_t1_release import create_blueprint as create_ppki_kp2027_adm_t1
 app.register_blueprint(create_ppki_kp2027_adm_t1())
+from web.ppki_kp2027_reference_v1 import create_blueprint as create_ppki_kp2027_reference_v1
+app.register_blueprint(create_ppki_kp2027_reference_v1())
 # Converter probes are scheduled by the serial coordinator below.
 
 # KP2027 PJ Tahun 1: 127 validated source RPH Word/PDF; privately secured.
