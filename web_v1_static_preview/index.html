@@ -1138,7 +1138,16 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
  <h3>KP2027 Pendidikan Khas · Tahun 1</h3>
  <p>RPT dan 31 RPH Jawi Pendidikan Islam.</p>
  <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/pendidikan-islam">Buka Pendidikan Islam Tahun 1</a></p>
- <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia">Buka RPH dan RPT Alam dan Manusia Tahun 1</a></p>
+ <details id="adm-picker-details" style="margin-top:1rem">
+ <summary>Alam dan Manusia Tahun 1: RPH dan RPT</summary>
+ <div id="adm-picker-root" style="padding:.75rem 0">
+  <p>23 RPH meliputi Diri Saya dan Keluarga serta Segar dan Ceria. Padanan dengan edisi akhir Dokumen Kurikulum BPK belum disahkan berasingan.</p>
+  <p id="adm-status" role="status" aria-live="polite">Menyemak akses dan ketersediaan dokumen…</p>
+<section id="adm-rpt" hidden aria-labelledby="adm-rpt-title"><h2 id="adm-rpt-title">Rancangan Pengajaran Tahunan</h2><p>Satu dokumen untuk Kumpulan A dan B.</p><div class="actions"><a class="btn" id="adm-pdf-rpt">Muat turun PDF</a><a class="btn" id="adm-word-rpt" hidden>Muat turun Word</a></div><p id="adm-upsell" class="small" hidden>Word RPT tersedia untuk akaun berbayar yang aktif.</p></section>
+<section id="adm-rph" hidden aria-labelledby="adm-rph-title"><h2 id="adm-rph-title">Rancangan Pengajaran Harian</h2><label for="adm-field">Bidang</label><select id="adm-field"></select><label for="adm-lesson">Tajuk / Standard Pembelajaran</label><select id="adm-lesson"></select><p id="adm-week" class="small"></p><div class="actions"><button type="button" data-fmt="pdf">Muat turun PDF</button><button type="button" data-fmt="docx">Muat turun Word</button></div><p class="small">RPH dimuat turun satu demi satu. Peraturan janaan dan akses akaun kekal sama.</p></section>
+ </div>
+ </details>
+ <script defer src="/assets/ppki-kp2027-adm-t1-picker.js"></script>
 </section>
 <label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
