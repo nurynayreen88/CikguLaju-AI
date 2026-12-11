@@ -1,0 +1,104 @@
+name: Manual school profile smoke
+on:
+  push:
+    branches: [codex/profil-nama-dan-logo-sekolah-manual-20261211]
+permissions:
+  contents: read
+jobs:
+  teacher-profile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tests/test_manual_school_profile_20261211.py
+      - run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - run: |
+          python - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit, parse_qs
+          import struct, zlib
+          from playwright.sync_api import sync_playwright, expect
+
+          root='http://cikgulaju-test.local'
+          web=Path('web_v1_static_preview')
+          html=(web/'index.html').read_text()
+          files={p.name:p for p in web.rglob('*.js')}
+          saved=dict(display_name='Cikgu Ujian',school_name='',school_code='',state_name='',district_name='',
+                     class_names=['4 Jujur'],version='')
+          uploads=[]
+          def chunk(n,b):
+              return struct.pack('>I',len(b))+n+b+struct.pack('>I',zlib.crc32(n+b))
+          png=bytes.fromhex('89504e470d0a1a0a')+chunk(b'IHDR',struct.pack('>IIBBBBB',32,32,8,2,0,0,0))
+          png+=chunk(b'IDAT',zlib.compress((bytes([0])+bytes([22,99,44])*32)*32))+chunk(b'IEND',b'')
+          version='2026-12-11T00:01:00Z'
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              page=browser.new_page(viewport=dict(width=390,height=800))
+              page.on('pageerror',lambda error:print('Page exception:',error))
+              def serve(route):
+                  where=urlsplit(route.request.url)
+                  path=where.path
+                  if where.netloc!='cikgulaju-test.local':
+                      return route.abort()
+                  if path=='/api/auth/telegram/session':
+                      return route.fulfill(json=dict(rph_access_mode='paid',display_name='Cikgu Ujian'))
+                  if path=='/api/web/teacher/profile':
+                      if route.request.method=='PUT':
+                          data=route.request.post_data_json
+                          assert data['manual_school'] is True and data['school_code']==data['district_name']==''
+                          assert data['school_name']=='SEKOLAH SWASTA SERI ILMU'
+                          saved.update({k:v for k,v in data.items() if k!='manual_school'},version=version)
+                          return route.fulfill(json=dict(saved=True,version=version))
+                      return route.fulfill(json=dict(profile=saved,timetable=dict(entries=[],version=saved['version'])))
+                  if path=='/api/web/teacher/school-directory':
+                      kind=parse_qs(where.query).get('kind',[''])[0]
+                      return route.fulfill(json=dict(items=[dict(value='Selangor',label='SELANGOR')] if kind=='states' else []))
+                  if path=='/api/web/teacher/school-logo':
+                      if route.request.method=='POST':
+                          body=route.request.post_data_buffer
+                          assert b'manual_profile_version' in body and version.encode() in body and b'automatic' not in body
+                          uploads.append(body)
+                          return route.fulfill(json=dict(saved=True,bytes=len(png)))
+                      return route.fulfill(content_type='image/png',body=png) if uploads else route.fulfill(status=404,json={})
+                  if path.startswith('/assets/'):
+                      src=files.get(Path(path).name)
+                      return route.fulfill(content_type='application/javascript',body=src.read_bytes() if src else b'')
+                  if path.startswith('/api/'):
+                      return route.fulfill(json={})
+                  return route.fulfill(content_type='text/html; charset=utf-8',body=html)
+              page.route('**/*',serve)
+              page.goto(root+'/menu/profil',wait_until='domcontentloaded')
+              expect(page.locator('#workspace')).to_be_visible()
+              page.locator('[data-web-view=account]').click()
+              expect(page.locator('#profile-save')).to_be_enabled()
+              page.locator('#profile-school-manual').click()
+              expect(page.locator('#profile-district').locator('..')).to_be_hidden()
+              expect(page.locator('#profile-school')).to_be_editable()
+              page.locator('#profile-school').fill('Sekolah Swasta Seri Ilmu')
+              expect(page.locator('#school-logo-auto')).to_be_disabled()
+              page.locator('#school-logo-file').set_input_files(dict(name='logo.png',mimeType='image/png',buffer=png))
+              expect(page.locator('#school-logo-upload')).to_be_disabled()
+              with page.expect_response(lambda r:r.url.endswith('/api/web/teacher/school-logo') and r.request.method=='POST'):
+                  page.locator('#profile-save').click()
+              assert len(uploads)==1
+              page.reload(wait_until='domcontentloaded')
+              page.locator('[data-web-view=account]').click()
+              expect(page.locator('#profile-save')).to_be_enabled()
+              expect(page.locator('#profile-school-manual')).to_have_attribute('aria-pressed','true')
+              expect(page.locator('#profile-school')).to_have_value('SEKOLAH SWASTA SERI ILMU')
+              expect(page.locator('#school-logo-preview')).to_be_visible()
+              page.locator('#school-logo-file').set_input_files(dict(name='logo.png',mimeType='image/png',buffer=png))
+              expect(page.locator('#school-logo-upload')).to_be_enabled()
+              with page.expect_response(lambda r:r.url.endswith('/api/web/teacher/school-logo') and r.request.method=='POST'):
+                  page.locator('#school-logo-upload').click()
+              assert len(uploads)==2
+              page.locator('#profile-school-manual').click()
+              expect(page.locator('#profile-school-manual')).to_have_attribute('aria-pressed','false')
+              assert page.locator('#profile-school').evaluate('(node) => node.readOnly')
+              browser.close()
+          PY
