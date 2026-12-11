@@ -19,10 +19,15 @@ jobs:
       - run: |
           python - <<'PY'
           from pathlib import Path
+          from urllib.parse import urlsplit
           from playwright.sync_api import sync_playwright, expect
           
           ROOT = 'http://cikgulaju-test.local'
           HTML = Path('web_v1_static_preview/index.html').read_text()
+          ASSETS = {}
+          for folder in [Path('web_v1_static_preview'), Path('web')]:
+              for asset in folder.rglob('*.js'):
+                  ASSETS.setdefault(asset.name, asset)
           WEEKS = [5, *range(7,18), *range(20,39), 40]
           ITEMS = [dict(id=i*6+j,field=f'Minggu {w}',title=f'Tajuk {w}-{j}',sp='1.1.1',week=w,slot=j)
                    for i,w in enumerate(WEEKS) for j in range(1,7)]
@@ -33,6 +38,7 @@ jobs:
               browser = p.chromium.launch(headless=True)
               for available in (False, True):
                   page = browser.new_page(viewport=dict(width=390,height=800))
+                  page.on('pageerror',lambda e: print('Page exception:', e))
                   def serve(route):
                       path = route.request.url.removeprefix(ROOT)
                       if path.startswith('/api/auth/telegram/session'):
@@ -41,14 +47,19 @@ jobs:
                           route.fulfill(status=200 if available else 404,json=INVENTORY if available else {})
                       elif path == '/menu/sediakan-rph':
                           route.fulfill(content_type='text/html; charset=utf-8',body=HTML)
-                      elif path.endswith('.js'):
-                          route.fulfill(content_type='application/javascript',body='')
+                      elif path.startswith('/assets/'):
+                          key = Path(urlsplit(path).path).name
+                          src = ASSETS.get(key)
+                          payload = src.read_bytes() if src else b''
+                          route.fulfill(content_type='application/javascript',body=payload)
                       elif path.startswith('/'):
                           route.fulfill(json={})
                       else:
                           route.abort()
                   page.route('**/*',serve)
                   page.goto(ROOT+'/menu/sediakan-rph',wait_until='domcontentloaded')
+                  expect(page.locator('#workspace')).to_be_visible()
+                  page.locator('[data-web-view=rph]').click()
                   expect(page.locator('#rph-stream')).to_be_visible()
                   page.select_option('#rph-stream','pendidikan-khas')
                   page.select_option('#curriculum','ppki_kp2027')
