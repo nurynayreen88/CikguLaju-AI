@@ -2965,10 +2965,10 @@ window.prepareRphFromToday=async function(slot,dateIso,inlineHost=null){
 };
 
 const rphStream=document.getElementById("rph-stream");
+function isPkYearOne(){return curriculum.value==="ppki_kp2027";}
 const mathT4Route="/api/pendidikan-khas/kssr/tahun-4/matematik";
 function mathT4Selection(){return curriculum.value==="ppki"&&year.value==="4"&&subject.value==="MATEMATIK_PPKI";}
 function usesMathT4Bank(){return mathT4Selection()&&kp2027PilotInventory?.catalogMode==="math-t4-kssrpk";}
-function isPkYearOne(){return curriculum.value==="ppki_kp2027";}
 function streamFor(value){return value==="ppki"||value==="ppki_kp2027"?"pendidikan-khas":value==="kssr"||value==="kp2027"?"perdana":"";}
 function syncMaterialsStream(){
  const selected=rphStream.value;
