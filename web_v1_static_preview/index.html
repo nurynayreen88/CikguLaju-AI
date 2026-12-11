@@ -1138,6 +1138,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
  <h3>KP2027 Pendidikan Khas · Tahun 1</h3>
  <p>RPT dan 31 RPH Jawi Pendidikan Islam.</p>
  <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/pendidikan-islam">Buka Pendidikan Islam Tahun 1</a></p>
+ <p><a href="/menu/rpt-2027">RPT Alam dan Manusia: pilih Pendidikan Khas → Tahun 1 (KP2027)</a></p>
 </section>
 <label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
@@ -3943,15 +3944,20 @@ function rptKP2027DownloadName(entry,fmt){
              alam_dan_manusia:"ALAM"}[entry.item.code];
  return code?"RPT_KP2027_T1_"+code+"_KUMPULAN_AB_GABUNGAN_2027."+fmt:null;
 }
+const admPkRptCode="alam_dan_manusia_kp2027_ppki";
+const admPkRptPath="/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.";
+function isAdmPkRpt(entry){return entry?.item.code===admPkRptCode&&entry.year.year===1&&entry.curriculum==="ppki";}
 function rptCanDownload(entry){
  if(!entry)return false;
  const {year}=entry;
  if(!(year.pdf_ready===true&&year.download_enabled===true))return false;
+ if(isAdmPkRpt(entry))return true;
  if(year.year===1)return rptKP2027Url(entry,"pdf")!==null;
  return year.year>1;
 }
 function rptDirectPdfUrl(entry){
  if(!rptCanDownload(entry))return null;
+ if(isAdmPkRpt(entry))return admPkRptPath+"pdf";
  if(rptKP2027Choice(entry))return rptKP2027Url(entry,"pdf");
  // KP2027, PPKI, and free KSSR PDFs are already served as attachments.
  // Paid KSSR retains the verified client-side cover personalization.
@@ -3964,6 +3970,7 @@ function rptWordUrl(entry){
  // The visible link is supplementary: server checks the signed account as well.
  // Paid means founder / rakan pembangun or an active paid subscription.
  if(rptCatalog?.personalizationAllowed!==true)return null;
+ if(isAdmPkRpt(entry))return entry.year.docx_ready===true&&entry.year.docx_download_enabled===true?admPkRptPath+"docx":null;
  if(rptKP2027Choice(entry)){
   return entry.year.docx_ready===true&&entry.year.docx_download_enabled===true
    ?rptKP2027Url(entry,"docx"):null;
