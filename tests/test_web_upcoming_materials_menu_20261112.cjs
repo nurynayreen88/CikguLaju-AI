@@ -42,7 +42,30 @@ assert.ok(pos("rph")<pos("worksheet") && pos("worksheet")<pos("bbm") &&
  pos("bbm")<pos("uasa") && pos("uasa")<pos("pbd") &&
  pos("pbd")<pos("special"),"Teaching-material features should follow Sediakan RPH");
 assert.doesNotMatch(source,/id="view-kp2027"|data-web-view="kp2027"/);
-assert.match(source,/<select id="curriculum">.*<option value="kssr">KSSR<\/option><option value="kp2027">KP2027<\/option><option value="ppki">Pendidikan Khas<\/option><\/select>/);
+const selector=source.match(/<select id="curriculum">([\s\S]*?)<\/select>/);
+assert.ok(selector,"Curriculum selector remains available");
+const schoolCurricula=[...selector[1].matchAll(/<option value="([^"]*)"([^>]*)>([^<]*)<\/option>/g)]
+ .map(([,value,attrs,textContent])=>({value,hidden:/\bhidden\b/.test(attrs),textContent}));
+assert.deepEqual(schoolCurricula,[
+ {value:"",hidden:false,textContent:"Pilih Kurikulum"},
+ {value:"kssr",hidden:false,textContent:"KSSR"},
+ {value:"kp2027",hidden:false,textContent:"KP2027"},
+ {value:"ppki",hidden:false,textContent:"Pendidikan Khas"},
+ {value:"ppki_kp2027",hidden:true,textContent:"KP2027 Pendidikan Khas"},
+]);
+const streamCode=source.slice(source.indexOf("function streamFor("),source.indexOf('rphStream.addEventListener("change"'));
+const stream={value:""};
+const streamMenu=vm.runInNewContext(streamCode+"\nsyncMaterialsStream",{
+ rphStream:stream,curriculum:{options:schoolCurricula},
+});
+const visibleCurricula=()=>schoolCurricula.filter(o=>o.value&&!o.hidden).map(o=>o.value);
+streamMenu();
+assert.deepEqual(visibleCurricula(),["kssr","kp2027","ppki"]);
+stream.value="perdana";streamMenu();
+assert.deepEqual(visibleCurricula(),["kssr","kp2027"]);
+stream.value="pendidikan-khas";streamMenu();
+assert.deepEqual(visibleCurricula(),["ppki","ppki_kp2027"]);
+assert.equal(schoolCurricula.find(o=>o.value==="ppki").textContent,"KSSR Pendidikan Khas");
 assert.doesNotMatch(source,/<option value="(?:sjkc|sjkt)">KSSR/);
 assert.match(source,/<select id="year" hidden disabled>/);
 assert.match(source,/<select id="subject" hidden disabled>/);
@@ -112,7 +135,8 @@ new vm.Script(scripts[0][1],"web JS must parse");
 const code=scripts[0][1];
 const unitLabelCode=code.slice(code.indexOf("function kp2027UnitDisplayLabel("),code.indexOf("function kp2027DisplayUnits("));
 const navLabelCode=code.slice(code.indexOf("function sourceNavigationLabel("),code.indexOf("function numberedPdpLabel("));
-const labels=vm.runInNewContext(unitLabelCode+"\n"+navLabelCode+"\n({kp2027UnitDisplayLabel,sourceNavigationLabel})");
+const specialReferenceNames=code.slice(code.indexOf("const kp2027PkReferenceNames="),code.indexOf("const kp2027PkSubjectNames="));
+const labels=vm.runInNewContext(specialReferenceNames+"\n"+unitLabelCode+"\n"+navLabelCode+"\n({kp2027UnitDisplayLabel,sourceNavigationLabel})");
 assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Diri Saya dan Keluarga","1.1.1"),"Unit 1: Diri Saya dan Keluarga");
 assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Inspirasi Alam","4.1.7"),"Unit 4: Inspirasi Alam");
 assert.equal(labels.kp2027UnitDisplayLabel("ALAM_KP2027","Mercu Tanda","5.2.1"),"Unit 6: Mercu Tanda");
@@ -144,13 +168,13 @@ for(const n of [2,3,4,5,6]){
 
 const listeners={};
 function mockSelect(name){
- return {value:"",options:[],addEventListener(event,fn){listeners[name+"."+event]=fn;}};
+ return {value:"",options:[],before(){},addEventListener(event,fn){listeners[name+"."+event]=fn;}};
 }
 const curriculum=mockSelect("curriculum"),year=mockSelect("year"),subject=mockSelect("subject"),unit=mockSelect("unit");
 const lesson=mockSelect("lesson"),theme=mockSelect("theme"),topic=mockSelect("topic"),component=mockSelect("component");
 const catalogueCalls=[];
 const catalogStatus={textContent:"",children:[],replaceChildren(...items){this.children=items;this.textContent=items.map(x=>x.textContent||"").join(" ");}};
-const makeNode=()=>({textContent:"",children:[],append(...items){this.children.push(...items);},replaceChildren(){this.children=[];}});
+const makeNode=()=>({textContent:"",children:[],addEventListener(){},append(...items){this.children.push(...items);},replaceChildren(){this.children=[];}});
 assert.doesNotMatch(source,/id="dlp-review-data"|id="dlp-rph-preview"/);
 const variantRpt={hidden:true,dataset:{}}, materials={hidden:true,disabled:true};
 const materialAccessNotice={hidden:true,textContent:""};
@@ -200,7 +224,7 @@ const ctx={
     if(selector==='meta[name="cikgulaju-math-sjkc-enabled"]')return {content:mathSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-alam-sjkc-enabled"]')return {content:alamSjkcEnabled?"1":"0"};
     if(selector==='meta[name="cikgulaju-tamil-sk-enabled"]')return {content:tamilSkEnabled?"1":"0"};
-    if(selector==='meta[name="cikgulaju-iban-sk-enabled"]')return {content:"0"};
+    if(selector==='meta[name="cikgulaju-iban-sk-enabled"]'||selector==='meta[name="cikgulaju-bc-sjkc-enabled"]')return {content:"0"};
     assert.equal(selector,'meta[name="cikgulaju-pj-sjkc-enabled"]');
     return {content:pjSjkcEnabled?"1":"0"};
   },
@@ -292,6 +316,7 @@ const ctx={
  async checkRphAvailability(){checkedRph++;},
 };
 vm.runInNewContext(code.slice(code.indexOf("const subjectVariants="),code.indexOf("async function loadOptions("))
+ +"\n"+code.slice(code.indexOf("function isPkYearOne("),code.indexOf("function streamFor("))
  +"\n"+code.slice(code.indexOf('curriculum.addEventListener("change"'),code.indexOf('const MATERIAL_CATEGORIES'))
  +"\n"+code.slice(code.indexOf("function syncRphMaterialsAccess("),code.indexOf("function materialRow("))
 ,ctx);
