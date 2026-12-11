@@ -2232,11 +2232,11 @@ const teacherClass=document.getElementById("teacher-class"),
  teacherReflectionManual=document.getElementById("teacher-reflection-manual");
 teacherReflectionMode.addEventListener("change",()=>{
  teacherReflectionManual.hidden=teacherReflectionMode.value!=="manual";
- if(curriculum.value==="kp2027"&&!document.getElementById("materials-panel").hidden)
+ if((curriculum.value==="kp2027"||isPkYearOne())&&!document.getElementById("materials-panel").hidden)
   populateKp2027MaterialList();
 });
 teacherReflection.addEventListener("input",()=>{
- if(curriculum.value==="kp2027"&&!document.getElementById("materials-panel").hidden)
+ if((curriculum.value==="kp2027"||isPkYearOne())&&!document.getElementById("materials-panel").hidden)
   populateKp2027MaterialList();
 });
 let reflectionSelection="";
@@ -2344,7 +2344,7 @@ function resetRphPreview(){
   teacherReflectionMode.value="auto";
   teacherReflectionManual.hidden=true;
  }
- document.getElementById("teacher-info").hidden=isPkYearOne()||!(canSelectRph()||curriculum.value==="kp2027")||!lesson.value;
+ document.getElementById("teacher-info").hidden=!(canSelectRph()||curriculum.value==="kp2027"||isPkYearOne())||!lesson.value;
  const actions=document.getElementById("rph-download-actions");
  const available=canGenerateRph()&&!!currentRphParams()&&verifiedRphKey===currentRphLessonKey();
  actions.hidden=!available;
@@ -3278,9 +3278,9 @@ async function kp2027DownloadVariant(format,variant){
  const revision=kp2027PilotEpoch,group=kp2027PilotGroup.value;
  const status=document.getElementById("materials-status");
  let teacherPayload;
- try{teacherPayload=pkOne?{}:kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
+ try{teacherPayload=kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
  const onePJ=kp2027Pj30();
- const payload=pkOne?{lesson:value,format:format==="word"?"docx":"pdf"}:onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
+ const payload=pkOne?{lesson:value,format:format==="word"?"docx":"pdf",...teacherPayload}:onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
   ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)?{group,lesson:value,format,...teacherPayload}:{lesson:value,format,...teacherPayload};
  if(kp2027BmThematic())payload.bank="bm-theme-v1";
  const alam5p=variant==="5p"&&code==="ALAM_KP2027";
@@ -3353,7 +3353,7 @@ lesson.addEventListener("change",()=>{
   if(ready&&kp2027CurrentEntries().some(e=>e.no===Number(lesson.value)&&kp2027MatchesUnit(e))){
    document.getElementById("show-materials").hidden=false;
    syncRphMaterialsAccess();
-   updateSelectionHelp(isPkYearOne()?"PdP dipilih. Tekan Jana Bahan, kemudian pilih Word atau PDF.":"PdP dipilih. Isi kelas, tarikh, masa dan bilangan murid jika perlu, kemudian tekan Jana Bahan.");
+   updateSelectionHelp("PdP dipilih. Isi kelas, tarikh, masa dan bilangan murid jika perlu, kemudian tekan Jana Bahan.");
    const selectedEntry=kp2027CurrentEntries().find(e=>e.no===Number(lesson.value));
    catalogStatus.textContent=(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(selectedEntry.no).padStart(3,"0")+" — "+selectedEntry.tajuk+" • SP "+selectedEntry.sp+(subject.value==="BM_SK_KP2027"?" • "+(kp2027BmThematic()?selectedEntry.skill:selectedEntry.unit):"");
   }
@@ -3420,7 +3420,7 @@ function populateKp2027MaterialList(){
   status.textContent=rphMaterialsAccessMessage();
   return;
  }
- try{if(!isPkYearOne())kp2027TeacherPayload();}
+ try{kp2027TeacherPayload();}
  catch(error){status.textContent=error.message;return;}
  list.append(
   materialRow("RPH PDF",{ready:true,onDownload:()=>{void kp2027DownloadApproved("pdf");}}),
@@ -3438,7 +3438,7 @@ function populateKp2027MaterialList(){
    materialRow("RPH Ringkas 5P Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","5p");}})
   );else list.append(materialRow("RPH Ringkas 5P",{ready:true,url:"/kp2027/tahun-1/alam-dan-manusia/5p",actionLabel:"Pilih PdP"}));
  }
- status.textContent=isPkYearOne()?"Pilih format RPH untuk dimuat turun. Butiran kelas boleh diisi dalam Word.":"Pilih format RPH untuk Download. Maklumat kelas, tarikh, masa dan murid yang diisi akan dicetak dalam fail.";
+ status.textContent="Pilih format RPH untuk Download. Maklumat kelas, tarikh, masa dan murid yang diisi akan dicetak dalam fail.";
 }
 // Science 5P remains hidden unless the authenticated publication endpoint
 // explicitly confirms the exact native lesson. The original RPH is independent.

@@ -9,6 +9,7 @@ from zipfile import ZipFile
 from flask import Blueprint, jsonify, request, send_file
 from web.kp2027_math_canary_web import ORIGIN, debit_shared_trial
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
+from web.ppki_kp2027_teacher_fields import EXTRA_FIELDS, TeacherFieldError, needs_fields, personalized_pair, validated_fields
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
 from web_v1_sessions import verify_session_ticket
@@ -129,9 +130,11 @@ def create_blueprint():
         cfg,account,denied=access()
         if denied is not None:return denied
         if request.headers.get("Origin")!=ORIGIN:return err("Buka CikguLaju untuk memuat turun.",403)
-        if not request.is_json or not 0<(request.content_length or 0)<=768:return err("Pilihan tidak sah.",400)
+        if not request.is_json or not 0<(request.content_length or 0)<=8192:return err("Pilihan tidak sah.",400)
         object_=request.get_json(silent=True)
-        if not isinstance(object_,dict) or set(object_)!={"lesson","format"}:return err("Pilihan tidak sah.",400)
+        if not isinstance(object_,dict) or set(object_)-EXTRA_FIELDS!={"lesson","format"}:return err("Pilihan tidak sah.",400)
+        try:fields=validated_fields(object_)
+        except TeacherFieldError as exc:return err(str(exc),400)
         n,fmt=object_["lesson"],object_["format"]
         if type(n) is not int or not 1<=n<=31 or not isinstance(fmt,str) or fmt not in MIME:return err("RPH tidak tersedia.",404)
         paid=has_active_paid_access(account)
@@ -144,6 +147,12 @@ def create_blueprint():
             folder="Word" if fmt=="docx" else "PDF"
             path=f"RPH/{folder}/RPH-PI-PPKI-T1-{n:02d}-SP-{row['sp']}.{fmt}"
             data,digest=exact_content(path)
+            if needs_fields(fields):
+                word_path=f"RPH/Word/RPH-PI-PPKI-T1-{n:02d}-SP-{row['sp']}.docx"
+                word,_=exact_content(word_path)
+                word,pdf=personalized_pair(word,fields,jawi=True)
+                data=word if fmt=="docx" else pdf
+        except TeacherFieldError as exc:return err(str(exc),400)
         except Exception:return err("Fail belum tersedia. Kuota tidak ditolak.",503)
         if not paid:
             try:out=authorize_rendered_document(account,account["telegram_user_id"],data,
