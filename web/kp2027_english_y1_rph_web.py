@@ -174,13 +174,12 @@ def create_blueprint(*, v2=False, sjk=False):
         if denied is not None:return denied
         if v2 or sjk:
             try:
-                items=text_book.catalogue(config)
-                lessons=[row["no"] for row in items]
+                rows=text_book.inventory(config)
                 if sjk:
-                    return jsonify({"lessons":lessons,"items":items,
+                    return jsonify({"lessons":sorted(rows),"items":text_book.public_items(rows),
                         "source":"kp2027-english-sjk-y1-bright-minds","label":compact_sjk.LABEL,
                         "academic_status":"SEMAKAN PELAKSANAAN"})
-                return jsonify({"lessons":lessons,"items":items,
+                return jsonify({"lessons":sorted(rows),"items":text_book.public_items(rows),
                                 "source":"kp2027-english-y1-text-book-v2","version":text_book.LABEL,
                                 "academic_status":"SEMAKAN PELAKSANAAN"})
             except Exception:
