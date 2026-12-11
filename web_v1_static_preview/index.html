@@ -2778,7 +2778,9 @@ function fillSelect(el,items,label){
    text=numberedPdpLabel(item).replace(/\s*\(DRAF\)\s*$/i," (Dalam semakan)");
    // Verified supplemental Science activities have stable IDs, not official PdP numbers.
    const pj30WeekLesson=/^Minggu (?:0[5-9]|[1-3][0-9]|40) · Lesson [1-3] — .+$/.test(text)&&kp2027Pj30();
-   if(!pj30WeekLesson&&!dlpRphDownload()&&!verifiedUnnumberedScience(item,text)&&!/^(?:Lesson|PdP)\s*0*[1-9][0-9]*(?:\b|\s|[•—–:-])/i.test(text))continue;
+   const verifiedPiSession=piIsDuration()&&piChoices().some(choice=>
+    choice.value===String(item.value)&&choice.minutes===item.minutes&&choice.label===text);
+   if(!pj30WeekLesson&&!verifiedPiSession&&!dlpRphDownload()&&!verifiedUnnumberedScience(item,text)&&!/^(?:Lesson|PdP)\s*0*[1-9][0-9]*(?:\b|\s|[•—–:-])/i.test(text))continue;
   }
   const book=String(item.textbook_ref||item.student_book_ref||"").trim()
     .replace(/\(rujukan DRAF\)$/i,"(belum disahkan)");
