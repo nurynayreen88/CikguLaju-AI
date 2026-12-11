@@ -13,10 +13,15 @@ class Source:
         self.peak = 0
         self.themes_calls = 0
         self.topics_calls = 0
+        self.units_calls = 0
         self.fail = False
 
     def list_bm_themes(self, year):
         self.themes_calls += 1
+        return []
+
+    def list_bm_units(self, year, theme):
+        self.units_calls += 1
         return []
 
     def list_bm_topics(self, year, theme, unit):
@@ -40,6 +45,7 @@ class Source:
 
 def topics(source, year, theme, unit):
     source.list_bm_themes(year)
+    source.list_bm_units(year, theme)
     return source.list_bm_topics(year, theme, unit)
 
 
@@ -61,16 +67,16 @@ class UnitCatalogueTests(unittest.TestCase):
         self.assertEqual([x["topic"] for x in data["topicLists"]], list("012345"))
         self.assertEqual([x["items"][0]["value"] for x in data["topicLists"]],
                          ["native-0", "native-1", "premium-2", "native-3", "native-4", "native-5"])
-        self.assertEqual((source.themes_calls, source.topics_calls), (1, 1))
+        self.assertEqual((source.themes_calls, source.units_calls, source.topics_calls), (1, 1, 1))
         self.assertTrue(1 < source.peak <= 4)
         unit_catalog(source, release, pkjr, 2, "Theme", "Unit")
-        self.assertEqual((source.themes_calls, source.topics_calls), (2, 2))
+        self.assertEqual((source.themes_calls, source.units_calls, source.topics_calls), (2, 2, 2))
 
     def test_safety_uses_original_resolver_only(self):
         source = Source()
         data = unit_catalog(source, release, pkjr, 2, "PKJR", "Unit")
         self.assertEqual(data["topicLists"], [{"topic": "safety", "items": [{"value": "safety"}]}])
-        self.assertEqual((source.themes_calls, source.topics_calls), (0, 0))
+        self.assertEqual((source.themes_calls, source.units_calls, source.topics_calls), (0, 0, 0))
 
     def test_source_error_rejects_whole_result(self):
         source = Source()
