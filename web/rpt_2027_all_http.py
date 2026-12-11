@@ -21,6 +21,7 @@ from web import native_telegram_ppki_client as ppki
 from web import rpt_ppki_bm_y2 as ppki_bm_rpt
 from web import rpt_ppki_en_y2 as ppki_en_rpt
 from web import rpt_ppki_math_y2 as ppki_math_rpt
+from web import rpt_ppki_math_y4_80h as ppki_math_y4
 from web.rpt_ppki_reviewed_banks import REVIEWED_RPT_BANKS
 from web import kp2027_year1_rpt_bundle as kp_rpt
 from web import kp2027_year1_rpt_combined as kp_ab
@@ -66,16 +67,22 @@ class _CombinedMathRPT:
 
     def enabled(self, year=None):
         if year is None:
-            return ppki_math_rpt.enabled() or REVIEWED_RPT_BANKS[self.CODE].enabled()
-        return ppki_math_rpt.enabled(year) or REVIEWED_RPT_BANKS[self.CODE].enabled(year)
+            return ppki_math_y4.enabled() or ppki_math_rpt.enabled() or REVIEWED_RPT_BANKS[self.CODE].enabled()
+        return ppki_math_y4.enabled(year) or ppki_math_rpt.enabled(year) or REVIEWED_RPT_BANKS[self.CODE].enabled(year)
 
     def catalog_entry(self, paid):
         new = REVIEWED_RPT_BANKS[self.CODE].catalog_entry(paid)
         if ppki_math_rpt.enabled():
             new["years"] = ppki_math_rpt.catalog_entry(paid)["years"] + new["years"]
+        if ppki_math_y4.enabled():
+            new["years"] = [r for r in new["years"] if r["year"] != ppki_math_y4.YEAR]
+            new["years"].append(ppki_math_y4.catalog_year(paid))
+            new["years"].sort(key=lambda r: r["year"])
         return new
 
     def document(self, year, fmt):
+        if ppki_math_y4.enabled(year):
+            return ppki_math_y4.document(year, fmt)
         if year == ppki_math_rpt.YEAR:
             return ppki_math_rpt.document(year, fmt)
         return REVIEWED_RPT_BANKS[self.CODE].document(year, fmt)
@@ -1010,7 +1017,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
     def download_ppki_fixed_rpt(source, year, fmt, account):
         if not source.enabled(year):
             return jsonify({"error": "Pilihan RPT PPKI tidak tersedia."}), 404
-        if not _has_paid_access(account):
+        free_pdf = (source is PPKI_FIXED_RPT[ppki_math_y4.CODE]
+                    and ppki_math_y4.enabled(year) and fmt == "pdf")
+        if not free_pdf and not _has_paid_access(account):
             return jsonify({"error": "RPT PPKI memerlukan akses berbayar aktif."}), 403
         try:
             blob, digest, mime, name = source.document(year, fmt)
@@ -1020,6 +1029,9 @@ def create_all_rpt_blueprint(*,root=ROOT):
                              mimetype=mime, download_name=name)
         response.headers["X-RPT-Source-SHA256"] = digest
         response.headers["X-RPT-Personalization-Allowed"] = "0"
+        if (source is PPKI_FIXED_RPT[ppki_math_y4.CODE]
+                and ppki_math_y4.enabled(year)):
+            response.headers["Cache-Control"] = "private, no-store"
         if fmt == "docx":
             response.headers["X-RPT-Word-Access"] = "paid-founder-only"
         return response
