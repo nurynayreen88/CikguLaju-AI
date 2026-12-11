@@ -1,9 +1,9 @@
 {
-  "edition": "alam-dan-manusia-ppki-kp2027-t1-b01-b03",
+  "edition": "alam-dan-manusia-ppki-kp2027-t1-b01-b04",
   "academic_status": "Cadangan pelaksanaan; padanan dengan edisi akhir DK BPK belum disahkan berasingan.",
   "archive": {
-    "bytes": 1565780,
-    "sha256": "5059e9ba9b02cb6636719e731c0a191620dc8fec848d4ced44ae11bf5a3091af"
+    "bytes": 2111522,
+    "sha256": "f0a0e5ede1387e112206bc84dcd149a9e0d3ac6c1dcdd06033aa4abbd5a61fa0"
   },
   "items": [
     {
@@ -166,6 +166,62 @@
       "field": "Segar dan Ceria",
       "title": "Tidur dan rehat mencukupi",
       "suggested_week": 18
+    },
+    {
+      "id": 24,
+      "sp": "3.1.1",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Bezakan situasi selamat dan tidak selamat",
+      "suggested_week": 20
+    },
+    {
+      "id": 25,
+      "sp": "3.1.2",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Jaga maklumat peribadi",
+      "suggested_week": 20
+    },
+    {
+      "id": 26,
+      "sp": "3.1.3",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Kenal sentuhan tidak selesa atau tidak selamat",
+      "suggested_week": 21
+    },
+    {
+      "id": 27,
+      "sp": "3.1.4",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Tindakan apabila tidak selamat",
+      "suggested_week": 21
+    },
+    {
+      "id": 28,
+      "sp": "3.1.5",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Lagu pilihan selamat",
+      "suggested_week": 22
+    },
+    {
+      "id": 29,
+      "sp": "3.1.6",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Pasukan keselamatan dan tugasnya",
+      "suggested_week": 22
+    },
+    {
+      "id": 30,
+      "sp": "3.1.7",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Kolaj pasukan keselamatan",
+      "suggested_week": 23
+    },
+    {
+      "id": 31,
+      "sp": "3.1.8",
+      "field": "Jaga Diri, Jaga Kita",
+      "title": "Pamer dan ceritakan kolaj",
+      "suggested_week": 23
     }
   ],
   "files": {
@@ -352,6 +408,70 @@
     "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-2.1.12.pdf": {
       "bytes": 50775,
       "sha256": "1ac605ad155f4973544d7a11a3d3eae14b04161186fe5d285b9b7752dde6a9a5"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.1.docx": {
+      "bytes": 38111,
+      "sha256": "6cab4719f1c23a09cf2151e1d1db73a366d5d909e865aa77c10989ff4b067fab"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.1.pdf": {
+      "bytes": 50892,
+      "sha256": "f26fad112e25fba8c8dea0e079748668a9870a7142325587ea5a4bb2a4106e2b"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.2.docx": {
+      "bytes": 38153,
+      "sha256": "2ec5e56d4ca522b8b164d2ab1a31ada280b49d6607bb4c3dfe17ed81cf613908"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.2.pdf": {
+      "bytes": 51536,
+      "sha256": "85205b88104e4735538afffe2c580e153ece15af146e3df387ae2247c47aca66"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.3.docx": {
+      "bytes": 38115,
+      "sha256": "4f26116f3d6abead97a9c8c33958a908734f98d7dc087bfa4f81219bc6f806e6"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.3.pdf": {
+      "bytes": 50588,
+      "sha256": "da482522738614a6ff84f28ca740bd3096d24a2aaa111d76755347e52729ad6a"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.4.docx": {
+      "bytes": 38153,
+      "sha256": "d0048af34e13592e5e44530c9f3d6015a41895c06d97862149362cc5f0df1d82"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.4.pdf": {
+      "bytes": 50836,
+      "sha256": "d5a1381f07e2ff6478f10f1a345024c2faf4df5ebc5a893cf06da02805b69fb3"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.5.docx": {
+      "bytes": 38118,
+      "sha256": "a16e1db141d62bb2634ae3ceb28c4e0fa7f42ff45ed327a860197e178c9ed1d5"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.5.pdf": {
+      "bytes": 51525,
+      "sha256": "a919bac4223568869577941cfc1c18f90246ba2fa6f83add7ec4cdd53f76ba12"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.6.docx": {
+      "bytes": 38086,
+      "sha256": "cbf19303be43b48d9a4e344cdc01de70bfae7f4ec422debaebfd7bee47eea2fc"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.6.pdf": {
+      "bytes": 50723,
+      "sha256": "90351cd5b230ebb5e9c4b6a375418ea2ead89499f44fe0c149614c118f193018"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.7.docx": {
+      "bytes": 38104,
+      "sha256": "1f96b0a6803ef05369ff9dbcae4fda54728fae9fa18da518f40a480e882a50a1"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.7.pdf": {
+      "bytes": 50846,
+      "sha256": "8b4ac061dd2740aeafb843468a23e2e7f82b45358f25630f8b7c8b36923ad4c2"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.8.docx": {
+      "bytes": 38141,
+      "sha256": "61f399c97c5a721a5dbab226fef65024c65b4a65632d5ed0b5a29f708ac76e8c"
+    },
+    "RPH-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-SP-3.1.8.pdf": {
+      "bytes": 51636,
+      "sha256": "2e131ed0685f3f3a2c1ecf00934e6fae5d1eca2c3abadd888d628a720238c2a3"
     }
   }
 }

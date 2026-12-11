@@ -25,8 +25,8 @@
       if(!r.ok){msg(r.status===401?"Sila log masuk di halaman utama CikguLaju.":"Bahan belum tersedia.");return;}
       const j=await r.json();
       if(j.stream!=="pendidikan-khas"||j.curriculum!=="kp2027"||j.year!==1||j.subject!=="Alam dan Manusia"||!Array.isArray(j.items))return msg("Katalog tidak tersedia.");
-      rows=j.items.filter(x=>Number.isInteger(x.id)&&x.id>0&&x.id<=23&&typeof x.field==="string"&&typeof x.title==="string"&&typeof x.sp==="string");
-      if(rows.length!==23)return msg("Katalog belum lengkap.");
+      rows=j.items.filter(x=>Number.isInteger(x.id)&&x.id>0&&x.id<=31&&typeof x.field==="string"&&typeof x.title==="string"&&typeof x.sp==="string");
+      if(rows.length!==31)return msg("Katalog belum lengkap.");
       field.replaceChildren(new Option("Pilih bidang…",""),...Array.from(new Set(rows.map(x=>x.field))).map(x=>new Option(x,x)));
       get("rpt").hidden=!j.rpt_pdf;get("pdf-rpt").href="/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.pdf";
       get("word-rpt").hidden=!j.rpt_word;get("word-rpt").href="/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia/rpt.docx";

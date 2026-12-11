@@ -20,7 +20,7 @@ class Release(unittest.TestCase):
   with patch.dict(w.inventory()['files'],fixture_pins,clear=True),patch.object(w,'archive',return_value=blob),patch.object(w,'_config',return_value={'account_backend':'supabase','CIKGULAJU_WEB_SESSION_SECRET':'fixture','supabase_url':'fixture','supabase_key':'fixture'}),patch.object(w,'verify_session_ticket',return_value=None) as t,patch.object(w,'_lookup',return_value={'authenticated':True,'telegram_user_id':1,'free_remaining':1}),patch.object(w,'has_active_paid_access',return_value=True) as paid,patch.object(w,'authorize_rendered_document',return_value={'allowed':True,'remaining':0}) as debit:
    self.assertEqual(c.get(url2).status_code,401)
    t.return_value=1
-   self.assertEqual(len(c.get(url2).json['items']),23)
+   self.assertEqual(len(c.get(url2).json['items']),31)
    self.assertEqual(c.post(url,json={'lesson':1,'format':'pdf'}).status_code,403)
    for row in w.inventory()['items']:
     for fmt in ['pdf','docx']:
@@ -29,6 +29,6 @@ class Release(unittest.TestCase):
      self.assertEqual(r.data[:4],b'%PDF' if fmt=='pdf' else b'PK\x03\x04')
    debit.assert_not_called()
    paid.return_value=False
-   self.assertEqual(c.post(url,headers={'Origin':w.ORIGIN},json={'lesson':24,'format':'docx'}).status_code,404)
+   self.assertEqual(c.post(url,headers={'Origin':w.ORIGIN},json={'lesson':32,'format':'docx'}).status_code,404)
    self.assertEqual(c.post(url,headers={'Origin':w.ORIGIN},json={'lesson':1,'format':'pdf'}).headers['X-RPH-Trial-Remaining'],'0')
    debit.assert_called_once()
