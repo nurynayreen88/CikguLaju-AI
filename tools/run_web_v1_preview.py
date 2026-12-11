@@ -232,7 +232,7 @@ def options():
             return jsonify({"error": "invalid year"}), 400
         kind = request.args.get("kind", "")
         if kind not in ("subjects", "units", "pdp", "components",
-                        "bm-themes", "bm-units", "bm-topics", "bm-pdp"):
+                        "bm-themes", "bm-units", "bm-topics", "bm-pdp", "bm-unit-pdp"):
             return jsonify({"error": "invalid option kind"}), 400
         from web import native_telegram_ppki_client as ppki
         if request.args.get("curriculum") == "ppki" or request.args.get("subject") in ppki.SUBJECTS:
@@ -421,6 +421,9 @@ def options():
                         from web import bm_pkjr_catalogue_20261207 as pkjr
                         if kind == "bm-themes":
                             return jsonify(pkjr.append_theme(year, bm_release.add_themes(source, year)))
+                        if kind == "bm-unit-pdp":
+                            from web.bm_unit_options import unit_catalog
+                            return jsonify(unit_catalog(source, bm_release, pkjr, year, theme, unit))
                         if theme == pkjr.THEME:
                             return jsonify(pkjr.choices(year, kind, unit, topic))
                         if kind == "bm-units":
