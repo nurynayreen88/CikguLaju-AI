@@ -15,7 +15,7 @@ from web_v1_sessions import verify_session_ticket
 
 PREFIX="/api/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia"
 FLAG="CIKGULAJU_PPKI_KP2027_ADM_T1_READY"
-PATH="cikgulaju-materials/rph-adm-ppki-kp2027-t1-b01-b03-v2.zip"
+PATH="cikgulaju-materials/rph-adm-ppki-kp2027-t1-b01-b04-v3.zip"
 INDEX=Path(__file__).with_name("ppki_kp2027_adm_t1_manifest.json")
 MIME={"docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","pdf":"application/pdf"}
 
@@ -23,9 +23,9 @@ MIME={"docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.doc
 @lru_cache(maxsize=1)
 def inventory():
     doc=json.loads(INDEX.read_bytes())
-    assert len(doc["items"])==23 and len(doc["files"])==46
-    assert [x["id"] for x in doc["items"]]==list(range(1,24))
-    assert len({x["sp"] for x in doc["items"]})==23
+    assert len(doc["items"])==31 and len(doc["files"])==62
+    assert [x["id"] for x in doc["items"]]==list(range(1,32))
+    assert len({x["sp"] for x in doc["items"]})==31
     return doc
 
 @lru_cache(maxsize=1)
@@ -122,7 +122,7 @@ def create_blueprint():
         object_=request.get_json(silent=True)
         if not isinstance(object_,dict) or set(object_)!={"lesson","format"}:return err("Pilihan tidak sah.",400)
         n,fmt=object_["lesson"],object_["format"]
-        if type(n) is not int or not 1<=n<=23 or not isinstance(fmt,str) or fmt not in MIME:return err("RPH tidak tersedia.",404)
+        if type(n) is not int or not 1<=n<=31 or not isinstance(fmt,str) or fmt not in MIME:return err("RPH tidak tersedia.",404)
         paid=has_active_paid_access(account)
         if not paid:
             remaining=account.get("free_remaining")
