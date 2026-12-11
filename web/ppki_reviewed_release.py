@@ -539,6 +539,9 @@ def _word(selection):
               "DAY": days[when.weekday()] if when else "", "TIME": meta["time"], "STUDENTS": meta["students"]}
     base, docs, _ = _assets(_revision_id(release_id, selection["lesson"], selection["unit"]))
     xml = docs[selection["lesson"]]
+    if type(release_id) is int and release_id in (2, 3):
+        from web.ppki_life_activity3 import apply_reviewed
+        xml = apply_reviewed(xml, release_id, selection["lesson"])
     for tag in values:
         if xml.count(f"__CL_{tag}__") != 1:
             raise ValueError("Template field mismatch")
