@@ -3,6 +3,7 @@ from functools import lru_cache
 from hashlib import sha256
 from io import BytesIO
 import json,os
+from time import monotonic
 from pathlib import Path
 from urllib.request import Request,build_opener
 from zipfile import ZipFile
@@ -17,6 +18,49 @@ PREFIX="/api/pendidikan-khas/kssr/tahun-4/matematik"
 FLAG="CIKGULAJU_PPKI_KSSR_MATH_T4_READY"
 PATH="cikgulaju-materials"
 INDEX=Path(__file__).with_name("ppki_math_t4_release_manifest.json")
+CONTROL="ppki-matematik-t4-v1-publication.json"
+_control_cache=(0.0,None,None)
+
+@lru_cache(maxsize=1)
+def manifest_digest():
+    return sha256(INDEX.read_bytes()).hexdigest()
+
+def publication(cfg):
+    """Read an owner-controlled selector in the same existing private bucket."""
+    global _control_cache
+    # Explicit veto for operators who already have this setting. No new variable is required.
+    if os.getenv(FLAG) not in (None,"1"):
+        return None
+    try:
+        base,key=_server_settings(cfg)
+        now=monotonic()
+        cache_until,cache_base,cached=_control_cache
+        if cache_base==base and now<cache_until:
+            return cached
+        headers={"apikey":key,"Accept":"application/json","Cache-Control":"no-store"}
+        if not key.startswith("sb_secret_"):
+            headers["Authorization"]="Bearer "+key
+        req=Request(f"{base}/storage/v1/object/authenticated/{PATH}/{CONTROL}",headers=headers)
+        with build_opener(NoRedirects()).open(req,timeout=4) as response:
+            raw=response.read(513) if response.status==200 else b""
+        if not 0<len(raw)<=512:
+            raise ValueError("Invalid publication selector length")
+        doc=json.loads(raw)
+        if type(doc) is not dict or doc.get("manifest_sha256")!=manifest_digest():
+            raise ValueError("Wrong publication edition")
+        mode=doc.get("mode")
+        if mode=="live" and set(doc)=={"manifest_sha256","mode"}:
+            selection=(mode,None)
+        elif (mode=="preview" and set(doc)=={"manifest_sha256","mode","reviewer_id"}
+              and type(doc["reviewer_id"]) is int and 0<doc["reviewer_id"]<2**63):
+            selection=(mode,doc["reviewer_id"])
+        else:
+            raise ValueError("Invalid publication selector")
+    except Exception:
+        selection=None
+    if "base" in locals():
+        _control_cache=(monotonic()+5,base,selection)
+    return selection
 MIME={"docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","pdf":"application/pdf"}
 
 @lru_cache(maxsize=1)
@@ -68,8 +112,6 @@ def create_blueprint():
 
     def err(s,code):return jsonify(error=s),code
     def access():
-        if os.getenv(FLAG,"0")!="1":
-            return None,None,err("Bahan belum diterbitkan.",404)
         try:
             cfg=_config()
             if not cfg or cfg.get("account_backend")!="supabase":
@@ -80,6 +122,9 @@ def create_blueprint():
             account=_lookup(cfg,uid)
             if not isinstance(account,dict) or account.get("authenticated") is not True or account.get("telegram_user_id")!=uid:
                 return None,None,err("Akaun belum disahkan.",403)
+            mode=publication(cfg)
+            if mode is None or (mode[0]=="preview" and (mode[1]!=uid or not has_active_paid_access(account))):
+                return None,None,err("Bahan belum diterbitkan.",404)
         except Exception:
             return None,None,err("Semakan akses belum tersedia.",503)
         return cfg,account,None
@@ -98,7 +143,6 @@ def create_blueprint():
 
     @bp.get("/assets/ppki-math-t4-picker.js")
     def script():
-        if os.getenv(FLAG,"0")!="1":return err("Bahan belum diterbitkan.",404)
         return send_file(Path(__file__).with_name("ppki_math_t4_picker.js"),mimetype="text/javascript")
 
     @bp.get(PREFIX+"/available")
