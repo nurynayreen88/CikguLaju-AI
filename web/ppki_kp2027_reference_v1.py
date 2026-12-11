@@ -17,6 +17,7 @@ from web.ppki_kp2027_teacher_fields import (
     DAYS, EXTRA_FIELDS, TeacherFieldError, fill_word, needs_fields,
     personalized_pair, validated_fields,
 )
+from web import ppki_pi_duration_release as pi_duration
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 from web_v1_sessions import verify_session_ticket
@@ -46,9 +47,34 @@ def catalog():
     return data
 
 
+def optional_pi():
+    try:
+        return pi_duration.manifest()
+    except (ValueError, KeyError, TypeError, AttributeError, OSError):
+        return None
+
+
+def all_catalogs():
+    result = dict(catalog())
+    optional = optional_pi()
+    if optional is not None:
+        result[pi_duration.SLUG] = optional
+    return result
+
+
+def _approved_pi_pdf(word):
+    import fitz
+    from web import rpt_word_master_remote
+    pdf = rpt_word_master_remote.convert(word, 1, timeout=26)
+    with fitz.open(stream=pdf, filetype='pdf') as checked:
+        if len(checked)!=1 or abs(checked[0].rect.width-595.28)>2 or abs(checked[0].rect.height-841.89)>2:
+            raise TeacherFieldError("Maklumat PdP terlalu panjang untuk satu halaman A4.")
+    return pdf
+
+
 @lru_cache(maxsize=2)
 def archive_bytes(slug, which):
-    meta = catalog()[slug]["archives"][which]
+    meta = all_catalogs()[slug]["archives"][which]
     base, key = _server_settings(_config())
     size = meta["bytes"]
     if not 0 < size <= 21_000_000:
@@ -147,7 +173,7 @@ def rpt_entries(paid):
             "docx_ready": bool(paid), "docx_download_enabled": bool(paid), "word_paid_only": True,
             "is_draft": True, "status": "RUJUKAN SEMENTARA", "note": NOTE,
         }],
-    } for x in catalog().values()]
+    } for x in all_catalogs().values()]
 
 
 def create_blueprint():
@@ -164,7 +190,7 @@ def create_blueprint():
         return jsonify(error=msg),status
 
     def access(slug):
-        if not enabled() or slug not in COUNTS:
+        if not enabled() or (slug not in COUNTS and (slug!=pi_duration.SLUG or optional_pi() is None)):
             return None,None,err("Bahan tidak tersedia.",404)
         try:
             cfg = _config()
@@ -190,10 +216,11 @@ def create_blueprint():
     def available(slug):
         _,account,denied=access(slug)
         if denied is not None:return denied
-        row=catalog()[slug]
+        row=all_catalogs()[slug]
+        extra={"duration_options":[30,60]} if slug==pi_duration.SLUG else {}
+        items=[pi_duration.available_item(x) if extra else {k:x[k] for k in ("id","field","title","sp")} for x in row["items"]]
         return jsonify(curriculum="kp2027",stream="pendidikan-khas",year=1,subject=row["label"],academic_status=NOTE,
-            items=[{k:x[k] for k in ("id","field","title","sp")} for x in row["items"]],
-            rpt_pdf=True,rpt_word=has_active_paid_access(account))
+            items=items, rpt_pdf=True,rpt_word=has_active_paid_access(account),**extra)
 
     @bp.get(API+"/<slug>/rpt.<fmt>")
     def rpt(slug,fmt):
@@ -203,7 +230,7 @@ def create_blueprint():
         if fmt=="docx" and not has_active_paid_access(account):
             return err("RPT Word untuk pengguna berbayar dan Rakan Pembangun aktif.",403)
         try:
-            data,name=member(slug,catalog()[slug]["rpt"][fmt],fmt)
+            data,name=member(slug,all_catalogs()[slug]["rpt"][fmt],fmt)
         except Exception:
             return err("Fail belum tersedia.",503)
         res=send(data,name,fmt)
@@ -217,10 +244,12 @@ def create_blueprint():
         if request.headers.get("Origin")!=ORIGIN:return err("Buka CikguLaju untuk memuat turun.",403)
         if not request.is_json or not 0<(request.content_length or 0)<=8192:return err("Pilihan tidak sah.",400)
         val=request.get_json(silent=True)
-        if not isinstance(val,dict) or set(val)-EXTRA_FIELDS!={"lesson","format"}:
+        pi=slug==pi_duration.SLUG
+        options={"lesson","format","minutes","school_type"} if pi else {"lesson","format"}
+        if not isinstance(val,dict) or set(val)-EXTRA_FIELDS!=options:
             return err("Pilihan tidak sah.",400)
         n,fmt=val["lesson"],val["format"]
-        if type(n) is not int or not 1<=n<=COUNTS[slug] or not isinstance(fmt,str) or fmt not in MIME:
+        if type(n) is not int or not 1<=n<=(192 if pi else COUNTS[slug]) or not isinstance(fmt,str) or fmt not in MIME:
             return err("RPH tidak tersedia.",404)
         try:
             fields=validated_fields(val)
@@ -231,12 +260,15 @@ def create_blueprint():
             if type(remaining) is not int or not 0<=remaining<=10:return err("Baki janaan tidak dapat disahkan.",503)
             if remaining==0:return err("10 janaan percuma telah habis.",403)
         try:
-            item=catalog()[slug]["items"][n-1]
-            data,name=member(slug,item[fmt],fmt)
-            if needs_fields(fields):
-                source=data if fmt=="docx" else member(slug,item["docx"],"docx")[0]
-                data=customize(slug,source,fields,fmt)
-        except TeacherFieldError as exc:return err(str(exc),400)
+            if pi:
+                data,name=pi_duration.render(member,optional_pi(),val,fields,needs_fields,_approved_pi_pdf)
+            else:
+                item=catalog()[slug]["items"][n-1]
+                data,name=member(slug,item[fmt],fmt)
+                if needs_fields(fields):
+                    source=data if fmt=="docx" else member(slug,item["docx"],"docx")[0]
+                    data=customize(slug,source,fields,fmt)
+        except (TeacherFieldError,pi_duration.InvalidSelection) as exc:return err(str(exc),400)
         except Exception:return err("Fail belum tersedia. Kuota tidak ditolak.",503)
         if not paid:
             try:out=authorize_rendered_document(account,account["telegram_user_id"],data,
