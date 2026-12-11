@@ -5,6 +5,7 @@ from io import BytesIO
 from urllib.parse import urlencode
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from zipfile import ZipFile
+from pathlib import Path
 import json
 import os
 import re
@@ -139,6 +140,57 @@ def load_private(url,key):
 
 def inventory(config):
     return load_private(config["supabase_url"],config["supabase_key"])[1]
+
+# Derived from the verified private release. Only the already-visible menu fields are stored.
+CATALOGUE_SHA256 = "bbf7c5c4ef46d2b32f6efdb470dc1ce63d8d222a0e0e6147f239942fc77e5719"
+SOURCE_MANIFEST_SHA256 = "47002a62efd303a4d96a804976329e0c391932ce84276f1a0b572a2c74ff585d"
+
+@lru_cache(maxsize=1)
+def _read_catalogue():
+    raw = Path(__file__).with_name("kp2027_english_y1_v2_menu.json").read_bytes()
+    if len(raw) > 25000 or sha256(raw).hexdigest() != CATALOGUE_SHA256:
+        raise ValueError("Unpinned English textbook catalogue")
+    index = json.loads(raw)
+    if (set(index) != {"archive_sha256", "source_manifest_sha256", "items"}
+            or index["archive_sha256"] != DIGEST
+            or index["source_manifest_sha256"] != SOURCE_MANIFEST_SHA256):
+        raise ValueError("Wrong English textbook release")
+    items = index["items"]
+    if (not isinstance(items, list) or tuple(x["no"] for x in items) != EXPECTED
+            or any(set(x) != {"no", "unit", "tajuk", "sp"} or type(x["no"]) is not int
+                   or any(not isinstance(x[f], str) or not 0 < len(x[f]) <= 160
+                          for f in ("unit", "tajuk", "sp")) for x in items)):
+        raise ValueError("English textbook catalogue incomplete")
+    return items
+
+def _verify_catalogue_parts(url, key, opener=None):
+    if url.rstrip("/") != HOST or not isinstance(key, str) or len(key) < 30 or key.startswith("sb_publishable_"):
+        raise ValueError("Private server configuration required")
+    headers = {"apikey": key, "Accept": "application/json"}
+    if not key.startswith("sb_secret_"):
+        headers["Authorization"] = "Bearer " + key
+    # One indexed metadata query; never pull payload bytes for browsing PdP.
+    query = urlencode({"select": "part_no,archive_sha256", "archive_sha256": "eq." + DIGEST,
+                       "order": "part_no.asc", "limit": str(len(PART_BYTES) + 1)})
+    req = Request(HOST + "/rest/v1/" + TABLE + "?" + query, headers=headers)
+    call = opener or build_opener(NoRedirect()).open
+    with call(req, timeout=8) as response:
+        if response.status != 200:
+            raise ValueError("Private archive unavailable")
+        raw = response.read(2049)
+    if len(raw) > 2048:
+        raise ValueError("Invalid archive part metadata")
+    rows = json.loads(raw)
+    if (not isinstance(rows, list) or len(rows) != len(PART_BYTES)
+            or any(not isinstance(row, dict) or type(row.get("part_no")) is not int
+                   or row["part_no"] != n or row.get("archive_sha256") != DIGEST
+                   for n, row in enumerate(rows, 1))):
+        raise ValueError("Incomplete English textbook release")
+
+def catalogue(config):
+    items = _read_catalogue()
+    _verify_catalogue_parts(config["supabase_url"], config["supabase_key"])
+    return items
 
 def public_items(rows):
     return [{"no":n,"unit":f"Unit {r['unit']}: {r['unit_name']}",
