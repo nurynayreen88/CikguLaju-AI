@@ -76,8 +76,14 @@ jobs:
               expect(page.locator('#workspace')).to_be_visible()
               page.locator('[data-web-view=account]').click()
               expect(page.locator('#profile-save')).to_be_enabled()
-              page.locator('#profile-school-manual').click()
-              expect(page.locator('#profile-district').locator('..')).to_be_hidden()
+              for selector in ['#profile-state-label','#profile-district-label','#profile-school-choice-label','#profile-school','.school-logo-card']:
+                  expect(page.locator(selector)).to_be_hidden()
+              page.locator('#profile-school-directory').check()
+              for selector in ['#profile-state-label','#profile-district-label','#profile-school-choice-label']:
+                  expect(page.locator(selector)).to_be_visible()
+              page.locator('#profile-school-manual').check()
+              for selector in ['#profile-state-label','#profile-district-label','#profile-school-choice-label']:
+                  expect(page.locator(selector)).to_be_hidden()
               expect(page.locator('#profile-school')).to_be_editable()
               page.locator('#profile-school').fill('Sekolah Swasta Seri Ilmu')
               expect(page.locator('#school-logo-auto')).to_be_disabled()
@@ -89,7 +95,7 @@ jobs:
               page.reload(wait_until='domcontentloaded')
               page.locator('[data-web-view=account]').click()
               expect(page.locator('#profile-save')).to_be_enabled()
-              expect(page.locator('#profile-school-manual')).to_have_attribute('aria-pressed','true')
+              expect(page.locator('#profile-school-manual')).to_be_checked()
               expect(page.locator('#profile-school')).to_have_value('SEKOLAH SWASTA SERI ILMU')
               expect(page.locator('#school-logo-preview')).to_be_visible()
               page.locator('#school-logo-file').set_input_files(dict(name='logo.png',mimeType='image/png',buffer=png))
@@ -97,8 +103,8 @@ jobs:
               with page.expect_response(lambda r:r.url.endswith('/api/web/teacher/school-logo') and r.request.method=='POST'):
                   page.locator('#school-logo-upload').click()
               assert len(uploads)==2
-              page.locator('#profile-school-manual').click()
-              expect(page.locator('#profile-school-manual')).to_have_attribute('aria-pressed','false')
+              page.locator('#profile-school-directory').check()
+              expect(page.locator('#profile-school-directory')).to_be_checked()
               assert page.locator('#profile-school').evaluate('(node) => node.readOnly')
               browser.close()
           PY
