@@ -168,13 +168,13 @@ for(const n of [2,3,4,5,6]){
 
 const listeners={};
 function mockSelect(name){
- return {value:"",options:[],addEventListener(event,fn){listeners[name+"."+event]=fn;}};
+ return {value:"",options:[],before(){},addEventListener(event,fn){listeners[name+"."+event]=fn;}};
 }
 const curriculum=mockSelect("curriculum"),year=mockSelect("year"),subject=mockSelect("subject"),unit=mockSelect("unit");
 const lesson=mockSelect("lesson"),theme=mockSelect("theme"),topic=mockSelect("topic"),component=mockSelect("component");
 const catalogueCalls=[];
 const catalogStatus={textContent:"",children:[],replaceChildren(...items){this.children=items;this.textContent=items.map(x=>x.textContent||"").join(" ");}};
-const makeNode=()=>({textContent:"",children:[],append(...items){this.children.push(...items);},replaceChildren(){this.children=[];}});
+const makeNode=()=>({textContent:"",children:[],addEventListener(){},append(...items){this.children.push(...items);},replaceChildren(){this.children=[];}});
 assert.doesNotMatch(source,/id="dlp-review-data"|id="dlp-rph-preview"/);
 const variantRpt={hidden:true,dataset:{}}, materials={hidden:true,disabled:true};
 const materialAccessNotice={hidden:true,textContent:""};
