@@ -1,4 +1,4 @@
-"""Private, opt-in Word/PDF pair for the proposed 80-hour 2027 RPT."""
+"""Published SHA-pinned private Word/PDF pair for the 80-hour 2027 RPT."""
 import hashlib
 import os
 from urllib.request import Request, build_opener
@@ -18,7 +18,7 @@ PINS = {
 
 
 def enabled(year=YEAR):
-    return type(year) is int and year == YEAR and os.environ.get(FLAG) == "1"
+    return type(year) is int and year == YEAR and os.environ.get(FLAG, "1") == "1"
 
 
 def document(year, fmt, *, config=None, opener=None):
