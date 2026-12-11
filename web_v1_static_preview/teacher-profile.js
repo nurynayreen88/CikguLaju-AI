@@ -70,6 +70,7 @@ function savedProfileReadiness() {
     {label:"Sekolah",ready:Boolean((saved.manual_school && saved.school_name) ||
       (saved.school_code && saved.state_name && saved.district_name)),target:
       manualSchoolMode() ? schoolNameField :
+      !schoolDirectoryOption.checked ? schoolDirectoryOption :
       !schoolStateField.value ? schoolStateField :
       !schoolDistrictField.value ? schoolDistrictField : schoolChoiceField},
     {label:"Kelas",ready:Array.isArray(saved.class_names) &&
@@ -300,6 +301,8 @@ function updateAutoLogoButton() {
     schoolChoiceField.value!==(JSON.parse(teacherProfileState.savedProfile || "{}").school_code || "");
   schoolLogoAutoButton.textContent=preview?"Lihat Logo Sekolah":"Ambil Logo Automatik";
   const busy=profileSaving || schoolLogoSaving;
+  for(const option of [schoolManualOption,schoolDirectoryOption])
+    option.disabled=busy || !teacherProfileState.loaded;
   schoolLogoAutoButton.disabled=busy || !(saved || (preview && !schoolLogoFile.files?.length));
   schoolLogoUpload.disabled=busy || (manualSchoolMode() ? !savedManualLogoVersion() : changingSchool) ||
     !validSchoolLogoFile(schoolLogoFile.files?.[0]);
@@ -445,7 +448,7 @@ function profileEditorData() {
   return {
     display_name: teacherNameField.value.trim().toLocaleUpperCase("ms-MY"),
     school_name: manualSchoolMode() ? schoolNameField.value.trim().toLocaleUpperCase("ms-MY") : schoolNameField.value.trim(),
-    state_name: schoolStateField.value,
+    state_name: manualSchoolMode() ? (JSON.parse(teacherProfileState.savedProfile||"{}").state_name||schoolStateField.value) : schoolStateField.value,
     district_name: manualSchoolMode() ? "" : schoolDistrictField.value,
     school_code: manualSchoolMode() ? "" : schoolChoiceField.value,
     class_names: teacherClassLines(),
@@ -666,19 +669,26 @@ const schoolDistrictField=document.getElementById("profile-district");
 const schoolChoiceField=document.getElementById("profile-school-choice");
 const schoolNameField=document.getElementById("profile-school");
 const schoolPickerNotice=document.getElementById("profile-school-notice");
-const schoolManualButton=document.getElementById("profile-school-manual");
+const schoolManualOption=document.getElementById("profile-school-manual");
+const schoolDirectoryOption=document.getElementById("profile-school-directory");
 const schoolFullNameLabel=document.querySelector('label[for="profile-school"]');
-function manualSchoolMode(){return schoolManualButton?.getAttribute("aria-pressed")==="true";}
-function setManualSchoolMode(on){
-  schoolManualButton?.setAttribute("aria-pressed",String(on));
-  schoolDistrictField.closest(".school-picker").hidden=on;
-  schoolChoiceField.closest(".school-picker").hidden=on;
-  schoolNameField.readOnly=!on;
-  schoolNameField.placeholder=on?"Contoh: Sekolah Swasta Seri Ilmu":"Dipaparkan selepas memilih sekolah";
-  schoolFullNameLabel.textContent=on?"Nama sekolah":"Nama penuh sekolah (direktori)";
-  schoolNameField.required=on;
+function manualSchoolMode(){return schoolManualOption.checked;}
+function setSchoolMode(mode){
+  const manual=mode==="manual",directory=mode==="directory";
+  schoolManualOption.checked=manual;
+  schoolDirectoryOption.checked=directory;
+  for(const field of [schoolStateField,schoolDistrictField,schoolChoiceField])
+    field.closest(".school-picker").hidden=!directory;
+  document.getElementById("profile-school-name-wrap").hidden=!mode;
+  document.querySelector(".school-logo-card").hidden=!mode;
+  schoolPickerNotice.hidden=!mode;
+  schoolLogoAutoButton.hidden=!directory;
+  schoolNameField.readOnly=!manual;
+  schoolNameField.placeholder=manual?"Contoh: Sekolah Swasta Seri Ilmu":"Dipaparkan selepas memilih sekolah";
+  schoolFullNameLabel.textContent=manual?"Nama sekolah":"Nama penuh sekolah (direktori)";
+  schoolNameField.required=manual;
 }
-const manualSchoolNotice="Taip nama sekolah seperti yang cikgu mahu paparkan. PPD dan kod sekolah tidak diperlukan. Negeri boleh dipilih untuk takwim. Cikgu boleh pilih fail logo sendiri dan simpan bersama profil.";
+const manualSchoolNotice="Taip nama sekolah sendiri. Kod sekolah, negeri dan PPD tidak diperlukan. Pilih fail logo sendiri jika mahu dan simpan bersama profil.";
 
 let schoolPickerRequest=0;
 let schoolCatalogOptions=[];
@@ -750,7 +760,7 @@ async function loadSchoolPickerForProfile(profile) {
   const savedDistrict=profile.district_name||"";
   const savedCode=profile.school_code||"";
   const manual=!savedCode&&Boolean(profile.school_name?.trim());
-  setManualSchoolMode(manual);
+  setSchoolMode(manual ? "manual" : (savedCode || savedState ? "directory" : ""));
   schoolNameField.value=(profile.school_name||"").toLocaleUpperCase("ms-MY");
   const currentStates=schoolSelectData.get(schoolStateField)?.items||
     [...schoolStateField.options].filter(option=>option.value).map(option=>({
@@ -800,11 +810,11 @@ for(const control of schoolCombos.keys()) {
   populateSchoolSelect(control,control.options[0]?.textContent||"",rows,control.value);
 }
 
-schoolManualButton?.addEventListener("click",async()=>{
-  if(!teacherProfileState.loaded || profileSaving || schoolLogoSaving)return;
-  const manual=!manualSchoolMode();
+for(const control of [schoolManualOption,schoolDirectoryOption])control.addEventListener("change",async()=>{
+  if(!control.checked || !teacherProfileState.loaded || profileSaving || schoolLogoSaving)return;
+  const manual=manualSchoolMode();
   const seq=++schoolPickerRequest;
-  setManualSchoolMode(manual);
+  setSchoolMode(manual ? "manual" : "directory");
   clearSchoolLogoSelection();
   schoolLogoFile.value="";
   if(manual){
