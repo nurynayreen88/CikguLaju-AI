@@ -13,10 +13,10 @@ CODE = "pengurusan_kehidupan_kp2027_ppki"
 PREFIX = "/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/pengurusan-kehidupan"
 LABEL = "Pengurusan Kehidupan (KP2027)"
 NOTE = "Cadangan pelaksanaan: 45 Standard Pembelajaran, satu RPT untuk Kumpulan A dan B. Padanan dengan edisi akhir Dokumen Kurikulum BPK belum disahkan berasingan."
-STEM = "RPT-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-KP2027"
+STEM = "RPT-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-KP2027-v2"
 PINS = {
-    "pdf": (307972, "6071dde328854441a90899b42ac0463d22de7cf5779080d896ae826737d76f3e", "application/pdf"),
-    "docx": (46475, "3a600b923aa881c41255f0b521182370249f4f1d15e22960a9ad6baeb9058d1f", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
+    "pdf": (307970, "0e98a443110e0bb7a7b70291ef990e7e39628b99ce485304c8842e486865206c", "application/pdf"),
+    "docx": (46468, "d94eda98fe5fd392f3ebf1f5055ee9e9288c096564cd903a4168671ee48a2bc1", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
 }
 
 

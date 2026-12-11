@@ -152,4 +152,6 @@ def create_blueprint():
         res=send(path,fmt,data,digest)
         if not paid:res.headers["X-RPH-Trial-Remaining"]=str(out["remaining"])
         return res
+    from web.ppki_kp2027_pengurusan_t1_release import create_blueprint as create_pengurusan_blueprint
+    bp.register_blueprint(create_pengurusan_blueprint())
     return bp

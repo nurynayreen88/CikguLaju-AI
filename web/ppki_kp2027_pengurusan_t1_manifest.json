@@ -1,0 +1,687 @@
+{
+  "edition": "pengurusan-kehidupan-ppki-kp2027-t1",
+  "academic_status": "Cadangan pelaksanaan berasaskan rujukan yang dibekalkan; padanan DK BPK akhir belum disahkan berasingan.",
+  "archive": {
+    "bytes": 3040670,
+    "sha256": "7ae3ed2aa91d4702dfe23fefc8e0b06b65dfe284e4e7a0d28d072390db024093"
+  },
+  "items": [
+    {
+      "id": 1,
+      "sp": "1.1.1",
+      "field": "Makan dan Minum",
+      "title": "Kenali alat makan dan minum",
+      "suggested_week": 5
+    },
+    {
+      "id": 2,
+      "sp": "1.1.2",
+      "field": "Makan dan Minum",
+      "title": "Kegunaan alat makan dan minum",
+      "suggested_week": 7
+    },
+    {
+      "id": 3,
+      "sp": "1.1.3",
+      "field": "Makan dan Minum",
+      "title": "Motor dan pengamatan ketika menggunakan alatan",
+      "suggested_week": 8
+    },
+    {
+      "id": 4,
+      "sp": "1.1.4",
+      "field": "Makan dan Minum",
+      "title": "Amali alat makan dan minum",
+      "suggested_week": 8
+    },
+    {
+      "id": 5,
+      "sp": "1.1.5",
+      "field": "Makan dan Minum",
+      "title": "Bersihkan tangan dan mulut waktu makan",
+      "suggested_week": 9
+    },
+    {
+      "id": 6,
+      "sp": "1.1.6",
+      "field": "Makan dan Minum",
+      "title": "Bersihkan dan simpan alat makan",
+      "suggested_week": 10
+    },
+    {
+      "id": 7,
+      "sp": "1.2.1",
+      "field": "Pakaian",
+      "title": "Jenis pakaian harian",
+      "suggested_week": 11
+    },
+    {
+      "id": 8,
+      "sp": "1.2.2",
+      "field": "Pakaian",
+      "title": "Kenal contoh pakaian harian",
+      "suggested_week": 12
+    },
+    {
+      "id": 9,
+      "sp": "1.2.3",
+      "field": "Pakaian",
+      "title": "Motor bersedia memakai pakaian",
+      "suggested_week": 13
+    },
+    {
+      "id": 10,
+      "sp": "1.2.4",
+      "field": "Pakaian",
+      "title": "Pakai dan tanggalkan pakaian luar",
+      "suggested_week": 14
+    },
+    {
+      "id": 11,
+      "sp": "1.3.1",
+      "field": "Kemudahan di Sekolah",
+      "title": "Kenal kemudahan sekolah",
+      "suggested_week": 15
+    },
+    {
+      "id": 12,
+      "sp": "1.3.2",
+      "field": "Kemudahan di Sekolah",
+      "title": "Cara guna kemudahan sekolah",
+      "suggested_week": 16
+    },
+    {
+      "id": 13,
+      "sp": "1.3.3",
+      "field": "Kemudahan di Sekolah",
+      "title": "Amali guna kemudahan sekolah",
+      "suggested_week": 18
+    },
+    {
+      "id": 14,
+      "sp": "1.3.4",
+      "field": "Kemudahan di Sekolah",
+      "title": "Amalan keselamatan di sekolah",
+      "suggested_week": 20
+    },
+    {
+      "id": 15,
+      "sp": "1.4.1",
+      "field": "Mengurus Wang Saku",
+      "title": "Kenali wang saku",
+      "suggested_week": 21
+    },
+    {
+      "id": 16,
+      "sp": "1.4.2",
+      "field": "Mengurus Wang Saku",
+      "title": "Kegunaan wang saku",
+      "suggested_week": 22
+    },
+    {
+      "id": 17,
+      "sp": "1.4.3",
+      "field": "Mengurus Wang Saku",
+      "title": "Jaga wang saku dengan selamat",
+      "suggested_week": 22
+    },
+    {
+      "id": 18,
+      "sp": "1.4.4",
+      "field": "Mengurus Wang Saku",
+      "title": "Amali berbelanja",
+      "suggested_week": 23
+    },
+    {
+      "id": 19,
+      "sp": "2.1.1",
+      "field": "Menjaga Kebersihan dan Keselamatan Oral",
+      "title": "Alatan kebersihan oral",
+      "suggested_week": 24
+    },
+    {
+      "id": 20,
+      "sp": "2.1.2",
+      "field": "Menjaga Kebersihan dan Keselamatan Oral",
+      "title": "Cara jaga kebersihan mulut",
+      "suggested_week": 25
+    },
+    {
+      "id": 21,
+      "sp": "2.1.3",
+      "field": "Menjaga Kebersihan dan Keselamatan Oral",
+      "title": "Sebab menjaga kebersihan oral",
+      "suggested_week": 26
+    },
+    {
+      "id": 22,
+      "sp": "2.1.4",
+      "field": "Menjaga Kebersihan dan Keselamatan Oral",
+      "title": "Motor dan pengamatan penjagaan oral",
+      "suggested_week": 26
+    },
+    {
+      "id": 23,
+      "sp": "2.1.5",
+      "field": "Menjaga Kebersihan dan Keselamatan Oral",
+      "title": "Amali rutin kebersihan oral",
+      "suggested_week": 27
+    },
+    {
+      "id": 24,
+      "sp": "2.2.1",
+      "field": "Menjaga Kebersihan dan Keselamatan Anggota Seksual",
+      "title": "Kenali istilah anggota peribadi",
+      "suggested_week": 28
+    },
+    {
+      "id": 25,
+      "sp": "2.2.2",
+      "field": "Menjaga Kebersihan dan Keselamatan Anggota Seksual",
+      "title": "Kenal cara menjaga anggota peribadi",
+      "suggested_week": 29
+    },
+    {
+      "id": 26,
+      "sp": "2.2.3",
+      "field": "Menjaga Kebersihan dan Keselamatan Anggota Seksual",
+      "title": "Sebab menjaga kebersihan dan privasi",
+      "suggested_week": 30
+    },
+    {
+      "id": 27,
+      "sp": "2.2.4",
+      "field": "Menjaga Kebersihan dan Keselamatan Anggota Seksual",
+      "title": "Motor semasa rutin kebersihan peribadi",
+      "suggested_week": 30
+    },
+    {
+      "id": 28,
+      "sp": "2.2.5",
+      "field": "Menjaga Kebersihan dan Keselamatan Anggota Seksual",
+      "title": "Simulasi rutin peribadi selamat",
+      "suggested_week": 31
+    },
+    {
+      "id": 29,
+      "sp": "2.3.1",
+      "field": "Menjaga Kebersihan dan Keselamatan Diri di Tandas",
+      "title": "Kenal urutan mengurus diri di tandas",
+      "suggested_week": 32
+    },
+    {
+      "id": 30,
+      "sp": "2.3.2",
+      "field": "Menjaga Kebersihan dan Keselamatan Diri di Tandas",
+      "title": "Kemas pakaian selepas ke tandas",
+      "suggested_week": 33
+    },
+    {
+      "id": 31,
+      "sp": "2.3.3",
+      "field": "Menjaga Kebersihan dan Keselamatan Diri di Tandas",
+      "title": "Amali urutan pengurusan tandas",
+      "suggested_week": 33
+    },
+    {
+      "id": 32,
+      "sp": "2.3.4",
+      "field": "Menjaga Kebersihan dan Keselamatan Diri di Tandas",
+      "title": "Keselamatan di tandas",
+      "suggested_week": 34
+    },
+    {
+      "id": 33,
+      "sp": "3.1.1",
+      "field": "Kemahiran Mengurus Tempat Tinggal",
+      "title": "Ruang dan bilik di rumah",
+      "suggested_week": 35
+    },
+    {
+      "id": 34,
+      "sp": "3.1.2",
+      "field": "Kemahiran Mengurus Tempat Tinggal",
+      "title": "Fungsi alat dan perabot di rumah",
+      "suggested_week": 35
+    },
+    {
+      "id": 35,
+      "sp": "3.1.3",
+      "field": "Kemahiran Mengurus Tempat Tinggal",
+      "title": "Cara menjaga kekemasan ruang",
+      "suggested_week": 36
+    },
+    {
+      "id": 36,
+      "sp": "3.1.4",
+      "field": "Kemahiran Mengurus Tempat Tinggal",
+      "title": "Motor semasa mengemas ruang",
+      "suggested_week": 36
+    },
+    {
+      "id": 37,
+      "sp": "3.1.5",
+      "field": "Kemahiran Mengurus Tempat Tinggal",
+      "title": "Guna alat dan perabot dengan selamat",
+      "suggested_week": 37
+    },
+    {
+      "id": 38,
+      "sp": "4.1.1",
+      "field": "Kemahiran Sosial",
+      "title": "Kenal emosi diri",
+      "suggested_week": 39
+    },
+    {
+      "id": 39,
+      "sp": "4.1.2",
+      "field": "Kemahiran Sosial",
+      "title": "Terangkan perasaan dan keperluan",
+      "suggested_week": 39
+    },
+    {
+      "id": 40,
+      "sp": "4.1.3",
+      "field": "Kemahiran Sosial",
+      "title": "Kenal dewasa yang dipercayai",
+      "suggested_week": 40
+    },
+    {
+      "id": 41,
+      "sp": "4.1.4",
+      "field": "Kemahiran Sosial",
+      "title": "Interaksi positif dan sopan",
+      "suggested_week": 40
+    },
+    {
+      "id": 42,
+      "sp": "5.1.1",
+      "field": "Permainan Secara Individu",
+      "title": "Kenal permainan individu",
+      "suggested_week": 5
+    },
+    {
+      "id": 43,
+      "sp": "5.1.2",
+      "field": "Permainan Secara Individu",
+      "title": "Sediakan alat permainan",
+      "suggested_week": 15
+    },
+    {
+      "id": 44,
+      "sp": "5.1.3",
+      "field": "Permainan Secara Individu",
+      "title": "Sasar, guling dan padan",
+      "suggested_week": 25
+    },
+    {
+      "id": 45,
+      "sp": "5.1.4",
+      "field": "Permainan Secara Individu",
+      "title": "Beritahu pengalaman bermain",
+      "suggested_week": 34
+    }
+  ],
+  "files": {
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.1.docx": {
+      "bytes": 38047,
+      "sha256": "0bc5fd5b58abd3e03ba60f66953d9da251115e87f0a18c4205cf1ceb32fbc051"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.1.pdf": {
+      "bytes": 50431,
+      "sha256": "e906074e49fc18f7cf55024e254d6d27edd18e310d8222b7ce7f3d0bbcecb4af"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.2.docx": {
+      "bytes": 38064,
+      "sha256": "db2dc4283fd5b7211b187b72a03eb370dab3f0751cddd6df4960d8602b235442"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.2.pdf": {
+      "bytes": 50103,
+      "sha256": "b9f62be05defad346d4abcf4fe1d6e641cb9e495c7469a766191a3751f46ae9c"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.3.docx": {
+      "bytes": 38087,
+      "sha256": "03bfbb8efdc13d41618b4ac66c96dd94ca65dfc87486d8ba1561ebfe6d494914"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.3.pdf": {
+      "bytes": 50646,
+      "sha256": "a181c7497254130f935ec61c16f3fdef10803b3229c762988f7b447bc61f6907"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.4.docx": {
+      "bytes": 38062,
+      "sha256": "94b7890cbcc6de367b1ac2121e838617980d77c0ded4d5bc178871f029406994"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.4.pdf": {
+      "bytes": 50974,
+      "sha256": "b917b6d0f8856e6ca2e820732f7fbbe69f818408b9f56e248b71b992526e137e"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.5.docx": {
+      "bytes": 37997,
+      "sha256": "46bd2611b135b410f666f7af56a161ec763757f0a00356ef0cd5535636bfc821"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.5.pdf": {
+      "bytes": 50498,
+      "sha256": "0e19036a387796d9af853b98e05057b996d3db2db8ee11679e2c37495ee6a7b2"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.6.docx": {
+      "bytes": 38019,
+      "sha256": "76f06ea0739029be68ed3fa68502376cdcea7e1e031becb339a42ccabb0d6aa6"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.1.6.pdf": {
+      "bytes": 50064,
+      "sha256": "3c58ef4f2df03dcb685c104648c9559284a5088113a2d056dbafd1bc2c823941"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.1.docx": {
+      "bytes": 37983,
+      "sha256": "507af6d4f1b102af5e0cc38390e8e72f84be9f1129a673eef6f5b37d853f86f0"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.1.pdf": {
+      "bytes": 50073,
+      "sha256": "f7280c70853828c06119156df2278a36487fb2109ddd1259982ec34f75a86dba"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.2.docx": {
+      "bytes": 38092,
+      "sha256": "dfb3a6daddd09316e033d27b3075659e90de63c90a8c5070c75f1fb34a1c6e0f"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.2.pdf": {
+      "bytes": 50712,
+      "sha256": "a020a0604963c53c65f0998367277c3b197b57abe13ebc86b9b29047a3455527"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.3.docx": {
+      "bytes": 38009,
+      "sha256": "51307ab2eed353fd0392e96de592085094a14d1f3141d0feee7f854801cfd871"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.3.pdf": {
+      "bytes": 49917,
+      "sha256": "73bb28dfbe6111b14bd580dc7d572b5397364296149e02091b894438490feb51"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.4.docx": {
+      "bytes": 38107,
+      "sha256": "843605b3e129ea00dc0bca812710a4d296d937dabb46dda035f8fc5f35addba3"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.2.4.pdf": {
+      "bytes": 50300,
+      "sha256": "083f42314acc454063adad8905917848e79ece566df652a9f89981323111776e"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.1.docx": {
+      "bytes": 38056,
+      "sha256": "8e70fa86c377a589608225abf1eeb5ba68e7c4a9051d544ad3fa64c65753628a"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.1.pdf": {
+      "bytes": 50799,
+      "sha256": "4b344814ab8d158a26b8c055a5f4cfcef323fd0476c0d29294190c3aa17c3675"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.2.docx": {
+      "bytes": 38059,
+      "sha256": "74ed4c0cf91c1f074dda85ab044add90cd27e58c92f47648c1e6aa61b6d4bec2"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.2.pdf": {
+      "bytes": 50909,
+      "sha256": "3af887f0844d048a52a797c99bca3abb12545f2b313f70d105455749591f7974"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.3.docx": {
+      "bytes": 38067,
+      "sha256": "bca26d9b169aa67980483df51ec3d4ce6c67567b5e1a22a5d7b5e5ccbd575e8c"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.3.pdf": {
+      "bytes": 50770,
+      "sha256": "21bd2438e83a311a6d96a3afaffaab5a3900f9049830005182824e436021deaa"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.4.docx": {
+      "bytes": 38071,
+      "sha256": "e1d5c8aaa63300cc6c38fd438e28b6574052c8b52cf303aa8378da188d500889"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.3.4.pdf": {
+      "bytes": 50958,
+      "sha256": "548120849008eb7e3896f7b33701e4b4ecfddbdf40098f722afeabcf1557cc7c"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.1.docx": {
+      "bytes": 37989,
+      "sha256": "4fdcea1933d0c2533cf0740a0fa82ee51cc94bde9adbc9c1415b777738737df0"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.1.pdf": {
+      "bytes": 51227,
+      "sha256": "7dfcb741284cd8bf4aaa95d3c85c44f872cb4b09c927d601e8052e7c9debbdbd"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.2.docx": {
+      "bytes": 38004,
+      "sha256": "b5c330c430976e921db03730e205fa95cf3ffa3cc954cda4cf1f13fb17c21217"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.2.pdf": {
+      "bytes": 51102,
+      "sha256": "0b5443fcb77904eec4518312b74d4a7f39a1ce83ff1ff51bfa0f6d7c18f279b3"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.3.docx": {
+      "bytes": 38004,
+      "sha256": "4ee58bd175b79d5d2eddb3fddf7664ce61a5c7002a322786c2a364237f70eba8"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.3.pdf": {
+      "bytes": 51592,
+      "sha256": "eb46aa0eef0e3973163d2526740ba30339d97f8ff59e849e511a2888d3cb824f"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.4.docx": {
+      "bytes": 38017,
+      "sha256": "38b10bdb5ad4c15cb51c753b8d4cac181749bfcec0db643f1697944f31c67a62"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-1.4.4.pdf": {
+      "bytes": 50716,
+      "sha256": "9b1475963e1989190267182cabfe6dd9894221ea08db9322d02c7a13514ffa23"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.1.docx": {
+      "bytes": 37995,
+      "sha256": "ea1518a631954f67ffb054db9e0a03ca832be8a2f090551475626b6bdba5541e"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.1.pdf": {
+      "bytes": 50608,
+      "sha256": "5829cfdd1051a22f06854c2b3899f2bf7e26484c11051ef9d3a3e54a6b3c2a35"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.2.docx": {
+      "bytes": 38014,
+      "sha256": "a71b097a0c662a7890087ceb31bfdd8aadad6a0029d92e5fc4b9a90079f6aace"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.2.pdf": {
+      "bytes": 49780,
+      "sha256": "5f0987ed4fd1614f8a09431da63c3f6c56dd655836c4392582c2ad80865d9e2d"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.3.docx": {
+      "bytes": 38004,
+      "sha256": "498885b5afda20b608beef544ff1501581ca5824d6efeccc8ab488ca3e5dd811"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.3.pdf": {
+      "bytes": 50120,
+      "sha256": "1a924d047b67e793239a61c181b3763fc2109f3c1bca2c6617ae18d90c15e7ee"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.4.docx": {
+      "bytes": 38025,
+      "sha256": "9575f0054f3598ab05e2e46e504b06608daced979237bbc9aa5c93b07be0dbc5"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.4.pdf": {
+      "bytes": 50194,
+      "sha256": "0d48ad8a108e5cbe0a2477dcd4c51a560be2ecf3e4d8d629c2d2b81a9b1e8afe"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.5.docx": {
+      "bytes": 38019,
+      "sha256": "fb399faa9c5114842e5798a4f7dac01b8c16e0e4406f40ad5f8d45c445d89289"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.1.5.pdf": {
+      "bytes": 50355,
+      "sha256": "19827d952da3a6efdb0a571cbc68885cd692493cfef1e715fe379641f1ede28b"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.1.docx": {
+      "bytes": 38080,
+      "sha256": "2379ec0497abe9c452f6ad45d42c8303cb877165d04f339b31707c6f519f9665"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.1.pdf": {
+      "bytes": 50713,
+      "sha256": "b8765e6aa9bb0b72ebb9377cc2339f71820df9b686be8e771dc7aac81391054a"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.2.docx": {
+      "bytes": 38036,
+      "sha256": "d4916e2c945add8233b5b106c2ae301854b5ad7cf61f1421f92d8752152be09c"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.2.pdf": {
+      "bytes": 50668,
+      "sha256": "5c3383cc6da480cc2c7fd5391dc7f11915eac2cd9a7a9fdecf10ebba21b1b985"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.3.docx": {
+      "bytes": 38028,
+      "sha256": "4e2e790ba1478895eb37384b3b5bb1d2be09eb6f59122849078064ccbcccf698"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.3.pdf": {
+      "bytes": 50579,
+      "sha256": "8ff12f1540de0e08eb29eb6af5fc724ebfd91f0dbef11e96e2680bd524231bfe"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.4.docx": {
+      "bytes": 38040,
+      "sha256": "3cffb747a67b0d875e1141a81c96fafb815accc729126c6b0b20fe3b1ff4dba2"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.4.pdf": {
+      "bytes": 50547,
+      "sha256": "4854383e712d4cb20c817c8763778a15fd85c25a704cadad9836e7bb20a1db0c"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.5.docx": {
+      "bytes": 38064,
+      "sha256": "5b8f30d95b956d6332aaeedfd3256e6e3c8206d9d5c17529b856b6168f781c53"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.2.5.pdf": {
+      "bytes": 50406,
+      "sha256": "c5c05a82dcdabef4e8d2b934a2695479551543dcc0b53afa8155f65551593cde"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.1.docx": {
+      "bytes": 38013,
+      "sha256": "910ba6b8637fe5c2095c2396f374bf3ca359be732818d9cbe059095f49aae126"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.1.pdf": {
+      "bytes": 50029,
+      "sha256": "66b4363b58805232f26aafa4c67d71dd7c44ff79b8ec98fa4087d894eb566c17"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.2.docx": {
+      "bytes": 38016,
+      "sha256": "440974ea4f8160f7b6b790b475bf43253001f6f2a8b3bfd90f2f8b2eae14b389"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.2.pdf": {
+      "bytes": 50017,
+      "sha256": "7645b1744b37abc4829fac84c828907b7fadcb25ef416ba2457c11e4cc442028"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.3.docx": {
+      "bytes": 38069,
+      "sha256": "059857988922b059b0738328f7dd26a39bd49168201d1caf9989906e3c23b63f"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.3.pdf": {
+      "bytes": 50462,
+      "sha256": "f57ae2fb9c3d0dd66b0563b88af58d9d949cd9fe67e4b51cab6d9ae7033617cf"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.4.docx": {
+      "bytes": 37995,
+      "sha256": "c8439cbb8e4049d89054f7047c33aa903b27a5f2e044da481a2f3d5b59288fe4"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-2.3.4.pdf": {
+      "bytes": 49838,
+      "sha256": "58d2efb41ed72b677c0ababcbce796f3bf2de626f2f898e1bebe97d21690d352"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.1.docx": {
+      "bytes": 38046,
+      "sha256": "ed613aa679ece2a59337c0f1ca95ad2a7880b956bb36c97518e05a6d747836f2"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.1.pdf": {
+      "bytes": 50695,
+      "sha256": "b08934cbad736433f4c3c061b3eca4a62e326ad76bd21a4706f0ac5b86294517"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.2.docx": {
+      "bytes": 38042,
+      "sha256": "7606bda35d59a0fc9e414560f096d93e625a5a4e2df117d16a62ce11427ac6b1"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.2.pdf": {
+      "bytes": 50121,
+      "sha256": "e57d71a2cbdc7eebe4ecef97a283c0f96479ac6b836338e0c7b9f239b5c3919c"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.3.docx": {
+      "bytes": 37985,
+      "sha256": "8a18e54df769d72b2dd7494a277dff749115db3d54cfbe4d8643385f56ce290e"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.3.pdf": {
+      "bytes": 50048,
+      "sha256": "348c8ff26dcd73869c4629f8f9ac21e4769f36eadde50ed01c8da0f4ebf6973f"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.4.docx": {
+      "bytes": 38031,
+      "sha256": "d43143b90edf741c7cc8614ca17535a923430445afa39bc3592107ebcd0973de"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.4.pdf": {
+      "bytes": 50372,
+      "sha256": "d1e94ca057328e88fab32c998e88a69a6aa27d8f2800dd15e20a261a24871f1f"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.5.docx": {
+      "bytes": 38084,
+      "sha256": "ba645a4f581897196b5f123a96887555637988fb6d8f4f1804fbf4e800590e02"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-3.1.5.pdf": {
+      "bytes": 50190,
+      "sha256": "51ed8eee4531062ab51e0c8f51b6fd8bc85ea604391accbb78921984e657f841"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.1.docx": {
+      "bytes": 38087,
+      "sha256": "7b9124165261a9cd34349cafdd74e8d95fc6577be165e75d73eb151f06c726e9"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.1.pdf": {
+      "bytes": 50769,
+      "sha256": "32c0aea8b65b674b0e3bebd3c6abd1aeccb1ae434a73288481d34552a640ce5e"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.2.docx": {
+      "bytes": 38074,
+      "sha256": "8b3c118b9b79482e1e15f2f9e1a58a0b0a2ef811ed98efb29a0bf1d9e17a506a"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.2.pdf": {
+      "bytes": 50747,
+      "sha256": "2b673e47b27c59155e081269c8cdb13a93cf9d7e22961eef3a98c103662e5825"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.3.docx": {
+      "bytes": 38041,
+      "sha256": "c4de01bd1a336dbd5ae500cd54f158f42325a9114feba6461596b478fdbcb00e"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.3.pdf": {
+      "bytes": 51132,
+      "sha256": "a9efaf7fd94d76922f6acdf23fdeeb106825e77c52d98a892039bfdb472fe65a"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.4.docx": {
+      "bytes": 38059,
+      "sha256": "eaf758b3e5e3fcee8d8e258e90fd10126bb2c87cbd9c1c56beaa0bf2cc9201ce"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-4.1.4.pdf": {
+      "bytes": 50055,
+      "sha256": "16286c2e2652d0aa26d007d0e1944980e872a71fede89f7fbd3be0f63281d86a"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.1.docx": {
+      "bytes": 38005,
+      "sha256": "50d02be9812a42b2733b28a0666a1a3e2e9728d495bc69ea7b7ab90149ada5f8"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.1.pdf": {
+      "bytes": 50738,
+      "sha256": "d2b62cab0572670c2a217ae5b947b670ca578f3d2c7d10a6f4eeb20b5d771796"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.2.docx": {
+      "bytes": 38002,
+      "sha256": "34ceff0353d6f836fc47abc6d700d00c901b4cee7f9b83d86bb5e3d7003f5427"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.2.pdf": {
+      "bytes": 50298,
+      "sha256": "d3f7d295477071d9980c027af00cc06652cad4fdcc1e58cfa0fffd95b2bd313a"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.3.docx": {
+      "bytes": 38066,
+      "sha256": "30b0053d2db951246260d1a17560f179f931cf16e60082f7e211010f20b59136"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.3.pdf": {
+      "bytes": 50470,
+      "sha256": "e49e684ec3d6ab41e957f3763b8569ee86736f1fe0b60533a41e111b9aadba43"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.4.docx": {
+      "bytes": 38079,
+      "sha256": "1aa81b7920679fde1cccbe4848fa00f20191a9d69ff359df4d4c82e56e18ef88"
+    },
+    "RPH-Pengurusan-Kehidupan-Pendidikan-Khas-Tahun-1-SP-5.1.4.pdf": {
+      "bytes": 51001,
+      "sha256": "6859c37334a85b1ff872df12a1d6c16a395405fbdcf0cdfaaf419486d958a26e"
+    }
+  }
+}
