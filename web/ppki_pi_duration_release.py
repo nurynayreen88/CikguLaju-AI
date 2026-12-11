@@ -40,7 +40,7 @@ def manifest():
 
 
 CONTROL="kp27-pi-sesi/preview-publication.json"
-_control_cache=(0.0,None,None)
+_control_cache={}
 
 @lru_cache(maxsize=1)
 def manifest_digest():
@@ -66,21 +66,24 @@ def parse_publication(raw, expected_digest):
 
 def publication(cfg):
     """Read the exact edition's private release marker, or fail closed."""
-    from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
-    global _control_cache
-    if manifest() is None or not cfg or cfg.get("account_backend")!="supabase":
+    if manifest() is None:
         return None
+    return read_private_publication(cfg, CONTROL, manifest_digest())
+
+def read_private_publication(cfg, control, digest):
+    if not cfg or cfg.get("account_backend")!="supabase":
+        return None
+    from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
     try:
         base,key=_server_settings(cfg)
-        digest=manifest_digest()
-        cache_key=(base,digest)
-        end,last,current=_control_cache
-        if last==cache_key and monotonic()<end:
+        cache_key=(base,control,digest)
+        end,current=_control_cache.get(cache_key,(0,None))
+        if monotonic()<end:
             return current
         headers={"apikey":key,"Accept":"application/json","Cache-Control":"no-store"}
         if not key.startswith("sb_secret_"):
             headers["Authorization"]="Bearer "+key
-        obj=quote(CONTROL,safe="")
+        obj=quote(control,safe="")
         url=f"{base}/storage/v1/object/authenticated/cikgulaju-materials/{obj}"
         with build_opener(NoRedirects()).open(Request(url,headers=headers),timeout=4) as res:
             raw=res.read(513) if res.status==200 else b""
@@ -88,7 +91,9 @@ def publication(cfg):
     except Exception:
         value=None
     if "cache_key" in locals():
-        _control_cache=(monotonic()+4,cache_key,value)
+        if len(_control_cache)>=8 and cache_key not in _control_cache:
+            _control_cache.clear()
+        _control_cache[cache_key]=(monotonic()+4,value)
     return value
 
 

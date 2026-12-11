@@ -18,6 +18,7 @@ from web.ppki_kp2027_teacher_fields import (
     personalized_pair, validated_fields,
 )
 from web import ppki_pi_duration_release as pi_duration
+from web import ppki_pm_release as pm_release
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 from web_v1_sessions import verify_session_ticket
@@ -47,18 +48,25 @@ def catalog():
     return data
 
 
-def optional_pi():
+OPTIONAL = {pi_duration.SLUG: pi_duration, pm_release.SLUG: pm_release}
+
+def optional_catalog(slug):
     try:
-        return pi_duration.manifest()
+        return OPTIONAL[slug].manifest()
     except (ValueError, KeyError, TypeError, AttributeError, OSError):
         return None
 
 
+def optional_pi():
+    return optional_catalog(pi_duration.SLUG)
+
+
 def all_catalogs():
     result = dict(catalog())
-    optional = optional_pi()
-    if optional is not None:
-        result[pi_duration.SLUG] = optional
+    for slug in OPTIONAL:
+        row = optional_catalog(slug)
+        if row is not None:
+            result[slug] = row
     return result
 
 
@@ -168,18 +176,21 @@ def rpt_entries(paid):
     if not enabled():
         return []
     rows=all_catalogs()
-    if pi_duration.SLUG in rows:
+    for slug, release in OPTIONAL.items():
+        if slug not in rows:
+            continue
         try:
-            state=pi_duration.publication(_config())
+            state=release.publication(_config())
         except Exception:
             state=None
         if state is None or state[0]!="live":
-            rows.pop(pi_duration.SLUG)
+            rows.pop(slug)
     return [{
         "code": x["code"].lower(), "label": x["label"], "years": [{
             "year": 1, "year_label": "Tahun 1 (KP2027)", "pdf_ready": True, "download_enabled": True,
             "docx_ready": bool(paid), "docx_download_enabled": bool(paid), "word_paid_only": True,
-            "is_draft": True, "status": "RUJUKAN SEMENTARA", "note": NOTE,
+            "is_draft": True, "status": "RUJUKAN SEMENTARA",
+            "note": pm_release.NOTE if x["code"]==pm_release.CODE else NOTE,
         }],
     } for x in rows.values()]
 
@@ -198,7 +209,7 @@ def create_blueprint():
         return jsonify(error=msg),status
 
     def access(slug):
-        if not enabled() or (slug not in COUNTS and (slug!=pi_duration.SLUG or optional_pi() is None)):
+        if not enabled() or (slug not in COUNTS and optional_catalog(slug) is None):
             return None,None,err("Bahan tidak tersedia.",404)
         try:
             cfg = _config()
@@ -210,8 +221,8 @@ def create_blueprint():
             account=_lookup(cfg,uid)
             if not isinstance(account,dict) or account.get("authenticated") is not True or account.get("telegram_user_id")!=uid:
                 return None,None,err("Akaun belum disahkan.",403)
-            if slug==pi_duration.SLUG:
-                mode=pi_duration.publication(cfg)
+            if slug in OPTIONAL:
+                mode=OPTIONAL[slug].publication(cfg)
                 if mode is None or (mode[0]=="preview" and (mode[1]!=uid or not has_active_paid_access(account))):
                     return None,None,err("Bahan belum diterbitkan.",404)
         except Exception:
@@ -230,8 +241,10 @@ def create_blueprint():
         if denied is not None:return denied
         row=all_catalogs()[slug]
         extra={"duration_options":[30,60]} if slug==pi_duration.SLUG else {}
-        items=[pi_duration.available_item(x) if extra else {k:x[k] for k in ("id","field","title","sp")} for x in row["items"]]
-        return jsonify(curriculum="kp2027",stream="pendidikan-khas",year=1,subject=row["label"],academic_status=NOTE,
+        items=[OPTIONAL[slug].available_item(x) if slug in OPTIONAL else
+               {k:x[k] for k in ("id","field","title","sp")} for x in row["items"]]
+        return jsonify(curriculum="kp2027",stream="pendidikan-khas",year=1,subject=row["label"],
+            academic_status=pm_release.NOTE if slug==pm_release.SLUG else NOTE,
             items=items, rpt_pdf=True,rpt_word=has_active_paid_access(account),**extra)
 
     @bp.get(API+"/<slug>/rpt.<fmt>")
@@ -261,7 +274,7 @@ def create_blueprint():
         if not isinstance(val,dict) or set(val)-EXTRA_FIELDS!=options:
             return err("Pilihan tidak sah.",400)
         n,fmt=val["lesson"],val["format"]
-        if type(n) is not int or not 1<=n<=(192 if pi else COUNTS[slug]) or not isinstance(fmt,str) or fmt not in MIME:
+        if type(n) is not int or not 1<=n<=(len(all_catalogs()[slug]["items"]) if slug in OPTIONAL else COUNTS[slug]) or not isinstance(fmt,str) or fmt not in MIME:
             return err("RPH tidak tersedia.",404)
         try:
             fields=validated_fields(val)
@@ -275,7 +288,7 @@ def create_blueprint():
             if pi:
                 data,name=pi_duration.render(member,optional_pi(),val,fields,needs_fields,_approved_pi_pdf)
             else:
-                item=catalog()[slug]["items"][n-1]
+                item=all_catalogs()[slug]["items"][n-1]
                 data,name=member(slug,item[fmt],fmt)
                 if needs_fields(fields):
                     source=data if fmt=="docx" else member(slug,item["docx"],"docx")[0]
