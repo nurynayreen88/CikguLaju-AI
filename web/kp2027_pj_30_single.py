@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, build_opener
 from zipfile import ZipFile, BadZipFile
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from time import monotonic
 import json
@@ -62,8 +63,20 @@ def _inventory(_period, base, key):
 
 def ready(config):
     try:
-        return _has_rpt() and _inventory(int(monotonic()//20),str(config.get('supabase_url') or ''),
-                                        str(config.get('supabase_key') or ''))
+        from web import rpt_kp2027_pj_sk as rpt
+        if rpt.EDITION != 'pj-sk-2027-02' or rpt.PINS != RPT_PINS:
+            return False
+        base = str(config.get('supabase_url') or '')
+        key = str(config.get('supabase_key') or '')
+        if not base or not key:
+            return False
+        # Both checks read pinned metadata from separate Supabase tables.
+        # They are independent; neither is an alternative gate for the other.
+        # Keep the existing cache windows and continue to require both checks.
+        with ThreadPoolExecutor(max_workers=1, thread_name_prefix='pj-rpt-ready') as pool:
+            rpt_ready = pool.submit(_has_rpt)
+            inventory_ready = _inventory(int(monotonic() // 20), base, key)
+            return bool(inventory_ready and rpt_ready.result())
     except (Unavailable,OSError,ValueError,AttributeError):
         return False
 
