@@ -1134,22 +1134,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
 <h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Aliran dan kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH PDF, RPH Word, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
 <label for="rph-stream">Aliran</label><select id="rph-stream"><option value="">Pilih Aliran</option><option value="perdana">Perdana</option><option value="pendidikan-khas">Pendidikan Khas</option></select>
-<section id="ppki-kp2027-year-one" class="rph-guide" aria-label="KP2027 Pendidikan Khas Tahun 1" hidden>
- <h3>KP2027 Pendidikan Khas · Tahun 1</h3>
- <p>RPT dan 31 RPH Jawi Pendidikan Islam.</p>
- <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/pendidikan-islam">Buka Pendidikan Islam Tahun 1</a></p>
- <details id="adm-picker-details" style="margin-top:1rem">
- <summary>Alam dan Manusia Tahun 1: RPH dan RPT</summary>
- <div id="adm-picker-root" style="padding:.75rem 0">
-  <p>23 RPH meliputi Diri Saya dan Keluarga serta Segar dan Ceria. Padanan dengan edisi akhir Dokumen Kurikulum BPK belum disahkan berasingan.</p>
-  <p id="adm-status" role="status" aria-live="polite">Menyemak akses dan ketersediaan dokumen…</p>
-<section id="adm-rpt" hidden aria-labelledby="adm-rpt-title"><h2 id="adm-rpt-title">Rancangan Pengajaran Tahunan</h2><p>Satu dokumen untuk Kumpulan A dan B.</p><div class="actions"><a class="btn" id="adm-pdf-rpt">Muat turun PDF</a><a class="btn" id="adm-word-rpt" hidden>Muat turun Word</a></div><p id="adm-upsell" class="small" hidden>Word RPT tersedia untuk akaun berbayar yang aktif.</p></section>
-<section id="adm-rph" hidden aria-labelledby="adm-rph-title"><h2 id="adm-rph-title">Rancangan Pengajaran Harian</h2><label for="adm-field">Bidang</label><select id="adm-field"></select><label for="adm-lesson">Tajuk / Standard Pembelajaran</label><select id="adm-lesson"></select><p id="adm-week" class="small"></p><div class="actions"><button type="button" data-fmt="pdf">Muat turun PDF</button><button type="button" data-fmt="docx">Muat turun Word</button></div><p class="small">RPH dimuat turun satu demi satu. Peraturan janaan dan akses akaun kekal sama.</p></section>
- </div>
- </details>
- <script defer src="/assets/ppki-kp2027-adm-t1-picker.js"></script>
-</section>
-<label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option></select>
+<label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option><option value="ppki_kp2027" hidden>KP2027 Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
 <label for="subject" id="subject-label" hidden>Subjek</label><select id="subject" hidden disabled><option value="">Pilih Tahun dahulu</option></select>
 <div id="rph-subject-search" class="school-picker-combo" hidden>
@@ -2359,7 +2344,7 @@ function resetRphPreview(){
   teacherReflectionMode.value="auto";
   teacherReflectionManual.hidden=true;
  }
- document.getElementById("teacher-info").hidden=!(canSelectRph()||curriculum.value==="kp2027")||!lesson.value;
+ document.getElementById("teacher-info").hidden=isPkYearOne()||!(canSelectRph()||curriculum.value==="kp2027")||!lesson.value;
  const actions=document.getElementById("rph-download-actions");
  const available=canGenerateRph()&&!!currentRphParams()&&verifiedRphKey===currentRphLessonKey();
  actions.hidden=!available;
@@ -2399,7 +2384,7 @@ const kp27TextbookLabel=source=>source.name+" (DK + Buku Teks)";
 const kp27TextbookRpt=Object.freeze(Object.fromEntries(
  Object.values(kp27TextbookSources).map(source=>[source.rpt,kp27TextbookLabel(source)])
 ));
-const kp2027PilotRoutes={BC_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/bahasa-cina-sjkc",IBAN_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-iban-sk",TAMIL_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-tamil-sk",BM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/bahasa-melayu-sjkc",MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",MATH_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/matematik-sjkc",ALAM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/alam-dan-manusia-sjkc",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",PJ_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2",ENGLISH_SJK_KP2027:"/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",MORAL_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab",PI_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-islam"};
+const kp2027PilotRoutes={ALAM_PK_KP2027:"/api/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia",PI_PK_KP2027:"/api/pendidikan-khas/kp2027/tahun-1/pendidikan-islam",BC_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/bahasa-cina-sjkc",IBAN_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-iban-sk",TAMIL_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-tamil-sk",BM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/bahasa-melayu-sjkc",MATH_KP2027:"/api/kp2027/sk/tahun-1/matematik",MATH_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/matematik-sjkc",ALAM_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/alam-dan-manusia-sjkc",ALAM_KP2027:"/api/kp2027/sk/tahun-1/alam-dan-manusia",BM_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-melayu-sk",PJ_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-jasmani",PJ_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-jasmani-sjkc",ENGLISH_SK_KP2027:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk",ENGLISH_SK_KP2027_V2:"/api/kp2027/sk/tahun-1/bahasa-inggeris-sk-v2",ENGLISH_SJK_KP2027:"/api/kp2027/sjk/tahun-1/bahasa-inggeris-sjk",MORAL_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-moral",MORAL_SJKC_KP2027:"/api/kp2027/sjkc/tahun-1/pendidikan-moral-sjkc",ARABIC_KP2027:"/api/kp2027/sk/tahun-1/bahasa-arab",PI_KP2027:"/api/kp2027/sk/tahun-1/pendidikan-islam"};
 let kp2027PilotEpoch=0,kp2027PilotInventory=null,kp2027PilotBusy=false;
 // Match the 2027 school calendar: Kedah, Kelantan and Terengganu are A.
 function kp2027GroupForState(value){
@@ -2498,7 +2483,7 @@ function kp2027DisplayUnits(){
   kp2027DisplayPdps();return;
  }
  const units=[...new Set(entries.map(e=>e.unit))];
- const prompt=kp2027BmThematic()?"Pilih Tema":"Pilih Unit / Kandungan";
+ const prompt=isPkYearOne()?"Pilih Tajuk":kp2027BmThematic()?"Pilih Tema":"Pilih Unit / Kandungan";
  fillSelect(unit,units.map(v=>({value:v,label:kp2027UnitDisplayLabel(subject.value,v,entries.find(e=>e.unit===v)?.sp)})),prompt);
  showStep(unit,true);
  document.getElementById("unit-label").textContent=prompt;
@@ -2621,6 +2606,7 @@ const primaryYears=[1,2,3,4,5,6].map(n=>({value:String(n),label:"Tahun "+n}));
 const curriculumYears={
  kssr:primaryYears,
  ppki:primaryYears.filter(option=>["2","3","4","5","6"].includes(option.value)),
+ ppki_kp2027:[{value:"1",label:"Tahun 1 (KP2027)"}],
  kp2027:[{value:"1",label:"Tahun 1 (KP Baharu)"}]
 };
 let subjectLoadRevision=0;
@@ -2634,7 +2620,7 @@ function selectCurriculum(){
  resetSelect(subject,"Pilih Tahun dahulu");
  resetCurriculumChoices();
  catalogStatus.textContent="";
- updateSelectionHelp(curriculum.value==="ppki"?"KSSR Pendidikan Khas (Masalah Pembelajaran) — pilih Tahun 2–6. Untuk KP2027 Tahun 1, buka pautan Pendidikan Islam di atas.":years.length?"Pilih Tahun.":"Mula dengan memilih kurikulum.");
+ updateSelectionHelp(curriculum.value==="ppki"?"KSSR Pendidikan Khas (Masalah Pembelajaran) — pilih Tahun 2–6.":years.length?"Pilih Tahun.":"Mula dengan memilih kurikulum.");
 }
 async function loadOptions(kind,extra={}){
  const params=new URLSearchParams({kind,year:year.value,...extra});
@@ -2904,13 +2890,12 @@ window.prepareRphFromToday=async function(slot,dateIso,inlineHost=null){
 };
 
 const rphStream=document.getElementById("rph-stream");
-const ppkiKp2027Card=document.getElementById("ppki-kp2027-year-one");
-function streamFor(value){return value==="ppki"?"pendidikan-khas":value==="kssr"||value==="kp2027"?"perdana":"";}
+function isPkYearOne(){return curriculum.value==="ppki_kp2027";}
+function streamFor(value){return value==="ppki"||value==="ppki_kp2027"?"pendidikan-khas":value==="kssr"||value==="kp2027"?"perdana":"";}
 function syncMaterialsStream(){
  const selected=rphStream.value;
- ppkiKp2027Card.hidden=selected!=="pendidikan-khas";
  for(const option of curriculum.options){
-  option.hidden=Boolean(selected&&option.value&&streamFor(option.value)!==selected);
+  option.hidden=option.value==="ppki_kp2027"&&selected!=="pendidikan-khas"||Boolean(selected&&option.value&&streamFor(option.value)!==selected);
   if(option.value==="ppki")option.textContent=selected==="pendidikan-khas"?"KSSR Pendidikan Khas":"Pendidikan Khas";
  }
 }
@@ -2937,6 +2922,11 @@ year.addEventListener("change",async()=>{
  catalogStatus.textContent="";
  updateSelectionHelp("Pilih Tahun.");
  if(!targetYear)return;
+ if(choice==="ppki_kp2027"){
+  if(targetYear!=="1")return;
+  fillSelect(subject,[{value:"ALAM_PK_KP2027",label:"Alam dan Manusia"},{value:"PI_PK_KP2027",label:"Pendidikan Islam"}],"Pilih Subjek");
+  showStep(subject,true);updateSelectionHelp("Pilih subjek Pendidikan Khas Tahun 1.");return;
+ }
  if(choice==="kp2027"){
   if(targetYear!=="1")return;
   fillSelect(subject,[
@@ -2996,6 +2986,26 @@ async function loadRphSubject(_event,legacyBank=false){
  rphSubjectPicker.sync();
  catalogStatus.textContent="";
  if(!code)return;
+ if(isPkYearOne()){
+  const route=kp2027PilotRoutes[code],revision=kp2027PilotEpoch;
+  if(!["ALAM_PK_KP2027","PI_PK_KP2027"].includes(code)||targetYear!=="1")return;
+  const current=()=>revision===kp2027PilotEpoch&&isPkYearOne()&&subject.value===code&&year.value==="1";
+  catalogStatus.textContent="Memuatkan senarai PdP…";
+  try{
+   const res=await fetch(route+"/available",{credentials:"same-origin",cache:"no-store",redirect:"error"});
+   const data=await res.json().catch(()=>({}));
+   if(!current())return;
+   if(!res.ok)throw Error(data.error||"Senarai PdP tidak tersedia.");
+   if(data.stream!=="pendidikan-khas"||data.curriculum!=="kp2027"||data.year!==1||
+      data.subject!==(code==="ALAM_PK_KP2027"?"Alam dan Manusia":"Pendidikan Islam")||!Array.isArray(data.items))throw Error("Katalog Pendidikan Khas tidak sah.");
+   const rows=data.items.map(e=>({no:e.id,unit:e.field,tajuk:e.title,sp:e.sp})), ids=rows.map(e=>e.no);
+   if(!ids.length||!kp2027ValidList(ids,100)||!kp2027ValidEntries(rows,ids,100))throw Error("Padanan tajuk dan PdP belum disahkan.");
+   kp2027PilotInventory={lessons:ids,items:rows,catalogMode:"pendidikan-khas-kp2027"};
+   kp2027DisplayUnits();
+   if(typeof data.academic_status==="string")catalogStatus.textContent+=" "+data.academic_status;
+  }catch(error){if(current())catalogStatus.textContent=error.message;}
+  return;
+ }
  if(curriculum.value==="kp2027"){
   const route=kp2027PilotRoutes[code],revision=kp2027PilotEpoch;
   if(!route||targetYear!=="1")return;
@@ -3200,7 +3210,7 @@ theme.addEventListener("change",async()=>{
  }catch(error){if(theme.value===selected)catalogStatus.textContent=error.message;}
 });
 unit.addEventListener("change",async()=>{
- if(curriculum.value==="kp2027"){kp2027DisplayPdps();return;}
+ if(curriculum.value==="kp2027"||isPkYearOne()){kp2027DisplayPdps();return;}
  const selected=unit.value,code=subject.value,targetTheme=theme.value,targetYear=year.value,targetComponent=component.value;
  resetSelect(topic,"Pilih Tajuk");resetSelect(lesson,"Pilih Lesson/PdP");
  showStep(topic,false);showStep(lesson,!!selected);
@@ -3261,15 +3271,16 @@ function kp2027FivePAllowed(code,group,value){
 async function kp2027DownloadApproved(format){return kp2027DownloadVariant(format,"lengkap");}
 async function kp2027DownloadVariant(format,variant){
  const code=subject.value,route=kp2027PilotRoutes[code],value=Number(lesson.value);
- if(kp2027PilotBusy||curriculum.value!=="kp2027"||year.value!=="1"||!route||
+ const pkOne=isPkYearOne();
+ if(kp2027PilotBusy||(!pkOne&&curriculum.value!=="kp2027")||year.value!=="1"||!route||
     !["word","pdf"].includes(format)||!lesson.value||!kp2027CurrentLessons().includes(value)||
     !kp2027CurrentEntries().some(e=>e.no===value&&kp2027MatchesUnit(e)))return;
  const revision=kp2027PilotEpoch,group=kp2027PilotGroup.value;
  const status=document.getElementById("materials-status");
  let teacherPayload;
- try{teacherPayload=kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
+ try{teacherPayload=pkOne?{}:kp2027TeacherPayload();}catch(error){status.textContent=error.message;return;}
  const onePJ=kp2027Pj30();
- const payload=onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
+ const payload=pkOne?{lesson:value,format:format==="word"?"docx":"pdf"}:onePJ?{lesson_id:kp2027CurrentEntries().find(e=>e.no===value).id,format,...teacherPayload}:
   ["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(code)?{group,lesson:value,format,...teacherPayload}:{lesson:value,format,...teacherPayload};
  if(kp2027BmThematic())payload.bank="bm-theme-v1";
  const alam5p=variant==="5p"&&code==="ALAM_KP2027";
@@ -3286,7 +3297,7 @@ async function kp2027DownloadVariant(format,variant){
  for(const button of kp2027PilotButtons)button.disabled=true;
  status.textContent="Menyediakan fail RPH...";
  try{
-  const response=await fetch(route+(onePJ?"/lesson-30/download":alam5p?"/5p/download":"/download"),{
+  const response=await fetch(route+(pkOne?"/rph":onePJ?"/lesson-30/download":alam5p?"/5p/download":"/download"),{
    method:"POST",credentials:"same-origin",cache:"no-store",
    headers:{"Content-Type":"application/json",Accept:"application/octet-stream"},
    body:JSON.stringify(payload)
@@ -3296,13 +3307,14 @@ async function kp2027DownloadVariant(format,variant){
    throw Error(data.error||"RPH belum dapat dimuat turun (HTTP "+response.status+").");
   }
   const documentBlob=await response.blob();
+  if(pkOne&&revision!==kp2027PilotEpoch)return;
   if(format==="word"&&revision===kp2027PilotEpoch){
-   const labels={BC_SJKC_KP2027:"Bahasa Cina SJKC",IBAN_SK_KP2027:"Bahasa Iban SK",TAMIL_SK_KP2027:"Bahasa Tamil SK",BM_SJKC_KP2027:"Bahasa Melayu SJKC",MATH_KP2027:"Matematik SK",MATH_SJKC_KP2027:"Matematik SJKC",ALAM_SJKC_KP2027:"Alam dan Manusia SJKC",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",PJ_SJKC_KP2027:"Pendidikan Jasmani SJKC",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",ENGLISH_SK_KP2027_V2:"Bahasa Inggeris SK",ENGLISH_SJK_KP2027:"Bahasa Inggeris SJK",MORAL_KP2027:"Pendidikan Moral",MORAL_SJKC_KP2027:"Pendidikan Moral SJKC",ARABIC_KP2027:"Bahasa Arab",PI_KP2027:"Pendidikan Islam"};
+   const labels={ALAM_PK_KP2027:"Alam dan Manusia (Pendidikan Khas)",PI_PK_KP2027:"Pendidikan Islam (Pendidikan Khas)",BC_SJKC_KP2027:"Bahasa Cina SJKC",IBAN_SK_KP2027:"Bahasa Iban SK",TAMIL_SK_KP2027:"Bahasa Tamil SK",BM_SJKC_KP2027:"Bahasa Melayu SJKC",MATH_KP2027:"Matematik SK",MATH_SJKC_KP2027:"Matematik SJKC",ALAM_SJKC_KP2027:"Alam dan Manusia SJKC",BM_SK_KP2027:"Bahasa Melayu SK",PJ_KP2027:"Pendidikan Jasmani",PJ_SJKC_KP2027:"Pendidikan Jasmani SJKC",ALAM_KP2027:"Alam dan Manusia",ENGLISH_SK_KP2027:"Bahasa Inggeris SK",ENGLISH_SK_KP2027_V2:"Bahasa Inggeris SK",ENGLISH_SJK_KP2027:"Bahasa Inggeris SJK",MORAL_KP2027:"Pendidikan Moral",MORAL_SJKC_KP2027:"Pendidikan Moral SJKC",ARABIC_KP2027:"Bahasa Arab",PI_KP2027:"Pendidikan Islam"};
    offerErphDownloadedWord(documentBlob,{teaching_date:teacherPayload.teacher_date,class_name:teacherPayload.teacher_class,subject_name:labels[code],start_time:teacherPayload.teacher_start,end_time:teacherPayload.teacher_end,rph_format:variant==="5p"?"5p":"biasa"},status);
   }
   const ext=format==="pdf"?"pdf":"docx";
   const stem=code==="BC_SJKC_KP2027"?"BC_SJKC_T1":code==="IBAN_SK_KP2027"?"IBAN_SK_T1":code==="TAMIL_SK_KP2027"?"TAMIL_SK_T1":code==="BM_SJKC_KP2027"?"BM_SJKC_T1":code==="MATH_KP2027"?"MATH_T1":code==="MATH_SJKC_KP2027"?"MATH_SJKC_T1":code==="ALAM_SJKC_KP2027"?"ALAM_SJKC_T1":code==="BM_SK_KP2027"?"BM_SK_T1":code==="PJ_KP2027"?"PJ_T1":code==="PJ_SJKC_KP2027"?"PJ_SJKC_T1":code==="ENGLISH_SK_KP2027"?"ENGLISH_SK_T1":code==="ENGLISH_SK_KP2027_V2"?"ENGLISH_SK_T1_V2_TEXT_BOOK":code==="ENGLISH_SJK_KP2027"?"ENGLISH_SJK_T1":code==="MORAL_KP2027"?"MORAL_T1":code==="MORAL_SJKC_KP2027"?"MORAL_SJKC_T1":code==="ARABIC_KP2027"?"ARABIC_T1":code==="PI_KP2027"?"PI_T1":"ALAM_T1";
-  const fileName=code==="BC_SJKC_KP2027"?"BC-SJKC-T1-PdP-"+String(value).padStart(3,"0")+"."+ext:code==="IBAN_SK_KP2027"?"IBAN-SK-T1-2027-"+String(value).padStart(3,"0")+"."+ext:code==="TAMIL_SK_KP2027"?"TAMIL-SK-T1-2027-"+String(value).padStart(3,"0")+"."+ext:"CIKGULAJU_KP2027_"+stem+"_PDP"+String(value).padStart(3,"0")+(alam5p||payload.rph_variant==="5p"?"_5P":payload.rph_variant==="V2_DARAT"?"_AKUATIK_V2":"")+"."+ext;
+  const fileName=pkOne?"CIKGULAJU_KP2027_"+code+"_T1_PDP"+String(value).padStart(3,"0")+"."+ext:code==="BC_SJKC_KP2027"?"BC-SJKC-T1-PdP-"+String(value).padStart(3,"0")+"."+ext:code==="IBAN_SK_KP2027"?"IBAN-SK-T1-2027-"+String(value).padStart(3,"0")+"."+ext:code==="TAMIL_SK_KP2027"?"TAMIL-SK-T1-2027-"+String(value).padStart(3,"0")+"."+ext:"CIKGULAJU_KP2027_"+stem+"_PDP"+String(value).padStart(3,"0")+(alam5p||payload.rph_variant==="5p"?"_5P":payload.rph_variant==="V2_DARAT"?"_AKUATIK_V2":"")+"."+ext;
   const fileUrl=URL.createObjectURL(documentBlob),anchor=document.createElement("a");
   anchor.href=fileUrl;anchor.download=fileName;anchor.click();
   setTimeout(()=>URL.revokeObjectURL(fileUrl),30000);
@@ -3335,13 +3347,13 @@ lesson.addEventListener("change",()=>{
  document.getElementById("akuatik-v2-version").value="V1";
  document.getElementById("akuatik-v2-choice").hidden=!aquaticV2Eligible();
  resetMaterials();resetRphPreview();showRphAction();displayBookReference();
- if(curriculum.value==="kp2027"){
+ if(curriculum.value==="kp2027"||isPkYearOne()){
   const ready=!!lesson.value&&kp2027CurrentLessons().includes(Number(lesson.value))&&!kp2027PilotBusy;
   kp2027PilotActions.hidden=true;
   if(ready&&kp2027CurrentEntries().some(e=>e.no===Number(lesson.value)&&kp2027MatchesUnit(e))){
    document.getElementById("show-materials").hidden=false;
    syncRphMaterialsAccess();
-   updateSelectionHelp("PdP dipilih. Isi kelas, tarikh, masa dan bilangan murid jika perlu, kemudian tekan Jana Bahan.");
+   updateSelectionHelp(isPkYearOne()?"PdP dipilih. Tekan Jana Bahan, kemudian pilih Word atau PDF.":"PdP dipilih. Isi kelas, tarikh, masa dan bilangan murid jika perlu, kemudian tekan Jana Bahan.");
    const selectedEntry=kp2027CurrentEntries().find(e=>e.no===Number(lesson.value));
    catalogStatus.textContent=(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.catalogMode!=="rpt93"?"RPH sumber ":"PdP ")+String(selectedEntry.no).padStart(3,"0")+" — "+selectedEntry.tajuk+" • SP "+selectedEntry.sp+(subject.value==="BM_SK_KP2027"?" • "+(kp2027BmThematic()?selectedEntry.skill:selectedEntry.unit):"");
   }
@@ -3408,7 +3420,7 @@ function populateKp2027MaterialList(){
   status.textContent=rphMaterialsAccessMessage();
   return;
  }
- try{kp2027TeacherPayload();}
+ try{if(!isPkYearOne())kp2027TeacherPayload();}
  catch(error){status.textContent=error.message;return;}
  list.append(
   materialRow("RPH PDF",{ready:true,onDownload:()=>{void kp2027DownloadApproved("pdf");}}),
@@ -3426,7 +3438,7 @@ function populateKp2027MaterialList(){
    materialRow("RPH Ringkas 5P Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","5p");}})
   );else list.append(materialRow("RPH Ringkas 5P",{ready:true,url:"/kp2027/tahun-1/alam-dan-manusia/5p",actionLabel:"Pilih PdP"}));
  }
- status.textContent="Pilih format RPH untuk Download. Maklumat kelas, tarikh, masa dan murid yang diisi akan dicetak dalam fail.";
+ status.textContent=isPkYearOne()?"Pilih format RPH untuk dimuat turun. Butiran kelas boleh diisi dalam Word.":"Pilih format RPH untuk Download. Maklumat kelas, tarikh, masa dan murid yang diisi akan dicetak dalam fail.";
 }
 // Science 5P remains hidden unless the authenticated publication endpoint
 // explicitly confirms the exact native lesson. The original RPH is independent.
@@ -3690,7 +3702,7 @@ async function populateMaterialList(){
    (sourceError?"Semakan belum lengkap: "+sourceError:extraNotice);
 }
 document.getElementById("show-materials").addEventListener("click",()=>{
- if(curriculum.value==="kp2027")populateKp2027MaterialList();
+ if(curriculum.value==="kp2027"||isPkYearOne())populateKp2027MaterialList();
  else void populateMaterialList();
 });
 function selectSearchText(value) {
