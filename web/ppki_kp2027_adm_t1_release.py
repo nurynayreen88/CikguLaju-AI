@@ -9,7 +9,7 @@ from zipfile import ZipFile
 from flask import Blueprint, jsonify, request, send_file
 from web.kp2027_math_canary_web import ORIGIN, debit_shared_trial
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
-from web.ppki_kp2027_teacher_fields import EXTRA_FIELDS, TeacherFieldError, needs_fields, personalized_pair, validated_fields
+from web.ppki_kp2027_teacher_fields import EXTRA_FIELDS, TeacherFieldError, fill_word, needs_fields, personalized_pair, validated_fields
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 from web_v1_telegram_auth_routes import COOKIE, _config, _lookup
 from web_v1_sessions import verify_session_ticket
@@ -138,8 +138,10 @@ def create_blueprint():
             if needs_fields(fields):
                 word_path=path.rsplit(".",1)[0]+".docx"
                 word,_=exact_content(word_path)
-                word,pdf=personalized_pair(word,fields,jawi=False)
-                data=word if fmt=="docx" else pdf
+                if fmt=="docx":
+                    data,_=fill_word(word,fields,jawi=False)
+                else:
+                    _,data=personalized_pair(word,fields,jawi=False)
         except TeacherFieldError as exc:return err(str(exc),400)
         except Exception:return err("Fail belum tersedia. Kuota tidak ditolak.",503)
         if not paid:

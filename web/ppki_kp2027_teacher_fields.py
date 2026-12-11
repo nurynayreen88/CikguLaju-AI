@@ -65,7 +65,7 @@ def personalized_pair(source, values, *, jawi=False, converter=None):
     from web import rpt_word_master_remote
 
     word,expected=fill_word(source,values,jawi=jawi)
-    pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=18)
+    pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=26)
     with fitz.open(stream=pdf,filetype="pdf") as d:
         if len(d)!=1 or abs(d[0].rect.width-595.28)>2 or abs(d[0].rect.height-841.89)>2:
             raise TeacherFieldError("Maklumat PdP terlalu panjang untuk satu halaman A4.")
