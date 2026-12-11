@@ -167,13 +167,21 @@ def customize(slug, source, values, fmt):
 def rpt_entries(paid):
     if not enabled():
         return []
+    rows=all_catalogs()
+    if pi_duration.SLUG in rows:
+        try:
+            state=pi_duration.publication(_config())
+        except Exception:
+            state=None
+        if state is None or state[0]!="live":
+            rows.pop(pi_duration.SLUG)
     return [{
         "code": x["code"].lower(), "label": x["label"], "years": [{
             "year": 1, "year_label": "Tahun 1 (KP2027)", "pdf_ready": True, "download_enabled": True,
             "docx_ready": bool(paid), "docx_download_enabled": bool(paid), "word_paid_only": True,
             "is_draft": True, "status": "RUJUKAN SEMENTARA", "note": NOTE,
         }],
-    } for x in all_catalogs().values()]
+    } for x in rows.values()]
 
 
 def create_blueprint():
@@ -202,6 +210,10 @@ def create_blueprint():
             account=_lookup(cfg,uid)
             if not isinstance(account,dict) or account.get("authenticated") is not True or account.get("telegram_user_id")!=uid:
                 return None,None,err("Akaun belum disahkan.",403)
+            if slug==pi_duration.SLUG:
+                mode=pi_duration.publication(cfg)
+                if mode is None or (mode[0]=="preview" and (mode[1]!=uid or not has_active_paid_access(account))):
+                    return None,None,err("Bahan belum diterbitkan.",404)
         except Exception:
             return None,None,err("Semakan akses belum tersedia.",503)
         return cfg,account,None
