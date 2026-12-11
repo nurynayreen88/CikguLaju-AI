@@ -1,4 +1,5 @@
 """Versioned, private downloads for the KP2027 Special Education reference editions."""
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from hashlib import sha256
 from io import BytesIO
@@ -208,9 +209,7 @@ def create_blueprint():
     def err(msg,status):
         return jsonify(error=msg),status
 
-    def access(slug):
-        if not enabled() or (slug not in COUNTS and optional_catalog(slug) is None):
-            return None,None,err("Bahan tidak tersedia.",404)
+    def authenticated_account():
         try:
             cfg = _config()
             if not cfg or cfg.get("account_backend")!="supabase":
@@ -221,13 +220,45 @@ def create_blueprint():
             account=_lookup(cfg,uid)
             if not isinstance(account,dict) or account.get("authenticated") is not True or account.get("telegram_user_id")!=uid:
                 return None,None,err("Akaun belum disahkan.",403)
-            if slug in OPTIONAL:
-                mode=OPTIONAL[slug].publication(cfg)
-                if mode is None or (mode[0]=="preview" and (mode[1]!=uid or not has_active_paid_access(account))):
-                    return None,None,err("Bahan belum diterbitkan.",404)
         except Exception:
             return None,None,err("Semakan akses belum tersedia.",503)
         return cfg,account,None
+
+    def authorizes_optional(slug,cfg,account):
+        mode=OPTIONAL[slug].publication(cfg)
+        return bool(mode and (mode[0]=="live" or
+            (mode[0]=="preview" and mode[1]==account["telegram_user_id"] and has_active_paid_access(account))))
+
+    def access(slug):
+        if not enabled() or (slug not in COUNTS and optional_catalog(slug) is None):
+            return None,None,err("Bahan tidak tersedia.",404)
+        cfg,account,denied=authenticated_account()
+        if denied is not None:return cfg,account,denied
+        try:
+            if slug in OPTIONAL and not authorizes_optional(slug,cfg,account):
+                return None,None,err("Bahan belum diterbitkan.",404)
+        except Exception:
+            return None,None,err("Semakan akses belum tersedia.",503)
+        return cfg,account,None
+
+    @bp.get(API+"/optional-subjects")
+    def optional_subjects():
+        if not enabled():
+            return err("Bahan tidak tersedia.",404)
+        cfg,account,denied=authenticated_account()
+        if denied is not None:return denied
+        def option(slug):
+            row=optional_catalog(slug)
+            if row is None:return None
+            try:
+                if not authorizes_optional(slug,cfg,account):return None
+            except Exception:
+                return None
+            return {"code":row["code"],"label":row["label"],"count":len(row["items"])}
+        # Only two approved editions are checked, independently, using one account read.
+        with ThreadPoolExecutor(max_workers=2) as workers:
+            choices=[row for row in workers.map(option,OPTIONAL) if row is not None]
+        return jsonify(curriculum="kp2027",stream="pendidikan-khas",year=1,subjects=choices)
 
     def send(data,name,fmt):
         res=send_file(BytesIO(data),mimetype=MIME[fmt],as_attachment=True,download_name=name,conditional=False)
