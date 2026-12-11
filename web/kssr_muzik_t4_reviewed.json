@@ -1,0 +1,638 @@
+{
+  "edition": "muzik-sk-t4-kssr-2027-v1",
+  "batches": {
+    "01": {
+      "bytes": 289232,
+      "sha256": "1d51f47c3251b5d4b33be768b9931dfe7544d388d36676fac5e5e73a491b28be"
+    },
+    "02": {
+      "bytes": 288736,
+      "sha256": "42a88901230f13b5baf56b5a5a33c04ee6b163ea23c2da22d33811a8019bf5fb"
+    },
+    "03": {
+      "bytes": 288596,
+      "sha256": "e5173ec1e21889906af2304e7c5dcee63c7d14841e923a0cc0fee6da97fc4e4a"
+    },
+    "04": {
+      "bytes": 288791,
+      "sha256": "7f32dcea4a7ec94bc15b08cdb172de742167a15b1cd216017dfbee7b6c36dc68"
+    },
+    "05": {
+      "bytes": 289529,
+      "sha256": "085737fffe3d68c2a087950d48537d47a4102cf5e172a0993b3d39e578a5c9c0"
+    },
+    "06": {
+      "bytes": 289500,
+      "sha256": "46fe5c8011d0e16db7b6d6d14cc8497b3b3b7a99018446377feb651c29b4af16"
+    },
+    "07": {
+      "bytes": 288706,
+      "sha256": "1233453d63fcfbda0fdf29b709163c8d4a3d23e97c65f8961b15a195e10cded4"
+    },
+    "08": {
+      "bytes": 288724,
+      "sha256": "a7ad2d1aa29dad12efea0233d63a87117b9224d3806367f75f5e895167612b27"
+    },
+    "09": {
+      "bytes": 217200,
+      "sha256": "3eb5dc317108314fbc715523d3e84fe8822ef1ba79ad504b8f610bae54e42401"
+    }
+  },
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u01",
+      "unit_label": "Unit 1: SENJA NAN INDAH",
+      "title": "Baluk, klef trebel dan garis bar",
+      "assets": {
+        "docx": {
+          "bytes": 38171,
+          "sha256": "1224bb2c315be4050db7c52a86bd108edb6b14d5672134de8943a25fe03188d5"
+        },
+        "pdf": {
+          "bytes": 44308,
+          "sha256": "64cc60d162b7b460ef9ef5a3f2414d7df5b4f52369e708c95db11a0323f07f63"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "002",
+      "unit": "u01",
+      "unit_label": "Unit 1: SENJA NAN INDAH",
+      "title": "Meter dan tanda ulangan",
+      "assets": {
+        "docx": {
+          "bytes": 38165,
+          "sha256": "a4708b9182881c999f7f1c49254e47f7964e180719629f59c15d92375c58de68"
+        },
+        "pdf": {
+          "bytes": 44293,
+          "sha256": "ecc7b0008555f0074343c3e8dd1f163c13a6413fbeb5ed17690f1378fe6eb7c9"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "003",
+      "unit": "u01",
+      "unit_label": "Unit 1: SENJA NAN INDAH",
+      "title": "Not C’ dan D’ pada baluk",
+      "assets": {
+        "docx": {
+          "bytes": 38114,
+          "sha256": "d22480f0a09f36a245baa5ff99f70b832780765d6da3c8617febecc04a4e255c"
+        },
+        "pdf": {
+          "bytes": 44203,
+          "sha256": "18ed563b83faadac6f609a06793e73be5a20ca1fb20ed9288663f7cd89e31182"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "004",
+      "unit": "u02",
+      "unit_label": "Unit 2: WARNA WARNI KEK CAWAN",
+      "title": "Baca skor dan main perkusi bertanda rehat",
+      "assets": {
+        "docx": {
+          "bytes": 38178,
+          "sha256": "e1dc3ad894d524653d84ecd7769d356b7d29708a784647061cce88c067bd7252"
+        },
+        "pdf": {
+          "bytes": 44357,
+          "sha256": "8ca77ed4b2910bfb2feb2990576ce32f0c85a0a15365c8e2e72a2817ae9c4d0d"
+        }
+      },
+      "batch": "01"
+    },
+    {
+      "no": "005",
+      "unit": "u02",
+      "unit_label": "Unit 2: WARNA WARNI KEK CAWAN",
+      "title": "Baca dan tulis tanda rehat",
+      "assets": {
+        "docx": {
+          "bytes": 38153,
+          "sha256": "59de8a830bbd02a701e4bf760dd108183de3e7a024cf9265ab94c4231d7ec1a4"
+        },
+        "pdf": {
+          "bytes": 44257,
+          "sha256": "4dca3439de719614a973d59fe4c06c9a8f743823dab24f94284a60379237b2e0"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "006",
+      "unit": "u03",
+      "unit_label": "Unit 3: BEG CANTIK MENAWAN",
+      "title": "Ketepatan pic dalam dua frasa",
+      "assets": {
+        "docx": {
+          "bytes": 38089,
+          "sha256": "b8aeafe7755c417caecd7e8ee141da746b37978c352d1e389b970eab7f8cb470"
+        },
+        "pdf": {
+          "bytes": 44042,
+          "sha256": "eef793687317a4aecb07f60de434e298b3ee68c553ac393e7bcf2eb50f6da026"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "007",
+      "unit": "u03",
+      "unit_label": "Unit 3: BEG CANTIK MENAWAN",
+      "title": "Lagu pusingan dan detik tetap",
+      "assets": {
+        "docx": {
+          "bytes": 38168,
+          "sha256": "4b9835a52fd4a5243f4fd0a66ffc6deec06a531ced4a9a991c4197a4c704de92"
+        },
+        "pdf": {
+          "bytes": 44273,
+          "sha256": "aeba3607e2456187f8036ed71339bfa56935e447628a37de07b95cc3292ae20a"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "008",
+      "unit": "u03",
+      "unit_label": "Unit 3: BEG CANTIK MENAWAN",
+      "title": "Dua corak perkusi berbalas",
+      "assets": {
+        "docx": {
+          "bytes": 38146,
+          "sha256": "b00504ac3b2c6720f5574203a6e451e7e9baadeedb2a8d1be394eee3d2e8743c"
+        },
+        "pdf": {
+          "bytes": 44187,
+          "sha256": "7c4ea13e85a7bde787304e8fd8e34ad489b04cf28d9df70c08e06db24ecb5d4e"
+        }
+      },
+      "batch": "02"
+    },
+    {
+      "no": "009",
+      "unit": "u04",
+      "unit_label": "Unit 4: BUNGA GERGASI",
+      "title": "Legato dan staccato dalam nyanyian",
+      "assets": {
+        "docx": {
+          "bytes": 38118,
+          "sha256": "6b4bfa9db1512c1216ad105db6256127542fd1aa8d44d1e081c403eebf7557ae"
+        },
+        "pdf": {
+          "bytes": 44165,
+          "sha256": "5b92eea418e1decfee0bd1313c3099667dac4e38b25b516f705db6506581b2af"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "010",
+      "unit": "u04",
+      "unit_label": "Unit 4: BUNGA GERGASI",
+      "title": "Perkusi pada skor empat detik",
+      "assets": {
+        "docx": {
+          "bytes": 38114,
+          "sha256": "59fe35c86b8611c6f217dea429a77e1571c0db757d83606eae505f067531052d"
+        },
+        "pdf": {
+          "bytes": 44152,
+          "sha256": "47278354247d045bd17e5c0c45594f153ffa4f8c51387fa7f12d266e326415ab"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "011",
+      "unit": "u04",
+      "unit_label": "Unit 4: BUNGA GERGASI",
+      "title": "Bentuk AB dan perubahan gerak",
+      "assets": {
+        "docx": {
+          "bytes": 38137,
+          "sha256": "c68ee99380d32f1b242657009ab239436601138dfa5bdff75c8e0bccd6ece68d"
+        },
+        "pdf": {
+          "bytes": 44204,
+          "sha256": "63660434638cf0247f69db2744a84a2d5593e97cbb5f211cedbbba4dbc8dc24a"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "012",
+      "unit": "x2cda773a31ab",
+      "unit_label": "Projek Seni Muzik 1",
+      "title": "Pelan Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38119,
+          "sha256": "cf3ae924d1dda3b7ed3b581e757ef1af8a3c03874cb65c80f9f271414a92c9b5"
+        },
+        "pdf": {
+          "bytes": 44161,
+          "sha256": "48bb0818f0bcf98f0849669687db0e7a6abfd887ad9116c53f6a7911caa6e37d"
+        }
+      },
+      "batch": "03"
+    },
+    {
+      "no": "013",
+      "unit": "x2cda773a31ab",
+      "unit_label": "Projek Seni Muzik 1",
+      "title": "Persembahan Projek Seni Muzik 1",
+      "assets": {
+        "docx": {
+          "bytes": 38136,
+          "sha256": "f25d02985dcb86a4f997abf5c2d463c96095b79cb36e0ac17625c55d8a9faf2f"
+        },
+        "pdf": {
+          "bytes": 44188,
+          "sha256": "4129659856762c06e09ecef438524fc0aa599db17a0997dd1a39b118ed2c9409"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "014",
+      "unit": "u05",
+      "unit_label": "Unit 5: SECAWAN KOPI MANIS",
+      "title": "Apresiasi ensembel Tagunggu",
+      "assets": {
+        "docx": {
+          "bytes": 38145,
+          "sha256": "6b1827167ae295066401758537df562e3b4e0ede781b7f000263e14710578f74"
+        },
+        "pdf": {
+          "bytes": 44299,
+          "sha256": "f1aa7086c845d3f8b5e79dc22a7f11a5653e4fd40fedf93e4c3cf3b79939c740"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "015",
+      "unit": "u05",
+      "unit_label": "Unit 5: SECAWAN KOPI MANIS",
+      "title": "Merancang urutan gerak AB",
+      "assets": {
+        "docx": {
+          "bytes": 38114,
+          "sha256": "db0bbc99534f7166320e93aeefe5ec5273f7b69ee40dab3b55331829a41084d0"
+        },
+        "pdf": {
+          "bytes": 44139,
+          "sha256": "1243f202a7846f5dae57c07372c845c628bdcf181e5312d469a3c4184ddc0b3a"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "016",
+      "unit": "u05",
+      "unit_label": "Unit 5: SECAWAN KOPI MANIS",
+      "title": "Formasi dan peralihan untuk bentuk ABA",
+      "assets": {
+        "docx": {
+          "bytes": 38129,
+          "sha256": "d03d8e936bb65978f0aee1925b61bdc92b90e917eb247f8dd0aaa3d5da94c99a"
+        },
+        "pdf": {
+          "bytes": 44236,
+          "sha256": "b72a4ba01adba8b5363b15b65167101b95bdd12c2dda112e5f6146bde0b27c73"
+        }
+      },
+      "batch": "04"
+    },
+    {
+      "no": "017",
+      "unit": "u06",
+      "unit_label": "Unit 6: LARIAN RIANG RIA",
+      "title": "Rekoder G, A, B dan C’ dengan rehat",
+      "assets": {
+        "docx": {
+          "bytes": 38210,
+          "sha256": "185160f5f11653944baf3903594779e9cf54d78e786e15e500efc611ade2167f"
+        },
+        "pdf": {
+          "bytes": 44420,
+          "sha256": "5830ab9b778b724fd3db6faa9051e06862c2734f1e0d8ecc30f330138b138eb8"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "018",
+      "unit": "u06",
+      "unit_label": "Unit 6: LARIAN RIANG RIA",
+      "title": "Gabung not, tanda rehat dan meter",
+      "assets": {
+        "docx": {
+          "bytes": 38210,
+          "sha256": "9bb29c88ec172808874b0128a1c2e742eb09e71b857b0597a854a1047c16e184"
+        },
+        "pdf": {
+          "bytes": 44424,
+          "sha256": "fca50f027978c7bfec03bb62ffa9f9d6713d47ae13af1de6f8140e9709776acd"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "019",
+      "unit": "u07",
+      "unit_label": "Unit 7: INDAHNYA DASAR LAUT",
+      "title": "Iringan perkusi berasaskan skor",
+      "assets": {
+        "docx": {
+          "bytes": 38156,
+          "sha256": "e15f03e05bee749640fc8dde21dc03e40d10e72067e40e1d128a4aa7046c46f9"
+        },
+        "pdf": {
+          "bytes": 44284,
+          "sha256": "8935a6d918847b29c22d21b88cd55d9c910c0056ca09d0dbec5f49168b0eaa5d"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "020",
+      "unit": "u07",
+      "unit_label": "Unit 7: INDAHNYA DASAR LAUT",
+      "title": "Satu skor pada dua tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38141,
+          "sha256": "bd3935f529dd5ac5c6658d82584187b5c887028fea09aac2702f07cb7f2e4850"
+        },
+        "pdf": {
+          "bytes": 44219,
+          "sha256": "4225de3c8c343fefc5623b87a298bf9e3ab162e62d8e0cbdfcfcf183ecebe6a9"
+        }
+      },
+      "batch": "05"
+    },
+    {
+      "no": "021",
+      "unit": "u07",
+      "unit_label": "Unit 7: INDAHNYA DASAR LAUT",
+      "title": "Cipta dan persembah melodi B, A dan G",
+      "assets": {
+        "docx": {
+          "bytes": 38172,
+          "sha256": "da37a61fbcb6c32a869ab735f7637befc9734595e71144885b99d0dd689afb84"
+        },
+        "pdf": {
+          "bytes": 44235,
+          "sha256": "30ba6363b2b0a6b71dd0c3f9f7a0912319dc244df7d71a0c7c90ce915d6ebcc0"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "022",
+      "unit": "u08",
+      "unit_label": "Unit 8: HELO, HELO APA KHABAR?",
+      "title": "Rekoder D’ dan melodi kaunter",
+      "assets": {
+        "docx": {
+          "bytes": 38274,
+          "sha256": "50c40da41f796ea5f3e2298aaea6adebf8a7fe19230db7d5335ee0ff3a964d5c"
+        },
+        "pdf": {
+          "bytes": 44474,
+          "sha256": "94d964560e4ca221922851862eda068e78fb3579fef986d24879b055ed69247b"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "023",
+      "unit": "u08",
+      "unit_label": "Unit 8: HELO, HELO APA KHABAR?",
+      "title": "Tafsir skor dan kekalkan tempo perkusi",
+      "assets": {
+        "docx": {
+          "bytes": 38187,
+          "sha256": "2d05d5c7e78a2a3d83f3f1db91d5d8538f7d7b43f982928ca6e517f692ff0489"
+        },
+        "pdf": {
+          "bytes": 44327,
+          "sha256": "6c59a005834876fb207041c1889cf5ea9b01abd9ea94dce74de98ec440636b2b"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "024",
+      "unit": "u08",
+      "unit_label": "Unit 8: HELO, HELO APA KHABAR?",
+      "title": "Cipta jawapan irama dan melodi",
+      "assets": {
+        "docx": {
+          "bytes": 38144,
+          "sha256": "5dfd69d1f920109c5d8246847e143456fae38d88083e1822ba51de645dcf8c8d"
+        },
+        "pdf": {
+          "bytes": 44226,
+          "sha256": "2e53fe3e7a79635a6cf619d7182af6502b42e5f939f050c09494e8071aa1c5b1"
+        }
+      },
+      "batch": "06"
+    },
+    {
+      "no": "025",
+      "unit": "xee7cb55d67b2",
+      "unit_label": "Projek Seni Muzik 2",
+      "title": "Pelan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38080,
+          "sha256": "9f287f14c382b6aba08d8c4657d02f9e8fc379a79a298a2f040198673f2fba1b"
+        },
+        "pdf": {
+          "bytes": 44128,
+          "sha256": "a2049bdf7722236b128332fda5db594a4a65bacfabdc454fc457cb18da877211"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "026",
+      "unit": "xee7cb55d67b2",
+      "unit_label": "Projek Seni Muzik 2",
+      "title": "Latihan persembahan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38151,
+          "sha256": "946e7f045706689295c00ed8e07dd86ebd1b299762cb78dcf27092d45a5706ad"
+        },
+        "pdf": {
+          "bytes": 44171,
+          "sha256": "23d8bc3a44b4d78e7dc0f94f9033e8c43992c3e892d053dab98938a10adbd71f"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "027",
+      "unit": "xee7cb55d67b2",
+      "unit_label": "Projek Seni Muzik 2",
+      "title": "Persembahan Projek Seni Muzik 2",
+      "assets": {
+        "docx": {
+          "bytes": 38115,
+          "sha256": "c1bea786fa6859aa6151f9fa24e332d14ae69198a982c5c49656fa9d84715360"
+        },
+        "pdf": {
+          "bytes": 44202,
+          "sha256": "dd4c9bcac4bc65e54cce8af1067e4e752cd021980b9fba8744040d27d4caa668"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "028",
+      "unit": "u09",
+      "unit_label": "Unit 9: KOTA CERIA",
+      "title": "Nyanyian dan pelan gerak AB",
+      "assets": {
+        "docx": {
+          "bytes": 38154,
+          "sha256": "3d40e3cd29441ce57b058edbb0b0e4e7eb8017846fb60b604fecf2528a00b6a2"
+        },
+        "pdf": {
+          "bytes": 44280,
+          "sha256": "899c3c7641a71eeb115efd959e319f5651bf77492e91879cef8c15b35d18a23f"
+        }
+      },
+      "batch": "07"
+    },
+    {
+      "no": "029",
+      "unit": "u09",
+      "unit_label": "Unit 9: KOTA CERIA",
+      "title": "Iringan perkusi pada dua tempo",
+      "assets": {
+        "docx": {
+          "bytes": 38112,
+          "sha256": "d57c6d698600bca91d51e9548a400952f0256aff7ea679e3760cdb1f337884b9"
+        },
+        "pdf": {
+          "bytes": 44125,
+          "sha256": "ba51b03e0a7e59a2b533d63455b5979fbd1ed1fb87a0205b9fca91a73bed2dab"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "030",
+      "unit": "u09",
+      "unit_label": "Unit 9: KOTA CERIA",
+      "title": "Lagu pusingan dua kemasukan",
+      "assets": {
+        "docx": {
+          "bytes": 38137,
+          "sha256": "83cc0c4a2797740786a96e14c5ea9c016ee986bd79fb542c4cdac02f6669d9a7"
+        },
+        "pdf": {
+          "bytes": 44246,
+          "sha256": "55734e1ccf80002804eb35fbe5027b76b84f976428df02d80a2bab882ba432ba"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "031",
+      "unit": "u10",
+      "unit_label": "Unit 10: HARUM MEWANGI",
+      "title": "Apresiasi ensembel iringan Kolattam",
+      "assets": {
+        "docx": {
+          "bytes": 38138,
+          "sha256": "b2192b7cca8492f62438cf4237813a4eb2c1cf83fb762ef1771905e224b90ad7"
+        },
+        "pdf": {
+          "bytes": 44240,
+          "sha256": "e75226915afee48269fba0ac94207493ce215fa21c18e4ca081c0ea7f29fc5d0"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "032",
+      "unit": "u10",
+      "unit_label": "Unit 10: HARUM MEWANGI",
+      "title": "Gerak berilhamkan Kolattam mengikut AB",
+      "assets": {
+        "docx": {
+          "bytes": 38128,
+          "sha256": "af8e945213e13ab9f71935e10dec7ba37994ffdd440e227f0609301c35a1194a"
+        },
+        "pdf": {
+          "bytes": 44208,
+          "sha256": "ae4ce97fbc2a8a506839347665f698282fc5b6743d9ec0188a83213ca38ce31e"
+        }
+      },
+      "batch": "08"
+    },
+    {
+      "no": "033",
+      "unit": "u10",
+      "unit_label": "Unit 10: HARUM MEWANGI",
+      "title": "Bentuk ABA dalam persembahan gerak",
+      "assets": {
+        "docx": {
+          "bytes": 38135,
+          "sha256": "6435bac37799ffa2c1032a2344631522038a7c8586d4f64c4405b56e9b215e65"
+        },
+        "pdf": {
+          "bytes": 44178,
+          "sha256": "a9533ced18f99212762f246ab0be881c9bd73dacaf994535038eba1e21e6f995"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "034",
+      "unit": "xf3442858495c",
+      "unit_label": "Pengukuhan Akhir Tahun — Kolattam dan Gerakan (cadangan)",
+      "title": "Ulang kaji apresiasi dan bentuk gerak",
+      "assets": {
+        "docx": {
+          "bytes": 38207,
+          "sha256": "5aea1c43784b2a3bb9305b6431f007212ba9c1e322f0e88b679aff104b37605c"
+        },
+        "pdf": {
+          "bytes": 44460,
+          "sha256": "6dedfd826c0bba7640e3278733fa4876fd4c095d7b1b65bda7698fad80806461"
+        }
+      },
+      "batch": "09"
+    },
+    {
+      "no": "035",
+      "unit": "xe0be6779bcc3",
+      "unit_label": "Penilaian Akhir — Rekoder dan Perkusi (cadangan)",
+      "title": "Penilaian melodi kaunter dan skor perkusi",
+      "assets": {
+        "docx": {
+          "bytes": 38222,
+          "sha256": "ffa7cd0cdb8bbee0c361476d33f83e7dc7ca492dd4fa6a322f5aed318d8f6b8d"
+        },
+        "pdf": {
+          "bytes": 44405,
+          "sha256": "81d674763848a4657e711f255c831b8bcdb8ec2d07d6119a537d082d380b23f4"
+        }
+      },
+      "batch": "09"
+    }
+  ]
+}

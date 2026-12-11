@@ -1091,6 +1091,7 @@ def create_blueprint():
         if subject in ("ARAB", "MUZIK"):
             if year not in range(2, 7) or component not in (None, ""):
                 return None, (jsonify({"error":"Subjek ini hanya tersedia untuk Tahun 2–6"}),400)
+            # Reviewed SK Music extends to Years 2–6; each year stays on legacy until its own approval.
             if subject == "MUZIK":
                 from web import kssr_muzik_reviewed as music
                 if music.ready(year):

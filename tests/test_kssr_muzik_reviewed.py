@@ -8,7 +8,8 @@ class ReviewedMusic(TestCase):
             self.assertTrue(m.ready(2))
             self.assertFalse(m.ready(3))
             self.assertFalse(m.ready(4))
-        for y in (2,3):
+            self.assertFalse(m.ready(7))
+        for y in range(2,7):
             values=[x["value"] for u in m.choices(year=y) for x in m.choices(u["value"],y)]
             self.assertEqual(sorted(values),[f"{i:03d}" for i in range(1,36)])
             with self.assertRaises(m.NativeRPHUnavailable):
