@@ -1,4 +1,5 @@
 from io import BytesIO
+from hashlib import sha256
 import os
 from pathlib import Path
 import subprocess
@@ -13,6 +14,7 @@ from docx.oxml.ns import qn
 import fitz
 from web import kp2027_english_y1_v2_private as sk
 from web import kp2027_english_sjk_y1_compact as sjk
+from web import kp2027_english_sk_book_individual as revisions
 
 def fixture():
     d=Document()
@@ -46,7 +48,8 @@ class EnglishVariantTypeTests(unittest.TestCase):
         config=dict(supabase_url="https://fixture.invalid",supabase_key="not-a-key")
         expected=["Original book reference and text."]
         for mod,key in ((sk,"BOOK"),(sjk,"SJK")):
-            with self.subTest(key=key),patch.object(sk,"load_private",return_value=(archive.getvalue(),{1:{}})),\
+            with self.subTest(key=key),patch.object(sk,"load_private",return_value=(archive.getvalue(),{1:{"sha256_word":sha256(before).hexdigest()}})),\
+                 patch.object(revisions,"approved_revision",return_value=None),\
                  patch.object(sk,"verify_member",return_value=before),\
                  patch.object(sk,"personalize",return_value=(before,expected)),\
                  patch.object(sjk,"rph_word",return_value=(before,expected)),\
@@ -84,7 +87,7 @@ class EnglishVariantTypeTests(unittest.TestCase):
             docs=[]
             for enabled in ("0","1"):
                 with self.subTest(flag=flag,enabled=enabled), patch.dict(os.environ,{flag:enabled,black:"1"}):
-                    with patch.object(sk,"load_private",return_value=(archive.getvalue(),{1:{}})), patch.object(sk,"verify_member",return_value=raw), patch.object(sk,"personalize",return_value=(raw,expected)), patch.object(sjk,"rph_word",return_value=(raw,expected)), patch.object(sjk,"verify_rph",side_effect=lambda pdf,terms:pdf):
+                    with patch.object(sk,"load_private",return_value=(archive.getvalue(),{1:{"sha256_word":sha256(raw).hexdigest()}})), patch.object(revisions,"approved_revision",return_value=None), patch.object(sk,"verify_member",return_value=raw), patch.object(sk,"personalize",return_value=(raw,expected)), patch.object(sjk,"rph_word",return_value=(raw,expected)), patch.object(sjk,"verify_rph",side_effect=lambda pdf,terms:pdf):
                         word,pdf=mod.render_pair(1,{},config,converter=to_pdf)
                     docs.append(Document(BytesIO(word)))
                     with fitz.open(stream=pdf,filetype="pdf") as result:
