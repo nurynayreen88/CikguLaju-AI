@@ -19,6 +19,7 @@ from web.ppki_kp2027_teacher_fields import (
 )
 from web import ppki_pi_duration_release as pi_duration
 from web import ppki_pm_release as pm_release
+from web import ppki_pm_duration_release as pm_duration
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 from web_v1_sessions import verify_session_ticket
@@ -48,7 +49,7 @@ def catalog():
     return data
 
 
-OPTIONAL = {pi_duration.SLUG: pi_duration, pm_release.SLUG: pm_release}
+OPTIONAL = {pi_duration.SLUG: pi_duration, pm_release.SLUG: pm_release, pm_duration.SLUG: pm_duration}
 
 def optional_catalog(slug):
     try:
@@ -108,6 +109,10 @@ def member(slug, spec, fmt):
         if not path.endswith("." + fmt) or not 8000 <= entry.file_size <= 2_000_000:
             raise ValueError("Member verification failed")
         data = z.read(entry)
+    if slug == pm_duration.SLUG:
+        pin = pm_duration.manifest()["archives"][ix]["members"][path]
+        if len(data) != pin["bytes"] or sha256(data).hexdigest() != pin["sha256"]:
+            raise ValueError("Wrong PM asset")
     if not data.startswith(b"%PDF-" if fmt == "pdf" else b"PK\x03\x04"):
         raise ValueError("Document format")
     return data, path.rsplit("/", 1)[-1]
@@ -176,6 +181,7 @@ def rpt_entries(paid):
     if not enabled():
         return []
     rows=all_catalogs()
+    rows.pop(pm_duration.SLUG, None)  # Existing PM RPT remains the single reference.
     for slug, release in OPTIONAL.items():
         if slug not in rows:
             continue
@@ -240,11 +246,11 @@ def create_blueprint():
         _,account,denied=access(slug)
         if denied is not None:return denied
         row=all_catalogs()[slug]
-        extra={"duration_options":[30,60]} if slug==pi_duration.SLUG else {}
+        extra={"duration_options":[30,60]} if slug in (pi_duration.SLUG,pm_duration.SLUG) else {}
         items=[OPTIONAL[slug].available_item(x) if slug in OPTIONAL else
                {k:x[k] for k in ("id","field","title","sp")} for x in row["items"]]
         return jsonify(curriculum="kp2027",stream="pendidikan-khas",year=1,subject=row["label"],
-            academic_status=pm_release.NOTE if slug==pm_release.SLUG else NOTE,
+            academic_status=pm_duration.NOTE if slug==pm_duration.SLUG else pm_release.NOTE if slug==pm_release.SLUG else NOTE,
             items=items, rpt_pdf=True,rpt_word=has_active_paid_access(account),**extra)
 
     @bp.get(API+"/<slug>/rpt.<fmt>")
@@ -254,6 +260,10 @@ def create_blueprint():
         if fmt not in MIME:return err("Pilihan tidak sah.",404)
         if fmt=="docx" and not has_active_paid_access(account):
             return err("RPT Word untuk pengguna berbayar dan Rakan Pembangun aktif.",403)
+        if slug==pm_duration.SLUG:
+            slug=pm_release.SLUG
+            _,account,denied=access(slug)
+            if denied is not None:return denied
         try:
             data,name=member(slug,all_catalogs()[slug]["rpt"][fmt],fmt)
         except Exception:
@@ -270,7 +280,8 @@ def create_blueprint():
         if not request.is_json or not 0<(request.content_length or 0)<=8192:return err("Pilihan tidak sah.",400)
         val=request.get_json(silent=True)
         pi=slug==pi_duration.SLUG
-        options={"lesson","format","minutes","school_type"} if pi else {"lesson","format"}
+        moral_flex=slug==pm_duration.SLUG
+        options={"lesson","format","minutes","school_type"} if pi or moral_flex else {"lesson","format"}
         if not isinstance(val,dict) or set(val)-EXTRA_FIELDS!=options:
             return err("Pilihan tidak sah.",400)
         n,fmt=val["lesson"],val["format"]
@@ -287,6 +298,8 @@ def create_blueprint():
         try:
             if pi:
                 data,name=pi_duration.render(member,optional_pi(),val,fields,needs_fields,_approved_pi_pdf)
+            elif moral_flex:
+                data,name=pm_duration.render(member,val,fields,_approved_pi_pdf)
             else:
                 item=all_catalogs()[slug]["items"][n-1]
                 data,name=member(slug,item[fmt],fmt)
