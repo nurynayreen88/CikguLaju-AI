@@ -2911,12 +2911,13 @@ rphStream.addEventListener("change",()=>{
  }
  syncMaterialsStream();
 });
-curriculum.addEventListener("change",()=>{
+document.addEventListener("change",event=>{
+ if(event.target!==curriculum)return;
  const picked=streamFor(curriculum.value);
  if(picked)rphStream.value=picked;
  syncMaterialsStream();
- selectCurriculum();
 });
+curriculum.addEventListener("change",selectCurriculum);
 year.addEventListener("change",async()=>{
  resetKp2027Pilot();
  const targetYear=year.value, choice=curriculum.value;
