@@ -16,7 +16,7 @@ from web_v1_sessions import verify_session_ticket
 
 PREFIX="/api/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia"
 FLAG="CIKGULAJU_PPKI_KP2027_ADM_T1_READY"
-PATH="cikgulaju-materials/rph-adm-ppki-kp2027-t1-b01-b04-v3.zip"
+PATH="cikgulaju-materials/rph-adm-ppki-kp2027-t1-b01-b08-v7.zip"
 INDEX=Path(__file__).with_name("ppki_kp2027_adm_t1_manifest.json")
 MIME={"docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.document","pdf":"application/pdf"}
 
@@ -24,9 +24,9 @@ MIME={"docx":"application/vnd.openxmlformats-officedocument.wordprocessingml.doc
 @lru_cache(maxsize=1)
 def inventory():
     doc=json.loads(INDEX.read_bytes())
-    assert len(doc["items"])==31 and len(doc["files"])==62
-    assert [x["id"] for x in doc["items"]]==list(range(1,32))
-    assert len({x["sp"] for x in doc["items"]})==31
+    assert len(doc["items"])==65 and len(doc["files"])==130
+    assert [x["id"] for x in doc["items"]]==list(range(1,66))
+    assert len({x["sp"] for x in doc["items"]})==65
     return doc
 
 @lru_cache(maxsize=1)
@@ -125,7 +125,7 @@ def create_blueprint():
         try:fields=validated_fields(object_)
         except TeacherFieldError as exc:return err(str(exc),400)
         n,fmt=object_["lesson"],object_["format"]
-        if type(n) is not int or not 1<=n<=31 or not isinstance(fmt,str) or fmt not in MIME:return err("RPH tidak tersedia.",404)
+        if type(n) is not int or not 1<=n<=65 or not isinstance(fmt,str) or fmt not in MIME:return err("RPH tidak tersedia.",404)
         paid=has_active_paid_access(account)
         if not paid:
             remaining=account.get("free_remaining")
@@ -152,4 +152,6 @@ def create_blueprint():
         res=send(path,fmt,data,digest)
         if not paid:res.headers["X-RPH-Trial-Remaining"]=str(out["remaining"])
         return res
+    from web.ppki_kp2027_pengurusan_t1_release import create_blueprint as create_pengurusan_blueprint
+    bp.register_blueprint(create_pengurusan_blueprint())
     return bp

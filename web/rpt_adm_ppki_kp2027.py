@@ -13,10 +13,10 @@ CODE = "alam_dan_manusia_kp2027_ppki"
 PREFIX = "/api/rpt/2027/pendidikan-khas/kp2027/tahun-1/alam-dan-manusia"
 LABEL = "Alam dan Manusia (KP2027)"
 NOTE = "Cadangan pelaksanaan: 65 Standard Pembelajaran, satu RPT untuk Kumpulan A dan B. Padanan dengan edisi akhir Dokumen Kurikulum BPK belum disahkan berasingan."
-STEM = "RPT-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-KP2027"
+STEM = "RPT-Alam-dan-Manusia-Pendidikan-Khas-Tahun-1-KP2027-v2"
 PINS = {
-    "pdf": (303796, "e11d4a1cef4340b74a8049ec8b297c65cf9abd9b6568695daebc1b48227f761e", "application/pdf"),
-    "docx": (47254, "7daeabb13001335055c2182d8278b3a04c9cf6d39a7b547a657309643ce847e2", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
+    "pdf": (303794, "4d1b783d451f0f3c6608a5a372a0a768fec193a64d5cd6b8a0945828fe56086b", "application/pdf"),
+    "docx": (47243, "0d11c8b2ce1ccf1c5a512d74fad8e05f5cf526068573da9e13470b614159d326", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
 }
 
 
