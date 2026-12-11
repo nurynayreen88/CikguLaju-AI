@@ -183,6 +183,11 @@ a[data-guide-view]:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
 /* Shared Telegram and Web teacher profile editor. */
 .teacher-profile-form,.teacher-timetable-section{border:1px solid #dce8ef;border-radius:15px;padding:20px;margin-top:19px;background:#fbfdff}
 .teacher-profile-form h3,.teacher-timetable-section h3{margin:0 0 13px;color:#174766}
+.profile-school-method{margin:0 0 14px;border:1px solid #c4d7e2;border-radius:12px;padding:8px 12px}
+.profile-school-method legend{font-weight:700;color:#174766;padding:0 5px}
+.profile-school-method label{display:flex;align-items:center;gap:8px;min-height:40px;margin:0;color:#153d56;cursor:pointer}
+.teacher-profile-form .profile-school-method input[type=radio]{width:auto;padding:0;flex:none;accent-color:#12695e}
+.teacher-profile-form .school-logo-card[hidden]{display:none}
 .profile-fields-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 18px}
 .teacher-profile-form input,.teacher-profile-form select,.teacher-profile-form textarea,.timetable-table input,.timetable-table select{font:inherit;border:1px solid #c4d7e2;border-radius:10px;padding:10px;background:#fff;color:#153d56;max-width:100%;width:100%}
 .school-picker{min-width:0}
@@ -1643,9 +1648,14 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 <form id="teacher-profile-form" class="teacher-profile-form" autocomplete="on">
   <h3>Maklumat Diri &amp; Sekolah</h3>
+  <fieldset class="profile-school-method">
+    <legend>Cara isi maklumat sekolah</legend>
+    <label><input id="profile-school-directory" type="radio" name="profile-school-method" value="directory" disabled> Pilih daripada senarai</label>
+    <label><input id="profile-school-manual" type="radio" name="profile-school-method" value="manual" disabled> Manual: Taip nama sekolah sendiri</label>
+  </fieldset>
   <div class="profile-fields-grid">
     <div><label for="profile-name">Nama Guru (HURUF BESAR)</label><input id="profile-name" name="display_name" type="text" autocomplete="name" autocapitalize="characters" spellcheck="false" maxlength="100" placeholder="CONTOH: CIKGU AHMAD" required></div>
-    <div class="school-picker">
+    <div class="school-picker" hidden>
       <label id="profile-state-label" for="profile-state">Negeri sekolah</label>
       <select id="profile-state" name="state_name">
       <option value="">Pilih negeri</option>
@@ -1662,7 +1672,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
         </div>
       </div>
     </div>
-    <div class="school-picker">
+    <div class="school-picker" hidden>
       <label id="profile-district-label" for="profile-district">PPD / Daerah pendidikan</label>
       <select id="profile-district" name="district_name" disabled><option value="">Pilih negeri dahulu</option></select>
       <div class="school-picker-combo" hidden>
@@ -1673,7 +1683,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
         </div>
       </div>
     </div>
-    <div class="school-picker">
+    <div class="school-picker" hidden>
       <label id="profile-school-choice-label" for="profile-school-choice">Sekolah</label>
       <select id="profile-school-choice" name="school_code" disabled><option value="">Pilih PPD dahulu</option></select>
       <div class="school-picker-combo" hidden>
@@ -1684,10 +1694,10 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
         </div>
       </div>
     </div>
-    <div><label for="profile-school">Nama penuh sekolah (direktori)</label><input id="profile-school" name="school_name" type="text" maxlength="160" placeholder="Dipaparkan selepas memilih sekolah" readonly></div>
+    <div id="profile-school-name-wrap" hidden><label for="profile-school">Nama penuh sekolah (direktori)</label><input id="profile-school" name="school_name" type="text" maxlength="160" placeholder="Dipaparkan selepas memilih sekolah" readonly></div>
   </div>
-  <p id="profile-school-notice" role="status">Pilih Negeri → PPD → Sekolah untuk nama penuh. Senarai rujukan Jun 2022; semak jika sekolah baharu atau bertukar nama.</p>
-  <section class="school-logo-card" aria-labelledby="school-logo-heading">
+  <p id="profile-school-notice" role="status" hidden>Pilih Negeri → PPD → Sekolah untuk nama penuh. Senarai rujukan Jun 2022; semak jika sekolah baharu atau bertukar nama.</p>
+  <section class="school-logo-card" aria-labelledby="school-logo-heading" hidden>
     <div class="school-logo-preview"><img id="school-logo-preview" alt="Logo sekolah tersimpan" hidden><span id="school-logo-placeholder">LOGO<br>SEKOLAH</span><img id="school-logo-selection-preview" alt="Logo sekolah yang dipilih" hidden></div>
     <div class="school-logo-content"><h4 id="school-logo-heading">Logo Sekolah</h4><p>Simpan logo sekolah dalam profil. Logo dan nama sekolah hanya akan muncul pada cetakan RPT apabila akses berbayar masih aktif.</p>
       <div class="profile-actions"><button id="school-logo-auto" type="button" disabled>Ambil Logo Automatik</button></div>
@@ -4320,7 +4330,7 @@ async function revealErphMenu(){
 </script>
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
 <script src="/assets/rph-today.js?v=erph-draf-20261205"></script>
-<script src="/assets/teacher-profile.js?v=pilihan-subjek-20261117"></script>
+<script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=affiliate-senarai-20261207"></script>
 <script src="/assets/admin-usage.js?v=profil-pengguna-rakan-20261123"></script>

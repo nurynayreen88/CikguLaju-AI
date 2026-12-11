@@ -26,7 +26,8 @@ def _object_url(supabase_url, user_id, *, authenticated=False, school_code=""):
             or parsed.path not in ("", "/") or parsed.query or parsed.fragment
             or parsed.username or parsed.password or type(user_id) is not int
             or user_id < 1 or not isinstance(school_code, str)
-            or (school_code and not re.fullmatch(r"[A-Z0-9]{6,12}", school_code))):
+            or (school_code and school_code != MANUAL_LOGO_SCOPE
+                and not re.fullmatch(r"[A-Z0-9]{6,12}", school_code))):
         raise ProfileUnavailable("Konfigurasi storan tidak sah")
     # Supabase private downloads use /object/authenticated/...; uploads
     # use /object/... . Never switch this bucket to public access.
@@ -147,12 +148,15 @@ def logo_png(supabase_url, service_key, user_id, *, school_code="", opener=None)
         raise ProfileUnavailable("Storan logo tidak dapat dihubungi") from None
 
 
+# Private per-teacher scope; cannot be picked as an official directory code.
+MANUAL_LOGO_SCOPE = "_manual"
+
 def profile_logo_png(supabase_url, service_key, user_id, school_code, legacy_school_code, *, opener=None):
     """Prefer images saved for the selected school and scope the original account logo."""
-    if school_code:
-        scoped = logo_png(supabase_url, service_key, user_id, school_code=school_code, opener=opener)
-        if scoped is not None:
-            return scoped
+    scope = school_code or MANUAL_LOGO_SCOPE
+    scoped = logo_png(supabase_url, service_key, user_id, school_code=scope, opener=opener)
+    if scoped is not None:
+        return scoped
     if school_code == legacy_school_code:
         return logo_png(supabase_url, service_key, user_id, opener=opener)
     return None
