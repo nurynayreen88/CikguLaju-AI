@@ -178,9 +178,7 @@ def personalize(word,row,fields):
               *[parsed[k] for k in ("Kelas:","Tarikh:","Masa:","Bil. Murid:")]]
     return out.getvalue(),expected
 
-def render_pair(number,fields,config,converter=None):
-    from web import rpt_word_master_remote
-    import fitz
+def _prepare_word(number,fields,config):
     if type(number) is not int or number not in EXPECTED:
         raise ValueError("Invalid V2 lesson")
     raw,rows=load_private(config["supabase_url"],config["supabase_key"])
@@ -210,6 +208,19 @@ def render_pair(number,fields,config,converter=None):
         word = apply_rph_line_spacing(word, line_spacing=1.25)
     from web.rph_subject_palette import recolor_rph
     word = recolor_rph(word, "ENGLISH", ("E8F0F8", "E4F0F6"))
+    return word,expected
+
+
+def render_word(number,fields,config):
+    """Return the same verified, personalised master without a remote PDF job."""
+    word,_=_prepare_word(number,fields,config)
+    return word
+
+
+def render_pair(number,fields,config,converter=None):
+    from web import rpt_word_master_remote
+    import fitz
+    word,expected=_prepare_word(number,fields,config)
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=22)
     with fitz.open(stream=pdf,filetype="pdf") as doc:
         if len(doc)!=1 or abs(doc[0].rect.width-595.28)>2 or abs(doc[0].rect.height-841.89)>2:
