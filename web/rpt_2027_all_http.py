@@ -550,6 +550,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
     bp=Blueprint("all_rpt_2027_pdf",__name__)
     from web.calendar_2027_download import install_routes
     install_routes(bp,_account)
+    from web.ppki_kp2027_reference_v1 import rpt_entries as ppki_reference_entries
     from web import rpt_adm_ppki_kp2027 as adm_ppki
     adm_ppki.install(bp, lambda: _account(), lambda account: _has_paid_access(account))
     from web import rpt_pengurusan_kehidupan_ppki_kp2027 as pk_rpt
@@ -743,6 +744,7 @@ def create_all_rpt_blueprint(*,root=ROOT):
                 data["subjects"].append(entry)
                 for key in ("total_rpt", "available_rpt", "total_display_choices"):
                     data[key] += len(entry["years"])
+        data["subjects"].extend(ppki_reference_entries(paid))
         if adm_ppki.enabled():
             data["subjects"].append(adm_ppki.catalog_entry(paid))
         if pk_rpt.enabled():
