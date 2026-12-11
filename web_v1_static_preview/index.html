@@ -1139,6 +1139,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
  <p>RPT dan 31 RPH Jawi Pendidikan Islam.</p>
  <p><a href="/menu/pendidikan-khas/kp2027/tahun-1/pendidikan-islam">Buka Pendidikan Islam Tahun 1</a></p>
 </section>
+<section id="ppki-kssr-math-t4" class="rph-guide" aria-label="Matematik Pendidikan Khas Tahun 4" hidden>
+ <h3>Matematik Pendidikan Khas · Tahun 4</h3>
+ <p>154 RPH Word dan PDF, 12 unit, RPT 80 jam dan kad guru.</p>
+ <p><a href="/menu/pendidikan-khas/kssr/tahun-4/matematik">Buka Matematik Tahun 4</a></p>
+</section>
 <label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
 <label for="subject" id="subject-label" hidden>Subjek</label><select id="subject" hidden disabled><option value="">Pilih Tahun dahulu</option></select>
@@ -2916,6 +2921,22 @@ document.addEventListener("change",event=>{
  const picked=streamFor(curriculum.value);
  if(picked)rphStream.value=picked;
  syncMaterialsStream();
+});
+const ppkiMathT4Card=document.getElementById("ppki-kssr-math-t4");
+let ppkiMathT4Epoch=0;
+function syncPpkiMathT4(){
+ const epoch=++ppkiMathT4Epoch;
+ ppkiMathT4Card.hidden=true;
+ if(rphStream.value!=="pendidikan-khas"||curriculum.value!=="ppki"||year.value!=="4")return;
+ fetch("/api/pendidikan-khas/kssr/tahun-4/matematik/available",{credentials:"same-origin",cache:"no-store"})
+  .then(r=>r.ok?r.json():null)
+  .then(data=>{
+   if(epoch!==ppkiMathT4Epoch||!data||data.year!==4||data.subject!=="Matematik"||data.items?.length!==154)return;
+   ppkiMathT4Card.hidden=false;
+  }).catch(()=>{});
+}
+document.addEventListener("change",event=>{
+ if([rphStream,curriculum,year].includes(event.target))syncPpkiMathT4();
 });
 curriculum.addEventListener("change",selectCurriculum);
 year.addEventListener("change",async()=>{
