@@ -1,4 +1,4 @@
-"""Private, manifest-pinned Pendidikan Muzik SK Years 2–3; legacy remains when not approved."""
+"""Private, manifest-pinned Pendidikan Muzik SK Years 2–6; legacy remains when not approved."""
 from base64 import b64decode
 from hashlib import sha256
 from io import BytesIO
@@ -16,7 +16,7 @@ from web.kssr_rbt_t4_reviewed import personalize
 SOURCE="kssr-muzik-t2-t3-reviewed-files"
 TABLE="kssr_sk_reviewed_rph_private"
 BANKS={}
-for year in (2,3):
+for year in range(2,7):
     data=loads(Path(__file__).with_name(f"kssr_muzik_t{year}_reviewed.json").read_text(encoding="utf-8"))
     edition,batches=data["edition"],data["batches"]
     items={x["no"]:x for x in data["lessons"]}
