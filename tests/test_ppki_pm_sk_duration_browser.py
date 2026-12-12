@@ -1,5 +1,6 @@
 """Browser acceptance for the gated SK Moral 30/60-minute edition."""
 import json
+import os
 from pathlib import Path
 import unittest
 from urllib.parse import urlsplit
@@ -19,7 +20,7 @@ INVENTORY = dict(curriculum="kp2027", stream="pendidikan-khas", year=1,
 class MoralDurationBrowserTests(unittest.TestCase):
     def test_moral_duration_in_actual_mobile_menu(self):
         with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
+            browser = p.chromium.launch(headless=True, executable_path=os.getenv("CHROMIUM_PATH") or None)
             for available in (False, True):
                 with self.subTest(available=available):
                     page = browser.new_page(viewport={"width":390,"height":800},accept_downloads=True)
@@ -62,10 +63,14 @@ class MoralDurationBrowserTests(unittest.TestCase):
                         page.select_option("#unit","Minggu 05")
                         expect(page.locator("#pi-ref-school")).to_be_hidden()
                         expect(page.locator("#pi-ref-minutes")).to_be_visible()
-                        expect(page.locator("#lesson option")).to_have_count(7)
-                        for minutes,fmt,start in [(30,"PDF","6"),(60,"Word","1")]:
+                        expect(page.locator("#pi-ref-minutes")).to_have_value("60")
+                        expect(page.locator("#lesson-label")).to_have_text("Pilih Sesi")
+                        expect(page.locator("#lesson option")).to_have_count(4)
+                        for n,start in enumerate([1,3,5],1):
+                            expect(page.locator(f'#lesson option[value="{start}"]')).to_contain_text(f"Sesi {n} · Waktu {start} + {start+1}")
+                        for minutes,fmt,start in [(30,"PDF","6"),(60,"Word","1"),(60,"PDF","3"),(60,"Word","5")]:
                             page.select_option("#pi-ref-minutes",str(minutes))
-                            expect(page.locator("#lesson option")).to_have_count(7 if minutes == 30 else 6)
+                            expect(page.locator("#lesson option")).to_have_count(7 if minutes == 30 else 4)
                             if minutes == 60:
                                 expect(page.locator('#lesson option[value="1"]')).to_contain_text("Waktu 1 + 2")
                             page.select_option("#lesson",start)
@@ -75,7 +80,7 @@ class MoralDurationBrowserTests(unittest.TestCase):
                                 row.get_by_text("Download",exact=True).click(timeout=5000)
                             self.assertIn(f"RPH-PM-PPKI-T1-{minutes}min",download.value.suggested_filename)
                             self.assertTrue(download.value.suggested_filename.endswith(".pdf" if fmt=="PDF" else ".docx"))
-                        self.assertEqual(calls,[[6,30,"SK","pdf"],[1,60,"SK","docx"]])
+                        self.assertEqual(calls,[[6,30,"SK","pdf"],[1,60,"SK","docx"],[3,60,"SK","pdf"],[5,60,"SK","docx"]])
                     else:
                         self.assertFalse(calls)
                     page.close()
