@@ -57,6 +57,19 @@ def _get(base, key, name, cap, mime, timeout):
 
 @lru_cache(maxsize=8)
 def _control(base, key, year, tick):
+    # Additive opt-in keeps the tested preview selector intact. The live
+    # marker is still written via the usual private Storage approval flow.
+    try:
+        live_raw = _get(base, key, _edition(year)+"-live.json", 512, "application/json", 3)
+    except Exception:
+        live_raw = None
+    if live_raw is not None:
+        try:
+            live = json.loads(live_raw)
+            if live == {"manifest_sha256": _bank(year)[0], "mode": "live"}:
+                return ("live", None)
+        except (ValueError, TypeError):
+            pass
     try:
         raw = _get(base, key, _edition(year)+"-publication.json", 512, "application/json", 3)
         d = json.loads(raw)
