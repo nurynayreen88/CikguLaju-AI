@@ -1091,7 +1091,7 @@ def create_blueprint():
         if subject in ("ARAB", "MUZIK"):
             if year not in range(2, 7) or component not in (None, ""):
                 return None, (jsonify({"error":"Subjek ini hanya tersedia untuk Tahun 2–6"}),400)
-            if subject == "ARAB" and year in (4, 5):
+            if subject == "ARAB" and year in (4, 5, 6):
                 from web import kssr_arab_reviewed as arabic
                 from web.native_telegram_rph_client import NativeRPHUnavailable
                 if arabic.ready(year, account, paid):
