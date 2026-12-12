@@ -194,6 +194,14 @@ def document(config, subject, fmt, fields, *, opener=None):
         return None
     if subject not in PINS or fmt not in PINS[subject]:
         return None
+    if opener is None and subject in ("bahasa_melayu","matematik","alam_dan_manusia"):
+        try:
+            from web.rpt_kp2027_core_allocation import candidate
+            pair = candidate(config, subject)
+            if pair is not None:
+                return _personalize(pair, subject, fmt, fields)
+        except Exception:
+            pass  # Older approved pair remains the fallback.
     try:
         return _personalize(_candidate_pair(config, subject, opener), subject, fmt, fields)
     except Exception:

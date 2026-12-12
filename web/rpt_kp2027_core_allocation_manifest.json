@@ -1,0 +1,37 @@
+{
+  "name": "rpt-sk-kp2027-agihan-v1/rpt-sk-kp2027-agihan-v1.zip",
+  "sha256": "becff7becc4b55cc0461c95c15b2f411f30c99d0c40f9d68f65fc48a0a77493f",
+  "bytes": 1226364,
+  "subjects": {
+    "bahasa_melayu": {
+      "docx": [
+        "3366c15e2a3d963f54439e232adbe1e053688eef92c5f5d7b333d110256a6677",
+        99169
+      ],
+      "pdf": [
+        "f049f98ae8881270bb88d27b05c2b587aee5542554f9dfd9e84b5a7a2d92a6bd",
+        1263609
+      ]
+    },
+    "matematik": {
+      "docx": [
+        "9bd9b84317daffca56d09878f3dc3b694e29b26fdb3d67a39b11c9ae059c392b",
+        87630
+      ],
+      "pdf": [
+        "e40b76893badbb7d17e9b54a03a0d9ef2aa949ebfff8167612335b92d8ec2731",
+        939582
+      ]
+    },
+    "alam_dan_manusia": {
+      "docx": [
+        "c816ba313df9f20d49ce1ea2eb2b2a592fd4f83b9bd6ae9cbe8b9438dcfb8750",
+        91561
+      ],
+      "pdf": [
+        "25b85a31465ae33e14b420d3fc832886638224a6669c3f460ba7708daa3b557a",
+        797083
+      ]
+    }
+  }
+}
