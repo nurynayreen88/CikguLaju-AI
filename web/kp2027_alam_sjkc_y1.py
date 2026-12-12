@@ -30,7 +30,7 @@ def public_items(rows):
     return [{"no":n,"unit":"Tema "+r["standards"][0]["code"].split(".")[0]+": "+r["theme"],"tajuk":r["title"],
              "sp":r["standards"][0]["code"]} for n,r in sorted(rows.items())]
 
-def render_pair(number,fields,converter=None):
+def _render_word(number,fields):
     if type(number) is not int or number not in APPROVED:
         raise ValueError("Invalid lesson")
     b=word_builder()
@@ -49,6 +49,14 @@ def render_pair(number,fields,converter=None):
     elif os.getenv(ORDER_FLAG)=="1":
         from web.kp2027_alam_sjkc_house_order import group_word_master
         word=group_word_master(word)
+    return word, row, teacher, bm_layout
+
+def render_word(number,fields):
+    return _render_word(number,fields)[0]
+
+def render_pair(number,fields,converter=None):
+    word,row,teacher,bm_layout=_render_word(number,fields)
+    b=word_builder()
     pdf=(converter or rpt_word_master_remote.convert)(word,1,timeout=28)
     if bm_layout:
         b.check_pdf(pdf,[row],bm_layout=True)

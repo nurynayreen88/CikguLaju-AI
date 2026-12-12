@@ -8,12 +8,6 @@ import re
 import subprocess
 import tempfile
 from pathlib import Path
-from docx import Document
-from docx.enum.table import WD_TABLE_ALIGNMENT, WD_CELL_VERTICAL_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.oxml import OxmlElement
-from docx.oxml.ns import qn
-from docx.shared import Mm, Pt, RGBColor
 
 ROOT=Path(__file__).resolve().parents[1]
 LOCKS={'kp2027_alam_sjkc_y1_rph_001_033_20261205.json': 'e68a5da6a489007c74e6b695b9b5cc7423cfd819676b24fa4bfe6c484139259a', 'kp2027_alam_sjkc_y1_rph_034_067_20261205.json': '48b294653f27f8261840f00bb72ecab35e643b85abaa444d9643a10321fb89ec', 'kp2027_alam_sjkc_y1_rph_068_093_20261205.json': '2bf2bcb305125e5285aede948533639b70911ffafcfac13e423cd6e0db25a92a'}
@@ -47,12 +41,16 @@ def inventory():
     return rows
 
 def shade(cell,color):
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
     pr=cell._tc.get_or_add_tcPr()
     element=OxmlElement("w:shd")
     element.set(qn("w:fill"),color)
     pr.append(element)
 
 def para(parent,text,bold=False,size=9,first=False,center=False,after=1):
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    from docx.shared import Pt
     p=parent.paragraphs[0] if first else parent.add_paragraph()
     p.paragraph_format.space_after=Pt(after)
     p.paragraph_format.space_before=Pt(0)
@@ -65,6 +63,7 @@ def para(parent,text,bold=False,size=9,first=False,center=False,after=1):
     return p
 
 def setup(doc,landscape=False):
+    from docx.shared import Mm, Pt
     sec=doc.sections[0]
     sec.page_width,sec.page_height=(Mm(297),Mm(210)) if landscape else (Mm(210),Mm(297))
     sec.left_margin=sec.right_margin=Mm(11)
@@ -78,6 +77,10 @@ def setup(doc,landscape=False):
     return sec
 
 def table_setup(table,widths):
+    from docx.enum.table import WD_TABLE_ALIGNMENT
+    from docx.oxml import OxmlElement
+    from docx.oxml.ns import qn
+    from docx.shared import Mm
     table.alignment=WD_TABLE_ALIGNMENT.CENTER
     table.style="Table Grid"
     table.autofit=False
@@ -89,6 +92,9 @@ def table_setup(table,widths):
     table._tbl.tblPr.append(margins)
 
 def row_setup(row,widths):
+    from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
+    from docx.oxml import OxmlElement
+    from docx.shared import Mm
     for c,w in zip(row.cells,widths):
         c.width=Mm(w)
         c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
@@ -99,6 +105,8 @@ def default_reflection(r):
             "). ___ murid memerlukan bimbingan. Tindakan susulan: ____________________.")
 
 def rph_word(r,target,teacher=None):
+    from docx import Document
+    from docx.shared import RGBColor
     teacher=teacher or {}
     doc=Document()
     setup(doc)
@@ -142,6 +150,11 @@ def rph_word(r,target,teacher=None):
     doc.save(target)
 
 def rpt_word(rows,target,identity=None):
+    from docx import Document
+    from docx.enum.table import WD_TABLE_ALIGNMENT
+    from docx.enum.text import WD_ALIGN_PARAGRAPH
+    from docx.oxml import OxmlElement
+    from docx.shared import Mm
     doc=Document()
     sec=setup(doc,True)
     sec.different_first_page_header_footer=True
