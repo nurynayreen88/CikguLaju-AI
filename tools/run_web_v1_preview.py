@@ -386,7 +386,7 @@ def options():
                             if music.ready(year):
                                 items = [row for row in items if row.get("value") != "MUZIK"]
                                 items.append({"value": "MUZIK", "label": "Pendidikan Muzik"})
-                            if year in (4, 5):
+                            if year in (4, 5, 6):
                                 from web import kssr_arab_reviewed as arabic
                                 from web.english_rpt_2027_http import _has_paid_access
                                 if arabic.ready(year, account, _has_paid_access(account), config):
@@ -495,7 +495,7 @@ def options():
                                 if music.ready(year):
                                     return jsonify(music.choices(
                                         None if kind=="units" else str(request.args.get("unit") or ""), year))
-                            if subject == "ARAB" and year in (4, 5):
+                            if subject == "ARAB" and year in (4, 5, 6):
                                 from web import kssr_arab_reviewed as arabic
                                 from web.english_rpt_2027_http import _has_paid_access
                                 if arabic.ready(year, account, _has_paid_access(account), config):

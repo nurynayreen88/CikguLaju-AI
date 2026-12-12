@@ -18,7 +18,7 @@ from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 
 SOURCE = "kssr-arab-sk-reviewed-word-master"
-YEARS = {4: 58, 5: 60}
+YEARS = {4: 58, 5: 60, 6: 60}
 BUCKET = "cikgulaju-materials"
 _LABELS = ("الفصل:", "التاريخ:", "اليوم:", "الوقت:", "عدد التلاميذ:")
 _DAYS = ("الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد")
@@ -216,3 +216,4 @@ def document(selected, fmt):
         return BytesIO(convert(docx, 1, timeout=16))
     except Exception as exc:
         raise NativeRPHUnavailable("Arabic Word master unavailable") from exc
+
