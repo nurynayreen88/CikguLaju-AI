@@ -2436,13 +2436,16 @@ function piChoices(){
  if(!piIsDuration()||!unit.value||!["SK","SJK"].includes(piSchool.value))return [];
  const n=Number(piMinutes.value);
  if(![30,60].includes(n))return [];
+ const pmThreeSessions=subject.value===pmDurationCode&&n===60;
  const cap=subject.value===pmDurationCode||piSchool.value==="SK"?6:4;
  const available=new Map(kp2027CurrentEntries().filter(e=>e.unit===unit.value&&e.slot>=1&&e.slot<=cap).map(e=>[e.slot,e]));
  return Array.from({length:cap},(_,i)=>i+1).flatMap(start=>{
+  if(pmThreeSessions&&![1,3,5].includes(start))return [];
   const e=available.get(start),next=available.get(start+1);
   if(!e||(n===60&&(!next||next.week!==e.week||next.slot!==e.slot+1)))return [];
   const range="Waktu "+e.slot+(n===60?" + "+next.slot:"");
-  return [{value:String(e.no),minutes:n,label:range+" — "+e.tajuk+(n===60?" + "+next.tajuk:"")}];
+  const label=pmThreeSessions?"Sesi "+((start+1)/2)+" · "+range:range;
+  return [{value:String(e.no),minutes:n,label:label+" — "+e.tajuk+(n===60?" + "+next.tajuk:"")}];
  });
 }
 // Match the 2027 school calendar: Kedah, Kelantan and Terengganu are A.
@@ -2567,12 +2570,13 @@ function kp2027DisplayPdps(){
   const on=!!unit.value;
   const choices=piChoices(),combined=piMinutes.value==="60";
   showStep(piSchool,on&&subject.value!==pmDurationCode);showStep(piMinutes,on);
-  const caption=combined?"Pilih Pasangan Waktu":"Pilih Waktu";
+  const pmThreeSessions=subject.value===pmDurationCode&&combined;
+  const caption=pmThreeSessions?"Pilih Sesi":combined?"Pilih Pasangan Waktu":"Pilih Waktu";
   fillSelect(lesson,choices,caption);showStep(lesson,on);
   document.getElementById("lesson-label").textContent=caption;
   resetMaterials();resetRphPreview();
-  catalogStatus.textContent=on?"Rujukan sementara · "+choices.length+" pilihan "+piMinutes.value+" minit.":"Pilih Minggu dahulu.";
-  updateSelectionHelp(combined?"Dua waktu berturutan dalam minggu yang sama digabungkan dalam satu RPH.":"Pilih satu waktu untuk satu RPH.");
+  catalogStatus.textContent=on?(pmThreeSessions?"Rujukan sementara · "+choices.length+" sesi, 60 minit setiap sesi.":"Rujukan sementara · "+choices.length+" pilihan "+piMinutes.value+" minit."):"Pilih Minggu dahulu.";
+  updateSelectionHelp(pmThreeSessions?"Pilih Sesi 1, 2 atau 3. Setiap sesi meliputi dua waktu berturutan.":combined?"Dua waktu berturutan dalam minggu yang sama digabungkan dalam satu RPH.":"Pilih satu waktu untuk satu RPH.");
   return;
  }
  if(kp2027Pj30()){
@@ -3198,6 +3202,7 @@ async function loadRphSubject(_event,legacyBank=false){
    const maxPkLessons=moral?19:Object.hasOwn(kp2027PkReferenceNames,code)?320:100;
    if(!ids.length||!kp2027ValidList(ids,maxPkLessons)||!kp2027ValidEntries(rows,ids,maxPkLessons,moral))throw Error("Padanan tajuk dan PdP belum disahkan.");
    kp2027PilotInventory={lessons:ids,items:rows,catalogMode:flexible?"pi-flex":"pendidikan-khas-kp2027"};
+   if(code===pmDurationCode)piMinutes.value="60";
    kp2027DisplayUnits();
    if(typeof data.academic_status==="string")catalogStatus.textContent+=" "+data.academic_status;
   }catch(error){if(current())catalogStatus.textContent=error.message;}
