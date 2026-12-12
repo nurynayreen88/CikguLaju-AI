@@ -224,8 +224,12 @@ def create_blueprint(*, sjkc=False, pj_sjkc=False, math_sjkc=False, alam_sjkc=Fa
                 return error("Baki janaan tidak dapat disahkan.",503,"TRIAL_UNVERIFIED")
             if remaining==0:return error("10 janaan percuma telah habis.",403,"FREE_TRIAL_EXHAUSTED")
         try:
-            word,pdf=(textbook.render_pair if textbook_edition else render_pair)(number,{k:payload[k] for k in EXTRA_FIELDS if k in payload})
-            output=word if fmt=="word" else pdf
+            fields={k:payload[k] for k in EXTRA_FIELDS if k in payload}
+            if alam_sjkc and fmt=="word":
+                output=textbook.render_word(number,fields)
+            else:
+                word,pdf=(textbook.render_pair if textbook_edition else render_pair)(number,fields)
+                output=word if fmt=="word" else pdf
         except TeacherFieldError as exc:
             return error(str(exc),400,"INVALID_TEACHER_FIELDS")
         except Exception:
