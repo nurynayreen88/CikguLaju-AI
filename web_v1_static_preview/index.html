@@ -58,6 +58,7 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 .material-download-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px;border:1px solid #dbe8e9;background:white;border-radius:12px}
 .material-download-name{font-weight:700;min-width:0;overflow-wrap:anywhere}
 .material-download-action{flex:none;display:inline-block;background:#087568;color:#fff;border:0;border-radius:10px;padding:10px 15px;font:inherit;font-weight:750;text-decoration:none;cursor:pointer}
+.material-download-action--rph-pdf:not(:disabled){background:#fff;color:#087568;box-shadow:inset 0 0 0 1px #087568}
 .material-download-action:disabled{background:#e4eaea;color:#647c82;cursor:not-allowed}
 @media(max-width:420px){.material-download-row{gap:8px;padding:10px}.material-download-action{padding:9px 11px;font-size:.82rem}}
 .rph-guide{padding:16px 18px;margin:18px 0;border-radius:14px;background:#edf7f2;border:1px solid #d3e6db}
@@ -1137,7 +1138,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   </div>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
-<h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Aliran dan kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH PDF, RPH Word, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
+<h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Aliran dan kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH Word, RPH PDF, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
 <label for="rph-stream">Aliran</label><select id="rph-stream"><option value="">Pilih Aliran</option><option value="perdana">Perdana</option><option value="pendidikan-khas">Pendidikan Khas</option></select>
 <label for="curriculum">Kurikulum</label><select id="curriculum"><option value="">Pilih Kurikulum</option><option value="kssr">KSSR</option><option value="kp2027">KP2027</option><option value="ppki">Pendidikan Khas</option><option value="ppki_kp2027" hidden>KP2027 Pendidikan Khas</option></select>
 <label for="year" id="year-label" hidden>Tahun</label><select id="year" hidden disabled><option value="">Pilih Kurikulum dahulu</option></select>
@@ -3577,8 +3578,8 @@ lesson.addEventListener("change",()=>{
  }
 });
 const MATERIAL_CATEGORIES = Object.freeze([
- {code:"rph-pdf",label:"RPH PDF",kind:"rph"},
  {code:"rph-word",label:"RPH Word",kind:"rph"},
+ {code:"rph-pdf",label:"RPH PDF",kind:"rph"},
  {code:"textbook",label:"Buku Teks",kind:"textbook"},
  {code:"audio",label:"Audio",kind:"audio"},
  {code:"workbook",label:"Buku Aktiviti",kind:"workbook"}
@@ -3599,12 +3600,12 @@ function syncRphMaterialsAccess(){
   document.getElementById("download-all").disabled=true;
  }
 }
-function materialRow(title,{onDownload=null,url=null,ready=false,statusLabel="Belum tersedia",actionLabel="Download"}={}){
+function materialRow(title,{onDownload=null,url=null,ready=false,statusLabel="Belum tersedia",actionLabel="Download",rphPdf=false}={}){
  const li=document.createElement("li");
  li.className="material-download-row";
  const name=document.createElement("span");name.className="material-download-name";name.textContent=title;
  const action=document.createElement(ready&&url?"a":"button");
- action.className="material-download-action";
+ action.className=rphPdf?"material-download-action material-download-action--rph-pdf":"material-download-action";
  action.textContent=ready?actionLabel:statusLabel;
  if(action.tagName==="BUTTON"){action.type="button";action.disabled=!ready;}
  if(ready&&url){
@@ -3632,8 +3633,8 @@ function populateKp2027MaterialList(){
  try{kp2027TeacherPayload();}
  catch(error){status.textContent=error.message;return;}
  list.append(
-  materialRow("RPH PDF",{ready:true,onDownload:()=>{void kp2027DownloadApproved("pdf");}}),
-  materialRow("RPH Word",{ready:true,onDownload:()=>{void kp2027DownloadApproved("word");}})
+  materialRow("RPH Word",{ready:true,onDownload:()=>{void kp2027DownloadApproved("word");}}),
+  materialRow("RPH PDF",{ready:true,rphPdf:true,onDownload:()=>{void kp2027DownloadApproved("pdf");}})
  );
  if(usesMathT4Bank()){
   const bbmUrl=mathT4Route+"/bbm/"+Number(lesson.value);
@@ -3642,14 +3643,14 @@ function populateKp2027MaterialList(){
  }
  if(kp2027FivePAllowed(subject.value,kp2027PilotGroup.value,Number(lesson.value))){
   list.append(
-   materialRow("RPH Ringkas 5P PDF",{ready:true,onDownload:()=>{void kp2027DownloadVariant("pdf","5p");}}),
-   materialRow("RPH Ringkas 5P Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","5p");}})
+   materialRow("RPH Ringkas 5P Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","5p");}}),
+   materialRow("RPH Ringkas 5P PDF",{ready:true,rphPdf:true,onDownload:()=>{void kp2027DownloadVariant("pdf","5p");}})
   );
  }
  if(subject.value==="ALAM_KP2027"&&kp2027PilotInventory?.fivePTemplates){
   if(kp2027PilotInventory.catalogMode==="rpt93")list.append(
-   materialRow("RPH Ringkas 5P PDF",{ready:true,onDownload:()=>{void kp2027DownloadVariant("pdf","5p");}}),
-   materialRow("RPH Ringkas 5P Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","5p");}})
+   materialRow("RPH Ringkas 5P Word",{ready:true,onDownload:()=>{void kp2027DownloadVariant("word","5p");}}),
+   materialRow("RPH Ringkas 5P PDF",{ready:true,rphPdf:true,onDownload:()=>{void kp2027DownloadVariant("pdf","5p");}})
   );else list.append(materialRow("RPH Ringkas 5P",{ready:true,url:"/kp2027/tahun-1/alam-dan-manusia/5p",actionLabel:"Pilih PdP"}));
  }
  status.textContent="Pilih format RPH untuk Download. Maklumat kelas, tarikh, masa dan murid yang diisi akan dicetak dalam fail.";
@@ -3797,16 +3798,16 @@ async function populateMaterialList(){
  if(sourceConfirmed){
   const rphReady=canGenerateRph()&&!!currentRphParams();
   const locked=!canGenerateRph();
-  if(verifiedRphFormats.includes("pdf")){
-   list.append(materialRow("RPH PDF",{
-    ready:rphReady,statusLabel:locked?"Akses diperlukan":"Lengkapkan maklumat RPH",
-    onDownload:()=>generateRphFile("pdf")}));
-   found++;
-  }
   if(verifiedRphFormats.includes("word")){
    list.append(materialRow("RPH Word",{
     ready:rphReady,statusLabel:locked?"Akses diperlukan":"Lengkapkan maklumat RPH",
     onDownload:()=>generateRphFile("word")}));
+   found++;
+  }
+  if(verifiedRphFormats.includes("pdf")){
+   list.append(materialRow("RPH PDF",{
+    ready:rphReady,rphPdf:true,statusLabel:locked?"Akses diperlukan":"Lengkapkan maklumat RPH",
+    onDownload:()=>generateRphFile("pdf")}));
    found++;
   }
  }
@@ -3819,9 +3820,9 @@ async function populateMaterialList(){
    const data=await resp.json().catch(()=>({}));
    if(!isCurrent())return;
    if(resp.ok&&data.available===true&&data.status==="INTERNAL-REVIEWED"&&Array.isArray(data.formats)){
-    for(const fmt of ["pdf","word"])if(data.formats.includes(fmt)){
+    for(const fmt of ["word","pdf"])if(data.formats.includes(fmt)){
      list.append(materialRow("RPH Ringkas 5P "+(fmt==="pdf"?"PDF":"Word"),{
-      ready:!!currentRphParams()&&canGenerateRph(),statusLabel:"Lengkapkan maklumat RPH",
+      rphPdf:fmt==="pdf",ready:!!currentRphParams()&&canGenerateRph(),statusLabel:"Lengkapkan maklumat RPH",
       onDownload:()=>{void downloadScience5pReviewed(fmt);}}));
      found++;
     }
@@ -3837,9 +3838,9 @@ async function populateMaterialList(){
    const data=await resp.json().catch(()=>({}));
    if(!isCurrent())return;
    if(resp.ok&&data.available===true&&data.status==="INTERNAL-REVIEWED"&&Array.isArray(data.formats)){
-    for(const fmt of ["pdf","word"])if(data.formats.includes(fmt)){
+    for(const fmt of ["word","pdf"])if(data.formats.includes(fmt)){
      list.append(materialRow("RPH Ringkas 5P "+(fmt==="pdf"?"PDF":"Word"),{
-      ready:!!currentRphParams()&&canGenerateRph(),statusLabel:"Lengkapkan maklumat RPH",
+      rphPdf:fmt==="pdf",ready:!!currentRphParams()&&canGenerateRph(),statusLabel:"Lengkapkan maklumat RPH",
       onDownload:()=>{void downloadMathSK5pReviewed(fmt);}}));
      found++;
     }
@@ -4534,7 +4535,7 @@ async function revealErphMenu(){
 
 </script>
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
-<script src="/assets/rph-today.js?v=erph-draf-20261205"></script>
+<script src="/assets/rph-today.js?v=rph-word-first-20261212"></script>
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=affiliate-senarai-20261207"></script>
