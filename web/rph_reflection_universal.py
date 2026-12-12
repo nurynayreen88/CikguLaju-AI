@@ -314,7 +314,8 @@ def personalize_verified_document(document,fmt,selection):
     # The verified KSSR Arabic Y2/Y3 renderer already writes its own Arabic
     # reflection (automatic or manual). Do not reopen that Word document
     # through the Malay/English reflection rewriter.
-    if (fmt == "word" and selection.get("source") == "telegram-provisional-subjects-2027-v1"
+    if (fmt == "word" and selection.get("source") == "telegram-provisional-subjects-2027"
+            and selection.get("status") == "READY"
             and subject == "ARAB" and selection.get("year") in (2, 3)):
         return document
     source=document.getvalue()
