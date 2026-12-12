@@ -21,8 +21,12 @@ class MoralDurationBrowserTests(unittest.TestCase):
     def test_moral_duration_in_actual_mobile_menu(self):
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True, executable_path=os.getenv("CHROMIUM_PATH") or None)
-            for available in (False, True):
+            for available in (False, True, "family"):
                 with self.subTest(available=available):
+                    live_inventory = INVENTORY
+                    if available=="family":
+                        extra = json.loads((ROOT / "web/ppki_pm_family_manifest.json").read_text())["items"]
+                        live_inventory = dict(INVENTORY,items=INVENTORY["items"]+extra)
                     page = browser.new_page(viewport={"width":390,"height":800},accept_downloads=True)
                     calls = []
                     def serve(route):
@@ -30,7 +34,7 @@ class MoralDurationBrowserTests(unittest.TestCase):
                         if path == "/api/auth/telegram/session":
                             route.fulfill(json={"rph_access_mode":"paid","display_name":"Guru Ujian"})
                         elif path == API + "/available":
-                            route.fulfill(status=200 if available else 404,json=INVENTORY if available else {})
+                            route.fulfill(status=200 if available else 404,json=live_inventory if available else {})
                         elif path == API + "/rph":
                             data = route.request.post_data_json
                             calls.append([data["lesson"],data["minutes"],data["school_type"],data["format"]])
@@ -54,12 +58,17 @@ class MoralDurationBrowserTests(unittest.TestCase):
                     page.select_option("#curriculum","ppki_kp2027")
                     with page.expect_response("**/rujukan/pendidikan-moral-sk-bertempoh/available"):
                         page.select_option("#year","1")
-                    expect(page.locator('#subject option[value="PM_PK_SK_SESI"]')).to_have_count(int(available))
+                    expect(page.locator('#subject option[value="PM_PK_SK_SESI"]')).to_have_count(int(bool(available)))
                     if available:
                         page.locator("#subject-input").fill("Pendidikan Moral SK")
                         page.get_by_role("option",name=INDEX["label"],exact=True).click()
                         expect(page.locator("#unit-label")).to_have_text("Pilih Minggu")
-                        expect(page.locator('#unit option[value="Minggu 26"]')).to_have_count(0)
+                        expect(page.locator('#unit option[value="Minggu 26"]')).to_have_count(int(available=="family"))
+                        if available=="family":
+                            page.select_option("#unit","Minggu 26")
+                            expect(page.locator('#lesson option[value="169"]')).to_contain_text("Sesi 1")
+                            expect(page.locator('#lesson option[value="171"]')).to_contain_text("Sesi 2")
+                            expect(page.locator('#lesson option[value="173"]')).to_contain_text("Sesi 3")
                         page.select_option("#unit","Minggu 05")
                         expect(page.locator("#pi-ref-school")).to_be_hidden()
                         expect(page.locator("#pi-ref-minutes")).to_be_visible()

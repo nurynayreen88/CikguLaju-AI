@@ -83,7 +83,8 @@ def _approved_pi_pdf(word):
 
 @lru_cache(maxsize=2)
 def archive_bytes(slug, which):
-    meta = all_catalogs()[slug]["archives"][which]
+    index = pm_duration.family_manifest() if slug==pm_duration.FAMILY_SLUG else all_catalogs()[slug]
+    meta = index["archives"][which]
     base, key = _server_settings(_config())
     size = meta["bytes"]
     if not 0 < size <= 21_000_000:
@@ -109,8 +110,9 @@ def member(slug, spec, fmt):
         if not path.endswith("." + fmt) or not 8000 <= entry.file_size <= 2_000_000:
             raise ValueError("Member verification failed")
         data = z.read(entry)
-    if slug == pm_duration.SLUG:
-        pin = pm_duration.manifest()["archives"][ix]["members"][path]
+    if slug in (pm_duration.SLUG,pm_duration.FAMILY_SLUG):
+        index = pm_duration.family_manifest() if slug==pm_duration.FAMILY_SLUG else pm_duration.manifest()
+        pin = index["archives"][ix]["members"][path]
         if len(data) != pin["bytes"] or sha256(data).hexdigest() != pin["sha256"]:
             raise ValueError("Wrong PM asset")
     if not data.startswith(b"%PDF-" if fmt == "pdf" else b"PK\x03\x04"):
@@ -243,14 +245,16 @@ def create_blueprint():
 
     @bp.get(API+"/<slug>/available")
     def available(slug):
-        _,account,denied=access(slug)
+        cfg,account,denied=access(slug)
         if denied is not None:return denied
         row=all_catalogs()[slug]
+        family=slug==pm_duration.SLUG and pm_duration.family_enabled(cfg,account,has_active_paid_access(account))
+        catalog_rows=row["items"]+pm_duration.family_manifest()["items"] if family else row["items"]
         extra={"duration_options":[30,60]} if slug in (pi_duration.SLUG,pm_duration.SLUG) else {}
         items=[OPTIONAL[slug].available_item(x) if slug in OPTIONAL else
-               {k:x[k] for k in ("id","field","title","sp")} for x in row["items"]]
+               {k:x[k] for k in ("id","field","title","sp")} for x in catalog_rows]
         return jsonify(curriculum="kp2027",stream="pendidikan-khas",year=1,subject=row["label"],
-            academic_status=pm_duration.NOTE if slug==pm_duration.SLUG else pm_release.NOTE if slug==pm_release.SLUG else NOTE,
+            academic_status=("Rujukan sementara. Minggu 26–29 mengikuti padanan slaid penataran." if family else pm_duration.NOTE) if slug==pm_duration.SLUG else pm_release.NOTE if slug==pm_release.SLUG else NOTE,
             items=items, rpt_pdf=True,rpt_word=has_active_paid_access(account),**extra)
 
     @bp.get(API+"/<slug>/rpt.<fmt>")
@@ -285,7 +289,9 @@ def create_blueprint():
         if not isinstance(val,dict) or set(val)-EXTRA_FIELDS!=options:
             return err("Pilihan tidak sah.",400)
         n,fmt=val["lesson"],val["format"]
-        if type(n) is not int or not 1<=n<=(len(all_catalogs()[slug]["items"]) if slug in OPTIONAL else COUNTS[slug]) or not isinstance(fmt,str) or fmt not in MIME:
+        family=moral_flex and type(n) is int and n>168 and pm_duration.family_enabled(cfg,account,has_active_paid_access(account))
+        count=(168+len(pm_duration.family_manifest()["items"])) if family else len(all_catalogs()[slug]["items"]) if slug in OPTIONAL else COUNTS[slug]
+        if type(n) is not int or not 1<=n<=count or not isinstance(fmt,str) or fmt not in MIME:
             return err("RPH tidak tersedia.",404)
         try:
             fields=validated_fields(val)
@@ -299,7 +305,7 @@ def create_blueprint():
             if pi:
                 data,name=pi_duration.render(member,optional_pi(),val,fields,needs_fields,_approved_pi_pdf)
             elif moral_flex:
-                data,name=pm_duration.render(member,val,fields,_approved_pi_pdf)
+                data,name=pm_duration.render(member,val,fields,_approved_pi_pdf,family=family)
             else:
                 item=all_catalogs()[slug]["items"][n-1]
                 data,name=member(slug,item[fmt],fmt)

@@ -15,6 +15,9 @@ CODE = "PM_PK_SK_SESI"
 LABEL = "Pendidikan Moral SK (Rujukan sementara)"
 WEEKS = (5, *range(7, 17), 18, *range(20, 26), *range(30, 39), 40)
 HELD_WEEKS = (26, 27, 28, 29)
+FAMILY_SLUG = "pm-sk-family-26-29-internal"
+FAMILY_INDEX = Path(__file__).with_name("ppki_pm_family_manifest.json")
+FAMILY_CONTROL = "kp27-pm-sk-sesi-v1/preview-family-26-29.json"
 INDEX = Path(__file__).with_name("ppki_pm_duration_manifest.json")
 CONTROL = "kp27-pm-sk-sesi-v1/preview-publication.json"
 NOTE = ("SK Pendidikan Khas: enam waktu seminggu, dengan pilihan 30 atau 60 minit. "
@@ -62,29 +65,64 @@ def publication(cfg):
     return read_private_publication(cfg, CONTROL, manifest_digest())
 
 
+@lru_cache(maxsize=1)
+def family_manifest():
+    obj = json.loads(FAMILY_INDEX.read_bytes())
+    rows = obj["items"]
+    if [(r["id"], r["week"], r["slot"], r["sp"], r["field"]) for r in rows] != [
+        (169+i, w, s, "2.2.1" if w<28 else "2.2.2", f"Minggu {w}")
+        for i,(w,s) in enumerate((w,s) for w in HELD_WEEKS for s in range(1,7))
+    ]:
+        raise ValueError("Wrong moral family catalog")
+    if len(obj["archives"]) != 4:
+        raise ValueError("Wrong moral family archives")
+    for w, a in zip(HELD_WEEKS,obj["archives"]):
+        names = {f"M{w}-W{s}" for s in range(1,7)} | {f"M{w}-W{s}W{s+1}" for s in range(1,6)}
+        if a["name"] != f"kp27-pm-sk-sesi-v1/PM-SK-PK-M{w}-30-60.zip" or not 0<a["bytes"]<1_100_000 or not re.fullmatch(r"[a-f0-9]{64}",a["sha256"]):
+            raise ValueError("Wrong moral family archive pin")
+        if set(a["members"]) != {f"{n}.{ext}" for n in names for ext in ("docx","pdf")}:
+            raise ValueError("Wrong moral family members")
+        if any(not 8000 <= m["bytes"] <= 2_000_000 or not re.fullmatch(r"[a-f0-9]{64}",m["sha256"]) for m in a["members"].values()):
+            raise ValueError("Wrong moral family member pin")
+    return obj
+
+
+def family_enabled(cfg, account, paid):
+    try:
+        family_manifest()
+        phase=read_private_publication(cfg, FAMILY_CONTROL, sha256(FAMILY_INDEX.read_bytes()).hexdigest())
+    except (ValueError, KeyError, TypeError, OSError):
+        return False
+    return bool(phase and (phase[0]=="live" or (phase[0]=="preview" and paid and phase[1]==account["telegram_user_id"])))
+
+
 def available_item(row):
     return {k: row[k] for k in ("id","field","title","sp","week","slot")}
 
 
-def render(read_member, payload, fields, make_pdf):
+def render(read_member, payload, fields, make_pdf, *, family=False):
     minutes = payload["minutes"]
     if type(minutes) is not int or minutes not in (30,60) or payload["school_type"] != "SK":
         raise InvalidSelection("Pilihan ini hanya untuk SK Pendidikan Khas: 30 atau 60 minit.")
     if payload.get("teacher_start") or payload.get("teacher_end"):
         if duration_from_schedule(payload.get("teacher_start"),payload.get("teacher_end")) != minutes:
             raise InvalidSelection("Masa guru tidak sepadan dengan tempoh PdP yang dipilih.")
-    r = manifest()["items"][payload["lesson"]-1]
+    row_id=payload["lesson"]
+    if row_id>168 and not family:
+        raise InvalidSelection("Minggu belum tersedia.")
+    r = family_manifest()["items"][row_id-169] if row_id>168 else manifest()["items"][row_id-1]
     w, s = r["week"], r["slot"]
     if minutes == 60 and s == 6:
         raise InvalidSelection("Pilih dua waktu berturutan dalam minggu yang sama.")
     name=f"M{w:02d}-W{s}"+(f"W{s+1}" if minutes==60 else "")
-    ar=WEEKS.index(w)
+    slug=FAMILY_SLUG if row_id>168 else SLUG
+    ar=(HELD_WEEKS if row_id>168 else WEEKS).index(w)
     fmt=payload["format"]
     if needs_fields(fields):
         # Existing normal template verifier expects a plain time placeholder.
         # The duration remains explicit in the title when filling that field.
         from docx import Document
-        src=read_member(SLUG,(ar,name+".docx"),"docx")[0]
+        src=read_member(slug,(ar,name+".docx"),"docx")[0]
         d=Document(BytesIO(src))
         box=d.tables[0].cell(0,1)
         p=box.paragraphs[4]
@@ -106,5 +144,5 @@ def render(read_member, payload, fields, make_pdf):
                 if any(" ".join(v.split()) not in rendered for v in expected if v.isascii()):
                     raise ValueError("Personalized PDF incomplete")
     else:
-        data=read_member(SLUG,(ar,name+"."+fmt),fmt)[0]
+        data=read_member(slug,(ar,name+"."+fmt),fmt)[0]
     return data,f"RPH-PM-PPKI-T1-{name}-{minutes}min.{fmt}"
