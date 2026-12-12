@@ -1091,6 +1091,17 @@ def create_blueprint():
         if subject in ("ARAB", "MUZIK"):
             if year not in range(2, 7) or component not in (None, ""):
                 return None, (jsonify({"error":"Subjek ini hanya tersedia untuk Tahun 2–6"}),400)
+            if subject == "ARAB" and year in (4, 5):
+                from web import kssr_arab_reviewed as arabic
+                from web.native_telegram_rph_client import NativeRPHUnavailable
+                if arabic.ready(year, account, paid):
+                    try:
+                        arabic.selection(year, unit, token)
+                    except NativeRPHUnavailable:
+                        return None, (jsonify({"error": "Pilihan Bahasa Arab tidak sah"}), 400)
+                    return {"source": arabic.SOURCE, "year": year, "subject": subject,
+                            "unit": unit, "lesson": token, "teacher": teacher, "status": "READY",
+                            "formats": ["word", "pdf"]}, None
             # Reviewed SK Music extends to Years 2–6; each year stays on legacy until its own approval.
             if subject == "MUZIK":
                 from web import kssr_muzik_reviewed as music
@@ -1218,6 +1229,7 @@ def create_blueprint():
                     else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
                     else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else science_y23.SOURCE if selected.get("source") == science_y23.SOURCE
+                    else "kssr-arab-sk-reviewed-word-master" if selected.get("source") == "kssr-arab-sk-reviewed-word-master"
                     else "telegram-native"),
                 "download_allowed": allowed, "access_status": access}
         # Preserve the existing JSON contract for English/BM/PI/other users.
@@ -1226,7 +1238,7 @@ def create_blueprint():
             result.update({"status":selected["status"],"formats":["word","pdf"]})
         if selected.get("source") == english_y5_web.SOURCE:
             result.update({"status": selected["status"], "formats": ["word", "pdf"]})
-        if selected.get("source") in ("telegram-provisional-subjects-2027", ppki.SOURCE, "kssr-muzik-t2-t3-reviewed-files"):
+        if selected.get("source") in ("telegram-provisional-subjects-2027", ppki.SOURCE, "kssr-muzik-t2-t3-reviewed-files", "kssr-arab-sk-reviewed-word-master"):
             result.update({"status": selected["status"],
                            "formats": selected["formats"]})
         if selected.get("source") == "telegram-integrated-english-2027":
@@ -1353,6 +1365,9 @@ def create_blueprint():
                         raise NativeRPHUnavailable("Reviewed PPKI document unavailable") from exc
                 else:
                     document = ppki.request_rph(selected, fmt)
+            elif selected.get("source") == "kssr-arab-sk-reviewed-word-master":
+                from web.kssr_arab_reviewed import document as arabic_document
+                document = arabic_document(selected, effective_fmt)
             elif selected.get("source") == "kssr-muzik-t2-t3-reviewed-files":
                 from web.kssr_muzik_reviewed import document as music_document
                 document = music_document(selected, effective_fmt)
@@ -1435,7 +1450,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files"}:
+        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1448,7 +1463,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files"}:
+        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
@@ -1514,6 +1529,7 @@ def create_blueprint():
                     else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
                     else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else science_y23.SOURCE if selected.get("source") == science_y23.SOURCE
+                    else "kssr-arab-sk-reviewed-word-master" if selected.get("source") == "kssr-arab-sk-reviewed-word-master"
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1660,6 +1676,7 @@ def create_blueprint():
                     else psv_reviewed.SOURCE if selected.get("source") == psv_reviewed.SOURCE
                     else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else science_y23.SOURCE if selected.get("source") == science_y23.SOURCE
+                    else "kssr-arab-sk-reviewed-word-master" if selected.get("source") == "kssr-arab-sk-reviewed-word-master"
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")

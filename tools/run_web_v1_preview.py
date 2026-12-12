@@ -386,6 +386,12 @@ def options():
                             if music.ready(year):
                                 items = [row for row in items if row.get("value") != "MUZIK"]
                                 items.append({"value": "MUZIK", "label": "Pendidikan Muzik"})
+                            if year in (4, 5):
+                                from web import kssr_arab_reviewed as arabic
+                                from web.english_rpt_2027_http import _has_paid_access
+                                if arabic.ready(year, account, _has_paid_access(account), config):
+                                    items = [row for row in items if row.get("value") != "ARAB"]
+                                    items.append({"value": "ARAB", "label": "Bahasa Arab"})
                             for draft_code, draft_label in (
                                 ("ARAB", "Bahasa Arab (DRAF)"),
                                 ("MUZIK", "Pendidikan Muzik (DRAF)"),
@@ -489,6 +495,12 @@ def options():
                                 if music.ready(year):
                                     return jsonify(music.choices(
                                         None if kind=="units" else str(request.args.get("unit") or ""), year))
+                            if subject == "ARAB" and year in (4, 5):
+                                from web import kssr_arab_reviewed as arabic
+                                from web.english_rpt_2027_http import _has_paid_access
+                                if arabic.ready(year, account, _has_paid_access(account), config):
+                                    return jsonify(arabic.choices(
+                                        year, None if kind=="units" else str(request.args.get("unit") or "")))
                             choices=(list_draft_units(year,subject) if kind=="units"
                                      else list_draft_lessons(
                                          year,subject,request.args.get("unit","")))
