@@ -37,7 +37,8 @@ class Flow(unittest.TestCase):
             found=[r for r in self.rows if all(str(r[k])==str(w)[3:]
                      for k,w in where.items() if k in keys)]
             if method=='GET':
-                return list(reversed(found))[:int(where.get('limit',50))]
+                offset=int(where.get('offset',0))
+                return list(reversed(found))[offset:offset+int(where.get('limit',50))]
             if method=='POST':
                 if any(x['receipt_sha']==data['receipt_sha'] or (
                     x['buyer_id']==data['buyer_id'] and x['status'] in ('approved','pending')) for x in self.rows):
@@ -127,6 +128,39 @@ class Flow(unittest.TestCase):
         with patch.dict(os.environ,{sale.READY_ENV:'0'}):
             self.assertIn(b'Jualan ZIP Transisi belum dibuka',self.client.get(BASE).data)
             self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,404)
+    def test_admin_status_filters_and_read_only_history(self):
+        from uuid import uuid4
+        states=('pending','approved','rejected')
+        seeded={}
+        for state,uid in zip(states,(16,17,18)):
+            r={'id':str(uuid4()),'buyer_id':uid,'sku':sale.SKU,'status':state,'receipt_sha':'a'*64}
+            self.rows.append(r);seeded[state]=r['id'].encode()
+        self.actor=16
+        self.assertEqual(self.client.get(BASE+'/admin?status=approved').status_code,403)
+        self.actor=99
+        for state in states:
+            res=self.client.get(BASE+'/admin',query_string={'status':state})
+            self.assertEqual(res.status_code,200)
+            self.assertIn(seeded[state],res.data)
+            for other in set(states)-{state}:self.assertNotIn(seeded[other],res.data)
+            self.assertEqual(b'Luluskan ZIP' in res.data,state=='pending')
+            self.assertEqual(b'Tolak resit' in res.data,state=='pending')
+        self.assertEqual(self.client.get(BASE+'/admin/pending-count').json['pending'],1)
+        for q in ('status=unknown','status=pending&status=approved','page=-1','page=1000'):
+            self.assertEqual(self.client.get(BASE+'/admin?'+q).status_code,400)
+        self.assertEqual([x['status'] for x in self.rows],list(states))
+
+    def test_admin_history_pagination(self):
+        from uuid import uuid4
+        self.actor=99
+        self.rows.extend([{'id':str(uuid4()),'buyer_id':25,'sku':sale.SKU,'status':'approved','receipt_sha':'a'*64} for _ in range(31)])
+        first=self.client.get(BASE+'/admin?status=approved')
+        second=self.client.get(BASE+'/admin?status=approved&page=1')
+        self.assertIn(b'Halaman Seterusnya',first.data)
+        self.assertNotIn(self.rows[0]['id'].encode(),first.data)
+        self.assertIn(self.rows[0]['id'].encode(),second.data)
+        self.assertIn(b'Halaman Sebelum',second.data)
+
     def test_transisi_notification_count_is_private(self):
         self.assertEqual(self.client.get(BASE+'/admin/pending-count').status_code,401)
         self.actor=16

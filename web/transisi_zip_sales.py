@@ -27,6 +27,8 @@ HOME='/transisi-tahun-1/zip'
 BASE='https://cikgulaju-web.onrender.com'
 SKU='transisi-zip-sk-2027'
 AMOUNT=1000
+ZIP_STATUS={"pending":"Menunggu","approved":"Disahkan","rejected":"Ditolak"}
+ZIP_PAGE_SIZE=30
 TABLE='transisi_zip_orders'
 FIELDS=('id,buyer_id,sku,amount_sen,status,created_at,reviewed_at,receipt_path,receipt_sha,receipt_mime')
 PIN=Path(__file__).resolve().parents[1]/'config'/'transisi_zip_product.json'
@@ -242,20 +244,30 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 {% if admin %}
 <p>Semakan ZIP Transisi sahaja. Kelulusan tidak mengaktifkan Rakan Pembangun. Padankan transaksi dengan amaun RM10.</p>
 <p><a href="{{url_for('transisi_zip_sales.qr_preview')}}">Semak QR bersama (pratonton admin)</a></p>
-<section id="transisi-zip-review-list">
+<form method="get" action="{{url_for('transisi_zip_sales.admin_home')}}">
+<label>Status bayaran ZIP Transisi
+<select name="status">{% for key,label in zip_status_labels.items() %}<option value="{{key}}"{% if key==zip_status %} selected{% endif %}>{{label}}</option>{% endfor %}</select>
+</label>
+<button type="submit">Paparkan</button>
+</form>
+<section id="transisi-zip-review-list" aria-label="Resit ZIP Transisi {{zip_status_labels[zip_status]}}">
 {% if not ready %}<p class="notice">Senarai semakan belum dibuka.</p>{% endif %}
 {% for order in orders %}
-<article><h2>Resit menunggu semakan</h2><p>Pesanan {{order.id}} · akaun {{order.buyer_id}} · RM10.00</p>
+<article><h2>Resit {{zip_status_labels[zip_status]}}</h2><p>Pesanan {{order.id}} · akaun {{order.buyer_id}} · RM10.00</p>
 <p><a href="{{url_for('transisi_zip_sales.proof',order_id=order.id)}}">Buka resit Transisi</a></p>
-<form method="post" action="{{url_for('transisi_zip_sales.review',order_id=order.id)}}">
+{% if zip_status=="pending" %}<form method="post" action="{{url_for('transisi_zip_sales.review',order_id=order.id)}}">
 <input type="hidden" name="proof" value="{{order.receipt_sha}}">
 <label>Nombor rujukan transaksi disahkan
   <input name="bank_ref" maxlength="80" autocomplete="off"></label>
 <label><input type="checkbox" name="confirm" value="1"> Saya sudah semak wang diterima, amaun RM10 dan transaksi ini belum digunakan untuk pembelian lain.</label>
 <button name="decision" value="approved">Luluskan ZIP</button>
 <button name="decision" value="rejected" type="submit">Tolak resit</button>
-</form></article>
-{% else %}{% if ready %}<p>Tiada resit ZIP Transisi menunggu semakan.</p>{% endif %}{% endfor %}
+</form>{% endif %}</article>
+{% else %}{% if ready %}<p>{% if zip_status=="pending" %}Tiada resit ZIP Transisi menunggu semakan.{% elif zip_status=="approved" %}Tiada resit ZIP Transisi yang disahkan.{% else %}Tiada resit ZIP Transisi yang ditolak.{% endif %}</p>{% endif %}{% endfor %}
+{% if zip_page>0 or zip_more %}<nav aria-label="Halaman resit ZIP Transisi">
+{% if zip_page>0 %}<a data-zip-page="{{zip_page-1}}" href="{{url_for('transisi_zip_sales.admin_home',status=zip_status,page=zip_page-1)}}">Halaman Sebelum</a>{% endif %}
+{% if zip_more %}<a data-zip-page="{{zip_page+1}}" href="{{url_for('transisi_zip_sales.admin_home',status=zip_status,page=zip_page+1)}}">Halaman Seterusnya</a>{% endif %}
+</nav>{% endif %}
 </section>
 {% else %}
 <section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
@@ -280,10 +292,11 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 {% if can_review %}<p><a href="{{url_for('transisi_zip_sales.admin_home')}}">Semak resit ZIP Transisi (admin)</a></p>{% endif %}
 {% endif %}</main></html>'''
 
-def view(title,*,order=None,partner=False,can_review=False,admin=False,orders=(),message='',code=200):
+def view(title,*,order=None,partner=False,can_review=False,admin=False,orders=(),message='',code=200,zip_status='pending',zip_page=0,zip_more=False):
     nonce=token_urlsafe(24)
     html=render_template_string(BASE_PAGE,title=title,nonce=nonce,order=order,
-      partner=partner,can_review=can_review,admin=admin,orders=orders,message=message,selling=open_sales(),ready=ready())
+      partner=partner,can_review=can_review,admin=admin,orders=orders,message=message,selling=open_sales(),ready=ready(),zip_status=zip_status,
+      zip_status_labels=ZIP_STATUS,zip_page=zip_page,zip_more=zip_more)
     ans=Response(html,code,mimetype='text/html')
     ans.headers['Content-Security-Policy']=f"default-src 'none'; style-src 'nonce-{nonce}'; img-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
     return ans
@@ -399,12 +412,25 @@ def admin_pending_count():
 @bp.get(HOME+'/admin')
 def admin_home():
     conf,_=gate(admin=True)
-    if not ready():return view('Semakan Bayaran ZIP Transisi',admin=True)
+    if set(request.args)-{'status','page'} or any(
+        len(request.args.getlist(k))!=1 for k in request.args
+    ):
+        abort(400)
+    status=request.args.get('status','pending')
+    page=request.args.get('page','0')
+    if status not in ZIP_STATUS or not re.fullmatch(r'(0|[1-9][0-9]{0,2})',page):
+        abort(400)
+    page=int(page)
+    view_args={'admin':True,'zip_status':status,'zip_page':page}
+    if not ready():return view('Semakan Bayaran ZIP Transisi',**view_args)
     try:
-        rows=_rest(conf,'GET',{'select':FIELDS,'sku':'eq.'+SKU,'status':'eq.pending','order':'created_at.asc','limit':'50'})
+        rows=_rest(conf,'GET',{'select':FIELDS,'sku':'eq.'+SKU,'status':'eq.'+status,
+            'order':'created_at.asc,id.asc' if status=='pending' else 'reviewed_at.desc,id.asc',
+            'offset':str(page*ZIP_PAGE_SIZE),'limit':str(ZIP_PAGE_SIZE+1)})
     except ProfileUnavailable:
-        return view('Semakan Bayaran ZIP Transisi',admin=True,message='Senarai resit belum dapat dibaca.',code=503)
-    return view('Semakan Bayaran ZIP Transisi',admin=True,orders=rows)
+        return view('Semakan Bayaran ZIP Transisi',message='Senarai resit belum dapat dibaca.',code=503,**view_args)
+    return view('Semakan Bayaran ZIP Transisi',orders=rows[:ZIP_PAGE_SIZE],
+                zip_more=len(rows)>ZIP_PAGE_SIZE,**view_args)
 
 @bp.get(HOME+'/admin/<uuid:order_id>/resit')
 def proof(order_id):

@@ -296,7 +296,8 @@
   });
   previous.addEventListener("click", () => { if (page > 0) page--; void load(); });
   next.addEventListener("click", () => { page++; void load(); });
-  let zipRevision=0;
+  let zipRevision=0,zipPage=0;
+  const zipFilter=get("admin-transisi-status");
   const zipStatus=get("admin-transisi-review-status"),zipContent=get("admin-transisi-review-content");
   const zipURL="/transisi-tahun-1/zip/admin";
   async function loadZip(){
@@ -304,7 +305,8 @@
     const ticket=++zipRevision;
     zipStatus.textContent="Memuatkan resit ZIP Transisi…";
     try{
-      const res=await fetch(zipURL,options);
+      const query=new URLSearchParams({status:zipFilter?.value||"pending",page:zipPage});
+      const res=await fetch(zipURL+"?"+query,options);
       if(!res.ok)throw Error("Senarai resit ZIP Transisi belum tersedia.");
       const doc=new DOMParser().parseFromString(await res.text(),"text/html");
       const entries=doc.getElementById("transisi-zip-review-list");
@@ -312,6 +314,12 @@
       if(ticket!==zipRevision)return;
       zipContent.replaceChildren(document.importNode(entries,true));
       zipStatus.textContent="";
+      for(const link of zipContent.querySelectorAll("[data-zip-page]")){
+        link.addEventListener("click",event=>{
+          if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+          event.preventDefault();zipPage=Number(link.dataset.zipPage);void loadZip();
+        });
+      }
       for(const form of zipContent.querySelectorAll("form")){
         form.addEventListener("submit",async event=>{
           event.preventDefault();
@@ -338,7 +346,8 @@
       }
     }catch(err){if(ticket===zipRevision)zipStatus.textContent=err.message;}
   }
-  window.cikgulajuPaymentsAdminLoad = () => { page = 0; return Promise.allSettled([load(),loadZip()]); };
+  zipFilter?.addEventListener("change",()=>{zipPage=0;void loadZip();});
+  window.cikgulajuPaymentsAdminLoad = () => { page = zipPage = 0; return Promise.allSettled([load(),loadZip()]); };
   window.cikgulajuOpenPaymentsAdmin = async () => {
     await window.cikgulajuAdminInit?.();
     if (!tab.hidden) {
@@ -765,6 +774,7 @@
         return window.cikgulajuOpenAdminChat(String(id));
       destination=get("web-chat-admin-heading");
     }else if(kind==="transisi"){
+      const ZIP=get("admin-transisi-status");if(ZIP)ZIP.value="pending";
       await window.cikgulajuPaymentsAdminLoad?.();
       destination=get("admin-transisi-orders");
     }else if(kind==="payment"){
