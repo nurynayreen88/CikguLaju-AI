@@ -39,8 +39,8 @@ _Y2_STEP_PILOT = {
         "Guru menunjukkan lakaran timun dan lobak pada BT ms 8–9 serta tiga cara menyusun garisan selari.",
         "Murid memilih satu media dan mencuba susunan garisan pada cebisan kertas untuk melihat perbezaannya.",
         "Murid membuat dua lakaran timun dan lobak, kemudian menguji jenis garisan selari sebelum memilih media.",
-        "Murid menyusun sayur pada ruang hadapan dan belakang dalam setiap lakaran supaya kedudukannya mudah dibezakan.",
-        "Guru menyemak dua lakaran, percubaan dua media dan kedudukan sayur pada kedua-dua ruang.",
+        "Murid menyusun sayur pada ruang hadapan dan belakang; labelkan kedudukan dan media yang dipilih pada lakaran.",
+        "Guru menyemak label pada lakaran, dua percubaan media dan kedudukan sayur pada kedua-dua ruang.",
         "Murid menunjuk pilihan media dan menerangkan satu sebab susunan hadapan-belakang itu jelas.",
     ),
     3: (
@@ -48,7 +48,7 @@ _Y2_STEP_PILOT = {
         "Murid berlatih satu garisan di ruang kecil dan menentukan sayur yang akan dilukis di hadapan dan belakang.",
         "Murid melukis rupa timun, lobak dan labu air dengan kedudukan hadapan-belakang yang jelas.",
         "Murid mengisi tiga rupa sayur dengan tiga jenis garisan selari, kemudian menyemak imbangan susunan.",
-        "Guru menyemak tiga rupa sayur, tiga jenis garisan dan imbangan pada karya.",
+        "Guru menyemak rupa sayur, garisan selari dan imbangan pada karya serta memerhati murid menggunakan dan menyimpan alatan dengan selamat.",
         "Murid menunjukkan lokasi tiga jenis garisan dan membaiki satu bahagian yang belum jelas.",
     ),
     4: (
@@ -57,7 +57,7 @@ _Y2_STEP_PILOT = {
         "Murid mengemas garisan dan membingkai karya Garis di Sana, Garis di Sini.",
         "Murid menunjuk rupa organik dan menerangkan bagaimana imbangan atau ruang hadapan-belakang membantu susunan karya.",
         "Guru menyemak kekemasan dan mendengar ulasan murid tentang dua unsur seni yang ditunjukkan.",
-        "Murid menunjukkan satu bahagian yang telah dibaiki dan menerangkan kesan pembaikan pada karya.",
+        "Murid menunjukkan satu bahagian yang telah dikemas, kemudian mencadangkan satu penambahbaikan dan menerangkan kesannya.",
     ),
     5: (
         "Guru menunjukkan pada BT ms 14–15 bagaimana dua dan tiga kali lipatan menghasilkan rupa berulang.",
@@ -65,14 +65,14 @@ _Y2_STEP_PILOT = {
         "Murid mencuba dua susunan lipatan dan menggunting motif dengan gunting tumpul di bawah pemantauan.",
         "Murid membuka hasil guntingan dan membandingkan corak sebelum memilih hiasan untuk Bekas Air Comel.",
         "Guru menyemak kedua-dua percubaan lipatan, rupa terhasil dan penggunaan gunting yang selamat.",
-        "Murid menunjukkan corak pilihannya dan menjelaskan satu beza dengan percubaan yang lain.",
+        "Murid menunjukkan dua sampel lipatan dan memberi satu sebab memilih warna untuk corak pilihannya.",
     ),
     6: (
         "Guru menunjukkan urutan lipat, gunting dan tampal corak di sekeliling bekas air, berpandukan BT ms 16–17.",
         "Murid memeriksa ruang pada contoh bekas dan menanda lebar jalur yang akan diuji.",
         "Murid melakar dua susunan corak dan mencuba setiap susunan pada jalur kertas warna.",
-        "Murid memilih ukuran yang sesuai dan membanding padanan warna sebelum menampal corak pada bekas.",
-        "Guru menyemak dua susunan, padanan warna dan saiz corak pada jalur percubaan.",
+        "Murid menggunting satu motif dengan selamat, menguji saiznya pada jalur dan memilih susunan yang sesuai bagi bekas.",
+        "Guru menyemak dua lakaran, satu motif potongan dan pilihan susunan pada jalur percubaan.",
         "Murid menunjukkan susunan pilihan dan menerangkan satu warna yang membantu menghasilkan harmoni.",
     ),
 }
