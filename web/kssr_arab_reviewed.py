@@ -213,7 +213,13 @@ def document(selected, fmt):
         if fmt == "word":
             return BytesIO(docx)
         from web.rpt_word_master_remote import convert
-        return BytesIO(convert(docx, 1, timeout=16))
+        try:
+            return BytesIO(convert(docx, 1, timeout=22 if year in (2, 3) else 16))
+        except Exception as exc:
+            if year in (2, 3):
+                from logging import getLogger
+                getLogger(__name__).warning("ARAB_SK_CUSTOM_PDF year=%s failure=%s", year, type(exc).__name__)
+            raise
     except Exception as exc:
         raise NativeRPHUnavailable("Arabic Word master unavailable") from exc
 
