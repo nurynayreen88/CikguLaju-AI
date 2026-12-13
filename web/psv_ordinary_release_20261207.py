@@ -123,6 +123,54 @@ _Y2_STEP_PILOT = {
         "Guru menyemak kestabilan dan kemasan, kemudian mendengar dua istilah seni yang digunakan oleh murid.",
         "Murid menunjukkan satu pembaikan pada karya dan menerangkan kesannya pada kestabilan atau kemasan.",
     ),
+    13: (
+        "Guru merujuk BT ms 30–31 dan menunjukkan perbezaan bentuk gasing leper dengan gasing jantung.",
+        "Murid menanda paksi tengah pada kedua-dua contoh dan membandingkan bahagian kiri dan kanan untuk mengenal simetri.",
+        "Murid melakar dua bentuk gasing dan menandakan paksi tengah pada setiap lakaran.",
+        "Murid menyusun contoh lilitan tali tebal pada kad bulat dan menyentuh kesannya untuk mengenal jalinan.",
+        "Guru menyemak dua lakaran, kedudukan paksi dan contoh jalinan tali.",
+        "Murid menunjukkan paksi pada lakaran dan menggunakan istilah imbangan simetri ketika menerangkan bentuknya.",
+    ),
+    14: (
+        "Guru menunjukkan kad bulat, paksi kertas tumpul prasiap dan contoh lilitan tali berdasarkan BT ms 32–33.",
+        "Murid menanda pusat paksi pada lakaran sebelum mencuba kad yang telah disediakan oleh guru.",
+        "Murid menguji dua kedudukan paksi prasiap, satu di tengah dan satu di luar tengah, dengan putaran terkawal di meja rata.",
+        "Murid memilih kedudukan yang lebih seimbang dan menyusun lilitan tali tebal di sekeliling titik tersebut.",
+        "Guru menyemak lakaran pusat paksi, hasil dua ujian dan penggunaan alat yang selamat.",
+        "Murid menunjukkan kedudukan pilihannya dan memberi satu sebab berpandukan perbezaan imbangan.",
+    ),
+    15: (
+        "Guru menunjukkan urutan BT ms 32–33 serta cara memasang paksi kertas tumpul pada kad berlubang prasiap.",
+        "Murid menunjukkan titik pusat dan arah lilitan sebelum mengambil gam dan tali daripada guru.",
+        "Murid mencantum paksi prasiap pada pusat kad bulat, kemudian melilit serta melekat tali tebal dengan kemas.",
+        "Murid menguji putaran gasing di atas meja rata secara bergilir dan membetulkan lilitan yang longgar.",
+        "Guru menyemak kedudukan paksi pusat, kemasan lilitan dan kestabilan semasa putaran.",
+        "Murid menunjukkan satu kesan imbangan simetri pada gasingnya dan mencuba semula selepas pembetulan jika diperlukan.",
+    ),
+    16: (
+        "Guru merujuk BT ms 33 dan menunjukkan cara membanding dua putaran pada permukaan meja yang sama.",
+        "Murid memeriksa pusat paksi dan lilitan sendiri, lalu mengenal pasti satu bahagian yang perlu dibaiki.",
+        "Murid mengemaskan kedudukan paksi prasiap atau merapatkan lilitan tali yang longgar.",
+        "Murid membuat dua ujian putaran terkawal dan menyatakan putaran yang bertahan lebih lama.",
+        "Guru memerhati kestabilan gasing dan menyemak satu pembaikan yang dilakukan oleh murid.",
+        "Murid menerangkan pembaikan dengan menggunakan dua istilah, imbangan dan jalinan, sambil merujuk gasingnya.",
+    ),
+    17: (
+        "Guru merujuk BT ms 38–39 dan menunjukkan rupa serta garisan pada peralatan sukan.",
+        "Murid menyentuh dua permukaan berjalinan dan melihat contoh pemindahan jalinan melalui gosokan.",
+        "Murid menggunakan pensel warna dan krayon tidak toksik untuk menghasilkan dua sampel jalinan.",
+        "Murid mengenal garisan titik-titik dan putus-putus, mencatat satu beza antara sampel, dan melakar susunan buah untuk sesi berikut.",
+        "Guru menyemak kad bahasa seni, dua sampel dan catatan perbezaan teknik.",
+        "Murid menunjuk jalinan yang terhasil dan menamakan dua istilah berdasarkan sampelnya.",
+    ),
+    18: (
+        "Guru merujuk BT ms 40–41 dan menunjukkan cara menahan kertas pada permukaan berjalinan semasa membuat gosokan.",
+        "Murid menguji tekanan krayon pada cebisan kertas dan memilih dua kesan jalinan yang mudah dibezakan.",
+        "Murid melakar pisang, epal dan satu buah pilihan dalam susunan seimbang.",
+        "Murid mengisi rupa buah dengan gosokan daripada dua permukaan dan memastikan kertas serta alat digunakan dengan selamat.",
+        "Guru menyemak rupa buah dan sekurang-kurangnya dua kesan gosokan, seperti jejak jalinan jelas dan warna dalam rupa.",
+        "Murid menunjukkan dua ciri teknik pada karya; guru memerhati cara murid menggunakan dan menyimpan peralatan.",
+    ),
 }
 
 def _rpt(year):
@@ -303,6 +351,8 @@ def _plan(year,n,root):
                 lines = _Y2_STEP_PILOT[n]
                 for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
                     candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+                if n == 17:
+                    candidate["materials"] += ", krayon tidak toksik"
         # Editorial print adaptation of the verified Senja Nan Indah source:
         # same artwork, medium, technique, printed pages, SK and SP.
         if (year,n) == (4,3):
