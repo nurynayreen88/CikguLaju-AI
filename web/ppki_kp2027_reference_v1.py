@@ -20,6 +20,7 @@ from web.ppki_kp2027_teacher_fields import (
 from web import ppki_pi_duration_release as pi_duration
 from web import ppki_pm_release as pm_release
 from web import ppki_pm_duration_release as pm_duration
+from web import ppki_pm_house as pm_house
 from web.rph_delivery_quota import authorize_rendered_document, has_active_paid_access
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 from web_v1_sessions import verify_session_ticket
@@ -81,9 +82,17 @@ def _approved_pi_pdf(word):
     return pdf
 
 
+def _archive_index(slug):
+    if slug in pm_house.SLUGS:
+        return pm_house.index(slug)
+    if slug == pm_duration.FAMILY_SLUG:
+        return pm_duration.family_manifest()
+    return all_catalogs()[slug]
+
+
 @lru_cache(maxsize=2)
 def archive_bytes(slug, which):
-    index = pm_duration.family_manifest() if slug==pm_duration.FAMILY_SLUG else all_catalogs()[slug]
+    index = _archive_index(slug)
     meta = index["archives"][which]
     base, key = _server_settings(_config())
     size = meta["bytes"]
@@ -110,8 +119,8 @@ def member(slug, spec, fmt):
         if not path.endswith("." + fmt) or not 8000 <= entry.file_size <= 2_000_000:
             raise ValueError("Member verification failed")
         data = z.read(entry)
-    if slug in (pm_duration.SLUG,pm_duration.FAMILY_SLUG):
-        index = pm_duration.family_manifest() if slug==pm_duration.FAMILY_SLUG else pm_duration.manifest()
+    if slug in (pm_duration.SLUG, pm_duration.FAMILY_SLUG, *pm_house.SLUGS):
+        index = _archive_index(slug)
         pin = index["archives"][ix]["members"][path]
         if len(data) != pin["bytes"] or sha256(data).hexdigest() != pin["sha256"]:
             raise ValueError("Wrong PM asset")
@@ -305,7 +314,8 @@ def create_blueprint():
             if pi:
                 data,name=pi_duration.render(member,optional_pi(),val,fields,needs_fields,_approved_pi_pdf)
             elif moral_flex:
-                data,name=pm_duration.render(member,val,fields,_approved_pi_pdf,family=family)
+                data,name=pm_duration.render(member,val,fields,_approved_pi_pdf,family=family,
+                    house=pm_house.enabled(cfg,account,paid))
             else:
                 item=all_catalogs()[slug]["items"][n-1]
                 data,name=member(slug,item[fmt],fmt)
