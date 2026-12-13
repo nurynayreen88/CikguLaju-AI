@@ -9,7 +9,7 @@ from pathlib import Path
 from time import monotonic
 from zipfile import ZipFile
 
-from flask import abort, request, send_file
+from flask import abort, jsonify, request, send_file
 
 from tools.import_materials_universal import BUCKET
 
@@ -141,12 +141,38 @@ def register(bp,paid,admin):
     def deliver(data,name,mime):
         return send_file(BytesIO(data),mimetype=mime,download_name=name,as_attachment=True,conditional=False)
 
-    @bp.get(PREFIX+"/pdp/<key>/<fmt>")
+    @bp.route(PREFIX+"/pdp/<key>/<fmt>", methods=["GET", "POST"])
     def sk133_pdp(key,fmt):
         gate()
         row = next((r for r in manifest()["rows"] if r["id"] == key), None)
         if fmt not in ("word", "pdf", "lembaran", "panduan") or row is None:
             abort(404)
+        if request.method == "POST":
+            if fmt not in ("word", "pdf"):
+                abort(405)
+            if request.headers.get("Origin") != "https://" + request.host:
+                abort(403)
+            if not request.is_json or request.content_length is None or not 0 < request.content_length <= 2048:
+                abort(400)
+            if request.args and request.args.to_dict(flat=False) != {"edisi": ["semakan"]}:
+                abort(400)
+            from web import transisi_teacher_fields as personal
+            try:
+                fields = personal.validate(request.get_json(silent=True))
+            except ValueError as exc:
+                return jsonify(error=str(exc)), 400
+            if any(fields.values()):
+                try:
+                    raw = _read_member(key + ".docx", 1_000_000)
+                    customized = personal.word(raw, fields)
+                    if fmt == "pdf":
+                        customized = personal.pdf(customized, fields)
+                except Exception:
+                    return jsonify(error="RPH dengan Maklumat Kelas belum dapat disediakan. Cuba Word atau cuba semula sebentar lagi."), 503
+                extension, mime = ("docx", WORD) if fmt == "word" else ("pdf", PDF)
+                resp = deliver(customized, f"RPH-Transisi-SK-{key}.{extension}", mime)
+                resp.headers.update({"Cache-Control": "private, no-store", "Vary": "Cookie"})
+                return resp
         if fmt == "panduan":
             try:
                 guide = _read_member("panduan/"+key+".pdf", 200_000, _support_pack())
