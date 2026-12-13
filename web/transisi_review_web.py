@@ -265,7 +265,7 @@ def install(app, check_admin=None, check_paid=None):
             theme=theme, items=items, selected=selected, live=live(),
             parts=_parts(selected) if selected else [],
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
-            full_ready=(root is not None and ready(root,FULL)),bank_ready=ready(root,BANK))
+            full_ready=(root is not None and ready(root,FULL)),bank_ready=(root is not None and ready(root,BANK)))
         ans=Response(body,mimetype="text/html")
         rendered = perf_counter()
         ans.headers["Server-Timing"] = (
@@ -322,6 +322,8 @@ def install(app, check_admin=None, check_paid=None):
     @bp.get(BASE+"/bank-templat")
     def bank():
         root, _ = context()
+        if root is None:
+            abort(404)
         return serve(root,BANK,mime="application/pdf")
     @bp.get(BASE+"/status")
     def release_status():
@@ -377,7 +379,7 @@ def install(app, check_admin=None, check_paid=None):
                     "phases": PHASES, "menu": PANEL_PATH,
                     "download": url_for("transisi_review.single"),
                     "full": None,
-                    "bank": url_for("transisi_review.bank") if BANK in assets else None,
+                    "bank": None,
                     "rows": [{**{key: x[key] for key in (
                         "file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no")},
                         "parts": _parts(x)} for x in rows.values()],
@@ -387,7 +389,7 @@ def install(app, check_admin=None, check_paid=None):
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-panel.js?v=sk133-lembaran-20261213" defer></script>'
+                    + '</script><script src="/assets/transisi-panel.js?v=sk133-pdp-pack-20261213" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)
@@ -400,5 +402,6 @@ def install(app, check_admin=None, check_paid=None):
             original.headers["Cache-Control"]="private, no-store"
         return original
     app.view_functions["preview"] = preview_with_menu
+
 
 

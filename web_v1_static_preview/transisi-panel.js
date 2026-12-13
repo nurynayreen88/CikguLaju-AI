@@ -18,6 +18,10 @@
     const suffix=data.preview ? "?edisi=semakan" : "";
     const part=(label,href)=>{const a=document.createElement("a");a.textContent=label;a.href=href;return a;};
     packageList.classList.add("transisi-panel-actions--stack");
+    const common=packageList.closest(".transisi-panel-card");
+    const commonTitle=common?.querySelector("h3"),commonText=common?.querySelector("p");
+    if(commonTitle)commonTitle.textContent="Kertas Kerja";
+    if(commonText)commonText.textContent="Dokumen umum program. RPH, lembaran, panduan dan BBM tersedia pada PdP masing-masing.";
     for(const [label,href] of data.resources){
       if(typeof href==="string"&&href.startsWith(base+"/bahan/"))packageList.append(part(label,href));
     }
@@ -42,12 +46,13 @@
         const actions=document.createElement("div");actions.className="transisi-panel-actions transisi-panel-actions--stack";
         const url=base+"/pdp/"+encodeURIComponent(row.id);
         actions.append(part("Muat turun RPH Word",url+"/word"+suffix),part("Muat turun RPH PDF",url+"/pdf"+suffix),part("Lembaran murid PDF",url+"/lembaran"+suffix));
-        results.append(msg,actions);
-        if (["M1-BI-02","M1-MT-04","M2-AM-02"].includes(row.id)) {
-          const note=document.createElement("p");
-          note.textContent="Kad atau bahan aktiviti tambahan ada dalam BBM cetak.";
-          results.append(note);
+        const support=document.createElement("div");support.className="transisi-panel-actions transisi-panel-actions--stack";
+        support.append(part("Panduan guru PDF",url+"/panduan"+suffix));
+        for(const [key,label] of (row.bbm||[])){
+          support.append(part(label,url+"/bbm/"+encodeURIComponent(key)+suffix));
         }
+        const label=document.createElement("h4");label.textContent="Bahan guru untuk PdP ini";
+        results.append(msg,actions,label,support);
       }else{
         const msg=document.createElement("p");msg.textContent="Pilih subjek dan nombor PdP untuk melihat RPH.";results.append(msg);
       }
@@ -139,5 +144,6 @@
     choose(query.get("fasa"), query.get("tema"), query.get("tajuk"), false);
   };
 })();
+
 
 

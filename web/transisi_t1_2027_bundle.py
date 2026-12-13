@@ -39,6 +39,11 @@ def serve(group=None, fmt=None):
         return error
     if not _has_paid_access(account):
         return jsonify(error="Pakej penuh memerlukan akses Rakan Pembangun atau langganan aktif."), 403
+    # Do not offer legacy aggregate files alongside the per-PdP publication.
+    if os.environ.get("CIKGULAJU_TRANSISI_VARIASI_ENABLED") == "1":
+        if group is None:
+            return jsonify(available=False)
+        return jsonify(error="Pilih satu PdP dalam menu Transisi Tahun 1."), 404
     if group == "latihan":
         return jsonify(error="Lembaran murid hanya dimuat turun mengikut PdP."), 404
     secret = os.environ.get("SUPABASE_SECRET_KEY") or os.environ.get("SUPABASE_SERVICE_ROLE_KEY", "")
@@ -64,4 +69,5 @@ def serve(group=None, fmt=None):
 def register(blueprint):
     blueprint.add_url_rule(PREFIX, "transisi_2027_inventory", serve)
     blueprint.add_url_rule(PREFIX + "/<group>/<fmt>", "transisi_2027_file", serve)
+
 

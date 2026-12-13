@@ -18,11 +18,8 @@ MANIFEST = Path(__file__).resolve().parents[1] / "config/transisi_sk_133_release
 SHEET_MANIFEST = MANIFEST.with_name("transisi_sk_133_lembaran.json")
 WORD = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 PDF = "application/pdf"
-LABELS = [
-    ("word", "Semua RPH Word (ZIP)"), ("pdf", "Semua RPH PDF"),
-    ("panduan", "Panduan guru Word"),
-    ("kertas", "Kertas kerja Word"), ("bbm", "BBM cetak PDF"),
-]
+SUPPORT_MANIFEST = MANIFEST.with_name("transisi_sk_133_bbm_pdp.json")
+LABELS = [("kertas", "Kertas Kerja Word")]
 
 @lru_cache(maxsize=1)
 def manifest():
@@ -58,7 +55,9 @@ def panel(preview=False):
     prefix="?edisi=semakan" if preview else ""
     return {
         "edition":"sk-133","menu":"/menu/transisi-tahun-1","preview":preview,
-        "rows":manifest()["rows"],"download":PREFIX+"/pdp/",
+        "rows":[{**row,"bbm":[[key,_support_index()["files"][key]["label"]]
+                               for key in _support_index()["pdp"].get(row["id"],[])]}
+                for row in manifest()["rows"]],"download":PREFIX+"/pdp/",
         "resources":[[label,PREFIX+"/bahan/"+key+prefix] for key,label in LABELS]
     }
 
@@ -100,6 +99,32 @@ def _read_member(name, limit=7_000_000, archive=None):
             raise ValueError("Invalid member length")
         return z.read(item)
 
+@lru_cache(maxsize=1)
+def _support_index():
+    data = json.loads(SUPPORT_MANIFEST.read_text(encoding="utf-8"))
+    item = data["pack"]
+    if (item["name"] != "transisi-sk-133-bbm-ikut-pdp.zip" or
+        not 1_000_000 <= item["bytes"] <= 20_000_000 or
+        not re.fullmatch("[a-f0-9]{64}",item["sha256"])):
+        raise ValueError("Unexpected support package")
+    files = data["files"]
+    for key, spec in files.items():
+        if (not re.fullmatch("[a-z-]{2,28}",key) or len(spec["label"])>100 or
+            not 1000<=spec["bytes"]<=6_000_000 or not re.fullmatch("[a-f0-9]{64}",spec["sha256"])):
+            raise ValueError("Unexpected support member")
+    if any(k not in {r["id"] for r in manifest()["rows"]} or not set(keys)<=files.keys()
+           for k, keys in data["pdp"].items()):
+        raise ValueError("Invalid support mapping")
+    return data
+
+@lru_cache(maxsize=1)
+def _support_pack():
+    item = _support_index()["pack"]
+    raw = _read(item["name"],item["bytes"])
+    if len(raw) != item["bytes"] or hashlib.sha256(raw).hexdigest() != item["sha256"]:
+        raise ValueError("Invalid support package")
+    return raw
+
 def register(bp,paid,admin):
     def gate():
         status=paid()
@@ -118,8 +143,14 @@ def register(bp,paid,admin):
     def sk133_pdp(key,fmt):
         gate()
         row = next((r for r in manifest()["rows"] if r["id"] == key), None)
-        if fmt not in ("word", "pdf", "lembaran") or row is None:
+        if fmt not in ("word", "pdf", "lembaran", "panduan") or row is None:
             abort(404)
+        if fmt == "panduan":
+            try:
+                guide = _read_member("panduan/"+key+".pdf", 200_000, _support_pack())
+            except Exception:
+                abort(503,"Panduan guru belum dapat dimuat turun.")
+            return deliver(guide, "Panduan-Guru-Transisi-"+key+".pdf", PDF)
         if fmt == "lembaran":
             try:
                 leaf = _read_member(key+".pdf", 5_000_000, _sheet_pack(row["week"]))
@@ -133,11 +164,26 @@ def register(bp,paid,admin):
             abort(503,"RPH Transisi belum dapat dimuat turun.")
         return deliver(data,"RPH-Transisi-SK-"+name,WORD if fmt=="word" else PDF)
 
+    @bp.get(PREFIX+"/pdp/<key>/bbm/<asset>")
+    def sk133_bbm(key,asset):
+        gate()
+        support = _support_index()
+        if asset not in support["pdp"].get(key,[]):
+            abort(404)
+        item = support["files"][asset]
+        try:
+            pdf = _read_member(asset+".pdf", item["bytes"], _support_pack())
+            if len(pdf) != item["bytes"] or hashlib.sha256(pdf).hexdigest() != item["sha256"]:
+                raise ValueError("Unexpected PDF member")
+        except Exception:
+            abort(503,"BBM untuk PdP ini belum dapat dimuat turun.")
+        return deliver(pdf, "BBM-Transisi-"+key+"-"+asset+".pdf", PDF)
+
     @bp.get(PREFIX+"/bahan/<key>")
     def sk133_resource(key):
         gate()
         items=manifest()["resources"]
-        if key not in items:
+        if key != "kertas":
             abort(404)
         try:
             item=items[key]
@@ -145,4 +191,5 @@ def register(bp,paid,admin):
         except Exception:
             abort(503,"Bahan Transisi belum dapat dimuat turun.")
         return deliver(data,item["name"],item["mime"])
+
 
