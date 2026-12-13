@@ -114,7 +114,8 @@ for(const name of ["today","rph","special","rpt","account","payment","referral",
  "Existing navigation changed unexpectedly: "+name);
 }
 assert.match(nav,/id="web-admin-tab"[^>]*hidden/);
-assert.match(nav,/id="web-referral-tab"[^>]*hidden/);
+assert.doesNotMatch(nav,/id="web-referral-tab"[^>]*hidden/);
+assert.match(source,/id="menu-access-payment" href="\/menu\/bayaran"/);
 assert.match(source,/id="show-materials"/,"Existing RPH options remain");
 assert.match(source,/function showWebView\(name,\{record=true\}=\{\}\)/);
 const gate=source.slice(source.indexOf("function canActivateWebView("),source.indexOf("function showWebView("));
