@@ -1123,6 +1123,55 @@ _Y5_STAGE_017_024 = {17: ('Guru tunjuk bibir, badan dan tapak pada tembikar di B
       'Murid tunjuk satu bahagian gurisan dan satu bahagian kolaj pada karya sendiri.',
       'Guru semak rupa pungguk, dua jenis garisan dan tampalan; murid kemas satu bahagian.')}
 
+_Y5_STAGE_025_032 = {25: ('Guru paparkan dua contoh kemasan dengan ruang bulan yang lebih atau kurang jelas.',
+      'Murid periksa karya sendiri dan pilih bahagian yang hendak dikemas.',
+      'Murid kukuhkan tampalan ranting dan perjelas satu bahagian garisan bulu.',
+      'Murid susun karya dalam bingkai tanpa menutup bulan atau pungguk.',
+      'Pasangan tunjuk satu jalinan dan satu kontra warna pada karya rakan.',
+      'Murid baiki satu bahagian dan terangkan sebab perubahan kepada guru.'),
+ 26: ('Guru tunjuk kedudukan catan dan mozek pada BT ms 58–59.',
+      'Murid tunjuk cat pada kelopak dan mozek pada bingkai, bukan pada bunga.',
+      'Murid uji dua sapuan cat untuk menunjukkan rupa kelopak dan daun.',
+      'Murid cuba dua susunan cebisan kad bersih di tepi sampel bingkai.',
+      'Murid pilih satu susunan dan terangkan kesan ulangan atau kontra warnanya.',
+      'Guru semak dua ujian cat dan satu pilihan mozek khusus untuk bingkai.'),
+ 27: ('Guru tunjuk dua komposisi kekwa dan contoh tona latar berpandu BT ms 60–61.',
+      'Murid beza peletakan bunga berhampiran tepi dengan peletakan lebih ke tengah.',
+      'Murid lakar dua susunan bunga dan uji dua tona latar daripada satu warna.',
+      'Murid sisihkan ruang bingkai dan tandakan kedudukan kepingan mozek pada lakaran pilihan.',
+      'Murid bentang lakaran dan jelaskan satu cara membezakan bunga daripada latar.',
+      'Guru semak dua lakaran, dua tona dan batas bingkai sebelum murid memuktamadkan pilihan.'),
+ 28: ('Guru tunjuk urutan catan, pengeringan dan tampalan unsur utama BT ms 62–63.',
+      'Murid rujuk lakaran dan kenal pasti kedudukan bunga, daun serta bingkai.',
+      'Murid cat kelopak dan daun dengan dua tona, kemudian sediakan warna latar.',
+      'Selepas cat kering, murid potong unsur dan tampal mengikut lakaran pilihan.',
+      'Guru semak kedudukan bunga dan daun, serta pastikan ruang mozek masih kosong.',
+      'Murid jelaskan satu pilihan warna lalu kemas tepi tampalan yang terangkat.'),
+ 29: ('Guru tunjuk beza mozek bingkai yang kemas dengan mozek yang melimpah ke catan.',
+      'Murid banding dua susunan sementara dan pilih jarak kepingan yang sesuai.',
+      'Murid lekat kepingan kad mozek pada bingkai dan kemas tampalan bunga.',
+      'Murid pamer hasil bersama kapsyen ringkas teknik catan dan mozek.',
+      'Rakan kenal pasti dua unsur seni dan beri satu saranan yang boleh dibuat.',
+      'Murid baiki satu bahagian; guru semak sempadan mozek kekal pada bingkai.'),
+ 30: ('Guru rujuk BT ms 66–67 dan tunjuk titisan cat air dengan pipet, tanpa bahan panas.',
+      'Murid banding contoh corak titik rapat dan jarang sebelum memilih dua warna.',
+      'Murid hasilkan satu petak titik rapat dan satu petak titik jarang.',
+      'Murid label kedua-dua petak dan banding kesan sela antara titik.',
+      'Murid tunjuk satu contoh yang membentuk corak yang lebih jelas.',
+      'Guru semak dua petak dan alasan pemilihan; murid bersihkan pipet di bekas khas.'),
+ 31: ('Guru tunjuk dua ketinggian pipet rendah di atas alas dan kekalkan warna yang sama.',
+      'Murid jangka perbezaan saiz titik dan tanda petak A serta B.',
+      'Murid hasilkan dua petak ujian dan banding saiz atau sebaran titisan.',
+      'Murid lakar pola pilihan pada templat dengan zon padat dan renggang.',
+      'Murid tunjuk satu bukti daripada ujian yang mempengaruhi pola pilihannya.',
+      'Guru semak dua petak dan lakaran; murid laraskan satu zon jika perlu.'),
+ 32: ('Guru tunjuk cara melindungi ruang gambar dan memilih dua warna yang jelas di atas latar.',
+      'Murid tanda zon rapat dan jarang pada panel berpandukan lakaran.',
+      'Murid warnakan panel dan titis cat air pada dua zon menggunakan pipet.',
+      'Murid biarkan panel rata hingga kering dan elakkan cat daripada memasuki ruang gambar.',
+      'Guru semak dua zon dapat dibezakan dan ruang gambar tidak tertutup.',
+      'Murid tunjuk pola yang terhasil dan catat satu kemasan untuk sesi seterusnya.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1690,6 +1739,27 @@ def _plan(year,n,root):
                 23: ('Murid merancang komposisi pungguk dan bulan dengan kontra yang jelas.', 'Dua lakaran berlabel dan satu sebab pemilihan warna gelap-terang.', 'Beri kepingan bentuk prapotong; murid yang bersedia cuba pertukaran saiz bulan.'),
                 24: ('Murid membina karya pungguk yang menggabungkan gurisan dengan kolaj.', 'Rupa pungguk jelas, dua jenis garisan gurisan dan dua unsur kolaj melekat.', 'Beri rangka rupa pungguk; murid yang bersedia laraskan kontra di sekeliling bulan.'),
             }[n]
+        if year == 5 and n in _Y5_STAGE_025_032:
+            lines = _Y5_STAGE_025_032[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                25: ('Murid mengemas dan mengulas karya gabungan gurisan dan kolaj.', 'Satu kemasan dibuat, satu jalinan dan satu kontra warna diterangkan.', 'Beri kad kata kunci; murid yang bersedia banding dua pilihan kemasan.'),
+                26: ('Murid membezakan teknik catan bunga dengan mozek pada bingkai.', 'Dua ujian sapuan dan satu susunan bingkai diterangkan.', 'Beri rupa bunga asas; murid yang bersedia cuba dua sela mozek.'),
+                27: ('Murid merancang catan kekwa serta susunan mozek untuk bingkai.', 'Dua lakaran, dua tona dan satu sempadan bingkai ditanda.', 'Beri dua templat komposisi; murid yang bersedia terangkan kesan menukar saiz bunga.'),
+                28: ('Murid menghasilkan komposisi catan kekwa dan menyediakan ruang bingkai.', 'Bunga dan daun dicat, dua tona jelas dan ruang mozek dikekalkan.', 'Beri potongan daun besar; murid yang bersedia seimbangkan bunga utama dan latar.'),
+                29: ('Murid melengkapkan mozek bingkai dan mengulas karya catan.', 'Mozek di bingkai, dua unsur seni dikenal pasti dan satu kemasan dibuat.', 'Beri kepingan kad besar; murid yang bersedia banding dua susunan mozek.'),
+                30: ('Murid membandingkan dua kesan susunan titisan cat air.', 'Dua petak rapat dan jarang berlabel serta satu sebab pemilihan.', 'Beri dua petak bertanda; murid yang bersedia cuba sela tambahan.'),
+                31: ('Murid memilih pola titisan berdasarkan perbandingan dua petak ujian.', 'Dua petak ujian, pola berzon dan satu alasan berdasarkan pemerhatian.', 'Beri garis sempadan zon; murid yang bersedia cadang susunan titik berulang.'),
+                32: ('Murid menghasilkan panel bingkai dengan dua zon titisan terancang.', 'Kedua-dua zon dapat dibezakan dan ruang gambar kekal bersih.', 'Beri pelindung ruang gambar; murid yang bersedia laraskan kontra warna.'),
+            }[n]
+            if n in (26,27,28,29):
+                candidate["materials"] = "Buku Teks, kertas tebal, cat air tidak toksik, berus, kad warna prapotong, gam dan alas"
+                candidate["safety"] = "Gunakan cebisan kad bersih sebagai ganti cangkerang. Awasi penggunaan gunting bermata bulat."
+            if n in (30,31,32):
+                candidate["materials"] = "Buku Teks, cat air tidak toksik, pipet plastik, kertas tebal, alas dan templat panel"
+                candidate["safety"] = "Gunakan cat air dengan pipet plastik, tanpa lilin atau bahan panas. Jangan gunakan pipet dengan mulut."
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
