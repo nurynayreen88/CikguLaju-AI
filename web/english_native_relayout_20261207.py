@@ -1671,6 +1671,320 @@ _Y2_EDITORIAL.update({61: {'pin': 'f4f7f06344a182e488b873ea1e0c0072a6e50a5513265
       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                     '____________________.'}})
 
+_Y2_EDITORIAL.update({73: {'pin': '230b6dd616d325ab5f98fab5d82c8ceae68b6eb24fdbd214f3b93d30a3a2d48e',
+      'steps': [['1. Teacher stretches hat, moving one counter for beginning, middle and final sounds, then '
+                 'models smoothly blending the same sounds.',
+                 '2. Pupils sound out hat using the positions, then blend the three sounds to read it.'],
+                ['1. Teacher guides red and cap with three sound positions, then removes picture clues when '
+                 'pupils practise blending.',
+                 '2. Pupils say first, medial and final sounds for the two words and use a finger sweep to '
+                 'blend all three printed words.'],
+                ['1. Teacher gives the three words in a different order, asking for positional sounds first '
+                 'and presenting printed words separately for blending.',
+                 '2. Pupils sound out the three positions for all three words and blend three printed words. '
+                 'Teacher records both skills and support.']],
+      'prior': 'Sound positions and blending are separate: hat /h/ /æ/ /t/; red /r/ /e/ /d/; cap /k/ /æ/ /p/. '
+               'Use stop /s/ /t/ /ɒ/ /p/ for optional blending, not a three-position check.',
+      'diff': 'Support: Keep a counter for each sound and one picture prompt. Extend: Blend stop with two '
+              'separate starting sounds.',
+      'materials': 'Three picture/word cards, three-position sound strips, counters and one optional '
+                   'four-sound card.',
+      'closure': '1. Teacher: Say one familiar word slowly and ask for its medial sound.\n'
+                 '2. Pupils: Say the medial sound and blend the whole word.',
+      'titles': ['Activity 1 — Sound positions', 'Activity 2 — Blend printed words'],
+      'objectives': 'Pupils identify first, medial and final sounds in three CVC words and blend three printed '
+                    'CVC words.',
+      'criteria': 'All three sound positions accurately identified in three words; three printed words '
+                  'blended.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 74: {'pin': '9d28eb849ecd3b2712b34c138908fd4f2b844939d10515e2090598303576c7e0',
+      'steps': [['1. Teacher uses one picture to model look–cover–write–check, then turns a row of the '
+                 'two-idea plan into a sentence.',
+                 '2. Pupils practise spelling the four words and note two item-and-colour ideas in their '
+                 'plan.'],
+                ['1. Teacher provides two sentence frames and shows how to use the plan when checking a draft.',
+                 '2. Pupils write two draft sentences, check spelling and revise both for their final copy.'],
+                ['1. Teacher covers the practice word bank and gives four picture-guided spelling gaps. Checks '
+                 'the plan, draft and final sentences separately.',
+                 '2. Pupils submit four spellings and both versions of the two sentences. Teacher notes four '
+                 'spelling results and checks the two written ideas.']],
+      'prior': 'Original outfit: red hat, blue shirt, black shoes and white socks. Word bank: hat, shirt, '
+               'shoes, socks. Plan two ideas using item plus colour; frames: ‘I have a ___ ___.’ ‘My ___ are '
+               '___.’',
+      'diff': 'Support: Offer a model plan and a frame at rehearsal. Extend: Add one more clothing detail '
+              'after checking the first two.',
+      'materials': 'One picture, four clothing word cards, two-row plan, draft/final writing sheet.',
+      'closure': '1. Teacher: Display one anonymous sentence and ask what changed from the draft.\n'
+                 '2. Pupils: Share one checked spelling or revise one word.',
+      'titles': ['Activity 1 — Plan clothing sentences', 'Activity 2 — Draft and revise'],
+      'objectives': 'Pupils spell four familiar clothing words in guided writing and plan, draft and revise '
+                    'two simple clothing sentences.',
+      'criteria': 'Four accurate guided spellings plus a two-idea plan and two written sentences shown in '
+                  'draft and final form.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 75: {'pin': 'f3be3e137b5b38a0dc341567afc8758f87a4ac504404b7c56421818e25eb8242',
+      'steps': [['1. Teacher performs the model with a beat and shows how to substitute an item or action '
+                 'without losing meaning.',
+                 '2. Pupils choose a beat and try one new line, describing the item shown on a card.'],
+                ['1. Teacher sets a partner rehearsal for four lines and separate description prompts, '
+                 'modelling a complete phrase such as ‘a bright red hat’.',
+                 '2. Pupils compose four lines, rehearse with a partner and describe two distinct clothing '
+                 'objects before swapping roles.'],
+                ['1. Teacher hears the four-line performance and then asks for two independent object '
+                 'descriptions without a complete phrase to copy.',
+                 '2. Pupils perform their own chant and give two intelligible descriptions. Teacher judges '
+                 'creative meaning and descriptions separately.']],
+      'prior': 'Original model lines: ‘Red hat, blue hat, on my head. / White socks, black socks, by my bed.’ '
+               'Action words: wear, pick up, pull on; clothes and colours may be changed for four new lines.',
+      'diff': 'Support: Offer repeated chant stems and pictures. Extend: Change a line’s rhythm or add a new '
+              'describing word.',
+      'materials': 'Original chant model, clothing/adjective cards, two spoken-description prompts.',
+      'closure': '1. Teacher: Invite one pupil to share a new chant line.\n'
+                 '2. Pupils: Name the pictured object and say one feature.',
+      'titles': ['Activity 1 — Start a chant', 'Activity 2 — Compose and describe'],
+      'objectives': 'Pupils create and perform a four-line clothing chant and give two suitable descriptions '
+                    'of clothing objects.',
+      'criteria': 'Four original, meaningful chant lines performed intelligibly and two appropriate object '
+                  'descriptions.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 76: {'pin': '0c3f423a35aae52c2ddc75fb67f970ae15cc4b103c21f910f6783a4c8be18d14',
+      'steps': [['1. Teacher models rereading the jacket sentence and underlining its item/colour pair to '
+                 'locate a detail.',
+                 '2. Pupils reread the trousers phrase and point to the colour that answers a practice '
+                 'question.'],
+                ['1. Teacher asks about weather, jacket, trousers, shoes and the brother’s hat. Models reading '
+                 'past buckle to understand what he wears.',
+                 '2. Pupils reread two phrases for their answers and mark the unfamiliar word they could skip '
+                 'without losing the meaning.'],
+                ['1. Teacher checks four of five correct details, two useful rereads and whether pupils '
+                 'retained the final sentence meaning without defining buckle.',
+                 '2. Pupils submit the answers and mark their strategy evidence. Teacher notes both '
+                 'comprehension and strategy use.']],
+      'prior': 'Original text: ‘It is cold today. Hana puts on her purple jacket and grey trousers. She wears '
+               'warm socks and black shoes. Her brother wears a green hat with a buckle.’ When asked what he '
+               'wears, the unfamiliar word buckle can be passed over.',
+      'diff': 'Support: Reveal one sentence at a time and offer a search clue. Extend: Write a new question '
+              'answered explicitly in the text.',
+      'materials': 'Original Hana passage, five written detail prompts and two rereading slips.',
+      'closure': '1. Teacher: Ask which phrase they reread to find an answer.\n'
+                 '2. Pupils: Point to the phrase and name the relevant detail.',
+      'titles': ['Activity 1 — Reread for detail', 'Activity 2 — Read past an unfamiliar word'],
+      'objectives': 'Pupils identify four of five details, reread two printed phrases and pass over one '
+                    'nonessential unfamiliar word.',
+      'criteria': 'Four correct details; two useful rereads; one unfamiliar word skipped while keeping the '
+                  'sentence meaning.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 77: {'pin': '1945e4b7a239f1184a9e2173e94569e7dfc748f48d3f41a5866daf84497173a5',
+      'steps': [['1. Teacher models asking a personal question in role and turning the answer into a '
+                 'description of a pictured item.',
+                 '2. Pupils practise one question and choose an adjective and noun for one picture.'],
+                ['1. Teacher gives partners different outfit cards and asks them to find out information '
+                 'before showing their card.',
+                 '2. Each pupil asks two genuine questions and writes two short descriptions about the objects '
+                 'discussed.'],
+                ['1. Teacher listens for two clear personal questions and checks two independently written '
+                 'clothing descriptions.',
+                 '2. Pupils ask both questions and submit both description slips. Teacher records oral and '
+                 'written evidence separately.']],
+      'prior': 'Original outfits: A red shirt, blue shorts, white shoes; B yellow dress, green hat, black '
+               'shoes. Questions: ‘Are you wearing a red shirt?’ ‘What colour are your shoes?’ Models: ‘The '
+               'shirt is red.’ ‘The shoes are white.’',
+      'diff': 'Support: Offer a picture and question stem. Extend: Ask one follow-up and describe a feature '
+              'not mentioned in the model.',
+      'materials': 'Two original outfit cards, two interview prompts and two description slips.',
+      'closure': '1. Teacher: Ask which question helped learners find an outfit detail.\n'
+                 '2. Pupils: Read one description or repeat the question.',
+      'titles': ['Activity 1 — Ask a personal question', 'Activity 2 — Write object descriptions'],
+      'objectives': 'Pupils ask two personal questions in a role and write two short object descriptions.',
+      'criteria': 'Two clear oral questions that seek personal information and two intelligible written '
+                  'clothing descriptions.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 78: {'pin': '70fdfdd884f4243408b7263b84dc6ea6fff11282ec6b6372ae470da8117a59ad',
+      'steps': [['1. Teacher shows the three materials and models one object phrase, such as ‘a woollen '
+                 'jumper’.',
+                 '2. Pupils pick a matching picture and say one word describing the item or material.'],
+                ['1. Teacher gives two short messages while pointing or gesturing without naming the answer. '
+                 'Partners then deliver a fresh message with one visible clue.',
+                 '2. Pupils choose the intended item twice using the cue and take turns saying two clothing '
+                 'descriptions.'],
+                ['1. Teacher observes two accurate clue-based interpretations, then asks each pupil to '
+                 'describe two pictured material objects.',
+                 '2. Pupils match both messages and give two suitable descriptions. Teacher records listening '
+                 'and speaking separately.']],
+      'prior': 'Original material cards: cotton T-shirt, woollen jumper, leather shoe. Ambiguous spoken '
+               'examples: ‘Choose the one I mean’ while pointing to a T-shirt; ‘This will keep me warm’ while '
+               'wrapping arms and pointing to the jumper.',
+      'diff': 'Support: Limit practice to two pictures and show a clear pointing cue. Extend: Interpret a new '
+              'cue and explain what the clue contributed.',
+      'materials': 'Three clothing/material cards or safe fabric swatches, two gesture cue cards and two '
+                   'description prompts.',
+      'closure': '1. Teacher: Show a fabric picture and ask how the clue helped.\n'
+                 '2. Pupils: Say which object it represented and give one description.',
+      'titles': ['Activity 1 — Describe materials', 'Activity 2 — Listen with visual clues'],
+      'objectives': 'Pupils understand two spoken messages by using visual clues and give two suitable oral '
+                    'descriptions of material objects.',
+      'criteria': 'Two accurate message choices using visual clues and two intelligible clothing/material '
+                  'phrases.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 79: {'pin': 'b9230f8bd2fa68e8588513bee47a60cc97f8d22532b6be1b9863ad9115862db5',
+      'steps': [['1. Teacher guides the p.91 material-property comparison and models one description, such as '
+                 '‘The woollen socks are warm’.',
+                 '2. Pupils associate each material with the pictured example and practise spelling the four '
+                 'selected clothing labels.'],
+                ['1. Teacher sets up the materials poster and gives space for four labels. Shows how to write '
+                 'one without copying the source sentence.',
+                 '2. Pupils place four pictures, write the labels in guided gaps and describe two poster '
+                 'objects to a classmate.'],
+                ['1. Teacher covers the word bank and checks four guided spellings; listens to two independent '
+                 'descriptions using the poster as visual support.',
+                 '2. Pupils submit the labels and give two intelligible descriptions. Teacher records writing '
+                 'and speaking separately.']],
+      'prior': 'Super Minds 1 SB p.91 Activity 1 compares properties of wool, leather and cotton; Activity 2 '
+               'is a materials poster. Use the page in class. Original poster labels to spell: shirt, socks, '
+               'shoes, jacket.',
+      'diff': 'Support: Match material pictures before writing, with a first-letter cue in practice. Extend: '
+              'Compare two materials with a full phrase.',
+      'materials': 'SB p.91 Activities 1–2, original clothing pictures, small poster sheet and safe material '
+                   'samples or pictures.',
+      'opening': '1. Teacher: Show the three material pictures from SB p.91 and ask what learners notice.\n'
+                 '2. Pupils: Point to a familiar material and predict an object made from it.',
+      'closure': '1. Teacher: Show a p.91 property example and invite a poster description.\n'
+                 '2. Pupils: Describe one material or name a checked spelling.',
+      'titles': ['Activity 1 — Explore material properties', 'Activity 2 — Create a materials poster']},
+ 80: {'pin': 'dcba595fac66ca818adf2b30ab9e87c1180397218d9e97c51b1a6279ae9fea3a',
+      'steps': [['1. Teacher performs the original model, tapping the beat and showing how to change an '
+                 'item/action pair while retaining a meaningful line.',
+                 '2. Pupils notice the rhythm and try two describing phrases using pictures.'],
+                ['1. Teacher invites pairs to write four new lines for a represented activity, such as going '
+                 'to school, then model one useful delivery pause.',
+                 '2. Pupils create and rehearse their chant and describe two different clothing objects aloud '
+                 'before changing roles.'],
+                ['1. Teacher hears the four new lines and asks each learner for two separate descriptions, '
+                 'recording each outcome independently.',
+                 '2. Pupils perform their four-line chant and give two clear descriptions without reciting the '
+                 'example as their answer.']],
+      'prior': 'Original model chant: ‘Blue jacket, red hat, ready to go! / Cotton shirt, warm socks, put on a '
+               'show! / Black shoes, green dress, colours so bright! / We get dressed and feel just right!’ '
+               'Adapt item/action pairs, not only colours.',
+      'diff': 'Support: Use repeated line starts and picture cards. Extend: Vary one rhythm and explain a '
+              'suitable clothing choice.',
+      'materials': 'Original chant, outfit pictures, action cards and a simple four-line planning strip.',
+      'closure': '1. Teacher: Invite a quiet repeat of one original line with a beat.\n'
+                 '2. Pupils: Name the item and share one suitable describing word.',
+      'titles': ['Activity 1 — Notice chant rhythm', 'Activity 2 — Create and rehearse']},
+ 81: {'pin': 'cb86ed3029b79fd5507be5bc0fca9b1e97a393c3969df4d278096c9156c26d8e',
+      'steps': [['1. Teacher introduces the pictures and models a spoken message whose meaning depends on a '
+                 'gesture.',
+                 '2. Pupils watch, listen and choose the item. They show which gesture made sense of the '
+                 'message.'],
+                ['1. Teacher swaps the ordering and chooses fresh visual messages. Partners then deliver a '
+                 'clue without saying the name of the item.',
+                 '2. Pupils interpret two messages, then describe two pictured clothing objects with a colour '
+                 'or visible feature.'],
+                ['1. Teacher presents two supported spoken messages without naming their targets, then listens '
+                 'to two independent descriptions.',
+                 '2. Pupils choose both meanings and give two relevant phrases. Teacher records visual '
+                 'listening and speaking separately.']],
+      'prior': 'Original sports-day pictures: blue jacket, white trainers, black shorts. Spoken cues: ‘I need '
+               'this outside’ while miming putting on a jacket; ‘Show me these’ while pointing to shoes '
+               'without overly naming the item.',
+      'diff': 'Support: Use two high-contrast pictures during rehearsal. Extend: Lead an original visual clue '
+              'for a classmate to interpret.',
+      'materials': 'Three sports-day outfit pictures, teacher gesture cards and a spoken description strip.',
+      'closure': '1. Teacher: Ask learners which gesture helped them understand a sports-day message.\n'
+                 '2. Pupils: Show the gesture or explain the item it indicated.',
+      'titles': ['Activity 1 — Listen and watch', 'Activity 2 — Interpret and describe']},
+ 82: {'pin': 'e7649e0663e52155fb555407ef41fb474cb3fcc91edc6e07607547eee656073e',
+      'steps': [['1. Teacher models introducing self and a partner to the class, then describes one pictured '
+                 'item.',
+                 '2. Pupils rehearse both fixed phrases with chosen names and try one garment description.'],
+                ['1. Teacher gives small groups preparation time to select three objects and practise clear '
+                 'descriptions without reading one whole script.',
+                 '2. Pupils present to a small audience. Each introduces themself and their partner before '
+                 'describing three objects.'],
+                ['1. Teacher listens for both fixed phrases and three intelligible descriptions, noting which '
+                 'cues were still needed.',
+                 '2. Each pupil gives both introductions and three descriptions. Peers identify one item from '
+                 'the presentation.']],
+      'prior': 'Original outfits: A red shirt, blue shorts, white shoes; B yellow dress, green hat, black '
+               'shoes. Fixed introduction: ‘Hello, I’m ____. This is ____, my partner.’ Use a chosen or '
+               'imaginary name.',
+      'diff': 'Support: Keep the two introduction starters visible and use adjective pictures. Extend: Add one '
+              'visible feature to a description without a cue.',
+      'materials': 'Two original outfit cards, simple drawing/poster sheet and a fixed-introduction cue.',
+      'closure': '1. Teacher: Ask the audience to identify an object mentioned in a presentation.\n'
+                 '2. Pupils: Name the object or repeat the introduction cue.',
+      'titles': ['Activity 1 — Model an introduction', 'Activity 2 — Present clothing objects'],
+      'objectives': 'Pupils introduce themselves and a partner using fixed phrases, and describe three '
+                    'pictured clothing objects to a small audience.',
+      'criteria': 'One intelligible self-introduction, one introduction of a partner and three descriptions of '
+                  'different objects.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 83: {'pin': 'ce80e5841afcee9fc528ef34cd4a74d8ca7bf1611ee4eccec2da4ccfafe9ce02',
+      'steps': [['1. Teacher models scanning for one stated detail in a complete printed sentence and '
+                 'underlines its evidence.',
+                 '2. Pupils practise reading one printed clue and selecting a picture, without a spoken answer '
+                 'from the teacher.'],
+                ['1. Teacher gives five text-detail prompts: destination, shirt, skirt, shoes and reason for '
+                 'the raincoat. Runs a separate printed clue game.',
+                 '2. Pupils find five answers in the passage, then in pairs read two clue sentences and choose '
+                 'a picture for each.'],
+                ['1. Teacher checks at least four text-supported answers and watches each pupil read and act '
+                 'on a game clue independently.',
+                 '2. Pupils mark evidence for their answers and complete the sentence-level game. Teacher '
+                 'records the two reading outcomes separately.']],
+      'prior': 'Original text: ‘Lina is ready for school. She wears a white shirt and a blue skirt. Her shoes '
+               'are black. It is raining, so she takes a yellow raincoat.’ Original game clues: ‘It is blue '
+               'and she wears it to school’; ‘It keeps Lina dry.’',
+      'diff': 'Support: Highlight one search word and use two game choices. Extend: Write an original clue '
+              'that a classmate can solve.',
+      'materials': 'Original Lina passage, five printed questions, two or more printed game clues and outfit '
+                   'picture cards.',
+      'closure': '1. Teacher: Ask which written detail helped solve a game clue.\n'
+                 '2. Pupils: Point to a word or read a phrase that helped.',
+      'titles': ['Activity 1 — Read for specific details', 'Activity 2 — Play the printed clue game'],
+      'objectives': 'Pupils locate at least four of five explicit text details and read printed sentence clues '
+                    'in a short game.',
+      'criteria': 'Four text details supported by a phrase; at least one clue read and accurately matched in '
+                  'the printed game.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 84: {'pin': '2b3bc958c04fc72b288b9065dd6fe9fe1d1973a1efd0eb22fca0419c46db6ecd',
+      'steps': [['1. Teacher models spelling one word in context, then models silently reading one printed '
+                 'clue and selecting its picture.',
+                 '2. Pupils practise writing the four clothing words, then try the first clue using pictures '
+                 'without hearing its answer.'],
+                ['1. Teacher gives partners printed clues for a short game; both pupils read each other’s '
+                 'clues before swapping cards.',
+                 '2. Pupils match or answer two sentence clues, then write four target words in picture-guided '
+                 'sentence gaps.'],
+                ['1. Teacher covers the word bank and checks the four spellings. Separately checks how each '
+                 'pupil read and answered the sentence game.',
+                 '2. Pupils submit four spellings and complete a partner’s game. Teacher records reading and '
+                 'spelling outcomes separately.']],
+      'prior': 'Original outfit: green shirt, blue trousers, black shoes and red hat. Spelling check: shirt, '
+               'trousers, shoes, hat. Game examples: ‘You wear it on your head’; ‘You wear them on your feet.’',
+      'diff': 'Support: Offer two picture options and a first-letter cue during practice. Extend: Write a new '
+              'clue about trousers or a shirt.',
+      'materials': 'Original outfit picture, four writing gaps, two printed clue cards per pair and answer '
+                   'pictures.',
+      'closure': '1. Teacher: Ask learners to read one clue again without naming the answer.\n'
+                 '2. Pupils: Point to the matching picture and spell one familiar word.',
+      'titles': ['Activity 1 — Spell clothing words', 'Activity 2 — Read a partner’s clues'],
+      'objectives': 'Pupils spell four clothing words in guided writing and read two printed clues in a '
+                    'partner game.',
+      'criteria': 'Four target words spelled correctly and both printed clues read and matched to clothing '
+                  'items.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
