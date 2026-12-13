@@ -891,6 +891,82 @@ _Y4_STAGE_025_032 = {25: ('Guru menunjukkan poster dengan kapsyen yang terlindun
       'Murid menunjukkan corak yang kekal jelas dan menerangkan satu cara mengelakkan comot.',
       'Guru menyemak panel yang lengkap, kontra warna dan keadaan panel untuk dikeringkan.')}
 
+_Y4_STAGE_033_042 = {33: ('Guru menunjukkan urutan melipat panel pualaman dan menanda bahagian muka, tapak serta sokongan '
+      'belakang.',
+      'Murid menyusun telinga dan tapak arnab pada panel tanpa gam supaya corak utama tidak terlindung.',
+      'Murid melipat, menampal bahagian prapotong dan memasang sokongan belakang daripada reben.',
+      'Murid meletakkan model telefon kadbod yang ringan, membetulkan bahagian longgar dan memeriksa '
+      'kestabilan.',
+      'Murid menunjukkan satu pembaikan serta menerangkan garisan dan kontra pada panel.',
+      'Guru menyemak kemasan dan kestabilan dengan model kadbod sahaja, bukan telefon sebenar.'),
+ 34: ('Guru menunjukkan diorama BT ms 84–85 dan membezakan objek di ruang hadapan, tengah dan belakang.',
+      'Murid meletakkan dua model pada jarak berbeza dan menerangkan mana yang kelihatan lebih dekat.',
+      'Murid melakar dua susunan bandar dengan tiga ruang berlabel.',
+      'Murid menguji dua miniatur kadbod pada pelan lalu memilih susunan yang menjadikan kedalaman lebih '
+      'jelas.',
+      'Murid menunjukkan kedudukan satu objek yang diubah antara pelan dan memberi sebab.',
+      'Guru menyemak dua lakaran dan penggunaan istilah bagi ketiga-tiga ruang.'),
+ 35: ('Guru menunjukkan cara menyiapkan latar kotak dan meneroka dua teknik bagi miniatur BT ms 86–87.',
+      'Murid memilih lokasi kenderaan dan tumbuhan sebelum mencantum komponen.',
+      'Murid menghias latar serta membentuk satu kenderaan menggunakan lipatan dan satu tumbuhan melalui '
+      'cantuman.',
+      'Murid meletakkan model tanpa gam, mencuba aturan kedua dan melabel kedua-dua miniatur.',
+      'Murid menunjukkan dua teknik dan menerangkan kedudukan yang dipilih.',
+      'Guru menyemak latar, dua miniatur berlabel dan satu percubaan susunan.'),
+ 36: ('Guru menunjukkan tiga kedudukan objek pada diorama yang memberi kesan kedalaman.',
+      'Murid menunjuk tempat bagi tiga miniatur dan menyemak objek di hadapan tidak menutup semua latar.',
+      'Murid menyusun bangunan, tumbuhan dan kenderaan pada ruang yang dirancang.',
+      'Murid menampal sekurang-kurangnya tiga objek, menekan tapak dengan lembut dan menguji cantuman di '
+      'meja rata.',
+      'Murid menunjukkan kedudukan hadapan, tengah dan belakang pada hasil sendiri.',
+      'Guru menyemak latar, tiga miniatur dan kestabilan selepas cantuman kering.'),
+ 37: ('Guru menunjukkan satu contoh cantuman kemas dan satu objek diorama yang mudah teralih.',
+      'Murid mengenal pasti satu bahagian diorama sendiri untuk dibaiki sebelum dipamerkan.',
+      'Murid mengemas satu cantuman dan meletakkan karya supaya semua lapis ruang boleh dilihat.',
+      'Murid menerangkan bentuk dan ruang diorama kepada rakan serta mendapat satu cadangan khusus.',
+      'Murid menunjukkan pembaikan yang dibuat dan mengaitkannya dengan satu cadangan.',
+      'Guru menyemak kestabilan karya dan penggunaan dua istilah seni dengan tepat.'),
+ 38: ('Guru menunjukkan contoh ukiran dan mengenal pasti bahagian ukiran timbul yang lebih tinggi daripada '
+      'latar.',
+      'Murid memadankan kad ciri dengan gambar ukiran timbul dan menunjukkan beza daripada dua jenis lain.',
+      'Murid melakar motif bunga kemboja dan menanda garisan luar pada sabun dengan pen tanpa dakwat.',
+      'Murid menguji dua alur cetek pada cebisan sabun menggunakan hujung sudu tumpul, jauh daripada tangan '
+      'penyokong.',
+      'Murid menunjukkan kesan jalinan bagi dua alur serta menerangkan cara mengekalkan motif tinggi.',
+      'Guru menyemak dua ciri ukiran, lakaran dan dua sampel dengan teknik selamat.'),
+ 39: ('Guru menunjukkan garis luar kemboja pada sabun dan cara menggunakan sudu tumpul untuk membentuk latar '
+      'cetek.',
+      'Murid memilih satu lakaran dan menunjukkan kawasan latar yang perlu direndahkan, bukan kelopak.',
+      'Murid membentuk alur cetek di sekeliling motif dan berhenti jika sabun terlalu keras untuk alat '
+      'tumpul.',
+      'Murid membersihkan sisa dengan berus lembut, menyemak kelopak kekal tinggi dan menghias dengan kain '
+      'net serta reben.',
+      'Murid menunjukkan beza antara latar dan motif pada karya yang telah dibersihkan.',
+      'Guru menyemak motif timbul, kemasan serta penggunaan alat tumpul di bawah pengawasan.'),
+ 40: ('Guru mempamerkan contoh motif bunga kemboja dan menunjukkan satu kawasan yang boleh dikemas tanpa '
+      'merosakkan bentuk.',
+      'Murid memilih satu alur cetek atau bahagian balutan untuk ditambah baik.',
+      'Murid membaiki kawasan terpilih, membersihkan sisa dengan berus dan membalut hasil dengan kemas.',
+      'Murid mempamerkan karya, menerangkan jalinan dan penegasan serta mengaitkan motif flora dengan hiasan '
+      'tradisional.',
+      'Rakan memberikan satu ulasan berdasarkan bahagian yang diperbaik.',
+      'Guru menyemak satu pembaikan dan mendengar penerangan dua istilah seni serta kaitan dengan hiasan.'),
+ 41: ('Guru membezakan projek gabungan Seni Visual dan Muzik BT ms 54–55 dengan tugas galeri Seni Visual '
+      'pada sesi ini.',
+      'Murid memilih tiga karya Unit 6–10 yang sesuai dipamer dan menentukan tema kumpulan.',
+      'Murid melakar pelan yang memisahkan ruang berjalan daripada ruang mempamer karya.',
+      'Murid menyediakan dua kapsyen karya dan poster ringkas yang menyatakan lokasi pameran.',
+      'Rakan menyemak pelan dan memadankan kapsyen dengan hasil karya yang tepat.',
+      'Guru menyemak tiga karya, dua kapsyen dan pelan dengan poster ringkas.'),
+ 42: ('Guru mengingatkan langkah keselamatan pameran daripada projek gabungan BT ms 54–55 dan menyemak '
+      'pembahagian peranan.',
+      'Murid menetapkan lokasi tiga karya dan memastikan laluan pengunjung lapang sebelum pameran dibuka.',
+      'Murid menerangkan satu teknik karya sendiri dan memberi ulasan khusus menggunakan bahasa seni pada '
+      'karya rakan.',
+      'Murid menyimpan karya dan mengemas ruang berdasarkan senarai semak pemulangan alatan.',
+      'Murid menunjukkan ruang yang telah dikemaskan serta menyatakan satu penambahbaikan pameran.',
+      'Guru mencatat tiga karya dipamer dengan selamat, satu ulasan lisan dan senarai semak yang lengkap.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1337,6 +1413,43 @@ def _plan(year,n,root):
                 32: ("Murid menyiapkan panel pualaman yang menunjukkan kontra dua warna.",
                      "Panel berlabel, corak serta kontra jelas dan satu cara mengelakkan comot diterangkan.",
                      "Beri panel kecil untuk ditekap; murid yang bersedia pilih bahagian corak yang paling menyerlah."),
+            }[n]
+        if year == 4 and n in _Y4_STAGE_033_042:
+            lines = _Y4_STAGE_033_042[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                33: ("Murid membentuk pemegang bercorak pualaman dan menguji kestabilannya dengan model kadbod.",
+                     "Pemegang kemas, stabil dengan model ringan, satu pembaikan dan dua unsur seni diterangkan.",
+                     "Beri garisan lipatan dan komponen prapotong; murid yang bersedia bandingkan dua kedudukan sokongan."),
+                34: ("Murid membandingkan dua susunan diorama mengikut ruang hadapan, tengah dan belakang.",
+                     "Dua lakaran berlabel, dua miniatur diuji dan satu alasan susun atur.",
+                     "Beri grid tiga ruang; murid yang bersedia terangkan perubahan apabila saiz miniatur ditukar."),
+                35: ("Murid menyiapkan latar dan menghasilkan dua miniatur Kota Ceria dengan teknik berbeza.",
+                     "Latar, dua miniatur berlabel dan satu keputusan daripada ujian susunan.",
+                     "Sediakan sebahagian bentuk prapotong; murid yang bersedia terangkan kesan beza ketinggian."),
+                36: ("Murid membina diorama dengan tiga miniatur yang menunjukkan kedalaman ruang.",
+                     "Latar siap, tiga miniatur bercantum dan ruang hadapan, tengah serta belakang jelas.",
+                     "Beri penanda kedudukan; murid yang bersedia terangkan cara mengelakkan pertindihan berlebihan."),
+                37: ("Murid mengemas diorama dan menerangkan bagaimana bentuk dan ruang mewujudkan kedalaman.",
+                     "Diorama stabil, satu pembaikan nyata, dua istilah seni dan satu ulasan rakan.",
+                     "Beri kad kata kunci bentuk dan ruang; murid yang bersedia terangkan perubahan sebelum dan selepas."),
+                38: ("Murid membezakan ukiran timbul dan menguji dua alur cetek pada sabun dengan alat tumpul.",
+                     "Dua ciri ukiran timbul, lakaran kemboja dan dua sampel alur yang menunjukkan jalinan.",
+                     "Beri motif mudah dan cebisan sabun lembut; murid yang bersedia banding kesan dua alur cetek."),
+                39: ("Murid menghasilkan kemboja timbul pada sabun dan menyiapkannya sebagai cenderamata.",
+                     "Kelopak jelas lebih tinggi daripada latar, sisa telah dibersihkan dan balutan kemas.",
+                     "Guna motif kelopak besar; murid yang bersedia terangkan cara menonjolkan kelopak tanpa alur dalam."),
+                40: ("Murid mengemas ukiran dan mengulas jalinan, penegasan serta kaitan motif dengan hiasan.",
+                     "Satu pembaikan, balutan kemas, dua istilah seni dan satu kaitan dengan hiasan tradisional.",
+                     "Beri kad contoh jalinan dan penegasan; murid yang bersedia bandingkan motif yang sama pada dua bahan."),
+                41: ("Murid merancang galeri tiga karya beserta kapsyen, pelan dan promosi.",
+                     "Tiga karya, dua kapsyen tepat, pelan laluan lapang dan poster ringkas.",
+                     "Beri templat kapsyen dan pelan; murid yang bersedia cadang urutan karya untuk pengunjung."),
+                42: ("Murid mempamerkan karya, membuat apresiasi dan mengurus pemulangan bahan.",
+                     "Tiga karya dipamer dengan selamat, satu ulasan bahasa seni dan senarai semak lengkap.",
+                     "Beri kad pemula ulasan; murid yang bersedia cadangkan satu perubahan untuk pameran seterusnya."),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
