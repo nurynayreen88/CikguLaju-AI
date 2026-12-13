@@ -41,5 +41,53 @@ class TestSerialPreflights(unittest.TestCase):
         self.assertIn('os.environ.get("CIKGULAJU_KP2027_FULL_PREFLIGHT") == "1"',startup)
         self.assertEqual(startup.count("full=_kp2027_full_preflight"),4)
 
+    def test_ppki_startup_checks_all_words_but_bounds_shared_converter(self):
+        import ast
+        from pathlib import Path
+        startup = (Path(__file__).resolve().parents[1] / "tools/run_web_production.py").read_text()
+        original = next(n for n in ast.parse(startup).body
+                        if isinstance(n, ast.FunctionDef) and n.name == "_reviewed_ppki_smoke")
+        # Execute the actual startup control flow with in-memory samples.
+        # Only imports, fixture construction and logging/validation dependencies
+        # are replaced; the document dispatch, skip, budget and retry are unchanged.
+        loop = next(n for n in original.body if isinstance(n, ast.For)
+                    and isinstance(n.target, ast.Tuple) and len(n.target.elts) == 5)
+        loop.iter = ast.parse(repr([(subject, 4, "1", "001", subject) for subject in ("a","b","c")]),
+                              mode="eval").body
+        setup = [n for n in original.body if isinstance(n, ast.Assign)
+                 and any(isinstance(t, ast.Name) and t.id in {"full_pdf_audit", "pdf_slots"} for t in n.targets)]
+        function = ast.FunctionDef(name="run_probe", args=original.args,
+                    body=[*setup, loop], decorator_list=[])
+        if hasattr(function, "type_params"):
+            function.type_params = []
+        tree = ast.fix_missing_locations(ast.Module(body=[function], type_ignores=[]))
+        from unittest.mock import patch
+        from types import SimpleNamespace
+        import os
+        import sys
+        for full in (False, True):
+            for fail in (False, True):
+                calls, sleeps = [], []
+                def document(s, fmt):
+                    calls.append((s["subject"], fmt))
+                    if fail and fmt == "pdf":
+                        raise TimeoutError()
+                    return object()
+                reviewed = SimpleNamespace(
+                    enabled=lambda s: True, document=document, bm_bbm_title=lambda *s: None,
+                    local_catalog=lambda *s: [{"value":"1","lessons":[{"value":"001"}]}])
+                scope = {"reviewed": reviewed, "os": os, "sleep": sleeps.append, "print": lambda *a, **k: None}
+                palette = SimpleNamespace(enabled=lambda: False, subject_color=lambda code: None)
+                with patch.dict(sys.modules, {"web.rph_subject_palette": palette}), patch.dict(
+                    os.environ, {"CIKGULAJU_PPKI_REVIEW_FULL_PDF_PREFLIGHT": "1" if full else "0"}
+                ):
+                    exec(compile(tree, "<startup-pdf-budget>", "exec"), scope)
+                    scope["run_probe"]()
+                self.assertEqual([code for code, fmt in calls if fmt == "word"], ["a","b","c"])
+                pdfs = [code for code, fmt in calls if fmt == "pdf"]
+                self.assertEqual(pdfs, (["a"]*3+["b"]*3+["c"]*3) if full and fail
+                                 else ["a","b","c"] if full else ["a"])
+                self.assertEqual(len(sleeps), 6 if full and fail else 0)
+
 if __name__=="__main__":
     unittest.main()
