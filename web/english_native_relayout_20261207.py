@@ -3393,6 +3393,356 @@ _Y2_EDITORIAL.update({133: {'pin': '0e1e84fa50be47bfee5611df32d1df389efa4fcdac2f
        'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                      '____________________.'}})
 
+_Y2_EDITORIAL.update({145: {'pin': 'b34ac7e79e7d692971d9e0c77344c41c0fbf241870828139573a9fa8375cead2',
+       'steps': [['1. Read the mini-text and model naming one unscored item rather than composing a rhyme.',
+                  '2. Pupils note interesting things or actions with three picture tokens.'],
+                 ['1. Ask pairs to recall three interests without reading a model answer.',
+                  '2. Pupils name three, then cover the printed words and spell kite, bag, hat and sea with '
+                  'pictures.'],
+                 ['1. Check three named interests and four familiar spellings separately.',
+                  '2. Pupils name the interests and hand in their four spellings.']],
+       'prior': 'Original text: Zaf sees a kite by a blue bag. He puts his hat beside a shell. His sister runs '
+                'to the sea.',
+       'diff': 'Preview pictures; extend by naming an interesting action and saying why.',
+       'materials': 'Short original text, scene cards, four guide pictures.',
+       'opening': 'Guess a beach object from a picture fragment.',
+       'closure': 'Share the detail most pupils remembered.',
+       'titles': ['Activity 1 — Choose interesting details', 'Activity 2 — Spell words from the text'],
+       'objectives': 'Pupils name three interesting things or actions from a short text and spell four '
+                     'familiar words in guided writing.',
+       'criteria': 'Three relevant named interests and four accurate familiar-word spellings.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 146: {'pin': '467a8908e4e64fc1ddef3402e6641cc9f80f53053ccfbe415947537b58d864b5',
+       'steps': [['1. Use p.114 for a weather icon warm-up, then model finding one exact detail in a practice '
+                  'sentence.',
+                  '2. Pupils underline the short phrase that supports their answer.'],
+                 ['1. Give prompts on morning temperature, sunshine, noon cloud, afternoon rain and hat '
+                  'colour.',
+                  '2. Pupils locate five details, then cover the passage and spell hot, sun, rain and hat with '
+                  'visual support.'],
+                 ['1. Check four of five text details and all four spellings separately.',
+                  '2. Pupils submit the text evidence and the spelling slip.']],
+       'prior': 'Original text: At the beach it is hot and sunny in the morning. A cloud comes at noon. It '
+                'rains in the afternoon. Amir has a red hat.',
+       'diff': 'Use one line at a time; extend with an extra weather clue.',
+       'materials': 'SB p.114 weather symbols, new weather text and five questions.',
+       'opening': 'Identify the sunny, rainy and cloudy symbols.',
+       'closure': 'Show one phrase that reveals a change in weather.',
+       'titles': ['Activity 1 — Locate details in a weather text',
+                  'Activity 2 — Spell four familiar weather words'],
+       'objectives': 'Pupils locate four of five details in a short weather text and spell four familiar '
+                     'words.',
+       'criteria': 'Four correct reading details and four accurate guided spellings.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 147: {'pin': 'be0430cd35f36666648293659a118d6aa7c2ca4db6c06288bd671af10e23b586',
+       'steps': [['1. Model planning one day using a date or day label and a weather picture from a practice '
+                  'example.',
+                  '2. Pupils choose three weather observations and place one in each plan box.'],
+                 ['1. Model adding a missing capital and full stop before writing a clear final version.',
+                  '2. Pupils draft one simple sentence per day, then correct and rewrite each sentence.'],
+                 ['1. Check three final sentences against the plan and draft; check capitals and stops in all '
+                  'three.',
+                  '2. Pupils submit their planning strip and original draft alongside the diary.']],
+       'prior': 'SB p.115 weather postcards and diary project give the writing model; use an original local '
+                'three-day record.',
+       'diff': 'Use one sentence starter; extend by adding a suitable simple detail.',
+       'materials': 'SB p.115, three weather icons and a draft strip.',
+       'opening': 'Look at the weather postcards and say what one picture suggests.',
+       'closure': 'Show a corrected sentence and explain one punctuation choice.',
+       'titles': ['Activity 1 — Plan a short weather diary', 'Activity 2 — Draft and check punctuation'],
+       'objectives': 'Pupils plan, draft and write three diary sentences and use capital letters and full '
+                     'stops appropriately.',
+       'criteria': 'Three planned and revised sentences with accurate initial capitals and final full stops.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 148: {'pin': 'a3e8db6d2b2423c2e8ee974e5093f151179ab7b57a0bc810ac26dacd34e3d245',
+       'steps': [['1. Model how one picture helps resolve a short spoken message in an unscored practice '
+                  'scene.',
+                  '2. Pupils identify the clue and explain or point to the sensible action.'],
+                 ['1. Give three original short action messages with scene clues, then two different classroom '
+                  'directions with props.',
+                  '2. Pupils choose three intended messages and follow two directions using the supplied icons '
+                  'or materials.'],
+                 ['1. Record at least two accurate clue-based interpretations and two correctly followed '
+                  'directions separately.',
+                  '2. Pupils show the relevant clue and demonstrate both requested actions.']],
+       'prior': 'SB p.116 shows a beach/ice-cream sequence with a bicycle and helmet; original messages are '
+                'separate.',
+       'diff': 'Offer two distinct picture options; extend by interpreting a new cue without replay.',
+       'materials': 'SB p.116 scene illustrations and three classroom action icons.',
+       'opening': 'Choose one picture and guess what a character will do next.',
+       'closure': 'Ask pupils which picture clue changed a first guess.',
+       'titles': ['Activity 1 — Infer a message from a visual clue',
+                  'Activity 2 — Follow supported action instructions'],
+       'objectives': 'Pupils use visual clues to interpret three short spoken messages and follow two '
+                     'supported classroom instructions.',
+       'criteria': 'At least two correct visual-clue interpretations and two correct classroom responses.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 149: {'pin': '6a9f9773cb6e54a4f037ac8522683bac3f53c1ccb3eed35bfa1c2d0b78d86fb2',
+       'steps': [['1. Model describing one practice item using a clear object word and one distinguishing '
+                  'feature.',
+                  '2. Pupils point to the picture that matches the description rather than a preferred item.'],
+                 ['1. Give partners different cards so each pupil gives three features or descriptions about '
+                  'their objects.',
+                  '2. Pupils swap roles, then listen to two new short descriptions and select the exact colour '
+                  'or size they hear.'],
+                 ['1. Record three intelligible object descriptions and two accurate listening detail choices.',
+                  '2. Pupils give their descriptions and mark the two responses individually.']],
+       'prior': 'Use two contrast sets: beach ball, bucket, kite; colours and sizes can be changed between '
+                'sets.',
+       'diff': 'Provide a feature icon bank; extend by describing a similar object without naming it.',
+       'materials': 'Three original beach-object cards and two distinct listening choices.',
+       'opening': 'Hold up two objects with different shapes.',
+       'closure': 'Ask which clue made one object easier to identify.',
+       'titles': ['Activity 1 — Describe an object so someone can find it',
+                  'Activity 2 — Listen for details in a new description'],
+       'objectives': 'Pupils describe three beach objects with suitable words and identify two details from '
+                     'supported spoken sentences.',
+       'criteria': 'Three clear object descriptions and two accurate listening details.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 150: {'pin': '7c95da6433731b5e795d53497b5b80bf2cbdcdbd0cdd3aab4cd26687402b577e',
+       'steps': [["1. Read the four lines with expressive rhythm and model one pause, not the pupils' whole "
+                  'turn.',
+                  '2. Pupils practise four lines with a partner using picture cues.'],
+                 ['1. Reread the rhyme and ask what things or actions pupils found interesting.',
+                  '2. Pupils choose and name two details using different pictures, then perform the four '
+                  'lines.'],
+                 ['1. Record four intelligible expressive lines and two relevant things or actions from the '
+                  'rhyme.',
+                  '2. Pupils recite and name their choices individually.']],
+       'prior': 'Original rhyme: A yellow kite flies high. / A silver fish swims by. / Small shells shine by '
+                'the sea. / A wave rolls close to me.',
+       'diff': 'Use a gentle clap cue; extend by explaining why a chosen detail interests them.',
+       'materials': 'Original rhyme, action pictures and three picture tokens for naming interests.',
+       'opening': 'Show a kite picture and tap a steady beat.',
+       'closure': 'Share a favourite detail from the rhyme.',
+       'titles': ['Activity 1 — Hear and perform a seaside rhyme',
+                  'Activity 2 — Name interesting details in a text'],
+       'objectives': 'Pupils perform four lines and name two things or actions of interest in the rhyme.',
+       'criteria': 'Four intelligible rhythmic lines and two relevant named interests.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 151: {'pin': '32dab08a517e7776cd13ebb23f8bfa60fede97dac8593db1df9ac243b46857e1',
+       'steps': [['1. Use one p.117 image as a review cue, then model finding a detail in an unscored practice '
+                  'line.',
+                  '2. Pupils point to the exact word or phrase that supports their answer.'],
+                 ["1. Give four prompts on Sam's action, sister's action, bucket colour and the other item.",
+                  '2. Pupils find four printed answers; they then locate kite, bucket, book and sandcastle and '
+                  'sort by whether it can be carried.'],
+                 ['1. Check the four details and the four dictionary selections/sorts, separating reading from '
+                  'dictionary use.',
+                  '2. Pupils show one dictionary entry and submit both sets of findings.']],
+       'prior': 'SB p.117 is the Unit 9 quiz. New text: Sam builds a sandcastle. His sister paints a kite. '
+                'Their father has a blue bucket and a book.',
+       'diff': 'Offer alphabet tabs; extend by adding a new word to a clearly named category.',
+       'materials': 'SB p.117 quiz pictures; new print strip and a simple picture dictionary.',
+       'opening': 'Review the beach pictures on the quiz page.',
+       'closure': 'Have one pupil name the category that helped them find a word.',
+       'titles': ['Activity 1 — Find details in a printed review text',
+                  'Activity 2 — Use a picture dictionary to sort words'],
+       'objectives': 'Pupils locate four specific details and use a picture dictionary to find and categorise '
+                     'four beach words.',
+       'criteria': 'Four accurate reading details and four correctly found and categorised words.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 152: {'pin': 'b7178f05d17af42d97405ec4e97e921467dd9396af8fba6b7f07541fdf56ea62',
+       'steps': [['1. Model planning an original quiz question and a full answer with a capital and full stop.',
+                  '2. Pupils organise four themes and rehearse one question-answer pair.'],
+                 ['1. Guide drafting four short review questions and writing a complete answer below each.',
+                  "2. Pupils distinguish the question mark from the answer's full stop, then revise four "
+                  'answer sentences and keep the quiz for L153.'],
+                 ['1. Check four planned and revised answer sentences for capitals and full stops; keep the '
+                  'questions as support.',
+                  '2. Pupils hand in the plan, marked draft and four final answer sentences.']],
+       'prior': 'Lesson 153 quiz uses four original Unit 9 themes: action, location, weather and object. Score '
+                'capitals/full stops in answer sentences.',
+       'diff': 'Provide one question and answer frame; extend by adding a fresh themed question.',
+       'materials': 'Four theme cards, planning strip and quiz answer sheet.',
+       'opening': 'Ask a practice quiz question about a beach activity.',
+       'closure': 'Share one punctuation difference between a question and its answer.',
+       'titles': ['Activity 1 — Plan the review answer sheet',
+                  'Activity 2 — Draft questions and punctuate answers'],
+       'objectives': 'Pupils plan, draft and write four review answer sentences and punctuate them with '
+                     'capitals and full stops.',
+       'criteria': 'Four planned and revised answer sentences with accurate initial capitals and full stops.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 153: {'pin': 'dbdaf0d807cd0712639fa006095029d4f46c6a454285fb33a0ad06828eda6de4',
+       'steps': [['1. Model listening for the question word before looking at the picture options.',
+                  '2. Pupils practise one supported question and indicate the answer independently.'],
+                 ['1. Hold the four-question oral review, then read four different statements about the new '
+                  'beach picture.',
+                  '2. Pupils answer four questions and record four colour, object, location or number details '
+                  'on a separate strip.'],
+                 ['1. Check at least three of four supported question answers and at least three of four '
+                  'specific details separately.',
+                  '2. Pupils hand in both evidence strips before checking team answers.']],
+       'prior': 'Use four short questions drafted in L152 and four new details from a teacher-read beach '
+                'scene.',
+       'diff': 'Offer a picture prompt and one repetition; extend by asking pupils to make a new question.',
+       'materials': 'L152 question cards, sheet with visual choices and a new illustration.',
+       'opening': 'Recall a practice question from L152.',
+       'closure': 'Share one question word that helped the class answer.',
+       'titles': ['Activity 1 — Listen to short review questions',
+                  'Activity 2 — Pick specific details from statements'],
+       'objectives': 'Pupils understand at least three of four supported questions and identify at least three '
+                     'of four stated details.',
+       'criteria': 'Three accurate supported question answers and three accurate listening details.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 154: {'pin': '9b9877f7c5ffb1ef53f44f3ba7cdfca5e9ee8f33fc71007fa48df9b25fb61111',
+       'steps': [['1. Model two distinguishing features and a polite request for a missing card.',
+                  '2. Pupils match a practice description to a card without guessing from a label.'],
+                 ['1. Give pairs separate cards so three descriptions are needed to build the correct kit.',
+                  '2. Pupils describe three objects and use one appropriate request to obtain a missing card '
+                  'or help locating it.'],
+                 ['1. Listen to three suitable descriptions and record one polite, genuine request per pupil.',
+                  '2. Pupils show their combined kit and repeat the request independently if evidence is '
+                  'unclear.']],
+       'prior': 'One partner holds the object cards and another holds the colours/sizes; both must ask for '
+                'what they need.',
+       'diff': 'Use a picture feature bank; extend by adding a second request that requires an action.',
+       'materials': 'Beach kit cards showing a towel, bottle, bucket, cap and kite; partner tray.',
+       'opening': 'Show a beach kit missing one useful item.',
+       'closure': 'Ask what help phrase worked well.',
+       'titles': ['Activity 1 — Describe objects in a beach kit',
+                  'Activity 2 — Ask for help in a real exchange'],
+       'objectives': 'Pupils describe three beach objects and use one polite phrase to request help.',
+       'criteria': 'Three clear object descriptions and one suitable request for help.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 155: {'pin': 'e093fa394ce0f8306d7f3b233d69a090cb8f7506d9524a678a04db1fa093d988',
+       'steps': [['1. Model a steady beat and one expressive line, then show a simple first-person '
+                  'introduction and a partner introduction.',
+                  '2. Pupils practise the beat and swap a true introductory detail with a partner.'],
+                 ['1. Give small groups rehearsal turns before each pupil speaks to an audience.',
+                  '2. Pupils introduce themselves and a partner with fixed phrases, then recite four rhyme '
+                  'lines intelligibly.'],
+                 ['1. Score four rhythmic lines and the two introductions separately; note use of cues.',
+                  '2. Each pupil speaks to the group and performs their own four lines.']],
+       'prior': 'Original rhyme: We pack our bags today. / We run out to play. / We watch the little boats. / '
+                'We wave as one boat floats.',
+       'diff': 'Use icons to cue the introductions; extend with one relevant audience question.',
+       'materials': 'Four picture cues, an original rhyme strip and partner name/ability prompts.',
+       'opening': 'Tap a beat and recall a greeting used in class.',
+       'closure': 'Share one line in a clear steady voice.',
+       'titles': ['Activity 1 — Rehearse a four-line action rhyme',
+                  'Activity 2 — Introduce yourself and a partner'],
+       'objectives': 'Pupils recite four expressive rhyme lines and introduce themselves and a partner using '
+                     'fixed phrases.',
+       'criteria': 'Four intelligible rhythmic lines and one clear introduction of self and partner.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 156: {'pin': '667901326e8698593cf6bcad1bf8cf7a25e02fdeca500e91c861d7c56fba9367',
+       'steps': [['1. Model how a practice question asks about what, who or where using one visual clue.',
+                  '2. Pupils point to an answer, then hear a second sample without reading it.'],
+                 ['1. Read five original sentences: reading at home, cycling at the park, drawing at a desk, '
+                  'playing football outside, singing with a friend.',
+                  '2. Pupils select the five activity pictures and answer two new supported short questions '
+                  'about a different scene.'],
+                 ['1. Mark at least four of five details and both question answers separately.',
+                  '2. Pupils submit activity choices and respond to the questions individually.']],
+       'prior': 'Free-time pictures show a park, home and playground. Two examples distinguish place and '
+                'activity.',
+       'diff': 'Replay a practice item; extend with a new listening scene.',
+       'materials': 'Five original activity scenes and two new question icons.',
+       'opening': 'Mime a free-time activity for others to guess.',
+       'closure': 'Name one listening clue that indicated a place.',
+       'titles': ['Activity 1 — Understand supported questions', 'Activity 2 — Listen for activity details'],
+       'objectives': 'Pupils understand two supported short questions and identify four of five details in '
+                     'spoken free-time sentences.',
+       'criteria': 'Two relevant supported answers and four correct listening detail choices.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 157: {'pin': 'b84c85d9e8dedef5ea13ddc91fa9bab9cfa7693b600089a6e7103e83f37c05d1',
+       'steps': [['1. Model describing one practice object by feature and position.',
+                  '2. Pupils find it on the card and explain which word helped them choose.'],
+                 ['1. Give pupils different room cards and guide three spoken descriptions of three objects.',
+                  '2. Pupils use object words and accurate features, then respond to two new supported '
+                  'questions about a room picture.'],
+                 ['1. Record three intelligible object descriptions and two relevant question answers.',
+                  '2. Each pupil describes objects and answers the two prompts without copying the partner.']],
+       'prior': 'Use original rooms showing a round clock, a wooden chair and a small lamp; location words '
+                'support the descriptions.',
+       'diff': 'Use picture and feature cues; extend by contrasting two similar objects.',
+       'materials': 'Old house room cards and two original teacher question prompts.',
+       'opening': 'Look behind a picture door and name one object.',
+       'closure': 'Share a description that identified the correct room.',
+       'titles': ['Activity 1 — Describe objects in an old house',
+                  'Activity 2 — Respond to two oral questions'],
+       'objectives': 'Pupils describe three objects in an old house and answer two simple questions.',
+       'criteria': 'three intelligible descriptions and two relevant answers.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 158: {'pin': 'f5fa21b3e7850642ef14511dbb4a7f97bce68328c428a0e36a1d311603629fe7',
+       'steps': [['1. Model rereading one practice phrase to decide between two similar clothes pictures.',
+                  '2. Pupils circle the key word in print and choose the matching picture.'],
+                 ['1. Give four printed clues and ask pupils to verify two matches with a second reading.',
+                  '2. Pupils reread phrases, explain the match, then set the text aside and answer two '
+                  'supported spoken clothing questions.'],
+                 ['1. Check two genuine rereading explanations and two separately answered oral questions.',
+                  '2. Pupils show the phrases and respond to the newly spoken questions individually.']],
+       'prior': 'New clues in print compare a red shirt, a yellow dress, two black shoes and a blue hat.',
+       'diff': 'Offer two contrasting pictures per item; extend by finding an extra phrase that resolves a '
+               'close choice.',
+       'materials': 'Four printed clue strips, clothing icons and two fresh teacher question cards.',
+       'opening': 'Show two similar clothes pictures and ask what differs.',
+       'closure': 'Have pupils share a word they used after rereading.',
+       'titles': ['Activity 1 — Reread clothing clues', 'Activity 2 — Answer supported spoken questions'],
+       'objectives': 'Pupils reread two short clothing phrases to clarify their meanings and understand two '
+                     'supported oral questions.',
+       'criteria': 'Two explanations based on rereading and two relevant answers to the spoken questions.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 159: {'pin': '1b3deb95d08bf10e10ef538651bffaf72f65cc0c4ccdf84ccfbccaf3e8b3295d',
+       'steps': [['1. Model collecting three different robot ideas before writing any full sentences.',
+                  '2. Pupils label one feature, movement and job from their own robot idea.'],
+                 ['1. Model editing a lower-case starting letter and missing stop in a separate practice text.',
+                  '2. Pupils draft three sentences from their planner and revise before writing a clean final '
+                  'description.'],
+                 ['1. Check three finished sentences against the planner and mark each capital and full stop '
+                  'separately.',
+                  '2. Pupils hand in all three evidence stages and identify one real correction.']],
+       'prior': 'Use a robot design strip with a body feature, a movement and a job.',
+       'diff': 'Use an icon organiser; extend by adding one new feature with accurate punctuation.',
+       'materials': 'Three-column robot planner, two practice error cards and a writing strip.',
+       'opening': 'Name one useful job a robot could do.',
+       'closure': 'Share one edit that made a sentence clearer.',
+       'titles': ['Activity 1 — Plan a useful robot', 'Activity 2 — Revise sentences for capitals and stops'],
+       'objectives': 'Pupils plan, draft and write three robot sentences using capital letters and full stops '
+                     'appropriately.',
+       'criteria': 'Three finished sentences supported by a plan and draft, with correct capital letters and '
+                   'full stops.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 160: {'pin': 'a77725327213861678accffe73e21a2c44744d98f8c6c68fe7f1d999b65ae001',
+       'steps': [['1. Model a fixed phrase for self and one for introducing another person, using a true '
+                  'detail.',
+                  "2. Pupils collect their partner's name and practise in front of one pair."],
+                 ['1. Model rhythm on one prepared line, then let pairs rehearse the whole original rhyme '
+                  'privately.',
+                  '2. Each pupil introduces themselves and the partner to a small audience and performs four '
+                  'lines.'],
+                 ['1. Record both introductions and four intelligible rhythmic lines independently rather than '
+                  'scoring a group chorus.',
+                  '2. Pupils speak to the audience and then recite, taking turns to listen.']],
+       'prior': 'Original rhyme: Here is our beach today. / We watch the waves at play. / We see the boats go '
+                'by. / We wave and say goodbye.',
+       'diff': 'Use visual prompts, not a whole speech; extend by responding to a simple audience greeting.',
+       'materials': 'Partner cue cards, four original rhyme pictures and a speaking checklist.',
+       'opening': 'Greet the group and find one familiar beach picture.',
+       'closure': 'End with a clear, expressive reading of the last line.',
+       'titles': ['Activity 1 — Introduce self and partner', 'Activity 2 — Perform the final rhyme'],
+       'objectives': 'Pupils introduce themselves and a partner using fixed phrases, then perform four lines '
+                     'of a teacher-created beach rhyme with expression.',
+       'criteria': 'A clear self-and-partner introduction and four intelligible expressive rhyme lines.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
