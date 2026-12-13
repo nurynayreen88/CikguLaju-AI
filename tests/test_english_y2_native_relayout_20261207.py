@@ -1,4 +1,6 @@
 from io import BytesIO
+import hashlib
+import json
 from pathlib import Path
 import subprocess
 import tempfile
@@ -34,6 +36,65 @@ class EnglishY2NativeRelayout(unittest.TestCase):
         self.q={"year":"2","subject":"ENGLISH","unit":row["unit"],"lesson":row["token"],
                 "teacher_class":"2 Bestari","teacher_date":"2027-01-18",
                 "teacher_start":"08:00","teacher_end":"09:00","teacher_students":"29"}
+
+    def test_reviewed_four_table_uses_exact_source_and_keeps_pupil_evidence(self):
+        d=Document()
+        d.add_paragraph("DAILY LESSON PLAN")
+        head=d.add_table(rows=1, cols=2)
+        meta={"Subject":"English","Year / Form":"Year 2","Topic":"My school"}
+        teacher={"Class":"2 Bestari","Date":"18 January 2027","Day":"Monday",
+                 "Time":"8:00 am - 9:00 am","Number of Pupils":"29"}
+        for group, cell in zip((meta, teacher), head.rows[0].cells):
+            for i,(name,value) in enumerate(group.items()):
+                line=cell.add_paragraph() if i else cell.paragraphs[0]
+                line.add_run(f"{name}\t{value}")
+        body=d.add_table(rows=0, cols=2)
+        source={k:f"Original {k}" for k in sorted(relayout._META-set(meta)-set(teacher))}
+        source["Teaching and Learning Materials"]="Workbook p.12"
+        source["Success Criteria"]="Name two school objects independently."
+        for label,value in source.items():
+            a,b=body.add_row().cells
+            a.text,b.text=label,value
+        grid=d.add_table(rows=1, cols=3)
+        for c,v in zip(grid.rows[0].cells,("Phase","Teaching and Learning Activities","Notes")):
+            c.text=v
+        main="Activity 1 — Model words\n**Teacher:** Model\nActivity 2 — Practise together"
+        for name,value in zip(relayout._PHASES,("Show the picture.",main,"Recap two words.")):
+            a,b,c=grid.add_row().cells
+            a.text,b.text,c.text=name,value,""
+        footer=d.add_table(rows=0, cols=2)
+        for label in relayout._FOOTER:
+            a,b=footer.add_row().cells
+            a.text,b.text=label,""
+        raw=json.dumps({**meta,**source},ensure_ascii=False,sort_keys=True)
+        pin=hashlib.sha256((raw+main).encode()).hexdigest()
+        steps=[("1. Teacher: Model two words.","2. Pupils: Repeat them."),
+               ("1. Teacher: Hold up a picture.","2. Pupils: Name the object."),
+               ("1. Teacher: Show the final pair.","2. Pupils: Name both without prompts.")]
+        recipe={"pin":pin,"prior":"Familiar school objects","diff":"Give picture cues as needed.",
+                "steps":steps}
+        selection={"subject":"ENGLISH","source":"existing-standalone-rph",
+                   "year":2,"selection":"e-2-001",
+                   "teacher":{"reflection":"Teacher reflection exactly as entered."}}
+
+        def render(chosen):
+            out=BytesIO()
+            d.save(out)
+            return relayout.reformat(out.getvalue(),chosen)
+
+        with patch.dict(relayout._Y2_EDITORIAL,{1:recipe}):
+            reviewed=Document(render(selection))
+            text=" ".join(c.text for t in reviewed.tables for r in t.rows for c in r.cells)
+            for phrase in ("2 Bestari","Workbook p.12",source["Main Learning Standard"],
+                           source["Success Criteria"],steps[-1][1],
+                           "Teacher reflection exactly as entered."):
+                self.assertIn(phrase,text)
+            self.assertNotIn("**Teacher:**",text)
+            with self.assertRaises(ValueError):
+                render({**selection,"selection":"e-2-002"})
+            body.cell(0,1).text="A changed source value"
+            with self.assertRaisesRegex(ValueError,"source changed"):
+                render(selection)
 
     def test_authenticated_delivery_keeps_native_content(self):
         calls=[]
