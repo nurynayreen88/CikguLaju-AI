@@ -1172,6 +1172,67 @@ _Y5_STAGE_025_032 = {25: ('Guru paparkan dua contoh kemasan dengan ruang bulan y
       'Guru semak dua zon dapat dibezakan dan ruang gambar tidak tertutup.',
       'Murid tunjuk pola yang terhasil dan catat satu kemasan untuk sesi seterusnya.')}
 
+_Y5_STAGE_033_042 = {33: ('Guru tunjuk lipatan penyangga bingkai dan tempat foto berdasarkan BT ms 72–73.',
+      'Murid semak panel kering dan tanda lipatan di belakang tanpa menutup pola.',
+      'Murid tampal foto atau gambar sendiri dan bentuk penyangga pada garisan.',
+      'Murid letak bingkai di atas meja dan kukuhkan satu lipatan yang longgar.',
+      'Pasangan periksa bingkai dan tunjuk satu kesan jalinan serta warna.',
+      'Guru semak bingkai berdiri sendiri; murid jelaskan satu pembaikan.'),
+ 34: ('Guru tunjuk dua arca stabail kucing dan bezakan bentuk daripada rupa rata.',
+      'Murid tunjuk badan, ekor dan bahagian yang bersentuhan dengan tapak.',
+      'Murid lakar kucing dari depan dan sisi dengan menonjolkan bentuk badan.',
+      'Murid letak model ringan pada dua tapak kad dan perhatikan perubahan imbangan.',
+      'Murid tunjuk dua lakaran dan nyatakan tapak yang paling stabil.',
+      'Guru semak bentuk yang dilakar dan alasan berdasarkan perbandingan tapak.'),
+ 35: ('Guru tunjuk kedudukan arca di tengah serta berhampiran tepi tapak.',
+      'Murid jangka susunan yang lebih stabil dan nyatakan sebab sebelum menguji.',
+      'Murid uji komponen kucing prapotong pada dua bentuk tapak tanpa gam.',
+      'Murid pilih tapak dan lakar pandangan sisi dengan titik cantuman bertanda.',
+      'Pasangan semak sama ada lokasi cantuman sepadan dengan lakaran.',
+      'Guru semak dua percubaan dan satu lakaran; murid terangkan pilihan tapak.'),
+ 36: ('Guru tunjuk susunan kaki, badan dan ekor serta cara menggunakan gam sejuk.',
+      'Murid susun komponen prapotong secara longgar mengikut pelan sebelum melekat.',
+      'Murid cantum komponen mengikut aturan dan letakkan arca pada tapak rata.',
+      'Murid periksa arca berdiri sendiri dan ubah satu bahagian yang senget.',
+      'Guru perhatikan arca berdiri selama sepuluh saat selepas cantuman stabil.',
+      'Murid tunjuk titik cantuman yang dibaiki dan terangkan perubahannya.'),
+ 37: ('Guru tunjuk peranan tapak berlapis serta kesan hiasan ringan pada imbangan.',
+      'Murid cuba susunan lapisan dan tandakan pusat pada tapak kad.',
+      'Murid lekat lapisan, kukuhkan arca di tengah dan tambah kemasan ringan.',
+      'Murid semak semula kestabilan dan baiki satu sambungan atau tepi.',
+      'Pasangan huraikan dua daripada bentuk, imbangan dan jalinan pada arca.',
+      'Guru semak hiasan tidak mengganggu tapak; murid catat satu pembaikan.'),
+ 38: ('Guru tunjuk rupa organik kemboja, mempulur dan benang pada BT ms 82–85.',
+      'Murid bezakan urutan lapisan dengan menunjuk kain, kad dan benang.',
+      'Murid lakar motif kemboja dan uji dua susunan benang pada kad prapotong.',
+      'Murid pilih susunan yang menampakkan jalinan timbul dan kontra warna.',
+      'Murid label kain, mempulur dan benang pada sampel pilihan.',
+      'Guru semak dua contoh susunan dan sebab pilihan murid.'),
+ 39: ('Guru tunjuk cara memasang mempulur serta menggunakan jarum tumpul pada lubang sedia ada.',
+      'Murid padankan kad motif dengan lakaran, kemudian pilih arah susunan benang.',
+      'Murid cantum kad motif pada bahan dasar dan susun benang menutupi satu kelopak.',
+      'Murid rapatkan susunan tanpa menarik bahan dasar hingga berkedut.',
+      'Guru semak satu kelopak dan urutan bahan; murid tunjuk cara menyimpan alat.',
+      'Murid jelaskan satu langkah keselamatan dan tanda tempat sambungan berikutnya.'),
+ 40: ('Guru tunjuk contoh tepi tekat kemas dan cara menyembunyikan hujung benang.',
+      'Murid kenal pasti satu kelopak atau tepi motif yang masih belum siap.',
+      'Murid lengkapkan kelopak, kukuhkan hujung benang dan kemas latar.',
+      'Murid pamer tekat dan tunjuk bahagian yang menampakkan kesan timbul.',
+      'Pasangan ulas jalinan atau kontra dan cadangkan satu pembaikan kecil.',
+      'Murid baiki satu bahagian dan kaitkan corak dengan satu kegunaan hiasan tradisional.'),
+ 41: ('Guru tunjuk contoh pelan Projek Penggal Dua dari BT ms 46–49 dan terangkan laluan pelawat.',
+      'Murid pilih tema galeri dan bahagikan tugas menyusun ruang, merekod serta menyambut.',
+      'Murid pilih karya daripada dua teknik yang berbeza dan tulis kapsyen bagi kedua-duanya.',
+      'Murid lukis pelan lokasi, tandakan tempat bagi arca stabil dan siapkan bahan promosi ringkas.',
+      'Kumpulan lain uji aturan laluan dengan simulasi meja dan beri satu cadangan.',
+      'Guru semak dua kapsyen, pelan selamat dan pembahagian tugas sebelum pelan dimuktamadkan.'),
+ 42: ('Guru tunjuk cara memeriksa kapsyen, ruang meja dan inventori sebelum pameran dibuka.',
+      'Murid padankan karya dengan kapsyen dan letak arca jauh dari tepi meja.',
+      'Murid menyambut pelawat dan menunjukkan dua teknik berbeza pada karya sebenar.',
+      'Murid menulis satu ulasan pelawat dan gunakan satu soalan untuk meminta penjelasan.',
+      'Guru semak dua penerangan teknik dan kad ulasan, kemudian murid kemas mengikut peranan.',
+      'Murid semak bilangan karya sebelum menyimpan dan nyatakan satu cadangan pameran akan datang.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1760,6 +1821,23 @@ def _plan(year,n,root):
             if n in (30,31,32):
                 candidate["materials"] = "Buku Teks, cat air tidak toksik, pipet plastik, kertas tebal, alas dan templat panel"
                 candidate["safety"] = "Gunakan cat air dengan pipet plastik, tanpa lilin atau bahan panas. Jangan gunakan pipet dengan mulut."
+        if year == 5 and n in _Y5_STAGE_033_042:
+            lines = _Y5_STAGE_033_042[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                33: ('Murid memasang bingkai titisan dan menerangkan dua kesan seni.', 'Bingkai tegak, satu pembaikan dibuat serta jalinan dan warna diterangkan.', 'Beri templat lipatan; murid yang bersedia banding dua kedudukan penyangga.'),
+                34: ('Murid memerihal bentuk dan imbangan arca stabail kucing.', 'Dua lakaran dari sudut berbeza dan satu pilihan tapak beralasan.', 'Beri kad bentuk kucing; murid yang bersedia banding dua susunan badan.'),
+                35: ('Murid merancang kedudukan arca dan cantuman bagi tapak stabail.', 'Dua percubaan tapak, satu lakaran sisi dan titik cantuman ditanda.', 'Beri tapak bertanda; murid yang bersedia laras kedudukan untuk menambah kestabilan.'),
+                36: ('Murid membina arca stabail kucing daripada komponen prapotong.', 'Komponen lengkap, arca berdiri sepuluh saat dan satu cantuman diperiksa.', 'Beri bahagian berlabel; murid yang bersedia jelaskan fungsi tapak yang lebih lebar.'),
+                37: ('Murid mengemas arca stabail dan mengulas kesan bentuk serta imbangan.', 'Tapak berlapis stabil, satu pembaikan dibuat dan dua istilah seni digunakan.', 'Beri lapisan besar; murid yang bersedia banding dua hiasan ringan.'),
+                38: ('Murid meneroka rupa motif kemboja dan kesan benang hias di atas mempulur.', 'Dua susunan benang, tiga bahagian berlabel dan satu sebab memilih corak.', 'Beri motif prapotong; murid yang bersedia banding dua warna latar.'),
+                39: ('Murid menghasilkan bahagian awal tekat dengan benang di atas mempulur.', 'Satu kelopak dihias, aturan bahan tepat dan satu amalan selamat ditunjukkan.', 'Beri bahan berlubang sedia ada; murid yang bersedia capai susunan benang sekata.'),
+                40: ('Murid mengemas motif tekat dan mengaitkannya dengan hiasan tradisional.', 'Hujung benang kemas, satu pembaikan dan satu kegunaan hiasan diterangkan.', 'Beri kad soalan; murid yang bersedia terangkan kesan menukar warna latar.'),
+                41: ('Murid menyediakan pelan pameran untuk karya daripada teknik yang berlainan.', 'Laluan lapang, dua kapsyen tepat dan pembahagian tugas direkod.', 'Beri templat pelan; murid yang bersedia cadang kedudukan alternatif untuk arca.'),
+                42: ('Murid mengendalikan pameran, mengulas karya dan menyimpan bahan.', 'Dua teknik diterangkan, satu ulasan direkod dan inventori akhir disemak.', 'Beri kad fasilitator; murid yang bersedia cadang sebab di sebalik perubahan pameran.'),
+            }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
