@@ -765,6 +765,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <section id="admin-transisi-orders" class="teacher-timetable-section" aria-labelledby="admin-transisi-heading">
  <h4 id="admin-transisi-heading">ZIP Transisi</h4>
  <p>Resit RM10 disemak berasingan daripada bayaran Rakan Pembangun.</p>
+ <label for="admin-transisi-status">Status bayaran ZIP Transisi</label>
+ <select id="admin-transisi-status"><option value="pending">Menunggu</option><option value="approved">Disahkan</option><option value="rejected">Ditolak</option></select>
  <p id="admin-transisi-review-status" role="status" aria-live="polite"></p>
  <div id="admin-transisi-review-content"></div>
 </section>
@@ -4700,7 +4702,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=menu-akses-20261213"></script>
-<script src="/assets/admin-usage.js?v=transisi-dua-semak-20261213"></script>
+<script src="/assets/admin-usage.js?v=transisi-status-20261213"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
 <script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
