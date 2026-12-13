@@ -70,3 +70,70 @@ class ReviewedRBT(unittest.TestCase):
         doc.save(stream)
         with self.assertRaises(ValueError):
             rbt.personalize(stream.getvalue(), {**fields,"class":"4 A"})
+
+    def test_reviewed_header_alignment_blank_and_filled_word_pdf(self):
+        from io import BytesIO
+        from docx import Document
+        from docx.shared import Pt
+
+        def fixture(subject,unit):
+            doc=Document()
+            header=doc.add_table(rows=1,cols=2)
+            left,right=header.rows[0].cells
+            left.text=subject
+            left.paragraphs[0].runs[0].bold=True
+            for line in ("Tahun 5",unit,"Tajuk: Latihan"):
+                left.add_paragraph(line)
+            right.text="Maklumat Kelas"
+            for field in ("Kelas","Tarikh","Hari","Masa","Bil. Murid"):
+                right.add_paragraph(field+": ___________")
+            body=doc.add_table(rows=1,cols=2)
+            body.cell(0,0).text="Refleksi"
+            body.cell(0,1).text="_____ murid menguasai."
+            body.cell(0,1).add_paragraph("_____ murid belum menguasai.")
+            data=BytesIO();doc.save(data)
+            return data.getvalue()
+
+        blank={"class":"","date":"","time":"","students":"","reflection":""}
+        full={**blank,"class":"5 Bestari","date":"2027-02-03","time":"9:00 – 10:00","students":"27"}
+        for sub,unit in (("Reka Bentuk dan Teknologi","Unit 1: Teknologi"),("Pendidikan Muzik","Unit: Kami Suka Sayur")):
+            raw=fixture(sub,unit)
+            def asset(fmt):
+                self.assertEqual(fmt,"docx")
+                return raw
+            with self.subTest(subject=sub),patch.object(rbt,"_office_pdf",return_value=b"%PDF-test") as converter:
+                rbt._blank_aligned_pdf.cache_clear()
+                self.addCleanup(rbt._blank_aligned_pdf.cache_clear)
+                for fields in (blank,full):
+                    a=rbt.format_reviewed_document(asset,fields,"word").getvalue()
+                    self.assertEqual(rbt.format_reviewed_document(asset,fields,"pdf").getvalue(),b"%PDF-test")
+                    p=rbt.format_reviewed_document(asset,fields,"pdf")
+                    if fields is blank:
+                        self.assertEqual(converter.call_count,1)
+                    w=Document(BytesIO(a))
+                    left,right=w.tables[0].rows[0].cells
+                    self.assertEqual([x.text for x in left.paragraphs],["Subjek\t: "+sub,"Tahun\t: 5",unit.replace(":","\t:",1),"Tajuk\t: Latihan"])
+                    self.assertTrue(left.paragraphs[0].runs[0].bold)
+                    for cell,skip,pt in ((left,0,52),(right,1,58)):
+                        for row in cell.paragraphs[skip:]:
+                            self.assertEqual(row.paragraph_format.tab_stops[0].position,Pt(pt))
+                    v=[x.text for x in right.paragraphs[1:]]
+                    if fields is blank:
+                        self.assertEqual(v,[x+"\t:" for x in ("Kelas","Tarikh","Hari","Masa","Bil. Murid")])
+                    else:
+                        self.assertEqual(v,["Kelas\t: 5 Bestari","Tarikh\t: 2027-02-03","Hari\t: Rabu","Masa\t: 9:00 – 10:00","Bil. Murid\t: 27"])
+                    pdf_word=Document(BytesIO(converter.call_args.args[0]))
+                    self.assertEqual([row.text for row in pdf_word.tables[0].rows[0].cells[-1].paragraphs],
+                                     ["Maklumat Kelas",*v])
+                    self.assertEqual(w.tables[1].cell(0,1).text,"_____ murid menguasai.\n_____ murid belum menguasai.")
+
+    def test_metadata_unrecognized_shapes_preserve_approved_master(self):
+        from io import BytesIO
+        from docx import Document
+        doc=Document()
+        doc.add_paragraph("Fail lain tidak diubah.")
+        f=BytesIO();doc.save(f); raw=f.getvalue()
+        self.assertIs(rbt.align_metadata(raw),raw)
+        fields={"class":"","date":"","time":"","students":"","reflection":""}
+        self.assertEqual(rbt.format_reviewed_document(
+            lambda k: {"docx":raw,"pdf":b"%PDF-original"}[k],fields,"pdf").getvalue(),b"%PDF-original")

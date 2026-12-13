@@ -11,7 +11,7 @@ from zipfile import ZipFile
 from web.kp2027_pj_private_web import NoRedirects, _headers, _settings
 from web.native_telegram_rph_client import NativeRPHUnavailable
 from web.rph_teacher_reflection import valid_teacher_fields
-from web.kssr_rbt_t4_reviewed import personalize
+from web.kssr_rbt_t4_reviewed import format_reviewed_document
 
 SOURCE="kssr-muzik-t2-t3-reviewed-files"
 TABLE="kssr_sk_reviewed_rph_private"
@@ -108,14 +108,6 @@ def document(selected,fmt):
         if not valid_teacher_fields(teacher) or not ready(year):
             raise ValueError("Unavailable Muzik bank")
         item=selection(selected["unit"],selected["lesson"],year)
-        if fmt=="pdf" and not any(teacher.values()):
-            return BytesIO(_asset(year,item,"pdf"))
-        word=personalize(_asset(year,item,"docx"),teacher)
-        if fmt=="word":return BytesIO(word)
-        from web.rpt_word_master_remote import convert
-        pdf=convert(word,1)
-        if not isinstance(pdf,bytes) or not pdf.startswith(b"%PDF-"):
-            raise ValueError("Conversion failed")
-        return BytesIO(pdf)
+        return format_reviewed_document(lambda kind:_asset(year,item,kind),teacher,fmt)
     except Exception as exc:
         raise NativeRPHUnavailable("Approved Muzik file unavailable") from exc
