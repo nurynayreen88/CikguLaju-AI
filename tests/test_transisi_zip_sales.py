@@ -162,6 +162,14 @@ class Flow(unittest.TestCase):
             self.assertEqual(self.client.get(BASE+'/admin?'+q).status_code,400)
         self.assertEqual([x['status'] for x in self.rows],list(states))
 
+    def test_checkout_does_not_display_admin_review_link(self):
+        self.actor=99
+        res=self.client.get(BASE)
+        self.assertEqual(res.status_code,200)
+        self.assertNotIn(b'Semak resit ZIP Transisi (admin)',res.data)
+        self.assertNotIn(b'href="'+BASE.encode()+b'/admin"',res.data)
+        self.assertEqual(self.client.get(BASE+'/admin').status_code,200)
+
     def test_admin_history_pagination(self):
         from uuid import uuid4
         self.actor=99
