@@ -4,6 +4,8 @@ Only recognised Word table structure may be transformed. Changes never affect
 standards, references, quota, Telegram source records or KP2027.
 """
 from io import BytesIO
+import hashlib
+import json
 import os
 import re
 from zipfile import BadZipFile
@@ -45,7 +47,153 @@ def _pairs(rows):
         result[label]=row.cells[1].text
     return result
 
-def _parse(native, year):
+def _parse_reviewed_y2_grid(doc, lesson):
+    if len(doc.tables)!=4 or [p.text.strip() for p in doc.paragraphs if p.text.strip()]!=['DAILY LESSON PLAN']:
+        raise ValueError('Unknown source shape')
+    from docx.oxml.ns import qn
+    if any(el.tag in {qn('w:'+x) for x in ('hyperlink','drawing','object','sdt','fldSimple')} for el in doc.element.body.iter()):
+        raise ValueError('Native content cannot be moved losslessly')
+    head,body,mid,foot=doc.tables
+    if len(head.rows)!=1 or len(head.rows[0].cells)!=2:raise ValueError('Unexpected header')
+    teacher_fields = ("Class", "Date", "Day", "Time", "Number of Pupils")
+    hdr={}
+    for c,expected in zip(head.rows[0].cells,({'Subject','Year / Form','Topic'},set(teacher_fields))):
+        group={}
+        for p in c.paragraphs:
+            label,s,val=p.text.partition('\t')
+            if not s or label not in expected or label in group:raise ValueError('Invalid header field')
+            group[label]=val
+        if set(group)!=expected:raise ValueError('Incomplete header')
+        hdr.update(group)
+    fields=_pairs(body.rows)
+    if set(fields)&set(hdr) or not _META.issubset(set(hdr)|set(fields)) or not (set(hdr)|set(fields)) <= (_META|set(_MAP)):
+        raise ValueError('Unexpected information fields')
+    if hdr['Subject'].strip()!='English' or hdr['Year / Form'].strip()!='Year 2':
+        raise ValueError('Subject or year differs')
+    hdr.update({_MAP.get(k,k):v for k,v in fields.items()})
+    if len(mid.rows)!=4 or tuple(c.text.strip() for c in mid.rows[0].cells)!=('Phase','Teaching and Learning Activities','Notes'):
+        raise ValueError('Unexpected activity grid')
+    phases=[]
+    for target,r in zip(_PHASES,mid.rows[1:]):
+        if len(r.cells)!=3 or r.cells[0].text.strip()!=target:raise ValueError('Unknown phase')
+        phases.append({'label':target,'activity':r.cells[1].text,'notes':r.cells[2].text})
+    footer=_pairs(foot.rows)
+    if tuple(footer)!=_FOOTER:raise ValueError('Unexpected footer')
+    phases_main=phases[1]['activity']
+    hits=re.findall(r'(?m)^Activity\s+(\d+)\b',phases_main)
+    if hits!=['1','2']:raise ValueError('Unknown activity count')
+    result=json.dumps({k:v for k,v in hdr.items() if k not in teacher_fields},ensure_ascii=False,sort_keys=True)
+    body_fingerprint=hashlib.sha256((result+phases_main).encode()).hexdigest()
+
+    recipe = _Y2_EDITORIAL[lesson]
+    if body_fingerprint != recipe["pin"]:
+        raise ValueError("Approved Y2 lesson source changed")
+    titles = re.findall(r"(?m)^Activity [12] [^\n]+", phases_main)
+    if len(titles) != 2:
+        raise ValueError("Invalid pilot activity headings")
+    phases[1]["activity"] = "\n".join(
+        item for title, pair in zip(titles + ["Activity 3 — Check progress"], recipe["steps"])
+        for item in (title, *pair)
+    )
+    hdr["Prior Knowledge"] = recipe["prior"]
+    hdr["Assessment"] = hdr["Success Criteria"]
+    footer["Remedial / Enrichment"] = recipe["diff"]
+    for phase, note in zip(phases, ("5 min", "50 min", "5 min")):
+        phase["notes"] = note
+    return {
+        "header": [{"label": k, "value": v} for k, v in hdr.items()],
+        "phases": phases,
+        "footer": [{"label": k, "value": v} for k, v in footer.items()],
+    }
+
+
+
+# Exact native Word body fingerprints for six reviewed source layouts.
+_Y2_EDITORIAL = {1: {'pin': '12164b4b77f0be8cf3ae9700594580f76eac42c7d0d988df0e11420640057614',
+     'prior': '60 minutes. Model: My name is Sara. I am eight years old. I like drawing. Frames: My name is ____. I '
+              'am ____ years old. I like ____. Word bank: reading, drawing, football, swimming, music.',
+     'steps': (('Teacher reads Sara’s model and shows capitals and full stops.',
+                'Pupils identify punctuation and rehearse two details with the sentence frames.'),
+               ('Pupils plan three personal details and write three sentences; teacher offers the word bank if '
+                'needed.',
+                'Pupils check punctuation and take turns sharing two personal details with a partner.'),
+               ('Teacher checks each pupil’s three sentences for meaning, capitals and full stops.',
+                'Pupils say two personal details individually; teacher records two intelligible statements.')),
+     'diff': 'Support: Rehearse using the sentence frames before writing. Extend: Add a sentence about a favourite '
+             'day.'},
+ 2: {'pin': '25b0f56ceb017b578b8e01b35fdc701b668a06b2cac310432918eaf5e3917702',
+     'prior': 'SB/WB p.58; CD2 Tracks 18–19. If audio is unavailable, read: “School on Monday, Tuesday, Wednesday, '
+              'Thursday and Friday. Football match on Saturday! Hurray! Trip to the lake on Sunday! Hurray!” Lead '
+              'the seven day names rhythmically for the chant.',
+     'steps': (('Teacher plays Track 18 or reads the script twice, pausing at day names.',
+                'Pupils point to the day names in SB p.58 and arrange seven flashcards in order.'),
+               ('Teacher models “What’s your favourite day?” and leads Track 19 or the day-name chant.',
+                'Pupils raise the matching card, ask and answer in pairs, then complete WB p.58 Activities 1–2.'),
+               ('Teacher says seven days in mixed order and checks each pupil’s choices.',
+                'Pupils identify at least five days and give one understandable favourite-day answer; teacher '
+                'records both results.')),
+     'diff': 'Support: Use three visible day cards first. Extend: Ask and answer the favourite-day question without '
+             'a sentence frame.'},
+ 3: {'pin': '8dcff492fd8631a705337056fca11d6c2e801dd712e260cb5cfe09cf0d34f929',
+     'prior': 'SB/WB p.59; TB p.T59; CD2 Tracks 20–22. Fallback script: Sandra: “I ride my bike on Sundays.” Pat: “I '
+              'play the piano on Mondays and Fridays.” Maria: “I play football on Thursdays.” Oliver: “I ride my '
+              'pony on Tuesdays and Saturdays.” Bill: “I go swimming on Wednesdays and Fridays.”',
+     'steps': (('Teacher models “I go swimming on Mondays” and plays Track 20 or reads the five descriptions.',
+                'Pupils match the five people with activity cards in SB p.59 Activity 1, then compare in pairs.'),
+               ('Teacher models SB Activity 2 (Track 21) and a short exchange for Activity 3.',
+                'Pairs ask and answer with days and activities. Use WB p.59 Activity 1 (Track 22) and Activity 2 if '
+                'time allows.'),
+               ('Teacher asks each pupil for three sentences and reads three short descriptions without showing the '
+                'answers.',
+                'Pupils say three day–activity sentences and point to three matching pictures or people; teacher '
+                'records both scores.')),
+     'diff': 'Support: Give day and activity cards and an “I … on …” frame. Extend: Ask a new partner a follow-up '
+             'question.'},
+ 4: {'pin': '1e897208a709005015bfdd0cb6bcc512ea2bf6c0b897bc45fb44f328083607be',
+     'prior': 'SB/WB p.60; TB p.T60. Busy week: Monday—swimming; Tuesday—play ball; Wednesday/Thursday—computer '
+              'games; Friday—football; Saturday—sing; Sunday—hide-and-seek.',
+     'steps': (('Teacher models scanning for a day and reading its activity in SB p.60, using Track 23 or reading '
+                'aloud.',
+                'Pupils underline days, circle matching activities and repeat short phrases.'),
+               ('Teacher asks about Friday, Wednesday/Thursday, Saturday and Sunday; ask pupils to point to the '
+                'relevant printed line.',
+                'Pairs match pictures to days in SB Activity 2 and complete WB p.60 Activity 1; WB Activity 2 is an '
+                'extension.'),
+               ('Teacher asks individually for four printed day–activity pairs and reads three activity cues without '
+                'showing the answers.',
+                'Pupils point to four lines and three matching pictures; teacher records reading and listening '
+                'separately.')),
+     'diff': 'Support: Highlight day words in the song. Extend: Write and draw a new verse in WB p.60 Activity 2.'},
+ 5: {'pin': 'aefe841a10b81fddb70269c628716272b7500bbeed601a5b1fae65e3fb67c4e0',
+     'prior': 'Original chant Food Days: On Monday, apples crunch and shine. / On Tuesday, noodles taste so fine. / '
+              'On Wednesday, rice is on my plate. / On Thursday, bananas taste so great! Listening (do not show '
+              'text): “On Monday, I eat an apple.” / “On Wednesday, I eat rice.” Supply three picture choices for '
+              'each.',
+     'steps': (('Teacher reads the original chant twice and models the four day–food links with pictures.',
+                'Pupils point to each named food and repeat the matching day phrase.'),
+               ('Teacher models “I like …” and asks which day each food appears in the chant.',
+                'Pupils name three foods, state one preference and practise matching examples to pictures.'),
+               ('Teacher asks each pupil to name three foods and one favourite, then reads the two unseen sentences.',
+                'Pupils choose one of three pictures for each sentence; teacher records independent speech and '
+                'listening separately.')),
+     'diff': 'Support: Rehear the chant and use two food cards during practice. Extend: Make a new day–food line.'},
+ 6: {'pin': '08731cf24508d380086fd1a8a4563fd3c610de58dec4586176f6b49f1eb07a7d',
+     'prior': 'Original listening clues: 1. I open my book and look at the words. 2. I wear a helmet and ride on two '
+              'wheels. 3. I move my arms and legs in the pool. 4. I kick a ball with my friends. 5. I use pencils to '
+              'make a picture. Key: 1 reading, 2 cycling, 3 swimming, 4 football, 5 drawing. Ask: “Do you like '
+              'swimming?” / “What do you do after school?”',
+     'steps': (('Teacher models how to match the first clue, then reads all five twice without naming the answers.',
+                'Pupils enter clue numbers beside the shuffled activity pictures.'),
+               ('Teacher rereads the clues in a different order and models the two speaking questions.',
+                'Pairs explain a key word that helped them, then ask and answer both questions, swapping roles.'),
+               ('Teacher reads five cues for independent matching and asks one closed and one open question.',
+                'Pupils match at least four pictures and answer both questions; teacher records results '
+                'separately.')),
+     'diff': 'Support: Rehearse “Yes, I do / No, I don’t” and “I … after school”. Extend: Explain which word helped '
+             'identify a picture.'}}
+
+
+def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
         from docx.opc.exceptions import PackageNotFoundError
@@ -57,6 +205,8 @@ def _parse(native, year):
         d=Document(BytesIO(native))
     except (BadZipFile, PackageNotFoundError, XMLSyntaxError) as exc:
         raise ValueError("Unsupported native Word package") from exc
+    if year == 2 and lesson in _Y2_EDITORIAL and len(d.tables) == 4:
+        return _parse_reviewed_y2_grid(d, lesson)
     ignored=(qn("w:tbl"),qn("w:sectPr"),qn("w:p"))
     if len(d.tables)!=3 or any(x.tag not in ignored for x in d.element.body):
         raise ValueError("Unknown native RPH table structure")
@@ -101,7 +251,12 @@ def _parse(native, year):
 def reformat(native, selected):
     if not applicable(selected):
         raise ValueError("Native English RPH design not enabled")
-    layout=_parse(native,selected["year"])
+    selection = str(selected.get("selection") or "")
+    pilot = re.fullmatch(r"e-2-00([1-6])", selection)
+    layout=_parse(native,selected["year"],lesson=int(pilot[1]) if pilot else None)
+    note = selected.get("teacher", {}).get("reflection")
+    if pilot and note:
+        layout["footer"][-1]["value"] = note
     data={**selected,"telegram_layout":layout,"keep_native_labels":True}
     out=BytesIO()
     render_word(data,out)
