@@ -668,6 +668,58 @@ _Y3_STAGE_034_042 = {34: ('Guru menunjukkan perbezaan cara menggerakkan boneka s
       'Murid menyatakan satu perubahan yang akan memperbaik pameran seterusnya.',
       'Guru menyemak penerangan lisan, ulasan rakan dan ruang yang telah dikemaskan.')}
 
+_Y4_STAGE_001_008 = {1: ('Guru merujuk BT ms 6–7 untuk menunjukkan pertindihan warna dan bahagian hadapan, tengah serta belakang '
+     'pada contoh senja.',
+     'Murid menunjuk dua kawasan dengan ton berbeza dan menyatakan bahagian yang kelihatan lebih jauh.',
+     'Murid menyediakan dua petak kertas sama lembap dan mencuba cat air cair dan lebih pekat menggunakan '
+     'berus yang sama.',
+     'Murid melabel dua kesan peralihan dan membandingkan hasil tanpa menukar jenis kertas.',
+     'Murid menunjuk satu tempat dua warna bertemu dan menerangkan kesan pada langit.',
+     'Guru menyemak dua sampel dan penggunaan istilah ton serta ruang.'),
+ 2: ('Guru menunjukkan cara menyusun tiga lapisan ruang pada lakaran Senja Nan Indah berpandukan BT ms 8–9.',
+     'Murid menunjukkan bahagian untuk langit, bentuk tengah dan siluet hadapan pada lakaran contoh.',
+     'Murid membuat satu lakaran sendiri dan melabel hadapan, tengah serta belakang.',
+     'Murid membandingkan dua percubaan sapuan span dan berus pada cebisan lembap, kemudian memilih cara '
+     'mewarna langit.',
+     'Murid menerangkan bagaimana pilihan sapuan menyokong suasana senja dalam lakaran.',
+     'Guru menyemak tiga label, dua sampel percubaan dan satu alasan pemilihan.'),
+ 4: ('Guru menunjukkan perbezaan antara latar yang beralih ton dengan bahagian yang kehilangan bentuk akibat '
+     'terlalu basah.',
+     'Murid memilih satu kawasan pada catan sendiri yang boleh dikemas selepas cat kering.',
+     'Murid menambah baik satu siluet atau ton tanpa merosakkan peralihan warna latar.',
+     'Murid mempamerkan catan dan menerangkan kepada rakan bagaimana warna dan ruang menunjukkan suasana '
+     'senja.',
+     'Rakan memberi satu ulasan yang menyebut bahagian tertentu pada karya.',
+     'Guru menyemak satu pembaikan pada karya dan penggunaan dua istilah seni semasa apresiasi.'),
+ 5: ('Guru menunjukkan contoh mozek pada BT ms 14–15 dan menjejak rupa yang terhasil daripada kepingan '
+     'kecil.',
+     'Murid membandingkan contoh dengan jarak kepingan rapat dan longgar serta menunjukkan jalinan yang '
+     'terhasil.',
+     'Murid menyusun dua corak tanpa gam pada kad: satu berpusat dan satu melingkar.',
+     'Murid mengubah jarak kepingan dan memilih susunan yang masih menampakkan rupa kek cawan.',
+     'Murid menunjukkan dua percubaan dan menerangkan bagaimana jarak mengubah rupa atau jalinan.',
+     'Guru mencatat dua istilah seni yang digunakan dengan tepat pada sampel.'),
+ 6: ('Guru menunjukkan teknik menggulung jalur kertas dengan alat tumpul seperti aktiviti BT ms 16–17.',
+     'Murid meramal jenis gulungan yang dapat mengisi ruang kecil dan ruang besar.',
+     'Murid melakar kek cawan dan menanda bahagian mangkuk, isi dan hiasan.',
+     'Murid menguji gulungan rapat dan longgar daripada dua jenis jalur kertas pada kad kecil.',
+     'Murid menerangkan gulungan pilihan bagi dua ruang pada lakaran.',
+     'Guru menyemak lakaran berlabel, dua gulungan dan satu sebab pemilihan bahan.'),
+ 7: ('Guru menunjukkan susunan rangka batang aiskrim prapotong dan kedudukan gulungan kertas pada contoh '
+     'mozek.',
+     'Murid menyusun rangka di atas kad tanpa gam dan memastikan sempadan kek cawan jelas.',
+     'Murid menampal rangka dan mengisi bentuk dengan gulungan kertas secara bersebelahan.',
+     'Murid menambah satu hiasan yang tidak menutup sempadan dan membetulkan gulungan yang longgar.',
+     'Murid menunjukkan bentuk utama, dua warna dan satu bahagian jalinan mozek.',
+     'Guru menyemak kekemasan cantuman, kejelasan bentuk dan penggunaan gam yang terkawal.'),
+ 8: ('Guru menunjukkan dua contoh gulungan: terpaut kemas dan terangkat pada hujung.',
+     'Murid mencari satu bahagian mozek sendiri yang boleh diperbaik sebelum dipamer.',
+     'Murid mengukuhkan gulungan yang longgar dan menambah baik ruang yang menutup rupa kek cawan.',
+     'Murid membandingkan karya sendiri dengan satu karya rakan menggunakan istilah jalinan dan kontra '
+     'warna.',
+     'Murid menunjukkan sebelum dan selepas pembaikan serta menyampaikan satu ulasan khusus kepada rakan.',
+     'Guru menilai satu pembaikan, kejelasan rupa dan dua istilah seni yang diterangkan.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -989,6 +1041,34 @@ def _plan(year,n,root):
                 42: ("Murid menerangkan karya sendiri, mengulas karya rakan dan mengemas ruang galeri.",
                      "Satu teknik dan dua unsur seni diterangkan, satu ulasan khusus dan ruang dikemaskan.",
                      "Beri kad pemula ayat; murid yang bersedia berikan cadangan penambahbaikan yang boleh diuji."),
+            }[n]
+        if year == 4 and n in _Y4_STAGE_001_008:
+            lines = _Y4_STAGE_001_008[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                1: ("Murid membandingkan dua kepekatan cat air pada kertas lembap dan menerangkan kesan ton.",
+                    "Dua sampel berlabel serta satu penerangan yang menggunakan istilah ton dan ruang.",
+                    "Beri dua petak lembap bertanda; murid yang bersedia uji satu kepekatan pertengahan."),
+                2: ("Murid melakar suasana senja dengan tiga lapis ruang dan memilih cara sapuan.",
+                    "Lakaran dengan tiga label, dua sampel sapuan dan satu alasan memilih sapuan.",
+                    "Beri pelan tiga jalur ruang; murid yang bersedia uji kedudukan alternatif bagi siluet."),
+                4: ("Murid memperkemas catan senja dan menerangkan peranan warna serta ruang.",
+                    "Satu pembaikan ditunjukkan dan dua unsur seni diterangkan berdasarkan karya.",
+                    "Beri kad isyarat warna dan ruang; murid yang bersedia terangkan perubahan kesan selepas kemasan."),
+                5: ("Murid membandingkan dua susunan mozek dengan jarak kepingan yang berbeza.",
+                    "Dua sampel dan penerangan menggunakan istilah rupa dan jalinan.",
+                    "Beri bentuk kek cawan siap; murid yang bersedia cadangkan susunan baharu tanpa mengaburkan rupa."),
+                6: ("Murid melakar kek cawan dan memilih dua jenis gulungan kertas bagi ruang berbeza.",
+                    "Tiga bahagian dilabel, dua gulungan diuji dan satu alasan pemilihan dinyatakan.",
+                    "Beri jalur lebar prapotong; murid yang bersedia bezakan kesan gulungan padat dan longgar."),
+                7: ("Murid menghasilkan mozek kek cawan dengan bingkai dan gulungan kertas.",
+                    "Bentuk kek cawan jelas, dua warna dan gulungan melekat kemas pada kad.",
+                    "Beri rangka prapasang; murid yang bersedia rangka hiasan dengan prinsip kontra."),
+                8: ("Murid membaiki mozek dan mengulas kesan jalinan serta kontra warna.",
+                    "Satu pembaikan nyata dan satu ulasan yang menggunakan dua istilah seni.",
+                    "Guru tunjuk satu kawasan untuk dibaiki; murid yang bersedia bandingkan kesan sebelum dan selepas."),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
