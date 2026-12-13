@@ -100,7 +100,7 @@ def available_item(row):
     return {k: row[k] for k in ("id","field","title","sp","week","slot")}
 
 
-def render(read_member, payload, fields, make_pdf, *, family=False):
+def render(read_member, payload, fields, make_pdf, *, family=False, house=False):
     minutes = payload["minutes"]
     if type(minutes) is not int or minutes not in (30,60) or payload["school_type"] != "SK":
         raise InvalidSelection("Pilihan ini hanya untuk SK Pendidikan Khas: 30 atau 60 minit.")
@@ -136,6 +136,9 @@ def render(read_member, payload, fields, make_pdf, *, family=False):
         stream=BytesIO()
         d.save(stream)
         data,expected=fill_word(stream.getvalue(),fields)
+        if house:
+            from web.ppki_pm_house import align_filled_word
+            data=align_filled_word(data)
         if fmt=="pdf":
             import fitz
             data=make_pdf(data)
@@ -144,5 +147,8 @@ def render(read_member, payload, fields, make_pdf, *, family=False):
                 if any(" ".join(v.split()) not in rendered for v in expected if v.isascii()):
                     raise ValueError("Personalized PDF incomplete")
     else:
+        if house:
+            from web.ppki_pm_house import BASE, FAMILY
+            slug=FAMILY if row_id>168 else BASE
         data=read_member(slug,(ar,name+"."+fmt),fmt)[0]
     return data,f"RPH-PM-PPKI-T1-{name}-{minutes}min.{fmt}"
