@@ -242,6 +242,7 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 {% if admin %}
 <p>Semakan ZIP Transisi sahaja. Kelulusan tidak mengaktifkan Rakan Pembangun. Padankan transaksi dengan amaun RM10.</p>
 <p><a href="{{url_for('transisi_zip_sales.qr_preview')}}">Semak QR bersama (pratonton admin)</a></p>
+<section id="transisi-zip-review-list">
 {% if not ready %}<p class="notice">Senarai semakan belum dibuka.</p>{% endif %}
 {% for order in orders %}
 <article><h2>Resit menunggu semakan</h2><p>Pesanan {{order.id}} · akaun {{order.buyer_id}} · RM10.00</p>
@@ -255,6 +256,7 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 <button name="decision" value="rejected" type="submit">Tolak resit</button>
 </form></article>
 {% else %}{% if ready %}<p>Tiada resit ZIP Transisi menunggu semakan.</p>{% endif %}{% endfor %}
+</section>
 {% else %}
 <section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
 <p>Modul murid, 133 RPH, panduan guru, BBM cetak dan kertas kerja dalam satu fail ZIP.</p>

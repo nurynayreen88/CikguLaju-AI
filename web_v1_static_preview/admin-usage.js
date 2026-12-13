@@ -291,10 +291,54 @@
   approve.addEventListener("click", () => void review("approved"));
   reject.addEventListener("click", () => void review("rejected"));
   filter.addEventListener("change", () => { page = 0; void load(); });
-  get("admin-payment-refresh").addEventListener("click", () => { page = 0; void load(); });
+  get("admin-payment-refresh").addEventListener("click", () => {
+    void window.cikgulajuPaymentsAdminLoad(); window.cikgulajuAdminNotificationsRefresh?.();
+  });
   previous.addEventListener("click", () => { if (page > 0) page--; void load(); });
   next.addEventListener("click", () => { page++; void load(); });
-  window.cikgulajuPaymentsAdminLoad = () => { page = 0; return load(); };
+  let zipRevision=0;
+  const zipStatus=get("admin-transisi-review-status"),zipContent=get("admin-transisi-review-content");
+  const zipURL="/transisi-tahun-1/zip/admin";
+  async function loadZip(){
+    if(!zipStatus||!zipContent||tab.hidden)return;
+    const ticket=++zipRevision;
+    zipStatus.textContent="Memuatkan resit ZIP Transisi…";
+    try{
+      const res=await fetch(zipURL,options);
+      if(!res.ok)throw Error("Senarai resit ZIP Transisi belum tersedia.");
+      const doc=new DOMParser().parseFromString(await res.text(),"text/html");
+      const entries=doc.getElementById("transisi-zip-review-list");
+      if(!entries)throw Error("Senarai resit ZIP Transisi belum tersedia.");
+      if(ticket!==zipRevision)return;
+      zipContent.replaceChildren(document.importNode(entries,true));
+      zipStatus.textContent="";
+      for(const form of zipContent.querySelectorAll("form")){
+        form.addEventListener("submit",async event=>{
+          event.preventDefault();
+          const pressed=event.submitter;
+          if(!pressed||pressed.disabled)return;
+          const address=new URL(form.action,location.href);
+          if(address.origin!==location.origin||!new RegExp("^"+zipURL+"/[a-f0-9-]{36}/semak$").test(address.pathname))return;
+          const body=new URLSearchParams(new FormData(form,pressed));
+          const controls=[...form.querySelectorAll('button')];
+          controls.forEach(b=>b.disabled=true);
+          zipStatus.textContent="Menyimpan keputusan…";
+          try{
+            const answer=await fetch(address,{credentials:"same-origin",cache:"no-store",method:"POST",body});
+            if(!answer.ok){
+              const problem=new DOMParser().parseFromString(await answer.text(),"text/html").querySelector('[role="alert"]');
+              throw Error(problem?.textContent||"Keputusan belum dapat disahkan. Semak status sebelum cuba semula.");
+            }
+            await loadZip();
+            window.cikgulajuAdminNotificationsRefresh?.();
+            zipStatus.textContent=pressed.value==="approved"?"Bayaran ZIP disahkan.":"Resit ZIP ditolak.";
+          }catch(e){zipStatus.textContent=e.message;}
+          finally{controls.forEach(b=>b.disabled=false);}
+        });
+      }
+    }catch(err){if(ticket===zipRevision)zipStatus.textContent=err.message;}
+  }
+  window.cikgulajuPaymentsAdminLoad = () => { page = 0; return Promise.allSettled([load(),loadZip()]); };
   window.cikgulajuOpenPaymentsAdmin = async () => {
     await window.cikgulajuAdminInit?.();
     if (!tab.hidden) {
@@ -651,7 +695,8 @@
     const title=document.createElement("strong");title.textContent="ZIP Transisi menunggu semakan";
     const text=document.createElement("p");text.textContent=(zipPending>99?"99+":zipPending)+" resit ZIP Transisi perlu disemak.";
     info.append(title,text);
-    const open=document.createElement("a");open.href="/transisi-tahun-1/zip/admin";open.textContent="Semak Resit ZIP Transisi";
+    const open=document.createElement("button");open.type="button";open.textContent="Semak Resit ZIP Transisi";
+    open.addEventListener("click",()=>void window.cikgulajuOpenAdminSection?.("transisi"));
     li.append(info,open);list.append(li);
   }
   async function load(reset=true){
@@ -719,6 +764,9 @@
       if(id&&typeof window.cikgulajuOpenAdminChat==="function")
         return window.cikgulajuOpenAdminChat(String(id));
       destination=get("web-chat-admin-heading");
+    }else if(kind==="transisi"){
+      await window.cikgulajuPaymentsAdminLoad?.();
+      destination=get("admin-transisi-orders");
     }else if(kind==="payment"){
       get("admin-payment-filter").value="pending";
       await window.cikgulajuPaymentsAdminLoad?.();
