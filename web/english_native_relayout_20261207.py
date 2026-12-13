@@ -92,7 +92,7 @@ def _parse_reviewed_y2_grid(doc, lesson):
     if len(titles) != 2:
         raise ValueError("Invalid pilot activity headings")
     phases[1]["activity"] = "\n".join(
-        item for title, pair in zip(titles + ["Activity 3 — Check progress"], recipe["steps"])
+        item for title, pair in zip(recipe.get("titles", titles) + ["Activity 3 — Check progress"], recipe["steps"])
         for item in (title, *pair)
     )
     hdr["Prior Knowledge"] = recipe["prior"]
@@ -1361,6 +1361,313 @@ _Y2_EDITORIAL.update({49: {'pin': '99af9aa92c2aef96342e0191092b61e097bb27fefe85e
       'objectives': 'Pupils name three people, things or actions in a short text and spell four familiar '
                     'clothing words in guided writing.',
       'criteria': 'Three accurate details named from the text and four guided spellings correct.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'}})
+
+_Y2_EDITORIAL.update({61: {'pin': 'f4f7f06344a182e488b873ea1e0c0072a6e50a5513265b28a519e05094f455d3',
+      'steps': [['1. Teacher shows the pictures and models answering a short question using the clothing '
+                 'detail seen or heard.',
+                 '2. Pupils answer one practice question about a pictured item and point to the evidence.'],
+                ['1. Teacher says ‘Which pair should I pick?’ while pointing to shoes, and ‘I need this before '
+                 'I go out’ while miming putting on a hat.',
+                 '2. Pupils choose the intended item for each message and show the gesture or picture cue that '
+                 'helped.'],
+                ['1. Teacher asks five short oral questions: Aina’s shirt, trousers and shoes colours, Ben’s '
+                 'shirt colour and whether Ben has a hat.',
+                 '2. Pupils answer four or more correctly and show evidence for two cue-based message choices. '
+                 'Teacher records both skills separately.']],
+      'prior': 'Original pictures: Aina wears a red shirt, blue trousers, white shoes and a yellow hat. Ben '
+               'wears a green shirt, black trousers and brown shoes; no hat. Use two extra picture choices for '
+               'the message task.',
+      'diff': 'Support: Repeat the whole question and offer two visual choices. Extend: Deliver a short '
+              'message with one helpful visual clue.',
+      'materials': 'Two original outfit pictures, clothes cards, two response picture pairs.',
+      'closure': '1. Teacher: Ask which visual clue helped identify a message.\n'
+                 '2. Pupils: Point to the cue or repeat one answer.',
+      'titles': ['Activity 1 — Listen to clothing questions', 'Activity 2 — Use a visual clue'],
+      'objectives': 'Pupils answer four of five short supported oral questions and interpret two spoken '
+                    'messages using visual clues.',
+      'criteria': 'At least four correct answers to five supported questions, plus two accurate '
+                  'interpretations of spoken messages using visual cues.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 62: {'pin': '92c926b5360e10262c1871424dc6839223837ee1bca731abfaa89f0dc5a8bb3f',
+      'steps': [['1. Teacher role-plays asking a classmate’s preference and models a nod or point that invites '
+                 'their partner to continue.',
+                 '2. Pupils choose a clothing card and practise a question and one meaningful non-verbal '
+                 'response.'],
+                ['1. Teacher gives each pupil two clothing choices; both pupils must find out a real '
+                 'preference before revealing their own choices.',
+                 '2. Pupils each ask two basic questions and use two gestures or points that respond to the '
+                 'partner’s answers and keep the turn going.'],
+                ['1. Teacher observes an individual exchange and checks that both questions ask about a '
+                 'preference, not just name a pictured item.',
+                 '2. Pupils ask two intelligible questions and show two suitable non-verbal responses. Teacher '
+                 'records the two targets separately.']],
+      'prior': 'Original shop cards: cap, dress, shoes, shirt and trousers. Models: ‘Do you like this cap?’ '
+               '‘Which shoes do you like?’ Suitable responses: nod, point to one option or gesture for a '
+               'partner to continue.',
+      'diff': 'Support: Offer one repeatable question stem and two pictures. Extend: Ask a follow-up based on '
+              'the partner’s answer.',
+      'materials': 'Clothing picture cards and two preference cue cards per pair.',
+      'closure': '1. Teacher: Invite pupils to share one question that uncovered a preference.\n'
+                 '2. Pupils: Say the question and show an appropriate partner response.',
+      'titles': ['Activity 1 — Ask about a preference', 'Activity 2 — Keep the exchange going'],
+      'objectives': 'Pupils ask two questions about a partner’s clothing preferences and use two suitable '
+                    'non-verbal responses to keep an exchange going.',
+      'criteria': 'Two intelligible questions about clothing preferences and two fitting non-verbal responses '
+                  'in short exchanges.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 63: {'pin': '0c563a48b6b0622303b45e0e1373ddb1c9c4344e3356184a9c5b5207c5547745',
+      'steps': [['1. Teacher rereads ‘Her brother wears a green shirt’ to identify whose shirt it is, then '
+                 'models reading past scarlet to find the item.',
+                 '2. Pupils point to the relevant phrase and say or select the item without needing the '
+                 'unfamiliar colour word.'],
+                ['1. Teacher asks about destination, T-shirt colour, shorts colour, shoes colour and what Maya '
+                 'takes. Prompts a second reread when meanings are unclear.',
+                 '2. Pupils mark two phrases they reread and answer all five questions. Pairs compare one '
+                 'piece of evidence before checking independently.'],
+                ['1. Teacher checks at least four of five details and observes two rereads, including a '
+                 'successful pass over one nonessential word.',
+                 '2. Pupils submit the answers and show their reading marks; teacher records detail accuracy '
+                 'and strategy use separately.']],
+      'prior': 'Original passage: ‘Maya goes to the park. She wears a yellow T-shirt, blue shorts and white '
+               'shoes. She takes a scarlet hat. Her brother wears a green shirt.’ Show ‘scarlet’ as a '
+               'nonessential word when asking what she takes.',
+      'diff': 'Support: Reveal one sentence at a time and give a highlighted first word. Extend: Write an '
+              'extra question answered by the passage.',
+      'materials': 'Printed original passage, five detail questions and marking strips for two rereading '
+                   'phrases.',
+      'closure': '1. Teacher: Ask which phrase they reread to check a detail.\n'
+                 '2. Pupils: Read or point to the phrase and name one detail.',
+      'titles': ['Activity 1 — Reread for detail', 'Activity 2 — Read past an unfamiliar word'],
+      'objectives': 'Pupils find four explicit details, reread two printed phrases, and skip one nonessential '
+                    'unfamiliar word without losing the sentence meaning.',
+      'criteria': 'Four of five explicit details located, two useful rereads and one successful skip of a '
+                  'nonessential unfamiliar word.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 64: {'pin': 'beb68db425bd0dc76d4b46123a516f827f6d3f8c4cb4b0d356bab06e9d066ab3',
+      'steps': [['1. Teacher turns an action card into one instruction and shows its capital and stop. '
+                 'Distinguishes an instruction from a comment.',
+                 '2. Pupils try one oral instruction and correct the starter example on a shared board.'],
+                ['1. Teacher presents three new picture prompts and models a quick check for an action word, '
+                 'clear meaning and complete punctuation.',
+                 '2. Pupils write three instructions for a partner to follow, then reread each and repair '
+                 'capitals or stops if needed.'],
+                ['1. Teacher checks the meaning of all three imperatives and separately checks that every '
+                 'entry starts with a capital and ends with a stop.',
+                 '2. Pupils submit their three instructions and act out one written instruction from a '
+                 'partner.']],
+      'prior': 'Original models: ‘Put on your blue shirt.’ ‘Wear your black trousers.’ ‘Take off your white '
+               'shoes.’ Editing example: ‘put on your cap’ → ‘Put on your cap.’',
+      'diff': 'Support: Provide verb starters and large picture cues. Extend: Add a clothing colour without '
+              'losing the instruction meaning.',
+      'materials': 'Four clothing/action cards, one guided sentence strip per learner and exercise books.',
+      'closure': '1. Teacher: Display a correct instruction and recap its capital and end stop.\n'
+                 '2. Pupils: Read the instruction or show the action.',
+      'titles': ['Activity 1 — Model a short instruction', 'Activity 2 — Write and proofread']},
+ 65: {'pin': '85b7ae1ed89d5d985e096a8165d2dc35a090cbe04790de5ed3c3e26135f28ceb',
+      'steps': [['1. Teacher says the verse with a steady beat, models one pause and reads the first two '
+                 'printed lines again.',
+                 '2. Pupils echo the lines and point to familiar words that help link each line to a picture.'],
+                ['1. Teacher underlines hat/head and blue shoes, demonstrating how to continue reading without '
+                 'stopping to define upon or tread.',
+                 '2. Pupils reread both lines, choose a meaning picture for each and rehearse at least three '
+                 'lines with a partner.'],
+                ['1. Teacher hears each pupil perform three lines and checks two independent choices about the '
+                 'reread lines.',
+                 '2. Pupils perform, then show the familiar words that helped them understand both lines. '
+                 'Teacher records performance and reading separately.']],
+      'prior': 'Original verse: ‘My red hat sits upon my head. / My blue shoes take me where I tread. / My '
+               'yellow shirt is bright and new. / I smile and wave hello to you.’ Meaning cues: hat/head; '
+               'shoes/walking. Do not preteach upon or tread.',
+      'diff': 'Support: Provide a line strip and beat cues. Extend: Replace one adjective while keeping the '
+              'rhythm.',
+      'materials': 'Four-line printed verse, two picture-choice pairs and rhythm taps.',
+      'closure': '1. Teacher: Ask which familiar words helped them understand a line.\n'
+                 '2. Pupils: Point to those words and say or show the line’s meaning.',
+      'titles': ['Activity 1 — Say the verse', 'Activity 2 — Reread for meaning']},
+ 66: {'pin': 'd223b407941a447fe581bcffeac917dfdd99d9ae4ce8f853a811f8a321a4397d',
+      'steps': [['1. Teacher invites pupils to look at the p.84 illustration and models describing one '
+                 'pictured garment with a colour and noun.',
+                 '2. Pupils point to the item and practise one suitable phrase, for example ‘pink hat’.'],
+                ['1. Teacher delivers two short messages while pointing or gesturing; the spoken words alone '
+                 'do not identify the exact object.',
+                 '2. Pupils select the intended item twice, then take turns describing two different pictured '
+                 'items to a partner.'],
+                ['1. Teacher delivers two new clue-based utterances and observes each pupil giving two '
+                 'intelligible descriptions of clothing objects.',
+                 '2. Pupils select the two matching pictures and describe two items. Teacher records '
+                 'visual-cue understanding and descriptions separately.']],
+      'prior': 'SB p.84 uses clothing pictures and a song, then a colour-of-clothes speaking task. Use '
+               'Activity 2 picture as a visual reference. Original spoken cue examples: ‘I mean this one’ '
+               'while pointing to a hat; ‘It goes on both feet’ while gesturing at a pair of socks.',
+      'diff': 'Support: Use two picture choices and one colour word cue. Extend: Link a colour and another '
+              'visible detail when describing.',
+      'materials': 'SB p.84 illustration, two teacher cue cards and four colour/clothing picture prompts.',
+      'closure': '1. Teacher: Point to a clothing picture and ask which detail helped.\n'
+                 '2. Pupils: Choose a garment and share a short description.',
+      'titles': ['Activity 1 — Describe pictured clothing', 'Activity 2 — Listen with visual cues'],
+      'objectives': 'Pupils interpret two spoken messages using visual clues and give two intelligible '
+                    'descriptions of pictured clothing objects.',
+      'criteria': 'Two spoken messages understood using visual cues and two intelligible descriptions of '
+                  'pictured clothing objects.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 67: {'pin': 'df8730b9e0882169af226db8f168700b2ec38e5dd799688deec1ef5e3264d38c',
+      'steps': [['1. Teacher models a guessing-game question about a partner or role character and the capital '
+                 'and stop in one response sentence.',
+                 '2. Pupils practise asking one question from a picture and show where a model statement '
+                 'starts and ends.'],
+                ['1. Teacher assigns different outfits, asks pupils to find out two details without seeing the '
+                 'partner’s card, then models turning one answer into a sentence.',
+                 '2. Pupils ask two questions, listen to the replies and write two statements based on the '
+                 'information they found.'],
+                ['1. Teacher hears each pupil’s two independent questions and checks appropriate capitals and '
+                 'stops in both written statements.',
+                 '2. Pupils ask both questions and submit both statements. Teacher records the two types of '
+                 'evidence separately.']],
+      'prior': 'SB p.85 includes a clothing guessing game, Activity 3. Models: ‘Are you wearing a blue shirt?’ '
+               '‘What colour are your shoes?’ ‘She is wearing a green dress.’ ‘He is wearing black shoes.’',
+      'diff': 'Support: Provide a question starter and two object choices. Extend: Ask a follow-up and write '
+              'one additional sentence.',
+      'materials': 'SB p.85 Activity 3 picture or original outfit cards, question stems and guided writing '
+                   'strips.',
+      'closure': '1. Teacher: Display one anonymous statement and recap the punctuation.\n'
+                 '2. Pupils: Share a question or point to a capital and stop.',
+      'titles': ['Activity 1 — Model a guessing question', 'Activity 2 — Ask and write'],
+      'objectives': 'Pupils ask two questions to find out personal information and write two guided statements '
+                    'with correct capitals and full stops.',
+      'criteria': 'Two understandable questions for personal information and two written statements with '
+                  'appropriate capitals and full stops.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 68: {'pin': 'cdbab208a78e3bfe83defde47ff485f3528d70d85576019aa9164c46db15422f',
+      'steps': [['1. Teacher previews the story title and the first pictures; asks pupils to predict why a '
+                 'person might need to say sorry.',
+                 '2. Pupils look at the opening and read or listen to the opening lines; make one prediction '
+                 'using the illustration.'],
+                ['1. Teacher guides a second read of all eight panels, including the top of p.87. Gives three '
+                 'gist options: an apology after a mistake, buying a new coat, or looking for a pet.',
+                 '2. Pupils choose the central idea and point to one speech bubble or line that supports it; '
+                 'partners then locate five written details.'],
+                ['1. Teacher checks the gist, then asks who has the look-alike cap, what the girl suggests, '
+                 'whether Gary agrees, whom the boy apologises to, and how Gary replies. Pupils point to a '
+                 'speech bubble for each.',
+                 '2. Pupils choose the gist and locate at least four of five dialogue details. Teacher records '
+                 'gist and details separately.']],
+      'prior': 'Super Minds 1 SB pp.86–87, Activity 1, picture story The cap. The child mistakenly thinks Gary '
+               'has his cap, sees a bird take a cap, then finds his own cap under a chair and apologises. Use '
+               'the book text; supplementary gist and detail questions are original.',
+      'diff': 'Support: Work through two panels at a time and show the line to reread. Extend: Explain how the '
+              'last two panels change the reader’s first impression.',
+      'materials': 'SB pp.86–87 Activity 1, three teacher-made gist choices, and five detail prompts.',
+      'opening': '1. Teacher: Show the first picture at the top of p.86 and ask what the boy is looking for.\n'
+                 '2. Pupils: Point to a clue and predict what may happen.',
+      'closure': '1. Teacher: Return to the final panel and revisit the class prediction.\n'
+                 '2. Pupils: Tell why the boy needed to apologise.',
+      'titles': ['Activity 1 — Predict from the story', 'Activity 2 — Reread for gist and details']},
+ 69: {'pin': '6973a0bad67230cd0a72b410b0d01f4c9785acfb81e7d0a12057da61e2fbe648',
+      'steps': [['1. Teacher demonstrates a capital and full stop, then shows what two words or phrases and '
+                 'joins in a model.',
+                 '2. Pupils mark the sentence beginning/end and join one object pair with and.'],
+                ['1. Teacher gives three short clothing prompts, two requiring a pair of things or qualities '
+                 'joined by and.',
+                 '2. Pupils write three statements, linking words or phrases in two, then proofread their own '
+                 'work.'],
+                ['1. Teacher checks capitals and stops in all three and whether and makes sense in the two '
+                 'linked statements.',
+                 '2. Pupils submit three statements and point to what is joined in the two examples. Teacher '
+                 'records punctuation and conjunction use separately.']],
+      'prior': 'Original outfit: red shirt, blue shorts and white shoes. Edit ‘he is wearing a red shirt’ → '
+               '‘He is wearing a red shirt.’ Joining models: ‘a red shirt and blue shorts’; ‘white and clean’.',
+      'diff': 'Support: Use picture cues and a sentence beginning. Extend: Add a fourth statement containing a '
+              'different joined pair.',
+      'materials': 'One clothing picture, three writing prompts and a punctuation/conjunction checklist.',
+      'closure': '1. Teacher: Ask what two ideas and joined in one example.\n'
+                 '2. Pupils: Point to both joined parts and the end stop.',
+      'titles': ['Activity 1 — Notice punctuation and conjunctions', 'Activity 2 — Write linked statements'],
+      'objectives': 'Pupils correctly punctuate three guided clothing statements and join words or phrases '
+                    'using and in two.',
+      'criteria': 'Appropriate capitals and full stops in all three guided statements and a suitable use of '
+                  'and to link words or phrases in two.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 70: {'pin': '2d7a306751c2eda357dd0e7ee96fb16158b739295327dfa371a6c855f4c79122',
+      'steps': [['1. Teacher tells the short story and models naming a person, an object or an action from it.',
+                 '2. Pupils choose one thing they notice and name it using a picture or a printed clue.'],
+                ['1. Teacher speaks two short ambiguous messages, using one picture and one clearly visible '
+                 'gesture to communicate the meaning.',
+                 '2. Pupils select the intended item or action and show which visual clue helped; then name '
+                 'three details from the story.'],
+                ['1. Teacher checks three named story elements and changes the order of the two cue-based '
+                 'messages for an individual check.',
+                 '2. Pupils name three relevant details and choose two appropriate message responses. Teacher '
+                 'records evidence separately.']],
+      'prior': 'Original story: ‘Ali wears a blue shirt. Sara drops her red hat. Ali picks it up and gives it '
+               'back. Sara says sorry. Ali smiles.’ Original listening cues: ‘It’s this one’ while pointing; '
+               '‘What should we do now?’ with a returning gesture.',
+      'diff': 'Support: Show one picture pair at a time. Extend: Give a partner a short spoken cue with a '
+              'useful gesture.',
+      'materials': 'Teacher-created story, hat and clothing picture cards, two visual listening response '
+                   'strips.',
+      'closure': '1. Teacher: Ask pupils which event or object stood out in the story.\n'
+                 '2. Pupils: Name one story element and show a clue for it.',
+      'titles': ['Activity 1 — Name details in a story', 'Activity 2 — Interpret visual clues'],
+      'objectives': 'Pupils name three people, things or actions in a short story and interpret two spoken '
+                    'messages with visual support.',
+      'criteria': 'Three people, things or actions accurately named from the story and two correct '
+                  'interpretations of spoken messages with visual cues.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 71: {'pin': '6df9334f9da85bf6952bfdea81613a2b2eed0e573a4679f872991bccb8277f26',
+      'steps': [['1. Teacher pronounces the five clothing words clearly and models hearing /ʃ/ at the '
+                 'beginning of shirt, not naming its letters.',
+                 '2. Pupils listen and say each first sound; sort pictures by initial phoneme during '
+                 'practice.'],
+                ['1. Teacher stretches hat and sock, then models hearing two consonants before the vowel in '
+                 'stop.',
+                 '2. Pupils move one counter for each sound in the three examples and repeat each sound '
+                 'without using letter names.'],
+                ['1. Teacher gives the five spoken words in a fresh order, then says three whole words for '
+                 'phoneme segmentation without showing the answer.',
+                 '2. Pupils produce four of five initial sounds and segment at least two of three words. '
+                 'Teacher records results and any prompt level separately.']],
+      'prior': 'Original pictures in listening order: socks /s/, shirt /ʃ/, hat /h/, shoes /ʃ/, skirt /s/. '
+               'Segment hat /h/ /æ/ /t/; sock /s/ /ɒ/ /k/; stop /s/ /t/ /ɒ/ /p/. Use one counter per sound, '
+               'not one per letter.',
+      'diff': 'Support: Give sound mats and point one box at a time. Extend: Segment an additional familiar '
+              'word, such as cap.',
+      'materials': 'Five clothing pictures, counters and three-/four-box sound mats.',
+      'closure': '1. Teacher: Say one clothing word and ask what sound comes first.\n'
+                 '2. Pupils: Say its first sound or tap the sounds in hat.',
+      'titles': ['Activity 1 — Hear first sounds', 'Activity 2 — Segment spoken words']},
+ 72: {'pin': 'bbb5fa7201c71e9432516edd1426b28d886ee42579d051ac273af7160d663100',
+      'steps': [['1. Teacher demonstrates three short instructions and how a listener’s nod or point can keep '
+                 'the exchange moving.',
+                 '2. Pupils order the picture cards and rehearse giving or following one command.'],
+                ['1. Teacher gives partners two different sequences and asks them to speak without showing '
+                 'their own order. Partners switch roles.',
+                 '2. Each pupil gives three commands in sensible order and responds non-verbally twice while '
+                 'their partner speaks.'],
+                ['1. Teacher observes a fresh three-step sequence and two listener gestures; checks that each '
+                 'gesture matches the message and allows a follow-on turn.',
+                 '2. Pupils provide the sequence and show both appropriate responses. Teacher rates the two '
+                 'skills separately.']],
+      'prior': 'Original sequence: ‘Pick up the shirt. Put on the shirt. Show me your shoes.’ Response ideas: '
+               'nod to show understanding, point to a requested item or show readiness to continue.',
+      'diff': 'Support: Provide a first/next/finally strip and response examples. Extend: Give a four-step '
+              'sequence without a picture order.',
+      'materials': 'Three sequence cards, clothing pictures or dress-up props, and two response cue cards.',
+      'closure': '1. Teacher: Ask which gesture helped a partner know to continue.\n'
+                 '2. Pupils: Show the gesture and give the first instruction again.',
+      'titles': ['Activity 1 — Model an instruction sequence', 'Activity 2 — Give and follow commands'],
+      'objectives': 'Pupils give a three-step clothing instruction sequence and use two suitable non-verbal '
+                    'responses to keep an exchange going.',
+      'criteria': 'Three basic instructions in a logical order and two appropriate non-verbal responses that '
+                  'keep the exchange going.',
       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                     '____________________.'}})
 
