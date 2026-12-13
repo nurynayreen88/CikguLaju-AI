@@ -782,6 +782,62 @@ _Y4_STAGE_009_016 = {9: ('Guru menunjukkan motif stensil BT ms 22–23 dan mener
       'Murid menunjukkan kawasan yang diperbaik dan menerangkan bentuk serta imbangan karya.',
       'Guru menyemak kestabilan tapak, kekemasan cantuman dan penggunaan dua istilah seni.')}
 
+_Y4_STAGE_017_024 = {17: ('Guru menunjukkan model hiasan dan acuan cawan serta piring daripada tema BT ms 46–47.',
+      'Murid menunjuk perbezaan bentuk acuan dan bahagian yang perlu kekal rata pada meja.',
+      'Murid mencuba tampalan jalur bertindih pada dua sampel acuan yang dialas.',
+      'Murid melakar cawan dan piring, lalu menanda kedudukan pemegang dan tapak.',
+      'Murid membandingkan dua kesan tampalan serta menerangkan satu pilihan bentuk hiasan.',
+      'Guru menyemak dua percubaan dan penggunaan istilah bentuk serta imbangan.'),
+ 18: ('Guru merujuk BT ms 48–49 dan menunjukkan cara meratakan lapisan kertas pada acuan plastik yang '
+      'disediakan.',
+      'Murid menunjukkan kedudukan sambungan yang perlu ditindih supaya tiada celah.',
+      'Murid menampal beberapa lapis jalur kertas pada acuan cawan dan piring dengan gam tidak toksik.',
+      'Murid meratakan bahagian bertindih, melabel hasil dan meletakkannya di ruang pengeringan.',
+      'Murid menunjukkan satu tempat yang telah diratakan dan menerangkan sebab menggunakan beberapa '
+      'lapisan.',
+      'Guru menyemak kedua-dua acuan, kekemasan permukaan dan cara menyusun bahan untuk kering.'),
+ 19: ('Guru menunjukkan cara menanggalkan model yang benar-benar kering untuk mengelakkan tepi terkoyak.',
+      'Murid memilih satu bahagian cawan atau piring untuk dibaiki sebelum mewarna.',
+      'Murid mengemas tepi dan melekatkan pemegang pada model cawan dengan bantuan jika perlu.',
+      'Murid mewarnakan set dan mempamerkannya sebagai hiasan, bukan untuk makanan atau minuman.',
+      'Murid membandingkan bentuk dan imbangan karya sendiri dengan satu karya rakan.',
+      'Guru menyemak satu pembaikan, kestabilan model dan dua istilah seni yang digunakan.'),
+ 20: ('Guru membezakan projek gabungan seni visual dan muzikal BT ms 4–5 dengan galeri Seni Visual untuk '
+      'sesi ini.',
+      'Murid memilih tiga karya daripada Unit 1–5 dan menamakan media atau teknik masing-masing.',
+      'Murid melakar pelan galeri dengan laluan lapang serta membahagikan peranan kumpulan.',
+      'Murid menyediakan dua kapsyen yang sepadan dan poster promosi ringkas dengan lokasi pameran.',
+      'Rakan menyemak bahawa kapsyen merujuk karya yang betul dan laluan jelas pada pelan.',
+      'Guru menyemak tiga pilihan karya, dua kapsyen dan satu pelan berserta poster ringkas.'),
+ 21: ('Guru mengulas langkah pengendalian galeri daripada projek gabungan BT ms 4–5 dan menekankan '
+      'keselamatan karya.',
+      'Murid menetapkan kedudukan tiga karya serta membahagikan tugas pembentang dan penjaga alat.',
+      'Murid menyambut pengunjung, menerangkan teknik bagi satu karya sendiri dan memberi satu ulasan khusus '
+      'kepada rakan.',
+      'Murid mengemas karya dan memulangkan peralatan mengikut senarai semak kumpulan.',
+      'Murid menunjukkan ruang pameran yang telah dibersihkan dan menyebut satu tindakan yang menjaga karya.',
+      'Guru menyemak tiga karya dipamer dengan selamat, satu ulasan dan senarai semak pemulangan.'),
+ 22: ('Guru menunjukkan dua komposisi poster larian daripada contoh BT ms 56–57 dan mengenal tajuk yang '
+      'mudah dibaca.',
+      'Murid menunjuk perbezaan saiz tajuk, ruang kosong dan kedudukan gambar larian.',
+      'Murid menyusun dua reka letak menggunakan keratan contoh sebelum menampal.',
+      'Murid melihat kedua-dua susunan dari jarak yang sama dan memilih tajuk yang paling mudah dibaca.',
+      'Murid menerangkan pilihan menggunakan istilah ruang dan penegasan.',
+      'Guru menyemak dua susunan dan dua istilah visual yang digunakan.'),
+ 23: ('Guru menunjukkan cara melorek ton arang pada kertas latihan tanpa meniup habuk dan merujuk susun atur '
+      'BT ms 58–59.',
+      'Murid menanda kawasan yang perlu dibiarkan lapang untuk maklumat acara.',
+      'Murid melakar dua reka letak dan mewarna tajuk pada pilihan yang lebih jelas.',
+      'Murid menguji satu peralihan ton pada cebisan beralas lalu memilih dua imej yang sesuai dengan tema.',
+      'Murid menunjukkan lokasi tajuk, latar dan imej serta menerangkan satu sebab pilihan.',
+      'Guru menyemak dua lakaran, tajuk berwarna dan satu ujian ton yang terkawal.'),
+ 24: ('Guru menunjukkan urutan kerja poster: tajuk, latar berton, montaj imej dan maklumat acara.',
+      'Murid menguji kedudukan dua imej untuk memastikan tajuk dan maklumat tidak terlindung.',
+      'Murid menyiapkan tajuk dan melorek latar dengan ton arang terkawal di atas alas.',
+      'Murid menampal sekurang-kurangnya dua imej larian dan menulis maklumat acara yang diberi.',
+      'Murid menunjukkan tajuk dari jarak bacaan serta lokasi imej dan maklumat.',
+      'Guru menyemak tajuk, ton, dua imej dan keterbacaan maklumat acara.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1163,6 +1219,41 @@ def _plan(year,n,root):
                     "Tapak stabil, satu semakan atau pembaikan cantuman, dan dua istilah seni digunakan.",
                     "Tandakan satu lokasi sambungan; murid yang bersedia jelaskan kesan kedudukan daun terhadap imbangan."),
             }[n]
+        if year == 4 and n in _Y4_STAGE_017_024:
+            lines = _Y4_STAGE_017_024[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                17: ("Murid membandingkan bentuk cawan dan piring melalui dua sampel tampalan.",
+                     "Dua sampel, satu lakaran berlabel serta istilah bentuk dan imbangan digunakan.",
+                     "Beri lakaran asas; murid yang bersedia banding kesan lebar jalur pada permukaan acuan."),
+                18: ("Murid membina dua model hiasan kertas berlapis yang sedia dikeringkan.",
+                     "Model cawan dan piring berlapis dengan sambungan ditindih dan diratakan.",
+                     "Beri jalur prapotong dan acuan beralas; murid yang bersedia menerangkan satu cara mengelakkan celah."),
+                19: ("Murid mengemas set hiasan serta mengulas bentuk dan imbangan karya.",
+                     "Satu pembaikan dapat ditunjukkan; model stabil dan dua istilah seni diterangkan.",
+                     "Tandakan satu tepi untuk dibaiki; murid yang bersedia bandingkan kestabilan dua bentuk tapak."),
+                20: ("Murid merancang galeri tiga karya dengan pelan lokasi, kapsyen dan promosi ringkas.",
+                     "Tiga karya, dua kapsyen media atau teknik, satu pelan laluan lapang dan satu poster ringkas.",
+                     "Beri rangka kapsyen; murid yang bersedia susun karya mengikut teknik dan terangkan pilihannya."),
+                21: ("Murid mengendalikan pameran mini, menjelaskan karya dan menjaga ruang galeri.",
+                     "Tiga karya dipamer dengan selamat, satu penerangan teknik, satu ulasan rakan dan senarai semak lengkap.",
+                     "Beri kad pemula ulasan; murid yang bersedia cadangkan susun atur yang lebih mudah dilawati."),
+                22: ("Murid membandingkan dua reka letak poster dan memilih komposisi yang jelas.",
+                     "Dua susunan imej dan tajuk, serta penerangan menggunakan ruang dan penegasan.",
+                     "Beri kad gambar dan tajuk siap; murid yang bersedia cuba satu jarak bacaan lagi."),
+                23: ("Murid memilih komposisi poster berdasarkan dua lakaran dan percubaan ton.",
+                     "Dua lakaran berlabel, tajuk berwarna dan satu ujian ton arang di atas alas.",
+                     "Beri dua templat susun atur; murid yang bersedia cadangkan cara menyerlahkan tajuk tanpa menambah teks."),
+                24: ("Murid menghasilkan poster Larian Ria melalui lukisan, montaj dan maklumat acara.",
+                     "Tajuk boleh dibaca, kesan ton jelas, dua imej larian dan maklumat acara tidak terlindung.",
+                     "Beri panduan ruang tajuk dan maklumat; murid yang bersedia reka variasi kontras supaya tajuk lebih jelas."),
+            }[n]
+            if n in (17,18,19):
+                candidate["safety"] = "Gunakan bahan bersih dan gam tidak toksik. Model hiasan sahaja, bukan untuk makanan atau minuman."
+            if n in (23,24):
+                candidate["safety"] = "Gunakan arang di atas alas dengan pengudaraan baik; jangan tiup habuk. Guru sediakan imej prapotong jika perlu."
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
