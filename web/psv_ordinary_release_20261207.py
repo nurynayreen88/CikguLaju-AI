@@ -967,6 +967,56 @@ _Y4_STAGE_033_042 = {33: ('Guru menunjukkan urutan melipat panel pualaman dan me
       'Murid menunjukkan ruang yang telah dikemaskan serta menyatakan satu penambahbaikan pameran.',
       'Guru mencatat tiga karya dipamer dengan selamat, satu ulasan lisan dan senarai semak yang lengkap.')}
 
+_Y5_STAGE_001_008 = {1: ('Guru merujuk contoh BT ms 6–9 dan menunjukkan garisan kontur serta garisan pada sayap angsa.',
+     'Murid menjejak dua jenis garisan dengan jari pada contoh dan meramal kesannya pada rupa angsa.',
+     'Murid menghasilkan dua petak capan dengan span dan putik kapas menggunakan warna yang sama.',
+     'Murid melakar angsa dan mencuba dua jenis garisan pada kontur atau sayap tanpa menutup rupa utama.',
+     'Murid melabel petak capan dan menyatakan sebab memilih satu jalinan untuk latar.',
+     'Guru menyemak dua sampel, dua garisan dan ketepatan istilah garisan serta jalinan.'),
+ 2: ('Guru menunjukkan bagaimana kedudukan badan angsa dan ruang latar mengubah imbangan lakaran.',
+     'Murid meletakkan kad rupa angsa pada dua kedudukan dan menunjuk ruang untuk capan.',
+     'Murid melakar dua susunan ringkas dan membuat dua ujian capan pada cebisan kertas.',
+     'Murid memilih satu lakaran, menanda badan, sayap serta latar dan menunjukkan tempat kedua-dua jalinan.',
+     'Rakan membaca label dan menyemak sama ada ruang capan tidak menutup rupa angsa.',
+     'Guru menyemak lakaran pilihan, dua sampel dan satu sebab memilih gabungan media.'),
+ 3: ('Guru menunjukkan urutan daripada lakaran kontur ke capan latar berpandukan BT ms 10–11.',
+     'Murid menguji sapuan cat nipis pada satu cap sebelum menggunakannya di tepi karya.',
+     'Murid melakar angsa dengan kontur yang jelas dan menambah garisan sayap pada kawasan badan.',
+     'Murid membuat capan menggunakan span dan putik kapas di dua bahagian latar tanpa menutup angsa.',
+     'Murid menunjukkan satu contoh daripada setiap alat cap dan menerangkan kesan pada latar.',
+     'Guru menilai rupa angsa, dua capan berbeza dan kawalan penggunaan alatan.'),
+ 4: ('Guru merujuk BT ms 12–13 dan menunjukkan contoh bingkai yang tidak menutup bahagian karya utama.',
+     'Murid memilih satu kawasan garisan atau capan untuk diperbaik sebelum karya dibingkaikan.',
+     'Murid memperkemas corak bulu atau latar dan memasang bingkai kad yang disediakan.',
+     'Murid mempamerkan karya dan menerangkan kesan garisan serta jalinan kepada rakan.',
+     'Rakan menunjuk satu bahagian yang berjaya dan memberi satu cadangan khusus.',
+     'Guru menyemak pembaikan, dua garisan yang jelas serta penggunaan dua istilah seni.'),
+ 5: ('Guru menunjukkan dua contoh poster habitat daripada BT ms 14–15 dan membezakan tajuk, tumpuan imej dan '
+     'latar.',
+     'Murid menunjuk tempat imej ikan bayan paling jelas dan menyatakan peranan ruang di sekelilingnya.',
+     'Murid menguji tulisan tajuk dengan dua saiz dan membandingkan kesan montaj dengan imej yang dilakar.',
+     'Murid menghasilkan dua slogan pendek tentang penjagaan habitat dan memilih slogan yang mudah dibaca.',
+     'Murid menunjukkan dua percubaan dan menerangkan penegasan serta ruang pada pilihan sendiri.',
+     'Guru menyemak dua percubaan, dua istilah seni dan kesesuaian slogan dengan tema.'),
+ 6: ('Guru menunjukkan dua susunan imej ikan bayan dan habitat pada contoh montaj.',
+     'Murid menunjukkan bagaimana saiz tajuk dan kedudukan imej mengubah tumpuan poster.',
+     'Murid menyusun dua variasi keratan tanpa gam dan mengekalkan ruang untuk slogan.',
+     'Murid melakar susunan pilihan serta melabel tajuk, ikan bayan dan latar habitat.',
+     'Murid menunjukkan perubahan antara dua susunan dan menerangkan satu sebab pilihannya.',
+     'Guru menyemak dua percubaan montaj, lakaran berlabel dan keterbacaan tajuk.'),
+ 7: ('Guru merujuk BT ms 18–19 dan menunjukkan cara merancang ruang tajuk sebelum melekatkan imej.',
+     'Murid menyusun keratan ikan bayan dan imej habitat pada latar tanpa menutupi slogan.',
+     'Murid mewarna latar laut dan menampal montaj dengan imej ikan sebagai tumpuan utama.',
+     'Murid membentuk tajuk yang jelas dan meletakkan slogan melindungi habitat pada ruang lapang.',
+     'Murid memperlihatkan poster dari jarak bacaan dan menunjuk dua imej berkaitan dengan mesejnya.',
+     'Guru menyemak tajuk, kesan montaj, slogan dan penggunaan gunting tumpul serta gam terkawal.'),
+ 8: ('Guru menunjukkan poster dengan tajuk terlindung dan satu poster dengan ruang yang jelas.',
+     'Murid mengenal pasti satu bahagian poster sendiri yang boleh diperbaik sebelum galeri.',
+     'Murid mengemaskan tampalan, bingkai atau tajuk Selamatkan Ikan Bayan tanpa menutup imej utama.',
+     'Murid mempamerkan poster dan menerangkan bagaimana ruang serta penegasan menyokong mesej habitat.',
+     'Rakan menunjuk bahagian tertentu pada poster dan memberi satu cadangan praktikal.',
+     'Guru menyemak satu pembaikan nyata, dua istilah seni dan satu ulasan membina.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1450,6 +1500,37 @@ def _plan(year,n,root):
                 42: ("Murid mempamerkan karya, membuat apresiasi dan mengurus pemulangan bahan.",
                      "Tiga karya dipamer dengan selamat, satu ulasan bahasa seni dan senarai semak lengkap.",
                      "Beri kad pemula ulasan; murid yang bersedia cadangkan satu perubahan untuk pameran seterusnya."),
+            }[n]
+        if year == 5 and n in _Y5_STAGE_001_008:
+            lines = _Y5_STAGE_001_008[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                1: ("Murid membandingkan dua capan dan menggunakan dua garisan pada lakaran angsa.",
+                    "Dua sampel capan berlabel, dua garisan dan satu sebab memilih jalinan latar.",
+                    "Beri bentuk angsa ringkas untuk dicontohi; murid yang bersedia uji jarak antara dua cap."),
+                2: ("Murid memilih antara dua susunan lakaran angsa dengan dua kesan capan.",
+                    "Lakaran pilihan berlabel badan, sayap dan latar, dua sampel dan satu sebab pemilihan.",
+                    "Beri dua susunan asas; murid yang bersedia terangkan bagaimana imbangan berubah."),
+                3: ("Murid menghasilkan lukisan angsa dengan kontur jelas serta dua kesan capan pada latar.",
+                    "Rupa angsa jelas, dua bahan capan digunakan dan satu kesan cap dijelaskan.",
+                    "Beri garis kontur panduan dan cebisan latihan; murid yang bersedia pelbagaikan jarak cap pada latar."),
+                4: ("Murid mengemas karya angsa dan menerangkan kesan garisan serta jalinan.",
+                    "Karya berbingkai, satu pembaikan, dua garisan jelas dan dua istilah seni tepat.",
+                    "Beri bingkai kad prapotong; murid yang bersedia terangkan perbezaan sebelum dan selepas kemasan."),
+                5: ("Murid meneroka tajuk dan montaj serta memilih slogan menjaga habitat ikan bayan.",
+                    "Dua percubaan, dua istilah seni tentang susun atur dan satu slogan yang jelas.",
+                    "Beri beberapa imej dan kata kerja pilihan; murid yang bersedia bandingkan dua kedudukan tajuk."),
+                6: ("Murid menguji dua susunan montaj dan memilih satu reka letak poster.",
+                    "Dua percubaan, lakaran dengan tiga label dan satu sebab pemilihan reka letak.",
+                    "Beri kad imej prapotong; murid yang bersedia tunjuk bagaimana saiz tajuk mengubah penegasan."),
+                7: ("Murid menghasilkan poster montaj ikan bayan dengan slogan menjaga habitat.",
+                    "Tajuk boleh dibaca, imej ikan menyerlah, ada imej habitat dan slogan berkaitan.",
+                    "Beri panduan ruang tajuk dan imej; murid yang bersedia jelaskan cara mengekalkan penegasan."),
+                8: ("Murid mengemas poster dan menilai ruang serta penegasan semasa galeri.",
+                    "Satu pembaikan nyata, dua istilah seni yang tepat dan satu cadangan membina.",
+                    "Beri kad pemula ulasan; murid yang bersedia bandingkan keterbacaan poster selepas perubahan."),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
