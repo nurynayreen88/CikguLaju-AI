@@ -267,6 +267,102 @@ _Y2_STEP_PILOT = {
         "Guru menyemak kad bahasa seni, dua sampel picitan dan catatan perbezaan antara bahan.",
         "Murid menunjukkan satu jalinan dan satu bentuk pada sampelnya menggunakan istilah yang sesuai.",
     ),
+    31: (
+        "Guru merujuk BT ms 66–67 dan menunjukkan bentuk kubus dan silinder serta cara memicit bebola doh.",
+        "Murid membandingkan contoh dinding nipis dan tebal sebelum memilih cara picitan yang hendak diuji.",
+        "Murid membuat dua sampel picitan dengan ketebalan berbeza dan menguji sama ada kedua-duanya kekal tegak.",
+        "Murid melakar satu bekas tembikar dan melabel bukaan serta ketebalan dinding yang dipilih.",
+        "Guru menyemak dua percubaan teknik dan label pada lakaran.",
+        "Murid menyatakan satu sebab memilih ketebalan dinding yang dapat mengekalkan bentuk bekas.",
+    ),
+    32: (
+        "Guru merujuk BT ms 68–69 lalu menunjukkan cara membulatkan doh dan menekan pusatnya dengan ibu jari.",
+        "Murid meniru gerakan picitan perlahan dan memeriksa bukaan pada contoh sebelum mengerjakan doh sendiri.",
+        "Murid membentuk tembikar mini dengan memicit dinding sambil memusing bekas untuk mengekalkan ketebalan.",
+        "Murid meratakan tapak, mengukuhkan bibir yang rapuh dan meletakkan karya di ruang pengeringan yang ditanda.",
+        "Guru menyemak sekurang-kurangnya dua ciri seperti bukaan seimbang, dinding tidak rapuh atau tapak rata.",
+        "Murid menunjukkan ciri yang dicapai dan membersihkan alas serta menyimpan pencungkil tumpul selepas digunakan.",
+    ),
+    33: (
+        "Guru merujuk kemasan tembikar dalam BT ms 68–69 dan memeriksa sama ada karya cukup kering untuk dicat.",
+        "Murid mengenal satu bahagian bibir atau tapak yang memerlukan kemasan sebelum karya dipamerkan.",
+        "Murid mengemas bibir dan tapak dengan cara yang ditunjukkan guru, kemudian mewarna menggunakan cat poster jika sudah kering.",
+        "Murid mempamerkan karya dan menunjuk contoh bentuk serta jalinan pada tembikar sendiri.",
+        "Guru menyemak kestabilan, kemasan dan ketepatan dua istilah seni yang digunakan.",
+        "Murid menyatakan satu kekuatan karya dan mencadangkan satu cara menambah baik hasilnya.",
+    ),
+    34: (
+        "Guru menunjukkan BT ms 74–75 dan meminta murid membanding saiz rama-rama, warna dan kontra.",
+        "Murid melihat dua sapuan pada kertas kering dan mengenal satu perbezaan tona antara cat air dengan cat poster.",
+        "Murid melakar dua susun atur bunga dan rama-rama, kemudian menguji satu sapuan setiap media pada kertas kering.",
+        "Murid menunjukkan perbezaan sapuan dan mencatat pemerhatian ringkas pada dua sampel teknik.",
+        "Guru menyemak kad bahasa seni, dua sampel serta catatan tentang tona atau kontra.",
+        "Murid menggunakan dua istilah untuk menerangkan saiz, tona atau kontra warna pada lakaran pilihan.",
+    ),
+    35: (
+        "Guru merujuk BT ms 76–77 dan mencontohkan sapuan berus pada kertas kering.",
+        "Murid membanding dua percubaan seperti sapuan cair dan sapuan pekat sebelum memilih tona latar.",
+        "Murid melakar bunga serta rama-rama dan melabel bahagian yang akan dicat.",
+        "Murid membuat dua ujian sapuan pada kertas kering, kemudian menanda sapuan yang dikehendaki untuk Taman Mini.",
+        "Guru menyemak label bunga dan rama-rama serta dua percubaan sapuan.",
+        "Murid memberi satu sebab memilih sapuan atau tona tertentu untuk catan.",
+    ),
+    36: (
+        "Guru merujuk BT ms 78–79 dan menunjukkan sapuan cat air pada kertas kering serta teknik titik dengan putik kapas.",
+        "Murid menguji satu sapuan dan satu titik pada cebisan kertas supaya tahu mengekalkan sempadan rupa.",
+        "Murid melakar bunga serta rama-rama dan mewarnakannya dengan sapuan basah atas permukaan kering.",
+        "Murid menambah titik dan tona latar dengan terkawal, kemudian meletakkan karya di ruang pengeringan.",
+        "Guru memeriksa rupa yang dikenal pasti dan dua ciri teknik, iaitu sapuan basah atas kering serta teknik titik.",
+        "Murid menunjukkan ciri teknik pada karya dan membersihkan tumpahan serta menyimpan alat dengan selamat.",
+    ),
+    37: (
+        "Guru menunjukkan karya Taman Mini pada BT ms 78–79 dan menerangkan bila karya yang kering boleh dibingkaikan.",
+        "Murid mengenal satu bahagian bunga atau rama-rama yang perlu dikemas dan memilih tempat bingkai.",
+        "Murid mengemas rupa atau tona yang kurang jelas dan memasang bingkai kertas pada karya yang telah kering.",
+        "Murid mempamerkan catan dan menunjuk dua unsur seperti kontra dan tona semasa membuat apresiasi.",
+        "Guru menyemak kekemasan bingkai serta ketepatan dua istilah seni yang digunakan pada karya.",
+        "Murid menyatakan satu kekuatan catan dan mencadangkan satu penambahbaikan yang masih boleh dibuat.",
+    ),
+    38: (
+        "Guru menunjukkan BT ms 84–85 dan menerangkan bagaimana garisan berlingkar, zigzag serta titik menunjukkan pergerakan.",
+        "Murid memerhati demonstrasi sapuan cat cair ke atas garisan yang dibuat dengan oil pastel dan krayon lilin.",
+        "Murid menghasilkan dua sampel resis, satu dengan oil pastel dan satu dengan krayon lilin, kemudian menyapu cat cair.",
+        "Murid mencatat satu perbezaan antara sampel dan memilih jenis garisan bagi lakaran ikan atau riak.",
+        "Guru menyemak kad bahasa seni, dua sampel resis dan catatan perbezaan media.",
+        "Murid menunjuk contoh penolakan cat dan menyebut dua istilah bahasa seni berkaitan garisan atau pergerakan.",
+    ),
+    39: (
+        "Guru merujuk BT ms 88–89 dan menunjukkan cara garisan oil pastel putih menentang sapuan cat poster cair.",
+        "Murid mengenal tiga jenis garisan sesuai untuk mewakili ikan, riak dan tumbuhan laut.",
+        "Murid melakar hidupan laut dan menegaskan tiga variasi garisan menggunakan oil pastel putih atau cerah.",
+        "Murid menyapu cat poster cair dengan kemas dan meletakkan catan di ruang kering selepas alatan dibersihkan.",
+        "Guru menyemak imej hidupan laut, tiga variasi garisan resis dan kemasan sapuan warna.",
+        "Murid menunjukkan bahagian yang jelas kesan resisnya dan menerangkan bagaimana oil pastel menghalang cat.",
+    ),
+    40: (
+        "Guru merujuk Suasana Hidupan Laut pada BT ms 88–89 dan menunjukkan kesan kontra serta pergerakan garisan.",
+        "Murid mengenal satu bahagian resis pada karya sendiri yang perlu ditonjolkan atau dikemas.",
+        "Murid mengemas garisan ikan atau riak pada karya tanpa menutup kesan resis yang sedia ada.",
+        "Murid mempamerkan karya dan menerangkan garisan atau pergerakan dengan menunjukkan dua contoh pada karya.",
+        "Guru menyemak kemasan dan ketepatan dua istilah seni yang digunakan semasa apresiasi.",
+        "Murid menyatakan satu kekuatan karya dan mencadangkan satu pembaikan yang boleh menonjolkan kesan resis.",
+    ),
+    41: (
+        "Guru merujuk panduan projek gabungan dalam BT ms 46–47 dan menerangkan skop galeri Seni Visual Unit 6–10.",
+        "Murid memeriksa pelan ruang dan memilih lokasi karya yang tidak menghalang laluan pelawat.",
+        "Murid dalam kumpulan memilih tiga karya dan menyediakan kapsyen yang memadankan tajuk dengan media atau teknik.",
+        "Murid melakar kedudukan karya, membahagi peranan dan menetapkan satu langkah menjaga keselamatan ruang.",
+        "Guru menyemak tiga karya, ketepatan kapsyen, pelan galeri dan laluan yang selamat.",
+        "Wakil kumpulan menunjukkan lokasi satu karya pada pelan dan menyatakan tugasnya semasa pameran.",
+    ),
+    42: (
+        "Guru merujuk BT ms 46–47 dan mengingatkan bahawa sesi ini mempamerkan karya Seni Visual.",
+        "Murid memeriksa laluan dan susun atur karya sebelum membuka pameran kepada rakan sekelas.",
+        "Murid mempamerkan karya Unit 6–10 dan menerangkan dua teknik secara bergilir kepada pengunjung.",
+        "Murid memberi satu ulasan sopan, memulangkan hasil kepada pemilik, kemudian mengemas ruang.",
+        "Guru mendengar penerangan dan ulasan seni murid serta menyemak keselamatan ruang pameran.",
+        "Murid bersama kumpulan menyemak bahan telah dikembalikan dan ruang dibiarkan bersih.",
+    ),
 }
 
 def _rpt(year):
@@ -447,8 +543,10 @@ def _plan(year,n,root):
                 lines = _Y2_STEP_PILOT[n]
                 for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
                     candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
-                if n == 17:
-                    candidate["materials"] += ", krayon tidak toksik"
+                extra_materials = {17: "krayon tidak toksik", 33: "cat poster tidak toksik dan berus",
+                                   34: "cat poster tidak toksik", 36: "putik kapas", 38: "krayon lilin"}
+                if n in extra_materials:
+                    candidate["materials"] += ", " + extra_materials[n]
         # Editorial print adaptation of the verified Senja Nan Indah source:
         # same artwork, medium, technique, printed pages, SK and SP.
         if (year,n) == (4,3):
