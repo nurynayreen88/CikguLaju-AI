@@ -2243,6 +2243,267 @@ _Y2_EDITORIAL.update({85: {'pin': 'd5e001f76113acc9ba0f695f920ecc6153639c6743d14
       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                     '____________________.'}})
 
+_Y2_EDITORIAL.update({97: {'pin': 'e6d5a34e7700775d031fda7a5e304e614e10e9041249a71699f721b347306148',
+      'steps': [['1. Teacher models one actual ability question and a true yes/no answer, using the action '
+                 'game.',
+                 '2. Pupils practise one question and one personal answer with an icon prompt.'],
+                ['1. Teacher gives each pair three shuffled activity icons and shows how to keep a tick/cross '
+                 'survey.',
+                 '2. Pupils take turns as interviewer and respondent; mark the answers actually heard.'],
+                ['1. Teacher checks three questions and three relevant answers per pupil against the '
+                 'criterion.',
+                 '2. Pupils change partners and repeat the exchange with new cards without a sentence chart.']],
+      'prior': 'Refreshing asking vs answering using SB p.97 ability pictures.',
+      'diff': 'Support: show two action icons at a time. Extend: ask about a new activity and add its icon.',
+      'materials': 'SB p.97 activity pictures; six ability icons and a three-row survey slip.',
+      'opening': 'Mime two actions from p.97 for pupils to guess.',
+      'closure': 'Share one answer classmates did not expect.',
+      'titles': ['Activity 1 — Interview about abilities', "Activity 2 — Record a partner's answer"],
+      'objectives': 'Pupils ask three basic personal ability questions and give three personal ability '
+                    'statements.',
+      'criteria': 'three clear questions and three relevant personal answers.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 98: {'pin': 'dac709f8fda9dcc264be29b3e766920c33c7c9927d9435d13a09373781d1b4b3',
+      'steps': [['1. Teacher models matching an original printed sentence to the picture that shows its whole '
+                 'meaning.',
+                 '2. Pupils justify the match by pointing to the important phrase, not just the word robot.'],
+                ['1. Teacher gives three new sentence cards on building, getting batteries and fixing the '
+                 "robot's speech.",
+                 '2. Pupils read each sentence and select an idea icon; teacher then puts the printed cards '
+                 'away.'],
+                ['1. Teacher checks three main ideas and reads two short detail prompts about the batteries '
+                 'and who helps.',
+                 '2. Pupils show their independent reading choices, then answer the two listening questions '
+                 'separately.']],
+      'prior': 'Main-idea cards: The friends build a robot together; the robot needs batteries; Misty helps it '
+               'speak clearly. Listening prompts: What does the robot need? Who helps it speak?',
+      'diff': 'Support: limit choices to two distinct icons. Extend: retell the three events using the icons.',
+      'materials': 'SB pp.98–99 picture story; three new summary cards, main-idea icons and two spoken detail '
+                   'prompts.',
+      'opening': 'Show the robot picture and ask what might go wrong.',
+      'closure': 'Put the three main-idea pictures in story order.',
+      'titles': ['Activity 1 — Find the main idea', 'Activity 2 — Separate reading and listening clues'],
+      'objectives': 'Pupils identify three main ideas from simple printed sentences and two details from '
+                    'supported spoken sentences.',
+      'criteria': 'three correct sentence main ideas and two correct listening-detail answers.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 99: {'pin': '8d50d355ba776bf1132c1476d2e108f644bb2706f571150dc982e140e725ee46',
+      'steps': [['1. Teacher models a true positive and negative ability for a frog, and models asking whether '
+                 'it can do something.',
+                 '2. Pupils choose one suitable action icon and say a complete statement without copying.'],
+                ['1. Teacher gives pupils different familiar animal pictures and cues three true ability '
+                 'statements.',
+                 '2. Pupils write three statements, hide their cards and use two new questions to guess a '
+                 "partner's animal."],
+                ["1. Teacher checks three written meanings and hears each pupil's two question-answer "
+                 'exchanges.',
+                 '2. Pupils hand in independent writing and show the card only after answering the '
+                 'questions.']],
+      'prior': 'Can and cannot in sentences about familiar animals, not spelling correction.',
+      'diff': 'Support: provide can/cannot word cards and a limited set of verbs. Extend: contrast two '
+              'animals.',
+      'materials': 'Teacher-created picture cards of familiar animals and actions; mini writing slips.',
+      'opening': 'Mime an action and have pupils suggest an animal that can do it.',
+      'closure': 'Share a true ability a partner guessed correctly.',
+      'titles': ['Activity 1 — Write true animal abilities', 'Activity 2 — Guess the animal by asking'],
+      'objectives': "Pupils write three short animal ability sentences using can/can't and ask and answer two "
+                    'ability questions.',
+      'criteria': 'three accurate written ability statements and two clear ability exchanges.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 100: {'pin': '80e2d1d7c8ef7846ded9ff7a68c0d70cab98e8b8c08a3a1438a8250123995d44',
+       'steps': [['1. Teacher reads a rhyme about a robot waving, turning and clapping, without giving those '
+                  'actions as commands.',
+                  '2. Pupils choose gestures as the lines are read again and signal their favourite part '
+                  'without speaking.'],
+                 ['1. Teacher puts the rhyme away. Practise one different command, then give four: point to '
+                  'the door, touch the desk, show two fingers and put the pencil down.',
+                  '2. Pupils practise waiting for each cue before acting; use seated gestures for space.'],
+                 ['1. Teacher records three suitable rhyme responses and at least three of four separately '
+                  'given directions.',
+                  '2. Pupils respond to the rhyme and the four directions as two distinct checks.']],
+       'prior': 'Rhyme: My robot waves to greet a friend. / It turns around and starts again. / It claps in '
+                'time and taps its feet. / Then sits down to rest on its seat.',
+       'diff': 'Support: rehearse with one icon before scoring. Extend: lead a short, different instruction '
+               'sequence.',
+       'materials': 'Teacher-created four-line robot rhyme with gestures; four instruction cues and a '
+                    'recording grid.',
+       'opening': 'Choose safe hand gestures pupils can do at their seats.',
+       'closure': 'Repeat a favourite gesture on the final line.',
+       'titles': ['Activity 1 — Respond to a robot rhyme', 'Activity 2 — Follow a different set of directions'],
+       'objectives': 'Pupils show appreciation of an action rhyme through three non-verbal responses and '
+                     'follow four supported classroom instructions.',
+       'criteria': 'three appropriate non-verbal responses to the rhyme and at least three of four correct '
+                   'instruction responses.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 101: {'pin': '70d98cc82b88b5aff289370cb091f80caf8e2b5a89f6bfaa6a11810a38691c8a',
+       'steps': [['1. Teacher uses a practice clue about another robot to model listening for the feature that '
+                  'rules out a choice.',
+                  '2. Pupils point to the single feature they heard and check against the picture.'],
+                 ['1. Teacher reads five complete clue sentences using square head, green eye, long arms, blue '
+                  'eyes and round head.',
+                  '2. Pupils record A/B privately, then answer which robot has short arms and which has one '
+                  'eye.'],
+                 ['1. Teacher checks detail key A, B, B, A, B and two answers A, B separately; notes any '
+                  'replay or prompt.',
+                  '2. Pupils submit five choices and point to the answer to each oral question.']],
+       'prior': 'Colour, shape and body parts that distinguish two robots.',
+       'diff': 'Support: enlarge visuals and replay a practice clue. Extend: distinguish a fresh clue with two '
+               'attributes.',
+       'materials': 'Two original robot visuals; A square head, two blue eyes, short arms; B round head, one '
+                    'green eye, long arms.',
+       'opening': 'Reveal two robots and notice how their pictures differ.',
+       'closure': 'Ask pupils to share the feature that helped them decide.',
+       'titles': ['Activity 1 — Listen for one identifying detail',
+                  'Activity 2 — Choose the robot from spoken clues'],
+       'objectives': 'Pupils identify four of five details in supported spoken sentences and understand two '
+                     'short supported questions.',
+       'criteria': '4/5 accurate choices and two relevant responses.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 102: {'pin': '0c3b864a0452a627277358f563f756f3efcc5511c1fa93e7370013cc344031a7',
+       'steps': [['1. Teacher models “Hello, I’m … I’m seven.” Contrast statements with “What is your name?” '
+                  'and “What can you do?”',
+                  '2. Pupils sort icon prompts and practise introducing themselves using fixed phrases.'],
+                 ['1. Teacher sets up rotating paired interviews and a small-group introduction turn.',
+                  '2. Pupils interview a partner, then face their group and give their own introduction, not '
+                  "the partner's."],
+                 ['1. Teacher checks the required introduction phrases and personal questions against the '
+                  'criteria, noting prompts.',
+                  '2. Each pupil gives the short introduction and asks the questions without reading a full '
+                  'script.']],
+       'prior': 'Names, ages and personal abilities in spoken introductions and basic questions.',
+       'diff': 'Support: display the cue icons in order. Extend: ask a different question about an ability.',
+       'materials': 'Name/age/ability cue icons; small interview slips and teacher checklist.',
+       'opening': 'Introduce yourself with one personal detail pupils recognise.',
+       'closure': 'Invite pupils to say one question that helped them learn about a classmate.',
+       'titles': ['Activity 1 — Introduce yourself to a group',
+                  'Activity 2 — Build an interview with personal questions'],
+       'objectives': 'Each pupil introduces themselves to an audience using fixed phrases and asks a partner '
+                     'two basic personal questions.',
+       'criteria': 'one clear self-introduction and two appropriate personal questions.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 103: {'pin': 'ba37031bcc3b4731061460b3fbb38fb12d7c8ff5fac41d46234a12904bb41f10',
+       'steps': [['1. Teacher says an unscored CVC word, stretches the sounds and models pushing one counter '
+                  'for each phoneme.',
+                  '2. Pupils rehearse with another practice word and say each sound without relying on print.'],
+                 ['1. Teacher says leg, run, can and jump; contrasts the beginning, middle and end in the CVC '
+                  'examples.',
+                  '2. Pupils segment four words; use three boxes to locate the requested sound in three CVC '
+                  'words.'],
+                 ['1. Teacher records four independent segmentations and three positions; does not score '
+                  'letter names as sounds.',
+                  '2. Pupils tap or say each sound aloud and point to the requested position.']],
+       'prior': 'Hear and separate phonemes rather than match whole words to pictures.',
+       'diff': 'Support: model a different short word with counters. Extend: swap the first sound to form a '
+               'new word.',
+       'materials': 'Three-box sound strips, counters and teacher word cards: leg, run, can and jump.',
+       'opening': 'Tap the separate sounds in a short practice word.',
+       'closure': 'Have pupils explain which box represents the final sound.',
+       'titles': ['Activity 1 — Hear and segment words', 'Activity 2 — Identify where a sound occurs'],
+       'objectives': 'Pupils segment sounds in four familiar words and identify beginning, middle and final '
+                     'sounds in three words.',
+       'criteria': 'four correctly segmented words and three accurate sound-position identifications.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 104: {'pin': '96a17d354bdff18fab40181a27b2aae92d49d17bbca4d8d5e63ed16a08be106d',
+       'steps': [['1. Teacher models spelling an unscored familiar action word from speech and naming its '
+                  'first letter.',
+                  '2. Pupils practise recalling the letters, then move the model out of view.'],
+                 ['1. Teacher runs four action stations; says each target word without showing its spelling.',
+                  '2. Pupils write the target word at each station and separately name the shuffled letter '
+                  'cards.'],
+                 ['1. Teacher scores four independent spellings and four letter names separately, recording '
+                  'any cue.',
+                  '2. Pupils submit their own spellings and name the letters one at a time.']],
+       'prior': 'Action-word spelling and separate naming of alphabet letters.',
+       'diff': 'Support: use large cards and a dry-erase board. Extend: spell one more familiar action word.',
+       'materials': 'Picture cues for run, jump, clap and dance; letter cards r, j, c and d; writing board.',
+       'opening': 'Reveal an action silhouette and ask pupils to say the action.',
+       'closure': 'Share one strategy pupils used to remember the spelling.',
+       'titles': ['Activity 1 — Name letters and prepare to spell',
+                  'Activity 2 — Spell from dictation without copying'],
+       'objectives': 'Pupils spell four familiar action words accurately and identify four alphabet letters.',
+       'criteria': 'four accurately spelled words and four correctly named letters.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 105: {'pin': 'aef27271440299ae27b8d1cf88c52046ba2b7d4e50086f067fe4126f547a372b',
+       'steps': [['1. Teacher models a short chant and changes one action while keeping the beat and repeated '
+                  'opening line.',
+                  '2. Pupils try one different line and check it still fits the beat.'],
+                 ['1. Teacher gives pairs four action slots and checks their new combination makes sense.',
+                  '2. Pupils compose four lines, perform them, and swap two ability questions about their '
+                  'robots.'],
+                 ['1. Teacher checks the four-line chant for original choices and hears two actual individual '
+                  'ability exchanges.',
+                  "2. Pupils present their chant and ask/answer about actions in their or a partner's "
+                  'version.']],
+       'prior': 'Chant starter: Robot, robot, bend and stretch. / Robot, robot, catch and fetch. / Robot, '
+                'robot, touch the ground. / Robot, robot, turn around.',
+       'diff': 'Support: give only a repeated opening. Extend: compose an original closing line.',
+       'materials': 'Original robot chant starter, action cards, four-line strip and a steady beat.',
+       'opening': 'Clap a beat and have pupils add one robot action to it.',
+       'closure': 'Repeat a line a pupil invented.',
+       'titles': ['Activity 1 — Change the actions in a chant', 'Activity 2 — Perform and interview the robot'],
+       'objectives': 'Pupils create a four-line robot chant and ask and answer two questions about robot '
+                     'abilities.',
+       'criteria': 'one original four-line chant and two ability question-and-answer exchanges.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 106: {'pin': '9b6c4961b1b7541927c2a0fc3b39825aa5e71af8f58d41ac7ce12bfa994132ea',
+       'steps': [['1. Teacher points to the phonics illustration; models /g/ at the start of a new rehearsal '
+                  'word and at the end of another.',
+                  '2. Pupils hear the sound, repeat it and signal the position in the rehearsal words.'],
+                 ['1. Teacher says four target words aloud before revealing their print, then puts out the '
+                  'first/last mats.',
+                  '2. Pupils repeat go, game, bag and leg and sort each printed item to the correct mat.'],
+                 ['1. Teacher checks /g/ in all four spoken answers and four positions, one at a time.',
+                  '2. Pupils reproduce each sound within the word, then indicate the printed first/last '
+                  'position independently.']],
+       'prior': 'The SB p.99 phonics picture includes /g/ words; practise first and final positions '
+                'separately.',
+       'diff': 'Support: repeat the practice model and use position icons. Extend: classify a new familiar /g/ '
+               'word.',
+       'materials': 'SB p.99 phonics picture; original practice cards go, game, bag, leg and initial/final '
+                    'mats.',
+       'opening': 'Show the go-kart illustration and invite pupils to listen for one sound.',
+       'closure': 'Contrast one word beginning with /g/ and one ending with it.',
+       'titles': ['Activity 1 — Hear and reproduce the /g/ sound', 'Activity 2 — Locate /g/ in printed words'],
+       'objectives': 'Pupils recognise and reproduce /g/ in four familiar words and identify initial or final '
+                     '/g/ in printed words.',
+       'criteria': 'four correct /g/ responses and four initial/final sound identifications.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 107: {'pin': 'a40855d216d7c5c0c801b29ce5c2a59af44ceaa2f9d5d1f22850a3cf3dca196e',
+       'steps': [['1. Teacher uses the p.100 activity pictures to model a basic personal ability question and '
+                  "record the partner's real reply.",
+                  '2. Pupils compare how yes and no answers look on the practice slip.'],
+                 ['1. Teacher asks each pupil to interview a partner using three different action cues and to '
+                  'retain the actual answers.',
+                  '2. Pupils ask three questions, then write two complete question-and-answer pairs from the '
+                  'interview.'],
+                 ['1. Teacher hears three spoken questions and compares two written pairs with the response '
+                  'notes.',
+                  '2. Pupils hand in individual writing and show the interview notes if the teacher checks an '
+                  'answer.']],
+       'prior': 'The p.100 survey asks classmates about personal abilities.',
+       'diff': 'Support: offer icons and one question stem. Extend: substitute a new ability and add a '
+               'question.',
+       'materials': 'SB p.100 survey pictures; three question cards and a two-row writing slip.',
+       'opening': 'Point to p.100 survey pictures and elicit familiar actions.',
+       'closure': 'Report one true classmate answer without guessing.',
+       'titles': ['Activity 1 — Model a real ability survey',
+                  'Activity 2 — Ask, listen and write what was said'],
+       'objectives': "Pupils ask three basic questions about a partner's abilities and write two survey "
+                     'questions with their answers.',
+       'criteria': 'three appropriate spoken questions and two written question-and-answer pairs.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
