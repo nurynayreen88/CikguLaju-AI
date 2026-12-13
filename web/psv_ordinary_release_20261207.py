@@ -365,6 +365,95 @@ _Y2_STEP_PILOT = {
     ),
 }
 
+_Y3_STEP_PILOT = {1: ('Guru membandingkan kedudukan roda dekat dan roda jauh pada contoh BT ms 6–7 dan menunjukkan silang pangkah '
+     'dengan jarak berbeza.',
+     'Murid menelusuri roda dan asap pada contoh, lalu menunjuk satu bahagian yang nampak dekat atau jauh.',
+     'Murid mengisi dua petak kecil dengan silang pangkah rapat dan jarang menggunakan pensel yang sama.',
+     'Murid membanding gelap-cerah dan menanda petak yang sesuai untuk ruang terlindung pada lakaran lokomotif.',
+     'Guru menyemak dua sampel, meminta dua istilah bahasa seni dan menilai satu sebab pemilihan silang pangkah.',
+     'Murid menunjukkan garisan pada salah satu petak dan menerangkan kesan ruang tanpa meniru contoh guru.'),
+ 2: ('Guru merujuk BT ms 8–9 dan menunjukkan dua kedudukan roda serta cara garisan beralun menggerakkan asap.',
+     'Murid meneliti contoh dan menguji dua arah asap pada kertas kecil.',
+     'Murid menghasilkan dua lakaran awal dengan kedudukan roda yang berbeza dan arah asap yang jelas.',
+     'Murid melabelkan dua jenis garisan, membandingkan lakaran dan memilih satu untuk diteruskan.',
+     'Guru menyemak dua lakaran, dua label jenis garisan dan alasan pemilihan susunan roda.',
+     'Murid menunjukkan pada lakaran bagaimana satu perbezaan kedudukan menyampaikan ruang atau gerak.'),
+ 3: ('Guru menunjukkan semula urutan BT ms 8–9: rupa lokomotif, roda bertindih, asap dan silang pangkah.',
+     'Murid menentukan dua kawasan sesuai untuk silang pangkah rapat atau jarang, menggunakan lakaran pilihan '
+     'sendiri.',
+     'Murid melukis lokomotif, menyusun roda dengan sebahagian bertindih dan membina asap menggunakan garisan '
+     'beralun.',
+     'Murid menambah dua kesan silang pangkah dengan jarak berbeza, mengikut ruang yang telah ditanda.',
+     'Guru menyemak karya lengkap, dua kesan silang pangkah, roda berlapis dan asap bergerak.',
+     'Murid menunjuk dua kawasan teknik dan membaiki satu kesan yang belum jelas sebelum menyimpan karya.'),
+ 4: ('Guru menggunakan BT ms 8–9 untuk menunjukkan satu ciri kemasan dan memberi contoh ulasan spesifik tentang '
+     'roda atau asap.',
+     'Murid menyemak karya sendiri untuk memilih satu bahagian yang boleh dikemas tanpa menghilangkan silang '
+     'pangkah.',
+     'Murid mengemas satu bahagian yang dipilih dan mempamerkan karya mengikut giliran kumpulan.',
+     'Murid menggunakan istilah ruang dan pergerakan untuk mengulas karya rakan dengan menunjuk bahagian yang '
+     'dimaksudkan.',
+     'Guru memeriksa kemasan sebenar, mendengar dua istilah seni dan merekodkan satu ulasan rakan yang relevan.',
+     'Murid menyatakan pembaikan yang dibuat dan menulis satu cadangan seterusnya berdasarkan maklum balas.'),
+ 5: ('Guru merujuk contoh montaj BT ms 14–15 dan menunjukkan perbezaan imej di ruang hadapan dan belakang.',
+     'Murid membandingkan contoh yang seimbang dengan contoh yang berat di satu sisi menggunakan kad gambar.',
+     'Murid menguji dua susunan kad tanpa gam, dengan menukar saiz dan kedudukan imej utama.',
+     'Murid menunjukkan bagaimana satu susunan membuat imej kelihatan bersatu dan seimbang.',
+     'Guru menyemak dua susunan dan meminta murid menunjuk dua unsur dengan menggunakan istilah seni yang tepat.',
+     'Murid menjelaskan pilihan susunan yang paling jelas menunjukkan ruang dan kesatuan.'),
+ 6: ('Guru merujuk Poster Perayaan BT ms 16–17 dan menunjukkan pilihan gambar pelbagai saiz yang masih menepati '
+     'tema.',
+     'Murid menyisih gambar yang tidak sesuai dan memilih bahan latar serta imej utama.',
+     'Murid merancang dua cadangan susunan poster pada kertas berbeza sebelum menampal.',
+     'Murid menandakan ruang hadapan, belakang dan tajuk pada susunan pilihan, kemudian semak imbangan secara '
+     'berpasangan.',
+     'Guru menilai dua susun atur serta sebab pemilihan tema, ruang dan kedudukan tajuk.',
+     'Murid menunjukkan satu gambar yang diubah kedudukan untuk menguatkan imbangan atau kesatuan.'),
+ 7: ('Guru menunjukkan urutan poster montaj BT ms 16–17 dan mendemonstrasi cara menggunting dengan selamat serta '
+     'menyapu gam nipis.',
+     'Murid menyusun gambar ikut lakaran dan menerima satu maklum balas sebelum kerja tampalan.',
+     'Murid melekatkan latar dan menyusun imej tema, dengan imej besar di ruang hadapan dan imej kecil di '
+     'belakang.',
+     'Murid menampal imej satu persatu, meratakan tepi dan meletakkan tajuk tanpa mengganggu imej utama.',
+     'Guru memeriksa kesesuaian tema, ruang, imbangan dan kemasan gam pada poster sebenar.',
+     'Murid menunjukkan dua keputusan reka letak sambil mengemas potongan dan memulangkan gunting.'),
+ 8: ('Guru menunjukkan satu contoh poster montaj kemas daripada BT ms 16–17 dan satu contoh yang ruangnya '
+     'mengelirukan.',
+     'Murid menanda satu masalah nyata pada karya sendiri seperti tepi terangkat atau tajuk menindih imej.',
+     'Murid memperbaiki bahagian yang ditanda, mempamerkan hasil dan menerangkan satu pilihan ruang atau '
+     'imbangan.',
+     'Murid mengulas poster rakan dengan dua istilah bahasa seni dan satu cadangan yang boleh dibuat.',
+     'Guru menyemak satu kemasan yang ditambah baik dan mendengar ulasan murid sambil merujuk hasil sebenar.',
+     'Murid merekodkan satu kekuatan dan satu pembaikan yang masih wajar dibuat selepas menerima maklum balas.'),
+ 9: ('Guru menunjukkan keratan bendi dan saderi prapotong berpandukan BT ms 22–23 dan mencontohkan tekanan capan '
+     'yang terkawal.',
+     'Murid membandingkan rupa dan jalinan dua permukaan sebelum meramal capannya.',
+     'Murid mengecap kedua-dua bahan pada kertas sampel, memilih warna yang berbeza jelas daripada latar.',
+     'Murid melabel setiap bahan dan menunjukkan perbezaan rupa atau kesan tekanannya.',
+     'Guru menyemak dua sampel berlabel dan mendengar perbandingan bentuk dan kontra pada hasil sebenar.',
+     'Murid menjelaskan bahan yang akan dipilih sebagai motif serta sebabnya.'),
+ 10: ('Guru merujuk Selempang Pancar BT ms 24–25 dan menunjukkan susunan pancaran daripada satu titik tengah.',
+      'Murid membanding susunan pancaran yang teratur dengan satu susunan yang kurang jelas kedudukan pusatnya.',
+      'Murid melakar dua susunan motif pada kertas, kemudian menguji dua capan pada cebisan kain.',
+      'Murid memilih susunan berdasarkan kejelasan motif, jarak dan beza warna pada kedua-dua sampel.',
+      'Guru menyemak dua lakaran, dua ujian capan dan sebab pilihan sebelum kain akhir digunakan.',
+      'Murid menunjukkan pusat susunan pilihan dan menanda cap pertama pada lakaran.'),
+ 11: ('Guru mempamer contoh Selempang Pancar BT ms 24–25 serta cara menggunakan acuan tumpul dan bahan '
+      'prapotong.',
+      'Murid menanda pusat dan arah pancaran pada kain putih mengikut lakaran yang dipilih.',
+      'Murid mengecap saderi dan bendi dalam susunan pancaran sambil mengawal jumlah cat dan tekanan.',
+      'Murid menyemak ruang antara motif dan meletakkan selempang pada alas pengeringan supaya corak tidak '
+      'comot.',
+      'Guru menyemak rupa capan, kejelasan susunan pancaran dan kebersihan kemasan.',
+      'Murid menunjukkan bidang yang paling jelas coraknya, mengelap tumpahan dan memulangkan acuan.'),
+ 12: ('Guru memeriksa selempang telah kering dan membandingkan contoh BT ms 24–25 dengan dua contoh rupa serta '
+      'jalinan murid.',
+      'Murid menanda satu bahagian yang perlu diperbaiki tanpa menutup corak asal.',
+      'Murid mengemas tepi atau satu motif, mempamerkan selempang dan menunjuk dua unsur seni yang kelihatan.',
+      'Murid memberi satu ulasan khusus kepada rakan dengan menunjuk kesan atau kedudukan motif yang dinilai.',
+      'Guru menyemak kemasan, dua istilah seni, satu pembaikan dan satu ulasan yang relevan.',
+      'Murid merekod satu kekuatan selempang dan memastikan ruang pameran ditinggalkan bersih.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -547,6 +636,17 @@ def _plan(year,n,root):
                                    34: "cat poster tidak toksik", 36: "putik kapas", 38: "krayon lilin"}
                 if n in extra_materials:
                     candidate["materials"] += ", " + extra_materials[n]
+        if year == 3 and n in _Y3_STEP_PILOT:
+            lines = _Y3_STEP_PILOT[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            if n in (5,6,7,8):
+                candidate["artwork"] = "Poster Perayaan (montaj)"
+            if n in (10,11,12):
+                candidate["artwork"] = "Selempang Pancar"
+            if n == 1:
+                candidate["differentiation"] = "Sokongan: gunakan petak besar dengan garis awal. Pengayaan: cuba silang pangkah tiga lapisan dan jelaskan perubahan tona."
         # Editorial print adaptation of the verified Senja Nan Indah source:
         # same artwork, medium, technique, printed pages, SK and SP.
         if (year,n) == (4,3):
