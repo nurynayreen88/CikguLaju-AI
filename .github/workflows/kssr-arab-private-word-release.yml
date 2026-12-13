@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - web/kssr_arab_reviewed.py
+      - web/kssr_arab_t2_verified.json
+      - web/kssr_arab_t3_verified.json
       - 'web/kssr_arab_t*_verified.json'
       - web/unified_rph_web.py
       - tools/run_web_v1_preview.py

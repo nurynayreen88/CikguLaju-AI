@@ -1,4 +1,4 @@
-"""Private KSSR SK Arabic Y4/Y5 masters; absent control leaves prior paths unchanged."""
+"""Private KSSR SK Arabic Y2–Y6 masters; absent control leaves prior paths unchanged."""
 from datetime import date
 from functools import lru_cache
 from hashlib import sha256
@@ -18,7 +18,7 @@ from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 from web.rpt_kssr_bm_private_storage import NoRedirects, _server_settings
 
 SOURCE = "kssr-arab-sk-reviewed-word-master"
-YEARS = {4: 58, 5: 60, 6: 60}
+YEARS = {2: 60, 3: 60, 4: 58, 5: 60, 6: 60}
 BUCKET = "cikgulaju-materials"
 _LABELS = ("الفصل:", "التاريخ:", "اليوم:", "الوقت:", "عدد التلاميذ:")
 _DAYS = ("الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت", "الأحد")
@@ -93,7 +93,7 @@ def ready(year, account, paid, cfg=None):
             cfg = _config()
         if not cfg or cfg.get("account_backend") != "supabase":
             return False
-        if os.getenv(f"CIKGULAJU_ARAB_SK_Y{year}_PRIVATE_READY") not in (None, "1"):
+        if os.getenv(f"CIKGULAJU_ARAB_SK_Y{year}_PRIVATE_READY") not in ((None, "1") if year >= 4 else ("1",)):
             return False
         base, key = _server_settings(cfg)
         mode = _control(base, key, year, int(monotonic()/5))
