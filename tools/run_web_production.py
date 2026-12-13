@@ -619,7 +619,13 @@ def _reviewed_ppki_smoke():
                 print(f"PPKI_RPT_BANK_FAILED {code}/{year} {type(exc).__name__}", flush=True)
 
     # Let the existing converter preflights finish before joining their queue.
+    # A routine deploy checks all Word samples, but at most one PDF so the
+    # reviewed-bank audit does not occupy the shared teacher converter for minutes.
+    # A full PDF release audit remains explicitly opt-in.
     sleep(65)
+    full_pdf_audit = os.environ.get("CIKGULAJU_PPKI_REVIEW_FULL_PDF_PREFLIGHT") == "1"
+    pdf_slots = None if full_pdf_audit else 1
+    print(f"PPKI_REVIEW_PDF_MODE {'full' if full_pdf_audit else 'sample'}", flush=True)
     for code, year, unit, lesson, marker in (
         ('BAHASA_MELAYU_PPKI', 2, '17', '086', 'PPKI_BM_Y2_SP324'),
         ('BAHASA_INGGERIS_PPKI', 2, '3', '010', 'PPKI_EN_Y2_SP322'),
@@ -713,12 +719,16 @@ def _reviewed_ppki_smoke():
                 for fmt in ("word", "pdf"):
                     reviewed.bm_kesenian_bbm(year, code, unit, lesson, fmt)
                 print(marker + "_BBM_OK", flush=True)
-            for attempt in range(3):
+            if pdf_slots == 0:
+                continue
+            if pdf_slots is not None:
+                pdf_slots -= 1
+            for attempt in range(3 if full_pdf_audit else 1):
                 try:
                     pdf = reviewed.document(selection, "pdf")
                     break
                 except TimeoutError:
-                    if attempt == 2:
+                    if not full_pdf_audit or attempt == 2:
                         raise
                     sleep(12)
             if palette_color:
