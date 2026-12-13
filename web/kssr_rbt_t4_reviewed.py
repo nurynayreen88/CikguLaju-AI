@@ -7,10 +7,12 @@ from json import loads
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, build_opener
+from xml.dom import minidom
 from zipfile import ZipFile
 
 from web.kp2027_pj_private_web import NoRedirects, _headers, _settings
 from web.native_telegram_rph_client import NativeRPHUnavailable
+from web.ppki_pi_t3_teacher_fields import W, XML, children, text
 from web.rph_teacher_reflection import clean_reflection, valid_teacher_fields
 
 SOURCE="kssr-rbt-t4-reviewed-files"
@@ -100,28 +102,60 @@ def _asset(year,item,fmt):
     return _matched(data,pin,b"PK\x03\x04" if fmt=="docx" else b"%PDF-")
 
 def personalize(raw,teacher):
-    from docx import Document
     when=teacher["date"] or ""
     day=("Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu","Ahad")[date.fromisoformat(when).weekday()] if when else ""
     vals=[teacher["class"],when,day,teacher["time"],teacher["students"]]
     reflection=clean_reflection(teacher.get("reflection") or "")
     if not any(vals) and not reflection:return raw
-    doc=Document(BytesIO(raw))
-    ps=doc.tables[0].rows[0].cells[-1].paragraphs
-    if len(ps)!=6 or ps[0].text!="Maklumat Kelas":
-        raise ValueError("Unexpected class panel")
-    for p,label,val in zip(ps[1:],["Kelas","Tarikh","Hari","Masa","Bil. Murid"],vals):
-        if len(p.runs)!=1 or not p.text.startswith(label+":"):
-            raise ValueError("Unexpected class field")
-        if val:p.runs[0].text=label+": "+str(val)
-    if reflection:
-        row=doc.tables[-1].rows[-1]
-        if row.cells[0].text!="Refleksi" or len(row.cells[1].paragraphs)!=2:
-            raise ValueError("Unexpected reflection")
-        p1,p2=row.cells[1].paragraphs
-        p1.runs[0].text=reflection
-        p2._p.getparent().remove(p2._p)
-    out=BytesIO();doc.save(out)
+    part="word/document.xml"
+    out=BytesIO()
+    with ZipFile(BytesIO(raw)) as source:
+        info=source.getinfo(part)
+        if info.file_size>500_000:
+            raise ValueError("Unexpected RPH XML size")
+        xml=source.read(info)
+        if b"<!DOCTYPE" in xml.upper():
+            raise ValueError("Unexpected RPH XML declaration")
+        doc=minidom.parseString(xml)
+        bodies=doc.getElementsByTagNameNS(W,"body")
+        if len(bodies)!=1:
+            raise ValueError("Unexpected RPH body")
+        tables=children(bodies[0],"tbl")
+        boxes=children(children(tables[0],"tr")[0],"tc")
+        ps=children(boxes[-1],"p")
+        if len(ps)!=6 or text(ps[0])!="Maklumat Kelas":
+            raise ValueError("Unexpected class panel")
+
+        def update_run(run,value):
+            for node in list(run.childNodes):
+                if node.namespaceURI==W and node.localName in ("t","tab","br","cr"):
+                    run.removeChild(node)
+            prefix=(run.prefix+":") if run.prefix else ""
+            for index,line in enumerate(str(value).split("\n")):
+                if index:
+                    run.appendChild(doc.createElementNS(W,prefix+"br"))
+                t=doc.createElementNS(W,prefix+"t")
+                t.setAttributeNS(XML,"xml:space","preserve")
+                t.appendChild(doc.createTextNode(line))
+                run.appendChild(t)
+
+        for p,label,val in zip(ps[1:],["Kelas","Tarikh","Hari","Masa","Bil. Murid"],vals):
+            runs=children(p,"r")
+            if len(runs)!=1 or not text(p).startswith(label+":"):
+                raise ValueError("Unexpected class field")
+            if val:
+                update_run(runs[0],label+": "+str(val))
+        if reflection:
+            row=children(children(tables[-1],"tr")[-1],"tc")
+            ps=children(row[1],"p")
+            if text(row[0])!="Refleksi" or len(ps)!=2 or len(children(ps[0],"r"))!=1:
+                raise ValueError("Unexpected reflection")
+            update_run(children(ps[0],"r")[0],reflection)
+            row[1].removeChild(ps[1])
+        changed=doc.toxml(encoding="utf-8")
+        with ZipFile(out,"w") as target:
+            for item in source.infolist():
+                target.writestr(item,changed if item.filename==part else source.read(item))
     return out.getvalue()
 
 def document(selected,fmt):
