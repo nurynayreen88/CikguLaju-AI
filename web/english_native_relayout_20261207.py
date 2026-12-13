@@ -2803,6 +2803,297 @@ _Y2_EDITORIAL.update({109: {'pin': '2b5c6285e5e9ac7014c4f27d5be1bffc0c7e6c73ff50
        'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                      '____________________.'}})
 
+_Y2_EDITORIAL.update({121: {'pin': 'b858731a6aab125802458a66e2aa06bd42584ce377d4ec64fb45a9d7c5fd88ac',
+       'steps': [['1. Teacher models hearing a whole sentence and identifying a detail using an unscored robot '
+                  'picture.',
+                  '2. Pupils select the picture supported by the detail and point to the part they heard.'],
+                 ['1. Teacher describes A round, B short, A three lights, B square and B two lights in five '
+                  'full sentences.',
+                  '2. Pupils mark A/B independently, then spell head, arm, leg and hand with visual support '
+                  'and examples covered.'],
+                 ['1. Teacher checks the listening key A,B,A,B,B and four whole-word spellings separately.',
+                  '2. Pupils hand in the five choices and four written words, identifying one clue they '
+                  'used.']],
+       'prior': 'Robot A: tall, round head, three lights. Robot B: short, square head, two lights. Both have '
+                'arms.',
+       'diff': 'Support: allow one replay and large pictures. Extend: distinguish a new clue containing two '
+               'features.',
+       'materials': 'Two original contrasting robot cards; shuffled answer slips; head, arm, leg and hand '
+                    'picture cues.',
+       'opening': 'Reveal two silhouettes and ask which is taller.',
+       'closure': 'Share one listening clue without naming the robot.',
+       'titles': ['Activity 1 — Compare robots by listening', 'Activity 2 — Spell the familiar parts'],
+       'objectives': 'Pupils identify four of five spoken robot details and spell four familiar words '
+                     'accurately in guided writing.',
+       'criteria': 'four accurate listening choices and four correctly spelled familiar words.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 122: {'pin': '442c0ab5060b265fd67b2b3b02cf53ee7481c98271a2029f0e22684d2657ec13',
+       'steps': [['1. Teacher models describing a different robot without showing its picture or naming its '
+                  'card.',
+                  '2. Pupils practise giving one detail about shape or colour and asking a partner to point to '
+                  'the object.'],
+                 ['1. Teacher assigns each pupil an unseen card and asks them to describe three distinct '
+                  'features aloud.',
+                  '2. Partners identify the robot and swap turns; each pupil then writes two descriptions of a '
+                  'different object card.'],
+                 ['1. Teacher listens for three clear oral features and checks the two independent written '
+                  'descriptions against the cards.',
+                  '2. Pupils show their card only after the oral turn and hand in their two statements.']],
+       'prior': 'Create three unusual robot cards with distinct shape, colour and arm length.',
+       'diff': 'Support: use a shape and colour icon bank. Extend: contrast two similar objects.',
+       'materials': 'Original robot cards A blue/oval/long arms, B red/square/short arms, C yellow/round/long '
+                    'arms; slips.',
+       'opening': 'Show three heads of different shapes and identify what differs.',
+       'closure': 'Read one anonymous clue and let the class point to the robot.',
+       'titles': ['Activity 1 — Describe objects so others can find them',
+                  'Activity 2 — Transfer two descriptions to writing'],
+       'objectives': 'Pupils describe three robot features orally and write two short object descriptions.',
+       'criteria': 'three clear oral object descriptions and two accurate written descriptions.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 123: {'pin': '4966839cd772fce3ebcc1b36b2251cd4600e8305f259a6252fb7b85a881f0be6',
+       'steps': [['1. Teacher models locating one explicit detail in a practice card and covering the '
+                  'illustration until it is found.',
+                  '2. Pupils practise underlining the exact word that supports their answer.'],
+                 ['1. Teacher gives five questions on wheels, bag, red button, box and green light; asks '
+                  'pupils to check the printed text.',
+                  '2. Pupils record A/B, then close the cards and spell bag, box, red and leg using pictures.'],
+                 ['1. Teacher marks five fact prompts with key A,A,A,B,B and checks four separate familiar '
+                  'spellings.',
+                  '2. Pupils hand in reading choices, show one evidence word and submit the four spellings.']],
+       'prior': 'Printed card A: the robot rolls on wheels, carries a bag and has a red button. Card B: it '
+                'grips a box and has a green light.',
+       'diff': 'Support: use larger print and one question at a time. Extend: write one new printed fact for a '
+               'group.',
+       'materials': 'Two printed robot cards; five fact prompts; picture cards for bag, box, red, and leg.',
+       'opening': 'Reveal a robot carrying a box and elicit a short description.',
+       'closure': 'Show which printed word helped pupils find a fact.',
+       'titles': ['Activity 1 — Find specific facts in print', 'Activity 2 — Spell four words from pictures'],
+       'objectives': 'Pupils identify four of five details in simple printed sentences and spell four familiar '
+                     'words accurately.',
+       'criteria': 'four correct reading details and four accurately spelled familiar words.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 124: {'pin': '659db66654d34b5ff512a6f23f17984ad1fd9130b73971c511861a64bcea1222',
+       'steps': [['1. Teacher uses an unscored robot to model recording three useful picture notes before '
+                  'writing.',
+                  '2. Pupils select their own robot and draw or label one feature in each column.'],
+                 ['1. Teacher demonstrates changing a missing capital and full stop without rewriting the rest '
+                  'of a practice sentence.',
+                  '2. Pupils draft three sentences from their planner and mark the capital and full stop in '
+                  'each before making a final copy.'],
+                 ['1. Teacher checks three distinct planned, drafted and revised sentences, then checks '
+                  'punctuation separately.',
+                  '2. Pupils hand in the planner and draft with visible edits, alongside the final copy.']],
+       'prior': 'Robot planning icons show shape, movement and a useful job, for three distinct sentences.',
+       'diff': 'Support: use icon prompts and one starter. Extend: revise one sentence to add a clearer '
+               'detail.',
+       'materials': 'Three-column planning slip, original robot visuals, draft paper and a coloured pencil.',
+       'opening': 'Imagine a robot that does one useful job in class.',
+       'closure': 'Show a correction that made one sentence easier to read.',
+       'titles': ['Activity 1 — Plan three features', 'Activity 2 — Draft and revise robot sentences'],
+       'objectives': 'Pupils plan, draft and write three simple robot sentences with correct capitals and full '
+                     'stops.',
+       'criteria': 'three planned and revised sentences with accurate sentence capitals and full stops.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 125: {'pin': '77b6b2178c95dabd628649a8b901ac44eaf29633c26a7497f6d325518a649fb9',
+       'steps': [['1. Teacher reads the short story once, pointing to a simple scene at the beginning, middle '
+                  'and end.',
+                  '2. Pupils quietly select three details they found interesting, rather than repeating a '
+                  'supplied answer.'],
+                 ['1. Teacher rereads the story and asks about the umbrella colour, where it landed and who '
+                  'fetched it.',
+                  '2. Pupils name three relevant details, then answer the three supported questions without '
+                  'seeing a printed script.'],
+                 ['1. Teacher records the three story details separately from answers green, bench and a girl.',
+                  '2. Pupils give a personal detail choice and their individual narrative answers.']],
+       'prior': 'Original story: Zia the robot carried a green umbrella. Wind blew it onto a bench. A girl '
+                'fetched it; they sheltered under it.',
+       'diff': 'Support: make two-picture choices available. Extend: retell the ending and say why it was '
+               'memorable.',
+       'materials': 'Three original scene pictures and three detail prompts; listening tally.',
+       'opening': 'Show a robot with a closed umbrella and ask what could happen.',
+       'closure': 'Invite one different favourite detail from two pupils.',
+       'titles': ['Activity 1 — Notice what makes a story interesting',
+                  'Activity 2 — Listen again for narrative details'],
+       'objectives': 'Pupils name three interesting story details and answer three supported questions about a '
+                     'short narrative.',
+       'criteria': 'three relevant story details and three accurate narrative responses.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 126: {'pin': '8ac45b2aa8e46ee86982d9757610fae5dd2dbbabb04ac52134f6b50bd9983c18',
+       'steps': [['1. Teacher models listening for the whole action in a different practice sentence rather '
+                  'than waiting for one noun.',
+                  '2. Pupils identify the activity and show one picture clue that supports the choice.'],
+                 ['1. Teacher reads three original single-sentence messages: building a sandcastle, looking '
+                  'for shells and taking a photo.',
+                  '2. Pupils select three whole-activity pictures, then interpret two new short messages '
+                  'supported by a raised camera and a bucket placed in sand.'],
+                 ['1. Teacher checks three main-idea choices and two separate interpretations with one '
+                  'supported reading of each message.',
+                  '2. Pupils hand in five decisions and point out what they used for one visual clue.']],
+       'prior': 'SB p.106 shows beach activities such as making sandcastles, looking for shells and taking '
+                'photos.',
+       'diff': 'Support: use two strongly distinct actions in practice. Extend: pick the incorrect scene and '
+               'explain why.',
+       'materials': 'SB p.106 scene, three whole-scene picture cards, two separate visual clues.',
+       'opening': 'Ask pupils to show an action they notice in the beach scene.',
+       'closure': 'Say which visual clue helped pupils work out the action.',
+       'titles': ['Activity 1 — Identify the message about an activity',
+                  'Activity 2 — Use two visual clues to infer meaning'],
+       'objectives': 'Pupils identify the main idea of three simple spoken beach sentences and interpret two '
+                     'messages using visual clues.',
+       'criteria': 'three correct main-idea choices and two correct visual-clue interpretations.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 127: {'pin': '1df97dab409d71240db913b99a9f664c801072623a7bd684ccc8de0f2fb11eea',
+       'steps': [['1. Teacher shows a p.107 suggestion, then contrasts it with a personal-information question '
+                  'about a classmate.',
+                  '2. Pupils practise asking for a name, an age, and a favourite beach activity as three '
+                  'distinct questions.'],
+                 ['1. Teacher pairs pupils for a quick interview, then shows two new pictures while reading '
+                  'short messages about the actions.',
+                  '2. Pupils ask three authentic partner questions; afterwards they interpret two visually '
+                  'supported messages independently.'],
+                 ['1. Teacher records three personal-information questions and checks two illustrated message '
+                  'choices separately.',
+                  '2. Pupils submit the interview notes and indicate the visual detail used in one message.']],
+       'prior': 'SB p.107 models beach suggestions and replies; personal information questions are an original '
+                'follow-up.',
+       'diff': 'Support: provide icons and one question frame. Extend: ask a new personal-information '
+               'question.',
+       'materials': 'SB p.107 illustrated suggestions, partner prompt slips, two new action pictures.',
+       'opening': 'Point out a p.107 scene and ask what the children might want to do.',
+       'closure': 'Invite one pupil to share something they learned about a partner.',
+       'titles': ['Activity 1 — Ask about a real partner', 'Activity 2 — Interpret a new illustrated message'],
+       'objectives': 'Pupils ask three basic questions to find out personal information and interpret two '
+                     'messages using visual clues.',
+       'criteria': 'three appropriate personal-information questions and two understood visual-clue messages.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 128: {'pin': 'e74a4b9f9cfd190bec185a3d7cd9c40dc579e4a812d4ae1943c981a9dd623803',
+       'steps': [['1. Teacher recalls four picture words, models a different short spelling, then hides the '
+                  'printed labels.',
+                  '2. Pupils write sand, fish, sea and shell with picture guides only.'],
+                 ['1. Teacher reads five new details: a red bucket, two shells, a blue towel, three fish and a '
+                  'green hat.',
+                  '2. Pupils mark the correct colour or number in each row without reading the script.'],
+                 ['1. Teacher checks four spellings independently and records at least four correct listening '
+                  'details.',
+                  '2. Pupils submit their spelling slip and listening choices as two separate pieces of '
+                  'evidence.']],
+       'prior': 'SB p.108 holiday song shows beach actions; spelling and detail sentences below are '
+                'teacher-created.',
+       'diff': 'Support: rehearse one practice word slowly. Extend: add a new detail before another pupil '
+               'listens.',
+       'materials': 'SB p.108 action pictures; sand, fish, sea and shell picture labels; five-choice response '
+                    'strip.',
+       'opening': 'Name one action from the holiday picture.',
+       'closure': 'Share a spelling clue for one challenging word.',
+       'titles': ['Activity 1 — Spell four beach words', 'Activity 2 — Listen for five specific details'],
+       'objectives': 'Pupils spell four familiar beach words accurately and identify four of five details in '
+                     'spoken sentences.',
+       'criteria': 'four accurate guided spellings and four correct listening details.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 129: {'pin': '4a69894955911a59258c9f7c0e04fd770071eff5c81781f490d3358c934b63f2',
+       'steps': [['1. Teacher compares two p.109 choices and models looking back for one printed location '
+                  'word.',
+                  '2. Pupils read a different sample and point to the word that makes one picture correct.'],
+                 ['1. Teacher gives the short original text, then asks about the shell location, kite count, '
+                  'box colour, book colour and bag colour.',
+                  '2. Pupils answer five details, then tell a partner two true facts about what they carry or '
+                  'where it is.'],
+                 ['1. Teacher checks four of five printed details and two intelligible personal statements.',
+                  '2. Pupils show their own answer strip and say both personal statements without copying the '
+                  'text.']],
+       'prior': 'New text linked to p.109: A shell is on the sandcastle. Two kites are in a blue box. A red '
+                'book is in a green bag.',
+       'diff': 'Support: offer two pictures per clue. Extend: write one fresh location question for a partner.',
+       'materials': 'SB p.109 location pictures, original print strip and five small location/colour cards.',
+       'opening': 'Look at the toy pictures and name an object, not its location yet.',
+       'closure': 'Have pupils point to a word that helped solve a detail.',
+       'titles': ['Activity 1 — Read for locations and colours', 'Activity 2 — Say two personal statements'],
+       'objectives': 'Pupils locate four of five details in a beach passage and give two simple statements '
+                     'about themselves.',
+       'criteria': 'four correct reading details and two intelligible personal statements.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 130: {'pin': 'b8d95f534b54c5015c987d406d281c71d360a5f000d49dfbf1671c2a54faaf78',
+       'steps': [['1. Teacher models three lines with rhythm and stresses the key words rather than reading at '
+                  'high speed.',
+                  '2. Pupils echo, rehearse in pairs and say three lines to a steady count.'],
+                 ['1. Teacher models initial, middle and final sounds in an unscored short word, then says '
+                  'sun, cap and dip.',
+                  '2. Pupils tap three sound boxes for each word and indicate the beginning, middle and end '
+                  'sounds.'],
+                 ['1. Teacher checks three intelligible rhythmic lines and the three separate sound sequences.',
+                  '2. Pupils recite independently and demonstrate sounds with counters rather than letter '
+                  'names.']],
+       'prior': 'Original rhyme: I wear my cap beside the sea. / The warm sun shines on you and me. / We dip '
+                'our toes, then clap with glee.',
+       'diff': 'Support: slow the beat and use counters. Extend: replace one initial sound to make a new word.',
+       'materials': 'Teacher-created rhyme, simple sound boxes and picture cards sun, cap and dip.',
+       'opening': 'Clap a steady beat, then add one spoken beach word.',
+       'closure': 'Repeat the most clearly spoken line together.',
+       'titles': ['Activity 1 — Recite an action rhyme', 'Activity 2 — Hear sounds in three words'],
+       'objectives': 'Pupils recite three lines with rhythm and identify beginning, middle and ending sounds '
+                     'in three familiar words.',
+       'criteria': 'three intelligible rhythmic lines and three accurate sound sequences.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 131: {'pin': '681320971b5c257e3c67777d4dec70dfdd0d2ed982edaa322a9ec670989bb4f1',
+       'steps': [['1. Teacher models listening to a different picture detail and shows how to check it against '
+                  'an illustration.',
+                  '2. Pupils practise identifying which picture item matches a full sentence.'],
+                 ['1. Teacher reads five supported sentences about the hat, shells, kite, fish and bag, '
+                  'emphasising no answer beforehand.',
+                  '2. Pupils mark their choices, then write two short captions using and to join two words or '
+                  'phrases in each.'],
+                 ['1. Teacher scores at least four listening responses and checks two meaningful captions with '
+                  'and separately.',
+                  '2. Pupils hand in their choices and show the two elements joined in each caption.']],
+       'prior': 'Original scene: a red hat on a towel; two shells by the bucket; a blue kite; three fish near '
+                'rocks; a green bag by a chair.',
+       'diff': 'Support: show a pair of picture cues instead of a complete caption. Extend: change one feature '
+               'in a caption.',
+       'materials': 'Teacher-created beach scene and separate response slips; two small caption picture '
+                    'prompts.',
+       'opening': 'Ask pupils to find a beach object from an oral clue.',
+       'closure': 'Share one caption and identify the two joined ideas.',
+       'titles': ['Activity 1 — Locate details in a beach picture',
+                  'Activity 2 — Write captions joining two ideas'],
+       'objectives': 'Pupils identify four of five spoken beach details and write two short captions.',
+       'criteria': 'Four correct listening responses and two meaningful captions.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 132: {'pin': '2036fca683825c4801e01fa310d6fe996fde1a7eba2ea74e7b73ceff44174baf',
+       'steps': [['1. Teacher models one true personal preference and how a nod or pointing invites the '
+                  "partner's turn.",
+                  '2. Pupils choose three action cards and practise one preference without reading a whole '
+                  'sentence.'],
+                 ['1. Teacher pairs pupils and sets a short challenge to agree on one beach activity using '
+                  'four relevant turns per pupil.',
+                  '2. Pupils share their three preferences during the exchange, listen, then nod or point '
+                  'before replying.'],
+                 ['1. Teacher records three clear personal preferences, four individual relevant turns and '
+                  'suitable non-verbal cues.',
+                  '2. Pupils hold the conversation independently and place one agreed icon at the end.']],
+       'prior': 'Beach options: looking for shells, taking photos, building sandcastles, reading and listening '
+                'to music.',
+       'diff': 'Support: give help with turn order and one opener. Extend: give a short reason and ask the '
+               "partner's view.",
+       'materials': 'Original action icons and a simple four-turn partner tracker.',
+       'opening': 'Choose one beach icon and have pupils show agreement by nodding.',
+       'closure': 'Invite pairs to show the action they agreed on.',
+       'titles': ['Activity 1 — Say three preferences', 'Activity 2 — Keep a four-turn conversation going'],
+       'objectives': 'Pupils share three beach preferences and take four turns in a partner exchange.',
+       'criteria': 'three clear preferences and four relevant turns.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
