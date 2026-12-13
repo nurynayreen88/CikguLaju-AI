@@ -94,6 +94,21 @@ def _sheet_pack(week):
         raise ValueError("Invalid verified worksheets")
     return body
 
+@lru_cache(maxsize=1)
+def _house_pack():
+    from web.transisi_house_release import pins
+    spec=pins()['web']
+    data=_read(spec['name'],spec['bytes'])
+    if len(data)!=spec['bytes'] or hashlib.sha256(data).hexdigest()!=spec['sha256']:
+        raise ValueError('Invalid RPH Transisi revised archive')
+    return data
+
+def _word_pdf_pack():
+    from web.transisi_house_release import item
+    if item('web') is not None:
+        return _house_pack()
+    return None
+
 def _read_member(name, limit=7_000_000, archive=None):
     with ZipFile(BytesIO(_pack() if archive is None else archive)) as z:
         item=z.getinfo(name)
@@ -163,7 +178,7 @@ def register(bp,paid,admin):
                 return jsonify(error=str(exc)), 400
             if any(fields.values()):
                 try:
-                    raw = _read_member(key + ".docx", 1_000_000)
+                    raw = _read_member(key + ".docx", 1_000_000, _word_pdf_pack())
                     customized = personal.word(raw, fields)
                     if fmt == "pdf":
                         customized = personal.pdf(customized, fields)
@@ -187,7 +202,7 @@ def register(bp,paid,admin):
             return deliver(leaf, "Lembaran-Transisi-SK-"+key+".pdf", PDF)
         name=key+(".docx" if fmt=="word" else ".pdf")
         try:
-            data=_read_member(name,1_000_000)
+            data=_read_member(name,1_000_000,_word_pdf_pack())
         except Exception:
             abort(503,"RPH Transisi belum dapat dimuat turun.")
         return deliver(data,"RPH-Transisi-SK-"+name,WORD if fmt=="word" else PDF)
