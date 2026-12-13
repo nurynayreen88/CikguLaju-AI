@@ -374,6 +374,81 @@ _Y2_EDITORIAL.update({9: {'pin': '789ee3847343e35219597f5bbb1885818cd1efbb35ea59
       'diff': 'Support: Give two photos per oral item and a letter strip during practice. Extend: Say a new '
               'day–activity detail for a partner to match.'}})
 
+_Y2_EDITORIAL.update({12: {'pin': '1c05002b7a8905fa40371f8a8d7461e65c66d0b2d08d54b6358e21ec6784e8e3',
+      'steps': [['1. Teacher plays Track 27 or paraphrases the printed story frames without reproducing the '
+                 'dialogue. Stop at the opening, the helper and the ending.',
+                 '2. Pupils listen, choose the matching frames and show how the children’s situation changes '
+                 'by the end.'],
+                ['1. Teacher plays Track 28 for WB p.62 Activity 1. If it is unavailable, teach with the '
+                 'separate tree, rabbit and lake picture cards and the original clues above.',
+                 '2. Pupils select pictures before discussing one answer with a partner; complete the '
+                 'selected vocabulary items in WB p.62 Activity 2.'],
+                ['1. Teacher asks where the children get lost, who helps them and what happens to the rabbit '
+                 'near the lake. Give the three separate picture clues in mixed order.',
+                 '2. Pupils point to the woods, the helper and the rabbit’s bump, then choose three detail '
+                 'pictures. Teacher records the two groups and prompts separately.']],
+      'prior': 'SB pp.62–63, Track 27. Retell: Four friends get lost in the woods. A rabbit leads them to a '
+               'lake. The rabbit jumps for a carrot and bumps its head; the friends check on it. WB p.62 '
+               'Track 28 is separate. Optional teacher clues, not Track 28: tall with leaves (tree); long '
+               'ears (rabbit); a wide area of water (lake).',
+      'diff': 'Support: Replay a short section and reduce picture choices during practice. Extend: Order '
+              'three frames and tell one event in your own words.',
+      'objectives': 'Pupils identify three events in a short spoken picture story and match three spoken '
+                    'details to the correct pictures.',
+      'criteria': 'Three accurate responses about the story and three correct matches for separate spoken '
+                  'details.',
+      'reflection': '____ pupils met both criteria. ____ pupils need further practice. Follow-up: '
+                    '____________________.'},
+ 17: {'pin': 'af34a516469eb1ccbd2deb7021d9bb195e47b978af16128fefdff1d36b03222c',
+      'steps': [['1. Teacher models two weekend survey exchanges, marking the question form and '
+                 'demonstrating rising intonation.',
+                 '2. Pupils echo the question and both possible responses, then practise the two roles '
+                 'without a complete script.'],
+                ['1. Teacher hands out five activity cards and models writing a short question and reply on '
+                 'a slip. Ask partners to swap after three oral turns.',
+                 '2. Pupils choose three activities, ask and answer, then write one question on a slip and '
+                 'answer the slip received from their partner.'],
+                ['1. Teacher observes three prompts while pairs work, then checks each pupil’s question and '
+                 'reply slips separately from the speaking task.',
+                 '2. Each pupil asks and answers about three different activities; submits one personally '
+                 'written question and one relevant reply.']],
+      'prior': 'Weekend prompt cards: watch TV, ride a bike, play football, read a book, go swimming. Ask '
+               '‘Do you ride a bike at the weekend?’; answer ‘Yes, I do’ or ‘No, I don’t’, then add one '
+               'activity.',
+      'diff': 'Support: Provide activity pictures and ‘Do you …?’ as a practice strip. Extend: Ask one '
+              'follow-up about the day and report the answer.',
+      'objectives': 'Pupils ask and answer three simple questions about weekend activities and exchange a '
+                    'written personal question and reply.',
+      'criteria': 'Three intelligible oral exchanges using different activities; one clear written question '
+                  'and one relevant written reply.',
+      'reflection': '____ pupils met both criteria. ____ pupils need further practice. Follow-up: '
+                    '____________________.'},
+ 18: {'pin': 'fd8b03e85ae6a18dad03e630042aa4462c629c9c4665d1c211090a22c35e388e',
+      'steps': [['1. Teacher models rereading the Monday sentence to answer who is with Hana; shows how '
+                 'leaving out storybook still lets the reader find the person.',
+                 '2. Pupils reread that line, underline ‘with her sister’, and point to the words that '
+                 'answer who.'],
+                ['1. Teacher gives pairs Wednesday, Friday, Saturday and Sunday cards. Model skimming past '
+                 'bicycle if the question asks where.',
+                 '2. Pupils match four days to four events and reread the sentence that supports each match; '
+                 'each partner explains one reading choice.'],
+                ['1. Teacher gives pupils a fresh copy and asks where Hana cycles and why she likes Sunday; '
+                 'observe their reading strategy, not spelling.',
+                 '2. Pupils mark four day–activity details, give two supported answers and show one line '
+                 'they reread or one nonessential word they skipped.']],
+      'prior': 'Original text, Hana’s Busy Week: On Monday, Hana reads a storybook with her sister. On '
+               'Wednesday, she rides her bicycle in the park. On Friday, she plays football with her '
+               'friends. On Saturday, she helps her mother in the garden. On Sunday, she draws at home. She '
+               'likes Sunday because she loves drawing.',
+      'diff': 'Support: Use a day strip to locate a line and reread it together during practice. Extend: '
+              'Write a new detail question and indicate the answer line.',
+      'objectives': 'Pupils locate four stated details and answer two questions by rereading or skipping a '
+                    'word they do not need.',
+      'criteria': 'Four correct day–activity details; two text-supported answers, with evidence of rereading '
+                  'or skipping a nonessential word.',
+      'reflection': '____ pupils met both criteria. ____ pupils need further practice. Follow-up: '
+                    '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
