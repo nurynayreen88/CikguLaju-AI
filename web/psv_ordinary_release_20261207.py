@@ -454,6 +454,100 @@ _Y3_STEP_PILOT = {1: ('Guru membandingkan kedudukan roda dekat dan roda jauh pad
       'Guru menyemak kemasan, dua istilah seni, satu pembaikan dan satu ulasan yang relevan.',
       'Murid merekod satu kekuatan selempang dan memastikan ruang pameran ditinggalkan bersih.')}
 
+_Y3_STAGE_013_024 = {13: ('Guru merujuk BT ms 30–31 untuk menunjukkan bentuk dan warna serangga serta keseimbangan mobail.',
+      'Murid membandingkan dua serangga dan menyebut bahagian yang memberi ciri bentuk pada setiap satunya.',
+      'Murid menghasilkan dua lakaran serangga dan melabel dua bahan terpakai yang sesuai dan ringan.',
+      'Murid menguji kedudukan dua kad lakaran pada pemegang contoh untuk melihat sisi yang condong.',
+      'Guru menyemak dua lakaran, dua bahan dan penggunaan istilah imbangan secara tepat.',
+      'Murid menunjuk satu perubahan kedudukan yang akan menjadikan gantungan lebih seimbang.'),
+ 14: ('Guru merujuk BT ms 32–33 dan menunjukkan dua cara mengikat tali pendek pada kad yang telah ditebuk.',
+      'Murid mengulang kedua-dua cara ikatan menggunakan bahan latihan dan memeriksa ikatan yang tidak mudah '
+      'terlucut.',
+      'Murid melakar cawan kertas dengan titik gantung dan menguji dua kedudukan pemegang pada rak '
+      'demonstrasi.',
+      'Murid membandingkan hasil ujian, menanda ikatan yang dipilih dan mengemas tali yang berlebihan.',
+      'Guru menyemak dua ikatan, lakaran titik gantung dan hasil ujian keseimbangan.',
+      'Murid menerangkan bagaimana kedudukan tali mempengaruhi sisi yang condong.'),
+ 15: ('Guru menunjukkan contoh mobail Serangga Kecil BT ms 34–35 dengan dua gantungan dan satu cawan kertas.',
+      'Murid membanding pilihan serangga ringan dan menanda kedudukan tali pada cawan pratebuk.',
+      'Murid menghias dua serangga, mengikat setiap satu pada tali pendek dan memasang kedua-duanya pada '
+      'cawan.',
+      'Murid menguji mobail di rak rendah bersama guru serta melaras satu gantungan jika kedua-duanya '
+      'bersentuh.',
+      'Guru menyemak dua gantungan, dua ikatan yang tidak terlucut serta gerak mobail apabila dibiarkan.',
+      'Murid menunjukkan pembetulan yang dibuat dan mengemas tali tanpa membiarkan simpulan di laluan.'),
+ 16: ('Guru merujuk BT ms 34–35 untuk mencontohkan perubahan imbangan apabila satu serangga dialih '
+      'kedudukan.',
+      'Murid memeriksa mobail sendiri di rak rendah dan menanda satu bahagian yang perlu dilaras.',
+      'Murid mengubah satu kedudukan atau panjang tali, kemudian membandingkan pergerakan sebelum dan '
+      'selepas.',
+      'Murid mempamerkan mobail dan menerangkan imbangan serta pergerakan dengan menunjuk bahagian sebenar.',
+      'Guru menyemak kestabilan, dua istilah seni dan pembaikan yang dapat dilihat pada mobail.',
+      'Murid merekodkan satu kemasan yang berjaya serta satu cadangan rakan.'),
+ 17: ('Guru merujuk konteks warisan unit BT ms 40–41 dan menunjukkan kesan jalinan rafia pada dua sampel kad '
+      'bulat.',
+      'Murid menyentuh sampel dan membandingkan jalinan rapat dengan jalinan renggang.',
+      'Murid melakar dua hiasan warisan berbentuk bulat dan menanda bidang yang hendak diberi jalinan.',
+      'Murid menguji dua susunan rafia pada kad contoh tanpa gam panas dan memilih bahan sesuai.',
+      'Guru menyemak dua lakaran, dua contoh jalinan dan sebab memilih bahan untuk hiasan.',
+      'Murid menunjuk satu bahagian lakaran yang akan menonjolkan jalinan pilihan.'),
+ 18: ('Guru merujuk hiasan dan jalinan tema warisan dalam BT ms 42–43 lalu menunjukkan kad bulat prapotong '
+      'dan gam sejuk.',
+      'Murid menyusun dua keping kad bulat dan menguji susunan jalur hiasan sebelum menampal.',
+      'Murid melekatkan lapisan kad bulat untuk menghasilkan hiasan pameran, kemudian menyusun jalur rafia '
+      'pada permukaannya.',
+      'Murid menekan tepi yang terangkat, membuang lebihan gam dan meletakkannya pada alas pengeringan.',
+      'Guru memeriksa dua lapisan tepi bulat, kesan jalinan dan kemasan gam.',
+      'Murid menunjukkan satu bahagian corak yang paling jelas dan mengemas bahan.'),
+ 19: ('Guru membandingkan dua hiasan warisan pada konteks BT ms 42–43 untuk menjelaskan rupa dan jalinan.',
+      'Murid memeriksa hiasan sendiri dan memilih satu tempat yang perlu dikemas tanpa mengubah motif utama.',
+      'Murid memperbaik tepi atau susunan rafia dan meletakkan hiasan pada pemegang pameran meja.',
+      'Murid mengulas karya rakan dengan menunjuk rupa serta jalinan yang kelihatan, kemudian memberi satu '
+      'cadangan.',
+      'Guru menyemak hiasan, dua istilah seni dan satu pembaikan yang dibuat.',
+      'Murid menyatakan sebab mengapa satu pembaikan menonjolkan motifnya.'),
+ 20: ('Guru menerangkan BT ms 4–5 sebagai projek gabungan dan menunjukkan contoh pelan galeri PSV mengikut '
+      'DSKP ms 35–36.',
+      'Murid menanda pintu masuk dan laluan selamat pada pelan serta membandingkan dua susun atur karya.',
+      'Murid memilih dua karya awal penggal dan menulis satu kapsyen yang menyatakan tajuk serta teknik bagi '
+      'setiap karya.',
+      'Murid meletakkan kedua-dua kad karya pada pelan dan berbincang tentang ketinggian serta jarak yang '
+      'sesuai.',
+      'Guru menyemak satu pelan galeri, laluan yang tidak terhalang dan dua kapsyen yang sepadan dengan '
+      'karya.',
+      'Murid menunjukkan satu kedudukan karya dan menerangkan mengapa pelawat mudah melihatnya.'),
+ 21: ('Guru menggunakan BT ms 4–5 sebagai konteks projek gabungan dan mengingatkan panduan apresiasi PSV '
+      'DSKP ms 35–36.',
+      'Murid memeriksa karya dan laluan, kemudian mengagih giliran penerangan serta tugas mengemas.',
+      'Murid menerangkan satu karya sendiri dengan menunjuk bahagian yang memperlihatkan teknik kepada '
+      'pelawat.',
+      'Murid mendengar penerangan rakan, memberi satu ulasan khusus, kemudian memulangkan bahan dan mengemas '
+      'ruang.',
+      'Guru merekod satu penerangan karya, satu ulasan rakan dan semakan ruang pameran yang telah dikemas.',
+      'Murid menunjukkan tugas terakhir yang diselesaikan dan menyerahkan senarai semak kumpulan.'),
+ 22: ('Guru merujuk BT ms 50–51 untuk membezakan koyakan kasar dan halus serta tampalan yang bertindih.',
+      'Murid menunjukkan satu bahagian bentuk belon atau latar yang jelas kerana warna berbeza.',
+      'Murid membuat dua contoh tampalan menggunakan dua jenis koyakan dan membandingkan ruang yang tertutup '
+      'oleh lapisan.',
+      'Murid melabel dua sampel dan menunjukkan satu pilihan warna yang paling menonjolkan rupa belon.',
+      'Guru menyemak dua sampel, dua istilah seni dan satu perbandingan kontra warna sebenar.',
+      'Murid menerangkan pilihan bahan bagi rupa belon menggunakan bukti pada sampel.'),
+ 23: ('Guru merujuk susun atur belon dan latar BT ms 52–53 serta menunjukkan dua saiz rupa daripada kertas.',
+      'Murid menguji kedudukan belon besar dan kecil di hadapan contoh latar.',
+      'Murid menyediakan dua lakaran berlabel, kemudian membuat satu percubaan tampalan dua jenis kertas.',
+      'Murid menukar bahan atau kedudukan belon pada satu lakaran berdasarkan keputusan ujian tampalan.',
+      'Guru menyemak dua lakaran, satu ujian tampalan dan sebab memilih bahan.',
+      'Murid menunjukkan perbezaan susun atur yang membantu belon lebih terserlah.'),
+ 24: ('Guru menunjukkan urutan kolaj BT ms 52–53 mulai latar hingga rupa belon dan penggunaan gam yang '
+      'nipis.',
+      'Murid memilih dua bahan tampalan yang berbeza dan menyusun bentuk belon sebelum menggunakan gam.',
+      'Murid menampal latar, membina rupa belon dengan bahan yang dipilih, kemudian menambah perincian pada '
+      'kawasan yang sesuai.',
+      'Murid meratakan tepi koyakan yang terangkat dan mengalihkan karya ke ruang pengeringan.',
+      'Guru menyemak rupa belon, dua bahan, kontra belon dengan latar dan kemasan gam.',
+      'Murid menunjukkan sempadan belon yang paling jelas dan menerangkan satu kaedah kemasan yang '
+      'digunakan.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -687,6 +781,27 @@ def _plan(year,n,root):
                 "Guru uji kelancaran model demonstrasi sebelum kelas dan sediakan paksi licin prasiap. "
                 "Gunakan gam tidak panas; hentikan putaran jika komponen longgar."
             )
+        if year == 3 and n in _Y3_STAGE_013_024:
+            lines = _Y3_STAGE_013_024[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            if n in (13,14,15,16):
+                candidate["artwork"] = "Serangga Kecil (mobail)"
+            if n in (17,18,19):
+                candidate.update(artwork="Hiasan warisan kadbod", technique="Asemblaj hiasan tidak berfungsi",
+                    materials="Kadbod berbentuk bulat prapotong, rafia, gam sejuk, alas dan kad motif",
+                    safety="Gunakan bahan tumpul dan gam sejuk. Hasil hanya untuk pameran, bukan permainan fizikal.",
+                    objective={
+                        17:"Murid merancang dua hiasan bulat dan menguji dua susunan jalinan rafia.",
+                        18:"Murid menghasilkan hiasan kadbod bulat berjalin yang boleh dipamerkan.",
+                        19:"Murid mengemas dan mengulas rupa serta jalinan pada hiasan kadbod.",
+                    }[n], evidence={
+                        17:"Dua lakaran bulat berlabel, dua sampel jalinan dan satu sebab pemilihan bahan.",
+                        18:"Hiasan dua lapisan bertepi bulat, kemasan kemas dan corak rafia jelas.",
+                        19:"Hiasan siap, dua istilah seni, satu ulasan rakan dan satu pembaikan.",
+                    }[n])
+                candidate["stages"]["set induksi"] = "Guru tunjukkan hiasan warisan berjalin. Murid mengenal satu rupa atau jalinan yang dapat dilihat."
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
