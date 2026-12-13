@@ -449,6 +449,129 @@ _Y2_EDITORIAL.update({12: {'pin': '1c05002b7a8905fa40371f8a8d7461e65c66d0b2d08d5
       'reflection': '____ pupils met both criteria. ____ pupils need further practice. Follow-up: '
                     '____________________.'}})
 
+_Y2_EDITORIAL.update({19: {'pin': '4eead312efcc1dd4a34296b0967b7f94dc61addd18d57f4186cb91f399ed98d3',
+      'steps': [['1. Teacher models two day–activity sentences and combines two activity phrases with and. '
+                 'Demonstrates correcting a lower-case day and a missing full stop.',
+                 '2. Pupils choose a day card, rehearse a sentence, then show where to place the capital, '
+                 'spaces and full stop.'],
+                ['1. Teacher gives four day cards and a check list: capitals, spacing, meaning, full stops, '
+                 'and a correct use of and. Shows one way to revise a draft.',
+                 '2. Pupils draft four sentences with one joined pair, reread their text and mark two '
+                 'checks or changes.'],
+                ['1. Teacher compares first and final versions. Record meaning, correct punctuation, the '
+                 'joined pair and two explained checks separately.',
+                 '2. Pupils submit both versions and show two improvements or explain two checks if the '
+                 'original was already correct.']],
+      'prior': 'Use day cards Monday, Wednesday, Saturday and Sunday. Activity word bank: read a book; ride '
+               'my bike; play football; draw pictures; go swimming; watch TV. Model joining two action '
+               'phrases with and.',
+      'diff': 'Support: Provide day and action phrase cards to arrange before writing. Extend: Add a second '
+              'pair joined by and without a printed frame.'},
+ 20: {'pin': '229e35b2973ac85c1a0271cc84adb5637bb4f6de77400d5b933992b68eecdf89',
+      'steps': [['1. Teacher shows the four activities, models line rhythm and points to an action word '
+                 'before demonstrating its gesture.',
+                 '2. Pupils echo all four lines and choose two gestures that match the words.'],
+                ['1. Teacher gives groups time to rehearse and models a simple written question such as '
+                 '‘What do you do on Saturday?’.',
+                 '2. Pairs perform the chant, then write and swap one question slip each and answer the '
+                 'slip they receive.'],
+                ['1. Teacher observes each pupil in a paired performance, then checks the two writing roles '
+                 'from their separate slips.',
+                 '2. Pupils perform four lines with two gestures, submit their own question and their '
+                 'reply. Teacher scores performance and written meaning separately.']],
+      'prior': 'SB p.65 is the poem reference. Original class chant: Read a book, turn a page! / Ride a '
+               'bike, off we go! / Kick a ball, run and play! / Draw a picture, show a friend! Use matching '
+               'mime gestures.',
+      'diff': 'Support: Prompt with the action pictures and a practice question strip. Extend: Change one '
+              'action word without losing the rhythm.',
+      'objectives': 'Pupils perform four lines with gestures and exchange a simple written question and '
+                    'reply about their leisure activities.',
+      'criteria': 'Four intelligible lines and two matching gestures; one understandable written question '
+                  'and one relevant written reply.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 21: {'pin': '8f3f495f6329990a583381c53197abb9cf09a7925161ff977f3cdf4f53031679',
+      'steps': [['1. Teacher lets pupils read the SB p.66 panel, reads it aloud or plays Track 33, then '
+                 'models locating one idea in a printed line.',
+                 '2. Pupils reread and point to three sentences or phrases about healthy habits.'],
+                ['1. Teacher models asking about a partner’s routine and demonstrates one picture sort '
+                 'using a reason from the panel.',
+                 '2. Pupils ask a partner two simple routine questions, compare one answer and sort the six '
+                 'pictures using evidence.'],
+                ['1. Teacher asks each pupil to locate three ideas and listens while both partners ask a '
+                 'fresh question before checking the six picture choices.',
+                 '2. Pupils point to three printed ideas and ask two distinct questions. Teacher records '
+                 'text evidence, question clarity and sorting separately.']],
+      'prior': 'SB p.66, optional WB p.66, CD2 Track 33 if available. Use the health panel and six pictured '
+               'activities. Focus on habits, not body size or moral labels.',
+      'diff': 'Support: Highlight the opening words of a line and provide oral question stems during '
+              'practice. Extend: Explain one picture choice using a phrase from the panel.',
+      'objectives': 'Pupils locate three healthy-life ideas and ask two simple questions to learn about a '
+                    'partner’s habits.',
+      'criteria': 'Three ideas located in the text and two intelligible questions asked. At least five of '
+                  'six picture choices accurately classified in follow-up.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 22: {'pin': '74a0cd47650c59a6edb18f6c58ed4ab6bc8039e1a69e8c814622b0f5306016a8',
+      'steps': [['1. Teacher demonstrates an hours question, responds with a personal number, and models '
+                 'one mark in the correct survey cell.',
+                 '2. Pupils rehearse asking and answering, then choose the right cell for a model number.'],
+                ['1. Teacher forms groups of four, assigns three activity prompts, then shows how tally '
+                 'marks form a simple bar chart.',
+                 '2. Each pupil asks about three activities, gives their own answers, rotates roles and '
+                 'charts one survey result.'],
+                ['1. Teacher listens to three exchanges per pupil in small-group rotations and compares one '
+                 'reported result with the pupil’s tally.',
+                 '2. Pupils ask and answer about three activities and report one accurate finding. Teacher '
+                 'records questions, answers and report separately.']],
+      'prior': 'SB p.67 survey; optional number reading WB p.67. Model: ‘How many hours a week do you read '
+               'books?’ Categories: sport, TV, play with friends, reading, computer games. Tally bands: '
+               '1–2, 3–4, 5–6, 7+; note 0 if needed.',
+      'diff': 'Support: Use cards with icons and the four number bands. Extend: Compare two survey bars in '
+              'one spoken sentence.'},
+ 23: {'pin': '8f2fcd3215ec3c55c9f41bcfa7bd8e67cb728a540f0f59d8c4fcf4cfb07b0d83',
+      'steps': [['1. Teacher introduces four key actions with pictures; plays Track 34 or narrates and '
+                 'mimes the six actions in order.',
+                 '2. Pupils respond to the spoken story with mime and select a matching picture when '
+                 'asked.'],
+                ['1. Teacher directs pupils to order the six SB p.68 pictures, then prompts pairs to check '
+                 'sentence order and give a partner one classroom instruction.',
+                 '2. Pupils number their own picture sequence before comparing, then take turns giving and '
+                 'following two instructions.'],
+                ['1. Teacher says four short classroom instructions in a new order without first modelling '
+                 'the actions; checks the six-picture story separately.',
+                 '2. Pupils respond to four commands and submit the ordered pictures. Teacher records '
+                 'independent action versus use of gesture support.']],
+      'prior': 'SB p.68, CD2 Track 34 if available. Teacher-created retelling, not an audio transcript: sit '
+               'at a piano, pretend to play, block your ears, open the lid, look inside, bring the cat '
+               'down. Use pictures and safe mime only.',
+      'diff': 'Support: Pair each rehearsal command with one clear picture and repeat it once. Extend: Give '
+              'a partner a two-action sequence.'},
+ 24: {'pin': 'f80a9242dc88a12853e889f731d14d98f139376e44c28e18697c7f189c7ee7fb',
+      'steps': [['1. Teacher models how to find an illustrated entry by heading and picture. Shows one '
+                 'poster entry with a day, capital and full stop.',
+                 '2. Pupils find four words, note where each was found, group them as activities or objects '
+                 'and plan four entries.'],
+                ['1. Teacher checks the lookup list, then organises a paired poster walk. Models asking '
+                 'what day matches an activity.',
+                 '2. Pupils write four entries on a poster, add simple visual cues, then find two answers '
+                 'from a classmate’s written poster.'],
+                ['1. Teacher checks the four entries and asks pupils to show one dictionary lookup; checks '
+                 'the four grouped words and two poster answers.',
+                 '2. Pupils present the poster and the independent lookup list; point to the lines '
+                 'supporting their two answers.']],
+      'prior': 'SB p.69 poster; optional WB p.69 review. Use a real picture dictionary or teacher-developed '
+               'mini-dictionary with pictures and an index. Example: Monday, I read a book. Sort chosen '
+               'words as activities or objects.',
+      'diff': 'Support: Use a mini-dictionary with tabs and a rehearsal sentence frame. Extend: Add two '
+              'topic words in a third category they can explain.',
+      'objectives': 'Pupils write four punctuated day–activity entries and use a picture dictionary to '
+                    'find, list and group four words.',
+      'criteria': 'Four meaningful entries with capitals and full stops; four dictionary words located, '
+                  'listed and grouped, with two answers supported by a classmate’s poster.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
