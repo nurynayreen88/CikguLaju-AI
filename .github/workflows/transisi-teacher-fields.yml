@@ -1,0 +1,26 @@
+name: Transisi RPH Teacher Fields
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/transisi-teacher-fields.yml'
+      - 'web/transisi_sk_133.py'
+      - 'web/transisi_teacher_fields.py'
+      - 'web/transisi_review_web.py'
+      - 'web_v1_static_preview/transisi-panel.js'
+      - 'web_v1_static_preview/transisi-teacher-fields.js'
+      - 'tests/test_transisi_teacher_fields*.py'
+      - 'tests/test-transisi-teacher-fields.cjs'
+permissions:
+  contents: read
+jobs:
+  teacher-fields:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Flask==3.1.0' 'python-docx==1.1.2'
+      - run: python -m unittest discover -s tests -p 'test_transisi_teacher_fields*.py'
+      - run: node --check web_v1_static_preview/transisi-panel.js && node --check web_v1_static_preview/transisi-teacher-fields.js
+      - run: node tests/test-transisi-teacher-fields.cjs

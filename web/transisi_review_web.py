@@ -244,6 +244,11 @@ def install(app, check_admin=None, check_paid=None):
     def panel_asset():
         return send_file(PANEL_ASSET, mimetype="application/javascript", conditional=True)
 
+    @bp.get("/assets/transisi-teacher-fields.js")
+    def teacher_fields_asset():
+        return send_file(PANEL_ASSET.with_name("transisi-teacher-fields.js"),
+                         mimetype="application/javascript", conditional=True)
+
     @bp.get(BASE)
     def menu():
         if not request.args and live() and authorised() == 200 and sk133.published():
@@ -389,7 +394,8 @@ def install(app, check_admin=None, check_paid=None):
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-panel.js?v=sk133-pdp-pack-20261213" defer></script>'
+                    + '</script><script src="/assets/transisi-teacher-fields.js?v=1" defer></script>'
+                    + '<script src="/assets/transisi-panel.js?v=sk133-teacher-fields-1" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)
