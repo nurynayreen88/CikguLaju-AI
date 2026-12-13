@@ -93,7 +93,7 @@ def ready(year, account, paid, cfg=None):
             cfg = _config()
         if not cfg or cfg.get("account_backend") != "supabase":
             return False
-        if os.getenv(f"CIKGULAJU_ARAB_SK_Y{year}_PRIVATE_READY") not in ((None, "1") if year >= 4 else ("1",)):
+        if os.getenv(f"CIKGULAJU_ARAB_SK_Y{year}_PRIVATE_READY") not in (None, "1"):
             return False
         base, key = _server_settings(cfg)
         mode = _control(base, key, year, int(monotonic()/5))
