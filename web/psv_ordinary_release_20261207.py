@@ -1345,6 +1345,55 @@ _Y6_STAGE_018_022 = {18: ('Guru tunjuk empat susunan rupa pada BT ms 50–51 dan
       'Murid label kedua-dua sampel dan pilih satu corak untuk produk dengan satu sebab.',
       'Guru semak dua cara ikatan dan minta murid tunjuk perbezaan ritma pada kain.')}
 
+_Y6_STAGE_024_042 = {24: ('Guru tunjuk pelan meja pameran dan contoh kapsyen berpandu BT ms 4–5.',
+      'Murid nyatakan tujuan galeri dan kenal pasti kedudukan pintu serta laluan.',
+      'Kumpulan senaraikan karya Pilihan Unit 1–7 dan agih tugas mengikut jenis karya.',
+      'Murid lakar laluan, sediakan kapsyen tajuk, media dan teknik, lalu tentukan saluran hebahan sekolah.',
+      'Kumpulan lain periksa sama ada tempat karya mudah dicapai dan laluan tidak tersekat.',
+      'Guru semak pelan, kapsyen, inventori dan agihan peranan sebelum murid baiki pelan.'),
+ 25: ('Guru tunjuk cara meletakkan portfolio supaya tidak menutup kapsyen.',
+      'Murid semak inventori dan letak karya pada tempat yang telah dipersetujui.',
+      'Murid sambut pelawat rakan, tunjuk karya sendiri dan jelaskan satu teknik.',
+      'Murid terangkan dua unsur seni sambil menunjuk bahagiannya pada karya sebenar.',
+      'Pelawat beri satu ulasan membina yang murid tulis pada kad respons.',
+      'Guru semak penerangan dan kad respons; murid tunjuk satu lokasi karya yang telah diperiksa.'),
+ 26: ('Guru terangkan urutan menutup pameran dengan mengosongkan ruang laluan dahulu.',
+      'Murid tandakan karya dan alatan yang perlu dipulangkan pada inventori asal.',
+      'Kumpulan tanggal kapsyen dan karya, susun portfolio, lalu pulangkan alatan.',
+      'Murid bersihkan kawasan dan semak bersama keadaan karya atau bahan sebelum disimpan.',
+      'Murid catat satu kekuatan dan satu pembaikan bagi pameran akan datang.',
+      'Guru semak inventori, keadaan ruang dan dua catatan individu.'),
+ 27: ('Guru tunjuk gambar loket dan pending pada BT ms 62–63 tanpa meminta murid membuat logam.',
+      'Murid banding tempat aksesori dipakai serta kenal pasti rupa atau jalinan.',
+      'Murid lakar satu loket dan satu pending secara ringkas pada dua kad.',
+      'Murid label tiga istilah seni dan cuba satu variasi motif seimbang kiri-kanan.',
+      'Murid pilih satu label dan terangkan bagaimana rupa membantu fungsi hiasan.',
+      'Guru semak dua lakaran, tiga label dan satu penerangan fungsi.'),
+ 31: ('Guru tunjuk paksi tengah wau dan jelaskan contoh motif daun sirih pada BT ms 70–71.',
+      'Murid tunjuk bahagian kiri, kanan dan ekor, kemudian banding dua peletakan motif.',
+      'Murid hasilkan dua lakaran cerminan, tanda paksi dan label bahagian utama.',
+      'Murid warnakan satu kajian kecil dan pilih susunan bagi model hiasan.',
+      'Pasangan periksa kiri serta kanan dan sebut satu unsur yang menunjukkan imbangan.',
+      'Guru semak dua lakaran dan kajian warna; murid terangkan sebab pilihan reka letak.'),
+ 40: ('Guru rujuk BT ms 46–49 dan beza peranan pelan pameran dengan buku foto seni.',
+      'Murid pilih tema dan kumpulkan pilihan karya Unit 6–10 mengikut dua jenis teknik.',
+      'Murid sediakan pelan lokasi serta senarai karya yang perlu ruang meja atau papan.',
+      'Murid tulis kapsyen media dan teknik, pilih bukti proses daripada buku foto dan reka hebahan.',
+      'Kumpulan periksa kesinambungan antara karya, kapsyen dan dokumen yang hendak dipamer.',
+      'Guru semak pelan, kapsyen dan agihan tugas; murid ubah satu bahagian yang mengelirukan.'),
+ 41: ('Guru beri senarai semak pembukaan galeri dan contoh soalan pelawat tentang proses.',
+      'Murid padankan karya dengan kapsyen serta bukti yang sesuai dalam buku foto.',
+      'Murid memandu pelawat kepada karya sendiri dan menghuraikan satu teknik serta dua unsur seni.',
+      'Murid tunjuk satu foto proses, beri ulasan kepada rakan dan rekod respons pelawat.',
+      'Guru semak penggunaan bahasa seni melalui catatan pemerhatian atau borang ringkas.',
+      'Murid jawab satu soalan tentang hasilnya dan kemas kini rekod pelawat.'),
+ 42: ('Guru tunjuk cara membezakan inventori pemulangan daripada dokumentasi foto BT ms 88–89.',
+      'Murid bahagi tugas semak alat, jaga karya dan menyusun buku foto sebelum menutup galeri.',
+      'Murid hitung alatan, asingkan karya, pulangkan bekas dan bersihkan ruang.',
+      'Murid susun foto mengikut kapsyen tanpa memasukkan imej orang tanpa izin.',
+      'Murid tulis satu bukti kejayaan dan satu tindakan khusus untuk penambahbaikan.',
+      'Guru padankan inventori dengan rekod awal dan semak dua catatan refleksi individu.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1997,6 +2046,21 @@ def _plan(year,n,root):
                 19: ('Murid menunjukkan ritma dan ruang ilusi melalui dua susunan rupa.', 'Satu corak alun, satu corak pancar dan satu alasan berkaitan saiz atau garisan.', 'Beri garisan panduan; murid yang bersedia tambah sela yang berubah secara teratur.'),
                 20: ('Murid menghasilkan motif lemon berteknik resis dan membina model dompet.', 'Motif berselang, kesan resis dan kontra jelas serta penutup berfungsi.', 'Beri corak kering dan templat lipatan; murid yang bersedia laraskan jarak antara motif.'),
                 22: ('Murid membandingkan kesan lipatan kipas dengan lipatan berpusat dalam celupan.', 'Dua sampel berlabel serta satu alasan memilih corak untuk produk.', 'Beri kain prailipat; murid yang bersedia banding jarak ikatan pada corak kipas.'),
+            }[n]
+        if year == 6 and n in _Y6_STAGE_024_042:
+            lines = _Y6_STAGE_024_042[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                24: ('Murid merancang pameran penggal satu dengan pelan dan pembahagian tugas.', 'Pelan laluan, satu kapsyen tepat, inventori karya dan tugasan direkod.', 'Beri templat pelan; murid yang bersedia banding dua kedudukan meja.'),
+                25: ('Murid mengendalikan pameran dan menghuraikan karya sendiri.', 'Satu teknik dan dua unsur seni diterangkan serta satu ulasan pelawat direkod.', 'Beri kad kata kunci; murid yang bersedia respons terhadap ulasan pelawat.'),
+                26: ('Murid mengurus penutupan galeri dan menilai perancangan pameran.', 'Inventori lengkap, ruang dikemas dan dua catatan individu dibuat.', 'Beri kad tugasan; murid yang bersedia banding peranan sebelum dan selepas pameran.'),
+                27: ('Murid membezakan ciri seni pada loket dan pending serta menerangkan fungsi hiasan.', 'Dua lakaran, tiga istilah tepat dan satu contoh fungsi yang diterangkan.', 'Beri rangka motif; murid yang bersedia banding dua variasi reka letak.'),
+                31: ('Murid merancang susunan motif cerminan untuk model hiasan wau.', 'Dua susunan cerminan berlabel, satu kajian warna dan satu sebab pilihan.', 'Beri templat paksi; murid yang bersedia banding dua ruang antara motif.'),
+                40: ('Murid menyediakan pelan pameran penggal dua dengan bukti proses karya.', 'Pelan lokasi, senarai karya, kapsyen media-teknik dan peranan ahli direkod.', 'Beri contoh kapsyen; murid yang bersedia pilih foto paling tepat bagi satu perubahan karya.'),
+                41: ('Murid menggunakan buku foto untuk menerangkan karya kepada pelawat.', 'Satu teknik, dua unsur seni dan satu respons pelawat direkod.', 'Beri kad soalan; murid yang bersedia banding foto proses dengan hasil akhir.'),
+                42: ('Murid menutup pameran dengan inventori, dokumentasi dan refleksi yang teratur.', 'Alat lengkap, ruang dikemas, kapsyen disusun dan dua catatan individu dibuat.', 'Beri senarai semak bergambar; murid yang bersedia cadang satu pembaikan dokumentasi.'),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
