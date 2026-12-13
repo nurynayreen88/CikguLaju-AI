@@ -1,0 +1,52 @@
+{
+  "pack": {
+    "name": "transisi-sk-133-bbm-ikut-pdp.zip",
+    "bytes": 10751456,
+    "sha256": "f0fcebf35a1d7e248281bd4cac9154dce118f90883947e9fb10953e7a184e112"
+  },
+  "files": {
+    "bingo-papan": {
+      "label": "Bingo Mei: papan dan kad gambar PDF",
+      "bytes": 2002878,
+      "sha256": "2bfc9370d6a28b5ea336fe318fea37f94b5934a7d8603ac090eaa1d740b2a331"
+    },
+    "bingo-guru": {
+      "label": "Bingo Mei: kad pemanggil guru PDF",
+      "bytes": 1437509,
+      "sha256": "d53e0ccf8f8da78aa81780b7b45f1e322237396785cebc47eb8d23c69fa857c9"
+    },
+    "bentuk": {
+      "label": "Dua keping, satu bentuk: bahan potong PDF",
+      "bytes": 837628,
+      "sha256": "e05320c58d1fbbf992fa2de6c1c7cad5ee7816adf7f258d890b84edcc6529709"
+    },
+    "ingat-bekal": {
+      "label": "Ingat bekal Ravi: kad rangsangan guru PDF",
+      "bytes": 755748,
+      "sha256": "09adddc54d871eba8071ba9d415455133858bcdc39304866cb371e7433868391"
+    },
+    "kantin": {
+      "label": "Kantin mini: bahan jualan, dulang, kad pesanan dan token pilihan PDF",
+      "bytes": 2329161,
+      "sha256": "f7a7e6c0d34fc0767c8a87911ef1f51534995feb125f98d1668172ad0daec5e0"
+    }
+  },
+  "pdp": {
+    "M1-BI-02": [
+      "bingo-papan",
+      "bingo-guru"
+    ],
+    "M1-MT-02": [
+      "kantin"
+    ],
+    "M1-MT-04": [
+      "bentuk"
+    ],
+    "M2-AM-02": [
+      "ingat-bekal"
+    ],
+    "M4-BI-01": [
+      "kantin"
+    ]
+  }
+}
