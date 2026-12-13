@@ -4,6 +4,15 @@ Start: gunicorn --bind 0.0.0.0:$PORT tools.run_web_production:app
 Server secrets remain in Render environment variables, never source control.
 """
 import os
+
+# Import the Word renderer on the main thread before background preflights
+# can contend for the same Python import lock as a teacher download.
+# Preserve web boot if the optional dependency is unavailable.
+try:
+    import docx as _startup_word_renderer
+except ImportError:
+    _startup_word_renderer = None
+
 from flask import jsonify
 from tools.run_web_v1_preview import app
 from web_v1_telegram_auth_routes import _config
