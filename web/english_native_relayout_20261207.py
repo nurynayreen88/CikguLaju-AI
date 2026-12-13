@@ -108,7 +108,7 @@ def _parse_reviewed_y2_grid(doc, lesson):
 
 
 
-# Exact native Word body fingerprints for six reviewed source layouts.
+# Exact native Word body fingerprints for individually reviewed source layouts.
 _Y2_EDITORIAL = {1: {'pin': '12164b4b77f0be8cf3ae9700594580f76eac42c7d0d988df0e11420640057614',
      'prior': '60 minutes. Model: My name is Sara. I am eight years old. I like drawing. Frames: My name is ____. I '
               'am ____ years old. I like ____. Word bank: reading, drawing, football, swimming, music.',
@@ -193,6 +193,57 @@ _Y2_EDITORIAL = {1: {'pin': '12164b4b77f0be8cf3ae9700594580f76eac42c7d0d988df0e1
              'identify a picture.'}}
 
 
+_Y2_EDITORIAL.update({7: {'pin': '65bb0b9891b53a5cb26bbf903d57b9e3da1d2bed68fc5a0f818baf37b15ed5c9',
+     'steps': [['1. Teacher models “Do you like swimming?” and “What do you do after school?” with a partner, '
+                'then reads two clues.',
+                '2. Pupils echo the question and answer frames, then point to a picture after each clue.'],
+               ['1. Teacher gives each pair four cards; partners swap roles after three questions, then hear '
+                'all four clues in a shuffled order.',
+                '2. Pupils use different cards to ask and answer; each gives a personal activity statement and '
+                'picks the picture for each clue.'],
+               ['1. Teacher monitors paired turns while others work with cards; reads three clues for an '
+                'individual check without pointing.',
+                '2. Each pupil completes three intelligible exchanges and identifies three pictures '
+                'independently. Teacher records speaking and listening separately.']],
+     'prior': 'Use reading, cycling, swimming and football cards. Cues: I kick a ball (football); I turn the '
+              'pages of a book (reading); I move in the water (swimming); I ride on two wheels (cycling).',
+     'diff': 'Support: Show “Yes, I do / No, I don’t” and “I … after school” frames during practice. Extend: '
+             'Add a day to a personal statement.'},
+ 8: {'pin': '5ad058468cd53b407fb27aefae52f07216036bcd18b2a6706d30e5b311841570',
+     'steps': [['1. Teacher models /eɪ/ in play, day, game and hurray; contrasts it with the vowel sound in '
+                'the other four words.',
+                '2. Pupils mark the shared letter a; say the first, middle and last sounds in game, then '
+                'listen for /eɪ/ in the other cards.'],
+               ['1. Teacher gives pairs the eight printed cards and models the difference between letter names '
+                'and letter sounds using play.',
+                '2. Pupils sort the cards by vowel sound, explain one choice and name the letters in play, day '
+                'and game.'],
+               ['1. Teacher reads six words from the check list without showing the cards; then shows play, '
+                'day and game separately.',
+                '2. Each pupil marks six sound choices and names the letters in three words. Record at least '
+                'four accurate sound choices and all three letter-name results.']],
+     'prior': 'Long a: play, day, game, hurray. Other sounds: watch, ball, what, match. Check order: play, '
+              'match, day, watch, game, hurray. Key: long, other, long, other, long, long.',
+     'diff': 'Support: Sort play and match first using two sound symbols. Extend: Find a familiar day word '
+             'containing the same sound and name its letters.'},
+ 11: {'pin': '903d8c059052238f7377218074471d360a4e2a3faeabc450299769890edbec9c',
+      'steps': [['1. Teacher plays Track 25 or reads the two exchanges for SB p.61 Activity 1. Use Track 26 or '
+                 'model the grammar focus.',
+                 '2. Pupils listen, circle the picture answers, compare in pairs and repeat the question and '
+                 'both short answers.'],
+                ['1. Teacher starts SB p.61 Activity 3 with four to six pupils per group: a “Yes” keeps the '
+                 'direction; a “No” reverses it.',
+                 '2. Pupils ask and answer using different activity cards. They then write and tick in WB p.61 '
+                 'Activity 1 or follow lines in Activity 2.'],
+                ['1. Teacher gives each pair new picture prompts and observes both roles without providing a '
+                 'full script.',
+                 '2. Each pupil asks two correctly formed weekend questions and gives two appropriate short '
+                 'answers. Teacher records the two counts separately.']],
+      'prior': 'SB/WB p.61; TB T61; CD2 Tracks 25–26. Model: “Do you watch TV at the weekend?” “No, I don’t.” '
+               '“Do you play computer games at the weekend?” “Yes, I do.”',
+      'diff': 'Support: Practise first with picture cues and the ‘Do you …?’ frame. Extend: Ask a new partner '
+              'about two different activities.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
@@ -252,8 +303,10 @@ def reformat(native, selected):
     if not applicable(selected):
         raise ValueError("Native English RPH design not enabled")
     selection = str(selected.get("selection") or "")
-    pilot = re.fullmatch(r"e-2-00([1-6])", selection)
-    layout=_parse(native,selected["year"],lesson=int(pilot[1]) if pilot else None)
+    position = re.fullmatch(r"e-2-(\d{3})", selection)
+    lesson = int(position[1]) if position else None
+    pilot = lesson in _Y2_EDITORIAL
+    layout=_parse(native,selected["year"],lesson=lesson if pilot else None)
     note = selected.get("teacher", {}).get("reflection")
     if pilot and note:
         layout["footer"][-1]["value"] = note
