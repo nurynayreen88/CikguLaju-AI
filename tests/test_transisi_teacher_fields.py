@@ -63,5 +63,48 @@ class TeacherFields(unittest.TestCase):
             m.word(stream.getvalue(), m.validate(PAYLOAD))
 
 
+    def test_aligned_header_values_and_empty_fields(self):
+        d=Document()
+        t=d.add_table(rows=1,cols=2)
+        left,right=t.rows[0].cells
+        left.text="Subjek\t: Alam dan Manusia"
+        for value in ("Tahun\t: 1 SK","Tajuk\t: Kelas Saya","Minggu 1","Modul murid\t: 13"):
+            left.add_paragraph(value)
+        right.text="Maklumat Kelas"
+        for label in ("Kelas","Tarikh","Masa","Bil. Murid"):
+            p=right.add_paragraph(label+"\t:")
+            p.paragraph_format.tab_stops.add_tab_stop(Pt(58))
+        d.add_paragraph("Ayat dan susunan aktiviti tidak boleh berubah.")
+        stream=BytesIO();d.save(stream)
+        raw=stream.getvalue()
+        blank=m.validate(dict.fromkeys(m.KEYS,""))
+        self.assertIs(m.word(raw,blank),raw)
+        out=Document(BytesIO(m.word(raw,blank|{"Kelas:":"1 Ujian"})))
+        panel=out.tables[0].rows[0].cells[-1]
+        self.assertEqual([p.text for p in panel.paragraphs],
+                         ["Maklumat Kelas","Kelas\t: 1 Ujian","Tarikh\t:","Masa\t:","Bil. Murid\t:"])
+        for p in panel.paragraphs[1:]:
+            self.assertEqual(p.paragraph_format.tab_stops[0].position,Pt(58))
+        self.assertEqual(out.paragraphs[-1].text,d.paragraphs[-1].text)
+
+
+    def test_aligned_release_only_activates_exact_manifest_marker(self):
+        from unittest.mock import patch
+        from web import transisi_house_release as release, transisi_sk_133 as route
+        import json
+        self.addCleanup(release.active.cache_clear)
+        v2=release.pins("house-v2")
+        v3=release.pins("house-v3")
+        with patch.object(route,"_read",return_value=json.dumps(v2).encode()):
+            release.active.cache_clear()
+            self.assertEqual(release.item("web"),v2["web"])
+        with patch.object(route,"_read",return_value=json.dumps(v3).encode()):
+            release.active.cache_clear()
+            self.assertEqual(release.item("checkout"),v3["checkout"])
+        with patch.object(route,"_read",return_value=b'{}'):
+            release.active.cache_clear()
+            self.assertIsNone(release.item("web"))
+
+
 if __name__=="__main__":
     unittest.main()
