@@ -548,6 +548,62 @@ _Y3_STAGE_013_024 = {13: ('Guru merujuk BT ms 30–31 untuk menunjukkan bentuk d
       'Murid menunjukkan sempadan belon yang paling jelas dan menerangkan satu kaedah kemasan yang '
       'digunakan.')}
 
+_Y3_STAGE_025_033 = {25: ('Guru menunjukkan dua tampalan: satu melekat kemas dan satu bucu terangkat.',
+      'Murid mencari satu bahagian pada kolaj sendiri yang perlu dibaiki dan menunjukkan warna yang '
+      'membezakan belon daripada langit.',
+      'Murid melekatkan semula cebisan yang longgar dan mengemaskan tepi belon.',
+      'Murid mempamerkan kolaj dan menerangkan kesan jalinan kain serta kontra warna kepada rakan.',
+      'Rakan menunjuk satu bahagian yang menyerlah dan memberi satu cadangan khusus.',
+      'Guru menyemak pembaikan yang dibuat dan ketepatan penggunaan istilah kontra dan jalinan.'),
+ 26: ('Guru menunjukkan kertas dengan lapisan pastel cerah yang ditindih warna gelap.',
+      'Murid meramal warna yang akan kelihatan apabila lapisan atas diguris.',
+      'Murid menyediakan dua petak warna yang sama supaya kesan gurisan dapat dibandingkan.',
+      'Murid menggunakan sisi sempit dan sisi lebar batang tumpul untuk membuat garisan halus dan tebal.',
+      'Murid melabel dua sampel dan menunjuk bahagian yang menampakkan warna cerah.',
+      'Guru menyemak dua ketebalan dan mendengar satu penerangan tentang kontra.'),
+ 27: ('Guru menunjukkan kedudukan motif dan lipatan pada contoh Kad Untukmu.',
+      'Murid menunjukkan ruang untuk motif merak dan ruang untuk ucapan pada kad kosong.',
+      'Murid melakar badan dan ekor merak serta menanda kawasan garisan halus dan tebal.',
+      'Murid menguji dua garisan pada cebisan berlapis pastel sebelum memilih susun atur.',
+      'Murid menunjukkan lakaran dan menerangkan satu sebab memilih kedudukan merak.',
+      'Guru menyemak label pada lakaran dan kedua-dua sampel gurisan.'),
+ 28: ('Guru menunjukkan cara menindih pastel gelap di atas pastel cerah tanpa mengoyakkan kertas.',
+      'Murid menunjukkan arah gurisan dan menanda kedudukan panel pada kad lipat.',
+      'Murid mewarna panel dan mengguris motif merak menggunakan batang tumpul.',
+      'Murid melekatkan panel pada muka kad dan memastikan kad boleh dilipat tanpa mengganggu ruang ucapan.',
+      'Murid menunjukkan motif lengkap serta dua warna yang jelas berbeza.',
+      'Guru menguji lipatan kad dan menyemak kekemasan panel yang ditampal.'),
+ 29: ('Guru mempamerkan contoh kad dengan garisan jelas dan tepi panel yang kemas.',
+      'Murid memilih satu bahagian pada kad sendiri yang boleh diperbaik.',
+      'Murid membaiki panel yang longgar atau memperjelas satu garisan gurisan.',
+      'Murid menambah ucapan ringkas dan bertukar kad dengan rakan untuk ulasan warna dan garisan.',
+      'Murid menunjukkan pembaikan dan menyebut bagaimana warna dan garisan menonjolkan motif.',
+      'Guru menyemak lipatan dan motif serta merekod dua unsur seni yang diterangkan.'),
+ 30: ('Guru merenjis cat ke atas dua kertas beralas menggunakan berus gigi bersih dan berus lukisan.',
+      'Murid menunjukkan contoh titisan halus dan kasar sebelum mencuba.',
+      'Murid membuat dua sampel sambil menukar satu perkara sahaja: jarak berus atau daya renjisan.',
+      'Murid membandingkan saiz titisan dan memilih satu corak untuk panel terendak.',
+      'Murid melabel dua sampel dan menerangkan perubahan yang diperhatikan.',
+      'Guru menyemak kedua-dua sampel dan kaitan antara cara renjisan dengan kesan pada kertas.'),
+ 31: ('Guru menunjukkan empat petak yang akan menjadi sisi terendak hiasan.',
+      'Murid menunjukkan bucu yang akan bertemu apabila rangka dicantum.',
+      'Murid menghasilkan dua helaian renjisan dan memilih bahagian yang sesuai dijadikan panel.',
+      'Murid menyusun empat rangka prapotong dan menanda bucu cantuman pada pelan.',
+      'Murid menerangkan bagaimana corak pada dua sisi bersebelahan akan kelihatan.',
+      'Guru menyemak dua helaian dan pelan empat panel sebelum kerja cantuman.'),
+ 32: ('Guru menunjukkan cara melekatkan kertas renjisan yang telah kering pada satu rangka.',
+      'Murid menyusun empat panel dan menunjukkan pasangan bucu yang sepadan.',
+      'Murid menampal kertas pada setiap rangka tanpa menutup bahagian cantuman.',
+      'Murid mencantum panel dengan gam sejuk sambil memastikan semua sisi tegak.',
+      'Murid meletakkan model pada meja rata dan menunjukkan panel yang berjajar.',
+      'Guru menyemak empat panel, kemasan renjisan dan kestabilan model tanpa api atau sambungan elektrik.'),
+ 33: ('Guru menunjukkan terendak hiasan dan membandingkan bucu yang rata dengan bucu yang terangkat.',
+      'Murid menanda satu sambungan yang perlu dibaiki pada model sendiri.',
+      'Murid membetulkan sambungan longgar dan memastikan empat panel dapat berdiri kemas.',
+      'Murid mempamerkan terendak tanpa api dan menerangkan satu kesan jalinan renjisan kepada rakan.',
+      'Rakan memilih satu panel dan menyatakan apa yang membuat coraknya menarik.',
+      'Guru menyemak pembaikan, kestabilan dan penerangan murid tentang jalinan.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -802,6 +858,40 @@ def _plan(year,n,root):
                         19:"Hiasan siap, dua istilah seni, satu ulasan rakan dan satu pembaikan.",
                     }[n])
                 candidate["stages"]["set induksi"] = "Guru tunjukkan hiasan warisan berjalin. Murid mengenal satu rupa atau jalinan yang dapat dilihat."
+        if year == 3 and n in _Y3_STAGE_025_033:
+            lines = _Y3_STAGE_025_033[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                25: ("Murid memperkemas kolaj belon dan mengulas kontra warna serta jalinan.",
+                     "Satu pembaikan tampalan, dua istilah seni yang tepat dan satu ulasan rakan.",
+                     "Tunjukkan satu bucu untuk dibaiki; murid yang bersedia bandingkan jalinan kertas dan kain felt."),
+                26: ("Murid membandingkan dua ketebalan garisan gurisan dan kesan kontra warna.",
+                     "Dua sampel garisan berlabel halus dan tebal serta satu penerangan tentang kontra warna.",
+                     "Beri petak berlapis siap; murid yang bersedia mencuba satu lagi pasangan warna."),
+                27: ("Murid merancang susun atur motif merak dengan dua jenis garisan gurisan.",
+                     "Lakaran berlabel, dua sampel garisan dan satu sebab memilih kedudukan motif.",
+                     "Beri bentuk asas badan dan ekor; murid yang bersedia bandingkan dua kedudukan motif."),
+                28: ("Murid menghasilkan panel gurisan motif merak pada kad ucapan lipat.",
+                     "Motif lengkap, kontra dua warna yang jelas, tampalan kemas dan kad boleh dilipat.",
+                     "Beri panel kecil berlapis siap; murid yang bersedia aplikasikan kedua-dua ketebalan garisan."),
+                29: ("Murid mengemas kad dan menerangkan kesan garisan serta warna pada motif.",
+                     "Kad boleh dilipat, satu pembaikan dapat ditunjukkan dan dua unsur seni diterangkan.",
+                     "Beri kad kata kunci warna dan garisan; murid yang bersedia terangkan kesan perubahan sebelum dan selepas."),
+                30: ("Murid membandingkan titisan halus dan kasar dalam dua sampel renjisan.",
+                     "Dua sampel berlabel dan satu pemerhatian yang mengaitkan jarak atau daya dengan kesan jalinan.",
+                     "Tandakan jarak berus pada alas; murid yang bersedia ulang percubaan dengan satu perubahan lain."),
+                31: ("Murid menyediakan dua sampel renjisan dan merancang susunan empat panel terendak hiasan.",
+                     "Dua helaian renjisan, satu pelan empat panel dengan bucu bertanda dan satu sebab memilih corak.",
+                     "Beri pelan empat petak; murid yang bersedia jelaskan cara meneruskan corak antara dua sisi."),
+                32: ("Murid mencantum empat panel renjisan menjadi model terendak hiasan yang stabil.",
+                     "Empat panel bercorak dijajar dan model dapat berdiri pada meja rata tanpa sambungan elektrik.",
+                     "Beri rangka prapasang; murid yang bersedia jelaskan satu cara mengekalkan penjajaran bucu."),
+                33: ("Murid membaiki satu sambungan dan mengulas kesan jalinan pada terendak hiasan.",
+                     "Satu sambungan dibaiki, model kekal stabil dan murid menerangkan satu kesan jalinan.",
+                     "Beri pelekat penanda pada bucu; murid yang bersedia bandingkan jalinan antara dua panel."),
+            }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
