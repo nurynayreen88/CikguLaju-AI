@@ -89,5 +89,23 @@ class TestSerialPreflights(unittest.TestCase):
                                  else ["a","b","c"] if full else ["a"])
                 self.assertEqual(len(sleeps), 6 if full and fail else 0)
 
+    def test_document_imports_are_warmed_before_app_and_background_probes(self):
+        import ast
+        from pathlib import Path
+        runner = Path(__file__).resolve().parents[1] / "tools/run_web_production.py"
+        startup = ast.parse(runner.read_text())
+        app = next(i for i, node in enumerate(startup.body) if isinstance(node, ast.ImportFrom)
+                   and node.module == "tools.run_web_v1_preview")
+        warmed = set()
+        for node in startup.body[:app]:
+            if not isinstance(node, ast.Try):
+                continue
+            if not any(isinstance(h.type, ast.Name) and h.type.id == "ImportError" for h in node.handlers):
+                continue
+            for inner in node.body:
+                if isinstance(inner, ast.Import):
+                    warmed.update(alias.name for alias in inner.names)
+        self.assertTrue({"docx", "fitz"} <= warmed)
+
 if __name__=="__main__":
     unittest.main()
