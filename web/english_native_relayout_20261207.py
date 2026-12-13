@@ -1073,6 +1073,297 @@ _Y2_EDITORIAL.update({37: {'pin': '8033f2c4a4b45a54d779ffae3fe850694103cdb9eddbb
       'closure': '1. Teacher: Display an anonymous sentence and recap what the linking word does.\n'
                  '2. Pupils: Name the two joined parts and point to the final full stop.'}})
 
+_Y2_EDITORIAL.update({49: {'pin': '99af9aa92c2aef96342e0191092b61e097bb27fefe85e8507fc244f9d16257b2',
+      'steps': [['1. Teacher shows two animals and models describing one feature, not only naming a habitat.',
+                 '2. Pupils choose a descriptive word or phrase and say which feature it matches.'],
+                ['1. Teacher places the adjective cards with another pupil and demonstrates asking for a '
+                 'needed word.',
+                 '2. Pairs choose two animals. Each pupil asks for one missing word, then describes two '
+                 'pictured features.'],
+                ['1. Teacher observes two independent descriptions and one genuine request, checking both '
+                 'appropriateness and clarity.',
+                 '2. Pupils describe two animals and ask the partner for help once. Teacher records the two '
+                 'kinds of evidence separately.']],
+      'prior': 'SB p.79 topic reference. Original animal cards: large camel, black-and-white penguin, '
+               'colourful parrot, large shark. Example: ‘It has long legs.’ Request: ‘Could you help me find a '
+               'describing word?’',
+      'diff': 'Support: Give two adjective choices and a question stem. Extend: Use two features to describe '
+              'an animal without naming it.',
+      'materials': 'Four original animal picture cards, adjective cards and a spoken request cue.',
+      'opening': '1. Teacher: Reveal one animal picture and ask what learners notice.\n'
+                 '2. Pupils: Point to one visible feature and say a word about it.',
+      'closure': '1. Teacher: Display two descriptions and ask which is clearer.\n'
+                 '2. Pupils: Say one helpful word or a polite request.'},
+ 50: {'pin': '9d4aef793035e7f96bc0c91007f55e68711e28a71bee3e8506324373519e2cb2',
+      'steps': [['1. Teacher reads the original rhyme aloud and demonstrates a waddling gesture for the '
+                 'penguin line.',
+                 '2. Pupils choose gestures for the four animals; practise two without saying the rhyme if '
+                 'they prefer.'],
+                ['1. Teacher reads the penguin story without showing its order. Give pupils three event cards '
+                 'and read the story again.',
+                 '2. Pupils arrange the cards independently, then compare one choice with a partner.'],
+                ['1. Teacher reads two rhyme lines again and observes two responses; separately checks the '
+                 'story order from the shuffled cards.',
+                 '2. Pupils mime or point for two lines and order the three events: walk, see seal, swim. '
+                 'Teacher records both results.']],
+      'prior': 'Original rhyme: ‘The penguin walks on snowy ground. / The parrot flies and looks around. / The '
+               'camel walks on dunes so high. / The shark swims where the fish pass by.’ Story: First, a '
+               'penguin walks on snow. Next, it sees a seal by the water. Finally, it swims home.',
+      'diff': 'Support: Offer two gesture choices and a first/next/finally strip during practice. Extend: '
+              'Suggest a different gesture for one line.',
+      'materials': 'Original rhyme and short story, four animal pictures, three event cards.',
+      'opening': '1. Teacher: Show a penguin picture and demonstrate a waddle.\n'
+                 '2. Pupils: Guess the animal and choose a gesture for it.',
+      'closure': '1. Teacher: Ask which action came last in the penguin story.\n'
+                 '2. Pupils: Show it with a picture or a gesture.'},
+ 51: {'pin': '741660b769155d30c94711c299e635ed75f20e019aeb8480ed47dfc5a79ec13f',
+      'steps': [['1. Teacher introduces the room icons and models listening for a number or place in one '
+                 'complete sentence.',
+                 '2. Pupils match a practice sentence to an icon and say which detail they heard.'],
+                ['1. Teacher reads the five original sentences with a blank house picture. Model ‘My room has '
+                 'a bed’, accepting fictional examples.',
+                 '2. Pupils mark the five details heard and prepare two personal statements about a real or '
+                 'imaginary home.'],
+                ['1. Teacher checks table, two beds, sofa, stairs by hall and bathroom upstairs, then listens '
+                 'to two statements per pupil.',
+                 '2. Pupils submit detail choices and speak two intelligible personal statements. Teacher '
+                 'judges evidence separately.']],
+      'prior': 'SB p.80 topic reference. Original description: There is a table in the kitchen. There are two '
+               'beds in the bedroom. There is a sofa in the living room. There are stairs near the hall. The '
+               'bathroom is upstairs.',
+      'diff': 'Support: Replay a full sentence and offer two choices. Extend: Include an extra object or '
+              'location in a personal statement.',
+      'materials': 'Original listening script, five room/detail picture pairs and two speaking cue cards.',
+      'opening': '1. Teacher: Show an empty floor plan and name two of its rooms.\n'
+                 '2. Pupils: Point to those rooms and name one familiar object.',
+      'closure': '1. Teacher: Ask which word told pupils where the bathroom was.\n'
+                 '2. Pupils: Say one remembered place detail.'},
+ 52: {'pin': 'dee3216aa73b794ade658da544b05bcd86fce3cc219de4ebca8424d18b09bd7c',
+      'steps': [['1. Teacher models using the text to answer one detail question, then demonstrates finding '
+                 'one picture-dictionary entry and its heading.',
+                 '2. Pupils point to a supporting phrase and practise using an index or alphabetical entry.'],
+                ['1. Teacher gives five questions: owner, house size, table shape, sofa colour and number of '
+                 'beds; assigns rooms and objects as dictionary headings.',
+                 '2. Pupils answer the questions, look up four entries, record evidence and sort words under '
+                 'two headings.'],
+                ['1. Teacher checks four of five text details and asks each pupil to demonstrate one lookup; '
+                 'checks the complete list and sort.',
+                 '2. Pupils submit answers plus the four entries: kitchen and bedroom as rooms, bed and sofa '
+                 'as objects.']],
+      'prior': 'SB p.81 topic reference. Original text: Tom has a small house. His kitchen has a round table. '
+               'There is a blue sofa in the living room. Two beds are upstairs. Tom likes to read in his '
+               'bedroom.',
+      'diff': 'Support: Tab the picture dictionary and underline one clue word. Extend: Look up an extra '
+              'object and justify its category.',
+      'materials': 'Original text, a picture dictionary or original indexed entries for bed, sofa, kitchen and '
+                   'bedroom.',
+      'opening': '1. Teacher: Show the original house picture and introduce Tom.\n'
+                 '2. Pupils: Predict one object they may read about.',
+      'closure': '1. Teacher: Ask for one word from each dictionary category.\n'
+                 '2. Pupils: Say one room word and one object word.'},
+ 53: {'pin': 'ab809794f3ce5d5703161aa8218e329ab4f44876561b2a1945327af81038dc87',
+      'steps': [['1. Teacher role-plays getting attention and asking for help, then asks one short question '
+                 'using Plan A.',
+                 '2. Pupils choose a suitable request and respond to a practice question using the picture.'],
+                ['1. Teacher gives partners different plans and withholds one label so a real request is '
+                 'needed. Partners take turns giving picture clues.',
+                 '2. Each pupil makes two requests for attention/help and practises responding when a partner '
+                 'speaks.'],
+                ['1. Teacher shows Plan A and asks ‘Where is the sofa?’, ‘How many beds are there?’ and ‘Is '
+                 'there a table in the kitchen?’',
+                 '2. Pupils answer the three questions and demonstrate two appropriate requests. Teacher '
+                 'records these skills separately.']],
+      'prior': 'Original Plan A: kitchen–one table; bedroom–one bed; living room–one sofa. Plan B: kitchen–two '
+               'chairs; bedroom–two beds; living room–two sofas. Requests: ‘Excuse me, can I try?’ and ‘Could '
+               'you help me check the picture?’',
+      'diff': 'Support: Use a single request starter and two picture choices. Extend: Ask for a specific '
+              'missing detail without a cue.',
+      'materials': 'Two house plans, room icons and spoken request cue cards.',
+      'opening': '1. Teacher: Display two house plans and pretend one label is missing.\n'
+                 '2. Pupils: Suggest a polite way to ask a classmate for it.',
+      'closure': '1. Teacher: Invite volunteers to recall a useful request.\n'
+                 '2. Pupils: Say when they might use the request.'},
+ 54: {'pin': 'cbce744367f2ea6cdd040be79bb3afebacce1ccb565822f5aac685049086957a',
+      'steps': [['1. Teacher contrasts an instruction starting with an action verb with a statement describing '
+                 'an object.',
+                 '2. Pupils sort five spoken or printed examples and justify one choice using its opening '
+                 'word.'],
+                ['1. Teacher gives a route and two object pictures; models making an instruction a partner can '
+                 'actually follow.',
+                 '2. Pupils write three short instructions for the route and two descriptions. Partners try '
+                 'one instruction and match one description.'],
+                ['1. Teacher checks three instructions for clear action and two descriptions for appropriate '
+                 'object words or phrases.',
+                 '2. Pupils submit all five sentences. Teacher records the two types separately and gives one '
+                 'targeted correction.']],
+      'prior': 'Original house plan: bedroom–bed/lamp; kitchen–table/two chairs; living room–sofa. Instruction '
+               'models: ‘Open the door.’ ‘Go to the kitchen.’ ‘Put the book on the table.’ Description model: '
+               '‘There is a lamp in the bedroom.’',
+      'diff': 'Support: Offer two action-word cards and a description frame. Extend: Add location or quantity '
+              'without changing the task.',
+      'materials': 'House plan, action and object cards, exercise books and a short editing checklist.',
+      'opening': '1. Teacher: Mime opening a door, then show a picture of a lamp.\n'
+                 '2. Pupils: Say whether each example shows an action or an object.',
+      'closure': '1. Teacher: Read one anonymous instruction and one description.\n'
+                 '2. Pupils: Say which one tells them what to do.'},
+ 55: {'pin': '12b619ec22ed63b62546b297301a0cdea612ce35c814926a767587ba2d197d97',
+      'steps': [['1. Teacher performs the chant, models changing one line without losing its meaning, then '
+                 'speaks the three ordered instructions.',
+                 '2. Pupils echo the chant, choose a different room or action and rehearse the order with '
+                 'pictures.'],
+                ['1. Teacher puts learners in pairs, explains the chant and speaking tasks are separate, and '
+                 'models checking that instructions are in a sensible order.',
+                 '2. Pupils create and perform a variation, then give a partner three spoken instructions to '
+                 'follow before swapping roles.'],
+                ['1. Teacher hears each pupil’s original chant line in context and listens to a separate '
+                 'three-step spoken sequence.',
+                 '2. Pupils perform a meaningful change and give three understandable instructions in logical '
+                 'order. Teacher scores each skill separately.']],
+      'prior': 'Original chant: ‘Open the door, come inside. / Look at the stairs, they’re very wide. / In the '
+               'kitchen, cook and eat. / In the bedroom, rest your feet.’ Model sequence: ‘Open the door. Walk '
+               'to the kitchen. Put the cup on the table.’',
+      'diff': 'Support: Offer a chant frame and three picture positions. Extend: Create a second line or use a '
+              'new route.',
+      'materials': 'Original chant, room/action cards and a three-position sequencing strip.',
+      'opening': '1. Teacher: Tap a beat and show a door and staircase.\n'
+                 '2. Pupils: Mime one action while keeping the beat.',
+      'closure': '1. Teacher: Ask a volunteer for the first instruction from their route.\n'
+                 '2. Pupils: Show its action without saying the rest of the sequence.'},
+ 56: {'pin': '63b9745576b96d9fe5aadb794c2340ac1073bca0f523ab38de219b166c7c7dd4',
+      'steps': [['1. Teacher presents clothing pictures and models responding to one full spoken instruction '
+                 'by choosing the right item.',
+                 '2. Pupils point to the item heard and practise distinguishing colour details where two items '
+                 'look similar.'],
+                ['1. Teacher sets up a printed sentence game with two cards and demonstrates how pupils read, '
+                 'choose and act without the sentence being read aloud to them.',
+                 '2. Pupils take turns choosing and reading a simple printed card, then matching both '
+                 'sentences to a picture or action.'],
+                ['1. Teacher reads five spoken cues in mixed order and keeps the reading-game choices separate '
+                 'from listening results.',
+                 '2. Pupils select four or more correct spoken details and independently match both printed '
+                 'game cards. Teacher records evidence and any support.']],
+      'prior': 'SB p.82 topic reference. Original spoken cues: Put on your shirt. Find the blue shoes. Show me '
+               'the red hat. Point to the yellow dress. Find the green socks. Original printed game: ‘Put on '
+               'your socks.’ ‘Find the blue shoes.’',
+      'diff': 'Support: Use two picture choices and a whole-sentence reread. Extend: Pick a game card and show '
+              'a classmate an appropriate action.',
+      'materials': 'Five clothing picture choices, two printed sentence-game cards and two place mats.',
+      'opening': '1. Teacher: Show different coloured clothes and name one item.\n'
+                 '2. Pupils: Point to the item and name one other colour.',
+      'closure': '1. Teacher: Ask pupils which printed card they liked acting out.\n'
+                 '2. Pupils: Point to a card and show its action.',
+      'objectives': 'Pupils identify four of five spoken clothing details and independently read two simple '
+                    'printed sentence cards in a clothing game.',
+      'criteria': 'Four of five spoken cues matched correctly and both printed game cards matched to the right '
+                  'picture or action.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 57: {'pin': 'eb4d309cb004444cee97bafa66fe68d6864fa22b555926712f6a3c6f1e2fec13',
+      'steps': [['1. Teacher models asking what a partner likes; shows two pictures and asks a complete '
+                 'supported question.',
+                 '2. Pupils practise asking one question and give a relevant answer or picture response.'],
+                ['1. Teacher gives each partner a different set of pictures and asks them to find out two '
+                 'preferences using their own questions.',
+                 '2. Pupils ask both questions, listen to answers and swap roles. Each checks one answer '
+                 'before reporting.'],
+                ['1. Teacher listens for two independent questions and asks three short supported oral '
+                 'questions using clothing pictures.',
+                 '2. Pupils ask two clear preference questions and answer all three oral questions. Teacher '
+                 'notes the speaking and listening evidence separately.']],
+      'prior': 'SB p.83 topic reference. Original clothes: blue shirt, black trousers, white shoes, red dress, '
+               'yellow hat and green shoes. Models: ‘Do you like this cap?’ ‘Do you like these shoes?’ ‘Yes, I '
+               'do.’ ‘No, I don’t.’',
+      'diff': 'Support: Offer ‘Do you like…?’ and two pictures. Extend: Ask why a partner likes an item.',
+      'materials': 'Six clothing pictures, preference prompts and a pair interview card.',
+      'opening': '1. Teacher: Hold up two clothing pictures and state a preference.\n'
+                 '2. Pupils: Choose one picture they prefer and show it.',
+      'closure': '1. Teacher: Ask for one question that helped them learn a preference.\n'
+                 '2. Pupils: Repeat a useful question or share an answer.',
+      'objectives': 'Pupils ask two basic questions about clothing preferences and respond to three short '
+                    'supported questions.',
+      'criteria': 'Two intelligible personal preference questions and three appropriate answers to supported '
+                  'oral questions.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 58: {'pin': '2a3faa7f202c43ef440897f5c1d3e23b57b69976fdd60b46081f6e848c8fb480',
+      'steps': [['1. Teacher slides across three sounds to blend cap and models pulling it apart using one '
+                 'counter per sound.',
+                 '2. Pupils blend cap and hat from separated sounds, then say each sound on its own strip.'],
+                ['1. Teacher contrasts three sounds in sock with four in stop and models not adding a vowel to '
+                 '/s/ or /t/.',
+                 '2. Pupils build both sound patterns, blend the four words aloud and segment them again from '
+                 'the spoken form.'],
+                ['1. Teacher shows the printed cards and gives separated sounds for blending. Then hides the '
+                 'cards and says whole words in a different order for segmenting.',
+                 '2. Pupils blend and segment all four. Teacher records both counts and any prompt level.']],
+      'prior': 'Original phonics cards: cap /k/ /æ/ /p/; hat /h/ /æ/ /t/; sock /s/ /ɒ/ /k/; stop /s/ /t/ /ɒ/ '
+               '/p/. ck represents one sound; initial /s/ and /t/ in stop are two sounds.',
+      'diff': 'Support: Move counters one by one, then remove them. Extend: Work out how many sounds come '
+              'before the vowel in a new word.',
+      'materials': 'Four original picture/word cards, counters and three-/four-box sound strips.',
+      'opening': '1. Teacher: Show a cap and stretch the sounds without naming the letters.\n'
+                 '2. Pupils: Tap once for each sound they hear.',
+      'closure': '1. Teacher: Hold up sock and stop, asking which has four sounds.\n'
+                 '2. Pupils: Choose a word and tap its sound count.',
+      'objectives': 'Pupils blend four printed words from phonemes and segment the same four familiar words '
+                    'into individual sounds.',
+      'criteria': 'Four correct blends and four correct segmentations, recorded separately.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 59: {'pin': '8d42cfa7972b8a922d4e2fdc93ba74480ca67dfe0f883ce0942331f99f4dec45',
+      'steps': [['1. Teacher names the letters in cap, contrasts a letter name with a sound and models look, '
+                 'cover, write and check.',
+                 '2. Pupils name letters on the four practice cards and rehearse spellings using pictures.'],
+                ['1. Teacher offers four picture-guided sentence gaps and models using the sense of a sentence '
+                 'before spelling the word.',
+                 '2. Pupils fill gaps for cap, hat, socks and shoes, then say the letter names in the printed '
+                 'check card.'],
+                ['1. Teacher removes the word bank, checks four guided spellings and asks each pupil to name '
+                 'the letters in all four printed words.',
+                 '2. Pupils submit work and name letters from the check cards. Teacher records spelling and '
+                 'letter naming separately.']],
+      'prior': 'Original spelling cards: cap, hat, socks, shoes. Models: ‘I have a blue cap.’ ‘I wear black '
+               'shoes.’ Separate naming letters from saying phonemes.',
+      'diff': 'Support: Use a letter-order strip during rehearsal. Extend: Add a clothing colour without '
+              'copying a model.',
+      'materials': 'Four clothing picture/word cards, four guided sentence strips and an editing checklist.',
+      'opening': '1. Teacher: Display the word hat beside a picture and point to its first letter.\n'
+                 '2. Pupils: Say the letter name, then predict the next one.',
+      'closure': '1. Teacher: Ask pupils to name a letter they found tricky.\n'
+                 '2. Pupils: Name that letter and point to it in a familiar word.',
+      'objectives': 'Pupils spell four familiar clothing words in guided writing and name the letters in the '
+                    'same four printed words.',
+      'criteria': 'Four target words correctly spelled in the guided gaps and the letters correctly named in '
+                  'all four printed words.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 60: {'pin': 'ffb6a466ba62e0b6f5354cc0db82e1c185f6efb57b139657300676120c5d3d81',
+      'steps': [['1. Teacher reads the text, then models naming one person, thing or action that is of '
+                 'interest.',
+                 '2. Pupils choose and name a text detail and point to the word or picture showing it.'],
+                ['1. Teacher presents four familiar clothing words, practises look–cover–write–check and '
+                 'models filling one practice gap.',
+                 '2. Pupils locate another text detail, practise spelling the four target words and complete a '
+                 'short picture-guided sentence.'],
+                ['1. Teacher asks pupils individually to name three text details, then gives four guided '
+                 'spelling gaps without the word bank.',
+                 '2. Pupils name three relevant details and write cap, shoes, jacket and socks from cues. '
+                 'Teacher records naming and spelling separately.']],
+      'prior': 'Original mini-text: ‘Mia likes her red cap. Ben likes his blue shoes. Mia puts on her jacket. '
+               'Ben picks up his socks.’ Use cap, shoes, jacket and socks as the four spelling words.',
+      'diff': 'Support: Reread one line and offer a picture cue. Extend: Create a short phrase about one '
+              'character’s clothing.',
+      'materials': 'Original mini-text, four clothing pictures and guided spelling slips.',
+      'opening': '1. Teacher: Show pictures of a cap and shoes and introduce Mia and Ben.\n'
+                 '2. Pupils: Predict which item each character might like.',
+      'closure': '1. Teacher: Ask pupils to name a detail they remember from the text.\n'
+                 '2. Pupils: Share the detail and spell one familiar clothing word.',
+      'objectives': 'Pupils name three people, things or actions in a short text and spell four familiar '
+                    'clothing words in guided writing.',
+      'criteria': 'Three accurate details named from the text and four guided spellings correct.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
