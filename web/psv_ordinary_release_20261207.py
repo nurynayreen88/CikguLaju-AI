@@ -1270,6 +1270,81 @@ _Y6_STAGE_001_009 = {1: ('Guru menunjuk kontra jingga–biru dan silang pangkah 
      'Murid tunjuk dua lapisan dan terangkan satu kesan ruang, jalinan atau harmoni.',
      'Guru semak gabungan imej dan kertas; murid kemas satu tampalan yang terangkat.')}
 
+_Y6_STAGE_010_013 = {10: ('Guru banding contoh pembungkusan terbuka dan tertutup berpandu BT ms 26–27.',
+      'Murid tunjuk lipatan dan penutup serta padankan kedua-duanya dengan fungsi.',
+      'Murid pilih dua rujukan rupa sarang lebah dan lakar peta idea kotak kad.',
+      'Murid catat pengguna, dua fungsi dan media yang sepadan dengan idea utama.',
+      'Murid terangkan kaitan satu rupa pilihan dengan pengguna atau fungsi.',
+      'Guru semak dua rujukan, dua fungsi dan pemilihan media pada peta idea.'),
+ 11: ('Guru tunjuk dua susun atur motif pada kad dan jelaskan kesan imbangan.',
+      'Murid kenal pasti muka hadapan, tab cantuman dan ruang penutup pada templat.',
+      'Murid lakar dua susun atur berlabel dengan kedudukan motif yang berlainan.',
+      'Murid pilih satu lakaran dan tulis turutan hias, lipat serta cantum.',
+      'Pasangan semak turutan dan nyatakan satu kesan imbangan pada lakaran pilihan.',
+      'Guru semak dua lakaran dan satu pelan kerja; murid baiki kedudukan satu unsur.'),
+ 12: ('Guru demonstrasi cara melipat garisan tab dan mencantum kad dengan gam sejuk.',
+      'Murid semak pelan serta uji satu lipatan pada cebisan kad sebelum membina kotak.',
+      'Murid hias muka hadapan, lipat templat dan cantum tab mengikut urutan.',
+      'Murid buka tutup prototaip kosong sekali dan kemas satu sudut atau tab.',
+      'Guru semak fungsi penutup, dua teknik dan kebersihan cantuman.',
+      'Murid tunjuk motif dan imbangan susunan serta jelaskan satu pembaikan.'),
+ 13: ('Guru tunjuk folio lima bahagian dari rujukan hingga hasil dan pandu penggunaan kapsyen.',
+      'Murid semak bahan sendiri dan pilih gambar atau lakaran yang menunjukkan hasil akhir.',
+      'Murid susun rujukan, sampel, lakaran, proses dan hasil akhir dalam folio.',
+      'Murid pamer kotak contoh dan terangkan fungsi lipatan serta satu unsur visual.',
+      'Rakan beri satu ulasan tentang rupa atau imbangan dan murid catat respons.',
+      'Guru semak folio dan penggunaan dua istilah seni semasa murid berkongsi.')}
+
+_Y6_STAGE_014_017 = {14: ('Guru perlihatkan contoh Si Cilik Koi dan jelaskan beza badan ikan, roda dan tapak.',
+      'Murid kenal pasti bahagian bergerak serta sebab tapak tidak sepatutnya terangkat.',
+      'Murid lakar dua cara meletakkan arca koi pada tapak, lalu tanda kedudukan roda.',
+      'Murid catat fungsi roda dan tapak serta senarai bahan yang sesuai dengan reka bentuk.',
+      'Pasangan banding kedua-dua lakaran dan beri maklum balas tentang imbangan.',
+      'Guru semak dua susun atur, label fungsi dan bahan; murid pilih satu idea.'),
+ 15: ('Guru pamer model prasiap dan tunjuk bagaimana kedudukan ikan mempengaruhi imbangan.',
+      'Murid ramal kedudukan yang tidak menyentuh tepi tapak apabila roda diputar.',
+      'Murid lakar pandangan atas dan sisi serta tandakan kedudukan roda pada pelan.',
+      'Murid banding dua kedudukan menggunakan model prasiap di bawah pengawasan.',
+      'Murid pilih pelan dan jelaskan satu sebab pilihan berdasarkan pemerhatian.',
+      'Guru semak dua lakaran dan turutan binaan; murid laraskan satu tanda kedudukan.'),
+ 16: ('Guru demonstrasi cara melekatkan komponen ikan pada model beroda yang disediakan.',
+      'Murid semak komponen prapotong dan rujuk lakaran sebelum mewarna tapak.',
+      'Murid cat tapak dan cantum bahagian ikan daripada tiub kad serta bentuk prapotong.',
+      'Murid lekatkan ikan pada model dan putar roda perlahan dengan bantuan guru.',
+      'Guru semak tapak stabil, ruang putaran lapang dan bentuk ikan dapat dikenali.',
+      'Murid tunjuk satu bahagian yang perlu dikemas dan ceritakan pembaikannya.'),
+ 17: ('Guru tunjuk contoh gambar karya dan kapsyen yang menerangkan bentuk serta fungsi roda.',
+      'Murid semak senarai folio dan pilih pandangan yang paling jelas menunjukkan koi serta tapak.',
+      'Murid bentang model, tunjuk putaran sekali dengan pengawasan dan lukis atau foto hasil.',
+      'Murid susun idea, lakaran, bahan, proses dan gambar hasil dalam folio.',
+      'Rakan beri ulasan menggunakan dua istilah seni selepas melihat hasil dan demonstrasi.',
+      'Guru semak lima bahagian folio; murid terangkan satu pembaikan berkaitan imbangan.')}
+
+_Y6_STAGE_018_022 = {18: ('Guru tunjuk empat susunan rupa pada BT ms 50–51 dan pilih contoh sisik ikan.',
+      'Murid tunjuk bahagian berulang dan sebut satu warna yang menjadikan corak harmoni.',
+      'Murid letakkan rupa separa bulat dalam satu jalur sekata dan satu jalur bercermin.',
+      'Murid tampal susunan dan label rupa, harmoni dan jalinan pada kad.',
+      'Murid pilih satu susunan untuk kulit buku dan terangkan kesan ulangannya.',
+      'Guru semak tiga istilah dan satu sebab, berpandukan sampel murid.'),
+ 19: ('Guru tunjuk garisan beralun dan berpancar serta perubahan saiz pada BT ms 52–53.',
+      'Murid tunjuk arah pergerakan mata pada dua contoh corak.',
+      'Murid susun rupa besar ke kecil sepanjang garisan beralun sebelum menampal.',
+      'Murid bina satu corak berpancar dengan rupa berulang dan tambah garisan arah.',
+      'Murid banding dua corak dan jelaskan bagaimana saiz atau garisan mewujudkan ruang ilusi.',
+      'Guru semak dua sampel serta bukti pergerakan pada satu bahagian corak.'),
+ 20: ('Guru tunjuk susunan motif lemon dan cara pastel menjadi perintang warna.',
+      'Murid cuba sejalur pastel serta sapuan warna pada cebisan kertas dahulu.',
+      'Murid lukis motif berselang-seli; murid sapu warna di atas garisan pastel.',
+      'Murid gunakan corak kering atau sampel prasiap dan bina dompet berpenutup velkro.',
+      'Murid tunjuk tempat kesan resis paling jelas dan buka tutup dompet sekali.',
+      'Guru semak ulangan motif, kontra warna dan fungsi penutup; murid kemaskan lipatan.'),
+ 22: ('Guru tunjuk lipatan kipas dan lipatan berpusat sebelum kain dicelup.',
+      'Murid teka kedudukan warna pada kain selepas setiap ikatan dibuka.',
+      'Murid lipat serta ikat dua sampel, celup dalam pewarna tidak toksik di atas dulang.',
+      'Murid buka ikatan dengan pengawasan dan letakkan kain pada alas pengeringan.',
+      'Murid label kedua-dua sampel dan pilih satu corak untuk produk dengan satu sebab.',
+      'Guru semak dua cara ikatan dan minta murid tunjuk perbezaan ritma pada kain.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1887,6 +1962,41 @@ def _plan(year,n,root):
                 7: ('Murid menerangkan ruang ilusi melalui pemerhatian dua imej.', 'Tiga label bahasa seni dan satu penerangan tentang ruang ditunjukkan.', 'Beri kad hadapan dan belakang; murid yang bersedia terangkan kesan menukar saiz objek.'),
                 8: ('Murid membezakan jalinan tampak dan sentuh melalui capan serta kolaj.', 'Dua sampel berlabel dan satu alasan tentang kesan pemilihan bahan.', 'Beri bahan prapotong; murid yang bersedia banding dua jalinan sentuh.'),
                 9: ('Murid menghasilkan montaj kaktus dengan lapisan dan jalinan.', 'Sekurang-kurangnya dua lapisan kelihatan dan satu kesan visual diterangkan.', 'Beri rupa kaktus prapotong; murid yang bersedia banding dua kedudukan lapisan.'),
+            }[n]
+        if year == 6 and n in _Y6_STAGE_010_013:
+            lines = _Y6_STAGE_010_013[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                10: ('Murid mengenal fungsi dan memilih inspirasi untuk prototaip kotak kad.', 'Peta idea dengan dua rujukan rupa, dua fungsi dan satu pilihan media.', 'Beri kad contoh rupa dan fungsi; murid yang bersedia banding dua bentuk penutup.'),
+                11: ('Murid merancang reka letak kotak dan membina urutan kerja.', 'Dua lakaran berlabel, satu justifikasi imbangan dan urutan tiga langkah.', 'Beri templat tab; murid yang bersedia terangkan kesan mengubah tempat motif.'),
+                12: ('Murid membina prototaip pembungkusan 3D dengan lipatan dan cantuman.', 'Penutup boleh dibuka, dua teknik jelas serta satu lipatan atau tab dibaiki.', 'Beri kad pragarisan; murid yang bersedia kukuhkan satu tab tanpa menutup penutup.'),
+                13: ('Murid menyusun folio dan mengulas hasil akhir dengan bahasa seni.', 'Lima bahagian folio, gambar atau lakaran akhir dan dua istilah tepat dalam ulasan.', 'Beri tab folio; murid yang bersedia banding lakaran awal dengan hasil akhir.'),
+            }[n]
+            candidate["safety"] = "Prototaip seni sahaja, tidak untuk menyimpan makanan. Gunakan gam sejuk dan gunting bermata bulat."
+        if year == 6 and n in _Y6_STAGE_014_017:
+            lines = _Y6_STAGE_014_017[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                14: ('Murid merancang dua susunan arca koi berputar di atas tapak.', 'Dua susunan, kedudukan roda dan dua fungsi komponen dicatat.', 'Beri kad komponen; murid yang bersedia banding ruang bebas bagi dua tapak.'),
+                15: ('Murid memilih pelan tapak berdasarkan kedudukan roda dan imbangan.', 'Dua pandangan berlabel, satu pelan terpilih dan satu alasan berdasarkan ujian.', 'Beri templat sisi dan atas; murid yang bersedia nyatakan kesan meletakkan ikan lebih ke tepi.'),
+                16: ('Murid menghasilkan arca koi dengan roda prasiap dan tapak dicat.', 'Ikan jelas, dua teknik digunakan serta roda berpusing perlahan tanpa menyentuh tepi.', 'Beri bentuk ikan prapotong; murid yang bersedia terangkan kesan pemilihan kedudukan pada imbangan.'),
+                17: ('Murid menyusun folio karya arca koi dan mengulas fungsi serta bahasa seni.', 'Lima bahagian folio, imej akhir, dua istilah seni dan satu penerangan tentang fungsi roda.', 'Beri tab folio dan kad istilah; murid yang bersedia banding pelan awal dengan karya akhir.'),
+            }[n]
+            candidate["safety"] = "Gunakan roda prasiap guru dan gam sejuk. Putaran perlahan di atas meja dengan pengawasan."
+        if year == 6 and n in _Y6_STAGE_018_022:
+            lines = _Y6_STAGE_018_022[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                18: ('Murid menerangkan penggunaan rupa dan harmoni dalam dua susunan sisik ikan.', 'Dua jalur corak, tiga istilah berlabel dan satu penerangan ulangan.', 'Beri bentuk separa bulat prasiap; murid yang bersedia banding dua padanan warna.'),
+                19: ('Murid menunjukkan ritma dan ruang ilusi melalui dua susunan rupa.', 'Satu corak alun, satu corak pancar dan satu alasan berkaitan saiz atau garisan.', 'Beri garisan panduan; murid yang bersedia tambah sela yang berubah secara teratur.'),
+                20: ('Murid menghasilkan motif lemon berteknik resis dan membina model dompet.', 'Motif berselang, kesan resis dan kontra jelas serta penutup berfungsi.', 'Beri corak kering dan templat lipatan; murid yang bersedia laraskan jarak antara motif.'),
+                22: ('Murid membandingkan kesan lipatan kipas dengan lipatan berpusat dalam celupan.', 'Dua sampel berlabel serta satu alasan memilih corak untuk produk.', 'Beri kain prailipat; murid yang bersedia banding jarak ikatan pada corak kipas.'),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
