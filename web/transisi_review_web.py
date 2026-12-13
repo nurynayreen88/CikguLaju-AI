@@ -394,8 +394,8 @@ def install(app, check_admin=None, check_paid=None):
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-teacher-fields.js?v=1" defer></script>'
-                    + '<script src="/assets/transisi-panel.js?v=sk133-teacher-fields-1" defer></script>'
+                    + '</script><script src="/assets/transisi-teacher-fields.js?v=jana-bahan-20261213" defer></script>'
+                    + '<script src="/assets/transisi-panel.js?v=sk133-jana-bahan-20261213" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)

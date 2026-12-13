@@ -48,24 +48,20 @@
       if(row){
         const msg=document.createElement("p");
         msg.textContent=row.title+" · 30 minit · Modul murid hlm. "+row.page;
-        const actions=document.createElement("div");actions.className="transisi-panel-actions transisi-panel-actions--stack";
         const url=base+"/pdp/"+encodeURIComponent(row.id);
         results.append(msg);
         if(window.cikgulajuTransisiRph){
-          window.cikgulajuTransisiRph.render(results,row,url,suffix,actions);
+          const materials=[["Lembaran Murid PDF",url+"/lembaran"+suffix],
+                           ["Panduan Guru PDF",url+"/panduan"+suffix]];
+          for(const [key,label] of (row.bbm||[])){
+            materials.push([label,url+"/bbm/"+encodeURIComponent(key)+suffix]);
+          }
+          window.cikgulajuTransisiRph.render(results,row,url,suffix,materials);
         }else{
-          actions.append(part("Muat turun RPH Word",url+"/word"+suffix),
-                         part("Muat turun RPH PDF",url+"/pdf"+suffix));
-          results.append(actions);
+          const unavailable=document.createElement("p");
+          unavailable.textContent="Borang Maklumat RPH belum dapat dimuatkan. Muat semula halaman ini.";
+          results.append(unavailable);
         }
-        actions.append(part("Lembaran murid PDF",url+"/lembaran"+suffix));
-        const support=document.createElement("div");support.className="transisi-panel-actions transisi-panel-actions--stack";
-        support.append(part("Panduan guru PDF",url+"/panduan"+suffix));
-        for(const [key,label] of (row.bbm||[])){
-          support.append(part(label,url+"/bbm/"+encodeURIComponent(key)+suffix));
-        }
-        const label=document.createElement("h4");label.textContent="Bahan guru untuk PdP ini";
-        results.append(label,support);
       }else{
         const msg=document.createElement("p");msg.textContent="Pilih subjek dan nombor PdP untuk melihat RPH.";results.append(msg);
       }
@@ -129,6 +125,9 @@
       const work = pick.worksheets.length ? "Lembaran hlm. " + pick.worksheets.join(", ") :
         "Amali/lisan: tiada lembaran diwajibkan";
       card.append(caption, make("p", work + " · Templat BBM " + pick.templates.join(", ")));
+      const generate=make("button","Jana Bahan","transisi-generate");
+      generate.type="button";
+      const details=make("section");details.hidden=true;
       for (const [label, rph] of [["Rancangan Pengajaran Harian", true], ["Bahan PdP", false]]) {
         const bucket = pick.parts.filter(([kind]) => kind.startsWith("rph-") === rph);
         if (!bucket.length) continue;
@@ -138,8 +137,10 @@
           query.set("bahan", part);
           actions.append(link(title, data.download + "?" + query));
         }
-        card.append(make("h4", label), actions);
+        details.append(make("h4", label), actions);
       }
+      generate.addEventListener("click",()=>{details.hidden=false;});
+      card.append(generate,details);
       results.replaceChildren(card);
     }
     const address = data.menu + "?" + params;
