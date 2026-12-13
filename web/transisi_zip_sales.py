@@ -252,7 +252,7 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 </form></article>
 {% else %}{% if ready %}<p>Tiada resit ZIP Transisi menunggu semakan.</p>{% endif %}{% endfor %}
 {% else %}
-<section><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
+<section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
 <p>Modul murid, 133 RPH, panduan guru, BBM cetak dan kertas kerja dalam satu fail ZIP.</p>
 <p>ZIP tidak menukar akses PdP atau status Rakan Pembangun.</p>
 {% if partner %}<p class="notice" role="status">Tiada caj tambahan atau resit diperlukan.</p><a class="btn" href="{{url_for('transisi_zip_sales.download')}}">Muat turun ZIP Transisi</a>

@@ -27,17 +27,6 @@
       common.hidden=true;
       if(grid)grid.style.gridTemplateColumns="minmax(0,1fr)";
     }
-    if(grid&&!document.getElementById("transisi-zip-bottom")){
-      const sale=document.createElement("section");
-      sale.id="transisi-zip-bottom";sale.className="transisi-panel-card";
-      sale.style.marginTop="14px";
-      const title=document.createElement("h3");title.textContent="ZIP Transisi";
-      const note=document.createElement("p");
-      note.textContent="Muat turun ikut PdP mengikut akses akaun masing-masing. ZIP termasuk untuk Rakan Pembangun; RM10 sekali bayar untuk pengguna lain.";
-      const links=document.createElement("div");links.className="transisi-panel-actions";
-      links.append(part("Buka ZIP dan Bayaran Transisi","/transisi-tahun-1/zip"));
-      sale.append(title,note,links);grid.after(sale);
-    }
     for(const [label,href] of data.resources){
       if(typeof href==="string"&&href.startsWith(base+"/bahan/"))packageList.append(part(label,href));
     }

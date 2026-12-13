@@ -9,14 +9,14 @@ for(const name of ["transisi","teacher-tasks","erph","referral","admin","rpt","r
  buttons[name]={dataset:{webView:name},addEventListener(_,cb){this.cb=cb;},getAttribute(){return "view-"+name;}};
 }
 const dom={};
-const elements=x=>dom[x]??=(x==="menu-access-notice"?{open:false,showModal(){this.open=true;}}:{textContent:"",hidden:false,focus(){},getAttribute:()=>x+"-title"});
+const elements=x=>dom[x]??=(x==="menu-access-notice"?{open:false,showModal(){this.open=true;},close(){this.open=false;}}:{textContent:"",hidden:false,focus(){},scrollIntoView(){},addEventListener(_,cb){this.cb=cb;},getAttribute:()=>x+"-title"});
 const calls=[],api=[],opened=[];
 let erphResult={status:403},tasksResult={status:200,data:{can_manage:false}};
 const sandbox={Object,Promise,window:{cikgulajuReferralInit:async()=>{buttons.referral.dataset.menuAccess="denied";}},document:{getElementById(id){return id==="erph-private-entry"?buttons.erph:elements(id);}},
  fetch:async(url,opts)=>{api.push([url,opts]);let r=url.includes("erph")?erphResult:tasksResult;return {ok:r.status===200,status:r.status,json:async()=>r.data||{}};},
  webViewButtons:Object.values(buttons).filter(x=>x!==buttons.erph),navigatingFromAddress:false,
  showWebView(name,opt){calls.push([name,opt.record]);return true;},
- location:{assign(p){opened.push(p)}},loadTeacherClasses:async()=>{},curriculum:{value:"kssr"}
+ history:{pushState(_,__,url){opened.push(url);}},location:{assign(p){opened.push(p)}},loadTeacherClasses:async()=>{},curriculum:{value:"kssr"}
 };
 vm.createContext(sandbox);vm.runInContext(html.slice(start,end),sandbox);
 async function click(key,event={}){
@@ -45,6 +45,10 @@ async function click(key,event={}){
  erphResult={status:404};await click("erph");assert.equal(elements("menu-access-title").textContent,"Menu belum tersedia");assert.equal(elements("menu-access-payment").hidden,true);
  erphResult={status:503};await click("erph");assert.equal(elements("menu-access-title").textContent,"Akses belum dapat disahkan");
  sandbox.navigatingFromAddress=true;buttons.transisi.dataset.menuAccess="denied";await click("transisi");assert.equal(elements("menu-access-title").textContent,"Akses tidak dibenarkan");
+ sandbox.location.hash="#transisi-zip-bottom";
+ await click("transisi");assert.equal(elements("transisi-pdp-grid").hidden,true);assert.deepEqual(calls.at(-1),["transisi",false]);
+ assert.match(html,/id="open-transisi-zip" href="\/menu\/transisi-tahun-1#transisi-zip-bottom"/);
+ assert.match(html,/id="transisi-zip-content"/);
  const before=api.length;await click("erph",{ctrlKey:true});assert.equal(api.length,before);
  console.log("Denied dashboard actions, payment link, free menus, paid flow, direct URL and unavailable states OK");
 })().catch(e=>{console.error(e);process.exit(1)});
