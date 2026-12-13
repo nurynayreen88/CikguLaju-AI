@@ -25,6 +25,58 @@ _TIMES = (5, 15, 25, 10, 5)
 _STAGE_NAMES = ("set induksi", "aktiviti 1", "aktiviti 2", "pbd", "penutup")
 _DAY_NAMES = ("Isnin", "Selasa", "Rabu", "Khamis", "Jumaat", "Sabtu", "Ahad")
 
+# Editorial steps for the pinned Year 2 artwork sources; maintain the same SK/SP, evidence, materials and timing.
+_Y2_STEP_PILOT = {
+    1: (
+        "Guru menunjukkan rupa organik sayur pada BT ms 6–7 dan mencontohkan garisan selari lurus, melengkung dan beralun.",
+        "Murid menjejak rupa sebiji sayur di udara dan menamakan satu jenis garisan yang sesuai untuk lakarannya.",
+        "Murid melakar tiga rupa sayur dan mencuba dua jenis garisan selari dengan pensel warna dan oil pastel.",
+        "Murid banding dua sampel dan catat satu perbezaan pada kesan atau jarak garisan.",
+        "Guru menyemak kad bahasa seni dan dua sampel teknik dengan catatan perbezaan.",
+        "Murid tunjuk rupa sayur dan unsur imbangan pada sampel; jika belum jelas, murid membandingkan semula dua garisan bersama guru.",
+    ),
+    2: (
+        "Guru menunjukkan lakaran timun dan lobak pada BT ms 8–9 serta tiga cara menyusun garisan selari.",
+        "Murid memilih satu media dan mencuba susunan garisan pada cebisan kertas untuk melihat perbezaannya.",
+        "Murid membuat dua lakaran timun dan lobak, kemudian menguji jenis garisan selari sebelum memilih media.",
+        "Murid menyusun sayur pada ruang hadapan dan belakang dalam setiap lakaran supaya kedudukannya mudah dibezakan.",
+        "Guru menyemak dua lakaran, percubaan dua media dan kedudukan sayur pada kedua-dua ruang.",
+        "Murid menunjuk pilihan media dan menerangkan satu sebab susunan hadapan-belakang itu jelas.",
+    ),
+    3: (
+        "Guru merujuk BT ms 8–9 dan menunjukkan cara mengisi rupa sayur dengan garisan selari lurus, melengkung dan beralun.",
+        "Murid berlatih satu garisan di ruang kecil dan menentukan sayur yang akan dilukis di hadapan dan belakang.",
+        "Murid melukis rupa timun, lobak dan labu air dengan kedudukan hadapan-belakang yang jelas.",
+        "Murid mengisi tiga rupa sayur dengan tiga jenis garisan selari, kemudian menyemak imbangan susunan.",
+        "Guru menyemak tiga rupa sayur, tiga jenis garisan dan imbangan pada karya.",
+        "Murid menunjukkan lokasi tiga jenis garisan dan membaiki satu bahagian yang belum jelas.",
+    ),
+    4: (
+        "Guru menunjukkan contoh bingkai pada BT ms 9 dan menerangkan kedudukan labu air di belakang serta lobak di hadapan.",
+        "Murid melihat lakaran sendiri dan mengenal pasti satu garisan atau bahagian bingkai yang perlu dikemas.",
+        "Murid mengemas garisan dan membingkai karya Garis di Sana, Garis di Sini.",
+        "Murid menunjuk rupa organik dan menerangkan bagaimana imbangan atau ruang hadapan-belakang membantu susunan karya.",
+        "Guru menyemak kekemasan dan mendengar ulasan murid tentang dua unsur seni yang ditunjukkan.",
+        "Murid menunjukkan satu bahagian yang telah dibaiki dan menerangkan kesan pembaikan pada karya.",
+    ),
+    5: (
+        "Guru menunjukkan pada BT ms 14–15 bagaimana dua dan tiga kali lipatan menghasilkan rupa berulang.",
+        "Murid membandingkan contoh bukaan dan menunjuk satu bahagian yang memperlihatkan kontra atau harmoni.",
+        "Murid mencuba dua susunan lipatan dan menggunting motif dengan gunting tumpul di bawah pemantauan.",
+        "Murid membuka hasil guntingan dan membandingkan corak sebelum memilih hiasan untuk Bekas Air Comel.",
+        "Guru menyemak kedua-dua percubaan lipatan, rupa terhasil dan penggunaan gunting yang selamat.",
+        "Murid menunjukkan corak pilihannya dan menjelaskan satu beza dengan percubaan yang lain.",
+    ),
+    6: (
+        "Guru menunjukkan urutan lipat, gunting dan tampal corak di sekeliling bekas air, berpandukan BT ms 16–17.",
+        "Murid memeriksa ruang pada contoh bekas dan menanda lebar jalur yang akan diuji.",
+        "Murid melakar dua susunan corak dan mencuba setiap susunan pada jalur kertas warna.",
+        "Murid memilih ukuran yang sesuai dan membanding padanan warna sebelum menampal corak pada bekas.",
+        "Guru menyemak dua susunan, padanan warna dan saiz corak pada jalur percubaan.",
+        "Murid menunjukkan susunan pilihan dan menerangkan satu warna yang membantu menghasilkan harmoni.",
+    ),
+}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -199,6 +251,10 @@ def _plan(year,n,root):
         )
         if year == 2:
             _clarify_y2_artwork(n,candidate)
+            if n in _Y2_STEP_PILOT:
+                lines = _Y2_STEP_PILOT[n]
+                for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                    candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
         # Editorial print adaptation of the verified Senja Nan Indah source:
         # same artwork, medium, technique, printed pages, SK and SP.
         if (year,n) == (4,3):
