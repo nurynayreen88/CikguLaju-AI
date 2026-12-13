@@ -190,8 +190,12 @@ def _pin():
         raise ProfileUnavailable('Pakej ZIP belum dapat disahkan')
     return p
 
-def _download_file(conf):
-    pin=_pin()
+def _delivery_pin():
+    from web.transisi_house_release import item
+    return item('checkout') or {'name':_pin()['object'],'bytes':_pin()['bytes'],'sha256':_pin()['sha256']}
+
+def _download_file(conf,pin=None):
+    pin=pin or {'name':_pin()['object'],'bytes':_pin()['bytes'],'sha256':_pin()['sha256']}
     from tools.import_materials_universal import BUCKET
     _verify_bucket(BUCKET,conf['supabase_url'],conf['supabase_key'])
     key=conf['supabase_key']
@@ -199,7 +203,7 @@ def _download_file(conf):
     headers={'apikey':key,'Cache-Control':'no-store'}
     if not key.startswith('sb_secret_'):
         headers['Authorization']='Bearer '+key
-    req=Request(host+'/storage/v1/object/authenticated/'+BUCKET+'/'+pin['object'],headers=headers)
+    req=Request(host+'/storage/v1/object/authenticated/'+BUCKET+'/'+pin['name'],headers=headers)
     file=SpooledTemporaryFile(max_size=1024*1024,mode='w+b')
     try:
         sha=hashlib.sha256();nbytes=0
@@ -363,12 +367,16 @@ def download():
             order=_buyer_order(conf,uid)
             if not order or order.get('status')!='approved' or order.get('amount_sen')!=AMOUNT:
                 abort(403)
-        file=_download_file(conf)
+        pin=_delivery_pin()
+        if pin['name']==_pin()['object']:
+            file=_download_file(conf)
+        else:
+            file=_download_file(conf,pin)
     except (ProfileUnavailable,OSError,ValueError):
         abort(503)
     response=send_file(file,mimetype='application/zip',as_attachment=True,
                        download_name='CikguLaju-ZIP-Transisi-Tahun-1-SK.zip',conditional=False)
-    response.content_length=_pin()['bytes']
+    response.content_length=pin['bytes']
     response.call_on_close(file.close)
     return response
 
