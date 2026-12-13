@@ -166,7 +166,18 @@ def availability():
 @bp.get('/erph')
 def page():
     c,uid,error=account()
-    if error is not None:return error
+    if error is not None:
+        # Direct links/new tabs get a readable notice; APIs retain their original responses.
+        if error[1] == 403:
+            return Response("""<!doctype html><html lang="ms"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akses tidak dibenarkan | CikguLaju</title>
+<main><h1>Akses tidak dibenarkan</h1>
+<p>e-RPH Saya memerlukan akses Rakan Pembangun atau langganan aktif.</p>
+<p><a href="/menu/bayaran">Buka Bayaran &amp; Status</a></p>
+<p><a href="/menu/panduan">Kembali ke CikguLaju</a></p></main></html>""",
+                            status=403, mimetype="text/html")
+        return error
     from pathlib import Path
     html=(Path(__file__).resolve().parents[1]/'web_v1_static_preview'/'erph_records.html').read_text(encoding='utf-8')
     return Response(html,mimetype='text/html')
@@ -283,3 +294,4 @@ def summary_records():
           items=[dict(period=key,**value,total=sum(value.values())) for key,value in counts.items()])
     except ValueError as exc:return failure(str(exc),400)
     except Exception:return failure('Ringkasan belum dapat dibaca.',503)
+

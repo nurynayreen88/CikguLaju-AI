@@ -336,7 +336,23 @@ def install(app, check_admin=None, check_paid=None):
     @wraps(source)
     def preview_with_menu(*args, **kwargs):
         original = make_response(source(*args, **kwargs))
-        if request.method != "GET" or original.status_code != 200 or authorised() != 200:
+        if request.method != "GET" or original.status_code != 200:
+            return original
+        access = authorised()
+        if access != 200:
+            if not live() or access not in (403, 503):
+                return original
+            # Show a locked menu on the signed-in workspace without sending catalogue data.
+            original.direct_passthrough = False
+            old = original.get_data(as_text=True)
+            anchor = next((a for a in (NAV_LINK_ANCHOR, NAV_ANCHOR) if old.count(a) == 1), None)
+            if anchor is not None and 'id="view-transisi"' in old:
+                state = "denied" if access == 403 else "unavailable"
+                link = PANEL_LINK.replace('data-web-view=', f'data-menu-access="{state}" data-web-view=', 1)
+                original.set_data(old.replace(anchor, link + anchor, 1))
+                original.headers.pop("ETag", None)
+                original.headers.pop("Last-Modified", None)
+                original.headers.update({"Vary": "Cookie", "Cache-Control": "private, no-store"})
             return original
         sk_preview = request.args.get("edisi") == "semakan" and check() == 200
         sk_ready = live() and (sk_preview or sk133.published())
@@ -382,4 +398,5 @@ def install(app, check_admin=None, check_paid=None):
             original.headers["Cache-Control"]="private, no-store"
         return original
     app.view_functions["preview"] = preview_with_menu
+
 
