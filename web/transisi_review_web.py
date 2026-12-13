@@ -265,7 +265,7 @@ def install(app, check_admin=None, check_paid=None):
             theme=theme, items=items, selected=selected, live=live(),
             parts=_parts(selected) if selected else [],
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
-            full_ready=ready(root,FULL),bank_ready=ready(root,BANK))
+            full_ready=(root is not None and ready(root,FULL)),bank_ready=ready(root,BANK))
         ans=Response(body,mimetype="text/html")
         rendered = perf_counter()
         ans.headers["Server-Timing"] = (
@@ -316,6 +316,8 @@ def install(app, check_admin=None, check_paid=None):
     @bp.get(BASE+"/muat-turun-semua")
     def full():
         root, _ = context()
+        if root is None:
+            abort(404)  # The legacy whole package includes the full pupil module.
         return serve(root,FULL)
     @bp.get(BASE+"/bank-templat")
     def bank():
@@ -336,7 +338,23 @@ def install(app, check_admin=None, check_paid=None):
     @wraps(source)
     def preview_with_menu(*args, **kwargs):
         original = make_response(source(*args, **kwargs))
-        if request.method != "GET" or original.status_code != 200 or authorised() != 200:
+        if request.method != "GET" or original.status_code != 200:
+            return original
+        access = authorised()
+        if access != 200:
+            if not live() or access not in (403, 503):
+                return original
+            # Show a locked menu on the signed-in workspace without sending catalogue data.
+            original.direct_passthrough = False
+            old = original.get_data(as_text=True)
+            anchor = next((a for a in (NAV_LINK_ANCHOR, NAV_ANCHOR) if old.count(a) == 1), None)
+            if anchor is not None and 'id="view-transisi"' in old:
+                state = "denied" if access == 403 else "unavailable"
+                link = PANEL_LINK.replace('data-web-view=', f'data-menu-access="{state}" data-web-view=', 1)
+                original.set_data(old.replace(anchor, link + anchor, 1))
+                original.headers.pop("ETag", None)
+                original.headers.pop("Last-Modified", None)
+                original.headers.update({"Vary": "Cookie", "Cache-Control": "private, no-store"})
             return original
         sk_preview = request.args.get("edisi") == "semakan" and check() == 200
         sk_ready = live() and (sk_preview or sk133.published())
@@ -358,7 +376,7 @@ def install(app, check_admin=None, check_paid=None):
                 panel_data = {
                     "phases": PHASES, "menu": PANEL_PATH,
                     "download": url_for("transisi_review.single"),
-                    "full": url_for("transisi_review.full") if FULL in assets else None,
+                    "full": None,
                     "bank": url_for("transisi_review.bank") if BANK in assets else None,
                     "rows": [{**{key: x[key] for key in (
                         "file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no")},
@@ -369,7 +387,7 @@ def install(app, check_admin=None, check_paid=None):
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-panel.js?v=sk133-20261213" defer></script>'
+                    + '</script><script src="/assets/transisi-panel.js?v=sk133-lembaran-20261213" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)
@@ -382,4 +400,5 @@ def install(app, check_admin=None, check_paid=None):
             original.headers["Cache-Control"]="private, no-store"
         return original
     app.view_functions["preview"] = preview_with_menu
+
 

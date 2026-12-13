@@ -124,6 +124,15 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 .sidebar-brand span{display:block;color:#60778d;font-size:.76rem;margin-top:4px}
 .sidebar-menu{display:flex;flex-direction:column;gap:7px}
 .sidebar-menu .sidebar-tab[hidden]{display:none!important}
+#menu-access-notice{width:min(420px,calc(100% - 32px));border:1px solid #c9e0df;border-radius:14px;padding:20px;color:#173c42;box-shadow:0 12px 45px #183e4a33}
+#menu-access-notice::backdrop{background:#122a3b66}
+#menu-access-notice h2{margin:0 0 8px}
+#menu-access-notice p{line-height:1.5}
+.menu-access-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.menu-access-actions a,.menu-access-actions button{font:inherit;font-weight:700;border-radius:8px;padding:10px 14px}
+.menu-access-actions a{background:#12695e;color:#fff;text-decoration:none}
+.menu-access-actions button{background:#fff;color:#174f57;border:1px solid #96b8ba;cursor:pointer}
+.menu-access-actions a:focus-visible,.menu-access-actions button:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
 .sidebar-tab{font:inherit;font-size:.93rem;display:flex;gap:11px;align-items:center;text-align:left;width:100%;padding:13px 11px;background:transparent;border:1px solid transparent;border-radius:11px;color:#2b485d;font-weight:650;cursor:pointer}
 .sidebar-tab .sidebar-tab-label{min-width:0}
 a.sidebar-tab,a[data-guide-view]{text-decoration:none;box-sizing:border-box}
@@ -887,14 +896,14 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <details class="sidebar-more" id="sidebar-more">
       <summary>Menu lain</summary>
       <div class="sidebar-more-list">
-        <a href="/erph" class="sidebar-tab" id="erph-private-entry" hidden><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
+        <a href="/erph" class="sidebar-tab" id="erph-private-entry"><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
         <a class="sidebar-tab sidebar-tab--planned" data-web-view="worksheet" aria-controls="view-worksheet" href="/menu/lembaran-kerja" data-page-title="Lembaran Kerja"><span aria-hidden="true">📄</span> Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></a>
         <a class="sidebar-tab sidebar-tab--planned" data-web-view="bbm" aria-controls="view-bbm" href="/menu/bbm-aktiviti" data-page-title="BBM &amp; Aktiviti"><span aria-hidden="true">🧩</span> BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></a>
         <a class="sidebar-tab sidebar-tab--planned" data-web-view="uasa" aria-controls="view-uasa" href="/menu/latihan-uasa" data-page-title="Latihan UASA"><span aria-hidden="true">📝</span> Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></a>
         <a class="sidebar-tab" data-web-view="pbd" aria-controls="view-pbd" href="/menu/rekod-pbd" data-page-title="Rekod PBD"><span aria-hidden="true">📊</span> Rekod PBD</a>
         <a class="sidebar-tab" data-web-view="special" aria-controls="view-special" href="/menu/aktiviti-khas" data-page-title="RPH Aktiviti Khas"><span aria-hidden="true">🌱</span> RPH Aktiviti Khas</a>
         <a class="sidebar-tab" data-web-view="feedback" aria-controls="view-feedback" href="/menu/komen" data-page-title="Komen &amp; Cadangan"><span aria-hidden="true">💬</span> Komen &amp; Cadangan</a>
-        <a id="web-referral-tab" class="sidebar-tab" data-web-view="referral" aria-controls="view-referral" hidden href="/menu/affiliate" data-page-title="Affiliate Saya"><span aria-hidden="true">🎁</span> Affiliate Saya</a>
+        <a id="web-referral-tab" class="sidebar-tab" data-web-view="referral" aria-controls="view-referral" href="/menu/affiliate" data-page-title="Affiliate Saya"><span aria-hidden="true">🎁</span> Affiliate Saya</a>
         <a id="web-admin-tab" class="sidebar-tab" data-web-view="admin" aria-controls="view-admin" hidden href="/menu/pusat-admin" data-page-title="Pusat Admin"><span aria-hidden="true">🛠️</span> Pusat Admin</a>
       </div>
     </details>
@@ -902,6 +911,14 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <button id="logout" type="button" class="sidebar-logout">Log keluar</button>
 </aside>
 <div class="app-main">
+<dialog id="menu-access-notice" aria-labelledby="menu-access-title" aria-describedby="menu-access-copy">
+  <h2 id="menu-access-title">Akses tidak dibenarkan</h2>
+  <p id="menu-access-copy"></p>
+  <div class="menu-access-actions">
+    <a id="menu-access-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
+    <form method="dialog"><button type="submit" autofocus>Tutup</button></form>
+  </div>
+</dialog>
 <div class="workspace-intro"><div><span class="workspace-eyebrow">RUANG GURU</span><p>Selamat datang, <strong id="workspace-teacher-name">Cikgu</strong></p></div><span class="workspace-ready"><span aria-hidden="true">●</span> Portal Pembelajaran</span></div>
 <section class="guide-payment portal-promo" id="guide-payment" aria-labelledby="guide-payment-heading">
   <div class="guide-payment-copy">
@@ -1191,8 +1208,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
    <div id="transisi-panel-result" aria-live="polite"></div>
   </div>
   <div class="transisi-panel-card">
-   <h3>Simpan semua bahan</h3>
-   <p>Modul murid, RPH, panduan guru dan templat BBM.</p>
+   <h3>Bahan guru</h3>
+   <p>RPH, panduan guru, kertas kerja dan BBM. Pilih nombor PdP untuk lembaran murid berkaitan.</p>
    <div id="transisi-panel-package" class="transisi-panel-actions"></div>
   </div>
  </div>
@@ -1935,7 +1952,9 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .transisi-panel-card select{width:100%;max-width:100%;min-height:44px}
 .transisi-panel-result-note{margin-top:13px;padding:12px;background:#eef6f3;border-radius:10px}
 .transisi-panel-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.transisi-panel-actions--stack{flex-direction:column;align-items:stretch}
 .transisi-panel-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #b8d8d0;border-radius:9px;font-weight:700;color:#0a6254;text-decoration:none;background:#fff}
+.transisi-panel-actions--stack a{justify-content:flex-start;text-align:left}
 .transisi-panel-actions a:hover{background:#e7f4ef}.transisi-panel-actions a:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
 @media(max-width:760px){.transisi-panel-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -2105,21 +2124,77 @@ function showWebView(name,{record=true}={}){
  if(name==="rpt")void ensureRptCatalog();
  return true;
 }
+const lockedMenuLabels={
+ "transisi":"Transisi Tahun 1", "teacher-tasks":"Pengurusan Tugas Guru",
+ "erph":"e-RPH Saya", "referral":"Affiliate Saya"
+};
+let menuAccessTurn=0;
+function showMenuAccessNotice(name,state){
+ const modal=document.getElementById("menu-access-notice");
+ const denied=state==="denied";
+ document.getElementById("menu-access-title").textContent=denied?"Akses tidak dibenarkan":
+  state==="off"?"Menu belum tersedia":"Akses belum dapat disahkan";
+ const label=lockedMenuLabels[name];
+ document.getElementById("menu-access-copy").textContent=!denied?
+  (state==="off"?label+" belum diaktifkan.":label+": sila cuba lagi sebentar nanti."):
+  name==="referral"?"Akaun ini belum mempunyai akses Affiliate. Semak status akaun di Bayaran & Status.":
+  label+" memerlukan akses Rakan Pembangun atau langganan aktif.";
+ document.getElementById("menu-access-payment").hidden=!denied;
+ if(!modal.open)modal.showModal();
+}
+function menuServerAccess(reply,confirmed){
+ if(reply.status===403)return "denied";
+ if(reply.status===404)return "off";
+ return reply.ok&&confirmed===true?"allowed":"unavailable";
+}
+async function verifyMenuAccess(name,link){
+ if(name==="transisi")return link.dataset.menuAccess||"allowed";
+ if(name==="referral"){
+  if(!link.dataset.menuAccess||link.dataset.menuAccess==="unavailable")await window.cikgulajuReferralInit?.();
+  return link.dataset.menuAccess||"unavailable";
+ }
+ const endpoint=name==="erph"?"/api/erph/availability":"/api/web/teacher-workspace/templates";
+ try{
+  const r=await fetch(endpoint,{credentials:"same-origin",cache:"no-store",redirect:"error"});
+  const data=await r.json().catch(()=>({}));
+  if(name==="teacher-tasks"&&r.ok&&data.can_manage===false)return "denied";
+  return menuServerAccess(r,name==="erph"?data.enabled:data.can_manage);
+ }catch(_){return "unavailable";}
+}
 function alternateClick(event){
  return event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey;
 }
-webViewButtons.forEach(button=>button.addEventListener("click",event=>{
+document.getElementById("erph-private-entry").addEventListener("click",async event=>{
+ if(alternateClick(event))return;
+ event.preventDefault();
+ const turn=++menuAccessTurn;
+ const access=await verifyMenuAccess("erph",event.currentTarget);
+ if(turn!==menuAccessTurn)return;
+ if(access==="allowed")location.assign("/erph");
+ else showMenuAccessNotice("erph",access);
+});
+webViewButtons.forEach(button=>button.addEventListener("click",async event=>{
  if(alternateClick(event)){
   // Let the anchor open normally without triggering tab-specific app scripts in this window.
   event.stopImmediatePropagation();
   return;
  }
  event.preventDefault();
- if(!showWebView(button.dataset.webView,{record:!navigatingFromAddress}))return;
+ const name=button.dataset.webView, fromAddress=navigatingFromAddress;
+ const turn=++menuAccessTurn;
+ if(Object.hasOwn(lockedMenuLabels,name)){
+  // Do not run view-specific listeners (or open the protected section) before access is confirmed.
+  event.stopImmediatePropagation();
+  const access=await verifyMenuAccess(name,button);
+  if(turn!==menuAccessTurn)return;
+  if(access!=="allowed"){showMenuAccessNotice(name,access);return;}
+ }
+ if(!showWebView(name,{record:!fromAddress}))return;
+ if(name==="referral")void window.cikgulajuReferralInit?.();
  const view=document.getElementById(button.getAttribute("aria-controls"));
  const heading=document.getElementById(view.getAttribute("aria-labelledby"));
  heading.tabIndex=-1;
- if(!navigatingFromAddress&&button.dataset.webView!=="admin")heading.focus();
+ if(!fromAddress&&button.dataset.webView!=="admin")heading.focus();
  if(button.dataset.webView==="rph"){
   void loadTeacherClasses();
   if(curriculum.value==="kp2027"&&["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)){
@@ -2170,7 +2245,6 @@ function waitForWebScripts(){
    workspacePanel.hidden=false;
    showWebView("guide",{record:false});
    applyRphAccount(account);
-   void revealErphMenu();
    loadTeacherProfile();
    loadTeacherClasses();
    const requestedMenu=menuFromAddress();
@@ -2179,7 +2253,7 @@ function waitForWebScripts(){
     window.cikgulajuOpenPaymentsAdmin?.(); // Preserve the existing admin-payment shortcut.
    }else{
     const admin=window.cikgulajuAdminInit?.();
-    // Never reveal a restricted menu until the normal permission lookup has completed.
+    // Resolve account-specific access before opening a bookmarked admin or affiliate view.
     if(requestedMenu==="admin"||requestedMenu==="referral"){
      const initialPath=location.pathname;
      await Promise.allSettled([requestedMenu==="admin"?admin:referral]);
@@ -4524,27 +4598,19 @@ rphPdf.addEventListener("click",()=>generateRphFile("pdf"));
 document.getElementById("logout").addEventListener("click",async()=>{await fetch("/api/auth/telegram/logout",{method:"POST",credentials:"same-origin"});location.reload();});
 
 
-// The side-menu shortcut is shown only after the server confirms access.
-async function revealErphMenu(){
- const entry=document.getElementById("erph-private-entry");
- try{
-  const response=await fetch("/api/erph/availability",{credentials:"same-origin",cache:"no-store"});
-  if(response.ok&&(await response.json()).enabled===true)entry.hidden=false;
- }catch(_error){/* Leave the shortcut hidden if access could not be verified. */}
-}
-
 </script>
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
 <script src="/assets/rph-today.js?v=rph-word-first-20261212"></script>
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
-<script src="/assets/web-referral.js?v=affiliate-senarai-20261207"></script>
+<script src="/assets/web-referral.js?v=menu-akses-20261213"></script>
 <script src="/assets/admin-usage.js?v=profil-pengguna-rakan-20261123"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
 <script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
-<script src="/assets/special-activities.js?v=pilihan-subjek-20261117"></script>
+<script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
 
 <script src="/assets/partner-word-zip.js" defer></script>
 </body>
 </html>
+
 

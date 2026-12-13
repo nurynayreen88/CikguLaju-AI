@@ -56,7 +56,6 @@
   let signupRequest = 0;
   let signupPage = 1;
   let submitting = false;
-  tab.hidden = true;
   view.hidden = true;
 
   async function api(path, options) {
@@ -68,10 +67,10 @@
   function jsonPost(body) {
     return {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)};
   }
-  function revoke() {
+  function revoke(state = "denied") {
     claimRequest += 1;
     clearSignups();
-    tab.hidden = true;
+    tab.dataset.menuAccess = state;
     box.hidden = true;
     claimPanel.hidden = true;
     linkInput.value = "";
@@ -189,7 +188,7 @@
       get("web-referral-paid").textContent = String(data.paid);
       box.hidden = false;
       status.textContent = "Mata dikreditkan selepas bayaran pertama disahkan.";
-      tab.hidden = false;
+      tab.dataset.menuAccess = "allowed";
       if (!view.hidden) void showSignups(1);
       const details = await refreshClaims();
       if (revision !== updateRequest) return;
@@ -198,7 +197,7 @@
         openFromTelegram = false;
         tab.click();
       }
-    } catch (_) { if (revision === updateRequest) revoke(); }
+    } catch (_) { if (revision === updateRequest) revoke("unavailable"); }
   }
 
   account.addEventListener("input", () => { confirm.checked = false; syncSubmit(); });
@@ -411,8 +410,6 @@
   membersNext.addEventListener("click", () => updateMembers(membersPage + 1));
   filter.addEventListener("change", () => updateAdmin());
   more.addEventListener("click", () => updateAdmin(true));
-  void update();
-  tab.addEventListener("click", update);
   function refreshVisibleBalance() {
     if (!document.hidden && !view.hidden && !tab.hidden && !submitting) void refreshClaims();
   }
@@ -420,3 +417,4 @@
   window.setInterval(refreshVisibleBalance, 30000);
   window.cikgulajuReferralInit = () => update();
 })();
+

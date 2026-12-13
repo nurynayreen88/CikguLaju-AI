@@ -133,8 +133,8 @@ def test_erph_is_only_in_more_menu_and_uses_existing_availability_gate():
     parser = More()
     html = app.test_client().get("/").get_data(as_text=True)
     parser.feed(html)
-    assert parser.seen == [("a", "/erph", True, ("sidebar-more",))]
-    assert 'fetch("/api/erph/availability"' in html
+    assert parser.seen == [("a", "/erph", False, ("sidebar-more",))]
+    assert '"/api/erph/availability"' in html and '"/menu/bayaran"' in html
 
 
 def test_transisi_panel_keeps_the_catalogue_and_files_behind_paid_access(monkeypatch):
@@ -153,13 +153,20 @@ def test_transisi_panel_keeps_the_catalogue_and_files_behind_paid_access(monkeyp
     fixture.add_url_rule("/menu/transisi-tahun-1", "web_menu_page",
                          lambda: fixture.view_functions["preview"]())
     monkeypatch.setenv(transisi.LIVE_FLAG, "1")
-    transisi.install(fixture, check_paid=lambda: 200 if request.cookies.get("fixture_paid") == "1" else 401)
+    from web import transisi_sk_133
+    monkeypatch.setattr(transisi_sk_133, "published", lambda: False)
+    transisi.install(fixture, check_paid=lambda: {"1": 200, "0": 403}.get(request.cookies.get("fixture_paid"), 401))
     web = fixture.test_client()
     for route in ["/", "/menu/transisi-tahun-1"]:
         denied = web.get(route).get_data(as_text=True)
         assert 'id="transisi-panel-data"' not in denied
         assert 'id="transisi-tahun-1-entry"' not in denied
     assert web.get("/transisi-tahun-1/muat-turun-semua").status_code == 401
+    web.set_cookie("fixture_paid", "0")
+    free = web.get("/menu/transisi-tahun-1").get_data(as_text=True)
+    assert 'data-menu-access="denied" data-web-view="transisi"' in free
+    assert 'id="transisi-panel-data"' not in free
+    assert web.get("/transisi-tahun-1/muat-turun-semua").status_code == 403
     web.set_cookie("fixture_paid", "1")
     body = web.get("/menu/transisi-tahun-1").get_data(as_text=True)
     assert 'href="/menu/transisi-tahun-1"' in body
@@ -170,7 +177,8 @@ def test_transisi_panel_keeps_the_catalogue_and_files_behind_paid_access(monkeyp
     assert len(data["rows"]) == 110
     assert [row["pdp_no"] for row in data["rows"]] == list(range(1, 111))
     assert data["rows"][0]["title"] == "Nama dan tempat beg"
-    assert data["full"] == "/transisi-tahun-1/muat-turun-semua"
+    assert data["full"] is None
+    assert web.get("/transisi-tahun-1/muat-turun-semua").status_code == 404
     assert set(data["rows"][0]) == {"file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no", "parts"}
     assert web.get("/transisi-tahun-1").status_code == 200  # Legacy bookmark.
     assert "PdP 001 · Nama dan tempat beg" in web.get("/transisi-tahun-1").get_data(as_text=True)

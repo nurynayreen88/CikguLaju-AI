@@ -63,4 +63,4 @@ class TransisiReleaseTests(unittest.TestCase):
         self.assertEqual(self.c.get(m.BASE+"/muat-turun-pdp",query_string=dict(self.args,tema="Tema salah",bahan="rph-pdf")).status_code,404)
         with patch.object(m,"_verified_blob",side_effect=ValueError("bad content")):
             self.assertEqual(self.c.get(m.BASE+"/muat-turun-pdp",query_string=dict(self.args,bahan="rph-pdf")).status_code,503)
-            self.assertEqual(self.c.get(m.BASE+"/muat-turun-semua").status_code,503)
+            self.assertEqual(self.c.get(m.BASE+"/muat-turun-semua").status_code,404)

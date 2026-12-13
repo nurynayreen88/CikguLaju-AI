@@ -15,11 +15,12 @@ from tools.import_materials_universal import BUCKET
 
 PREFIX = "/transisi-tahun-1/sk-133"
 MANIFEST = Path(__file__).resolve().parents[1] / "config/transisi_sk_133_release.json"
+SHEET_MANIFEST = MANIFEST.with_name("transisi_sk_133_lembaran.json")
 WORD = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 PDF = "application/pdf"
 LABELS = [
     ("word", "Semua RPH Word (ZIP)"), ("pdf", "Semua RPH PDF"),
-    ("modul", "Modul murid PDF"), ("panduan", "Panduan guru Word"),
+    ("panduan", "Panduan guru Word"),
     ("kertas", "Kertas kerja Word"), ("bbm", "BBM cetak PDF"),
 ]
 
@@ -72,8 +73,28 @@ def _verified(key):
 def _pack():
     return _verified("pack")
 
-def _read_member(name, limit=7_000_000):
-    with ZipFile(BytesIO(_pack())) as z:
+@lru_cache(maxsize=1)
+def _sheet_pins():
+    pins = json.loads(SHEET_MANIFEST.read_text(encoding="utf-8"))
+    if set(pins) != {"1","2","3","4"}:
+        raise ValueError("Invalid worksheet manifest")
+    for w, item in pins.items():
+        if (item["name"] != f"transisi-sk-133-lembaran-m{w}.zip"
+            or type(item["bytes"]) is not int or not 1_000_000 <= item["bytes"] <= 20_000_000
+            or not re.fullmatch("[a-f0-9]{64}", item["sha256"])):
+            raise ValueError("Invalid worksheet archive descriptor")
+    return pins
+
+@lru_cache(maxsize=1)
+def _sheet_pack(week):
+    item = _sheet_pins()[str(week)]
+    body = _read(item["name"], item["bytes"])
+    if len(body) != item["bytes"] or hashlib.sha256(body).hexdigest() != item["sha256"]:
+        raise ValueError("Invalid verified worksheets")
+    return body
+
+def _read_member(name, limit=7_000_000, archive=None):
+    with ZipFile(BytesIO(_pack() if archive is None else archive)) as z:
         item=z.getinfo(name)
         if not 1000 <= item.file_size <= limit:
             raise ValueError("Invalid member length")
@@ -96,8 +117,15 @@ def register(bp,paid,admin):
     @bp.get(PREFIX+"/pdp/<key>/<fmt>")
     def sk133_pdp(key,fmt):
         gate()
-        if fmt not in ("word","pdf") or not any(r["id"]==key for r in manifest()["rows"]):
+        row = next((r for r in manifest()["rows"] if r["id"] == key), None)
+        if fmt not in ("word", "pdf", "lembaran") or row is None:
             abort(404)
+        if fmt == "lembaran":
+            try:
+                leaf = _read_member(key+".pdf", 5_000_000, _sheet_pack(row["week"]))
+            except Exception:
+                abort(503,"Lembaran PdP belum dapat dimuat turun.")
+            return deliver(leaf, "Lembaran-Transisi-SK-"+key+".pdf", PDF)
         name=key+(".docx" if fmt=="word" else ".pdf")
         try:
             data=_read_member(name,1_000_000)
@@ -109,13 +137,12 @@ def register(bp,paid,admin):
     def sk133_resource(key):
         gate()
         items=manifest()["resources"]
-        if key!="modul" and key not in items:
+        if key not in items:
             abort(404)
         try:
-            if key=="modul":
-                return deliver(_verified("module"),"Modul-Transisi-Tahun-1-SK-133.pdf",PDF)
             item=items[key]
             data=_read_member(item["name"])
         except Exception:
             abort(503,"Bahan Transisi belum dapat dimuat turun.")
         return deliver(data,item["name"],item["mime"])
+

@@ -52,7 +52,7 @@ class WebReferralTests(unittest.TestCase):
         self.assertFalse(capture_after_verified_login(-1))
         rest.assert_not_called()
 
-    def test_private_web_navigation_is_hidden_until_authorized(self):
+    def test_referral_menu_is_visible_but_content_stays_authorized(self):
         from pathlib import Path
         base = Path(__file__).resolve().parents[1] / "web_v1_static_preview"
         html = (base / "index.html").read_text("utf-8")
@@ -64,7 +64,9 @@ class WebReferralTests(unittest.TestCase):
         self.assertIn('return webViews.has(name)&&!!link&&!link.hidden&&!workspacePanel.hidden;', html)
         self.assertIn('if(!canActivateWebView(name))return false;', html)
         self.assertIn('window.cikgulajuReferralInit?.();', html)
-        self.assertIn('tab.hidden = false;', referral)
+        self.assertIn('tab.dataset.menuAccess = "allowed";', referral)
+        self.assertIn('tab.dataset.menuAccess = state;', referral)
+        self.assertIn('if(access!=="allowed"){showMenuAccessNotice(name,access);return;}', html)
         self.assertIn('if (data.enabled !== true || typeof data.link !== "string"', referral)
         self.assertNotIn('Sertai Affiliate', referral)
         self.assertIn('tab.hidden = true;', admin)

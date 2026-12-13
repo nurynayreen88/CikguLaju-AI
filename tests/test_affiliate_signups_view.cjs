@@ -9,7 +9,7 @@ const nodes = new Map();
 function el(id) {
   if (!nodes.has(id)) {
     assert.match(html, new RegExp('id="' + id + '"'), id);
-    nodes.set(id, {hidden: true, children: [], listeners: {}, textContent: "",
+    nodes.set(id, {hidden: id!=="web-referral-tab", dataset:{}, children: [], listeners: {}, textContent: "",
       addEventListener(type, fn) { this.listeners[type] = fn; },
       replaceChildren() { this.children = []; },
       append(newNode) { this.children.push(newNode); },
@@ -56,7 +56,7 @@ function tick() { return new Promise(resolve => setImmediate(resolve)); }
   assert.equal(el("affiliate-signups").hidden, true);
   assert.equal(requested.includes(path + "1"), false);
   el("view-referral").hidden = false;
-  await el("web-referral-tab").listeners.click();
+  await context.window.cikgulajuReferralInit();
   await tick();
   const list = el("affiliate-signups-list");
   assert.equal(list.children.length, 2);
@@ -86,5 +86,7 @@ function tick() { return new Promise(resolve => setImmediate(resolve)); }
   await outstanding;
   assert.equal(el("affiliate-signups").hidden, true);
   assert.deepEqual(list.children, []);
+  assert.equal(el("web-referral-tab").hidden, false);
+  assert.equal(el("web-referral-tab").dataset.menuAccess, "denied");
   console.log("Affiliate signup list, pagination, retry and session reset PASS");
 })().catch(error => { console.error(error); process.exitCode = 1; });
