@@ -822,6 +822,257 @@ _Y2_EDITORIAL.update({31: {'pin': 'c78babef7d9eaacf790aa48b86569e8f85011f64745ce
               'one event using its room and object.',
       'materials': 'Three story-event cards, four room picture cards and original teacher-read text.'}})
 
+_Y2_EDITORIAL.update({37: {'pin': '8033f2c4a4b45a54d779ffae3fe850694103cdb9eddbb9621893b6c1482dde2d',
+      'steps': [['1. Teacher models a personal question and an object description, contrasting ‘a blue sofa’ '
+                 'with ‘two small chairs’.',
+                 '2. Pupils practise taking turns, then describe two objects from their own or an imaginary '
+                 'home.'],
+                ['1. Teacher gives each pupil a different room card and requires three independent questions '
+                 'before revealing the partner’s card.',
+                 '2. Pupils ask what their partner has or likes, mark three answers and describe two items '
+                 'without reading a complete model.'],
+                ['1. Teacher observes each pupil asking three different questions and describes the checklist: '
+                 'clear question, suitable object word and detail.',
+                 '2. Pupils exchange three questions and each describe two objects. Teacher records '
+                 'intelligible questions and descriptions separately.']],
+      'prior': 'Original room cards: kitchen–table or two chairs; bedroom–bed or two beds; living room–sofa or '
+               'two sofas. Models: Is there a table in your kitchen? What’s in your favourite room? My sofa is '
+               'blue.',
+      'diff': 'Support: Use question stems and room pictures. Extend: Ask a follow-up about colour or number.',
+      'materials': 'Two original house plans, object pictures and oral question cue cards.'},
+ 38: {'pin': '45e040e2de765d04a1a30d10acbb937dbf08537614f6af65f45ef13094e58eac',
+      'steps': [['1. Teacher names a bed, stretches its sounds and moves one counter per sound. Contrasts '
+                 'sounds with letter names.',
+                 '2. Pupils listen, reproduce the three sounds and move the counters as they segment bed and '
+                 'cat.'],
+                ['1. Teacher models holding each first consonant apart in stop and clap. Gives a sound strip '
+                 'without letters for a listening rehearsal.',
+                 '2. Pupils tap four separate sounds in the two longer words, then sort the four target words '
+                 'by sound count.'],
+                ['1. Teacher says four target phonemes for repetition, then presents the four printed words in '
+                 'a new order and points to empty sound boxes.',
+                 '2. Pupils repeat each sound, then say the individual phonemes in all four words. Teacher '
+                 'records recognition/reproduction and segmenting separately.']],
+      'prior': 'Original phoneme cards: bed /b/ /e/ /d/; cat /k/ /æ/ /t/; stop /s/ /t/ /ɒ/ /p/; clap /k/ /l/ '
+               '/æ/ /p/. Use three or four movable counters; do not say letter names.',
+      'diff': 'Support: Use pictures and show one counter at a time. Extend: Segment a new familiar word such '
+              'as step.',
+      'materials': 'Four picture/word cards, counters and three- or four-box sound strips.'},
+ 39: {'pin': '85bd6bc035f69ef4a196d8d2ed5828ae7e144c3f437b514a535955b8f2e837cd',
+      'steps': [['1. Teacher shows a room/object/number plan and turns one row into a meaningful sentence, '
+                 'pointing out its capital and final stop.',
+                 '2. Pupils choose three different rooms or locations and complete all three planning rows '
+                 'with objects.'],
+                ['1. Teacher models comparing a draft with its plan and repairing a missing detail or end '
+                 'stop.',
+                 '2. Pupils draft three sentences; reread them against their own plans, then mark at least one '
+                 'edit or an explained check.'],
+                ['1. Teacher collects plan, draft and final version; checks three matching ideas and '
+                 'appropriate capitals/stops in at least two sentences.',
+                 '2. Pupils submit the three versions and point to one specific correction or a check that '
+                 'kept an already-correct sentence.']],
+      'prior': 'Original planning grid: room | object | number for three rows. Models: There is a table in the '
+               'kitchen. There are two chairs in the dining room. My bedroom has a bed.',
+      'diff': 'Support: Offer movable picture cues and one starter. Extend: Add number or colour and explain '
+              'the change.',
+      'materials': 'Three-row room/object planning grid, pictures, exercise books and proofreading strip.'},
+ 40: {'pin': '19995a3c39c304d70754d9227eefe3ecd5547e4daf763c3d6f913912b8402198',
+      'steps': [['1. Teacher taps a steady beat while saying the model and shows how replacing one room and '
+                 'action changes meaning.',
+                 '2. Pupils echo the chant, then choose two room/action combinations for their own lines.'],
+                ['1. Teacher gives a partner rehearsal structure and makes two picture choices available for a '
+                 'separate listening activity.',
+                 '2. Pupils compose two lines, rehearse and perform with a beat. Partners identify the main '
+                 'action of a spoken practice line.'],
+                ['1. Teacher reads ‘In this unusual house, the children play in the kitchen’ and ‘The family '
+                 'sleeps in the big room’. Ask what the sentences are mainly about.',
+                 '2. Pupils perform two meaningful chant lines and choose pictures for the two main ideas. '
+                 'Teacher records each skill separately.']],
+      'prior': 'Original chant: ‘In my bedroom, I can sleep. / In the kitchen, I can eat. / In the living '
+               'room, I can play. / In my house, I like to stay.’ Frame: In the ___, I can ___.',
+      'diff': 'Support: Provide a picture sequence and a spoken frame. Extend: Make a new line that still fits '
+              'the beat.',
+      'materials': 'Original chant, room and action cards, board and two picture choice strips.'},
+ 41: {'pin': '82b5ed6461875049bf3e5240e5e6b4f15a2c4dc06e3860f5d94cf81a2d41697a',
+      'steps': [['1. Teacher models /ʃ/ without adding a vowel, contrasts ship and shop, and shows sh '
+                 'occupying one sound box.',
+                 '2. Pupils listen, point to the named picture, then repeat /ʃ/ and the word.'],
+                ['1. Teacher slides a finger under sh–i–p and models joining three sounds smoothly. Shows fish '
+                 'with sh at the end.',
+                 '2. Pupils blend all four printed words aloud and place each matching picture above its '
+                 'word.'],
+                ['1. Teacher shuffles four printed cards, asks each pupil to identify and say /ʃ/ in a spoken '
+                 'example, then listens for their independent blending.',
+                 '2. Pupils say /ʃ/ and blend the words without copying a previous answer. Teacher records '
+                 'both counts and the prompt level.']],
+      'prior': 'Super Minds 1 SB p.75 topic reference. Original phonics alternative, not a textbook '
+               'transcript: ship, shop, fish, dish. sh represents one /ʃ/ sound at the beginning or end.',
+      'diff': 'Support: Use three sound boxes and tap the sh box once. Extend: Identify whether /ʃ/ starts or '
+              'ends one fresh word.',
+      'materials': 'Four picture/word cards, three-box sound strip, teacher-made ship/shop/fish/dish prompts.',
+      'objectives': 'With support, pupils recognise and reproduce /ʃ/ in familiar words and blend the phonemes '
+                    'in four printed sh words.',
+      'criteria': 'Produce /ʃ/ accurately in at least three of four words and blend at least three of four '
+                  'printed words; note support.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 42: {'pin': 'd36c6e80266377b424b04738492ac211a3de46ae6f04f93dd0ff0ff2e2fd72f0',
+      'steps': [['1. Teacher uses the short original text and contrasts its main message with one detail about '
+                 'the kitchen.',
+                 '2. Pupils reread and choose a picture showing what the whole passage is about.'],
+                ['1. Teacher models beginning /b/, middle /e/ and final /d/ in bed. Shows how to touch the '
+                 'three positions while sounding out.',
+                 '2. Pupils use pictures or printed words to sound out first, middle and last in cup, mat and '
+                 'rug; compare positions with a partner.'],
+                ['1. Teacher offers three gist choices and asks pupils to point to a phrase supporting theirs, '
+                 'then presents three sound words in a new order.',
+                 '2. Pupils choose the main idea and say all three positions for at least three words. Teacher '
+                 'notes gist and phoneme evidence separately.']],
+      'prior': 'Super Minds 1 SB p.76 topic reference. Original text: ‘My house has a kitchen and a bedroom. I '
+               'eat in the kitchen. I read books in my room. It is my favourite place to be.’ Position words: '
+               'bed, cup, mat, rug.',
+      'diff': 'Support: Use a one-sentence strip and one colour per sound position. Extend: Suggest a '
+              'different short title and explain the choice.',
+      'materials': 'Original passage, three gist picture strips, pictures and three-slot phoneme mats.'},
+ 43: {'pin': '13ee18d194cec2db6b3644774dc6c24b46be3347fa4bf28aebaee73b8aa2750e',
+      'steps': [['1. Teacher writes one question and reply, then uses and to join two object words without '
+                 'repeating the unchanged phrase.',
+                 '2. Pupils identify the part that asks for personal information, then give two objects that '
+                 'can be joined with and.'],
+                ['1. Teacher gives pupils two slips and allows replies about their own or an imaginary room. '
+                 'Models checking that the answer matches the question.',
+                 '2. Pupils write two questions, exchange slips and write two relevant replies, each joining '
+                 'two words or phrases with and.'],
+                ['1. Teacher collects each pupil’s two questions and two replies. Checks that both answers are '
+                 'relevant and that and links two sensible parts.',
+                 '2. Pupils submit the four pieces of writing and underline what and joins. Teacher checks the '
+                 'two communication roles and both links.']],
+      'prior': 'Super Minds 1 SB p.77 topic reference. Original models: ‘What is in your room?’ ‘There is a '
+               'bed and a lamp.’ ‘What do you keep near your bed?’ ‘I keep a book and a toy.’',
+      'diff': 'Support: Offer a question stem and two object cards. Extend: Ask a new question with no written '
+              'stem.',
+      'materials': 'Two question slips per pupil, reply cards, room pictures and exercise books.',
+      'closure': '1. Teacher: Show an anonymous correct question and underline one pair joined by and.\n'
+                 '2. Pupils: Read one question or say which two words and joins.'},
+ 44: {'pin': '745ab68ee2e6b589405460863a738a103ddc0e4ae9d1f46dc5217f17307bcb5a',
+      'steps': [['1. Teacher shows the four habitats and models describing a feature, for example ‘The sand is '
+                 'dry’. Models politely getting a partner’s attention.',
+                 '2. Pupils choose two visible features and practise describing colour, size or texture.'],
+                ['1. Teacher sets up stations where one needed label or adjective is held by a classmate. '
+                 'Demonstrates a specific question to ask for it.',
+                 '2. Pupils ask for help in two exchanges and then use the selected words to describe features '
+                 'on two different cards.'],
+                ['1. Teacher checks that each spoken phrase describes a visible feature, then observes one '
+                 'request for attention and one request for help.',
+                 '2. Pupils present two descriptions and make two appropriate requests. Teacher records '
+                 'description accuracy and request suitability separately.']],
+      'prior': 'Super Minds 1 SB p.78 topic reference. Teacher-created habitat cards: ocean–blue water and '
+               'coral; jungle–tall trees; desert–dry sand; polar region–white snow. Ask ‘Could you help me '
+               'choose a word?’',
+      'diff': 'Support: Give paired picture/adjective choices and a request stem. Extend: Compare two features '
+              'using an intelligible phrase.',
+      'materials': 'Four original habitat picture cards, object adjectives and two request cue cards.',
+      'opening': '1. Teacher: Show four habitat pictures and elicit one visible feature from each.\n'
+                 '2. Pupils: Point to one feature and say a suitable adjective.',
+      'closure': '1. Teacher: Point to one habitat picture and ask which feature the learner used.\n'
+                 '2. Pupils: Share one description and one polite way to request help.',
+      'objectives': 'Pupils give two intelligible descriptions of visible habitat features and make two '
+                    'suitable requests for attention or help.',
+      'criteria': 'Two habitat descriptions each identify and describe a visible feature; two appropriate '
+                  'spoken requests in different exchanges.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 45: {'pin': '85ed8f3e364b895b3ab6fb6bba7aef6d5cc879230fe530b97f692510b91ee693',
+      'steps': [['1. Teacher reads the text once and shows a picture of the sea and one of snowy mountains. '
+                 'Models naming one thing of interest.',
+                 '2. Pupils look or listen, then name two things, places or people they found interesting.'],
+                ['1. Teacher models ‘small blue boat’ from the text, then asks pupils to describe the coat and '
+                 'another illustrated item using suitable words.',
+                 '2. Pupils select two objects and rehearse an accurate phrase for each. Partners check which '
+                 'story object is being described.'],
+                ['1. Teacher asks pupils to name two text details and describe two distinct objects without '
+                 'repeating the model as a class.',
+                 '2. Pupils point to where each detail appears and describe both objects. Teacher records '
+                 'named details and descriptions separately.']],
+      'prior': 'Original mini-text: ‘Aina lives near the sea. Ben lives near snowy mountains. Aina has a small '
+               'blue boat. Ben has a warm red coat. They both like to play with friends.’',
+      'diff': 'Support: Offer a picture and a choice of two adjectives. Extend: Explain which object they '
+              'chose and why.',
+      'materials': 'Original mini-text, sea/mountain pictures, boat/coat cards and adjective cues.',
+      'opening': '1. Teacher: Show a picture of the sea beside one of snowy mountains. Ask pupils to notice a '
+                 'difference.\n'
+                 '2. Pupils: Name or point to a place they would like to hear about.',
+      'closure': '1. Teacher: Invite pupils to show the story picture that interested them most.\n'
+                 '2. Pupils: Name the detail and say one word about the related object.'},
+ 46: {'pin': '821a037451a96b6e5acca42efb1d8ae19bf5aa553cfd778031e76a239023ac84',
+      'steps': [['1. Teacher displays a blank plan and models placing a practice icon after a full sentence '
+                 'without giving an answer for the main task.',
+                 '2. Pupils point to the three rooms and place one practice object where the spoken clue '
+                 'indicates.'],
+                ['1. Teacher reads the three sentences separately, gives thinking time and repeats each full '
+                 'sentence once if needed.',
+                 '2. Pupils draw or place a round table, two beds and a green sofa in the room each sentence '
+                 'describes.'],
+                ['1. Teacher checks location and detail for all three clues; asks pupils to choose one room '
+                 'and describe an object with a suitable phrase.',
+                 '2. Pupils submit the plan and describe one room aloud. Teacher records listening choices '
+                 'separately from speaking.']],
+      'prior': 'Original teacher-read script: ‘In the kitchen, there is a round table. In the bedroom, there '
+               'are two beds. In the living room, there is a green sofa.’ Draw three labelled rooms; allow '
+               'learners to select object icons instead of drawing.',
+      'diff': 'Support: Replay a whole sentence while showing just two options. Extend: Dictate a new clue for '
+              'a partner’s plan.',
+      'materials': 'Blank three-room plan, object cards, pencils and original spoken script.',
+      'closure': '1. Teacher: Display one correct match from the plan and invite a spoken clue.\n'
+                 '2. Pupils: Recall one detail that helped them place an object.',
+      'objectives': 'Pupils identify three spoken details by placing or drawing objects in a house plan and '
+                    'describe one room orally.',
+      'criteria': 'Three correctly placed objects with the stated detail and one intelligible room '
+                  'description.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 47: {'pin': '7a33e9f5734ec431390e37ed762b2afb8c21bfb9c5570f629a9977978a244736',
+      'steps': [['1. Teacher models using the word sofa to locate a detail in the text, then says how an '
+                 'adjective can describe an object.',
+                 '2. Pupils underline one text clue for a practice question and choose a suitable describing '
+                 'word.'],
+                ['1. Teacher provides four questions about sofa colour, kitchen chair count, the reading room '
+                 'and where the cat sleeps.',
+                 '2. Pupils find phrases supporting their answers, then write a sentence describing one object '
+                 'from the text.'],
+                ['1. Teacher checks at least three of four answers against the text and reads the written '
+                 'description as a separate product.',
+                 '2. Pupils point to the phrases supporting their answers and submit one accurate sentence '
+                 'such as ‘The sofa is blue’.']],
+      'prior': 'Original text, Nina’s House: ‘Nina lives in a little house. There is a blue sofa in the living '
+               'room. There are two chairs in the kitchen. Nina reads in her bedroom. Her cat sleeps near the '
+               'sofa.’',
+      'diff': 'Support: Offer one highlighted search word and a sentence stem. Extend: Write an extra question '
+              'supported by a printed phrase.',
+      'materials': 'Original Nina’s House passage, four question cards, object pictures and exercise books.',
+      'closure': '1. Teacher: Invite pupils to share the most useful printed clue.\n'
+                 '2. Pupils: Read the clue or share a descriptive phrase.'},
+ 48: {'pin': '039e5c504596881ca65ad5f6b8e8a6fa991cb5a71a867cde21462fa7d73eb99f',
+      'steps': [['1. Teacher marks the capital and full stop in both models and shows exactly which two parts '
+                 'are joined by and or but.',
+                 '2. Pupils arrange two pairs of phrase cards, choose a linking word and say how the result '
+                 'changes meaning.'],
+                ['1. Teacher offers a short message frame and two room picture prompts, one for addition and '
+                 'one for contrast.',
+                 '2. Pupils write two sentences, one with and and one with but, then mark the capital and end '
+                 'stop in each.'],
+                ['1. Teacher collects both sentences and checks that the words or phrases link sensibly, '
+                 'judging sentence punctuation separately.',
+                 '2. Pupils submit both sentences and point to the joined parts. Teacher records correct links '
+                 'and complete sentence punctuation.']],
+      'prior': 'Original models: ‘My bedroom has a bed and a desk.’ ‘My house is small but comfortable.’ '
+               'Contrast joining two things with and and showing a contrast with but.',
+      'diff': 'Support: Provide phrase cards to arrange before writing. Extend: Make a new contrasting '
+              'sentence about another room.',
+      'materials': 'Two original message cards, room pictures, two conjunction cards and exercise books.',
+      'closure': '1. Teacher: Display an anonymous sentence and recap what the linking word does.\n'
+                 '2. Pupils: Name the two joined parts and point to the final full stop.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
