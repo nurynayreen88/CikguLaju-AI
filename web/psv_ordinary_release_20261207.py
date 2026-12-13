@@ -838,6 +838,59 @@ _Y4_STAGE_017_024 = {17: ('Guru menunjukkan model hiasan dan acuan cawan serta p
       'Murid menunjukkan tajuk dari jarak bacaan serta lokasi imej dan maklumat.',
       'Guru menyemak tajuk, ton, dua imej dan keterbacaan maklumat acara.')}
 
+_Y4_STAGE_025_032 = {25: ('Guru menunjukkan poster dengan kapsyen yang terlindung dan poster dengan ruang yang jelas.',
+      'Murid memilih satu bahagian poster sendiri untuk diperbaik sebelum dipamerkan.',
+      'Murid membetulkan tepi montaj, kedudukan tajuk atau ruang maklumat acara.',
+      'Murid mempamerkan poster dan menerangkan bagaimana tajuk dan imej menyampaikan mesej hidup aktif.',
+      'Rakan memberi satu ulasan khusus tentang ruang atau penegasan pada poster.',
+      'Guru menyemak satu pembaikan dan mendengar dua istilah seni serta satu mesej poster.'),
+ 26: ('Guru menunjukkan cetakan timbul BT ms 64–65 dan meminta murid meneka bahan yang menghasilkan setiap '
+      'jalinan.',
+      'Murid memadankan kad busa dan tali atau daun dengan kesan cetakan yang kelihatan.',
+      'Murid menyediakan dua blok kecil daripada bahan yang dipilih dan menyapu cat nipis.',
+      'Murid mencetak kedua-dua sampel dengan tekanan serupa supaya kesan bahan dapat dibandingkan.',
+      'Murid melabel dua sampel dan menerangkan satu kesan bahan pada rupa yang dicetak.',
+      'Guru menyemak dua blok, dua contoh jalinan dan satu pemerhatian yang tepat.'),
+ 27: ('Guru mengaitkan lakaran hidupan laut dalam BT ms 66–67 dengan kedudukan bahan timbul pada blok '
+      'kolograf.',
+      'Murid menunjukkan bahagian bertekstur yang akan dicetak sebagai ikan atau rumpai laut.',
+      'Murid melakar komposisi hidupan laut dan menanda kawasan bagi dua jalinan.',
+      'Murid mencantum kad busa prapotong dan tali pada kad keras sambil memastikan tiada bahan longgar.',
+      'Murid menunjukkan bagaimana susun atur blok sepadan dengan bahagian pada lakaran.',
+      'Guru menyemak label, dua bahan timbul dan kestabilan cantuman sebelum mencetak.'),
+ 28: ('Guru menunjukkan cara menyapu cat nipis dan merata pada blok timbul menggunakan penggelek span.',
+      'Murid menguji tekanan pada sampel kecil dengan sudu tumpul tanpa menggerakkan kertas.',
+      'Murid meletakkan kertas pada blok bercat dan menggosok bahagian belakang dengan tekanan sekata.',
+      'Murid mengangkat kertas dari satu bucu dan menilai rupa serta dua kesan jalinan.',
+      'Murid menunjukkan bahagian yang menerima cat sekata dan satu tempat yang boleh diperbaik.',
+      'Guru menyemak satu cetakan lengkap, dua jalinan dan kawalan tekanan.'),
+ 29: ('Guru membandingkan dua cetakan yang berbeza dari segi ketepatan rupa dan ketebalan warna.',
+      'Murid memilih satu hasil dan menanda satu bahagian yang sesuai untuk dikemas.',
+      'Murid mengemas tepi dan menyediakan ruang pamer tanpa menutup hasil cetakan.',
+      'Murid menerangkan kesan kad busa dan tali serta menerima satu ulasan tentang tekanan.',
+      'Murid menunjuk dua jalinan bercetak dan menyatakan satu perubahan jika mencetak semula.',
+      'Guru menyemak kemasan dan alasan pembaikan yang berkaitan dengan hasil cetakan.'),
+ 30: ('Guru menunjukkan dua corak pualaman daripada tema BT ms 72–73 dan membezakan kesan warna serta '
+      'garisan.',
+      'Murid memilih dua gabungan warna yang memberi perbezaan jelas pada latar cerah.',
+      'Murid mencuba dua cara menggerakkan warna dengan batang tumpul pada dulang yang disediakan guru.',
+      'Murid menekap cebisan kertas, melabel dua percubaan dan membandingkan kesan corak.',
+      'Murid menunjukkan satu contoh kontra dan satu kesan garisan daripada ujian sendiri.',
+      'Guru menyemak dua corak serta ketepatan penerangan warna dan garisan.'),
+ 31: ('Guru merujuk BT ms 74–75 dan menunjukkan cara menitis dua warna di atas medium pualaman yang selamat.',
+      'Murid melakar kedudukan corak pada dua pilihan panel dan memilih warna yang sesuai.',
+      'Murid menyerakkan dua warna menggunakan batang tumpul tanpa mengacaunya hingga sebati.',
+      'Murid menekap kertas dan membanding pilihan panel selepas mengangkat cetakan pertama.',
+      'Murid menunjukkan satu keputusan komposisi serta sebab memilih gabungan warna.',
+      'Guru menyemak lakaran, cetakan ujian dan alasan pemilihan warna.'),
+ 32: ('Guru menunjukkan cara memindahkan corak dari dulang ke panel dan mengasingkan lebihan medium dengan '
+      'alat tumpul.',
+      'Murid menentukan bahagian panel yang akan menjadi corak utama pada pemegang telefon hiasan.',
+      'Murid menghasilkan panel pualaman dengan dua warna dan menekap permukaan tanpa menggeser kertas.',
+      'Murid meratakan sisa medium, melabel panel dan menyimpannya untuk pengeringan sebelum pembinaan.',
+      'Murid menunjukkan corak yang kekal jelas dan menerangkan satu cara mengelakkan comot.',
+      'Guru menyemak panel yang lengkap, kontra warna dan keadaan panel untuk dikeringkan.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1254,6 +1307,37 @@ def _plan(year,n,root):
                 candidate["safety"] = "Gunakan bahan bersih dan gam tidak toksik. Model hiasan sahaja, bukan untuk makanan atau minuman."
             if n in (23,24):
                 candidate["safety"] = "Gunakan arang di atas alas dengan pengudaraan baik; jangan tiup habuk. Guru sediakan imej prapotong jika perlu."
+        if year == 4 and n in _Y4_STAGE_025_032:
+            lines = _Y4_STAGE_025_032[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                25: ("Murid mengemas poster dan menerangkan cara tajuk serta imej menyampaikan mesej hidup aktif.",
+                     "Satu pembaikan nyata, satu ulasan rakan, penggunaan dua istilah visual dan penerangan mesej.",
+                     "Beri penanda ruang yang perlu dibetulkan; murid yang bersedia bandingkan keterbacaan sebelum dan selepas."),
+                26: ("Murid membandingkan dua jalinan yang terhasil daripada dua bahan pada blok kolograf.",
+                     "Dua blok dan cetakan berlabel, serta satu pemerhatian tepat tentang rupa.",
+                     "Beri blok asas prasiap; murid yang bersedia mencuba satu lagi bahan bersih."),
+                27: ("Murid menyediakan blok kolograf hidupan laut menggunakan dua bahan timbul.",
+                     "Satu lakaran berlabel dan satu blok dengan dua jalinan yang melekat kukuh.",
+                     "Sediakan motif besar prapotong; murid yang bersedia jelaskan kesan ruang antara motif."),
+                28: ("Murid mencetak hidupan laut dengan dua jalinan serta sapuan dan tekanan yang sekata.",
+                     "Satu cetakan lengkap yang menunjukkan rupa hidupan laut dan dua jalinan yang jelas.",
+                     "Beri petak latihan tekanan; murid yang bersedia buat perbandingan antara dua cetakan."),
+                29: ("Murid mengemas cetakan kolograf dan memberi ulasan tentang jalinan serta tekanan.",
+                     "Satu cetakan kemas, dua jalinan dikenal pasti dan satu cadangan pembaikan.",
+                     "Beri pemula ayat ulasan; murid yang bersedia cadangkan cara menambah kejelasan cetakan."),
+                30: ("Murid membandingkan dua corak pualaman dari segi garisan dan kontra warna.",
+                     "Dua sampel berlabel dan satu penerangan tepat tentang garisan serta kontra.",
+                     "Beri medium siap dalam dulang cetek; murid yang bersedia bandingkan jarak titisan kedua-dua warna."),
+                31: ("Murid merancang kedudukan corak dan menguji pilihan warna pada cetakan pualaman.",
+                     "Lakaran panel, satu cetakan ujian dan satu sebab memilih gabungan warna.",
+                     "Beri kad dua palet warna; murid yang bersedia bandingkan susunan corak di tengah dan di tepi."),
+                32: ("Murid menyiapkan panel pualaman yang menunjukkan kontra dua warna.",
+                     "Panel berlabel, corak serta kontra jelas dan satu cara mengelakkan comot diterangkan.",
+                     "Beri panel kecil untuk ditekap; murid yang bersedia pilih bahagian corak yang paling menyerlah."),
+            }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
