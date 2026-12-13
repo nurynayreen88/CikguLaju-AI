@@ -95,18 +95,17 @@ def _sheet_pack(week):
     return body
 
 @lru_cache(maxsize=1)
-def _house_pack():
-    from web.transisi_house_release import pins
-    spec=pins()['web']
-    data=_read(spec['name'],spec['bytes'])
-    if len(data)!=spec['bytes'] or hashlib.sha256(data).hexdigest()!=spec['sha256']:
+def _house_pack(name,size,digest):
+    data=_read(name,size)
+    if len(data)!=size or hashlib.sha256(data).hexdigest()!=digest:
         raise ValueError('Invalid RPH Transisi revised archive')
     return data
 
 def _word_pdf_pack():
     from web.transisi_house_release import item
-    if item('web') is not None:
-        return _house_pack()
+    spec=item('web')
+    if spec:
+        return _house_pack(spec['name'],spec['bytes'],spec['sha256'])
     return None
 
 def _read_member(name, limit=7_000_000, archive=None):

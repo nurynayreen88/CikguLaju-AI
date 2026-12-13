@@ -35,8 +35,40 @@ def validate(payload):
     return dict(zip(LABELS, (cls, dt, f"{a} - {b}" if a else "", count)))
 
 
+def _aligned_word(raw, fields):
+    from docx import Document
+    from docx.opc.exceptions import PackageNotFoundError
+
+    try:
+        doc=Document(BytesIO(raw))
+        cells=doc.tables[0].rows[0].cells
+    except (PackageNotFoundError, IndexError, ValueError, KeyError):
+        return None
+    if len(cells)<2 or cells[0]._tc is cells[-1]._tc:
+        return None
+    left,right=cells[0].paragraphs,cells[-1].paragraphs
+    if (len(left)!=5 or len(right)!=5 or right[0].text!="Maklumat Kelas"
+            or not left[0].text.startswith("Subjek\t:")
+            or not left[1].text.startswith("Tahun\t:")):
+        return None
+    labels=("Kelas","Tarikh","Masa","Bil. Murid")
+    for p,label in zip(right[1:],labels,strict=True):
+        if p.text!=label+"\t:" or len(p.runs)!=1:
+            raise ValueError("Ruang maklumat kelas tidak sepadan dengan templat.")
+    if not any(fields.values()):
+        return raw
+    for p,label,key in zip(right[1:],labels,LABELS,strict=True):
+        if fields[key]:
+            p.runs[0].text=label+"\t: "+fields[key]
+    out=BytesIO();doc.save(out)
+    return out.getvalue()
+
+
 def word(raw, fields):
-    """Fill only the four known Word text slots; preserve all other OOXML bytes."""
+    """Fill only the four known Word text slots on either verified layout."""
+    aligned=_aligned_word(raw,fields)
+    if aligned is not None:
+        return aligned
     from xml.sax.saxutils import escape, unescape
     from zipfile import ZipFile
 
