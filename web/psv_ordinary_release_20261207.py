@@ -720,6 +720,68 @@ _Y4_STAGE_001_008 = {1: ('Guru merujuk BT ms 6–7 untuk menunjukkan pertindihan
      'Murid menunjukkan sebelum dan selepas pembaikan serta menyampaikan satu ulasan khusus kepada rakan.',
      'Guru menilai satu pembaikan, kejelasan rupa dan dua istilah seni yang diterangkan.')}
 
+_Y4_STAGE_009_016 = {9: ('Guru menunjukkan motif stensil BT ms 22–23 dan menerangkan beza rupa bercat dengan ruang yang tidak '
+     'dicat.',
+     'Murid menunjuk rupa positif dan negatif pada dua cetakan contoh.',
+     'Murid mengecap dua motif pada cebisan kain yang dialas sambil mengawal cat pada span.',
+     'Murid membandingkan tepi cetakan dan memilih motif yang kekal jelas pada kain.',
+     'Murid menerangkan satu perbezaan rupa bagi setiap sampel.',
+     'Guru menyemak dua cetakan dan ketepatan istilah rupa positif dan negatif.'),
+ 10: ('Guru menunjukkan bagaimana motif berulang dapat disusun mengikut baris atau secara selang-seli.',
+      'Murid menanda kedudukan motif pada dua lakaran kecil sebelum menyentuh kain.',
+      'Murid mencuba dua susun atur pada cebisan kain dengan cat nipis dan alas yang disediakan.',
+      'Murid memilih satu susunan dan menanda tempat mula pada kemeja-T terpakai bersih.',
+      'Murid menunjukkan satu sebab memilih jarak motif dan satu cara mengelakkan warna melimpah.',
+      'Guru menyemak pelan susunan, dua percubaan dan ketepatan cara mengecap.'),
+ 11: ('Guru menunjukkan cara menetapkan kedudukan stensil pada kain yang dialas mengikut pelan sesi '
+      'sebelumnya.',
+      'Murid menunjukkan titik mula dan jarak yang akan dikekalkan untuk ulangan motif.',
+      'Murid mengecap motif pada kemeja-T dengan span yang tidak terlalu basah dan mengalihkan stensil '
+      'secara menegak.',
+      'Murid mengulang motif, memeriksa tepi cetakan dan mengeringkan kain sebelum menanda bahagian yang '
+      'akan disediakan guru.',
+      'Murid menerangkan satu cara mengekalkan corak berulang serta memilih satu cetakan yang paling jelas.',
+      'Guru menyemak ulangan motif, kekemasan tepi dan penggunaan cat yang terkawal.'),
+ 12: ('Guru merujuk BT ms 26–27 dan menunjukkan contoh beg dengan bahagian kain yang sudah disediakan untuk '
+      'ikatan.',
+      'Murid menunjukkan bahagian tapak dan bukaan pada kemeja-T bercorak sebelum memasang beg.',
+      'Murid mengikat jalur kain yang telah dipotong guru dan memasukkan pengukuh kad yang sesuai.',
+      'Murid menguji beg dengan bahan ringan, membetulkan satu ikatan jika perlu dan mempamerkan kesan '
+      'stensilan.',
+      'Rakan menyatakan satu ulasan tentang rupa dan ulangan corak pada beg.',
+      'Guru menyemak satu pembaikan, kekemasan beg dan penerangan dua unsur seni.'),
+ 13: ('Guru menunjukkan contoh asemblaj bunga matahari daripada BT ms 34–35 dan membezakan hiasan dengan '
+      'arca berfungsi.',
+      'Murid menunjuk bentuk bahagian tengah dan bahagian yang menghasilkan imbangan kelopak.',
+      'Murid menyusun penutup botol bersih mengelilingi mangkuk tanpa gam dalam dua susunan berbeza.',
+      'Murid melakar susunan pilihan dengan bahagian tengah, tangkai dan daun bertanda.',
+      'Murid membandingkan dua susunan dan menerangkan pilihan melalui bentuk atau imbangan.',
+      'Guru menyemak dua percubaan, satu lakaran dan penggunaan dua istilah seni yang sepadan.'),
+ 14: ('Guru menunjukkan bagaimana cakera kad dan mangkuk plastik membentuk bahagian tengah bunga BT ms '
+      '36–37.',
+      'Murid meneka susunan penutup botol yang memberi ruang sama di sekeliling cakera.',
+      'Murid menguji dua corak kelopak dan memeriksa jarak antara kelopak tanpa menggunakan gam.',
+      'Murid memadankan satu susunan dengan bahan pusat yang sesuai dan menanda kedudukan kelopak pada '
+      'lakaran.',
+      'Murid menunjukkan pelan berlabel dan menyatakan satu sebab memilih susunan itu.',
+      'Guru menyemak dua pola percubaan, pilihan bahan dan imbangan susunan.'),
+ 15: ('Guru menunjukkan contoh cantuman kepala bunga dengan penutup botol prabersih dan gam tidak panas.',
+      'Murid menyusun kelopak mengikut tanda panduan pada cakera sebelum melekat.',
+      'Murid mencantum pusat dan kelopak satu demi satu supaya penutup botol tidak bertindih dan bentuk '
+      'kekal jelas.',
+      'Murid menekan sambungan dengan lembut dan membaiki kelopak longgar sebelum meletakkan karya di tempat '
+      'kering.',
+      'Murid menunjukkan pusat bunga, imbangan kelopak dan satu sambungan yang diperiksa.',
+      'Guru menyemak kekemasan dan kestabilan cantuman kepala bunga untuk sesi berikut.'),
+ 16: ('Guru menunjukkan bagaimana kepala bunga prasiap, tangkai gulungan tisu dan tapak berisi pemberat '
+      'tertutup dibentuk sebagai asemblaj.',
+      'Murid menentukan kedudukan daun dan menguji tapak kosong di atas meja rata.',
+      'Murid menyambungkan kepala pada tangkai dan melekatkan daun daripada bahan bersih yang disediakan.',
+      'Murid meletakkan tangkai pada tapak yang disediakan guru, menguji kestabilan dan membaiki satu '
+      'sambungan yang longgar.',
+      'Murid menunjukkan kawasan yang diperbaik dan menerangkan bentuk serta imbangan karya.',
+      'Guru menyemak kestabilan tapak, kekemasan cantuman dan penggunaan dua istilah seni.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1069,6 +1131,37 @@ def _plan(year,n,root):
                 8: ("Murid membaiki mozek dan mengulas kesan jalinan serta kontra warna.",
                     "Satu pembaikan nyata dan satu ulasan yang menggunakan dua istilah seni.",
                     "Guru tunjuk satu kawasan untuk dibaiki; murid yang bersedia bandingkan kesan sebelum dan selepas."),
+            }[n]
+        if year == 4 and n in _Y4_STAGE_009_016:
+            lines = _Y4_STAGE_009_016[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                9: ("Murid membandingkan rupa positif dan negatif pada dua cetakan stensil.",
+                    "Dua cetakan motif dan satu penerangan tepat tentang rupa positif dan negatif.",
+                    "Beri stensil bermotif besar; murid yang bersedia cadangkan satu perubahan untuk menajamkan tepi cetakan."),
+                10: ("Murid menguji dua susunan stensil dan memilih satu corak bagi kain.",
+                    "Dua pelan ringkas, dua percubaan cetakan dan satu sebab memilih jarak motif.",
+                    "Beri titik panduan ulangan; murid yang bersedia cuba jarak berlainan dan jelaskan kesannya."),
+                11: ("Murid menghasilkan corak stensil berulang yang jelas pada kemeja-T.",
+                    "Motif berulang dengan tepi jelas; murid menerangkan satu cara mengawal cat.",
+                    "Beri tanda titik mula; murid yang bersedia kekalkan jarak dengan menggunakan panduan sendiri."),
+                12: ("Murid membina beg daripada kemeja-T bercorak dan mengulas rupa serta ulangan corak.",
+                    "Tapak diuji dengan satu bahan ringan, satu semakan ikatan dan dua istilah seni digunakan.",
+                    "Sediakan satu ikatan contoh; murid yang bersedia cadangkan satu kemasan yang tidak menutup corak."),
+                13: ("Murid membandingkan dua susunan kelopak dan mengenal bentuk serta imbangan asemblaj.",
+                    "Dua susunan, satu lakaran berlabel dan satu penerangan tentang bentuk serta imbangan.",
+                    "Beri garis panduan bulat; murid yang bersedia cipta susunan berbeza tanpa menjejaskan imbangan."),
+                14: ("Murid menyediakan pelan kepala bunga berdasarkan dua percubaan susunan kelopak.",
+                    "Dua corak percubaan, pelan berlabel dan alasan memilih bentuk pusat bunga.",
+                    "Beri titik jarak panduan; murid yang bersedia banding kesan penggunaan dua saiz kelopak."),
+                15: ("Murid mencantum kepala bunga asemblaj yang menunjukkan imbangan kelopak.",
+                    "Pusat dan kelopak bercantum kemas serta satu sambungan diperiksa dan dibaiki jika longgar.",
+                    "Gunakan cakera bertanda; murid yang bersedia menerangkan cara mengekalkan jarak kelopak."),
+                16: ("Murid memasang bunga pada tapak stabil dan menerangkan bentuk serta imbangan karya.",
+                    "Tapak stabil, satu semakan atau pembaikan cantuman, dan dua istilah seni digunakan.",
+                    "Tandakan satu lokasi sambungan; murid yang bersedia jelaskan kesan kedudukan daun terhadap imbangan."),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
