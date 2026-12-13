@@ -1017,6 +1017,63 @@ _Y5_STAGE_001_008 = {1: ('Guru merujuk contoh BT ms 6–9 dan menunjukkan garisa
      'Rakan menunjuk bahagian tertentu pada poster dan memberi satu cadangan praktikal.',
      'Guru menyemak satu pembaikan nyata, dua istilah seni dan satu ulasan membina.')}
 
+_Y5_STAGE_009_016 = {9: ('Guru menunjukkan corak berulang pada contoh jaket buku daripada BT ms 22–23 dan menjejak satu unit '
+     'motif.',
+     'Murid menunjukkan arah dua corak dan membandingkan kesan warna panas dengan warna sejuk.',
+     'Murid menyusun dua corak motif kapal layar daripada kad tanpa gam.',
+     'Murid menanda arah ulangan dan memilih satu pasangan warna bagi latar dan motif.',
+     'Murid menunjukkan satu unit ulangan dan menerangkan cara warna mengubah kesan corak.',
+     'Guru menyemak dua susunan serta penggunaan istilah ulangan dan kontra warna.'),
+ 10: ('Guru menunjukkan tepi bentuk yang dipotong dan tepi bentuk yang dikoyak daripada kertas warna.',
+      'Murid mengenal pasti bentuk yang lebih sesuai untuk badan dan layar pada contoh kolaj.',
+      'Murid menghasilkan satu sampel potong dan satu sampel koyak, kemudian menguji kedua-duanya dalam '
+      'susunan berulang.',
+      'Murid melakar pilihan jaket buku lalu melabel motif, arah ulangan dan warna latar.',
+      'Murid menerangkan satu sebab memilih teknik yang digunakan pada motif.',
+      'Guru menyemak dua sampel dan padanan teknik dengan lakaran berlabel.'),
+ 11: ('Guru menunjukkan cara mengatur badan dan layar tanpa gam serta menanda arah ulangan.',
+      'Murid menyemak bahagian panel yang akan dilipat supaya kolaj berada pada muka depan.',
+      'Murid menyediakan bentuk kapal daripada kertas warna dengan gunting tumpul atau menggunakan kepingan '
+      'prapotong.',
+      'Murid menyusun dan menampal sekurang-kurangnya tiga kapal mengikut arah ulangan pilihan.',
+      'Murid menunjukkan unit ulangan serta satu bahagian yang menampakkan kontra warna.',
+      'Guru menyemak kejelasan motif, arah ulangan dan kekemasan gam.'),
+ 12: ('Guru menunjukkan garis lipatan jaket dan menempatkan panel kolaj supaya tidak menutup bukaan buku.',
+      'Murid memadankan jaket dengan buku nota dan menanda tepi yang perlu dikemas.',
+      'Murid melipat jaket, melekatkan kolaj dan menguji bukaan dengan buku nota.',
+      'Murid membuat satu pembaikan pada tepi atau bukaan dan menilai kesan motif rakan.',
+      'Murid menyebut dua unsur seni dan menunjukkan satu bahagian yang diperbaik.',
+      'Guru menyemak kesesuaian saiz, kebebasan bukaan buku serta ulasan yang spesifik.'),
+ 13: ('Guru merujuk gambar tema Misi Angkasa dan menunjukkan corak rupa serta bentuk pada karya pameran '
+      'bertema angkasa.',
+      'Murid mengenal pasti dua rupa geometri dan memilih bentuk serta warna untuk model hiasan tetap.',
+      'Murid melakar dua susunan pameran menggunakan siluet angkasa, planet atau bintang.',
+      'Murid meletakkan beberapa bentuk kad berganda pada papan contoh untuk membandingkan kesan timbul dan '
+      'imbangan visual.',
+      'Murid menunjukkan dua ciri rekaan dan menerangkan pilihan susunan pameran.',
+      'Guru menyemak dua lakaran, dua percubaan susun kad dan penggunaan istilah bentuk serta imbangan.'),
+ 14: ('Guru menunjukkan cara membandingkan kesan timbul daripada kad berlapis dan kertas bertekstur untuk '
+      'arca pameran.',
+      'Murid memadankan dua bahan bersih dengan bahagian yang hendak ditonjolkan pada komposisi angkasa.',
+      'Murid menghasilkan dua sampel cantuman kad di atas papan tanpa membina objek bergerak.',
+      'Murid melakar susunan pilihan dan melabel dua bentuk, jalinan serta kedudukan hiasan latar.',
+      'Murid menerangkan satu sebab memilih bahan yang menghasilkan jalinan atau bayang yang jelas.',
+      'Guru menyemak dua sampel, satu lakaran berlabel dan pilihan bahan yang sesuai.'),
+ 15: ('Guru menunjukkan susunan kad tebal prapotong pada papan dasar sebagai relief Misi Angkasa untuk '
+      'dipamerkan.',
+      'Murid menyusun latar dan bentuk utama tanpa gam sambil memeriksa bahawa semua komponen kekal pada '
+      'papan.',
+      'Murid melekatkan lapisan kad dengan gam sejuk untuk menghasilkan kesan timbul pada relief.',
+      'Murid menambah unsur planet atau bintang dan menekan tepi kad yang longgar.',
+      'Murid menunjukkan dua bentuk yang menonjol tanpa mengganggu keseimbangan visual.',
+      'Guru menyemak relief yang dipasang tetap, kekemasan tepi dan kesan bentuk.'),
+ 16: ('Guru mempamerkan satu relief angkasa dan menunjukkan bagaimana latar gelap menonjolkan bentuk cerah.',
+      'Murid memilih satu bahagian relief sendiri yang perlu dikemas sebelum karya dipamerkan.',
+      'Murid mengukuhkan tampalan pada papan dan menambah satu warna atau hiasan latar yang serasi.',
+      'Murid mempamerkannya sebagai arca relief hiasan serta menerangkan bentuk dan kontra kepada rakan.',
+      'Rakan memberi satu ulasan khusus dan murid menunjukkan pembaikan yang dibuat.',
+      'Guru menyemak satu pembaikan, kekemasan dan penggunaan dua istilah seni.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1532,6 +1589,43 @@ def _plan(year,n,root):
                     "Satu pembaikan nyata, dua istilah seni yang tepat dan satu cadangan membina.",
                     "Beri kad pemula ulasan; murid yang bersedia bandingkan keterbacaan poster selepas perubahan."),
             }[n]
+        if year == 5 and n in _Y5_STAGE_009_016:
+            lines = _Y5_STAGE_009_016[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                9: ("Murid membandingkan dua ulangan motif kapal layar dan kesan pasangan warna.",
+                    "Dua susunan, satu unit ulangan ditunjukkan serta istilah ulangan dan kontra.",
+                    "Beri kad motif siap; murid yang bersedia terangkan kesan menukar arah ulangan."),
+                10: ("Murid menguji potongan dan koyakan sebelum memilih komposisi kolaj.",
+                     "Dua sampel motif dengan tepi berbeza, lakaran berlabel dan satu sebab memilih teknik.",
+                     "Guna bentuk besar; murid yang bersedia bandingkan kesan tepi koyak pada dua jenis kertas."),
+                11: ("Murid menghasilkan kolaj kapal layar dengan ulangan yang jelas.",
+                     "Tiga motif berulang, satu pasangan warna yang kontras dan tampalan kemas.",
+                     "Beri tiga tempat panduan; murid yang bersedia ubah jarak motif tanpa mengganggu ulangan."),
+                12: ("Murid memasang jaket kolaj yang boleh dibuka dan mengulas coraknya.",
+                     "Jaket sesuai pada buku, satu pembaikan dan dua istilah seni digunakan.",
+                     "Beri garisan lipatan; murid yang bersedia cadangkan cara menjaga bukaan buku."),
+                13: ("Murid membandingkan bentuk dan imbangan melalui dua pelan relief pameran.",
+                     "Dua lakaran, dua percubaan susun kad dan satu penerangan bentuk serta imbangan.",
+                     "Beri kad rupa prapotong; murid yang bersedia cuba susunan tidak simetri."),
+                14: ("Murid menyediakan pelan relief angkasa berdasarkan dua ujian cantuman kad.",
+                     "Dua sampel, lakaran berlabel bentuk dan jalinan, serta satu sebab memilih bahan.",
+                     "Beri papan bertanda; murid yang bersedia bandingkan bayang kad satu dan dua lapis."),
+                15: ("Murid menghasilkan relief angkasa tetap pada papan dengan bentuk timbul.",
+                     "Dua rupa ditonjolkan, lapisan kad stabil pada papan dan tampalan kemas.",
+                     "Beri bentuk kad prapotong; murid yang bersedia terangkan kesan penegasan dengan latar berbeza."),
+                16: ("Murid mengemas relief angkasa dan mengulas bentuk serta kontra warna.",
+                     "Satu pembaikan, tampalan kekal kemas dan dua istilah seni diterangkan.",
+                     "Beri kad kata kunci bentuk dan kontra; murid yang bersedia banding beza sebelum dan selepas."),
+            }[n]
+            if n in (13,14,15,16):
+                candidate.update(artwork="Relief papan Misi Angkasa",
+                    technique="Asemblaj kadbod berlapis untuk pameran",
+                    materials="Kad berwarna prapotong, kadbod rata, kertas bertekstur, gam sejuk, pensel dan alas",
+                    safety="Reka bentuk hiasan tetap pada papan. Tiada pelancaran, bahan bakar atau komponen bergerak. Gunakan gam tidak toksik.")
+                candidate["stages"]["set induksi"]="Guru kaitkan tema buku dengan adaptasi relief pameran. Murid kenal satu rupa geometri yang sesuai."
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
