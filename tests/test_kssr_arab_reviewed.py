@@ -28,13 +28,14 @@ class ArabicPrivateTests(unittest.TestCase):
                 self.assertFalse(release.ready(4,self.reviewer,False,self.cfg))
                 self.assertFalse(release.ready(4,self.other,True,self.cfg))
                 self.assertFalse(release.ready(4,{"telegram_user_id":12},True,self.cfg))
-                self.assertFalse(release.ready(3,self.reviewer,True,self.cfg))
-                with patch.dict(os.environ, {"CIKGULAJU_ARAB_SK_Y3_PRIVATE_READY":"1"}):
-                    self.assertTrue(release.ready(3,self.reviewer,True,self.cfg))
-                    self.assertFalse(release.ready(3,self.other,True,self.cfg))
-                    self.assertFalse(release.ready(3,self.reviewer,False,self.cfg))
+                self.assertTrue(release.ready(3,self.reviewer,True,self.cfg))
+                self.assertFalse(release.ready(3,self.other,True,self.cfg))
+                self.assertFalse(release.ready(3,self.reviewer,False,self.cfg))
+                with patch.dict(os.environ, {"CIKGULAJU_ARAB_SK_Y3_PRIVATE_READY":"0"}):
+                    self.assertFalse(release.ready(3,self.reviewer,True,self.cfg))
             with patch.object(release,"_control",return_value=None):
                 self.assertFalse(release.ready(4,self.reviewer,True,self.cfg))
+                self.assertFalse(release.ready(2,self.reviewer,True,self.cfg))
             with patch.object(release,"_control",return_value=("live",None)):
                 self.assertTrue(release.ready(5,self.other,False,self.cfg))
                 with patch.dict(os.environ,{"CIKGULAJU_ARAB_SK_Y5_PRIVATE_READY":"0"}):
