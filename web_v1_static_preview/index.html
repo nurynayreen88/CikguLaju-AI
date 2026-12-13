@@ -1208,8 +1208,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
    <div id="transisi-panel-result" aria-live="polite"></div>
   </div>
   <div class="transisi-panel-card">
-   <h3>Simpan semua bahan</h3>
-   <p>Modul murid, RPH, panduan guru dan templat BBM.</p>
+   <h3>Bahan guru</h3>
+   <p>RPH, panduan guru, kertas kerja dan BBM. Pilih nombor PdP untuk lembaran murid berkaitan.</p>
    <div id="transisi-panel-package" class="transisi-panel-actions"></div>
   </div>
  </div>
@@ -1952,7 +1952,9 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .transisi-panel-card select{width:100%;max-width:100%;min-height:44px}
 .transisi-panel-result-note{margin-top:13px;padding:12px;background:#eef6f3;border-radius:10px}
 .transisi-panel-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.transisi-panel-actions--stack{flex-direction:column;align-items:stretch}
 .transisi-panel-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #b8d8d0;border-radius:9px;font-weight:700;color:#0a6254;text-decoration:none;background:#fff}
+.transisi-panel-actions--stack a{justify-content:flex-start;text-align:left}
 .transisi-panel-actions a:hover{background:#e7f4ef}.transisi-panel-actions a:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
 @media(max-width:760px){.transisi-panel-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -4605,7 +4607,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/admin-usage.js?v=profil-pengguna-rakan-20261123"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
 <script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
-<script src="/assets/special-activities.js?v=pilihan-subjek-20261117"></script>
+<script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
 
 <script src="/assets/partner-word-zip.js" defer></script>
 </body>

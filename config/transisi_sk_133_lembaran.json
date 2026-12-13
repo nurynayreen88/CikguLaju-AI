@@ -1,0 +1,22 @@
+{
+  "1": {
+    "name": "transisi-sk-133-lembaran-m1.zip",
+    "bytes": 16255225,
+    "sha256": "8e5b7c6b4c88d229f6e0026cc7bcb9b046d178f2b44b7c50c237990f3d58dd4a"
+  },
+  "2": {
+    "name": "transisi-sk-133-lembaran-m2.zip",
+    "bytes": 13095558,
+    "sha256": "b4e229f66f47ff7c4dc6563cca516dd7edca021d229c272d13d90847befaf61d"
+  },
+  "3": {
+    "name": "transisi-sk-133-lembaran-m3.zip",
+    "bytes": 13987457,
+    "sha256": "b81972554e93759aeb93d325a704aeac3f2e6c07362ca4f2fbb5a0359a280f6c"
+  },
+  "4": {
+    "name": "transisi-sk-133-lembaran-m4.zip",
+    "bytes": 13746345,
+    "sha256": "4ecf2d31adb5badf08f8589740464f7038cb7aae3f859b3c75405c455c21ddea"
+  }
+}

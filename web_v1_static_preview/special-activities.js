@@ -211,11 +211,11 @@
    const heading = document.createElement("h3");
    heading.textContent = "Modul Transisi Tahun 1";
    bundle.append(heading);
-   const resources = [["latihan","120 lembaran latihan"],["rph","100 RPH transisi"],["jawapan","Panduan jawapan"]];
+   const resources = [["rph","100 RPH transisi"],["jawapan","Panduan jawapan"]];
    for(const [key,label] of resources){
     const row = document.createElement("p");
     row.append(label + "  ");
-    for(const [format,name] of [["pdf","PDF"],["word","Word"]]){
+    for(const [format,name] of [["word","Word"],["pdf","PDF"]]){
      const link = document.createElement("a");
      link.href = url + "/" + key + "/" + format;
      link.textContent = name;
@@ -255,4 +255,5 @@
  document.querySelector('[data-web-view="special"]')?.addEventListener("click",populateClassHints);
  resetBelow("kind");
 })();
+
 

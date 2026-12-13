@@ -177,7 +177,8 @@ def test_transisi_panel_keeps_the_catalogue_and_files_behind_paid_access(monkeyp
     assert len(data["rows"]) == 110
     assert [row["pdp_no"] for row in data["rows"]] == list(range(1, 111))
     assert data["rows"][0]["title"] == "Nama dan tempat beg"
-    assert data["full"] == "/transisi-tahun-1/muat-turun-semua"
+    assert data["full"] is None
+    assert web.get("/transisi-tahun-1/muat-turun-semua").status_code == 404
     assert set(data["rows"][0]) == {"file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no", "parts"}
     assert web.get("/transisi-tahun-1").status_code == 200  # Legacy bookmark.
     assert "PdP 001 · Nama dan tempat beg" in web.get("/transisi-tahun-1").get_data(as_text=True)

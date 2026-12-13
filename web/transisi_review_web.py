@@ -265,7 +265,7 @@ def install(app, check_admin=None, check_paid=None):
             theme=theme, items=items, selected=selected, live=live(),
             parts=_parts(selected) if selected else [],
             selected_ready=bool(selected and ready(root,selected["file"],selected["bytes"])),
-            full_ready=ready(root,FULL),bank_ready=ready(root,BANK))
+            full_ready=(root is not None and ready(root,FULL)),bank_ready=ready(root,BANK))
         ans=Response(body,mimetype="text/html")
         rendered = perf_counter()
         ans.headers["Server-Timing"] = (
@@ -316,6 +316,8 @@ def install(app, check_admin=None, check_paid=None):
     @bp.get(BASE+"/muat-turun-semua")
     def full():
         root, _ = context()
+        if root is None:
+            abort(404)  # The legacy whole package includes the full pupil module.
         return serve(root,FULL)
     @bp.get(BASE+"/bank-templat")
     def bank():
@@ -374,7 +376,7 @@ def install(app, check_admin=None, check_paid=None):
                 panel_data = {
                     "phases": PHASES, "menu": PANEL_PATH,
                     "download": url_for("transisi_review.single"),
-                    "full": url_for("transisi_review.full") if FULL in assets else None,
+                    "full": None,
                     "bank": url_for("transisi_review.bank") if BANK in assets else None,
                     "rows": [{**{key: x[key] for key in (
                         "file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no")},
@@ -385,7 +387,7 @@ def install(app, check_admin=None, check_paid=None):
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-panel.js?v=sk133-20261213" defer></script>'
+                    + '</script><script src="/assets/transisi-panel.js?v=sk133-lembaran-20261213" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)
