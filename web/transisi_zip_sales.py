@@ -238,6 +238,10 @@ BASE_PAGE='''<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="vi
 section,article{background:#fff;border:1px solid #cce7e0;border-radius:12px;margin:16px 0;padding:16px}label{display:block;margin:12px 0}img{display:block;max-width:min(100%,280px);margin:16px 0}
 input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}button,.btn{background:#126959;color:#fff;font:inherit;font-weight:700;border:0;border-radius:8px;padding:10px 13px;display:inline-block;text-decoration:none;cursor:pointer}
 .notice{background:#e4f4ee;padding:12px;border-radius:8px}.warn{background:#fff0de}.muted{color:#536e72}a:focus-visible,button:focus-visible{outline:3px solid #eab849;outline-offset:2px}
+.material-download-row{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px;border:1px solid #dbe8e9;background:#fff;border-radius:12px}
+.material-download-name{font-weight:700;min-width:0;overflow-wrap:anywhere}
+.material-download-action{flex:none;background:#087568;border-radius:10px;padding:10px 15px;font-weight:750}
+@media(max-width:420px){.material-download-row{gap:8px;padding:10px}.material-download-action{padding:9px 11px;font-size:.82rem}}
 </style>
 <main>{% if admin %}<a href="/menu/pusat-admin">Kembali ke Pusat Admin</a>{% else %}<a href="/menu/transisi-tahun-1">Kembali ke Transisi Tahun 1</a>{% endif %}<h1>{{title}}</h1>
 {% if message %}<p class="notice warn" role="alert">{{message}}</p>{% endif %}
@@ -273,8 +277,12 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 <section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
 <p>Modul murid, 133 RPH, panduan guru, BBM cetak dan kertas kerja dalam satu fail ZIP.</p>
 <p>ZIP tidak menukar akses PdP atau status Rakan Pembangun.</p>
-{% if partner %}<p class="notice" role="status">Tiada caj tambahan atau resit diperlukan.</p><a class="btn" href="{{url_for('transisi_zip_sales.download')}}">Muat turun ZIP Transisi</a>
-{% elif order and order.status == "approved" %}<p class="notice" role="status">Bayaran ZIP disahkan.</p><a class="btn" href="{{url_for('transisi_zip_sales.download')}}">Muat turun ZIP Transisi</a>
+{% if partner or (order and order.status == "approved") %}
+<p class="notice" role="status">{% if partner %}Tiada caj tambahan atau resit diperlukan.{% else %}Bayaran ZIP disahkan.{% endif %}</p>
+<form class="material-download-row" method="get" action="{{url_for('transisi_zip_sales.download')}}">
+ <span class="material-download-name">ZIP Bahan Transisi</span>
+ <button type="submit" class="material-download-action" aria-label="Muat Turun ZIP Bahan Transisi">Muat Turun</button>
+</form>
 {% elif order and order.status == "pending" %}<p class="notice" role="status">Resit Transisi sedang disemak. Jangan bayar sekali lagi.</p>
 <a href="{{url_for('transisi_zip_sales.home')}}">Muat semula status</a>
 {% elif selling %}
