@@ -2,6 +2,8 @@
 from base64 import b64decode
 from datetime import date
 from hashlib import sha256
+from functools import lru_cache
+import re
 from io import BytesIO
 from json import loads
 from pathlib import Path
@@ -158,6 +160,76 @@ def personalize(raw,teacher):
                 target.writestr(item,changed if item.filename==part else source.read(item))
     return out.getvalue()
 
+def align_metadata(raw):
+    """Align only the two verified RBT/Muzik metadata panels, never lesson text."""
+    from docx import Document
+    from docx.opc.exceptions import PackageNotFoundError
+    from docx.shared import Pt
+
+    try:
+        doc=Document(BytesIO(raw))
+        cells=doc.tables[0].rows[0].cells
+    except (PackageNotFoundError, IndexError, ValueError, KeyError):
+        return raw
+    if len(cells)<2 or cells[0]._tc is cells[-1]._tc:
+        return raw
+    left,right=cells[0].paragraphs,cells[-1].paragraphs
+    if (len(left)!=4 or len(right)!=6 or right[0].text!="Maklumat Kelas"
+            or left[0].text not in {"Reka Bentuk dan Teknologi","Pendidikan Muzik"}
+            or not re.fullmatch(r"Tahun [2-6]",left[1].text)):
+        return raw
+    fields=[]
+    for para,label in zip(right[1:],("Kelas","Tarikh","Hari","Masa","Bil. Murid"),strict=True):
+        if not para.text.startswith(label+":"):
+            return raw
+        value=para.text.split(":",1)[1].strip()
+        fields.append((para,label,"" if re.fullmatch(r"_+",value) else value,58))
+    unit=re.fullmatch(r"(Unit(?: [0-9]+)?): (.+)",left[2].text)
+    title=re.fullmatch(r"Tajuk: (.+)",left[3].text)
+    if not unit or not title:
+        return raw
+    sub=left[0].text
+    year=left[1].text.split(" ",1)[1]
+    fields.extend(((left[0],"Subjek",sub,52),(left[1],"Tahun",year,52),
+                   (left[2],unit[1],unit[2],52),(left[3],"Tajuk",title[1],52)))
+    if any(len(para.runs)!=1 for para,*_ in fields):
+        return raw
+    for para,label,value,offset in fields:
+        tabs=para.paragraph_format.tab_stops
+        tabs.clear_all()
+        tabs.add_tab_stop(Pt(offset))
+        para.runs[0].text=label+"\t:"+((" "+value) if value else "")
+    out=BytesIO()
+    doc.save(out)
+    return out.getvalue()
+
+
+def _office_pdf(word):
+    from web.rpt_word_master_remote import convert
+    pdf=convert(word,1)
+    if not isinstance(pdf,bytes) or not pdf.startswith(b"%PDF-"):
+        raise ValueError("Conversion failed")
+    return pdf
+
+
+@lru_cache(maxsize=32)
+def _blank_aligned_pdf(raw):
+    # Cache only blank sample sheets, never class/date or reflection values.
+    return _office_pdf(align_metadata(raw))
+
+
+def format_reviewed_document(asset,teacher,fmt):
+    """Keep archive pins intact; the editable Word master feeds the revised PDF."""
+    raw=asset("docx")
+    if not any(teacher.values()):
+        word=align_metadata(raw)
+        if fmt=="word":
+            return BytesIO(word)
+        return BytesIO(asset("pdf") if word is raw else _blank_aligned_pdf(raw))
+    word=align_metadata(personalize(raw,teacher))
+    return BytesIO(word if fmt=="word" else _office_pdf(word))
+
+
 def document(selected,fmt):
     try:
         year=selected["year"]
@@ -167,14 +239,6 @@ def document(selected,fmt):
         if not valid_teacher_fields(teacher) or not ready(year):
             raise ValueError("Unavailable RBT bank")
         item=selection(selected["unit"],selected["lesson"],year)
-        if fmt=="pdf" and not any(teacher.values()):
-            return BytesIO(_asset(year,item,"pdf"))
-        word=personalize(_asset(year,item,"docx"),teacher)
-        if fmt=="word":return BytesIO(word)
-        from web.rpt_word_master_remote import convert
-        pdf=convert(word,1)
-        if not isinstance(pdf,bytes) or not pdf.startswith(b"%PDF-"):
-            raise ValueError("Conversion failed")
-        return BytesIO(pdf)
+        return format_reviewed_document(lambda kind:_asset(year,item,kind),teacher,fmt)
     except Exception as exc:
         raise NativeRPHUnavailable("Approved RBT file unavailable") from exc
