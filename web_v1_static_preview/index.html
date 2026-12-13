@@ -929,7 +929,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <section class="menu-access-plan" aria-labelledby="access-transisi-zip">
       <h3 id="access-transisi-zip">2. ZIP Transisi sahaja</h3>
       <p>RM10 sekali bayar. Resit disemak secara berasingan dan kelulusan membuka ZIP sahaja.</p>
-      <div class="menu-access-actions"><a href="/transisi-tahun-1/zip">Buka Bayaran ZIP Transisi</a></div>
+      <div class="menu-access-actions"><a id="open-transisi-zip" href="/menu/transisi-tahun-1#transisi-zip-bottom">Buka Bayaran ZIP Transisi</a></div>
     </section>
   </div>
 </dialog>
@@ -1210,7 +1210,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <section id="view-transisi" class="app-view" aria-labelledby="view-transisi-heading" hidden>
  <h2 id="view-transisi-heading">Transisi Tahun 1</h2>
  <p class="view-lead">Pilih PdP untuk muat turun RPH dan bahan secara berasingan, atau ambil pakej lengkap.</p>
- <div class="transisi-panel-grid">
+ <div class="transisi-panel-grid" id="transisi-pdp-grid">
   <div class="transisi-panel-card">
    <h3>Ikut PdP</h3>
    <label for="transisi-panel-phase">Fasa</label>
@@ -1227,6 +1227,10 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
    <div id="transisi-panel-package" class="transisi-panel-actions"></div>
   </div>
  </div>
+ <section id="transisi-zip-bottom" class="transisi-panel-card" aria-labelledby="transisi-zip-heading">
+  <h3 id="transisi-zip-heading" tabindex="-1">ZIP Transisi</h3>
+  <div id="transisi-zip-content" aria-live="polite"></div>
+ </section>
 </section>
 <section id="view-special" class="app-view" aria-labelledby="view-special-heading" hidden>
  <h2 id="view-special-heading">RPH Aktiviti Khas</h2>
@@ -1970,6 +1974,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .transisi-panel-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #b8d8d0;border-radius:9px;font-weight:700;color:#0a6254;text-decoration:none;background:#fff}
 .transisi-panel-actions--stack a{justify-content:flex-start;text-align:left}
 .transisi-panel-actions a:hover{background:#e7f4ef}.transisi-panel-actions a:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
+#transisi-zip-bottom{margin-top:16px}
+#transisi-zip-content section>h2{font-size:1.15rem;margin:.6rem 0}
+#transisi-zip-content img{display:block;width:min(100%,280px);margin:12px 0}
+#transisi-zip-content input[type=file]{max-width:100%;margin:8px 0}
+#transisi-zip-content .btn{display:inline-block;font-weight:700;margin-top:8px}
 @media(max-width:760px){.transisi-panel-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script src="/assets/rpt-personalize.js?v=20261125-legacy-cover-safe"></script>
@@ -2134,7 +2143,7 @@ function showWebView(name,{record=true}={}){
  }
  if(name==="account")window.cikgulajuProgressLoad?.();
  if(name==="chat")window.cikgulajuOwnChatLoad?.();
- if(name==="transisi")window.cikgulajuTransisiPanelLoad?.();
+ if(name==="transisi"){window.cikgulajuTransisiPanelLoad?.(); void refreshTransisiZip();}
  if(name==="rpt")void ensureRptCatalog();
  return true;
 }
@@ -2158,6 +2167,59 @@ function showMenuAccessNotice(name,state){
  document.getElementById("menu-access-payment").hidden=!denied||transisiPlan;
  if(!modal.open)modal.showModal();
 }
+const transisiZipAddress="/transisi-tahun-1/zip",transisiZipAnchor="#transisi-zip-bottom";
+let transisiZipLoad=0;
+async function refreshTransisiZip(body){
+ const host=document.getElementById("transisi-zip-content");
+ if(!host)return;
+ const attempt=++transisiZipLoad;
+ if(!body&&!host.childElementCount)host.textContent="Menyemak akses ZIP Transisi…";
+ try{
+  const r=await fetch(transisiZipAddress+(body?"/resit":""),{
+   method:body?"POST":"GET",body,credentials:"same-origin",cache:"no-store"
+  });
+  const u=new URL(r.url,location.href);
+  if(u.origin!==location.origin||![transisiZipAddress,transisiZipAddress+"/resit"].includes(u.pathname))throw Error();
+  const fragment=new DOMParser().parseFromString(await r.text(),"text/html");
+  const content=fragment.getElementById("transisi-zip-checkout");
+  if(!content)throw Error();
+  if(attempt!==transisiZipLoad)return;
+  const status=fragment.querySelector('main>[role="alert"]');
+  host.replaceChildren(...(status?[document.importNode(status,true)]:[]),document.importNode(content,true));
+  const admin=fragment.querySelector('main a[href="/transisi-tahun-1/zip/admin"]');
+  if(admin)host.append(document.importNode(admin,true));
+  const form=host.querySelector('form[action="/transisi-tahun-1/zip/resit"]');
+  form?.addEventListener("submit",async event=>{
+   event.preventDefault();
+   const send=form.querySelector("button[type=submit]");
+   if(send.disabled)return;
+   send.disabled=true;
+   try{await refreshTransisiZip(new FormData(form));}finally{send.disabled=false;}
+  });
+  host.querySelector('a[href="/transisi-tahun-1/zip"]')?.addEventListener("click",event=>{
+   event.preventDefault();void refreshTransisiZip();
+  });
+ }catch(_){
+  if(attempt===transisiZipLoad){
+   host.textContent="Status ZIP belum dapat disemak. Jangan buat bayaran atau hantar resit sekali lagi.";
+   const retry=document.createElement("button");retry.type="button";retry.textContent="Semak semula";
+   retry.addEventListener("click",()=>void refreshTransisiZip());host.append(" ",retry);
+  }
+ }
+}
+function showZipOnly(fromAddress){
+ const grid=document.getElementById("transisi-pdp-grid");
+ if(!grid||!showWebView("transisi",{record:false}))return;
+ grid.hidden=true;
+ if(!fromAddress)history.pushState(null,"","/menu/transisi-tahun-1"+transisiZipAnchor);
+ document.getElementById("menu-access-notice").close();
+ const heading=document.getElementById("transisi-zip-heading");
+ heading?.focus();heading?.scrollIntoView({block:"start"});
+}
+document.getElementById("open-transisi-zip")?.addEventListener("click",event=>{
+ if(alternateClick(event))return;
+ event.preventDefault();showZipOnly(false);
+});
 function menuServerAccess(reply,confirmed){
  if(reply.status===403)return "denied";
  if(reply.status===404)return "off";
@@ -2203,7 +2265,11 @@ webViewButtons.forEach(button=>button.addEventListener("click",async event=>{
   event.stopImmediatePropagation();
   const access=await verifyMenuAccess(name,button);
   if(turn!==menuAccessTurn)return;
-  if(access!=="allowed"){showMenuAccessNotice(name,access);return;}
+  if(access!=="allowed"){
+   if(name==="transisi"&&access==="denied"&&fromAddress&&location.hash===transisiZipAnchor){showZipOnly(true);return;}
+   showMenuAccessNotice(name,access);return;
+  }
+  if(name==="transisi"){const grid=document.getElementById("transisi-pdp-grid");if(grid)grid.hidden=false;}
  }
  if(!showWebView(name,{record:!fromAddress}))return;
  if(name==="referral")void window.cikgulajuReferralInit?.();

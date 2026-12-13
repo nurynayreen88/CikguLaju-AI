@@ -133,7 +133,11 @@ class Flow(unittest.TestCase):
         self.assertIn('1. Rakan Pembangun',html)
         self.assertIn('2. ZIP Transisi sahaja',html)
         self.assertIn('transisiPlan=denied&&name==="transisi"',html)
-        self.assertIn('grid.after(sale)',js)
+        self.assertIn('id="transisi-zip-bottom"',html)
+        self.assertIn('new FormData(form)',html)
+        self.assertNotIn('grid.after(sale)',js)
+        self.actor=16
+        self.assertIn(b'id="transisi-zip-checkout"',self.client.get(BASE).data)
         self.assertEqual(sale.AMOUNT,1000)
 
 if __name__=='__main__':unittest.main()
