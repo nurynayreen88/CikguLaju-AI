@@ -506,8 +506,8 @@ _Y3_STAGE_013_024 = {13: ('Guru merujuk BT ms 30–31 untuk menunjukkan bentuk d
       'cadangan.',
       'Guru menyemak hiasan, dua istilah seni dan satu pembaikan yang dibuat.',
       'Murid menyatakan sebab mengapa satu pembaikan menonjolkan motifnya.'),
- 20: ('Guru menerangkan BT ms 4–5 sebagai projek gabungan dan menunjukkan contoh pelan galeri PSV mengikut '
-      'DSKP ms 35–36.',
+ 20: ('Guru menerangkan BT ms 4–5 sebagai projek persembahan gabungan dan menunjukkan contoh pelan galeri '
+      'PSV mengikut DSKP ms 35–36.',
       'Murid menanda pintu masuk dan laluan selamat pada pelan serta membandingkan dua susun atur karya.',
       'Murid memilih dua karya awal penggal dan menulis satu kapsyen yang menyatakan tajuk serta teknik bagi '
       'setiap karya.',
@@ -516,8 +516,8 @@ _Y3_STAGE_013_024 = {13: ('Guru merujuk BT ms 30–31 untuk menunjukkan bentuk d
       'Guru menyemak satu pelan galeri, laluan yang tidak terhalang dan dua kapsyen yang sepadan dengan '
       'karya.',
       'Murid menunjukkan satu kedudukan karya dan menerangkan mengapa pelawat mudah melihatnya.'),
- 21: ('Guru menggunakan BT ms 4–5 sebagai konteks projek gabungan dan mengingatkan panduan apresiasi PSV '
-      'DSKP ms 35–36.',
+ 21: ('Guru menggunakan BT ms 4–5 sebagai konteks projek persembahan gabungan dan mengingatkan panduan '
+      'apresiasi PSV DSKP ms 35–36.',
       'Murid memeriksa karya dan laluan, kemudian mengagih giliran penerangan serta tugas mengemas.',
       'Murid menerangkan satu karya sendiri dengan menunjuk bahagian yang memperlihatkan teknik kepada '
       'pelawat.',
