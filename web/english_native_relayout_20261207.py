@@ -2502,6 +2502,30 @@ _Y2_EDITORIAL.update({97: {'pin': 'e6d5a34e7700775d031fda7a5e304e614e10e9041249a
                      'questions with their answers.',
        'criteria': 'three appropriate spoken questions and two written question-and-answer pairs.',
        'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                     '____________________.'},
+ 108: {'pin': 'bfb28e6db338430a34a8958ddbce12ac1e86eeca74b0651053176b30358024de',
+       'steps': [['1. Teacher uses p.101 creature pictures to elicit two relevant features, then uses an '
+                  'original creature to model joining features with and.',
+                  '2. Pupils move two feature cards into a sentence frame, then point to the conjunction.'],
+                 ['1. Teacher gives original robot-creature prompts or allows a quick sketch; pupils plan '
+                  'three robot descriptions with and.',
+                  '2. Pupils write their own three sentences, then use two marks to check initial capitals and '
+                  'full stops.'],
+                 ['1. Teacher checks three meaningful uses of and and counts the capitals and full stops '
+                  'separately; notes any prompts.',
+                  '2. Pupils hand in individual sentences and underline one pair they have joined.']],
+       'prior': 'Practise joining two words or phrases that tell us about one creature. Example: It has three '
+                'ears and a short tail.',
+       'diff': 'Support: use paired feature icons without a complete sentence. Extend: change two features and '
+               'rewrite the description.',
+       'materials': 'SB p.101 creature pictures; original picture cards with paired features; writing slips.',
+       'opening': 'Choose two features from one creature picture on p.101.',
+       'closure': 'Read one pupil sentence and name the two features it joins.',
+       'titles': ['Activity 1 — Join two features', 'Activity 2 — Describe your creature'],
+       'objectives': "Pupils write three robot sentences using 'and' to connect words or phrases and apply "
+                     'capitals and full stops.',
+       'criteria': 'three appropriate conjunction uses and accurate capitals and full stops.',
+       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                      '____________________.'}})
 
 def _parse(native, year, *, lesson=None):
