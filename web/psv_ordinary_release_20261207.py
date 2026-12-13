@@ -604,6 +604,70 @@ _Y3_STAGE_025_033 = {25: ('Guru menunjukkan dua tampalan: satu melekat kemas dan
       'Rakan memilih satu panel dan menyatakan apa yang membuat coraknya menarik.',
       'Guru menyemak pembaikan, kestabilan dan penerangan murid tentang jalinan.')}
 
+_Y3_STAGE_034_042 = {34: ('Guru menunjukkan perbezaan cara menggerakkan boneka sarung, batang dan tali daripada contoh BT ms '
+      '74–75.',
+      'Murid menunjuk bahagian yang digerakkan pada dua jenis boneka dan meneka bahan yang sesuai untuk '
+      'badannya.',
+      'Murid melakar dua watak dan meletakkan felt serta benang di sebelah lakaran untuk membandingkan '
+      'jalinan.',
+      'Murid menguji satu lengan model dengan dua panjang tali pendek di atas meja dan mencatat kedudukan '
+      'yang seimbang.',
+      'Murid menerangkan pilihan watak dan menunjukkan satu kesan panjang tali terhadap imbangan.',
+      'Guru menyemak dua lakaran, dua sampel jalinan dan satu penerangan lisan.'),
+ 35: ('Guru menunjukkan cara sambungan bergerak pada model badan gulungan tisu yang telah ditebuk.',
+      'Murid menanda titik yang sesuai untuk tangan dan kaki pada lakaran sendiri.',
+      'Murid menguji sambungan pita dan ikatan pada dua contoh pratebuk.',
+      'Murid menambah label badan, tangan dan kaki pada pelan serta memilih jalinan felt atau benang.',
+      'Murid menerangkan satu sebab memilih bahan atau sambungan yang diuji.',
+      'Guru menyemak tiga label, kedua-dua ujian sambungan dan alasan pilihan media.'),
+ 36: ('Guru menunjukkan model boneka dengan badan pratebuk dan penggerak pendek daripada penyedut minuman.',
+      'Murid mencantum tali pendek pada satu komponen latihan dengan bimbingan sebelum menyambung boneka.',
+      'Murid memasang anggota bertali pada badan pratebuk dan menampal felt yang telah dipotong.',
+      'Murid menyambung tali pada penggerak dan mencuba satu gerakan anggota di atas meja.',
+      'Murid menunjukkan dua ikatan dan satu anggota yang dapat bergerak.',
+      'Guru menyemak kestabilan cantuman dan penggunaan tali pendek jauh daripada muka dan leher.'),
+ 37: ('Guru membandingkan satu ikatan longgar dengan ikatan kemas pada contoh boneka.',
+      'Murid mengesan satu bahagian untuk dibaiki pada boneka sendiri sebelum latihan gerak.',
+      'Murid mengemas sambungan atau tampalan felt dan menguji semula satu pergerakan pendek.',
+      'Murid menunjukkan gerakan watak kepada rakan dan menerima satu ulasan khusus tentang bentuk atau '
+      'jalinan.',
+      'Murid menerangkan dua unsur seni dan menunjukkan satu bahagian yang dibaiki.',
+      'Guru mencatat satu gerakan yang jelas, ulasan murid dan perubahan yang dibuat.'),
+ 38: ('Guru menunjukkan dua motif kelarai daripada contoh BT dan menjejak unit corak yang berulang.',
+      'Murid menunjukkan persilangan jalur dan membezakan arah sisipan pada dua contoh.',
+      'Murid mencuba dua susunan selang-seli jalur kertas pada grid ringkas.',
+      'Murid menanda bahagian yang berulang dan membandingkan dua sampel dengan motif contoh.',
+      'Murid menunjuk satu ulangan dan menerangkan bagaimana sisipan berubah antara baris.',
+      'Guru menyemak dua sampel serta ketepatan penggunaan istilah jalinan dan ulangan.'),
+ 39: ('Guru menunjukkan beza kertas dasar berselit dengan jalur sisipan dan membimbing baris pertama pada '
+      'grid.',
+      'Murid meletakkan dua warna di atas grid dan menunjuk jalur yang perlu bermula di bawah.',
+      'Murid menyisip jalur atas-bawah pada kertas dasar yang sudah diselit atau dipotong dengan bimbingan.',
+      'Murid merapatkan jalur secara beransur-ansur dan mengekalkan urutan pilihan supaya corak tidak '
+      'berubah di tengah.',
+      'Murid menunjukkan ulangan corak dan menanda satu tempat yang perlu dibetulkan.',
+      'Guru menyemak sisipan, dua warna jelas dan urutan corak pada alas mangkuk kertas.'),
+ 40: ('Guru menunjukkan cara merapatkan satu jalur longgar tanpa menarik semua anyaman.',
+      'Murid memilih satu bahagian pada alas sendiri yang perlu dibaiki sebelum ditampal pada tapak.',
+      'Murid mengemas jalur dan melekatkan alas pada tapak kertas warna yang sesuai.',
+      'Murid menerangkan corak kelarai dan jalinan kepada rakan lalu mendapatkan satu cadangan kemasan.',
+      'Murid menunjukkan pembaikan, satu unit corak dan satu contoh jalinan pada hasil sendiri.',
+      'Guru menyemak tapak, pembaikan yang dibuat dan penggunaan dua istilah seni.'),
+ 41: ('Guru membezakan projek persembahan gabungan dalam BT ms 48–49 dengan galeri Seni Visual berasaskan '
+      'DSKP ms 35–36.',
+      'Murid memilih tema berdasarkan dua karya Unit 6–10 yang menampilkan teknik berbeza.',
+      'Murid melakar kedudukan karya pada pelan meja dan memastikan laluan pengunjung tidak dihalang.',
+      'Murid menyediakan dua kapsyen dengan tajuk karya dan teknik yang sepadan.',
+      'Rakan menjejak laluan pada pelan sambil menyemak satu kapsyen berdasarkan karya.',
+      'Guru menyemak satu pelan, dua kapsyen dan satu pembetulan hasil maklum balas.'),
+ 42: ('Guru mengingatkan beza projek persembahan gabungan BT ms 48–49 dan galeri Seni Visual DSKP ms 35–36, '
+      'lalu menyemak kedudukan karya.',
+      'Murid membahagikan tugas penyambut, penerang dan penjaga bahan sebelum pameran.',
+      'Murid menerangkan satu teknik dan dua unsur seni apabila rakan berhenti di depan karya.',
+      'Murid memberikan satu ulasan khusus pada karya lain dan mengemas bahan mengikut senarai semak galeri.',
+      'Murid menyatakan satu perubahan yang akan memperbaik pameran seterusnya.',
+      'Guru menyemak penerangan lisan, ulasan rakan dan ruang yang telah dikemaskan.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -891,6 +955,40 @@ def _plan(year,n,root):
                 33: ("Murid membaiki satu sambungan dan mengulas kesan jalinan pada terendak hiasan.",
                      "Satu sambungan dibaiki, model kekal stabil dan murid menerangkan satu kesan jalinan.",
                      "Beri pelekat penanda pada bucu; murid yang bersedia bandingkan jalinan antara dua panel."),
+            }[n]
+        if year == 3 and n in _Y3_STAGE_034_042:
+            lines = _Y3_STAGE_034_042[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                34: ("Murid membandingkan jenis boneka dan meneroka jalinan serta imbangan untuk dua lakaran watak.",
+                     "Dua lakaran, dua sampel jalinan dan satu penerangan kesan panjang tali.",
+                     "Beri garis luar watak; murid yang bersedia membandingkan dua kedudukan anggota."),
+                35: ("Murid melakar pelan boneka bertali dan menguji dua cara menyambung anggota.",
+                     "Pelan berlabel badan, tangan dan kaki; dua percubaan cantuman dan satu sebab memilih bahan.",
+                     "Beri templat badan pratebuk; murid yang bersedia bandingkan ketahanan dua sambungan."),
+                36: ("Murid menghasilkan boneka tali dengan satu anggota yang boleh digerakkan.",
+                     "Dua ikatan kukuh, felt ditampal kemas dan satu gerakan anggota dapat ditunjukkan.",
+                     "Beri satu anggota prapasang; murid yang bersedia imbangkan satu lagi anggota."),
+                37: ("Murid memperkemas boneka, menunjukkan satu gerakan dan mengulas bentuk serta jalinan.",
+                     "Satu pembaikan, satu gerakan yang jelas dan penerangan bentuk serta jalinan.",
+                     "Beri kad kata kunci dan latih satu gerakan; murid yang bersedia jelaskan hasil sebelum dan selepas."),
+                38: ("Murid membandingkan dua susunan anyaman dan mengenal kesan jalinan serta ulangan.",
+                     "Dua sampel sisipan dan satu penerangan tepat tentang ulangan corak serta jalinan.",
+                     "Guna jalur lebar dengan baris pertama siap; murid yang bersedia jana satu variasi ulangan."),
+                39: ("Murid menghasilkan alas mangkuk kertas menggunakan sisipan berselang-seli.",
+                     "Alas menunjukkan dua warna, sisipan atas-bawah dan satu ulangan corak yang jelas.",
+                     "Gunakan kertas dasar siap berselit; murid yang bersedia jelaskan cara membetulkan kesilapan urutan."),
+                40: ("Murid mengemas alas anyaman dan menerangkan kelarai serta jalinan.",
+                     "Alas melekat kemas pada tapak, satu jalur dibaiki dan dua istilah seni digunakan.",
+                     "Tandakan satu jalur longgar; murid yang bersedia cadangkan satu cara mengukuhkan kemasan."),
+                41: ("Murid menyediakan pelan galeri Seni Visual dan dua kapsyen yang sepadan dengan karya.",
+                     "Satu pelan dengan laluan lapang, dua kapsyen tepat dan satu pembetulan selepas semakan rakan.",
+                     "Sediakan templat pelan dan kapsyen; murid yang bersedia susun karya mengikut perbezaan teknik."),
+                42: ("Murid menerangkan karya sendiri, mengulas karya rakan dan mengemas ruang galeri.",
+                     "Satu teknik dan dua unsur seni diterangkan, satu ulasan khusus dan ruang dikemaskan.",
+                     "Beri kad pemula ayat; murid yang bersedia berikan cadangan penambahbaikan yang boleh diuji."),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
