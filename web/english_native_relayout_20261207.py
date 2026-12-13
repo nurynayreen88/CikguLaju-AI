@@ -96,6 +96,14 @@ def _parse_reviewed_y2_grid(doc, lesson):
         for item in (title, *pair)
     )
     hdr["Prior Knowledge"] = recipe["prior"]
+    if "objectives" in recipe:
+        hdr["Learning Objectives"] = recipe["objectives"]
+        hdr["Success Criteria"] = recipe["criteria"]
+        footer["Reflection"] = recipe["reflection"]
+    if "opening" in recipe:
+        phases[0]["activity"] = recipe["opening"]
+    if "closure" in recipe:
+        phases[2]["activity"] = recipe["closure"]
     hdr["Assessment"] = hdr["Success Criteria"]
     footer["Remedial / Enrichment"] = recipe["diff"]
     for phase, note in zip(phases, ("5 min", "50 min", "5 min")):
@@ -243,6 +251,128 @@ _Y2_EDITORIAL.update({7: {'pin': '65bb0b9891b53a5cb26bbf903d57b9e3da1d2bed68fc5a
                '“Do you play computer games at the weekend?” “Yes, I do.”',
       'diff': 'Support: Practise first with picture cues and the ‘Do you …?’ frame. Extend: Ask a new partner '
               'about two different activities.'}})
+
+_Y2_EDITORIAL.update({9: {'pin': '789ee3847343e35219597f5bbb1885818cd1efbb35ea59aab0b00327c9ecc80c',
+     'steps': [['1. Teacher models a written favourite-day question and reply; corrects capital letters and '
+                'the full stop in the editing example.',
+                '2. Pupils arrange word cards to build a day–activity sentence; then write a practice '
+                'question and reply.'],
+               ['1. Teacher offers picture and day-word cues, then removes the model. Show how partners can '
+                'check capitals, spacing and end marks.',
+                '2. Pupils draft three personal statements, swap written questions with a partner, write a '
+                'reply and revise their work.'],
+               ['1. Teacher checks the statements and written exchange against the two criteria; records '
+                'supported and independent performance separately.',
+                '2. Pupils submit their three statements, one written question and one written reply; point '
+                'to one punctuation change they made.']],
+     'prior': 'Frames: What is your favourite day? / My favourite day is ____. / I ____ on ____. Word bank: '
+              'read a book, draw a picture, ride my bike, play football, swim. Editing example: ‘on saturday '
+              'i swim’ → ‘On Saturday, I swim.’',
+     'diff': 'Support: Rehearse with a question strip and one picture cue. Extend: Write a new question '
+             'about a different free-time activity.',
+     'objectives': 'Pupils draft and revise three statements about their free time, and write a simple '
+                   'question and reply about a favourite day or activity.',
+     'criteria': 'Three meaningful statements, at least two correctly punctuated; one understandable written '
+                 'question and one relevant written reply.',
+     'reflection': '____ pupils met both criteria. ____ pupils need further practice. Follow-up: '
+                   '____________________.',
+     'closure': '1. Teacher: Ask pupils to share one revised sentence.\n'
+                '2. Pupils: Read it to a peer and point to the capital and full stop.'},
+ 10: {'pin': 'a8d4b23e26a83b25dfa7ffc452987c22c06755502d7b9ca20968fc49b43bed08',
+      'steps': [['1. Teacher reads the four-line chant with a steady beat, mimes each action and pauses for '
+                 'the action words.',
+                 '2. Pupils echo the chant, pick matching activity cards and name the actions.'],
+                ['1. Teacher models “First, mime reading. Then, mime cycling.” Sets up pairs and models how '
+                 'to swap speaker and performer roles.',
+                 '2. Pupils choose two cards, give two connected instructions, then swap roles. Rehearse all '
+                 'four lines with gestures.'],
+                ['1. Teacher shows three chant-action pictures and gives each pupil a fresh pair of cards '
+                 'without providing a full script.',
+                 '2. Pupils name three actions and tell a partner what to mime first and next. Teacher '
+                 'records naming and instruction sequence separately.']],
+      'prior': 'Original chant My Happy Day: I read my book, one, two, three! / I draw a picture, look at '
+               'me! / I ride my bike, round and round! / I kick a ball across the ground! Gestures: open a '
+               'book, draw, steer a bike, kick.',
+      'diff': 'Support: Give two picture slots marked First and Then; rehearse with a partner. Extend: '
+              'Reverse the gesture order and instruct a new partner.',
+      'objectives': 'Pupils name three actions from the chant and give a short sequence of two basic '
+                    'instructions to a partner.',
+      'criteria': 'Three chant actions named correctly; one intelligible two-step sequence of instructions.',
+      'reflection': '____ pupils met both criteria. ____ pupils need further practice. Follow-up: '
+                    '____________________.',
+      'opening': '1. Teacher: Show two day cards, two snack pictures and four activity cards.\n'
+                 '2. Pupils: Name one day and snack, then choose an activity card as a clue to the chant.'},
+ 13: {'pin': 'ca59268f87a8c7b9282d6704f0c3126a9bfdee84d7add2292573f77b75fd573e',
+      'steps': [['1. Teacher revisits SB p.63 choices, then highlights the short u in much and fun and '
+                 'models saying each sound before blending.',
+                 '2. Pupils read the story-picture options, choose a fitting line, then segment and blend '
+                 'much and fun with the teacher.'],
+                ['1. Teacher plays Track 29 or reads the original cue; uses the six word cards and models '
+                 'one audible blend. Use WB p.63 Activity 2 with Track 30 for further practice.',
+                 '2. Pupils repeat the /ʌ/ sound, blend the word cards in pairs and match selected workbook '
+                 'items.'],
+                ['1. Teacher shuffles the word cards, offers a new order to each pupil, and reads a short-u '
+                 'cue without showing the words.',
+                 '2. Pupils blend and read four words and repeat or identify /ʌ/ in the spoken cue. Teacher '
+                 'records reading and sound recognition separately.']],
+      'prior': 'SB/WB p.63; CD2 Tracks 29–30. Word cards: much, fun, mum, mud, duck, jump. Use the SB sound '
+               'sentence or read the original cue ‘A duck jumps in the mud.’',
+      'diff': 'Support: Begin with the three-phoneme words fun and mud and use counters for sounds. Extend: '
+              'Underline the short-u spelling in two more examples.'},
+ 14: {'pin': 'f200685283c32180d614205e2d9cbb596a9c85954f47ff5a3dc7014637350559',
+      'steps': [['1. Teacher plays Track 31 or reads the adapted fact set twice. Shows how a one-word answer '
+                 'becomes a sentence with a capital and full stop.',
+                 '2. Pupils listen for names and numbers, note their choices and help correct one model '
+                 'sentence.'],
+                ['1. Teacher gives three answer frames and withdraws the model before the final answers. Use '
+                 'selected WB p.64 items to reinforce day or activity words.',
+                 '2. Pupils write three answers about Mark, then check capitals, spaces and full stops with '
+                 'a partner and make their own edits.'],
+                ["1. Teacher repeats three spoken details in mixed order and collects each pupil's revised "
+                 'writing separately.',
+                 '2. Pupils identify three details and submit three readable, punctuated answers. Teacher '
+                 'records the listening and writing results separately.']],
+      'prior': 'SB/WB p.64; CD2 Track 31. If audio is unavailable, read original facts using the pictured '
+               'topic: Mark studies at Park School. His brother is Ben. His teacher is Mrs Green. He plays '
+               'football twice a week, swims three times and plays computer games once.',
+      'diff': 'Support: Use picture cues and underline the first letter on the practice model. Extend: Write '
+              'a fourth full sentence using another spoken detail.'},
+ 15: {'pin': '640b4b1b0eade82b8cdce56a3a3f2e88f3681f2ae157bfd75e576ade8d97d867',
+      'steps': [['1. Teacher points to each line while reading the rhyme; models opening a book, drawing a '
+                 'star, playing and swimming.',
+                 '2. Pupils echo each line with a steady beat, point to its action card and match a '
+                 'gesture.'],
+                ['1. Teacher separates and blends sounds in sun and clap; gives pairs four phonics cards. '
+                 'Sets up a four-line performance with two chosen gestures.',
+                 '2. Pupils segment and blend sun, run, clap and stop, then rehearse the complete rhyme with '
+                 'a partner.'],
+                ['1. Teacher presents the four printed words in mixed order and observes the rhyme in pairs, '
+                 'scoring each pupil separately.',
+                 '2. Pupils blend four words and perform four intelligible lines with two gestures. Teacher '
+                 'notes each result and support used.']],
+      'prior': 'Original rhyme My Free Time: I read a book on Monday. / I draw a star on Tuesday. / I play a '
+               'game on Wednesday. / I swim and smile on Saturday. Phonics cards: sun, run, clap, stop.',
+      'diff': 'Support: Use one marker per sound and silently model the gestures. Extend: Replace one '
+              'familiar action word while keeping the rhyme’s rhythm.'},
+ 16: {'pin': '2b0736ee7f577d213a2b915a2dd987eba32e949f190f333659fa8e9631f69be9',
+      'steps': [['1. Teacher reads Aina’s text once, then pauses between days on the second reading. Models '
+                 'Monday with an extra demonstration card.',
+                 '2. Pupils hear each remaining day and select its matching picture, keeping their own '
+                 'choices before comparing.'],
+                ['1. Teacher uses printed cards for read, draw, bike and swim; models letter names '
+                 'separately from their sounds.',
+                 '2. Pupils name each word’s letters, match the word to a picture and tell a partner one '
+                 'thing Aina does on a named day.'],
+                ['1. Teacher reads four selected details in a new order and shows the four word cards '
+                 'without showing the script.',
+                 '2. Pupils give four day–activity matches and name the letters in four words. Teacher '
+                 'records listening and letter naming separately.']],
+      'prior': 'Original listening text: I’m Aina. On Monday I read a book. On Tuesday I draw a cat. On '
+               'Wednesday I ride my bike. On Friday I play football. On Saturday I swim. On Sunday I rest. '
+               'Picture choices: read/swim; draw/football; bike/book; football/draw; swim/rest, in the order '
+               'Monday–Saturday as narrated.',
+      'diff': 'Support: Give two photos per oral item and a letter strip during practice. Extend: Say a new '
+              'day–activity detail for a partner to match.'}})
 
 def _parse(native, year, *, lesson=None):
     try:
