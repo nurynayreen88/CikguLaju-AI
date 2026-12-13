@@ -1,0 +1,22 @@
+name: PPKI PI Tahun 4 Jawi preview QA
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/ppki-pi-t4-jawi.yml'
+      - 'web/ppki_pi_t4_release.py'
+      - 'web/ppki_pi_t4_release_manifest.json'
+      - 'web_v1_static_preview/index.html'
+      - 'tools/run_web_production.py'
+      - 'tests/test_ppki_pi_t4_jawi_menu.cjs'
+permissions:
+  contents: read
+jobs:
+  check-menu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile web/ppki_pi_t4_release.py tools/run_web_production.py
+      - run: node tests/test_ppki_pi_t4_jawi_menu.cjs
