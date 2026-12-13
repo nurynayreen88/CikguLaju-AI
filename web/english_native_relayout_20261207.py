@@ -705,6 +705,123 @@ _Y2_EDITORIAL.update({25: {'pin': '96db8c9accdf2d66a28cbcf283a9f2db51b5dc1ca995a
       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                     '____________________.'}})
 
+_Y2_EDITORIAL.update({31: {'pin': 'c78babef7d9eaacf790aa48b86569e8f85011f64745ce96e760e91a04eae32b5',
+      'steps': [['1. Teacher contrasts one item and two items on Plan A and models ‘There’s a bed’ and ‘There '
+                 'are two chairs’ with two pictures.',
+                 '2. Pupils choose the matching room card and rehearse one singular and one plural '
+                 'description.'],
+                ['1. Teacher gives partners different plans and models ‘What’s in the kitchen?’ without '
+                 'showing the other plan.',
+                 '2. Each pupil describes three pictured objects or groups of objects; the listener points to '
+                 'the room and checks the revealed plan.'],
+                ['1. Teacher uses Plan B and reads ‘There are two chairs here’, ‘There is a bed and a lamp '
+                 'here’ and ‘There are two sofas here’. Listen to three descriptions from each pupil '
+                 'separately.',
+                 '2. Pupils point to kitchen, bedroom and living room in response and describe three objects '
+                 'without a spoken model. Teacher records speaking and listening separately.']],
+      'prior': 'Super Minds 1 SB p.71 reference. Original Plan A: bedroom–one bed; kitchen–one table; living '
+               'room–one sofa; bathroom–one bath. Plan B: bedroom–one bed and one lamp; kitchen–two chairs; '
+               'living room–two sofas; bathroom–one bath.',
+      'diff': 'Support: Offer room pictures and singular/plural frames in rehearsal. Extend: Describe a room '
+              'with two details without naming it.'},
+ 32: {'pin': '308c53574415f8ccb4810fc158898543775aac3efa93c48396c1e5759be3c155',
+      'steps': [['1. Teacher reads Lily’s script with picture support. Models nodding or pointing to '
+                 'acknowledge a partner, then letting the partner continue.',
+                 '2. Pupils listen without the written text and practise responding by gesture to a room '
+                 'clue.'],
+                ['1. Teacher pairs pupils and shows how to extend a two-turn clue exchange: speaker gives a '
+                 'clue, listener points, speaker adds one detail.',
+                 '2. Each pupil uses a non-verbal response in two exchanges and listens for the follow-up '
+                 'detail before swapping roles.'],
+                ['1. Teacher rereads the script and asks four questions: Which room is big? What colour is the '
+                 'sofa? How many chairs are in the kitchen? Where is Lily’s bedroom?',
+                 '2. Pupils select living room, blue, two and upstairs from pictures or options. Teacher '
+                 'records detail choices and both meaningful responses separately.']],
+      'prior': 'Super Minds 1 SB p.73 topic reference. Original listening text: My name is Lily. My old house '
+               'has a small kitchen and a big living room. There is a blue sofa in the living room. There are '
+               'two chairs in the kitchen. My bedroom is upstairs. I read books there.',
+      'diff': 'Support: Replay just the whole sentence and use two pictures in practice. Extend: Add a detail '
+              'and wait for a partner’s non-verbal reply.',
+      'materials': 'Board, the original listening script, room/object pictures and upstairs/downstairs '
+                   'arrows.'},
+ 33: {'pin': 'bde384be95a9325563ac6cf9966a749b7182dd54f5c6f18c91180eb4f0f88783',
+      'steps': [['1. Teacher shows how to reread ‘In the kitchen there is a red cup’ and locate the words that '
+                 'make the meaning clear.',
+                 '2. Pupils mark a useful word or phrase and reread the line rather than relying on the '
+                 'picture alone.'],
+                ['1. Teacher models passing over ‘creaky’ to keep the general idea, and asks pupils to reread '
+                 'the next line without translating the adjective.',
+                 '2. Pupils reread a second line, demonstrate passing over one nonessential word and explain '
+                 'or show what happened.'],
+                ['1. Teacher observes individual rereading and asks what jumped out. Then says two separate '
+                 'short sentences: ‘The children hear a sound upstairs’ and ‘They take the cat to the living '
+                 'room’.',
+                 '2. Pupils show the text evidence and select the big idea from two picture pairs. Teacher '
+                 'records the reading strategies and the two listening choices separately.']],
+      'prior': 'Super Minds 1 SB pp.74–75 topic reference. Original text, A Surprise Upstairs: Ben and Mia '
+               'visit an old house. In the kitchen there is a red cup. Upstairs they hear a strange sound near '
+               'a creaky cupboard. A little cat jumps out. They take the cat to the living room.',
+      'diff': 'Support: Reveal one sentence at a time and leave one key clue visible. Extend: Explain why an '
+              'unknown adjective does not stop you understanding the event.',
+      'materials': 'Printed original text, room and cat pictures, board and two listening-choice strips.'},
+ 34: {'pin': '0e5243fdd8cda651357fc5fbbee16bffb748ad112921e91b30eb11ea954be6fa',
+      'steps': [['1. Teacher models look, cover, write and check with ‘bedroom’, then uses it in a familiar '
+                 'frame.',
+                 '2. Pupils rehearse the seven words and complete two room labels using visual prompts.'],
+                ['1. Teacher models personal questions ‘Where do you read at home?’ and ‘What is in your '
+                 'favourite room?’ Pupils may answer for an imaginary home.',
+                 '2. Each pupil asks two questions of a partner, listens to the answers and adds one sentence '
+                 'or label to their own plan.'],
+                ['1. Teacher covers the word bank and gives seven picture-guided gaps in phrases or labels. '
+                 'Listens for two genuine questions rather than answers to questions.',
+                 '2. Pupils submit the seven entries and ask both questions. Teacher records five-or-more '
+                 'spellings and two intelligible personal questions separately.']],
+      'prior': 'Original plan: bedroom–bed; kitchen–table; living room–sofa; bathroom–bath; hall–door. Seven '
+               'spellings: bedroom, kitchen, bathroom, bed, table, sofa, hall. Frame: There is a ___ in the '
+               '___.',
+      'diff': 'Support: Give the room picture and one first-letter cue in practice. Extend: Add a new guided '
+              'sentence and ask one unprompted follow-up.',
+      'materials': 'Board, exercise books, seven word cards and an original house plan.'},
+ 35: {'pin': '299ae553c05fb6df18bff5efd6c1b56512402bae1f7237b7228a7efcbab0d7d4',
+      'steps': [['1. Teacher says the four lines, models rhythm and adds one clear gesture for each room. '
+                 'Pairs picture cues with spoken lines.',
+                 '2. Pupils echo the four lines with a steady beat and choose two gestures that help show '
+                 'their meaning.'],
+                ['1. Teacher asks a partner to say ‘I’m in this room’ while stirring or miming washing. Uses '
+                 'two different room choices for practice.',
+                 '2. Pupils rehearse their rhyme, interpret two short spoken messages using the speaker’s cue, '
+                 'then swap roles.'],
+                ['1. Teacher hears each pupil say four lines; gives two spoken messages with visual cues but '
+                 'without naming the rooms.',
+                 '2. Pupils perform with two meaningful gestures and choose the two room pictures. Teacher '
+                 'records pronunciation/rhythm and clue-based understanding separately.']],
+      'prior': 'Super Minds 1 SB p.72 topic reference. Original rhyme, Inside My House: In the kitchen, stir '
+               'and bake. / In the bedroom, rest and wake. / In the living room, sit and play. / In the '
+               'bathroom, wash each day.',
+      'diff': 'Support: Give a line-by-line picture strip. Extend: Substitute one action and present the '
+              'altered line with a gesture that makes sense.',
+      'materials': 'Four room pictures, original rhyme and board. Use gestures while speaking, not as a silent '
+                   'mime test.'},
+ 36: {'pin': '11e4c0eb2e1265b0794aaa6a0f94016cbe62dc0daa3d385d2bb06cf87dc11156',
+      'steps': [['1. Teacher introduces four room cards, then tells Mia’s story with pictures but without '
+                 'giving the order away.',
+                 '2. Pupils listen for where Mia goes and pick up a room card when a detail makes it '
+                 'recognisable.'],
+                ['1. Teacher retells the story and models how first, next and finally signal order without '
+                 'revealing the correct arrangement.',
+                 '2. Pupils put three picture events in order then briefly compare one choice with a partner; '
+                 'each pupil keeps their own sequence.'],
+                ['1. Teacher reads four separate details in mixed order: ‘Two chairs are here’, ‘There is a '
+                 'small bed here’, ‘There are two sofas here’ and ‘You can see a bath here’.',
+                 '2. Pupils submit kitchen–bedroom–living room in order and match all four independent clues. '
+                 'Teacher records story sequence and details separately.']],
+      'prior': 'Original spoken story: Mia visits an old house. First, she sees two chairs in the kitchen. '
+               'Next, she goes upstairs to a bedroom with a small bed. Finally, she goes downstairs to the '
+               'living room and sees two sofas. Extra detail card: bathroom–bath.',
+      'diff': 'Support: Replay one whole sentence and offer a visual first/next/finally strip. Extend: Retell '
+              'one event using its room and object.',
+      'materials': 'Three story-event cards, four room picture cards and original teacher-read text.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
