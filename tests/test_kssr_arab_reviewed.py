@@ -12,7 +12,7 @@ class ArabicPrivateTests(unittest.TestCase):
     other={"authenticated":True,"telegram_user_id":17}
 
     def test_catalogue_identity(self):
-        for year,total in ((4,58),(5,60),(6,60)):
+        for year,total in ((2,60),(3,60),(4,58),(5,60),(6,60)):
             units=release.choices(year)
             self.assertEqual(len(units),4)
             self.assertEqual(sum(len(release.choices(year,r["value"])) for r in units),total)
@@ -29,6 +29,10 @@ class ArabicPrivateTests(unittest.TestCase):
                 self.assertFalse(release.ready(4,self.other,True,self.cfg))
                 self.assertFalse(release.ready(4,{"telegram_user_id":12},True,self.cfg))
                 self.assertFalse(release.ready(3,self.reviewer,True,self.cfg))
+                with patch.dict(os.environ, {"CIKGULAJU_ARAB_SK_Y3_PRIVATE_READY":"1"}):
+                    self.assertTrue(release.ready(3,self.reviewer,True,self.cfg))
+                    self.assertFalse(release.ready(3,self.other,True,self.cfg))
+                    self.assertFalse(release.ready(3,self.reviewer,False,self.cfg))
             with patch.object(release,"_control",return_value=None):
                 self.assertFalse(release.ready(4,self.reviewer,True,self.cfg))
             with patch.object(release,"_control",return_value=("live",None)):
@@ -43,6 +47,6 @@ class ArabicPrivateTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             release._matched(b"PK"+data[2:-1]+b"z",pin,b"PK")
         root=Path(__file__).resolve().parents[1]
-        self.assertIn('if subject == "ARAB" and year in (4, 5, 6):',(root/"web/unified_rph_web.py").read_text())
+        self.assertIn('if subject == "ARAB":',(root/"web/unified_rph_web.py").read_text())
         self.assertIn(release.SOURCE,(root/"web_v1_static_preview/index.html").read_text())
         self.assertIn('arabic.ready(year, account, _has_paid_access(account), config)',(root/"tools/run_web_v1_preview.py").read_text())
