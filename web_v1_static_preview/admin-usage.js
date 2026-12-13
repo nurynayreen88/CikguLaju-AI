@@ -589,7 +589,7 @@
     badge=get("admin-notify-count"),label=get("admin-notify-label"),
     toast=get("web-admin-alert"),toastText=get("web-admin-alert-text");
   if(!top||!tab||!view||!workspace||!list||!status||!more||!refresh||!badge||!label||!toast)return;
-  let loading=false,repeat=false,offset=0,total=0,initialized=false;
+  let loading=false,repeat=false,offset=0,total=0,zipPending=0,initialized=false;
   const types={
     chat:{icon:"💬",title:"Chat pengguna belum dibaca",action:"Buka Chat",section:"chat"},
     payment:{icon:"💳",title:"Bayaran menunggu pengesahan",action:"Semak Bayaran",section:"payment"},
@@ -599,12 +599,13 @@
   const counts={chat:"admin-notify-chat",payment:"admin-notify-payment",
     feedback:"admin-notify-feedback",affiliate:"admin-notify-affiliate"};
   function syncAlert(){
-    const active=total>0;
+    const count=total+zipPending;
+    const active=count>0;
     top.classList.toggle("has-notifications",active);
     badge.hidden=label.hidden=!active;
-    badge.textContent=total>99?"99+":String(total);
+    badge.textContent=count>99?"99+":String(count);
     toast.hidden=!active||top.open||workspace.hidden||top.hidden;
-    toastText.textContent=total+" perkara memerlukan tindakan admin";
+    toastText.textContent=(count>99?"99+":count)+" perkara memerlukan tindakan admin";
   }
   function itemNode(item){
     const type=types[item.kind];
@@ -633,6 +634,26 @@
     row.append(details,open);
     return row;
   }
+  async function readTransisiNotice(){
+    try{
+      const res=await fetch("/transisi-tahun-1/zip/admin/pending-count",{
+        credentials:"same-origin",cache:"no-store",redirect:"error",signal:AbortSignal.timeout(3500)});
+      if(!res.ok)return null;
+      const data=await res.json();
+      return Number.isInteger(data.pending)&&data.pending>=0&&data.pending<=100?data.pending:null;
+    }catch(_){return null;}
+  }
+  function paintTransisiNotice(){
+    const zipCount=get("admin-notify-transisi");
+    if(zipCount)zipCount.textContent=zipPending>99?"99+":String(zipPending);
+    if(!zipPending)return;
+    const li=document.createElement("li"),info=document.createElement("div");
+    const title=document.createElement("strong");title.textContent="ZIP Transisi menunggu semakan";
+    const text=document.createElement("p");text.textContent=(zipPending>99?"99+":zipPending)+" resit ZIP Transisi perlu disemak.";
+    info.append(title,text);
+    const open=document.createElement("a");open.href="/transisi-tahun-1/zip/admin";open.textContent="Semak Resit ZIP Transisi";
+    li.append(info,open);list.append(li);
+  }
   async function load(reset=true){
     if(top.hidden||workspace.hidden||document.hidden)return;
     if(loading){if(reset)repeat=true;return;}
@@ -641,8 +662,11 @@
     const wanted=reset?0:offset;
     if(reset)status.textContent="Menyemak semua notifikasi…";
     try{
-      const res=await fetch("/api/web/admin/notifications?offset="+wanted,
-        {credentials:"same-origin",cache:"no-store",redirect:"error"});
+      const [res,zipNow]=await Promise.all([
+        fetch("/api/web/admin/notifications?offset="+wanted,
+          {credentials:"same-origin",cache:"no-store",redirect:"error"}),
+        reset?readTransisiNotice():null
+      ]);
       if(res.status===401||res.status===403){
         top.open=false;top.hidden=true;tab.hidden=true;
         throw Error("Sesi admin sudah tamat. Sila log masuk semula.");
@@ -652,7 +676,7 @@
       if(!Array.isArray(data.items)||!data.counts||
          !Number.isSafeInteger(data.total)||typeof data.more!=="boolean")
         throw Error("Format notifikasi tidak lengkap.");
-      if(reset){offset=0;list.replaceChildren();}
+      if(reset){offset=0;list.replaceChildren();if(zipNow!==null)zipPending=zipNow;paintTransisiNotice();}
       for(const item of data.items){
         const node=itemNode(item);
         if(node)list.append(node);
@@ -668,9 +692,10 @@
         newToday.toLocaleString("ms-MY"):"—";
       more.hidden=!data.more;
       syncAlert();
-      status.textContent=total===0?"Tiada perkara menunggu tindakan admin.":
-        "Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
-        total.toLocaleString("ms-MY")+" perkara yang masih memerlukan tindakan.";
+      status.textContent=(total+zipPending)===0?"Tiada perkara menunggu tindakan admin.":
+        (total>0?"Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
+        total.toLocaleString("ms-MY")+" notifikasi lain. ":"")+
+        (zipPending>0?"Resit ZIP Transisi menunggu semakan.":"");
     }catch(error){
       status.textContent=error.message||"Notifikasi belum dapat dimuatkan.";
       if(reset&&offset===0)list.replaceChildren();

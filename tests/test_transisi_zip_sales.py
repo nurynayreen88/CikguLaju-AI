@@ -127,6 +127,17 @@ class Flow(unittest.TestCase):
         with patch.dict(os.environ,{sale.READY_ENV:'0'}):
             self.assertIn(b'Jualan ZIP Transisi belum dibuka',self.client.get(BASE).data)
             self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,404)
+    def test_transisi_notification_count_is_private(self):
+        self.assertEqual(self.client.get(BASE+'/admin/pending-count').status_code,401)
+        self.actor=16
+        self.assertEqual(self.client.get(BASE+'/admin/pending-count').status_code,403)
+        with patch.object(sale,'gate',return_value=({},100)),patch.object(sale,'ready',return_value=True),patch.object(sale,'_rest',return_value=[{'id':'one'},{'id':'two'}]) as rest:
+            res=self.client.get(BASE+'/admin/pending-count')
+            self.assertEqual(res.json,{'pending':2,'capped':False})
+            self.assertEqual(rest.call_args.args[2]['status'],'eq.pending')
+            self.assertEqual(self.client.get(BASE+'/admin/pending-count?mode=all').status_code,400)
+        with patch.object(sale,'gate',return_value=({},100)),patch.object(sale,'ready',return_value=True),patch.object(sale,'_rest',return_value=[{}]*101):
+            self.assertEqual(self.client.get(BASE+'/admin/pending-count').json,{'pending':100,'capped':True})
     def test_checkout_ui_has_two_plans_bottom_card_and_no_second_zip_href(self):
         html=(ROOT/'web_v1_static_preview/index.html').read_text()
         js=(ROOT/'web_v1_static_preview/transisi-panel.js').read_text()

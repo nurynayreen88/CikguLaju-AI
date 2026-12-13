@@ -621,7 +621,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .admin-notify-body h3{font-size:1.03rem;margin:0 0 9px;color:#164a70}
 .admin-notify-body>.notice{margin:7px 0 13px}
 .admin-notify-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:12px 0}
-.admin-notify-stats button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border:1px solid #d6e6ed;background:#f8fbfc;border-radius:10px;min-height:65px;padding:12px;color:#244b5a;font:inherit;font-weight:720;cursor:pointer}
+.admin-notify-stats button,.admin-notify-stats .admin-notify-link{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left;border:1px solid #d6e6ed;background:#f8fbfc;border-radius:10px;min-height:65px;padding:12px;color:#244b5a;font:inherit;font-weight:720;cursor:pointer}
 .admin-notify-stats strong{font-size:1.2rem}
 .admin-notify-list{list-style:none;margin:12px 0;padding:0;display:grid;gap:9px}
 .admin-notify-list li{padding:12px 13px;border:1px solid #e1eaf0;border-radius:11px;background:#fff;display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
@@ -717,6 +717,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <div class="admin-notify-stats">
    <button type="button" data-admin-shortcut="chat">💬 Chat <strong id="admin-notify-chat">0</strong></button>
    <button type="button" data-admin-shortcut="payment">💳 Bayaran <strong id="admin-notify-payment">0</strong></button>
+   <a class="admin-notify-link" href="/transisi-tahun-1/zip/admin">📦 Bayaran ZIP Transisi <strong id="admin-notify-transisi">0</strong></a>
    <button type="button" data-admin-shortcut="feedback">📝 Komen <strong id="admin-notify-feedback">0</strong></button>
    <button type="button" data-admin-shortcut="affiliate">🎁 Affiliate <strong id="admin-notify-affiliate">0</strong></button>
    <button type="button" data-admin-shortcut="users">👥 Daftar hari ini <strong id="admin-notify-new-users">0</strong></button>
@@ -4691,7 +4692,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=menu-akses-20261213"></script>
-<script src="/assets/admin-usage.js?v=profil-pengguna-rakan-20261123"></script>
+<script src="/assets/admin-usage.js?v=transisi-zip-admin-20261213"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
 <script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>

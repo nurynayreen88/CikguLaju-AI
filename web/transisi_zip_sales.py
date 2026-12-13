@@ -15,7 +15,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, HTTPSHandler, build_opener
 from uuid import UUID, uuid4
 
-from flask import Blueprint, abort, redirect, render_template_string, request, send_file, url_for, Response
+from flask import Blueprint, abort, jsonify, redirect, render_template_string, request, send_file, url_for, Response
 from web.admin_usage_web import allowed_admin_ids
 from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import NoRedirect, ProfileUnavailable
@@ -379,6 +379,20 @@ def download():
     response.content_length=pin['bytes']
     response.call_on_close(file.close)
     return response
+
+@bp.get(HOME+'/admin/pending-count')
+def admin_pending_count():
+    conf,_uid=gate(admin=True)
+    if request.args:
+        abort(400)
+    if not ready():
+        return jsonify(pending=0,capped=False)
+    try:
+        rows=_rest(conf,'GET',{'select':'id','sku':'eq.'+SKU,
+                               'status':'eq.pending','limit':'101'})
+    except ProfileUnavailable:
+        return jsonify(error='Notifikasi ZIP Transisi belum tersedia.'),503
+    return jsonify(pending=min(100,len(rows)),capped=len(rows)>100)
 
 @bp.get(HOME+'/admin')
 def admin_home():
