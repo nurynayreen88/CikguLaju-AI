@@ -1985,6 +1985,264 @@ _Y2_EDITORIAL.update({73: {'pin': '230b6dd616d325ab5f98fab5d82c8ceae68b6eb24fdbd
       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                     '____________________.'}})
 
+_Y2_EDITORIAL.update({85: {'pin': 'd5e001f76113acc9ba0f695f920ecc6153639c6743d14b84858dd5b20b351ec7',
+      'steps': [['1. Teacher reads the verse with a steady beat and models pausing at the end of a line. '
+                 'Describes one depicted garment using a visible feature.',
+                 '2. Pupils echo the lines and identify two clothing pictures linked to the words.'],
+                ['1. Teacher gives partners time to rehearse and asks them to choose two different pictured '
+                 'items to describe.',
+                 '2. Pupils perform three lines with intelligible sounds and rhythm, then give two descriptive '
+                 'phrases to a partner.'],
+                ['1. Teacher hears three lines and asks for two separate object descriptions without reading a '
+                 'model to the learner.',
+                 '2. Pupils perform and describe both items. Teacher records verse and speaking separately.']],
+      'prior': 'Original verse: ‘On a windy day, I go to town. / My bright blue coat keeps the cold wind down. '
+               '/ Soft green socks go on my feet. / My yellow scarf feels warm and neat.’ Check any three '
+               'lines.',
+      'diff': 'Support: Use a line strip and a picture cue. Extend: Vary one describing word while keeping the '
+              'rhythm.',
+      'materials': 'Original four-line verse, clothing picture cards and a simple rhythm cue.',
+      'titles': ['Activity 1 — Read the rhyme with a beat', 'Activity 2 — Rehearse and describe']},
+ 86: {'pin': '462ba0c57aa1da5b33b2eaed328efa8cb23dcbbb4b53943aeff72c5768c7145f',
+      'steps': [['1. Teacher previews the scene pictures and acts out one practice classroom direction, '
+                 'leaving the story sequence unshown.',
+                 '2. Pupils point to the character and follow the practice direction.'],
+                ['1. Teacher plays the p.92 story or reads the original fallback. Asks five prompts: which '
+                 'insect, one landing place, what the boy tries, what he opens and where the insect goes.',
+                 '2. Pupils order or point to events as they listen, then select four of five answers. '
+                 'Partners briefly discuss one clue.'],
+                ['1. Teacher checks narrative understanding separately from two new spoken classroom '
+                 'directions, ‘Point to the window’ and ‘Put your pencil on the book’.',
+                 '2. Pupils show their story answers and perform both directions without a model. Teacher '
+                 'records the two outcomes separately.']],
+      'prior': 'SB p.92 Activity 1: six-picture listen-and-act fly scene; Activity 2: written sequencing; '
+               'Activity 3: partner commands. Original fallback, not a transcript: A fly lands on a boy’s '
+               'jeans, then on his nose. He tries to catch it. He opens the window and lets it go outside.',
+      'diff': 'Support: Replay the full relevant sentence and provide two pictures. Extend: Retell one event '
+              'or give a partner a direction.',
+      'materials': 'SB p.92 Activities 1–3, six numbered picture spaces and two original classroom command '
+                   'cards.',
+      'opening': '1. Teacher: Show one picture from the fly story and ask what the boy notices.\n'
+                 '2. Pupils: Point to the fly and predict where it might go.',
+      'titles': ['Activity 1 — Make sense of the fly story', 'Activity 2 — Order events and follow directions'],
+      'objectives': 'Pupils show understanding of a short supported fly narrative and follow two spoken '
+                    'classroom instructions.',
+      'criteria': 'At least four of five correct narrative answers and both classroom directions carried out.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 87: {'pin': '5acac313e1b2b2edbd2f20f1f2acb08f0468b53d4ccaa2fffe2764ce39a10222',
+      'steps': [['1. Teacher shows one p.93 clothing picture and demonstrates finding its entry by picture or '
+                 'alphabetical heading, then choosing a category.',
+                 '2. Pupils practise finding an entry and say where in the dictionary they found it.'],
+                ['1. Teacher asks pupils to find four words and keep the room quiet while they compare '
+                 'entries. Models one clear spoken description.',
+                 '2. Pupils look up, list and categorise four clothing words, then describe two pictured '
+                 'objects to a partner.'],
+                ['1. Teacher checks the four entries, asks pupils to demonstrate one actual lookup and listens '
+                 'to two independent descriptions.',
+                 '2. Pupils submit their sorted list and give two relevant spoken phrases. Teacher records '
+                 'dictionary and speaking evidence separately.']],
+      'prior': 'SB p.93 is The dressing game. Use its pictures as context for a separate, original '
+               'picture-dictionary lookup. Example entries: head—hat/cap, body—shirt/jacket, feet—socks/shoes.',
+      'diff': 'Support: Tab the three categories and use a small picture index. Extend: Find a fifth word and '
+              'justify its category.',
+      'materials': 'SB p.93 clothing pictures, picture dictionary or an original tabbed mini-dictionary, '
+                   'category strips.',
+      'closure': '1. Teacher: Ask for one word from each selected dictionary category.\n'
+                 '2. Pupils: Name a located word and point to where they found it.',
+      'titles': ['Activity 1 — Find a pictured dictionary word', 'Activity 2 — Look up and classify clothing']},
+ 88: {'pin': '9970cd2d33514b15bbd4d33f2fd1c7ccc74deeadbdaf04da6c0b879a911d72ea',
+      'steps': [['1. Teacher uses p.94 pictures to identify body parts and models a safe three-action sequence '
+                 'at a comfortable pace.',
+                 '2. Pupils point to the body parts and rehearse the three commands in order.'],
+                ['1. Teacher asks pairs to give and follow a new sequence using the body prompts, and models '
+                 'listening for a number in a complete sentence.',
+                 '2. Pupils give one three-step sequence and follow another, then listen to two sentences '
+                 'about the robot’s arms and fingers.'],
+                ['1. Teacher hears each learner’s three ordered spoken commands and reads the two full '
+                 'sentences separately, with picture support.',
+                 '2. Pupils give the sequence and choose two and ten for the listening details. Teacher '
+                 'records sequence and listening separately.']],
+      'prior': 'SB p.94 introduces head, arm, fingers, hand, knee, leg, toes and foot. The book also has a '
+               'chant. Original robot commands: touch your head; raise your arms; bend your knees. Original '
+               'details: two arms, ten fingers.',
+      'diff': 'Support: Use first/next/finally icons and offer a seated option. Extend: Make a new sequence '
+              'from three different safe actions.',
+      'materials': 'SB p.94 pictures, three command icons and separate listening-detail choices.',
+      'titles': ['Activity 1 — Hear and model body actions', 'Activity 2 — Give a robot command sequence']},
+ 89: {'pin': 'a8bf4865e2f687cf7701401437f32f49be55221c6a4fc4d5bbc3e14d80b45fe0',
+      'steps': [['1. Teacher contrasts an ability with something the robot cannot do, then models finding the '
+                 'main point of a full printed sentence.',
+                 '2. Pupils read one practice strip and choose the picture giving its main idea.'],
+                ['1. Teacher gives the two printed strips and asks pupils to choose gist pictures before '
+                 'modelling three written ability statements.',
+                 '2. Pupils identify both main ideas and write three sentences, including at least one can and '
+                 'one can’t statement.'],
+                ['1. Teacher checks three intelligible ability sentences and two distinct reading choices, '
+                 'asking learners to point to supporting words.',
+                 '2. Pupils submit the three sentences and both answers. Teacher records expression of ability '
+                 'and reading gist separately.']],
+      'prior': 'SB p.95 models can/can’t in ability sentences and concludes with a sentence-making activity. '
+               'Original robot examples: ‘The robot can jump and run’; ‘The robot can’t fly or swim’. Use can '
+               'and can’t to express the intended meaning.',
+      'diff': 'Support: Offer picture verbs and two sentence stems. Extend: Write a contrast about a second '
+              'robot.',
+      'materials': 'SB p.95, two original printed reading strips, ability picture cards and exercise books.',
+      'titles': ['Activity 1 — Read an ability sentence', 'Activity 2 — Write what a robot can do']},
+ 90: {'pin': 'e6f94ba409c8814e04de108ad46c2b4268c1eeeac9fd9fd9af71d4e84e64d2ef',
+      'steps': [['1. Teacher performs the model and shows how replacing an action changes meaning while '
+                 'keeping the beat.',
+                 '2. Pupils try a new line and choose safe actions their robot could do.'],
+                ['1. Teacher gives groups time to make four lines; models a separate three-command sequence '
+                 'using first, next and finally.',
+                 '2. Pupils create and rehearse a new chant, then take turns speaking three separate actions '
+                 'in a logical order.'],
+                ['1. Teacher hears each four-line chant and then listens to an independently given three-step '
+                 'command sequence.',
+                 '2. Pupils perform four original lines and give three intelligible ordered actions. Teacher '
+                 'scores both skills separately.']],
+      'prior': 'Original model: ‘Robot, robot, turn around! / Robot, robot, touch the ground!’ Change both '
+               'action and rhythm to make a four-line chant. Separate command example: wave, clap, point to '
+               'your toes.',
+      'diff': 'Support: Use repeated line starters, icons and a seated demonstration. Extend: Add a response '
+              'line for a second robot.',
+      'materials': 'Two model lines, robot and action pictures, a four-line strip and a separate three-step '
+                   'command strip.',
+      'titles': ['Activity 1 — Try a new chant line', 'Activity 2 — Create and sequence']},
+ 91: {'pin': 'fbc9b425a649a1ae40b50b0d1091f2945a9fbc42783dfeac52e2b65c1ba7ac13',
+      'steps': [['1. Teacher contrasts two visible robot features and models listening to a full sentence '
+                 'before choosing A or B.',
+                 '2. Pupils choose a picture for one practice sentence and describe one visible feature.'],
+                ['1. Teacher reads five complete clue sentences in varied order, without showing their '
+                 'wording. Gives partners two fresh speaking prompts.',
+                 '2. Pupils choose a robot for each clue, then practise describing two different parts using '
+                 'size, colour, shape or number.'],
+                ['1. Teacher checks four of five choices and separately listens to two intelligible '
+                 'descriptions of visual robot features.',
+                 '2. Pupils submit listening choices and describe two parts. Teacher notes both results and '
+                 'any prompting.']],
+      'prior': 'Original Robot A: square head, two blue eyes, long arms, short legs, red body. Robot B: round '
+               'head, one green eye, short arms, long legs, yellow body. Five cues: square head, one green '
+               'eye, long arms, yellow body, short legs.',
+      'diff': 'Support: Use two uncluttered pictures and repeat one whole clue. Extend: Give a peer a '
+              'two-detail clue.',
+      'materials': 'Two original robot pictures, five listening-choice rows and two speaking cue cards.',
+      'titles': ['Activity 1 — Notice two robots', 'Activity 2 — Listen to details and describe'],
+      'objectives': 'Pupils identify four of five spoken robot details and describe two pictured robot parts '
+                    'orally.',
+      'criteria': 'At least four accurate listening choices and two intelligible descriptions.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 92: {'pin': 'fc7a0eea66b3298aeab943bb48596dcefd45a4cf54ecc287c1c52a030287f043',
+      'steps': [['1. Teacher models one ability question and an appropriate yes/no reply, using can and can’t.',
+                 '2. Pupils select one action and practise both roles with a visible card.'],
+                ['1. Teacher gives each pupil a hidden action card and asks partners to exchange three '
+                 'questions and replies before revealing their cards.',
+                 '2. Pupils ask and answer three ability questions in turn, then listen to two new supported '
+                 'statements about robots A and B.'],
+                ['1. Teacher observes three two-way exchanges per learner and checks the two listening-details '
+                 'from the full sentences.',
+                 '2. Pupils ask and answer three questions and identify dance and jump for the correct robots. '
+                 'Teacher records both skills.']],
+      'prior': 'Original cards: A can dance, clap and spin; B can jump, wave and walk. Models: ‘Can your robot '
+               'dance?’ ‘Yes, it can.’ ‘Can it swim?’ ‘No, it can’t.’ Separate listening details: A can dance; '
+               'B can jump.',
+      'diff': 'Support: Give a can-question starter and action icons. Extend: Ask a question without a printed '
+              'prompt.',
+      'materials': 'Two original robot-action cards, three interview prompts and two listening-choice rows.',
+      'titles': ['Activity 1 — Ask about abilities', 'Activity 2 — Exchange robot information'],
+      'objectives': 'Pupils ask and answer three ability questions and identify two details from supported '
+                    'spoken sentences.',
+      'criteria': 'Three understandable two-way ability exchanges and two correct listening-detail responses.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 93: {'pin': '349fdba3b8f1bbec60978a825754b990dbea6129a0ca50e8cb2b2726c8e7ba66',
+      'steps': [['1. Teacher models slowly blending hat and placing a counter for each spoken sound when '
+                 'segmenting it.',
+                 '2. Pupils blend and segment a practice word without naming letters.'],
+                ['1. Teacher introduces leg, can and step; demonstrates keeping /s/ and /t/ separate before '
+                 'the vowel.',
+                 '2. Pupils blend the four printed words and segment the same spoken words using counters.'],
+                ['1. Teacher shows the four printed cards for blending, then hides the print and says the '
+                 'words in a different order for segmenting.',
+                 '2. Pupils read four blends and say four sound sequences. Teacher records blending and '
+                 'segmentation separately.']],
+      'prior': 'Original sound cards: hat /h/ /æ/ /t/; leg /l/ /e/ /ɡ/; can /k/ /æ/ /n/; step /s/ /t/ /e/ /p/. '
+               'Use one counter per phoneme, including the two separate sounds at the start of step.',
+      'diff': 'Support: Move counters one by one and use a finger sweep. Extend: Blend a fresh CCVC word such '
+              'as stop.',
+      'materials': 'Four original picture/word cards, three- and four-box strips and counters.',
+      'titles': ['Activity 1 — Model blending and segmenting', 'Activity 2 — Blend and segment four words']},
+ 94: {'pin': '9cd3917086208bb5ea03f16d75bf82e112ff41c0c38465a380235ead2f052890',
+      'steps': [['1. Teacher models writing a short instruction with an action verb and reading a partner’s '
+                 'printed card before performing it.',
+                 '2. Pupils read one practice card and mime its action; identify a clear starting verb.'],
+                ['1. Teacher gives three action prompts and organises a card exchange, asking pupils not to '
+                 'read the card aloud for their partner.',
+                 '2. Pupils write three original simple instructions, exchange them, then independently read '
+                 'and perform two received cards.'],
+                ['1. Teacher checks whether all three messages are understandable and observes that both '
+                 'actions follow the written clues.',
+                 '2. Pupils submit their instructions and demonstrate two read actions. Teacher records '
+                 'writing and game reading separately.']],
+      'prior': 'Original action cards: touch your head, raise your arms, turn around, clap your hands. Game: '
+               'silently read a partner’s card and perform the action; use safe seated choices if needed.',
+      'diff': 'Support: Use verb cards and allow gestures while seated. Extend: Write an instruction with one '
+              'extra action or body detail.',
+      'materials': 'Original robot action cards, writing slips, exercise books and safe space for a short '
+                   'game.',
+      'titles': ['Activity 1 — Write action cards', 'Activity 2 — Read and play the action game']},
+ 95: {'pin': '05bc9dbf4190c8bbed95b83b895801209d54ec2bac24ad32c2a772edf2de9065',
+      'steps': [['1. Teacher taps a new beat, models changing a design detail and gives an example of a '
+                 'descriptive phrase outside the chant.',
+                 '2. Pupils pick two features for their imagined robot and try a new rhythm or line.'],
+                ['1. Teacher helps pairs plan four lines using their own colours, numbers or actions, then '
+                 'sets up a short design-description exchange.',
+                 '2. Pupils compose and rehearse their four lines and practise two standalone descriptions of '
+                 'the pictured robot.'],
+                ['1. Teacher hears each learner’s original four-line contribution and two independent spoken '
+                 'descriptions, not merely repeated chant lines.',
+                 '2. Pupils deliver the chant and describe two robot features. Teacher separates creative and '
+                 'spoken-description evidence.']],
+      'prior': 'Original two-line model: ‘One round eye goes blink, blink, blink. / Two silver hands go clink, '
+               'clink, clink.’ Use four new lines about a robot design, plus two separately phrased '
+               'robot-feature descriptions.',
+      'diff': 'Support: Use line starters and contrasting picture choices. Extend: Add a steady '
+              'call-and-response line for an audience.',
+      'materials': 'Original model, robot-building cards and a four-line chant strip.',
+      'titles': ['Activity 1 — Give rhythm to a design', 'Activity 2 — Compose and describe a robot']},
+ 96: {'pin': 'dcc645737f6191fa0f8589ec6fa54f9d260ea9decc890ea0836f95f955f12e08',
+      'steps': [['1. Teacher introduces the p.96 animal pictures and models a can-question with a full answer. '
+                 'Plays/sings the course song where available.',
+                 '2. Pupils listen, point to a matching animal and practise one question with a relevant '
+                 'reply.'],
+                ['1. Teacher reads five original action sentences in mixed order with p.96 picture support; '
+                 'then forms pairs to ask about two animal abilities.',
+                 '2. Pupils match five details and take turns asking and answering two ability questions about '
+                 'the pictured animals.'],
+                ['1. Teacher checks four of five listening matches and observes each pupil asking and '
+                 'answering two intelligible questions.',
+                 '2. Pupils submit picture choices and take both roles in two exchanges. Teacher records '
+                 'listening and oral results separately.']],
+      'prior': 'SB p.96 features an animal-ability song and asks pupils to say what the animals can do. '
+               'Original listening prompts: bird sings; dolphin swims; kangaroo jumps high; cheetah runs; '
+               'ladybird crawls. Use the p.96 pictures, not a robot body quiz.',
+      'diff': 'Support: Present two pictures and use a can-question starter. Extend: Include one negative '
+              'answer that matches the picture.',
+      'materials': 'SB p.96 Activities 1–2, five animal/action pictures and two oral question prompts.',
+      'opening': '1. Teacher: Show the animal pictures on SB p.96 and invite pupils to name one animal.\n'
+                 '2. Pupils: Point to one animal and predict what it can do.',
+      'closure': '1. Teacher: Ask which pictured animal can do a named action.\n'
+                 '2. Pupils: Choose an animal and say one sentence about its ability.',
+      'titles': ['Activity 1 — Listen to animal abilities',
+                 'Activity 2 — Match details and exchange questions'],
+      'objectives': 'Pupils find four of five details about animal abilities in supported spoken sentences and '
+                    'take both roles in two ability exchanges.',
+      'criteria': 'At least four correct listening matches and two intelligible questions with two relevant '
+                  'replies.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'}})
+
 def _parse(native, year, *, lesson=None):
     try:
         from docx import Document
