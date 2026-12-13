@@ -1310,7 +1310,7 @@ _Y6_STAGE_014_017 = {14: ('Guru perlihatkan contoh Si Cilik Koi dan jelaskan bez
  16: ('Guru demonstrasi cara melekatkan komponen ikan pada model beroda yang disediakan.',
       'Murid semak komponen prapotong dan rujuk lakaran sebelum mewarna tapak.',
       'Murid cat tapak dan cantum bahagian ikan daripada tiub kad serta bentuk prapotong.',
-      'Murid lekatkan ikan pada model dan putar roda perlahan dengan bantuan guru.',
+      'Murid lekatkan ikan pada paksi licin prasiap dan putar roda perlahan dengan bantuan guru.',
       'Guru semak tapak stabil, ruang putaran lapang dan bentuk ikan dapat dikenali.',
       'Murid tunjuk satu bahagian yang perlu dikemas dan ceritakan pembaikannya.'),
  17: ('Guru tunjuk contoh gambar karya dan kapsyen yang menerangkan bentuk serta fungsi roda.',
