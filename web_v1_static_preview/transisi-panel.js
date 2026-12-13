@@ -9,6 +9,58 @@
   if (!seed || !phase || !theme || !lesson || !results || !packageList) return;
   let data;
   try { data = JSON.parse(seed.textContent); } catch (_) { return; }
+  if (data.edition === "sk-133") {
+    if (!Array.isArray(data.rows) || data.rows.length !== 133 || !Array.isArray(data.resources)) return;
+    const base="/transisi-tahun-1/sk-133";
+    document.querySelector('label[for="transisi-panel-phase"]').textContent="Minggu / fasa";
+    document.querySelector('label[for="transisi-panel-theme"]').textContent="Subjek";
+    document.querySelector('label[for="transisi-panel-lesson"]').textContent="Nombor PdP";
+    const suffix=data.preview ? "?edisi=semakan" : "";
+    const part=(label,href)=>{const a=document.createElement("a");a.textContent=label;a.href=href;return a;};
+    for(const [label,href] of data.resources){
+      if(typeof href==="string"&&href.startsWith(base+"/bahan/"))packageList.append(part(label,href));
+    }
+    const weeks=[1,2,3,4];
+    function fill(node,items){node.replaceChildren(...items.map(([k,v])=>new Option(k,v)));}
+    function change(w,s,k,record){
+      w=weeks.includes(Number(w)) ? Number(w) : 1;
+      const available=data.rows.filter(x=>x.week===w);
+      const subjects=[...new Set(available.map(x=>x.subject))];
+      if(!subjects.includes(s))s="";
+      const rows=s ? available.filter(x=>x.subject===s) : [];
+      const row=rows.find(x=>x.id===k);
+      fill(phase,weeks.map(x=>["Minggu "+x+" · "+(x<3?"Penyesuaian":"Kesediaan"),String(x)]));
+      phase.value=String(w);
+      fill(theme,[["Pilih subjek",""],...subjects.map(x=>[x,x])]);theme.value=s;
+      fill(lesson,[["Pilih PdP",""],...rows.map(x=>["PdP "+String(x.pdp).padStart(2,"0")+" · "+x.title,x.id])]);
+      lesson.disabled=!s;lesson.value=row?.id||"";
+      results.replaceChildren();
+      if(row){
+        const msg=document.createElement("p");
+        msg.textContent=row.title+" · 30 minit · Modul murid hlm. "+row.page;
+        const actions=document.createElement("div");actions.className="transisi-panel-actions";
+        const url=base+"/pdp/"+encodeURIComponent(row.id);
+        actions.append(part("Muat turun RPH Word",url+"/word"+suffix),part("Muat turun RPH PDF",url+"/pdf"+suffix));
+        results.append(msg,actions);
+      }else{
+        const msg=document.createElement("p");msg.textContent="Pilih subjek dan nombor PdP untuk melihat RPH.";results.append(msg);
+      }
+      if(record){
+        const q=new URLSearchParams({minggu:String(w)});
+        if(s)q.set("subjek",s);if(row)q.set("pdp",row.id);if(data.preview)q.set("edisi","semakan");
+        const addr="/menu/transisi-tahun-1?"+q;
+        if(location.pathname+location.search!==addr)history.pushState(null,"",addr);
+      }
+    }
+    phase.addEventListener("change",()=>change(phase.value,"","",true));
+    theme.addEventListener("change",()=>change(phase.value,theme.value,"",true));
+    lesson.addEventListener("change",()=>change(phase.value,theme.value,lesson.value,true));
+    window.cikgulajuTransisiPanelLoad=()=>{
+      const q=new URLSearchParams(location.search);change(q.get("minggu"),q.get("subjek"),q.get("pdp"),false);
+    };
+    window.cikgulajuTransisiPanelLoad();
+    return;
+  }
   if (!Array.isArray(data.rows) || !Array.isArray(data.phases) || !data.phases.length) return;
   if (data.menu !== "/menu/transisi-tahun-1" || data.download !== "/transisi-tahun-1/muat-turun-pdp") return;
   function make(tag, text, cls) {
@@ -81,3 +133,4 @@
     choose(query.get("fasa"), query.get("tema"), query.get("tajuk"), false);
   };
 })();
+

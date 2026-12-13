@@ -209,6 +209,8 @@ def install(app, check_admin=None, check_paid=None):
     def live():
         return os.environ.get(LIVE_FLAG) == "1"
     bp = Blueprint("transisi_review", __name__)
+    from web import transisi_sk_133 as sk133
+    sk133.register(bp, paid, check)
     def authorised():
         if live():
             return paid()
@@ -244,6 +246,8 @@ def install(app, check_admin=None, check_paid=None):
 
     @bp.get(BASE)
     def menu():
+        if not request.args and live() and authorised() == 200 and sk133.published():
+            return redirect(PANEL_PATH)
         started = perf_counter()
         root, rows = context()
         checked = perf_counter()
@@ -334,6 +338,8 @@ def install(app, check_admin=None, check_paid=None):
         original = make_response(source(*args, **kwargs))
         if request.method != "GET" or original.status_code != 200 or authorised() != 200:
             return original
+        sk_preview = request.args.get("edisi") == "semakan" and check() == 200
+        sk_ready = live() and (sk_preview or sk133.published())
         try:
             if live():
                 rows, assets = _release_manifest()
@@ -358,10 +364,12 @@ def install(app, check_admin=None, check_paid=None):
                         "file", "phase", "theme", "title", "minutes", "worksheets", "templates", "pdp_no")},
                         "parts": _parts(x)} for x in rows.values()],
                 }
+                if sk_ready:
+                    panel_data = sk133.panel(preview=sk_preview)
                 payload = (
                     '<script type="application/json" id="transisi-panel-data">'
                     + str(htmlsafe_json_dumps(panel_data, separators=(",", ":")))
-                    + '</script><script src="/assets/transisi-panel.js?v=pdp-20261208" defer></script>'
+                    + '</script><script src="/assets/transisi-panel.js?v=sk133-20261213" defer></script>'
                 )
                 page = old.replace(anchor, PANEL_LINK + anchor, 1)
                 page = page.replace("</body>", payload + "</body>", 1)
@@ -374,3 +382,4 @@ def install(app, check_admin=None, check_paid=None):
             original.headers["Cache-Control"]="private, no-store"
         return original
     app.view_functions["preview"] = preview_with_menu
+
