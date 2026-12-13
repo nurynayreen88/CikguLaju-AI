@@ -62,7 +62,7 @@ class Flow(unittest.TestCase):
             return io.BytesIO(b'PK-test')
         for name,value in [('_auth',mock_auth),('allowed_admin_ids',lambda:{99}),('_rest',mock_rest),
             ('_receipt',mock_receipt),('_rakan_receipt_exists',lambda conf,digest:digest in self.rakan_existing),
-            ('_source',lambda route,expect:(QR,'image/png')),('_download_file',mock_download)]:
+            ('_source',lambda route,expect:(QR,'image/png')),('_pin',lambda:{'object':'test.zip'}),('_delivery_pin',lambda:{'name':'test.zip','bytes':7}),('_download_file',mock_download)]:
             p=patch.object(sale,name,value);p.start();self.addCleanup(p.stop)
     def upload(self,payload=PROOF,headers=ORIGIN,extra=None):
         d={'receipt':(io.BytesIO(payload),'receipt.pdf'),**(extra or {})}
@@ -70,14 +70,24 @@ class Flow(unittest.TestCase):
     def review(self,row,decision='approved',bankref='ref-987654',**override):
         return self.client.post(BASE+'/admin/'+row['id']+'/semak',headers=ORIGIN,
            data={'decision':decision,'bank_ref':bankref,'proof':row['receipt_sha'],'confirm':'1',**override})
+    def assert_zip_button(self, *, available):
+        res = self.client.get(BASE)
+        html = res.get_data(as_text=True)
+        self.assertNotRegex(html, r'<a[^>]*?href="[^"]+/zip/muat-turun"')
+        self.assertEqual(html.count('>ZIP Bahan Transisi</span>'), int(available))
+        self.assertEqual(html.count('aria-label="Muat Turun ZIP Bahan Transisi">Muat Turun</button>'), int(available))
+        self.assertEqual(html.count('method="get" action="' + BASE + '/muat-turun"'), int(available))
+
     def test_guest_ineligible_and_partner_bypass_checkout(self):
         self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,401)
         self.actor=12
         self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,403)
         self.assertIn(b'RM10 sekali bayar',self.client.get(BASE).data)
+        self.assert_zip_button(available=False)
         self.assertEqual(self.client.get(BASE+'/qr').status_code,200)
         self.actor=44
         self.assertIn(b'Tiada caj tambahan',self.client.get(BASE).data)
+        self.assert_zip_button(available=True)
         self.assertNotIn(b'Hantar resit',self.client.get(BASE).data)
         self.assertEqual(self.client.get(BASE+'/qr').status_code,409)
         self.assertEqual(self.upload().status_code,303)
@@ -89,6 +99,7 @@ class Flow(unittest.TestCase):
         self.assertEqual(self.upload(extra={'amount':'1'}).status_code,400)
         self.assertEqual(self.upload().status_code,303)
         row=self.rows[0]
+        self.assert_zip_button(available=False)
         self.assertEqual((row['status'],row['amount_sen'],row['sku']),('pending',1000,sale.SKU))
         self.assertEqual(self.client.get(BASE+'/muat-turun').status_code,403)
         self.assertEqual(self.client.get(BASE+'/admin').status_code,403)
@@ -110,6 +121,7 @@ class Flow(unittest.TestCase):
         self.actor=12
         self.assertEqual(self.client.get(BASE+'/muat-turun').data,b'PK-test')
         self.assertNotIn(b'Rakan Pembangun sudah aktif',self.client.get(BASE).data)
+        self.assert_zip_button(available=True)
     def test_disable_sales_gate_still_respects_partner_and_approved_grants(self):
         self.actor=15
         self.rakan_existing.add(hashlib.sha256(PROOF).hexdigest())
