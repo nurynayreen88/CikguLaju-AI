@@ -291,10 +291,54 @@
   approve.addEventListener("click", () => void review("approved"));
   reject.addEventListener("click", () => void review("rejected"));
   filter.addEventListener("change", () => { page = 0; void load(); });
-  get("admin-payment-refresh").addEventListener("click", () => { page = 0; void load(); });
+  get("admin-payment-refresh").addEventListener("click", () => {
+    void window.cikgulajuPaymentsAdminLoad(); window.cikgulajuAdminNotificationsRefresh?.();
+  });
   previous.addEventListener("click", () => { if (page > 0) page--; void load(); });
   next.addEventListener("click", () => { page++; void load(); });
-  window.cikgulajuPaymentsAdminLoad = () => { page = 0; return load(); };
+  let zipRevision=0;
+  const zipStatus=get("admin-transisi-review-status"),zipContent=get("admin-transisi-review-content");
+  const zipURL="/transisi-tahun-1/zip/admin";
+  async function loadZip(){
+    if(!zipStatus||!zipContent||tab.hidden)return;
+    const ticket=++zipRevision;
+    zipStatus.textContent="Memuatkan resit ZIP Transisi…";
+    try{
+      const res=await fetch(zipURL,options);
+      if(!res.ok)throw Error("Senarai resit ZIP Transisi belum tersedia.");
+      const doc=new DOMParser().parseFromString(await res.text(),"text/html");
+      const entries=doc.getElementById("transisi-zip-review-list");
+      if(!entries)throw Error("Senarai resit ZIP Transisi belum tersedia.");
+      if(ticket!==zipRevision)return;
+      zipContent.replaceChildren(document.importNode(entries,true));
+      zipStatus.textContent="";
+      for(const form of zipContent.querySelectorAll("form")){
+        form.addEventListener("submit",async event=>{
+          event.preventDefault();
+          const pressed=event.submitter;
+          if(!pressed||pressed.disabled)return;
+          const address=new URL(form.action,location.href);
+          if(address.origin!==location.origin||!new RegExp("^"+zipURL+"/[a-f0-9-]{36}/semak$").test(address.pathname))return;
+          const body=new URLSearchParams(new FormData(form,pressed));
+          const controls=[...form.querySelectorAll('button')];
+          controls.forEach(b=>b.disabled=true);
+          zipStatus.textContent="Menyimpan keputusan…";
+          try{
+            const answer=await fetch(address,{credentials:"same-origin",cache:"no-store",method:"POST",body});
+            if(!answer.ok){
+              const problem=new DOMParser().parseFromString(await answer.text(),"text/html").querySelector('[role="alert"]');
+              throw Error(problem?.textContent||"Keputusan belum dapat disahkan. Semak status sebelum cuba semula.");
+            }
+            await loadZip();
+            window.cikgulajuAdminNotificationsRefresh?.();
+            zipStatus.textContent=pressed.value==="approved"?"Bayaran ZIP disahkan.":"Resit ZIP ditolak.";
+          }catch(e){zipStatus.textContent=e.message;}
+          finally{controls.forEach(b=>b.disabled=false);}
+        });
+      }
+    }catch(err){if(ticket===zipRevision)zipStatus.textContent=err.message;}
+  }
+  window.cikgulajuPaymentsAdminLoad = () => { page = 0; return Promise.allSettled([load(),loadZip()]); };
   window.cikgulajuOpenPaymentsAdmin = async () => {
     await window.cikgulajuAdminInit?.();
     if (!tab.hidden) {
@@ -589,7 +633,7 @@
     badge=get("admin-notify-count"),label=get("admin-notify-label"),
     toast=get("web-admin-alert"),toastText=get("web-admin-alert-text");
   if(!top||!tab||!view||!workspace||!list||!status||!more||!refresh||!badge||!label||!toast)return;
-  let loading=false,repeat=false,offset=0,total=0,initialized=false;
+  let loading=false,repeat=false,offset=0,total=0,zipPending=0,initialized=false;
   const types={
     chat:{icon:"💬",title:"Chat pengguna belum dibaca",action:"Buka Chat",section:"chat"},
     payment:{icon:"💳",title:"Bayaran menunggu pengesahan",action:"Semak Bayaran",section:"payment"},
@@ -599,12 +643,13 @@
   const counts={chat:"admin-notify-chat",payment:"admin-notify-payment",
     feedback:"admin-notify-feedback",affiliate:"admin-notify-affiliate"};
   function syncAlert(){
-    const active=total>0;
+    const count=total+zipPending;
+    const active=count>0;
     top.classList.toggle("has-notifications",active);
     badge.hidden=label.hidden=!active;
-    badge.textContent=total>99?"99+":String(total);
+    badge.textContent=count>99?"99+":String(count);
     toast.hidden=!active||top.open||workspace.hidden||top.hidden;
-    toastText.textContent=total+" perkara memerlukan tindakan admin";
+    toastText.textContent=(count>99?"99+":count)+" perkara memerlukan tindakan admin";
   }
   function itemNode(item){
     const type=types[item.kind];
@@ -633,6 +678,27 @@
     row.append(details,open);
     return row;
   }
+  async function readTransisiNotice(){
+    try{
+      const res=await fetch("/transisi-tahun-1/zip/admin/pending-count",{
+        credentials:"same-origin",cache:"no-store",redirect:"error",signal:AbortSignal.timeout(3500)});
+      if(!res.ok)return null;
+      const data=await res.json();
+      return Number.isInteger(data.pending)&&data.pending>=0&&data.pending<=100?data.pending:null;
+    }catch(_){return null;}
+  }
+  function paintTransisiNotice(){
+    const zipCount=get("admin-notify-transisi");
+    if(zipCount)zipCount.textContent=zipPending>99?"99+":String(zipPending);
+    if(!zipPending)return;
+    const li=document.createElement("li"),info=document.createElement("div");
+    const title=document.createElement("strong");title.textContent="ZIP Transisi menunggu semakan";
+    const text=document.createElement("p");text.textContent=(zipPending>99?"99+":zipPending)+" resit ZIP Transisi perlu disemak.";
+    info.append(title,text);
+    const open=document.createElement("button");open.type="button";open.textContent="Semak Resit ZIP Transisi";
+    open.addEventListener("click",()=>void window.cikgulajuOpenAdminSection?.("transisi"));
+    li.append(info,open);list.append(li);
+  }
   async function load(reset=true){
     if(top.hidden||workspace.hidden||document.hidden)return;
     if(loading){if(reset)repeat=true;return;}
@@ -641,8 +707,11 @@
     const wanted=reset?0:offset;
     if(reset)status.textContent="Menyemak semua notifikasi…";
     try{
-      const res=await fetch("/api/web/admin/notifications?offset="+wanted,
-        {credentials:"same-origin",cache:"no-store",redirect:"error"});
+      const [res,zipNow]=await Promise.all([
+        fetch("/api/web/admin/notifications?offset="+wanted,
+          {credentials:"same-origin",cache:"no-store",redirect:"error"}),
+        reset?readTransisiNotice():null
+      ]);
       if(res.status===401||res.status===403){
         top.open=false;top.hidden=true;tab.hidden=true;
         throw Error("Sesi admin sudah tamat. Sila log masuk semula.");
@@ -652,7 +721,7 @@
       if(!Array.isArray(data.items)||!data.counts||
          !Number.isSafeInteger(data.total)||typeof data.more!=="boolean")
         throw Error("Format notifikasi tidak lengkap.");
-      if(reset){offset=0;list.replaceChildren();}
+      if(reset){offset=0;list.replaceChildren();if(zipNow!==null)zipPending=zipNow;paintTransisiNotice();}
       for(const item of data.items){
         const node=itemNode(item);
         if(node)list.append(node);
@@ -668,9 +737,10 @@
         newToday.toLocaleString("ms-MY"):"—";
       more.hidden=!data.more;
       syncAlert();
-      status.textContent=total===0?"Tiada perkara menunggu tindakan admin.":
-        "Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
-        total.toLocaleString("ms-MY")+" perkara yang masih memerlukan tindakan.";
+      status.textContent=(total+zipPending)===0?"Tiada perkara menunggu tindakan admin.":
+        (total>0?"Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
+        total.toLocaleString("ms-MY")+" notifikasi lain. ":"")+
+        (zipPending>0?"Resit ZIP Transisi menunggu semakan.":"");
     }catch(error){
       status.textContent=error.message||"Notifikasi belum dapat dimuatkan.";
       if(reset&&offset===0)list.replaceChildren();
@@ -694,6 +764,9 @@
       if(id&&typeof window.cikgulajuOpenAdminChat==="function")
         return window.cikgulajuOpenAdminChat(String(id));
       destination=get("web-chat-admin-heading");
+    }else if(kind==="transisi"){
+      await window.cikgulajuPaymentsAdminLoad?.();
+      destination=get("admin-transisi-orders");
     }else if(kind==="payment"){
       get("admin-payment-filter").value="pending";
       await window.cikgulajuPaymentsAdminLoad?.();

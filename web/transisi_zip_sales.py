@@ -15,7 +15,7 @@ from urllib.parse import urlencode
 from urllib.request import Request, HTTPSHandler, build_opener
 from uuid import UUID, uuid4
 
-from flask import Blueprint, abort, redirect, render_template_string, request, send_file, url_for, Response
+from flask import Blueprint, abort, jsonify, redirect, render_template_string, request, send_file, url_for, Response
 from web.admin_usage_web import allowed_admin_ids
 from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import NoRedirect, ProfileUnavailable
@@ -237,11 +237,12 @@ section,article{background:#fff;border:1px solid #cce7e0;border-radius:12px;marg
 input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}button,.btn{background:#126959;color:#fff;font:inherit;font-weight:700;border:0;border-radius:8px;padding:10px 13px;display:inline-block;text-decoration:none;cursor:pointer}
 .notice{background:#e4f4ee;padding:12px;border-radius:8px}.warn{background:#fff0de}.muted{color:#536e72}a:focus-visible,button:focus-visible{outline:3px solid #eab849;outline-offset:2px}
 </style>
-<main><a href="/menu/transisi-tahun-1">Kembali ke Transisi Tahun 1</a><h1>{{title}}</h1>
+<main>{% if admin %}<a href="/menu/pusat-admin">Kembali ke Pusat Admin</a>{% else %}<a href="/menu/transisi-tahun-1">Kembali ke Transisi Tahun 1</a>{% endif %}<h1>{{title}}</h1>
 {% if message %}<p class="notice warn" role="alert">{{message}}</p>{% endif %}
 {% if admin %}
 <p>Semakan ZIP Transisi sahaja. Kelulusan tidak mengaktifkan Rakan Pembangun. Padankan transaksi dengan amaun RM10.</p>
 <p><a href="{{url_for('transisi_zip_sales.qr_preview')}}">Semak QR bersama (pratonton admin)</a></p>
+<section id="transisi-zip-review-list">
 {% if not ready %}<p class="notice">Senarai semakan belum dibuka.</p>{% endif %}
 {% for order in orders %}
 <article><h2>Resit menunggu semakan</h2><p>Pesanan {{order.id}} · akaun {{order.buyer_id}} · RM10.00</p>
@@ -255,6 +256,7 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 <button name="decision" value="rejected" type="submit">Tolak resit</button>
 </form></article>
 {% else %}{% if ready %}<p>Tiada resit ZIP Transisi menunggu semakan.</p>{% endif %}{% endfor %}
+</section>
 {% else %}
 <section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
 <p>Modul murid, 133 RPH, panduan guru, BBM cetak dan kertas kerja dalam satu fail ZIP.</p>
@@ -379,6 +381,20 @@ def download():
     response.content_length=pin['bytes']
     response.call_on_close(file.close)
     return response
+
+@bp.get(HOME+'/admin/pending-count')
+def admin_pending_count():
+    conf,_uid=gate(admin=True)
+    if request.args:
+        abort(400)
+    if not ready():
+        return jsonify(pending=0,capped=False)
+    try:
+        rows=_rest(conf,'GET',{'select':'id','sku':'eq.'+SKU,
+                               'status':'eq.pending','limit':'101'})
+    except ProfileUnavailable:
+        return jsonify(error='Notifikasi ZIP Transisi belum tersedia.'),503
+    return jsonify(pending=min(100,len(rows)),capped=len(rows)>100)
 
 @bp.get(HOME+'/admin')
 def admin_home():

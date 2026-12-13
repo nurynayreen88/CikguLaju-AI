@@ -36,73 +36,72 @@ def validate(payload):
 
 
 def word(raw, fields):
-    """Update the exact labelled blanks without replacing styled paragraphs."""
-    from docx import Document
-    from docx.shared import Pt
+    """Fill only the four known Word text slots; preserve all other OOXML bytes."""
+    from xml.sax.saxutils import escape, unescape
+    from zipfile import ZipFile
 
-    document = Document(BytesIO(raw))
-    tables = document.tables[:2]
-    seen, paired_runs, standalone = set(), [], []
     label_pattern = r"Kelas:|Tarikh:|Masa:|Bil(?:\.|angan)\s*murid:"
-    alternatives = re.compile(
-        rf"(?P<label>{label_pattern})\s*(?P<blank>_{{2,}})", re.IGNORECASE)
-    single = re.compile(label_pattern, re.IGNORECASE)
+    alternatives = re.compile(rf"(?P<label>{label_pattern})\s*(?P<blank>_{{2,}})", re.I)
+    single = re.compile(label_pattern,re.I)
+    text_node = re.compile(r'(<w:t(?:\s[^>]*)?>)([^<]*)(</w:t>)')
+    cell = re.compile(r'<w:tc(?:\s[^>]*)?>.*?</w:tc>',re.S)
+    seen=set()
 
     def canonical(label):
-        folded = " ".join(label.casefold().split())
+        folded=" ".join(label.casefold().split())
         return LABELS[-1] if folded.startswith("bil") else folded.capitalize()
 
     def register(label):
-        key = canonical(label)
+        key=canonical(label)
         if key in seen:
             raise ValueError("Ruang maklumat kelas berganda.")
         seen.add(key)
         return key
 
-    cells = {}
-    for table in tables:
-        for row in table.rows[:4]:
-            cells.update({x._tc: x for x in row.cells})
-    for cell in cells.values():
-        is_metadata_cell = any(p.text.strip().casefold() in
-                               ("maklumat kelas", "maklumat pdp")
-                               for p in cell.paragraphs)
-        for paragraph in cell.paragraphs:
-            label = paragraph.text.strip()
-            # Support conventional house cells where each label has its own
-            # editable line rather than a literal underline placeholder.
-            if is_metadata_cell and single.fullmatch(label):
-                standalone.append((paragraph, register(label)))
-                continue
-            for run in paragraph.runs:
-                found = list(alternatives.finditer(run.text))
-                for match in found:
-                    register(match.group("label"))
-                if found:
-                    paired_runs.append(run)
+    def replace_cell(entry):
+        portion=entry.group(0)
+        meta=any(unescape(node.group(2)).strip().casefold() in
+                 ("maklumat kelas","maklumat pdp") for node in text_node.finditer(portion))
+        def change(node):
+            value=unescape(node.group(2))
+            clean=value.strip()
+            if meta and single.fullmatch(clean):
+                chosen=fields[register(clean)]
+                revised=value+" "+chosen if chosen else value
+            else:
+                def substitute(match):
+                    key=register(match.group("label"))
+                    chosen=fields[key]
+                    return (match.group("label")+" "+chosen) if chosen else match.group(0)
+                revised=alternatives.sub(substitute,value)
+            if revised==value:
+                return node.group(0)
+            if fields["Kelas:"] and len(revised)>48 and "Kelas:" in revised and "Tarikh:" in revised:
+                parts=re.split(r" +(?=Tarikh:)",revised,maxsplit=1)
+                if len(parts)==2:
+                    return node.group(1)+escape(parts[0])+node.group(3)+"<w:br/>"+node.group(1)+escape(parts[1])+node.group(3)
+            return node.group(1)+escape(revised)+node.group(3)
+        return text_node.sub(change,portion)
 
-    if seen != set(LABELS):
-        raise ValueError("Ruang maklumat kelas tidak sepadan dengan templat.")
-
-    # Keep a long class on its own line rather than leave a lone date
-    # beneath its label. Preserve the source font unless the class alone is wide.
-    for run in paired_runs:
-        after = alternatives.sub(lambda match:
-            match.group("label") + " " + (
-                fields[canonical(match.group("label"))] or match.group("blank")), run.text)
-        if after != run.text:
-            if fields["Kelas:"] and len(after) > 48 and "Tarikh:" in after:
-                after = re.sub(r" +(?=Tarikh:)", "\n", after, count=1)
-                if len(fields["Kelas:"]) > 34:
-                    run.font.size = Pt(8.5)
-            run.text = after
-    for paragraph, key in standalone:
-        if fields[key]:
-            last = paragraph.runs[-1]
-            last.text += " " + fields[key]
-    out = BytesIO()
-    document.save(out)
-    return out.getvalue()
+    buf=BytesIO()
+    with ZipFile(BytesIO(raw)) as archive:
+        info=archive.getinfo("word/document.xml")
+        if info.file_size>2_000_000:
+            raise ValueError("Templat RPH terlalu besar.")
+        xml=archive.read(info).decode("utf-8")
+        first_table=re.search(r'<w:tbl(?:\s[^>]*)?>.*?</w:tbl>',xml,re.S)
+        if not first_table:
+            raise ValueError("Ruang maklumat kelas tidak sepadan dengan templat.")
+        replacement=cell.sub(replace_cell,first_table.group(0))
+        if seen!=set(LABELS):
+            raise ValueError("Ruang maklumat kelas tidak sepadan dengan templat.")
+        if replacement==first_table.group(0):
+            return raw
+        xml=xml[:first_table.start()]+replacement+xml[first_table.end():]
+        with ZipFile(buf,"w") as out:
+            for member in archive.infolist():
+                out.writestr(member,xml.encode("utf-8") if member.filename==info.filename else archive.read(member))
+    return buf.getvalue()
 
 
 def pdf(custom_word, fields, converter=None):
