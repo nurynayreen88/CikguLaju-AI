@@ -297,13 +297,12 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 </form>
 {% else %}<p class="notice" role="status">Jualan ZIP Transisi belum dibuka. Jangan buat bayaran lagi.</p>{% endif %}
 </section>
-{% if can_review %}<p><a href="{{url_for('transisi_zip_sales.admin_home')}}">Semak resit ZIP Transisi (admin)</a></p>{% endif %}
 {% endif %}</main></html>'''
 
-def view(title,*,order=None,partner=False,can_review=False,admin=False,orders=(),message='',code=200,zip_status='pending',zip_page=0,zip_more=False):
+def view(title,*,order=None,partner=False,admin=False,orders=(),message='',code=200,zip_status='pending',zip_page=0,zip_more=False):
     nonce=token_urlsafe(24)
     html=render_template_string(BASE_PAGE,title=title,nonce=nonce,order=order,
-      partner=partner,can_review=can_review,admin=admin,orders=orders,message=message,selling=open_sales(),ready=ready(),zip_status=zip_status,
+      partner=partner,admin=admin,orders=orders,message=message,selling=open_sales(),ready=ready(),zip_status=zip_status,
       zip_status_labels=ZIP_STATUS,zip_page=zip_page,zip_more=zip_more)
     ans=Response(html,code,mimetype='text/html')
     ans.headers['Content-Security-Policy']=f"default-src 'none'; style-src 'nonce-{nonce}'; img-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
@@ -318,7 +317,7 @@ def home():
         try:order=_buyer_order(conf,uid)
         except ProfileUnavailable:
             return view('Bayaran ZIP Transisi',message='Status belum dapat disemak. Jangan buat bayaran dahulu.',code=503)
-    return view('Bayaran ZIP Transisi',order=order,partner=partner,can_review=uid in allowed_admin_ids())
+    return view('Bayaran ZIP Transisi',order=order,partner=partner)
 
 @bp.get(HOME+'/qr')
 def qr():
