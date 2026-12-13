@@ -96,6 +96,8 @@ def _parse_reviewed_y2_grid(doc, lesson):
         for item in (title, *pair)
     )
     hdr["Prior Knowledge"] = recipe["prior"]
+    if "materials" in recipe:
+        hdr["Teaching and Learning Materials"] = recipe["materials"]
     if "objectives" in recipe:
         hdr["Learning Objectives"] = recipe["objectives"]
         hdr["Success Criteria"] = recipe["criteria"]
@@ -569,6 +571,137 @@ _Y2_EDITORIAL.update({19: {'pin': '4eead312efcc1dd4a34296b0967b7f94dc61addd18d57
                     'find, list and group four words.',
       'criteria': 'Four meaningful entries with capitals and full stops; four dictionary words located, '
                   'listed and grouped, with two answers supported by a classmate’s poster.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'}})
+
+_Y2_EDITORIAL.update({25: {'pin': '96db8c9accdf2d66a28cbcf283a9f2db51b5dc1ca995aa3633f905e46a9dffae',
+      'steps': [['1. Teacher names the four activities, reads the original rhyme twice and models opening a '
+                 'book with two hands for the first line.',
+                 '2. Pupils choose a gesture for each line and rehearse without needing to recite the words.'],
+                ['1. Teacher rereads the rhyme with natural rhythm, varying which pupil leads the gesture and '
+                 'giving time to choose.',
+                 '2. Pupils respond by mime or picture choice. Partners swap leader and follower, then try a '
+                 'new gesture for one line.'],
+                ['1. Teacher reads the full prompts ‘On Tuesday, I draw a tree’ and ‘On Sunday, I go '
+                 'swimming’, with activity pictures but no written prompts.',
+                 '2. Pupils show three independent rhyme responses and select the main idea of both sentences. '
+                 'Teacher records the two results separately.']],
+      'prior': 'Original teaching rhyme, Free-Time Days: Monday, Monday, read with me. / Tuesday, Tuesday, '
+               'draw a tree. / Saturday, Saturday, ride my bike. / Sunday, Sunday, swim with me! Use book, '
+               'tree, bicycle and swimming pictures.',
+      'diff': 'Support: Rehearse with two picture choices, then offer four during the rhyme. Extend: Create a '
+              'different gesture for one line and show it to the group.',
+      'materials': 'Board, teacher-created rhyme and four pictures: book, tree, bicycle and swimming.'},
+ 26: {'pin': '55c163321c5831ae93180a476e2fe00a24298c0ed0963390abc730afb275c817',
+      'steps': [['1. Teacher points to the eight places in the SB p.70 picture and plays Track 35 or names the '
+                 'places. Use Track 36 for chant rehearsal, if available.',
+                 '2. Pupils point and repeat, then listen to the whole example ‘The family eats here’ and '
+                 'select the dining room.'],
+                ['1. Teacher reads original clue sentences for the remaining places, using the picture, not '
+                 'displaying the words. Model a label and cover it before pupils write.',
+                 '2. Pupils select the places from spoken clues, compare choices in pairs, then label four '
+                 'chosen locations using the rehearsed spelling.'],
+                ['1. Teacher reads the eight clue phrases as whole sentences, in mixed order, using the room '
+                 'picture. Keep a separate spelling check.',
+                 '2. Pupils point or mark one answer per clue and submit four labels. Teacher records which '
+                 'choices or spellings needed a prompt.']],
+      'prior': 'Super Minds 1 SB p.70 / TB T70; WB p.70 optional. CD2 Track 35 presents the eight home words; '
+               'Track 36 is the chant. Labels: bathroom, bedroom, living room, hall, dining room, kitchen, '
+               'stairs, cellar. Original clue key: take a bath (bathroom); go to sleep (bedroom); sit on a '
+               'sofa (living room); come in the front door (hall); eat dinner (dining room); cook (kitchen); '
+               'go up the steps (stairs); go below the house (cellar).',
+      'diff': 'Support: Reread a whole clue and offer two pictures in rehearsal. Extend: Give a peer a new '
+              'spoken detail without saying the name of the room.',
+      'objectives': 'Pupils identify at least six of eight specific details in simple spoken sentences with '
+                    'picture support and spell four familiar room words in guided writing.',
+      'criteria': 'Six correct room or place choices from eight spoken clues; four room words correctly '
+                  'spelled in guided labels.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 27: {'pin': 'd5c997356a0a60e1b880ba6a25e7c7addb3ff2b604edccbea6e45f8f45264e79',
+      'steps': [['1. Teacher uses three picture cards to model the sequence and contrasts an instruction with '
+                 'a question about a habit.',
+                 '2. Pupils arrange three cards and practise giving the sequence with first, next and '
+                 'finally.'],
+                ['1. Teacher assigns a speaker and a listener; after the cards are reordered, asks a supported '
+                 'question about a free-time habit.',
+                 '2. Each pupil gives a fresh three-step sequence and listens to a partner’s sequence before '
+                 'swapping. Pupils answer a practice question.'],
+                ['1. Teacher hears an individual three-step sequence. Ask three short questions, supported by '
+                 'pictures: ‘Do you play outside?’, ‘Do you eat fruit?’ and ‘What do you do on Saturday?’',
+                 '2. Pupils speak their sequence and respond to the three questions. Teacher records order, '
+                 'clarity and listening answers separately.']],
+      'prior': 'Original lesson cards: eat fruit, drink water, read a book, play outside, draw, ride a bike. '
+               'Model ‘First, eat fruit. Next, play outside. Finally, drink water.’',
+      'diff': 'Support: Offer three ordered symbols and one practice stem. Extend: Give the listener a '
+              'four-step sequence without showing the order first.',
+      'materials': 'Six action cards for the original model, picture prompts and the whiteboard.'},
+ 28: {'pin': '2ccd130765e9b9a93d702a95b25fa0e7db6ee6c36f620b6c45fd2e5092be09c8',
+      'steps': [['1. Teacher displays the short text, models finding an answer to ‘Who plays with Adam?’ and '
+                 'underlines the words that support it.',
+                 '2. Pupils locate one other detail and show the phrase they used, then compare which clue '
+                 'words helped.'],
+                ['1. Teacher turns a sentence about an activity into the instruction ‘Read a book’. Provides a '
+                 'verb bank and asks pupils to give their partner a new task.',
+                 '2. Pupils choose two actions from the text and write two clear instructions for a classmate, '
+                 'using an action verb at the start.'],
+                ['1. Teacher asks independently: ‘Where does Adam play football?’, ‘What does Sara do under a '
+                 'tree?’ and ‘What does Adam do after lunch?’',
+                 '2. Pupils mark the source phrases for their three answers and submit two instructions. '
+                 'Teacher checks details and written instruction meanings separately.']],
+      'prior': 'Original short text, Our Saturday: Adam plays football in the park with his brother. Sara '
+               'reads under a tree. After lunch, Adam rides his bike and Sara draws a cat. In the evening, the '
+               'family watches TV.',
+      'diff': 'Support: Highlight Adam, Sara and after lunch before rereading. Extend: Write a fresh question '
+              'whose answer is stated in the text.',
+      'materials': 'Teacher-created Our Saturday text, board, pencils and exercise books.'},
+ 29: {'pin': '99b69a92bc684951ef40407131ed82f3635a03231499f015ef125d52f0f792c4',
+      'steps': [['1. Teacher demonstrates correcting a day name, I and an end stop, then makes one spelling '
+                 'correction using the word bank.',
+                 '2. Pupils identify the changes and practise writing a different sentence with the book '
+                 'closed.'],
+                ['1. Teacher models look, cover, write, check with one word and gives three action prompts '
+                 'with the sentence frames.',
+                 '2. Pupils practise five target words, draft three different sentences and use a checklist to '
+                 'revise capitals, spaces and full stops.'],
+                ['1. Teacher covers the bank; gives guided prompts: __ a book; __ football; ride a __; __ a '
+                 'picture; I can __. Checks the three completed sentences separately.',
+                 '2. Pupils supply read, play, bike, draw and swim in the guided phrases and submit their '
+                 'revised sentences. Teacher records spelling and punctuation separately.']],
+      'prior': 'Original word bank: read, play, bike, draw, swim. Frames: After school, I ____. On Saturday, I '
+               '____. On Sunday, I ____. Model: ‘on sunday i ride my bike’ → ‘On Sunday, I ride my bike.’',
+      'diff': 'Support: Use picture cues and a sentence frame during rehearsal. Extend: Add a fourth sentence '
+              'and explain a correction to a partner.',
+      'materials': 'Board, exercise books, word bank and a capitals/spaces/full-stop checklist.',
+      'objectives': 'Pupils spell at least four of five familiar words in guided writing and use appropriate '
+                    'capitals and full stops in at least two of three sentences.',
+      'criteria': 'At least four of five target words are correctly spelled; at least two of three meaningful '
+                  'sentences use appropriate capitals and full stops.',
+      'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
+                    '____________________.'},
+ 30: {'pin': 'f679d0ec089d860efdb0baf0e38980e2e37eafca13d86b6221bd3d1485e41130',
+      'steps': [['1. Teacher performs the model chant and demonstrates asking a partner to listen or help '
+                 'choose an action word.',
+                 '2. Pupils tap the rhythm, choose two activities and practise one polite way to get attention '
+                 'or ask for help.'],
+                ['1. Teacher offers two stems: ‘I ___ when school is done. / I ___ and have some fun.’ Gives a '
+                 'real reason to ask for a word or a listening partner.',
+                 '2. Pupils make two original lines and ask for attention or help at the point they need it, '
+                 'then rehearse with a partner.'],
+                ['1. Teacher hears each pupil’s two lines, then provides a fresh short scenario where the '
+                 'pupil needs a classmate’s attention or a word cue.',
+                 '2. Pupils perform their chant and make an intelligible request. Teacher records chant '
+                 'content and suitability of the request separately.']],
+      'prior': 'Original model chant, After School: ‘I read my book when school is done. / I play with friends '
+               'and have some fun.’ Action words: read, draw, swim, play, ride. Help frames: ‘Excuse me, can '
+               'you help me think of a word?’ / ‘Could you listen to my line, please?’',
+      'diff': 'Support: Offer a choice of two action cards and a spoken request starter. Extend: Change the '
+              'chant beat or request help without a provided stem.',
+      'materials': 'Board, five action-word cards, original chant and help request frames.',
+      'objectives': 'Pupils make and perform a two-line free-time chant and use an appropriate statement or '
+                    'question to ask someone for attention or help.',
+      'criteria': 'Two meaningful chant lines using at least two activity words, one intelligible performance '
+                  'and one suitable spoken request for attention or help.',
       'reflection': '____ pupils met the criteria. ____ pupils need further support. Follow-up: '
                     '____________________.'}})
 
