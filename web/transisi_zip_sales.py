@@ -237,7 +237,7 @@ section,article{background:#fff;border:1px solid #cce7e0;border-radius:12px;marg
 input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}button,.btn{background:#126959;color:#fff;font:inherit;font-weight:700;border:0;border-radius:8px;padding:10px 13px;display:inline-block;text-decoration:none;cursor:pointer}
 .notice{background:#e4f4ee;padding:12px;border-radius:8px}.warn{background:#fff0de}.muted{color:#536e72}a:focus-visible,button:focus-visible{outline:3px solid #eab849;outline-offset:2px}
 </style>
-<main><a href="/menu/transisi-tahun-1">Kembali ke Transisi Tahun 1</a><h1>{{title}}</h1>
+<main>{% if admin %}<a href="/menu/pusat-admin">Kembali ke Pusat Admin</a>{% else %}<a href="/menu/transisi-tahun-1">Kembali ke Transisi Tahun 1</a>{% endif %}<h1>{{title}}</h1>
 {% if message %}<p class="notice warn" role="alert">{{message}}</p>{% endif %}
 {% if admin %}
 <p>Semakan ZIP Transisi sahaja. Kelulusan tidak mengaktifkan Rakan Pembangun. Padankan transaksi dengan amaun RM10.</p>
