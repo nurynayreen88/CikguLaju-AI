@@ -32,10 +32,10 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 #rph-preview-panel[hidden]{display:none!important}
 #rph-preview-content{padding:14px 18px;border:1px solid #d5e2dd;border-radius:12px;background:white}
 #rph-preview-content h4{font-size:.96rem;margin:16px 0 5px}
-#teacher-info{margin:18px 0 5px;padding:17px 20px;border:1px solid #d3e6db;border-radius:12px;background:#fafdfb}
-#teacher-info h3{margin:0 0 7px;font-size:1.06rem}
-#teacher-info input{display:block;width:100%;padding:12px 14px;font:inherit;border:1px solid #b8cfc4;border-radius:10px;background:white}
-#teacher-info input:focus{outline:2px solid #087568;outline-offset:2px}
+:is(#teacher-info,.transisi-teacher-info){margin:18px 0 5px;padding:17px 20px;border:1px solid #d3e6db;border-radius:12px;background:#fafdfb}
+:is(#teacher-info,.transisi-teacher-info) h3{margin:0 0 7px;font-size:1.06rem}
+:is(#teacher-info,.transisi-teacher-info) input{display:block;width:100%;padding:12px 14px;font:inherit;border:1px solid #b8cfc4;border-radius:10px;background:white}
+:is(#teacher-info,.transisi-teacher-info) input:focus{outline:2px solid #087568;outline-offset:2px}
 #rph-teacher-details{font-weight:650;white-space:pre-wrap;color:#1c4a40!important}
 
 #rph-preview-content p{white-space:pre-wrap;color:#233c33;line-height:1.55;margin:0 0 10px}
@@ -428,15 +428,15 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   .workspace-intro p{font-size:1rem}
 }
 /* RPH metadata uses the same native dropdown controls as Tahun/Tajuk. */
-#teacher-info select,#teacher-info input{display:block;min-width:0;width:100%;padding:13px;border:1px solid #ceded8;border-radius:12px;background:#fff;font:inherit;color:#173d37}
-#teacher-info input:focus-visible,#teacher-info select:focus-visible{outline:3px solid #168f82;outline-offset:1px}
-#teacher-info #teacher-class-other-wrap[hidden]{display:none!important}
-#teacher-info .rph-time-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-#teacher-info .rph-time-fields>div{min-width:0}
-#teacher-info .notice{margin:6px 0 10px}
+:is(#teacher-info,.transisi-teacher-info) select,:is(#teacher-info,.transisi-teacher-info) input{display:block;min-width:0;width:100%;padding:13px;border:1px solid #ceded8;border-radius:12px;background:#fff;font:inherit;color:#173d37}
+:is(#teacher-info,.transisi-teacher-info) input:focus-visible,:is(#teacher-info,.transisi-teacher-info) select:focus-visible{outline:3px solid #168f82;outline-offset:1px}
+:is(#teacher-info,.transisi-teacher-info) #teacher-class-other-wrap[hidden]{display:none!important}
+:is(#teacher-info,.transisi-teacher-info) .rph-time-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+:is(#teacher-info,.transisi-teacher-info) .rph-time-fields>div{min-width:0}
+:is(#teacher-info,.transisi-teacher-info) .notice{margin:6px 0 10px}
 .rph-reflection{margin:12px 0}
 .rph-reflection textarea{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;border:1px solid #ceded8;border-radius:12px;background:#fff;color:#18334b;font:inherit;resize:vertical}
-@media(max-width:380px){#teacher-info .rph-time-fields{grid-template-columns:minmax(0,1fr);gap:0}}
+@media(max-width:380px){:is(#teacher-info,.transisi-teacher-info) .rph-time-fields{grid-template-columns:minmax(0,1fr);gap:0}}
 /* One click downloads the actual file: no mobile preview tab or second button. */
 #rpt-download-mobile:not([hidden]){display:inline-flex!important}
 @media screen and (max-width:760px){
@@ -1979,6 +1979,10 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .transisi-panel-card h3{margin:0 0 10px}.transisi-panel-card label{display:block;font-weight:700;margin:12px 0 4px}
 .transisi-panel-card select{width:100%;max-width:100%;min-height:44px}
 .transisi-panel-result-note{margin-top:13px;padding:12px;background:#eef6f3;border-radius:10px}
+.transisi-generate{margin-top:18px;background:#087568;color:white;border:0;border-radius:12px;padding:13px 20px;font:inherit;font-weight:700;cursor:pointer}
+.transisi-generate:disabled{opacity:.55;cursor:wait}
+.transisi-materials-list{list-style:none;padding:0;margin:14px 0;display:grid;gap:10px}
+
 .transisi-panel-actions{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .transisi-panel-actions--stack{flex-direction:column;align-items:stretch}
 .transisi-panel-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border:1px solid #b8d8d0;border-radius:9px;font-weight:700;color:#0a6254;text-decoration:none;background:#fff}
