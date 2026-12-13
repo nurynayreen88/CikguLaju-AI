@@ -13,6 +13,13 @@ try:
 except ImportError:
     _startup_word_renderer = None
 
+# The PDF validator can be imported by both a startup probe and a served
+# request. Finish importing it before Gunicorn forks or any probes start.
+try:
+    import fitz as _startup_pdf_validator
+except ImportError:
+    _startup_pdf_validator = None
+
 from flask import jsonify
 from tools.run_web_v1_preview import app
 from web_v1_telegram_auth_routes import _config
