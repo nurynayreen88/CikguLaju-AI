@@ -1233,6 +1233,43 @@ _Y5_STAGE_033_042 = {33: ('Guru tunjuk lipatan penyangga bingkai dan tempat foto
       'Guru semak dua penerangan teknik dan kad ulasan, kemudian murid kemas mengikut peranan.',
       'Murid semak bilangan karya sebelum menyimpan dan nyatakan satu cadangan pameran akan datang.')}
 
+_Y6_STAGE_001_009 = {1: ('Guru menunjuk kontra jingga–biru dan silang pangkah pada contoh Kampungku.',
+     'Murid bezakan kaktus yang bertindih daripada yang tidak bertindih dalam imej.',
+     'Murid lakar sepasang rupa kaktus dengan satu menutupi sebahagian rupa yang lain.',
+     'Murid tambah silang pangkah dan uji kontra jingga–biru pada dua petak warna.',
+     'Murid isi kad dengan tiga istilah dan tunjuk satu bukti pada lakaran.',
+     'Guru semak ketepatan istilah dan minta murid baiki satu label yang tersilap.'),
+ 2: ('Guru tunjuk garis kontur, selari dan silang pangkah pada satu alat tulis.',
+     'Murid cuba satu garis pendek dengan pensel dan pen penanda, lalu bandingkan ketebalannya.',
+     'Murid perhati dua alat tulis dan lakar satu dengan pensel, satu dengan media pilihan.',
+     'Murid tambah kontur serta selari atau silang pangkah, kemudian label kedua-dua media.',
+     'Murid pilih satu sampel portfolio dan tunjuk kesan yang menyokong pilihannya.',
+     'Guru semak dua lakaran, dua jenis garis dan alasan pemilihan media.'),
+ 4: ('Guru tunjuk ukuran tinggi, lebar dan dalam pada contoh arca Dunia Gemilang.',
+     'Murid tunjuk bentuk dominan dan cari imbangan serta satu kontra warna.',
+     'Pasangan label bentuk, imbangan dan kontra pada salinan imej.',
+     'Murid lakar susunan berbeza dengan memindahkan satu bentuk dan menjaga imbangan visual.',
+     'Murid bentangkan lakaran dan terangkan kesan perpindahan satu bentuk.',
+     'Guru semak ketiga-tiga label dan ketepatan alasan, kemudian beri satu maklum balas.'),
+ 7: ('Guru tunjuk objek bertindih dan perubahan saiz yang membina ruang pada Realiti Alam.',
+     'Murid tunjuk burung yang ditonjolkan oleh warna serta objek yang berada di belakang.',
+     'Murid tanda hadapan dan belakang pada dua imej berbeza.',
+     'Murid label penegasan warna serta garisan atau rupa yang membantu perbandingan.',
+     'Murid banding cara dua imej menunjukkan ruang dengan merujuk satu label.',
+     'Guru semak tiga label dan satu penerangan ruang pada lembaran.'),
+ 8: ('Guru demonstrasi capan cat dan tampalan kertas pada dua petak berasingan.',
+     'Murid perhati jalinan tampak pada capan dan sentuh sampel kolaj kering.',
+     'Murid cap satu petak dengan cat tidak toksik dan bina kolaj di petak kedua.',
+     'Murid label jalinan tampak atau sentuh mengikut bukti yang diperhatikan.',
+     'Murid tunjuk dua sampel dan jelaskan kesan yang dikehendaki daripada satu bahan.',
+     'Guru semak dua sampel dan label; murid tukar label jika bukti tidak sepadan.'),
+ 9: ('Guru tunjuk contoh montaj pasu dan kaktus pada BT ms 24–25.',
+     'Murid alih dua rupa kertas pada gambar pasu dan pilih susunan yang menunjukkan ruang.',
+     'Murid gunting rupa kaktus dengan gunting bermata bulat dan susun dua lapisan.',
+     'Murid tampal lapisan dan tambah jalinan kertas atau silang pangkah tanpa menutup seluruh pasu.',
+     'Murid tunjuk dua lapisan dan terangkan satu kesan ruang, jalinan atau harmoni.',
+     'Guru semak gabungan imej dan kertas; murid kemas satu tampalan yang terangkat.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1837,6 +1874,19 @@ def _plan(year,n,root):
                 40: ('Murid mengemas motif tekat dan mengaitkannya dengan hiasan tradisional.', 'Hujung benang kemas, satu pembaikan dan satu kegunaan hiasan diterangkan.', 'Beri kad soalan; murid yang bersedia terangkan kesan menukar warna latar.'),
                 41: ('Murid menyediakan pelan pameran untuk karya daripada teknik yang berlainan.', 'Laluan lapang, dua kapsyen tepat dan pembahagian tugas direkod.', 'Beri templat pelan; murid yang bersedia cadang kedudukan alternatif untuk arca.'),
                 42: ('Murid mengendalikan pameran, mengulas karya dan menyimpan bahan.', 'Dua teknik diterangkan, satu ulasan direkod dan inventori akhir disemak.', 'Beri kad fasilitator; murid yang bersedia cadang sebab di sebalik perubahan pameran.'),
+            }[n]
+        if year == 6 and n in _Y6_STAGE_001_009:
+            lines = _Y6_STAGE_001_009[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                1: ('Murid mengenal tiga istilah visual melalui kajian rupa kaktus.', 'Kad berisi tiga istilah tepat dan satu bukti pada lakaran.', 'Beri pilihan istilah bergambar; murid yang bersedia banding dua susunan pertindihan.'),
+                2: ('Murid membandingkan media melalui dua lakaran alat tulis.', 'Dua media berlabel, dua jenis garis kelihatan dan satu sebab pilihan.', 'Beri objek besar dengan kontur jelas; murid yang bersedia cuba kepadatan garis berbeza.'),
+                4: ('Murid mengenal pasti bentuk, imbangan dan kontra pada arca.', 'Tiga label tepat dan satu alasan tentang imbangan atau kontra pada susunan yang dilakar.', 'Beri imej bertanda awal; murid yang bersedia banding imbangan simetri dengan tidak simetri.'),
+                7: ('Murid menerangkan ruang ilusi melalui pemerhatian dua imej.', 'Tiga label bahasa seni dan satu penerangan tentang ruang ditunjukkan.', 'Beri kad hadapan dan belakang; murid yang bersedia terangkan kesan menukar saiz objek.'),
+                8: ('Murid membezakan jalinan tampak dan sentuh melalui capan serta kolaj.', 'Dua sampel berlabel dan satu alasan tentang kesan pemilihan bahan.', 'Beri bahan prapotong; murid yang bersedia banding dua jalinan sentuh.'),
+                9: ('Murid menghasilkan montaj kaktus dengan lapisan dan jalinan.', 'Sekurang-kurangnya dua lapisan kelihatan dan satu kesan visual diterangkan.', 'Beri rupa kaktus prapotong; murid yang bersedia banding dua kedudukan lapisan.'),
             }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
