@@ -52,13 +52,15 @@ def published():
     return _published(int(monotonic() // 30))
 
 def panel(preview=False):
+    from web.transisi_zip_sales import partner_package_live
     prefix="?edisi=semakan" if preview else ""
     return {
         "edition":"sk-133","menu":"/menu/transisi-tahun-1","preview":preview,
         "rows":[{**row,"bbm":[[key,_support_index()["files"][key]["label"]]
                                for key in _support_index()["pdp"].get(row["id"],[])]}
                 for row in manifest()["rows"]],"download":PREFIX+"/pdp/",
-        "resources":[[label,PREFIX+"/bahan/"+key+prefix] for key,label in LABELS]
+        "resources":[] if partner_package_live() else [[label,PREFIX+"/bahan/"+key+prefix] for key,label in LABELS],
+        "zip_included_available":partner_package_live()
     }
 
 def _verified(key):
@@ -183,7 +185,8 @@ def register(bp,paid,admin):
     def sk133_resource(key):
         gate()
         items=manifest()["resources"]
-        if key != "kertas":
+        from web.transisi_zip_sales import partner_package_live
+        if key != "kertas" or partner_package_live():
             abort(404)
         try:
             item=items[key]
@@ -191,5 +194,6 @@ def register(bp,paid,admin):
         except Exception:
             abort(503,"Bahan Transisi belum dapat dimuat turun.")
         return deliver(data,item["name"],item["mime"])
+
 
 

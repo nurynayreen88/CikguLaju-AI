@@ -55,6 +55,8 @@ app.register_blueprint(special_activities_bp)
 # Opt-in private review. Release materials stay outside source control.
 from web.transisi_review_web import install as install_transisi_review
 install_transisi_review(app)
+from web.transisi_zip_sales import bp as transisi_zip_sales_bp
+app.register_blueprint(transisi_zip_sales_bp)
 from web.admin_usage_web import bp as admin_usage_bp
 app.register_blueprint(admin_usage_bp)
 from web.admin_users_web import bp as admin_users_bp
@@ -818,3 +820,4 @@ def _ppki_math_rpt_smoke():
 
 
 Thread(target=_ppki_math_rpt_smoke, name="ppki-math-rpt-smoke", daemon=True).start()
+

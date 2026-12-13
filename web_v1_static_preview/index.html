@@ -133,6 +133,8 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 .menu-access-actions a{background:#12695e;color:#fff;text-decoration:none}
 .menu-access-actions button{background:#fff;color:#174f57;border:1px solid #96b8ba;cursor:pointer}
 .menu-access-actions a:focus-visible,.menu-access-actions button:focus-visible{outline:3px solid #f7bc31;outline-offset:2px}
+.menu-access-plan{border:1px solid #cadfdb;border-radius:10px;margin-top:12px;padding:12px}
+.menu-access-plan h3,.menu-access-plan p{margin:0 0 9px}
 .sidebar-tab{font:inherit;font-size:.93rem;display:flex;gap:11px;align-items:center;text-align:left;width:100%;padding:13px 11px;background:transparent;border:1px solid transparent;border-radius:11px;color:#2b485d;font-weight:650;cursor:pointer}
 .sidebar-tab .sidebar-tab-label{min-width:0}
 a.sidebar-tab,a[data-guide-view]{text-decoration:none;box-sizing:border-box}
@@ -917,6 +919,18 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <div class="menu-access-actions">
     <a id="menu-access-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
     <form method="dialog"><button type="submit" autofocus>Tutup</button></form>
+  </div>
+  <div id="menu-access-transisi-notices" hidden>
+    <section class="menu-access-plan" aria-labelledby="access-transisi-rakan">
+      <h3 id="access-transisi-rakan">1. Rakan Pembangun</h3>
+      <p>Akses bahan ikut PdP. ZIP Transisi termasuk tanpa caj tambahan.</p>
+      <div class="menu-access-actions"><a href="/menu/bayaran">Bayaran &amp; Status Rakan Pembangun</a></div>
+    </section>
+    <section class="menu-access-plan" aria-labelledby="access-transisi-zip">
+      <h3 id="access-transisi-zip">2. ZIP Transisi sahaja</h3>
+      <p>RM10 sekali bayar. Resit disemak secara berasingan dan kelulusan membuka ZIP sahaja.</p>
+      <div class="menu-access-actions"><a href="/transisi-tahun-1/zip">Buka Bayaran ZIP Transisi</a></div>
+    </section>
   </div>
 </dialog>
 <div class="workspace-intro"><div><span class="workspace-eyebrow">RUANG GURU</span><p>Selamat datang, <strong id="workspace-teacher-name">Cikgu</strong></p></div><span class="workspace-ready"><span aria-hidden="true">●</span> Portal Pembelajaran</span></div>
@@ -2139,7 +2153,9 @@ function showMenuAccessNotice(name,state){
   (state==="off"?label+" belum diaktifkan.":label+": sila cuba lagi sebentar nanti."):
   name==="referral"?"Akaun ini belum mempunyai akses Affiliate. Semak status akaun di Bayaran & Status.":
   label+" memerlukan akses Rakan Pembangun atau langganan aktif.";
- document.getElementById("menu-access-payment").hidden=!denied;
+ const transisiPlan=denied&&name==="transisi";
+ document.getElementById("menu-access-transisi-notices").hidden=!transisiPlan;
+ document.getElementById("menu-access-payment").hidden=!denied||transisiPlan;
  if(!modal.open)modal.showModal();
 }
 function menuServerAccess(reply,confirmed){
@@ -4612,5 +4628,6 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/partner-word-zip.js" defer></script>
 </body>
 </html>
+
 
 
