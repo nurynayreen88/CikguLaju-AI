@@ -47,7 +47,9 @@ def digest():
     return sha256(b"pm-sk-house-v1\0" + b"\0".join(FILES[k].read_bytes() for k in SLUGS)).hexdigest()
 
 def enabled(cfg, account, paid):
-    if os.getenv(FLAG) != "1":
+    # Keep the optional kill switch but require no additional server variable.
+    # The checksum-pinned private marker still controls the entire release.
+    if os.getenv(FLAG, "1") != "1":
         return False
     try:
         phase = read_private_publication(cfg, CONTROL, digest())
