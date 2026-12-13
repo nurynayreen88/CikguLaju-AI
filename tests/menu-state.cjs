@@ -25,11 +25,16 @@ async function click(key,event={}){
 }
 (async()=>{
  buttons.transisi.dataset.menuAccess="denied";
- await click("transisi");assert.deepEqual(calls,[]);assert.equal(elements("menu-access-title").textContent,"Akses tidak dibenarkan");assert.equal(elements("menu-access-payment").hidden,false);
+ await click("transisi");assert.deepEqual(calls,[]);assert.equal(elements("menu-access-title").textContent,"Akses tidak dibenarkan");assert.equal(elements("menu-access-payment").hidden,true);
+ assert.equal(elements("menu-access-transisi-notices").hidden,false);
+ assert.match(html,/1\. Rakan Pembangun/);
+ assert.match(html,/2\. ZIP Transisi sahaja/);
  assert.match(html,/id="menu-access-payment" href="\/menu\/bayaran"/);
  assert.match(html,/<a id="web-admin-tab"[^\n]+ hidden href=/);
  assert.doesNotMatch(html,/id="erph-private-entry" hidden/);
  await click("teacher-tasks");assert.deepEqual(calls,[]);assert.match(elements("menu-access-copy").textContent,/Pengurusan Tugas Guru/);
+ assert.equal(elements("menu-access-payment").hidden,false);
+ assert.equal(elements("menu-access-transisi-notices").hidden,true);
  await click("erph");assert.deepEqual(opened,[]);assert.match(elements("menu-access-copy").textContent,/e-RPH Saya/);
  await click("referral");assert.deepEqual(calls,[]);assert.match(elements("menu-access-copy").textContent,/belum mempunyai akses Affiliate/);
  for(const x of ["rpt","rph","today","pbd","daily-dashboard"])await click(x);
