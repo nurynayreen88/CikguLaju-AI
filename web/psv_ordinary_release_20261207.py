@@ -1074,6 +1074,55 @@ _Y5_STAGE_009_016 = {9: ('Guru menunjukkan corak berulang pada contoh jaket buku
       'Rakan memberi satu ulasan khusus dan murid menunjukkan pembaikan yang dibuat.',
       'Guru menyemak satu pembaikan, kekemasan dan penggunaan dua istilah seni.')}
 
+_Y5_STAGE_017_024 = {17: ('Guru tunjuk bibir, badan dan tapak pada tembikar di BT ms 38–41.',
+      'Murid tunjuk satu jalinan dan bezakan terapan dengan gurisan pada contoh.',
+      'Murid bentuk satu bekas picitan dan satu cincin sampel daripada doh.',
+      'Murid banding ketebalan kedua-dua sampel dan lakar tapak pasu pilihan.',
+      'Murid label kedua-dua sampel dan jelaskan pilihan teknik kepada guru.',
+      'Guru semak padanan label serta lakaran tapak dan beri satu petunjuk pembetulan.'),
+ 18: ('Guru tunjuk cara merata tapak dan merapatkan sambungan dengan jari lembap.',
+      'Murid uji satu sambungan pada sampel dan tunjuk kesan celah yang belum ditutup.',
+      'Murid bina tapak rata dan susun sekurang-kurangnya tiga lingkaran doh.',
+      'Murid rapatkan celah dan letak pasu pada alas rata untuk memeriksa kedudukan.',
+      'Guru semak tiga sambungan dan kestabilan pasu tanpa dipegang.',
+      'Murid baiki satu sambungan, tunjuk hasilnya dan label alas untuk pengeringan.'),
+ 19: ('Guru bezakan corak timbul dan kesan terapan pada BT ms 44–45.',
+      'Murid pilih satu motif dan uji tekanannya pada cebisan doh.',
+      'Murid hias badan pasu dengan motif timbul dan satu jalur terapan.',
+      'Murid kemas lebihan di tepi tanpa mengubah tapak atau menekan dinding.',
+      'Murid tunjuk dua jenis hiasan dan jelaskan tempat setiap hiasan pada pasu.',
+      'Guru periksa lekatan dan kejelasan corak; murid catat satu cadangan rakan.'),
+ 20: ('Guru tunjuk contoh kapsyen dan pelan ruang pameran berpandukan BT ms 4–5.',
+      'Murid pilih tema kumpulan dan tetapkan peranan penyusun, penulis atau penyambut.',
+      'Murid pilih karya Unit 1–5 yang sesuai dan tulis dua kapsyen tajuk, media dan teknik.',
+      'Murid lakar tempat karya dengan laluan lapang dan sediakan poster jemputan ringkas.',
+      'Kumpulan lain semak kapsyen dengan melihat karya sebenar dan beri satu cadangan.',
+      'Guru semak pelan, dua kapsyen serta agihan tugas sebelum murid membaiki pelan.'),
+ 21: ('Guru semak aturan laluan dan cara memegang karya dengan kedua-dua tangan.',
+      'Murid semak pelan kumpulan dan padankan kapsyen dengan karya sebelum dipamerkan.',
+      'Murid susun karya dan kapsyen, kemudian sambut dua pelawat daripada kumpulan lain.',
+      'Murid terangkan satu teknik dan satu unsur visual serta rekod satu respons pelawat.',
+      'Guru semak ketepatan penerangan dan kad respons semasa pasangannya bertukar peranan.',
+      'Murid kemas mengikut senarai semak dan namakan satu perkara yang perlu dibaiki.'),
+ 22: ('Guru tunjuk garisan bulu dan jalinan kertas pada contoh BT ms 50–51.',
+      'Murid bezakan bahagian berguris dengan bahagian bertampal pada gambar tema malam.',
+      'Murid uji dua garisan gurisan pada cebisan pastel dengan alat plastik tumpul.',
+      'Murid tampal dua jenis kertas bersebelahan dan banding kesan jalinannya.',
+      'Murid tunjuk satu sampel setiap teknik dan sebut istilah garisan serta jalinan.',
+      'Guru semak dua sampel; murid pilih kesan yang sesuai untuk menunjukkan bulu.'),
+ 23: ('Guru tunjuk dua kedudukan bulan dan jelaskan bagaimana kontra membantu pungguk kelihatan.',
+      'Murid susun potongan pungguk dan bulan pada dua petak lakaran sebelum menampal.',
+      'Murid cuba satu jalur gurisan melengkung dan satu jalur lurus pada latar gelap.',
+      'Murid pilih susunan karya dan label tempat gurisan bulu serta kolaj bulan.',
+      'Murid banding dua lakaran dan beritahu guru pilihan yang paling jelas.',
+      'Guru semak dua lakaran berlabel dan alasan pemilihan warna gelap-terang.'),
+ 24: ('Guru tunjuk urutan kerja BT ms 54–55 dan demonstrasi gurisan dengan alat tumpul.',
+      'Murid tandakan kedudukan pungguk, bulan dan ranting berdasarkan lakaran yang dipilih.',
+      'Murid sediakan latar pastel dan guris dua jenis garisan pada bulu pungguk.',
+      'Murid tampal bulan dan ranting daripada kertas tanpa menutup rupa burung.',
+      'Murid tunjuk satu bahagian gurisan dan satu bahagian kolaj pada karya sendiri.',
+      'Guru semak rupa pungguk, dua jenis garisan dan tampalan; murid kemas satu bahagian.')}
+
 def _rpt(year):
     return Path(f"rpt_2027/psv/RPT_PSV_Tahun_{year}_2027_DRAF.csv")
 
@@ -1626,6 +1675,21 @@ def _plan(year,n,root):
                     materials="Kad berwarna prapotong, kadbod rata, kertas bertekstur, gam sejuk, pensel dan alas",
                     safety="Reka bentuk hiasan tetap pada papan. Tiada pelancaran, bahan bakar atau komponen bergerak. Gunakan gam tidak toksik.")
                 candidate["stages"]["set induksi"]="Guru kaitkan tema buku dengan adaptasi relief pameran. Murid kenal satu rupa geometri yang sesuai."
+        if year == 5 and n in _Y5_STAGE_017_024:
+            lines = _Y5_STAGE_017_024[n]
+            candidate["stage_titles"] = ("Penerangan dan eksplorasi", "Amali murid", "Pengukuhan dan pentaksiran")
+            for i, stage in enumerate(("aktiviti 1", "aktiviti 2", "pbd")):
+                candidate["stages"][stage] = " ".join(lines[2*i:2*i+2])
+            candidate["objective"], candidate["evidence"], candidate["differentiation"] = {
+                17: ('Murid membezakan picitan dan lingkaran melalui dua sampel tembikar.', 'Dua sampel berlabel, satu lakaran tapak dan satu sebab pemilihan teknik.', 'Beri doh prabentuk; murid yang bersedia bandingkan bentuk bibir.'),
+                18: ('Murid membina asas pasu mini menggunakan teknik lingkaran.', 'Tapak rata, sekurang-kurangnya tiga lingkaran dan satu sambungan dibaiki.', 'Beri gulungan doh siap; murid yang bersedia ubah tinggi sambil menjaga kestabilan.'),
+                19: ('Murid menghias pasu dengan corak timbul dan terapan.', 'Satu motif timbul, satu jalur terapan dan penggunaan dua istilah yang tepat.', 'Beri motif prabentuk; murid yang bersedia mengulang motif dengan sela sekata.'),
+                20: ('Murid merancang pameran seni penggal pertama secara berkumpulan.', 'Satu pelan laluan, dua kapsyen tepat dan tugasan setiap ahli direkod.', 'Beri templat kapsyen; murid yang bersedia bandingkan dua pelan laluan.'),
+                21: ('Murid mempamerkan karya dan mengulas teknik serta unsur visual.', 'Penerangan satu teknik dan satu unsur visual, satu respons direkod dan ruang dikemas.', 'Beri kad kata kunci; murid yang bersedia pertimbang respons pelawat.'),
+                22: ('Murid membezakan kesan gurisan dan kolaj untuk imej pungguk.', 'Satu sampel setiap teknik dan penggunaan istilah garisan serta jalinan.', 'Sediakan latar pastel; murid yang bersedia banding kesan dua jenis kertas.'),
+                23: ('Murid merancang komposisi pungguk dan bulan dengan kontra yang jelas.', 'Dua lakaran berlabel dan satu sebab pemilihan warna gelap-terang.', 'Beri kepingan bentuk prapotong; murid yang bersedia cuba pertukaran saiz bulan.'),
+                24: ('Murid membina karya pungguk yang menggabungkan gurisan dengan kolaj.', 'Rupa pungguk jelas, dua jenis garisan gurisan dan dua unsur kolaj melekat.', 'Beri rangka rupa pungguk; murid yang bersedia laraskan kontra di sekeliling bulan.'),
+            }[n]
         return candidate
     except (OSError, UnicodeError, ValueError, TypeError, KeyError, IndexError, csv.Error):
         return None
