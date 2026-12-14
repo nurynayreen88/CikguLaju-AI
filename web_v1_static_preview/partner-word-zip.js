@@ -4,6 +4,8 @@
  const zipObject=(pack,r)=>r.layout==="tahun-unit"?pack[1].replace(/\.zip$/,"-ikut-unit-v3.zip"):pack[1];
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kssr/2/PK_PPKI_T2_T4",[222,"kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-4-ikut-unit-v1.zip"]],
+  ["kssr/5/PK_PPKI_T5_T6",[153,"kssrpk-pengurusan-kehidupan-ppki-tahun-5-hingga-6-ikut-unit-v1.zip"]],
   ["kssr/2/MUZIK_SK_ALL",[175,"kssr-pendidikan-muzik-sk-tahun-2-hingga-6-ikut-unit-v1.zip"]],
   ["kssr/2/PK_PPKI_ALL",[375,"kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-6-ikut-unit-v1.zip"]],
   ["kssr/3/PI_PPKI_JAWI_ALL",[74,"kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip"]],
@@ -155,6 +157,11 @@
    try{data=await json(await fetch(saleApi+"?"+new URLSearchParams(selection),opts));}
    catch(_error){return;}
    if(!card.isConnected)return;
+   if(data.status==="bundle_only"&&selection.subject==="PK_PPKI_ALL"){
+    if(catalogStatus)catalogStatus.textContent="Pilih pakej Tahun 2–4 atau Tahun 5–6 untuk pembelian baharu.";
+    if(staticNotice)staticNotice.textContent="Pembeli pakej asal masih boleh akses RPH Tahun 2–6.";
+    return;
+   }
    if(data.status==="bundle_only"){
     if(catalogStatus)catalogStatus.textContent="Pembelian baharu RBT digabungkan untuk Tahun 4–6.";
     if(staticNotice)staticNotice.textContent="Pembelian set sebelum ini masih boleh diakses.";
