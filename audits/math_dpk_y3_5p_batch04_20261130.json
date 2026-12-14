@@ -1,0 +1,1202 @@
+{
+  "status": "QA_HOLD",
+  "source_blob": "479429e03b97e78441487ead9c9c04246f3baa71",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L066",
+      "year": 3,
+      "lesson": 66,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 7–8, 21–23",
+      "title": "Mengesan kesilapan tanda dalam catatan wang",
+      "objective": "Pada akhir PdP, murid dapat mengesan kesilapan tanda dalam catatan wang mengikut kriteria kejayaan.",
+      "criteria": "Dua baki dan tanda operasi tepat.",
+      "phases": {
+        "engagement": "Papar rekod RM2 450, terima RM375 dan belanja RM642.",
+        "exploration": "Pasangan padankan kad masuk dan keluar dengan tanda operasi.",
+        "explanation": "Guru tunjuk semakan baki berdasarkan jenis urus niaga.",
+        "elaboration": "Baiki tanda bagi RM1 500 terima RM240 belanja RM180; kira RM2 600−RM750+RM320.",
+        "evaluation": "Baiki catatan terima RM560 dan belanja RM380 daripada RM1 200. Kira juga RM3 050 − RM845 + RM790."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM1 380 dan RM2 995.",
+      "materials": "Jadual transaksi, kad simbol",
+      "remedial": "Gunakan dua perubahan kecil.",
+      "enrichment": "Cipta satu rekod dengan tanda salah untuk rakan baiki.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L067",
+      "year": 3,
+      "lesson": 67,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 7–8, 21–23",
+      "title": "Menyelesaikan perbelanjaan dan simpanan dalam satu cerita",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan perbelanjaan dan simpanan dalam satu cerita mengikut kriteria kejayaan.",
+      "criteria": "Dua baki akhir tepat.",
+      "phases": {
+        "engagement": "Papar tabung RM530, keluar RM145 dan tambah RM210.",
+        "exploration": "Pasangan susun cerita mengikut hari.",
+        "explanation": "Guru bina ayat matematik dan catat baki perantaraan.",
+        "elaboration": "Kira RM860+RM240−RM315 serta RM1 100−RM450+RM175.",
+        "evaluation": "Dengan urutan diberi, kira RM1 230 + RM275 − RM460 dan RM980 − RM380 + RM125."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM1 045 dan RM725.",
+      "materials": "Kad cerita, model bar",
+      "remedial": "Gunakan amaun ratus bulat.",
+      "enrichment": "Cipta dua urutan transaksi dengan baki sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L068",
+      "year": 3,
+      "lesson": 68,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.1",
+          "text": "Membaca dan merekod waktu bagi sesuatu aktiviti."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 26–29",
+      "title": "Membaca tarikh dan waktu daripada kalendar dan jadual",
+      "objective": "Pada akhir PdP, murid dapat membaca tarikh dan waktu daripada kalendar dan jadual mengikut kriteria kejayaan.",
+      "criteria": "Hari, tarikh, julat waktu dan dua fakta kalendar tepat.",
+      "phases": {
+        "engagement": "Papar kalendar Oktober 2027 dan jadual perhimpunan Isnin.",
+        "exploration": "Pasangan cari Isnin 18 Oktober dan padankan slot 7:30–8:00 pagi.",
+        "explanation": "Guru tunjuk cara membaca hari, tarikh dan waktu mula serta tamat.",
+        "elaboration": "Cari Khamis 21 Oktober untuk aktiviti contoh 2:00–2:30 petang; catat hari dan waktu.",
+        "evaluation": "Gunakan jadual yang menyenaraikan latihan setiap Selasa, 3:15 hingga 3:45 petang. Rekod waktu latihan pada minggu yang bermula 18 Oktober. Nyatakan bilangan hari dalam satu minggu dan bilangan bulan dalam satu tahun."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "Selasa, 19 Oktober 2027, 3:15 hingga 3:45 petang. Satu minggu ada 7 hari dan satu tahun ada 12 bulan.",
+      "materials": "Kalendar Oktober 2027, jadual aktiviti",
+      "remedial": "Cari hari dan tarikh pada satu baris kalendar.",
+      "enrichment": "Cipta jadual dua aktiviti pada minggu yang sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L069",
+      "year": 3,
+      "lesson": 69,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.1",
+          "text": "Membaca dan merekod waktu bagi sesuatu aktiviti."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 26–27",
+      "title": "Membaca dan merekod waktu sesuatu aktiviti",
+      "objective": "Pada akhir PdP, murid dapat membaca dan merekod waktu sesuatu aktiviti mengikut kriteria kejayaan.",
+      "criteria": "Tiga waktu dan penanda pagi/petang tepat.",
+      "phases": {
+        "engagement": "Papar jam 8:15 pagi dan 2:40 petang.",
+        "exploration": "Pasangan baca jarum minit dan jam serta pilih penanda tempoh hari.",
+        "explanation": "Guru isi jadual waktu peristiwa dan tunjuk format catatan.",
+        "elaboration": "Rekod 9:05 pagi,11:20 pagi dan 4:50 petang daripada jam model.",
+        "evaluation": "Rekod waktu apabila jam model menunjukkan 7:10 pagi, 10:35 pagi dan 3:25 petang. Sertakan penanda pagi atau petang."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "7:10 pagi, 10:35 pagi dan 3:25 petang.",
+      "materials": "Jam model, jadual aktiviti",
+      "remedial": "Guna waktu gandaan lima minit.",
+      "enrichment": "Cipta tiga jam aktiviti untuk rakan catat.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L070",
+      "year": 3,
+      "lesson": 70,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.2",
+          "text": "Menukar unit masa melibatkan jam dengan minit, dan minit dengan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 30–32",
+      "title": "Menukar jam kepada minit dan minit kepada saat",
+      "objective": "Pada akhir PdP, murid dapat menukar jam kepada minit dan minit kepada saat mengikut kriteria kejayaan.",
+      "criteria": "Tiga penukaran tepat.",
+      "phases": {
+        "engagement": "Papar jam satu pusingan dan jam randik.",
+        "exploration": "Pasangan padankan 60 minit dengan satu jam dan 60 saat dengan satu minit.",
+        "explanation": "Guru modelkan darab 60 ketika menukar kepada unit lebih kecil dan bahagi untuk sebaliknya.",
+        "elaboration": "Tukar 3 jam kepada minit, 4 minit kepada saat dan 120 minit kepada jam.",
+        "evaluation": "Tukar 2 jam kepada minit, 3 minit kepada saat dan 180 minit kepada jam."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "120 minit, 180 saat dan 3 jam.",
+      "materials": "Jam model, jam randik, kad unit",
+      "remedial": "Gunakan penukaran satu unit dahulu.",
+      "enrichment": "Tukar dua nilai masa melalui dua langkah.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L071",
+      "year": 3,
+      "lesson": 71,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.2",
+          "text": "Menukar unit masa melibatkan jam dengan minit, dan minit dengan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 30–32",
+      "title": "Menukar unit masa kepada unit bersebelahan",
+      "objective": "Pada akhir PdP, murid dapat menukar unit masa kepada unit bersebelahan mengikut kriteria kejayaan.",
+      "criteria": "Tiga penukaran dan satu alasan operasi tepat.",
+      "phases": {
+        "engagement": "Papar garis masa 60 langkah.",
+        "exploration": "Pasangan bina model dua jam dan dua kumpulan 60 saat.",
+        "explanation": "Guru tunjuk arah darab dan bahagi dengan label unit asal serta sasaran.",
+        "elaboration": "Tukar 5 jam kepada minit,6 minit kepada saat dan 300 saat kepada minit.",
+        "evaluation": "Tukar 4 jam kepada minit, 7 minit kepada saat dan 360 saat kepada minit. Terangkan pilihan operasi bagi satu item."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "240 minit, 420 saat dan 6 minit.",
+      "materials": "Jalur masa, kad unit",
+      "remedial": "Tukar 1 jam dan 60 saat.",
+      "enrichment": "Terangkan dua penukaran songsang.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L072",
+      "year": 3,
+      "lesson": 72,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "5.1",
+          "text": "Waktu dalam jam, minit dan saat."
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.1.2",
+          "text": "Menukar unit masa melibatkan jam dengan minit, dan minit dengan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 30–32",
+      "title": "Memilih operasi yang betul ketika menukar unit masa",
+      "objective": "Pada akhir PdP, murid dapat memilih operasi yang betul ketika menukar unit masa mengikut kriteria kejayaan.",
+      "criteria": "Tiga penukaran dan satu penerangan tepat.",
+      "phases": {
+        "engagement": "Papar kad 4 minit dan 240 saat.",
+        "exploration": "Pasangan padankan kedua-dua nilai melalui kumpulan 60.",
+        "explanation": "Guru bezakan unit asal dan unit sasaran untuk memilih operasi.",
+        "elaboration": "Tukar 8 minit kepada saat, 180 saat kepada minit dan 300 minit kepada jam.",
+        "evaluation": "Tukar 5 minit kepada saat, 120 saat kepada minit dan 240 minit kepada jam. Terangkan satu operasi."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "300 saat, 2 minit dan 4 jam.",
+      "materials": "Kad masa, jadual faktor 60",
+      "remedial": "Gunakan 1 minit dan 60 saat.",
+      "enrichment": "Cipta tiga kad penukaran untuk rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L073",
+      "year": 3,
+      "lesson": 73,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.1",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 34–35",
+      "title": "Menambah hingga tiga nilai masa",
+      "objective": "Pada akhir PdP, murid dapat menambah hingga tiga nilai masa mengikut kriteria kejayaan.",
+      "criteria": "Dua jumlah masa dan satu semakan garis masa tepat.",
+      "phases": {
+        "engagement": "Papar tiga jalur 25,20 dan 17 minit.",
+        "exploration": "Pasangan sambung jalur dan kira jumlah.",
+        "explanation": "Guru modelkan 62 minit dan bentuk setara 1 jam 2 minit.",
+        "elaboration": "Jumlahkan 16+28+19 minit serta 14+21+18 saat.",
+        "evaluation": "Hitung 18 + 23 + 25 minit dan 15 + 26 + 12 saat. Semak satu ayat dengan garis masa."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "66 minit atau 1 jam 6 minit; 53 saat.",
+      "materials": "Garis masa, kad unit",
+      "remedial": "Jumlahkan dua tempoh dahulu.",
+      "enrichment": "Cipta tiga tempoh dengan jumlah 1 jam 10 minit.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L074",
+      "year": 3,
+      "lesson": 74,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.1",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 36–37",
+      "title": "Menolak masa mengikut unit",
+      "objective": "Pada akhir PdP, murid dapat menolak masa mengikut unit mengikut kriteria kejayaan.",
+      "criteria": "Dua baki tempoh berunit tepat.",
+      "phases": {
+        "engagement": "Papar jalur 70 minit dengan dua pengurangan.",
+        "exploration": "Pasangan tandakan baki selepas 25 dan 18 minit ditolak.",
+        "explanation": "Guru modelkan tolakan berturutan dengan unit yang sama.",
+        "elaboration": "Kira 85−20−17 minit serta 95−34−21 saat.",
+        "evaluation": "Daripada 90 minit tolak 35 dan 20 minit. Daripada 80 saat tolak 28 dan 16 saat."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "35 minit dan 36 saat.",
+      "materials": "Jalur masa, kad tempoh",
+      "remedial": "Tolak satu nilai kecil.",
+      "enrichment": "Cipta dua pengurangan dengan baki 30 minit.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L075",
+      "year": 3,
+      "lesson": 75,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 38–39",
+      "title": "Menentukan tempoh selepas perubahan jadual",
+      "objective": "Pada akhir PdP, murid dapat menentukan tempoh selepas perubahan jadual mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil dan urutan operasi tepat.",
+      "phases": {
+        "engagement": "Papar tempoh 50 minit, tambahan 18 dan pengurangan 13.",
+        "exploration": "Pasangan susun kad perubahan pada garis masa.",
+        "explanation": "Guru tunjuk pengiraan dari kiri ke kanan dan kekalkan unit.",
+        "elaboration": "Kira 70+15−24 minit dan 80−25+16 saat.",
+        "evaluation": "Kira 65 minit + 22 minit − 35 minit dan 75 saat − 20 saat + 12 saat dalam dua situasi."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "52 minit dan 67 saat, dengan urutan operasi mengikut cerita.",
+      "materials": "Garis masa, kad operasi",
+      "remedial": "Gunakan tiga nilai puluh bulat.",
+      "enrichment": "Cipta dua cerita dengan hasil tempoh sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L076",
+      "year": 3,
+      "lesson": 76,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.3",
+          "text": "Darab dan bahagi masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.3.1",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa melibatkan jam, minit dan saat; dengan nombor satu digit."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 40–41",
+      "title": "Mendarab tempoh dengan nombor satu digit",
+      "objective": "Pada akhir PdP, murid dapat mendarab tempoh dengan nombor satu digit mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab dengan unit asal tepat.",
+      "phases": {
+        "engagement": "Papar empat kad giliran 12 minit.",
+        "exploration": "Pasangan bina jumlah dengan tambah berulang.",
+        "explanation": "Guru padankan 4×12 minit dengan 48 minit.",
+        "elaboration": "Kira lima giliran 16 minit dan enam ulangan 9 saat.",
+        "evaluation": "Hitung 6 giliran 14 minit dan 7 ulangan 8 saat. Nyatakan hasil dalam unit asal."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "84 minit dan 56 saat.",
+      "materials": "Kad tempoh, jalur masa",
+      "remedial": "Darab 3×5 minit menggunakan kad.",
+      "enrichment": "Cipta dua susunan giliran dengan jumlah 60 minit.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L077",
+      "year": 3,
+      "lesson": 77,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "5.3",
+          "text": "Darab dan bahagi masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.3.1",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa melibatkan jam, minit dan saat; dengan nombor satu digit."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 42–43",
+      "title": "Membahagi tempoh masa dengan nombor satu digit",
+      "objective": "Pada akhir PdP, murid dapat membahagi tempoh masa dengan nombor satu digit mengikut kriteria kejayaan.",
+      "criteria": "Tiga hasil bahagi berunit tepat.",
+      "phases": {
+        "engagement": "Papar 48 minit untuk empat giliran.",
+        "exploration": "Pasangan bahagikan garis masa kepada empat segmen sama.",
+        "explanation": "Guru tunjuk 48÷4=12 minit serta semakan darab.",
+        "elaboration": "Kira 42 minit÷7, 45 saat÷5 dan 15 jam÷3.",
+        "evaluation": "Kira 36 minit ÷ 3, 54 saat ÷ 6 dan 12 jam ÷ 4. Jawab bersama unit."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "12 minit, 9 saat dan 3 jam.",
+      "materials": "Jalur masa, kad bahagi",
+      "remedial": "Bahagi 12 minit kepada tiga giliran.",
+      "enrichment": "Cipta dua pembahagian dengan hasil sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L078",
+      "year": 3,
+      "lesson": 78,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.3",
+          "text": "Darab dan bahagi masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.3.1",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan masa melibatkan jam, minit dan saat; dengan nombor satu digit."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 40–44",
+      "title": "Memadankan operasi masa dengan situasi",
+      "objective": "Pada akhir PdP, murid dapat memadankan operasi masa dengan situasi mengikut kriteria kejayaan.",
+      "criteria": "Satu situasi darab sah dan dua hasil tepat.",
+      "phases": {
+        "engagement": "Papar empat sesi 15 minit dan satu jalur 60 minit.",
+        "exploration": "Pasangan bezakan soalan jumlah sesi daripada tempoh setiap sesi.",
+        "explanation": "Guru banding dua ayat songsang 4×15 dan 60÷4.",
+        "elaboration": "Cipta situasi 8 minit×6 dan bahagi 63 saat kepada tujuh giliran.",
+        "evaluation": "Cipta satu situasi 9 minit × 5 dan jawab. Bahagi 72 saat kepada lapan giliran sama panjang."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "45 minit dan 9 saat bagi setiap giliran.",
+      "materials": "Kad cerita, model bar",
+      "remedial": "Gunakan 3×10 dan 30÷3.",
+      "enrichment": "Cipta dua cerita songsang bagi satu tempoh.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L079",
+      "year": 3,
+      "lesson": 79,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 38–39, 45–47",
+      "title": "Mengira perubahan tempoh masa daripada situasi",
+      "objective": "Pada akhir PdP, murid dapat mengira perubahan tempoh masa daripada situasi mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil serta tanda tindakan tepat.",
+      "phases": {
+        "engagement": "Papar aktiviti 35 minit serta kad tambah 15 dan jimat 8.",
+        "exploration": "Pasangan label perubahan yang menambah atau mengurangkan masa.",
+        "explanation": "Guru tunjuk urutan pengiraan dan semak unit.",
+        "elaboration": "Kira 50+16−14 minit dan 62−19+8 saat.",
+        "evaluation": "Kira 45 minit + 20 minit − 12 minit dan 55 saat − 18 saat + 9 saat. Murid tandakan tindakan yang menambah masa."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "53 minit dan 46 saat.",
+      "materials": "Kad perubahan masa",
+      "remedial": "Gunakan 20+10−5 minit.",
+      "enrichment": "Cipta jadual aktiviti yang memerlukan dua perubahan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L080",
+      "year": 3,
+      "lesson": 80,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "5.2",
+          "text": "Tambah dan tolak masa"
+        }
+      ],
+      "sp": [
+        {
+          "code": "5.2.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak nilai masa melibatkan jam, minit dan saat."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 38–39, 45–47",
+      "title": "Menyemak tempoh akhir dalam situasi harian",
+      "objective": "Pada akhir PdP, murid dapat menyemak tempoh akhir dalam situasi harian mengikut kriteria kejayaan.",
+      "criteria": "Dua tempoh akhir tepat.",
+      "phases": {
+        "engagement": "Papar tempoh kerja 75 minit dengan tambahan 28 dan jimat 19.",
+        "exploration": "Pasangan lakar perubahan pada garis masa.",
+        "explanation": "Guru tunjuk semakan baki akhir dengan mengundur satu perubahan.",
+        "elaboration": "Kira 90−26+14 minit dan 48+36−15 minit.",
+        "evaluation": "Untuk projek 80 minit, tolak 24 minit dan tambah 17 minit. Untuk dua tugas 55 serta 27 minit, tolak 12 minit."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "73 minit dan 70 minit.",
+      "materials": "Garis masa, kad projek",
+      "remedial": "Gunakan satu tambahan dan satu pengurangan puluh bulat.",
+      "enrichment": "Cipta dua pelan kerja dengan tempoh akhir sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L081",
+      "year": 3,
+      "lesson": 81,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.1",
+          "text": "Menukar unit ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 50–51",
+      "title": "Menukar meter kepada sentimeter dan sebaliknya",
+      "objective": "Pada akhir PdP, murid dapat menukar meter kepada sentimeter dan sebaliknya mengikut kriteria kejayaan.",
+      "criteria": "Tiga penukaran panjang tepat.",
+      "phases": {
+        "engagement": "Papar pita 1 m dengan label 100 cm.",
+        "exploration": "Pasangan susun tiga segmen meter dan kira jumlah cm.",
+        "explanation": "Guru tunjuk 3 m=300 cm serta pecahan cm melebihi meter penuh.",
+        "elaboration": "Tukar 5 m kepada cm, 380 cm kepada m dan cm serta 1 m 35 cm kepada cm.",
+        "evaluation": "Tukar 7 m kepada cm, 450 cm kepada m dan cm, dan 2 m 25 cm kepada cm."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "700 cm; 4 m 50 cm; 225 cm.",
+      "materials": "Pita ukur, jalur 1 m",
+      "remedial": "Tukar 2 m dan 100 cm.",
+      "enrichment": "Cipta dua ukuran setara melebihi 4 m.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L082",
+      "year": 3,
+      "lesson": 82,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 52–53",
+      "title": "Menambah hingga tiga ukuran panjang",
+      "objective": "Pada akhir PdP, murid dapat menambah hingga tiga ukuran panjang mengikut kriteria kejayaan.",
+      "criteria": "Dua jumlah panjang berunit tepat.",
+      "phases": {
+        "engagement": "Papar jalur 120,185 dan 95 cm.",
+        "exploration": "Pasangan sejajarkan jalur dan kira jumlah panjang.",
+        "explanation": "Guru tunjuk penambahan unit sama serta penukaran m dan cm jika perlu.",
+        "elaboration": "Kira 125+210+155 cm dan 3 m 20 cm+1 m 45 cm.",
+        "evaluation": "Jumlahkan 215 + 130 + 145 cm dan 2 m 30 cm + 1 m 50 cm. Rekod unit formula."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "490 cm; 3 m 80 cm.",
+      "materials": "Pita ukur, kad ukuran",
+      "remedial": "Tambah dua panjang dalam cm.",
+      "enrichment": "Cipta tiga panjang yang jumlahnya 5 m.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L083",
+      "year": 3,
+      "lesson": 83,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran panjang melibatkan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 54–55",
+      "title": "Menolak ukuran panjang",
+      "objective": "Pada akhir PdP, murid dapat menolak ukuran panjang mengikut kriteria kejayaan.",
+      "criteria": "Dua baki panjang tepat.",
+      "phases": {
+        "engagement": "Papar pita 5 m 10 cm dan potongan 1 m 85 cm.",
+        "exploration": "Pasangan tukar kedua-dua ukuran kepada cm.",
+        "explanation": "Guru tunjuk tolakan dan tukar baki semula kepada m dan cm.",
+        "elaboration": "Kira 520−140−85 cm dan 7 m 20 cm−3 m 45 cm.",
+        "evaluation": "Kira 450 cm − 125 cm − 96 cm dan 6 m 40 cm − 2 m 15 cm."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "229 cm dan 4 m 25 cm.",
+      "materials": "Pita ukur, carta unit",
+      "remedial": "Tolak dua panjang dalam cm.",
+      "enrichment": "Cipta tolakan yang memerlukan pertukaran satu meter.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L084",
+      "year": 3,
+      "lesson": 84,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 56–57",
+      "title": "Mendarab ukuran panjang dengan nombor satu digit",
+      "objective": "Pada akhir PdP, murid dapat mendarab ukuran panjang dengan nombor satu digit mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab panjang dan satu bentuk setara tepat.",
+      "phases": {
+        "engagement": "Papar empat pita 125 cm setiap satu.",
+        "exploration": "Pasangan modelkan sambungan empat pita.",
+        "explanation": "Guru kaitkan 4×125 cm dengan jumlah 500 cm atau 5 m.",
+        "elaboration": "Kira 4×135 cm dan 5×3 m; tukar satu hasil kepada unit setara.",
+        "evaluation": "Kira 3 × 175 cm dan 6 × 2 m. Tulis satu jawapan setara jika boleh."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "525 cm atau 5 m 25 cm; 12 m.",
+      "materials": "Kad pita, pembaris",
+      "remedial": "Darab panjang dua digit dengan dua.",
+      "enrichment": "Cipta dua gabungan pita berjumlah 6 m.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L085",
+      "year": 3,
+      "lesson": 85,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.1",
+          "text": "Panjang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.1.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran panjang dengan nombor satu digit berkaitan meter dan sentimeter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 58–59",
+      "title": "Membahagi panjang kepada bahagian sama",
+      "objective": "Pada akhir PdP, murid dapat membahagi panjang kepada bahagian sama mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil bahagi panjang tepat.",
+      "phases": {
+        "engagement": "Papar model jalur 480 cm dengan empat bahagian.",
+        "exploration": "Pasangan tandakan empat bahagian sama panjang.",
+        "explanation": "Guru tunjuk bahagi dan semakan darab semula.",
+        "elaboration": "Kira 630 cm÷9 dan 24 m÷8; tafsir panjang setiap bahagian.",
+        "evaluation": "Kira 560 cm ÷ 7 dan 18 m ÷ 6 bagi dua cerita bahan hiasan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "80 cm dan 3 m bagi setiap bahagian.",
+      "materials": "Model bar, pita ukur",
+      "remedial": "Bahagi 100 cm kepada dua bahagian.",
+      "enrichment": "Cipta dua cerita potongan dengan panjang bahagian sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L086",
+      "year": 3,
+      "lesson": 86,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.1",
+          "text": "Menukar unit ukuran jisim melibatkan kilogram dan gram."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 60–61",
+      "title": "Menukar kilogram kepada gram dan sebaliknya",
+      "objective": "Pada akhir PdP, murid dapat menukar kilogram kepada gram dan sebaliknya mengikut kriteria kejayaan.",
+      "criteria": "Tiga penukaran jisim tepat.",
+      "phases": {
+        "engagement": "Papar pemberat 1 kg dan label 1 000 g.",
+        "exploration": "Pasangan banding 1 kg dengan 1 kg 200 g pada model.",
+        "explanation": "Guru tunjuk penukaran gram kepada kg dan g melalui kumpulan 1 000.",
+        "elaboration": "Tukar 5 kg kepada g,3 650 g kepada kg dan g serta 2 kg 80 g kepada g.",
+        "evaluation": "Tukar 3 kg kepada g, 2 480 g kepada kg dan g, dan 4 kg 25 g kepada g."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "3 000 g; 2 kg 480 g; 4 025 g.",
+      "materials": "Penimbang, kad jisim",
+      "remedial": "Tukar 1 kg dan 2 kg.",
+      "enrichment": "Cipta dua label setara bagi 4 kg 125 g.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L087",
+      "year": 3,
+      "lesson": 87,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran jisim melibatkan kilogram dan gram."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 62–63",
+      "title": "Menambah hingga tiga ukuran jisim",
+      "objective": "Pada akhir PdP, murid dapat menambah hingga tiga ukuran jisim mengikut kriteria kejayaan.",
+      "criteria": "Dua jumlah jisim tepat.",
+      "phases": {
+        "engagement": "Papar tiga bungkusan 750,470 dan 680 g.",
+        "exploration": "Pasangan jumlahkan bacaan menggunakan jadual gram.",
+        "explanation": "Guru tunjuk penyamaan unit sebelum menambah dan menukar hasil.",
+        "elaboration": "Jumlahkan 425+575+650 g dan 1 kg 350 g+2 kg 650 g.",
+        "evaluation": "Jumlahkan 350 + 625 + 925 g dan 2 kg 250 g + 1 kg 750 g."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "1 900 g dan 4 kg.",
+      "materials": "Bungkusan rekaan, penimbang, carta unit",
+      "remedial": "Jumlahkan dua bacaan gram.",
+      "enrichment": "Cipta tiga jisim dengan jumlah 3 kg.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L088",
+      "year": 3,
+      "lesson": 88,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.2",
+          "text": "Menyelesaikan ayat matematik tambah dan tolak hingga tiga ukuran jisim melibatkan kilogram dan gram."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 64–65",
+      "title": "Menolak dua jisim daripada satu bacaan",
+      "objective": "Pada akhir PdP, murid dapat menolak dua jisim daripada satu bacaan mengikut kriteria kejayaan.",
+      "criteria": "Dua baki jisim tepat.",
+      "phases": {
+        "engagement": "Papar model stok 3 000 g dan dua bungkusan keluar.",
+        "exploration": "Pasangan keluarkan 450 dan 825 g mengikut urutan.",
+        "explanation": "Guru tunjuk baki perantaraan dan penukaran kg kepada g.",
+        "elaboration": "Kira 5 000−1 350−720 g serta 7 kg 100 g−3 kg 650 g.",
+        "evaluation": "Kira 4 500 g − 1 240 g − 860 g dan 6 kg 250 g − 2 kg 875 g."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "2 400 g dan 3 kg 375 g.",
+      "materials": "Kad jisim, model bar",
+      "remedial": "Tolak bacaan gram dengan nombor bulat.",
+      "enrichment": "Cipta dua pengeluaran yang meninggalkan baki 2 kg.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L089",
+      "year": 3,
+      "lesson": 89,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran jisim dengan nombor satu digit dalam kilogram dan gram."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 66–67",
+      "title": "Mendarab jisim dengan nombor satu digit",
+      "objective": "Pada akhir PdP, murid dapat mendarab jisim dengan nombor satu digit mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab jisim berunit tepat.",
+      "phases": {
+        "engagement": "Papar empat bungkusan 325 g.",
+        "exploration": "Pasangan bina tambah berulang bagi empat bungkusan.",
+        "explanation": "Guru hubungkan darab dengan jumlah jisim dan unit asal.",
+        "elaboration": "Kira enam bungkusan 240 g dan empat bungkusan 3 kg.",
+        "evaluation": "Kira jisim lima bungkusan 280 g dan tiga bungkusan 2 kg. Tulis unit yang sama dengan input."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "1 400 g dan 6 kg.",
+      "materials": "Kad bungkusan, carta darab",
+      "remedial": "Darab dua bungkusan 100 g.",
+      "enrichment": "Cipta dua pesanan yang mempunyai jisim keseluruhan sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L090",
+      "year": 3,
+      "lesson": 90,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.2",
+          "text": "Jisim"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.2.3",
+          "text": "Menyelesaikan ayat matematik darab dan bahagi melibatkan ukuran jisim dengan nombor satu digit dalam kilogram dan gram."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 68–69",
+      "title": "Membahagi jisim sama banyak",
+      "objective": "Pada akhir PdP, murid dapat membahagi jisim sama banyak mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil bahagi serta tafsiran unit tepat.",
+      "phases": {
+        "engagement": "Papar bekalan 2 400 g untuk enam bahagian.",
+        "exploration": "Pasangan lakar enam bahagian sama berat.",
+        "explanation": "Guru tunjuk bahagi dan semak jumlah melalui darab songsang.",
+        "elaboration": "Kira 3 600 g÷8 dan 18 kg÷6; nyatakan jisim setiap bahagian.",
+        "evaluation": "Kira 3 150 g ÷ 7 dan 16 kg ÷ 8. Terangkan beza jumlah bahan dengan jisim setiap bahagian."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "450 g dan 2 kg setiap bahagian.",
+      "materials": "Model bar, kad jisim",
+      "remedial": "Agih 600 g kepada tiga bahagian.",
+      "enrichment": "Cipta dua agihan yang menghasilkan 500 g setiap bahagian.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L091",
+      "year": 3,
+      "lesson": 91,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "6.3",
+          "text": "Isipadu Cecair"
+        }
+      ],
+      "sp": [
+        {
+          "code": "6.3.1",
+          "text": "Menukar unit isi padu cecair melibatkan liter dan mililiter."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 70–71",
+      "title": "Menukar liter dengan mililiter",
+      "objective": "Pada akhir PdP, murid dapat menukar liter dengan mililiter mengikut kriteria kejayaan.",
+      "criteria": "Tiga penukaran isi padu cecair tepat.",
+      "phases": {
+        "engagement": "Papar bekas 1 L dengan label 1 000 mL.",
+        "exploration": "Pasangan gabungkan model satu liter dan 250 mL.",
+        "explanation": "Guru tunjuk penukaran melalui kumpulan seribu serta baki mL.",
+        "elaboration": "Tukar 4 L kepada mL,3 620 mL kepada L dan mL serta 2 L 75 mL kepada mL.",
+        "evaluation": "Tukar 6 L kepada mL, 2 780 mL kepada L dan mL, dan 3 L 45 mL kepada mL."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru tentukan tindakan susulan daripada PBD.",
+      "teacher_evidence": "6 000 mL; 2 L 780 mL; 3 045 mL.",
+      "materials": "Jag penyukat, kad unit isi padu",
+      "remedial": "Tukar 1 L dan 2 L kepada mL.",
+      "enrichment": "Cipta dua label setara bagi 5 L 150 mL.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    }
+  ]
+}

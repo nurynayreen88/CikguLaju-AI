@@ -1,0 +1,707 @@
+{
+  "status": "QA_HOLD",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L001",
+      "original": "Pada akhir PdP, murid dapat membilang seratus-seratus hingga 1000 dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membilang seratus-seratus hingga 1000 dan menjawab tiga daripada empat item angka atau perkataan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L002",
+      "original": "Pada akhir PdP, murid dapat menentukan nilai tempat dan nilai digit dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menentukan nilai tempat serta nilai digit bagi tiga daripada empat digit sasaran.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L003",
+      "original": "Pada akhir PdP, murid dapat menulis nombor dalam angka dan perkataan dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menukar angka kepada perkataan dan sebaliknya bagi tiga daripada empat nombor.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L004",
+      "original": "Pada akhir PdP, murid dapat membandingkan nilai dua nombor dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membandingkan tiga daripada empat pasangan nombor dan menjelaskan satu pilihan melalui nilai tempat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L005",
+      "original": "Pada akhir PdP, murid dapat melengkapkan tertib menaik dan menurun dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melengkapkan tiga daripada empat turutan menaik atau menurun.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L006",
+      "original": "Pada akhir PdP, murid dapat menjelaskan nilai digit apabila terdapat sifar dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menentukan tempat dan nilai bagi tiga daripada empat digit termasuk sifar.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L007",
+      "original": "Pada akhir PdP, murid dapat mencerakinkan nombor mengikut tempat dan nilai dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mencerakinkan tiga daripada empat nombor mengikut nilai tempat atau nilai digit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L008",
+      "original": "Pada akhir PdP, murid dapat menganggar kuantiti dengan set rujukan dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengelaskan tiga daripada empat set sebagai kurang atau lebih daripada 100 sebelum mengira.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L009",
+      "original": "Pada akhir PdP, murid dapat membundarkan nombor kepada puluh dan ratus terdekat dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membundarkan tiga daripada empat nombor kepada puluh atau ratus terdekat dan melakar satu garis nombor.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L010",
+      "original": "Pada akhir PdP, murid dapat menyebut pola nombor menaik dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menyambung tiga daripada empat pola menaik dan menyatakan satu sela.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L011",
+      "original": "Pada akhir PdP, murid dapat menyebut pola nombor menurun dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menyambung tiga daripada empat pola menurun dan menyatakan satu sela.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L012",
+      "original": "Pada akhir PdP, murid dapat melengkapkan pola nombor mudah dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengisi tiga daripada empat nombor hilang dalam pola.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L013",
+      "original": "Pada akhir PdP, murid dapat menggunakan perbandingan dalam situasi harian dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih tiga daripada empat nombor yang sepadan dengan perbandingan atau turutan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L014",
+      "original": "Pada akhir PdP, murid dapat membandingkan dua nombor dalam situasi berlabel dengan memenuhi kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih nombor lebih besar bagi tiga daripada empat pasangan dan memberi satu alasan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L015",
+      "original": "Pada akhir PdP, murid dapat menambah dua nombor tanpa mengumpul semula mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menjumlahkan tiga pasangan nombor tanpa pengumpulan semula serta melakar satu model blok.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L016",
+      "original": "Pada akhir PdP, murid dapat menambah tiga nombor dalam lingkungan 1000 mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menambah dua set tiga nombor dan menunjukkan satu pengumpulan semula.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L017",
+      "original": "Pada akhir PdP, murid dapat menolak dua nombor dengan pertukaran mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menolak dua nombor dalam lingkungan 1000 dengan mengumpul semula serta menyemak satu hasil melalui operasi tambah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L018",
+      "original": "Pada akhir PdP, murid dapat menolak berturut-turut daripada satu nombor mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menolak dua kuantiti berturut-turut dalam dua soalan serta mencatat empat baki.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L019",
+      "original": "Pada akhir PdP, murid dapat membina fakta darab dengan kumpulan sama mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membina dua model darab dan menyemak satu hasil melalui pertukaran faktor.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L020",
+      "original": "Pada akhir PdP, murid dapat menggunakan fakta darab dalam pembungkusan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membina dua ayat darab daripada kumpulan barang dan mengira hasilnya.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L021",
+      "original": "Pada akhir PdP, murid dapat mendarab nombor satu digit dengan sepuluh mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melengkapkan tiga fakta darab sepuluh dan menerangkan satu hasil sebagai bilangan puluh.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L022",
+      "original": "Pada akhir PdP, murid dapat mengira jumlah benda dalam kumpulan sepuluh mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menentukan dua jumlah kad dan satu bilangan pek sepuluh.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L023",
+      "original": "Pada akhir PdP, murid dapat membahagi sama banyak tanpa baki mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membahagikan dua set objek sama banyak dan merekod isi setiap kumpulan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L024",
+      "original": "Pada akhir PdP, murid dapat mengenal pasti hasil bahagi dan baki mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menentukan hasil bahagi dan baki bagi dua agihan berkumpulan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L025",
+      "original": "Pada akhir PdP, murid dapat membahagi gandaan sepuluh dengan sepuluh mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melengkapkan tiga ayat bahagi dengan sepuluh dan menyemak satu jawapan melalui darab.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L026",
+      "original": "Pada akhir PdP, murid dapat menyatakan baki apabila dibahagi dengan sepuluh mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menentukan bilangan pek penuh dan baki bagi dua kuantiti.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L027",
+      "original": "Pada akhir PdP, murid dapat mewakilkan masalah tambah dalam situasi harian mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis dua ayat tambah daripada cerita kutipan dan mengira jumlah berunit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L028",
+      "original": "Pada akhir PdP, murid dapat menentukan baki daripada cerita ringkas mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengira dua baki stok melalui tolakan dan menulis unit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L029",
+      "original": "Pada akhir PdP, murid dapat membina ayat darab daripada situasi harian mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mewakilkan dua situasi kumpulan sama dengan ayat darab dan hasil berunit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L030",
+      "original": "Pada akhir PdP, murid dapat menyelesaikan masalah bahagi dalam situasi harian mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menyelesaikan dua masalah bahagi serta menyatakan baki jika ada.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L031",
+      "original": "Pada akhir PdP, murid dapat mengenal satu perdua melalui lipatan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melipat dua model kepada dua bahagian sama besar, menandakan perdua dan memberi satu sebab.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L032",
+      "original": "Pada akhir PdP, murid dapat membezakan satu perdua dengan satu perempat mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menamakan empat pecahan daripada model perdua dan perempat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L033",
+      "original": "Pada akhir PdP, murid dapat mewakilkan dua perempat dan tiga perempat mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melorek satu, dua dan tiga perempat pada tiga model dan menyebut satu pecahan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L034",
+      "original": "Pada akhir PdP, murid dapat menulis pecahan daripada jalur berlorek mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis tiga simbol pecahan daripada jalur berlorek dan menyebut satu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L035",
+      "original": "Pada akhir PdP, murid dapat memadankan nama pecahan dengan simbol mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menukar tiga nama pecahan kepada simbol serta melukis satu model.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L036",
+      "original": "Pada akhir PdP, murid dapat mewakilkan pecahan dengan gambar rajah mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melorek dua model pecahan mengikut pengangka dan penyebut serta menyebutnya.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L037",
+      "original": "Pada akhir PdP, murid dapat menjelaskan pengangka dan penyebut mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melabel pengangka dan penyebut dua pecahan serta menulis satu pecahan daripada model.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L038",
+      "original": "Pada akhir PdP, murid dapat menulis pecahan wajar daripada gambar dan sebutan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis tiga pecahan wajar daripada sebutan atau gambar.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L039",
+      "original": "Pada akhir PdP, murid dapat membandingkan pecahan yang sama penyebut mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membandingkan dua pasangan pecahan sama penyebut dan memberi satu alasan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L040",
+      "original": "Pada akhir PdP, murid dapat membandingkan pecahan melalui jalur sama panjang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membandingkan dua pasangan pecahan menggunakan jalur sama panjang serta menunjukkan satu bukti.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L041",
+      "original": "Pada akhir PdP, murid dapat menukar persepuluh kepada nombor perpuluhan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menukar tiga pecahan persepuluh kepada perpuluhan dan melorek satu model.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L042",
+      "original": "Pada akhir PdP, murid dapat memadankan pecahan persepuluh dengan perpuluhan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menukar tiga pecahan persepuluh kepada perpuluhan dan menerangkan satu padanan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L043",
+      "original": "Pada akhir PdP, murid dapat membaca perpuluhan daripada petak berlorek mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membaca dan menulis tiga perpuluhan daripada model sepuluh petak.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L044",
+      "original": "Pada akhir PdP, murid dapat memadankan sebutan perpuluhan dengan model mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memadankan tiga sebutan perpuluhan dengan lorekan dan angka.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L045",
+      "original": "Pada akhir PdP, murid dapat menunjukkan perpuluhan pada garis nombor mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menandakan tiga perpuluhan pada garis 0–1 dan memadankan satu model.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L046",
+      "original": "Pada akhir PdP, murid dapat membaca kedudukan perpuluhan pada garis nombor mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menandakan dua perpuluhan, membaca satu titik dan menerangkan satu kedudukan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L047",
+      "original": "Pada akhir PdP, murid dapat melorek perpuluhan pada jalur persepuluh mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melorek dan melabel tiga perpuluhan pada jalur sepuluh bahagian.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L048",
+      "original": "Pada akhir PdP, murid dapat mengesan lorekan perpuluhan yang tidak sepadan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membetulkan satu label atau lorekan salah dan membina model 0.4.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L049",
+      "original": "Pada akhir PdP, murid dapat menulis perpuluhan daripada gambar dan garis mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis tiga perpuluhan daripada garis nombor atau jalur berlorek.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L050",
+      "original": "Pada akhir PdP, murid dapat menulis perpuluhan yang disebut dan ditunjukkan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis tiga perpuluhan daripada sebutan, model atau kedudukan titik.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L051",
+      "original": "Pada akhir PdP, murid dapat membandingkan perpuluhan pada garis nombor mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membandingkan dua pasangan perpuluhan dan melakar satu garis nombor.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L052",
+      "original": "Pada akhir PdP, murid dapat menentukan perpuluhan lebih besar melalui lorekan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membandingkan dua pasangan perpuluhan menggunakan lorekan sama saiz.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L053",
+      "original": "Pada akhir PdP, murid dapat menggunakan model yang sama bagi pecahan dan perpuluhan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menukar dua pecahan persepuluh dan membandingkannya dengan perpuluhan menggunakan satu bukti garis nombor.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L054",
+      "original": "Pada akhir PdP, murid dapat membandingkan nilai dalam dua bentuk perwakilan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membandingkan dua pasangan pecahan dan perpuluhan serta menerangkan satu keputusan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L055",
+      "original": "Pada akhir PdP, murid dapat membandingkan bahagian yang digunakan dalam situasi harian mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih bahagian lebih besar dalam dua situasi harian dan menunjukkan satu bukti jalur.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L056",
+      "original": "Pada akhir PdP, murid dapat membaca perbandingan perpuluhan pada tolok bergambar mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih dua tolok lebih penuh dan menjelaskan satu pilihan melalui kedudukan titik.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L057",
+      "original": "Pada akhir PdP, murid dapat mengenal wang kertas Malaysia hingga RM100 mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih empat denominasi wang kertas Malaysia yang disebut.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L058",
+      "original": "Pada akhir PdP, murid dapat membezakan nilai syiling dan wang kertas mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengelaskan empat kad kepada ringgit atau sen serta membaca dua nilai.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L059",
+      "original": "Pada akhir PdP, murid dapat menentukan nilai sejumlah wang kertas mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menjumlahkan dua gabungan wang kertas dalam ringgit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L060",
+      "original": "Pada akhir PdP, murid dapat memadankan gabungan wang yang sama nilai mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membina dua gabungan wang bernilai RM30 dan RM50 menggunakan denominasi diberi.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L061",
+      "original": "Pada akhir PdP, murid dapat menambah harga dua barangan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis dua ayat tambah harga dan mengira jumlah dalam ringgit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L062",
+      "original": "Pada akhir PdP, murid dapat menjumlahkan dua kutipan wang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menjumlahkan dua pasangan kutipan wang dan menulis satu ayat matematik.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L063",
+      "original": "Pada akhir PdP, murid dapat menambah harga tiga barangan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menambah dua set tiga harga serta mencatat jumlah perantaraan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L064",
+      "original": "Pada akhir PdP, murid dapat menyemak jumlah tiga nilai wang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menjumlahkan dua set tiga amaun wang dengan menunjukkan pengelompokan RM50.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L065",
+      "original": "Pada akhir PdP, murid dapat menentukan baki selepas satu bayaran mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengira dua baki wang selepas satu bayaran.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L066",
+      "original": "Pada akhir PdP, murid dapat mengira wang pulangan bagi satu belian mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengira dua wang pulangan daripada amaun bayaran dan harga.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L067",
+      "original": "Pada akhir PdP, murid dapat menolak dua belanja daripada satu jumlah mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengira dua baki akhir selepas dua perbelanjaan dan menunjukkan satu baki perantaraan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L068",
+      "original": "Pada akhir PdP, murid dapat mendarab harga seunit dengan bilangan barang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis dua ayat darab harga seunit dan mengira kos keseluruhan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L069",
+      "original": "Pada akhir PdP, murid dapat menentukan kos beberapa barang sama harga mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengira dua jumlah harga bagi barang sama harga dalam ringgit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L070",
+      "original": "Pada akhir PdP, murid dapat membahagi wang sama banyak mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membahagi dua amaun wang sama banyak dan menyatakan nilai setiap kumpulan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L071",
+      "original": "Pada akhir PdP, murid dapat mencari nilai bahagian yang sama mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengira dua harga atau nilai seunit daripada jumlah dibahagi sama banyak.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L072",
+      "original": "Pada akhir PdP, murid dapat membina nilai wang dengan beberapa denominasi mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membina dua gabungan wang sah dan menulis jumlah setiap gabungan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L073",
+      "original": "Pada akhir PdP, murid dapat mengira jumlah wang yang dikumpulkan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menjumlahkan dua set tiga kutipan wang.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L074",
+      "original": "Pada akhir PdP, murid dapat menentukan baki daripada dua perbelanjaan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis dua ayat tolak daripada cerita perbelanjaan dan menentukan baki.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L075",
+      "original": "Pada akhir PdP, murid dapat memilih darab atau bahagi bagi situasi wang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih darab atau bahagi dalam dua situasi wang dan mengira hasil.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L076",
+      "original": "Pada akhir PdP, murid dapat membaca senggatan minit pada muka jam mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menandakan senggatan minit ke-8, ke-15 dan ke-27 pada muka jam.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L077",
+      "original": "Pada akhir PdP, murid dapat membaca jarum minit pada senggatan kecil mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membaca dan menulis tiga waktu daripada muka jam bersenggat minit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L078",
+      "original": "Pada akhir PdP, murid dapat menunjukkan waktu dalam jam dan minit mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menetapkan kedua-dua jarum jam bagi tiga waktu dan membaca satu waktu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L079",
+      "original": "Pada akhir PdP, murid dapat membezakan suku jam dengan setengah jam mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menetapkan dua waktu suku atau setengah jam serta menyatakan 15, 30 dan 60 minit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L080",
+      "original": "Pada akhir PdP, murid dapat menukar waktu antara angka dengan perkataan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menulis dua waktu daripada sebutan dan membaca satu waktu berangka.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L081",
+      "original": "Pada akhir PdP, murid dapat merekod waktu aktiviti sekolah mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat merekod dua waktu aktiviti beserta penanda tempoh hari.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L082",
+      "original": "Pada akhir PdP, murid dapat merekod waktu rutin harian dalam jadual mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat merekod tiga waktu rutin bersama peristiwa dan penanda tempoh hari.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L083",
+      "original": "Pada akhir PdP, murid dapat mengaitkan satu jam dengan minit mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menandakan tiga kedudukan jarum minit dan menyatakan 1 jam bersamaan 60 minit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L084",
+      "original": "Pada akhir PdP, murid dapat mengaitkan satu hari dengan jam mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat melengkapkan tiga persamaan yang mengaitkan hari, jam dan minit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L085",
+      "original": "Pada akhir PdP, murid dapat menyusun catatan waktu rutin sekolah mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menyusun tiga waktu rutin dari awal hingga lewat dan memadankan peristiwa.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L086",
+      "original": "Pada akhir PdP, murid dapat membetulkan catatan waktu daripada muka jam mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membetulkan dua catatan waktu yang salah serta mengekalkan satu yang tepat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L087",
+      "original": "Pada akhir PdP, murid dapat mengenal pembaris sentimeter dan pita meter mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih alat dan unit panjang yang munasabah bagi tiga objek.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L088",
+      "original": "Pada akhir PdP, murid dapat memilih unit panjang yang munasabah mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih sentimeter atau meter bagi tiga objek dan menyebut nama kedua-dua unit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L089",
+      "original": "Pada akhir PdP, murid dapat mengukur objek dari tanda sifar mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengukur dua jalur dari tanda sifar dan merekod bacaan dalam sentimeter.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L090",
+      "original": "Pada akhir PdP, murid dapat mengukur panjang dan melukis garis lurus mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengukur satu jalur dan melukis satu garis lurus mengikut panjang diberi.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L091",
+      "original": "Pada akhir PdP, murid dapat menganggar panjang dengan jalur rujukan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengelaskan tiga jalur berbanding rujukan 20 cm sebelum mengukur.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L092",
+      "original": "Pada akhir PdP, murid dapat membuat anggaran relatif menggunakan sentimeter mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengelaskan tiga jalur berbanding rujukan 12 cm dan menerangkan cara membanding.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L093",
+      "original": "Pada akhir PdP, murid dapat memilih gram atau kilogram mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih gram atau kilogram bagi tiga objek dan menyebut nama kedua-dua unit.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L094",
+      "original": "Pada akhir PdP, murid dapat menimbang objek dan membaca skala mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menimbang dua objek selepas menyemak sifar dan merekod bacaan dalam gram.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L095",
+      "original": "Pada akhir PdP, murid dapat merekod bacaan penimbang dalam gram mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat merekod dua bacaan penimbang dalam gram selepas semakan sifar.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L096",
+      "original": "Pada akhir PdP, murid dapat menganggar jisim berbanding bungkusan rujukan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menganggar tiga jisim berbanding 500 g dan menyemak dengan penimbang.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L097",
+      "original": "Pada akhir PdP, murid dapat menguji anggaran jisim melalui timbangan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menganggar dua jisim berbanding 1 kg dan menyemak dengan penimbang.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L098",
+      "original": "Pada akhir PdP, murid dapat mengenal liter dan mililiter pada bekas mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengenal pasti unit tiga label isi padu dan menyebut liter serta mililiter.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L099",
+      "original": "Pada akhir PdP, murid dapat memilih unit bagi isi padu cecair mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih liter atau mililiter bagi tiga sukatan dan memberi alasan munasabah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L100",
+      "original": "Pada akhir PdP, murid dapat menyukat air pada paras mata mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menyukat 150 mL dan 350 mL pada paras mata.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L101",
+      "original": "Pada akhir PdP, murid dapat merekod dua bacaan isi padu mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menyukat dan merekod dua isi padu dalam mililiter.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L102",
+      "original": "Pada akhir PdP, murid dapat menganggar isi padu menggunakan bekas rujukan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menganggar dua isi padu berbanding 500 mL sebelum menyukat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L103",
+      "original": "Pada akhir PdP, murid dapat menyemak anggaran isi padu dengan sukatan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menganggar dua isi padu berbanding 300 mL dan merekod bacaan semakan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L104",
+      "original": "Pada akhir PdP, murid dapat menganggar dan mengukur objek dalam situasi harian mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menentukan sama ada dua jalur muat lurus dalam ruang 20 cm dan menyemak panjangnya.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L105",
+      "original": "Pada akhir PdP, murid dapat menganggar sukatan minuman dan mengujinya mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menganggar dua sukatan berbanding 250 mL dan menguji dengan alat penyukat.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L106",
+      "original": "Pada akhir PdP, murid dapat membezakan kubus, kuboid dan piramid mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menamakan tiga pepejal berdasarkan bentuk tapak, muka atau puncak.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L107",
+      "original": "Pada akhir PdP, murid dapat mengenal bentuk asas pada permukaan pepejal mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memadankan tiga bentuk rata dengan muka pepejal dan menunjukkan satu tekapan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L108",
+      "original": "Pada akhir PdP, murid dapat mengenal bentangan kubus yang boleh dilipat mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memilih dan melipat bentangan kubus yang sah serta mengenal pasti muka bertentangan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L109",
+      "original": "Pada akhir PdP, murid dapat mengenal bentuk rata daripada ciri-cirinya mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat memadankan tiga bentuk rata berdasarkan sisi dan bucu.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L110",
+      "original": "Pada akhir PdP, murid dapat melukis bentuk rata melalui tekapan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menekap dan melabel satu segi empat sama serta satu bulatan.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L111",
+      "original": "Pada akhir PdP, murid dapat membezakan bentuk objek dan bentuk pada permukaannya mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menamakan dua bentuk pada permukaan pepejal serta menyatakan satu ciri setiap bentuk.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L112",
+      "original": "Pada akhir PdP, murid dapat melukis bentuk untuk label bergambar mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menekap bulatan dan segi empat tepat dengan sempadan tertutup serta melabelnya.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L113",
+      "original": "Pada akhir PdP, murid dapat mengumpul data pilihan kelas melalui gundalan mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat merekod tiga kekerapan buah melalui gundalan dan menyemak jumlah enam respons.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L114",
+      "original": "Pada akhir PdP, murid dapat mengelas dan merekod data ringkas mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengelaskan tujuh respons perjalanan kepada tiga kategori dan menyemak jumlah.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L115",
+      "original": "Pada akhir PdP, murid dapat membaca kedua-dua paksi carta palang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat mengenal pasti paksi kategori, membaca satu nilai dan menentukan palang tertinggi.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L116",
+      "original": "Pada akhir PdP, murid dapat mendapatkan maklumat daripada palang yang tinggi berbeza mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat membaca satu nilai carta palang, mengenal pasti kategori terendah dan mengira beza.",
+      "ready": false
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y2-L117",
+      "original": "Pada akhir PdP, murid dapat menjawab soalan situasi daripada carta palang mengikut kriteria kejayaan.",
+      "revised": "Pada akhir PdP, murid dapat menjawab tiga soalan daripada carta palang dengan menunjukkan dua palang yang dibandingkan.",
+      "ready": false
+    }
+  ]
+}

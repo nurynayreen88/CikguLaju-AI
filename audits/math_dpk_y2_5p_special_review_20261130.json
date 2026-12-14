@@ -1,0 +1,13 @@
+{
+  "status": "QA_HOLD",
+  "lesson_id": "SK27-DPK3-MATH-Y2-L017",
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "source_catalogue_pages": "Jilid 1, hlm. 62–69",
+  "reviewed_session_reference": "DPK Edisi 3, hlm. 24; Buku Teks Jilid 1, hlm. 66–69; Buku Aktiviti, hlm. 44–48",
+  "source_path": "staging/matematik/tahun2/lesson_017.py",
+  "assessment": "531 − 247 dan 620 − 156",
+  "independent_calculation": "531−247=284;620−156=464;284+247=531;464+156=620",
+  "criteria": "2 daripada 2 hasil tolak tepat, penjajaran digit mengikut lajur dan sekurang-kurangnya satu pertukaran yang betul.",
+  "finding": "Rujukan katalog lebih luas daripada rujukan sesi khusus. Gunakan rujukan sesi khusus dalam dokumen, kekalkan halaman katalog untuk padanan identiti. PBD asal tidak berubah.",
+  "ready": false
+}

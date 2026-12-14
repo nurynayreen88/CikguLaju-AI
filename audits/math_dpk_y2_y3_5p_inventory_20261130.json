@@ -1,0 +1,39 @@
+{
+  "status": "QA_HOLD",
+  "scope": "Structural checks only, no academic or print approval",
+  "years": [
+    {
+      "year": 2,
+      "checked": 117,
+      "remaining": 0,
+      "slots30": 42,
+      "slots60": 75,
+      "minutes": 5760,
+      "source_blob": "aa688e749973646c4a07c7430b588019b5657748",
+      "batch_blobs": [
+        "eb3eea3742f29306d814c983983a6583e66357a6",
+        "2206df234d572110f0fd88d32f9ed734a09fa09f",
+        "a35c2632fbf39649319dda95df2615e077797c25",
+        "ebe7c8af66bf92889c93c08b5a189d758f39d82e",
+        "66e7827689d74b9337bdbab8902f20bc74d496b7"
+      ]
+    },
+    {
+      "year": 3,
+      "checked": 117,
+      "remaining": 0,
+      "slots30": 42,
+      "slots60": 75,
+      "minutes": 5760,
+      "source_blob": "479429e03b97e78441487ead9c9c04246f3baa71",
+      "batch_blobs": [
+        "c4e7094bdf66baf689a07d2376d1e90346de7775",
+        "e8f0da24b0040d6a5cc7a1390c988eb96e4dc156",
+        "a3380a927b5e4ac83608d4af678103ba119e19f8",
+        "e4448d4ec83ea72563b97efea3251e66b7a95f4d",
+        "13d1224f1d21a04bbbe31dd005a31cd436b64685"
+      ]
+    }
+  ],
+  "ready": false
+}

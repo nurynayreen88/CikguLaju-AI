@@ -1,0 +1,1156 @@
+{
+  "status": "QA_HOLD",
+  "source_blob": "479429e03b97e78441487ead9c9c04246f3baa71",
+  "records": [
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L041",
+      "year": 3,
+      "lesson": 41,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.2",
+          "text": "Menyebut dan menulis satu peratus hingga seratus peratus."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 104–106",
+      "title": "Menggunakan simbol peratus dengan tepat",
+      "objective": "Pada akhir PdP, murid dapat menggunakan simbol peratus dengan tepat mengikut kriteria kejayaan.",
+      "criteria": "Tiga tulisan peratus dan satu sebutan tepat.",
+      "phases": {
+        "engagement": "Papar kad 8%, 80 dan 80%.",
+        "exploration": "Pasangan asingkan kad peratus daripada nombor tanpa simbol.",
+        "explanation": "Guru jelaskan simbol % selepas angka dan makna daripada seratus.",
+        "elaboration": "Tulis dua belas peratus, tiga peratus dan enam puluh peratus.",
+        "evaluation": "Tulis lima peratus, empat puluh peratus dan satu peratus dengan simbol; sebut satu label lengkap."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "5%, 40% dan 1%.",
+      "materials": "Kad angka dan peratus",
+      "remedial": "Padankan 1% dengan sebutan.",
+      "enrichment": "Cipta dua kad label salah untuk dibetulkan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L042",
+      "year": 3,
+      "lesson": 42,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.1",
+          "text": "Mewakilkan peratus dalam petak seratus dan sebaliknya."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 104–107",
+      "title": "Mewakilkan peratus dua hala dengan petak seratus",
+      "objective": "Pada akhir PdP, murid dapat mewakilkan peratus dua hala dengan petak seratus mengikut kriteria kejayaan.",
+      "criteria": "Dua lorekan dan satu bacaan tepat.",
+      "phases": {
+        "engagement": "Papar grid 42 petak berlorek.",
+        "exploration": "Pasangan kira lorekan dan bina satu grid 16%.",
+        "explanation": "Guru terangkan bilangan petak daripada seratus menentukan peratus.",
+        "elaboration": "Lorek 24% dan 81%; baca grid dengan 36 petak berlorek.",
+        "evaluation": "Bina model 27% dan 75%. Baca satu grid dengan 53 petak berlorek."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "27 serta 75 petak dilorek; grid ketiga mewakili 53%.",
+      "materials": "Petak seratus, pensel warna",
+      "remedial": "Lorek satu baris penuh dahulu.",
+      "enrichment": "Bina dua grid yang jumlah lorekannya 100 petak.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L043",
+      "year": 3,
+      "lesson": 43,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.2",
+          "text": "Menyebut dan menulis satu peratus hingga seratus peratus."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 104–106",
+      "title": "Menulis peratus daripada sebutan dan angka",
+      "objective": "Pada akhir PdP, murid dapat menulis peratus daripada sebutan dan angka mengikut kriteria kejayaan.",
+      "criteria": "Tiga label peratus tepat.",
+      "phases": {
+        "engagement": "Papar label 32% dan 61%.",
+        "exploration": "Pasangan baca kad dan padankan dengan sebutan.",
+        "explanation": "Guru model tulisan angka diikuti simbol % tanpa menukar susunan digit.",
+        "elaboration": "Tulis dua puluh lapan peratus, enam peratus dan lapan puluh empat peratus.",
+        "evaluation": "Guru menyebut empat puluh satu peratus, tujuh puluh tiga peratus dan sembilan peratus. Murid tulis ketiga-tiganya."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "41%, 73% dan 9%.",
+      "materials": "Kad sebutan, papan mini",
+      "remedial": "Gunakan kad nombor satu digit.",
+      "enrichment": "Cipta kuiz sebutan tiga peratus untuk rakan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L044",
+      "year": 3,
+      "lesson": 44,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98, 104–107",
+      "title": "Membina tiga label bagi satu model perseratus",
+      "objective": "Pada akhir PdP, murid dapat membina tiga label bagi satu model perseratus mengikut kriteria kejayaan.",
+      "criteria": "Empat label penukaran tepat.",
+      "phases": {
+        "engagement": "Papar model 32 petak berlorek.",
+        "exploration": "Pasangan padankan 32/100, 0.32 dan 32% pada satu grid.",
+        "explanation": "Guru jelaskan nilai tidak berubah walaupun simbol berubah.",
+        "elaboration": "Label 24/100 dan 0.07 dalam dua bentuk lain.",
+        "evaluation": "Labelkan 46/100 dalam dua bentuk lain; labelkan 0.09 dalam pecahan perseratus dan peratus."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "0.46 serta 46%; 9/100 serta 9%.",
+      "materials": "Petak seratus, kad tiga bentuk",
+      "remedial": "Padankan 10/100,0.10 dan 10%.",
+      "enrichment": "Cipta tiga label bagi satu model baharu.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L045",
+      "year": 3,
+      "lesson": 45,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98, 104–107",
+      "title": "Menukar antara peratus, pecahan dan perpuluhan",
+      "objective": "Pada akhir PdP, murid dapat menukar antara peratus, pecahan dan perpuluhan mengikut kriteria kejayaan.",
+      "criteria": "Empat penukaran dan satu lorekan tepat.",
+      "phases": {
+        "engagement": "Papar 68% sebagai lorekan petak seratus.",
+        "exploration": "Pasangan kira petak dan susun label pecahan serta perpuluhan.",
+        "explanation": "Guru hubungkan 68%,68/100 dan 0.68 melalui model sama.",
+        "elaboration": "Tukar 34% dan 6% kepada dua bentuk; lorek satu.",
+        "evaluation": "Tukar 51% dan 8% kepada pecahan perseratus dan perpuluhan. Buktikan satu kes menggunakan lorekan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "51/100 dan 0.51; 8/100 dan 0.08.",
+      "materials": "Petak seratus, kad label",
+      "remedial": "Gunakan 20% dan 5%.",
+      "enrichment": "Tulis tiga bentuk bagi 100% dan 50%.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L046",
+      "year": 3,
+      "lesson": 46,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98, 104–107",
+      "title": "Memadankan pecahan perseratus, perpuluhan dan peratus",
+      "objective": "Pada akhir PdP, murid dapat memadankan pecahan perseratus, perpuluhan dan peratus mengikut kriteria kejayaan.",
+      "criteria": "Tiga hasil penukaran tepat.",
+      "phases": {
+        "engagement": "Papar 23 petak berlorek dan tiga kad label.",
+        "exploration": "Pasangan padankan 23/100,0.23 dan 23%.",
+        "explanation": "Guru tunjuk perpuluhan perseratus dan peratus daripada bilangan petak.",
+        "elaboration": "Tukar 0.38 kepada dua bentuk dan 4% kepada perpuluhan.",
+        "evaluation": "Tukar 0.62 kepada pecahan perseratus dan peratus. Tulis perpuluhan yang mewakili 7%."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "62/100 dan 62%; 0.07.",
+      "materials": "Grid seratus, kad simbol",
+      "remedial": "Padankan 0.01 dengan 1%.",
+      "enrichment": "Bina jadual lima nilai setara.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L047",
+      "year": 3,
+      "lesson": 47,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98, 104–110",
+      "title": "Menjelaskan nilai yang sama dalam situasi harian",
+      "objective": "Pada akhir PdP, murid dapat menjelaskan nilai yang sama dalam situasi harian mengikut kriteria kejayaan.",
+      "criteria": "Pecahan, peratus dan penerangan kesetaraan tepat.",
+      "phases": {
+        "engagement": "Papar rekod penggunaan kertas 0.44 dan 44%.",
+        "exploration": "Pasangan lorek kedua-dua nilai pada grid sama saiz.",
+        "explanation": "Guru terangkan mengapa 44/100 dan 44% mewakili nilai sama.",
+        "elaboration": "Banding 0.31 dengan 31%; tulis pecahan perseratus.",
+        "evaluation": "Wakilkan 0.57 sebagai pecahan dan peratus. Banding dengan label 57% daripada petak yang sama."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "57/100 dan 57%; kedua-dua label menunjukkan nilai sama.",
+      "materials": "Petak seratus, kad situasi",
+      "remedial": "Padankan 0.20 dengan 20%.",
+      "enrichment": "Cipta dua catatan harian setara.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L048",
+      "year": 3,
+      "lesson": 48,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.3",
+          "text": "Peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.3.1",
+          "text": "Mewakilkan peratus dalam petak seratus dan sebaliknya."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 104–107",
+      "title": "Mewakilkan peratus pada petak seratus",
+      "objective": "Pada akhir PdP, murid dapat mewakilkan peratus pada petak seratus mengikut kriteria kejayaan.",
+      "criteria": "Satu lorekan dan satu bacaan peratus tepat.",
+      "phases": {
+        "engagement": "Papar empat baris penuh pada petak 10×10.",
+        "exploration": "Pasangan kira empat puluh petak dan padankan 40%.",
+        "explanation": "Guru tunjuk baris penuh serta petak tambahan bagi 26%.",
+        "elaboration": "Lorek 29% dan baca grid 72 petak berlorek.",
+        "evaluation": "Lorek 35% pada grid pertama dan tulis peratus bagi grid kedua yang mempunyai 68 petak berlorek."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "35 daripada 100 petak dilorek; 68%.",
+      "materials": "Petak seratus kosong dan berlorek",
+      "remedial": "Lorek 10% dan 20%.",
+      "enrichment": "Lakar dua grid dengan beza 15 mata peratus.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L049",
+      "year": 3,
+      "lesson": 49,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "3.2",
+          "text": "Perpuluhan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.2.1",
+          "text": "Membanding nilai dua perpuluhan melibatkan hingga dua tempat perpuluhan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 99, 110–113",
+      "title": "Membanding dua ukuran perpuluhan bergambar",
+      "objective": "Pada akhir PdP, murid dapat membanding dua ukuran perpuluhan bergambar mengikut kriteria kejayaan.",
+      "criteria": "Tiga perbandingan dan satu alasan tepat.",
+      "phases": {
+        "engagement": "Papar jalur 0.68 dan 0.86 sama panjang.",
+        "exploration": "Pasangan kenal pasti digit persepuluh yang berbeza.",
+        "explanation": "Guru tunjuk perbandingan persepuluh diikuti perseratus, termasuk sifar hujung.",
+        "elaboration": "Banding 0.42/0.47,0.81/0.18 dan 0.50/0.5.",
+        "evaluation": "Banding pasangan 0.34/0.31, 0.72/0.27 dan 0.60/0.6. Beri satu alasan berpandukan garis nombor."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "0.34 > 0.31; 0.72 > 0.27; kedua-dua 0.6 sama nilai.",
+      "materials": "Jalur seratus, garis nombor",
+      "remedial": "Banding dua perpuluhan satu tempat.",
+      "enrichment": "Susun lima perpuluhan secara menaik.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L050",
+      "year": 3,
+      "lesson": 50,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "3.4",
+          "text": "Perkaitan antara pecahan, perpuluhan dan peratus"
+        }
+      ],
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "Membuat perkaitan antara pecahan, perpuluhan dan peratus ."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 1, hlm. 96–98, 104–107",
+      "title": "Menyemak beberapa label bagi satu kuantiti",
+      "objective": "Pada akhir PdP, murid dapat menyemak beberapa label bagi satu kuantiti mengikut kriteria kejayaan.",
+      "criteria": "Tiga label penukaran tepat.",
+      "phases": {
+        "engagement": "Papar model 56/100 dengan kad 0.56 dan 65%.",
+        "exploration": "Pasangan kenal pasti kad sepadan dan betulkan kad salah.",
+        "explanation": "Guru semak tiga bentuk melalui bilangan petak yang sama.",
+        "elaboration": "Padankan 32/100 dan 0.32 dengan peratus; tukar 76% kepada dua bentuk.",
+        "evaluation": "Padankan 43/100 dengan 0.43 dan satu kad peratus. Tukar 92% kepada pecahan perseratus dan perpuluhan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "43%; 92/100 dan 0.92.",
+      "materials": "Petak seratus, kad label",
+      "remedial": "Padankan 25/100 dengan 25%.",
+      "enrichment": "Cipta satu set tiga label dengan satu kesilapan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L051",
+      "year": 3,
+      "lesson": 51,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 2–3",
+      "title": "Menambah harga dua barangan dalam situasi harian",
+      "objective": "Pada akhir PdP, murid dapat menambah harga dua barangan dalam situasi harian mengikut kriteria kejayaan.",
+      "criteria": "Dua jumlah wang tepat.",
+      "phases": {
+        "engagement": "Papar dua invois contoh RM850 dan RM1 275.",
+        "exploration": "Pasangan asingkan harga dan jumlah yang dicari.",
+        "explanation": "Guru tunjuk penambahan mengikut nilai tempat dan unit RM.",
+        "elaboration": "Kira RM1 380+RM2 415 dan RM3 260+RM745.",
+        "evaluation": "Kira jumlah RM1 245 serta RM2 580 dan RM3 720 serta RM856. Minta catat unit."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM3 825 dan RM4 576.",
+      "materials": "Invois rekaan, carta tempat",
+      "remedial": "Tambah dua harga tiga digit.",
+      "enrichment": "Cipta dua belian dengan jumlah RM5 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L052",
+      "year": 3,
+      "lesson": 52,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 2–5",
+      "title": "Menjumlahkan tiga nilai wang daripada situasi harian",
+      "objective": "Pada akhir PdP, murid dapat menjumlahkan tiga nilai wang daripada situasi harian mengikut kriteria kejayaan.",
+      "criteria": "Dua ayat tambah dan jumlah tepat.",
+      "phases": {
+        "engagement": "Papar tiga tag RM245, RM126 dan RM417.",
+        "exploration": "Pasangan susun tiga nilai mengikut lajur.",
+        "explanation": "Guru tunjuk pengumpulan semula ketika menambah tiga harga.",
+        "elaboration": "Kira RM185+RM216+RM324 serta RM420+RM380+RM125.",
+        "evaluation": "Beri belian RM285, RM174 dan RM512, serta tiga kutipan RM640, RM785 dan RM150. Minta ayat tambah dan unit."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM971 dan RM1 575. Setiap ayat tambah mengandungi tiga nilai wang.",
+      "materials": "Tag harga, papan mini",
+      "remedial": "Jumlah tiga nilai dua digit dahulu.",
+      "enrichment": "Cipta tiga harga berjumlah RM1 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L053",
+      "year": 3,
+      "lesson": 53,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 4–6",
+      "title": "Menentukan baki wang selepas satu belian",
+      "objective": "Pada akhir PdP, murid dapat menentukan baki wang selepas satu belian mengikut kriteria kejayaan.",
+      "criteria": "Dua baki wang tepat.",
+      "phases": {
+        "engagement": "Papar wang RM2 800 dan bil RM735.",
+        "exploration": "Pasangan bina model bar harga dan baki.",
+        "explanation": "Guru tunjuk pengiraan baki serta semakan melalui tambah.",
+        "elaboration": "Kira baki RM3 250 selepas RM1 425 dan RM2 600 selepas RM685.",
+        "evaluation": "Kira baki RM4 025 selepas bayar RM1 268 dan baki RM3 500 selepas bayar RM845."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM2 757 dan RM2 655.",
+      "materials": "Wang contoh, model bar",
+      "remedial": "Gunakan nilai ratus bulat.",
+      "enrichment": "Cipta dua belian dengan baki RM500.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L054",
+      "year": 3,
+      "lesson": 54,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "Menyelesaikan masalah tambah dan tolak melibatkan hingga tiga nilai wang dan hasil tambahnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 4–6",
+      "title": "Menolak dua bayaran daripada satu jumlah",
+      "objective": "Pada akhir PdP, murid dapat menolak dua bayaran daripada satu jumlah mengikut kriteria kejayaan.",
+      "criteria": "Dua baki akhir tepat.",
+      "phases": {
+        "engagement": "Papar RM5 050 dan dua kad bayaran RM1 250 serta RM845.",
+        "exploration": "Pasangan susun bayaran mengikut urutan.",
+        "explanation": "Guru catat baki pertama dan tolak bayaran kedua; murid semak.",
+        "elaboration": "Kira baki RM4 800 selepas RM1 350 dan RM625 serta RM3 200 selepas RM780 dan RM450.",
+        "evaluation": "Kira baki RM6 200 selepas belanja RM1 275 dan RM990, serta baki RM2 600 selepas belanja RM740 dan RM385."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM3 935 dan RM1 475.",
+      "materials": "Kad transaksi, model bar",
+      "remedial": "Tolak dua bayaran puluh bulat.",
+      "enrichment": "Cipta dua bayaran dengan baki RM1 000.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L055",
+      "year": 3,
+      "lesson": 55,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 7–8",
+      "title": "Menentukan baki selepas menerima dan membelanjakan wang",
+      "objective": "Pada akhir PdP, murid dapat menentukan baki selepas menerima dan membelanjakan wang mengikut kriteria kejayaan.",
+      "criteria": "Dua baki dan satu penerangan urutan tepat.",
+      "phases": {
+        "engagement": "Papar tabung RM820, tambahan RM175 dan belanja RM230.",
+        "exploration": "Pasangan susun kad masuk dan keluar mengikut urutan.",
+        "explanation": "Guru tunjuk cara memilih tambah dan tolak serta jumlah perantaraan.",
+        "elaboration": "Kira RM720+RM160−RM245 dan RM980−RM310+RM125.",
+        "evaluation": "Kira RM640 + RM280 − RM315 dan RM1 250 − RM430 + RM175. Minta jelaskan susunan peristiwa bagi satu item."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM605 dan RM995.",
+      "materials": "Kad transaksi, jadual baki",
+      "remedial": "Gunakan nilai dua digit.",
+      "enrichment": "Cipta dua urutan dengan baki yang sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L056",
+      "year": 3,
+      "lesson": 56,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.1",
+          "text": "Tambah dan tolak wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.1.2",
+          "text": "Menyelesaikan masalah operasi bergabung tambah dan tolak dalam lingkungan RM10 000 melibatkan situasi harian."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 7–8, 21–23",
+      "title": "Menyemak baki wang daripada rekod transaksi",
+      "objective": "Pada akhir PdP, murid dapat menyemak baki wang daripada rekod transaksi mengikut kriteria kejayaan.",
+      "criteria": "Dua baki dan simbol tepat.",
+      "phases": {
+        "engagement": "Papar rekod RM900, belanja RM280 dan sumbangan RM175.",
+        "exploration": "Pasangan label setiap perubahan dengan simbol.",
+        "explanation": "Guru semak baki selepas setiap transaksi dan unit RM.",
+        "elaboration": "Catat baki bagi RM680 terima RM145 belanja RM210 serta RM1 200 belanja RM340 terima RM180.",
+        "evaluation": "Beri dua ringkasan: RM750 terima RM185 belanja RM270; RM1 100 belanja RM245 terima RM90. Catat baki dengan simbol betul."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM665 dan RM945.",
+      "materials": "Jadual transaksi rekaan",
+      "remedial": "Gunakan tiga nilai puluh bulat.",
+      "enrichment": "Cipta rekod empat transaksi yang seimbang.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L057",
+      "year": 3,
+      "lesson": 57,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 9–10",
+      "title": "Mendarab harga seunit dalam situasi wang",
+      "objective": "Pada akhir PdP, murid dapat mendarab harga seunit dalam situasi wang mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil darab wang tepat.",
+      "phases": {
+        "engagement": "Papar tujuh bakul dengan tag RM135 setiap satu.",
+        "exploration": "Pasangan bina model kumpulan harga sama.",
+        "explanation": "Guru tunjuk darab harga seunit melalui cerakinan dan anggaran.",
+        "elaboration": "Kira enam set RM145 setiap set dan sepuluh kotak RM168 setiap kotak.",
+        "evaluation": "Kira lapan set pada RM215 setiap set dan sepuluh kotak pada RM147 setiap kotak."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM1 720 dan RM1 470.",
+      "materials": "Tag harga, kad kumpulan",
+      "remedial": "Darab dua digit dengan satu digit.",
+      "enrichment": "Cipta dua pesanan dengan jumlah harga sama.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L058",
+      "year": 3,
+      "lesson": 58,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 11–13",
+      "title": "Membahagi jumlah wang bagi bahagian sama",
+      "objective": "Pada akhir PdP, murid dapat membahagi jumlah wang bagi bahagian sama mengikut kriteria kejayaan.",
+      "criteria": "Dua hasil bahagi berunit tepat.",
+      "phases": {
+        "engagement": "Papar empat beg sama harga berjumlah RM876.",
+        "exploration": "Pasangan lakar empat bahagian sama besar.",
+        "explanation": "Guru modelkan bahagi dan semak harga seunit melalui darab.",
+        "elaboration": "Kira harga seunit enam kotak RM1 260 dan RM960 diagih lapan orang.",
+        "evaluation": "Kira harga satu daripada enam kotak bernilai RM1 458, serta jumlah setiap orang bagi RM840 dibahagi kepada 7."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM243 setiap kotak dan RM120 seorang.",
+      "materials": "Model bar, kad wang",
+      "remedial": "Bahagi RM120 kepada tiga bahagian.",
+      "enrichment": "Cipta dua jumlah dengan harga seunit RM125.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L059",
+      "year": 3,
+      "lesson": 59,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.3",
+          "text": "Mata wang asing"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.3.1",
+          "text": "Mengenal mata wang negara ASEAN."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 14–15",
+      "title": "Mengenal mata wang Malaysia dan negara jiran",
+      "objective": "Pada akhir PdP, murid dapat mengenal mata wang Malaysia dan negara jiran mengikut kriteria kejayaan.",
+      "criteria": "Empat padanan mata wang-negara tepat.",
+      "phases": {
+        "engagement": "Papar gambar wang berlabel ringgit, dolar Brunei dan dolar Singapura.",
+        "exploration": "Pasangan padankan gambar dengan kad negara pada peta ringkas.",
+        "explanation": "Guru baca nama mata wang tanpa menggunakan kadar tukaran.",
+        "elaboration": "Padankan ringgit, baht, rupiah dan dolar Singapura dengan negara.",
+        "evaluation": "Asingkan kad ringgit, dolar Brunei, dolar Singapura dan baht kepada empat negara yang betul."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "Malaysia, Brunei, Singapura dan Thailand, mengikut urutan mata wang dalam soalan.",
+      "materials": "Kad mata wang, peta ASEAN",
+      "remedial": "Guna dua negara dahulu.",
+      "enrichment": "Cipta kad padanan negara dan mata wang tambahan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L060",
+      "year": 3,
+      "lesson": 60,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.3",
+          "text": "Mata wang asing"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.3.1",
+          "text": "Mengenal mata wang negara ASEAN."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 14–15",
+      "title": "Memadankan mata wang dengan negara ASEAN",
+      "objective": "Pada akhir PdP, murid dapat memadankan mata wang dengan negara ASEAN mengikut kriteria kejayaan.",
+      "criteria": "Tiga padanan dan satu sebutan lengkap tepat.",
+      "phases": {
+        "engagement": "Papar kad Malaysia–ringgit dan gambar wang berlabel.",
+        "exploration": "Pasangan padankan dolar Brunei dan dolar Singapura dengan negara.",
+        "explanation": "Guru tunjuk nama negara dan mata wang sebagai dua maklumat berbeza.",
+        "elaboration": "Padankan ringgit, dolar Brunei dan dolar Singapura dengan negara.",
+        "evaluation": "Padankan baht, rupiah dan peso dengan Thailand, Indonesia dan Filipina. Sebut satu padanan lengkap."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "Thailand–baht, Indonesia–rupiah dan Filipina–peso.",
+      "materials": "Kad negara dan mata wang",
+      "remedial": "Gunakan kad gambar dengan label negara.",
+      "enrichment": "Bina permainan padanan lima negara ASEAN.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L061",
+      "year": 3,
+      "lesson": 61,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.4",
+          "text": "Simpanan dan perbelanjaan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.4.1",
+          "text": "Menjelaskan keperluan dan kehendak sebagai asas kepada simpanan dan perbelanjaan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 17–19",
+      "title": "Kelaskan perbelanjaan berdasarkan situasi",
+      "objective": "Pada akhir PdP, murid dapat kelaskan perbelanjaan berdasarkan situasi mengikut kriteria kejayaan.",
+      "criteria": "Tiga pengelasan dan satu alasan munasabah.",
+      "phases": {
+        "engagement": "Papar situasi dua murid dengan tambang dan lencana.",
+        "exploration": "Pasangan asingkan keperluan sekolah daripada pilihan tambahan.",
+        "explanation": "Guru jelaskan bahawa konteks menentukan keutamaan, bukan harga sahaja.",
+        "elaboration": "Kelaskan air minum, buku tulis yang diperlukan dan pelekat hiasan.",
+        "evaluation": "Kelaskan tambang ke sekolah, pensel ganti untuk menulis dan hiasan beg. Terangkan satu perbelanjaan yang boleh ditangguh."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "Tambang dan pensel keperluan dalam konteks; hiasan beg boleh ditangguh.",
+      "materials": "Kad situasi perbelanjaan",
+      "remedial": "Gunakan dua pilihan jelas.",
+      "enrichment": "Bina satu situasi yang mengubah keutamaan item.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L062",
+      "year": 3,
+      "lesson": 62,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.4",
+          "text": "Simpanan dan perbelanjaan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.4.1",
+          "text": "Menjelaskan keperluan dan kehendak sebagai asas kepada simpanan dan perbelanjaan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 17–19",
+      "title": "Membezakan keperluan dan kehendak dalam perbelanjaan",
+      "objective": "Pada akhir PdP, murid dapat membezakan keperluan dan kehendak dalam perbelanjaan mengikut kriteria kejayaan.",
+      "criteria": "Tiga pengelasan dan alasan penangguhan tepat.",
+      "phases": {
+        "engagement": "Papar situasi wang terhad untuk air minum dan pelekat.",
+        "exploration": "Pasangan pilih item utama serta terangkan sebab.",
+        "explanation": "Guru bezakan keperluan dengan kehendak dan kaitkan simpanan.",
+        "elaboration": "Kelaskan tambang pulang, ubat yang diperlukan dan keychain hiasan.",
+        "evaluation": "Kelaskan makanan tengah hari, buku latihan yang diperlukan dan aksesori hiasan. Terangkan item yang boleh ditangguhkan jika mahu menyimpan."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "Makanan dan buku latihan keperluan dalam situasi diberi; aksesori boleh ditangguhkan. Terima alasan munasabah.",
+      "materials": "Kad pilihan, token wang contoh",
+      "remedial": "Bincang dua pilihan dengan gambar.",
+      "enrichment": "Cadangkan cara menyimpan tanpa mengabaikan keperluan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L063",
+      "year": 3,
+      "lesson": 63,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.4",
+          "text": "Simpanan dan perbelanjaan"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.4.1",
+          "text": "Menjelaskan keperluan dan kehendak sebagai asas kepada simpanan dan perbelanjaan."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 17–19",
+      "title": "Mendahulukan keperluan sebelum membuat belian",
+      "objective": "Pada akhir PdP, murid dapat mendahulukan keperluan sebelum membuat belian mengikut kriteria kejayaan.",
+      "criteria": "Dua keperluan, satu kehendak dan alasan jelas.",
+      "phases": {
+        "engagement": "Papar kad bekal, tambang, alat tulis dan hadiah mainan.",
+        "exploration": "Pasangan susun kad mengikut keutamaan situasi sekolah.",
+        "explanation": "Guru bincang sebab mendahulukan keperluan serta menyimpan baki.",
+        "elaboration": "Bina senarai tiga pilihan rekaan, tandakan dua keutamaan dan satu yang boleh ditangguh.",
+        "evaluation": "Murid pilih dua keperluan daripada senarai sendiri dan satu kehendak. Terangkan pilihan yang membantu menyimpan tanpa meninggalkan keperluan."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "Terima pilihan yang ditunjukkan berdasar situasi, dengan alasan dan perbezaan yang jelas bagi ketiga-tiga item.",
+      "materials": "Kad belanjawan, token wang",
+      "remedial": "Berikan senarai bergambar.",
+      "enrichment": "Bina pelan belanja RM20 dengan baki simpanan.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L064",
+      "year": 3,
+      "lesson": 64,
+      "duration_minutes": 60,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 9–12, 20–23",
+      "title": "Membina ayat darab atau bahagi untuk cerita wang",
+      "objective": "Pada akhir PdP, murid dapat membina ayat darab atau bahagi untuk cerita wang mengikut kriteria kejayaan.",
+      "criteria": "Dua cerita sah dan dua hasil berunit tepat.",
+      "phases": {
+        "engagement": "Papar 5 × RM120 dan RM600 ÷ 5.",
+        "exploration": "Pasangan padankan setiap ayat dengan cerita yuran.",
+        "explanation": "Guru bezakan jumlah harga daripada harga setiap orang.",
+        "elaboration": "Cipta cerita 3 × RM150 dan RM840 ÷ 6; selesaikan.",
+        "evaluation": "Cipta cerita bagi 4 × RM125 dan RM945 ÷ 7, kemudian selesaikan kedua-duanya."
+      },
+      "phase_minutes": [
+        5,
+        12,
+        10,
+        15,
+        13
+      ],
+      "closure_minutes": 5,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM500 dan RM135 seorang atau seunit, dengan konteks sah.",
+      "materials": "Kad cerita, model bar",
+      "remedial": "Gunakan 2 × RM20 dan RM40 ÷ 2.",
+      "enrichment": "Cipta dua cerita operasi songsang.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    },
+    {
+      "lesson_id": "SK27-DPK3-MATH-Y3-L065",
+      "year": 3,
+      "lesson": 65,
+      "duration_minutes": 30,
+      "sk": [
+        {
+          "code": "4.2",
+          "text": "Darab dan bahagi wang"
+        }
+      ],
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "Menyelesaikan masalah darab dan bahagi melibatkan nilai wang dengan nombor satu digit, 10, 100 dan 1000 dan hasil darabnya hingga RM10 000."
+        }
+      ],
+      "reference": "DPK Edisi 3; Buku Teks Jilid 2, hlm. 9–12",
+      "title": "Menentukan jumlah atau harga seunit daripada situasi wang",
+      "objective": "Pada akhir PdP, murid dapat menentukan jumlah atau harga seunit daripada situasi wang mengikut kriteria kejayaan.",
+      "criteria": "Dua operasi dan hasil berunit tepat.",
+      "phases": {
+        "engagement": "Papar empat barang berharga RM18 setiap satu.",
+        "exploration": "Pasangan label bilangan, harga seunit dan jumlah.",
+        "explanation": "Guru tunjuk pemilihan darab untuk jumlah dan bahagi untuk harga seunit.",
+        "elaboration": "Kira enam barang RM15 dan RM84 untuk tujuh set.",
+        "evaluation": "Beri 5 kotak pada RM24 setiap kotak dan jumlah RM96 untuk 8 set sama harga. Pilih operasi dan kira."
+      },
+      "phase_minutes": [
+        3,
+        6,
+        5,
+        5,
+        8
+      ],
+      "closure_minutes": 3,
+      "closure": "Murid tunjuk satu hasil dan jelaskan cara menyemaknya; guru kenal pasti tindakan susulan daripada PBD.",
+      "teacher_evidence": "RM120 dan RM12 setiap set.",
+      "materials": "Kad harga, jadual kuantiti",
+      "remedial": "Gunakan dua barang sama harga.",
+      "enrichment": "Cipta dua soalan berbeza daripada satu jadual.",
+      "pak21": "Pembelajaran berpasangan dan semakan rakan",
+      "emk": "Pendidikan kewangan, bahasa dan nilai ketelitian",
+      "ready": false,
+      "status": "QA_HOLD"
+    }
+  ]
+}
