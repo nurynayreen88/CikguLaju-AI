@@ -75,8 +75,18 @@ test('Pendidikan Khas offers audited Mathematics, Jawi and Life Skills sets with
  assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH_PPKI');assert.match(result.children[0].children[1].textContent,/154 RPH Word/);
  subject.choose('Pendidikan Islam PPKI (Jawi)');assert.deepEqual(opts(year),['','gabungan']);assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 3–4');
  year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/3/PI_PPKI_JAWI_ALL');assert.match(result.children[0].children[1].textContent,/74 RPH Word/);
- subject.choose('Pengurusan Kehidupan PPKI');assert.deepEqual(opts(year),['','gabungan']);assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 2–6');
- year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PK_PPKI_ALL');assert.match(result.children[0].children[1].textContent,/375 RPH Word/);
+ subject.choose('Pengurusan Kehidupan PPKI');
+ assert.deepEqual(opts(year),['','gabungan-2-4','gabungan-5-6','gabungan-asal']);
+ for(const [choice, sku, count, label] of [
+  ['gabungan-2-4','kssr/2/PK_PPKI_T2_T4',222,'Pakej Gabungan · Tahun 2–4'],
+  ['gabungan-5-6','kssr/5/PK_PPKI_T5_T6',153,'Pakej Gabungan · Tahun 5–6'],
+  ['gabungan-asal','kssr/2/PK_PPKI_ALL',375,'Tahun 2–6 · Pembeli pakej asal']
+ ]){
+  assert.equal(year.options.find(x=>x.value===choice).textContent,label);
+  year.choose(choice);assert.equal(result.children.length,1);
+  assert.equal(result.children[0].dataset.partnerPack,sku);
+  assert.match(result.children[0].children[1].textContent,new RegExp('^'+count+' RPH Word'));
+ }
  stream.choose('perdana');curriculum.choose('KSSR');assert.ok(!opts(subject).some(s=>s.includes('PPKI')));
 });
 
