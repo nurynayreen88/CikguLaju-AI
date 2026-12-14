@@ -4985,7 +4985,19 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ["KP2027",1,"Pendidikan Moral SK","",113]
   ];
   // A new standalone download appears only for sets that passed the archive audit.
-  const partnerKey = {"KSSR/2/Matematik SK": "MATH", "KSSR/3/Matematik SK": "MATH", "KSSR/4/Matematik SK": "MATH"};
+  const partnerKey = {
+    "KSSR/2/Matematik SK/":"MATH",
+    "KSSR/3/Matematik SK/":"MATH",
+    "KSSR/4/Matematik SK/":"MATH",
+    "KP2027/1/Alam dan Manusia SK/":"ALAM_KP2027",
+    "KP2027/1/Bahasa Melayu SK/Bank Tema":"BM_SK_KP2027",
+    "KP2027/1/Bahasa Inggeris SK/Berpandukan Dokumen Kurikulum":"ENGLISH_SK_KP2027",
+    "KP2027/1/Bahasa Inggeris SK/Bright Minds":"ENGLISH_SK_KP2027_V2",
+    "KP2027/1/Matematik SK/":"MATH_KP2027",
+    "KP2027/1/Pendidikan Islam SK/":"PI_KP2027",
+    "KP2027/1/Pendidikan Jasmani SK/":"PJ_KP2027",
+    "KP2027/1/Pendidikan Moral SK/":"MORAL_KP2027"
+  };
   const [stream,curriculum,year,subject,status,result] = ["zip-stream","zip-curriculum","zip-year","zip-subject","zip-catalog-status","zip-catalog-result"].map(id=>document.getElementById(id));
   if (![stream,curriculum,year,subject,status,result].every(Boolean)) return;
   const unique = list => [...new Set(list)];
@@ -5008,7 +5020,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     for (const [c,y,s,edition,n] of matching) {
       const card=document.createElement("article");
       card.className="zip-audited-pack";
-      const pack=partnerKey[[c,y,s].join("/")];
+      const pack=partnerKey[[c,y,s,edition].join("/")];
       if(pack)card.dataset.partnerPack=[c.toLowerCase(),y,pack].join("/");
       const heading=document.createElement("h3");
       heading.textContent=s+" Tahun "+y+(edition ? " · "+edition : "");
