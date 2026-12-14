@@ -96,6 +96,28 @@ class EnglishY2NativeRelayout(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,"source changed"):
                 render(selection)
 
+    def test_y6_reflection_cleanup_preserves_verified_content(self):
+        criterion = "Write five ordered steps with suitable punctuation."
+        reference = "Source: Official KPM Primary Year 6 SK SOW, Lesson 21; Anthology pp.28–29."
+        layout = {
+            "header": [{"label": key, "value": "____"} for key in relayout._Y6_CLASS_LABELS]
+                      + [{"label": "Success Criteria", "value": criterion}],
+            "phases": [{"label": "Main Activities", "activity": "Read, sequence and explain."}],
+            "footer": [
+                {"label": "Remedial / Enrichment", "value": "Support: model one step.\n"
+                 + reference + relayout._Y6_EDITOR_NOTE
+                 + "\n\n**Teacher reflection:** " + relayout._Y6_GENERIC_REFLECTION},
+                {"label": "Reflection", "value": relayout._Y6_GENERIC_REFLECTION},
+            ],
+        }
+        relayout._clean_y6(layout, 21, None)
+        self.assertEqual(layout["footer"][0]["value"], "Support: model one step.\n" + reference)
+        self.assertIn(criterion, layout["footer"][1]["value"])
+        self.assertTrue(all(item["value"] == "" for item in layout["header"][:-1]))
+        self.assertEqual(layout["phases"][0]["activity"], "Read, sequence and explain.")
+        relayout._clean_y6(layout, 21, "My observation.\nMy next step.")
+        self.assertEqual(layout["footer"][1]["value"], "My observation.\nMy next step.")
+
     def test_authenticated_delivery_keeps_native_content(self):
         calls=[]
         def orig(plan,fmt):

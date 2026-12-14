@@ -137,3 +137,99 @@ class ReviewedRBT(unittest.TestCase):
         fields={"class":"","date":"","time":"","students":"","reflection":""}
         self.assertEqual(rbt.format_reviewed_document(
             lambda k: {"docx":raw,"pdf":b"%PDF-original"}[k],fields,"pdf").getvalue(),b"%PDF-original")
+
+    def test_muzik_year2_reflection_uses_same_word_master_for_pdf(self):
+        from io import BytesIO
+        from docx import Document
+        from web.kssr_muzik_reviewed_reflection import format_music, normalize_auto_reflection
+        doc=Document()
+        table=doc.add_table(rows=1,cols=2)
+        left,right=table.rows[0].cells
+        left.text="Pendidikan Muzik"
+        for line in ("Tahun 2","Unit: Kami Suka Sayur","Tajuk: Nyanyian dua tempo"):
+            left.add_paragraph(line)
+        right.text="Maklumat Kelas"
+        for label in ("Kelas","Tarikh","Hari","Masa","Bil. Murid"):
+            right.add_paragraph(label+": ___")
+        c=doc.add_table(rows=3,cols=2)
+        c.cell(0,0).text="Kriteria Kejayaan"
+        criterion="Murid menyanyi motif pada dua tempo mengikut isyarat."
+        c.cell(0,1).text=criterion
+        c.cell(1,0).text="Aktiviti 3"
+        c.cell(1,1).text="1. Murid menyanyi pada tempo yang ditunjukkan.\n2. Guru merekod pertukaran."
+        c.cell(2,0).text="Refleksi"
+        c.cell(2,1).text="___ / ___ murid menyanyi pada dua tempo."
+        c.cell(2,1).add_paragraph("___ murid belum menguasai. Susulan: Guru beri isyarat visual.")
+        stream=BytesIO();doc.save(stream);raw=stream.getvalue()
+        def asset(kind):
+            return {"docx":raw,"pdf":b"%PDF-original"}[kind]
+        fields={"class":"","date":"","time":"","students":"","reflection":""}
+        with patch.object(rbt,"_office_pdf",return_value=b"%PDF-test") as convert:
+            for f in (fields,{**fields,"class":"2 Cemerlang","date":"2027-02-02"},
+                      {**fields,"reflection":"Catatan guru: 10 orang perlu bimbingan."}):
+                word=format_music(asset,f,"word",2).getvalue()
+                self.assertEqual(format_music(asset,f,"pdf",2).getvalue(),b"%PDF-test")
+                docx,pdf_master=[Document(BytesIO(x)) for x in (word,convert.call_args.args[0])]
+                self.assertEqual(docx.tables[-1].cell(2,1).text,pdf_master.tables[-1].cell(2,1).text)
+                self.assertEqual(docx.tables[-1].cell(1,1).text,c.cell(1,1).text)
+                if f["reflection"]:
+                    self.assertEqual(docx.tables[-1].cell(2,1).text,f["reflection"])
+                else:
+                    self.assertEqual(docx.tables[-1].cell(2,1).text.splitlines(),[
+                        "Kriteria kejayaan: "+criterion,
+                        "Bilangan murid menguasai: ",
+                        "Bilangan murid belum menguasai: ",
+                        "Tindakan susulan: Guru beri isyarat visual."])
+                if f["date"]:
+                    self.assertEqual(docx.tables[0].cell(0,1).paragraphs[3].text,"Hari\t: Selasa")
+        left.paragraphs[1].text="Tahun 3"
+        stream=BytesIO();doc.save(stream);other=stream.getvalue()
+        self.assertIs(normalize_auto_reflection(other,2),other)
+        for year in (3,4,5,6):
+            left.paragraphs[1].text = f"Tahun {year}"
+            stream = BytesIO(); doc.save(stream)
+            self.assertIsNot(normalize_auto_reflection(stream.getvalue(),year),stream.getvalue())
+            self.assertIn("Bilangan murid menguasai:", Document(BytesIO(normalize_auto_reflection(stream.getvalue(),year))).tables[-1].cell(2,1).text)
+
+    def test_rbt_reviewed_reflection_preserves_remediation_and_manual(self):
+        from io import BytesIO
+        from docx import Document
+        from web.kssr_muzik_reviewed_reflection import format_rbt, normalize_auto_reflection
+        teacher={"class":"","date":"","time":"","students":"","reflection":""}
+        for year in (4,5,6):
+            d=Document()
+            left,right=d.add_table(rows=1,cols=2).rows[0].cells
+            left.text="Reka Bentuk dan Teknologi"
+            for line in (f"Tahun {year}","Unit: Reka Bentuk","Tajuk: Lakaran"):
+                left.add_paragraph(line)
+            right.text="Maklumat Kelas"
+            for label in ("Kelas","Tarikh","Hari","Masa","Bil. Murid"):
+                right.add_paragraph(label+": ___")
+            tab=d.add_table(rows=3,cols=2)
+            tab.cell(0,0).text="Kriteria Kejayaan"
+            tab.cell(0,1).text="Murid melakar dua bentuk mengikut ciri yang ditetapkan."
+            tab.cell(1,0).text="Aktiviti 3"
+            tab.cell(1,1).text="1. Murid membandingkan dua lakaran.\n2. Guru menyemak ciri."
+            tab.cell(2,0).text="Refleksi"
+            tab.cell(2,1).text="___ / ___ murid melakar dua bentuk."
+            tab.cell(2,1).add_paragraph("___ murid belum menguasai. Susulan: Guru bimbing lakaran satu demi satu.")
+            buf=BytesIO();d.save(buf);raw=buf.getvalue()
+            self.assertIs(normalize_auto_reflection(raw,year),raw)
+            self.assertIs(normalize_auto_reflection(raw,year+3,"Reka Bentuk dan Teknologi"),raw)
+            for fields in (teacher,{**teacher,"class":f"{year} Amanah","date":"2027-02-02"},{**teacher,"reflection":"Catatan manual cikgu."}):
+                with patch.object(rbt,"_office_pdf",return_value=b"%PDF-test") as convert:
+                    word=format_rbt(lambda kind:raw,fields,"word",year).getvalue()
+                    self.assertEqual(format_rbt(lambda kind:raw,fields,"pdf",year).getvalue(),b"%PDF-test")
+                    new=Document(BytesIO(word));master=Document(BytesIO(convert.call_args.args[0]))
+                    self.assertEqual(new.tables[-1].cell(2,1).text,master.tables[-1].cell(2,1).text)
+                    self.assertEqual(new.tables[-1].cell(1,1).text,tab.cell(1,1).text)
+                    if fields["reflection"]:
+                        self.assertEqual(new.tables[-1].cell(2,1).text,fields["reflection"])
+                    else:
+                        self.assertEqual(new.tables[-1].cell(2,1).text.splitlines(),[
+                            "Kriteria kejayaan: Murid melakar dua bentuk mengikut ciri yang ditetapkan.",
+                            "Bilangan murid menguasai: ",
+                            "Bilangan murid belum menguasai: ",
+                            "Tindakan susulan: Guru bimbing lakaran satu demi satu."])
+                    if fields["date"]:
+                        self.assertEqual(new.tables[0].cell(0,1).paragraphs[3].text,"Hari\t: Selasa")

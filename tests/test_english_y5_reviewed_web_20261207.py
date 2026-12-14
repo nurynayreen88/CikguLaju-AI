@@ -57,7 +57,16 @@ class TestReviewedYear5(unittest.TestCase):
                         "COMPLEMENTARY CONTENT STANDARD","COMPLEMENTARY LEARNING STANDARD"):
                 self.assertTrue(hdr[key.title()].startswith(fields[key]+" "),(n,key))
             self.assertNotIn("DRAF",d["title"])
-            self.assertIn("pupils met the success criteria",d["telegram_layout"]["footer"][-1]["value"])
+            reflection=d["telegram_layout"]["footer"][-1]["value"].splitlines()
+            self.assertIn(" ".join(fields["KRITERIA KEJAYAAN"].split()), reflection[0])
+            self.assertEqual(reflection[1].strip(),"Number of pupils who met the success criteria:")
+            self.assertEqual(reflection[2].strip(),"Number of pupils who need further support:")
+            self.assertNotIn("_","\n".join(reflection))
+        blank=Document(io.BytesIO(bank.document(lesson1,"word").getvalue()))
+        subject,klass=blank.tables[0].rows[0].cells
+        self.assertEqual(subject.paragraphs[0].text,"Subject Information")
+        self.assertEqual(klass.paragraphs[0].text,"Class Information")
+        self.assertTrue(all(p.text.endswith("\t:") for p in klass.paragraphs[1:]))
 
     def test_protected_routes_and_paid_word_pdf(self):
         with patch.object(api,"_account",side_effect=lambda:(None,(jsonify({"code":"LOGIN_REQUIRED"}),401))):
@@ -109,3 +118,4 @@ class TestReviewedYear5(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+

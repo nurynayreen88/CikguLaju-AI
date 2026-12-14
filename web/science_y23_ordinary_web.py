@@ -149,9 +149,13 @@ def document(record, fmt, teacher):
     criteria = " ".join(content["criteria"].split())
     if not criteria:
         raise ValueError("Missing Science success criterion")
+    remedial = next((line.partition(":")[2].strip()
+                    for line in content["remedial_enrichment"].splitlines()
+                    if line.partition(":")[0].strip().casefold() == "pemulihan"), "")
     content["reflection"] = custom or (
-        "___ / ___ murid mencapai kriteria kejayaan: " + criteria + "\n"
-        "___ murid belum mencapai kriteria. Tindakan susulan: ____________________"
+        criteria + "\nBilangan murid menguasai: \n"
+        "Bilangan murid belum menguasai: \nTindakan susulan: "
+        + (remedial or "Bimbing mengikut aktiviti pemulihan.")
     )
     content["bbm"] += "\nBuku Teks m/s " + record["book"]
     raw = render_word(record, content, profile)

@@ -75,6 +75,27 @@ class TestPSVRelease(unittest.TestCase):
         self.assertIn("Segarnya Air Terjun",header)
         self.assertIn("Suasana Hidupan Laut",header)
 
+    def test_house_header_and_reflection_for_both_reviewed_groups(self):
+        for year in psv.YEARS:
+            for n in (1, 42):
+                data=psv.plan(year,n)
+                doc=Document(psv.document(year,n,"word",{}))
+                subject,klass=doc.tables[0].rows[0].cells
+                self.assertEqual(subject.paragraphs[0].text,"Maklumat Subjek")
+                self.assertEqual(klass.paragraphs[0].text,"Maklumat Kelas")
+                self.assertTrue(all(p.text.endswith("\t:") for p in klass.paragraphs[1:]))
+                for cell in (subject,klass):
+                    self.assertEqual(len({p.paragraph_format.tab_stops[0].position
+                                          for p in cell.paragraphs[1:]}),1)
+                auto=doc.tables[-1].cell(1,1).text
+                self.assertIn(psv._print(data["evidence"]).strip(),auto)
+                self.assertIn("Bilangan murid menguasai:",auto)
+                self.assertIn("Bilangan murid belum menguasai:",auto)
+                self.assertNotIn("_",auto)
+                manual="Cadangan guru.\nUlang teknik secara individu."
+                fresh=Document(psv.document(year,n,"word",{"reflection":manual}))
+                self.assertEqual(fresh.tables[-1].cell(1,1).text,manual)
+
     def test_signed_out_and_exhausted_trial(self):
         with patch.object(api,"_account",side_effect=lambda:(None,(jsonify({"code":"LOGIN_REQUIRED"}),401))):
             for x in ("availability","preview","word","pdf"):
@@ -124,3 +145,4 @@ class TestPSVRelease(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+

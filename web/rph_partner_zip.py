@@ -65,6 +65,69 @@ RBT_SOURCE_PIN = {
     5: "d57c4da3cfe53f7663920bdccea9c4cc938918e1c6bb34bf8b57e48d2bfdc98e",
     6: "acee85259879ec281d339f3022621410847d255024e972a1fa646c58672811af",
 }
+UNIT_ZIPS = {
+    ("kssr", "4", "RBT"): ("kssr-rbt-sk-tahun-4-v1-kolon-ikut-unit-v3.zip", 1152678,
+        "81f3d8fcae310c00b16b484c63517c2acc8548e490e7a16cf9cc7b9b4959feb3", "7ee12e4394d6f76d69734b07c93b84d0-1"),
+    ("kssr", "5", "RBT"): ("kssr-rbt-sk-tahun-5-v1-kolon-ikut-unit-v3.zip", 1151508,
+        "5a3292203f26e217d86bd8e5436e37ca39802caabccd49eeb2448493bf18b6c5", "15a1299762a75a52a78da587c7ed2bf4-1"),
+    ("kssr", "6", "RBT"): ("kssr-rbt-sk-tahun-6-v1-kolon-ikut-unit-v3.zip", 1150762,
+        "33c0f121cef226ac306bb25a60477bf8591cdddcb498133cf18bef68a4a67ef2", "24074d45cd483caa9bac5ebb74d9b6d1-1"),
+    ("kssr", "2", "ARAB"): ("kssr-bahasa-arab-sk-tahun-2-v1-kolon-ikut-unit-v3.zip", 2191818,
+        "d569383637e85f9473dbb70d1db26825b80c2c1c41fa934728fa1b41f3fc0836", "a4164a2b73e004391170a268b6583788-1"),
+    ("kssr", "3", "ARAB"): ("kssr-bahasa-arab-sk-tahun-3-v1-kolon-ikut-unit-v3.zip", 2190249,
+        "71f7841002b77323f0ccbcf2941a569f156a6eb7ac4340a5182f3a4c1aff67b4", "7df958a431edb6493f1b2c747570135d-1"),
+    ("kssr", "5", "ARAB"): ("kssr-bahasa-arab-sk-tahun-5-v1-kolon-ikut-unit-v3.zip", 2193996,
+        "a2c4c4d62588263b0e747ecb4d4cd0877aa6cfa71c0aeecb7d6d8167d32b6ef6", "8da1c649bc1ee7d6483f5cc3be87ebda-1"),
+    ("kssr", "6", "ARAB"): ("kssr-bahasa-arab-sk-tahun-6-v1-kolon-ikut-unit-v3.zip", 2194981,
+        "18ade39b24fb918726bdb3f086440b86f3d9b617710cd59ed862fa82b77c404e", "be28e010421fce2c65425b9ba412c3ce-1"),
+    ("kssr", "4", "ARAB"): ("kssr-bahasa-arab-sk-tahun-4-v2-refleksi-ikut-unit-v3.zip", 2117744,
+        "3f7c9f38504d3471dc394c4bb230e5decaa2bde0a39dd0f7e522075995b33cc8", "4084eef911b23b23d030135196a801ab-1"),
+    ("kp2027", "1", "PI_KP2027"): ("kp2027-pendidikan-islam-sk-tahun-1-v2-format-ikut-unit-v3.zip", 4104365,
+        "5bd091fac32fbced885d3687f506557d6b3e7072df8eb227f84ab71fcc7bd047", "c7af09324826e3f6f75c005e6fbd41b0-1"),
+    ("kp2027", "1", "MORAL_KP2027"): ("kp2027-pendidikan-moral-sk-tahun-1-v2-format-ikut-unit-v3.zip", 4063013,
+        "f77dd034784b017f468f9ec3b1f8f8ce0a6fceb25c66f6a12d5504e6d8f08a5d", "ee6ebd689e8c74f9dacb3f6b030afdd5-1"),
+    ("kp2027", "1", "ENGLISH_SK_KP2027_V2"): ("kp2027-english-sk-tahun-1-bright-minds-v2-format-ikut-unit-v3.zip", 5500975,
+        "a988a0026485ea0bf75618a161f247a653791a97fb4e5c43785d19b6b91a6cbd", "19d43fbdea7df14c4222518eabb2a940-1"),
+    ("kp2027", "1", "ENGLISH_SK_KP2027"): ("kp2027-english-sk-tahun-1-dk-v2-format-ikut-unit-v3.zip", 5462991,
+        "6be6e6ce3257f1a76eaa7e67416f431d7709220718a3262c968ba7723f4b08e3", "069defc4c9a591d9f87c7a653361f886-1"),
+    ("kp2027", "1", "BM_SK_KP2027"): ("kp2027-bm-sk-tahun-1-tema-v2-format-ikut-unit-v3.zip", 6417775,
+        "6229acf6deacbbac19a202e7029b12b118d06e7b26802f3fb643be906c08c338", "cbef557ef5dc9dd2e3ab46d1403ea32a-2"),
+    ("kp2027", "1", "MATH_KP2027"): ("kp2027-matematik-sk-tahun-1-v2-format-ikut-unit-v3.zip", 4577616,
+        "ea796dbd2848063734bd308736e6136193dfc04015a7aa027131e0ff8fc5d095", "00f9dc6ea8149852f3380cba02c00730-1"),
+    ("kssr", "2", "MATH"): ("kssr-matematik-sk-tahun-2-v2-kolon-ikut-unit-v3.zip", 4114397,
+        "ff940a3b4aedb1e0107aa8a6ac5dde4ecd817e7a59b9705fe99a0ff75ea6e7f5", "ac495e33c6ee100e5fa1db77b3c5e82b-1"),
+    ("kp2027", "1", "PJ_KP2027"): ("kp2027-pj-sk-tahun-1-v2-format-ikut-unit-v3.zip", 3464377,
+        "93a0efadfe426cda619514a1c59fc6260a1212190acf14b2d193faca8044273c", "80600047e0878becfac7413aeb43fd7f-1"),
+    ("kp2027", "1", "ALAM_KP2027"): ("kp2027-alam-sk-tahun-1-v2-format-ikut-unit-v3.zip", 3427521,
+        "fd04f441bd543ee5b0825320cfd91b607d75dc4874df712d9a880b683835fbdd", "e63958b04e847d6fa83036af602944eb-1"),
+    ("kssr", "3", "MATH"): ("kssr-matematik-sk-tahun-3-v2-kolon-ikut-unit-v3.zip", 4122367,
+        "c4596336dcc724e472a2ade27c698472f5466bd1a5c77f03ab1b40405a692fd1", "634f9dd0b78a4fd4921c5a29ab86b226-1"),
+    ("kssr", "4", "MATH"): ("kssr-matematik-sk-tahun-4-v2-kolon-ikut-unit-v3.zip", 4353802,
+        "451bfbb40d4a1b5911f8d80f1ab1658a98a58c88ebe33260bde3c91437e49511", "4d787d87dc88f3372abdc87fceed3d6b-1"),
+    ("kssr", "5", "MATH"): ("kssr-matematik-sk-tahun-5-v2-kolon-ikut-unit-v3.zip", 4344947,
+        "93fd892591baa7908cb0c4cd6e626a988c3dd403405af5e400f6f6bc6dbe30d3", "4678c93a1d7c79d7532e6f29290a234f-1"),
+    ("kssr", "6", "MATH"): ("kssr-matematik-sk-tahun-6-v2-kolon-ikut-unit-v3.zip", 4347350,
+        "748793f28fdb76f986f364b4b6ea78c84b78f30bf60080ff39e2f615cafc8498", "af9e54717fdf30d8a62f5a9dfa327584-1"),
+}
+
+BUNDLE_PINS = {
+    ("kssr", "2", "PK_PPKI_T2_T4"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-4-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_2_hingga_4_Word.zip", 222, 8026494,
+        "fcc64cb58c3984aa2efdb14d14e9813d81ed749798c76c5ea86ee4e33f7f4e12", "db27642c0bd85c485d9d5468ca46eda0-2"),
+    ("kssr", "5", "PK_PPKI_T5_T6"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-5-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_5_hingga_6_Word.zip", 153, 5524797,
+        "e886ae53d47e9de63866070b8a312d7e66e5f9eb95bcf819d8a23b45f9da425b", "c17018b7a3944d310bd28e46467af434-1"),
+    ("kssr", "2", "MUZIK_SK_ALL"): ("kssr-pendidikan-muzik-sk-tahun-2-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pendidikan_Muzik_SK_Tahun_2_hingga_6_Word.zip", 175, 6308477,
+        "845eee0244c2f4406c312595e91e9cdb51d4768170a8bce9f64d2c1d26f1f12a", "ac709dbc76435a469e0b18423c8d6a54-2"),
+    ("kssr", "2", "PK_PPKI_ALL"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_2_hingga_6_Word.zip", 375, 13551269,
+        "9b73a59171bce068d0f3558364a968d71fbab8803b25c413718841664ff4dfdf", "63777f651dde4a819d793c7dee295715-3"),
+    ("kssr", "3", "PI_PPKI_JAWI_ALL"): ("kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip", "CikguLaju_RPH_Pendidikan_Islam_Jawi_PPKI_Tahun_3_hingga_4_Word.zip", 74, 2693071,
+        "b8da1208ec9316971528c01477c01572691b063381bf9c485de296fe36014cf6", "29ec3af6faf0adc971b19db271f24650-1"),
+    ("kssr", "4", "MATH_PPKI"): ("kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip", "CikguLaju_RPH_Matematik_PPKI_Tahun_4_KSSR_Word.zip", 154, 5567425,
+        "c3e30e99a54d98d619c0063bd8cf2407cd8d68d0001dbc97fea8b4f6d14c4a86", "ec1c4c4bcf8e4a9f9252154f0488f398-1"),
+    ("kssr", "4", "RBT_ALL"): ("kssr-rbt-sk-tahun-4-hingga-6-ikut-unit-v2.zip", "CikguLaju_RPH_RBT_SK_Tahun_4_hingga_6_KSSR_Word.zip", 96, 3455096,
+        "345e90af85a81a9f3ff60cecf5216008f60bb215cd7394d1c3f014fa2250d317", "d8839681c29b2bc57b7a3870146960cb-1"),
+    ("kssr", "2", "PSV_ALL"): ("kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-ikut-unit-v2.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_hingga_6_KSSR_Word.zip", 210, 7637993,
+        "0c1340c7747ecbc785bb141607a3da575b433e807bfb4d2421843986e95c233c", "6ab664da874fc5cab59f3ebbddfad3bd-2"),
+}
 PACKS = {
     ("kssr", "4", "RBT"): (
         "/object/sign/" + BUCKET + "/rph-partner-word/kssr-rbt-sk-tahun-4-v1-kolon.zip",
@@ -125,6 +188,8 @@ PACKS = {
     ("kssr", "6", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-6-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_6_KSSR_Word.zip",
                            117, 4338988, "f8cba06cfeae0c4db4451132d4e992e771d1f9ead3a5687724ad384c2981f1fc"),
+    **{selection: ("/object/sign/" + BUCKET + "/rph-partner-word/" + p[0], *p[1:5])
+       for selection, p in BUNDLE_PINS.items()},
 
 }
 
@@ -311,6 +376,59 @@ def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     })
 
 
+def _pinned_zip_ready(config, name, size, expected_tag):
+    from web.transisi_zip_sales import _verify_bucket, ProfileUnavailable
+    try:
+        base, key = _settings(config)
+        if base != SUPABASE:
+            return False
+        _verify_bucket(BUCKET, base, key)
+        info = _post(config, "/storage/v1/object/list/" + BUCKET,
+                     {"prefix": "rph-partner-word", "search": name, "limit": 2})
+        if type(info) is not list:
+            return False
+        objects = [item for item in info if type(item) is dict and item.get("name") == name]
+        if len(objects) != 1:
+            return False
+        metadata = objects[0].get("metadata")
+        return (type(metadata) is dict and metadata.get("size") == size
+                and str(metadata.get("eTag", "")).strip('"') == expected_tag)
+    except (OSError, ValueError, KeyError, TypeError, ProfileUnavailable):
+        return False
+
+
+def _bundle_ready(config, selection):
+    name, _, _, size, _, expected_tag = BUNDLE_PINS[selection]
+    return _pinned_zip_ready(config, name, size, expected_tag)
+
+
+def _layout_pack(config, selection, request_layout):
+    original = PACKS[selection]
+    revision = UNIT_ZIPS.get(selection) if request_layout == "tahun-unit" else None
+    if revision:
+        name, size, digest, etag = revision
+        if _pinned_zip_ready(config, name, size, etag):
+            return ("/object/sign/" + BUCKET + "/rph-partner-word/" + name,
+                    original[1], original[2], size, digest), "tahun-unit"
+    return original, "asal"
+
+
+def pack_ready(config, selection):
+    if selection in BUNDLE_PINS:
+        return _bundle_ready(config, selection)
+    year = MATH_MORE.get(selection)
+    if year is not None:
+        ready = _math_more_ready(config, year)
+    elif selection in ARAB_MORE:
+        ready = _arab_ready(config, ARAB_MORE[selection])
+    elif selection in RBT_YEARS:
+        ready = _rbt_ready(RBT_YEARS[selection])
+    else:
+        check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready, ARAB_T4_KEY: _arab_t4_ready}[selection]
+        ready = check(config)
+    return ready
+
+
 def make_blueprint():
     bp = Blueprint("partner_word_zip", __name__)
 
@@ -350,28 +468,21 @@ def make_blueprint():
         if not isinstance(config, dict) or config.get("account_backend") != "supabase":
             return jsonify(error="ZIP Word belum tersedia."), 503
         try:
-            year = MATH_MORE.get(selection)
-            if year is not None:
-                ready = _math_more_ready(config, year)
-            elif selection in ARAB_MORE:
-                ready = _arab_ready(config, ARAB_MORE[selection])
-            elif selection in RBT_YEARS:
-                ready = _rbt_ready(RBT_YEARS[selection])
-            else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready, ARAB_T4_KEY: _arab_t4_ready}[selection]
-                ready = check(config)
+            ready = pack_ready(config, selection)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
-            path, filename, count, size, archive_sha = pack
             if not posting:
-                return jsonify(available=True, word_count=count, archive_bytes=size)
+                return jsonify(available=True, word_count=pack[2], archive_bytes=pack[3])
+            (path, filename, count, size, archive_sha), layout = _layout_pack(config, selection, q.get("layout"))
             url = _signed(config, path, filename)
             ok = _post(config, "/rest/v1/rpc/cikgulaju_reserve_partner_word_zip", {"p_uid": uid})
             if ok is False:
                 return jsonify(error="Had 5 muat turun ZIP hari ini sudah dicapai."), 429
             if ok is not True:
                 raise ValueError("Unconfirmed limit")
-            return jsonify(url=url, word_count=count, sha256=archive_sha)
+            return jsonify(url=url, word_count=count, sha256=archive_sha, layout=layout)
         except (ValueError, OSError, TypeError, AttributeError, KeyError):
             return jsonify(error="ZIP Word belum dapat disediakan. Sila cuba semula."), 503
+    from web.rph_zip_sales import make_sales_blueprint
+    bp.register_blueprint(make_sales_blueprint(PACKS, pack_ready, _signed, retired=frozenset(RBT_YEARS) | {("kssr", "2", "PK_PPKI_ALL")}, layout_pack=_layout_pack))
     return bp

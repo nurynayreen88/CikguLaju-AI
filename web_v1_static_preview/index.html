@@ -1276,18 +1276,18 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 <section id="view-rph-zip" class="app-view" aria-labelledby="view-rph-zip-title" hidden>
 <h2 id="view-rph-zip-title" tabindex="-1">Set ZIP RPH</h2>
-<p>Pilih aliran, kurikulum, tahun dan subjek. Satu ZIP mengandungi satu set RPH Word yang boleh diedit.</p>
+<p>Pilih aliran, kurikulum, subjek dan tahun. Satu ZIP mengandungi satu set RPH Word yang boleh diedit.</p>
 <label for="zip-stream">Aliran</label>
 <select id="zip-stream"><option value="">Pilih Aliran</option><option value="perdana">Perdana</option><option value="pendidikan-khas">Pendidikan Khas</option></select>
 <label for="zip-curriculum">Kurikulum</label>
 <select id="zip-curriculum" disabled><option value="">Pilih Aliran dahulu</option></select>
-<label for="zip-year">Tahun</label>
-<select id="zip-year" disabled><option value="">Pilih Kurikulum dahulu</option></select>
 <label for="zip-subject">Subjek</label>
-<select id="zip-subject" disabled><option value="">Pilih Tahun dahulu</option></select>
+<select id="zip-subject" disabled><option value="">Pilih Kurikulum dahulu</option></select>
+<label for="zip-year">Tahun</label>
+<select id="zip-year" disabled><option value="">Pilih Subjek dahulu</option></select>
 <p class="notice" id="zip-catalog-status" role="status" aria-live="polite">Pilih aliran untuk melihat set dalam semakan.</p>
 <section class="rph-guide" id="zip-catalog-result" aria-label="Set RPH dipilih" hidden></section>
-<p class="notice">Belum dibuka untuk jualan. RM5 satu set untuk bukan Rakan Pembangun. Tiada caj tambahan untuk Rakan Pembangun.</p>
+<p class="notice">RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun. Jangan bayar sebelum kod pesanan dan QR dipaparkan.</p>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
 <h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Aliran dan kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH Word, RPH PDF, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
@@ -4977,6 +4977,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ["KSSR",6,"Bahasa Arab SK","",60],
     ...[[2,111],[3,111],[4,117],[5,117],[6,117]].map(([y,n])=>["KSSR",y,"Matematik SK","",n]),
     ...[4,5,6].map(y=>["KSSR",y,"Reka Bentuk dan Teknologi SK","",32]),
+    ["KSSR","gabungan","Reka Bentuk dan Teknologi SK","Tahun 4–6",96],
+    ["KSSR","gabungan","Pendidikan Seni Visual SK","Tahun 2–6",210],
+    ["KSSR","gabungan","Pendidikan Muzik SK","Tahun 2–6",175],
     ["KP2027",1,"Alam dan Manusia SK","",93],
     ["KP2027",1,"Bahasa Melayu SK","Bank Tema",178],
     ["KP2027",1,"Bahasa Inggeris SK","Berpandukan Dokumen Kurikulum",151],
@@ -4988,6 +4991,14 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   ];
   // A new standalone download appears only for sets that passed the archive audit.
   const partnerKey = {
+    "KSSR/4/Matematik PPKI/":"MATH_PPKI",
+    "KSSR/gabungan/Pendidikan Muzik SK/Tahun 2–6":"MUZIK_SK_ALL",
+    "KSSR/gabungan-2-4/Pengurusan Kehidupan PPKI/Tahun 2–4":"PK_PPKI_T2_T4",
+    "KSSR/gabungan-5-6/Pengurusan Kehidupan PPKI/Tahun 5–6":"PK_PPKI_T5_T6",
+    "KSSR/gabungan-asal/Pengurusan Kehidupan PPKI/Tahun 2–6":"PK_PPKI_ALL",
+    "KSSR/gabungan/Pendidikan Islam PPKI (Jawi)/Tahun 3–4":"PI_PPKI_JAWI_ALL",
+    "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
+    "KSSR/gabungan/Pendidikan Seni Visual SK/Tahun 2–6":"PSV_ALL",
     "KSSR/2/Matematik SK/":"MATH",
     "KSSR/3/Matematik SK/":"MATH",
     "KSSR/4/Matematik SK/":"MATH",
@@ -5018,24 +5029,31 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     select.value="";
     select.disabled=values.length===0;
   }
-  const filtered = () => stream.value==="perdana" ? packs : [];
+  const khasPacks = [["KSSR",4,"Matematik PPKI","",154],
+    ["KSSR","gabungan","Pendidikan Islam PPKI (Jawi)","Tahun 3–4",74],
+    ["KSSR","gabungan-2-4","Pengurusan Kehidupan PPKI","Tahun 2–4",222],
+    ["KSSR","gabungan-5-6","Pengurusan Kehidupan PPKI","Tahun 5–6",153],
+    ["KSSR","gabungan-asal","Pengurusan Kehidupan PPKI","Tahun 2–6",375]];
+  const filtered = () => stream.value==="perdana" ? packs : stream.value==="pendidikan-khas" ? khasPacks : [];
   const byCurriculum = () => filtered().filter(p=>p[0]===curriculum.value);
-  const byYear = () => byCurriculum().filter(p=>String(p[1])===year.value);
+  const bySubject = () => byCurriculum().filter(p=>p[2]===subject.value);
+  const isBundle = y => typeof y === "string" && y.startsWith("gabungan");
+  const bundleAnchors = {RBT_ALL:4,PSV_ALL:2,PI_PPKI_JAWI_ALL:3,PK_PPKI_ALL:2,MUZIK_SK_ALL:2,PK_PPKI_T2_T4:2,PK_PPKI_T5_T6:5};
   function showResults() {
-    const matching = byYear().filter(p=>p[2]===subject.value);
+    const matching = bySubject().filter(p=>String(p[1])===year.value);
     result.replaceChildren();
     result.hidden = matching.length===0;
     status.textContent = matching.length ? "Pembelian set berasingan belum dibuka." :
-      stream.value==="pendidikan-khas" ? "Belum ada set ZIP dalam senarai Pendidikan Khas." :
+      stream.value==="pendidikan-khas" && filtered().length===0 ? "Belum ada set ZIP dalam senarai Pendidikan Khas." :
       !stream.value ? "Pilih aliran untuk melihat set dalam semakan." :
-      !curriculum.value ? "Pilih kurikulum." : !year.value ? "Pilih tahun." : "Pilih subjek.";
+      !curriculum.value ? "Pilih kurikulum." : !subject.value ? "Pilih subjek." : "Pilih tahun.";
     for (const [c,y,s,edition,n] of matching) {
       const card=document.createElement("article");
       card.className="zip-audited-pack";
       const pack=partnerKey[[c,y,s,edition].join("/")];
-      if(pack)card.dataset.partnerPack=[c.toLowerCase(),y,pack].join("/");
+      if(pack)card.dataset.partnerPack=[c.toLowerCase(),bundleAnchors[pack]??y,pack].join("/");
       const heading=document.createElement("h3");
-      heading.textContent=s+" Tahun "+y+(edition ? " · "+edition : "");
+      heading.textContent=isBundle(y)?s+" · "+edition+(y==="gabungan-asal"?" (Pakej Asal)":""):s+" Tahun "+y+(edition ? " · "+edition : "");
       const copy=document.createElement("p");
       copy.textContent=n+" RPH Word dalam satu ZIP · Dalam semakan";
       copy.dataset.packSummary="true";
@@ -5043,15 +5061,20 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       result.append(card);
     }
   }
-  function changeYear() {
-    setOptions(subject,year.value?"Pilih Subjek":"Pilih Tahun dahulu",unique(byYear().map(p=>p[2])));
+  function changeSubject() {
+    const options=bySubject();
+    const years=unique(options.map(p=>p[1])).sort((a,b)=>(isBundle(a)?99:a)-(isBundle(b)?99:b));
+    setOptions(year,subject.value?"Pilih Tahun":"Pilih Subjek dahulu",years);
+    for (const opt of year.options) {
+      if (!opt.value) continue;
+      const item=options.find(p=>String(p[1])===opt.value);
+      opt.textContent=opt.value==="gabungan-asal"?"Tahun 2–6 · Pembeli pakej asal":isBundle(opt.value)?"Pakej Gabungan · "+item[3]:"Tahun "+opt.value;
+    }
     showResults();
   }
   function changeCurriculum() {
-    const years=unique(byCurriculum().map(p=>p[1])).sort((a,b)=>a-b);
-    setOptions(year,curriculum.value?"Pilih Tahun":"Pilih Kurikulum dahulu",years);
-    for (const opt of year.options) if (opt.value) opt.textContent="Tahun "+opt.value;
-    changeYear();
+    setOptions(subject,curriculum.value?"Pilih Subjek":"Pilih Kurikulum dahulu",unique(byCurriculum().map(p=>p[2])).sort((a,b)=>a.localeCompare(b,"ms")));
+    changeSubject();
   }
   function changeStream() {
     setOptions(curriculum,stream.value?"Pilih Kurikulum":"Pilih Aliran dahulu",unique(filtered().map(p=>p[0])));
@@ -5059,8 +5082,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   }
   stream.addEventListener("change",changeStream);
   curriculum.addEventListener("change",changeCurriculum);
-  year.addEventListener("change",changeYear);
-  subject.addEventListener("change",showResults);
+  subject.addEventListener("change",changeSubject);
+  year.addEventListener("change",showResults);
   changeStream();
 })();
 </script>

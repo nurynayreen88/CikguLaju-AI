@@ -47,7 +47,8 @@ function buy(id){
  if(!doc.has(id))doc.set(id,{
   id, attrs:Object.create(null), events:Object.create(null), hidden:false, open:false, textContent:"", focused:0,
   setAttribute(k,v){this.attrs[k]=v;}, getAttribute(k){return this.attrs[k];},
-  addEventListener(k,fn){this.events[k]=fn;}, focus(){this.focused++;},
+  addEventListener(k,fn){this.events[k]=fn;},dispatchEvent(e){this.events[e.type]?.(e);},
+  closest(){return this;},focus(){this.focused++;},
   scrollIntoView(){this.scrolled=true;}, click(){this.events.click?.();},
   classList:{toggle(){}}, replaceChildren(){}, querySelector(){return buy("analytics");}
  });
@@ -56,8 +57,12 @@ function buy(id){
 const rakan=buy("admin-pay-tab-rakan"), zip=buy("admin-pay-tab-zip"), rp=buy("admin-pay-pane-rakan"), zp=buy("admin-pay-pane-zip");
 rakan.attrs["aria-controls"]=rp.id;zip.attrs["aria-controls"]=zp.id;zp.hidden=true;
 const seen=[];
+const buttons=[rakan,zip],tabList=buy("pay-tabs");
+tabList.querySelectorAll=()=>buttons;
+tabList.contains=button=>buttons.includes(button);
 const context={
- document:{getElementById:buy,querySelectorAll:sel=>sel.startsWith(".admin-payment-tabs")?[rakan,zip]:[],addEventListener(){},hidden:true},
+ Event:class{constructor(type){this.type=type;}},
+ document:{getElementById:buy,querySelector:sel=>sel===".admin-payment-tabs"?tabList:null,querySelectorAll:sel=>sel.startsWith(".admin-payment-tabs")?[rakan,zip]:[],addEventListener(){},hidden:true},
  window:{setInterval(){},addEventListener(){},cikgulajuPaymentsAdminLoad(){seen.push([rakan.attrs["aria-selected"],zip.attrs["aria-selected"]]);}},
 };
 const tabStart=code.indexOf("/* Presentation-only tabs.");
@@ -71,10 +76,20 @@ const audit=(expectZip)=>{
  assert.equal(rakan.attrs["aria-selected"],String(!expectZip));
  assert.equal(zip.attrs["aria-selected"],String(expectZip));
 };
-zip.click();audit(true);
+tabList.events.click({target:zip});audit(true);
 let intercepted=false;
-zip.events.keydown({key:"ArrowLeft",preventDefault(){intercepted=true;}});
+tabList.events.keydown({target:zip,key:"ArrowLeft",preventDefault(){intercepted=true;}});
 audit(false);assert.equal(rakan.focused,1);assert.equal(intercepted,true);
+const sets=buy("admin-pay-tab-sets"),sp=buy("admin-pay-pane-sets");
+sets.attrs["aria-controls"]=sp.id;sp.hidden=true;buttons.push(sets);
+let newLoads=0;
+sets.addEventListener("cikgulaju:paymenttab",()=>newLoads++);
+tabList.events.keydown({target:rakan,key:"End",preventDefault(){}});
+assert.equal(sets.attrs["aria-selected"],"true");assert.equal(sets.focused,1);
+assert.equal(sp.hidden,false);assert.equal(rp.hidden,true);assert.equal(zp.hidden,true);assert.equal(newLoads,1);
+tabList.events.click({target:sets});assert.equal(newLoads,2);
+tabList.events.keydown({target:sets,key:"ArrowRight",preventDefault(){}});
+audit(false);assert.equal(sp.hidden,true);
 (async ()=>{
  buy("view-admin").hidden=true;
  let navigation=0;
