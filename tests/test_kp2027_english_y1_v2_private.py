@@ -137,3 +137,65 @@ class BrightMindsWordDeliveryTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
+class BrightMindsHouseDeliveryTests(unittest.TestCase):
+    @staticmethod
+    def fixture(criterion, reflection):
+        from docx import Document
+        from io import BytesIO
+        d = Document()
+        l, r = d.add_table(rows=1, cols=2).rows[0].cells
+        for c, texts in (
+            (l, ("Subject\tEnglish", "Year\tYear 1", "Topic\tUnit 1: Hello, Friends!")),
+            (r, ("Class\t1 Bestari", "Date\t04/01/2027", "Time\t08:00 - 09:00", "Number of Pupils\t25")),
+        ):
+            c.paragraphs[0].add_run(texts[0])
+            for x in texts[1:]:
+                c.add_paragraph(x)
+        t = d.add_table(rows=2, cols=2)
+        for row, (label, text) in zip(t.rows, (("Success Criteria", criterion),("Reflection", reflection))):
+            row.cells[0].text=label
+            row.cells[1].text=text
+        b=BytesIO();d.save(b)
+        return b.getvalue()
+
+    def test_final_approved_reflection_updates_existing_pdf_parity(self):
+        from io import BytesIO
+        from zipfile import ZipFile
+        from docx import Document
+        final_criterion="Say two greetings clearly when shown a familiar picture."
+        prior="The original archived target."
+        reviewed="The approved new reflection. Follow-up: re-model the two greetings."
+        original=self.fixture("An earlier target that must not be used.",prior)
+        after=self.fixture(final_criterion,reviewed)
+        b=BytesIO()
+        with ZipFile(b,"w") as z:
+            z.writestr("dummy",b"x")
+        with patch.object(v2,"load_private",return_value=(b.getvalue(),{16:{"reflection":prior}})), \
+             patch.object(v2,"verify_member",return_value=original), \
+             patch.object(v2,"personalize",return_value=(original,[prior,"1 Bestari"])), \
+             patch("web.kp27_review_overlay.approved_spec",return_value={"prior_reflection":prior}), \
+             patch("web.kp27_review_overlay.apply_overlay",return_value=(after,[final_criterion,reviewed])):
+            raw,expected=v2._prepare_word(16,{},{"supabase_url":"unit-test","supabase_key":"unit-test"})
+        d=Document(BytesIO(raw))
+        heading=d.tables[0].rows[0].cells[-1].text
+        self.assertIn("Day\t: Monday",heading)
+        r=d.tables[-1].rows[-1].cells[-1].text
+        self.assertIn(final_criterion,r)
+        self.assertIn("re-model the two greetings",r)
+        self.assertEqual(len(r.splitlines()),3)
+        self.assertNotIn(reviewed,expected)
+        self.assertNotIn(prior,expected)
+        self.assertIn(r,expected)
+
+    def test_manual_note_and_unknown_shape_are_preserved(self):
+        from io import BytesIO
+        from docx import Document
+        from web.english_sk_book_house_header import align_book_delivery
+        note="Do not replace this teacher note."
+        raw=self.fixture("A genuine criterion.",note)
+        finished,change=align_book_delivery(raw,automatic=False)
+        self.assertIsNone(change)
+        self.assertEqual(Document(BytesIO(finished)).tables[-1].rows[-1].cells[-1].text,note)
+        d=Document();d.add_paragraph("Unknown layout");b=BytesIO();d.save(b)
+        self.assertEqual(align_book_delivery(b.getvalue(),automatic=True),(b.getvalue(),None))
