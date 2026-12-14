@@ -17,10 +17,11 @@ import uuid
 import time
 from datetime import datetime, timezone
 from io import BytesIO
+from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, build_opener, HTTPSHandler
-from flask import Blueprint, Response, jsonify, request
+from flask import Blueprint, Response, jsonify, request, send_file
 
 from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import ProfileUnavailable, NoRedirect
@@ -43,6 +44,12 @@ def _price_payload(now=None):
 @bp.get("/api/web/rakan-price")
 def rakan_web_price():
     return jsonify(_price_payload())
+
+
+@bp.get("/assets/rakan-countdown.js")
+def rakan_web_countdown_asset():
+    asset = Path(__file__).resolve().parents[1] / "web_v1_static_preview" / "rakan-countdown.js"
+    return send_file(asset, mimetype="application/javascript", conditional=True)
 
 MAX_RECEIPT = 4 * 1024 * 1024
 MAX_REPLY = 32768

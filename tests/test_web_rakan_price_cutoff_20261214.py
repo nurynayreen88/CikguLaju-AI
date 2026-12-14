@@ -34,6 +34,15 @@ class AtCutoff(TestCase):
                              else patch(NAME+key, value))
         return app.test_client(), es
 
+    def test_public_script_is_served(self):
+        client, es=self.client_at(PRICE_SWITCH)
+        with es:
+            r=client.get("/assets/rakan-countdown.js")
+            self.assertEqual(r.status_code,200)
+            self.assertIn("javascript",r.content_type)
+            self.assertIn(b"data-rakan-clock",r.data)
+            r.close()
+
     def test_boundary_is_exact(self):
         self.assertEqual(PRICE_SWITCH.isoformat(), "2026-12-14T16:00:00+00:00")
         self.assertEqual(_web_price(PRICE_SWITCH-timedelta(microseconds=1)), "20.00")
