@@ -53,7 +53,7 @@
   const saleApi="/api/web/rph/zip-sale";
   const orderPattern=/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/;
   const codePattern=/^RZ[0-9A-F]{12}$/;
-  const staticNotice=zipCatalogue.parentElement.querySelector("p.notice");
+  const staticNotice=zipCatalogue.parentElement.querySelector("p.notice:not(#zip-catalog-status)");
   const catalogStatus=document.getElementById("zip-catalog-status");
   const report=(area,t)=>{area.textContent=t;};
   const post=(route,value)=>fetch(route,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(value)});
@@ -65,11 +65,17 @@
    let data;
    try{data=await json(await fetch(saleApi+"?"+new URLSearchParams(selection),opts));}
    catch(_error){return;}
-   if(!card.isConnected||!["available","rejected","awaiting_receipt","pending","approved"].includes(data.status))return;
+   if(!card.isConnected)return;
+   if(data.status==="closed"){
+    if(catalogStatus)catalogStatus.textContent="Pembelian untuk set ini belum tersedia.";
+    if(staticNotice)staticNotice.textContent="Jangan bayar sebelum kod pesanan dan QR dipaparkan.";
+    return;
+   }
+   if(!["available","rejected","awaiting_receipt","pending","approved"].includes(data.status))return;
    const panel=document.createElement("div"), notice=document.createElement("p");
    notice.setAttribute("role","status");
    panel.append(notice); card.append(panel);
-   if(staticNotice && staticNotice.textContent.includes("Belum dibuka untuk jualan"))
+   if(staticNotice)
      staticNotice.textContent="RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun.";
    if(catalogStatus)catalogStatus.textContent="Set RPH dipilih.";
    const summary=card.querySelector("[data-pack-summary]");
@@ -117,7 +123,7 @@
      return;
     }
     if(out.status!=="awaiting_receipt")return;
-    report(notice,out.accept_receipt_only?"Jualan dijeda. Jika bayaran sudah dibuat, muat naik resit.":"Masukkan kod ini dalam ruangan Reference semasa membuat bayaran RM5.");
+    report(notice,out.accept_receipt_only?"Jualan dijeda. Jika bayaran sudah dibuat, muat naik resit.":"Masukkan kod ini dalam ruangan Reference bank. Isi amaun RM5 sebelum bayar.");
     const code=document.createElement("strong");code.textContent=out.code;panel.append(code);
     mk("Salin Kod Pesanan",async()=>{await navigator.clipboard.writeText(out.code);report(notice,"Kod disalin. Tampal dalam ruangan Reference bank.");});
     if(!out.accept_receipt_only){
@@ -155,6 +161,8 @@
     if(!r.ok)return;
     const d=await r.json();
     if(d.available!==true||d.word_count!==pack[0]||!card.isConnected)return;
+    if(catalogStatus)catalogStatus.textContent="Set RPH dipilih.";
+    if(staticNotice)staticNotice.textContent="Set ZIP ini termasuk dalam akses Rakan Pembangun.";
     const info=document.createElement("p");
     info.setAttribute("role","status");
     info.textContent="Tersedia untuk Rakan Pembangun. Tiada caj tambahan.";
