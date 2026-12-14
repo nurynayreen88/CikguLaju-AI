@@ -638,6 +638,33 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 @media(max-width:670px){.admin-users-filters{grid-template-columns:1fr}.admin-users-filters button{width:100%}.admin-users-body{padding:12px}.admin-users-list{grid-template-columns:minmax(0,1fr)}}
 </style>
 <style>
+
+.admin-operations{margin-block:20px 0;min-width:0}
+.admin-operations>h3,#admin-all-payments>h3{color:#1b5043;font-size:1.1rem;margin:0 0 10px}
+.admin-workspace-heading{font-size:1.1rem;margin:0 0 12px;color:#1b5043}
+.admin-ops-disclosure,#view-admin .admin-users-directory{margin:8px 0;border:1px solid #d5e6e1;border-radius:12px;background:#fbfdfc;min-width:0}
+.admin-ops-disclosure>summary,#view-admin .admin-users-directory>summary{display:list-item;list-style:revert;cursor:pointer;min-height:44px;padding:12px 14px;font-size:.95rem;line-height:1.35;font-weight:750;color:#1b5043}
+#view-admin .admin-users-directory>summary::-webkit-details-marker{display:revert}
+.admin-ops-disclosure>summary small,#view-admin .admin-users-directory>summary small{display:inline;margin-inline-start:6px;color:#456963}
+.admin-ops-disclosure>summary:focus-visible,.admin-payment-tabs button:focus-visible{outline:3px solid #087568;outline-offset:2px}
+.admin-ops-body{padding:4px 14px 14px;overflow-wrap:anywhere}
+.admin-payment-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.admin-payment-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;background:#edf5f1;border-radius:10px;min-width:0}
+.admin-payment-tabs button,.admin-payment-toolbar>button{min-height:44px;border:1px solid transparent;border-radius:8px;padding:8px 11px;line-height:1.23;font-size:.9rem;font-weight:750;cursor:pointer;white-space:normal}
+.admin-payment-tabs button{background:transparent;color:#215549}
+.admin-payment-tabs button[aria-selected=true]{background:#fff;border-color:#9bc9ba;color:#144a3c;box-shadow:0 1px 2px #174e3b12}
+.admin-payment-toolbar>button{background:#f5faf8;border-color:#b9d7d7;color:#115c52}
+#admin-all-payments .admin-pay-pane[hidden]{display:none!important}
+#admin-all-payments .admin-pay-pane>.teacher-timetable-section{border:0;padding:2px 0 0;margin:0}
+.admin-notify-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.admin-notify-stats button{flex-direction:row;justify-content:space-between;align-items:center;min-height:44px;min-width:0;overflow-wrap:anywhere;padding:8px 10px;font-size:.87rem}
+.admin-notify-stats strong{font-size:.92rem;padding:3px 7px;border-radius:999px;background:#e5f2ed}
+@media(max-width:680px){
+ .admin-notify-stats,.admin-stats-grid{grid-template-columns:minmax(0,1fr)}
+ .admin-payment-tabs{flex:1 1 100%}
+ .admin-notify-list li>div{flex:1 1 100%}
+ #view-admin select{max-width:100%}
+}
 .landing-page{padding:clamp(18px,4.5vw,44px);text-align:left}
 .landing-hero{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);align-items:center;gap:clamp(20px,4vw,42px);padding:clamp(21px,4.5vw,44px);border:1px solid #cee4dc;border-radius:22px;background:linear-gradient(130deg,#f4faf6 0%,#e7f5ef 72%,#e4f0ed 100%)}
 .landing-eyebrow,.landing-tag,.landing-flow>span{font-size:.72rem;letter-spacing:.10em;font-weight:800;color:#246756}
@@ -735,30 +762,33 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <details id="web-admin-top" class="web-admin-top" hidden>
  <summary><span>🛠️ Pusat Admin</span><span id="admin-notify-count" class="admin-notify-count" hidden>0</span><span id="admin-notify-label" class="admin-notify-label" hidden>Perlu tindakan</span><small>Notifikasi &amp; pengurusan</small></summary>
  <div class="admin-notify-body">
-  <h3>🔔 Semua Notifikasi Admin</h3>
-  <p class="notice">Perkara yang masih memerlukan tindakan. Chat dikira belum dibaca sehingga dibuka; bayaran, komen dan tuntutan kekal sehingga status dikemas kini.</p>
+  <h3>Perlu tindakan</h3>
+  <p class="notice">Semak resit, chat dan komen yang belum selesai.</p>
   <div class="admin-notify-stats">
    <button type="button" data-admin-shortcut="chat">💬 Chat <strong id="admin-notify-chat">0</strong></button>
    <button type="button" data-admin-shortcut="payment">💳 Rakan Pembangun <strong id="admin-notify-payment">0</strong></button>
    <button type="button" data-admin-shortcut="transisi">📦 ZIP Transisi <strong id="admin-notify-transisi">0</strong></button>
    <button type="button" data-admin-shortcut="feedback">📝 Komen <strong id="admin-notify-feedback">0</strong></button>
-   <button type="button" data-admin-shortcut="affiliate">🎁 Affiliate <strong id="admin-notify-affiliate">0</strong></button>
-   <button type="button" data-admin-shortcut="users">👥 Daftar hari ini <strong id="admin-notify-new-users">0</strong></button>
   </div>
   <p id="admin-notify-status" class="notice" role="status" aria-live="polite">Menyemak notifikasi…</p>
   <ul id="admin-notify-list" class="admin-notify-list" aria-label="Senarai semua perkara belum selesai"></ul>
   <div class="admin-notify-actions">
    <button type="button" id="admin-notify-more" hidden>Muat Lagi Notifikasi</button>
    <button type="button" id="admin-notify-refresh">↻ Muat Semula Notifikasi</button>
-   <button type="button" data-admin-shortcut="users">👥 Senarai Pengguna</button>
-   <button type="button" data-admin-shortcut="analytics">📊 Statistik Pengguna</button>
   </div>
  </div>
  <section id="view-admin" class="app-view" aria-labelledby="web-admin-heading" hidden>
-<h2 id="web-admin-heading">🛠️ Pusat Admin</h2>
+<h2 id="web-admin-heading" class="admin-workspace-heading" tabindex="-1">Urusan Admin</h2>
 <section id="admin-all-payments" class="teacher-timetable-section" aria-labelledby="admin-all-payments-heading">
  <h3 id="admin-all-payments-heading">Semakan Bayaran</h3>
- <div class="profile-actions"><button id="admin-payment-refresh" type="button">Muat Semula Bayaran</button></div>
+ <div class="admin-payment-toolbar">
+  <div class="admin-payment-tabs" role="tablist" aria-label="Jenis bayaran">
+   <button id="admin-pay-tab-rakan" type="button" role="tab" aria-selected="true" aria-controls="admin-pay-pane-rakan">Rakan Pembangun</button>
+   <button id="admin-pay-tab-zip" type="button" role="tab" aria-selected="false" aria-controls="admin-pay-pane-zip" tabindex="-1">ZIP Transisi</button>
+  </div>
+  <button id="admin-payment-refresh" type="button">Muat Semula Bayaran</button>
+ </div>
+ <div id="admin-pay-pane-rakan" class="admin-pay-pane" role="tabpanel" aria-labelledby="admin-pay-tab-rakan">
 <section id="admin-payments" class="teacher-timetable-section" aria-labelledby="admin-payments-heading" hidden>
  <h4 id="admin-payments-heading">Rakan Pembangun</h4>
  <div class="profile-actions">
@@ -785,6 +815,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <div class="profile-actions"><button type="button" id="admin-payment-close">Tutup</button></div>
  </dialog>
 </section>
+ </div>
+ <div id="admin-pay-pane-zip" class="admin-pay-pane" role="tabpanel" aria-labelledby="admin-pay-tab-zip" hidden>
 <section id="admin-transisi-orders" class="teacher-timetable-section" aria-labelledby="admin-transisi-heading">
  <h4 id="admin-transisi-heading">ZIP Transisi</h4>
  <p>Resit RM10 disemak berasingan daripada bayaran Rakan Pembangun.</p>
@@ -793,9 +825,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
  <p id="admin-transisi-review-status" role="status" aria-live="polite"></p>
  <div id="admin-transisi-review-content"></div>
 </section>
+ </div>
 </section>
-<section class="teacher-timetable-section" aria-labelledby="web-chat-admin-heading">
- <h3 id="web-chat-admin-heading">💬 Chat Pengguna</h3>
+<section class="admin-operations" aria-labelledby="admin-communication-heading">
+<h3 id="admin-communication-heading">Komunikasi</h3>
+<details id="admin-chat-disclosure" class="admin-ops-disclosure">
+ <summary id="web-chat-admin-heading">Chat Pengguna</summary>
+ <div class="admin-ops-body">
  <p class="notice">Pilih ID daripada senarai, atau masukkan ID akaun untuk memulakan chat. Semak identiti sebelum mengesahkan bayaran.</p>
  <button id="web-admin-chat-refresh" type="button" class="profile-refresh">Muat Semula Senarai Chat</button>
  <div id="web-admin-chat-inbox"></div>
@@ -811,9 +847,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <button type="submit">Hantar Balasan</button>
  </form>
  <p id="web-admin-chat-status" role="status" aria-live="polite"></p>
-</section>
-<section class="teacher-timetable-section" aria-labelledby="web-feedback-admin-heading">
- <h3 id="web-feedback-admin-heading">💬 Komen &amp; Cadangan Pengguna</h3>
+ </div>
+</details>
+<details id="admin-feedback-disclosure" class="admin-ops-disclosure">
+ <summary id="web-feedback-admin-heading">Komen &amp; Cadangan Pengguna</summary>
+ <div class="admin-ops-body">
  <p class="notice">Komen daripada Web dan Telegram disatukan dalam rekod CikguLaju; hanya admin boleh melihat senarai ini.</p>
  <label for="web-feedback-admin-filter">Paparkan komen</label>
  <select id="web-feedback-admin-filter" aria-label="Tapis komen mengikut status">
@@ -825,9 +863,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
  <button id="web-feedback-admin-refresh" type="button" class="profile-refresh">🔄 Muat Semula Komen</button>
  <div id="web-feedback-admin-list" aria-live="polite">Buka panel admin untuk melihat komen.</div>
  <button id="web-feedback-admin-more" type="button" class="profile-refresh" hidden>Muat Komen Terdahulu</button>
+ </div>
+</details>
 </section>
+<section class="admin-operations" aria-labelledby="admin-management-heading">
+<h3 id="admin-management-heading">Pengurusan</h3>
 <details id="admin-users-directory" class="admin-users-directory">
- <summary>👥 Senarai Pengguna <small>Telegram, e-mel, tarikh daftar dan status akses</small></summary>
+ <summary>Senarai Pengguna <small><strong id="admin-notify-new-users">—</strong> daftar hari ini</small></summary>
  <div class="admin-users-body">
   <p class="admin-users-note">Hanya untuk admin. Tekan <strong>👤 Buka Profil</strong> pada pengguna untuk melihat maklumat akaun, membuka chat atau memberi akses melalui <strong>🎖️ Aktifkan Rakan Pembangun</strong>. Pengaktifan manual memerlukan sebab dan pengesahan, tidak mencipta rekod bayaran atau mata affiliate. Tarikh login berdasarkan rekod Web yang tersedia.</p>
   <div class="admin-users-filters">
@@ -856,6 +898,9 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   </nav>
  </div>
 </details>
+<details id="admin-analytics-disclosure" class="admin-ops-disclosure">
+ <summary>Statistik Pengguna</summary>
+ <div class="admin-ops-body">
 <p class="notice">Statistik penggunaan dikira berdasarkan akaun berbeza yang log masuk ke Web.</p>
 <div class="admin-stats-grid" aria-label="Ringkasan penggunaan CikguLaju">
  <div class="admin-stats-card"><span>Pengguna berdaftar</span><strong id="web-admin-users">—</strong></div>
@@ -873,7 +918,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <p class="notice" id="web-admin-rph-note">Rekod janaan lama mungkin belum lengkap.</p>
 <p class="admin-stats-caption" id="web-admin-updated"></p>
 <button type="button" id="web-admin-refresh">🔄 Muat Semula Statistik</button>
-<a href="/admin/semakan/matematik-sjkt-tahun-2">Semak RPH Matematik SJKT Tahun 2</a>
+ </div>
+</details>
+<details id="admin-affiliate-disclosure" class="admin-ops-disclosure">
+ <summary>Pengurusan Affiliate <small><strong id="admin-notify-affiliate">—</strong> tuntutan menunggu</small></summary>
+ <div class="admin-ops-body">
 <section id="affiliate-admin" class="teacher-timetable-section" aria-labelledby="affiliate-admin-heading" hidden>
  <h3 id="affiliate-admin-heading">Pengurusan Affiliate</h3>
  <h4>Affiliate dengan Pendaftaran Rujukan</h4>
@@ -907,6 +956,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <div id="affiliate-admin-list"></div>
   <button id="affiliate-admin-more" type="button" hidden>Lagi Tuntutan</button>
  </div>
+</section>
+ </div>
+</details>
+<details class="admin-ops-disclosure">
+ <summary>Semakan bahan</summary>
+ <div class="admin-ops-body"><a href="/admin/semakan/matematik-sjkt-tahun-2">Semak RPH Matematik SJKT Tahun 2</a></div>
+</details>
 </section>
 
 </section>
@@ -4782,9 +4838,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=menu-akses-20261213"></script>
-<script src="/assets/admin-usage.js?v=transisi-status-20261213"></script>
+<script src="/assets/admin-usage.js?v=admin-tabs-20261214"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
-<script src="/assets/web-admin-chat.js?v=chat-menu-20261208"></script>
+<script src="/assets/web-admin-chat.js?v=admin-tabs-20261214"></script>
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
 
 <script src="/assets/partner-word-zip.js" defer></script>
