@@ -1,0 +1,8 @@
+# Set ZIP RPH RM5 – bayaran automatik, belum dibuka
+
+- Pilih produk dan bayar di CHIP dengan satu pesanan RM5 berkod unik. Kedua-dua isyarat CHIP yang disahkan dan semakan server mengesahkan pesanan yang sama. Browser return tidak membuka set. Transisi/Rakan Pembangun dan had lama tidak berubah.
+- Sebelum sebarang pelepasan sahkan CikguLaju ialah pemilik merchant/brand, MYR dan duitnow_qr (atau dnqr tepat mengikut GET payment_methods untuk brand yang diluluskan), kelayakan RM5, yuran akaun dan jadual payout. Jangan salin kata laluan atau kunci API ke chat/repo.
+- Test mode: sahkan postgres staging, siapkan kunci TEST dalam stor server, sahkan public key akaun sepadan, pilih id ujian yang pengguna sahkan. Jangan campur test dan live. Kunci test, QR mode yang menyokong test atau kemudahan simulasi rasmi. Uji return, callback lewat, dedup, refund, amaun bukan RM5, salah pembeli, set lain, status paused, serta tanpa bayaran sebenar. Test mode tidak mengeluarkan sebarang fail sebenar.
+- Jika checkout create tamat masa: pesanan kekal creating (elak dua caj). Bandingkan reference di merchant portal secara baca sahaja sebelum memperbetulkan rekod. Jangan cuba create semula secara automatik dari respons yang tidak pasti.
+- Buat migrasi terpencil selepas semakan CI; semak anon/authenticated tiada akses dan tiada perubahan jadual bayaran lain. Setelah semua ujian sandbox lulus dan merchant memang disahkan, hidupkan produksi secara berperingkat. Jangan iklan sebelum buka dan sah. 
+- Dokumen CHIP: https://docs.chip-in.asia/chip-collect/api-reference/purchases/create dan https://docs.chip-in.asia/chip-collect/overview/webhook-signatures
