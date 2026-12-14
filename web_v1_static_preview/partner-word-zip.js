@@ -1,6 +1,7 @@
 (() => {
  "use strict";
  const key=s=>[s.curriculum,s.year,s.subject].join("/");
+ const zipObject=(pack,r)=>r.layout==="tahun-unit"?pack[1].replace(/\.zip$/,"-ikut-unit-v3.zip"):pack[1];
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
   ["kssr/4/RBT_ALL",[96,"kssr-rbt-sk-tahun-4-hingga-6-ikut-unit-v2.zip"]],
@@ -207,10 +208,10 @@
     if(out.status==="approved"){
      report(notice,"Bayaran disahkan. Set ini boleh dimuat turun semula bila-bila masa.");
      mk("Muat Turun",async()=>{
-      const d=await json(await post(route+"/download",{}));
+      const d=await json(await post(route+"/download",{layout:"tahun-unit"}));
       const url=new URL(d.url);
       if(url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
-         url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+pack[1]||
+         url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+zipObject(pack,d)||
          d.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download"))
         throw Error("Pautan muat turun tidak sah.");
       const a=document.createElement("a");a.href=url.href;a.rel="noreferrer";a.referrerPolicy="no-referrer";
@@ -268,13 +269,13 @@
      if(catalogueBusy||!card.isConnected)return;
      catalogueBusy=true;btn.disabled=true;
      try{
-      const response=await fetch(api,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(selection)});
+      const response=await fetch(api,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...selection,layout:"tahun-unit"})});
       const received=await response.json();
       if(!card.isConnected)return;
       if(!response.ok)throw Error(received.error||"ZIP belum tersedia.");
       const url=new URL(received.url);
       if(url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
-          url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+pack[1]||
+          url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+zipObject(pack,received)||
           received.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download"))
        throw Error("Pautan muat turun tidak sah.");
       const a=document.createElement("a");a.href=url.href;a.rel="noreferrer";a.referrerPolicy="no-referrer";

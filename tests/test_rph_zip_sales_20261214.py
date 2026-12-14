@@ -114,6 +114,25 @@ class SaleTest(unittest.TestCase):
         self.assertEqual(self.c.get(BASE,query_string=selection).json["status"],"approved")
         self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,200)
 
+    def test_grouped_layout_is_optional_and_fails_back_to_original(self):
+        import ast
+        from pathlib import Path
+        tree=ast.parse(Path("web/rph_partner_zip.py").read_text())
+        nodes=[n for n in tree.body if
+            isinstance(n,ast.Assign) and any(isinstance(t,ast.Name) and t.id=="UNIT_ZIPS" for t in n.targets)
+            or isinstance(n,ast.FunctionDef) and n.name=="_layout_pack"]
+        original=("original.zip","file.zip",117,1,"original")
+        env={"PACKS":{KEY:original},"BUCKET":"bucket","_pinned_zip_ready":lambda *_:False}
+        exec(compile(ast.Module(body=nodes,type_ignores=[]),"<grouped layout test>","exec"),env)
+        self.assertEqual(len(env["UNIT_ZIPS"]),21)
+        self.assertEqual(env["_layout_pack"]({},KEY,None),(original,"asal"))
+        self.assertEqual(env["_layout_pack"]({},KEY,"tahun-unit"),(original,"asal"))
+        env["_pinned_zip_ready"]=lambda *_:True
+        pack,layout=env["_layout_pack"]({},KEY,"tahun-unit")
+        self.assertEqual(layout,"tahun-unit")
+        self.assertTrue(pack[0].endswith("-ikut-unit-v3.zip"))
+        self.assertEqual(pack[2],117)
+
     def test_unified_admin_queue_and_review(self):
         queue=BASE+"/admin/queue"
         self.assertEqual(self.c.get(queue).status_code,403)
