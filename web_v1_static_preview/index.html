@@ -362,6 +362,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .payment-chat-help #payment-chat-help:hover{background:#075b51}
 #payment-message{font-weight:650;color:#28576b;white-space:pre-wrap}
 @media(max-width:760px){.payment-entry{padding:15px}.payment-qr{padding:13px}}
+.rakan-countdown{padding:10px 12px;background:#fff7dc;color:#3c2b00;border:1px solid #e7c550;border-radius:10px;font-variant-numeric:tabular-nums}
 .payment-direct-link{display:flex;flex-direction:column;align-items:center;gap:11px;margin:14px 0 0;max-width:480px;text-align:center}
 .payment-direct-link>a{display:inline-flex;align-items:center;justify-content:center;width:min(100%,350px);padding:14px 17px;border-radius:12px;background:#087568;color:white;font-weight:800;text-decoration:none;box-shadow:0 8px 18px #08756822}
 .payment-direct-link>a:hover{background:#075d54}
@@ -716,6 +717,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
    <a class="landing-secondary" href="#landing-features-heading">Terokai bahan dan ciri</a>
   </div>
   <p class="landing-small">Pengguna baharu mendapat <strong>10 janaan RPH percuma</strong>, dikongsi antara Web dan Telegram.</p>
+  <div style="margin-top:12px"><strong>Rakan Pembangun: <span data-rakan-current-price>Bayaran sekali</span></strong><p class="rakan-countdown" data-rakan-countdown hidden><strong>RM20 tamat dalam <span data-rakan-clock role="timer" aria-live="off"></span></strong><br>Harga ahli baharu RM30 mulai 15 Disember 2026, 12.00 tengah malam (waktu Malaysia).</p></div>
  </div>
  <aside class="landing-flow" aria-label="Cara menggunakan CikguLaju">
   <div class="landing-flow-heading"><span>MULA DI SINI</span><img class="login-brand" src="/assets/cikgulaju-logo.svg" width="40" height="40" alt="" decoding="async"></div>
@@ -1007,7 +1009,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <div id="menu-access-transisi-notices" hidden>
     <section class="menu-access-plan" aria-labelledby="access-transisi-rakan">
       <h3 id="access-transisi-rakan">1. Rakan Pembangun</h3>
-      <p><strong>RM20 sekali bayar, akses seumur hidup.</strong> Muat turun semua RPH yang tersedia di CikguLaju. ZIP Transisi termasuk tanpa caj tambahan.</p>
+      <p><strong><span data-rakan-current-price>Bayaran sekali</span>, akses seumur hidup.</strong> Muat turun semua RPH yang tersedia di CikguLaju. ZIP Transisi termasuk tanpa caj tambahan.</p>
+      <p class="rakan-countdown" data-rakan-countdown hidden><strong>RM20 tamat dalam <span data-rakan-clock role="timer" aria-live="off"></span></strong><br>Harga ahli baharu RM30 mulai 15 Disember 2026, 12.00 tengah malam (waktu Malaysia).</p>
       <div class="menu-access-actions"><a href="/menu/bayaran">Bayaran &amp; Status Rakan Pembangun</a></div>
     </section>
     <section class="menu-access-plan" aria-labelledby="access-transisi-zip">
@@ -1020,8 +1023,9 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <div class="workspace-intro"><div><span class="workspace-eyebrow">RUANG GURU</span><p>Selamat datang, <strong id="workspace-teacher-name">Cikgu</strong></p></div><span class="workspace-ready"><span aria-hidden="true">●</span> Portal Pembelajaran</span></div>
 <section class="guide-payment portal-promo" id="guide-payment" aria-labelledby="guide-payment-heading">
   <div class="guide-payment-copy">
-    <h2 id="guide-payment-heading">Promosi Rakan Pembangun akan tamat</h2>
-    <p><strong>RM20 sekali bayar.</strong> Akses Rakan Pembangun sedia ada kekal.</p>
+    <h2 id="guide-payment-heading" data-rakan-promo-heading>Rakan Pembangun</h2>
+    <p><strong><span data-rakan-current-price>Bayaran sekali</span>.</strong> Akses Rakan Pembangun sedia ada kekal.</p>
+    <p class="rakan-countdown" data-rakan-countdown hidden><strong>RM20 tamat dalam <span data-rakan-clock role="timer" aria-live="off"></span></strong><br>Harga ahli baharu RM30 mulai 15 Disember 2026, 12.00 tengah malam (waktu Malaysia).</p>
   </div>
   <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
 </section>
@@ -1108,21 +1112,21 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <p class="upcoming-example-disclaimer">Status semua contoh: <strong>pratonton semakan</strong>. Belum ada pautan PDF/Word atau penjanaan untuk contoh ini dalam menu tersebut. Bahan lengkap hanya dibuka selepas semakan isi, SK/SP, keselamatan dan kesesuaian murid selesai.</p>
   </div>
   <p class="notice">Bahan masih melalui semakan. Muat turun Word/PDF belum dibuka, dan tiada kuota RPH dipotong melalui pratonton ini.</p>
-  <p class="notice"><strong>Jom sokong CikguLaju dengan menjadi Rakan Pembangun.</strong> Sumbangan RM20 sekali bayar membantu kerja pemetaan buku teks, penyediaan bahan dan penambahbaikan sistem diteruskan. Rakan Pembangun mendapat akses seumur hidup kepada semua kemudahan CikguLaju, termasuk modul baharu apabila dilancarkan, <strong>tanpa bayaran tambahan</strong>. Untuk menyertai, pilih menu <strong>Rakan Pembangun</strong>.</p>
+  <p class="notice"><strong>Jom sokong CikguLaju dengan menjadi Rakan Pembangun.</strong> Sumbangan sekali bayar membantu kerja pemetaan buku teks, penyediaan bahan dan penambahbaikan sistem diteruskan. Rakan Pembangun mendapat akses seumur hidup kepada semua kemudahan CikguLaju, termasuk modul baharu apabila dilancarkan, <strong>tanpa bayaran tambahan</strong>. Untuk menyertai, pilih menu <strong>Rakan Pembangun</strong>.</p>
 </section>
 
 <section id="view-bbm" class="app-view" aria-labelledby="view-bbm-heading" hidden>
   <h2 id="view-bbm-heading">🧩 BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></h2>
   <p class="upcoming-intro">Bahan bantu mengajar dan aktiviti pembelajaran sekolah rendah sedang dipadankan dengan tajuk, buku teks dan Lesson/PdP sebenar. Modul ini <strong>Akan Datang</strong> selepas semakan sumber dan kualiti.</p>
   <p class="notice">Bahan masih melalui semakan. Muat turun Word/PDF belum dibuka, dan tiada kuota RPH dipotong melalui pratonton ini. Fungsi <strong>RPH Aktiviti Khas</strong> yang sedia ada kekal di menu asalnya.</p>
-  <p class="notice"><strong>Jom sokong CikguLaju dengan menjadi Rakan Pembangun.</strong> Sumbangan RM20 sekali bayar membantu kerja pemetaan buku teks, penyediaan bahan dan penambahbaikan sistem diteruskan. Rakan Pembangun mendapat akses seumur hidup kepada semua kemudahan CikguLaju, termasuk modul baharu apabila dilancarkan, <strong>tanpa bayaran tambahan</strong>. Untuk menyertai, pilih menu <strong>Rakan Pembangun</strong>.</p>
+  <p class="notice"><strong>Jom sokong CikguLaju dengan menjadi Rakan Pembangun.</strong> Sumbangan sekali bayar membantu kerja pemetaan buku teks, penyediaan bahan dan penambahbaikan sistem diteruskan. Rakan Pembangun mendapat akses seumur hidup kepada semua kemudahan CikguLaju, termasuk modul baharu apabila dilancarkan, <strong>tanpa bayaran tambahan</strong>. Untuk menyertai, pilih menu <strong>Rakan Pembangun</strong>.</p>
 </section>
 
 <section id="view-uasa" class="app-view" aria-labelledby="view-uasa-heading" hidden>
   <h2 id="view-uasa-heading">📝 Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></h2>
   <p class="upcoming-intro">Set latihan UASA Tahun 1–6 masih disediakan dan disemak mengikut subjek, format serta tahap murid. Modul ini <strong>Akan Datang</strong>.</p>
   <p class="notice">Bahan masih melalui semakan. Muat turun Word/PDF belum dibuka, dan tiada kuota RPH dipotong melalui pratonton ini.</p>
-  <p class="notice"><strong>Jom sokong CikguLaju dengan menjadi Rakan Pembangun.</strong> Sumbangan RM20 sekali bayar membantu kerja pemetaan buku teks, penyediaan bahan dan penambahbaikan sistem diteruskan. Rakan Pembangun mendapat akses seumur hidup kepada semua kemudahan CikguLaju, termasuk modul baharu apabila dilancarkan, <strong>tanpa bayaran tambahan</strong>. Untuk menyertai, pilih menu <strong>Rakan Pembangun</strong>.</p>
+  <p class="notice"><strong>Jom sokong CikguLaju dengan menjadi Rakan Pembangun.</strong> Sumbangan sekali bayar membantu kerja pemetaan buku teks, penyediaan bahan dan penambahbaikan sistem diteruskan. Rakan Pembangun mendapat akses seumur hidup kepada semua kemudahan CikguLaju, termasuk modul baharu apabila dilancarkan, <strong>tanpa bayaran tambahan</strong>. Untuk menyertai, pilih menu <strong>Rakan Pembangun</strong>.</p>
 </section>
 
 <section id="view-pbd" class="app-view" aria-labelledby="view-pbd-heading" hidden>
@@ -1954,8 +1958,9 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
     <p>Kod QR DuitNow kekal sama. Langganan belum dibuka untuk bayaran di Web; tunggu pilihan pelan dipaparkan di sini sebelum membuat bayaran langganan.</p>
   </div>
 </section>
-<h3>Rakan Pembangun (RM20 sekali bayar)</h3>
-<p>RM20 sekali bayar untuk akses sepanjang CikguLaju AI beroperasi. Buat bayaran menggunakan QR DuitNow atau link Touch ’n Go, kemudian hantar resit terus di Web. Resit disimpan secara peribadi dalam Web CikguLaju dan disemak secara manual oleh admin. Telegram hanyalah makluman tambahan.</p>
+<h3>Rakan Pembangun (<span data-rakan-current-price>Bayaran sekali</span>)</h3>
+<p class="rakan-countdown" data-rakan-countdown hidden><strong>RM20 tamat dalam <span data-rakan-clock role="timer" aria-live="off"></span></strong><br>Harga ahli baharu RM30 mulai 15 Disember 2026, 12.00 tengah malam (waktu Malaysia).</p>
+<p>Bayaran sekali untuk akses sepanjang CikguLaju AI beroperasi. Buat bayaran menggunakan QR DuitNow atau link Touch ’n Go, kemudian hantar resit terus di Web. Resit disimpan secara peribadi dalam Web CikguLaju dan disemak secara manual oleh admin. Telegram hanyalah makluman tambahan.</p>
 <section id="rakan-progress" class="rakan-progress" hidden aria-label="Status penyertaan Rakan Pembangun">
   <div class="rakan-progress-top"><strong>Rakan Pembangun Early Bird</strong><span><strong id="rakan-progress-percent">–</strong> telah menyertai</span></div>
   <div class="rakan-progress-track" role="progressbar" aria-label="Peratus Rakan Pembangun telah menyertai" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="rakan-progress-bar"><div id="rakan-progress-fill"></div></div>
@@ -1963,15 +1968,18 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 <div id="web-payment-status" class="payment-current-status" role="status" aria-live="polite">Memuatkan status Rakan Pembangun…</div>
 <section id="payment-entry" class="payment-entry" hidden>
-  <div class="rakan-only-plan"><span>🏆 Rakan Pembangun Early Bird</span><strong>RM20 sekali bayar</strong></div>
+  <div class="rakan-only-plan"><span>🏆 Rakan Pembangun Early Bird</span><strong data-rakan-current-price>Bayaran sekali</strong></div>
   <input id="payment-plan" type="hidden" value="rakan_pembangun">
   <p id="payment-plan-description" class="notice">Akses sepanjang CikguLaju AI beroperasi.</p>
   <div class="payment-qr"><img id="payment-qr-image" alt="Kod QR DuitNow untuk bayaran CikguLaju" hidden><p id="payment-qr-notice" class="notice">Pilih pakej untuk melihat QR rasmi.</p>
     <div id="payment-direct-link" class="payment-direct-link" hidden>
       <span>Bayar menggunakan telefon? Buka link Touch ’n Go tanpa mengimbas QR.</span>
       <a id="payment-tng-link" href="https://payment.tngdigital.com.my/sc/bDLocm2K1n" target="_blank" rel="noopener noreferrer external">Buka Link Bayaran Touch ’n Go</a>
-      <span class="notice">Semak nama penerima dan bayar jumlah pakej yang dipilih. Selepas membuat bayaran, kembali ke halaman ini untuk hantar resit.</span>
+      <span class="notice">Semak nama penerima dan jumlah yang dipaparkan di sini sebelum bayar. Jika aplikasi memaparkan jumlah lain yang tak boleh diubah, jangan bayar melalui pautan itu.</span>
     </div>
+  </div>
+  <div id="payment-early-receipt-row" class="notice" hidden>
+    <label><input id="payment-early-receipt" type="checkbox"> Saya sudah bayar RM20 sebelum 15 Disember 2026, 12.00 tengah malam (waktu Malaysia).</label>
   </div>
   <label for="payment-receipt">Muat naik resit bayaran</label>
   <input id="payment-receipt" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf,image/jpeg,image/png,image/webp,application/pdf">
@@ -4829,9 +4837,10 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/pbd.js?v=assessment-20261113"></script>
 <script src="/assets/rph-today.js?v=rph-word-first-20261212"></script>
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
-<script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
+<script src="/assets/rakan-countdown.js?v=harga-20261215" defer></script>
+<script src="/assets/web-payment.js?v=harga-20261215"></script>
 <script src="/assets/web-referral.js?v=menu-akses-20261213"></script>
-<script src="/assets/admin-usage.js?v=admin-sidebar-20261214"></script>
+<script src="/assets/admin-usage.js?v=harga-20261215"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
 <script src="/assets/web-admin-chat.js?v=admin-sidebar-20261214"></script>
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>

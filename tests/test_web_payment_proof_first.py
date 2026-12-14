@@ -1,4 +1,5 @@
 """Web payment security and proof-first queue tests with no external charges."""
+from datetime import timedelta
 from io import BytesIO
 import json
 import os
@@ -9,7 +10,7 @@ import unittest
 from flask import Flask
 from web.web_payment_routes import (
     bp, PaymentConflict, ProfileUnavailable, _validate_receipt,
-    _telegram_document, _existing, _payment_rest, validated_plans, validated_rakan_status,
+    PRICE_SWITCH, _telegram_document, _existing, _payment_rest, validated_plans, validated_rakan_status,
 )
 
 CATALOG={"mode":"manual_receipt_review","telegram_bot_id":"123456789",
@@ -33,6 +34,10 @@ class PaymentWebTests(unittest.TestCase):
         bot=patch.dict(os.environ,{"CIKGULAJU_WEB_BOT_TOKEN":
             "123456789:abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMN"})
         bot.start();self.addCleanup(bot.stop)
+        audit=patch("web.web_payment_routes._audit_payment")
+        audit.start();self.addCleanup(audit.stop)
+        announced=patch("web.web_payment_routes._web_price", return_value="20.00")
+        announced.start();self.addCleanup(announced.stop)
 
     def request_receipt(self,plan="rakan_pembangun",origin=None):
         return self.client.post("/api/web/payment/receipt",base_url=self.url,
