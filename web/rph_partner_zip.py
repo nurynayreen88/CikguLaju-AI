@@ -111,6 +111,8 @@ UNIT_ZIPS = {
 }
 
 BUNDLE_PINS = {
+    ("kssr", "2", "MUZIK_SK_ALL"): ("kssr-pendidikan-muzik-sk-tahun-2-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pendidikan_Muzik_SK_Tahun_2_hingga_6_Word.zip", 175, 6308477,
+        "845eee0244c2f4406c312595e91e9cdb51d4768170a8bce9f64d2c1d26f1f12a", "ac709dbc76435a469e0b18423c8d6a54-2"),
     ("kssr", "2", "PK_PPKI_ALL"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_2_hingga_6_Word.zip", 375, 13551269,
         "9b73a59171bce068d0f3558364a968d71fbab8803b25c413718841664ff4dfdf", "63777f651dde4a819d793c7dee295715-3"),
     ("kssr", "3", "PI_PPKI_JAWI_ALL"): ("kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip", "CikguLaju_RPH_Pendidikan_Islam_Jawi_PPKI_Tahun_3_hingga_4_Word.zip", 74, 2693071,
