@@ -74,3 +74,13 @@ test('eight audited KP2027 packages keep their exact separate scopes',()=>{
   });
  }
 });
+
+test('Bahasa Arab Tahun 5 and 6 have separate 60-Word selections',()=>{
+ const [stream,curriculum,year,subject,,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');
+ for(const y of ['5','6']){
+  year.choose(y);subject.choose('Bahasa Arab SK');
+  assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/ARAB');
+  assert.match(result.children[0].children[1].textContent,/60 RPH Word/);
+ }
+});
