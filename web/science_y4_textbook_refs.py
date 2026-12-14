@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 
 FLAG = "CIKGULAJU_SCIENCE_Y4_TEXTBOOK_REF_STAGING"
+HOLD = {"SCI-Y4-PDP-048"}
 MANIFEST = Path(__file__).resolve().parents[1] / "staging/sains/y4_textbook_reference_review_20261207.json"
 
 
@@ -31,7 +32,10 @@ def _bank():
                    not re.fullmatch(r"\d{1,3}(?:–\d{1,3})?(?:,\d{1,3}(?:–\d{1,3})?)*",row["pages"]) or not _checked_pages(row)
                    for row in rows)):
         raise ValueError("Unverified Year 4 reference draft")
-    return bank
+    flagged = {row["id"] for row in rows if row.get("needs_activity_review") is True}
+    if flagged != HOLD or any(type(row.get("needs_activity_review")) is not bool for row in rows):
+        raise ValueError("Unexpected Year 4 activity review set")
+    return {key: row for key, row in bank.items() if key not in HOLD}
 
 
 def add_references(year, subject, variant, choices):

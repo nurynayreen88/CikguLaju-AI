@@ -26,3 +26,19 @@ class ReferenceAudit(unittest.TestCase):
             for bad in [{"origin_unit":"u"+"0"*24},{"label":"PdP • changed"},{"textbook_ref":"Existing"}]:
                 candidate={**rows[0],**bad}
                 self.assertEqual(b.add_references(4,"SCIENCE","ordinary",[candidate]),[candidate])
+
+    @patch.dict(os.environ, {b.FLAG: "1"})
+    def test_held_048_returns_native_choice(self):
+        self.assertEqual(len(b._bank()), 78)
+        self.assertNotIn("SCI-Y4-PDP-048", b._bank())
+        source = {
+            "value": "SCI-Y4-PDP-048",
+            "label": "PdP 071 • Bahan — Memerihalkan sifat bahan dengan menjalankan aktiviti.",
+            "origin_unit": "u84120b91c5a44737fdc6f01e",
+        }
+        self.assertEqual(b.add_references(4, "SCIENCE", "ordinary", [source]), [source])
+
+    def test_missing_flag_skips_loading_manifest(self):
+        source = [{"value": "SCI-Y4-PDP-001"}]
+        with patch.dict(os.environ, {}, clear=True), patch.object(b, "_bank", side_effect=AssertionError):
+            self.assertIs(b.add_references(4, "SCIENCE", "ordinary", source), source)
