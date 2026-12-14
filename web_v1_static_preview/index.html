@@ -2999,7 +2999,7 @@ function subjectNavLabel(code){
   BM:"Unit",ENGLISH:"Unit / Topic",PI:"Bidang / Tajuk",
   MATH:"Bidang / Unit",MATH_SJKC:"Unit",MATH_SJKT:"Unit",SCIENCE:"Tema / Unit",
   MORAL:"Unit / Nilai",PSV:"Bidang / Unit",PJPK:"Unit / Tajuk",
-  ARAB:"Unit",MUZIK:"Unit / Tajuk",SEJARAH:"Unit",RBT:"Unit",[ppkiSubject]:"Unit"
+  ARAB:"Unit",BCSK:"Unit / Tajuk",MUZIK:"Unit / Tajuk",SEJARAH:"Unit",RBT:"Unit",[ppkiSubject]:"Unit"
  })[code]||"Unit / Tajuk";
 }
 function setSubjectNavigationLabels(){
@@ -4143,7 +4143,7 @@ async function populateMaterialList(){
  }
  const arabYear3=subject.value==="ARAB"&&year.value==="3";
  if((subject.value==="MATH"&&year.value==="2")||(subject.value==="BM"&&year.value==="2")||(subject.value==="ENGLISH"&&[2,3,4,5,6].includes(Number(year.value)))||arabYear3||
-    subject.value==="MUZIK"||(subject.value===ppkiSubject&&["2","3","4","5","6"].includes(year.value))||
+    (sourceConfirmed&&subject.value==="BCSK"&&year.value==="2")||subject.value==="MUZIK"||(subject.value===ppkiSubject&&["2","3","4","5","6"].includes(year.value))||
     (subject.value==="BAHASA_MELAYU_PPKI"&&year.value==="3"&&["7","8","9","10","11","12","13","14","15","16","17","18"].includes(currentLessonSourceUnit()))||
     (subject.value==="PENDIDIKAN_TEKNOLOGI_MAKLUMAT_KOMUNIKASI_PPKI"&&["4","5","6"].includes(year.value))||
     (subject.value==="PENDIDIKAN_ISLAM_PPKI"&&year.value==="2")||(subject.value==="KEMAHIRAN_HIDUP_ASAS_PPKI"&&year.value==="4")||(subject.value==="BAHASA_MELAYU_PPKI"&&["4","5","6"].includes(year.value))||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_JASMANI_PPKI"&&year.value==="3")||(subject.value==="MATEMATIK_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="4")||(subject.value==="BAHASA_INGGERIS_PPKI"&&year.value==="3")||(subject.value==="BAHASA_INGGERIS_PPKI"&&year.value==="4")||(subject.value==="BAHASA_INGGERIS_PPKI"&&year.value==="5")||(subject.value==="BAHASA_INGGERIS_PPKI"&&year.value==="6")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="5")||(subject.value==="KEMAHIRAN_HIDUP_ASAS_PPKI"&&year.value==="6")||(subject.value==="KEMAHIRAN_HIDUP_ASAS_PPKI"&&year.value==="5")||(subject.value==="PENDIDIKAN_SENI_KREATIF_PPKI"&&year.value==="3")||(subject.value==="PENDIDIKAN_SENI_VISUAL_PPKI"&&year.value==="6")||(subject.value==="PENDIDIKAN_SENI_VISUAL_PPKI"&&year.value==="5")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="6")||(subject.value==="PENDIDIKAN_MUZIK_PPKI"&&year.value==="5")||(subject.value==="PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI"&&year.value==="6")||(subject.value==="PENDIDIKAN_SAINS_SOSIAL_ALAM_SEKITAR_PPKI"&&year.value==="5")||(subject.value==="PENDIDIKAN_MORAL_PPKI"&&year.value==="4")||
@@ -4169,6 +4169,11 @@ async function populateMaterialList(){
      continue;
     }
     if(!item||typeof item.url!=="string"||typeof item.title!=="string")continue;
+    if(subject.value==="BCSK"&&item.type==="rpt"&&["/api/rpt/2027/bcsk/2/word","/api/rpt/2027/bcsk/2/pdf"].includes(item.url)){
+     list.append(materialRow(item.title,{ready:true,url:item.url,actionLabel:"Muat Turun"}));
+     found++;
+     continue;
+    }
     const ownWorksheet=item.type==="worksheet"&&(
         (["ENGLISH","BM"].includes(subject.value)&&item.url.startsWith("/api/web/rph/worksheet-pdf?"))||
         (subject.value==="MATH"&&/^\/api\/web\/rph\/math-worksheet-pdf\/(murid|skema)\?/.test(item.url)));

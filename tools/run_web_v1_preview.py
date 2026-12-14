@@ -291,6 +291,17 @@ def options():
                 return jsonify({"error": f"Pilihan unit {school.LABEL} tidak sah"}), 400
             except school.NativeRPHUnavailable:
                 return jsonify({"error": f"Sumber PdP {school.LABEL} belum tersedia."}), 503
+        from web import kssr_bcsk_t2_reviewed as bcsk
+        if (request.args.get("subject") == bcsk.SUBJECT and kind in ("units", "pdp")):
+            if (year != 2 or request.args.get("component") or
+                    request.args.get("curriculum", "kssr") != "kssr"):
+                return jsonify({"error": "Pilihan Bahasa Cina SK tidak sah."}), 400
+            if not bcsk.ready(year):
+                return jsonify({"error": "Bahasa Cina SK belum diterbitkan."}), 503
+            unit = None if kind == "units" else request.args.get("unit", "")
+            if unit is not None and not any(o["value"] == unit for o in bcsk.choices()):
+                return jsonify({"error": "Unit Bahasa Cina SK tidak sah."}), 400
+            return jsonify(bcsk.choices(unit))
         # A versioned Web copy is opt-in and is never misrepresented as the
         # active Telegram database. Accounts/quota still use shared Supabase.
         catalog_mode = os.environ.get("CIKGULAJU_WEB_CATALOG_MODE", "telegram-api")
@@ -340,6 +351,10 @@ def options():
                             if row.get("value") == "ENGLISH" else row
                             for row in shared_subjects
                         ]
+                        if (year == 2 and request.args.get("curriculum", "kssr") == "kssr"
+                                and bcsk.ready(year)):
+                            items = [row for row in items if row.get("value") != bcsk.SUBJECT]
+                            items.append({"value": bcsk.SUBJECT, "label": bcsk.LABEL})
                         if year in (2, 3) and request.args.get("curriculum", "kssr") == "kssr":
                             # Preserve the original verified SK subject and offer DPK separately.
                             items = [{**row, "label": "Matematik SK"} if row.get("value") == "MATH" else row for row in items if row.get("value") != "MATH_DPK3"]

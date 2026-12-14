@@ -1,0 +1,1935 @@
+{
+  "edition": "bcsk-t2-kssr-2027-v1",
+  "lessons": [
+    {
+      "no": "001",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "我会有礼貌地打招呼",
+      "standards": [
+        "1.1",
+        "1.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38760,
+          "sha256": "b3826a976b7aeb22e4905dd046fd3eda19912113c4e6818563de42c9d471a031"
+        },
+        "pdf": {
+          "bytes": 124831,
+          "sha256": "a86b7868e1ed6424eada6becf2f0c71dd7cbf6a2474f8971cf966d96c5cd2a9d"
+        }
+      }
+    },
+    {
+      "no": "002",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "听一听，按指示做",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38767,
+          "sha256": "bc079d613e17028b3c24b61b1d1f9e70a75e02d87f608655b9fcfb3631d7eb67"
+        },
+        "pdf": {
+          "bytes": 130095,
+          "sha256": "7ea3df0204602f39931f14ce67e496adfa01ecb7c89eae6e129fa06e5534fedf"
+        }
+      }
+    },
+    {
+      "no": "003",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "说清楚我需要什么",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38817,
+          "sha256": "61cc15d34aa1831933441c95b9a0d57e4a1977a7d83ad12845118efa0ef8dae0"
+        },
+        "pdf": {
+          "bytes": 129786,
+          "sha256": "a1be5326cf0b506561c650154fa4dedd754aa7ba7ef391da3c28c140b6ff70bf"
+        }
+      }
+    },
+    {
+      "no": "004",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "认一认：书、笔、门、桌",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38757,
+          "sha256": "993061f8628902d6b0af3aad35f3e7ff82ba74984c6634a60cf0d44c1e2203b5"
+        },
+        "pdf": {
+          "bytes": 120973,
+          "sha256": "e4aaab3a126edabd9866cd02d9fc6155bafd58baee693ee15b4d6bef9901d83a"
+        }
+      }
+    },
+    {
+      "no": "005",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "读短文，找信息",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38792,
+          "sha256": "b80b241c175aeb8ecec4032fe6d7f87f5bf81a950b83bc8f9cb3e9aa2893aee6"
+        },
+        "pdf": {
+          "bytes": 122046,
+          "sha256": "0bec58ac70e3bcd80f578141b31708e2692b850c771f149a7fc5e9ecd63b251e"
+        }
+      }
+    },
+    {
+      "no": "006",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "田字格里的笔顺练习",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38794,
+          "sha256": "f7aa554dcbd18a255e48cc359dcbd42d1b82b53fea3d9c9d4ea7c6e9f3bee272"
+        },
+        "pdf": {
+          "bytes": 126456,
+          "sha256": "8693d40d5d1015e73fa309512cfc6faae3e13f4c961d8bd39f04c1534dd02fc2"
+        }
+      }
+    },
+    {
+      "no": "007",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "读栏目，填资料卡",
+      "standards": [
+        "3.2",
+        "3.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38774,
+          "sha256": "3efee92f4a8d73a41095288dc653869aaedf4ce7afe6f089951925f8e2fb4898"
+        },
+        "pdf": {
+          "bytes": 125679,
+          "sha256": "97e5fb4e21676e528ddf7be4c4b296732f4d7fd0827748f2937d58c06f81c947"
+        }
+      }
+    },
+    {
+      "no": "008",
+      "unit": "u00",
+      "unit_label": "Latihan Asas · 基础练习",
+      "title": "一句话，两种语调",
+      "standards": [
+        "4.2",
+        "4.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38523,
+          "sha256": "d00e9ea9701f81a3c160da0cec2e780b8aa2dbbe458baf2bb2797a3ccdbde8a6"
+        },
+        "pdf": {
+          "bytes": 114359,
+          "sha256": "89aa419cdf0e86f85e623b5fd144bb09f9b4f1e698a8bbbd33c7bfe476973fa1"
+        }
+      }
+    },
+    {
+      "no": "009",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "听音找字",
+      "standards": [
+        "4.1",
+        "4.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38550,
+          "sha256": "20611c952348f195550aa796f9d5656369167a65e894feb17fe4284b3f60fcd3"
+        },
+        "pdf": {
+          "bytes": 114467,
+          "sha256": "778331bd6307462b76d2e9cf681640075a64442eaceb10d01db7689c6a8751e5"
+        }
+      }
+    },
+    {
+      "no": "010",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "怎么称呼新朋友",
+      "standards": [
+        "4.3",
+        "4.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38637,
+          "sha256": "a7e291841da7974ba77ae50235cc488ab58430c6a90209389008381f5763d71e"
+        },
+        "pdf": {
+          "bytes": 122956,
+          "sha256": "82bb8a337c6dfd182367bee58894e7e3ccef1bddcf4d0ab97dc0cfe3c47391f6"
+        }
+      }
+    },
+    {
+      "no": "011",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "看后记，盖住写",
+      "standards": [
+        "5.1",
+        "5.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38563,
+          "sha256": "0364a6d44a83d9393573807482180924e94332c3b8392f7543c7bd90492699c7"
+        },
+        "pdf": {
+          "bytes": 111603,
+          "sha256": "209cdc36db9a98f77ff668fba140aab717ecac60de726376705a8dd6a4296549"
+        }
+      }
+    },
+    {
+      "no": "012",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "拼出 ao：听、合、读",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38538,
+          "sha256": "c06609a741940b5d9e64a4de31e4643a13732ff258c70aa31958ffe8bb265f9c"
+        },
+        "pdf": {
+          "bytes": 116434,
+          "sha256": "55e74d4120b4fdc3cfc98002bc51dd8b10ddde69ea21369c07fb24804255ab57"
+        }
+      }
+    },
+    {
+      "no": "013",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "问年龄，说年级",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38595,
+          "sha256": "cbeb4ac4a95c5987dcffe2651b1f2bd66b5a8cb706a3ec43fc520fbeb7a19a08"
+        },
+        "pdf": {
+          "bytes": 114164,
+          "sha256": "1da47ba63f041b9080139c15e6bf4a3c77a9e9cdff74409db2f4fccd2d958e3f"
+        }
+      }
+    },
+    {
+      "no": "014",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "从名字卡找线索",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38652,
+          "sha256": "86e6079458b6687b1796f4d529d4562b9788df4ecaee910737e85ccdd96c9c56"
+        },
+        "pdf": {
+          "bytes": 121513,
+          "sha256": "e3f7ea37d6350e5d13e99bfb4ea357ee1c14036cc2fd63d8aadf73b2b2d38d8d"
+        }
+      }
+    },
+    {
+      "no": "015",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "一张新同学资料卡",
+      "standards": [
+        "3.2",
+        "3.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38630,
+          "sha256": "86d105dbad8fccd5dbefb933914b4843da6c7020df16e77a3db2be06358ea6de"
+        },
+        "pdf": {
+          "bytes": 119675,
+          "sha256": "d357efed957060f92b36d8db767546ba92c1d5c3f6efe2d28183b828fafde7a9"
+        }
+      }
+    },
+    {
+      "no": "016",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "比一比，再写八、生、二、读",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38659,
+          "sha256": "a959d0edf824d2fb3de56971ff79ade82c7ca0b5daf9bda6849785fb11c9ab33"
+        },
+        "pdf": {
+          "bytes": 119882,
+          "sha256": "4607fefd41828d01e427af5ede126ab47e8fee7c50909f82f6ded962290ccd9a"
+        }
+      }
+    },
+    {
+      "no": "017",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "填虚构学生的姓名与年级",
+      "standards": [
+        "3.2",
+        "3.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38341,
+          "sha256": "1e7c8982b1d9521942727c68b6c22de2b4fd4de2cdec2406773679545d755268"
+        },
+        "pdf": {
+          "bytes": 109352,
+          "sha256": "b065ae738505219d95cc6d9c07d3ed155a0217fec32b2957e15992348acca3f6"
+        }
+      }
+    },
+    {
+      "no": "018",
+      "unit": "u01",
+      "unit_label": "Unit 1: 我的名字",
+      "title": "认识姓名的不同写法",
+      "standards": [
+        "4.3",
+        "4.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38426,
+          "sha256": "521e03f84c9e1162ddd712ea6a1ee17dd3b711a37931bca573d99fb4192a07b9"
+        },
+        "pdf": {
+          "bytes": 114136,
+          "sha256": "bdba5a91e2232f353bacd5fcfce5c4d62dce03a96851d7f03743b3b1527a4944"
+        }
+      }
+    },
+    {
+      "no": "019",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "把动作送到正确的部位",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38644,
+          "sha256": "e3c0967a63eb6f05c74585d5cd4fa48e4ffeaa62ca088e8cf1e0a1a8cf5d00e2"
+        },
+        "pdf": {
+          "bytes": 120977,
+          "sha256": "8209b33fc8f976892353f7dc5b07f674fcc57df6b8486866eb4da02cef4b179a"
+        }
+      }
+    },
+    {
+      "no": "020",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "读图猜是谁",
+      "standards": [
+        "4.2",
+        "4.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38731,
+          "sha256": "735de0750d65a96489495ab98779bc273383bee524aa092b66f05727793c5c25"
+        },
+        "pdf": {
+          "bytes": 127030,
+          "sha256": "983271549b3f059d50784c8cbb2b4c0ebe200f8a8b753f0004d25b8c1c51b25b"
+        }
+      }
+    },
+    {
+      "no": "021",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "听得出，也读得准：ou",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38683,
+          "sha256": "c42327702047b547064bceb2d32d5cc0acbd7e3cee72d68b61aa06057c719393"
+        },
+        "pdf": {
+          "bytes": 126635,
+          "sha256": "fa10798669d560ac62d51f6a2b16227b6dafab7cc145974b2a337b70bc946a2a"
+        }
+      }
+    },
+    {
+      "no": "022",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "从短句找出谁做了什么",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38770,
+          "sha256": "acfdea17304370b54e5037e33db8386ba46296a6095cfd7f6685d01a2db1dfd1"
+        },
+        "pdf": {
+          "bytes": 127756,
+          "sha256": "9c1fdd90a2714ab72823fdb4d86f92f27f306403d0acdc7b739286cdb8acf3db"
+        }
+      }
+    },
+    {
+      "no": "023",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "田字格里的四个字",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38677,
+          "sha256": "00276b89231ebe4e2e0d4f9a112806ac5850992a06a53142f617b235dd6b32e4"
+        },
+        "pdf": {
+          "bytes": 121182,
+          "sha256": "3af5cb5f10707666cea337884d9f204f60f28f406295a09d8da4d8dbf8487664"
+        }
+      }
+    },
+    {
+      "no": "024",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "在田字格写口和耳",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38391,
+          "sha256": "877382be274325ddea2de8eb1e55b2748e550086d66ad2e15620e1265ce9b827"
+        },
+        "pdf": {
+          "bytes": 111736,
+          "sha256": "d5b0b2e186c0dfc93c0b0ae7b76e02f7e74a09200988c5de78b678bd81e63e8c"
+        }
+      }
+    },
+    {
+      "no": "025",
+      "unit": "u02",
+      "unit_label": "Unit 2: 我有一双眼睛",
+      "title": "什么时候说「一双」",
+      "standards": [
+        "5.3",
+        "5.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38396,
+          "sha256": "2fb8626900b4f3c9d4883cb46a88fa3ededf5e4c23379dd7c3c455d04141ddef"
+        },
+        "pdf": {
+          "bytes": 108355,
+          "sha256": "b743b4dfdb7c28e5b340d24db67643d85034134b6a6fff5ea29f6f885ec8eb3a"
+        }
+      }
+    },
+    {
+      "no": "026",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "听介绍，给家人排座位",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38748,
+          "sha256": "f20c27a72cf3fb238807534d1c6c133cc26c77c5d1a549d5f13f71a641000536"
+        },
+        "pdf": {
+          "bytes": 127133,
+          "sha256": "a718280c89bdce2019011d59d601d5ad59d7ba4f441f4d34da2da0f3bf6e67f5"
+        }
+      }
+    },
+    {
+      "no": "027",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "从句子找线索：谁和谁做什么",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38742,
+          "sha256": "042f3bbbc7be3e02614b318de62864abce3e8c7d4e906ecf6e5efebcd95c0fa8"
+        },
+        "pdf": {
+          "bytes": 128599,
+          "sha256": "3a057b66ff35c9c4a89557c684f443259519ab5e792e310cf8faf01580374353"
+        }
+      }
+    },
+    {
+      "no": "028",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "人物词卡侦探",
+      "standards": [
+        "4.1",
+        "4.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38721,
+          "sha256": "3cd135c6bf3e995a0b31171f21e443cd57c5c77d554633e012833ad98ee8a9f2"
+        },
+        "pdf": {
+          "bytes": 127372,
+          "sha256": "29ecb1f617118b51af172badf1ae558448e3f91fdd14adc94ea99ba538d98d4a"
+        }
+      }
+    },
+    {
+      "no": "029",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "这是与那是：说给参观者听",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38705,
+          "sha256": "924f6ea634d936c90ec0d10d70227870004c2876a3217a58bd03d97cebb1764b"
+        },
+        "pdf": {
+          "bytes": 126646,
+          "sha256": "da5c56e1a3b8eeeb0bd77807a9726b8585094bc50aac375ef8c3a5296270409e"
+        }
+      }
+    },
+    {
+      "no": "030",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "听一听，读一读：ei 的四声",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38656,
+          "sha256": "b6f96bc61cd79e53df3a5d19f4dca9a0223aa77b4ed2e5688481f85e58543ed0"
+        },
+        "pdf": {
+          "bytes": 125179,
+          "sha256": "84932d689121029f14c01f9419ced18637abb1e96f5f6fdd493a4dd9c15d6332"
+        }
+      }
+    },
+    {
+      "no": "031",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "用田字格写哥和玩",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38412,
+          "sha256": "829c9c492a6500d81a4fbd25ab67182011f0cf09915f88001d6f638e9a31d33f"
+        },
+        "pdf": {
+          "bytes": 110441,
+          "sha256": "7e5222860471b84ba16b780b11b845ef470a5ac62af7223bc0ad1ba6da4c05a2"
+        }
+      }
+    },
+    {
+      "no": "032",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "邀请家人一起玩",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38362,
+          "sha256": "ac133b86df28aa74457a34ef848927859a399c18eb782019f761bf012bfaf052"
+        },
+        "pdf": {
+          "bytes": 111186,
+          "sha256": "9144f68c1718f6eecde89544326529a2f08b9e65c1f310fcf97118ecc2973ac9"
+        }
+      }
+    },
+    {
+      "no": "033",
+      "unit": "u03",
+      "unit_label": "Unit 3: 这是我的家",
+      "title": "用语调念家庭儿歌",
+      "standards": [
+        "4.2",
+        "4.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38404,
+          "sha256": "50e11b3dc2de95f55f76614d68cab08afd604a14dfbe84d7ce98d85a9884a956"
+        },
+        "pdf": {
+          "bytes": 113745,
+          "sha256": "ffb97c77c138430b4e38f1538579748372c41bafad8c3f5ea764bbb93178b2b2"
+        }
+      }
+    },
+    {
+      "no": "034",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "见到客人，先问候",
+      "standards": [
+        "1.1",
+        "1.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38656,
+          "sha256": "26a6474217e1018b319b9063ac0fbfa17b542e6ebff15488b987beed6a49aade"
+        },
+        "pdf": {
+          "bytes": 122949,
+          "sha256": "4e530ae9fa7aa7e3a650280289955b9f6fefd3eb9dc9a7c38b5b4ae7dab96de0"
+        }
+      }
+    },
+    {
+      "no": "035",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "短句里的家谱线索",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38762,
+          "sha256": "0b046652d3dd57e1cd8c1db7f1d5cf802d28933ec08c78b7eabf455cbfa5d80a"
+        },
+        "pdf": {
+          "bytes": 133285,
+          "sha256": "e42bfb65ffc97740cff661b727a91c0be2875398d7337850e91699126e60026c"
+        }
+      }
+    },
+    {
+      "no": "036",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "拼字接力：从部件到词语",
+      "standards": [
+        "4.1",
+        "4.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38754,
+          "sha256": "c4379dcd83f4e9ef41a262ac016240ca3bb86fa009d7e6f69f4cb489454807d4"
+        },
+        "pdf": {
+          "bytes": 127646,
+          "sha256": "6137ad4c4eb9d973ab6e4512adff277088d83588c592f435eb1842a29a4d174e"
+        }
+      }
+    },
+    {
+      "no": "037",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "听音找音节：ia 与 ie",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38725,
+          "sha256": "adf8853970c6e5d1f13892d1cd331e0b9c619ec76b984bfd3f89c8fe97916e27"
+        },
+        "pdf": {
+          "bytes": 128242,
+          "sha256": "d4c8aff98d1a429a0654182513ee92eca1801f07b70ebe87d8c9e795579d19a8"
+        }
+      }
+    },
+    {
+      "no": "038",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "认读爷、奶、她",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38413,
+          "sha256": "63b31ab696a026ff59c4b31e80163a733265e8df518de7889a11d3fd328ba126"
+        },
+        "pdf": {
+          "bytes": 111119,
+          "sha256": "8cffc4dbc2ce5336938757c42f2e2260e4603f3774be792c905b5f0a0112cce4"
+        }
+      }
+    },
+    {
+      "no": "039",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "练写公和爷",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38417,
+          "sha256": "c79b42f9ffa47c13f466843d1a26fdf22432f3c479250776f1ca67f573e1f8ee"
+        },
+        "pdf": {
+          "bytes": 110402,
+          "sha256": "dc69ac036e31ee7f4818a18eafd81ee313339d2e672b89fa8a7a9e0356bb2edd"
+        }
+      }
+    },
+    {
+      "no": "040",
+      "unit": "u04",
+      "unit_label": "Unit 4: 他们是谁",
+      "title": "用「这是……」介绍人物",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38356,
+          "sha256": "9ddebd9adca25479ea734479f0035189b4c8cda64fc833350223fa86cfd36359"
+        },
+        "pdf": {
+          "bytes": 110113,
+          "sha256": "88ebe923ae9f499d5e3397a4b92410abd392469fb4226d8ae860e0f70e83c7ab"
+        }
+      }
+    },
+    {
+      "no": "041",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "听出对方的意思",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38716,
+          "sha256": "dd09e432ab367239435aa59e5fd9383c4ecad17c6d317bc363e3d54d76004bc9"
+        },
+        "pdf": {
+          "bytes": 126407,
+          "sha256": "c8a74a92dcd53b1e970cf95415d4f4c488f3d756be5e95b5e6e1f83846555b23"
+        }
+      }
+    },
+    {
+      "no": "042",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "读短句，找合适的回应",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38736,
+          "sha256": "d6fa01bf7481aae160aeb29507695d9933dd237dfccb0da6c3fe01d5486f21cd"
+        },
+        "pdf": {
+          "bytes": 129306,
+          "sha256": "8e67f4be7e03b1b6936d8271b57a3be5353c4dd45bc46d8aeca692ddfb11b385"
+        }
+      }
+    },
+    {
+      "no": "043",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "礼貌卡片换一换",
+      "standards": [
+        "4.1",
+        "4.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38702,
+          "sha256": "f83bda4aea21feb1a09b91b747020871cd72a478e66bbbf60716070093fe00f8"
+        },
+        "pdf": {
+          "bytes": 123799,
+          "sha256": "9a4be3084e3559bc10518ffa48c605c7a5ea1371ee454c8eec573968de0cc195"
+        }
+      }
+    },
+    {
+      "no": "044",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "拼音小火车：iao 四声",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38650,
+          "sha256": "025a46e3826f3c9ed883010688e3c8bf12fef6d27a7ca6ea03af8f272db1e33e"
+        },
+        "pdf": {
+          "bytes": 122546,
+          "sha256": "56711a5b30a61f142e53449cde5f685eef98f7dc8ff8b9567b84dfd503cf7b55"
+        }
+      }
+    },
+    {
+      "no": "045",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "问候以后，礼貌回应",
+      "standards": [
+        "1.1",
+        "1.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38390,
+          "sha256": "7760e1e53cc16239a9f2f9b8e4439d8cef972409df822fbdb9cdce907dbfe089"
+        },
+        "pdf": {
+          "bytes": 112569,
+          "sha256": "b369c00d26f559fdfef1be461d54ac0873645207284e3d6b7c3a0af937c09b51"
+        }
+      }
+    },
+    {
+      "no": "046",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "写对和客",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38386,
+          "sha256": "a796e1a36e5a3347030610d07bb0f9333ac8fdc5249a7f8a123d0e73f01ce5d8"
+        },
+        "pdf": {
+          "bytes": 111747,
+          "sha256": "645b56c7c551b2d1f6e6220b638578b80fde488d2a6f6ee2453b77fa68160490"
+        }
+      }
+    },
+    {
+      "no": "047",
+      "unit": "u05",
+      "unit_label": "Unit 5: 对不起",
+      "title": "轮读简短礼貌对白",
+      "standards": [
+        "4.2",
+        "4.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38394,
+          "sha256": "7bd9df7d1656efb750f595756cb2c858b71d1b12a858b492b44088bc332e5a8c"
+        },
+        "pdf": {
+          "bytes": 114885,
+          "sha256": "0f859e2b3530c923996c42aee97eae639099b7ee3da41ffc7c200732b8fa67a4"
+        }
+      }
+    },
+    {
+      "no": "048",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "一双吗？问问物品",
+      "standards": [
+        "5.3",
+        "5.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38580,
+          "sha256": "7a0e730db3da2682c84e5cad4a75ea32c4e8cd3658ee38aaf74ac6cafc2dc239"
+        },
+        "pdf": {
+          "bytes": 114115,
+          "sha256": "962cd932cdf67ace90544e400cc735187dcfae535217dd7903c1e131da793af1"
+        }
+      }
+    },
+    {
+      "no": "049",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "向同学报告人数",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38668,
+          "sha256": "17ff84b551ea1a18e0a1a8316fc18f1e3b13ff6771be9a3f249b494704ba2867"
+        },
+        "pdf": {
+          "bytes": 119107,
+          "sha256": "a971e7c6c4621e74e85578f1ae87b477e6fd6dc2051081aa473f47374c90d226"
+        }
+      }
+    },
+    {
+      "no": "050",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "从班级短文找人数",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38742,
+          "sha256": "dd94f37eec0ebc517548d09836f54bc9dd0c64fcb1013f54a52ca69252be7bec"
+        },
+        "pdf": {
+          "bytes": 125593,
+          "sha256": "5518a5f78f3dd107ca90d8b819ab60e04900cbf4d9ae74bbda989ea6f0fb698d"
+        }
+      }
+    },
+    {
+      "no": "051",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "量词柜台：个、本、只、双",
+      "standards": [
+        "5.3",
+        "5.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38731,
+          "sha256": "747c6689db540ce559a170b4452489f6ea46ed171c457a6dc6a5821036ae2955"
+        },
+        "pdf": {
+          "bytes": 120913,
+          "sha256": "999796249a0b952732fcb42543a63c72042ddf02ece6241cb154e4adee786f80"
+        }
+      }
+    },
+    {
+      "no": "052",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "听读拼音：iu 和 you",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38687,
+          "sha256": "26acd991b8f050b79104e3a0499b6707221e87ee8b993b144e93dd131e4910d5"
+        },
+        "pdf": {
+          "bytes": 123934,
+          "sha256": "f311f6f8f2490c73638ae9371841672211c6a57dede9b52da4952172b59fcb9a"
+        }
+      }
+    },
+    {
+      "no": "053",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "认读五、六、九",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38375,
+          "sha256": "235a8ce33267763d54b1faec76927817e913583c48a598d0eefe12203e8e4690"
+        },
+        "pdf": {
+          "bytes": 106567,
+          "sha256": "3184c9e5f24440376134bbf900a441140ae36845fc76b6a50da1612e61602a08"
+        }
+      }
+    },
+    {
+      "no": "054",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "田字格练写男和女",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38376,
+          "sha256": "2516e782a8e0272efe41f4d656995e36551477491b9a92b9bb9108c3b3ff7367"
+        },
+        "pdf": {
+          "bytes": 108351,
+          "sha256": "6ba363fe4d9ffb148aed20c616d2c3131e10448da55ed8047b1879fd141bd8dc"
+        }
+      }
+    },
+    {
+      "no": "055",
+      "unit": "u06",
+      "unit_label": "Unit 6: 数一数",
+      "title": "给同伴清楚的取卡指示",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38433,
+          "sha256": "82bac083514e30c48a4b2bf8cd775fefe57b95485ffe7ae5859dbd53c79aba76"
+        },
+        "pdf": {
+          "bytes": 113361,
+          "sha256": "e733190097921a1eb307740588e653e90ad48f8e6ed6c0606f06a2bf10884b77"
+        }
+      }
+    },
+    {
+      "no": "056",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "听介绍，找对小猫",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38706,
+          "sha256": "b11c48e99c5ac3d9120faf78451f0bfb1c900a55594e5ca8157854d665a34c2c"
+        },
+        "pdf": {
+          "bytes": 124951,
+          "sha256": "ce32d829fb376e2f06030891bcb952cbb664ae1c714b3db1ab73f19a92a9f0bb"
+        }
+      }
+    },
+    {
+      "no": "057",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "读小猫档案，找文字证据",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38739,
+          "sha256": "abed68d786a1a03a3f0439f3cfb2c12ff18d60a770227129aaf24c5ca84a8b70"
+        },
+        "pdf": {
+          "bytes": 129319,
+          "sha256": "52deaa5cfdc7bdb5429f7cc791fcff4f05477271ff2e06a2af4834cf8c0a1ec5"
+        }
+      }
+    },
+    {
+      "no": "058",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "找部件，写好目与眼",
+      "standards": [
+        "5.1",
+        "5.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38732,
+          "sha256": "602e3b39ceb2860b1461b8cacb7d6f3343fa31893ddcae39bf5c7c4299abb76c"
+        },
+        "pdf": {
+          "bytes": 125225,
+          "sha256": "aa26083bd53b0e2cbeb17b797ef812379699cd08891895084b36388ebc56d28c"
+        }
+      }
+    },
+    {
+      "no": "059",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "听读拼音：ai 的四声",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38714,
+          "sha256": "9def91573fec00437ad3bafb5371f58af992e08297c32832124c64311a07779d"
+        },
+        "pdf": {
+          "bytes": 127639,
+          "sha256": "1097076360cccb6f24edd3e52d22bd7c8a32bb2bc37d493b5a9d2011b8505b35"
+        }
+      }
+    },
+    {
+      "no": "060",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "用节奏朗读小猫短谣",
+      "standards": [
+        "4.2",
+        "4.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38378,
+          "sha256": "3f9d4c412d53d0a7542c3de27be79c1e83d7242f793c5c5fda1f606c78807bb0"
+        },
+        "pdf": {
+          "bytes": 111798,
+          "sha256": "ed8844587b6d047f634c6833564593bb2c94c397421e600c2c36bcf8b587f2b8"
+        }
+      }
+    },
+    {
+      "no": "061",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "认读亮、明、很",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38365,
+          "sha256": "941947a8a7e38607b39917b9ab16320f8f288c557e1cc8e68e1dcc22df81f968"
+        },
+        "pdf": {
+          "bytes": 105649,
+          "sha256": "e94feecda8918f752295b9555efd5ded18dc92f447a1692b17817f8ebb6dd066"
+        }
+      }
+    },
+    {
+      "no": "062",
+      "unit": "u07",
+      "unit_label": "Unit 7: 我的猫",
+      "title": "我看见一只……",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38385,
+          "sha256": "6677592c13925e5b571123980f8fd87635d742fed30ea2fd91dc5b1aced3d8f7"
+        },
+        "pdf": {
+          "bytes": 110355,
+          "sha256": "538e1118a8285b8c78abd74b0b57427377dabe7ec3f9ba3f1287bb388395557a"
+        }
+      }
+    },
+    {
+      "no": "063",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "听日历广播",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38706,
+          "sha256": "6b72f04a3d534c4905be9690121323a88bf70d3fa98c6d20c6503baabd14aff1"
+        },
+        "pdf": {
+          "bytes": 122182,
+          "sha256": "afa027ab33918ca10c862c6c00301000024f39d2d7e42b1c4046208bff084c6a"
+        }
+      }
+    },
+    {
+      "no": "064",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "昨天、今天与明天的便条",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38675,
+          "sha256": "3fed30966680d56f0abb3bbcf6e1e7df2e804f97a5fe6037f59f42809e4dde70"
+        },
+        "pdf": {
+          "bytes": 123849,
+          "sha256": "f0b99e01a7f8a008c9dcf67b13429a3afd61c488f40cac197369b37dc2cc4010"
+        }
+      }
+    },
+    {
+      "no": "065",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "把月和日写进日期",
+      "standards": [
+        "5.1",
+        "5.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38676,
+          "sha256": "7672fe9f82f4bad62c4dce27041b0d4da804604c3b1abc9eb177ce4a3bd8caa3"
+        },
+        "pdf": {
+          "bytes": 123695,
+          "sha256": "9d65a38e5a9c22984bf22f046e21d76dbd0ab0af37684d54ce3e8ad6136b4665"
+        }
+      }
+    },
+    {
+      "no": "066",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "四个词卡里的 üe",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38685,
+          "sha256": "927ec5a8170d5927e89181fe509e4e1d197832ad6d6a93fcb0c0bdd6a330a84c"
+        },
+        "pdf": {
+          "bytes": 124883,
+          "sha256": "ff36a6d1807873ce520fc142fd990ea23e5073a87af32ac46a4c2d4fbf5252dd"
+        }
+      }
+    },
+    {
+      "no": "067",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "说出想安排的活动",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38362,
+          "sha256": "ce904b221238ab5a039e36a173c4f2aa8117e44a77461125ad201c303551cfdb"
+        },
+        "pdf": {
+          "bytes": 108358,
+          "sha256": "ac92410e2266d56f3fbe8cb62f7580f51ea81a65f47da1998f6171dba76f359e"
+        }
+      }
+    },
+    {
+      "no": "068",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "写星和期",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38342,
+          "sha256": "9d5a915534f3e1a436df7e41b3221f1f22eb2ad0d0c3c47de2dcc9502eb203f3"
+        },
+        "pdf": {
+          "bytes": 104078,
+          "sha256": "c5b82693ac195492c9c12739bfa707662b0f6219cac13d2a03644c538c91d4c5"
+        }
+      }
+    },
+    {
+      "no": "069",
+      "unit": "u08",
+      "unit_label": "Unit 8: 今天星期一",
+      "title": "认识班级的庆祝习惯",
+      "standards": [
+        "4.3",
+        "4.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38485,
+          "sha256": "8f4ff51f1bf6e422532c3db37143daeb6b2e7d2968851c618a79f1cbeaee8885"
+        },
+        "pdf": {
+          "bytes": 116386,
+          "sha256": "d3fd8669e9d6117c99488db93b8bed0fe733d60718921340ee8f695e8263dbda"
+        }
+      }
+    },
+    {
+      "no": "070",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "听出一天里的时段",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38610,
+          "sha256": "63f1354782ac6441d6921cf47e385c277f313f84d49fbd29b716f57a1a5ba43b"
+        },
+        "pdf": {
+          "bytes": 121459,
+          "sha256": "ff4de430df9b36b74d3a22b1b59f87a9a0d93ca375b5184790b368063cbece81"
+        }
+      }
+    },
+    {
+      "no": "071",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "读校园安排，找谁做什么",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38689,
+          "sha256": "8ddc823fac808da7bf7ebd0eb0ccd243bbd05a46dfa5e245a251a36781aa5b12"
+        },
+        "pdf": {
+          "bytes": 128996,
+          "sha256": "8bbcea48dc16d550c6d7126e874cf681fc580492de27d9da6d8cb2045f10e979"
+        }
+      }
+    },
+    {
+      "no": "072",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "用一句话说清活动时间",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38694,
+          "sha256": "f5ed825881d51ef1d9c82157564ced83010a52462dfc5061bcbe1a1f8c4c3272"
+        },
+        "pdf": {
+          "bytes": 125328,
+          "sha256": "776133dbc155579fb28d4b2882c0a0327e8d25f9ac55a1d1fc255b087c43a7ce"
+        }
+      }
+    },
+    {
+      "no": "073",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "读准 uo 的口形和四声",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38665,
+          "sha256": "45376fdddfdf7fd1c9c56be77b0b98bb264d328cb08917ce9f045e1beb2be572"
+        },
+        "pdf": {
+          "bytes": 120876,
+          "sha256": "6f660e9577adaac6d78b508e4c56e834c00540e8880432dee4396bb408885ebc"
+        }
+      }
+    },
+    {
+      "no": "074",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "认读时、点、午",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38388,
+          "sha256": "e08597297fe853c15e8e2864945496280aaaed7047d33dc38e55adc8c35147bb"
+        },
+        "pdf": {
+          "bytes": 109087,
+          "sha256": "a5555eeb201c8e9490494c707a5ef0a3881e6eff19ca21b3bb369b584fecee0f"
+        }
+      }
+    },
+    {
+      "no": "075",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "写点和午",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38354,
+          "sha256": "988e8b470d34cadfb6cf26febe1733b3f77139fa11e81bdd21bc1aafcdfc1540"
+        },
+        "pdf": {
+          "bytes": 104794,
+          "sha256": "183a54edbab3519c945864a62a90fc943c4515e185ac7ac90964c605d0c3a171"
+        }
+      }
+    },
+    {
+      "no": "076",
+      "unit": "u09",
+      "unit_label": "Unit 9: 现在下午四时",
+      "title": "找得到的时间词",
+      "standards": [
+        "4.1",
+        "4.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38472,
+          "sha256": "0bb81909096f8a2f77b01c562dc8d6cb05e17c77c72cb5b6d7089b0f759f425e"
+        },
+        "pdf": {
+          "bytes": 118279,
+          "sha256": "0afb649534a109001d1ac5940c844f8ae407c00967233be13a56ec92b5c00c5c"
+        }
+      }
+    },
+    {
+      "no": "077",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "听运动站广播",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38420,
+          "sha256": "fcfdfe0ba3b401094709f6fc7e23b9226ed388d6c748c6dc89679b3b84c0cc3d"
+        },
+        "pdf": {
+          "bytes": 114240,
+          "sha256": "3404cc83285ec65ea518f12ac65b5ccea84a235d4834894000206d4870aaff3a"
+        }
+      }
+    },
+    {
+      "no": "078",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "找出人物的运动喜好",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38501,
+          "sha256": "988d3ba9edfe378e304a20cc0c6b23a188fe7ee58013632125cabae370c77b3c"
+        },
+        "pdf": {
+          "bytes": 121046,
+          "sha256": "60e0c9ec4b72669f864360cb65a9c328f05febe353683890b419473e964fff7f"
+        }
+      }
+    },
+    {
+      "no": "079",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "两个喜好，一句话",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38465,
+          "sha256": "7d85192634daf6c725820e6249ecd93aa7d867929c93d94215dde310784e9b35"
+        },
+        "pdf": {
+          "bytes": 115364,
+          "sha256": "c821b7e81d09a6970598a78b22ea83109a4d9c8a26340a1b6cadaded2696bd83"
+        }
+      }
+    },
+    {
+      "no": "080",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "辨读 wai、guai、kuai 的声调",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38527,
+          "sha256": "2997d23b1273edcf3317b18d21b009fa9d9bdc27ed56909e84fca9b187a57666"
+        },
+        "pdf": {
+          "bytes": 116768,
+          "sha256": "3ba65073e12fa1b1b724cd2865d934c2ac0847c4ee96d3dc642e5444ee14adb6"
+        }
+      }
+    },
+    {
+      "no": "081",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "开口请同伴教一项运动",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38383,
+          "sha256": "e11ca6fac3554d3904dc2da5c8d06cae8e9e7a1331b11ff8131bfa1e0306234e"
+        },
+        "pdf": {
+          "bytes": 111262,
+          "sha256": "77a7485c9a257695ec3702f6209a8a7b709f39d1db427aec63b98101ad76baf8"
+        }
+      }
+    },
+    {
+      "no": "082",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "认读喜、欢、教",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38381,
+          "sha256": "03eaaaf4e399fedde562db3d0ca66d076bde3bc633f30086bb8680c8b97e66d6"
+        },
+        "pdf": {
+          "bytes": 108941,
+          "sha256": "a1e22c093afa59ec6beba4d9a746ed5737e04f9cdb2ebae7e44dd546073d5fec"
+        }
+      }
+    },
+    {
+      "no": "083",
+      "unit": "u10",
+      "unit_label": "Unit 10: 你会踢球吗",
+      "title": "在田字格练写欢和教",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38388,
+          "sha256": "ba2a3e738b2d490861879014568cbf856693cbf810d1dba9c4c8fde00f264d82"
+        },
+        "pdf": {
+          "bytes": 112897,
+          "sha256": "f11bd2c60ac46133f2bfdbb52732b42a9eeba4c4cbafa6c874b415773f07797a"
+        }
+      }
+    },
+    {
+      "no": "084",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "听清是在天上还是河里",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38481,
+          "sha256": "d3e5319a7aceff5b443649b27c51671f24c20a482b2f0c37baec24015182f9e2"
+        },
+        "pdf": {
+          "bytes": 114309,
+          "sha256": "0de7758338b611d9dc3359ee559aed5eee5a54cf1ad35cf222b090c66c17c727"
+        }
+      }
+    },
+    {
+      "no": "085",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "从短文找飞游线索",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38511,
+          "sha256": "2e24b8206ca39a3e0bd2f783f10f9638a1923027d3055b763c8fd759dd100243"
+        },
+        "pdf": {
+          "bytes": 120278,
+          "sha256": "2e436789383899eab42a675d30dfb46d016d90dbc2583faaaa9bbcca94025747"
+        }
+      }
+    },
+    {
+      "no": "086",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "给鸟鱼写一句图说",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38464,
+          "sha256": "a2d48863238593276229066006804abcfe7f3ea1b7e5e403ec1a8458bc2857c5"
+        },
+        "pdf": {
+          "bytes": 114810,
+          "sha256": "97398eeb61e718249d70717ec6d497032a74d9cd36626e42bf2fd55de1da0ebc"
+        }
+      }
+    },
+    {
+      "no": "087",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "听调号，读 ui",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38438,
+          "sha256": "c108cc311a4c93be04c67f64edb74450c3069825a023e4222f72d22b839b2ebd"
+        },
+        "pdf": {
+          "bytes": 110163,
+          "sha256": "4f24b813728f263249864167b7be15c5af84c186647131200636e916398023c2"
+        }
+      }
+    },
+    {
+      "no": "088",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "辨认飞、鸟、鱼",
+      "standards": [
+        "2.1",
+        "2.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38351,
+          "sha256": "ee014db1d5b9249dedcf4e56aaca9775f380e95f60cc360864969091b05e252c"
+        },
+        "pdf": {
+          "bytes": 108464,
+          "sha256": "b55cb9c8985682395beeb47e3b760eabd55e0c635b4540d500f72ea44901d81d"
+        }
+      }
+    },
+    {
+      "no": "089",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "朗读一首天河短谣",
+      "standards": [
+        "4.2",
+        "4.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38433,
+          "sha256": "570e854272ee693559b6380388c3db98faea8de105fc0b9ad83896b25567b784"
+        },
+        "pdf": {
+          "bytes": 116448,
+          "sha256": "f4b63b060f3c23710f50d31c9433e2a30315fa50700157e68333fd6c1c305eea"
+        }
+      }
+    },
+    {
+      "no": "090",
+      "unit": "u11",
+      "unit_label": "Unit 11: 一起去游玩",
+      "title": "书写鸟和飞",
+      "standards": [
+        "3.1",
+        "3.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38379,
+          "sha256": "6f92fc12b9d43ad40ca8286ff497bd0bba16fc46702bd654682d9a8211399b75"
+        },
+        "pdf": {
+          "bytes": 109691,
+          "sha256": "48a20785c8dde042832747b6242fb3dcf2805b5ec68daa671e9abf5e49a5e4c8"
+        }
+      }
+    },
+    {
+      "no": "091",
+      "unit": "u12",
+      "unit_label": "Unit 12: 你要喝什么",
+      "title": "听出顾客要喝什么",
+      "standards": [
+        "1.2",
+        "1.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38413,
+          "sha256": "e4a5a0f9d8b9dca02b23470c18b78201a27e7e25d6a201b1956bc80f0b1a77ba"
+        },
+        "pdf": {
+          "bytes": 109938,
+          "sha256": "0723057fb578b428cc216e9345d283d93779bc5d9af8a1bf1ba93415106c1cb2"
+        }
+      }
+    },
+    {
+      "no": "092",
+      "unit": "u12",
+      "unit_label": "Unit 12: 你要喝什么",
+      "title": "读订单找对饮料",
+      "standards": [
+        "2.2",
+        "2.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38463,
+          "sha256": "6fbbf6926133fce7e2f83b013c4ded3922422aee22d462042bb717a8218279a9"
+        },
+        "pdf": {
+          "bytes": 116703,
+          "sha256": "fbc13359e2320b4ce5fa841b04502431c3418decf65f96cd7a1a902924d8eb1c"
+        }
+      }
+    },
+    {
+      "no": "093",
+      "unit": "u12",
+      "unit_label": "Unit 12: 你要喝什么",
+      "title": "用字形认清「果」和「喝」",
+      "standards": [
+        "5.1",
+        "5.1.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38512,
+          "sha256": "b565769af8204b5e1f8dd9b4f577bd04a1e887a217674c818ff74d661ea123db"
+        },
+        "pdf": {
+          "bytes": 116028,
+          "sha256": "5d633cffd9ff30aa06eaef974166e29cfbe0671d9273243c4c5b2b6da428833b"
+        }
+      }
+    },
+    {
+      "no": "094",
+      "unit": "u12",
+      "unit_label": "Unit 12: 你要喝什么",
+      "title": "用「杯」说清点单数量",
+      "standards": [
+        "5.4",
+        "5.4.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38481,
+          "sha256": "6b2b6b453b1b5878a6ac82d2097d7569170fb6c9366d4b6bfd763bc5933fcc85"
+        },
+        "pdf": {
+          "bytes": 112277,
+          "sha256": "b9ad9feecf80e62bcd4eb70115188981c73cf2f43e7ca31c7673b993c182c643"
+        }
+      }
+    },
+    {
+      "no": "095",
+      "unit": "u12",
+      "unit_label": "Unit 12: 你要喝什么",
+      "title": "礼貌说明想喝的饮料",
+      "standards": [
+        "1.3",
+        "1.3.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38425,
+          "sha256": "cf8bdfc44dbefd5dee3c2ec4b1917d37ea58a2297eafbaad6f721878fc1b77f5"
+        },
+        "pdf": {
+          "bytes": 115671,
+          "sha256": "c31499b8b354dd8cdd2999feda5524303bed6c82b771d732c8b5a7262fa7e63a"
+        }
+      }
+    },
+    {
+      "no": "096",
+      "unit": "u12",
+      "unit_label": "Unit 12: 你要喝什么",
+      "title": "认读 gua 与 hua 的声调",
+      "standards": [
+        "5.2",
+        "5.2.1"
+      ],
+      "assets": {
+        "docx": {
+          "bytes": 38398,
+          "sha256": "46402ff99aa2084b939184a6d3d664ccf1be6a3f0242414c393f9605cd2bb859"
+        },
+        "pdf": {
+          "bytes": 110257,
+          "sha256": "9497732c40d652d573c3faa02ea0cfccdbfb35e889993f8aa7652a7414182005"
+        }
+      }
+    }
+  ],
+  "rpt": {
+    "docx": {
+      "bytes": 50174,
+      "sha256": "72369c8608db7c2c3d0410ba79ceca10b60f5178d183c76cca9a5dcde698d963"
+    },
+    "pdf": {
+      "bytes": 578219,
+      "sha256": "74133dd9a073a9c9163ffa94f10daa423b383c09c9571ee205b4b0b6fc8c206a"
+    }
+  }
+}
