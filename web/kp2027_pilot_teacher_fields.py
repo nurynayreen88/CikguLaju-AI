@@ -157,14 +157,14 @@ def _reflection_candidates(criterion):
     clause = criterion[6:] if criterion.casefold().startswith("murid ") else criterion
     clause = clause[0].lower() + clause[1:]
     return (
-        "PdP dilaksanakan mengikut perancangan. ____ orang murid menguasai "
-        "kemahiran " + clause + ". "
-        "____ orang murid belum menguasai dan akan mengikuti " + action + ".",
-        "____ orang murid menguasai kemahiran " + clause + ". "
-        "____ orang murid belum menguasai; tindakan: " + short_action + ".",
-        "____ orang menguasai kemahiran " + clause + ". "
-        "____ orang belum menguasai; tindakan: " + short_action + ".",
+        "____ orang murid menguasai kemahiran " + clause + ".\n"
+        "____ orang murid belum menguasai. Susulan: " + action + ".",
+        "____ orang murid menguasai kemahiran " + clause + ".\n"
+        "____ orang murid belum menguasai: " + short_action + ".",
+        "____ orang menguasai " + clause + ".\n"
+        "____ orang belum menguasai: " + short_action + ".",
     )
+
 
 def _word_success_criterion(document):
     rows = [
