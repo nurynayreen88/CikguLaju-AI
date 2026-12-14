@@ -3,6 +3,8 @@
  const key=s=>[s.curriculum,s.year,s.subject].join("/");
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kssr/4/RBT_ALL",[96,"kssr-rbt-sk-tahun-4-hingga-6-v1.zip"]],
+  ["kssr/2/PSV_ALL",[210,"kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-v1.zip"]],
   ["kssr/4/RBT",[32,"kssr-rbt-sk-tahun-4-v1-kolon.zip"]],
   ["kssr/5/RBT",[32,"kssr-rbt-sk-tahun-5-v1-kolon.zip"]],
   ["kssr/6/RBT",[32,"kssr-rbt-sk-tahun-6-v1-kolon.zip"]],
@@ -148,6 +150,18 @@
    try{data=await json(await fetch(saleApi+"?"+new URLSearchParams(selection),opts));}
    catch(_error){return;}
    if(!card.isConnected)return;
+   if(data.status==="bundle_only"){
+    if(catalogStatus)catalogStatus.textContent="Pembelian baharu RBT digabungkan untuk Tahun 4–6.";
+    if(staticNotice)staticNotice.textContent="Pembelian set sebelum ini masih boleh diakses.";
+    const open=document.createElement("button");open.type="button";open.textContent="Lihat Pakej RBT RM5";
+    open.addEventListener("click",()=>{
+     const years=document.getElementById("zip-year"),subjects=document.getElementById("zip-subject");
+     if(!years||!subjects)return;
+     years.value="gabungan";years.dispatchEvent(new Event("change"));
+     subjects.value="Reka Bentuk dan Teknologi SK";subjects.dispatchEvent(new Event("change"));
+    });
+    card.append(open);return;
+   }
    if(data.status==="closed"){
     if(catalogStatus)catalogStatus.textContent="Pembelian untuk set ini belum tersedia.";
     if(staticNotice)staticNotice.textContent="Jangan bayar sebelum kod pesanan dan QR dipaparkan.";
