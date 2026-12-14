@@ -311,6 +311,20 @@ def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     })
 
 
+def pack_ready(config, selection):
+    year = MATH_MORE.get(selection)
+    if year is not None:
+        ready = _math_more_ready(config, year)
+    elif selection in ARAB_MORE:
+        ready = _arab_ready(config, ARAB_MORE[selection])
+    elif selection in RBT_YEARS:
+        ready = _rbt_ready(RBT_YEARS[selection])
+    else:
+        check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready, ARAB_T4_KEY: _arab_t4_ready}[selection]
+        ready = check(config)
+    return ready
+
+
 def make_blueprint():
     bp = Blueprint("partner_word_zip", __name__)
 
@@ -350,16 +364,7 @@ def make_blueprint():
         if not isinstance(config, dict) or config.get("account_backend") != "supabase":
             return jsonify(error="ZIP Word belum tersedia."), 503
         try:
-            year = MATH_MORE.get(selection)
-            if year is not None:
-                ready = _math_more_ready(config, year)
-            elif selection in ARAB_MORE:
-                ready = _arab_ready(config, ARAB_MORE[selection])
-            elif selection in RBT_YEARS:
-                ready = _rbt_ready(RBT_YEARS[selection])
-            else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready, ARAB_T4_KEY: _arab_t4_ready}[selection]
-                ready = check(config)
+            ready = pack_ready(config, selection)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
             path, filename, count, size, archive_sha = pack
@@ -374,4 +379,6 @@ def make_blueprint():
             return jsonify(url=url, word_count=count, sha256=archive_sha)
         except (ValueError, OSError, TypeError, AttributeError, KeyError):
             return jsonify(error="ZIP Word belum dapat disediakan. Sila cuba semula."), 503
+    from web.rph_zip_chip_web import make_chip_blueprint
+    bp.register_blueprint(make_chip_blueprint(PACKS, pack_ready, _signed))
     return bp
