@@ -4991,6 +4991,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   // A new standalone download appears only for sets that passed the archive audit.
   const partnerKey = {
     "KSSR/4/Matematik PPKI/":"MATH_PPKI",
+    "KSSR/gabungan/Pengurusan Kehidupan PPKI/Tahun 2–6":"PK_PPKI_ALL",
     "KSSR/gabungan/Pendidikan Islam PPKI (Jawi)/Tahun 3–4":"PI_PPKI_JAWI_ALL",
     "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
     "KSSR/gabungan/Pendidikan Seni Visual SK/Tahun 2–6":"PSV_ALL",
@@ -5025,7 +5026,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     select.disabled=values.length===0;
   }
   const khasPacks = [["KSSR",4,"Matematik PPKI","",154],
-    ["KSSR","gabungan","Pendidikan Islam PPKI (Jawi)","Tahun 3–4",74]];
+    ["KSSR","gabungan","Pendidikan Islam PPKI (Jawi)","Tahun 3–4",74],
+    ["KSSR","gabungan","Pengurusan Kehidupan PPKI","Tahun 2–6",375]];
   const filtered = () => stream.value==="perdana" ? packs : stream.value==="pendidikan-khas" ? khasPacks : [];
   const byCurriculum = () => filtered().filter(p=>p[0]===curriculum.value);
   const bySubject = () => byCurriculum().filter(p=>p[2]===subject.value);
@@ -5041,7 +5043,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       const card=document.createElement("article");
       card.className="zip-audited-pack";
       const pack=partnerKey[[c,y,s,edition].join("/")];
-      if(pack)card.dataset.partnerPack=[c.toLowerCase(),pack==="RBT_ALL"?4:pack==="PSV_ALL"?2:pack==="PI_PPKI_JAWI_ALL"?3:y,pack].join("/");
+      if(pack)card.dataset.partnerPack=[c.toLowerCase(),pack==="RBT_ALL"?4:pack==="PSV_ALL"?2:pack==="PI_PPKI_JAWI_ALL"?3:pack==="PK_PPKI_ALL"?2:y,pack].join("/");
       const heading=document.createElement("h3");
       heading.textContent=y==="gabungan"?s+" · "+edition:s+" Tahun "+y+(edition ? " · "+edition : "");
       const copy=document.createElement("p");
