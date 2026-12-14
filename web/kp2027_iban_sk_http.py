@@ -52,6 +52,26 @@ def _word(original, fields):
     import re
 
     document = Document(BytesIO(original))
+    if tuple(len(table.rows) for table in document.tables) == (1, 8, 3, 2):
+        header = document.tables[0].cell(0, 1)
+        for label in ("Kelas:", "Tarikh:", "Masa:", "Bil. Murid:"):
+            placeholders = [p for p in header.paragraphs
+                            if re.fullmatch(re.escape(label) + r" +_+", p.text)]
+            if len(placeholders) != 1 or len(placeholders[0].runs) != 1:
+                raise assets.Unavailable("Unexpected teacher field geometry")
+            if fields[label]:
+                placeholders[0].runs[0].text = label + " " + fields[label]
+        reflection = document.tables[3].cell(1, 1)
+        if document.tables[3].cell(1, 0).text != "Refleksi" or len(reflection.paragraphs) != 1:
+            raise assets.Unavailable("Unexpected reflection geometry")
+        if fields["_reflection"]:
+            runs = reflection.paragraphs[0].runs
+            if len(runs) != 1:
+                raise assets.Unavailable("Unexpected reflection geometry")
+            runs[0].text = fields["_reflection"]
+        result = BytesIO()
+        document.save(result)
+        return result.getvalue()
     table, = document.tables
     header = table.cell(0, 1)
     fields_paragraph, = [p for p in header.paragraphs if p.text.startswith("Kelas:")]
