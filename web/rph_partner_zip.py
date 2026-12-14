@@ -65,6 +65,12 @@ RBT_SOURCE_PIN = {
     5: "d57c4da3cfe53f7663920bdccea9c4cc938918e1c6bb34bf8b57e48d2bfdc98e",
     6: "acee85259879ec281d339f3022621410847d255024e972a1fa646c58672811af",
 }
+BUNDLE_PINS = {
+    ("kssr", "4", "RBT_ALL"): ("kssr-rbt-sk-tahun-4-hingga-6-v1.zip", "CikguLaju_RPH_RBT_SK_Tahun_4_hingga_6_KSSR_Word.zip", 96, 3447882,
+        "0545047daddb3dd9a8ec1fe2242361c569991db7cf89dc3ee6ab556577958803", "5e3b5100abcfd71433b21b8a45b43850-1"),
+    ("kssr", "2", "PSV_ALL"): ("kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_hingga_6_KSSR_Word.zip", 210, 7626025,
+        "62a7891763a3f8df68249062bf8f3fbe57bd95797c24ff2910a3dd22d92290e3", "2ece9ec4cce74b028e0cc6db8c943d89-1"),
+}
 PACKS = {
     ("kssr", "4", "RBT"): (
         "/object/sign/" + BUCKET + "/rph-partner-word/kssr-rbt-sk-tahun-4-v1-kolon.zip",
@@ -125,6 +131,8 @@ PACKS = {
     ("kssr", "6", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-6-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_6_KSSR_Word.zip",
                            117, 4338988, "f8cba06cfeae0c4db4451132d4e992e771d1f9ead3a5687724ad384c2981f1fc"),
+    **{selection: ("/object/sign/" + BUCKET + "/rph-partner-word/" + p[0], *p[1:5])
+       for selection, p in BUNDLE_PINS.items()},
 
 }
 
@@ -311,7 +319,31 @@ def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     })
 
 
+def _bundle_ready(config, selection):
+    from web.transisi_zip_sales import _verify_bucket, ProfileUnavailable
+    name, _, _, size, _, expected_tag = BUNDLE_PINS[selection]
+    try:
+        base, key = _settings(config)
+        if base != SUPABASE:
+            return False
+        _verify_bucket(BUCKET, base, key)
+        info = _post(config, "/storage/v1/object/list/" + BUCKET,
+                     {"prefix": "rph-partner-word", "search": name, "limit": 2})
+        if type(info) is not list:
+            return False
+        objects = [item for item in info if type(item) is dict and item.get("name") == name]
+        if len(objects) != 1:
+            return False
+        metadata = objects[0].get("metadata")
+        return (type(metadata) is dict and metadata.get("size") == size
+                and str(metadata.get("eTag", "")).strip('"') == expected_tag)
+    except (OSError, ValueError, KeyError, TypeError, ProfileUnavailable):
+        return False
+
+
 def pack_ready(config, selection):
+    if selection in BUNDLE_PINS:
+        return _bundle_ready(config, selection)
     year = MATH_MORE.get(selection)
     if year is not None:
         ready = _math_more_ready(config, year)
@@ -380,5 +412,5 @@ def make_blueprint():
         except (ValueError, OSError, TypeError, AttributeError, KeyError):
             return jsonify(error="ZIP Word belum dapat disediakan. Sila cuba semula."), 503
     from web.rph_zip_sales import make_sales_blueprint
-    bp.register_blueprint(make_sales_blueprint(PACKS, pack_ready, _signed))
+    bp.register_blueprint(make_sales_blueprint(PACKS, pack_ready, _signed, retired=frozenset(RBT_YEARS)))
     return bp
