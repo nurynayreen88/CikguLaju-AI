@@ -90,7 +90,10 @@ def export_review():
         return jsonify(error="Akses admin diperlukan"), 403
     if conf.get("account_backend") != "supabase":
         return jsonify(error="Sambungan storan belum tersedia"), 503
-    if set(request.args) - {"subject"} or len(request.args.getlist("subject")) > 1:
+    if (set(request.args) - {"subject", "utm_source"}
+            or len(request.args.getlist("subject")) > 1
+            or len(request.args.getlist("utm_source")) > 1
+            or request.args.get("utm_source", "chatgpt.com") != "chatgpt.com"):
         return jsonify(error="Penapis tidak sah"), 400
     subject = request.args.get("subject")
     if subject is not None and subject not in SUBJECTS:
