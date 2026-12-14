@@ -100,6 +100,29 @@ class SaleTest(unittest.TestCase):
         self.assertEqual(self.s.signed,["/signed/m","/signed/m"])
         another=self.post("/order",json={**MTH,"subject":"ARAB"}).json["order_id"]
         self.assertEqual(self.post("/"+another+"/download",json={}).status_code,403)
+    def test_psv_archive_gate_validates_private_storage_metadata(self):
+        import ast
+        from pathlib import Path
+        tree=ast.parse(Path("web/rph_partner_zip.py").read_text())
+        subset=[node for node in tree.body if
+                isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id=="PSV_ZIP" for t in node.targets)
+                or isinstance(node,ast.FunctionDef) and node.name=="_psv_zip_ready"]
+        mock={"BUCKET":"test-bucket","SUPABASE":"https://storage.example",
+              "_settings":lambda cfg:("https://storage.example","fixture-secret")}
+        exec(compile(ast.Module(body=subset,type_ignores=[]),"<metadata-only archive gate>","exec"),mock)
+        self.assertEqual(set(mock["PSV_ZIP"]),{("kssr",str(y),"PSV") for y in range(2,7)})
+        for key,meta in mock["PSV_ZIP"].items():
+            name,_,count,size,_,etag=meta
+            self.assertEqual(count,42)
+            mock["_post"]=lambda *a: [{"name":name,"metadata":{"size":size,"eTag":'"'+etag+'"'}}]
+            with patch("web.transisi_zip_sales._verify_bucket") as bucket:
+                self.assertTrue(mock["_psv_zip_ready"]({},key))
+                bucket.assert_called_once()
+                mock["_post"]=lambda *a: [{"name":name,"metadata":{"size":size,"eTag":"wrong"}}]
+                self.assertFalse(mock["_psv_zip_ready"]({},key))
+                bucket.side_effect=sale.ProfileUnavailable("not private")
+                self.assertFalse(mock["_psv_zip_ready"]({},key))
+
     def test_unified_admin_queue_and_review(self):
         queue=BASE+"/admin/queue"
         self.assertEqual(self.c.get(queue).status_code,403)
