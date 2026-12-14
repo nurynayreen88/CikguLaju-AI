@@ -1282,7 +1282,7 @@ def create_blueprint():
             body = bcsk.rpt_document(fmt)
         except Exception:
             return jsonify({"error": "Fail RPT Bahasa Cina SK tidak dapat disahkan."}), 503
-        response = send_file(body, mimetype=typ, download_name=f"RPT_Bahasa_Cina_SK_Tahun_2_2027.{ext}",
+        response = send_file(body, mimetype=typ, download_name=f"RPT_Cadangan_Bahasa_Cina_SK_Tahun_2_2027.{ext}",
                              as_attachment=True, conditional=False)
         response.headers["Cache-Control"] = "private, no-store"
         response.headers["X-Content-Type-Options"] = "nosniff"
@@ -1802,9 +1802,9 @@ def create_blueprint():
                 return jsonify({"error": "Bahan Bahasa Cina SK belum diterbitkan."}), 404
             entries = []
             if _has_paid_access(account):
-                entries.append({"type":"rpt", "title":"RPT Bahasa Cina SK Tahun 2 (Word)",
+                entries.append({"type":"rpt", "title":"RPT Bahasa Cina SK Tahun 2 (Cadangan, Word)",
                                 "url":"/api/rpt/2027/bcsk/2/word", "action":"Muat Turun"})
-            entries.append({"type":"rpt", "title":"RPT Bahasa Cina SK Tahun 2 (PDF)",
+            entries.append({"type":"rpt", "title":"RPT Bahasa Cina SK Tahun 2 (Cadangan, PDF)",
                             "url":"/api/rpt/2027/bcsk/2/pdf", "action":"Muat Turun"})
             return jsonify({"items": entries})
         error = materials_access_error()
