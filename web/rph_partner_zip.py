@@ -25,7 +25,7 @@ OBJECT_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pj-sk-tahun-1
 ALAM_KEY = ("kp2027", "1", "ALAM_KP2027")
 ALAM_MAP_PIN = "9c4faa646a4eb315a5c964e582460557590a9e74c49ec5e9bc02e7f372037eed"
 ALAM_SUPP_PIN = "9ca8ef259c83b2551f62e03b019c8c72cb03d267b1f600e19eda8aa5dbf14c1f"
-ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1-v1.zip"
+ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1-v2-format.zip"
 MATH_KEY = ("kssr", "2", "MATH")
 MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-2-v2-kolon.zip"
 MATH_MORE = {("kssr", str(y), "MATH"): y for y in (3, 4, 5, 6)}
@@ -34,7 +34,7 @@ KP_MATH_PIN = "f9b272aef49207aedd998db942cb5546d1cf4e6143c4196eed84c44030df9efc"
 KP_MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-matematik-sk-tahun-1-v1.zip"
 BM_THEME_KEY = ("kp2027", "1", "BM_SK_KP2027")
 BM_THEME_PIN = "a6b8b011aaa840e8718cd95cec9ed9402742c80d27be3d1038d79f8f7e0fd505"
-BM_THEME_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-bm-sk-tahun-1-tema-v1.zip"
+BM_THEME_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-bm-sk-tahun-1-tema-v2-format.zip"
 EN_DK_KEY = ("kp2027", "1", "ENGLISH_SK_KP2027")
 EN_DK_PIN = "04b3f2155a526c9cc22dc6eb4b3c0fef1a02ffb07a7751865876788a9cf35dc6"
 EN_DK_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-english-sk-tahun-1-dk-v1.zip"
@@ -105,14 +105,14 @@ PACKS = {
     EN_DK_KEY: (EN_DK_PATH, "CikguLaju_RPH_Bahasa_Inggeris_SK_Tahun_1_KP2027_DK_Word.zip",
                 151, 5815420, "2500ddbbc50ffdc0bf8ea9786ae49d1374eedbe409800f49a4267e54088ed5a6"),
     BM_THEME_KEY: (BM_THEME_PATH, "CikguLaju_RPH_Bahasa_Melayu_SK_Tahun_1_KP2027_Bank_Tema_Word.zip",
-                   178, 6859017, "483b6822dc154d7b8fc7002e63cdcc7a8436a5b8229547c2ca89ae1d4be64a39"),
+                   178, 6415203, "9e0c027bb01251af8a686b78a0d35918e1e98a0e2cb3b11bd1b76ae18761de3c"),
     KP_MATH_KEY: (KP_MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_1_KP2027_Word.zip",
                   125, 4887457, "57c23b9063e9c91df78ba5386d8207111c1b6d9d255b9006b12caf4a54f07fc9"),
     MATH_KEY: (MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip",
                111, 4109358, "98558d30f42655899607b3bf5384188b8eadc5899aee6a922e18c07d74255403"),
     KEY: (OBJECT_PATH, FILENAME, 96, 3699158, ARCHIVE_PIN),
     ALAM_KEY: (ALAM_PATH, "CikguLaju_RPH_Alam_dan_Manusia_SK_Tahun_1_KP2027_Word.zip",
-               93, 3659577, "bc9a18fa21c2a40678999174251643814c10ef061f837362869ffd4959110d3a"),
+               93, 3423153, "7fcd98fef41ea37f18af3884659e92dd27f93a059f3e411ea39ab8245b5cbebf"),
     ("kssr", "3", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-3-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_3_KSSR_Word.zip",
                            111, 4115815, "8ad3bbf62f90a84db09d317c43a4f2b13c3a4fb29e4fbf61aa99b7ee0749d043"),
