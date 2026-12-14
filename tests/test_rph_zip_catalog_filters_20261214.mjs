@@ -42,10 +42,19 @@ test('SK choices cascade and stale selections clear',()=>{
  assert.equal(result.children[0].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027');
  assert.equal(result.children[1].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027_V2');
 });
-test('Pendidikan Khas does not display unverified sets or expose files',()=>{
+test('Pendidikan Khas shows only its audited Mathematics pack and exposes no files',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();
- stream.choose('pendidikan-khas');assert.equal(curriculum.disabled,true);assert.equal(result.hidden,true);
- assert.match(status.textContent,/Belum ada set ZIP/);
+ stream.choose('pendidikan-khas');assert.deepEqual(opts(curriculum),['','KSSR']);
+ assert.equal(result.hidden,true);
+ curriculum.choose('KSSR');assert.deepEqual(opts(year),['','4']);
+ year.choose('4');assert.deepEqual(opts(subject),['','Matematik PPKI']);
+ subject.choose('Matematik PPKI');assert.equal(result.hidden,false);
+ assert.equal(result.children.length,1);
+ assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH_PPKI');
+ assert.match(result.children[0].children[1].textContent,/154 RPH Word/);
+ stream.choose('perdana');curriculum.choose('KSSR');year.choose('4');
+ assert.ok(!opts(subject).includes('Matematik PPKI'));
+ subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH');
  const section=html.split('<section id="view-rph-zip"',2)[1].split('<section id="view-rph"',1)[0];
  assert.doesNotMatch(section,/<(?:button|a|form)\b|\b(?:https?:|api\/|\.zip\b)/i);
  assert.doesNotMatch(js,/fetch\s*\(|href\s*=/);
