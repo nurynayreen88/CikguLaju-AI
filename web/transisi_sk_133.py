@@ -19,6 +19,9 @@ SHEET_MANIFEST = MANIFEST.with_name("transisi_sk_133_lembaran.json")
 WORD = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 PDF = "application/pdf"
 SUPPORT_MANIFEST = MANIFEST.with_name("transisi_sk_133_bbm_pdp.json")
+_V4_WEB = "transisi-sk-133-rph-bbm-house-v4.zip"
+_V4_SHEETS = frozenset(("M1-BM-03", "M2-MT-01", "M2-PJ-02", "M3-BI-03", "M4-MT-02",
+                        "M1-BA-01", "M2-BA-01", "M3-BA-01", "M4-BA-01"))
 LABELS = [("kertas", "Kertas Kerja Word")]
 
 @lru_cache(maxsize=1)
@@ -115,6 +118,16 @@ def _read_member(name, limit=7_000_000, archive=None):
             raise ValueError("Invalid member length")
         return z.read(item)
 
+def _v4_sheet(key, kind):
+    if key not in _V4_SHEETS or kind not in ("lembaran", "panduan"):
+        return None
+    from web.transisi_house_release import item
+    spec = item("web")
+    if not spec or spec["name"] != _V4_WEB:
+        return None
+    return _read_member(f"{kind}/{key}.pdf", 5_000_000,
+                        _house_pack(spec["name"], spec["bytes"], spec["sha256"]))
+
 @lru_cache(maxsize=1)
 def _support_index():
     data = json.loads(SUPPORT_MANIFEST.read_text(encoding="utf-8"))
@@ -189,13 +202,13 @@ def register(bp,paid,admin):
                 return resp
         if fmt == "panduan":
             try:
-                guide = _read_member("panduan/"+key+".pdf", 200_000, _support_pack())
+                guide = _v4_sheet(key,"panduan") or _read_member("panduan/"+key+".pdf", 200_000, _support_pack())
             except Exception:
                 abort(503,"Panduan guru belum dapat dimuat turun.")
             return deliver(guide, "Panduan-Guru-Transisi-"+key+".pdf", PDF)
         if fmt == "lembaran":
             try:
-                leaf = _read_member(key+".pdf", 5_000_000, _sheet_pack(row["week"]))
+                leaf = _v4_sheet(key,"lembaran") or _read_member(key+".pdf", 5_000_000, _sheet_pack(row["week"]))
             except Exception:
                 abort(503,"Lembaran PdP belum dapat dimuat turun.")
             return deliver(leaf, "Lembaran-Transisi-SK-"+key+".pdf", PDF)

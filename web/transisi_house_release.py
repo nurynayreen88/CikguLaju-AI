@@ -5,11 +5,11 @@ from time import monotonic
 import json,re
 
 _DIR=Path(__file__).resolve().parents[1]/"config"
-_VERSIONS={"house-v2":2,"house-v3":3}
+_VERSIONS={"house-v2":2,"house-v3":3,"house-v4":4}
 _GROUPS=("web","checkout")
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=3)
 def pins(version="house-v2"):
     rev=_VERSIONS[version]
     name={"web":f"transisi-sk-133-rph-bbm-house-v{rev}.zip",
@@ -24,7 +24,7 @@ def pins(version="house-v2"):
     return obj
 
 
-@lru_cache(maxsize=6)
+@lru_cache(maxsize=9)
 def active(slot,version="house-v2"):
     from web.transisi_sk_133 import _read
     try:
@@ -37,7 +37,7 @@ def item(kind):
     if kind not in _GROUPS:
         raise ValueError("Unknown Transisi asset")
     slot=int(monotonic()//30)
-    for version in ("house-v3","house-v2"):
+    for version in ("house-v4","house-v3","house-v2"):
         if active(slot,version):
             return pins(version)[kind]
     return None
