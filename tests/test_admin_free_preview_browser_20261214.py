@@ -25,6 +25,9 @@ with sync_playwright() as p:
      if file.is_file(): return r.fulfill(path=str(file))
     if path=='/api/auth/telegram/session': return r.fulfill(json={'authenticated':True,'status':'Admin' if role=='admin' else 'Percuma','rph_access_mode':'paid' if role=='admin' else 'trial','rph_trial_remaining':10})
     if path=='/api/web/admin/usage': return r.fulfill(json={'registered_users':0} if role=='admin' else {},status=200 if role=='admin' else 403)
+    # A separate unauthorized response from the notifications endpoint revokes the admin affordance.
+    if path=='/api/web/admin/notifications': return r.fulfill(json={'items':[], 'counts':{}, 'total':0, 'more':False} if role=='admin' else {},status=200 if role=='admin' else 403)
+    if path=='/transisi-tahun-1/zip/admin/pending-count': return r.fulfill(json={'pending':0},status=200 if role=='admin' else 403)
     return r.fulfill(status=403,json={})
    page.route('**/*',route);page.goto('https://cikgulaju.test/menu/profil',wait_until='domcontentloaded')
    expect(page.locator('#view-account')).to_be_visible(timeout=5000)
@@ -32,6 +35,7 @@ with sync_playwright() as p:
    if role=='free':
     expect(launch).to_be_hidden();assert page.locator('#profile-access-summary').inner_text().startswith('Akses akaun: Percuma')
    else:
+    expect(page.locator('#web-admin-tab')).to_be_visible()
     expect(launch).to_be_visible()
     assert page.locator('header.site-header + #admin-display-choice').count()==1
     launch.select_option('free')
