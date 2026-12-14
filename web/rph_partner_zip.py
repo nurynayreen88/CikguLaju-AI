@@ -48,7 +48,12 @@ MORAL_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pendidikan-mor
 PI_KEY = ("kp2027", "1", "PI_KP2027")
 PI_PIN = "0c9f49288c41df26f9640e9df0e3c8b5f8479529de5dc31062d94ad4d25780b1"
 PI_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pendidikan-islam-sk-tahun-1-v1.zip"
+ARAB_T4_KEY = ("kssr", "4", "ARAB")
+ARAB_T4_BANK_PIN = "7e9ec0809fd21a55ef2de726ae5bd969fe3b50f1ebfd7ac207065b6b0af92ab1"
+ARAB_T4_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-4-v1-kolon.zip"
 PACKS = {
+    ARAB_T4_KEY: (ARAB_T4_PATH, "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_4_KSSR_Word.zip",
+                  58, 2112823, "c94a0b7a262ea9755bad330cad9a84755d29031d308509c58fac64abc72b8037"),
     PI_KEY: (PI_PATH, "CikguLaju_RPH_Pendidikan_Islam_SK_Tahun_1_KP2027_Word.zip",
              113, 4361907, "a653080b5a27d6ee73392d15a57b70b8f731173633fad538c10e55c43e1c7554"),
     MORAL_KEY: (MORAL_PATH, "CikguLaju_RPH_Pendidikan_Moral_SK_Tahun_1_KP2027_Word.zip",
@@ -117,6 +122,18 @@ def _alam_ready(config):
         return False
     return (alam.fetch_approved_lessons(config) == list(range(1, 65))
             and rpt.supplement_inventory_approved(config) is True)
+
+
+def _arab_t4_ready(config):
+    from time import monotonic
+    from web import kssr_arab_reviewed as arab
+    if os.getenv("CIKGULAJU_ARAB_SK_Y4_PRIVATE_READY") not in (None, "1"):
+        return False
+    pin, roster = arab._bank(4)
+    if pin != ARAB_T4_BANK_PIN or set(roster["items"]) != {f"{n:03d}" for n in range(1, 59)}:
+        return False
+    base, key = arab._server_settings(config)
+    return base == SUPABASE and arab._control(base, key, 4, int(monotonic()/5)) == ("live", None)
 
 
 def _math_ready(config):
@@ -284,7 +301,7 @@ def make_blueprint():
             if year is not None:
                 ready = _math_more_ready(config, year)
             else:
-                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready}[selection]
+                check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready, ARAB_T4_KEY: _arab_t4_ready}[selection]
                 ready = check(config)
             if not ready:
                 return (jsonify(error="Bank RPH belum tersedia."), 404) if posting else jsonify(available=False)
