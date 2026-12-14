@@ -22,8 +22,10 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--source",type=Path,required=True)
     parser.add_argument("--output",type=Path,required=True)
+    parser.add_argument("--batch", choices=("01", "02"), default="01")
     args=parser.parse_args()
-    data=json.loads(BANK.read_text())
+    bank = BANK if args.batch == "01" else BANK.with_name(BANK.name.replace("batch01", "batch02"))
+    data=json.loads(bank.read_text())
     require(data["status"]=="QA_HOLD","Unexpected approval")
     commit=subprocess.check_output(["git","-C",str(args.source),"rev-parse","HEAD"],text=True).strip()
     require(commit==data["source"]["commit"],"Wrong pinned source")
@@ -44,6 +46,9 @@ def main():
         source_md=originals[int(n)-1]
         fields=dict(FIELD.findall(source_md))
         require("SK" in fields and "SP" in fields,"Missing original standards: "+n)
+        if args.batch == "02":
+            require(item["source_markdown_sha256"] == hashlib.sha256(source_md.encode()).hexdigest(), "Original RPH changed: "+n)
+            require((item["sk"], item["sp"]) == (fields["SK"].strip(), fields["SP"].strip()), "Standards changed: "+n)
         codes=re.findall(r"\b\d+\.\d+\.\d+(?=\s+—)",fields["SP"])
         require(bool(codes) and all(code.rsplit(".",1)[0]==fields["SK"].strip().split()[0] for code in codes),"Original standard code mismatch: "+n)
         require(item["title"]==row[2] and item["textbook_pages"]==row[1] and item["source_pbd_task"]==row[3] and item["source_pbd_evidence"]==row[4],"Source title or assessment drift: "+n)
@@ -56,11 +61,11 @@ def main():
         remedial,enrichment=support["remedial"],support["enrichment"]
         source={
             "subject":"Matematik","year":4,"lesson_id":item["lesson_id"],"curriculum":"KSSR SK",
-            "topic":"Nombor dan operasi / "+row[2],
+            "topic":("Nombor dan operasi" if codes[0].startswith("1.") else "Pecahan, perpuluhan dan peratus")+" / "+row[2],
             "sk":fields["SK"],"sp":fields["SP"],
-            "objective":re.split(r" dan (?:memberikan|menjawab) sekurang-kurangnya",fields["Objektif"],maxsplit=1)[0].rstrip(". "),
+            "objective":item["objective"] if args.batch == "02" else re.split(r" dan (?:memberikan|menjawab) sekurang-kurangnya",fields["Objektif"],maxsplit=1)[0].rstrip(". "),
             "criteria":item["success_criteria"],
-            "closure":f"({item['closure_minutes']} minit) Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.",
+            "closure":f"({item['closure_minutes']} minit) {item.get('closure', 'Murid menjelaskan satu langkah pengiraan atau padanan dan membetulkan respons.')}",
             "aids_pak21_emk":item["proposed_materials"]+" / "+pak,
             "remedial_enrichment":"Pemulihan: "+remedial+" Pengayaan: "+enrichment,
             "reflection":"",
