@@ -29,19 +29,99 @@
  // file-id whitelist. These are archive preparation actions, not purchases.
 
  const admin=document.getElementById("view-admin");
- const adminTitle=document.getElementById("web-admin-heading");
- if(admin&&adminTitle){
+ const adminPayments=document.getElementById("admin-all-payments");
+ const tabList=adminPayments?.querySelector('.admin-payment-tabs');
+ const heading=document.getElementById("admin-all-payments-heading");
+ const sharedRefresh=document.getElementById("admin-payment-refresh");
+ if(admin&&adminPayments&&tabList&&heading&&sharedRefresh){
+  const salePath="/api/web/rph/zip-sale/admin";
+  const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/;
+  const el=(tag,label)=>{const n=document.createElement(tag);if(label)n.textContent=label;return n;};
   let checked=false;
   async function zipSaleAdmin(){
    if(admin.hidden||checked)return;
    checked=true;
    try{
-    const auth=await fetch("/api/web/rph/zip-sale/admin/link",opts);
+    const auth=await fetch(salePath+"/link",opts);
     if(!auth.ok||(await auth.json()).available!==true)return;
-    const notice=document.createElement("p"),a=document.createElement("a");
-    a.href="/api/web/rph/zip-sale/admin";a.textContent="Semak Resit Set ZIP RPH (RM5)";
-    notice.append(a);adminTitle.after(notice);
-   }catch(_error){checked=false;}
+   }catch(_error){checked=false;return;}
+   heading.textContent="Bayaran";
+   const tab=el("button","Set ZIP RPH");tab.id="admin-pay-tab-sets";tab.type="button";tab.tabIndex=-1;
+   tab.setAttribute("role","tab");tab.setAttribute("aria-controls","admin-pay-pane-sets");tab.setAttribute("aria-selected","false");
+   const pane=el("div");pane.id="admin-pay-pane-sets";pane.className="admin-pay-pane";pane.hidden=true;
+   pane.setAttribute("role","tabpanel");pane.setAttribute("aria-labelledby",tab.id);
+   const section=el("section");section.className="teacher-timetable-section";
+   const hdr=el("h4","Set ZIP RPH (RM5)"), status=el("p"), entries=el("div");
+   status.setAttribute("role","status");status.setAttribute("aria-live","polite");
+   const description=el("p","Padankan amaun RM5 dan kod pesanan dalam Reference dengan transaksi bank.");
+   const preview=el("a","Pratonton Pembeli RM5");preview.href=salePath+"/preview";
+   const label=el("label","Status bayaran Set ZIP RPH "), filter=el("select");
+   for(const [value,display] of [["pending","Menunggu"],["approved","Disahkan"],["rejected","Ditolak"]]){
+    const option=el("option",display);option.value=value;filter.append(option);
+   }
+   label.append(filter);
+   const paging=el("div");paging.className="profile-actions";
+   const previous=el("button","Halaman Sebelum"),next=el("button","Halaman Seterusnya");
+   previous.type=next.type="button";previous.hidden=next.hidden=true;paging.append(previous,next);
+   section.append(hdr,description,preview,label,status,entries,paging);pane.append(section);
+   adminPayments.append(pane);tabList.append(tab);
+   let page=0,revision=0,reviewing=false,notice="";
+   function input(name,caption,max){
+    const label=el("label",caption+" "),n=el("input");n.name=name;n.maxLength=max;n.required=true;label.append(n);return label;
+   }
+   function render(row){
+    if(!uuid.test(row.id)||!/^RZ[0-9A-F]{12}$/.test(row.order_code)||!packs.has(row.set_key))return;
+    const card=el("article");card.className="teacher-timetable-section";
+    const code=el("h5",row.order_code),part=el("p",row.set_key.replaceAll("/"," · ").replaceAll("_"," "));
+    const proof=el("a","Buka Resit");proof.href=salePath+"/"+row.id+"/receipt";
+    card.append(code,part,proof);
+    if(filter.value==="pending"){
+     const f=el("form"),actions=el("div");actions.className="profile-actions";
+     const check=el("input"),checkLabel=el("label");check.type="checkbox";check.name="verified";check.value="1";check.required=true;
+     checkLabel.append(check,document.createTextNode(" Saya sahkan amaun dan kod dengan rekod bank."));
+     const yes=el("button","Sahkan Bayaran"),no=el("button","Tolak Resit");
+     yes.name=no.name="decision";yes.value="approve";no.value="reject";no.formNoValidate=true;
+     actions.append(yes,no);
+     f.append(input("copied_code","Kod Reference",14),input("bank_ref","Nombor rujukan transaksi bank",64),checkLabel,actions);
+     f.addEventListener("submit",async event=>{
+      event.preventDefault();if(reviewing)return;
+      const decision=event.submitter?.value;if(!["approve","reject"].includes(decision))return;
+      if(decision==="reject"&&!window.confirm("Tolak resit ini? Pembeli perlu hantar resit baharu."))return;
+      const body=new URLSearchParams(new FormData(f));body.set("decision",decision);
+      reviewing=true;yes.disabled=no.disabled=true;
+      try{
+       const r=await fetch(salePath+"/"+row.id+"/review",{...opts,method:"POST",headers:{Accept:"application/json"},body});
+       if(!r.ok){status.textContent=r.status===400?"Semak kod Reference, nombor transaksi dan pengesahan bank.":"Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";return;}
+       notice=decision==="approve"?"Bayaran disahkan.":"Resit ditolak.";
+       await load();
+      }catch(_error){status.textContent="Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";}
+      finally{reviewing=false;yes.disabled=no.disabled=false;}
+     });
+     card.append(f);
+    }
+    entries.append(card);
+   }
+   async function load(){
+    if(admin.hidden||pane.hidden)return;
+    const ticket=++revision;
+    status.textContent="Memuatkan resit Set ZIP RPH…";entries.replaceChildren();previous.hidden=next.hidden=true;
+    try{
+     const r=await fetch(salePath+"/queue?"+new URLSearchParams({status:filter.value,page}),opts);
+     if(!r.ok)throw Error("not available");
+     const data=await r.json();
+     if(ticket!==revision||pane.hidden)return;
+     if(!Array.isArray(data.entries))throw Error("invalid queue");
+     for(const row of data.entries)render(row);
+     if(!entries.childElementCount&&page>0){page--;return load();}
+     status.textContent=notice||(entries.childElementCount?"":"Tiada resit untuk status ini.");
+     notice="";previous.hidden=page===0;next.hidden=data.more!==true;
+    }catch(_error){if(ticket===revision)status.textContent="Senarai resit belum dapat dimuatkan. Tekan Muat Semula Bayaran.";}
+   }
+   tab.addEventListener("cikgulaju:paymenttab",()=>void load());
+   sharedRefresh.addEventListener("click",()=>void load());
+   filter.addEventListener("change",()=>{page=0;void load();});
+   previous.addEventListener("click",()=>{if(page>0){page--;void load();}});
+   next.addEventListener("click",()=>{page++;void load();});
   }
   new MutationObserver(zipSaleAdmin).observe(admin,{attributes:true,attributeFilter:["hidden"]});
   void zipSaleAdmin();
