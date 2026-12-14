@@ -10,7 +10,7 @@
   ["kp2027/1/MORAL_KP2027",[113,"kp2027-pendidikan-moral-sk-tahun-1-v1.zip"," (Dokumen Kurikulum)"]],
   ["kp2027/1/ENGLISH_SK_KP2027_V2",[150,"kp2027-english-sk-tahun-1-bright-minds-v1.zip"," (Bright Minds)"]],
   ["kp2027/1/ENGLISH_SK_KP2027",[151,"kp2027-english-sk-tahun-1-dk-v1.zip"," (Dokumen Kurikulum)"]],
-  ["kp2027/1/BM_SK_KP2027",[178,"kp2027-bm-sk-tahun-1-tema-v1.zip"," (Bank Tema)"]],
+  ["kp2027/1/BM_SK_KP2027",[178,"kp2027-bm-sk-tahun-1-tema-v2-format.zip"," (Bank Tema)"]],
   ["kp2027/1/MATH_KP2027",[125,"kp2027-matematik-sk-tahun-1-v1.zip"]],
   ["kssr/3/MATH",[111,"kssr-matematik-sk-tahun-3-v2-kolon.zip"]],
   ["kssr/2/ARAB",[60,"kssr-bahasa-arab-sk-tahun-2-v1-kolon.zip"]],
@@ -23,7 +23,7 @@
   ["kssr/6/MATH",[117,"kssr-matematik-sk-tahun-6-v2-kolon.zip"]],
   ["kssr/2/MATH",[111,"kssr-matematik-sk-tahun-2-v2-kolon.zip"]],
   ["kp2027/1/PJ_KP2027",[96,"kp2027-pj-sk-tahun-1-v1.zip"]],
-  ["kp2027/1/ALAM_KP2027",[93,"kp2027-alam-sk-tahun-1-v1.zip"]]
+  ["kp2027/1/ALAM_KP2027",[93,"kp2027-alam-sk-tahun-1-v2-format.zip"]]
  ]);
  // The standalone catalogue reuses the same server-side partner gate and
  // file-id whitelist. These are archive preparation actions, not purchases.
