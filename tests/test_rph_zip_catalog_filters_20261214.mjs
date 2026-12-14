@@ -67,13 +67,15 @@ test('Perdana subject choices preserve Arabic and existing RBT purchase keys',()
  assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 2–6');
  year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PSV_ALL');
 });
-test('Pendidikan Khas has a single-year Mathematics and combined Jawi PI only',()=>{
+test('Pendidikan Khas offers audited Mathematics, Jawi and Life Skills sets without mixing SK',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();
  stream.choose('pendidikan-khas');assert.deepEqual(opts(curriculum),['','KSSR']);
- curriculum.choose('KSSR');assert.deepEqual(opts(subject),['','Matematik PPKI','Pendidikan Islam PPKI (Jawi)']);
+ curriculum.choose('KSSR');assert.deepEqual(opts(subject),['','Matematik PPKI','Pendidikan Islam PPKI (Jawi)','Pengurusan Kehidupan PPKI']);
  subject.choose('Matematik PPKI');assert.deepEqual(opts(year),['','4']);year.choose('4');
  assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH_PPKI');assert.match(result.children[0].children[1].textContent,/154 RPH Word/);
  subject.choose('Pendidikan Islam PPKI (Jawi)');assert.deepEqual(opts(year),['','gabungan']);assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 3–4');
  year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/3/PI_PPKI_JAWI_ALL');assert.match(result.children[0].children[1].textContent,/74 RPH Word/);
+ subject.choose('Pengurusan Kehidupan PPKI');assert.deepEqual(opts(year),['','gabungan']);assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 2–6');
+ year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PK_PPKI_ALL');assert.match(result.children[0].children[1].textContent,/375 RPH Word/);
  stream.choose('perdana');curriculum.choose('KSSR');assert.ok(!opts(subject).some(s=>s.includes('PPKI')));
 });
