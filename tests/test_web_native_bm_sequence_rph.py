@@ -70,8 +70,14 @@ class WebBMNativeTests(unittest.TestCase):
         s=(ROOT/"web_v1_static_preview"/"index.html").read_text("utf8")
         self.assertIn('"bm-themes"',s)
         self.assertIn('"bm-units"',s)
-        self.assertIn('"bm-topics"',s)
-        self.assertIn('"bm-pdp"',s)
+        # Current teacher flow selects numbered PdP directly from the Unit.
+        start = s.index("async function loadBmUnitPdps(")
+        end = s.index("async function loadFinalLesson(", start)
+        flow = s[start:end]
+        self.assertIn('kind:"bm-unit-pdp"', flow)
+        self.assertIn('showStep(topic,false)', flow)
+        self.assertIn('fillSelect(lesson,items,"Pilih PdP")', flow)
+        self.assertIn('topicLists:lists', flow)
         self.assertIn('disabled=el.options.length<=1',s)
 
 
