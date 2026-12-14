@@ -37,7 +37,8 @@ class State:
         hits=[r for r in reversed(list(self.rows.values())) if filters(r)]
         if method=="PATCH":
             for r in hits:r.update(body)
-        return hits[:int(where.get("limit",50))]
+        offset=int(where.get("offset",0))
+        return hits[offset:offset+int(where.get("limit",50))]
     def receipt(self,c,method,path,raw=None,mime=None):
         if method=="POST": self.uploads[path]=raw
         return self.uploads[path]
@@ -99,6 +100,25 @@ class SaleTest(unittest.TestCase):
         self.assertEqual(self.s.signed,["/signed/m","/signed/m"])
         another=self.post("/order",json={**MTH,"subject":"ARAB"}).json["order_id"]
         self.assertEqual(self.post("/"+another+"/download",json={}).status_code,403)
+    def test_unified_admin_queue_and_review(self):
+        queue=BASE+"/admin/queue"
+        self.assertEqual(self.c.get(queue).status_code,403)
+        row=self.post("/order",json=MTH).json
+        order="/"+row["order_id"]
+        self.assertEqual(self.post(order+"/receipt",data={"receipt":(io.BytesIO(PDF),"resit.pdf")}).status_code,200)
+        self.s.uid=9
+        result=self.c.get(queue,query_string={"status":"pending","page":"0"})
+        self.assertEqual(set(result.json["entries"][0]),{"id","set_key","order_code"})
+        self.assertEqual(self.c.get(queue,query_string={"status":"approved"}).json["entries"],[])
+        self.assertEqual(self.c.get(queue,query_string={"status":"invalid"}).status_code,400)
+        self.assertEqual(self.c.get(queue,query_string={"page":"-1"}).status_code,400)
+        response=self.c.post(BASE+"/admin"+order+"/review",
+            headers={**ORIGIN,"Accept":"application/json"},
+            data={"decision":"approve","bank_ref":"TESTZIP500","copied_code":row["code"],"verified":"1"})
+        self.assertEqual(response.json,{"status":"approved"})
+        self.assertEqual(self.c.get(queue,query_string={"status":"pending"}).json["entries"],[])
+        self.assertEqual(self.c.get(queue,query_string={"status":"approved"}).json["entries"][0]["id"],row["order_id"])
+
     def test_admin_preview_checks_real_readiness_without_writes(self):
         path=BASE+"/admin/preview"
         self.assertEqual(self.c.get(path,query_string={"set":"kssr/4/MATH"}).status_code,403)
