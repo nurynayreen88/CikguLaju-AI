@@ -25,7 +25,7 @@ test('SK choices cascade and stale selections clear',()=>{
  assert.ok(curriculum.disabled&&year.disabled&&subject.disabled);
  stream.choose('perdana'); assert.deepEqual(opts(curriculum),['','KSSR','KP2027']);
  curriculum.choose('KSSR'); assert.deepEqual(opts(year),['','2','3','4','5','6']);
- year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Cina SK','Matematik SK']);
+ year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Arab SK','Bahasa Cina SK','Matematik SK']);
  subject.choose('Bahasa Cina SK'); assert.equal(result.hidden,false);
  assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
  assert.equal(result.children[0].dataset.partnerPack,undefined);
@@ -75,10 +75,10 @@ test('eight audited KP2027 packages keep their exact separate scopes',()=>{
  }
 });
 
-test('Bahasa Arab Tahun 5 and 6 have separate 60-Word selections',()=>{
+test('Bahasa Arab Tahun 2, 3, 5 and 6 have separate 60-Word selections',()=>{
  const [stream,curriculum,year,subject,,result]=setup();
  stream.choose('perdana');curriculum.choose('KSSR');
- for(const y of ['5','6']){
+ for(const y of ['2','3','5','6']){
   year.choose(y);subject.choose('Bahasa Arab SK');
   assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/ARAB');
   assert.match(result.children[0].children[1].textContent,/60 RPH Word/);
