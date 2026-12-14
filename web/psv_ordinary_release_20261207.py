@@ -2087,6 +2087,7 @@ def _sentences(text):
 def render_word(r, target, teacher=None):
     from docx import Document
     from docx.shared import Cm, Pt
+    from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
     from web.kp2027_bm_premium_candidate_20261204 import _table, _p, _xml, _gap
     from docx.oxml.ns import qn
     teacher = dict(teacher or {})
@@ -2119,20 +2120,21 @@ def render_word(r, target, teacher=None):
     left,right = head.rows[0].cells
     shade(left)
     shade(right)
-    for i,(label,value) in enumerate((("Subjek","Pendidikan Seni Visual SK"),
-                                      ("Tahun",str(r["year"])),("Unit",r["unit"]),
-                                      ("Tajuk karya",r.get("artwork")),
-                                      ("Fokus",r["focus"]),("Teknik",r["technique"]))):
-        if not value:
-            continue
-        p = _p(left,label,bold=True,size=10,before=0,after=1,line=1,first=i==0)
-        p.paragraph_format.tab_stops.add_tab_stop(Pt(52))
-        p.add_run("\t: "+value).font.size = Pt(10)
+    left.vertical_alignment = right.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.TOP
+    _p(left,"Maklumat Subjek",bold=True,before=0,after=1,first=True)
     _p(right,"Maklumat Kelas",bold=True,before=0,after=1,first=True)
+    def header(cell, label, value, stop):
+        p = _p(cell,label+"\t:"+("\t"+str(value) if value else ""),before=0,after=0,line=1)
+        tabs=p.paragraph_format.tab_stops
+        tabs.add_tab_stop(Pt(stop))
+        tabs.add_tab_stop(Pt(stop+9))
+    for label,value in (("Subjek","Pendidikan Seni Visual SK"),("Tahun",str(r["year"])),
+                        ("Unit",r["unit"]),("Tajuk karya",r.get("artwork")),
+                        ("Fokus",r["focus"]),("Teknik",r["technique"])):
+        if value:
+            header(left,label,value,57)
     for k,label in (("class","Kelas"),("date","Tarikh"),("day","Hari"),("time","Masa"),("students","Bil. Murid")):
-        value = teacher.get(k) or ""
-        p = _p(right,f"{label}\t: {value}",before=0,after=1)
-        p.paragraph_format.tab_stops.add_tab_stop(Pt(58))
+        header(right,label,teacher.get(k),59)
     _gap(d)
     data = [
         ("Standard Kandungan",r["standard_descriptions"]["sk"]),
@@ -2170,8 +2172,10 @@ def render_word(r, target, teacher=None):
         _p(row.cells[0],label,bold=True,first=True,before=1,after=1)
     _p(t.cell(0,1),_print(r["differentiation"]),first=True,before=1,after=1)
     reflection = teacher.get("reflection") or (
-        "___ / ___ murid mencapai kriteria: "+_print(r["evidence"]).rstrip(".")+".\n"
-        "___ murid memerlukan bimbingan. Tindakan susulan: ____________________")
+        _print(r["evidence"]).strip() + "\nBilangan murid menguasai: \n"
+        "Bilangan murid belum menguasai: \n"
+        "Tindakan susulan: Bimbing murid mengikut aktiviti pemulihan."
+    )
     _p(t.cell(1,1),reflection,first=True,before=1,after=1)
     from web.rph_black_type import apply as apply_house_type
     apply_house_type(d)
