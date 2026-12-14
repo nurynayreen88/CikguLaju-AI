@@ -1,8 +1,49 @@
-"""Admin summary of registration, Pioneer and future subscriptions.
+"""Admin summary of registration, Pioneer, subscriptions and referrals.
 Read-only; no entitlement changes and no destructive migrations.
 """
 from admin_usage_stats import initialize, summary, analytics_excluded_ids
 from admin_usage_telegram import format_usage_summary
+
+def customer_business_counts(sb_request, excluded, now=None):
+    """Read-only, paginated counts, with both referral parties filtered."""
+    from datetime import datetime, timezone
+    from urllib.parse import urlencode
+    now = now or datetime.now(timezone.utc)
+    excluded = {str(uid) for uid in excluded}
+    specs = {
+        'subscriptions': ('subscriptions', 'telegram_user_id',
+                          {'status': 'eq.active', 'expires_at': 'gt.' + now.isoformat()}),
+        'referral_signups': ('referral_signups', 'referred_user_id',
+                             {}),
+        'referral_rewards': ('referral_point_events', 'id', {}),
+    }
+    result = {}
+    for key, (table, order, conditions) in specs.items():
+        columns = ('telegram_user_id',) if key == 'subscriptions' else (
+            'referrer_user_id', 'referred_user_id')
+        filters = {col: 'not.in.(' + ','.join(sorted(excluded)) + ')'
+                   for col in columns} if excluded else {}
+        try:
+            total = offset = 0
+            while True:
+                params = {'select': ','.join(dict.fromkeys((*columns, order))),
+                          'order': order + '.asc', 'limit': 500, 'offset': offset,
+                          **conditions, **filters}
+                rows = sb_request('GET', table + '?' + urlencode(params))
+                if not isinstance(rows, list) or len(rows) > 500:
+                    raise RuntimeError('Incomplete customer analytics')
+                total += sum(all(str(row[col]) not in excluded for col in columns)
+                             for row in rows)
+                if len(rows) < 500:
+                    break
+                offset += len(rows)
+                if offset > 100000:
+                    raise RuntimeError('Customer analytics report limit exceeded')
+            result[key] = total
+        except Exception:
+            result[key] = None
+    return result
+
 
 def show_business_usage(cid, is_admin, db_factory, send, registered_users, sb_request):
     if not is_admin(cid):
@@ -52,11 +93,18 @@ def show_business_usage(cid, is_admin, db_factory, send, registered_users, sb_re
     except Exception as exc:
         print('ADMIN PIONEER COUNT WARNING:', repr(exc), flush=True)
         pioneers = '<i>Tidak dapat disemak</i>'
+    business = customer_business_counts(sb_request, excluded)
+    def display(key):
+        value = business[key]
+        return f'<b>{value}</b>' if value is not None else '<i>Tidak dapat disemak</i>'
     lines = format_usage_summary(stats).split('\n')
     lines[2:2] = [
         f'👥 Jumlah pengguna berdaftar: {registered}',
         f'🏆 Pioneer aktif (disahkan): {pioneers}',
-        '💳 Langganan aktif: <i>Belum tersedia — integrasi akan datang</i>',
+        f'💳 Langganan aktif: {display("subscriptions")}',
+        f'🔗 Pendaftaran referral: {display("referral_signups")}',
+        f'📊 Rekod ganjaran referral: {display("referral_rewards")}',
+        'Akaun admin dan ujian dalaman dikecualikan daripada analitik pengguna.',
         ''
     ]
     # Clarify the event-based count so it is not mistaken for total registration.

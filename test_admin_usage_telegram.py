@@ -4,6 +4,39 @@ from admin_usage_telegram import format_usage_summary, is_admin
 from admin_usage_adapter import show_admin_usage
 
 class AdminUsageTelegramTests(unittest.TestCase):
+    def test_business_counts_exclude_admin_on_both_sides(self):
+        from datetime import datetime, timezone
+        from urllib.parse import parse_qs
+        from admin_usage_business import customer_business_counts
+        seen = []
+        def fake(method, path):
+            self.assertEqual(method, 'GET')
+            table, query = path.split('?', 1)
+            params = parse_qs(query)
+            seen.append(table)
+            if table == 'subscriptions':
+                self.assertEqual(params['telegram_user_id'], ['not.in.(99)'])
+                self.assertEqual(params['status'], ['eq.active'])
+                self.assertEqual(params['expires_at'], ['gt.2026-12-01T00:00:00+00:00'])
+                return [{'telegram_user_id': 1}, {'telegram_user_id': 99}]
+            self.assertEqual(params['referrer_user_id'], ['not.in.(99)'])
+            self.assertEqual(params['referred_user_id'], ['not.in.(99)'])
+            return [{'referrer_user_id': 1, 'referred_user_id': 2},
+                    {'referrer_user_id': 99, 'referred_user_id': 2},
+                    {'referrer_user_id': 1, 'referred_user_id': 99}]
+        result = customer_business_counts(fake, {'99'},
+            datetime(2026, 12, 1, tzinfo=timezone.utc))
+        self.assertEqual(result, {'subscriptions': 1, 'referral_signups': 1,
+                                  'referral_rewards': 1})
+        self.assertEqual(len(seen), 3)
+
+    def test_business_unavailable_counts_are_not_zero(self):
+        from admin_usage_business import customer_business_counts
+        def unavailable(*args):
+            return None
+        result = customer_business_counts(unavailable, {'99'})
+        self.assertTrue(all(v is None for v in result.values()))
+
     def test_exact_admin_id_only(self):
         self.assertTrue(is_admin(123, ['123', '456']))
         self.assertFalse(is_admin(12, ['123']))
