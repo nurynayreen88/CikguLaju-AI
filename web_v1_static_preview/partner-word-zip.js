@@ -31,6 +31,115 @@
  if (zipCatalogue) {
   const seen = new WeakSet();
   let catalogueBusy = false;
+  const chip="/api/web/rph/zip-chip";
+  const validOrder=/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/;
+  const opener=/^\/p\/[a-f0-9-]{36}\/$/;
+  const menuStatus=document.getElementById("zip-catalog-status");
+  const staticNotice=zipCatalogue.parentElement.querySelector("p.notice");
+  const body=(route,data)=>fetch(route,{...opts,method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
+  const response=async r=>{if(!r.ok)throw Error("Bayaran belum dapat disahkan. Sila cuba semak semula.");return r.json();};
+  function control(panel,label,fn,status){
+   const e=document.createElement("button");e.type="button";e.textContent=label;
+   e.addEventListener("click",async()=>{
+    e.disabled=true;
+    try{await fn();}catch(err){status.textContent=err.message;}
+    finally{e.disabled=false;}
+   });
+   panel.append(e);
+  }
+  function hosted(url){
+   const u=new URL(url);
+   if(u.origin!=="https://gate.chip-in.asia"||!opener.test(u.pathname)||u.search||u.hash||u.username||u.password)
+    throw Error("Halaman penyedia bayaran belum disahkan.");
+   return u.href;
+  }
+  function salePanel(panel,notice,data,selection,pack){
+   panel.replaceChildren(notice);
+   if(data.test) panel.dataset.testCheckout="true";
+   if(data.status==="paid"&&data.test){
+    notice.textContent="Bayaran ujian disahkan. Tiada caj atau fail sebenar dikeluarkan.";return;
+   }
+   if(data.status==="paid"){
+    notice.textContent="Bayaran RM5 disahkan. Set ini boleh dimuat turun semula bila-bila masa.";
+    control(panel,"Muat Turun",async()=>{
+     if(!validOrder.test(data.order_id)||!pack)throw Error("Pesanan tidak sah.");
+     const d=await response(await body(chip+"/"+data.order_id+"/download",{}));
+     const url=new URL(d.url);
+     if(url.origin!=="https://soxakntcanbycjoygrcx.supabase.co"||
+        url.pathname!=="/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/"+pack[1]||
+        d.word_count!==pack[0]||!url.searchParams.get("token")||!url.searchParams.get("download"))
+       throw Error("Pautan muat turun tidak sah.");
+     const a=document.createElement("a");a.href=url.href;a.rel="noreferrer";a.referrerPolicy="no-referrer";
+     document.body.appendChild(a);a.click();a.remove();
+    },notice);
+    return;
+   }
+   if(data.status==="creating"){
+    notice.textContent="Pesanan sedang disediakan. Jangan buat bayaran kedua.";
+   }else if(data.status==="pending"){
+    notice.textContent=data.test?"Ujian pembayaran belum disahkan.":"Pesanan RM5 belum disahkan.";
+    if(selection) control(panel,data.test?"Sambung Checkout Ujian":"Sambung Bayaran",async()=>{
+     const next=await response(await body(chip+"/order",selection));
+     if(next.checkout_url)window.location.assign(hosted(next.checkout_url));
+     else salePanel(panel,notice,next,selection,pack);
+    },notice);
+   }else if(selection&&["available","expired","refunded"].includes(data.status)){
+    notice.textContent=data.test?"Mod ujian sahaja. Duit sebenar tidak ditolak.":"RM5 sekali bayar untuk set ini. Muat turun dibuka selepas bayaran disahkan.";
+    const form=document.createElement("form"),label=document.createElement("label"),email=document.createElement("input"),pay=document.createElement("button");
+    label.textContent="E-mel untuk halaman bayaran CHIP ";
+    email.type="email";email.maxLength=254;email.required=true;email.autocomplete="email";label.append(email);
+    pay.type="submit";pay.textContent=data.test?"Mulakan Ujian":"Bayar RM5";
+    form.append(label,pay);panel.append(form);
+    form.addEventListener("submit",async e=>{
+     e.preventDefault();
+     pay.disabled=true;
+     try{
+      const next=await response(await body(chip+"/order",{...selection,email:email.value.trim()}));
+      if(next.checkout_url)window.location.assign(hosted(next.checkout_url));
+      else salePanel(panel,notice,next,selection,pack);
+     }catch(err){notice.textContent=err.message;}
+     finally{pay.disabled=false;}
+    });
+   }else{
+    notice.textContent="Bayaran belum tersedia.";return;
+   }
+   if(validOrder.test(data.order_id)&&["pending","creating"].includes(data.status)){
+    control(panel,"Semak Status Bayaran",async()=>{
+     const next=await response(await body(chip+"/"+data.order_id+"/refresh",{}));
+     salePanel(panel,notice,next,selection,pack);
+    },notice);
+   }
+  }
+  async function enableChip(card,selection,pack){
+   const d=await response(await fetch(chip+"?"+new URLSearchParams(selection),opts));
+   if(!card.isConnected||!["available","creating","pending","paid","expired","refunded"].includes(d.status))return;
+   const panel=document.createElement("section"),notice=document.createElement("p");
+   notice.setAttribute("role","status");card.append(panel);
+   if(!d.test&&staticNotice&&staticNotice.textContent.includes("Belum dibuka untuk jualan"))
+     staticNotice.textContent="RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun.";
+   if(menuStatus)menuStatus.textContent=d.test?"Pratonton bayaran automatik.":"Set RPH dipilih.";
+   salePanel(panel,notice,d,selection,pack);
+  }
+  const returning=new URLSearchParams(window.location.search).get("zip_order");
+  if(validOrder.test(returning)){
+   const panel=document.createElement("section"),notice=document.createElement("p");
+   notice.setAttribute("role","status");notice.textContent="Sedang semak bayaran…";panel.append(notice);
+   zipCatalogue.before(panel);
+   (async()=>{
+    try{
+     for(let n=0;n<4;n++){
+      const d=await response(await body(chip+"/"+returning+"/refresh",{}));
+      const pack=packs.get(d.set_key);
+      const [curriculum,year,subject]=(d.set_key||"").split("/");
+      if(!pack)throw Error("Set ZIP tidak dapat disahkan.");
+      salePanel(panel,notice,d,{curriculum,year,subject},pack);
+      if(d.status!=="pending")return;
+      await new Promise(release=>setTimeout(release,2500));
+     }
+    }catch(err){notice.textContent=err.message;}
+   })();
+  }
+
   async function enableCatalogueCard(card) {
    if(seen.has(card))return;
    seen.add(card);
@@ -39,7 +148,9 @@
    if(!pack || card.dataset.partnerPack!==identity)return;
    try{
     const r=await fetch(api+"?"+new URLSearchParams(selection),opts);
-    if(!r.ok||!card.isConnected)return;
+    if(!card.isConnected)return;
+    if(r.status===403){await enableChip(card,selection,pack);return;}
+    if(!r.ok)return;
     const d=await r.json();
     if(d.available!==true||d.word_count!==pack[0]||!card.isConnected)return;
     const info=document.createElement("p");
