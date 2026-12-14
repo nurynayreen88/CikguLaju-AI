@@ -50,7 +50,7 @@ PI_PIN = "0c9f49288c41df26f9640e9df0e3c8b5f8479529de5dc31062d94ad4d25780b1"
 PI_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pendidikan-islam-sk-tahun-1-v1.zip"
 ARAB_T4_KEY = ("kssr", "4", "ARAB")
 ARAB_T4_BANK_PIN = "7e9ec0809fd21a55ef2de726ae5bd969fe3b50f1ebfd7ac207065b6b0af92ab1"
-ARAB_T4_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-4-v1-kolon.zip"
+ARAB_T4_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-4-v2-refleksi.zip"
 ARAB_MORE = {("kssr", str(y), "ARAB"): y for y in (2, 3, 5, 6)}
 ARAB_BANK_PINS = {
     2: "e4ec5cd243f6ecd5515e3750e5796425c72b81795be4fa2252b85cdee34c1f5c",
@@ -59,7 +59,25 @@ ARAB_BANK_PINS = {
     5: "1f18bc0c038f0c9c5315446a5b6ff2eadf1e7fe3b74139c7b6eecee3afff8b22",
     6: "6d01f9ae827c47eb9d254be71c4d1b29cab33762d42f95fcfe1a485c5c9c2f29",
 }
+RBT_YEARS = {("kssr", str(y), "RBT"): y for y in (4, 5, 6)}
+RBT_SOURCE_PIN = {
+    4: "6811cba79c305f51bf7ae45a1d7824631ba915f5c4ab47fa346edac9d7aac12b",
+    5: "d57c4da3cfe53f7663920bdccea9c4cc938918e1c6bb34bf8b57e48d2bfdc98e",
+    6: "acee85259879ec281d339f3022621410847d255024e972a1fa646c58672811af",
+}
 PACKS = {
+    ("kssr", "4", "RBT"): (
+        "/object/sign/" + BUCKET + "/rph-partner-word/kssr-rbt-sk-tahun-4-v1-kolon.zip",
+        "CikguLaju_RPH_RBT_SK_Tahun_4_KSSR_Word.zip", 32, 1149944,
+        "0bef0233c1cd65ee8a47a824eb4098ad28398bece5e8f19184dfb185c83ca7dd"),
+    ("kssr", "5", "RBT"): (
+        "/object/sign/" + BUCKET + "/rph-partner-word/kssr-rbt-sk-tahun-5-v1-kolon.zip",
+        "CikguLaju_RPH_RBT_SK_Tahun_5_KSSR_Word.zip", 32, 1148648,
+        "c1a3052c55f60e86e279766c394f5908a55d336660bf93384b95259d435358fd"),
+    ("kssr", "6", "RBT"): (
+        "/object/sign/" + BUCKET + "/rph-partner-word/kssr-rbt-sk-tahun-6-v1-kolon.zip",
+        "CikguLaju_RPH_RBT_SK_Tahun_6_KSSR_Word.zip", 32, 1147798,
+        "b294c133cabf5ee32a825c55e2a22e8bb5860a81695f0495028f5718e326d494"),
     ("kssr", "2", "ARAB"): (
         "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-2-v1-kolon.zip",
         "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_2_KSSR_Word.zip", 60, 2186298,
@@ -77,7 +95,7 @@ PACKS = {
         "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_6_KSSR_Word.zip", 60, 2189453,
         "fd12d469804c5d12674c4427a31e047ed8bf2627eb6c82619e9563bad70ff0a7"),
     ARAB_T4_KEY: (ARAB_T4_PATH, "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_4_KSSR_Word.zip",
-                  58, 2112823, "c94a0b7a262ea9755bad330cad9a84755d29031d308509c58fac64abc72b8037"),
+                  58, 2112824, "bd9c3ef396006f9223f44f89bb6e4bf990f3d5ed1a8989633e8999d503d1aa33"),
     PI_KEY: (PI_PATH, "CikguLaju_RPH_Pendidikan_Islam_SK_Tahun_1_KP2027_Word.zip",
              113, 4361907, "a653080b5a27d6ee73392d15a57b70b8f731173633fad538c10e55c43e1c7554"),
     MORAL_KEY: (MORAL_PATH, "CikguLaju_RPH_Pendidikan_Moral_SK_Tahun_1_KP2027_Word.zip",
@@ -163,6 +181,12 @@ def _arab_ready(config, year):
 
 def _arab_t4_ready(config):
     return _arab_ready(config, 4)
+
+
+def _rbt_ready(year):
+    from web import kssr_rbt_t4_reviewed as rbt
+    manifest = Path(rbt.__file__).with_name(f"kssr_rbt_t{year}_reviewed.json")
+    return sha256(manifest.read_bytes()).hexdigest() == RBT_SOURCE_PIN[year] and rbt.ready(year)
 
 
 def _math_ready(config):
@@ -331,6 +355,8 @@ def make_blueprint():
                 ready = _math_more_ready(config, year)
             elif selection in ARAB_MORE:
                 ready = _arab_ready(config, ARAB_MORE[selection])
+            elif selection in RBT_YEARS:
+                ready = _rbt_ready(RBT_YEARS[selection])
             else:
                 check = {KEY: _ready, ALAM_KEY: _alam_ready, MATH_KEY: _math_ready, KP_MATH_KEY: _kp_math_ready, BM_THEME_KEY: _bm_theme_ready, EN_DK_KEY: _en_dk_ready, EN_BOOK_KEY: _en_book_ready, MORAL_KEY: _moral_ready, PI_KEY: _pi_ready, ARAB_T4_KEY: _arab_t4_ready}[selection]
                 ready = check(config)
