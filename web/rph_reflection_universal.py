@@ -79,20 +79,25 @@ def candidates(criterion, subject=""):
     if subject in ("ENGLISH", "MATH_DLP", "SCIENCE_DLP", "DLP_MATH", "DLP_SCIENCE"):
         clause=criterion.strip(" .")
         action=_english_action(clause, subject)
+        if subject == "ENGLISH":
+            writing = re.search(r"\b(?:writ(?:e|es|ing)|sentences?|spell(?:ing)?)\b", clause, re.I)
+            oral = re.search(r"\b(?:speak(?:s|ing)?|oral|aloud|pronunciation)\b", clause, re.I)
+            if writing and oral and not re.search(r"\b(?:read(?:s|ing)?|texts?)\b", clause, re.I):
+                action = "guided writing and oral rehearsal"
         return (
-            "The lesson was conducted as planned. ____ pupils met the success criterion: "
-            + clause + ". ____ pupils have not yet met it and will complete " + action + ".",
-            "____ pupils met the criterion: " + clause + ". "
-            "____ pupils have not yet met it; follow-up: " + action + ".",
+            "____ pupils met the criterion: " + clause + ".\n"
+            "____ pupils did not yet meet it. Follow-up: " + action + ".",
+            "____ pupils met the criterion: " + clause + ".\n"
+            "____ pupils need support: " + action + ".",
         )
     action,short=_proposed_support_action(criterion)
     phrase=criterion[6:] if criterion.casefold().startswith("murid ") else criterion
     phrase=phrase[0].lower()+phrase[1:]
     return (
-        "PdP dilaksanakan mengikut perancangan. ____ orang murid menguasai kemahiran "
-        + phrase + ". ____ orang murid belum menguasai dan akan mengikuti " + action + ".",
-        "____ orang murid menguasai kemahiran " + phrase +
-        ". ____ orang murid belum menguasai; tindakan: " + short + ".",
+        "____ orang murid menguasai kemahiran "
+        + phrase + ".\n____ orang murid belum menguasai. Susulan: " + action + ".",
+        "____ orang murid menguasai " + phrase +
+        ".\n____ orang murid belum menguasai: " + short + ".",
     )
 
 

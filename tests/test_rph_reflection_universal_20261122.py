@@ -70,6 +70,23 @@ class TestUniversalReflection(unittest.TestCase):
         self.assertIn(ENGLISH_CRITERION,text)
         self.assertIn("guided reading",text)
 
+    def test_shared_policy_splits_both_groups_without_claiming_outcomes(self):
+        cases = {
+            "ENGLISH": ("Three understandable sentences with capitals and full stops; two intelligible oral statements.",
+                        "guided writing and oral rehearsal"),
+            "MATH_DLP": ("Pupils read the time on a clock.", "clock"),
+            "SCIENCE": (CRITERION, "deria"),
+            "MORAL": ("Murid menyatakan dua cara membantu rakan.", "belum menguasai"),
+        }
+        for subject, (criterion, support) in cases.items():
+            with self.subTest(subject=subject):
+                for text in candidates(criterion, subject):
+                    self.assertEqual(len(text.splitlines()), 2)
+                    self.assertTrue(all(line.startswith("____ ") for line in text.splitlines()))
+                    self.assertIn(support, text)
+                    self.assertNotIn("conducted as planned", text)
+                    self.assertNotIn("dilaksanakan mengikut perancangan", text)
+
     def test_dlp_reflection_uses_subject_not_english_language_practice(self):
         for subject,criterion,action in (
             ("MATH_DLP","Pupils write numbers in numerals and words.","number cards"),

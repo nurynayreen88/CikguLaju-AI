@@ -175,6 +175,9 @@ class TeacherFields(unittest.TestCase):
                 for reflection in _reflection_candidates(criterion):
                     self.assertEqual(reflection.count("____"), 2)
                     self.assertIn("belum menguasai", reflection)
+                    self.assertEqual(len(reflection.splitlines()), 2)
+                    self.assertTrue(all(line.startswith("____ ") for line in reflection.splitlines()))
+                    self.assertNotIn("PdP dilaksanakan mengikut perancangan", reflection)
                     self.assertIn(criterion.removeprefix("Murid "), reflection)
                 self.assertIn(expected, _reflection_candidates(criterion)[0])
 
