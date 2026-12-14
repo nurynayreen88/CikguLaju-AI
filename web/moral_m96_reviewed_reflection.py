@@ -1,9 +1,6 @@
 """Web-only reflection overlay for already-verified KSSR SK Moral m96 Word."""
 from io import BytesIO
 
-from docx import Document
-from docx.shared import Twips
-
 from web.moral_rpt_rph_source import VARIANT, load_plan
 
 
@@ -35,6 +32,8 @@ def parts(plan):
 
 
 def _align_header(cells):
+    from docx.shared import Twips
+
     fields = (
         ("Mata Pelajaran", "Tahun/Tingkatan", "Tajuk"),
         ("Kelas", "Tarikh", "Hari", "Masa", "Bilangan Murid"),
@@ -58,6 +57,8 @@ def reformat(word, selection):
     """Leave all lesson data, activity text and manual notes untouched."""
     if not applicable(selection):
         return word
+    from docx import Document
+
     teacher = selection.get("teacher") or {}
     plan = load_plan(selection["year"], selection["lesson"])
     if plan is None or selection.get("unit") != plan["unit"]:
