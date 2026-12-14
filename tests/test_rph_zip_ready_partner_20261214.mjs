@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const source=fs.readFileSync('web_v1_static_preview/partner-word-zip.js','utf8');
 const wait=()=>new Promise(r=>setImmediate(r));
-function harness({available=true,badPath=false}={}){
+function harness({available=true,badPath=false,year='2'}={}){
  let clicks=0;const traffic=[];
  class E{
   constructor(){this.children=[];this.dataset={};this.value='';this.handlers={};this.isConnected=true;}
@@ -16,7 +16,7 @@ function harness({available=true,badPath=false}={}){
   click(){clicks++;}
   remove(){}
  }
- const card=new E();card.dataset.partnerPack='kssr/2/MATH';
+ const card=new E();card.dataset.partnerPack=`kssr/${year}/MATH`;
  const catalog=new E();catalog.querySelectorAll=()=>[card];
  const map=Object.fromEntries(['partner-word-zip','curriculum','year','subject','account-access'].map(id=>[id,new E()]));
  for (const id of ['curriculum','year','subject']) map[id].id=id;
@@ -25,7 +25,7 @@ function harness({available=true,badPath=false}={}){
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  return opts.method==='POST' ? make(true,{word_count:111,url:signed+(badPath?'wrong.zip':'kssr-matematik-sk-tahun-2-v2-kolon.zip')+'?token=test&download=matematik.zip'}) : make(available,{available,word_count:111});
+  return opts.method==='POST' ? make(true,{word_count:111,url:signed+(badPath?'wrong.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon.zip`)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count:111});
  }});
  return {card,traffic,clicks:()=>clicks};
 }
@@ -36,6 +36,11 @@ test('only server-confirmed ready partner sets display download',async()=>{
  await button.handlers.click();
  assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year:'2',subject:'MATH'});
  assert.equal(allowed.clicks(),1);
+});
+test('Tahun 3 has its own verified download',async()=>{
+ const allowed=harness({year:'3'});await wait();assert.match(allowed.traffic[0][0],/curriculum=kssr&year=3&subject=MATH/);
+ const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun');await button.handlers.click();
+ assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year:'3',subject:'MATH'});assert.equal(allowed.clicks(),1);
 });
 test('wrong signed path cannot trigger a download',async()=>{
  const denied=harness({badPath:true});await wait();
