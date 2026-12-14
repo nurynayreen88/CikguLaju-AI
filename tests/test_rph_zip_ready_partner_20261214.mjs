@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const source=fs.readFileSync('web_v1_static_preview/partner-word-zip.js','utf8');
 const wait=()=>new Promise(r=>setImmediate(r));
-function harness({available=true,badPath=false,year='2',mainSelection=null,layout=false}={}){
+function harness({available=true,badPath=false,year='2',subjectCode='MATH',mainSelection=null,layout=false}={}){
  let clicks=0;const traffic=[];
  class E{
   constructor(){this.children=[];this.dataset={};this.value='';this.handlers={};this.isConnected=true;}
@@ -16,7 +16,7 @@ function harness({available=true,badPath=false,year='2',mainSelection=null,layou
   click(){clicks++;}
   remove(){}
  }
- const card=new E();card.dataset.partnerPack=`kssr/${year}/MATH`;
+ const card=new E();card.dataset.partnerPack=`kssr/${year}/${subjectCode}`;
  const catalog=new E();catalog.parentElement=new E();catalog.querySelectorAll=()=>[card];
  const map=Object.fromEntries(['partner-word-zip','curriculum','year','subject','account-access'].map(id=>[id,new E()]));
  for (const id of ['curriculum','year','subject']) {
@@ -28,9 +28,10 @@ function harness({available=true,badPath=false,year='2',mainSelection=null,layou
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  const word_count=Number(year)>=4?117:111;
+  const word_count=subjectCode==='MATH_PPKI'?154:Number(year)>=4?117:111;
+  const name=subjectCode==='MATH_PPKI'?'kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon${layout?'-ikut-unit-v3':''}.zip`;
   return opts.method==='POST' ? make(true,{word_count,
-   layout:layout?'tahun-unit':'asal',url:signed+(badPath?'wrong.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon${layout?'-ikut-unit-v3':''}.zip`)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count});
+   layout:layout?'tahun-unit':'asal',url:signed+(badPath?'wrong.zip':name)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count});
  }});
  return {card,traffic,clicks:()=>clicks};
 }
@@ -80,4 +81,14 @@ for(const year of ['5','6'])test('Audited archive matches the selected Tahun '+y
 test('grouped archive can only be served at its audited path',async()=>{
  const allowed=harness({layout:true});await wait();await allowed.card.children[0].handlers.click();assert.equal(allowed.clicks(),1);
  const blocked=harness({layout:true,badPath:true});await wait();await blocked.card.children[0].handlers.click();assert.equal(blocked.clicks(),0);
+});
+
+test('Matematik PPKI is distinct and shows no download before its private archive is ready',async()=>{
+ const selection={year:'4',subjectCode:'MATH_PPKI'};
+ const hidden=harness({...selection,available:false});await wait();assert.equal(hidden.card.children.length,0);
+ const ready=harness(selection);await wait();assert.match(ready.traffic[0][0],/year=4&subject=MATH_PPKI$/);
+ await ready.card.children[0].handlers.click();
+ assert.equal(JSON.parse(ready.traffic[1][2]).subject,'MATH_PPKI');
+ assert.equal(ready.clicks(),1);
+ const wrong=harness({...selection,badPath:true});await wait();await wrong.card.children[0].handlers.click();assert.equal(wrong.clicks(),0);
 });
