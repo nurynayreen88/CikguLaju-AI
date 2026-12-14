@@ -21,7 +21,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
         cls.browser.close()
         cls.playwright.stop()
 
-    def launch(self,width,logged=True,pending=False,active=False,after=False):
+    def launch(self,width,logged=True,pending=False,active=False):
         page=self.browser.new_page(viewport={"width":width,"height":800})
         self.addCleanup(page.close)
         payments=[]
@@ -37,12 +37,6 @@ class PostLoginPaymentGuide(unittest.TestCase):
                 route.fulfill(content_type="text/html",body=(WEB/"index.html").read_text())
             elif path=="/assets/web-payment.js":
                 route.fulfill(content_type="application/javascript",body=(WEB/"web-payment.js").read_text())
-            elif path=="/assets/rakan-countdown.js":
-                route.fulfill(content_type="application/javascript",body=(WEB/"rakan-countdown.js").read_text())
-            elif path=="/api/web/rakan-price":
-                as_json({"amount":"30.00" if after else "20.00",
-                         "switch_at":"2026-12-14T16:00:00+00:00",
-                         "server_now":"2026-12-14T16:00:00+00:00" if after else "2026-12-14T15:00:00+00:00"})
             elif path=="/api/auth/telegram/session":
                 as_json({"rph_access_mode":"paid" if active else "trial","rph_trial_remaining":10},200 if logged else 401)
             elif path=="/api/auth/capabilities":
@@ -50,7 +44,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
             elif path.startswith("/api/web/payment/"):
                 payments.append((req.method,path))
                 if path.endswith("/catalog"):
-                    as_json({"plans":[{"code":"rakan_pembangun","amount":"30.00" if after else "20.00","description":"Pakej ujian"}],
+                    as_json({"plans":[{"code":"rakan_pembangun","amount":"20.00","description":"Pakej ujian"}],
                              "progress_percentage":"16.4%","rakan_open":True,"already_member":active,
                              "status":{"pending":pending,"id":17,"amount":"20.00"}})
                 else:
@@ -67,9 +61,10 @@ class PostLoginPaymentGuide(unittest.TestCase):
         for width in (320,390,1280):
             with self.subTest(width=width):
                 page,calls=self.launch(width)
-                card=page.get_by_role("region",name="Promosi Rakan Pembangun akan tamat")
+                card=page.get_by_role("region",name="Rakan Pembangun")
                 expect(card).to_be_visible()
-                expect(card).to_contain_text("akan tamat")
+                expect(page.locator("header.site-header + #rakan-header-promo")).to_contain_text("RM20 sekali bayar")
+                expect(page.locator("#guide-shortcuts")).to_have_count(0)
                 expect(card).to_contain_text("RM20 sekali bayar")
                 self.assertEqual(calls,[])
                 self.assertTrue(page.evaluate('''() => {
@@ -124,20 +119,11 @@ class PostLoginPaymentGuide(unittest.TestCase):
     def test_signed_out_does_not_see_payment_card_or_load_offer(self):
         page,calls=self.launch(390,logged=False)
         expect(page.locator("#login-status")).to_contain_text("belum diaktifkan")
-        expect(page.locator("#guide-payment")).to_be_hidden()
-        expect(page.locator(".landing-hero [data-rakan-countdown]")).to_be_visible()
+        expect(page.get_by_role("region",name="Rakan Pembangun")).to_be_hidden()
+        expect(page.locator("header.site-header + #rakan-header-promo")).to_be_visible()
+        expect(page.locator("[data-rakan-countdown]")).to_have_count(0)
         expect(page.locator("#profile-banner")).to_be_hidden()
         self.assertEqual(calls,[])
-
-    def test_rm30_after_cutoff_and_existing_rm20_proof_option(self):
-        page,calls=self.launch(390,after=True)
-        card=page.locator("#guide-payment")
-        expect(card).to_contain_text("RM30 sekali bayar")
-        expect(card.locator("[data-rakan-countdown]")).to_be_hidden()
-        card.get_by_role("link",name="Buka Bayaran & Status").click()
-        expect(page.locator("#web-payment-status")).to_contain_text("RM30.00")
-        expect(page.locator("#payment-early-receipt")).to_be_visible()
-        self.assertTrue(all(method=="GET" for method,_ in calls))
 
 if __name__=="__main__":
     unittest.main()

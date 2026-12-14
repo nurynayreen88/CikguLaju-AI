@@ -17,40 +17,15 @@ import uuid
 import time
 from datetime import datetime, timezone
 from io import BytesIO
-from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, build_opener, HTTPSHandler
-from flask import Blueprint, Response, jsonify, request, send_file
+from flask import Blueprint, Response, jsonify, request
 
 from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import ProfileUnavailable, NoRedirect
 
 bp = Blueprint("cikgulaju_web_payments", __name__)
-PRICE_SWITCH = datetime(2026, 12, 14, 16, tzinfo=timezone.utc)
-LEGACY_PRICE = "20.00"
-NEW_PRICE = "30.00"
-EARLY_PROOF = "rakan_pembangun_rm20_sebelum"
-NEW_PROOF = "rakan_pembangun_rm30"
-
-def _web_price(now=None):
-    return LEGACY_PRICE if (now or datetime.now(timezone.utc)) < PRICE_SWITCH else NEW_PRICE
-
-def _price_payload(now=None):
-    now = now or datetime.now(timezone.utc)
-    return {"amount": _web_price(now), "switch_at": PRICE_SWITCH.isoformat(),
-            "server_now": now.isoformat()}
-
-@bp.get("/api/web/rakan-price")
-def rakan_web_price():
-    return jsonify(_price_payload())
-
-
-@bp.get("/assets/rakan-countdown.js")
-def rakan_web_countdown_asset():
-    asset = Path(__file__).resolve().parents[1] / "web_v1_static_preview" / "rakan-countdown.js"
-    return send_file(asset, mimetype="application/javascript", conditional=True)
-
 MAX_RECEIPT = 4 * 1024 * 1024
 MAX_REPLY = 32768
 CONTENT_TYPES = {"application/pdf": ".pdf", "image/png": ".png",
@@ -65,6 +40,12 @@ def private_response(resp):
     resp.headers["Vary"] = "Cookie"
     resp.headers["X-Content-Type-Options"] = "nosniff"
     return resp
+
+
+@bp.get("/api/web/rakan-price")
+def rakan_web_price():
+    """Stable public offer; no scheduled change after the owner's cancellation."""
+    return jsonify({"amount":"20.00", "switch_at":None})
 
 
 def _safe_host(value):
@@ -119,7 +100,7 @@ def validated_plans(catalog):
         raise ProfileUnavailable("Bot Web dan Telegram tidak sepadan")
     items = catalog.get("plans")
     if not isinstance(items, list) or len(items) != 1:
-        raise ProfileUnavailable("Hanya satu pakej Rakan Pembangun ditawarkan")
+        raise ProfileUnavailable("Hanya Rakan Pembangun RM20 ditawarkan")
     expected = {"rakan_pembangun": "20.00"}
     result = {}
     for entry in items:
@@ -434,7 +415,7 @@ def _notify_email_admin_review(uid, request_id, proof, *, opener=None):
     body=json.dumps({
         "chat_id":str(admin_id),
         "reply_to_message_id":receipt_message_id,
-        "text":("Resit Web CikguLaju direkod sebagai Pending #"+
+        "text":("Resit RM20 Web CikguLaju direkod sebagai Pending #"+
                 str(request_id)+".\nID akaun: "+str(uid)+
                 "\nBuka Panel Admin > Pending Bayaran. Semak transaksi sebenar sebelum meluluskan."),
     },separators=(",",":")).encode("utf-8")
@@ -516,11 +497,8 @@ def payment_catalog():
         member=_is_member(conf,uid)
     except (ProfileUnavailable,PaymentConflict):
         return jsonify({"error":"Sumber atau status Rakan Pembangun belum tersedia"}),503
-    price = _price_payload()
-    offer = plans["rakan_pembangun"]
-    offer.update(amount=price["amount"], description="Akses Rakan Pembangun seumur hidup.")
     _audit_payment(conf,uid,"payment_opened")
-    return jsonify({"plans":[offer], "price":price,"status":_status_rows(rows),
+    return jsonify({"plans":list(plans.values()),"status":_status_rows(rows),
                     "progress_percentage":percentage,"rakan_open":rakan_open,
                     "already_member":member,
                     "qr_available":rakan_open and not member and not _status_rows(rows)["pending"],
@@ -545,7 +523,7 @@ def payment_own_status():
         member=_is_member(conf,uid)
         return jsonify({"status":status,"already_member":member,
                         "receipt_upload_available":not member,
-                        "receipt_plan":{"code":"rakan_pembangun","amount":_web_price()}})
+                        "receipt_plan":{"code":"rakan_pembangun","amount":"20.00"}})
     except (ProfileUnavailable,PaymentConflict,ValueError,TypeError,KeyError,OSError):
         return jsonify({"error":"Status resit belum dapat disemak"}),503
 
@@ -570,7 +548,7 @@ def payment_qr():
     except (ProfileUnavailable,PaymentConflict):
         return jsonify({"error":"QR pembayaran belum tersedia"}),503
     _audit_payment(conf,uid,"qr_viewed")
-    return Response(image,mimetype=mime,headers={"X-Rakan-Web-Price":_web_price()})
+    return Response(image,mimetype=mime)
 
 
 @bp.post("/api/web/payment/receipt")
@@ -595,31 +573,25 @@ def payment_submit():
         # Even during a temporary outage, a saved Pending proof remains visible.
         if _status_rows(_existing(conf,uid))["pending"]:
             return jsonify({"error":"Resit telah diterima dan sedang disemak. Jangan bayar lagi."}),409
-        now = datetime.now(timezone.utc)
-        current_amount = _web_price(now)
-        if code not in ("rakan_pembangun", EARLY_PROOF, NEW_PROOF):
+        if code != "rakan_pembangun":
             raise ValueError("Hanya resit pakej Rakan Pembangun diterima")
-        allowed = {"rakan_pembangun"} if current_amount == LEGACY_PRICE else {NEW_PROOF, EARLY_PROOF}
-        if code not in allowed:
-            return jsonify({"error":"Harga telah bertukar. Muat semula sebelum menghantar resit. Jangan bayar sekali lagi."}),409
         if _is_member(conf,uid):
             return jsonify({"error":"Rakan Pembangun sudah aktif. Jangan bayar sekali lagi."}),409
         # This is evidence submission, NOT a new-payment authorization.
         # New offers/QRs still require the live verified catalog. Accept a
-        # previously-paid proof in Web without any Telegram/API round trip.
-        # Admin verifies the actual amount, date and time against the transfer.
-        legacy_proof = code == EARLY_PROOF
+        # previously-paid RM20 proof in Web without any Telegram/API round trip;
+        # admin alone verifies the transaction and decides the entitlement.
         actual_mime=next(k for k,v in CONTENT_TYPES.items() if v==ext)
         path="receipts/"+str(uid)+"/"+uuid.uuid4().hex+ext
         _private_receipt_storage(conf,"POST",path,data=raw,mime=actual_mime)
         receipt_hash=hashlib.sha256(raw).hexdigest()
         data={
-            "chat_id":str(uid), "amount":LEGACY_PRICE if legacy_proof else current_amount, "status":"pending",
+            "chat_id":str(uid), "amount":"20.00", "status":"pending",
             "proof_web_path":path,
             "proof_web_sha256":receipt_hash,
             "proof_mime_type":actual_mime,
-            "proof_received_at":now.isoformat(),
-            "notes":"proof_received_web_private_rm20_before_switch" if legacy_proof else "proof_received_web_private",
+            "proof_received_at":datetime.now(timezone.utc).isoformat(),
+            "notes":"proof_received_web_private",
         }
         saved=_payment_rest(conf,"POST",body=data)
         if (len(saved)!=1 or saved[0].get("chat_id")!=str(uid)
@@ -800,16 +772,11 @@ def admin_payment_inbox():
         names = _payer_names(conf, rows[:size])
         items = []
         for row in rows[:size]:
-            rakan = float(row["amount"]) in (10, 20) or (
-                float(row["amount"]) == 30 and bool(row.get("proof_web_path")))
-            legacy = float(row["amount"]) == 20 and bool(row.get("proof_web_path")) and (
-                datetime.fromisoformat((row.get("proof_received_at") or "1970-01-01T00:00:00Z").replace("Z", "+00:00")) >= PRICE_SWITCH
-            )
+            rakan = float(row["amount"]) in (10, 20)
             uid = row["chat_id"]
             items.append({
                 "id": str(row["id"]), "user_id": uid, "name": names.get(uid, "Pengguna"),
                 "package": "Rakan Pembangun" if rakan else "Langganan",
-                "verify_transfer_before_cutoff": legacy,
                 "amount": f'{float(row["amount"]):.2f}', "status": row["status"],
                 "received": row.get("proof_received_at"), "submitted": row.get("submitted_at"),
                 "reviewed": row.get("reviewed_at"), "has_receipt": _proof_available(row),
@@ -911,7 +878,7 @@ def admin_payment_review(payment_id):
     if not request.is_json or not request.content_length or request.content_length > 1024:
         return jsonify({"error": "Keputusan semakan tidak sah"}), 400
     data = request.get_json(silent=True)
-    if not isinstance(data, dict) or not ({"payer", "receipt_at", "decision"} <= set(data) <= {"payer", "receipt_at", "decision", "verified_early_transfer"}):
+    if not isinstance(data, dict) or set(data) != {"payer", "receipt_at", "decision"}:
         return jsonify({"error": "Keputusan semakan tidak sah"}), 400
     payer, received, decision = data["payer"], data["receipt_at"], data["decision"]
     # Email-only accounts use 19-digit synthetic CikguLaju IDs. They must
@@ -930,13 +897,8 @@ def admin_payment_review(payment_id):
     except ValueError:
         return jsonify({"error": "Masa resit tidak sah"}), 400
     try:
-        if decision == "approved" and stamp >= PRICE_SWITCH:
-            rows = _admin_payment_rows(conf, id=f"eq.{payment_id}", chat_id=f"eq.{payer}", limit=1)
-            if rows and float(rows[0]["amount"]) == 20 and rows[0].get("proof_web_path"):
-                if data.get("verified_early_transfer") is not True:
-                    return jsonify({"error": "Sahkan bahawa transaksi RM20 berlaku sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia."}),409
         result = _review_rakan(conf, payment_id, int(payer), uid, received, decision)
-    except (RuntimeError, ProfileUnavailable, PaymentConflict, ValueError, OSError, TypeError, KeyError):
+    except (RuntimeError, ValueError, OSError, TypeError):
         return jsonify({"error": "Keputusan belum dapat disahkan. Muat semula senarai dahulu."}), 503
     if result.get("status") == decision:
         return jsonify({"status": decision})

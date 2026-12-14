@@ -203,8 +203,7 @@
         link.textContent = "Buka resit PDF";
         proof.append(link);
       }
-      detailStatus.textContent = item.package + " · RM" + item.amount +
-        (item.verify_transfer_before_cutoff ? " · Sahkan transaksi RM20 berlaku sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia." : "");
+      detailStatus.textContent = item.package + " · RM" + item.amount;
       actions.hidden = !item.can_review;
     } catch (error) {
       if (ticket === receiptRevision) detailStatus.textContent = error.message;
@@ -213,8 +212,6 @@
 
   async function review(decision) {
     if (reviewing || !checked.checked || !selected?.can_review) return;
-    if (decision==="approved"&&selected.verify_transfer_before_cutoff&&
-        !window.confirm("Saya telah menyemak rekod penerima: bayaran RM20 dibuat sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia."))return;
     reviewing = true;
     syncActions();
     const item = selected;
@@ -222,7 +219,7 @@
     try {
       const response = await fetch(api + "/" + item.id + "/review", {...options,
         method:"POST", headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({payer:item.user_id, receipt_at:item.received, decision, ...(decision==="approved"&&item.verify_transfer_before_cutoff ? {verified_early_transfer:true} : {})})});
+        body:JSON.stringify({payer:item.user_id, receipt_at:item.received, decision})});
       const result = await response.json();
       if (!response.ok || result.status !== decision) throw Error(result.error || "Semakan belum dapat disahkan.");
       dialog.close();
