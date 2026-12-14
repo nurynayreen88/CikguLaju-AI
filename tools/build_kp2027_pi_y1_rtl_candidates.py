@@ -7,7 +7,7 @@ import tempfile
 from pathlib import Path
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT, WD_TABLE_DIRECTION, WD_CELL_VERTICAL_ALIGNMENT
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Mm, Pt, RGBColor
@@ -89,8 +89,31 @@ def render(row,path,teacher=None,*,house_order=False):
     node=OxmlElement("w:shd");node.set(qn("w:fill"),"F4F7FA");left._tc.get_or_add_tcPr().append(node)
     def fill(c,lines):
         for i,(v,b) in enumerate(lines):rtl_paragraph(c.paragraphs[0] if i==0 else c.add_paragraph(),v,b)
-    fill(right,[("ڤنديديقن اسلام",True),("تاهون ١",False),("تاجوق: "+row["title"],False),("کندوڠن: "+row["content_standard"]["text"],False)])
-    fill(left,[("معلومت ڤدڤ",True)]+[(label+": "+(teacher.get(key) or "______________"),False) for label,key in (("کلس","Kelas:"),("تاريخ","Tarikh:"),("ماس","Masa:"),("بيلڠن موريد","Bil. Murid:"))])
+    def meta(cell,label,value="", *, first=False, stop=65):
+        p=cell.paragraphs[0] if first else cell.add_paragraph()
+        rtl_paragraph(p,label+"\t:"+("\t"+value if value else ""),False,size=10)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(stop),WD_TAB_ALIGNMENT.RIGHT)
+        p.paragraph_format.tab_stops.add_tab_stop(Pt(stop+13),WD_TAB_ALIGNMENT.RIGHT)
+        p.paragraph_format.line_spacing=1.10
+        p.paragraph_format.space_after=Pt(1)
+    meta(right,"ماتا ڤلاجرن","ڤنديديقن اسلام",first=True)
+    meta(right,"تاهون","١")
+    meta(right,"تاجوق",row["title"])
+    meta(right,"کندوڠن",row["content_standard"]["text"])
+    h=left.paragraphs[0]
+    rtl_paragraph(h,"معلومت کلس",True,size=10)
+    h.paragraph_format.space_after=Pt(1)
+    day=""
+    if teacher.get("Tarikh:"):
+        from datetime import datetime
+        try:
+            index=datetime.strptime(teacher["Tarikh:"],"%d/%m/%Y").weekday()
+            day=("ايسنين","سلاسا","رابو","خميس","جمعة","سبتو","احد")[index]
+        except ValueError:
+            pass
+    for label,value in (("کلس",teacher.get("Kelas:")),("تاريخ",teacher.get("Tarikh:")),
+                        ("هاري",day),("ماس",teacher.get("Masa:")),("بيلڠن موريد",teacher.get("Bil. Murid:"))):
+        meta(left,label,value or "",stop=72)
     def add(label,lines):
         cells=t.add_row().cells
         for c,w in zip(cells,widths):c.width=Mm(w)
@@ -110,10 +133,9 @@ def render(row,path,teacher=None,*,house_order=False):
         value = row[k]
         if k == "reflection":
             manual = teacher.get("_reflection")
-            value = manual or value
             criterion = " ".join(row["success_criteria"].split())
-            if house_order and not manual and criterion and criterion not in " ".join(value.split()):
-                value += "\nکريتيريا کجاياءن: " + criterion
+            value = manual or (criterion + "\nبيلڠن موريد مڠواساءي: "
+                              "\nبيلڠن موريد بلوم مڠواساءي:     تيندقن سوسولن: بيمبيڠن مڠيکوت اکتيۏيتي ڤموليهن.")
         add(label,[(value,False)])
     for tr in t.rows:
         tr._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))
