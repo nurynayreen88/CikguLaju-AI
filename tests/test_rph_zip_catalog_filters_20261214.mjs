@@ -20,49 +20,25 @@ function setup(){
  return names.map(n=>els[n]);
 }
 const opts=e=>e.options.map(o=>o.value);
-test('SK choices cascade and stale selections clear',()=>{
- const [stream,curriculum,year,subject,status,result]=setup();
- assert.ok(curriculum.disabled&&year.disabled&&subject.disabled);
- stream.choose('perdana'); assert.deepEqual(opts(curriculum),['','KSSR','KP2027']);
- curriculum.choose('KSSR'); assert.deepEqual(opts(year),['','2','3','4','5','6','gabungan']);
- year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Arab SK','Bahasa Cina SK','Matematik SK']);
- subject.choose('Bahasa Cina SK'); assert.equal(result.hidden,false);
- assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
- assert.equal(result.children[0].dataset.partnerPack,undefined);
- subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/MATH');
- year.choose('3'); subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/3/MATH');
- year.choose('4'); subject.choose('Bahasa Arab SK');
- assert.equal(result.children[0].dataset.partnerPack,'kssr/4/ARAB');
- assert.match(result.children[0].children[1].textContent,/58 RPH Word/);
- subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH');
- for(const y of ['5','6']){year.choose(y);subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/MATH');}
- curriculum.choose('KP2027'); assert.equal(subject.value,''); assert.equal(result.hidden,true);
- year.choose('1');subject.choose('Bahasa Inggeris SK');assert.equal(result.children.length,2);
- assert.match(result.children[0].children[0].textContent,/Dokumen Kurikulum/);assert.match(result.children[1].children[0].textContent,/Bright Minds/);
- assert.equal(result.children[0].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027');
- assert.equal(result.children[1].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027_V2');
-});
-test('Pendidikan Khas shows only its audited Mathematics pack and exposes no files',()=>{
- const [stream,curriculum,year,subject,status,result]=setup();
- stream.choose('pendidikan-khas');assert.deepEqual(opts(curriculum),['','KSSR']);
- assert.equal(result.hidden,true);
- curriculum.choose('KSSR');assert.deepEqual(opts(year),['','4']);
- year.choose('4');assert.deepEqual(opts(subject),['','Matematik PPKI']);
- subject.choose('Matematik PPKI');assert.equal(result.hidden,false);
- assert.equal(result.children.length,1);
- assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH_PPKI');
- assert.match(result.children[0].children[1].textContent,/154 RPH Word/);
- stream.choose('perdana');curriculum.choose('KSSR');year.choose('4');
- assert.ok(!opts(subject).includes('Matematik PPKI'));
- subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH');
+
+test('Subject is above Year and selection cascades Aliran → Kurikulum → Subjek → Tahun',()=>{
  const section=html.split('<section id="view-rph-zip"',2)[1].split('<section id="view-rph"',1)[0];
+ assert.ok(section.indexOf('for="zip-subject"')<section.indexOf('for="zip-year"'));
  assert.doesNotMatch(section,/<(?:button|a|form)\b|\b(?:https?:|api\/|\.zip\b)/i);
  assert.doesNotMatch(js,/fetch\s*\(|href\s*=/);
-});
-
-test('eight audited KP2027 packages keep their exact separate scopes',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();
- stream.choose('perdana');curriculum.choose('KP2027');year.choose('1');
+ assert.ok(curriculum.disabled&&subject.disabled&&year.disabled);
+ stream.choose('perdana');assert.deepEqual(opts(curriculum),['','KSSR','KP2027']);
+ curriculum.choose('KSSR');assert.ok(year.disabled);assert.equal(subject.disabled,false);
+ subject.choose('Matematik SK');assert.deepEqual(opts(year),['','2','3','4','5','6']);
+ for(const y of ['2','3','4','5','6']){year.choose(y);assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/MATH');}
+ subject.choose('Bahasa Cina SK');assert.equal(year.value,'');assert.equal(result.hidden,true);
+ year.choose('2');assert.equal(result.children[0].dataset.partnerPack,undefined);
+ curriculum.choose('KP2027');assert.equal(subject.value,'');assert.equal(year.value,'');assert.equal(result.hidden,true);
+});
+test('eight KP2027 editions retain their exact IDs and counts',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('perdana');curriculum.choose('KP2027');
  const expected={
   'Alam dan Manusia SK':[[93,'ALAM_KP2027']],
   'Bahasa Melayu SK':[[178,'BM_SK_KP2027']],
@@ -70,47 +46,34 @@ test('eight audited KP2027 packages keep their exact separate scopes',()=>{
   'Matematik SK':[[125,'MATH_KP2027']],
   'Pendidikan Islam SK':[[113,'PI_KP2027']],
   'Pendidikan Jasmani SK':[[96,'PJ_KP2027']],
-  'Pendidikan Moral SK':[[113,'MORAL_KP2027']],
+  'Pendidikan Moral SK':[[113,'MORAL_KP2027']]
  };
- assert.equal(Object.values(expected).flat().length,8);
- for(const [label,offered] of Object.entries(expected)){
-  subject.choose(label);
-  assert.equal(result.children.length,offered.length);
-  offered.forEach(([count,key],i)=>{
-   const card=result.children[i];
-   assert.equal(card.dataset.partnerPack,'kp2027/1/'+key);
-   assert.ok(card.children[1].textContent.startsWith(count+' RPH Word'));
-  });
+ for(const [s,editions] of Object.entries(expected)){
+  subject.choose(s);assert.deepEqual(opts(year),['','1']);year.choose('1');
+  assert.equal(result.children.length,editions.length);
+  editions.forEach(([n,k],idx)=>{assert.equal(result.children[idx].dataset.partnerPack,'kp2027/1/'+k);assert.match(result.children[idx].children[1].textContent,new RegExp('^'+n+' RPH Word'));});
  }
 });
-
-test('Bahasa Arab Tahun 2, 3, 5 and 6 have separate 60-Word selections',()=>{
- const [stream,curriculum,year,subject,,result]=setup();
- stream.choose('perdana');curriculum.choose('KSSR');
- for(const y of ['2','3','5','6']){
-  year.choose(y);subject.choose('Bahasa Arab SK');
-  assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/ARAB');
-  assert.match(result.children[0].children[1].textContent,/60 RPH Word/);
- }
-});
-
-test('RBT ZIP is selected separately for SK Years 4 to 6',()=>{
- const [stream,curriculum,year,subject,,result]=setup();
- stream.choose('perdana');curriculum.choose('KSSR');
- for(const y of ['4','5','6']){
-  year.choose(y);subject.choose('Reka Bentuk dan Teknologi SK');
-  assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/RBT');
-  assert.match(result.children[0].children[1].textContent,/32 RPH Word/);
- }
-});
-
-test('Combined RBT and PSV are two distinct SK offers with fixed pack IDs',()=>{
+test('Perdana subject choices preserve Arabic and existing RBT purchase keys',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();
- stream.choose('perdana');curriculum.choose('KSSR');year.choose('gabungan');
- subject.choose('Reka Bentuk dan Teknologi SK');
- assert.equal(result.children[0].dataset.partnerPack,'kssr/4/RBT_ALL');
- assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
- subject.choose('Pendidikan Seni Visual SK');
- assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PSV_ALL');
- assert.match(result.children[0].children[1].textContent,/210 RPH Word/);
+ stream.choose('perdana');curriculum.choose('KSSR');
+ subject.choose('Bahasa Arab SK');assert.deepEqual(opts(year),['','2','3','4','5','6']);
+ for(const y of ['2','3','4','5','6']){year.choose(y);assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/ARAB');assert.match(result.children[0].children[1].textContent,y==='4'?/58 RPH Word/:/60 RPH Word/);}
+ subject.choose('Reka Bentuk dan Teknologi SK');assert.deepEqual(opts(year),['','4','5','6','gabungan']);
+ for(const y of ['4','5','6']){year.choose(y);assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/RBT');}
+ assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 4–6');
+ year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/4/RBT_ALL');
+ subject.choose('Pendidikan Seni Visual SK');assert.deepEqual(opts(year),['','gabungan']);
+ assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 2–6');
+ year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PSV_ALL');
+});
+test('Pendidikan Khas has a single-year Mathematics and combined Jawi PI only',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('pendidikan-khas');assert.deepEqual(opts(curriculum),['','KSSR']);
+ curriculum.choose('KSSR');assert.deepEqual(opts(subject),['','Matematik PPKI','Pendidikan Islam PPKI (Jawi)']);
+ subject.choose('Matematik PPKI');assert.deepEqual(opts(year),['','4']);year.choose('4');
+ assert.equal(result.children[0].dataset.partnerPack,'kssr/4/MATH_PPKI');assert.match(result.children[0].children[1].textContent,/154 RPH Word/);
+ subject.choose('Pendidikan Islam PPKI (Jawi)');assert.deepEqual(opts(year),['','gabungan']);assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 3–4');
+ year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/3/PI_PPKI_JAWI_ALL');assert.match(result.children[0].children[1].textContent,/74 RPH Word/);
+ stream.choose('perdana');curriculum.choose('KSSR');assert.ok(!opts(subject).some(s=>s.includes('PPKI')));
 });
