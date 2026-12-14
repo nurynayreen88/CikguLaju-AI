@@ -23,6 +23,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 from flask import Blueprint, g, jsonify, request, send_file
 
 from web import native_telegram_ppki_client as ppki
+from web import kssr_bcsk_t2_reviewed as bcsk
 from web import bm_y2_ordinary_release_20261206 as bm_release
 from web import bm_y3_ordinary_review_pilot_20261207 as bm_y3_pilot
 from web import bm_pkjr_catalogue_20261207 as bm_pkjr
@@ -61,6 +62,7 @@ SUBJECT_LABELS = {
     "RBT": "Reka Bentuk dan Teknologi",
     "ARAB": "Bahasa Arab",
     "MUZIK": "Pendidikan Muzik",
+    bcsk.SUBJECT: bcsk.LABEL,
     ppki.SUBJECT: "Pengurusan Kehidupan (PPKI)",
     ppki.ENGLISH_SUBJECT: ppki.ENGLISH_LABEL,
     ppki.MALAY_SUBJECT: ppki.MALAY_LABEL,
@@ -1033,6 +1035,19 @@ def create_blueprint():
                 "source": school.SOURCE, "year": year, "subject": subject, "unit": unit,
                 "lesson": pdp, "teacher": teacher,
             }, None
+        if subject == bcsk.SUBJECT:
+            from web.native_telegram_rph_client import NativeRPHUnavailable
+            if year not in bcsk.YEARS or component not in (None, ""):
+                return None, (jsonify({"error": "Bahasa Cina SK tersedia untuk Tahun 2 sahaja."}), 400)
+            if not bcsk.ready(year):
+                return None, (jsonify({"error": "Bahasa Cina SK Tahun 2 belum diterbitkan."}), 503)
+            try:
+                bcsk.selection(unit, token)
+            except NativeRPHUnavailable:
+                return None, (jsonify({"error": "Pilihan Unit/PdP Bahasa Cina SK tidak sah."}), 400)
+            return {"source": bcsk.SOURCE, "subject": subject, "year": year, "unit": unit,
+                    "lesson": token, "teacher": teacher, "status": "READY",
+                    "formats": ["word", "pdf"]}, None
         if subject == "RBT":
             if year not in (4,5,6) or component not in (None,""):
                 return None,(jsonify({"error":"RBT untuk Tahun 4–6 sahaja"}),400)
@@ -1230,6 +1245,7 @@ def create_blueprint():
                     else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else science_y23.SOURCE if selected.get("source") == science_y23.SOURCE
                     else "kssr-arab-sk-reviewed-word-master" if selected.get("source") == "kssr-arab-sk-reviewed-word-master"
+                    else bcsk.SOURCE if selected.get("source") == bcsk.SOURCE
                     else "telegram-native"),
                 "download_allowed": allowed, "access_status": access}
         # Preserve the existing JSON contract for English/BM/PI/other users.
@@ -1247,6 +1263,30 @@ def create_blueprint():
                 and selected.get("status") == "DRAF UNTUK SEMAKAN GURU"):
             result.update({"status": selected["status"], "formats": ["word", "pdf"]})
         return jsonify(result)
+
+    @bp.get("/api/rpt/2027/bcsk/2/<fmt>")
+    def bcsk_rpt_file(fmt):
+        account, error = _account()
+        if error is not None:
+            return error
+        if fmt not in bcsk.FORMATS:
+            return jsonify({"error": "Format RPT tidak sah."}), 404
+        if fmt == "word" and not _has_paid_access(account):
+            return jsonify({"error": "Akses berbayar diperlukan untuk RPT Word."}), 403
+        if not bcsk.ready(2):
+            return jsonify({"error": "RPT Bahasa Cina SK belum diterbitkan."}), 404
+        ext = bcsk.FORMATS[fmt]
+        typ = ("application/pdf" if fmt == "pdf" else
+               "application/vnd.openxmlformats-officedocument.wordprocessingml.document")
+        try:
+            body = bcsk.rpt_document(fmt)
+        except Exception:
+            return jsonify({"error": "Fail RPT Bahasa Cina SK tidak dapat disahkan."}), 503
+        response = send_file(body, mimetype=typ, download_name=f"RPT_Cadangan_Bahasa_Cina_SK_Tahun_2_2027.{ext}",
+                             as_attachment=True, conditional=False)
+        response.headers["Cache-Control"] = "private, no-store"
+        response.headers["X-Content-Type-Options"] = "nosniff"
+        return response
 
     @bp.get("/api/web/rph/pbd-context")
     def pbd_context():
@@ -1368,6 +1408,8 @@ def create_blueprint():
             elif selected.get("source") == "kssr-arab-sk-reviewed-word-master":
                 from web.kssr_arab_reviewed import document as arabic_document
                 document = arabic_document(selected, effective_fmt)
+            elif selected.get("source") == bcsk.SOURCE:
+                document = bcsk.document(selected, effective_fmt)
             elif selected.get("source") == "kssr-muzik-t2-t3-reviewed-files":
                 from web.kssr_muzik_reviewed import document as music_document
                 document = music_document(selected, effective_fmt)
@@ -1450,7 +1492,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
+        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,bcsk.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1463,7 +1505,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
+        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,bcsk.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
@@ -1530,6 +1572,7 @@ def create_blueprint():
                     else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else science_y23.SOURCE if selected.get("source") == science_y23.SOURCE
                     else "kssr-arab-sk-reviewed-word-master" if selected.get("source") == "kssr-arab-sk-reviewed-word-master"
+                    else bcsk.SOURCE if selected.get("source") == bcsk.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1677,6 +1720,7 @@ def create_blueprint():
                     else english_y5_web.SOURCE if selected.get("source") == english_y5_web.SOURCE
                     else science_y23.SOURCE if selected.get("source") == science_y23.SOURCE
                     else "kssr-arab-sk-reviewed-word-master" if selected.get("source") == "kssr-arab-sk-reviewed-word-master"
+                    else bcsk.SOURCE if selected.get("source") == bcsk.SOURCE
                     else "telegram-native")
         response.headers["X-RPH-Access-Mode"] = (
             "paid" if g.cikgulaju_rph_paid else "trial")
@@ -1743,6 +1787,26 @@ def create_blueprint():
 
     @bp.get("/api/web/rph/extra-materials")
     def extra_materials():
+        if request.args.get("subject") == bcsk.SUBJECT:
+            account, error = _account()
+            if error is not None:
+                return error
+            try:
+                year, _, unit, lesson, comp = _selection()
+                if year != 2 or comp is not None:
+                    raise ValueError("Invalid year or component")
+                bcsk.selection(unit, lesson)
+            except (ValueError, TypeError, bcsk.NativeRPHUnavailable):
+                return jsonify({"error": "Pilihan bahan Bahasa Cina SK tidak sah."}), 400
+            if not bcsk.ready(year):
+                return jsonify({"error": "Bahan Bahasa Cina SK belum diterbitkan."}), 404
+            entries = []
+            if _has_paid_access(account):
+                entries.append({"type":"rpt", "title":"RPT Bahasa Cina SK Tahun 2 (Cadangan, Word)",
+                                "url":"/api/rpt/2027/bcsk/2/word", "action":"Muat Turun"})
+            entries.append({"type":"rpt", "title":"RPT Bahasa Cina SK Tahun 2 (Cadangan, PDF)",
+                            "url":"/api/rpt/2027/bcsk/2/pdf", "action":"Muat Turun"})
+            return jsonify({"items": entries})
         error = materials_access_error()
         if error is not None:
             return error

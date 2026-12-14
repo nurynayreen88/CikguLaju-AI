@@ -1,23 +1,38 @@
 """Real Chromium mobile regression: RPT one click downloads, without viewer tab."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Thread
 import unittest
 from playwright.sync_api import sync_playwright
 
-HTML=(Path(__file__).resolve().parents[1]/"web_v1_static_preview"/"index.html").as_uri()
+WEB = Path(__file__).resolve().parents[1] / "web_v1_static_preview"
+
+
+class QuietStaticHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *_args):
+        pass
 
 class MobileRptDownloadTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.playwright=sync_playwright().start()
-        cls.browser=cls.playwright.chromium.launch(headless=True)
-    @classmethod
-    def tearDownClass(cls):
-        cls.browser.close()
-        cls.playwright.stop()
+        # The application uses history.pushState with /menu routes.
+        # Test against an HTTP origin, not the null origin of a file URL.
+        handler = partial(QuietStaticHandler, directory=str(WEB))
+        server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+        cls.addClassCleanup(server.server_close)
+        worker = Thread(target=server.serve_forever, daemon=True)
+        worker.start()
+        cls.addClassCleanup(worker.join)
+        cls.addClassCleanup(server.shutdown)
+        cls.html = f"http://127.0.0.1:{server.server_port}/index.html"
+        cls.playwright = sync_playwright().start()
+        cls.addClassCleanup(cls.playwright.stop)
+        cls.browser = cls.playwright.chromium.launch(headless=True)
+        cls.addClassCleanup(cls.browser.close)
 
-    @staticmethod
-    def prepare(page, *,allowed=True, ready=True):
-        page.goto(HTML,wait_until="domcontentloaded")
+    def prepare(self, page, *,allowed=True, ready=True):
+        page.goto(self.html,wait_until="domcontentloaded")
         return page.evaluate("""async ({allowed, ready}) => {
           document.querySelector('main.panel').hidden=true;
           document.querySelector('#workspace').hidden=false;
@@ -51,7 +66,7 @@ class MobileRptDownloadTests(unittest.TestCase):
     def test_sjkc_rph_stays_in_rph_and_rpt_uses_its_own_menu(self):
         page=self.browser.new_page(viewport={"width":360,"height":840},has_touch=True)
         try:
-            page.goto(HTML,wait_until="domcontentloaded")
+            page.goto(self.html,wait_until="domcontentloaded")
             page.evaluate("""async () => {
                 document.querySelector('main.panel').hidden=true;
                 document.querySelector('#workspace').hidden=false;
@@ -100,7 +115,7 @@ class MobileRptDownloadTests(unittest.TestCase):
     def test_released_sjkc_year_two_opens_rph_units(self):
         page = self.browser.new_page(viewport={"width": 360, "height": 840}, has_touch=True)
         try:
-            page.goto(HTML, wait_until="domcontentloaded")
+            page.goto(self.html, wait_until="domcontentloaded")
             page.evaluate("""() => {
                 document.querySelector('main.panel').hidden = true;
                 document.querySelector('#workspace').hidden = false;
@@ -307,7 +322,7 @@ class MobileRptDownloadTests(unittest.TestCase):
                         target:link.getAttribute("target"),
                         trusted:event.isTrusted
                     };
-                    event.preventDefault(); // prevent file:// navigation in the test
+                    event.preventDefault(); // inspect the native click without fetching a fixture PDF
                 });
             }""")
             page.locator("#rpt-download-mobile").click()
