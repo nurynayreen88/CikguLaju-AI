@@ -4993,7 +4993,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   const partnerKey = {
     "KSSR/4/Matematik PPKI/":"MATH_PPKI",
     "KSSR/gabungan/Pendidikan Muzik SK/Tahun 2–6":"MUZIK_SK_ALL",
-    "KSSR/gabungan/Pengurusan Kehidupan PPKI/Tahun 2–6":"PK_PPKI_ALL",
+    "KSSR/gabungan-2-4/Pengurusan Kehidupan PPKI/Tahun 2–4":"PK_PPKI_T2_T4",
+    "KSSR/gabungan-5-6/Pengurusan Kehidupan PPKI/Tahun 5–6":"PK_PPKI_T5_T6",
+    "KSSR/gabungan-asal/Pengurusan Kehidupan PPKI/Tahun 2–6":"PK_PPKI_ALL",
     "KSSR/gabungan/Pendidikan Islam PPKI (Jawi)/Tahun 3–4":"PI_PPKI_JAWI_ALL",
     "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
     "KSSR/gabungan/Pendidikan Seni Visual SK/Tahun 2–6":"PSV_ALL",
@@ -5029,10 +5031,14 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   }
   const khasPacks = [["KSSR",4,"Matematik PPKI","",154],
     ["KSSR","gabungan","Pendidikan Islam PPKI (Jawi)","Tahun 3–4",74],
-    ["KSSR","gabungan","Pengurusan Kehidupan PPKI","Tahun 2–6",375]];
+    ["KSSR","gabungan-2-4","Pengurusan Kehidupan PPKI","Tahun 2–4",222],
+    ["KSSR","gabungan-5-6","Pengurusan Kehidupan PPKI","Tahun 5–6",153],
+    ["KSSR","gabungan-asal","Pengurusan Kehidupan PPKI","Tahun 2–6",375]];
   const filtered = () => stream.value==="perdana" ? packs : stream.value==="pendidikan-khas" ? khasPacks : [];
   const byCurriculum = () => filtered().filter(p=>p[0]===curriculum.value);
   const bySubject = () => byCurriculum().filter(p=>p[2]===subject.value);
+  const isBundle = y => typeof y === "string" && y.startsWith("gabungan");
+  const bundleAnchors = {RBT_ALL:4,PSV_ALL:2,PI_PPKI_JAWI_ALL:3,PK_PPKI_ALL:2,MUZIK_SK_ALL:2,PK_PPKI_T2_T4:2,PK_PPKI_T5_T6:5};
   function showResults() {
     const matching = bySubject().filter(p=>String(p[1])===year.value);
     result.replaceChildren();
@@ -5045,9 +5051,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       const card=document.createElement("article");
       card.className="zip-audited-pack";
       const pack=partnerKey[[c,y,s,edition].join("/")];
-      if(pack)card.dataset.partnerPack=[c.toLowerCase(),pack==="RBT_ALL"?4:pack==="PSV_ALL"?2:pack==="PI_PPKI_JAWI_ALL"?3:(pack==="PK_PPKI_ALL"||pack==="MUZIK_SK_ALL")?2:y,pack].join("/");
+      if(pack)card.dataset.partnerPack=[c.toLowerCase(),bundleAnchors[pack]??y,pack].join("/");
       const heading=document.createElement("h3");
-      heading.textContent=y==="gabungan"?s+" · "+edition:s+" Tahun "+y+(edition ? " · "+edition : "");
+      heading.textContent=isBundle(y)?s+" · "+edition+(y==="gabungan-asal"?" (Pakej Asal)":""):s+" Tahun "+y+(edition ? " · "+edition : "");
       const copy=document.createElement("p");
       copy.textContent=n+" RPH Word dalam satu ZIP · Dalam semakan";
       copy.dataset.packSummary="true";
@@ -5057,10 +5063,13 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   }
   function changeSubject() {
     const options=bySubject();
-    const years=unique(options.map(p=>p[1])).sort((a,b)=>(a==="gabungan"?99:a)-(b==="gabungan"?99:b));
+    const years=unique(options.map(p=>p[1])).sort((a,b)=>(isBundle(a)?99:a)-(isBundle(b)?99:b));
     setOptions(year,subject.value?"Pilih Tahun":"Pilih Subjek dahulu",years);
-    const bundle=options.find(p=>p[1]==="gabungan");
-    for (const opt of year.options) if (opt.value) opt.textContent=opt.value==="gabungan"?"Pakej Gabungan · "+bundle[3]:"Tahun "+opt.value;
+    for (const opt of year.options) {
+      if (!opt.value) continue;
+      const item=options.find(p=>String(p[1])===opt.value);
+      opt.textContent=opt.value==="gabungan-asal"?"Tahun 2–6 · Pembeli pakej asal":isBundle(opt.value)?"Pakej Gabungan · "+item[3]:"Tahun "+opt.value;
+    }
     showResults();
   }
   function changeCurriculum() {
