@@ -106,6 +106,10 @@ def preview():
     return response
 
 
+from web.public_material_samples import bp as public_material_samples_bp
+app.register_blueprint(public_material_samples_bp)
+
+
 @app.get("/contoh-rph.pdf")
 def public_rph_sample_pdf():
     return send_file(PREVIEW.with_name("CikguLaju_Contoh_RPH.pdf"),

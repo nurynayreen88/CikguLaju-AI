@@ -664,6 +664,19 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .landing-grid article{padding:14px 15px;border:1px solid #d5e8e0;border-radius:14px;background:#fff;min-width:0}
 .landing-grid h3{margin:5px 0;font-size:1rem;color:#173f37;line-height:1.35}
 .landing-grid p{margin:0;font-size:.89rem;color:#3b5f56;line-height:1.45}
+
+.public-samples{margin:26px 0;color:#123b33}
+.public-samples h2{font-size:1.28rem;margin:0 0 6px}
+.public-samples p{margin:0 0 12px;color:#3b5f56}
+.sample-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sample-grid.sample-grid-transisi{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sample-grid figure{margin:0;min-width:0;background:#fff;border:1px solid #d5e8e0;border-radius:14px;overflow:hidden}
+.sample-grid a{display:flex;align-items:center;justify-content:center;aspect-ratio:6/5;background:#eaf3f8;padding:8px}
+.sample-grid a:focus-visible{outline:3px solid #a95811;outline-offset:-3px}
+.sample-grid img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.sample-grid figcaption{font-size:.89rem;font-weight:700;line-height:1.4;padding:10px 12px;color:#173f37}
+.transisi-samples{margin:16px 0}.transisi-samples summary{cursor:pointer;font-weight:700;color:#135b4f;padding:8px 0}
+@media(max-width:620px){.sample-grid,.sample-grid.sample-grid-transisi{grid-template-columns:minmax(0,1fr)}}
 .landing-page #pilihan-log-masuk{scroll-margin-top:16px}
 @media(max-width:620px){.landing-hero{grid-template-columns:minmax(0,1fr);gap:18px}.landing-flow{display:none}.landing-intro h1{max-width:21ch}}
 @media(max-width:380px){.landing-hero{padding:16px;border-radius:16px}.landing-grid{grid-template-columns:minmax(0,1fr)}.landing-actions a{flex:1 0 100%}}
@@ -700,6 +713,16 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <article><span class="landing-tag">02 · RUJUKAN</span><h3>Bahan PdP</h3><p>Buku teks, buku aktiviti dan audio mengikut subjek serta ketersediaan.</p></article>
   <article><span class="landing-tag">03 · AKTIVITI</span><h3>Transisi Tahun 1</h3><p>Aktiviti dan RPH Transisi Tahun 1, serta cadangan selepas tamat sukatan.</p></article>
   <article><span class="landing-tag">04 · PENGURUSAN</span><h3>Urus kerja guru</h3><p>Jadual waktu, rekod PBD dan pengurusan tugas mengikut akses akaun.</p></article>
+ </div>
+</section>
+
+<section class="public-samples" aria-labelledby="public-samples-heading">
+ <h2 id="public-samples-heading">Contoh RPH dan lembaran Transisi</h2>
+ <p>Pratonton berwatermark. Tekan gambar untuk besarkan.</p>
+ <div class="sample-grid">
+  <figure><a href="/assets/contoh-bahan/rph-english-tahun-2.webp" aria-label="Besarkan contoh Bahasa Inggeris Tahun 2 · At the Beach"><img src="/assets/contoh-bahan/rph-english-tahun-2.webp" width="720" height="1018" alt="RPH Bahasa Inggeris Tahun 2, topik At the Beach, dengan tera air CikguLaju" loading="lazy" decoding="async"></a><figcaption>Bahasa Inggeris Tahun 2 · At the Beach</figcaption></figure>
+  <figure><a href="/assets/contoh-bahan/transisi-corak-mei.webp" aria-label="Besarkan contoh Matematik · Corak di Meja Mei"><img src="/assets/contoh-bahan/transisi-corak-mei.webp" width="1250" height="1061" alt="Contoh RPH dan lembaran Matematik Transisi, Corak di Meja Mei, dengan tera air CikguLaju" loading="lazy" decoding="async"></a><figcaption>Matematik · Corak di Meja Mei</figcaption></figure>
+  <figure><a href="/assets/contoh-bahan/transisi-gambar-taman.webp" aria-label="Besarkan contoh Alam dan Manusia · Cantum Gambar Taman"><img src="/assets/contoh-bahan/transisi-gambar-taman.webp" width="1250" height="1061" alt="Contoh RPH dan lembaran Alam dan Manusia Transisi, Cantum Gambar Taman, dengan tera air CikguLaju" loading="lazy" decoding="async"></a><figcaption>Alam dan Manusia · Cantum Gambar Taman</figcaption></figure>
  </div>
 </section>
 
@@ -1239,6 +1262,14 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
    <div id="transisi-panel-package" class="transisi-panel-actions"></div>
   </div>
  </div>
+ <details class="transisi-samples">
+  <summary>Lihat contoh RPH dan lembaran Transisi</summary>
+  <p class="notice">Pratonton sahaja. Tekan gambar untuk besarkan.</p>
+  <div class="sample-grid sample-grid-transisi">
+  <figure><a href="/assets/contoh-bahan/transisi-corak-mei.webp" aria-label="Besarkan contoh Matematik · Corak di Meja Mei"><img src="/assets/contoh-bahan/transisi-corak-mei.webp" width="1250" height="1061" alt="Contoh RPH dan lembaran Matematik Transisi, Corak di Meja Mei, dengan tera air CikguLaju" loading="lazy" decoding="async"></a><figcaption>Matematik · Corak di Meja Mei</figcaption></figure>
+  <figure><a href="/assets/contoh-bahan/transisi-gambar-taman.webp" aria-label="Besarkan contoh Alam dan Manusia · Cantum Gambar Taman"><img src="/assets/contoh-bahan/transisi-gambar-taman.webp" width="1250" height="1061" alt="Contoh RPH dan lembaran Alam dan Manusia Transisi, Cantum Gambar Taman, dengan tera air CikguLaju" loading="lazy" decoding="async"></a><figcaption>Alam dan Manusia · Cantum Gambar Taman</figcaption></figure>
+  </div>
+ </details>
  <section id="transisi-zip-bottom" class="transisi-panel-card" aria-labelledby="transisi-zip-heading">
   <h3 id="transisi-zip-heading" tabindex="-1">ZIP Transisi</h3>
   <div id="transisi-zip-content" aria-live="polite"></div>
