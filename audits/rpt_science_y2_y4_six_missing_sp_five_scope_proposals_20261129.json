@@ -1,0 +1,322 @@
+{
+  "status": "UNALLOCATED_SCOPE_PROPOSALS_ONLY",
+  "coverage": [
+    {
+      "year": 2,
+      "reference_codes": 64,
+      "catalogue_codes": 61,
+      "missing_codes": [
+        "3.1.4",
+        "3.1.5",
+        "3.1.6"
+      ],
+      "source_blob": "57257df0220e0d1a43738a25ba14197286bb679e",
+      "source_candidate_count": 2
+    },
+    {
+      "year": 3,
+      "reference_codes": 60,
+      "catalogue_codes": 57,
+      "missing_codes": [
+        "3.2.5",
+        "3.3.3",
+        "3.3.4"
+      ],
+      "source_blob": "49b86cc3db24578c1e16361219168e9e49154707",
+      "source_candidate_count": 3
+    },
+    {
+      "year": 4,
+      "reference_codes": 91,
+      "catalogue_codes": 91,
+      "missing_codes": [],
+      "source_blob": "e2a7553c8af8f8b84e52ed3dbe9df22de29b8b55",
+      "source_candidate_count": 0
+    }
+  ],
+  "notes": "Six reference SP not represented by catalogue codes. Five possible teaching scopes, not five approved PdP; may be integrated into existing lessons after duration review. Source text inherited from extracted DSKP candidates, visual verification pending. One existing SP10.1.6 text hold remains. No runtime or RPT changes.",
+  "records": [
+    {
+      "year": 2,
+      "codes": [
+        "3.1.4",
+        "3.1.5"
+      ],
+      "title": "Ciri yang diwarisi",
+      "objective": "Memerihalkan pewarisan ciri dan memberi tiga contoh ciri yang boleh diwarisi.",
+      "criterion": "Murid menyatakan bahawa ciri boleh diwarisi daripada ibu, bapa atau keturunan dan memberi tiga contoh ciri.",
+      "phases": {
+        "engagement": "Guru paparkan ilustrasi keluarga fiksyen dengan variasi ciri rambut dan mata.",
+        "exploration": "Murid teliti kad ciri keluarga fiksyen dan cari persamaan serta perbezaan tanpa meneka pertalian keluarga sebenar.",
+        "explanation": "Guru jelaskan sesetengah ciri dipengaruhi pewarisan; persamaan tidak membuktikan hubungan keturunan dan ciri anak tidak semestinya sama dengan ibu bapa.",
+        "elaboration": "Murid pilih tiga contoh ciri daripada kad dan bina ayat tentang pewarisan menggunakan watak fiksyen.",
+        "evaluation": "Murid nyatakan maksud pewarisan dan tiga contoh yang sesuai; guru semak penerangan."
+      },
+      "support": {
+        "bbm": "Ilustrasi keluarga fiksyen, kad ciri",
+        "pak21": "Padanan dan perbincangan pasangan",
+        "emk": "Hormat kepelbagaian dan privasi",
+        "pemulihan": "Padankan dua contoh kepada kad gambar.",
+        "pengayaan": "Jelaskan mengapa ciri tidak membuktikan pertalian keluarga."
+      },
+      "closure": "Guru rumus bahawa ciri boleh diwarisi dan setiap individu unik.",
+      "dskp": [
+        {
+          "code": "3.1.4",
+          "printed_page": 46,
+          "sk": "3.1 Pembiakan dan tumbesaran manusia",
+          "sp": "Memerihalkan bahawa anak mewarisi ciri daripada ibu, bapa atau keturunan."
+        },
+        {
+          "code": "3.1.5",
+          "printed_page": 46,
+          "sk": "3.1 Pembiakan dan tumbesaran manusia",
+          "sp": "Memberi contoh ciri yang diwarisi oleh anak daripada ibu bapa atau keturunan seperti warna kulit, warna mata dan jenis rambut."
+        }
+      ],
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan ilustrasi keluarga fiksyen dengan variasi ciri rambut dan mata.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti kad ciri keluarga fiksyen dan cari persamaan serta perbezaan tanpa meneka pertalian keluarga sebenar."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru jelaskan sesetengah ciri dipengaruhi pewarisan; persamaan tidak membuktikan hubungan keturunan dan ciri anak tidak semestinya sama dengan ibu bapa."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid pilih tiga contoh ciri daripada kad dan bina ayat tentang pewarisan menggunakan watak fiksyen."
+          }
+        ],
+        "penilaian": "Murid nyatakan maksud pewarisan dan tiga contoh yang sesuai; guru semak penerangan.",
+        "penutup": "Guru rumus bahawa ciri boleh diwarisi dan setiap individu unik."
+      },
+      "native_id": null,
+      "minutes": null,
+      "rpt_dates": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "codes": [
+        "3.1.6"
+      ],
+      "title": "Komunikasi tentang tumbesaran dan pewarisan",
+      "objective": "Menjelaskan pemerhatian tentang tumbesaran dan pewarisan melalui lakaran atau penerangan lisan.",
+      "criterion": "Murid menghasilkan satu lakaran atau penerangan yang menyatakan dua perubahan tumbesaran dan satu contoh pewarisan.",
+      "phases": {
+        "engagement": "Guru tunjuk dua ilustrasi watak fiksyen pada usia berbeza.",
+        "exploration": "Murid teliti siri gambar dan jadual data fiksyen; asingkan perubahan mengikut usia daripada contoh ciri diwarisi.",
+        "explanation": "Guru modelkan cara melabel pemerhatian dan membezakan tumbesaran daripada pewarisan.",
+        "elaboration": "Murid menghasilkan poster kecil atau rakaman lisan tentang watak fiksyen menggunakan bukti yang disediakan.",
+        "evaluation": "Guru semak dua perubahan tumbesaran dan satu contoh pewarisan berdasarkan rubrik ringkas."
+      },
+      "support": {
+        "bbm": "Siri gambar, jadual data fiksyen, kertas dan pensel",
+        "pak21": "Galeri pembelajaran",
+        "emk": "Komunikasi, privasi dan ketelitian",
+        "pemulihan": "Gunakan templat tiga ruang dengan gambar berpandu.",
+        "pengayaan": "Banding dua watak menggunakan data tanpa membuat kesimpulan tentang keluarga sebenar."
+      },
+      "closure": "Murid rumus perbezaan antara tumbesaran dan pewarisan.",
+      "dskp": [
+        {
+          "code": "3.1.6",
+          "printed_page": 47,
+          "sk": "3.1 Pembiakan dan tumbesaran manusia",
+          "sp": "Menjelaskan pemerhatian tentang tumbesaran dan pewarisan melalui lakaran, TMK, penulisan atau lisan."
+        }
+      ],
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk dua ilustrasi watak fiksyen pada usia berbeza.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti siri gambar dan jadual data fiksyen; asingkan perubahan mengikut usia daripada contoh ciri diwarisi."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru modelkan cara melabel pemerhatian dan membezakan tumbesaran daripada pewarisan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid menghasilkan poster kecil atau rakaman lisan tentang watak fiksyen menggunakan bukti yang disediakan."
+          }
+        ],
+        "penilaian": "Guru semak dua perubahan tumbesaran dan satu contoh pewarisan berdasarkan rubrik ringkas.",
+        "penutup": "Murid rumus perbezaan antara tumbesaran dan pewarisan."
+      },
+      "native_id": null,
+      "minutes": null,
+      "rpt_dates": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "codes": [
+        "3.2.5"
+      ],
+      "title": "Komunikasi tentang kelas makanan",
+      "objective": "Menjelaskan pemerhatian tentang kelas makanan melalui hasil komunikasi kreatif.",
+      "criterion": "Murid menghasilkan bahan komunikasi yang mengandungi sekurang-kurangnya empat padanan makanan dengan kelasnya secara beralasan.",
+      "phases": {
+        "engagement": "Guru paparkan dua menu rekaan dan tanya cara menyampaikan maklumat kelas makanan.",
+        "exploration": "Murid rujuk kad kandungan makanan dan kumpulkan contoh mengikut kelas dominan; bincang bahawa satu makanan boleh mengandungi lebih daripada satu kelas.",
+        "explanation": "Guru modelkan carta yang membezakan contoh makanan, kelas dan fungsi secara ringkas.",
+        "elaboration": "Murid cipta infografik atau persembahan lisan yang menerangkan empat contoh berdasarkan kad data.",
+        "evaluation": "Guru nilai ketepatan empat padanan, alasan dan kejelasan komunikasi."
+      },
+      "support": {
+        "bbm": "Kad maklumat makanan, kertas poster, alat tulis",
+        "pak21": "Galeri pembelajaran",
+        "emk": "Kesihatan dan komunikasi",
+        "pemulihan": "Gunakan kad pilihan kelas dan carta separa lengkap.",
+        "pengayaan": "Terangkan satu contoh makanan yang mengandungi lebih daripada satu kelas."
+      },
+      "closure": "Murid berkongsi satu padanan dan sebabnya.",
+      "dskp": [
+        {
+          "code": "3.2.5",
+          "printed_page": 55,
+          "sk": "3.2 Kelas Makanan",
+          "sp": "Menjelaskan pemerhatian tentang kelas makanan menerusi lakaran, TMK, penulisan atau lisan secara kreatif."
+        }
+      ],
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan dua menu rekaan dan tanya cara menyampaikan maklumat kelas makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid rujuk kad kandungan makanan dan kumpulkan contoh mengikut kelas dominan; bincang bahawa satu makanan boleh mengandungi lebih daripada satu kelas."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru modelkan carta yang membezakan contoh makanan, kelas dan fungsi secara ringkas."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid cipta infografik atau persembahan lisan yang menerangkan empat contoh berdasarkan kad data."
+          }
+        ],
+        "penilaian": "Guru nilai ketepatan empat padanan, alasan dan kejelasan komunikasi.",
+        "penutup": "Murid berkongsi satu padanan dan sebabnya."
+      },
+      "native_id": null,
+      "minutes": null,
+      "rpt_dates": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "codes": [
+        "3.3.3"
+      ],
+      "title": "Makanan tercerna yang tidak diperlukan oleh badan",
+      "objective": "Merumuskan apa yang berlaku kepada bahan makanan yang tidak diperlukan selepas pencernaan.",
+      "criterion": "Murid membezakan penyerapan nutrien daripada penyingkiran sisa dan menyatakan bahawa sisa disingkirkan melalui dubur.",
+      "phases": {
+        "engagement": "Guru tunjuk rajah ringkas saluran pencernaan dan tanya apa berlaku kepada sisa yang tidak diperlukan.",
+        "exploration": "Murid teliti kad proses penyerapan dan penyingkiran sisa serta padankan kepada rajah.",
+        "explanation": "Guru jelaskan nutrien diserap ke dalam badan, manakala sisa tidak tercerna dan bahan yang tidak diserap membentuk najis yang disingkirkan melalui dubur.",
+        "elaboration": "Murid bina carta dua laluan: nutrien diserap dan sisa disingkirkan; beri penerangan berdasarkan rajah.",
+        "evaluation": "Murid melabel dua laluan dengan tepat dan merumuskan proses penyingkiran sisa."
+      },
+      "support": {
+        "bbm": "Rajah saluran pencernaan, kad proses, carta alir",
+        "pak21": "Peta alir pasangan",
+        "emk": "Kesihatan dan ketepatan istilah",
+        "pemulihan": "Gunakan carta dengan anak panah dan label pilihan.",
+        "pengayaan": "Terangkan peranan usus besar dalam penyerapan air secara ringkas."
+      },
+      "closure": "Guru tegaskan perbezaan antara penyerapan nutrien dan penyingkiran sisa.",
+      "dskp": [
+        {
+          "code": "3.3.3",
+          "printed_page": 56,
+          "sk": "3.3 Pencernaan",
+          "sp": "Merumus tentang makanan tercerna yang tidak diperlukan oleh badan."
+        }
+      ],
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk rajah ringkas saluran pencernaan dan tanya apa berlaku kepada sisa yang tidak diperlukan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti kad proses penyerapan dan penyingkiran sisa serta padankan kepada rajah."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru jelaskan nutrien diserap ke dalam badan, manakala sisa tidak tercerna dan bahan yang tidak diserap membentuk najis yang disingkirkan melalui dubur."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid bina carta dua laluan: nutrien diserap dan sisa disingkirkan; beri penerangan berdasarkan rajah."
+          }
+        ],
+        "penilaian": "Murid melabel dua laluan dengan tepat dan merumuskan proses penyingkiran sisa.",
+        "penutup": "Guru tegaskan perbezaan antara penyerapan nutrien dan penyingkiran sisa."
+      },
+      "native_id": null,
+      "minutes": null,
+      "rpt_dates": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "codes": [
+        "3.3.4"
+      ],
+      "title": "Komunikasi tentang pencernaan",
+      "objective": "Menjelaskan pemerhatian tentang pencernaan melalui lakaran atau penerangan kreatif.",
+      "criterion": "Murid menghasilkan satu rajah atau penerangan dengan urutan laluan makanan yang tepat dan dua penerangan proses.",
+      "phases": {
+        "engagement": "Guru paparkan rajah tanpa label dan minta murid memilih cara menerangkan perjalanan makanan.",
+        "exploration": "Murid teliti rajah rujukan dan kad fungsi bahagian utama saluran pencernaan.",
+        "explanation": "Guru modelkan lakaran beranak panah serta penerangan ringkas tentang pemecahan makanan, penyerapan dan penyingkiran.",
+        "elaboration": "Murid menghasilkan komik ringkas, lakaran atau persembahan lisan tentang perjalanan makanan.",
+        "evaluation": "Guru semak urutan laluan dan dua penerangan proses menggunakan rubrik ketepatan dan kejelasan."
+      },
+      "support": {
+        "bbm": "Rajah berlabel, kad fungsi, templat komik",
+        "pak21": "Pembentangan kreatif",
+        "emk": "Komunikasi dan kesihatan",
+        "pemulihan": "Gunakan rajah separa lengkap dan ayat berpandu.",
+        "pengayaan": "Bezakan fungsi dua bahagian saluran pencernaan dalam penerangan."
+      },
+      "closure": "Murid menyatakan satu perkara yang dipelajari tentang pencernaan.",
+      "dskp": [
+        {
+          "code": "3.3.4",
+          "printed_page": 56,
+          "sk": "3.3 Pencernaan",
+          "sp": "Menjelaskan pemerhatian tentang pencernaan menerusi lakaran, TMK, penulisan atau lisan secara kreatif."
+        }
+      ],
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan rajah tanpa label dan minta murid memilih cara menerangkan perjalanan makanan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid teliti rajah rujukan dan kad fungsi bahagian utama saluran pencernaan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru modelkan lakaran beranak panah serta penerangan ringkas tentang pemecahan makanan, penyerapan dan penyingkiran."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid menghasilkan komik ringkas, lakaran atau persembahan lisan tentang perjalanan makanan."
+          }
+        ],
+        "penilaian": "Guru semak urutan laluan dan dua penerangan proses menggunakan rubrik ketepatan dan kejelasan.",
+        "penutup": "Murid menyatakan satu perkara yang dipelajari tentang pencernaan."
+      },
+      "native_id": null,
+      "minutes": null,
+      "rpt_dates": null,
+      "ready": false
+    }
+  ]
+}

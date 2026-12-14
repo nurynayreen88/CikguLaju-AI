@@ -1,0 +1,771 @@
+{
+  "status": "DRAFT_CLOSURE_OVERLAY_REVIEW_REQUIRED",
+  "source_path": "audits/rph_science_y2_y4_167_ordinary_5p_sync_proposals_20261128.json",
+  "source_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+  "source_commit": "7d031c4d397e100f0bd598137d2e570677add9dd",
+  "year": 4,
+  "total": 69,
+  "policy": "Use only where original closure is absent, generic or inconsistent after individual review. Preserve verified original closures. No production approval or source overwrite.",
+  "records": [
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-001",
+      "unit": "u3ad6e37021e9f56ab1f76f55",
+      "sp_codes": [
+        "10.1.1"
+      ],
+      "criterion": "Tiga label tepat pada sekurang-kurangnya dua model.",
+      "proposed_closure": "Murid menunjukkan kedudukan beban, fulkrum dan daya pada dua model tuas. Guru membetulkan label berdasarkan titik sokongan dan arah daya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-002",
+      "unit": "u3ad6e37021e9f56ab1f76f55",
+      "sp_codes": [
+        "10.1.2"
+      ],
+      "criterion": "Tiga bacaan perbandingan dan satu rumusan yang selaras dengan data.",
+      "proposed_closure": "Murid merumus hubungan jarak beban dari fulkrum dengan daya berdasarkan tiga bacaan. Guru menegaskan perbandingan dibuat dengan keadaan lain dikekalkan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-003",
+      "unit": "u3ad6e37021e9f56ab1f76f55",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "criterion": "Rajah berlabel fulkrum, beban dan daya serta tiga pemerhatian tepat.",
+      "proposed_closure": "Murid menerangkan tiga pemerhatian menggunakan rajah tuas berlabel. Guru menyemak kedudukan fulkrum, beban dan daya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-004",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "sp_codes": [
+        "10.2.1"
+      ],
+      "criterion": "Enam padanan tepat dan dua fungsi.",
+      "proposed_closure": "Murid memadankan enam contoh mesin ringkas dan menerangkan dua kegunaan. Guru membetulkan pengelasan berdasarkan fungsi mekanisme.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-005",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "sp_codes": [
+        "10.2.2"
+      ],
+      "criterion": "Model atau demonstrasi menggabungkan dua mesin ringkas yang berfungsi dan murid jelaskan peranan setiap satu.",
+      "proposed_closure": "Murid menunjukkan cara dua mesin ringkas bekerjasama dalam model. Guru membincangkan peranan setiap mekanisme berdasarkan hasil demonstrasi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-006",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "sp_codes": [
+        "10.2.3"
+      ],
+      "criterion": "Murid menyatakan mesin kompleks menggabungkan dua atau lebih mesin ringkas serta mengenal pasti dua komponen pada satu contoh.",
+      "proposed_closure": "Murid menyatakan maksud mesin kompleks dan menunjukkan dua mesin ringkas pada satu contoh. Guru mengukuhkan konsep gabungan mekanisme.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-007",
+      "unit": "u7cdf3e4f5877f205bc4da8e8",
+      "sp_codes": [
+        "10.2.4"
+      ],
+      "criterion": "Hasil kerja membezakan kedua-dua kategori serta melabel sekurang-kurangnya tiga komponen atau fungsi dengan tepat.",
+      "proposed_closure": "Murid membandingkan hasil lakaran mesin ringkas dan kompleks sambil menerangkan tiga komponen atau fungsi. Guru menyemak perbezaan kedua-dua kategori.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-008",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "criterion": "Murid menyatakan dua perubahan yang diperhatikan dan bahawa tumbuhan bergerak balas terhadap rangsangan.",
+      "proposed_closure": "Murid berkongsi dua perubahan tumbuhan daripada bahan pemerhatian. Guru merumuskan bahawa tumbuhan bergerak balas terhadap rangsangan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-009",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "sp_codes": [
+        "4.1.2"
+      ],
+      "criterion": "Empat padanan bahagian tumbuhan dan rangsangan tepat berdasarkan sumber.",
+      "proposed_closure": "Murid menyemak empat padanan bahagian tumbuhan dengan rangsangan. Guru mengaitkan setiap padanan dengan contoh yang diperhatikan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-010",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "criterion": "Murid menyatakan pemboleh ubah yang diubah dan satu kesimpulan berdasarkan rekod pemerhatian sebenar.",
+      "proposed_closure": "Murid menyatakan pemboleh ubah yang diubah dan kesimpulan berdasarkan rekod sebenar. Jika data belum mencukupi, guru menetapkan pemerhatian susulan tanpa mengesahkan ramalan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-011",
+      "unit": "u0482f26b6e7a12a48d17b4ee",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga catatan perubahan, bahagian dan rangsangan yang berkaitan.",
+      "proposed_closure": "Murid menerangkan tiga catatan perubahan, bahagian tumbuhan dan rangsangan. Guru menyemak kesesuaian label dengan bukti yang digunakan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-012",
+      "unit": "ue987f0aec323582df74cbe52",
+      "sp_codes": [
+        "4.2.1"
+      ],
+      "criterion": "Murid menyatakan tumbuhan hijau membuat makanannya sendiri melalui proses fotosintesis.",
+      "proposed_closure": "Murid menyatakan bahawa tumbuhan hijau membuat makanan sendiri melalui fotosintesis. Guru membetulkan tanggapan bahawa makanan diperoleh terus daripada tanah.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-013",
+      "unit": "ue987f0aec323582df74cbe52",
+      "sp_codes": [
+        "4.2.2"
+      ],
+      "criterion": "Murid mengenal pasti cahaya, air, karbon dioksida dan klorofil dalam rajah.",
+      "proposed_closure": "Murid menyebut cahaya, air, karbon dioksida dan klorofil sambil menunjuk rajah. Guru mengukuhkan empat keperluan fotosintesis.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-014",
+      "unit": "ue987f0aec323582df74cbe52",
+      "sp_codes": [
+        "4.2.3"
+      ],
+      "criterion": "Murid menyatakan makanan berupa gula dan oksigen sebagai hasil proses.",
+      "proposed_closure": "Murid menamakan gula dan oksigen sebagai hasil fotosintesis. Guru mengaitkan gula dengan makanan yang dihasilkan tumbuhan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-015",
+      "unit": "ue987f0aec323582df74cbe52",
+      "sp_codes": [
+        "4.2.4"
+      ],
+      "criterion": "Murid memberikan dua kepentingan dengan alasan berkaitan makanan dan oksigen.",
+      "proposed_closure": "Murid menerangkan kepentingan makanan dan oksigen yang berkaitan dengan fotosintesis. Guru merumuskan peranan tumbuhan kepada hidupan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-016",
+      "unit": "ue987f0aec323582df74cbe52",
+      "sp_codes": [
+        "4.2.5"
+      ],
+      "criterion": "Hasil murid mempunyai empat keperluan, dua hasil dan satu pernyataan fungsi fotosintesis yang betul.",
+      "proposed_closure": "Murid menyemak empat keperluan dan dua hasil pada rajah fotosintesis serta menerangkan fungsinya. Guru membetulkan arah dan label yang tersilap.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-017",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "criterion": "Dua pemerhatian dan satu kesimpulan tepat.",
+      "proposed_closure": "Murid berkongsi dua pemerhatian laluan cahaya. Guru mengukuhkan kesimpulan bahawa cahaya bergerak lurus dalam medium seragam berdasarkan demonstrasi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-019",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "criterion": "Murid merekod sekurang-kurangnya dua perbandingan saiz dan dua bentuk bayang-bayang serta membuat rumusan berdasarkan bukti.",
+      "proposed_closure": "Murid membandingkan dua saiz dan dua bentuk bayang daripada rekod ujian. Guru mengaitkan rumusan dengan faktor yang diubah.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-020",
+      "unit": "u2ae0ae6548b867b93a7e0b36",
+      "sp_codes": [
+        "5.1.4"
+      ],
+      "criterion": "Murid menghasilkan rajah laluan cahaya serta tiga catatan yang konsisten dengan bukti.",
+      "proposed_closure": "Murid menerangkan rajah laluan cahaya dan tiga catatan eksperimen. Guru menyemak keselarasan lakaran dengan kedudukan sumber, halangan dan skrin.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-021",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "sp_codes": [
+        "5.2.1"
+      ],
+      "criterion": "Murid menyatakan cahaya dipantulkan oleh cermin dan merekod dua kedudukan tompok cahaya.",
+      "proposed_closure": "Murid menunjukkan dua kedudukan tompok cahaya selepas pantulan. Guru merumuskan bahawa cermin boleh memantulkan cahaya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-022",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "sp_codes": [
+        "5.2.2"
+      ],
+      "criterion": "Murid padankan tiga alat dengan fungsi pantulan dan terangkan bagaimana pantulan membantu pengguna.",
+      "proposed_closure": "Murid menamakan tiga alat yang menggunakan pantulan dan menerangkan satu fungsi setiap alat. Guru membetulkan kaitan fungsi dengan pantulan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-023",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "sp_codes": [
+        "5.2.3"
+      ],
+      "criterion": "Murid melukis sinar tuju dan sinar pantulan dengan anak panah, titik pantulan dan arah yang munasabah pada dua rajah.",
+      "proposed_closure": "Murid menyemak anak panah sinar tuju dan sinar pantulan pada dua rajah. Guru mengukuhkan titik pantulan dan arah perjalanan cahaya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-024",
+      "unit": "uddf022ccb4f4db84ec90abbd",
+      "sp_codes": [
+        "5.2.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga pemerhatian dan satu lakaran laluan sinar yang tepat.",
+      "proposed_closure": "Murid berkongsi tiga pemerhatian pantulan dan menunjukkan laluan sinar pada lakaran. Guru membetulkan label berdasarkan demonstrasi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-025",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "sp_codes": [
+        "5.3.1"
+      ],
+      "criterion": "Nyatakan pembiasan dan dua perubahan rupa objek yang diperhatikan.",
+      "proposed_closure": "Murid menyatakan pembiasan dan menerangkan dua perubahan rupa objek daripada media. Guru mengaitkan perubahan arah cahaya dengan peralihan medium.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-026",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "sp_codes": [
+        "5.3.2"
+      ],
+      "criterion": "Dua catatan perubahan rupa objek dan penerangan pembiasan yang tepat.",
+      "proposed_closure": "Murid membandingkan dua lakaran rupa objek sebelum dan selepas diperhatikan melalui medium berlainan. Guru merumuskan pembiasan berdasarkan bukti.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-078",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "sp_codes": [
+        "5.3.3"
+      ],
+      "criterion": "Nyatakan cahaya putih terurai kepada spektrum warna dan kaitkan dengan titisan air.",
+      "proposed_closure": "Murid menyebut warna yang diperhatikan dan menerangkan bagaimana titisan air boleh menguraikan cahaya putih. Guru mengukuhkan peranan pembiasan dan pantulan dalaman dalam pembentukan pelangi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-079",
+      "unit": "uc1e6c936e20b1393ee00a36c",
+      "sp_codes": [
+        "5.3.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga catatan berasaskan bukti dan satu lakaran yang sesuai.",
+      "proposed_closure": "Murid menerangkan tiga catatan pembiasan sambil menunjukkan lakaran berlabel medium. Guru menyemak kesepadanan rajah dengan pemerhatian.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-027",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "sp_codes": [
+        "9.2.1"
+      ],
+      "criterion": "Murid menunjukkan kedua-dua gerakan serentak dan menamakan paksi serta orbit.",
+      "proposed_closure": "Murid menunjukkan putaran Bumi pada paksi sambil model bergerak mengelilingi Matahari. Guru membezakan paksi daripada orbit.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-028",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "sp_codes": [
+        "9.2.2"
+      ],
+      "criterion": "Nyatakan putaran dari barat ke timur kira-kira 24 jam dan peredaran kira-kira 365¼ hari; kedua-duanya lawan jam dilihat dari atas kutub utara.",
+      "proposed_closure": "Murid memadankan tempoh kira-kira 24 jam dan 365¼ hari dengan dua gerakan Bumi. Guru menyemak arah lawan jam apabila dilihat dari atas kutub utara.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-029",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "sp_codes": [
+        "9.2.3"
+      ],
+      "criterion": "Murid menunjukkan kawasan siang dan malam pada model serta menjelaskan perubahan arah atau panjang bayang berdasarkan demonstrasi.",
+      "proposed_closure": "Murid menunjukkan kawasan siang dan malam pada model serta menerangkan perubahan bayang. Guru mengaitkan kedua-dua fenomena dengan putaran Bumi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-030",
+      "unit": "ue6d7b6cd56f1025d00b44638",
+      "sp_codes": [
+        "9.2.4"
+      ],
+      "criterion": "Hasil mempunyai dua gerakan, arah dengan titik pandangan, tempoh dan satu kesan putaran yang betul.",
+      "proposed_closure": "Murid menyemak rajah dua gerakan Bumi, tempoh dan arah dari sudut pandangan yang dinyatakan. Guru meminta satu kesan putaran berdasarkan demonstrasi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-031",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "criterion": "Dua pemerhatian getaran dan satu rumusan hubungan getaran dengan bunyi.",
+      "proposed_closure": "Murid berkongsi dua contoh objek bergetar yang menghasilkan bunyi. Guru merumuskan hubungan getaran dengan penghasilan bunyi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-032",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "criterion": "Murid merekod pendengaran dari sekurang-kurangnya empat arah dan membuat rumusan.",
+      "proposed_closure": "Murid membandingkan catatan pendengaran dari empat arah. Guru merumuskan penyebaran bunyi ke semua arah berdasarkan pemerhatian.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-034",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "criterion": "Murid kelaskan enam situasi dan jelaskan dua alasan berdasarkan fungsi, kelantangan atau tempoh.",
+      "proposed_closure": "Murid memilih contoh bunyi berfaedah dan memudaratkan daripada enam situasi. Guru membincangkan bagaimana fungsi, kelantangan dan tempoh mempengaruhi kesannya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-035",
+      "unit": "uaa5925ca025fe6582b1c6189",
+      "sp_codes": [
+        "6.1.5"
+      ],
+      "criterion": "Tiga cadangan praktikal dengan satu sebab bagi setiap cadangan.",
+      "proposed_closure": "Murid mencadangkan tiga cara mengurangkan pencemaran bunyi bersama alasan. Guru memilih tindakan yang praktikal dan selamat untuk diamalkan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-036",
+      "unit": "u6a1031d240be65fc05053830",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "criterion": "Murid menyatakan tenaga ialah keupayaan melakukan kerja dan mengenal pasti dua contoh.",
+      "proposed_closure": "Murid menyatakan maksud tenaga dan dua contoh penggunaannya. Guru mengaitkan tenaga dengan keupayaan melakukan kerja.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-037",
+      "unit": "u6a1031d240be65fc05053830",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "criterion": "Empat padanan sumber dengan contoh penggunaan yang tepat.",
+      "proposed_closure": "Murid menyemak empat padanan sumber tenaga dengan kegunaan. Guru membezakan sumber daripada bentuk tenaga yang dihasilkan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-038",
+      "unit": "u6a1031d240be65fc05053830",
+      "sp_codes": [
+        "7.1.3"
+      ],
+      "criterion": "Murid padankan sekurang-kurangnya lima bentuk tenaga dengan contoh yang sesuai.",
+      "proposed_closure": "Murid menyebut lima bentuk tenaga berserta contoh. Guru membetulkan kekeliruan antara tenaga cahaya, haba, bunyi dan bentuk lain yang dibincangkan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-039",
+      "unit": "u6a1031d240be65fc05053830",
+      "sp_codes": [
+        "7.1.4"
+      ],
+      "criterion": "Tiga rantai perubahan dengan bentuk awal dan akhir yang tepat.",
+      "proposed_closure": "Murid menerangkan tiga rantai perubahan tenaga dengan menyebut bentuk awal dan akhir. Guru menyemak urutan berdasarkan fungsi peralatan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-040",
+      "unit": "u6a1031d240be65fc05053830",
+      "sp_codes": [
+        "7.1.5"
+      ],
+      "criterion": "Murid beri satu rumusan tepat dan dua contoh perubahan tanpa menyatakan tenaga hilang begitu sahaja.",
+      "proposed_closure": "Murid menggunakan dua contoh perubahan tenaga untuk menerangkan prinsip keabadian tenaga. Guru menegaskan tenaga berubah bentuk dan tidak hilang begitu sahaja.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-041",
+      "unit": "u6a1031d240be65fc05053830",
+      "sp_codes": [
+        "7.1.6"
+      ],
+      "criterion": "Hasil murid membezakan sumber dan bentuk serta memaparkan tiga contoh atau rantai tenaga tepat.",
+      "proposed_closure": "Murid menerangkan tiga contoh pada hasil kerja sambil membezakan sumber dengan bentuk tenaga. Guru menyemak hubungan dalam setiap rantai.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-042",
+      "unit": "u9b4f1a90be3123725197ed8a",
+      "sp_codes": [
+        "7.2.1"
+      ],
+      "criterion": "Lima daripada enam pengelasan tepat.",
+      "proposed_closure": "Murid mengelaskan enam sumber tenaga mengikut kebolehbaharuan. Guru mengukuhkan perbezaan berdasarkan kadar sumber dapat diganti secara semula jadi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-043",
+      "unit": "u9b4f1a90be3123725197ed8a",
+      "sp_codes": [
+        "7.2.2"
+      ],
+      "criterion": "Murid menyatakan tiga tindakan sesuai dan satu sebab setiap tindakan.",
+      "proposed_closure": "Murid memilih tiga tindakan penggunaan tenaga secara berhemah dan memberikan sebab. Guru mengaitkan tindakan dengan pengurangan pembaziran.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-044",
+      "unit": "u9b4f1a90be3123725197ed8a",
+      "sp_codes": [
+        "7.2.3"
+      ],
+      "criterion": "Hasil murid memaparkan sekurang-kurangnya tiga contoh setiap kategori serta satu perbezaan tepat.",
+      "proposed_closure": "Murid berkongsi tiga contoh bagi setiap kategori sumber tenaga dan menerangkan satu perbezaan. Guru menyemak alasan berdasarkan kebolehbaharuan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-045",
+      "unit": "u98c3ff16bdad337f9d163bd5",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "criterion": "Empat padanan objek, bahan dan sumber asas tepat.",
+      "proposed_closure": "Murid menyemak empat rantai objek, bahan dan sumber asas. Guru mengukuhkan perbezaan antara bahan yang digunakan dan sumber asalnya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-047",
+      "unit": "u98c3ff16bdad337f9d163bd5",
+      "sp_codes": [
+        "8.1.3"
+      ],
+      "criterion": "Tiga rantai sumber-bahan-objek yang tepat dalam hasil bergambar atau lisan.",
+      "proposed_closure": "Murid menunjukkan tiga rantai sumber-bahan-objek dalam hasil komunikasi. Guru membetulkan pautan yang tidak sepadan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-049",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "sp_codes": [
+        "8.2.2"
+      ],
+      "criterion": "Model bekas pelindung kertas memenuhi ujian percikan air ringan dan murid menerangkan dua pilihan bahan.",
+      "proposed_closure": "Murid menerangkan keputusan ujian percikan air pada model pelindung kertas dan dua sebab pemilihan bahan. Guru meminta penambahbaikan berdasarkan hasil ujian.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-050",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "sp_codes": [
+        "8.2.3"
+      ],
+      "criterion": "Murid mengaitkan dua sifat bahan dengan keperluan objek dan memberi alasan berasaskan ujian atau kad fakta.",
+      "proposed_closure": "Murid memilih dua sifat bahan yang sesuai dengan fungsi objek dan menerangkan alasan. Guru mengaitkan pilihan dengan bukti ujian atau kad fakta.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-051",
+      "unit": "u84120b91c5a44737fdc6f01e",
+      "sp_codes": [
+        "8.2.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga catatan sifat, contoh bahan dan bukti ujian yang sepadan.",
+      "proposed_closure": "Murid berkongsi tiga catatan sifat, bahan dan bukti ujian. Guru menyemak bahawa setiap sifat disokong pemerhatian.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-052",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "criterion": "Murid merekod arah jatuhan dua objek dan menyatakan tarikan graviti ke arah Bumi.",
+      "proposed_closure": "Murid menerangkan arah jatuhan dua objek. Guru merumuskan bahawa graviti menarik objek ke arah Bumi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-053",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "sp_codes": [
+        "9.1.2"
+      ],
+      "criterion": "Murid memberi dua contoh objek kekal pada kedudukan dan menerangkan graviti bersama sokongan apabila sesuai.",
+      "proposed_closure": "Murid memberi dua contoh objek kekal pada kedudukannya dan menerangkan peranan graviti serta permukaan sokongan apabila berkaitan. Guru membetulkan tanggapan bahawa graviti menghalang semua pergerakan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-054",
+      "unit": "u22ff6928803c69c31f833ec1",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "criterion": "Hasil mengandungi tiga catatan berasaskan demonstrasi dan satu rajah arah tarikan yang tepat.",
+      "proposed_closure": "Murid berkongsi tiga catatan demonstrasi dan menunjukkan arah tarikan graviti pada rajah. Guru menyemak anak panah menghala ke arah Bumi.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-055",
+      "unit": "u4f152d78897006d55f31a040",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "criterion": "Murid melabel hidung, trakea dan peparu pada rajah dengan tepat.",
+      "proposed_closure": "Murid menunjuk hidung, trakea dan peparu pada rajah pernafasan. Guru membetulkan label sebelum rajah disimpan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-056",
+      "unit": "u4f152d78897006d55f31a040",
+      "sp_codes": [
+        "2.1.2"
+      ],
+      "criterion": "Murid menyusun laluan udara melalui hidung, trakea dan peparu serta menyatakan oksigen masuk ke darah dan karbon dioksida berpindah dari darah ke peparu.",
+      "proposed_closure": "Murid menelusuri laluan udara pada rajah serta menerangkan oksigen masuk ke darah dan karbon dioksida berpindah dari darah ke peparu. Guru menyemak kedua-dua arah pertukaran gas.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-058",
+      "unit": "u4f152d78897006d55f31a040",
+      "sp_codes": [
+        "2.1.4"
+      ],
+      "criterion": "Murid merekod dada mengembang ketika menarik nafas dan mengempis ketika menghembus nafas berdasarkan pemerhatian biasa.",
+      "proposed_closure": "Murid menerangkan dada mengembang ketika menarik nafas dan mengempis ketika menghembus nafas. Guru mengaitkan pemerhatian dengan arah pergerakan udara.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-059",
+      "unit": "u4f152d78897006d55f31a040",
+      "sp_codes": [
+        "2.1.5"
+      ],
+      "criterion": "Murid merekod dua kadar daripada pemerhatian atau data contoh dan merumuskan kaitan aktiviti dengan kadar pernafasan.",
+      "proposed_closure": "Murid membandingkan dua bacaan kadar pernafasan dan menerangkan kesan jenis aktiviti. Guru menegaskan rumusan berdasarkan data tanpa memaksa murid melakukan aktiviti berat.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-060",
+      "unit": "u4f152d78897006d55f31a040",
+      "sp_codes": [
+        "2.1.6"
+      ],
+      "criterion": "Hasil murid menunjukkan laluan udara, pergerakan dada dan satu dapatan kadar pernafasan dengan label tepat.",
+      "proposed_closure": "Murid menunjukkan laluan udara, pergerakan dada dan satu dapatan kadar pernafasan pada hasil kerja. Guru menyemak label serta ketepatan penerangan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-061",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "sp_codes": [
+        "2.2.1"
+      ],
+      "criterion": "Murid menyatakan kedua-dua definisi dan mengelaskan tiga contoh sisa dengan betul.",
+      "proposed_closure": "Murid membezakan perkumuhan daripada penyahtinjaan dan mengelaskan tiga contoh sisa. Guru menegaskan perbezaan antara sisa metabolik dan najis.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-062",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "sp_codes": [
+        "2.2.2"
+      ],
+      "criterion": "Murid memadankan ginjal dengan air kencing, kulit dengan peluh dan peparu dengan karbon dioksida serta wap air.",
+      "proposed_closure": "Murid memadankan ginjal dengan air kencing, kulit dengan peluh dan peparu dengan karbon dioksida serta wap air. Guru membetulkan padanan organ dan hasil.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-064",
+      "unit": "uebaab7a1ad33766c70aa652b",
+      "sp_codes": [
+        "2.2.4"
+      ],
+      "criterion": "Hasil murid menunjukkan tiga padanan organ-hasil dan satu penerangan penyahtinjaan yang tepat.",
+      "proposed_closure": "Murid menyemak tiga padanan organ-hasil dan menerangkan penyahtinjaan. Guru mengukuhkan perbezaan antara kedua-dua proses penyingkiran sisa.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-065",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "sp_codes": [
+        "2.3.1"
+      ],
+      "criterion": "Murid menyatakan hubungan rangsangan, organ deria dan gerak balas serta memberi dua contoh.",
+      "proposed_closure": "Murid menerangkan urutan rangsangan, organ deria dan gerak balas melalui dua contoh. Guru mengukuhkan hubungan antara ketiga-tiganya.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-066",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "sp_codes": [
+        "2.3.2"
+      ],
+      "criterion": "Tiga contoh dengan rangsangan, organ deria dan gerak balas yang munasabah.",
+      "proposed_closure": "Murid berkongsi tiga contoh gerak balas harian dengan menyatakan rangsangan dan organ deria. Guru menyemak hubungan sebab dan gerak balas.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-068",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "sp_codes": [
+        "2.3.4"
+      ],
+      "criterion": "Murid menyatakan tiga tabiat dan menerangkan kesan setiap tabiat terhadap perhatian, deria atau gerak balas.",
+      "proposed_closure": "Murid menyatakan tiga tabiat yang mengganggu gerak balas berserta kesannya. Guru membincangkan satu pilihan amalan yang lebih selamat bagi setiap tabiat.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-069",
+      "unit": "uea268474f6bf087ef291b1c9",
+      "sp_codes": [
+        "2.3.5"
+      ],
+      "criterion": "Hasil murid memaparkan tiga urutan rangsangan, organ deria dan gerak balas berdasarkan pemerhatian atau media berlabel.",
+      "proposed_closure": "Murid menerangkan tiga urutan rangsangan, organ deria dan gerak balas daripada hasil kerja. Guru mengaitkan gerak balas dengan keselamatan harian.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-070",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "criterion": "Murid memadankan peparu, insang, kulit lembap dan spirakel dengan contoh haiwan yang tepat.",
+      "proposed_closure": "Murid menyemak empat padanan haiwan dengan peparu, insang, kulit lembap atau spirakel. Guru membetulkan pengelasan berdasarkan rajah rujukan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-072",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "criterion": "Murid menyatakan dua cara pernafasan katak dewasa, melalui peparu dan kulit lembap, serta membuat rumusan.",
+      "proposed_closure": "Murid menerangkan dua cara pernafasan katak dewasa melalui peparu dan kulit lembap. Guru merumuskan bahawa sesetengah haiwan mempunyai lebih daripada satu cara pernafasan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-073",
+      "unit": "u1298bbda2eb96e2b85314209",
+      "sp_codes": [
+        "3.1.4"
+      ],
+      "criterion": "Hasil murid mengandungi tiga contoh haiwan dengan organ atau struktur pernafasan yang tepat dan satu penerangan berdasarkan sumber.",
+      "proposed_closure": "Murid berkongsi tiga contoh haiwan dan organ atau struktur pernafasannya. Guru meminta satu penerangan fungsi berdasarkan sumber yang digunakan.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-074",
+      "unit": "uebff043f8e995a13a17ec0c9",
+      "sp_codes": [
+        "3.2.1"
+      ],
+      "criterion": "Murid menyatakan vertebrata mempunyai tulang belakang manakala invertebrata tidak mempunyai tulang belakang serta memadankan dua rajah.",
+      "proposed_closure": "Murid membezakan vertebrata dan invertebrata berdasarkan kewujudan tulang belakang serta menunjukkan dua padanan rajah. Guru membetulkan contoh yang tersilap.",
+      "ready": false
+    },
+    {
+      "year": 4,
+      "lesson_id": "SCI-Y4-PDP-077",
+      "unit": "uebff043f8e995a13a17ec0c9",
+      "sp_codes": [
+        "3.2.4"
+      ],
+      "criterion": "Hasil murid mengandungi lima kumpulan, satu contoh dan satu ciri yang tepat bagi setiap kumpulan.",
+      "proposed_closure": "Murid menyemak lima kumpulan vertebrata, contoh dan ciri masing-masing. Guru menegaskan pengelasan berdasarkan ciri yang dapat disokong oleh rujukan.",
+      "ready": false
+    }
+  ],
+  "release": false
+}
