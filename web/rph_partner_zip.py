@@ -111,6 +111,10 @@ UNIT_ZIPS = {
 }
 
 BUNDLE_PINS = {
+    ("kssr", "2", "PK_PPKI_T2_T4"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-4-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_2_hingga_4_Word.zip", 222, 8026494,
+        "fcc64cb58c3984aa2efdb14d14e9813d81ed749798c76c5ea86ee4e33f7f4e12", "db27642c0bd85c485d9d5468ca46eda0-2"),
+    ("kssr", "5", "PK_PPKI_T5_T6"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-5-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_5_hingga_6_Word.zip", 153, 5524797,
+        "e886ae53d47e9de63866070b8a312d7e66e5f9eb95bcf819d8a23b45f9da425b", "c17018b7a3944d310bd28e46467af434-1"),
     ("kssr", "2", "MUZIK_SK_ALL"): ("kssr-pendidikan-muzik-sk-tahun-2-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pendidikan_Muzik_SK_Tahun_2_hingga_6_Word.zip", 175, 6308477,
         "845eee0244c2f4406c312595e91e9cdb51d4768170a8bce9f64d2c1d26f1f12a", "ac709dbc76435a469e0b18423c8d6a54-2"),
     ("kssr", "2", "PK_PPKI_ALL"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_2_hingga_6_Word.zip", 375, 13551269,
@@ -480,5 +484,5 @@ def make_blueprint():
         except (ValueError, OSError, TypeError, AttributeError, KeyError):
             return jsonify(error="ZIP Word belum dapat disediakan. Sila cuba semula."), 503
     from web.rph_zip_sales import make_sales_blueprint
-    bp.register_blueprint(make_sales_blueprint(PACKS, pack_ready, _signed, retired=frozenset(RBT_YEARS), layout_pack=_layout_pack))
+    bp.register_blueprint(make_sales_blueprint(PACKS, pack_ready, _signed, retired=frozenset(RBT_YEARS) | {("kssr", "2", "PK_PPKI_ALL")}, layout_pack=_layout_pack))
     return bp
