@@ -297,6 +297,19 @@ def make_sales_blueprint(packs, pack_ready, sign):
         gate(admin=True)
         return jsonify(available=True)
 
+    @bp.get(PREFIX+"/admin/queue")
+    def admin_queue():
+        conf,_=gate(admin=True)
+        status=request.args.get("status","pending")
+        page=request.args.get("page","0")
+        if status not in ("pending","approved","rejected") or not re.fullmatch(r"[0-9]{1,4}",page):
+            abort(400)
+        rows=_rest(conf,TABLE,"GET",{"select":"id,set_key,order_code","status":"eq."+status,
+              "order":"submitted_at."+("asc" if status=="pending" else "desc")+",id.asc",
+              "offset":str(int(page)*20),"limit":"21"})
+        return jsonify(entries=[{f:row[f] for f in ("id","set_key","order_code")} for row in rows[:20]],
+                       more=len(rows)>20)
+
     @bp.get(PREFIX+"/admin")
     def admin():
         conf,_=gate(admin=True)
@@ -382,5 +395,7 @@ def make_sales_blueprint(packs, pack_ready, sign):
             abort(400)
         if len(_rest(conf,TABLE,"PATCH",{"id":f"eq.{oid}","status":"eq.pending","select":"id"},patch))!=1:
             raise Conflict()
+        if request.headers.get("Accept") == "application/json":
+            return jsonify(status=patch["status"])
         return redirect(PREFIX+"/admin",code=303)
     return bp
