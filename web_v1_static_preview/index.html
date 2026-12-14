@@ -1302,10 +1302,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   <p class="school-picker-empty" role="status" hidden>Tiada subjek sepadan.</p>
  </div>
 </div>
-<section id="partner-word-zip" hidden aria-label="ZIP Word untuk Rakan Pembangun">
- <button type="button" disabled>Muat turun semua RPH Word (ZIP)</button>
- <p class="notice" role="status" aria-live="polite"></p>
-</section>
 <button type="button" id="rph-variant-rpt" hidden>Buka RPT 2027</button>
 <button type="button" id="kp2027-bm-legacy-switch" hidden>Bank asal (RPH 5P)</button>
 <label for="kp2027-pilot-group" id="kp2027-pilot-group-label" hidden>Kumpulan</label><select id="kp2027-pilot-group" hidden disabled><option value="" disabled selected>Pilih Kumpulan A / B</option><option value="A">Kumpulan A</option><option value="B">Kumpulan B</option></select>
@@ -4985,7 +4981,21 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ["KP2027",1,"Pendidikan Moral SK","",113]
   ];
   // A new standalone download appears only for sets that passed the archive audit.
-  const partnerKey = {"KSSR/2/Matematik SK": "MATH", "KSSR/3/Matematik SK": "MATH", "KSSR/4/Matematik SK": "MATH"};
+  const partnerKey = {
+    "KSSR/2/Matematik SK/":"MATH",
+    "KSSR/3/Matematik SK/":"MATH",
+    "KSSR/4/Matematik SK/":"MATH",
+    "KSSR/5/Matematik SK/":"MATH",
+    "KSSR/6/Matematik SK/":"MATH",
+    "KP2027/1/Alam dan Manusia SK/":"ALAM_KP2027",
+    "KP2027/1/Bahasa Melayu SK/Bank Tema":"BM_SK_KP2027",
+    "KP2027/1/Bahasa Inggeris SK/Berpandukan Dokumen Kurikulum":"ENGLISH_SK_KP2027",
+    "KP2027/1/Bahasa Inggeris SK/Bright Minds":"ENGLISH_SK_KP2027_V2",
+    "KP2027/1/Matematik SK/":"MATH_KP2027",
+    "KP2027/1/Pendidikan Islam SK/":"PI_KP2027",
+    "KP2027/1/Pendidikan Jasmani SK/":"PJ_KP2027",
+    "KP2027/1/Pendidikan Moral SK/":"MORAL_KP2027"
+  };
   const [stream,curriculum,year,subject,status,result] = ["zip-stream","zip-curriculum","zip-year","zip-subject","zip-catalog-status","zip-catalog-result"].map(id=>document.getElementById(id));
   if (![stream,curriculum,year,subject,status,result].every(Boolean)) return;
   const unique = list => [...new Set(list)];
@@ -5008,7 +5018,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     for (const [c,y,s,edition,n] of matching) {
       const card=document.createElement("article");
       card.className="zip-audited-pack";
-      const pack=partnerKey[[c,y,s].join("/")];
+      const pack=partnerKey[[c,y,s,edition].join("/")];
       if(pack)card.dataset.partnerPack=[c.toLowerCase(),y,pack].join("/");
       const heading=document.createElement("h3");
       heading.textContent=s+" Tahun "+y+(edition ? " · "+edition : "");
