@@ -1,0 +1,38 @@
+name: Science 197 rebased RPT identity and five scope print QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/rpt_science_y2_y4_197_rebased_order_proposal_20261129.json'
+      - 'audits/rpt_science_y2_y4_six_missing_sp_five_scope_proposals_20261129.json'
+      - 'tools/audit_science_rpt_rebased_scope_print_20261129.py'
+      - '.github/workflows/science-rpt-rebased-scope-print-20261129.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 514f562b95867b8f6954d169b9397a3c2af2e144
+          path: historical_rpt
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install python-docx 'PyMuPDF==1.24.14' 'reportlab==4.2.5'
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer
+      - run: PYTHONPATH=. python tools/audit_science_rpt_native_crosswalk_20261129.py --historical-root historical_rpt --out qa_science_rpt_crosswalk
+      - run: PYTHONPATH=. python tools/audit_science_rpt_rebased_scope_print_20261129.py --crosswalk qa_science_rpt_crosswalk/crosswalk.json --out qa_science_rebased_scope_print
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: science-197-rebased-rpt-five-scope-draft-qa
+          path: qa_science_rebased_scope_print/
+          retention-days: 7
