@@ -1,0 +1,1013 @@
+{
+  "schema_version": 1,
+  "subject": "Bahasa Cina SJKC",
+  "year": 1,
+  "curriculum": "KP2027",
+  "textbook": {
+    "title": "语航家",
+    "isbn": "978-629-476-272-5",
+    "publisher": "The Malaya Press Sdn. Bhd.",
+    "edition": "Cetakan Pertama 2026",
+    "drive_file_id": "1GoKFwPoRjIJkp---tmk3KPjn9leGwE5S",
+    "sha256": "a7549d41e898fb8bad1b03d3aeeebddc70a3fce2a425618a6c4d879c5e3c35f3",
+    "pdf_pages": 71,
+    "printed_pages": 130,
+    "ad_pdf_page": 27,
+    "reordered_pdf_page": 21,
+    "reference_pages": [
+      128,
+      129,
+      130
+    ]
+  },
+  "dk": {
+    "title": "Dokumen Kurikulum Bahasa Cina Sekolah Jenis Kebangsaan (Cina) Tahun 1",
+    "isbn": "978-967-420-804-2",
+    "pdf_pages": 82,
+    "source_url": "https://bpk.moe.gov.my/kurikulum/kp2027/dokumen-kurikulum/sekolah-rendah/tahun-1/530-bahasa-cina-sjk-tahun-1/file",
+    "drive_file_id": "1p8jlQLHv3UWilWf5xFbtukgjp-ofTiYu",
+    "sha256": "f3e54a6ca04bf365bf7069d665782f0fd669e7b49ce989dcb8bcf5dbc749cdc8"
+  },
+  "allocation": {
+    "weekly_periods": 12,
+    "source": "https://hansard.parlimen.gov.my/hansard/dewan-rakyat/2026-11-26?search=undefined",
+    "annual_allocation_verified": false,
+    "pdps_are_candidates": true,
+    "official_pppbt_verified": false
+  },
+  "units": [
+    {
+      "index": 1,
+      "title": "新的开始",
+      "printed_start": 1,
+      "printed_end": 3,
+      "lesson_count": 3
+    },
+    {
+      "index": 2,
+      "title": "生活中的韵母",
+      "printed_start": 4,
+      "printed_end": 7,
+      "lesson_count": 3
+    },
+    {
+      "index": 3,
+      "title": "声母小镇",
+      "printed_start": 8,
+      "printed_end": 17,
+      "lesson_count": 9
+    },
+    {
+      "index": 4,
+      "title": "数字王国",
+      "printed_start": 18,
+      "printed_end": 24,
+      "lesson_count": 5
+    },
+    {
+      "index": 5,
+      "title": "图文王国",
+      "printed_start": 25,
+      "printed_end": 30,
+      "lesson_count": 4
+    },
+    {
+      "index": 6,
+      "title": "部件王国",
+      "printed_start": 31,
+      "printed_end": 36,
+      "lesson_count": 4
+    },
+    {
+      "index": 7,
+      "title": "生活王国",
+      "printed_start": 37,
+      "printed_end": 42,
+      "lesson_count": 4
+    },
+    {
+      "index": 8,
+      "title": "我是安全小超人",
+      "printed_start": 43,
+      "printed_end": 48,
+      "lesson_count": 4
+    },
+    {
+      "index": 9,
+      "title": "健康守卫站",
+      "printed_start": 49,
+      "printed_end": 54,
+      "lesson_count": 4
+    },
+    {
+      "index": 10,
+      "title": "温暖的爱",
+      "printed_start": 55,
+      "printed_end": 60,
+      "lesson_count": 4
+    },
+    {
+      "index": 11,
+      "title": "让友情开花",
+      "printed_start": 61,
+      "printed_end": 66,
+      "lesson_count": 4
+    },
+    {
+      "index": 12,
+      "title": "和情绪做朋友",
+      "printed_start": 67,
+      "printed_end": 72,
+      "lesson_count": 4
+    },
+    {
+      "index": 13,
+      "title": "最重要的东西",
+      "printed_start": 73,
+      "printed_end": 78,
+      "lesson_count": 3
+    },
+    {
+      "index": 14,
+      "title": "平安回家",
+      "printed_start": 79,
+      "printed_end": 84,
+      "lesson_count": 4
+    },
+    {
+      "index": 15,
+      "title": "走进绿色天地",
+      "printed_start": 85,
+      "printed_end": 92,
+      "lesson_count": 4
+    },
+    {
+      "index": 16,
+      "title": "大自然的旅客",
+      "printed_start": 93,
+      "printed_end": 100,
+      "lesson_count": 5
+    },
+    {
+      "index": 17,
+      "title": "屏幕内外的生活",
+      "printed_start": 101,
+      "printed_end": 106,
+      "lesson_count": 4
+    },
+    {
+      "index": 18,
+      "title": "餐桌上的故事",
+      "printed_start": 107,
+      "printed_end": 112,
+      "lesson_count": 4
+    },
+    {
+      "index": 19,
+      "title": "我是谁？",
+      "printed_start": 113,
+      "printed_end": 116,
+      "lesson_count": 3
+    },
+    {
+      "index": 20,
+      "title": "纸上的春天",
+      "printed_start": 117,
+      "printed_end": 122,
+      "lesson_count": 4
+    },
+    {
+      "index": 21,
+      "title": "好多的为什么？",
+      "printed_start": 123,
+      "printed_end": 127,
+      "lesson_count": 4
+    }
+  ],
+  "standards": [
+    {
+      "code": "1.1",
+      "text": "听懂日常口头语言和书面语言，作出适当的回应，养成良好的聆听习惯。",
+      "dk_printed_page": 23,
+      "sp": [
+        {
+          "code": "1.1.1",
+          "text": "听辨词语的发音，在语境中理解其意。",
+          "dk_printed_page": 23
+        },
+        {
+          "code": "1.1.2",
+          "text": "听懂各类语料，抓住主要信息，理解主要内容。",
+          "dk_printed_page": 23
+        },
+        {
+          "code": "1.1.3",
+          "text": "根据语调、表情和内容推测说话者的情感。",
+          "dk_printed_page": 23
+        }
+      ]
+    },
+    {
+      "code": "2.1",
+      "text": "在不同情境下进行有效的口语交际，养成礼貌、尊重的交际习惯。",
+      "dk_printed_page": 29,
+      "sp": [
+        {
+          "code": "2.1.1",
+          "text": "根据交际对象和场合，使用适当的语言与他人交谈。",
+          "dk_printed_page": 29
+        },
+        {
+          "code": "2.1.2",
+          "text": "聚焦话题展开对话，在交流中作出适当回应，延续交流。",
+          "dk_printed_page": 29
+        }
+      ]
+    },
+    {
+      "code": "2.2",
+      "text": "叙述见闻、讲述故事，培养愿意表达的态度、大胆说话的信心。",
+      "dk_printed_page": 29,
+      "sp": [
+        {
+          "code": "2.2.1",
+          "text": "用完整的句子，清楚明白地叙述日常见闻，说明事情经过。",
+          "dk_printed_page": 29
+        },
+        {
+          "code": "2.2.2",
+          "text": "用完整的句子，讲述看过或听过的故事，表达感受。",
+          "dk_printed_page": 29
+        }
+      ]
+    },
+    {
+      "code": "3.1",
+      "text": "认读和积累常用字词，培养识字能力和学习汉字的兴趣。",
+      "dk_printed_page": 35,
+      "sp": [
+        {
+          "code": "3.1.1",
+          "text": "认识声母、韵母、声调，正确拼读音节。",
+          "dk_printed_page": 35
+        },
+        {
+          "code": "3.1.2",
+          "text": "认识汉字字形特征，读准字音，理解字义。",
+          "dk_printed_page": 35
+        }
+      ]
+    },
+    {
+      "code": "3.2",
+      "text": "阅读图画书，建构阅读意识，体验阅读乐趣。",
+      "dk_printed_page": 35,
+      "sp": [
+        {
+          "code": "3.2.1",
+          "text": "发现和理解图画与文字之间的对应关系，获取具体信息，展开想象，理解故事大意。",
+          "dk_printed_page": 35
+        }
+      ]
+    },
+    {
+      "code": "3.3",
+      "text": "阅读各类文本，建构阅读理解和感受力，养成良好的阅读习惯。",
+      "dk_printed_page": 36,
+      "sp": [
+        {
+          "code": "3.3.1",
+          "text": "阅读故事性文本，理解主要内容和情节，体会角色的经历和情感。",
+          "dk_printed_page": 36
+        }
+      ]
+    },
+    {
+      "code": "3.4",
+      "text": "朗读韵文和句段，增强语感，感受朗读的乐趣。",
+      "dk_printed_page": 37,
+      "sp": [
+        {
+          "code": "3.4.1",
+          "text": "诵读各类韵文，初步感受语言的节奏美、韵律美。",
+          "dk_printed_page": 37
+        },
+        {
+          "code": "3.4.2",
+          "text": "朗读句子。学习用正确的语音和语调，有感情地朗读。",
+          "dk_printed_page": 37
+        }
+      ]
+    },
+    {
+      "code": "4.1",
+      "text": "习写汉字，感受汉字的形体美，养成良好的写字习惯。",
+      "dk_printed_page": 43,
+      "sp": [
+        {
+          "code": "4.1.1",
+          "text": "掌握正确的握笔姿势和书写坐姿。",
+          "dk_printed_page": 43
+        },
+        {
+          "code": "4.1.2",
+          "text": "按正确的笔顺规则书写基本笔画。",
+          "dk_printed_page": 43
+        },
+        {
+          "code": "4.1.3",
+          "text": "用硬笔在田字格上习写汉字，做到书写工整、规范。",
+          "dk_printed_page": 43
+        },
+        {
+          "code": "4.1.4",
+          "text": "观察所写汉字，以评促学。",
+          "dk_printed_page": 43
+        }
+      ]
+    },
+    {
+      "code": "4.2",
+      "text": "观察和记录周遭事物，建构书面表达的意识，培养写作的兴趣。",
+      "dk_printed_page": 44,
+      "sp": [
+        {
+          "code": "4.2.1",
+          "text": "用图文方式记录生活中的见闻、感受和想象。",
+          "dk_printed_page": 44
+        }
+      ]
+    },
+    {
+      "code": "4.3",
+      "text": "学习写话。我手写我口，感受书面表达的乐趣。",
+      "dk_printed_page": 44,
+      "sp": [
+        {
+          "code": "4.3.1",
+          "text": "用所学过的字词，写自己想说的话，做到语句完整，并根据表达需要，使用标点符号。",
+          "dk_printed_page": 44,
+          "constraint": "仅在一年级下半年开始学习。"
+        }
+      ]
+    }
+  ],
+  "printed_page_map": [
+    {
+      "printed_page": 1,
+      "pdf_page": 5,
+      "side": "right"
+    },
+    {
+      "printed_page": 2,
+      "pdf_page": 6,
+      "side": "left"
+    },
+    {
+      "printed_page": 3,
+      "pdf_page": 6,
+      "side": "right"
+    },
+    {
+      "printed_page": 4,
+      "pdf_page": 7,
+      "side": "left"
+    },
+    {
+      "printed_page": 5,
+      "pdf_page": 7,
+      "side": "right"
+    },
+    {
+      "printed_page": 6,
+      "pdf_page": 8,
+      "side": "left"
+    },
+    {
+      "printed_page": 7,
+      "pdf_page": 8,
+      "side": "right"
+    },
+    {
+      "printed_page": 8,
+      "pdf_page": 9,
+      "side": "left"
+    },
+    {
+      "printed_page": 9,
+      "pdf_page": 9,
+      "side": "right"
+    },
+    {
+      "printed_page": 10,
+      "pdf_page": 10,
+      "side": "left"
+    },
+    {
+      "printed_page": 11,
+      "pdf_page": 10,
+      "side": "right"
+    },
+    {
+      "printed_page": 12,
+      "pdf_page": 11,
+      "side": "left"
+    },
+    {
+      "printed_page": 13,
+      "pdf_page": 11,
+      "side": "right"
+    },
+    {
+      "printed_page": 14,
+      "pdf_page": 12,
+      "side": "left"
+    },
+    {
+      "printed_page": 15,
+      "pdf_page": 12,
+      "side": "right"
+    },
+    {
+      "printed_page": 16,
+      "pdf_page": 13,
+      "side": "left"
+    },
+    {
+      "printed_page": 17,
+      "pdf_page": 13,
+      "side": "right"
+    },
+    {
+      "printed_page": 18,
+      "pdf_page": 14,
+      "side": "left"
+    },
+    {
+      "printed_page": 19,
+      "pdf_page": 14,
+      "side": "right"
+    },
+    {
+      "printed_page": 20,
+      "pdf_page": 15,
+      "side": "left"
+    },
+    {
+      "printed_page": 21,
+      "pdf_page": 15,
+      "side": "right"
+    },
+    {
+      "printed_page": 22,
+      "pdf_page": 16,
+      "side": "left"
+    },
+    {
+      "printed_page": 23,
+      "pdf_page": 16,
+      "side": "right"
+    },
+    {
+      "printed_page": 24,
+      "pdf_page": 17,
+      "side": "left"
+    },
+    {
+      "printed_page": 25,
+      "pdf_page": 17,
+      "side": "right"
+    },
+    {
+      "printed_page": 26,
+      "pdf_page": 18,
+      "side": "left"
+    },
+    {
+      "printed_page": 27,
+      "pdf_page": 18,
+      "side": "right"
+    },
+    {
+      "printed_page": 28,
+      "pdf_page": 19,
+      "side": "left"
+    },
+    {
+      "printed_page": 29,
+      "pdf_page": 19,
+      "side": "right"
+    },
+    {
+      "printed_page": 30,
+      "pdf_page": 20,
+      "side": "left"
+    },
+    {
+      "printed_page": 31,
+      "pdf_page": 20,
+      "side": "right"
+    },
+    {
+      "printed_page": 32,
+      "pdf_page": 22,
+      "side": "left"
+    },
+    {
+      "printed_page": 33,
+      "pdf_page": 22,
+      "side": "right"
+    },
+    {
+      "printed_page": 34,
+      "pdf_page": 23,
+      "side": "left"
+    },
+    {
+      "printed_page": 35,
+      "pdf_page": 23,
+      "side": "right"
+    },
+    {
+      "printed_page": 36,
+      "pdf_page": 24,
+      "side": "left"
+    },
+    {
+      "printed_page": 37,
+      "pdf_page": 24,
+      "side": "right"
+    },
+    {
+      "printed_page": 38,
+      "pdf_page": 25,
+      "side": "left"
+    },
+    {
+      "printed_page": 39,
+      "pdf_page": 25,
+      "side": "right"
+    },
+    {
+      "printed_page": 40,
+      "pdf_page": 26,
+      "side": "left"
+    },
+    {
+      "printed_page": 41,
+      "pdf_page": 26,
+      "side": "right"
+    },
+    {
+      "printed_page": 42,
+      "pdf_page": 21,
+      "side": "left"
+    },
+    {
+      "printed_page": 43,
+      "pdf_page": 21,
+      "side": "right"
+    },
+    {
+      "printed_page": 44,
+      "pdf_page": 28,
+      "side": "left"
+    },
+    {
+      "printed_page": 45,
+      "pdf_page": 28,
+      "side": "right"
+    },
+    {
+      "printed_page": 46,
+      "pdf_page": 29,
+      "side": "left"
+    },
+    {
+      "printed_page": 47,
+      "pdf_page": 29,
+      "side": "right"
+    },
+    {
+      "printed_page": 48,
+      "pdf_page": 30,
+      "side": "left"
+    },
+    {
+      "printed_page": 49,
+      "pdf_page": 30,
+      "side": "right"
+    },
+    {
+      "printed_page": 50,
+      "pdf_page": 31,
+      "side": "left"
+    },
+    {
+      "printed_page": 51,
+      "pdf_page": 31,
+      "side": "right"
+    },
+    {
+      "printed_page": 52,
+      "pdf_page": 32,
+      "side": "left"
+    },
+    {
+      "printed_page": 53,
+      "pdf_page": 32,
+      "side": "right"
+    },
+    {
+      "printed_page": 54,
+      "pdf_page": 33,
+      "side": "left"
+    },
+    {
+      "printed_page": 55,
+      "pdf_page": 33,
+      "side": "right"
+    },
+    {
+      "printed_page": 56,
+      "pdf_page": 34,
+      "side": "left"
+    },
+    {
+      "printed_page": 57,
+      "pdf_page": 34,
+      "side": "right"
+    },
+    {
+      "printed_page": 58,
+      "pdf_page": 35,
+      "side": "left"
+    },
+    {
+      "printed_page": 59,
+      "pdf_page": 35,
+      "side": "right"
+    },
+    {
+      "printed_page": 60,
+      "pdf_page": 36,
+      "side": "left"
+    },
+    {
+      "printed_page": 61,
+      "pdf_page": 36,
+      "side": "right"
+    },
+    {
+      "printed_page": 62,
+      "pdf_page": 37,
+      "side": "left"
+    },
+    {
+      "printed_page": 63,
+      "pdf_page": 37,
+      "side": "right"
+    },
+    {
+      "printed_page": 64,
+      "pdf_page": 38,
+      "side": "left"
+    },
+    {
+      "printed_page": 65,
+      "pdf_page": 38,
+      "side": "right"
+    },
+    {
+      "printed_page": 66,
+      "pdf_page": 39,
+      "side": "left"
+    },
+    {
+      "printed_page": 67,
+      "pdf_page": 39,
+      "side": "right"
+    },
+    {
+      "printed_page": 68,
+      "pdf_page": 40,
+      "side": "left"
+    },
+    {
+      "printed_page": 69,
+      "pdf_page": 40,
+      "side": "right"
+    },
+    {
+      "printed_page": 70,
+      "pdf_page": 41,
+      "side": "left"
+    },
+    {
+      "printed_page": 71,
+      "pdf_page": 41,
+      "side": "right"
+    },
+    {
+      "printed_page": 72,
+      "pdf_page": 42,
+      "side": "left"
+    },
+    {
+      "printed_page": 73,
+      "pdf_page": 42,
+      "side": "right"
+    },
+    {
+      "printed_page": 74,
+      "pdf_page": 43,
+      "side": "left"
+    },
+    {
+      "printed_page": 75,
+      "pdf_page": 43,
+      "side": "right"
+    },
+    {
+      "printed_page": 76,
+      "pdf_page": 44,
+      "side": "left"
+    },
+    {
+      "printed_page": 77,
+      "pdf_page": 44,
+      "side": "right"
+    },
+    {
+      "printed_page": 78,
+      "pdf_page": 45,
+      "side": "left"
+    },
+    {
+      "printed_page": 79,
+      "pdf_page": 45,
+      "side": "right"
+    },
+    {
+      "printed_page": 80,
+      "pdf_page": 46,
+      "side": "left"
+    },
+    {
+      "printed_page": 81,
+      "pdf_page": 46,
+      "side": "right"
+    },
+    {
+      "printed_page": 82,
+      "pdf_page": 47,
+      "side": "left"
+    },
+    {
+      "printed_page": 83,
+      "pdf_page": 47,
+      "side": "right"
+    },
+    {
+      "printed_page": 84,
+      "pdf_page": 48,
+      "side": "left"
+    },
+    {
+      "printed_page": 85,
+      "pdf_page": 48,
+      "side": "right"
+    },
+    {
+      "printed_page": 86,
+      "pdf_page": 49,
+      "side": "left"
+    },
+    {
+      "printed_page": 87,
+      "pdf_page": 49,
+      "side": "right"
+    },
+    {
+      "printed_page": 88,
+      "pdf_page": 50,
+      "side": "left"
+    },
+    {
+      "printed_page": 89,
+      "pdf_page": 50,
+      "side": "right"
+    },
+    {
+      "printed_page": 90,
+      "pdf_page": 51,
+      "side": "left"
+    },
+    {
+      "printed_page": 91,
+      "pdf_page": 51,
+      "side": "right"
+    },
+    {
+      "printed_page": 92,
+      "pdf_page": 52,
+      "side": "left"
+    },
+    {
+      "printed_page": 93,
+      "pdf_page": 52,
+      "side": "right"
+    },
+    {
+      "printed_page": 94,
+      "pdf_page": 53,
+      "side": "left"
+    },
+    {
+      "printed_page": 95,
+      "pdf_page": 53,
+      "side": "right"
+    },
+    {
+      "printed_page": 96,
+      "pdf_page": 54,
+      "side": "left"
+    },
+    {
+      "printed_page": 97,
+      "pdf_page": 54,
+      "side": "right"
+    },
+    {
+      "printed_page": 98,
+      "pdf_page": 55,
+      "side": "left"
+    },
+    {
+      "printed_page": 99,
+      "pdf_page": 55,
+      "side": "right"
+    },
+    {
+      "printed_page": 100,
+      "pdf_page": 56,
+      "side": "left"
+    },
+    {
+      "printed_page": 101,
+      "pdf_page": 56,
+      "side": "right"
+    },
+    {
+      "printed_page": 102,
+      "pdf_page": 57,
+      "side": "left"
+    },
+    {
+      "printed_page": 103,
+      "pdf_page": 57,
+      "side": "right"
+    },
+    {
+      "printed_page": 104,
+      "pdf_page": 58,
+      "side": "left"
+    },
+    {
+      "printed_page": 105,
+      "pdf_page": 58,
+      "side": "right"
+    },
+    {
+      "printed_page": 106,
+      "pdf_page": 59,
+      "side": "left"
+    },
+    {
+      "printed_page": 107,
+      "pdf_page": 59,
+      "side": "right"
+    },
+    {
+      "printed_page": 108,
+      "pdf_page": 60,
+      "side": "left"
+    },
+    {
+      "printed_page": 109,
+      "pdf_page": 60,
+      "side": "right"
+    },
+    {
+      "printed_page": 110,
+      "pdf_page": 61,
+      "side": "left"
+    },
+    {
+      "printed_page": 111,
+      "pdf_page": 61,
+      "side": "right"
+    },
+    {
+      "printed_page": 112,
+      "pdf_page": 62,
+      "side": "left"
+    },
+    {
+      "printed_page": 113,
+      "pdf_page": 62,
+      "side": "right"
+    },
+    {
+      "printed_page": 114,
+      "pdf_page": 63,
+      "side": "left"
+    },
+    {
+      "printed_page": 115,
+      "pdf_page": 63,
+      "side": "right"
+    },
+    {
+      "printed_page": 116,
+      "pdf_page": 64,
+      "side": "left"
+    },
+    {
+      "printed_page": 117,
+      "pdf_page": 64,
+      "side": "right"
+    },
+    {
+      "printed_page": 118,
+      "pdf_page": 65,
+      "side": "left"
+    },
+    {
+      "printed_page": 119,
+      "pdf_page": 65,
+      "side": "right"
+    },
+    {
+      "printed_page": 120,
+      "pdf_page": 66,
+      "side": "left"
+    },
+    {
+      "printed_page": 121,
+      "pdf_page": 66,
+      "side": "right"
+    },
+    {
+      "printed_page": 122,
+      "pdf_page": 67,
+      "side": "left"
+    },
+    {
+      "printed_page": 123,
+      "pdf_page": 67,
+      "side": "right"
+    },
+    {
+      "printed_page": 124,
+      "pdf_page": 68,
+      "side": "left"
+    },
+    {
+      "printed_page": 125,
+      "pdf_page": 68,
+      "side": "right"
+    },
+    {
+      "printed_page": 126,
+      "pdf_page": 69,
+      "side": "left"
+    },
+    {
+      "printed_page": 127,
+      "pdf_page": 69,
+      "side": "right"
+    },
+    {
+      "printed_page": 128,
+      "pdf_page": 70,
+      "side": "left"
+    },
+    {
+      "printed_page": 129,
+      "pdf_page": 70,
+      "side": "right"
+    },
+    {
+      "printed_page": 130,
+      "pdf_page": 71,
+      "side": "left"
+    }
+  ],
+  "academic_release": "HOLD",
+  "hold_reasons": [
+    "Official PPPBT/teacher guide and annual allocation not verified.",
+    "87 Chinese-language lesson candidates are not the full authorized annual RPH schedule.",
+    "Final academic QA, product integration and authenticated teacher output checks pending."
+  ]
+}
