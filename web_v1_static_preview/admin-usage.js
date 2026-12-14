@@ -92,7 +92,6 @@
       if (res.status === 401 || res.status === 403) {
         tab.hidden = true;
         top.hidden = true;
-        top.open = false;
         view.hidden = true;
         return;
       }
@@ -113,7 +112,7 @@
   }
 
   refresh.addEventListener("click", () => void load());
-  tab.addEventListener("click", () => { top.open = true; void load(); });
+  tab.addEventListener("click", () => void load());
   // Called only after the regular Telegram Widget session has been checked.
   window.cikgulajuAdminInit = () => load();
   // Cover the case where session verification finishes before this asset loads.
@@ -351,10 +350,6 @@
   window.cikgulajuOpenPaymentsAdmin = async () => {
     await window.cikgulajuAdminInit?.();
     if (!tab.hidden) {
-      const top = document.getElementById("web-admin-top");
-      if (top) top.open = true;
-      const view = document.getElementById("view-admin");
-      if (view) view.hidden = false;
       window.cikgulajuSelectAdminPayment?.("rakan");
       tab.click();
     }
@@ -692,7 +687,7 @@
     top.classList.toggle("has-notifications",active);
     badge.hidden=label.hidden=!active;
     badge.textContent=count>99?"99+":String(count);
-    toast.hidden=!active||top.open||workspace.hidden||top.hidden;
+    toast.hidden=!active||!view.hidden||workspace.hidden||top.hidden;
     toastText.textContent=(count>99?"99+":count)+" perkara memerlukan tindakan admin";
   }
   function itemNode(item){
@@ -757,7 +752,7 @@
         reset?readTransisiNotice():null
       ]);
       if(res.status===401||res.status===403){
-        top.open=false;top.hidden=true;tab.hidden=true;
+        top.hidden=true;tab.hidden=true;view.hidden=true;
         throw Error("Sesi admin sudah tamat. Sila log masuk semula.");
       }
       const data=await res.json().catch(()=>({}));
@@ -795,11 +790,8 @@
   }
   function reveal(){
     if(top.hidden||tab.hidden)return false;
-    const wasClosed=!top.open,wasHidden=view.hidden;
-    top.open=true;
-    view.hidden=false;
-    if(wasClosed||wasHidden)tab.click(); // Existing admin loaders
-    return true;
+    if(view.hidden)tab.click(); // Navigate via the same entry as other menu items.
+    return !view.hidden;
   }
   window.cikgulajuOpenAdminSection=async (kind,id)=>{
     if(!reveal())return;
@@ -851,16 +843,9 @@
     if(!initialized){initialized=true;}
     void load(true);
   };
-  top.addEventListener("toggle",()=>{
-    if(top.open){
-      if(top.hidden||tab.hidden){top.open=false;return;}
-      const needsOpen=view.hidden;
-      view.hidden=false;
-      if(needsOpen)tab.click();
-      void load(true);
-    }else view.hidden=true;
-    syncAlert();
-  });
+  tab.addEventListener("click",()=>{if(!view.hidden)void load(true);syncAlert();});
+  if(typeof MutationObserver!=="undefined")
+    new MutationObserver(syncAlert).observe(view,{attributes:true,attributeFilter:["hidden"]});
   toast.addEventListener("click",()=>{void window.cikgulajuOpenAdminSection("notifications");});
   refresh.addEventListener("click",()=>void load(true));
   more.addEventListener("click",()=>void load(false));

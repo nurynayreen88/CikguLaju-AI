@@ -3,16 +3,42 @@ const root="web_v1_static_preview/";
 const html=fs.readFileSync(root+"index.html","utf8");
 const code=fs.readFileSync(root+"admin-usage.js","utf8");
 const chat=fs.readFileSync(root+"web-admin-chat.js","utf8");
-const start=html.indexOf('<details id="web-admin-top"');
-const end=html.indexOf('<nav class="guide-shortcuts"',start);
+const menu=html.slice(html.indexOf('<nav class="sidebar-menu"'),html.indexOf('<button id="logout"'));
+const start=html.indexOf('<section id="view-admin"');
+const end=html.indexOf('<dialog id="menu-access-notice"',start);
 const markup=html.slice(start,end);
-assert.match(markup,/<details id="web-admin-top"[^>]+ hidden>/);
+assert.ok(start>html.indexOf('<div class="app-main">'));
+assert.match(html,/const webViews=new Map\(\[[^\n]+\["admin","view-admin"\]/);
+assert.match(menu,/<a id="web-admin-tab"[^>]+ hidden href="\/menu\/pusat-admin"[^>]*>[\s\S]+?id="admin-notify-count"/);
+assert.ok(menu.indexOf('id="web-admin-tab"')<menu.indexOf('id="sidebar-more"'));
+assert.match(markup,/<div id="web-admin-top"[^>]+ hidden>/);
 assert.match(markup,/<section id="view-admin"[^>]+ hidden>/);
 assert.equal((markup.match(/id="admin-payment-refresh"/g)||[]).length,1);
 assert.match(markup,/id="admin-pay-pane-rakan"[^>]+role="tabpanel"[^>]+>\s*<section id="admin-payments"/);
 assert.match(markup,/id="admin-pay-pane-zip"[^>]+role="tabpanel"[^>]+ hidden>\s*<section id="admin-transisi-orders"/);
 assert.match(markup,/id="admin-operations"|id="admin-management-heading"/);
-assert.match(chat,/disclosure\)disclosure\.open=true;\s*tab\.click\(\);\s*await openThread/);
+assert.match(chat,/if\(view\?\.hidden\)tab\.click\(\);[\s\S]*?disclosure\)disclosure\.open=true;\s*await openThread/);
+const viewMap=html.match(/const webViews=new Map\([^\n]+/)[0];
+const navigation=html.match(/function canActivateWebView[\s\S]+?(?=const lockedMenuLabels)/)[0];
+function browserHarness(isAdmin){
+ const views=new Map(),history=[];
+ const get=id=>{if(!views.has(id))views.set(id,{hidden:true});return views.get(id);};
+ const createLink=(name,path,hidden)=>({hidden,dataset:{webView:name,pageTitle:name},
+  getAttribute:()=>path,setAttribute(){},removeAttribute(){},classList:{toggle(){}}});
+ const guide=createLink("guide","/menu/panduan",false);
+ const link=createLink("admin","/menu/pusat-admin",!isAdmin);
+ const webViewButtons=[guide,link],webViewLinks=new Map(webViewButtons.map(b=>[b.dataset.webView,b]));
+ const b={document:{getElementById:get},location:{pathname:"/menu/panduan"},sidebarMore:{contains(){return false;}},
+  history:{pushState(_x,_y,p){history.push(p);}},webViewButtons,webViewLinks,workspacePanel:{hidden:false},restoreRphEditor(){},window:{}};
+ vm.runInNewContext(viewMap+"\n"+navigation+"\nthis.switchView=showWebView;",b);
+ assert.equal(b.switchView("admin"),isAdmin);
+ assert.equal(get("view-admin").hidden,!isAdmin);
+ assert.deepEqual(history,isAdmin?["/menu/pusat-admin"]:[]);
+ assert.equal(b.switchView("guide"),true);
+ assert.equal(get("view-admin").hidden,true);
+}
+browserHarness(true);
+browserHarness(false);
 const duplicates=[...markup.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(duplicates.length,new Set(duplicates).size);
 
@@ -50,9 +76,13 @@ let intercepted=false;
 zip.events.keydown({key:"ArrowLeft",preventDefault(){intercepted=true;}});
 audit(false);assert.equal(rakan.focused,1);assert.equal(intercepted,true);
 (async ()=>{
+ buy("view-admin").hidden=true;
+ let navigation=0;
+ buy("web-admin-tab").addEventListener("click",()=>{navigation++;buy("view-admin").hidden=false;});
  buy("admin-transisi-status").value="approved";
  await context.window.cikgulajuOpenAdminSection("transisi");
  audit(true);
+ assert.equal(navigation,1);
  assert.equal(buy("admin-transisi-status").value,"pending");
  assert.equal(buy("admin-transisi-orders").scrolled,true);
  buy("admin-payment-filter").value="rejected";
@@ -68,6 +98,6 @@ audit(false);assert.equal(rakan.focused,1);assert.equal(intercepted,true);
  }
  buy("web-admin-top").hidden=true;
  await context.window.cikgulajuOpenAdminSection("transisi");
- audit(false);assert.equal(seen.length,2);
+ audit(false);assert.equal(seen.length,2);assert.equal(navigation,1);
  console.log("PASS: tabs, keyboard, pending shortcuts, disclosures and admin gate");
 })().catch(e=>{console.error(e);process.exitCode=1;});
