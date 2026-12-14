@@ -608,16 +608,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .web-chat-unread-badge{display:inline-flex;min-width:26px;align-items:center;justify-content:center;background:#ad312b;color:#fff;border-radius:999px;padding:4px 8px;font-weight:850;font-size:.79rem}
 
 /* Admin-only dashboard above teacher name, parallel to Chat Admin. */
-#web-admin-tab{display:none!important}
-.web-admin-top{margin:0 0 14px;border:1px solid #b8d5eb;border-radius:15px;background:#f7fafc;overflow:hidden}
-.web-admin-top>summary{display:flex;align-items:center;flex-wrap:wrap;gap:10px;min-height:56px;padding:13px 16px;cursor:pointer;font-weight:850;color:#164a70;list-style:none}
-.web-admin-top>summary::-webkit-details-marker{display:none}
-.web-admin-top>summary small{margin-left:auto;color:#607585;font-size:.77rem}
-.web-admin-top>summary:focus-visible{outline:3px solid #087568;outline-offset:-3px}
-.web-admin-top.has-notifications{background:#fffaf1;border-color:#d5b17b}
-.admin-notify-count{padding:5px 9px;background:#ad312b;color:white;border-radius:40px;font-size:.78rem}
-.admin-notify-label{color:#9a3528;font-size:.8rem}
-.admin-notify-body{margin:0 13px 15px;padding:15px;border:1px solid #e1ebf0;border-radius:12px;background:white}
+.web-admin-top{margin:0 0 16px}
+.web-admin-top.has-notifications .admin-notify-body{background:#fffaf1;border-color:#d5b17b}
+.sidebar-menu .admin-notify-count{padding:2px 7px;background:#ad312b;color:white;border-radius:40px;font-size:.73rem;line-height:1.4}
+.admin-notify-label{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.admin-notify-body{margin:0 0 15px;padding:15px;border:1px solid #e1ebf0;border-radius:12px;background:white}
 .admin-notify-body h3{font-size:1.03rem;margin:0 0 9px;color:#164a70}
 .admin-notify-body>.notice{margin:7px 0 13px}
 .admin-notify-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:9px;margin:12px 0}
@@ -631,9 +626,8 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .admin-notify-list small{color:#67808e}
 .admin-notify-list button,.admin-notify-actions button{padding:9px 13px;border:1px solid #b9d7d7;border-radius:9px;background:#eaf6f2;color:#115c52;font:inherit;font-weight:780;cursor:pointer;min-height:42px}
 .admin-notify-actions{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
-.web-admin-top>#view-admin{padding:15px 16px 21px;background:white;border-top:1px solid #e0eaf0}
 .web-admin-alert{position:fixed;bottom:18px;left:18px;z-index:1090;max-width:min(90vw,355px);padding:12px 16px;background:#fff4db;border:1px solid #b97f35;border-radius:13px;color:#68400d;box-shadow:0 12px 34px #0002;font:inherit;font-weight:780;cursor:pointer}
-@media(max-width:600px){.web-admin-top>summary{padding:12px}.web-admin-top>summary small{width:100%;margin-left:0}.admin-notify-body{margin:0 8px 10px;padding:11px}.web-admin-top>#view-admin{padding:12px}.web-admin-alert{left:10px;bottom:10px}}
+@media(max-width:600px){.admin-notify-body{margin:0 0 12px;padding:11px}.web-admin-alert{left:10px;bottom:10px}}
 .admin-users-pagination{display:flex;justify-content:center;align-items:center;gap:12px;margin:14px 0 2px;font-size:.87rem;color:#5d7569}
 @media(max-width:670px){.admin-users-filters{grid-template-columns:1fr}.admin-users-filters button{width:100%}.admin-users-body{padding:12px}.admin-users-list{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -641,7 +635,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 
 .admin-operations{margin-block:20px 0;min-width:0}
 .admin-operations>h3,#admin-all-payments>h3{color:#1b5043;font-size:1.1rem;margin:0 0 10px}
-.admin-workspace-heading{font-size:1.1rem;margin:0 0 12px;color:#1b5043}
 .admin-ops-disclosure,#view-admin .admin-users-directory{margin:8px 0;border:1px solid #d5e6e1;border-radius:12px;background:#fbfdfc;min-width:0}
 .admin-ops-disclosure>summary,#view-admin .admin-users-directory>summary{display:list-item;list-style:revert;cursor:pointer;min-height:44px;padding:12px 14px;font-size:.95rem;line-height:1.35;font-weight:750;color:#1b5043}
 #view-admin .admin-users-directory>summary::-webkit-details-marker{display:revert}
@@ -759,8 +752,46 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </div>
 </main>
 <section id="workspace" class="panel" hidden>
-<details id="web-admin-top" class="web-admin-top" hidden>
- <summary><span>🛠️ Pusat Admin</span><span id="admin-notify-count" class="admin-notify-count" hidden>0</span><span id="admin-notify-label" class="admin-notify-label" hidden>Perlu tindakan</span><small>Notifikasi &amp; pengurusan</small></summary>
+<button type="button" id="web-admin-alert" class="web-admin-alert" hidden>🔔 <span id="web-admin-alert-text">Notifikasi baharu Pusat Admin</span> · Lihat Semua</button>
+<nav class="guide-shortcuts" id="guide-shortcuts" aria-label="Akses pantas PdP" hidden>
+  <a data-guide-view="today" aria-controls="view-today" href="/menu/rph-pantas">RPH Pantas</a>
+  <a data-guide-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph">Sediakan Bahan PdP</a>
+  <a data-guide-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027">RPT 2027</a>
+</nav>
+<div class="app-shell">
+<aside class="app-sidebar" aria-label="Navigasi CikguLaju Web">
+  <div class="sidebar-brand"><div class="sidebar-teacher"><strong id="sidebar-teacher-name">Cikgu</strong><span id="sidebar-school-name">Ruang Guru</span></div></div>
+  <nav class="sidebar-menu" aria-label="Menu utama">
+    <a class="sidebar-tab" data-web-view="account" aria-controls="view-account" href="/menu/profil" data-page-title="Profil &amp; Akses"><span aria-hidden="true">👤</span> Profil &amp; Akses</a>
+    <a class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page" href="/menu/panduan" data-page-title="Panduan"><span aria-hidden="true">📖</span> Panduan</a>
+    <a class="sidebar-tab" data-web-view="today" aria-controls="view-today" href="/menu/rph-pantas" data-page-title="RPH Pantas"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></a>
+    <a class="sidebar-tab" data-web-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph" data-page-title="Sediakan RPH"><span aria-hidden="true">📘</span> Sediakan RPH</a>
+    <a class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027" data-page-title="RPT 2027"><span aria-hidden="true">📅</span> RPT 2027</a>
+    <a class="sidebar-tab" data-web-view="payment" aria-controls="view-payment" href="/menu/bayaran" data-page-title="Bayaran &amp; Status"><span aria-hidden="true">💳</span> Bayaran &amp; Status</a>
+    <a class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs" href="/menu/dokumen-kurikulum" data-page-title="Dokumen Kurikulum"><span aria-hidden="true">📚</span> Dokumen Kurikulum</a>
+    <a class="sidebar-tab" data-web-view="calendar" aria-controls="view-calendar" href="/menu/kalendar-akademik" data-page-title="Kalendar Akademik"><span aria-hidden="true">🗓️</span> Kalendar Akademik</a>
+    <a id="web-chat-entry" class="sidebar-tab" data-web-view="chat" aria-controls="view-chat" href="/menu/chat-admin" data-page-title="Chat Admin"><span aria-hidden="true">💬</span> Chat Admin <span id="web-chat-unread-badge" class="web-chat-unread-badge" hidden></span></a>
+    <a id="web-admin-tab" class="sidebar-tab" data-web-view="admin" aria-controls="view-admin" hidden href="/menu/pusat-admin" data-page-title="Pusat Admin"><span aria-hidden="true">🛠️</span> Pusat Admin <span id="admin-notify-count" class="admin-notify-count" hidden>0</span><span id="admin-notify-label" class="admin-notify-label" hidden>Perlu tindakan</span></a>
+    <details class="sidebar-more" id="sidebar-more">
+      <summary>Menu lain</summary>
+      <div class="sidebar-more-list">
+        <a href="/erph" class="sidebar-tab" id="erph-private-entry"><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
+        <a class="sidebar-tab sidebar-tab--planned" data-web-view="worksheet" aria-controls="view-worksheet" href="/menu/lembaran-kerja" data-page-title="Lembaran Kerja"><span aria-hidden="true">📄</span> Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></a>
+        <a class="sidebar-tab sidebar-tab--planned" data-web-view="bbm" aria-controls="view-bbm" href="/menu/bbm-aktiviti" data-page-title="BBM &amp; Aktiviti"><span aria-hidden="true">🧩</span> BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></a>
+        <a class="sidebar-tab sidebar-tab--planned" data-web-view="uasa" aria-controls="view-uasa" href="/menu/latihan-uasa" data-page-title="Latihan UASA"><span aria-hidden="true">📝</span> Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></a>
+        <a class="sidebar-tab" data-web-view="pbd" aria-controls="view-pbd" href="/menu/rekod-pbd" data-page-title="Rekod PBD"><span aria-hidden="true">📊</span> Rekod PBD</a>
+        <a class="sidebar-tab" data-web-view="special" aria-controls="view-special" href="/menu/aktiviti-khas" data-page-title="RPH Aktiviti Khas"><span aria-hidden="true">🌱</span> RPH Aktiviti Khas</a>
+        <a class="sidebar-tab" data-web-view="feedback" aria-controls="view-feedback" href="/menu/komen" data-page-title="Komen &amp; Cadangan"><span aria-hidden="true">💬</span> Komen &amp; Cadangan</a>
+        <a id="web-referral-tab" class="sidebar-tab" data-web-view="referral" aria-controls="view-referral" href="/menu/affiliate" data-page-title="Affiliate Saya"><span aria-hidden="true">🎁</span> Affiliate Saya</a>
+      </div>
+    </details>
+  </nav>
+  <button id="logout" type="button" class="sidebar-logout">Log keluar</button>
+</aside>
+<div class="app-main">
+<section id="view-admin" class="app-view" aria-labelledby="web-admin-heading" hidden>
+<h2 id="web-admin-heading" tabindex="-1">Pusat Admin</h2>
+<div id="web-admin-top" class="web-admin-top" hidden>
  <div class="admin-notify-body">
   <h3>Perlu tindakan</h3>
   <p class="notice">Semak resit, chat dan komen yang belum selesai.</p>
@@ -777,8 +808,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
    <button type="button" id="admin-notify-refresh">↻ Muat Semula Notifikasi</button>
   </div>
  </div>
- <section id="view-admin" class="app-view" aria-labelledby="web-admin-heading" hidden>
-<h2 id="web-admin-heading" class="admin-workspace-heading" tabindex="-1">Urusan Admin</h2>
+</div>
 <section id="admin-all-payments" class="teacher-timetable-section" aria-labelledby="admin-all-payments-heading">
  <h3 id="admin-all-payments-heading">Semakan Bayaran</h3>
  <div class="admin-payment-toolbar">
@@ -966,44 +996,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 
 </section>
-</details>
-<button type="button" id="web-admin-alert" class="web-admin-alert" hidden>🔔 <span id="web-admin-alert-text">Notifikasi baharu Pusat Admin</span> · Lihat Semua</button>
-<nav class="guide-shortcuts" id="guide-shortcuts" aria-label="Akses pantas PdP" hidden>
-  <a data-guide-view="today" aria-controls="view-today" href="/menu/rph-pantas">RPH Pantas</a>
-  <a data-guide-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph">Sediakan Bahan PdP</a>
-  <a data-guide-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027">RPT 2027</a>
-</nav>
-<div class="app-shell">
-<aside class="app-sidebar" aria-label="Navigasi CikguLaju Web">
-  <div class="sidebar-brand"><div class="sidebar-teacher"><strong id="sidebar-teacher-name">Cikgu</strong><span id="sidebar-school-name">Ruang Guru</span></div></div>
-  <nav class="sidebar-menu" aria-label="Menu utama">
-    <a class="sidebar-tab" data-web-view="account" aria-controls="view-account" href="/menu/profil" data-page-title="Profil &amp; Akses"><span aria-hidden="true">👤</span> Profil &amp; Akses</a>
-    <a class="sidebar-tab is-active" data-web-view="guide" aria-controls="view-guide" aria-current="page" href="/menu/panduan" data-page-title="Panduan"><span aria-hidden="true">📖</span> Panduan</a>
-    <a class="sidebar-tab" data-web-view="today" aria-controls="view-today" href="/menu/rph-pantas" data-page-title="RPH Pantas"><span aria-hidden="true">⚡</span><span class="sidebar-tab-label">RPH Pantas <small>Hari Ini &amp; Minggu Ini</small></span></a>
-    <a class="sidebar-tab" data-web-view="rph" aria-controls="view-rph" href="/menu/sediakan-rph" data-page-title="Sediakan RPH"><span aria-hidden="true">📘</span> Sediakan RPH</a>
-    <a class="sidebar-tab" data-web-view="rpt" aria-controls="view-rpt" href="/menu/rpt-2027" data-page-title="RPT 2027"><span aria-hidden="true">📅</span> RPT 2027</a>
-    <a class="sidebar-tab" data-web-view="payment" aria-controls="view-payment" href="/menu/bayaran" data-page-title="Bayaran &amp; Status"><span aria-hidden="true">💳</span> Bayaran &amp; Status</a>
-    <a class="sidebar-tab" data-web-view="curriculum-docs" aria-controls="view-curriculum-docs" href="/menu/dokumen-kurikulum" data-page-title="Dokumen Kurikulum"><span aria-hidden="true">📚</span> Dokumen Kurikulum</a>
-    <a class="sidebar-tab" data-web-view="calendar" aria-controls="view-calendar" href="/menu/kalendar-akademik" data-page-title="Kalendar Akademik"><span aria-hidden="true">🗓️</span> Kalendar Akademik</a>
-    <a id="web-chat-entry" class="sidebar-tab" data-web-view="chat" aria-controls="view-chat" href="/menu/chat-admin" data-page-title="Chat Admin"><span aria-hidden="true">💬</span> Chat Admin <span id="web-chat-unread-badge" class="web-chat-unread-badge" hidden></span></a>
-    <details class="sidebar-more" id="sidebar-more">
-      <summary>Menu lain</summary>
-      <div class="sidebar-more-list">
-        <a href="/erph" class="sidebar-tab" id="erph-private-entry"><span aria-hidden="true">🗂️</span> e-RPH Saya</a>
-        <a class="sidebar-tab sidebar-tab--planned" data-web-view="worksheet" aria-controls="view-worksheet" href="/menu/lembaran-kerja" data-page-title="Lembaran Kerja"><span aria-hidden="true">📄</span> Lembaran Kerja <span class="sidebar-coming-status">Akan Datang</span></a>
-        <a class="sidebar-tab sidebar-tab--planned" data-web-view="bbm" aria-controls="view-bbm" href="/menu/bbm-aktiviti" data-page-title="BBM &amp; Aktiviti"><span aria-hidden="true">🧩</span> BBM &amp; Aktiviti <span class="sidebar-coming-status">Akan Datang</span></a>
-        <a class="sidebar-tab sidebar-tab--planned" data-web-view="uasa" aria-controls="view-uasa" href="/menu/latihan-uasa" data-page-title="Latihan UASA"><span aria-hidden="true">📝</span> Latihan UASA <span class="sidebar-coming-status">Akan Datang</span></a>
-        <a class="sidebar-tab" data-web-view="pbd" aria-controls="view-pbd" href="/menu/rekod-pbd" data-page-title="Rekod PBD"><span aria-hidden="true">📊</span> Rekod PBD</a>
-        <a class="sidebar-tab" data-web-view="special" aria-controls="view-special" href="/menu/aktiviti-khas" data-page-title="RPH Aktiviti Khas"><span aria-hidden="true">🌱</span> RPH Aktiviti Khas</a>
-        <a class="sidebar-tab" data-web-view="feedback" aria-controls="view-feedback" href="/menu/komen" data-page-title="Komen &amp; Cadangan"><span aria-hidden="true">💬</span> Komen &amp; Cadangan</a>
-        <a id="web-referral-tab" class="sidebar-tab" data-web-view="referral" aria-controls="view-referral" href="/menu/affiliate" data-page-title="Affiliate Saya"><span aria-hidden="true">🎁</span> Affiliate Saya</a>
-        <a id="web-admin-tab" class="sidebar-tab" data-web-view="admin" aria-controls="view-admin" hidden href="/menu/pusat-admin" data-page-title="Pusat Admin"><span aria-hidden="true">🛠️</span> Pusat Admin</a>
-      </div>
-    </details>
-  </nav>
-  <button id="logout" type="button" class="sidebar-logout">Log keluar</button>
-</aside>
-<div class="app-main">
+
 <dialog id="menu-access-notice" aria-labelledby="menu-access-title" aria-describedby="menu-access-copy">
   <h2 id="menu-access-title">Akses tidak dibenarkan</h2>
   <p id="menu-access-copy"></p>
@@ -2379,7 +2372,7 @@ webViewButtons.forEach(button=>button.addEventListener("click",async event=>{
  const view=document.getElementById(button.getAttribute("aria-controls"));
  const heading=document.getElementById(view.getAttribute("aria-labelledby"));
  heading.tabIndex=-1;
- if(!fromAddress&&button.dataset.webView!=="admin")heading.focus();
+ if(!fromAddress)heading.focus();
  if(button.dataset.webView==="rph"){
   void loadTeacherClasses();
   if(curriculum.value==="kp2027"&&["MATH_KP2027","BM_SK_KP2027","PJ_KP2027"].includes(subject.value)){
@@ -4838,9 +4831,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/teacher-profile.js?v=pilihan-awal-sekolah-20261211"></script>
 <script src="/assets/web-payment.js?v=chat-menu-20261208"></script>
 <script src="/assets/web-referral.js?v=menu-akses-20261213"></script>
-<script src="/assets/admin-usage.js?v=admin-tabs-20261214"></script>
+<script src="/assets/admin-usage.js?v=admin-sidebar-20261214"></script>
 <script src="/assets/web-feedback.js?v=pusat-admin-alert-20261123"></script>
-<script src="/assets/web-admin-chat.js?v=admin-tabs-20261214"></script>
+<script src="/assets/web-admin-chat.js?v=admin-sidebar-20261214"></script>
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
 
 <script src="/assets/partner-word-zip.js" defer></script>

@@ -159,12 +159,11 @@ $("web-admin-chat-open").addEventListener("click",()=>openThread($("web-admin-ch
 window.cikgulajuOpenAdminChat=async id=>{
   const tab=$("web-admin-tab");
   if(!tab||tab.hidden)throw Error("Akses chat admin belum tersedia.");
-  const top=$("web-admin-top"),view=$("view-admin");
-  if(top)top.open=true;
-  if(view)view.hidden=false;
+  const view=$("view-admin");
+  if(view?.hidden)tab.click();
+  if(!view||view.hidden)throw Error("Akses chat admin belum tersedia.");
   const disclosure=$("admin-chat-disclosure");
   if(disclosure)disclosure.open=true;
-  tab.click();
   await openThread(String(id));
   $("web-chat-admin-heading")?.scrollIntoView({block:"start",behavior:"auto"});
   $("web-admin-chat-input")?.focus({preventScroll:true});
