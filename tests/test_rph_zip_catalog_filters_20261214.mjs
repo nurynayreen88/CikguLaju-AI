@@ -30,6 +30,8 @@ test('SK choices cascade and stale selections clear',()=>{
  assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
  assert.equal(result.children[0].dataset.partnerPack,undefined);
  subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/MATH');
+ year.choose('3'); subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/3/MATH');
+ year.choose('4'); subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,undefined);
  curriculum.choose('KP2027'); assert.equal(subject.value,''); assert.equal(result.hidden,true);
  year.choose('1');subject.choose('Bahasa Inggeris SK');assert.equal(result.children.length,2);
  assert.match(result.children[0].children[0].textContent,/Dokumen Kurikulum/);assert.match(result.children[1].children[0].textContent,/Bright Minds/);
