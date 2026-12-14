@@ -39,7 +39,7 @@ def render(year, lesson, fmt, teacher):
     match = re.fullmatch(rf"SK27-MATH-Y{year}-L(\d{{3}})", lesson)
     if year not in MASTERS or fmt not in ("word", "pdf") or not match or not 1 <= int(match[1]) <= 117:
         raise ValueError("Invalid Mathematics lesson")
-    if year == 5 and fmt == "pdf":
+    if year in (4, 5, 6) and fmt == "pdf":
         # Preserve the original paired PDF path if the dedicated converter is
         # temporarily unavailable. Never rebuild from another lesson/source.
         try:
@@ -51,7 +51,7 @@ def render(year, lesson, fmt, teacher):
             return BytesIO(pdf)
         except Exception:
             import logging
-            logging.getLogger(__name__).warning("Reviewed Mathematics Year 5 PDF converter unavailable; retain approved PDF")
+            logging.getLogger(__name__).warning("Reviewed Mathematics senior primary PDF converter unavailable; retain approved PDF")
     folder, ext = ("PDF", "pdf") if fmt == "pdf" else ("Word", "docx")
     with ZipFile(BytesIO(archive_bytes(year))) as archive:
         raw = archive.read(f"{folder}/{lesson}.{ext}")
@@ -64,7 +64,7 @@ def render(year, lesson, fmt, teacher):
             pass
     values = tuple(str(v or "") for v in (teacher["class"], when, day, teacher["time"], teacher["students"]))
     reflection = clean_reflection(teacher.get("reflection") or "")
-    if not any(values) and not reflection and not (year == 5 and fmt == "word"):
+    if not any(values) and not reflection and not (year in (4, 5, 6) and fmt == "word"):
         return BytesIO(raw)
     if fmt == "word":
         from docx import Document
@@ -80,9 +80,9 @@ def render(year, lesson, fmt, teacher):
                 raise ValueError("Unexpected reflection panel")
             paragraph = row.cells[-1].paragraphs[0]
             paragraph.runs[0].text = reflection
-        if year == 5:
-            from web.math_sk_house_header import align_math5_header
-            align_math5_header(doc)
+        if year in (4, 5, 6):
+            from web.math_sk_house_header import align_reviewed_math_header
+            align_reviewed_math_header(doc, year)
         stream = BytesIO()
         doc.save(stream)
         stream.seek(0)

@@ -72,7 +72,7 @@ def personalize(raw, teacher, *, year=None):
     reflection = clean_reflection(teacher.get("reflection") or "")
     style = os.getenv(TYPE_FLAG, "1") == "1"
     reorder = os.getenv(ORDER_FLAG, "0") == "1"
-    house_header = year == 5
+    house_header = year in (2, 3, 4, 5, 6)
     if not any(values) and not reflection and not style and not reorder and not house_header:
         return raw
     doc = Document(BytesIO(raw))
@@ -94,8 +94,8 @@ def personalize(raw, teacher, *, year=None):
         apply_house_type(doc)
         _compact_reviewed_math_tables(doc)
     if house_header:
-        from web.math_sk_house_header import align_math5_header
-        align_math5_header(doc)
+        from web.math_sk_house_header import align_reviewed_math_header
+        align_reviewed_math_header(doc, year)
     out = BytesIO()
     doc.save(out)
     return out.getvalue()

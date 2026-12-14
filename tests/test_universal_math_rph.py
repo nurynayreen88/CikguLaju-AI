@@ -75,15 +75,34 @@ class UniversalMathTests(unittest.TestCase):
                 p = c.paragraphs[0] if i == 0 else c.add_paragraph()
                 p.add_run(label); p.add_run("\t"); p.add_run(value)
                 p.paragraph_format.tab_stops.add_tab_stop(Pt(tab))
-        from web.math_sk_house_header import align_math5_header
-        self.assertTrue(align_math5_header(d))
+        from web.math_sk_house_header import align_reviewed_math_header
+        self.assertTrue(align_reviewed_math_header(d, 5))
         self.assertEqual(r.paragraphs[0].text, "Kelas\t: 5 Amanah")
         self.assertEqual(r.paragraphs[1].text, "Tarikh\t:")
         self.assertEqual(l.paragraphs[-1].text, "Tajuk\t: Nilai Nombor")
         alien = Document(BytesIO(master()))
         before = alien._element.xml
-        self.assertFalse(align_math5_header(alien))
+        self.assertFalse(align_reviewed_math_header(alien, 5))
         self.assertEqual(alien._element.xml, before)
+
+    def test_header_keeps_the_shorter_lower_primary_heading(self):
+        from docx.shared import Pt
+        from web.math_sk_house_header import align_reviewed_math_header
+        for year in (2, 3):
+            d = Document()
+            l, r = d.add_table(rows=1, cols=2).rows[0].cells
+            for c, labels, vals, stop in (
+                (l, ("Mata Pelajaran", "Tahun/Tingkatan", "Tajuk"), ("Matematik", f"Tahun {year}", "Nilai nombor"), 102.5),
+                (r, m.LABELS, ("2 Amanah", "", "", "", ""), 71.5),
+            ):
+                for i, (label, value) in enumerate(zip(labels, vals, strict=True)):
+                    p = c.paragraphs[0] if i == 0 else c.add_paragraph()
+                    p.add_run(label); p.add_run("\t"); p.add_run(value)
+                    p.paragraph_format.tab_stops.add_tab_stop(Pt(stop))
+            self.assertFalse(align_reviewed_math_header(d, 4))
+            self.assertTrue(align_reviewed_math_header(d, year))
+            self.assertEqual(r.paragraphs[-1].text, "Bilangan Murid\t:")
+            self.assertEqual(l.paragraphs[-1].text, "Tajuk\t: Nilai nombor")
 
     def test_default_off(self):
         with patch.dict("os.environ",{m.FLAG:""}):
@@ -127,3 +146,40 @@ class UniversalMathTests(unittest.TestCase):
                 self.assertEqual(upper.render(5, key, "pdf", teacher).getvalue(), b"%PDF-converted")
             with patch("web.rpt_word_master_remote.convert", side_effect=ValueError("Unavailable")):
                 self.assertEqual(upper.render(5, key, "pdf", teacher).getvalue(), fallback)
+
+    def test_reviewed_year_three_archive_preserves_pdf_fallback(self):
+        from docx.shared import Pt
+        from zipfile import ZipFile
+        from web import math_sk_archive as archive
+
+        d = Document()
+        left, right = d.add_table(rows=1, cols=2).rows[0].cells
+        for cell, labels, values, stop in (
+            (left, ("Mata Pelajaran", "Tahun/Tingkatan", "Tajuk"),
+             ("Matematik", "Tahun 3", "Darab"), 102.5),
+            (right, m.LABELS, ("", "", "", "", ""), 71.5),
+        ):
+            for i, (label, value) in enumerate(zip(labels, values, strict=True)):
+                p = cell.paragraphs[0] if i == 0 else cell.add_paragraph()
+                p.add_run(label); p.add_run("\t"); p.add_run(value)
+                p.paragraph_format.tab_stops.add_tab_stop(Pt(stop))
+        raw = BytesIO()
+        d.save(raw)
+        zbuf = BytesIO()
+        key = "MT3-PDP-001"
+        fallback = b"%PDF-approved-Year3"
+        with ZipFile(zbuf, "w") as z:
+            z.writestr("Word/Y3_001.docx", raw.getvalue())
+            z.writestr("PDF/Y3_001.pdf", fallback)
+        teacher = {"class": "3 Amanah", "date": "", "time": "", "students": ""}
+        with patch.object(archive, "archive_bytes", return_value=zbuf.getvalue()):
+            def convert(word, expected_pages):
+                self.assertEqual(expected_pages, 1)
+                header = Document(BytesIO(word)).tables[0].cell(0, 1).text
+                self.assertIn("Kelas\t: 3 Amanah", header)
+                self.assertIn("Tarikh\t:", header)
+                return b"%PDF-converted"
+            with patch("web.rpt_word_master_remote.convert", side_effect=convert):
+                self.assertEqual(archive.render(key, "pdf", teacher).getvalue(), b"%PDF-converted")
+            with patch("web.rpt_word_master_remote.convert", side_effect=ValueError("Unavailable")):
+                self.assertEqual(archive.render(key, "pdf", {k:"" for k in teacher}).getvalue(), fallback)
