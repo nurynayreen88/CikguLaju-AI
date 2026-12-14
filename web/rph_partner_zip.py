@@ -69,7 +69,7 @@ BUNDLE_PINS = {
     ("kssr", "4", "RBT_ALL"): ("kssr-rbt-sk-tahun-4-hingga-6-v1.zip", "CikguLaju_RPH_RBT_SK_Tahun_4_hingga_6_KSSR_Word.zip", 96, 3447882,
         "0545047daddb3dd9a8ec1fe2242361c569991db7cf89dc3ee6ab556577958803", "5e3b5100abcfd71433b21b8a45b43850-1"),
     ("kssr", "2", "PSV_ALL"): ("kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_hingga_6_KSSR_Word.zip", 210, 7626025,
-        "62a7891763a3f8df68249062bf8f3fbe57bd95797c24ff2910a3dd22d92290e3", "2ece9ec4cce74b028e0cc6db8c943d89-1"),
+        "62a7891763a3f8df68249062bf8f3fbe57bd95797c24ff2910a3dd22d92290e3", "792d6d1003d4d3e5a255d38e33fd9105-2"),
 }
 PACKS = {
     ("kssr", "4", "RBT"): (
