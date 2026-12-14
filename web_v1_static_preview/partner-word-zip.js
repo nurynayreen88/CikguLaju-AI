@@ -27,7 +27,8 @@
   const s=pick(), k=key(s);
   if(!force&&k===last)return;
   last=k;const now=++stroke;selected=null;block.hidden=true;
-  const pack=packs.get(k);if(!pack)return;
+  // Audited KP2027 bundles now live only in the Set ZIP RPH menu.
+  const pack=packs.get(k);if(!pack||s.curriculum==="kp2027")return;
   fetch(api+"?"+new URLSearchParams(s),opts).then(async r=>{
    if(!r.ok||now!==stroke)return;
    const d=await r.json();
