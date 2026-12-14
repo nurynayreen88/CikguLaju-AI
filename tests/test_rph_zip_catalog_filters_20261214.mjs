@@ -25,7 +25,7 @@ test('SK choices cascade and stale selections clear',()=>{
  assert.ok(curriculum.disabled&&year.disabled&&subject.disabled);
  stream.choose('perdana'); assert.deepEqual(opts(curriculum),['','KSSR','KP2027']);
  curriculum.choose('KSSR'); assert.deepEqual(opts(year),['','2','3','4','5','6']);
- year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Arab SK','Bahasa Cina SK','Matematik SK']);
+ year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Arab SK','Bahasa Cina SK','Matematik SK','Pendidikan Seni Visual SK']);
  subject.choose('Bahasa Cina SK'); assert.equal(result.hidden,false);
  assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
  assert.equal(result.children[0].dataset.partnerPack,undefined);
@@ -92,5 +92,15 @@ test('RBT ZIP is selected separately for SK Years 4 to 6',()=>{
   year.choose(y);subject.choose('Reka Bentuk dan Teknologi SK');
   assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/RBT');
   assert.match(result.children[0].children[1].textContent,/32 RPH Word/);
+ }
+});
+
+test('Five PSV sets each expose 42 Word plans',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');
+ for(const y of ['2','3','4','5','6']){
+  year.choose(y);subject.choose('Pendidikan Seni Visual SK');
+  assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/PSV');
+  assert.match(result.children[0].children[1].textContent,/42 RPH Word/);
  }
 });
