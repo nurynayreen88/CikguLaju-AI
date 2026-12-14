@@ -27,8 +27,10 @@
   const s=pick(), k=key(s);
   if(!force&&k===last)return;
   last=k;const now=++stroke;selected=null;block.hidden=true;
-  // Audited KP2027 bundles now live only in the Set ZIP RPH menu.
-  const pack=packs.get(k);if(!pack||s.curriculum==="kp2027")return;
+  // Packages already in the dedicated menu have a single download entry.
+  // Retain the legacy entry only for existing KSSR sets not yet moved.
+  const moved=s.curriculum==="kp2027"||(s.curriculum==="kssr"&&s.subject==="MATH"&&["2","3","4"].includes(s.year));
+  const pack=packs.get(k);if(!pack||moved)return;
   fetch(api+"?"+new URLSearchParams(s),opts).then(async r=>{
    if(!r.ok||now!==stroke)return;
    const d=await r.json();
