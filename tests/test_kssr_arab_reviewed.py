@@ -51,3 +51,47 @@ class ArabicPrivateTests(unittest.TestCase):
         self.assertIn('if subject == "ARAB":',(root/"web/unified_rph_web.py").read_text())
         self.assertIn(release.SOURCE,(root/"web_v1_static_preview/index.html").read_text())
         self.assertIn('arabic.ready(year, account, _has_paid_access(account), config)',(root/"tools/run_web_v1_preview.py").read_text())
+
+    def test_word_header_and_reflection(self):
+        from io import BytesIO
+        from docx import Document
+
+        source = Document()
+        left, right = source.add_table(rows=1, cols=2).rows[0].cells
+        for cell, lines in ((left, ("المادة: اللغة العربية", "الصف: ٤",
+                                     "المحور: المدرسة", "الموضوع: القراءة")),
+                            (right, ("بيانات الصف", *release._LABELS))):
+            cell.paragraphs[0].text = lines[0]
+            for line in lines[1:]:
+                cell.add_paragraph(line)
+        for cell in (left, right):
+            for p in cell.paragraphs:
+                p.paragraph_format.right_indent = 0
+        skill, goal = source.add_table(rows=1, cols=2).rows[0].cells
+        skill.text, goal.text = "معيار النجاح", "يقرأ التلميذ أربع كلمات صحيحة."
+        source.add_table(rows=1, cols=2).cell(0, 1).text = "النشاط محفوظ"
+        label, note = source.add_table(rows=1, cols=2).rows[0].cells
+        label.text = "التأمل"
+        note.text = "النموذج القديم"
+        note.add_paragraph("السطر الثاني")
+        data = BytesIO()
+        source.save(data)
+        blank = {"class": "", "date": "", "time": "", "students": ""}
+        for fields in (blank, {"class": "4 Amanah", "date": "2027-01-04",
+                               "time": "08:00", "students": "29"}):
+            doc = Document(BytesIO(release._fill(data.getvalue(), fields)))
+            subject, klass = doc.tables[0].rows[0].cells
+            self.assertIn("المحور\t:\tالمدرسة", subject.text)
+            if fields["date"]:
+                self.assertIn("اليوم\t:\tالاثنين", klass.text)
+                self.assertIn("عدد التلاميذ\t:\t٢٩", klass.text)
+            else:
+                self.assertTrue(all(p.text.endswith(":") for p in klass.paragraphs[1:]))
+            body = doc.tables[3].cell(0, 1).text.splitlines()
+            self.assertEqual(body[0], "يقرأ التلميذ أربع كلمات صحيحة.")
+            self.assertTrue(body[1].startswith("عدد التلاميذ الذين حقّقوا المعيار:"))
+            self.assertTrue(body[2].startswith("عدد التلاميذ الذين لم يحقّقوا المعيار:"))
+            self.assertEqual(doc.tables[2].cell(0, 1).text, "النشاط محفوظ")
+        manual = "ملاحظة جديدة\nمتابعة خاصة"
+        doc = Document(BytesIO(release._fill(data.getvalue(), {**blank, "reflection": manual})))
+        self.assertEqual(doc.tables[3].cell(0, 1).text, manual)
