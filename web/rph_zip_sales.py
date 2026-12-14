@@ -297,6 +297,12 @@ def make_sales_blueprint(packs, pack_ready, sign):
         gate(admin=True)
         return jsonify(available=True)
 
+    @bp.get(PREFIX+"/admin/pending-count")
+    def admin_pending_count():
+        conf,_=gate(admin=True)
+        rows=_rest(conf,TABLE,"GET",{"select":"id","status":"eq.pending","limit":"100"})
+        return jsonify(pending=len(rows))
+
     @bp.get(PREFIX+"/admin/queue")
     def admin_queue():
         conf,_=gate(admin=True)
