@@ -19,7 +19,7 @@ class JawiPIHouseOrderTests(unittest.TestCase):
                 render(row, before)
                 render(row, after, house_order=True)
                 note = "ببراڤ موريد ممرلوکن بيمبيڠن سوسولن."
-                render(row, manual, {"_reflection": note}, house_order=True)
+                render(row, manual, {"_reflection": note, "Tarikh:":"04/01/2027"}, house_order=True)
                 a, b, m = [Document(x) for x in (before, after, manual)]
                 self.assertEqual([len(t.rows) for t in b.tables], [9,3,3])
                 self.assertTrue(all(t._tbl.tblPr.find(qn("w:bidiVisual")) is not None
@@ -31,5 +31,13 @@ class JawiPIHouseOrderTests(unittest.TestCase):
                 self.assertEqual(sorted(old[:-1]), sorted(new[:-1]))
                 auto = b.tables[-1].rows[-1].cells[-1].text
                 self.assertIn(digits(" ".join(row["success_criteria"].split())), auto)
-                self.assertIn(digits(row["reflection"]), auto)
+                lines=auto.splitlines()
+                self.assertEqual(len(lines), 3)
+                self.assertTrue(lines[1].startswith("بيلڠن موريد مڠواساءي:"))
+                self.assertTrue(lines[2].startswith("بيلڠن موريد بلوم مڠواساءي:"))
+                meta=b.tables[0].rows[0].cells[-1]
+                self.assertEqual(meta.paragraphs[0].text,"معلومت کلس")
+                self.assertTrue(all(p.text.endswith("\t:") for p in meta.paragraphs[1:]))
+                self.assertTrue(all(len(p.paragraph_format.tab_stops)==2 for p in meta.paragraphs[1:]))
+                self.assertIn("هاري\t:\tايسنين",m.tables[0].rows[0].cells[-1].text)
                 self.assertEqual(m.tables[-1].rows[-1].cells[-1].text, note)
