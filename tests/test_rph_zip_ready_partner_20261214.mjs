@@ -28,8 +28,8 @@ function harness({available=true,badPath=false,year='2',subjectCode='MATH',mainS
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  const word_count=subjectCode==='PK_PPKI_ALL'?375:subjectCode==='PI_PPKI_JAWI_ALL'?74:subjectCode==='MATH_PPKI'?154:Number(year)>=4?117:111;
-  const name=subjectCode==='PK_PPKI_ALL'?'kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-6-ikut-unit-v1.zip':subjectCode==='PI_PPKI_JAWI_ALL'?'kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip':subjectCode==='MATH_PPKI'?'kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon${layout?'-ikut-unit-v3':''}.zip`;
+  const word_count=subjectCode==='MUZIK_SK_ALL'?175:subjectCode==='PK_PPKI_ALL'?375:subjectCode==='PI_PPKI_JAWI_ALL'?74:subjectCode==='MATH_PPKI'?154:Number(year)>=4?117:111;
+  const name=subjectCode==='MUZIK_SK_ALL'?'kssr-pendidikan-muzik-sk-tahun-2-hingga-6-ikut-unit-v1.zip':subjectCode==='PK_PPKI_ALL'?'kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-6-ikut-unit-v1.zip':subjectCode==='PI_PPKI_JAWI_ALL'?'kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip':subjectCode==='MATH_PPKI'?'kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon${layout?'-ikut-unit-v3':''}.zip`;
   return opts.method==='POST' ? make(true,{word_count,
    layout:layout?'tahun-unit':'asal',url:signed+(badPath?'wrong.zip':name)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count});
  }});
@@ -103,5 +103,12 @@ test('Pengurusan Kehidupan PPKI is independently allowed only for its pinned arc
  const pack={year:'2',subjectCode:'PK_PPKI_ALL'};
  const closed=harness({...pack,available:false});await wait();assert.equal(closed.card.children.length,0);
  const ready=harness(pack);await wait();assert.match(ready.traffic[0][0],/subject=PK_PPKI_ALL$/);await ready.card.children[0].handlers.click();assert.equal(ready.clicks(),1);
+ const mismatch=harness({...pack,badPath:true});await wait();await mismatch.card.children[0].handlers.click();assert.equal(mismatch.clicks(),0);
+});
+
+test('SK Music bundle uses only the independently verified Word archive',async()=>{
+ const pack={year:'2',subjectCode:'MUZIK_SK_ALL'};
+ const closed=harness({...pack,available:false});await wait();assert.equal(closed.card.children.length,0);
+ const ready=harness(pack);await wait();assert.match(ready.traffic[0][0],/subject=MUZIK_SK_ALL$/);await ready.card.children[0].handlers.click();assert.equal(ready.clicks(),1);
  const mismatch=harness({...pack,badPath:true});await wait();await mismatch.card.children[0].handlers.click();assert.equal(mismatch.clicks(),0);
 });
