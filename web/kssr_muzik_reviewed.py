@@ -11,7 +11,6 @@ from zipfile import ZipFile
 from web.kp2027_pj_private_web import NoRedirects, _headers, _settings
 from web.native_telegram_rph_client import NativeRPHUnavailable
 from web.rph_teacher_reflection import valid_teacher_fields
-from web.kssr_rbt_t4_reviewed import format_reviewed_document
 
 SOURCE="kssr-muzik-t2-t3-reviewed-files"
 TABLE="kssr_sk_reviewed_rph_private"
@@ -109,9 +108,7 @@ def document(selected,fmt):
             raise ValueError("Unavailable Muzik bank")
         item=selection(selected["unit"],selected["lesson"],year)
         asset=lambda kind:_asset(year,item,kind)
-        if year == 2:
-            from web.kssr_muzik_t2_reflection import format_year2
-            return format_year2(asset,teacher,fmt)
-        return format_reviewed_document(asset,teacher,fmt)
+        from web.kssr_muzik_reviewed_reflection import format_music
+        return format_music(asset,teacher,fmt,year)
     except Exception as exc:
         raise NativeRPHUnavailable("Approved Muzik file unavailable") from exc
