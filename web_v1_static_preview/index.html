@@ -712,6 +712,13 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <body>
 <div class="wrap">
 <header class="header site-header"><div class="site-header-brand"><img class="brand-icon" src="/assets/cikgulaju-logo.svg" width="62" height="62" alt="Logo CikguLaju AI" decoding="async"><div><strong>CikguLaju AI</strong><small>Pusat bahan dan urusan PdP</small></div></div><span class="site-header-chip">Portal Guru</span></header>
+<div id="admin-display-choice" hidden style="margin:8px 0 12px">
+ <label for="admin-display-mode">Paparan</label>
+ <select id="admin-display-mode" style="min-height:44px;width:min(100%,16rem)">
+  <option value="admin">Paparan Admin</option>
+  <option value="free">Pengguna Percuma</option>
+ </select>
+</div>
 <section class="rakan-header-promo" id="rakan-header-promo" aria-label="Harga Rakan Pembangun">
  <strong>Rakan Pembangun: RM20 sekali bayar</strong>
  <span>Akses semua RPH yang tersedia dan bahan Transisi Tahun 1.</span>
@@ -1007,6 +1014,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 
 <dialog id="admin-free-preview" aria-labelledby="admin-free-preview-title" style="width:min(92vw,960px);max-height:90dvh;overflow:auto">
  <h2 id="admin-free-preview-title">Pratonton pengguna percuma</h2>
+ <label for="admin-preview-display-mode">Paparan</label>
+ <select id="admin-preview-display-mode" style="min-height:44px;width:min(100%,16rem)">
+  <option value="admin">Paparan Admin</option>
+  <option value="free" selected>Pengguna Percuma</option>
+ </select>
  <p class="notice">Paparan semakan sahaja. Tiada bayaran, muat turun atau penggunaan kredit sebenar.</p>
  <form method="dialog"><button type="submit" autofocus>Kembali ke paparan Admin</button></form>
  <div class="app-shell" style="margin-top:1rem">
@@ -1783,7 +1795,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <section id="view-account" class="app-view" aria-labelledby="view-account-heading" hidden>
 <h2 id="view-account-heading" tabindex="-1">Profil Guru</h2>
 <p>Maklumat guru yang sama boleh dilihat dan dikemas kini melalui Telegram atau Web. Isi sekali untuk memudahkan penyediaan RPH.</p>
-<p><button id="open-admin-free-preview" type="button" hidden>Lihat sebagai pengguna percuma</button></p>
 <p id="profile-access-summary" class="profile-access-status" role="status">Memuatkan status akaun…</p><p><button type="button" id="profile-refresh" class="profile-refresh" aria-label="Refresh profil dari Telegram atau Web">🔄 Refresh Profil &amp; Jadual</button></p>
 <section id="pdp-summary" class="profile-setup-guide" aria-labelledby="pdp-summary-heading">
   <h3 id="pdp-summary-heading" tabindex="-1">Kemajuan PdP</h3>
@@ -2274,15 +2285,23 @@ const lockedMenuLabels={
 };
 let menuAccessTurn=0;
 function initAdminFreePreview(){
- const open=document.getElementById("open-admin-free-preview");
+ const choice=document.getElementById("admin-display-choice");
+ const open=document.getElementById("admin-display-mode");
+ const closeSelect=document.getElementById("admin-preview-display-mode");
  const admin=document.getElementById("web-admin-tab");
  const modal=document.getElementById("admin-free-preview");
  const nav=document.getElementById("admin-free-preview-menu");
  const screen=document.getElementById("admin-free-preview-screen");
- if(!open||!admin||!modal||!nav||!screen)return;
+ if(!choice||!open||!closeSelect||!admin||!modal||!nav||!screen)return;
+ function resetChoice(){
+  open.value="admin";closeSelect.value="free";
+ }
  function sync(){
-  open.hidden=admin.hidden;
-  if(admin.hidden&&modal.open)modal.close();
+  choice.hidden=admin.hidden;
+  if(admin.hidden){
+   if(modal.open)modal.close();
+   resetChoice();
+  }
  }
  new MutationObserver(sync).observe(admin,{attributes:true,attributeFilter:["hidden"]});
  sync();
@@ -2333,8 +2352,12 @@ function initAdminFreePreview(){
    add(screen,"p","Menu ini kelihatan kepada pengguna percuma. Kandungannya tidak disimulasikan dalam pratonton ini.");
   }
  };
- open.addEventListener("click",()=>{
-  if(admin.hidden||modal.open)return;
+ modal.addEventListener("close",resetChoice);
+ closeSelect.addEventListener("change",()=>{
+  if(modal.open&&closeSelect.value==="admin")modal.close();
+ });
+ open.addEventListener("change",()=>{
+  if(admin.hidden||open.value!=="free"||modal.open)return;
   nav.replaceChildren();
   const links=[...document.querySelectorAll(".app-sidebar .sidebar-tab")];
   for(const link of links){
