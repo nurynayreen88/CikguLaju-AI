@@ -16,7 +16,7 @@
   ["kssr/4/MATH",[117,"kssr-matematik-sk-tahun-4-v1.zip"]],
   ["kssr/5/MATH",[117,"kssr-matematik-sk-tahun-5-v1.zip"]],
   ["kssr/6/MATH",[117,"kssr-matematik-sk-tahun-6-v1.zip"]],
-  ["kssr/2/MATH",[111,"kssr-matematik-sk-tahun-2-v1.zip"]],
+  ["kssr/2/MATH",[111,"kssr-matematik-sk-tahun-2-v2-kolon.zip"]],
   ["kp2027/1/PJ_KP2027",[96,"kp2027-pj-sk-tahun-1-v1.zip"]],
   ["kp2027/1/ALAM_KP2027",[93,"kp2027-alam-sk-tahun-1-v1.zip"]]
  ]);
@@ -79,7 +79,7 @@
     info.setAttribute("role","status");
     info.textContent="Tersedia untuk Rakan Pembangun. Tiada caj tambahan.";
     const btn=document.createElement("button");
-    btn.type="button";btn.textContent="Muat Turun Set ZIP";
+    btn.type="button";btn.textContent="Muat Turun";btn.setAttribute("data-zip-download","");
     btn.addEventListener("click",async ()=>{
      if(catalogueBusy||!card.isConnected)return;
      catalogueBusy=true;btn.disabled=true;

@@ -33,8 +33,8 @@ test('SK choices cascade and stale selections clear',()=>{
  curriculum.choose('KP2027'); assert.equal(subject.value,''); assert.equal(result.hidden,true);
  year.choose('1');subject.choose('Bahasa Inggeris SK');assert.equal(result.children.length,2);
  assert.match(result.children[0].children[0].textContent,/Dokumen Kurikulum/);assert.match(result.children[1].children[0].textContent,/Bright Minds/);
- assert.equal(result.children[0].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027');
- assert.equal(result.children[1].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027_V2');
+ assert.equal(result.children[0].dataset.partnerPack,undefined);
+ assert.equal(result.children[1].dataset.partnerPack,undefined);
 });
 test('Pendidikan Khas does not display unverified sets or expose files',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();

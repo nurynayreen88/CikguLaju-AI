@@ -25,14 +25,14 @@ function harness({available=true,badPath=false}={}){
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  return opts.method==='POST' ? make(true,{word_count:111,url:signed+(badPath?'wrong.zip':'kssr-matematik-sk-tahun-2-v1.zip')+'?token=test&download=matematik.zip'}) : make(available,{available,word_count:111});
+  return opts.method==='POST' ? make(true,{word_count:111,url:signed+(badPath?'wrong.zip':'kssr-matematik-sk-tahun-2-v2-kolon.zip')+'?token=test&download=matematik.zip'}) : make(available,{available,word_count:111});
  }});
  return {card,traffic,clicks:()=>clicks};
 }
 test('only server-confirmed ready partner sets display download',async()=>{
  const denied=harness({available:false});await wait();assert.equal(denied.card.children.length,0);
  const allowed=harness();await wait();assert.match(allowed.traffic[0][0],/curriculum=kssr&year=2&subject=MATH/);
- const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun Set ZIP');
+ const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun');
  await button.handlers.click();
  assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year:'2',subject:'MATH'});
  assert.equal(allowed.clicks(),1);

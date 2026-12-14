@@ -27,7 +27,7 @@ ALAM_MAP_PIN = "9c4faa646a4eb315a5c964e582460557590a9e74c49ec5e9bc02e7f372037eed
 ALAM_SUPP_PIN = "9ca8ef259c83b2551f62e03b019c8c72cb03d267b1f600e19eda8aa5dbf14c1f"
 ALAM_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-alam-sk-tahun-1-v1.zip"
 MATH_KEY = ("kssr", "2", "MATH")
-MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-2-v1.zip"
+MATH_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-2-v2-kolon.zip"
 MATH_MORE = {("kssr", str(y), "MATH"): y for y in (3, 4, 5, 6)}
 KP_MATH_KEY = ("kp2027", "1", "MATH_KP2027")
 KP_MATH_PIN = "f9b272aef49207aedd998db942cb5546d1cf4e6143c4196eed84c44030df9efc"
@@ -62,7 +62,7 @@ PACKS = {
     KP_MATH_KEY: (KP_MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_1_KP2027_Word.zip",
                   125, 4887457, "57c23b9063e9c91df78ba5386d8207111c1b6d9d255b9006b12caf4a54f07fc9"),
     MATH_KEY: (MATH_PATH, "CikguLaju_RPH_Matematik_SK_Tahun_2_KSSR_Word.zip",
-               111, 4381342, "45fd18b276855efbcfbfeb8b55e6ed6850d6c0947171648b02513f57833cfced"),
+               111, 4109358, "98558d30f42655899607b3bf5384188b8eadc5899aee6a922e18c07d74255403"),
     KEY: (OBJECT_PATH, FILENAME, 96, 3699158, ARCHIVE_PIN),
     ALAM_KEY: (ALAM_PATH, "CikguLaju_RPH_Alam_dan_Manusia_SK_Tahun_1_KP2027_Word.zip",
                93, 3659577, "bc9a18fa21c2a40678999174251643814c10ef061f837362869ffd4959110d3a"),

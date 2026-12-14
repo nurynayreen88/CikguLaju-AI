@@ -23,6 +23,12 @@ label{display:block;margin:16px 0 6px;font-weight:700}select{display:block;width
 .web-chat-bubble.admin{background:#e6f5f0;border-color:#b6ddd0}
 .web-chat-bubble small{display:block;color:#60778d;margin-bottom:4px}
 #web-admin-chat-inbox button{margin:4px;padding:7px 10px}
+
+/* Subject and its action are in the same row; no raw file link. */
+.zip-audited-pack{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.375rem .625rem;padding:.65rem 0}
+.zip-audited-pack h3{grid-area:1/1;margin:0;overflow-wrap:anywhere}
+.zip-audited-pack button[data-zip-download]{grid-area:1/2;width:auto;margin:0;white-space:nowrap}
+.zip-audited-pack p{grid-column:1/-1;margin:0}
 </style>
 
 <style>
@@ -4866,17 +4872,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ["KP2027",1,"Pendidikan Jasmani SK","",96],
     ["KP2027",1,"Pendidikan Moral SK","",113]
   ];
-  const partnerKey = {
-    "KP2027/Alam dan Manusia SK/": "ALAM_KP2027",
-    "KP2027/Bahasa Melayu SK/Bank Tema": "BM_SK_KP2027",
-    "KP2027/Bahasa Inggeris SK/Berpandukan Dokumen Kurikulum": "ENGLISH_SK_KP2027",
-    "KP2027/Bahasa Inggeris SK/Bright Minds": "ENGLISH_SK_KP2027_V2",
-    "KP2027/Matematik SK/": "MATH_KP2027",
-    "KP2027/Pendidikan Islam SK/": "PI_KP2027",
-    "KP2027/Pendidikan Jasmani SK/": "PJ_KP2027",
-    "KP2027/Pendidikan Moral SK/": "MORAL_KP2027",
-    "KSSR/Matematik SK/": "MATH"
-  };
+  // A new standalone download appears only for sets that passed the archive audit.
+  const partnerKey = {"KSSR/2/Matematik SK": "MATH"};
   const [stream,curriculum,year,subject,status,result] = ["zip-stream","zip-curriculum","zip-year","zip-subject","zip-catalog-status","zip-catalog-result"].map(id=>document.getElementById(id));
   if (![stream,curriculum,year,subject,status,result].every(Boolean)) return;
   const unique = list => [...new Set(list)];
@@ -4898,7 +4895,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       !curriculum.value ? "Pilih kurikulum." : !year.value ? "Pilih tahun." : "Pilih subjek.";
     for (const [c,y,s,edition,n] of matching) {
       const card=document.createElement("article");
-      const pack=partnerKey[[c,s,edition].join("/")];
+      card.className="zip-audited-pack";
+      const pack=partnerKey[[c,y,s].join("/")];
       if(pack)card.dataset.partnerPack=[c.toLowerCase(),y,pack].join("/");
       const heading=document.createElement("h3");
       heading.textContent=s+" Tahun "+y+(edition ? " · "+edition : "");
