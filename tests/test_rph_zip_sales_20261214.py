@@ -60,7 +60,7 @@ class SaleTest(unittest.TestCase):
         app.register_blueprint(sale.make_sales_blueprint({
             KEY:("/signed/m","m.zip",117,18000,PIN),
             OTHER:("/signed/a","a.zip",58,18000,"b"*64)
-        },lambda cfg,key:True,s.sign))
+        },lambda cfg,key:True,s.sign,retired={OTHER}))
         self.c=app.test_client()
     def post(self,url,**kw):
         return self.c.post(BASE+url,headers=ORIGIN,**kw)
@@ -98,8 +98,22 @@ class SaleTest(unittest.TestCase):
             self.assertEqual(self.post(order+"/download",json={}).status_code,200)
             self.assertEqual(self.post(order+"/download",json={}).status_code,200)
         self.assertEqual(self.s.signed,["/signed/m","/signed/m"])
-        another=self.post("/order",json={**MTH,"subject":"ARAB"}).json["order_id"]
-        self.assertEqual(self.post("/"+another+"/download",json={}).status_code,403)
+        self.assertEqual(self.post("/order",json={**MTH,"subject":"ARAB"}).status_code,404)
+    def test_retired_new_orders_rejected_but_previous_access_stays(self):
+        selection={**MTH,"subject":"ARAB"}
+        self.assertEqual(self.c.get(BASE,query_string=selection).json["status"],"bundle_only")
+        self.assertEqual(self.post("/order",json=selection).status_code,404)
+        from uuid import uuid4
+        oid=str(uuid4())
+        self.s.rows[oid]={"id":oid,"buyer_id":41,"set_key":"kssr/4/ARAB","amount_sen":500,
+                          "order_code":"RZ000000000001","status":"awaiting_receipt"}
+        self.assertEqual(self.c.get(BASE,query_string=selection).json["status"],"awaiting_receipt")
+        self.assertEqual(self.c.get(BASE+"/"+oid+"/qr").data,QR)
+        self.assertEqual(self.post("/"+oid+"/receipt",data={"receipt":(io.BytesIO(PDF),"resit.pdf")}).json["status"],"pending")
+        self.s.rows[oid]["status"]="approved"
+        self.assertEqual(self.c.get(BASE,query_string=selection).json["status"],"approved")
+        self.assertEqual(self.post("/"+oid+"/download",json={}).status_code,200)
+
     def test_unified_admin_queue_and_review(self):
         queue=BASE+"/admin/queue"
         self.assertEqual(self.c.get(queue).status_code,403)

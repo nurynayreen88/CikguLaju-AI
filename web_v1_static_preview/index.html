@@ -4977,6 +4977,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ["KSSR",6,"Bahasa Arab SK","",60],
     ...[[2,111],[3,111],[4,117],[5,117],[6,117]].map(([y,n])=>["KSSR",y,"Matematik SK","",n]),
     ...[4,5,6].map(y=>["KSSR",y,"Reka Bentuk dan Teknologi SK","",32]),
+    ["KSSR","gabungan","Reka Bentuk dan Teknologi SK","Tahun 4–6",96],
+    ["KSSR","gabungan","Pendidikan Seni Visual SK","Tahun 2–6",210],
     ["KP2027",1,"Alam dan Manusia SK","",93],
     ["KP2027",1,"Bahasa Melayu SK","Bank Tema",178],
     ["KP2027",1,"Bahasa Inggeris SK","Berpandukan Dokumen Kurikulum",151],
@@ -4988,6 +4990,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   ];
   // A new standalone download appears only for sets that passed the archive audit.
   const partnerKey = {
+    "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
+    "KSSR/gabungan/Pendidikan Seni Visual SK/Tahun 2–6":"PSV_ALL",
     "KSSR/2/Matematik SK/":"MATH",
     "KSSR/3/Matematik SK/":"MATH",
     "KSSR/4/Matematik SK/":"MATH",
@@ -5033,9 +5037,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       const card=document.createElement("article");
       card.className="zip-audited-pack";
       const pack=partnerKey[[c,y,s,edition].join("/")];
-      if(pack)card.dataset.partnerPack=[c.toLowerCase(),y,pack].join("/");
+      if(pack)card.dataset.partnerPack=[c.toLowerCase(),pack==="RBT_ALL"?4:pack==="PSV_ALL"?2:y,pack].join("/");
       const heading=document.createElement("h3");
-      heading.textContent=s+" Tahun "+y+(edition ? " · "+edition : "");
+      heading.textContent=y==="gabungan"?s+" · "+edition:s+" Tahun "+y+(edition ? " · "+edition : "");
       const copy=document.createElement("p");
       copy.textContent=n+" RPH Word dalam satu ZIP · Dalam semakan";
       copy.dataset.packSummary="true";
@@ -5048,9 +5052,9 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     showResults();
   }
   function changeCurriculum() {
-    const years=unique(byCurriculum().map(p=>p[1])).sort((a,b)=>a-b);
+    const years=unique(byCurriculum().map(p=>p[1])).sort((a,b)=>(a==="gabungan"?99:a)-(b==="gabungan"?99:b));
     setOptions(year,curriculum.value?"Pilih Tahun":"Pilih Kurikulum dahulu",years);
-    for (const opt of year.options) if (opt.value) opt.textContent="Tahun "+opt.value;
+    for (const opt of year.options) if (opt.value) opt.textContent=opt.value==="gabungan"?"Pakej Gabungan":"Tahun "+opt.value;
     changeYear();
   }
   function changeStream() {

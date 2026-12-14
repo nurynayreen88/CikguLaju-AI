@@ -152,7 +152,7 @@ PREVIEW_PAGE = """<!doctype html><html lang="ms"><meta charset="utf-8">
 {% elif state == 'closed' %}<p>QR atau set belum tersedia untuk pembelian. Jangan buat bayaran dahulu.</p>{% endif %}
 </main></html>"""
 
-def make_sales_blueprint(packs, pack_ready, sign):
+def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset()):
     bp = Blueprint("standalone_rph_zip_sale", __name__)
     def picked(values):
         if not hasattr(values, "get"):
@@ -200,6 +200,8 @@ def make_sales_blueprint(packs, pack_ready, sign):
             raise
         if row and row["status"] in ("approved","pending"):
             return jsonify(_public(row))
+        if key in retired and (not row or row["status"] != "awaiting_receipt"):
+            return jsonify(status="bundle_only")
         if row and row["status"]=="awaiting_receipt" and not active:
             return jsonify(_public(row)|{"accept_receipt_only":True})
         if not active or not sale_open_for_set(conf,key):
@@ -218,6 +220,8 @@ def make_sales_blueprint(packs, pack_ready, sign):
         sku="/".join(key);row=_latest(conf,uid,sku)
         if row and row["status"] in ("awaiting_receipt","pending","approved"):
             return jsonify(_public(row))
+        if key in retired:
+            abort(404)
         oid=uuid4()
         try:
             row,=_rest(conf,TABLE,"POST",{"select":FIELDS},{
@@ -325,7 +329,7 @@ def make_sales_blueprint(packs, pack_ready, sign):
 
     def preview_key(selected):
         key = tuple(selected.split("/"))
-        if key not in packs:
+        if key not in packs or key in retired:
             abort(404)
         return key
 
@@ -349,7 +353,7 @@ def make_sales_blueprint(packs, pack_ready, sign):
         return render_template_string(PREVIEW_PAGE,base=PREFIX,selected=selected,state=state,
             word_count=word_count,qr_url=PREFIX+"/admin/preview/qr?"+urlencode({"set":selected}),
             options=[("/".join(key),pack[1].removesuffix(".zip").replace("-"," ").title())
-                     for key,pack in packs.items()])
+                     for key,pack in packs.items() if key not in retired])
 
     @bp.get(PREFIX+"/admin/preview/qr")
     def admin_preview_qr():

@@ -17,7 +17,7 @@ function harness({available=true,badPath=false,year='2',mainSelection=null}={}){
   remove(){}
  }
  const card=new E();card.dataset.partnerPack=`kssr/${year}/MATH`;
- const catalog=new E();catalog.querySelectorAll=()=>[card];
+ const catalog=new E();catalog.parentElement=new E();catalog.querySelectorAll=()=>[card];
  const map=Object.fromEntries(['partner-word-zip','curriculum','year','subject','account-access'].map(id=>[id,new E()]));
  for (const id of ['curriculum','year','subject']) {
   map[id].id=id;
