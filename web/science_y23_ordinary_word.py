@@ -57,15 +57,24 @@ def render_word(record, fields, profile):
             p.alignment=WD_ALIGN_PARAGRAPH.CENTER if center else WD_ALIGN_PARAGRAPH.LEFT
             r=p.add_run(line);r.bold=strong;r.font.name="Arial";r.font.size=Pt(size)
     put(t.cell(0,0).merge(t.cell(0,2)),TITLE,bold=True,fill=palette.title,size=14,center=True)
-    put(t.cell(1,0).merge(t.cell(1,1)),f"SAINS SK\nTAHUN {record['year']}\n{record['title']}",bold=False,fill=palette.header,size=10)
-    labels=zip(("Kelas", "Tarikh", "Hari", "Masa", "Bil. Murid"), ("class", "date", "day", "time", "students"))
-    class_cell = t.cell(1,2)
-    put(class_cell,"Maklumat Kelas\n"+"\n".join(
-        f"{label}\t: {profile.get(key) or chr(95) * 18}" for label, key in labels),
-        bold=True,fill=palette.header)
-    for p in class_cell.paragraphs[1:]:
-        p.paragraph_format.tab_stops.add_tab_stop(Cm(1.6))
-        p.runs[0].bold=False
+    def header(cell, title, rows, tab_cm):
+        put(cell, title, bold=True, fill=palette.header)
+        cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.TOP
+        for label, value in rows:
+            p=cell.add_paragraph()
+            p.paragraph_format.tab_stops.add_tab_stop(Cm(tab_cm))
+            p.paragraph_format.tab_stops.add_tab_stop(Cm(tab_cm+0.32))
+            r=p.add_run(label+"\t:"+("\t"+str(value) if value else ""))
+            r.bold=False
+            r.font.name="Arial"
+            r.font.size=Pt(9)
+    header(t.cell(1,0).merge(t.cell(1,1)), "Maklumat Subjek",
+           (("Subjek", "Sains SK"), ("Tahun", record["year"]),
+            ("Tajuk", record["title"])), 1.5)
+    labels=zip(("Kelas", "Tarikh", "Hari", "Masa", "Bil. Murid"),
+               ("class", "date", "day", "time", "students"))
+    header(t.cell(1,2), "Maklumat Kelas",
+           ((label, profile.get(key)) for label,key in labels), 1.65)
     for i,(key,label) in enumerate(zip(FIELDS,LABELS),2):
         put(t.cell(i,0),label,bold=True,fill=palette.label)
         put(t.cell(i,1).merge(t.cell(i,2)),fields[key] if key!="reflection" else fields[key] or "\n\n",activity=key=="activities")
