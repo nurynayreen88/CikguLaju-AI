@@ -1,0 +1,23 @@
+name: Profil Admin free preview browser QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - web_v1_static_preview/index.html
+      - tests/test_admin_free_preview_browser_20261214.py
+      - .github/workflows/web-admin-free-preview-qa.yml
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          pip install playwright==1.55.0
+          python -m playwright install --with-deps chromium
+      - run: python tests/test_admin_free_preview_browser_20261214.py
