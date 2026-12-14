@@ -79,3 +79,14 @@ test('Pendidikan Khas offers audited Mathematics, Jawi and Life Skills sets with
  year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PK_PPKI_ALL');assert.match(result.children[0].children[1].textContent,/375 RPH Word/);
  stream.choose('perdana');curriculum.choose('KSSR');assert.ok(!opts(subject).some(s=>s.includes('PPKI')));
 });
+
+test('Music bundles five SK years without changing PPKI choices',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');subject.choose('Pendidikan Muzik SK');
+ assert.deepEqual(opts(year),['','gabungan']);
+ assert.equal(year.options.at(-1).textContent,'Pakej Gabungan · Tahun 2–6');
+ year.choose('gabungan');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/MUZIK_SK_ALL');
+ assert.match(result.children[0].children[1].textContent,/175 RPH Word/);
+ stream.choose('pendidikan-khas');curriculum.choose('KSSR');
+ assert.ok(!opts(subject).includes('Pendidikan Muzik SK'));assert.ok(result.hidden);
+});
