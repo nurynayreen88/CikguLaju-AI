@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 const source=fs.readFileSync('web_v1_static_preview/partner-word-zip.js','utf8');
 const wait=()=>new Promise(r=>setImmediate(r));
-function harness({available=true,badPath=false,year='2'}={}){
+function harness({available=true,badPath=false,year='2',mainSelection=null}={}){
  let clicks=0;const traffic=[];
  class E{
   constructor(){this.children=[];this.dataset={};this.value='';this.handlers={};this.isConnected=true;}
@@ -19,7 +19,10 @@ function harness({available=true,badPath=false,year='2'}={}){
  const card=new E();card.dataset.partnerPack=`kssr/${year}/MATH`;
  const catalog=new E();catalog.querySelectorAll=()=>[card];
  const map=Object.fromEntries(['partner-word-zip','curriculum','year','subject','account-access'].map(id=>[id,new E()]));
- for (const id of ['curriculum','year','subject']) map[id].id=id;
+ for (const id of ['curriculum','year','subject']) {
+  map[id].id=id;
+  if(mainSelection)map[id].value=mainSelection[id]||'';
+ }
  map['zip-catalog-result']=catalog;
  const make=(ok,json)=>({ok,json:async()=>json});
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
@@ -53,4 +56,13 @@ test('wrong signed path cannot trigger a download',async()=>{
  await denied.card.children[0].handlers.click();
  assert.equal(denied.clicks(),0);
  assert.equal(denied.card.children[1].textContent,'Pautan muat turun tidak sah.');
+});
+
+test('Sediakan RPH does not also request a KP2027 ZIP',async()=>{
+ const allowed=harness({mainSelection:{curriculum:'kp2027',year:'1',subject:'ENGLISH_SK_KP2027'}});
+ await wait();
+ assert.deepEqual(allowed.traffic.map(x=>x[0]),['/api/web/rph/partner-word-zip?curriculum=kssr&year=2&subject=MATH']);
+ const oldKssr=harness({mainSelection:{curriculum:'kssr',year:'5',subject:'MATH'}});
+ await wait();
+ assert.ok(oldKssr.traffic.some(x=>x[0].includes('curriculum=kssr&year=5&subject=MATH')));
 });
