@@ -1,0 +1,56 @@
+name: Math SK T4 5P batch 02 private print QA
+on:
+  pull_request:
+    paths:
+      - 'audits/rph_5p_math_sk_t4_batch02_20261130.json'
+      - 'tools/build_math_sk_t4_5p_batch02_qa.py'
+      - '.github/workflows/math-sk-t4-5p-batch02-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  print:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 4113b6105b7b6f5dbd36237463d8fb4f8f0e8a55
+          path: qa_source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation fonts-dejavu-core
+          pip install python-docx pymupdf flask requests reportlab
+      - run: PYTHONPATH=. python tools/build_math_sk_t4_5p_batch02_qa.py --source qa_source --output qa_math5p
+      - run: |
+          libreoffice -env:UserInstallation=file:///tmp/lo-math5p --headless --convert-to pdf --outdir qa_math5p qa_math5p/*.docx
+          python - <<'PY'
+          import fitz
+          import unicodedata
+          from pathlib import Path
+          root=Path('qa_math5p')
+          files=list(root.glob('*.pdf'))
+          assert len(files)==48, len(files)
+          assert sum(p.stem.endswith('_native') for p in files)==24
+          for path in files:
+              with fitz.open(path) as doc:
+                  assert len(doc)==1, path
+                  page=doc[0]
+                  assert abs(page.rect.width-595.28)<2 and abs(page.rect.height-841.89)<2, path
+                  text=unicodedata.normalize('NFKC',page.get_text())
+                  for label in ('Penglibatan','Penerokaan','Penerangan','Pengembangan','Penilaian','Refleksi','DRAF QA DALAMAN'):
+                      assert label in text, (path,label)
+                  page.get_pixmap(matrix=fitz.Matrix(1.5,1.5)).save(str(path.with_suffix('.png')))
+          print('24 Word-converted and 24 native one-page PDFs verified; live delivery review pending')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: math-sk-t4-5p-batch02-private-qa
+          path: qa_math5p/
+          if-no-files-found: warn
+          retention-days: 7
