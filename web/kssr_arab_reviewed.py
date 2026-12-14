@@ -149,8 +149,6 @@ def _fill(raw, fields):
     when = date.fromisoformat(fields["date"]) if fields["date"] else None
     values = (fields["class"], when.strftime("%d/%m/%Y") if when else "",
               _DAYS[when.weekday()] if when else "", fields["time"], fields["students"])
-    if not any(values) and not note:
-        return raw
     docx = BytesIO()
     with ZipFile(BytesIO(raw)) as src:
         part = "word/document.xml"
@@ -165,34 +163,87 @@ def _fill(raw, fields):
         if len(tables) != 4:
             raise ValueError("Unexpected Arabic layout")
         boxes = children(children(tables[0], "tr")[0], "tc")
-        ps = children(boxes[1], "p")
-        if tuple(map(text, ps)) != ("بيانات الصف", *_LABELS):
+        subject, klass = (children(box, "p") for box in boxes)
+        heading_values = tuple(text(p).partition(":") for p in subject)
+        subject_labels = tuple(label for label, _, _ in heading_values)
+        if (len(subject_labels) != 4 or subject_labels[:2] != ("المادة", "الصف")
+                or subject_labels[2] not in ("المحور", "الوحدة", "الوحدة الأولى",
+                                             "الوحدة الثانية", "الوحدة الثالثة", "الوحدة الرابعة")
+                or subject_labels[3] != "الموضوع"
+                or not all(sep == ":" and value.strip() for _, sep, value in heading_values)
+                or tuple(map(text, klass)) != ("بيانات الصف", *_LABELS)):
             raise ValueError("Unexpected Arabic teacher boxes")
+
+        def node(parent, name):
+            return document.createElementNS(W, f"{parent.prefix}:{name}")
+
         def append(run, value):
-            e = document.createElementNS(W, f"{run.prefix}:t")
+            e = node(run, "t")
             e.setAttributeNS(XML, "xml:space", "preserve")
             e.appendChild(document.createTextNode(value))
             run.appendChild(e)
-        for para, value in zip(ps[1:], values, strict=True):
+
+        def main_run(para):
             runs = children(para, "r")
             if len(runs) != 1:
-                raise ValueError("Unexpected Arabic teacher run")
+                raise ValueError("Unexpected Arabic text runs")
+            for child in list(runs[0].childNodes):
+                if child not in children(runs[0], "rPr"):
+                    runs[0].removeChild(child)
+            return runs[0]
+
+        def header(para, label, value):
+            pr, = children(para, "pPr")
+            for old in children(pr, "tabs"):
+                pr.removeChild(old)
+            tabs = node(pr, "tabs")
+            # Insert before spacing/alignment; keep the source's RTL and run style.
+            later = next((child for child in pr.childNodes
+                          if child.localName in ("bidi", "spacing", "ind", "jc", "rPr")), None)
+            if later is None:
+                pr.appendChild(tabs)
+            else:
+                pr.insertBefore(tabs, later)
+            for spacing in children(pr, "spacing"):
+                for attr, amount in (("before", "0"), ("after", "20"),
+                                     ("line", "252"), ("lineRule", "auto")):
+                    spacing.setAttributeNS(W, f"{spacing.prefix}:{attr}", amount)
+            for pos in (1440, 1700):
+                tab = node(tabs, "tab")
+                tab.setAttributeNS(W, f"{tab.prefix}:val", "right")
+                tab.setAttributeNS(W, f"{tab.prefix}:pos", str(pos))
+                tabs.appendChild(tab)
+            run = main_run(para)
+            append(run, label)
+            run.appendChild(node(run, "tab"))
+            append(run, ":")
             if value:
-                append(runs[0], " " + value.translate(_NUM))
-        if note:
-            boxes = children(children(tables[-1], "tr")[-1], "tc")
-            ps = children(boxes[1], "p")
-            runs = children(ps[0], "r")
-            if text(boxes[0]) != "التأمل" or len(ps) != 2 or len(runs) != 1:
-                raise ValueError("Unexpected Arabic reflection")
-            run = runs[0]
-            for node in children(run, "t"):
-                run.removeChild(node)
-            for i, line in enumerate(note.splitlines()):
-                if i:
-                    run.appendChild(document.createElementNS(W, f"{run.prefix}:br"))
-                append(run, line)
-            boxes[1].removeChild(ps[1])
+                run.appendChild(node(run, "tab"))
+                append(run, value)
+
+        for para, (label, _, value) in zip(subject, heading_values, strict=True):
+            header(para, label, value.strip())
+        for para, label, value in zip(klass[1:], _LABELS, values, strict=True):
+            header(para, label[:-1], value.translate(_NUM))
+
+        rows = [children(row, "tc") for row in children(tables[1], "tr")]
+        criteria = [" ".join(text(pair[1]).split()) for pair in rows
+                    if text(pair[0]) == "معيار النجاح"]
+        boxes = children(children(tables[-1], "tr")[-1], "tc")
+        ps = children(boxes[1], "p")
+        if text(boxes[0]) != "التأمل" or len(ps) != 2 or len(criteria) != 1 or not criteria[0]:
+            raise ValueError("Unexpected Arabic reflection")
+        run = main_run(ps[0])
+        lines = note.splitlines() if note else (
+            criteria[0],
+            "عدد التلاميذ الذين حقّقوا المعيار:",
+            "عدد التلاميذ الذين لم يحقّقوا المعيار:    المتابعة: أنشطة العلاج.",
+        )
+        for i, line in enumerate(lines):
+            if i:
+                run.appendChild(node(run, "br"))
+            append(run, line)
+        boxes[1].removeChild(ps[1])
         with ZipFile(docx, "w") as out:
             for item in src.infolist():
                 out.writestr(item, document.toxml(encoding="utf-8") if item.filename == part else src.read(item))
@@ -207,14 +258,20 @@ def document(selected, fmt):
         from web_v1_telegram_auth_routes import _config
         base, key = _server_settings(_config())
         item = selection(year, u, n)
-        if fmt == "pdf" and not any(fields.values()):
-            return BytesIO(_asset(base, key, year, n, item, "pdf"))
         docx = _fill(_asset(base, key, year, n, item, "docx"), fields)
         if fmt == "word":
             return BytesIO(docx)
         from web.rpt_word_master_remote import convert
         try:
-            return BytesIO(convert(docx, 1, timeout=22 if year in (2, 3) else 16))
+            pdf = convert(docx, 1, timeout=22 if year in (2, 3) else 16)
+            import fitz
+            with fitz.open(stream=pdf, filetype="pdf") as printed:
+                if len(printed) != 1:
+                    raise ValueError("Unexpected printed page count")
+                bounds = printed[0].rect
+                if abs(bounds.width - 595.28) > 2 or abs(bounds.height - 841.89) > 2:
+                    raise ValueError("Unexpected printed page size")
+            return BytesIO(pdf)
         except Exception as exc:
             if year in (2, 3):
                 from logging import getLogger
