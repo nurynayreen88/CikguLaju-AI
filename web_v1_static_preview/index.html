@@ -1005,6 +1005,15 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 
 </section>
 
+<dialog id="admin-free-preview" aria-labelledby="admin-free-preview-title" style="width:min(92vw,960px);max-height:90dvh;overflow:auto">
+ <h2 id="admin-free-preview-title">Pratonton pengguna percuma</h2>
+ <p class="notice">Paparan semakan sahaja. Tiada bayaran, muat turun atau penggunaan kredit sebenar.</p>
+ <form method="dialog"><button type="submit" autofocus>Kembali ke paparan Admin</button></form>
+ <div class="app-shell" style="margin-top:1rem">
+  <aside class="app-sidebar" aria-label="Menu pengguna percuma"><nav class="sidebar-menu" id="admin-free-preview-menu"></nav></aside>
+  <section class="app-main" id="admin-free-preview-screen" aria-live="polite"></section>
+ </div>
+</dialog>
 <dialog id="menu-access-notice" aria-labelledby="menu-access-title" aria-describedby="menu-access-copy">
   <h2 id="menu-access-title">Akses tidak dibenarkan</h2>
   <p id="menu-access-copy"></p>
@@ -1774,6 +1783,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <section id="view-account" class="app-view" aria-labelledby="view-account-heading" hidden>
 <h2 id="view-account-heading" tabindex="-1">Profil Guru</h2>
 <p>Maklumat guru yang sama boleh dilihat dan dikemas kini melalui Telegram atau Web. Isi sekali untuk memudahkan penyediaan RPH.</p>
+<p><button id="open-admin-free-preview" type="button" hidden>Lihat sebagai pengguna percuma</button></p>
 <p id="profile-access-summary" class="profile-access-status" role="status">Memuatkan status akaun…</p><p><button type="button" id="profile-refresh" class="profile-refresh" aria-label="Refresh profil dari Telegram atau Web">🔄 Refresh Profil &amp; Jadual</button></p>
 <section id="pdp-summary" class="profile-setup-guide" aria-labelledby="pdp-summary-heading">
   <h3 id="pdp-summary-heading" tabindex="-1">Kemajuan PdP</h3>
@@ -2263,6 +2273,85 @@ const lockedMenuLabels={
  "erph":"e-RPH Saya", "referral":"Affiliate Saya"
 };
 let menuAccessTurn=0;
+function initAdminFreePreview(){
+ const open=document.getElementById("open-admin-free-preview");
+ const admin=document.getElementById("web-admin-tab");
+ const modal=document.getElementById("admin-free-preview");
+ const nav=document.getElementById("admin-free-preview-menu");
+ const screen=document.getElementById("admin-free-preview-screen");
+ if(!open||!admin||!modal||!nav||!screen)return;
+ function sync(){
+  open.hidden=admin.hidden;
+  if(admin.hidden&&modal.open)modal.close();
+ }
+ new MutationObserver(sync).observe(admin,{attributes:true,attributeFilter:["hidden"]});
+ sync();
+ const add=(host,tag,text)=>{
+  const el=document.createElement(tag);
+  el.textContent=text;host.append(el);return el;
+ };
+ const display=(key,label)=>{
+  screen.replaceChildren();
+  add(screen,"h3",label);
+  const locked=Object.hasOwn(lockedMenuLabels,key);
+  if(locked){
+   add(screen,"p","Akses tidak dibenarkan").className="notice";
+   add(screen,"p",key==="referral"?"Akaun ini belum mempunyai akses Affiliate. Semak status akaun di Bayaran & Status.":label+" memerlukan akses Rakan Pembangun atau langganan aktif.");
+   if(key==="transisi"){
+    const plans=document.getElementById("menu-access-transisi-notices");
+    for(const plan of plans?.querySelectorAll(".menu-access-plan")||[]){
+     const card=document.createElement("section");card.className="menu-access-plan";screen.append(card);
+     add(card,"h4",plan.querySelector("h3").textContent);
+     add(card,"p",plan.querySelector("p").textContent);
+     const option=add(card,"button",plan.querySelector("a").textContent);
+     option.type="button";option.addEventListener("click",()=>display(plan.id==="access-transisi-zip"||plan.getAttribute("aria-labelledby")==="access-transisi-zip"?"transisi-zip":"payment",option.textContent));
+    }
+   }else{
+    const pay=add(screen,"button","Buka Bayaran & Status");pay.type="button";
+    pay.addEventListener("click",()=>display("payment","Bayaran & Status"));
+   }
+   return;
+  }
+  if(key==="rph"||key==="account"||key==="guide"){
+   add(screen,"p","Akses akaun: Percuma · 10 daripada 10 janaan RPH berbaki (Web + Telegram).").className="notice";
+   if(key==="rph"){
+    add(screen,"p","Pilih Aliran → Kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.");
+    add(screen,"p","Jana Bahan menggunakan baki janaan percuma. Tiada janaan dibuat dalam pratonton.");
+   }
+  }else if(key==="rph-zip"){
+   add(screen,"p","Pilih set ikut aliran, kurikulum, tahun dan subjek.");
+   add(screen,"p","Butang Muat Turun hanya muncul jika akaun mempunyai akses kepada set itu.");
+  }else if(key==="payment"){
+   add(screen,"p","Status akaun: Percuma.");
+   add(screen,"p","Rakan Pembangun: RM20 sekali bayar. Semakan bayaran dan resit tidak dijalankan di sini.");
+  }else if(key==="transisi-zip"){
+   add(screen,"p","ZIP Transisi sahaja: RM10 sekali bayar.");
+   add(screen,"p","Pratonton ini tidak memaparkan QR sebenar atau menerima resit.");
+  }else if(key==="rpt"){
+   add(screen,"p","PDF RPT boleh dimuat turun selepas log masuk. Word memerlukan akses Rakan Pembangun.");
+  }else{
+   add(screen,"p","Menu ini kelihatan kepada pengguna percuma. Kandungannya tidak disimulasikan dalam pratonton ini.");
+  }
+ };
+ open.addEventListener("click",()=>{
+  if(admin.hidden||modal.open)return;
+  nav.replaceChildren();
+  const links=[...document.querySelectorAll(".app-sidebar .sidebar-tab")];
+  for(const link of links){
+   const key=link.dataset.webView||(link.id==="erph-private-entry"?"erph":"");
+   if(!key||key==="admin")continue;
+   const label=(link.dataset.pageTitle||link.textContent).trim().replace(/\\s+/g," ");
+   const b=add(nav,"button",label);b.type="button";b.className="sidebar-tab";
+   b.addEventListener("click",()=>{
+    for(const entry of nav.querySelectorAll("[aria-current]"))entry.removeAttribute("aria-current");
+    b.setAttribute("aria-current","true");display(key,label);
+   });
+  }
+  display("account","Profil & Akses");modal.showModal();
+ });
+}
+initAdminFreePreview();
+
 function showMenuAccessNotice(name,state){
  const modal=document.getElementById("menu-access-notice");
  const denied=state==="denied";
