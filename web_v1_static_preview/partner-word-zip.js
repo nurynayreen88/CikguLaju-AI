@@ -4,6 +4,7 @@
  const zipObject=(pack,r)=>r.layout==="tahun-unit"?pack[1].replace(/\.zip$/,"-ikut-unit-v3.zip"):pack[1];
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kssr/3/PI_PPKI_JAWI_ALL",[74,"kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip"]],
   ["kssr/4/MATH_PPKI",[154,"kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip"]],
   ["kssr/4/RBT_ALL",[96,"kssr-rbt-sk-tahun-4-hingga-6-ikut-unit-v2.zip"]],
   ["kssr/2/PSV_ALL",[210,"kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-ikut-unit-v2.zip"]],
@@ -159,8 +160,8 @@
     open.addEventListener("click",()=>{
      const years=document.getElementById("zip-year"),subjects=document.getElementById("zip-subject");
      if(!years||!subjects)return;
-     years.value="gabungan";years.dispatchEvent(new Event("change"));
      subjects.value="Reka Bentuk dan Teknologi SK";subjects.dispatchEvent(new Event("change"));
+     years.value="gabungan";years.dispatchEvent(new Event("change"));
     });
     card.append(open);return;
    }
