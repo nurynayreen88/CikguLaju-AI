@@ -1249,13 +1249,18 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 </section>
 <section id="view-rph-zip" class="app-view" aria-labelledby="view-rph-zip-title" hidden>
 <h2 id="view-rph-zip-title" tabindex="-1">Set ZIP RPH</h2>
-<p>Pilih set ikut subjek dan tahun. Fail Word boleh diedit selepas diekstrak.</p>
-<section class="rph-guide" aria-labelledby="rph-zip-bcsk-title">
-<h3 id="rph-zip-bcsk-title">Bahasa Cina SK Tahun 2</h3>
-<p>96 RPH Word dalam satu ZIP.</p>
-<p>RM5 satu set. Termasuk untuk Rakan Pembangun tanpa caj tambahan.</p>
-<p class="notice" role="status">Belum dibuka. Set ini sedang melalui semakan akhir.</p>
-</section>
+<p>Pilih aliran, kurikulum, tahun dan subjek. Satu ZIP mengandungi satu set RPH Word yang boleh diedit.</p>
+<label for="zip-stream">Aliran</label>
+<select id="zip-stream"><option value="">Pilih Aliran</option><option value="perdana">Perdana</option><option value="pendidikan-khas">Pendidikan Khas</option></select>
+<label for="zip-curriculum">Kurikulum</label>
+<select id="zip-curriculum" disabled><option value="">Pilih Aliran dahulu</option></select>
+<label for="zip-year">Tahun</label>
+<select id="zip-year" disabled><option value="">Pilih Kurikulum dahulu</option></select>
+<label for="zip-subject">Subjek</label>
+<select id="zip-subject" disabled><option value="">Pilih Tahun dahulu</option></select>
+<p class="notice" id="zip-catalog-status" role="status" aria-live="polite">Pilih aliran untuk melihat set dalam semakan.</p>
+<section class="rph-guide" id="zip-catalog-result" aria-label="Set RPH dipilih" hidden></section>
+<p class="notice">Jualan belum dibuka. RM5 satu set untuk bukan Rakan Pembangun. Tiada caj tambahan untuk Rakan Pembangun.</p>
 </section>
 <section id="view-rph" class="app-view" aria-labelledby="view-rph-heading" hidden>
 <h2 id="view-rph-heading" tabindex="-1">Sediakan RPH</h2><p id="account-access" class="notice" role="status"></p><section class="rph-guide" aria-label="Cara menyediakan RPH"><h3>Cara menyediakan RPH</h3><p><strong>1.</strong> Pilih Aliran dan kurikulum → Tahun → Subjek → Unit/Tajuk → Lesson/PdP.</p><p><strong>2.</strong> Pilih kelas, tarikh, waktu mula/tamat dan bilangan murid jika perlu.</p><p><strong>3.</strong> Tekan <strong>Jana Bahan</strong> untuk melihat RPH Word, RPH PDF, Buku Teks, Audio dan Buku Aktiviti yang tersedia bagi Lesson/PdP ini, kemudian muat turun bahan pilihan.</p><p class="notice">Hanya RPH yang mempunyai sumber lengkap tersedia. 10 janaan RPH percuma dikongsi antara Web dan Telegram. Rakan Pembangun yang aktif mendapat akses tanpa had.</p></section><p id="selection-help" class="selection-help" role="status">Mula dengan memilih kurikulum.</p>
@@ -4846,6 +4851,69 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
 <script src="/assets/special-activities.js?v=transisi-lembaran-20261213"></script>
 
 <script src="/assets/partner-word-zip.js" defer></script>
+<script id="zip-catalog-filters">
+(() => {
+  // Preview metadata only. No files, order creation, entitlements or payment URLs.
+  const packs = [
+    ["KSSR",2,"Bahasa Cina SK","",96],
+    ...[[2,111],[3,111],[4,117],[5,117],[6,117]].map(([y,n])=>["KSSR",y,"Matematik SK","",n]),
+    ["KP2027",1,"Alam dan Manusia SK","",93],
+    ["KP2027",1,"Bahasa Melayu SK","Bank Tema",178],
+    ["KP2027",1,"Bahasa Inggeris SK","Berpandukan Dokumen Kurikulum",151],
+    ["KP2027",1,"Bahasa Inggeris SK","Bright Minds",150],
+    ["KP2027",1,"Matematik SK","",125],
+    ["KP2027",1,"Pendidikan Islam SK","",113],
+    ["KP2027",1,"Pendidikan Jasmani SK","",96],
+    ["KP2027",1,"Pendidikan Moral SK","",113]
+  ];
+  const [stream,curriculum,year,subject,status,result] = ["zip-stream","zip-curriculum","zip-year","zip-subject","zip-catalog-status","zip-catalog-result"].map(id=>document.getElementById(id));
+  if (![stream,curriculum,year,subject,status,result].every(Boolean)) return;
+  const unique = list => [...new Set(list)];
+  function setOptions(select, label, values) {
+    select.replaceChildren(new Option(label,""), ...values.map(v=>new Option(String(v),String(v))));
+    select.value="";
+    select.disabled=values.length===0;
+  }
+  const filtered = () => stream.value==="perdana" ? packs : [];
+  const byCurriculum = () => filtered().filter(p=>p[0]===curriculum.value);
+  const byYear = () => byCurriculum().filter(p=>String(p[1])===year.value);
+  function showResults() {
+    const matching = byYear().filter(p=>p[2]===subject.value);
+    result.replaceChildren();
+    result.hidden = matching.length===0;
+    status.textContent = matching.length ? "Set di bawah belum dibuka." :
+      stream.value==="pendidikan-khas" ? "Belum ada set ZIP dalam senarai Pendidikan Khas." :
+      !stream.value ? "Pilih aliran untuk melihat set dalam semakan." :
+      !curriculum.value ? "Pilih kurikulum." : !year.value ? "Pilih tahun." : "Pilih subjek.";
+    for (const [,y,s,edition,n] of matching) {
+      const heading=document.createElement("h3");
+      heading.textContent=s+" Tahun "+y+(edition ? " · "+edition : "");
+      const copy=document.createElement("p");
+      copy.textContent=n+" RPH Word dalam satu ZIP · Dalam semakan";
+      result.append(heading,copy);
+    }
+  }
+  function changeYear() {
+    setOptions(subject,year.value?"Pilih Subjek":"Pilih Tahun dahulu",unique(byYear().map(p=>p[2])));
+    showResults();
+  }
+  function changeCurriculum() {
+    const years=unique(byCurriculum().map(p=>p[1])).sort((a,b)=>a-b);
+    setOptions(year,curriculum.value?"Pilih Tahun":"Pilih Kurikulum dahulu",years);
+    for (const opt of year.options) if (opt.value) opt.textContent="Tahun "+opt.value;
+    changeYear();
+  }
+  function changeStream() {
+    setOptions(curriculum,stream.value?"Pilih Kurikulum":"Pilih Aliran dahulu",unique(filtered().map(p=>p[0])));
+    changeCurriculum();
+  }
+  stream.addEventListener("change",changeStream);
+  curriculum.addEventListener("change",changeCurriculum);
+  year.addEventListener("change",changeYear);
+  subject.addEventListener("change",showResults);
+  changeStream();
+})();
+</script>
 </body>
 </html>
 
