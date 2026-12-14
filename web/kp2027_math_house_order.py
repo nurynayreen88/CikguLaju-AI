@@ -1,9 +1,11 @@
-"""Three-box Word master for already verified KP2027 Matematik dan Manusia SK."""
+"""Word master for the approved KP2027 Matematik SK ordinary bank."""
 from copy import deepcopy
 from io import BytesIO
 import os
+import re
 
 from docx import Document
+from docx.enum.table import WD_CELL_VERTICAL_ALIGNMENT
 from docx.oxml.ns import qn
 from docx.shared import Pt
 
@@ -64,8 +66,84 @@ def _split(raw):
     return out.getvalue()
 
 
+def _align_teacher_header(d):
+    from datetime import datetime
+    from web.kp2027_pilot_teacher_fields import TeacherFieldError
+
+    header=d.tables[0].rows[0]
+    left,right=header.cells[0],header.cells[-1]
+    l=list(left.paragraphs)
+    r=list(right.paragraphs)
+    if (len(l) != 4 or len(r) != 5 or l[0].text != _HEAD or l[1].text != "Tahun 1"
+            or not l[2].text.startswith("Tajuk:") or not l[3].text.startswith("Kandungan:")
+            or r[0].text != "Maklumat PdP"
+            or any(not p.text.startswith(k+":") for p,k in zip(r[1:],("Kelas","Tarikh","Masa","Bil. Murid")))):
+        raise TeacherFieldError("Kotak maklumat Matematik tidak sepadan.")
+    values=[p.text.split(":",1)[1].strip() for p in r[1:]]
+    values=[v if v and set(v)!={"_"} else "" for v in values]
+    day=""
+    if values[1]:
+        weekday=datetime.strptime(values[1],"%d/%m/%Y").weekday()
+        day=("Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu","Ahad")[weekday]
+
+    def set_text(p, text):
+        runs=list(p.runs)
+        run=next((x for x in runs if x.text.strip()),None)
+        if run is None:
+            run=runs[0] if runs else p.add_run()
+        run.text=text
+        for rr in runs:
+            if rr._r is not run._r:
+                rr.text=""
+
+    def field(p, label, value, stop):
+        fmt=p.paragraph_format
+        fmt.tab_stops.clear_all()
+        fmt.tab_stops.add_tab_stop(Pt(stop))
+        fmt.left_indent=Pt(stop+7)
+        fmt.first_line_indent=Pt(-stop-7)
+        fmt.space_after=Pt(0)
+        fmt.space_before=Pt(0)
+        set_text(p,label+"\t:"+(" "+value if value else ""))
+
+    for p,label,value in zip(l,("Subjek","Tahun","Tajuk","Kandungan"),
+            ("Matematik","1",l[2].text.split(":",1)[1].strip(),l[3].text.split(":",1)[1].strip()),strict=True):
+        field(p,label,value,65)
+    set_text(r[0],"Maklumat Kelas")
+    left.vertical_alignment = right.vertical_alignment = WD_CELL_VERTICAL_ALIGNMENT.TOP
+    heading = deepcopy(r[0]._p)
+    l[0]._p.addprevious(heading)
+    set_text(left.paragraphs[0], "Maklumat Subjek")
+    for p in left.paragraphs[1:]:
+        for run in p.runs:
+            run.bold = False
+    r[2]._p.addnext(deepcopy(r[2]._p))
+    for p,label,value in zip(right.paragraphs[1:],("Kelas","Tarikh","Hari","Masa","Bil. Murid"),
+            (values[0],values[1],day,values[2],values[3]),strict=True):
+        field(p,label,value,62)
+
+
 def word_master(raw, fields):
     d=Document(BytesIO(personalize_approved_rph(_split(raw),"word",fields)))
+    _align_teacher_header(d)
+    # The archived Kumpulan/Lesson banner is redundant for this common bank.
+    # Apply the existing title-only setting separately below.
+    for paragraph in tuple(d.paragraphs):
+        if re.fullmatch(r"KP2027 • TAHUN 1 • Kumpulan [AB] • Lesson [0-9]{3}",
+                        paragraph.text.strip()):
+            paragraph._p.getparent().remove(paragraph._p)
+    from web.kp2027_pilot_teacher_fields import parse_teacher_fields
+    if parse_teacher_fields(fields)["_reflection_mode"] == "auto":
+        names = {_label(row): row.cells[-1] for table in d.tables for row in table.rows}
+        criterion = " ".join(names["Kriteria Kejayaan"].text.split())
+        remediation = " ".join(names["Pemulihan"].text.split())
+        cell = names["Refleksi"]
+        paragraph = cell.paragraphs[0]
+        run = paragraph.runs[0] if paragraph.runs else paragraph.add_run()
+        run.text = (criterion + "\nBilangan murid menguasai:"
+                    "\nBilangan murid belum menguasai:\nSusulan: " + remediation)
+        for other in paragraph.runs[1:]:
+            other.text = ""
     for t in d.tables:
         for r in t.rows:
             for c in r.cells:
@@ -82,15 +160,16 @@ def word_master(raw, fields):
         if fmt.space_after is not None:fmt.space_after=Pt(0)
         if fmt.space_before is not None:fmt.space_before=Pt(0)
     for sec in d.sections:
-        sec.top_margin=Pt(27)
-        sec.bottom_margin=Pt(24)
+        sec.top_margin=Pt(22)
+        sec.bottom_margin=Pt(20)
     apply(d)
     out=BytesIO();d.save(out)
     result_bytes=out.getvalue()
     if os.getenv("CIKGULAJU_RPH_TITLE_TABLE_KP2027_MATH_SK")=="1":
         from web.rph_table_spacing import apply_rph_line_spacing, only_title_and_tables
         result_bytes=apply_rph_line_spacing(only_title_and_tables(result_bytes),
-                                           line_spacing=1.2, max_body_v_padding_pt=2.25)
+                                           line_spacing=1.10, max_body_v_padding_pt=1.45,
+                                           page_vertical_margins_pt=(22, 20))
     return result_bytes
 
 
@@ -115,3 +194,4 @@ def render(raw_word, fmt, fields, *, converter=None):
         if not all(k in content for k in ("Kriteria Kejayaan","Set Induksi","Refleksi")):
             raise ValueError("Medan PDF Matematik tidak dapat disahkan.")
     return output
+
