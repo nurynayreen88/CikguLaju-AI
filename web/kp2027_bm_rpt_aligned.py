@@ -105,6 +105,9 @@ def _reflection(r,fields):
     mode=fields.get('_reflection_mode','auto')
     if mode=='manual':return fields.get('_reflection','')
     # Do not infer mastery counts from the teacher's class size or RPT.
+    if r.get('_asal_3x2_pilot') is True:
+        return (r['criteria']+'\nBilangan murid menguasai: \n'
+                'Bilangan murid belum menguasai: \nTindakan susulan: '+r['remedial'])
     return (r['criteria']+'\n'
             'Bilangan murid menguasai:        Bilangan murid belum menguasai:        \n'
             'Tindakan susulan: '+r['remedial'])
@@ -259,10 +262,16 @@ def _pdf(r,fields):
     if not result.startswith(b'%PDF-'):raise Unavailable('PDF RPH tidak dapat disahkan')
     return result
 
-def render(group,n,fmt,fields=None):
+def render(group,n,fmt,fields=None,*,pilot=False):
     if fmt not in FMTS:raise Unavailable('Format RPH tidak sah')
     from web.kp2027_pilot_teacher_fields import parse_teacher_fields
     data=lesson(group,n)
+    if pilot and n in (2,3,4):
+        from web.kp2027_bm_legacy_activity_pilot import apply
+        raw=approved_source()[group][str(n)]
+        amended=apply("Bank Asal",SOURCE_SHA,group,n,raw)
+        if amended is not raw:
+            data={**data,"activities":amended["activities"],"_asal_3x2_pilot":True}
     valid=parse_teacher_fields(fields or {})
     output=_docx(data,valid) if fmt=='word' else _pdf(data,valid)
     if not 2000<=len(output)<=200000:raise Unavailable('Saiz RPH tidak sah')
