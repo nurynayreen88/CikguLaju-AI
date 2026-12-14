@@ -51,13 +51,23 @@ PI_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kp2027-pendidikan-islam-
 ARAB_T4_KEY = ("kssr", "4", "ARAB")
 ARAB_T4_BANK_PIN = "7e9ec0809fd21a55ef2de726ae5bd969fe3b50f1ebfd7ac207065b6b0af92ab1"
 ARAB_T4_PATH = "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-4-v1-kolon.zip"
-ARAB_MORE = {("kssr", str(y), "ARAB"): y for y in (5, 6)}
+ARAB_MORE = {("kssr", str(y), "ARAB"): y for y in (2, 3, 5, 6)}
 ARAB_BANK_PINS = {
+    2: "e4ec5cd243f6ecd5515e3750e5796425c72b81795be4fa2252b85cdee34c1f5c",
+    3: "b5e9a6d171845af12c00b7385ddb089d49269930d743922dee8cc7cc17107cd1",
     4: ARAB_T4_BANK_PIN,
     5: "1f18bc0c038f0c9c5315446a5b6ff2eadf1e7fe3b74139c7b6eecee3afff8b22",
     6: "6d01f9ae827c47eb9d254be71c4d1b29cab33762d42f95fcfe1a485c5c9c2f29",
 }
 PACKS = {
+    ("kssr", "2", "ARAB"): (
+        "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-2-v1-kolon.zip",
+        "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_2_KSSR_Word.zip", 60, 2186298,
+        "6d9b3e5ae9394180606b6eaa4d19b6914d1bdd6e3e8e943e2b6e0e634bd69b87"),
+    ("kssr", "3", "ARAB"): (
+        "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-3-v1-kolon.zip",
+        "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_3_KSSR_Word.zip", 60, 2184945,
+        "d084694be994f66b49d8fec057bd2d51678441f200101559a2bbe0c70c230083"),
     ("kssr", "5", "ARAB"): (
         "/object/sign/" + BUCKET + "/rph-partner-word/kssr-bahasa-arab-sk-tahun-5-v1-kolon.zip",
         "CikguLaju_RPH_Bahasa_Arab_SK_Tahun_5_KSSR_Word.zip", 60, 2187724,
