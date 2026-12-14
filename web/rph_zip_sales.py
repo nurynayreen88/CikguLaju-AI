@@ -57,7 +57,10 @@ def _verified_qr(conf):
     pin = _pin(conf)
     if not pin:
         abort(404)
-    image, mime = _shared_qr()
+    try:
+        image, mime = _shared_qr()
+    except (OSError, ValueError, TypeError, ProfileUnavailable) as exc:
+        raise ProfileUnavailable("QR RM5 belum tersedia.") from exc
     if sha256(image).hexdigest() != pin:
         raise ProfileUnavailable("QR RM5 belum disahkan.")
     return image, mime
@@ -114,6 +117,7 @@ ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Semak Bayaran Set ZIP RPH</title>
 <h1>Semak Bayaran Set ZIP RPH</h1><p><a href="/menu/pusat-admin">Kembali ke Pusat Admin</a></p>
 <p>Padankan RM5, kod pesanan pada ruangan Reference dan nombor rujukan transaksi dengan rekod bank. Kelulusan hanya membuka set yang dibayar.</p>
+<p><a href="{{base}}/admin/preview">Pratonton Pembeli RM5</a> · Semak QR tanpa pesanan atau transaksi sebenar.</p>
 {% for row in rows %}
 <article><h2>{{row.order_code}} / {{row.set_key}}</h2>
 <a href="{{base}}/admin/{{row.id}}/receipt">Buka resit</a>
@@ -128,6 +132,25 @@ ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
 </form></article>
 {% else %}<p>Tiada resit menunggu semakan.</p>{% endfor %}
 </html>"""
+
+PREVIEW_PAGE = """<!doctype html><html lang="ms"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Pratonton Pembeli Set ZIP RPH</title>
+<main><h1>Pratonton Pembeli Set ZIP RPH</h1>
+<p><a href="{{base}}/admin">Kembali ke Semakan Resit</a></p>
+<p><strong>Pratonton admin sahaja. Jangan imbas atau buat bayaran dari pratonton ini.</strong></p>
+<form method="get">
+<label>Set ZIP RPH <select name="set" required>
+<option value="">Pilih set</option>
+{% for sku, label in options %}<option value="{{sku}}"{% if sku == selected %} selected{% endif %}>{{label}}</option>{% endfor %}
+</select></label> <button>Semak paparan pembeli</button></form>
+{% if state == 'available' %}
+<section><h2>Bayar RM5</h2><p>{{word_count}} RPH Word dalam satu ZIP</p>
+<p>Masukkan kod pesanan dalam ruangan Reference bank, kemudian bayar RM5.</p>
+<p><strong>KOD CONTOH</strong> · Salin Kod Pesanan</p>
+<img alt="Kod QR DuitNow bayaran RM5 disahkan" width="230" height="230" src="{{qr_url}}">
+<p>Hantar Resit · Muat Semula Status Bayaran</p></section>
+{% elif state == 'closed' %}<p>QR atau set belum tersedia untuk pembelian. Jangan buat bayaran dahulu.</p>{% endif %}
+</main></html>"""
 
 def make_sales_blueprint(packs, pack_ready, sign):
     bp = Blueprint("standalone_rph_zip_sale", __name__)
@@ -156,6 +179,12 @@ def make_sales_blueprint(packs, pack_ready, sign):
             "Referrer-Policy":"no-referrer"})
         return response
 
+    def sale_open_for_set(conf, key):
+        if not _pin(conf) or not pack_ready(conf, key):
+            return False
+        _verified_qr(conf)
+        return True
+
     @bp.get(PREFIX)
     def status():
         key=picked(request.args)
@@ -173,9 +202,8 @@ def make_sales_blueprint(packs, pack_ready, sign):
             return jsonify(_public(row))
         if row and row["status"]=="awaiting_receipt" and not active:
             return jsonify(_public(row)|{"accept_receipt_only":True})
-        if not active or not pack_ready(conf,key):
+        if not active or not sale_open_for_set(conf,key):
             return jsonify(status="closed")
-        _verified_qr(conf)
         return jsonify(_public(row))
 
     @bp.post(PREFIX+"/order")
@@ -185,9 +213,8 @@ def make_sales_blueprint(packs, pack_ready, sign):
         conf,uid,account=buyer_gate()
         if account.get("rakan_pembangun") is True:
             return jsonify(status="included")
-        if not _pin(conf) or not pack_ready(conf,key):
+        if not sale_open_for_set(conf,key):
             abort(404)
-        _verified_qr(conf)
         sku="/".join(key);row=_latest(conf,uid,sku)
         if row and row["status"] in ("awaiting_receipt","pending","approved"):
             return jsonify(_public(row))
@@ -276,6 +303,43 @@ def make_sales_blueprint(packs, pack_ready, sign):
         rows=_rest(conf,TABLE,"GET",{"select":"id,set_key,order_code",
                     "status":"eq.pending","order":"submitted_at.asc","limit":"50"})
         return render_template_string(ADMIN_PAGE,rows=rows,base=PREFIX)
+
+    def preview_key(selected):
+        key = tuple(selected.split("/"))
+        if key not in packs:
+            abort(404)
+        return key
+
+    @bp.get(PREFIX+"/admin/preview")
+    def admin_preview():
+        conf,_=gate(admin=True)
+        selected=request.args.get("set","")
+        state="choose"
+        word_count=0
+        if selected:
+            key=preview_key(selected)
+            state="closed"
+            try:
+                # Check the same order store and QR/pack gates without creating a buyer record.
+                _rest(conf,TABLE,"GET",{"select":"id","limit":"0"})
+                if sale_open_for_set(conf,key):
+                    state="available"
+                    word_count=packs[key][2]
+            except ProfileUnavailable:
+                pass
+        return render_template_string(PREVIEW_PAGE,base=PREFIX,selected=selected,state=state,
+            word_count=word_count,qr_url=PREFIX+"/admin/preview/qr?"+urlencode({"set":selected}),
+            options=[("/".join(key),pack[1].removesuffix(".zip").replace("-"," ").title())
+                     for key,pack in packs.items()])
+
+    @bp.get(PREFIX+"/admin/preview/qr")
+    def admin_preview_qr():
+        conf,_=gate(admin=True)
+        key=preview_key(request.args.get("set",""))
+        if not _pin(conf) or not pack_ready(conf,key):
+            abort(404)
+        raw,mime=_verified_qr(conf)
+        return Response(raw,mimetype=mime)
 
     @bp.get(PREFIX+"/admin/<uuid:oid>/receipt")
     def proof(oid):
