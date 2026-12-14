@@ -141,7 +141,7 @@ class ReviewedRBT(unittest.TestCase):
     def test_muzik_year2_reflection_uses_same_word_master_for_pdf(self):
         from io import BytesIO
         from docx import Document
-        from web.kssr_muzik_t2_reflection import format_year2, normalize_auto_reflection
+        from web.kssr_muzik_reviewed_reflection import format_music, normalize_auto_reflection
         doc=Document()
         table=doc.add_table(rows=1,cols=2)
         left,right=table.rows[0].cells
@@ -167,8 +167,8 @@ class ReviewedRBT(unittest.TestCase):
         with patch.object(rbt,"_office_pdf",return_value=b"%PDF-test") as convert:
             for f in (fields,{**fields,"class":"2 Cemerlang","date":"2027-02-02"},
                       {**fields,"reflection":"Catatan guru: 10 orang perlu bimbingan."}):
-                word=format_year2(asset,f,"word").getvalue()
-                self.assertEqual(format_year2(asset,f,"pdf").getvalue(),b"%PDF-test")
+                word=format_music(asset,f,"word",2).getvalue()
+                self.assertEqual(format_music(asset,f,"pdf",2).getvalue(),b"%PDF-test")
                 docx,pdf_master=[Document(BytesIO(x)) for x in (word,convert.call_args.args[0])]
                 self.assertEqual(docx.tables[-1].cell(2,1).text,pdf_master.tables[-1].cell(2,1).text)
                 self.assertEqual(docx.tables[-1].cell(1,1).text,c.cell(1,1).text)
@@ -184,4 +184,9 @@ class ReviewedRBT(unittest.TestCase):
                     self.assertEqual(docx.tables[0].cell(0,1).paragraphs[3].text,"Hari\t: Selasa")
         left.paragraphs[1].text="Tahun 3"
         stream=BytesIO();doc.save(stream);other=stream.getvalue()
-        self.assertIs(normalize_auto_reflection(other),other)
+        self.assertIs(normalize_auto_reflection(other,2),other)
+        for year in (3,4,5,6):
+            left.paragraphs[1].text = f"Tahun {year}"
+            stream = BytesIO(); doc.save(stream)
+            self.assertIsNot(normalize_auto_reflection(stream.getvalue(),year),stream.getvalue())
+            self.assertIn("Bilangan murid menguasai:", Document(BytesIO(normalize_auto_reflection(stream.getvalue(),year))).tables[-1].cell(2,1).text)
