@@ -72,12 +72,12 @@ PACKS = {
     ("kssr", "4", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-4-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_4_KSSR_Word.zip",
                            117, 4346407, "444c4fbf8d220c83fbadfabe5f0c8b6620d3bcf5ecb8817a14f778f7d7413b79"),
-    ("kssr", "5", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-5-v1.zip",
+    ("kssr", "5", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-5-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_5_KSSR_Word.zip",
-                           117, 4625408, "f4e40754e80b1a1470da61d4262ad7b41fb041a57d277fadbd225bf0d520e44e"),
-    ("kssr", "6", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-6-v1.zip",
+                           117, 4337198, "db91d205b5a73364a15b8f24790669299d334ab5319ce001996d8934a2ea9b80"),
+    ("kssr", "6", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-6-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_6_KSSR_Word.zip",
-                           117, 4627276, "ba4c7b3a3e2702b36319d02022200a0a46795ec94f39a7048cdd090185143544"),
+                           117, 4338988, "f8cba06cfeae0c4db4451132d4e992e771d1f9ead3a5687724ad384c2981f1fc"),
 
 }
 
