@@ -108,6 +108,10 @@ def document(selected,fmt):
         if not valid_teacher_fields(teacher) or not ready(year):
             raise ValueError("Unavailable Muzik bank")
         item=selection(selected["unit"],selected["lesson"],year)
-        return format_reviewed_document(lambda kind:_asset(year,item,kind),teacher,fmt)
+        asset=lambda kind:_asset(year,item,kind)
+        if year == 2:
+            from web.kssr_muzik_t2_reflection import format_year2
+            return format_year2(asset,teacher,fmt)
+        return format_reviewed_document(asset,teacher,fmt)
     except Exception as exc:
         raise NativeRPHUnavailable("Approved Muzik file unavailable") from exc
