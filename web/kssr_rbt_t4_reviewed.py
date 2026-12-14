@@ -268,6 +268,7 @@ def document(selected,fmt):
         if not valid_teacher_fields(teacher) or not ready(year):
             raise ValueError("Unavailable RBT bank")
         item=selection(selected["unit"],selected["lesson"],year)
-        return format_reviewed_document(lambda kind:_asset(year,item,kind),teacher,fmt)
+        from web.kssr_muzik_reviewed_reflection import format_rbt
+        return format_rbt(lambda kind:_asset(year,item,kind),teacher,fmt,year)
     except Exception as exc:
         raise NativeRPHUnavailable("Approved RBT file unavailable") from exc
