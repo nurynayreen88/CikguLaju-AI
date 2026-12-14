@@ -1334,6 +1334,7 @@ def create_blueprint():
         A failed renderer/invalid file never spends a credit. An authenticated
         paid user never spends credits. No browser may choose a quota reference.
         """
+        from web import moral_m96_reviewed_reflection as moral_m96
         from web.native_telegram_rph_client import request_native_rph, NativeRPHUnavailable
         arabic_word_pdf = (fmt == "pdf" and selected.get("subject") == "ARAB"
                            and selected.get("source") == "telegram-provisional-subjects-2027")
@@ -1341,6 +1342,7 @@ def create_blueprint():
             from web.native_telegram_other_draft_client import arabic_pdf_enabled
             arabic_word_pdf = arabic_pdf_enabled(selected["year"])
         effective_fmt = "word" if arabic_word_pdf else fmt
+        relaid_moral = False
         relaid_english = False
         reviewed_ppki = False
         try:
@@ -1445,6 +1447,20 @@ def create_blueprint():
             elif selected.get("source") == "telegram-integrated-english-2027":
                 from web.native_telegram_integrated_english_client import request_integrated
                 document = request_integrated(selected, fmt)
+            elif moral_m96.applicable(selected):
+                native_word = request_native_rph(selected, "word")
+                try:
+                    document = moral_m96.reformat(native_word, selected)
+                except ValueError:
+                    document = native_word if fmt == "word" else request_native_rph(selected, fmt)
+                else:
+                    if fmt == "pdf":
+                        try:
+                            from web.rpt_word_master_remote import convert
+                            document = BytesIO(convert(document.getvalue(), 1, timeout=90))
+                        except Exception as exc:
+                            raise NativeRPHUnavailable("Moral Word-to-PDF conversion unavailable") from exc
+                    relaid_moral = True
             elif english_native_relayout.applicable(selected):
                 native_word = request_native_rph(selected, "word")
                 try:
@@ -1492,7 +1508,7 @@ def create_blueprint():
         # Existing activity titles may be bolded without changing any RPH
         # content, Word tables, SK/SP, teacher information or trial quota.
         # Unknown layouts always keep Telegram's original DOCX unchanged.
-        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,bcsk.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
+        if effective_fmt == "word" and not reviewed_ppki and not relaid_english and not relaid_moral and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,bcsk.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
             from web.rph_activity_heading_delivery import style_word_activity_titles
             document = style_word_activity_titles(document)
             # Visual-only KP2027-style palette/borders on verified KSSR native
@@ -1505,7 +1521,7 @@ def create_blueprint():
         # verifiably matching document cell and never the private PI v2 source.
         # Run BEFORE charging any trial quota.
         from web.rph_reflection_universal import personalize_verified_document
-        if not reviewed_ppki and not relaid_english and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,bcsk.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
+        if not reviewed_ppki and not relaid_english and not relaid_moral and not selected.get("aquatics_v2_id") and selected.get("source") not in {bm_release.SOURCE,bm_y3_pilot.SOURCE,bm_pkjr.SOURCE,bm_y4.SOURCE,bm_y5.SOURCE,bm_y6.SOURCE,psv_reviewed.SOURCE,english_y5_web.SOURCE,science_y23.SOURCE,bcsk.SOURCE,"kssr-rbt-t4-reviewed-files","kssr-muzik-t2-t3-reviewed-files","kssr-arab-sk-reviewed-word-master"}:
             document = personalize_verified_document(document, effective_fmt, selected)
         if arabic_word_pdf:
             try:
