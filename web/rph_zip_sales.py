@@ -145,6 +145,7 @@ PREVIEW_PAGE = """<!doctype html><html lang="ms"><meta charset="utf-8">
 </select></label> <button>Semak paparan pembeli</button></form>
 {% if state == 'available' %}
 <section><h2>Bayar RM5</h2><p>{{word_count}} RPH Word dalam satu ZIP</p>
+{% if layout == 'tahun-unit' %}<p>Disusun ikut tahun dan unit.</p>{% endif %}
 <p>Masukkan kod pesanan dalam ruangan Reference bank, kemudian bayar RM5.</p>
 <p><strong>KOD CONTOH</strong> · Salin Kod Pesanan</p>
 <img alt="Kod QR DuitNow bayaran RM5 disahkan" width="230" height="230" src="{{qr_url}}">
@@ -152,7 +153,7 @@ PREVIEW_PAGE = """<!doctype html><html lang="ms"><meta charset="utf-8">
 {% elif state == 'closed' %}<p>QR atau set belum tersedia untuk pembelian. Jangan buat bayaran dahulu.</p>{% endif %}
 </main></html>"""
 
-def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset()):
+def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pack=None):
     bp = Blueprint("standalone_rph_zip_sale", __name__)
     def picked(values):
         if not hasattr(values, "get"):
@@ -293,8 +294,11 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset()):
         key=by_row(row)
         if not pack_ready(conf,key):
             abort(503)
-        path,filename,count,_,checksum=packs[key]
-        return jsonify(url=sign(conf,path,filename),word_count=count,sha256=checksum)
+        params=request.get_json(silent=True)
+        pick=params.get("layout") if isinstance(params,dict) else None
+        pack, layout = layout_pack(conf,key,pick) if layout_pack is not None else (packs[key],"asal")
+        path,filename,count,_,checksum=pack
+        return jsonify(url=sign(conf,path,filename),word_count=count,sha256=checksum,layout=layout)
 
     @bp.get(PREFIX+"/admin/link")
     def admin_link():
@@ -339,6 +343,7 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset()):
         selected=request.args.get("set","")
         state="choose"
         word_count=0
+        layout="asal"
         if selected:
             key=preview_key(selected)
             state="closed"
@@ -348,10 +353,12 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset()):
                 if sale_open_for_set(conf,key):
                     state="available"
                     word_count=packs[key][2]
+                    if layout_pack is not None:
+                        _,layout=layout_pack(conf,key,"tahun-unit")
             except ProfileUnavailable:
                 pass
         return render_template_string(PREVIEW_PAGE,base=PREFIX,selected=selected,state=state,
-            word_count=word_count,qr_url=PREFIX+"/admin/preview/qr?"+urlencode({"set":selected}),
+            word_count=word_count,layout=layout,qr_url=PREFIX+"/admin/preview/qr?"+urlencode({"set":selected}),
             options=[("/".join(key),pack[1].removesuffix(".zip").replace("-"," ").title())
                      for key,pack in packs.items() if key not in retired])
 
