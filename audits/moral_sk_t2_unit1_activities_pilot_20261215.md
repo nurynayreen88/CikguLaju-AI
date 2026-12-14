@@ -58,21 +58,23 @@
 
 ## PdP 004 · SP 1.1; 1.2
 
-**Aktiviti 1 (20 minit): Pilih tindakan dalam dua situasi**
-1. Guru menawarkan dua kad keluarga rekaan yang menunjukkan amalan berbeza dan sikap saling menghormati.
-2. Murid memilih satu tindakan yang sesuai bagi setiap kad dan menerangkan mengapa pilihan itu sesuai dengan watak.
+**Objektif dan kriteria:** Murid memberi dua contoh perlakuan yang sesuai dalam keluarga (1.1) dan menghuraikan satu tujuan bagi salah satu perlakuan (1.2). Cara melakukan perlakuan boleh membantu perbincangan, tetapi bukan bukti bagi kata tugas menghuraikan tujuan.
 
-**Aktiviti 2 (20 minit): Bezakan cara dengan tujuan**
-1. Murid memilih salah satu tindakan dan menyusun dua kad berlabel Cara dan Tujuan.
-2. Murid menunjukkan cara melakukan tindakan dan menerangkan tujuannya; pasangan mengenal pasti ayat yang hanya menjawab cara.
+**Aktiviti 1 (20 minit): Baca gambar dan konteks**
+1. Guru menunjukkan dua gambar bahan PdP004 dan menerangkan konteks rekaan, termasuk bahawa keluarga Ina mengaitkan salam dengan ajaran menghormati orang tua. Jangan tentukan pegangan watak daripada rupa atau nama.
+2. Murid memadankan dua gambar dengan tindakan yang bersesuaian, kemudian menyebut apa yang berlaku pada setiap gambar. Ini latihan dengan sokongan, bukan bukti kendiri.
 
-**Aktiviti 3 (10 minit): Semak kad individu dan betulkan**
-1. Murid menulis dua contoh tindakan, kemudian memberi cara serta tujuan bagi satu contoh.
-2. Guru menyemak bukti untuk kedua-dua SP; murid membetulkan satu jawapan berdasarkan maklum balas.
+**Aktiviti 2 (20 minit): Terangkan tujuan, bukan cara**
+1. Murid memilih satu tindakan daripada dua situasi dan menyampaikan tujuannya secara lisan atau bertulis.
+2. Pasangan membezakan penerangan tujuan daripada ayat yang hanya mengulang tindakan. Guru menerima alasan munasabah dalam konteks, bukan satu jawapan hafalan.
 
-**Evidens:** Cadangan: dua tindakan yang sesuai, cara melaksanakan salah satu tindakan dan tujuan tindakan itu; tanda dua contoh (1.1) dan huraian tujuan (1.2) secara berasingan.
+**Aktiviti 3 (10 minit): Respons individu tanpa pilihan jawapan**
+1. Guru memberi satu konteks baharu secara lisan: sebuah keluarga mahu mengamalkan ajaran menghormati orang tua dan membantu ahli keluarga. Tanpa pilihan jawapan, murid memberi dua contoh perlakuan yang sesuai.
+2. Murid menghuraikan satu tujuan yang munasabah bagi salah satu contoh; guru merekod dua contoh dan satu tujuan pada petak berasingan, serta menyemak pembetulan selepas rekod pertama.
 
-**Tahan penerbitan:** Kriteria asal menyebut cara dan sebab, tetapi PBD menyebut dua butiran untuk SP 1.2. Selaraskan objektif, kriteria dan PBD supaya cara ialah sokongan dan huraian tujuan ialah bukti SP 1.2. Jangan terbit satu bahagian sahaja.
+**Evidens dan refleksi:** SP 1.1 = 2 contoh sesuai secara kendiri; SP 1.2 = 1 huraian tujuan yang menghubungkan tindakan dengan nilai yang nyata dalam situasi (contohnya menghormati datuk, bukan sekadar “sebab bersalam”). Respons lisan, AAC atau tulisan diterima; respons berpandu direkod berasingan. Refleksi merekod bilangan murid yang memenuhi kedua-dua kriteria dan susulan untuk yang belum memenuhi. Jangan menilai pegangan peribadi.
+
+**Padanan bahan:** Visual dua padanan + satu respons tujuan pada PDF contoh ialah latihan awal. Tambah 4–6 item pelbagai yang berkait dengan kemahiran dan satu susulan ringkas untuk pakej penuh Tahap 1. Contoh: empat kad situasi untuk padanan gambar–tindakan, dua pilihan tujuan bergambar, kemudian satu huraian ringkas secara lisan. Jangan kira padanan awal sebagai evidens kendiri. PDF lengkap baharu dan penyesuaian templat/PBD perlu diperiksa sebelum mengaktifkan PdP004.
 
 ## PdP 005 · SP 1.3
 
@@ -92,21 +94,23 @@
 
 ## PdP 006 · SP 1.4
 
-**Aktiviti 1 (20 minit): Namakan perasaan dua watak**
-1. Murid melihat dua sudut pandang bagi kes keluarga rekaan dan memilih kad perasaan untuk setiap watak.
-2. Murid menerangkan pemilihan satu kad berdasarkan tindakan dalam gambar, bukan pengalaman keluarganya.
+**Objektif dan kriteria:** Murid menyatakan satu perasaan yang munasabah selepas watak melaksanakan perlakuan patuh kepada ajaran agama, dan mengaitkannya dengan satu sebab daripada situasi. RPT kekal dengan satu perasaan; respons watak kedua ialah pengukuhan dan tidak menukar ambang.
 
-**Aktiviti 2 (20 minit): Tukar perspektif dalam dialog**
-1. Pasangan menggunakan rangka ayat «Saya berasa … kerana …» untuk satu watak, kemudian bertukar peranan.
-2. Murid menambah baik satu ayat dengan menyebut situasi sebenar watak dan menggunakan ungkapan berhemah.
+**Aktiviti 1 (20 minit): Lihat pilihan perasaan**
+1. Guru bercerita secara ringkas tentang watak keluarga rekaan yang melakukan satu amalan dalam konteks yang telah dinyatakan, tanpa meminta pengalaman keluarga murid.
+2. Murid meneliti dua ekspresi watak dan memilih satu emosi yang munasabah, serta menunjukkan butiran yang membantunya memilih.
 
-**Aktiviti 3 (10 minit): Jalur dialog individu**
-1. Murid melengkapkan dua ayat perasaan, satu bagi setiap watak, serta sekurang-kurangnya satu sebab.
-2. Guru menyemak sama ada perasaan dan sebab sesuai dengan situasi; murid membaiki ayat yang tidak jelas.
+**Aktiviti 2 (20 minit): Beri sebab kepada perasaan**
+1. Murid berpasangan mencantum kad ekspresi dengan kad peristiwa, kemudian menyampaikan sebab melalui pertuturan, AAC atau tulisan.
+2. Guru beri giliran perspektif kedua untuk kumpulan yang sedia, dan semak sama ada alasan merujuk watak yang melakukan amalan serta bukan hanya menamakan emosi sekali lagi.
 
-**Evidens:** Cadangan ikut kriteria RPH: dua ayat perasaan dan sekurang-kurangnya satu sebab yang relevan. Tiada penilaian terhadap latar agama murid.
+**Aktiviti 3 (10 minit): Satu perasaan dan sebab secara individu**
+1. Guru beri situasi rekaan baharu yang ringkas; murid menyatakan satu perasaan watak selepas amalan dan satu sebab yang sepadan tanpa diberi jawapan.
+2. Guru catat perasaan dan sebab dalam dua ruang, tandakan tahap bantuan, kemudian benarkan murid membaiki respons sebagai latihan susulan.
 
-**Tahan penerbitan:** RPT menyenaraikan satu perasaan, tetapi objektif, kriteria dan PBD RPH menyebut dua. Jangan mengubah RPT atau bilangan evidens dalam sistem tanpa semakan; latihan kedua boleh disemak sebagai pengukuhan.
+**Evidens dan refleksi:** Nilai satu perasaan munasabah dan satu kaitan dengan peristiwa, berasingan daripada pilihan emosi ketika latihan. Jangan menuntut satu emosi “betul” jika alasan munasabah. Refleksi merekod bilangan murid memenuhi kriteria inti serta tindakan susulan. Satu perasaan pada watak kedua kekal pengukuhan.
+
+**Padanan bahan:** PDF contoh lama menggunakan dua watak. Pastikan arahan versi penuh membezakan respons inti daripada pengukuhan supaya kriteria tidak kelihatan memerlukan dua respons. Gunakan beberapa kad situasi sebagai latihan, bukan beberapa soalan kendiri wajib; cek susun atur dan ujian padanan selepas PDF disemak.
 
 ## Pengecam sumber asal
 
