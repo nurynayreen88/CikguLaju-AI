@@ -99,6 +99,29 @@ class SaleTest(unittest.TestCase):
         self.assertEqual(self.s.signed,["/signed/m","/signed/m"])
         another=self.post("/order",json={**MTH,"subject":"ARAB"}).json["order_id"]
         self.assertEqual(self.post("/"+another+"/download",json={}).status_code,403)
+    def test_admin_preview_checks_real_readiness_without_writes(self):
+        path=BASE+"/admin/preview"
+        self.assertEqual(self.c.get(path,query_string={"set":"kssr/4/MATH"}).status_code,403)
+        self.assertEqual(self.c.get(path+"/qr",query_string={"set":"kssr/4/MATH"}).status_code,403)
+        self.s.uid=9
+        self.s.partner=True
+        p=self.c.get(path,query_string={"set":"kssr/4/MATH"})
+        self.assertIn(b"117 RPH Word",p.data)
+        self.assertIn(b"KOD CONTOH",p.data)
+        self.assertIn(b"Jangan imbas",p.data)
+        self.assertEqual(self.c.get(path+"/qr",query_string={"set":"kssr/4/MATH"}).data,QR)
+        self.assertEqual(self.c.get(path+"/qr",query_string={"set":"kssr/6/NOTREAL"}).status_code,404)
+        self.assertEqual(self.c.post(path,query_string={"set":"kssr/4/MATH"}).status_code,405)
+        with patch.dict("os.environ",{sale.SALE_ENV:"0"}):
+            self.assertNotIn(b"KOD CONTOH",self.c.get(path,query_string={"set":"kssr/4/MATH"}).data)
+            self.assertEqual(self.c.get(path+"/qr",query_string={"set":"kssr/4/MATH"}).status_code,404)
+        with patch.dict("os.environ",{sale.QR_ENV:PIN}):
+            self.assertNotIn(b"KOD CONTOH",self.c.get(path,query_string={"set":"kssr/4/MATH"}).data)
+            self.assertEqual(self.c.get(path+"/qr",query_string={"set":"kssr/4/MATH"}).status_code,503)
+        self.assertEqual(self.s.rows,{})
+        self.assertEqual(self.s.uploads,{})
+        self.assertEqual(self.s.signed,[])
+
     def test_closed_wrong_qr_and_membership(self):
         with patch.dict("os.environ",{sale.SALE_ENV:"0"}):
             self.assertEqual(self.c.get(BASE,query_string=MTH).json["status"],"closed")
