@@ -1,0 +1,322 @@
+"""Standalone RM5 Word ZIP checkout, isolated from other CikguLaju products."""
+from datetime import datetime, timezone
+from functools import lru_cache
+from hashlib import sha256
+import json
+import os
+import re
+from time import monotonic
+from urllib.error import HTTPError
+from urllib.parse import urlencode
+from uuid import UUID, uuid4
+
+from flask import Blueprint, abort, jsonify, render_template_string, request, Response
+
+from web.transisi_zip_sales import (
+    BASE, Conflict, ProfileUnavailable, buyer_gate, gate, post_limit,
+    _http, _receipt, _rakan_receipt_exists, _shared_qr, _verify_bucket,
+)
+from web.web_payment_routes import CONTENT_TYPES, MAX_RECEIPT, _validate_receipt
+
+PREFIX = "/api/web/rph/zip-sale"
+TABLE = "rph_zip_orders"
+SALE_ENV = "CIKGULAJU_RPH_ZIP_SALE_OPEN"
+QR_ENV = "CIKGULAJU_RPH_ZIP_STATIC_QR_SHA256"
+PRICE = 500
+HEX = re.compile(r"[0-9a-f]{64}\Z")
+BANK_REF = re.compile(r"[A-Z0-9]{6,64}\Z")
+FIELDS = "id,buyer_id,set_key,order_code,archive_sha,amount_sen,status,receipt_path,receipt_mime,receipt_sha"
+
+def _now():
+    return datetime.now(timezone.utc).isoformat()
+
+@lru_cache(maxsize=8)
+def _marker_pin(host, key, tick):
+    bucket = "cikgulaju-materials"
+    try:
+        _verify_bucket(bucket, host, key)
+        raw=_http({"supabase_url":host,"supabase_key":key},"GET",
+                  "/storage/v1/object/authenticated/"+bucket+"/rph-zip-sales-rm5-open.json",limit=640)
+        marker=json.loads(raw)
+        if (type(marker) is dict and set(marker)=={"kind","amount_sen","qr_sha256"}
+                and marker["kind"]=="rph-word-zip-rm5" and marker["amount_sen"]==PRICE):
+            return marker["qr_sha256"]
+    except (OSError,ValueError,TypeError,KeyError,ProfileUnavailable):
+        pass
+    return ""
+
+def _pin(conf):
+    status=os.environ.get(SALE_ENV)
+    if status=="0":
+        return ""
+    h=(os.environ.get(QR_ENV,"") if status=="1" else
+       _marker_pin(conf["supabase_url"],conf["supabase_key"],int(monotonic()//30)))
+    return h if isinstance(h,str) and HEX.fullmatch(h) else ""
+
+def _verified_qr(conf):
+    pin = _pin(conf)
+    if not pin:
+        abort(404)
+    image, mime = _shared_qr()
+    if sha256(image).hexdigest() != pin:
+        raise ProfileUnavailable("QR RM5 belum disahkan.")
+    return image, mime
+
+def _rest(conf, table, method, where, body=None):
+    try:
+        raw = _http(conf, method, "/rest/v1/" + table + "?" + urlencode(where),
+                    payload=json.dumps(body, separators=(",", ":")).encode() if body is not None else None,
+                    headers={"Prefer":"return=representation"} if method != "GET" else None)
+        result = json.loads(raw)
+        if not isinstance(result, list) or any(not isinstance(x, dict) for x in result):
+            raise ValueError()
+        return result
+    except HTTPError as exc:
+        if exc.code in (409,412):
+            raise Conflict() from None
+        raise ProfileUnavailable("Rekod pembelian tidak tersedia.") from None
+    except (OSError, ValueError, TypeError, KeyError) as exc:
+        raise ProfileUnavailable("Rekod pembelian tidak tersedia.") from exc
+
+def _latest(conf, uid, sku):
+    found=_rest(conf,TABLE,"GET",{"select":FIELDS,"buyer_id":f"eq.{uid}",
+        "set_key":"eq."+sku,"order":"created_at.desc","limit":"1"})
+    return found[0] if found else None
+
+def _one(conf, order, uid=None):
+    check={"select":FIELDS,"id":f"eq.{order}","limit":"1"}
+    if uid is not None:
+        check["buyer_id"]=f"eq.{uid}"
+    found=_rest(conf,TABLE,"GET",check)
+    if not found:
+        abort(404)
+    return found[0]
+
+def _public(row):
+    if row is None:
+        return {"status":"available"}
+    if row.get("amount_sen") != PRICE:
+        raise ProfileUnavailable("Amaun pesanan tidak sah.")
+    return {"status":row["status"], "order_id":row["id"], "code":row["order_code"],
+            "amount_sen":PRICE}
+
+def _path(uid, order, h, ext):
+    if (type(uid) is not int or not 0 < uid < 10**19 or not isinstance(order, UUID)
+            or not HEX.fullmatch(h) or ext not in CONTENT_TYPES.values()):
+        raise ValueError("Bukti tidak sah.")
+    return f"rph-zip-receipts/{uid}/{order}/{h}{ext}"
+
+def _transisi_used(conf, column, value):
+    return bool(_rest(conf,"transisi_zip_orders","GET",{
+        "select":"id",column:"eq."+value,"limit":"1"}))
+
+ADMIN_PAGE="""<!doctype html><html lang="ms"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Semak Bayaran Set ZIP RPH</title>
+<h1>Semak Bayaran Set ZIP RPH</h1><p><a href="/menu/pusat-admin">Kembali ke Pusat Admin</a></p>
+<p>Padankan RM5, kod pesanan pada ruangan Reference dan nombor rujukan transaksi dengan rekod bank. Kelulusan hanya membuka set yang dibayar.</p>
+{% for row in rows %}
+<article><h2>{{row.order_code}} / {{row.set_key}}</h2>
+<a href="{{base}}/admin/{{row.id}}/receipt">Buka resit</a>
+<form method="post" action="{{base}}/admin/{{row.id}}/review">
+<label>Kod pesanan dalam ruangan Reference bank <input name="copied_code" maxlength="14" required></label>
+<label>Rujukan transaksi bank <input name="bank_ref" maxlength="64" required></label>
+<label><input name="verified" type="checkbox" value="1" required> Saya sahkan RM5 dan kod pesanan sepadan dengan rekod bank.</label>
+<button name="decision" value="approve">Sahkan bayaran</button>
+</form>
+<form method="post" action="{{base}}/admin/{{row.id}}/review">
+<button name="decision" value="reject">Tolak resit</button>
+</form></article>
+{% else %}<p>Tiada resit menunggu semakan.</p>{% endfor %}
+</html>"""
+
+def make_sales_blueprint(packs, pack_ready, sign):
+    bp = Blueprint("standalone_rph_zip_sale", __name__)
+    def picked(values):
+        if not hasattr(values, "get"):
+            abort(400)
+        key = tuple(values.get(k) for k in ("curriculum","year","subject"))
+        if not all(isinstance(x,str) for x in key) or key not in packs:
+            abort(404)
+        return key
+    def by_row(row):
+        key=tuple(row["set_key"].split("/"))
+        if key not in packs:
+            abort(404)
+        return key
+    @bp.errorhandler(ProfileUnavailable)
+    def failed(_):
+        return jsonify(error="Bayaran Set ZIP RPH belum tersedia. Jangan buat bayaran dahulu."),503
+    @bp.errorhandler(Conflict)
+    def conflict(_):
+        return jsonify(error="Pesanan berubah atau resit ini sudah digunakan. Muat semula status."),409
+    @bp.after_request
+    def private(response):
+        response.headers.update({"Cache-Control":"private, no-store","Vary":"Cookie",
+            "X-Content-Type-Options":"nosniff","X-Robots-Tag":"noindex, nofollow",
+            "Referrer-Policy":"no-referrer"})
+        return response
+
+    @bp.get(PREFIX)
+    def status():
+        key=picked(request.args)
+        conf,uid,account=buyer_gate()
+        if account.get("rakan_pembangun") is True:
+            return jsonify(status="included")
+        active=_pin(conf)
+        try:
+            row=_latest(conf,uid,"/".join(key))
+        except ProfileUnavailable:
+            if not active:
+                return jsonify(status="closed")
+            raise
+        if row and row["status"] in ("approved","pending"):
+            return jsonify(_public(row))
+        if row and row["status"]=="awaiting_receipt" and not active:
+            return jsonify(_public(row)|{"accept_receipt_only":True})
+        if not active or not pack_ready(conf,key):
+            return jsonify(status="closed")
+        _verified_qr(conf)
+        return jsonify(_public(row))
+
+    @bp.post(PREFIX+"/order")
+    def order():
+        post_limit(512)
+        key=picked(request.get_json(silent=True))
+        conf,uid,account=buyer_gate()
+        if account.get("rakan_pembangun") is True:
+            return jsonify(status="included")
+        if not _pin(conf) or not pack_ready(conf,key):
+            abort(404)
+        _verified_qr(conf)
+        sku="/".join(key);row=_latest(conf,uid,sku)
+        if row and row["status"] in ("awaiting_receipt","pending","approved"):
+            return jsonify(_public(row))
+        oid=uuid4()
+        try:
+            row,=_rest(conf,TABLE,"POST",{"select":FIELDS},{
+                "id":str(oid),"buyer_id":uid,"set_key":sku,"archive_sha":packs[key][4],
+                "amount_sen":PRICE,"order_code":"RZ"+oid.hex[:12].upper()})
+        except Conflict:
+            row=_latest(conf,uid,sku)
+            if not row or row["status"]=="rejected":
+                raise
+        return jsonify(_public(row))
+
+    @bp.get(PREFIX+"/<uuid:oid>/qr")
+    def qr(oid):
+        conf,uid,account=buyer_gate()
+        row=_one(conf,oid,uid)
+        if account.get("rakan_pembangun") is True or row["status"]!="awaiting_receipt":
+            abort(404)
+        key=by_row(row)
+        if not pack_ready(conf,key):
+            abort(409)
+        raw,mime=_verified_qr(conf)
+        return Response(raw,mimetype=mime)
+
+    @bp.post(PREFIX+"/<uuid:oid>/receipt")
+    def receipt(oid):
+        post_limit(MAX_RECEIPT+65536)
+        conf,uid,_=buyer_gate()
+        row=_one(conf,oid,uid)
+        if row["status"]!="awaiting_receipt" or row.get("amount_sen")!=PRICE:
+            abort(409)
+        item=request.files.get("receipt")
+        if item is None:
+            abort(400)
+        mime=item.mimetype
+        raw=item.stream.read(MAX_RECEIPT+1)
+        if not raw or len(raw)>MAX_RECEIPT:
+            abort(413)
+        try:
+            ext=_validate_receipt(raw,mime)
+        except ValueError:
+            abort(400)
+        if ext not in CONTENT_TYPES.values():
+            abort(400)
+        mime=next(k for k,v in CONTENT_TYPES.items() if v==ext)
+        h=sha256(raw).hexdigest()
+        if _rakan_receipt_exists(conf,h) or _transisi_used(conf,"receipt_sha",h):
+            raise Conflict()
+        path=_path(uid,oid,h,ext)
+        try:
+            _receipt(conf,"POST",path,raw,mime)
+        except HTTPError as e:
+            if e.code not in (400,409) or sha256(_receipt(conf,"GET",path,mime=mime)).hexdigest()!=h:
+                raise ProfileUnavailable("Resit tidak dapat disimpan.") from e
+        out=_rest(conf,TABLE,"PATCH",{"id":f"eq.{oid}","buyer_id":f"eq.{uid}",
+                  "status":"eq.awaiting_receipt","select":FIELDS},
+                  {"status":"pending","receipt_path":path,"receipt_mime":mime,
+                   "receipt_sha":h,"submitted_at":_now()})
+        if len(out)!=1:
+            raise Conflict()
+        return jsonify(_public(out[0]))
+
+    @bp.post(PREFIX+"/<uuid:oid>/download")
+    def download(oid):
+        post_limit(512)
+        conf,uid,_=buyer_gate()
+        row=_one(conf,oid,uid)
+        if row["status"]!="approved" or row.get("amount_sen")!=PRICE:
+            abort(403)
+        key=by_row(row)
+        if not pack_ready(conf,key):
+            abort(503)
+        path,filename,count,_,checksum=packs[key]
+        return jsonify(url=sign(conf,path,filename),word_count=count,sha256=checksum)
+
+    @bp.get(PREFIX+"/admin/link")
+    def admin_link():
+        gate(admin=True)
+        return jsonify(available=True)
+
+    @bp.get(PREFIX+"/admin")
+    def admin():
+        conf,_=gate(admin=True)
+        rows=_rest(conf,TABLE,"GET",{"select":"id,set_key,order_code",
+                    "status":"eq.pending","order":"submitted_at.asc","limit":"50"})
+        return render_template_string(ADMIN_PAGE,rows=rows,base=PREFIX)
+
+    @bp.get(PREFIX+"/admin/<uuid:oid>/receipt")
+    def proof(oid):
+        conf,_=gate(admin=True)
+        row=_one(conf,oid)
+        if row["status"] not in ("pending","approved","rejected"):
+            abort(404)
+        digest=row["receipt_sha"]
+        mime=row["receipt_mime"]
+        extension=CONTENT_TYPES.get(mime)
+        if not extension or row["receipt_path"]!=_path(row["buyer_id"],oid,digest,extension):
+            abort(409)
+        raw=_receipt(conf,"GET",row["receipt_path"],mime=mime)
+        if sha256(raw).hexdigest()!=digest or _validate_receipt(raw,mime)!=extension:
+            abort(409)
+        return Response(raw,mimetype=mime,headers={"Content-Disposition":"attachment; filename=resit"+extension})
+
+    @bp.post(PREFIX+"/admin/<uuid:oid>/review")
+    def review(oid):
+        from flask import redirect
+        post_limit(2048)
+        conf,uid=gate(admin=True)
+        row=_one(conf,oid)
+        if row["status"]!="pending" or row["amount_sen"]!=PRICE:
+            raise Conflict()
+        action=request.form.get("decision")
+        patch={"reviewer_id":uid,"reviewed_at":_now()}
+        if action=="approve":
+            bank=re.sub(r"[ -]","",request.form.get("bank_ref","").strip().upper())
+            code=request.form.get("copied_code","").strip().upper()
+            if (request.form.get("verified")!="1" or code!=row["order_code"]
+                    or not BANK_REF.fullmatch(bank)):
+                abort(400)
+            if _rakan_receipt_exists(conf,row["receipt_sha"]) or _transisi_used(conf,"receipt_sha",row["receipt_sha"]) or _transisi_used(conf,"bank_ref",bank):
+                raise Conflict()
+            patch.update(status="approved",bank_ref=bank)
+        elif action=="reject":
+            patch["status"]="rejected"
+        else:
+            abort(400)
+        if len(_rest(conf,TABLE,"PATCH",{"id":f"eq.{oid}","status":"eq.pending","select":"id"},patch))!=1:
+            raise Conflict()
+        return redirect(PREFIX+"/admin",code=303)
+    return bp
