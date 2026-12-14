@@ -111,6 +111,8 @@ UNIT_ZIPS = {
 }
 
 BUNDLE_PINS = {
+    ("kssr", "4", "MATH_PPKI"): ("kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip", "CikguLaju_RPH_Matematik_PPKI_Tahun_4_KSSR_Word.zip", 154, 5567425,
+        "c3e30e99a54d98d619c0063bd8cf2407cd8d68d0001dbc97fea8b4f6d14c4a86", "a5b254e6803a83ec89fa66f6c9f0913c-2"),
     ("kssr", "4", "RBT_ALL"): ("kssr-rbt-sk-tahun-4-hingga-6-ikut-unit-v2.zip", "CikguLaju_RPH_RBT_SK_Tahun_4_hingga_6_KSSR_Word.zip", 96, 3455096,
         "345e90af85a81a9f3ff60cecf5216008f60bb215cd7394d1c3f014fa2250d317", "d8839681c29b2bc57b7a3870146960cb-1"),
     ("kssr", "2", "PSV_ALL"): ("kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-ikut-unit-v2.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_hingga_6_KSSR_Word.zip", 210, 7637993,
