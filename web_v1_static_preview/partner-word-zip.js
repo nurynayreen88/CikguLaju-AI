@@ -3,8 +3,8 @@
  const key=s=>[s.curriculum,s.year,s.subject].join("/");
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
-  ["kssr/4/RBT_ALL",[96,"kssr-rbt-sk-tahun-4-hingga-6-v1.zip"]],
-  ["kssr/2/PSV_ALL",[210,"kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-v1.zip"]],
+  ["kssr/4/RBT_ALL",[96,"kssr-rbt-sk-tahun-4-hingga-6-ikut-unit-v2.zip"]],
+  ["kssr/2/PSV_ALL",[210,"kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-ikut-unit-v2.zip"]],
   ["kssr/4/RBT",[32,"kssr-rbt-sk-tahun-4-v1-kolon.zip"]],
   ["kssr/5/RBT",[32,"kssr-rbt-sk-tahun-5-v1-kolon.zip"]],
   ["kssr/6/RBT",[32,"kssr-rbt-sk-tahun-6-v1-kolon.zip"]],
