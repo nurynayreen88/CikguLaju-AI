@@ -126,39 +126,90 @@ def private_pair(config, lesson_id, fmt, opener=None):
     except (KeyError,ValueError,RuntimeError,BadZipFile) as e:
         raise Unavailable('Malformed private batch') from e
 
-def render_pair(docx,pdf,fmt,payload,converter=None):
-    from web.kp2027_pilot_teacher_fields import parse_teacher_fields, TeacherFieldError
-    fields=parse_teacher_fields(payload)
-    if fields['Masa:']:
-        start,end=fields['Masa:'].split(' - ')
-        def minutes(s):return int(s[:2])*60+int(s[3:])
-        if minutes(end)-minutes(start)!=30:
-            raise TeacherFieldError('Lesson PJ ini satu waktu: isi tempoh 30 minit.')
-    labels=('Kelas:','Tarikh:','Masa:','Bil. Murid:')
-    manual=fields['_reflection_mode']=='manual'
-    if not manual and not any(fields[k] for k in labels):
-        return docx if fmt=='word' else pdf
+@lru_cache(maxsize=12)
+def _empty_teacher_pdf(original_word):
+    # The blank-class form is identical for all teachers: safely cache only
+    # these small Word/PDF pairs, not any filled or manually annotated copy.
+    from web.rpt_word_master_remote import convert
+    result = render_pair(original_word, b"", "pdf", {}, converter=convert)
+    if not result.startswith(b"%PDF-"):
+        raise Unavailable("PDF penyesuaian belum tersedia")
+    return result
+
+
+def render_pair(docx, pdf, fmt, payload, converter=None):
+    from datetime import datetime
     from docx import Document
-    d=Document(BytesIO(docx))
-    if len(d.tables)!=4 or len(d.tables[0].rows)!=1:
+    from docx.shared import Pt
+    from copy import deepcopy
+    from web.kp2027_pilot_teacher_fields import parse_teacher_fields, TeacherFieldError
+    fields = parse_teacher_fields(payload)
+    if fields['Masa:']:
+        start, end = fields['Masa:'].split(' - ')
+        def minutes(s):
+            return int(s[:2]) * 60 + int(s[3:])
+        if minutes(end) - minutes(start) != 30:
+            raise TeacherFieldError('Lesson PJ ini satu waktu: isi tempoh 30 minit.')
+    labels = ('Kelas:', 'Tarikh:', 'Masa:', 'Bil. Murid:')
+    manual = fields['_reflection_mode'] == 'manual'
+    blank = not manual and not any(fields[k] for k in labels)
+    if fmt == "pdf" and converter is None and blank:
+        try:
+            return _empty_teacher_pdf(docx)
+        except (ValueError, RuntimeError, TypeError, OSError):
+            return pdf
+    d = Document(BytesIO(docx))
+    if len(d.tables) != 4 or len(d.tables[0].rows) != 1:
         raise Unavailable('Unexpected Word source')
-    ps=d.tables[0].cell(0,1).paragraphs
-    if len(ps)!=5 or ps[0].text!='Maklumat Kelas' or any(not p.text.startswith(k) for p,k in zip(ps[1:],labels)):
+    panel = d.tables[0].cell(0,1)
+    ps = list(panel.paragraphs)
+    if len(ps) != 5 or ps[0].text != 'Maklumat Kelas' or any(not p.text.startswith(k) for p,k in zip(ps[1:],labels)):
         raise Unavailable('Unexpected teacher fields')
-    for p,k in zip(ps[1:],labels):
-        if len(p.runs)!=1:raise Unavailable('Unexpected teacher field formatting')
-        if fields[k]:p.runs[0].text=k+' '+fields[k]+(' (30 minit)' if k=='Masa:' else '')
+    # Preserve the exact native subject/title labels; the left panel already
+    # uses a fixed 65 pt label stop. Add vetted empty teacher fields only.
+    if any(len(p.runs) != 1 for p in ps):
+        raise Unavailable('Unexpected teacher field formatting')
+    ps[0].runs[0].text = 'Maklumat Kelas (30 minit)'
+    copy_day = deepcopy(ps[2]._p)
+    ps[2]._p.addnext(copy_day)
+    weekday = ''
+    if fields['Tarikh:']:
+        index = datetime.strptime(fields['Tarikh:'], '%d/%m/%Y').weekday()
+        weekday = ('Isnin','Selasa','Rabu','Khamis','Jumaat','Sabtu','Ahad')[index]
+    values = (fields['Kelas:'], fields['Tarikh:'], weekday, fields['Masa:'], fields['Bil. Murid:'])
+    for p,l,v in zip(panel.paragraphs[1:], ('Kelas','Tarikh','Hari','Masa','Bil. Murid'),values,strict=True):
+        f = p.paragraph_format
+        f.tab_stops.clear_all(); f.tab_stops.add_tab_stop(Pt(62))
+        f.left_indent = Pt(70); f.first_line_indent = Pt(-70)
+        p.runs[0].text = l+'\t:'+(' '+v if v else '')
+    row = d.tables[-1].rows[-1]
+    if row.cells[0].text != 'Refleksi' or len(row.cells[1].paragraphs) != 1 or len(row.cells[1].paragraphs[0].runs) != 1:
+        raise Unavailable('Unexpected reflection source')
     if manual:
-        row=d.tables[-1].rows[-1]
-        if row.cells[0].text!='Refleksi' or len(row.cells[1].paragraphs)!=1 or len(row.cells[1].paragraphs[0].runs)!=1:
-            raise Unavailable('Unexpected reflection source')
-        row.cells[1].paragraphs[0].runs[0].text=fields['_reflection']
-    out=BytesIO();d.save(out)
-    result=out.getvalue()
-    if fmt=='word':return result
-    if converter is None:
-        from web.rpt_word_master_remote import convert
-        converter=convert
-    try: return converter(result,expected_pages=1)
-    except (ValueError,RuntimeError,TypeError,OSError) as exc:
+        row.cells[1].paragraphs[0].runs[0].text = fields['_reflection']
+    else:
+        criterion = [r.cells[-1].text.strip() for t in d.tables for r in t.rows if r.cells[0].text == 'Kriteria Kejayaan']
+        if len(criterion) != 1 or not criterion[0]:
+            raise Unavailable('Unexpected success criterion')
+        prior = row.cells[1].text
+        if 'Tindakan susulan:' not in prior:
+            raise Unavailable('Unexpected approved follow-up action')
+        support = prior.split('Tindakan susulan:',1)[1].strip()
+        row.cells[1].paragraphs[0].runs[0].text = (
+            criterion[0]+'\nBilangan murid menguasai: \nBilangan murid belum menguasai:     Susulan: '+support)
+    for sec in d.sections:
+        sec.top_margin = Pt(min(sec.top_margin.pt, 27))
+        sec.bottom_margin = Pt(min(sec.bottom_margin.pt, 24))
+    out = BytesIO(); d.save(out)
+    result = out.getvalue()
+    if fmt == 'word':
+        return result
+    try:
+        if converter is None:
+            from web.rpt_word_master_remote import convert
+            converter = convert
+        return converter(result, expected_pages=1)
+    except (ValueError, RuntimeError, TypeError, OSError) as exc:
+        if blank and pdf.startswith(b"%PDF-"):
+            return pdf
         raise Unavailable('PDF belum dapat disahkan') from exc
