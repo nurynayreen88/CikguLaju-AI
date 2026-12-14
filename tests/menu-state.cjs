@@ -12,7 +12,8 @@ const dom={};
 const elements=x=>dom[x]??=(x==="menu-access-notice"?{open:false,showModal(){this.open=true;},close(){this.open=false;}}:{textContent:"",hidden:false,focus(){},scrollIntoView(){},addEventListener(_,cb){this.cb=cb;},getAttribute:()=>x+"-title"});
 const calls=[],api=[],opened=[];
 let erphResult={status:403},tasksResult={status:200,data:{can_manage:false}};
-const sandbox={Object,Promise,window:{cikgulajuReferralInit:async()=>{buttons.referral.dataset.menuAccess="denied";}},document:{getElementById(id){return id==="erph-private-entry"?buttons.erph:elements(id);}},
+// Admin preview observes the hidden flag in Chromium; no mutations are needed for these isolated menu assertions.
+const sandbox={Object,Promise,MutationObserver:class {observe(){}},window:{cikgulajuReferralInit:async()=>{buttons.referral.dataset.menuAccess="denied";}},document:{getElementById(id){return id==="erph-private-entry"?buttons.erph:elements(id);}},
  fetch:async(url,opts)=>{api.push([url,opts]);let r=url.includes("erph")?erphResult:tasksResult;return {ok:r.status===200,status:r.status,json:async()=>r.data||{}};},
  webViewButtons:Object.values(buttons).filter(x=>x!==buttons.erph),navigatingFromAddress:false,
  showWebView(name,opt){calls.push([name,opt.record]);return true;},

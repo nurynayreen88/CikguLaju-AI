@@ -25,7 +25,8 @@ function harness({available=true,badPath=false,year='2'}={}){
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  return opts.method==='POST' ? make(true,{word_count:111,url:signed+(badPath?'wrong.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon.zip`)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count:111});
+  const word_count=year==='4'?117:111;
+  return opts.method==='POST' ? make(true,{word_count,url:signed+(badPath?'wrong.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon.zip`)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count});
  }});
  return {card,traffic,clicks:()=>clicks};
 }
@@ -41,6 +42,11 @@ test('Tahun 3 has its own verified download',async()=>{
  const allowed=harness({year:'3'});await wait();assert.match(allowed.traffic[0][0],/curriculum=kssr&year=3&subject=MATH/);
  const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun');await button.handlers.click();
  assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year:'3',subject:'MATH'});assert.equal(allowed.clicks(),1);
+});
+test('Tahun 4 authorizes only its own audited archive',async()=>{
+ const allowed=harness({year:'4'});await wait();assert.match(allowed.traffic[0][0],/curriculum=kssr&year=4&subject=MATH/);
+ const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun');await button.handlers.click();
+ assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year:'4',subject:'MATH'});assert.equal(allowed.clicks(),1);
 });
 test('wrong signed path cannot trigger a download',async()=>{
  const denied=harness({badPath:true});await wait();

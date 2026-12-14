@@ -4985,7 +4985,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ["KP2027",1,"Pendidikan Moral SK","",113]
   ];
   // A new standalone download appears only for sets that passed the archive audit.
-  const partnerKey = {"KSSR/2/Matematik SK": "MATH", "KSSR/3/Matematik SK": "MATH"};
+  const partnerKey = {"KSSR/2/Matematik SK": "MATH", "KSSR/3/Matematik SK": "MATH", "KSSR/4/Matematik SK": "MATH"};
   const [stream,curriculum,year,subject,status,result] = ["zip-stream","zip-curriculum","zip-year","zip-subject","zip-catalog-status","zip-catalog-result"].map(id=>document.getElementById(id));
   if (![stream,curriculum,year,subject,status,result].every(Boolean)) return;
   const unique = list => [...new Set(list)];
