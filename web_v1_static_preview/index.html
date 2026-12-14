@@ -4990,6 +4990,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   ];
   // A new standalone download appears only for sets that passed the archive audit.
   const partnerKey = {
+    "KSSR/4/Matematik PPKI/":"MATH_PPKI",
     "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
     "KSSR/gabungan/Pendidikan Seni Visual SK/Tahun 2–6":"PSV_ALL",
     "KSSR/2/Matematik SK/":"MATH",
@@ -5022,7 +5023,8 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     select.value="";
     select.disabled=values.length===0;
   }
-  const filtered = () => stream.value==="perdana" ? packs : [];
+  const khasPacks = [["KSSR",4,"Matematik PPKI","",154]];
+  const filtered = () => stream.value==="perdana" ? packs : stream.value==="pendidikan-khas" ? khasPacks : [];
   const byCurriculum = () => filtered().filter(p=>p[0]===curriculum.value);
   const byYear = () => byCurriculum().filter(p=>String(p[1])===year.value);
   function showResults() {
@@ -5030,7 +5032,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     result.replaceChildren();
     result.hidden = matching.length===0;
     status.textContent = matching.length ? "Pembelian set berasingan belum dibuka." :
-      stream.value==="pendidikan-khas" ? "Belum ada set ZIP dalam senarai Pendidikan Khas." :
+      stream.value==="pendidikan-khas" && filtered().length===0 ? "Belum ada set ZIP dalam senarai Pendidikan Khas." :
       !stream.value ? "Pilih aliran untuk melihat set dalam semakan." :
       !curriculum.value ? "Pilih kurikulum." : !year.value ? "Pilih tahun." : "Pilih subjek.";
     for (const [c,y,s,edition,n] of matching) {
