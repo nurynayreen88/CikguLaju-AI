@@ -44,9 +44,10 @@ class AtCutoff(TestCase):
             r.close()
 
     def test_boundary_is_exact(self):
-        self.assertEqual(PRICE_SWITCH.isoformat(), "2026-12-14T16:00:00+00:00")
+        self.assertEqual(PRICE_SWITCH.isoformat(), "2026-12-16T16:00:00+00:00")
         self.assertEqual(_web_price(PRICE_SWITCH-timedelta(microseconds=1)), "20.00")
         self.assertEqual(_web_price(PRICE_SWITCH), "30.00")
+        self.assertEqual(_web_price(PRICE_SWITCH-timedelta(days=2)), "20.00")
 
     def test_same_amount_in_public_clock_catalog_and_fallback(self):
         for now, amount in [(PRICE_SWITCH-timedelta(seconds=1),"20.00"),
@@ -118,8 +119,8 @@ vm.runInNewContext(fs.readFileSync("web_v1_static_preview/rakan-countdown.js","u
   document:{querySelectorAll:s=>({"[data-rakan-clock]":[timer],"[data-rakan-countdown]":[box],
     "[data-rakan-current-price]":[price],"[data-rakan-promo-heading]":[heading]})[s],
     querySelector:()=>({})},
-  fetch:async()=>({ok:true,json:async()=>({switch_at:"2026-12-14T16:00:00Z",
-    server_now:"2026-12-14T15:59:58Z",amount:"20.00"})}),
+  fetch:async()=>({ok:true,json:async()=>({switch_at:"2026-12-16T16:00:00Z",
+    server_now:"2026-12-16T15:59:58Z",amount:"20.00"})}),
   performance:{now:()=>elapsed}, setInterval:f=>{tick=f;return 55},
   clearInterval:()=>{stopped=true}, loadWebPayments:()=>{refreshed++}
 });

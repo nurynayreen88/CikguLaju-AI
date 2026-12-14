@@ -27,7 +27,7 @@ from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import ProfileUnavailable, NoRedirect
 
 bp = Blueprint("cikgulaju_web_payments", __name__)
-PRICE_SWITCH = datetime(2026, 12, 14, 16, tzinfo=timezone.utc)
+PRICE_SWITCH = datetime(2026, 12, 16, 16, tzinfo=timezone.utc)
 LEGACY_PRICE = "20.00"
 NEW_PRICE = "30.00"
 EARLY_PROOF = "rakan_pembangun_rm20_sebelum"
@@ -934,7 +934,7 @@ def admin_payment_review(payment_id):
             rows = _admin_payment_rows(conf, id=f"eq.{payment_id}", chat_id=f"eq.{payer}", limit=1)
             if rows and float(rows[0]["amount"]) == 20 and rows[0].get("proof_web_path"):
                 if data.get("verified_early_transfer") is not True:
-                    return jsonify({"error": "Sahkan bahawa transaksi RM20 berlaku sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia."}),409
+                    return jsonify({"error": "Sahkan bahawa transaksi RM20 berlaku sebelum 17 Disember 2026, 12.00 tengah malam waktu Malaysia."}),409
         result = _review_rakan(conf, payment_id, int(payer), uid, received, decision)
     except (RuntimeError, ProfileUnavailable, PaymentConflict, ValueError, OSError, TypeError, KeyError):
         return jsonify({"error": "Keputusan belum dapat disahkan. Muat semula senarai dahulu."}), 503

@@ -27,7 +27,8 @@
       }
       const sec = Math.ceil(left / 1000);
       const fmt = n => String(n).padStart(2,"0");
-      clock.forEach(node => node.textContent = fmt(Math.floor(sec/3600)) + ":" +
+      const days = Math.floor(sec/86400);
+      clock.forEach(node => node.textContent = (days ? days + " hari " : "") + fmt(Math.floor(sec%86400/3600)) + ":" +
         fmt(Math.floor(sec%3600/60)) + ":" + fmt(sec%60));
       if (left === 0 && timer) clearInterval(timer);
     }

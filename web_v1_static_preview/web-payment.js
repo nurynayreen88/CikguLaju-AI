@@ -190,7 +190,7 @@ paySubmit.addEventListener("click",async()=>{
   const f=payReceipt.files?.[0];
   if(!p||!receiptFileValid(f)||payBusy||payEntry.hidden)return;
   const legacy=p.amount==="30.00"&&earlyReceipt?.checked===true;
-  if(!window.confirm(legacy ? "Sahkan resit ini untuk bayaran RM20 sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia."
+  if(!window.confirm(legacy ? "Sahkan resit ini untuk bayaran RM20 sebelum 17 Disember 2026, 12.00 tengah malam waktu Malaysia."
     : "Hantar resit bayaran RM"+p.amount+" untuk semakan admin?"))return;
   payBusy=true;paymentReady();
   payMessage.textContent="Menyimpan resit secara peribadi di Web dan menyediakan rekod untuk semakan admin…";

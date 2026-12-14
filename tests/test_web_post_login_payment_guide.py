@@ -41,8 +41,8 @@ class PostLoginPaymentGuide(unittest.TestCase):
                 route.fulfill(content_type="application/javascript",body=(WEB/"rakan-countdown.js").read_text())
             elif path=="/api/web/rakan-price":
                 as_json({"amount":"30.00" if after else "20.00",
-                         "switch_at":"2026-12-14T16:00:00+00:00",
-                         "server_now":"2026-12-14T16:00:00+00:00" if after else "2026-12-14T15:00:00+00:00"})
+                         "switch_at":"2026-12-16T16:00:00+00:00",
+                         "server_now":"2026-12-16T16:00:00+00:00" if after else "2026-12-14T15:00:00+00:00"})
             elif path=="/api/auth/telegram/session":
                 as_json({"rph_access_mode":"paid" if active else "trial","rph_trial_remaining":10},200 if logged else 401)
             elif path=="/api/auth/capabilities":
@@ -71,6 +71,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
                 expect(card).to_be_visible()
                 expect(card).to_contain_text("akan tamat")
                 expect(card).to_contain_text("RM20 sekali bayar")
+                expect(page.locator("header.site-header + #rakan-header-countdown")).to_be_visible()
                 self.assertEqual(calls,[])
                 self.assertTrue(page.evaluate('''() => {
                   const r=document.querySelector('#guide-payment').getBoundingClientRect();
@@ -125,7 +126,11 @@ class PostLoginPaymentGuide(unittest.TestCase):
         page,calls=self.launch(390,logged=False)
         expect(page.locator("#login-status")).to_contain_text("belum diaktifkan")
         expect(page.locator("#guide-payment")).to_be_hidden()
-        expect(page.locator(".landing-hero [data-rakan-countdown]")).to_be_visible()
+        bar=page.locator("header.site-header + #rakan-header-countdown")
+        expect(bar).to_be_visible()
+        expect(bar).to_contain_text("17 Disember 2026")
+        expect(bar.get_by_role("timer")).to_contain_text("2 hari")
+        self.assertEqual(page.locator("[data-rakan-countdown]:visible").count(), 1)
         expect(page.locator("#profile-banner")).to_be_hidden()
         self.assertEqual(calls,[])
 
@@ -133,7 +138,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
         page,calls=self.launch(390,after=True)
         card=page.locator("#guide-payment")
         expect(card).to_contain_text("RM30 sekali bayar")
-        expect(card.locator("[data-rakan-countdown]")).to_be_hidden()
+        expect(page.locator("#rakan-header-countdown")).to_be_hidden()
         card.get_by_role("link",name="Buka Bayaran & Status").click()
         expect(page.locator("#web-payment-status")).to_contain_text("RM30.00")
         expect(page.locator("#payment-early-receipt")).to_be_visible()

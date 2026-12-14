@@ -204,7 +204,7 @@
         proof.append(link);
       }
       detailStatus.textContent = item.package + " · RM" + item.amount +
-        (item.verify_transfer_before_cutoff ? " · Sahkan transaksi RM20 berlaku sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia." : "");
+        (item.verify_transfer_before_cutoff ? " · Sahkan transaksi RM20 berlaku sebelum 17 Disember 2026, 12.00 tengah malam waktu Malaysia." : "");
       actions.hidden = !item.can_review;
     } catch (error) {
       if (ticket === receiptRevision) detailStatus.textContent = error.message;
@@ -214,7 +214,7 @@
   async function review(decision) {
     if (reviewing || !checked.checked || !selected?.can_review) return;
     if (decision==="approved"&&selected.verify_transfer_before_cutoff&&
-        !window.confirm("Saya telah menyemak rekod penerima: bayaran RM20 dibuat sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia."))return;
+        !window.confirm("Saya telah menyemak rekod penerima: bayaran RM20 dibuat sebelum 17 Disember 2026, 12.00 tengah malam waktu Malaysia."))return;
     reviewing = true;
     syncActions();
     const item = selected;
