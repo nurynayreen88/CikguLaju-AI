@@ -190,3 +190,46 @@ class ReviewedRBT(unittest.TestCase):
             stream = BytesIO(); doc.save(stream)
             self.assertIsNot(normalize_auto_reflection(stream.getvalue(),year),stream.getvalue())
             self.assertIn("Bilangan murid menguasai:", Document(BytesIO(normalize_auto_reflection(stream.getvalue(),year))).tables[-1].cell(2,1).text)
+
+    def test_rbt_reviewed_reflection_preserves_remediation_and_manual(self):
+        from io import BytesIO
+        from docx import Document
+        from web.kssr_muzik_reviewed_reflection import format_rbt, normalize_auto_reflection
+        teacher={"class":"","date":"","time":"","students":"","reflection":""}
+        for year in (4,5,6):
+            d=Document()
+            left,right=d.add_table(rows=1,cols=2).rows[0].cells
+            left.text="Reka Bentuk dan Teknologi"
+            for line in (f"Tahun {year}","Unit: Reka Bentuk","Tajuk: Lakaran"):
+                left.add_paragraph(line)
+            right.text="Maklumat Kelas"
+            for label in ("Kelas","Tarikh","Hari","Masa","Bil. Murid"):
+                right.add_paragraph(label+": ___")
+            tab=d.add_table(rows=3,cols=2)
+            tab.cell(0,0).text="Kriteria Kejayaan"
+            tab.cell(0,1).text="Murid melakar dua bentuk mengikut ciri yang ditetapkan."
+            tab.cell(1,0).text="Aktiviti 3"
+            tab.cell(1,1).text="1. Murid membandingkan dua lakaran.\n2. Guru menyemak ciri."
+            tab.cell(2,0).text="Refleksi"
+            tab.cell(2,1).text="___ / ___ murid melakar dua bentuk."
+            tab.cell(2,1).add_paragraph("___ murid belum menguasai. Susulan: Guru bimbing lakaran satu demi satu.")
+            buf=BytesIO();d.save(buf);raw=buf.getvalue()
+            self.assertIs(normalize_auto_reflection(raw,year),raw)
+            self.assertIs(normalize_auto_reflection(raw,year+3,"Reka Bentuk dan Teknologi"),raw)
+            for fields in (teacher,{**teacher,"class":f"{year} Amanah","date":"2027-02-02"},{**teacher,"reflection":"Catatan manual cikgu."}):
+                with patch.object(rbt,"_office_pdf",return_value=b"%PDF-test") as convert:
+                    word=format_rbt(lambda kind:raw,fields,"word",year).getvalue()
+                    self.assertEqual(format_rbt(lambda kind:raw,fields,"pdf",year).getvalue(),b"%PDF-test")
+                    new=Document(BytesIO(word));master=Document(BytesIO(convert.call_args.args[0]))
+                    self.assertEqual(new.tables[-1].cell(2,1).text,master.tables[-1].cell(2,1).text)
+                    self.assertEqual(new.tables[-1].cell(1,1).text,tab.cell(1,1).text)
+                    if fields["reflection"]:
+                        self.assertEqual(new.tables[-1].cell(2,1).text,fields["reflection"])
+                    else:
+                        self.assertEqual(new.tables[-1].cell(2,1).text.splitlines(),[
+                            "Kriteria kejayaan: Murid melakar dua bentuk mengikut ciri yang ditetapkan.",
+                            "Bilangan murid menguasai: ",
+                            "Bilangan murid belum menguasai: ",
+                            "Tindakan susulan: Guru bimbing lakaran satu demi satu."])
+                    if fields["date"]:
+                        self.assertEqual(new.tables[0].cell(0,1).paragraphs[3].text,"Hari\t: Selasa")
