@@ -44,7 +44,7 @@ class WorkspaceBrowser(unittest.TestCase):
                 page.route("https://**",lambda route:route.abort())
                 page.goto(origin,wait_until="domcontentloaded")
                 expect(page.locator("#view-guide")).to_be_visible(timeout=15000)
-                expect(page.locator("#guide-payment")).to_be_visible()
+                expect(page.locator("#rakan-header-promo")).to_be_visible()
                 expect(page.locator('aside [data-web-view="payment"]')).to_have_text("💳 Bayaran & Status")
                 expect(page.locator("aside #erph-private-entry")).to_be_visible()
                 expect(page.locator("#guide-shortcuts")).to_have_count(0)

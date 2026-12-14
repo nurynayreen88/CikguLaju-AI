@@ -129,6 +129,65 @@ def member(slug, spec, fmt):
     return data, path.rsplit("/", 1)[-1]
 
 
+def _format_bm_compact_header(doc, labels, values):
+    """Convert the confirmed BM compact header, never lesson content or archive pins."""
+    from copy import deepcopy
+    from docx.shared import Pt
+    from docx.enum.text import WD_TAB_ALIGNMENT
+
+    cells = doc.tables[0].rows[0].cells
+    if len(cells) != 2 or cells[0]._tc is cells[-1]._tc:
+        return False
+    left, right = cells
+    if len(left.paragraphs) != 3 or len(right.paragraphs) != 3:
+        return False
+    subject_year, topic, duration_stream = [p.text.strip() for p in left.paragraphs]
+    pairs = subject_year.split(" | ", 1)
+    scope = duration_stream.split(" | ", 1)
+    if (len(pairs) != 2 or pairs[0] != "Bahasa Melayu (Pendidikan Khas)"
+            or pairs[1] != "Tahun 1" or len(scope) != 2 or not all((*scope,topic))
+            or right.paragraphs[0].text.strip() != "Maklumat Kelas"):
+        return False
+    expected = [[*labels[:3]], [*labels[3:]]]
+    for para, keys in zip(right.paragraphs[1:],expected,strict=True):
+        if not re.fullmatch(r"\s+".join(re.escape(label)+r"\s*:\s*_{3,}" for label in keys),para.text.strip()):
+            return False
+
+    def recreate(cell, records, tab):
+        old = list(cell.paragraphs)
+        style = old[-1]._p.pPr
+        for label,value,heading in records:
+            new = cell.add_paragraph()
+            if style is not None:
+                new._p.insert(0,deepcopy(style))
+            pf = new.paragraph_format
+            pf.space_before = Pt(0)
+            pf.space_after = Pt(1)
+            pf.tab_stops.clear_all()
+            if not heading:
+                pf.tab_stops.add_tab_stop(Pt(tab), WD_TAB_ALIGNMENT.LEFT)
+                pf.left_indent=Pt(tab+7)
+                pf.first_line_indent=Pt(-(tab+7))
+            left_run=new.add_run(label)
+            left_run.font.name="Arial"
+            left_run.font.size=Pt(9.5)
+            left_run.bold=heading
+            if not heading:
+                value_run=new.add_run("\t:"+(" "+value if value else ""))
+                value_run.font.name="Arial"
+                value_run.font.size=Pt(9.5)
+        for para in old:
+            cell._tc.remove(para._p)
+
+    recreate(left,[("Maklumat Subjek","",True),("Subjek",pairs[0],False),
+                   ("Tahun","1",False),("Tajuk",topic,False),("Tempoh",scope[0],False),
+                   ("Aliran",scope[1],False)],56)
+    recreate(right,[("Maklumat Kelas","",True)]+[
+        (label,val,False) for label,val in zip(("Kelas","Tarikh","Hari","Masa","Bil. Murid"),values,strict=True)
+    ],65)
+    return True
+
+
 def fill_compact_word(source, values, *, english=False):
     from docx import Document
 
@@ -145,16 +204,21 @@ def fill_compact_word(source, values, *, english=False):
     if date:
         idx = datetime.strptime(date, "%d/%m/%Y").weekday()
         day = (("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday") if english else DAYS)[idx]
-    for p,keys in zip(box.paragraphs[1:], [list(zip(labels[:3], [name,date,day])),list(zip(labels[3:], [time,students]))]):
-        original = p.text
-        for label,value in keys:
-            if value:
-                original, count = re.subn(re.escape(label)+r"(\s*:\s*)_{3,}",lambda m:label+m[1]+value,original)
-                if count != 1:
-                    raise TeacherFieldError("Ruang maklumat kelas tidak sepadan.")
-        p.runs[0].text = original
-        for extra in p.runs[1:]:
-            extra.text = ""
+    fields = (name,date,day,time,students)
+    aligned = not english and _format_bm_compact_header(doc,labels,fields)
+    if not aligned:
+        for p,keys in zip(box.paragraphs[1:], [list(zip(labels[:3], fields[:3])),list(zip(labels[3:], fields[3:]))]):
+            original = p.text
+            for label,value in keys:
+                if value:
+                    original, count = re.subn(re.escape(label)+r"(\s*:\s*)_{3,}",lambda m:label+m[1]+value,original)
+                    if count != 1:
+                        raise TeacherFieldError("Ruang maklumat kelas tidak sepadan.")
+            p.runs[0].text = original
+            for extra in p.runs[1:]:
+                extra.text = ""
+        if not english and not needs_fields(values):
+            return source,[]
     if values["_reflection_mode"] == "manual":
         cells = [row.cells[1] for t in doc.tables for row in t.rows if len(row.cells)==2 and row.cells[0].text.strip()==heading_reflection]
         if len(cells) != 1:
@@ -176,15 +240,33 @@ def customize(slug, source, values, fmt):
     word, expected = fill_compact_word(source, values, english=slug=="bahasa-inggeris")
     if fmt=="docx":
         return word
+    if slug=="bahasa-melayu" and not needs_fields(values):
+        return _cached_bm_blank_pdf(word)
+    pdf = _compact_word_pdf(word)
     import fitz
-    from web import rpt_word_master_remote
-    pdf = rpt_word_master_remote.convert(word,1,timeout=26)
     with fitz.open(stream=pdf,filetype="pdf") as pages:
         if len(pages)!=1 or abs(pages[0].rect.width-595.28)>2 or abs(pages[0].rect.height-841.89)>2:
             raise TeacherFieldError("Maklumat PdP terlalu panjang untuk satu halaman A4.")
         full = " ".join(pages[0].get_text().split())
         if any(" ".join(x.split()) not in full for x in expected if x.isascii()):
             raise TeacherFieldError("Maklumat PdP tidak lengkap dalam PDF.")
+    return pdf
+
+
+
+def _compact_word_pdf(word):
+    from web import rpt_word_master_remote
+    return rpt_word_master_remote.convert(word,1,timeout=26)
+
+
+@lru_cache(maxsize=24)
+def _cached_bm_blank_pdf(word):
+    # Only the archived blank Word bytes reach this cache. Personal data never does.
+    import fitz
+    pdf = _compact_word_pdf(word)
+    with fitz.open(stream=pdf,filetype="pdf") as pages:
+        if len(pages)!=1 or abs(pages[0].rect.width-595.28)>2 or abs(pages[0].rect.height-841.89)>2:
+            raise TeacherFieldError("Format RPH mestilah satu halaman A4.")
     return pdf
 
 
@@ -322,6 +404,11 @@ def create_blueprint():
                 if needs_fields(fields):
                     source=data if fmt=="docx" else member(slug,item["docx"],"docx")[0]
                     data=customize(slug,source,fields,fmt)
+                elif slug=="bahasa-melayu":
+                    source=data if fmt=="docx" else member(slug,item["docx"],"docx")[0]
+                    word,_=fill_compact_word(source,fields)
+                    if word is not source:
+                        data=word if fmt=="docx" else _cached_bm_blank_pdf(word)
         except (TeacherFieldError,pi_duration.InvalidSelection) as exc:return err(str(exc),400)
         except Exception:return err("Fail belum tersedia. Kuota tidak ditolak.",503)
         if not paid:

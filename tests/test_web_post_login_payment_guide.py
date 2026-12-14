@@ -61,15 +61,15 @@ class PostLoginPaymentGuide(unittest.TestCase):
         for width in (320,390,1280):
             with self.subTest(width=width):
                 page,calls=self.launch(width)
-                card=page.get_by_role("region",name="Rakan Pembangun")
+                card=page.get_by_role("region",name="Harga Rakan Pembangun")
                 expect(card).to_be_visible()
                 expect(page.locator("header.site-header + #rakan-header-promo")).to_contain_text("RM20 sekali bayar")
                 expect(page.locator("#guide-shortcuts")).to_have_count(0)
                 expect(card).to_contain_text("RM20 sekali bayar")
                 self.assertEqual(calls,[])
                 self.assertTrue(page.evaluate('''() => {
-                  const r=document.querySelector('#guide-payment').getBoundingClientRect();
-                  const a=document.querySelector('#guide-payment a').getBoundingClientRect();
+                  const r=document.querySelector('#rakan-header-promo').getBoundingClientRect();
+                  const a=document.querySelector('#rakan-header-promo a').getBoundingClientRect();
                   return r.left>=0 && r.right<=innerWidth && a.height>=44;
                 }'''))
                 profile=page.get_by_role("region",name="Lengkapkan profil, mudahkan penyediaan RPH")
@@ -86,7 +86,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
                     expect(card).to_be_visible()
                     expect(profile).to_be_visible()
                 self.assertEqual(calls, [])
-                page.locator("#guide-payment").get_by_role("link",name="Buka Bayaran & Status").click()
+                page.locator("#rakan-header-promo").get_by_role("link",name="Bayaran & Status",exact=True).click()
                 expect(page.locator("#view-payment")).to_be_visible()
                 expect(page.locator("#view-payment-heading")).to_be_focused()
                 expect(card).to_be_visible()
@@ -111,7 +111,7 @@ class PostLoginPaymentGuide(unittest.TestCase):
         for pending,active,text in ((True,False,"MENUNGGU PENGESAHAN"),(False,True,"sudah AKTIF")):
             with self.subTest(pending=pending,active=active):
                 page,calls=self.launch(390,pending=pending,active=active)
-                page.locator("#guide-payment").get_by_role("link",name="Buka Bayaran & Status").click()
+                page.locator("#rakan-header-promo").get_by_role("link",name="Bayaran & Status",exact=True).click()
                 expect(page.locator("#web-payment-status")).to_contain_text(text)
                 expect(page.locator("#payment-entry")).to_be_hidden()
                 self.assertEqual(calls,[("GET","/api/web/payment/catalog")])
@@ -119,7 +119,8 @@ class PostLoginPaymentGuide(unittest.TestCase):
     def test_signed_out_does_not_see_payment_card_or_load_offer(self):
         page,calls=self.launch(390,logged=False)
         expect(page.locator("#login-status")).to_contain_text("belum diaktifkan")
-        expect(page.get_by_role("region",name="Rakan Pembangun")).to_be_hidden()
+        expect(page.locator("#guide-payment")).to_have_count(0)
+        expect(page.locator("#rakan-header-promo").get_by_role("link",name="Bayaran & Status",exact=True)).to_have_attribute("href","/menu/bayaran")
         expect(page.locator("header.site-header + #rakan-header-promo")).to_be_visible()
         expect(page.locator("[data-rakan-countdown]")).to_have_count(0)
         expect(page.locator("#profile-banner")).to_be_hidden()
