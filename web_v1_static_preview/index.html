@@ -4979,6 +4979,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     ...[4,5,6].map(y=>["KSSR",y,"Reka Bentuk dan Teknologi SK","",32]),
     ["KSSR","gabungan","Reka Bentuk dan Teknologi SK","Tahun 4–6",96],
     ["KSSR","gabungan","Pendidikan Seni Visual SK","Tahun 2–6",210],
+    ["KSSR","gabungan","Pendidikan Muzik SK","Tahun 2–6",175],
     ["KP2027",1,"Alam dan Manusia SK","",93],
     ["KP2027",1,"Bahasa Melayu SK","Bank Tema",178],
     ["KP2027",1,"Bahasa Inggeris SK","Berpandukan Dokumen Kurikulum",151],
@@ -4991,6 +4992,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   // A new standalone download appears only for sets that passed the archive audit.
   const partnerKey = {
     "KSSR/4/Matematik PPKI/":"MATH_PPKI",
+    "KSSR/gabungan/Pendidikan Muzik SK/Tahun 2–6":"MUZIK_SK_ALL",
     "KSSR/gabungan/Pengurusan Kehidupan PPKI/Tahun 2–6":"PK_PPKI_ALL",
     "KSSR/gabungan/Pendidikan Islam PPKI (Jawi)/Tahun 3–4":"PI_PPKI_JAWI_ALL",
     "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
@@ -5043,7 +5045,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       const card=document.createElement("article");
       card.className="zip-audited-pack";
       const pack=partnerKey[[c,y,s,edition].join("/")];
-      if(pack)card.dataset.partnerPack=[c.toLowerCase(),pack==="RBT_ALL"?4:pack==="PSV_ALL"?2:pack==="PI_PPKI_JAWI_ALL"?3:pack==="PK_PPKI_ALL"?2:y,pack].join("/");
+      if(pack)card.dataset.partnerPack=[c.toLowerCase(),pack==="RBT_ALL"?4:pack==="PSV_ALL"?2:pack==="PI_PPKI_JAWI_ALL"?3:(pack==="PK_PPKI_ALL"||pack==="MUZIK_SK_ALL")?2:y,pack].join("/");
       const heading=document.createElement("h3");
       heading.textContent=y==="gabungan"?s+" · "+edition:s+" Tahun "+y+(edition ? " · "+edition : "");
       const copy=document.createElement("p");
