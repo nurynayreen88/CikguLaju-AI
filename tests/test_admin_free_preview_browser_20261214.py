@@ -28,11 +28,13 @@ with sync_playwright() as p:
     return r.fulfill(status=403,json={})
    page.route('**/*',route);page.goto('https://cikgulaju.test/menu/profil',wait_until='domcontentloaded')
    expect(page.locator('#view-account')).to_be_visible(timeout=5000)
-   launch=page.locator('#open-admin-free-preview')
+   launch=page.locator('#admin-display-mode')
    if role=='free':
     expect(launch).to_be_hidden();assert page.locator('#profile-access-summary').inner_text().startswith('Akses akaun: Percuma')
    else:
-    expect(launch).to_be_visible();launch.click()
+    expect(launch).to_be_visible()
+    assert page.locator('header.site-header + #admin-display-choice').count()==1
+    launch.select_option('free')
     d=page.get_by_role('dialog',name='Pratonton pengguna percuma');expect(d).to_be_visible()
     before=list(requests)
     for feature in ('Sediakan RPH','Set ZIP RPH','Transisi Tahun 1'):
@@ -44,8 +46,12 @@ with sync_playwright() as p:
     d.get_by_role('button',name='Buka Bayaran ZIP Transisi').click()
     expect(d.get_by_text('tidak memaparkan QR sebenar',exact=False)).to_be_visible()
     box=d.bounding_box();assert box['x']>=-1 and box['x']+box['width']<=width+1,(width,box)
+    d.locator('#admin-preview-display-mode').select_option('admin')
+    expect(d).to_be_hidden();expect(launch).to_have_value('admin')
+    expect(page.locator('#profile-access-summary')).to_contain_text('Admin')
+    launch.select_option('free');expect(d).to_be_visible()
     d.get_by_role('button',name='Kembali ke paparan Admin').click()
-    expect(d).to_be_hidden();expect(page.locator('#profile-access-summary')).to_contain_text('Admin')
+    expect(d).to_be_hidden();expect(launch).to_have_value('admin')
     assert not [x for x in requests[len(before):] if x[0]!='GET' or '/receipt' in x[1] or '/download' in x[1]],requests[len(before):]
    print(role,width,'PASS', 'errors',errors[:2],flush=True);page.close()
  b.close()
