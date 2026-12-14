@@ -1,0 +1,73 @@
+const assert=require("node:assert/strict"), fs=require("node:fs"), vm=require("node:vm");
+const root="web_v1_static_preview/";
+const html=fs.readFileSync(root+"index.html","utf8");
+const code=fs.readFileSync(root+"admin-usage.js","utf8");
+const chat=fs.readFileSync(root+"web-admin-chat.js","utf8");
+const start=html.indexOf('<details id="web-admin-top"');
+const end=html.indexOf('<nav class="guide-shortcuts"',start);
+const markup=html.slice(start,end);
+assert.match(markup,/<details id="web-admin-top"[^>]+ hidden>/);
+assert.match(markup,/<section id="view-admin"[^>]+ hidden>/);
+assert.equal((markup.match(/id="admin-payment-refresh"/g)||[]).length,1);
+assert.match(markup,/id="admin-pay-pane-rakan"[^>]+role="tabpanel"[^>]+>\s*<section id="admin-payments"/);
+assert.match(markup,/id="admin-pay-pane-zip"[^>]+role="tabpanel"[^>]+ hidden>\s*<section id="admin-transisi-orders"/);
+assert.match(markup,/id="admin-operations"|id="admin-management-heading"/);
+assert.match(chat,/disclosure\)disclosure\.open=true;\s*tab\.click\(\);\s*await openThread/);
+const duplicates=[...markup.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(duplicates.length,new Set(duplicates).size);
+
+const doc=new Map();
+function buy(id){
+ if(!doc.has(id))doc.set(id,{
+  id, attrs:Object.create(null), events:Object.create(null), hidden:false, open:false, textContent:"", focused:0,
+  setAttribute(k,v){this.attrs[k]=v;}, getAttribute(k){return this.attrs[k];},
+  addEventListener(k,fn){this.events[k]=fn;}, focus(){this.focused++;},
+  scrollIntoView(){this.scrolled=true;}, click(){this.events.click?.();},
+  classList:{toggle(){}}, replaceChildren(){}, querySelector(){return buy("analytics");}
+ });
+ return doc.get(id);
+}
+const rakan=buy("admin-pay-tab-rakan"), zip=buy("admin-pay-tab-zip"), rp=buy("admin-pay-pane-rakan"), zp=buy("admin-pay-pane-zip");
+rakan.attrs["aria-controls"]=rp.id;zip.attrs["aria-controls"]=zp.id;zp.hidden=true;
+const seen=[];
+const context={
+ document:{getElementById:buy,querySelectorAll:sel=>sel.startsWith(".admin-payment-tabs")?[rakan,zip]:[],addEventListener(){},hidden:true},
+ window:{setInterval(){},addEventListener(){},cikgulajuPaymentsAdminLoad(){seen.push([rakan.attrs["aria-selected"],zip.attrs["aria-selected"]]);}},
+};
+const tabStart=code.indexOf("/* Presentation-only tabs.");
+assert.ok(tabStart>0);
+vm.runInNewContext(code.slice(tabStart),context);
+const audit=(expectZip)=>{
+ assert.equal(rp.hidden,expectZip);
+ assert.equal(zp.hidden,!expectZip);
+ assert.equal(zip.tabIndex,expectZip?0:-1);
+ assert.equal(rakan.tabIndex,expectZip?-1:0);
+ assert.equal(rakan.attrs["aria-selected"],String(!expectZip));
+ assert.equal(zip.attrs["aria-selected"],String(expectZip));
+};
+zip.click();audit(true);
+let intercepted=false;
+zip.events.keydown({key:"ArrowLeft",preventDefault(){intercepted=true;}});
+audit(false);assert.equal(rakan.focused,1);assert.equal(intercepted,true);
+(async ()=>{
+ buy("admin-transisi-status").value="approved";
+ await context.window.cikgulajuOpenAdminSection("transisi");
+ audit(true);
+ assert.equal(buy("admin-transisi-status").value,"pending");
+ assert.equal(buy("admin-transisi-orders").scrolled,true);
+ buy("admin-payment-filter").value="rejected";
+ await context.window.cikgulajuOpenAdminSection("payment");
+ audit(false);
+ assert.equal(buy("admin-payment-filter").value,"pending");
+ assert.equal(buy("admin-payments").scrolled,true);
+ assert.deepEqual(seen,[["false","true"],["true","false"]]);
+ for(const [section,id] of [["chat","admin-chat-disclosure"],["feedback","admin-feedback-disclosure"],["affiliate","admin-affiliate-disclosure"],["users","admin-users-directory"],["analytics","admin-analytics-disclosure"]]){
+  assert.equal(buy(id).open,false);
+  await context.window.cikgulajuOpenAdminSection(section);
+  assert.equal(buy(id).open,true);
+ }
+ buy("web-admin-top").hidden=true;
+ await context.window.cikgulajuOpenAdminSection("transisi");
+ audit(false);assert.equal(seen.length,2);
+ console.log("PASS: tabs, keyboard, pending shortcuts, disclosures and admin gate");
+})().catch(e=>{console.error(e);process.exitCode=1;});

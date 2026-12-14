@@ -355,6 +355,7 @@
       if (top) top.open = true;
       const view = document.getElementById("view-admin");
       if (view) view.hidden = false;
+      window.cikgulajuSelectAdminPayment?.("rakan");
       tab.click();
     }
   };
@@ -629,6 +630,40 @@
 })();
 
 
+/* Presentation-only tabs. Existing payment loaders and permissions stay separate. */
+(function(){
+  "use strict";
+  const choices=Array.from(document.querySelectorAll(".admin-payment-tabs [role=tab]"));
+  const pane=button=>document.getElementById(button.getAttribute("aria-controls"));
+  if(choices.length!==2||choices.some(button=>!pane(button)))return;
+  function select(which,{focus=false}={}){
+    const chosen=choices.find(button=>button.id==="admin-pay-tab-"+which);
+    if(!chosen)return false;
+    for(const button of choices){
+      const active=button===chosen;
+      button.setAttribute("aria-selected",String(active));
+      button.tabIndex=active?0:-1;
+      pane(button).hidden=!active;
+    }
+    if(focus)chosen.focus({preventScroll:true});
+    return true;
+  }
+  window.cikgulajuSelectAdminPayment=select;
+  for(const [index,button] of choices.entries()){
+    button.addEventListener("click",()=>select(button.id.slice("admin-pay-tab-".length)));
+    button.addEventListener("keydown",event=>{
+      let next;
+      if(event.key==="ArrowLeft")next=(index+choices.length-1)%choices.length;
+      else if(event.key==="ArrowRight")next=(index+1)%choices.length;
+      else if(event.key==="Home")next=0;
+      else if(event.key==="End")next=choices.length-1;
+      else return;
+      event.preventDefault();
+      select(choices[next].id.slice("admin-pay-tab-".length),{focus:true});
+    });
+  }
+})();
+
 /* Pusat Admin: admin-only actionable notifications, backed by a service-only
  * aggregate feed. No privileged credentials or unverified account IDs here.
  * The notification count is pending work, not a browser push subscription. */
@@ -770,22 +805,30 @@
     if(!reveal())return;
     let destination;
     if(kind==="chat"){
+      const disclosure=get("admin-chat-disclosure");
+      if(disclosure)disclosure.open=true;
       if(id&&typeof window.cikgulajuOpenAdminChat==="function")
         return window.cikgulajuOpenAdminChat(String(id));
       destination=get("web-chat-admin-heading");
     }else if(kind==="transisi"){
       const ZIP=get("admin-transisi-status");if(ZIP)ZIP.value="pending";
+      window.cikgulajuSelectAdminPayment?.("zip",{focus:true});
       await window.cikgulajuPaymentsAdminLoad?.();
       destination=get("admin-transisi-orders");
     }else if(kind==="payment"){
       get("admin-payment-filter").value="pending";
+      window.cikgulajuSelectAdminPayment?.("rakan",{focus:true});
       await window.cikgulajuPaymentsAdminLoad?.();
       destination=get("admin-payments");
     }else if(kind==="feedback"){
+      const disclosure=get("admin-feedback-disclosure");
+      if(disclosure)disclosure.open=true;
       get("web-feedback-admin-filter").value="baru";
       await window.cikgulajuFeedbackAdminLoad?.();
       destination=get("web-feedback-admin-heading");
     }else if(kind==="affiliate"){
+      const disclosure=get("admin-affiliate-disclosure");
+      if(disclosure)disclosure.open=true;
       get("affiliate-admin-filter").value="pending";
       await window.cikgulajuAffiliateAdminLoad?.();
       destination=get("affiliate-admin");
@@ -795,6 +838,8 @@
       window.cikgulajuUsersAdminLoad?.();
       destination=directory;
     }else if(kind==="analytics"){
+      const disclosure=get("admin-analytics-disclosure");
+      if(disclosure)disclosure.open=true;
       destination=view.querySelector(".admin-stats-grid");
     }
     if(destination&&!destination.hidden)

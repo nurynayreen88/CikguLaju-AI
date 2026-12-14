@@ -162,6 +162,8 @@ window.cikgulajuOpenAdminChat=async id=>{
   const top=$("web-admin-top"),view=$("view-admin");
   if(top)top.open=true;
   if(view)view.hidden=false;
+  const disclosure=$("admin-chat-disclosure");
+  if(disclosure)disclosure.open=true;
   tab.click();
   await openThread(String(id));
   $("web-chat-admin-heading")?.scrollIntoView({block:"start",behavior:"auto"});
