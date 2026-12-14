@@ -61,12 +61,12 @@
 **Objektif dan kriteria:** Murid memberi dua contoh perlakuan yang sesuai dalam keluarga (1.1) dan menghuraikan satu tujuan bagi salah satu perlakuan (1.2). Cara melakukan perlakuan boleh membantu perbincangan, tetapi bukan bukti bagi kata tugas menghuraikan tujuan.
 
 **Aktiviti 1 (20 minit): Baca gambar dan konteks**
-1. Guru menunjukkan dua gambar bahan PdP004 dan menerangkan konteks rekaan, termasuk bahawa keluarga Ina mengaitkan salam dengan ajaran menghormati orang tua. Jangan tentukan pegangan watak daripada rupa atau nama.
-2. Murid memadankan dua gambar dengan tindakan yang bersesuaian, kemudian menyebut apa yang berlaku pada setiap gambar. Ini latihan dengan sokongan, bukan bukti kendiri.
+1. Guru memodel satu padanan contoh, kemudian memperkenalkan empat situasi bergambar; terangkan bahawa keluarga rekaan dalam gambar mengaitkan perlakuan dengan nilai yang dipelajari. Jangan tentukan pegangan watak daripada rupa atau nama.
+2. Murid memadankan keempat-empat gambar dengan tindakan, kemudian menerangkan satu padanan. Ini latihan dengan sokongan, bukan bukti kendiri.
 
 **Aktiviti 2 (20 minit): Terangkan tujuan, bukan cara**
-1. Murid memilih satu tindakan daripada dua situasi dan menyampaikan tujuannya secara lisan atau bertulis.
-2. Pasangan membezakan penerangan tujuan daripada ayat yang hanya mengulang tindakan. Guru menerima alasan munasabah dalam konteks, bukan satu jawapan hafalan.
+1. Murid mewarnakan satu pilihan tujuan dalam setiap dua situasi, kemudian memilih satu perlakuan untuk menerangkan tujuannya secara lisan, melalui AAC atau bertulis.
+2. Pasangan semak sama ada alasan menerangkan tujuan atau sekadar mengulang perlakuan. Guru menerima alasan munasabah dalam konteks, bukan satu jawapan hafalan.
 
 **Aktiviti 3 (10 minit): Respons individu tanpa pilihan jawapan**
 1. Guru memberi satu konteks baharu secara lisan: sebuah keluarga mahu mengamalkan ajaran menghormati orang tua dan membantu ahli keluarga. Tanpa pilihan jawapan, murid memberi dua contoh perlakuan yang sesuai.
@@ -74,7 +74,7 @@
 
 **Evidens dan refleksi:** SP 1.1 = 2 contoh sesuai secara kendiri; SP 1.2 = 1 huraian tujuan yang menghubungkan tindakan dengan nilai yang nyata dalam situasi (contohnya menghormati datuk, bukan sekadar “sebab bersalam”). Respons lisan, AAC atau tulisan diterima; respons berpandu direkod berasingan. Refleksi merekod bilangan murid yang memenuhi kedua-dua kriteria dan susulan untuk yang belum memenuhi. Jangan menilai pegangan peribadi.
 
-**Padanan bahan:** Visual dua padanan + satu respons tujuan pada PDF contoh ialah latihan awal. Tambah 4–6 item pelbagai yang berkait dengan kemahiran dan satu susulan ringkas untuk pakej penuh Tahap 1. Contoh: empat kad situasi untuk padanan gambar–tindakan, dua pilihan tujuan bergambar, kemudian satu huraian ringkas secara lisan. Jangan kira padanan awal sebagai evidens kendiri. PDF lengkap baharu dan penyesuaian templat/PBD perlu diperiksa sebelum mengaktifkan PdP004.
+**Padanan bahan calon:** Satu A4: contoh sapu lantai, empat padanan (D, B, C, A), dua item pemilihan tujuan (5 bawah, 6 atas), diikuti satu huraian tujuan. Semua item pada lembaran adalah latihan, termasuk huraian susulan; bukti kendiri ialah respons baharu dalam Aktiviti 3, tanpa pilihan. Aset calon belum diterbitkan. Templat, objektif, kriteria, pentaksiran dan refleksi perlu diuji bersama sebelum mengaktifkan PdP004.
 
 ## PdP 005 · SP 1.3
 
@@ -110,7 +110,7 @@
 
 **Evidens dan refleksi:** Nilai satu perasaan munasabah dan satu kaitan dengan peristiwa, berasingan daripada pilihan emosi ketika latihan. Jangan menuntut satu emosi “betul” jika alasan munasabah. Refleksi merekod bilangan murid memenuhi kriteria inti serta tindakan susulan. Satu perasaan pada watak kedua kekal pengukuhan.
 
-**Padanan bahan:** PDF contoh lama menggunakan dua watak. Pastikan arahan versi penuh membezakan respons inti daripada pengukuhan supaya kriteria tidak kelihatan memerlukan dua respons. Gunakan beberapa kad situasi sebagai latihan, bukan beberapa soalan kendiri wajib; cek susun atur dan ujian padanan selepas PDF disemak.
+**Rangka bahan 006 (belum dibina):** Guru bacakan konteks setiap ilustrasi; empat kad adegan latihan dengan bank ekspresi sebagai sokongan dan sebab lisan bagi dua respons pilihan. Satu adegan baharu yang tidak memaparkan muka watak secara jelas menjadi respons inti tanpa bank jawapan: murid beri satu perasaan dan satu sebab. Adegan tambahan atau perspektif watak kedua tidak mengubah ambang. Selaras dengan PBD, jika murid perlukan petunjuk isi, rekod berasingan. Tidak menuntut satu emosi tertentu; pautan sebab dan situasi yang dinilai.
 
 ## Pengecam sumber asal
 
