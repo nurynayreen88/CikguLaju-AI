@@ -62,8 +62,68 @@ class UniversalMathTests(unittest.TestCase):
             with self.assertRaises(PermissionError):
                 m.render(2,"MT2-PDP-001","word",self.teacher,authorize=lambda k:False,
                          storage=Storage(self.raw),store=Store(self.catalog))
+    def test_house_header_is_exact_and_preserves_values_and_unknown_layouts(self):
+        from docx.shared import Pt
+        d = Document()
+        l, r = d.add_table(rows=1, cols=2).rows[0].cells
+        for c, labels, values, tab in (
+            (l, ("Mata Pelajaran", "Tahun/Tingkatan", "Unit", "Tajuk"),
+             ("Matematik SK", "Tahun 5", "Unit 1", "Nilai Nombor"), 102.5),
+            (r, m.LABELS, ("5 Amanah", "", "", "8:00 - 9:00", "24"), 71.5),
+        ):
+            for i, (label, value) in enumerate(zip(labels, values)):
+                p = c.paragraphs[0] if i == 0 else c.add_paragraph()
+                p.add_run(label); p.add_run("\t"); p.add_run(value)
+                p.paragraph_format.tab_stops.add_tab_stop(Pt(tab))
+        from web.math_sk_house_header import align_math5_header
+        self.assertTrue(align_math5_header(d))
+        self.assertEqual(r.paragraphs[0].text, "Kelas\t: 5 Amanah")
+        self.assertEqual(r.paragraphs[1].text, "Tarikh\t:")
+        self.assertEqual(l.paragraphs[-1].text, "Tajuk\t: Nilai Nombor")
+        alien = Document(BytesIO(master()))
+        before = alien._element.xml
+        self.assertFalse(align_math5_header(alien))
+        self.assertEqual(alien._element.xml, before)
+
     def test_default_off(self):
         with patch.dict("os.environ",{m.FLAG:""}):
             with self.assertRaises(m.MaterialUnavailable):
                 m.render(2,"MT2-PDP-001","word",self.teacher,authorize=lambda k:True,
                          storage=Storage(self.raw),store=Store(self.catalog))
+
+    def test_reviewed_year_five_archive_uses_same_word_for_pdf_and_keeps_fallback(self):
+        from docx.shared import Pt
+        from zipfile import ZipFile
+        from web import math_sk_upper_archive as upper
+
+        raw = BytesIO()
+        d = Document()
+        l, r = d.add_table(rows=1, cols=2).rows[0].cells
+        for c, labels, values, tab in (
+            (l, ("Mata Pelajaran", "Tahun/Tingkatan", "Unit", "Tajuk"),
+             ("Matematik SK", "Tahun 5", "Unit 1", "Nilai Nombor"), 102.5),
+            (r, m.LABELS, ("", "", "", "", ""), 71.5),
+        ):
+            for i, (label, value) in enumerate(zip(labels, values, strict=True)):
+                p = c.paragraphs[0] if i == 0 else c.add_paragraph()
+                p.add_run(label); p.add_run("\t"); p.add_run(value)
+                p.paragraph_format.tab_stops.add_tab_stop(Pt(tab))
+        d.save(raw)
+        zbuf = BytesIO()
+        key = "SK27-MATH-Y5-L001"
+        fallback = b"%PDF-fixture approved pair"
+        with ZipFile(zbuf, "w") as z:
+            z.writestr("Word/" + key + ".docx", raw.getvalue())
+            z.writestr("PDF/" + key + ".pdf", fallback)
+        teacher = {"class": "", "date": "", "time": "", "students": ""}
+        with patch.object(upper, "archive_bytes", return_value=zbuf.getvalue()):
+            word = upper.render(5, key, "word", teacher).getvalue()
+            self.assertEqual(Document(BytesIO(word)).tables[0].cell(0, 1).paragraphs[0].text, "Kelas\t:")
+            def converter(doc, pages):
+                self.assertEqual(pages, 1)
+                self.assertEqual(Document(BytesIO(doc)).tables[0].cell(0, 1).paragraphs[0].text, "Kelas\t:")
+                return b"%PDF-converted"
+            with patch("web.rpt_word_master_remote.convert", side_effect=converter):
+                self.assertEqual(upper.render(5, key, "pdf", teacher).getvalue(), b"%PDF-converted")
+            with patch("web.rpt_word_master_remote.convert", side_effect=ValueError("Unavailable")):
+                self.assertEqual(upper.render(5, key, "pdf", teacher).getvalue(), fallback)
