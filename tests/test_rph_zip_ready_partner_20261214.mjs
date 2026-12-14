@@ -1,0 +1,45 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const source=fs.readFileSync('web_v1_static_preview/partner-word-zip.js','utf8');
+const wait=()=>new Promise(r=>setImmediate(r));
+function harness({available=true,badPath=false}={}){
+ let clicks=0;const traffic=[];
+ class E{
+  constructor(){this.children=[];this.dataset={};this.value='';this.handlers={};this.isConnected=true;}
+  querySelector(){return new E();}
+  setAttribute(){}
+  addEventListener(k,v){this.handlers[k]=v;}
+  append(...els){this.children.push(...els);}
+  appendChild(e){this.children.push(e);}
+  click(){clicks++;}
+  remove(){}
+ }
+ const card=new E();card.dataset.partnerPack='kssr/2/MATH';
+ const catalog=new E();catalog.querySelectorAll=()=>[card];
+ const map=Object.fromEntries(['partner-word-zip','curriculum','year','subject','account-access'].map(id=>[id,new E()]));
+ for (const id of ['curriculum','year','subject']) map[id].id=id;
+ map['zip-catalog-result']=catalog;
+ const make=(ok,json)=>({ok,json:async()=>json});
+ const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
+ vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
+  traffic.push([url,opts.method??'GET',opts.body]);
+  return opts.method==='POST' ? make(true,{word_count:111,url:signed+(badPath?'wrong.zip':'kssr-matematik-sk-tahun-2-v2-kolon.zip')+'?token=test&download=matematik.zip'}) : make(available,{available,word_count:111});
+ }});
+ return {card,traffic,clicks:()=>clicks};
+}
+test('only server-confirmed ready partner sets display download',async()=>{
+ const denied=harness({available:false});await wait();assert.equal(denied.card.children.length,0);
+ const allowed=harness();await wait();assert.match(allowed.traffic[0][0],/curriculum=kssr&year=2&subject=MATH/);
+ const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun');
+ await button.handlers.click();
+ assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year:'2',subject:'MATH'});
+ assert.equal(allowed.clicks(),1);
+});
+test('wrong signed path cannot trigger a download',async()=>{
+ const denied=harness({badPath:true});await wait();
+ await denied.card.children[0].handlers.click();
+ assert.equal(denied.clicks(),0);
+ assert.equal(denied.card.children[1].textContent,'Pautan muat turun tidak sah.');
+});
