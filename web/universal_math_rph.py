@@ -62,7 +62,7 @@ def _order_reviewed_math_fields(doc):
     rows["Pentaksiran"]._tr.addprevious(rows["Bahan Bantu Mengajar"]._tr)
 
 
-def personalize(raw, teacher):
+def personalize(raw, teacher, *, year=None):
     from docx import Document
     if not valid_teacher_fields(teacher):
         raise ValueError("Invalid teacher fields")
@@ -72,7 +72,8 @@ def personalize(raw, teacher):
     reflection = clean_reflection(teacher.get("reflection") or "")
     style = os.getenv(TYPE_FLAG, "1") == "1"
     reorder = os.getenv(ORDER_FLAG, "0") == "1"
-    if not any(values) and not reflection and not style and not reorder:
+    house_header = year == 5
+    if not any(values) and not reflection and not style and not reorder and not house_header:
         return raw
     doc = Document(BytesIO(raw))
     fields = doc.tables[0].cell(0, 1).paragraphs
@@ -92,6 +93,9 @@ def personalize(raw, teacher):
         from web.rph_black_type import apply as apply_house_type
         apply_house_type(doc)
         _compact_reviewed_math_tables(doc)
+    if house_header:
+        from web.math_sk_house_header import align_math5_header
+        align_math5_header(doc)
     out = BytesIO()
     doc.save(out)
     return out.getvalue()
@@ -109,7 +113,7 @@ def render(year, lesson, fmt, teacher, *, authorize, storage=None, store=None, c
         raise MaterialUnavailable("Pair unavailable")
     storage = storage or PrivateStorage(secret)
     word = download(catalog, storage, prefix + "word", authorize,
-                    lambda key, raw: personalize(raw, teacher))
+                    lambda key, raw: personalize(raw, teacher, year=year))
     if fmt == "word":
         return BytesIO(word)
     if converter is None:
