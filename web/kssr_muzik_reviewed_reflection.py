@@ -4,8 +4,11 @@ from io import BytesIO
 import re
 
 
-def normalize_auto_reflection(raw, year):
-    if type(year) is not int or year not in range(2,7):
+_YEARS = {"Pendidikan Muzik": range(2, 7), "Reka Bentuk dan Teknologi": range(4, 7)}
+
+
+def normalize_auto_reflection(raw, year, subject="Pendidikan Muzik"):
+    if type(year) is not int or year not in _YEARS.get(subject, ()):
         return raw
     from docx import Document
     from docx.opc.exceptions import PackageNotFoundError
@@ -18,7 +21,7 @@ def normalize_auto_reflection(raw, year):
         if len(header.paragraphs)!=4:
             return raw
         left=[p.text.strip() for p in header.paragraphs]
-        if left[:2] not in (["Pendidikan Muzik",f"Tahun {year}"],["Subjek\t: Pendidikan Muzik",f"Tahun\t: {year}"]):
+        if left[:2] not in ([subject,f"Tahun {year}"],["Subjek\t: "+subject,f"Tahun\t: {year}"]):
             return raw
         rows=[]
         for table in tables:
@@ -54,14 +57,22 @@ def normalize_auto_reflection(raw, year):
 
 
 def format_music(asset, teacher, fmt, year):
-    """Retain the exact reviewed Music renderer whenever manual input is given."""
+    return _format(asset, teacher, fmt, year, "Pendidikan Muzik")
+
+
+def format_rbt(asset, teacher, fmt, year):
+    return _format(asset, teacher, fmt, year, "Reka Bentuk dan Teknologi")
+
+
+def _format(asset, teacher, fmt, year, subject):
+    """Retain the existing verified renderer whenever manual input is given."""
     from web.kssr_rbt_t4_reviewed import (
         _office_pdf, align_metadata, format_reviewed_document, personalize,
     )
     if teacher.get("reflection"):
         return format_reviewed_document(asset, teacher, fmt)
     raw = asset("docx")
-    revised = normalize_auto_reflection(raw, year)
+    revised = normalize_auto_reflection(raw, year, subject)
     if revised is raw:
         return format_reviewed_document(asset, teacher, fmt)
     # Normalize after teacher fields only if they are populated, but prior to
