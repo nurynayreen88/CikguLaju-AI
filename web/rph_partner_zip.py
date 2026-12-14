@@ -66,10 +66,10 @@ RBT_SOURCE_PIN = {
     6: "acee85259879ec281d339f3022621410847d255024e972a1fa646c58672811af",
 }
 BUNDLE_PINS = {
-    ("kssr", "4", "RBT_ALL"): ("kssr-rbt-sk-tahun-4-hingga-6-v1.zip", "CikguLaju_RPH_RBT_SK_Tahun_4_hingga_6_KSSR_Word.zip", 96, 3447882,
-        "0545047daddb3dd9a8ec1fe2242361c569991db7cf89dc3ee6ab556577958803", "5e3b5100abcfd71433b21b8a45b43850-1"),
-    ("kssr", "2", "PSV_ALL"): ("kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_hingga_6_KSSR_Word.zip", 210, 7626025,
-        "62a7891763a3f8df68249062bf8f3fbe57bd95797c24ff2910a3dd22d92290e3", "792d6d1003d4d3e5a255d38e33fd9105-2"),
+    ("kssr", "4", "RBT_ALL"): ("kssr-rbt-sk-tahun-4-hingga-6-ikut-unit-v2.zip", "CikguLaju_RPH_RBT_SK_Tahun_4_hingga_6_KSSR_Word.zip", 96, 3455096,
+        "345e90af85a81a9f3ff60cecf5216008f60bb215cd7394d1c3f014fa2250d317", "d8839681c29b2bc57b7a3870146960cb-1"),
+    ("kssr", "2", "PSV_ALL"): ("kssr-pendidikan-seni-visual-sk-tahun-2-hingga-6-ikut-unit-v2.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_hingga_6_KSSR_Word.zip", 210, 7637993,
+        "0c1340c7747ecbc785bb141607a3da575b433e807bfb4d2421843986e95c233c", "6ab664da874fc5cab59f3ebbddfad3bd-2"),
 }
 PACKS = {
     ("kssr", "4", "RBT"): (
