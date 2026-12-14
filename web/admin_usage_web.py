@@ -54,10 +54,12 @@ def analytics_excluded_ids(environ=None):
     return admins | {int(part) for part in parts}
 
 
-def _analytics_user_filter():
+def _analytics_user_filter(*columns):
     excluded = analytics_excluded_ids()
-    return ({"telegram_user_id": "not.in.(" + ",".join(
-        str(uid) for uid in sorted(excluded)) + ")"} if excluded else {})
+    if not excluded:
+        return {}
+    value = "not.in.(" + ",".join(str(uid) for uid in sorted(excluded)) + ")"
+    return {column: value for column in (columns or ("telegram_user_id",))}
 
 
 def _api_config(conf):
@@ -80,7 +82,8 @@ def _api_config(conf):
 def _fetch(conf, table, query, *, count=False, opener=None):
     """Restrict requests to known tables; do not accept client-provided SQL."""
     tables = {"web_login_events", "cikgulaju_users",
-              "pioneer_entitlements", "trial_ledger", "admin_rph_deliveries"}
+              "pioneer_entitlements", "trial_ledger", "admin_rph_deliveries",
+              "subscriptions", "referral_signups", "referral_point_events"}
     if table not in tables:
         raise ValueError("Unsupported admin statistics source")
     base, headers = _api_config(conf)
@@ -211,6 +214,34 @@ def _new_user_metrics(conf, now, opener=None):
     return metrics
 
 
+def _customer_business_metrics(conf, now, opener=None):
+    """Customer-only growth metrics; never alter balances, claims or access."""
+    referrals = _analytics_user_filter("referrer_user_id", "referred_user_id")
+    queries = {
+        "active_subscriptions": ("subscriptions", {
+            "select": "telegram_user_id", "status": "eq.active",
+            "expires_at": "gt." + now.isoformat(), "limit": "1",
+            **_analytics_user_filter(),
+        }),
+        "referral_registrations": ("referral_signups", {
+            "select": "referred_user_id", "limit": "1", **referrals,
+        }),
+        "referral_payment_events": ("referral_point_events", {
+            "select": "id", "limit": "1", **referrals,
+        }),
+    }
+    metrics = {}
+    for key, (table, query) in queries.items():
+        try:
+            metrics[key] = _fetch(conf, table, query, count=True, opener=opener)
+        except Exception:
+            # An unavailable supplemental source must not break existing metrics.
+            import logging
+            logging.getLogger(__name__).warning("Customer metric unavailable: %s", key)
+            metrics[key] = None
+    return metrics
+
+
 def summarize_admin_usage(conf, *, now=None, opener=None):
     now = now or datetime.now(timezone.utc)
     if now.tzinfo is None:
@@ -234,6 +265,7 @@ def summarize_admin_usage(conf, *, now=None, opener=None):
     return {
         "registered_users": users, "rakan_pembangun": pioneers,
         **new_users,
+        **_customer_business_metrics(conf, now, opener=opener),
         "trial_credit_debits": credit_usage,
         # The historic delivery ledger is not backfilled. Zero rows MUST NOT
         # be represented as zero generated RPH across the whole product.

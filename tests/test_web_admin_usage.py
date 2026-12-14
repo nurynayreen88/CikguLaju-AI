@@ -208,7 +208,14 @@ class StoredMetricsTests(unittest.TestCase):
     def test_all_dashboard_aggregates_exclude_admins_and_test_accounts(self):
         seen = []
         def fake(_conf, table, query, *, count=False, opener=None):
-            self.assertEqual(query["telegram_user_id"], "not.in.(99,101)")
+            if table in ("referral_signups", "referral_point_events"):
+                self.assertEqual(query["referrer_user_id"], "not.in.(99,101)")
+                self.assertEqual(query["referred_user_id"], "not.in.(99,101)")
+            else:
+                self.assertEqual(query["telegram_user_id"], "not.in.(99,101)")
+            if table == "subscriptions":
+                self.assertEqual(query["status"], "eq.active")
+                self.assertEqual(query["expires_at"], "gt." + NOW.isoformat())
             self.assertTrue(count)
             seen.append(table)
             return 5
@@ -219,11 +226,23 @@ class StoredMetricsTests(unittest.TestCase):
                 mod, "_login_metrics", return_value={}):
             result = mod.summarize_admin_usage(conf(), now=NOW)
         self.assertEqual(seen.count("cikgulaju_users"), 4)
-        self.assertEqual(len(seen), 7)
+        self.assertEqual(len(seen), 10)
         for metric in ("registered_users", "rakan_pembangun", "new_users_today",
                        "new_users_7d", "new_users_30d", "trial_credit_debits",
-                       "confirmed_rph_records"):
+                       "confirmed_rph_records", "active_subscriptions",
+                       "referral_registrations", "referral_payment_events"):
             self.assertEqual(result[metric], 5)
+
+    def test_unavailable_business_source_is_not_a_zero_or_dashboard_failure(self):
+        def fake(_conf, table, query, *, count=False, opener=None):
+            if table == "subscriptions":
+                raise RuntimeError("unavailable")
+            return 4
+        with patch.object(mod, "_fetch", side_effect=fake):
+            result = mod._customer_business_metrics(conf(), NOW)
+        self.assertIsNone(result["active_subscriptions"])
+        self.assertEqual(result["referral_registrations"], 4)
+        self.assertEqual(result["referral_payment_events"], 4)
 
     def test_partial_history_is_labelled(self):
         with patch.object(mod, "_oldest_login", return_value=NOW), patch.object(
@@ -255,7 +274,9 @@ class StoredMetricsTests(unittest.TestCase):
                 self.assertEqual(query["revoked_at"], "is.null")
                 self.assertNotIn("entitlement", query)
             return {"cikgulaju_users": 52, "pioneer_entitlements": 9,
-                    "trial_ledger": 7, "admin_rph_deliveries": 0}[table]
+                    "trial_ledger": 7, "admin_rph_deliveries": 0,
+                    "subscriptions": 1, "referral_signups": 3,
+                    "referral_point_events": 2}[table]
         with patch.object(mod, "_fetch", side_effect=fake), patch.object(
                 mod, "_login_metrics", return_value={
                     "users_today": None, "users_7d": None, "users_30d": None
