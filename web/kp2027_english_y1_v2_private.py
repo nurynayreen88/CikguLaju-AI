@@ -260,6 +260,16 @@ def _prepare_word(number,fields,config):
         word = apply_rph_line_spacing(word, line_spacing=1.25)
     from web.rph_subject_palette import recolor_rph
     word = recolor_rph(word, "ENGLISH", ("E8F0F8", "E4F0F6"))
+    # Format the final approved Word, not the original before an overlay.
+    # PDF checks use the final reflection text; manual reflection stays intact.
+    from web.english_sk_book_house_header import align_book_delivery
+    from web.kp2027_pilot_teacher_fields import parse_teacher_fields
+    auto = parse_teacher_fields(fields)["_reflection_mode"] == "auto"
+    word, change = align_book_delivery(word, automatic=auto)
+    if change is not None:
+        old, new = change
+        expected = [value for value in expected if normalized(value) != normalized(old)]
+        expected.append(new)
     return word,expected
 
 
