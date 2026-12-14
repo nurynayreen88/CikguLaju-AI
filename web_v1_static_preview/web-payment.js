@@ -1,5 +1,5 @@
 "use strict";
-/* One scheduled Web offer for Rakan Pembangun. The participation percentage is
+/* One current offer: RM20 Rakan Pembangun. The participation percentage is
  * read from Telegram's approved entitlement RPC, never a hardcoded estimate.
  * Receipt and membership confirmation remain server-side and admin reviewed. */
 const payStatus=document.getElementById("web-payment-status");
@@ -21,15 +21,6 @@ const payProgressBar=document.getElementById("rakan-progress-bar");
 let payCatalog=null;
 let payQrUrl=null;
 let payBusy=false;
-const earlyReceipt=document.getElementById("payment-early-receipt");
-function validRakanAmount(amount){return amount==="20.00"||amount==="30.00";}
-function rakanOffer(){return payCatalog?.plans?.find(p=>p.code==="rakan_pembangun"&&validRakanAmount(p.amount));}
-function syncEarlyReceipt(){
-  const show=rakanOffer()?.amount==="30.00"&&!payEntry.hidden;
-  const wrap=document.getElementById("payment-early-receipt-row");
-  if(wrap)wrap.hidden=!show;
-  if(!show&&earlyReceipt)earlyReceipt.checked=false;
-}
 
 function receiptFileValid(file){
   if(!file||file.size>4*1024*1024||file.size<700)return false;
@@ -40,7 +31,7 @@ function receiptFileValid(file){
 }
 function paymentReady(){
   const file=payReceipt.files?.[0];
-  const choice=rakanOffer();
+  const choice=payCatalog?.plans?.find(p=>p.code==="rakan_pembangun"&&p.amount==="20.00");
   paySubmit.disabled=payBusy||payEntry.hidden||!choice||!receiptFileValid(file);
 }
 function clearPaymentQr(){
@@ -81,17 +72,16 @@ async function loadWebPayments(){
     const data=await paymentApi("/api/web/payment/catalog");
     if(!Array.isArray(data.plans)||data.plans.length!==1
        ||data.plans[0].code!=="rakan_pembangun"
-       ||!validRakanAmount(data.plans[0].amount))throw Error("Pakej Rakan Pembangun belum dapat disahkan.");
+       ||data.plans[0].amount!=="20.00")throw Error("Pakej Rakan Pembangun belum dapat disahkan.");
     setVerifiedProgress(data);
     payCatalog=data;
     payPlan.value="rakan_pembangun";
-    payDesc.textContent=data.plans[0].description+" • RM"+data.plans[0].amount+" (sekali bayar)";
+    payDesc.textContent=data.plans[0].description+" • RM20.00 (sekali bayar)";
     const pending=data.status?.pending===true;
     const active=data.already_member===true;
     const available=data.rakan_open===true;
     const canPay=!pending&&!active&&available;
-    const canUploadOld=!pending&&!active&&data.plans[0].amount==="30.00";
-    payEntry.hidden=!canPay&&!canUploadOld;
+    payEntry.hidden=!canPay;
     payDirectLink.hidden=!canPay;
     if(pending||active||!available)payReceipt.value="";
     if(pending){
@@ -104,11 +94,10 @@ async function loadWebPayments(){
     }else if(!available){
       payStatus.textContent="Pendaftaran Rakan Pembangun Early Bird telah penuh. Bayaran baharu tidak diterima.";
     }else{
-      payStatus.textContent="Rakan Pembangun RM"+data.plans[0].amount+" sekali bayar tersedia. Bayar menggunakan QR atau link, kemudian hantar resit.";
+      payStatus.textContent="Rakan Pembangun RM20 sekali bayar tersedia. Bayar menggunakan QR atau link, kemudian hantar resit.";
     }
     payQrNotice.textContent="Memuatkan QR DuitNow rasmi…";
     if(canPay)void loadPaymentQr();
-    else if(canUploadOld)payQrNotice.textContent="Bayaran baharu ditutup. Jika sudah bayar, hantar resit sahaja.";
     return data;
   }catch(error){
     payCatalog=null;
@@ -136,14 +125,14 @@ async function loadWebPayments(){
       }
       if(fallback.receipt_upload_available===true
           &&fallback.receipt_plan?.code==="rakan_pembangun"
-          &&validRakanAmount(fallback.receipt_plan?.amount)){
+          &&fallback.receipt_plan?.amount==="20.00"){
         // Upload existing proof only. Never display or authorize a new
         // payment when the live registration status is unavailable.
         payCatalog={plans:[fallback.receipt_plan]};
         payEntry.hidden=false;
         payDirectLink.hidden=true;
         payQrNotice.textContent="Kod QR tidak tersedia sekarang. Jangan buat bayaran baharu sehingga status pakej disahkan.";
-        payDesc.textContent="Sudah bayar? Hantar resit asal melalui Web untuk semakan admin.";
+        payDesc.textContent="Sudah bayar RM20? Hantar resit asal melalui Web untuk semakan admin.";
         payStatus.textContent="📎 HANTAR RESIT BAYARAN SEDIA ADA\n"+
           "Sistem resit Web tersedia. Status pendaftaran baharu belum dapat disahkan.";
         payMessage.textContent="Jika sudah membuat bayaran, muat naik resit di sini. Tidak perlu Telegram.";
@@ -152,7 +141,7 @@ async function loadWebPayments(){
     }catch(_unavailable){/* Keep payment locked when status cannot be confirmed. */}
     payMessage.textContent=error.message+" Jangan buat bayaran baharu sehingga status boleh disahkan.";
     return null;
-  }finally{payBusy=false;syncEarlyReceipt();paymentReady();}
+  }finally{payBusy=false;paymentReady();}
 }
 async function loadPaymentQr(){
   clearPaymentQr();
@@ -163,8 +152,6 @@ async function loadPaymentQr(){
       const data=await r.json().catch(()=>({}));
       throw Error(data.error||"QR DuitNow belum tersedia.");
     }
-    const qrAmount=r.headers.get("X-Rakan-Web-Price");
-    if(qrAmount!==rakanOffer()?.amount){void loadWebPayments();return;}
     const mime=(r.headers.get("Content-Type")||"").split(";")[0].toLowerCase();
     if(!["image/png","image/jpeg"].includes(mime))throw Error("QR tidak sah.");
     const image=await r.blob();
@@ -173,7 +160,7 @@ async function loadPaymentQr(){
     payQrUrl=URL.createObjectURL(image);
     payQr.src=payQrUrl;
     payQr.hidden=false;
-    payQrNotice.textContent="Bayar RM"+qrAmount+" menggunakan aplikasi perbankan, kemudian hantar resit.";
+    payQrNotice.textContent="Bayar RM20.00 menggunakan aplikasi perbankan, kemudian hantar resit.";
   }catch(error){if(!payEntry.hidden)payQrNotice.textContent=error.message;}
 }
 payReceipt.addEventListener("change",()=>{
@@ -186,17 +173,15 @@ payReceipt.addEventListener("change",()=>{
   paymentReady();
 });
 paySubmit.addEventListener("click",async()=>{
-  const p=rakanOffer();
+  const p=payCatalog?.plans?.find(row=>row.code==="rakan_pembangun"&&row.amount==="20.00");
   const f=payReceipt.files?.[0];
   if(!p||!receiptFileValid(f)||payBusy||payEntry.hidden)return;
-  const legacy=p.amount==="30.00"&&earlyReceipt?.checked===true;
-  if(!window.confirm(legacy ? "Sahkan resit ini untuk bayaran RM20 sebelum 15 Disember 2026, 12.00 tengah malam waktu Malaysia."
-    : "Hantar resit bayaran RM"+p.amount+" untuk semakan admin?"))return;
+  if(!window.confirm("Sahkan anda telah membayar RM20 sekali untuk Rakan Pembangun dan ingin menghantar resit bagi semakan admin?"))return;
   payBusy=true;paymentReady();
   payMessage.textContent="Menyimpan resit secara peribadi di Web dan menyediakan rekod untuk semakan admin…";
   try{
     const body=new FormData();
-    body.append("plan",legacy?"rakan_pembangun_rm20_sebelum":p.amount==="30.00"?"rakan_pembangun_rm30":"rakan_pembangun");
+    body.append("plan","rakan_pembangun");
     body.append("receipt",f,f.name);
     const result=await paymentApi("/api/web/payment/receipt",{method:"POST",body});
     if(!result.submitted||!result.id)throw Error("Rekod bayaran tidak dapat disahkan.");
@@ -215,7 +200,7 @@ paySubmit.addEventListener("click",async()=>{
       payMessage.textContent=error.message+
         " Jika masih gagal, tekan Chat Admin dalam menu untuk bantuan. Jangan buat bayaran sekali lagi.";
     }
-  }finally{payBusy=false;syncEarlyReceipt();paymentReady();}
+  }finally{payBusy=false;paymentReady();}
 });
 payHelpChat.addEventListener("click",()=>{
   const chat=document.getElementById("web-chat-entry");
