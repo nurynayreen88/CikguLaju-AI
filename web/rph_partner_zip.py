@@ -65,6 +65,20 @@ RBT_SOURCE_PIN = {
     5: "d57c4da3cfe53f7663920bdccea9c4cc938918e1c6bb34bf8b57e48d2bfdc98e",
     6: "acee85259879ec281d339f3022621410847d255024e972a1fa646c58672811af",
 }
+# PSV uses the already reviewed 42 Word lessons for each KSSR SK year.
+# The private Storage object is pinned by its byte count and native upload ETag.
+PSV_ZIP = {
+    ("kssr", "2", "PSV"): ("kssr-pendidikan-seni-visual-sk-tahun-2-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_2_KSSR_Word.zip",
+        42, 1525520, "3d1d82e8ece5c8963b28b5e5b3c8c5c198e6ed37d9c317d2e78dc81d61e74250", "aee408c7884549f7b5197a3ba98eff20-1"),
+    ("kssr", "3", "PSV"): ("kssr-pendidikan-seni-visual-sk-tahun-3-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_3_KSSR_Word.zip",
+        42, 1525568, "966c19ec1c45c762759a980a55ef8413ccda00e326229c7d621096854e5ab5fd", "95060c03dfd4d619d218983de3d26dda-1"),
+    ("kssr", "4", "PSV"): ("kssr-pendidikan-seni-visual-sk-tahun-4-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_4_KSSR_Word.zip",
+        42, 1523305, "f8947a34c1cba1b6d72f01cec461e911dca269654ce43b76809dfbc6728e7163", "d5d8737867b35bf5e51f706a9c1b6f28-1"),
+    ("kssr", "5", "PSV"): ("kssr-pendidikan-seni-visual-sk-tahun-5-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_5_KSSR_Word.zip",
+        42, 1522316, "6a19aeed0a2c45def355cf0424a24da0cbcbefbb0a647404cd1dddfcd5c37319", "b2cb40a1805855297b899e5bd834d5c0-1"),
+    ("kssr", "6", "PSV"): ("kssr-pendidikan-seni-visual-sk-tahun-6-v1.zip", "CikguLaju_RPH_Pendidikan_Seni_Visual_SK_Tahun_6_KSSR_Word.zip",
+        42, 1526044, "a095210dd9130d6aecaaecd42eb552c08faf7ae002e96e7c547d036671f161b0", "34f016298599739fec6c054964701971-1"),
+}
 PACKS = {
     ("kssr", "4", "RBT"): (
         "/object/sign/" + BUCKET + "/rph-partner-word/kssr-rbt-sk-tahun-4-v1-kolon.zip",
@@ -125,6 +139,8 @@ PACKS = {
     ("kssr", "6", "MATH"): ("/object/sign/" + BUCKET + "/rph-partner-word/kssr-matematik-sk-tahun-6-v2-kolon.zip",
                            "CikguLaju_RPH_Matematik_SK_Tahun_6_KSSR_Word.zip",
                            117, 4338988, "f8cba06cfeae0c4db4451132d4e992e771d1f9ead3a5687724ad384c2981f1fc"),
+    **{selection: ("/object/sign/" + BUCKET + "/rph-partner-word/" + p[0], *p[1:5])
+       for selection, p in PSV_ZIP.items()},
 
 }
 
@@ -311,7 +327,31 @@ def _signed(config, object_path=OBJECT_PATH, filename=FILENAME):
     })
 
 
+def _psv_zip_ready(config, selection):
+    from web.transisi_zip_sales import _verify_bucket, ProfileUnavailable
+    name, _, _, size, _, expected_tag = PSV_ZIP[selection]
+    try:
+        base, key = _settings(config)
+        if base != SUPABASE:
+            return False
+        _verify_bucket(BUCKET, base, key)
+        info = _post(config, "/storage/v1/object/list/" + BUCKET,
+                     {"prefix": "rph-partner-word", "search": name, "limit": 2})
+        if type(info) is not list:
+            return False
+        objects = [item for item in info if type(item) is dict and item.get("name") == name]
+        if len(objects) != 1:
+            return False
+        metadata = objects[0].get("metadata")
+        return (type(metadata) is dict and metadata.get("size") == size
+                and str(metadata.get("eTag", "")).strip('"') == expected_tag)
+    except (OSError, ValueError, KeyError, TypeError, ProfileUnavailable):
+        return False
+
+
 def pack_ready(config, selection):
+    if selection in PSV_ZIP:
+        return _psv_zip_ready(config, selection)
     year = MATH_MORE.get(selection)
     if year is not None:
         ready = _math_more_ready(config, year)
