@@ -103,10 +103,13 @@ class SaleTest(unittest.TestCase):
     def test_unified_admin_queue_and_review(self):
         queue=BASE+"/admin/queue"
         self.assertEqual(self.c.get(queue).status_code,403)
+        count=BASE+"/admin/pending-count"
+        self.assertEqual(self.c.get(count).status_code,403)
         row=self.post("/order",json=MTH).json
         order="/"+row["order_id"]
         self.assertEqual(self.post(order+"/receipt",data={"receipt":(io.BytesIO(PDF),"resit.pdf")}).status_code,200)
         self.s.uid=9
+        self.assertEqual(self.c.get(count).json,{"pending":1})
         result=self.c.get(queue,query_string={"status":"pending","page":"0"})
         self.assertEqual(set(result.json["entries"][0]),{"id","set_key","order_code"})
         self.assertEqual(self.c.get(queue,query_string={"status":"approved"}).json["entries"],[])
@@ -117,6 +120,7 @@ class SaleTest(unittest.TestCase):
             data={"decision":"approve","bank_ref":"TESTZIP500","copied_code":row["code"],"verified":"1"})
         self.assertEqual(response.json,{"status":"approved"})
         self.assertEqual(self.c.get(queue,query_string={"status":"pending"}).json["entries"],[])
+        self.assertEqual(self.c.get(count).json,{"pending":0})
         self.assertEqual(self.c.get(queue,query_string={"status":"approved"}).json["entries"][0]["id"],row["order_id"])
 
     def test_admin_preview_checks_real_readiness_without_writes(self):

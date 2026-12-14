@@ -56,6 +56,7 @@
    const description=el("p","Padankan amaun RM5 dan kod pesanan dalam Reference dengan transaksi bank.");
    const preview=el("a","Pratonton Pembeli RM5");preview.href=salePath+"/preview";
    const label=el("label","Status bayaran Set ZIP RPH "), filter=el("select");
+   filter.id="admin-rph-sale-filter";
    for(const [value,display] of [["pending","Menunggu"],["approved","Disahkan"],["rejected","Ditolak"]]){
     const option=el("option",display);option.value=value;filter.append(option);
    }
@@ -94,6 +95,7 @@
        if(!r.ok){status.textContent=r.status===400?"Semak kod Reference, nombor transaksi dan pengesahan bank.":"Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";return;}
        notice=decision==="approve"?"Bayaran disahkan.":"Resit ditolak.";
        await load();
+       window.cikgulajuAdminNotificationsRefresh?.();
       }catch(_error){status.textContent="Semakan tidak berjaya. Muat semula bayaran sebelum cuba lagi.";}
       finally{reviewing=false;yes.disabled=no.disabled=false;}
      });
