@@ -28,7 +28,7 @@ function harness({available=true,badPath=false,year='2',mainSelection=null}={}){
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  const word_count=year==='4'?117:111;
+  const word_count=Number(year)>=4?117:111;
   return opts.method==='POST' ? make(true,{word_count,url:signed+(badPath?'wrong.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon.zip`)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count});
  }});
  return {card,traffic,clicks:()=>clicks};
@@ -64,5 +64,14 @@ test('Sediakan RPH does not also request a KP2027 ZIP',async()=>{
  assert.deepEqual(allowed.traffic.map(x=>x[0]),['/api/web/rph/partner-word-zip?curriculum=kssr&year=2&subject=MATH']);
  const oldKssr=harness({mainSelection:{curriculum:'kssr',year:'5',subject:'MATH'}});
  await wait();
- assert.ok(oldKssr.traffic.some(x=>x[0].includes('curriculum=kssr&year=5&subject=MATH')));
+ assert.ok(!oldKssr.traffic.some(x=>x[0].includes('curriculum=kssr&year=5&subject=MATH')));
+});
+
+for(const year of ['5','6'])test('Audited archive matches the selected Tahun '+year,async()=>{
+ const allowed=harness({year});await wait();
+ assert.match(allowed.traffic[0][0],new RegExp('curriculum=kssr&year='+year+'&subject=MATH'));
+ const button=allowed.card.children[0];assert.equal(button.textContent,'Muat Turun');
+ await button.handlers.click();
+ assert.deepEqual(JSON.parse(allowed.traffic[1][2]),{curriculum:'kssr',year,subject:'MATH'});
+ assert.equal(allowed.clicks(),1);
 });
