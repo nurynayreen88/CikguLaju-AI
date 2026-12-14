@@ -58,7 +58,7 @@ class WebSidebarTabsTests(unittest.TestCase):
                        self.html,flags=re.S)
         self.assertIsNotNone(menu)
         choices=re.findall(r'data-web-view="([^"]+)"',menu.group(1))
-        self.assertEqual(choices[:6],["account","guide","today","rph","rpt","payment"])
+        self.assertEqual(choices[:7],["account","guide","today","rph","rph-zip","rpt","payment"])
         self.assertEqual(len(choices),len(set(choices)))
         self.assertIn('data-web-view="account" aria-controls="view-account"',menu.group(1))
         self.assertIn('data-web-view="guide" aria-controls="view-guide" aria-current="page"',menu.group(1))
@@ -72,7 +72,7 @@ class WebSidebarTabsTests(unittest.TestCase):
         import re
         menu=re.search(r'<nav class="sidebar-menu"[^>]*>(.*?)</nav>',self.html,flags=re.S)
         choices=re.findall(r'data-web-view="([^"]+)"',menu.group(1))
-        self.assertEqual(choices[:7],["account","guide","today","rph","rpt","payment","curriculum-docs"])
+        self.assertEqual(choices[:8],["account","guide","today","rph","rph-zip","rpt","payment","curriculum-docs"])
         self.assertIn('["curriculum-docs","view-curriculum-docs"]',self.html)
         self.assertIn('id="view-curriculum-docs" class="app-view" aria-labelledby="curriculum-docs-heading" hidden',self.html)
         for category in ("kp2027","kssr","dpk","pk"):
@@ -181,7 +181,7 @@ class WebSidebarTabsTests(unittest.TestCase):
         self.assertIn('docsYear.addEventListener("change",filterCurriculumDocs)',self.html)
         self.assertIn('docsSubject.addEventListener("change",filterCurriculumDocs)',self.html)
         self.assertIn('#workspace #view-curriculum-docs{display:none!important}',self.html)
-        self.assertEqual(choices[7],"calendar")
+        self.assertEqual(choices[8],"calendar")
         self.assertIn('["calendar","view-calendar"]',self.html)
         self.assertIn('#workspace #view-calendar,#workspace #view-curriculum-docs{display:none!important}',self.html)
         self.assertIn('data-web-view="calendar" aria-controls="view-calendar"',self.html)
