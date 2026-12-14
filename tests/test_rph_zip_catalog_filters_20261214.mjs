@@ -6,7 +6,7 @@ const html=fs.readFileSync('web_v1_static_preview/index.html','utf8');
 const js=html.match(/<script id="zip-catalog-filters">([\s\S]*?)<\/script>/)?.[1];
 assert.ok(js);
 class Element {
-  constructor(text='',value=''){this.textContent=text;this.value=value;this.children=[];this.handlers={};}
+  constructor(text='',value=''){this.textContent=text;this.value=value;this.children=[];this.handlers={};this.dataset={};}
   replaceChildren(...nodes){this.children=nodes;}
   append(...nodes){this.children.push(...nodes);}
   addEventListener(type,fn){this.handlers[type]=fn;}
@@ -27,10 +27,14 @@ test('SK choices cascade and stale selections clear',()=>{
  curriculum.choose('KSSR'); assert.deepEqual(opts(year),['','2','3','4','5','6']);
  year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Cina SK','Matematik SK']);
  subject.choose('Bahasa Cina SK'); assert.equal(result.hidden,false);
- assert.match(result.children[1].textContent,/96 RPH Word/);
+ assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
+ assert.equal(result.children[0].dataset.partnerPack,undefined);
+ subject.choose('Matematik SK');assert.equal(result.children[0].dataset.partnerPack,'kssr/2/MATH');
  curriculum.choose('KP2027'); assert.equal(subject.value,''); assert.equal(result.hidden,true);
- year.choose('1');subject.choose('Bahasa Inggeris SK');assert.equal(result.children.length,4);
- assert.match(result.children[0].textContent,/Dokumen Kurikulum/);assert.match(result.children[2].textContent,/Bright Minds/);
+ year.choose('1');subject.choose('Bahasa Inggeris SK');assert.equal(result.children.length,2);
+ assert.match(result.children[0].children[0].textContent,/Dokumen Kurikulum/);assert.match(result.children[1].children[0].textContent,/Bright Minds/);
+ assert.equal(result.children[0].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027');
+ assert.equal(result.children[1].dataset.partnerPack,'kp2027/1/ENGLISH_SK_KP2027_V2');
 });
 test('Pendidikan Khas does not display unverified sets or expose files',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();

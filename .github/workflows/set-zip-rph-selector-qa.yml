@@ -17,4 +17,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test tests/test_rph_zip_catalog_filters_20261214.mjs
+      - run: node --test tests/test_rph_zip_catalog_filters_20261214.mjs tests/test_rph_zip_ready_partner_20261214.mjs
