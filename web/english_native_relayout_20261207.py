@@ -3798,6 +3798,72 @@ def _parse(native, year, *, lesson=None):
         "footer":[{"label":k,"value":v} for k,v in tail.items()],
     }
 
+_Y6_DUPLICATE = re.compile(
+    r"[ \t]*(?:\*\*)?Teacher reflection:(?:\*\*)?[ \t]+"
+    r"____ / ____ pupils met the objective; follow-up: ____________________[ \t]*"
+)
+_Y6_GENERIC_REFLECTION = "____ / ____ pupils met the objective; follow-up: ____________________"
+_Y6_EDITOR_NOTE = (
+    " The RPT 2027 source sheet was corrected for the earlier erroneous "
+    "*Messing About* reference; the published PDF requires regeneration."
+)
+_Y6_CLASS_LABELS = ("Class", "Date", "Day", "Time", "Number of Pupils")
+
+
+def _clean_y6(layout, lesson, note):
+    head = {item["label"]: item for item in layout["header"]}
+    for label in _Y6_CLASS_LABELS:
+        field = head[label]
+        if re.fullmatch(r"[\s_—–-]*", field["value"]):
+            field["value"] = ""
+    support, reflection = layout["footer"]
+    lines = support["value"].split("\n")
+    lines = [line for line in lines if not _Y6_DUPLICATE.fullmatch(line)]
+    if lesson in (15, 21):
+        for index, line in enumerate(lines):
+            if (line.lstrip("* ").startswith("Source: Official KPM Primary Year 6 SK SOW, Lesson " + str(lesson))
+                    and line.endswith(_Y6_EDITOR_NOTE)):
+                lines[index] = line.removesuffix(_Y6_EDITOR_NOTE)
+    support["value"] = "\n".join(lines).strip("\n")
+    if note:
+        reflection["value"] = note
+        return
+    if reflection["value"].strip() not in ("", "—", _Y6_GENERIC_REFLECTION):
+        return
+    criteria = head["Success Criteria"]["value"].strip()
+    if not criteria or criteria in ("—", "-"):
+        return
+    reflection["value"] = (
+        "Success criteria: " + criteria + "\n"
+        "Pupils who met the criteria:     /     \n"
+        "Pupils who need further support:     •     Follow-up: "
+    )
+
+
+def _y6_print_spacing(word):
+    """Recover vertical space without shrinking type or changing table content."""
+    from docx import Document
+    from docx.oxml.ns import qn
+    from docx.shared import Cm, Pt
+
+    word.seek(0)
+    doc = Document(word)
+    section = doc.sections[0]
+    section.top_margin = section.bottom_margin = Cm(0.9)
+    doc.paragraphs[0].paragraph_format.space_after = Pt(5)
+    for table in doc.tables:
+        margins = table._tbl.tblPr.find(qn("w:tblCellMar"))
+        for edge in ("top", "bottom"):
+            margins.find(qn("w:" + edge)).set(qn("w:w"), "12")
+        for row in table.rows:
+            for cell in row.cells:
+                for p in cell.paragraphs:
+                    p.paragraph_format.space_after = Pt(0.5)
+    out = BytesIO()
+    doc.save(out)
+    return out
+
+
 def reformat(native, selected):
     if not applicable(selected):
         raise ValueError("Native English RPH design not enabled")
@@ -3809,8 +3875,14 @@ def reformat(native, selected):
     note = selected.get("teacher", {}).get("reflection")
     if pilot and note:
         layout["footer"][-1]["value"] = note
+    y6 = re.fullmatch(r"e-6-(\d{3})", selection) if selected["year"] == 6 else None
+    reviewed_y6 = y6 and 1 <= int(y6[1]) <= 160 and selected.get("lesson") == int(y6[1])
+    if reviewed_y6:
+        _clean_y6(layout, int(y6[1]), note)
     data={**selected,"telegram_layout":layout,"keep_native_labels":True}
     out=BytesIO()
     render_word(data,out)
+    if reviewed_y6:
+        out = _y6_print_spacing(out)
     from web.rph_subject_palette import recolor_rph
     return BytesIO(recolor_rph(out.getvalue(), "ENGLISH", ("F2EAF6", "E7EFF7")))
