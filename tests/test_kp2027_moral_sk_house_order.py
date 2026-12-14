@@ -22,7 +22,7 @@ class MoralHouseOrderTests(unittest.TestCase):
                 render_word(row, before)
                 render_word(row, after, house_order=True)
                 note = "Catatan guru kekal."
-                render_word(row, manual, {"Refleksi": note}, house_order=True)
+                render_word(row, manual, {"Refleksi": note, "Kelas": "1 Amanah", "Tarikh": "04/01/2027"}, house_order=True)
                 a,b,m = [Document(x) for x in (before,after,manual)]
                 self.assertEqual([len(t.rows) for t in b.tables], [9,3,3])
                 self.assertEqual(b.tables[0].rows[-1].cells[0].text, "Pentaksiran")
@@ -33,5 +33,14 @@ class MoralHouseOrderTests(unittest.TestCase):
                 )
                 reflection = b.tables[-1].rows[-1].cells[-1].text
                 self.assertIn(" ".join(row["success_criteria"].split()), " ".join(reflection.split()))
-                self.assertIn(row["reflection"], reflection)
+                sections = reflection.splitlines()
+                self.assertEqual(len(sections), 3)
+                self.assertTrue(sections[1].startswith("Bilangan murid menguasai:"))
+                self.assertTrue(sections[2].startswith("Bilangan murid belum menguasai:"))
+                for d in (a,b):
+                    right = d.tables[0].rows[0].cells[-1]
+                    self.assertEqual(right.paragraphs[0].text, "Maklumat Kelas")
+                    self.assertTrue(all(p.text.endswith("\t:") for p in right.paragraphs[1:]))
+                    self.assertEqual({p.paragraph_format.tab_stops[0].position.pt for p in right.paragraphs[1:]}, {62})
+                self.assertIn("Hari\t: Isnin", m.tables[0].rows[0].cells[-1].text)
                 self.assertEqual(m.tables[-1].rows[-1].cells[-1].text,note)
