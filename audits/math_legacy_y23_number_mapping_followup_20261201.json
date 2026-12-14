@@ -1,0 +1,119 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_evidence": "Reopened GuruBesar_BukuTeks_Matematik_T2_Jilid1_SK.pdf printed pp6–7,29–31; GuruBesar_BukuTeks_Matematik_T3_SK_Jilid1.pdf printed pp1–2; native identities from runs 46563655530 and 46575242918.",
+  "records": [
+    {
+      "year": 2,
+      "lesson_id": "MT2-PDP-003",
+      "original_title": "Tulis Nombor",
+      "proposed_title": "Tulis Nombor",
+      "original_sk": "1.1",
+      "proposed_sk": "1.2",
+      "original_sp": "1.1.2(i-iv)",
+      "proposed_sp": "1.2.1",
+      "original_tb": "6-7",
+      "proposed_sk_label": "1.2 Menulis nombor",
+      "proposed_sp_description": "Menulis nombor dalam angka dan perkataan.",
+      "objective": "Pada akhir PdP, murid dapat menulis nombor dalam angka dan perkataan hingga 1 000 dengan betul.",
+      "criteria": "Betul sekurang-kurangnya 4 daripada 5 penukaran.",
+      "induction": "Guru tunjuk kad 115 dan 150; murid sebut perbezaannya.",
+      "activities": [
+        "Guru modelkan penulisan 463 dan 709 dalam perkataan serta seratus lima puluh dalam angka; tegaskan kedudukan sifar.",
+        "Pasangan bergilir memilih kad nombor dan menulis bentuk sepadan pada papan mini; semak ejaan dan nilai.",
+        "Murid tulis 543,817,902 dalam perkataan serta tiga ratus lima puluh dan enam ratus lapan dalam angka. Kunci lima ratus empat puluh tiga; lapan ratus tujuh belas; sembilan ratus dua;350;608."
+      ],
+      "closure": "Murid betulkan satu contoh angka atau perkataan yang tersalah tulis.",
+      "materials": "Kad angka dan perkataan, papan mini, buku latihan",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "lesson_id": "MT2-PDP-012",
+      "original_title": "Anggar Nombor",
+      "proposed_title": "Anggar Nombor",
+      "original_sk": "1.1",
+      "proposed_sk": "1.5",
+      "original_sp": "1.1.2(iii)",
+      "proposed_sp": "1.5.1",
+      "original_tb": "29-31",
+      "proposed_sk_label": "1.5 Menganggar",
+      "proposed_sp_description": "Memberi anggaran bilangan objek yang munasabah.",
+      "objective": "Pada akhir PdP, murid dapat menganggar bilangan objek hingga 1 000 berdasarkan set rujukan menggunakan lebih kurang, kurang daripada dan lebih daripada.",
+      "criteria": "Beri anggaran munasabah dengan bahasa yang sesuai bagi 3 daripada 4 set.",
+      "induction": "Guru tunjuk dua bekas pembilang yang sama saiz; satu berisi 100 pembilang sebagai rujukan.",
+      "activities": [
+        "Guru banding bekas rujukan 200 pembilang dengan bekas yang kelihatan hampir separuh penuh; murid sebut lebih kurang 100, kurang daripada 200.",
+        "Pasangan banding empat kumpulan objek tanpa mengira satu demi satu; berikan anggaran dengan alasan kemudian semak melalui kiraan berkumpulan.",
+        "Guru sediakan empat set gambar berskala sama: hampir separuh daripada 200, jelas kurang daripada 100, jelas lebih daripada 50, hampir sama dengan 400. Murid beri anggaran dan alasan; terima anggaran munasabah berdasarkan gambar."
+      ],
+      "closure": "Murid jelaskan perbezaan anggaran berasaskan rujukan dan tekaan rambang.",
+      "materials": "Pembilang, bekas lutsinar, kad gambar set rujukan",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "MT3-PDP-001",
+      "original_title": "Kenal dan Tulis Nombor",
+      "proposed_title": "Kenal dan Tulis Nombor",
+      "original_sk": "1.1",
+      "proposed_sk": "1.1",
+      "original_sp": "1.1.1(ii);1.1.1(iii)",
+      "proposed_sp": "1.1.1(i);1.1.1(ii)",
+      "original_tb": "1",
+      "proposed_sk_label": "1.1 Nilai nombor",
+      "proposed_sp_description": "1.1.1(i) Membaca sebarang nombor yang diberi dalam perkataan; 1.1.1(ii) Menyebut sebarang nombor yang diberi dalam bentuk angka.",
+      "objective": "Pada akhir PdP, murid dapat membaca nombor dalam perkataan dan menyebut nombor dalam angka hingga 10 000.",
+      "criteria": "Baca atau sebut sekurang-kurangnya 4 daripada 5 nombor dengan tepat.",
+      "induction": "Guru papar jadual pengeluaran coklat rekaan dan minta murid membaca angka yang dipaparkan.",
+      "activities": [
+        "Guru modelkan sebutan 2 780,1 130 dan 2 006; tegaskan sifar di tengah tidak disebut.",
+        "Pasangan bergilir membaca kad perkataan dan menyebut kad angka; rakan menyemak sebutan ribu,ratus,puluh dan sa.",
+        "Murid baca dua kad perkataan 'tiga ribu empat ratus lima' dan 'enam ribu dua puluh'; sebut angka 1 805,7 009,10 000. Guru tandakan sebutan tepat."
+      ],
+      "closure": "Murid sebut satu nombor pilihan dan jelaskan cara membaca sifar di tengah.",
+      "materials": "Kad angka dan perkataan, jadual pengeluaran rekaan",
+      "ready": false
+    },
+    {
+      "year": 3,
+      "lesson_id": "MT3-PDP-002",
+      "original_title": "Kenal dan Tulis Nombor",
+      "proposed_title": "Kenal dan Tulis Nombor",
+      "original_sk": "1.1",
+      "proposed_sk": "1.1",
+      "original_sp": "1.1.1(ii);1.1.1(iii)",
+      "proposed_sp": "1.1.1(i);1.1.1(ii);1.1.1(iii)",
+      "original_tb": "2",
+      "proposed_sk_label": "1.1 Nilai nombor",
+      "proposed_sp_description": "1.1.1(i) Membaca sebarang nombor yang diberi dalam perkataan; 1.1.1(ii) Menyebut sebarang nombor yang diberi dalam bentuk angka; 1.1.1(iii) Memadan angka dengan namanya dalam perkataan.",
+      "objective": "Pada akhir PdP, murid dapat membaca, menyebut dan memadankan nombor hingga 10 000 dengan perkataannya.",
+      "criteria": "Betul 5 daripada 6 tugasan termasuk sekurang-kurangnya satu daripada setiap jenis.",
+      "induction": "Guru tunjuk kad digit membentuk 4 230 dan minta murid menyebut nombor.",
+      "activities": [
+        "Guru modelkan bacaan 'tiga ribu lima ratus lapan puluh sembilan', sebutan 4 230 dan padanan 1 000 dengan seribu.",
+        "Pasangan bermain padan kad angka dengan perkataan; setiap padanan perlu dibaca dengan kuat.",
+        "Murid baca kad 'dua ribu enam belas' dan 'lapan ribu tiga ratus'; sebut 5 407 dan 9 090; padankan 6 025 dan 3 208 dengan perkataan yang betul. Kunci enam ribu dua puluh lima; tiga ribu dua ratus lapan."
+      ],
+      "closure": "Murid bacakan satu kad padanan kepada rakan.",
+      "materials": "Kad angka, kad perkataan, carta nilai tempat",
+      "ready": false
+    }
+  ],
+  "notes": "Printed SP codes and selected DSKP wording checked. Private reader only; no persistent mapping or RPT mutation. Keep titles and page references unchanged.",
+  "dskp_evidence": [
+    {
+      "year": 2,
+      "pages": "34–35",
+      "url": "https://asiemodel.net/wp-content/uploads/2022/08/5-DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-2.pdf",
+      "review": "Page 34 visually checked; page 35 text checked, screenshot unavailable."
+    },
+    {
+      "year": 3,
+      "pages": "34",
+      "url": "https://fliphtml5.com/ubcth/eoma/DSKP_KSSR_Semakan_2017_Matematik_Tahun_3/46/",
+      "review": "Page 34 text cross-checked against DSKP mirror and alignment document."
+    }
+  ]
+}

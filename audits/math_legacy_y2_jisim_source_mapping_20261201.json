@@ -1,0 +1,60 @@
+{
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "catalogue_evidence": {
+    "run": 46549401715,
+    "job": 142308518036,
+    "head": "15649142439cb8af1f768473a7ce55f1f03f1213"
+  },
+  "textbook": {
+    "file": "GuruBesar_BukuTeks_Matematik_T2_Jilid2_SK.pdf",
+    "drive_id": "1HqRNqNBt7xmjYXX6EFo86RXqeBtZTtFT",
+    "pages": "61–65"
+  },
+  "dskp": {
+    "url": "https://asiemodel.net/wp-content/uploads/2022/08/5-DSKP-KSSR-SEMAKAN-2017-MATEMATIK-TAHUN-2.pdf",
+    "printed_page": 54
+  },
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-088",
+      "sk": "6.2",
+      "original_title": "Timbang Jisim Objek",
+      "original_sp": "6.2.1",
+      "original_tb": "63",
+      "proposed_title": "Timbang Jisim Objek",
+      "proposed_sp": "6.2.2",
+      "proposed_sp_description": "Menimbang objek.",
+      "reason": "Textbook p63 explicitly labels 6.2.2. DSKP p54 distinguishes identification of units (6.2.1) from weighing and recording objects (6.2.2).",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-089",
+      "sk": "6.2",
+      "original_title": "Timbang Jisim Objek",
+      "original_sp": "6.2.1;6.2.3",
+      "original_tb": "64-65",
+      "proposed_title": "Anggar Jisim Objek",
+      "proposed_sp": "6.2.2;6.2.3",
+      "proposed_sp_descriptions": [
+        "Menimbang objek.",
+        "Menganggar jisim."
+      ],
+      "reason": "Textbook p64 title Anggar Jisim Objek, SP 6.2.3; p65 integrated weighing and estimation carries SP 6.2.2 and 6.2.3. Preserve both, remove 6.2.1 only from this session.",
+      "proposed_objective": "Pada akhir PdP, murid dapat menganggar jisim objek menggunakan objek rujukan, menimbang dan merekod jisim sebenar dalam gram atau kilogram serta membandingkan kedua-dua bacaan.",
+      "criteria": "Murid membuat anggaran sebelum menimbang, mencatat jisim sebenar dengan unit betul dan membandingkan anggaran dengan bacaan sebenar bagi sekurang-kurangnya tiga daripada empat objek.",
+      "activities": [
+        "Guru tunjuk cara menimbang objek rujukan 100 g dan 1 kg; murid anggar jisim objek lain sebelum menimbang.",
+        "Pasangan anggar jisim dua objek menggunakan rujukan, timbang selepas memastikan penimbang pada sifar, rekod anggaran dan bacaan sebenar.",
+        "Murid anggar, timbang dan rekod empat bungkusan tanpa label yang telah disediakan guru (200 g, 450 g, 1 kg dan 2 kg). Bandingkan setiap anggaran dengan bacaan sebenar menggunakan lebih daripada, kurang daripada atau sama dengan. Guru semak bacaan serta unit berdasarkan jisim rujukan."
+      ],
+      "ready": false
+    }
+  ],
+  "requirements": [
+    "Check exact database rows and actual SK/SP text before editing; preserve source lesson IDs, unit, order, textbook and timing.",
+    "Apply only in isolated native catalogue copy; update associated RPH and RPT mapping consistently, audit existing selections and all other lesson identities.",
+    "Do not mark source corrections applied or publish until native catalogue and document QA pass; original proposal 088 is still on old SP and must be reconciled after source correction."
+  ]
+}

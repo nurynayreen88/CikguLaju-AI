@@ -1,0 +1,408 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "Exact 21 remaining identities and original objectives read from report.json in local math-y3-audit-final-bbm-20261201.zip (artifact 15459595530); source references from job 142445928475. Printed textbook pages 25–33,44–49,56–59,66–69,76–77,80–82,85–86,91–93,97–98,110–116 reopened via PyMuPDF from GuruBesar_BukuTeks_Matematik_T3_SK_Jilid2.pdf. Coordinate and data page order differs from printed order. Independent authored examples; original mapping retained.",
+  "records": [
+    {
+      "lesson_id": "MT3-PDP-067",
+      "title": "Sebut dan Rekod Waktu",
+      "sk": "5.1",
+      "sp": "5.1.1;5.1.2",
+      "scope_reference": "Jilid 2, hlm. 25–27",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Sebut dan Rekod Waktu berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyebut dan merekod waktu sebelum, semasa dan selepas aktiviti berdasarkan jadual.",
+      "criteria": "Betul 4 daripada 5 maklumat dalam ayat lengkap.",
+      "induction": "Guru papar jadual hari sukan rekaan.",
+      "activities": [
+        "Guru baca jadual: 8:00 pagi senaman,8:30 pagi larian,10:15 pagi lompat jauh,11:45 pagi hadiah; murid sebut waktu.",
+        "Pasangan bina jadual empat aktiviti kelas dan tukar jadual dengan rakan.",
+        "Murid rujuk jadual guru: nyatakan waktu larian, aktiviti selepas larian, aktiviti sebelum hadiah, waktu hadiah dan aktiviti pertama. Kunci 8:30 pagi;lompat jauh;lompat jauh;11:45 pagi;senaman."
+      ],
+      "closure": "Murid baca semula satu rekod dalam ayat.",
+      "materials": "Kad jadual, jam model, papan mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-068",
+      "title": "Kenal Kalendar",
+      "sk": "5.2;5.3",
+      "sp": "5.2.1;5.3.1",
+      "scope_reference": "Jilid 2, hlm. 28–29",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Kalendar berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membaca maklumat kalendar serta menyatakan hubungan minggu dengan hari dan tahun dengan bulan.",
+      "criteria": "Betul 4 daripada 5 soalan kalendar dan hubungan unit.",
+      "induction": "Guru tunjuk kalendar sebenar tahun semasa.",
+      "activities": [
+        "Guru bimbing murid cari bulan pertama, hari pertama bulan pilihan dan bilangan hari.",
+        "Pasangan tandakan tarikh hari lahir rekaan dan rekod hari, tarikh serta bulan.",
+        "Murid jawab menggunakan kalendar: bilangan bulan setahun (12), hari seminggu (7), bulan selepas April (Mei), bilangan hari Februari mengikut kalendar, hari bagi tarikh 15 bulan pilihan. Guru semak dua jawapan terakhir pada kalendar sebenar."
+      ],
+      "closure": "Murid nyatakan cara mencari hari bagi tarikh tertentu.",
+      "materials": "Kalendar tahun semasa, kad tarikh",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-069",
+      "title": "Perkaitan Dalam Masa",
+      "sk": "5.2",
+      "sp": "5.2.1;5.2.2",
+      "scope_reference": "Jilid 2, hlm. 30–31",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Perkaitan Dalam Masa berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyatakan hubungan saat dengan minit dan menukar kedua-dua unit termasuk baki saat.",
+      "criteria": "Betul 4 daripada 5 penukaran.",
+      "induction": "Guru tunjuk jam dengan jarum saat bergerak satu pusingan.",
+      "activities": [
+        "Guru modelkan 1 minit=60 saat; 3 minit=180 saat dan 150 saat=2 minit 30 saat.",
+        "Pasangan ukur masa aktiviti ringkas menggunakan jam randik; tukar 120 dan 185 saat.",
+        "Murid tukar 5 minit,8 minit,240 saat,135 saat dan 310 saat. Kunci 300 saat;480 saat;4 minit;2 minit 15 saat;5 minit 10 saat."
+      ],
+      "closure": "Murid jelaskan mengapa baki saat kurang 60.",
+      "materials": "Jam randik, jam analog, kad penukaran",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-070",
+      "title": "Perkaitan Dalam Masa / Projek Ria",
+      "sk": "5.2",
+      "sp": "5.2.1;5.2.2",
+      "scope_reference": "Jilid 2, hlm. 32–33",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Perkaitan Dalam Masa / Projek Ria berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menukar unit jam dan minit serta mengukuhkan hubungan minit dengan saat melalui permainan.",
+      "criteria": "Betul 5 daripada 6 kad penukaran.",
+      "induction": "Guru papar satu jam dan enam puluh minit pada kad padanan.",
+      "activities": [
+        "Guru modelkan 3 jam=180 minit,150 minit=2 jam 30 minit.",
+        "Pasangan main papan laluan dengan kad jam, minit dan saat; maju satu petak bagi jawapan betul.",
+        "Murid tukar 4 jam,300 minit,215 minit,7 minit,360 saat dan 125 saat. Kunci 240 minit;5 jam;3 jam 35 minit;420 saat;6 minit;2 minit 5 saat."
+      ],
+      "closure": "Murid terangkan bila perlu darab atau bahagi 60.",
+      "materials": "Papan permainan, cip, kad soalan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-076",
+      "title": "Reka Cerita",
+      "sk": "5.9",
+      "sp": "5.9.1",
+      "scope_reference": "Jilid 2, hlm. 44",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Reka Cerita berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka cerita harian berdasarkan ayat matematik operasi tempoh masa.",
+      "criteria": "Betul 3 daripada 4 cerita dengan operasi, unit dan jawapan sepadan.",
+      "induction": "Guru papar kad 2 jam+35 minit=2 jam 35 minit.",
+      "activities": [
+        "Guru modelkan cerita masa perjalanan untuk tambah dan masa baki latihan untuk tolak.",
+        "Pasangan reka cerita darab tempoh kerja sama dan bahagi tempoh latihan sama rata.",
+        "Murid bina cerita bagi 2 jam 15 minit+45 minit=3 jam;3 jam−50 minit=2 jam 10 minit;4×35 minit=2 jam 20 minit;6 jam÷4=1 jam 30 minit."
+      ],
+      "closure": "Murid baca cerita dan rakan kenal operasi.",
+      "materials": "Kad ayat matematik, gambar aktiviti",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-077",
+      "title": "Selesaikan Masalah",
+      "sk": "5.9",
+      "sp": "5.9.2",
+      "scope_reference": "Jilid 2, hlm. 45–46",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah tempoh masa menggunakan model bar atau jadual.",
+      "criteria": "Betul 4 daripada 5 masalah dengan unit jawapan.",
+      "induction": "Guru tunjuk dua tempoh perjalanan, 2 jam 20 minit dan 45 minit.",
+      "activities": [
+        "Guru modelkan jumlah dan beza dua tempoh; catat diberi, dicari dan cara.",
+        "Pasangan gunakan model bar membahagi 6 jam 40 minit kepada lima tugasan sama.",
+        "Murid jawab: 2 jam 35 minit+1 jam 45 minit;4 jam−1 jam 20 minit;3×45 minit;8 jam÷5;5 jam 30 minit+20 minit. Kunci 4 jam 20 minit;2 jam 40 minit;2 jam 15 minit;1 jam 36 minit;5 jam 50 minit."
+      ],
+      "closure": "Murid semak hasil bahagi dengan darab.",
+      "materials": "Model bar, jadual tempoh, kad masalah",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-078",
+      "title": "Relaks Minda",
+      "sk": "5.2;5.9",
+      "sp": "5.2.1;5.2.2;5.9.2",
+      "scope_reference": "Jilid 2, hlm. 47–48",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Relaks Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyatakan hubungan unit masa, menukar unit dan menyelesaikan masalah tempoh.",
+      "criteria": "Betul 5 daripada 6 tugasan.",
+      "induction": "Guru jalankan soal jawab berirama tentang unit masa.",
+      "activities": [
+        "Kumpulan berselang sebut 12 bulan,7 hari,60 saat dan 60 minit bagi unit berkaitan.",
+        "Pasangan selesaikan kad perjalanan dan masa latihan; tukar unit dahulu jika perlu.",
+        "Murid jawab: bulan setahun;hari seminggu;3 jam dalam minit;150 saat dalam minit dan saat;4×40 minit;480 minit÷6. Kunci 12;7;180;2 minit 30 saat;2 jam 40 minit;80 minit."
+      ],
+      "closure": "Murid nyatakan empat hubungan unit masa.",
+      "materials": "Kad masa, jam model, kad kuiz",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-079",
+      "title": "Tukar Unit Panjang",
+      "sk": "6.1;6.2;6.3",
+      "sp": "6.1.1;6.2.1;6.3.1",
+      "scope_reference": "Jilid 2, hlm. 49",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tukar Unit Panjang berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menukar unit panjang, jisim dan isi padu cecair menggunakan hubungan meter-sentimeter, kilogram-gram dan liter-mililiter.",
+      "criteria": "Betul 5 daripada 6 penukaran meliputi semua kuantiti.",
+      "induction": "Guru papar pita ukur, penimbang dan jag bersenggat.",
+      "activities": [
+        "Guru bimbing pantun penukaran unit dan modelkan 100 cm=1 m;1 kg=1 000 g;1 L=1 000 mL.",
+        "Pasangan padankan enam kad unit dengan alat serta nilai setara.",
+        "Murid tukar 3 m,500 cm,4 kg,6 000 g,2 L dan 8 000 mL. Kunci 300 cm;5 m;4 000 g;6 kg;2 000 mL;8 L."
+      ],
+      "closure": "Murid sebut faktor penukaran setiap pasangan.",
+      "materials": "Pita ukur, penimbang, jag bersenggat, kad unit",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-083",
+      "title": "Darab Panjang",
+      "sk": "6.1",
+      "sp": "6.1.4",
+      "scope_reference": "Jilid 2, hlm. 56–57",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Darab Panjang berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mendarab ukuran panjang dengan nombor satu digit dan mengumpul semula sentimeter kepada meter.",
+      "criteria": "Betul 4 daripada 5 pengiraan.",
+      "induction": "Guru susun empat jalur sama panjang 35 cm.",
+      "activities": [
+        "Guru modelkan 4×35 cm=140 cm=1 m 40 cm dan 3×2 m 45 cm.",
+        "Pasangan ukur tiga jalur sama panjang; banding tambah berulang dengan darab.",
+        "Murid kira 5×24 cm;4×12 m;6×85 cm;3×4 m 35 cm;7×2 m 60 cm. Kunci 1 m 20 cm;48 m;5 m 10 cm;13 m 5 cm;18 m 20 cm."
+      ],
+      "closure": "Murid jelaskan cara mengumpul semula 100 cm.",
+      "materials": "Jalur ukuran, pita ukur, kad soalan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-084",
+      "title": "Bahagi Panjang",
+      "sk": "6.1",
+      "sp": "6.1.5",
+      "scope_reference": "Jilid 2, hlm. 58–59",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bahagi Panjang berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membahagi panjang dengan nombor satu digit serta menukar unit jawapan.",
+      "criteria": "Betul 4 daripada 5 pengiraan dan semak satu dengan darab.",
+      "induction": "Guru tunjuk reben 120 cm untuk empat kumpulan.",
+      "activities": [
+        "Guru modelkan 120 cm÷4 dan 3 m÷5 dengan menukar kepada sentimeter.",
+        "Pasangan guna jalur reben untuk simulasi 9 m 60 cm÷8; semak melalui darab.",
+        "Murid kira 24 m÷6;840 cm÷4;3 m÷6 dalam cm;12 m 60 cm÷3;18 m 20 cm÷7. Kunci 4 m;210 cm;50 cm;4 m 20 cm;2 m 60 cm."
+      ],
+      "closure": "Murid semak satu hasil dengan darab pembahagi.",
+      "materials": "Reben, pita ukur, kad ukuran",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-088",
+      "title": "Darab Jisim",
+      "sk": "6.2",
+      "sp": "6.2.4",
+      "scope_reference": "Jilid 2, hlm. 66–67",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Darab Jisim berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mendarab ukuran jisim dalam kilogram dan gram termasuk pengumpulan semula.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan unit tepat.",
+      "induction": "Guru tunjuk tiga pek bahan berlabel 450 g.",
+      "activities": [
+        "Guru modelkan 3×450 g=1 kg 350 g dan 4×2 kg 250 g.",
+        "Pasangan gunakan label pek makanan rekaan untuk membanding darab dengan tambah berulang.",
+        "Murid kira 5×12 kg;4×325 g;6×750 g;3×2 kg 450 g;8×1 kg 125 g. Kunci 60 kg;1 kg 300 g;4 kg 500 g;7 kg 350 g;9 kg."
+      ],
+      "closure": "Murid nyatakan bila gram dikumpul menjadi kilogram.",
+      "materials": "Pek makanan kosong, penimbang, kad jisim",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-089",
+      "title": "Bahagi Jisim",
+      "sk": "6.2",
+      "sp": "6.2.5",
+      "scope_reference": "Jilid 2, hlm. 68–69",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Bahagi Jisim berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membahagi jisim dengan nombor satu digit dan menukar unit jawapan.",
+      "criteria": "Betul 4 daripada 5 pengiraan dan semak dengan darab.",
+      "induction": "Guru papar pek 2 kg bahan untuk empat bekas.",
+      "activities": [
+        "Guru modelkan 2 kg÷4=500 g; bincang jisim bersih tanpa bekas.",
+        "Pasangan simulasikan pembahagian menggunakan kad jisim dan model bar bagi 7 kg 500 g÷5.",
+        "Murid kira 24 kg÷6;840 g÷4;3 kg÷8 dalam g;12 kg 600 g÷3;18 kg 200 g÷7. Kunci 4 kg;210 g;375 g;4 kg 200 g;2 kg 600 g."
+      ],
+      "closure": "Murid semak hasil bahagi dengan darab.",
+      "materials": "Penimbang, kad jisim, bekas kosong",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-093",
+      "title": "Darab Isi Padu Cecair",
+      "sk": "6.3",
+      "sp": "6.3.4",
+      "scope_reference": "Jilid 2, hlm. 76–77",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Darab Isi Padu Cecair berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mendarab isi padu cecair dalam liter dan mililiter termasuk pengumpulan semula.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan unit tepat.",
+      "induction": "Guru tunjuk empat botol kosong berlabel 300 mL.",
+      "activities": [
+        "Guru modelkan 4×300 mL=1 L 200 mL dan 3×1 L 450 mL.",
+        "Pasangan pilih gambar katalog botol; kira isi padu beberapa botol sama.",
+        "Murid kira 6×2 L;5×240 mL;4×750 mL;3×2 L 450 mL;8×1 L 125 mL. Kunci 12 L;1 L 200 mL;3 L;7 L 350 mL;9 L."
+      ],
+      "closure": "Murid terangkan penukaran 1 000 mL kepada 1 L.",
+      "materials": "Botol kosong, jag bersenggat, kad katalog",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-095",
+      "title": "Selesaikan Masalah",
+      "sk": "6.4",
+      "sp": "6.4.1;6.4.2",
+      "scope_reference": "Jilid 2, hlm. 80–82",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka cerita ukuran dan menyelesaikan masalah panjang, jisim serta isi padu menggunakan operasi sesuai.",
+      "criteria": "Betul 4 daripada 5 tugasan termasuk satu cerita.",
+      "induction": "Guru tunjuk kad 4×250 g=1 kg.",
+      "activities": [
+        "Guru modelkan cerita berdasarkan ayat matematik dan penyelesaian dengan model bar.",
+        "Pasangan bina cerita bagi 6 L÷4=1 L 500 mL serta selesaikan jumlah panjang 235 cm+85 cm.",
+        "Murid reka cerita 3×400 mL=1 L 200 mL; kira 240 cm+85 cm;5 kg−1 kg 250 g;4×1 L 500 mL;7 L 200 mL÷6. Kunci cerita sepadan;3 m 25 cm;3 kg 750 g;6 L;1 L 200 mL."
+      ],
+      "closure": "Murid nyatakan unit dan semak satu jawapan.",
+      "materials": "Kad masalah, model bar, gambar barang",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-096",
+      "title": "Selesaikan Masalah / Relaks Minda / Projek Ria",
+      "sk": "6.1;6.2;6.3;6.4",
+      "sp": "6.1.2;6.2.2;6.3.2;6.4.1;6.4.2",
+      "scope_reference": "Jilid 2, hlm. 80–82",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah / Relaks Minda / Projek Ria berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka cerita dan menyelesaikan masalah tambah ukuran panjang, jisim dan isi padu serta membentang hasil.",
+      "criteria": "Betul 3 daripada 4 tugasan; bina satu cerita dan satu kad masalah yang sah.",
+      "induction": "Guru papar gambar tiga barangan dengan label ukuran.",
+      "activities": [
+        "Guru modelkan tambah 1 m 75 cm+85 cm, 2 kg 400 g+850 g dan 1 L 650 mL+750 mL.",
+        "Kumpulan reka kad masalah bergambar menggunakan nilai dan unit yang sepadan; tukar kad dengan kumpulan lain.",
+        "Murid jawab 2 m 80 cm+1 m 45 cm;3 kg 650 g+1 kg 550 g;2 L 700 mL+850 mL; reka cerita 1 m 20 cm+80 cm=2 m. Kunci 4 m 25 cm;5 kg 200 g;3 L 550 mL;cerita sepadan."
+      ],
+      "closure": "Murid bentang kad dan semak jawapan rakan.",
+      "materials": "Gambar katalog, kertas warna, kad ukuran",
+      "ready": false,
+      "source_note": "Catalogue pp80–82 covers story and problem solving; textbook project is printed p83 and Relaks Minda p84. Preserve catalogue page reference; the class activity is newly authored, not represented as the exact textbook project."
+    },
+    {
+      "lesson_id": "MT3-PDP-097",
+      "title": "Kenal Prisma dan Bukan Prisma",
+      "sk": "7.1",
+      "sp": "7.1.1;7.1.2",
+      "scope_reference": "Jilid 2, hlm. 85–86",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Prisma dan Bukan Prisma berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menamakan prisma segi empat sama, segi empat tepat dan segi tiga serta menyatakan ciri setiap bentuk.",
+      "criteria": "Betul 4 daripada 5 tugasan tentang nama, muka, bucu dan tepi.",
+      "induction": "Guru tunjuk kotak kubus, kuboid dan model prisma segi tiga.",
+      "activities": [
+        "Guru namakan prisma berdasarkan dua muka bertentangan yang sama bentuk; murid sentuh muka, bucu dan tepi.",
+        "Pasangan bina jadual ciri kubus, kuboid dan prisma segi tiga; asingkan kon dan silinder daripada model prisma.",
+        "Murid namakan kubus sebagai prisma segi empat sama; namakan kuboid; nyatakan bilangan muka prisma segi tiga (5), bucu (6), tepi (9). Guru semak lima respons."
+      ],
+      "closure": "Murid terangkan asas penamaan prisma.",
+      "materials": "Model prisma, kon, silinder, jadual ciri",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-100",
+      "title": "Corak Poligon Sekata",
+      "sk": "7.3",
+      "sp": "7.3.2",
+      "scope_reference": "Jilid 2, hlm. 91",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Corak Poligon Sekata berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka corak menggunakan poligon sekata serta menamakan bentuk yang digunakan.",
+      "criteria": "Hasilkan satu corak dengan sekurang-kurangnya dua jenis poligon sekata dan namakan kedua-duanya.",
+      "induction": "Guru papar corak daripada segi tiga sama sisi dan heksagon sekata.",
+      "activities": [
+        "Guru tunjuk cara menyusun potongan poligon menjadi corak tanpa mengubah bentuk.",
+        "Pasangan pilih potongan pentagon, segi tiga dan heksagon sekata; reka corak berulang atau gambar.",
+        "Murid hasilkan corak individu menggunakan sekurang-kurangnya enam potongan dan dua jenis poligon sekata; label nama bentuk dan bilangan setiap jenis. Guru semak hasil."
+      ],
+      "closure": "Murid terangkan pilihan bentuk dalam corak.",
+      "materials": "Potongan poligon sekata, kertas, gam",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-101",
+      "title": "Paksi Simetri",
+      "sk": "7.4",
+      "sp": "7.4.1",
+      "scope_reference": "Jilid 2, hlm. 92–93",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Paksi Simetri berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal, melukis dan menentukan bilangan paksi simetri melalui lipatan model.",
+      "criteria": "Betul 4 daripada 5 bentuk termasuk satu garis simetri tepat.",
+      "induction": "Guru lipat bentuk baju kertas supaya dua bahagian bertindih.",
+      "activities": [
+        "Guru modelkan paksi simetri pada segi empat sama dan segi empat tepat bukan segi empat sama.",
+        "Pasangan lipat poligon sekata; catat bilangan paksi simetri dan semak pertindihan.",
+        "Murid lukis atau nyatakan bilangan paksi bagi segi tiga sama sisi, segi empat sama, segi empat tepat bukan segi empat sama, pentagon sekata dan heksagon sekata. Kunci 3;4;2;5;6."
+      ],
+      "closure": "Murid terangkan syarat dua bahagian bertindih tepat.",
+      "materials": "Potongan bentuk, pembaris, pen",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-103",
+      "title": "Kenal Kedudukan",
+      "sk": "8.1",
+      "sp": "8.1.1;8.1.2",
+      "scope_reference": "Jilid 2, hlm. 97–98",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Kedudukan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyatakan kedudukan objek berdasarkan titik rujukan dan mengenal objek pada grid mengufuk dan mencancang.",
+      "criteria": "Betul 4 daripada 5 tugasan grid dan arah.",
+      "induction": "Guru tunjuk grid empat lajur dan tiga baris serta mata angin.",
+      "activities": [
+        "Guru terangkan kedudukan berdasarkan titik rujukan dan baca lajur dahulu diikuti baris.",
+        "Pasangan susun kad gambar pada grid A–D,1–3: buku A1,pen C2,beg B3,jam D1.",
+        "Murid jawab objek di C2, B3 dan D1; nyatakan lajur buku dan baris pen. Kunci pen;beg;jam;A;2."
+      ],
+      "closure": "Murid sebut urutan paksi mengufuk kemudian mencancang.",
+      "materials": "Grid, kad gambar, mata angin",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-110",
+      "title": "Perkaitan Piktograf, Carta Palang dan Carta Pai",
+      "sk": "9.3",
+      "sp": "9.3.1",
+      "scope_reference": "Jilid 2, hlm. 110–111",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Perkaitan Piktograf, Carta Palang dan Carta Pai berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengaitkan maklumat yang sama dalam piktograf, carta palang dan carta pai.",
+      "criteria": "Betul 4 daripada 5 soalan dengan merujuk tiga carta.",
+      "induction": "Guru tunjuk tiga carta rekaan yang mewakili data buku sama.",
+      "activities": [
+        "Guru sediakan data Ali 4,Mei 2,Sara 8,Ravi 2; bina piktograf simbol satu buku, carta palang skala satu dan carta pai berlabel dengan bahagian 4/16,2/16,8/16,2/16.",
+        "Pasangan padankan kategori dan kuantiti pada tiga carta; jelaskan simbol, tinggi palang dan saiz sektor.",
+        "Murid jawab nilai Ali; pembaca paling banyak; dua pembaca sama banyak; jumlah buku; nilai sektor terbesar. Kunci 4;Sara;Mei dan Ravi;16;8."
+      ],
+      "closure": "Murid terangkan cara tiga carta mewakili data sama.",
+      "materials": "Tiga carta siap, kad kategori, pembaris",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-111",
+      "title": "Pengurusan Data dan Penyelesaian Masalah",
+      "sk": "9.1;9.2;9.3;9.4",
+      "sp": "9.1.1;9.2.1;9.3.1;9.4.1",
+      "scope_reference": "Jilid 2, hlm. 112–116",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Pengurusan Data dan Penyelesaian Masalah berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengumpul dan mengelaskan data, membaca carta pai serta menyelesaikan masalah berdasarkan tiga jenis carta.",
+      "criteria": "Rekod semua respons sekali dan jawab 4 daripada 5 soalan tafsiran.",
+      "induction": "Guru tunjuk data buah kegemaran rekaan.",
+      "activities": [
+        "Kumpulan kumpul satu pilihan setiap murid dan susun jadual gundal; guru semak jumlah responden.",
+        "Guru gunakan data contoh mangga 6,epal 4,oren 8,pisang 2; papar piktograf, carta palang dan carta pai berlabel berdasarkan 20 respons.",
+        "Murid jawab bilangan oren, kategori paling sedikit, beza oren dengan epal, jumlah mangga dan pisang, jumlah responden. Kunci 8;pisang;4;8;20. Murid padankan sektor terbesar dengan palang tertinggi."
+      ],
+      "closure": "Murid jelaskan kepentingan mengumpul data tanpa kira dua kali.",
+      "materials": "Jadual gundal, kad respons, tiga carta contoh",
+      "ready": false
+    }
+  ]
+}

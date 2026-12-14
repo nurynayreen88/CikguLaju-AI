@@ -1,0 +1,280 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "Actual report.json in artifact 15458513979, run 46590212939; exact identities in job 142445928141. Reopened local GuruBesar_BukuTeks_Matematik_T2_Jilid2_SK.pdf, printed pp33–38,42–46,49–52,70–76,88–89,96–100 (PDF index printed+4). Independent new exercises. Retain source SK/SP. Two existing specific lessons 020 and 021 retained; 096 mapping discrepancy requires independent review.",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-075",
+      "title": "Celik Wang Selesaikan",
+      "sk": "4.6;4.7",
+      "sp": "4.6.1;4.7.1",
+      "scope_reference": "Jilid 2, hlm. 33–35",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Celik Wang Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat merancang simpanan dan perbelanjaan serta mengira jumlah dan baki wang.",
+      "criteria": "Betul 3 daripada 4 tugasan termasuk satu pelan perbelanjaan seimbang.",
+      "induction": "Guru tunjuk wang mainan RM100 dan tanya cara menggunakannya secara berhemat.",
+      "activities": [
+        "Guru modelkan pelan RM100: simpan RM50, buku RM30, makanan RM20. Murid semak jumlah.",
+        "Pasangan kira simpanan RM24.50+RM35.70 dan baki RM80 selepas membeli barang RM32.50 dan RM15.",
+        "Murid rancang penggunaan RM60 dengan simpanan sekurang-kurangnya RM20; kira RM12.50+RM23.80, RM90−RM27.50 dan RM100−RM45−RM18. Kunci RM36.30;RM62.50;RM37."
+      ],
+      "closure": "Murid nyatakan satu sebab menyimpan wang sebelum berbelanja.",
+      "materials": "Wang mainan, kad harga, jadual belanjawan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-076",
+      "title": "Selesaikan Santai Minda",
+      "sk": "4.7",
+      "sp": "4.7.1",
+      "scope_reference": "Jilid 2, hlm. 36–38",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Santai Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah wang menggunakan empat operasi asas.",
+      "criteria": "Betul 4 daripada 5 masalah dengan unit RM atau sen yang tepat.",
+      "induction": "Guru paparkan brosur harga rekaan.",
+      "activities": [
+        "Guru modelkan 5×RM8 dan RM36÷4 dengan wang mainan; semak operasi songsang.",
+        "Kumpulan pilih barang daripada brosur: buku RM7, pensel RM2, beg RM25; cari jumlah kurang RM10 dan beza melebihi RM12.",
+        "Murid jawab RM18.50+RM32;RM50−RM16.80;4×RM9;RM42÷6; gabungan wang tepat RM23. Kunci RM50.50;RM33.20;RM36;RM7;contoh RM20+RM2+RM1."
+      ],
+      "closure": "Murid terangkan operasi pilihan bagi satu situasi.",
+      "materials": "Brosur rekaan, wang mainan, kad tugasan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-078",
+      "title": "Sebut dan Tulis Waktu",
+      "sk": "5.1",
+      "sp": "5.1.2;5.1.3",
+      "scope_reference": "Jilid 2, hlm. 42–43",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Sebut dan Tulis Waktu berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyebut waktu gandaan lima minit dan menulis waktu dalam angka.",
+      "criteria": "Betul 4 daripada 5 tugasan jam analog atau perkataan.",
+      "induction": "Guru gerakkan jarum minit model dari 12 ke angka 1.",
+      "activities": [
+        "Guru modelkan 8:05,5:15 dan 2:30, termasuk sebutan suku dan setengah.",
+        "Pasangan bergilir menyebut waktu model dan menulis bentuk angka; semak kedudukan kedua-dua jarum.",
+        "Murid sebut waktu pada model 7:10 dan 4:45; tulis pukul enam dua puluh, pukul sembilan suku dan pukul tiga setengah. Kunci 7:10;4:45;6:20;9:15;3:30."
+      ],
+      "closure": "Murid jelaskan setiap jarak angka jam mewakili lima minit.",
+      "materials": "Model jam analog, kad jam digital",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-079",
+      "title": "Sebut dan Tulis Waktu",
+      "sk": "5.1",
+      "sp": "5.1.2;5.1.3",
+      "scope_reference": "Jilid 2, hlm. 44",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Sebut dan Tulis Waktu berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyebut waktu dan menukarkan antara angka dengan perkataan bagi gandaan lima minit.",
+      "criteria": "Betul 5 daripada 6 penukaran termasuk suku dan setengah.",
+      "induction": "Guru tunjuk dua model 2:15 dan 2:05; murid bezakan.",
+      "activities": [
+        "Guru padankan jam analog 11:20,2:15 dan 6:50 dengan kad digital serta perkataan.",
+        "Pasangan bermain kad padanan, bergilir menetapkan model dan menyebut waktu.",
+        "Murid tulis 8:35,10:05 dan 3:30 dalam perkataan; tulis pukul empat suku, tujuh lima puluh dan dua dua puluh lima dalam angka. Kunci 4:15;7:50;2:25 bagi tiga terakhir."
+      ],
+      "closure": "Murid betulkan satu contoh sebutan waktu yang salah.",
+      "materials": "Kad jam, model jam, papan mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-080",
+      "title": "Rekod Waktu",
+      "sk": "5.1",
+      "sp": "5.1.4",
+      "scope_reference": "Jilid 2, hlm. 45–46",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Rekod Waktu berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat merekod waktu dan aktiviti mengikut turutan peristiwa dalam jadual.",
+      "criteria": "Rekod sekurang-kurangnya 4 daripada 5 pasangan waktu dan aktiviti dengan tepat.",
+      "induction": "Guru paparkan gambar aktiviti pagi, tengah hari dan petang.",
+      "activities": [
+        "Guru modelkan jadual hari sukan: 8:00 pagi senaman, 9:15 pagi larian, 12:00 tengah hari makan.",
+        "Pasangan susun kad aktiviti hari keluarga mengikut masa dan lengkapkan jadual dua lajur.",
+        "Murid rekod lima kad: 7:30 pagi sarapan;8:45 pagi permainan;10:10 pagi rehat;12:15 tengah hari makan;3:20 petang melukis. Semak waktu, aktiviti dan urutan."
+      ],
+      "closure": "Murid baca satu jadual dan nyatakan aktiviti pertama serta terakhir.",
+      "materials": "Kad aktiviti, jadual kosong, jam model",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-082",
+      "title": "Selesaikan Santai Minda",
+      "sk": "5.3",
+      "sp": "5.3.1",
+      "scope_reference": "Jilid 2, hlm. 49–52",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Santai Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah waktu dan tempoh mudah dengan menggunakan model jam.",
+      "criteria": "Betul 4 daripada 5 masalah waktu dan tempoh.",
+      "induction": "Guru tetapkan model jam pada pukul 8:00 pagi.",
+      "activities": [
+        "Guru modelkan 8:00+25 minit dan 2:00+1 jam menggunakan gerakan jarum.",
+        "Pasangan bergilir membaca kad waktu mula serta menggerakkan jarum mengikut tempoh diberikan.",
+        "Murid jawab: mula 7:00, selepas 20 minit; mula 3:00, selepas 1 jam; 1 jam berapa minit; pukul lima suku dalam angka; 9:30 pagi dalam perkataan. Kunci 7:20;4:00;60;5:15;pukul sembilan setengah pagi."
+      ],
+      "closure": "Murid tunjuk satu pusingan lengkap jarum minit.",
+      "materials": "Model jam, kad masa, garis masa",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-093",
+      "title": "Anggar Isi Padu Cecair",
+      "sk": "6.3",
+      "sp": "6.3.2;6.3.3",
+      "scope_reference": "Jilid 2, hlm. 70–71",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Anggar Isi Padu Cecair berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menganggar dan menyukat isi padu cecair dalam liter atau mililiter berdasarkan bekas rujukan.",
+      "criteria": "Catat anggaran munasabah dan sukatan tepat bagi sekurang-kurangnya 3 daripada 4 bekas.",
+      "induction": "Guru tunjuk jag rujukan 1 L dan bekas berisi air tanpa label.",
+      "activities": [
+        "Guru banding bekas dengan rujukan 1 L dan 500 mL; murid beri anggaran sebelum menyukat.",
+        "Pasangan anggar dan sukat dua bekas air menggunakan jag bersenggat; catat kedua-dua nilai.",
+        "Murid anggar empat bekas, kemudian ukur dan catat unit sebenar. Guru sediakan aras berbeza dalam julat senggat alat dan semak bacaan serta alasan anggaran."
+      ],
+      "closure": "Murid banding anggaran dengan sukatan sebenar.",
+      "materials": "Jag bersenggat, air, bekas rujukan, jadual rekod",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-094",
+      "title": "Selesaikan",
+      "sk": "6.4",
+      "sp": "6.4.1",
+      "scope_reference": "Jilid 2, hlm. 72–73",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah mudah panjang dan isi padu cecair dengan model ukuran.",
+      "criteria": "Betul 4 daripada 5 masalah dan nyatakan unit.",
+      "induction": "Guru banding dua jalur 6 cm dan 9 cm.",
+      "activities": [
+        "Guru modelkan perbandingan panjang serta bacaan aras 15 mL pada bekas bersenggat.",
+        "Pasangan pilih ukuran munasabah untuk kanak-kanak yang tingginya kurang daripada 90 cm dan banding dengan 1 m.",
+        "Murid pilih jalur lebih panjang antara 12 dan 18 cm; tanda 20 mL pada gambar; pilih 75 atau 95 cm bagi syarat kurang 90 cm; nyatakan 1 m dalam cm; lukis garis 7 cm. Kunci 18 cm;20 mL;75 cm;100 cm;garis tepat."
+      ],
+      "closure": "Murid terangkan kepentingan membaca unit.",
+      "materials": "Pembaris, jalur, gambar bekas bersenggat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-095",
+      "title": "Selesaikan",
+      "sk": "6.4",
+      "sp": "6.4.1",
+      "scope_reference": "Jilid 2, hlm. 74–75",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah panjang, jisim dan isi padu dengan membanding ukuran dan memilih alat atau bekas sesuai.",
+      "criteria": "Betul 4 daripada 5 masalah dengan alasan munasabah.",
+      "induction": "Guru tunjuk bekas 2 L dan cawan 250 mL.",
+      "activities": [
+        "Guru modelkan jisim antara 22 kg dan 25 kg; murid cadangkan 23 atau 24 kg.",
+        "Pasangan pilih bekas bagi 350 mL atau 2 L serta banding tinggi kenderaan dengan terowong.",
+        "Murid lukis garis 9 cm; pilih jisim antara 15 dan 18 kg; baca penimbang gambar 400 g; pilih bekas 1 L atau 100 mL untuk 1 L air; tentukan lori 3 m boleh melalui terowong 2 m. Kunci 9 cm;16/17 kg;400 g;1 L;tidak."
+      ],
+      "closure": "Murid nyatakan sebab unit dan saiz mesti sesuai.",
+      "materials": "Pembaris, penimbang model, bekas bersenggat, kad masalah",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-096",
+      "title": "Santai Minda",
+      "sk": "6.1;6.2;6.3",
+      "sp": "6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.3",
+      "scope_reference": "Jilid 2, hlm. 76",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Santai Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal unit panjang, jisim dan isi padu, mengambil ukuran panjang dan jisim serta menganggar isi padu.",
+      "criteria": "Betul 5 daripada 6 tugasan padanan, ukuran dan anggaran.",
+      "induction": "Guru tunjuk kad cm, m, g, kg, mL dan L.",
+      "activities": [
+        "Guru bimbing padanan unit dengan nama dan alat yang betul.",
+        "Pasangan cantum kad padanan: 4 cm,200 g,2 kg,400 mL,1 m,1 L; ukur jalur dan timbang objek rujukan.",
+        "Murid padankan cm dengan sentimeter, kg dengan kilogram dan mL dengan mililiter; ukur satu jalur, timbang satu objek dan anggar isi padu bekas berbanding rujukan 1 L. Guru semak enam respons."
+      ],
+      "closure": "Murid sebut alat atau rujukan sesuai bagi setiap kuantiti.",
+      "materials": "Kad cantum, pembaris, penimbang, jag rujukan",
+      "ready": false,
+      "academic_blocker": {
+        "status": "SOURCE_MAPPING_REVIEW_REQUIRED",
+        "catalogue_sp": "6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.3",
+        "textbook_sp": "6.1.1;6.1.2;6.2.1;6.2.2;6.3.1;6.3.2",
+        "reason": "Printed p76 lists 6.3.2 rather than catalogue 6.3.3. Maintain existing catalogue; draft covers selected estimation SP until reviewed mapping is approved."
+      }
+    },
+    {
+      "lesson_id": "MT2-PDP-105",
+      "title": "Selesaikan",
+      "sk": "7.3",
+      "sp": "7.3.1",
+      "scope_reference": "Jilid 2, hlm. 88–89",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah bentuk 2D dan 3D berdasarkan ciri dan bentuk asas.",
+      "criteria": "Betul 4 daripada 5 teka bentuk dengan alasan ciri.",
+      "induction": "Guru tunjuk kotak kubus dan bekas silinder.",
+      "activities": [
+        "Guru modelkan teka dan uji: enam permukaan rata sama besar ialah kubus; satu sisi melengkung ialah bulatan.",
+        "Pasangan padankan model dan bentuk asas, termasuk dua bulatan dan satu segi empat tepat untuk silinder.",
+        "Murid kenal bentuk: enam muka segi empat sama; dua bulatan dan satu muka melengkung; tiga sisi lurus; satu sisi melengkung; dua bulatan dan satu segi empat tepat sebagai bentuk asas. Kunci kubus;silinder;segi tiga;bulatan;silinder."
+      ],
+      "closure": "Murid jelaskan satu ciri yang menyokong jawapan.",
+      "materials": "Model bentuk, kad ciri, kertas bentuk asas",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-109",
+      "title": "Kenali Carta Palang",
+      "sk": "8.2;8.3",
+      "sp": "8.2.1;8.3.1",
+      "scope_reference": "Jilid 2, hlm. 96–97",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenali Carta Palang berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membaca carta palang dan mendapatkan maklumat daripada carta serta jadual gundal.",
+      "criteria": "Betul 4 daripada 5 soalan berdasarkan data.",
+      "induction": "Guru papar carta palang sarapan dengan skala 1 murid.",
+      "activities": [
+        "Guru tunjuk cara membaca tinggi palang bagi roti 6, biskut 3, nasi lemak 8 dan mi 5.",
+        "Pasangan bina jadual gundal bagi data permainan: wau 4, congkak 7, gasing 5; tafsir kategori.",
+        "Murid baca carta rekaan buku A=4,B=7,C=2,D=6. Jawab nilai B, nilai D, paling banyak, paling sedikit, kategori kedua tertinggi. Kunci 7;6;B;C;D."
+      ],
+      "closure": "Murid nyatakan maklumat yang diberi oleh paksi dan palang.",
+      "materials": "Carta palang, kad gundal, kertas petak",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-110",
+      "title": "Selesaikan",
+      "sk": "8.3",
+      "sp": "8.3.1",
+      "scope_reference": "Jilid 2, hlm. 98–99",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah mendapatkan maklumat daripada carta palang dan jadual gundal.",
+      "criteria": "Betul 4 daripada 5 soalan tafsiran data.",
+      "induction": "Guru paparkan carta buku yang dibaca dengan dua palang sama tinggi.",
+      "activities": [
+        "Guru modelkan bacaan nilai dan kategori sama banyak: Ali 5, Siti 7, Mei 5, Ravi 3.",
+        "Pasangan baca jadual gundal saiz kasut dengan data 28=3,29=5,30=7,31=4.",
+        "Murid jawab carta cita-cita doktor 8, polis 6, jururawat 4, tukang masak 6: nilai polis; paling diminati; paling kurang; dua kategori sama banyak; bilangan tukang masak. Kunci 6;doktor;jururawat;polis dan tukang masak;6."
+      ],
+      "closure": "Murid jelaskan cara mendapatkan nilai daripada carta.",
+      "materials": "Carta palang, jadual gundal, kad soalan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-111",
+      "title": "Santai Minda",
+      "sk": "8.1;8.3",
+      "sp": "8.1.1;8.3.1",
+      "scope_reference": "Jilid 2, hlm. 100",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Santai Minda berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengumpul data cara ke sekolah dan mendapatkan maklumat daripada jadual yang dibina.",
+      "criteria": "Kumpul data tanpa kira dua kali dan jawab 3 daripada 4 soalan tafsiran.",
+      "induction": "Guru tanya cara murid datang ke sekolah.",
+      "activities": [
+        "Murid pilih satu kategori: bas, kereta, basikal atau berjalan kaki; guru modelkan gundal.",
+        "Kumpulan tampal satu kad nama setiap murid dan bina jadual bilangan mengikut kategori.",
+        "Murid jawab empat soalan daripada data sebenar: bilangan pengguna bas, kategori paling banyak, kategori paling sedikit dan jumlah responden. Guru semak dengan kad nama; terima kategori seri jika ada."
+      ],
+      "closure": "Murid nyatakan sebab setiap responden dicatat sekali sahaja.",
+      "materials": "Kad nama, jadual gundal, kertas carta, gam",
+      "ready": false
+    }
+  ]
+}

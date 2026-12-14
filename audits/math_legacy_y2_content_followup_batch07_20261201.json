@@ -1,0 +1,217 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "Actual report.json from run 46590212939, artifact 15458513979; exact source identities from job 142445928141. Reopened GuruBesar_BukuTeks_Matematik_T2_Jilid2_SK.pdf printed pp1–18 (PDF indices 5–22); text extracted directly. Original activities are generic; new exercises independently authored based on page scope. Original SK/SP retained.",
+  "records": [
+    {
+      "lesson_id": "MT2-PDP-055",
+      "title": "Kenali Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.1;3.1.2",
+      "scope_reference": "Jilid 2, hlm. 1–2",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenali Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal satu bahagian daripada keseluruhan yang dibahagi sama besar dan menyebut pecahan wajar.",
+      "criteria": "Betul 4 daripada 5 kad pecahan; nyatakan pengangka dan penyebut.",
+      "induction": "Guru tunjuk dua jalur kertas: bahagian sama besar dan tidak sama besar.",
+      "activities": [
+        "Guru lipat jalur kepada 2,3 dan 5 bahagian sama besar. Murid namakan satu bahagian dan kenal pengangka serta penyebut.",
+        "Pasangan bina model 1/4 dan 1/6 daripada jalur sama panjang; jelaskan maksud setiap angka.",
+        "Murid lorek satu bahagian daripada 2,3 dan 5 petak sama besar; sebut pecahan. Pada kad 1/4 dan 1/6, nyatakan pengangka dan penyebut. Guru semak lima respons."
+      ],
+      "closure": "Murid jelaskan mengapa bahagian mesti sama besar.",
+      "materials": "Jalur kertas, kad pecahan, pensel warna",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-056",
+      "title": "Kenali Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.1;3.1.2",
+      "scope_reference": "Jilid 2, hlm. 3",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenali Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal dan menyebut pecahan wajar daripada model satu atau beberapa bahagian sama besar.",
+      "criteria": "Betul 4 daripada 5 model, termasuk menyebut pecahan lebih daripada satu bahagian.",
+      "induction": "Guru paparkan model lapan petak dengan tiga petak diwarnakan.",
+      "activities": [
+        "Guru gunakan model 3/10 dan 5/8; murid kira bahagian berwarna serta keseluruhan, kemudian sebut pecahan.",
+        "Pasangan bermain padanan kad gambar dengan kad pecahan; banding model 1/7 dengan 4/7.",
+        "Murid sebut pecahan pada lima model: 1 daripada 3, 1 daripada 8, 2 daripada 5, 5 daripada 9 dan 7 daripada 10. Kunci 1/3;1/8;2/5;5/9;7/10."
+      ],
+      "closure": "Murid tunjuk pengangka dan penyebut bagi satu kad.",
+      "materials": "Kad gambar, cakera pecahan, jalur petak",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-057",
+      "title": "Tulis Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.1;3.1.2;3.1.3;3.1.4",
+      "scope_reference": "Jilid 2, hlm. 4–5",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tulis Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menulis pecahan wajar dalam angka dan perkataan serta mewakilinya melalui lorekan.",
+      "criteria": "Betul 4 daripada 5 tugasan merangkumi angka, perkataan dan model.",
+      "induction": "Guru tampal dua daripada empat kepingan kertas pada model segi empat.",
+      "activities": [
+        "Guru modelkan satu pertiga dan dua perempat, tulis angka serta perkataan; murid namakan pengangka dan penyebut.",
+        "Pasangan pilih kad 3/5 dan dua pertujuh, tulis bentuk sepadan serta lorek pada jalur sama besar.",
+        "Murid tulis pecahan bagi 1 daripada 6 dan 4 daripada 9 petak, tulis dua perlapan dalam angka dan 5/7 dalam perkataan, lorek 3/10. Guru semak 1/6;4/9;2/8;lima pertujuh;lorekan."
+      ],
+      "closure": "Murid terangkan hubungan bilangan bahagian berlorek dengan pengangka.",
+      "materials": "Kad pecahan, jalur petak, pensel warna",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-058",
+      "title": "Tulis Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.2;3.1.3;3.1.4",
+      "scope_reference": "Jilid 2, hlm. 6",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tulis Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyebut dan menulis pecahan wajar daripada gambar, angka dan perkataan serta melorek model.",
+      "criteria": "Betul 5 daripada 6 tugasan termasuk satu lorekan yang tepat.",
+      "induction": "Guru tunjuk kad 6/9 dan kad perkataan enam persembilan.",
+      "activities": [
+        "Guru bimbing murid menulis 2/3 sebagai dua pertiga dan empat perlima sebagai 4/5; semak ejaan.",
+        "Pasangan bina dua model pecahan daripada petak sama besar dan bertukar kad soalan.",
+        "Murid tulis 1/5 dan 7/10 dalam perkataan; tiga perlapan dan lima persembilan dalam angka; lorek 4/7 dan tulis pecahan bagi 2 daripada 6 petak. Kunci satu perlima;tujuh persepuluh;3/8;5/9;4/7;2/6."
+      ],
+      "closure": "Murid semak sama ada jumlah bahagian model sama dengan penyebut.",
+      "materials": "Kad angka/perkataan, petak pecahan, pensel warna",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-059",
+      "title": "Banding Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.5",
+      "scope_reference": "Jilid 2, hlm. 7–8",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Banding Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua pecahan wajar melalui model bagi penyebut sama dan pecahan unit.",
+      "criteria": "Betul 4 daripada 5 perbandingan dengan alasan model.",
+      "induction": "Guru tunjuk dua jalur sama panjang, 2/5 dan 4/5 berlorek.",
+      "activities": [
+        "Guru banding 2/5 dengan 4/5 dan 3/6 dengan 5/6 melalui jalur sama panjang.",
+        "Pasangan lipat dua jalur kepada 3 dan 4 bahagian sama besar; banding 1/3 dengan 1/4 dan bincang sebab.",
+        "Murid pilih pecahan lebih besar: 2/7 atau 5/7; 4/9 atau 3/9; 1/2 atau 1/6; 1/5 atau 1/8; 6/10 atau 7/10. Kunci 5/7;4/9;1/2;1/5;7/10."
+      ],
+      "closure": "Murid nyatakan mengapa keseluruhan model mesti sama saiz.",
+      "materials": "Jalur pecahan sama panjang, kad perbandingan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-060",
+      "title": "Banding Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.5",
+      "scope_reference": "Jilid 2, hlm. 9",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Banding Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua pecahan wajar berpenyebut sama atau berbeza melalui jalur pecahan.",
+      "criteria": "Betul 4 daripada 5 pilihan serta satu alasan berdasarkan model.",
+      "induction": "Guru tunjuk jalur sama panjang yang dibahagi dua dan sepuluh.",
+      "activities": [
+        "Guru tindihkan jalur 1/2 dan 1/10, kemudian banding 2/3 dengan 5/6.",
+        "Pasangan bina dan banding model 3/8 dengan 3/4 dan 2/6 dengan 4/6.",
+        "Murid pilih nilai lebih besar: 1/8 atau 1/3; 2/4 atau 3/4; 2/5 atau 4/5; 1/2 atau 3/8; 2/3 atau 5/6. Kunci 1/3;3/4;4/5;1/2;5/6."
+      ],
+      "closure": "Murid tunjuk cara membanding pecahan berlainan penyebut tanpa meneka.",
+      "materials": "Kit jalur pecahan, kertas petak",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-061",
+      "title": "Tukar Pecahan Kepada Perpuluhan",
+      "sk": "3.2",
+      "sp": "3.2.1;3.2.2;3.2.3;3.2.4;3.2.5",
+      "scope_reference": "Jilid 2, hlm. 10–11",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tukar Pecahan Kepada Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menukar pecahan persepuluh kepada perpuluhan, menyebut, menulis dan mewakili nilai persepuluh.",
+      "criteria": "Betul 5 daripada 6 tugasan merangkumi bacaan, tulisan, model dan garis nombor.",
+      "induction": "Guru tunjuk satu daripada sepuluh petak berwarna.",
+      "activities": [
+        "Guru padankan 1/10 dengan 0.1; murid baca sifar perpuluhan satu dan kenal titik perpuluhan.",
+        "Pasangan lorek 4/10 dan 9/10, tulis 0.4 dan 0.9 serta letakkan pada garis 0 hingga 1.",
+        "Murid tukar 3/10 dan 7/10; sebut 0.5; tulis sifar perpuluhan dua; lorek 0.6; tanda 0.8 pada garis nombor. Kunci 0.3;0.7;sifar perpuluhan lima;0.2;6 petak;0.8."
+      ],
+      "closure": "Murid terangkan hubungan angka selepas titik dengan bahagian persepuluh.",
+      "materials": "Jalur sepuluh petak, garis nombor, kad perpuluhan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-062",
+      "title": "Tukar Pecahan Kepada Perpuluhan",
+      "sk": "3.2",
+      "sp": "3.2.1;3.2.2;3.2.3;3.2.4;3.2.5",
+      "scope_reference": "Jilid 2, hlm. 12",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tukar Pecahan Kepada Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal perpuluhan hingga satu tempat perpuluhan melalui gambar, bacaan, tulisan dan penukaran pecahan persepuluh.",
+      "criteria": "Betul 5 daripada 6 tugasan dengan padanan model yang tepat.",
+      "induction": "Guru papar model sepuluh petak dan tiga kad perpuluhan.",
+      "activities": [
+        "Guru modelkan cara memperoleh 0.7 daripada tujuh petak daripada sepuluh; murid sebut nilai.",
+        "Pasangan pilih model yang sepadan dengan 0.3 dan 0.8; tukar kepada kad pecahan persepuluh.",
+        "Murid tukar 2/10 dan 9/10 kepada perpuluhan; tulis sifar perpuluhan empat; sebut 0.6; pilih model 5/10 bagi 0.5; lorek 0.1. Kunci 0.2;0.9;0.4;sifar perpuluhan enam;5 petak;1 petak."
+      ],
+      "closure": "Murid semak jawapan menggunakan jalur sepuluh petak.",
+      "materials": "Kad model, jalur petak, kad perpuluhan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-063",
+      "title": "Banding Perpuluhan",
+      "sk": "3.2",
+      "sp": "3.2.6",
+      "scope_reference": "Jilid 2, hlm. 13",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Banding Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membandingkan nilai perpuluhan satu tempat perpuluhan menggunakan model dan garis nombor.",
+      "criteria": "Betul 4 daripada 5 perbandingan termasuk mencari nilai di antara dua perpuluhan.",
+      "induction": "Guru tunjuk 0.2 dan 0.4 pada jalur sepuluh petak.",
+      "activities": [
+        "Guru banding 0.5 dan 0.8 menggunakan jalur sama panjang dan garis nombor.",
+        "Pasangan susun kad 0.3,0.7,0.1,0.9 mengikut tertib; sebut lebih besar atau lebih kecil.",
+        "Murid banding 0.2 dengan 0.6;0.9 dengan 0.4;0.3 dengan 0.5;0.8 dengan 0.7; nyatakan satu nombor di antara 0.4 dan 0.7. Kunci kurang;lebih;kurang;lebih;0.5 atau 0.6."
+      ],
+      "closure": "Murid jelaskan kedudukan nilai lebih besar pada garis nombor.",
+      "materials": "Jalur sepuluh petak, kad perpuluhan, garis nombor",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-065",
+      "title": "Selesaikan",
+      "sk": "3.4",
+      "sp": "3.4.1",
+      "scope_reference": "Jilid 2, hlm. 15–16",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah harian pecahan dan perpuluhan melalui model dan perbandingan nilai.",
+      "criteria": "Betul 3 daripada 4 masalah dengan model atau alasan dan jawapan sesuai.",
+      "induction": "Guru tunjuk kek model yang dibahagi lapan bahagian sama besar.",
+      "activities": [
+        "Guru modelkan empat daripada lapan bahagian kek dan banding 1/4 dengan 1/6 menggunakan jalur.",
+        "Pasangan tentukan perpuluhan bagi enam daripada sepuluh petak berwarna dan banding panjang reben 0.4 m dengan 0.7 m.",
+        "Murid jawab: 5 daripada 8 keping coklat dimakan; banding 1/3 dengan 1/5 daripada kek sama saiz; 9 daripada 10 petak dicat; pilih reben 0.3 m atau 0.8 m yang lebih panjang. Kunci 5/8;1/3;0.9;0.8 m."
+      ],
+      "closure": "Murid jelaskan cara gambar membantu memilih jawapan.",
+      "materials": "Kad situasi, jalur pecahan, model sepuluh petak",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT2-PDP-066",
+      "title": "Selesaikan",
+      "sk": "3.4",
+      "sp": "3.4.1",
+      "scope_reference": "Jilid 2, hlm. 17–18",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah pecahan dan perpuluhan serta memadankan nilai pecahan persepuluh dengan perpuluhan.",
+      "criteria": "Betul 4 daripada 5 tugasan; tunjuk model atau alasan.",
+      "induction": "Guru papar kad pecahan 6/10 dan 0.6.",
+      "activities": [
+        "Guru bimbing murid lukis model bagi 5 daripada 8 bahagian coklat dan bahagian yang belum dimakan.",
+        "Kumpulan tiga orang bermain memori dengan kad 1/10 hingga 9/10 dan perpuluhan sepadan; setiap padanan perlu diterangkan.",
+        "Murid selesaikan: 3 daripada 7 bahagian dicat; 6 daripada 10 petak biru dalam perpuluhan; pilih 0.7 atau 0.4 yang lebih besar; padankan 8/10; bagi dua orang yang masing-masing makan 1/4 kek sama, adakah kek habis? Kunci 3/7;0.6;0.7;0.8;tidak, separuh masih ada melalui model."
+      ],
+      "closure": "Murid jelaskan satu padanan pecahan dan perpuluhan.",
+      "materials": "Kad memori, model kek, jalur petak",
+      "ready": false
+    }
+  ]
+}

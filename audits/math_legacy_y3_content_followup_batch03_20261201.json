@@ -1,0 +1,234 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "GuruBesar_BukuTeks_Matematik_T3_SK_Jilid1.pdf, printed pp.3–26; reopened source and compared actual combined native report (run 46563655530 job 142357126342). Activities and numbers are newly authored examples, not verbatim textbook exercises.",
+  "records": [
+    {
+      "lesson_id": "MT3-PDP-003",
+      "title": "Kenal dan Tulis Nombor",
+      "sk": "1.2",
+      "sp": "1.2.1",
+      "scope_reference": "Jilid 1, hlm. 3",
+      "objective": "Pada akhir PdP, murid dapat menulis nombor hingga 10 000 dalam angka dan perkataan dengan betul.",
+      "criteria": "Betul sekurang-kurangnya 4 daripada 5 penukaran.",
+      "induction": "Guru tunjuk kad 3 006 dan minta murid menyebutnya.",
+      "activities": [
+        "Guru modelkan penulisan 4 052 dalam perkataan serta 'lima ribu tujuh' dalam angka; terangkan sifar di tengah.",
+        "Pasangan bina nombor empat digit menggunakan kad 0,3,6,8 dan tulis kedua-dua bentuk.",
+        "Murid tulis 6 019,9 070,2 304 dalam perkataan serta 'empat ribu lapan' dan 'tujuh ribu dua ratus tiga puluh' dalam angka. Kunci: enam ribu sembilan belas; sembilan ribu tujuh puluh; dua ribu tiga ratus empat; 4 008; 7 230."
+      ],
+      "closure": "Murid semak kedudukan sifar dalam angka dan perkataan.",
+      "materials": "Kad digit, kad perkataan, lembaran",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-004",
+      "title": "Kenal dan Tulis Nombor",
+      "sk": "1.1;1.2",
+      "sp": "1.1.1;1.2.1",
+      "scope_reference": "Jilid 1, hlm. 4",
+      "objective": "Pada akhir PdP, murid dapat membaca, menyebut, memadankan dan menulis nombor hingga 10 000 dalam angka dan perkataan.",
+      "criteria": "Selesaikan 4 daripada 5 tugasan termasuk padanan dan penulisan.",
+      "induction": "Guru papar jadual bilangan pengunjung rekaan.",
+      "activities": [
+        "Guru membaca 1 806 dan menunjukkan kad perkataan sepadan; murid menulis angka daripada sebutan.",
+        "Pasangan padankan kad 2 305,6 040,9 008 dengan perkataan dan bacakan setiap padanan.",
+        "Murid baca 'lima ribu dua puluh'; sebut 7 406; pilih padanan 3 208; tulis 8 015 dalam perkataan; tulis 'sembilan ribu enam puluh dua' dalam angka. Kunci padanan tiga ribu dua ratus lapan, lapan ribu lima belas,9 062."
+      ],
+      "closure": "Murid menyemak satu kad padanan dengan rakan.",
+      "materials": "Kad angka/perkataan, jadual rekaan",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-005",
+      "title": "Kenal dan Tulis Nombor",
+      "sk": "1.1",
+      "sp": "1.1.2(ii)",
+      "scope_reference": "Jilid 1, hlm. 5–6",
+      "objective": "Pada akhir PdP, murid dapat memadankan kumpulan objek atau perwakilan kuantiti dengan nombor hingga 10 000.",
+      "criteria": "Padankan 4 daripada 5 perwakilan dengan angka yang betul.",
+      "induction": "Guru tunjuk 10 keping blok ratus yang membentuk seribu.",
+      "activities": [
+        "Guru bina model 2 430 dengan blok ribu,ratus,puluh dan sa; murid pilih kad sepadan.",
+        "Pasangan gunakan abakus atau blok untuk memadankan 3 080,6 205,9 001; bezakan susunan sifar.",
+        "Murid padankan model 4 ribu 3 ratus 2 puluh 1 sa; 5 ribu 0 ratus 9 puluh 2 sa; 1 ribu 8 ratus 0 puluh 4 sa; 7 ribu 0 ratus 0 puluh 5 sa; 9 ribu 2 ratus 0 puluh 0 sa. Kunci 4 321,5 092,1 804,7 005,9 200."
+      ],
+      "closure": "Murid jelaskan peranan lajur kosong pada abakus.",
+      "materials": "Blok asas sepuluh, abakus, kad model",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-006",
+      "title": "Teroka Nombor",
+      "sk": "1.4",
+      "sp": "1.4.1;1.4.2",
+      "scope_reference": "Jilid 1, hlm. 7–8",
+      "objective": "Pada akhir PdP, murid dapat menyatakan nilai tempat dan nilai digit serta mencerakinkan nombor hingga 10 000.",
+      "criteria": "Betul 4 daripada 5 tugasan nilai tempat, nilai digit dan cerakin.",
+      "induction": "Guru paparkan 6 035 pada carta empat lajur.",
+      "activities": [
+        "Guru modelkan nilai tempat dan digit dalam 4 286 serta dua bentuk cerakin.",
+        "Pasangan pilih kad 5 109 dan 7 650, nyatakan nilai digit yang ditanda lalu cerakinkan.",
+        "Murid nyatakan nilai tempat 8 dalam 3 842; nilai digit 6 dalam 6 205; cerakin nilai digit 7 031; cerakin nilai tempat 2 409; bina angka 8 000+300+4. Kunci ratus;6 000;7 000+30+1;2 ribu+4 ratus+0 puluh+9 sa;8 304."
+      ],
+      "closure": "Murid bezakan nilai tempat dengan nilai digit.",
+      "materials": "Carta nilai tempat, kad digit, abakus",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-007",
+      "title": "Banding Nombor",
+      "sk": "1.1",
+      "sp": "1.1.2(iii)",
+      "scope_reference": "Jilid 1, hlm. 9–10",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua nombor hingga 10 000 berdasarkan bilangan digit dan nilai tempat.",
+      "criteria": "Bandingkan 4 daripada 5 pasangan dengan tepat.",
+      "induction": "Guru papar dua rekod jualan 975 dan 1 205.",
+      "activities": [
+        "Guru banding bilangan digit, kemudian 3 248 dengan 3 284 dari ribu hingga sa.",
+        "Pasangan bina nombor terbesar daripada empat kad digit masing-masing dan bandingkan hasil.",
+        "Murid pilih lebih besar: 998/1 002,4 208/4 280,6 071/6 017; pilih lebih kecil: 8 995/9 005,7 462/7 426. Kunci 1 002,4 280,6 071,8 995,7 426."
+      ],
+      "closure": "Murid terangkan mengapa perbandingan bermula dari nilai tempat tertinggi.",
+      "materials": "Kad digit, carta nilai tempat, garis nombor",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-010",
+      "title": "Anggar Lebih Atau Kurang",
+      "sk": "1.5",
+      "sp": "1.5.1",
+      "scope_reference": "Jilid 1, hlm. 15–16",
+      "objective": "Pada akhir PdP, murid dapat menganggar kuantiti objek dengan menggunakan kuantiti rujukan dan menyatakan lebih daripada, kurang daripada atau lebih kurang.",
+      "criteria": "Berikan anggaran munasabah dan alasan bagi 3 daripada 4 perbandingan.",
+      "induction": "Guru tunjuk bekas rujukan berisi 100 pembilang.",
+      "activities": [
+        "Guru banding bekas sama saiz pada paras separuh, sama dan lebih tinggi daripada kuantiti rujukan; modelkan bahasa anggaran.",
+        "Pasangan menganggar bilangan pembilang dalam bekas A dan B serta panjang reben dengan reben rujukan 100 cm; semak selepas anggaran.",
+        "Murid nyatakan anggaran: bekas sama saiz hampir separuh daripada 1 200 mL (lebih kurang 600 mL); reben hampir dua kali 100 cm (lebih kurang 200 cm); kumpulan lebih kecil daripada 2 400 biji; kumpulan lebih besar daripada 1 000 biji. Semak alasan berdasarkan kuantiti rujukan."
+      ],
+      "closure": "Murid jelaskan bahawa anggaran tidak semestinya nilai tepat.",
+      "materials": "Bekas lutsinar, pembilang, reben, gambar kuantiti",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-011",
+      "title": "Bundar Nombor",
+      "sk": "1.6",
+      "sp": "1.6.1",
+      "scope_reference": "Jilid 1, hlm. 17–18",
+      "objective": "Pada akhir PdP, murid dapat membundarkan nombor hingga 10 000 kepada puluh, ratus dan ribu terdekat.",
+      "criteria": "Betul 4 daripada 5 pembundaran.",
+      "induction": "Guru letakkan kad 1 362 pada garis 1 360 hingga 1 370.",
+      "activities": [
+        "Guru modelkan 1 362 kepada puluh dan 1 350 kepada ratus; bincang titik tengah.",
+        "Pasangan gunakan garis nombor untuk 5 820 dan 4 095 kepada ribu terdekat.",
+        "Murid bundarkan 2 346 kepada puluh; 6 755 kepada puluh; 3 450 kepada ratus; 8 149 kepada ratus; 7 500 kepada ribu. Kunci 2 350,6 760,3 500,8 100,8 000."
+      ],
+      "closure": "Murid sebut peraturan pembundaran pada titik tengah.",
+      "materials": "Garis nombor, kad nombor",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-012",
+      "title": "Bundar Nombor",
+      "sk": "1.6",
+      "sp": "1.6.1",
+      "scope_reference": "Jilid 1, hlm. 19",
+      "objective": "Pada akhir PdP, murid dapat membundarkan nombor kepada puluh, ratus dan ribu terdekat serta mengenal nombor yang menghasilkan nilai pembundaran sama.",
+      "criteria": "Betul 4 daripada 5 tugasan termasuk satu julat nombor.",
+      "induction": "Guru tunjuk rekod bacaan rekaan 1 950 dan 2 034.",
+      "activities": [
+        "Guru modelkan kedua-dua nilai menjadi 2 000 apabila dibundarkan kepada ribu.",
+        "Pasangan lengkapkan jadual puluh,ratus,ribu terdekat bagi 7 302 dan 8 519.",
+        "Murid bundarkan 4 083 kepada puluh,ratus,ribu; 9 499 kepada ribu; senaraikan tiga nombor berlainan yang menjadi 3 000 kepada ribu. Kunci 4 080,4 100,4 000,9 000; sebarang tiga nombor dari 2 500 hingga 3 499."
+      ],
+      "closure": "Murid jelaskan sempadan bawah dan atas bagi nilai pembundaran.",
+      "materials": "Garis nombor, jadual bacaan",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-013",
+      "title": "Pola Nombor",
+      "sk": "1.7",
+      "sp": "1.7.1;1.7.2",
+      "scope_reference": "Jilid 1, hlm. 20–21",
+      "objective": "Pada akhir PdP, murid dapat menyatakan, melengkapkan dan membina pola nombor menaik serta menurun hingga 10 000.",
+      "criteria": "Betul 4 daripada 5 pola termasuk satu pola binaan.",
+      "induction": "Guru tunjuk urutan 1 200,1 205,1 210.",
+      "activities": [
+        "Guru modelkan sela tetap +5 dan −6; murid nyatakan arah.",
+        "Pasangan lengkapkan pola nombor berdasarkan jadual simpanan yang bertambah 1 000 setiap kali.",
+        "Murid lengkapkan 1 726,1 732,__,1 744; 6 945,6 938,__,6 924; 8 500,8 400,__,8 200; 4 070,5 070,__,7 070; bina lima nombor menurun 9 daripada 6 269. Kunci 1 738,6 931,8 300,6 070;6 269,6 260,6 251,6 242,6 233."
+      ],
+      "closure": "Murid jelaskan arah dan sela bagi pola sendiri.",
+      "materials": "Kad pola, jadual simpanan rekaan",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-014",
+      "title": "Selesaikan Masalah",
+      "sk": "1.8",
+      "sp": "1.8.1",
+      "scope_reference": "Jilid 1, hlm. 22–24",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah nombor hingga 10 000 menggunakan jadual nilai tempat, pola dan pembundaran.",
+      "criteria": "Selesaikan 3 daripada 4 masalah dengan langkah atau alasan.",
+      "induction": "Guru papar dua skor permainan 2 605 dan 2 719.",
+      "activities": [
+        "Guru bina jadual nilai tempat untuk menentukan skor lebih kecil dan digit yang sama nilai.",
+        "Pasangan lukis susunan chalet bernombor dengan sela dua dan cari nombor di kedudukan tertentu.",
+        "Murid jawab: skor 4 307/4 370 yang kecil; digit sama nilai dalam 5 082 dan 5 192; nombor chalet keenam jika pertama 1 302 dan sela 2; dua bilangan selain 1 500 yang dibundarkan kepada puluh menjadi 1 500. Kunci 4 307;5 dan 2;1 312; sebarang dua dari 1 495–1 499 atau 1 501–1 504."
+      ],
+      "closure": "Murid terangkan strategi dan semak kewajaran jawapan.",
+      "materials": "Jadual nilai tempat, gambar chalet, garis nombor",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-015",
+      "title": "Selesaikan Masalah Relaks Minda",
+      "sk": "1.1;1.2;1.4;1.6;1.7;1.8",
+      "sp": "1.1.1(i);1.1.2(iii);1.2.1;1.4.1;1.6.1;1.7.2;1.8.1",
+      "scope_reference": "Jilid 1, hlm. 25–26",
+      "objective": "Pada akhir PdP, murid dapat mengukuhkan bacaan, perbandingan, penulisan, nilai tempat, pembundaran, pola dan penyelesaian masalah nombor.",
+      "criteria": "Betul sekurang-kurangnya 5 daripada 7 tugasan merentas kemahiran.",
+      "induction": "Guru tunjuk dam nombor dengan kad cabaran.",
+      "activities": [
+        "Guru modelkan cara bermain dam dan menjawab kad soalan; murid sebut sebab jawapan.",
+        "Kumpulan tiga orang bergilir bermain dam; kad merangkumi bacaan nombor, perbandingan, nilai tempat, pembundaran dan pola.",
+        "Murid baca 'dua ribu empat belas'; banding 998/1 006; tulis 3 208 dalam perkataan; nilai digit 5 dalam 4 529; bundar 998 kepada ribu; lengkapkan 1 320,1 317,__; pilih kutipan paling banyak 1 123/976. Kunci sebutan tepat;1 006;tiga ribu dua ratus lapan;500;1 000;1 314;1 123."
+      ],
+      "closure": "Murid nyatakan kemahiran yang perlu dilatih lagi.",
+      "materials": "Dam nombor, dadu, penanda, kad cabaran",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "ready": false
+    }
+  ],
+  "source_mapping_review": [
+    {
+      "lesson_id": "MT3-PDP-001",
+      "catalogue_sp": "1.1.1(ii);1.1.1(iii)",
+      "book_sp": "1.1.1(i);1.1.1(ii)",
+      "pages": "1",
+      "status": "HOLD"
+    },
+    {
+      "lesson_id": "MT3-PDP-002",
+      "catalogue_sp": "1.1.1(ii);1.1.1(iii)",
+      "book_sp": "1.1.1(i);1.1.1(ii);1.1.1(iii)",
+      "pages": "2",
+      "status": "HOLD"
+    }
+  ],
+  "notes": "005 selected SP is narrower than book pp5–6; retain selected scope. 015 p26 also prints 1.5.1 not in catalogue; mapping remains subject to review. No catalogue edits or approval."
+}

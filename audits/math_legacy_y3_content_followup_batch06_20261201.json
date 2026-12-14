@@ -1,0 +1,255 @@
+{
+  "source_commit": "1ca403698362ceddc850b0ac8f0aab758920bd48",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source": "Reopened actual local GuruBesar_BukuTeks_Matematik_T3_SK_Jilid1.pdf printed pp11–13,87–89,95–114 (PDF index printed+6) via PyMuPDF. Original objective/activities read from actual report.json artifact 15459595530; exact source identities from job 142445928475. New examples independently authored. Preserve selected SK/SP; pages 99–100 and 106–107 include adjacent scope.",
+  "records": [
+    {
+      "lesson_id": "MT3-PDP-008",
+      "title": "Susun dan Bilang Nombor",
+      "sk": "1.1;1.3",
+      "sp": "1.1.2(iv);1.3.1;1.3.2",
+      "scope_reference": "Jilid 1, hlm. 11–13",
+      "expected_original_objective": "Pada akhir PdP, murid dapat membilang nombor hingga 10 000, menyusun sekurang-kurangnya lima nombor mengikut tertib menaik atau menurun, dan melengkapkan urutan nombor yang diberi dengan betul.",
+      "objective": "Pada akhir PdP, murid dapat menyusun nombor hingga 10 000 dalam tertib menaik dan menurun serta melengkapkan urutan dengan selang diberi.",
+      "criteria": "Betul 4 daripada 5 tugasan susunan dan urutan.",
+      "induction": "Guru papar kad bilangan pokok 2 700, 3 100 dan 2 900.",
+      "activities": [
+        "Guru modelkan tertib menaik dan menurun; murid bilang seratus-seratus dari 2 700.",
+        "Pasangan lengkapkan urutan menaik enam-enam, menurun dua-dua dan menaik sepuluh-sepuluh dengan garis nombor.",
+        "Murid susun 4 321,4 123,4 312 menaik; susun 7 001,6 999,7 010 menurun; lengkapkan 5 821,5 827,__; 9 100,9 000,__; 8 930,7 930,__. Kunci 4 123,4 312,4 321;7 010,7 001,6 999;5 833;8 900;6 930."
+      ],
+      "closure": "Murid nyatakan bagaimana menentukan selang dan arah.",
+      "materials": "Kad nombor, garis nombor, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-040",
+      "title": "Pecahan Tak Wajar dan Nombor Bercampur",
+      "sk": "3.1",
+      "sp": "3.1.7",
+      "scope_reference": "Jilid 1, hlm. 87–89",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Pecahan Tak Wajar dan Nombor Bercampur berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal, menyebut dan memadankan pecahan tak wajar dengan nombor bercampur melalui model.",
+      "criteria": "Betul 4 daripada 5 padanan dan sebutan.",
+      "induction": "Guru tunjuk satu pai penuh dan dua perempat pai kedua.",
+      "activities": [
+        "Guru bina model 6/4 dan 1 2/4; murid kenal nombor bulat, pengangka dan penyebut.",
+        "Pasangan bina model 7/5 dan 2 1/3; padankan bentuk angka dengan gambar.",
+        "Murid pilih pecahan tak wajar antara 3/5 dan 5/5; sebut 8/3 dan 2 1/4; padankan 7/4 dengan 1 3/4; padankan 2 2/5 dengan 12/5."
+      ],
+      "closure": "Murid jelaskan mengapa 5/5 ialah pecahan tak wajar.",
+      "materials": "Kit pecahan, jalur kertas, kad angka",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-044",
+      "title": "Tolak Pecahan",
+      "sk": "3.1",
+      "sp": "3.1.6",
+      "scope_reference": "Jilid 1, hlm. 95",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tolak Pecahan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menolak dua pecahan wajar berpenyebut sama atau berkaitan termasuk ayat matematik beranu.",
+      "criteria": "Betul 4 daripada 5 pengiraan dalam bentuk termudah.",
+      "induction": "Guru tunjuk 9/10 jalur berwarna, keluarkan 1/5.",
+      "activities": [
+        "Guru modelkan 9/10−1/5 dan 3/5−1/2 menggunakan pecahan setara.",
+        "Pasangan kira 5/6−1/3 dan 7/8−1/4; cari anu bagi 7/10−?=3/10.",
+        "Murid jawab 7/9−2/9;7/8−1/2;5/6−1/3;4/5−1/10;9/10−?=3/10. Kunci 5/9;3/8;1/2;7/10;3/5."
+      ],
+      "closure": "Murid semak satu jawapan melalui tambah.",
+      "materials": "Jalur pecahan, kad pecahan setara",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-045",
+      "title": "Kenal Pecahan Perseratus dan Perpuluhan",
+      "sk": "3.1;3.2;3.4",
+      "sp": "3.1.4;3.2.1;3.2.2;3.4.1",
+      "scope_reference": "Jilid 1, hlm. 96–97",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Pecahan Perseratus dan Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menamakan, menulis dan mewakili pecahan perseratus serta perpuluhan hingga dua tempat perpuluhan.",
+      "criteria": "Betul 5 daripada 6 tugasan termasuk bacaan nilai sifar di tempat persepuluh.",
+      "induction": "Guru papar grid jubin 100 petak dengan 14 petak biru.",
+      "activities": [
+        "Guru modelkan 14/100=0.14 dan 4/100=0.04; murid sebut setiap digit selepas titik.",
+        "Pasangan lorek 23/100 dan 0.08, tulis pecahan dan perpuluhan serta semak carta nilai tempat.",
+        "Murid tulis 7/100 dan 42/100 dalam perpuluhan; tulis 0.31 dalam pecahan; sebut 0.09; lorek 0.26 dan nyatakan bilangan petak. Kunci 0.07;0.42;31/100;sifar perpuluhan sifar sembilan;26 petak;26."
+      ],
+      "closure": "Murid jelaskan beza 0.4 dengan 0.04.",
+      "materials": "Grid 100 petak, carta nilai tempat, pensel warna",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-046",
+      "title": "Kenal Pecahan Perseratus dan Perpuluhan",
+      "sk": "3.1;3.2;3.4",
+      "sp": "3.1.4;3.2.1;3.2.2;3.4.1",
+      "scope_reference": "Jilid 1, hlm. 98–99",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Pecahan Perseratus dan Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat memadankan pecahan perseratus dengan perpuluhan, membaca nilai dan membetulkan padanan yang salah.",
+      "criteria": "Betul 5 daripada 6 tugasan.",
+      "induction": "Guru tunjuk 0.05 dan 50/100; murid semak sama ada sepadan.",
+      "activities": [
+        "Guru semak model 5/100=0.05 dan 50/100=0.50; tegaskan kedudukan digit.",
+        "Pasangan bina kad padanan gambar, pecahan dan perpuluhan untuk 18/100 dan 67/100.",
+        "Murid tukar 9/100,65/100; tulis 0.24 dalam pecahan; sebut 0.18; betulkan 10/100=1.0; lorek 0.37. Kunci 0.09;0.65;24/100;sifar perpuluhan satu lapan;0.10;37 petak."
+      ],
+      "closure": "Murid jelaskan nilai 0.1 bersamaan 0.10.",
+      "materials": "Grid 100 petak, kad padanan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-047",
+      "title": "Banding Perpuluhan",
+      "sk": "3.2",
+      "sp": "3.2.3",
+      "scope_reference": "Jilid 1, hlm. 99–100",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Banding Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membandingkan dua perpuluhan hingga dua tempat perpuluhan melalui nilai tempat dan garis nombor.",
+      "criteria": "Betul 4 daripada 5 perbandingan dengan alasan.",
+      "induction": "Guru paparkan 0.45 kg dan 0.2 kg pada kad.",
+      "activities": [
+        "Guru bimbing perbandingan 0.45 dengan 0.20 melalui nilai tempat.",
+        "Pasangan susun 0.08,0.11,0.52 dan 0.8 pada garis nombor; bincang persamaan 0.5 dan 0.50.",
+        "Murid pilih nilai lebih besar: 0.03/0.07;0.9/0.12;0.41/0.45;0.25/0.8; banding 0.6 dan 0.60. Kunci 0.07;0.9;0.45;0.8;sama."
+      ],
+      "closure": "Murid terangkan mengapa bilangan digit bukan penentu nilai.",
+      "materials": "Carta nilai tempat, garis nombor",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-048",
+      "title": "Tambah Perpuluhan",
+      "sk": "3.2",
+      "sp": "3.2.4",
+      "scope_reference": "Jilid 1, hlm. 100–101",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tambah Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menambah dua perpuluhan hingga dua tempat perpuluhan termasuk pengumpulan semula dan anu.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan titik perpuluhan selajur.",
+      "induction": "Guru tunjuk dua jalur panjang 0.3 m dan 0.5 m.",
+      "activities": [
+        "Guru modelkan 0.25+0.4 dan 0.45+0.36 melalui bentuk lazim.",
+        "Pasangan jumlahkan 0.18+0.57 dan cari anu dalam 0.2+?=0.91; semak dengan tolak.",
+        "Murid kira 0.12+0.7;0.36+0.43;0.58+0.29;0.09+0.6;0.35+?=0.81. Kunci 0.82;0.79;0.87;0.69;0.46."
+      ],
+      "closure": "Murid semak satu jumlah dengan operasi songsang.",
+      "materials": "Carta nilai tempat, grid perseratus, papan mini",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-049",
+      "title": "Tolak Perpuluhan",
+      "sk": "3.2",
+      "sp": "3.2.5",
+      "scope_reference": "Jilid 1, hlm. 102–103",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Tolak Perpuluhan berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menolak dua perpuluhan hingga dua tempat perpuluhan termasuk pengumpulan semula dan anu.",
+      "criteria": "Betul 4 daripada 5 pengiraan dengan susunan digit tepat.",
+      "induction": "Guru tunjuk model 0.7 m dipotong 0.2 m.",
+      "activities": [
+        "Guru modelkan 0.54−0.28 dan 0.6−0.13; tulis 0.60 untuk membantu bentuk lazim.",
+        "Pasangan kira 0.83−0.46 dan cari anu dalam 0.95−?=0.52.",
+        "Murid jawab 0.78−0.32;0.8−0.27;0.64−0.19;0.97−0.6;0.82−?=0.35. Kunci 0.46;0.53;0.45;0.37;0.47."
+      ],
+      "closure": "Murid semak beza dengan tambah.",
+      "materials": "Grid 100 petak, carta nilai tempat",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-050",
+      "title": "Kenal Peratus",
+      "sk": "3.1;3.3;3.4",
+      "sp": "3.1.4;3.3.1;3.3.2;3.3.3;3.3.4;3.4.2;3.4.3",
+      "scope_reference": "Jilid 1, hlm. 104–105",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Peratus berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mengenal simbol peratus, menyebut, menulis dan mewakili peratus serta menukar antara peratus, pecahan perseratus dan perpuluhan.",
+      "criteria": "Betul 5 daripada 6 tugasan.",
+      "induction": "Guru papar markah ujian rekaan 74 daripada 100.",
+      "activities": [
+        "Guru modelkan 26/100=26%=0.26; murid sebut dan tulis simbol peratus.",
+        "Pasangan lorek 42% dan 15% pada grid seratus; tulis pecahan dan perpuluhan sepadan.",
+        "Murid sebut 64%; tulis empat puluh tujuh peratus; tukar 35/100 kepada peratus; tukar 8% kepada pecahan; tukar 0.69 kepada peratus; lorek 12%. Kunci 64%;47%;35%;8/100;69%;12 petak."
+      ],
+      "closure": "Murid nyatakan maksud peratus daripada seratus.",
+      "materials": "Grid seratus, kad simbol, pensel warna",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-051",
+      "title": "Kenal Peratus - Projek Ria",
+      "sk": "3.1;3.2;3.3;3.4",
+      "sp": "3.1.4;3.2.2;3.3.3;3.4.2;3.4.3",
+      "scope_reference": "Jilid 1, hlm. 106–107",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Kenal Peratus - Projek Ria berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat membina corak grid seratus dan mewakili bahagian berwarna dalam pecahan, perpuluhan serta peratus.",
+      "criteria": "Hasilkan satu corak dengan bilangan petak tepat dan tiga notasi sepadan; betul 3 daripada 4 padanan.",
+      "induction": "Guru tunjuk corak 10×10 dengan 40 petak diwarnakan.",
+      "activities": [
+        "Guru tunjuk cara membina grid dalam perisian atau atas kertas; wakilkan 40/100=0.40=40%.",
+        "Pasangan reka corak menggunakan 27 atau 54 petak berwarna dan label ketiga-tiga bentuk.",
+        "Murid lengkapkan 8%=0.08;0.69=69%;13/100=13%;0.4=40%. Guru semak corak individu, bilangan petak dan label."
+      ],
+      "closure": "Murid pamerkan corak dan terangkan persamaan tiga nilai.",
+      "materials": "Komputer atau grid kertas 10×10, pensel warna",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-052",
+      "title": "Reka Cerita",
+      "sk": "3.5",
+      "sp": "3.5.1",
+      "scope_reference": "Jilid 1, hlm. 108–109",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Reka Cerita berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat mereka cerita matematik bagi tambah dan tolak pecahan, perpuluhan serta peratus.",
+      "criteria": "Betul 3 daripada 4 cerita dengan kuantiti, operasi dan unit sesuai.",
+      "induction": "Guru tunjuk dua bahan berjisim 1/4 kg dan 1/2 kg.",
+      "activities": [
+        "Guru modelkan cerita 1/4+1/2=3/4 kg dan 0.6−0.25=0.35 L.",
+        "Pasangan pilih kad ayat matematik dan bina cerita yang menggunakan semua nilai.",
+        "Murid reka cerita bagi 1/3+1/6=1/2 m;3/4−1/4=1/2 kg;0.25+0.4=0.65 L;63/100=63%. Guru terima cerita logik yang sepadan."
+      ],
+      "closure": "Murid bacakan satu cerita, rakan mengenal ayat matematik.",
+      "materials": "Kad ayat matematik, gambar bahan, jalur pecahan",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-053",
+      "title": "Selesaikan Masalah",
+      "sk": "3.5",
+      "sp": "3.5.2",
+      "scope_reference": "Jilid 1, hlm. 110–111",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah tambah dan tolak pecahan berpenyebut berkaitan melalui model atau pecahan setara.",
+      "criteria": "Betul 3 daripada 4 masalah dengan langkah dan unit.",
+      "induction": "Guru tunjuk jalur 1/4 m dan 1/2 m.",
+      "activities": [
+        "Guru modelkan campuran 1/4 kg dan 1/2 kg menggunakan jalur pecahan.",
+        "Pasangan kira baki kain bagi keperluan 9/10 m dan kain sedia ada 2/5 m.",
+        "Murid jawab: 1/3 L+1/6 L;7/8 m−1/4 m;3/5 kg+1/10 kg;5/6 m−1/3 m. Kunci 1/2 L;5/8 m;7/10 kg;1/2 m."
+      ],
+      "closure": "Murid semak hasil dengan operasi songsang.",
+      "materials": "Jalur pecahan, kad masalah, model bar",
+      "ready": false
+    },
+    {
+      "lesson_id": "MT3-PDP-054",
+      "title": "Selesaikan Masalah",
+      "sk": "3.4;3.5",
+      "sp": "3.4.1;3.4.2;3.4.3;3.5.2",
+      "scope_reference": "Jilid 1, hlm. 112–114",
+      "expected_original_objective": "Pada akhir pembelajaran, murid dapat menunjukkan penguasaan berkaitan Selesaikan Masalah berdasarkan Standard Pembelajaran yang dipilih.",
+      "objective": "Pada akhir PdP, murid dapat menyelesaikan masalah perpuluhan, pecahan dan peratus serta memadankan tiga perwakilan nilai.",
+      "criteria": "Betul 4 daripada 5 masalah dan tiga padanan nilai.",
+      "induction": "Guru papar kad 45/100,0.45 dan 45%.",
+      "activities": [
+        "Guru modelkan beza 0.9−0.55 kg dan jumlah 0.17+0.38 m.",
+        "Kumpulan bermain padanan tiga kad pecahan, perpuluhan dan peratus bagi 12,40 dan 75 perseratus.",
+        "Murid jawab beza 0.85−0.29 kg;jumlah 0.24+0.5 m;1/4+3/8;daripada 100 ahli, 38 perempuan, peratus lelaki;30% dalam perpuluhan. Kunci 0.56 kg;0.74 m;5/8;62%;0.30."
+      ],
+      "closure": "Murid jelaskan strategi memilih operasi atau menukar perwakilan.",
+      "materials": "Kad padanan, model bar, grid seratus",
+      "ready": false
+    }
+  ]
+}
