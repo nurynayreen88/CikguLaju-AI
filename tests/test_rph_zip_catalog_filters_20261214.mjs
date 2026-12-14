@@ -24,7 +24,7 @@ test('SK choices cascade and stale selections clear',()=>{
  const [stream,curriculum,year,subject,status,result]=setup();
  assert.ok(curriculum.disabled&&year.disabled&&subject.disabled);
  stream.choose('perdana'); assert.deepEqual(opts(curriculum),['','KSSR','KP2027']);
- curriculum.choose('KSSR'); assert.deepEqual(opts(year),['','2','3','4','5','6']);
+ curriculum.choose('KSSR'); assert.deepEqual(opts(year),['','2','3','4','5','6','gabungan']);
  year.choose('2'); assert.deepEqual(opts(subject),['','Bahasa Arab SK','Bahasa Cina SK','Matematik SK']);
  subject.choose('Bahasa Cina SK'); assert.equal(result.hidden,false);
  assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
@@ -93,4 +93,15 @@ test('RBT ZIP is selected separately for SK Years 4 to 6',()=>{
   assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/RBT');
   assert.match(result.children[0].children[1].textContent,/32 RPH Word/);
  }
+});
+
+test('Combined RBT and PSV are two distinct SK offers with fixed pack IDs',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');year.choose('gabungan');
+ subject.choose('Reka Bentuk dan Teknologi SK');
+ assert.equal(result.children[0].dataset.partnerPack,'kssr/4/RBT_ALL');
+ assert.match(result.children[0].children[1].textContent,/96 RPH Word/);
+ subject.choose('Pendidikan Seni Visual SK');
+ assert.equal(result.children[0].dataset.partnerPack,'kssr/2/PSV_ALL');
+ assert.match(result.children[0].children[1].textContent,/210 RPH Word/);
 });
