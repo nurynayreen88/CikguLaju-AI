@@ -1,0 +1,21 @@
+name: Set ZIP RPH main menu QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'web_v1_static_preview/index.html'
+      - 'tools/run_web_v1_preview.py'
+      - 'tests/test_rph_zip_main_menu_20261214.py'
+      - '.github/workflows/set-zip-rph-main-menu-qa.yml'
+permissions:
+  contents: read
+jobs:
+  preview-menu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_rph_zip_main_menu_20261214.py' -v
