@@ -8,6 +8,7 @@ const start=html.indexOf('<section id="view-admin"');
 const end=html.indexOf('<dialog id="menu-access-notice"',start);
 const markup=html.slice(start,end);
 assert.ok(start>html.indexOf('<div class="app-main">'));
+assert.match(html,/const webViews=new Map\(\[[^\n]+\["admin","view-admin"\]/);
 assert.match(menu,/<a id="web-admin-tab"[^>]+ hidden href="\/menu\/pusat-admin"[^>]*>[\s\S]+?id="admin-notify-count"/);
 assert.ok(menu.indexOf('id="web-admin-tab"')<menu.indexOf('id="sidebar-more"'));
 assert.match(markup,/<div id="web-admin-top"[^>]+ hidden>/);
@@ -17,6 +18,27 @@ assert.match(markup,/id="admin-pay-pane-rakan"[^>]+role="tabpanel"[^>]+>\s*<sect
 assert.match(markup,/id="admin-pay-pane-zip"[^>]+role="tabpanel"[^>]+ hidden>\s*<section id="admin-transisi-orders"/);
 assert.match(markup,/id="admin-operations"|id="admin-management-heading"/);
 assert.match(chat,/if\(view\?\.hidden\)tab\.click\(\);[\s\S]*?disclosure\)disclosure\.open=true;\s*await openThread/);
+const viewMap=html.match(/const webViews=new Map\([^\n]+/)[0];
+const navigation=html.match(/function canActivateWebView[\s\S]+?(?=const lockedMenuLabels)/)[0];
+function browserHarness(isAdmin){
+ const views=new Map(),history=[];
+ const get=id=>{if(!views.has(id))views.set(id,{hidden:true});return views.get(id);};
+ const createLink=(name,path,hidden)=>({hidden,dataset:{webView:name,pageTitle:name},
+  getAttribute:()=>path,setAttribute(){},removeAttribute(){},classList:{toggle(){}}});
+ const guide=createLink("guide","/menu/panduan",false);
+ const link=createLink("admin","/menu/pusat-admin",!isAdmin);
+ const webViewButtons=[guide,link],webViewLinks=new Map(webViewButtons.map(b=>[b.dataset.webView,b]));
+ const b={document:{getElementById:get},location:{pathname:"/menu/panduan"},sidebarMore:{contains(){return false;}},
+  history:{pushState(_x,_y,p){history.push(p);}},webViewButtons,webViewLinks,workspacePanel:{hidden:false},restoreRphEditor(){},window:{}};
+ vm.runInNewContext(viewMap+"\n"+navigation+"\nthis.switchView=showWebView;",b);
+ assert.equal(b.switchView("admin"),isAdmin);
+ assert.equal(get("view-admin").hidden,!isAdmin);
+ assert.deepEqual(history,isAdmin?["/menu/pusat-admin"]:[]);
+ assert.equal(b.switchView("guide"),true);
+ assert.equal(get("view-admin").hidden,true);
+}
+browserHarness(true);
+browserHarness(false);
 const duplicates=[...markup.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(duplicates.length,new Set(duplicates).size);
 
