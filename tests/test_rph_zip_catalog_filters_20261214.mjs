@@ -84,3 +84,13 @@ test('Bahasa Arab Tahun 2, 3, 5 and 6 have separate 60-Word selections',()=>{
   assert.match(result.children[0].children[1].textContent,/60 RPH Word/);
  }
 });
+
+test('RBT ZIP is selected separately for SK Years 4 to 6',()=>{
+ const [stream,curriculum,year,subject,,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');
+ for(const y of ['4','5','6']){
+  year.choose(y);subject.choose('Reka Bentuk dan Teknologi SK');
+  assert.equal(result.children[0].dataset.partnerPack,'kssr/'+y+'/RBT');
+  assert.match(result.children[0].children[1].textContent,/32 RPH Word/);
+ }
+});
