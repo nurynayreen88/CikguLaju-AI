@@ -1,0 +1,37 @@
+name: Science 70 owner practice 5P draft print QA
+on:
+  pull_request:
+    branches: [production/cikgulaju-web-20261105]
+    paths:
+      - 'audits/rph_science_*owner_practice*20261129.json'
+      - 'tools/audit_science_70_owner_practice_print_20261129.py'
+      - '.github/workflows/science-owner-practice-70-print.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  practice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 3787985ab714bfc3ef30aa9eb87d810f7e72173a
+          path: owner_source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install reportlab pymupdf pillow openpyxl python-docx pypdf fonttools
+      - run: sudo apt-get update && sudo apt-get install -y libreoffice-writer
+      - run: python tools/audit_science_owner_target_283_crosswalk_20261129.py owner_source qa_owner_283
+      - run: PYTHONPATH=. python tools/audit_science_70_owner_practice_print_20261129.py qa_owner_283/crosswalk.json qa_practice70
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: science-owner-practice-70-print
+          path: qa_practice70/
+          retention-days: 7

@@ -1,0 +1,255 @@
+{
+  "status": "PROPOSED_RESOLUTION_NOT_APPROVED",
+  "source_commit": "3787985ab714bfc3ef30aa9eb87d810f7e72173a",
+  "records": [
+    {
+      "year": 2,
+      "master_slot": "019",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "legacy_id": "SCI-Y2-PDP-051",
+      "proposed_title": "Perbezaan tumbesaran antara individu",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Mengitlak tumbesaran berbeza antara individu berdasarkan perbandingan data.",
+      "criterion": "Murid membandingkan dua pasangan data tinggi atau berat pada usia yang sama dan membuat satu rumusan tepat.",
+      "closure": "Murid nyatakan rumusan tanpa membuat perbandingan peribadi; guru semak dua bukti.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "030",
+      "sp_codes": [
+        "4.1.5"
+      ],
+      "legacy_id": "SCI-Y2-PDP-005",
+      "proposed_title": "Haiwan — Merekod perubahan tumbesaran haiwan dengan memerhati kitar hidup haiwan.",
+      "kind": "SAME_SP_SCOPE_PROPOSAL",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Merekod perubahan tumbesaran haiwan berdasarkan pemerhatian siri gambar kitar hidup.",
+      "criterion": "Murid menyusun empat peringkat kitar hidup rama-rama dan merekod perubahan rupa pada sekurang-kurangnya tiga peringkat dengan tepat.",
+      "closure": "Murid menyatakan satu perubahan yang diperhatikan; guru semak rekod terhadap kriteria kejayaan.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "041",
+      "sp_codes": [
+        "3.3.2"
+      ],
+      "legacy_id": "SCI-Y3-PDP-045",
+      "proposed_title": "Urutan aliran makanan semasa pencernaan",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Membuat urutan aliran makanan melalui saluran pencernaan manusia.",
+      "criterion": "Murid menyusun lima bahagian utama laluan makanan daripada mulut hingga dubur dengan betul dan menerangkan arah aliran.",
+      "closure": "Murid sebut urutan utama; guru semak laluan pada rajah.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "056",
+      "sp_codes": [
+        "5.1.2"
+      ],
+      "legacy_id": "SCI-Y3-PDP-036",
+      "proposed_title": "Kepentingan pembiakan tumbuhan kepada hidupan",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Menaakul tiga kepentingan pembiakan tumbuhan kepada hidupan.",
+      "criterion": "Murid memberi tiga kepentingan dengan alasan atau contoh hubungan tumbuhan dengan hidupan.",
+      "closure": "Murid nyatakan satu kepentingan beserta alasan; guru semak rumusan.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "058",
+      "sp_codes": [
+        "5.1.3"
+      ],
+      "legacy_id": "SCI-Y3-PDP-037",
+      "proposed_title": "Projek pembiakan tumbuhan melalui pelbagai cara",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Mengitlak bahawa satu jenis tumbuhan boleh membiak melalui lebih daripada satu cara berdasarkan projek.",
+      "criterion": "Murid menyediakan dua kaedah pembiakan tumbuhan yang sama, merekod pemerhatian bertarikh dan membuat rumusan selepas bukti pertumbuhan diperoleh.",
+      "closure": "Murid nyatakan langkah penjagaan seterusnya; guru rekod PBD awal dan tangguhkan rumusan akhir sehingga bukti tersedia.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "065",
+      "sp_codes": [
+        "6.1.3"
+      ],
+      "legacy_id": "SCI-Y3-PDP-040",
+      "proposed_title": "Anggaran luas permukaan tidak sekata",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Menganggar luas dua permukaan tidak sekata menggunakan petak 1 cm × 1 cm.",
+      "criterion": "Murid menunjukkan kaedah kiraan petak penuh dan bahagian petak bagi dua bentuk serta mencatat anggaran dalam cm².",
+      "closure": "Murid nyatakan mengapa luas tidak sekata ialah anggaran; guru semak unit.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "067",
+      "sp_codes": [
+        "6.1.4"
+      ],
+      "legacy_id": "SCI-Y3-PDP-041",
+      "proposed_title": "Isi padu kotak lohong menggunakan kubus unit",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Mengukur isi padu dua kotak lohong menggunakan kubus 1 cm × 1 cm × 1 cm.",
+      "criterion": "Murid mengisi dua kotak berdimensi integer sentimeter tanpa ruang kosong, mengira kubus dan mencatat isi padu dalam cm³.",
+      "closure": "Murid nyatakan hubungan satu kubus unit dengan 1 cm³.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "075",
+      "sp_codes": [
+        "7.1.2"
+      ],
+      "legacy_id": "SCI-Y3-PDP-043",
+      "proposed_title": "Hubungan timbul dan tenggelam dengan ketumpatan",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Menghubung kait kedudukan objek yang timbul atau tenggelam dalam air dengan ketumpatan purata objek.",
+      "criterion": "Murid merekod empat pemerhatian dan membuat sekurang-kurangnya tiga padanan tepat antara kedudukan objek dengan ketumpatan relatif kepada air.",
+      "closure": "Murid rumus hubungan kedudukan dan ketumpatan, bukan berat semata-mata.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "082",
+      "sp_codes": [
+        "8.1.2"
+      ],
+      "legacy_id": "SCI-Y3-PDP-002",
+      "proposed_title": "Menerangkan bahan yang berasid, beralkali dan neutral dari aspek rasa dan sentuhan dengan menguji beberapa contoh bahan.",
+      "kind": "SAME_SP_SCOPE_PROPOSAL",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Memerihalkan deskripsi rasa dan sentuhan daripada data rujukan bagi contoh bahan berasid, beralkali dan neutral, serta mengenal pasti batas kaedah tersebut.",
+      "criterion": "Murid melengkapkan sekurang-kurangnya empat daripada lima padanan berdasarkan data rujukan dan keputusan penunjuk, serta menyatakan dua langkah keselamatan.",
+      "closure": "Guru semak dua peraturan keselamatan dan tegaskan penunjuk ialah kaedah pengelasan, bukan rasa atau sentuhan.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "089",
+      "sp_codes": [
+        "9.1.2"
+      ],
+      "legacy_id": "SCI-Y3-PDP-020",
+      "proposed_title": "Suhu planet dalam Sistem Suria",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Mengitlak pola suhu planet berdasarkan data dan urutan planet dari Matahari.",
+      "criterion": "Murid menyusun kad lapan planet, mengenal pasti kecenderungan umum suhu dan menerangkan bahawa Zuhrah ialah pengecualian penting berdasarkan data.",
+      "closure": "Murid rumus pola serta satu pengecualian; guru semak jawapan.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "master_slot": "091",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "legacy_id": "SCI-Y3-PDP-021",
+      "proposed_title": "Planet beredar mengelilingi Matahari mengikut orbit",
+      "kind": "CODE_PRESERVING_TITLE_REPAIR",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Memerihalkan peredaran planet mengelilingi Matahari mengikut orbit.",
+      "criterion": "Murid melakar Matahari dan sekurang-kurangnya tiga laluan orbit serta menerangkan bahawa planet beredar mengelilinginya.",
+      "closure": "Murid rumus peredaran planet mengikut orbit; guru semak lakaran.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 4,
+      "master_slot": "071",
+      "sp_codes": [
+        "8.2.1"
+      ],
+      "legacy_id": "SCI-Y4-PDP-048",
+      "proposed_title": "Bahan — Memerihalkan sifat bahan dengan menjalankan aktiviti.",
+      "kind": "SAME_SP_SCOPE_PROPOSAL",
+      "proposal_blob": "389bd5fff7a94e7de24fea71c647555af1b2d4f0",
+      "overlay_blob": "e8f905f9fd0c05cd1e6204468c9645452bbe59d9",
+      "objective": "Memerihalkan sifat bahan berdasarkan ujian serapan air, penembusan cahaya dan kekenyalan yang selamat.",
+      "criterion": "Murid merekod sekurang-kurangnya empat daripada lima pemerhatian dengan tepat dan memadankan dua sifat dengan kegunaan objek.",
+      "closure": "Murid menyatakan satu sifat dan bukti ujian; guru semak kriteria kejayaan.",
+      "requires_source_review": true,
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    }
+  ],
+  "unresolved": [
+    {
+      "year": 2,
+      "master_slot": "091",
+      "sp_codes": [
+        "10.1.6"
+      ],
+      "legacy_id": "SCI-Y2-PDP-048",
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "092",
+      "sp_codes": [
+        "10.1.6"
+      ],
+      "legacy_id": null,
+      "ready": false
+    }
+  ],
+  "policy": "Retain original source identity and 12 prior content proposals; this is not academic signoff or release."
+}

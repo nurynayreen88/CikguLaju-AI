@@ -1,0 +1,689 @@
+{
+  "status": "DRAFT_EMBEDDED_PBD_NOT_APPROVED",
+  "capacity_source_run": 46209973018,
+  "capacity_artifact": 15289716459,
+  "master_crosswalk_run": 46206457760,
+  "policy": "These are short follow-up assessment inserts within the same 30-minute session, NOT an additional full RPH or mandatory second print. Proposed 23 minutes main + 7 minutes PBD includes teacher review; subject to actual classroom timing and pedagogical verification. Do not discard full ordinary/5P draft; retain as alternative standalone activity if a teacher allocates separate time. Evidence applies only to the named SP. No production changes.",
+  "records": [
+    {
+      "year": 2,
+      "window": "M01",
+      "primary_slot": "001",
+      "practice_slot": "002",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "title": "Pemerhatian bahan",
+      "activity": "Guru beri satu objek tambahan; murid catat dua ciri yang dapat diperhatikan menggunakan deria sesuai.",
+      "evidence": "Dua ciri sebenar dan satu deria sesuai.",
+      "bbm": "Kad catatan dua ruang",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M02",
+      "primary_slot": "004",
+      "practice_slot": "005",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "title": "Ukuran susulan",
+      "activity": "Murid ukur satu objek tambahan bermula pada tanda sifar, kemudian bandingkan dengan ukuran asal.",
+      "evidence": "Satu ukuran dalam cm dan satu perbandingan tepat.",
+      "bbm": "Pembaris dan kad objek",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M02",
+      "primary_slot": "007",
+      "practice_slot": "008",
+      "sp_codes": [
+        "1.2.1"
+      ],
+      "title": "Pilih dan guna alat",
+      "activity": "Murid pilih satu alat bagi tugasan baharu dan tunjuk cara menggunakannya.",
+      "evidence": "Alat sesuai dan satu teknik betul.",
+      "bbm": "Kad tugasan, alat yang telah tersedia",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M04",
+      "primary_slot": "014",
+      "practice_slot": "015",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "title": "Semakan peraturan",
+      "activity": "Murid pilih perlakuan selamat daripada dua gambar dan betulkan satu perlakuan salah.",
+      "evidence": "Dua pilihan dan satu pembetulan tepat.",
+      "bbm": "Dua kad situasi",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M05",
+      "primary_slot": "017",
+      "practice_slot": "018",
+      "sp_codes": [
+        "3.1.2"
+      ],
+      "title": "Tumbesaran",
+      "activity": "Murid banding dua rekod usia watak rekaan; nyatakan perubahan saiz, tinggi dan berat.",
+      "evidence": "Tiga perubahan berdasarkan rekod.",
+      "bbm": "Kad rekod rekaan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M07",
+      "primary_slot": "021",
+      "practice_slot": "022",
+      "sp_codes": [
+        "3.1.5"
+      ],
+      "title": "Contoh ciri diwarisi",
+      "activity": "Murid label tiga contoh ciri fizikal pada watak rekaan tanpa membuat kesimpulan pertalian keluarga.",
+      "evidence": "Tiga contoh tepat.",
+      "bbm": "Ilustrasi watak rekaan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M09",
+      "primary_slot": "027",
+      "practice_slot": "028",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "title": "Telur banyak atau sedikit",
+      "activity": "Murid kelaskan dua kad haiwan berdasarkan bilangan telur pada kad fakta dan beri satu alasan.",
+      "evidence": "Dua pengelasan dan alasan berdasarkan data.",
+      "bbm": "Kad fakta bilangan telur",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M11",
+      "primary_slot": "031",
+      "practice_slot": "032",
+      "sp_codes": [
+        "4.1.6"
+      ],
+      "title": "Anak dan induk",
+      "activity": "Murid asingkan dua pasangan baharu kepada menyerupai atau tidak menyerupai induk; sebut satu perbezaan bentuk.",
+      "evidence": "Dua pengelasan dan satu ciri tepat.",
+      "bbm": "Dua pasangan foto berlabel",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M12",
+      "primary_slot": "034",
+      "practice_slot": "035",
+      "sp_codes": [
+        "5.1.1"
+      ],
+      "title": "Kepentingan tumbuhan",
+      "activity": "Murid pilih satu contoh tumbuhan membantu manusia dan satu contoh membantu haiwan daripada kad situasi.",
+      "evidence": "Dua kepentingan yang tepat.",
+      "bbm": "Kad gambar situasi",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M17",
+      "primary_slot": "044",
+      "practice_slot": "045",
+      "sp_codes": [
+        "6.1.2"
+      ],
+      "title": "Terang dan gelap",
+      "activity": "Dengan merujuk pemerhatian sesi utama, murid banding kemampuan melihat bentuk pada kedua-dua keadaan dan beri sebab.",
+      "evidence": "Satu perbandingan berasaskan pemerhatian dan satu alasan.",
+      "bbm": "Rekod pemerhatian utama",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M23",
+      "primary_slot": "051",
+      "practice_slot": "052",
+      "sp_codes": [
+        "7.1.1"
+      ],
+      "title": "Komponen litar",
+      "activity": "Murid label sel kering, mentol dan suis pada rajah baharu.",
+      "evidence": "Tiga label tepat.",
+      "bbm": "Rajah litar",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M27",
+      "primary_slot": "061",
+      "practice_slot": "062",
+      "sp_codes": [
+        "8.1.1"
+      ],
+      "title": "Kaedah pengasingan",
+      "activity": "Murid pilih kaedah mengasingkan dua campuran daripada kad gambar dan terangkan sifat bahan bagi satu pilihan.",
+      "evidence": "Dua kaedah dan satu alasan.",
+      "bbm": "Dua kad campuran",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M31",
+      "primary_slot": "071",
+      "practice_slot": "072",
+      "sp_codes": [
+        "9.1.3"
+      ],
+      "title": "Arah aliran air",
+      "activity": "Murid tandakan anak panah pada gambar sungai daripada media sesi utama dan rumus arah aliran.",
+      "evidence": "Anak panah tinggi ke rendah dan satu rumusan.",
+      "bbm": "Gambar aliran air",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M32",
+      "primary_slot": "074",
+      "practice_slot": "075",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "title": "Kitar air",
+      "activity": "Murid lengkapkan empat label pada rajah kitar air, kemudian terangkan satu hubungan proses kepada pasangan.",
+      "evidence": "Empat label dan satu hubungan.",
+      "bbm": "Rajah separa lengkap",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "window": "M32",
+      "primary_slot": "077",
+      "practice_slot": "078",
+      "sp_codes": [
+        "9.2.2"
+      ],
+      "title": "Udara ialah campuran gas",
+      "activity": "Murid lengkapkan dua label gas dalam peta buih udara dan nyatakan udara terdiri daripada beberapa gas.",
+      "evidence": "Oksigen, karbon dioksida dan rumusan campuran.",
+      "bbm": "Peta buih",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M01",
+      "primary_slot": "001",
+      "practice_slot": "002",
+      "sp_codes": [
+        "1.1.1"
+      ],
+      "title": "Pemerhatian daun",
+      "activity": "Murid catat dua ciri pada daun kedua dan nyatakan satu deria yang digunakan.",
+      "evidence": "Dua ciri sebenar dan satu deria.",
+      "bbm": "Daun selamat, kad rekod",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M02",
+      "primary_slot": "003",
+      "practice_slot": "004",
+      "sp_codes": [
+        "1.1.2"
+      ],
+      "title": "Pengelasan alternatif",
+      "activity": "Murid kelaskan semula empat objek sesi utama mengikut satu ciri lain dan label kumpulan.",
+      "evidence": "Empat pengelasan konsisten dan label ciri.",
+      "bbm": "Objek sesi utama",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M02",
+      "primary_slot": "005",
+      "practice_slot": "006",
+      "sp_codes": [
+        "1.1.3"
+      ],
+      "title": "Ukur dan banding",
+      "activity": "Murid ukur satu objek baharu dalam cm, kemudian kira beza dengan ukuran yang sudah diperoleh.",
+      "evidence": "Satu bacaan berunit dan satu beza tepat.",
+      "bbm": "Pembaris dan rekod utama",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M03",
+      "primary_slot": "008",
+      "practice_slot": "009",
+      "sp_codes": [
+        "1.1.5"
+      ],
+      "title": "Ramalan data",
+      "activity": "Murid ramal nilai seterusnya daripada satu siri data baharu dan nyatakan pola yang menyokong.",
+      "evidence": "Satu ramalan munasabah dan satu alasan.",
+      "bbm": "Kad siri data",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M03",
+      "primary_slot": "010",
+      "practice_slot": "011",
+      "sp_codes": [
+        "1.1.6"
+      ],
+      "title": "Komunikasi dapatan",
+      "activity": "Murid lengkapkan label jadual kecil dan jelaskan satu dapatan kepada pasangan.",
+      "evidence": "Label sesuai dan satu penerangan berasaskan nilai.",
+      "bbm": "Jadual separa lengkap",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M05",
+      "primary_slot": "015",
+      "practice_slot": "016",
+      "sp_codes": [
+        "1.2.3"
+      ],
+      "title": "Lakaran objek",
+      "activity": "Murid lakar satu spesimen atau alat tambahan dan label dua ciri yang benar-benar diperhatikan.",
+      "evidence": "Satu lakaran sepadan dan dua label.",
+      "bbm": "Objek sedia ada, kertas",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M05",
+      "primary_slot": "017",
+      "practice_slot": "018",
+      "sp_codes": [
+        "1.2.4"
+      ],
+      "title": "Semakan mencuci",
+      "activity": "Murid demonstrasi cuci, bilas dan kering bagi alat yang telah digunakan, disemak guru.",
+      "evidence": "Tiga langkah mengikut urutan.",
+      "bbm": "Alat sesi utama dan kain",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M07",
+      "primary_slot": "020",
+      "practice_slot": "021",
+      "sp_codes": [
+        "2.1.1"
+      ],
+      "title": "Peraturan bilik sains",
+      "activity": "Murid betulkan dua situasi melanggar peraturan melalui kad bergambar dan beri sebab bagi satu pilihan.",
+      "evidence": "Dua pembetulan dan satu sebab.",
+      "bbm": "Kad situasi",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M07",
+      "primary_slot": "022",
+      "practice_slot": "023",
+      "sp_codes": [
+        "3.1.1"
+      ],
+      "title": "Jenis gigi dan fungsi",
+      "activity": "Murid padankan tiga jenis gigi dengan fungsi menggunakan kad berlabel.",
+      "evidence": "Tiga padanan tepat.",
+      "bbm": "Kad jenis gigi dan fungsi",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M08",
+      "primary_slot": "025",
+      "practice_slot": "026",
+      "sp_codes": [
+        "3.1.3"
+      ],
+      "title": "Gigi susu dan kekal",
+      "activity": "Murid lengkapkan dua perbezaan dan satu persamaan pada carta dua set gigi.",
+      "evidence": "Dua perbezaan dan satu persamaan.",
+      "bbm": "Rajah rujukan, carta",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M09",
+      "primary_slot": "029",
+      "practice_slot": "030",
+      "sp_codes": [
+        "3.1.5"
+      ],
+      "title": "Komunikasi gigi",
+      "activity": "Murid hasilkan kad lakaran berlabel dan terangkan satu fakta yang diperhatikan.",
+      "evidence": "Dua label dan satu fakta tepat.",
+      "bbm": "Kad kosong, rajah rujukan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M10",
+      "primary_slot": "032",
+      "practice_slot": "033",
+      "sp_codes": [
+        "3.2.2"
+      ],
+      "title": "Fungsi kelas makanan",
+      "activity": "Murid padankan tiga kad kelas makanan dengan fungsi kepada tubuh dan terangkan satu pilihan.",
+      "evidence": "Tiga padanan dan satu penerangan.",
+      "bbm": "Kad kelas dan fungsi",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M10",
+      "primary_slot": "034",
+      "practice_slot": "035",
+      "sp_codes": [
+        "3.2.3"
+      ],
+      "title": "Menu seimbang",
+      "activity": "Murid ubah satu menu tidak seimbang menggunakan piramid makanan dan nyatakan dua alasan pemilihan.",
+      "evidence": "Dua pilihan pembaikan beralasan.",
+      "bbm": "Kad menu dan piramid makanan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M11",
+      "primary_slot": "037",
+      "practice_slot": "038",
+      "sp_codes": [
+        "3.2.5"
+      ],
+      "title": "Kad fakta makanan",
+      "activity": "Murid hasilkan kad mini dengan dua contoh makanan, kelas dan fungsi berdasarkan sumber.",
+      "evidence": "Dua set maklumat tepat.",
+      "bbm": "Kad fakta sesi utama",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M11",
+      "primary_slot": "039",
+      "practice_slot": "040",
+      "sp_codes": [
+        "3.3.1"
+      ],
+      "title": "Ringkasan pencernaan",
+      "activity": "Murid susun tiga kad organ dan terangkan ringkas proses pemecahan makanan dari mulut hingga usus kecil.",
+      "evidence": "Tiga organ tersusun dan satu penerangan proses.",
+      "bbm": "Kad organ dan proses",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M13",
+      "primary_slot": "046",
+      "practice_slot": "047",
+      "sp_codes": [
+        "4.1.1"
+      ],
+      "title": "Tabiat pemakanan haiwan",
+      "activity": "Murid kelaskan tiga kad haiwan tambahan kepada herbivor, karnivor atau omnivor berdasarkan makanan.",
+      "evidence": "Tiga kategori tepat.",
+      "bbm": "Kad fakta haiwan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M14",
+      "primary_slot": "049",
+      "practice_slot": "050",
+      "sp_codes": [
+        "4.1.3"
+      ],
+      "title": "Inferens kumpulan haiwan",
+      "activity": "Murid buat inferens kategori dua haiwan berdasarkan rekod makanan dan berikan bukti.",
+      "evidence": "Dua inferens dengan bukti berkaitan.",
+      "bbm": "Kad rekod makanan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M14",
+      "primary_slot": "051",
+      "practice_slot": "052",
+      "sp_codes": [
+        "4.1.4"
+      ],
+      "title": "Kegigian haiwan",
+      "activity": "Murid banding dua rajah gigi daripada kumpulan berlainan dan nyatakan dua perbezaan yang terlihat.",
+      "evidence": "Dua perbezaan berdasarkan rajah.",
+      "bbm": "Rajah gigi berlabel",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M15",
+      "primary_slot": "053",
+      "practice_slot": "054",
+      "sp_codes": [
+        "4.1.5"
+      ],
+      "title": "Laporan pemakanan haiwan",
+      "activity": "Murid bina kad mini bagi satu haiwan dan terangkan makanan serta kategori dengan bukti.",
+      "evidence": "Satu penerangan lengkap dan tepat.",
+      "bbm": "Kad fakta haiwan",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M20",
+      "primary_slot": "061",
+      "practice_slot": "062",
+      "sp_codes": [
+        "6.1.1"
+      ],
+      "title": "Unit luas dan isi padu",
+      "activity": "Murid pilih unit cm², cm³ atau mL bagi tiga situasi ukuran.",
+      "evidence": "Tiga padanan unit tepat.",
+      "bbm": "Kad situasi ukuran",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M34",
+      "primary_slot": "085",
+      "practice_slot": "086",
+      "sp_codes": [
+        "8.1.4"
+      ],
+      "title": "Laporan litmus",
+      "activity": "Murid rujuk rekod penyiasatan sedia ada dan terangkan dua keputusan litmus melalui jadual ringkas, tanpa mengulang ujian.",
+      "evidence": "Dua kategori dengan bukti warna.",
+      "bbm": "Rekod litmus sesi utama",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M34",
+      "primary_slot": "087",
+      "practice_slot": "088",
+      "sp_codes": [
+        "9.1.1"
+      ],
+      "title": "Ahli Sistem Suria",
+      "activity": "Murid rujuk carta media dan senaraikan lapan planet serta dua ahli lain.",
+      "evidence": "Lapan planet dan dua contoh lain tepat.",
+      "bbm": "Carta Sistem Suria",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M36",
+      "primary_slot": "092",
+      "practice_slot": "093",
+      "sp_codes": [
+        "9.1.4"
+      ],
+      "title": "Jarak dan masa orbit",
+      "activity": "Murid banding dua planet daripada jadual jarak dan tempoh orbit, lalu nyatakan hubungan umum.",
+      "evidence": "Satu perbandingan dan rumusan yang disokong data.",
+      "bbm": "Jadual rujukan planet",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M36",
+      "primary_slot": "094",
+      "practice_slot": "095",
+      "sp_codes": [
+        "9.1.5"
+      ],
+      "title": "Komunikasi Sistem Suria",
+      "activity": "Murid lengkapkan lakaran susunan planet dan terangkan satu batasan model kepada pasangan.",
+      "evidence": "Susunan tepat dan satu batasan.",
+      "bbm": "Lakaran separa lengkap",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    },
+    {
+      "year": 3,
+      "window": "M37",
+      "primary_slot": "099",
+      "practice_slot": "100",
+      "sp_codes": [
+        "10.1.3"
+      ],
+      "title": "Aplikasi takal",
+      "activity": "Murid pilih dua gambar aplikasi takal dan nyatakan kegunaannya dalam kehidupan.",
+      "evidence": "Dua contoh dengan fungsi tepat.",
+      "bbm": "Kad gambar takal",
+      "proposed_main_minutes": 23,
+      "proposed_pbd_minutes": 7,
+      "total_minutes": 30,
+      "ready": false
+    }
+  ]
+}

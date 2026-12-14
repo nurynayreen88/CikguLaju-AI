@@ -1,0 +1,60 @@
+{
+  "status": "CAPACITY_CONSTRAINTS_NOT_APPROVED_TIMETABLE",
+  "source_commit": "3787985ab714bfc3ef30aa9eb87d810f7e72173a",
+  "source_targets": {
+    "2": 92,
+    "3": 103,
+    "4": 88
+  },
+  "annual_hours_working_assumption": {
+    "2": 48,
+    "3": 48,
+    "4": 64
+  },
+  "period_minutes_working_assumption": 30,
+  "years": [
+    {
+      "year": 2,
+      "target": 92,
+      "available_30min_equivalents": 96,
+      "minimum_minutes_if_every_item_is_a_separate_30min_session": 2760,
+      "remaining_minutes": 120,
+      "conditional_mix": {
+        "30": 88,
+        "60": 4
+      },
+      "practice_items": 28
+    },
+    {
+      "year": 3,
+      "target": 103,
+      "available_30min_equivalents": 96,
+      "minimum_minutes_if_every_item_is_a_separate_30min_session": 3090,
+      "excess_minutes": 210,
+      "minimum_shared_period_items_if_no_60min_sessions": 7,
+      "practice_items": 43,
+      "conditional_rule": "For d separate 60-minute lessons, at least 7+d items must be embedded as distinct practice/PBD components in another lesson or allocated shorter verified time. No fixed duration or grouping assigned."
+    },
+    {
+      "year": 4,
+      "target": 88,
+      "available_30min_equivalents": 128,
+      "minimum_minutes_if_every_item_is_a_separate_30min_session": 2640,
+      "remaining_minutes": 1200,
+      "conditional_mix": {
+        "30": 48,
+        "60": 40
+      },
+      "practice_items": 0
+    }
+  ],
+  "rules": [
+    "Keep all 283 source slot identities until academic and timetable reconciliation.",
+    "The 30/60 mixes are algebraic feasibility scenarios only, not a teaching schedule.",
+    "Do not create extra instructional hours or shorten an experiment to meet an arbitrary target.",
+    "Distinguish RPT content item, timetable period, and distinct RPH variant; confirm whether embedded PBD can share a lesson.",
+    "Do not reuse the 42 historical candidate weeks without checking the verified 2027 state calendar and owner's reserved teaching windows.",
+    "No date, native ID or duration approval; preserve current production."
+  ],
+  "ready": false
+}

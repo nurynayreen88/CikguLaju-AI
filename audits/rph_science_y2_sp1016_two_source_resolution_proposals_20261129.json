@@ -1,0 +1,128 @@
+{
+  "status": "CORROBORATED_TEXT_PROPOSAL_VISUAL_PENDING",
+  "source_commit": "3787985ab714bfc3ef30aa9eb87d810f7e72173a",
+  "original_dskp": {
+    "printed_page": 61,
+    "sp": "Menjelaskan pemerhatian tentang campuran melalui lakaran, TMK, penulisan atau lisan.",
+    "url": "https://asiemodel.net/wp-content/uploads/2022/08/08-DSKP-KSSR-SEMAKAN-2017-SAINS-TAHUN-2-v2.pdf"
+  },
+  "later_dpk": {
+    "edition": 2,
+    "year": 2021,
+    "printed_page": 9,
+    "sp": "Menjelaskan pemerhatian tentang set binaan melalui lakaran, TMK, penulisan atau lisan.",
+    "url": "https://www.tcer.my/wp-content/uploads/2021/01/Dokumen-Penjajaran-Kurikulum-2.0-KSSR-Semakan-2017-Sains-Tahun-2.pdf",
+    "mirror": "https://sumberpendidikan.com/wp-content/uploads/2017/11/Dokumen-Penjajaran-Kurikulum-2.0-KSSR-Semakan-2017-Sains-Tahun-2.pdf"
+  },
+  "dlp_support": {
+    "url": "https://asiemodel.net/wp-content/uploads/2022/08/DSKP-Sains-Tahun-2-DLP.pdf",
+    "focus": "built structure"
+  },
+  "visual_verified": false,
+  "visual_blocker": "PDF screenshots failed (cache miss); source text corroborated by independent copies. No claim of official erratum or permanent 2027 supersession.",
+  "policy": "Preserve original DSKP text and both prior holds until manual visual/academic approval. Use later DPK wording only as proposed teaching scope, no production changes.",
+  "records": [
+    {
+      "year": 2,
+      "master_slot": "091",
+      "sp_codes": [
+        "10.1.6"
+      ],
+      "legacy_id": "SCI-Y2-PDP-048",
+      "practice": false,
+      "title": "Komunikasi hasil binaan",
+      "sk": "10.1 Set binaan",
+      "sp_display_proposed": "10.1.6 Menjelaskan pemerhatian tentang set binaan melalui lakaran, TMK, penulisan atau lisan.",
+      "objective": "Menjelaskan pemerhatian tentang hasil binaan melalui lakaran berlabel dan penerangan lisan.",
+      "criterion": "Murid menghasilkan satu lakaran dengan tiga label komponen dan menjelaskan fungsi binaan berserta satu pemerhatian sebenar.",
+      "phases": {
+        "engagement": "Guru tunjuk hasil binaan yang telah disiapkan dan tanyakan bagaimana fungsinya dapat diterangkan kepada rakan.",
+        "exploration": "Murid perhatikan binaan sendiri atau model rujukan yang disediakan, kenal pasti komponen dan uji fungsi secara selamat.",
+        "explanation": "Guru bimbing murid menghubungkan bentuk dan susunan komponen dengan fungsi binaan; murid melakar serta melabel tiga komponen.",
+        "elaboration": "Murid menerangkan lakaran kepada pasangan menggunakan satu pemerhatian daripada ujian fungsi dan menerima maklum balas.",
+        "evaluation": "Guru semak tiga label, fungsi dan pemerhatian yang disokong binaan sebenar."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru tunjuk hasil binaan yang telah disiapkan dan tanyakan bagaimana fungsinya dapat diterangkan kepada rakan.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid perhatikan binaan sendiri atau model rujukan yang disediakan, kenal pasti komponen dan uji fungsi secara selamat."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Guru bimbing murid menghubungkan bentuk dan susunan komponen dengan fungsi binaan; murid melakar serta melabel tiga komponen."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid menerangkan lakaran kepada pasangan menggunakan satu pemerhatian daripada ujian fungsi dan menerima maklum balas."
+          }
+        ],
+        "penilaian": "Guru semak tiga label, fungsi dan pemerhatian yang disokong binaan sebenar.",
+        "penutup": "Murid rumus lakaran berlabel dan penerangan membantu orang lain memahami binaan."
+      },
+      "closure": "Murid rumus lakaran berlabel dan penerangan membantu orang lain memahami binaan.",
+      "support": {
+        "bbm": "Set binaan sesuai umur, model siap, kertas lakaran, pensel",
+        "pemulihan": "Lakaran separa lengkap dengan label pilihan",
+        "pengayaan": "Terangkan bagaimana perubahan satu komponen mungkin mempengaruhi fungsi; tandakan sebagai ramalan jika belum diuji.",
+        "pak21": "Pembentangan pasangan",
+        "emk": "Kreativiti dan ketelitian"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    },
+    {
+      "year": 2,
+      "master_slot": "092",
+      "sp_codes": [
+        "10.1.6"
+      ],
+      "legacy_id": null,
+      "practice": true,
+      "title": "Pengukuhan/PBD: pameran reka cipta",
+      "sk": "10.1 Set binaan",
+      "sp_display_proposed": "10.1.6 Menjelaskan pemerhatian tentang set binaan melalui lakaran, TMK, penulisan atau lisan.",
+      "objective": "Mengkomunikasikan dapatan tentang binaan lain menggunakan kad laporan dan penerangan kreatif.",
+      "criterion": "Murid menyediakan satu kad laporan binaan dengan dua label, dua pemerhatian dan satu penerangan fungsi yang tepat.",
+      "phases": {
+        "engagement": "Guru paparkan kad pameran contoh yang belum lengkap dan sebuah model berlainan daripada sesi utama.",
+        "exploration": "Murid pilih binaan alternatif yang telah tersedia, perhatikan komponen dan uji fungsi ringan dengan bimbingan.",
+        "explanation": "Murid banding pemerhatian dengan lakaran rujukan dan memilih dua bukti untuk dimasukkan ke kad laporan.",
+        "elaboration": "Murid hasilkan kad pameran bergambar, berkongsi dengan rakan dan memperbetul satu label atau penerangan jika diperlukan.",
+        "evaluation": "Guru semak dua label, dua pemerhatian dan satu penerangan fungsi secara individu; gunakan hasil sebagai evidens PBD."
+      },
+      "ordinary_rph_proposal": {
+        "set_induksi": "Guru paparkan kad pameran contoh yang belum lengkap dan sebuah model berlainan daripada sesi utama.",
+        "aktiviti_utama": [
+          {
+            "title": "Aktiviti 1 — Penerokaan",
+            "text": "Murid pilih binaan alternatif yang telah tersedia, perhatikan komponen dan uji fungsi ringan dengan bimbingan."
+          },
+          {
+            "title": "Aktiviti 2 — Penerangan",
+            "text": "Murid banding pemerhatian dengan lakaran rujukan dan memilih dua bukti untuk dimasukkan ke kad laporan."
+          },
+          {
+            "title": "Aktiviti 3 — Aplikasi",
+            "text": "Murid hasilkan kad pameran bergambar, berkongsi dengan rakan dan memperbetul satu label atau penerangan jika diperlukan."
+          }
+        ],
+        "penilaian": "Guru semak dua label, dua pemerhatian dan satu penerangan fungsi secara individu; gunakan hasil sebagai evidens PBD.",
+        "penutup": "Murid nyatakan satu dapatan yang benar-benar diperhatikan dan pulangkan model dengan tertib."
+      },
+      "closure": "Murid nyatakan satu dapatan yang benar-benar diperhatikan dan pulangkan model dengan tertib.",
+      "support": {
+        "bbm": "Model binaan alternatif, kad laporan, pensel warna, manual jika berkaitan",
+        "pemulihan": "Templat kad laporan dengan ruang label dan ayat berpandu",
+        "pengayaan": "Bandingkan fungsi dua binaan melalui pemerhatian berasingan.",
+        "pak21": "Gallery walk dan semak rakan",
+        "emk": "Komunikasi dan tanggungjawab"
+      },
+      "native_id": null,
+      "minutes": null,
+      "ready": false
+    }
+  ]
+}
