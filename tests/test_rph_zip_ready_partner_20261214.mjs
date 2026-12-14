@@ -28,8 +28,8 @@ function harness({available=true,badPath=false,year='2',subjectCode='MATH',mainS
  const signed='https://soxakntcanbycjoygrcx.supabase.co/storage/v1/object/sign/cikgulaju-materials/rph-partner-word/';
  vm.runInNewContext(source,{document:{getElementById:id=>map[id],createElement:()=>new E(),body:new E()},MutationObserver:class{observe(){}},URL,URLSearchParams,fetch:async(url,opts)=>{
   traffic.push([url,opts.method??'GET',opts.body]);
-  const word_count=subjectCode==='MATH_PPKI'?154:Number(year)>=4?117:111;
-  const name=subjectCode==='MATH_PPKI'?'kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon${layout?'-ikut-unit-v3':''}.zip`;
+  const word_count=subjectCode==='PI_PPKI_JAWI_ALL'?74:subjectCode==='MATH_PPKI'?154:Number(year)>=4?117:111;
+  const name=subjectCode==='PI_PPKI_JAWI_ALL'?'kssrpk-pendidikan-islam-jawi-ppki-tahun-3-hingga-4-ikut-unit-v1.zip':subjectCode==='MATH_PPKI'?'kssrpk-matematik-ppki-tahun-4-ikut-unit-v1.zip':`kssr-matematik-sk-tahun-${year}-v2-kolon${layout?'-ikut-unit-v3':''}.zip`;
   return opts.method==='POST' ? make(true,{word_count,
    layout:layout?'tahun-unit':'asal',url:signed+(badPath?'wrong.zip':name)+'?token=test&download=matematik.zip'}) : make(available,{available,word_count});
  }});
@@ -91,4 +91,10 @@ test('Matematik PPKI is distinct and shows no download before its private archiv
  assert.equal(JSON.parse(ready.traffic[1][2]).subject,'MATH_PPKI');
  assert.equal(ready.clicks(),1);
  const wrong=harness({...selection,badPath:true});await wait();await wrong.card.children[0].handlers.click();assert.equal(wrong.clicks(),0);
+});
+
+test('Pendidikan Islam PPKI combined uses only its own pinned ZIP',async()=>{
+ const selection={year:'3',subjectCode:'PI_PPKI_JAWI_ALL'};
+ const ok=harness(selection);await wait();assert.match(ok.traffic[0][0],/subject=PI_PPKI_JAWI_ALL$/);await ok.card.children[0].handlers.click();assert.equal(ok.clicks(),1);
+ const bad=harness({...selection,badPath:true});await wait();await bad.card.children[0].handlers.click();assert.equal(bad.clicks(),0);
 });
