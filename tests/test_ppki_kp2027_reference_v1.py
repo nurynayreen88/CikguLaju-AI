@@ -33,7 +33,7 @@ class ReferenceReleaseTests(unittest.TestCase):
 
     def test_contract_trial_reflection_and_paid_rpt(self):
         document=b"%PDF-1.5\nfixture"
-        with patch.object(ref,"_config",return_value=self.cfg),patch.object(ref,"verify_session_ticket",return_value=12),patch.object(ref,"_lookup",return_value=self.acct),patch.object(ref,"has_active_paid_access",return_value=False) as paid,patch.object(ref,"member",return_value=(document,"test.pdf")) as member,patch.object(ref,"authorize_rendered_document",return_value={"allowed":True,"remaining":3}) as debit:
+        with patch.object(ref,"_config",return_value=self.cfg),patch.object(ref,"verify_session_ticket",return_value=12),patch.object(ref,"_lookup",return_value=self.acct),patch.object(ref,"has_active_paid_access",return_value=False) as paid,patch.object(ref,"member",return_value=(document,"test.pdf")) as member,patch.object(ref,"fill_compact_word",side_effect=lambda source,values: (source,[])),patch.object(ref,"authorize_rendered_document",return_value={"allowed":True,"remaining":3}) as debit:
             avail=self.client.get(self.url+"/available").get_json()
             self.assertEqual(len(avail["items"]),320)
             self.assertIn("Rujukan sementara",avail["academic_status"])

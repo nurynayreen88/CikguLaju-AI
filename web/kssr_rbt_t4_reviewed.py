@@ -160,6 +160,33 @@ def personalize(raw,teacher):
                 target.writestr(item,changed if item.filename==part else source.read(item))
     return out.getvalue()
 
+def _music_class_width(table):
+    """Widen only the music header. Keep all teaching-activity columns unchanged."""
+    from docx.shared import Twips
+
+    tr = table._tbl.tr_lst
+    grid = table._tbl.tblGrid
+    cols = grid.gridCol_lst
+    if (len(cols) != 3 or [x.w.twips for x in cols] != [2268,5159,3005]
+            or len(tr) != 9 or len(tr[0].tc_lst) != 2
+            or [c.grid_span for c in tr[0].tc_lst] != [2,1]
+            or any(len(row.tc_lst)!=2 or [c.grid_span for c in row.tc_lst]!=[1,2]
+                   for row in tr[1:])):
+        return
+    # Split the second grid column; neither body-cell width changes.
+    from copy import deepcopy
+    extra = deepcopy(cols[1])
+    extra.w = Twips(1300)
+    cols[1].w = Twips(3859)
+    cols[1].addnext(extra)
+    left,right=tr[0].tc_lst
+    left.width=Twips(6127)
+    right.width=Twips(4305)
+    right.grid_span=2
+    for row in tr[1:]:
+        row.tc_lst[-1].grid_span=3
+
+
 def align_metadata(raw):
     """Align only the two verified RBT/Muzik metadata panels, never lesson text."""
     from docx import Document
@@ -199,6 +226,8 @@ def align_metadata(raw):
         tabs.clear_all()
         tabs.add_tab_stop(Pt(offset))
         para.runs[0].text=label+"\t:"+((" "+value) if value else "")
+    if sub == "Pendidikan Muzik":
+        _music_class_width(doc.tables[0])
     out=BytesIO()
     doc.save(out)
     return out.getvalue()

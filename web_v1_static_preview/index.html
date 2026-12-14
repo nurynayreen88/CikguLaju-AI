@@ -364,6 +364,11 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 @media(max-width:760px){.payment-entry{padding:15px}.payment-qr{padding:13px}}
 .rakan-header-promo{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:3px 12px;margin:10px 0 14px;padding:9px 12px;border:1px solid #b7d7cb;border-radius:11px;background:#edf8f2;color:#123d32;text-align:center;line-height:1.4}
 .rakan-header-promo span{font-size:.87rem}
+.rakan-header-promo a{display:inline-flex;align-items:center;justify-content:center;padding:8px 15px;min-height:44px;border-radius:9px;background:#087568;color:white;font-weight:750;text-decoration:none}
+.rakan-header-promo a:hover{background:#065a4d}
+.rakan-header-promo a:focus-visible{outline:3px solid #b47b05;outline-offset:3px}
+@media print{.rakan-header-promo{display:none!important}}
+
 .payment-direct-link{display:flex;flex-direction:column;align-items:center;gap:11px;margin:14px 0 0;max-width:480px;text-align:center}
 .payment-direct-link>a{display:inline-flex;align-items:center;justify-content:center;width:min(100%,350px);padding:14px 17px;border-radius:12px;background:#087568;color:white;font-weight:800;text-decoration:none;box-shadow:0 8px 18px #08756822}
 .payment-direct-link>a:hover{background:#075d54}
@@ -378,7 +383,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 .rakan-only-plan strong{font-size:1.15rem}
 /* Post-login payment guidance; opens the existing payment/status view. */
 .guide-payment{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin:0 0 14px;padding:15px 16px;border:1px solid #b7d9d1;border-radius:14px;background:#eef8f4;color:#174b47}
-#guide-payment.portal-promo{gap:8px 12px;padding:10px 12px;margin-bottom:12px}
 .portal-promo h2{font-size:1rem}
 .portal-promo p{font-size:.87rem}
 .portal-promo [data-guide-view]{display:inline-flex;align-items:center;text-decoration:none}
@@ -705,6 +709,7 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
 <section class="rakan-header-promo" id="rakan-header-promo" aria-label="Harga Rakan Pembangun">
  <strong>Rakan Pembangun: RM20 sekali bayar</strong>
  <span>Akses semua RPH yang tersedia dan bahan Transisi Tahun 1.</span>
+ <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Bayaran &amp; Status</a>
 </section>
 <main class="panel landing-page">
 <section class="landing-hero" aria-labelledby="landing-heading">
@@ -1014,13 +1019,6 @@ body{background:linear-gradient(180deg,#edf7f7 0,#f4f8fc 240px,#f6f9fc 100%);col
   </div>
 </dialog>
 <div class="workspace-intro"><div><span class="workspace-eyebrow">RUANG GURU</span><p>Selamat datang, <strong id="workspace-teacher-name">Cikgu</strong></p></div><span class="workspace-ready"><span aria-hidden="true">●</span> Portal Pembelajaran</span></div>
-<section class="guide-payment portal-promo" id="guide-payment" aria-labelledby="guide-payment-heading">
-  <div class="guide-payment-copy">
-    <h2 id="guide-payment-heading">Rakan Pembangun</h2>
-    <p><strong>RM20 sekali bayar.</strong> Akses Rakan Pembangun sedia ada kekal.</p>
-  </div>
-  <a data-guide-view="payment" aria-controls="view-payment" href="/menu/bayaran">Buka Bayaran &amp; Status</a>
-</section>
 <section class="guide-payment profile-banner" id="profile-banner" aria-labelledby="profile-banner-heading">
   <div class="guide-payment-copy">
     <h2 id="profile-banner-heading">Lengkapkan profil, mudahkan penyediaan RPH</h2>
@@ -2381,7 +2379,7 @@ webViewButtons.forEach(button=>button.addEventListener("click",async event=>{
  if(button.dataset.webView==="admin"){window.cikgulajuFeedbackAdminLoad?.();window.cikgulajuPaymentsAdminLoad?.();}
 },true));
 document.querySelectorAll("[data-guide-view]").forEach(link=>link.addEventListener("click",event=>{
- if(alternateClick(event))return;
+ if(alternateClick(event)||workspacePanel.hidden)return;
  event.preventDefault();
  webViewLinks.get(link.dataset.guideView)?.click();
 }));
