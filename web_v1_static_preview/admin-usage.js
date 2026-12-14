@@ -628,35 +628,43 @@
 /* Presentation-only tabs. Existing payment loaders and permissions stay separate. */
 (function(){
   "use strict";
-  const choices=Array.from(document.querySelectorAll(".admin-payment-tabs [role=tab]"));
+  const tabs=document.querySelector(".admin-payment-tabs");
+  if(!tabs)return;
+  const choices=()=>Array.from(tabs.querySelectorAll('[role="tab"]'));
   const pane=button=>document.getElementById(button.getAttribute("aria-controls"));
-  if(choices.length!==2||choices.some(button=>!pane(button)))return;
   function select(which,{focus=false}={}){
-    const chosen=choices.find(button=>button.id==="admin-pay-tab-"+which);
-    if(!chosen)return false;
-    for(const button of choices){
+    const buttons=choices();
+    const chosen=buttons.find(button=>button.id==="admin-pay-tab-"+which);
+    if(!chosen||!pane(chosen))return false;
+    for(const button of buttons){
+      const target=pane(button);
+      if(!target)continue;
       const active=button===chosen;
       button.setAttribute("aria-selected",String(active));
       button.tabIndex=active?0:-1;
-      pane(button).hidden=!active;
+      target.hidden=!active;
     }
     if(focus)chosen.focus({preventScroll:true});
+    chosen.dispatchEvent(new Event("cikgulaju:paymenttab"));
     return true;
   }
   window.cikgulajuSelectAdminPayment=select;
-  for(const [index,button] of choices.entries()){
-    button.addEventListener("click",()=>select(button.id.slice("admin-pay-tab-".length)));
-    button.addEventListener("keydown",event=>{
-      let next;
-      if(event.key==="ArrowLeft")next=(index+choices.length-1)%choices.length;
-      else if(event.key==="ArrowRight")next=(index+1)%choices.length;
-      else if(event.key==="Home")next=0;
-      else if(event.key==="End")next=choices.length-1;
-      else return;
-      event.preventDefault();
-      select(choices[next].id.slice("admin-pay-tab-".length),{focus:true});
-    });
-  }
+  tabs.addEventListener("click",event=>{
+    const button=event.target.closest('[role="tab"]');
+    if(button&&tabs.contains(button))select(button.id.slice("admin-pay-tab-".length));
+  });
+  tabs.addEventListener("keydown",event=>{
+    const buttons=choices(),index=buttons.indexOf(event.target);
+    if(index<0)return;
+    let next;
+    if(event.key==="ArrowLeft")next=(index+buttons.length-1)%buttons.length;
+    else if(event.key==="ArrowRight")next=(index+1)%buttons.length;
+    else if(event.key==="Home")next=0;
+    else if(event.key==="End")next=buttons.length-1;
+    else return;
+    event.preventDefault();
+    select(buttons[next].id.slice("admin-pay-tab-".length),{focus:true});
+  });
 })();
 
 /* Pusat Admin: admin-only actionable notifications, backed by a service-only
