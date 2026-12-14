@@ -51,7 +51,7 @@ class UnifiedWebRPHTests(unittest.TestCase):
     @patch("web.unified_rph_web._account", return_value=({"telegram_user_id": 123}, None))
     def test_moral_m96_word_and_pdf_use_same_native_word(self, *_):
         from docx import Document
-        from test_moral_m96_web_reflection import _fixture, _selection
+        from tests.test_moral_m96_web_reflection import _fixture, _selection
         from web.moral_m96_reviewed_reflection import parts
         from web.moral_rpt_rph_source import load_plan
 
