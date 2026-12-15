@@ -51,6 +51,11 @@ def _published(slot):
     except Exception:
         return False
 
+def word_download_name(row):
+    subject = re.sub(r"[^\w]+", "-", row["subject"]).strip("-")
+    return f"RPH-Transisi-SK-{subject}-{row['id']}.docx"
+
+
 def published():
     return _published(int(monotonic() // 30))
 
@@ -197,7 +202,8 @@ def register(bp,paid,admin):
                 except Exception:
                     return jsonify(error="RPH dengan Maklumat Kelas belum dapat disediakan. Cuba Word atau cuba semula sebentar lagi."), 503
                 extension, mime = ("docx", WORD) if fmt == "word" else ("pdf", PDF)
-                resp = deliver(customized, f"RPH-Transisi-SK-{key}.{extension}", mime)
+                title = word_download_name(row) if fmt == "word" else f"RPH-Transisi-SK-{key}.{extension}"
+                resp = deliver(customized, title, mime)
                 resp.headers.update({"Cache-Control": "private, no-store", "Vary": "Cookie"})
                 return resp
         if fmt == "panduan":
@@ -217,7 +223,8 @@ def register(bp,paid,admin):
             data=_read_member(name,1_000_000,_word_pdf_pack())
         except Exception:
             abort(503,"RPH Transisi belum dapat dimuat turun.")
-        return deliver(data,"RPH-Transisi-SK-"+name,WORD if fmt=="word" else PDF)
+        title = word_download_name(row) if fmt == "word" else "RPH-Transisi-SK-"+name
+        return deliver(data,title,WORD if fmt=="word" else PDF)
 
     @bp.get(PREFIX+"/pdp/<key>/bbm/<asset>")
     def sk133_bbm(key,asset):
