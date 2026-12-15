@@ -37,6 +37,7 @@ def test_gallery_shows_two_rph_examples_above_worksheets():
     gallery = client.get("/contoh/transisi-tahun-1").data
     assert gallery.index(b'id="contoh-rph"') < gallery.index(b'id="minggu-0"')
     assert b'href="#contoh-rph"' in gallery
+    assert b'href="/transisi-tahun-1/beli">Buat Pembelian</a>' in gallery
     examples = re.findall(rb'<img[^>]+src="(/assets/contoh-bahan/[^"]+)"', gallery)
     assert examples == [b"/assets/contoh-bahan/transisi-corak-mei.webp",
                         b"/assets/contoh-bahan/transisi-gambar-taman.webp"]
