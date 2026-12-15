@@ -73,6 +73,16 @@ def ready():
 def open_sales():
     return ready() and bool(_current_qr_pin())
 
+def current_public_promo():
+    # Apply the same checkout price and cutoff to new member orders.
+    from web.transisi_guest_checkout import HOME as guest_home, displayed_price, release_settings
+    settings = release_settings(int(monotonic() // 20))
+    if settings.get("state") != "open":
+        return None
+    amount = displayed_price(settings)
+    return (amount, guest_home) if amount < AMOUNT else None
+
+
 @bp.after_request
 def protect(response):
     response.headers.update({
@@ -275,7 +285,7 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 </nav>{% endif %}
 </section>
 {% else %}
-<section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% else %}RM10 sekali bayar{% endif %}</h2>
+<section id="transisi-zip-checkout"><h2>{% if partner %}Termasuk dalam akses Rakan Pembangun{% elif order and order.status in ('approved', 'pending') %}Status bayaran ZIP Transisi{% elif promo %}Promosi RM{{ promo[0] // 100 }} sekali bayar{% else %}RM10 sekali bayar{% endif %}</h2>
 <p>Modul murid, 133 RPH, panduan guru, BBM cetak dan kertas kerja dalam satu fail ZIP.</p>
 <p>ZIP tidak menukar akses PdP atau status Rakan Pembangun.</p>
 {% if partner or (order and order.status == "approved") %}
@@ -288,14 +298,22 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 <a href="{{url_for('transisi_zip_sales.home')}}">Muat semula status</a>
 {% elif selling %}
 {% if order and order.status == "rejected" %}<p class="notice warn">Resit terdahulu tidak diluluskan. Semak transaksi asal atau hubungi Chat Admin sebelum bayar semula.</p>{% endif %}
+{% if promo %}
+<p class="notice">Ahli berdaftar juga boleh membeli pada harga promosi. Simpan pautan pesanan untuk menyemak status dan muat turun selepas bayaran disahkan.</p>
+<p><a class="btn" href="{{ promo[1] }}">Beli Modul Transisi RM{{ promo[0] // 100 }}</a></p>
+<details><summary>Sudah bayar melalui laluan lama?</summary>
+<p>Jangan bayar sekali lagi. Hantar resit untuk transaksi yang sudah dibuat.</p>
+{% else %}
 <h3>Bayar RM10 dan hantar resit</h3>
 <p>Gunakan QR DuitNow di bawah dan semak bahawa amaunnya RM10 sebelum menekan bayar.</p>
 <img alt="QR DuitNow CikguLaju untuk pembayaran ZIP Transisi RM10" src="{{url_for('transisi_zip_sales.qr')}}">
+{% endif %}
 <form method="post" enctype="multipart/form-data" action="{{url_for('transisi_zip_sales.submit')}}">
 <label>Resit ZIP Transisi (gambar atau PDF, maksimum 4 MB)
 <input type="file" name="receipt" accept="image/jpeg,image/png,image/webp,application/pdf" required></label>
 <button type="submit">Hantar resit ZIP Transisi</button>
 </form>
+{% if promo %}</details>{% endif %}
 {% else %}<p class="notice" role="status">Jualan ZIP Transisi belum dibuka. Jangan buat bayaran lagi.</p>{% endif %}
 </section>
 {% endif %}</main></html>'''
@@ -303,8 +321,10 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 def view(title,*,order=None,partner=False,admin=False,orders=(),message='',code=200,zip_status='pending',zip_page=0,zip_more=False):
     from web.transisi_guest_checkout import existing_available as guest_available
     nonce=token_urlsafe(24)
+    selling=open_sales()
+    promo=current_public_promo() if selling and not admin and not partner and not _active(order) else None
     html=render_template_string(BASE_PAGE,guest_open=admin and guest_available(),title=title,nonce=nonce,order=order,
-      partner=partner,admin=admin,orders=orders,message=message,selling=open_sales(),ready=ready(),zip_status=zip_status,
+      partner=partner,admin=admin,orders=orders,message=message,selling=selling,promo=promo,ready=ready(),zip_status=zip_status,
       zip_status_labels=ZIP_STATUS,zip_page=zip_page,zip_more=zip_more)
     ans=Response(html,code,mimetype='text/html')
     ans.headers['Content-Security-Policy']=f"default-src 'none'; style-src 'nonce-{nonce}'; img-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
@@ -325,7 +345,7 @@ def home():
 def qr():
     conf,uid,account=buyer_gate()
     if included_partner(account):abort(409)
-    if not open_sales():
+    if not open_sales() or current_public_promo():
         abort(404)
     try:
         if _active(_buyer_order(conf,uid)):abort(409)
