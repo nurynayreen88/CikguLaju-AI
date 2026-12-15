@@ -5,7 +5,7 @@ on:
       - 'web/pwa_routes.py'
       - 'tools/run_web_production.py'
       - 'web_v1_static_preview/index.html'
-      - 'web_v1_static_preview/app-icon-*.png'
+      - 'web_v1_static_preview/assets/app-icon-*.png'
       - 'tests/test_cikgulaju_pwa.py'
       - '.github/workflows/cikgulaju-app-browser-qa.yml'
 permissions:
@@ -13,7 +13,11 @@ permissions:
 jobs:
   mobile-install-guide:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -22,11 +26,15 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install Flask==3.1.1 Pillow==11.3.0 playwright==1.55.0
-      - run: python -m playwright install --with-deps chromium
+      - run: python -m playwright install --with-deps ${{ matrix.browser }}
       - run: PYTHONPATH=. python -m unittest discover -s tests -p test_cikgulaju_pwa.py
-      - name: Check install guide and manifest in Chromium
+      - name: Check install guide and manifest in ${{ matrix.browser }}
+        env:
+          APP_TEST_BROWSER: ${{ matrix.browser }}
         run: |
           python - <<'PY'
+          import json
+          import os
           from pathlib import Path
           from threading import Thread
           from flask import Flask, send_from_directory
@@ -46,9 +54,13 @@ jobs:
           Thread(target=server.serve_forever, daemon=True).start()
           origin = f"http://127.0.0.1:{server.server_port}"
           with sync_playwright() as p:
-              browser = p.chromium.launch()
+              engine = os.environ["APP_TEST_BROWSER"]
+              browser = getattr(p, engine).launch()
               for size in (320, 390, 430):
-                  page = browser.new_page(viewport={"width":size,"height":844}, is_mobile=True, has_touch=True)
+                  device = dict(p.devices["iPhone 13" if engine == "webkit" else "Pixel 7"])
+                  device.pop("default_browser_type", None)
+                  device["viewport"] = {"width": size, "height": 844}
+                  page = browser.new_page(**device)
                   page.route("**/*", lambda route: route.continue_() if route.request.url.startswith(origin + "/") else route.abort())
                   page.goto(origin + "/", wait_until="domcontentloaded")
                   guide = page.locator("details.cikgulaju-install")
@@ -60,19 +72,24 @@ jobs:
                   assert guide.get_by_text("iPhone:", exact=True).is_visible(), size
                   assert page.locator(".landing-actions a[href='#pilihan-log-masuk']").is_visible(), size
                   assert guide.evaluate("(el) => el.scrollWidth <= el.clientWidth + 1"), size
-                  result = page.context.new_cdp_session(page).send("Page.getAppManifest")
-                  assert not any(error.get("critical") for error in result.get("errors", [])), result
-                  assert "standalone" in result.get("data", ""), result
-                  assert page.evaluate("navigator.serviceWorker.getRegistrations().then(r=>r.length)") == 0
+                  manifest_url = page.locator('link[rel="manifest"]').get_attribute("href")
+                  assert manifest_url == "/app.webmanifest", manifest_url
+                  manifest = page.evaluate("(url) => fetch(url).then(r => r.text())", manifest_url)
+                  assert json.loads(manifest)["display"] == "standalone", manifest
+                  if engine == "chromium":
+                      result = page.context.new_cdp_session(page).send("Page.getAppManifest")
+                      assert not any(error.get("critical") for error in result.get("errors", [])), result
+                      assert "standalone" in result.get("data", ""), result
+                  assert page.evaluate("navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then(r=>r.length) : 0") == 0
                   if size == 390:
                       guide.screenshot(path="app-pasang-390px.png")
                   page.close()
               browser.close()
           server.shutdown()
-          print("Chromium passed at 320, 390 and 430 px. No real accounts or payment requests used.")
+          print(f"{engine} passed at 320, 390 and 430 px. No real accounts or payment requests used.")
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: cikgulaju-app-mobile-preview
+          name: cikgulaju-app-mobile-preview-${{ matrix.browser }}
           path: app-pasang-390px.png
           retention-days: 5
