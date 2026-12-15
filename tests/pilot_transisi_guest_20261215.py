@@ -131,15 +131,20 @@ def test_promo_is_displayed_and_existing_order_does_not_change(app_fixture):
     start, end = now - timedelta(hours=1), now + timedelta(hours=47)
     mode.update(promo_starts_at=start.isoformat(), promo_ends_at=end.isoformat())
     g.release_settings.cache_clear()
-    assert b"RM8 sekali bayar" in client.get(g.HOME).data
-    assert g.displayed_price(mode, now=start) == 800
+    assert b"RM5 sekali bayar" in client.get(g.HOME).data
+    assert g.displayed_price(mode, now=start) == 500
     assert g.displayed_price(mode, now=end) == 1000
     assert client.post(g.HOME, data={"action":"start","amount_sen":"5"},
                        headers={"Origin":legacy.BASE}).status_code == 303
-    assert next(iter(db.values()))["amount_sen"] == 800
-    assert b"RM8.00" in client.get(g.HOME+"/pesanan").data
+    assert next(iter(db.values()))["amount_sen"] == 500
+    assert b"RM5.00" in client.get(g.HOME+"/pesanan").data
     mode.update(promo_starts_at=(now-timedelta(hours=49)).isoformat(),
                 promo_ends_at=(now-timedelta(hours=1)).isoformat())
     g.release_settings.cache_clear()
     assert b"RM10 sekali bayar" in client.get(g.HOME).data
-    assert b"RM8.00" in client.get(g.HOME+"/pesanan").data
+    assert b"RM5.00" in client.get(g.HOME+"/pesanan").data
+
+def test_guest_forms_keep_same_origin_policy(app_fixture):
+    client, _, _ = app_fixture
+    assert client.get(g.HOME).headers["Referrer-Policy"] == "same-origin"
+    assert client.get(g.HOME+"/status").headers["Referrer-Policy"] == "same-origin"
