@@ -28,3 +28,19 @@ def test_gallery_public_and_only_watermarked_webp_examples():
 def test_public_home_links_to_gallery():
     path = Path(__file__).resolve().parents[1] / "web_v1_static_preview" / "index.html"
     assert 'href="/contoh/transisi-tahun-1"' in path.read_text()
+
+
+def test_gallery_shows_two_rph_examples_above_worksheets():
+    app = Flask(__name__)
+    app.register_blueprint(bp)
+    client = app.test_client()
+    gallery = client.get("/contoh/transisi-tahun-1").data
+    assert gallery.index(b'id="contoh-rph"') < gallery.index(b'id="minggu-0"')
+    assert b'href="#contoh-rph"' in gallery
+    examples = re.findall(rb'<img[^>]+src="(/assets/contoh-bahan/[^"]+)"', gallery)
+    assert examples == [b"/assets/contoh-bahan/transisi-corak-mei.webp",
+                        b"/assets/contoh-bahan/transisi-gambar-taman.webp"]
+    for name in examples:
+        result = client.get(name.decode())
+        assert result.status_code == 200 and result.mimetype == "image/webp"
+        assert result.data[:4] == b"RIFF" and result.data[8:12] == b"WEBP"
