@@ -4,7 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from docx import Document
-from flask import Flask
+from flask import Flask, jsonify
 from reportlab.pdfgen import canvas
 
 from tests.test_moral_m96_t2_paired_word import cell_map, source, OLD_ACT, MANUAL
@@ -73,7 +73,7 @@ class MoralPairedWebHTTP(unittest.TestCase):
             self.assertEqual(word.status_code,200)
             self.assertEqual(Document(BytesIO(word.data)).tables[2].cell(2,1).text,OLD_ACT)
         with patch.dict("os.environ",{FLAG:"1"}), \
-             patch("web.unified_rph_web._account", return_value=(None,None)), \
+             patch("web.unified_rph_web._account", side_effect=lambda: (None, (jsonify(error="Log masuk diperlukan"), 401))), \
              patch("web.native_telegram_rph_client.request_native_rph") as native:
             response=self.client.get("/api/web/rph/word",query_string=self.args(4))
             self.assertEqual(response.status_code,401)
