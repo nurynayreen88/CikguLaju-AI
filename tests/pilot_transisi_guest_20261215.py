@@ -138,3 +138,24 @@ def test_gmail_transport_uses_one_envelope_and_tls():
     assert saved["sender"] == "dedicatedfixture@gmail.com"
     assert saved["msg"].get_body(("html",)).get_content().count("<a href=")==1
     assert "Muat Turun ZIP" in saved["msg"].get_body(("plain",)).get_content()
+
+
+def test_render_secret_file_needs_no_new_env_variables(app_fixture, monkeypatch, tmp_path):
+    client, _, _ = app_fixture
+    for key in ("CIKGULAJU_TRANSISI_GMAIL_ADDRESS", "CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD",
+                "CIKGULAJU_TRANSISI_GUEST_OPEN", "CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY"):
+        monkeypatch.delenv(key)
+    monkeypatch.setenv("CIKGULAJU_WEB_SESSION_SECRET", "fixture-not-an-actual-secret-value" * 2)
+    fake_file = tmp_path / "cikgulaju-transisi-gmail.conf"
+    monkeypatch.setattr(g, "MAIL_FILE", fake_file)
+    creds = "GMAIL_ADDRESS=fixture@gmail.com\nGMAIL_APP_PASSWORD=abcd efgh ijkl mnop\n"
+    fake_file.write_text(creds)
+    assert g.mail_settings()[:2] == ("abcdefghijklmnop", "fixture@gmail.com")
+    assert g.mail_settings()[2] != __import__("os").environ["CIKGULAJU_WEB_SESSION_SECRET"].encode()
+    assert client.get(g.HOME).status_code == 302
+    fake_file.write_text(creds + "GUEST_OPEN=1\n")
+    assert client.get(g.HOME).status_code == 200
+    fake_file.write_text(creds + "GUEST_OPEN=1\nGUEST_OPEN=0\n")
+    assert client.get(g.HOME).status_code == 302
+    fake_file.write_bytes(b"\xff" * 1025)
+    assert g.mail_settings() is None

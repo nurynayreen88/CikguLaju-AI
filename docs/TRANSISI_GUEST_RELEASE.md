@@ -12,3 +12,8 @@ Draft. Public previews and existing member checkout are independent. No switch, 
 6. Only after the pilot gates pass, enable the existing web service flag. The guest public CTA falls back to existing signed-in checkout when disabled. There are no production changes when this draft is posted.
 
 Local simulated tests: run pytest explicitly on tests/pilot_transisi_guest_20261215.py. It isolates the legacy services and uses no bank, real buyer, mail provider, or real ZIP.
+
+
+## Render service at the 300-variable limit
+
+In Render Environment > Secret Files, add `cikgulaju-transisi-gmail.conf`. Store `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` only, one key=value per line. Do not add `GUEST_OPEN=1` until the staging and rollout gates are verified; a credentials-only file does not enable the public checkout. The service reads `/etc/secrets/cikgulaju-transisi-gmail.conf` and derives its isolated guest capability key from the existing strong session secret unless a dedicated signing key is configured. Do not rotate the existing session secret as part of this work. Never read or print the application's credentials to check installation. Existing variable configuration remains as a development fallback.

@@ -6,6 +6,7 @@ import json
 import os
 import re
 from secrets import token_hex, token_urlsafe
+from pathlib import Path
 from time import time
 from urllib.error import HTTPError
 from urllib.parse import urlencode
@@ -27,18 +28,60 @@ FIELDS = ("id,email,reference,revision,issued_at,status,receipt_path,receipt_mim
 ORIGIN = legacy.BASE
 
 
-def mail_settings():
-    key = os.environ.get("CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD", "").replace(" ", "")
-    sender = os.environ.get("CIKGULAJU_TRANSISI_GMAIL_ADDRESS", "").strip()
-    secret = os.environ.get("CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY", "")
-    if not re.fullmatch(r"[0-9a-f]{64}", secret) or not re.fullmatch(r"[A-Za-z0-9]{16}", key) or not sender.lower().endswith("@gmail.com"):
+MAIL_FILE = Path("/etc/secrets/cikgulaju-transisi-gmail.conf")
+
+
+def guest_config():
+    """Render secret file avoids the service env-var limit. Never log its contents."""
+    try:
+        with MAIL_FILE.open("rb") as handle:
+            raw = handle.read(1025)
+        if len(raw) > 1024:
+            return {}
+        data = {}
+        for line in raw.decode("utf-8").splitlines():
+            if not line.strip() or line.lstrip().startswith("#"):
+                continue
+            name, sep, value = line.partition("=")
+            name = name.strip()
+            if (not sep or name in data
+                    or name not in {"GMAIL_ADDRESS", "GMAIL_APP_PASSWORD", "GUEST_OPEN"}):
+                return {}
+            data[name] = value.strip()
+        return data
+    except FileNotFoundError:
+        return {
+            "GMAIL_ADDRESS": os.environ.get("CIKGULAJU_TRANSISI_GMAIL_ADDRESS", ""),
+            "GMAIL_APP_PASSWORD": os.environ.get("CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD", ""),
+            "GUEST_OPEN": os.environ.get("CIKGULAJU_TRANSISI_GUEST_OPEN", ""),
+        }
+    except (OSError, UnicodeError):
+        return {}
+
+
+def mail_settings(data=None):
+    data = guest_config() if data is None else data
+    password = data.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
+    try:
+        sender = normalize_email(data.get("GMAIL_ADDRESS", ""))
+    except ValueError:
         return None
-    return key, sender, bytes.fromhex(secret)
+    custom = os.environ.get("CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY", "")
+    if custom and not re.fullmatch(r"[0-9a-f]{64}", custom):
+        return None
+    master = os.environ.get("CIKGULAJU_WEB_SESSION_SECRET", "").encode()
+    if not custom and len(master) < 32:
+        return None
+    key = bytes.fromhex(custom) if custom else hmac.digest(
+        master, b"CikguLaju / Transisi guest capability key / v1", "sha256")
+    if not re.fullmatch(r"[A-Za-z0-9]{16}", password) or not sender.lower().endswith("@gmail.com"):
+        return None
+    return password, sender, key
 
 
 def available():
-    return (os.environ.get("CIKGULAJU_TRANSISI_GUEST_OPEN") == "1"
-            and bool(mail_settings()) and legacy.open_sales())
+    data = guest_config()
+    return data.get("GUEST_OPEN") == "1" and bool(mail_settings(data)) and legacy.open_sales()
 
 
 def require_open():
