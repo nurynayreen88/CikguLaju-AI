@@ -1,0 +1,74 @@
+{
+  "schema": "kp2027-pi-y1-5p-companion-v1",
+  "status": "QA_HOLD",
+  "ready": false,
+  "source_file": "kp2027_pendidikan_islam_y1_rph_rtl_batch01_20261202.json",
+  "source_blob": "98fd7ed26d1491728ed6c5f454829889eafa3f2b",
+  "review_note": "Proposed objective and criteria adjustments explicitly add the oral, written or practical performance required by the registered SP. Ordinary source unchanged. Religious academic, Jawi and visual review pending.",
+  "records": [
+    {
+      "lesson": 1,
+      "source_id": "PI-KP2027-Y1-CAND-001",
+      "sp_code": "1.1.1",
+      "status": "QA_HOLD",
+      "ready": false,
+      "objective": "مڽبوت دان ممادنکن توجوه حروف هجائيه توڠڬل مڠيکوت موديل ڬورو.",
+      "criteria": "مڽبوت دان ممادنکن ليما درڤد توجوه حروف دڠن بتول.",
+      "phases": {
+        "engagement": "ڬورو منونجوقکن ا دان ب؛ موريد مڠسان بنتوق دان تيتيق.",
+        "exploration": "موريد مڠومڤولکن کد ا ب ت ث ج ح خ مڠيکوت بنتوق دان تيتيق.",
+        "explanation": "ڬورو مموديلکن سبوتن ستياڤ حروف؛ موريد مڠاجوق سبوتن.",
+        "elaboration": "موريد ممادنکن کد راواک دان مڽبوت حروف کڤد راکن.",
+        "evaluation": "موريد مڽبوت دان ممادنکن توجوه کد؛ ڬورو مريکود ليما ڤادنن دان سبوتن تڤت."
+      }
+    },
+    {
+      "lesson": 2,
+      "source_id": "PI-KP2027-Y1-CAND-002",
+      "sp_code": "2.1.1",
+      "status": "QA_HOLD",
+      "ready": false,
+      "objective": "ملقساناکن عملن ممبري سلام سچارا سوڤن کتيک برتمو.",
+      "criteria": "منونجوقکن عملن ممبري سلام دالم دوا سيتواسي دڠن بتول.",
+      "phases": {
+        "engagement": "ڬورو ملاکونکن سيتواسي دوا راکن برتمو د ڤينتو کلس.",
+        "exploration": "موريد ممبيذاکن ڬمبر ڤرتموان يڠ ممبري سلام دان يڠ تيدق.",
+        "explanation": "ڬورو منرڠکن تونتوتن حديث درڤد تکس روجوعن دان مموديلکن سبوتن سلام.",
+        "elaboration": "موريد برلاتيه ممبري دان منجاواڤ سلام کتيک برتمو راکن دان ڬورو.",
+        "evaluation": "موريد ملاکونکن دوا سيتواسي؛ ڬورو مڽماق سبوتن دان ادب."
+      }
+    },
+    {
+      "lesson": 3,
+      "source_id": "PI-KP2027-Y1-CAND-003",
+      "sp_code": "7.1.1",
+      "status": "QA_HOLD",
+      "ready": false,
+      "objective": "مڽبوت دان منوليس انم حروف جاوي توڠڬل ڤيليهن درڤد چارتا ٣٧ حروف.",
+      "criteria": "مڽبوت دان منوليس ليما درڤد انم حروف ڤيليهن دڠن بتول.",
+      "phases": {
+        "engagement": "ڬورو منونجوقکن چارتا ٣٧ حروف جاوي دان کد ج دان چ.",
+        "exploration": "موريد ممبيذاکن بنتوق دان تيتيق ا ب ت ج چ د مڠيکوت کد.",
+        "explanation": "ڬورو مموديلکن سبوتن دان توليسن انم حروف؛ موريد مڠاجوق دان منلوسوري.",
+        "elaboration": "موريد ممادنکن کد دان منوليس حروف ڤيليهن مڠيکوت چارتا.",
+        "evaluation": "موريد مڽبوت دان منوليس انم حروف؛ ڬورو مريکود ليما جواڤن تڤت."
+      }
+    },
+    {
+      "lesson": 4,
+      "source_id": "PI-KP2027-Y1-CAND-004",
+      "sp_code": "1.1.1",
+      "status": "QA_HOLD",
+      "ready": false,
+      "objective": "مڽبوت دان ممادنکن توجوه حروف هجائيه توڠڬل ستروسڽ.",
+      "criteria": "مڽبوت دان ممادنکن ليما درڤد توجوه حروف دڠن بتول.",
+      "phases": {
+        "engagement": "ڬورو منونجوقکن د دان ذ؛ موريد ممرهاتي ڤربيذاءن تيتيق.",
+        "exploration": "موريد ممادنکن کد د ذ ر ز س ش ص دان ممبنديڠکن بنتوق.",
+        "explanation": "ڬورو مموديلکن سبوتن حروف؛ موريد مڠاجوق دڠن بيمبيڠن.",
+        "elaboration": "موريد برݢيلير مڽبوت حروف درڤد کد راواک دان مڠسن ڤاسڠن.",
+        "evaluation": "موريد مڽبوت دان ممادنکن توجوه حروف؛ ڬورو مريکود ليما سبوتن دان ڤادنن تڤت."
+      }
+    }
+  ]
+}
