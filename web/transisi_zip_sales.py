@@ -301,7 +301,7 @@ input:not([type=checkbox]){max-width:100%;box-sizing:border-box;padding:8px}butt
 {% endif %}</main></html>'''
 
 def view(title,*,order=None,partner=False,admin=False,orders=(),message='',code=200,zip_status='pending',zip_page=0,zip_more=False):
-    from web.transisi_guest_checkout import available as guest_available
+    from web.transisi_guest_checkout import existing_available as guest_available
     nonce=token_urlsafe(24)
     html=render_template_string(BASE_PAGE,guest_open=admin and guest_available(),title=title,nonce=nonce,order=order,
       partner=partner,admin=admin,orders=orders,message=message,selling=open_sales(),ready=ready(),zip_status=zip_status,

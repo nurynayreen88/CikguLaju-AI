@@ -6,8 +6,8 @@ import json
 import os
 import re
 from secrets import token_hex, token_urlsafe
-from pathlib import Path
-from time import time
+from functools import lru_cache
+from time import time, monotonic
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from uuid import uuid4
@@ -16,76 +16,54 @@ from flask import Blueprint, Response, abort, redirect, render_template_string, 
 
 from web import transisi_zip_sales as legacy
 from web.teacher_profile_routes import _config
-from web.transisi_guest_protocol import deliver, normalize_email, rate_key, read_token, signed_token
+from web.transisi_guest_protocol import SECONDS, rate_key, read_token, signed_token
 
 bp = Blueprint("transisi_guest", __name__)
 HOME = "/transisi-tahun-1/beli"
 TABLE = "transisi_guest_orders"
 COOKIE = "__Secure-transisi_guest"
 NAV = "/menu/pusat-admin"
-FIELDS = ("id,email,reference,revision,issued_at,status,receipt_path,receipt_mime,"
-          "receipt_sha,approved_revision,approved_issued_at,sent_at,send_claimed_at")
+FIELDS = "id,reference,revision,issued_at,status,receipt_path,receipt_mime,receipt_sha"
 ORIGIN = legacy.BASE
 
 
-MAIL_FILE = Path("/etc/secrets/cikgulaju-transisi-gmail.conf")
-
-
-def guest_config():
-    """Render secret file avoids the service env-var limit. Never log its contents."""
-    try:
-        with MAIL_FILE.open("rb") as handle:
-            raw = handle.read(1025)
-        if len(raw) > 1024:
-            return {}
-        data = {}
-        for line in raw.decode("utf-8").splitlines():
-            if not line.strip() or line.lstrip().startswith("#"):
-                continue
-            name, sep, value = line.partition("=")
-            name = name.strip()
-            if (not sep or name in data
-                    or name not in {"GMAIL_ADDRESS", "GMAIL_APP_PASSWORD", "GUEST_OPEN"}):
-                return {}
-            data[name] = value.strip()
-        return data
-    except FileNotFoundError:
-        return {
-            "GMAIL_ADDRESS": os.environ.get("CIKGULAJU_TRANSISI_GMAIL_ADDRESS", ""),
-            "GMAIL_APP_PASSWORD": os.environ.get("CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD", ""),
-            "GUEST_OPEN": os.environ.get("CIKGULAJU_TRANSISI_GUEST_OPEN", ""),
-        }
-    except (OSError, UnicodeError):
-        return {}
-
-
-def mail_settings(data=None):
-    data = guest_config() if data is None else data
-    password = data.get("GMAIL_APP_PASSWORD", "").replace(" ", "")
-    try:
-        sender = normalize_email(data.get("GMAIL_ADDRESS", ""))
-    except ValueError:
-        return None
-    custom = os.environ.get("CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY", "")
-    if custom and not re.fullmatch(r"[0-9a-f]{64}", custom):
-        return None
+def signing_key():
     master = os.environ.get("CIKGULAJU_WEB_SESSION_SECRET", "").encode()
-    if not custom and len(master) < 32:
+    if len(master) < 32:
         return None
-    key = bytes.fromhex(custom) if custom else hmac.digest(
-        master, b"CikguLaju / Transisi guest capability key / v1", "sha256")
-    if not re.fullmatch(r"[A-Za-z0-9]{16}", password) or not sender.lower().endswith("@gmail.com"):
-        return None
-    return password, sender, key
+    return hmac.digest(master, b"CikguLaju / Transisi guest order only / v2", "sha256")
+
+
+@lru_cache(maxsize=4)
+def release_state(slot):
+    # No configuration changes or secrets required in Render. Only service_role
+    # can read the one row, and application code has no endpoint to update it.
+    config = _config()
+    if not config or not signing_key():
+        return "off"
+    try:
+        rows = rest(config, "transisi_guest_release", where={
+            "select": "state", "slug": "eq.guest-link", "limit": "1"})
+        return rows[0]["state"] if len(rows) == 1 else "off"
+    except Exception:
+        return "off"
 
 
 def available():
-    data = guest_config()
-    return data.get("GUEST_OPEN") == "1" and bool(mail_settings(data)) and legacy.open_sales()
+    return release_state(int(monotonic() // 20)) == "open" and legacy.open_sales()
+
+
+def existing_available():
+    return release_state(int(monotonic() // 20)) in {"open", "fulfil_only"} and legacy.ready()
 
 
 def require_open():
     if not available():
+        abort(404)
+
+
+def require_existing():
+    if not existing_available():
         abort(404)
 
 
@@ -131,29 +109,30 @@ def change(config, item, expected, payload):
     return result[0]
 
 
-def send_message(item, kind):
-    key, sender, secret = mail_settings()
-    if kind == "verify":
-        rev, issued, endpoint = item["revision"], item["issued_at"], "verify"
-    else:
-        rev, issued, endpoint = item["approved_revision"], item["approved_issued_at"], "download"
-    token = signed_token(secret, kind, item["id"], rev, issued)
-    path = url_for("transisi_guest." + endpoint)
-    deliver(key, sender, item["email"], kind=kind, order_id=item["id"], revision=rev,
-            url=ORIGIN + path + "#" + token)
-
-
-def use_token(config, purpose, entry):
-    _, _, secret = mail_settings()
+def use_token(config, entry):
     try:
-        order_id, revision = read_token(secret, purpose, entry)
+        order_id, revision = read_token(signing_key() or b"", entry)
     except ValueError:
         abort(403)
     item = row(config, order_id)
-    key = "approved_revision" if purpose == "download" else "revision"
-    if not hmac.compare_digest(item.get(key) or "", revision):
+    if not hmac.compare_digest(item["revision"], revision):
         abort(403)
     return item
+
+
+def order_link(item):
+    cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
+    return ORIGIN + url_for("transisi_guest.resume") + "#" + cap
+
+
+def set_order_cookie(item, response):
+    cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
+    remaining = min(SECONDS, item["issued_at"] + SECONDS - int(time()))
+    if remaining < 1:
+        abort(403)
+    response.set_cookie(COOKIE, cap, max_age=remaining, secure=True, httponly=True,
+                        samesite="Strict", path=HOME + "/")
+    return response
 
 
 PAGE = r"""<!doctype html><html lang=ms><meta charset=utf-8>
@@ -169,23 +148,34 @@ article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:
 <main><a href="{{back}}">{{back_label}}</a><h1>{{title}}</h1>
 {% if message %}<p role=status>{{message}}</p>{% endif %}
 {% if mode=='start' %}
-<p><b>RM10 sekali bayar</b> · RPH dan lembaran murid dalam ZIP. Tiada akaun diperlukan.</p>
-<form method=post><label>E-mel untuk terima fail <input name=email type=email required maxlength=254 autocomplete=email></label>
-<button>Teruskan dengan e-mel</button></form><p>Pautan pengesahan e-mel dihantar dahulu sebelum QR dipaparkan. E-mel digunakan untuk urusan pesanan ini.</p>
-{% elif mode=='verify' or mode=='download' %}
+<p><b>RM10 sekali bayar</b> · RPH dan lembaran murid dalam ZIP. Tiada akaun atau e-mel diperlukan.</p>
+<form method=post><input type=hidden name=action value=start><button>Buat Pesanan RM10</button></form>
+<p>Simpan pautan peribadi selepas pesanan dibuat. Gunakannya untuk semak bayaran dan muat turun. Pautan sah selama 30 hari.</p>
+{% elif mode=='resume' %}
 <form method=post id=cap><input name=token type=hidden id=token>
-<button disabled id=go>{{'Sahkan e-mel' if mode=='verify' else 'Muat Turun ZIP'}}</button></form>
-<p id=help>Pautan ini mesti dibuka daripada e-mel pesanan.</p>
+<button disabled id=go>Buka Status Pesanan</button></form>
+<p id=help>Buka pautan peribadi yang anda simpan semasa membuat pesanan.</p>
 <script nonce="{{nonce}}">
 const token=location.hash.slice(1);
 if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token)) {
   document.getElementById("token").value=token;
   document.getElementById("go").disabled=false;
-  document.getElementById("help").textContent="Tekan butang untuk teruskan.";
+  document.getElementById("help").textContent="Tekan butang untuk semak status.";
   history.replaceState(null,"",location.pathname);
 }
 </script>
 {% elif mode=='order' %}
+<p><b>Kod pesanan: {{order.reference}}</b></p>
+<label>Pautan pesanan peribadi <input readonly id=orderLink value="{{saved_link}}" aria-label="Pautan pesanan peribadi"></label>
+<button type=button id=copyLink>Salin Pautan Pesanan</button><p id=linkResult role=status></p>
+<p>Simpan pautan sebelum bayar. Jangan kongsi pautan ini; sesiapa yang mempunyai pautan boleh mengakses pesanan.</p>
+<script nonce="{{nonce}}">
+document.getElementById("copyLink").addEventListener("click",async()=>{
+ const f=document.getElementById("orderLink");
+ try { await navigator.clipboard.writeText(f.value); document.getElementById("linkResult").textContent="Pautan disalin."; }
+ catch { f.select(); document.getElementById("linkResult").textContent="Salin pautan yang dipilih."; }
+});
+</script>
 {% if order.status=='open' %}
 <p>1. Salin kod pesanan ini ke ruangan <b>Reference</b> dalam aplikasi bank.</p>
 <label>Kod pesanan <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Kod</button><p id=copied role=status></p>
@@ -201,25 +191,22 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
 <button>Hantar Resit</button></form>
 {% elif order.status=='review_pending' %}<p>Resit {{order.reference}} diterima. Tunggu semakan admin. Jangan bayar semula.</p>
-{% elif order.status=='approved' %}<p>Bayaran {{order.reference}} disahkan. {% if order.sent_at %}Semak e-mel untuk pautan muat turun.{% else %}Pautan muat turun belum dihantar. Jangan bayar semula.{% endif %}</p>
+{% elif order.status=='approved' %}
+<p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP</button></form>
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
 {% elif mode=='admin' %}
 <p>Sahkan transaksi RM10 dan kod Reference di bank sebelum meluluskan.</p>
 <p><a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a></p>
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
-<p>RM10.00 · {{entry.email}}</p>
+<p>RM10.00 · Pesanan tanpa akaun</p>
 <a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}">Buka resit</a>
 {% if entry.status=='review_pending' %}
 <form method=post action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
 <input type=hidden name=proof value="{{entry.receipt_sha}}">
 <label>Nombor transaksi bank <input name=bank_ref maxlength=80></label>
 <label><input type=checkbox name=confirm value=1> Saya semak amaun, kod pesanan dan transaksi sebenar.</label>
-<button name=decision value=approved>Luluskan Bayaran dan Hantar E-mel</button>
+<button name=decision value=approved>Luluskan Bayaran</button>
 <button name=decision value=rejected>Tolak Resit</button></form>
-{% elif entry.status=='approved' %}
-{% if entry.sent_at %}<p>Gmail menerima e-mel untuk dihantar.</p>{% elif entry.send_claimed_at %}<p class=warn>Bayaran sah. Semak folder Sent Gmail sebelum menghantar semula.</p>
-{% else %}<p class=warn>Bayaran sah. Penghantaran e-mel belum disahkan.</p>
-<form method=post action="{{url_for('transisi_guest.admin_deliver', order_id=entry.id)}}"><button>Cuba Hantar Semula</button></form>{% endif %}
 {% endif %}</article>{% else %}<p>Tiada pesanan dalam senarai ini.</p>{% endfor %}
 {% if more %}<p><a href="?status={{status_label}}&amp;page={{page+1}}">Halaman seterusnya</a></p>{% endif %}
 {% endif %}</main></html>"""
@@ -255,64 +242,40 @@ def start():
 def create():
     require_open()
     legacy.post_limit(4096)
-    try:
-        email = normalize_email(request.form.get("email", ""))
-    except ValueError:
-        return page("Beli Modul Transisi Tahun 1", "start", status=400, message="Sila semak alamat e-mel.")
-    _, _, secret = mail_settings()
-    # Render supplies a trusted client address only after an explicitly reviewed proxy configuration.
     ip = request.remote_addr or "unknown"
-    item = dict(id=str(uuid4()), email=email, revision=token_hex(16),
-                issued_at=int(time()), reference="TR-" + token_hex(8).upper())
+    issued = int(time())
+    item = dict(id=str(uuid4()), revision=token_hex(16), issued_at=issued,
+                reference="TR-" + token_hex(8).upper())
     params = {"p_" + k: v for k,v in item.items()}
-    params.update(p_ip_key=rate_key(secret, "ip", ip),
-                  p_email_key=rate_key(secret, "email", email.casefold()))
+    params["p_ip_key"] = rate_key(signing_key(), ip, issued // 86400)
     if rest(conf(), "rpc/start_transisi_guest_order", method="POST", data=params) is not True:
-        return page("Cuba sebentar lagi", status=429, message="Anda boleh cuba semula kemudian. Jangan buat bayaran sebelum menerima kod pesanan.")
-    try:
-        send_message(item, "verify")
-    except (OSError, ValueError):
-        return page("E-mel belum dapat dihantar", status=503,
-                    message="Jangan bayar lagi. Sila cuba semula kemudian.")
-    return page("Semak e-mel anda", message="Buka pautan pengesahan dalam e-mel untuk melihat kod pesanan dan QR. Semak folder spam jika perlu.")
+        return page("Cuba sebentar lagi", status=429, message="Pesanan belum dibuat. Jangan bayar lagi.")
+    return set_order_cookie(item, redirect(url_for("transisi_guest.order"), code=303))
 
 
-@bp.route(HOME + "/sahkan", methods=["GET", "POST"])
-def verify():
-    require_open()
+@bp.route(HOME + "/status", methods=["GET", "POST"])
+def resume():
+    require_existing()
     if request.method == "GET":
-        return page("Sahkan e-mel pesanan", "verify")
+        return page("Semak Status Pesanan", "resume")
     legacy.post_limit(4096)
-    config = conf()
-    item = use_token(config, "verify", request.form.get("token", ""))
-    if item["status"] == "email_pending":
-        item = change(config, item, "email_pending", {"status": "open"})
-    if item["status"] not in {"open", "review_pending", "approved", "rejected"}:
-        abort(409)
-    secret = mail_settings()[2]
-    cap = signed_token(secret, "order", item["id"], item["revision"], int(time()))
-    output = redirect(url_for("transisi_guest.order"), code=303)
-    output.set_cookie(COOKIE, cap, max_age=7 * 86400, secure=True, httponly=True,
-                      samesite="Strict", path=HOME + "/")
-    return output
+    item = use_token(conf(), request.form.get("token", ""))
+    return set_order_cookie(item, redirect(url_for("transisi_guest.order"), code=303))
 
 
 def order_cookie(config):
-    return use_token(config, "order", request.cookies.get(COOKIE, ""))
+    return use_token(config, request.cookies.get(COOKIE, ""))
 
 
 @bp.get(HOME + "/pesanan")
 def order():
-    require_open()
+    require_existing()
     item = order_cookie(conf())
-    if item["status"] == "email_pending":
-        abort(403)
-    return page("Pesanan ZIP Transisi", "order", order=item)
-
+    return page("Pesanan ZIP Transisi", "order", order=item, saved_link=order_link(item))
 
 @bp.get(HOME + "/qr")
 def qr():
-    require_open()
+    require_existing()
     if order_cookie(conf())["status"] != "open":
         abort(403)
     try:
@@ -326,7 +289,7 @@ def qr():
 
 @bp.post(HOME + "/resit")
 def receipt():
-    require_open()
+    require_existing()
     legacy.post_limit(legacy.MAX_RECEIPT + 16384)
     config = conf()
     item = order_cookie(config)
@@ -365,14 +328,12 @@ def receipt():
     return redirect(url_for("transisi_guest.order"), code=303)
 
 
-@bp.route(HOME + "/muat-turun", methods=["GET", "POST"])
+@bp.post(HOME + "/muat-turun")
 def download():
-    require_open()
-    if request.method == "GET":
-        return page("Muat turun ZIP Bahan Transisi", "download")
+    require_existing()
     legacy.post_limit(4096)
     config = conf()
-    item = use_token(config, "download", request.form.get("token", ""))
+    item = order_cookie(config)
     if item["status"] != "approved":
         abort(403)
     try:
@@ -382,11 +343,9 @@ def download():
     return send_file(archive, mimetype="application/zip",
                      as_attachment=True, download_name="CikguLaju-Modul-Transisi-Tahun-1.zip")
 
-
 def guest_admin():
     account = legacy.gate(admin=True)
-    if not available():
-        abort(404)
+    require_existing()
     return account
 
 
@@ -438,27 +397,6 @@ def admin_proof(order_id):
     return response
 
 
-def send_approval(config, item):
-    if item["sent_at"] or item.get("send_claimed_at"):
-        return
-    if int(time()) > item["approved_issued_at"] + 6 * 86400:
-        abort(409)
-    # Reserve before SMTP. An ambiguous transport error keeps the claim, rather
-    # than risk a duplicate send; admin can reconcile in the Gmail Sent folder.
-    claimed_at = now_iso()
-    filters = {"id": "eq." + item["id"], "status": "eq.approved",
-               "sent_at": "is.null", "send_claimed_at": "is.null", "select": FIELDS}
-    claimed = rest(config, TABLE, method="PATCH", where=filters,
-                   data={"send_claimed_at": claimed_at})
-    if len(claimed) != 1:
-        return
-    try:
-        send_message(item, "download")
-    except (OSError, ValueError):
-        return
-    change(config, item, "approved", {"sent_at": now_iso()})
-
-
 @bp.post(HOME + "/admin/<uuid:order_id>/semak")
 def admin_review(order_id):
     config, uid = guest_admin()
@@ -482,19 +420,6 @@ def admin_review(order_id):
            "select": "id", "or": "(bank_ref.eq." + bank + ",receipt_sha.eq." + item["receipt_sha"] + ")",
            "limit": "1"}):
             abort(409)
-        patch.update(bank_ref=bank, approved_revision=token_hex(16), approved_issued_at=int(time()))
-    item = change(config, item, "review_pending", patch)
-    if decision == "approved":
-        send_approval(config, item)
+        patch.update(bank_ref=bank)
+    change(config, item, "review_pending", patch)
     return redirect(url_for("transisi_guest.admin", status=decision), code=303)
-
-
-@bp.post(HOME + "/admin/<uuid:order_id>/hantar")
-def admin_deliver(order_id):
-    config, _ = guest_admin()
-    legacy.post_limit(4096)
-    item = row(config, order_id)
-    if item["status"] != "approved":
-        abort(409)
-    send_approval(config, item)
-    return redirect(url_for("transisi_guest.admin", status="approved"), code=303)

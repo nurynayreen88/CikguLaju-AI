@@ -18,6 +18,7 @@ legacy.ProfileUnavailable = type("ProfileUnavailable", (Exception,), {})
 legacy._rest = lambda *args: []
 legacy._rakan_receipt_exists = lambda *args: False
 legacy.open_sales = lambda: True
+legacy.ready = lambda: True
 legacy._delivery_pin = lambda: {}
 legacy._download_file = lambda *args: io.BytesIO(b"FAKE PRIVATE ZIP")
 legacy._validate_receipt = lambda raw,mime: ".pdf" if raw.startswith(b"%PDF-") else (_ for _ in ()).throw(ValueError())
@@ -39,27 +40,25 @@ from web import transisi_guest_protocol as p
 def test_protocol():
     order_id = __import__("uuid").uuid4()
     revision = "e"*32
-    token = p.signed_token(b"s"*32,"verify",order_id,revision,1000)
-    assert p.read_token(b"s"*32,"verify",token,now=1000) == (order_id,revision)
-    for purpose, now, candidate in [("download", 1000, token), ("verify", 2801, token),
-                                    ("verify", 1000, token[:-1] + ("A" if token[-1]!="A" else "B"))]:
-        with pytest.raises(ValueError): p.read_token(b"s"*32,purpose,candidate,now=now)
-    with pytest.raises(ValueError): p.normalize_email("one..two@example.test")
-    assert p.normalize_email("One@Example.test") == "One@example.test"
+    token = p.signed_token(b"s"*32,order_id,revision,1000)
+    assert p.read_token(b"s"*32,token,now=1000) == (order_id,revision)
+    for now, candidate in [(1001+p.SECONDS, token),
+                           (1000, token[:-1] + ("A" if token[-1]!="A" else "B"))]:
+        with pytest.raises(ValueError): p.read_token(b"s"*32,candidate,now=now)
+    with pytest.raises(ValueError): p.read_token(b"wrong"*9,token,now=1000)
 
 @pytest.fixture
 def app_fixture(monkeypatch):
-    for k,v in {"CIKGULAJU_TRANSISI_GUEST_OPEN":"1","CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD":"abcdefghijklmnoq",
-                "CIKGULAJU_TRANSISI_GMAIL_ADDRESS":"dedicatedfixture@gmail.com",
-                "CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY":"61"*32}.items():
-        monkeypatch.setenv(k,v)
-    db, files, deliveries = {}, {}, []
+    monkeypatch.setenv("CIKGULAJU_WEB_SESSION_SECRET", "fixture-only-" * 5)
+    db, files, mode = {}, {}, {"state":"open"}
     def rest(config, resource, *, method="GET", where=None, data=None, limit=0):
         where = where or {}
+        if resource=="transisi_guest_release":
+            return [mode]
         if resource.startswith("rpc/"):
             item={k[2:]:v for k,v in data.items()}
-            if any(v["email"]==item["email"] for v in db.values()):return False
-            item.update(status="email_pending", sent_at=None)
+            if len(db)>=4:return False
+            item.update(status="open")
             db[item["id"]]=item
             return True
         rows=[v for v in db.values() if all(str(v.get(k))==value[3:] for k,value in where.items() if value.startswith("eq."))]
@@ -71,32 +70,29 @@ def app_fixture(monkeypatch):
         return files[path]
     monkeypatch.setattr(g,"rest",rest)
     monkeypatch.setattr(legacy,"_receipt",proof,raising=False)
-    monkeypatch.setattr(g,"deliver",lambda key,sender,email,**kw: deliveries.append((email,kw)))
+    g.release_state.cache_clear()
     app=Flask(__name__);app.register_blueprint(g.bp)
-    return app.test_client(), db, deliveries
+    yield app.test_client(), db, mode
+    g.release_state.cache_clear()
 
-def test_end_to_end(app_fixture):
-    client, db, mail=app_fixture
+def test_end_to_end_without_email(app_fixture):
+    client, db, mode=app_fixture
     origin={"Origin":legacy.BASE}
     admin=dict(origin, **{"X-Fixture-Admin":"1"})
     assert client.get(g.HOME).status_code==200
     assert client.get(g.HOME+"/qr").status_code==403
     assert client.get(g.HOME+"/admin").status_code==401
-    assert client.post(g.HOME,data={"email":"one@example.test"}).status_code==403
-    r=client.post(g.HOME,data={"email":"one@example.test"},headers=origin)
-    assert r.status_code==200 and len(mail)==1
-    assert client.post(g.HOME,data={"email":"one@example.test"},headers=origin).status_code==429
-    assert next(iter(db.values()))["status"]=="email_pending"
-    verify=urlparse(mail[0][1]["url"])
-    assert client.get(verify.path).status_code==200
-    assert next(iter(db.values()))["status"]=="email_pending"
-    assert client.post(verify.path,data={"token":verify.fragment},headers=origin).status_code==303
+    assert client.post(g.HOME,data={"action":"start"}).status_code==403
+    r=client.post(g.HOME,data={"action":"start"},headers=origin)
+    assert r.status_code==303 and "HttpOnly" in r.headers["Set-Cookie"]
     assert b"RM10.00" in client.get(g.HOME+"/pesanan").data
+    assert b"Salin Pautan Pesanan" in client.get(g.HOME+"/pesanan").data
     assert client.get(g.HOME+"/qr").data == b"FIXTURE"
-    assert client.post(g.HOME+"/muat-turun",data={"token":verify.fragment},headers=origin).status_code==403
+    assert client.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).status_code==403
     assert client.post(g.HOME+"/resit",data={"receipt":(io.BytesIO(b"bad"),"receipt.pdf")},headers=origin).status_code==400
     assert client.post(g.HOME+"/resit",data={"receipt":(io.BytesIO(b"%PDF-"+b"x"*1000),"receipt.pdf")},headers=origin).status_code==303
     record=next(iter(db.values()))
+    assert "email" not in record
     review=g.HOME+"/admin/"+record["id"]+"/semak"
     payload=dict(decision="approved",confirm="1",bank_ref="BANK-01234",proof=record["receipt_sha"])
     assert b"Tanpa akaun" in client.get(g.HOME+"/admin",headers=admin).data
@@ -104,58 +100,26 @@ def test_end_to_end(app_fixture):
     assert client.post(review,data=payload,headers=origin).status_code==401
     assert client.post(review,data=payload,headers=admin).status_code==303
     assert client.post(review,data=payload,headers=admin).status_code==409
-    assert len(mail)==2 and mail[1][0]=="one@example.test"
-    download=urlparse(mail[1][1]["url"])
+    body=client.get(g.HOME+"/pesanan").get_data(as_text=True)
+    link=__import__("re").search(r'id=orderLink value="([^"]+)"',body).group(1)
+    order_link=urlparse(link)
+    assert not order_link.query and order_link.fragment
     no_session=client.application.test_client()
-    assert no_session.get(download.path).status_code==200
-    assert no_session.post(download.path,data={"token":download.fragment},headers=origin).data==b"FAKE PRIVATE ZIP"
-    assert b"Gmail menerima e-mel" in client.get(g.HOME+"/admin?status=approved",headers=admin).data
+    assert no_session.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).status_code==403
+    assert no_session.post(order_link.path,data={"token":order_link.fragment},headers=origin).status_code==303
+    assert b"Muat Turun ZIP" in no_session.get(g.HOME+"/pesanan").data
+    assert no_session.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).data==b"FAKE PRIVATE ZIP"
+    second=client.application.test_client()
+    assert second.post(g.HOME,data={"action":"start"},headers=origin).status_code==303
+    assert second.post(g.HOME+"/muat-turun",data={"action":"download"},headers=origin).status_code==403
 
-def test_closed_falls_back(app_fixture, monkeypatch):
-    client,_,_=app_fixture
-    monkeypatch.delenv("CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD")
+def test_release_defaults_and_fulfil_only(app_fixture):
+    client,_,mode=app_fixture
+    origin={"Origin":legacy.BASE}
+    assert client.post(g.HOME,data={"action":"start"},headers=origin).status_code==303
+    mode["state"]="fulfil_only";g.release_state.cache_clear()
+    assert client.post(g.HOME,data={"action":"start"},headers=origin).status_code==404
+    assert client.get(g.HOME+"/pesanan").status_code==200
+    mode["state"]="off";g.release_state.cache_clear()
     assert client.get(g.HOME).status_code==302
-    assert client.post(g.HOME).status_code==404
-
-def test_gmail_transport_uses_one_envelope_and_tls():
-    saved = {}
-    class SMTP:
-        def __init__(self, host, port, **kwargs):
-            assert (host, port) == ("smtp.gmail.com", 465)
-            assert kwargs["context"].check_hostname
-        def login(self, user, password):
-            assert user == "dedicatedfixture@gmail.com"
-        def send_message(self, msg, *, from_addr, to_addrs):
-            saved.update(msg=msg, sender=from_addr, recipient=to_addrs)
-            return {}
-        def close(self):
-            pass
-    p.deliver("abcdefghijklmnoq","dedicatedfixture@gmail.com","order@example.test",
-              kind="download", order_id=__import__("uuid").uuid4(), revision="c"*32,
-              url="https://cikgulaju-web.onrender.com/transisi-tahun-1/beli/muat-turun#fixture",
-              smtp_factory=SMTP)
-    assert saved["recipient"] == ["order@example.test"]
-    assert saved["sender"] == "dedicatedfixture@gmail.com"
-    assert saved["msg"].get_body(("html",)).get_content().count("<a href=")==1
-    assert "Muat Turun ZIP" in saved["msg"].get_body(("plain",)).get_content()
-
-
-def test_render_secret_file_needs_no_new_env_variables(app_fixture, monkeypatch, tmp_path):
-    client, _, _ = app_fixture
-    for key in ("CIKGULAJU_TRANSISI_GMAIL_ADDRESS", "CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD",
-                "CIKGULAJU_TRANSISI_GUEST_OPEN", "CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY"):
-        monkeypatch.delenv(key)
-    monkeypatch.setenv("CIKGULAJU_WEB_SESSION_SECRET", "fixture-not-an-actual-secret-value" * 2)
-    fake_file = tmp_path / "cikgulaju-transisi-gmail.conf"
-    monkeypatch.setattr(g, "MAIL_FILE", fake_file)
-    creds = "GMAIL_ADDRESS=fixture@gmail.com\nGMAIL_APP_PASSWORD=abcd efgh ijkl mnop\n"
-    fake_file.write_text(creds)
-    assert g.mail_settings()[:2] == ("abcdefghijklmnop", "fixture@gmail.com")
-    assert g.mail_settings()[2] != __import__("os").environ["CIKGULAJU_WEB_SESSION_SECRET"].encode()
-    assert client.get(g.HOME).status_code == 302
-    fake_file.write_text(creds + "GUEST_OPEN=1\n")
-    assert client.get(g.HOME).status_code == 200
-    fake_file.write_text(creds + "GUEST_OPEN=1\nGUEST_OPEN=0\n")
-    assert client.get(g.HOME).status_code == 302
-    fake_file.write_bytes(b"\xff" * 1025)
-    assert g.mail_settings() is None
+    assert client.get(g.HOME+"/pesanan").status_code==404
