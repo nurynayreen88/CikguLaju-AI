@@ -50,3 +50,10 @@ def app_preview():
     response.headers["X-Robots-Tag"] = "noindex, nofollow"
     response.headers["Content-Security-Policy"] = "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
     return response
+
+
+@bp.get("/assets/cikgulaju-install.js")
+def app_install_script():
+    response = send_file(DIRECTORY / "cikgulaju-install.js", mimetype="text/javascript", conditional=True, max_age=300)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
