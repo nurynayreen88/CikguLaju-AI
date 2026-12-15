@@ -23,3 +23,27 @@ def public_material_sample(sample):
                          conditional=True, max_age=3600)
     response.headers["X-Content-Type-Options"] = "nosniff"
     return response
+
+
+_TRANSISI_GALLERY = ASSET_DIR / "transisi-contoh"
+_TRANSISI_FILE_RE = __import__("re").compile(r"(?:00-muka-depan|(?:0[1-9]|1[0-9]|20)-m[1-4]-[a-z]{2}-0[1-9])\.webp")
+
+
+@bp.get("/contoh/transisi-tahun-1")
+def public_transisi_gallery():
+    response = send_file(_TRANSISI_GALLERY / "index.html", mimetype="text/html",
+                         conditional=True, max_age=300)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
+
+
+@bp.get("/assets/contoh-transisi/<filename>")
+def public_transisi_gallery_image(filename):
+    if not _TRANSISI_FILE_RE.fullmatch(filename):
+        abort(404)
+    path = _TRANSISI_GALLERY / filename
+    if not path.is_file():
+        abort(404)
+    response = send_file(path, mimetype="image/webp", conditional=True, max_age=3600)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    return response
