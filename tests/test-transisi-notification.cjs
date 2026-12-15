@@ -3,14 +3,15 @@ const s=fs.readFileSync('web_v1_static_preview/admin-usage.js','utf8');
 const start=s.lastIndexOf('(function',s.indexOf('const top=get("web-admin-top")'));
 const doc=Object.create(null),actions=[],opened=[];
 function el(){return {hidden:false,textContent:'',children:[],dataset:{},addEventListener(k,fn){this[k]=fn;},replaceChildren(...nodes){this.children=nodes;},append(...m){this.children.push(...m);},classList:{toggle(){}},scrollIntoView(){},remove(){this.removed=true;}};}
-const get=k=>doc[k]||=(el()); let transisi=2,sets=3,main=1;
+const get=k=>doc[k]||=(el()); let transisi=2,sets=3,main=1,guest=0;
 const rakan=get('rakan-shortcut'),zip=get('transisi-shortcut');
 get('web-admin-top').querySelector=k=>k.includes('transisi')?zip:rakan;
 rakan.dataset.adminShortcut='payment';zip.dataset.adminShortcut='transisi';
-const box={AbortSignal,window:{addEventListener(){},setInterval(){},
+const box={AbortSignal,window:{addEventListener(){},setInterval(){}, location:{assign(url){opened.push(url);}},
  cikgulajuSelectAdminPayment(kind){opened.push(kind);}},document:{createElement:el,createTextNode:s=>s,getElementById:get,querySelectorAll(sel){return sel.includes('shortcut')?[rakan]:[];},addEventListener(){},hidden:false},fetch:async route=>{
  actions.push(route);
  if(route.includes('rph/zip-sale/admin/pending-count'))return {ok:sets!==null,json:async()=>({pending:sets})};
+ if(route==='/transisi-tahun-1/beli/admin/pending-count')return {ok:guest!==null,json:async()=>({pending:guest})};
  if(route.includes('pending-count'))return {ok:true,json:async()=>({pending:transisi})};
  return {status:200,ok:true,json:async()=>({items:[],counts:{payment:main},total:main,more:false})};
 }};
@@ -18,7 +19,7 @@ vm.runInNewContext(s.slice(start),box);
 const tick=()=>new Promise(r=>setImmediate(r));
 (async()=>{
  await tick();
- assert.equal(actions.length,3);
+ assert.equal(actions.length,4);
  assert.equal(zip.removed,true);
  assert.equal(rakan.children[0],'💳 Bayaran ');
  assert.equal(get('admin-notify-payment').textContent,'6');
@@ -36,5 +37,20 @@ const tick=()=>new Promise(r=>setImmediate(r));
  assert.equal(get('admin-notify-payment').textContent,'0');
  assert.equal(get('admin-notify-list').children.length,0);
  assert.equal(get('admin-notify-count').textContent,'0');
- console.log('Unified payment shortcut, three counts, partial service failures and correct routing verified.');
+ guest=2;box.window.cikgulajuAdminNotificationsRefresh();await tick();
+ assert.equal(get('admin-notify-count').textContent,'2');
+ assert.equal(get('admin-notify-payment').textContent,'2');
+ const guestRow=get('admin-notify-list').children[0];
+ assert.equal(guestRow.children[0].children[0].textContent,'Resit Transisi tanpa akaun menunggu semakan');
+ guestRow.children[1].click();
+ assert.equal(opened.at(-1),'/transisi-tahun-1/beli/admin?status=review_pending');
+ rakan.click();
+ assert.equal(opened.at(-1),'/transisi-tahun-1/beli/admin?status=review_pending');
+ transisi=1;sets=3;main=2;box.window.cikgulajuAdminNotificationsRefresh();await tick();
+ assert.equal(get('admin-notify-count').textContent,'8');
+ assert.equal(get('admin-notify-list').children.length,2);
+ guest=null;box.window.cikgulajuAdminNotificationsRefresh();await tick();
+ assert.equal(get('admin-notify-payment').textContent,'6*');
+ assert.equal(get('admin-notify-count').textContent,'6');
+ console.log('Unified payment shortcut, guest receipt counts and route, partial failures, and preserved legacy counts verified.');
 })().catch(e=>{console.error(e);process.exitCode=1;});
