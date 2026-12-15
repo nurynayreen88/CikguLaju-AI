@@ -75,6 +75,8 @@ from web.transisi_review_web import install as install_transisi_review
 install_transisi_review(app)
 from web.transisi_zip_sales import bp as transisi_zip_sales_bp
 app.register_blueprint(transisi_zip_sales_bp)
+from web.transisi_guest_checkout import bp as transisi_guest_bp
+app.register_blueprint(transisi_guest_bp)
 from web.admin_usage_web import bp as admin_usage_bp
 app.register_blueprint(admin_usage_bp)
 from web.admin_users_web import bp as admin_users_bp

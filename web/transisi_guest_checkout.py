@@ -1,0 +1,425 @@
+"""Account-free, manually reviewed Transisi purchases; disabled by default."""
+from datetime import datetime, timezone
+import hashlib
+import hmac
+import json
+import os
+import re
+from secrets import token_hex, token_urlsafe
+from functools import lru_cache
+from time import time, monotonic
+from urllib.error import HTTPError
+from urllib.parse import urlencode
+from uuid import uuid4
+
+from flask import Blueprint, Response, abort, redirect, render_template_string, request, send_file, url_for
+
+from web import transisi_zip_sales as legacy
+from web.teacher_profile_routes import _config
+from web.transisi_guest_protocol import SECONDS, rate_key, read_token, signed_token
+
+bp = Blueprint("transisi_guest", __name__)
+HOME = "/transisi-tahun-1/beli"
+TABLE = "transisi_guest_orders"
+COOKIE = "__Secure-transisi_guest"
+NAV = "/menu/pusat-admin"
+FIELDS = "id,reference,revision,issued_at,status,receipt_path,receipt_mime,receipt_sha"
+ORIGIN = legacy.BASE
+
+
+def signing_key():
+    master = os.environ.get("CIKGULAJU_WEB_SESSION_SECRET", "").encode()
+    if len(master) < 32:
+        return None
+    return hmac.digest(master, b"CikguLaju / Transisi guest order only / v2", "sha256")
+
+
+@lru_cache(maxsize=4)
+def release_state(slot):
+    # No configuration changes or secrets required in Render. Only service_role
+    # can read the one row, and application code has no endpoint to update it.
+    config = _config()
+    if not config or not signing_key():
+        return "off"
+    try:
+        rows = rest(config, "transisi_guest_release", where={
+            "select": "state", "slug": "eq.guest-link", "limit": "1"})
+        return rows[0]["state"] if len(rows) == 1 else "off"
+    except Exception:
+        return "off"
+
+
+def available():
+    return release_state(int(monotonic() // 20)) == "open" and legacy.open_sales()
+
+
+def existing_available():
+    return release_state(int(monotonic() // 20)) in {"open", "fulfil_only"} and legacy.ready()
+
+
+def require_open():
+    if not available():
+        abort(404)
+
+
+def require_existing():
+    if not existing_available():
+        abort(404)
+
+
+def conf():
+    result = _config()
+    if not result or not result.get("supabase_url") or not result.get("supabase_key"):
+        abort(503)
+    return result
+
+
+def now_iso():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def rest(config, resource, *, method="GET", where=None, data=None, limit=65536):
+    try:
+        full = "/rest/v1/" + resource
+        if where:
+            full += "?" + urlencode(where)
+        data = None if data is None else json.dumps(data, separators=(",", ":")).encode()
+        raw = legacy._http(config, method, full, payload=data, limit=limit,
+                           headers={"Prefer": "return=representation"})
+        return json.loads(raw)
+    except HTTPError as error:
+        abort(409 if error.code in (409, 412) else 503)
+    except (legacy.ProfileUnavailable, OSError, ValueError, TypeError):
+        abort(503)
+
+
+def row(config, order_id):
+    rows = rest(config, TABLE, where={"id": "eq." + str(order_id), "select": FIELDS, "limit": "1"})
+    if len(rows) != 1:
+        abort(404)
+    return rows[0]
+
+
+def change(config, item, expected, payload):
+    filters = {"id": "eq." + item["id"], "status": "eq." + expected,
+               "revision": "eq." + item["revision"], "select": FIELDS}
+    result = rest(config, TABLE, method="PATCH", where=filters, data=payload)
+    if len(result) != 1:
+        abort(409)
+    return result[0]
+
+
+def use_token(config, entry):
+    try:
+        order_id, revision = read_token(signing_key() or b"", entry)
+    except ValueError:
+        abort(403)
+    item = row(config, order_id)
+    if not hmac.compare_digest(item["revision"], revision):
+        abort(403)
+    return item
+
+
+def order_link(item):
+    cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
+    return ORIGIN + url_for("transisi_guest.resume") + "#" + cap
+
+
+def set_order_cookie(item, response):
+    cap = signed_token(signing_key(), item["id"], item["revision"], item["issued_at"])
+    remaining = min(SECONDS, item["issued_at"] + SECONDS - int(time()))
+    if remaining < 1:
+        abort(403)
+    response.set_cookie(COOKIE, cap, max_age=remaining, secure=True, httponly=True,
+                        samesite="Strict", path=HOME + "/")
+    return response
+
+
+PAGE = r"""<!doctype html><html lang=ms><meta charset=utf-8>
+<meta name=viewport content="width=device-width,initial-scale=1"><title>{{title}} · CikguLaju</title>
+<style nonce="{{nonce}}">
+body{font:16px/1.55 system-ui,sans-serif;max-width:660px;margin:auto;padding:16px;color:#173d37;background:#f5f9f6}
+main{padding:clamp(16px,4vw,30px);background:white;border:1px solid #cce4dc;border-radius:16px}
+label,details{display:block;margin:12px 0}img{display:block;max-width:min(100%,280px);margin:12px 0}
+input:not([type=checkbox]){display:block;box-sizing:border-box;width:100%;max-width:100%;padding:10px;font:inherit}
+button,a.action{display:inline-block;padding:10px 14px;border:none;border-radius:8px;background:#087568;color:white;font:inherit;font-weight:bold;text-decoration:none}a{color:#075349}
+article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:1.3rem;font-weight:bold}.warn{font-weight:bold;color:#8c3b12}
+</style>
+<main><a href="{{back}}">{{back_label}}</a><h1>{{title}}</h1>
+{% if message %}<p role=status>{{message}}</p>{% endif %}
+{% if mode=='start' %}
+<p><b>RM10 sekali bayar</b> · RPH dan lembaran murid dalam ZIP. Tiada akaun atau e-mel diperlukan.</p>
+<form method=post><input type=hidden name=action value=start><button>Buat Pesanan RM10</button></form>
+<p>Simpan pautan peribadi selepas pesanan dibuat. Gunakannya untuk semak bayaran dan muat turun. Pautan sah selama 30 hari.</p>
+{% elif mode=='resume' %}
+<form method=post id=cap><input name=token type=hidden id=token>
+<button disabled id=go>Buka Status Pesanan</button></form>
+<p id=help>Buka pautan peribadi yang anda simpan semasa membuat pesanan.</p>
+<script nonce="{{nonce}}">
+const token=location.hash.slice(1);
+if (/^[a-f0-9]{32}\.[a-f0-9]{32}\.[0-9]{1,11}\.[A-Za-z0-9_-]{43}$/.test(token)) {
+  document.getElementById("token").value=token;
+  document.getElementById("go").disabled=false;
+  document.getElementById("help").textContent="Tekan butang untuk semak status.";
+  history.replaceState(null,"",location.pathname);
+}
+</script>
+{% elif mode=='order' %}
+<p><b>Kod pesanan: {{order.reference}}</b></p>
+<label>Pautan pesanan peribadi <input readonly id=orderLink value="{{saved_link}}" aria-label="Pautan pesanan peribadi"></label>
+<button type=button id=copyLink>Salin Pautan Pesanan</button><p id=linkResult role=status></p>
+<p>Simpan pautan sebelum bayar. Jangan kongsi pautan ini; sesiapa yang mempunyai pautan boleh mengakses pesanan.</p>
+<script nonce="{{nonce}}">
+document.getElementById("copyLink").addEventListener("click",async()=>{
+ const f=document.getElementById("orderLink");
+ try { await navigator.clipboard.writeText(f.value); document.getElementById("linkResult").textContent="Pautan disalin."; }
+ catch { f.select(); document.getElementById("linkResult").textContent="Salin pautan yang dipilih."; }
+});
+</script>
+{% if order.status=='open' %}
+<p>1. Salin kod pesanan ini ke ruangan <b>Reference</b> dalam aplikasi bank.</p>
+<label>Kod pesanan <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Kod</button><p id=copied role=status></p>
+<script nonce="{{nonce}}">
+document.getElementById("copy").addEventListener("click",async()=>{
+  const f=document.getElementById("ref");
+  try { await navigator.clipboard.writeText(f.value); document.getElementById("copied").textContent="Kod disalin."; }
+  catch { f.select(); document.getElementById("copied").textContent="Salin kod yang dipilih."; }
+});
+</script>
+<p>2. Imbas kod QR dan bayar <b>RM10.00</b>.</p><img alt="Kod QR DuitNow untuk Modul Transisi" src="{{url_for('transisi_guest.qr')}}">
+<form method=post action="{{url_for('transisi_guest.receipt')}}" enctype=multipart/form-data>
+<label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
+<button>Hantar Resit</button></form>
+{% elif order.status=='review_pending' %}<p>Resit {{order.reference}} diterima. Tunggu semakan admin. Jangan bayar semula.</p>
+{% elif order.status=='approved' %}
+<p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP</button></form>
+{% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
+{% elif mode=='admin' %}
+<p>Sahkan transaksi RM10 dan kod Reference di bank sebelum meluluskan.</p>
+<p><a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a></p>
+{% for entry in orders %}<article><h2>{{entry.reference}}</h2>
+<p>RM10.00 · Pesanan tanpa akaun</p>
+<a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}">Buka resit</a>
+{% if entry.status=='review_pending' %}
+<form method=post action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
+<input type=hidden name=proof value="{{entry.receipt_sha}}">
+<label>Nombor transaksi bank <input name=bank_ref maxlength=80></label>
+<label><input type=checkbox name=confirm value=1> Saya semak amaun, kod pesanan dan transaksi sebenar.</label>
+<button name=decision value=approved>Luluskan Bayaran</button>
+<button name=decision value=rejected>Tolak Resit</button></form>
+{% endif %}</article>{% else %}<p>Tiada pesanan dalam senarai ini.</p>{% endfor %}
+{% if more %}<p><a href="?status={{status_label}}&amp;page={{page+1}}">Halaman seterusnya</a></p>{% endif %}
+{% endif %}</main></html>"""
+
+
+def page(title, mode="", status=200, **context):
+    nonce = token_urlsafe(24)
+    back = legacy.HOME + "/admin" if mode == "admin" else "/contoh/transisi-tahun-1"
+    body = render_template_string(PAGE, title=title, mode=mode, nonce=nonce, back=back,
+                                  back_label="Kembali ke Bayaran ZIP Transisi" if mode == "admin"
+                                  else "Lihat contoh Transisi", **context)
+    out = Response(body, status, mimetype="text/html")
+    out.headers["Content-Security-Policy"] = (f"default-src 'none'; style-src 'nonce-{nonce}'; "
+        f"script-src 'nonce-{nonce}'; img-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'")
+    return out
+
+
+@bp.after_request
+def protect(response):
+    response.headers.update({"Cache-Control": "private, no-store", "Referrer-Policy": "no-referrer",
+                             "X-Content-Type-Options": "nosniff", "X-Robots-Tag": "noindex, nofollow"})
+    return response
+
+
+@bp.get(HOME)
+def start():
+    if not available():
+        return redirect("/menu/transisi-tahun-1#transisi-zip-bottom", code=302)
+    return page("Beli Modul Transisi Tahun 1", "start")
+
+
+@bp.post(HOME)
+def create():
+    require_open()
+    legacy.post_limit(4096)
+    ip = request.remote_addr or "unknown"
+    issued = int(time())
+    item = dict(id=str(uuid4()), revision=token_hex(16), issued_at=issued,
+                reference="TR-" + token_hex(8).upper())
+    params = {"p_" + k: v for k,v in item.items()}
+    params["p_ip_key"] = rate_key(signing_key(), ip, issued // 86400)
+    if rest(conf(), "rpc/start_transisi_guest_order", method="POST", data=params) is not True:
+        return page("Cuba sebentar lagi", status=429, message="Pesanan belum dibuat. Jangan bayar lagi.")
+    return set_order_cookie(item, redirect(url_for("transisi_guest.order"), code=303))
+
+
+@bp.route(HOME + "/status", methods=["GET", "POST"])
+def resume():
+    require_existing()
+    if request.method == "GET":
+        return page("Semak Status Pesanan", "resume")
+    legacy.post_limit(4096)
+    item = use_token(conf(), request.form.get("token", ""))
+    return set_order_cookie(item, redirect(url_for("transisi_guest.order"), code=303))
+
+
+def order_cookie(config):
+    return use_token(config, request.cookies.get(COOKIE, ""))
+
+
+@bp.get(HOME + "/pesanan")
+def order():
+    require_existing()
+    item = order_cookie(conf())
+    return page("Pesanan ZIP Transisi", "order", order=item, saved_link=order_link(item))
+
+@bp.get(HOME + "/qr")
+def qr():
+    require_existing()
+    if order_cookie(conf())["status"] != "open":
+        abort(403)
+    try:
+        raw, mime = legacy._shared_qr()
+        if not hmac.compare_digest(hashlib.sha256(raw).hexdigest(), legacy._current_qr_pin()):
+            abort(503)
+    except (OSError, ValueError, legacy.ProfileUnavailable):
+        abort(503)
+    return Response(raw, mimetype=mime)
+
+
+@bp.post(HOME + "/resit")
+def receipt():
+    require_existing()
+    legacy.post_limit(legacy.MAX_RECEIPT + 16384)
+    config = conf()
+    item = order_cookie(config)
+    if item["status"] != "open":
+        abort(409)
+    file = request.files.get("receipt")
+    if not file:
+        abort(400)
+    raw, mime = file.read(legacy.MAX_RECEIPT + 1), file.mimetype
+    try:
+        ext = legacy._validate_receipt(raw, mime)
+    except ValueError:
+        return page("Resit belum diterima", status=400, message="Hantar PDF, JPG, PNG atau WEBP sehingga 4 MB. Jangan bayar semula.")
+    mime = next(key for key, value in legacy.CONTENT_TYPES.items() if value == ext)
+    digest = hashlib.sha256(raw).hexdigest()
+    if legacy._rakan_receipt_exists(config, digest) or legacy._rest(config, "GET", {
+            "select": "id", "receipt_sha": "eq." + digest, "limit": "1"}):
+        abort(409)
+    path = "transisi-guest/" + item["id"] + "/" + digest + ext
+    try:
+        legacy._receipt(config, "POST", path, raw, mime)
+    except HTTPError as error:
+        # Narrow recovery for a successful upload followed by a lost response.
+        if error.code != 409:
+            abort(503)
+        try:
+            saved = legacy._receipt(config, "GET", path)
+            if hashlib.sha256(saved).hexdigest() != digest:
+                abort(409)
+        except (OSError, legacy.ProfileUnavailable):
+            abort(503)
+    except (OSError, legacy.ProfileUnavailable):
+        abort(503)
+    change(config, item, "open", {"status": "review_pending", "receipt_path": path,
+        "receipt_mime": mime, "receipt_sha": digest})
+    return redirect(url_for("transisi_guest.order"), code=303)
+
+
+@bp.post(HOME + "/muat-turun")
+def download():
+    require_existing()
+    legacy.post_limit(4096)
+    config = conf()
+    item = order_cookie(config)
+    if item["status"] != "approved":
+        abort(403)
+    try:
+        archive = legacy._download_file(config, legacy._delivery_pin())
+    except (OSError, ValueError, legacy.ProfileUnavailable):
+        abort(503)
+    return send_file(archive, mimetype="application/zip",
+                     as_attachment=True, download_name="CikguLaju-Modul-Transisi-Tahun-1.zip")
+
+def guest_admin():
+    account = legacy.gate(admin=True)
+    require_existing()
+    return account
+
+
+@bp.get(HOME + "/admin")
+def admin():
+    config, _ = guest_admin()
+    status = request.args.get("status", "review_pending")
+    if status not in {"review_pending", "approved", "rejected"}:
+        abort(400)
+    n = request.args.get("page", 0, type=int)
+    if not 0 <= n <= 100:
+        abort(400)
+    rows = rest(config, TABLE, where={"status": "eq." + status, "select": FIELDS,
+        "order": "created_at.desc,id", "limit": "21", "offset": str(n * 20)})
+    return page("Bayaran ZIP Transisi · Tanpa akaun", "admin", orders=rows[:20],
+                more=len(rows)>20, status_label=status, page=n)
+
+
+def validated_proof(config, item):
+    mime = item["receipt_mime"]
+    ext = legacy.CONTENT_TYPES.get(mime)
+    digest = item["receipt_sha"]
+    if not ext or not re.fullmatch(r"[a-f0-9]{64}", digest or ""):
+        abort(409)
+    expected = "transisi-guest/" + item["id"] + "/" + digest + ext
+    if item["receipt_path"] != expected:
+        abort(409)
+    try:
+        raw = legacy._receipt(config, "GET", expected)
+    except (OSError, legacy.ProfileUnavailable):
+        abort(503)
+    try:
+        valid = legacy._validate_receipt(raw, mime) == ext
+    except ValueError:
+        valid = False
+    if not valid or hashlib.sha256(raw).hexdigest() != digest:
+        abort(409)
+    return raw, mime, ext
+
+
+@bp.get(HOME + "/admin/<uuid:order_id>/resit")
+def admin_proof(order_id):
+    config, _ = guest_admin()
+    item = row(config, order_id)
+    raw, mime, ext = validated_proof(config, item)
+    response = Response(raw, mimetype=mime)
+    response.headers["Content-Disposition"] = 'attachment; filename="resit-transisi' + ext + '"'
+    response.headers["Content-Security-Policy"] = "default-src 'none'; sandbox"
+    return response
+
+
+@bp.post(HOME + "/admin/<uuid:order_id>/semak")
+def admin_review(order_id):
+    config, uid = guest_admin()
+    legacy.post_limit(4096)
+    item = row(config, order_id)
+    if item["status"] != "review_pending" or request.form.get("proof") != item["receipt_sha"]:
+        abort(409)
+    decision = request.form.get("decision")
+    if decision not in {"approved", "rejected"}:
+        abort(400)
+    patch = {"status": decision, "reviewer_id": uid, "reviewed_at": now_iso()}
+    if decision == "approved":
+        raw = request.form.get("bank_ref", "").upper()
+        if len(raw)>80 or re.search(r"[^A-Z0-9 ._/-]", raw) or request.form.get("confirm") != "1":
+            abort(400)
+        bank = re.sub(r"[ ._/-]", "", raw)
+        if not legacy.REF.fullmatch(bank):
+            abort(400)
+        validated_proof(config, item)
+        if legacy._rakan_receipt_exists(config, item["receipt_sha"]) or legacy._rest(config, "GET", {
+           "select": "id", "or": "(bank_ref.eq." + bank + ",receipt_sha.eq." + item["receipt_sha"] + ")",
+           "limit": "1"}):
+            abort(409)
+        patch.update(bank_ref=bank)
+    change(config, item, "review_pending", patch)
+    return redirect(url_for("transisi_guest.admin", status=decision), code=303)
