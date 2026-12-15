@@ -346,6 +346,7 @@ class GuestReceiptPreview(unittest.TestCase):
         with self.client.application.test_request_context():
             response = self.guest.page("Pesanan", "order", order={
                 "status": "open", "reference": "TR-FIXTURE", "amount_sen": 500})
+        self.assertIn(b'Reference / Payment Details', response.data)
         self.assertIn(b'Reference bayaran', response.data)
         self.assertIn(b'Salin Reference', response.data)
         self.assertIn(b'name=receipt', response.data)
