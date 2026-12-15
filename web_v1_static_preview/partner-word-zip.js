@@ -4,6 +4,7 @@
  const zipObject=(pack,r)=>r.layout==="tahun-unit"?pack[1].replace(/\.zip$/,"-ikut-unit-v3.zip"):pack[1];
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kssr/5/ENGLISH_SK_T5",[151,"kssr-english-sk-tahun-5-word-ikut-topik-v1.zip"]],
   ["kssr/2/MORAL_SK_T2",[96,"kssr-pendidikan-moral-sk-tahun-2-rph-dan-bahan-v1.zip"]],
   ["kssr/2/PK_PPKI_T2_T4",[222,"kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-4-ikut-unit-v1.zip"]],
   ["kssr/5/PK_PPKI_T5_T6",[153,"kssrpk-pengurusan-kehidupan-ppki-tahun-5-hingga-6-ikut-unit-v1.zip"]],

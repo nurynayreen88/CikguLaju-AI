@@ -112,3 +112,15 @@ test('Moral Year 2 is a separate KSSR SK set with matching PDF materials',()=>{
  assert.equal(result.children[0].dataset.partnerPack,'kp2027/1/MORAL_KP2027');
  assert.doesNotMatch(result.children[0].children[1].textContent,/bahan PDF/);
 });
+
+test('English SK Year 5 is a dedicated 151-doc KSSR Word-only set',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');subject.choose('Bahasa Inggeris SK');
+ assert.deepEqual(opts(year),['','5']);year.choose('5');
+ assert.equal(result.children.length,1);
+ assert.equal(result.children[0].dataset.partnerPack,'kssr/5/ENGLISH_SK_T5');
+ assert.match(result.children[0].children[1].textContent,/151 RPH Word/);
+ assert.doesNotMatch(result.children[0].children[1].textContent,/lembaran|bahan PDF/);
+ stream.choose('pendidikan-khas');curriculum.choose('KSSR');
+ assert.ok(!opts(subject).includes('Bahasa Inggeris SK'));
+});
