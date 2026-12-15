@@ -28,7 +28,7 @@ class TeacherFieldsRoutes(TestCase):
             return p
         apply(patch.object(edition, "published", return_value=True))
         self.read = apply(patch.object(edition, "_read_member", return_value=self.raw))
-        apply(patch.object(edition, "manifest", return_value={"rows": [{"id": "M1-AM-01"}]}))
+        apply(patch.object(edition, "manifest", return_value={"rows": [{"id": "M1-AM-01", "subject": "Alam dan Manusia"}]}))
 
     def download(self, fmt="word", json=PAYLOAD, origin=origin, args=""):
         return self.client.post(edition.PREFIX+self.key+fmt+args, json=json,
@@ -38,10 +38,13 @@ class TeacherFieldsRoutes(TestCase):
         resp = self.download()
         self.assertEqual(resp.status_code, 200)
         self.assertEqual(resp.headers["Cache-Control"], "private, no-store")
+        self.assertEqual(resp.headers["Content-Disposition"],
+                         "attachment; filename=RPH-Transisi-SK-Alam-dan-Manusia-M1-AM-01.docx")
         text = Document(BytesIO(resp.data)).tables[0].cell(1,0).text
         self.assertIn("1 Ujian", text)
         plain = self.client.get(edition.PREFIX+self.key+"word", base_url=self.origin)
         self.assertEqual(plain.data, self.raw)
+        self.assertEqual(plain.headers["Content-Disposition"], resp.headers["Content-Disposition"])
 
     def test_post_cannot_skip_access_or_change_release(self):
         self.paid = 401
@@ -65,6 +68,8 @@ class TeacherFieldsRoutes(TestCase):
             resp = self.download(fmt="pdf")
         self.assertEqual(resp.status_code, 200)
         self.assertEqual(resp.mimetype, "application/pdf")
+        self.assertEqual(resp.headers["Content-Disposition"],
+                         "attachment; filename=RPH-Transisi-SK-M1-AM-01.pdf")
         customized, fields = convert.call_args.args
         self.assertEqual(fields["Bil. murid:"], "24")
         self.assertIn("1 Ujian",Document(BytesIO(customized)).tables[0].cell(1,0).text)
