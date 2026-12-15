@@ -58,7 +58,7 @@ def app_fixture(monkeypatch):
         if resource.startswith("rpc/"):
             item={k[2:]:v for k,v in data.items()}
             if len(db)>=4:return False
-            item.update(status="open")
+            item.update(status="open",amount_sen=g.displayed_price(mode))
             db[item["id"]]=item
             return True
         rows=[v for v in db.values() if all(str(v.get(k))==value[3:] for k,value in where.items() if value.startswith("eq."))]
@@ -70,10 +70,10 @@ def app_fixture(monkeypatch):
         return files[path]
     monkeypatch.setattr(g,"rest",rest)
     monkeypatch.setattr(legacy,"_receipt",proof,raising=False)
-    g.release_state.cache_clear()
+    g.release_settings.cache_clear()
     app=Flask(__name__);app.register_blueprint(g.bp)
     yield app.test_client(), db, mode
-    g.release_state.cache_clear()
+    g.release_settings.cache_clear()
 
 def test_end_to_end_without_email(app_fixture):
     client, db, mode=app_fixture
@@ -117,9 +117,29 @@ def test_release_defaults_and_fulfil_only(app_fixture):
     client,_,mode=app_fixture
     origin={"Origin":legacy.BASE}
     assert client.post(g.HOME,data={"action":"start"},headers=origin).status_code==303
-    mode["state"]="fulfil_only";g.release_state.cache_clear()
+    mode["state"]="fulfil_only";g.release_settings.cache_clear()
     assert client.post(g.HOME,data={"action":"start"},headers=origin).status_code==404
     assert client.get(g.HOME+"/pesanan").status_code==200
-    mode["state"]="off";g.release_state.cache_clear()
+    mode["state"]="off";g.release_settings.cache_clear()
     assert client.get(g.HOME).status_code==302
     assert client.get(g.HOME+"/pesanan").status_code==404
+
+def test_promo_is_displayed_and_existing_order_does_not_change(app_fixture):
+    from datetime import datetime, timedelta, timezone
+    client, db, mode = app_fixture
+    now = datetime.now(timezone.utc)
+    start, end = now - timedelta(hours=1), now + timedelta(hours=47)
+    mode.update(promo_starts_at=start.isoformat(), promo_ends_at=end.isoformat())
+    g.release_settings.cache_clear()
+    assert b"RM8 sekali bayar" in client.get(g.HOME).data
+    assert g.displayed_price(mode, now=start) == 800
+    assert g.displayed_price(mode, now=end) == 1000
+    assert client.post(g.HOME, data={"action":"start","amount_sen":"5"},
+                       headers={"Origin":legacy.BASE}).status_code == 303
+    assert next(iter(db.values()))["amount_sen"] == 800
+    assert b"RM8.00" in client.get(g.HOME+"/pesanan").data
+    mode.update(promo_starts_at=(now-timedelta(hours=49)).isoformat(),
+                promo_ends_at=(now-timedelta(hours=1)).isoformat())
+    g.release_settings.cache_clear()
+    assert b"RM10 sekali bayar" in client.get(g.HOME).data
+    assert b"RM8.00" in client.get(g.HOME+"/pesanan").data
