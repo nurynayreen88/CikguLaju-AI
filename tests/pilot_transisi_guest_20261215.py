@@ -49,8 +49,8 @@ def test_protocol():
 
 @pytest.fixture
 def app_fixture(monkeypatch):
-    for k,v in {"CIKGULAJU_TRANSISI_GUEST_OPEN":"1","CIKGULAJU_TRANSISI_MAIL_API_KEY":"re_fixture",
-                "CIKGULAJU_TRANSISI_MAIL_FROM":"test@example.test",
+    for k,v in {"CIKGULAJU_TRANSISI_GUEST_OPEN":"1","CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD":"abcdefghijklmnoq",
+                "CIKGULAJU_TRANSISI_GMAIL_ADDRESS":"dedicatedfixture@gmail.com",
                 "CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY":"61"*32}.items():
         monkeypatch.setenv(k,v)
     db, files, deliveries = {}, {}, []
@@ -109,10 +109,32 @@ def test_end_to_end(app_fixture):
     no_session=client.application.test_client()
     assert no_session.get(download.path).status_code==200
     assert no_session.post(download.path,data={"token":download.fragment},headers=origin).data==b"FAKE PRIVATE ZIP"
-    assert b"E-mel diterima penyedia" in client.get(g.HOME+"/admin?status=approved",headers=admin).data
+    assert b"Gmail menerima e-mel" in client.get(g.HOME+"/admin?status=approved",headers=admin).data
 
 def test_closed_falls_back(app_fixture, monkeypatch):
     client,_,_=app_fixture
-    monkeypatch.delenv("CIKGULAJU_TRANSISI_MAIL_API_KEY")
+    monkeypatch.delenv("CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD")
     assert client.get(g.HOME).status_code==302
     assert client.post(g.HOME).status_code==404
+
+def test_gmail_transport_uses_one_envelope_and_tls():
+    saved = {}
+    class SMTP:
+        def __init__(self, host, port, **kwargs):
+            assert (host, port) == ("smtp.gmail.com", 465)
+            assert kwargs["context"].check_hostname
+        def login(self, user, password):
+            assert user == "dedicatedfixture@gmail.com"
+        def send_message(self, msg, *, from_addr, to_addrs):
+            saved.update(msg=msg, sender=from_addr, recipient=to_addrs)
+            return {}
+        def close(self):
+            pass
+    p.deliver("abcdefghijklmnoq","dedicatedfixture@gmail.com","order@example.test",
+              kind="download", order_id=__import__("uuid").uuid4(), revision="c"*32,
+              url="https://cikgulaju-web.onrender.com/transisi-tahun-1/beli/muat-turun#fixture",
+              smtp_factory=SMTP)
+    assert saved["recipient"] == ["order@example.test"]
+    assert saved["sender"] == "dedicatedfixture@gmail.com"
+    assert saved["msg"].get_body(("html",)).get_content().count("<a href=")==1
+    assert "Muat Turun ZIP" in saved["msg"].get_body(("plain",)).get_content()

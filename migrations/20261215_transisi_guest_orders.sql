@@ -15,7 +15,7 @@ create table public.transisi_guest_orders (
  receipt_path text, receipt_mime text, receipt_sha text unique,
  reviewer_id bigint, bank_ref text unique, reviewed_at timestamptz,
  approved_revision text check(approved_revision ~ '^[a-f0-9]{32}$'),
- approved_issued_at bigint, sent_at timestamptz,
+ approved_issued_at bigint, sent_at timestamptz, send_claimed_at timestamptz,
  check(status not in ('review_pending','approved','rejected') or
        (receipt_path is not null and receipt_mime is not null and receipt_sha ~ '^[0-9a-f]{64}$')),
  check(status <> 'approved' or (bank_ref is not null and reviewer_id is not null and

@@ -1,17 +1,17 @@
 """Purpose-bound capabilities and transactional mail for Transisi guest checkout."""
 import base64
-import hashlib
 import hmac
-import json
 import re
 import time
+import smtplib
+import ssl
+from email.message import EmailMessage
+from email.utils import formataddr
 from html import escape
-from urllib.request import Request, HTTPSHandler, build_opener
 from uuid import UUID
 
-from web.teacher_profile_store import NoRedirect
-
-MAIL_URL = "https://api.resend.com/emails"
+SMTP_HOST = "smtp.gmail.com"
+SMTP_PORT = 465
 EMAIL = re.compile(r"[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+\Z")
 LIFETIMES = {"verify": 1800, "order": 7 * 86400, "download": 7 * 86400}
 ISSUE = re.compile(r"[0-9a-f]{32}\Z")
@@ -62,26 +62,41 @@ def rate_key(secret, purpose, value):
     return hmac.digest(secret, f"rate/v1|{purpose}|{value}".encode(), "sha256").hex()
 
 
-def deliver(api_key, sender, recipient, *, kind, order_id, revision, url, opener=None):
-    recipient = normalize_email(recipient)
+def deliver(app_password, sender, recipient, *, kind, order_id, revision, url, smtp_factory=None):
+    sender, recipient = normalize_email(sender), normalize_email(recipient)
+    if not sender.lower().endswith("@gmail.com") or not re.fullmatch(r"[A-Za-z0-9]{16}", app_password):
+        raise ValueError("Dedicated Gmail account is not configured")
     if not re.fullmatch(r"[a-f0-9]{32}", revision) or kind not in ("verify", "download"):
         raise ValueError("Invalid mail intent")
     if not url.startswith("https://cikgulaju-web.onrender.com/transisi-tahun-1/beli/"):
-        raise ValueError("Unexpected mail destination")
+        raise ValueError("Unexpected mail URL")
     subject = ("Sahkan e-mel untuk pesanan Transisi Tahun 1" if kind == "verify"
                else "Bayaran disahkan: Muat turun Modul Transisi Tahun 1")
     action = "Sahkan e-mel" if kind == "verify" else "Muat Turun ZIP"
-    body = {"from": sender, "to": [recipient], "subject": subject,
-            "text": f"{subject}\n\n{action}: {url}\n\nAbaikan jika anda tidak membuat pesanan ini.",
-            "html": f'<p>{escape(subject)}</p><p><a href="{escape(url, quote=True)}">{action}</a></p>'
-                    '<p>Abaikan jika anda tidak membuat pesanan ini.</p>'}
-    request = Request(MAIL_URL, data=json.dumps(body).encode(), method="POST", headers={
-        "Authorization": "Bearer " + api_key, "Content-Type": "application/json",
-        "Idempotency-Key": f"transisi-{kind}/{UUID(str(order_id)).hex}/{revision}",
-        "User-Agent": "CikguLaju-Transisi/1.0"})
-    with (opener or build_opener(HTTPSHandler(), NoRedirect())).open(request, timeout=10) as response:
-        if response.status != 200:
-            raise OSError("Delivery was not accepted")
-        raw = response.read(8193)
-    if len(raw) > 8192 or not isinstance(json.loads(raw).get("id"), str):
-        raise OSError("Missing delivery acknowledgement")
+    message = EmailMessage()
+    message["From"] = formataddr(("CikguLaju", sender))
+    message["To"] = recipient
+    message["Subject"] = subject
+    message["Message-ID"] = f"<transisi-{kind}.{UUID(str(order_id)).hex}.{revision}@gmail.com>"
+    message.set_content(f"{subject}\n\n{action}: {url}\n\nAbaikan jika anda tidak membuat pesanan ini.")
+    message.add_alternative(
+        f'<p>{escape(subject)}</p><p><a href="{escape(url, quote=True)}">{action}</a></p>'
+        '<p>Abaikan jika anda tidak membuat pesanan ini.</p>', subtype="html")
+    # A successful DATA command confirms acceptance. Do not retry merely because
+    # quitting the SMTP connection fails after that acknowledgement.
+    factory = smtp_factory or smtplib.SMTP_SSL
+    connection = None
+    try:
+        connection = factory(SMTP_HOST, SMTP_PORT, timeout=10, context=ssl.create_default_context())
+        connection.login(sender, app_password)
+        refused = connection.send_message(message, from_addr=sender, to_addrs=[recipient])
+        if refused:
+            raise OSError("Mail submission was not accepted")
+    except smtplib.SMTPException:
+        raise OSError("Gmail did not confirm mail submission") from None
+    finally:
+        if connection is not None:
+            try:
+                connection.close()
+            except OSError:
+                pass

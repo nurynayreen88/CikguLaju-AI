@@ -23,15 +23,15 @@ TABLE = "transisi_guest_orders"
 COOKIE = "__Secure-transisi_guest"
 NAV = "/menu/pusat-admin"
 FIELDS = ("id,email,reference,revision,issued_at,status,receipt_path,receipt_mime,"
-          "receipt_sha,approved_revision,approved_issued_at,sent_at")
+          "receipt_sha,approved_revision,approved_issued_at,sent_at,send_claimed_at")
 ORIGIN = legacy.BASE
 
 
 def mail_settings():
-    key = os.environ.get("CIKGULAJU_TRANSISI_MAIL_API_KEY", "")
-    sender = os.environ.get("CIKGULAJU_TRANSISI_MAIL_FROM", "")
+    key = os.environ.get("CIKGULAJU_TRANSISI_GMAIL_APP_PASSWORD", "").replace(" ", "")
+    sender = os.environ.get("CIKGULAJU_TRANSISI_GMAIL_ADDRESS", "").strip()
     secret = os.environ.get("CIKGULAJU_TRANSISI_GUEST_SIGNING_KEY", "")
-    if not re.fullmatch(r"[0-9a-f]{64}", secret) or not key.startswith("re_") or not sender:
+    if not re.fullmatch(r"[0-9a-f]{64}", secret) or not re.fullmatch(r"[A-Za-z0-9]{16}", key) or not sender.lower().endswith("@gmail.com"):
         return None
     return key, sender, bytes.fromhex(secret)
 
@@ -158,7 +158,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
 <button>Hantar Resit</button></form>
 {% elif order.status=='review_pending' %}<p>Resit {{order.reference}} diterima. Tunggu semakan admin. Jangan bayar semula.</p>
-{% elif order.status=='approved' %}<p>Bayaran {{order.reference}} disahkan. Semak e-mel untuk pautan muat turun.</p>
+{% elif order.status=='approved' %}<p>Bayaran {{order.reference}} disahkan. {% if order.sent_at %}Semak e-mel untuk pautan muat turun.{% else %}Pautan muat turun belum dihantar. Jangan bayar semula.{% endif %}</p>
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
 {% elif mode=='admin' %}
 <p>Sahkan transaksi RM10 dan kod Reference di bank sebelum meluluskan.</p>
@@ -174,7 +174,8 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <button name=decision value=approved>Luluskan Bayaran dan Hantar E-mel</button>
 <button name=decision value=rejected>Tolak Resit</button></form>
 {% elif entry.status=='approved' %}
-{% if entry.sent_at %}<p>E-mel diterima penyedia penghantaran.</p>{% else %}<p class=warn>Bayaran sah. Penghantaran e-mel belum disahkan.</p>
+{% if entry.sent_at %}<p>Gmail menerima e-mel untuk dihantar.</p>{% elif entry.send_claimed_at %}<p class=warn>Bayaran sah. Semak folder Sent Gmail sebelum menghantar semula.</p>
+{% else %}<p class=warn>Bayaran sah. Penghantaran e-mel belum disahkan.</p>
 <form method=post action="{{url_for('transisi_guest.admin_deliver', order_id=entry.id)}}"><button>Cuba Hantar Semula</button></form>{% endif %}
 {% endif %}</article>{% else %}<p>Tiada pesanan dalam senarai ini.</p>{% endfor %}
 {% if more %}<p><a href="?status={{status_label}}&amp;page={{page+1}}">Halaman seterusnya</a></p>{% endif %}
@@ -395,11 +396,19 @@ def admin_proof(order_id):
 
 
 def send_approval(config, item):
-    if item["sent_at"]:
+    if item["sent_at"] or item.get("send_claimed_at"):
         return
-    if int(time()) > item["approved_issued_at"] + 86400:
-        # Outside the email provider's idempotency window, require separate recovery.
+    if int(time()) > item["approved_issued_at"] + 6 * 86400:
         abort(409)
+    # Reserve before SMTP. An ambiguous transport error keeps the claim, rather
+    # than risk a duplicate send; admin can reconcile in the Gmail Sent folder.
+    claimed_at = now_iso()
+    filters = {"id": "eq." + item["id"], "status": "eq.approved",
+               "sent_at": "is.null", "send_claimed_at": "is.null", "select": FIELDS}
+    claimed = rest(config, TABLE, method="PATCH", where=filters,
+                   data={"send_claimed_at": claimed_at})
+    if len(claimed) != 1:
+        return
     try:
         send_message(item, "download")
     except (OSError, ValueError):
