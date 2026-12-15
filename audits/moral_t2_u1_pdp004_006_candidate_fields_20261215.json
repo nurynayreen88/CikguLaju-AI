@@ -1,0 +1,103 @@
+{
+  "status": "REVIEW_ONLY_NOT_LOADED",
+  "year": 2,
+  "subject": "MORAL",
+  "source_variant": "moral-rpt-2027",
+  "source_base": "2d840e51c90873e4abe5a63b9f424692bca1b64b",
+  "verified_scope": "editorial pairing, no runtime integration",
+  "rows": {
+    "004": {
+      "selection": "m96-2-004",
+      "path": "rph_standalone/pendidikan_moral/pengukuhan/year2/sesi_004.md",
+      "blob": "2f8ad2f7374c701100ede49e320c437f0d7e448a",
+      "sp": [
+        "1.1",
+        "1.2"
+      ],
+      "worksheet_sha256": "1d088e7eafe483cc4ffe6ad35c5cbac2c8121e44f99b604719dc56b448206ca8",
+      "worksheet_suffix": "_Bahan_PdP.pdf",
+      "minutes": [
+        5,
+        20,
+        20,
+        10,
+        5
+      ],
+      "activities": [
+        [
+          "Baca gambar dan konteks",
+          "Guru tunjuk satu contoh dan terangkan nilai dalam empat situasi keluarga rekaan.",
+          "Murid padankan empat gambar dengan tindakan dan terangkan satu padanan."
+        ],
+        [
+          "Terangkan tujuan",
+          "Murid warnakan satu pilihan bagi setiap dua situasi, kemudian jelaskan tujuan satu tindakan.",
+          "Pasangan semak bahawa sebab menerangkan tujuan, bukan mengulang tindakan."
+        ],
+        [
+          "Respons individu",
+          "Guru bacakan situasi baharu tanpa pilihan; murid beri dua contoh perlakuan.",
+          "Murid hurai satu tujuan. Guru rekod dua contoh dan satu tujuan secara berasingan sebelum bimbingan."
+        ]
+      ],
+      "replacement_fields": {
+        "OBJEKTIF PEMBELAJARAN": "Murid memberi dua contoh perlakuan patuh kepada ajaran agama dalam keluarga dan menghuraikan satu tujuan bagi salah satu contoh.",
+        "KRITERIA KEJAYAAN": "Dua contoh sesuai dan satu tujuan munasabah diberikan secara individu tanpa pilihan jawapan.",
+        "PENTAKSIRAN": "Nilai dua contoh sesuai (SP 1.1) dan satu huraian tujuan berkaitan (SP 1.2) dalam situasi baharu. Terima respons lisan, tulisan atau AAC. Asingkan respons kendiri daripada respons berpandu.",
+        "BAHAN BANTU MENGAJAR": "Buku Teks Unit 1 (permulaan unit, m/s 1); lembaran bergambar PdP 004; kad konteks dan senarai semak PBD."
+      },
+      "automatic_reflection": [
+        "[  ] murid mencapai kriteria: Dua contoh sesuai dan satu tujuan munasabah diberikan secara individu tanpa pilihan jawapan.",
+        "[  ] murid belum mencapai kriteria.",
+        "Susulan: Bimbing kemahiran yang belum dikuasai dan semak dengan situasi baharu yang setara."
+      ],
+      "manual_reflection": "PRESERVE_VERBATIM"
+    },
+    "006": {
+      "selection": "m96-2-006",
+      "path": "rph_standalone/pendidikan_moral/pengukuhan/year2/sesi_006.md",
+      "blob": "6e743293f6ed0377f8eb3e023e75ff183c1c23b7",
+      "sp": [
+        "1.4"
+      ],
+      "worksheet_sha256": "c7953073dee46a2dfed12da94b0496453f6944438a0e54c4e4e41b663c076cb9",
+      "worksheet_suffix": "_Bahan_PdP.pdf",
+      "minutes": [
+        5,
+        20,
+        20,
+        10,
+        5
+      ],
+      "activities": [
+        [
+          "Empat situasi bergambar",
+          "Guru bacakan empat konteks rekaan dan nyatakan kaitan dengan ajaran keluarga.",
+          "Murid warnakan satu pilihan perasaan bagi setiap gambar selepas mendengar cerita."
+        ],
+        [
+          "Sebab yang munasabah",
+          "Murid pilih dua gambar dan nyatakan sebab bagi perasaan yang dipilih.",
+          "Pasangan cari butiran dalam cerita yang menyokong satu sebab; guru terima sebab yang munasabah."
+        ],
+        [
+          "Perasaan dan sebab secara individu",
+          "Murid tutup bahagian A dan B. Guru bacakan cerita baharu Bahagian C tanpa pilihan emosi.",
+          "Murid beri satu perasaan dan satu sebab. Guru rekod respons awal dan tahap bantuan sebelum maklum balas."
+        ]
+      ],
+      "replacement_fields": {
+        "OBJEKTIF PEMBELAJARAN": "Murid menyatakan satu perasaan yang munasabah selepas watak mematuhi ajaran agama dan mengaitkannya dengan satu sebab dalam situasi.",
+        "KRITERIA KEJAYAAN": "Satu perasaan munasabah dan satu sebab yang berpaut pada situasi dinyatakan secara individu tanpa bank jawapan.",
+        "PENTAKSIRAN": "Nilai satu perasaan dan satu sebab daripada situasi baharu, tanpa pilihan jawapan. Terima respons lisan, tulisan atau AAC. Catat bantuan isi berasingan; perspektif kedua bukan syarat.",
+        "BAHAN BANTU MENGAJAR": "Buku Teks Unit 1 (permulaan unit, m/s 1); lembaran bergambar PdP 006; skrip ringkas guru; senarai semak PBD."
+      },
+      "automatic_reflection": [
+        "[  ] murid mencapai kriteria: Satu perasaan munasabah dan satu sebab yang berpaut pada situasi dinyatakan secara individu tanpa bank jawapan.",
+        "[  ] murid belum mencapai kriteria.",
+        "Susulan: Bimbing kemahiran yang belum dikuasai dan semak dengan situasi baharu yang setara."
+      ],
+      "manual_reflection": "PRESERVE_VERBATIM"
+    }
+  }
+}
