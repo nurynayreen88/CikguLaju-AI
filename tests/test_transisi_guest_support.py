@@ -145,3 +145,59 @@ class TestGuestSupport(TestCase):
         self.assertEqual(full.status_code,429)
         self.assertEqual(self.files,{})
         self.assertEqual(self.calls,[])
+
+
+class TestMemberPromotion(TestCase):
+    def setUp(self):
+        self.legacy = guest.legacy
+        app = Flask(__name__)
+        app.register_blueprint(self.legacy.bp)
+        app.register_blueprint(guest.bp)
+        self.client = app.test_client()
+        self.account = {"rakan_pembangun": False}
+        scopes = [
+            patch.object(self.legacy, "buyer_gate", side_effect=lambda: ({}, 99, self.account)),
+            patch.object(self.legacy, "included_partner", side_effect=lambda acc: acc["rakan_pembangun"]),
+            patch.object(self.legacy, "open_sales", return_value=True),
+            patch.object(self.legacy, "ready", return_value=True),
+            patch.object(self.legacy, "_buyer_order", return_value=None),
+            patch.object(self.legacy, "_shared_qr", side_effect=AssertionError("Old QR accessed during promotion")),
+            patch.object(guest, "release_settings", return_value={
+                "state": "open", "promo_amount_sen": 500,
+                "promo_starts_at": "2000-01-01T00:00:00+00:00",
+                "promo_ends_at": "2999-01-01T00:00:00+00:00",
+            }),
+        ]
+        for one in scopes:
+            one.start()
+            self.addCleanup(one.stop)
+
+    def test_member_offer_matches_promo_and_hides_old_qr(self):
+        page = self.client.get(self.legacy.HOME)
+        self.assertEqual(page.status_code, 200)
+        self.assertIn(b'Promosi RM5 sekali bayar', page.data)
+        self.assertIn(b'href="/transisi-tahun-1/beli"', page.data)
+        self.assertIn(b'Sudah bayar melalui laluan lama?', page.data)
+        self.assertNotIn(b'RM10', page.data)
+        self.assertEqual(self.client.get(self.legacy.HOME + "/qr").status_code, 404)
+
+    def test_existing_partner_approved_and_pending_keep_access_or_status(self):
+        for rakan, order, expected in [
+            (True, None, b'Termasuk dalam akses Rakan Pembangun'),
+            (False, {"status": "approved"}, b'Bayaran ZIP disahkan'),
+            (False, {"status": "pending"}, b'Jangan bayar sekali lagi.'),
+        ]:
+            self.account["rakan_pembangun"] = rakan
+            self.legacy._buyer_order.return_value = order
+            page = self.client.get(self.legacy.HOME)
+            self.assertEqual(page.status_code, 200)
+            self.assertIn(expected, page.data)
+            self.assertNotIn(b'Promosi RM5', page.data)
+
+    def test_end_restores_standard_price_without_touching_orders(self):
+        guest.release_settings.return_value["promo_ends_at"] = "2001-01-01T00:00:00+00:00"
+        page = self.client.get(self.legacy.HOME)
+        self.assertEqual(page.status_code, 200)
+        self.assertIn(b'RM10 sekali bayar', page.data)
+        self.assertIn(b'/transisi-tahun-1/zip/qr', page.data)
+        self.assertNotIn(b'Promosi RM5', page.data)
