@@ -243,4 +243,112 @@ class GuestPendingCount(unittest.TestCase):
             self.assertEqual(self.client.get(self.url).status_code, 503)
 
 
+
+
+
+class GuestReceiptPreview(unittest.TestCase):
+    def setUp(self):
+        from web import transisi_guest_checkout as guest
+        self.guest = guest
+        app = Flask(__name__)
+        app.register_blueprint(guest.bp)
+        self.client = app.test_client()
+        self.id = "5fd4a5a9-f4e8-4bef-a5b8-6e89acd07ed3"
+        self.url = guest.HOME + "/admin/" + self.id + "/resit"
+        self.config = {"placeholder": "test"}
+
+    def item(self, mime, raw, suffix):
+        sha = hashlib.sha256(raw).hexdigest()
+        return {"id": self.id, "receipt_mime": mime, "receipt_sha": sha,
+                "receipt_path": "transisi-guest/" + self.id + "/" + sha + suffix,
+                "reference": "TR-FIXTURE", "amount_sen": 500, "status": "review_pending"}
+
+    def test_valid_images_and_pdf_preview_inline_and_private(self):
+        mime_examples = [("application/pdf", PROOF, ".pdf"), ("image/png", QR, ".png")]
+        for mime, raw, suffix in mime_examples:
+            item = self.item(mime, raw, suffix)
+            with patch.object(sale, "gate", return_value=(self.config, 99)) as gate, \
+                    patch.object(self.guest, "require_existing"), \
+                    patch.object(self.guest, "row", return_value=item), \
+                    patch.object(sale, "_receipt", return_value=raw) as storage:
+                res = self.client.get(self.url)
+            gate.assert_called_once_with(admin=True)
+            storage.assert_called_once_with(self.config, "GET", item["receipt_path"])
+            self.assertEqual(res.status_code, 200)
+            self.assertEqual(res.data, raw)
+            self.assertEqual(res.mimetype, mime)
+            self.assertEqual(res.headers["Content-Disposition"], 'inline; filename="resit-transisi' + suffix + '"')
+            self.assertEqual(res.headers["Cache-Control"], "private, no-store")
+            self.assertEqual(res.headers["X-Content-Type-Options"], "nosniff")
+            self.assertEqual(res.headers["Cross-Origin-Resource-Policy"], "same-origin")
+            self.assertEqual(res.headers["Referrer-Policy"], "no-referrer")
+            self.assertIn("sandbox", res.headers["Content-Security-Policy"])
+            self.assertIn("default-src 'none'", res.headers["Content-Security-Policy"])
+
+    def test_untrusted_and_unauthorized_proof_never_render(self):
+        from werkzeug.exceptions import Unauthorized, Forbidden
+        for error in (Unauthorized, Forbidden):
+            with patch.object(sale, "gate", side_effect=error), \
+                    patch.object(self.guest, "row") as row, patch.object(sale, "_receipt") as storage:
+                self.assertEqual(self.client.get(self.url).status_code, error.code)
+                row.assert_not_called()
+                storage.assert_not_called()
+        stored_item = self.item("application/pdf", PROOF, ".pdf")
+        for item, raw in [(stored_item, ALT), (self.item("application/pdf", QR, ".pdf"), QR)]:
+            with patch.object(self.guest, "guest_admin", return_value=(self.config, 99)), \
+                    patch.object(self.guest, "row", return_value=item), patch.object(sale, "_receipt", return_value=raw):
+                res = self.client.get(self.url)
+            self.assertEqual(res.status_code, 409)
+            self.assertNotIn("Content-Disposition", res.headers)
+
+    def test_admin_queue_keeps_review_form_and_opens_preview_safely(self):
+        item = self.item("application/pdf", PROOF, ".pdf")
+        item["buyer_receipt_ref"] = "TNG-203 / ABC"
+        old = self.item("image/png", QR, ".png")
+        old["buyer_receipt_ref"] = None
+        with patch.object(self.guest, "guest_admin", return_value=(self.config, 99)), \
+                patch.object(self.guest, "rest", return_value=[item, old]) as rest:
+            res = self.client.get(self.guest.HOME + "/admin")
+        self.assertEqual(res.status_code, 200)
+        self.assertEqual(rest.call_count, 1)
+        self.assertIn(('href="' + self.url + '" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"').encode(), res.data)
+        self.assertIn(b'Lihat resit', res.data)
+        self.assertIn(b'Luluskan Bayaran', res.data)
+        self.assertIn(b'<dialog id="receipt-preview"', res.data)
+        self.assertIn(b'data-reference="TNG-203 / ABC"', res.data)
+        self.assertIn(b'data-reference=""', res.data)
+        self.assertIn(b'data-kind="image"', res.data)
+        self.assertIn(b'<input name=bank_ref maxlength=80>', res.data)
+        self.assertNotIn(b'<input name=bank_ref value=', res.data)
+        self.assertIn("buyer_receipt_ref", rest.call_args.kwargs["where"]["select"])
+
+    def test_upload_saves_optional_buyer_reference_without_bank_approval(self):
+        url = self.guest.HOME + "/resit"
+        item = {"id": self.id, "status": "open"}
+        with patch.object(self.guest, "require_existing"), \
+                patch.object(self.guest, "conf", return_value=self.config), \
+                patch.object(self.guest, "order_cookie", return_value=item), \
+                patch.object(self.guest, "change") as change, \
+                patch.object(sale, "_rakan_receipt_exists", return_value=False), \
+                patch.object(sale, "_rest", return_value=[]), \
+                patch.object(sale, "_receipt") as storage:
+            for proposed, expected in [("  TNG-203 / ABC  ", "TNG-203 / ABC"), ("", None)]:
+                res = self.client.post(url, headers=ORIGIN,
+                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), "buyer_receipt_ref": proposed})
+                self.assertEqual(res.status_code, 303)
+                config, record, expected_old, patch_data = change.call_args.args
+                self.assertEqual((config, record, expected_old), (self.config, item, "open"))
+                self.assertEqual(patch_data["status"], "review_pending")
+                self.assertEqual(patch_data.get("buyer_receipt_ref"), expected)
+                self.assertNotIn("bank_ref", patch_data)
+                self.assertNotIn("reviewer_id", patch_data)
+            change.reset_mock()
+            storage.reset_mock()
+            res = self.client.post(url, headers=ORIGIN,
+                data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), "buyer_receipt_ref": "<script>"})
+            self.assertEqual(res.status_code, 400)
+            change.assert_not_called()
+            storage.assert_not_called()
+
+
 if __name__=='__main__':unittest.main()
