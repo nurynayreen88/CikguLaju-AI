@@ -159,7 +159,8 @@ article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:
 <main><a href="{{back}}">{{back_label}}</a><h1>{{title}}</h1>
 {% if message %}<p role=status>{{message}}</p>{% endif %}
 {% if mode=='start' %}
-<p><b>RM{{ price // 100 }} sekali bayar</b> · RPH dan lembaran murid dalam ZIP. Tiada akaun atau e-mel diperlukan.</p>
+<p><b>RM{{ price // 100 }} sekali bayar</b> · 133 RPH Word + lembaran aktiviti murid untuk 4 minggu. Tiada akaun atau e-mel diperlukan.</p>
+<p><a href="/contoh/transisi-tahun-1#contoh-rph">Lihat contoh RPH dan lembaran murid</a></p>
 <form method=post><input type=hidden name=action value=start><button>Buat Pesanan</button></form>
 <p>Simpan pautan peribadi selepas pesanan dibuat. Gunakannya untuk semak bayaran dan muat turun. Pautan sah selama 30 hari.</p>
 {% elif mode=='resume' %}
@@ -188,7 +189,7 @@ document.getElementById("copyLink").addEventListener("click",async()=>{
 });
 </script>
 {% if order.status=='open' %}
-<p>1. Salin kod pesanan ini ke ruangan <b>Reference</b> dalam aplikasi bank.</p>
+<p>1. Salin kod pesanan ini ke ruangan <b>Reference</b> dalam aplikasi pembayaran. Jika aplikasi tidak ada ruangan itu, gunakan pilihan QR melalui aplikasi bank yang menyokong Reference.</p>
 <label>Kod pesanan <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Kod</button><p id=copied role=status></p>
 <script nonce="{{nonce}}">
 document.getElementById("copy").addEventListener("click",async()=>{
@@ -197,7 +198,10 @@ document.getElementById("copy").addEventListener("click",async()=>{
   catch { f.select(); document.getElementById("copied").textContent="Salin kod yang dipilih."; }
 });
 </script>
-<p>2. Imbas kod QR dan bayar <b>RM{{ order.amount_sen // 100 }}.00</b>.</p><img alt="Kod QR DuitNow untuk Modul Transisi" src="{{url_for('transisi_guest.qr')}}">
+<p>2. Bayar <b>RM{{ order.amount_sen // 100 }}.00</b> melalui QR DuitNow atau pautan Touch ’n Go. Pilih satu cara sahaja.</p>
+<img alt="Kod QR DuitNow untuk Modul Transisi" src="{{url_for('transisi_guest.qr')}}">
+<p><a class="action" href="https://payment.tngdigital.com.my/sc/bDLocm2K1n" target="_blank" rel="noopener noreferrer external" referrerpolicy="no-referrer">Buka Pautan Bayaran Touch ’n Go</a></p>
+<p>Selepas bayar, kembali ke halaman pesanan ini untuk menghantar resit.</p>
 <form method=post action="{{url_for('transisi_guest.receipt')}}" enctype=multipart/form-data>
 <label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
 <button>Hantar Resit</button></form>
