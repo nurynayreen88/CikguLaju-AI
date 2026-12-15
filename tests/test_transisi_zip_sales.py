@@ -303,9 +303,7 @@ class GuestReceiptPreview(unittest.TestCase):
 
     def test_admin_queue_keeps_review_form_and_opens_preview_safely(self):
         item = self.item("application/pdf", PROOF, ".pdf")
-        item["buyer_receipt_ref"] = "TNG-203 / ABC"
         old = self.item("image/png", QR, ".png")
-        old["buyer_receipt_ref"] = None
         with patch.object(self.guest, "guest_admin", return_value=(self.config, 99)), \
                 patch.object(self.guest, "rest", return_value=[item, old]) as rest:
             res = self.client.get(self.guest.HOME + "/admin")
@@ -315,14 +313,15 @@ class GuestReceiptPreview(unittest.TestCase):
         self.assertIn(b'Lihat resit', res.data)
         self.assertIn(b'Luluskan Bayaran', res.data)
         self.assertIn(b'<dialog id="receipt-preview"', res.data)
-        self.assertIn(b'data-reference="TNG-203 / ABC"', res.data)
-        self.assertIn(b'data-reference=""', res.data)
+        self.assertIn(b'data-reference="TR-FIXTURE"', res.data)
+        self.assertIn(b'Reference bayaran (kod pesanan)', res.data)
+        self.assertIn(b'Salin Reference', res.data)
         self.assertIn(b'data-kind="image"', res.data)
         self.assertIn(b'<input name=bank_ref maxlength=80>', res.data)
         self.assertNotIn(b'<input name=bank_ref value=', res.data)
-        self.assertIn("buyer_receipt_ref", rest.call_args.kwargs["where"]["select"])
+        self.assertNotIn("buyer_receipt_ref", rest.call_args.kwargs["where"]["select"])
 
-    def test_upload_saves_optional_buyer_reference_without_bank_approval(self):
+    def test_upload_needs_only_receipt_without_bank_approval(self):
         url = self.guest.HOME + "/resit"
         item = {"id": self.id, "status": "open"}
         with patch.object(self.guest, "require_existing"), \
@@ -332,23 +331,25 @@ class GuestReceiptPreview(unittest.TestCase):
                 patch.object(sale, "_rakan_receipt_exists", return_value=False), \
                 patch.object(sale, "_rest", return_value=[]), \
                 patch.object(sale, "_receipt") as storage:
-            for proposed, expected in [("  TNG-203 / ABC  ", "TNG-203 / ABC"), ("", None)]:
+            for extra in ({}, {"buyer_receipt_ref": "OLD-FORM-123"}):
                 res = self.client.post(url, headers=ORIGIN,
-                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), "buyer_receipt_ref": proposed})
+                    data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), **extra})
                 self.assertEqual(res.status_code, 303)
                 config, record, expected_old, patch_data = change.call_args.args
                 self.assertEqual((config, record, expected_old), (self.config, item, "open"))
                 self.assertEqual(patch_data["status"], "review_pending")
-                self.assertEqual(patch_data.get("buyer_receipt_ref"), expected)
+                self.assertNotIn("buyer_receipt_ref", patch_data)
                 self.assertNotIn("bank_ref", patch_data)
                 self.assertNotIn("reviewer_id", patch_data)
-            change.reset_mock()
-            storage.reset_mock()
-            res = self.client.post(url, headers=ORIGIN,
-                data={"receipt": (io.BytesIO(PROOF), "fixture.pdf"), "buyer_receipt_ref": "<script>"})
-            self.assertEqual(res.status_code, 400)
-            change.assert_not_called()
-            storage.assert_not_called()
+
+    def test_order_form_uses_only_generated_payment_reference(self):
+        with self.client.application.test_request_context():
+            response = self.guest.page("Pesanan", "order", order={
+                "status": "open", "reference": "TR-FIXTURE", "amount_sen": 500})
+        self.assertIn(b'Reference bayaran', response.data)
+        self.assertIn(b'Salin Reference', response.data)
+        self.assertIn(b'name=receipt', response.data)
+        self.assertNotIn(b'name=buyer_receipt_ref', response.data)
 
 
 if __name__=='__main__':unittest.main()

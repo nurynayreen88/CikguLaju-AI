@@ -23,7 +23,6 @@ HOME = "/transisi-tahun-1/beli"
 TABLE = "transisi_guest_orders"
 COOKIE = "__Secure-transisi_guest"
 NAV = "/menu/pusat-admin"
-BUYER_RECEIPT_REF = re.compile(r"[A-Za-z0-9][A-Za-z0-9 ./_()-]{0,79}\Z")
 FIELDS = "id,reference,revision,issued_at,status,receipt_path,receipt_mime,receipt_sha,amount_sen"
 ORIGIN = legacy.BASE
 
@@ -196,7 +195,7 @@ document.getElementById("copyLink").addEventListener("click",async()=>{
 </script>
 {% if order.status=='open' %}
 <p>1. Salin kod pesanan ini ke ruangan <b>Reference</b> dalam aplikasi pembayaran. Jika aplikasi tidak ada ruangan itu, gunakan pilihan QR melalui aplikasi bank yang menyokong Reference.</p>
-<label>Kod pesanan <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Kod</button><p id=copied role=status></p>
+<label>Reference bayaran <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Reference</button><p id=copied role=status></p>
 <script nonce="{{nonce}}">
 document.getElementById("copy").addEventListener("click",async()=>{
   const f=document.getElementById("ref");
@@ -209,10 +208,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <p><a class="action" href="https://payment.tngdigital.com.my/sc/bDLocm2K1n" target="_blank" rel="noopener noreferrer external" referrerpolicy="no-referrer">Buka Pautan Bayaran Touch ’n Go</a></p>
 <p>Selepas bayar, kembali ke halaman pesanan ini untuk menghantar resit.</p>
 <form method=post action="{{url_for('transisi_guest.receipt')}}" enctype=multipart/form-data>
-<label>3. No. resit atau transaksi daripada aplikasi bayaran (jika ada)
-<input type=text name=buyer_receipt_ref maxlength=80 autocomplete=off spellcheck=false aria-describedby=receipt-ref-help></label>
-<p id=receipt-ref-help>Tampal nombor transaksi yang tertera pada resit, jika ada. Jangan masukkan nombor akaun atau kad.</p>
-<label>4. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
+<label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
 <button>Hantar Resit</button></form>
 {% elif order.status=='review_pending' %}<p>Resit {{order.reference}} diterima. Tunggu semakan admin. Jangan bayar semula.</p>
 {% elif order.status=='approved' %}
@@ -224,7 +220,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
 <p>RM{{ entry.amount_sen // 100 }}.00 · Pesanan tanpa akaun</p>
 <a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="action receipt-trigger"
- data-reference="{{entry.buyer_receipt_ref or ''}}" data-order-code="{{entry.reference}}"
+ data-reference="{{entry.reference}}"
  data-kind="{{'image' if entry.receipt_mime in ('image/png','image/jpeg','image/webp') else 'pdf'}}">Lihat resit</a>
 {% if entry.status=='review_pending' %}
 <form method=post action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
@@ -236,10 +232,10 @@ document.getElementById("copy").addEventListener("click",async()=>{
 {% endif %}</article>{% else %}<p>Tiada pesanan dalam senarai ini.</p>{% endfor %}
 {% if more %}<p><a href="?status={{status_label}}&amp;page={{page+1}}">Halaman seterusnya</a></p>{% endif %}
 <dialog id="receipt-preview" aria-labelledby="receipt-preview-title">
-<h2 id="receipt-preview-title">Semak resit Transisi</h2><p id="receipt-preview-order"></p>
-<label>No. transaksi pada resit (diberi pembeli, belum disahkan)
+<h2 id="receipt-preview-title">Semak resit Transisi</h2>
+<label>Reference bayaran (kod pesanan)
 <input id="receipt-preview-ref" readonly></label>
-<button type=button id="receipt-preview-copy">Salin nombor</button>
+<button type=button id="receipt-preview-copy">Salin Reference</button>
 <p id="receipt-preview-status" role=status></p>
 <img id="receipt-preview-image" alt="Gambar resit Transisi" referrerpolicy="no-referrer" hidden>
 <p><a id="receipt-preview-open" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Buka resit dalam tab baharu</a></p>
@@ -255,9 +251,7 @@ if(typeof dialog.showModal==="function"){
  for(const link of document.querySelectorAll(".receipt-trigger"))link.addEventListener("click",event=>{
   if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
   event.preventDefault();
-  document.getElementById("receipt-preview-order").textContent="Kod pesanan: "+link.dataset.orderCode;
-  number.value=link.dataset.reference||"Tidak diisi";
-  copy.hidden=!link.dataset.reference;
+  number.value=link.dataset.reference;
   status.textContent="";
   picture.hidden=link.dataset.kind!=="image";
   direct.textContent=picture.hidden?"Buka resit PDF dalam tab baharu":"Besarkan gambar resit dalam tab baharu";
@@ -270,8 +264,8 @@ if(typeof dialog.showModal==="function"){
  dialog.addEventListener("close",()=>{picture.hidden=true;picture.removeAttribute("src");direct.removeAttribute("href");number.value="";status.textContent="";});
  copy.addEventListener("click",async()=>{
    const value=number.value;
-   try{await navigator.clipboard.writeText(value);if(dialog.open&&number.value===value)status.textContent="Nombor disalin.";}
-   catch{if(dialog.open&&number.value===value){number.select();status.textContent="Salin nombor yang dipilih.";}}
+   try{await navigator.clipboard.writeText(value);if(dialog.open&&number.value===value)status.textContent="Reference disalin.";}
+   catch{if(dialog.open&&number.value===value){number.select();status.textContent="Salin Reference yang dipilih.";}}
  });
 }
 </script>
@@ -362,13 +356,6 @@ def receipt():
     item = order_cookie(config)
     if item["status"] != "open":
         abort(409)
-    inputs = request.form.getlist("buyer_receipt_ref")
-    if len(inputs) > 1:
-        abort(400)
-    buyer_ref = (inputs[0] if inputs else "").strip()
-    if buyer_ref and not BUYER_RECEIPT_REF.fullmatch(buyer_ref):
-        return page("Resit belum diterima", status=400,
-                    message="No. transaksi tidak sah. Semak nombor pada resit atau kosongkan ruangan itu. Jangan bayar semula.")
     file = request.files.get("receipt")
     if not file:
         abort(400)
@@ -399,8 +386,6 @@ def receipt():
         abort(503)
     update = {"status": "review_pending", "receipt_path": path,
               "receipt_mime": mime, "receipt_sha": digest}
-    if buyer_ref:
-        update["buyer_receipt_ref"] = buyer_ref
     change(config, item, "open", update)
     return redirect(url_for("transisi_guest.order"), code=303)
 
@@ -450,7 +435,7 @@ def admin():
     n = request.args.get("page", 0, type=int)
     if not 0 <= n <= 100:
         abort(400)
-    rows = rest(config, TABLE, where={"status": "eq." + status, "select": FIELDS + ",buyer_receipt_ref",
+    rows = rest(config, TABLE, where={"status": "eq." + status, "select": FIELDS,
         "order": "created_at.desc,id", "limit": "21", "offset": str(n * 20)})
     return page("Bayaran ZIP Transisi · Tanpa akaun", "admin", orders=rows[:20],
                 more=len(rows)>20, status_label=status, page=n)
