@@ -6,6 +6,7 @@ on:
       - 'tools/run_web_production.py'
       - 'web_v1_static_preview/index.html'
       - 'web_v1_static_preview/app-preview.html'
+      - 'web_v1_static_preview/cikgulaju-install.js'
       - 'web_v1_static_preview/app-icon-*.png'
       - 'tests/test_cikgulaju_pwa.py'
       - '.github/workflows/cikgulaju-app-browser-qa.yml'
@@ -62,11 +63,28 @@ jobs:
                   device["viewport"] = {"width": size, "height": 844}
                   page = browser.new_page(**device)
                   page.route("**/*", lambda route: route.continue_() if route.request.url.startswith(origin + "/") else route.abort())
-                  page.goto(origin + "/app-preview", wait_until="domcontentloaded")
+                  page.add_init_script("""window.addEventListener('beforeinstallprompt', e => {
+                    if (e.isTrusted) { e.preventDefault(); e.stopImmediatePropagation(); }
+                  }, true)""")
+                  page.goto(origin + "/", wait_until="domcontentloaded")
+                  install = page.get_by_role("link", name="Pasang App", exact=True)
+                  assert install.is_visible(), size
+                  assert page.get_by_role("link", name="Log masuk / Daftar").is_visible(), size
+                  assert install.get_attribute("href") == "/app-preview", size
+                  if engine == "chromium":
+                      page.evaluate("""() => {
+                        window.promptCalls = 0;
+                        const ev = new Event('beforeinstallprompt', { cancelable: true });
+                        ev.prompt = async () => { window.promptCalls++; return {outcome:'dismissed'}; };
+                        window.dispatchEvent(ev);
+                      }""")
+                      install.click()
+                      assert page.evaluate("window.promptCalls") == 1, size
+                      assert page.url == origin + "/", page.url
+                  install.click()
+                  page.wait_for_url(origin + "/app-preview")
                   guide = page.locator("details.cikgulaju-install")
                   assert guide.is_visible(), size
-                  assert not guide.evaluate("(node)=>node.open"), size
-                  guide.locator("summary").click()
                   assert guide.evaluate("(node)=>node.open"), size
                   assert guide.get_by_text("Android:", exact=True).is_visible(), size
                   assert guide.get_by_text("iPhone:", exact=True).is_visible(), size
