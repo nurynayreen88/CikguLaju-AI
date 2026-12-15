@@ -223,7 +223,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
  data-reference="{{entry.reference}}"
  data-kind="{{'image' if entry.receipt_mime in ('image/png','image/jpeg','image/webp') else 'pdf'}}">Lihat resit</a>
 {% if entry.status=='review_pending' %}
-<form method=post action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
+<form method=post data-receipt-review-form action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
 <input type=hidden name=proof value="{{entry.receipt_sha}}">
 <label>Nombor transaksi bank yang telah disemak <input name=bank_ref maxlength=80></label>
 <label><input type=checkbox name=confirm value=1> Saya semak amaun, kod pesanan dan transaksi sebenar.</label>
@@ -239,6 +239,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <p id="receipt-preview-status" role=status></p>
 <img id="receipt-preview-image" alt="Gambar resit Transisi" referrerpolicy="no-referrer" hidden>
 <p><a id="receipt-preview-open" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Buka resit dalam tab baharu</a></p>
+<section id="receipt-preview-review" aria-label="Tindakan semakan bayaran" hidden></section>
 <form method=dialog><button type=submit>Tutup</button></form></dialog>
 <script nonce="{{nonce}}">
 const dialog=document.getElementById("receipt-preview");
@@ -247,6 +248,8 @@ const picture=document.getElementById("receipt-preview-image");
 const direct=document.getElementById("receipt-preview-open");
 const copy=document.getElementById("receipt-preview-copy");
 const status=document.getElementById("receipt-preview-status");
+const reviewSlot=document.getElementById("receipt-preview-review");
+let reviewForm=null, reviewAnchor=null;
 if(typeof dialog.showModal==="function"){
  for(const link of document.querySelectorAll(".receipt-trigger"))link.addEventListener("click",event=>{
   if(event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
@@ -257,11 +260,22 @@ if(typeof dialog.showModal==="function"){
   direct.textContent=picture.hidden?"Buka resit PDF dalam tab baharu":"Besarkan gambar resit dalam tab baharu";
   direct.href=link.href;
   if(!picture.hidden){status.textContent="Memuatkan gambar resit…";picture.src=link.href;}
+  reviewForm=link.closest("article").querySelector("[data-receipt-review-form]");
+  reviewSlot.hidden=!reviewForm;
+  if(reviewForm){
+   reviewAnchor=document.createComment("Tempat asal borang semakan");
+   reviewForm.before(reviewAnchor);
+   reviewSlot.append(reviewForm);
+  }
   dialog.showModal();
  });
  picture.addEventListener("load",()=>{if(dialog.open&&!picture.hidden)status.textContent="";});
  picture.addEventListener("error",()=>{if(dialog.open&&!picture.hidden)status.textContent="Gambar belum dapat dipaparkan. Cuba buka dalam tab baharu.";});
- dialog.addEventListener("close",()=>{picture.hidden=true;picture.removeAttribute("src");direct.removeAttribute("href");number.value="";status.textContent="";});
+ dialog.addEventListener("close",()=>{
+  if(reviewAnchor&&reviewForm)reviewAnchor.replaceWith(reviewForm);
+  reviewForm=null;reviewAnchor=null;reviewSlot.hidden=true;
+  picture.hidden=true;picture.removeAttribute("src");direct.removeAttribute("href");number.value="";status.textContent="";
+ });
  copy.addEventListener("click",async()=>{
    const value=number.value;
    try{await navigator.clipboard.writeText(value);if(dialog.open&&number.value===value)status.textContent="Reference disalin.";}
