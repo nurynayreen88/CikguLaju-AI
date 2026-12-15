@@ -194,7 +194,7 @@ document.getElementById("copyLink").addEventListener("click",async()=>{
 });
 </script>
 {% if order.status=='open' %}
-<p>1. Salin kod pesanan ini ke ruangan <b>Reference</b> dalam aplikasi pembayaran. Jika aplikasi tidak ada ruangan itu, gunakan pilihan QR melalui aplikasi bank yang menyokong Reference.</p>
+<p>1. Salin kod pesanan ini ke ruangan <b>Reference / Payment Details</b> dalam aplikasi pembayaran. Jika ruangan itu tiada, imbas QR menggunakan aplikasi bank yang menyediakan ruangan rujukan.</p>
 <label>Reference bayaran <input readonly id=ref value="{{order.reference}}"></label><button type=button id=copy>Salin Reference</button><p id=copied role=status></p>
 <script nonce="{{nonce}}">
 document.getElementById("copy").addEventListener("click",async()=>{
@@ -215,7 +215,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP</button></form>
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
 {% elif mode=='admin' %}
-<p>Sahkan amaun yang tertera pada pesanan serta kod Reference di bank sebelum meluluskan.</p>
+<p>Sahkan amaun yang tertera pada pesanan serta kod dalam Reference / Payment Details di bank sebelum meluluskan.</p>
 <p><a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a></p>
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
 <p>RM{{ entry.amount_sen // 100 }}.00 · Pesanan tanpa akaun</p>
