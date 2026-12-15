@@ -163,6 +163,11 @@
             const blob=await r.blob();
             if(generated!==payload||!container.isConnected)return;
             const temp=URL.createObjectURL(blob),download=make("a");download.href=temp;download.download="RPH-Transisi-SK-"+row.id+"."+ext;
+            if(fmt==="word"){
+              const disposition=r.headers.get("Content-Disposition")||"";
+              const filename=disposition.match(/(?:^|;)\s*filename="?([\w-]+\.docx)"?(?:;|$)/i)?.[1];
+              if(filename?.endsWith("-"+row.id+".docx")&&filename.startsWith("RPH-Transisi-SK-"))download.download=filename;
+            }
             document.body.append(download);download.click();download.remove();setTimeout(()=>URL.revokeObjectURL(temp),2000);
             notice.textContent="RPH sedia dimuat turun.";
           }catch(e){if(generated===payload)notice.textContent=e.message||"RPH belum dapat disediakan.";}

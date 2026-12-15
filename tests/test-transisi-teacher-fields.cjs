@@ -26,7 +26,7 @@ const scope={
   window:{location:{assign:()=>{throw Error('unexpected');}}}, document, Option, URLSearchParams,
   URL:{createObjectURL:()=>'blob:fixture',revokeObjectURL:()=>{}},setTimeout:()=>0,
   fetch:async(url,options)=>{
-    const reply={ok:true,headers:{get:()=>'application/octet-stream'},blob:async()=>Buffer.from('payload')};
+    const reply={ok:true,headers:{get:name=>name==='Content-Disposition'&&url.endsWith('/word')?'attachment; filename=RPH-Transisi-SK-Bahasa-Inggeris-M1-BI-01.docx':'application/octet-stream'},blob:async()=>Buffer.from('payload')};
     requests.push({url,options});
     if(url==='/api/web/teacher/profile')reply.json=async()=>({profile:{class_names:['1 Mawar','1 Bakawali']},timetable:{entries:slots}});
     if(url.startsWith('/api/web/pbd/roster-count'))reply.json=async()=>({count:24});
@@ -75,6 +75,6 @@ const render=scope.window.cikgulajuTransisiRph.render;
   assert.equal(request.options.method,'POST');
   assert.deepEqual(JSON.parse(request.options.body),
     {class_name:'1 Bakawali',date:when,start:'11:00',end:'11:30',students:'25'});
-  assert.equal(all.find(el=>el.didDownload).download,'RPH-Transisi-SK-M1-BI-01.docx');
+  assert.equal(all.find(el=>el.didDownload).download,'RPH-Transisi-SK-Bahasa-Inggeris-M1-BI-01.docx');
   console.log('Optional fields, exact list order, Jana Bahan gate, stale list reset and private POST passed.');
 })().catch(e=>{console.error(e);process.exitCode=1});
