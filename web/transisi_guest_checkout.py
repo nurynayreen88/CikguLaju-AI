@@ -159,7 +159,7 @@ article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:
 <main><a href="{{back}}">{{back_label}}</a><h1>{{title}}</h1>
 {% if message %}<p role=status>{{message}}</p>{% endif %}
 {% if mode=='start' %}
-<p><b>RM{{ price // 100 }} sekali bayar</b> · 133 RPH Word + 133 lembaran aktiviti murid untuk 4 minggu. Tiada akaun atau e-mel diperlukan.</p>
+<p><b>RM{{ price // 100 }} sekali bayar</b> · 133 RPH Word + lembaran aktiviti murid untuk 4 minggu. Tiada akaun atau e-mel diperlukan.</p>
 <p><a href="/contoh/transisi-tahun-1#contoh-rph">Lihat contoh RPH dan lembaran murid</a></p>
 <form method=post><input type=hidden name=action value=start><button>Buat Pesanan</button></form>
 <p>Simpan pautan peribadi selepas pesanan dibuat. Gunakannya untuk semak bayaran dan muat turun. Pautan sah selama 30 hari.</p>
