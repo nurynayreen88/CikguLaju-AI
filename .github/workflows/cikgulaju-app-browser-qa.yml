@@ -34,7 +34,6 @@ jobs:
           APP_TEST_BROWSER: ${{ matrix.browser }}
         run: |
           python - <<'PY'
-          import json
           import os
           from pathlib import Path
           from threading import Thread
@@ -75,8 +74,9 @@ jobs:
                   assert guide.evaluate("(el) => el.scrollWidth <= el.clientWidth + 1"), size
                   manifest_url = page.locator('link[rel="manifest"]').get_attribute("href")
                   assert manifest_url == "/app.webmanifest", manifest_url
-                  manifest = page.evaluate("(url) => fetch(url).then(r => r.text())", manifest_url)
-                  assert json.loads(manifest)["display"] == "standalone", manifest
+                  response = page.request.get(origin + manifest_url)
+                  assert response.ok, response.status
+                  assert response.json()["display"] == "standalone", response.text()
                   if engine == "chromium":
                       result = page.context.new_cdp_session(page).send("Page.getAppManifest")
                       assert not any(error.get("critical") for error in result.get("errors", [])), result
