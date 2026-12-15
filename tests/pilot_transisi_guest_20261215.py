@@ -17,6 +17,7 @@ legacy.REF = __import__("re").compile("[A-Z0-9]{6,64}\\Z")
 legacy.ProfileUnavailable = type("ProfileUnavailable", (Exception,), {})
 legacy._rest = lambda *args: []
 legacy._rakan_receipt_exists = lambda *args: False
+legacy.notify_zip_receipt_saved = lambda product: False
 legacy.open_sales = lambda: True
 legacy.ready = lambda: True
 legacy._delivery_pin = lambda: {}
@@ -36,6 +37,24 @@ sys.modules[fake.__name__] = fake
 sys.modules[store.__name__] = store
 from web import transisi_guest_checkout as g
 from web import transisi_guest_protocol as p
+
+def test_receipt_notice_only_after_guest_save(app_fixture, monkeypatch):
+    client, db, _ = app_fixture
+    origin = {"Origin": legacy.BASE}
+    notices = []
+    def failed_notice(product):
+        order = next(iter(db.values()))
+        assert order["status"] == "review_pending" and order["receipt_sha"]
+        notices.append(product)
+        return False
+    monkeypatch.setattr(legacy, "notify_zip_receipt_saved", failed_notice)
+    assert client.post(g.HOME, data={"action": "start"}, headers=origin).status_code == 303
+    assert client.post(g.HOME+"/resit", data={"receipt": (io.BytesIO(b"bad"), "bad.pdf")}, headers=origin).status_code == 400
+    assert not notices
+    for expected in (303, 409):
+        assert client.post(g.HOME+"/resit", data={"receipt": (io.BytesIO(b"%PDF-"+b"x"*1000), "proof.pdf")}, headers=origin).status_code == expected
+    assert notices == ["transisi_guest"]
+
 
 def test_protocol():
     order_id = __import__("uuid").uuid4()

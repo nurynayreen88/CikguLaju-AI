@@ -286,8 +286,8 @@ def _private_receipt_storage(conf, method, path, *, data=None, mime=None):
         raise ProfileUnavailable("Simpanan resit Web belum tersedia") from None
 
 
-def _optional_web_receipt_notice(uid, request_id):
-    """Telegram is notification-only; neither the receipt nor Pending depends on it."""
+def _send_optional_admin_receipt_notice(message):
+    """Notify the same configured Telegram admin; failures do not change payment state."""
     try:
         from web.admin_usage_web import allowed_admin_ids
         admins = sorted(i for i in allowed_admin_ids()
@@ -297,10 +297,7 @@ def _optional_web_receipt_notice(uid, request_id):
             return False
         payload = json.dumps({
             "chat_id": str(admins[0]),
-            "text": ("Resit Web CikguLaju telah disimpan secara peribadi. "
-                     "Permohonan Pending #" + str(request_id) +
-                     " untuk akaun " + str(uid) +
-                     ". Buka Pusat Admin → Bayaran untuk menyemak resit dan transaksi.")
+            "text": message
         }, separators=(",", ":")).encode("utf-8")
         req = Request("https://api.telegram.org/bot" + token + "/sendMessage",
                       data=payload, method="POST",
@@ -313,6 +310,30 @@ def _optional_web_receipt_notice(uid, request_id):
     except (HTTPError, URLError, OSError, ValueError, TypeError, KeyError):
         # No Telegram failure may affect payment submission success.
         return False
+
+
+def _optional_web_receipt_notice(uid, request_id):
+    return _send_optional_admin_receipt_notice(
+        "Resit Web CikguLaju telah disimpan secara peribadi. "
+        "Permohonan Pending #" + str(request_id) +
+        " untuk akaun " + str(uid) +
+        ". Buka Pusat Admin → Bayaran untuk menyemak resit dan transaksi."
+    )
+
+
+def notify_zip_receipt_saved(product):
+    """Notify only after a new pending row is committed, without buyer or receipt data."""
+    labels = {
+        "rph_zip": "Set ZIP RPH",
+        "transisi_member": "ZIP Transisi (akaun berdaftar)",
+        "transisi_guest": "ZIP Transisi (tanpa akaun)",
+    }
+    if product not in labels:
+        return False
+    return _send_optional_admin_receipt_notice(
+        "Resit baharu CikguLaju: " + labels[product] +
+        ". Buka Pusat Admin → Bayaran untuk semakan manual."
+    )
 
 
 def _receipt_destinations(uid):

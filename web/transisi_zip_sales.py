@@ -20,7 +20,8 @@ from web.admin_usage_web import allowed_admin_ids
 from web.teacher_profile_routes import _auth
 from web.teacher_profile_store import NoRedirect, ProfileUnavailable
 from web.web_payment_routes import (CONTENT_TYPES, MAX_RECEIPT, WEB_RECEIPT_BUCKET,
-                                    _payment_rest, _safe_host, _source, _validate_receipt)
+                                    _payment_rest, _safe_host, _source, _validate_receipt,
+                                    notify_zip_receipt_saved)
 
 bp=Blueprint('transisi_zip_sales',__name__)
 HOME='/transisi-tahun-1/zip'
@@ -400,6 +401,7 @@ def submit():
         return view('Bayaran ZIP Transisi',order=order,message='Gunakan satu resit JPG, PNG, WEBP atau PDF berukuran maksimum 4 MB.',code=400)
     except (ProfileUnavailable,OSError):
         return view('Bayaran ZIP Transisi',order=order,message='Semak status atau hubungi Chat Admin. Jangan buat bayaran sekali lagi.',code=503)
+    notify_zip_receipt_saved("transisi_member")
     return redirect(url_for('transisi_zip_sales.home'),code=303)
 
 @bp.get(HOME+'/muat-turun')

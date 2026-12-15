@@ -99,6 +99,22 @@ class SaleTest(unittest.TestCase):
             self.assertEqual(self.post(order+"/download",json={}).status_code,200)
         self.assertEqual(self.s.signed,["/signed/m","/signed/m"])
         self.assertEqual(self.post("/order",json={**MTH,"subject":"ARAB"}).status_code,404)
+    def test_receipt_notice_only_after_accepted_set_receipt(self):
+        oid = self.post("/order", json=MTH).json["order_id"]
+        notices = []
+        def failed_notice(product):
+            row = self.s.rows[oid]
+            self.assertEqual(row["status"], "pending")
+            self.assertIn(row["receipt_path"], self.s.uploads)
+            notices.append(product)
+            return False
+        with patch.object(sale, "notify_zip_receipt_saved", side_effect=failed_notice):
+            sent = self.post("/"+oid+"/receipt", data={"receipt": (io.BytesIO(PDF), "resit.pdf")})
+            self.assertEqual(sent.status_code, 200)
+            repeat = self.post("/"+oid+"/receipt", data={"receipt": (io.BytesIO(PDF), "resit.pdf")})
+            self.assertEqual(repeat.status_code, 409)
+        self.assertEqual(notices, ["rph_zip"])
+
     def test_retired_new_orders_rejected_but_previous_access_stays(self):
         selection={**MTH,"subject":"ARAB"}
         self.assertEqual(self.c.get(BASE,query_string=selection).json["status"],"bundle_only")

@@ -404,6 +404,7 @@ def receipt():
     update = {"status": "review_pending", "receipt_path": path,
               "receipt_mime": mime, "receipt_sha": digest}
     change(config, item, "open", update)
+    legacy.notify_zip_receipt_saved("transisi_guest")
     return redirect(url_for("transisi_guest.order"), code=303)
 
 
