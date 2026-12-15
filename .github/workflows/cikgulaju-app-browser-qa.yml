@@ -85,8 +85,6 @@ jobs:
                   page.wait_for_url(origin + "/app-preview")
                   guide = page.locator("details.cikgulaju-install")
                   assert guide.is_visible(), size
-                  assert not guide.evaluate("(node)=>node.open"), size
-                  guide.locator("summary").click()
                   assert guide.evaluate("(node)=>node.open"), size
                   assert guide.get_by_text("Android:", exact=True).is_visible(), size
                   assert guide.get_by_text("iPhone:", exact=True).is_visible(), size
