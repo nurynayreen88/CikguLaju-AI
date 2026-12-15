@@ -205,4 +205,42 @@ class Flow(unittest.TestCase):
         self.assertIn(b'id="transisi-zip-checkout"',self.client.get(BASE).data)
         self.assertEqual(sale.AMOUNT,1000)
 
+
+
+
+class GuestPendingCount(unittest.TestCase):
+    def setUp(self):
+        from web import transisi_guest_checkout as guest
+        self.guest = guest
+        app = Flask(__name__)
+        app.register_blueprint(guest.bp)
+        self.client = app.test_client()
+        self.url = guest.HOME + "/admin/pending-count"
+
+    def test_admin_only(self):
+        from werkzeug.exceptions import Unauthorized, Forbidden
+        for error in (Unauthorized, Forbidden):
+            with patch.object(sale, "gate", side_effect=error) as gate, patch.object(self.guest, "rest") as rest:
+                self.assertEqual(self.client.get(self.url).status_code, error.code)
+                gate.assert_called_once_with(admin=True)
+                rest.assert_not_called()
+
+    def test_count_submitted_guest_receipts_only_and_cap(self):
+        config = {"placeholder": "test"}
+        with patch.object(sale, "gate", return_value=(config, 99)), patch.object(self.guest, "rest") as rest:
+            for size, count in ((0, 0), (2, 2), (101, 100)):
+                rest.reset_mock()
+                rest.return_value = [{"id": str(i)} for i in range(size)]
+                result = self.client.get(self.url)
+                self.assertEqual(result.json, {"pending": count, "capped": size == 101})
+                self.assertEqual(result.headers["Cache-Control"], "private, no-store")
+                rest.assert_called_once_with(config, "transisi_guest_orders",
+                    where={"status": "eq.review_pending", "select": "id", "limit": "101"})
+            rest.reset_mock()
+            self.assertEqual(self.client.get(self.url + "?status=approved").status_code, 400)
+            rest.assert_not_called()
+            rest.return_value = {"error": "not a count"}
+            self.assertEqual(self.client.get(self.url).status_code, 503)
+
+
 if __name__=='__main__':unittest.main()

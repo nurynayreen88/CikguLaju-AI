@@ -681,7 +681,8 @@
     toast=get("web-admin-alert"),toastText=get("web-admin-alert-text");
   if(!top||!tab||!view||!workspace||!list||!status||!more||!refresh||!badge||!label||!toast)return;
   let loading=false,repeat=false,offset=0,total=0,rakanPending=null,
-    zipPending=null,setsPending=null,initialized=false;
+    zipPending=null,guestPending=null,setsPending=null,initialized=false;
+  const guestReview="/transisi-tahun-1/beli/admin";
   const rakanShortcut=top.querySelector?.('[data-admin-shortcut="payment"]');
   const transisiShortcut=top.querySelector?.('[data-admin-shortcut="transisi"]');
   if(rakanShortcut?.dataset?.adminShortcut==="payment"&&transisiShortcut?.dataset?.adminShortcut==="transisi"){
@@ -689,7 +690,7 @@
     rakanShortcut.replaceChildren(document.createTextNode("💳 Bayaran "),get("admin-notify-payment"));
     transisiShortcut.remove();
   }
-  const countExtras=()=>(zipPending??0)+(setsPending??0);
+  const countExtras=()=>(zipPending??0)+(guestPending??0)+(setsPending??0);
   const compact=n=>n>99?"99+":String(n);
   const types={
     chat:{icon:"💬",title:"Chat pengguna belum dibaca",action:"Buka Chat",section:"chat"},
@@ -746,9 +747,19 @@
   }
   function paintBillingNotice(){
     const n=(rakanPending??0)+countExtras();
-    const incomplete=[rakanPending,zipPending,setsPending].some(x=>x===null);
+    const incomplete=[rakanPending,zipPending,guestPending,setsPending].some(x=>x===null);
     get("admin-notify-payment").textContent=incomplete?(n>0?compact(n)+"*":"—"):compact(n);
-    if(countExtras()===0)return;
+    if(guestPending>0){
+      const row=document.createElement("li"),info=document.createElement("div");
+      const title=document.createElement("strong");title.textContent="Resit Transisi tanpa akaun menunggu semakan";
+      const text=document.createElement("p");text.textContent="Resit menunggu: "+compact(guestPending);
+      info.append(title,text);
+      const open=document.createElement("button");
+      open.type="button";open.textContent="Semak resit Transisi";
+      open.addEventListener("click",()=>void window.cikgulajuOpenAdminSection?.("guest-transisi"));
+      row.append(info,open); list.append(row);
+    }
+    if(!(zipPending>0||setsPending>0))return;
     const li=document.createElement("li"),info=document.createElement("div");
     const title=document.createElement("strong");title.textContent="Bayaran ZIP menunggu semakan";
     const text=document.createElement("p");
@@ -767,10 +778,11 @@
     const wanted=reset?0:offset;
     if(reset)status.textContent="Menyemak semua notifikasi…";
     try{
-      const [res,zipNow,setsNow]=await Promise.all([
+      const [res,zipNow,guestNow,setsNow]=await Promise.all([
         fetch("/api/web/admin/notifications?offset="+wanted,
           {credentials:"same-origin",cache:"no-store",redirect:"error"}),
         reset?readReceiptCount("/transisi-tahun-1/zip/admin/pending-count"):null,
+        reset?readReceiptCount(guestReview+"/pending-count"):null,
         reset?readReceiptCount("/api/web/rph/zip-sale/admin/pending-count"):null
       ]);
       if(res.status===401||res.status===403){
@@ -783,7 +795,7 @@
          !Number.isSafeInteger(data.total)||typeof data.more!=="boolean")
         throw Error("Format notifikasi tidak lengkap.");
       rakanPending=Number.isSafeInteger(data.counts.payment)&&data.counts.payment>=0?data.counts.payment:null;
-      if(reset){offset=0;list.replaceChildren();zipPending=zipNow;setsPending=setsNow;paintBillingNotice();}
+      if(reset){offset=0;list.replaceChildren();zipPending=zipNow;guestPending=guestNow;setsPending=setsNow;paintBillingNotice();}
       for(const item of data.items){
         const node=itemNode(item);
         if(node)list.append(node);
@@ -799,7 +811,7 @@
         newToday.toLocaleString("ms-MY"):"—";
       more.hidden=!data.more;
       syncAlert();
-      const incomplete=[rakanPending,zipPending,setsPending].some(x=>x===null);
+      const incomplete=[rakanPending,zipPending,guestPending,setsPending].some(x=>x===null);
       status.textContent=(total+countExtras())===0&&!incomplete?"Tiada perkara menunggu tindakan admin.":
         (total>0?"Memaparkan "+offset.toLocaleString("ms-MY")+" daripada "+
         total.toLocaleString("ms-MY")+" notifikasi lain. ":"")+
@@ -820,7 +832,8 @@
   }
   window.cikgulajuOpenAdminSection=async (kind,id)=>{
     if(!reveal())return;
-    if(kind==="billing")kind=rakanPending>0?"payment":zipPending>0?"transisi":setsPending>0?"sets":"payment";
+    if(kind==="billing")kind=rakanPending>0?"payment":zipPending>0?"transisi":guestPending>0?"guest-transisi":setsPending>0?"sets":"payment";
+    if(kind==="guest-transisi"){window.location.assign(guestReview+"?status=review_pending");return;}
     let destination;
     if(kind==="chat"){
       const disclosure=get("admin-chat-disclosure");
