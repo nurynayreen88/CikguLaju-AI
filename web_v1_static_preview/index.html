@@ -4977,6 +4977,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
   const packs = [
     ["KSSR",2,"Bahasa Arab SK","",60],
     ["KSSR",2,"Bahasa Cina SK","",96],
+    ["KSSR",2,"Pendidikan Moral SK","",96],
     ["KSSR",3,"Bahasa Arab SK","",60],
     ["KSSR",4,"Bahasa Arab SK","",58],
     ["KSSR",5,"Bahasa Arab SK","",60],
@@ -5006,6 +5007,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
     "KSSR/gabungan/Reka Bentuk dan Teknologi SK/Tahun 4–6":"RBT_ALL",
     "KSSR/gabungan/Pendidikan Seni Visual SK/Tahun 2–6":"PSV_ALL",
     "KSSR/2/Matematik SK/":"MATH",
+    "KSSR/2/Pendidikan Moral SK/":"MORAL_SK_T2",
     "KSSR/3/Matematik SK/":"MATH",
     "KSSR/4/Matematik SK/":"MATH",
     "KSSR/2/Bahasa Arab SK/":"ARAB",
@@ -5061,7 +5063,7 @@ document.getElementById("logout").addEventListener("click",async()=>{await fetch
       const heading=document.createElement("h3");
       heading.textContent=isBundle(y)?s+" · "+edition+(y==="gabungan-asal"?" (Pakej Asal)":""):s+" Tahun "+y+(edition ? " · "+edition : "");
       const copy=document.createElement("p");
-      copy.textContent=n+" RPH Word dalam satu ZIP · Dalam semakan";
+      copy.textContent=n+" RPH Word"+(pack==="MORAL_SK_T2"?" + 96 bahan PDF + 14 panduan guru":"")+" dalam satu ZIP · Dalam semakan";
       copy.dataset.packSummary="true";
       card.append(heading,copy);
       result.append(card);

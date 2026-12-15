@@ -4,6 +4,7 @@
  const zipObject=(pack,r)=>r.layout==="tahun-unit"?pack[1].replace(/\.zip$/,"-ikut-unit-v3.zip"):pack[1];
  const api="/api/web/rph/partner-word-zip", opts={credentials:"same-origin",cache:"no-store",redirect:"error"};
  const packs=new Map([
+  ["kssr/2/MORAL_SK_T2",[96,"kssr-pendidikan-moral-sk-tahun-2-rph-dan-bahan-v1.zip"]],
   ["kssr/2/PK_PPKI_T2_T4",[222,"kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-4-ikut-unit-v1.zip"]],
   ["kssr/5/PK_PPKI_T5_T6",[153,"kssrpk-pengurusan-kehidupan-ppki-tahun-5-hingga-6-ikut-unit-v1.zip"]],
   ["kssr/2/MUZIK_SK_ALL",[175,"kssr-pendidikan-muzik-sk-tahun-2-hingga-6-ikut-unit-v1.zip"]],
@@ -34,6 +35,8 @@
   ["kp2027/1/PJ_KP2027",[96,"kp2027-pj-sk-tahun-1-v2-format.zip"]],
   ["kp2027/1/ALAM_KP2027",[93,"kp2027-alam-sk-tahun-1-v2-format.zip"]]
  ]);
+ const packContents = (selection,count) => count + " RPH Word" +
+  (key(selection) === "kssr/2/MORAL_SK_T2" ? " + 96 bahan PDF + 14 panduan guru" : "") + " dalam satu ZIP";
  // The standalone catalogue reuses the same server-side partner gate and
  // file-id whitelist. These are archive preparation actions, not purchases.
 
@@ -187,7 +190,7 @@
      staticNotice.textContent="RM5 satu set untuk pembelian berasingan. Tiada caj tambahan untuk Rakan Pembangun.";
    if(catalogStatus)catalogStatus.textContent="Set RPH dipilih.";
    const summary=card.querySelector("[data-pack-summary]");
-   if(summary)summary.textContent=pack[0]+" RPH Word dalam satu ZIP • RM5";
+   if(summary)summary.textContent=packContents(selection,pack[0])+" • RM5";
    const mk=(label,fn)=>{
     const btn=document.createElement("button");
     btn.type="button";btn.textContent=label;
@@ -295,7 +298,7 @@
      finally{catalogueBusy=false;btn.disabled=false;}
     });
     const summary=card.querySelector("[data-pack-summary]");
-    if(summary)summary.textContent=d.word_count+" RPH Word dalam satu ZIP";
+    if(summary)summary.textContent=packContents(selection,d.word_count);
     card.append(btn,info);
    }catch(_error){/* The catalogue remains a preview if entitlement cannot be verified. */}
   }

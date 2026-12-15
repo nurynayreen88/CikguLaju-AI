@@ -111,6 +111,8 @@ UNIT_ZIPS = {
 }
 
 BUNDLE_PINS = {
+    ("kssr", "2", "MORAL_SK_T2"): ("kssr-pendidikan-moral-sk-tahun-2-rph-dan-bahan-v1.zip", "CikguLaju_Pendidikan_Moral_SK_Tahun_2_RPH_dan_Bahan.zip", 96, 17276566,
+        "498557c005643232541cb5e599e0de4045cca488a4b877c2c0d5b7ab16256759", "49fb67e2a7185a494e17c70e2c5846e8-3"),
     ("kssr", "2", "PK_PPKI_T2_T4"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-2-hingga-4-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_2_hingga_4_Word.zip", 222, 8026494,
         "fcc64cb58c3984aa2efdb14d14e9813d81ed749798c76c5ea86ee4e33f7f4e12", "db27642c0bd85c485d9d5468ca46eda0-2"),
     ("kssr", "5", "PK_PPKI_T5_T6"): ("kssrpk-pengurusan-kehidupan-ppki-tahun-5-hingga-6-ikut-unit-v1.zip", "CikguLaju_RPH_Pengurusan_Kehidupan_PPKI_Tahun_5_hingga_6_Word.zip", 153, 5524797,

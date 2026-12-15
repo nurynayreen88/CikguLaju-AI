@@ -100,3 +100,15 @@ test('Music bundles five SK years without changing PPKI choices',()=>{
  stream.choose('pendidikan-khas');curriculum.choose('KSSR');
  assert.ok(!opts(subject).includes('Pendidikan Muzik SK'));assert.ok(result.hidden);
 });
+
+
+test('Moral Year 2 is a separate KSSR SK set with matching PDF materials',()=>{
+ const [stream,curriculum,year,subject,status,result]=setup();
+ stream.choose('perdana');curriculum.choose('KSSR');subject.choose('Pendidikan Moral SK');
+ assert.deepEqual(opts(year),['','2']);year.choose('2');
+ assert.equal(result.children[0].dataset.partnerPack,'kssr/2/MORAL_SK_T2');
+ assert.match(result.children[0].children[1].textContent,/96 RPH Word \+ 96 bahan PDF \+ 14 panduan guru/);
+ curriculum.choose('KP2027');subject.choose('Pendidikan Moral SK');year.choose('1');
+ assert.equal(result.children[0].dataset.partnerPack,'kp2027/1/MORAL_KP2027');
+ assert.doesNotMatch(result.children[0].children[1].textContent,/bahan PDF/);
+});
