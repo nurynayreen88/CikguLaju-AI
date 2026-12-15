@@ -1,0 +1,25 @@
+name: ZIP receipt Telegram admin alerts
+on:
+  pull_request:
+    paths:
+      - 'web/web_payment_routes.py'
+      - 'web/transisi_zip_sales.py'
+      - 'web/transisi_guest_checkout.py'
+      - 'web/rph_zip_sales.py'
+      - 'tests/test_zip_receipt_admin_notice.py'
+      - 'tests/pilot_transisi_guest_20261215.py'
+      - 'tests/test_rph_zip_sales_20261214.py'
+      - '.github/workflows/zip-receipt-admin-notices.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install flask pytest requests
+      - run: python -m pytest -q tests/test_zip_receipt_admin_notice.py tests/test_rph_zip_sales_20261214.py tests/test_web_payment_proof_first.py
+      - run: python -m pytest -q tests/pilot_transisi_guest_20261215.py

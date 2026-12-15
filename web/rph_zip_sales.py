@@ -16,7 +16,7 @@ from web.transisi_zip_sales import (
     BASE, Conflict, ProfileUnavailable, buyer_gate, gate, post_limit,
     _http, _receipt, _rakan_receipt_exists, _shared_qr, _verify_bucket,
 )
-from web.web_payment_routes import CONTENT_TYPES, MAX_RECEIPT, _validate_receipt
+from web.web_payment_routes import CONTENT_TYPES, MAX_RECEIPT, _validate_receipt, notify_zip_receipt_saved
 
 PREFIX = "/api/web/rph/zip-sale"
 TABLE = "rph_zip_orders"
@@ -282,6 +282,7 @@ def make_sales_blueprint(packs, pack_ready, sign, retired=frozenset(), layout_pa
                    "receipt_sha":h,"submitted_at":_now()})
         if len(out)!=1:
             raise Conflict()
+        notify_zip_receipt_saved("rph_zip")
         return jsonify(_public(out[0]))
 
     @bp.post(PREFIX+"/<uuid:oid>/download")
