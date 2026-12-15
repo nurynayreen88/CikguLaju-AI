@@ -23,7 +23,7 @@ HOME = "/transisi-tahun-1/beli"
 TABLE = "transisi_guest_orders"
 COOKIE = "__Secure-transisi_guest"
 NAV = "/menu/pusat-admin"
-FIELDS = "id,reference,revision,issued_at,status,receipt_path,receipt_mime,receipt_sha"
+FIELDS = "id,reference,revision,issued_at,status,receipt_path,receipt_mime,receipt_sha,amount_sen"
 ORIGIN = legacy.BASE
 
 
@@ -35,26 +35,37 @@ def signing_key():
 
 
 @lru_cache(maxsize=4)
-def release_state(slot):
+def release_settings(slot):
     # No configuration changes or secrets required in Render. Only service_role
     # can read the one row, and application code has no endpoint to update it.
     config = _config()
     if not config or not signing_key():
-        return "off"
+        return {"state": "off"}
     try:
         rows = rest(config, "transisi_guest_release", where={
-            "select": "state", "slug": "eq.guest-link", "limit": "1"})
-        return rows[0]["state"] if len(rows) == 1 else "off"
+            "select": "state,promo_starts_at,promo_ends_at", "slug": "eq.guest-link", "limit": "1"})
+        return rows[0] if len(rows) == 1 else {"state": "off"}
     except Exception:
-        return "off"
+        return {"state": "off"}
 
 
 def available():
-    return release_state(int(monotonic() // 20)) == "open" and legacy.open_sales()
+    return release_settings(int(monotonic() // 20))["state"] == "open" and legacy.open_sales()
 
 
 def existing_available():
-    return release_state(int(monotonic() // 20)) in {"open", "fulfil_only"} and legacy.ready()
+    return release_settings(int(monotonic() // 20))["state"] in {"open", "fulfil_only"} and legacy.ready()
+
+
+def displayed_price(settings, *, now=None):
+    try:
+        start = datetime.fromisoformat(settings.get("promo_starts_at") or "")
+        end = datetime.fromisoformat(settings.get("promo_ends_at") or "")
+        if start <= (now or datetime.now(timezone.utc)) < end:
+            return 800
+    except (TypeError, ValueError):
+        pass
+    return 1000
 
 
 def require_open():
@@ -148,8 +159,8 @@ article{border-top:1px solid #cdede0;margin:12px 0;padding:12px 0}big{font-size:
 <main><a href="{{back}}">{{back_label}}</a><h1>{{title}}</h1>
 {% if message %}<p role=status>{{message}}</p>{% endif %}
 {% if mode=='start' %}
-<p><b>RM10 sekali bayar</b> · RPH dan lembaran murid dalam ZIP. Tiada akaun atau e-mel diperlukan.</p>
-<form method=post><input type=hidden name=action value=start><button>Buat Pesanan RM10</button></form>
+<p><b>RM{{ price // 100 }} sekali bayar</b> · RPH dan lembaran murid dalam ZIP. Tiada akaun atau e-mel diperlukan.</p>
+<form method=post><input type=hidden name=action value=start><button>Buat Pesanan</button></form>
 <p>Simpan pautan peribadi selepas pesanan dibuat. Gunakannya untuk semak bayaran dan muat turun. Pautan sah selama 30 hari.</p>
 {% elif mode=='resume' %}
 <form method=post id=cap><input name=token type=hidden id=token>
@@ -186,7 +197,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
   catch { f.select(); document.getElementById("copied").textContent="Salin kod yang dipilih."; }
 });
 </script>
-<p>2. Imbas kod QR dan bayar <b>RM10.00</b>.</p><img alt="Kod QR DuitNow untuk Modul Transisi" src="{{url_for('transisi_guest.qr')}}">
+<p>2. Imbas kod QR dan bayar <b>RM{{ order.amount_sen // 100 }}.00</b>.</p><img alt="Kod QR DuitNow untuk Modul Transisi" src="{{url_for('transisi_guest.qr')}}">
 <form method=post action="{{url_for('transisi_guest.receipt')}}" enctype=multipart/form-data>
 <label>3. Muat naik resit bayaran (PDF atau gambar, sehingga 4 MB) <input required type=file name=receipt accept="image/png,image/jpeg,image/webp,application/pdf"></label>
 <button>Hantar Resit</button></form>
@@ -195,10 +206,10 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <p>Bayaran {{order.reference}} disahkan.</p><form method=post action="{{url_for('transisi_guest.download')}}"><input type=hidden name=action value=download><button>Muat Turun ZIP</button></form>
 {% else %}<p>Resit {{order.reference}} tidak diluluskan. Hubungi admin dengan kod pesanan dan resit asal. Jangan bayar semula.</p>{% endif %}
 {% elif mode=='admin' %}
-<p>Sahkan transaksi RM10 dan kod Reference di bank sebelum meluluskan.</p>
+<p>Sahkan amaun yang tertera pada pesanan serta kod Reference di bank sebelum meluluskan.</p>
 <p><a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a></p>
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
-<p>RM10.00 · Pesanan tanpa akaun</p>
+<p>RM{{ entry.amount_sen // 100 }}.00 · Pesanan tanpa akaun</p>
 <a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}">Buka resit</a>
 {% if entry.status=='review_pending' %}
 <form method=post action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
@@ -235,7 +246,7 @@ def protect(response):
 def start():
     if not available():
         return redirect("/menu/transisi-tahun-1#transisi-zip-bottom", code=302)
-    return page("Beli Modul Transisi Tahun 1", "start")
+    return page("Beli Modul Transisi Tahun 1", "start", price=displayed_price(release_settings(int(monotonic() // 20))))
 
 
 @bp.post(HOME)
@@ -402,7 +413,8 @@ def admin_review(order_id):
     config, uid = guest_admin()
     legacy.post_limit(4096)
     item = row(config, order_id)
-    if item["status"] != "review_pending" or request.form.get("proof") != item["receipt_sha"]:
+    if (item["status"] != "review_pending" or item["amount_sen"] not in (800, 1000)
+            or request.form.get("proof") != item["receipt_sha"]):
         abort(409)
     decision = request.form.get("decision")
     if decision not in {"approved", "rejected"}:
