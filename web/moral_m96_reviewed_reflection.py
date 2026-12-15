@@ -87,7 +87,11 @@ def reformat(word, selection):
             raise ValueError("Moral Word standards differ")
     _align_header(header)
     from web.moral_m96_t2_activity_pilot import apply
-    apply(doc, plan, selection)
+    from web.moral_m96_t2_paired_word import apply_paired_word
+    paired_plan = apply_paired_word(doc, plan, selection, hits)
+    if paired_plan is plan:
+        apply(doc, plan, selection)
+    plan = paired_plan
     if teacher.get("reflection") or teacher.get("reflection_mode") == "manual":
         out = BytesIO()
         doc.save(out)
