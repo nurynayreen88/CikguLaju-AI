@@ -43,7 +43,7 @@ def release_settings(slot):
         return {"state": "off"}
     try:
         rows = rest(config, "transisi_guest_release", where={
-            "select": "state,promo_starts_at,promo_ends_at", "slug": "eq.guest-link", "limit": "1"})
+            "select": "state,promo_starts_at,promo_ends_at,promo_amount_sen", "slug": "eq.guest-link", "limit": "1"})
         return rows[0] if len(rows) == 1 else {"state": "off"}
     except Exception:
         return {"state": "off"}
@@ -62,7 +62,7 @@ def displayed_price(settings, *, now=None):
         start = datetime.fromisoformat(settings.get("promo_starts_at") or "")
         end = datetime.fromisoformat(settings.get("promo_ends_at") or "")
         if start <= (now or datetime.now(timezone.utc)) < end:
-            return 800
+            return settings.get("promo_amount_sen", 500) if settings.get("promo_amount_sen", 500) in (500, 800) else 1000
     except (TypeError, ValueError):
         pass
     return 1000
@@ -237,7 +237,7 @@ def page(title, mode="", status=200, **context):
 
 @bp.after_request
 def protect(response):
-    response.headers.update({"Cache-Control": "private, no-store", "Referrer-Policy": "no-referrer",
+    response.headers.update({"Cache-Control": "private, no-store", "Referrer-Policy": "same-origin",
                              "X-Content-Type-Options": "nosniff", "X-Robots-Tag": "noindex, nofollow"})
     return response
 
@@ -413,7 +413,7 @@ def admin_review(order_id):
     config, uid = guest_admin()
     legacy.post_limit(4096)
     item = row(config, order_id)
-    if (item["status"] != "review_pending" or item["amount_sen"] not in (800, 1000)
+    if (item["status"] != "review_pending" or item["amount_sen"] not in (500, 800, 1000)
             or request.form.get("proof") != item["receipt_sha"]):
         abort(409)
     decision = request.form.get("decision")
