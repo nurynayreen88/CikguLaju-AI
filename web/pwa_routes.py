@@ -40,3 +40,13 @@ def app_icon():
     from flask import request
     name = request.path.rsplit("/", 1)[-1]
     return send_file(DIRECTORY / name, mimetype="image/png", conditional=True, max_age=3600)
+
+
+@bp.get("/app-preview")
+def app_preview():
+    """Opt-in install instructions; no changes to account or payment flows."""
+    response = send_file(DIRECTORY / "app-preview.html", mimetype="text/html", conditional=False)
+    response.headers["Cache-Control"] = "no-store"
+    response.headers["X-Robots-Tag"] = "noindex, nofollow"
+    response.headers["Content-Security-Policy"] = "default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; manifest-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+    return response

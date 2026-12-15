@@ -5,6 +5,7 @@ on:
       - 'web/pwa_routes.py'
       - 'tools/run_web_production.py'
       - 'web_v1_static_preview/index.html'
+      - 'web_v1_static_preview/app-preview.html'
       - 'web_v1_static_preview/app-icon-*.png'
       - 'tests/test_cikgulaju_pwa.py'
       - '.github/workflows/cikgulaju-app-browser-qa.yml'
@@ -62,7 +63,7 @@ jobs:
                   device["viewport"] = {"width": size, "height": 844}
                   page = browser.new_page(**device)
                   page.route("**/*", lambda route: route.continue_() if route.request.url.startswith(origin + "/") else route.abort())
-                  page.goto(origin + "/", wait_until="domcontentloaded")
+                  page.goto(origin + "/app-preview", wait_until="domcontentloaded")
                   guide = page.locator("details.cikgulaju-install")
                   assert guide.is_visible(), size
                   assert not guide.evaluate("(node)=>node.open"), size
@@ -70,7 +71,7 @@ jobs:
                   assert guide.evaluate("(node)=>node.open"), size
                   assert guide.get_by_text("Android:", exact=True).is_visible(), size
                   assert guide.get_by_text("iPhone:", exact=True).is_visible(), size
-                  assert page.locator(".landing-actions a[href='#pilihan-log-masuk']").is_visible(), size
+                  assert page.get_by_role("link", name="Buka CikguLaju").is_visible(), size
                   assert guide.evaluate("(el) => el.scrollWidth <= el.clientWidth + 1"), size
                   manifest_url = page.locator('link[rel="manifest"]').get_attribute("href")
                   assert manifest_url == "/app.webmanifest", manifest_url

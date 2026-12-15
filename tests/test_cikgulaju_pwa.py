@@ -32,12 +32,24 @@ class TestPwa(unittest.TestCase):
         self.assertEqual(self.client.get('/assets/app-icon-256.png').status_code, 404)
 
     def test_adds_only_public_metadata_endpoints(self):
-        expected = {'/app.webmanifest'} | {f'/assets/app-icon-{size}.png' for size in (180,192,512)}
+        expected = {'/app.webmanifest', '/app-preview'} | {f'/assets/app-icon-{size}.png' for size in (180,192,512)}
         self.assertEqual({r.rule for r in self.app.url_map.iter_rules() if r.endpoint.startswith('cikgulaju_pwa')}, expected)
-        s = (ROOT/'web_v1_static_preview/index.html').read_text()
-        self.assertEqual(s.count('href="/app.webmanifest"'), 1)
-        self.assertEqual(s.count('class="cikgulaju-install"'), 1)
-        self.assertNotIn('serviceWorker.register', s)
+        regular_page = (ROOT/'web_v1_static_preview/index.html').read_text()
+        self.assertNotIn('href="/app.webmanifest"', regular_page)
+        self.assertNotIn('class="cikgulaju-install"', regular_page)
+
+    def test_opt_in_app_preview_uses_existing_website(self):
+        with self.client.get('/app-preview') as response:
+            self.assertEqual(response.status_code, 200)
+            self.assertIn("noindex", response.headers["X-Robots-Tag"])
+            self.assertEqual(response.headers["Cache-Control"], "no-store")
+            self.assertFalse(response.headers.getlist('Set-Cookie'))
+            page = response.get_data(as_text=True)
+            self.assertEqual(page.count('href="/app.webmanifest"'), 1)
+            self.assertEqual(page.count('class="cikgulaju-install"'), 1)
+            self.assertIn('href="/">Buka CikguLaju', page)
+            self.assertNotIn('<form', page)
+            self.assertNotIn('serviceWorker.register', page)
 
 if __name__ == '__main__':
     unittest.main()
