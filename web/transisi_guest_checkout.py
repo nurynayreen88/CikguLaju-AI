@@ -12,7 +12,7 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode
 from uuid import uuid4
 
-from flask import Blueprint, Response, abort, redirect, render_template_string, request, send_file, url_for
+from flask import Blueprint, Response, abort, jsonify, redirect, render_template_string, request, send_file, url_for
 
 from web import transisi_zip_sales as legacy
 from web.teacher_profile_routes import _config
@@ -358,6 +358,21 @@ def guest_admin():
     account = legacy.gate(admin=True)
     require_existing()
     return account
+
+
+@bp.get(HOME + "/admin/pending-count")
+def admin_pending_count():
+    config, _ = legacy.gate(admin=True)
+    if request.args:
+        abort(400)
+    rows = rest(config, TABLE, where={
+        "status": "eq.review_pending", "select": "id", "limit": "101",
+    })
+    if not isinstance(rows, list):
+        abort(503)
+    response = jsonify(pending=min(100, len(rows)), capped=len(rows) > 100)
+    response.headers["Cache-Control"] = "private, no-store"
+    return response
 
 
 @bp.get(HOME + "/admin")
