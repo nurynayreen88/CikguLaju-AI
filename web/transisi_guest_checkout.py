@@ -214,7 +214,7 @@ document.getElementById("copy").addEventListener("click",async()=>{
 <p><a href="?status=review_pending">Menunggu</a> · <a href="?status=approved">Disahkan</a> · <a href="?status=rejected">Ditolak</a></p>
 {% for entry in orders %}<article><h2>{{entry.reference}}</h2>
 <p>RM{{ entry.amount_sen // 100 }}.00 · Pesanan tanpa akaun</p>
-<a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}">Buka resit</a>
+<a href="{{url_for('transisi_guest.admin_proof', order_id=entry.id)}}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Lihat resit <small>(tab baharu)</small></a>
 {% if entry.status=='review_pending' %}
 <form method=post action="{{url_for('transisi_guest.admin_review', order_id=entry.id)}}">
 <input type=hidden name=proof value="{{entry.receipt_sha}}">
@@ -422,8 +422,15 @@ def admin_proof(order_id):
     item = row(config, order_id)
     raw, mime, ext = validated_proof(config, item)
     response = Response(raw, mimetype=mime)
-    response.headers["Content-Disposition"] = 'attachment; filename="resit-transisi' + ext + '"'
-    response.headers["Content-Security-Policy"] = "default-src 'none'; sandbox"
+    response.headers.update({
+        "Content-Disposition": 'inline; filename="resit-transisi' + ext + '"',
+        "Content-Security-Policy": "default-src 'none'; sandbox; frame-ancestors 'none'",
+        "Cache-Control": "private, no-store",
+        "X-Content-Type-Options": "nosniff",
+        "Cross-Origin-Resource-Policy": "same-origin",
+        "Referrer-Policy": "no-referrer",
+        "X-Robots-Tag": "noindex, nofollow",
+    })
     return response
 
 
